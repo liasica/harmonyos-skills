@@ -3,18 +3,17 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (Uint16Array)
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.collections (ArkTS容器集) > Class (Uint16Array)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:07+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:f541f63114c423b57aa874058cd9fea36676fc03960a2be690beb3540364dec9
+scraped_at: 2026-12-19T07:30:17+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:cd8db2549b0dc7bf52b3238d7a7a6594f5a31fafb0da84703ff81cbd7c4e3c2b
 ---
 
 一种线性数据结构，底层基于[ArrayBuffer](arkts-apis-arkts-collections-arraybuffer.md)实现。
 
 **说明** 
 
-本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+* 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
 
 **装饰器类型：**@Sendable
 

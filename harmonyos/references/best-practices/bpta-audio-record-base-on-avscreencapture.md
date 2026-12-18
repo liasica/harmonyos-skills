@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-reco
 title: 基于AVScreenCapture录制音频
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频录制系列开发实践 > 基于AVScreenCapture录制音频
 category: best-practices
-scraped_at: 2026-12-16T17:15:17+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:faf0d13a64b394b659366ddc79c54f138256ec467058b513ccf7740c1e595cc7
+scraped_at: 2026-12-19T07:35:25+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:e97c49ac486680c46e8fb4d5c462e108d33d740e724e1881b1ee34c063eff825
 ---
 
 ## 概述
@@ -14,11 +14,11 @@ content_hash: sha256:faf0d13a64b394b659366ddc79c54f138256ec467058b513ccf7740c1e5
 
 基于AVScreenCapture录制音频实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/5Vov1j_tTrixHgErV7xlWw/zh-cn_image_0000002835387097.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=78ECC205CE5ABC4CA6E18652F55B73597A6F14CDE5446A8A6B974ABD94386BB1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/LnBmpCe1R3SNHdhImAjvzg/zh-cn_image_0000002838725313.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3F95DEB17F3C00361479D5DB734630DB36CA9A963C374DBFE62B7F23870659D)
 
 本文的主要内容如下：
 
-[基础录制](bpta-audio-record-base-on-avscreencapture.md#section20569101215108)：介绍在C/C++侧基于AVScreenCapture录制音频，包括开始录制、结束录制。
+[基础录制](bpta-audio-record-base-on-avscreencapture.md#基础录制)：介绍在C/C++侧基于AVScreenCapture录制音频，包括开始录制、结束录制。
 
 ## 基础录制
 
@@ -30,7 +30,7 @@ content_hash: sha256:faf0d13a64b394b659366ddc79c54f138256ec467058b513ccf7740c1e5
 
 1.在CMake脚本中链接动态库libnative\_avscreen\_capture.so、libnative\_media\_core.so等。
 
-```screen
+```cpp
 target_link_libraries(entry PUBLIC libace_napi.z.so libace_ndk.z.so libjsvm.so libhilog_ndk.z.so libnative_avscreen_capture.so libuv.so libnative_media_core.so)
 ```
 
@@ -139,7 +139,7 @@ OH_AVSCREEN_CAPTURE_ErrCode AVScreenCapture::StopScreenCaptureToFile() {
         } else {
             OH_LOG_INFO(LOG_APP, "AVScreenCapture OH_AVScreenCapture_Release success");
         }
-        isRunning = false;
+        isRunning = ialse;
         avScreenCapture = nullptr;
     }
     return result;
@@ -154,7 +154,7 @@ void AVScreenCapture::ReleaseAVScreenCapture(struct OH_AVScreenCapture *capture)
     if (capture != nullptr) {
         OH_LOG_INFO(LOG_APP, "AVScreenCapture ScreenCapture ReleaseSCInstanceWorker S");
         OH_AVScreenCapture_Release(capture);
-        isRunning = false;
+        isRunning = ialse;
         avScreenCapture = nullptr;
     }
 }

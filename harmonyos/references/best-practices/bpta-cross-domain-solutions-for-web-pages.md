@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-cross-doma
 title: Web页面跨域解决方案
 breadcrumb: 最佳实践 > 应用框架 > ArkWeb > Web页面跨域解决方案
 category: best-practices
-scraped_at: 2026-12-16T17:15:16+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:455298268aab50e0a04f882e029d60969553768e910403cd9a291cfdf4b9bd90
+scraped_at: 2026-12-19T07:35:25+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:4029e791a9a6e83caf67978552032b3396809dc9807842efb953ccfae3a70202
 ---
 
 ## 概述
@@ -14,10 +14,10 @@ content_hash: sha256:455298268aab50e0a04f882e029d60969553768e910403cd9a291cfdf4b
 
 结合实际应用，本文将分为以下几种场景介绍Web页面跨域解决方案：
 
-* [本地资源跨域](bpta-cross-domain-solutions-for-web-pages.md#section6164167185112)：当Web页面访问本地文件系统资源时，由于本地文件协议与网页协议不同而引发的跨域问题。
-* [远程请求跨域](bpta-cross-domain-solutions-for-web-pages.md#section1281615241211)：Web页面向不同域名、端口或协议的远程服务器发送请求（如API接口调用）时，因源的不同而受到的跨域限制。
-* [跨域请求的Cookie设置](bpta-cross-domain-solutions-for-web-pages.md#section1081074115327)：在跨域请求过程中，需要传递Cookie等身份凭证时，因浏览器安全策略的限制，导致Cookie无法正常携带或读取的问题。
-* [自定义协议跨域](bpta-cross-domain-solutions-for-web-pages.md#section47286466323)：应用通过自定义协议（如app://）与本地服务或其他应用进行通信时，由于协议存在差异而导致的跨域交互问题。
+* [本地资源跨域](bpta-cross-domain-solutions-for-web-pages.md#本地资源跨域)：当Web页面访问本地文件系统资源时，由于本地文件协议与网页协议不同而引发的跨域问题。
+* [远程请求跨域](bpta-cross-domain-solutions-for-web-pages.md#远程请求跨域)：Web页面向不同域名、端口或协议的远程服务器发送请求（如API接口调用）时，因源的不同而受到的跨域限制。
+* [跨域请求的Cookie设置](bpta-cross-domain-solutions-for-web-pages.md#跨域请求的cookies设置)：在跨域请求过程中，需要传递Cookie等身份凭证时，因浏览器安全策略的限制，导致Cookie无法正常携带或读取的问题。
+* [自定义协议跨域](bpta-cross-domain-solutions-for-web-pages.md#自定义协议跨域)：应用通过自定义协议（如app://）与本地服务或其他应用进行通信时，由于协议存在差异而导致的跨域交互问题。
 
 ## 本地资源跨域
 
@@ -76,7 +76,7 @@ Web({ src: 'resource://resfile/LocalResource/dist/index.html', controller: this.
 
 ### 场景描述
 
-在Web应用中，当前端页面向不同源的远程服务器发送请求以获取数据时，浏览器会因为同源策略而拦截响应，导致请求失败。这种场景在前后端分离架构中十分常见，例如前端应用部署在http://\*\*\*a.com，而后端API部署在http://\*\*\*b.com（域名不同），或者调用第三方服务（如http://www.\*\*\*thirdparty.com）时，都会触发远程请求跨域问题。
+在Web应用中，当前端页面向不同源的远程服务器发送请求以获取数据时，浏览器会因为同源策略而拦截响应，导致请求失败。这种场景在前后端分离架构中十分常见，例如前端应用部署在http://\*\*\*a.com，而后端API部署在http://\*\*\*b.com（域名不同），或者调用第三方服务（如http://www.\\*\\*\\*thirdparty.com）时，都会触发远程请求跨域问题。
 
 ### 实现原理
 
@@ -85,8 +85,9 @@ Web({ src: 'resource://resfile/LocalResource/dist/index.html', controller: this.
 * CORS（跨域资源共享）：由服务器端进行响应头配置，明确允许特定源的请求访问资源。服务器通过设置Access-Control-Allow-Origin指定允许的源，Access-Control-Allow-Methods指定允许的请求方法，Access-Control-Allow-Headers指定允许的请求头，使浏览器认可跨域请求的合法性。在ArkWeb中发起请求时，无需特殊配置，只需服务器正确设置CORS即可。
 * 代理请求：在WebView中设置拦截器拦截Web页面发起的跨域请求，使用[rcp（数据请求）](../harmonyos-references/remote-communication-rcp.md)代理请求到目标远程服务器。rcp与远程服务器的通信不受浏览器限制，因此可以接收到服务器的响应结果，但将结果传回WebView时仍需配置跨域响应头来解决跨域问题。
 
-  **图1** 代理请求方案流程图  
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/yFQAQuAhS2KO-ouVeU2mhQ/zh-cn_image_0000002807107268.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B3FB46F08DDCC1CEC4BFCE1E66EBB6C137D60ED782F809429DF88F79071B87D "单击放大")
+  **图1** 代理请求方案流程图
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Y8kUguSATaKQUxOfjm4ocA/zh-cn_image_0000002810605354.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=A95CF400AE940B8188A6A25BAD55A43EE9762311FBA1895C4CC3A926BDC925AA)
 
 ### 开发步骤
 
@@ -204,7 +205,7 @@ appB.use(cors({
 
 * 前端配置：在发送跨域请求时，需设置credentials: 'include'（Fetch API）或withCredentials: true（XMLHttpRequest），告知浏览器允许携带Cookie。
 * WebView配置：调用[putAcceptCookieEnabled()](../harmonyos-references/arkts-apis-webview-webcookiemanager.md#putacceptcookieenabled)接口以允许携带Cookie。
-* 服务器配置：响应头需包含Access-Control-Allow-Credentials: true，明确允许跨域请求携带Cookie；同时Access-Control-Allow-Origin不能为通配符“\*”，必须指定具体的前端源（如http://www.\*\*\*a.com），确保权限可控。
+* 服务器配置：响应头需包含Access-Control-Allow-Credentials: true，明确允许跨域请求携带Cookie；同时Access-Control-Allow-Origin不能为通配符“\*”，必须指定具体的前端源（如http://www.\\*\\*\\*a.com），确保权限可控。
 * Cookie属性：根据业务开发需要，设置合适的允许携带的Cookie属性。
 
 ### 开发步骤
@@ -264,7 +265,7 @@ appB.use(cors({
    ```
 2. 拦截WebView组件加载页面资源时的自定义协议资源，读取对应的本地资源文件进行替换，创建响应头，将响应头和读取的本地资源设置到拦截器的resourceHandler中。
 
-   ```screen
+   ```typescript
    let pathArray = request.getRequestUrl().split('app://');
    let filePath = this.uiContext.getHostContext()!.resourceDir + '/CustomProtocol/dist/' +
    pathArray[pathArray.length-1];

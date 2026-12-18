@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: paymentService (鸿蒙支付服务)
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > ArkTS API > paymentService (鸿蒙支付服务)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:04+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:527a3676b18f84606c0b6715f8afd7435c118d60aedf3ad6824883ba8f572f08
+scraped_at: 2026-12-19T07:34:54+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f5fd84e0a8ad09bfc09049e499b793a25069094c73f257010af556ae0308f4cf
 ---
 
 本模块提供支付、签约服务能力，包括基础支付、支付并签约、合单支付、签约代扣等。
@@ -388,7 +388,7 @@ import { common } from '@kit.AbilityKit';
 struct Index {
   context: common.UIAbilityContext = this.getUIContext().getHostContext() as common.UIAbilityContext;
   requestContractCallBack() {
-    // 请使用开发者真实的回调函数（contractStr）
+    // 请使用开发者真实的签约入参信息（contractStr）
     const contractStr = '{"appId":"***","preSignNo":"***"}';
     paymentService.requestContract(this.context, contractStr, (error: BusinessError) => {
       if (error) {

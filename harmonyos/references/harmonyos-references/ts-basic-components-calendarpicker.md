@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: CalendarPicker
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 按钮与选择 > CalendarPicker
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:03+08:00
+scraped_at: 2026-12-19T07:30:48+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:f85433e9ab89895685b3033e5080f9644464e7c855c4a438152bb3b21193c1f4
+content_hash: sha256:e184e2aa34c03f16ebfd6df063a18f7142025de47967b94e884f893ef80cdda9
 ---
 
 日历选择器组件，提供下拉日历弹窗，用户可快速选择日期。适用于需要用户选择具体日期的场景，如预订系统、日程安排、日期筛选等，提供直观的日历视图，提升用户日期输入体验。
@@ -271,7 +271,7 @@ struct CalendarPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/dDYnOOsFRhG1BXLw3Bd63A/zh-cn_image_0000002834467035.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150001Z&HW-CC-Expire=31536000000&HW-CC-Sign=57D0EC46037ED6BD74FC6B93FD65446D8FF96F5D490953960F83F47E9A2D5B94)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/wTz5R5ORT1OJF5aGCyDEcQ/zh-cn_image_0000002810525806.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=72490E98B1213B3227514ED3956B269AB898F008376146CA6DD36D0007EF8FA3)
 
 ### 示例2（设置开始日期和结束日期）
 
@@ -304,7 +304,7 @@ struct CalendarPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/-sr0OcRbS_qwKy59epWkWw/zh-cn_image_0000002806147282.png?HW-CC-KV=V1&HW-CC-Date=20261215T150001Z&HW-CC-Expire=31536000000&HW-CC-Sign=171147C375EBB36BCF5C878CC2BB293CF58D498E79ACC636715FC5A49CB99093)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Lob2dC_YTJeyZp3ts7B8oA/zh-cn_image_0000002838485739.png?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAA06124DD1993B844CC4FA32A4CF7A4CBC140DF5A9E36912C0FF72E81D047F9)
 
 ### 示例3（设置日历选择器在系统当前日期时，保持高亮显示和禁用日期区间）
 
@@ -338,4 +338,4 @@ struct CalendarPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/lJvbi5Y_SPqYhYDoxiTxpA/zh-cn_image_0000002834387039.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150001Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2287676689B86E7DC3771831F827E735D310623EF1FE08D9DBAB2E5713B8585)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/9NlqWFfXQtWohbKUI-yeHw/zh-cn_image_0000002810365812.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=467C8FAB96BD54B1D145D5BA08386DDC8EAFCD321F601EB89A40743FF2A73D0F)

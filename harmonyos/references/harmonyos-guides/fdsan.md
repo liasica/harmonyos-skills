@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fdsan
 title: fdsan使用指导
 breadcrumb: 指南 > NDK开发 > 代码开发 > C/C++标准库 > fdsan使用指导
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:31+08:00
+scraped_at: 2026-12-19T07:29:02+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:a6cc046e5f11b0e9613e89db2e6d35c6d36df843eae65031b4d9f99cd29170d5
+content_hash: sha256:ff73723a379759100674ba726957e5bde58ce030d599055cf670d6f5abb51ab0
 ---
 
 ## 功能介绍
@@ -24,7 +24,7 @@ value用于标识实际的owner tag。
 
 tag构成图示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/rv7VHeRWQaOvO8LROydaEw/zh-cn_image_0000002805986916.png?HW-CC-KV=V1&HW-CC-Date=20261215T145830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C13F90C44B3F7F5407A720CC21213711AC0C4E7F0766A0FE79EC007A53947411)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/bJbiVpWHTqCJMsKHxe3rqA/zh-cn_image_0000002838525281.png?HW-CC-KV=V1&HW-CC-Date=20261218T232902Z&HW-CC-Expire=31536000000&HW-CC-Sign=379278F058350B5556694858928995FEA3FA92E7578559AA86B609774B9EF9C2)
 
 ## 接口说明
 
@@ -223,7 +223,7 @@ int main()
 
 上述代码中的good\_write函数会打开一个文件并写入一些字符串，而bad\_close函数中也会打开一个文件同时包含double-close问题，这两个线程同时运行执行情况如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/W3c1ggbPSZSHq-x1PTp2RA/zh-cn_image_0000002834466599.png?HW-CC-KV=V1&HW-CC-Date=20261215T145830Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EA0F56BA376600F8EBE364B172853F98F6B5E585D1FD6E9D96E0AE05712D95F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/aaHiYj9cQ9m28m6mN_nSXQ/zh-cn_image_0000002810525378.png?HW-CC-KV=V1&HW-CC-Date=20261218T232902Z&HW-CC-Expire=31536000000&HW-CC-Sign=F812355033967E870045A10A27AE76EBD21DCF5EC3412D72A72673FAE4D73520)
 
 由于每次open返回的文件描述符（fd）是顺序分配的，进入主函数后第一个可用的fd是43。在bad\_close 函数中，第一次open返回的fd也是43。关闭之后，43变成可用的fd。在good\_write函数中，open返回了第一个可用的fd，即43。然而，由于bad\_close函数中存在重复关闭问题，错误地关闭了另一个线程中打开的文件，导致写入失败。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avmetadataext
 title: 使用AVMetadataExtractor提取音视频元数据信息(ArkTS)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(ArkTS) > 媒体信息查询 > 使用AVMetadataExtractor提取音视频元数据信息(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:05+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:4db2a938f6c56778fb3cb62502c424717585d4141b0ab3db5a2de936d8eaeb4f
+scraped_at: 2026-12-19T07:28:17+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f4556568e94638aa195b4bc6e73a76618cc308b8d973ce1b0d952ed567c489a7
 ---
 
 使用[AVMetadataExtractor](media-kit-intro.md#avmetadataextractor)可以实现从本地或网络媒体资源中获取元数据，如编码格式、分辨率、音频专辑封面和视频缩略图等。本指南将以获取一个媒体资源的元数据作为示例，向开发者讲解AVMetadataExtractor元数据相关功能。
@@ -54,7 +54,7 @@ content_hash: sha256:4db2a938f6c56778fb3cb62502c424717585d4141b0ab3db5a2de936d8e
        // 设置dataSrc描述符，通过callback从文件中获取资源，写入buffer中。
        let dataSrc: media.AVDataSrcDescriptor = {
          fileSize: fileSize,
-         callback: (buffer, len: number, pos: number) => {
+         callback: (buffer, len: number, pos?: number) => {
            if (buffer == undefined || len == undefined || pos == undefined) {
              console.error(TAG, `dataSrc callback param invalid`);
              return -1;
@@ -95,7 +95,7 @@ content_hash: sha256:4db2a938f6c56778fb3cb62502c424717585d4141b0ab3db5a2de936d8e
      // 创建AVMetadataExtractor对象。
      let avMetadataExtractor: media.AVMetadataExtractor = await media.createAVMetadataExtractor();
      // 调用setUrlSource设置网络点播媒体资源URL，用来获取在线音视频元数据和在线视频缩略图。
-     let url: string = '/test.mp4';
+     let url: string = 'https://example.com/test.mp4';
      let headers: Record<string, string> = {
        'User-Agent' : 'User-Agent-Value'
      };

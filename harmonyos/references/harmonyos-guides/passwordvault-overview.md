@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/passwordvault
 title: 密码自动填充服务概述
 breadcrumb: 指南 > 系统 > 安全 > 密码自动填充服务 > 密码自动填充服务概述
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:19+08:00
+scraped_at: 2026-12-19T07:27:34+08:00
 doc_updated_at: 2026-04-02
-content_hash: sha256:c4e6b3f86718b3968ab1a6b8dd8b2be0e1958fd62bbfef09218baeb984d39850
+content_hash: sha256:4099cd0b299005abc8bfd3f4f3267691a2663a02d2b00af95925dd0e9419b960
 ---
 
 ## 功能简介
@@ -36,7 +36,7 @@ content_hash: sha256:c4e6b3f86718b3968ab1a6b8dd8b2be0e1958fd62bbfef09218baeb984d
 
 **图1** 密码保险箱功能架构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/xHHPYKYkSSO3FcRYRhLghQ/zh-cn_image_0000002805985724.png?HW-CC-KV=V1&HW-CC-Date=20261215T145719Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D1221A79756F1170E919AEE96C6E9027BA0C0B4EA28A3A2C9B2D318402D4075)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ytkVl4-iSbGCmATmDuUzcg/zh-cn_image_0000002838524097.png?HW-CC-KV=V1&HW-CC-Date=20261218T232734Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F2FC2AD91FD130C3B176122A9994CB8829A12A0B34F30383418730A50D9F2F2)
 
 ## 模拟器支持情况
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: polygon
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > svg组件 > polygon
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:24+08:00
+scraped_at: 2026-12-19T07:31:11+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:56d5ce23119c2db51de7c8dc16a24bda351beb13a1e64018769627b399c74205
+content_hash: sha256:db695feb3cf0cfa144ee3b6e3849da7443c2205a75cbf91ef46703922d53aa38
 ---
 
 **说明** 
@@ -43,4 +43,4 @@ content_hash: sha256:56d5ce23119c2db51de7c8dc16a24bda351beb13a1e64018769627b399c
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/I_f90jHLQPSr4v8EzQYdWQ/zh-cn_image_0000002834467613.png?HW-CC-KV=V1&HW-CC-Date=20261215T150024Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9704F66CF89C3FBB12D226CEB17BD2FA7398BC444C71B161378ED66C65741AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/UmNt1EYkTTiarXXTSGLG3Q/zh-cn_image_0000002810526382.png?HW-CC-KV=V1&HW-CC-Date=20261218T233111Z&HW-CC-Expire=31536000000&HW-CC-Sign=9253DE840AE0E2A82812F7CB1F3F31CCB1BCE0E2B6C6F0B4DA08B03BA6FDBA91)

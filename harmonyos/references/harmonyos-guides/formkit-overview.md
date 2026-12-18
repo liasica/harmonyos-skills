@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/formkit-overv
 title: Form Kit简介
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > Form Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:15+08:00
+scraped_at: 2026-12-19T07:27:29+08:00
 doc_updated_at: 2026-09-04
-content_hash: sha256:b9d6387e94cebe64384bc8b65a06daa4291c7f9a23d7d47597e4d683178acf8c
+content_hash: sha256:5b19b1754338e463af84dd7ef957407dbab664e3bdfa96b72f52b5899887fe21
 ---
 
 Form Kit（卡片开发服务）提供了一种在桌面、锁屏等系统应用上嵌入显示应用信息的开发框架和API，可以将应用内用户关注的重要信息或常用操作抽取到服务卡片（简称“卡片”）上，通过将卡片添加到桌面、锁屏等系统应用上，以达到信息展示、服务直达的便捷体验效果。后续统一使用英文名“Form Kit”进行表述。
@@ -23,13 +23,13 @@ Form Kit（卡片开发服务）提供了一种在桌面、锁屏等系统应用
 
 **图1** 卡片常见使用步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/I-y4oX9cSRK4Xips3-0S-g/zh-cn_image_0000002834385299.png?HW-CC-KV=V1&HW-CC-Date=20261215T145715Z&HW-CC-Expire=31536000000&HW-CC-Sign=56940F717DB29DED47DE2547A550B980FB36F97F394B61D9F8230441B46C96A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/EZiRl2K2SQCwNSnk-XRejQ/zh-cn_image_0000002810364086.png?HW-CC-KV=V1&HW-CC-Date=20261218T232729Z&HW-CC-Expire=31536000000&HW-CC-Sign=51ABED383D527C296C86C043D7D3B9A7062CD75A84AC171A5BB6D91F3D45605E)
 
 ## 服务卡片架构
 
 **图2** 服务卡片架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ZwLSdoSdQfSXwgWvec353Q/zh-cn_image_0000002805985610.png?HW-CC-KV=V1&HW-CC-Date=20261215T145715Z&HW-CC-Expire=31536000000&HW-CC-Sign=87B52793F0994E46A14BF0EE75C60BC5F8FF56A50CB026A266D07D23EA699DBA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/4NXiOvf9QtOih2KZGdw75Q/zh-cn_image_0000002838523983.png?HW-CC-KV=V1&HW-CC-Date=20261218T232729Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6B7B649D2292A8D8A49D256228BBDC1CBFEFBC88A56A650509D4C5DB5061B20)
 
 **卡片场景中涉及到的基本概念**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/permissions-f
 title: 开放权限（用户授权）
 breadcrumb: 指南 > 系统 > 安全 > 程序访问控制 > 应用权限管控 > 应用权限列表 > 开放权限（用户授权）
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:23+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:35fa7a2863a810ed093ee1733a0438b044234dbfedeb8ea4058f3e96fa71872e
+scraped_at: 2026-12-19T07:27:34+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c33749cafd0b176bc8d8ab2875d798e34ca5e8a8e1328dc643658ec07f125891
 ---
 
 此列表内所有权限均为用户授权（user\_grant）的开放权限，面向所有应用开放。
@@ -67,9 +67,11 @@ content_hash: sha256:35fa7a2863a810ed093ee1733a0438b044234dbfedeb8ea4058f3e96fa7
 
 **授权方式**：用户授权（user\_grant）
 
-**支持设备**：Phone | PC/2in1 | Tablet | TV | Wearable
+**支持设备**：Phone | PC/2in1 | Tablet | TV | Wearable | Car
 
 **起始版本**：7
+
+**变更信息**：从API版本26.0.1开始，增加支持在设备类型Car上申请。
 
 ## ohos.permission.CAMERA
 
@@ -174,9 +176,11 @@ content_hash: sha256:35fa7a2863a810ed093ee1733a0438b044234dbfedeb8ea4058f3e96fa7
 
 **授权方式**：用户授权（user\_grant）
 
-**支持设备**：Phone | PC/2in1 | Tablet | TV | Wearable
+**支持设备**：Phone | PC/2in1 | Tablet | TV | Wearable | Car
 
 **起始版本**：7
+
+**变更信息**：从API版本26.0.1开始，增加支持在设备类型Car上申请。
 
 ## ohos.permission.ACCESS\_NEARLINK
 

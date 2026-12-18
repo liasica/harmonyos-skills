@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/enterprisespa
 title: 企业账号认证
 breadcrumb: 指南 > 应用服务 > Enterprise Space Kit（企业数字空间服务） > 空间管理 > 企业账号认证
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:48:16+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-19T07:28:34+08:00
+doc_updated_at: 2026-12-18
 content_hash: sha256:dc7a7ba74b5bc8c2cc1ff1790c1650dd0a028e4f871bdeeefe2f25735cf1a4f3
 ---
 

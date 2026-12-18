@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-basic
 title: 矩阵计算
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > AscendC昇腾到麒麟兼容性迁移指南 > Ascend910B/Ascend910C到KirinX90/Kirin9030迁移指导 > 基础API迁移指导 > 矩阵计算
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:27+08:00
+scraped_at: 2026-12-19T07:28:58+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:5dc79fb4b2dfb2a912e8b36785bb5327be323327d999f7705a1b712183eb6355
+content_hash: sha256:23262ddba4b247b3d7a01134ef114052ccf1a437f9dcf58b6303143eaae1e5ba
 ---
 
 KirinX90/Kirin9030处理器不支持结构化稀疏功能，并且Mmad左矩阵分形结构在Kirin9030有差异。
@@ -19,7 +19,7 @@ KirinX90/Kirin9030处理器不支持结构化稀疏功能，并且Mmad左矩阵�
 
 Mmad左矩阵分形格式变换修改适配方案：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/w3JZGGxdSciGYWi8_ppCKw/zh-cn_image_0000002805986820.png?HW-CC-KV=V1&HW-CC-Date=20261215T145827Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C3E3B9C982530A2978A8446A3C919BBAF01EF2FB08766FDEE53CA397DB15509)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/JD6AtUclRmqYaphoskmJ1w/zh-cn_image_0000002838525187.png?HW-CC-KV=V1&HW-CC-Date=20261218T232858Z&HW-CC-Expire=31536000000&HW-CC-Sign=968C88C82DFB372515285F5FC2C1E217FDD3406C438E0FBD6C52A051F4A022C5)
 
 ```cpp
 // 示例代码

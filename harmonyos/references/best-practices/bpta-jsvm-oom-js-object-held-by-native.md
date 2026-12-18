@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-jsvm-oom-j
 title: JS对象被Native持有导致内存泄漏故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > JSVM OOM故障模式说明 > JS对象被Native持有导致内存泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-12-16T17:15:28+08:00
+scraped_at: 2026-12-19T07:35:40+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:a21064e833d5fa727d904588d007f5e254c348405f7e5f922473276f66e7f18b
+content_hash: sha256:9ce41ab03fbf49d134cbebeef500b3f8e244966640f8dc12769e00fbdbc56961
 ---
 
 JSVM-API允许开发者通过创建引用、作用域等方式管理JS对象的生命周期，应合理使用这些接口，避免应用运行过程中产生过大的内存峰值。本文列举了五种JSVM-API错误使用的场景，分析JS对象被Native侧引用导致内存未及时释放的问题，并通过堆快照文件展示这些场景的堆内存特征。
@@ -128,15 +128,15 @@ static napi_value RunTestJsvmReference([[maybe_unused]] napi_env env, [[maybe_un
 
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/xEToeseeSH6MoRETW8il6g/zh-cn_image_0000002807782888.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=002A33EBE6D5B14DB0F0A8668E07E8267F166D7644FBCC50457F8AB79BD54A0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/igrj6CEoQEiXE71nfZHI7w/zh-cn_image_0000002838551785.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=82D6CD85C236CA5522807A44E73474428450AA54F6F820AD7EA5162E40FFB512)
 
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见68%的内存分布在Array对象中，Array中包含大量字符串元素，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/GxcF6PqXRQa444_YivrFuA/zh-cn_image_0000002835662889.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=68D13AA3F5B58BCD451DA41E270107A67EAB8DC10209DA3079EE496525BCAD69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/i8VlJrM-SrCMnyzDRuHO5Q/zh-cn_image_0000002838671799.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB3DC909099BABBEF1D5180823BABA70E9532B5DB887554DBD54E0B27042582D)
 
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/46a-XV4RQeiiYlJwu4xHog/zh-cn_image_0000002835942891.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A7010F3095AD2D2ED2646D812FEEF033DD06EC4F2DE96756F8340821902242F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/xZCnuPeLTxe-g-JRhRRejQ/zh-cn_image_0000002838671801.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=29F38445018DA04AD9622CA6505825D2CA611443D6AD59A788DC569F8868E951)
 
 可见大量内存被Global handles引用，这是Native侧对JS对象的引用。
 
@@ -236,15 +236,15 @@ HeapMgmtTest()函数封装了OH\_JSVM\_TakeHeapSnapshot()的调用细节。在�
 
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/u8T3lv3NRj6-NRoWxpRX0A/zh-cn_image_0000002807782888.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CCA1139F364A412AC50CBAA6441D1BC1B49449F8FFF0DAB1EED76FA9E2DEBEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/zXIr9h-dR7STbKQIkp0UTg/zh-cn_image_0000002838551785.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=89E6B33B063FEC4A688F5DAF4C7EFC192CD4D6191D8FAFE0DE02D38A476AAD8E)
 
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见68%的内存分布在Array对象中，Array中包含大量的字符串元素，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/j-UWno27TgKbbizXHoVyDg/zh-cn_image_0000002807502898.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=970516A62B6A00EE7785989049C295039B71E27E84CAFD79657C609DD34335CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/tou_tGh6RRGg2IS59wElIw/zh-cn_image_0000002810391858.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=01919DF7C93C8AD1EE5D84CD27922D92FBB0F3452DDD8AE456B624D68E079F0D)
 
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/BFunJfDyRqGUxXCyT0j-hQ/zh-cn_image_0000002807782890.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=B98D69FDE178CE0909C3F663626D3CF8FEAA3C3E6221C1FBAF19AB6F2F9E5D87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/UBE9NKzgSsynS1o7099PUQ/zh-cn_image_0000002810551858.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C23A374B9FB9480EDC4F97F16AC6FA545673F5D287D2E1529AB662D090FB588)
 
 可见大量内存被Global handles引用，通常情况下这是Native侧对JS对象的引用。
 
@@ -333,15 +333,15 @@ HeapMgmtTest()函数封装了OH\_JSVM\_TakeHeapSnapshot()的调用细节。在�
 
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/awUOTtX8TF2yp_PVitQqxQ/zh-cn_image_0000002807782888.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=21F027C8BC51EAB1FDC18132AC5C5046E756E3A75C500F86C9DCA4A94F6468E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/wPOzkzZFQUuixZ_u_m84fw/zh-cn_image_0000002838551785.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=86B0F00B4C990A44D8FDEBF503F9A604C69B22F18AEFE50465CEAA835646ED49)
 
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见66%的内存分布在(string)类对象中，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/5LP1mT8MRLuUJWOPUtq95w/zh-cn_image_0000002835662891.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DC0F30F2630E9026B2D3BC238334D7EB4ED1B1BCD6DE1EF96294A487F6D6C5F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/GlAhjzSxRZaNGhindkrKLw/zh-cn_image_0000002810551860.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=75FCDF7269CDAC8E71FBFFE5F337D6B0B8AEFB4B51BE0F89FCB31A8256100A0D)
 
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直到无法进一步拆解，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/RtH3ELbgR0Sl0mlszbHNAg/zh-cn_image_0000002835942893.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=6022D57FF102F9D81D59C70BC3C558953CE804CCA1F64859360B315DED86FA80)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/1kNkohGESRyj4G7r0z5m7g/zh-cn_image_0000002838671795.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=33200F422E38162EA79849F6036BA1C8E2FA3A7DD6DC7350679093064F464EA1)
 
 可见大部分内存被Handle scopes引用，这是创建在作用域内的JS对象。
 
@@ -431,15 +431,15 @@ HeapMgmtTest()函数封装了OH\_JSVM\_TakeHeapSnapshot()的调用细节。在�
 
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/G0vsZAEFQW6xC87XKsPlmw/zh-cn_image_0000002807782888.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=7408BFB556A6FCFFE32531EAE139BE4F6542C238F00A4B3D254430ECE6919A78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/XwNlsC84T5SEvJXR-EKajQ/zh-cn_image_0000002838551785.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=8418939ED0EAF801FB0D56C8AADA09B19791F74A53B222D2ECD110AD966A9D70)
 
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见66%的内存分布在(string)类对象中，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/AClf786xTdChRwDqvIJKoA/zh-cn_image_0000002807502900.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=34AFF75392F0CF0C7490C915B86C470FB860CAD229472B29BB303D747ED269AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/HgY283hZTxaOjzwrZ6AEiA/zh-cn_image_0000002810391852.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0B830F9748F3C293C6635DC71F9D4EF06B2DD1296968E26F86A523DA043747D)
 
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/GTRlzPzsQYaM7pX0pfgU_Q/zh-cn_image_0000002807782892.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E81A3AE038A0D2B1B8060967BD2D337F61DA548E5C97703283619CCF24633D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/cZZ2y1uNTjuzVcaDd2m08g/zh-cn_image_0000002838671793.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A6C004FC6FA3685386B6A4169FC66F6A09EDA88381B1441D62F20785E26F3A0)
 
 可见大量内存被Handle scopes引用，这些是创建在作用域内的JS对象。
 
@@ -525,15 +525,15 @@ HeapMgmtTest()函数封装了OH\_JSVM\_TakeHeapSnapshot()的调用细节。在OH
 
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/89O5ZpBmTMqMRxSKnIUTIg/zh-cn_image_0000002807782888.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=718BD5315C22F83DFAE7A2E4B7EF2A4B6F3FBCC3BBAABED3B933337B9097F40F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/Cvx8FbkbQhiX6Lki7-X_3Q/zh-cn_image_0000002838551785.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D23B57F02B0071308CA7AB4AFDE0AE3CCBDA794F2E931C402E6A0F99784695D)
 
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见100%的内存分布在global\_object中，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/eLLJR8iDReyfp3k2Xn9_Wg/zh-cn_image_0000002835662893.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=B074B57F2D2D1E12C0B072EF127E4C1D7ED8FBB93ADA0DFFB98B868B16EEC6E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/gpcC03gORZayF6I7RMFHgg/zh-cn_image_0000002838551787.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=94A2D076B2BAC894BADD74BA6C9ACA98909A3DE300AA360FD67F15369154EE50)
 
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/bxVH0t8oQ7KUcxTQU3_Szg/zh-cn_image_0000002835942895.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CFCF4A3CE9B9C5DF563039CC4178C4042DBF2D7B35E4CA05CE0BC67E09B95F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/ERUIRP1WTmCVReyA8a5uag/zh-cn_image_0000002810391848.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=33BBB7C137826F0958504EA0411E9B27291D0B0299FF6C53E451D39C94254760)
 
 可见大量内存被global\_object引用，内存占用集中在全局对象。
 

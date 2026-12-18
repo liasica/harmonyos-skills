@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-performanc
 title: 开发态性能检测
 breadcrumb: 最佳实践 > 性能 > 性能检测 > 开发态性能检测
 category: best-practices
-scraped_at: 2026-12-16T17:15:22+08:00
+scraped_at: 2026-12-19T07:35:32+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:275a2de3d033e50d253d455262b28e4e6663f173c8059bc041b85b615fd2816f
+content_hash: sha256:b7b2fa33eee523245baa59ec091c34a239c922b87f5825e93cdc64a0055f79ac
 ---
 
 ## 简介
@@ -18,7 +18,7 @@ content_hash: sha256:275a2de3d033e50d253d455262b28e4e6663f173c8059bc041b85b615fd
 
 本文将介绍调优的方法和常用工具，帮助开发者更好地分析和解决应用程序中的性能问题，提升用户体验，实现应用程序的高效稳定运行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/VXGibfT8QNGc2WwkSqUSCQ/zh-cn_image_0000002835942555.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=D57A41157B53C96910C57098FF030E6BDC8E6CC6814CB7E08B34AA869CCFB415)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/riElqMFcTCu5p1yPyyKRxg/zh-cn_image_0000002838671517.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4D2E9817443CA5B00A231813D226DC83CF33C411F5F1811805C73B1B7278DF8)
 
 性能调优贯穿于HarmonyOS应用开发的整个生命周期中，开发前有性能最佳实践和指南等赋能套件让开发者快速上手学习，开发过程中有性能工具开发套件覆盖应用开发各阶段，应用开发完成上架后有专业的性能测试工具检查测试应用性能指标。目前DevEco Studio主要集成了四种性能工具，在不同的开发阶段各有侧重，主要分为性能问题检测类工具和性能问题分析类工具。本文重点介绍使用**性能问题检测类工具**来检测应用性能问题。
 
@@ -34,7 +34,7 @@ content_hash: sha256:275a2de3d033e50d253d455262b28e4e6663f173c8059bc041b85b615fd
 
 在已打开的代码编辑器窗口单击右键点击Code Linter，或在工程管理窗口中鼠标选中单个或多个工程文件/目录，右键选择Code Linter > Full Linter执行代码全量检查。如图所示输入@performance，过滤性能检查结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/8SNy3JKXSEyOHGEE_zMgnQ/zh-cn_image_0000002807502562.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F0A0ED303ADCBC55C1A5933989D78674D7AD119173551ED6C178C625BA8AA35)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/zdoq3Gz_RYCJUw_fjkC0cA/zh-cn_image_0000002838551517.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F9BB5FE9C37843132D1A5B436512E5682DDA3AF022F08CEA5D76769C32FA314)
 
 详细使用指导见：
 
@@ -73,29 +73,29 @@ content_hash: sha256:275a2de3d033e50d253d455262b28e4e6663f173c8059bc041b85b615fd
 
 4、将编译模式Build Mode设置为release。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/5S08vIcoSS2yVkIqc7MVeA/zh-cn_image_0000002807782554.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=43555FC5A6EF59448426E355B1D218C5604C7FD086D2DE339ADDBF4A7590A37A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/wP_57D3-QpGlckV-B9SRuQ/zh-cn_image_0000002810391594.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=321CB0A2A18240679B55B4C5F512A8752EC558D676F33D1FD1D461DB2DA43E78)
 
 1. 点击菜单栏Tools，选择AppAnalyzer进入AppAnalyzer页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/GoeZCsimShG_h5Ssdr-WKQ/zh-cn_image_0000002835662555.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D1B7205D9F6AFB3077F3A89A43AC42456A0170F57C6207DA305DF5BFD3C1D59)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/JJof6_g9TjOwB7y64sfyAQ/zh-cn_image_0000002838551513.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DC0E9FC6D72B3FDA1445778CE09E726BAD40749B7298C57A0A4C8D8FABF65B2)
 2. 在AppAnalyzer页面，默认选择场景化体检。以页面间转场场景为例，点击“手动性能页面间转场体检”即可进入体检界面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/r70LfCsQRrCIuDsA8IcPjw/zh-cn_image_0000002835942557.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3629FD8AF5733997C2C3D86BCD5FF274FCB9756E9243E8C40D6D73EE29499F7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/vvBwSN0WRPa8Ro5r4w-ltg/zh-cn_image_0000002838551523.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FFC08BED5E1E88F352CCDCFFB938327E24424FC2C94FDDCF07E561E425BCE54)
 3. 在准备体检时，开发者需要保持手机解锁状态，待被检测应用自动安装并运行后，即表示准备完成。然后操作手机至检测页面，点击开始按钮开始体检。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/xjdFOkHOTPGCyDC6hCMvcA/zh-cn_image_0000002807502564.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8802CBE93097B1C6F81EAA69A1DF6D0FA5B65315C6D2197C263D277BF7FF082)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/BL-6IRPJRlWR8qmYzPRxTg/zh-cn_image_0000002810391586.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=24763979761503461461D81E900075F642578C4433D2CF4FB6E6700CAAAF4654)
 4. 等待界面出现“体检中，请操作手机”时，开始操作手机，等待体检工具录制和分析。操作完成后，可以点击结束按钮结束体检。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/cDMD9ajmQtyNBphTCzFO1g/zh-cn_image_0000002807782556.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=3148793803E62CB7D59AE8F304AD0F2EE6808BBAF9A3BD9191F737687D1EB556)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/y5zzCfmTS-ycRvUPunCQQw/zh-cn_image_0000002838551519.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE90EBF1B867DD5DDBCBDF2C46C405506B30C045E5D56A85302FA0082E3F9345)
 5. 等待体检工具生成报告。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/UmLQwYwpQ-m6WSmmKV_5lg/zh-cn_image_0000002835662557.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=22E1381418D714483A3C9CDA8525C61963533756F5655DB22F33937B6144D0E1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/GYaDX9HAR6iMkWIAGIWmXA/zh-cn_image_0000002838671527.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A56EB85C6C6F2A40E4C887A5399D1D65B0591FB4EAE2A44831B345E7A11C7D3)
 6. 查看检测结果报告，点击展开检测报告中的“页面间转场”，如果体检不为满分100，点击展开体检检测结果，若显示诊断异常（如下图中出现黄色、红色警告），则表示存在页面间转场的性能问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/AhMYBBTiR4e0N7-ymPNy0Q/zh-cn_image_0000002835942559.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=04C8D59FCDC1FA05E716FA24B141DFA7912979FA46E3A1C57E0DC6FBDC555BF5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/PHC7LR70QbSy8ziKyHFwhQ/zh-cn_image_0000002810391592.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB50A4AE47A8595C344F747B3D4B29FDE8743AB9436A81BE7A120C01058CAF6C)
 7. 检测存在故障时，开发者可通过点击“可能故障原因”，查看详细测试结果及优化建议。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/-SYR5GOwTEKAxKyiha4-Yg/zh-cn_image_0000002807502566.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AE2593968BCD23C0B9026A16018142FCB30725DF2CF965271B285B321B549AA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/kMhxrK-yRtOmsLR2Q9ogyg/zh-cn_image_0000002810391596.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6F146CE3402868B564DDE116002AFBCDE9667398BC1D69A76ECA9EBD0156870)
 
 详细使用指导见：
 
@@ -111,7 +111,7 @@ content_hash: sha256:275a2de3d033e50d253d455262b28e4e6663f173c8059bc041b85b615fd
 
 **图1** Testing测试报告导入体检工具分析流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/FHpNuPKLR5CDy0NpyLw6uQ/zh-cn_image_0000002807782558.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=39029A1C73DBC9BC2941C3A3783ADC4624365FCEF958DC4E6B7124F83164CEDC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/lxh1j7UnQ4ai08MmsmUa9A/zh-cn_image_0000002810391590.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1D735AAE11DCE53D6CA2FCC7CFF8F1CB69A8D0AA032DD83E2E861009BB306F7)
 
 Testing测试报告导入体检工具分析的过程主要包括以下步骤。
 
@@ -119,32 +119,32 @@ Testing测试报告导入体检工具分析的过程主要包括以下步骤。
 
    使用DevEco Testing进行场景化性能测试，支持编写测试脚本和自定义测试场景对应用性能进行评估。具体使用方法和指导请见：[场景化性能测试](../harmonyos-guides-V13/perf-testing-V13.md#section12324184817324)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/jxM4Fr0hRp2OJKOy1NCNcA/zh-cn_image_0000002835662559.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4A61BB9C884027779536E20A7A4AC9D90213A6F60E26727E0C8CA104CD4CCDA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/TQu7PoPFQ5qWjn95wDFF2w/zh-cn_image_0000002810391584.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=C76186DCCCAE26A5A95C3B8C84571BDBDD9E97F8E0DD82EE794FE1DF7BDFA025)
 
    **查看测试结果**
 
    根据DevEco Testing检测结果，查看是否存在页面间转场等场景不达标的问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/Y0C-x22QRImLZYnCTiMjuw/zh-cn_image_0000002835942561.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=08D9C8AB6F16CDB131F3DE87D6370E5A5081C5C8EAD021C49CE81AE97BC17966)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/7JHWqJbKQYK5aS6kxKefzA/zh-cn_image_0000002810551588.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=1664BB5DB6F7441A501081596F54816CE16AF9EE97BD8E8AF23727C36BC3AEE2)
 
    **获取测试报告**
 
    点击导出IDE体检文件按钮，跳转至报告文件本地路径，获取DevEco Testing体检测试报告。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/0PyJFr3yRseDOrRe9l5feQ/zh-cn_image_0000002807502568.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DA686CC8AA84A823015BA8E7DE96D48E18C07E9AC86E59B7C2C69ACC01CDB0C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/n_et3zB0RNCcvuaZTlJfAg/zh-cn_image_0000002838551521.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CF719C08C81B4388E06B0D4815549AEA7117BF6FFE7D85391AF847EA34AA427)
 2. **体检报告导入AppAnalyzer**
 
    通过DevEco Testing发现问题后，为深入分析问题，可将获取的体检报告导入体检工具AppAnalyzer进行具体定位和优化。打开DevEco Studio，点击AppAnalyzer图标进入AppAnalyzer页面，随后点击“体检历史”按钮，跳转至历史记录页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/M9XysyoBQTCFOy5WUcFJMw/zh-cn_image_0000002807782560.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2B982C543FC41A6BD01FA8571C812F21A199CCCB95D61E8AF1109E427D8F739)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/2bdHXIH4SbejAIHPdsbecQ/zh-cn_image_0000002838551511.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=6459089E9264F30D7A89787B35674F78A2A91FA3869F421C1D422E436C9AD17C)
 
    点击“导入报告”，即可将Testing测试诊断出的体检文件导入体检工具进行解析。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/8oWGyCmKRR-WU20Bvglpgg/zh-cn_image_0000002835662561.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B958FCC9BAD182C1A885262E24896F512D6349BD5EFC99389EA9A58CE2CDA90)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/GSuOsPVCSf6D25HM0GduLQ/zh-cn_image_0000002838671519.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DFE6DCACE67D22D335B453B5AF0868502012FB1AB473B7C5E3F51581A5721E3)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/CuUtlHTrTieWQx56-57vKQ/zh-cn_image_0000002835942563.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EC1F9BC94C090797262A7C2E41718B48A8F3F097197D74DAEBAE3288CE50595)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Pw9Vu6nKQ_2mfo4ZT7fMOA/zh-cn_image_0000002810551586.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB3A1A84F847DC99CFD18F897877CAF67ACA47CA53D8EDB1ED0DAB34514ACAFD)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/4WHsMkkOTr6DzKIaNNKnAw/zh-cn_image_0000002807502570.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E6998F23639F67948D9C18F84D6943E5F5BBD8BFDBEFB3E01E93EFA9EA7CD4F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/kxIJU01WS0CANIf4TEKnwA/zh-cn_image_0000002838671521.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=98AF865A309A20D9F716D80FBEA0D8FD16C2D1CEDF113C0002A09FE6FA792FC3)
 
    **说明** 
 

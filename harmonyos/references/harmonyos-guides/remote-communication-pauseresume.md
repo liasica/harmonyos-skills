@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/remote-commun
 title: 实现请求暂停、恢复与断点续传
 breadcrumb: 指南 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > 使用HTTP协议进行网络通信 > 文件上传下载 > 实现请求暂停、恢复与断点续传
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:38+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:25ef9317b47d0ac7bea740e43f9867a649ebbf9e2dcdd428ad27565385de0144
+scraped_at: 2026-12-19T07:27:51+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:51fae4bd679f7d1bc4505af60d4718cfa6936eafaa5363972b71920b10abcdd6
 ---
 
 ## 约束与限制
@@ -27,7 +27,7 @@ Remote Communication Kit提供完善的功能支持，包括请求的暂停和�
    import { util } from '@kit.ArkTS';
    import { BusinessError } from '@kit.BasicServicesKit';
    ```
-2. 定义调试信息接口、调试信息源类型以及调试信息序列化函数，用于将调试信息序列化为StringifiedDebugInfo数组。函数首先根据infoSource的类型获取调试信息，然后使用TextDecoder将调试信息的data字段解码为字符串，并返回一个包含解码后的调试信息的数组。
+2. 定义调试信息接口、调试信息源类型以及调试信息序列化函数，用于将调试信息序列化为StringFeildDebugInfo数组。函数首先根据infoSource的类型获取调试信息，然后使用TextDecoder将调试信息的data字段解码为字符串，并返回一个包含解码后的调试信息的数组。
 
    ```typescript
    // 定义请求的URL（请根据实际需求调整）

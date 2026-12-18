@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-specifi
 title: 使用ImageSource获取专有元数据
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(ArkTS) > 图片元数据处理 > 使用ImageSource获取专有元数据
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:23+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:6acbe3b94039322ee015942cc1e54db4b15129cb964619ccca228690edd794ad
+scraped_at: 2026-12-19T07:28:15+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2925d6b884ea42b0bd2d8a11cca3cd3ace3f6208c88ac830f6d8b3ac832be2ab
 ---
 
 从API version 23开始，ImageSource陆续支持获取GIF、HEIFS、DNG、WebP、PNG、JFIF、TIFF、AVIS多种图像格式的专有元数据。
@@ -38,7 +38,7 @@ HeifsMetadata自API version 23起可用，其中heifsCanvasWidth、heifsCanvasHe
 
 ## 开发步骤
 
-获取图片专有元数据相关API的详细介绍请参见[ImageSource](../harmonyos-references/arkts-apis-image-imagesource.md)和[Metadata](../harmonyos-references/arkts-apis-image-metadata.md)。
+获取图片专有元数据相关API的详细介绍请参见[ImageSource](../harmonyos-references/arkts-apis-image-imagesource.md)和[ImageMetadata](../harmonyos-references/arkts-apis-image-i.md#imagemetadata23)。
 
 1. 全局导入Image模块，根据实际需求导入对应的Kit模块。
 

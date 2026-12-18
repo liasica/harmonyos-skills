@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-get-r
 title: 通过华为账号一键登录获取用户风险等级
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 获取华为账号用户信息 > 获取风险等级 > 通过华为账号一键登录获取用户风险等级
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:02+08:00
+scraped_at: 2026-12-19T07:28:27+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:6aea0e539a83aa513165a9ec29fdbb34a496cc04be7012738c76453bd702dc50
+content_hash: sha256:0f9fbe906070cdc63995b3ff71e2f680a061e415f1f069231f25bb6cfe43afb6
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:6aea0e539a83aa513165a9ec29fdbb34a496cc04be7012738c76453bd70
 
 **图1** 华为账号一键登录（用户首次登录应用）获取华为账号风险等级流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/am8Be4A9TjKolJxaErSSvA/zh-cn_image_0000002834385947.png?HW-CC-KV=V1&HW-CC-Date=20261215T145801Z&HW-CC-Expire=31536000000&HW-CC-Sign=B840DC1917422D743D6C47C6BDA7340FB5F3AB43CCA2561124C49CFBA52EFFC0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/vwUVnoxFSyqxHvob8fFF9Q/zh-cn_image_0000002810364728.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8878C67455E3A58AF21551CC638183900C5D5A62D4D7198AA6E2ACCB64992A1)
 
 1. 参考[华为账号一键登录业务流程](account-phone-unionid-login.md#业务流程)，确保系统账号已登录，匿名手机号获取成功，且用户首次使用华为账号登录应用。（如用户非首次使用华为账号登录，可通过[华为账号其他方式登录获取用户风险等级](account-get-risklevel-on-demand-acquisition.md)来查询华为账号的风险等级）
 2. 调用[LoginWithHuaweiIDButton](../harmonyos-references/account-api-huawei-id-button.md#loginwithhuaweiidbutton)组件，在[LoginWithHuaweiIDButtonParams](../harmonyos-references/account-api-component-manager.md#loginwithhuaweiidbuttonparams)参数中设置风险等级字段标识riskLevel，拉起应用登录页。

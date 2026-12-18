@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-l
 title: "@ohos.util.LinkedList (线性容器LinkedList)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util.LinkedList (线性容器LinkedList)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:10+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:282d68e8d9389cf922092ab9d3f9888376de467275b86a76831c688bf4253ad5
+scraped_at: 2026-12-19T07:30:20+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:df76ca742dd27c907d0558e1d372ba34901bfe51366221722fc9233430312ae6
 ---
 
 LinkedList底层通过双向链表实现，每个节点都包含对前一个元素和后一个元素的引用。查询元素时，可以从头或从尾部遍历，插入和删除效率高，查询效率低。LinkedList允许元素为null。
@@ -26,9 +26,8 @@ LinkedList和[ArrayList](js-apis-arraylist.md)相比，LinkedList插入数据效
 
 **说明** 
 
-本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
+* 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
 
 ## 导入模块
 

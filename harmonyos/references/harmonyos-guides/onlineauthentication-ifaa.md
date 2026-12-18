@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/onlineauthent
 title: IFAA免密认证
 breadcrumb: 指南 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > 免密认证 > IFAA免密认证
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:26+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:ac4a6094bb89ad8cf82a7ea48dfbdc75fd3e1336551b742a1751258f18e78af1
+scraped_at: 2026-12-19T07:27:43+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:45a003d22dc25f49367ffd83fe2867cf6fee3f1950355c0fd13836ba53dac5ac
 ---
 
 ## 场景介绍
@@ -39,7 +39,7 @@ content_hash: sha256:ac4a6094bb89ad8cf82a7ea48dfbdc75fd3e1336551b742a1751258f18e
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/L0EqXCJdTNmNH6T-VwI1Rg/zh-cn_image_0000002805985784.png?HW-CC-KV=V1&HW-CC-Date=20261215T145726Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B4F7846D5E6C4B65C92838725CD3E0AEE34E261DC4B275802BC8792C27DD534)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Knfs5UsERZKyF3bXhSM7vg/zh-cn_image_0000002838524157.png?HW-CC-KV=V1&HW-CC-Date=20261218T232743Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB9DB38FDF316D9BF3BDB42BDADED5B1B660C5469ECC0699615D5307D4F776B8)
 
 **注册流程说明：**
 

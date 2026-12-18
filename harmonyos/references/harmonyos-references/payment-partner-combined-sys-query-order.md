@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 通过combinedSysTransOrderNo查询订单信息
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 合单支付（仅支持平台类商户） > 查询合单支付订单 > 通过combinedSysTransOrderNo查询订单信息
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:08+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:c6ebace4e9ca5dc0d3bc48c3c94ba8c6082b4900e3f3f29b201e2fef4e91f6b9
+scraped_at: 2026-12-19T07:34:59+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6bcca39b6de2c685028b23e4646e1cacb48d469eaf0b2cebf69a8f66477b9021
 ---
 
 ## 功能介绍
@@ -48,7 +48,7 @@ resultCode返回“000000”表示查询支付订单成功，不代表支付订�
 
 请求示例
 
-```json
+```http
 GET /api/v2/partner/combined/transactions/orders/{combinedSysTransOrderNo} HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth:
@@ -82,7 +82,7 @@ PayMercAuth:
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

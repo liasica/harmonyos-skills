@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-swiper_hig
 title: Swiper组件加载丢帧优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 界面渲染性能优化 > Swiper组件加载丢帧优化
 category: best-practices
-scraped_at: 2026-12-16T17:15:23+08:00
+scraped_at: 2026-12-19T07:35:34+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:536630fb237dbd3b5feca06d30a68cab8585901ca34896343328516c9f04c74b
+content_hash: sha256:5e83e35fc1057b18169980d624cd248e03d6df914692cf7ad8abcf8405da0843
 ---
 
 ## 概述
@@ -325,19 +325,19 @@ Swiper() {
 
 **图1** 没有提前加载数据的打点信息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/7-MMvJjOQaCa4tx4n_jclA/zh-cn_image_0000002835942505.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=810501F4B7263B9FFB4E189F1AE7A2206B1E790E537E904C70E2D43FD480CA92)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/DX9SGotxR5aN36a4_3lpEQ/zh-cn_image_0000002810551334.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=D77FA6A1B84875F4CDB5425503D095080EDE0641BB90295A56194A721ADF22DB)
 
 如图2所示，采用onAnimationStart回调提前加载数据，通过自定义打点标签“H:preLoadData”，可以看出SwiperItem节点的构建耗时2ms左右。
 
 **图2** 使用了提前加载数据的打点信息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/UezUwSEwRCWH0YoOvCKbzQ/zh-cn_image_0000002807502512.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=31C7E9ADC56AE387DDD99D1F89E73BC2463DD5B63776C7382AAD9C0CF8BAB01E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/FzUhvCRtRd2-Fuctz9FmYA/zh-cn_image_0000002838671267.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB002C5820E3156776BBC2CE762F25479B35E12BD667C9CB090A2D7E5F31305E)
 
 观察“H:noPreLoadData”时间段的详细trace图，可以发现预加载构建SwiperItem时，aboutToAppear生命周期回调加载图片资源占用48毫秒。
 
 **图3** “H:noPreLoadData”时间段的trace详细信息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/mLyni89oQ96aryMRBVeNnw/zh-cn_image_0000002807782504.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=975DF1BC18A242B293288C9956FAAE16991AB9CE0EE860E7EF882305FCCD4382)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Y2lZGfpCTmGY08m-AtcUvw/zh-cn_image_0000002838671265.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=48BF38B0E784D77A58EBC11260EB311740E811D97E030477AEFA4C42364F4F66)
 
 使用onAnimationStart回调接口提前加载后续范围内子组件所需资源，能够减少cachedCount范围内子组件节点的加载时间。
 

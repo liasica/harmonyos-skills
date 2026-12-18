@@ -3,20 +3,20 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-
 title: 为通知添加行为意图
 breadcrumb: 指南 > 应用服务 > Notification Kit（用户通知服务） > 发布通知 > 为通知添加行为意图
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:16+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:d3556e4e56702f56447c6081ba86dcd2411d120193888eb6541622f9c0e2ffa3
+scraped_at: 2026-12-19T07:28:45+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:5b1b21706925a6283a54bf4cd56646b82cb65db6015bb81d7e22d04fa881cb48
 ---
 
 应用向Ability Kit申请[WantAgent](../harmonyos-references/js-apis-app-ability-wantagent.md)，并将WantAgent封装至通知中。当发布通知时，用户便可以通过点击通知栏中的消息或按钮，拉起目标应用组件或发布公共事件。
 
 携带了actionButtons的通知示意图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/7DcXDSYbSl6Y2X_cerRcDA/zh-cn_image_0000002806146510.png?HW-CC-KV=V1&HW-CC-Date=20261215T145816Z&HW-CC-Expire=31536000000&HW-CC-Sign=4880799526E1C24842371D75CCDA128666A8B994D515AB2182B003D5543648D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/BTzBcSYZTTKys8covdtSEw/zh-cn_image_0000002838484977.png?HW-CC-KV=V1&HW-CC-Date=20261218T232844Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B96A49F87B78BD715AB788DCDEAC1AC8B95029C5453DA4DEEB8C1EC282059B7)
 
 ## 运行机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/q-E6Xo9pSt26lvjFwgt0Ag/zh-cn_image_0000002834386269.png?HW-CC-KV=V1&HW-CC-Date=20261215T145816Z&HW-CC-Expire=31536000000&HW-CC-Sign=E94A63818B773972BCA92C8E99B0F41D27BAFB2102AE06EF84F03D75F77FF287)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/8mn6wgeyTtScmVDcWOQBGQ/zh-cn_image_0000002810365050.png?HW-CC-KV=V1&HW-CC-Date=20261218T232844Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABACE27959E421BF2DAC2257BB10DA4115767A785A0F28C21CD7541AE8FA6314)
 
 ## 接口说明
 
@@ -95,7 +95,6 @@ content_hash: sha256:d3556e4e56702f56447c6081ba86dcd2411d120193888eb6541622f9c0e
      hilog.info(DOMAIN_NUMBER, TAG, 'Succeeded in getting want agent.');
      wantAgentObj = data;
 
-     // ...
    });
    ```
 4. 构造NotificationRequest对象，并发布携带WantAgent的通知。

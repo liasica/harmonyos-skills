@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/externaldevic
 title: 常见问题
 breadcrumb: 指南 > 系统 > 硬件 > Driver Development Kit（驱动开发服务） > 常见问题
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:51+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f31a3ca2c7996f017fa8d8decd89a23a9159cfb4c853de21250b563c15da06fd
+scraped_at: 2026-12-19T07:27:57+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d69b588681cfa673f37e17c0a6c8e5d2c1b58a6ccaf0ad057356d11569cf5741
 ---
 
 ## 编译或运行时无法找到头文件
@@ -55,7 +55,7 @@ content_hash: sha256:f31a3ca2c7996f017fa8d8decd89a23a9159cfb4c853de21250b563c15d
 
 ### 解决措施
 
-目前，ohos.permission.ACCESS\_DDK\_DRIVERS权限在应用市场的申请和运营流程正在维护中，涉及工程中使用了[bindDriverWithDeviceId](../harmonyos-references/js-apis-driver-devicemanager.md#devicemanagerbinddriverwithdeviceid19)、[unbindDriverWithDeviceId](../harmonyos-references/js-apis-driver-devicemanager.md#devicemanagerunbinddriverwithdeviceid19)接口的，可以替换为[bindDeviceDriver](../harmonyos-references/js-apis-driver-devicemanager.md#devicemanagerbinddevicedriverdeprecated-1)、[unbindDevice](../harmonyos-references/js-apis-driver-devicemanager.md#devicemanagerunbinddevicedeprecated-1)接口，接口的业务功能完全一致。
+ACCESS\_DDK\_DRIVERS需要在HarmonyOS开发者中心的“开放能力”页面申请，请参考以下步骤申请该开放能力：[外设驱动访问权限申请指南](../doccenter-capabilities/driverextensin-permission-request.md)；审核通过后，请重新下载Profile文件并重新编译打包应用。
 
 ## 使用基于缓冲区发送数据的DDK接口时，未按照指定的offset和bufferLength发送
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-adapta
 title: Web响应式布局
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 特殊界面布局场景 > Web响应式布局
 category: best-practices
-scraped_at: 2026-12-16T17:15:18+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:52d47b604d712405faab932e61da9a0bc2afca93619c7f506aaf043f89c2ef5f
+scraped_at: 2026-12-19T07:35:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:36da4d3bbdba0e7dcc9f85be5fc9af3f3a67237fd95f11626a574ad4e555541a
 ---
 
 ## 概述
@@ -25,10 +25,10 @@ content_hash: sha256:52d47b604d712405faab932e61da9a0bc2afca93619c7f506aaf043f89c
 
 | 单位 | 相对元素 | 使用场景 | 示例代码 |
 | --- | --- | --- | --- |
-| % | 百分比单位，相对于包含块（通常是父元素）的尺寸。 | 常用于响应式设计中，使元素的大小相对于其父元素调整。 | ```screen .parent {   width: 400px; } .child {   width: 50%; /* 200px */ } ``` |
-| em | 相对于当前元素的字体大小。如果当前元素的字体大小未设置，则相对于其父元素的字体大小。 | 用于文本大小和基于文本的间距，便于通过调整字体大小来改变布局。 | ```screen p {   font-size: 16px; } span {   font-size: 1.5em; /* 24px */ } ``` |
-| rem | 相对于根元素（html元素）的字体大小。 | 与em类似，但更加一致，因为所有rem值都基于同一个根元素的大小，易于全局调整。 | ```screen html {   font-size: 16px; } p {   font-size: 1rem; /* 16px */ } span {   font-size: 1.5rem; /* 24px */ } ``` |
-| vw/vh | 相对于视窗（浏览器窗口）尺寸，vw相对于浏览器窗口宽度，vh相对于浏览器窗口高度。 | 元素尺寸完全基于视窗宽度，例如弹窗遮罩层。 | ```screen .overlay {   width: 100vw; /* equal to the width of the viewport */   height: 100vh; /* equal to the height of the viewport */ } ``` |
+| % | 百分比单位，相对于包含块（通常是父元素）的尺寸。 | 常用于响应式设计中，使元素的大小相对于其父元素调整。 | <br/>.parent {<br/>&nbsp;&nbsp;width: 400px;<br/>}<br/>.child {<br/>&nbsp;&nbsp;width: 50%; /\* 200px \*/<br/>}<br/> |
+| em | 相对于当前元素的字体大小。如果当前元素的字体大小未设置，则相对于其父元素的字体大小。 | 用于文本大小和基于文本的间距，便于通过调整字体大小来改变布局。 | <br/>p {<br/>&nbsp;&nbsp;font-size: 16px;<br/>}<br/>span {<br/>&nbsp;&nbsp;font-size: 1.5em; /\* 24px \*/<br/>}<br/> |
+| rem | 相对于根元素（html元素）的字体大小。 | 与em类似，但更加一致，因为所有rem值都基于同一个根元素的大小，易于全局调整。 | <br/>html {<br/>&nbsp;&nbsp;font-size: 16px;<br/>}<br/>p {<br/>&nbsp;&nbsp;font-size: 1rem; /\* 16px \*/<br/>}<br/>span {<br/>&nbsp;&nbsp;font-size: 1.5rem; /\* 24px \*/<br/>}<br/> |
+| vw/vh | 相对于视窗（浏览器窗口）尺寸，vw相对于浏览器窗口宽度，vh相对于浏览器窗口高度。 | 元素尺寸完全基于视窗宽度，例如弹窗遮罩层。 | <br/>.overlay {<br/>&nbsp;&nbsp;width: 100vw; /\* equal to the width of the viewport \*/<br/>&nbsp;&nbsp;height: 100vh; /\* equal to the height of the viewport \*/<br/>}<br/> |
 
 **说明** 
 
@@ -36,7 +36,7 @@ CSS中设置的px单位会自动通过设备像素比（devicePixelRatio）进�
 
 ### 媒体查询
 
-媒体查询允许开发者根据设备特性（如屏幕尺寸、分辨率、方向等）应用不同的样式规则。这确保了网页在不同设备和屏幕尺寸下都能有良好的显示效果，从而提升用户体验。在Web页面适配HarmonyOS侧一多时，横纵向断点对应的尺寸范围与HarmonyOS侧推荐的[断点](bpta-multi-device-responsive-layout.md#section1532120147301)划分范围保持一致。
+媒体查询允许开发者根据设备特性（如屏幕尺寸、分辨率、方向等）应用不同的样式规则。这确保了网页在不同设备和屏幕尺寸下都能有良好的显示效果，从而提升用户体验。在Web页面适配HarmonyOS侧一多时，横纵向断点对应的尺寸范围与HarmonyOS侧推荐的[断点](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#section1532120147301)划分范围保持一致。
 
 **说明** 
 
@@ -130,7 +130,7 @@ CSS中设置的px单位会自动通过设备像素比（devicePixelRatio）进�
 
 window对象提供了resize事件注册，该事件在文档视图（窗口）调整大小时触发。当无法使用相对单位或媒体查询实现多设备体验时，可以通过JavaScript注册resize事件，使用window.innerHeight获取窗口高度，使用window.innerWidth获取窗口宽度。结合CSS与HTML，根据获取到的窗口尺寸完成多设备体验适配。本章节以等比例修改字体大小为例，根据窗口宽度动态计算字体大小变化。
 
-```css
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -173,10 +173,11 @@ window对象提供了resize事件注册，该事件在文档视图（窗口）�
 
 ### 宫格布局
 
-CSS中提供了grid布局，与[栅格布局（GridRow/GridCol）](../harmonyos-guides/arkts-layout-development-grid-layout.md)类似，它将网页内容划分成一个一个的网格，通过任意组合不同的网格，从而做出各种各样的布局。
+CSS中提供了grid布局，与[栅格布局](../harmonyos-guides/arkts-layout-development-grid-layout.md)类似，它将网页内容划分成一个一个的网格，通过任意组合不同的网格，从而做出各种各样的布局。
 
-**图1** 宫格布局示意图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/HnTVNAD-RLKE77wO6WyQCQ/zh-cn_image_0000002835547263.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1E9115A6064AE36DCA870D1ECFF5B604AF90670AC8AE4A4BCFD1FB8038B334C "单击放大")
+**图1** 宫格布局示意图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/ICTg8x-ISLOHvOCW9DLNHQ/zh-cn_image_0000002838651961.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=6293EC07ECB1470587701E10C47E9FB41D441E6246EA5D3F78CE9EDB3047AB2C)
 
 关于宫格布局，有几个关键概念需要了解。更多详细信息，开发者可以查阅CSS Grid的相关资料。
 
@@ -188,6 +189,7 @@ CSS中提供了grid布局，与[栅格布局（GridRow/GridCol）](../harmonyos-
 
 1. 设置容器属性：首先要将容器的display属性设置为grid。
 2. 确定元素的排列方式：
+
    1. 确定列宽与行高：列宽通过grid-template-columns定义，参数个数为列数，参数大小为列宽；行高通过grid-template-rows定义，方式类似。
    2. 确定行列间距：行间距用row-gap控制，列间距用column-gap控制。若间距相等，用gap属性控制。
 
@@ -229,7 +231,7 @@ CSS中提供了grid布局，与[栅格布局（GridRow/GridCol）](../harmonyos-
 
 **图2** 示例代码效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/zlHmIhv8T_GUhBZJ4UJcGw/zh-cn_image_0000002807107548.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AA947BE225270A178543CC0D9B418A3B78E7E1CAFCAF9BFD7E170214AC171BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/DoU29a8LSnu-Z495N5vguA/zh-cn_image_0000002838771985.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE1A75A05BD9BA82AD05821CBF23F509278133FF32292EB34EEC806D0CBDC13D)
 
 当元素个数较少时，可以通过逐个书写（如grid-template-columns: 100px 100px 100px）的方式进行排列指定。然而，当元素数量较多，例如一行有十列时，这种写法的可读性会变差。此时，可以使用repeat()函数来简化书写。该函数接收两个参数：第一个参数为重复的次数，第二个参数为要重复的值。例如，上述写法可以改写为grid-template-columns: repeat(3, 100px)，效果相同。在多列情况下，repeat()函数能显著提高代码的可读性和简洁性。
 
@@ -321,7 +323,7 @@ CSS中提供了grid布局，与[栅格布局（GridRow/GridCol）](../harmonyos-
 
 * 控制轮播元素的尺寸：使用媒体查询和断点，或窗口事件，设置每个断点下的轮播图尺寸样式。
 * 控制轮播元素的间距：根据轮播元素的排列方式选择合适的方法。使用flex布局时，推荐使用gap属性定义元素间距；其他情况下，使用margin属性控制间距。
-* 控制每次轮播的位移距离：根据轮播的实现方案选择。如果使用translateX()（CSS transform属性，用于水平位移），需控制每次增加的步长；如果使用绝对定位，需根据对应的位移属性进行控制。
+* 控制每次轮播的位移距离：根据轮播的实现方案选择。如果使用translateX()，需控制每次增加的步长；如果使用绝对定位，需根据对应的位移属性进行控制。
 
 此处只提供如下常见的轮播图一多效果并以React语言为例进行实现。
 

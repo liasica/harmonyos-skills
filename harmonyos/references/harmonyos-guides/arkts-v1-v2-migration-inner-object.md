@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-m
 title: 内置对象的迁移
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理V1-V2迁移指导 > 状态管理V1向V2迁移场景 > 内置对象的迁移
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:09+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a16cf1011ba4ca8b1fc3f81e50aa1149c53922710e86b72c1fd9356f69c7aa06
+scraped_at: 2026-12-19T07:27:11+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:7b32128b366459d73b3c768101cffb3c6575b5a43890a6f5cb06512208883fac
 ---
 
 本文档主要介绍组件内置对象从V1向V2的迁移，涉及如下装饰器。
@@ -426,14 +426,14 @@ struct Index {
       Button($r('app.string.EntryAbility_label'))
         .margin(10)
         .onClick(() => {
-          hilog.info(DOMAIN, 'testTag', 'Modifier', 'onClick');
+          hilog.info(DOMAIN, 'testTag', 'Modifier %{public}s', 'onClick');
           this.index++;
           if (this.index % 2 === 1) {
             (this.myModifier as MyModifier).setGroup1();
-            hilog.info(DOMAIN, 'testTag', 'Modifier', 'setGroup1');
+            hilog.info(DOMAIN, 'testTag', 'Modifier %{public}s', 'setGroup1');
           } else {
             (this.myModifier as MyModifier).setGroup2();
-            hilog.info(DOMAIN, 'testTag', 'Modifier', 'setGroup2');
+            hilog.info(DOMAIN, 'testTag', 'Modifier %{public}s', 'setGroup2');
           }
         })
 
@@ -495,14 +495,14 @@ struct Index {
       Button($r('app.string.EntryAbility_label'))
         .margin(10)
         .onClick(() => {
-          hilog.info(DOMAIN, 'testTag', 'Modifier', 'onClick');
+          hilog.info(DOMAIN, 'testTag', 'Modifier %{public}s', 'onClick');
           this.index++;
           if (this.index % 2 === 1) {
             (this.myModifier as MyModifier).setGroup1();
-            hilog.info(DOMAIN, 'testTag', 'Modifier', 'setGroup1');
+            hilog.info(DOMAIN, 'testTag', 'Modifier %{public}s', 'setGroup1');
           } else {
             (this.myModifier as MyModifier).setGroup2();
-            hilog.info(DOMAIN, 'testTag', 'Modifier', 'setGroup2');
+            hilog.info(DOMAIN, 'testTag', 'Modifier %{public}s', 'setGroup2');
           }
         })
 
@@ -559,14 +559,14 @@ struct MyImage1 {
         .margin(10)
         .onClick(() => {
           // 通过点击改变index数值，动态设置Text的属性类
-          hilog.info(DOMAIN, 'testTag', 'Modifier', 'onClick');
+          hilog.info(DOMAIN, 'testTag', 'Modifier %{public}s', 'onClick');
           this.index++;
           if (this.index % 2 === 1) {
             (this.modifier as MyModifier).setGroup1();
-            hilog.info(DOMAIN, 'testTag', 'Modifier', 'setGroup1');
+            hilog.info(DOMAIN, 'testTag', 'Modifier %{public}s', 'setGroup1');
           } else {
             (this.modifier as MyModifier).setGroup2();
-            hilog.info(DOMAIN, 'testTag', 'Modifier', 'setGroup2');
+            hilog.info(DOMAIN, 'testTag', 'Modifier %{public}s', 'setGroup2');
           }
         })
     }
@@ -635,14 +635,14 @@ struct MyImage1 {
       Button($r('app.string.EntryAbility_label'))
         .margin(10)
         .onClick(() => {
-          hilog.info(DOMAIN, 'testTag', 'Modifier', 'onClick');
+          hilog.info(DOMAIN, 'testTag', 'Modifier %{public}s', 'onClick');
           this.index++;
           if (this.index % 2 === 1) {
             (this.modifier as MyModifier).setGroup1();
-            hilog.info(DOMAIN, 'testTag', 'Modifier', 'setGroup1');
+            hilog.info(DOMAIN, 'testTag', 'Modifier %{public}s', 'setGroup1');
           } else {
             (this.modifier as MyModifier).setGroup2();
-            hilog.info(DOMAIN, 'testTag', 'Modifier', 'setGroup2');
+            hilog.info(DOMAIN, 'testTag', 'Modifier %{public}s', 'setGroup2');
           }
         })
     }

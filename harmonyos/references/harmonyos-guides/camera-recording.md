@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-record
 title: 录像(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 录像(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:01+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-19T07:28:13+08:00
+doc_updated_at: 2026-12-18
 content_hash: sha256:e9e8bbec5d14576a3d30e6756e556a5c89128020d263e1721ac094752610a350
 ---
 

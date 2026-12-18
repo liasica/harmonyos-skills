@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-camera
 title: 拍照实践(C/C++)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(C/C++) > 拍照实践(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:51+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f4668df6decb2a88ba625f07376c7ee107c837c4b645d540f9c03da36c5a8600
+scraped_at: 2026-12-19T07:28:14+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:0eb64917efe846cc7394a881cbf3449fe69a176dbd92a40c87ff5f1bb76ff50c
 ---
 
 在开发相机应用时，需要先[申请相关权限](camera-preparation.md)。
@@ -16,7 +16,7 @@ content_hash: sha256:f4668df6decb2a88ba625f07376c7ee107c837c4b645d540f9c03da36c5
 
 在获取到相机支持的输出流能力后，开始创建拍照流，开发流程如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/wkZkPdQZTJCDYrzbPosrhQ/zh-cn_image_0000002834465719.png?HW-CC-KV=V1&HW-CC-Date=20261215T145750Z&HW-CC-Expire=31536000000&HW-CC-Sign=1652C57002D348E31C30B6004CAA84398CEB50E01271ED19FF96469862BDA500)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/nyGgmYWWRLmjTKudhsG4qg/zh-cn_image_0000002810524506.png?HW-CC-KV=V1&HW-CC-Date=20261218T232813Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0FA7B5B2FA6C5457FE4426CB927536C112D0ED637B7070D84F8E2C77050E3B3)
 
 ## 完整示例
 
@@ -130,7 +130,7 @@ content_hash: sha256:f4668df6decb2a88ba625f07376c7ee107c837c4b645d540f9c03da36c5
    Camera_ErrorCode NDKCamera::RegisterBufferCb(void* cb) {
        OH_LOG_INFO(LOG_APP, " RegisterBufferCb start");
        if (cb == nullptr) {
-           OH_LOG_INFO(LOG_APP, " RegisterBufferCb invalid error");
+           OH_LOG_ERROR(LOG_APP, " RegisterBufferCb invalid error");
            return CAMERA_INVALID_ARGUMENT;
        }
        bufferCb = cb;
@@ -490,19 +490,19 @@ content_hash: sha256:f4668df6decb2a88ba625f07376c7ee107c837c4b645d540f9c03da36c5
        if (ret != CAMERA_OK) {
            OH_LOG_ERROR(LOG_APP, "Delete Cameras failed.");
        } else {
-           OH_LOG_ERROR(LOG_APP, "OH_CameraManager_DeleteSupportedCameras. ok");
+           OH_LOG_INFO(LOG_APP, "OH_CameraManager_DeleteSupportedCameras. ok");
        }
        ret = OH_CameraManager_DeleteSupportedCameraOutputCapability(cameraManager, cameraOutputCapability);
        if (ret != CAMERA_OK) {
            OH_LOG_ERROR(LOG_APP, "Delete Cameras failed.");
        } else {
-           OH_LOG_ERROR(LOG_APP, "OH_CameraManager_DeleteSupportedCameraOutputCapability. ok");
+           OH_LOG_INFO(LOG_APP, "OH_CameraManager_DeleteSupportedCameraOutputCapability. ok");
        }
        ret = OH_Camera_DeleteCameraManager(cameraManager);
        if (ret != CAMERA_OK) {
            OH_LOG_ERROR(LOG_APP, "Delete Cameras failed.");
        } else {
-           OH_LOG_ERROR(LOG_APP, "OH_Camera_DeleteCameraManager. ok");
+           OH_LOG_INFO(LOG_APP, "OH_Camera_DeleteCameraManager. ok");
        }
    }
    ```

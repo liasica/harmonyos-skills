@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 合单支付结果回调通知
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 合单支付（仅支持平台类商户） > 合单支付结果回调通知
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:07+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:a4821850d72df261a76bbf4319181effc79749589f2833cee6123013b78b26b6
+scraped_at: 2026-12-19T07:34:58+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:ade9e95d26eaf48bfe924f5b9f594376d2e6d9ce96b89ea2aeb760fd5e2ed93c
 ---
 
 ## 功能介绍
@@ -51,7 +51,7 @@ content_hash: sha256:a4821850d72df261a76bbf4319181effc79749589f2833cee6123013b78
 
 ## 请求示例
 
-```json
+```http
 POST /hw/pay/callback HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 {
@@ -96,7 +96,7 @@ Content-Type: application/json;charset=UTF-8
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

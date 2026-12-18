@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pasteboard-ti
 title: 使用剪贴板进行延迟复制粘贴
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 剪贴板服务 > 使用剪贴板进行延迟复制粘贴
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:48+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:703ee702e46f4f1e8ea85080034e87efef77bf74f3e712c89237087f462f5f07
+scraped_at: 2026-12-19T07:27:54+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:0836a2aebcbf429e4e37fd547c54c927fa4c7fea4827b913b3207a11b70a81da
 ---
 
 ## 场景介绍
@@ -52,7 +52,17 @@ content_hash: sha256:703ee702e46f4f1e8ea85080034e87efef77bf74f3e712c89237087f462
 
 为了代码可读性，代码中省略了各个步骤操作结果的校验，实际开发中需要确认每次调用的成功。
 
-1. 引用头文件。
+1. 添加动态链接库。
+
+   ```text
+   # CMakeLists.txt中添加以下lib
+   target_link_libraries(entry PUBLIC libace_napi.z.so
+       PUBLIC libudmf.so
+       PUBLIC libpasteboard.so
+       PUBLIC libhilog_ndk.z.so
+       PUBLIC ability_access_control.so)
+   ```
+2. 引用头文件。
 
    ```
    #include <cstring>
@@ -63,7 +73,7 @@ content_hash: sha256:703ee702e46f4f1e8ea85080034e87efef77bf74f3e712c89237087f462
    #include <database/udmf/udmf_meta.h>
    #include <accesstoken/ability_access_control.h>
    ```
-2. 定义OH\_UdmfRecordProvider的数据提供函数和实例注销回调函数。
+3. 定义OH\_UdmfRecordProvider的数据提供函数和实例注销回调函数。
 
    ```
    // 1. 获取数据时触发的提供剪贴板数据的回调函数。
@@ -91,7 +101,7 @@ content_hash: sha256:703ee702e46f4f1e8ea85080034e87efef77bf74f3e712c89237087f462
        OH_LOG_INFO(LOG_APP, "OH_UdmfRecordProvider finalize.");
    }
    ```
-3. 定义OH\_Pasteboard\_SyncDelayedDataAsync的回调函数。
+4. 定义OH\_Pasteboard\_SyncDelayedDataAsync的回调函数。
 
    ```
    // 3. 定义应用退出时调用延迟同步接口触发的回调函数。
@@ -100,7 +110,7 @@ content_hash: sha256:703ee702e46f4f1e8ea85080034e87efef77bf74f3e712c89237087f462
        // 继续退出
    }
    ```
-4. 在剪贴板中准备延迟复制数据。此步骤完成后纯文本类型数据与HTML类型数据并未真正写入剪贴板服务，只有当数据使用者从OH\_UdmfRecord中获取OH\_UdsPlainText或OH\_UdsHtml时，才会触发上文定义的GetDataCallback数据提供函数，从中得到数据。
+5. 在剪贴板中准备延迟复制数据。此步骤完成后纯文本类型数据与HTML类型数据并未真正写入剪贴板服务，只有当数据使用者从OH\_UdmfRecord中获取OH\_UdsPlainText或OH\_UdsHtml时，才会触发上文定义的GetDataCallback数据提供函数，从中得到数据。
 
    ```
    OH_Pasteboard* CreateAndSetPasteboardData()
@@ -130,7 +140,7 @@ content_hash: sha256:703ee702e46f4f1e8ea85080034e87efef77bf74f3e712c89237087f462
        return pasteboard;
    }
    ```
-5. 从剪贴板获取延迟复制数据。
+6. 从剪贴板获取延迟复制数据。
 
    ```
    void ProcessRecordType(OH_UdmfRecord* record, const char* recordType)
@@ -196,7 +206,7 @@ content_hash: sha256:703ee702e46f4f1e8ea85080034e87efef77bf74f3e712c89237087f462
            ProcessRecord(record);
        }
    ```
-6. 应用退出时，如果剪贴板内的数据没有变化，则通知剪贴板获取全量数据，等待回调完成再继续退出，否则可能导致其他应用粘贴获取不到数据。
+7. 应用退出时，如果剪贴板内的数据没有变化，则通知剪贴板获取全量数据，等待回调完成再继续退出，否则可能导致其他应用粘贴获取不到数据。
 
    ```
    // 15. 查询剪贴板内的数据是否变化。
@@ -210,7 +220,7 @@ content_hash: sha256:703ee702e46f4f1e8ea85080034e87efef77bf74f3e712c89237087f462
        OH_LOG_INFO(LOG_APP, "No newChangeCount in pasteboard.");
    }
    ```
-7. 使用完毕后需要及时释放相关对象的内存。
+8. 使用完毕后需要及时释放相关对象的内存。
 
    ```
        OH_UdsPlainText_Destroy(udsText);

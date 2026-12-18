@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.net.vpnExtension (VPN增强管理)"
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > ArkTS API > @ohos.net.vpnExtension (VPN增强管理)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:03+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:35314ec0830f0be06f855ab1a63c53fca599e0f6655057d8f9acaa9d6b104355
+scraped_at: 2026-12-19T07:32:32+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:4b8eeb0034fa4419cfc8ac56d32fb03358d9bec967230435b5de62eaf095f6b3
 ---
 
 三方VPN管理模块，支持三方VPN的启动和停止功能。三方VPN是指由第三方提供的VPN服务，它们通常提供更多的功能和更广泛的网络连接选项，包括更多的安全和隐私功能，以及更全面的定制选项。当前提供三方VPN能力主要用于创建虚拟网卡及配置VPN路由信息，连接隧道过程及内部连接的协议需要应用内部自行实现。
@@ -252,13 +252,13 @@ let vpnObserver: vpnExtension.VpnObserver = vpnExtension.createVpnObserver();
 
 ## VpnObserver
 
-VPN观察者对象。用于监听VPN相关事件。在调用VpnObserver的方法前，需要先通过[vpnExtension.createVpnObserver](js-apis-net-vpnextension.md#vpnextensioncreatevpnobserver)创建VPN连接对象。
+VPN观察者对象。用于监听VPN相关事件。在调用VpnObserver的方法前，需要先通过[vpnExtension.createVpnObserver()](js-apis-net-vpnextension.md#vpnextensioncreatevpnobserver)创建VPN连接对象。
 
 ### onAuthorizationResult
 
 onAuthorizationResult(callback: Callback<boolean>): void
 
-注册用户授权结果监听器。授权结果在调用[startVpnExtensionAbility](js-apis-net-vpnextension.md#vpnextensionstartvpnextensionability)弹出授权弹窗，用户点击弹窗后通知，仅接收当前VPN的结果。在不需要监听授权结果时可以调用[offAuthorizationResult](js-apis-net-vpnextension.md#offauthorizationresult)接口取消注册。
+注册用户授权结果监听器。授权结果在调用[startVpnExtensionAbility()](js-apis-net-vpnextension.md#vpnextensionstartvpnextensionability)弹出授权弹窗，用户点击弹窗后通知，仅接收当前VPN的结果。在不需要监听授权结果时可以调用[offAuthorizationResult()](js-apis-net-vpnextension.md#offauthorizationresult)接口取消注册。
 
 **注意** 
 
@@ -299,7 +299,7 @@ offAuthorizationResult(callback?: Callback<boolean>): void
 
 **注意** 
 
-多次调用[onAuthorizationResult](js-apis-net-vpnextension.md#onauthorizationresult)注册监听时，若需取消授权结果监听，需要传最后一次调用时传入的callback，或者不传入参数。
+多次调用[onAuthorizationResult()](js-apis-net-vpnextension.md#onauthorizationresult)注册监听时，若需取消授权结果监听，需要传最后一次调用时传入的callback，或者不传入参数。
 
 **起始版本：** 26.0.0
 
@@ -517,7 +517,7 @@ protect(socketFd: number): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| socketFd | number | 是 | 指定保护的 socketfd，该文件描述符通过[getSocketFd](js-apis-socket.md#getsocketfd10-1)获取。 |
+| socketFd | number | 是 | 指定保护的 socketfd，该文件描述符通过[getSocketFd()](js-apis-socket.md#getsocketfd10-1)获取。 |
 
 **返回值：**
 

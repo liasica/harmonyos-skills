@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-risk-contr
 title: 星盾机密风控引擎
 breadcrumb: 最佳实践 > 技术创新 > 安全 > 星盾机密风控引擎
 category: best-practices
-scraped_at: 2026-12-16T17:15:14+08:00
+scraped_at: 2026-12-19T07:35:20+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:52e58ebab03a909fb7d7715e644555eab84b9de28e7da0d431598dd4a939798e
+content_hash: sha256:e7a0b6de63a86bd77521279ffc21fc753e86e25ed743b08a25d3a35df1c13541
 ---
 
 ## 概述
@@ -17,7 +17,7 @@ content_hash: sha256:52e58ebab03a909fb7d7715e644555eab84b9de28e7da0d431598dd4a93
 * 云侧管理：应用在云侧管理台注册应用风险因子并配置风控策略规则，启用后可将策略配置加密下发至端侧设备；
 * 端侧执行：端侧在机密计算空间中接收风险因子和风控策略配置，应用通过Device Security Kit的[riskControlEngine.importRiskFactors()](../harmonyos-references/devicesecurity-riskcontrolengine-api.md#riskcontrolengineimportriskfactors)接口写入业务风险因子数据，调用Device Security Kit的[riskControlEngine.getRiskControlResult()](../harmonyos-references/devicesecurity-riskcontrolengine-api.md#riskcontrolenginegetriskcontrolresult)接口执行策略规则，输出风险评估结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/FWsysWe1SM62XSM1RBAvQw/zh-cn_image_0000002835387859.png?HW-CC-KV=V1&HW-CC-Date=20261216T091513Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DBC99DF5BEA337B73C6008413A4320B7EAF5F6F629B58D7702CF71A08217AA8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/bSBKvYWEROumr820V_4FfA/zh-cn_image_0000002810587160.png?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=855CDB4A016F6EE1D376F4E892CF4C6907669660BB95B6666FD5328572CD861C)
 
 基于星盾机密风控引擎的架构设计，具备以下三个特点：
 
@@ -37,7 +37,7 @@ content_hash: sha256:52e58ebab03a909fb7d7715e644555eab84b9de28e7da0d431598dd4a93
 
 本场景示例展示金融类应用基于星盾机密风控引擎，融合三方风险因子、系统风险因子进行联合风险决策。通过这种多方协作机制，各类应用均可接入星盾机密风控引擎，基于自有风险因子、系统风险因子及其他应用授权的风险因子，实现跨应用、跨平台的策略检测，构建全方位的反诈防护。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/r3pT3pBgQSqs0LWP4_u0ew/zh-cn_image_0000002806948200.png?HW-CC-KV=V1&HW-CC-Date=20261216T091513Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6DEA3E2B9CAE37B2A5B2D8C11F89F3EBC3CDA8E40B4ED2C3B18CF77EAF48E8E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/PBgrZCwbQKKylCOBS5OkRA/zh-cn_image_0000002838707095.png?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=399FD04A7BE724FFBDB18657A89BA39C6499C1E0BE65CF2354D825A2D0F42254)
 
 ### 实现原理
 
@@ -45,7 +45,7 @@ content_hash: sha256:52e58ebab03a909fb7d7715e644555eab84b9de28e7da0d431598dd4a93
 
 端侧执行：①两类应用在风险发生时通过调用接口将风险因子写入端侧机密空间；②金融类应用在关键节点（例如：转账）主动调用接口获取策略执行结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/icqH82mUTpSeP_3z5GUWIQ/zh-cn_image_0000002835387865.png?HW-CC-KV=V1&HW-CC-Date=20261216T091513Z&HW-CC-Expire=31536000000&HW-CC-Sign=57194722D24BC437519477F06BB89A5202091BDEB3C98B42CF0F8D143450C122)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/JgiZmlCGRVq0ukn9a7vs2A/zh-cn_image_0000002810427168.png?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD5C43D8B098EF254D8406366CC87909521D248BFA5D7BDCA2615FE219E780C1)
 
 ### 开发步骤
 
@@ -56,17 +56,17 @@ content_hash: sha256:52e58ebab03a909fb7d7715e644555eab84b9de28e7da0d431598dd4a93
 
    1、通联类APP和金融类APP注册风险因子，通联类APP将其风险因子授权给金融类APP，本场景主要涉及的风险因子： ①通联类风险因子：由通联类应用检测发现当前用户存在被诈骗风险；②系统风险因子：由系统检测出安装未知应用；③金融类风险因子：由金融类应用检测当前用户正在首次向陌生账户转账等异常行为特征。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/2CxcTDosTnmqOfavJ7Vj2A/zh-cn_image_0000002835547839.png?HW-CC-KV=V1&HW-CC-Date=20261216T091513Z&HW-CC-Expire=31536000000&HW-CC-Sign=39F5F9A5EF3F7D04102B30FEA8EAA5161FD5FD63BCF4CD16EE7E33730A8FE41F)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/XuBFzXO1R6WCDJsm_gzJ8A/zh-cn_image_0000002807108108.png?HW-CC-KV=V1&HW-CC-Date=20261216T091513Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE86384379D048166A2FF769FE81A539702C1F33BB2E9C6D8F73F215AD61A8C0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/s43L0jlVQjmwwUsblVGDcA/zh-cn_image_0000002838587081.png?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0D8DB5279E55D2BE075BC5F0C22E6EE35F7F95E0ECAEB70668158594CA00D80)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/yiwOJkhJRZG6PGpcAj4Psg/zh-cn_image_0000002810587162.png?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC5B682472986CFDD01315125A955C39351E93DA11774B8ACB0800BD76237658)
 
    2、金融类APP通过融合以上三个维度的风险因子，可在端侧机密计算环境中执行多因子联动策略，综合评估用户当前面临的诈骗风险等级。本场景的风控策略配置采用"一策略三规则"的设计，在实际场景中开发者可基于自有业务场景灵活定义：①策略配置：当前策略采用权重累加模式，即将三条规则的执行结果分值相加作为策略结果，同时通过策略结果映射将累加结果映射为0~3的风险等级输出，便于应用根据不同等级采取差异化应对措施；②规则配置：通过规则表达式描述风险因子的命中条件，当风险因子满足表达式定义的条件时，则返回预设的分值，该分值将参与策略结果的累加计算。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/dPHD9q36SHS33jSq5E_0tQ/zh-cn_image_0000002807108116.png?HW-CC-KV=V1&HW-CC-Date=20261216T091513Z&HW-CC-Expire=31536000000&HW-CC-Sign=94B01D6E10450DE9ABF4A57D936AC11AA33C1CA0113CDD8C6552FDCB7AA93F44)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/YhW7CDCbTQ-F2btbLA1gKw/zh-cn_image_0000002838707097.png?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=1025B740918A9C1A3378E3F55BF855D873453D46791A225585E7CCA667DF64F5)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Z5yW7F8dRe-pWZI90ts-HA/zh-cn_image_0000002835387867.png?HW-CC-KV=V1&HW-CC-Date=20261216T091513Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C2C426098D14E73A4A3E023816E1A183982336C42A945ACABC7583512114AA7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/Z_lirvLUQc62hqlsGV75Xw/zh-cn_image_0000002810427170.png?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CDCE98FC4D180D751A5E83342132D6B4B697139D720F0FBF7022D68E79170DF)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/DpPu4sNuRcCYKVQAA5UPAA/zh-cn_image_0000002835547841.png?HW-CC-KV=V1&HW-CC-Date=20261216T091513Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFE7C222E200013E8A0E63DB4061B04F7EE213AF852D6C520416CA639BB4FA62)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/QLXmgTWOQ0mIsMx68eACrA/zh-cn_image_0000002838587083.png?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA94D255081EB39D584F958FF8EEEF5B03561DE73A2DC035C15A047D8D7686E9)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/i4QaDg0XQI6Pg-cQxosEYQ/zh-cn_image_0000002807108110.png?HW-CC-KV=V1&HW-CC-Date=20261216T091513Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2CDA1D52C2B1479C6F42697AA75D162EB4B8A51E9A5AD5659642CC769A85502)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/2KjZ3nx0QRS6psRqlZ43aQ/zh-cn_image_0000002810587164.png?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=3092658A4AEB02D944BA60AEAC4B892402C32B3ACE13D8F5281187557F9EAFFF)
 3. 通过调用接口的方式，应用写入风险因子值和执行策略返回结果。
 
    1、调用Device Security Kit的[riskControlEngine.importRiskFactors()](../harmonyos-references/devicesecurity-riskcontrolengine-api.md#riskcontrolengineimportriskfactors)接口导入应用风险因子数据。

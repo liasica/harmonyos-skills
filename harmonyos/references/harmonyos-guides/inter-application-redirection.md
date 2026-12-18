@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/inter-applica
 title: 应用间跳转实践概览
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用间跳转 > 应用间跳转典型场景 > 应用间跳转实践概览
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:49+08:00
+scraped_at: 2026-12-19T07:27:00+08:00
 doc_updated_at: 2026-05-26
-content_hash: sha256:18233ff754ec141678f71c924843482505407293331dc9a6dcb8cd1c66160d30
+content_hash: sha256:bc4d89088fd7e6c8b88fc024348791380e5df51c759f2856e30388b592ec14b6
 ---
 
 ## 概述
@@ -37,7 +37,7 @@ content_hash: sha256:18233ff754ec141678f71c924843482505407293331dc9a6dcb8cd1c661
 
 **图 1** 用户B点击链接跳转到详情页的效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/kUT9r1TGQ1KdynCOpS9Ccg/zh-cn_image_0000002805984508.png?HW-CC-KV=V1&HW-CC-Date=20261215T145649Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F99520A434C4BE7AE0CB48733F8166C5D42716B52A66D7DCE3521774BB75A7C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/flZxi5xgS56VcOwW-6sgmA/zh-cn_image_0000002810362982.png?HW-CC-KV=V1&HW-CC-Date=20261218T232659Z&HW-CC-Expire=31536000000&HW-CC-Sign=48D7C701083A952A6880A73BA425F577EFD86138606D6493D27F58DAF6946F33)
 
 通过系统分享面板，将包含App Linking的链接分享给好友，实现一键直达原内容。详细请参见[社交分享跳转](social-sharing-redirection.md)。
 
@@ -50,7 +50,7 @@ content_hash: sha256:18233ff754ec141678f71c924843482505407293331dc9a6dcb8cd1c661
 
 **图 2** 点击视频应用广告跳转汽车商城应用详情
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/-cZ0W7_ASIuq24FnrSgNIw/zh-cn_image_0000002834464195.png?HW-CC-KV=V1&HW-CC-Date=20261215T145649Z&HW-CC-Expire=31536000000&HW-CC-Sign=57EB251D62915A896DEE8AF166C359EF6DB76881AE7806ED9AE9F166253D1BA4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/BAw_yYEFTVOCNvMNNthWsA/zh-cn_image_0000002838522881.png?HW-CC-KV=V1&HW-CC-Date=20261218T232659Z&HW-CC-Expire=31536000000&HW-CC-Sign=56A92178E5235AEC90563B77F19F99C3F05798761E42D1083B1B7308A81884F3)
 
 通过App Linking实现从广告链接到应用特定页面的精准跳转，提高营销转化率。详细请参见[广告跳转](ad-redirection.md)。
 
@@ -64,7 +64,7 @@ content_hash: sha256:18233ff754ec141678f71c924843482505407293331dc9a6dcb8cd1c661
 
 **图 3** 点击聊天界面电话号码拉起系统拨号界面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/WYIYb5VVQn2-cTVE5UG3eQ/zh-cn_image_0000002806144442.png?HW-CC-KV=V1&HW-CC-Date=20261215T145649Z&HW-CC-Expire=31536000000&HW-CC-Sign=8243D8CA4D58BB893DBEFB5642414CB11D86DA76B249F489521299717A1EADFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/_heB6ehxR3WJ-vDLCf45cg/zh-cn_image_0000002810522976.png?HW-CC-KV=V1&HW-CC-Date=20261218T232659Z&HW-CC-Expire=31536000000&HW-CC-Sign=2401E41429A3FCB1257EDDA6F1CF50416982FCDDCB2506A23F7198D2D64909DE)
 
 通过系统的文本识别能力，识别其中的特殊文本，从而实现从文本到功能的直接跳转。详细请参见[特殊文本识别跳转](special-text-recognition-redirection.md)。
 
@@ -86,7 +86,7 @@ content_hash: sha256:18233ff754ec141678f71c924843482505407293331dc9a6dcb8cd1c661
 * [直达应用市场](applinking-direct-to-ag.md)：未安装应用时可跳转至应用市场应用详情页。
 * [延迟链接](applinking-deferredlink.md)：支持应用安装后恢复之前的跳转意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/-GQooROMT7SNIt3nZhI4cg/zh-cn_image_0000002834384201.png?HW-CC-KV=V1&HW-CC-Date=20261215T145649Z&HW-CC-Expire=31536000000&HW-CC-Sign=73EBDBA4F611942E2CC7B891D52B3BD240F5D5AF1DCE20B329CE9000321C7A5A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/FbiDVwm6RQOPtoQdrwK3Lw/zh-cn_image_0000002838482911.png?HW-CC-KV=V1&HW-CC-Date=20261218T232659Z&HW-CC-Expire=31536000000&HW-CC-Sign=E461F25E3FD308D286B0D95E4C0CE2706C46816A424ACE88DD6851ADB14A30BE)
 
 基于安全性和用户体验的全面考量，建议优先采用App Linking技术。与Deep Linking相比，App Linking提供了更高的安全性，避免了仿冒风险，并提升了用户在应用间跳转时的整体使用体验。
 

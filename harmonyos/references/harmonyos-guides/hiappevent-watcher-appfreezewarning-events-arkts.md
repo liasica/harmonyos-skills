@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 订阅应用冻屏告警事件（ArkTS）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 应用冻屏告警事件 > 订阅应用冻屏告警事件（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:46+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:4e82f6325d4073afaba543b6cc7a34b4d8319a85a87fdb36c783c8fd9989cc13
+scraped_at: 2026-12-19T07:28:01+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:3d650b5fcb5f901a6a6dca516f1b08e9156649528ba09c95a15e71e529abe02e
 ---
 
 ## 简介
@@ -89,7 +89,7 @@ content_hash: sha256:4e82f6325d4073afaba543b6cc7a34b4d8319a85a87fdb36c783c8fd998
      }
    });
    ```
-3. 编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，新增按钮触发冻屏告警事件。示例代码如下：
+3. 编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，新增按钮触发应用冻屏告警事件。示例代码如下：
 
    ```typescript
    Button("appFreezeWarning")

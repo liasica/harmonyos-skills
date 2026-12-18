@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-style
 title: 显示自定义地图
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 创建地图 > 显示自定义地图
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:15+08:00
+scraped_at: 2026-12-19T07:28:44+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:351969f15de983d33d9d534d0380a34288c9a46416cebc43c919c9e87c893edb
+content_hash: sha256:9162e4151c8a273368596a387bce92dcbcd8b54c67425ddc9f5250a460b30762
 ---
 
 ## 场景介绍
 
 本章节将向您介绍如何在应用中添加自定义样式的地图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/gcxEew-3TmWX9rir5zLkbQ/zh-cn_image_0000002834466211.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D14F96E8BA17A432160FB706431A902555FE7EE1BFB72155FE69D2F43019718 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/HZS3WvvaR7Kr3zADvl0iyg/zh-cn_image_0000002810524992.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A507E8B46F82072C3D2C805498CC980A9BECF48BD9999F6F9E4430A68240986 "单击放大")
 
 ## 接口说明
 
@@ -42,25 +42,25 @@ Map Kit提供两种方法设置自定义地图样式：
 
    a.登录[Petal Maps Studio](https://developer.petalmaps.com/console/studio/)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/-5CSqWVbRoWvECc553B38A/zh-cn_image_0000002806146458.png?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B52D13F35EE1ACB8B66E87BED2095890410C26E6CB8CB156DFDCE014E489BC5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/l1mvbT0MRvu4FqdFjeI6vA/zh-cn_image_0000002838484925.png?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=22B47C1FA0F15FC3E7E7E24B8D76081F83C43674190310505F5E311E120BD41D)
 
    b.点击“Create map”创建自定义样式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/F0wP3r7WT5CgGtrbToJGZA/zh-cn_image_0000002834386217.png?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=92B0425CD1ABBB45517926799E266A83015D685067A4482BB836D4B9C7A65CB9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/xGQTCHTETuqHYeZDcadkWg/zh-cn_image_0000002810364998.png?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DBEB3FFA0B8F33A13609D2F83D370F9E01CD028DD842FC48B14EC3293FEB5DD)
 
    c.导入JSON样式文件，点击“Import”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/iODuAHHHQ6acUxu4zQne2A/zh-cn_image_0000002805986530.png?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB757232A0D3EA9F1168B8CB4E8223DE105CE4990C9817B2E8C33F3D38526FA4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/uT8zNaOjTs6putrEpgQBzg/zh-cn_image_0000002838524897.png?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=B64F4E54629EBD244BAE038AB14412A8C5F4A344E341EBA069303BC62261E2DB)
 
    d.在编辑器里修改样式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/bIM9egmlSIuBP_QYWGdZ8g/zh-cn_image_0000002834466213.png?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=171A69B40769B1E52D3FE43AA2CDEB90DAD19045DB1263C316E03D1494834108)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/SWLW7TZ5QnmGYOmNgvC8VA/zh-cn_image_0000002810524994.png?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=C920D07F3B9B2343E77DC2CF646160C1C5C8DCB2D9F59847316F64373B74F454)
 
    e.点击“SAVE”生成预览ID，预览ID在编辑样式时会重新生成，您可以通过预览ID测试样式效果。点击“PUBLISH”发布生成样式ID，样式ID是唯一ID，一旦发布生效不会变化。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/bvYG9NruSXao5TcdRoUrig/zh-cn_image_0000002806146460.png?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=E99D8337FAAC70E3EE3C18B18C5CBDCEAA01B8DED24A6D324D088372350DEB92)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/VcsWe8JPSTu43TNwzVsl2g/zh-cn_image_0000002838484927.png?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=47A39EDC6AFA75337502B1AFA0AEF30BEDF1FE7B5A38BDB6C2EF8B648CC2A805)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/j4hPkjR1QJygi0T792yFng/zh-cn_image_0000002834386219.png?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=07EDBFF44D8DD5D0AC915DE407BBD17526AA73CFE9D64FD56805DB598F856D27)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/hbM5A_4US024QVNzx8HQ0A/zh-cn_image_0000002810365000.png?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=380BD37B7FD1B1A6BCF16B4492E88DC56F5196FB54C7A499C5DDEB4022AA2FCD)
 3. Map Kit提供两种方法设置样式ID：
 
    * 在创建地图后设置样式ID
@@ -179,7 +179,7 @@ Map Kit提供两种方法设置自定义地图样式：
 
      设置样式ID之后效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/wRYdxqssRxuCrfkhJU1bjA/zh-cn_image_0000002805986532.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=16007EFB8663BBDE7351CEFD38F548B6814C47007B11BE9BD1655EFC9597DAF1 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/2f3n7sIoTgqzgnzhG51k7w/zh-cn_image_0000002838524899.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A38EE6D0D5F7897E92DEDC2262881A5E2AAC7844E16FEF20B267DBDFBE5ED39 "单击放大")
 
 ### 设置样式内容
 
@@ -251,7 +251,7 @@ Map Kit提供两种方法设置自定义地图样式：
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/rw1EHtybS9-W9Hot_9blXQ/zh-cn_image_0000002834466215.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=08BF9EA69DE8D9D41595055462BE25E8C0E8041CAD1F86469269C86EDE9FD5C6 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/Z3PmdJ3bReycdhWvOH7B_A/zh-cn_image_0000002810524996.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFCFB4199DDFB281C2476D62222C4FB12A3B0F669A9EEA1933BF983C6ACA69D8 "单击放大")
 
 ### 样式参考
 

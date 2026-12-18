@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-rotati
 title: 窗口旋转
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口基础能力 > 窗口旋转与实践案例 > 窗口旋转
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:21+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0339ce8f06a96aae632b681611e1afadc308586bbf02c777ef6ab1d7c019e286
+scraped_at: 2026-12-19T07:27:24+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:909e22d97291ed4afe3090551998b55c8e166119b4971748ddb0b3056c7cae05
 ---
 
 ## 窗口旋转简介
@@ -148,3 +148,7 @@ content_hash: sha256:0339ce8f06a96aae632b681611e1afadc308586bbf02c777ef6ab1d7c01
 
 * [setPreferredOrientation()](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9-1)接口仅在支持传感器旋转的设备（如手机、平板）上生效；在无传感器的设备上（如TV）或传感器旋转被禁用的设备上（如PC模式）可正常调用，但应用显示方向不会变化，详见[旋转接口的行为限制](window-rotation.md#旋转接口的行为限制)。
 * 不同设备形态（直板机/类直板机形态、平板/类平板形态、折叠机折叠态/展开态）下可旋转的方向存在差异，详见[旋转策略及设备差异性](window-rotation.md#旋转策略及设备差异性)。
+
+## 相关资源
+
+* [窗口智感旋转Skill](https://matrix.HarmonyOS.cn/#/skillSquare/details?id=6ad57cd06165890296d71d0b)

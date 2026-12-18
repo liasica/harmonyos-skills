@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-hdr-re
 title: HDR Vivid相机录像(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > HDR Vivid相机录像(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:48:37+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:0d566884a7477f78668bf1b6b4aa9d1fb4cb66a534e83d560361be8a473a115a
+scraped_at: 2026-12-19T07:28:13+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:0fc14d1f48dfa73db393b3f93a7574a30ff62c933a1fdedcb7ea54d28786196c
 ---
 
 HarmonyOS支持调用接口，录制HDR Vivid视频，可以拍出层次表现更细腻、光影细节更丰富的画面，提升画面质感，呈现更卓越的视觉效果。
@@ -138,7 +138,7 @@ HarmonyOS支持调用接口，录制HDR Vivid视频，可以拍出层次表现�
 
    **说明** 
 
-   如需在提交会话配置后，设置视频防抖模式和色彩空间，为避免相机输出流配置异常，请先通过[setVideoStabilizationMode](../harmonyos-references/arkts-apis-camera-stabilization.md#setvideostabilizationmode11)方法4. 设置视频防抖后，再通过[setColorSpace](../harmonyos-references/arkts-apis-camera-colormanagement.md#setcolorspace12)方法完成6.设置色彩空间。
+   如需在提交会话配置后，设置视频防抖模式和色彩空间，为避免相机输出流配置异常，请先通过[setVideoStabilizationMode](../harmonyos-references/arkts-apis-camera-stabilization.md#setvideostabilizationmode11)方法4.设置视频防抖后，再通过[setColorSpace](../harmonyos-references/arkts-apis-camera-colormanagement.md#setcolorspace12)方法完成6.设置色彩空间。
 
    ```typescript
    async cameraHdrRecordingCase(context: common.Context, surfaceId: string): Promise<void> {

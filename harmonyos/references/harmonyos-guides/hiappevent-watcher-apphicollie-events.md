@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 任务执行超时事件介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 任务执行超时事件 > 任务执行超时事件介绍
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:41+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:7764766c20cc77f0debb8980800930583d6265f25d3a8cdb0b10e850cf096eb4
+scraped_at: 2026-12-19T07:28:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:747d804b6458652accfb4da17a979147f0ed8e78021f963fc85597da22fd51ac
 ---
 
 ## 简介
@@ -19,7 +19,7 @@ content_hash: sha256:7764766c20cc77f0debb8980800930583d6265f25d3a8cdb0b10e850cf0
 
 **说明** 
 
-任务执行超时事件支持在[应用分身](app-clone.md)场景下使用 HiAppEvent 进行订阅，不支持在元服务场景下使用HiAppEvent 进行订阅，从 API version 22 开始支持在[输入法应用](inputmethod-application-guide.md)场景下使用 HiAppEvent 进行订阅。
+任务执行超时事件支持在[应用分身](app-clone.md)场景下使用HiAppEvent进行订阅，支持在元服务场景下使用HiAppEvent进行订阅，从API version 22开始支持在[输入法应用](inputmethod-application-guide.md)场景下使用HiAppEvent进行订阅。
 
 ## 检测原理
 

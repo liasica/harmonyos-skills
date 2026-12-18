@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-cms-en
 title: 证书CMS封装
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书CMS封装
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:53+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:494fe9c04834dcf8f7ba0ca27a4eac8b8f85506f44d65fa551bdd8f39993814b
+scraped_at: 2026-12-19T07:27:40+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:9fec6e2597f27badd0e3a67ce77a3ed8e84fdfc8a121f515929c98e2bb9c6de2
 ---
 
 从API版本22开始，支持证书CMS封装。
@@ -75,13 +75,13 @@ async function testGetEncryptedContentData() {
   try {
     let ecccertEncodingBlob: cert.EncodingBlob = {
       data: stringToUint8Array(eccCertData),
-      // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+      // 支持FORMAT_PEM和FORMAT_DER。
       encodingFormat: cert.EncodingFormat.FORMAT_PEM
     };
 
     let rsacertEncodingBlob: cert.EncodingBlob = {
       data: stringToUint8Array(rsaCertData),
-      // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+      // 支持FORMAT_PEM和FORMAT_DER。
       encodingFormat: cert.EncodingFormat.FORMAT_PEM
     };
 

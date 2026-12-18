@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-avplaye
 title: 使用AVPlayer播放音频(ArkTS)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(ArkTS) > 播放 > 使用AVPlayer播放音频(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:53+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:1538ddebac616e2b446164b0d4dd324a0ca95343001365fd93df4cbb5ba92616
+scraped_at: 2026-12-19T07:28:17+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:4321d94e5c77209aa680a0ef223360e0f3c28e8381541fc25b7314514b00d827
 ---
 
 使用[AVPlayer](media-kit-intro.md#avplayer)可以实现端到端播放原始媒体资源，本开发指导将以完整播放一首音乐作为示例，向开发者讲解AVPlayer音频播放相关功能。如需播放PCM音频数据，请使用[AudioRenderer](using-audiorenderer-for-playback.md)。
@@ -16,7 +16,7 @@ content_hash: sha256:1538ddebac616e2b446164b0d4dd324a0ca95343001365fd93df4cbb5ba
 
 **图1** 播放状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/mz0pLqwKRteqBQzHIqu09g/zh-cn_image_0000002806145980.png?HW-CC-KV=V1&HW-CC-Date=20261215T145753Z&HW-CC-Expire=31536000000&HW-CC-Sign=B44E7B564070145EB8B0F4E8BA4154772512B425B72B511AFAA066CEBD692E98)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/jegJxIzTTRedHGi326afHw/zh-cn_image_0000002838484451.png?HW-CC-KV=V1&HW-CC-Date=20261218T232816Z&HW-CC-Expire=31536000000&HW-CC-Sign=3648C67BB69A146E52E1F6BBFCA75EA9C0832FE47E6B97BDF23FD005189D5E83)
 
 状态的详细说明请参考[AVPlayerState](../harmonyos-references/arkts-apis-media-t.md#avplayerstate9)。当播放处于prepared / playing / paused / completed状态时，播放引擎处于工作状态，这需要占用系统大量的运行内存。当客户端暂时不使用播放器时，调用reset()或release()回收内存资源，做好资源利用。
 
@@ -233,12 +233,13 @@ content_hash: sha256:1538ddebac616e2b446164b0d4dd324a0ca95343001365fd93df4cbb5ba
    let fdPath = 'fd://'; // 此处仅为示意，请替换为真实资源文件URL。
    let path : string = `${this.context?.filesDir}/${this.fileName}`; // 此处仅为示意，请替换为真实的应用沙箱文件路径。
    let file = await fs.open(path);
-   try {
-     fdPath = fdPath + file.fd;
-     this.avPlayer = await media.createAVPlayer();
-     this.avPlayer.url = fdPath;
-   } finally {
-     fs.closeSync(file);
+   if (this.avPlayer) {
+     try {
+       fdPath = fdPath + file.fd;
+       this.avPlayer.url = fdPath;
+     } finally {
+       fs.closeSync(file);
+     }
    }
    ```
 4. （可选）设置音频渲染：只允许在initialized状态下，第一次调用prepare()之前设置，以便音频渲染器信息在之后生效。若媒体源包含视频，则usage默认值为STREAM\_USAGE\_MOVIE，否则usage默认值为STREAM\_USAGE\_MUSIC。rendererFlags默认值为0。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservi
 title: gameNearbyTransfer（游戏近场快传）
 breadcrumb: API参考 > 应用服务 > Game Service Kit（游戏服务） > ArkTS API > gameNearbyTransfer（游戏近场快传）
 category: harmonyos-references
-scraped_at: 2026-09-25T07:14:01+08:00
-doc_updated_at: 2026-09-24
-content_hash: sha256:4c62e3b513fb07323c883da3d803ca0d42b1327c4b9f477eecc269a65e52482c
+scraped_at: 2026-12-19T07:34:37+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:25fa1cf54da0788a0f19de7c2f6c626efe5aef2004dff477876332ebb5e338c5
 ---
 
 本模块提供接入Game Service Kit的游戏近场快传能力，包括游戏资源包传输和游戏安装包传输功能。游戏可以使用该能力实现游戏资源包和安装包在设备间的高速传输与共享。
@@ -1324,6 +1324,7 @@ acceptCollaboration(acceptParameters: Record<string, object>): Promise<void>
 import { gameNearbyTransfer } from '@kit.GameServiceKit';
 import { AbilityConstant, UIAbility } from '@kit.AbilityKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 export default class EntryAbility extends UIAbility {
   // 协同回调

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: rating开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 基础组件 > rating开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:08+08:00
+scraped_at: 2026-12-19T07:27:21+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:75ae6682e60a243d531040185d07535a40665c0bef3afd66e61b221354ecbd25
+content_hash: sha256:caae042c237a425f78cb2daaef8eea7a45bca8c5a96cea052a5b4c67104c26cb
 ---
 
 rating是评分组件，用于展示用户对某项内容的评价等级。具体用法请参考[rating](../harmonyos-references/js-components-basic-rating.md)。
@@ -37,7 +37,7 @@ rating是评分组件，用于展示用户对某项内容的评价等级。具�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/tl6WdNlyRWyayKIBDDKOIQ/zh-cn_image_0000002805985406.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFAFA464A6ED279DAB0EA48FB987102722D1FCD3D3A308969B4B95B738CCC60A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Had5mZv5QCKWqVBChJFiuA/zh-cn_image_0000002838523783.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7E61E6A27D2D9DE520CFE39664C07A0AAD17D2FAFD2F9880A77965E0DC57C05)
 
 ## 设置评分星级
 
@@ -67,7 +67,7 @@ rating组件通过设置numstars和rating属性设置评分条的星级总数和
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/yAkVoYXHS7Ge7WcZ6MzyQw/zh-cn_image_0000002834465093.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=25255C7CC69759C0254F254C5C87A3E6BE75BBF9F2C362CFC821C847552B5440)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/vGU3EO4UQDOZgJYH-Q7CEQ/zh-cn_image_0000002810523882.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=5429F99EC47F99311C2672373D77544246BD5619B3194C6BE8047AA49DD686F9)
 
 ## 设置评分样式
 
@@ -111,7 +111,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/IGOygFebT8iqSr2uyIYMlQ/zh-cn_image_0000002806145344.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D6796D140988D9DB8C8BCE8DE5BEED1CDA3C8603A8C22C79D37BD56B8584144)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/pNBI_wODSWeJ-HwbUqZOUA/zh-cn_image_0000002838483815.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E27CDCF94AA7C1917C26E859984FEF2FE2A26D70F9361DB170E2765A3CB6208)
 
 **说明** 
 
@@ -156,7 +156,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/bp2gzG9rRHyoHll6LUsJ6g/zh-cn_image_0000002834385101.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=F14E4D023AB0AB5F5F045AD6260DA711D20D398DBB2D4CFEBDB20ABA9DFA5D87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/qLCEAl8nTNmMngJ6QuhZNA/zh-cn_image_0000002810363888.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7D0C3AA40C5AAD54D251FD4326B82A4BAADA91980F5C4AD3776BB8DACEDE2CB)
 
 ## 场景示例
 
@@ -241,4 +241,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/tQrINzqUSwWR7B-YQf8e5Q/zh-cn_image_0000002805985408.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D6500A71F00C7414B25BC5A64D556B24F105DDAE2913C849315E3187C4A7F77)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/TWfIj1lfQLy-VINJNtR2JA/zh-cn_image_0000002838523785.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=766D39E67760FCE932CCC2C6BC97C6C46EE75A2A3D99B1C8285351EBA9F59599)

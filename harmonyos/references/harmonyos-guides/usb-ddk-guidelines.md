@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/usb-ddk-guide
 title: 开发适用USB协议的设备驱动
 breadcrumb: 指南 > 系统 > 硬件 > Driver Development Kit（驱动开发服务） > 扩展外设专项驱动开发 > 开发适用USB协议的设备驱动
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:37+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:f86c3cfb02c14562a1320ebc4869ad9e06949e86b82ee1564fabfee4b9141e74
+scraped_at: 2026-12-19T07:27:56+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:0fa7fcd5c47cdfb2e76cafc22d0014f958743f2ee5ad056ec20879dd48fea208
 ---
 
 ## 简介
@@ -31,12 +31,12 @@ UsbDdk（USB Driver Development Kit）是为开发者提供的USB驱动程序开
 
 **图1** UsbDdk调用原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Tb48ymZHQJ2F4qTdqotMqA/zh-cn_image_0000002834385571.png?HW-CC-KV=V1&HW-CC-Date=20261215T145737Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CB0B9C91DBA3D50A213F95C702D163C1DA8E50C7EDBFB93963B84161589108F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/YJxfVFmnTVuAr-IlyQfx3A/zh-cn_image_0000002810364358.png?HW-CC-KV=V1&HW-CC-Date=20261218T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AAAD9ADA9B5FE1FFD01967FC88CD9FAFD5A5CA6A4E7B958C9C529F41569A9A2)
 
 ## 约束与限制
 
 * UsbDdk开放API支持USB接口非标外设扩展驱动开发场景。
-* UsbDdk开放API仅允许DriverExtensionAbility生命周期内使用。
+* UsbDdk开放API仅允许在DriverExtensionAbility生命周期内使用。
 * 使用UsbDdk开放API需要在module.json5中声明匹配的ACL权限，例如ohos.permission.ACCESS\_DDK\_USB。
 
 ## 环境搭建
@@ -184,7 +184,6 @@ libusb_ndk.z.so
    使用 **usb\_ddk\_api.h** 的**OH\_Usb\_CreateDeviceMemMap**接口创建内存映射缓冲区**devMmap**，并使用**OH\_Usb\_SendPipeRequest**发送请求。
 
    ```
-   // 占用接口，同时也会卸载内核键盘驱动
    // 创建用于存放数据的缓冲区
    int32_t ret = OH_Usb_CreateDeviceMemMap(g_devHandle, bufferLen, &devMmap);
    ```

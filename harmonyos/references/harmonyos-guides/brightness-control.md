@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/brightness-co
 title: 控制亮度与常亮 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 其他开发场景 > 控制亮度与常亮 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:21+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:697a36a2ce27f11cf06cd04d418b6fce54d21606159e7bf61a8a5d247888cddb
+scraped_at: 2026-12-19T07:27:24+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2b744805358b2f123c1bee361fc975a26a4f60e7cc8020a5b3cd48fa72d63332
 ---
 
 ## 场景介绍
@@ -186,3 +186,156 @@ struct Index {
   }
 }
 ```
+
+## 实践案例
+
+### 视频播放页面亮度调节
+
+视频播放场景，支持用户在视频页调节屏幕亮度，调整完亮度退出页面后其他页面仍为系统亮度，再次进入视频页，屏幕亮度会自动恢复成页面之前保存的亮度。
+
+1. 维护页面与亮度的映射关系，初始化其他页面的亮度映射值。
+
+   ```typescript
+   private static brightnessMap: Map<string, number> =
+     new Map([[Constants.NAV_DESTINATION_DEFAULT, this.DEFAULT_BRIGHTNESS],
+       [Constants.NAV_DESTINATION_ITEM_PAY_CODE, this.MAX_BRIGHTNESS]]);
+   ```
+2. 在视频播放器组件上添加滑动组件Slider。
+
+   ```typescript
+   build() {
+     Stack({ alignContent: Alignment.BottomStart }) {
+       this.videoContent()
+       this.videoControlsBar()
+     }
+     .width(Constants.FULL_PERCENT)
+     .aspectRatio(this.isSideBySide ? Constants.VIDEO_ASPECT_RATIO : undefined)
+     .height(this.isSideBySide ? undefined : this.videoHeight)
+   }
+   ```
+3. 通过滑动组件调节屏幕亮度，并将调节的亮度值缓存。
+
+   ```typescript
+   /**
+    * Video playback page brightness adjustment execution function
+    *
+    * @param brightness Brightness value
+    */
+   public static updateVideoBrightness(brightness: number): void {
+     BrightnessUtil.setBrightness(brightness, Constants.SET_BRIGHTNESS_SLIDE);
+     BrightnessUtil.brightnessMap.set(Constants.NAV_DESTINATION_ITEM_VIDEO, brightness);
+   }
+   ```
+4. 返回首页，恢复屏幕默认亮度，重新进入视频播放页，恢复最后一次在视频播放页设置的亮度。
+
+   ```typescript
+   // Switch and listen to the routing page, and set the brightness of the cached page.
+   private navDestinationUpdateCallBack: Callback<NavDestinationInfo> = (info: NavDestinationInfo): void => {
+     switch (info.state) {
+       case uiObserver.NavDestinationState.ON_SHOWN:
+         BrightnessUtil.setBrightness(info.name as string, Constants.SET_BRIGHTNESS_CLICK);
+         BrightnessUtil.setStateBarContentColor(info.name as string, '#FFFFFF');
+         break;
+       case uiObserver.NavDestinationState.ON_HIDDEN:
+       case uiObserver.NavDestinationState.ON_BACKPRESS:
+         BrightnessUtil.setBrightness(Constants.NAV_DESTINATION_DEFAULT, Constants.SET_BRIGHTNESS_CLICK);
+         BrightnessUtil.setStateBarContentColor(info.name as string, '#000000');
+         break;
+       default:
+         break;
+     }
+   };
+
+   public registerNavigationListener(): void {
+     uiObserver.on('navDestinationUpdate', this.navDestinationUpdateCallBack);
+   }
+
+   public unregisterNavigationListener(): void {
+     uiObserver.off('navDestinationUpdate', this.navDestinationUpdateCallBack);
+   }
+   ```
+
+### 视频播放时页面常亮设置
+
+视频播放场景，在视频播放期间，即使用户没有屏幕交互操作，也希望保持屏幕常亮，直至视频播放完成或退出视频播放页。
+
+1. 视频播放时保持屏幕常亮，暂停或退出页面，取消屏幕常亮。
+
+   ```typescript
+   Video({
+     src: $rawfile('video1.mp4'),
+     previewUri: $r('app.media.img_preview'),
+   })
+     .loop(true)
+     .width(Constants.FULL_PERCENT)
+     .height(Constants.FULL_PERCENT)
+     .onStart(() => {
+       this.brightnessViewModel.setWindowKeepScreenState(true);
+     })
+     .onPause(() => {
+       this.brightnessViewModel.setWindowKeepScreenState(false);
+     })
+   ```
+2. 使用[setWindowKeepScreenOn()](../harmonyos-references/arkts-apis-window-window.md#setwindowkeepscreenon9)接口设置屏幕常亮。
+
+   ```typescript
+   /**
+    * Keep screen brightness
+    *
+    * @param isKeepOn true: keep; false: cancel keep
+    */
+   public static setWindowKeepScreenState(isKeepOn: boolean): void {
+     try {
+       BrightnessUtil.windowClass?.setWindowKeepScreenOn(isKeepOn, (err: BusinessError) => {
+         const errCode: number = err.code;
+         if (errCode) {
+           hilog.error(0x0000, TAG, `Failed set window keep screen state, errorCode: ${err.code}`);
+           return;
+         }
+         hilog.info(0x0000, TAG, `Success set window keep screen state`);
+       });
+     } catch (err) {
+       hilog.error(0x0000, TAG, `Failed set window keep screen state, errorCode: ${err.code}`);
+     }
+   }
+   ```
+
+### 付款码页面高亮设置
+
+一些包含支付功能的应用，用户进入付款码页面，应用自动设置屏幕最高亮度，退出付款码页面，恢复屏幕默认亮度。
+
+1. 内存中维护一个页面与亮度的映射关系。
+
+   ```typescript
+   private static brightnessMap: Map<string, number> =
+     new Map([[Constants.NAV_DESTINATION_DEFAULT, this.DEFAULT_BRIGHTNESS],
+       [Constants.NAV_DESTINATION_ITEM_PAY_CODE, this.MAX_BRIGHTNESS]]);
+   ```
+2. 监听页面切换事件，进入付款码页面，设置高亮，返回首页，恢复屏幕默认亮度。
+
+   ```typescript
+   // Switch and listen to the routing page, and set the brightness of the cached page.
+   private navDestinationUpdateCallBack: Callback<NavDestinationInfo> = (info: NavDestinationInfo): void => {
+     switch (info.state) {
+       case uiObserver.NavDestinationState.ON_SHOWN:
+         BrightnessUtil.setBrightness(info.name as string, Constants.SET_BRIGHTNESS_CLICK);
+         BrightnessUtil.setStateBarContentColor(info.name as string, '#FFFFFF');
+         break;
+       case uiObserver.NavDestinationState.ON_HIDDEN:
+       case uiObserver.NavDestinationState.ON_BACKPRESS:
+         BrightnessUtil.setBrightness(Constants.NAV_DESTINATION_DEFAULT, Constants.SET_BRIGHTNESS_CLICK);
+         BrightnessUtil.setStateBarContentColor(info.name as string, '#000000');
+         break;
+       default:
+         break;
+     }
+   };
+
+   public registerNavigationListener(): void {
+     uiObserver.on('navDestinationUpdate', this.navDestinationUpdateCallBack);
+   }
+
+   public unregisterNavigationListener(): void {
+     uiObserver.off('navDestinationUpdate', this.navDestinationUpdateCallBack);
+   }
+   ```

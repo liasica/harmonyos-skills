@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/start-flight-
 title: 拉起航班类应用（startAbilityByType）
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用间跳转 > 拉起指定类型的应用 > 拉起航班类应用（startAbilityByType）
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:49+08:00
+scraped_at: 2026-12-19T07:27:00+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:1567eea94e6ce692da19dc0a2a28689d63612418eab8616a1e6f213138cdb845
+content_hash: sha256:859c04317e3eca7402175a622eda7a023b1a5f46a0ef5bfc27804a811cc3c2be
 ---
 
 本章节介绍如何拉起航班类应用扩展面板。
@@ -88,7 +88,7 @@ startAbilityByType接口中type字段为flight，支持按航班号查询、按�
 
    效果示例图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/T0-oovTyQeS0-uqTBvvY0g/zh-cn_image_0000002805984506.png?HW-CC-KV=V1&HW-CC-Date=20261215T145649Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBEB55BDFB8EBB632BB7EF41617354E3A7307997AC3D779B5784151B8155E581)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/zIYjE3YYRCuthgv41E-U1g/zh-cn_image_0000002810362980.png?HW-CC-KV=V1&HW-CC-Date=20261218T232659Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE4D20FF93CD2149C9610E066AD5BF9EE314AEAD66FCF30150797ED097D8EE74)
 
 ## 目标方开发步骤
 

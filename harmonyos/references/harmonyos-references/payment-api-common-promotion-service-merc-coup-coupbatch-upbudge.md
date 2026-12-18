@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 修改券批次预算
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 通用接口 > 运营工具 > 商家券 > 券批次 > 修改券批次预算
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:09+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:4c9ab4dfc08d6470fd188f7e4f2a3998aacb16c5606e0b9fa0a2d6b1ec6b8c09
+scraped_at: 2026-12-19T07:35:00+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:055a5e05d3ded27c7e26552d16d9457923b84524295c0bfd70939094ec2b8320
 ---
 
 ## 功能介绍
@@ -54,7 +54,7 @@ content_hash: sha256:4c9ab4dfc08d6470fd188f7e4f2a3998aacb16c5606e0b9fa0a2d6b1ec6
 
 ## **请求示例**
 
-```json
+```http
 POST /api/merchantgrow/v1/merchantcoupon/couponbatch/update/budget HTTP/1.1
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":1684117602555,"authId":"120291744647139***","headerSign":"u+H1Oe3fXV9mGCES89XA7tSjp8+TELYgG4bKyECwrVGwwExHtdWTnKc4WvEpfjLzpzKE2/+KYaq1*********************8r6X46b7491N1jKg/lOG7eAFfwjEWJu5JyvY5KunSeE6DiKs=","bodySign":"yWDtXOBqDoItPgHmF57L6U5G7F/LhsILChu8YSpVV0HwRQCzdGAz53wDkCRLiAEVGDD*********************Pj10iUIFeaszpiRT2aQDaqLGaxvta6J5UxIUmAp+wGdV/juGEvQ="}
 Content-Type: application/json
@@ -90,7 +90,7 @@ Content-Type: application/json
 
 ## **响应示例**
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

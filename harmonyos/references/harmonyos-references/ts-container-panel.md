@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: Panel
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 已停止维护的组件与接口 > Panel
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:22+08:00
+scraped_at: 2026-12-19T07:31:07+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:9b4d333f0c817d2b63b1c835184c03a9b09346519238c750ec71ec42f4a16521
+content_hash: sha256:aa6d7f3a4d1ffcd6440975e1cfb1fd34525126e92a06f1146e3068d4e552de41
 ---
 
 可滑动面板，提供一种轻量的内容展示窗口，方便在不同尺寸中切换。
@@ -385,4 +385,4 @@ struct PanelExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/o9TxuOGWRsGRRoXJkUlARw/zh-cn_image_0000002834387535.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150021Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A64529E67C5AC19E64F707AA27EACFB2A7F91542ACE9045BA224E1C35AACEBF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/lTBXrFfkS9GqNxBTjtNV8A/zh-cn_image_0000002810366308.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233106Z&HW-CC-Expire=31536000000&HW-CC-Sign=52B41E3C3FA55609952CBEC285CE604789323203ED56AEBE000C5B10DBEF954C)

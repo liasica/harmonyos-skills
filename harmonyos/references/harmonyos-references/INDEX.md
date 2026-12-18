@@ -1,6 +1,6 @@
 # API 参考（harmonyos-references）
 
-共 4861 篇文档。
+共 4863 篇文档。
 
 - [AuthenticationExtensionsClientOutputs](_authentication_extensions_client_outputs.md)
 - [FIDO2_AttestationFormatsArray](_f_i_d_o2___attestation_formats_array.md)
@@ -2600,6 +2600,7 @@
 - [Camera错误码](errorcode-camera.md)
 - [Canvas组件错误码](errorcode-canvas.md)
 - [ArkTS API错误码](errorcode-car.md)
+- [车辆感知错误码](errorcode-carawareness.md)
 - [证书错误码](errorcode-cert.md)
 - [证书管理错误码](errorcode-certmanager.md)
 - [证书管理对话框错误码](errorcode-certmanagerdialog.md)
@@ -3143,6 +3144,7 @@
 - [@ohos.advertising.AutoAdComponent (轮播广告展示组件)](js-apis-autoadcomponent.md)
 - [@ohos.multimedia.avCastPickerParam (投播组件参数)](js-apis-avcastpickerparam.md)
 - [@ohos.multimedia.avsession (媒体会话管理)](js-apis-avsession.md)
+- [@ohos.multimodalAwareness.carAwareness (车辆感知)](js-apis-awareness-carawareness.md)
 - [@ohos.multimodalAwareness.deviceStatus (设备状态感知)](js-apis-awareness-devicestatus.md)
 - [@ohos.multimodalAwareness.metadataBinding (元数据绑定)](js-apis-awareness-metadatabinding.md)
 - [@ohos.multimodalAwareness.motion (动作感知能力)](js-apis-awareness-motion.md)

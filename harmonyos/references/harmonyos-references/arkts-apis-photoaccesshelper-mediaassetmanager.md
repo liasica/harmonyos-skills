@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (MediaAssetManager)
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS API > @ohos.file.photoAccessHelper (相册管理模块) > Class (MediaAssetManager)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:20+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:15d2791e0e88303e33f67a25353244acfa7d4b9e62f2ee8bd3cdc65050b80965
+scraped_at: 2026-12-19T07:34:03+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:90048f16f537fbebc8530ad37ce8855eae9a9fd69cb2ba2a3d3e58c36499dfbb
 ---
 
 媒体资产管理类，管理媒体资源读取。
@@ -431,8 +431,8 @@ static loadMovingPhoto(context: Context, imageFileUri: string, videoFileUri: str
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
-| 14000011 | Internal system error. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| 14000011 | MediaLibrary inner fail. Possible causes:  User file client initialization failed, possible causes: (1)Database exception. (2)IPC timeout. Please retry. |
 
 **示例：**
 

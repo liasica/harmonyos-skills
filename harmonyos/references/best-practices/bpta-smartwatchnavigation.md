@@ -3,23 +3,23 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smartwatch
 title: 智能穿戴导航协同
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 典型全场景协同开发案例 > 智能穿戴导航协同
 category: best-practices
-scraped_at: 2026-12-16T17:15:14+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:42a1e083a8960c04e82962bfe339b327aafffcd6f69f18a357f6f927c003ab8e
+scraped_at: 2026-12-19T07:35:22+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:1c7a98088f772012d12d9fb35356230dd72369ff40cbe8c9ab854ee0d438da04
 ---
 
 ## 概述
 
 本文以智能手表的协同导航功能为典型案例，系统阐述了手机与智能穿戴设备通过通信协作实现地图导航的技术方案，主要包含了智能穿戴设备协同导航的体验设计、方案设计、界面开发及功能开发。
 
-* [体验设计](bpta-smartwatchnavigation.md#section1736651042110)：从设计与交互层面，展示智能穿戴设备协同导航的体验设计要点。
-* [方案设计](bpta-smartwatchnavigation.md#section8229111792118)：从交互流程层面，展示智能穿戴设备协同导航应用整体的实现方案。
-* [界面开发](bpta-smartwatchnavigation.md#section15111857670)：从手机与智能穿戴设备双端，展示手机与智能穿戴设备协同导航中的界面开发要点。
-* [功能开发](bpta-smartwatchnavigation.md#section88311141387)：展示智能穿戴设备协同导航应用中的核心功能开发的原理与开发步骤。
+* [体验设计](bpta-smartwatchnavigation.md#体验设计)：从设计与交互层面，展示智能穿戴设备协同导航的体验设计要点。
+* [方案设计](bpta-smartwatchnavigation.md#方案设计)：从交互流程层面，展示智能穿戴设备协同导航应用整体的实现方案。
+* [界面开发](bpta-smartwatchnavigation.md#界面开发)：从手机与智能穿戴设备双端，展示手机与智能穿戴设备协同导航中的界面开发要点。
+* [功能开发](bpta-smartwatchnavigation.md#功能开发)：展示智能穿戴设备协同导航应用中的核心功能开发的原理与开发步骤。
 
 ## 体验设计
 
-本章节从[UX设计](bpta-smartwatchnavigation.md#section10370135220120)和[UI交互](bpta-smartwatchnavigation.md#section1914862101311)两个维度，详细阐述智能穿戴设备协同导航的体验设计方案。
+本章节从[UX设计](bpta-smartwatchnavigation.md#ux设计)和[UI交互](bpta-smartwatchnavigation.md#ui交互)两个维度，详细阐述智能穿戴设备协同导航的体验设计方案。
 
 ### UX设计
 
@@ -47,7 +47,7 @@ content_hash: sha256:42a1e083a8960c04e82962bfe339b327aafffcd6f69f18a357f6f927c00
 
 ### 实现方案
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/H6RT5GeBRRS_b-_0wK2-8Q/zh-cn_image_0000002806947760.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA60AAD7513D21D3DE8C9B1241CB1BB377C44BA821B78E7487D60567B6DC5BBC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/66Nnv9sFRpC8rahI2Av59g/zh-cn_image_0000002810587112.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=33BDD18822BF60B9E6865AC26B0912DE59A16CA30CE99796D23BD1636D9893F1)
 
 ## 界面开发
 
@@ -79,18 +79,19 @@ content_hash: sha256:42a1e083a8960c04e82962bfe339b327aafffcd6f69f18a357f6f927c00
 
 ## 功能开发
 
-本章节将详细解析智能穿戴设备协同导航的核心功能开发，重点阐述[地图操作](bpta-smartwatchnavigation.md#section1084068101014)、[互联通信](bpta-smartwatchnavigation.md#section5132818141013)、[消息通知](bpta-smartwatchnavigation.md#section113733017108)和[振感提示](bpta-smartwatchnavigation.md#section15991113613101)四大核心功能的实现方案，为开发者提供明确的技术指导。
+本章节将详细解析智能穿戴设备协同导航的核心功能开发，重点阐述[地图操作](bpta-smartwatchnavigation.md#地图操作)、[互联通信](bpta-smartwatchnavigation.md#互联通信)、[消息通知](bpta-smartwatchnavigation.md#消息通知)和[振感提示](bpta-smartwatchnavigation.md#振感提示)四大核心功能的实现方案，为开发者提供明确的技术指导。
 
 ### 地图操作
 
-地图操作主要涉及地图展示以及地图绘制两个功能，地图展示能力开发者可以参考[显示地图](../harmonyos-guides/map-presenting.md)。
+地图操作主要涉及地图展示以及地图绘制两个功能，地图展示能力开发者可以参考[显示地图](https://developer.huawei.ditamap)。
 
-智能穿戴设备协同导航的地图绘制功能通过[MapComponentController](../harmonyos-references/map-map-mapcomponentcontroller.md)实现，具体包含以下核心操作：
+智能穿戴设备协同导航的地图绘制功能通过[Class (MapComponentController)](https://developer.huawei.ditamap)实现，具体包含以下核心操作：
 
 **地图点击（目的地标记）：**
 
-**图1** 地图点击操作时序图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/x6RKydOhSmS726g4REfkYA/zh-cn_image_0000002835387427.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=550EF353150DE5F28C73369E6A5332793DE6BE560DAFF04793C8B546BD9C58A7 "单击放大")
+**图1** 地图点击操作时序图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/wos80kYYQoeKGQWGcG5mZQ/zh-cn_image_0000002838707047.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE6CE400C8229E3876B2D069C3652E55BF71D4D242377BB6DE1DF8954AEA6AFA)
 
 开发步骤如下：
 
@@ -137,7 +138,7 @@ content_hash: sha256:42a1e083a8960c04e82962bfe339b327aafffcd6f69f18a357f6f927c00
      }
    }
    ```
-2. 监听destination\_Position变化，调用[addMarker()](../harmonyos-references/map-map-mapcomponentcontroller.md#addmarker)动态更新目的地地图标记。
+2. 监听destination\_Position变化，调用[addMarker()](https://developer.huawei.ditamap)动态更新目的地地图标记。
 
    ```typescript
    // Destination location information obtained based on the map click event.
@@ -201,57 +202,57 @@ content_hash: sha256:42a1e083a8960c04e82962bfe339b327aafffcd6f69f18a357f6f927c00
        drawRouteUtil.drawRoute(this.mapController, result.routes[0].steps[0].roads)
      })
    ```
-2. 通过调用[addPolyline()](../harmonyos-references/map-map-mapcomponentcontroller.md#addpolyline)接口，结合导航路线信息，绘制可视化路径。
+2. 通过调用[addPolyline()](https://developer.huawei.ditamap)接口，结合导航路线信息，绘制可视化路径。
 
-   ```screen
-   /*
-    * Draw a navigation route on a map
-    * The first parameter needs to be transferred to MapComponentController to operate the map.
-    * The second parameter needs to pass in the navigation information to draw the navigation route.
-    * @param mapController : map controller for drawing markers or routes on a map.
-    * @param steps : Navigation route information obtained through the Map Kit
-    */
-   async drawRoute(mapController: map.MapComponentController | undefined, steps: Array<navi.RouteRoad>) {
-     if (mapController === undefined) {
-       hilog.info(0X0000, TAG, 'Drawing failed');
-       return;
-     }
-     let roads: Array<mapCommon.LatLng> = [];
-     let des_arr: RouteInfomation[] = [];
-     for (let index = 0; index < steps.length; index++) {
-       for (let i = 0; i < steps[index].polyline.length; i++) {
-         roads.push(steps[index].polyline[i]);
-         des_arr.push(new RouteInfomation(steps[index].action as string, steps[index].distance, steps[index].duration))
-       }
-     }
+```typescript
+  /*
+   * Draw a navigation route on a map
+   * The first parameter needs to be transferred to MapComponentController to operate the map.
+   * The second parameter needs to pass in the navigation information to draw the navigation route.
+   * @param mapController : map controller for drawing markers or routes on a map.
+   * @param steps : Navigation route information obtained through the Map Kit
+   */
+  async drawRoute(mapController: map.MapComponentController | undefined, steps: Array<navi.RouteRoad>) {
+    if (mapController === undefined) {
+      hilog.info(0X0000, TAG, 'Drawing failed');
+      return;
+    }
+    let roads: Array<mapCommon.LatLng> = [];
+    let des_arr: RouteInfomation[] = [];
+    for (let index = 0; index < steps.length; index++) {
+      for (let i = 0; i < steps[index].polyline.length; i++) {
+        roads.push(steps[index].polyline[i]);
+        des_arr.push(new RouteInfomation(steps[index].action as string, steps[index].distance, steps[index].duration))
+      }
+    }
 
-     // The route segment information is stored in the AppStorage and then sent to the watch through the WearEngine.
-     AppStorage.setOrCreate('routeInfomation', des_arr);
+    // The route segment information is stored in the AppStorage and then sent to the watch through the WearEngine.
+    AppStorage.setOrCreate('routeInfomation', des_arr);
 
-     let polylineOption: mapCommon.MapPolylineOptions = {
-       points: roads,
-       color: 0xFF089C57,
-       jointType: mapCommon.JointType.ROUND,
-       width: 24
-     };
+    let polylineOption: mapCommon.MapPolylineOptions = {
+      points: roads,
+      color: 0xFF089C57,
+      jointType: mapCommon.JointType.ROUND,
+      width: 24
+    };
 
-     // Use MapComponentController to draw a route on a map
-     mapController.addPolyline(polylineOption).then(() => {
-       hilog.info(0X0000, TAG, 'Drawing success');
-     })
-     .catch((error: Error) => {
-       let err = error as BusinessError;
-       if (err.code) {
-         hilog.error(0x0000, TAG,
-           `Failed to add poly line. Cause code: ${err.code}, message: ${err.message}`);
-       }
-     });
-   }
-   ```
+    // Use MapComponentController to draw a route on a map
+    mapController.addPolyline(polylineOption).then(() => {
+      hilog.info(0X0000, TAG, 'Drawing success');
+    })
+    .catch((error: Error) => {
+      let err = error as BusinessError;
+      if (err.code) {
+        hilog.error(0x0000, TAG,
+          `Failed to add poly line. Cause code: ${err.code}, message: ${err.message}`);
+      }
+    });
+  }
+```
 
 **说明** 
 
-地图实现依赖Map Kit能力，使用前首先需要申请Map服务，详情请参考Map Kit[开发准备](../harmonyos-guides/map-config-agc.md)。
+地图实现依赖Map Kit能力，使用前首先需要申请Map服务，详情请参考Map Kit[开发准备](https://developer.huawei.ditamap)。
 
 ### 互联通信
 
@@ -267,7 +268,7 @@ content_hash: sha256:42a1e083a8960c04e82962bfe339b327aafffcd6f69f18a357f6f927c00
 
 在对端消息监听（手机端与智能穿戴设备端均使用，监听对方发来的消息）的回调中，会对发送的消息进行转码，并根据TAG标志位进行数据的存储，分别用于不同的逻辑。
 
-```screen
+```typescript
 /**
  * Callback Method for Listening to Peer Communication.
  */
@@ -299,8 +300,8 @@ private onMsgCallback: Callback<wearEngine.P2pMessage> = (data: wearEngine.P2pMe
     }
   } catch (err) {
     let error = err as BusinessError;
-    hilog.error(0x0000, 'CommunicationUtils.onMsgCallback',
-      `Json.parse error,err.code is ${error.code}, messsage is ${error.message}`);
+    hilog.error(0x0000, 'onMsgCallback',
+      `Json.parse error,err.code is ${error.code}, message is ${error.message}`);
   }
 }
 ```
@@ -346,11 +347,11 @@ notifyMessage() {
 
 **说明** 
 
-消息通知依赖Wearengine服务，详情可参考[智能穿戴应用开发](bpta-smartwatch.md)与[穿戴设备模板化通知](../harmonyos-guides/device_notification.md)。
+消息通知依赖WearEngine服务，详情可参考[智能穿戴应用开发](bpta-smartwatch.md)与[穿戴设备模板化通知](../harmonyos-guides/device_notification.md)。
 
 ### 振感提示
 
-在导航过程中，智能穿戴设备需通过振动反馈机制向用户提供振动提示。
+在导航过程中，智能穿戴设备通过振动反馈机制向用户提供振动提示。
 
 ```typescript
 // Vibration Tools Class

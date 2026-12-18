@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/enterprisespa
 title: 文件外发管控
 breadcrumb: 指南 > 应用服务 > Enterprise Space Kit（企业数字空间服务） > 空间互传 > 文件外发管控
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:07+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:8505045985e790705ebcb6972369e5a3872eb45e438a6ece36c5aed0a90945f6
+scraped_at: 2026-12-19T07:28:34+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:044a0dc8c468cc105523bcb2432654cf9c37052601fb5f3d54e78559ea0135d0
 ---
 
 从API版本6.0.0(20)开始，支持设置和获取审批信息、配置空间互传单双通策略的能力。
 
 ## 场景介绍
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/xev4DDbzQbGy-VARGL_Swg/zh-cn_image_0000002806146318.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145807Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3861104E6E9958217B0DED9D96147E304A63C6AF6C49FCD997267C46E572781)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/44xhyZfEQ06T0bFnY6BIDQ/zh-cn_image_0000002838484785.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232833Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BE7402CEA8E4C13A41F166E43A57D0BDE2FDFCC6D22F2D7CEDFABADA3AF1D1B)
 
 支持在文件传输场景中，通过设置空间的单通或双通策略，灵活配置应用文件在空间间的外发权限，实现安全可控的跨空间文件共享。当文件外发需纳入审批流程管控时，系统支持配置相关审批信息。同时，通过调用审批状态同步接口，实时获取审批结果，确保外发流程的安全与合规。
 
@@ -80,7 +80,7 @@ content_hash: sha256:8505045985e790705ebcb6972369e5a3872eb45e438a6ece36c5aed0a90
      static setAuditInfo(transactionNum: string, dstInfo: fileTransfer.AuditInfo): number {
        try {
          const ret: number = fileTransfer.setAuditInfo(transactionNum, dstInfo);
-         hilog.info(DOMAIN, TAG, `Succeeded in setting audit info, number:`, ret);
+         hilog.info(DOMAIN, TAG, `Succeeded in setting audit info, ret: ${ret}`);
          return ErrCode.OK;
        } catch (err) {
          hilog.error(DOMAIN, TAG, `Failed to set audit info. Code: ${err?.code}, message: ${err?.message}`);

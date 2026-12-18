@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-phone
 title: 华为账号一键登录（获取手机号和UnionID/OpenID）
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 登录 > 华为账号一键登录（获取手机号和UnionID/OpenID）
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:02+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:cb60cc6059b23f53005b1f49ca0874eb5ded1b71b0bcf1f6da5cf81ef314d3c7
+scraped_at: 2026-12-19T07:28:27+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:570b7632433955430f43398f2fcc6d312748074f050a3e06c1cd2853254dcda8
 ---
 
 ## 概述
@@ -44,13 +44,13 @@ content_hash: sha256:cb60cc6059b23f53005b1f49ca0874eb5ded1b71b0bcf1f6da5cf81ef31
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/8-VrEk9QQ8mQKcsth8sTTA/zh-cn_image_0000002834465927.png?HW-CC-KV=V1&HW-CC-Date=20261215T145801Z&HW-CC-Expire=31536000000&HW-CC-Sign=268AB561D3724343815589E375CD5DB6B24AE45783A26923DB6E93399E569DDC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/R5_gCUuaSeObIrUR_0AFzw/zh-cn_image_0000002810524710.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E8BD83CB708A6D28B99A0F66F5AD68D5F006DA517A3F504372F986A642247A9)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/KKMUFaOXSF-LzhmGdl0Isg/zh-cn_image_0000002806146174.png?HW-CC-KV=V1&HW-CC-Date=20261215T145801Z&HW-CC-Expire=31536000000&HW-CC-Sign=772BB3A5828A34078E657318495F52DC6A21E02E002EABEC800C3C47EFD3840A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/luv2wp8KTKC7yq3IEk-aPw/zh-cn_image_0000002838484643.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=6723C94D255AD056FA37143DF5BC5F58F1F2C97E7E5BAE8DA016C3694E3712D7)
 
 ## 登录页面UX设计规范
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Lt4r3EmJTJKYaDxrgfz5nw/zh-cn_image_0000002834385933.png?HW-CC-KV=V1&HW-CC-Date=20261215T145801Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF438B875A303C280FC156EDF48E6DA5DBF7077DCD1426E25510019A544AD2D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/Shjye8k9QomqEBvd3Za_Gw/zh-cn_image_0000002810364716.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB12F5D2424F126C382918C0E86DF08F8EECBE150F4C9FBA65E69BE1E4892857)
 
 一键登录按钮的用户体验和UX设计需符合[【华为账号一键登录】按钮](../design-guides/id-0000001880001344.md#section41792374210)规范，用户体验设计图2中的华为标志按钮可参考[华为账号登录视觉规范](../design-guides/id-0000001880001344.md#section61791745172816)中的样式三。不符合规范的UX设计可能会对应用上架和用户体验带来影响。一键登录按钮的样式设计具体可以参考[华为账号登录按钮类型](../harmonyos-references/account-api-component-manager.md#style)。
 
@@ -58,7 +58,7 @@ content_hash: sha256:cb60cc6059b23f53005b1f49ca0874eb5ded1b71b0bcf1f6da5cf81ef31
 
 用户使用华为账号一键登录能力，注册/登录应用时，可能存在多种场景，应用可参照以下流程，根据自身业务场景进行设计。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/OaZjxdkYR8OZ67Fc9D_Ckg/zh-cn_image_0000002805986246.png?HW-CC-KV=V1&HW-CC-Date=20261215T145801Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D46511FD09F087903BEE2AAEBE00399B947C70D0741027F3B588364A27B2E6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/f_OySUNaTb2mkDBXj_Wzyw/zh-cn_image_0000002838524613.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF8681855A7B2B94071A99F9FE4DFF3AFA73B79077830DFDA71DD3F4DE7D930D)
 
 **说明** 
 
@@ -72,7 +72,7 @@ content_hash: sha256:cb60cc6059b23f53005b1f49ca0874eb5ded1b71b0bcf1f6da5cf81ef31
 
 **图1** 华为账号一键登录（用户首次登录应用）流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/a5Vz4aHrQ7ulydvL3mPVhg/zh-cn_image_0000002834465929.png?HW-CC-KV=V1&HW-CC-Date=20261215T145801Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DABD8B5139B6FEE2FB9B440FD621B36ADDEAFAD054A4D8B25DFB011EDD58F18)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/7VqOLsWZRUKv-GNfrWvXuQ/zh-cn_image_0000002810524712.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=5661DFCC4D01DA55AEDCE8C4D7AA6E21D4DABD8AE6F1C1E2EC4DEB378E1C9396)
 
 流程说明：
 
@@ -102,7 +102,7 @@ content_hash: sha256:cb60cc6059b23f53005b1f49ca0874eb5ded1b71b0bcf1f6da5cf81ef31
 
 **图2** 华为账号一键登录（用户非首次登录应用）流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Aw3I9mOUR26D7ygbc5xWZQ/zh-cn_image_0000002806146176.png?HW-CC-KV=V1&HW-CC-Date=20261215T145801Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB6B2D06D69C1091A9755CE00FA794F838111BEA4786F92B75B28EB9786FC5CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/Rnn4ouURRpGctJH0WlGqVg/zh-cn_image_0000002838484645.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A280661AB4D9BD9787C321447EA60AA22F8EB5AB5108A5B46D61CB359B58CC8)
 
 流程说明：
 
@@ -895,7 +895,7 @@ content_hash: sha256:cb60cc6059b23f53005b1f49ca0874eb5ded1b71b0bcf1f6da5cf81ef31
            .margin({ bottom: 60 })
            .onProgressChange((event) => {
              hilog.info(this.domainId, this.logTag,
-               'onProgressChange: ', (event ? event.newProgress : -1));
+               'onProgressChange: %{public}d', (event ? event.newProgress : -1));
              this.progress = event ? event.newProgress : 0;
            })
            .darkMode(WebDarkMode.Auto)
@@ -953,7 +953,7 @@ content_hash: sha256:cb60cc6059b23f53005b1f49ca0874eb5ded1b71b0bcf1f6da5cf81ef31
 2. 在DevEco Studio菜单栏点击View > Tool Windows > Kit Assistant，或使用快捷键Alt + K，进入Kit Assistant页面。
 3. 在左侧目录中点击选中AccountKit > QuickLoginButton，并拖拽至新创建的容器中。即可在当前位置插入相应的代码片段。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/Jj4INfv9SfWzX_0DAnEAhg/zh-cn_image_0000002834385935.png?HW-CC-KV=V1&HW-CC-Date=20261215T145801Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9FC42091005C791C54C4F97FB5F080FFBF64989198FC862AA227678F82DED45)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/058nRHXIQ0af-nZb4SuLgw/zh-cn_image_0000002810364718.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=B460530DD3118913AE1C0ED9FCE2F99159605C1509F588541A896078438B284D)
 
    若代码片段插入失败，可查询[快速插入场景化代码片段](ide-kit-assistant.md)的说明排查原因。
 4. 在自动生成的代码段的getQuickLoginAnonymousPhone函数中，执行executeRequest函数可获取响应结果。
@@ -987,7 +987,7 @@ content_hash: sha256:cb60cc6059b23f53005b1f49ca0874eb5ded1b71b0bcf1f6da5cf81ef31
 
 业务流程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Wlvz5yj1SlmuDrobDDAzsQ/zh-cn_image_0000002805986248.png?HW-CC-KV=V1&HW-CC-Date=20261215T145801Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C6DDD8824BC1297773DC7202542A25AFD9CC2D32EF3A248FAB09F2ACB9415B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/blMbDO5eT8KKzLkOdNypRg/zh-cn_image_0000002838524615.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A96BC2C71228F979EFAF2AAF710E6616515DA7F014BDB084D16FBBEDE82A994)
 
 * 准备：
 
@@ -1062,11 +1062,11 @@ content_hash: sha256:cb60cc6059b23f53005b1f49ca0874eb5ded1b71b0bcf1f6da5cf81ef31
 
 1. 在客户端获取到Authorization Code之后，传送给服务端接口；在服务端使用Authorization Code获取华为账号绑定的手机号、UnionID、OpenID。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/f1GGesNlTjW44Woq-Cg-dQ/zh-cn_image_0000002834465931.png?HW-CC-KV=V1&HW-CC-Date=20261215T145801Z&HW-CC-Expire=31536000000&HW-CC-Sign=886C2D9DF61CBF1A4CB33529E03345FA45024538094B544DB766A741BCD6F6D8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/V4npo2QPT2edK8t-J3ZgmA/zh-cn_image_0000002810524714.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCABB3068A8C7D6DDCADC128F814A35BFFDABE0EA05C8DF706E2C372E32B8E7B)
 2. 根据应用登录方案使用华为账号绑定的手机号、UnionID、OpenID登录成功后，应用服务端返回用户信息给应用客户端，应用客户端可根据需要进行本地持久化存储，例如：登录状态、用户账号名、手机号、用户身份标识等。
 3. 在应用客户端首页或个人信息页等位置，对当前登录用户信息进行展示，举例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/CzZNOHL3TQiI4T1FyKx42A/zh-cn_image_0000002806146178.png?HW-CC-KV=V1&HW-CC-Date=20261215T145801Z&HW-CC-Expire=31536000000&HW-CC-Sign=880AB492A6FA0618C2487DAB17A59758EF4FCF489D194A722D21975F511A0698 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/zOHbaAJCR2KrcTz0iFDuqQ/zh-cn_image_0000002838484647.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFBEA690F77D21C17DFA94C1A7C6C8AC5148EA11F834793941EE93D2771492A6 "单击放大")
 
 ## 开发后验证
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-utils-al
 title: 使用Sort进行通用和自然语言排序
 breadcrumb: 指南 > 系统 > 基础功能 > FAST Kit（算法加速服务） > 高性能算法工具 > 使用Sort进行通用和自然语言排序
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:06+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:0787a2ef3e61f674d7497b9234a3b274dd1e0ca9457133cb746e2034152e67f3
+scraped_at: 2026-12-19T07:27:55+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:a834472b13fccaa012d8819cdae746676c579ffca23d26ded8b1dec6fa0cb579
 ---
 
 从API版本26.0.0开始，FAST Kit提供Algorithm算法库用于通用数据类型的排序操作，支持任意类型的完整排序、部分排序以及自然语言字符串排序。
@@ -139,7 +139,40 @@ Algorithm算法库适用于以下场景：
 4. 调用HMS\_FAST\_Algo\_PartialSortAt进行部分排序。
 5. 检查返回值确认操作是否成功。
 
-   ```cpp
+   ```
+   #include "FASTKit/fast_utils_algorithm.h"
+   #include <cstdio>
+
+   int main() {
+       const char* arr[] = {"file10.txt", "file2.txt", "file1.txt", "file20.txt", "file3.txt"};
+       size_t length = sizeof(arr) / sizeof(arr[0]);
+       
+       HMS_FAST_SortData data = {sizeof(char*), length, const_cast<char**>(arr)};
+       
+       // 升序排序
+       FAST_ErrorCode ret = HMS_FAST_Algo_NaturalSort(&data, 1);
+       if (ret != FAST_ERROR_CODE_SUCCESS) {
+           printf("Natural sort failed with error code: %d\n", ret);
+           return -1;
+       }
+       
+       // 排序后：file1.txt, file2.txt, file3.txt, file10.txt, file20.txt
+       for (size_t i = 0; i < length; i++) {
+           printf("%s\n", arr[i]);
+       }
+       
+       return 0;
+   }
+   ```
+
+### 自然语言排序使用步骤
+
+1. 构造HMS\_FAST\_SortData结构体（注意sizeOf必须为sizeof(char\*)）。
+2. 指定排序方向（ascend：非零为升序，零为降序）。
+3. 调用HMS\_FAST\_Algo\_NaturalSort进行自然语言排序。
+4. 检查返回值确认排序是否成功。
+
+   ```
    #include "FASTKit/fast_utils_algorithm.h"
    #include <cstdio>
 

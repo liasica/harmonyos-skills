@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/start-authent
 title: 发起认证
 breadcrumb: 指南 > 系统 > 安全 > User Authentication Kit（用户认证服务） > 发起认证
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:28+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:a5561de8f525168485fc2dc043395e8639844b27310404609f7b0fa20b211ba5
+scraped_at: 2026-12-19T07:27:47+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:8157dcb55956cee6f2d31c9394c8611c2aa03fc35c87eef3b84a1582e20ccd16
 ---
 
 应用发起身份认证请求，获取身份认证结果，以访问受保护的系统、服务或应用的功能和数据，包括用户个人数据。
 
 ## 接口说明
 
-具体参数、返回值、错误码等描述，请参考对应的[userAuth.getUserAuthInstance](../harmonyos-references/js-apis-useriam-userauth.md#userauthgetuserauthinstance10)。
+具体参数、返回值、错误码等描述，请参考对应的[userAuth.getUserAuthInstance()](../harmonyos-references/js-apis-useriam-userauth.md#userauthgetuserauthinstance10)。
 
 | 接口名称 | 功能描述 |
 | --- | --- |
@@ -30,7 +30,7 @@ content_hash: sha256:a5561de8f525168485fc2dc043395e8639844b27310404609f7b0fa20b2
 
 认证控件的样式如图所示，通过[WidgetParam](../harmonyos-references/js-apis-useriam-userauth.md#widgetparam10)配置对应参数。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/p9FHMT7nRj-poTreZC0_Yg/zh-cn_image_0000002834465479.png?HW-CC-KV=V1&HW-CC-Date=20261215T145728Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EC1D74F8EFF9F0ED4741F1768EB3A0D2FD6F893F2EEA4AAC9EB6C93C31F0316)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/a9LMxrdlRRW1K_Otk8tFeA/zh-cn_image_0000002810524268.png?HW-CC-KV=V1&HW-CC-Date=20261218T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=85DC0E8B6BD547FB8FB15C08A743B7D46062593E56F9765C855E61B601C23D96)
 
 * 标注1：用户认证界面的标题（WidgetParam.title），不支持传空字符串，最大长度为500字符。应用可在此配置符合场景的字符串，建议传入认证目的，例如用于支付、登录应用等。
 * 标注2：当生物认证失败后，将显示一个按钮。点击该按钮，可以从生物认证切换到其他口令认证类型（AuthParam.authType）。
@@ -53,9 +53,9 @@ content_hash: sha256:a5561de8f525168485fc2dc043395e8639844b27310404609f7b0fa20b2
 ## 开发步骤
 
 1. [申请权限](prerequisites.md#申请权限)：ohos.permission.ACCESS\_BIOMETRIC。
-2. 指定用户认证相关参数[AuthParam](../harmonyos-references/js-apis-useriam-userauth.md#authparam10)（包括挑战值、认证类型[UserAuthType](../harmonyos-references/js-apis-useriam-userauth.md#userauthtype8)列表和认证等级[AuthTrustLevel](../harmonyos-references/js-apis-useriam-userauth.md#authtrustlevel8)）、配置认证控件界面[WidgetParam](../harmonyos-references/js-apis-useriam-userauth.md#widgetparam10)，调用[getUserAuthInstance](../harmonyos-references/js-apis-useriam-userauth.md#userauthgetuserauthinstance10)获取认证对象。
+2. 指定用户认证相关参数[AuthParam](../harmonyos-references/js-apis-useriam-userauth.md#authparam10)（包括挑战值、认证类型[UserAuthType](../harmonyos-references/js-apis-useriam-userauth.md#userauthtype8)列表和认证等级[AuthTrustLevel](../harmonyos-references/js-apis-useriam-userauth.md#authtrustlevel8)）、配置认证控件界面[WidgetParam](../harmonyos-references/js-apis-useriam-userauth.md#widgetparam10)，调用[getUserAuthInstance()](../harmonyos-references/js-apis-useriam-userauth.md#userauthgetuserauthinstance10)获取认证对象。
 3. 调用[UserAuthInstance.on('result')](../harmonyos-references/js-apis-useriam-userauth.md#onresult10-1)接口订阅认证结果。
-4. 调用[UserAuthInstance.start](../harmonyos-references/js-apis-useriam-userauth.md#start10)接口发起认证，通过[IAuthCallback](../harmonyos-references/js-apis-useriam-userauth.md#iauthcallback10)回调返回认证结果[UserAuthResult](../harmonyos-references/js-apis-useriam-userauth.md#userauthresult10)。当认证成功时返回认证通过类型（[UserAuthType](../harmonyos-references/js-apis-useriam-userauth.md#userauthtype8)）和令牌信息（AuthToken）。
+4. 调用[UserAuthInstance.start()](../harmonyos-references/js-apis-useriam-userauth.md#start10)接口发起认证，通过[IAuthCallback](../harmonyos-references/js-apis-useriam-userauth.md#iauthcallback10)回调返回认证结果[UserAuthResult](../harmonyos-references/js-apis-useriam-userauth.md#userauthresult10)。当认证成功时返回认证通过类型（[UserAuthType](../harmonyos-references/js-apis-useriam-userauth.md#userauthtype8)）和令牌信息（AuthToken）。
 
 **示例1：**
 

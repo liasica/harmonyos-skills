@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (FetchResult)
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS API > @ohos.file.photoAccessHelper (相册管理模块) > Interface (FetchResult)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:20+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:515d5358b0c03c858979fe1052b23f77807e09c70287544d4d15bf7252ba2901
+scraped_at: 2026-12-19T07:34:03+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6e59bed123f4462ec8806d3aa1355196d2787d43fa6dce373ca05d0c38c10f70
 ---
 
 文件检索结果集。
@@ -182,8 +182,8 @@ getFirstObject(callback: AsyncCallback<T>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 13900020 | Invalid argument. |
-| 14000011 | System inner fail. |
+| 13900020 | Invalid parameter. Possible causes:  1. Parameter count exceeds the limit.  2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes:  System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs. |
 
 **示例：**
 
@@ -232,8 +232,8 @@ getFirstObject(): Promise<T>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 13900020 | Invalid argument. |
-| 14000011 | System inner fail. |
+| 13900020 | Invalid parameter. Possible causes:  1. Parameter count exceeds the limit.  2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes:  System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs. |
 
 **示例：**
 
@@ -279,8 +279,8 @@ getNextObject(callback: AsyncCallback<T>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 13900020 | Invalid argument. |
-| 14000011 | System inner fail. |
+| 13900020 | Invalid parameter. Possible causes:  1. Parameter count exceeds the limit.  2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes:  System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs. |
 
 **示例：**
 
@@ -334,8 +334,8 @@ getNextObject(): Promise<T>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 13900020 | Invalid argument. |
-| 14000011 | System inner fail. |
+| 13900020 | Invalid parameter. Possible causes:  1. Parameter count exceeds the limit.  2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes:  System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs. |
 
 **示例：**
 
@@ -382,8 +382,8 @@ getLastObject(callback: AsyncCallback<T>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 13900020 | Invalid argument. |
-| 14000011 | System inner fail. |
+| 13900020 | Invalid parameter. Possible causes:  1. Parameter count exceeds the limit.  2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes:  System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs. |
 
 **示例：**
 
@@ -432,8 +432,8 @@ getLastObject(): Promise<T>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 13900020 | Invalid argument. |
-| 14000011 | System inner fail. |
+| 13900020 | Invalid parameter. Possible causes:  1. Parameter count exceeds the limit.  2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes:  System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs. |
 
 **示例：**
 
@@ -478,8 +478,8 @@ getObjectByPosition(index: number, callback: AsyncCallback<T>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 13900020 | Invalid argument. |
-| 14000011 | System inner fail. |
+| 13900020 | Invalid parameter. Possible causes:  1. Parameter count exceeds the limit.  2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes:  System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs. |
 
 **示例：**
 
@@ -534,8 +534,8 @@ getObjectByPosition(index: number): Promise<T>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 13900020 | Invalid argument. |
-| 14000011 | System inner fail. |
+| 13900020 | Invalid parameter. Possible causes:  1. Parameter count exceeds the limit.  2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes:  System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs. |
 
 **示例：**
 
@@ -583,8 +583,8 @@ getAllObjects(callback: AsyncCallback<Array<T>>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 13900020 | Invalid argument. |
-| 14000011 | System inner fail. |
+| 13900020 | Invalid parameter. Possible causes:  1. Parameter count exceeds the limit.  2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes:  System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs. |
 
 **示例：**
 
@@ -633,8 +633,8 @@ getAllObjects(): Promise<Array<T>>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 13900020 | Invalid argument. |
-| 14000011 | System inner fail. |
+| 13900020 | Invalid parameter. Possible causes:  1. Parameter count exceeds the limit.  2. The object is not a valid instance. |
+| 14000011 | MediaLibrary inner fail. Possible causes:  System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs. |
 
 **示例：**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: button开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 基础组件 > button开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:08+08:00
+scraped_at: 2026-12-19T07:27:21+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:5c80678d59b920384dc4f73e080e9dbf29ab93df66a533710984a3a697618e42
+content_hash: sha256:482741e937145cae058b7179631a707116045c55c3e8edcd0889cb68121ee1d0
 ---
 
 button是按钮组件，其类型包括胶囊按钮、圆形按钮、文本按钮、弧形按钮、下载按钮。具体用法请参考[button API](../harmonyos-references/js-components-basic-button.md)。
@@ -33,7 +33,7 @@ button是按钮组件，其类型包括胶囊按钮、圆形按钮、文本按�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/dNgpgC9USraon-sB_ImTzw/zh-cn_image_0000002805985398.png?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=98A77048558F831C5E24D62249B55877F21D4676B2054284DDD003A37FA6E543)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/RM_EA6i_R4GAN8sx36B6HQ/zh-cn_image_0000002838523775.png?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=D658860169DFBBB9763C841E500B80E3FE3CA10FF008999992E1E92310CDA00C)
 
 ## 设置button类型
 
@@ -73,7 +73,7 @@ button是按钮组件，其类型包括胶囊按钮、圆形按钮、文本按�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/aXCv-tsoSaG4z5aTei9jVg/zh-cn_image_0000002805985116.png?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=75E59013F1BF55E9ECEF654DF97468A17EDCAEAF8D7994713F9B8E3960E8287B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/suJHs5NuQni0r8sJa7mDfQ/zh-cn_image_0000002810363592.png?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D3CCF195DB560A24EF0600ADC4BB115D9635A1E6BA4A15F1FF306B6F1422E1C)
 
 **说明** 
 
@@ -166,7 +166,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/KMDdwjbTSb2ZG1iXGuM45A/zh-cn_image_0000002834465085.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB9CC69B6A40D3C002384D967A6D6E77262D3E5FF4A3C261F24A881C4B674778)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Xh23IHiRSPulGUqI2Q2Ziw/zh-cn_image_0000002810523874.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=47223A3308EB9DD397B491F4529D52D9EA8E6AD12C004D983A7F5F706D388772)
 
 **说明** 
 
@@ -273,4 +273,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/lwF2EYwES7WU3jYA39Wlow/zh-cn_image_0000002806145336.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=5008C17DE6DB9B2B60ADA2064B67A5EA1515F79A62D9CBBE886A489F098F439B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/ct33Z8R0TiCku9cVjNiasg/zh-cn_image_0000002838483807.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7704BF0D8F4C994DA917D4CD036911CF4A2E54C52A8F0E165168A7CA32E8699)

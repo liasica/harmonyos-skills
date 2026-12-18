@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-component
 title: ArkWeb进程
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > ArkWeb进程
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:11+08:00
+scraped_at: 2026-12-19T07:27:25+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2ae91bd9e8cf9f854af64e86ce21038a0650c57db5c03dd421348021f8f1f6f1
+content_hash: sha256:86ada3a4d74156c1d6036ebe6ac3829f1a0e90eb6111bfc96111f9231038328b
 ---
 
 ArkWeb是多进程模型，分为应用进程、Web渲染进程、Web GPU进程、Web孵化进程和Foundation进程。
@@ -16,7 +16,7 @@ Web内核对内存大小的申请无限制约束。
 
 **图1** ArkWeb进程模型图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/reIIQNR5QLKOZH01-EnVNw/zh-cn_image_0000002834465197.png?HW-CC-KV=V1&HW-CC-Date=20261215T145711Z&HW-CC-Expire=31536000000&HW-CC-Sign=36522E0411242E837B41AD3177D153D9D4974E561FF6D08F88C0102C5065FB75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/14jcHF3tQzKd6N-yxC_SpQ/zh-cn_image_0000002810523986.png?HW-CC-KV=V1&HW-CC-Date=20261218T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=7113CAE96E2885AA1486BF223A3CD41E20DA3A058DA0CA1E2D34D81F9D7A5281)
 
 * 应用进程中Web相关线程（应用唯一）
 

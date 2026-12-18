@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 关闭合单支付订单
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 合单支付（仅支持平台类商户） > 关闭合单支付订单
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:08+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:4088c16fb0933477f3b9b19516dc51148faff674dca53c3241c97db239b8c64c
+scraped_at: 2026-12-19T07:34:58+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:894d302bfb79ad58b08b2e4060b744c6e19db4dd152b18b8773b2c60406218bf
 ---
 
 ## 功能介绍
@@ -22,7 +22,7 @@ content_hash: sha256:4088c16fb0933477f3b9b19516dc51148faff674dca53c3241c97db239b
 * **接口方向：** 开发者服务器 -> 华为支付服务器
 * **接口URL：** https://petalpay-developer.cloud.huawei.com.cn/api/v1/partner/combined/orders/close
 
-  说明：元服务关闭合单支付订单接口请使用<https://petalpay-developer.cloud.huawei.com.cn/api/v1/partner/combined/orders/close>
+  说明：元服务关闭合单支付订单接口请使用https://petalpay-developer.cloud.huawei.com.cn/api/v1/partner/combined/orders/close
 * **数据格式：**
 
   请求消息：Content-Type: application/json
@@ -46,7 +46,7 @@ content_hash: sha256:4088c16fb0933477f3b9b19516dc51148faff674dca53c3241c97db239b
 
 ## 请求示例
 
-```json
+```http
 POST /api/v1/partner/combined/orders/close HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":1684117602555,"authId":"120291744647139***","headerSign":"u+H1Oe3fXV9mGCES89XA7tSjp8+********************lOG7eAFfwjEWJu5JyvY5KunSeE6DiKs=","bodySign":"yWDtXOBqDoItPgHmF57L6U5G7F/*******************asPj10iUIFeaszpiRT2aQDaqLGaxvta6J5UxIUmAp+wGdV/juGEvQ="}
@@ -76,7 +76,7 @@ Accept: application/json
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-sync-of-
 title: 分布式数据对象跨设备数据同步 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 同应用跨设备数据同步（分布式） > 分布式数据对象跨设备数据同步 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:52+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c87ccfbbb1844f5f20b23950974445a8361255c3d5baa9c6568ca00ddcc0a6e0
+scraped_at: 2026-12-19T07:27:03+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:85a4776ccaadb105167122b9275d3e31873245b20ef63941bffd03b18efbd6ad
 ---
 
 ## 场景介绍
@@ -33,7 +33,7 @@ content_hash: sha256:c87ccfbbb1844f5f20b23950974445a8361255c3d5baa9c6568ca00ddcc
 
 **图1** 分布式数据对象运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/-7KqIegBSFCvyRBw-CAtDQ/zh-cn_image_0000002834464221.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145652Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A5B0FAD36167C7767C9287B27000BE64996735C1029F4C84D560B4B43CC0C37)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/gz0qOPD7Q4Gs4q3eUKXLzw/zh-cn_image_0000002838522907.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=76C4F0403DDEF43F506419532ED53128C09E179F7A5045FBD3CD2D750ABCD543)
 
 分布式数据对象生长在分布式内存数据库之上，在分布式内存数据库上进行了JS对象型的封装，能像操作本地变量一样操作分布式数据对象，数据的跨设备同步由系统自动完成。
 
@@ -51,7 +51,7 @@ content_hash: sha256:c87ccfbbb1844f5f20b23950974445a8361255c3d5baa9c6568ca00ddcc
 
 **图2** 对象的同步关系
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/zUGdL4omRU-j7vV7qM9OjA/zh-cn_image_0000002806144468.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145652Z&HW-CC-Expire=31536000000&HW-CC-Sign=E973FBB0844F08DDECED32A6D6D6153046572D852C927E793B50AD428CBFC9A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/X4Ouee8ES06e43YwjFcYpA/zh-cn_image_0000002810523002.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABF6F77C71EB56DB6E7B2B228AE4F33F74C84A38DB605687CAE1F931760F401F)
 
 一个同步关系中，一个设备只能有一个对象加入。比如上图中，设备A的“分布式数据对象1”已经加入了session1的同步关系，所以设备A的“分布式数据对象2”就加入失败了。
 
@@ -78,7 +78,7 @@ dataObject['parents']['mom'] = "amy"; // 不支持的修改
 
 **图3** 数据同步视图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/CW7ywCNdQd6fNoSEqXtnug/zh-cn_image_0000002834384227.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145652Z&HW-CC-Expire=31536000000&HW-CC-Sign=5578118BC180407C51B61EC597D6EA12870526D53ACFC208C16043378F165822)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/rejlude9Q-2r4K6znWFb_A/zh-cn_image_0000002838482937.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=12E675DAD9226862FB7C8EE9035BB5D9DA0C1B7390EEC237E5B56E56CDAE516F)
 
 ### 对象持久化缓存机制
 
@@ -264,12 +264,12 @@ export default class EntryAbility extends UIAbility {
       // 1.4 将设置的资产或资产数组保存至迁移发起端
       this.distributedObject?.setSessionId(sessionId);
       this.distributedObject?.save(wantParam.targetDevice as string).catch((err: BusinessError) => {
-        hilog.error(DOMAIN, TAG, 'OnContinue failed to save. code: ', err.code);
-        hilog.error(DOMAIN, TAG, 'OnContinue failed to save. message: ', err.message);
+        hilog.error(DOMAIN, TAG, `OnContinue failed to save. code: ${err.code}`);
+        hilog.error(DOMAIN, TAG, `OnContinue failed to save. message: ${err.message}`);
       });
     } catch (error) {
-      hilog.error(DOMAIN, TAG, 'OnContinue failed code: ', error.code);
-      hilog.error(DOMAIN, TAG, 'OnContinue failed message: ', error.message);
+      hilog.error(DOMAIN, TAG, `OnContinue failed code: ${error.code}`);
+      hilog.error(DOMAIN, TAG, `OnContinue failed message: ${error.message}`);
     }
     hilog.info(DOMAIN, TAG, 'OnContinue success!');
     return AbilityConstant.OnContinueResult.AGREE;

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotati
 title: 相机预览画面旋转异常问题
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > Camera Kit常见问题 > 相机预览画面旋转异常问题
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:58+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:856488bfb97550f4bf915a8ec98c9f881a4397869b6eb1e723ce9f2dfef9b729
+scraped_at: 2026-12-19T07:28:14+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:41b2f1ee316a4fd76bcb2ada85daf9633f6f45bc92b8917ee60390b894f3eaae
 ---
 
 ## 问题现象
@@ -31,7 +31,7 @@ content_hash: sha256:856488bfb97550f4bf915a8ec98c9f881a4397869b6eb1e723ce9f2dfef
 
 步骤三：确认是否有监听Display对象变化，感知窗口当前状态。如当前相机窗口发生旋转时，需调用getPreviewRotation、setPreviewRotation对预览流进行角度修正。
 
-步骤四：getPreviewRotation接口入参为当前相机窗口的旋转角度，通过display.getDefaultDisplaySync.rotation获得。setPreviewRotation接口入参中previewRotation为getPreviewRotation接口的输出。isDisplayLocked应与setXComponentSurfaceRotation的设置保持一致。
+步骤四：getPreviewRotation接口入参为当前相机窗口的旋转角度，通过[display.getDefaultDisplaySync](../harmonyos-references/js-apis-display.md#displaygetdefaultdisplaysync9).rotation获得。[setPreviewRotation](../harmonyos-references/arkts-apis-camera-previewoutput.md#setpreviewrotation12)接口入参中previewRotation为getPreviewRotation接口的输出，isDisplayLocked应与setXComponentSurfaceRotation的设置保持一致。
 
 相关log搜索关键词：GetPreviewRotation|SetPreviewRotation|session is nullptr
 

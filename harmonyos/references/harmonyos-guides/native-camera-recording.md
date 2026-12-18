@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-camera
 title: 录像(C/C++)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(C/C++) > 录像(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:02+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:ffb305c55118b97819734b03bc0f858bb220998c117c672169cba108ed8864e4
+scraped_at: 2026-12-19T07:28:14+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c004171acf3aacc173b69822e8aaa3d52605c65fb5612e37cc9cbb46fa89003c
 ---
 
 录像是循环帧的捕获，同时也是相机应用的最重要功能之一。对于录像的流畅度，开发者可以参考拍照(C/C++)中的[开发步骤](native-camera-shooting.md#开发步骤)7，设置分辨率、闪光灯、焦距、照片质量及旋转角度等信息。
@@ -112,7 +112,7 @@ content_hash: sha256:ffb305c55118b97819734b03bc0f858bb220998c117c672169cba108ed8
        if (ret == CAMERA_OK) {
            OH_LOG_INFO(LOG_APP, "OH_VideoOutput_Start success.");
        } else {
-           OH_LOG_ERROR(LOG_APP, "OH_VideoOutput_Start failed. %d ", ret);
+           OH_LOG_ERROR(LOG_APP, "OH_VideoOutput_Start failed. %{public}d.", ret);
        }
        return ret;
    }

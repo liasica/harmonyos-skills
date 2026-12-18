@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-drag
 title: 使用Web组件的拖拽功能与网页交互
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页交互 > 使用Web组件的拖拽功能与网页交互
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:12+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:fd0b57954f168b8212d5adde8a8e90895886f11a57b1e8d81fe51d8e2a3d69e0
+scraped_at: 2026-12-19T07:27:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:ffc311f45ec552f32f63225f4d03989edaf1edf3b7ee1714a4ca86edd0a725a2
 ---
 
 ArkWeb的拖拽功能使应用能够在网页中实现元素的拖放，用户可以长按可拖拽的元素，将其拖至可放置的元素上，然后松手完成放置。ArkWeb在网页内容中的拖拽功能满足H5标准。
@@ -207,15 +207,15 @@ H5示例:
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/V5P5WGx8S6ekU-j-_oMtHw/zh-cn_image_0000002834385221.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145712Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CF86FF528A7A7CAC6AA22E293BDACBF1331603B68974A56DAA2B16392BCA65C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/e1iV05dSQ2G-pn0cruE7LA/zh-cn_image_0000002810364008.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A28519737321191033F057D0004F63702E387313298A99B5A50509CFD875F6A)
 
 日志打印：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/wWbH29ZhS-uxREM8nr1FpA/zh-cn_image_0000002805985530.png?HW-CC-KV=V1&HW-CC-Date=20261215T145712Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BC3DB9A87DEE79B4197C33007BD46D432E61F94865D7EF4E07BAA19B9ED12F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/l_Rm3XvlQWCa_wq3yQd6_A/zh-cn_image_0000002838523905.png?HW-CC-KV=V1&HW-CC-Date=20261218T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6F3B0E33602756B3CA3D99BC02B6789A5540B45FB0F869CDD7C1E7C5437E9B0)
 
 ## 常见问题
 
-### 为什么H5设置的拖拽事件没有触发？
+### H5拖拽事件未触发的原因
 
 请检查相关CSS资源是否正常设置，因为有些网页UA做了判断，针对特定设备的UA才会进行CSS样式设置。可以考虑在Web组件设置自定义UA解决这种问题，例如：
 
@@ -241,7 +241,7 @@ struct Index {
 }
 ```
 
-### 如何禁用Web组件拖拽能力
+### 禁用Web组件拖拽能力的方法
 
 在未进行特殊配置的情况下，Web组件默认支持拖拽功能。如果不需要拖拽功能，可以参考以下示例禁用拖拽。
 
@@ -314,7 +314,7 @@ H5示例1:
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/fM_5T4NiRJO-BwqPAzanhQ/zh-cn_image_0000002834465215.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145712Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A89887531C146B2B9C3D43FF1FF83E42CA0904BE788D9120C0883BE19D1BCF2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/k5ctz8r9T0yeKvjK6iSh0A/zh-cn_image_0000002810524004.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B2DF1EC82550E445F1FE55747AC77130DC18E95857BF7C5F43AE464EADA2429)
 
 html示例2:
 
@@ -351,7 +351,7 @@ html示例2:
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/zou7DK_STz6Db-d3H-qoiQ/zh-cn_image_0000002806145466.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145712Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FF38BF872B1F41A25B2A245D13FA922A9DCBED702458F08176E1BCB6AFFFFB1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/srVnv7YuQDqQKHN4dtX1wg/zh-cn_image_0000002838483937.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=0258F9B2241EC89006491CFA76D57D8C22C5751B56A9FE173D31AA72531CCEA6)
 
 ArkTS示例:
 

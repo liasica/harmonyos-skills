@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.arkui.componentUtils (componentUtils)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.componentUtils (componentUtils)
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:42+08:00
+scraped_at: 2026-12-19T07:30:24+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:52c99c466d6d9358505c6afcfe4c6762daa118a5af04559d9edcc7482406bd45
+content_hash: sha256:1a8304d896d0687ee5ca0a48fed3fb86b466d1bedcc69cc1372b202e760fe9c1
 ---
 
 提供获取组件绘制区域坐标和大小的能力，适用于在组件布局完成后查询组件实际绘制区域信息的场景，帮助开发者获取组件尺寸、位置等布局结果。
@@ -232,4 +232,4 @@ struct Utils {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/VeZBZdX1Rjir6JTUt4tHOw/zh-cn_image_0000002805986980.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145941Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC03112F6EC8EB37FAC7C30C807E7E1735CA6E58748222D401D372DB5B51C8CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/q0PGc3jvSfSq6-7F-GNCVw/zh-cn_image_0000002838525345.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233023Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ED01FBE93B873370286D15D12D9E459A7C6BD8EABFB8AAA42B1DABCEB3FD264)

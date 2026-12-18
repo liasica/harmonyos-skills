@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-abou
 title: 使用扩展的Node-API接口加速属性访问
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API典型使用场景 > 使用扩展的Node-API接口加速属性访问
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:23:57+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:f080bf564be8e7a0b9d8dfe313435fccf60cf3b90c5311c8ccb5a76067cae845
+scraped_at: 2026-12-19T07:29:04+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:a93362ba8ba0dba79385578651fe475dbd05e9a57a72b5a221ff6084347c6638
 ---
 
 从API 24版本开始，HarmonyOS提供了基于调用点缓存的快速属性访问接口。通过为每个调用点创建napi\_callsite\_info句柄，在重复访问相同键名属性时，可以缓存对象的结构信息，从而加速属性访问，显著提升属性访问性能。
@@ -46,7 +46,7 @@ content_hash: sha256:f080bf564be8e7a0b9d8dfe313435fccf60cf3b90c5311c8ccb5a76067c
     napi_delete_callsite_info(env, get_info);
     napi_delete_callsite_info(env, set_info);
     ```
-* **缓存未命中**：如果缓存有效但没有命中，由于额外的检查和回退开销，性能相比普通属性访问接口降低10-100%。
+* **缓存未命中**：如果缓存有效但没有命中，由于额外的检查和回退开销，性能相比普通属性访问接口降低10%~100%。
 
 **适用场景：**
 

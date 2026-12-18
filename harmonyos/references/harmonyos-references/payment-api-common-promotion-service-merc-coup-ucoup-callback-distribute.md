@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 发券事件回调通知
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 通用接口 > 运营工具 > 商家券 > 用户券 > 发券事件回调通知
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:09+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:f0ff79daaf7b0695a80b386e9323a6a3b425d19dc7b2b80e22924324eac42460
+scraped_at: 2026-12-19T07:35:00+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:857f24e59d40a74c1c04491d28f9448cb6bd5ce82435d6427ba6e71b6e0177fd
 ---
 
 ## 功能介绍
@@ -51,7 +51,7 @@ content_hash: sha256:f0ff79daaf7b0695a80b386e9323a6a3b425d19dc7b2b80e22924324eac
 
 ## **请求示例**
 
-```json
+```http
 POST /opengw/merc/v1/transactions/result HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 {
@@ -92,7 +92,7 @@ Content-Type: application/json;charset=UTF-8
 
 ## **响应示例**
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

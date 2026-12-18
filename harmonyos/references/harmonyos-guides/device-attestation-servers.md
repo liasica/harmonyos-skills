@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/device-attest
 title: 服务器端开发
 breadcrumb: 指南 > 系统 > 安全 > Universal Keystore Kit（密钥管理服务） > 本地密钥管理 > 应用真实性证明 > 创建密钥确立可信凭证 > 服务器端开发
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:28+08:00
+scraped_at: 2026-12-19T07:27:46+08:00
 doc_updated_at: 2026-06-12
-content_hash: sha256:6663f29b047063ecf75ee2c474e2a24f849ede6823551e473f551d76940c77c4
+content_hash: sha256:a10d7eb0dc050bbc785e058b0a0673dcff8343cad4a71c54b90f524803d3a9c6
 ---
 
 ## 校验密钥证明证书链
@@ -32,9 +32,9 @@ content_hash: sha256:6663f29b047063ecf75ee2c474e2a24f849ede6823551e473f551d76940
 
 **密钥证明证书格式说明：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/ujBCjBLGQx6HZCI84cwUHg/zh-cn_image_0000002805985792.png?HW-CC-KV=V1&HW-CC-Date=20261215T145727Z&HW-CC-Expire=31536000000&HW-CC-Sign=79282452D4C9D26EDECD41B654FED548630940CDDFC2774E5B0EBE864108A7BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/1geR8GUlQHG6zHibwbYxBA/zh-cn_image_0000002838524165.png?HW-CC-KV=V1&HW-CC-Date=20261218T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=875628DCF80210A88993097F1A3477A60EB6320C098805B61B21EBC16CD0EF71)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/AzjyrfK8T9yR57olXBPtnw/zh-cn_image_0000002834465475.png?HW-CC-KV=V1&HW-CC-Date=20261215T145727Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D80964A98CC73DCC8820F5E80BEA1F4FEAD5D1C4611900B1A60FC206F7DA417)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/4s_oS7OqR7SsEt9bVWB9Bg/zh-cn_image_0000002810524264.png?HW-CC-KV=V1&HW-CC-Date=20261218T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C0DCF5DE6F9DE1B351085E6CB20A18C4BE9C6E25FB470C4A4556FFA30C5AD0F)
 
 密钥证明扩展域段为Asn.1 DER标准编码格式，数据结构定义如下：
 

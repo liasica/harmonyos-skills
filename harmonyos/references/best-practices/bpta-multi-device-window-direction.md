@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 窗口方向
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备窗口形态 > 窗口方向
 category: best-practices
-scraped_at: 2026-12-16T17:15:18+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:ac74652df2d1c12e03d798d67637ddd37d6ebf6889cb5f94242209bc3ce6a0bb
+scraped_at: 2026-12-19T07:35:27+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:5686dc58fe2f14ea5544be2daec0b26cf3d940a1f8a96b44e0fe0e85223dcd8c
 ---
 
 ## 概述
@@ -17,8 +17,8 @@ content_hash: sha256:ac74652df2d1c12e03d798d67637ddd37d6ebf6889cb5f94242209bc3ce
 * 前置约束与限制：介绍窗口方向的含义。明确指出在设备形态多样化的前提下，如何选择更合适的窗口旋转策略。
 * 窗口旋转策略枚举：介绍窗口旋转策略的枚举值，并解析各值在不同设备形态下的行为映射，帮助开发者理解系统的底层适配逻辑。
 * 实现原理：介绍配置页面窗口旋转策略的技术实现机制与核心流程。
-
 * 典型场景：
+
   + 应用首页案例：通用页面窗口旋转策略。
   + 游戏应用案例：竖屏或横屏方向锁定的窗口旋转策略。
   + 图库案例：四个方向自动旋转且受控制中心的旋转开关控制的窗口旋转策略。
@@ -27,7 +27,7 @@ content_hash: sha256:ac74652df2d1c12e03d798d67637ddd37d6ebf6889cb5f94242209bc3ce
 
 ## 前置约束与限制
 
-在阅读本文前，建议开发者先了解[窗口管理](../harmonyos-guides/window-manager.md)、[窗口旋转](../harmonyos-guides/window-rotation.md)、[屏幕管理](../harmonyos-guides/display-manager.md)、[一次开发，多端部署](bpta-multi-device-overview.md)、[组件导航(Navigation) (推荐)](../harmonyos-guides/arkts-navigation-navigation.md)等相关知识。
+在阅读本文前，建议开发者先了解[窗口管理](../harmonyos-guides/window-manager.md)、[窗口旋转](../harmonyos-guides/window-rotation.md)、[屏幕管理](../harmonyos-guides/display-manager.md)、[一次开发，多端部署](bpta-multi-device-overview.md)、[组件导航（Navigation）](../harmonyos-guides/arkts-navigation-navigation.md)等相关知识。
 
 横竖屏切换功能可实现应用内既支持竖屏显示也支持横屏显示的效果。对于应用内不同页面显示方向不同的情况，需在应用逻辑中动态修改窗口方向以实现该效果。例如，在直板机上具备视频播放功能的应用中，首页内容是采用竖屏方式，而全屏播放页则采用横屏方式展示。
 
@@ -35,7 +35,7 @@ content_hash: sha256:ac74652df2d1c12e03d798d67637ddd37d6ebf6889cb5f94242209bc3ce
 
 目前HarmonyOS系统中设备的显示方向有以下四种，对应真机实际状态如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/HIFP38CHRDeEx3KFNiyMQg/zh-cn_image_0000002835547951.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E04B1DFC1C35D392D9E46E89D649384C03375CBCA12254857FB01BD8A36E1F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/4T7ZYca2Q-STP5lq9VbfjA/zh-cn_image_0000002838771833.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=8570329E4CCBB4AEF83A385EAF0C976DD61F8F216488250BD083DBA5C0E88D31)
 
 **基本定义：**
 
@@ -134,7 +134,7 @@ content_hash: sha256:ac74652df2d1c12e03d798d67637ddd37d6ebf6889cb5f94242209bc3ce
 
 以三折叠G态（即三折叠设备完全展开时的三屏显示状态）为例，受控制中心控制的自动旋转策略效果图如下：
 
-|  |  |  |
+|  | 受开关控制枚举值 | 受开关控制效果图 |
 | --- | --- | --- |
 | 自由旋转（竖屏/反向竖屏/横屏/反向横屏） | AUTO\_ROTATION\_RESTRICTED |  |
 | 竖屏旋转（竖屏/反向竖屏） | AUTO\_ROTATION\_PORTRAIT\_RESTRICTED |  |
@@ -160,7 +160,7 @@ content_hash: sha256:ac74652df2d1c12e03d798d67637ddd37d6ebf6889cb5f94242209bc3ce
 
 跟随桌面显示策略适用于适配多种设备形态（如手机、平板、折叠屏）的应用，使应用自动继承系统桌面的旋转策略，从而在不同设备上提供一致且符合用户预期的旋转体验。例如，在同时适配手机和平板的应用中，若希望应用在平板上随桌面横竖屏旋转，而在手机上保持竖屏锁定，可采用此策略，无需为不同设备单独编写复杂的旋转逻辑。
 
-该策略简化了多设备适配的复杂度，开发者无需针对每种设备形态单独配置旋转行为，系统会自动根据桌面状态管理应用窗口的方向。具体实现可参考“[跟随桌面的旋转策略](bpta-multi-device-window-direction.md#section3434202623320)”章节。
+该策略简化了多设备适配的复杂度，开发者无需针对每种设备形态单独配置旋转行为，系统会自动根据桌面状态管理应用窗口的方向。具体实现可参考“[跟随桌面的旋转策略](bpta-multi-device-window-direction.md#跟随桌面的旋转策略)”章节。
 
 | 名称 | 值 | 说明 |
 | --- | --- | --- |
@@ -175,33 +175,33 @@ content_hash: sha256:ac74652df2d1c12e03d798d67637ddd37d6ebf6889cb5f94242209bc3ce
 | 是否支持自动旋转 | 支持旋转的方向 | 预设初始方向 | 窗口旋转策略 |
 | --- | --- | --- | --- |
 | 固定方向 | NA | 竖屏 | PORTRAIT |
-| NA | 横屏 | LANDSCAPE |
-| NA | 反向竖屏 | PORTRAIT\_INVERTED |
-| NA | 反向横屏 | LANDSCAPE\_INVERTED |
+| 固定方向 | NA | 横屏 | LANDSCAPE |
+| 固定方向 | NA | 反向竖屏 | PORTRAIT\_INVERTED |
+| 固定方向 | NA | 反向横屏 | LANDSCAPE\_INVERTED |
 | 受控自动旋转 | 竖两向可旋转 | NA | AUTO\_ROTATION\_PORTRAIT\_RESTRICTED |
-| 横两向可旋转 | NA | AUTO\_ROTATION\_LANDSCAPE\_RESTRICTED |
-| 最多四向可旋转，但受系统判定 | NA | AUTO\_ROTATION\_UNSPECIFIED |
-| 竖屏 | USER\_ROTATION\_PORTRAIT |
-| 横屏 | USER\_ROTATION\_LANDSCAPE |
-| 反向竖屏 | USER\_ROTATION\_PORTRAIT\_INVERTED |
-| 反向横屏 | USER\_ROTATION\_LANDSCAPE\_INVERTED |
+| 受控自动旋转 | 横两向可旋转 | NA | AUTO\_ROTATION\_LANDSCAPE\_RESTRICTED |
+| 受控自动旋转 | 最多四向可旋转，但受系统判定 | NA | AUTO\_ROTATION\_UNSPECIFIED |
+| 受控自动旋转 | 最多四向可旋转，但受系统判定 | 竖屏 | USER\_ROTATION\_PORTRAIT |
+| 受控自动旋转 | 最多四向可旋转，但受系统判定 | 横屏 | USER\_ROTATION\_LANDSCAPE |
+| 受控自动旋转 | 最多四向可旋转，但受系统判定 | 反向竖屏 | USER\_ROTATION\_PORTRAIT\_INVERTED |
+| 受控自动旋转 | 最多四向可旋转，但受系统判定 | 反向横屏 | USER\_ROTATION\_LANDSCAPE\_INVERTED |
 | 跟随桌面策略 | NA | NA | FOLLOW\_DESKTOP |
 
 上述表格也可以抽象为如下的决策逻辑，如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/wMVanXGtQrGs6c8_n_fcfA/zh-cn_image_0000002806948292.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC5026AF4D56876D434726318C84EA46AF52D3B390507345AD168BE79790E9BE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/9lhPhcaOSsiE1d_ydkkozQ/zh-cn_image_0000002810651902.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A9317D878564FDC122612A0E72B6B6749E1FFDE962CA4458096AB4CE30A446F)
 
 **说明** 
 
-不推荐使用不受控制中心限制的自动旋转策略，故未将其列入表格。如特定场景需要，可直接使用[自动旋转策略](bpta-multi-device-window-direction.md#section180611396137)中的该策略。
+不推荐使用不受控制中心限制的自动旋转策略，故未将其列入表格。如特定场景需要，可直接使用[自动旋转策略](bpta-multi-device-window-direction.md#自动旋转策略)中的该策略。
 
-**窗口策略工具类**
+**窗户策略工具类**
 
 为提升开发者窗口旋转策略选择的易用性，结合上述策略决策逻辑图，我们提供了一套窗口旋转策略选择工具类，支持三种使用形式。
 
 1. 通过链式属性访问直接获取策略值
 
-   若开发者需要在代码的中硬编码策略值，可通过工具类中的presets常量，采用三层递进的链式调用获取旋转策略枚举，示例如下：
+   若开发者需要在代码的中硬编码策略值，可通过工具类中的OrientationPresets常量，采用三层递进的链式调用获取旋转策略枚举，示例如下：
 
    ```typescript
    @Component
@@ -271,9 +271,9 @@ content_hash: sha256:ac74652df2d1c12e03d798d67637ddd37d6ebf6889cb5f94242209bc3ce
      }
    }
    ```
-3. 通过通用选择器动态选择
+3. 通过通用选择器动态选择。
 
-   若开发者在特定界面场景下所有旋转参数均需动态确定，可通过select方法，利用联合参数定义策略选择器入参实现，示例如下：
+   若开发者在特定界面场景下所有旋转参数均需动态确定，可通过select()方法，利用联合参数定义策略选择器入参实现，示例如下：
 
    ```typescript
    @Component
@@ -432,7 +432,7 @@ content_hash: sha256:ac74652df2d1c12e03d798d67637ddd37d6ebf6889cb5f94242209bc3ce
 
 其支持的参数可以参考module.json5配置项中[abilities标签](../harmonyos-guides/module-configuration-file.md#abilities标签)下orientation的orientation枚举值。
 
-```json
+```json5
 {
   "module": {
     // ...
@@ -454,6 +454,7 @@ content_hash: sha256:ac74652df2d1c12e03d798d67637ddd37d6ebf6889cb5f94242209bc3ce
 * 若应用在直板机和双折叠折叠态是竖屏应用，平板和双折叠展开态是可旋转应用，推荐配置FOLLOW\_DESKTOP为默认旋转策略。
 * 若应用为竖屏应用，建议配置PORTRAIT为默认旋转策略。
 * 若应用为横屏应用（如MOBA类游戏），启动时默认为横屏，存在以下两种情况：
+
   + 仅支持横屏时，建议配置LANDSCAPE为默认旋转策略；
   + 支持横屏和反向横屏切换时，建议配置AUTO\_ROTATION\_LANDSCAPE或AUTO\_ROTATION\_LANDSCAPE\_RESTRICTED（是否受控制中心旋转开关控制）。
 * 若应用为可旋转应用，建议配置AUTO\_ROTATION\_RESTRICTED为默认旋转策略。
@@ -466,17 +467,16 @@ content_hash: sha256:ac74652df2d1c12e03d798d67637ddd37d6ebf6889cb5f94242209bc3ce
 
 以备忘录应用为例，当系统关闭旋转锁定后，应用页面会随手机旋转自动切换横竖屏；打开旋转锁定时，则不会发生旋转行为，此时需配置为AUTO\_ROTATION\_RESTRICTED。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/nNLAC9YvTn24lUCjK4JTUA/zh-cn_image_0000002835387985.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=14A6412C2BB6B1430BE0EF0D65E8DEDD38E9DEA7A69204EC0CE55078B34624DF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/B5ST6_FBQEyxd_oKfq39jQ/zh-cn_image_0000002838651821.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA03A069798C45DF278C80112FDB1DA75280FD4D0494C1F5D825CB9C378E3BE3)
 
 ### 窗口级配置
 
 它作用于整个应用窗口（window），定义该窗口的横竖屏旋转策略，并对基于Navigation组件和Router模块实现的路由跳转均生效。一旦配置，除非显式修改，否则对窗口内所有页面生效。
 
 1. 在onWindowStageCreate()中调用窗口提供的[setPreferredOrientation()](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9)方法即可设置整个应用窗口默认方向。
-
 2. 如果应用内页面的窗口旋转策略不一致，则需要执行本步骤。在页面进入时（aboutToAppear），调用window.setPreferredOrientation()定义当前页面对应的窗口旋转策略；在页面退出时（aboutToDisappear），调用window.setPreferredOrientation()恢复即将展示页面对应的窗口旋转策略。
 
-```screen
+```typescript
 aboutToAppear(): void {
   try {
     this.windowObj = (this.getUIContext().getHostContext() as common.UIAbilityContext).windowStage.getMainWindowSync()
@@ -502,7 +502,7 @@ aboutToDisappear(): void {
 
 视频播窗横竖屏切换
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/jlqH9wfWQoqw4d2WEvbF1g/zh-cn_image_0000002835388005.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=F58EFDCD02927520260A3FD45981353BBEEF7520878F6166F0B724FFC6960412 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/rxJRt5D2SyqSPCjLcw0NSQ/zh-cn_image_0000002838771843.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=93B17D59F3EDE47D15A51CCA32134698F6B716FA1A1B44846E3CEF58DA022EE3)
 
 ### 页面级配置
 
@@ -514,9 +514,9 @@ NavDestination组件提供[preferredOrientation](../harmonyos-references/ts-basi
 
 | 窗口旋转策略配置方案 | 优势 | 劣势 | 推荐使用场景 |
 | --- | --- | --- | --- |
-| 应用级 | * 可设置应用启动的初始方向 * 应用所有页面窗口旋转策略一致时仅需配置一次 | 应用内页面窗口旋转策略不一致时，无法切换，需要配合窗口级或页面级窗口旋转策略 | * 应用需要设置启动的初始方向。 * 应用所有页面窗口旋转策略一致。 |
-| 窗口级 | * 配置后同一窗口内所有页面生效 * 支持Navigation组件与Router模块实现的路由 * 版本兼容性高（API9+） | 页面窗口旋转策略不一致时，需要在页面进入及退出时设置两次窗口旋转策略。 | * 使用Router模块实现页面路由 * 应用基于API19之前的版本开发 |
-| 页面级 | * 单独配置每个页面的窗口旋转策略，页面跳转时窗口旋转策略跟随自动更新 * 针对页面配置窗口旋转策略，使用更简单、更灵活 | * 版本兼容性有限（API19+） * 仅支持Navigation组件实现的页面路由 | * 应用内页面的窗口旋转策略多处不一致 * 基于Navigation模块实现页面路由 * 应用基于API19之后的版本开发 |
+| 应用级 | • 可设置应用启动的初始方向  • 应用所有页面窗口旋转策略一致时仅需配置一次 | 应用内页面窗口旋转策略不一致时，无法切换，需要配合窗口级或页面级窗口旋转策略 | • 应用需要设置启动的初始方向。  • 应用所有页面窗口旋转策略一致。 |
+| 窗口级 | • 配置后同一窗口内所有页面生效  • 支持Navigation组件与Router模块实现的路由  • 版本兼容性高（API9+） | 页面窗口旋转策略不一致时，需要在页面进入及退出时设置两次窗口旋转策略。 | • 使用Router模块实现页面路由  • 应用基于API19之前的版本开发 |
+| 页面级 | • 单独配置每个页面的窗口旋转策略，页面跳转时窗口旋转策略跟随自动更新  • 针对页面配置窗口旋转策略，使用更简单、更灵活 | • 版本兼容性有限（API19+）  • 仅支持Navigation组件实现的页面路由 | • 应用内页面的窗口旋转策略多处不一致  • 基于Navigation模块实现页面路由  - 应用基于API19之后的版本开发 |
 
 ### 应用子窗口的旋转
 
@@ -538,7 +538,7 @@ NavDestination组件提供[preferredOrientation](../harmonyos-references/ts-basi
 
 需要指出的是，开发者可以使用[setFollowParentWindowLayoutEnabled()](../harmonyos-references/arkts-apis-window-window.md#setfollowparentwindowlayoutenabled17)接口设置子窗或模态窗口的布局信息是否跟随主窗，如果设置为跟随主窗，那么子窗的旋转便不再需要额外适配。
 
-```screen
+```typescript
 import { window } from '@kit.ArkUI';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -614,7 +614,7 @@ struct Index {
 
 悬浮窗默认是竖向的，但是对于横向游戏和视频应用，横向的悬浮窗体验会更好。开发者可以通过在module.json5配置文件中abilities标签下的preferMultiWindowOrientation属性增加“landscape”或者“landscape\_auto”，配合API以声明应用支持横向悬浮窗或上下分屏模式。
 
-```json
+```json5
 {
   "module": {
     // ...
@@ -647,11 +647,11 @@ aboutToDisappear(): void {
 
 例如：视频或者游戏类应用在横屏模式下开启悬浮窗后，页面没有适配横屏，导致内容显示不全或者观看体验不好。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/06jnAapNS6eBaFYCzHfCJA/zh-cn_image_0000002835547929.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=56CC038C495B152C96728A61F3EC750AC40A92EF2AD6E5A2EA5AD114373859C0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/d0wU4jHPQISNhxFvC0LCYg/zh-cn_image_0000002810491914.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8DBEC1FCA53456194293E4D805EE8F64988149D18F4B40A3C55862D6D7896BC)
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/OkoL6xIOTq6OrFJH903ucw/zh-cn_image_0000002806948274.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=71E6D47F4E5A9A0740A3A6928A55F6066BFA463E75F6BC5101349C26FFA7729A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/1ZpQX-I_TxyxBwh68rHOkA/zh-cn_image_0000002810651906.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D9CAF313F831916C43881F8A7C61F7D0F1AD42B37426A98E58BD8B598356F06)
 
 ## 为多设备配置旋转策略
 
@@ -665,7 +665,7 @@ aboutToDisappear(): void {
 
    | 设备场景 | Pura X折叠态 | 电脑 | 智慧屏 | 智能穿戴 |
    | --- | --- | --- | --- | --- |
-   | 特定显示方向 | 跟随屏幕方向显示 | | | |
+   | 特定显示方向 | 跟随屏幕方向显示 | 跟随屏幕方向显示 | 跟随屏幕方向显示 | 跟随屏幕方向显示 |
    | 效果图 |  |  |  |  |
 2. 不同交互场景对旋转策略的使用约束不同
 
@@ -673,7 +673,7 @@ aboutToDisappear(): void {
 
    | 使用场景 | 分屏 | 全景多窗 | 自由多窗 | 全局批注 | 任务列表视图 |
    | --- | --- | --- | --- | --- | --- |
-   | 特定显示方向 | 跟随传感器自动旋转，可以旋转到竖屏、横屏、反向竖屏、反向横屏四个方向，且受控制中心的旋转开关控制 | | 跟随屏幕方向显示 | 手写笔点击全局批注后，锁定当前窗口方向 | 锁定当前窗口方向 |
+   | 特定显示方向 | 跟随传感器自动旋转，可以旋转到竖屏、横屏、反向竖屏、反向横屏四个方向，且受控制中心的旋转开关控制 | 跟随屏幕方向显示 | 手写笔点击全局批注后，锁定当前窗口方向 | 锁定当前窗口方向 |  |
    | 效果图 |  |  |  |  |  |
 3. 相同的页面，开发者希望在不同的设备上，应用不同的旋转策略。例如：视频详情页应用在直板机上默认只能竖向，而在折叠屏展开态则希望能四个方向自由旋转。
 4. 由于设备的形态差异，应用在不同的设备上也希望有不同的启动方向。
@@ -694,7 +694,7 @@ aboutToDisappear(): void {
 
 1.在应用EntryAbility的onWindowStageCreate生命周期中，通过on('windowSizeChange')方法监听窗口尺寸变化，在其回调中通过getWindowWidthBreakpoint()及getWindowHeightBreakpoint()实时获取并存储横竖断点变化信息，配合各个页面实现响应式旋转策略。
 
-```screen
+```typescript
 export default class EntryAbility extends UIAbility {
   uiContext?: UIContext;
   onWindowSizeChange: (windowSize: window.Size) => void = () => {
@@ -763,7 +763,7 @@ export struct VideoDetail {
 
 并在aboutToDisappear中取消监听：
 
-```screen
+```typescript
 async aboutToDisappear() {
   // ...
   this.windowObj?.off('windowSizeChange')
@@ -909,13 +909,13 @@ function ImageItem(imageSrc: ResourceStr) {
 
 ### 模块简介
 
-在 HarmonyOS 应用开发中，系统提供了多种窗口旋转策略（详情请参考[了解窗口旋转策略](bpta-multi-device-window-direction.md#section7778165616124)），涵盖了固定方向、自动旋转、跟随桌面等多种模式。策略枚举数量多且分类复杂，开发者在不同业务场景下需反复查阅文档进行选型；在多设备（直板机、折叠屏、平板等）适配时，需针对各设备使用场景单独实现适配逻辑，缺乏统一的封装与动态适配能力，导致代码复杂度高、难以维护与复用。
+在 HarmonyOS 应用开发中，系统提供了多种窗口旋转策略（详情请参考[了解窗口旋转策略](bpta-multi-device-window-direction.md#了解窗口旋转策略)），涵盖了固定方向、自动旋转、跟随桌面等多种模式。策略枚举数量多且分类复杂，开发者在不同业务场景下需反复查阅文档进行选型；在多设备（直板机、折叠屏、平板等）适配时，需针对各设备使用场景单独实现适配逻辑，缺乏统一的封装与动态适配能力，导致代码复杂度高、难以维护与复用。
 
 多设备工具模块的设计初衷是为了解决上述痛点。它内置了20种常见页面类型的预设窗口策略配置，将复杂的代码逻辑判断抽象为简洁的配置声明，开发者仅需传入对应的页面类型，即可利用模块完成窗口策略的解析与应用。同时，模块提供了响应式规则引擎，支持根据设备形态动态匹配窗口策略配置，实现一次配置、多设备自适应。
 
 下图展示了应用层、多设备工具模块与系统层之间的整体协作流程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/eUDn6NX5QEWaVPnghSvYew/zh-cn_image_0000002807108236.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=859687DFD56F03352EBB6B0798644CC44111ECB3C726305B62F05D3C85B34E42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/WUL-haryQM2hnATbmtxo0g/zh-cn_image_0000002838771851.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB555BE714203D1F831245ADE5FF5511A65A262F9507B1184B220C4D9D27E51B)
 
 **响应式规则引擎**（responsiverule目录模块）
 
@@ -968,7 +968,7 @@ function ImageItem(imageSrc: ResourceStr) {
 | BETWEEN\_OPEN | 开区间 |
 | NOT\_BETWEEN | 不在区间内 |
 
-* 字符串匹配**：**
+* 字符串匹配 **：**
 
 | 运算符 | 含义 |
 | --- | --- |
@@ -1129,7 +1129,7 @@ export class ResponsiveOrientationConfig {
 
 当前工具模块对部分高频场景进行了预设配置，开发者调用ResponsiveOrientationConfig.getConfig()并传入PageType的场景枚举后获取响应式方向配置OrientationConfig，再调用OrientationStrategy.resolveResponsive()方法（方法实现参考下方章节）并传入OrientationConfig后，引擎自动完成求值，从而提升选型效率，使用方式如下：
 
-```screen
+```typescript
 aboutToAppear() {
   // ...
 
@@ -1137,7 +1137,7 @@ aboutToAppear() {
     ResponsiveOrientationConfig.getConfig(PageType.LONG_VIDEO);
   try {
     this.windowObj?.setPreferredOrientation(
-      OrientationStrategy.resolveResponsive(AppStorage.get<Object>('multidevicelibrary.context'), config));
+      OrientationStrategy.resolveResponsive(globalThis.context, config));
   } catch (err) {
     const error = err as BusinessError;
     Logger.error('VideoDetail', `setPreferredOrientation failed, code: ${error.code}, message: ${error.message}`);
@@ -1194,7 +1194,7 @@ OrientationStrategy 是窗口策略控制的核心，提供了一系列静态方
 
 OrientationStrategy的三种模式如下：
 
-1. fixed（固定方向策略**）**：
+1. fixed（固定方向策略 **）** ：
 
    固定方向策略将窗口锁定在指定方向，不随设备物理旋转而改变。
 
@@ -1226,8 +1226,8 @@ OrientationStrategy的三种模式如下：
 
    适用场景：
 
-   * 长视频详情页 / 图库应用：autoRotate(AutoRotateRange .ALL\_ORIENTATIONS)，全方向自由旋转。
-   * 竖屏游戏（也支持反向竖屏）：autoRotate(AutoRotateRange .PORTRAIT\_ONLY)，仅竖向旋转。
+   * 长视频详情页 / 图库应用：autoRotate(AutoRotationRange.ALL\_ORIENTATIONS)，全方向自由旋转。
+   * 竖屏游戏（也支持反向竖屏）：autoRotate(AutoRotationRange.PORTRAIT\_ONLY)，仅竖向旋转。
 3. followDesktop（跟随桌面策略）
 
    跟随桌面策略将旋转行为完全委托给系统桌面，应用窗口的方向随桌面方向自动变化。
@@ -1360,7 +1360,7 @@ export class ResponsiveContext {
 
 初始化流程的核心目标是将ResponsiveContext存入 AppStorage，使所有业务页面能够通过统一的 Key 获取上下文实例并调用ResponsiveValueResolver.getValue()。具体在 EntryAbility.onWindowStageCreate() 中完成以下三步：
 
-```screen
+```typescript
 export default class EntryAbility extends UIAbility {
   // ...
   private responsiveContext?: ResponsiveContext;
@@ -1392,7 +1392,7 @@ export default class EntryAbility extends UIAbility {
 
         // ...
       }).catch((err: BusinessError) => {
-        Logger.error(`Error occurred, error code: ${err.code}, error message: ${err.message}`);
+        Logger.error(`Error occured, error code: ${err.code}, error message: ${err.message}`);
       });
     });
   }
@@ -1401,11 +1401,11 @@ export default class EntryAbility extends UIAbility {
 }
 ```
 
-**监听设备状态变化****和屏幕属性变化**：
+**监听设备状态变化和屏幕属性变化**：
 
 设备状态（屏幕尺寸、折叠态、分辨率）可能在运行时发生变化。为保证规则引擎始终基于最新的设备上下文求值，需要在 EntryAbility 中注册两个关键监听，并在回调中刷新 ResponsiveContext。为了保证拿到的设备状态和屏幕属性是变化后的最终值，建议在屏幕属性变化后也更新一下相关的属性值。
 
-```screen
+```typescript
 export default class EntryAbility extends UIAbility {
   // ...
   onWindowStageCreate(windowStage: window.WindowStage): void {
@@ -1423,7 +1423,7 @@ export default class EntryAbility extends UIAbility {
         data.on('windowSizeChange', this.onWindowSizeChange);
         this.registerDisplayListener();
       }).catch((err: BusinessError) => {
-        Logger.error(`Error occurred, error code: ${err.code}, error message: ${err.message}`);
+        Logger.error(`Error occured, error code: ${err.code}, error message: ${err.message}`);
       });
     });
   }
@@ -1495,7 +1495,7 @@ private updateResponsiveContext(): void {
 
 业务页面使用工具模块遵循统一的标准模式：
 
-```screen
+```typescript
 aboutToAppear() {
   // ...
 
@@ -1503,7 +1503,7 @@ aboutToAppear() {
     ResponsiveOrientationConfig.getConfig(PageType.LONG_VIDEO);
   try {
     this.windowObj?.setPreferredOrientation(
-      OrientationStrategy.resolveResponsive(AppStorage.get<Object>('multidevicelibrary.context'), config));
+      OrientationStrategy.resolveResponsive(globalThis.context, config));
   } catch (err) {
     const error = err as BusinessError;
     Logger.error('VideoDetail', `setPreferredOrientation failed, code: ${error.code}, message: ${error.message}`);
@@ -1544,7 +1544,7 @@ aboutToAppear() {
 
 具体如下：通过getContext获取对应的UIAbilityContext，并通过context获取对应的windowStage实例，然后通过windowStage.getMainWindowSync同步方法拿到对应的窗口实例win，然后调用[setPreferredOrientation()](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9)方法设置窗口方向。
 
-```screen
+```typescript
 @Component
 export struct Home {
   windowObj: window.Window | undefined = undefined;
@@ -1555,7 +1555,7 @@ export struct Home {
     try {
       this.windowObj = (this.getUIContext().getHostContext() as common.UIAbilityContext).windowStage.getMainWindowSync()
     } catch (err) {
-      Logger.error(`Invoke get main window failed, code is ${err.code}, message is ${err.message}`)
+      Logger.error(`Invoke set preferred orientation failed, code is ${err.code}, message is ${err.message}`)
     }
 
     // Use the WindowOrientationHelper tool to directly obtain the rotation strategy enumeration through chained calls.
@@ -1658,7 +1658,7 @@ export struct StockDetail {
 
 在K线图页的aboutToAppear()和aboutToDisappear()生命周期中调用window.setPreferredOrientation()，设置K线图页显示时窗口旋转策略为AUTO\_ROTATION\_LANDSCAPE\_RESTRICTED，K线图页返回时恢复窗口旋转策略为FOLLOW\_DESKTOP。
 
-```screen
+```typescript
 aboutToAppear(): void {
   try {
     this.windowObj = (this.getUIContext().getHostContext() as common.UIAbilityContext).windowStage.getMainWindowSync()
@@ -1825,9 +1825,11 @@ export struct VideoDetail {
 ### display与window的区别
 
 * 屏幕（[@ohos.display (屏幕属性)](../harmonyos-references/js-apis-display.md)）指物理或逻辑的显示设备，是显示内容的整体区域。例如：
+
   + 物理屏幕：显示器、手机屏幕、投影仪等硬件设备。
   + 逻辑屏幕：操作系统虚拟的多屏幕环境（如扩展桌面）。
 * 窗口（window）是运行在屏幕上的一个可交互的图形界面区域，属于软件层面。例如：
+
   + 应用程序窗口（如浏览器、文件夹窗口）。
   + 对话框、工具栏等子窗口。
 
@@ -1837,7 +1839,7 @@ export struct VideoDetail {
 
 rotation的取值有4种，分别对应下图所示的4个方向（以直板机为例）。如果需要更精准的角度信息，则需要配合设备sensor获取。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/y5z1_dUTQjuc5e9xUoFECQ/zh-cn_image_0000002806948324.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2923B99156B7F3A227DAC28FA813009FC49C9DE6BD669F246F2208C41BB0453 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/FbrmJWiDRnWAav9bbiIweA/zh-cn_image_0000002838651837.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F4A7762259AE67E187179F8C3207CFDA86BE1C1CA01C689AC54B7C58A40A5FF)
 
 | 值 | 含义 |
 | --- | --- |
@@ -1851,20 +1853,20 @@ rotation的取值有4种，分别对应下图所示的4个方向（以直板机�
 * display的[Orientation](../harmonyos-references/js-apis-display.md#orientation10)表示屏幕当前横竖显示方向，屏幕的横竖显示方向只能获取，不能设置，客观体现了当前屏幕的显示状态。
 * window.Orientation表示窗口旋转策略，窗口旋转策略可以由开发者设置，系统会根据开发者的预设策略进行相应的旋转。
 
-对于开发者而言，控制应用的显示方向应该通过设置window.Orientation实现，详情请参考[了解窗口旋转策略](bpta-multi-device-window-direction.md#section7778165616124)。
+对于开发者而言，控制应用的显示方向应该通过设置window.Orientation实现，详情请参考[了解窗口旋转策略](bpta-multi-device-window-direction.md#了解窗口旋转策略)。
 
 ### display.Orientation与display.rotation的关系
 
-display.Orientation为屏幕当前的朝向状态，display.rotation为屏幕相对自然方向的物理旋转角度。display.Orientation和 display.rotation均为只读属性，且用于描述屏幕当前旋转状态，但二者定义逻辑不同，在各类设备形态下不存在固定对应关系，开发过程中不可相互替代。若混用接口，在折叠屏等多形态设备适配场景中极易引发兼容性问题。以三折叠设备为例：当 display.rotation取值为0°时，display.Orientation既可能为竖屏状态，也可能为反向横屏状态。
+display.Orientation 为屏幕当前的朝向状态，display.rotation 为屏幕相对自然方向的物理旋转角度。display.Orientation 和 display.rotation 均为只读属性，且用于描述屏幕当前旋转状态，但二者定义逻辑不同，在各类设备形态下不存在固定对应关系，开发过程中不可相互替代。若混用接口，在折叠屏等多形态设备适配场景中极易引发兼容性问题。以三折叠设备为例：当 display.rotation 取值为 0° 时，display.Orientation 既可能为竖屏状态，也可能为反向横屏状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/7YXTEwSNR76YOw9rqwL_zA/zh-cn_image_0000002807108258.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=736325F74DDC4B486E7C8D39D91042E0AFD7941098D7555CA78FBE97509E620F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/vQTbun4OQUKco0kkXWdp8A/zh-cn_image_0000002838771859.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=94DF16081620922504F5B1B7135BDE3988D0A50E4708C281D13AB26F92BF059A)
 
 ### window.getLastWindow的方式获取窗口出现延迟
 
-1. 由于getLastWindow()底层原因，需要经过查找获取实例，一定程度上会有性能损耗，可能会出现已经发生横屏或者竖屏切换的情况下，状态栏还没切换的情况。
-2. 使用windowStage.getMainWindowSync()的同步方法获取窗口实例。
+1. 由于getLastWindow底层原因，需要经过查找获取实例，一定程度上会有性能损耗，可能会出现已经发生横屏或者竖屏切换的情况下，状态栏还没切换的情况。
+2. 使用windowStage.getMainWindowSync的同步方法获取窗口实例。
 
-```screen
+```typescript
 aboutToAppear(): void {
   try {
     this.windowObj = (this.getUIContext().getHostContext() as common.UIAbilityContext).windowStage.getMainWindowSync()
@@ -1902,7 +1904,7 @@ aboutToDisappear(): void {
 2. 打开Log页面，依次在筛选框中选择“当前的连接设备”、“No filters”、“当前的调试应用”、“Debug”或“Info”，最后在关键字栏填写“SetRequestedOrientation”。
 3. 操作问题页面后，在日志中查看系统日志，找到应用包名一行的日志，lastReqOrientation表示应用最后的窗口旋转策略，target表示目标窗口旋转策略，后面的数字可参考下方对照表。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/nQni10a5R6anV0P-Y-OCVQ/zh-cn_image_0000002835387979.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7E6B6F8AB052574A4CDBCDB1DFE4E0260C616D3E6348CC19CC8FE7F27C4E2E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/DXIpC97gS2anPJTQoXjvIQ/zh-cn_image_0000002810491928.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=509FED25E6458152E20E0716A98DF789446B9BAD1A18B55C7C6EB5FCDF778856)
 
 日志中查看窗口方向对照表
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uniform-data-
 title: 标准化数据结构 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 标准化数据定义 > 标准化数据结构 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:2be3bbdef38b81fb3668472677811920a45002d0a9d28ffe8243ee2072f3ee16
+scraped_at: 2026-12-19T07:27:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:00e20472f1ecfc89365049201629f03bc67d8db5278f05265a7cef240b19aeca
 ---
 
 ## 场景介绍
@@ -30,7 +30,7 @@ UDMF针对部分标准化数据类型定义的标准化数据结构如下所示�
 
 以使用标准化数据结构定义数据内容（包含超链接、纯文本两条数据记录）为例，提供基本的开发步骤。
 
-数据提供方可通过UDMF提供的addRecord()接口，使用getRecords()接口获取当前数据对象内的所有数据记录。
+数据提供方可通过UDMF提供的addRecord()接口添加数据，数据使用方可通过getRecords()接口获取当前数据对象内的所有数据记录。
 
 1. 导入对应模块。
 

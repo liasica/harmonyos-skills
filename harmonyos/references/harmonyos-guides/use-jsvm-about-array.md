@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口进行array相关开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口进行array相关开发
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:49+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:dd06e0e78577cd506eea9ed921785a6678473624ce29976136e5a5f25e684d35
+scraped_at: 2026-12-19T07:29:05+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d8bc214c581e2e4b241510b6728e3b84876a8ffcf3c9805028ff4e1a0fd464fa
 ---
 
 ## 简介
@@ -26,20 +26,20 @@ content_hash: sha256:dd06e0e78577cd506eea9ed921785a6678473624ce29976136e5a5f25e6
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_CreateArray | 创建一个新的 JavaScript 数组对象 |
-| OH\_JSVM\_CreateArrayWithLength | 创建一个指定长度的 JavaScript 数组对象 |
+| OH\_JSVM\_CreateArray | 创建一个新的JavaScript数组对象。 |
+| OH\_JSVM\_CreateArrayWithLength | 创建一个指定长度的JavaScript数组对象。 |
 | OH\_JSVM\_CreateTypedarray | 在现有的ArrayBuffer上创建JavaScript TypedArray对象，TypedArray对象提供类似数组的视图，每个元素具有相同的二进制标量数据类型。注意(length \* size\_of\_element) + byte\_offset 不得超过传入数组的大小（以字节为单位），否则会引发RangeError异常。 |
 | OH\_JSVM\_CreateDataview | 在现有的 ArrayBuffer 上创建一个 JavaScript DataView 对象，DataView 对象在底层数据缓冲区上提供类似数组的视图，该 ArrayBuffer 允许有不同大小和类型的元素。要求 byte\_length + byte\_offset 小于或等于传入数组的字节大小，否则会引发 RangeError 异常。 |
-| OH\_JSVM\_GetArrayLength | 返回 Array 对象的长度 |
-| OH\_JSVM\_GetTypedarrayInfo | 获取 TypedArray（类型化数组）对象的信息 |
-| OH\_JSVM\_GetDataviewInfo | 获取 DataView 对象的信息 |
-| OH\_JSVM\_IsArray | 判断一个 JavaScript 对象是否为 Array 类型对象 |
-| OH\_JSVM\_SetElement | 在给定对象的指定索引处设置元素 |
-| OH\_JSVM\_GetElement | 获取给定对象指定索引处的元素 |
-| OH\_JSVM\_HasElement | 若给定对象的指定索引处拥有属性，获取该元素 |
-| OH\_JSVM\_DeleteElement | 尝试删除给定对象的指定索引处的元素 |
-| OH\_JSVM\_IsDataview | 判断一个 JavaScript 对象是否为 DataView 类型对象 |
-| OH\_JSVM\_IsTypedarray | 判断一个 JavaScript 对象是否为 TypedArray 类型对象 |
+| OH\_JSVM\_GetArrayLength | 返回Array对象的长度。 |
+| OH\_JSVM\_GetTypedarrayInfo | 获取TypedArray（类型化数组）对象的信息。 |
+| OH\_JSVM\_GetDataviewInfo | 获取DataView对象的信息。 |
+| OH\_JSVM\_IsArray | 判断一个JavaScript对象是否为Array类型对象。 |
+| OH\_JSVM\_SetElement | 在给定对象的指定索引处设置元素。 |
+| OH\_JSVM\_GetElement | 获取给定对象指定索引处的元素。 |
+| OH\_JSVM\_HasElement | 若给定对象的指定索引处拥有属性，获取该元素。 |
+| OH\_JSVM\_DeleteElement | 尝试删除给定对象的指定索引处的元素。 |
+| OH\_JSVM\_IsDataview | 判断一个JavaScript对象是否为DataView类型对象。 |
+| OH\_JSVM\_IsTypedarray | 判断一个JavaScript对象是否为TypedArray类型对象。 |
 
 ## 使用示例
 

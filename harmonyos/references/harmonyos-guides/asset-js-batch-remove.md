@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-js-batc
 title: 批量删除关键资产(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit开发指导(ArkTS) > 批量删除关键资产(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:49+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:e81a36d8208102b1a3bd14512c10f738bc8b36ecebea87762c7a002143b7f0a5
+scraped_at: 2026-12-19T07:27:35+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:4755d59327d68c423e7894f602a433693052818970abbd6f0b92af6a43673119
 ---
 
 ## 接口介绍
 
-从版本26.0.0开始，系统提供异步接口[batchRemove()](../harmonyos-references/js-apis-asset.md#assetbatchremove)以便开发者批量删除关键资产。
+从API版本26.0.0开始，系统提供异步接口[batchRemove()](../harmonyos-references/js-apis-asset.md#assetbatchremove)以便开发者批量删除关键资产。
 
 在批量删除关键资产时，关键资产属性的内容（AssetMap）参数如下表所示：
 
@@ -35,8 +35,6 @@ content_hash: sha256:e81a36d8208102b1a3bd14512c10f738bc8b36ecebea87762c7a002143b
 **说明** 
 
 以下为批量删除接口的使用示例。
-
-在删除前，需确保已有关键资产，可参考[指南文档](asset-js-add.md)新增关键资产，否则将抛出NOT\_FOUND错误（错误码24000002）。
 
 批量删除两条别名分别为demo\_alias1和demo\_alias2的关键资产。
 

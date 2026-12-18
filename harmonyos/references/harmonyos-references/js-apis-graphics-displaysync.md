@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-g
 title: "@ohos.graphics.displaySync (可变帧率)"
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.displaySync (可变帧率)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:24+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:d485628747637a6d27d9e9104d703489451dc6f9d43cce7fcd3266f27aba61cb
+scraped_at: 2026-12-19T07:34:06+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2ce6e7c7c44038b3086a6fd4f6e752359696210c1493e4ba732de68187ff34fa
 ---
 
 可变帧率支持让开发者以指定帧率来运行UI业务，一般用于开发者自绘制UI，并且对于帧率有特定需求的场景，系统会根据设置的期望帧率、最小帧率和最大帧率来调整绘制频率，以满足不同场景的需求。
@@ -64,7 +64,7 @@ let backDisplaySync: displaySync.DisplaySync = displaySync.create();
 
 setExpectedFrameRateRange(rateRange: ExpectedFrameRateRange): void
 
-设置期望的帧率范围。设置的期望帧率范围将作为系统调度的参考，系统会尽量在此范围内调整绘制帧率。未调用该方法或传入ExpectedFrameRateRange(0, 0, 0)时将跟随应用当前运行的帧率。建议在调用[start](js-apis-graphics-displaysync.md#start)前设置，以便立即生效；调用[start](js-apis-graphics-displaysync.md#start)之后设置也可生效但可能存在延迟。
+设置期望的帧率范围。设置的期望帧率范围将作为系统调度的参考，系统会尽量在此范围内调整绘制帧率。未调用该方法时将跟随应用当前运行的帧率。建议在调用[start](js-apis-graphics-displaysync.md#start)前设置，以便立即生效；调用[start](js-apis-graphics-displaysync.md#start)之后设置也可生效但可能存在延迟。
 
 **元服务API：** 从API版本26.0.1开始，该接口支持在元服务中使用。
 

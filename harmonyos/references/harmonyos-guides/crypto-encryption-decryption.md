@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-encryp
 title: 加解密
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:51+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:dcfca0a06924d15527a245faabac8d60275850b275b2dda2ab8fa6743817b203
+scraped_at: 2026-12-19T07:27:37+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:910960a17cf236562e798015ea824fc6a7babae2c09d91739749cb238a0a7308
 ---
 
 在数据存储或传输场景中，可以使用加解密操作保证数据的机密性，防止敏感数据泄露。
@@ -24,7 +24,7 @@ content_hash: sha256:dcfca0a06924d15527a245faabac8d60275850b275b2dda2ab8fa674381
 
 ### AES
 
-算法库当前提供了[AES](crypto-key-generation-conversion.md#aes)加解密常用的7种加密模式：ECB、CBC、OFB、CFB、CTR、GCM和CCM。不同的加密模式适用的加解密参数不同，具体请参考[ParamsSpec](../harmonyos-references/js-apis-cryptoframework.md#paramsspec)。
+算法库当前提供了[AES](crypto-key-generation-conversion.md#aes)加解密常用的7种加密模式：ECB、CBC、OFB、CFB、CTR、GCM、CCM和XTS。不同的加密模式适用的加解密参数不同，具体请参考[ParamsSpec](../harmonyos-references/js-apis-cryptoframework.md#paramsspec)。
 
 由于AES为分组加密算法，分组长度为16字节。在实际应用中，最后一组明文可能不足16字节，此时可以通过不同的[填充模式](crypto-encryption-decryption.md#填充模式)进行数据填充。
 
@@ -84,7 +84,7 @@ ECB、CBC加密模式，明文长度不是64位整数倍，必须使用填充方
   | CBC | 64 | [NoPadding|PKCS5|PKCS7] | 20+ |
   | OFB | 64 | [NoPadding|PKCS5|PKCS7] | 20+ |
   | CFB | 64 | [NoPadding|PKCS5|PKCS7] | 20+ |
-* 从API版本10开始，支持对称加解密不带密钥长度的规格。加解密参数输入密钥类型时，支持不带长度，加解密运算取决于实际输入的密钥长度。
+* 支持对称加解密不带密钥长度的规格。加解密参数输入密钥类型时，支持不带长度，加解密运算取决于实际输入的密钥长度。
 
   举例说明，当需要分组模式为CFB、不带密钥长度、填充模式为NoPadding，其字符串参数为"DES|CFB|NoPadding"。
 
@@ -94,7 +94,7 @@ ECB、CBC加密模式，明文长度不是64位整数倍，必须使用填充方
 
 算法库当前提供了3DES加解密常用的4种加密模式：ECB、CBC、OFB和CFB。不同的加密模式适用的加解密参数不同，具体请参考[ParamsSpec](../harmonyos-references/js-apis-cryptoframework.md#paramsspec)。
 
-由于DES为分组加密算法，分组长度为8字节。在实际应用中，最后一组明文可能不足8字节，此时可以通过不同的[填充模式](crypto-encryption-decryption.md#填充模式)进行数据填充。
+由于3DES为分组加密算法，分组长度为8字节。在实际应用中，最后一组明文可能不足8字节，此时可以通过不同的[填充模式](crypto-encryption-decryption.md#填充模式)进行数据填充。
 
 由于需要填充至分组大小，所以实际算法库中的PKCS5和PKCS7都是以分组大小作为填充长度的，即3DES加密填充至8字节。
 
@@ -181,9 +181,9 @@ ECB、CBC加密模式，明文长度不是16字节整数倍，必须使用填充
 
 常用的加密模式：Poly1305。Poly1305模式适用的加解密参数为[Poly1305ParamsSpec](../harmonyos-references/js-apis-cryptoframework.md#poly1305paramsspec22)。
 
-由于ChaCha20是流算法，无需填充算法。
+由于ChaCha20是流密码算法，无需填充算法。
 
-当前支持以字符串参数完成ChaCha20加解密，具体的“字符串参数”由“对称密钥类型”和“分组模式”使用符号“|”拼接而成，用于在创建对称加解密实例时，指定算法规格。
+当前支持以字符串参数完成ChaCha20加解密，具体的“字符串参数”由“对称密钥类型”和“加密模式”使用符号“|”拼接而成，用于在创建对称加解密实例时，指定算法规格。
 
 如表所示，各取值范围（即[]中的内容）中，只能选取一项完成字符串拼接。
 
@@ -194,15 +194,15 @@ ECB、CBC加密模式，明文长度不是16字节整数倍，必须使用填充
 
 ### RC2
 
-从API版本26.0.0开始，支持分组密码算法[RC2](crypto-key-generation-conversion.md#rc2)，分组长度为8字节，密钥长度支持8位～1024位，且该值须为8的倍数。
+从API版本26.0.0开始，支持分组加密算法[RC2](crypto-key-generation-conversion.md#rc2)，分组长度为8字节，密钥长度支持8位～1024位，且该值须为8的倍数。
 
-算法库当前提供了RC2加解密常用的分组模式：ECB、CBC、OFB、CFB。不同的加密模式适用的加解密参数不同，具体请参考[ParamsSpec](../harmonyos-references/js-apis-cryptoframework.md#paramsspec)。
+算法库当前提供了RC2加解密常用的分组模式：ECB、CBC、OFB、CFB。不同的分组模式适用的加解密参数不同，具体请参考[ParamsSpec](../harmonyos-references/js-apis-cryptoframework.md#paramsspec)。
 
 **说明** 
 
 ECB、CBC加密模式，明文长度不是8字节整数倍，必须使用填充方法补足。
 
-当前支持以字符串参数完成RC2加解密，具体的“字符串参数”由“对称密钥类型”、“分组模式”和“填充模式”使用符号“|”拼接而成。字符串参数为RC2。
+当前支持以字符串参数完成RC2加解密，字符串参数为RC2。
 
 CBC、OFB、CFB模式需传入IV，IV长度为8字节，对应[IvParamsSpec](../harmonyos-references/js-apis-cryptoframework.md#ivparamsspec)。
 
@@ -283,7 +283,7 @@ CBC、OFB、CFB模式需传入IV，IV长度为8字节，对应[IvParamsSpec](../
   RSA运算时，源数据D转化为Encryption block（EB），加密时，输入数据最大长度 <= RSA密钥字节长度 - 11；输出数据长度与RSA密钥字节长度相同。
 * PKCS1\_OAEP：即RFC3447规范中的RSAES-OAEP模式，对应OpenSSL中的RSA\_PKCS1\_OAEP\_PADDING。
 
-  此模式需要设置两个摘要（md和mgf1\_md），加密时，输入数据长度必须小于RSA密钥字节长度 - 2 \* md摘要字节长度 - 2；输出数据长度与RSA密钥字节长度相同。
+  此模式需要设置两个摘要（md和mgf1\_md），加密时，输入数据最大长度 <= RSA密钥字节长度 - 2 \* md摘要字节长度 - 2；输出数据长度与RSA密钥字节长度相同。
 
   此模式可设置pSource字节流以定义OAEP填充的编码输入，并获取PKCS1\_OAEP的相关参数。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/rcp_8h
 title: rcp.h
 breadcrumb: API参考 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > C API > 头文件 > rcp.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:12+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:d623d0ee7c6eda7435d49b10fcab1044b62beb42ec51e49a3d8b8dd41c129563
+scraped_at: 2026-12-19T07:32:41+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:40160fcd7d03964707de98b5e682f000b4d46deaebb3aee3f78a73077e37789e
 ---
 
 ## 概述
@@ -147,7 +147,6 @@ content_hash: sha256:d623d0ee7c6eda7435d49b10fcab1044b62beb42ec51e49a3d8b8dd41c1
 | typedef enum [Rcp\_DnsRuleType](remote-communication-overview.md#rcp_dnsruletype) [Rcp\_DnsRuleType](remote-communication-overview.md#rcp_dnsruletype) | DNS规则类型。用于区分[Rcp\_DnsRule](_rcp___dns_rule.md)中使用的dns规则类型。 |
 | typedef struct [Rcp\_DnsRule](_rcp___dns_rule.md) [Rcp\_DnsRule](remote-communication-overview.md#rcp_dnsrule) | DNS规则配置。 |
 | typedef size\_t(\* [Rcp\_OnDataReceiveCallbackFunc](remote-communication-overview.md#rcp_ondatareceivecallbackfunc)) (void \*usrObject, const char \*data) | 接收到响应正文时调用的回调函数。 |
-| typedef size\_t(\* [Rcp\_OnBinaryReceiveCallbackFunc](remote-communication-overview.md#rcp_onbinaryreceivecallbackfunc)) (void \*usrObject, [Rcp\_Buffer](_rcp___buffer.md) \*buffer) | 接收到响应正文时调用的回调函数（二进制数据）。 |
 | typedef void (\* [Rcp\_OnStatusCodeReceiveCallbackFunc](remote-communication-overview.md#rcp_onstatuscodereceivecallbackfunc))(void \*usrObject, uint32\_t statusCode) | 接收到响应状态码时调用的回调函数。 |
 | typedef void(\* [Rcp\_OnProgressCallbackFunc](remote-communication-overview.md#rcp_onprogresscallbackfunc)) (void \*usrObject, uint64\_t totalSize, uint64\_t transferredSize) | 请求/响应数据传输过程中调用的回调函数。 |
 | typedef void(\* [Rcp\_OnHeaderReceiveCallbackFunc](remote-communication-overview.md#rcp_onheaderreceivecallbackfunc)) (void \*usrObject, [Rcp\_Headers](remote-communication-overview.md#rcp_headers) \*headers) | 收到所有请求时调用的回调。 |

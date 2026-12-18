@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (PhotoSession)
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > ArkTS API > @ohos.multimedia.camera (相机管理) > Interface (PhotoSession)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:01+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:7afb331ff9c91f48743f61a3b0beed41a4947144d38a7c4385b536cc7233d4b7
+scraped_at: 2026-12-19T07:33:40+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:e556c338b2deb6e57e3802468141ad815ebdd4c6f94c2426990d6ae385d887a4
 ---
 
 PhotoSession继承自[Session](arkts-apis-camera-session.md)、[Flash](arkts-apis-camera-flash.md)、[AutoExposure](arkts-apis-camera-autoexposure.md)、[WhiteBalance](arkts-apis-camera-whitebalance.md)、[Focus](arkts-apis-camera-focus.md)、[Zoom](arkts-apis-camera-zoom.md)、[ColorManagement](arkts-apis-camera-colormanagement.md)、[AutoDeviceSwitch](arkts-apis-camera-autodeviceswitch.md)、[Macro](arkts-apis-camera-macro.md)、[ManualExposure](arkts-apis-camera-manualexposure.md)、[ManualFocus](arkts-apis-camera-manualfocus.md)、[ManualIso](arkts-apis-camera-manualiso.md)、[OIS](arkts-apis-camera-ois.md)、[Aperture](arkts-apis-camera-aperture.md)。
@@ -212,7 +212,9 @@ function callback(err: BusinessError, focusState: camera.FocusState): void {
 }
 
 function registerFocusStateChange(photoSession: camera.PhotoSession): void {
-  photoSession.on('focusStateChange', callback);
+  if (photoSession.getFocusMode() == camera.FocusMode.FOCUS_MODE_AUTO) {
+    photoSession.on('focusStateChange', callback);
+  }
 }
 ```
 

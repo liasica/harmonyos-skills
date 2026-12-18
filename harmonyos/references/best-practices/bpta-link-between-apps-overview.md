@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-link-betwe
 title: 应用间跳转实践概览
 breadcrumb: 最佳实践 > 应用框架 > 程序框架 > 应用间跳转实践概览
 category: best-practices
-scraped_at: 2026-12-16T17:15:16+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:027e1cad014fdd20b2d667168277c2ec3902dcba3c7b5cbb47e18caf55a34665
+scraped_at: 2026-12-19T07:35:24+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:4fde9803519c1a55d675d4e33a1a49370811cdb901dd6c3f1632144e873d7542
 ---
 
 ## 概述
@@ -35,8 +35,9 @@ content_hash: sha256:027e1cad014fdd20b2d667168277c2ec3902dcba3c7b5cbb47e18caf55a
 1. 用户A在社交应用中看到一篇文章，通过分享功能发送给好友B。
 2. 好友B点击链接后，直接打开社交应用并定位到该篇文章，而非应用首页。
 
-**图1** 用户B点击链接跳转到详情页的效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/D5URsKE6ReeRKar0FwMDcQ/zh-cn_image_0000002835547965.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2641B48E9F1BC35736DD873BE4138671B55C6DBB6EEC1E5DD9245DFB839E574 "单击放大")
+**图1** 用户B点击链接跳转到详情页的效果图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/mpvGXBqoQD2ZbuxvdL-4xw/zh-cn_image_0000002838605285.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B7BBA949E88E1C4155EEC56CAC4AC0F65C485E625EB90DE762F735B36A1CA6C)
 
 通过系统分享面板，将包含App Linking（请参考[App Linking Kit简介](../doccenter-capabilities/applinking-introduction.md)）的链接分享给好友，实现一键直达原内容。详细请参见[社交分享跳转](../harmonyos-guides/social-sharing-redirection.md)。
 
@@ -47,8 +48,9 @@ content_hash: sha256:027e1cad014fdd20b2d667168277c2ec3902dcba3c7b5cbb47e18caf55a
 1. 用户在视频应用启动时看到一则电商促销广告。
 2. 点击广告后直接打开电商应用并跳转至促销活动页面，用户无需在应用内搜索或导航，大幅提升下单转化率。
 
-**图2** 点击视频应用广告跳转汽车商城应用详情  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/3G4fn5m9SlKCe5F60hQN9A/zh-cn_image_0000002807108238.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=C35AC707CA1D224BE40EA2774064C41BE95EA57E63E5BDDA5FB559CA48E30D57 "单击放大")
+**图2** 点击视频应用广告跳转汽车商城应用详情
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/1g1iTI5qRMycXk0-17KSCg/zh-cn_image_0000002838725291.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDC33C7B74B990FFCB9C81BAF3836B766571FC54C062661511382414CF745703)
 
 通过App Linking实现从广告链接到应用特定页面的精准跳转，提高营销转化率。详细请参见[广告跳转](../harmonyos-guides/ad-redirection.md)。
 
@@ -62,7 +64,7 @@ content_hash: sha256:027e1cad014fdd20b2d667168277c2ec3902dcba3c7b5cbb47e18caf55a
 
 **图3** 点击聊天界面电话号码拉起系统拨号界面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/T1kbJcoiSVmf4D5jZqv3fw/zh-cn_image_0000002806948328.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=35814E8150582A383780AD631E4B17D2E645F3E6BC4E79D0524F1FB4545DFD5C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/8VQk0puoSwGESQbItMR--w/zh-cn_image_0000002810605368.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FBA9F6D55673DE1143E61EF9DBA6642921E2D949F78571D18B1D1F57D415574)
 
 通过系统的文本识别能力，识别其中的特殊文本，从而实现从文本到功能的直接跳转。详细请参见[特殊文本识别跳转](../harmonyos-guides/special-text-recognition-redirection.md)。
 
@@ -84,7 +86,7 @@ content_hash: sha256:027e1cad014fdd20b2d667168277c2ec3902dcba3c7b5cbb47e18caf55a
 * 直达应用市场：[通过直达应用市场能力跳转至应用市场下载详情页](../harmonyos-guides/applinking-direct-to-ag.md)，未安装应用时可跳转至应用市场应用详情页。
 * 延迟链接：[通过延迟链接跳转至应用详情页](../harmonyos-guides/applinking-deferredlink.md)，支持应用安装后恢复之前的跳转意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/7WlCgU0lSryhk_nQAFVidw/zh-cn_image_0000002835547967.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AE313B25882BE950108E4EEEE4F4D75A2567B2E9915AC93412EB1F155A6E254 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/44uAoLyeSOOTu5cMfGujbA/zh-cn_image_0000002810445390.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=355F7AA4E9EFCA2AB0B43D9C0A91F9E306BAE2B7F59E8B3BC1A8B034C9C4EF8B)
 
 基于安全性和用户体验的全面考量，建议优先采用App Linking技术。与Deep Linking相比，App Linking提供了更高的安全性，避免了仿冒风险，并提升了用户在应用间跳转时的整体使用体验。
 

@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-clipboard
 title: 使用Web组件与系统剪贴板交互处理网页内容
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 处理网页内容 > 使用Web组件与系统剪贴板交互处理网页内容
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:13+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:e9b69fe9618b36799e38854f062ed243cf4b9beab3f458ff4522daae2089dee4
+scraped_at: 2026-12-19T07:27:27+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:28b4ad49500a6a7693f722e412a45ffc626fff440db184a4b746125bec2d6361
 ---
 
 开发者能够通过Web组件和系统剪贴板进行交互，实现各种类型数据的复制和粘贴。支持通过[菜单](web-menu.md)、键盘快捷键以及[W3C剪贴板接口](https://www.w3.org/TR/clipboard-apis/)对网页内容执行剪切、复制和粘贴操作。
 
 ## 通过菜单或键盘快捷键与系统剪贴板交互
 
-开发者能够自定义菜单中的功能选项，当用户选择特定选项时，开发者可以通过调用[cut](../harmonyos-references/arkts-basic-components-web-webcontextmenuresult.md#cut9)、[copy](../harmonyos-references/arkts-basic-components-web-webcontextmenuresult.md#copy9)、[copyImage](../harmonyos-references/arkts-basic-components-web-webcontextmenuresult.md#copyimage9)、[paste](../harmonyos-references/arkts-basic-components-web-webcontextmenuresult.md#paste9)、[pasteAndMatchStyle](../harmonyos-references/arkts-basic-components-web-webcontextmenuresult.md#pasteandmatchstyle20)等接口，对网页内容执行剪切或复制操作至系统剪贴板，或从系统剪贴板粘贴到网页的可输入区域。
+开发者能够自定义菜单中的功能选项，当用户选择特定选项时，开发者可以通过调用[cut](../harmonyos-references/arkts-basic-components-web-webcontextmenuresult.md#cut9)、[copy](../harmonyos-references/arkts-basic-components-web-webcontextmenuresult.md#copy9)、[copyImage](../harmonyos-references/arkts-basic-components-web-webcontextmenuresult.md#copyimage9)、[paste](../harmonyos-references/arkts-basic-components-web-webcontextmenuresult.md#paste9)、[pasteAndMatchStyle](../harmonyos-references/arkts-basic-components-web-webcontextmenuresult.md#pasteandmatchstyle20)(从API版本20开始支持)等接口，对网页内容执行剪切或复制操作至系统剪贴板，或从系统剪贴板粘贴到网页的可输入区域。
 
 菜单功能接口的使用可参考[使用Web组件菜单处理网页内容](web-menu.md)。
 
@@ -196,7 +196,7 @@ module.json5权限配置：
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/0mMQA97pS62Z_Zw7wi0Ajg/zh-cn_image_0000002834465235.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145712Z&HW-CC-Expire=31536000000&HW-CC-Sign=000BADD5A248BBC627A6E58C0B2C72059EEB0104242D53F051C19F42FEF98D96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/aQcMYdl2Teefp4_pnOybKA/zh-cn_image_0000002810524024.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232726Z&HW-CC-Expire=31536000000&HW-CC-Sign=6953F4F96066556BBAA146667155501E730C3A9D7A9BF88487174858DB317866)
 
 ## 通过W3C剪贴板事件接口与系统剪贴板交互
 
@@ -279,7 +279,7 @@ struct WebComponent {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/96RuSuLHRAejyoo4a1Dg8g/zh-cn_image_0000002806145486.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145712Z&HW-CC-Expire=31536000000&HW-CC-Sign=73F6973ECB9F3589A0D8B3C64737AF96E9D7D70CAAFC05615656664D6EECFF3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/bzHtQZI_RNu7F8VYjpKTVQ/zh-cn_image_0000002838483957.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232726Z&HW-CC-Expire=31536000000&HW-CC-Sign=91C1BB9A04051EBA4901035005852725F62CD92334DB6392B2FB96EADE4665E1)
 
 ## 设置剪贴板复制范围选项
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-ap
 title: healthEvent (场景化健康事件服务)
 breadcrumb: API参考 > 应用服务 > Health Service Kit（运动健康服务） > ArkTS API > healthEvent (场景化健康事件服务)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:18+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:4f4c49869a857734708e5874f5cae8ae0526cbac82fe32bd90e94c7de23097b2
+scraped_at: 2026-12-19T07:34:37+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:5ff0164fd0e59845cad4e9f8fdb0f15037659d1e21d0ae98633dc849ce37fb9b
 ---
 
 本模块提供场景化健康事件服务。
@@ -168,7 +168,7 @@ onEvent(eventList: HealthEvent[], option?: SubscribeOptions): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [1009100001](errorcode-healthservice.md#section1009100001-不支持的事件类型) | Unsupported event types. |
 | [1009104999](errorcode-healthservice.md#section1009104999-通用错误码) | System internal error. |
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/geometric-sha
 title: 几何形状绘制（ArkTS）
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 图形绘制与显示 > 图元绘制 > 几何形状绘制（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:58+08:00
+scraped_at: 2026-12-19T07:28:22+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:fb5b2b13af04da814afc88277fbcff78ae21fcbfefb8c7f9da044bd4ace2d0cd
+content_hash: sha256:7d11bc07de7de6c5136b399faf4631f263d9c083c10c61a191c3e434e400c859
 ---
 
 ## 场景介绍
@@ -63,7 +63,7 @@ canvas.detachPen();
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/T-vXg2WrSLuf3wf5dwQUZw/zh-cn_image_0000002805986130.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8B1893E657633485103DB4DC66AF38F161CA0203C16CA843F071B092D42217A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/4t_GkJ6jSDKQ6IhkF-bvBQ/zh-cn_image_0000002838524499.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=920C82A99D2AB868826C4C11F721C296E45B3E992A1C8668B8EEC98C69D14301)
 
 ## 绘制圆弧
 
@@ -102,7 +102,7 @@ canvas.detachPen();
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/zhXmegX9Tz6qT3F5SPdB5A/zh-cn_image_0000002834465813.png?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0C28AC03651FB445193E09B9931C0F3621F75BB9BF5BDAF950B61B53486B3F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/7Hb85lJPRESc3Froxh-KOA/zh-cn_image_0000002810524598.png?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FB42DAC685F728431714BCBE9926FF825EFF3CAE243F577AA25687BA74945D5)
 
 ## 绘制圆
 
@@ -134,7 +134,7 @@ canvas.detachPen();
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/TRWoN8oVTE2j19Rwda5E-g/zh-cn_image_0000002806146062.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=09606988DC412A1A4B9DC5334DBDB638E5EBDD4DADD7009BC5818065DA7636A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/GWUrVylAT7CWVsr173qOhQ/zh-cn_image_0000002838484531.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E1654E097BE29B824E2B527B8DAD6F2693D0DCBD95A6955AE6AEB4FC83CB8CE)
 
 ## 绘制路径
 
@@ -201,7 +201,7 @@ canvas.detachPen();
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/4FnuZufaRoOUq-NdrLlXCA/zh-cn_image_0000002834385821.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEF3921EC4FC75A9DA4E48C3E183EFDE179CDC6F521886E1837997799B41228B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/9N-pAMJiRo-fOAk8H4M8Yg/zh-cn_image_0000002810364604.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=50BE2D985202A1C508916D1F1E576BE458CA82DBD4FDC3EA8098A69B3464BE37)
 
 ## 绘制区域
 
@@ -234,7 +234,7 @@ canvas.detachBrush();
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/31alnmKDTg-vrT9gJnMXhQ/zh-cn_image_0000002805986132.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=52EFF22ADE6878BFB8C94B629F36600A0A8C79F561D96CAF40E87C456E94206B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/_Q_FnUeCQF2jmuxUAHoOdg/zh-cn_image_0000002838524501.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1B16C784554B8C1D876334B53A15A4ABE8701E87223C3BA4AA74A7A0C90F943)
 
 ## 绘制矩形
 
@@ -257,7 +257,7 @@ canvas.detachBrush();
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/JAEzRpUrSrKXaJVZhzWxUw/zh-cn_image_0000002834465815.png?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=D155E63920A151A928C56D240D2E48F6E4E5751041D4B656B9EF7AF262CB06B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/U8NQqUe7QIm2dVXKCeCEpQ/zh-cn_image_0000002810524600.png?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=413C6BB8F1EE8A89EB7EA4D47201756D78A63175C2C934DF347F9AE9DD84E8B1)
 
 ## 绘制圆角矩形
 
@@ -296,7 +296,7 @@ canvas.detachBrush();
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/dKAOUQbjS2aqvsAqV64X2A/zh-cn_image_0000002806146064.png?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B541D6C63F525C3F5BA76244555C3864DAFC5F5581DC3DE0740127519C1CD4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/BtCHvXWZRk-ErxvXJwHi6g/zh-cn_image_0000002838484533.png?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=94132D44D9B5F391210461376A3C01A154F1B0334AE34E88907B3E41F047723C)
 
 ## 示例代码
 

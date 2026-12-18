@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-parse-
 title: "证书PKCS #12的创建和解析"
 breadcrumb: "指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书PKCS #12的创建和解析"
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:53+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:35e61203fee1783baad245548ea80d608486bc24d3dcf759498b78dfa3ba437c
+scraped_at: 2026-12-19T07:27:40+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:62ff8c2d146ef50d9c0d47d1ce7b34c9ac7fa16364f0618c555bbb2a4938b10b
 ---
 
 从API版本18开始，支持解析PKCS #12证书。
@@ -43,7 +43,7 @@ async function createX509Cert(certData: string): Promise<cert.X509Cert> {
   // 证书二进制数据，需业务自行赋值。
   let encodingBlob: cert.EncodingBlob = {
     data: stringToUint8Array(certData),
-    // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+    // 支持FORMAT_PEM和FORMAT_DER。
     encodingFormat: cert.EncodingFormat.FORMAT_PEM
   };
 
@@ -209,7 +209,7 @@ async function createX509Cert(certData: string): Promise<cert.X509Cert> {
   // 证书二进制数据，需业务自行赋值。
   let encodingBlob: cert.EncodingBlob = {
     data: stringToUint8Array(certData),
-    // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+    // 支持FORMAT_PEM和FORMAT_DER。
     encodingFormat: cert.EncodingFormat.FORMAT_PEM
   };
 

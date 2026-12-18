@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/certmanager-s
 title: 系统证书凭据开发指导
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书管理服务 > 系统证书凭据开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:23+08:00
+scraped_at: 2026-12-19T07:27:40+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:8b069fcb272476d3f300073d39ed7a04ed953723a0ab7887ebf571f7e41831c0
+content_hash: sha256:dc564f23076410b369824b28ef83429f3b117f9413138fc933489fd9b05ff133
 ---
 
 系统证书凭据用于系统服务（如WLAN、VPN服务）连接服务器时，服务器对接入设备进行身份认证。系统证书凭据功能提供了系统级别的证书凭据（包含证书链和私钥）的安全存储和签名能力。系统证书凭据的公私钥对存储在[Universal Keystore Kit](huks-overview.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/Vol8QbwIScO_ILQFBunGoQ/zh-cn_image_0000002834385439.png?HW-CC-KV=V1&HW-CC-Date=20261215T145723Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C47C43679C3C4EA723BA5DF25E78A935541FF1A71F3C54973AFECC90954ADC6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/cvEFCXolRtaL9pb9KPpqAQ/zh-cn_image_0000002810364226.png?HW-CC-KV=V1&HW-CC-Date=20261218T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=91D06229B6796FF0506C0AA89435EDC1BD9C3713589A5E3BB26FE81C5A91F501)
 
 系统证书凭据可以由设备的用户进行安装和管理，也可以由应用通过API拉起证书管理服务的对话框，引导用户完成安装。
 

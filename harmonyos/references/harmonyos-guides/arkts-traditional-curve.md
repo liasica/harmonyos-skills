@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-traditi
 title: 传统曲线
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 动画曲线 > 传统曲线
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:05+08:00
+scraped_at: 2026-12-19T07:27:16+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:ac1dddb2a2b2da48c64842968b06af341dd5eee1f9a2ff6b1bee09a69abb81f6
+content_hash: sha256:ef6b59ccd4279fbd05d2245222c9bff2405fba53e88fe7818bf7c3dc8e40316f
 ---
 
 传统曲线基于数学公式，创造形状符合开发者预期的动画曲线。以三阶贝塞尔曲线[curves.cubicBezierCurve](../harmonyos-references/js-apis-curve.md#curvescubicbeziercurve9)为代表，通过调整曲线控制点，可以改变曲线形状，从而带来缓入、缓出等动画效果。对于同一条传统曲线，由于不具备物理含义，其形状不会因为用户行为发生任何改变，缺少物理动画的自然感和生动感。建议优先采用物理曲线创建动画，将传统曲线作为辅助用于极少数必要场景中。
@@ -110,4 +110,4 @@ struct CurveDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/GR3inxT-SRaTAbqKY8WdEA/zh-cn_image_0000002806145196.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=65DD3CE5AA2B18B9AA1DE8173A5F5C871035184D2189023427C234DC08BA5F3A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/n-lcpQMlT6qhc2r3XJs5Og/zh-cn_image_0000002810523732.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232716Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACF6793B0F0540D93F2E23AC0D83F5C9393874E51FB003B5F892A4E1E62E93CE)

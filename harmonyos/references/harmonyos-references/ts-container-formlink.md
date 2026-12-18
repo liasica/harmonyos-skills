@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: FormLink
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 卡片 > FormLink
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:14+08:00
+scraped_at: 2026-12-19T07:30:59+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:0171bc62b88477c0e1d3d620463d374ed4cb8032e088c25f4478acbe5c59e03e
+content_hash: sha256:123fefca1bf1e08795e2d030a7b11e2ac69af8342d534a1550680f59cc366fc8
 ---
 
 提供静态卡片交互组件，用于静态卡片内部和卡片提供方应用间的交互，当前支持router、message和call三种类型的事件。
@@ -124,7 +124,7 @@ struct FormLinkDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/c8W9QzBET6aJLsY8VtsO2A/zh-cn_image_0000002806147658.png?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=B74C93EE4483B6E41B696D43FA4E5B3CAC5C1A2DAA5E0FD69FA30BA47EC57791)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/HoNG82jLQCKPUCuKQYfmlw/zh-cn_image_0000002838486115.png?HW-CC-KV=V1&HW-CC-Date=20261218T233058Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FB556F1059F64A36D56267551798CA07A343893819357899698132147054EFE)
 
 **待跳转应用 [module.json5](../harmonyos-guides/module-configuration-file.md#skills标签) uris 配置示例：**
 

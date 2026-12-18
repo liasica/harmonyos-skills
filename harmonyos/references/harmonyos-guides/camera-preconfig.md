@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-precon
 title: 使用相机预配置(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 使用相机预配置(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:51+08:00
-doc_updated_at: 2026-04-24
-content_hash: sha256:17a8fcc3c710c5f59489fa61375517705951fbcf6da75835972f9dd6af373e8a
+scraped_at: 2026-12-19T07:28:13+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:30a92db96970baefd97c14ca808ad02b49664f7869f5ea94533df04b5bdb46c5
 ---
 
 相机预配置（Preconfig），对常用的场景和分辨率进行了预配置集成，可简化开发相机应用流程，提高应用的开发效率。
@@ -14,9 +14,9 @@ content_hash: sha256:17a8fcc3c710c5f59489fa61375517705951fbcf6da75835972f9dd6af3
 
 为了解决上述问题，优化应用开发流程，系统针对拍照（[PhotoSession](../harmonyos-references/arkts-apis-camera-photosession.md)）、录像（[VideoSession](../harmonyos-references/arkts-apis-camera-videosession.md)）两类场景，提供了[preconfig](../harmonyos-references/arkts-apis-camera-photosession.md#preconfig12)接口帮助开发者快速完成相机参数配置。推荐仅需要自定义拍照界面的无需开发专业相机应用的开发者，使用相机预配置功能快速开发应用。
 
-在开发相机应用时，需要先[申请相关权限](camera-preparation.md)。以拍照（PhotoSession）为例，相机预配置（Preconfig）开发流程与[通用流程](camera-shooting-case.md)开发，存在以下差异：
+在开发相机应用时，需要先[申请相关权限](camera-preparation.md)。以拍照（PhotoSession）为例，相机预配置（Preconfig）与[拍照](camera-shooting.md)在参数配置上，存在以下差异：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/WtURoYB7Q9qMlFliUkO9Lg/zh-cn_image_0000002805986034.png?HW-CC-KV=V1&HW-CC-Date=20261215T145750Z&HW-CC-Expire=31536000000&HW-CC-Sign=6550E90A6EB4045C70C829B2B81C912C0648627957035F821AEC904483FC99B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ggQa36S4RsmrBHXZfWhdlA/zh-cn_image_0000002838524405.png?HW-CC-KV=V1&HW-CC-Date=20261218T232813Z&HW-CC-Expire=31536000000&HW-CC-Sign=778A35C76956FAC273A88E85BCF1F2D8BFC02E358E477CE6F9BB47F62E210011)
 
 **其他相关能力：**
 

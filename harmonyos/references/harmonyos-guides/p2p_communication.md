@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/p2p_communica
 title: 应用间消息通信
 breadcrumb: 指南 > 系统 > 硬件 > Wear Engine Kit（穿戴服务） > 手机侧应用开发 > 应用开发 > 应用间消息通信
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:00+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:125ad29a8a438ec548243a20c623c20ebb2c3eadc9ff3515e47ba8902bdd53af
+scraped_at: 2026-12-19T07:27:59+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d240f46538b45afad107b26ef2d9d31337070d9dce7bab26d2b1fe78ab31aeae
 ---
 
 在手机侧与穿戴设备侧构建应用到应用的通信隧道，用于收发应用自定义的报文消息以及文件。实现手机应用和穿戴设备应用间的交互，为用户提供分布式场景和体验。比如手机应用发送音频文件到穿戴设备侧应用，实现在穿戴设备侧应用上播放音乐；手机应用发送暂停指令，实现穿戴设备音乐播放暂停等。
@@ -134,7 +134,7 @@ import { util } from '@kit.ArkTS';
 1. 参见[已连接穿戴设备查询](query_connected_devices.md)章节，获取已连接设备列表。
 2. 参见[目标设备选择](we-device-selection.md)章节，从已连接设备列表中选定需要通信的设备。
 3. 构造设备侧应用参数[P2pAppParam](../harmonyos-references/wearengine_api.md#p2pappparam)。
-4. 构造需要发送的消息[P2pMessage](../harmonyos-references/wearengine_api.md#p2pmessage)。
+4. 构造需要发送的消息[P2pMessage](../harmonyos-references/wearengine_api.md#p2pmessage)，如返回异常请参考[P2pResultCode](../harmonyos-references/wearengine_api.md#p2presultcode)。
 5. 调用[wearEngine](../harmonyos-references/wearengine_api.md)中的[getP2pClient](../harmonyos-references/wearengine_api.md#wearenginegetp2pclient)方法，获取[P2pClient](../harmonyos-references/wearengine_api.md#p2pclient)对象。
 6. 调用[sendMessage](../harmonyos-references/wearengine_api.md#sendmessage)方法，从手机上的应用发送简短消息到穿戴设备侧对应的应用。设备侧已注册监听消息接收后，即可收到手机发送的消息。
 

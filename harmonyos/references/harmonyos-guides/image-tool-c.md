@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-tool-c
 title: 使用Image_NativeModule读取和编辑图片Exif信息
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(C/C++) > 图片编辑和处理 > 使用Image_NativeModule读取和编辑图片Exif信息
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:07+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:03b322aa4cca61e57a22f7575acaab8ac2ebcfeaeac6746fae971952c9402fd9
+scraped_at: 2026-12-19T07:28:15+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6be312c63806d854cbb00273754f771989a1a912ad420cb2a50173abc9ee3669
 ---
 
 Image Kit提供图片Exif信息的读取与编辑能力。
@@ -125,7 +125,7 @@ target_link_libraries(entry PUBLIC libhilog_ndk.z.so libimage_source.so)
            OH_LOG_ERROR(LOG_APP, "GetImageProperty napi_get_cb_info failed!");
            return GetJsResult(env, IMAGE_BAD_PARAMETER);
        }
-       // 修改指定属性键的值。
+       // 获取指定属性键的值。
        char key[MAX_STRING_LENGTH] = {0};
        size_t keySize = 0;
        if (napi_get_value_string_utf8(env, argValue[0], key, sizeof(key), &keySize) != napi_ok) {

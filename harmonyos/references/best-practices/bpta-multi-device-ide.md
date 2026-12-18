@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 多设备工程部署与发布
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备工程部署与发布
 category: best-practices
-scraped_at: 2026-12-16T17:15:19+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:92301625a4d386061668c8ea8abf600d92a28e525da5082bdef18fa35e7d2982
+scraped_at: 2026-12-19T07:35:28+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:b24bfa0f4191315e77454faab158f4eb6523f280521983e972d17993bbe6e603
 ---
 
 ## 概述
@@ -18,7 +18,7 @@ content_hash: sha256:92301625a4d386061668c8ea8abf600d92a28e525da5082bdef18fa35e7
 
 ## 创建三层架构工程
 
-建议在应用开发过程中使用[架构设计](bpta-multi-device-overview.md#section73681810173312)中介绍的“三层架构工程”，在common层存放基础公共代码，features层存放相对独立的功能模块代码，products层存放完全独立的产品代码。通过在products层依赖features和common提供的公共能力，可最大化实现代码复用与职责分离。
+建议在应用开发过程中使用[架构设计](bpta-multi-device-overview.md#架构设计)中介绍的“三层架构工程”，在common层存放基础公共代码，features层存放相对独立的功能模块代码，products层存放完全独立的产品代码。通过在products层依赖features和common提供的公共能力，可最大化实现代码复用与职责分离。
 
 “三层架构工程”将项目工程以common、features、products三个层级进行组织，以提升代码复用性与开发效率。工程结构示例如下所示：
 
@@ -39,11 +39,11 @@ content_hash: sha256:92301625a4d386061668c8ea8abf600d92a28e525da5082bdef18fa35e7
 
 建议使用DevEco Studio直接创建出三层架构的新工程。在编译器创建工程弹框中选择Flexible Layout Ability工程模板，该模板可以创建跨设备应用开发的三层工程结构。更多工程模板介绍内容可参考[工程模板介绍](../harmonyos-guides/ide-template.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/l3G9qDVYRhqclcFWfXYivQ/zh-cn_image_0000002835386967.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE82DFA24DC1D7CFC0E66F743495BACFDB9C72A7605D85E5A869957408B9EB8F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/pYl2W4kWRTyeojtBr2H6XA/zh-cn_image_0000002810491652.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=B216AB60188BBF171DE80D5B867F50BBFA07C6E3E5A438A0FB72A479440032C3)
 
 配置工程名称、包名等基本信息，选择目标支持设备，完成设置后即可创建项目。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/LmW6-aXhRhyRxXyWZrPcLw/zh-cn_image_0000002807107236.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F3DB2A6B6281481B57839210C1AE1B33537E4C7BD6EA1C2651346203D3ED835)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/1pzx0iNBS5SxaeRAuJ6KBQ/zh-cn_image_0000002810651646.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E98DDE78C1F26B98A1A61994580B5172B384012C9A47F4C540C1431FC498408)
 
 创建后的工程目录如下图所示：
 
@@ -51,7 +51,7 @@ content_hash: sha256:92301625a4d386061668c8ea8abf600d92a28e525da5082bdef18fa35e7
 * features层默认创建两个HAR类型的Module，用于封装独立的功能模块与业务逻辑，提升模块化程度与复用性；
 * products层创建一个entry类型的[HAP](../harmonyos-guides/hap-package.md)（Harmony Ability Package）Module，作为应用的主入口模块，承载设备与场景差异化的个性化配置和启动逻辑。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/-d4pAzkSTqehJ6b_UdHzEQ/zh-cn_image_0000002807107222.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=7811DC7E90B7A10AA65251359AABBD88F978E15C51145124BF378116FC793C5B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/D5WQYPB3QuynfJVra3bmnQ/zh-cn_image_0000002838651565.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=B57EF0749706FB0C2A921449888AA8562080B21C1E8F374511BD17DAE0FFA9D7)
 
 根据业务需求，应用可以灵活规划新增或删除Module，具体操作步骤可以参考[添加和删除模块](../harmonyos-guides/ide-add-new-module.md)。
 
@@ -65,13 +65,13 @@ content_hash: sha256:92301625a4d386061668c8ea8abf600d92a28e525da5082bdef18fa35e7
 
 在新增Module时，可选择不同类型的Module进行创建。若需修改已创建Module的类型，只需编辑其module.json5配置文件中的"type"字段即可。"type"支持"entry/feature/har/shared"四个取值，分别表示应用的主模块、动态特性模块、静态共享包模块、动态共享包模块，开发者可参考[应用程序包开发与使用](../harmonyos-guides/application-package-dev.md)，根据具体使用场景来选择或修改Module的类型。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/67SOwIKhRBGHFtJqG-KYqQ/zh-cn_image_0000002835546937.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDD887D3449D4FF67E140780D712F327C0013CA7E004F42FD94D1776E4F2EE79)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/zJs1vH3DQzioEoD-94W9vA/zh-cn_image_0000002838771587.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=81D6232F62550C7AC6BC746B7BBA1780FCD007700DCFFD5B60832DE5115DE897)
 
 **修改设备类型**
 
 在新增Module时，可指定该Module支持运行的设备类型；对于已创建的Module，可通过修改其module.json5配置文件中的[deviceTypes标签](../harmonyos-guides/module-configuration-file.md#devicetypes标签)，修改支持运行的设备类型，支持"phone/tablet/2in1/tv/wearable/car"，分别对应手机、平板、电脑、智慧屏、智能穿戴、智能座舱设备。修改后需要点击右上角的"Sync Now"，否则改动不会生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/PAjnwvCTSuufZLz-Tt5-rw/zh-cn_image_0000002807107226.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=5101A384FF111C58EDD2B08535BEA9A27F44B090D3F6C3F69F1D1E7AAC219B57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/pipaUzFJSLm0u4R05ZvqdQ/zh-cn_image_0000002810491656.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A692AB1DF1CD50B5E5F7D7A38C21B9AAEBD21A19A95C1F0185194EDB8AAB998)
 
 **说明** 
 
@@ -79,7 +79,7 @@ module.json5配置文件中定义了Module的各项基本配置信息，更多�
 
 ## 修改依赖关系
 
-采用[架构设计](bpta-multi-device-overview.md#section73681810173312)中介绍的“三层架构工程”设计原则，在Module中引用其他Module时，需在其oh-package.json5文件中配置依赖关系。使用Flexible Layout Ability工程模板创建的三层架构，模板会默认配置好依赖关系。若要引入新的依赖关系，修改"dependencies"字段，添加新的依赖关系，格式为：
+采用[架构设计](bpta-multi-device-overview.md#架构设计)中介绍的“三层架构工程”设计原则，在Module中引用其他Module时，需在其oh-package.json5文件中配置依赖关系。使用Flexible Layout Ability工程模板创建的三层架构，模板会默认配置好依赖关系。若要引入新的依赖关系，修改"dependencies"字段，添加新的依赖关系，格式为：
 
 ```screen
 "依赖名称": "本地相对路径"
@@ -89,11 +89,11 @@ module.json5配置文件中定义了Module的各项基本配置信息，更多�
 
 修改oh-package.json5文件后，请点击右上角的"Sync Now"，否则改动不会生效。更多详情参考[引用及管理共享包](../harmonyos-guides/ide-har-import.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/ZsYj1pAdToCqE1qumfMn9Q/zh-cn_image_0000002806947308.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=310BB7D6CC9E7E8F4D48923FEAF268211BF7F4D57982B5174B31F0B7CA13CBA3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/grsDFKWgSGOMyYUnq1YU2w/zh-cn_image_0000002810651648.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=73349A4FEC2FAD8DB96D0E27D709EBAF721ACE804D3F587DC170F3C462CA0FBA)
 
 ## 配置增强启动页
 
-启动页（Starting Window）在应用冷启动、进程未就绪或内容未加载完成时显示，是首个呈现给用户的界面。开发一多应用时，多端设备共用一套代码，由于不同设备的[断点](bpta-multi-device-responsive-layout.md#section1532120147301)存在差异，启动页在各端呈现的效果可能有所不同，如下表所示：
+启动页（Starting Window）在应用冷启动、进程未就绪或内容未加载完成时显示，是首个呈现给用户的界面。开发一多应用时，多端设备共用一套代码，由于不同设备的[断点](bpta-multi-device-responsive-layout.md#断点)存在差异，启动页在各端呈现的效果可能有所不同，如下表所示：
 
 | 横向断点 | sm | md | lg | xl |
 | --- | --- | --- | --- | --- |
@@ -111,14 +111,14 @@ module.json5配置文件中定义了Module的各项基本配置信息，更多�
 
 发布一多应用时，可以配置应用分发至多种设备。默认分发设备为创建项目时所选的设备类型，但可根据实际需求调整。只需发布一次，用户即可在所有支持的设备上安装和使用您的应用。详细的发布流程可参考[发布HarmonyOS应用](../app/agc-help-release-app-0000002271695230.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/pVJLZu6PQEmOcnDGjCVHFw/zh-cn_image_0000002835386981.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3921CFED3036A1C3D3E8FF83A74E78926CA3A44AE3CA0CA017674376B0E0169)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/UbRGnF-qTeWkNAL9Z0B6aw/zh-cn_image_0000002838651569.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=890ACC8889391B3A1994725EC7EBEDC1DE3730A473D88FB07BCC7313139EEB0F)
 
 构建的一多工程若包含多个根据设备区分的HAP，且在[配置支持设备](../app/agc-help-release-app-devicetype-0000002271592112.md)时一并勾选了相关设备，应用程序（.app文件）在流水线或应用市场上被解包为N个Entry类型的HAP，根据HAP中的deviceTypes声明的设备类型，分发到不同设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/sb00m4ZCRxeyUqC7eLYOjQ/zh-cn_image_0000002807107230.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=431C2F6979F00D6998653AC5EF2A208CC5B5C9EAB82BA90A231C77B9FA75A73E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/Ybgg4Zn-SBCtbN2sJennGg/zh-cn_image_0000002838771591.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0F3CD617718D821DBC49512851067B37BD6F30C0D40042784AF90BAFFAB3298)
 
 **说明** 
 
-* 请确保软件包中声明的支持设备范围（即module.json5文件中"deviceTypes"字段的枚举值）包含HarmonyOS开发者中心上最终勾选的设备类型。若声明范围小于勾选范围，超出部分将不会生效。若要新增支持的设备，可参考[修改Module类型及设备类型](bpta-multi-device-ide.md#section9471571818)。
+* 请确保软件包中声明的支持设备范围（即module.json5文件中"deviceTypes"字段的枚举值）包含HarmonyOS开发者中心上最终勾选的设备类型。若声明范围小于勾选范围，超出部分将不会生效。若要新增支持的设备，可参考[修改Module类型及设备类型](bpta-multi-device-ide.md#修改module类型及设备类型)。
 * 在应用提交上架前可以修改分发的设备，应用一旦发布，升级版本只支持增加设备，无法删除已选择的设备。
 * 当工程中存在多个entry类型的Module时，IDE会校验各Module所支持的设备类型，并确保每种设备仅归属于一个entry类型的Module，避免设备支持冲突。

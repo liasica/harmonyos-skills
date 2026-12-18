@@ -3,18 +3,18 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/screentimegua
 title: 添加策略
 breadcrumb: 指南 > 应用服务 > Screen Time Guard Kit（屏幕时间守护服务） > 守护策略管理 > 添加策略
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:22+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:2b05155ea3e70a10776ca6b073600d3d5593e7b78d53d118f2a2769aefb214a5
+scraped_at: 2026-12-19T07:28:51+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:bc31ab4aed9139fd1848aea5da4ac72f1d0927ae6374d7ab906fb90a49e42168
 ---
 
 ## 场景介绍
 
-当管控应用希望创建新的屏幕时间守护规则时，可以调用添加管控策略的接口。根据参数中传入的策略设置指定应用的停用时间。一旦策略被创建并启用，系统将根据策略规则对用户的屏幕使用行为进行管控。
+当管控应用希望创建新的屏幕时间守护规则时，可以调用添加管控策略的接口。根据传入的策略参数配置指定应用的停用时间段。一旦策略被创建并启用，系统将根据策略规则对用户的屏幕使用行为进行管控。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/4sEsggWNQmiHRnTegOpXug/zh-cn_image_0000002806146628.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD7B2DF76671A51966B83E3600B6DE391C652334F4C2428BAF8944B261B598BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/TFNBb-GWRACBfgzLcCbhlQ/zh-cn_image_0000002838485095.png?HW-CC-KV=V1&HW-CC-Date=20261218T232851Z&HW-CC-Expire=31536000000&HW-CC-Sign=A54DD0ED3813816760F7A648112C5FBB787613E64302D0396226070A0E13A22F)
 
 流程说明：
 

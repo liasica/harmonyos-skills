@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/drm-arkts-dev
 title: 数字版权保护(ArkTS)
 breadcrumb: 指南 > 媒体 > DRM Kit（数字版权保护服务） > 数字版权保护(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:48:38+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:7ecc3e8335371aa7de8cf5ba1f0501f220fb73e13584fdec93702f6e6c135818
+scraped_at: 2026-12-19T07:28:14+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2790ab8a3827cff17d7aad83f3daf57974c3f47e8706e62fc72d044a350724f0
 ---
 
 开发者可以调用DRM Kit的ArkTS接口实现DRM证书管理、DRM许可证管理、DRM节目授权、DRM节目解密等数字版权保护功能。
@@ -81,7 +81,7 @@ DRM Kit提供MediaKeySystem实现DRM证书管理、DRM许可证管理功能，�
    const provisionResponse = new Uint8Array([0x00, 0x00, 0x00, 0x00]); // 设备DRM证书响应。
    await mediaKeySystem.processKeySystemResponse(provisionResponse);
    ```
-9. 调用[createMediaKeySession()](../harmonyos-references/arkts-apis-drm-mediakeysystem.md#createmediakeysession)，创建MediaKeySession实例。
+9. 调用[createMediaKeySession()](../harmonyos-references/arkts-apis-drm-mediakeysystem.md#createmediakeysession-1)，创建MediaKeySession实例。
 
    创建该DRM解决方案默认内容保护级别的MediaKeySession实例。
 

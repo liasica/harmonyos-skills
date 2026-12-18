@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 图像效果
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 视效与模糊 > 图像效果
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:55+08:00
+scraped_at: 2026-12-19T07:30:38+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:81c12fec99181eea40e8f3c0318115a00a60d4d5badb2f1f00f51b4dc096b03e
+content_hash: sha256:815402319006944b39c986bf285c6c02ff55123d35d8d76535f9af0573584eff
 ---
 
 设置组件的模糊、阴影、球面效果以及设置图像效果。
@@ -1360,7 +1360,7 @@ struct ImageEffectsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/OKH2BRekR8ys-egL0sufNQ/zh-cn_image_0000002805987120.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CDA06AD7F6B67CE3E03AF0DFD7E4C51CCF7A85BA498B7EE3DE94C71882473FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Glgcj7gXR92jqxGMnDszeQ/zh-cn_image_0000002838525483.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=974C110587737CFCA8A3F1FE3347AC7FC9AD456C600CFF4F7C043B5861B97E2B)
 
 ### 示例2（设置组件线性渐变模糊效果）
 
@@ -1390,7 +1390,7 @@ struct LinearGradientBlurExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/NH3sKrUCR8C1vq_gbUX6Nw/zh-cn_image_0000002834466805.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBC678C19CEDA3927B5DE196DCC1E59AE1AB773C2CE945AFAAA4A4CBC5A0B92E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/pHSbNPGATb2BqkHEZQ8ilQ/zh-cn_image_0000002810525580.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E48F5591A9F40CD9D5908603A5037B6EFF83893041C38565991B31CA6B06555)
 
 ### 示例3（设置离屏渲染效果）
 
@@ -1443,7 +1443,7 @@ struct RenderGroupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/_GfOd2rgRkygGyVlb-Lm1w/zh-cn_image_0000002806147052.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=E89F3394A3A2D901714AC1A7795549DE47404577A1BBD651AD9BEE1D19B1CF5C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/WB5IUKxQSBemy5JIVKxtGA/zh-cn_image_0000002838485513.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=94ACD35D5A51F89262158C6067930DB9CECFD34B4857CFB3F926319841177719)
 
 ### 示例4（当前组件内容与下方画布内容混合）
 
@@ -1486,7 +1486,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/WgQaXSiMSnuyhiuWFFmIDQ/zh-cn_image_0000002834386813.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BC389313F41A540C94F22A7546C2FA6E63D74E5B5C6D284FD1572FD8B364B6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Rqo2ZDmmQwughUC5px3-Pg/zh-cn_image_0000002810365586.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=E92C1D69DBBD0E417611F44929EBCA2E47FEB2A927C982D332511D3A84BBDA42)
 
 ### 示例5（前景智能取反色）
 
@@ -1526,7 +1526,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/qPdYs606SEqctSlr4SqQ6Q/zh-cn_image_0000002805987122.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=B59C3A3BCF44BFE137B1AB0D2F8E6510E9B97F85FCEBA5396D3CBF4B3BCAB3C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/RnSEKco0TwOb0Qn4vAajjQ/zh-cn_image_0000002838525485.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=98498F1C0A2A9BB5F86420B9CF79E504AF779C7D699C0D81A0714B46C9418B70)
 
 ### 示例6（设置同层阴影不重叠效果）
 
@@ -1622,7 +1622,7 @@ struct UseShadowBatchingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/VZRVQ5mxRsaDGWwEDe0E4g/zh-cn_image_0000002834466807.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C2E086461EA0CCC068C0FA9FBD47610ECC9745270B959EED0DDF69B62ACEAA8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/X5m1KhFFTDivSWcAzpNUFQ/zh-cn_image_0000002810525582.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=C15719C4C2905748BCB52ACE5E2D3627ADED01F47B8897A0C06F48E5BD955F5A)
 
 ### 示例7（设置组件图像球面效果）
 
@@ -1655,11 +1655,11 @@ struct SphericalEffectExample {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/86AZn3j3TVm3spwcNyhGyA/zh-cn_image_0000002806147054.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9206B1987FCD1706A5961FB70E60ED9B5DE746E23F5165262612BAC56934AF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/8pyuhPYUQG-cqKSWmo5wow/zh-cn_image_0000002838485515.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8C22ACED370FF7F0E8611E6724A9F15D02E3A0850E51B28DB876D658D869D29)
 
 去掉sphericalEffect的设置，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/MaAk1mQoT1iXg-5xpxAfxw/zh-cn_image_0000002834386815.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA4B37702E502740E08783BB6C48320913B6879D30A17227656A0BF8CB713313)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/KR94DCOhQ1qXQovoX6IqUg/zh-cn_image_0000002810365588.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1F187E4EBC28A84608CB3988E3618A024A5575B22C995E06331D09EF08488C7)
 
 ### 示例8（设置组件图像渐亮效果）
 
@@ -1686,15 +1686,15 @@ struct LightUpExample {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/P19NE_kBTIa6u-oFXfELQg/zh-cn_image_0000002805987124.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA321A4BD6FAF0A0618E77FFE7C58913FF1F31FCCCE923528747B3E836C96227)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/pQGZHaDjQguGBf6AiAbW3w/zh-cn_image_0000002838525487.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=99D940BE081C3F63B944E6D47DC54B968D603D6AF1EDA43BF6DD92E8A93162A1)
 
 修改lightUpEffect参数值为0.2：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/cuqGC7JVTVmQO0lu9OvUVw/zh-cn_image_0000002834466809.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBB6BD74168B83D8C06BB65DA015E39A50B89A3766A91B6505484653C6689DD4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/il7Hl8uhT3eJ4nfvcCjJIg/zh-cn_image_0000002810525584.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=4834BBDE3F9568C11841B57799B5803449A5472C4D571B1C460401EA9D7A61D7)
 
 去掉lightUpEffect的设置，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/HHEqEve_Smu6fDkuYV_qdQ/zh-cn_image_0000002806147056.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=80B8EAA2B2400BB33F2D50A785440BB2CA68142A6CF193834A40D69EB56AB01C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/7ThXihBFQciRJcmaXwmAug/zh-cn_image_0000002838485517.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E7BFE5E996A16F93723E18EEF127555E87BF60B62C741528C808303C3CA2C5B)
 
 ### 示例9（设置组件图像边缘像素扩展效果）
 
@@ -1727,11 +1727,11 @@ struct PixelStretchExample {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/TM0Ycn--R9CujzrKJvV2MA/zh-cn_image_0000002834386817.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=89CA5F342F7EA7A20C566AEF63CD1C8919FCCC7C16F2BA87E60C8E5DADEC8590)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/L9Ub0MUNTNmR1qauSenhFA/zh-cn_image_0000002810365590.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=703FF99BF0078C23047669B3E6BFC7F77967904576E7F510B134A42CC6FCE1AF)
 
 去掉pixelStretchEffect的设置，原图效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/0EwbdgTJTES1tWjVpWxe7w/zh-cn_image_0000002805987126.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE120506426FFE9260C8F9247A5BEFEBD0AA71F359AFC228D2B05FF0060C1327)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/nZgiHd-URN66vhTj6icgRg/zh-cn_image_0000002838525489.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D3A7F495417A5B1337956486FD06E6EE17909E56B2624637184923751BE75FF)
 
 ### 示例10（系统导航条智能反色）
 
@@ -1761,7 +1761,7 @@ struct Index {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/sluLhEarSAeJNNFLNXTW_A/zh-cn_image_0000002834466811.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA0E6E030A8C5BD544B70A15EBA216E035012660B5FFEAA324DE577B146D3DD2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/gsYZIxvqQtGCw1f3sMTr3w/zh-cn_image_0000002810525586.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AE4A2CD787B1BB8C4341FF5255699A3B7F55181CE3949E4F6B4C41D1D26A625)
 
 ### 示例11（设置组件是否双面绘制）
 
@@ -1825,4 +1825,4 @@ struct DoubleSided {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/TpMhMle4S_SX69fcvY9QFg/zh-cn_image_0000002806147058.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=13F372C485A9DD975EE1B6B34A1E3F1ADF2311A7A7869B0002588F3A1436DCF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/uErHJAG2SjqfC194UCqb0w/zh-cn_image_0000002838485519.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=54351F52D9E5118C01EAF2093D7BBE9F49D0CE49D1AB55289A7010A10ACD8FEE)

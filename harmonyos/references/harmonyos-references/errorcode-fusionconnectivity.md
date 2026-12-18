@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 融合短距服务子系统错误码
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > 错误码 > 融合短距服务子系统错误码
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:59+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:804ac606554911819eba62dd86554a974ac2b0c1a432d123af946985172087b3
+scraped_at: 2026-12-19T07:32:27+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f3e36ce99a5f6016eddcc7ffc92acb12a10dbe258b9e0ed457c4c0cdc31aaa0a
 ---
 
 **说明** 
@@ -178,7 +178,7 @@ The parameter value does not meet specifications.
 
 **错误信息**
 
-Operation failed.
+Internal system error. For example, Internal object is invalid.
 
 **错误描述**
 

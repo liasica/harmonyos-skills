@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkw
 title: arkweb_net_error_list.h
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > C API > 头文件 > arkweb_net_error_list.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:21+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:2dd6a195c62640bc1634862d3725a11c9d70cc47a0645e29ca011228efd51bbf
+scraped_at: 2026-12-19T07:31:44+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:0804fb51925a1143f6594893f1d2f942d467dc75abd250a8a64bcce81f5a02bd
 ---
 
 ## 概述
@@ -49,7 +49,7 @@ enum ArkWeb_NetError
 | 枚举项 | 描述 |
 | --- | --- |
 | ARKWEB\_NET\_OK = 0 | 正常。 |
-| ARKWEB\_ERR\_IO\_PENDING = -1 | 异步IO操作尚未完成。这通常并不表示致命错误。通常，这个错误将作为通知生成，以等待某个外部通知，表明IO操作最终已完成。 |
+| ARKWEB\_ERR\_IO\_PENDING = -1 | 异步IO操作尚未完成。该错误通常不表示致命错误。一般仅作为通知产生，用于提示需等待外部通知，以确认IO操作最终完成。 |
 | ARKWEB\_ERR\_FAILED = -2 | 发生了通用故障。 |
 | ARKWEB\_ERR\_ABORTED = -3 | 操作被中止（由于用户操作）。 |
 | ARKWEB\_ERR\_INVALID\_ARGUMENT = -4 | 该函数的参数不正确。 |

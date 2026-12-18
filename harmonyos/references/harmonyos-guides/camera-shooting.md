@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-shooti
 title: 拍照(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 拍照(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:01+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:3f94806296f5853b69603f04ab2f59071a7100d384fb438393f2430fab0aedd9
+scraped_at: 2026-12-19T07:28:13+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:df8e51ca27ad064465e2087fc1ebf61fbcc3eb86f5527b4679a034910b2eb846
 ---
 
 ## 概述
 
-拍照是相机的重要功能之一，拍照模块基于相机复杂的逻辑，为了保证用户拍出的照片质量，在中间步骤可以设置分辨率、闪光灯、焦距、照片质量及旋转角度等信息。
+从API版本21开始，支持拍照功能。拍照是相机的重要功能之一，拍照模块基于相机复杂的逻辑，为了保证用户拍出的照片质量，在中间步骤可以设置分辨率、闪光灯、焦距、照片质量及旋转角度等信息。
 
 目前相机开发有两种相机拍照方案，分别是相机[分段式拍照](camera-deferred-capture.md)和相机单段式拍照（**本文将以单段式拍照为基础进行说明**）。
 
@@ -238,19 +238,11 @@ content_hash: sha256:3f94806296f5853b69603f04ab2f59071a7100d384fb438393f2430fab0
 
    ```typescript
    capture(captureLocation?: camera.Location): void {
-     let captureLocationDefault: camera.Location = {
-       latitude: 0,
-       longitude: 0,
-       altitude: 0
-     };
-     if (captureLocation != undefined) {
-       captureLocationDefault = captureLocation;
-     }
      let settings: camera.PhotoCaptureSetting = {
        quality: camera.QualityLevel.QUALITY_LEVEL_HIGH,  // 设置图片质量高。
        // 设置图片旋转角度的camera.ImageRotation.ROTATION_0是通过说明中获取拍照角度的getPhotoRotation方法获取的值进行设置。
        rotation: camera.ImageRotation.ROTATION_0,
-       location: captureLocation,  // 设置图片地理位置。
+       location: captureLocation,  // 设置图片地理位置，未传入时不设置。
        mirror: false  // 设置镜像使能开关(默认关)。
      };
      try {
@@ -390,7 +382,7 @@ async modeSwitchToHigh(photoSession: camera.PhotoSession, photoOutput: camera.Ph
 
 在相机应用开发过程中，可以随时监听拍照输出流状态，包括拍照流开始、拍照帧的开始与结束、拍照输出流的错误。
 
-* 通过注册固定的captureStart回调函数获取监听拍照开始结果，photoOutput创建成功时即可监听，相机设备已经准备开始这次拍照时触发，该事件返回此次拍照的captureId。
+* 通过注册固定的captureStartWithInfo回调函数获取监听拍照开始结果，photoOutput创建成功时即可监听，相机设备已经准备开始这次拍照时触发，该事件返回结果为拍照开始的相关信息[CaptureStartInfo](../harmonyos-references/arkts-apis-camera-i.md#capturestartinfo11)。
 
   ```typescript
   // 监听拍照开始。

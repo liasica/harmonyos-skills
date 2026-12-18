@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Rating
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 按钮与选择 > Rating
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:05+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:70ba8b161c6092907089d29e738ea905408b5fb6dab0836b562afe49ca19d335
+scraped_at: 2026-12-19T07:30:49+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:4a25e04e46de59f306ae855e395070c9b603202d50d5a7f1f11add157c2324ff
 ---
 
 提供在给定范围内选择评分的组件，通常用于商品评价、内容打分等应用场景。
@@ -133,7 +133,7 @@ starStyle(options: StarStyleOptions)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| options | [StarStyleOptions](ts-basic-components-rating.md#starstyleoptions18对象说明) | 是 | 评分的样式。  **说明：**  当backgroundUri、foregroundUri或secondaryUri设置的图片路径错误时，图片将保持上次的图片显示结果。如果首次设置错误，则不显示图片。  当backgroundUri或foregroundUri设置为undefined或空字符串时，Rating组件将加载系统默认星型图源。  当secondaryUri未设置或设置为undefined或空字符串时，将优先使用backgroundUri，效果等同于仅设置foregroundUri和backgroundUri。 |
+| options | [StarStyleOptions](ts-basic-components-rating.md#starstyleoptions18对象说明) | 是 | 评分的样式。  **说明：**  当backgroundUri、foregroundUri或secondaryUri设置的图片路径错误时，图片将保持上次的图片显示结果。如果首次设置错误，则不显示图片。  当backgroundUri或foregroundUri设置为undefined或空字符串时，Rating组件将加载系统默认星形图源。  当secondaryUri未设置或设置为undefined或空字符串时，将优先使用backgroundUri，效果等同于仅设置foregroundUri和backgroundUri。 |
 
 ### starStyle18+
 
@@ -159,7 +159,7 @@ starStyle(options: Optional<StarStyleOptions>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| options | [Optional](ts-universal-attributes-custom-property.md#optionalt)<[StarStyleOptions](ts-basic-components-rating.md#starstyleoptions18对象说明)> | 是 | 评分的样式。  **说明：**  当backgroundUri、foregroundUri或secondaryUri设置的图片路径错误时，图片将保持上次的图片显示结果。如果首次设置错误，则不显示图片。  当backgroundUri或foregroundUri设置为undefined或空字符串时，Rating组件将加载系统默认星型图源。  当secondaryUri未设置或设置为undefined或空字符串时，将优先使用backgroundUri，效果等同于仅设置foregroundUri和backgroundUri。 |
+| options | [Optional](ts-universal-attributes-custom-property.md#optionalt)<[StarStyleOptions](ts-basic-components-rating.md#starstyleoptions18对象说明)> | 是 | 评分的样式。  **说明：**  当backgroundUri、foregroundUri或secondaryUri设置的图片路径错误时，图片将保持上次的图片显示结果。如果首次设置错误，则不显示图片。  当backgroundUri或foregroundUri设置为undefined或空字符串时，Rating组件将加载系统默认星形图源。  当secondaryUri未设置或设置为undefined或空字符串时，将优先使用backgroundUri，效果等同于仅设置foregroundUri和backgroundUri。 |
 
 **说明** 
 
@@ -340,7 +340,7 @@ string格式可用于加载网络图片和本地图片，还支持Base64字符�
 
 ### 示例1（设置默认评分样式）
 
-以下示例展示了如何创建默认星型评分样式。
+以下示例展示了如何创建默认星形评分样式。
 
 ```ts
 // xxx.ets
@@ -395,7 +395,7 @@ struct RatingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/ySo84NGDS1KOzazKSUya4Q/zh-cn_image_0000002834467049.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150004Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCCDF056E2230A907652C37DB1BAF87531A64DB1AC951CF86A68C7F8F9CFE630)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/iv37ypIHQLymkyTQnW7sKw/zh-cn_image_0000002810525820.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCFFC1D3B3935B9F3643266E695F9CF2335B8C0FEDFA01BA297F7E2FF3EEFDC9)
 
 ### 示例2（自定义评分条）
 
@@ -601,7 +601,7 @@ struct RatingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/GTbpbco9Sw2fdA_9JX_fVQ/zh-cn_image_0000002806147296.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150004Z&HW-CC-Expire=31536000000&HW-CC-Sign=60F46B849A8DB0FBB8B1BDF2E4542440F09A80D02C344FB1E1F9B3A7A31815C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/GDttVd3DSPG4Zt2lykXLFw/zh-cn_image_0000002838485753.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=D12D1E2D52A972AFEC31617CCEC5051D498218BE1CD6286BF25B0B00C20A6DAC)
 
 ### 示例3（通过Resource资源设置评分的样式）
 
@@ -639,7 +639,7 @@ struct RatingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/y4XppzBAQEW4fwnQACykOw/zh-cn_image_0000002834387053.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150004Z&HW-CC-Expire=31536000000&HW-CC-Sign=63EE4A9C09F452C41DE91A2F99A22B9BD131C5189FD906739EF2CBB3FE888AD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/AWdxpLW6SS2y0oCUPIv4GA/zh-cn_image_0000002810365826.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D2E4443900035543FD3647080E30959F1E709B3744B53F9111C33F418EFF5F0)
 
 ### 示例4（设置评分的样式）
 
@@ -680,4 +680,4 @@ struct RatingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/tB-9EWm4QfmemDDb_Z9G-w/zh-cn_image_0000002834387053.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150004Z&HW-CC-Expire=31536000000&HW-CC-Sign=93EAD0539EDA5B38CEA694274B9ECC7D801DB7199E40C0436CD7C839E5983E3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/9JFDBTLwR-GlFbYmkdHUWg/zh-cn_image_0000002810365826.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=5383A0FB022EE63D9C0D069C22905245B33C8757DE8B09B6ECB55830351ED7C7)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: promotionService (营销服务)
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > ArkTS API > promotionService (营销服务)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:31+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:d782906758a46897ff0cae7f7eb50546f8284f56769d73619ebcc32ca7a7ccb1
+scraped_at: 2026-12-19T07:34:54+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:3b1a6be1ee861e896e543fe2a23d7052ea5be02e35523be7aab5dd9528e4d574
 ---
 
 本模块支持拉起营销服务，包括活动入口组件以及选券组件。
@@ -361,7 +361,7 @@ export struct StartPromotionDetailPopupDemo {
                     console.info(`click enter`);
                     promotionService.startPromotionDetailPopup(this.getUIContext().getHostContext()!, 'mercNo123')
                         .then((val) => {
-                            console.info(`receive resulr is ${JSON.stringify(val)}`);
+                            console.info(`receive result is ${JSON.stringify(val)}`);
                         }).catch((e: BusinessError) => {
                             console.error(`startPromotionDetailPopup failed, message: ${JSON.stringify(e)}`)
                         });
@@ -419,6 +419,7 @@ getOrderAvailableCoupons(context: common.Context, orderContext: OrderContext): P
 
 ```typescript
 import { promotionService } from '@kit.PaymentKit';
+import { BusinessError } from '@kit.BasicServicesKit';
  
 @Component
 export struct GetOrderAvailableCouponsDemo {

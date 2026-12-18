@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-camera
 title: 预览流二次处理(C/C++)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(C/C++) > 预览流二次处理(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:04+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:8158999e0234254303c4c6c5310769ce8c4dc06527a645ef6a82e6bec0ef2f6d
+scraped_at: 2026-12-19T07:28:13+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6d394919e31f51450a44737bc25e5383be037f30ccd5b5287cb22450368e89f0
 ---
 
 通过ImageReceiver创建预览输出，获取预览流实时数据，以供后续进行图像二次处理，比如应用可以对其添加滤镜算法等。
@@ -136,8 +136,6 @@ content_hash: sha256:8158999e0234254303c4c6c5310769ce8c4dc06527a645ef6a82e6bec0e
            return;
        }
        uint64_t xComponentSurfaceId = std::stoull(g_xComponentSurfaceIdSlave);
-       OH_LOG_ERROR(LOG_APP, "ImageReceiverNativeCTest %{public}s XComponentId is : %{public}lu.", __func__,
-           xComponentSurfaceId);
        OHNativeWindow *nativeWindow = nullptr;
        int32_t res = OH_NativeWindow_CreateNativeWindowFromSurfaceId(xComponentSurfaceId, &nativeWindow);
        OH_LOG_INFO(LOG_APP, "ImageReceiverNativeCTest %{public}s XComponentId is : %{public}lu.",

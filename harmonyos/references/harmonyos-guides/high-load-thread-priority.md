@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/high-load-thr
 title: 高负载场景线程优先级设置
 breadcrumb: 指南 > 系统 > 基础功能 > Kernel Enhance Kit（内核增强能力） > 内存管理 Purgeable Memory 开发指导 > 高负载场景线程优先级设置
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:36+08:00
+scraped_at: 2026-12-19T07:27:56+08:00
 doc_updated_at: 2026-10-26
-content_hash: sha256:a64f2befa6f738a6bd51160b756816128873ae3ae2671b8663257714842a7c97
+content_hash: sha256:bce2f58eeddc6bac87f433bd242920afcc21403df67fcf7bc6c0f2c0617c709a
 ---
 
 ## 概述
@@ -30,7 +30,7 @@ content_hash: sha256:a64f2befa6f738a6bd51160b756816128873ae3ae2671b8663257714842
 
 下面是一个在高负载情况下，配置了不同QoS等级的两个关键线程完成相同计算任务所花时间的对比图，从界面的运行结果可以看到在高负载情况下，配置了高优先级的线程执行完计算所花的时间更少一些。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/S0G3HnmnSxmtFcYa_GoEcQ/zh-cn_image_0000002834465549.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145736Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E9589707A6CDA5165EDF1AAA2B76E3340860AC0F345AB2F0DF7B0BCDFFFA22D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/Q70qWSioSTqmg8oOQUeamA/zh-cn_image_0000002810524338.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232755Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FE186878FA65D2C308D599959AAD179D105BE62A8FB9A91873AAF6B720878D6)
 
 具体实现步骤如下：
 
@@ -172,7 +172,7 @@ void SetQoS(QoS_Level level) {
 
 计算线程（线程id：39260）设置低QoS等级trace图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/KNmr8MPxTZWf08eX6BMCrw/zh-cn_image_0000002806145800.png?HW-CC-KV=V1&HW-CC-Date=20261215T145736Z&HW-CC-Expire=31536000000&HW-CC-Sign=227C14D0D95C0FAF162A6A33315C5A34A70EC42D8CAD870C2DDBEB1F58378C01)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/q13TXx-7QKqAFqX8EbPokA/zh-cn_image_0000002838484271.png?HW-CC-KV=V1&HW-CC-Date=20261218T232755Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FFC2818DF4B29EC2899CF7663A707E1606CF8016547287FE08F83FEE380EFC9)
 
 如上图所示，计算线程执行完计算任务耗时726.8ms。
 
@@ -205,7 +205,7 @@ void SetQoS(QoS_Level level) {
 
 计算线程（线程id：39204）设置高QoS等级trace图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/omzEFPOaQSezKssMOLGCmg/zh-cn_image_0000002834385557.png?HW-CC-KV=V1&HW-CC-Date=20261215T145736Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFBB52966032C95B02719487ECFDC49A97EB0083A522FD113C5559D215931ED3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/KlNV6U-VR5mr8_qSSJlJFg/zh-cn_image_0000002810364344.png?HW-CC-KV=V1&HW-CC-Date=20261218T232755Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE678F7E6592DB3F86D524E14663F5D4D6E1093C2AE6436C4237F3B955971EBF)
 
 如上图所示，计算线程执行完计算任务耗时323.9ms。
 

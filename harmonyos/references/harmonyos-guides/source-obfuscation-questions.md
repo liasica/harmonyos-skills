@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfusc
 title: ArkGuard混淆常见问题
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard源码混淆工具 > ArkGuard混淆常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:56+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:becc23b249a36ab6996118ccf0f018e3db92317c81b98b4ae9700543dd22fbf8
+scraped_at: 2026-12-19T07:27:07+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:70ad2e787680b0024851872d716bb917194721d64080dceceff9ccf32b70a8fb
 ---
 
 ## 如何排查功能异常
@@ -41,7 +41,7 @@ content_hash: sha256:becc23b249a36ab6996118ccf0f018e3db92317c81b98b4ae9700543dd2
    * 在本地依赖的library中的consumer-rules.txt文件中检索"-compact"。
    * 在工程目录下的oh\_modules文件夹中，对全部的obfuscation.txt文件检索"-compact"。
 
-从API version 18开始，主模块默认不合并三方库的obfuscation.txt文件中的混淆选项，保留选项仍然有效。
+从API版本18开始，主模块默认不合并三方库的obfuscation.txt文件中的混淆选项，保留选项仍然有效。
 
 **说明** 
 
@@ -515,7 +515,7 @@ person["m"] = 20;
 
 **解决方案**
 
-从API version 18开始，主模块默认不会被三方库的混淆规则所影响，因此不会有这种情况。但如果API version低于18，可参考以下两种解决方案。
+从API版本18开始，主模块默认不会被三方库的混淆规则所影响，因此不会有这种情况。但如果API版本低于18，可参考以下两种解决方案。
 
 方案一：确认依赖的远程HAR包的obfuscation.txt文件中是否配置了-enable-string-property-obfuscation选项。若配置了则会影响主模块，需将其关闭。参考[排查非预期的混淆能力](source-obfuscation-questions.md#排查非预期的混淆能力)。
 

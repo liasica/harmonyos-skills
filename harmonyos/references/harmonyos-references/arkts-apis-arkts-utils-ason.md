@@ -3,18 +3,17 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: namespace (ASON)
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.utils (ArkTS工具库) > namespace (ASON)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:08+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:028ccde37a4529642e93aa7548421c291891e961132970781f3b49cca3f8f8bd
+scraped_at: 2026-12-19T07:30:19+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:62291ca5cd8bfb08ef09347f1c4c212d57bef370c588b2c5e92315ac49b22049
 ---
 
 为支持将JSON字符串解析为共享数据，即[Sendable支持的数据类型](../harmonyos-guides/arkts-sendable.md#sendable支持的数据类型)，ArkTS语言基础库新增了ASON工具。ASON工具支持解析JSON字符串并生成共享数据，用于跨并发实例引用传递，同时也支持将共享数据转换为JSON字符串。
 
 **说明** 
 
-本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+* 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
 
 ## 导入模块
 

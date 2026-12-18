@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 媒体会话管理错误码
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > 错误码 > 媒体会话管理错误码
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:00+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:280708f60fde8694f0924ea41edf158f969d209fdcb1d5084a517ed0f8d69355
+scraped_at: 2026-12-19T07:33:38+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:5410a39de16225ff3882c389a3a9bad49ef7798429aea74ec67191df4082a0ed
 ---
 
 **说明** 
@@ -965,7 +965,7 @@ Initializing the audio renderer failed.
 
 **错误描述**
 
-AudioTrack初始化失败。
+音频渲染器初始化失败。
 
 **可能原因**
 
@@ -983,7 +983,7 @@ The audio renderer fails to write data.
 
 **错误描述**
 
-AudioTrack写操作失败。
+音频渲染器写操作失败。
 
 **可能原因**
 
@@ -1117,7 +1117,7 @@ DRM系统错误导致。
 
 **处理步骤**
 
-检查文件DRM格式，确保是支持该问题文件的DRM格式。
+检查文件的DRM格式，确保是支持该媒体文件的DRM格式。
 
 ## 6616007 设备已吊销DRM权限
 

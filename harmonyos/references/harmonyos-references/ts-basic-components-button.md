@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Button
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 按钮与选择 > Button
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:02+08:00
+scraped_at: 2026-12-19T07:30:49+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:eaa7c1affa83a245d8348ce072957e8e0bbd2df03442c33854a65a24d07aea86
+content_hash: sha256:919acb0adfe05ad44cdc56ee98ee7a51dc13b87842185c17904cee68c2e740c4
 ---
 
 按钮组件，可快速创建不同样式的按钮。
@@ -557,7 +557,7 @@ struct ButtonExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/pHAIpt98QZaX6otAaHoVPQ/zh-cn_image_0000002806147264.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150001Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B7AE8F21F489D048E226056DF6702C5E0731866E227419B12150725A78F52D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/7o9tXPoDSBO_O5Rl5u2-SQ/zh-cn_image_0000002838485721.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF387B2F2AD3D8DE6A350CA698A00C8CCEF51BF852B1CA9EC07EB98D91C49394)
 
 ### 示例2 （为按钮添加渲染控制）
 
@@ -589,7 +589,7 @@ struct ButtonRenderControlExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/_Q_ubF0CQkWSNLevdhEfFg/zh-cn_image_0000002834387021.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150001Z&HW-CC-Expire=31536000000&HW-CC-Sign=7849EAA158AF83A4EFB2DE7E4A6FEB0BE1FDB6450CC72531C84EB27CB84FC7F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/xo2Y63w-RK6F6M8PHtTOAg/zh-cn_image_0000002810365794.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7ECCADAD1C471636B014A1445652CFAA92291FCBC75F1D79DE75A2FF7CD997C)
 
 ### 示例3 （设置按钮文本样式）
 
@@ -631,7 +631,7 @@ struct ButtonTestDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/5_XEUOoiSr66FJAzI6h3HA/zh-cn_image_0000002805987332.png?HW-CC-KV=V1&HW-CC-Date=20261215T150001Z&HW-CC-Expire=31536000000&HW-CC-Sign=1306AFF5E7DA31985BD375C9B4E9650D68ADAC71A85A73E59A13072CDFE110D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/XQiV8FSSQmuYVAOHd7_cmg/zh-cn_image_0000002838525693.png?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=198718C51C234B88D1C759FA6D895582DFCB1E6DF1982B8F114410872B4CD1EF)
 
 ### 示例4（设置不同尺寸按钮的重要程度）
 
@@ -670,7 +670,7 @@ struct ButtonExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/loKmYrZeRcWO9waeM5-feQ/zh-cn_image_0000002834467019.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T150001Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE97E688925CA6A88BA25D4D2C7915F8527F8E779DC3A84981FC409906D87684)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/SmmMyAwdRceccD3PWOlYTg/zh-cn_image_0000002810525790.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE28ABBE70A068A869E70BB87EB93CD371D49B759D6D80CABFBA586BAD2FC199)
 
 ### 示例5（设置按钮的角色）
 
@@ -700,7 +700,7 @@ struct ButtonExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/9WtGH_jOR9mVhwmGt6l1sQ/zh-cn_image_0000002806147266.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T150001Z&HW-CC-Expire=31536000000&HW-CC-Sign=B64A90E8D45631C990ECD8BA8BD0C8E82F9BE9D56230D7D7683CC2576E2CFD11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/8dygRc_qTOizN68KK_iQ8A/zh-cn_image_0000002838485723.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=97039A42E7235DA3323FE1977CB203BDD46DE94FC05EA3FCFEE6BC6E3E60CFEC)
 
 ### 示例6（设置自定义样式按钮）
 
@@ -769,7 +769,7 @@ struct ButtonExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/MNZt-HQnTxiH-XfopF_Sww/zh-cn_image_0000002834387023.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150001Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4194A4C6B73B05FF14205EB866997C1E9A49E415A765773EFAAE16D08AC489A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/8EeDIxABSNSfuYRnjjeoYQ/zh-cn_image_0000002810365796.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=8323A6D458854302BC3E726D6AA490444BAD2B3CA77A083525FB62B9B07E504F)
 
 ### 示例7（设置圆角矩形按钮）
 
@@ -811,7 +811,7 @@ struct ButtonExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/mu5cmZroSoWXmGMeiF2tdw/zh-cn_image_0000002805987334.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T150001Z&HW-CC-Expire=31536000000&HW-CC-Sign=F67045E6A125A7CA137DAF4AA0A221283462AAD127610D00147F9397180E79CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/3M3-kkzJTGybBPq1UM1bqw/zh-cn_image_0000002838525695.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C94F413BDCBB424EFAB429116A7FB1D3E99D3DB7F36F83401C0C82F2D606A3C)
 
 ### 示例8（设置label文本水平对齐方式）
 
@@ -837,7 +837,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/LAb7_G20SDmElHxdBhA3gA/zh-cn_image_0000002834467021.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T150001Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAF70730BA9640B6DB0902EA116F15BDA8263EA735D304D43672BED95F373046)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/ajKuQ8eyTl69yY8N9ZJtFw/zh-cn_image_0000002810525792.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=43587825C3577902E088022F3A311BF37346B27CE00600FD88D22CAFFC77A56B)
 
 ### 示例9（设置按钮的沉浸光感效果）
 
@@ -913,8 +913,8 @@ struct Index {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/rxMvCkXgQbCEl02Coah4vA/zh-cn_image_0000002806147268.png?HW-CC-KV=V1&HW-CC-Date=20261215T150001Z&HW-CC-Expire=31536000000&HW-CC-Sign=43B475846EAEC2FA69941CE7C32E1F812A9D540E62B5870EBD7B8E0581A79195)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/h1l4K5OdROanxnNJRvFA_A/zh-cn_image_0000002838485725.png?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4585666172F0A585A22E205A3F3B6D9541AC86A6A8B09982F36F012216875AB)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/E5zzaOlGRt6x2yDSU1KAtA/zh-cn_image_0000002834387025.png?HW-CC-KV=V1&HW-CC-Date=20261215T150001Z&HW-CC-Expire=31536000000&HW-CC-Sign=09C20E20FAEAB96F45E929D848833EC26483DED4EE1D240DD1C284F0C90FE6C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/22kxugmBRNSKA9RcsdL-yQ/zh-cn_image_0000002810365798.png?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=E69627CB72DD313E92CF4484FA4F8B5B05FC64CC29EF5FCF29175F297DA8E657)

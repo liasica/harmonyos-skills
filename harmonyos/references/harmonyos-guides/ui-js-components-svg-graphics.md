@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: 绘制图形
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > svg开发指导 > 绘制图形
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:09+08:00
+scraped_at: 2026-12-19T07:27:22+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:2f4d3c1d6768b0db107bd106c581ef525d7f8a7bb80f8697ae753f4393dbb3fc
+content_hash: sha256:7c9485ffef88d289f1db16822c2659a655a1b1e45b3737021da41a7231a1ba0f
 ---
 
 svg组件可以用来绘制常见图形和线段，如矩形（<rect>）、圆形（<circle>）、线条(<line>）等，具体支持图形样式还请参考[svg](../harmonyos-references/js-components-svg.md)组件。
@@ -42,4 +42,4 @@ svg组件可以用来绘制常见图形和线段，如矩形（<rect>）、圆�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/CtKPKzbPQtyrRSTSlKiV9w/zh-cn_image_0000002805985434.png?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF765E8E8C48AC86240C23A3977100CFCBCB19281E039818C2ECBB24992D6CEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/CNbAFIItQVGAHVdIR8i2gQ/zh-cn_image_0000002838523811.png?HW-CC-KV=V1&HW-CC-Date=20261218T232722Z&HW-CC-Expire=31536000000&HW-CC-Sign=F42A0671B71071FAD8ECDB2FE6D815C937643DC6BD5C1275DCC6A22E40F19CD2)

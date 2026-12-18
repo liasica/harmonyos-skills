@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-t
 title: "@ohos.util.TreeSet (非线性容器TreeSet)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util.TreeSet (非线性容器TreeSet)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:13+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:177069aa4bd6495bafe4c793e748ca02fd6e7a8a3a7dc96099ae99f5c696d549
+scraped_at: 2026-12-19T07:30:21+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:965cc96f8e0d798ed868b0cecbd6ea769a9f9afe23f392301ee9cd7455d81949
 ---
 
 TreeSet基于[TreeMap](js-apis-treemap.md)实现，在TreeSet中，仅处理元素的值（value），不单独处理键（key）。TreeSet的每个元素在底层TreeMap中同时作为key和value存储，因此元素中value唯一且有序。关于TreeMap的详细实现机制，请参见[TreeMap](js-apis-treemap.md)。
@@ -20,9 +20,8 @@ TreeSet和[HashSet](js-apis-hashset.md)中的元素都不允许重复。HashSet�
 
 **说明** 
 
-本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
+* 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
 
 ## 导入模块
 

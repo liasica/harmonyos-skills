@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/onlineauthent
 title: SOTER免密认证
 breadcrumb: 指南 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > 免密认证 > SOTER免密认证
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:26+08:00
-doc_updated_at: 2026-09-24
-content_hash: sha256:6cfe24738cc0fab3852a7ea074fbb540ea46b34d3805a5f8599d4fa005202568
+scraped_at: 2026-12-19T07:27:43+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:7c3cb3ee25ed500e064a6058f3d72232936bd8fa11589f3b71c275526f957f34
 ---
 
 SOTER旨在提供一套生物认证平台和标准，使得业务可以采用设备上的传感器（如人脸传感器/指纹传感器）进行安全、高效的免密登录、免密支付等操作，当前已广泛应用于微信小程序/公众号、指纹支付等业务场景。
@@ -44,7 +44,7 @@ SOTER旨在提供一套生物认证平台和标准，使得业务可以采用设
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/BujHo9bUQLe_ywuSbm__1g/zh-cn_image_0000002834465467.png?HW-CC-KV=V1&HW-CC-Date=20261215T145726Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA36499DA02F79CABCE8238039405EEDB40C8790FFE7DDAF1D57BE42CAF8E8CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ajSb3tkMRt-YUmOo4Ek3dw/zh-cn_image_0000002810524256.png?HW-CC-KV=V1&HW-CC-Date=20261218T232743Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CC30C2951A24EFEE8D8169592531D5E7454B3B00409B169F9337985760288FA)
 
 **生成应用密钥流程说明：**
 
@@ -97,7 +97,7 @@ SOTER旨在提供一套生物认证平台和标准，使得业务可以采用设
 
    // 生成应用密钥
    try {
-     let appSecureKey: Promise<Uint8Array> = soter.generateAppSecureKey(keyType);
+     let appSecureKey: Uint8Array = await soter.generateAppSecureKey(keyType);
      // ...
    } catch (error) {
      const err = error as BusinessError;
@@ -106,7 +106,7 @@ SOTER旨在提供一套生物认证平台和标准，使得业务可以采用设
    }
    // 生成authKey
    try {
-     let authKey: Promise<soter.SignedResult> = soter.generateAuthKey(keyAlias, keyType);
+     let authKey: soter.SignedResult = await soter.generateAuthKey(keyAlias, keyType);
    } catch (error) {
      const err = error as BusinessError;
      console.error(`Failed to generate auth key. Code is ${err.code}, message is ${err.message}`);
@@ -164,7 +164,7 @@ SOTER旨在提供一套生物认证平台和标准，使得业务可以采用设
    ```typescript
    let keyAlias: string = 'keyAlias'; // 开发者自定义密钥别名
    try {
-     soter.deleteAuthKey(keyAlias);
+     await soter.deleteAuthKey(keyAlias);
      // ...
    } catch (error) {
      const err = error as BusinessError;

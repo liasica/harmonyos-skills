@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-shared-bic
 title: 快捷骑行体验
 breadcrumb: 最佳实践 > 行业场景解决方案 > 出行导航 > 快捷骑行体验
 category: best-practices
-scraped_at: 2026-12-16T17:15:21+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:aa3bc61a626ff0498bc426e736bf7d602c5598fec33f3d1d7a549bc7aa57bae0
+scraped_at: 2026-12-19T07:35:31+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:0b96e2034d5205a793a807da91dacb12d976cc4aab69c034eb2929d7713121c5
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:aa3bc61a626ff0498bc426e736bf7d602c5598fec33f3d1d7a549bc7aa5
 
 ## 效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/k3oOX6MvQfSSGB_6ibFtQQ/zh-cn_image_0000002835387635.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6918B348B75FF2B7E9075995EE32FAF927CCF400425696E7FAC184713B4E485)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Rwf1JxDAS0ud235xUeQj5A/zh-cn_image_0000002839206745.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFC4C551EC2BC26B0FB0B5D723BE76ADFCF3E42BC5398ABDD9422ACA679A3547)
 
 ## 场景说明
 
@@ -40,11 +40,10 @@ content_hash: sha256:aa3bc61a626ff0498bc426e736bf7d602c5598fec33f3d1d7a549bc7aa5
 
 ### 典型场景
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | **编号** | **场景名称** | **描述** | **实现方案** |
-| 1 | 扫码解锁 | 首页和共享单车页面均可扫码直达解锁页面。 | 基于ScanKit能够快速实现扫码能力 |
-| 2 | 地图规划路径 | 选中目的地，展示最短路径。 | 基于MapKit能够快速实现路径规划和路线绘制能力 |
+| --- | --- | --- | --- |
+| 1 | 扫码解锁 | 首页和共享单车页面均可扫码直达解锁页面。 | 基于ScanKit能够快速实现扫码能力。 |
+| 2 | 地图规划路径 | 选中目的地，展示最短路径。 | 基于MapKit能够快速实现路径规划和路线绘制能力。 |
 | 3 | 实况窗展示骑行状态 | 骑行过程中，用户需要查看骑行状态。 | 使用实况窗，用户在锁屏状态下也能查看骑行状态，无需解锁应用。 |
 
 ## 场景实现
@@ -53,29 +52,29 @@ content_hash: sha256:aa3bc61a626ff0498bc426e736bf7d602c5598fec33f3d1d7a549bc7aa5
 
 左图展示了当前骑行场景的流程，右图展示了优化后的流程。优化后，省去了在应用间切换和寻找功能入口的步骤，简化了用户操作，提升了用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/45r4LsdnT7C5nR3CshdTHw/zh-cn_image_0000002807107884.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC9BAC0544E55FC5CBDF8C6705C823527D865B2B361D3C1530942E65EEEB6909)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Zu9E8EigSqSZRRA7O9Z3Qw/zh-cn_image_0000002811006840.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=C65F809B7D9E7378712D76B60F38F92DB9E74A84DDFF5FA897019907628BF399)
 
 ### 骑行状态图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/PPPscaRiRJWgl7CPPC6K1g/zh-cn_image_0000002807107882.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A1100978F9D1D3CA4C7444483F28145BF7913044E471BE64658B5127CBAC4CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/IoEhpazXRn2Jr4losArnXg/zh-cn_image_0000002839126735.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=073790EDBD65516F7A2C47C6F28F7505E29C90D12BEE9B58877CB822A3CE67AF)
 
 ### 时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/2EkOmkZYRGWTmF3Jr9ofrQ/zh-cn_image_0000002806947976.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=02D455F7D52CD72C6094F3F4A1F7F4CFF2FFCD636AB39E1F6818573955918AAE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Fa4dNdapQaSmjRw2cIpH3Q/zh-cn_image_0000002811166826.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=05AE39C768C49EA1E63EB422EEE9663917636C178DB5B2DE4EBF7E95219A3BBF)
 
 ## 扫码解锁
 
 ### 效果展示
 
-在首页或者共享单车页面，点击扫码进入扫码界面，可以使用后置摄像头进行扫码，也可以点击图库选择二维码图片进行扫码。“扫码直达”相关的使用请参见[接入“扫码直达”服务](../harmonyos-guides/scan-directservice.md)。
+在首页或者共享单车页面，点击扫码进入扫码界面，可以使用后置摄像头进行扫码，也可以点击图库选择二维码图片进行扫码。“扫码直达”相关的使用请参见“[接入“扫码直达”服务](../harmonyos-guides/scan-directservice.md)”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/chufyeUIRjG8NLmrwD1LKw/zh-cn_image_0000002835387641.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=70E87835C159BA7320B189AB76CF6A9CAA0B4F8AF2D8A82721D9F25792D7A411)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/rpyDGtCJQgeFBPYDqHHRoQ/zh-cn_image_0000002839206747.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F345D622C1A10ED92EDA730F8CE912F4D2DE076AC646DDAC1FDCA0F31AE9EAC)
 
 ### 时序图
 
 主要业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/Dz5XjI0sT6-ojDnT08ZPmQ/zh-cn_image_0000002835387639.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=B11537217DA17C37A3880E922DF39D26507E3F462D38AC74013D5CFBC7E079E3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/dOeIOofVQZu2MDSGsMFEtw/zh-cn_image_0000002811006842.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=6998DE083DE32C1A90CFB8298BCA47C4CD986774577D9556BB0E3AA2D59E73C4)
 
 ### 关键点说明
 
@@ -83,7 +82,7 @@ content_hash: sha256:aa3bc61a626ff0498bc426e736bf7d602c5598fec33f3d1d7a549bc7aa5
 
 2、在Entry模块的module.json5文件的requestPermissions字段中添加ohos.permission.CAMERA权限，以申请系统相机权限。
 
-```typescript
+```json5
   "requestPermissions": [
     // ...
     {
@@ -111,7 +110,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 import Logger from './Logger';
 
 export class ScanUtil {
-  public static scan(obj: Object, uiContext: UIContext): void {
+  public static scan(uiContext: UIContext): void {
     let options: scanBarcode.ScanOptions = {
       scanTypes: [scanCore.ScanType.ALL, scanCore.ScanType.ONE_D_CODE],
       enableMultiMode: true,
@@ -125,10 +124,10 @@ export class ScanUtil {
           uiContext?.getRouter().pushUrl({ url: 'pages/ConfirmUnlock' });
         }
       }).catch((error: BusinessError) => {
-        Logger.error(0x0001, '[BicycleSharing]', 'Promise error: %{public}s', JSON.stringify(error));
+        Logger.error('[BicycleSharing]', 'Promise error: %{public}s', JSON.stringify(error));
       });
     } catch (error) {
-      Logger.error(0x0001, '[BicycleSharing]', 'failReason: %{public}s', JSON.stringify(error));
+      Logger.error('[BicycleSharing]', 'failReason: %{public}s', JSON.stringify(error));
     }
   }
 }
@@ -140,17 +139,17 @@ export class ScanUtil {
 
 进入找车页面后，可以点击任意位置模拟自行车的所在地，地图将进行步行路线规划并增加标记点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/W2MWcA9bQ96tlbV2s-PU0g/zh-cn_image_0000002835547617.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BD674F4F87AEFC127E1FB016FBAD9C735F22213DCB38F2536A946CCF1998D63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/EKEa2k3ySxqLiCBy6d69Ew/zh-cn_image_0000002839126737.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=41699A97621B8DFA4556D04A16C8C24756EF46B43EA4ADA3227426D68623A291)
 
 ### 时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/_Bj0iizLSGaic2sQtPQR_g/zh-cn_image_0000002807107888.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB7C52B38F9C95664D20DDC20663A10162721DBA98562F2F40399870C40AA68D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/6C6pl1OQRiqnFCzpKdzZMg/zh-cn_image_0000002811166828.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=928C91DB85F91CFA41790827B4E151B615AD0C0C4469C77EA0F2979D4B53EDBE)
 
 ### 关键点说明
 
-1、使用[Map Kit（地图服务）](../harmonyos-guides/map-kit-guide.md)实现地图能力，Map Kit可以帮助开发者实现个性化地图呈现、地图搜索和路线规划等功能，轻松完成地图构建工作。
+1、使用[Map Kit（地图服务）](https://developer.huawei.ditamap)实现地图能力，Map Kit可以帮助开发者实现个性化地图呈现、地图搜索和路线规划等功能，轻松完成地图构建工作。
 
-2、参考文档[开通地图服务](../harmonyos-guides/map-config-agc.md#开通地图服务)去HarmonyOS开发者中心开通地图服务。注意要在工程中entry模块的module.json5文件中配置client\_id。
+2、参考文档[开通地图服务](https://developer.huawei.ditamap)去HarmonyOS开发者中心开通地图服务。注意要在工程中entry模块的module.json5文件中配置client\_id。
 
 3、启用“我的位置”之前，确保应用已获取用户定位权限。需要申请ohos.permission.LOCATION和ohos.permission.APPROXIMATELY\_LOCATION权限。
 
@@ -164,7 +163,7 @@ import { MapComponent, mapCommon, map } from '@kit.MapKit';
 
 2、集成地图组件，初始化地图页面
 
-```screen
+```typescript
 aboutToAppear(): void {
   // initialize map
   this.callback = async (err, mapController): Promise<void> => {
@@ -205,7 +204,7 @@ aboutToAppear(): void {
             mapController?.animateCamera(cameraUpdate, NUM_ONE_THOUSAND);
           }).catch((err: BusinessError) => {
             let error = err as BusinessError;
-            Logger.error(TAG, `getCurrentLocation failed, error code: ${error.code}, error mesage: ${error.message}`);
+            Logger.error(TAG, `getCurrentLocation failed, error code: ${error.code}, error message: ${error.message}`);
           });
         }
       });
@@ -245,7 +244,7 @@ aboutToAppear(): void {
 
 3、向用户申请授予定位权限，启动“我的位置”功能
 
-```screen
+```typescript
 requestPermissions(): void {
   let atManager: abilityAccessCtrl.AtManager = abilityAccessCtrl.createAtManager();
   atManager.requestPermissionsFromUser(this.getUIContext().getHostContext() as common.UIAbilityContext,
@@ -270,7 +269,7 @@ requestPermissions(): void {
         this.mapController?.animateCamera(cameraUpdate, NUM_ONE_THOUSAND);
       }).catch((err: BusinessError) => {
         let error = err as BusinessError;
-        Logger.error(TAG, `getCurrentLocation failed, error code: ${error.code}, error mesage: ${error.message}`);
+        Logger.error(TAG, `getCurrentLocation failed, error code: ${error.code}, error message: ${error.message}`);
       });
     })
     .catch((err: BusinessError) => {
@@ -299,7 +298,7 @@ this.mapController.on('mapClick', async (position) => {
 
 5、启动步行路径规划
 
-```screen
+```typescript
 public static async walkingRoutes(position: mapCommon.LatLng,
   myPosition?: mapCommon.LatLng): Promise<navi.RouteResult | undefined> {
   let params: navi.RouteParams = {
@@ -320,7 +319,7 @@ public static async walkingRoutes(position: mapCommon.LatLng,
 
 6、绘制路线
 
-```screen
+```typescript
 public static async paintRoute(routeResult: navi.RouteResult, mapPolyline?: map.MapPolyline,
   mapController?: map.MapComponentController): Promise<void> {
   mapPolyline?.remove();
@@ -351,11 +350,11 @@ public static async paintRoute(routeResult: navi.RouteResult, mapPolyline?: map.
 
 点击解锁后，实况窗显示骑行状态。完成还车、支付等操作后，实况窗的状态实时更新。支持在锁屏、通知中心显示卡片，状态栏显示胶囊形态。点击状态栏的胶囊后，展开悬浮卡片，方便用户查看骑行状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/s4BhrtdkQMCrIUtFq1-myA/zh-cn_image_0000002806947972.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBDBE7460204C4CBD1A9E90C4FC15ECD52E7A9E22DC87A26F68367DCB25B3E9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/yJQK35vHSyCR4cNfhGnQWQ/zh-cn_image_0000002839206749.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=430B04316402DAD7680DEF75974E6BDC306D85771698C1815449B4D6411E7AEC)
 
 ### 时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/_CfveOF4ROSYFvMHgZYnLw/zh-cn_image_0000002835547609.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=1970AFE108A787A023B1B9141F48972F4D839C44C71E856C4EF2E5241D765DE3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/ShnKrRvMTlWna7T8ij7uzw/zh-cn_image_0000002811006844.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=51DA48B1B73FD610D703C44923FFC5B44D1D1962F893007A225898DC84ED5819)
 
 ### 关键点说明
 
@@ -369,7 +368,7 @@ public static async paintRoute(routeResult: navi.RouteResult, mapPolyline?: map.
 
 1、导入Live View Kit
 
-```screen
+```typescript
 import type { liveViewManager } from '@kit.LiveViewKit';
 ```
 
@@ -400,52 +399,52 @@ public async updateLiveView(status: number,
   // update liveView
   const liveViewData = this.liveViewData!;
   switch (status) {
-    case CyclingStatus.WAITING_PAYMENT:
-      liveViewData.primary.title = CyclingConstants.WAITING_PAYMENT_TITLE;
-      liveViewData.primary.content = [
-        {
-          text: CyclingConstants.WAITING_PAYMENT_CONTENT,
-          textColor: CyclingConstants.CONTENT_COLOR
-        }
-      ];
-      liveViewData.primary.clickAction = await LiveViewController.buildWantAgent(context.want);
-      liveViewData.primary.layoutData = new TextLayoutBuilder()
-        .setTitle(CyclingConstants.WAITING_PAYMENT_LAYOUT_TITLE)
-        .setContent(CyclingConstants.WAITING_PAYMENT_LAYOUT_CONTENT)
-        .setDescPic('bike_page.png');
+case CyclingStatus.WAITING_PAYMENT:
+        liveViewData.primary.title = LiveViewController.getDefaultString(uiContext, $r('app.string.waiting_payment_title').id);
+        liveViewData.primary.content = [
+          {
+            text: LiveViewController.getDefaultString(uiContext, $r('app.string.waiting_payment_content').id),
+            textColor: CyclingConstants.CONTENT_COLOR
+          }
+        ];
+        liveViewData.primary.clickAction = await LiveViewController.buildWantAgent(context.want);
+        liveViewData.primary.layoutData = new TextLayoutBuilder()
+          .setTitle(LiveViewController.getDefaultString(uiContext, $r('app.string.waiting_payment_layout_title').id))
+          .setContent(LiveViewController.getDefaultString(uiContext, $r('app.string.pay_text_fifth').id))
+          .setDescPic('bike_page.png');
 
-      liveViewData.capsule = new TextCapsuleBuilder()
-        .setIcon('white_bike.png')
-        .setBackgroundColor(CyclingConstants.CAPSULE_COLOR)
-        .setTitle(CyclingConstants.WAITING_PAYMENT_LAYOUT_TITLE)
-      break;
-    case CyclingStatus.PAYMENT_COMPLETED:
-      liveViewData.primary.title = CyclingConstants.WAITING_PAYMENT_TITLE;
-      liveViewData.primary.clickAction = await LiveViewController.buildWantAgent(context.want);
-      liveViewData.primary.content = [
-        {
-          text: CyclingConstants.WAITING_PAYMENT_PAY,
-          textColor: CyclingConstants.CONTENT_COLOR
-        },
-        {
-          text: CyclingConstants.WAITING_PAYMENT_PAY_SUCCESS,
-          textColor: CyclingConstants.CONTENT_COLOR
-        }
-      ];
+        liveViewData.capsule = new TextCapsuleBuilder()
+          .setIcon('white_bike.png')
+          .setBackgroundColor(CyclingConstants.CAPSULE_COLOR)
+          .setTitle(LiveViewController.getDefaultString(uiContext, $r('app.string.waiting_payment_layout_title').id));
+        break;
+      case CyclingStatus.PAYMENT_COMPLETED:
+        liveViewData.primary.title = LiveViewController.getDefaultString(uiContext, $r('app.string.waiting_payment_title').id);
+        liveViewData.primary.clickAction = await LiveViewController.buildWantAgent(context.want);
+        liveViewData.primary.content = [
+          {
+            text: LiveViewController.getDefaultString(uiContext, $r('app.string.waiting_payment_pay').id),
+            textColor: CyclingConstants.CONTENT_COLOR
+          },
+          {
+            text: LiveViewController.getDefaultString(uiContext, $r('app.string.waiting_payment_pay_success').id),
+            textColor: CyclingConstants.CONTENT_COLOR
+          }
+        ];
 
-      liveViewData.primary.layoutData = new TextLayoutBuilder()
-        .setTitle(CyclingConstants.WAITING_PAYMENT_PAY_END)
-        .setContent(CyclingConstants.WAITING_PAYMENT_LAYOUT_CONTENT)
-        .setDescPic('bike_page.png');
+        liveViewData.primary.layoutData = new TextLayoutBuilder()
+          .setTitle(LiveViewController.getDefaultString(uiContext, $r('app.string.completed_title').id))
+          .setContent(LiveViewController.getDefaultString(uiContext, $r('app.string.pay_text_fifth').id))
+          .setDescPic('bike_page.png');
 
-      liveViewData.capsule = new TextCapsuleBuilder()
-        .setIcon('white_bike.png')
-        .setBackgroundColor(CyclingConstants.CAPSULE_COLOR)
-        .setTitle(CyclingConstants.PAYMENT_COMPLETED_CAPSULE_TITLE)
+        liveViewData.capsule = new TextCapsuleBuilder()
+          .setIcon('white_bike.png')
+          .setBackgroundColor(CyclingConstants.CAPSULE_COLOR)
+          .setTitle(LiveViewController.getDefaultString(uiContext, $r('app.string.payment_completed_capsule_title').id));
 
-      return await this.liveNotification!.stop(liveViewData);
-    default:
-      break;
+        return await this.liveNotification!.stop(liveViewData);
+      default:
+        break;
   }
 
   return await this.liveNotification!.update(liveViewData);
@@ -457,27 +456,27 @@ public async updateLiveView(status: number,
 ```typescript
 export default class LiveViewLockScreenExtAbility extends LiveViewLockScreenExtensionAbility {
   onCreate() {
-    hilog.info(0x0000, 'LiveViewLockScreenTag', 'LiveViewLockScreenExtAbility onCreate begin.');
+    hilog.info(LOG_DOMAIN, 'LiveViewLockScreenTag', 'LiveViewLockScreenExtAbility onCreate begin.');
   }
 
   onForeground() {
-    hilog.info(0x0000, 'LiveViewLockScreenTag', 'LiveViewLockScreenExtAbility onForeground begin.');
+    hilog.info(LOG_DOMAIN, 'LiveViewLockScreenTag', 'LiveViewLockScreenExtAbility onForeground begin.');
   }
 
   onBackground() {
-    hilog.info(0x0000, 'LiveViewLockScreenTag', 'LiveViewLockScreenExtAbility onBackground begin.');
+    hilog.info(LOG_DOMAIN, 'LiveViewLockScreenTag', 'LiveViewLockScreenExtAbility onBackground begin.');
   }
 
   onDestroy() {
-    hilog.info(0x0000, 'LiveViewLockScreenTag', 'LiveViewLockScreenExtAbility onDestroy begin.');
+    hilog.info(LOG_DOMAIN, 'LiveViewLockScreenTag', 'LiveViewLockScreenExtAbility onDestroy begin.');
   }
 
   onSessionCreate(_want: Want, session: UIExtensionContentSession) {
-    hilog.info(0x0000, 'LiveViewLockScreenTag', 'LiveViewLockScreenExtAbility onSessionCreate begin.');
+    hilog.info(LOG_DOMAIN, 'LiveViewLockScreenTag', 'LiveViewLockScreenExtAbility onSessionCreate begin.');
     try {
       session.loadContent('pages/LiveViewLockScreenPage');
     } catch (error) {
-      hilog.error(0x0000, 'LiveViewLockScreenTag', `onSessionCreate error: ${JSON.stringify(error)}.`)
+      hilog.error(LOG_DOMAIN, 'LiveViewLockScreenTag', `onSessionCreate error: ${JSON.stringify(error)}.`)
     }
   }
 
@@ -508,7 +507,7 @@ this.primary = {
 
 6、在module.json5中配置拓展的ability
 
-```typescript
+```json5
 "extensionAbilities": [
   {
     "name": "LiveViewLockScreenExtAbility",

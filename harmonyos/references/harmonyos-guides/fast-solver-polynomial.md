@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-solver-p
 title: 使用PolyRoot求解多项式根
 breadcrumb: 指南 > 系统 > 基础功能 > FAST Kit（算法加速服务） > 规划求解 > 使用PolyRoot求解多项式根
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:34+08:00
+scraped_at: 2026-12-19T07:27:54+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:e846a5b7ce41a8dcdfded4d479833da6a6f78ad3f8f89ad02c81838f591613a5
+content_hash: sha256:96b6e3bf34b35a54ca36eacfbf123d0a02149cfe1dd4f9c82a86ce2781399372
 ---
 
 多项式零点求解器（Polynomial Root Solver）用于计算一元多项式的实数根。其接收稀疏格式的多项式描述作为输入进行零点求解，适用于计算机辅助设计、信号处理、控制理论等需要高精度多项式根计算的场景。
 
-其相关定义如下：多项式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/01MvORo9QXa3ACJYgAWJeg/zh-cn_image_0000002805985854.png?HW-CC-KV=V1&HW-CC-Date=20261215T145734Z&HW-CC-Expire=31536000000&HW-CC-Sign=545590E7460C31674E639378F6BEBEBD1CB37B0A3EE1852C4FE66A53FB8455FC)由稀疏格式的FAST\_Poly结构体描述，其中coeff数组存储各项系数，pow数组存储对应指数，且需按指数升序排列。例如多项式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/_z_fNYEvTourCkLqv9q9Ug/zh-cn_image_0000002834465537.png?HW-CC-KV=V1&HW-CC-Date=20261215T145734Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B4FECD0235029864B8E8C1CE4B0A6610EF20660F3AD2730EBD98A8ED685FBED)可表示为coeff={1, -2, 3}，pow={0, 1, 2}。
+其相关定义如下：多项式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/SgTWCLhFRxKi2QMeKb-v2Q/zh-cn_image_0000002838524227.png?HW-CC-KV=V1&HW-CC-Date=20261218T232754Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBD8A2A8071FF35C56E5E2AB2578B57025937A4AB269F3310F18454DC96DD00C)由稀疏格式的FAST\_Poly结构体描述，其中coeff数组存储各项系数，pow数组存储对应指数，且需按指数升序排列。例如多项式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/N02dOWKTTBq425v1bliRFA/zh-cn_image_0000002810524326.png?HW-CC-KV=V1&HW-CC-Date=20261218T232754Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF41B068E1AFE2C3D3511A37E88262BC3CACA105E3FEEFA462D2E7FBC3439CF6)可表示为coeff={1, -2, 3}，pow={0, 1, 2}。
 
 ## 接口说明
 

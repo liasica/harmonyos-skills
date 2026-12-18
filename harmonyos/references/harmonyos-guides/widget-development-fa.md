@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/widget-develo
 title: JS卡片开发指导（FA模型）
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > JS卡片开发 > JS卡片开发指导（FA模型）
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:16+08:00
+scraped_at: 2026-12-19T07:27:31+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:8b5f73b5fa06159ae4d5f83d51d8a58123acb0b50f0050266caff2283d544a79
+content_hash: sha256:2c03e8aa579a01b530510c9e0db0a48ad360934d0ff6432c3620f1856814ad1a
 ---
 
 FA模型从API version 7开始支持，已经不再主推。该应用模型通过导出匿名对象、固定入口文件的方式指定应用组件，开发者无法进行派生，不利于扩展能力。建议使用新的Stage模型进行开发。
@@ -412,7 +412,7 @@ onUpdate(formId: string) {
 
 开发者可以使用类Web范式（HML+CSS+JSON）开发JS卡片页面。生成如下卡片页面，可以这样配置卡片页面文件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/vSZaJnH2SaWYmtI62tLXPw/zh-cn_image_0000002806145608.png?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=21A58E9FACBF7AB62B8D8D7F9662D291A4929E3E5216E2B2413EEF657E6CD284)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/mn7Bd-0RTHuYGN2ugkEpvg/zh-cn_image_0000002838484079.png?HW-CC-KV=V1&HW-CC-Date=20261218T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=999F8EF3877C4CA5CFA24A2FF435F148DBF8AA2F4C5E492A75D63BF16CA07C11)
 
 **说明** 
 

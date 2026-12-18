@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-camera
 title: 会话管理(C/C++)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用必选能力(C/C++) > 会话管理(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:02+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:c57ff7b4ac52d7175aa23e9f83c47285c1b5f0e4778ce95e159a870753da84d3
+scraped_at: 2026-12-19T07:28:13+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:76b410fe3e610724ec57fbd6ff0fc3286e1783b87e2a989ec785bab1ee417e2b
 ---
 
 相机使用预览、拍照、录像、元数据功能前，均需要创建相机会话。
@@ -138,7 +138,7 @@ content_hash: sha256:c57ff7b4ac52d7175aa23e9f83c47285c1b5f0e4778ce95e159a870753d
        if (ret == CAMERA_OK) {
            OH_LOG_INFO(LOG_APP, "OH_CaptureSession_Stop success ");
        } else {
-           OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Stop failed. %d ", ret);
+           OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Stop failed. %{public}d.", ret);
        }
        ret = OH_CaptureSession_BeginConfig(captureSession);
        if (ret != CAMERA_OK) {
@@ -150,21 +150,21 @@ content_hash: sha256:c57ff7b4ac52d7175aa23e9f83c47285c1b5f0e4778ce95e159a870753d
        if (ret == CAMERA_OK) {
            OH_LOG_INFO(LOG_APP, "OH_CaptureSession_RemovePhotoOutput success ");
        } else {
-           OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_RemovePhotoOutput failed. %d ", ret);
+           OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_RemovePhotoOutput failed. %{public}d.", ret);
        }
        // 释放photoOutput。
        ret = OH_PhotoOutput_Release(photoOutput);
        if (ret == CAMERA_OK) {
            OH_LOG_INFO(LOG_APP, "OH_PhotoOutput_Release success ");
        } else {
-           OH_LOG_ERROR(LOG_APP, "OH_PhotoOutput_Release failed. %d ", ret);
+           OH_LOG_ERROR(LOG_APP, "OH_PhotoOutput_Release failed. %{public}d.", ret);
        }
        // 向会话中添加视频输出流。
        ret = OH_CaptureSession_AddVideoOutput(captureSession, videoOutput);
        if (ret == CAMERA_OK) {
            OH_LOG_INFO(LOG_APP, "OH_CaptureSession_AddVideoOutput success ");
        } else {
-           OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_AddVideoOutput failed. %d ", ret);
+           OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_AddVideoOutput failed. %{public}d.", ret);
            return ret;
        }
        // 提交会话配置。

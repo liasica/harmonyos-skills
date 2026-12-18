@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-secure
 title: 安全相机(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 安全相机(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:51+08:00
+scraped_at: 2026-12-19T07:28:13+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:978e565523fef640d78a5c14b4d718ee16c4fdbca0d7a47b9d9436cdac9a0219
+content_hash: sha256:53ef1674cc3f6a18346d4e3620526c8ff0c5b85b1c699e2eaa03adec3de237c8
 ---
 
 安全相机主要为银行等有活体检测等安全诉求的应用提供，安全相机的使用需要加密算法框架及可信应用服务。
@@ -21,7 +21,7 @@ content_hash: sha256:978e565523fef640d78a5c14b4d718ee16c4fdbca0d7a47b9d9436cdac9
 
 当前文档主要说明通过Camera Kit完成的步骤，证明会话相关步骤需通过Device Security Kit完成，具体可参考[可信应用服务-安全摄像头](devicesecurity-taas-securecamera.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/vy_WW1u8TgicgAGwgQb-7w/zh-cn_image_0000002806145964.png?HW-CC-KV=V1&HW-CC-Date=20261215T145750Z&HW-CC-Expire=31536000000&HW-CC-Sign=24D9767B7ECBA8C702405C59748000670350D2CFD4BDA9E2BBDA02989C6D5061)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/-FS-UX6rTii8R4AyaLizOw/zh-cn_image_0000002838484435.png?HW-CC-KV=V1&HW-CC-Date=20261218T232813Z&HW-CC-Expire=31536000000&HW-CC-Sign=30C78B8B3D7306BF9E72441320FC7FFE4566B5A43D310914FC15FC1F8FC9F5AB)
 
 ## 开发步骤
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/confident
 title: "@hms.security.confidentialSpace (机密空间服务)"
 breadcrumb: API参考 > 系统 > 安全 > Confidential Space Kit（机密空间服务） > ArkTS API > @hms.security.confidentialSpace (机密空间服务)
 category: harmonyos-references
-scraped_at: 2026-09-15T07:06:19+08:00
-doc_updated_at: 2026-09-14
-content_hash: sha256:f4dc5485d36f43f9fbea448bf6259db31e33417e77b64064976732cfed125ec3
+scraped_at: 2026-12-19T07:32:06+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:453c5ee6999a13905f5e6f692c6cc3963b509cb13f11434b69e94a82eb31a531
 ---
 
 机密空间服务提供了在机密空间内部运行数据应用、处理隐私数据的能力，支持应用与系统、应用与应用在空间内安全地共享数据。
@@ -208,6 +208,7 @@ public offReceiveData(callback?: Callback<Uint8Array>): void
 import { buffer } from '@kit.ArkTS';
 import { confidentialSpace } from '@kit.ConfidentialSpaceKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+import { BusinessError }  from '@kit.BasicServicesKit';
 
 const TAG = 'ConfidentialSpace';
 
@@ -268,6 +269,7 @@ public onReceiveDataError(callback: ErrorCallback<BusinessError<DataAppErrorInfo
 ```typescript
 import { confidentialSpace } from '@kit.ConfidentialSpaceKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+import { BusinessError }  from '@kit.BasicServicesKit';
 
 const TAG = 'ConfidentialSpace';
 
@@ -315,6 +317,7 @@ public offReceiveDataError(callback?: ErrorCallback<BusinessError<DataAppErrorIn
 ```typescript
 import { confidentialSpace } from '@kit.ConfidentialSpaceKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+import { BusinessError }  from '@kit.BasicServicesKit';
 
 const TAG = 'ConfidentialSpace';
 

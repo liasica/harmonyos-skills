@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 订阅应用冻屏告警事件（C/C++）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 应用冻屏告警事件 > 订阅应用冻屏告警事件（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:02+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:231cb9cdec963a0102a24c6b3c44d00fa7e712efdf61458526d0232bb1b00177
+scraped_at: 2026-12-19T07:28:01+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:b818d0bdec4c339758d1364c5cc7f213dc2d2e567740a5d65b52519936163214
 ---
 
 ## 简介
@@ -38,7 +38,7 @@ content_hash: sha256:231cb9cdec963a0102a24c6b3c44d00fa7e712efdf61458526d0232bb1b
                jsoncpp:    //  放置jsoncpp关联三方库的文件夹
            - types:
                libentry:
-                 - index.d.ts
+                 - Index.d.ts
            - CMakeLists.txt
            - napi_init.cpp
          ets:
@@ -178,7 +178,7 @@ content_hash: sha256:231cb9cdec963a0102a24c6b3c44d00fa7e712efdf61458526d0232bb1b
      ```
    * onTrigger类型观察者：
 
-     编辑工程中的“entry > src > main > cpp > napi\_init.cpp”文件，定义OnTrigger类型观察者相关方法：
+     编辑工程中的“entry > src > main > cpp > napi\_init.cpp”文件，定义onTrigger类型观察者相关方法：
 
      ```
      // 定义一个变量，用来缓存创建的观察者的指针。
@@ -204,7 +204,7 @@ content_hash: sha256:231cb9cdec963a0102a24c6b3c44d00fa7e712efdf61458526d0232bb1b
              auto peerBindSize = eventInfo["peer_binder"].size();
              auto threadSize = eventInfo["threads"].size();
              auto memory = writer.write(eventInfo["memory"]);
-             auto process_life_time = eventInfo["process_life_time"].asString();
+             auto process_life_time = eventInfo["process_life_time"].asInt();
              OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.time=%{public}lld", time);
              OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.foreground=%{public}d", foreground);
              OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.app_running_unique_id=%{public}s",
@@ -230,8 +230,8 @@ content_hash: sha256:231cb9cdec963a0102a24c6b3c44d00fa7e712efdf61458526d0232bb1b
                  threadSize);
              OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.memory=%{public}s",
                  memory.c_str());
-             OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.process_life_time=%{public}s",
-                 process_life_time.c_str());
+             OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.process_life_time=%{public}d",
+                 process_life_time);
          }
      }
 
@@ -279,7 +279,7 @@ content_hash: sha256:231cb9cdec963a0102a24c6b3c44d00fa7e712efdf61458526d0232bb1b
          return {};
      }
      ```
-6. 将RegisterWatcher注册为ArkTS接口。
+6. 将RegisterAppFreezeWarningReceiveWatcher和RegisterAppFreezeWarningTriggerWatcher注册为ArkTS接口。
 
    编辑工程中的“entry > src > main > cpp > napi\_init.cpp”文件，将RegisterAppFreezeWarningReceiveWatcher和RegisterAppFreezeWarningTriggerWatcher注册为ArkTS接口：
 
@@ -313,7 +313,7 @@ content_hash: sha256:231cb9cdec963a0102a24c6b3c44d00fa7e712efdf61458526d0232bb1b
    testNapi.registerAppFreezeWarningReceiveWatcher();
    testNapi.registerAppFreezeWarningTriggerWatcher();
    ```
-8. 编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，新增按钮触发冻屏告警事件。示例代码如下：
+8. 编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，新增按钮触发应用冻屏告警事件。示例代码如下：
 
    ```typescript
    Button("appFreezeWarning")
@@ -349,7 +349,7 @@ HiAppEvent eventInfo.params.bundle_name=com.example.myapplication
 HiAppEvent eventInfo.params.process_name=com.example.myapplication
 HiAppEvent eventInfo.params.pid=1587
 HiAppEvent eventInfo.params.uid=20010043
-HiAppEvent eventInfo.params.exception={""message":"App main thread is not response!Main handler dump start time: 2026-04-23 20:19:28.903","name":"THREAD_BLOCK_3S"}
+HiAppEvent eventInfo.params.exception={"message":"App main thread is not response!Main handler dump start time: 2026-04-23 20:19:28.903","name":"THREAD_BLOCK_3S"}
 HiAppEvent eventInfo.params.hilog.size=6
 HiAppEvent eventInfo.params.event_handler.size=16
 HiAppEvent eventInfo.params.peer_binder.size=0
@@ -376,7 +376,7 @@ HiAppEvent eventInfo.params.process_life_time=18
    ```
    static napi_value DestroyAppFreezeWarningWatcher(napi_env env, napi_callback_info info)
    {
-       // 销毁创建的观察者，并置systemEventWatcher为nullptr。
+       // 销毁创建的观察者，并置appFreezeWarningWatcherR和appFreezeWarningWatcherT为nullptr。
        OH_HiAppEvent_DestroyWatcher(appFreezeWarningWatcherR);
        OH_HiAppEvent_DestroyWatcher(appFreezeWarningWatcherT);
        appFreezeWarningWatcherR = nullptr;

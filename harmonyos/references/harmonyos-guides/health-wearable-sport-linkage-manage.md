@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-wearab
 title: 管理运动
 breadcrumb: 指南 > 应用服务 > Health Service Kit（运动健康服务） > 应用开发 > Wearable应用开发 > 管理运动
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:37+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-19T07:28:39+08:00
+doc_updated_at: 2026-12-18
 content_hash: sha256:c42360936e244af7ac0b853654427f10ffce45ce07ad2535faf106356686bf6c
 ---
 

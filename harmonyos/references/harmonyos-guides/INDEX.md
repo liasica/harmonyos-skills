@@ -1,6 +1,6 @@
 # 指南（harmonyos-guides）
 
-共 5620 篇文档。
+共 5622 篇文档。
 
 - [24h功耗器件分解统计事件](24-hour-battery-usage-event.md)
 - [aa工具](aa-tool.md)
@@ -1165,6 +1165,8 @@
 - [开发准备](car-preparations.md)
 - [超级桌面应用接入分布式相机](car-superlauncher-camera-distributed.md)
 - [下车步行导航流转](car-walk-navi-hop.md)
+- [车辆感知个人数据处理说明](carawareness-description-of-personal-data.md)
+- [车辆感知开发指导](carawareness-guidelines.md)
 - [cem工具](cem-tool.md)
 - [证书算法库框架概述](certificate-framework-overview.md)
 - [证书算法库框架](certificate-framework.md)

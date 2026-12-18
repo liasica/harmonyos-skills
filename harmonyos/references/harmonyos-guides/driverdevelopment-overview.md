@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/driverdevelop
 title: Driver Development Kit简介
 breadcrumb: 指南 > 系统 > 硬件 > Driver Development Kit（驱动开发服务） > Driver Development Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:37+08:00
+scraped_at: 2026-12-19T07:27:57+08:00
 doc_updated_at: 2026-11-20
-content_hash: sha256:6fb2e16391f7523ea50647fff6d066862edbf89b390af511d6b93853f8382f39
+content_hash: sha256:8a91f016335c754262245f72af322a951a49822eb20e4dc7248b8d8e41afff22
 ---
 
 Driver Development Kit（驱动开发套件）为外设驱动开发者提供高效、安全、丰富的扩展外设驱动开发解决方案ArkTS-API和C-API，支持外设驱动开发者为消费者带来外设即插即用的极致体验。
@@ -46,7 +46,7 @@ HDF扩展驱动框架为扩展外设驱动开发，提供稳定统一的外设�
 
 **图1** 扩展外设驱动原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/ori3rwPKRomRInvtyhrleA/zh-cn_image_0000002834385567.png?HW-CC-KV=V1&HW-CC-Date=20261215T145736Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F7577762639275887213F03C0C0C631CAD59C764905A8F7945644E25A84F40B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/cztpw93HRUSmhws5Zn7rDA/zh-cn_image_0000002810364354.png?HW-CC-KV=V1&HW-CC-Date=20261218T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1CF0A505D8042BD533A72500D04A48314A3E0C92B1AA9A6208347B576043081)
 
 ### 运作流程
 
@@ -54,13 +54,13 @@ HDF扩展驱动框架为扩展外设驱动开发，提供稳定统一的外设�
 
 **图2** 非标外设与对应扩展外设驱动应用匹配的时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/zulHaX22QPicpQM7pKkg6A/zh-cn_image_0000002805985878.png?HW-CC-KV=V1&HW-CC-Date=20261215T145736Z&HW-CC-Expire=31536000000&HW-CC-Sign=99955CCAB9D8A1D6D54AF945601DF0CF4B6DFB14022403558CF31BD284D483F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/8b5a5bykQs67rMLiAVHhHA/zh-cn_image_0000002838524251.png?HW-CC-KV=V1&HW-CC-Date=20261218T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBF09A9889AC137231C8AC557440F36DBB09612660748BD2B80864ACDA7A9D8E)
 
 用户使用扩展外设驱动客户端时，扩展外设驱动客户端与扩展外设驱动的绑定流程如图3所示。
 
 **图3** 扩展外设驱动客户端与扩展外设驱动绑定的时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/EcCjagyIRAWf5jgtK0bS7A/zh-cn_image_0000002834465561.png?HW-CC-KV=V1&HW-CC-Date=20261215T145736Z&HW-CC-Expire=31536000000&HW-CC-Sign=452CE5316D66738DEDC965648E6196D62F2EEF889026B5529F136B2560DA0FF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/LqFEn3H5T8KJSuI4Q5jcFw/zh-cn_image_0000002810524350.png?HW-CC-KV=V1&HW-CC-Date=20261218T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDD9523AAA17B5F424A1574AAB18B768CB044B722DB2151F613879EDB27F0890)
 
 ## 约束与限制
 

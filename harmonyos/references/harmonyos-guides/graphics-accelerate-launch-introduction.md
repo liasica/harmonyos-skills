@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: 业务概述
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏启动加速服务 > 秒级启动 > 业务概述
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:59+08:00
+scraped_at: 2026-12-19T07:28:25+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:9e4e0bc662dffce337a6d102349ba9edc23b8e5cdbd285f1e3c684bc1cb12c50
+content_hash: sha256:146700f5543b36a9cdc4b9892163bcedb7ce1eb264c31f9f804775180564a572
 ---
 
 秒级启动是在游戏退出时，开发者先切换场景，系统再自动为该场景制作内存镜像。在该游戏下一次无资源更新冷启动时，可以直接进入内存镜像界面，实现游戏的秒开秒进，无需再经过漫长的加载过程。
@@ -26,10 +26,10 @@ content_hash: sha256:9e4e0bc662dffce337a6d102349ba9edc23b8e5cdbd285f1e3c684bc1cb
 
 * 加载内存镜像
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/PDFis35xQJaRR4rK7bKZdA/zh-cn_image_0000002806146152.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145759Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9E6D592FCFC4CC6DA33DDCF0148C568DD5F472570B40B0F4314DFC381133A8A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/iYCoryZbR2-aCPUG4rUU1w/zh-cn_image_0000002838484621.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232824Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D5A80EB8BB6285DABB9D4A44C6D200858704FE4F122B4670986E8B56124D7B6)
 * 未加载内存镜像
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/Z4GLqmXgSOyg3ZB6hgmBpg/zh-cn_image_0000002834385911.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145759Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0F8358F9F255E1AA8BD1D7C63AD46C31C054F09362BE7B3500D313B97CFFC9F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Z7JoVgkcTyS8NcarR9fX6g/zh-cn_image_0000002810364694.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232824Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C48C76D7FCDFC98E36CDF0E954CAB416BED4A8550F0710FC26BC252132FF18C)
 
 ## 快速上手体验
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-comment-re
 title: 评论回复弹窗
 breadcrumb: 最佳实践 > 行业场景解决方案 > 社交通讯 > 评论回复弹窗
 category: best-practices
-scraped_at: 2026-12-16T17:15:21+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:5216782cabdd123fedd6cad8cd1cd4596cde1cdd364bad4543877e23ed0b425f
+scraped_at: 2026-12-19T07:35:31+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:9cfa43b2fe687ff0281bbb37e4c463c38609b1afda7bbfa72d9606663d93fff8
 ---
 
 ## 概述
@@ -18,7 +18,7 @@ content_hash: sha256:5216782cabdd123fedd6cad8cd1cd4596cde1cdd364bad4543877e23ed0
 
 **图1** 效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/JluZX_n9Q-myZnnbgj4gVw/zh-cn_image_0000002835548205.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=5995EDE7FAB60211EC6A52E30CD80ADD02C4F33D18227A552C9B526F4B6FF7C9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/DedofQVjQn24ywp-na_Mhg/zh-cn_image_0000002839206733.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=829CC5B041E8275A308A26AC5D07ACFFEB728AAB580CBA6887EA8D5F942EB7AF)
 
 为方便阅读，下面表格对本文常出现的模块名称进行说明：
 
@@ -42,9 +42,9 @@ content_hash: sha256:5216782cabdd123fedd6cad8cd1cd4596cde1cdd364bad4543877e23ed0
 
 ### 弹窗组件选型
 
-通过对[自定义弹窗 (CustomDialog)](../harmonyos-references/ts-methods-custom-dialog-box.md)、[bindSheet](../harmonyos-references/ts-universal-attributes-sheet-transition.md#bindsheet)半模态弹窗、Navigation Dialog（即[页面显示类型](../harmonyos-guides/arkts-navigation-navdestination.md#页面显示类型)中的弹窗类型）三种弹窗方案进行尝试，发现自定义弹窗和半模态弹窗有一定规格限制，会产生一些无法避免的问题，最终选用Navigation Dialog（即[页面显示类型](../harmonyos-guides/arkts-navigation-navdestination.md#页面显示类型)中的弹窗类型）方案实现评论模块弹窗。以下对三种方案优劣势进行一个详细的说明。
+通过对[自定义弹窗（CustomDialog）](../harmonyos-references/ts-methods-custom-dialog-box.md)、[bindSheet](../harmonyos-references/ts-universal-attributes-sheet-transition.md#bindsheet)半模态弹窗、Navigation Dialog（即[页面显示类型](../harmonyos-guides/arkts-navigation-navdestination.md#页面显示类型)中的弹窗类型）三种弹窗方案进行尝试，发现自定义弹窗和半模态弹窗有一定规格限制，会产生一些无法避免的问题，最终选用Navigation Dialog（即[页面显示类型](../harmonyos-guides/arkts-navigation-navdestination.md#页面显示类型)中的弹窗类型）方案实现评论模块弹窗。以下对三种方案优劣势进行一个详细的说明。
 
-* [自定义弹窗 (CustomDialog)](../harmonyos-references/ts-methods-custom-dialog-box.md)
+* [自定义弹窗（CustomDialog）](../harmonyos-references/ts-methods-custom-dialog-box.md)
 
   方案优势：
 
@@ -58,7 +58,7 @@ content_hash: sha256:5216782cabdd123fedd6cad8cd1cd4596cde1cdd364bad4543877e23ed0
 
   [openCustomDialog](../harmonyos-references/arkts-apis-uicontext-promptaction.md#opencustomdialog12)与自定义弹窗呈现效果相同，不再赘述。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/oG5JU-KRQru7fRwk4maDJA/zh-cn_image_0000002807108482.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A1F9D3900427DC0868666E656A8E74B695A07834538B1023260CADECA9E6EE0 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/woOdW2xZRNuOOBZcxi7DvA/zh-cn_image_0000002811006828.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=A22B75A87FFF951C1D3612F5278B0B24E5BCCA8FAC917E8B3AA470A471522BA0)
 * [bindSheet](../harmonyos-references/ts-universal-attributes-sheet-transition.md#bindsheet)半模态弹窗
 
   方案优势：
@@ -71,7 +71,7 @@ content_hash: sha256:5216782cabdd123fedd6cad8cd1cd4596cde1cdd364bad4543877e23ed0
   1. 设置高度自适应后，bindSheet内部的Scroll依然生效，在bindSheet内部可滚动。
   2. 设置dragBar为false时，bindSheet依然可以上下拖动，松手后回到原位，但此过程会暴露软键盘下方的表情面板区域。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/NCEa8uVeRhGIw7ZB5iuwUA/zh-cn_image_0000002835388223.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D0656558C2583695A50575C3ED83B5CF95BFA98E65111E069C7B6E210CF0A71 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/IKW7j3THRPuOWXBLKmk2rg/zh-cn_image_0000002839126723.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EFE33E38B993BDAC829C7AFC45DFE2D4DFF1BEC205E3A60E28D125A70509531)
 * Navigation Dialog
 
   方案优势：
@@ -89,17 +89,19 @@ Navigation Dialog（即[页面显示类型](../harmonyos-guides/arkts-navigation
 
 ### 编辑区域组件及方法选型
 
-编辑区域支持输入文字、表情、@好友等内容。目前支持图文混排和文本交互式编辑的组件，[RichEditor](../harmonyos-references/ts-basic-components-richeditor.md)是不二的选择。针对添加表情，可使用[addImageSpan()](../harmonyos-references/ts-basic-components-richeditor.md#addimagespan)方法实现。@好友可使用[addTextSpan()](../harmonyos-references/ts-basic-components-richeditor.md#addtextspan)和[addBuilderSpan()](../harmonyos-references/ts-basic-components-richeditor.md#addbuilderspan11)两种方法实现，通过以下对两种方法的分析对比，最终选择addBuilderSpan()实现@好友功能。
+编辑区域支持输入文字、表情、@好友等内容。目前支持图文混排和文本交互式编辑的组件，[RichEditor](../harmonyos-references/ts-basic-components-richeditor.md)是不二的选择。针对添加表情，可使用[addImageSpan()](../harmonyos-references/ts-basic-components-richeditor.md#addimagespan)方法实现。@好友可使用[addTextSpan()](../harmonyos-references/ts-basic-components-richeditor.md#addtextspan)和[addBuilderSpan()](../harmonyos-references/ts-basic-components-richeditor.md#addbuilderspan11)两种方法实现，通过以下对两种方法的分析对比，最终选择addBuilderSpan实现@好友功能。
 
 **说明** 
 
 为了方便表述，下文对通过addTextSpan、addImageSpan、addBuilderSpan方法添加到编辑区域的内容分别命名为textSpan、imageSpan、builderSpan。
 
 * 使用addTextSpan实现@好友
+
   1. 在textSpan前后通过软键盘输入的文字会自动与之合并成一个textSpan，而@好友具有特殊样式和逻辑，需要对前后文字进行分割，这些细节需要手动处理。
   2. @好友作为一个整体，光标不能在中间点击，删除需要整体删除，使用textSpan需要手动处理这些细节。
   3. 获取编辑区域内容时，可以获取到textSpan中的文字（好友昵称），但是如果想获取到该好友的其他信息，仅用好友昵称去关联显然不是一种可靠的方案。
 * 使用addBuilderSpan实现@好友
+
   1. builderSpan不会和前后文字合并。
   2. builderSpan默认作为一个整体，对光标点击以及删除逻辑不需要另外处理。
   3. 获取编辑区域内容时，无法获取到builderSpan中的内容，需要手动对添加或删除的builderSpan信息进行维护，自己维护的同时自然也能与好友的其他信息进行关联。
@@ -110,7 +112,7 @@ Navigation Dialog（即[页面显示类型](../harmonyos-guides/arkts-navigation
 
 在视频页面点击消息按钮，弹出评论列表页面弹窗。在评论列表页点击写评论按钮，弹出评论模块弹窗。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/_a_mILxKQmeqN8j_U6lokA/zh-cn_image_0000002806948564.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=1068CA0441A6BF2BD38EC0F2554287EFC72C6EDD9941AE60C8BADDD3365D6ED8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/15395X_AQKiMyVJJSY-8TQ/zh-cn_image_0000002811166814.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C5207F5DB84AAD60D9FE42E7DF71DAA20EC311EF5A76A059BC4D0A83D5FFA07)
 
 基于Navigation的弹窗方案，Navigation的mode属性需要设置为NavigationMode.Stack。弹窗需要全屏显示，Navigation则需要添加在最外层组件上。
 
@@ -172,7 +174,7 @@ export struct NavigationDialog {
 
 点击编辑区域表情按钮，软键盘切换为表情面板，表情按钮图标变成键盘图标。再次点击，表情面板切换回软键盘，按钮图标由键盘变回表情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/3OW5fuTQQ02vTgTl1z_Jhg/zh-cn_image_0000002835388227.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=21F12426109EC890FAAD45E560E39C5BEB04B2B059E3B2FAF11BF80ED5423E49 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/FBt8eweBQ5uwKUQp7tr1Sg/zh-cn_image_0000002839206735.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=76EE2C4DE762B4CF66F33632E3BAE6F1C5755DBF643445670B2DE060C591CCD7)
 
 本文选择自定义键盘来控制软键盘和表情面板的切换。通过设置[customKeyboard()](../harmonyos-references/ts-basic-components-richeditor.md#customkeyboard)为表情面板组件的构建函数EmojiKeyboard，来展示表情面板，设置该属性为undefined，则展示默认软键盘。通过这种方式在软键盘与表情面板切换时也无需手动进行richEditor焦点的处理。
 
@@ -185,7 +187,7 @@ RichEditor({ controller: this.richEditorController })
 
 为保证切换软键盘和表情面板时，评论模块整体高度不发生改变，则需要获取软键盘高度对表情面板高度进行计算和手动设置。有可能软键盘高度被手动更改，所以需要通过[on('keyboardHeightChange')](../harmonyos-references/arkts-apis-window-window.md#onkeyboardheightchange7)事件对软键盘高度进行监听，当高度大于0时，更新记录软键盘高度的状态变量。注意在组件销毁前取消对应的监听事件。
 
-```screen
+```typescript
 aboutToAppear(): void {
   window.getLastWindow(this.getUIContext().getHostContext()).then(win => {
     this.addKeyboardHeightListener(win);
@@ -288,7 +290,7 @@ EmojiKeyboard() {
 
   在软键盘上方常用表情列表点击表情图片，或者切换到表情面板点击表情图片，会在编辑区域光标后方添加对应的表情内容。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/Yj15vktzSX-Ou4Y9SxG6WQ/zh-cn_image_0000002835548207.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=423493664A67A696E6A8E776E9EEEC8DEA5F92F8EAECF3A314BA616DCB65DC22 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/KiJr3nqiSRWf1w798kR33Q/zh-cn_image_0000002811006830.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EBB0EC2708CBBDCA3B677756D0533CB6F70CDD497BFC75651EA8F31C3A4DECA)
 
   在表情面板或常用表情列表中点击表情时可通过[addImageSpan()](../harmonyos-references/ts-basic-components-richeditor.md#addimagespan)在编辑区域进行添加图片表情，注意需要设置offset属性为当前光标位置，当前光标的位置可通过[getCaretOffset()](../harmonyos-references/ts-basic-components-richeditor.md#getcaretoffset10)获取。这样使得表情在当前光标后添加，否则默认在内容的最后方添加，后文类似的添加操作都遵循此规则。
 
@@ -302,12 +304,11 @@ EmojiKeyboard() {
     // ...
   }
   ```
-
 * @好友
 
   点击编辑区域@按钮，或在软键盘输入@符号，会展示好友列表。点击好友列表中好友头像，会在编辑区域添加@好友内容。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/xMCICWMlSeK_uGOFhLO5fw/zh-cn_image_0000002835548209.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=F452A9077CE0E8C526C5FE6BED7FAC1D441140BF164AD98A175FFD569C825E94 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/KnCSU_ZQSLOgHMLsjc18CA/zh-cn_image_0000002839126725.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=A899FDFD0AEB87EB61C62DCEA128300606FDC36206718188492175BED5D8D443)
 
   点击@按钮时，通过[addTextSpan()](../harmonyos-references/ts-basic-components-richeditor.md#addtextspan)添加@符号，并显示好友列表。同时需要监听[aboutToIMEInput()](../harmonyos-references/ts-basic-components-richeditor.md#abouttoimeinput)事件 ，该事件在输入内容前触发回调，在回调中获取要输入的内容，如果输入的内容为@，则相当于点击了@按钮的效果，这样统一了点击@按钮和键盘输入@的逻辑，方便后续一些细节的处理。
 
@@ -346,12 +347,11 @@ EmojiKeyboard() {
       .textOverflow({ overflow: TextOverflow.Ellipsis })
   }
   ```
-
 * 删除内容
 
   点击软键盘删除按钮，如果要编辑区域光标前删除的内容是builderSpan（@好友）且没有被选中，则进行选中，否则直接删除光标前的内容。选中内容会作为整体删除。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/DAngBBpcToSTF-IBxWCF7A/zh-cn_image_0000002807108478.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=0906C59A7AC0B0E75A7AC95478DEFAF6ED83DDCF5C2337065F44642F98BE2A38 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/GQIyJ7wRQUuW4cfB858y6Q/zh-cn_image_0000002811166816.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9EE072EBE07C01232D43AA9C4A2BED0DC82D1CBF3685C02F1944DDC91B014FE)
 
   监听[aboutToDelete()](../harmonyos-references/ts-basic-components-richeditor.md#abouttodelete)事件，可通过回调中返回false阻止编辑区域默认的删除行为。在第一次删除builderSpan（@好友）的时候，先使用[setSelection()](../harmonyos-references/ts-basic-components-richeditor.md#setselection11)对整体进行选中，再次点击删除键时选中内容在RichEditor中会默认被整体删除。
 
@@ -371,12 +371,11 @@ EmojiKeyboard() {
     return true;
   }
   ```
-
 * 内容获取与展示
 
   在编辑区域输入文字、表情、@好友内容，点击发送按钮，获取编辑区域内容，并弹窗展示内容以及@好友中好友的相关信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/61SujV4LSJukX0mpNGcCSQ/zh-cn_image_0000002806948566.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B13B5B60E01C7B5F1335E9CA6BF5B55DD5068FBC14D91ABF5D63F972B732EC5 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/RuvCrcHdToiUM0hgyAWKtQ/zh-cn_image_0000002839206737.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=B95F5C4A44FECF1A32E8B152D6BF82EE9A81BA943E8B529446DF2DFBF1F38FA9)
 
   可以通过[getSpans()](../harmonyos-references/ts-basic-components-richeditor.md#getspans)来获取编辑区域所有的内容，获取到的内容在getSpans方法的返回值中表现为[RichEditorTextSpanResult](../harmonyos-references/ts-basic-components-richeditor.md#richeditortextspanresult)和[RichEditorImageSpanResult](../harmonyos-references/ts-basic-components-richeditor.md#richeditorimagespanresult)两种类型。上文中提到过文字、图片表情、@好友三种内容与这两种类型的对应关系如下表：
 

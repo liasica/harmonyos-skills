@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-rich-text-
 title: 实现富文本编辑器
 breadcrumb: 最佳实践 > 行业场景解决方案 > 社交通讯 > 实现富文本编辑器
 category: best-practices
-scraped_at: 2026-12-16T17:15:21+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:244d9d6b0423458c4ef018425b967884e5b5b444cd90b341b0712d87d21352a0
+scraped_at: 2026-12-19T07:35:31+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:e8ac8960cd5b1e51ca7e16ac389c8b9113e7d62432799cf8f79694ec0f1beca6
 ---
 
 ## 概述
@@ -14,19 +14,21 @@ content_hash: sha256:244d9d6b0423458c4ef018425b967884e5b5b444cd90b341b0712d87d21
 
 本文旨在探讨如何使用[RichEditor](../harmonyos-references/ts-basic-components-richeditor.md)组件，在内容发布场景中实现自定义表情、@好友、添加话题等功能，并提供示例代码详细拆解细节逻辑，如@好友如何被视为一个整体，编辑器中内容如何获取并归一化处理等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/6NMpPQTNQda-YcuhbaJ-yw/zh-cn_image_0000002835546969.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=54AB9FC01B23162EA601405D69686C020555146B5593E5037AE3972E13881938 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/qqwEwi7aT_im6BVokPSOrg/zh-cn_image_0000002811006834.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E20E9E93D969D76DDE0C107A4FA31F905D5756E3D98D5BF9201715A6B839779)
 
 ## 实现原理
 
 ### RichEditor组件内容管理方式选型
 
-[RichEditor](../harmonyos-references/ts-basic-components-richeditor.md)组件提供两套内容管理接口，方式一使用RichEditor(options: [RichEditorStyledStringOptions](../harmonyos-references/ts-basic-components-richeditor.md#richeditorstyledstringoptions12))接口创建基于[属性字符串（StyledString/MutableStyledString）](../harmonyos-guides/arkts-styled-string.md)进行内容管理的组件，方式二使用RichEditor(value: [RichEditorOptions](../harmonyos-references/ts-basic-components-richeditor.md#richeditoroptions))接口创建基于Span进行内容管理的组件。在本文内容发布场景中需要频繁进行输入文字、添加表情、@好友、删除等操作，且无需复杂的样式操作，选择使用方式二基于Span进行内容管理更为合适。
+[RichEditor](../harmonyos-references/ts-basic-components-richeditor.md)组件提供两套内容管理接口，方式一使用RichEditor(options: [RichEditorStyledStringOptions)](../doccenter-references/api/ts-basic-components-richeditor.md#richeditorstyledstringoptions12)接口创建基于[属性字符串（StyledString/MutableStyledString）](../harmonyos-guides/arkts-styled-string.md)进行内容管理的组件，方式二使用RichEditor(value: [RichEditorOptions](../harmonyos-references/ts-basic-components-richeditor.md#richeditoroptions))接口创建基于Span进行内容管理的组件。在本文内容发布场景中需要频繁进行输入文字、添加表情、@好友、删除等操作，且无需复杂的样式操作，选择使用方式二基于Span进行内容管理更为合适。
 
 * 方式一：基于属性字符串管理
+
   + 进行内容样式更新，更加灵活便捷。
   + 序列化困难，需手动提取属性存储，增加持久化逻辑复杂度。
   + 动态内容维护成本高，不适合频繁增删操作。
 * 方式二：基于Span管理
+
   + 使用便捷，通过直接操作独立的Span来动态构建和修改内容。
   + 支持增量式操作，适合需要频繁交互、动态修改（如插入表情、@好友）的场景。
 
@@ -38,7 +40,7 @@ content_hash: sha256:244d9d6b0423458c4ef018425b967884e5b5b444cd90b341b0712d87d21
 * 添加自定义表情图片可使用[addImageSpan()](../harmonyos-references/ts-basic-components-richeditor.md#addimagespan)方法实现。
 * @好友可使用[addTextSpan()](../harmonyos-references/ts-basic-components-richeditor.md#addtextspan)和[addBuilderSpan()](../harmonyos-references/ts-basic-components-richeditor.md#addbuilderspan11)两种方法实现。
 
-  通过如下对比分析可知，使用addBuilderSpan()方法实现更为便捷，但是无法规避折行问题，具体实现可参考[编辑区功能](bpta-comment-reply-pop-up-window.md#section1318482323916)。本文使用addTextSpan()方法实现，提供@好友等自定义内容需要折行显示的开发指导。
+  通过如下对比分析可知，使用addBuilderSpan()方法实现更为便捷，但是无法规避折行问题，具体实现可参考[编辑区功能](bpta-comment-reply-pop-up-window.md#编辑区功能)。本文使用addTextSpan()方法实现，提供@好友等自定义内容需要折行显示的开发指导。
 
   |  | 使用addBuilderSpan()方法 | 使用addTextSpan()方法 |
   | --- | --- | --- |
@@ -88,7 +90,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 点击下方表情按钮，系统键盘切换为表情面板。点击表情图标，会在编辑区域光标后方添加对应的表情内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/tcs2xWlXQYKfsmnsABg4nQ/zh-cn_image_0000002806947336.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DB2263FC3E6EF95280F8A707497BF8508912DA42FC092FC2612207A167E91B2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/g49KkF4aS3KFiLlV50m5bg/zh-cn_image_0000002839126729.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ADB83E8C5E65AE502C3919872D791AD29DDC928696C61B4F4104E05B23C24AC)
 
 ### 开发步骤
 
@@ -136,7 +138,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 添加话题、标题与@好友逻辑一致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/tcW6e68oQi2zyvLlHfXTzw/zh-cn_image_0000002807107254.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE396F385CCBB225B1E575D40FE0B3864C87F14EC7AD086C1843C1FA9B2A09DE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/c5ByCWNPTdqsmDBkjrnwuQ/zh-cn_image_0000002839126725.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FBB275E38A5EF709AAFADE18D6A9D449873AD0BFAC8909AF7CE1BF77D7BD4F3)
 
 ### 开发步骤
 
@@ -178,7 +180,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
    在RichEditor组件[onReady()](../harmonyos-references/ts-basic-components-richeditor.md#onready)事件回调函数中，为键盘输入内容设置默认样式，这样就能与@好友等自定义textSpan内容隔离开。
 
-   ```screen
+   ```typescript
    RichEditor({
      controller: this.richEditorController
    })
@@ -223,7 +225,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
      return true;
    }
    ```
-2. 后续步骤与[点击工具栏@图标跳转好友列表](bpta-rich-text-editor.md#li4151245711)方式的开发步骤中的1、2、3步一致。
+2. 后续步骤与[@好友](bpta-rich-text-editor.md#好友)开发步骤小节，点击工具栏@图标跳转好友列表方式的开发步骤中的1、2、3步一致。
 
 ## 处理光标位置
 
@@ -231,13 +233,13 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 光标不可落入@好友文本的内部。当用户点击或选中@好友这种自定义内容时，光标应自动跳转到内容的开始或结束位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/LaYqmJDAQE6i1j0Q7hDuuQ/zh-cn_image_0000002835386999.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA119C48090CB849152CCBFD91C3B2576FA52030739EEB548AC1871A1FB57764 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/7bvheifyS22gVl0OHXA51g/zh-cn_image_0000002811166820.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B2FE5416C12B027A7D1B2BE9452801609B9FA01D07FB70C9664E833EA652C6F)
 
 ### 开发步骤
 
 1. 判断当前光标位置是否在自定义内容的textSpan中间，是则根据就近原则返回textSpan的起始位置或结束位置，否则返回当前光标位置。
 
-   ```screen
+   ```typescript
    snapCaretToTextSpanBoundary(caretOffset: number, type?: 'start' | 'end') {
      const textSpan = this.textSpans.find(textSpan => {
        return caretOffset > textSpan.spanRange[0] && caretOffset < textSpan.spanRange[1];
@@ -253,7 +255,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
    ```
 2. 当用户点击@好友内容时，在[onSelectionChange()](../harmonyos-references/ts-basic-components-richeditor.md#onselectionchange12)事件的回调函数中重新计算并使用[setCaretOffset()](../harmonyos-references/ts-basic-components-richeditor.md#setcaretoffset10)设置光标位置。
 
-   ```screen
+   ```typescript
    onSelectionChange: (range: RichEditorRange) => void = range => {
      // When start and end values are the same, it indicates a cursor position change triggered by a click, with no selected area.
      if (range.start === range.end) {
@@ -263,12 +265,13 @@ updateTextSpans(insertOffset: number, insertLength: number) {
    }
    ```
 3. 当选中内容发生变化时，在[onSelect()](../harmonyos-references/ts-basic-components-richeditor.md#onselect)事件的回调函数中获取选中内容的起始位置和结束位置。
+
    * 当它们处于同一个自定义内容的textSpan中间时，更新两个光标的位置到该textSpan的起始位置和结束位置。
    * 否则，更新两个光标的位置到各自就近的textSpan边缘。
 
    最后通过setSelection()方法设置计算后的选中区域。
 
-   ```screen
+   ```typescript
    public onSelect: (selection: RichEditorSelection) => void = richEditorSelection => {
      const caretStart = richEditorSelection.selection[0];
      const caretEnd = richEditorSelection.selection[1];
@@ -297,7 +300,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 点击软键盘删除按钮，光标前待删除的是@好友等自定义内容时，则作为整体删除。其余内容删除时无需额外处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/YnLuP824R3SCGMMxzLl8Bw/zh-cn_image_0000002806947338.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=381D31E8806FAD3B435B960459F09D05E84C054E6516D3A8ABF67AEE8E5465ED "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/tj6fQWyRQQ6cxSlqX5qJDA/zh-cn_image_0000002811166816.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=732A5D36E969D2DD1D8186BD2F008D923DCEB0639F55011A6A6C79868C4C6E38)
 
 ### 开发步骤
 
@@ -306,7 +309,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 3. 使用[deleteSpans()](../harmonyos-references/ts-basic-components-richeditor.md#deletespans)方法删除编辑区域中的内容。
 4. 更新自行维护的textSpans数据，删除起始位置和结束位置中间所有的textSpan数据，并更新在删除内容后所有的自定义textSpan的位置信息。
 
-```screen
+```typescript
 aboutToDelete: (value: RichEditorDeleteValue) => boolean = deleteValue => {
   // when enables pinyin preview on the screen,each input triggers the aboutToDelete Event.
   // in this case,the default deletion logic is directly applied.
@@ -351,9 +354,9 @@ aboutToDelete: (value: RichEditorDeleteValue) => boolean = deleteValue => {
      data?: ESObject;
    }
    ```
-2. RichEditor组件提供[getSpans()](../harmonyos-references/ts-basic-components-richeditor.md#getspans)方法来获取内容，但是例如@好友中一些结构化信息仍需要根据位置信息去手动维护的textSpans数组（参考[维护输入内容](bpta-rich-text-editor.md#section153701489425)）中去查找。最后将[getSpans()](../harmonyos-references/ts-basic-components-richeditor.md#getspans)方法获取的[RichEditorTextSpanResult](../harmonyos-references/ts-basic-components-richeditor.md#richeditortextspanresult)和[RichEditorImageSpanResult](../harmonyos-references/ts-basic-components-richeditor.md#richeditorimagespanresult)转换成CustomSpan。
+2. RichEditor组件提供[getSpans()](../harmonyos-references/ts-basic-components-richeditor.md#getspans)方法来获取内容，但是例如@好友中一些结构化信息仍需要根据位置信息去手动维护的textSpans数组（参考[维护输入内容](bpta-rich-text-editor.md#维护输入内容)）中去查找。最后将[getSpans()](../harmonyos-references/ts-basic-components-richeditor.md#getspans)方法获取的[RichEditorTextSpanResult](../harmonyos-references/ts-basic-components-richeditor.md#richeditortextspanresult)和[RichEditorImageSpanResult](../harmonyos-references/ts-basic-components-richeditor.md#richeditorimagespanresult)转换成CustomSpan。
 
-   ```screen
+   ```typescript
    getData(): CustomSpan[] {
      const customSpans = this.richEditorController.getSpans().map(span => {
        const textSpan = span as RichEditorTextSpanResult;
@@ -380,7 +383,7 @@ aboutToDelete: (value: RichEditorDeleteValue) => boolean = deleteValue => {
    ```
 3. 图中内容通过getData()方法生成的数据序列化后的数据如下，如何与服务端交互或使用这些数据，根据业务需求调整即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/k7zxW-pUQPC4EQnPGSqWLA/zh-cn_image_0000002835546973.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=44D659C75883124C652FD5F53D6EFC40B988337B8020432B261C3DC60BB0F2A4 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/XX671ax7SdG1TQ9FvSAhpQ/zh-cn_image_0000002839206741.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3C68856BE09DC196FD573A3ACAF394A7C2772DD4913935CA7A6B41473251894)
 
    ```json
    [{
@@ -412,11 +415,11 @@ aboutToDelete: (value: RichEditorDeleteValue) => boolean = deleteValue => {
 
 ### 使用addBuilderSpan自定义内容时，折行显示与光标异常
 
-对折行显示有硬性需求可使用addTextSpan()方式实现。参考[添加不同类型内容的方式选型](bpta-rich-text-editor.md#section0845456185414)。
+对折行显示有硬性需求可使用addTextSpan()方式实现。参考[添加不同类型内容的方式选型](bpta-rich-text-editor.md#添加不同类型内容的方式选型)。
 
 ### 发布内容时如何处理富文本数据
 
-通过维护自定义textSpan数据的方式实现。参考[获取内容](bpta-rich-text-editor.md#section13583102185219)。
+通过维护自定义textSpan数据的方式实现。参考[获取内容](bpta-rich-text-editor.md#获取内容)。
 
 ### 如何自定义选择菜单
 

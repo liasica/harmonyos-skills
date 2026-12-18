@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-memory-opt
 title: 应用内存占用优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 资源与存储优化 > 应用内存占用优化
 category: best-practices
-scraped_at: 2026-12-16T17:15:23+08:00
+scraped_at: 2026-12-19T07:35:34+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:147d164bf5c6a3d8976946d9626653883ce5c18ddffc29589bfd1bde4a734d17
+content_hash: sha256:18727b5db6d317e79f20ba4109a37fcd87b460e37bdbdd03f9f3d9641437bdcd
 ---
 
 ## 概述
@@ -62,7 +62,7 @@ LRUCache通过LinkedHashMap来实现LRU。LinkedHashMap继承于HashMap，HashMa
 
 **图1** LRUCache的LinkedHashMap数据结构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/dMi-Vv3tRIGt4bm2frSh2w/zh-cn_image_0000002835942527.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADB8E09F1D9FAD92AFB4389C8DF9F791D1BC233E3CC5046AD039E26DC497F41B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/kUfaNqemQquTCh4fBoTvbg/zh-cn_image_0000002838671329.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=388C759DA1C6C6D3591E335D00D78A66F7AF05B6929659F325B7773CA95E4ED1)
 
 LruCache中将LinkedHashMap的顺序设置为LRU顺序，链表头部的对象为近期最少用到的对象。常用的方法及其说明如下所示：
 
@@ -406,13 +406,13 @@ struct Index {
 
 **图2** Purgeable内存访问流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/fcgX34uDTf-UuDBsWhtxZg/zh-cn_image_0000002807502534.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=96615054A512897CD3A0876C640E9759ABF8A864467DDFBD0D8C1155910880E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Y5Ppw8V8R8KSwK8sXei_Sw/zh-cn_image_0000002838551319.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F327867EBA395A3857812425BC495BEB8812173A2A76A2EDBBB5C5C194CC28A)
 
 Purgeable内存回收流程图如下所示。当引用计数为0时，丢弃Purgeable内存中的数据，并标记为已回收。
 
 **图3** Purgeable内存回收流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/arVTGEGhTXCcr8asKo_Wjg/zh-cn_image_0000002807782526.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB034D4DE3AB5AC199BAEFF2F40CEFB1F5E822396401104218C2561FDC28F900)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/5RQr18PrSUicMFNQ2UGznA/zh-cn_image_0000002810551394.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A6201E982E788A51688B9B1C5F961AC2A6D2FC129801BC7E6FC99E64BFFED1F)
 
 ### 参考案例
 
@@ -524,7 +524,7 @@ extern "C" __attribute__((constructor)) void RegisterEntryModule(void)
 
 一张全屏的图片，不同分辨率的内存占用大小如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/4rYhchSwQM2gGYM-f8WZCA/zh-cn_image_0000002835662527.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=16B031D45984BDA4EAA5700AACE6B8AA174B885422B0850FD377B435741F1D72)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/5Oa_YfQYSaqG1XC-amwZiQ/zh-cn_image_0000002810551392.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBC8A5632F35A21F811B4E808DB38C47EDC6FF1C87BF3CBE6B1D2731FD8E31E1)
 
 由上图可以看出，对于页面多、图片多、效果丰富的资源密集型应用，内存容易达到较高水平。当应用的内存占用超过系统设定的阈值（例如4GB，不同系统的阈值可能不同）时，系统可能会认为应用存在严重的内存问题，并可能强制终止该应用进程，以保证设备系统的稳定性和性能。为了避免应用被系统终止，开发者可以考虑以下两点：
 
@@ -549,7 +549,7 @@ Column() {
 
 组件实际需要的尺寸为500\*500，所需内存约为1M。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/puYITgEHQSCFgLqihPkL_A/zh-cn_image_0000002835942529.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=14F2512B85BB28E5317D983C7657CF787B7E741ABF74E6D4C403E8AA92B42DB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/BhaTz1lfSgCpWWmtaGIYHg/zh-cn_image_0000002810391388.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=984797BF669FD23118CD8F6A14EFA76CB104FBA7C1A82316363FD12A75ED71B0)
 
 当图片尺寸超过控件显示区域时，图片会被裁剪或缩放。频繁的裁剪和缩放不仅会降低视图效果，还会浪费内存，增加功耗。为了节省内存，开发者可以手动调整源文件的尺寸，使其与组件大小一致。这样可以避免不必要的内存浪费，并提高应用程序的性能和效率。开发者可以使用图像处理工具来调整图像尺寸，进一步节省内存空间。
 

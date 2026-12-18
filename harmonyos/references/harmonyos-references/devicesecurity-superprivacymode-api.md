@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesec
 title: SuperPrivacyMode（超级隐私模式）
 breadcrumb: API参考 > 系统 > 安全 > Device Security Kit（设备安全服务） > ArkTS API > SuperPrivacyMode（超级隐私模式）
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:09+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:c640b18f17e8766013be2c5812adefb16a208678a9c4bcb1128ce8248ef28842
+scraped_at: 2026-12-19T07:32:11+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d1357268af80a69fc709699ccbaa3f236efa34c20198dece79ea09dba82cf82c
 ---
 
 本模块提供超级隐私模式相关接口，应用可根据当前的超级隐私模式的状态进行相应业务处理。
@@ -389,7 +389,7 @@ offSuperPrivacyModeOrPolicyChange(callback?: Callback<SuperPrivacyPolicyInfo>): 
 | --- | --- |
 | 1006200001 | General error. |
 | 1006200002 | Internal error. |
-| 1006200005 | Super Privacy is not supported by the device. |
+| 1006200005 | Not support super privacy. |
 
 **示例：**
 

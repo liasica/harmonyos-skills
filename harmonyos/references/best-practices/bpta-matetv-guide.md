@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-matetv-gui
 title: 智慧屏应用开发
 breadcrumb: 最佳实践 > 多设备体验进阶 > 智慧屏 > 智慧屏应用开发
 category: best-practices
-scraped_at: 2026-12-16T17:15:20+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:6a0a80bdc52ea65acf0a20bfc0dd5ae5d0a878d995745106786aea954b86e81f
+scraped_at: 2026-12-19T07:35:29+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6a8113cf980cdf7f61dd0d216004a31070370ca4b30875be9adfd2a8e244c158
 ---
 
 华为智慧屏作为家居场景下的核心设备，致力于为家庭用户带来更加智慧、沉浸、无缝的娱乐体验，是HarmonyOS 1+8设备全场景一体化体验中不可或缺的部分。具有以下突出特点：
@@ -29,25 +29,23 @@ content_hash: sha256:6a0a80bdc52ea65acf0a20bfc0dd5ae5d0a878d995745106786aea954b8
 
 ### 屏幕规格信息
 
-Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横屏，以下是智慧屏的硬件参数。
+Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横屏，以下是智慧屏的硬件参数：
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | 屏幕旋转角度(rotation) | 0(0度) | 1(90度) | 2(180度) | 3(270度) |
+| --- | --- | --- | --- | --- |
 | 示意图 |  | 不支持 | 不支持 | 不支持 |
 | 屏幕方向([Orientation](../harmonyos-references/js-apis-display.md#orientation10)) | 横屏LANDSCAPE | 不支持 | 不支持 | 不支持 |
 | 屏幕ID | 0 | 不支持 | 不支持 | 不支持 |
 | 分辨率(vp)(向下取整) | 1280\*720 | 不支持 | 不支持 | 不支持 |
-| 分辨率(px**)(宽\*高**) | 3840\*2160 | 不支持 | 不支持 | 不支持 |
+| 分辨率(px)(宽\*高) | 3840\*2160 | 不支持 | 不支持 | 不支持 |
 | 横纵断点 | 横向断点lg，纵向断点sm | 不支持 | 不支持 | 不支持 |
 
 ### 相机硬件信息
 
-相机有默认的[相机镜头安装角度](../harmonyos-guides/camera-rotation-term.md#相机镜头安装角度)，在使用时需要考虑镜头角度和设备的旋转角度，具体定义可参考[预览旋转角度](../harmonyos-guides/camera-rotation-term.md#预览旋转角度)。智慧屏配备一枚摄像头，镜头固定于屏幕顶部，不支持旋转，相机镜头角度为0°，屏幕旋转角度也为0°，因此拍摄预览流旋转角度=相机镜头角度+屏幕旋转角度，结果为0°。智慧屏镜头角度以及需要设置的预览流旋转角度如下。
+相机有默认的[相机镜头安装角度](../harmonyos-guides/camera-rotation-term.md#相机镜头安装角度)，在使用时需要考虑镜头角度和设备的旋转角度，具体定义可参考[预览旋转角度](../harmonyos-guides/camera-rotation-term.md#预览旋转角度)。智慧屏配备一枚摄像头，镜头固定于屏幕顶部，不支持旋转，相机镜头角度为0°，屏幕旋转角度也为0°，因此拍摄预览流旋转角度=相机镜头角度+屏幕旋转角度，结果为0°。智慧屏镜头角度以及需要设置的预览流旋转角度如下：
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | 屏幕旋转角度(rotation) | 0(0度) | 1(90度) | 2(180度) | 3(270度) |
+| --- | --- | --- | --- | --- |
 | 示意图 |  | 不支持 | 不支持 | 不支持 |
 | 后置相机镜头角度 | 0度 | 不支持 | 不支持 | 不支持 |
 | 后置相机拍摄预览流旋转角度 | 0度 | 不支持 | 不支持 | 不支持 |
@@ -65,7 +63,7 @@ Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横�
 
 采用光标指向交互时，使用的是灵犀指向遥控器，相比传统的焦点导航遥控器，点选方式更加轻松自如。操控方式如同激光笔，可精准指向并选中目标，无需逐级切换图标，所指即所得，高效便捷、操控流畅。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/JOyrNcNAT9OpoSBJngCFXg/zh-cn_image_0000002835547501.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=72F11C0D2E3290073AB240240DFA15924690C94932321EDDD441163A88B91B50 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ZXnesSCSRLyiyhstOzG6-Q/zh-cn_image_0000002838651093.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=6956CE99A7BD3B93141A1ED00C92415B7D1B6862BD8FEA8DB1759256BA086B6F)
 
 以下是对灵犀指向遥控按键的说明：
 
@@ -83,11 +81,11 @@ Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横�
 
 | **事件** | **方法** | **说明** |
 | --- | --- | --- |
-| 悬浮 | [onHover](../harmonyos-references/ts-universal-events-hover.md#onhover) | 当光标指向组件时触发。 |
-| 点击 | [onClick](../harmonyos-references/ts-universal-events-click.md#onclick12) | 当用户按下确认键时触发。 |
-| 长按 | [LongPressGesture](../harmonyos-references/ts-basic-gestures-longpressgesture.md#longpressgesture15) | 当用户在屏幕上长按时间超过500毫秒时触发，支持最少1个手指触发。 |
+| 悬浮 | [onHover()](../harmonyos-references/ts-universal-events-hover.md#onhover) | 当光标指向组件时触发。 |
+| 点击 | [onClick()](../harmonyos-references/ts-universal-events-click.md#onclick12) | 当用户按下确认键时触发。 |
+| 长按 | [LongPressGesture()](../harmonyos-references/ts-basic-gestures-longpressgesture.md#longpressgesture15) | 当用户在屏幕上长按时间超过500毫秒时触发，支持最少1个手指触发。 |
 | 拖拽 | [拖拽控制](../harmonyos-references/ts-universal-attributes-drag-drop.md) | 当在组件上长按并开始移动后触发，用于响应拖拽交互行为。 |
-| 滑动 | [PanGesture](../harmonyos-references/ts-basic-gestures-pangesture.md#pangesture15) | 当滑动的最小距离达到设定的最小值时触发，触摸区滑动和方向键均可触发该手势事件。 |
+| 滑动 | [PanGesture()](../harmonyos-references/ts-basic-gestures-pangesture.md#pangesture15) | 当滑动的最小距离达到设定的最小值时触发，触摸区滑动和方向键均可触发该手势事件。 |
 
 Mate TV交互默认使用遥控器进行控制，应用可通过[按键事件](../harmonyos-references-V5/ts-universal-events-key-V5.md)监听遥控器按键实现相应的功能响应，下列按键键值[KeyCode](../harmonyos-references-V5/js-apis-keycode-V5.md#keycode)为灵犀指向遥控特别定义的功能键值，用于实现特定交互操作。
 
@@ -100,23 +98,23 @@ Mate TV交互默认使用遥控器进行控制，应用可通过[按键事件](.
 **说明** 
 
 * 灵犀指向遥控上的电源键、Home键、OK键、返回键、语音键均具备默认功能，不响应onKeyEvent事件，例如：电源键默认功能为关机或熄屏；Home键默认功能为短按返回Home页，长按进入任务中心。
-* 灵犀指向遥控的上下左右按键，响应[PanGesture](../harmonyos-references/ts-basic-gestures-pangesture.md)事件，暂不支持自定义响应。更多灵犀指向遥控的交互说明可参考多设备交互[手势事件](bpta-multi-interaction.md#section182814229423)。
+* 灵犀指向遥控的上下左右按键，响应[PanGesture](../harmonyos-references/ts-basic-gestures-pangesture.md)事件，暂不支持自定义响应。更多灵犀指向遥控的交互说明可参考多设备交互[手势事件](bpta-multi-interaction.md#手势事件)。
 
 ### 应用接续
 
 应用接续是指应用可通过[应用接续概述](bpta-continue-cast.md)能力，从其他设备接续到智慧屏继续运行，实现跨设备任务延续，保障用户操作连贯、体验无缝衔接。例如，用户在手机上观看视频时，可将其接续至智慧屏，同步播放进度，实现不间断的观影体验。
 
-应用接续的核心机制，是将应用当前的完整任务（涵盖页面路由、控件状态及业务数据等）无缝迁移至目标设备，从而保障用户体验的连续性。具体的开发指导可参考应用接续数据迁移的[开发步骤](bpta-continue-data.md#section58703554417)章节。
+应用接续的核心机制，是将应用当前的完整任务（涵盖页面路由、控件状态及业务数据等）无缝迁移至目标设备，从而保障用户体验的连续性。具体的开发指导可参考应用接续数据迁移的[开发步骤](bpta-continue-data.md#开发步骤)章节。
 
 **说明** 
 
-同一应用在不同设备类型上可能使用不同的BundleName，若需支持应用接续，需进行额外配置以确保接续正常。详情可参考[支持同应用不同BundleName的Ability跨端迁移（适用于同一开发者）](bpta-continue-cast.md#section1610864011610)。
+同一应用在不同设备类型上可能使用不同的BundleName，若需支持应用接续，需进行额外配置以确保接续正常。详情可参考[支持同应用不同BundleName的Ability跨端迁移（适用于同一开发者）](bpta-continue-cast.md#支持同应用不同bundlename的ability跨端迁移适用于同一开发者)。
 
 ### 未成年人模式适配
 
 未成年人模式[概述](../harmonyos-guides/account-overview-minorsprotection.md)旨在协同应用与系统能力，构建安全、健康的网络环境，加强对未成年人的网络保护。智慧屏作为家庭场景中的核心设备，面向全家人共享使用，其应用生态中涵盖大量儿童教育类应用，尤其需要加强对未成年用户的使用监管与内容过滤。
 
-智慧屏上的应用通过接入Account Kit提供的[@hms.core.account.minorsProtection (华为账号未成年人模式)](../harmonyos-references/account-api-minorsprotection.md)与系统联动，可快速实现自动切换未成年人模式状态，简化了家长用户的设置步骤，为未成年人提供安全、健康的网络环境。主要包含以下几种场景：
+智慧屏上的应用通过接入Account Kit提供的[@hms.core.account.minorsProtection（华为账号未成年人模式）](../harmonyos-references/account-api-minorsprotection.md)与系统联动，可快速实现自动切换未成年人模式状态，简化了家长用户的设置步骤，为未成年人提供安全、健康的网络环境。主要包含以下几种场景：
 
 * 应用与系统联动切换未成年人模式：应用实时获取系统未成年人模式的开启状态，并确保应用内的未成年人模式状态与系统状态保持一致。
 * 应用内开启未成年人模式：调用系统未成年人模式的开启接口[leadToTurnOnMinorsMode()](../harmonyos-references/account-api-minorsprotection.md#leadtoturnonminorsmode)，拉起系统未成年人模式开启流程。
@@ -130,14 +128,14 @@ Mate TV交互默认使用遥控器进行控制，应用可通过[按键事件](.
 
 用户通过蓝牙外接鼠标和键盘进行操作时，应用应针对键鼠输入特性进行针对性适配，以提升操作效率与交互体验：
 
-* 鼠标交互：建议为可交互UI组件（如按钮、菜单、列表项等）适配悬浮态视觉反馈（如颜色变化、阴影、缩放等），增强操作可感知性。开发方案请参考[交互归一](bpta-multi-interaction.md#section088812013815)的悬浮场景。鼠标常用的点击、长按等交互事件已实现交互归一，开发指导可参考[交互归一](bpta-multi-interaction.md#section088812013815)。
-* 键盘操作：建议支持常用快捷键（如Enter确认、Esc返回、方向键导航等），提升文本输入与页面浏览效率。开发方案请参考[基础输入事件](bpta-multi-interaction.md#section151791829184110)的按键事件适配。
+* 鼠标交互：建议为可交互UI组件（如按钮、菜单、列表项等）适配悬浮态视觉反馈（如颜色变化、阴影、缩放等），增强操作可感知性。开发方案请参考[交互归一](bpta-multi-interaction.md#交互归一)的悬浮场景。鼠标常用的点击、长按等交互事件已实现交互归一，开发指导可参考[交互归一](bpta-multi-interaction.md#交互归一)。
+* 键盘操作：建议支持常用快捷键（如Enter确认、Esc返回、方向键导航等），提升文本输入与页面浏览效率。开发方案请参考[基础输入事件](bpta-multi-interaction.md#基础输入事件)的按键事件适配。
 
 ## 设备常见适配问题
 
 ### 工程调试
 
-**智慧屏设备****上如何进行工程调试**
+**智慧屏设备上如何进行工程调试**
 
 问题描述：拿到智慧屏设备后，不知如何将应用部署到智慧屏设备上调试应用功能。
 
@@ -189,13 +187,13 @@ Mate TV交互默认使用遥控器进行控制，应用可通过[按键事件](.
 
 ### 界面布局
 
-**应用出现****白底白字现象，看不清文字**
+**应用出现白底白字现象，看不清文字**
 
 问题描述：应用在智慧屏上界面出现白底白字的问题，用户无法看清文字。
 
 可能原因：智慧屏仅支持深色模式，ArkUI控件在智慧屏上默认使用深色样式，部分未适配深色模式的应用因页面与控件颜色不一致而出现显示异常。
 
-解决方案：建议应用适配深色模式，或者确认应用在智慧屏上的显示效果，避免出现白底白字这类问题。深色模式适配指导可参考[深色模式适配](bpta-dark-mode-adaptation.md#section128661451172714)。
+解决方案：建议应用适配深色模式，或者确认应用在智慧屏上的显示效果，避免出现白底白字这类问题。深色模式适配指导可参考[深色模式适配](bpta-dark-mode-adaptation.md#深色模式适配)。
 
 **打开协议或隐私，弹出异常弹框**
 
@@ -203,7 +201,7 @@ Mate TV交互默认使用遥控器进行控制，应用可通过[按键事件](.
 
 可能原因：应用通过调用浏览器打开协议或隐私政策，但智慧屏设备不支持浏览器，导致无法正常查看。
 
-解决方案：建议智慧屏应用使用[@ohos.web.webview (Webview)](../harmonyos-references/js-apis-webview.md)的方式打开协议或隐私政策。
+解决方案：建议智慧屏应用使用[@ohos.web.webview（Webview）](../harmonyos-references/js-apis-webview.md)的方式打开协议或隐私政策。
 
 **智慧屏上ArkUI组件的设备兼容性与表现差异**
 
@@ -214,8 +212,9 @@ Mate TV交互默认使用遥控器进行控制，应用可通过[按键事件](.
 
 解决方案：
 
-1. 建议应用适配深色模式，或者确认应用在智慧屏上的显示效果，确保无白底白字这类问题。深色模式适配指导可参考[深色模式适配](bpta-dark-mode-adaptation.md#section128661451172714)。
+1. 建议应用适配深色模式，或者确认应用在智慧屏上的显示效果，确保无白底白字这类问题。深色模式适配指导可参考[深色模式适配](bpta-dark-mode-adaptation.md#深色模式适配)。
 2. List组件默认在智慧屏上开启渐隐效果（[fadingEdge](../harmonyos-references/ts-container-scrollable-common.md#fadingedge14)），应用可将其设置为false关闭该效果。当fadingEdge生效时，需注意以下限制与影响：
+
    * 属性覆盖与截屏异常：会覆盖原组件的.overlay()和.blendMode()属性，并导致当前组件及其子组件的截屏接口无法获取正确画面。
    * 背景属性冲突：建议不要在设置fadingEdge的组件上设置[background](../harmonyos-references/ts-universal-attributes-background.md#background10)相关属性，否则会影响渐隐的显示效果。
    * 裁剪限制：组件会强制裁剪至边界，此时将组件的[clip](../harmonyos-references/ts-universal-attributes-sharp-clipping.md#clip12)属性设置为false将不生效。

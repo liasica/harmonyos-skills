@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-collecti
 title: 使用Hashmap完成键值数据的维护
 breadcrumb: 指南 > 系统 > 基础功能 > FAST Kit（算法加速服务） > 高性能容器 > 使用Hashmap完成键值数据的维护
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:56+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:6b95a46cb8b77d92141e94fbc25e7ae854023151b6a2101547693415f69f60ac
+scraped_at: 2026-12-19T07:27:54+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:7f865a8ea57309c91af2ccdd6a3b28e2e174d81daf1fdea9e47136599c07fa6d
 ---
 
 从API版本26.0.0版本开始，新增高性能哈希表数据结构，适用于单线程场景。
@@ -181,7 +181,7 @@ content_hash: sha256:6b95a46cb8b77d92141e94fbc25e7ae854023151b6a2101547693415f69
 
 ## 注意事项
 
-1. **内存管理**：HashMap仅存储指针，不负责内存管理。调用者需要自行管理键和值指向的内存，确保在条目生命周期内内存有效。
-2. **单线程场景**：此HashMap专为单线程场景设计，不支持多线程并发访问。如需多线程支持，请使用[ConcurrentHashMap](fast-ads-concurrent-hashmap.md)。
+1. **内存管理**：Hashmap仅存储指针，不负责内存管理。调用者需要自行管理键和值指向的内存，确保在条目生命周期内内存有效。
+2. **单线程场景**：此Hashmap专为单线程场景设计，不支持多线程并发访问。如需多线程支持，请使用[ConcurrentHashmap](fast-ads-concurrent-hashmap.md)。
 3. **返回值校验**：所有返回FAST\_ErrorCode的API都应检查返回值，确保操作成功后再使用输出参数。
-4. **回调函数**：Traverse和EraseIf中的回调函数应在内部锁下执行，避免在回调中阻塞或重新进入HashMap API。
+4. **回调函数**：Traverse和EraseIf中的回调函数应在内部锁下执行，避免在回调中阻塞或重新进入Hashmap API。

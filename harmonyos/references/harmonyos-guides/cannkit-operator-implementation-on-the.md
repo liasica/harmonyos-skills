@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-opera
 title: Kernel侧算子实现
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > AscendC算子实现 > AscendC算子工程开发 > AscendC算子工程实现 > Kernel侧算子实现
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:26+08:00
+scraped_at: 2026-12-19T07:28:57+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:811e7d4e9c3f86b8b07029fbe4479ca6fbba5107a363b6cef67f4dc00fc827de
+content_hash: sha256:fc7815a1836ef10b112ea3d7de229fb3b39a1a7bd00bfe3850bf1e5144879aff
 ---
 
 在[算子实现](cannkit-operator-implementation-overview.md)章节已经介绍了kernel侧算子核心的实现方法，本章节侧重于介绍接入DDK框架时编程模式和API的使用。
@@ -72,7 +72,7 @@ extern "C" __global__ __aicore__ void add_custom(GM_ADDR x, GM_ADDR y, GM_ADDR z
 
 在核函数所有输出的最后增加一个GM\_ADDR类型的输出参数，并在核函数计算完成后，将输出shape信息写入到该出参中。shape信息的排布格式如下，大小为**n \* (8 + 1)**，每个元素的数据类型为**uint64\_t**。其中n表示待刷新shape信息的输出个数，每个输出的shape信息都通过第1个元素来保存实际的shape维度(dim)，后续的8个元素来保存具体每个维度的shape信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/ZQLKdw30Sr6YsbH93cFpsQ/zh-cn_image_0000002806146742.png?HW-CC-KV=V1&HW-CC-Date=20261215T145826Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD589D290080245EAE97AA11A93CAAA27BA8F1FF7E711A5FF5454D360E6E4E32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/nu0nd3sVRASty90-i3hWKw/zh-cn_image_0000002838485209.png?HW-CC-KV=V1&HW-CC-Date=20261218T232857Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E3DB0ADE0E21E69BE78AC3AD287E200D2C2FD4C534D662E49B229F80AC4FA46)
 
 **说明** 
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 响应式布局
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 界面布局响应式变化 > 响应式布局
 category: best-practices
-scraped_at: 2026-12-16T17:15:18+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:337cfc71727296bae981e4bf51cfc38d7a46948f50e8dc39522476ece2536af6
+scraped_at: 2026-12-19T07:35:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:bc2b9831067f3938ffff77b668830e94c630089e5e3a8384637e22f5adb98e81
 ---
 
 ## 概述
@@ -16,20 +16,22 @@ content_hash: sha256:337cfc71727296bae981e4bf51cfc38d7a46948f50e8dc39522476ece25
 
 响应式布局是基于响应式设计方法论进行布局的方法，核心思想是页面根据不同屏幕尺寸自动调整布局，提供更舒适的界面和更好的用户体验。响应式布局页面的效果图如下：
 
-**图1** 响应式布局示意图1  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/2aV7FOAjTpOLiFHY_PdLmA/zh-cn_image_0000002835387133.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=816A450D43D0744BF47902A227A94EC08920A373FAB783817F3C8C82DA9B0C0F "单击放大")
+**图1** 响应式布局示意图1
 
-**图2** 响应式布局示意图2  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/epPiYSLVRJqwK-mVP47Giw/zh-cn_image_0000002835387159.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB58668ABA8E71192668F947B344E65E961B1C48C99DAF9AF8CC591D69526ED3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/9gGkbO8PT3yYVMWXVkF53A/zh-cn_image_0000002838771935.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBB0512E67D0D99DCFBFBE3B670C29030D9536570B518DC7CB4CA396E6513A36)
+
+**图2** 响应式布局示意图2
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/GN8hWa7uRza7bX5zCfln_g/zh-cn_image_0000002810492002.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=946A3AFA721DD9443CC9BF74DBDBD533C3C3E5B18B73550CD953FDDD405E069B)
 
 本文将详细介绍实现响应式布局的四种响应式布局能力，帮助开发者实现响应式布局效果。
 
 | 响应式布局能力 | 简介 |
 | --- | --- |
-| [断点](bpta-multi-device-responsive-layout.md#section1532120147301) | 将窗口宽度划分为不同的范围（即断点），监听窗口尺寸变化，当断点改变时同步调整页面布局。 |
-| [媒体查询](bpta-multi-device-responsive-layout.md#section1950102518311) | 媒体查询支持监听窗口宽度、横竖屏、深浅色、设备类型等多种媒体特征，当媒体特征发生改变时同步调整页面布局。 |
-| [栅格](bpta-multi-device-responsive-layout.md#section1061332817545) | 栅格组件将其所在的区域划分为有规律的多列，通过调整不同断点下的栅格组件的参数以及其子组件占据的列数等，实现不同的布局效果。 |
-| [响应式组件](bpta-multi-device-responsive-layout.md#section1914110349546) | HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、Grid、List、GridRow，通过断点设置可以实现不同的展示效果。 |
+| [断点](bpta-multi-device-responsive-layout.md#断点) | 将窗口宽度划分为不同的范围（即断点），监听窗口尺寸变化，当断点改变时同步调整页面布局。 |
+| [媒体查询](bpta-multi-device-responsive-layout.md#媒体查询) | 媒体查询支持监听窗口宽度、横竖屏、深浅色、设备类型等多种媒体特征，当媒体特征发生改变时同步调整页面布局。 |
+| [栅格](bpta-multi-device-responsive-layout.md#栅格) | 栅格组件将其所在的区域划分为有规律的多列，通过调整不同断点下的栅格组件的参数以及其子组件占据的列数等，实现不同的布局效果。 |
+| [响应式组件](bpta-multi-device-responsive-layout.md#响应式组件) | HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、Grid、List、GridRow，通过断点设置可以实现不同的展示效果。 |
 
 ## 断点
 
@@ -49,7 +51,7 @@ content_hash: sha256:337cfc71727296bae981e4bf51cfc38d7a46948f50e8dc39522476ece25
 * 横向断点以窗口宽度值区分，代表窗口宽度。
 * 纵向断点以窗口高宽比区分，代表窗口相对高度，表示横向、方形或纵向窗口。
 
-下文[横向断点的使用案例](bpta-multi-device-responsive-layout.md#section565041813314)章节将介绍如何使用横向断点实现原则一，[纵向断点的使用案例](bpta-multi-device-responsive-layout.md#section8955133118444)章节将介绍如何结合横向和纵向断点实现原则二。
+下文[横向断点的使用案例](bpta-multi-device-responsive-layout.md#横向断点的使用案例)章节将介绍如何使用横向断点实现原则一，[纵向断点的使用案例](bpta-multi-device-responsive-layout.md#纵向断点的使用案例)章节将介绍如何结合横向和纵向断点实现原则二。
 
 ### 断点的定义
 
@@ -71,8 +73,9 @@ content_hash: sha256:337cfc71727296bae981e4bf51cfc38d7a46948f50e8dc39522476ece25
 | md | [0.8, 1.2) |
 | lg | [1.2, +∞) |
 
-**图3** HarmonyOS常用设备断点区间表  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/r6sxlEUiTtmthZkGbch3iQ/zh-cn_image_0000002835547105.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C5D7F379206DBDE6E2864C467D9EFE4F8003A9F21407D189B5521A869FEEE6E "单击放大")
+**图3** HarmonyOS常用设备断点区间表
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/1xVmURPgRTaDJsKUtRFdAQ/zh-cn_image_0000002810651994.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=CABCBC5856E8BDA7EE822AA143D78911C2EF8311FDFA177336587BF9BF0BF06D)
 
 **说明** 
 
@@ -89,24 +92,24 @@ content_hash: sha256:337cfc71727296bae981e4bf51cfc38d7a46948f50e8dc39522476ece25
 | 手机（竖屏/反向竖屏） | Mate60、Mate60 Pro、Mate70、Mate70 Pro、Pura60、Pura60 Pro、Pura70、Pura70 Pro | 827 \* 374 | sm | lg |
 | 阔直板（竖屏/反向竖屏） | Pura X View | 744\*440 | sm | lg |
 | 阔折叠 | Pura X | 内屏（竖屏/反向竖屏）：707 \* 440 | 内屏：sm | 内屏：lg |
-| 外屏（反向横屏）：326 \* 326 | 外屏：sm | 外屏：md |
-| Pura X Max | 内屏（横屏/反向横屏）：939 \* 664 | 内屏：lg | 内屏：sm |
-| 外屏（竖屏）：459 \* 672 | 外屏：sm | 外屏：lg |
+| 阔折叠 | Pura X | 外屏（反向横屏）：326 \* 326 | 外屏：sm | 外屏：md |
+| 阔折叠 | Pura X Max | 内屏（横屏/反向横屏）：939 \* 664 | 内屏：lg | 内屏：sm |
+| 阔折叠 | Pura X Max | 外屏（竖屏）：459 \* 672 | 外屏：sm | 外屏：lg |
 | 小折叠 | Pocket 2 | 内屏（竖屏/反向竖屏）：860 \* 364 | 内屏：sm | 内屏：lg |
-| 外屏：/ | 外屏：/ | 外屏：/ |
+| 小折叠 | Pocket 2 | 外屏：/ | 外屏：/ | 外屏：/ |
 | 双折叠 | Mate X5、Mate X6 | 内屏（竖屏/反向竖屏）：798 \* 711 | 内屏：md | 内屏：md |
-| 外屏（竖屏/反向竖屏）：801 \* 345 | 外屏：sm | 外屏：lg |
+| 双折叠 | Mate X5、Mate X6 | 外屏（竖屏/反向竖屏）：801 \* 345 | 外屏：sm | 外屏：lg |
 | 三折叠 | Mate XT | F态（单屏显示，竖屏/反向竖屏）：776 \* 350 | F态（单屏显示）：sm | F态（单屏显示）：lg |
-| M态（双屏显示，竖屏/反向竖屏）：776 \* 712 | M态（双屏显示）：md | M态（双屏显示）：md |
-| G态（三屏显示，横屏/反向横屏）：1107 \* 776 | G态（三屏显示）：lg | G态（三屏显示）：sm |
+| 三折叠 | Mate XT | M态（双屏显示，竖屏/反向竖屏）：776 \* 712 | M态（双屏显示）：md | M态（双屏显示）：md |
+| 三折叠 | Mate XT | G态（三屏显示，横屏/反向横屏）：1107 \* 776 | G态（三屏显示）：lg | G态（三屏显示）：sm |
 | 平板（横屏/反向横屏） | MatePad、MatePad Pro | 1137 \* 711 | lg | sm |
 | 电脑 | MateBook Pro（横屏） | 1642 \* 1094 | xl | sm |
-| MateBook Fold（展开态横屏） | 1831 \* 1307 | xl | sm |
+| 电脑 | MateBook Fold（展开态横屏） | 1831 \* 1307 | xl | sm |
 | 智慧屏 | Mate TV | 1280 \* 720 | lg | sm |
 
 ### 通过断点刷新UI
 
-**通过断点环境变量****刷新UI**
+**通过断点环境变量刷新UI**
 
 从API version 22起，开发者可利用响应式系统环境变量装饰器@Env读取断点信息。当组件所在窗口尺寸发生变化时，@Env装饰的断点环境变量将更新，并触发与该断点环境变量关联的组件刷新，从而实现界面内容的同步更新。装饰变量声明如下，更多场景请参考[@Env：环境变量](../harmonyos-guides/arkts-env-system-property.md)。
 
@@ -115,13 +118,13 @@ content_hash: sha256:337cfc71727296bae981e4bf51cfc38d7a46948f50e8dc39522476ece25
 * 通过BuilderNode切换窗口后，触发断点环境变量重新获取断点信息。
 * 横竖屏或折叠状态切换时，窗口的横纵向断点刷新，断点环境变量将同步更新。
 
-断点环境变量具体使用方式请参考@Env：环境变量[使用场景](../harmonyos-guides/arkts-env-system-property.md#使用场景)。环境变量初始化流程请参考[@Env初始化流程](../harmonyos-guides/arkts-env-system-property.md#env初始化流程)。
+  断点环境变量具体使用方式请参考@Env：环境变量[使用场景](../harmonyos-guides/arkts-env-system-property.md#使用场景)。环境变量初始化流程请参考[@Env初始化流程](../harmonyos-guides/arkts-env-system-property.md#env初始化流程)。
 
 **通过主动监听断点变化刷新UI**
 
 1. 使用自定义窗口信息类WindowInfo保存窗口断点信息。
 
-   ```screen
+   ```typescript
    @Observed
    export class WindowInfo {
      // ...
@@ -134,7 +137,7 @@ content_hash: sha256:337cfc71727296bae981e4bf51cfc38d7a46948f50e8dc39522476ece25
    ```
 2. WindowUtil类中创建窗口信息类对象，使用[getWindowWidthBreakpoint()](../harmonyos-references/arkts-apis-uicontext-uicontext.md#getwindowwidthbreakpoint13)与[getWindowHeightBreakpoint()](../harmonyos-references/arkts-apis-uicontext-uicontext.md#getwindowheightbreakpoint13)获取当前窗口横向断点与纵向断点。通过[on('windowSizeChange')](../harmonyos-references/arkts-apis-window-window.md#onwindowsizechange7)开启窗口尺寸变化的监听，并在监听回调中重新获取断点。
 
-   ```screen
+   ```typescript
    export class WindowUtil {
      // ...
      public mainWindowInfo: WindowInfo = new WindowInfo();
@@ -189,7 +192,7 @@ content_hash: sha256:337cfc71727296bae981e4bf51cfc38d7a46948f50e8dc39522476ece25
    ```
 3. 在EntryAbility的onWindowStageCreate()生命周期中，获取应用窗口实例，对WindowUtil进行初始化操作，并保存至AppStorage中。在loadContent加载完页面后，完成断点监听注册、断点更新等操作。完成上述步骤后，当窗口尺寸发生变化时，更新横纵断点。
 
-   ```screen
+   ```typescript
    onWindowStageCreate(windowStage: window.WindowStage): void {
      // ...
      try {
@@ -210,7 +213,7 @@ content_hash: sha256:337cfc71727296bae981e4bf51cfc38d7a46948f50e8dc39522476ece25
    ```
 4. 使用@StorageLink装饰器获取窗口管理类WindowUtil对象，子组件初始化时传递窗口信息类对象，使子组件可以获取当前窗口的断点信息。
 
-   ```screen
+   ```typescript
    @Component
    export struct GridLayout {
      @StorageLink(CommonConstants.STORAGE_KEY_WINDOW_UTIL) windowUtil: WindowUtil | undefined = undefined;
@@ -229,7 +232,7 @@ content_hash: sha256:337cfc71727296bae981e4bf51cfc38d7a46948f50e8dc39522476ece25
    ```
 5. 使用@ObjectLink装饰器接收窗口信息类对象，根据获取的窗口信息，对不同断点区间进行针对性布局。如下示例代码完成了在不同断点下，Grid组件显示不同数量列的功能。
 
-   ```screen
+   ```typescript
    @Component
    export struct GridView {
      @ObjectLink mainWindowInfo: WindowInfo;
@@ -266,7 +269,7 @@ content_hash: sha256:337cfc71727296bae981e4bf51cfc38d7a46948f50e8dc39522476ece25
 
 在实际应用开发中，可能不会涉及到全部的横向断点。开发者可以根据应用的实际需求，灵活选用并整理工具类，为响应式布局的属性赋值。例如，如果应用仅需适配手机、双折叠和平板设备，可以设计工具类 “WidthBreakpointType”，覆盖三个横向断点下的成员变量，从而实现具体的响应式布局。
 
-```screen
+```typescript
 export class WidthBreakpointType<T> {
   private sm: T;
   private md: T;
@@ -298,7 +301,7 @@ export class WidthBreakpointType<T> {
 
 在实际开发中，设置不同断点下的字体大小。例如，在sm、md、lg横向断点下，字体大小分别为14fp、16fp、18fp，通过工具类BreakpointType为属性赋值。
 
-```screen
+```typescript
 Text('Test')
   .fontSize(new BreakpointType('14fp', '16fp', '18fp').getValue(this.currentWidthBreakpoint))
 ```
@@ -321,7 +324,7 @@ Text('Test')
 | 效果图 |  |  |
 | 判断条件 | 纵向断点为sm或窗口高宽比小于0.8 | 纵向断点为md或窗口高宽比在[0.8, 1.2)之间 |
 
-```screen
+```typescript
 // Judgment of the horizontal window. (The actual application may need to be combined with other conditions, for example, determine the horizontal breakpoint)
 if (this.currentHeightBreakpoint === HeightBreakpoint.HEIGHT_SM &&
   this.currentWidthBreakpoint === WidthBreakpoint.WIDTH_MD) {
@@ -338,7 +341,7 @@ if (this.currentHeightBreakpoint === HeightBreakpoint.HEIGHT_MD &&
 
 为了提供独特的用户体验，类方形小窗口设计为独特布局。常见场景为手机上下1:1分屏或小方形屏（如Pura X的外屏），可使用横向断点为sm，纵向断点为md进行区分，示意图如下。更多详情和示例代码请参考[阔折叠/阔直板应用开发](bpta-purax-guide.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Oxx95V7eS_-si47kZG4BrA/zh-cn_image_0000002835387141.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FB1ABB0C3C5EB9325DBD374223FC713C149CA0D66DA4FBF9AC93E8162E7E04F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/yV-xoypASMS4grsJA31HxQ/zh-cn_image_0000002838651915.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C60A45C0DF516428BD364078A3D4F22A2E85BC4269C656A7EF86FBC22D8AC2F)
 
 **其他特殊场景**
 
@@ -346,20 +349,22 @@ if (this.currentHeightBreakpoint === HeightBreakpoint.HEIGHT_MD &&
 
 本章节以视频类应用的全屏播放页为例。在手机横屏时，不支持旋转；在双折叠展开态和平板竖屏时，支持旋转。由于这三种场景的横向断点都在md范围内，无法区分，因此需要结合横向断点和纵向断点进行区分，以兼容多种设备的全屏播放窗口旋转方案。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/H1G5oLoKR36F8vePRyWLWg/zh-cn_image_0000002835547117.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=F16C52EBD1126567516C5B1A33B8A090328D152A016681309F43F580A695696F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/KhB3k1XuSDWhyLJm2Hh34g/zh-cn_image_0000002838771939.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=60CF4C61FE4C2E8C2C9BAC0DD31751F8BB5A920BD2F7CF481B4D6318BF54DA97)
 
-1. 确保已完成[通过断点刷新UI](bpta-multi-device-responsive-layout.md#section175001836203617)中的初始化操作。
+1. 确保已完成[通过断点刷新UI](bpta-multi-device-responsive-layout.md#通过断点刷新ui)中的初始化操作。
 2. 使用@Watch装饰器监听状态变量isFullScreen的变化，以判断视频是否全屏播放，并在显示或隐藏时同步修改窗口方向。全屏播放时，未使用断点的窗口设置逻辑如下：需要将窗口设置为AUTO\_ROTATION\_LANDSCAPE属性的情况包括手机、双折叠屏（X 系列）的折叠态与半折态。
 
-   **图4** **手机效果图**  
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/-19lhT7kQXCYh2ptidJbSw/zh-cn_image_0000002807107410.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C1ED9B41F768B03BD78EB578ABF07E373C17D6D08246D1B5BA4F47DF3673636 "单击放大")
+   **图4** **手机效果图**
 
-   **图5** **双折叠屏（X系列）半折态**  
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/jO5OpJ5gQyG4nSk1RhVATw/zh-cn_image_0000002835387137.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=569539B7733D5B039C70BBDE38A2ADEDBE4478AD8356274A489A20CD61E9A5CE "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/AjCaOa0gSGqaoM1K_Qridg/zh-cn_image_0000002810492006.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=804F08DA4C6436A4CB22CA0D1EB22A952D1EAFA76E33886E7C7F0019DD9BACFD)
+
+   **图5** **双折叠屏（X系列）半折态**
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/-2WA3clkQdGwAsS5HGKaeA/zh-cn_image_0000002810651998.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=24F1B851D22CBCED27A04E179875F9A111035CCEBDD05FA041CB3AEA80CFF95F)
 
    **反例：**
 
-   ```screen
+   ```typescript
    if (this.isFullScreen) {
      if (deviceInfo.deviceType !== '2in1') {
        this.windowUtil!.disableWindowSystemBar();
@@ -394,41 +399,41 @@ if (this.currentHeightBreakpoint === HeightBreakpoint.HEIGHT_MD &&
 
      本案例未覆盖部分手机（如Pocket 2、Pura 70Pro）横屏时横向断点落入lg的情况。
 
-     ```screen
-       // entry/src/main/ets/page/VideoExample.ets
-       private onFullScreenChange(): void {
-         // Large folding screen (X series) in unfolded state and tablet state, supporting rotation && large folding screen (X series) in hover state requires landscape display and does not support rotation.
-         if (((this.currentWidthBreakpoint === WidthBreakpoint.WIDTH_MD && this.currentHeightBreakpoint !==
-         HeightBreakpoint.HEIGHT_SM) || this.currentWidthBreakpoint === WidthBreakpoint.WIDTH_LG) &&
-           !this.isHalfFolded) {
-           this.windowUtil?.setMainWindowOrientation(window.Orientation.AUTO_ROTATION_RESTRICTED);
-         }
-         // Phone and large folding screen (X series) in portrait mode.
-         else if (this.currentWidthBreakpoint === WidthBreakpoint.WIDTH_SM && this.currentHeightBreakpoint ===
-         HeightBreakpoint.HEIGHT_LG) {
-           // In full-screen mode, the layout is displayed in landscape mode. Otherwise, the layout is displayed in portrait mode.
-           if (this.isFullScreen) {
-             this.windowUtil?.setMainWindowOrientation(window.Orientation.AUTO_ROTATION_LANDSCAPE_RESTRICTED);
-           } else {
-             this.windowUtil?.setMainWindowOrientation(window.Orientation.PORTRAIT);
-           }
-         }
-         // When the mobile phone and large folding screen (X series) are folded in landscape mode and the playback is not in full screen mode, the vertical display layout is displayed.
-         else if (this.currentWidthBreakpoint === WidthBreakpoint.WIDTH_MD && this.currentHeightBreakpoint ===
-         HeightBreakpoint.HEIGHT_SM && !this.isFullScreen) {
+     ```typescript
+     // entry/src/main/ets/page/VideoExample.ets
+     private onFullScreenChange(): void {
+       // Large folding screen (X series) in unfolded state and tablet state, supporting rotation && large folding screen (X series) in hover state requires landscape display and does not support rotation.
+       if (((this.currentWidthBreakpoint === WidthBreakpoint.WIDTH_MD && this.currentHeightBreakpoint !==
+       HeightBreakpoint.HEIGHT_SM) || this.currentWidthBreakpoint === WidthBreakpoint.WIDTH_LG) &&
+         !this.isHalfFolded) {
+         this.windowUtil?.setMainWindowOrientation(window.Orientation.AUTO_ROTATION_RESTRICTED);
+       }
+       // Phone and large folding screen (X series) in portrait mode.
+       else if (this.currentWidthBreakpoint === WidthBreakpoint.WIDTH_SM && this.currentHeightBreakpoint ===
+       HeightBreakpoint.HEIGHT_LG) {
+         // In full-screen mode, the layout is displayed in landscape mode. Otherwise, the layout is displayed in portrait mode.
+         if (this.isFullScreen) {
+           this.windowUtil?.setMainWindowOrientation(window.Orientation.AUTO_ROTATION_LANDSCAPE_RESTRICTED);
+         } else {
            this.windowUtil?.setMainWindowOrientation(window.Orientation.PORTRAIT);
          }
-         // The navigation bar is not hidden on a 2in1 device.
-         if (deviceInfo.deviceType !== '2in1') {
-           // The navigation bar is hidden in full-screen playback. Otherwise, the navigation bar is displayed.
-           if (this.isFullScreen) {
-             this.windowUtil!.disableWindowSystemBar();
-           } else {
-             this.windowUtil!.enableWindowSystemBar();
-           }
+       }
+       // When the mobile phone and large folding screen (X series) are folded in landscape mode and the playback is not in full screen mode, the vertical display layout is displayed.
+       else if (this.currentWidthBreakpoint === WidthBreakpoint.WIDTH_MD && this.currentHeightBreakpoint ===
+       HeightBreakpoint.HEIGHT_SM && !this.isFullScreen) {
+         this.windowUtil?.setMainWindowOrientation(window.Orientation.PORTRAIT);
+       }
+       // The navigation bar is not hidden on a 2in1 device.
+       if (deviceInfo.deviceType !== '2in1') {
+         // The navigation bar is hidden in full-screen playback. Otherwise, the navigation bar is displayed.
+         if (this.isFullScreen) {
+           this.windowUtil!.disableWindowSystemBar();
+         } else {
+           this.windowUtil!.enableWindowSystemBar();
          }
        }
      }
+      }
      ```
 
 通过纵向和横向断点替换之前的逻辑，开发者只需维护一套方案。这实现了“全屏播放”页在多设备上的兼容。在实际开发中，多设备兼容均可采用此方案进行适配。
@@ -447,9 +452,9 @@ if (this.currentHeightBreakpoint === HeightBreakpoint.HEIGHT_MD &&
 | --- | --- | --- |
 |  |  |  |
 
-1. 对通过媒体查询监听[断点](bpta-multi-device-responsive-layout.md#section1532120147301)的功能做简单的封装，方便后续使用。
+1. 对通过媒体查询监听[断点](bpta-multi-device-responsive-layout.md#断点)的功能做简单的封装，方便后续使用。
 
-   ```screen
+   ```typescript
    import { mediaquery } from '@kit.ArkUI';
 
    export type BreakpointType = 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'xxl';
@@ -566,7 +571,7 @@ if (this.currentHeightBreakpoint === HeightBreakpoint.HEIGHT_MD &&
    ```
 2. 在页面中，通过媒体查询，监听应用窗口宽度变化，获取当前应用所处的断点值。
 
-   ```screen
+   ```typescript
    import { BreakpointSystem, BreakpointState } from './Breakpoint';
 
    @Entry
@@ -623,8 +628,9 @@ HarmonyOS的栅格系统采用了12列设计，因为12可以被2、3、4、6整
 3. 灵活的间距调整方法：栅格布局可以提供一种灵活的间距调整方法，满足特殊场景布局调整的需求。通过调整列与列之间和行与行之间的间距，可以控制整个页面的排版效果。
 4. 自动换行和自适应：栅格布局可以完成一对多布局的自动换行和自适应。当页面元素的数量超出了一行或一列的容量时，它们会自动换到下一行或下一列，并且在不同的设备上自适应排版，使得页面布局更加灵活和适应性强。
 
-**图6** 栅格示意图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/e85aAEEbRNOwORUsR2UVqw/zh-cn_image_0000002835387161.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=465E9BA4529C37A533EA3057B0BA24CED0239DB2EBA2595013BCD8D730910777 "单击放大")
+**图6** 栅格示意图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ifDzQzyQTh-LCCC0Qs9cHA/zh-cn_image_0000002810652000.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C7DE98B5F4C4B02B5C7C0022392B915B2EDC4A63B7C84EA56F588F9A056888D)
 
 栅格的样式由Margin、Gutter、Columns三个属性决定。
 
@@ -697,9 +703,9 @@ Gutter： 24vp
 
 图片左下角显示了当前设备屏幕的尺寸（即应用窗口尺寸），可以看到随着窗口尺寸发生变化，栅格的断点也相应发生了改变（为了便于理解，下图中将设备的DPI设置为160，此时1vp=1px）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/IVK2u24SRkWWNBugyMJ0-w/zh-cn_image_0000002807107390.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C38995EDABD081509F82D8C966D22C69A8A509ACA9781C827AF1C5A1D2F3578 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/GCPNe0qLSMCmOxRqcgCcHA/zh-cn_image_0000002810492010.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=B284AC044575F45AD528199C2D6F1311A2468D72AC4D93500617EF4A02809B07)
 
-```screen
+```typescript
 @Entry
 @Preview
 @Component
@@ -743,9 +749,9 @@ struct GridRowSample1 {
 
 以栅格组件宽度为参考物响应断点变化。满足窗口尺寸不变，而部分内容区需要做响应式变化的场景。
 
-为了便于理解，可将自定义预览器的设备屏幕宽度设置为650vp。示例代码中将侧边栏的变化范围控制在[100vp, 600vp]，那么右侧的栅格组件宽度相对应在[50vp,550vp]之间变化。根据代码中对栅格断点的配置，栅格组件宽度发生变化时，其断点相应的发生改变。
+为了便于理解，可将自定义预览器的设备屏幕宽度设置为650vp。示例代码中将侧边栏的变化范围控制在[100vp, 600vp]，那么右侧的栅格组件宽度相对应在[50vp, 550vp]之间变化。根据代码中对栅格断点的配置，栅格组件宽度发生变化时，其断点相应的发生改变。
 
-```screen
+```typescript
 @Entry
 @Component
 struct GridRowSample2 {
@@ -826,7 +832,7 @@ struct GridRowSample2 {
 | --- | --- | --- |
 |  |  |  |
 
-```screen
+```typescript
 @Entry
 @Component
 struct GridRowSample3 {
@@ -865,9 +871,9 @@ struct GridRowSample3 {
 
 通过通用属性margin或者padding，均可以控制栅格组件与其父容器左右两侧的距离，但padding区域计算在栅格组件内而margin区域计算在栅格组件外。此外，借助onBreakpointChange事件，还可以改变不同断点下margin或padding值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/1MBPqBbFS1yrrykffegHng/zh-cn_image_0000002806947490.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA3F2324E76025C57AF98FE937399E6E0A4B73888A5C3BB49D023904981A4116 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/jYvDmu29T96kdpiK39Isvg/zh-cn_image_0000002810492012.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F65B15815D3B232AA4796796F8EDB382141EFFCB6EE1C65C5E1457BA491F397)
 
-```screen
+```typescript
 @Entry
 @Component
 struct GridRowSample4 {
@@ -959,7 +965,7 @@ struct GridRowSample4 {
 | --- | --- | --- |
 |  |  |  |
 
-```screen
+```typescript
 @Entry
 @Component
 struct GridRowSample5 {
@@ -999,7 +1005,7 @@ struct GridRowSample5 {
 | --- | --- | --- |
 |  |  |  |
 
-```screen
+```typescript
 @Entry
 @Component
 struct GridRowSample6 {
@@ -1042,7 +1048,7 @@ struct GridRowSample6 {
 | --- | --- | --- |
 |  |  |  |
 
-```screen
+```typescript
 @Entry
 @Component
 struct GridRowSample7 {
@@ -1085,7 +1091,7 @@ struct GridRowSample7 {
 | --- | --- | --- |
 |  |  |  |
 
-```screen
+```typescript
 @Entry
 @Component
 struct GridRowSample8 {
@@ -1132,7 +1138,7 @@ struct GridRowSample8 {
 | --- | --- | --- |
 |  |  |  |
 
-```screen
+```typescript
 @Entry
 @Component
 struct GridRowSample9 {
@@ -1191,7 +1197,7 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
 
 当横向vp大于等于600vp时，显示分栏布局。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/6GCzJMLxQPqYbjEV6BVoCA/zh-cn_image_0000002806947472.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FCF557F6FF0AC5CD659CD479FFE214C6753E099CBE01365557DA4B390D6F294 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/F_ByODdiQN6mAmBYKGetPA/zh-cn_image_0000002810492020.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=9628CC0CAAF1E03E4D4266A2CD488552C8A14C4571729C6C81E12F4CB20A2F6B)
 
 ### 重复布局
 
@@ -1199,7 +1205,7 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
 
 重复布局适用于对宽高比敏感的图片和组合内容，当内容放大以后导致原图放大超过150%的场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/NhhVcf40Trelo2M6aBrQ-g/zh-cn_image_0000002835547125.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=32EAFEA63C8B89AC19AD9CCE8A17577051AAB23A7A5682281CC738B919AA4888 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/hMQ457MnQDaULdYFOmzYwA/zh-cn_image_0000002810652012.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=295C8215BFC0557EF364135BFB9440FC2B574F8F3296643F9818C3D91F9ABBE8)
 
 ### 挪移布局
 
@@ -1209,7 +1215,7 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
 
 例如上下布局的插画和文字，横屏后左右布局。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/dpDbIgqfRR-V8yo37ja95A/zh-cn_image_0000002807107404.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCF218C767E0D7535FC6BB43039D7501BF30C76B12683C5EC8D4DDE3A44FD5CD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/kmL9x5EvSzadD4XZGoKI4g/zh-cn_image_0000002838651931.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=74492DBC50DDD4034062DAFF8E41D1948CC4E8F46689D10A9E0D98EDF8072D88)
 
 ### 缩进布局
 
@@ -1217,7 +1223,7 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
 
 缩进布局适用于纯段落文本/上图下段落文本/卡片的布局结构的场景，在其对应的栅格规格下，缩进的规则占用栅格数量进行布局。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/lCJBaz0BRbKtN7RDQA9elw/zh-cn_image_0000002835547119.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A01823BA4D2D0A8DE74E4E9D5AFC91AD55949E5350D9FB03D886674771BA6D9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/hHegiQTbSuumlHLiyvk2Ew/zh-cn_image_0000002838771955.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD583F5EB1CA96DA938892103BB1F8F2552EA878244C1592D5204852E9CA9562)
 
 当栅格为8 columns或12 columns时可以使用6 columns和8 columns的缩进布局。
 
@@ -1276,11 +1282,11 @@ vp具体计算公式为：vp = px/(DPI/160)
 
 **问题现象**
 
-应用开发中，像素单位之间的转换是常见需求，但开发者往往缺乏清晰的换算标准，导致实现效果与预期不符。
+应用开发中，像素之间的转换是常见需求，但开发者往往缺乏清晰的换算标准，导致实际效果与预期不符。
 
 **解决方案**
 
-为了解决这一问题，需要明确常见像素单位的定义及相互转换规则。常见的像素单位如下：
+为解决这一问题，需要明确常见像素单位的定义与相互转换规则 ，常见的像素单位如下：
 
 [PX](../harmonyos-references/ts-types.md#px10)（屏幕像素单位）：px，屏幕上的实际像素：1px代表手机屏幕上的一个像素点。
 
@@ -1294,8 +1300,6 @@ vp具体计算公式为：vp = px/(DPI/160)
 
 **解决方案**
 
-* 手机/折叠屏/平板/电脑设备，可参考[断点的定义](bpta-multi-device-responsive-layout.md#section186821126131515)中HarmonyOS常用设备断点区间表进行区分。
-
-* 智慧屏设备，可参考智慧屏应用开发[包管理策略](bpta-matetv-guide.md#section19671566267)进行区分。
-
-* 智能穿戴设备，可参考智能穿戴应用开发[包管理策略](bpta-smartwatch.md#section63321846192414)进行区分。
+* 手机/折叠屏/平板/电脑设备，可参考[断点的定义](bpta-multi-device-responsive-layout.md#断点的定义)中HarmonyOS常用设备断点区间表进行区分。
+* 智慧屏设备，可参考智慧屏应用开发[包管理策略](bpta-matetv-guide.md#包管理策略)进行区分。
+* 智能穿戴设备，可参考智能穿戴应用开发[包管理策略](bpta-smartwatch.md#包管理策略)进行区分。

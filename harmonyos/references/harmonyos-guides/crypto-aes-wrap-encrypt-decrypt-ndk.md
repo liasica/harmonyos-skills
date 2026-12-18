@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-aes-wr
 title: 使用AES-WRAP算法对对称密钥加解密(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用AES-WRAP算法对对称密钥加解密(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:51+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:8e02a57434d9eee772e0c7e12ccfaa8d60775e6274a7388da9c3501642c07cc8
+scraped_at: 2026-12-19T07:27:37+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c582aa97977a91538c24939189504a752ec414c1c7a1168e876aeab9b20cbec2
 ---
 
 从API版本22开始，算法库支持使用该算法进行加密和解密操作。
@@ -41,7 +41,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 **销毁对象**
 
-调用[OH\_CryptoSymKeyGenerator\_Destroy()](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_destroy)、[OH\_CryptoSymCipher\_Destroy()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_destroy)、[OH\_CryptoSymKey\_Destroy()](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkey_destroy)、[OH\_Crypto\_FreeDataBlob()](../harmonyos-references/capi-crypto-common-h.md#oh_crypto_freedatablob)释放申请的内存，销毁对象。
+调用[OH\_CryptoSymKeyGenerator\_Destroy()](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_destroy)、[OH\_CryptoSymCipher\_Destroy()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_destroy)、[OH\_CryptoSymKey\_Destroy()](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkey_destroy)、[OH\_Crypto\_FreeDataBlob()](../harmonyos-references/capi-crypto-common-h.md#oh_crypto_freedatablob)、[OH\_CryptoSymCipherParams\_Destroy()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_destroy)释放申请的内存，销毁对称密钥、Cipher实例和Params。
 
 ```
 #include "CryptoArchitectureKit/crypto_common.h"

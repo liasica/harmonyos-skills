@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (WebStorage)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (WebStorage)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:18+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:b6b96e37af92ea19432a341bdd4913314a6977af7b578fba956e20dd13d24f58
+scraped_at: 2026-12-19T07:31:39+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:e1115f566568e3b23ab5c8bcad92250a148efec312ded958df44833f2f1d34a8
 ---
 
 通过WebStorage可管理Web SQL数据库接口和HTML5 Web存储接口，每个应用中的所有Web组件共享一个WebStorage。
@@ -630,7 +630,7 @@ static deleteAllData(incognito?: boolean): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| incognito11+ | boolean | 否 | true表示删除所有隐私模式下内存中的web数据，false表示删除正常非隐私模式下被JavaScript存储API使用的所有存储数据，这包括Web SQL数据库和HTML5支持的Web存储API。  默认值：false。  传入undefined或null时为false。 |
+| incognito11+ | boolean | 否 | 是否删除隐私模式下内存中的Web数据。true表示删除所有隐私模式下内存中的Web数据，false表示删除正常非隐私模式下被JavaScript存储API使用的所有存储数据，这包括Web SQL数据库和HTML5支持的Web存储API。  默认值：false。  传入undefined或null时为false。 |
 
 **示例：**
 

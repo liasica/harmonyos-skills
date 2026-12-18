@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (PhotoAsset)
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS API > @ohos.file.photoAccessHelper (相册管理模块) > Interface (PhotoAsset)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:21+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:f5234d43288925615152f4eb0199fc959ec9f4ae8edcda080f40ab4f671cffee
+scraped_at: 2026-12-19T07:34:03+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:ef00d036b0d6ed66af985dcced0901f246b668713656cd2f4f2469795b49b388
 ---
 
 提供封装文件属性的方法。
@@ -166,9 +166,9 @@ commitModify(callback: AsyncCallback<void>): void
 | 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types. |
 | 201 | Permission denied.  适用版本：11+ |
 | 13900012 | Permission denied.  适用版本：10 |
-| 13900020 | Invalid argument. |
-| 14000001 | Invalid display name. |
-| 14000011 | System inner fail. |
+| 13900020 | Invalid parameter. Possible causes:  1. The number of parameters exceeds the maximum limit.  2. The member parameter must be a string. |
+| 14000001 | Display name invalid. Possible causes:  1. Title is invalid.  2. Cannot modify displayName for burst photos.  3. Invalid displayName. |
+| 14000011 | MediaLibrary inner fail. Possible causes:  1. IPC call failed, possible causes: (1) Server internal error. (2) Database operation failed. Please retry and check logs.  2. Database update failed, possible causes: (1) Database exception. (2) IPC timeout. Please retry and check logs. |
 
 **示例：**
 
@@ -239,9 +239,9 @@ commitModify(): Promise<void>
 | 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types. |
 | 201 | Permission denied.  适用版本：11+ |
 | 13900012 | Permission denied.  适用版本：10 |
-| 13900020 | Invalid argument. |
-| 14000001 | Invalid display name. |
-| 14000011 | System inner fail. |
+| 13900020 | Invalid parameter. Possible causes:  1. The number of parameters exceeds the maximum limit.  2. The member parameter must be a string. |
+| 14000001 | Display name invalid. Possible causes:  1. Title is invalid.  2. Cannot modify displayName for burst photos.  3. Invalid displayName. |
+| 14000011 | MediaLibrary inner fail. Possible causes:  1. IPC call failed, possible causes: (1) Server internal error. (2) Database operation failed. Please retry and check logs.  2. Database update failed, possible causes: (1) Database exception. (2) IPC timeout. Please retry and check logs. |
 
 **示例：**
 
@@ -556,8 +556,8 @@ getThumbnail(size?: image.Size): Promise<image.PixelMap>
 | --- | --- |
 | 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 | 13900012 | Permission denied. |
-| 13900020 | Invalid argument. |
-| 14000011 | System inner fail. |
+| 13900020 | Invalid parameter. Possible causes:  1. Parameter count exceeds the limit, maximum 2 parameters.  2. Invalid parameter type. |
+| 14000011 | MediaLibrary inner fail. Possible causes:  1. Invalid number of parameters, expected 0 to 2 parameters.  2. The PhotoAsset object is not a valid PhotoAsset.  3. The size parameter is not a valid image.Size object, please check if width and height are valid numbers.  4. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs.  5. Failed to query the thumbnail, possible causes: (1) Thumbnail does not exist. (2) Database exception. Please retry and check logs. |
 
 **示例：**
 

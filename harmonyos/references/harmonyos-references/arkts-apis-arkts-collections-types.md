@@ -3,16 +3,15 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Types
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.collections (ArkTS容器集) > Types
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:05+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:c894c233582d42c351c486c29d322d5e26a8289769509773651c90042b36ed9c
+scraped_at: 2026-12-19T07:30:15+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:a4ee88ba19663297506be8de04d98906d85a39470aeebc8963f828e7d6cdd147
 ---
 
 **说明** 
 
-本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+* 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
 
 ## ISendable
 
@@ -108,9 +107,9 @@ ArkTS Array断言函数类型，被Array类的[retainAll](arkts-apis-arkts-colle
 
 **起始版本：** 26.0.1
 
-**模型约束**：此类型仅可在Stage模型下使用。
+**模型约束：** 此类型仅可在Stage模型下使用。
 
-**元服务API**：从API版本26.0.1开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本26.0.1开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 

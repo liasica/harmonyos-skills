@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-c
 title: slider
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Lite） > 基础组件 > slider
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:26+08:00
+scraped_at: 2026-12-19T07:31:13+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:5956bdde1da6e890ce3658e60ab84729becabeeef9cd38d4e3e6ad557ac5d3a3
+content_hash: sha256:92bbf12a9683d8c6c995f8ce38311c75d51a4208bb1acf3f20f2e0ccb82eb6ed
 ---
 
 滑动条组件，用来快速调节设置值，如音量、亮度等。
@@ -116,4 +116,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/j34a-Rs6TGyNhbNRZ-gPjg/zh-cn_image_0000002806148030.png?HW-CC-KV=V1&HW-CC-Date=20261215T150026Z&HW-CC-Expire=31536000000&HW-CC-Sign=80711454B576B17123198AC9139E9F960D76317A50A4D9D88EB9CD9705CCFF32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/D8U41UCoRSKqpyZFnFQQVA/zh-cn_image_0000002838486483.png?HW-CC-KV=V1&HW-CC-Date=20261218T233113Z&HW-CC-Expire=31536000000&HW-CC-Sign=89C79ED8E12BB2E2480851CA4B6A89B38EF133483F00A6590F9A6E622AE508E8)

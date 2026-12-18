@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-video-wifi
 title: 视频场景Wi-Fi加载低功耗建议
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 前台任务低功耗 > 前台资源合理使用 > 视频场景Wi-Fi加载低功耗建议
 category: best-practices
-scraped_at: 2026-12-16T17:15:24+08:00
+scraped_at: 2026-12-19T07:35:36+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:902d252e9488df1d2e09c6ffe32720dd617c5c4276afca0188a8b52dc9a75c44
+content_hash: sha256:ce4691eb4ea9d6a82bd4e8b23ac1f4219a2b9d058922f6cf0d43620bae7d4593
 ---
 
 ## 建议
@@ -32,7 +32,7 @@ setTransDesc(transDesc);
 
 1. 按聚合方式下载时，例如每20s下载一次，每次下载3到5s，Wi-Fi器件在大部分时间处于idle状态，实测Wi-Fi功耗为35mA。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/56ead0KsSwGmR07TDJAGgg/zh-cn_image_0000002835547653.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=179F3E1BE6A83935704629200C0F691DC255E76AAEB2110BAEE2CBA2524C22C7 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/b-Z9Re3CQS6LzWluuUpr3A/zh-cn_image_0000002838672549.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF696C26D3F5419AE9D416062ECBA2D719B0ADF2B1CA8CADD0A23A193B74C972 "单击放大")
 2. 当以小流量持续下载时，例如每1s下载一次，Wi-Fi器件的空闲时间会减少。实测结果显示，小流量持续下载的Wi-Fi功耗为55mA，而聚合下载的功耗为35mA。因此，建议应用采用聚合方式下载，以避免小流量持续下载导致的高Wi-Fi功耗。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Gv9KJNI2Q2KSCl0gzttFag/zh-cn_image_0000002835387677.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=153563074F7B71BB7C7955D74C66D97B8BF5FC3A6DD8147C56B432BBE7F69A49 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/uFJk3uu4QkioJQ5OgBhH8A/zh-cn_image_0000002838552537.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=35EAC7934FAED2E9581242DC77B9FCE0E59854FD21ED7757988CCB636A5912DF "单击放大")

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-intro
 title: Intents Kit简介
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > Intents Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:28+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:e47d11e6275a8372ac08d65ab7d968085536d5c70e05d993732b63541480be4f
+scraped_at: 2026-12-19T07:28:59+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:0b8777d7922e9efc9eab211bb0e77242ee03c836eb32794a2438c2cd3170ea8d
 ---
 
 Intents Kit（意图框架服务）是HarmonyOS级的意图标准体系 ，意图连接了应用/元服务内的业务功能。
@@ -14,7 +14,7 @@ Intents Kit（意图框架服务）是HarmonyOS级的意图标准体系 ，意�
 
 系统入口、意图框架、鸿蒙生态的关系如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Quy14Ik6SLaGFDAqTsAoNQ/zh-cn_image_0000002834466521.png?HW-CC-KV=V1&HW-CC-Date=20261215T145828Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA403D7BA72F77BEBFDD144C6971944F505DFF4B9C2E06BFF3357CA58A6A3673)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/wq1ginFcQAGLBlllW6MDZg/zh-cn_image_0000002810525302.png?HW-CC-KV=V1&HW-CC-Date=20261218T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A348ACB934B3540781B37AD8AB167DED9A8409E3B7675A4AF8EF539DE2B8D9D)
 
 ## Intents Kit优势
 
@@ -32,13 +32,13 @@ Intents Kit（意图框架服务）是HarmonyOS级的意图标准体系 ，意�
 | 技能调用-语音 | 小艺对话 | 系统基于AI大模型理解用户显性或隐性的输入，帮用户完成应用或元服务的功能调用。比如用户在小艺对话中询问“从深圳去北京的飞机要多少钱”，可以理解用户搜索机票的意图，调用应用或元服务提供的搜索机票意图获取机票数据并向用户呈现。 |
 | 本地搜索 | 小艺搜索 | 应用或元服务向系统共享意图，系统对意图的实体内容构建本地索引，满足用户搜索的需求。比如向系统共享“华为开发者大会”相关报道资讯后，用户在该入口输入相关关键词，即可将应用或元服务内的资讯内容检索出来。 |
 
-为了满足更细粒度的分发诉求，每类特性类别下提供多个具体特性，具体特性的分发系统入口、开发依赖见[各垂域的智慧分发特性列表](../service/intents-ai-distribution-characteristic-0000001901922213.md#section2656133582215)。具体特性开发依赖的意图相关字段见[各垂域意图Schema](../service/intents-schema-0000001901962713.md)。
+为了满足更细粒度的分发诉求，每类特性类别下提供多个具体特性，具体特性的分发系统入口、开发依赖见[各垂域的智慧分发特性列表](../doccenter-celia/intents-ai-distribution-characteristic-0000002733287140.md#section2656133582215)。具体特性开发依赖的意图相关字段见[各垂域意图Schema](../doccenter-celia/intents-schema-0000002762846649.md)。
 
 ## 意图的运行逻辑
 
 HarmonyOS、应用/元服务的交互中，意图运行方式分为意图调用和意图共享：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/1LqJSyYsSQSQkgVP6IkbXA/zh-cn_image_0000002806146770.png?HW-CC-KV=V1&HW-CC-Date=20261215T145828Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D2F7CB307D1A362F2A85C550ACC9B0336378B9805ABA493670074E038C434BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/JhvkX8djQm-qlwD182xalw/zh-cn_image_0000002838485235.png?HW-CC-KV=V1&HW-CC-Date=20261218T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=779C1103E70449A7FF35EBAB4D5C92F8484CCB83B5BFC5C78CBD0EB4A096D63F)
 
 | “**意图”运行方式** | **发起者** | **定义** |
 | --- | --- | --- |
@@ -51,12 +51,12 @@ HarmonyOS、应用/元服务的交互中，意图运行方式分为意图调用�
 
 | 特性 | 支持的设备 |
 | --- | --- |
-| 意图共享、意图调用 | Phone、Tablet、PC/2in1 |
-| 可视可说 | Phone、Tablet、PC/2in1、TV、Wearable |
+| 意图共享、意图调用 | Phone、PC/2in1、Tablet |
+| 可视可说 | Phone、PC/2in1、Tablet、TV、Wearable、Car |
 
 ### 支持的国家/地区
 
-仅适用于中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+Intents Kit仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
 
 ### 支持的操作系统版本
 

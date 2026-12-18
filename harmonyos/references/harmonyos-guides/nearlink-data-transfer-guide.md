@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/nearlink-data
 title: 使用星闪传输数据
 breadcrumb: 指南 > 系统 > 网络 > Connectivity Kit（短距通信服务） > 星闪 > 使用星闪传输数据
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:43+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:04af973a4bc919c49f0d141db5f9fd2a23ec2d14f7d5519f51447f479023d20f
+scraped_at: 2026-12-19T07:27:48+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:3b53b81d82c76243a3284f964a0a5326f7b8fde69ba5ad0ebaad6013e3deb0b6
 ---
 
 提供星闪数据传输相关的端口通道建立和数据收发等功能，同一设备可以同时承担数据发送端和接收端的角色。
@@ -150,7 +150,7 @@ content_hash: sha256:04af973a4bc919c49f0d141db5f9fd2a23ec2d14f7d5519f51447f47902
      // ...
    }
    ```
-9. 销毁端口。数据传输完成后，应用销毁端口，释放端口通道及相关资源。
+9. 数据传输完成后，应用销毁端口通道，释放端口通道及相关资源。
 
    ```typescript
    try {

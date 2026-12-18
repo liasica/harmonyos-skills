@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfusc
 title: ArkGuard混淆实践指导
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard源码混淆工具 > ArkGuard混淆实践指导
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:56+08:00
-doc_updated_at: 2026-07-28
-content_hash: sha256:0faa9f52919d5570b5fcb054c948f0276f13aacda252d109dbf6a89d591ddaa7
+scraped_at: 2026-12-19T07:27:07+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2d4e62f33ed146a0d3dfe95a74ed05dcd63f224be945f4b9429d5ecaf15dcfa5
 ---
 
 ## 概述
@@ -43,13 +43,13 @@ enable默认为false，默认不开启源码混淆功能（在DevEco Studio 5.0.
 
 使用Release模式构建HAR的步骤如下：
 
-**图 1** DevEco Studio选择release编译模式
+**图 1** DevEco Studio选择Release编译模式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/CitRx3BaQBe-UN5LJkDzJQ/zh-cn_image_0000002834464253.png?HW-CC-KV=V1&HW-CC-Date=20261215T145655Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDB3E33BDD9FEE1F333D0512BA011BB5D3AE2DF525AA0E5CF02C7BE0798FD502)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/lHxqr377QSSFGw7f_V5CEA/zh-cn_image_0000002838522939.png?HW-CC-KV=V1&HW-CC-Date=20261218T232707Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1C6C85809389EB61FE05FB98931AF7F72189DB4F4D86D0B03087AC5A39FD007)
 
 **图 2** DevEco Studio指定模块编译
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/uLRTNsG4QUGQ2ZctP5hh-Q/zh-cn_image_0000002806144500.png?HW-CC-KV=V1&HW-CC-Date=20261215T145655Z&HW-CC-Expire=31536000000&HW-CC-Sign=88E5756C26E9E5915BA1D75E5FE7F601E94D80420ED39A9BF320C4AA7D10B724)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Wdlz-DuOSzCQR1iZSKfnwA/zh-cn_image_0000002810523034.png?HW-CC-KV=V1&HW-CC-Date=20261218T232707Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7F88450801E3B513465327D61E99053A5793AB8C38E025444319CEA5E9E1EB0)
 
 ## 混淆配置能力
 
@@ -57,7 +57,7 @@ enable默认为false，默认不开启源码混淆功能（在DevEco Studio 5.0.
 
 若按照上述编译流程开启源码混淆，在API 12之前的版本，默认仅混淆参数名和局部变量名。从API 12版本起，默认启用四项推荐的混淆选项：-enable-property-obfuscation、-enable-toplevel-obfuscation、-enable-filename-obfuscation和-enable-export-obfuscation。开发者可以根据需要进一步修改混淆配置。
 
-如果在流水线开启混淆并使用release构建模式，在编译参数加上-p buildMode=release和-p debuggable=false。
+如果在流水线开启混淆并使用Release构建模式，在编译参数加上-p buildMode=release和-p debuggable=false。
 
 ### 混淆配置
 
@@ -65,13 +65,13 @@ enable默认为false，默认不开启源码混淆功能（在DevEco Studio 5.0.
 
 **图 3** 编译配置文件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/8dFGWVEUQZ-TnzhQIbxnfA/zh-cn_image_0000002834384259.png?HW-CC-KV=V1&HW-CC-Date=20261215T145655Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C71C155FC5C42AE3725B9F192CFB1DA69D8A5CD36E839F181B15E2483A96ECD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/_yIYbqAIREeO00GV8gLPlQ/zh-cn_image_0000002838482969.png?HW-CC-KV=V1&HW-CC-Date=20261218T232707Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF6B635379E77511E3035B25C0741947DFE82019EA5B1D529D5FBF325482B6DE)
 
 新建工程时，每个模块下都有obfuscation-rules.txt文件，用于配置混淆。
 
 **图 4** 混淆配置文件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/c_2Ao7b3Q0uhEXdqW3D_1A/zh-cn_image_0000002805984568.png?HW-CC-KV=V1&HW-CC-Date=20261215T145655Z&HW-CC-Expire=31536000000&HW-CC-Sign=F16FE1D1D8779DC107A81E982E901EA306EB89408E2CED25FFE450A31E3CDFEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/AV82xLq-TFCiIwCG_kIu_w/zh-cn_image_0000002810363042.png?HW-CC-KV=V1&HW-CC-Date=20261218T232707Z&HW-CC-Expire=31536000000&HW-CC-Sign=75B6AC9326A9ABE3EE8C04CC16C65488254FC3B7D52B62611B30E5F1DF26D180)
 
 在上图中，obfuscation-rules.txt文件中添加了-enable-property-obfuscation和-enable-toplevel-obfuscation开关，表示已启用属性混淆和顶层作用域名称混淆。
 
@@ -93,8 +93,8 @@ DevEco Studio混淆选项及功能描述如下：
 | -print-namecache | 名称缓存输出 |
 | -apply-namecache | 名称缓存复用 |
 | -print-kept-names | 输出未混淆名单 |
-| -extra-options strip-language-default | 缩减语言预置白名单 |
-| -extra-options strip-system-api-args | 缩减系统预置白名单 |
+| -extra-options strip-language-default | 缩减预置语言白名单 |
+| -extra-options strip-system-api-args | 缩减预置系统白名单 |
 | -extra-options strip-not-compiled-module-name | 不保留未参与编译模块名称 |
 | -keep-parameter-names | 保留声明文件参数 |
 | -enable-lib-obfuscation-options | 合并依赖模块选项 |
@@ -143,7 +143,7 @@ DevEco Studio混淆选项及功能描述如下：
 
     **图 5** DevEco Studio编译产物与缓存文件
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/l7WzewU9SQ6-ENr_lM_REg/zh-cn_image_0000002834464255.png?HW-CC-KV=V1&HW-CC-Date=20261215T145655Z&HW-CC-Expire=31536000000&HW-CC-Sign=349A024D77405F4919A24F146CAE85E15FBA14AA93BEE55FE552C5382B731FB5)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/OMUINmWuTYS848RDLCYZ4Q/zh-cn_image_0000002838522941.png?HW-CC-KV=V1&HW-CC-Date=20261218T232707Z&HW-CC-Expire=31536000000&HW-CC-Sign=78616BC066B8A11091F43D1A5BD215EB121F8B85F49BE1E7C02CE8E9BD11B072)
 
 ## 调试
 

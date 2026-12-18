@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-f
 title: "@ohos.FusionConnectivity.ranging (融合测距模块)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.FusionConnectivity.ranging (融合测距模块)
 category: harmonyos-references
-scraped_at: 2026-09-10T06:27:00+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:2769ddd6aea993594bff41772f485c710c2a5ab3aa4954e9bfcfdc18999d1eba
+scraped_at: 2026-12-19T07:32:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:bde17a7abc68cd20f53e2ac8bd8bb6d700deac26224630fd6df757f87ff2b7bc
 ---
 
 本模块基于星闪技术，为应用提供设备测距功能，适用于智能防丢、近场找物、数字钥匙等需要获取设备间精确距离的场景。主要功能特性包括：
 
-* 支持近场链路星闪[HADM](../harmonyos-guides/fusion-connectivity-terminology.md#hadm)测距类型，实现高精度距离测量。
+* 支持星闪[HADM](../harmonyos-guides/fusion-connectivity-terminology.md#hadm)测距类型，实现高精度距离测量。
 * 支持主动测距模式，获取目标设备的距离、角度和信号强度信息。
 * 支持被动测距模式，设备可作为测距信标被其他设备发现和测量。
 * 支持测距状态变化订阅，实时监听设备测距开始、停止等状态通知。
@@ -41,7 +41,7 @@ isRangingSupported(): boolean
 
 | 类型 | 说明 |
 | --- | --- |
-| boolean | 是否支持测距功能。true表示支持，false表示不支持。 |
+| boolean | 是否支持测距特性。true表示支持，false表示不支持。 |
 
 **示例**：
 
@@ -59,10 +59,10 @@ try {
 
 getRangingCapability(): Promise<RangingCapabilitySupported>
 
-查询本端设备支持的测距能力，使用Promise异步回调。
+查询本端设备支持的测距能力类型，使用Promise异步回调。
 
 * 建议先使用[isRangingSupported](js-apis-fusionconnectivity-ranging.md#rangingisrangingsupported)判断本端是否支持测距特性。仅在特性支持的情况下才能使用融合测距的功能。
-* 获取成功后，使用Promise异步返回测距类型是否支持。仅当[nearlinkHadm](js-apis-fusionconnectivity-ranging.md#rangingcapabilitysupported)值为true，才可以使用[startRanging](js-apis-fusionconnectivity-ranging.md#rangingstartranging)发起星闪[HADM](../harmonyos-guides/fusion-connectivity-terminology.md#hadm)测距，或使用[startPassiveRanging](js-apis-fusionconnectivity-ranging.md#rangingstartpassiveranging)启动被动测距。
+* 获取成功后，使用Promise异步返回测距能力类型是否支持。仅当[nearlinkHadm](js-apis-fusionconnectivity-ranging.md#rangingcapabilitysupported)值为true，才可以使用[startRanging](js-apis-fusionconnectivity-ranging.md#rangingstartranging)发起星闪[HADM](../harmonyos-guides/fusion-connectivity-terminology.md#hadm)测距，或使用[startPassiveRanging](js-apis-fusionconnectivity-ranging.md#rangingstartpassiveranging)启动被动测距。
 
 **起始版本**：26.0.0
 
@@ -76,7 +76,7 @@ getRangingCapability(): Promise<RangingCapabilitySupported>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise<[RangingCapabilitySupported](js-apis-fusionconnectivity-ranging.md#rangingcapabilitysupported)> | Promise对象，返回本端设备支持的测距类型。 |
+| Promise<[RangingCapabilitySupported](js-apis-fusionconnectivity-ranging.md#rangingcapabilitysupported)> | Promise对象，返回本端设备支持的测距能力类型。 |
 
 **错误码**：
 
@@ -115,7 +115,7 @@ startRanging(params: RangingParams, callback: Callback<RangingResult>): void
 * 若本端设备已与目标设备建立了星闪连接，调用此接口会直接向目标设备发起测距。
 * 若本端设备与目标设备未建立星闪连接，该接口将执行以下流程：
   1. 融合测距服务内部先尝试与目标设备建立连接，连接成功后进行配对和加密操作。配对时需要用户主动在设备上操作授权。如果用户拒绝授权或者超时未授权，本次测距将会停止，停止状态会通过[onRangingStateChange](js-apis-fusionconnectivity-ranging.md#rangingonrangingstatechange)接口注册的callback通知，停止后需在应用侧主动调用[stopRanging](js-apis-fusionconnectivity-ranging.md#rangingstopranging)接口停止测距并释放测距资源。
-  2. 连接完成后，测距服务会先查询目标设备是否支持对应的测距服务[UUID](../harmonyos-guides/terminology.md#uuid)，确认服务支持后自动发起测距；如果在连接后，对端设备不支持测距服务[UUID](../harmonyos-guides/terminology.md#uuid)，融合测距服务内部会主动断开与对端设备已建立的连接，并通过回调通知测距停止。
+  2. 连接完成后，测距服务会先查询目标设备是否支持对应的测距服务[UUID](../harmonyos-guides/terminology.md#uuid)，确认服务支持后自动发起测距；如果在连接后，目标设备不支持测距服务[UUID](../harmonyos-guides/terminology.md#uuid)，融合测距服务内部会主动断开与目标设备已建立的连接，并通过回调通知测距停止。
 
 开始测距后，可通过[onRangingStateChange](js-apis-fusionconnectivity-ranging.md#rangingonrangingstatechange)实时监听测距状态变化，测距结果通过本接口中的入参callback返回。
 
@@ -125,7 +125,7 @@ startRanging(params: RangingParams, callback: Callback<RangingResult>): void
 
 **说明** 
 
-* 使用测距接口前，需先通过[getRangingCapability](js-apis-fusionconnectivity-ranging.md#ranginggetrangingcapability)确认设备支持对应的测距类型。
+* 使用测距接口前，需先通过[getRangingCapability](js-apis-fusionconnectivity-ranging.md#ranginggetrangingcapability)确认设备支持对应的测距能力类型。
 * 使用星闪[HADM](../harmonyos-guides/fusion-connectivity-terminology.md#hadm)测距时，本端设备在发起主动测距后，无法使用被动测距模式。如需使用被动测距，需先调用[stopRanging](js-apis-fusionconnectivity-ranging.md#rangingstopranging)停止主动测距。
 * 对同一设备连续重复调用[startRanging](js-apis-fusionconnectivity-ranging.md#rangingstartranging)会提示设备已发起测距并返回错误码34900051。如需对同一设备再次发起测距，需先调用[stopRanging](js-apis-fusionconnectivity-ranging.md#rangingstopranging)停止之前的测距后重新调用。
 * 如果启动测距时，对应类型的测距服务已下线，那么调用本接口时会抛出服务未使能错误码34900053。
@@ -257,11 +257,11 @@ try {
 
 startPassiveRanging(capabilityType: RangingTypes): Promise<number>
 
-启动被动测距模式。本端设备将作为测距信标广播测距数据包，允许其他支持对应测距类型的主动测距设备发现本端设备。典型应用场景包括：本端设备作为被定位标签或防丢贴片、固定信标部署等，适用于本端需要被其他设备测量距离的场景。
+启动被动测距模式。本端设备将作为测距信标广播测距数据包，允许其他支持对应测距能力类型的主动测距设备发现本端设备。典型应用场景包括：本端设备作为被定位标签或防丢贴片、固定信标部署等，适用于本端需要被其他设备测量距离的场景。
 
 **说明** 
 
-* 使用测距接口前，需先通过[getRangingCapability](js-apis-fusionconnectivity-ranging.md#ranginggetrangingcapability)确认设备支持对应的测距类型。
+* 使用测距接口前，需先通过[getRangingCapability](js-apis-fusionconnectivity-ranging.md#ranginggetrangingcapability)确认设备支持对应的测距能力类型。
 * 使用星闪[HADM](../harmonyos-guides/fusion-connectivity-terminology.md#hadm)测距时，本端设备在发起被动测距后，无法使用主动测距模式。如需使用主动测距，需先调用[stopPassiveRanging](js-apis-fusionconnectivity-ranging.md#rangingstoppassiveranging)停止被动测距。
 * 同一测距能力类型仅支持单次调用[startPassiveRanging](js-apis-fusionconnectivity-ranging.md#rangingstartpassiveranging)，成功后返回的handle对应独立的广播会话。
 * 如需对同一测距能力再次调用[startPassiveRanging](js-apis-fusionconnectivity-ranging.md#rangingstartpassiveranging)，需要先调用[stopPassiveRanging](js-apis-fusionconnectivity-ranging.md#rangingstoppassiveranging)结束本次的被动测距，如果直接再次调用，接口将返回错误码34900099。
@@ -324,7 +324,7 @@ try {
 
 stopPassiveRanging(handle: number, capabilityType: RangingTypes): void
 
-停止被动测距模式。根据指定的句柄和测距类型停止对应的被动测距广播，并清理相关资源。
+停止被动测距模式。根据指定的句柄和测距能力类型停止对应的被动测距广播，并清理相关资源。
 
 **说明** 
 
@@ -510,7 +510,7 @@ if (isRegistered) {
 
 ## RangingParams
 
-测距参数，用于指定主动测距的目标设备和测距类型。
+测距参数，用于指定主动测距的目标设备和测距能力类型。
 
 **起始版本**：26.0.0
 
@@ -559,7 +559,7 @@ if (isRegistered) {
 
 ## RangingCapabilitySupported
 
-描述设备支持的测距类型。
+描述设备支持的测距能力类型。
 
 **起始版本**：26.0.0
 

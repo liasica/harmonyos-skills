@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-playbac
 title: 使用AVPlayer播放视频(ArkTS)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(ArkTS) > 播放 > 使用AVPlayer播放视频(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:53+08:00
+scraped_at: 2026-12-19T07:28:17+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:93bf700f89a7bff4b99fd1baf8512bbcc256044bed58352a3a17f8d30f88951b
+content_hash: sha256:deb93f579bb6412c45e2d8cd67a8b9d6b227092e16c2131ac9820c87bb196d83
 ---
 
 当前提供两种视频播放开发的方案：
@@ -19,7 +19,7 @@ content_hash: sha256:93bf700f89a7bff4b99fd1baf8512bbcc256044bed58352a3a17f8d30f8
 
 **图1** 播放状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/Er1WbMSdR1iyFY8k-LmbzQ/zh-cn_image_0000002834385741.png?HW-CC-KV=V1&HW-CC-Date=20261215T145603Z&HW-CC-Expire=31536000000&HW-CC-Sign=4560829FACF256B51F43DE5B7E0F32B1CB9A76E41DDFA9ABE223A0C1E72DF179)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Y-g7Eg6yR3WoyJbBwLhzYA/zh-cn_image_0000002810364524.png?HW-CC-KV=V1&HW-CC-Date=20261218T232816Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFFEAD1AA779D8DE608046CE8ADDB00064EA0163B4F800AEA247C2F17D7AACFF)
 
 状态的详细说明请参考[AVPlayerState](../harmonyos-references/arkts-apis-media-t.md#avplayerstate9)。当播放处于prepared / playing / paused / completed状态时，播放引擎处于工作状态，这需要占用系统较多的运行内存。当客户端暂时不使用播放器时，调用reset()或release()回收内存资源，做好资源释放。
 

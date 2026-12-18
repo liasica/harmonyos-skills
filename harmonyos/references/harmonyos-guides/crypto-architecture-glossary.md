@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-archit
 title: Crypto Architecture Kit术语
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > Crypto Architecture Kit术语
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:23+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:88c490966f4e443ee35d9916ec61865e7bce37e7402974e546925bb5a2a4705a
+scraped_at: 2026-12-19T07:27:40+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:9ec5082155d009c242718adcb167b6ebbd1ff3e21bec3d119963f0c0f8a634fa
 ---
 
 ## 数字
@@ -154,7 +154,7 @@ PKCS#1标准定义了RSA密钥的格式，加密方案RSAES-OAEP和RSAES-PKCS1-v
 
 ### PKCS#5 Public-Key Cryptography Standards (PKCS) #5；公钥密码标准5
 
-PKCS#5是基于口令的加密标准，其中还定义了PKCS5填充算法，只支持8字节填充。
+PKCS#5是基于密码的加密标准，其中还定义了PKCS#5填充算法，只支持8字节填充。
 
 ### PKCS#7 Public-Key Cryptography Standards (PKCS) #7；公钥密码标准7
 

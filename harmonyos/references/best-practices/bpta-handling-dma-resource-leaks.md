@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-handling-d
 title: 运维态高效处理DMA资源泄漏
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 运维态稳定性分析 > 资源泄漏类问题分析 > 运维态高效处理DMA资源泄漏
 category: best-practices
-scraped_at: 2026-12-16T17:15:29+08:00
+scraped_at: 2026-12-19T07:35:41+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:75246c04af430e763c35c759d6c2d2b52553eeb5acf5ab73a827fc9671a238c1
+content_hash: sha256:3d62dd0391885abafac0d475afedb01f00bc238bac0621e2b75999b03146b2dc
 ---
 
 ## 概述
@@ -18,7 +18,7 @@ DMA内存泄漏是指应用或驱动程序通过ION接口申请DMA Buffer后，�
 
 运维态处理流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/pNQvkapjRD2XkO_hPMBdtA/zh-cn_image_0000002835942759.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9BA366AC1A3E488E29A19DD0BA9918EC820F7B96B6D3A7ECC0A5098784000DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/1TzdtiH1QBabLYTmoRBTWg/zh-cn_image_0000002838552287.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BCB0C8EC2A9D5ABCCAB24E0206C4F8F3628F8F590F68725609E447B4DB1FEBE)
 
 ### 排查步骤
 
@@ -34,7 +34,7 @@ DMA内存泄漏是指应用或驱动程序通过ION接口申请DMA Buffer后，�
 
 资源泄漏信息详情页面如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/ywyd5jEiRN66ptYMaXxS_A/zh-cn_image_0000002807502766.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ACE95C2AD9D15F254C4589912558D07C1A4768439DC539479A6A1EB28A445A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/bGbKc2O3SIyz3XdB2zR3OQ/zh-cn_image_0000002810552376.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=60FFDFF8E8485EF9EE57065D073EE98105D31FF5131559B8AB6DD8DF0D36E3CD)
 
 **关键指标说明**
 
@@ -50,7 +50,7 @@ DMA内存泄漏是指应用或驱动程序通过ION接口申请DMA Buffer后，�
 
 故障详情页面如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/b-iMdu68QXy2kCfiQR4E9A/zh-cn_image_0000002807782758.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=2651BC64AB7FE577217B00FCA98014C270BB361FCB995B977D0340DF17D13014)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/uE6DbA9_S4qZAlnzXtlrWQ/zh-cn_image_0000002810392352.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=50BBF4641683427A7813591095FE2A408A25F9ED878861E036083FB4E64D7E4B)
 
 ## APMS平台DMA泄漏分析案例
 
@@ -60,13 +60,13 @@ DMA内存泄漏是指应用或驱动程序通过ION接口申请DMA Buffer后，�
 
 故障预警配置界面如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/6KsMx8fkS66MhPfGCMzpcg/zh-cn_image_0000002835662759.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F26E11C22B3DD5AF1CC7ACA905DC1373FA4632853E16A273C012BBBA2B0B156)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/kkqfOZVwTauZaX7OniaWcQ/zh-cn_image_0000002838672293.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=5512E5835ADB0123E0B21E040ADF6CFFC256FAC17355A8B629EC709EDDCC1A9C)
 
 创建告警之后，后台会开始收集数据。当泄漏达到告警阈值后，会触发故障预警。
 
 故障预警通知如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/IucuVXgtQiaP4sb5nrZr0Q/zh-cn_image_0000002835942761.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE8118FF371B1027E7F1317DF2F20203ECB7F5FC67878681464559BBE551AB40)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/BhRHULzyQLyV3c-eB2iN6w/zh-cn_image_0000002838672287.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=013AC0D53219499C66A82274CAD63C1901C0E02BA57FC781AC7057B95B8278E0)
 
 ### 问题查看与聚类
 
@@ -80,7 +80,7 @@ DMA资源泄漏聚类规则请参考[ASHMEM/DMA/GPU/GPU\_RS聚类规则](../harm
 
 故障告警页界面如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ZMjqDu1LQsWGFopSYa6FOg/zh-cn_image_0000002807502768.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=E74FF1ACECEF984E66AEF558848E4681BB67D02ABF9B611B1A991E819777B425)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/d-D1fxUjQdasqvY7BWwkmA/zh-cn_image_0000002810552356.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=D14A87CBB1432FB421E8F7E33E321897B0AF4DE849962621AD384B4FAAAD940B)
 
 **资源泄漏信息详情Top问题**
 
@@ -88,13 +88,13 @@ DMA资源泄漏聚类规则请参考[ASHMEM/DMA/GPU/GPU\_RS聚类规则](../harm
 
 DMA资源泄漏查询界面如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Onj8WqP2QYWK0JiGqxEW4Q/zh-cn_image_0000002807782760.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=793FCF3CD6CD5E9E83575AEB3246BCFBF9024B7109E509360D6BAC6294293F22)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/vESK6r23R3CcbvLqSqtnww/zh-cn_image_0000002810392344.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=A231BC4EDF90CB95C94651EC7426EF401EB7EBB55E1F63D48CD56DA141B9AC6A)
 
 在资源泄漏信息详情中，可查看当前应用的DMA资源泄漏情况。
 
 DMA资源泄漏信息详情如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/pvCNvaLdRWu8QNPIPYy6EA/zh-cn_image_0000002835662761.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBF077B23EE64EA6225221CE38BA6CCCBFAADCFBF109068C3F3B7898B3E8C89E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Tet696kmS42-NytUKQ2zyg/zh-cn_image_0000002838672307.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=C37263D7E0A4625008FEB3E9331C638BE389E53D556A6AE909D2B3047C2ED107)
 
 ### 根因定位与分析
 
@@ -104,7 +104,7 @@ DMA资源泄漏信息详情如下所示：
 
 证据链详情如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/eGOjxldCTKu5006S06W7Xw/zh-cn_image_0000002835942763.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=40369C9A6F95DCCA3CA43C4294CAFE1925C5DD090EB37D1A83672527CB844E68)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/hOczIk-DTOSAmjpy_fsnJQ/zh-cn_image_0000002838552263.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=0583DF64900C59237B784DEEF4CBCDD459682C41C243294A81F8F5F97D07E499)
 
 **现场数据分析**
 
@@ -112,7 +112,7 @@ DMA资源泄漏信息详情如下所示：
 
 现场数据详情如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/KPvHJ4ScRjSY0Z0J59hU2w/zh-cn_image_0000002807502770.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7E61B917960BB1A9FFC5C713E82593DD6878C5A28ABA51A20DB1D2F12A63A6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/pGx7WZxQRLq5Xu7mFdlkVQ/zh-cn_image_0000002810392342.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB5E31AB7827D76C8735273515DAE28457B2811D74727FE5E6B1C40A2A3E9198)
 
 **线程调用栈信息**
 
@@ -122,15 +122,15 @@ DMA资源泄漏信息详情如下所示：
 
 堆栈信息分析界面如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/b3v0ZT0qTh-kpMTcKqAuDA/zh-cn_image_0000002807782762.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F19DAC07EC837652EE6B06EB6A9346583A3AB549B9CF5E33311FDDF4D2B9104)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/VHf7S0J-TGmK-FsyUUkY_g/zh-cn_image_0000002810552382.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B396AC36DE6DFBD6CF8291EF9D0D4F1FC09A2083055117D4F431E023D5C2896)
 
 堆栈树分配界面如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/1b6Jmw6GRxSOV_2jnlAwdQ/zh-cn_image_0000002835662763.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=674284056FA8B4FA6C4B7B21F91F31BA3B571CC566FBBCB9B466FF8CF56D5EF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/EO0z9SYiTyWDXOQJ6qVdGA/zh-cn_image_0000002810392372.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=D46E9F19B72308F5E128324D5BA394425AA77788800F6640640AAB0A8CDA9347)
 
 火焰树界面如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/ZySl7y1hQEaXKe-cXKAmgA/zh-cn_image_0000002835942765.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC70F45B35B3EFA3583318FE9AA4DDB9BD6AD24856577AFAB9848BA3297D9224)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/PJTBRhBrSmmJ1Xjjp8uBkg/zh-cn_image_0000002838672309.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1232114F8C60EE6D83ABFD8B9472B968441E35B5A897143EE2161A7BF031073)
 
 **下钻分析**
 
@@ -138,7 +138,7 @@ DMA资源泄漏信息详情如下所示：
 
 下钻分析界面如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/SfJYvhoQSM-PqYXBC1EOaQ/zh-cn_image_0000002807502772.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=5747F215FABB75D8AF95664BFA1CAF04DC8FC1507F5224DD090193AEFAA750F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/CngLS1iNSSSbIDIyzAQZkQ/zh-cn_image_0000002810392356.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=E351F379E98EFA33AC9762601B5532CF0C2D2F792633F14DA679458B8A8B6608)
 
 ### 修复建议验证与闭环
 
@@ -150,7 +150,7 @@ DMA资源泄漏信息详情如下所示：
 
 修复建议界面如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/vCUs7b-QR6CTIvw68COwQw/zh-cn_image_0000002807782764.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5CDAA612C279857FA519288E340FA5846E24E102A90F3E549FCDA28236F02CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/7Jy9zqZ2R8e9TxvGFVnoSw/zh-cn_image_0000002810552374.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=032B03F035B02C6D8E57904D65807AE0BF4F9A902FCE72A8D5812F578E6D180A)
 
 **验证与闭环**
 
@@ -166,7 +166,7 @@ Operation Analyzer平台是指DevEco Studio的Operation Analyzer插件。在DevE
 
 Operation Analyzer平台界面如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ZwqyiX29RMugaC672DOIsw/zh-cn_image_0000002835662765.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=10A511634E3C64D2ACB5E96328E7D33F67E30389BDF9234A228F4A1CB2F4C5F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/QX-SoVjBQPeCfdS6PMXZqg/zh-cn_image_0000002838552281.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABFAB0C1C4DF57D623241B7233E2C9FC964DF8B73F0D1B411E4A317E4644B6C1)
 
 ### 问题分析
 
@@ -176,17 +176,17 @@ Operation Analyzer平台界面如下所示：
 
 问题详情页如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/E8iH2SlRSOmxPCiZcKbuMA/zh-cn_image_0000002835942767.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=C29AD12CDA7EC5033023F6C79AD09689CDEC5411F4F2B6847FC617CF508B621A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/HXawgdNpQT2uBIuNrZiXvg/zh-cn_image_0000002838672305.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=43713B044A137FBFFA5C6670D409E50A4E6B14FD6D2015F7D7ECD9B41A9CF9C8)
 
 Operation Analyzer平台的问题详情页同APMS平台功能相同，开发者可查看证据链与修复建议排查问题。如果修复建议不能支撑解决问题，可进一步查看现场数据、线程调用栈profiler进行具体分析。
 
 现场数据界面如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/ULQMuuuWQdGVPbqh13yHlg/zh-cn_image_0000002807502774.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A63BDF6AF589661428B237D496796081B1A7AEA80A0EC53AE62A64DEF1F215D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/Y1MVmqZRRQaIs4GL2UcHHA/zh-cn_image_0000002810552364.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FDDF426661025C634D38208D373F15D99CCE2F68813440391E2227BE3CE22CE)
 
 线程调用栈profiler界面如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/iah1aCsHR5G96tqES27pMA/zh-cn_image_0000002807782766.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8475FB3A0FE836FF30B3A8DB312968FA5497CB44A8D9B53FDCFC366A0337B23)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/QmNUqnFqRE2XURg8vn0_xg/zh-cn_image_0000002838552285.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=580FC4E8EBF976AD65654977ABADF3A078EE45F916A708DF07DF36264C083EA5)
 
 **Operation Analyzer关联离线符号表**
 
@@ -194,11 +194,11 @@ Operation Analyzer平台提供了堆栈还原的能力，可以通过上传符�
 
 关联离线符号表界面如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/PcaNB5atTq6AqUJtgxpaLg/zh-cn_image_0000002835662767.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=43F5C15EF240E2E174FF7D55DE538150AB747A68137303EC511BC1CBA79AF787)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/9GvQLfJrTn2ABm49lV06rw/zh-cn_image_0000002838672303.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB8272CBB5DCA89F700A1C69720AC25D8F1DCD9496DEF0BB42ECADB4C00ECF02)
 
 上传符号表界面如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/4_7W2fVaSZG4QvOgoaNP7A/zh-cn_image_0000002835942769.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD6E57444BC3887E7340689B9E4EC45883FB08A38B5E41B5D0A7966AAC4BBBAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/QJKwrgufSF-PzfJWYb7wxg/zh-cn_image_0000002810392360.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9FADDD1E618CD450BFDF0689FBA51265D0F538E33B9B33EB56E3833B649FE62)
 
 **Operation Analyzer关联代码**
 
@@ -206,11 +206,11 @@ Operation Analyzer平台提供了堆栈还原的能力，可以通过上传符�
 
 关联代码界面如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/yewW9wRVSK6YU7jAN8uftQ/zh-cn_image_0000002807502776.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=787B8D864ECD2F9D4784EDF8E8F65249E7395F85EA6101B2531DFA54B4E4E7FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/QADPVTA2Ria1y5CrpldGDw/zh-cn_image_0000002810552384.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C672B07B5EE72F68AE424691C62811BD1DC80DA8AFE616214B11AEA7F39EA32)
 
 查看故障处源码步骤如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tGkUrDx2Sy2I58clOGfgbA/zh-cn_image_0000002807782768.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=9615DC58D546AC18AA0439BF428D2D76FCB4231D31655347D14843567C3EC31E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/5WyMoFFNTXuk80NEI2CVaA/zh-cn_image_0000002838672295.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=855F166D70639610A8D484555B22F4ECA1A5802F91CAA2E39EB0D371339B071B)
 
 ### 问题修复
 
@@ -218,4 +218,4 @@ Operation Analyzer平台会给出故障分析与修复建议，开发者可根�
 
 问题修复界面如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/GPU__IFxSri-e1LXNUhw4g/zh-cn_image_0000002835662769.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=34AFA1E3C5E3D5A8718DD039DE5A65505B1E796274B6E73036A571ABEE8E4964)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/1AWnR8IiQhiUVf4BM6LuQw/zh-cn_image_0000002810392346.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B0B34A46D66B46BEBE521EBAA7266DB6C260E8D9F819EB37F917E60A65C7730)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: button
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 基础组件 > button
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:23+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:5d13d618202bc079e0ed814226f2ec2500cfcef500e3bc2d915d37c2cd907272
+scraped_at: 2026-12-19T07:31:09+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:95ef4672a4e3459391995d81910d726c6aa24bdcf0d359ddb2783c03f0d845be
 ---
 
 **说明** 
@@ -24,7 +24,7 @@ content_hash: sha256:5d13d618202bc079e0ed814226f2ec2500cfcef500e3bc2d915d37c2cd9
 
 | 名称 | 类型 | 默认值 | 必填 | 描述 |
 | --- | --- | --- | --- | --- |
-| type | string | - | 否 | 不支持动态修改。默认展示为胶囊型按钮，与标准胶囊按钮不同的是，四边圆角可以通过border-radius分别指定。该属性可选值包括：  - capsule：胶囊型按钮，带圆角按钮，有背景色和文本。  - circle：圆形按钮，支持放置图标。  - text：文本按钮，仅包含文本显示。  - arc：弧形按钮，仅支持智能穿戴。  - download：下载按钮，额外增加下载进度条功能。 |
+| type | string | capsule | 否 | 不支持动态修改。默认展示为胶囊型按钮，与标准胶囊按钮不同的是，四边圆角可以通过border-radius分别指定。该属性可选值包括：  - capsule：胶囊型按钮，带圆角按钮，有背景色和文本。  - circle：圆形按钮，支持放置图标。  - text：文本按钮，仅包含文本显示。  - arc：弧形按钮，仅支持智能穿戴。  - download：下载按钮，额外增加下载进度条功能。 |
 | value | string | - | 否 | button的文本值。 |
 | icon | string | - | 否 | button的图标路径，图标格式为jpg，png和svg。 |
 | placement5+ | string | end | 否 | 仅在type属性为缺省时生效，设置图标位于文本的位置，可选值为：  - start：图标位于文本起始处。  - end：图标位于文本结束处。  - top：图标位于文本上方。  - bottom：图标位于文本下方。 |
@@ -150,4 +150,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/pZNxNlgiTYCG1fXhRuis8Q/zh-cn_image_0000002834387557.png?HW-CC-KV=V1&HW-CC-Date=20261215T150022Z&HW-CC-Expire=31536000000&HW-CC-Sign=526ED29E912227F1B83E467066B774C43B55595ECB47617A9571F6D324DC61EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/HBPGwqsgRT-VtHtpuJ5kbA/zh-cn_image_0000002810366330.png?HW-CC-KV=V1&HW-CC-Date=20261218T233109Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEAC7091911E6506C0333FE9158AB29C6FFE090CE475587D71F9A776D79FDD0D)

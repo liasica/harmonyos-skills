@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 订阅阻断类事件
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 安全审计 > 多客户端订阅场景（C/C++） > 订阅阻断类事件
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:25+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:89b63ca9f579b3a1ea66c36ff549f37af724959192b16b1e4fcd0431dbf507cf
+scraped_at: 2026-12-19T07:27:42+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:cbbc1b1b79e7c1d6458e8cae71d26624d0cfbcd2e75c2aa70ee2d745f175c1d2
 ---
 
 ## 场景介绍
 
-从6.0.0(20) 开始，新增提供统一的安全审计数据多客户端订阅/取消订阅、添加/删除过滤条件、阻断接口，应用可以获取设备上的安全审计数据（如下表），并按需进行订阅、过滤与阻断，以支撑审计相关业务。
+从API版本6.0.0(20) 开始，新增提供统一的安全审计数据多客户端订阅/取消订阅、添加/删除过滤条件、阻断接口，应用可以获取设备上的安全审计数据（如下表），并按需进行订阅、过滤与阻断，以支撑审计相关业务。
 
 | 审计事件ID | 说明 |
 | --- | --- |
@@ -31,7 +31,7 @@ content_hash: sha256:89b63ca9f579b3a1ea66c36ff549f37af724959192b16b1e4fcd0431dbf
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/ryDBiYwgRZuzfatLB8Xzwg/zh-cn_image_0000002834465455.png?HW-CC-KV=V1&HW-CC-Date=20261215T145724Z&HW-CC-Expire=31536000000&HW-CC-Sign=47AA79CB53A8DC22EC50367248CD571F603BD5E004250D3E2ADEBDB8D7EE4ED7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/fudYMn7LTsCwFIA4CTlWcw/zh-cn_image_0000002810524244.png?HW-CC-KV=V1&HW-CC-Date=20261218T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD1823565F373F46DC2C664912F22561D72528C714A560FFC55778E6895B395A)
 
 **流程说明：**
 

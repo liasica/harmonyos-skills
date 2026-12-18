@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/interthread-c
 title: ArkTS线程间通信概述
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS并发 > 并发线程间通信 > ArkTS线程间通信概述
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:53+08:00
+scraped_at: 2026-12-19T07:27:05+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:0688391b06eb5c6e217909683e962f511378190d48a406d78d027f6df50a4df4
+content_hash: sha256:11ee9e4f293d8a0a85244330592f3d35e1f21d6f71d071559ec8ac5706524b37
 ---
 
 线程间通信指并发多线程间的数据交换行为。由于ArkTS语言兼容TS/JS，其运行时实现与其它JS引擎一样，采用基于Actor内存隔离的并发模型。
@@ -16,7 +16,7 @@ content_hash: sha256:0688391b06eb5c6e217909683e962f511378190d48a406d78d027f6df50
 
 图1 序列化反序列化原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/PxdB67lqTO61xjxaAGLZZQ/zh-cn_image_0000002834464231.png?HW-CC-KV=V1&HW-CC-Date=20261215T145653Z&HW-CC-Expire=31536000000&HW-CC-Sign=1776CEDCD48DA7C4F34B79D708F45D1C118C25DEDC070E64C171417CD41E6AD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/uqVcJc7PSficsBJB3wonlg/zh-cn_image_0000002838522917.png?HW-CC-KV=V1&HW-CC-Date=20261218T232704Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC6E80A5B09724A028E2A18B5C9DC1A719F9FF361456085C31EF7F1F9AE8B727)
 
 ArkTS目前主要提供两种并发能力支持线程间通信：TaskPool和Worker。
 

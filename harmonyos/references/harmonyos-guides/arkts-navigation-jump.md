@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigat
 title: Navigation页面路由
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 设置组件导航和页面路由 > 组件导航(Navigation) (推荐) > Navigation页面路由
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:00+08:00
+scraped_at: 2026-12-19T07:27:12+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:f00d7d3a4ac110ac6a4fbf74bd63334d0236cbd11afffd7475b089382dc2516c
+content_hash: sha256:cd8c79ea3861e0ac24ae968b090a0653b69af71303e734645601d5b16269305e
 ---
 
 [Navigation](../harmonyos-references/ts-basic-components-navigation.md)路由相关操作均基于导航控制器[NavPathStack](../harmonyos-references/ts-basic-components-navigation.md#navpathstack10)提供的方法实现，每个Navigation都需要创建并传入一个NavPathStack对象，用于管理页面。NavPathStack主要提供了页面跳转、页面返回、页面替换、页面删除、参数获取、路由拦截等功能。
@@ -700,4 +700,4 @@ export struct PageTwo {
    ```
 2. 工程配置文件[module.json5](module-configuration-file.md)中配置{"routerMap": "$profile:router\_map"}。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/lH4IT_QJQe2jvjKnBEP9qg/zh-cn_image_0000002805984848.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA3AE1273CD7A87CDE1C62A641D868EA0AA29EBF0EFB882D79D9862DF9E545E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/-exjFmtHTf-fyGGyaK-0Lg/zh-cn_image_0000002810363324.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5B0EAD906B4279D19E2610D68F41A5CD51B0F356A21C3744B41C97A74AD55D9)

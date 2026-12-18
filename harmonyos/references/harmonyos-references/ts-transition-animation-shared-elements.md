@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-transi
 title: 共享元素转场 (sharedTransition)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 动画 > 共享元素转场 (sharedTransition)
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:12+08:00
+scraped_at: 2026-12-19T07:30:58+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:04a1eebf02742044e28eb228867bc475a13d75b45e49abd7a897758aa2912c39
+content_hash: sha256:8a570f981e187da7bdc55fe3928ba32bd57f840d5493241859d53224b33b4cb2
 ---
 
 共享元素转场（sharedTransition）用于在页面跳转时实现共享元素位置、大小等的平滑过渡动画，使同一元素在不同页面间保持视觉连续性，提升用户体验和转场流畅度。可以通过设置组件的sharedTransition属性将该元素标记为共享元素并设置对应的共享元素转场动效。sharedTransition仅发生在[@ohos.router (页面路由)](js-apis-router.md)跳转时。
@@ -114,4 +114,4 @@ struct PageBExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/hYakblIuS82z3gwrfKUPeg/zh-cn_image_0000002834467363.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150012Z&HW-CC-Expire=31536000000&HW-CC-Sign=191AD102351901234F2103CAF71965945BE360D9E447DE2AB0EC9AC561B51887)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/qDcr_v9lR_imFSPYyeeWHw/zh-cn_image_0000002810526132.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233057Z&HW-CC-Expire=31536000000&HW-CC-Sign=A446153DDE38E7935456E8469D36692C883ADFEC3A3A7DE4D3193423056AA5FA)

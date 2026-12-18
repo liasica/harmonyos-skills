@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfusc
 title: ArkGuard混淆配置选项
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard源码混淆工具 > ArkGuard混淆配置选项
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:56+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:f5b417737d4832aa07dbdbb6440dec1ed252df22baaf609946f3d8a21ff6adaf
+scraped_at: 2026-12-19T07:27:07+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:36347202dd041f4dc2a0a2656096dff0b8f18e94019310a1aa7436f27ca6ecc7
 ---
 
-从API version 10开始，ArkGuard提供混淆配置选项来控制混淆效果。开发者可在[obfuscation-rules.txt](source-obfuscation-guide.md#混淆配置文件)文件中自定义这些选项。若开启混淆但未配置任何选项，则仅应用默认混淆效果，即混淆局部变量和参数名。
+从API版本10开始，ArkGuard提供混淆配置选项来控制混淆效果。开发者可在[obfuscation-rules.txt](source-obfuscation-guide.md#混淆配置文件)文件中自定义这些选项。若开启混淆但未配置任何选项，则仅应用默认混淆效果，即混淆局部变量和参数名。
 
 ## 混淆选项汇总
 
@@ -400,7 +400,7 @@ function add(a: number, b: number) {
 
 该选项支持输出未混淆名单和全量白名单，并支持配置**filepath**。**filepath**为可选参数，仅支持相对路径。相对路径的起始位置为混淆配置文件的当前目录。**filepath**参数中的文件名请以.json为后缀。
 
-从API version 18开始，支持输出未混淆名单和全量白名单。
+从API版本18开始，支持输出未混淆名单和全量白名单。
 
 当**filepath**参数缺省时，未混淆名单（keptNames.json）和全量白名单（whitelist.json）默认输出到缓存路径build/default/cache/{...}/release/obfuscation中。
 
@@ -457,7 +457,7 @@ function add(a: number, b: number) {
 
 如果开发者需要混淆这部分代码，需要配置-extra-options strip-language-default选项。
 
-从API version 18开始，支持此选项。
+从API版本18开始，支持此选项。
 
 开发者可通过以下方式确定混淆工具默认保留的API的具体减少范围：
 
@@ -469,7 +469,7 @@ function add(a: number, b: number) {
 
 需要混淆这部分代码时，配置-extra-options strip-system-api-args选项。
 
-从API version 18开始，支持此选项。
+从API版本18开始，支持此选项。
 
 系统API白名单文件（systemApiCache.json）的ReservedLocalNames、ReservedPropertyNames和ReservedGlobalNames字段可以查看系统API白名单的具体内容。系统API白名单文件位于模块目录下build/default/cache/{...}/release/obfuscation路径中，记录了SDK中的接口与属性名称，与其重名的源码不会被混淆。
 
@@ -483,7 +483,7 @@ function add(a: number, b: number) {
 
 开发者可通过配置-extra-options strip-not-compiled-module-name选项来混淆与未参与编译的模块同名的文件。
 
-从API version 22开始，支持此选项。
+从API版本22开始，支持此选项。
 
 开启该选项后，仅编译的模块及其直接和间接依赖的本地源码HAR模块名称加入混淆白名单，其余模块名称不会被保留。
 
@@ -528,7 +528,7 @@ function add(a: number, b: number) {
 
 ## -keep-parameter-names
 
-从API version 18开始，支持保留声明文件中对外接口的参数名称。开启此选项后，有如下效果：
+从API版本18开始，支持保留声明文件中对外接口的参数名称。开启此选项后，有如下效果：
 
 * 对于函数与类中成员方法，如果函数或方法名称没有被混淆，则保留其参数名称。
 * 对于类的构造器，如果类名没有被混淆，则保留构造器中的参数名称。
@@ -542,7 +542,7 @@ function add(a: number, b: number) {
 
 配置此开关后，依赖模块的混淆选项将被合并到当前编译模块的混淆配置中。
 
-从API version 18开始，支持此选项。
+从API版本18开始，支持此选项。
 
 混淆配置分为[混淆选项](source-obfuscation-rule-options.md#混淆选项汇总)和[保留选项](source-obfuscation-keep-options.md)：
 
@@ -553,7 +553,7 @@ function add(a: number, b: number) {
 
 ## -use-keep-in-source
 
-从API version 19开始，支持在.ts和.ets源码中通过以下两种注释标记到白名单中，不支持在声明文件中使用。
+从API版本19开始，支持在.ts和.ets源码中通过以下两种注释标记到白名单中，不支持在声明文件中使用。
 
 // @KeepSymbol：用来标记需要保留的名称，通常写在代码上一行，表示该名称在编译时不会被混淆。
 
@@ -681,7 +681,7 @@ function add(a: number, b: number) {
 
    仅支持标记并保留注解声明。标记注解成员无效，注解成员本身不会被混淆。
 
-   从API version 20开始，支持标记注解声明。
+   从API版本20开始，支持标记注解声明。
 
    ```typescript
    // 保留被标记的注解声明，MyAnnotation不会被混淆
@@ -740,7 +740,7 @@ enum MyEnum {
 
 ## -keep-object-props
 
-从API version 23开始，支持使用-keep-object-props配置选项保留对象字面量中的属性名称和字符串属性名称。使用方法如下：
+从API版本23开始，支持使用-keep-object-props配置选项保留对象字面量中的属性名称和字符串属性名称。使用方法如下：
 
 * 仅开启属性混淆（-enable-property-obfuscation）时，配置保留对象字面量（-keep-object-props）选项后，对象字面量中的属性名称会被收集到白名单中，不会被混淆。
 * 同时开启属性混淆（-enable-property-obfuscation）和字符串属性混淆（-enable-string-property-obfuscation）时，配置保留对象字面量（-keep-object-props）选项后，对象字面量中的属性名称和字符串属性名称会被收集到白名单中，不会被混淆。
@@ -807,7 +807,7 @@ interface TypeLiteralDemo {
   'typeLiteral5': string
 }
 
-// -keep-object-props不生效场景：Symbol.iterator及"dynamic"+"Property"均为复杂的计算属性，在开启属性混淆或者开启属性混淆和字符串属性混淆的前提下，开启-keep-object-props选项前后均不会被混淆。
+// -keep-object-props不生效场景：Symbol.iterator 及 "dynamic" + "Property" 均为复杂的计算属性，在开启属性混淆或者开启属性混淆和字符串属性混淆的前提下，开启-keep-object-props选项前后均不会被混淆。
 const complexComputedPropertyObj = {
   [Symbol.iterator]: 'value',
   ["dynamic" + "Property"]: 'value'
@@ -816,7 +816,7 @@ const complexComputedPropertyObj = {
 
 ## -remove-nosideeffects-calls
 
-从API version 23开始，支持删除指定名称的方法调用，要求方法调用的返回值未被使用。该功能适用于删除自定义日志方法调用等场景。
+从API版本23开始，支持删除指定名称的方法调用，要求方法调用的返回值未被使用。该功能适用于删除自定义日志方法调用等场景。
 
 支持的方法调用方式有如下几种：
 

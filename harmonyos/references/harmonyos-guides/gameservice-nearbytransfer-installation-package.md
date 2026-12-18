@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-n
 title: 传输安装包
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 游戏近场快传（可选） > 开发指导 > 传输安装包
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:09+08:00
+scraped_at: 2026-12-19T07:28:36+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:bb8974aff2f4cbf3e593c66e29256a34dcc505bc58ac5370813b557f1300968d
+content_hash: sha256:48ba3270cf6d932c3061ba8747b7041c77707cbdf200f59095758d9f47b6e8f0
 ---
 
 游戏近场快传支持已安装游戏的玩家通过碰一碰或隔空传送将游戏安装包传输给未安装游戏的玩家，实现游戏传播效率的提升。
@@ -25,10 +25,10 @@ content_hash: sha256:bb8974aff2f4cbf3e593c66e29256a34dcc505bc58ac5370813b557f130
 
 1. 发送端设备打开游戏后在任意游戏界面与接收端设备通过[碰一碰](knock-share-between-phones-overview.md)触发安装包传输。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/z2bHU1dQQyyuE01sjmtspQ/zh-cn_image_0000002806146344.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FAD990BB6D6A51F33E371AC76D1916378C9F5DE6103843D2BCF3814E0774518)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/-iIj6XCQQb6pjmtqvkS7hw/zh-cn_image_0000002838484811.png?HW-CC-KV=V1&HW-CC-Date=20261218T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=855A11599056B82F557EF830D66192ADF9B831F6E748C31FA40A6C2129E4B39D)
 2. 若当前接收端已安装该游戏，则会打开该游戏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Z1JVWs1mS8iUnZWOZoZgOg/zh-cn_image_0000002834386103.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DF55EE05D55968F5EB7166507346A6D80FA8F12F5C80774B55972205478B651)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/kEDBePfETwK7H4DlWgXS-g/zh-cn_image_0000002810364884.png?HW-CC-KV=V1&HW-CC-Date=20261218T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=298083188161C4C141536E22B58F38BFC412AC16CC819E395832A9BBB6910778)
 
 ## 集成Game Service Kit实现安装包传输
 
@@ -36,7 +36,7 @@ content_hash: sha256:bb8974aff2f4cbf3e593c66e29256a34dcc505bc58ac5370813b557f130
 
 ### 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/anqrL4l0QtWjlHkB-ZaNYQ/zh-cn_image_0000002805986416.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AD075889889838F4940E8DE881BE536B7B4EA1D2F79346E15F721EF8C37E48D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/7mdJKbYeQaGfcuEyqb5fIg/zh-cn_image_0000002838524783.png?HW-CC-KV=V1&HW-CC-Date=20261218T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=31B37A5F309E6D7BD3D2BB8DAFF84BAEF8E3C7DBBA4790D7151C3C430E477354)
 
 1. 发送端设备打开游戏后与接收端设备通过[碰一碰](knock-share-between-phones-overview.md)或[隔空传送](gestures-share-overview.md)触发安装包传输。
 2. 发送端调用[create()](../harmonyos-references/gameservice-nearbytransfer.md#gamenearbytransfercreate)创建安装包传输任务。

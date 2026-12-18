@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-compon
 title: CanvasGradient
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 画布绘制 > CanvasGradient
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:11+08:00
+scraped_at: 2026-12-19T07:30:56+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:f9e3abfa3c43ac7be1f47d2646dc6683d86ff133ebd7f1989974fa3afae44fdd
+content_hash: sha256:e8b5c9402ba0dd79500e69a7f1cf81958bf6a576fd2f8563dcf734514330bb01
 ---
 
 渐变对象，可通过addColorStop方法设置多个颜色断点，实现平滑的颜色过渡，适用于Canvas填充和描边等场景。
@@ -66,7 +66,7 @@ struct AddColorStop {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/-qILSRVnSBW7nyJQq3XhOw/zh-cn_image_0000002834467283.png?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=064F12D00D95984094359408AD7AE4394817E87569FBDB8E837E8E9E80101FFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/HvzsJBZUTE-yljwsQdWCeA/zh-cn_image_0000002810526052.png?HW-CC-KV=V1&HW-CC-Date=20261218T233056Z&HW-CC-Expire=31536000000&HW-CC-Sign=425B59AD67B8A5EDF7491991F0FC96550A009A80D6B1E8727172ADF7E337D511)
 
 ## addColorStop20+
 
@@ -157,4 +157,4 @@ struct AddColorStop {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/tIhF7ou3QOaQ6iueqP5dgQ/zh-cn_image_0000002806147528.png?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=E699E4879D3B4847B739CB20DCB9757F510C4DE4A6E012F049A522B31363E08B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/6nzpuDyORGeLf7xa-Xpb8g/zh-cn_image_0000002838485985.png?HW-CC-KV=V1&HW-CC-Date=20261218T233056Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEC9A2AEEEB35D055938FE78081400F51DD013933C8D7D2140DFC5DA59F67921)

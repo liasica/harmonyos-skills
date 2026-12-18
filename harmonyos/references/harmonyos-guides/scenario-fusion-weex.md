@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusi
 title: Weex框架+H5接入智能填充
 breadcrumb: 指南 > 应用服务 > Scenario Fusion Kit（融合场景服务） > 智能填充服务 > 三方框架+H5接入智能填充 > Weex框架+H5接入智能填充
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:21+08:00
+scraped_at: 2026-12-19T07:28:50+08:00
 doc_updated_at: 2026-09-01
-content_hash: sha256:838971c5d0fe20d44fa106ca88ef3f5945d300cf0592514703e02c5d1f88d758
+content_hash: sha256:42e48ee6af7cb5abb02d4fd396a1d71e352d74f9ccd8e76d57a8dbd8102772eb
 ---
 
 **说明** 
@@ -24,7 +24,7 @@ content_hash: sha256:838971c5d0fe20d44fa106ca88ef3f5945d300cf0592514703e02c5d1f8
 
 ## 效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/mUqFTDSTT0KNraYQ2N5F5g/zh-cn_image_0000002806146620.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CACBF7A1B8A3E36B37133ECA5739009288CE742E3958F463E47BBF5EC270516)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/D35Y9M9pQeab2bIA7dFRow/zh-cn_image_0000002838485087.png?HW-CC-KV=V1&HW-CC-Date=20261218T232850Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9552A60146BEEC9ED56A2D89C209A9D4CD76AEA45F43458646DC0A1A32B85D2)
 
 ## 示例代码
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-devi
 title: deviceinfo.h
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > C API > 头文件 > deviceinfo.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:23+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:772b52058fcb4b3cde4cc70173d38221c90dd6d5ed4ce64e5b031373628a6e94
+scraped_at: 2026-12-19T07:32:54+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f51be7e133844f7c408988cf1837e3a8a4f61eb1027a00175045c7e45adcd9ad
 ---
 
 ## 概述
@@ -544,7 +544,7 @@ const char *OH_GetDistributionOSVersion(void)
 
 | 类型 | 说明 |
 | --- | --- |
-| const char\* | ISV发行版系统版本号。  如果没有指定ISV，它将返回与[OH\_GetOSFullName](capi-deviceinfo-h.md#oh_getosfullname)相同的值。 |
+| const char\* | ISV发行版系统版本号。  如果没有指定ISV，它将返回与[OH\_GetOSFullName()](capi-deviceinfo-h.md#oh_getosfullname)相同的值。 |
 
 ### OH\_GetDistributionOSApiVersion()
 
@@ -562,7 +562,7 @@ int OH_GetDistributionOSApiVersion(void)
 
 | 类型 | 说明 |
 | --- | --- |
-| int | ISV发行版系统API版本。  如果没有指定ISV，它将返回与[OH\_GetSdkApiVersion](capi-deviceinfo-h.md#oh_getsdkapiversion)相同的值。 |
+| int | ISV发行版系统API版本。  如果没有指定ISV，它将返回与[OH\_GetSdkApiVersion()](capi-deviceinfo-h.md#oh_getsdkapiversion)相同的值。 |
 
 ### OH\_GetDistributionOSReleaseType()
 
@@ -580,4 +580,4 @@ const char *OH_GetDistributionOSReleaseType(void)
 
 | 类型 | 说明 |
 | --- | --- |
-| const char\* | ISV发行版系统类型。  如果没有指定ISV，它将返回与[OH\_GetOsReleaseType](capi-deviceinfo-h.md#oh_getosreleasetype)相同的值。 |
+| const char\* | ISV发行版系统类型。  如果没有指定ISV，它将返回与[OH\_GetOsReleaseType()](capi-deviceinfo-h.md#oh_getosreleasetype)相同的值。 |

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 通过sysRefundOrderNo查询退款订单信息
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 基础支付 > 查询退款订单 > 通过sysRefundOrderNo查询退款订单信息
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:06+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:ac45fdbe55b1853d3bfa6f3a00c2e7112514ee5b0df8f1170f1adac094ed6b0b
+scraped_at: 2026-12-19T07:34:57+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:abb73c847afb592ac19ade2b0ba709cbce4ee1cc6da2834813cfd126332c91b7
 ---
 
 ## 功能介绍
@@ -54,7 +54,7 @@ resultCode返回“000000”表示查询退款订单成功，不代表退款成�
 
 ## 请求示例
 
-```json
+```http
 GET /api/v1/partner/aggr/transactions/refunds/orders/{sysRefundOrderNo} HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151501075707669","time":1684134067480,"authId":"120291744647139***","headerSign":"p9e6EvvWnVW/QfTA41SgWba4MmRjn5kNUY+9******************75/UrhP0aBflpW1J8Sf8VUt6orCWk=","bodySign":"haZnDZSsB/ed+BBnXhv5lPKRtHqNULIexgpED858FUX********************3r87J20AgH8JJ+7uNwoEYO3lps="}
@@ -89,7 +89,7 @@ PayMercAuth: {"callerId":"10132120***","traceId":"202305151501075707669","time":
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

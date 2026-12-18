@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-co
 title: RemoteCommunication
 breadcrumb: API参考 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > C API > 模块 > RemoteCommunication
 category: harmonyos-references
-scraped_at: 2026-12-15T23:01:44+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:d840675a1014c63b623876d9e56599e6770f328eaa2c41cfcb7fe1f51f9784d7
+scraped_at: 2026-12-19T07:32:42+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:1f5b6a03a5d91761a0dcf64deff62f18e9e898ea16a1c450b2f0750a89b982f7
 ---
 
 ## 概述
@@ -1163,7 +1163,7 @@ typedef void(* Rcp_OnHeaderReceiveCallbackFunc) (void *usrObject, Rcp_Headers *h
 | 名称 | 描述 |
 | --- | --- |
 | usrObject | 用户定义的对象。 |
-| headers | 接收到的请求头，指向[Rcp\_Headers](remote-communication-overview.md#rcp_headers)的指针。 |
+| headers | 接收到的响应头，指向[Rcp\_Headers](remote-communication-overview.md#rcp_headers)的指针。 |
 
 ### Rcp\_OnProgressCallback
 
@@ -2029,8 +2029,8 @@ enum Rcp_ContentType
 | 枚举值 | 描述 |
 | --- | --- |
 | RCP\_CONTENT\_TYPE\_STRING | 文本。 |
-| RCP\_CONTENT\_TYPE\_FORM | 表格。 |
-| RCP\_CONTENT\_TYPE\_MULTIPARTFORM | 多部分表格。 |
+| RCP\_CONTENT\_TYPE\_FORM | 表单。 |
+| RCP\_CONTENT\_TYPE\_MULTIPARTFORM | 多部分表单。 |
 | RCP\_CONTENT\_TYPE\_GETCALLBACK | 回调函数。 |
 
 ### Rcp\_DebugEvent
@@ -2704,7 +2704,7 @@ uint32_t HMS_Rcp_GetDefaultSession (Rcp_Session ** session)
 
 **返回：**
 
-设置成功时返回0，权限不足时返回[201](errorcode-universal.md#section201-权限校验失败)，输入参数为空指针时返回[1007900401](errorcode-remote-communication.md#section1007900401-接口参数错误)，遇到内存问题时返回[1007900027](errorcode-remote-communication.md#section1007900027-内存不足)。
+获取成功时返回0，权限不足时返回[201](errorcode-universal.md#section201-权限校验失败)，输入参数为空指针时返回[1007900401](errorcode-remote-communication.md#section1007900401-接口参数错误)，遇到内存问题时返回[1007900027](errorcode-remote-communication.md#section1007900027-内存不足)。
 
 ### HMS\_Rcp\_DestroyForm()
 
@@ -2804,7 +2804,7 @@ void HMS_Rcp_DestroyRequestCookieEntries (Rcp_RequestCookieEntry * cookieEntry)
 
 **描述**
 
-销毁从[HMS\_Rcp\_GetRequestCookieValue](remote-communication-overview.md#hms_rcp_getrequestcookievalue)获取的所有与请求Cookie相关的键值对。
+销毁从[HMS\_Rcp\_GetRequestCookieEntries](remote-communication-overview.md#hms_rcp_getrequestcookieentries)获取的所有与请求Cookie相关的键值对。
 
 **起始版本：** 5.0.0(12)
 
@@ -3366,7 +3366,7 @@ uint32_t HMS_Rcp_SetRequestGetDataCallback (Rcp_Request * request, Rcp_OnGetData
 
 | 名称 | 描述 |
 | --- | --- |
-| request | 需要设置响应回调的请求。指向[Rcp\_Request](remote-communication-overview.md#rcp_request)的指针。 |
+| request | 需要设置获取数据回调的请求。指向[Rcp\_Request](remote-communication-overview.md#rcp_request)的指针。 |
 | getDataCallback | 需要设置获取数据的回调函数。 |
 
 **返回：**

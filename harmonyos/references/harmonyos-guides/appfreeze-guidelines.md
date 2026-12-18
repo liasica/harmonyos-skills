@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appfreeze-gui
 title: AppFreeze（应用冻屏）检测
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 故障检测 > AppFreeze（应用冻屏）检测
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:40+08:00
-doc_updated_at: 2026-10-30
-content_hash: sha256:73359a840ea5e2cec3cf408c32e97042e4f67b7cc640e68aa4dd0e4da894d480
+scraped_at: 2026-12-19T07:28:00+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:81cf37ff42508e51a6ad8a5f26e7577f2982c888997125244aa07095e97af3cd
 ---
 
 ## 简介
@@ -46,7 +46,7 @@ content_hash: sha256:73359a840ea5e2cec3cf408c32e97042e4f67b7cc640e68aa4dd0e4da89
 
 **图1**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/9vpftb--Qqe1b__WiXEn_w/zh-cn_image_0000002834465589.png?HW-CC-KV=V1&HW-CC-Date=20261215T145739Z&HW-CC-Expire=31536000000&HW-CC-Sign=138AC0702C70590E1127B50A38BB67517DF799A6C781ACB279B1F41C8B6A1403)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/5DLxjO4mSLuS1-fWy1SQ6g/zh-cn_image_0000002810524378.png?HW-CC-KV=V1&HW-CC-Date=20261218T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=EABDC56E9D6822DAA14FB1C3879813A7930F05AE7BADD37B508365C6E52A72E3)
 
 ### APP\_INPUT\_BLOCK用户输入响应超时
 
@@ -62,7 +62,7 @@ content_hash: sha256:73359a840ea5e2cec3cf408c32e97042e4f67b7cc640e68aa4dd0e4da89
 
 **图2**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/CU63CAFBR6G8KBwvFYWTiA/zh-cn_image_0000002806145840.png?HW-CC-KV=V1&HW-CC-Date=20261215T145739Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE03B5A52539772CA56ACB9FAC3ECD2665CC3AFBA628A60AE8CF613A7D749304)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/ibI3T3JZS32cLJOML_Q7Hg/zh-cn_image_0000002838484311.png?HW-CC-KV=V1&HW-CC-Date=20261218T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=D096DBE6596C5CC240EE56DE18D570120F80F83A4E636A10603B6BAFA3C72637)
 
 ### LIFECYCLE\_TIMEOUT生命周期切换超时
 
@@ -98,7 +98,7 @@ content_hash: sha256:73359a840ea5e2cec3cf408c32e97042e4f67b7cc640e68aa4dd0e4da89
 
 **图3**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/j_ULukjAQcmyQiR6KPi6wQ/zh-cn_image_0000002834385599.png?HW-CC-KV=V1&HW-CC-Date=20261215T145739Z&HW-CC-Expire=31536000000&HW-CC-Sign=44D21AEB7EE41EDCDB53A15E82456F35E07F6CFE9D19FCCDFDB65E73262763EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/k5IjjYcRQ2uFvc4VCPkCqQ/zh-cn_image_0000002810364384.png?HW-CC-KV=V1&HW-CC-Date=20261218T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=B63A395A93A266EBEB03F498BBD9361D45DE602A2876D96FCDC87C7EFA63E9FF)
 
 ## 日志获取
 
@@ -770,7 +770,7 @@ SnapshotTime:2021-01-01-20-05-58.292875  <- 获取主线程的时间
 .......
 ========SubmitterStacktrace======== <- 任务提交者调用栈(最多抓取16层调用栈)
 #00 pc 0000000000013108 /system/lib64/platformsdk/libuv.so(uv_queue_work+292)(366b4d7f2eba693ad06f14469b08943b)
-#01 pc 0000000000008cdc /data/storage/el1bundle/libs/arm64/libsample.so(8b74cdc906ea6b2eba95d891bc91c72a)
+#01 pc 0000000000008cdc /data/storage/el1/bundle/libs/arm64/libsample.so(8b74cdc906ea6b2eba95d891bc91c72a)
 #02 pc 000000000005ae00 /system/lib64/platformsdk/libace_napi.z.so(panda::JSValueRef ArkNativeFunctionCallBack<true>(panda::JsiRuntimeCallInfo*)+272)(bc1c64aabbe5c7d4db2282a6137443e1)
 #03 pc 0000000000de3efc /system/lib64/module/arkcompiler/stub.an(RTStub_PushCallArgsAndDispatchNative+44)
 #04 pc 0000000000448dd4 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis0Imm8V8StwCopy+372)
@@ -788,7 +788,7 @@ SnapshotTime: 2021-01-01-20-05-58.549685
 .......
 ========SubmitterStacktrace========
 #00 pc 0000000000013108 /system/lib64/platformsdk/libuv.so(uv_queue_work+292)(366b4d7f2eba693ad06f14469b08943b)
-#01 pc 0000000000008cdc /data/storage/el1bundle/libs/arm64/libsample.so(8b74cdc906ea6b2eba95d891bc91c72a)
+#01 pc 0000000000008cdc /data/storage/el1/bundle/libs/arm64/libsample.so(8b74cdc906ea6b2eba95d891bc91c72a)
 #02 pc 000000000005ae00 /system/lib64/platformsdk/libace_napi.z.so(panda::JSValueRef ArkNativeFunctionCallBack<true>(panda::JsiRuntimeCallInfo*)+272)(bc1c64aabbe5c7d4db2282a6137443e1)
 #03 pc 0000000000de3efc /system/lib64/module/arkcompiler/stub.an(RTStub_PushCallArgsAndDispatchNative+44)
 #04 pc 0000000000448dd4 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis0Imm8V8StwCopy+372)
@@ -871,7 +871,7 @@ error: failed to attach app debug.
 
 **退出调试模式**
 
-开发者在调试完成后，使用执行aa detach命令退出调试模式，恢复AppFreeze检测能力，确保应用正常运行时的故障检测不受影响。
+开发者在调试完成后，执行aa detach命令退出调试模式，恢复AppFreeze检测能力，确保应用正常运行时的故障检测不受影响。
 
 ```shell
 aa detach -b <bundleName>

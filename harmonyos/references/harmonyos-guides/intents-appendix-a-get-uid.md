@@ -3,17 +3,17 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-appen
 title: 附录A：获取华为账号对应UID的方式
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 附录A：获取华为账号对应UID的方式
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:29+08:00
+scraped_at: 2026-12-19T07:29:00+08:00
 doc_updated_at: 2026-04-29
-content_hash: sha256:a5d1a2f8cdb858a8454b3ec61a8ba178ee6965e6a2e8a0b46e0ceefd77817e2b
+content_hash: sha256:972cd1ca48261938f6699f4eb9cd3300f9a5b2e1acc2887f7a25512bf1722a5e
 ---
 
 1. 使用需要添加白名单的华为账号登录“[华为开发者联盟](https://developer.huawei.com/consumer/cn/)”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/52pcDYQ8SP-j82_K65a74g/zh-cn_image_0000002834466569.png?HW-CC-KV=V1&HW-CC-Date=20261215T145829Z&HW-CC-Expire=31536000000&HW-CC-Sign=64375DD107B702441290EE304DD447A399BA836AC60737E6AF569C92111141C2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/xtTPsp13R3SMApiu7pt5pw/zh-cn_image_0000002810525348.png?HW-CC-KV=V1&HW-CC-Date=20261218T232900Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD890FD4680C67FED6A56697B0012A414BE07CEE31B136064EEB991266D798A5)
 2. 点击右上角我的-头像进入详情页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/cYZLOg-iQ9i0pm8sd_LwGw/zh-cn_image_0000002806146816.png?HW-CC-KV=V1&HW-CC-Date=20261215T145829Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B4D4CA4AE87FD4AF9BD24721A556E17DF18DC732FC9BDCB5377DED302537869)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/HyuLglQ2QyuIqIddcWsv9A/zh-cn_image_0000002838485281.png?HW-CC-KV=V1&HW-CC-Date=20261218T232900Z&HW-CC-Expire=31536000000&HW-CC-Sign=78854D5584500DB4EF8729C869B879B0DD445C3125F8FB2311CFC7D22F324FCE)
 3. 如图开发者ID即为对应账号UID。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/Kv5a7XfLSFaYlrHdHCWiTg/zh-cn_image_0000002834386577.png?HW-CC-KV=V1&HW-CC-Date=20261215T145829Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AFB0643113D9FE19ECCE5EF36C240A91C2B0163BC033AC2C1A127B66EF421E7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/GFA3JzuGQpW6R-gb25zyvg/zh-cn_image_0000002810365354.png?HW-CC-KV=V1&HW-CC-Date=20261218T232900Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BB2C1A4599109C635AE99781650024F8F9F86DF8E021A77EBEE8060CEC716E2)

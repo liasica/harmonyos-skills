@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-routing
 title: 页面路由 (@ohos.router)(不推荐)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 设置组件导航和页面路由 > 页面路由 (@ohos.router)(不推荐)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:01+08:00
+scraped_at: 2026-12-19T07:27:12+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:caf2d3a82057a245a60090258aede8b543af99d32da5dd3a85767500e62881f2
+content_hash: sha256:0d0105d133cd4b1a5999ab71d98fe58daf12fb4b2144363b9c33ce334b271404
 ---
 
 页面路由指在应用程序中实现不同页面之间的跳转和数据传递。Router模块通过不同的url地址，可以方便地进行页面路由，轻松地访问不同的页面。本文将从[页面跳转](arkts-routing.md#页面跳转)、[页面返回](arkts-routing.md#页面返回)、[页面返回前增加一个询问框](arkts-routing.md#页面返回前增加一个询问框)和[命名路由](arkts-routing.md#命名路由)这几个方面，介绍如何通过Router模块实现页面路由。
@@ -20,7 +20,7 @@ content_hash: sha256:caf2d3a82057a245a60090258aede8b543af99d32da5dd3a85767500e62
 
 **图1** 页面跳转
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/9MpdCur-SBCwSXk9urOUQw/zh-cn_image_0000002806144790.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=103BD3E7D17CB7D8A93295D13370A76C01512269202F57C693BCDD91FBA48C65)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/KbaOhELLQe2KonELFWRhUQ/zh-cn_image_0000002810523326.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A5AE84F6722AFD3F5DE3DC3442B75F4F7281802B7DB0BC52D7C378312D9E0F1)
 
 Router模块提供了两种跳转模式，分别是[pushUrl](../harmonyos-references/arkts-apis-uicontext-router.md#pushurl)和[replaceUrl](../harmonyos-references/arkts-apis-uicontext-router.md#replaceurl)。这两种模式决定了目标页面是否会替换当前页。
 
@@ -227,7 +227,7 @@ private age: number = this.params.info.age; // 获取age属性的值
 
 **图2** 页面返回
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/fMgYGDvIQI697J6Cy0E80g/zh-cn_image_0000002834384549.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=8072EF32AFB20E30D5F99FA1C9E673B4555CE637398421B4BCDADCC092751FA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/52YpbwiDReWnzxUm49rXrw/zh-cn_image_0000002838483259.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8216D39C7C8D13BB787A82B981423348468E3EC996DD87D9D7BBA689166ED54)
 
 直接使用router可能导致[UI上下文不明确](arkts-global-interface.md#ui上下文不明确)的问题，建议使用getUIContext()获取[UIContext](../harmonyos-references/arkts-apis-uicontext-uicontext.md)实例，并使用[getRouter](../harmonyos-references/arkts-apis-uicontext-uicontext.md#getrouter)获取绑定实例的router。
 
@@ -411,7 +411,7 @@ struct Page {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/lY1R9F0pRf6bChoRcmUJ1g/zh-cn_image_0000002805984856.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7DB44F55D0A2BB70A82B5DDC6A7481F925A257B6A58FF5366F2C5A478352295)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/SfzJXl2cRzOututn2Vk29A/zh-cn_image_0000002810363332.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4C85AF4A76E8AE0766F254B72CC29C69B267E8C8491E4C7E00F47A40EA4D630)
 
 ## 自定义转场
 
@@ -425,7 +425,7 @@ router自定义转场可以通过[pageTransition](../harmonyos-references/ts-cus
 
 **图3** 页面返回前增加一个询问框
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/ZV_IOANaQkuTeGGjWyIzpw/zh-cn_image_0000002834464543.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=44386F6F1B25F96CEC88B464A1568A40146DDF90A8A7C0E2855C0A405A6ACB71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/mMnS5bblQFqSBx5KQUb45w/zh-cn_image_0000002838523231.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=A44BB3CAFD22B6AFA85EACCF58C73C2AF358B29F9A487BF88E33786DAC922231)
 
 ### 系统默认询问框
 
@@ -531,7 +531,7 @@ onBackClick() {
 
 **图4** 命名路由跳转
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/EYV_MF6oRXqPspD5HwL-Rg/zh-cn_image_0000002806144792.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3C6F1C01C07C4C8FED278B3808C076AB468B199BA50E1B8CAC88BB2BE7C040D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/tk0epxFNTqqz52dytHXhsg/zh-cn_image_0000002810523328.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BFE9B88165B41D959D26D5ACD87B93D9128784AD694B287572C1FCC8AE6DF26)
 
 在想要跳转到的共享包[HAR](har-package.md)或者[HSP](in-app-hsp.md)页面里，给[@Entry](arkts-create-custom-components.md#entry)装饰的自定义组件EntryOptions命名：
 

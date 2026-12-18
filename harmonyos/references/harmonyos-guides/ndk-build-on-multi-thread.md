@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-build-on-
 title: NDK多线程创建组件
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (基于NDK构建UI) > NDK多线程创建组件
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:08+08:00
+scraped_at: 2026-12-19T07:27:20+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:6cad98ae240b72dfd8a2523ad9858c91e45ff64d8c917aa905402607c5ade8f4
+content_hash: sha256:a17919763db464eef018d4ef87d094834b1221faf725e84af0126a7a73c28d0e
 ---
 
 ## 概述
@@ -176,7 +176,7 @@ content_hash: sha256:6cad98ae240b72dfd8a2523ad9858c91e45ff64d8c917aa905402607c5a
 
 点击CreateNodeTree按钮触发在多个非UI线程并行创建Button组件，之后在UI线程将创建完成的Button组件挂载到UI主树上，使组件显示在页面上。点击DisposeNodeTree按钮将已创建的组件从UI主树上卸载并销毁，清空页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/VXWZFtIbRKK3JoxNW4yx3g/zh-cn_image_0000002834465055.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145707Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAEEDC2BD6E3B266DB823FDE9C3D2F4C55369895A5311BD3AACC2AAC8AEB1832)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/kq3IItVjS9qDgwUzPr50Iw/zh-cn_image_0000002810523844.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232720Z&HW-CC-Expire=31536000000&HW-CC-Sign=3240B5D736C7F625E6213EE63E7DEC8506AF74C890A223BB912D1D7535281106)
 
 示例主要展示了如何获取和使用多线程NDK接口，并使用[OH\_ArkUI\_PostAsyncUITask](../harmonyos-references/capi-native-node-h.md#oh_arkui_postasyncuitask)、[OH\_ArkUI\_PostUITask](../harmonyos-references/capi-native-node-h.md#oh_arkui_postuitask)和[OH\_ArkUI\_PostUITaskAndWait](../harmonyos-references/capi-native-node-h.md#oh_arkui_postuitaskandwait)等接口将组件创建和属性设置等任务分发到多线程并行执行。
 

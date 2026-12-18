@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interfaces (其他)
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > ArkTS API > @ohos.multimedia.media (媒体服务) > Interfaces (其他)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:14+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:a9acd8db40a3f2d7add01a55daea9481b1047e191df70bf094496d8c42438d49
+scraped_at: 2026-12-19T07:33:57+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:11cbabb7f9b8d00d9c4fd72cd10f1f807545dd66334e3932a02b2076ac674827
 ---
 
 **说明** 
@@ -247,8 +247,8 @@ media.createAVPlayer((err: BusinessError, player: media.AVPlayer) => {
 | fileFormat | [ContainerFormatType](arkts-apis-media-e.md#containerformattype8) | 否 | 否 | 输出视频文件的封装格式，当前视频文件仅支持MP4。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |
 | videoBitrate | number | 否 | 是 | 输出视频的码率，单位为比特率（bps）。默认码率按输出视频的分辨率设置，[240p, 480P]默认码率值为1Mbps，(480P, 720P]默认码率值为2Mbps，(720P, 1080P]默认码率值为4Mbps，1080P及以上默认值为8Mbps。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |
 | videoCodec | [CodecMimeType](arkts-apis-media-e.md#codecmimetype8) | 否 | 是 | 输出视频的编码格式，当前仅支持AVC和HEVC。若源视频编码格式为HEVC，则默认设置为HEVC，否则默认设置为AVC。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |
-| videoFrameWidth | number | 否 | 是 | 输出视频帧的宽，单位为像素（px），支持范围[240, 3840]。默认设置为源视频帧的宽。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |
-| videoFrameHeight | number | 否 | 是 | 输出视频帧的高，单位为像素（px），支持范围[240, 2160]。默认设置为源视频帧的高。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |
+| videoFrameWidth | number | 否 | 是 | 输出视频帧的宽，单位为像素（px）。  在API版本26.0.1之前，取值范围为[240, 3840]。  在API版本26.0.1及之后，取值范围为[240, 设备最大编码宽度]。  默认设置为源视频帧的宽。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |
+| videoFrameHeight | number | 否 | 是 | 输出视频帧的高，单位为像素（px）。  在API版本26.0.1之前，取值范围为[240, 2160]。  在API版本26.0.1及之后，取值范围为[240, 设备最大编码高度]。  默认设置为源视频帧的高。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |
 | enableBFrame20+ | boolean | 否 | 是 | 转码使能B帧编码。true表示开启B帧编码，默认为不开启B帧编码。  B帧视频编码相关的约束和限制可以参考文档[B帧视频编码约束和限制](../harmonyos-guides/video-encoding-b-frame.md#约束和限制)。如果当前不符合B帧视频编码的约束和限制，将忽略B帧，按不使能B帧进行编码。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |
 
 ## AVMetadata11+

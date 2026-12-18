@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (PageSwitchActionProposal)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (PageSwitchActionProposal)
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:44+08:00
+scraped_at: 2026-12-19T07:30:26+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:6618644f101d1fa2aa03c68fab86107252bc8c85e93bd4f5949db7f0095dd1d1
+content_hash: sha256:856476fb4f2ce9607bc35b99deaf07c956c215834bcb8eedad560a01248f7485
 ---
 
 智慧手势翻页动作处理，默认方向为向前翻页，包括向右和向下。当通过[registerMonitor](arkts-apis-uicontext-smartgesturecontroller.md#registermonitor)接口动态自定义智慧手势行为时，设置返回值[Class (GestureHandlingResolution)](arkts-apis-uicontext-gesturehandlingresolution.md)的selectedProposal为该类型对象，会触发目标组件的翻页操作。
@@ -121,4 +121,4 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/jd4ZrCAuR3akt1M2VqgTiQ/zh-cn_image_0000002834466683.png?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=44CB28C461E9E5499E60260B2D9FA410298A13BA1553BBAAE6FDDC6C42A323BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ffLMUNnBTmecEMiev0Z2JQ/zh-cn_image_0000002810525460.png?HW-CC-KV=V1&HW-CC-Date=20261218T233025Z&HW-CC-Expire=31536000000&HW-CC-Sign=D37B3F6F76B50701B530B395485E75B8131EBC3D27BCAFDE908DB3BB695FA5A4)

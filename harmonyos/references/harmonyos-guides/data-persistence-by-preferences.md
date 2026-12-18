@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-persiste
 title: 通过用户首选项实现数据持久化 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 应用数据持久化 > 通过用户首选项实现数据持久化 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:51+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:d4f0f156ae7386471220fc12deed1db6aaecd2b11971253e3fcb85feeeae4df9
+scraped_at: 2026-12-19T07:27:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:7530684533fe6d1afab9e3c6df0e497d5f473c8ee8c380c7f756557f9213cf5f
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:d4f0f156ae7386471220fc12deed1db6aaecd2b11971253e3fcb85feeea
 
 **图1** 用户首选项运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/N8R2KCx6RZeWL_Kha_RRmw/zh-cn_image_0000002805984530.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145651Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F151A592839F45429B55A0E05E9D06537722ABE91C14E121EC10D7297DEF6CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/1AGFQshjRFyZ6LqV5CIxJg/zh-cn_image_0000002810363004.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B670F3F6E72A73FBBE1450B401C28A10336651EB6B4F75EE5C8A71A7DED0CC4)
 
 ## 存储模式说明
 
@@ -92,8 +92,6 @@ GSKV是从API version 18起提供的一种存储模式，数据以二进制的�
    ```
 3. 获取Preferences实例。
 
-   针对默认的XML存储模式，使用getPreferencesSync()方法获取Preferences实例。
-
    context的定义如下：
 
    ```typescript
@@ -103,37 +101,15 @@ GSKV是从API version 18起提供的一种存储模式，数据以二进制的�
    针对默认的XML存储模式，使用getPreferencesSync()方法获取Preferences实例。
 
    ```typescript
-   import { UIAbility } from '@kit.AbilityKit';
-   import { BusinessError } from '@kit.BasicServicesKit';
-   import { window } from '@kit.ArkUI';
-
-   let dataPreferences: preferences.Preferences | null = null;
-
-   class EntryAbility extends UIAbility {
-     onWindowStageCreate(windowStage: window.WindowStage) {
-       let options: preferences.Options = { name: 'myStore' };
-       dataPreferences = preferences.getPreferencesSync(context, options);
-     }
-   }
+   let options: preferences.Options = { name: 'myStore' };
+   dataPreferences = preferences.getPreferencesSync(context, options);
    ```
-
-   针对GSKV存储模式，使用getPreferencesSync()方法获取Preferences实例。
 
    若希望使用GSKV存储模式且当前平台支持该模式，可以通过以下方式获取GSKV存储模式的Preferences实例。需要注意的是，当选择某一存储模式后，不允许再对存储模式进行切换。
 
    ```typescript
-   import { UIAbility } from '@kit.AbilityKit';
-   import { BusinessError } from '@kit.BasicServicesKit';
-   import { window } from '@kit.ArkUI';
-
-   let dataPreferences: preferences.Preferences | null = null;
-
-   class EntryAbility extends UIAbility {
-     onWindowStageCreate(windowStage: window.WindowStage) {
-       let options: preferences.Options = { name: 'myStore', storageType: preferences.StorageType.GSKV };
-       dataPreferences = preferences.getPreferencesSync(context, options);
-     }
-   }
+   let options: preferences.Options = { name: 'myStore', storageType: preferences.StorageType.GSKV };
+   dataPreferences = preferences.getPreferencesSync(context, options);
    ```
 4. 写入数据。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-q
 title: 查询结算账单
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 直连商户 > 账单 > 查询结算账单
 category: harmonyos-references
-scraped_at: 2026-12-15T23:03:43+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:e25a300c78648c9c01278892408eb62e4c42ca2bd0c1746772aaa4d5895fb176
+scraped_at: 2026-12-19T07:34:57+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:ffb92f2c757a30296343d44c70ab77d96148eef45ba0695123478404af07f855
 ---
 
 ## 功能介绍
@@ -16,7 +16,7 @@ content_hash: sha256:e25a300c78648c9c01278892408eb62e4c42ca2bd0c1746772aaa4d5895
 
 1. 获取结算账单API接口能力需要管理员先在“[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/)”的“功能设置”中开启“结算单接口获取开关”，开启后**次日开始生成**前一日的账单。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/JKVWmsgeQP-7qMUfL0T-yA/zh-cn_image_0000002806148534.png?HW-CC-KV=V1&HW-CC-Date=20261215T150342Z&HW-CC-Expire=31536000000&HW-CC-Sign=49DA05E31B45824A4B0DE8E79E2F2C6D8CD4671E299B8AB94B828773EECB4A3F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/MMOUqShiTH6EkaqRWEYzYQ/zh-cn_image_0000002838486985.png?HW-CC-KV=V1&HW-CC-Date=20261218T233456Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8143D1A913E1911178621C2BDE975E49EA9A1C0417993362988D024D1F5A530)
 2. 无论是否产生交易，每日自动生成账单。如果查询日期超限或未生成，则不返回文件下载信息。其他情况会返回。
 3. 账单下载后，建议遍历附件目录以获取“.csv”后缀的文件进行解析。
 4. 解析表单内容时，需考虑表单更新，如新增列等场景。
@@ -53,8 +53,8 @@ content_hash: sha256:e25a300c78648c9c01278892408eb62e4c42ca2bd0c1746772aaa4d5895
 
 ## 请求示例
 
-```json
-GET /v1/bill/settle-bill/downloadInfo?billDate=20221010 HTTP/1.1
+```http
+GET /api/v1/bill/settle-bill/downloadInfo?billDate=20221010 HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151518027020519","time":1684135082153,"authId":"120291744647139***","headerSign":"KJfXV9wiYjV9dpV********************vobQngEKq02sOB0RbrxZIk2Hll20OSMNPBsO8PIWk3168=","bodySign":"mL8Kf2jy9c7A7Yh9az3NlETYdzgOfNzLBJ2l/feRfoMeYViiGQdYX********************/pbTViW2ypPM="}
 ```
@@ -80,7 +80,7 @@ PayMercAuth: {"callerId":"10132120***","traceId":"202305151518027020519","time":
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

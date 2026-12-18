@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-interac
 title: 添加手势响应
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 添加交互响应 > 添加手势响应
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:04+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:24f875f59b815b98360445f58345fa8b727849502d36159dd8ee0e39ddd4179e
+scraped_at: 2026-12-19T07:27:16+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:258c970e38e730d242c3f87ff95b7ff1fc75f1510cb735162b8bf996fc8618ef
 ---
 
 当用户的操作符合某个手势的特征时，系统会将其识别为该手势，这一过程称为手势识别。为了响应某一个手势，需在组件上添加对应的手势对象，以便系统可以收集并进行处理。
@@ -19,7 +19,7 @@ content_hash: sha256:24f875f59b815b98360445f58345fa8b727849502d36159dd8ee0e39ddd
 | [PanGesture](../harmonyos-references/ts-basic-gestures-pangesture.md) | 滑动（按下后开始移动） | 手指或触控笔点击触屏后移动、按下鼠标左键后移动、单指点击触控板后移动、鼠标指针指向可滑动组件后滚动鼠标滚轮、双指并拢在触控板上滑动。 |
 | [PinchGesture](../harmonyos-references/ts-basic-gestures-pinchgesture.md) | 捏合（双指按下后向内捏合或向外扩大） | 双指在触屏上捏合、双指在触控板上捏合、鼠标指针指向可响应捏合手势的组件时，按下物理键盘Ctrl键的同时，滚动鼠标滚轮。 |
 | [RotationGesture](../harmonyos-references/ts-basic-gestures-rotationgesture.md) | 旋转（双指按下后旋转双指） | 双指在触屏上旋转。 |
-| [SwipeGesture](../harmonyos-references/ts-basic-gestures-swipegesture.md) | 快滑，与Pan的区别：swipe手势是以离手时的速度为判定条件；而pan是以位移距离为判定条件，跟手触发； | 单指在触屏上快速滑动、双指在触控板上快速滑动、快速滑动鼠标滚轮。 |
+| [SwipeGesture](../harmonyos-references/ts-basic-gestures-swipegesture.md) | 快滑，与PanGesture的区别：SwipeGesture是以离手时的速度为判定条件；而PanGesture是以位移距离为判定条件，跟手触发 | 单指在触屏上快速滑动、双指在触控板上快速滑动、快速滑动鼠标滚轮。 |
 
 ## 手势响应规则
 
@@ -36,19 +36,19 @@ content_hash: sha256:24f875f59b815b98360445f58345fa8b727849502d36159dd8ee0e39ddd
 
 **场景1:**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/DlKkrpZiR7ihBTv4yWaekg/zh-cn_image_0000002806145150.png?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=D904954391E3F876F1F1646E9A2441FBB92D8B2F78C891BD9EBA8B8F928E7E02)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/VvT5MQ-fQeuCM5nMk44buw/zh-cn_image_0000002810523686.png?HW-CC-KV=V1&HW-CC-Date=20261218T232519Z&HW-CC-Expire=31536000000&HW-CC-Sign=35CD43DDCF17DB92F9D542C4772F90B535D814116C58B531B2327B9217348526)
 
 Pan A与Pan B为相同阈值条件的滑动手势，Pan B为子组件上的，因此优先级高于父组件上的Pan A，Pan B优先响应成功；
 
 **场景2:**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/eP3LWgg6QaivA6P9HPChqw/zh-cn_image_0000002834384907.png?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=307EC62922E90AF4D03F4F19E9556C21083392117F53A11AAFFC8DA5F12C2647)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/hstTTSJ6SBqpCSxNj9zZkQ/zh-cn_image_0000002838483619.png?HW-CC-KV=V1&HW-CC-Date=20261218T232519Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC762FF38F132A64594F29F5E0D6A718FBA5A3A3757FB194DE4871CCF2C63572)
 
 Pan A与 Pan B为不同阈值条件的滑动手势，Pan B为子组件上的，优先级高于父组件上的Pan A，但由于Pan A的阈值小，因此在相同的报点序列情况下，Pan A会优先判定成功；但要注意的是，如果移动速度特别快，那么同一个报点的间距可能都可以使Pan A和Pan B成功，那么这时候就会是Pan B竞争成功，因为是B先处理报点。
 
 **场景3:**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ufG-QKBZSP6k6pYgdPpSZw/zh-cn_image_0000002805985214.png?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=1920F3B1D3FD06518BACEB9AEB86F5BB18D0DB3F74FEFFF1DDF789082FD378F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/hF_VeUb_Twm5cq-_StxYbA/zh-cn_image_0000002810363692.png?HW-CC-KV=V1&HW-CC-Date=20261218T232519Z&HW-CC-Expire=31536000000&HW-CC-Sign=851A76358338C5365AF6D38FBD54E8AE294DE6374EB91ADCEB740D4D23C14426)
 
 以实际操作能够响应的手势为准；
 

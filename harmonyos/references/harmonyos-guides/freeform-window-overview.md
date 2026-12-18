@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/freeform-wind
 title: 自由窗口简介
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口模式 > 自由窗口 > 自由窗口简介
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:10+08:00
+scraped_at: 2026-12-19T07:27:23+08:00
 doc_updated_at: 2026-06-27
-content_hash: sha256:d10fa437095501f77661aec7ca601d899ba507dedc9c5506e5a840267072a4ff
+content_hash: sha256:17682d8ce2f56216532a97dd9176a0fb2d87da0157c5699e87079de001b7e60c
 ---
 
 ## 自由窗口
@@ -20,7 +20,7 @@ content_hash: sha256:d10fa437095501f77661aec7ca601d899ba507dedc9c5506e5a84026707
 
 自由窗口可以通过拖动窗口边缘调节窗口大小，可以通过拖动标题栏移动窗口位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/i1I09CbnTk-bB_zWVc3fqg/zh-cn_image_0000002806145432.png?HW-CC-KV=V1&HW-CC-Date=20261215T145710Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEABAD3F64702636A6619BB756CF04EC90E97F624EF4F7227D9F71EDE8B5B0CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Bbz4toH3Rai1L4j7wSHeCQ/zh-cn_image_0000002838483903.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D3A99831A1C2E02F6A5364B37CA5B89EB0869438AE40C0AEBCE7BB0FA7A935A)
 
 当前设备支持情况：
 
@@ -38,7 +38,7 @@ content_hash: sha256:d10fa437095501f77661aec7ca601d899ba507dedc9c5506e5a84026707
 
 部分Phone设备上，可通过下拉控制中心，点击“自由多窗”按钮开启自由多窗。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/9K9aY50jQD618I0raLFB8w/zh-cn_image_0000002834385189.png?HW-CC-KV=V1&HW-CC-Date=20261215T145710Z&HW-CC-Expire=31536000000&HW-CC-Sign=21FDFFB88CC58B13CF169847DAB6DE35BCB6D14BCB77B45C7AEC780E53D95E78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/G3SeRlSASD6qnaA7ZgTPGg/zh-cn_image_0000002810363976.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=29DE5AE2A6D3830C1B50FA66EA8419600A37959C42C895CC137AC68F603FF61B)
 
 ### 电脑模式
 

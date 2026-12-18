@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/br-pair-devic
 title: 配对与连接设备
 breadcrumb: 指南 > 系统 > 网络 > Connectivity Kit（短距通信服务） > 蓝牙 > 传统蓝牙 > 配对与连接设备
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:29+08:00
+scraped_at: 2026-12-19T07:27:47+08:00
 doc_updated_at: 2026-11-20
-content_hash: sha256:ff6e9f939f107548edd04a90a9f9cce30ca559ee36962869bd168c08537778e7
+content_hash: sha256:95ee9847350add5d22ba7fbdbe8bab1fae6a8038f6fcfbe6d94856ad575a3feb
 ---
 
 ## 简介
@@ -59,7 +59,7 @@ try {
 
 配对过程中，系统会弹出对话框。不同配对类型，对话框样式可能不一样，其中“确认配对密钥（Confirm Passkey）”模式如下图1。若用户同意授权，才能配对成功。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/4S-J0GonSRCeJG_uxwmUjQ/zh-cn_image_0000002806145734.png?HW-CC-KV=V1&HW-CC-Date=20261215T145729Z&HW-CC-Expire=31536000000&HW-CC-Sign=C905BD1E94CC5EADADDDCD4D160F1CC1986D3506218B01187B208C4D853D53C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/a5iu2mGITnyoQXzdtM5n7g/zh-cn_image_0000002838484205.png?HW-CC-KV=V1&HW-CC-Date=20261218T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0EE23421127F9F71E72DBECA58C03E2E5553E5AC39272573A1DD6342686D908)
 
 **图1** 蓝牙配对请求对话框
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: Device Security Kit简介
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > Device Security Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:24+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:8d154d487f239d588cbf0a37d5cb0291500747c1b2780960c472ebe1014db666
+scraped_at: 2026-12-19T07:27:40+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c30a9528e7e55558c741f89a7424b590b08a136dc37c22a90535133d2768aac7
 ---
 
 Device Security Kit（设备安全服务）提供应用设备状态检测（DeviceVerify）、安全检测（SafetyDetect）、可信应用服务（TrustedAppService）、数字盾服务（TrustedAuthentication）、业务风险检测（BusinessRiskIntelligentDetection）、星盾机密风控引擎（RiskControlEngine）、安全审计（SecurityAudit）、反诈选择器（AntifraudPicker）、防窥保护（DlpAntiPeep）、病毒防护服务管理（VirusProtectionServiceManager）和超级隐私模式（SuperPrivacyMode），可以保护应用程序免受安全威胁和保证应用的数据安全。
@@ -39,7 +39,7 @@ Device Security Kit（设备安全服务）提供应用设备状态检测（Devi
 
 业务关联如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/p9Ul455YSkSUmw5czpURvw/zh-cn_image_0000002805985750.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145723Z&HW-CC-Expire=31536000000&HW-CC-Sign=68B45011527A4E790D40BE6C1CA62AC58EB5E2B914A7FA3A60E0CFA8665DED4D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/6m6TmXiBSaCP_u_pX5JtUQ/zh-cn_image_0000002838524123.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C220DE099BE1BCD071E18C10993A72A38B6E8E88B42E6F6FAD7DA62EB71B873)
 
 ## 约束与限制
 
@@ -68,20 +68,20 @@ Device Security Kit（设备安全服务）提供应用设备状态检测（Devi
 
 | 场景 | 支持设备 |
 | --- | --- |
-| 应用设备状态检测 | Phone、Tablet、PC/2in1、Wearable、TV。 |
-| 安全检测 | Phone、Tablet、PC/2in1、Wearable。 |
-| 安全摄像头（可信应用服务） | Phone、PC/2in1。 |
-| 安全地理位置（可信应用服务） | Phone、Tablet。 |
-| 安全图像压缩、裁剪（可信应用服务） | Phone、PC/2in1。 |
-| 数字盾服务 | Phone、Tablet、PC/2in1。 |
-| 安全审计 | PC/2in1。 |
-| 业务风险检测 | Phone、Tablet。 |
-| 星盾机密风控引擎 | Phone、Tablet、PC/2in1。 |
-| 反诈选择器 | Phone、Tablet。 |
-| 侧载安全管控 | Phone、Tablet、PC/2in1、Wearable、TV。 |
-| 防窥保护 | Phone。 |
-| 病毒防护服务管理 | PC/2in1。 |
-| 超级隐私模式 | Phone、Tablet、PC/2in1。 |
+| 应用设备状态检测 | Phone、Tablet、PC/2in1、Wearable、TV、Car |
+| 安全检测 | Phone、Tablet、PC/2in1、Wearable |
+| 安全摄像头（可信应用服务） | Phone、PC/2in1 |
+| 安全地理位置（可信应用服务） | Phone、Tablet |
+| 安全图像压缩、裁剪（可信应用服务） | Phone、PC/2in1 |
+| 数字盾服务 | Phone、Tablet、PC/2in1 |
+| 安全审计 | PC/2in1 |
+| 业务风险检测 | Phone、Tablet |
+| 星盾机密风控引擎 | Phone、Tablet、PC/2in1 |
+| 反诈选择器 | Phone、Tablet |
+| 侧载安全管控 | Phone、Tablet、PC/2in1、Wearable、TV |
+| 防窥保护 | Phone |
+| 病毒防护服务管理 | PC/2in1 |
+| 超级隐私模式 | Phone、Tablet、PC/2in1 |
 
 ## 模拟器支持情况
 

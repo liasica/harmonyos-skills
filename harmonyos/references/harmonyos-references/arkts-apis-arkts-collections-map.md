@@ -3,18 +3,17 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (Map)
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.collections (ArkTS容器集) > Class (Map)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:05+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:c15cb534af76c92d977cfe0955f83f9a4cb7be9184b3d9c7af25e7f60382fbf6
+scraped_at: 2026-12-19T07:30:15+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:bfa6aa07d6e417462dd25ab8304225c929afd5c68f7d39cef1ea312d5defb614
 ---
 
 一种基于键值对存储的非线性数据结构，能够高效地通过唯一键来存取对应的值。
 
 **说明** 
 
-本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+* 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
 
 文档中存在泛型的使用，涉及以下泛型类型参数：
 
@@ -568,9 +567,9 @@ containsValue(value: V): boolean
 
 **起始版本：** 26.0.1
 
-**模型约束**：此接口仅可在Stage模型下使用。
+**模型约束：** 此接口仅可在Stage模型下使用。
 
-**元服务API**：从API版本26.0.1开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本26.0.1开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -621,9 +620,9 @@ put(key: K, value: V): V | undefined
 
 **起始版本：** 26.0.1
 
-**模型约束**：此接口仅可在Stage模型下使用。
+**模型约束：** 此接口仅可在Stage模型下使用。
 
-**元服务API**：从API版本26.0.1开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本26.0.1开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -674,9 +673,9 @@ putAll(from: Map<K, V>): void
 
 **起始版本：** 26.0.1
 
-**模型约束**：此接口仅可在Stage模型下使用。
+**模型约束：** 此接口仅可在Stage模型下使用。
 
-**元服务API**：从API版本26.0.1开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本26.0.1开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -723,9 +722,9 @@ putAll(from: ReadonlyMap<K, V>): void
 
 **起始版本：** 26.0.1
 
-**模型约束**：此接口仅可在Stage模型下使用。
+**模型约束：** 此接口仅可在Stage模型下使用。
 
-**元服务API**：从API版本26.0.1开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本26.0.1开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -775,9 +774,9 @@ remove(key: K): V | undefined
 
 **起始版本：** 26.0.1
 
-**模型约束**：此接口仅可在Stage模型下使用。
+**模型约束：** 此接口仅可在Stage模型下使用。
 
-**元服务API**：从API版本26.0.1开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本26.0.1开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 

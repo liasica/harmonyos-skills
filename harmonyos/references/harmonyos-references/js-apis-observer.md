@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-o
 title: "@ohos.telephony.observer (电话服务状态监听)"
 breadcrumb: API参考 > 系统 > 网络 > Telephony Kit（蜂窝通信服务） > ArkTS API > @ohos.telephony.observer (电话服务状态监听)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:15+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:3733d66d9cfbc729cf4aeb077149c4e1f0d89cec65ff138a7de599bd6587602f
+scraped_at: 2026-12-19T07:32:46+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c7b69227ca5746f76295492f7b34238d9ccbf0e45cd0978f51ed176c311d0a73
 ---
 
 本模块提供订阅管理功能，可以订阅/取消订阅的事件包括：网络状态变化、信号状态变化、通话状态变化、蜂窝数据链路连接状态、蜂窝数据业务的上下行数据流状态、SIM状态变化。
@@ -1077,11 +1077,11 @@ onGetSimActiveState(slotId: number, callback: Callback<boolean>): void
 import { BusinessError } from '@kit.BasicServicesKit';
 import { sim } from '@kit.TelephonyKit';
 
-let sislotId = 0;
+let simslotId = 0;
 let simActiveState: Callback<boolean> = (isSimActive: boolean) => {
     console.info(`simActiveState slotId ${JSON.stringify(isSimActive)}`);
 }
-observer.onGetSimActiveState(sislotId, simActiveState);
+observer.onGetSimActiveState(simslotId, simActiveState);
 ```
 
 ## observer.offGetSimActiveState23+

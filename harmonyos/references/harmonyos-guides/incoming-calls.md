@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/incoming-call
 title: 来电场景
 breadcrumb: 指南 > 应用服务 > Call Service Kit（通话服务） > 来电场景
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:05+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:9ea46a85b42773423cbc572744a37ff8a640f40433892fd79746e2272f2251f7
+scraped_at: 2026-12-19T07:28:32+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c452edaacce1299bd2aeb3e1dc1f0e1736fa31cf23db26d34e2d255db6de1dc2
 ---
 
 ## 场景介绍
@@ -22,17 +22,17 @@ content_hash: sha256:9ea46a85b42773423cbc572744a37ff8a640f40433892fd79746e2272f2
 
 ## 约束与限制
 
-来电场景支持Phone、Tablet设备，并从6.0.0(20)版本开始支持Wearable设备，6.1.1(24)版本开始支持PC/2in1设备。
+来电场景支持Phone、Tablet设备，并从API版本6.0.0(20)开始新增支持Wearable设备，API版本6.1.1(24)开始新增支持PC/2in1设备，API版本26.0.1开始新增支持Car设备。
 
 ## 业务流程
 
 ### 来电场景：接听流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/1a6pNyxTTRu7nS_PUImqyw/zh-cn_image_0000002806146264.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145805Z&HW-CC-Expire=31536000000&HW-CC-Sign=E26C8CC063600FBE317C8BC3483D1AAB4B6B5D60A568CFC18FCBFFB5772D0376)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/4TqlTqp6RQONq_-XSJC_8A/zh-cn_image_0000002838484731.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5386634179C0911F8976192B67C206A6CAD5A1215A1B27CD88DB43B1AA95677)
 
 ### 来电场景：拒接流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/7WyRpPA9TX-4rPphCnD3Xg/zh-cn_image_0000002834386023.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145805Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CC8934A1F047FDC904EEB92DC9AB13FDFEBF5B25365B8D47A15636CB8A5A13E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/pWWSMgQoRyO1OrpBh6Iu_Q/zh-cn_image_0000002810364804.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FC5FE7A589B8776D9EB60035F7D7B60E23710739692CD3D5242FA8BDA1D0036)
 
 ## 接口说明
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-co
 title: urpc（高性能rpc通信库）
 breadcrumb: API参考 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > ArkTS API > urpc（高性能rpc通信库）
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:10+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:749e16b0dac7ab7a13a1f9aca4d41ef6b806540c7fb1e7355f647ab75a496d4c
+scraped_at: 2026-12-19T07:32:41+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2bd7f5b2c1e5f0df582c2c8784dcaf12da18b23439dad989c10eecf6ccac2b6c
 ---
 
 本模块提供URPC功能。应用程序可通过URPC提供的生成代码接口发起RPC请求。常见的URPC方法包括[urpcStubCreate](remote-communication-urpcapi.md#urpcstubcreate)、[UrpcCall](remote-communication-urpcapi.md#urpccall)、[UrpcCancel](remote-communication-urpcapi.md#urpccancel)、[UrpcDestroy](remote-communication-urpcapi.md#urpcdestroy)。
@@ -274,7 +274,7 @@ type UrpcDestroy = () => void
 
 ## UrpcInitConfiguration
 
-定义会话的配置参数，为开发者提供了对HTTP会话各个方面的详细控制。
+定义会话的配置参数，为开发者提供了对URPC会话各个方面的详细控制。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

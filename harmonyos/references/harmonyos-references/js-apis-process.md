@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-p
 title: "@ohos.process (获取进程相关的信息)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.process (获取进程相关的信息)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:10+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:b35ba27a4daaff83813cd90a0b1a19c9f656769df312dc608a7e7afd671bf3ca
+scraped_at: 2026-12-19T07:30:19+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:aed5368c6dd38f7715e0f5c3c3e196f3f86be6dff36e7ab4cb0cb8ab5da0b9e5
 ---
 
 获取进程相关的信息，提供进程管理的相关功能。
 
 **说明** 
 
-本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
 
 ## 导入模块
 

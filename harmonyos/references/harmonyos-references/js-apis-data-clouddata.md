@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.data.cloudData (端云服务)"
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > ArkTS API > @ohos.data.cloudData (端云服务)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:39:59+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:3e5b67fb1b23cb1d54213b0c517df39df416f885bc5a0b4de24eeeafd60d7cd8
+scraped_at: 2026-12-19T07:30:08+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:0146676635d648376ef1c6f2213fc6a2ab7390c0634510d990c14e58afdb6ff7
 ---
 
 端云服务提供端云策略能力。
@@ -14,7 +14,7 @@ content_hash: sha256:3e5b67fb1b23cb1d54213b0c517df39df416f885bc5a0b4de24eeeafd60
 
 **说明** 
 
-* 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
 
 ## 导入模块
 
@@ -22,7 +22,7 @@ content_hash: sha256:3e5b67fb1b23cb1d54213b0c517df39df416f885bc5a0b4de24eeeafd60
 import { cloudData } from '@kit.ArkData';
 ```
 
-## StrategyType
+## StrategyType12+
 
 云同步策略类型枚举。
 
@@ -32,7 +32,7 @@ import { cloudData } from '@kit.ArkData';
 | --- | --- | --- |
 | NETWORK | 0 | 通过网络同步策略。 |
 
-## NetWorkStrategy
+## NetWorkStrategy12+
 
 网络策略参数枚举。
 
@@ -75,7 +75,7 @@ import { cloudData } from '@kit.ArkData';
 | --- | --- | --- | --- | --- |
 | mode | [AutoSyncTriggerMode](js-apis-data-clouddata.md#autosynctriggermode) | 否 | 否 | 自动同步触发模式。 |
 
-## cloudData.setCloudStrategy
+## cloudData.setCloudStrategy12+
 
 setCloudStrategy(strategy: StrategyType, param?: Array<commonType.ValueType>): Promise<void>
 
@@ -87,8 +87,8 @@ setCloudStrategy(strategy: StrategyType, param?: Array<commonType.ValueType>): P
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| strategy | [StrategyType](js-apis-data-clouddata.md#strategytype) | 是 | 配置的策略类型。 |
-| param | Array<[commonType.ValueType](js-apis-data-commontype.md#valuetype)> | 否 | 策略参数，类型为Array<commonType.ValueType>，实际传入值为[NetWorkStrategy](js-apis-data-clouddata.md#networkstrategy)枚举值，取值范围为WIFI和CELLULAR，默认支持WIFI和蜂窝网络策略。 |
+| strategy | [StrategyType](js-apis-data-clouddata.md#strategytype12) | 是 | 配置的策略类型。 |
+| param | Array<[commonType.ValueType](js-apis-data-commontype.md#valuetype)> | 否 | 策略参数，类型为Array<commonType.ValueType>，实际传入值为[NetWorkStrategy](js-apis-data-clouddata.md#networkstrategy12)枚举值，取值范围为WIFI和CELLULAR，默认支持WIFI和蜂窝网络策略。 |
 
 **返回值：**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkweb-ren
 title: ArkWeb Render进程卡死故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 应用冻屏故障模式说明 > ArkWeb Render进程卡死故障模式说明
 category: best-practices
-scraped_at: 2026-12-16T17:15:26+08:00
+scraped_at: 2026-12-19T07:35:38+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:9b55fd04af6243dab616a1c96a02d5894519b380903e163962e096ae0246b33c
+content_hash: sha256:d23e3c65173e1a7f61d0d43961d87a905e1dea825b4eeba74e1955df595dbbfc
 ---
 
 ## 概述
@@ -54,7 +54,7 @@ Main handler dump end time: 2026-02-04 11:29:31.124
 
 trace分析如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/UtGRT-ELQk6teO3-8SBJ5Q/zh-cn_image_0000002835942847.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D0017DC8F748E9DEE9A6A36CCC977A7207914624202BB35E4CED590F6BE1B39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/Dn4N8qtxToCMsmEH68Cihg/zh-cn_image_0000002838671245.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=647BBE6C54AC7D2094DBDA257C0F2D44BAE26F4CB05BA6D59F0F14F66247E779)
 
 在业务代码中搜索任务名称，可确定抛出任务过多的位置，从而减少抛出此类任务的数量。
 
@@ -76,7 +76,7 @@ trace分析如下图所示：
 
 本案例通过构造一个可以触发耗时JS操作的应用来进行问题说明。案例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/qrnYn1esRS29MDvSiRnfmg/zh-cn_image_0000002807502854.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E79607F29DFDEDDC860844796754EC7C1ECD0CB309A734B6B0060B013D08150)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/ylHRSuTETZavCTPr8NNfqQ/zh-cn_image_0000002810551314.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FCDAB764C9A1AD1BA905CF90B56265A296381233AF883E51A4FCD84C8FFFF90)
 
 **问题现象**
 
@@ -94,7 +94,7 @@ trace分析如下图所示：
 
 查看对应的JS代码可知耗时代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/llbPJlWjSXmPlNW0a-FWDw/zh-cn_image_0000002807782846.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBAD08BA4DA1BDEBF45B6B294B9737FCCC41F4E700EB38CF463350831D746A7A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/LAN9V422QlO4LFdXseTFBw/zh-cn_image_0000002810551312.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=CED6A7F541A3CEA3FC9FF06B1DAED4BCA836374206CCC10E93FE7F35854D9EAF)
 
 **排查建议**
 

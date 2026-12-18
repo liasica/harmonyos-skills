@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 未定义异常访问故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 地址越界故障模式说明 > 未定义异常访问故障模式说明
 category: best-practices
-scraped_at: 2026-12-16T17:15:27+08:00
+scraped_at: 2026-12-19T07:35:38+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:b3105d1f06cd71ae25ab68b0534dcc6563b9ced38cd9e8d7e96ece5a262e5dc6
+content_hash: sha256:b9e86213586db06db32ee2bcab5c590b831f99e8487a89c0952fc5130c3ef772
 ---
 
 在程序运行过程中，部分操作虽然能够通过编译，但由于违反程序语言标准规定的行为约束，可能导致未定义行为。此类问题通常来源于程序对内存访问、数据运算以及类型转换规则的不正确使用。未定义行为发生后，程序执行结果不可预测，可能导致数据异常、程序崩溃或安全风险。[开启UBSan](../harmonyos-guides/ide-ubsan.md#section19738384313)（Undefined Behavior Sanitizer）检测能力后，系统可以在运行阶段对应用潜在的未定义行为进行检查，输出异常位置及具体原因，以辅助开发人员定位和修复问题。本文结合典型案例，介绍此类问题的日志特征与定位方法，具体包括：
@@ -71,7 +71,7 @@ content_hash: sha256:b3105d1f06cd71ae25ab68b0534dcc6563b9ced38cd9e8d7e96ece5a262
    ```
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈获取详细代码位置。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/dr3J-l4NRoOmrnKFWPoxWA/zh-cn_image_0000002835662837.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=A456864E5F464AED15F40B5C96719B2EA033C576C2EB844F1550BA535D937DA2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/F3rucKcLQKSJyFOJmIwO0A/zh-cn_image_0000002838551433.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F0B2B46A8F8D749DD328DEBD4A966CB4328121F0362E733D9F14B7A44C29347)
 
    ubsanTest.cpp第75行代码触发异常，结合代码确认为执行\*pointer=42时触发的异常。对异常代码逐行解析如下：
 
@@ -143,7 +143,7 @@ content_hash: sha256:b3105d1f06cd71ae25ab68b0534dcc6563b9ced38cd9e8d7e96ece5a262
    ```
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/jLrlMy21TfeQlDhHz_87Mw/zh-cn_image_0000002835942839.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EDF1FA058000E6860E1ADE82D3DCCCE5C1AD4E14B201F045F93529D1DF46304)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/ZRsCOBwSTpOoJOUZxEp5Kg/zh-cn_image_0000002810391504.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=A14F6E3976CE62DC9F6D7A3AEDC03108721154FD4AD7D8148E0A782969D74BD5)
 
    ubsanTest.cpp第109行代码触发异常，结合代码确认为执行pointer->i32=7时触发的异常。对异常代码逐行解析如下：
 
@@ -218,7 +218,7 @@ content_hash: sha256:b3105d1f06cd71ae25ab68b0534dcc6563b9ced38cd9e8d7e96ece5a262
    ```
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/-ayaOS8vT4W6KaaaGbiOzA/zh-cn_image_0000002807502846.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0F9ED4D4FE72987D918F47D15EE02C780021164033A64912912516E9322326F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/qutd9YIJQHeAzUXen4L6DA/zh-cn_image_0000002810391502.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE06BCE6AB7113954679D64A3EB504BF3CC0F19009969D0A8B91A97AE35B7F71)
 
    ubsanTest.cpp第58行代码触发异常，结合代码确认为执行res+=2时触发的异常。对异常代码逐行解析如下：
 
@@ -293,7 +293,7 @@ content_hash: sha256:b3105d1f06cd71ae25ab68b0534dcc6563b9ced38cd9e8d7e96ece5a262
    ```
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/pOU4cT7bSk256E_LMnVjxw/zh-cn_image_0000002807782838.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5CB85C3EB00BA034DCDB044F22B6F3E95C0BCCC4A9BAC9678150E1D14A3C0C3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/1yGmeCmLQA-fMtiUShL1cQ/zh-cn_image_0000002838551431.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC53715B99B089351AD78EBE38A94D8BAA78028FEB6545825B121AE8E29057CC)
 
    ubsanTest.cpp第48行代码触发异常，结合代码确认为执行int32\_t result=a+b时触发的异常。对异常代码逐行解析如下：
 
@@ -363,7 +363,7 @@ content_hash: sha256:b3105d1f06cd71ae25ab68b0534dcc6563b9ced38cd9e8d7e96ece5a262
    ```
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/4BRz980IThuMAMdy6Bf1vg/zh-cn_image_0000002835662839.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=31D4B5C347951E7CD1BAF912884197BE5EC23FA7077BFE897AE5D212E561109B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/eilWhQjtTza9MR7cbeDDjA/zh-cn_image_0000002810391500.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C45BE795F0205C6492B17643210D07F46E384E3C9B31DC60BE2307C59116118)
 
    ubsanTest.cpp第39行代码触发异常，结合代码确认为执行int m=static\_cast<int>(n)时触发的异常。对异常代码逐行解析如下：
 
@@ -435,7 +435,7 @@ content_hash: sha256:b3105d1f06cd71ae25ab68b0534dcc6563b9ced38cd9e8d7e96ece5a262
    ```
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/yvtWsyUsT2ep2x2gswjgtA/zh-cn_image_0000002835942841.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E8BF9BFFE65C14BB686EC742BC55C32FC05BC56F14629354707C92E7B187D09)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/9HIm4YnMTG61M1z7MKPAxA/zh-cn_image_0000002838551429.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DD0E94517179848C9450149642C67A7C047F2CC2936A1091EB6423E3ADD3CE5)
 
    ubsanTest.cpp第17行代码触发异常，结合代码确认为执行sum/=i时触发的异常。对异常代码逐行解析如下：
 

@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-js-batc
 title: 批量更新关键资产(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit开发指导(ArkTS) > 批量更新关键资产(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:50+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:9287531dde40b53f2acc1b6ad0f05e1477a33b00469488adc204270c46fb6ce9
+scraped_at: 2026-12-19T07:27:36+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:47cdefa6ad4a86e4fa02494bd578141b84fa6638b551aa5cf770a4b3baff7c5c
 ---
 
 ## 接口介绍
 
-从版本26.0.0开始，系统提供异步接口[batchUpdate()](../harmonyos-references/js-apis-asset.md#assetbatchupdate)以便开发者批量更新关键资产。
+从API版本26.0.0开始，系统提供异步接口[batchUpdate()](../harmonyos-references/js-apis-asset.md#assetbatchupdate)以便开发者批量更新关键资产。
 
 在批量更新关键资产时，关键资产属性的内容（AssetMap）参数如下表所示：
 
@@ -67,8 +67,6 @@ content_hash: sha256:9287531dde40b53f2acc1b6ad0f05e1477a33b00469488adc204270c46f
 **说明** 
 
 以下为批量更新接口的使用示例。
-
-在更新前，需确保已有关键资产，可参考[指南文档](asset-js-add.md)新增关键资产，否则将抛出NOT\_FOUND错误（错误码24000002）。
 
 批量更新两条关键资产，将别名分别为demo\_alias1和demo\_alias2的关键资产明文更新为demo\_pwd\_new1和demo\_pwd\_new2。
 

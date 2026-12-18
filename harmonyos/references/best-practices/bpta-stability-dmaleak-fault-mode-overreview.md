@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: DMA内存泄漏故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > DMA内存泄漏故障模式说明 > DMA内存泄漏故障模式概述
 category: best-practices
-scraped_at: 2026-12-16T17:15:27+08:00
+scraped_at: 2026-12-19T07:35:39+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:3a96c619c0ea55e479303f6ac2d24427ae7dc93d70fc7fbfdcba0eab9516bc7e
+content_hash: sha256:94c73495d23da0bc02c2577a1b8cd0409c8729b7f3ce7f1a89e3153018c5b4b6
 ---
 
 ## 概述
@@ -182,7 +182,7 @@ com.example.dfx_test  28812   	67      	130965504	7899    	28812   	xample.dfx_t
 5. 找到异常申请的内存及其调用栈，如下图5、6处框选的内容。这里建议将Bytes从大到小排序，按照申请大小顺序排查内存调用栈，分析可疑的内存泄漏点。
 6. 结合调用栈对代码进行分析，找到泄漏根因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/jdrq8z-PTGuimdamith0ig/zh-cn_image_0000002835662879.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0A26C621815C65C7E6AB1186D4EA97486AE71776314876038762E65A061F2F2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/3gAsydzNT6eQgvn3Jira0w/zh-cn_image_0000002810391756.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C255AD718952810E5ABEADD8B7580BF7F8FECB00EB99A9563EAC69BEE3DF413)
 
 ## 开发态问题分析方法
 
@@ -258,12 +258,12 @@ hidumper命令行工具更多用于实时观察应用的内存占用和DMA内存
 
 开发者在调试过程中，如果遇到应用闪退或者后台冷启问题，可以在DevEco Studio中找到日志组件如下图1处，再选择应用终止如下图2处，单击3选择应用进程名，筛选出调试应用的历史退出原因，如果原因为“ResourceLeak(IonLeak)”如下图4所示，说明应用在调试过程中发生了DMA内存泄漏故障。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/T2qqZxVWQJG0NjL5J_JFcg/zh-cn_image_0000002835942881.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=55E6AF65571E4078C31CC5E8B95CF42BBE74F3017DC224C6740E95C9FBB11142)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/F83Bc_XwQwKpTkz0Ajue6g/zh-cn_image_0000002838551685.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=C139974B6F82AB8E3659BEDDE6A5C9B9637E5B884CE1B4DDBEED2769E0175681)
 
 确认问题为DMA内存泄漏后，推荐开发者使用DevEco Studio的Profiler工具中的Allocation功能进行分析，使用方法可参考[基础内存：Allocation分析](../harmonyos-guides/ide-insight-session-allocations.md)。具体分析步骤如下：
 
 1. 启动录制前先在Allocation的配置页中执行如下图所示的准备工作：单击下图1处录制设置按钮，单击下图2处打开JS栈记录开关，单击下图3处打开异步回栈开关。由于NativeHeap的Malloc频率非常高，可以单击取消勾选4处的Malloc复选框，不抓取应用Malloc内存分配栈，减少对DMA内存分析的影响。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/a-1Y5re2QWizg_UxXaFIlg/zh-cn_image_0000002807502888.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E298C1033EEF3850FA9FF05004E7A5E8991435A151C996F102E22F0503314F2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/fFJ_222KQJqjjqOX0LDMIw/zh-cn_image_0000002810391758.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB5ECEC6DD8F5F49E32BF2B0DBE92852AFCCB0BB66FDD3CB2BD4EF7D34F2334A)
 2. 启动抓取后，可做正常的用户操作，遍历可疑的泄漏场景。
 3. 抓取完成后，结合[内存栈日志分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#内存栈日志分析方法)定位内存泄漏点。

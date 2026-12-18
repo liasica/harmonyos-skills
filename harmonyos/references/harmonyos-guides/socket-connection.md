@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/socket-connec
 title: 使用Socket访问网络
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 访问网络 > 使用Socket访问网络
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:36+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:23e26f838e80b6d6ab2c20c909f6da35f167dc76f9611082a01b40abfc6a0e1f
+scraped_at: 2026-12-19T07:27:50+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f38ea20ce024905f9576fec98d96d5158da4ac2e96cd58509b4b7900294966b2
 ---
 
 ## 简介
@@ -531,7 +531,7 @@ UDP与TCP流程大体类似，下面以TCP为例：
    // 创建一个（双向认证）TLS Socket连接，返回一个TLS Socket对象。
    let tlsSocket: socket.TLSSocket | null = socket.constructTLSSocketInstance();
    ```
-3. 绑定本地IP地址和端口，确保bind成功后，再订阅TLS Socket相关的订阅事件。上传客户端CA证书及数字证书，调用[connect](../harmonyos-references/js-apis-socket.md#connect9)接口建立连接。连接成功后，可调用[send](../harmonyos-references/js-apis-socket.md#send9)接口发送数据。
+3. 绑定本地IP地址和端口，确保bind成功后，再订阅TLS Socket相关的订阅事件。上传客户端CA证书及数字证书，调用[connect()](../harmonyos-references/js-apis-socket.md#connect9)接口建立连接。连接成功后，可调用[send()](../harmonyos-references/js-apis-socket.md#send9)接口发送数据。
 
    ```ts
    // 绑定本地IP地址和端口。
@@ -641,7 +641,7 @@ UDP与TCP流程大体类似，下面以TCP为例：
    // 创建一个（单向认证）TLS Socket连接，返回一个TLS Socket对象。
    let tlsOneWaySocket: socket.TLSSocket = socket.constructTLSSocketInstance();  // One way authentication
    ```
-3. 绑定本地IP地址和端口，确保bind成功后，再订阅TLS Socket相关的订阅事件。上传客户端CA证书及数字证书，调用[connect](../harmonyos-references/js-apis-socket.md#connect9)接口建立连接。连接成功后，可调用[send](../harmonyos-references/js-apis-socket.md#send9)接口发送数据。
+3. 绑定本地IP地址和端口，确保bind成功后，再订阅TLS Socket相关的订阅事件。上传客户端CA证书及数字证书，调用[connect()](../harmonyos-references/js-apis-socket.md#connect9)接口建立连接。连接成功后，可调用[send()](../harmonyos-references/js-apis-socket.md#send9)接口发送数据。
 
    ```ts
    // 绑定本地IP地址和端口。

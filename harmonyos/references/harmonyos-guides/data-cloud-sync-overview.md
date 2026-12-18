@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-cloud-sy
 title: 同应用端云数据同步概述
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 同应用端云数据同步（分布式） > 同应用端云数据同步概述
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:52+08:00
+scraped_at: 2026-12-19T07:27:03+08:00
 doc_updated_at: 2026-06-09
-content_hash: sha256:2df70cc366cb8c4ba5b11cfa16c0fede2569cb6260ca76d6866c56f164355dfd
+content_hash: sha256:c703adc58bdb1b77bb370cacc5fc1ad27c86641e11ffc73f8028afb11b69ec7e
 ---
 
 ## 场景介绍
@@ -32,7 +32,7 @@ content_hash: sha256:2df70cc366cb8c4ba5b11cfa16c0fede2569cb6260ca76d6866c56f1643
 
 ### 端云同步机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/gIUdfeb7QyeSYH2tUrz_HQ/zh-cn_image_0000002805984536.png?HW-CC-KV=V1&HW-CC-Date=20261215T145652Z&HW-CC-Expire=31536000000&HW-CC-Sign=922C5193764E112B6C49A5CA0F3447287B092A9360640F8A1E593C08D362A0C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/mWRdW_oXTVq6-0OiNIugYA/zh-cn_image_0000002810363010.png?HW-CC-KV=V1&HW-CC-Date=20261218T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=F38F55CF9973B7CB9E7B32C6E690E016353261DB0BF4FCD3A33A02DDB44A3780)
 
 端云同步机制是以云为中心，采用中心化的数据同步模型，这意味着数据不是在端-端之间两两同步，而是端-云-端的方式进行数据同步。云端既是一个数据备份中心，也是一个数据中转中心。通过端-云-端的数据同步，来实现多端数据的一致性。
 

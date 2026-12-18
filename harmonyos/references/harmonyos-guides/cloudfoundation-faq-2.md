@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 使用云存储上传文件失败，app日志提示“"state":65”，upload进程日志提示“403 Forbidden”
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > Cloud Foundation Kit常见问题 > 云存储 > 使用云存储上传文件失败，app日志提示“"state":65”，upload进程日志提示“403 Forbidden”
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:07+08:00
+scraped_at: 2026-12-19T07:28:33+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:9a4e1e729106ab7e40dc1fdbdae2d5ec456190ad3a6c69ceda6177b12ba430e4
+content_hash: sha256:41b9095f444b06597ffbd7122c3443ef9733bf027843143b85cb83ec72cbb6e3
 ---
 
 **问题现象**
@@ -14,10 +14,10 @@ content_hash: sha256:9a4e1e729106ab7e40dc1fdbdae2d5ec456190ad3a6c69ceda6177b12ba
 
 * app日志提示“"state":65”
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/s9AIx6EzTbG_ZK5MjkptgA/zh-cn_image_0000002805986384.png?HW-CC-KV=V1&HW-CC-Date=20261215T145807Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2EDA11609AF8FF38A6D907B37D957C6CEBE4B60A95EF84AC83A41DA5231E9C0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/BMMKAsbRSlKi8u0OllSfBA/zh-cn_image_0000002838524749.png?HW-CC-KV=V1&HW-CC-Date=20261218T232833Z&HW-CC-Expire=31536000000&HW-CC-Sign=61DE81394ADFFB4A540ED8107CB9197AE4698A713ED89BD7D6A9922516C61C7B)
 * upload进程的日志提示“403 Forbidden”（通过设置“No filters”模式、过滤“C01C50”关键字查找）
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/DpsOlCgAQn-X6GkwBa_-vA/zh-cn_image_0000002834466065.png?HW-CC-KV=V1&HW-CC-Date=20261215T145807Z&HW-CC-Expire=31536000000&HW-CC-Sign=43EF3C3D3541A8CE1B7BBA55B30BBB0CFCD685E641FAF827330C5AFA01DCBABD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/8-6ZBiiJQXa4cTya-7fcrg/zh-cn_image_0000002810524848.png?HW-CC-KV=V1&HW-CC-Date=20261218T232833Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A82E73CC598C421217B69432DC6F4560406B611D1D12B46CDBD2F5BFBF24BE1)
 
 **解决措施**
 

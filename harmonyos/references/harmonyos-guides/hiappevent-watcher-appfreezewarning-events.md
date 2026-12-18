@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 应用冻屏告警事件介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 应用冻屏告警事件 > 应用冻屏告警事件介绍
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:54+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:1fc93477aed49c8f09c4e312aeda96627c265ad0bd17935e1059df0b9fe3d93c
+scraped_at: 2026-12-19T07:28:01+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:86da088a1e3f65b347cc8fbf4c9433614dbf3ca8b20563c32c0ad9c5711eafbc
 ---
 
 ## 简介
@@ -42,7 +42,7 @@ content_hash: sha256:1fc93477aed49c8f09c4e312aeda96627c265ad0bd17935e1059df0b9fe
 | pid | number | 应用的进程ID。 |
 | uid | number | 应用的用户ID。 |
 | exception | object | 异常信息，详见[exception字段说明](hiappevent-watcher-appfreezewarning-events.md#exception字段说明)。 |
-| hilog | string[] | 日志信息。当生成应用无响应事件日志时，从hilog缓冲区中获取最多1000行故障进程日志信息。 |
+| hilog | string[] | 日志信息。当生成应用冻屏告警事件时，从hilog缓冲区中获取最多1000行故障进程日志信息。 |
 | event\_handler | string[] | 主线程未处理消息。 |
 | peer\_binder | string[] | binder调用信息。 |
 | threads | object[] | 全量线程调用栈，详见[thread字段说明](hiappevent-watcher-appfreezewarning-events.md#thread字段说明)。 |
@@ -85,7 +85,7 @@ content_hash: sha256:1fc93477aed49c8f09c4e312aeda96627c265ad0bd17935e1059df0b9fe
 
 详细说明请参见[调用栈帧内容说明](cppcrash-guidelines.md#一般故障场景日志规格)。
 
-**Js帧frames字段说明**
+**JS帧frames字段说明**
 
 | 名称 | 类型 | 说明 |
 | --- | --- | --- |
@@ -106,5 +106,5 @@ content_hash: sha256:1fc93477aed49c8f09c4e312aeda96627c265ad0bd17935e1059df0b9fe
 | sys\_free\_mem | number | 空闲内存大小，单位为KB。 |
 | sys\_avail\_mem | number | 可用内存大小，单位为KB。 |
 | sys\_total\_mem | number | 总内存大小，单位为KB。 |
-| vm\_heap\_total\_size | number | 主虚拟机总堆内存大小，单位为KB。 |
-| vm\_heap\_used\_size | number | 主虚拟机的生命周期过程中，持续统计存活对象的大小，单位为KB。 |
+| vm\_heap\_total\_size | number | 主虚拟机总堆内存大小，单位为byte。 |
+| vm\_heap\_used\_size | number | 主虚拟机的生命周期过程中，持续统计存活对象的大小，单位为byte。 |

@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/clouddisk-ove
 title: 网盘服务底座概述
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 网盘服务底座 > 网盘服务底座概述
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:14+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:85db97ee2262c2df4d0d7fb24feadfc302bd106ccd9cb25d7fd20de543b55680
+scraped_at: 2026-12-19T07:27:29+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:4d5d52728401e64aa9f0bdf43e25c7a91bdfc17b1e31a2645558432755b1aa0f
 ---
 
-网盘服务底座为网盘接入方应用提供云端文件在本地文件系统中的映射能力。应用将网盘目录注册为同步根后，即可通过网盘服务底座的开放API（[oh\_cloud\_disk\_manager.h](../harmonyos-references/capi-oh-cloud-disk-manager-h.md)）将云端文件以占位符文件形式映射到本地，本地仅保留文件名、逻辑大小、修改时间等元数据，真实内容按需下载。
+从API版本21开始，网盘服务底座为网盘接入方应用提供云端文件在本地文件系统中的映射能力。应用将网盘目录注册为同步根后，即可通过网盘服务底座的开放API（[oh\_cloud\_disk\_manager.h](../harmonyos-references/capi-oh-cloud-disk-manager-h.md)）将云端文件以占位符文件形式映射到本地，本地仅保留文件名、逻辑大小、修改时间等元数据，真实内容按需下载。
 
 作为系统级平台能力，网盘服务底座提供同步根管理、文件变更监听与同步状态管理、占位符文件生命周期管理、按需水合/脱水等能力，帮助网盘接入方应用快速接入文件管理器，同时保障用户侧体验的一致性及数据的可靠性。
 
@@ -22,11 +22,11 @@ content_hash: sha256:85db97ee2262c2df4d0d7fb24feadfc302bd106ccd9cb25d7fd20de543b
   + 变更通知：注册同步根文件变更监听后，同步根下文件增删改通过回调实时通知网盘接入方应用。
   + 历史查询：支持增量查询同步根下文件的历史操作记录。
   + 文件同步状态管理：支持应用设置与查询同步根下文件的同步状态。
-* 占位符文件机制：云端文件以占位符形式映射到本地，本地仅保留元数据、不落盘实体数据，实现大容量网盘在端侧的轻量呈现。
+* 占位符文件机制（从API版本26.0.1开始支持）：云端文件以占位符形式映射到本地，本地仅保留元数据、不落盘实体数据，实现大容量网盘在端侧的轻量呈现。
   + 创建占位符：应用注册同步根后，可在同步根下创建占位符文件映射云端文件，并设置创建时间、修改时间等元数据，不占用实际磁盘空间。
   + 文件识别：提供接口识别占位符文件与普通文件，占位符文件具备受保护的私有标记，普通进程无法伪造。
   + 修改与转换：支持占位符文件重命名、移动、删除，支持将占位符文件转换为0字节普通文件。
-* 按需水合与脱水：云端文件实体按需上下行，避免全量下载占用本地空间。
+* 按需水合与脱水（从API版本26.0.1开始支持）：云端文件实体按需上下行，避免全量下载占用本地空间。
   + 水合：将占位符文件按需下载为普通文件，支持取消水合。
   + 脱水：将水合完成的文件回退为未水合的文件，释放本地数据块，文件内容仍可在云端保留。
 
@@ -61,4 +61,4 @@ content_hash: sha256:85db97ee2262c2df4d0d7fb24feadfc302bd106ccd9cb25d7fd20de543b
 * **CloudDiskService（数据面）**：负责注册/解注册/监听同步根、文件变化通知、操作记录查询、设置/查询文件同步状态等数据面逻辑。
 * **内核文件系统**：负责文件目录树访问、文件增删改查与占位符文件处理，为占位符文件提供受保护的文件系统语义。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/6PmWoELJQ9i2J9djtTQijw/zh-cn_image_0000002806145534.png?HW-CC-KV=V1&HW-CC-Date=20261215T145714Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED5704841EC607F1DCB0CA43AFB2672E50743310BFC7A7A294C76975C37564BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/J4Ac__m7RsuBM-QEeyy8tw/zh-cn_image_0000002838484005.png?HW-CC-KV=V1&HW-CC-Date=20261218T232729Z&HW-CC-Expire=31536000000&HW-CC-Sign=619A1CAC9DB9C4DEA01026486557961453241645BB8E6A4097450C9532B954C5)

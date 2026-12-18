@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-servic
 title: stack
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > JS服务卡片UI组件 > 容器组件 > stack
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:27+08:00
+scraped_at: 2026-12-19T07:31:14+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:89aa15a24b1689f68c873f2451c372854d6795d9222610ca11b6d2eb2ab49560
+content_hash: sha256:8cb42a313576061ca92896d9e4cf0972e1d6ebfdd06a33874ef3976983b53b65
 ---
 
 堆叠容器，子组件按照顺序依次入栈，后一个子组件覆盖前一个子组件。
@@ -75,4 +75,4 @@ content_hash: sha256:89aa15a24b1689f68c873f2451c372854d6795d9222610ca11b6d2eb2ab
 
 **4×4卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/j1nn2-PISH-z0msbE2IrBQ/zh-cn_image_0000002834467797.png?HW-CC-KV=V1&HW-CC-Date=20261215T150027Z&HW-CC-Expire=31536000000&HW-CC-Sign=64E7CD694BD494E77CCCF5B87460F891DFE3ECA344BD88BB16D0FF97E179A960)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Oo86yHH_SaCQJOPbCFc4Sg/zh-cn_image_0000002810526564.png?HW-CC-KV=V1&HW-CC-Date=20261218T233114Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3099CFF4E09229A0773889D52EFBBBC46E134C1C6DF78D2A8F81EAD6D95DD37)

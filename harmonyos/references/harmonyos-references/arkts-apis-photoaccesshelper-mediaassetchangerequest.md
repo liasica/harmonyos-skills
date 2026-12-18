@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (MediaAssetChangeRequest)
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS API > @ohos.file.photoAccessHelper (相册管理模块) > Class (MediaAssetChangeRequest)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:20+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:9d277e8b397ae2de367eb56ae81271b01cf6eee22afd65af191b048bd256f78e
+scraped_at: 2026-12-19T07:34:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:95a7df0799fb9ee61f38a42b4fe6c617b00f6ce5d591d11047caedc60ac0bba6
 ---
 
 MediaAssetChangeRequest类实现了[MediaChangeRequest](arkts-apis-photoaccesshelper-i.md#mediachangerequest11)接口。
@@ -163,9 +163,9 @@ static createVideoAssetRequest(context: Context, fileUri: string): MediaAssetCha
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 | 13900002 | The file corresponding to the URI is not in the app sandbox. |
-| 14000011 | System inner fail. |
+| 14000011 | MediaLibrary inner fail. Possible causes:  1. The context parameter is invalid or not properly initialized, please pass a valid Context obtained from the application context.  2. IPC communication error, please retry.  3. System memory insufficient, please retry.  4. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs. |
 
 **示例：**
 

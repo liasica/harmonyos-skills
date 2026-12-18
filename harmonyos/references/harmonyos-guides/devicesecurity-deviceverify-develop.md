@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 应用设备状态检测
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 应用设备状态检测
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:24+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:4bda5070dfb52ee0b33b89a6d171cd7dfbb7d9d134fb882c34ca6f67ca52accb
+scraped_at: 2026-12-19T07:27:40+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6ee9bedb0c11c531fd965d214d36bf57d73591c0106e8462f6c0fc37631c421b
 ---
 
 ## 场景介绍
@@ -16,11 +16,11 @@ content_hash: sha256:4bda5070dfb52ee0b33b89a6d171cd7dfbb7d9d134fb882c34ca6f67ca5
 
 ## 约束与限制
 
-应用设备状态检测（DeviceVerify）能力不支持模拟器。支持设备：Phone、Tablet、PC/2in1、Wearable，从5.1.1(19)版本开始，新增支持TV设备。
+应用设备状态检测（DeviceVerify）能力不支持模拟器。支持设备：Phone、Tablet、PC/2in1、Wearable，新增支持设备：TV，从API版本26.0.1开始，新增支持设备：Car。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/KBb5PzjfSUayV3o2rqe55w/zh-cn_image_0000002834465439.png?HW-CC-KV=V1&HW-CC-Date=20261215T145723Z&HW-CC-Expire=31536000000&HW-CC-Sign=85D2E009BBD4C9A0660C4CC374A98086BA1AE42CD11329A641D02B194FAA9DB4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/0FVtajBnS2OKpcpzeDQkUg/zh-cn_image_0000002810524228.png?HW-CC-KV=V1&HW-CC-Date=20261218T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1AB03FD017D6829D527D425417539E49650EEE715E10BE095E8BF9FD3D6A0C7)
 
 流程说明：
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: FullScreenLaunchComponent
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > FullScreenLaunchComponent
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:46+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:f037a146b899ddcf349d8d93e98f62fcdc2992cab67df693ac3fc3c133f6e712
+scraped_at: 2026-12-19T07:31:03+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:0167ffed439202168d17265419759ec17e3073e174ef41905f0f4f13d653269c
 ---
 
 全屏启动元服务组件，当提供方授权使用方嵌入式运行元服务时，使用方全屏嵌入式运行元服务；未授权时，使用方跳出式拉起元服务。
@@ -52,14 +52,14 @@ FullScreenLaunchComponent({ content: Callback<void>, appId: string, options?: At
 | appId | string | 是 | - | 需要拉起的元服务appId，appId是元服务的唯一标识。 |
 | options | [AtomicServiceOptions](js-apis-app-ability-atomicserviceoptions.md) | 否 | - | 拉起元服务的参数。不填时使用默认参数拉起元服务。 |
 | onError18+ | [ErrorCallback](js-apis-base.md#errorcallback) | 否 | - | 被拉起的嵌入式运行元服务在运行过程中发生异常时触发本回调。可通过回调参数中的code、name和message获取错误信息并做处理。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
-| onTerminated18+ | [Callback](js-apis-base.md#callback)<[TerminationInfo](ts-container-embedded-component.md#terminationinfo)> | 否 | - | 被拉起的嵌入式运行元服务通过点击元服务退出按钮、手势侧滑、调用[terminateSelfWithResult](js-apis-inner-application-uiabilitycontext.md#terminateselfwithresult)或者[terminateSelf](js-apis-inner-application-uiabilitycontext.md#terminateself)正常退出时，触发本回调函数。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
+| onTerminated18+ | [Callback](js-apis-base.md#callback)<[TerminationInfo](ts-container-embedded-component.md#terminationinfo)> | 否 | - | 被拉起的嵌入式运行元服务通过点击元服务退出按钮、手势侧滑、调用[terminateSelfWithResult()](js-apis-inner-application-uiabilitycontext.md#terminateselfwithresult)或者[terminateSelf()](js-apis-inner-application-uiabilitycontext.md#terminateself)正常退出时，触发本回调函数。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
 | onReceive20+ | [Callback](js-apis-base.md#callback)<Record<string, Object>> | 否 | - | 被拉起的嵌入式运行元服务通过[@ohos.window (窗口)](arkts-apis-window.md)调用相关API时，触发本回调。  **元服务API：** 从API version 20开始，该接口支持在元服务中使用。 |
 
 **说明** 
 
-* 若元服务通过调用[terminateSelfWithResult](js-apis-inner-application-uiabilitycontext.md#terminateselfwithresult)退出，其携带的信息会传给回调函数的入参；
-* 若元服务通过调用[terminateSelf](js-apis-inner-application-uiabilitycontext.md#terminateself)退出，上述回调函数的入参中，"code"取默认值"0"，"want"为"undefined"；
-* 从API版本26.0.0开始，元服务通过手势侧滑退出触发onTerminated回调。
+* 若元服务通过调用[terminateSelfWithResult()](js-apis-inner-application-uiabilitycontext.md#terminateselfwithresult)退出，其携带的信息会传给回调函数的入参；
+* 若元服务通过调用[terminateSelf()](js-apis-inner-application-uiabilitycontext.md#terminateself)退出，上述回调函数的入参中，"code"取默认值"0"，"want"为"undefined"；
+* 从API版本26.0.0开始，元服务通过手势侧滑退出触发onTerminated()回调。
 
 ## 示例
 

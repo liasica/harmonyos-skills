@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-window
 title: NativeWindow开发指导 (C/C++)
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 图形缓冲区 > NativeWindow开发指导 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:13+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:9b043574849b3c2a68a003279b78aaadc6e37bbe9224f90aea6b54d66cbac839
+scraped_at: 2026-12-19T07:28:23+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:bebb0ccce3b95f29a97051fbfbe4f236ac672f92acc1722dca37197aa6f30c84
 ---
 
 ## 场景介绍
@@ -15,7 +15,7 @@ NativeWindow是**本地平台化窗口**，表示图形队列的生产者端，�
 针对NativeWindow，常见的开发场景如下：
 
 * 通过NativeWindow提供的Native API接口申请图形Buffer，并将生成的图形内容写入图形Buffer，最终提交Buffer到图形队列。
-* 在适配EGL层的eglswapbuffer接口时，进行申请和提交Buffer。
+* 在适配EGL层的eglSwapBuffers接口时，进行申请和提交Buffer。
 
 ## 接口说明
 

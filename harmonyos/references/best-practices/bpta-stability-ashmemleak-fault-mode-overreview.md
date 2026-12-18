@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: ASHMEM内存泄漏故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > ASHMEM内存泄漏故障模式说明 > ASHMEM内存泄漏故障模式概述
 category: best-practices
-scraped_at: 2026-12-16T17:15:27+08:00
+scraped_at: 2026-12-19T07:35:39+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:1beed08b6d851c8b3b7ad6cff4cc38dbf915021d2a092d080af4585e53cb221a
+content_hash: sha256:d92457e471b14249531523ded525f84e25f4cc985d7f20edeaf09972809af57d
 ---
 
 ## 概述
@@ -148,7 +148,7 @@ ASHMEM内存维测日志中，一行代表申请的一个ASHMEM内存的句柄�
 5. 找到异常申请的内存及其调用栈，如下图5、6处框选的内容。这里建议将Bytes从大到小排序，按照申请大小顺序排查内存调用栈，分析可疑的内存泄漏点。
 6. 结合调用栈对代码进行分析，找到泄漏根因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/cG1hTge_SQmRnnx2GYkJGg/zh-cn_image_0000002807502884.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FB80572D49706F4A080ACDA9611BD0348243343C70E0EFF2E5FC309BC6866E2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/Kt87z9wbSa25GiUwtPf8Ww/zh-cn_image_0000002838672269.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F99F332F3D6D55285DED6BC2BF972BDF7EA491ECD539834ACDA9517B2AACD15)
 
 ## 开发态问题分析方法
 

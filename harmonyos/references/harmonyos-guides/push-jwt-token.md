@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-jwt-toke
 title: 基于服务账号生成鉴权令牌
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 端云调试 > 基于服务账号生成鉴权令牌
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:19+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:db644cd706b37830a0a0564ce54d482df16b779faa64bb93f827928cac512c32
+scraped_at: 2026-12-19T07:28:48+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:a50f2d23bb70bdcf4bec6d473c6c3ef1571ead62cd9cba4a426343c23b84b3c3
 ---
 
 ## 概述
@@ -22,7 +22,7 @@ content_hash: sha256:db644cd706b37830a0a0564ce54d482df16b779faa64bb93f827928cac5
 
 **示例**
 
-```json
+```http
 eyJra*****JjNjBjMXXX.
 eyJhd*****JodHRXXX.
 BRNss*****7az5oU7-Zp5g9X2WJVXXX
@@ -34,9 +34,9 @@ BRNss*****7az5oU7-Zp5g9X2WJVXXX
 
 1. 创建服务账号密钥文件。
 
-   在华为开发者联盟的[API Console](https://developer.huawei.com/consumer/cn/console/api/myApi)上选择所在项目，创建“服务账号密钥”凭证，并下载推送服务API的服务账号密钥文件。相关创建步骤请参见[API服务操作指南-服务账号密钥](../start/api-0000001062522591.md#section3554194116341)。
+   在华为开发者联盟的[API Console](https://developer.huawei.com/consumer/cn/console/api/myApi)上选择所在项目，创建“服务账号密钥”凭证，并下载推送服务API的服务账号密钥文件。相关创建步骤请参见[API服务操作指南-服务账号密钥](../app/hdc-credential-0000002723016406.md#section3554194116341)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/gU96PBnVRmOVIRowZm_MEQ/zh-cn_image_0000002805986654.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=887767793A44ECC886050549D57720C77E4AFBE415C5E5E4580CE684B860A85E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/7q-qnjFDTFmAJKHUEHzXSw/zh-cn_image_0000002838525021.png?HW-CC-KV=V1&HW-CC-Date=20261218T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=6964EE2B68F8281C2A185CE6EDD9AD6AE0AB7D73CECE485938D536277EC88912)
 
    您申请后的服务账号密钥样例文件形式可参考（文件内容已经经过脱敏处理）：
 
@@ -56,7 +56,7 @@ BRNss*****7az5oU7-Zp5g9X2WJVXXX
 
    您的应用所属项目ID查看方法：登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择“开发与服务”，在项目列表中选择对应的项目，左侧导航栏选择“项目设置”，在该页面获取。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/EXpQ9wv0RKGYeDzt9zt8iw/zh-cn_image_0000002834466337.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A0E7F9F9038C22AC39318B131C9C0BAD626F4ABEACAF71C0C26D9FB0FF24614)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/Vo_-axfSSue5TjCwT2HtXw/zh-cn_image_0000002810525118.png?HW-CC-KV=V1&HW-CC-Date=20261218T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0195AA2451AF0AFD0F9FE6CBD13BE78AF5DDB651BDAE5539AEC7F69E1420031)
 3. 生成JWT Header数据。
 
    根据服务账号密钥文件中的key\_id（对应示例中的kid）字段拼接以下JSON体，对JSON体进行BASE64编码。
@@ -109,7 +109,7 @@ BRNss*****7az5oU7-Zp5g9X2WJVXXX
 
 **示例**
 
-```json
+```http
 POST "https://push-api.cloud.huawei.com/v3/3158882***52863/messages:send"
 Authorization: Bearer eyJr*****OiIx---****.eyJh*****iJodHR--***.QRod*****4Gp---****
 push-type:0
@@ -133,7 +133,7 @@ Authorization格式：Bearer后面拼接空格，再拼接获取的鉴权信息�
 
 1. 完成上述[开发步骤](push-jwt-token.md#开发步骤)中的步骤1创建服务账号密钥文件后，从华为开发者联盟的[API Console](https://developer.huawei.com/consumer/cn/console/api/myApi)上创建并下载推送服务API的服务账号密钥文件（.json文件），格式如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/g96hozz0RP-ROHeG_P1CSQ/zh-cn_image_0000002806146584.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A3660014DEA73102D39CFEEE854C984866CEDD4E9DAA3E69A6A42689446CAC4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/XufsZRcyRlOGBhzF8TVI8w/zh-cn_image_0000002838485051.png?HW-CC-KV=V1&HW-CC-Date=20261218T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C46FAC6388BAD687433582E41BFCCC7DE09297D91E031869EF233971457869A)
 2. 以上json文件复制至工程中，参考如下代码进行解析（以private.json为例，本示例基于io.jsonwebtoken:jjwt 0.11.5版本开发，该库各版本API差异较大，请根据实际依赖版本自行适配）。
 
 Java：
@@ -254,7 +254,7 @@ public class JsonWebTokenFactory {
 
 Node.js：
 
-```json5
+```js
 // 依赖：npm i jsonwebtoken
 const jwt = require('jsonwebtoken');
 const fs = require('fs');

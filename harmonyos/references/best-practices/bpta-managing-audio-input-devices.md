@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-managing-a
 title: 管理音频输入设备开发实践
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 管理音频输入设备开发实践
 category: best-practices
-scraped_at: 2026-12-16T17:15:17+08:00
-doc_updated_at: 2026-09-02
-content_hash: sha256:d4c8706d59bcb217032006bbe7abe693faf02865ecb608cc84132edb538633e6
+scraped_at: 2026-12-19T07:35:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:4a168d01560e8359685c03853fe7a9c89cdd3685aa7d0e1cdafb39332908d1bf
 ---
 
 ## 概述
@@ -14,10 +14,10 @@ content_hash: sha256:d4c8706d59bcb217032006bbe7abe693faf02865ecb608cc84132edb538
 
 | **模块** | **应用场景** |
 | --- | --- |
-| [Interface (AudioRoutingManager)](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md) | 管理全局音频输入设备，提供系统输入设备查询及状态变化的监听接口 |
-| [Interface (AudioSessionManager)](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md) | 管理应用音频输入设备，提供切换输入设备的API接口 |
-| [Interface (AudioCapturer)](../harmonyos-references/arkts-apis-audio-audiocapturer.md) | 管理音频流输入设备，提供音频流输入设备变化的监听接口 |
-| [AVInputCastPicker](../harmonyos-references/ohos-multimedia-avinputcastpicker.md#avinputcastpicker) | 切换音频输入设备的系统组件，目前仅支持PC/2in1设备 |
+| [Interface（AudioRoutingManager）](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md) | 管理全局音频输入设备，提供系统输入设备查询及状态变化的监听接口。 |
+| [Interface（AudioSessionManager）](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md) | 管理应用音频输入设备，提供切换输入设备的API接口。 |
+| [Interface（AudioCapturer）](../harmonyos-references/arkts-apis-audio-audiocapturer.md) | 管理音频流输入设备，提供音频流输入设备变化的监听接口。 |
+| [AVInputCastPicker](../harmonyos-references/ohos-multimedia-avinputcastpicker.md#avinputcastpicker) | 切换音频输入设备的系统组件，目前仅支持电脑设备。 |
 
 本文基于上述模块提供的能力，指导开发者实现获取输入设备信息、切换输入设备、响应设备变更等场景，并提供开发过程中常见问题的解决方案。
 
@@ -27,24 +27,24 @@ content_hash: sha256:d4c8706d59bcb217032006bbe7abe693faf02865ecb608cc84132edb538
 
 在开始录制音频之前，获取系统的输入设备信息并展示；当设备发生变化时，同步更新设备列表。例如，当蓝牙耳机上线时，将蓝牙耳机添加到设备列表中；当蓝牙耳机下线时，将蓝牙耳机从设备列表中移除。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/b8wLF534SEKL7C9O2pQZsA/zh-cn_image_0000002807108232.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BF07A91BF244444ECAC093289D4EE656DC5AEBE694FD5A82DD7C9523E6481DB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/WtHFEnErSm6nbCgUHWfNHA/zh-cn_image_0000002810605400.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=98D4FBA388423E6E1E975C2C44F5467A85C1169A2383664B80537B17E2C88C93)
 
 ### 实现原理
 
-[Interface (AudioRoutingManager)](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md)提供管理全局音频输入设备的能力，包括查询设备信息、监听设备连接状态变化等。
+[Interface（AudioRoutingManager）](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md)提供管理全局音频输入设备的能力，包括查询设备信息、监听设备连接状态变化等。
 
 ### 开发步骤
 
 1. 创建AudioRoutingManager实例。
 
-   ```screen
+   ```typescript
    private audioManager = audio.getAudioManager();
    // ...
    private audioRoutingManager: audio.AudioRoutingManager = this.audioManager.getRoutingManager();
    ```
-2. 使用[getDevices()](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md#getdevices9-1)获取所有已连接的输入设备。通过[DeviceFlag](../harmonyos-references/arkts-apis-audio-e.md#deviceflag)设置设备类型，INPUT\_DEVICES\_FLAG表示获取输入设备。
+2. 使用[getDevices()](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md#getdevices9-1)方法获取所有已连接的输入设备。通过[DeviceFlag](../harmonyos-references/arkts-apis-audio-e.md#deviceflag)设置设备类型，INPUT\_DEVICES\_FLAG表示获取输入设备。
 
-   ```screen
+   ```typescript
    // Get all input devices and display them.
    async getDevices(inputDeviceType: string) {
      this.deviceType = inputDeviceType;
@@ -67,7 +67,7 @@ content_hash: sha256:d4c8706d59bcb217032006bbe7abe693faf02865ecb608cc84132edb538
    ```
 3. 使用[on('deviceChange')](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md#ondevicechange9)监听输入设备连接状态的变化。
 
-   ```screen
+   ```typescript
    // Get changes in the status of audio devices.
    watchDeviceChange() {
      try {
@@ -88,9 +88,9 @@ content_hash: sha256:d4c8706d59bcb217032006bbe7abe693faf02865ecb608cc84132edb538
      }
    }
    ```
-4. 使用[getAvailableDevices()](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md#getavailabledevices12)获取可用输入设备。通过[DeviceUsage](../harmonyos-references/arkts-apis-audio-e.md#deviceusage12)区分不同的使用场景，MEDIA\_INPUT\_DEVICES表示媒体输入设备，CALL\_INPUT\_DEVICES表示通话输入设备。
+4. 使用[getAvailableDevices()](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md#getavailabledevices12)方法获取可用输入设备。通过[DeviceUsage](../harmonyos-references/arkts-apis-audio-e.md#deviceusage12)区分不同的使用场景，MEDIA\_INPUT\_DEVICES表示媒体输入设备，CALL\_INPUT\_DEVICES表示通话输入设备。
 
-   ```screen
+   ```typescript
    // Get the current list of available audio input devices.
    getAvailableDevices() {
      let data: audio.AudioDeviceDescriptors = [];
@@ -111,7 +111,7 @@ content_hash: sha256:d4c8706d59bcb217032006bbe7abe693faf02865ecb608cc84132edb538
    ```
 5. 使用[on('availableDeviceChange')](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md#onavailabledevicechange12)监听可用输入设备的变化，并在设备变化时更新设备列表。
 
-   ```screen
+   ```typescript
    // Available device connection status change events.
    watchRoutingAvailableDeviceChange(deviceUsage: audio.DeviceUsage) {
      let availableDeviceChangeCallback = (deviceChanged: audio.DeviceChangeAction) => {
@@ -130,9 +130,9 @@ content_hash: sha256:d4c8706d59bcb217032006bbe7abe693faf02865ecb608cc84132edb538
      }
    }
    ```
-6. 使用[getPreferredInputDeviceForCapturerInfo()](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md#getpreferredinputdeviceforcapturerinfo10-1)获取录制使用的设备。通过[AudioCapturerInfo](../harmonyos-references/arkts-apis-audio-i.md#audiocapturerinfo8).source参数区分不同的使用场景，例如SOURCE\_TYPE\_MIC表示普通录音，SOURCE\_TYPE\_VOICE\_COMMUNICATION表示语音通话。
+6. 使用[getPreferredInputDeviceForCapturerInfo()](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md#getpreferredinputdeviceforcapturerinfo10-1)方法获取录制使用的设备。通过[AudioCapturerInfo](../harmonyos-references/arkts-apis-audio-i.md#audiocapturerinfo8).source参数区分不同的使用场景，例如SOURCE\_TYPE\_MIC表示普通录音，SOURCE\_TYPE\_VOICE\_COMMUNICATION表示语音通话。
 
-   ```screen
+   ```typescript
    // Get default or preferred input device.
    getPreferredInputDevice() {
      this.audioRoutingManager.getPreferredInputDeviceForCapturerInfo(this.audioCapturerInfo,
@@ -152,7 +152,7 @@ content_hash: sha256:d4c8706d59bcb217032006bbe7abe693faf02865ecb608cc84132edb538
    ```
 7. 使用[on('preferredInputDeviceChangeForCapturerInfo')](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md#onpreferredinputdevicechangeforcapturerinfo10)监听录制设备的变化，并在变化时弹框提示用户。
 
-   ```screen
+   ```typescript
    // Monitor the status changes of preferred input device.
    watchPreferredInputDeviceChange() {
      try {
@@ -178,15 +178,15 @@ content_hash: sha256:d4c8706d59bcb217032006bbe7abe693faf02865ecb608cc84132edb538
 
 音频流类型对输入设备的选择具有决定性影响，对于不同类型的音频流，系统会自动选择相应的输入设备。例如音频流类型是SOURCE\_TYPE\_MIC时，系统使用内置麦克风作为音频输入设备。如果默认的输入设备不符合使用需求，应用可以调用相关接口进行修改。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/zGvo0tlfS6KNa2yDJzXS2Q/zh-cn_image_0000002835387987.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD3E9A6E3E6FECF098A85AB36C1167CC7EEF66E97E140A1BF191D92E04342BE6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/IOBpziKVRfuonr3UoWgKzA/zh-cn_image_0000002810445422.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C2CCA07FCDE93CB3DF83458D7793BF2CAD2CA0CB34772BA566F01BBF07953D6)
 
 ### 实现原理
 
-使用[Interface (AudioSessionManager)](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md)管理音频输入设备。通过该组件，可默认将蓝牙设备设为音频输入源，同时支持动态切换不同的媒体输入设备。
+使用[Interface（AudioSessionManager）](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md)管理音频输入设备。通过该组件，可默认将蓝牙设备设为音频输入源，同时支持动态切换不同的媒体输入设备。
 
 整体流程如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/evPwXIXNQwyq_TSbFo4j3A/zh-cn_image_0000002835547961.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=25BB395812321F7061D07074772A8D44C7F42BD25A4ED5C2761B70BC5C9AE9CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/wDPfThw4TTKjft5r40hh6w/zh-cn_image_0000002838605319.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E54EE62370AE55ABC3C648A2EB90CF65A24C3469FE97C13332C0A59443B744E)
 
 **说明** 
 
@@ -196,13 +196,13 @@ content_hash: sha256:d4c8706d59bcb217032006bbe7abe693faf02865ecb608cc84132edb538
 
 1. 创建AudioSessionManager实例。
 
-   ```screen
+   ```typescript
    private audioManager = audio.getAudioManager();
    private audioSessionManager: audio.AudioSessionManager = this.audioManager.getSessionManager();
    ```
-2. 使用[setBluetoothAndNearlinkPreferredRecordCategory()](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md#setbluetoothandnearlinkpreferredrecordcategory21)设置优先选择蓝牙设备作为输入设备，当蓝牙设备上线后，会自动切换到蓝牙设备进行录制。通过[BluetoothAndNearlinkPreferredRecordCategory](../harmonyos-references/arkts-apis-audio-e.md#bluetoothandnearlinkpreferredrecordcategory21)设置蓝牙设备使用模式，当设置PREFERRED\_NONE时，取消优先选择蓝牙设备。
+2. 使用[setBluetoothAndNearlinkPreferredRecordCategory()](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md#setbluetoothandnearlinkpreferredrecordcategory21)方法设置优先选择蓝牙设备作为输入设备，当蓝牙设备上线后，会自动切换到蓝牙设备进行录制。通过[BluetoothAndNearlinkPreferredRecordCategory](../harmonyos-references/arkts-apis-audio-e.md#bluetoothandnearlinkpreferredrecordcategory21)设置蓝牙设备使用模式，当设置PREFERRED\_NONE时，取消优先选择蓝牙设备。
 
-   ```screen
+   ```typescript
    // Set priority to select Bluetooth devices as input devices.
    async setBluetooth(category: number) {
      await this.audioSessionManager.setBluetoothAndNearlinkPreferredRecordCategory(category)
@@ -217,9 +217,9 @@ content_hash: sha256:d4c8706d59bcb217032006bbe7abe693faf02865ecb608cc84132edb538
        });
    }
    ```
-3. 使用[selectMediaInputDevice()](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md#selectmediainputdevice21)将用户选择的设备设置为输入设备。
+3. 使用[selectMediaInputDevice()](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md#selectmediainputdevice21)方法将用户选择的设备设置为输入设备。
 
-   ```screen
+   ```typescript
    // Set input device.
    async setInputDevice(data: audio.AudioDeviceDescriptor) {
      this.audioSessionManager.selectMediaInputDevice(data).then(() => {
@@ -233,7 +233,7 @@ content_hash: sha256:d4c8706d59bcb217032006bbe7abe693faf02865ecb608cc84132edb538
    ```
 4. 使用[on('currentInputDeviceChanged')](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md#oncurrentinputdevicechanged21)监听输入设备变化，当输入设备切换成功后会触发该回调。
 
-   ```screen
+   ```typescript
    // Monitor current input device change events.
    watchCurrentInputDeviceChanged() {
      hilog.info(DOMAIN, 'testTag', '%{public}s', 'currentInputDeviceChangedCallback');
@@ -251,9 +251,9 @@ content_hash: sha256:d4c8706d59bcb217032006bbe7abe693faf02865ecb608cc84132edb538
      }
    }
    ```
-5. 使用[getSelectedMediaInputDevice()](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md#getselectedmediainputdevice21)获取当前设置的输入设备。
+5. 使用[getSelectedMediaInputDevice()](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md#getselectedmediainputdevice21)方法获取当前设置的输入设备。
 
-   ```screen
+   ```typescript
    // Get the currently selected input device.
    getSelectedMediaInputDevice() {
      try {
@@ -273,9 +273,9 @@ content_hash: sha256:d4c8706d59bcb217032006bbe7abe693faf02865ecb608cc84132edb538
 
 ### 场景描述
 
-在PC设备上，通过系统提供的录音设备选择组件[AVInputCastPicker](../harmonyos-references/ohos-multimedia-avinputcastpicker.md#avinputcastpicker)切换音频输入设备。
+在电脑设备上，通过系统提供的录音设备选择组件[AVInputCastPicker](../harmonyos-references/ohos-multimedia-avinputcastpicker.md#avinputcastpicker)切换音频输入设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/enb1jzfoQrmigLSOBT_uNg/zh-cn_image_0000002807108234.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=0127272F4A5E153230E07A8B1F6E0C391CA3687298450DCDC417F94BCA820DFA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/rUN7GBBjRvK1hfprmNFJJw/zh-cn_image_0000002838725325.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE5CAA4005F6E1C740FE4EF38151B625659FB37E4282454C0701FCBDDFC3EF7C)
 
 ### 实现原理
 
@@ -285,7 +285,7 @@ content_hash: sha256:d4c8706d59bcb217032006bbe7abe693faf02865ecb608cc84132edb538
 
 1. 在需要切换设备的界面创建AVInputCastPicker组件。
 
-   ```screen
+   ```typescript
    @Builder
    customPickerBuilder() {
      Image($r('app.media.devices'))
@@ -294,7 +294,7 @@ content_hash: sha256:d4c8706d59bcb217032006bbe7abe693faf02865ecb608cc84132edb538
    }
    ```
 
-   ```screen
+   ```typescript
    AVInputCastPicker({
      customPicker: () => this.customPickerBuilder(),
      onStateChange: this.onStateChange
@@ -308,7 +308,7 @@ content_hash: sha256:d4c8706d59bcb217032006bbe7abe693faf02865ecb608cc84132edb538
 
 当系统因音频输入设备上下线、用户主动切换设备、设备抢占或设备选择策略变更等导致音频流输入设备变更时，应用可以根据需要做出对应的处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/vZ0TKtdFQKmejcX0U3oHuA/zh-cn_image_0000002835547963.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C9493B94EF0CBD9FAB04C89CB2DB487747DA7E196AA9720A451B2A1398B8DCD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/L5KsLqlQQLCYzzrX9f0JUA/zh-cn_image_0000002810605402.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE4FAED8FE2D37281B113B0F9109A078ABD8380E4F0212F7E2477BA2CAF8C96A)
 
 ### 实现原理
 
@@ -318,7 +318,7 @@ AudioCapturer的[on('inputDeviceChange')](../harmonyos-references/arkts-apis-aud
 
 使用[on('inputDeviceChange')](../harmonyos-references/arkts-apis-audio-audiocapturer.md#oninputdevicechange11)监听到音频流输入设备变化时，显示新设备信息。
 
-```screen
+```typescript
 // Monitor the status changes of input device.
 watchInputDeviceChange() {
   try {

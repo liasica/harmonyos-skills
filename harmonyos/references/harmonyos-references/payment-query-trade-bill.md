@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-q
 title: 查询对账单
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 直连商户 > 账单 > 查询对账单
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:06+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:6f290a34ac07dba2fb3fc78a03ca11517046c16451088dad393e257bca8b087c
+scraped_at: 2026-12-19T07:34:56+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:3307d81e9b6d6fbdde5253dc7b8bf69e20be00d434fcf5018746fa208ce89f36
 ---
 
 ## 功能介绍
@@ -50,8 +50,8 @@ content_hash: sha256:6f290a34ac07dba2fb3fc78a03ca11517046c16451088dad393e257bca8
 
 ## 请求示例
 
-```json
-GET /v1/bill/trade-bill/downloadInfo?billDate=20221010 HTTP/1.1
+```http
+GET /api/v1/bill/trade-bill/downloadInfo?billDate=20221010 HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151520201971407","time":1684135220018,"authId":"120291744647139***","headerSign":"qnZUnn7I+tI1********************U2A14dsRr1bZxIhSA+85LSmZd3YkzZwJlmZpgXA0oHptyUM=","bodySign":"lpFEmBEE4Ds5SgmW5oKq7VXVmVZg8YRwK1LZe/9L6I/yJ/fr1Pe1RaX++nlAeptIWOi5R/8i********************wmJKQzK9GM2xCp60RM="}
 ```
@@ -77,7 +77,7 @@ PayMercAuth: {"callerId":"10132120***","traceId":"202305151520201971407","time":
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

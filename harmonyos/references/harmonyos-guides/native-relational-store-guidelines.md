@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-relati
 title: 通过关系型数据库实现数据持久化 (C/C++)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 应用数据持久化 > 通过关系型数据库实现数据持久化 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b964845051b20566937f89a9787e564f53e89b24fd334bfaf891db4a04430a2c
+scraped_at: 2026-12-19T07:27:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:20ececeb93841bc8dd4597ef1f5d4540893b3ced4d30b777c4a069542bf254a2
 ---
 
 ## 场景介绍
@@ -147,7 +147,7 @@ libnative_rdb_ndk.z.so, libhilog_ndk.z.so
        return;
    }
    if (errCode != OH_Rdb_ErrCode::RDB_OK) {
-       OH_LOG_ERROR(LOG_APP, "Create attachStore failed, errCode: %{public}d", errCode);
+       OH_LOG_ERROR(LOG_APP, "Create store failed, errCode: %{public}d", errCode);
        OH_Rdb_DestroyConfig(config);
        OH_Rdb_CloseStore(store_);
        return;
@@ -468,7 +468,7 @@ libnative_rdb_ndk.z.so, libhilog_ndk.z.so
        
    // 创建OH_Data_Values实例
    OH_Data_Values *values = OH_Values_Create();
-   ret = OH_Values_PutInt(values, 1); // The value of id is 1
+   ret = OH_Values_PutInt(values, 1); // The value of data1 is 1
    ret = OH_Values_PutInt(values, 2); // The value of data2 is 2
    ret = OH_Values_PutReal(values, 1.1); // The value of data3 is 1.1
    ret = OH_Values_PutText(values, "1"); // The value of data4 is 1
@@ -536,7 +536,7 @@ libnative_rdb_ndk.z.so, libhilog_ndk.z.so
    }
    auto targetValue = OH_Rdb_CreateValueObject();
    int64_t two = 2;
-   targetValue->putInt64(targetValue, &two, 1); // The value of id is 1
+   targetValue->putInt64(targetValue, &two, 1); // The value of data2 is 2
    transUpdatePredicates->equalTo(transUpdatePredicates, "data2", targetValue);
 
    int64_t updateRows = -1;
@@ -670,6 +670,7 @@ libnative_rdb_ndk.z.so, libhilog_ndk.z.so
    valueBucket->destroy(valueBucket);
    OH_Rdb_CloseStore(attachStore);
    // ...
+   int errCode = 0;
    // 附加数据库
    size_t attachedNumber = 0;
    // The maximum waiting time allowed for attaching databases is 10
@@ -688,8 +689,8 @@ libnative_rdb_ndk.z.so, libhilog_ndk.z.so
        return;
    }
    char *colName[] = {};
-   int len = sizeof(colName) / sizeof(colName[0]);
-   OH_Cursor *cursor = OH_Rdb_Query(store_, predicates, colName, len);
+   int colLen = sizeof(colName) / sizeof(colName[0]);
+   OH_Cursor *cursor = OH_Rdb_Query(store_, predicates, colName, colLen);
    if (cursor == NULL) {
        OH_LOG_ERROR(LOG_APP, "Query failed.");
        // The maximum waiting time allowed for detaching databases is 10

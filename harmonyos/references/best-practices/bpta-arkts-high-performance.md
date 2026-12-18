@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkts-high
 title: ArkTS高性能编程
 breadcrumb: 最佳实践 > 应用框架 > ArkTS语言 > ArkTS高性能编程
 category: best-practices
-scraped_at: 2026-10-16T07:06:35+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:9c3b242fa0b4196bdca1abf9782cece1ddaad374e0bee42b3d97075f836e991b
+scraped_at: 2026-12-19T07:35:24+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:0b0d703d585fe6612ea8c19f63cf0c527356ce1d46e71cd1a2310d343c7ba627
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ content_hash: sha256:9c3b242fa0b4196bdca1abf9782cece1ddaad374e0bee42b3d97075f836
 
 【反例】
 
-```screen
+```typescript
 // The variable does not change in the subsequent process. It is recommended to declare it as a constant
 let PRICE = 10000;
 
@@ -39,7 +39,7 @@ classA.propA = 'Property A';
 
 【正例】
 
-```screen
+```typescript
 const PRICE = 10000; // When a constant is declared as a base type, its content cannot be changed
 
 function getPrice() {
@@ -61,7 +61,7 @@ classA.propA = 'Property A';
 
 【正例】
 
-```screen
+```typescript
 function calAddSum(addNum: number): number {
   // count is expected to be int, do not declare it as undefined/null or 0.0, directly initialize it to 0
   let count = 0;
@@ -76,7 +76,7 @@ ESObject主要用于在ArkTS和TS/JS跨语言调用的场景中作为类型标�
 
 【反例】
 
-```screen
+```typescript
 // lib.ets
 interface TestA {
   sum: number
@@ -96,7 +96,7 @@ let obj:ESObject = getObject(123); // Define the accepted type through ESObject.
 
 1、导出对应的接口类型和方法。
 
-```screen
+```typescript
 export interface TestA {
   sum: number
 }
@@ -109,7 +109,7 @@ export function getObject(value: number): TestA {
 
 2、在使用该方法的文件中引入对应的类型。
 
-```screen
+```typescript
 import { getObject, TestA } from './segment';
 
 let obj: TestA = getObject(123); // Explicitly introduce the label type
@@ -125,7 +125,7 @@ let obj: TestA = getObject(123); // Explicitly introduce the label type
 
 【反例】
 
-```screen
+```typescript
 class Time {
   static START: number = 1987;
   static INFO: number[] = [2001, 2002, 2003, 2004, 2005, 2006]
@@ -143,7 +143,7 @@ function getDay(year: number): number {
 
 【正例】
 
-```screen
+```typescript
 // Code after optimization
 class Time {
   static START: number = 1987;
@@ -169,7 +169,7 @@ function getDay(year: number): number {
 
 【反例】
 
-```screen
+```typescript
 class Counter {
   // The access modifier is not set. The default value is public
   count: number = 0;
@@ -187,7 +187,7 @@ console.info(counter.getCount().toString());
 
 【正例】
 
-```screen
+```typescript
 class Counter {
   // Set the access modifier to private
   private count: number = 0;
@@ -214,7 +214,7 @@ let res = counter.getCount();
 
 【反例】
 
-```screen
+```typescript
 const array1 = new Array(1, 2, 3); // For this scenario, it is recommended that you do not use new Array (1, 2, 3)
 const array2 = new Array(4, 5, 6); // For this scenario, it is recommended that new Array (4, 5, 6) be not used
 const res = new Array<number>(3);
@@ -225,7 +225,7 @@ for (let i = 0; i < 3; i++) {
 
 【正例】
 
-```screen
+```typescript
 const typedArray1 =
   new Int8Array([1, 2, 3]); // For this scenario, it is recommended that you do not use new Array ([1, 2, 3])
 const typedArray2 =
@@ -244,7 +244,7 @@ for (let i = 0; i < 3; i++) {
 
 【反例】
 
-```screen
+```typescript
 class InfoUtil {
   getInfo(t1: string, t2: string): string {
     if (t1 === t2) {
@@ -268,7 +268,7 @@ class InfoUtil {
 
 【正例】
 
-```screen
+```typescript
 import HashMap from '@kit.ArkTS';
 
 class InfoUtil {
@@ -298,7 +298,7 @@ class InfoUtil {
 
 【反例】
 
-```screen
+```typescript
 // The following case will become a sparse array
 // 1. Directly allocate an array with a size of 100,000, and the virtual machine processes it as a hash table to store elements
 let count = 100000;
@@ -319,7 +319,7 @@ result[9999] = 0;
 
 【反例】
 
-```screen
+```typescript
 const arr: number[] = [0, 1, 2];
 
 function foo() {
@@ -334,7 +334,7 @@ aFoo();
 
 【正例】
 
-```screen
+```typescript
 let arr: number[] = [0, 1, 2];
 
 // Change to pass by parameters
@@ -352,7 +352,7 @@ foo(arr);
 
 【反例】在使用export导出方法时，开发者会使用export ... from 'xxx' 的写法进行变量间接导出。特别地，会有开发者在Index文件中，加载非直接导出的文件。
 
-```screen
+```typescript
 // main: Hap import har file
 import { one } from '@har/Index';
 
@@ -382,13 +382,13 @@ export * from './Numbers';
 export const one: number = 1;
 ```
 
-Numbers文件导出变量one ，最终在Index.ets中暴露出去，但例子的实际查找过程为： '@har/Index' -> 'InnerIndex' -> ... -> 'LastIndex' -> 'Numbers'，这些中间层的连接查找都是额外耗时。
+Numbers文件导出变量one，最终在Index.ets中暴露出去，但例子的实际查找过程为：'@har/Index' -> 'InnerIndex' -> ... -> 'LastIndex' -> 'Numbers'，这些中间层的连接查找都是额外耗时。
 
 推荐写法：在Index.ets等暴露接口的文件中，依赖直接导出变量的文件。
 
 【正例】去掉多层的间接export，即在Index.ets中直接export \* from './Numbers'。
 
-```screen
+```typescript
 // main: Hap import har file
 import { one } from '@har/Index';
 
@@ -399,7 +399,7 @@ export * from './Numbers'; // only one level
 export const one: number = 1;
 ```
 
-此时，实际查找过程为： '@har/Index' -> 'Numbers'。在解析变量导入导出时，ArkTS模块化会进行两步操作：1.通过模块名查找对应的模块；2.在对应模块中查找原始的导出变量。因此，如果中间层增加，会花费更多的时间查找每个模块，增加依赖解析阶段的耗时。
+此时，实际查找过程为：'@har/Index' -> 'Numbers'。在解析变量导入导出时，ArkTS模块化会进行两步操作：1.通过模块名查找对应的模块；2.在对应模块中查找原始的导出变量。因此，如果中间层增加，会花费更多的时间查找每个模块，增加依赖解析阶段的耗时。
 
 **注意** 
 
@@ -413,7 +413,7 @@ export \*对于开发者而言是非常简便的导出方式，尤其在Index文
 
 【反例】Index.ets中使用“export \* from '../Numbers'”。
 
-```screen
+```typescript
 // main.ets
 import { one } from '@har/Index';
 
@@ -429,13 +429,13 @@ export * from './Feature';
 export const one : number = 1;
 ```
 
-在解析命名空间变量导出时，ArkTS模块化会根据变量名one，去Index文件查找对应的导出名，查找过程为：'main -> @har/Index -> Numbers', 在Numbers中找到导出名为one的变量后，记录这条信息。根据ECMA规范，解析命名空间导出不会在此时退出，而是会返回遍历其他导出，确认不存在非同文件的同名导出，因此，整个查找流程为：'main -> @har/Index -> Numbers -> Utils-> Logs -> Service-> Common -> Feature', 确认没有非同文件的同名导出后，才会判定Numbers的导出是正确的记录。
+在解析命名空间变量导出时，ArkTS模块化会根据变量名one，去Index文件查找对应的导出名，查找过程为：'main -> @har/Index -> Numbers'，在Numbers中找到导出名为one的变量后，记录这条信息。根据ECMA规范，解析命名空间导出不会在此时退出，而是会返回遍历其他导出，确认不存在非同文件的同名导出，因此，整个查找流程为：'main -> @har/Index -> Numbers -> Utils -> Logs -> Service -> Common -> Feature'，确认没有非同文件的同名导出后，才会判定Numbers的导出是正确的记录。
 
 推荐写法：在Index.ets等暴露接口的文件中，依赖直接导出变量的文件。
 
 【正例】Index.ets中使用“export { one } from '.../Numbers'”。
 
-```screen
+```typescript
 // main.ets
 import { one } from '@har/Index';
 

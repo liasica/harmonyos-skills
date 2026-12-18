@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-hotel-
 title: 开通酒店房卡
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 酒店房卡 > 开发场景 > 开通酒店房卡
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:23+08:00
+scraped_at: 2026-12-19T07:28:54+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:4623c3cae80385ea6fc5aaf9105e1872890f4c1435dda659689d82255c7dd00b
+content_hash: sha256:b6ae84d4a5104fe1903e7f56dc7ac30e64f6f075ed5c6ba8cb8219554cb4b3ef
 ---
 
 用户线上预定酒店后，可以将房卡添加至钱包，在钱包中方便查看房号、入住有效期等信息，刷手机轻碰门锁即可通行电梯、房门。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/heEuwlLVQu-MuxzCS1hh7A/zh-cn_image_0000002834386449.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=482C37B99AAA2CCF0501411A8ABFDFBC792F81D9FD80DAF8F7C2A87264D4FEEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/5vgrf81-T1m_eSSIA47w1Q/zh-cn_image_0000002810365228.png?HW-CC-KV=V1&HW-CC-Date=20261218T232853Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A772F423546202053F5AD4CF7020AD2AD645E5786DB2AA023638A8C38BB91F4)
 
 ## 开发流程
 

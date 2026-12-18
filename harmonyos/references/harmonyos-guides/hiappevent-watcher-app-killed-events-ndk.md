@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 订阅应用终止事件（C/C++）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 应用终止事件 > 订阅应用终止事件（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:02+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:f2ee5f6363cce23787cad5c45eda307b05dc8436d94c0febea541c4e9d77cd66
+scraped_at: 2026-12-19T07:28:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c37ff6414353029c26eafadd0873e7396adb1d1c9d6bd377ed33a5fb3e92d23f
 ---
 
 ## 应用终止事件规格说明
@@ -38,7 +38,7 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
                jsoncpp:    //  放置jsoncpp关联三方库的文件夹
            types:
                libentry:
-               - index.d.ts
+               - Index.d.ts
            - CMakeLists.txt
            - napi_init.cpp
            ets:

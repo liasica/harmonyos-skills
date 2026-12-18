@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-circle
 title: 圆形
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 在地图上绘制 > 圆形
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:15+08:00
+scraped_at: 2026-12-19T07:28:43+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:e54c33b6ceab5dabf1cdef79032d4dbd78778699b2157c051082daadea5c1785
+content_hash: sha256:2f04d31e29aa5aba7764d5505ef09316b3ede44d735b7be4c2d8ec79ab972a27
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:e54c33b6ceab5dabf1cdef79032d4dbd78778699b2157c051082daadea5
 
 圆形通常用于表示特定区域的服务覆盖范围、地理围栏或兴趣点的影响区域。通过设置中心点和半径，可以直观地展示某一地点周边一定距离内的范围。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/nkF--z3CTX2gCyaRsvxMBg/zh-cn_image_0000002805986556.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=77EB97606FD09045FE126FC8E2B76791BC68AE67F15B167AF22455968FAF4DC9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/NlPCOxTCQDCDSfNfAO8R9w/zh-cn_image_0000002838524923.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=A52CA4C3209E7E6AA396EDEBD480EA8072BB6CD3C8EC43EBFC3F614652EFA11B "单击放大")
 
 ## 接口说明
 
@@ -96,4 +96,4 @@ content_hash: sha256:e54c33b6ceab5dabf1cdef79032d4dbd78778699b2157c051082daadea5
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/9AchagpHRoqOpzgcd2l7Dw/zh-cn_image_0000002834466239.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EB81F37E995F802246C2BBED193C97F07508264988DAFF3DD7761CCE94C60B0 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/Mun8pjfYRq6drmYgF0MhHA/zh-cn_image_0000002810525020.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F13400DAF0480CF2EB2C74E6E7ECF529357917C8FE8D1CD13752488D377DFDF "单击放大")

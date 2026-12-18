@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-icon-c
 title: 应用图标配置与开发
 breadcrumb: 最佳实践 > 应用框架 > 程序包结构 > 应用图标配置与开发
 category: best-practices
-scraped_at: 2026-12-16T17:15:16+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:b04deb2cb9c7365d44a33b974a911cd7834e01c3830c4d42f280cd73f8cdc16b
+scraped_at: 2026-12-19T07:35:24+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:cc925c3ef0aae02da555a4938b45b7a8b32522b7df4890f2315f492c00bb20f5
 ---
 
 ## 概述
@@ -16,21 +16,22 @@ content_hash: sha256:b04deb2cb9c7365d44a33b974a911cd7834e01c3830c4d42f280cd73f8c
 
 * 单层图标：支持解码为PixelMap的图片。
 * 分层图标：由前景图和背景图组成的JSON格式图标资源。
+
   + 前景图：通常是应用图标的主体部分，例如应用的主要图形、Logo或文字，需为透明的PNG格式。
   + 背景图：用于与前景图叠加形成完整的应用图标，需为纯色，不能含有透明像素。
 
 本文旨在帮助开发者了解应用图标的配置与常见开发场景，主要内容包括：
 
-* [使用DevEco Studio生成图标](bpta-app-icon-configuration.md#section2728125612346)：使用DevEco Studio将分层图标生成为单层图标，或者将单层图标生成为元服务图标。
-* [配置不同场景下的图标](bpta-app-icon-configuration.md#section1878513210537)：介绍应用图标与启动页图标的使用场景及配置方法。
-* [开发场景](bpta-app-icon-configuration.md#section686420451402)：应用图标主要开发场景有[动态切换应用图标](bpta-app-icon-configuration.md#section0642329412)与[应用内展示应用图标](bpta-app-icon-configuration.md#section65292247411)。
-* [上架HarmonyOS开发者中心时的图标规范](bpta-app-icon-configuration.md#section1470095312575)：介绍应用上架时软件包中应用图标应满足的标准，以及上传至HarmonyOS开发者中心平台的应用图标需遵循的规范，旨在帮助开发者了解相关要求，缩短应用审核与上架时间。
+* [使用DevEco Studio生成图标](bpta-app-icon-configuration.md#使用deveco-studio生成图标)：使用DevEco Studio将分层图标生成为单层图标，或者将单层图标生成为元服务图标。
+* [配置不同场景下的图标](bpta-app-icon-configuration.md#配置不同场景下的图标)：介绍应用图标与启动页图标的使用场景及配置方法。
+* [开发场景](bpta-app-icon-configuration.md#开发场景)：应用图标主要开发场景有[动态切换应用图标](bpta-app-icon-configuration.md#动态切换应用图标)与[应用内展示应用图标](bpta-app-icon-configuration.md#应用内展示应用图标)。
+* [上架HarmonyOS开发者中心时的图标规范](bpta-app-icon-configuration.md#上架HarmonyOS开发者中心时的图标规范)：介绍应用上架时软件包中应用图标应满足的标准，以及上传至HarmonyOS开发者中心平台的应用图标需遵循的规范，旨在帮助开发者了解相关要求，缩短应用审核与上架时间。
 
 在开始阅读之前，建议开发者先了解[应用图标](../design-guides/application-icon-0000001953444009.md)和[应用开发准备](../harmonyos-guides/application-dev-overview.md)。
 
 **须知** 
 
-在应用图标设计阶段，建议开发者依据[通用应用UX体验标准](../design-guides/ux-guidelines-general-0000001760708152.md)与[上架HarmonyOS开发者中心时的图标规范](bpta-app-icon-configuration.md#section1470095312575)，准备相应格式的图标资源。
+在应用图标设计阶段，建议开发者依据[通用应用UX体验标准](../design-guides/ux-guidelines-general-0000001760708152.md)与[上架HarmonyOS开发者中心时的图标规范](bpta-app-icon-configuration.md#上架HarmonyOS开发者中心时的图标规范)，准备相应格式的图标资源。
 
 ## 使用DevEco Studio生成图标
 
@@ -66,7 +67,7 @@ content_hash: sha256:b04deb2cb9c7365d44a33b974a911cd7834e01c3830c4d42f280cd73f8c
 
 **须知** 
 
-轻量级智能穿戴应用在entry/src/main/config.json文件的abilities标签下配置icon和label字段。相关要求请查看[上架HarmonyOS开发者中心时的图标规范](bpta-app-icon-configuration.md#section1470095312575)。
+轻量级智能穿戴应用在entry/src/main/config.json文件的abilities标签下配置icon和label字段。相关要求请查看[上架HarmonyOS开发者中心时的图标规范](bpta-app-icon-configuration.md#上架HarmonyOS开发者中心时的图标规范)。
 
 ### 配置启动页图标
 
@@ -84,7 +85,7 @@ content_hash: sha256:b04deb2cb9c7365d44a33b974a911cd7834e01c3830c4d42f280cd73f8c
 
 * 配置简单启动页
 
-  在module.json5文件的[abilities标签](../harmonyos-guides/module-configuration-file.md#abilities标签)下配置startWindowIcon（启动页图标）和startWindowBackground（启动页背景颜色）字段。[生成单层图标](bpta-app-icon-configuration.md#section1982161535013)时，会生成icon.png和icon\_startwindow.png图标，其中icon\_startwindow.png图标可用于配置startWindowIcon字段，startWindowBackground字段的值建议在resources/base/element目录下的color.json文件中配置。
+  在module.json5文件的[abilities标签](../harmonyos-guides/module-configuration-file.md#abilities标签)下配置startWindowIcon（启动页图标）和startWindowBackground（启动页背景颜色）字段。[生成单层图标](bpta-app-icon-configuration.md#生成单层图标)时，会生成icon.png和icon\_startwindow.png图标，其中icon\_startwindow.png图标可用于配置startWindowIcon字段，startWindowBackground字段的值建议在resources/base/element目录下的color.json文件中配置。
 
   ```json
   "startWindowIcon": "$media:icon_startwindow",
@@ -128,10 +129,12 @@ content_hash: sha256:b04deb2cb9c7365d44a33b974a911cd7834e01c3830c4d42f280cd73f8c
 通过图标管理服务，开发者可以在不升级应用版本的情况下动态切换应用图标。例如在元宵节、中秋节等节日时加入对应节日元素。开发步骤可分为两步：
 
 * 在HarmonyOS开发者中心动态管理应用图标
+
   1. 使用图标管理服务前，请向运营人员发送邮件[申请开通服务](../harmonyos-guides/appgallery-appinfo-manage.md#申请开通服务)。
   2. 登录[HarmonyOS开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html)，点击“APP与元服务”查看已上架应用列表，在应用列表选择已开通图标管理服务的应用进入应用信息页面，选择“分发>服务>图标管理”进入图标管理页面。
   3. 在图标管理页面可进行[创建图标](../harmonyos-guides/appgallery-appinfo-manage.md#创建图标)、[编辑和更新图标](../harmonyos-guides/appgallery-appinfo-manage.md#编辑和更新图标)和[删除图标](../harmonyos-guides/appgallery-appinfo-manage.md#删除图标)。
 * 使用AppGallery Kit实现应用图标动态切换
+
   1. 调用[appInfoManager.queryDynamicIcons()](../harmonyos-references/appgallery-appinfomanager.md#appinfomanagerquerydynamicicons)接口查询动态图标信息。
   2. 调用[appInfoManager.selectDynamicIcon()](../harmonyos-references/appgallery-appinfomanager.md#appinfomanagerselectdynamicicon)接口通过图标ID切换动态图标。
   3. 调用[appInfoManager.disableDynamicIcon()](../harmonyos-references/appgallery-appinfomanager.md#appinfomanagerdisabledynamicicon)接口恢复默认图标。
@@ -148,6 +151,7 @@ UI Design Kit提供了应用图标处理能力，支持单层图标和分层图�
 下面以在应用列表中展示应用图标为例介绍应用内展示应用图标的开发步骤。
 
 * 展示分层图标
+
   1. 在entry/src/main/resources/base/media目录下添加前景图和背景图（icon\_foreground.png和icon\_\_background.png），并在该目录下配置分层图标资源文件（如drawable.json）。
 
      ```json
@@ -164,6 +168,7 @@ UI Design Kit提供了应用图标处理能力，支持单层图标和分层图�
 
   示例代码可参考[（推荐）分层图标处理](../harmonyos-guides/ui-design-layered-process.md)。
 * 展示单层图标
+
   1. 在entry/src/main/resources/base/media目录下配置单层图标资源文件（如normal\_icon.png）。
   2. 通过[getDrawableDescriptor()](../harmonyos-references/js-apis-resource-manager.md#getdrawabledescriptor10)接口获取原始单层图标信息，并调用[hdsDrawable.getHdsIcon()](../harmonyos-references/ui-design-hdsdrawable.md#hdsdrawablegethdsicon)接口、[hdsDrawable.getHdsIconAsync()](../harmonyos-references/ui-design-hdsdrawable.md#hdsdrawablegethdsiconasync)接口或[hdsDrawable.getHdsIcons()](../harmonyos-references/ui-design-hdsdrawable.md#hdsdrawablegethdsicons)接口获取处理后的PixelMap对象。
   3. 使用[List](../harmonyos-references/ts-container-list.md)组件和[Image](../harmonyos-references/ts-basic-components-image.md)组件展示带图标的应用列表。
@@ -175,6 +180,7 @@ UI Design Kit提供了应用图标处理能力，支持单层图标和分层图�
 在HarmonyOS开发者中心上架应用或元服务时需要上传软件包和应用图标。请开发者在软件包中正确预置图标资源，确保图标符合UX体验标准和审核标准。
 
 * 软件包中图标规范
+
   + 应用图标资源使用PNG格式，不同设备上的应用图标资源应满足[多平台图标资源规格](../design-guides/application-icon-0000001953444009.md#section357075123214)。
   + 应用图标资源不允许自行裁剪圆角，不允许在资源内添加内间距。
   + 应用图标显示正常，无明显的模糊、拉伸、压缩、锯齿等情况。
@@ -185,6 +191,7 @@ UI Design Kit提供了应用图标处理能力，支持单层图标和分层图�
     | icon.png | 单层 | 圆形 | 104\*104px | Launcher |
     | icon\_small.png | 单层 | 圆形 | 92\*92px | 权限管理 |
 * HarmonyOS开发者中心平台规范
+
   + 上传至HarmonyOS开发者中心的应用图标资源需满足[素材规范](../app/agc-help-app-visual-asset-spec-0000002277607976.md)。
   + 上传的应用图标必须与软件包中的应用图标一致。
   + 应用图标应符合实际功能、用途，不能包含误导性、不相关、不恰当的信息。详细介绍请查看[应用信息](../app/50104.md#section1729024510210)。
@@ -219,8 +226,8 @@ UI Design Kit提供了应用图标处理能力，支持单层图标和分层图�
 
    app.json5文件：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/GUH1fSe8Tcqqzf7Q6m73uQ/zh-cn_image_0000002835387587.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=46CD27E9608C8BB375E9DD6EE6DC80CB89DFD44B54A6844076D792D43B635A00)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/2-oOF6vtT3WXFz0SHb6MgA/zh-cn_image_0000002810605372.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF06597CC451ECD79BDB511B16ACD231D991684D4C65C1D752B01AD5911F020D)
 
    module.json5文件的abilities标签：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/nbzGqxI8SC2EIU5dqGpsMw/zh-cn_image_0000002807107838.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D6DC3F81AFCA4EBD10FF0BF956C3EF8CF5ADE183309D72DE356AA42A74F4E82)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/KPVXGN4qRYirdxyj7gasKA/zh-cn_image_0000002810445394.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=999B3AC34493C7B2DE36A5BC91A765AB992C048A1C2D2427196A4E8C8EF168D3)

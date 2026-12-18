@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types
 title: 基础类型定义
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 公共定义 > 基础类型定义
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:21+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:b11b1aa24bc35023244391dca8b59e5207e73679c607f8f08e9d902f157ce648
+scraped_at: 2026-12-19T07:31:08+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:344b566bf137dcecee0789edb0ce71073fc82f29defa144ba0eb09cea3970419
 ---
 
 **说明** 
@@ -461,7 +461,7 @@ type LengthConstrain = { minLength: Length; maxLength: Length; }
 | --- | --- | --- | --- | --- |
 | width | [Length](ts-types.md#length) | 否 | 否 | 目标元素的宽度。  单位：vp |
 | height | [Length](ts-types.md#length) | 否 | 否 | 目标元素的高度。  单位：vp |
-| position | [Position](ts-types.md#position) | 否 | 否 | 目标元素左上角在以父元素为基准的[组件坐标系](../harmonyos-guides/arkui-glossary.md#组件坐标系)中的位置。 |
+| position | [Position](ts-types.md#position) | 否 | 否 | 目标元素左上角在以父元素为基准的[组件坐标系](../harmonyos-guides/arkui-glossary.md#component-coordinate-system组件坐标系)中的位置。 |
 | globalPosition | [Position](ts-types.md#position) | 否 | 否 | 目标元素左上角在当前窗口坐标系中的位置。 |
 
 ## Position
@@ -1039,11 +1039,11 @@ type ResponsiveFillType = PresetFillType
 
 以水平方向Bias为例，其值为组件到左锚点的距离 Dstart与组件到水平方向锚点间总距离 Dstart + Dend的比值。镜像语言下，Dstart为组件到右锚点的距离。下图中Dwidth表示组件宽度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/RJOHNCdAQQOxb_QB8nJeUQ/zh-cn_image_0000002806147758.png?HW-CC-KV=V1&HW-CC-Date=20261215T150020Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DA0622C51E9A326D25231CAAC7EA4C44F0037128CD8334EA96523C0B73EBB0F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/kmn2aYjxTDyOxeCxdodk_Q/zh-cn_image_0000002838486213.png?HW-CC-KV=V1&HW-CC-Date=20261218T233106Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA8B33B49510117553B7761A56B3C3DA84140D477D0A374BFFB45BB79009078E)
 
 竖直方向同理，其值为组件到上锚点的距离Dtop与组件到竖直方向锚点间总距离Dtop + Dbottom的比值。下图中Dheight表示组件高度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/A3OA8X8sRtKqta4vtK4agQ/zh-cn_image_0000002834387513.png?HW-CC-KV=V1&HW-CC-Date=20261215T150020Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADE0EC7F7750F39926F88528BC6F3C5E3DDD1B9A66257EB81F10BC343730C0D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/_FSU1GI5Rym9pyjN3UYkBA/zh-cn_image_0000002810366286.png?HW-CC-KV=V1&HW-CC-Date=20261218T233106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8650700A636BDDCFADCC46909F42D1A1B4F2655A1F35C54BCD24EF3EB0482B7)
 
 **卡片能力：** 从API version 11开始，该接口支持在ArkTS卡片中使用。
 

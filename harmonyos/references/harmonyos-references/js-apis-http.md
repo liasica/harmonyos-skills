@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-h
 title: "@ohos.net.http (数据请求)"
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > ArkTS API > @ohos.net.http (数据请求)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:04+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:4c2d1d0c880884d2d011cfb23965ae201d2642f44c54b3b08fc483b0eb8d3a54
+scraped_at: 2026-12-19T07:32:34+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:1528dd2aca43083a817e90745de0cddfb7938973ff6f4bc9c568af553e4a42c9
 ---
 
 本模块提供HTTP数据请求能力。应用可以通过HTTP发起一个数据请求，支持常见的GET、POST、OPTIONS、HEAD、PUT、DELETE、PATCH、TRACE、CONNECT方法。
@@ -187,6 +187,12 @@ let httpRequest = http.createHttp();
 
 HTTP请求任务。在调用HttpRequest的方法前，需要先通过[createHttp()](js-apis-http.md#httpcreatehttp)创建一个任务。
 
+**说明** 
+
+不建议开发者自行实现、继承或重写HttpRequest，也不建议用自定义对象替换[createHttp()](js-apis-http.md#httpcreatehttp)返回的实例，否则该对象的行为不再由系统实现保证。
+
+若开发者用自定义类实现HttpRequest接口，或重写其中部分方法后作为HttpRequest使用，在升级SDK后需要补充实现新增的成员，否则会出现编译报错。
+
 ### request
 
 request(url: string, callback: AsyncCallback<HttpResponse>): void
@@ -195,7 +201,7 @@ request(url: string, callback: AsyncCallback<HttpResponse>): void
 
 **说明** 
 
-(1) 此接口仅支持接收5MB以内的数据，如果需要接收超过5MB的数据，则需主动在[HttpRequestOptions](js-apis-http.md#httprequestoptions)的maxLimit中进行设置，或者使用[requestInStream](js-apis-http.md#requestinstream10)接口发起流式请求。自API version 23开始，本接口支持的最大接收数据量为50MB，API version 23之前仍为5MB，超过5MB会接收失败。
+(1) 此接口仅支持接收5MB以内的数据，如果需要接收超过5MB的数据，则需主动在[HttpRequestOptions](js-apis-http.md#httprequestoptions)的maxLimit中进行设置，或者使用[requestInStream()](js-apis-http.md#requestinstream10)接口发起流式请求。自API version 23开始，本接口支持的最大接收数据量为50MB，API version 23之前仍为5MB，超过5MB会接收失败。
 
 (2) 如需传入cookies，请开发者自行在参数options中添加。
 
@@ -211,7 +217,7 @@ request(url: string, callback: AsyncCallback<HttpResponse>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| url | string | 是 | 发起网络请求的URL地址。示例：<https://www.test.com> |
+| url | string | 是 | 发起网络请求的URL地址。示例：https://www.test.com |
 | callback | AsyncCallback<[HttpResponse](js-apis-http.md#httpresponse)> | 是 | 回调函数。 |
 
 **错误码：**
@@ -284,7 +290,7 @@ request(url: string, options: HttpRequestOptions, callback: AsyncCallback<HttpRe
 
 **说明** 
 
-(1) 此接口仅支持接收5MB以内的数据，如果需要接收超过5MB的数据，则需主动在[HttpRequestOptions](js-apis-http.md#httprequestoptions)的maxLimit中进行设置，或者使用[requestInStream](js-apis-http.md#requestinstream10)接口发起流式请求。自API version 23开始，本接口支持的最大接收数据量为50MB，API version 23之前仍为5MB，超过5MB会接收失败。
+(1) 此接口仅支持接收5MB以内的数据，如果需要接收超过5MB的数据，则需主动在[HttpRequestOptions](js-apis-http.md#httprequestoptions)的maxLimit中进行设置，或者使用[requestInStream()](js-apis-http.md#requestinstream10)接口发起流式请求。自API version 23开始，本接口支持的最大接收数据量为50MB，API version 23之前仍为5MB，超过5MB会接收失败。
 
 (2) 如需传入cookies，请开发者自行在参数options中添加。
 
@@ -399,7 +405,7 @@ request(url: string, options? : HttpRequestOptions): Promise<HttpResponse>
 
 **说明** 
 
-(1) 此接口仅支持接收5MB以内的数据，如果需要接收超过5MB的数据，则需主动在[HttpRequestOptions](js-apis-http.md#httprequestoptions)的maxLimit中进行设置，或者使用[requestInStream](js-apis-http.md#requestinstream10)接口发起流式请求。自API version 23开始，本接口支持的最大接收数据量为50MB，API version 23之前仍为5MB，超过5MB会接收失败。
+(1) 此接口仅支持接收5MB以内的数据，如果需要接收超过5MB的数据，则需主动在[HttpRequestOptions](js-apis-http.md#httprequestoptions)的maxLimit中进行设置，或者使用[requestInStream()](js-apis-http.md#requestinstream10)接口发起流式请求。自API version 23开始，本接口支持的最大接收数据量为50MB，API version 23之前仍为5MB，超过5MB会接收失败。
 
 (2) 如需传入cookies，请开发者自行在参数options中添加。
 
@@ -809,6 +815,8 @@ requestSync(url: string, options?: HttpRequestOptions): HttpResponse
 
 (4) 此接口为同步接口，会阻塞当前线程直到返回HTTP请求响应结果或错误码。
 
+(5) 本接口从API版本26.0.0开始支持。若开发者自行实现或重写了HttpRequest，在升级SDK后需要补充实现本接口，否则会出现编译报错。
+
 **起始版本：** 26.0.0
 
 **需要权限：** ohos.permission.INTERNET
@@ -931,6 +939,8 @@ enableAutoCookie(enable: boolean): void
 (4) 关于重定向场景的Cookie处理：通过header字段手动配置的Cookie在发生重定向时不会自动发送给重定向后的目标主机，仅服务端通过Set-Cookie下发的Cookie会根据域名规则自动携带。
 
 (5) 关于跨域Cookie携带规则：Cookie的自动携带仅在相同域名或相同子域名之间生效，不同域名之间不支持Cookie的自动携带。
+
+(6) 本接口从API版本26.0.0开始支持。若开发者自行实现或重写了HttpRequest，在升级SDK后需要补充实现本接口，否则会出现编译报错。
 
 **起始版本：** 26.0.0
 
@@ -1492,16 +1502,16 @@ request方法回调函数的返回值类型。
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| dnsTiming | number | 否 | 否 | 从[request](js-apis-http.md#request)请求到DNS解析完成耗时。单位为毫秒(ms)。 |
-| tcpTiming | number | 否 | 否 | 从[request](js-apis-http.md#request)请求到TCP连接完成耗时。单位为毫秒(ms)。 |
-| tlsTiming | number | 否 | 否 | 从[request](js-apis-http.md#request)请求到TLS连接完成耗时。单位为毫秒(ms)。 |
-| firstSendTiming | number | 否 | 否 | 从[request](js-apis-http.md#request)请求到开始发送第一个字节的耗时。单位为毫秒(ms)。 |
-| firstReceiveTiming | number | 否 | 否 | 从[request](js-apis-http.md#request)请求到接收第一个字节的耗时。单位为毫秒(ms)。 |
-| totalFinishTiming | number | 否 | 否 | 从[request](js-apis-http.md#request)请求到完成请求的耗时。单位为毫秒(ms)。 |
-| redirectTiming | number | 否 | 否 | 从[request](js-apis-http.md#request)请求到完成所有重定向步骤的耗时。单位为毫秒(ms)。 |
-| responseHeaderTiming | number | 否 | 否 | 从[request](js-apis-http.md#request)请求到header解析完成的耗时。单位为毫秒(ms)。 |
-| responseBodyTiming | number | 否 | 否 | 从[request](js-apis-http.md#request)请求到body解析完成的耗时。单位为毫秒(ms)。 |
-| totalTiming | number | 否 | 否 | 从[request](js-apis-http.md#request)请求回调到应用程序的耗时。单位为毫秒(ms)。 |
+| dnsTiming | number | 否 | 否 | 从[request()](js-apis-http.md#request)请求到DNS解析完成耗时。单位为毫秒(ms)。 |
+| tcpTiming | number | 否 | 否 | 从[request()](js-apis-http.md#request)请求到TCP连接完成耗时。单位为毫秒(ms)。 |
+| tlsTiming | number | 否 | 否 | 从[request()](js-apis-http.md#request)请求到TLS连接完成耗时。单位为毫秒(ms)。 |
+| firstSendTiming | number | 否 | 否 | 从[request()](js-apis-http.md#request)请求到开始发送第一个字节的耗时。单位为毫秒(ms)。 |
+| firstReceiveTiming | number | 否 | 否 | 从[request()](js-apis-http.md#request)请求到接收第一个字节的耗时。单位为毫秒(ms)。 |
+| totalFinishTiming | number | 否 | 否 | 从[request()](js-apis-http.md#request)请求到完成请求的耗时。单位为毫秒(ms)。 |
+| redirectTiming | number | 否 | 否 | 从[request()](js-apis-http.md#request)请求到完成所有重定向步骤的耗时。单位为毫秒(ms)。 |
+| responseHeaderTiming | number | 否 | 否 | 从[request()](js-apis-http.md#request)请求到header解析完成的耗时。单位为毫秒(ms)。 |
+| responseBodyTiming | number | 否 | 否 | 从[request()](js-apis-http.md#request)请求到body解析完成的耗时。单位为毫秒(ms)。 |
+| totalTiming | number | 否 | 否 | 从[request()](js-apis-http.md#request)请求回调到应用程序的耗时。单位为毫秒(ms)。 |
 
 ## ConnectionExtraInfo24+
 
@@ -1513,7 +1523,7 @@ HTTP请求交互的详细信息。
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| networkProtocolName | string | 否 | 否 | [request](js-apis-http.md#request)请求过程中的HTTP协议版本，如'HTTP/1.0'，'HTTP/1.1'，'HTTP/2'，'HTTP/2 over TLS'，'HTTP/3'，'Unknown/Non-HTTP'等。 |
+| networkProtocolName | string | 否 | 否 | [request()](js-apis-http.md#request)请求过程中的HTTP协议版本，如'HTTP/1.0'，'HTTP/1.1'，'HTTP/2'，'HTTP/2 over TLS'，'HTTP/3'，'Unknown/Non-HTTP'等。 |
 | tlsVersion | [TlsVersion](js-apis-http.md#tlsversion18) | 否 | 是 | request请求过程中的TLS协议版本。只有当使用TLS协议时返回相应的TLS版本。 |
 | cipherSuite | [CipherSuite](js-apis-http.md#ciphersuite18) | 否 | 是 | request请求过程中的加密套件。只有当使用TLS协议时返回相应的加密套件。 |
 | localAddress | string | 否 | 否 | request请求过程中的客户端IP地址。 |
@@ -1565,13 +1575,13 @@ HTTP请求交互的详细信息。
 | contentType | string | 否 | 否 | 数据类型，如'text/plain'，'image/png', 'image/jpeg', 'audio/mpeg', 'video/mp4'等。 |
 | remoteFileName | string | 否 | 是 | 上传到服务器保存为文件的名称。  **说明**：指定该字段后，请求头中会添加filename字段，表示上传到服务器文件的名称。  （1）当上传数据为文件时，若通过data字段指定文件内容，通常需要设置remoteFileName字段，用以指定上传到服务器文件的名称（实际结果与服务器具体行为有关）；若通过filePath字段指定文件路径，请求头中会自动添加filename字段，其默认值为filePath中的文件名称，如需特殊指定，也可通过本字段对filename重新设置。  （2）当上传数据为二进制格式时，则必须设置remoteFileName字段。  （3）当使用filePath上传文件时，设置remoteFileName字段会影响文件传输方式。若设置了remoteFileName，系统会先尝试将文件完整读入内存后再发送；若未设置remoteFileName，系统会使用流式传输方式直接从文件读取并发送数据。对于大文件（如超过100MB）的上传场景，建议不设置remoteFileName，使用系统默认的流式传输方式，避免内存占用过高。 |
 | data | string | Object | ArrayBuffer | 否 | 是 | 表单数据内容。 |
-| filePath | string | 否 | 是 | 此参数将文件路径指向的文件内容设置为表单数据，如果未指定data内容，则必须设置filePath。  **说明**：需传入文件管理模块支持的格式，可以通过文件管理的[access](js-apis-file-fs.md#fileioaccess)接口，验证文件是否存在且可访问。 |
+| filePath | string | 否 | 是 | 此参数将文件路径指向的文件内容设置为表单数据，如果未指定data内容，则必须设置filePath。  **说明**：需传入文件管理模块支持的格式，可以通过文件管理的[access()](js-apis-file-fs.md#fileioaccess)接口，验证文件是否存在且可访问。 |
 
 ## http.createHttpResponseCache9+
 
 createHttpResponseCache(cacheSize?: number): HttpResponseCache
 
-创建一个HttpResponseCache对象，可用于存储HTTP请求的响应数据。对象中可调用[flush](js-apis-http.md#flush9)与[delete](js-apis-http.md#delete9)方法，cacheSize指定缓存大小。
+创建一个HttpResponseCache对象，可用于存储HTTP请求的响应数据。对象中可调用[flush()](js-apis-http.md#flush9)与[delete()](js-apis-http.md#delete9)方法，cacheSize指定缓存大小。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -2239,7 +2249,7 @@ HTTP拦截器的类型枚举。
 
 ## HttpRequestContext22+
 
-HTTP请求上下文数据。该对象实例在拦截器的[interceptorHandle](js-apis-http.md#interceptorhandle22)方法中作为参数传入，开发者可以通过该对象获取和修改HTTP请求的相关信息。
+HTTP请求上下文数据。该对象实例在拦截器的[interceptorHandle()](js-apis-http.md#interceptorhandle22)方法中作为参数传入，开发者可以通过该对象获取和修改HTTP请求的相关信息。
 
 **元服务API：** 从API version 22开始，该接口支持在元服务中使用。
 
@@ -2435,7 +2445,7 @@ getChain(): HttpInterceptor[]
 
 | 类型 | 说明 |
 | --- | --- |
-| [HttpInterceptor](js-apis-http.md#httpinterceptor22)[] | 返回通过[addChain](js-apis-http.md#addchain22)方法添加的所有拦截器实例。 |
+| [HttpInterceptor](js-apis-http.md#httpinterceptor22)[] | 返回通过[addChain()](js-apis-http.md#addchain22)方法添加的所有拦截器实例。 |
 
 **示例：**
 
@@ -2485,7 +2495,7 @@ apply(httpRequest: HttpRequest): boolean
 
 更多使用HTTP请求触发拦截器功能，可以参考[HTTP拦截器功能代码示例](../harmonyos-guides/http-request.md#http拦截器)。
 
-HTTP拦截器相关能力仅支持[HttpRequest.request](js-apis-http.md#request)接口，目前暂不支持[HttpRequest.requestInStream](js-apis-http.md#requestinstream10)(流式传输)接口。
+HTTP拦截器相关能力仅支持[HttpRequest.request()](js-apis-http.md#request)接口，目前暂不支持[HttpRequest.requestInStream()](js-apis-http.md#requestinstream10)(流式传输)接口。
 
 **元服务API：** 从API version 22开始，该接口支持在元服务中使用。
 

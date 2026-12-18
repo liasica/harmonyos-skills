@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-u
 title: 状态管理V1和V2更新机制差异
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理V1和V2更新机制差异
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:58+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:8afcbe3e8fee24a7fe073be3196ca1895f83530fca2f87198884488b21dadc5d
+scraped_at: 2026-12-19T07:27:09+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:5089e021ed70b162924d03688ef7a5fec67030071753b2fee8aefd658b8a2e18
 ---
 
 ## V1状态管理演进到V2状态管理背景
@@ -26,7 +26,7 @@ content_hash: sha256:8afcbe3e8fee24a7fe073be3196ca1895f83530fca2f87198884488b21d
 
 ## 状态变量变化自动触发UI更新
 
-状态管理框架检测到状态变化时会触发UI更新， 状态变量变化包含观察的对象属性或观察到的数组（或其他内置类型）项的变化：
+状态管理框架检测到状态变化时会触发UI更新， 状态变量变化包含观察的对象属性或观察到的数组（或其他内置类型：Array、Map、Set、Date）项的变化：
 
 * 对于V1，具有一层观察能力，可观察第一层对象属性的变化、第一层数据项的变化；
 * 对于V2，具有深度观察能力，能观察到嵌套对象属性或数组项变化；
@@ -147,7 +147,7 @@ Button('Change state variable')
 
 如下图所示，展示V1和V2组件状态变量更新差异的流程图，相比V1状态管理，V2状态管理在状态变量变化时，会异步标脏组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/xlM4zF3cTUCc7yEnjYwWUg/zh-cn_image_0000002834464333.png?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=A75877EC2BE53293169D8591DC03657B2A2D05A4A085A18A07C4520060993407)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/fKL8lzAESAajTgULu-TmKQ/zh-cn_image_0000002838523019.png?HW-CC-KV=V1&HW-CC-Date=20261218T232709Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0DA59939ACEB338D1B66ABEF47CDCE2718C628DBA1857591D8DB9E481398D56)
 
 ### V1组件的更新
 

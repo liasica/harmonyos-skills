@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-glossa
 title: Health Service Kit术语
 breadcrumb: 指南 > 应用服务 > Health Service Kit（运动健康服务） > Health Service Kit术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:56+08:00
-doc_updated_at: 2026-09-01
-content_hash: sha256:35d275f6efd3fa1555cab3d8b76cd4f8a527ccb94b7346f7a6e5f3b47c54ec17
+scraped_at: 2026-12-19T07:28:39+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:dbb761b13889884446f071dd26d5bc5cf2fb30a4386aff782906933148f22f31
 ---
 
 ## A
@@ -16,13 +16,13 @@ content_hash: sha256:35d275f6efd3fa1555cab3d8b76cd4f8a527ccb94b7346f7a6e5f3b47c5
 
 ## D
 
-### Data Source；数据源
-
-标识运动健康数据来源的应用或设备信息，包含设备名称、类别、制造商、型号等设备信息。每条运动健康数据必须关联数据源信息才能进行保存、读取和删除操作，数据源通过DataSourceId进行关联标识。
-
 ### Daily Activities；日常活动
 
 用户在日常生活中产生的活动数据，通过采样数据形式记录，包括步数、热量消耗、移动距离、是否中高强度活动、爬高海拔差、是否站立等指标。该数据源包括手机、手表、手环等多种设备，数据更新频率为10分钟级。
+
+### Data Source；数据源
+
+标识运动健康数据来源的应用或设备信息，包含设备名称、类别、制造商、型号等设备信息。每条运动健康数据必须关联数据源信息才能进行保存、读取和删除操作，数据源通过DataSourceId进行关联标识。
 
 ## P
 

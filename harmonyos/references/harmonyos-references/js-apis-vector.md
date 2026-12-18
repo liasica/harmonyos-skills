@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-v
 title: "@ohos.util.Vector (线性容器Vector)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > 已停止维护的接口 > @ohos.util.Vector (线性容器Vector)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:13+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:907953addf9308639351aa4c8623204f70779a71cf8fcb6675456c4545056d9f
+scraped_at: 2026-12-19T07:30:23+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:de717754cacb7666ec8bb212bc8c4944ce2ee35585e8eb7e61fcd6282862f320
 ---
 
 Vector是一种线性数据结构，底层基于数组实现，解决了需要动态扩容、高效随机访问的数据存储问题。当Vector的内存用尽时，会自动分配更大的连续内存区，将原先的元素复制到新的内存区，并释放旧的内存区。使用Vector能够高效快速地访问元素，其2倍扩容策略减少了频繁的内存重分配，同时丰富的操作接口提供了更灵活的数据管理能力。
@@ -20,9 +20,8 @@ Vector和[ArrayList](js-apis-arraylist.md)相似，都是基于数组实现，�
 
 **说明** 
 
-本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-API version 9开始，该接口不再维护，推荐使用接口[ArrayList](js-apis-arraylist.md)。
+* 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* API version 9开始，该接口不再维护，推荐使用接口[ArrayList](js-apis-arraylist.md)。
 
 ## 导入模块
 

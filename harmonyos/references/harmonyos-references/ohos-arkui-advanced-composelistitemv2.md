@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: ComposeListItemV2
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > ComposeListItemV2
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:17+08:00
+scraped_at: 2026-12-19T07:31:03+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:9f302dfd054cde4197bdb2b47889763ca3f347c2872da23df4eae78bc18f80a6
+content_hash: sha256:214489de8236749f674807626c11312f47d7c3c83ffa96966293eecd6d28d054
 ---
 
 该组件用于展示一系列宽度相同的列表项，适用于展示连续、多行的同类数据组合（如图片与文本）。
@@ -525,7 +525,7 @@ struct ComposeListItemV2Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/nZ3szzoiS6iJ5hukrun_Mg/zh-cn_image_0000002834387451.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T150016Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA3559DEA06991B35F2C2C3DBC3AD1BC42B5F849B2DB32E9DBF8F4A14A120000)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/d8bQU2SaSRq_ogOcFQAivw/zh-cn_image_0000002810366224.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233101Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0F3BDB85F6B9398E52AA1903E2283A6F18D55EE08AFFA5F66F15ECAAA93998D)
 
 ### 示例2(设置列表项右侧不同元素自定义播报)
 
@@ -617,7 +617,7 @@ struct ComposeListItemV2Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/WbhWh2rVRpGgvnKkBQtLnw/zh-cn_image_0000002805987762.png?HW-CC-KV=V1&HW-CC-Date=20261215T150016Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3CDD0478949F9B5AAF3EE0E117100669729BF2EDEAC0181FA3C3A90B131A5FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/oU3tq9CSTem_UDurYgKODA/zh-cn_image_0000002838526123.png?HW-CC-KV=V1&HW-CC-Date=20261218T233101Z&HW-CC-Expire=31536000000&HW-CC-Sign=64A375214EEA3A4F77DA5E484EDFB6DFABC8E030E8395A5945C5CF9B9BC8AE65)
 
 ### 示例3(设置Symbol类型图标)
 
@@ -700,4 +700,4 @@ struct ComposeListItemV2Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/9Dw2ftv7QlmxwE8pS5MzoA/zh-cn_image_0000002834467451.png?HW-CC-KV=V1&HW-CC-Date=20261215T150016Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D11B4BFB18554CE973C8827825CEEEE08C28B6E00B3A62690C550967DFC0B64)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/2F5520sKQimQCJwJ2TJorw/zh-cn_image_0000002810526220.png?HW-CC-KV=V1&HW-CC-Date=20261218T233101Z&HW-CC-Expire=31536000000&HW-CC-Sign=856B548764E79E6A9742F2FE4E548B354A6EA1172FBE5EAB9FFFB5BD7FC6F80D)

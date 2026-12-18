@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/onlineauthent
 title: DID分布式数字身份
 breadcrumb: 指南 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > DID分布式数字身份
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:26+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:f573d8fd37afcd2a70ead562bfcbd6689af63b388cadaee07006a2e01fb54b54
+scraped_at: 2026-12-19T07:27:44+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f89b839b806a33976e79a8b39664406f86cd124b211935e5a6b036fd635e29b5
 ---
 
 从API版本26.0.0开始，Online Authentication Kit（在线认证服务）新增数字身份特性，提供了基于DID（Decentralized Identifier，分布式数字身份）协议的分布式数字身份在移动端的能力。应用部署符合DID协议的服务器之后，结合移动端的数字身份能力，可实现跨平台互通互认的数字身份业务场景。数字身份服务主要提供了以下能力：
@@ -47,7 +47,7 @@ content_hash: sha256:f573d8fd37afcd2a70ead562bfcbd6689af63b388cadaee07006a2e01fb
 
 应用需要为用户创建数字身份时，可以使用数字身份服务创建及使用与用户DID关联的密钥、导入用户DID文档等信息至设备。创建数字身份后，应用可基于用户DID标识为用户颁发凭证，并使用用户DID密钥对数据签名授权。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/DkHDzvMBR0aSEIJnSKJ80g/zh-cn_image_0000002834465469.png?HW-CC-KV=V1&HW-CC-Date=20261215T145726Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F9A04BB1CD8FF56EC6813F0DA4BEA52575C67819ADEEFA3E7102EA19295287F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/CjpQ1VEATI-BIWTDFoITGw/zh-cn_image_0000002810524258.png?HW-CC-KV=V1&HW-CC-Date=20261218T232743Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FD953095F3113D2CABE07071118FF8BB0602D19596DAC054DC013D8D8AE2E77)
 
 流程说明：
 
@@ -61,7 +61,7 @@ content_hash: sha256:f573d8fd37afcd2a70ead562bfcbd6689af63b388cadaee07006a2e01fb
 
 应用为用户颁发数字身份凭证（例如教师凭证等），可以使用数字身份服务将数字身份凭证导入至设备安全存储，用于后续便携出示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/32Pnmy-KQR2x6crzZOLegA/zh-cn_image_0000002806145720.png?HW-CC-KV=V1&HW-CC-Date=20261215T145726Z&HW-CC-Expire=31536000000&HW-CC-Sign=15DFEC88811F834496250173E63EF76595BA03D3DE9951509D24B590531CE03E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/M-yZuQ1mRFy8-2gY1YXN_w/zh-cn_image_0000002838484191.png?HW-CC-KV=V1&HW-CC-Date=20261218T232743Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B633DC86641F3F019879BBBACBA8C13E9D7702159C3B44F14AA63CC7A0E4503)
 
 流程说明：
 
@@ -73,7 +73,7 @@ content_hash: sha256:f573d8fd37afcd2a70ead562bfcbd6689af63b388cadaee07006a2e01fb
 
 应用作为验证方，需要请求用户的数字身份凭证用于验证用户身份或者发放相应权益时，可以使用数字身份服务请求获取用户凭证，用户确认出示的凭证及披露的属性字段后，数字身份服务会将凭证出示到验证方应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/b41kNabCSA2D65LX5wJuhg/zh-cn_image_0000002834385477.png?HW-CC-KV=V1&HW-CC-Date=20261215T145726Z&HW-CC-Expire=31536000000&HW-CC-Sign=84B6999E4E0CA77CAB58C8252BBF78B17030E882D80C53002201E216CC46BDF5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/dMEYZWItTL6kqh8XbYNMnQ/zh-cn_image_0000002810364264.png?HW-CC-KV=V1&HW-CC-Date=20261218T232743Z&HW-CC-Expire=31536000000&HW-CC-Sign=B14786CECB36D5C0C96E3501999E492183F867F4EF09DA0D7E282EE167D62A78)
 
 流程说明：
 
@@ -101,14 +101,17 @@ content_hash: sha256:f573d8fd37afcd2a70ead562bfcbd6689af63b388cadaee07006a2e01fb
 
 ### 启用数字身份
 
-1. 导入DID模块，构造密钥生成请求。
+1. 导入DID模块。
 
    ```typescript
    import { did } from '@kit.OnlineAuthenticationKit';
    import { buffer } from '@kit.ArkTS';
    import { common } from '@kit.AbilityKit';
    import { BusinessError } from '@kit.BasicServicesKit'; // 这些导入did等相关模块的函数放在文件最开头，后续的示例代码不再一一展示写出
+   ```
+2. 构造密钥生成请求，调用generateKey接口生成DID密钥。
 
+   ```typescript
    // 以下获取context的代码要放进UI组件类中调用，通用的获取方法，后续的示例代码不再一一展示写出
    let context: common.UIAbilityContext = this.getUIContext().getHostContext() as common.UIAbilityContext;
 
@@ -137,7 +140,7 @@ content_hash: sha256:f573d8fd37afcd2a70ead562bfcbd6689af63b388cadaee07006a2e01fb
      }
    }
    ```
-2. 构造DID导入请求，调用importDid接口，将DID文档等信息导入设备。
+3. 构造DID导入请求，调用importDid接口，将DID文档等信息导入设备。
 
    ```typescript
    async function importDid() {
@@ -164,7 +167,7 @@ content_hash: sha256:f573d8fd37afcd2a70ead562bfcbd6689af63b388cadaee07006a2e01fb
       }
    }
    ```
-3. 构造查询请求，调用queryDid接口，查询DID有没有导入成功。
+4. 构造查询请求，调用queryDid接口，查询DID有没有导入成功。
 
    ```typescript
    async function queryDid() {
@@ -188,7 +191,7 @@ content_hash: sha256:f573d8fd37afcd2a70ead562bfcbd6689af63b388cadaee07006a2e01fb
       }
    }
    ```
-4. 如果已存在相关DID以及DID密钥，调用sign接口可以为待签名数字签名。
+5. 如果已存在相关DID以及DID密钥，调用sign接口可以为待签名数字签名。
 
    ```typescript
    async function sign() {
@@ -208,7 +211,7 @@ content_hash: sha256:f573d8fd37afcd2a70ead562bfcbd6689af63b388cadaee07006a2e01fb
       }
    }
    ```
-5. 调用deleteDid删除对应的DID信息。
+6. 调用deleteDid删除对应的DID信息。
 
    ```typescript
    async function deleteDid() {
@@ -303,7 +306,9 @@ content_hash: sha256:f573d8fd37afcd2a70ead562bfcbd6689af63b388cadaee07006a2e01fb
           "proofValue": "XXXXXXXX"
       }
    }
+   ```
 
+   ```typescript
    // VC格式2
    // 注：仅支持解析以下列出字段，若多传不可识别的字段，默认不解析，但是会正常存储，也会作为VC的一部分组装进后续的VP中。不同的VC格式会走向不同的默克尔根计算方式，请根据实际需要选择。
    {
@@ -466,7 +471,9 @@ async function getDigitalCredential() {
     "proofValue": "XXXXXXXX"
     }
 }
+```
 
+```typescript
 // VP格式2
 {
     "@context": [

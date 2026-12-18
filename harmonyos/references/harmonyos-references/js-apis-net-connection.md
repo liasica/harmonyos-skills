@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.net.connection (网络连接管理)"
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > ArkTS API > @ohos.net.connection (网络连接管理)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:05+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:ba28eb449e4a6a4bb6f94891659b03fe012bda2d51d33db20d6135762dd8ffcb
+scraped_at: 2026-12-19T07:32:33+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f68e6590e6c615523b5ab9f67a8d0506dc14f2e1c2c7adf438034bee51fa5e8e
 ---
 
 网络连接管理提供管理网络一些基础能力，包括获取默认激活的网络、获取所有激活网络列表、获取网络能力信息等功能。
@@ -30,7 +30,7 @@ createNetConnection(netSpecifier?: NetSpecifier, timeout?: number): NetConnectio
 
 **说明** 
 
-若需要监听网络状态，创建一个NetConnection对象后，还需调用[register](js-apis-net-connection.md#register)注册指定网络状态变化的通知。
+若需要监听网络状态，创建一个NetConnection对象后，还需调用[register()](js-apis-net-connection.md#register)注册指定网络状态变化的通知。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -85,7 +85,7 @@ getDefaultNet(callback: AsyncCallback<NetHandle>): void
 * 系统默认使用的网络，该网络的capabilities必须具备[NET\_CAPABILITY\_INTERNET](js-apis-net-connection.md#netcap)且不是VPN类型的网络。
 * 该接口的返回由系统决定，与应用是否指定网络无关。
 * 一般情况下优先级为：以太网（PC）|蓝牙（手表）> WIFI > 蜂窝，特殊情况以实际返回结果为准。
-* [NetHandle](js-apis-net-connection.md#nethandle)为网络唯一标识，当无网络可用时，返回0。其可用于[getNetCapabilities](js-apis-net-connection.md#connectiongetnetcapabilities)继续查询更多网络信息。
+* [NetHandle](js-apis-net-connection.md#nethandle)为网络唯一标识，当无网络可用时，返回0。其可用于[getNetCapabilities()](js-apis-net-connection.md#connectiongetnetcapabilities)继续查询更多网络信息。
 
 **需要权限**：ohos.permission.GET\_NETWORK\_INFO
 
@@ -136,7 +136,7 @@ getDefaultNet(): Promise<NetHandle>
 * 系统默认使用的网络，该网络的capabilities必须具备[NET\_CAPABILITY\_INTERNET](js-apis-net-connection.md#netcap)且不是VPN类型的网络。
 * 该接口的返回由系统决定，与应用是否指定网络无关。
 * 一般情况下，优先级：以太网（PC）|蓝牙（手表）> WIFI > 蜂窝，特殊情况以实际返回结果为准。
-* [NetHandle](js-apis-net-connection.md#nethandle)为网络唯一标识，当无网络可用时，返回0。其可用于[getNetCapabilities](js-apis-net-connection.md#connectiongetnetcapabilities)继续查询更多网络信息。
+* [NetHandle](js-apis-net-connection.md#nethandle)为网络唯一标识，当无网络可用时，返回0。其可用于[getNetCapabilities()](js-apis-net-connection.md#connectiongetnetcapabilities)继续查询更多网络信息。
 
 **需要权限**：ohos.permission.GET\_NETWORK\_INFO
 
@@ -181,7 +181,7 @@ getDefaultNetSync(): NetHandle
 * 系统默认使用的网络，该网络的capabilities必须具备[NET\_CAPABILITY\_INTERNET](js-apis-net-connection.md#netcap)且不是VPN类型的网络。
 * 该接口的返回由系统决定，与应用是否指定网络无关。
 * 一般情况下，优先级：以太网（PC）|蓝牙（手表）> WIFI > 蜂窝，特殊情况以实际返回结果为准。
-* [NetHandle](js-apis-net-connection.md#nethandle)为网络唯一标识，当无网络可用时，返回0。其可用于[getNetCapabilities](js-apis-net-connection.md#connectiongetnetcapabilities)继续查询更多网络信息。
+* [NetHandle](js-apis-net-connection.md#nethandle)为网络唯一标识，当无网络可用时，返回0。其可用于[getNetCapabilities()](js-apis-net-connection.md#connectiongetnetcapabilities)继续查询更多网络信息。
 
 **需要权限**：ohos.permission.GET\_NETWORK\_INFO
 
@@ -283,7 +283,7 @@ getDefaultHttpProxy(callback: AsyncCallback<HttpProxy>): void
 **说明** 
 
 * 如果设置了全局代理，则返回全局代理配置信息。
-* 如果进程使用[setAppNet](js-apis-net-connection.md#connectionsetappnet9)绑定到指定[NetHandle](js-apis-net-connection.md#nethandle)对应的网络，则返回[NetHandle](js-apis-net-connection.md#nethandle)对应网络的代理配置信息。在其它情况下，将返回默认网络的代理配置信息。
+* 如果进程使用[setAppNet()](js-apis-net-connection.md#connectionsetappnet9)绑定到指定[NetHandle](js-apis-net-connection.md#nethandle)对应的网络，则返回[NetHandle](js-apis-net-connection.md#nethandle)对应网络的代理配置信息。在其它情况下，将返回默认网络的代理配置信息。
 
 **系统能力**：SystemCapability.Communication.NetManager.Core
 
@@ -326,7 +326,7 @@ getDefaultHttpProxy(): Promise<HttpProxy>
 **说明** 
 
 * 如果设置了全局代理，则返回全局代理配置信息。
-* 如果进程使用[setAppNet](js-apis-net-connection.md#connectionsetappnet9)绑定到指定[NetHandle](js-apis-net-connection.md#nethandle)对应的网络，则返回[NetHandle](js-apis-net-connection.md#nethandle)对应网络的代理配置信息。在其它情况下，将返回默认网络的代理配置信息。
+* 如果进程使用[setAppNet()](js-apis-net-connection.md#connectionsetappnet9)绑定到指定[NetHandle](js-apis-net-connection.md#nethandle)对应的网络，则返回[NetHandle](js-apis-net-connection.md#nethandle)对应网络的代理配置信息。在其它情况下，将返回默认网络的代理配置信息。
 
 **系统能力**：SystemCapability.Communication.NetManager.Core
 
@@ -485,7 +485,7 @@ setAppNet(netHandle: NetHandle, callback: AsyncCallback<void>): void
 
 当应用不再使用该网络或者该网络不可用时，需要解除App和指定网络的绑定关系，以免导致应用无法上网。
 
-如需解除App和指定网络的绑定关系，可以调用[setAppNet](js-apis-net-connection.md#connectionsetappnet9)，并传入一个netId = 0的NetHandle对象，参考以下示例。
+如需解除App和指定网络的绑定关系，可以调用[setAppNet()](js-apis-net-connection.md#connectionsetappnet9)，并传入一个netId = 0的NetHandle对象，参考以下示例。
 
 ```ts
 connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
@@ -583,7 +583,7 @@ setAppNet(netHandle: NetHandle): Promise<void>
 
 当应用不再使用该网络或者该网络不可用时，需要解除App和指定网络的绑定关系，以免导致应用无法上网。
 
-如需解除App和指定网络的绑定关系，可以调用[setAppNet](js-apis-net-connection.md#connectionsetappnet9)，并传入一个netId = 0的NetHandle对象，参考以下示例。
+如需解除App和指定网络的绑定关系，可以调用[setAppNet()](js-apis-net-connection.md#connectionsetappnet9)，并传入一个netId = 0的NetHandle对象，参考以下示例。
 
 ```ts
 connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
@@ -1200,7 +1200,7 @@ let isMetered = connection.isDefaultNetMeteredSync();
 
 hasDefaultNet(callback: AsyncCallback<boolean>): void
 
-获取当前是否有可用网络，使用callback异步回调。如果有可用网络，可以使用[getDefaultNet](js-apis-net-connection.md#connectiongetdefaultnet)获取默认网络句柄。
+获取当前是否有可用网络，使用callback异步回调。如果有可用网络，可以使用[getDefaultNet()](js-apis-net-connection.md#connectiongetdefaultnet)获取默认网络句柄。
 
 **需要权限**：ohos.permission.GET\_NETWORK\_INFO
 
@@ -1239,7 +1239,7 @@ connection.hasDefaultNet((error: BusinessError, data: boolean) => {
 
 hasDefaultNet(): Promise<boolean>
 
-获取当前是否有可用网络。使用Promise异步回调。如果有可用网络，可以使用[getDefaultNet](js-apis-net-connection.md#connectiongetdefaultnet)获取默认网络句柄。
+获取当前是否有可用网络。使用Promise异步回调。如果有可用网络，可以使用[getDefaultNet()](js-apis-net-connection.md#connectiongetdefaultnet)获取默认网络句柄。
 
 **需要权限**：ohos.permission.GET\_NETWORK\_INFO
 
@@ -1663,11 +1663,11 @@ addCustomDnsRule(host: string, ip: Array<string>, callback: AsyncCallback<void>)
 
 **说明** 
 
-不需要时可调用[removeCustomDnsRule](js-apis-net-connection.md#connectionremovecustomdnsrule11)删除某一条自定义规则或调用[clearCustomDnsRules](js-apis-net-connection.md#connectionclearcustomdnsrules11)删除当前应用程序的所有的自定义DNS规则 。
+不需要时可调用[removeCustomDnsRule()](js-apis-net-connection.md#connectionremovecustomdnsrule11)删除某一条自定义规则或调用[clearCustomDnsRules()](js-apis-net-connection.md#connectionclearcustomdnsrules11)删除当前应用程序的所有的自定义DNS规则 。
 
 调用本接口添加自定义DNS规则后可持续生效，无需重复添加同一条规则。不需要时可按照上述方法删除。
 
-**网络切换说明：** 当设备从Wi-Fi网络切换至蜂窝数据网络时，配置过自定义DNS规则的应用可能出现无法访问目标系统或服务的情况。此时可开启后关闭飞行模式，或调用[clearCustomDnsRules](js-apis-net-connection.md#connectionclearcustomdnsrules11)清除当前应用程序的自定义DNS规则后重试。
+**网络切换说明：** 当设备从Wi-Fi网络切换至蜂窝数据网络时，配置过自定义DNS规则的应用可能出现无法访问目标系统或服务的情况。此时可开启后关闭飞行模式，或调用[clearCustomDnsRules()](js-apis-net-connection.md#connectionclearcustomdnsrules11)清除当前应用程序的自定义DNS规则后重试。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -1718,7 +1718,7 @@ addCustomDnsRule(host: string, ip: Array<string>): Promise<void>
 
 **说明** 
 
-不需要时可调用[removeCustomDnsRule](js-apis-net-connection.md#connectionremovecustomdnsrule11)删除某一条自定义规则或调用[clearCustomDnsRules](js-apis-net-connection.md#connectionclearcustomdnsrules11)删除当前应用程序的所有的自定义DNS规则 。
+不需要时可调用[removeCustomDnsRule()](js-apis-net-connection.md#connectionremovecustomdnsrule11)删除某一条自定义规则或调用[clearCustomDnsRules()](js-apis-net-connection.md#connectionclearcustomdnsrules11)删除当前应用程序的所有的自定义DNS规则 。
 
 调用本接口添加自定义DNS规则后可持续生效，无需重复添加同一条规则。不需要时可按照上述方法删除。
 
@@ -1776,7 +1776,7 @@ removeCustomDnsRule(host: string, callback: AsyncCallback<void>): void
 
 删除前需确认当前无线程正在使用该自定义规则，以避免冲突。
 
-可调用[addCustomDnsRule](js-apis-net-connection.md#connectionaddcustomdnsrule11)添加自定义规则。
+可调用[addCustomDnsRule()](js-apis-net-connection.md#connectionaddcustomdnsrule11)添加自定义规则。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -1828,7 +1828,7 @@ removeCustomDnsRule(host: string): Promise<void>
 
 删除前需确认当前无线程正在使用该自定义规则，以避免冲突。
 
-可调用[addCustomDnsRule](js-apis-net-connection.md#connectionaddcustomdnsrule11)添加自定义规则。
+可调用[addCustomDnsRule()](js-apis-net-connection.md#connectionaddcustomdnsrule11)添加自定义规则。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -1885,7 +1885,7 @@ clearCustomDnsRules(callback: AsyncCallback<void>): void
 
 删除前需确认当前无线程正在使用当前存在的自定义规则，以避免冲突。
 
-可调用[addCustomDnsRule](js-apis-net-connection.md#connectionaddcustomdnsrule11)添加自定义规则。
+可调用[addCustomDnsRule()](js-apis-net-connection.md#connectionaddcustomdnsrule11)添加自定义规则。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -1934,7 +1934,7 @@ clearCustomDnsRules(): Promise<void>
 
 删除前需确认当前无线程正在使用当前存在的自定义规则，以避免冲突。
 
-可调用[addCustomDnsRule](js-apis-net-connection.md#connectionaddcustomdnsrule11)添加自定义规则。
+可调用[addCustomDnsRule()](js-apis-net-connection.md#connectionaddcustomdnsrule11)添加自定义规则。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -1974,7 +1974,7 @@ connection.clearCustomDnsRules().then(() => {
 
 setPacFileUrl(pacFileUrl: string): void
 
-设置PAC脚本（Proxy Auto-Configuration Script，代理自动配置脚本）的URL地址，并启动PAC代理能力，比如：http://127.0.0.1:21998/PacProxyScript.pac。可通过调用[findProxyForUrl](js-apis-net-connection.md#connectionfindproxyforurl20)解析URL地址来获取代理信息。
+设置PAC脚本（Proxy Auto-Configuration Script，代理自动配置脚本）的URL地址，并启动PAC代理能力，比如：http://127.0.0.1:21998/PacProxyScript.pac。可通过调用[findProxyForUrl()](js-apis-net-connection.md#connectionfindproxyforurl20)解析URL地址来获取代理信息。
 
 **注意** 
 
@@ -2048,9 +2048,9 @@ findProxyForUrl(url: string): string
 
 **说明** 
 
-1. 可通过 [setPacFileUrl](js-apis-net-connection.md#connectionsetpacfileurl20) 或 [setPacUrl](js-apis-net-connection.md#connectionsetpacurl15) 设置PAC脚本。
+1. 可通过 [setPacFileUrl()](js-apis-net-connection.md#connectionsetpacfileurl20) 或 [setPacUrl()](js-apis-net-connection.md#connectionsetpacurl15) 设置PAC脚本。
 2. 如果调用本接口前未设置PAC脚本，则返回空字符串。
-3. 由于[setPacFileUrl](js-apis-net-connection.md#connectionsetpacfileurl20)接口支持PC/2in120+、Phone23+、Tablet23+、TV23+设备解析脚本并启用PAC代理能力，因此本接口支持以上设备获取PAC代理信息。 Wearable设备调用本接口功能不生效，返回空字串。
+3. 由于[setPacFileUrl()](js-apis-net-connection.md#connectionsetpacfileurl20)接口支持PC/2in120+、Phone23+、Tablet23+、TV23+设备解析脚本并启用PAC代理能力，因此本接口支持以上设备获取PAC代理信息。 Wearable设备调用本接口功能不生效，返回空字串。
 
 **系统能力**：SystemCapability.Communication.NetManager.Core
 
@@ -2083,7 +2083,7 @@ setPacUrl(pacUrl: string): void
 
 **说明** 
 
-只支持设置脚本地址，不支持解析和启用代理功能，如需设置脚本并启用代理，则可调用[setPacFileUrl](js-apis-net-connection.md#connectionsetpacfileurl20)接口。
+只支持设置脚本地址，不支持解析和启用代理功能，如需设置脚本并启用代理，则可调用[setPacFileUrl()](js-apis-net-connection.md#connectionsetpacfileurl20)接口。
 
 **需要权限**：ohos.permission.SET\_PAC\_URL
 
@@ -2798,7 +2798,7 @@ refreshGlobalHttpProxy(): Promise<HttpProxy>
 
 **说明** 
 
-若当前未配置全局代理或代理配置信息有误（例如未正确配置username和password），则会抛出2100003错误码。可通过[getDefaultHttpProxy](js-apis-net-connection.md#connectiongetdefaulthttpproxy10)接口查询当前代理配置信息。
+若当前未配置全局代理或代理配置信息有误（例如未正确配置username和password），则会抛出2100003错误码。可通过[getDefaultHttpProxy()](js-apis-net-connection.md#connectiongetdefaulthttpproxy10)接口查询当前代理配置信息。
 
 **起始版本**：26.0.0
 
@@ -2859,7 +2859,7 @@ register(callback: AsyncCallback<void>): void
 
 **注意** 
 
-使用完register接口后需要及时调用[unregister](js-apis-net-connection.md#unregister)取消注册。
+使用完register接口后需要及时调用[unregister()](js-apis-net-connection.md#unregister)取消注册。
 
 **需要权限**：ohos.permission.GET\_NETWORK\_INFO
 
@@ -2942,7 +2942,7 @@ netCon.unregister((error: BusinessError) => {
 
 on(type: 'netAvailable', callback: Callback<NetHandle>): void
 
-订阅网络可用事件。此接口需在调用[register](js-apis-net-connection.md#register)接口之前调用。若无需接收网络状态变化的回调通知，应使用[unregister](js-apis-net-connection.md#unregister)取消订阅默认的网络状态变化通知。
+订阅网络可用事件。此接口需在调用[register()](js-apis-net-connection.md#register)接口之前调用。若无需接收网络状态变化的回调通知，应使用[unregister()](js-apis-net-connection.md#unregister)取消订阅默认的网络状态变化通知。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -2984,7 +2984,7 @@ netCon.unregister((error: BusinessError) => {
 
 on(type: 'netBlockStatusChange', callback: Callback<NetBlockStatusInfo>): void
 
-订阅网络阻塞状态事件。此接口需要在调用[register](js-apis-net-connection.md#register)接口之前调用。若无需接收网络状态变化的回调通知，应使用[unregister](js-apis-net-connection.md#unregister)取消订阅默认的网络状态变化通知。
+订阅网络阻塞状态事件。此接口需要在调用[register()](js-apis-net-connection.md#register)接口之前调用。若无需接收网络状态变化的回调通知，应使用[unregister()](js-apis-net-connection.md#unregister)取消订阅默认的网络状态变化通知。
 
 **系统能力**：SystemCapability.Communication.NetManager.Core
 
@@ -3024,7 +3024,7 @@ netCon.unregister((error: BusinessError) => {
 
 on(type: 'netCapabilitiesChange', callback: Callback<NetCapabilityInfo>): void
 
-订阅网络能力变化事件。此接口要在[register](js-apis-net-connection.md#register)接口调用前调用，不需要网络状态变化回调通知时，使用[unregister](js-apis-net-connection.md#unregister)取消订阅默认网络状态变化的通知。
+订阅网络能力变化事件。此接口要在[register()](js-apis-net-connection.md#register)接口调用前调用，不需要网络状态变化回调通知时，使用[unregister()](js-apis-net-connection.md#unregister)取消订阅默认网络状态变化的通知。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -3066,7 +3066,7 @@ netCon.unregister((error: BusinessError) => {
 
 on(type: 'netConnectionPropertiesChange', callback: Callback<NetConnectionPropertyInfo>): void
 
-订阅网络连接信息变化事件。此接口要在[register](js-apis-net-connection.md#register)接口调用前调用，不需要网络状态变化回调通知时，使用[unregister](js-apis-net-connection.md#unregister)取消订阅默认网络状态变化的通知。
+订阅网络连接信息变化事件。此接口要在[register()](js-apis-net-connection.md#register)接口调用前调用，不需要网络状态变化回调通知时，使用[unregister()](js-apis-net-connection.md#unregister)取消订阅默认网络状态变化的通知。
 
 **系统能力**：SystemCapability.Communication.NetManager.Core
 
@@ -3106,7 +3106,7 @@ netCon.unregister((error: BusinessError) => {
 
 on(type: 'netLost', callback: Callback<NetHandle>): void
 
-订阅网络丢失事件。此接口要在[register](js-apis-net-connection.md#register)接口调用前调用，不需要网络状态变化回调通知时，使用[unregister](js-apis-net-connection.md#unregister)取消订阅默认网络状态变化的通知。
+订阅网络丢失事件。此接口要在[register()](js-apis-net-connection.md#register)接口调用前调用，不需要网络状态变化回调通知时，使用[unregister()](js-apis-net-connection.md#unregister)取消订阅默认网络状态变化的通知。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -3148,7 +3148,7 @@ netCon.unregister((error: BusinessError) => {
 
 on(type: 'netUnavailable', callback: Callback<void>): void
 
-订阅网络不可用事件。此接口要在[register](js-apis-net-connection.md#register)接口调用前调用，不需要网络状态变化回调通知时，使用[unregister](js-apis-net-connection.md#unregister)取消订阅默认网络状态变化的通知。
+订阅网络不可用事件。此接口要在[register()](js-apis-net-connection.md#register)接口调用前调用，不需要网络状态变化回调通知时，使用[unregister()](js-apis-net-connection.md#unregister)取消订阅默认网络状态变化的通知。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -3190,7 +3190,7 @@ netCon.unregister((error: BusinessError) => {
 
 网络句柄。
 
-在调用NetHandle的方法之前，需要先获取NetHandle对象。例如可通过[getDefaultNet](js-apis-net-connection.md#connectiongetdefaultnet)获取系统当前默认网络的网络句柄。
+在调用NetHandle的方法之前，需要先获取NetHandle对象。例如可通过[getDefaultNet()](js-apis-net-connection.md#connectiongetdefaultnet)获取系统当前默认网络的网络句柄。
 
 **系统能力**：SystemCapability.Communication.NetManager.Core
 
@@ -3926,7 +3926,7 @@ linkAddresses、routes和dnses可能为空，需要做好空值保护，建议�
 
 type HttpRequest = http.HttpRequest
 
-定义一个HTTP请求，可以通过[http.createHttp](js-apis-http.md#httpcreatehttp)创建。
+定义一个HTTP请求，可以通过[http.createHttp()](js-apis-http.md#httpcreatehttp)创建。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -3940,7 +3940,7 @@ type HttpRequest = http.HttpRequest
 
 type TCPSocket = socket.TCPSocket
 
-定义一个TCPSocket对象，可以通过[socket.constructTCPSocketInstance](js-apis-socket.md#socketconstructtcpsocketinstance)创建。
+定义一个TCPSocket对象，可以通过[socket.constructTCPSocketInstance()](js-apis-socket.md#socketconstructtcpsocketinstance)创建。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -3952,7 +3952,7 @@ type TCPSocket = socket.TCPSocket
 
 type UDPSocket = socket.UDPSocket
 
-定义一个UDPSocket对象，可以通过[socket.constructUDPSocketInstance](js-apis-socket.md#socketconstructudpsocketinstance)创建。
+定义一个UDPSocket对象，可以通过[socket.constructUDPSocketInstance()](js-apis-socket.md#socketconstructudpsocketinstance)创建。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -4073,4 +4073,4 @@ UDP端口状态信息。
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
 | lossRate | number | 否 | 否 | 丢包率，取值范围[0, 100]。例如，100表示100%丢包，50表示50%丢包。 |
-| rtt | number[] | 否 | 否 | 往返时间（RTT），单位为毫秒。对目的主机发送多个探测报文，探测报文数量由[queryProbeResult](js-apis-net-connection.md#connectionqueryproberesult)接口中duration参数决定。数组元素依次为这些探测报文RTT中最小值、平均值、最大值、标准差。 |
+| rtt | number[] | 否 | 否 | 往返时间（RTT），单位为毫秒。对目的主机发送多个探测报文，探测报文数量由[queryProbeResult()](js-apis-net-connection.md#connectionqueryproberesult)接口中duration参数决定。数组元素依次为这些探测报文RTT中最小值、平均值、最大值、标准差。 |

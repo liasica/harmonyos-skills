@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-languag
 title: 枚举
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > ArkTS语法 > 枚举
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:18:58+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:c9b3475720e65ffed83155cfa6a03e369a106f075ad6d7d2b9f88974d220c1f5
+scraped_at: 2026-12-19T07:26:56+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:538d488e829de4eaf8e4e4387e6cf58f93ad25297681cedf5936729461ad5139
 ---
 
 枚举（Enum）是一种用户自定义类型，包含一组有限的、命名的常量值。枚举的主要用途是将魔术数字或字符串替换为有意义的名字，使代码更清晰可读、更易维护。
@@ -182,7 +182,7 @@ console.info(`${dir}`);  // 0
 
 ## 枚举的使用场景
 
-使用枚举替代魔术字符串/数值，提升代码可读性和可维护性。
+使用枚举替代魔术字符串/数字，提升代码可读性和可维护性。
 
 ```typescript
 // 反例：使用魔术字符串
@@ -217,7 +217,7 @@ function getStatusLabelEnum(status: OrderStatus): string {
   }
 }
 
-// 反例：使用魔术数值
+// 反例：使用魔术数字
 function getErrorCode(code: number): string {
   if (code === 404) {
     return 'Not Found';

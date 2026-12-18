@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-nav
 title: 标题栏动态显隐
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 组件导航 > 标题栏动态显隐
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:18+08:00
+scraped_at: 2026-12-19T07:27:32+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:415a228530cc8ee574853e9ba21dba088e834f678aaf88bc44fb1cb39da92979
+content_hash: sha256:7acb01f7eda57670c9da77417619c39f068f87ef48adbc55fc0da77bf04db275
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:415a228530cc8ee574853e9ba21dba088e834f678aaf88bc44fb1cb39da
 
 用于实现标题栏在特定条件下自动显示或隐藏的效果，适用于需要节省屏幕空间的应用界面。当应用开发者需要动态隐藏标题栏时，可通过使用[dynamicHideTitleBar](../harmonyos-references/ui-design-hdsnavigation.md#dynamichidetitlebar)属性实现该功能。在设置动态隐藏标题栏的前提下，才可进一步设置隐藏状态栏。隐藏状态栏表现为状态栏内容区颜色为透明，状态栏区域无模糊。仅在隐藏标题栏区域后，执行隐藏状态栏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/bEuPZndjT7yL5PO6-3u7Dw/zh-cn_image_0000002834385389.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145718Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5446127D6D985FE2B0F31301DA930F1F6ACBE41933262875C1930629D4C6195)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/XVbAimBBQhuQELtBPhDHWA/zh-cn_image_0000002810364176.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AF293D9D48E8B9A886E456B9C966D266A536C96A82C078CBEC6B6728A8B5E55)
 
 ## 开发步骤
 

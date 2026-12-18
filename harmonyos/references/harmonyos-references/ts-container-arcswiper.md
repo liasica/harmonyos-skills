@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: ArcSwiper
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > ArcSwiper
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:01+08:00
+scraped_at: 2026-12-19T07:30:43+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:6cf882ea7f59d24c216f14ab9c4da41a65bdbc1ab11fcab747d6ec40419f8a47
+content_hash: sha256:ea466336f965a1afe0590241fc0f6a6f84c880fe7a415382507072f1790e47e3
 ---
 
 弧形滑块视图容器，提供子组件滑动轮播显示的能力。
@@ -733,7 +733,7 @@ struct TestNewInterface {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/GgK3xUCqR6SE0FswYoi4xw/zh-cn_image_0000002834466961.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150000Z&HW-CC-Expire=31536000000&HW-CC-Sign=E07D00BEDF9CB2A4900F575C0BDA4DF0092D8CCF64DB094B106EC158D8FEF389)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/lEzYL3W8SImGX_oovIJEAw/zh-cn_image_0000002810525732.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E8FDBB9AE01945743942A2934CC8EB336AD08698E10E9595B0DD77054BA022A)
 
 ### 示例2（设置ArcSwiper自定义页面切换动画）
 
@@ -797,4 +797,4 @@ struct TestNewInterface {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/b2BYubIJR-2YPwUpDc5mGA/zh-cn_image_0000002806147208.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150000Z&HW-CC-Expire=31536000000&HW-CC-Sign=D82149CF80B1FB17689B58B3761B1A320019BC964678F29589D65EBA88E78D76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/rsG7ES3dSY-d8Tfi-cOQ8g/zh-cn_image_0000002838485665.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=54EA492E32B606D5CE5D6CFBB9FB3A389B1B9D97BFBC79C9BD4AADB66722CE9A)

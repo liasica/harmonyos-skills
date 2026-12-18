@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/inputmethod-a
 title: 实现一个输入法应用
 breadcrumb: 指南 > 应用框架 > IME Kit（输入法开发服务） > 实现一个输入法应用
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:16+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:8b65628622844d2d235ca3b4d0007ee80d33d392bb10c2422c0fcb6066b4cc3e
+scraped_at: 2026-12-19T07:27:31+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:a8ffe0a5752d65ce684a8725282b8a9f071e785ae44a3dab9272d5f9f051513a
 ---
 
 [InputMethodExtensionAbility](../harmonyos-references/js-apis-inputmethod-extension-ability.md)提供了onCreate()和onDestroy()生命周期回调，根据需要重写对应的回调方法。InputMethodExtensionAbility的生命周期如下：
@@ -71,7 +71,7 @@ content_hash: sha256:8b65628622844d2d235ca3b4d0007ee80d33d392bb10c2422c0fcb6066b
    ```
 2. KeyboardController.ets文件。KeyboardController中除创建输入法窗口，设置输入法事件监听，实现文本插入、删除之外，还可以使用Panel对象的[getSystemPanelCurrentInsets](../harmonyos-references/js-apis-inputmethodengine.md#getsystempanelcurrentinsets21)获取输入法键盘与系统面板的偏移区域，输入法系统面板在不同设备上存在差异，当设备有系统面板时，输入法软键盘相对系统面板的偏移区域如图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/ITv3sWU_Rv6UApSc-eFyTQ/zh-cn_image_0000002805985676.png?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF6DCF39025DE2E3C61C970039C8FC7607643788FC0E69E6FC94A945F663EA71)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Hs2G4o86T9euMSYE-DJFOQ/zh-cn_image_0000002838524049.png?HW-CC-KV=V1&HW-CC-Date=20261218T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CFC2BD06E3BC526EB5EC42848BE83B8D0B2E9A46DB4FC14A9A35C72B042B03F)
 
    ```typescript
    // 定义输入法的两个子类型
@@ -365,7 +365,7 @@ content_hash: sha256:8b65628622844d2d235ca3b4d0007ee80d33d392bb10c2422c0fcb6066b
          this.inputHandle.addLog(`keyCode KeyUp is intercepted: ${keyCode}`);
        }
 
-       // For KEYCODE_DEL/KEYCODE_FORWARD_DEL, processed in OnKeyDown, so just intercept it
+       // 对于KEYCODE_DEL/KEYCODE_FORWARD_DEL，已在OnKeyDown中处理，这里直接拦截
        if (keyCode === 2055 || keyCode === 2071 || (keyCode >= 2012 && keyCode <= 2016)) {
          this.inputHandle.addLog(`special code: ${keyCode}`);
          return true;
@@ -954,4 +954,4 @@ content_hash: sha256:8b65628622844d2d235ca3b4d0007ee80d33d392bb10c2422c0fcb6066b
 
 ## 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Qq6nB7PiSZ6WER-r3IFkrQ/zh-cn_image_0000002834465359.png?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9514E1A5B1D2FC4946EAEF03CC2A7A972DB11DB581E9F020EBA84D108B30511)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/-yN_0YBiS-2jhzFkw0Wq9Q/zh-cn_image_0000002810524148.png?HW-CC-KV=V1&HW-CC-Date=20261218T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF3FCCECBBF56662B0F6C0B6BF1D5F3E33BE73212ADE552C969B22EEFEA23006)

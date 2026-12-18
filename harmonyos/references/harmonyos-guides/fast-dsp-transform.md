@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-dsp-tran
 title: 使用DSP进行FFT变换
 breadcrumb: 指南 > 系统 > 基础功能 > FAST Kit（算法加速服务） > 数字信号处理 > 使用DSP进行FFT变换
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:56+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:b67f81dcd07ccc30552ab2f3a8393dfb90f9096552ccd010e4c0ce1e06abe2de
+scraped_at: 2026-12-19T07:27:55+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:352ce7e307ce2fa920fb0926869f70a916f6c53a2b041743abf21ec7f13a5c6d
 ---
 
 从API版本26.0.0开始，新增支持快速傅里叶变换（Fast Fourier Transform，FFT）及其逆变换（Inverse Fast Fourier Transform，IFFT）功能。
@@ -31,23 +31,23 @@ FFT与IFFT变换适用于以下典型场景：
 
 | 名称 | 描述 |
 | --- | --- |
-| [FAST\_ErrorCode](../harmonyos-references/fast-kit-fast.md#fast_errorcode-1) [HMS\_FAST\_FFT\_CreateConfig](../harmonyos-references/fast-kit-fast.md#hms_fast_fft_createconfig) (FAST\_FFTConfig\*\* config, uint32\_t log2n) | 创建单精度FFT配置（log2n为FFT点数对应的以2为底的对数值，必须满足0<log2n<=[FAST\_MAX\_FFT\_LOG2N](../harmonyos-references/fast-kit-fast.md#fast_max_fft_log2n)，即1到16）。 |
-| [FAST\_ErrorCode](../harmonyos-references/fast-kit-fast.md#fast_errorcode-1) [HMS\_FAST\_FFT\_CreateConfigD](../harmonyos-references/fast-kit-fast.md#hms_fast_fft_createconfigd) (FAST\_FFTConfig\*\* config, uint32\_t log2n) | 创建双精度FFT配置（log2n为FFT点数对应的以2为底的对数值，必须满足0<log2n<=[FAST\_MAX\_FFT\_LOG2N](../harmonyos-references/fast-kit-fast.md#fast_max_fft_log2n)，即1到16）。 |
+| [FAST\_ErrorCode](../harmonyos-references/fast-kit-fast.md#fast_errorcode-1) [HMS\_FAST\_FFT\_CreateConfig](../harmonyos-references/fast-kit-fast.md#hms_fast_fft_createconfig) (FAST\_FFTConfig\*\* config, const uint32\_t log2n) | 创建单精度FFT配置（log2n为FFT点数对应的以2为底的对数值，必须满足0<log2n<=[FAST\_MAX\_FFT\_LOG2N](../harmonyos-references/fast-kit-fast.md#fast_max_fft_log2n)，即1到16）。 |
+| [FAST\_ErrorCode](../harmonyos-references/fast-kit-fast.md#fast_errorcode-1) [HMS\_FAST\_FFT\_CreateConfigD](../harmonyos-references/fast-kit-fast.md#hms_fast_fft_createconfigd) (FAST\_FFTConfig\*\* config, const uint32\_t log2n) | 创建双精度FFT配置（log2n为FFT点数对应的以2为底的对数值，必须满足0<log2n<=[FAST\_MAX\_FFT\_LOG2N](../harmonyos-references/fast-kit-fast.md#fast_max_fft_log2n)，即1到16）。 |
 | void [HMS\_FAST\_FFT\_DestroyConfig](../harmonyos-references/fast-kit-fast.md#hms_fast_fft_destroyconfig) (FAST\_FFTConfig\* config) | 销毁FFT配置并释放资源。 |
 
 ### 正向变换
 
 | 名称 | 描述 |
 | --- | --- |
-| [FAST\_ErrorCode](../harmonyos-references/fast-kit-fast.md#fast_errorcode-1) [HMS\_FAST\_FFT\_ForwardTransform](../harmonyos-references/fast-kit-fast.md#hms_fast_fft_forwardtransform) (FAST\_FFTConfig\* config, uint32\_t length, const float input[], float outputRe[], float outputIm[]) | 计算单精度实数时域信号的DFT。 |
-| [FAST\_ErrorCode](../harmonyos-references/fast-kit-fast.md#fast_errorcode-1) [HMS\_FAST\_FFT\_ForwardTransformD](../harmonyos-references/fast-kit-fast.md#hms_fast_fft_forwardtransformd) (FAST\_FFTConfig\* config, uint32\_t length, const double input[], double outputRe[], double outputIm[]) | 计算双精度实数时域信号的DFT。 |
+| [FAST\_ErrorCode](../harmonyos-references/fast-kit-fast.md#fast_errorcode-1) [HMS\_FAST\_FFT\_ForwardTransform](../harmonyos-references/fast-kit-fast.md#hms_fast_fft_forwardtransform) (FAST\_FFTConfig\* config, const uint32\_t length, const float input[], float outputRe[], float outputIm[]) | 计算单精度实数时域信号的DFT。 |
+| [FAST\_ErrorCode](../harmonyos-references/fast-kit-fast.md#fast_errorcode-1) [HMS\_FAST\_FFT\_ForwardTransformD](../harmonyos-references/fast-kit-fast.md#hms_fast_fft_forwardtransformd) (FAST\_FFTConfig\* config, const uint32\_t length, const double input[], double outputRe[], double outputIm[]) | 计算双精度实数时域信号的DFT。 |
 
 ### 逆向变换
 
 | 名称 | 描述 |
 | --- | --- |
-| [FAST\_ErrorCode](../harmonyos-references/fast-kit-fast.md#fast_errorcode-1) [HMS\_FAST\_FFT\_InverseTransform](../harmonyos-references/fast-kit-fast.md#hms_fast_fft_inversetransform) (FAST\_FFTConfig\* config, uint32\_t length, const float inputRe[], const float inputIm[], float output[]) | 计算单精度复数频域序列的逆DFT。 |
-| [FAST\_ErrorCode](../harmonyos-references/fast-kit-fast.md#fast_errorcode-1) [HMS\_FAST\_FFT\_InverseTransformD](../harmonyos-references/fast-kit-fast.md#hms_fast_fft_inversetransformd) (FAST\_FFTConfig\* config, uint32\_t length, const double inputRe[], const double inputIm[], double output[]) | 计算双精度复数频域序列的逆DFT。 |
+| [FAST\_ErrorCode](../harmonyos-references/fast-kit-fast.md#fast_errorcode-1) [HMS\_FAST\_FFT\_InverseTransform](../harmonyos-references/fast-kit-fast.md#hms_fast_fft_inversetransform) (FAST\_FFTConfig\* config, const uint32\_t length, const float inputRe[], const float inputIm[], float output[]) | 计算单精度复数频域序列的逆DFT。 |
+| [FAST\_ErrorCode](../harmonyos-references/fast-kit-fast.md#fast_errorcode-1) [HMS\_FAST\_FFT\_InverseTransformD](../harmonyos-references/fast-kit-fast.md#hms_fast_fft_inversetransformd) (FAST\_FFTConfig\* config, const uint32\_t length, const double inputRe[], const double inputIm[], double output[]) | 计算双精度复数频域序列的逆DFT。 |
 
 ## 开发步骤
 

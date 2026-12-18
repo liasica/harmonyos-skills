@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-push
 title: pushCommon（推送服务公共信息）
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > ArkTS API > pushCommon（推送服务公共信息）
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:11+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:e492927cc30ba29d10ec3ad76e281b2cc5cf045f2906f869f7f46f248bf7a86e
+scraped_at: 2026-12-19T07:35:01+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:517f2090ed1fedf68304c3185eb29ff5c9d5fd261ad85e928ac5b0e7d4aeef06
 ---
 
 本模块定义推送服务相关公共接口与枚举，为账号绑定、消息接收、通知内容替换等核心能力提供支撑。
@@ -78,6 +78,7 @@ PushPayload是推送服务向应用传递数据的核心接口，开发者可以
 
   ```json5
   {
+      "callId": "18273**",
       "data": "extraData", // 详情参考VoIPCallPayload.extraData
       "header": {
           "token": "MA**"

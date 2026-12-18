@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/preview-intro
 title: Preview Kit简介
 breadcrumb: 指南 > 应用服务 > Preview Kit（文件预览服务） > Preview Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:19+08:00
+scraped_at: 2026-12-19T07:28:48+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:5745dd68c42ddd606989efdfc744f816562603c4bb77e777ac707b4a40e47236
+content_hash: sha256:8a3886aa5c3b12f1d1895ad35214daa5a6f6b2635db7bb48eb33f3e0f01de629
 ---
 
 Preview Kit（文件预览服务）为应用提供便捷的文件快速预览和文件打开加速能力。
@@ -74,7 +74,7 @@ Preview Kit支持图片、视频、音频、文本、html进行查看，表中�
 
 ## 文件预览基本概念
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/E_A5Q_WmS3WYR052qeMkDA/zh-cn_image_0000002806146558.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF253A95D915E7DE47EAB684EC367918FFA1BB09B2D3183CADBC1CD5DA39A58A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/XGwaAitYRASGW-FteZFC6A/zh-cn_image_0000002838485025.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=84A31A83843DA3EF6AC508CEF9AE5988991AB717F3B56E051EB77B8A94533E68)
 
 * 模态窗：和父窗口绑定，模态窗存在时父窗口不可移动，不可操作，模态窗永远置于父窗口前面。
 * 应用窗：应用窗口，可以通过AMS启动。

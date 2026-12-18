@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: AttributeUpdater
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > arkui > AttributeUpdater
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:48+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:7d0897aedd823eeb5a686d78afd3a972e2009d5a080dafc1e38eef7737a9c62d
+scraped_at: 2026-12-19T07:30:30+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:e989663c084c91ae644169c21507f033f3522d064678b74024c599c1f9a09fb3
 ---
 
 将属性直接设置给组件，无需标记为状态变量即可直接触发UI更新。适用于需要在不定义状态变量的情况下动态更新组件属性的场景，如动态修改组件构造参数、避免为一次性属性更新定义状态变量等。
@@ -14,28 +14,19 @@ content_hash: sha256:7d0897aedd823eeb5a686d78afd3a972e2009d5a080dafc1e38eef7737a
 
 * 从API version 12开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
 * 本模块接口仅可在Stage模型下使用。
+* 当与属性方法同时设置，或在AttributeUpdater中实现applyNormalAttribute等方法时，AttributeUpdater会与状态管理更新机制同时生效，易出现混淆。因此，不建议在同一组件上同时使用属性方法（状态管理机制）和AttributeUpdater属性直通更新两种方式设置相同属性。
+* 当与属性方法同时设置时，属性生效的原则为：后设置的生效。若先进行属性直通更新，后通过状态管理机制更新属性方法，则后更新的属性方法生效；若先通过状态管理机制更新属性方法，后进行属性直通更新，则属性直通更新生效。
+* 一个AttributeUpdater对象只能同时关联一个组件，否则将出现设置的属性只在一个组件上生效的现象。
+* 开发者需要自行保障AttributeUpdater中T和C的类型匹配。比如T为ImageAttribute，C要对应为ImageInterface，否则可能导致使用updateConstructorParams时功能异常。
+* updateConstructorParams当前只支持Button、Image、Text、Span、SymbolSpan和ImageSpan组件。
+* AttributeUpdater不支持深浅色切换等状态管理相关的操作。
+* 在[UI上下文不明确](../harmonyos-guides/arkts-global-interface.md#ui上下文不明确)的场景中调用[AttributeUpdater](js-apis-arkui-attributeupdater.md#attributeupdatert-c--initializert)对象的接口时，建议使用[UIContext](arkts-apis-uicontext-uicontext.md)的[runScopedTask](arkts-apis-uicontext-uicontext.md#runscopedtask)接口明确UI上下文，参考[执行绑定UI实例的闭包](../harmonyos-guides/arkts-global-interface.md#执行绑定ui实例的闭包)示例。
 
 ## 导入模块
 
 ```ts
 import { AttributeUpdater } from '@kit.ArkUI';
 ```
-
-**说明** 
-
-1. 当与属性方法同时设置，或在AttributeUpdater中实现applyNormalAttribute等方法时，AttributeUpdater会与状态管理更新机制同时生效，易出现混淆。因此，不建议在同一组件上同时使用属性方法（状态管理机制）和AttributeUpdater属性直通更新两种方式设置相同属性。
-2. 当与属性方法同时设置时，属性生效的原则为：后设置的生效。
-
-   若先进行属性直通更新，后通过状态管理机制更新属性方法，则后更新的属性方法生效；
-
-   若先通过状态管理机制更新属性方法，后进行属性直通更新，则属性直通更新生效。
-3. 一个AttributeUpdater对象只能同时关联一个组件，否则将出现设置的属性只在一个组件上生效的现象。
-4. 开发者需要自行保障AttributeUpdater中T和C的类型匹配。比如T为ImageAttribute，C要对应为ImageInterface，否则可能导致
-
-   使用updateConstructorParams时功能异常。
-5. updateConstructorParams当前只支持Button、Image、Text、Span、SymbolSpan和ImageSpan组件。
-6. AttributeUpdater不支持深浅色切换等状态管理相关的操作。
-7. 在[UI上下文不明确](../harmonyos-guides/arkts-global-interface.md#ui上下文不明确)的场景中调用[AttributeUpdater](js-apis-arkui-attributeupdater.md#attributeupdatert-c--initializert)对象的接口时，建议使用[UIContext](arkts-apis-uicontext-uicontext.md)的[runScopedTask](arkts-apis-uicontext-uicontext.md#runscopedtask)接口明确UI上下文，参考[执行绑定UI实例的闭包](../harmonyos-guides/arkts-global-interface.md#执行绑定ui实例的闭包)示例。
 
 ## Initializer<T>
 
@@ -148,7 +139,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/2dn9FQf4RtiKh34sTuG4xg/zh-cn_image_0000002805987064.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145947Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D3E3738AF50D591659BDA522CCBF74812FE62DE282754E07648BBA2456A66DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/d1yICFZrQGu7r8npBOG_Pg/zh-cn_image_0000002838525427.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233029Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CA37A2173AA08623EC4487DD290AECA33490BB8A8DA08F66CAC036FC212ED3E)
 
 ### attribute
 
@@ -203,7 +194,7 @@ struct UpdaterDemo2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/79lzOQD4QVqA0zH2bRbgrQ/zh-cn_image_0000002834466749.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145947Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1EB96597C2A0503843293F62B4CFBDC288BD65E2C3A78582C4E24463EA57B8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/E7yV5KcvRL6YtMeVqo6EOw/zh-cn_image_0000002810525524.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233029Z&HW-CC-Expire=31536000000&HW-CC-Sign=63FE35E9E35968726822FEBBFB8CA85618FC40D27BAB3A91F912D3A9BB0CAC03)
 
 ### 属性
 
@@ -252,7 +243,7 @@ struct AttributeDemo3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/1Z7nZE4KTsWhTp7IbtNFmw/zh-cn_image_0000002806146994.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145947Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D374DA3AC55D987204022A6A4F704980EAFFCA4BA01E4E314F9FFC1AD2207D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/12H9KdMdQq2tbYBKfFoafg/zh-cn_image_0000002838485457.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233029Z&HW-CC-Expire=31536000000&HW-CC-Sign=887EE3110102ADD147822B7A3FDC9E190B1A977A462E81978688611CAA381338)
 
 ### onComponentChanged
 
@@ -319,4 +310,4 @@ struct UpdaterDemo4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/kunFbiaxR7SS4bJT6oHczg/zh-cn_image_0000002834386757.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145947Z&HW-CC-Expire=31536000000&HW-CC-Sign=7192E522FDAF93D4B38979F7D1ABD3E0C11BDD5A88D8956EB9281D2515D665D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/Fe9ZNF4XTKGMEXX-ThbS_w/zh-cn_image_0000002810365530.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233029Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF87B96B1FF3D155CBDD2BEC0A98EF089F2B1B48A2341D5AAD8AC035F9755873)

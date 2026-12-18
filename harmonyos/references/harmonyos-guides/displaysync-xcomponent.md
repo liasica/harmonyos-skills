@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/displaysync-x
 title: 请求自绘制内容绘制帧率
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 使用可变帧率能力定制不同内容的绘制帧率 > 请求自绘制内容绘制帧率
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:12+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f48cd76849d1a56956671ffc80e1908dfec9d6d8613f35a8c81679beeb699d62
+scraped_at: 2026-12-19T07:28:22+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:73b797bbb4ca74424a4ab45d54d3eb64c348cf04cd1d80da724f29bfa01f2c40
 ---
 
 对于基于[XComponent](napi-xcomponent-guidelines.md)进行Native开发的业务，可以请求独立的绘制帧率进行内容开发，如游戏、自绘制UI框架对接等场景。
@@ -169,7 +169,7 @@ content_hash: sha256:f48cd76849d1a56956671ffc80e1908dfec9d6d8613f35a8c81679beeb6
            // ...
    }
    ```
-5. TS层注册和取消注册每帧回调。
+5. ArkTS层注册和取消注册每帧回调。
 
    ```typescript
    Row() {

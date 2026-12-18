@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-convenien
 title: 多设备便捷生活界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备便捷生活界面
 category: best-practices
-scraped_at: 2026-10-16T07:06:41+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:b3322026ac37aa7747e3bf16f6187359820f7eaea8e8b99601866dc8ba18a072
+scraped_at: 2026-12-19T07:35:28+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:9b1599b2d99c10f23033fa28afe94c45a73ccc582e187e7f0959ad90371cf418
 ---
 
 ## 概述
@@ -15,16 +15,15 @@ content_hash: sha256:b3322026ac37aa7747e3bf16f6187359820f7eaea8e8b99601866dc8ba1
 便捷生活类应用对垂类内的核心功能进行了独特设计，以展示更多商品选择：
 
 * 店铺页，多端适配不同形态的弹窗用以进行商品规格的选择，贴合用户交互习惯。
-
 * 商品详情页，使用滑动伸缩方式展示商品图，突出商品样式，解决多端大图展示问题。
 * 图文详情页，以多种形式实现“一多”布局并加入图片放大和沉浸式浏览的交互设计，让用户有更好的浏览体验。
 * 视频详情页，模糊显示直播背景，统一页面主题，实现沉浸式观看。
 
 当前系统的产品形态包括手机、折叠屏、平板。下文将围绕这些产品形态，从UX设计、架构设计、页面开发三个角度，给出符合“一多”应用的参考样例，介绍“一多”便捷生活应用的最佳实践。
 
-* [UX设计](multi-convenient-life.md#section389361912304)章节介绍便捷生活应用的交互逻辑和设计要点，开发者可直接应用。
-* [架构设计](multi-convenient-life.md#section161011524314)章节建议“一多”应用采用结构清晰的三层目录。
-* [页面开发](multi-convenient-life.md#section380651612378)章节将页面划分为不同区域，按开发顺序介绍如何使用自适应布局和响应式布局实现不同的UI效果。
+* [UX设计](multi-convenient-life.md#ux设计)章节介绍便捷生活应用的交互逻辑和设计要点，开发者可直接应用。
+* [架构设计](multi-convenient-life.md#架构设计)章节建议“一多”应用采用结构清晰的三层目录。
+* [页面开发](multi-convenient-life.md#页面开发)章节将页面划分为不同区域，按开发顺序介绍如何使用自适应布局和响应式布局实现不同的UI效果。
 
 **说明** 
 
@@ -60,11 +59,11 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
   | 编号 | 简介 | 实现方案 |
   | --- | --- | --- |
-  | 1 | 顶部功能区 | 使用[拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，在lg断点采用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域。 |
+  | 1 | 顶部功能区 | 使用[拉伸能力](../doccenter-multi-device/bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，在lg断点采用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域。 |
   | 2 | 菜单列表 | 使用[Grid](../harmonyos-references/ts-container-grid.md)组件，借助栅格组件能力监听断点变化改变列数，设置aspectRatio属性实现缩放能力。 |
   | 3 | 秒杀列表 | [List](../harmonyos-references/ts-container-list.md)组件实现延伸能力。 |
   | 4 | 商品列表 | 使用[WaterFlow](../harmonyos-references/ts-container-waterflow.md)容器，实现一列到多列的切换。在sm断点下依赖断点控制设置WaterFlow的columnsTemplate属性为2，在md断点下设置columnsTemplate为3，在lg断点下设置columnsTemplate为4。 |
-  | 5 | 菜单导航栏 | 借助[栅格](bpta-multi-device-responsive-layout.md#section1061332817545)监听断点变化改变位置。 |
+  | 5 | 菜单导航栏 | 借助[栅格](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#section1061332817545)监听断点变化改变位置。 |
 
 **美食列表**
 
@@ -80,13 +79,13 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
   | 编号 | 简介 | 实现方案 |
   | --- | --- | --- |
-  | 1 | 顶部功能区 | 使用[拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，在lg断点采用[Blank](../harmonyos-references/ts-basic-components-blank.md)填充中间空白区域。 |
+  | 1 | 顶部功能区 | 使用[拉伸能力](../doccenter-multi-device/bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，在lg断点采用[Blank](../harmonyos-references/ts-basic-components-blank.md)填充中间空白区域。 |
   | 2 | 菜单列表 | [List](../harmonyos-references/ts-container-list.md)组件实现延伸能力。 |
-  | 3 | 美食列表 | 响应式布局的[栅格](bpta-multi-device-responsive-layout.md#section1061332817545)布局，设置aspectRatio属性实现缩放能力。 |
+  | 3 | 美食列表 | 响应式布局的[栅格](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#section1061332817545)布局，设置aspectRatio属性实现缩放能力。 |
 
 **店铺页**
 
-店铺页展示店铺信息和所有商品，侧边栏支持快速切换。用户可以选择商品规格，弹窗以不同形态显示，贴合操作习惯。观察店铺页在不同设备上的UX设计图，可以进行如下设计：
+店铺页展示店铺信息和所有商品，侧边栏支持快速切换。用户可以选择商品规格，弹窗以不同形态显示，贴合操作习惯。观察店铺页在不同设备上的 UX 设计图，可以进行如下设计：
 
 * 将店铺页划分为4个区域，效果图如下：
 
@@ -102,7 +101,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
   | --- | --- | --- |
   | 1 | 店铺信息展示区 | 在父元素上使用[Flex](../harmonyos-references/ts-container-flex.md)组件实现挪移布局和visibility属性实现样式切换。 |
   | 2 | 菜单列表 | 使用[Tabs](../harmonyos-references/ts-container-tabs.md)组件嵌套[Scroll](../harmonyos-references/ts-container-scroll.md)组件实现顶部页签嵌套列表。 |
-  | 3 | 购物车 | 使用[拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，在lg断点采用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域。 |
+  | 3 | 购物车 | 使用[拉伸能力](../doccenter-multi-device/bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，在lg断点采用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域。 |
   | 4 | 选规格弹窗 | 使用[bindSheet](../harmonyos-references/ts-universal-attributes-sheet-transition.md#bindsheet)属性和[PopUp](../harmonyos-references/ts-universal-attributes-popup.md)属性实现不同设备上的弹窗显示。 |
 * 店铺信息展示区
 
@@ -141,7 +140,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
   }
   ```
 
-  ```screen
+  ```typescript
   Row() {
     Column() {
       // ...
@@ -160,7 +159,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
   在sm和md时使用bindSheet（半模态转场）组件实现。在lg规格屏幕使用PopUp实现跟手弹窗。
 
-  ```screen
+  ```typescript
   Text($r('app.string.select_specification'))
   // ...
     .onClick(() => {
@@ -208,8 +207,8 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
   | 编号 | 简介 | 实现方案 |
   | --- | --- | --- |
   | 1 | 商品信息展示区 | 绑定onScrollFrameBegin()监听滑动，改变图片高度，实现上下滑动查看缩略图的交互效果。 |
-  | 2 | 商品信息区 | [Column](../harmonyos-references/ts-container-column.md)组件实现，内部使用[拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，同时采用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域。 |
-  | 3 | 购物车 | 使用[拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，同时采用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域。 |
+  | 2 | 商品信息区 | [Column](../harmonyos-references/ts-container-column.md)组件实现，内部使用[拉伸能力](../doccenter-multi-device/bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，同时采用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域。 |
+  | 3 | 购物车 | 使用[拉伸能力](../doccenter-multi-device/bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，同时采用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域。 |
 * 效果图-交互动画（上下滑动查看完整缩略图）
 
   绑定onScrollFrameBegin()监听滑动，以改变图片高度：
@@ -295,7 +294,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
   | 编号 | 简介 | 实现方案 |
   | --- | --- | --- |
-  | 1 | 顶部功能区 | 使用[拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，同时采用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域。 |
+  | 1 | 顶部功能区 | 使用[拉伸能力](../doccenter-multi-device/bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，同时采用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域。 |
   | 2 | 即将上映 | [List](../harmonyos-references/ts-container-list.md)组件实现延伸能力，通过listDirection调整方向。 |
   | 3 | 正在热映 | 使用[WaterFlow](../harmonyos-references/ts-container-waterflow.md)容器，实现一列到多列的切换。在sm断点下依赖断点控制设置WaterFlow的columnsTemplate属性为1，在md断点下设置columnsTemplate为2，在lg断点下设置columnsTemplate为3。 |
 
@@ -313,9 +312,9 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
   | 编号 | 简介 | 实现方案 |
   | --- | --- | --- |
-  | 1 | 顶部功能区 | 使用[拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸。 |
+  | 1 | 顶部功能区 | 使用[拉伸能力](../doccenter-multi-device/bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸。 |
   | 2 | 电影信息 | 利用响应式布局的栅格布局，使用[Grid](../harmonyos-references/ts-container-grid.md)组件实现挪移布局，设置aspectRatio属性实现缩放能力。 |
-  | 3 | 电影详情区 | 使用tabs嵌套column，不同模块标题使用[拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，同时采用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域。同多设备长视频界面搜索发现，内容使用[List](../harmonyos-references/ts-container-list.md)组件实现延伸能力。 |
+  | 3 | 电影详情区 | 使用tabs嵌套column，不同模块标题使用[拉伸能力](../doccenter-multi-device/bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，同时采用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域。同多设备长视频界面 搜索发现，内容使用[List](../harmonyos-references/ts-container-list.md)组件实现延伸能力。 |
 
 **选影院页**
 
@@ -331,7 +330,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
   | 编号 | 简介 | 实现方案 |
   | --- | --- | --- |
-  | 1 | 顶部功能区 | 使用[拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸。 |
+  | 1 | 顶部功能区 | 使用[拉伸能力](../doccenter-multi-device/bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸。 |
   | 2 | 电影海报 | [Swiper](../harmonyos-references/ts-container-swiper.md)组件，指定displayCount属性实现占比能力，设置aspectRatio属性实现缩放能力。 |
   | 3 | 电影列表 | 使用[Tabs](../harmonyos-references/ts-container-tabs.md)组件+[List](../harmonyos-references/ts-container-list.md)组件，实现重复布局。 |
 
@@ -349,7 +348,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
   | 编号 | 简介 | 实现方案 |
   | --- | --- | --- |
-  | 1 | 顶部功能区 | 使用[拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，同时采用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域。 |
+  | 1 | 顶部功能区 | 使用[拉伸能力](../doccenter-multi-device/bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，同时采用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域。 |
   | 2 | 推荐展示区 | 使用[WaterFlow](../harmonyos-references/ts-container-waterflow.md)容器，实现一列到多列的切换。在sm断点下依赖断点控制设置WaterFlow的columnsTemplate属性为2，在md断点下设置columnsTemplate为3，在lg断点下设置columnsTemplate为4。 |
   | 3 | 菜单导航栏 | 通过监听断点的变化来调整菜单导航栏的位置。 |
 
@@ -369,7 +368,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
     | 编号 | 简介 | 实现方案 |
     | --- | --- | --- |
-    | 1 | 顶部功能区 | 使用[拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，同时采用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域。 |
+    | 1 | 顶部功能区 | 使用[拉伸能力](../doccenter-multi-device/bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，同时采用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域。 |
     | 2 | 关注列表 | [List](../harmonyos-references/ts-container-list.md)组件实现延伸能力。 |
     | 3 | 关注详情 | 使用[List](../harmonyos-references/ts-container-list.md)组件实现重复布局。 |
     | 4 | 菜单导航栏 | 通过监听断点的变化来调整菜单导航栏的位置。 |
@@ -413,7 +412,6 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
   | 1 | 直播区 | 使用[Stack](../harmonyos-references/ts-container-stack.md)容器组件实现Video组件和Text组件、Image组件的堆叠效果，其中Video组件使用.align(Alignment.Center)实现居中，背景模糊效果参考下方代码。 |
   | 2 | 评论区 | 使用[List](../harmonyos-references/ts-container-list.md)组件实现重复布局。 |
   | 3 | 评论输入区域 | 使用[TextInput](../harmonyos-references/ts-basic-components-textinput.md)组件实现。 |
-
 * 直播区-背景模糊效果
 
   ```typescript
@@ -452,10 +450,10 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
   | 编号 | 简介 | 实现方案 |
   | --- | --- | --- |
-  | 1 | 顶部功能区 | 使用[拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，同时采用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域。 |
+  | 1 | 顶部功能区 | 使用[拉伸能力](../doccenter-multi-device/bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸，同时采用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域。 |
   | 2 | 图片展示区 | [Swiper](../harmonyos-references/ts-container-swiper.md)组件，设置aspectRatio属性实现缩放能力。 |
   | 3 | 文章详情 | 使用column组件展示文章详情。 |
-  | 4 | 底部功能区 | 使用[拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸。 |
+  | 4 | 底部功能区 | 使用[拉伸能力](../doccenter-multi-device/bpta-multi-device-adaptive-layout.md#拉伸能力)结合断点控制元素尺寸。 |
   | 5 | 评论区 | 使用TextInput组件实现。 |
   | 6 | 商品详情 | 使用column组件，设置aspectRatio属性实现缩放能力。 |
   | 7 | 个人主页 | 使用[List](../harmonyos-references/ts-container-list.md)组件实现重复布局。 |

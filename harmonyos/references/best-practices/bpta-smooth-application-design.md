@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smooth-app
 title: 性能体验设计
 breadcrumb: 最佳实践 > 性能 > 性能体验设计
 category: best-practices
-scraped_at: 2026-12-16T17:15:21+08:00
+scraped_at: 2026-12-19T07:35:32+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:b87dafbf4e8db0425db4852c4457ce5c04c635ed93f23444c59e9112e179cbd4
+content_hash: sha256:5e00544960bfabc627738a7ee4f4eedd337f42e1670f76abb534d15c40fff52a
 ---
 
 ## 概述
@@ -32,7 +32,7 @@ content_hash: sha256:b87dafbf4e8db0425db4852c4457ce5c04c635ed93f23444c59e9112e17
 
 **图1** 感知流畅性示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/zu9Hed5AQFm8YnZIiaWuMQ/zh-cn_image_0000002835662325.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=883674D0D2DF4E34211CEF93BA83CA2230CDEE8B3A29D045C684B416A84B2766)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/lpAWx_xcSdidBFtYwgnkRQ/zh-cn_image_0000002810551960.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCB907C72CA3284F3F4BFD16CB5658E77D36C524CFC77AE0F6ABBA30A51E2F28)
 
 ## 用户体验设计
 
@@ -85,7 +85,7 @@ content_hash: sha256:b87dafbf4e8db0425db4852c4457ce5c04c635ed93f23444c59e9112e17
 
 **图2** 应用启动优化前后对比图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/cPdhZyqrQxGfMAgmLYJUVw/zh-cn_image_0000002835942325.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFEF7F354775A162922599F9EFDACFF6210B24AC54161C4D8112877DDBEBBD11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/A8YAn3yBRAqceElnPs6R9g/zh-cn_image_0000002838671897.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=818C64E6E15B10EFBB0F47B5A9C9A0219245DEF43355C78A6F45769284D7E99E)
 
 ## 交互流畅体验设计
 
@@ -209,7 +209,7 @@ content_hash: sha256:b87dafbf4e8db0425db4852c4457ce5c04c635ed93f23444c59e9112e17
 
 **图3** 最大连续丢帧数优化前后对比图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/kEpkTvxpS4eOdu_4xIGt6A/zh-cn_image_0000002807502334.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CBD05B3B15F595F0B0850197D625EAC62785E031C9F079846BCE13541F6F707)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/xPPUF1vDTyqmsPSo0eP_7g/zh-cn_image_0000002838671895.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=34F411958B833115240FA585E859046AA44F6FCFF30792397442BC1EFD6D0644)
 
 ## 总结
 

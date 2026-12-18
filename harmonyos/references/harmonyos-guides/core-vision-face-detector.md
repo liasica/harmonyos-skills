@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/core-vision-f
 title: 人脸检测
 breadcrumb: 指南 > AI > Core Vision Kit（基础视觉服务） > 人脸检测
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:28+08:00
+scraped_at: 2026-12-19T07:28:59+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:e6fa41baed4f86dcf48b80bc832b726d418d7c2d35d5a4d5e7d729d51cc5d1a6
+content_hash: sha256:852814e1d84d89ecae75d2cca3d4b2ea07b1ff1e1e90e86590bbe0f341b0e260
 ---
 
 ## 适用场景
@@ -14,13 +14,13 @@ content_hash: sha256:e6fa41baed4f86dcf48b80bc832b726d418d7c2d35d5a4d5e7d729d51cc
 
 效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/lziV5O_rTC-4JqGxsjhOtQ/zh-cn_image_0000002834466517.png?HW-CC-KV=V1&HW-CC-Date=20261215T145828Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBDAEFE93F6DC5C51724325E56EFE51D3A322CD613B10E05A1C8CDB276567C5A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/cKOmHcJoQkeHjJJ3KDnQTA/zh-cn_image_0000002810525298.png?HW-CC-KV=V1&HW-CC-Date=20261218T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=30F388F153F6A0FDFBDA1969616110985C79BB44B1E0C98F50E58F5F0CF07863)
 
 ## 世界坐标系
 
 以下方图片指示坐标系辅助表示人脸朝向。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/CvgkIO6KRFOaGIVKlJ_X2g/zh-cn_image_0000002806146766.png?HW-CC-KV=V1&HW-CC-Date=20261215T145828Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D886330BC3D7EC978B9054B5C167DDCF82A348F01D81D638F4D80456F41C59E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/crQCO3dpRE28vJdSy4FD9A/zh-cn_image_0000002838485231.png?HW-CC-KV=V1&HW-CC-Date=20261218T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B789E3CABA59E091E8729452ED8B949CEDC94A02361486953B8D5FB88224371)
 
 ## 开发步骤
 

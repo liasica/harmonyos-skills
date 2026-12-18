@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: CounterV2
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > CounterV2
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:19+08:00
+scraped_at: 2026-12-19T07:31:05+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:b2852fc014c8688dc1135e8de1adbebdb3b5dd0923fa67d96489750d972466ba
+content_hash: sha256:35bbcdfb11641ecdce17813047de4faca9dce02af15564537300746d66168b48
 ---
 
 CounterV2组件用于精确调节数值，包含列表型、紧凑型、数值内联型和日期内联型四种类型，适用于购物车数量调节、日期选择等场景。
@@ -316,7 +316,7 @@ struct ListCounterExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/0OHzWv3nRRSUXIZrbpLEsw/zh-cn_image_0000002834387507.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150018Z&HW-CC-Expire=31536000000&HW-CC-Sign=20D1B7B2F525A2597CBAFC7B7BD46E4C9ED1BECEB8210056F04BCCED1AB23596)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/MocWgPmNR4OgFS4yYAQ0rg/zh-cn_image_0000002810366280.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233104Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E57B11EF19D11F2922A44A3DF8F10FA937B30F7B89333E9732F169F19C908F2)
 
 ### 示例2（紧凑型CounterV2）
 
@@ -350,7 +350,7 @@ struct CompactCounterExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/SBNCy7u5TEGtM4r12HSjzw/zh-cn_image_0000002805987818.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150018Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B2A07A8922E4A95D8150BF0B9E49127010978924DF0C08FDA49348FBA7971BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/g_q7HFtxQBC_r2vW9US8Ww/zh-cn_image_0000002838526179.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233104Z&HW-CC-Expire=31536000000&HW-CC-Sign=A379E76F8917A6384FC9AF19E17273A93DC3BA65C26FC7EBCE098CD2D4C261B1)
 
 ### 示例3（数值内联型CounterV2）
 
@@ -387,7 +387,7 @@ struct NumberStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/fLdmL36GQVSmP-gDAf3ZzQ/zh-cn_image_0000002834467507.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150018Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2EBDC9AB846CDEB16ADC7F01DFB86ABA782A8DE709456CF509952E4AB19FAE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/gcaMZyYdQZaeOtUHH2JPMA/zh-cn_image_0000002810526276.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233104Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABA190C89E66A0AA498C166069D970AB228498377C4C0873F5CB513C0D389D41)
 
 ### 示例4（日期内联型CounterV2）
 
@@ -420,7 +420,7 @@ struct DateStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/2zQpylYQREaX1cdeojs-Tg/zh-cn_image_0000002806147754.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150018Z&HW-CC-Expire=31536000000&HW-CC-Sign=42019C0270CEAED567C9261E8B8DC3CB5588436182F387DF2B6586DB610A3F46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ecvigy36TUyN_n19K6DC6A/zh-cn_image_0000002838486209.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233104Z&HW-CC-Expire=31536000000&HW-CC-Sign=F879A2572F0643F7FB9A7C7134DC913B4EDACC7E8FF7F93EED65136A866F3F30)
 
 ### 示例5（镜像布局展示）
 
@@ -508,4 +508,4 @@ struct CounterPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/a4miAXtMSjqq85Wbjzx0Yg/zh-cn_image_0000002834387509.png?HW-CC-KV=V1&HW-CC-Date=20261215T150018Z&HW-CC-Expire=31536000000&HW-CC-Sign=98496FD3596AF3C89333DDF8D68A7942FC875720F96E3A6DB9E049EC0B153FE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/eaUpwFN3TJum908bTgsRCA/zh-cn_image_0000002810366282.png?HW-CC-KV=V1&HW-CC-Date=20261218T233104Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9BF7D7565B03E14BB66D41AB1D3CFBCA9822F2D3398F93A521C110454DAF2C7)

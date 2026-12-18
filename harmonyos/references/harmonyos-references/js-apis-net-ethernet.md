@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.net.ethernet (以太网连接管理)"
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > ArkTS API > @ohos.net.ethernet (以太网连接管理)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:03+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:3dc161ecf6746ce8b792fc77b9e3a5211f6d4f03baf618cfd9f48b2933513579
+scraped_at: 2026-12-19T07:32:31+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:32f9add597ebc7468455645a16bf5bdd31d7e5a2c7430d740334a3b84c9b3c27
 ---
 
 本模块提供以太网连接管理能力，包括有线网络能力、获取有线网络的IP地址等信息。
@@ -79,5 +79,5 @@ ethernet.getMacAddress().then((data: Array<ethernet.MacAddressInfo>) => {
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| iface | string | 否 | 否 | 以太网网卡名称，如"eth0"。可通过[getMacAddress](js-apis-net-ethernet.md#ethernetgetmacaddress14)获取。 |
+| iface | string | 否 | 否 | 以太网网卡名称，如"eth0"。可通过[getMacAddress()](js-apis-net-ethernet.md#ethernetgetmacaddress14)获取。 |
 | macAddress | string | 否 | 否 | 以太网网卡MAC地址信息，格式为"XX:XX:XX:XX:XX:XX"。 |

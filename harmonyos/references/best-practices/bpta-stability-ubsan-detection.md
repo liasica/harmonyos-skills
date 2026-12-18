@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 使用UBSan检测未定义行为
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 使用UBSan检测未定义行为
 category: best-practices
-scraped_at: 2026-12-16T17:15:26+08:00
+scraped_at: 2026-12-19T07:35:37+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:8ef5f9bfe79856d3d9d82a8f40e44012590ac8338a0ca60a81496a26ff65597c
+content_hash: sha256:3d44ce7138f0dc7e1837f4aed887e5f9e336a27d38760c4bb9a1f0804e39082f
 ---
 
 ## 原理概述
@@ -28,7 +28,7 @@ ASan、TSan、UBSan和HWASan不能同时开启，只能启用其中一个。
 
 点击**Run > Edit Configurations > Diagnostics**，勾选**UndefinedBehaviorSanitizer**开启检测。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/ieU5aayYSPGAdKC_Uksetg/zh-cn_image_0000002835662991.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D99B300B5F091D35CBC96F53B773976FF1EA938CFD73535D2C058166C5DFF28)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/lzcKnSmIQIGIMysW4wCPPA/zh-cn_image_0000002838551819.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=095920A9D1F7AE398CE15E7511407F0FC203EC269C31CFC19E4D9088A833B058)
 
 **流水线场景**
 
@@ -48,7 +48,7 @@ hvigorw [taskNames...] ohos-enable-ubsan=true  <options>
 "arguments": "-DOHOS_ENABLE_UBSAN=ON"
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/hiGN6QGuSjavtzsfV7gmwA/zh-cn_image_0000002835942993.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=6230C5696DAC1FF90E05C66B14C4748BA4D3C48FA87D1DEFB399103ADA335475)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/EnOCZHyITXGD_cr5rVvTYg/zh-cn_image_0000002810551900.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F5D02F67F83EE5C85A3A5535B8BCB37588BEF6BD8B3A433B719DAC5C27CB34B)
 
 **流水线场景**
 

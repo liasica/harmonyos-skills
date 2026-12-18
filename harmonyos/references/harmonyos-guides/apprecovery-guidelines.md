@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/apprecovery-g
 title: 应用恢复开发指导
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 错误管理及应用恢复 > 应用恢复开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:42+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:2eae3f858a5b503eb6e0b85954b2f1fbd7cbc89f00838fb8eaf62abee6c4a99d
+scraped_at: 2026-12-19T07:28:03+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f0780192a2c43952661d2816a48633570d0cfb2fd80a1e656663ed2555797e1a
 ---
 
 ## 场景介绍
@@ -56,13 +56,13 @@ API版本9以及未使用**setRestartWant**指定UIAbility的场景，会拉起�
 
 应用恢复状态标识会在状态保存接口主动或者被动调用时设置。在应用正常退出或者应用异常退出重启后，该状态会被清理。正常退出目前包括用户按后退键退出以及用户清理最近任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/z9kMESyTStKoLgVt8Rb_Sw/zh-cn_image_0000002805985918.png?HW-CC-KV=V1&HW-CC-Date=20261215T145742Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A9767099740C47413E6D7B4145FE4B36862640BCD2D8D0244083022984185B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/XFMhCNNhS6mBOLViNFrxwg/zh-cn_image_0000002838524291.png?HW-CC-KV=V1&HW-CC-Date=20261218T232803Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D385368E3969D3D55BC98678E9471A52548A58099DDEC67B74352BC0147F1D1)
 
 ### 应用卡死的状态保存及恢复
 
 API版本10开始支持应用卡死时的状态保存。JsError故障时，onSaveState接口在主线程进行回调。对于AppFreeze故障，主线程可能处于卡死的状态，onSaveState会在非主线程进行回调。其主要流程如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/rc6d7hd2Req_y9IyZ3BE0Q/zh-cn_image_0000002834465601.png?HW-CC-KV=V1&HW-CC-Date=20261215T145742Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEEBE63E3E5713AFC484279B63CB364A3A662378F8256B487ABC0AD900734EAB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/gTbS2PdLSUqXOiwc5v0JqA/zh-cn_image_0000002810524390.png?HW-CC-KV=V1&HW-CC-Date=20261218T232803Z&HW-CC-Expire=31536000000&HW-CC-Sign=A89CB683138B01516B1DB92DF9D693AD738D0492EB9CD831D254FFF2C20C212B)
 
 由于卡死时的回调不在JS线程上执行，onSaveState回调中的代码建议不要使用import进来的Native动态库，禁止访问主线程创建的thread\_local对象。
 
@@ -76,7 +76,7 @@ API版本10开始支持应用卡死时的状态保存。JsError故障时，onSav
 
 下图中并没有标记faultLogger的调用时机，开发者可以根据应用启动时传入的[LastExitReason](../harmonyos-references/js-apis-app-ability-abilityconstant.md#lastexitreason)来决定是否调用faultLogger查询上次的故障信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/s9BSJqpAT62EHO7oAXFtSg/zh-cn_image_0000002806145852.png?HW-CC-KV=V1&HW-CC-Date=20261215T145742Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C09E5B043C555A5A9FB426F81371B080D51B5331DB9E5322690FBFECA0D31F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/FB9FUCUbSZqOVhJNdDgIqw/zh-cn_image_0000002838484323.png?HW-CC-KV=V1&HW-CC-Date=20261218T232803Z&HW-CC-Expire=31536000000&HW-CC-Sign=366A6789DD3D87361344704C72591AC6BBB5DDCD63747C95CBA6F5A1EEB327C5)
 
 这里建议应用开发者使用errorManager对应用的异常进行处理，处理完成后开发者可以选择调用状态保存接口并主动重启应用。
 
@@ -210,7 +210,7 @@ if (launchParam.launchReason == AbilityConstant.LaunchReason.APP_RECOVERY) {
 
 ```typescript
 errorManager.off('error', registerId, (err) => {
-  hilog.error(DOMAIN, 'testRecoveryTag', '[Demo] err:', err);
+  hilog.error(DOMAIN, 'testRecoveryTag', `[Demo] err.code: ${err.code}`);
 });
 ```
 

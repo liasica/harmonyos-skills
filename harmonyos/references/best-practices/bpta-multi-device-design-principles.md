@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 多设备体验设计
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备体验设计
 category: best-practices
-scraped_at: 2026-12-16T17:15:17+08:00
-doc_updated_at: 2026-09-15
-content_hash: sha256:6c1a948e1c404f033912548bc198936c15246516189484e0d6d28422498231aa
+scraped_at: 2026-12-19T07:35:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:88ef8f13c6c958b924f0a3ed7bec084404865cbc5effa26932019994ee423079
 ---
 
 支持一多的应用开发，建议在产品设计的早期阶段就纳入多设备适配的考量，通过统一规划实现跨终端的功能布局与用户体验一致性。
 
 随着终端设备形态日益多样化，应用设计需要考虑界面能适配不同的屏幕尺寸、屏幕方向和设备类型。同时还需要保持多设备体验的连续性，改善多端独立的设计，尽可能降低开发者的工作量和维护成本。基于此 HarmonyOS 为设计师提供了面向多设备的设计指南，让设计师在进行多端设计时有一套科学的方法，最大程度减少设计的工作量，保障多端设计在一定程度的一致性。同时 HarmonyOS 也提供了对应的技术能力，帮助开发者快速地进行多端应用设计。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/80HfeysZS2-86QFH71KDNg/zh-cn_image_0000002835547235.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D18B777263F8CE55C0AFBBCED172315F3213679559A9BEC03C6DDBD35AAEF5F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/YNwS8T2MTZugsQtwnYuaDw/zh-cn_image_0000002838771585.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA92FCA985102F4DA306FFBF5436E88D8F69926828623B83EEB18DC494224A28)
 
 结合用户在多端设备上的历史交互习惯、各场景下的使用诉求等，进行了一些设计方法的总结，主要包括如下几个部分：
 
@@ -23,4 +23,4 @@ content_hash: sha256:6c1a948e1c404f033912548bc198936c15246516189484e0d6d28422498
 
 UX设计原则应该考虑多设备的“差异性”、“一致性”、“灵活性”和“兼容性”。
 
-详细规范请参见[设计理念](../design-guides/design-concepts-0000001795698445.md)。对应到具体的垂域案例设计，请参见[概述](../design-guides/practices-overview-0000001746498066.md)。
+详细规范请参见[设计理念](../design-guides/design-concepts-0000001795698445.md)。对应到具体的垂域案例设计，请参见[概述](../doccenter-ux-design/practices-overview-0000001746498066.md)。

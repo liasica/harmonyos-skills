@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-lite-weara
 title: 轻量级智能穿戴应用开发
 breadcrumb: 最佳实践 > 多设备体验进阶 > 穿戴 > 轻量级智能穿戴应用开发
 category: best-practices
-scraped_at: 2026-10-29T08:03:19+08:00
-doc_updated_at: 2026-08-10
+scraped_at: 2026-12-19T07:35:29+08:00
+doc_updated_at: 2026-12-18
 content_hash: sha256:8e0ea9aabf5623bc4ed41e23d58111fbae29527cac67319ad09b4b10e341b3b5
 ---
 

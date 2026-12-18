@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/jsvm-secure-s
 title: JSVM-API 坚盾守护模式
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API典型使用场景指导 > JSVM-API 坚盾守护模式
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:50:47+08:00
-doc_updated_at: 2026-08-03
-content_hash: sha256:8bbc0b4f5067047e1c9a0ba5634d2ca19cc51a63d0fc67cc6e0022e26f82988d
+scraped_at: 2026-12-19T07:29:06+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:87bc384dd95f19740d9e3e4ba1f949d67ba6601f4b4480f7682dbffda49b3254
 ---
 
 坚盾守护模式是为高安全需求用户设计的系统级安全防护方案。该模式通过实施严格的功能限制，显著增强系统安全性，有效防范针对远程攻击面的各类威胁。在坚盾守护模式下，JSVM 增加了功能限制，需要开发者评估应用在坚盾守护模式下的可用性。
@@ -22,8 +22,10 @@ content_hash: sha256:8bbc0b4f5067047e1c9a0ba5634d2ca19cc51a63d0fc67cc6e0022e26f8
 
 为降低JSVM受攻击风险，坚盾守护模式将实施以下关键安全限制：
 
-* 全面禁用即时编译（JIT）功能，包括已获取 ACL 权限的应用程序。
-* 暂停 WebAssembly 支持（当前版本中 WebAssembly 依赖 JIT 功能实现）。
+* 全面禁用即时编译（JIT）功能，包括已获取访问控制列表（Access Control List，ACL）权限的应用程序。
+* WebAssembly（简称Wasm）支持随版本变化：
+  + API版本26.0.0之前：整体禁用Wasm支持（Wasm依赖JIT功能实现）。
+  + API版本26.0.0起：进入jitless时，JSVM会自动使能Wasm解释器，无需额外配置；此时Wasm字节码可经解释器编译、执行，但Wasm code cache与函数编译优化（OH\_JSVM\_CompileWasmFunction）不可用。
 
 ## 应用兼容性评估指南
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.advertising (广告服务框架)"
 breadcrumb: API参考 > 应用服务 > Ads Kit（广告服务） > ArkTS API > @ohos.advertising (广告服务框架)
 category: harmonyos-references
-scraped_at: 2026-09-15T07:08:45+08:00
-doc_updated_at: 2026-09-14
-content_hash: sha256:2457a1c6147d51c250e97cd5f6cf57f6de64fbb213fe2073834f83f4787f3134
+scraped_at: 2026-12-19T07:34:30+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:1af4a9b00a52dedbbab39209023c2af6742bca2552257c8bb3f591a28687112f
 ---
 
 本模块提供广告操作能力，包括请求广告、展示广告。
@@ -662,7 +662,7 @@ onStatusChanged(status: string, ad: Advertisement, data: string)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| status | string | 是 | 广告展示状态。  - onAdLoad：广告加载成功。  - onAdFail：广告加载失败。  - onAdOpen：打开广告。  - onAdClick：点击广告。  - onAdClose：关闭广告。  - onMediaProgress：广告播放进度。  - onMediaStart：广告开始播放。  - onMediaPause：广告暂停播放。  - onMediaStop：广告停止播放。  - onMediaComplete：广告播放完成。  - onMediaCountDown：广告倒计时。  - onMediaError：广告播放失败。  - onLandscape：竖屏状态下点击全屏按钮。  - onPortrait：全屏状态下点击返回按钮。  - onBackClicked：点击返回按钮。 |
+| status | string | 是 | 广告展示状态。  - onAdLoad：广告加载成功。  - onAdFail：广告加载失败。  - onAdOpen：打开广告。  - onAdClick：点击广告。  - onAdClose：关闭广告。  - onMediaProgress：广告播放进度。  - onMediaStart：广告开始播放。  - onMediaPause：广告暂停播放。  - onMediaStop：广告停止播放。  - onMediaComplete：广告播放完成。  - onMediaCountdown：广告倒计时。  - onMediaError：广告播放失败。  - onLandscape：竖屏状态下点击全屏按钮。  - onPortrait：全屏状态下点击返回按钮。  - onBackClicked：点击返回按钮。 |
 | ad | [Advertisement](js-apis-advertisement.md#advertisement) | 是 | 发生状态变化的广告内容。 |
 | data | string | 是 | 扩展信息。  当status参数为onAdClose时，data值为关闭原因，关闭原因描述如下：  - adShowEnded：广告展示结束。  - adCloseBtnClicked：点击关闭按钮。  - adSkipBtnClicked：点击跳过。  - adFeedbackClosed：负反馈关闭。  - adBackgroundClosed：开屏切后台关闭。 |
 
@@ -709,8 +709,8 @@ const adInteractionListener: advertising.AdInteractionListener = {
       case 'onMediaComplete':
         hilog.info(0x0000, 'testTag', 'Status is onMediaComplete');
         break;
-      case 'onMediaCountDown':
-        hilog.info(0x0000, 'testTag', 'Status is onMediaCountDown');
+      case 'onMediaCountdown':
+        hilog.info(0x0000, 'testTag', 'Status is onMediaCountdown');
         break;
       case 'onMediaError':
         hilog.info(0x0000, 'testTag', 'Status is onMediaError');

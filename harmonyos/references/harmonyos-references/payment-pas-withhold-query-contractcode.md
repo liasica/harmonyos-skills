@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 通过mercContractCode查询签约订单信息
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 直连商户 > 支付并签约 > 查询签约订单 > 通过mercContractCode查询签约订单信息
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:05+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:6975e6f1a253a9eb3ca979aa37c1f61bc1d59cd3d60af5f47d3592321d2beef5
+scraped_at: 2026-12-19T07:34:55+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:41c433f4da006d09e92edcd67b8777a857edd618ff6f7e09c37a09fe04c3c942
 ---
 
 ## 功能介绍
@@ -47,7 +47,7 @@ content_hash: sha256:6975e6f1a253a9eb3ca979aa37c1f61bc1d59cd3d60af5f47d3592321d2
 
 ## 请求示例
 
-```json
+```http
 GET /api/v2/contract/sign/merc-contracts/{mercContractCode} HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth:
@@ -83,7 +83,7 @@ PayMercAuth:
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

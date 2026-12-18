@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-cross-ori
 title: 解决Web组件本地资源跨域问题
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理Web组件的网络安全与隐私 > 解决Web组件本地资源跨域问题
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:23+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b56dbb6aaad8ec8a1cb80a6b2f3bd47bb928f9e411addfd34f847e50139c584e
+scraped_at: 2026-12-19T07:27:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f6d324c5f20bb0e588a4462663ed6b9eb6358e39be66a1d1db621013562bb2ea
 ---
 
 ## 拦截本地资源跨域
@@ -139,7 +139,7 @@ Access to script at 'xxx' from origin 'xxx' has been blocked by CORS policy: Cro
   @Entry
   @Component
   struct WebComponent {
-    controller: WebviewController = new webview.WebviewController();
+    controller: webview.WebviewController = new webview.WebviewController();
     uiContext: UIContext = this.getUIContext();
 
     build() {
@@ -155,7 +155,7 @@ Access to script at 'xxx' from origin 'xxx' has been blocked by CORS policy: Cro
               this.controller.loadUrl('file://' + this.uiContext.getHostContext()!.resourceDir + '/index.html');
             } catch (error) {
               console.error(
-                `ErrorCode: ${(error as BusinessError).code},  Message: ${(error as   BusinessError).message}`);
+                `ErrorCode: ${(error as BusinessError).code}, Message: ${(error as   BusinessError).message}`);
             }
           })
           .javaScriptAccess(true)

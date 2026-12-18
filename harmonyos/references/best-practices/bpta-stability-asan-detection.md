@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 使用ASan检测内存错误
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 地址越界类问题检测 > 使用ASan检测内存错误
 category: best-practices
-scraped_at: 2026-12-16T17:15:25+08:00
+scraped_at: 2026-12-19T07:35:36+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:d83eb7d35007a9f1f988e1bc0a61143ea19c7714c659c60f189161a92f47852d
+content_hash: sha256:da5c51c64e5a3dd91603c33abe02d1c577d3a325d2cb7a49433b3334c6cd3569
 ---
 
 ASan的能力概述和检测原理可参看[地址越界检测能力概述](../doccenter-app-quality/bpta-stability-address-sanitizer-overview.md)以及[ASan检测原理](../doccenter-app-quality/bpta-stability-address-sanitizer-principle.md#section159561141247)，适用于开发态调试压测场景。
@@ -91,10 +91,10 @@ handle_sigbus=0
 
 1. 在运行调试窗口，点击**Diagnostics**，勾选**Address Sanitizer**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/O7vElpafQOuw2l0N455Jzg/zh-cn_image_0000002835662979.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=A71CD1960D323FD7AE45C1B4974C5A127151E61DC0C95CFD2C494866B044C8E2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/N60twyBZRd-8W1FwHbpiyw/zh-cn_image_0000002810391642.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCFED466E9A5E5A66773BA91BA941CB874C1BE99D0AECB4DD0DBDC955F479F62)
 2. 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为“-DOHOS\_ENABLE\_ASAN=ON”，表示以ASan模式编译so文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/x0bnK_dHR76tikIWXGl-gQ/zh-cn_image_0000002835942981.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=317341CBC0400574C46BEB2723583EE83B6345D3CE6DA3D60EAFE46B34FEDE33)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Ivox4C7FQzuc9sYbvhtOqQ/zh-cn_image_0000002838551567.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FFF23727C8B04D3B7A4092F9AF395D4628949C9CF685818D4E84A5460EA67BC)
 
 **流水线场景**
 
@@ -116,7 +116,7 @@ hvigorw [taskNames...] ohos-debug-asan=true  <options>
     "asanEnabled": true
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/DOdXKjGPQVm5TWwsxixP1Q/zh-cn_image_0000002807502988.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E2E96FEF3253EBC63FCC458323B06C818FE454A6629FCF3DC615FFEBD7D6B19)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/4wce0jxDR1WkkbVf5CerMw/zh-cn_image_0000002810391640.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=99B24FED3558941FE22A6B08211F68574C1268F4496FE8CDBFE3149155137A9E)
 2. 设置模块级构建ASan插桩。
 
    在需要使能ASan的模块中，通过添加构建参数开启ASan检测插桩，在对应模块的模块级build-profile.json5中添加命令参数：
@@ -125,7 +125,7 @@ hvigorw [taskNames...] ohos-debug-asan=true  <options>
     "arguments": "-DOHOS_ENABLE_ASAN=ON"
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/wkyKAHN6T0mwEKB_FoT4CA/zh-cn_image_0000002807782980.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9E6CAC5254520F22DF62C6B9801037C2C9562409C0987652B0DB6E7CF27379E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/H2MN75WSTJiHaOec9XCTIQ/zh-cn_image_0000002838551565.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=7407AC2DE4768086F059BA519E81CBBBB49548C11815B00E2FE6EABCE6455F41)
 
 **说明** 
 
@@ -166,7 +166,7 @@ llvm-readelf工具路径为：${DevEco Studio安装目录}/sdk/default/openharmo
 1. 运行或调试当前应用。
 2. 当程序出现内存错误时，弹出ASan log信息，点击信息中的链接即可跳转至引起内存错误的代码处（非release版本）。release版本本地无工程代码，可以使用[堆栈轨迹分析](../harmonyos-guides/ide-release-app-stack-analysis.md)，提供要解析堆栈的so，解析结果为源码地址。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/82CsOc20T1y-yJPW28kzsw/zh-cn_image_0000002835662981.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EEB40775B0292078422EF110FD073AA6218C9C3F3BAF3EB31C64AE2B807A99C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/4IDiaIRMRpKfr0COuZ3uFw/zh-cn_image_0000002838551573.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=520E696185FCE8653F853A5B2A2D455E23ED0EA146CD3E0DE6997C1F34C2DA6C)
 
 ## ASan异常检测类型
 
@@ -216,7 +216,7 @@ int HeapBufferOverflow()
 
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/pm1_Ken5QRGkg6KOfzvAGA/zh-cn_image_0000002835942983.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A3863D23C75C8C51060D29914503C5954397B20B5D6D732C6A39D0B41F9B539)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/TDI4jm15SGa9_yEFGscoWg/zh-cn_image_0000002810391638.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=068113D820FF0F6B3010540FCDF91229E48D6C72E55D661C15195F8CA68F178F)
 
 **修改方法**
 
@@ -254,7 +254,7 @@ int StackBufferOverflow() {
 
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/QRYdHIMVQiSHOTJcQal80w/zh-cn_image_0000002807502990.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B6A8B2408C0D7AE8A40AF76DBCDEC2A322D7869D61DE74DF868B862F8F02F84)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/tkIrrDcSQ8eUvr7Po9J39A/zh-cn_image_0000002838551569.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F6BADC48F477D0E3A8FF18AA033D9F571C33EAB3614F544F6E83650FFAA654B)
 
 **优化建议**
 
@@ -288,7 +288,7 @@ int StackBufferUnderflow() {
 
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/qCq9jZ9yQ8KIjLe0KOsMEw/zh-cn_image_0000002807782982.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BED24C0780AA8A43C2792E42CC117ED7C7AAF3CBF6C08992B429742B9797021)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/Zc9YaaLIRve_TbqvfjTpcA/zh-cn_image_0000002810551654.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=48D91570587452447E3ED29DDC3D2BBC40F6D2C01F89DE7231872654861C5242)
 
 **优化建议**
 
@@ -321,7 +321,7 @@ int HeapUseAfterFree()
 
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/SxlOE3yXTu-iwPnW28rhnQ/zh-cn_image_0000002835662983.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=3554C2F9D05493F30DFA4644AC29561A6BADE5FDDC18F26245419E2AAC860752)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/G-4qiWdiSXuF814i2tUkLQ/zh-cn_image_0000002838671591.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=137CE953348CD3984456D363C9F9C0D0AA31448CAC2FB9193410B4CDCBFD83C1)
 
 **修改方法**
 
@@ -362,7 +362,7 @@ int StackUseAfterScope() {
 
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Yxdqyn0FS0KDIsKXVj7zaw/zh-cn_image_0000002835942985.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=E84A8CE67B43E40273E93217B9AEF9EC166E06440DFFD27C6FC844917BE3E94B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/T2GDnqHVSByOkaY7xX7QsQ/zh-cn_image_0000002810391648.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6CB63FE75778F6678B1B0FCE30892B3F8180BDF6C4D82C235F9283F363BEBD6)
 
 **优化建议**
 
@@ -397,7 +397,7 @@ AddressSanitizer: attempting free on address which was not malloc()-ed。
 
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/bEKomJV5QV6Z8Ivuv-hfaA/zh-cn_image_0000002807502992.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B6C8F03111EA91D9C0E4737AB5550EB39C666104A1681461685C48CB2208763)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/TWpkKeOOREqJTzfA-suuVA/zh-cn_image_0000002838551571.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F94F32B8A42B77AA2C9B221395B339AD3CB235705B370E46E90707D666B6581)
 
 **优化建议**
 
@@ -431,7 +431,7 @@ int DoubleFree() {
 
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/pva2VPrOTHmjqQ3qgzmcfg/zh-cn_image_0000002807782984.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=99C6817FE5E1E1B567C09539FD15F6C9F70BB96D9D457ADE605385FEE51E956D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/XF1qojj0QMiAEWt-1f9Yzg/zh-cn_image_0000002810391644.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C4484F0740542A202797D6F69EA9F6EA169E8A89D94BDC3F320FFEB1ABCC795)
 
 **修改方法**
 

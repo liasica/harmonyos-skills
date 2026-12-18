@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-ndk-lpp
 title: 使用LPP播放器播放视频 (C/C++)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(C/C++) > 播放 > 使用LPP播放器播放视频 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:54+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:9d6cb943decfb63dfd302424c4173ab7ff481eb748fd3635b22f304d448da793
+scraped_at: 2026-12-19T07:28:17+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:7068c668352906a1dfb3a9fb11b4a0c1f43349949a8ca72dbb8869299088d7c2
 ---
 
 从API version 20开始，使用LPP（low power player）播放器可以通过低功耗实现从媒体源到渲染的视频通路能力。本指南通过播放本地视频的示例，讲解如何使用LowPowerPlayer播放视频。
@@ -18,7 +18,7 @@ LowPowerPlayer播放器不支持纯视频和纯音频播放。纯音频低功耗
 
 **图1** 播放状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/O5l4yjdwTN6q0Vx_jgrsyw/zh-cn_image_0000002806146000.png?HW-CC-KV=V1&HW-CC-Date=20261215T145753Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7680A38EDD0CCC89692E5FB80C14CCEF3799E1B27AA194A45C12B2AD011CB0D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/LlakdXQuRo2IJ3l73af7BA/zh-cn_image_0000002838484471.png?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C16B24908DA0B666B8EFB734EC6902C8DE48055C3C110E76824AB9FDC91483E)
 
 播放流程包含：创建（created）、初始化（initialized）、就绪（ready）、解码（decoding）和渲染（rendering）五个阶段。
 
@@ -52,7 +52,7 @@ LowPowerPlayer播放器不支持纯视频和纯音频播放。纯音频低功耗
 
   [OH\_LowPowerVideoSinkCallback\_SetRenderStartListener](../harmonyos-references/capi-lowpower-video-sink-h.md#oh_lowpowervideosinkcallback_setrenderstartlistener)：视频开始渲染。
 
-  [OH\_LowPowerVideoSink\_SetTargetStartFrame](../harmonyos-references/capi-lowpower-video-sink-h.md#oh_lowpowervideosink_settargetstartframe)：到达目标帧。
+  [OH\_LowPowerVideoSink\_SetTargetStartFrame](../harmonyos-references/capi-lowpower-video-sink-h.md#oh_lowpowervideosink_settargetstartframe)：设置目标渲染帧。
 
   [OH\_LowPowerVideoSinkCallback\_SetStreamChangedListener](../harmonyos-references/capi-lowpower-video-sink-h.md#oh_lowpowervideosinkcallback_setstreamchangedlistener)：视频流切换。
 

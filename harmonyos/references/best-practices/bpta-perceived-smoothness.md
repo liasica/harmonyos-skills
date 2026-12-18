@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-perceived-
 title: 感知流畅优化
 breadcrumb: 最佳实践 > 性能 > 性能优化 > 感知流畅优化
 category: best-practices
-scraped_at: 2026-12-16T17:15:22+08:00
+scraped_at: 2026-12-19T07:35:33+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:9da23e2d92e24cb6ce9cf295f2823f8946f224763aa30be5b73447d5dd4b7f49
+content_hash: sha256:ce8479ec1fd3a790d7ed3d7814943022f10f9da0173f806f97a871f6702497bd
 ---
 
 在应用开发中，动画可以为用户界面增添生动、流畅的交互效果，提升用户对应用的好感度。然而，滥用动画也会导致应用性能下降，消耗过多的系统资源，甚至影响用户体验。关于感知流畅度优化方法，请参阅[提升动画感知流畅度](../harmonyos-guides/arkts-animation-usage-guide.md#提升动画感知流畅度)。
@@ -18,7 +18,7 @@ content_hash: sha256:9da23e2d92e24cb6ce9cf295f2823f8946f224763aa30be5b73447d5dd4
 
 **图1** 应用响应的两个视角
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/gTaMooSzQU-87OVRNa5Vsg/zh-cn_image_0000002835942435.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=F70C6BC061F4E5683D5795589DD7E1F65486528E2C89616F2AFF79D3AD510C9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/hc0uvOWzTvW4yizA-JVcgQ/zh-cn_image_0000002810552686.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=74657DB5D85CBBC236E988B489EF83DCD25D2D520E7D279CC4B5B64537AAEB3B)
 
 ## 转场场景动效感知流畅
 

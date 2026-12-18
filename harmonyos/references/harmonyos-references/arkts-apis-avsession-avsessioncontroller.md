@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (AVSessionController)
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > ArkTS API > @ohos.multimedia.avsession (媒体会话管理) > Interface (AVSessionController)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:57+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:8064e5445904e840639cbd9b855e9d78de042285ed3f843b852ffca729a210fa
+scraped_at: 2026-12-19T07:33:35+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:be9d291af45c3fde18435a6fe86b8ef3cf3fb5b06257a9c1e889a584179d8862
 ---
 
 AVSessionController控制器可查看会话ID，并可完成对会话发送命令及事件，获取会话元数据，播放状态信息等操作。
@@ -514,6 +514,12 @@ sendAVKeyEvent(event: KeyEvent): Promise<void>
 | --- | --- | --- | --- |
 | event | [KeyEvent](js-apis-keyevent.md) | 是 | 按键事件。 |
 
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise<void> | Promise对象，无返回结果。 |
+
 **错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[媒体会话管理错误码](errorcode-avsession.md)。
@@ -526,12 +532,6 @@ sendAVKeyEvent(event: KeyEvent): Promise<void>
 | 600103 | The session controller does not exist. |
 | 600105 | Invalid session command. |
 | 600106 | The session is not activated. |
-
-**返回值：**
-
-| 类型 | 说明 |
-| --- | --- |
-| Promise<void> | Promise对象。当事件发送成功，无返回结果，否则返回错误对象。 |
 
 **示例：**
 
@@ -1355,8 +1355,12 @@ isDesktopLyricEnabled(): Promise<boolean>
 | 6600103 | The session controller does not exist. |
 | 6600111 | The desktop lyrics feature is not supported. |
 
+**示例：**
+
 ```ts
-avcontroller.isDesktopLyricEnabled();
+avcontroller.isDesktopLyricEnabled().then((enabled: boolean) => {
+  console.info(`Succeeded in getting whether the desktop lyric feature is enabled, enabled: ${enabled}`);
+});
 ```
 
 ## onDesktopLyricEnabled23+
@@ -1870,7 +1874,7 @@ on(type: 'callMetadataChange', filter: Array<keyof CallMetadata> | 'all', callba
 | --- | --- | --- | --- |
 | type | string | 是 | 事件回调类型，支持事件'callMetadataChange'：当通话元数据变化时，触发该事件。 |
 | filter | Array<keyof CallMetadata>|'all' | 是 | Array<keyof CallMetadata> 表示关注Array中的字段变化。  'all'表示关注通话元数据所有字段变化。 |
-| callback | Callback<[CallMetadata](arkts-apis-avsession-i.md#callmetadata11)> | 是 | 回调函数，参数callmetadata是变化后的通话元数据。 |
+| callback | Callback<[CallMetadata](arkts-apis-avsession-i.md#callmetadata11)> | 是 | 回调函数，参数为变化后的通话元数据。 |
 
 **错误码：**
 
@@ -1909,7 +1913,7 @@ off(type: 'callMetadataChange', callback?: Callback<CallMetadata>): void
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | string | 是 | 需要取消的监听事件类型，当前支持的事件类型为'callMetadataChange'。 |
-| callback | Callback<[CallMetadata](arkts-apis-avsession-i.md#callmetadata11)> | 否 | 回调函数，参数calldata是变化后的通话元数据。  该参数为可选参数，若不填写该参数，则认为取消所有相关会话的事件监听。 |
+| callback | Callback<[CallMetadata](arkts-apis-avsession-i.md#callmetadata11)> | 否 | 回调函数，参数为变化后的通话元数据。  该参数为可选参数，若不填写该参数，则认为取消所有相关会话的事件监听。 |
 
 **错误码：**
 
@@ -2628,7 +2632,7 @@ avcontroller.off('customDataChange');
 
 ## getAVPlaybackStateSync10+
 
-getAVPlaybackStateSync(): AVPlaybackState;
+getAVPlaybackStateSync(): AVPlaybackState
 
 使用同步方法获取当前会话的播放状态。
 

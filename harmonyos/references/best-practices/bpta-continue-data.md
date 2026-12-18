@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-d
 title: 应用接续数据迁移
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 跨端迁移 > 应用接续数据迁移
 category: best-practices
-scraped_at: 2026-12-16T17:15:14+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:7f3163c96ead999d3f970bb88aace85a3ec36c6d57a6795fe718c60349855691
+scraped_at: 2026-12-19T07:35:21+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:cb55c42177edaf690086f35ea68ad4df9772d1224227d0d7dd689a034888b664
 ---
 
 ## 概述
@@ -14,20 +14,20 @@ content_hash: sha256:7f3163c96ead999d3f970bb88aace85a3ec36c6d57a6795fe718c603498
 
 |  | <100kb | >100kb |
 | --- | --- | --- |
-| 需要文件迁移 | [文件资产迁移](bpta-continue-data.md#section126685428435) | [文件资产迁移](bpta-continue-data.md#section126685428435) |
-| 不需要文件迁移 | [使用want.param数据迁移](bpta-continue-data.md#section189241454175710) | [基础数据迁移](bpta-continue-data.md#section4145153364317) |
+| 需要文件迁移 | [文件资产迁移](bpta-continue-data.md#文件资产迁移) | [文件资产迁移](bpta-continue-data.md#文件资产迁移) |
+| 不需要文件迁移 | [使用want.param数据迁移](bpta-continue-data.md#使用wantparam数据迁移) | [基础数据迁移](bpta-continue-data.md#基础数据迁移) |
 
 ## 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Y7aTQikdSRqYolc7TIQNdQ/zh-cn_image_0000002806948016.png?HW-CC-KV=V1&HW-CC-Date=20261216T091513Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4EB536F95B97544267ECB5697BC7E488A89A627491B8686977FC8661C1C9010 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/cbes6u4YQTSRGJqF6wDKrg/zh-cn_image_0000002810587096.png?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBB845CC719552FD5AD55B0D5C06AAF14FE6C03C8B05635D0E2D157A2F50072B)
 
-实现原理见[运作机制](bpta-continue-cast.md#section1218874218264)。
+实现原理见[运作机制](bpta-continue-cast.md#运作机制)。
 
 ## 开发步骤
 
-接入应用接续需要[启用应用接续能力](bpta-continue-cast.md#section15192222815)、[配置应用启动模式类型](bpta-continue-cast.md#section10604645308)、[源端保存迁移数据](bpta-continue-cast.md#section634613594303)和[对端恢复数据](bpta-continue-cast.md#section12346113618453)，具体开发流程见[应用接续概述](bpta-continue-cast.md)，本文只关注在不同场景下迁移数据方案的选择。
+接入应用接续需要[启用应用接续能力](bpta-continue-cast.md#启用应用接续能力)、[配置应用启动模式类型](bpta-continue-cast.md#配置应用启动模式类型)、[源端保存迁移数据](bpta-continue-cast.md#源端保存迁移数据)和[对端恢复数据](bpta-continue-cast.md#对端恢复数据)，具体开发流程见[应用接续概述](bpta-continue-cast.md)，本文只关注在不同场景下迁移数据方案的选择。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/8hUAmohSRMe3P95ACF8P1w/zh-cn_image_0000002835387675.png?HW-CC-KV=V1&HW-CC-Date=20261216T091513Z&HW-CC-Expire=31536000000&HW-CC-Sign=93B37ACB18E888827CC9123DBC76DED19F6D82E92C6C2BD4D50E4192EE52249B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/jn_JoRhpRcqdcAw3c-0VDw/zh-cn_image_0000002838707031.png?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=F71DCD0A7D07CE05CDDC8595E8034E0627A167636F58A370285C31B38CB0E067)
 
 ## 使用want.param数据迁移
 
@@ -93,10 +93,13 @@ content_hash: sha256:7f3163c96ead999d3f970bb88aace85a3ec36c6d57a6795fe718c603498
 
    在源端UIAbility的[onContinue()](../harmonyos-references/js-apis-app-ability-uiability.md#oncontinue)接口中创建分布式数据对象并保存数据，执行流程如下：
 
-   1. 在onContinue()接口中使用create()接口创建分布式数据对象，将所要迁移的数据填充到分布式数据对象中。
-   2. 调用genSessionId()接口生成分布式数据对象组网id，分布式数据对象调用setSessionId()方法将id传入，激活分布式数据对象。
-   3. 使用save()接口将已激活的分布式数据对象持久化，确保源端退出后对端依然可以获取到数据。
-   4. 将生成的sessionId通过want传递到对端，供对端激活同步使用。
+   a. 在onContinue()接口中使用create()接口创建分布式数据对象，将所要迁移的数据填充到分布式数据对象中。
+
+   b. 调用genSessionId()接口生成分布式数据对象组网id，分布式数据对象调用setSessionId()方法将id传入，激活分布式数据对象。
+
+   c. 使用save()接口将已激活的分布式数据对象持久化，确保源端退出后对端依然可以获取到数据。
+
+   d. 将生成的sessionId通过want传递到对端，供对端激活同步使用。
 
    **说明** 
 
@@ -164,16 +167,19 @@ content_hash: sha256:7f3163c96ead999d3f970bb88aace85a3ec36c6d57a6795fe718c603498
 
    在对端UIAbility的onCreate()/onNewWant()中，通过加入与源端一致的分布式数据对象组网进行数据恢复。执行流程如下：
 
-   1. 创建空的分布式数据对象，用于接收恢复的数据；
-   2. 从want中读取分布式数据对象组网id；
-   3. 注册on()接口监听数据变更。在收到status为restored的事件的回调中，实现数据恢复完毕时需要进行的业务操作。
-   4. 调用setSessionId()加入组网，激活分布式数据对象。
+   a. 创建空的分布式数据对象，用于接收恢复的数据；
+
+   b. 从want中读取分布式数据对象组网id；
+
+   c. 注册on()接口监听数据变更。在收到status为restore的事件的回调中，实现数据恢复完毕时需要进行的业务操作。
+
+   d. 调用setSessionId()加入组网，激活分布式数据对象。
 
    **说明** 
 
    * 对端加入组网的分布式数据对象不能为临时变量，因为分布式数据对象on()接口为异步回调，可能在onCreate()/onNewWant()执行结束后才执行，临时变量被释放可能导致空指针异常。可以使用类成员变量避免该问题。
    * 对端用于创建分布式数据对象，其属性应在激活分布式数据对象设置为undefined，否则会导致新数据加入组网后覆盖源端数据，数据恢复失败。
-   * 应当在激活分布式数据对象之前，调用分布式数据对象的on()接口进行注册监听，防止错过restored事件导致数据恢复失败。
+   * 应当在激活分布式数据对象之前，调用分布式数据对象的on()接口进行注册监听，防止错过restore事件导致数据恢复失败。
 
    ```typescript
    export default class EntryAbility extends UIAbility {
@@ -359,7 +365,7 @@ content_hash: sha256:7f3163c96ead999d3f970bb88aace85a3ec36c6d57a6795fe718c603498
   }
   ```
 
-  ```screen
+  ```typescript
   let imageUriArray: Array<ImageInfo> | undefined = AppStorage.get<Array<ImageInfo>>('imageUriArray');
 
   let assets: commonType.Assets | undefined;

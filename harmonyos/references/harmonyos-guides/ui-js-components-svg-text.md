@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: 绘制文本
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > svg开发指导 > 绘制文本
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:09+08:00
+scraped_at: 2026-12-19T07:27:22+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:f88abf2c06b49881fcb21eacb9f6e1c91c619f8ebafa690eaa84fb317046f5fe
+content_hash: sha256:f2a6b12491642b81b1f5fa48346d7a44c4afc24d27aded40f2e06069111eefc6
 ---
 
 svg组件还可以绘制文本。
@@ -32,7 +32,7 @@ svg组件还可以绘制文本。
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/V23NjU78SBOisEMBN1-zFQ/zh-cn_image_0000002806145372.png?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E38551CE2CFC979682AECB64A3313AF0E7CC6299DD53B0A32056382160CC040)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/L62gYnGuTI6TS2FeAQ3ceg/zh-cn_image_0000002838483843.png?HW-CC-KV=V1&HW-CC-Date=20261218T232722Z&HW-CC-Expire=31536000000&HW-CC-Sign=E54F0B4369E629F68B0294CDC885A67E24C50FFF81CEAA1A8739937204FF3E40)
 
 ## 沿路径绘制文本
 
@@ -52,4 +52,4 @@ textpath文本内容沿着属性path中的路径绘制文本。
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/PfmT0y17QbS-t28zFFktkQ/zh-cn_image_0000002834385129.png?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD575BE8DF5E927E8B80348DB8558E282F988DFC486E76E8831ACFC84BFCB29D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/0mUhRSEaRaGnydC2IRo2Ig/zh-cn_image_0000002810363916.png?HW-CC-KV=V1&HW-CC-Date=20261218T232722Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFB3F683C0D860178D9A27F38469B0F9DC1170E4A244073BF23752ECC164E75D)

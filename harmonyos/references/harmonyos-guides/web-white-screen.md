@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-white-scr
 title: 定位与解决Web白屏问题
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > Web调试维测 > 定位与解决Web白屏问题
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:13+08:00
+scraped_at: 2026-12-19T07:27:27+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:e7ccc8c3d35b29ff29d3cc54b86077e1da0e4106ea0f0563a2e7778bba630360
+content_hash: sha256:58db09146123485d2fa79bf49bb7ff0dd4dd341ab5df38d9867ad0fcd7ece507
 ---
 
 Web页面出现白屏的原因众多，本文列举了若干常见白屏问题的排查步骤，供开发者快速定位。
@@ -103,7 +103,7 @@ Web页面出现白屏的原因众多，本文列举了若干常见白屏问题�
 
    （3）网络里面是否有资源加载时间特别长等。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/mjayHfCiR2-dYXD4tZcWuQ/zh-cn_image_0000002805985572.png?HW-CC-KV=V1&HW-CC-Date=20261215T145713Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB0542BF2C6A36E5E044B84DB6B16B9CDDB9F2ED2B91A617EFFE5F931ACFD069)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/_lbDGgH9T1u3fk7h1TCiAg/zh-cn_image_0000002838523945.png?HW-CC-KV=V1&HW-CC-Date=20261218T232727Z&HW-CC-Expire=31536000000&HW-CC-Sign=600C5495E3105692205F60D273D3369A7B5753D3E28FC4579CA16B60F1FCD628)
 2. 检查控制台，确认是否存在因MixedContent策略或CORS策略导致的异常，或JS错误等。可参考[解决Web组件本地资源跨域问题](web-cross-origin.md)。为了提高安全性，ArkWeb内核禁止file协议和resource协议访问跨域请求。因此，在使用Web组件加载本地离线资源的时候，Web组件会拦截file协议和resource协议的跨域访问。Web组件无法访问本地跨域资源时，DevTools控制台会显示报错信息：
 
    ```txt
@@ -412,7 +412,7 @@ Web组件提供了自适应页面布局的能力，详情见 [Web组件大小自
 
 下面说明一下Web组件网络加载过程中的关键日志，正常情况下一个Web组件的加载过程应该包含这些关键节点：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/M7QJ4mezSzmjVKjmUT6Sxw/zh-cn_image_0000002834465255.png?HW-CC-KV=V1&HW-CC-Date=20261215T145713Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BE2ECB7346F2DC739293F74BA821487B9286605F82C83683B8E23CC921016A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/4ynZqgZ3TVqN_iN2pKDb7Q/zh-cn_image_0000002810524044.png?HW-CC-KV=V1&HW-CC-Date=20261218T232727Z&HW-CC-Expire=31536000000&HW-CC-Sign=09DCF448C9A0FD309CEC1D70ECA3AA51EF3D28DD7575A454134DE85B119009D3)
 
 | 日志关键字 | 说明 |
 | --- | --- |

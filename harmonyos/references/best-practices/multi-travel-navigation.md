@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-travel-na
 title: 多设备地图导航界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备地图导航界面
 category: best-practices
-scraped_at: 2026-12-16T17:15:19+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:dff7b9f695b1f5117bc2408e6325dfa795861a0a295812a279c65a2ddb00ff52
+scraped_at: 2026-12-19T07:35:28+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6fd3d26c4c7b612c9de71beed530235e9eabeb94e9facf9469e1de313d8723cb
 ---
 
 ## 概述
 
-本文从当前常见的多设备应用场景中，选取地图导航应用作为典型案例，详细介绍“一多”在实际开发中的应用。
+本文从当前常见的多设备应用场景中，选取地图导航应用作为典型案例，详细介绍“一次开发，多端部署”在实际开发中的应用。
 
 地图导航应用的核心，是实现地图画布、地点搜索、路线规划与导航状态这四大模块间的流畅切换与稳定协同。既要保障用户在不同设备上打开应用时，获得连续一致的搜索与导航体验，避免搜索面板遮挡地图Logo、定位按钮和路线信息，同时也要充分利用折叠屏、平板和电脑的大窗口能力，获得更好的视觉观感与交互体验。
 
@@ -21,16 +21,16 @@ content_hash: sha256:dff7b9f695b1f5117bc2408e6325dfa795861a0a295812a279c65a2ddb0
 开发者在开发地图导航应用前，需要进行前置开发准备：
 
 * 申请位置权限，可参考[申请位置权限开发指导](../harmonyos-guides/location-permission-guidelines.md)；
-* 开通地图服务，可参考Map Kit指南中的[开发准备](../harmonyos-guides/map-config-agc.md)；
+* 开通地图服务，可参考Map Kit指南中的[开发准备](https://developer.huawei.ditamap)；
 * 若需体验实况窗功能，可参考Live View Kit（实况窗服务）中的[开发准备](../harmonyos-guides/liveview-preparations.md)。
 
 在阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](../harmonyos-guides/arkui.md)和[一次开发，多端部署概览](bpta-multi-device-overview.md)相关知识。
 
 下文将从UX设计、工程管理、页面开发三个角度，详细介绍地图导航应用在多设备开发中的最佳实践，为开发者提供可参考的落地思路。
 
-* [UX设计](multi-travel-navigation.md#section73614881015)：介绍地图导航应用在不同设备上的交互逻辑和通用设计要点，可供同类地图导航应用开发者直接参考复用。
-* [工程管理](multi-travel-navigation.md#section1220019261104)：推荐“一多”应用采用分层架构，通过清晰的目录结构组织地图容器、地点探索、实况窗和产品入口。
-* [移动端页面](multi-travel-navigation.md#section141711741141)、[电脑端页面](multi-travel-navigation.md#section65701625122313)：按照实际应用开发流程，以页面为基本单元，分别讲解移动端、电脑端页面在窗口适配、页面开发、交互开发及功能开发等环节的设计思路与具体实现方法。
+* [UX设计](multi-travel-navigation.md#ux设计)：介绍地图导航应用在不同设备上的交互逻辑和通用设计要点，可供同类地图导航应用开发者直接参考复用。
+* [工程管理](multi-travel-navigation.md#工程管理)：推荐“一多”应用采用分层架构，通过清晰的目录结构组织地图容器、地点探索、实况窗和产品入口。
+* [移动端页面](multi-travel-navigation.md#移动端页面)、[电脑端页面](multi-travel-navigation.md#电脑端页面)：按照实际应用开发流程，以页面为基本单元，分别讲解移动端、电脑端页面在窗口适配、页面开发、交互开发及功能开发等环节的设计思路与具体实现方法。
 
 ## UX设计
 
@@ -44,7 +44,7 @@ content_hash: sha256:dff7b9f695b1f5117bc2408e6325dfa795861a0a295812a279c65a2ddb0
 
 地图导航应用的UX设计可参考[出行导航类](../design-guides/travel-and-navigation-0000001957391017.md)多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/HgonliSlQieJVGAyXPdixw/zh-cn_image_0000002835547371.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD00707E1993A7604F9EAF7B1C1FA266A640A282BF4A4BDE76CE91D303809D92 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/HtKUK5GSQDukjbtsvDNWcw/zh-cn_image_0000002838771781.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA9BC687B2863481106C9470EF790565F8F88E6D52E45D63FF3F97D736C616E9)
 
 ## 工程管理
 
@@ -63,7 +63,6 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 地图导航应用根据一多推荐的commons、features、products的“三层工程架构”划分目录。各层级设计如下：
 
 * commons层：集中存放窗口管理、断点工具、定位状态、地图状态和公共常量等需要被不同页面依赖引用的内容，实现代码复用并减少冗余。
-
 * features层：地图容器、地点探索和实况窗能力相互独立，根据业务职责划分为三个业务模块：地图容器（mapcontainer）、地点探索（poiexplore）和实况窗（maplive）。
 * products层：多设备地图导航应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备有一定差异。因此单独创建“pc”的HAP包作为电脑设备应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板界面布局整体相似，部分差异可以通过“一多”的[自适应布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)进行适配，为此创建名为“default”的HAP包作为这些设备的应用入口。
 
@@ -130,12 +129,10 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 * 窗口模式
 
-  多设备地图导航示例，根据适配的设备，涉及全屏模式、分屏模式、悬浮窗模式、自由窗口模式，可参考[窗口模式](bpta-multi-device-window-mode.md)。其中分屏模式与悬浮窗通常无特殊设计，可通过系统方式进入。应用监听窗口尺寸变化，[通过断点刷新UI](bpta-multi-device-responsive-layout.md#section175001836203617)，将自动适配全屏、分屏、悬浮窗、自由窗口模式下的布局。
-
+  多设备地图导航示例，根据适配的设备，涉及全屏模式、分屏模式、悬浮窗模式、自由窗口模式，可参考[窗口模式](bpta-multi-device-window-mode.md)。其中分屏模式与悬浮窗通常无特殊设计，可通过系统方式进入。应用监听窗口尺寸变化，[通过断点刷新UI](bpta-multi-device-responsive-layout.md#通过断点刷新ui)，将自动适配全屏、分屏、悬浮窗、自由窗口模式下的布局。
 * 窗口方向
 
-  通过设置[setPreferredOrientation()](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9)设置应用窗口方向，在地图导航应用中，[Orientation](../harmonyos-references/arkts-apis-window-e.md#orientation9)参数设置为FOLLOW\_DESKTOP，使应用跟随桌面的旋转策略。在该旋转策略下，在类直板机上推荐仅竖屏显示，在双折叠展开态、三折叠展开态、平板等大屏幕场景下推荐四方向旋转并受控制中心的旋转开关控制。具体说明可参考[为应用配置旋转策略](bpta-multi-device-window-direction.md#section714419371037)。
-
+  通过设置[setPreferredOrientation()](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9)设置应用窗口方向，在地图导航应用中，[Orientation](../harmonyos-references/arkts-apis-window-e.md#orientation9)参数设置为FOLLOW\_DESKTOP，使应用跟随桌面的旋转策略。在该旋转策略下，在类直板机上推荐仅竖屏显示，在双折叠展开态、三折叠展开态、平板等大屏幕场景下推荐四方向旋转并受控制中心的旋转开关控制。具体说明可参考[为应用配置旋转策略](bpta-multi-device-window-direction.md#为应用配置旋转策略)。
 * 窗口沉浸式
 
   为了更好的视觉观感，地图导航应用通常将底部的地图画布设置为全局沉浸。根据UX设计，需要实现不同窗口模式（全屏、分屏、悬浮窗）下窗口的沉浸式，可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)。全屏、分屏和悬浮窗的沉浸式均可通过[setWindowLayoutFullscreen()](../harmonyos-references/arkts-apis-window-window.md#setwindowlayoutfullscreen9)实现，并进行动态安全区避让。
@@ -144,26 +141,23 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 地图容器页是地图导航应用的基础页面，负责承载地图画布、操作按钮和业务内容面板。多设备效果图如下：
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | **横向（/纵向）断点** | **sm/md** | **sm/lg** | **md** | **lg、xl** |
+| --- | --- | --- | --- | --- |
 | 地图容器 |  |  |  |  |
 
 **界面开发**
 
 在移动端的地图容器页，信息面板覆盖在地图画布上，主要包含以下区域：
 
-|  |  |  |
-| --- | --- | --- |
 | **区域编号** | **简介** | **实现方案** |
-| 1 | 地图画布 | 使用[Map Kit（地图服务）](../harmonyos-guides/map-kit-guide.md)的[MapComponent](../harmonyos-references/map-mapcomponent.md#mapcomponent)创建地图，并通过[MapComponentController](../doccenter-references/api/map-map-mapcomponentcontroller.md#mapcomponentcontroller)更新定位、标记和路线。 |
+| --- | --- | --- |
+| 1 | 地图画布 | 使用[Map Kit（地图服务）](https://developer.huawei.ditamap)的[MapComponent](https://developer.huawei.ditamap)创建地图，并通过[MapComponentController](https://developer.huawei.ditamap)更新定位、标记和路线。 |
 | 2 | 信息面板 | 自定义信息面板承载业务内容，使用[Stack](../harmonyos-references/ts-container-stack.md)组件覆盖在地图上展示。 |
 
 在不同设备形态下，可以将设备的窗口断点映射为地图面板不同布局，屏蔽业务对设备类型的直接感知。覆盖式布局再根据断点细分为底部面板、底部Mini面板和悬浮面板。
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | **设备或窗口场景** | **横向（/纵向）断点** | **内容面板形态** | **设计说明** |
+| --- | --- | --- | --- |
 | 直板机、Pura X内屏 | sm/lg | 底部面板 | 三档高度，地图横向空间有限，面板从底部展开，保留地图主要信息。 |
 | Pura X外屏 | sm/md | 底部Mini面板 | 两档高度，小方形屏需减少面板遮挡，优先展示核心信息。 |
 | 双折叠、三折叠、平板 | md、lg、xl | 悬浮面板 | 面板悬浮在地图侧边，可同时查看信息面板与地图点位。 |
@@ -174,13 +168,12 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 * 面板档位/位置切换：底部面板支持上下拖动切换高度档位，悬浮面板除了支持高度档位切换外，还支持左右拖动切换吸附位置。面板交互完成后，地图容器根据面板高度、侧边位置和可见状态重新计算地图可视区域，使地图Logo、定位控件和路线内容避开面板区域。
 
-底部面板通过[PanGesture](../harmonyos-references/ts-basic-gestures-pangesture.md)监听上下拖动，悬浮面板通过PanGesture监听上下和左右拖动；面板高度或位置变化后，地图容器重新计算地图Padding，并调用Map Kit的MapComponentController.[setPadding()](../harmonyos-references/map-map-mapcomponentcontroller.md#setpadding)更新地图可视区域。
+底部面板通过[PanGesture](../harmonyos-references/ts-basic-gestures-pangesture.md)监听上下拖动，悬浮面板通过PanGesture监听上下和左右拖动；面板高度或位置变化后，地图容器重新计算地图Padding，并调用MapComponentController的[setPadding()](https://developer.huawei.ditamap)更新地图可视区域。
 
 面板档位/位置切换示意图如下所示（以首页为例）：
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | **横向（/纵向）断点** | **sm/md** | **sm/lg** | **md** | **lg、xl** |
+| --- | --- | --- | --- | --- |
 | 低档位 | / |  |  |  |
 | 中档位 |  |  |  |  |
 | 高档位 |  |  |  |  |
@@ -192,12 +185,12 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 地图容器页功能开发流程如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Nkc5C64aSwe36WDua9uypw/zh-cn_image_0000002835387419.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6C0872E0A8B3FC52D5519E8864A79E216A16BC55F08ED077DDB563DEE365686 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/kZaTngrHSSW8xsBctXpNgA/zh-cn_image_0000002810651850.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF27CF75C1F446996DFD90E5523231920CE4C8B913BF54270A62FD3C17195C81)
 
 地图容器页主要包含以下功能：
 
-* 创建地图组件：使用[Map Kit（地图服务）](../harmonyos-guides/map-kit-guide.md)的[MapComponent](../harmonyos-references/map-mapcomponent.md#mapcomponent)创建地图实例，并通过回调获取[MapComponentController](../doccenter-references/api/map-map-mapcomponentcontroller.md#mapcomponentcontroller)，为后续定位、标记、路线绘制和地图避让提供控制入口。获取MapComponentController后，开启我的位置、复位按钮、实时路况和建筑物显示等地图基础能力；其中，复位按钮用于快速回到当前位置，底部面板场景下可隐藏缩放控件，避免控件与面板重叠。
-* 设置当前位置：定位成功后，地图容器通过MapComponentController.[setMyLocation()](../harmonyos-references/map-map-mapcomponentcontroller.md#setmylocation)设置当前位置，并在坐标转换后通过MapComponentController.[animateCamera()](../harmonyos-references/map-map-mapcomponentcontroller.md#animatecamera)移动地图镜头，保证用户进入页面后能快速看到当前位置附近的地图内容。
+* 创建地图组件：使用[Map Kit（地图服务）](https://developer.huawei.ditamap)的[MapComponent](https://developer.huawei.ditamap)创建地图实例，并通过回调获取[MapComponentController](https://developer.huawei.ditamap)，为后续定位、标记、路线绘制和地图避让提供控制入口。获取MapComponentController后，开启我的位置、复位按钮、实时路况和建筑物显示等地图基础能力；其中，复位按钮用于快速回到当前位置，底部面板场景下可隐藏缩放控件，避免控件与面板重叠。
+* 设置当前位置：定位成功后，地图容器通过MapComponentController.[setMyLocation()](https://developer.huawei.ditamap)设置当前位置，并在坐标转换后通过[animateCamera()](https://developer.huawei.ditamap)移动地图镜头，保证用户进入页面后能快速看到当前位置附近的地图内容。
 * 更新业务状态：业务页面更新当前地图状态、选中地点、搜索结果和路线数据，地图容器监听状态变化，并统一触发地图内容刷新。
 * 刷新地图内容：地图容器根据当前业务场景区分首页、搜索结果、地点详情和路线规划等场景。
 
@@ -205,9 +198,8 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 首页是用户进入应用后的默认业务面板，主要承载搜索入口、常用出行功能、地点推荐和快捷操作。该页面的目标是让用户快速发起搜索或选择目的地，同时尽量不破坏地图浏览体验。多设备效果图如下：
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | **横向（/纵向）断点** | **sm/md** | **sm/lg** | **md** | **lg、xl** |
+| --- | --- | --- | --- | --- |
 | 面板类型 | 底部Mini面板 | 底部面板 | 悬浮面板 | 悬浮面板 |
 | 首页 |  |  |  |  |
 
@@ -217,9 +209,8 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 首页主要包含以下区域：
 
-|  |  |  |
-| --- | --- | --- |
 | **区域编号** | **简介** | **实现方案** |
+| --- | --- | --- |
 | 1 | 搜索入口 | 使用[TextInput](../harmonyos-references/ts-basic-components-textinput.md)组件实现搜索框，结合搜索图标、清除图标和提交事件完成地点搜索入口。 |
 | 2 | 出行功能区 | 使用网格容器[Grid](../harmonyos-references/ts-container-grid.md)实现，展示出行功能入口，通过[columnsTemplate](../harmonyos-references/ts-container-grid.md#columnstemplate)设置宫格列数。同时，根据面板的档位切换缩略展示或者全部展示。 |
 | 3 | 常用地点区 | 使用响应式组件Column组件实现，以卡片形式展示。 |
@@ -232,15 +223,14 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 * 搜索入口交互：用户点击搜索框时，通过点击事件触发回调自动将面板提升到高档位；以直板机为例，点击搜索框面板自动升高示意图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/BNhj7Ct0SNCbsk_t0uhl4Q/zh-cn_image_0000002807107638.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=46784B9AF320297EF4362E8678CACECA7A73CBDC64B5DFD8D2C03C1A3A2B0CF2 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/o8I_zEGFSX-OqHU0cRnuBg/zh-cn_image_0000002838651769.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE9635BCCE4FC9898297607570BDB8C76B44B75A19C98B82B63983A3D8F2F0B2)
 
 ### 地点搜索页
 
 地点搜索页用于承接用户输入关键字后的结果展示。地图导航应用中，搜索结果列表和地图标记须保持一致：列表展示的地点需要同步显示在地图上，用户选择列表项后，地图也应聚焦到对应位置。效果图如下所示：
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | **横向（/纵向）断点** | **sm/md** | **sm/lg** | **md** | **lg、xl** |
+| --- | --- | --- | --- | --- |
 | 面板类型 | 底部Mini面板 | 底部面板 | 悬浮面板 | 悬浮面板 |
 | 默认面板 |  |  |  |  |
 
@@ -248,20 +238,18 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 在底部面板场景中，搜索结果随面板档位展开：中档位下展示主要结果，高档位展示更完整的列表。在Mini面板场景中，结果信息应简化，避免类方屏上地图被过度遮挡。在悬浮面板场景中，搜索结果列表固定在地图侧边，用户可以同时查看列表和标记点。地点搜索页主要包含以下区域：
 
-|  |  |  |
-| --- | --- | --- |
 | **区域编号** | **简介** | **实现方案** |
+| --- | --- | --- |
 | 1 | 搜索输入区 | 复用搜索栏中的[TextInput](../harmonyos-references/ts-basic-components-textinput.md)展示搜索词，并通过提交事件重新发起地点搜索。 |
 | 2 | 结果列表 | 使用List组件展示搜索结果，高档位中支持纵向滚动浏览。 |
-| 3 | 地图标记 | 使用MapComponentController.[addMarker()](../harmonyos-references/map-map-mapcomponentcontroller.md#addmarker)添加搜索结果标记，并通过[MarkerOptions](../harmonyos-references/map-common.md#markeroptions)配置标记的图标、位置和标题。 |
+| 3 | 地图标记 | 使用MapComponentController.[addMarker()](https://developer.huawei.ditamap)添加搜索结果标记，并通过[MarkerOptions](https://developer.huawei.ditamap)配置标记的图标、位置和标题。 |
 
 ### 地点详情页
 
 地点详情页连接地点搜索和路线规划，是用户确认目的地、查看地址信息并发起导航的中间页面。该页面应在有限空间中优先展示地点名称、地址和导航入口，在宽屏空间中补充更多详情信息。多设备效果图如下：
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | **横向（/纵向）断点** | **sm/md** | **sm/lg** | **md** | **lg、xl** |
+| --- | --- | --- | --- | --- |
 | 面板类型 | 底部Mini面板 | 底部面板 | 悬浮面板 | 悬浮面板 |
 | 地点详情页（含长截图） |  |  |  |  |
 
@@ -271,9 +259,8 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 地点详情页主要包含以下区域：
 
-|  |  |  |
-| --- | --- | --- |
 | **区域编号** | **简介** | **实现方案** |
+| --- | --- | --- |
 | 1 | 地点基础信息区 | 将地点名称、营业状态、距离、地址、入口标签和地点图片组织在详情内容顶部，通过固定内边距、固定行高和[maxLines](../harmonyos-references/ts-basic-components-text.md#maxlines)控制首屏信息密度，保证底部面板、悬浮面板和侧栏中都能优先展示核心地点信息。 |
 | 2 | 扩展内容区 | 将门票推荐、问答和推荐地点等内容放在同一个[Scroll](../harmonyos-references/ts-container-scroll.md)容器中；当面板为高档位或电脑端侧栏时允许纵向滚动，非高档位时关闭内容滚动，将上下拖动优先交给面板档位切换。 |
 | 3 | 底部操作区 | 将收藏、分享、路线和导航操作固定在页面底部，详情内容区通过[layoutWeight](../harmonyos-references/ts-universal-attributes-size.md#layoutweight)占据剩余高度，底部操作区保持固定高度并结合安全区避让，保证关键操作始终可触达。 |
@@ -282,9 +269,8 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 路线规划页是地图导航应用的核心业务页面。用户选择目的地后，页面需要展示起终点、出行方式、路线方案列表，并在地图上同步绘制路线。该页面既要保障路线信息清晰，也要保留足够地图空间观察路线走向。多设备效果图如下：
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | **横向（/纵向）断点** | **sm/md** | **sm/lg** | **md** | **lg、xl** |
+| --- | --- | --- | --- | --- |
 | 面板类型 | 底部Mini面板 | 底部面板 | 悬浮面板 | 悬浮面板 |
 | 路线规划页 |  |  |  |  |
 
@@ -294,10 +280,9 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 路线规划页的具体信息和实现方案如下表所示：
 
-|  |  |  |
-| --- | --- | --- |
 | **区域编号** | **简介** | **实现方案** |
-| 1 | 地图路线区 | 调用MapComponentController.[addPolyline()](../harmonyos-references/map-map-mapcomponentcontroller.md#addpolyline)绘制路线折线，并通过MapController.animateCamera()将地图镜头聚焦于路线图。 |
+| --- | --- | --- |
+| 1 | 地图路线区 | 调用MapComponentController.[addPolyline()](https://developer.huawei.ditamap)绘制路线折线，并通过animateCamera()将地图镜头聚焦于路线图。 |
 | 2 | 起终点信息 | 使用[TextInput](../harmonyos-references/ts-basic-components-textinput.md)组件展示起点和终点，其中终点回显当前选中的地点名称。 |
 | 3 | 出行方式区 | 使用[Scroll](../harmonyos-references/ts-container-scroll.md)容器横向展示出行方式入口，并通过选中态区分当前出行方式。 |
 | 4 | 路线方案列表 | 面板处于高档位时使用List组件纵向展示路线方案，面板处于中档位或Mini面板时使用横向卡片展示前3条路线。 |
@@ -308,19 +293,19 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 路线规划页主要包含以下交互：
 
-* 返回地点详情：用户点击返回按钮时，页面通过按钮点击事件触发返回逻辑，调用路线清理回调并将地图状态恢复为地点详情状态，同时通过页面路由退栈NavPathStack.[pop()](../harmonyos-references/ts-basic-components-navigation.md#pop11)返回上一页。路线清理后，地图侧重新展示当前地点标记，避免路线折线继续停留在详情场景中。
+* 返回地点详情：用户点击返回按钮时，页面通过按钮点击事件触发返回逻辑，调用路线清理回调并将地图状态恢复为地点详情状态，同时通过页面路由退栈[NavPathStack.pop()](../harmonyos-references/ts-basic-components-navigation.md#pop11)返回上一页。路线清理后，地图侧重新展示当前地点标记，避免路线折线继续停留在详情场景中。
 
   以直板机为例，返回清除路线并恢复地点标记的示意图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/gmopVn-iTjGUA5yvXPSJdg/zh-cn_image_0000002835547361.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=F14E1656FA810B5B4F10C24FC800CD5DC31D59B665002D7EE2C350ABA026714B "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/gcc9e0qzSBqvYxuzasB6Pw/zh-cn_image_0000002838771799.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFA890ED9226457AD226B189CDE3407340804D7EAD63703C3A5E45DF3B44D171)
 
 **功能开发**
 
 路线规划页主要负责路线请求、路线结果处理和地图路线同步：
 
-* 路线请求：页面进入时将地图状态切换为路线规划状态，并清理旧路线；随后优先使用当前定位作为起点，如果当前定位尚未就绪，则等待定位结果。起点坐标会通过map.[convertCoordinateSync()](../harmonyos-references/map-map-functions.md#convertcoordinatesync)完成坐标系转换，再使用Map Kit的navi.[getDrivingRoutes()](../harmonyos-references/map-navi-api.md#getdrivingroutes)发起驾车路线规划，通过[DrivingRouteParams](../harmonyos-references/map-navi-api.md#drivingrouteparams)传入起点origins、终点destination等参数。
-* 路线结果处理：路线规划成功后，页面保存路径[RouteResult](../harmonyos-references/map-navi-api.md#routeresult).routes，并从首条路线的信息steps中提取[RouteRoad](../harmonyos-references/map-navi-api.md#routeroad)数据，用于地图侧绘制路线；同时通过路线步骤中的duration和distance汇总总耗时与总距离，并在路线列表中展示不同路线方案。
-* 路线地图同步：路线道路数据准备完成后，页面通过路线就绪回调将RouteRoad传递给地图容器。地图容器将[RouteRoad](../harmonyos-references/map-navi-api.md#routeroad).polyline转换为路线点位集合，调用MapComponentController.[addPolyline()](../harmonyos-references/map-map-mapcomponentcontroller.md#addpolyline)接口绘制路线折线，并通过[MapPolylineOptions](../harmonyos-references/map-common.md#mappolylineoptions)配置折线样式和箭头纹理；随后根据路线点位计算东北角和西南角边界，传入map.[newLatLngBounds()](../harmonyos-references/map-map-functions.md#newlatlngbounds)生成镜头更新对象，并调用MapComponentController.[animateCamera()](../harmonyos-references/map-map-mapcomponentcontroller.md#animatecamera)将路线完整展示在当前地图可视区域内。
+* 路线请求：页面进入时将地图状态切换为路线规划状态，并清理旧路线；随后优先使用当前定位作为起点，如果当前定位尚未就绪，则等待定位结果。起点坐标会通过map.[convertCoordinateSync()](https://developer.huawei.ditamap)完成坐标系转换，再使用Map Kit的[getDrivingRoutes()](https://developer.huawei.ditamap)发起驾车路线规划，通过[DrivingRouteParams](https://developer.huawei.ditamap)传入起点origins、终点destination等参数。
+* 路线结果处理：路线规划成功后，页面保存路径[RouteResult.routes](https://developer.huawei.ditamap)，并从首条路线的信息steps中提取[RouteRoad](https://developer.huawei.ditamap)数据，用于地图侧绘制路线；同时通过路线步骤中的duration和distance汇总总耗时与总距离，并在路线列表中展示不同路线方案。
+* 路线地图同步：路线道路数据准备完成后，页面通过路线就绪回调将[RouteRoad](https://developer.huawei.ditamap).polyline传递给地图容器。地图容器将RouteRoad.polyline转换为路线点位集合，调用MapComponentController.[addPolyline()](https://developer.huawei.ditamap)接口绘制路线折线，并通过[MapPolylineOptions](https://developer.huawei.ditamap)配置折线样式和箭头纹理；随后根据路线点位计算东北角和西南角边界，传入map.[newLatLngBounds()](https://developer.huawei.ditamap)生成镜头更新对象，并调用MapComponentController.[animateCamera()](https://developer.huawei.ditamap)将路线完整展示在当前地图可视区域内。
 
 ### 实况窗
 
@@ -334,16 +319,14 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 实况窗页支持卡片和胶囊两种形态，卡片形态的实况窗展示在通知中心，状态栏的实况窗表现为胶囊形态。点击实况胶囊后，可展示实况卡片。在直板机和折叠屏上，可以进行以下设计：
 
-|  |  |  |
-| --- | --- | --- |
 | 场景 | 实况卡片 | 实况胶囊 |
+| --- | --- | --- |
 | 效果图 |  |  |
 
 实况窗各场景的具体信息和实现方案如下表所示：
 
-|  |  |  |
-| --- | --- | --- |
 | 区域编号 | 简介 | 实现方案 |
+| --- | --- | --- |
 | 1 | 卡片形态 | 实况窗默认支持多端效果，本应用实现效果为[导航模板](../harmonyos-guides/liveview-create-locally.md#导航模板)，实况窗拉起时展示在通知中心，点击实况胶囊后展示在状态栏。 |
 | 2 | 胶囊形态 | 实况胶囊默认支持多端效果，本应用实现效果为文本胶囊[TextCapsule](../harmonyos-references/liveview-liveviewmanager.md#textcapsule)。 |
 
@@ -358,26 +341,25 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
   地图导航应用在电脑端上支持全屏和自由窗口两种模式，具体实现可参考[窗口模式](bpta-multi-device-window-mode.md)。应用内使用响应式组件，即可根据窗口大小，自动适配全屏和自由窗口模式下的布局
 * 窗口沉浸式
 
-  据UX设计规范，需要实现全屏和自由窗口下的沉浸式效果，具体实现可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)。全屏模式下，通过window.[setWindowLayoutFullscreen()](../harmonyos-references/arkts-apis-window-window.md#setwindowlayoutfullscreen9)实现沉浸式。自由窗口模式下，通过向[window.setWindowDecorVisible()](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)传入false隐藏标题栏，仅保留右上角三键，使页面内容延伸至标题栏区域，实现沉浸式显示效果。
+  据UX设计规范，需要实现全屏和自由窗口下的沉浸式效果，具体实现可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)。全屏模式下，通过[setWindowLayoutFullscreen()](../harmonyos-references/arkts-apis-window-window.md#setwindowlayoutfullscreen9)实现沉浸式。自由窗口模式下，通过设置[setWindowDecorVisible()](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)为false隐藏标题栏，仅保留右上角三键，使页面内容延伸至标题栏区域，实现沉浸式显示效果。
 
 ### 地图容器页
 
 电脑端地图容器页与移动端功能一致，信息面板固定在侧边栏，面板右侧承载地图画布和电脑端装饰工具栏。效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Hl1NtMZMSZShB2ABG047zQ/zh-cn_image_0000002806947746.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=E51605A5D9E399361C8D389403D6D3D45F141963BA87570D3DF0E472D962CF52 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/FumRYQfJQsW0ene_dGoWQw/zh-cn_image_0000002838651779.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=C662CD0F44F7686C3EF42AB22E88F843AAF0B6C38EE1005ED128E3BBE7885873)
 
 **界面开发**
 
 电脑端地图容器页使用嵌入式布局组织侧边栏、地图画布和工具栏，主要包含以下区域：
 
-|  |  |  |
-| --- | --- | --- |
 | **区域编号** | **简介** | **实现方案** |
+| --- | --- | --- |
 | 1 | 固定侧栏 | 使用[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)容器固定侧边栏宽度，容器内部复用信息面板承载业务页面。 |
-| 2 | 地图画布 | 同[地图容器页](multi-travel-navigation.md#section1728173982316)地图画布区域的布局实现方案一致。 |
+| 2 | 地图画布 | 同[地图容器页](multi-travel-navigation.md#地图容器页-1)地图画布区域的布局实现方案一致。 |
 | 3 | 地图操作区 | 使用[Stack](../harmonyos-references/ts-container-stack.md)组件，在地图主区域叠加工具栏区域。 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/hJytAtjAQV63h_pfzit35A/zh-cn_image_0000002835387413.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BD0DC6EBE1088B1843AE3C5538BEEBABDD9AD6ED71E6774263B359EE353265A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/t3PswLyhRMe2RyHVCIIjHA/zh-cn_image_0000002838771801.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EB892144AF5F826AD1C8F9DFDF86040BF1081C48635EB34891DC10506C4CE1A)
 
 ### 首页
 
@@ -387,62 +369,58 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 电脑端首页固定展示在侧栏中，主要包含以下区域：
 
-|  |  |  |
-| --- | --- | --- |
 | **区域编号** | **简介** | **实现方案** |
-| 1 | 搜索入口 | 同移动端[首页](multi-travel-navigation.md#section1813183410226)的布局实现方案一致。 |
-| 2 | 出行功能区 |
-| 3、4 | 地点推荐区 |
+| --- | --- | --- |
+| 1 | 搜索入口 | 同移动端[首页](multi-travel-navigation.md#首页)的布局实现方案一致。 |
+| 2 | 出行功能区 | 同移动端[首页](multi-travel-navigation.md#首页)的布局实现方案一致。 |
+| 3、4 | 地点推荐区 | 同移动端[首页](multi-travel-navigation.md#首页)的布局实现方案一致。 |
 
 ### 地点搜索页
 
 电脑端地点搜索页在侧栏中展示搜索结果列表，在地图主区域同步展示搜索结果标记。运行效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/9HPoMrGxT9mk-32YaJb_Vg/zh-cn_image_0000002806947720.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=FED6EBA22FDDF8D58A7AE49C4DB374A8481225716D57925CBF82E9FA85FA4C86 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/g10sRDmSQz6g5FFdjVbaeg/zh-cn_image_0000002810491868.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=18259854946DD3DBA571ECB7065A9E5DC6A634A48FDBE071E61FB06015EA114F)
 
 **界面开发**
 
-|  |  |  |
-| --- | --- | --- |
 | **区域编号** | **简介** | **实现方案** |
-| 1 | 搜索输入区 | 同移动端[地点搜索页](multi-travel-navigation.md#section12545345162216)的布局实现方案一致。 |
-| 2 | 结果列表 |
-| 3 | 地图标记 |
+| --- | --- | --- |
+| 1 | 搜索输入区 | 同移动端[地点搜索页](multi-travel-navigation.md#地点搜索页)的布局实现方案一致。 |
+| 2 | 结果列表 | 同移动端[地点搜索页](multi-travel-navigation.md#地点搜索页)的布局实现方案一致。 |
+| 3 | 地图标记 | 同移动端[地点搜索页](multi-travel-navigation.md#地点搜索页)的布局实现方案一致。 |
 
 ### 地点详情页
 
 电脑端地点详情页固定在侧栏中，用户可以在确认地点信息的同时查看地图中的目的地位置。运行效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Ef4Uk1LwTSaS4Zs5XLBjvQ/zh-cn_image_0000002835387387.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=078584D1FA35928CD4DF842669B8083E719E5531C28A6198907E3106057977CF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/dQktF1L-TZG33fuq695K6g/zh-cn_image_0000002810651862.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=561D31B1687790FDE723501DB99F8EFF9AF8A01F94BEA397A2DFEFA465F985E5)
 
 **界面开发**
 
 电脑端地点详情页主要包含以下区域：
 
-|  |  |  |
-| --- | --- | --- |
 | **区域编号** | **简介** | **实现方案** |
-| 1 | 地点基础信息区 | 同移动端[地点详情页](multi-travel-navigation.md#section6685652152210)的布局实现方案一致。 |
-| 2 | 扩展内容区 |
-| 3 | 底部操作区 |
+| --- | --- | --- |
+| 1 | 地点基础信息区 | 同移动端[地点详情页](multi-travel-navigation.md#地点详情页)的布局实现方案一致。 |
+| 2 | 扩展内容区 | 同移动端[地点详情页](multi-travel-navigation.md#地点详情页)的布局实现方案一致。 |
+| 3 | 底部操作区 | 同移动端[地点详情页](multi-travel-navigation.md#地点详情页)的布局实现方案一致。 |
 
 ### 路线规划页
 
 电脑端路线规划页在侧栏中展示起终点和路线方案，在地图主区域展示完整路线走向。运行效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/r0U8rHQWSLOCHM-MC7VyDQ/zh-cn_image_0000002807107610.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=B49EE82EAA1C7F824B08C661ECCA985CB81589DCBC6B5155A4A53CDD6643D831 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/EpPxmzvrQiiR1O7_QRt3Fg/zh-cn_image_0000002838651781.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=4442C8EFEF98A002F5AF6969D823FF433FDCC364112E006DAED98AB13324F790)
 
 **界面开发**
 
 电脑端路线规划页主要包含以下区域：
 
-|  |  |  |
-| --- | --- | --- |
 | **区域编号** | **简介** | **实现方案** |
-| 1 | 起终点信息 | 除返回按钮的位置，同移动端[路线规划页](multi-travel-navigation.md#section35318452315)的布局实现方案一致。 |
-| 2 | 出行方式区 |
+| --- | --- | --- |
+| 1 | 起终点信息 | 除返回按钮的位置，同移动端[路线规划页](multi-travel-navigation.md#路线规划页)的布局实现方案一致。 |
+| 2 | 出行方式区 | 除返回按钮的位置，同移动端[路线规划页](multi-travel-navigation.md#路线规划页)的布局实现方案一致。 |
 | 3 | 路线方案列表 | 使用纵向List列表展示路线方案，展示路线策略、总距离和总耗时。 |
-| 4 | 地图路线区 | 同移动端[路线规划页](multi-travel-navigation.md#section35318452315)的布局实现方案一致。 |
+| 4 | 地图路线区 | 同移动端[路线规划页](multi-travel-navigation.md#路线规划页)的布局实现方案一致。 |
 
 ## 示例代码
 

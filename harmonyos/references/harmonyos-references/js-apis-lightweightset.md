@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-l
 title: "@ohos.util.LightWeightSet (非线性容器LightWeightSet)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util.LightWeightSet (非线性容器LightWeightSet)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:10+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:82f8a3a7bc64b183e70aea9962118cb5701a592c8c83696325932a3c7cbd138e
+scraped_at: 2026-12-19T07:30:20+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:24e3050337293d3d38c166eef91d58c85a3778cad6db740c101029a99726f372
 ---
 
 LightWeightSet可用于存储一系列值，存储元素中value唯一。
@@ -24,9 +24,8 @@ T：Type，表示LightWeightSet中存储元素的类型。
 
 **说明** 
 
-本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
+* 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
 
 ## 规格限制
 

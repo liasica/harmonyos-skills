@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/vibrator-guid
 title: 振动开发指导(C/C++)
 breadcrumb: 指南 > 系统 > 硬件 > Sensor Service Kit（传感器服务） > 振动 > 振动开发指导(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:38+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0cb6126f67e8571d73c187714a2b191825d82650f059423b37298c7ccb9273ea
+scraped_at: 2026-12-19T07:27:58+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c664c95b30e79396aaf13c09a7ef2f85369cf4bf3287b4945ab8e3ccfa4d7ed4
 ---
 
 ## 场景介绍
@@ -18,9 +18,9 @@ content_hash: sha256:0cb6126f67e8571d73c187714a2b191825d82650f059423b37298c7ccb9
 
 | 名称 | 描述 |
 | --- | --- |
-| OHOS::Sensors::OH\_Vibrator\_PlayVibration(int32\_t duration, Vibrator\_Attribute attribute) | 控制马达在指定时间内持续振动。 |
-| OHOS::Sensors::OH\_Vibrator\_PlayVibrationCustom(Vibrator\_FileDescription fileDescription, Vibrator\_Attribute vibrateAttribute) | 播放自定义振动序列。 |
-| OHOS::Sensors::OH\_Vibrator\_Cancel() | 停止马达振动。 |
+| int32\_t OH\_Vibrator\_PlayVibration(int32\_t duration, Vibrator\_Attribute attribute) | 控制马达在指定时间内持续振动。 |
+| int32\_t OH\_Vibrator\_PlayVibrationCustom(Vibrator\_FileDescription fileDescription, Vibrator\_Attribute vibrateAttribute) | 播放自定义振动序列。 |
+| int32\_t OH\_Vibrator\_Cancel() | 停止马达振动。 |
 
 ## 振动效果说明
 
@@ -38,7 +38,7 @@ content_hash: sha256:0cb6126f67e8571d73c187714a2b191825d82650f059423b37298c7ccb9
 
 1. 新建一个Native C++工程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/e51mBJ2uSR-LiBgLn4rZBg/zh-cn_image_0000002834465573.png?HW-CC-KV=V1&HW-CC-Date=20261215T145737Z&HW-CC-Expire=31536000000&HW-CC-Sign=62D2E864F958D7DB41217BB0122D97507F026D18F89CCB755C41DB45CC131D09)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/PoWqhh53Qw-eVjO0Uh9nyw/zh-cn_image_0000002810524362.png?HW-CC-KV=V1&HW-CC-Date=20261218T232758Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4EA00B6D1239F3333C7B067257865E1DD61C98C7890116637854369F103E2A4)
 2. 控制设备上的振动器，需要申请权限ohos.permission.VIBRATE。具体配置方式请参考[声明权限](declare-permissions.md)。
 
    ```json5
@@ -125,7 +125,7 @@ content_hash: sha256:0cb6126f67e8571d73c187714a2b191825d82650f059423b37298c7ccb9
        }
        // 获取rawfile的描述符RawFileDescriptor {fd, offset, length}
        RawFileDescriptor descriptor;
-       OH_ResourceManager_GetRawFileDescriptor(rawFile, descriptor);
+       OH_ResourceManager_GetRawFileDescriptorData(rawFile, &descriptor);
        Vibrator_FileDescription fileDescription = {
            .fd = descriptor.fd,
            .offset = descriptor.start,

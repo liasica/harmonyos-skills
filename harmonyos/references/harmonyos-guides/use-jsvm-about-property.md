@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口设置JavaScript对象的属性
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口设置JavaScript对象的属性
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:49+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:82b4302cebb10abde1a51b333510bb97544d62710dd10b781d60a8f7031d4a6a
+scraped_at: 2026-12-19T07:29:05+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:87a2fd9695a7ff78ff1365d671509226bbff4af1b1daab10e0cf3e8c97be0a6e
 ---
 
 ## 简介
@@ -25,17 +25,17 @@ content_hash: sha256:82b4302cebb10abde1a51b333510bb97544d62710dd10b781d60a8f7031
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_GetPropertyNames | 获取给定对象的所有可枚举属性名称，结果变量将存储一个包含所有可枚举属性名称的JavaScript数组 |
-| OH\_JSVM\_SetProperty | 为给定对象设置一个属性 |
-| OH\_JSVM\_GetProperty | 用给定的属性的名称，检索目标对象的属性 |
-| OH\_JSVM\_HasProperty | 用给定的属性的名称，查询目标对象是否有此属性 |
-| OH\_JSVM\_DeleteProperty | 用给定的属性的名称，删除目标对象属性 |
+| OH\_JSVM\_GetPropertyNames | 获取给定对象的所有可枚举属性名称，结果变量将存储一个包含所有可枚举属性名称的JavaScript数组。 |
+| OH\_JSVM\_SetProperty | 为给定对象设置一个属性。 |
+| OH\_JSVM\_GetProperty | 用给定的属性的名称，检索目标对象的属性。 |
+| OH\_JSVM\_HasProperty | 用给定的属性的名称，查询目标对象是否有此属性。 |
+| OH\_JSVM\_DeleteProperty | 用给定的属性的名称，删除目标对象属性。 |
 | OH\_JSVM\_HasOwnProperty | 判断给定Object中是否有指定名称的own property。 |
 | OH\_JSVM\_SetNamedProperty | 用给定的属性的名称为目标对象设置属性，此方法等效于调用OH\_JSVM\_SetProperty， 其中，通过utf8Name传入的字符串用于创建JSVM\_Value。 |
 | OH\_JSVM\_GetNamedProperty | 用给定的属性的名称，检索目标对象的属性，此方法等效于调用OH\_JSVM\_GetProperty， 其中，通过utf8Name传入的字符串用于创建JSVM\_Value。 |
 | OH\_JSVM\_HasNamedProperty | 用给定的属性的名称，查询目标对象是否有此属性，此方法等效于使用从作为utf8Name传入的字符串创建的JSVM\_Value调用OH\_JSVM\_HasProperty。 |
-| OH\_JSVM\_DefineProperties | 批量地向给定对象中定义属性 |
-| OH\_JSVM\_GetAllPropertyNames | 获取给定对象的所有可用属性名称，结果变量将存储一个包含所有可枚举属性名称的JavaScript数组 |
+| OH\_JSVM\_DefineProperties | 批量地向给定对象中定义属性。 |
+| OH\_JSVM\_GetAllPropertyNames | 获取给定对象的所有可用属性名称，结果变量将存储一个包含所有可枚举属性名称的JavaScript数组。 |
 
 ## 使用示例
 

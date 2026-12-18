@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 自定义绘制
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 动态属性与自定义 > 自定义绘制
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:56+08:00
+scraped_at: 2026-12-19T07:30:39+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:a010d131d3812d36b0a60d08b8cb06ec52cc2377d71e75b644117bba5859b2b4
+content_hash: sha256:3c7fad03bbf4849f7024abbd6df2a0cc6b62a631081bafff83afd8c361a33eb1
 ---
 
 当组件本身的绘制内容不满足需求时，可使用自定义组件绘制功能，在原有组件基础上部分绘制，或者全部自行绘制，以达到预期效果。例如：独特的按钮形状、文字和图像混合的图标等。自定义组件绘制提供了自定义绘制修改器，来实现更自由的组件绘制。
@@ -55,7 +55,7 @@ DrawModifier可设置遮罩层（drawOverlay23+）、前景（drawForeground20+�
 
 自定义层级示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/wSuZe6elTLmMMwsWR3oF4g/zh-cn_image_0000002834386889.png?HW-CC-KV=V1&HW-CC-Date=20261215T145956Z&HW-CC-Expire=31536000000&HW-CC-Sign=30674C582B58D13D2496E5971AC937BA80E990DB57F40A25983C7748AA115D55)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/HdOV5Gg8T2e7sM5T6CX5wg/zh-cn_image_0000002810365662.png?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F6CC837C4C18A35094A094E36F1BC8BB19017C4030AA59F1F91C161C1EC5475)
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -443,7 +443,7 @@ struct DrawModifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/n2RCy9NSR0ihVmYTV7tsJQ/zh-cn_image_0000002805987198.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145956Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE714E245E6A1C777CF2FA67138E65E586DFC71995AC8F0370C7ADB839B34341)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/01X7v3fvQqCkYFzE4YtMhg/zh-cn_image_0000002838525561.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=9099D90BE0C24E6ABAEB13DA325ADCAF7FB9458A491C89EB5B1EC0778037A617)
 
 ### 示例2（通过DrawModifier对容器的前景进行自定义绘制）
 
@@ -508,4 +508,4 @@ struct DrawModifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/eaQ4e78GQpWRjTVXIIniMg/zh-cn_image_0000002834466885.png?HW-CC-KV=V1&HW-CC-Date=20261215T145956Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4272833E50192A97C9A96F1D306C264BBBC8FB1A9B40FA542E433CC3EBB9132)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/S1tQhQutRbC79hyzzkgAGA/zh-cn_image_0000002810525658.png?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AE4D1DC27FD640548638D33E56A3BA7108DD076587425B918E2151AD01E22F3)

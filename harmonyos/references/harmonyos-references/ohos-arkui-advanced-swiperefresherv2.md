@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: SwipeRefresherV2
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > SwipeRefresherV2
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:18+08:00
+scraped_at: 2026-12-19T07:31:04+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:2966ae72e89a2ab7eb376c5e2ec8d436935a672b49751de308c9424d59345acb
+content_hash: sha256:0ffe7cb7ea5152583c8e52873de18512732128550e92f9bc271b68bdea24790c
 ---
 
 SwipeRefresherV2组件用于内容加载，内容加载指获取内容并加载出来，常用于衔接展示下拉加载的内容。
@@ -81,4 +81,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/NK9Fx3RHRmu6OhkVdAIV5A/zh-cn_image_0000002834467501.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150017Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E0D414D8EA604AC88FE86E0CDBD6453FA3C0E51B6208C45780C9DE7FED4C922)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/J3n-3dfFQMGbs8GwUojgAA/zh-cn_image_0000002810526270.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233103Z&HW-CC-Expire=31536000000&HW-CC-Sign=D63E8115656F6D6625B7ED739B4A820B2BFA92766DE8D8D207673657383E932A)

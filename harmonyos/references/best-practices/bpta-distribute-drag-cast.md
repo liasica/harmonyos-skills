@@ -3,27 +3,27 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-distribute
 title: 跨设备拖拽
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 跨设备拖拽
 category: best-practices
-scraped_at: 2026-12-16T17:15:14+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:82c81f2c87ad30bc5d9e27caf9e3093affe8a7c3544821c96f3f3589ae42c0ed
+scraped_at: 2026-12-19T07:35:21+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c0ea0e9a78a7f5bf3cbf6e76a3d00e0c048e675ec13aeaed9be485470b595766
 ---
 
 跨端拖拽提供跨设备的键鼠共享能力，支持在平板或电脑类型的任意两台设备之间拖拽文本、图片、视频、PDF文档等文件。
 
 例如，当用户拥有两台平板设备时，可以共享一套键鼠，通过跨设备拖拽，一步将设备A的素材拖拽到设备B快速创作，实现跨设备的协同工作体验。
 
-当前系统应用中，文件管理器、浏览器仅支持拖出；备忘录支持拖入拖出。用户可以体验以下场景：
+当前系统应用中，文件管理器、浏览器支持拖出；备忘录支持拖入拖出。用户可以体验以下场景：
 
 * 将A设备文件管理器中的图片拖拽至B设备的备忘录应用。
 * 将A设备备忘录中的文本拖拽至B设备的备忘录应用，并在B设备中使用A设备连接的键盘输入，协同操作。
 
 开发者可以根据实际需求，实现组件的拖入或拖出，即可接入跨设备拖拽。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/006MGk4RQx2Q9dF19yLV2w/zh-cn_image_0000002806948050.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C3DB8CD9D54BC289A53CCCA818809D88D00B343DACFF14EEB69711F95C9BCB3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/FPE-CoU8SGKVNhrzHJap0g/zh-cn_image_0000002838587051.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2CD86A0984A57E8D5139411C7A77FF8811A3AE0058C90F53582966233CB3020)
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/fGaOfxnpQW2Y0zJhghLcCA/zh-cn_image_0000002807107962.png?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DC0BA6EC07BACF58E8EF5D77AB4E63213C5257570E410A78B5E1A83E487C9A3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/lxQcCw-SThmnHQnX87vIuQ/zh-cn_image_0000002810587132.png?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=E05A04D0200F8E05EB3EC6A87D433A5E77BDD8608383503E130776C1C87D7168)
 
 1. 用户使用鼠标点击组件，触发拖拽事件。
 2. 应用设置拖拽数据。
@@ -39,6 +39,7 @@ content_hash: sha256:82c81f2c87ad30bc5d9e27caf9e3093affe8a7c3544821c96f3f3589ae4
 
   HarmonyOS NEXT Developer Preview0及以上版本的平板或电脑设备。
 * **使用限制**
+
   + 双端设备需要登录同一华为账号。
   + 双端设备需要打开Wi-Fi和蓝牙开关，并接入同一个局域网。
   + 打开键鼠穿越开关。

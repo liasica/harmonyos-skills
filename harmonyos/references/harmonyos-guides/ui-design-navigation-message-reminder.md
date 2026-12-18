@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-nav
 title: 设置信息提醒
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 组件导航 > 设置信息提醒
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:18+08:00
+scraped_at: 2026-12-19T07:27:32+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:696f6a107bb532c13247cfbd79cb1b9e32451be9532400b386eda495081b562c
+content_hash: sha256:d03b42ef6b0ef49772299b834d4a17933ce49dc12eb19d6510bfc4179db20f5f
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:696f6a107bb532c13247cfbd79cb1b9e32451be9532400b386eda495081
 
 当应用开发者需要在导航组件菜单项右上角附加消息提醒时，可以通过设置标题栏菜单中的[badge](../harmonyos-references/ui-design-hdsnavigation.md#hdsnavigationbadgeiconoptions)属性，实现信息提醒能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/qgccw2fOSx6b3ZHf6X-VzQ/zh-cn_image_0000002805985698.png?HW-CC-KV=V1&HW-CC-Date=20261215T145717Z&HW-CC-Expire=31536000000&HW-CC-Sign=28D9A2E63FE5B550B09900001BC71BCCFA525E1F93080ED9CE89BD0FD904AD8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/gcdCfmRcT0-yrXUD8lCnpQ/zh-cn_image_0000002838524071.png?HW-CC-KV=V1&HW-CC-Date=20261218T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=E835403ED6EE82D37785E10E79765980EDDD2E0D78476922E069AB40FE1236D4)
 
 ## 开发步骤
 

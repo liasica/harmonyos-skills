@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: canvas组件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 画布组件 > canvas组件
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:24+08:00
+scraped_at: 2026-12-19T07:31:10+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:ba60d3c2584f4fc6c1329d0d18704bb7e60d5bb8f07e481340a8e4c1f9e2baf8
+content_hash: sha256:1330f05c7dfd4cd76984ff6267e58ad102485e10028fb8637ff34012ecf1ecfc
 ---
 
 **说明** 
@@ -108,4 +108,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/kchV6P28SRKK72HfzzO8bQ/zh-cn_image_0000002806147820.png?HW-CC-KV=V1&HW-CC-Date=20261215T150024Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DDB718D9952291BCA4BB9089247B057D9719E879C11A591AA722F1F79ACE382)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/zmpNh72zQ2y-xu-zNhlDAw/zh-cn_image_0000002838486275.png?HW-CC-KV=V1&HW-CC-Date=20261218T233110Z&HW-CC-Expire=31536000000&HW-CC-Sign=240B715ED3F9DFCB72FB410B13A81733C42F02C0EB397DABF96EB002BBA32356)

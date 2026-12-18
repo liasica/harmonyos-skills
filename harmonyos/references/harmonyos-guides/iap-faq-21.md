@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-faq-21
 title: developerPayload处理机制及使用建议
 breadcrumb: 指南 > 应用服务 > IAP Kit（应用内支付服务） > IAP Kit常见问题 > developerPayload处理机制及使用建议
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:23:20+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:3b54ae161f78f820f1d51474d92925cebac992fee4e4c8ec881167a18c5d259a
+scraped_at: 2026-12-19T07:28:41+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2e46caac1aa7d2e46a20213d56707692b96a817447fd4430af20556f250a4869
 ---
 
 支持开发者在创建订单/订阅订单时通过传入的[PurchaseParameter](../harmonyos-references/iap-iap.md#purchaseparameter)设置developerPayload字段。developerPayload一般用于识别已支付的购买订单是由哪个应用账号发起的购买，并将此购买订单的相关权益正确发放给对应的应用账号。
@@ -27,7 +27,7 @@ content_hash: sha256:3b54ae161f78f820f1d51474d92925cebac992fee4e4c8ec881167a18c5
 
 **developerPayload使用建议：**
 
-1. 请开发者使用应用帐号相关信息作为developerPayload。
+1. 请开发者使用应用账号相关信息作为developerPayload。
 
-   基于隐私保护的最小化原则，建议开发者使用单向哈希或加密来混淆应用帐号信息生成标识符，并将此标识符作为developerPayload，此标识符应与应用帐号信息固定关联，此标识符在应用账号的整个生命周期内均有效。
+   基于隐私保护的最小化原则，建议开发者使用单向哈希或加密来混淆应用账号信息生成标识符，并将此标识符作为developerPayload，此标识符应与应用账号信息固定关联，此标识符在应用账号的整个生命周期内均有效。
 2. 由于订阅存在developerPayload刷新机制，同时订阅的生命周期可能很长，因此强烈建议开发者不要使用业务订单号作为developerPayload来确定订阅的归属，此方式可能在业务订单失效或丢失时导致无法确定订阅归属。

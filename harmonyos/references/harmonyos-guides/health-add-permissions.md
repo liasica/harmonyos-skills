@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-add-pe
 title: 管理用户授权
 breadcrumb: 指南 > 应用服务 > Health Service Kit（运动健康服务） > 应用开发 > Phone/Tablet应用开发 > 管理用户授权
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:10+08:00
+scraped_at: 2026-12-19T07:28:37+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:da7ea5b690e199c436a2c85f872946913aa6f0688071a9f1207a594eb0ce0d26
+content_hash: sha256:de0827c55002937d0d09c042d83b345826eea160262ba7cdf64800dc8d3233e0
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:da7ea5b690e199c436a2c85f872946913aa6f0688071a9f1207a594eb0c
 
 应用所能操作的用户数据，是用户授权和运动健康服务审批通过的数据权限的交集。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/6YzSsCwHRKir0MVaJQCLoA/zh-cn_image_0000002834466105.png?HW-CC-KV=V1&HW-CC-Date=20261215T145809Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B9B4829D929AA90F34096D542349DEF5A4374394C19704BE1746D7BD1A89581)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/v9EFpKiLQ3KkNChNQUh95w/zh-cn_image_0000002810524888.png?HW-CC-KV=V1&HW-CC-Date=20261218T232837Z&HW-CC-Expire=31536000000&HW-CC-Sign=349084358D8FFD75E21E154B6A63E1E6452D32C7262AD115D676545FCEBEACF3)
 
 ## 接口说明
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-comple
 title: Web加载完成时延分析
 breadcrumb: 最佳实践 > 性能 > 性能分析 > Web加载完成时延分析
 category: best-practices
-scraped_at: 2026-12-16T17:15:22+08:00
+scraped_at: 2026-12-19T07:35:32+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:116a5a06e317dece5bd07c0a208d7df3034d5506b0c4027c8ce768138021868f
+content_hash: sha256:cd13e069e4be80bc6e31e9ba5c37f0774e91627acd7d8d923c5e217bfc94b649
 ---
 
 ## 概述
@@ -18,7 +18,7 @@ Web页面加载流程包括Web组件初始化，请求对应的网页资源后�
 
 **图1** Web页面加载泳道图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Elm1wFSdQ0-QTiQoEPxUuQ/zh-cn_image_0000002835942385.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=47546EB33D61A7E1365C067294F00AA4514F0E14C1393091D943A9577801DF8B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/GE35AApXTEKkTs-GbQkjtw/zh-cn_image_0000002838551415.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=0813CAA48BC78D91335C59115D4BC10250326FD7D28D7D578155D6EF46217443)
 
 **表1** Web页面加载关键Trace点
 
@@ -49,7 +49,7 @@ DevTools是一个Web前端开发调试工具，提供在电脑上调试移动设
 
 **图2** Web加载完成时延分析流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/wVVx_Jd5RP-6aNX2cpa04w/zh-cn_image_0000002807502392.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F013B9E87EF3A2F7B2ED1BA1B0F88C2EA2CE28E5465DF160E5B67BB8F65E227)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/1uAp_c3XQS6eBUfUtZlCoA/zh-cn_image_0000002838551411.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A7B2C4D3E2484A8D0326F771486B565DE3EA0A83FD756E3624FD71A58DEB910)
 
 1. 确定是否存在时延问题。使用DevEco Profiler或录屏工具辅助分析，确认Web组件加载完成时是否存在时延问题。若存在问题，则执行后续分析逻辑。
 2. 确认关键性能瓶颈：使用DevTools分析，关注关键泳道及其中的关键性能问题，了解程序的耗时情况。
@@ -64,16 +64,16 @@ DevTools是一个Web前端开发调试工具，提供在电脑上调试移动设
 
    **图3** Web页面初始化加载起点
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/LBruxHroSJ6D3xoVsoBCzA/zh-cn_image_0000002807782384.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9F420D008C93DD5771A176E1197C99D002447681AE1BCECF6100C4EB04A32C5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/RjZgPG_LTsaRFgqrYfZc2w/zh-cn_image_0000002810391494.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E38A5AE7781A4CD5163144003E7F1A583562729E3B4B21344A38E14F7C0D974)
 
    b. 确定Web加载完成时延Trace结束点。最后一个SkiaOutputSurfaceImplOnGpu::SwapBuffers为终点。该Trace点位于CompositorGpuTh泳道内。该泳道负责GPU光栅化处理，生成信号送图形子系统执行渲染。对应图4的紫色旗标处。
 
    **图4** Web页面初始化加载终点
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/AruvFm_LT-iMdQcigZd1jQ/zh-cn_image_0000002835662385.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=825169648E5737FC645BC9CC28330C9CDAC609EBB0A4CE5251BE6021EA517AD7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/dUH4xtffTjebWH2-WphWZg/zh-cn_image_0000002810391486.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A1B0B2F7EBDF32B1508268C41C010182B929E2A2A8272196AC3D788A9FA4D37)
 2. 缩小Trace图，找到起点和终点，选中起点到终点范围内的Trace图，可查看当前Web页面的点击完成时延。如果该区域内加载完成时延超过900毫秒，使用下文介绍的DevTools进行性能分析。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/UIrH4b9JRHydDrxziQw2zw/zh-cn_image_0000002835942387.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=006E8147AB394E2BB3F47245FF8FEBEC2AA8859DE73A3BE2933FE31B5AED5611)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/0VmLvvVyQu6iNC69T_kPnw/zh-cn_image_0000002838551413.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD4313553F079E143FA986C75C32EA3447B63908CAA2569872CA4D4A52D0CDB1)
 
 ### 使用DevTools分析耗时区域
 
@@ -83,12 +83,12 @@ DevTools是一个Web前端开发调试工具，提供在电脑上调试移动设
 
    **图5** 确定泳道起始点
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/PqmmXuDkSouNn0d64CtxMg/zh-cn_image_0000002807502394.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C5E67BA22342CACD5EB2F64955E3486CF739A11E09DCBA56EAA5DE223E1384E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/VpKAK5EaS12jo2TXAdVeUw/zh-cn_image_0000002810551496.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C4AD35361DFF378555E083D2A0642E41EFCF875AC52CB6DFBC6AF0CEC2C4D22)
 
    **图6** 确定泳道结束点
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/fPnI-6zsRkem3TtjwCdr9w/zh-cn_image_0000002807782386.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A59110C517686C4A8433E7084990C99910EF2502331A154820687288EE47EB9)
-2. 常用泳道概览。DevTools提供了多个泳道为开发者提供性能分析数据，常用泳道如下图所示。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/PcSqCqtsRGeKzWpHPoLpFQ/zh-cn_image_0000002835662387.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=91E451917EA855FE6DCB9FD0B4713D9556B4D198AC590B0E14A12FA6BBCE775D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/ATHSTGjkTqi8BDnEzkT3Ng/zh-cn_image_0000002838551421.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B43FC0A9B73370C77E5C40B322FC0EF53A2085568B052F16DD90AA1FFB38133)
+2. 常用泳道概览。DevTools提供了多个泳道为开发者提供性能分析数据，常用泳道如下图所示。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/vb2ZlwIrSeuKWfzPEzflvA/zh-cn_image_0000002810391496.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AD67FEB31E4BBECB298DC28312E4FF72259553A83B29DA6F16A18267ED10AD3)
 
    由于Web加载完成时延主要问题集中在静态资源请求与主线程任务执行，因此，需要重点关注以下泳道。
 
@@ -118,7 +118,7 @@ DevTools是一个Web前端开发调试工具，提供在电脑上调试移动设
 
    **图7** 网络请求阻塞UI渲染示意Trace图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/NJGmYZ83SLmRUdq-LyXQCQ/zh-cn_image_0000002835942389.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=57AF323605926CB43B348D0952BE120BA59A51B7ACA1CD301A19DFC3505F18AA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/ZxJIXmFiRmGkoCZWjXsdag/zh-cn_image_0000002810391484.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=16A4E9242A4085BD6C1C504556189BFD51634EAB84D283BDEB61303A341861BD)
 2. 网络请求过多、服务器响应慢、无强依赖关系接口串行请求。此时的优化方案如下：
 
    a. 懒加载，减少文件大小，提高加载速度。
@@ -131,15 +131,15 @@ DevTools是一个Web前端开发调试工具，提供在电脑上调试移动设
 
    **图8** 网络请求数量过多示意Trace图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/4hEvC8_cRR6yAeZ4vCPbWQ/zh-cn_image_0000002807502396.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D4A9366CD21472ED4DB3D5CD6A89B2D5A210A6DED3F5E63D7A1D169A6016DE4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/X3yC0wLASauV3CJQA8_q_w/zh-cn_image_0000002810391488.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=83E03F1F7F45BEA6674901CDB803FD0B3F22868095C975CB19674DCFAEAD5802)
 
    **图9** 服务器响应网络请求过慢示意Trace图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/4RCu_tFnQmuzuJNdZ1wu0Q/zh-cn_image_0000002807782388.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=9525AF70546A5A14FE9602BCE4B6CC83886C05DC79C9C5B8FB9F030DBBB44584)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/p9LMVtu-RQ-GABMKsOuwZA/zh-cn_image_0000002838551425.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=D20D61773B081D207B1963B534E6C6AE68EACAF901452C73865D9C817B9E9987)
 
    **图10** 无强依赖接口串行请求示意Trace图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/4-nydfkORhyDhaZol0fp7Q/zh-cn_image_0000002835662389.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6C216109510F7352909C708E3858E44C6329AE6A882A64529432798BC2F3058)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/QLfv4xbwSWWzd11U0LIctg/zh-cn_image_0000002838671437.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=064260CA725E632D1B171C8F0E56D36B3C133EC85981BFB4A8553FDFA6745845)
 
 **JS编译与执行**（分析Main泳道）
 
@@ -147,10 +147,10 @@ DevTools是一个Web前端开发调试工具，提供在电脑上调试移动设
 
 1. 主线程任务执行稀疏，频繁发生任务切换和上下文切换。如下图所示，红框内任务执行情况稀疏，而红框右侧存在任务执行，表明该区域内的主线程任务执行受到其他因素阻塞，通常是由于网络请求过慢或定时器导致的任务滞后。建议检查空白区域对应时间范围内的网络请求，以确定是否存在网络请求缓慢问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/dUT-oBxATv6qBERjL3yNnw/zh-cn_image_0000002835942391.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=8606AC5BCE633761EBD1BDE9C202D3839FF263033D9EF02F50545CB5BAFCD0F7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/I-XkdnWfSBKsWv6g-HoOFg/zh-cn_image_0000002810391492.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C011294D7A446538A4174E1C603B7704A58E90B3C216FF4902FB5558A2238F3)
 2. 长任务会阻塞UI渲染。JS脚本执行时会阻止HTML解析，导致页面白屏或显示未渲染完成的内容。脚本执行时间过长可能由脚本过大或算法时间复杂度过高引起。开发者需要排查脚本内容，延后不必要的脚本执行，优先保障视口内的内容加载。可采取的通用方案包括：[预编译JavaScript生成字节码缓存（Code Cache）](bpta-web-develop-optimization.md#预编译javascript生成字节码缓存code-cache)、减少冗余JavaScript代码，推迟非必要JavaScript代码执行，利用代码分割只加载当前页面需要的代码等。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/Ltt4vhjRQYasQpRVq2HwaA/zh-cn_image_0000002807502398.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FE98EF0614D0FBA43ED7474EE6327ADCD2880118F843D64C9848E138B977266)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/ZfpBb2ZJSrqF79uO7lXU_w/zh-cn_image_0000002838551423.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAD92736B69D1035F20474071966A339C6B5D016014A3C02B0DBCA89F016003D)
 
 ## 优化实践案例
 
@@ -162,7 +162,7 @@ DevTools是一个Web前端开发调试工具，提供在电脑上调试移动设
 
 **问题Trace**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/9r0yAwxxQUaJIcDn29Pv0Q/zh-cn_image_0000002807782390.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=213EE260360765463A9840AB58006DAA23261773BCC4FC9A16AB705F821ADC1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/93TXu4kURIaDcEsuTv2qYA/zh-cn_image_0000002838551419.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=E78F994626569EFD5FA17352104C1132C88D3710EF518DF8004EE1597067F1E7)
 
 **加载流程分析**
 
@@ -201,7 +201,7 @@ DevTools是一个Web前端开发调试工具，提供在电脑上调试移动设
 
 **问题Trace特点**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/QdUnmfxiTGKNpADsTQkgMw/zh-cn_image_0000002835662391.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=004E5A2521CB1B28CCF3002DF68B3955556B842B9965E94A81CB6C614A3CC49B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/ZqmbTqY1Szipud_rgDtY2g/zh-cn_image_0000002838671429.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A6C5FC6CE1A36741BB6D370C202EA265CE3E97D4A86EF8D3D6050ACDC0537C5)
 
 **加载流程分析**
 

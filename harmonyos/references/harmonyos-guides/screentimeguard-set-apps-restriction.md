@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/screentimegua
 title: 设置应用访问限制
 breadcrumb: 指南 > 应用服务 > Screen Time Guard Kit（屏幕时间守护服务） > 应用访问限制 > 设置应用访问限制
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:22+08:00
+scraped_at: 2026-12-19T07:28:51+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:d07c293c963847c400c05e8de73f908388ada9e4edc08acb10691efcfb290d7a
+content_hash: sha256:b016d7dce1f83ae5059f1f3ed0911e724f6a73fb1d4d89e8ac3a271cf938cc6f
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:d07c293c963847c400c05e8de73f908388ada9e4edc08acb10691efcfb2
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/0RKbJR3gTs2Y5hjNwY1Z4w/zh-cn_image_0000002805986704.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E0536D7203D9761825D809B8C59317E175046839AA97F3590B6FE9591A175BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Ld_AyMagQJCl91PWhSlOeA/zh-cn_image_0000002838525071.png?HW-CC-KV=V1&HW-CC-Date=20261218T232851Z&HW-CC-Expire=31536000000&HW-CC-Sign=B288C000621A063B52C1AAD11F8DB00B5A1C35C0DD5E1C7E8EC303403FBA7473)
 
 流程说明：
 

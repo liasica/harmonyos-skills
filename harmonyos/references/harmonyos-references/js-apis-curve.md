@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.curves (插值计算)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.curves (插值计算)
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:45+08:00
+scraped_at: 2026-12-19T07:30:28+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:e784fe82689fcba622673e1617215624ed1131f5474c7d581938dbf0240dc869
+content_hash: sha256:3168c23a19f3d3de40e9dd84a3dc24ce8b3775614e185c42879f48f3d3581dc7
 ---
 
 本模块提供设置动画插值曲线功能，用于构造阶梯曲线对象、三阶贝塞尔曲线对象、弹簧曲线对象、弹性动画曲线对象、弹性跟手动画曲线对象、插值器弹簧曲线对象和自定义曲线对象。
@@ -468,4 +468,4 @@ struct ImageComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Q9v2YfCJRMKlJAWi9l9vzg/zh-cn_image_0000002806146950.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C74ED4BCC2AE0D0C56A361005375EACF6C825E1553D7ECC1C667F9B9DDF03FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/jY8H1MFMQtel92Xzkfkluw/zh-cn_image_0000002838485413.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233026Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2E49D00528367CBFABC093344A75001D385EEAB922724616416F0729129F8DD)

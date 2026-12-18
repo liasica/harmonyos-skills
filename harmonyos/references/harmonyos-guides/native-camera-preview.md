@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-camera
 title: 预览(C/C++)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(C/C++) > 预览(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:02+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:865a32961c3dcd9172a680022addd70baaed5db7825f102c62a2772d310efa88
+scraped_at: 2026-12-19T07:28:13+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:81c4010903c3b2ddabe56cccc577c4debd7b265e46b7d26b803152062e63952b
 ---
 
 预览是启动相机后看见的画面，通常在拍照和录像前执行。
@@ -101,7 +101,7 @@ content_hash: sha256:865a32961c3dcd9172a680022addd70baaed5db7825f102c62a2772d310
        if (ret == CAMERA_OK) {
            OH_LOG_INFO(LOG_APP, "OH_CaptureSession_Start success.");
        } else {
-           OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Start failed. %d ", ret);
+           OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Start failed. %{public}d.", ret);
        }
        return ret;
    }
@@ -115,7 +115,7 @@ content_hash: sha256:865a32961c3dcd9172a680022addd70baaed5db7825f102c62a2772d310
        if (ret == CAMERA_OK) {
            OH_LOG_INFO(LOG_APP, "OH_CaptureSession_Stop success.");
        } else {
-           OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Stop failed. %d ", ret);
+           OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Stop failed. %{public}d.", ret);
        }
        return ret;
    }
@@ -146,7 +146,7 @@ content_hash: sha256:865a32961c3dcd9172a680022addd70baaed5db7825f102c62a2772d310
   ```
   void PreviewOutputOnError(Camera_PreviewOutput *previewOutput, Camera_ErrorCode errorCode)
   {
-      OH_LOG_INFO(LOG_APP, "PreviewOutput errorCode = %{public}d", errorCode);
+      OH_LOG_ERROR(LOG_APP, "PreviewOutput errorCode = %{public}d", errorCode);
   }
   ```
 

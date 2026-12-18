@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bytecode-obfu
 title: ArkGuard字节码混淆原理及功能
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard字节码混淆工具 > ArkGuard字节码混淆原理及功能
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:56+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:31f7daa3029a73ee6ae37cfb39cfb504e2e57032046f8f62455f9d77d41be5ff
+scraped_at: 2026-12-19T07:27:07+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:ba57c6d5f0bd69a93a0f5e3f823deb7865a38a45740cc2b621938ed232dde781
 ---
 
 ## 术语清单
@@ -99,7 +99,7 @@ test(a2);
 
 下图为应用编译的简要流程图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/jkyh0YLEQe60bcMBAt5DSw/zh-cn_image_0000002806144502.png?HW-CC-KV=V1&HW-CC-Date=20261215T145655Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CCB039CEFE0C8FACDBBB78D24452D8D59A64963807D6EE228EE687847F654EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/CeEZhxS9Tj6WQSAG1eJ4Yg/zh-cn_image_0000002810523036.png?HW-CC-KV=V1&HW-CC-Date=20261218T232707Z&HW-CC-Expire=31536000000&HW-CC-Sign=59C4B87DBB50EFB2DC2E840852114C7D31BE847DAD3740E487827177CAF93194)
 
 开发者可以在模块的build-profile.json5配置文件中开启混淆功能，详细参考[字节码混淆开启指南](bytecode-obfuscation-guide.md)，从而在编译打包的过程中自动对abc进行混淆处理。
 
@@ -674,7 +674,7 @@ entry
    const moduleName = './file2';         // moduleName对应的路径名file2应该被保留
    const module2 = import(moduleName);
    ```
-3. 在使用[跨包路由](arkts-navigation-cross-package.md)进行路由跳转时，传递给动态路由的路径应该被保留。动态路由提供系统路由表和自定义路由表两种方式。若采用自定义路由表进行跳转，配置白名单的方式与上述第二种动态引用场景一致。而若采用系统路由表进行跳转，则需要将模块下resources/base/profile/route\_map.json5文件中pageSourceFile字段对应的路径添加到白名单中。
+3. 在使用[跨包路由](arkts-navigation-cross-package.md)进行路由跳转时，传递给动态路由的路径应该被保留。动态路由提供系统路由表和自定义路由表两种方式。若采用自定义路由表进行跳转，配置白名单的方式与上述第二种动态导入场景一致。而若采用系统路由表进行跳转，则需要将模块下resources/base/profile/route\_map.json5文件中pageSourceFile字段对应的路径添加到白名单中。
 
    ```json5
    {

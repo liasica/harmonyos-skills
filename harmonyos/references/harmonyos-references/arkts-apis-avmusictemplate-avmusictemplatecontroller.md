@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (AVMusicTemplateController)
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > ArkTS API > @ohos.multimedia.avMusicTemplate (音频模板) > Class (AVMusicTemplateController)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:59+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:716f18690e46d148d798d4bae8fb4f90dc2d7b0417fa030d57a426276b347c8d
+scraped_at: 2026-12-19T07:33:35+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:4af833ff314242322ddbe146845894da971bd76e521f255ec0b08a91467ec87c
 ---
 
 音频模板控制器，可以获得音频模板控制器唯一的标识，用于与接入音频模板的媒体应用数据交互。
@@ -75,7 +75,7 @@ export class ControllerManager {
   public async queryMainTabs(): Promise<avMusicTemplate.MediaTab[]> {
     let tabs: avMusicTemplate.MediaTab[] = [];
     if (!this.controller) {
-      console.info(TAG, 'queryMainTabs: controller is undefined')
+      console.error(TAG, 'queryMainTabs: controller is undefined')
       return tabs;
     }
     try {
@@ -1065,7 +1065,7 @@ export class ControllerManager {
       let dialogInfo: avMusicTemplate.DialogInfo | undefined =
         await this.controller?.requestDialogInfo(actionType, actionInfo);
       if (!dialogInfo?.dialogId || dialogInfo?.dialogId === '') {
-        console.info(TAG, 'requestDialogInfo fail')
+        console.error(TAG, 'requestDialogInfo fail')
         return undefined;
       }
       console.info('Succeeded in requesting dialog info.');
@@ -1137,7 +1137,7 @@ export class ControllerManager {
       let dialogInfo: avMusicTemplate.DialogInfo | undefined =
         await this.controller?.handleMemberPurchase(memberPurchaseInfo);
       if (!dialogInfo?.dialogId || dialogInfo?.dialogId === '') {
-        console.info(TAG, 'handleMemberPurchase fail')
+        console.error(TAG, 'handleMemberPurchase fail')
         return undefined;
       }
       console.info('Succeeded in handling member purchase.');

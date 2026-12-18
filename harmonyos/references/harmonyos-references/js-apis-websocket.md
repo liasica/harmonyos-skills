@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-w
 title: "@ohos.net.webSocket (WebSocket连接)"
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > ArkTS API > @ohos.net.webSocket (WebSocket连接)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:04+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:a2f7826dd7d2906686dbc25b27b0dac590f719a8f57ba03bd43a52d956e009d4
+scraped_at: 2026-12-19T07:32:32+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6aaa3dd357e3adb345cdf7f4357ce1248dcbe85695c251907af4d74025a01a67
 ---
 
 给第三方应用提供webSocket客户端和服务端服务器，实现客户端与服务端的双向连接。
 
-客户端：使用WebSocket建立服务器与客户端的双向连接，需要先通过[createWebSocket](js-apis-websocket.md#websocketcreatewebsocket)方法创建[WebSocket](js-apis-websocket.md#websocket)对象，然后通过[connect](js-apis-websocket.md#connect)方法连接到服务器。当连接成功后，客户端会收到[open](js-apis-websocket.md#onopen)事件的回调，之后客户端就可以通过[send](js-apis-websocket.md#send)方法与服务器进行通信。当服务器发信息给客户端时，客户端会收到[message](js-apis-websocket.md#onmessage)事件的回调。当客户端想要取消此连接时，通过调用[close](js-apis-websocket.md#close)方法主动断开连接后，客户端会收到[close](js-apis-websocket.md#onclose)事件的回调。若在上述任一过程中发生错误，客户端会收到[error](js-apis-websocket.md#onerror)事件的回调。
+客户端：使用WebSocket建立服务器与客户端的双向连接，需要先通过[createWebSocket()](js-apis-websocket.md#websocketcreatewebsocket)方法创建[WebSocket](js-apis-websocket.md#websocket)对象，然后通过[connect()](js-apis-websocket.md#connect)方法连接到服务器。当连接成功后，客户端会收到[open](js-apis-websocket.md#onopen)事件的回调，之后客户端就可以通过[send()](js-apis-websocket.md#send)方法与服务器进行通信。当服务器发信息给客户端时，客户端会收到[message](js-apis-websocket.md#onmessage)事件的回调。当客户端想要取消此连接时，通过调用[close()](js-apis-websocket.md#close)方法主动断开连接后，客户端会收到[close](js-apis-websocket.md#onclose)事件的回调。若在上述任一过程中发生错误，客户端会收到[error](js-apis-websocket.md#onerror)事件的回调。
 
-服务端：（从API version 23开始支持全设备使用，之前仅支持TV设备使用）使用WebSocket建立服务器与客户端的双向连接，需要先通过[createWebSocketServer](js-apis-websocket.md#websocketcreatewebsocketserver19)方法创建[WebSocketServer](js-apis-websocket.md#websocketserver19)对象，然后通过[start](js-apis-websocket.md#start19)方法启动服务器，监听客户端的申请建链的消息。当连接成功后，服务端会收到[connect](js-apis-websocket.md#onconnect19)事件的回调，之后服务端可以通过[send](js-apis-websocket.md#send19)方法与客户端进行通信，或者通过[listAllConnections](js-apis-websocket.md#listallconnections19)方法列举出当前与服务端建链的所有客户端信息。当客户端给服务端发消息时，服务端会收到[messageReceive](js-apis-websocket.md#onmessagereceive19)事件回调。当服务端想断开与某个客户端的连接时，可以通过调用[close](js-apis-websocket.md#close19)方法主动断开与某个客户端的连接，之后服务端会收到[close](js-apis-websocket.md#onclose19)事件的回调。当服务端想停止service时，可以调用[stop](js-apis-websocket.md#stop19)方法。若在上述任一过程中发生错误，服务端会收到[error](js-apis-websocket.md#onerror19)事件的回调。
+服务端：（从API version 23开始支持全设备使用，之前仅支持TV设备使用）使用WebSocket建立服务器与客户端的双向连接，需要先通过[createWebSocketServer()](js-apis-websocket.md#websocketcreatewebsocketserver19)方法创建[WebSocketServer](js-apis-websocket.md#websocketserver19)对象，然后通过[start()](js-apis-websocket.md#start19)方法启动服务器，监听客户端的申请建链的消息。当连接成功后，服务端会收到[connect](js-apis-websocket.md#onconnect19)事件的回调，之后服务端可以通过[send()](js-apis-websocket.md#send19)方法与客户端进行通信，或者通过[listAllConnections()](js-apis-websocket.md#listallconnections19)方法列举出当前与服务端建链的所有客户端信息。当客户端给服务端发消息时，服务端会收到[messageReceive](js-apis-websocket.md#onmessagereceive19)事件回调。当服务端想断开与某个客户端的连接时，可以通过调用[close()](js-apis-websocket.md#close19)方法主动断开与某个客户端的连接，之后服务端会收到[close](js-apis-websocket.md#onclose19)事件的回调。当服务端想停止service时，可以调用[stop()](js-apis-websocket.md#stop19)方法。若在上述任一过程中发生错误，服务端会收到[error](js-apis-websocket.md#onerror19)事件的回调。
 
 **说明** 
 
@@ -48,7 +48,7 @@ let ws: webSocket.WebSocket = webSocket.createWebSocket();
 
 ## WebSocket
 
-在调用WebSocket的方法前，需要先通过[webSocket.createWebSocket](js-apis-websocket.md#websocketcreatewebsocket)创建一个WebSocket。
+在调用WebSocket的方法前，需要先通过[webSocket.createWebSocket()](js-apis-websocket.md#websocketcreatewebsocket)创建一个WebSocket。
 
 ### connect
 
@@ -533,7 +533,7 @@ promise.then((value: boolean) => {
 
 on(type: 'open', callback: AsyncCallback<Object>): void
 
-订阅WebSocket的打开事件，使用callback异步回调。该事件用于指示WebSocket是否连接成功。该接口需要在调用[connect](js-apis-websocket.md#connect)发起连接请求前调用。
+订阅WebSocket的打开事件，使用callback异步回调。该事件用于指示WebSocket是否连接成功。该接口需要在调用[connect()](js-apis-websocket.md#connect)发起连接请求前调用。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -606,7 +606,7 @@ ws.off('open', callback1);
 
 on(type: 'openInfo', callback: AsyncCallback<WebSocketOpenInfo>): void
 
-订阅WebSocket的打开信息事件，使用callback异步回调。该事件用于获取WebSocket连接成功后的详细信息。该接口需要在调用[connect](js-apis-websocket.md#connect)发起连接请求前调用。
+订阅WebSocket的打开信息事件，使用callback异步回调。该事件用于获取WebSocket连接成功后的详细信息。该接口需要在调用[connect()](js-apis-websocket.md#connect)发起连接请求前调用。
 
 **起始版本：** 26.0.0
 
@@ -998,7 +998,7 @@ let ws: webSocket.WebSocketServer = webSocket.createWebSocketServer();
 
 ## WebSocketServer19+
 
-在调用WebSocketServer方法前，需要先通过[webSocket.createWebSocketServer](js-apis-websocket.md#websocketcreatewebsocketserver19)创建一个WebSocketServer。
+在调用WebSocketServer方法前，需要先通过[webSocket.createWebSocketServer()](js-apis-websocket.md#websocketcreatewebsocketserver19)创建一个WebSocketServer。
 
 ### start19+
 
@@ -1573,7 +1573,7 @@ localServer.off('error');
 | pingInterval21+ | number | 否 | 是 | 自定义[心跳检测](../harmonyos-guides/websocket-connection.md#场景介绍)时间，默认为30s。每pingInterval周期会发起心跳检测，设置为0则表示关闭心跳检测。最大值：30000s，最小值：0s。 |
 | pongTimeout21+ | number | 否 | 是 | 自定义发起心跳检测后，超时断开时间，默认为30s。发起心跳检测后若pongTimeout时间未响应则断开连接。最大值：30000s，最小值：0s。pongTimeout须小于等于pingInterval。 |
 | minSupportTlsProtocol | [TlsProtocol](js-apis-websocket.md#tlsprotocol) | 否 | 是 | 自定义支持的最低TLS协议版本。例如：设置该参数为TLS\_V\_1\_1，则客户端可支持TLS协议版本有TLS1.1、TLS1.2、TLS1.3。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。 |
-| supportOriginPort | boolean | 否 | 是 | Origin是WebSocket握手请求中的HTTP请求头字段，用于标识请求来源，服务端可据此进行来源校验。该参数用于控制Origin字段是否携带自定义端口号。默认值为false。设置为true时：  - 调用[connect](js-apis-websocket.md#connect)接口后，若其第一个参数url中指定的协议为ws，且显式指定的端口号不是80，则Origin字段中会携带对应的端口；其他情况不携带端口号。  - 调用[connect](js-apis-websocket.md#connect)接口后，若其第一个参数url中指定的协议为wss，且显式指定的端口号不是443，则Origin字段中会携带对应的端口号；其他情况不携带端口号。  设置为false时，Origin字段不会携带端口号。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。 |
+| supportOriginPort | boolean | 否 | 是 | Origin是WebSocket握手请求中的HTTP请求头字段，用于标识请求来源，服务端可据此进行来源校验。该参数用于控制Origin字段是否携带自定义端口号。默认值为false。设置为true时：  - 调用[connect()](js-apis-websocket.md#connect)接口后，若其第一个参数url中指定的协议为ws，且显式指定的端口号不是80，则Origin字段中会携带对应的端口；其他情况不携带端口号。  - 调用[connect()](js-apis-websocket.md#connect)接口后，若其第一个参数url中指定的协议为wss，且显式指定的端口号不是443，则Origin字段中会携带对应的端口号；其他情况不携带端口号。  设置为false时，Origin字段不会携带端口号。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。 |
 
 ## ClientCert11+
 

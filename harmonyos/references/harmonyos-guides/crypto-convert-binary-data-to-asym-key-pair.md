@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-conver
 title: 指定二进制数据转换非对称密钥对(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 指定二进制数据转换非对称密钥对(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:50+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:89829cc18428bf795fbe377b9aa865e91afe0479d25a5b3ba00ef70e95660026
+scraped_at: 2026-12-19T07:27:36+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:09046532dc426f48d626db20ab52a86095dd39d4ad91d799214a36320aff507b
 ---
 
 以RSA、ECC、SM2为例，根据指定的非对称密钥二进制数据，生成非对称密钥对（KeyPair），即将外部或存储的二进制数据转换为算法库的密钥对象，该对象可用于后续的加解密等操作。
@@ -158,7 +158,7 @@ content_hash: sha256:89829cc18428bf795fbe377b9aa865e91afe0479d25a5b3ba00ef70e956
       }
     } catch (err) {
       let e: BusinessError = err as BusinessError;
-      console.error(`get key pair failed: errCode: ${e.code}, message: ${e.message}`);
+      console.error(`convertKeySync failed: errCode: ${e.code}, message: ${e.message}`);
       // ...
     }
   }
@@ -281,7 +281,7 @@ async function main() {
       }
     } catch (err) {
       let e: BusinessError = err as BusinessError;
-      console.error(`get key pair failed: errCode: ${e.code}, message: ${e.message}`);
+      console.error(`convertKeySync failed: errCode: ${e.code}, message: ${e.message}`);
       // ...
     }
   }

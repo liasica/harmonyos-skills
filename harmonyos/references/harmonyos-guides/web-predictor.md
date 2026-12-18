@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-predictor
 title: 加速Web页面的访问
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页加载与浏览记录 > 加速Web页面的访问
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:42+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:a583ae8b8004ae262896b5300722a7c7b635af8df1be2207512a5f4629e00c36
+scraped_at: 2026-12-19T07:27:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:e6a93a8775cfab11ffa434538ae6c88bda417fa7e2976fc4c8b86706bfb5466e
 ---
 
 当Web页面加载缓慢时，可以使用预连接、预加载和预获取POST请求的能力加速Web页面的访问。
 
-针对Web页面加载性能优化的详细内容请参考[Web页面加载优化性能指导](../best-practices/bpta-web-develop-optimization.md#section128761465256)。
+针对Web页面加载性能优化的详细内容请参考[Web页面加载优化性能指导](../doccenter-app-quality/bpta-web-develop-optimization.md#web页面加载性能优化指导)。
 
 ## 预解析和预连接
 

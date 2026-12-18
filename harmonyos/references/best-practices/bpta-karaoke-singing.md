@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-karaoke-si
 title: K歌解决方案
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > K歌解决方案
 category: best-practices
-scraped_at: 2026-12-16T17:15:20+08:00
-doc_updated_at: 2026-09-02
-content_hash: sha256:313429b47c897a006ce42a6dacd9f36d87625e73e83f49b778a5774ca9f4916b
+scraped_at: 2026-12-19T07:35:30+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:4717f9ebf123733aaa6327067005b4eaecfff5ffbc79c237be67315f4d05fdff
 ---
 
 ## 概述
 
-本文适用于K歌应用的开发，针对市场上主流K歌应用的常见场景，介绍了如何基于[Interface (AudioCapturer)](../harmonyos-references/arkts-apis-audio-audiocapturer.md)、[Interface (AudioRenderer)](../harmonyos-references/arkts-apis-audio-audiorenderer.md)、[Interface (AudioLoopback)](../harmonyos-references/arkts-apis-audio-audioloopback.md)、[Interface (AudioRoutingManager)](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md)、[Interface (AVPlayer)](../harmonyos-references/arkts-apis-media-avplayer.md)开发一个K歌应用。本文指导开发者实现[原唱和伴奏同步播放](bpta-karaoke-singing.md#section1431816338165)、[K歌录音采集](bpta-karaoke-singing.md#section5737811161413)、[人声和伴奏混音合成](bpta-karaoke-singing.md#section16271239854)、[K歌音频耳返](bpta-karaoke-singing.md#section728015301074)、[K歌混响音效](bpta-karaoke-singing.md#section4522123111718)、[K歌设备检测管理](bpta-karaoke-singing.md#section123557411719)等K歌常见功能。
+本文适用于K歌应用的开发，针对市场上主流K歌应用的常见场景，介绍了如何基于[Interface (AudioCapturer)](../harmonyos-references/arkts-apis-audio-audiocapturer.md)、[Interface (AudioRenderer)](../harmonyos-references/arkts-apis-audio-audiorenderer.md)、[Interface (AudioLoopback)](../harmonyos-references/arkts-apis-audio-audioloopback.md)、[Interface (AudioRoutingManager)](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md)、[Interface (AVPlayer)](../harmonyos-references/arkts-apis-media-avplayer.md)开发一个K歌应用。本文指导开发者实现[原唱和伴奏同步播放](bpta-karaoke-singing.md#原唱和伴奏同步播放)、[K歌录音采集](bpta-karaoke-singing.md#k歌录音采集)、[人声和伴奏混音合成](bpta-karaoke-singing.md#人声和伴奏混音合成)、[K歌音频耳返](bpta-karaoke-singing.md#k歌音频耳返)、[K歌混响音效](bpta-karaoke-singing.md#k歌混响音效)、[K歌设备检测管理](bpta-karaoke-singing.md#k歌设备检测管理)等K歌常见功能。
 
 ## 场景分析
 
@@ -20,7 +20,7 @@ K歌各功能的实现方式如下表所示：
 | --- | --- |
 | 原唱和伴奏同步播放 | [OH\_AVPlayer](../harmonyos-references/capi-avplayer-oh-avplayer.md) |
 | K歌录音采集 | AudioCapturer |
-| 人声和伴奏混音合成 | Native PCM混音算法，参考[人声和伴奏混音合成](bpta-karaoke-singing.md#section16271239854) |
+| 人声和伴奏混音合成 | Native PCM混音算法，参考[人声和伴奏混音合成](bpta-karaoke-singing.md#人声和伴奏混音合成) |
 | K歌音频耳返 | 硬件耳返：AudioLoopback  软件耳返：AudioCapturer + AudioRenderer |
 | K歌混响音效 | [AudioLoopbackReverbPreset](../harmonyos-references/arkts-apis-audio-e.md#audioloopbackreverbpreset21) |
 | K歌设备检测管理 | AudioRoutingManager |
@@ -31,7 +31,7 @@ K歌各功能的实现方式如下表所示：
 
 在K歌时，单击首页中的原唱和伴奏按钮，可以实时选择播放带人声的原版音乐或者播放纯伴奏音乐。单击首页面底部的音量按钮，弹出音量设置面板，通过设置伴奏音量可以调整播放器的音量。伴奏音量设置如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/1uZgAeyHQC-Na3x-UkqA2w/zh-cn_image_0000002835547679.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A0C41588A11CB2C017F9AB94873496897BC20BA488D096D52D80B6D874EE565 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/AW9l70tfSCOj5681jwmluw/zh-cn_image_0000002811006862.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B459716DF49EB0A314DFDC87B7E314FA8190F43733989E85C403622BD820BBC)
 
 ### 实现原理
 
@@ -52,7 +52,7 @@ g_originalPlayer = OH_AVPlayer_Create();
 g_accompanimentPlayer = OH_AVPlayer_Create();
 ```
 
-2. 根据播放模式，通过[OH\_AVPlayer\_SetVolume()](../harmonyos-references/capi-avplayer-h.md#oh_avplayer_setvolume)设置原唱播放器和伴奏播放器的音量。
+1. 根据播放模式，通过[OH\_AVPlayer\_SetVolume()](../harmonyos-references/capi-avplayer-h.md#oh_avplayer_setvolume)设置原唱播放器和伴奏播放器的音量。
 
 ```cpp
 if (g_playMode == PlayMode::ORIGINAL) {
@@ -71,7 +71,7 @@ if (g_accompanimentPlayer) {
 }
 ```
 
-3. 通过[OH\_AVPlayer\_SetOnInfoCallback()](../harmonyos-references/capi-avplayer-h.md#oh_avplayer_setoninfocallback)设置原唱播放器的消息回调监听函数，在回调函数中获取原唱播放器的当前播放位置。
+1. 通过[OH\_AVPlayer\_SetOnInfoCallback()](../harmonyos-references/capi-avplayer-h.md#oh_avplayer_setoninfocallback)设置原唱播放器的消息回调监听函数，在回调函数中获取原唱播放器的当前播放位置。
 
 ```cpp
 // Set original player callback
@@ -92,7 +92,7 @@ static void OnOriginalInfo([[maybe_unused]] OH_AVPlayer *player, AVPlayerOnInfoT
 }
 ```
 
-4. 通过[OH\_AVPlayer\_Seek()](../harmonyos-references/capi-avplayer-h.md#oh_avplayer_seek)设置两个播放器跳转到相同的播放位置。
+1. 通过[OH\_AVPlayer\_Seek()](../harmonyos-references/capi-avplayer-h.md#oh_avplayer_seek)设置两个播放器跳转到相同的播放位置。
 
 ```cpp
 if (g_originalPlayer) {
@@ -110,7 +110,7 @@ g_position = position;
 
 K歌过程中需要录制麦克风采集的音频数据，用于后续人声和伴奏的混音合成、耳返以及K歌文件的保存。单击首页面底部的录制按钮，开始录音采集。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/m613PESnRX2DlOAPvwigww/zh-cn_image_0000002835547675.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB5D14F32864646D11C1A38597AB045D689FAE168A854F5277B2C39D1243C7F7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/K-Tt0THxRze46mCMByfAag/zh-cn_image_0000002839126757.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=44F060B5CBD5C28C39390203C21AD7F68BEDEFF4852CC00A3D4A7F440635A778)
 
 ### 实现原理
 
@@ -148,7 +148,7 @@ try {
 }
 ```
 
-2. 通过[on('readData')](../harmonyos-references/arkts-apis-audio-audiocapturer.md#onreaddata11)设置录音回调，将接收到的PCM音频数据保存到文件中。
+1. 通过[on('readData')](../harmonyos-references/arkts-apis-audio-audiocapturer.md#onreaddata11)设置录音回调，将接收到的PCM音频数据保存到文件中。
 
 ```typescript
 this.audioCapturer.on('readData', (buffer: ArrayBuffer): void => {
@@ -169,7 +169,7 @@ this.audioCapturer.on('readData', (buffer: ArrayBuffer): void => {
 });
 ```
 
-3. 通过[start()](../harmonyos-references/arkts-apis-audio-audiocapturer.md#start8)启动录音。
+1. 通过[start()](../harmonyos-references/arkts-apis-audio-audiocapturer.md#start8)启动录音。
 
 ```typescript
 // Start AudioCapturer
@@ -182,11 +182,11 @@ await this.audioCapturer.start();
 
 录音后将人声和伴奏混音并合成一个文件，文件可以直接预览、导出或发布。单击首页面底部的音量按钮，弹出音量设置面板，打开混录模式，可以启用混音合成功能。混录模式设置如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/PHE_lnlgQCyX7dF9AGWPYA/zh-cn_image_0000002835387707.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AF0D358A5CFD08DD287A8DC6036796C651D5004335D3495F1F5CB5D600F48F7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/bBRQOzi9Ra6MgETEKQpQxQ/zh-cn_image_0000002811006862.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C9F5D7107434175AB526C25887CEACDA6A4C17AE130971599356B895119ED5A)
 
 ### 实现原理
 
-提取[K歌录音采集](bpta-karaoke-singing.md#section5737811161413)保存的人声PCM数据，然后与伴奏的PCM数据进行混合。混合时保持人声不变，按照伴奏的音量调整伴奏PCM数据。
+提取[K歌录音采集](bpta-karaoke-singing.md#k歌录音采集)保存的人声PCM数据，然后与伴奏的PCM数据进行混合。混合时保持人声不变，按照伴奏的音量调整伴奏PCM数据。
 
 **说明** 
 
@@ -228,7 +228,7 @@ bool LoadVoicePcm(char *voicePath, std::vector<uint8_t> &voicePcmData) {
 }
 ```
 
-2. 读取伴奏PCM数据。
+1. 读取伴奏PCM数据。
 
 ```cpp
 RawFile *rawFile = OH_ResourceManager_OpenRawFile(g_resourceManager, wavFileName.c_str());
@@ -257,7 +257,7 @@ g_accompanimentPcmData.assign(wavData.begin() + WAV_HEADER_SIZE, wavData.end());
 g_accompanimentLoaded = true;
 ```
 
-3. 混合人声PCM数据和伴奏PCM数据。
+1. 混合人声PCM数据和伴奏PCM数据。
 
 ```cpp
 // Simple mixing: voice + accompaniment * musicVolume
@@ -294,7 +294,7 @@ for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
 
 耳返是指通过耳机系统将音频实时传输到耳机中，让使用者能够听到自己的声音、伴奏或其它需要的信息。在K歌类应用中，将录制的人声和背景音乐实时传输到耳机中，使用户通过反馈即时调整，获得更好的使用体验。单击首页面底部的音量按钮，弹出音量设置面板，可以在耳返模式中设置硬件耳返、软件耳返，可以调节耳返音量。耳返设置如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/r_q6h-q_R4KXb5TFtZi-dA/zh-cn_image_0000002835547673.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=132138D7D8DA0400D717EE3451B9C3A5F225DD4EC6F18A50AC7ECD35A0B099E4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/V2TGOOZrS-q_lf4ohhHpZg/zh-cn_image_0000002811166848.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=52AD6D59F4113593FBE2FB658205C4B9AA7F61690F53599EDF617EF959AB6A7F)
 
 ### 实现原理
 
@@ -346,10 +346,10 @@ for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
   }
   ```
 
-2. 软件耳返。
+1. 软件耳返。
 
-* 根据[K歌录音采集](bpta-karaoke-singing.md#section5737811161413)保存录制的音频数据用于耳返播放。
-* 通过[audio.createAudioRenderer()](../harmonyos-references/arkts-apis-audio-f.md#audiocreateaudiorenderer8)创建音频播放器，播放参数与[K歌录音采集](bpta-karaoke-singing.md#section5737811161413)的录音参数相同。
+* 根据[K歌录音采集](bpta-karaoke-singing.md#k歌录音采集)保存录制的音频数据用于耳返播放。
+* 通过[audio.createAudioRenderer()](../harmonyos-references/arkts-apis-audio-f.md#audiocreateaudiorenderer8)创建音频播放器，播放参数与[K歌录音采集](bpta-karaoke-singing.md#k歌录音采集)的录音参数相同。
 
   ```typescript
   this.audioRenderer = await audio.createAudioRenderer({
@@ -365,7 +365,7 @@ for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
     }
   });
   ```
-* 通过[on('writeData')](../harmonyos-references/arkts-apis-audio-audiorenderer.md#onwritedata11)设置播放回调，将[K歌录音采集](bpta-karaoke-singing.md#section5737811161413)录制的PCM音频数据写入到回调事件中。
+* 通过[on('writeData')](../harmonyos-references/arkts-apis-audio-audiorenderer.md#onwritedata11)设置播放回调，将[K歌录音采集](bpta-karaoke-singing.md#k歌录音采集)录制的PCM音频数据写入到回调事件中。
 
   ```typescript
   let bufferSize: number = this.recordedBytes;
@@ -418,7 +418,7 @@ for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
 
 混响是K歌核心音频美化功能，通过模拟不同的环境效果，让声音更饱满通透。单击首页面底部的音效按钮，弹出音效设置面板，可以选择不同的混响音效。音效设置面板如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/iOqw081HSRWkqMAkosAj1g/zh-cn_image_0000002835547681.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=D621AE8A1C3BA0D04B5A7B41BEE9CDE07951CCBC4448CE0DE4B562E8FEBEFC76 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/zTcgcnoPTnqZKqha6aK81w/zh-cn_image_0000002839206769.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFFC8B7DDD94D8632B9C2C0CBB5FFA5653FAA5AA768DBC2FF4C2D05E5C6F44F3)
 
 ### 实现原理
 
@@ -466,7 +466,7 @@ setReverbEffect(preset: audio.AudioLoopbackReverbPreset): void {
 
 单击首页面底部的设备按钮，弹出设备面板，用于显示设备连接状态。设备面板如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/uyBhQZ_OTvup0cLWj5ZVgw/zh-cn_image_0000002807107956.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=50F2D856AD04276054A1EBDAF765D1851D732BDBE034140FE4E62A8DBBEE6261 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/C3eTILtGQWOZ61kPM5lS3Q/zh-cn_image_0000002811006864.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A9534F8A1A8FBD430A346DDBEDFF8ADBE014873BBDE74CCA92938EF284CC0A1)
 
 ### 实现原理
 
@@ -482,7 +482,7 @@ this.audioManager = audio.getAudioManager();
 this.audioRoutingManager = this.audioManager.getRoutingManager();
 ```
 
-2. 通过[on('deviceChange')](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md#ondevicechange9)监听音频设备连接状态的变化。
+1. 通过[on('deviceChange')](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md#ondevicechange9)监听音频设备连接状态的变化。
 
 ```typescript
 const listener = async (deviceChangeInfo: audio.DeviceChangeAction): Promise<void> => {
@@ -513,7 +513,7 @@ this.deviceChangeListener = listener;
 this.audioRoutingManager?.on('deviceChange', audio.DeviceFlag.ALL_DEVICES_FLAG, listener);
 ```
 
-3. 通过[getDevices()](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md#getdevices9)获取音频设备列表，通过设备的[DeviceType](../harmonyos-references/arkts-apis-audio-e.md#devicetype)获取有线耳机和蓝牙耳机的状态，通过设备名称获取蓝牙耳机的名称。
+1. 通过[getDevices()](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md#getdevices9)获取音频设备列表，通过设备的[DeviceType](../harmonyos-references/arkts-apis-audio-e.md#devicetype)获取有线耳机和蓝牙耳机的状态，通过设备名称获取蓝牙耳机的名称。
 
 ```typescript
 const allDevices: audio.AudioDeviceDescriptors =
@@ -557,7 +557,7 @@ isBluetoothHeadsetType(deviceType: number): boolean {
 }
 ```
 
-4. 检测到有线耳机断开后，关闭耳返并提示用户。
+1. 检测到有线耳机断开后，关闭耳返并提示用户。
 
 ```typescript
 // Handle wired headset disconnect

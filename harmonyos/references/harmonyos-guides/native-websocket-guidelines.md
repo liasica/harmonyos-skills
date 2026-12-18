@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-websoc
 title: 使用WebSocket访问网络(C/C++)
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 访问网络 > 使用WebSocket访问网络(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:30+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:bfb2c108f3976fb4cb0608d57e3285cf48d5586d52a1b1cee657d83b63dd4e1d
+scraped_at: 2026-12-19T07:27:49+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:acc4946e63339cd6a98416f5a41918083997fa7a0390ecdca9669da503fc1027
 ---
 
 ## 场景介绍
@@ -194,7 +194,7 @@ libnet_websocket.so
    }
    ```
 
-   ConnectWebsocket函数接收一个WebSocket URL并尝试连接，连接成功返回true，否则返回false。在创建代表WebSocket客户端的WebSocket结构体指针前，需要定义以下回调函数：连接开启时的onOpen回调、接收普通消息的onMessage回调、接收错误消息的onError回调、接收关闭消息的onClose回调。在示例代码中，还调用了[OH\_WebSocketClient\_Send](../harmonyos-references/capi-net-websocket-h.md#oh_websocketclient_send)、[OH\_WebSocketClient\_Close](../harmonyos-references/capi-net-websocket-h.md#oh_websocketclient_close)等函数向服务器发送消息，主动关闭WebSocket连接。
+   ConnectWebsocket函数接收一个WebSocket URL并尝试连接，连接成功返回true，否则返回false。在创建代表WebSocket客户端的WebSocket结构体指针前，需要定义以下回调函数：连接开启时的onOpen回调、接收普通消息的onMessage回调、接收错误消息的onError回调、接收关闭消息的onClose回调。在示例代码中，还调用了[OH\_WebSocketClient\_Send()](../harmonyos-references/capi-net-websocket-h.md#oh_websocketclient_send)、[OH\_WebSocketClient\_Close()](../harmonyos-references/capi-net-websocket-h.md#oh_websocketclient_close)等函数向服务器发送消息，主动关闭WebSocket连接。
 2. 将通过napi封装好的napi\_value类型对象初始化导出，通过外部函数接口，将函数暴露给JavaScript使用。示例代码中，ConnectWebsocket函数就会作为外部函数Connect暴露出去；SendMessage函数作为外部函数Send暴露出去；CloseWebsocket函数作为外部函数Close暴露出去。
 
    ```
@@ -333,7 +333,7 @@ libnet_websocket.so
 
    注意：如图所示，在add\_library中的entry是工程自动生成的modename，若要做修改，需和步骤3中.nm\_modname保持一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/syA6chzDRPOyfvu0LiX8Cw/zh-cn_image_0000002834385497.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=53DC6465503659A02299EBA7BD2FEB62700A2D189E250AEEC4A9A0FE7E482D38)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/6BE4m_emRAWYSbH6Az_2Kw/zh-cn_image_0000002810364284.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=947842B8D6AB0C71898FA2A463A80189977150E23B5FC5E9603D9AC99DC1683C)
 7. 调用WebSocket C API接口要求应用拥有ohos.permission.INTERNET权限，在module.json5中的requestPermissions项添加该权限。
 
    经过以上步骤，整个工程的搭建已经完成，接下来就可以连接设备运行工程进行日志查看了。
@@ -343,7 +343,7 @@ libnet_websocket.so
 1. 连接设备，使用DevEco Studio打开搭建好的工程。
 2. 运行工程，设备上会弹出以下图片所示界面：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Cs3NcWEQQWGqebXp8G3rug/zh-cn_image_0000002805985808.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F8EFC6FB09FEE4B235EDA166FAE99808BFF5ED219C7E3ABCDFA92BFEB0278BC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/GwzS5nzgQ6uv95iFhx_pKQ/zh-cn_image_0000002838524181.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB93B5C90A1ECAD41F74921B3084A02A9CACE3E9CF6E8A0C62722E1BC2D28139)
 
    简要说明：
 
@@ -352,6 +352,6 @@ libnet_websocket.so
    * 在Content输入框里输入要发送给服务器的内容，点击Send按钮发送。如果服务器返回消息，会触发onMessage回调，打印日志。
    * 点击Close按钮，WebSocket连接释放，可以重新输入新的WebSocket URL。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/2j_HcoMVT0afA8IrfW73cg/zh-cn_image_0000002834465491.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC302B1C4E022A5334B223A2396B0ACA6DE529B039A40896A6034F590769634D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/1qhJ3MDkRcuKhI0Zx3ONTQ/zh-cn_image_0000002810524280.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=B179B4B05CBDA96D2B1397DBB7C6C1413195C5AF9622D5BFB77751EF4A2C6E3F)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/mAlwieWBTkCaq37UEs1cVQ/zh-cn_image_0000002806145742.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CEB202B77E1785874471CF3D06BA09683EBFDF3EA7F547275A34E415F81CE4B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/qS1XidPgSIaFtYU__lRVHA/zh-cn_image_0000002838484213.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA8225D3962DA0B4BA40A58D3A27A318E780024CFF71266A293A60AB3E1B9B12)

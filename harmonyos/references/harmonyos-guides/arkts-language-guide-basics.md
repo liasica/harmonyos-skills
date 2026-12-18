@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-languag
 title: 基础知识
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > ArkTS语法 > 基础知识
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:18:57+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:bbb515b3ddc70742ee3fc4b56dddb6320bae577b2b954e21da5ce24c2f1c0892
+scraped_at: 2026-12-19T07:26:56+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:a2773a4b857272a7e9b27993c1b7f586953f273fc51eed68c3a76b8e4ef61706
 ---
 
 ArkTS是基于TypeScript的扩展语言，专为HarmonyOS应用开发设计。本章介绍ArkTS的基础知识，包括常量与变量、注释、分号、类型、作用域等核心概念。
@@ -75,9 +75,9 @@ let class: number = 3;       // 保留关键字
 
 ### 打印
 
-console提供多种输出方式：console.info输出一般信息，console.warn输出警告，console.error输出错误，console.log输出日志。console.info是console.log的别名，两者行为一致。
+console提供多种输出方式：console.info()输出一般信息，console.warn()输出警告，console.error()输出错误，console.log()输出日志。console.info()是console.log()的别名，两者行为一致。
 
-推荐使用console.info属于编码风格建议而非语言限制，目的是与console.warn、console.error等按级别命名的方法保持一致，让日志意图更清晰。开发调试时可用模板字面量拼接变量值，或用JSON.stringify输出对象。
+推荐使用console.info()属于编码风格建议而非语言限制，目的是与console.warn()、console.error()等按级别命名的方法保持一致，让日志意图更清晰。开发调试时可用模板字符串拼接变量值，或用JSON.stringify()输出对象。
 
 ```typescript
 let outputName: string = 'ArkTS';
@@ -91,7 +91,7 @@ console.warn(`Version: ${version}, Name: ${outputName}`);  // 'Version: 1, Name:
 console.error('Invalid input');        // 'Invalid input'
 ```
 
-调试时建议根据信息级别选择对应方法，并用模板字符串或JSON.stringify格式化复杂对象输出。
+调试时建议根据信息级别选择对应方法，并用模板字符串或JSON.stringify()格式化复杂对象输出。
 
 ## 注释
 

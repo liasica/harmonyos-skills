@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-ap
 title: healthDataTypes (运动健康数据类型常量)
 breadcrumb: API参考 > 应用服务 > Health Service Kit（运动健康服务） > ArkTS API > 运动健康数据类型常量及模型定义 > healthDataTypes (运动健康数据类型常量)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:55+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:835377ae8a0cf7b03f14ef218d60a32342ca1ea37aa628a85c944927b43f211e
+scraped_at: 2026-12-19T07:34:37+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:3d7b16f62dc1a412b1809abcec8e31b2ee2c60b997aff5e0a4e6354ee4ca3faf
 ---
 
 本模块提供运动健康数据类型常量。
@@ -101,6 +101,8 @@ import { healthStore } from '@kit.HealthServiceKit';
 | ICE\_HOCKEY | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 冰球子数据类型。 |
 | INDOOR\_CYCLING | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 室内骑行子数据类型。 |
 | INDOOR\_RUNNING | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 室内跑步子数据类型。 |
+| INDOOR\_SKIING | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 室内双板滑雪子数据类型。  **起始版本：** 26.0.1 |
+| INDOOR\_SNOWBOARD | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 室内单板滑雪子数据类型。  **起始版本：** 26.0.1 |
 | INDOOR\_WALKING | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 室内步行子数据类型。 |
 | JAZZ\_DANCE | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 爵士舞子数据类型。 |
 | JUMPING\_ROPE | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 跳绳子数据类型。 |
@@ -114,6 +116,8 @@ import { healthStore } from '@kit.HealthServiceKit';
 | OBSTACLE\_RACE | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 障碍赛子数据类型。 |
 | OPEN\_WATER\_SWIM | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 开放水域游泳子数据类型。 |
 | ORIENTEERING | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 定向越野子数据类型。 |
+| OUTDOOR\_SKIING | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 户外双板滑雪子数据类型。  **起始版本：** 26.0.1 |
+| OUTDOOR\_SNOWBOARD | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 户外单板滑雪子数据类型。  **起始版本：** 26.0.1 |
 | PADEL | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 笼式网球子数据类型。 |
 | PARACHUTE | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 跳伞子数据类型。 |
 | PARALLEL\_BARS | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 双杠子数据类型。 |
@@ -140,6 +144,7 @@ import { healthStore } from '@kit.HealthServiceKit';
 | SKATEBOARD | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 滑板子数据类型。 |
 | SKATING | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 滑冰子数据类型。 |
 | SKIING | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 滑雪子数据类型。 |
+| SKI\_MOUNTAINEERING | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 滑雪登山子数据类型。  **起始版本：** 26.0.1 |
 | SLED | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 滑雪橇子数据类型。 |
 | SNOWBOARDING | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 单板滑雪子数据类型。 |
 | SNOWMOBILE | [healthStore.SubDataType](health-api-healthstore.md#subdatatype) | 雪地摩托子数据类型。 |

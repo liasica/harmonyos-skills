@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-comput
 title: 消息认证码计算CMAC(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 消息认证码计算 > 消息认证码计算CMAC(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:23+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:84b66f548e7f7a2ccaa1aacbbeb6c2fee0bb4712bf488a9cc70900f2ccd2f7c0
+scraped_at: 2026-12-19T07:27:39+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d7fb9ea8f9c4fa07757d29c1e400396aa8ec34860e8dbe3a07250104e5c2d575
 ---
 
 从API版本18开始，支持CMAC算法。该算法基于分组密码（如AES）和密钥生成认证码，有效确保消息在传输过程中未被篡改。
@@ -141,7 +141,7 @@ content_hash: sha256:84b66f548e7f7a2ccaa1aacbbeb6c2fee0bb4712bf488a9cc70900f2ccd
         cipherName: 'AES128',
       };
       let mac = cryptoFramework.createMac(spec);
-      // 假设消息共43字节，根据UTF-8编码后，仍是43字节。
+      // 假设消息共43字节，根据utf-8编码后，仍是43字节。
       let messageText = 'aaaaa.....bbbbb.....ccccc.....ddddd.....eee';
       let messageData = new Uint8Array(buffer.from(messageText, 'utf-8').buffer);
       let updateLength = 20; // 假设以20字节为单位进行分段update，实际并无具体要求。
@@ -186,7 +186,7 @@ content_hash: sha256:84b66f548e7f7a2ccaa1aacbbeb6c2fee0bb4712bf488a9cc70900f2ccd
         cipherName: 'AES128',
       };
       let mac = cryptoFramework.createMac(spec);
-      // 假设信息共43字节，utf-8解码后仍为43字节。
+      // 假设信息共43字节，utf-8编码后仍为43字节。
       let messageText = 'aaaaa.....bbbbb.....ccccc.....ddddd.....eee';
       let messageData = new Uint8Array(buffer.from(messageText, 'utf-8').buffer);
       let updateLength = 20; // 假设以20字节为单位进行分段update，实际没有具体要求。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-servic
 title: clock
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > JS服务卡片UI组件 > 基础组件 > clock
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:27+08:00
+scraped_at: 2026-12-19T07:31:14+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:250d6fbcdaa6be2856fea042a40d8f77c75eb3a47548db65632a83b85a80bb1e
+content_hash: sha256:e981b8e7990acb1477a9cf919d1232664a98c588166f714bd05c1d9b05ccd8b2
 ---
 
 时钟组件，用于提供时钟表盘界面。
@@ -45,7 +45,7 @@ content_hash: sha256:250d6fbcdaa6be2856fea042a40d8f77c75eb3a47548db65632a83b85a8
 | digitRadiusRatio | number | 0.7 | 否 | 表盘数字中心到表盘中心距离 / 表盘资源边长的一半。  - 有效范围为(0, 1]。  - 该参数用于计算表盘数字在表盘上距离圆心的位置。  - 该参数可以保证同一套表盘资源在不同组件尺寸下都有同样的相对位置，而不需要针对每个组件尺寸都重新调整数字位置。  - 该参数设为1时数字会有部分区域超出表盘，建议结合表盘区域合理设置digitRadiusRatio。 |
 | digitSizeRatio | number | 0.08 | 否 | 表盘数字尺寸/表盘资源边长。  - 有效范围为(0, 0.142]。  - 该参数用于计算表盘数字相对表盘尺寸的大小。  - 该参数可以保证同一套表盘资源在不同组件尺寸下都有同样的相对大小，而不需要针对每个组件尺寸都重新调整字号。 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/FGxZhOpfTZm7c6MA9f9H1g/zh-cn_image_0000002805988110.png?HW-CC-KV=V1&HW-CC-Date=20261215T150027Z&HW-CC-Expire=31536000000&HW-CC-Sign=C86D65BC472F8E1E47658DF8283D8A9CF40F82BD1EB1AC13C50F8CFB5A45A64C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/v7ajR7pFQZOqWOBVhyjnnA/zh-cn_image_0000002838526471.png?HW-CC-KV=V1&HW-CC-Date=20261218T233114Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0F2EA71AEBCF91D9F33A3B2D33FCEA9F8684E4287901EF72C9EE217900F9820)
 
 ## 样式
 
@@ -122,4 +122,4 @@ clock组件会保持显示区域的宽高比为1，最终正方形显示区域�
 
 **2\*4卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/-bBaWHBcSeSLH-sN505IRQ/zh-cn_image_0000002834467801.png?HW-CC-KV=V1&HW-CC-Date=20261215T150027Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0C552FE205EC303A1014293E019B17C442225859DFFE50E759FD24DD59341AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/GSyDNEfyQbWPQ596DahC4g/zh-cn_image_0000002810526568.png?HW-CC-KV=V1&HW-CC-Date=20261218T233114Z&HW-CC-Expire=31536000000&HW-CC-Sign=655091013A932C874FB6B4F9853CEE73376B3EA4D01A88580FE9C7D1C62AB4D8)

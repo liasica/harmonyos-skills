@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/jsvm-debugger
 title: JSVM-API调试&定位
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API典型使用场景指导 > JSVM-API调试&定位
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:34+08:00
+scraped_at: 2026-12-19T07:29:06+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:1581a34c23a80e29cd7112601d0c0ee79c1c64a5d816d6344d6b1ea0800b04d0
+content_hash: sha256:fbe24747b224ca02fc83828f017a20f62a2b0b3030189800e91faab5b9442577
 ---
 
 JSVM，即标准JS引擎，是严格遵守ECMAScript规范的JavaScript代码执行引擎。详情参考：[JSVM](../harmonyos-references/capi-jsvm.md)。
@@ -184,19 +184,19 @@ static void EnableInspector(JSVM_Env env) {
 
 1. Chrome浏览器中打开 chrome://inspect/#devices，勾选以下内容：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Pb8vyVP2S92j-sIBID0-qA/zh-cn_image_0000002834386613.png?HW-CC-KV=V1&HW-CC-Date=20261215T145833Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB6D5EF91CD8045FEAD25F0808B9DCFFEAE45A99D68391651B59456D23DEE9A3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-oOLjis0Qo6l3jRPbfQb5Q/zh-cn_image_0000002810365390.png?HW-CC-KV=V1&HW-CC-Date=20261218T232905Z&HW-CC-Expire=31536000000&HW-CC-Sign=19CBFEAF3904A778BBD68512AC3B5D6CFE93FBEA54051F184627404D6B101E67)
 2. 执行端口转发命令：hdc fport [开发者个人计算机侧端口号] [端侧端口号]
 
    例如：hdc fport tcp:9227 tcp:9226
 3. 点击Port forwarding按钮，左侧输入开发者个人计算机侧端口，右侧输入端侧端口号，点击done。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/9EpZxJ1NSeeDJ-IA0EP-BQ/zh-cn_image_0000002805986924.png?HW-CC-KV=V1&HW-CC-Date=20261215T145833Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA2194DB8D53B1A7564FC582E321122927BCF05D6F77D6082D5E099AB9D7CBC3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/vR1XeySkRaa1sLV-M99fzA/zh-cn_image_0000002838525289.png?HW-CC-KV=V1&HW-CC-Date=20261218T232905Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5F81D4D56AAE70A266937E1B39EDB2F25BFC9CA826EEF33BC29D3CFDE30A953)
 4. 点击Configure按钮，输入开发者个人计算机侧的端口号，如localhost:9227。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/BG9XQAutTHWLdMjiEOMlhA/zh-cn_image_0000002834466607.png?HW-CC-KV=V1&HW-CC-Date=20261215T145833Z&HW-CC-Expire=31536000000&HW-CC-Sign=364AE817679BF1E8BE2A285DC551B4B6674E29267C5627873457DEED25F8CF8B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/eS2ruuQ1TXWDw9Cx9pv3Ww/zh-cn_image_0000002810525386.png?HW-CC-KV=V1&HW-CC-Date=20261218T232905Z&HW-CC-Expire=31536000000&HW-CC-Sign=713D747CC6792043AEA0C131FCDF038E703CE9FEEBD1AB15DC23700C41557A7E)
 5. 稍等片刻，会在target下出现调试的内容，点击inspect即可调试。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/GX3MgB23SOuldzxEvrCbEw/zh-cn_image_0000002806146854.png?HW-CC-KV=V1&HW-CC-Date=20261215T145833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ADEA5209F2A453CEB8B29AAA219B87DE885BB3019A92DFC905CC914CD580D68)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/ygOKbitETqCMiFt3_a_mkA/zh-cn_image_0000002838485319.png?HW-CC-KV=V1&HW-CC-Date=20261218T232905Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7EDC1EBCB2033B27FBD7219F35D38A7A9C70E5782CA1C0DE5535A589FC3A3B6)
 
 ### 使用 websocket 端口进行调试
 

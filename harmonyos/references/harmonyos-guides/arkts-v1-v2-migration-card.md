@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-m
 title: 卡片状态变量迁移
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理V1-V2迁移指导 > 状态管理V1向V2迁移场景 > 卡片状态变量迁移
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a6a54a0eb514545542cadcc1db4bb61f89aa37101712facba1ae5da41730ae26
+scraped_at: 2026-12-19T07:27:11+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:eb0fd52ef3fd2643febacaecc91f1ee18dd89d663d00411e54714e4fe4d8791a
 ---
 
 从API version 23开始，ArkTS卡片支持使用状态管理V2开发，建议开发者使用[V2装饰器](arkts-state-management-overview.md#装饰器总览-1)替代[V1装饰器](arkts-state-management-overview.md#装饰器总览)进行状态管理，以获得更优的组件渲染性能和状态同步能力。
@@ -165,7 +165,7 @@ onFormEvent(formId: string, message: string) {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/lxig2_H0Sq6lkcGFTXMP1Q/zh-cn_image_0000002806144716.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=7410FF7C232150E068605BCC2694222F9BE7CA781388BAFF628DACFF835CD78D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/5XTQPiOzTjKWf7cZ-P-eow/zh-cn_image_0000002810523248.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232711Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBAB35250404183B311BE07A1BA6C30CFE89C4D1C7EBECFA354379CBB00E6150)
 
 ## 卡片跨组件数据共享迁移
 
@@ -248,7 +248,7 @@ struct ShareWidgetCard {
   // 仅组件内部使用的变量迁移为@Local
   @Local title: string = 'Default title';
   // 需跨组件共享的变量迁移为@Provider，系统按变量名匹配updateForm数据
-  // updateForm推送key为'detail'的数据后，会自动更新此处@Provider，并同步给后代组件中@Consumer
+  // updateForm推送key为'detail'的数据后，会自动更新此处@Provider，并同步给子组件中@Consumer
   @Provider() detail: string = 'Default detail';
 
   build() {
@@ -285,7 +285,7 @@ struct ShareWidgetCard {
 @ComponentV2
 struct ChildComp {
   // 子组件通过@Consumer同步@Provider提供的数据
-  // @Consumer与祖先组件中同名变量的@Provider自动建立连接，无需手动传参
+  // @Consumer与父组件中同名变量的@Provider自动建立连接，无需手动传参
   @Consumer() detail: string = 'Default detail for Consumer';
 
   build() {
@@ -296,4 +296,4 @@ struct ChildComp {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/oGQnE3SFRACc1O6n6Qq-bw/zh-cn_image_0000002834384475.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=716497999464D1306A30DCC5AD237C2E9C1979BD5E8EA0B975387D5B67520D27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/wjQbuyMIS0iZZG2n6MGcpg/zh-cn_image_0000002838483183.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232711Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF7A4570068A3CBF7E578EF23AC0D3002014282BE0AF7CB15994E51C3959FC4C)

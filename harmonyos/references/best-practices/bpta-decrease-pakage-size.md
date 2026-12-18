@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-decrease-p
 title: 应用包体积优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 资源与存储优化 > 应用包体积优化
 category: best-practices
-scraped_at: 2026-12-16T17:15:23+08:00
+scraped_at: 2026-12-19T07:35:33+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:4c5d1ed960a4b1220ab146cfa8d7e0fa41b7ea27197fd17590257e19b5bc24a0
+content_hash: sha256:6ff67c266764fe6726b9ece2db01a47251bc07434e2c6204b0331302ba1b585a
 ---
 
 ## 概述
@@ -48,7 +48,7 @@ content_hash: sha256:4c5d1ed960a4b1220ab146cfa8d7e0fa41b7ea27197fd17590257e19b5b
 
 so库在应用包中可以压缩或非压缩存储。压缩存储时，编译出的应用包更小，但运行时需要未压缩的so库，安装时必须解压到安装目录，导致包内和安装目录存储冗余。非压缩存储时，HarmonyOS 7.0及以上支持安装包免解压能力，通过文件映射机制直接从包内加载，消除冗余。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/7kpT_NVDR1y1xM-bZl10gA/zh-cn_image_0000002835662521.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE5B3A90C5692919F4EF8007D2429A97E7DBBA48312097F8782AF29144FD1BAD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/MSupmDiVTySiB9saeBrkFQ/zh-cn_image_0000002810392164.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=4782840AB0BBF82CDA011E144ADD31F414183A919049573755E26DEDB1B0C23A)
 
 **配置方法**
 
@@ -84,13 +84,13 @@ so库在应用包中可以压缩或非压缩存储。压缩存储时，编译出
 
 以一个libs体积约700MB的示例工程为例，配置"so压缩"（左图）因解压产生冗余导致安装后占用更大，而配置"so不压缩"（右图）借助免解压机制仅保留一份，占用反而更小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/toImeGDaQbyzE2ZJyOAWyg/zh-cn_image_0000002835942523.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BA3155F3C157F3BE71D98C9E65E06BA26EC9A245CB6B4BA00DDD3BC7C2199FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/CxL0WSFKQhSh2DRiMJDC8Q/zh-cn_image_0000002838552093.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=97C4749C4A9AE86FDCF043A34061D8880E6E9D0776C654D9FB6E7220B7C1C596)
 
 ### 解决依赖冲突，减少依赖包重复编译
 
 对于ohpm 1.5.0之前的版本，如果hap依赖了不同版本的har（例如下图中的V1版本的harC和V2版本的harC），默认情况下，V1和V2两个版本的harC都会被打包到hap中。开发者可以使用ohpm的override机制，指定只打包一个版本。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/zaa79pE1SAeyHb6cRWiX5A/zh-cn_image_0000002807502530.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD673743F396B88F52B55EC2C6404D27F34E631E8A01C7713528F8B5400A769B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/YHtbuCaLSs2ensu5fUos-Q/zh-cn_image_0000002810392160.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=86FD96125B8D32CEA73B2772DE07D987F573FDD42BA73A05CFE3E7AB34DF0C12)
 
 如果使用的是ohpm 1.4.0版本，可以使用override机制，开发者可以在项目级别的oh-package.json5（即项目根目录下的oh-package.json5）文件中添加overrides配置，将依赖树中的依赖替换为另一个版本。替换的版本既可以是一个具体的版本号，也可以是本地存在的HAR包或源码目录。
 
@@ -146,8 +146,8 @@ HAR中的代码和资源跟随使用方编译，多个使用方会存在多份�
 
 如下图示例：应用模块HAP1和HAP2/HSP1都引用了HAR2和HAR3。打包后，HAR2和HAR3在App包中有多份重复拷贝，导致体积较大。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/YsOyli9sTTuQhulfkQIpDA/zh-cn_image_0000002807782522.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C2D2203FEAB9559EDB701E8E4402427EABF0F67A55F5686F8179B24954666D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/KbOM7op7QBeie62MOnH3_w/zh-cn_image_0000002810552178.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF5B9DA38E9FBD51DCDDC7E2B5AD82EE9CC5D7285F24475FC9652626CFAC5282)
 
 推荐使用HSP代替HAR实现代码和资源共享。如下图示例，使用HSP2对原应用进行升级改造，打包后，APP包中HAR2和HAR3仅保留一份拷贝。当HAR2和HAR3的总大小超过HSP时，可以减小应用包大小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/1LP_GJUTR6qeOQu4mXyvTA/zh-cn_image_0000002835662523.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=904EF932D1C6D26566426C425E4ADF22048D9C7E05995467D88686BA5F8430EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/hWMcfZpMSE22oKHHw4v76g/zh-cn_image_0000002838552091.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=307D323BFF97EC91FF26E467D01E47FD324AE2AB4637A222791F543F6F616873)

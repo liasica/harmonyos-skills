@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-httpin
 title: 使用HTTP全局拦截器 (C/C++)
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 访问网络 > 使用HTTP全局拦截器 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:31+08:00
+scraped_at: 2026-12-19T07:27:50+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:bf98cf4e73001a6f34f22ad87966644babc42d25c869848e049a3024e344bc35
+content_hash: sha256:4bd7ea42e3cfe8d69e5a32f086912906a2a744ca2334782fb045d8eff852cba1
 ---
 
 ## 场景介绍
@@ -808,7 +808,7 @@ libhttp_interceptor.so
 
    注意：如图所示，在add\_library中的entry是工程自动生成的module name，若要做修改，需和步骤 3 中.nm\_modname保持一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/1WAlINd4RJSNJbO6tZPtbQ/zh-cn_image_0000002834385499.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD3C951EEE5D630974A2F4E78969E4E1EEDD28158D32B3DC5F10EF44C2DF05B6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/JReCckNGSGufwPkFTR2OPw/zh-cn_image_0000002810364286.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5662C46C0A7B5278A88135AF682E65B9BDC4F13ACA12C2CFEEB9E2E9FF82691)
 7. 调用HTTP全局拦截器C API接口要求应用拥有ohos.permission.INTERNET权限，在module.json5中的requestPermissions项添加该权限。
 
 完成上述步骤后，工程搭建已全部完成，后续可连接设备运行工程并查看日志。
@@ -818,70 +818,70 @@ libhttp_interceptor.so
 1. 连接设备，使用DevEco Studio打开搭建好的工程。
 2. 运行工程，设备上会弹出以下图片所示界面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/-X7gnbQMSJi_KmKcJHqHyA/zh-cn_image_0000002805985810.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=755F57F563298750A0BA1DECF1DBE7A487D925F68EE872580FD7ADB961E4FF04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/TKXH5ylPRb2zhDjWlzhkzw/zh-cn_image_0000002838524183.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4DEE04D1FB299658FF332FBEDDCC2B6203C2628FCF2128CCBC9C7C1F3270708)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/maMmDZNyRTOSeEaeIm1Aeg/zh-cn_image_0000002834465493.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=16CAB0ECB658C3A3FF83C3EB92F82914CE982BC983F788BE180D1C0912987BD8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/XBjMqJf-SsuWXHShfnOsNA/zh-cn_image_0000002810524282.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B8C47608D5F2E14033B3FFD0E35883C5749E0FA66AF3854DB51CD99322FCCF9)
 
 * 点击Add Read Only Response Interceptor按钮，添加一个HTTP全局只读响应拦截器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Q2psX6AaSMC9_fdswa2geg/zh-cn_image_0000002806145744.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=991C97275C545A57C684E0A34F3BE36595C4D81C0A23DA7151B3354483BCB946)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/p-ZnDiTeT02UtQu6wK2lMw/zh-cn_image_0000002838484215.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=060F07514D7D42406C8AECB6EB78D85AB4BEB7F3362D26A4967A06FDBD35E844)
 
 * 点击Start Read Only Response Interceptors按钮，启用组ID为1的所有只读响应拦截器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/DRqdT3k7Ty23A_IIOftNjg/zh-cn_image_0000002834385501.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C2FC4DA2DE437114AE544E3EE9C34129821E15A47A1CA9197B8EF6A11C92D65)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/UCKj4cocQv6RQTcdDW688w/zh-cn_image_0000002810364288.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=251F10EDFCDA092BC576D00A98FDE56539FB9AE49647C9A732214250A0E326C5)
 
 * 点击Add Modify Request Interceptor按钮，添加一个HTTP全局可修改请求拦截器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/j5jDcJYsSTuBO-03IB9rew/zh-cn_image_0000002805985812.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DC562EAD18864BC4AC49934977CF756F7764BB165BD823965793600390EDDAA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/NdMU9QUrRhGDKbrNowgUNg/zh-cn_image_0000002838524185.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AC6C3D13D9468C3F0AED56DB30D4BA3538E42244EC1DF7E7FB0757C782E1E09)
 
 * 点击Start Modify Request Interceptors按钮，启用组ID为2的所有可修改请求拦截器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/nQSGBFPyRea1ItLzeEyl0w/zh-cn_image_0000002834465495.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=984C72E0CC86E0F2DB5F8930E4C212A603245C8A61B5C6F2FA1DCDB81DC6824A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/kCPWGPlVQbqcD3IrqXRPow/zh-cn_image_0000002810524284.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=7449C32BCA0BB2C2D8272156F9DA00BB550DCDD811CB6B6FB2AD2082EC80FC61)
 
 * 点击Add Modify Response Interceptor按钮，添加一个HTTP全局可修改响应拦截器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/CXhdj4PBSg6uHIwM4efMuQ/zh-cn_image_0000002806145746.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=69EB763C3E8FDBF205563C463EDD3478DECA4DF41E1F60E5436C20F5A020BFFA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/Yuvuo4isRrKHEqhiWttqIQ/zh-cn_image_0000002838484217.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5831E415DBCAB875ECA602B144815789CA57ED90B17E093B4D4CB5A93D098AF)
 
 * 点击Start Modify Response Interceptors按钮，启用组ID为3的所有可修改响应拦截器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/q0g4_hReQHWhS6H1atR4Eg/zh-cn_image_0000002834385503.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=0719B3B94A526975B171EBEC0B1B8D5D54C61E61F3340ADD3C49ADBEBCF7E53A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/zriyg_LwToKiNVFJzmDOcQ/zh-cn_image_0000002810364290.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=77C12F7A612CF2757FBC7A7E65B6600C028C00FA7980DE3E16D60910E673494E)
 
 * 点击Send HTTP Request按钮，拦截器会捕获响应并打印相关信息到日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/BeXFLYyTRd6eCZ3PioMHVQ/zh-cn_image_0000002805985814.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=E75B3BEC1B5B10DE35103F336AD220FB4643197B1EC46D7B7EDDFAF9E5B459FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/0YuJqTCFQXWNvd_JF-bM_w/zh-cn_image_0000002838524187.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE70D2F536F182C687077E1B136A0B07FEABD05EB3BCBB289247945133434AA4)
 
 * 点击Stop Read Only Response Interceptors按钮，停用组ID为1的只读响应拦截器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/QkFKrLerRwicU-ObvsZhOQ/zh-cn_image_0000002834465497.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=35B72703D56667F794C3AFF0364DEECCD28FCF80E20D20F61E71C2C49453E290)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/iQB63UuDT0yJQM2uD1zTVw/zh-cn_image_0000002810524286.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C313CAA19D7A263F763F63BC6A7E519184ED1879A9D14784F216909AD1AFFAE)
 
 * 点击Stop Modify Request Interceptors按钮，停用组ID为2的可修改请求拦截器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/BzTmrZNiS4-8mDkFxfcLiw/zh-cn_image_0000002806145748.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=DED7EADB02759B652AF271ACB54EFED8C4A33D3E9BBB9B635E40B5A57ED728F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/v1soQrOXQVabmxgl2wRHRw/zh-cn_image_0000002838484219.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=A68283E6917C38BDA37B9BB66E47BFCC360D422961BBEFE289C6B5E2D4427C7E)
 
 * 点击Stop Modify Response Interceptors按钮，停用组ID为3的可修改响应拦截器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/OI8YDm05Rj6yg4nmAKP5bQ/zh-cn_image_0000002834385505.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFA57C1D069F1C2BF144245D8EFABB4DAB19E3576AB5D3BE8F3977338A66DF2F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/UEYo5q_1R86xLBupdST6zA/zh-cn_image_0000002810364292.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F6ACED36BB1BB28DABE40E322A5026C12E3849C37788316448A7DCC0BB05476)
 
 * 点击Remove Read Only Response Interceptor按钮，移除之前添加的只读响应拦截器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/z2cc1JgRSy-V-EIsc9b-gw/zh-cn_image_0000002805985816.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4D57EBBA2AA9751E039F858ABF56A801FED5A0A3C35A2C7D09813A46F975451)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/p-LbwnqfQrC9ixc6uccqBA/zh-cn_image_0000002838524189.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=31BBFB71967B71A5963A6876A6BDEB9D8764F250A5D09B69B596546EFF55D625)
 
 * 点击Remove Modify Request Interceptor按钮，移除之前添加的可修改请求拦截器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/RdbmnQvZQ9yvgbLhstEmkw/zh-cn_image_0000002834465499.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EFCFF23057974D90698604645488A77ECB13D52E6FFCF1E5E085B5E28FDD255)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/v8GF9TK1SGKsroVPuFbY3g/zh-cn_image_0000002810524288.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=509FDB71CC61DDF9B80690948C90D5CB13B5524095B396A414166ABA1EA90D0C)
 
 * 点击Remove Modify Response Interceptor按钮，移除之前添加的可修改响应拦截器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/1xvEXg31Q0a3GPnkV7mFYw/zh-cn_image_0000002806145750.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=790323F6FF5A6AEECCFD59C086BC6EC5EAA366973E3BF7C5A77E39E8B3A688FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/03hfCpyrTxKufvq28hqqAw/zh-cn_image_0000002838484221.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB2530444D690A5CEBD61CD287999C85ECB5AED38DB24CA2218058E95F1568E6)
 
 * 点击Remove All Read Only Response Interceptors按钮，移除组ID为1的所有只读响应拦截器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/HTo9Gjn8SdGO2jkW4GDf4w/zh-cn_image_0000002834385507.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=68928D8D428D47A89DFC24B49A1137DE3BAF6749DA8D11E1FC3794121E2CEED3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/qUFU-qmdQiq0DsNd12dydg/zh-cn_image_0000002810364294.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E9A097F50F86010734B18188F233EEFEFC5C35368EDB20B3019A91E92450892)
 
 * 点击Remove All Modify Request Interceptors按钮，移除组ID为2的所有可修改请求拦截器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/iYSfnzXgTlW2BX-SAn5eQw/zh-cn_image_0000002805985818.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C47850F0B0D16E220284109320117929FBE95B3EC73F3732D13673E56D5EEE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/r9qGFCj3Q7uKul2zyiJRpQ/zh-cn_image_0000002838524191.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=544AB4C7426CC7A23D52E35963437092264D156C5CAF996B1353DBEACEA1BF2F)
 
 * 点击Remove All Modify Response Interceptors按钮，移除组ID为3的所有可修改响应拦截器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/uGET37ifRZ2jJanCgH3pew/zh-cn_image_0000002834465501.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D2ADBDC9EC9803D0BDD8FDEFE080610044408EF073C4B8C567C68F628CE670C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/sPYBcZOkQmmCmuvsOikqgg/zh-cn_image_0000002810524290.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=14C7D775251C02B13B4D148D35D2F24D3A87458F2FA0D1114EE32337DCF541C3)

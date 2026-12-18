@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-annotatio
 title: 点注释
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 在地图上绘制 > 点注释
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:15+08:00
+scraped_at: 2026-12-19T07:28:43+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:cfa9ee57ddb8bc3744027859e0f6ea468eef29981a1315a300c75b2ecc57d726
+content_hash: sha256:62a8e1d5269ae1593bcd0f200ba3f39f4de52c276935f26366c7fb3e067aa7ab
 ---
 
 ## 场景介绍
@@ -19,7 +19,7 @@ content_hash: sha256:cfa9ee57ddb8bc3744027859e0f6ea468eef29981a1315a300c75b2ecc5
 
 [PointAnnotation](../harmonyos-references/map-map-pointannotation.md)有默认风格，同时也支持自定义。由于内容丰富，以下只展示一些基础功能的使用，详细内容可参见[接口文档](../harmonyos-references/map-map-pointannotation.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/07rypn1pQOGi0Fts8DDVAg/zh-cn_image_0000002806146486.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7D3A95069A091E071FA4A0C3EF2A4BDF4AEE11371A91E8414291DC461E12EEE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/3RFf0TeWTNWTZalTf38aEw/zh-cn_image_0000002838484953.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C63C7A44C96B687B81FD5C21A728510A15752CDD784A8891951440CD5679212 "单击放大")
 
 ## 接口说明
 
@@ -136,7 +136,7 @@ content_hash: sha256:cfa9ee57ddb8bc3744027859e0f6ea468eef29981a1315a300c75b2ecc5
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/q0tdbxMjR12PWKBSUHNkvg/zh-cn_image_0000002834386245.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=3825197C274C66C2D23B9FDF2F276AB931CFBE0D6B159BDEEEA26CAE453F6D99 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/ZdgJXiFIS6-gYSc79G-GKA/zh-cn_image_0000002810365026.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EAA25FE4DA0BF4407AC5B08B2701D09C80DD11042C1AA8038683F46F2ED5D27 "单击放大")
 3. 在添加点注释之后，修改已经设置的点注释属性。
 
    ```typescript
@@ -187,7 +187,7 @@ this.pointAnnotation.setAnimation(animation);
 this.pointAnnotation.startAnimation();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/l83ixeAqRlOwmtupc-o4pw/zh-cn_image_0000002805986558.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=B98538696BE05EC670F02CFEE2E1A5BB5A08E67A4C8DF6093A07BFEB3858C907 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/6RHHTJW4TeCbijqySFhkEA/zh-cn_image_0000002838524925.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D87DBEDB103EF526C42C788E82EDD44172AF6319351269414F953C54CCADF22 "单击放大")
 
 ### 点注释标题动画
 
@@ -221,4 +221,4 @@ this.pointAnnotation.setTitleAnimation(animation);
 this.pointAnnotation.startTitleAnimation();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/7GBmxw_yT12hshiH_zpVJQ/zh-cn_image_0000002834466241.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=8798B61898095C67FD05D8449BCC8177F62FF1F0B9A0915477191278BF51A009 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/B5uXqNdrSHO6I06WZktfCg/zh-cn_image_0000002810525022.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=F005C6204263F6FB20266C5B86E60CA3E5BBCE4F07EB4250EB3B131A864860FA "单击放大")

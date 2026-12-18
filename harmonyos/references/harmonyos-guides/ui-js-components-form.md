@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: form开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 容器组件 > form开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:08+08:00
+scraped_at: 2026-12-19T07:27:21+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:dc7b925e8587dc4eda7b96e5dac5e02e241c7fc95801bba1b4ca22fb648fbeb0
+content_hash: sha256:9c106f066e59080c4ce7b5d30ecd6a3c412b42d28021ef7b4c9b9c0ff80ec68a
 ---
 
 form是一个表单容器，支持容器内[Input](../harmonyos-references/js-components-basic-input.md)组件内容的提交和重置。具体用法请参考[form API](../harmonyos-references/js-components-container-form.md)。
@@ -35,7 +35,7 @@ form是一个表单容器，支持容器内[Input](../harmonyos-references/js-co
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/N_LMpB_7TYWQnoAVdm-NjA/zh-cn_image_0000002834385077.png?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=26952698C33F380B0DFCAE2D104B8A828AEF68179A090C18957B22E452A2BFBB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/BgE0463TT9291OWb2_k8Kg/zh-cn_image_0000002810363864.png?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE6393ED1EC9C979A4F8C82912CBED200D9C016C9810B15249D266CE67F90B84)
 
 ## 实现表单缩放
 
@@ -72,7 +72,7 @@ form是一个表单容器，支持容器内[Input](../harmonyos-references/js-co
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/tGXLMIbhQbyCudGEow319g/zh-cn_image_0000002805985384.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6C84729F3669727D1F1D408D5DA9004E0CDD859B0157491A5F801662B9CD0E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/NFXODcroTtKJPNBOQyFCFw/zh-cn_image_0000002838523761.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF3B300E3B50D4CB70479701BF41C764702BB81FA1F65E0CF680B1354E223D05)
 
 ## 添加响应事件
 
@@ -134,7 +134,7 @@ export default{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/EypN9hNUTAyTu_j106wH1A/zh-cn_image_0000002834465071.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE280D225B0C7BDCB168B3817406B9F6D8C44A5D37F19693D70206B4AFA96809)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/FV7QW-VTQQuUqfobJKqBFg/zh-cn_image_0000002810523860.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=C46247482AC47841327A815F3C957360BE69384EEE43DDE5432089B62B5E10E2)
 
 ## 场景示例
 
@@ -213,4 +213,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/sDxTllkLTYqpwNHt9T5QUA/zh-cn_image_0000002806145322.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=10EDB6E0F96ABC6C38AEB14146092B5B4B2E2638B5A13C68B75F2437C84AE99B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/UkMhGZ-MTQGP3td2maeFTA/zh-cn_image_0000002838483793.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD6C5DA6AEA7F1696F2497744019805BAC668E07FCEFC12F18B8C3D633DB86E6)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_avsession_base.h
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > C API > 头文件 > native_avsession_base.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:59+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:012e43d5ca2f5a12309313a038dc92bd15bd93def356e2bb365962c64d2ea526
+scraped_at: 2026-12-19T07:33:37+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:34234f9121d48577887f4329d4bb89b91c30633052d318a6ffed7b4153804aad
 ---
 
 ## 概述
@@ -199,7 +199,7 @@ enum AVSession_AVCastCategory
 
 | 枚举项 | 描述 |
 | --- | --- |
-| CATEGORY\_LOCAL = 0 | 默认投播类别是本地。默认投屏类型为本地。媒体本地路由支持内置扬声器、音频插孔、A2DP（Advanced Audio Distribution Profile）设备。 |
+| CATEGORY\_LOCAL = 0 | 默认投播类别是本地。媒体本地路由支持内置扬声器、音频插孔、A2DP（Advanced Audio Distribution Profile）设备。 |
 | CATEGORY\_REMOTE = 1 | 远程类别。表示媒体正在远程设备上展示，应用需要一个[OH\_AVCastController](capi-ohavsession-oh-avcastcontroller.md)来控制远程播放。 |
 
 ### AVSession\_DeviceType

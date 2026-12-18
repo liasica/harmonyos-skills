@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (ScrollActionProposal)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (ScrollActionProposal)
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:44+08:00
+scraped_at: 2026-12-19T07:30:26+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:9b09e1ea3cb2c08e636798ec4a0fe69fc49be5b92866719a48a416a102e566d4
+content_hash: sha256:bd5f03649d5aa5380369249d3396de8f8849e8e924eba9ab533a32a72cb6d875
 ---
 
 智慧手势滚动动作处理，默认方向为向前滚动，包括向右和向下。当通过[registerMonitor](arkts-apis-uicontext-smartgesturecontroller.md#registermonitor)接口动态自定义智慧手势行为时，设置返回值[Class (GestureHandlingResolution)](arkts-apis-uicontext-gesturehandlingresolution.md)的selectedProposal为该类型对象，会触发目标组件的滚动操作。
@@ -121,4 +121,4 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/uWhQHx88SmmYDFSifbUhDw/zh-cn_image_0000002806146928.png?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C640DFB0C1F7371A8743BC4E53032ACD93761D8083CC7D2B6307BB4331D0F5F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/NT-11yPRQcGb50eHGr--aw/zh-cn_image_0000002838485393.png?HW-CC-KV=V1&HW-CC-Date=20261218T233026Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FF88CC95E34874242E7A1BD6D772A9E81C6F43FD5FAB9FE5F0806671936241B)

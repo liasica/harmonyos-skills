@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/nearlink-cdsm
 title: 获取星闪合作设备集合信息
 breadcrumb: 指南 > 系统 > 网络 > Connectivity Kit（短距通信服务） > 星闪 > 获取星闪合作设备集合信息
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:43+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:18c2ec0879518510407f3616fa624824ca9ef0f2f656353e0b6a2b8c35751724
+scraped_at: 2026-12-19T07:27:48+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:963fcedccaaa55d8dd009a17d360262743db8a668c0eb0e44d2c27415a4848d5
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:18c2ec0879518510407f3616fa624824ca9ef0f2f656353e0b6a2b8c357
 
 | 接口名 | 描述 |
 | --- | --- |
-| createCdsmClient(address: string): CdsmClient | 创建合作设备集合客户端实例。 |
+| createCdsmClient(address: string): CdsmClient | 创建CDSM客户端实例。 |
 | getCdsmInfo(): CdsmInfo | 主动查询合作设备集合里所有成员设备的信息。 |
 | onCdsmInfoChange(callback: Callback<CdsmInfo>): void | 订阅远端设备合作设备集合信息变化事件。使用callback异步回调。 |
 | offCdsmInfoChange(callback?: Callback<CdsmInfo>): void | 取消订阅远端设备合作设备集合信息变化事件。使用callback异步回调。 |
@@ -40,7 +40,7 @@ content_hash: sha256:18c2ec0879518510407f3616fa624824ca9ef0f2f656353e0b6a2b8c357
    let cdsmClient: cdsm.CdsmClient;
    let deviceAddress: string;
    ```
-3. 创建合作设备集合客户端实例。
+3. 创建CDSM客户端实例。
 
    ```typescript
    try {

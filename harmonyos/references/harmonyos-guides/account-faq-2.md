@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-faq-2
 title: 1001502014 应用未申请scopes或permissions权限的可能原因和解决方法
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > Account Kit常见问题 > 1001502014 应用未申请scopes或permissions权限的可能原因和解决方法
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:02+08:00
+scraped_at: 2026-12-19T07:28:28+08:00
 doc_updated_at: 2026-07-03
-content_hash: sha256:439ba2a8cf637617da21604bb1728811cb00713c9c182f1db693c64625a5d2bc
+content_hash: sha256:068577d96dbc282d60ce98f8e44641a301bb42c300d258a33925226d50dcc6de
 ---
 
 **问题现象**
@@ -22,14 +22,14 @@ content_hash: sha256:439ba2a8cf637617da21604bb1728811cb00713c9c182f1db693c64625a
 
 1. 申请对应权限，请见[申请账号权限](account-config-permissions.md)章节。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/sw-XE0cGQ_Wy6FeJMXwzLQ/zh-cn_image_0000002805986240.png?HW-CC-KV=V1&HW-CC-Date=20261215T145802Z&HW-CC-Expire=31536000000&HW-CC-Sign=E61098A26E6416BB1290131B4AB073EE2C53247C1DBC01E37785FFCE6139DAFC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/bEsPoHo8RlSCqdMo64Rp6g/zh-cn_image_0000002838524607.png?HW-CC-KV=V1&HW-CC-Date=20261218T232828Z&HW-CC-Expire=31536000000&HW-CC-Sign=21C375CB2FF0C313A3DB97E85510FC2C82C9570578A28B81613095DDBF621AF5)
 2. 权限申请通过后，您可通过修改应用工程 > app.json5中的versionCode触发权限生效。
 
    **图1** 修改前
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/l6VE664tROifVqEOnCqvUQ/zh-cn_image_0000002806146170.png?HW-CC-KV=V1&HW-CC-Date=20261215T145802Z&HW-CC-Expire=31536000000&HW-CC-Sign=848FC8878BEA753027B0C2BD4D5E5E1E2CE361BEEA960B1126711A38BA3A6436)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/bFxeQDOOQTu7OU3HPRDQog/zh-cn_image_0000002838484639.png?HW-CC-KV=V1&HW-CC-Date=20261218T232828Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F519AEDD35C0BBE2AFC99E224BEB17B511D94FE50701146CBD41343030FEEEE)
 
    **图2** 修改后
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/t1_MnW8pQ7CY3v2PjRcw3g/zh-cn_image_0000002834385929.png?HW-CC-KV=V1&HW-CC-Date=20261215T145802Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7BE9F452DCFB471F236FF233E7ED4BEEA2FE0988B3E6E6CAC1E4DB3BAA1B72A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/9Q5yB-OISTCemRguJlcHYw/zh-cn_image_0000002810364712.png?HW-CC-KV=V1&HW-CC-Date=20261218T232828Z&HW-CC-Expire=31536000000&HW-CC-Sign=1236766C4D55A2AE44BBCB996898F518013EF7307B3BFDB65E19F92664AD8BA9)
 3. 确认是否需要使用获取风险等级能力，如需使用，请参考[获取风险等级](account-get-risklevel-introduction.md)申请对应权限。

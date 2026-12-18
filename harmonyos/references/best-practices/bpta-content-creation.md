@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-content-cr
 title: AI辅助图文内容编创
 breadcrumb: 最佳实践 > 行业场景解决方案 > 社交通讯 > AI辅助图文内容编创
 category: best-practices
-scraped_at: 2026-12-16T17:15:21+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:ec4cf2f3167e46315ef012892c2a835ba8f38fbe6c0b92a13a3982e03a96cbea
+scraped_at: 2026-12-19T07:35:32+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:7a36d1fe9c25c94087b2fb67bc98a0f5f516113f0a198fcefb7f98eb2b5fd7c8
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ content_hash: sha256:ec4cf2f3167e46315ef012892c2a835ba8f38fbe6c0b92a13a3982e03a9
 
 图文编创操作流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/XyA48f2-RESKGvs1eROJxg/zh-cn_image_0000002807107758.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=1764E23BD533D7B0D95B10775218060FBE7FA0EB5D284EB1B294189B68C44031)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/MJyaAAaWQCSOa8vazhsT7g/zh-cn_image_0000002811006832.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=9360F5D893CE540CABF30B38C9DCC807586517970F253AB4A030FBBCA78FEBEF)
 
 ## 场景适用说明
 
@@ -42,13 +42,12 @@ content_hash: sha256:ec4cf2f3167e46315ef012892c2a835ba8f38fbe6c0b92a13a3982e03a9
 
 ### 典型场景分析
 
-|  |  |  |
-| --- | --- | --- |
 | 子场景名称 | 描述 | 实现方案 |
+| --- | --- | --- |
 | 图片视图选择 | 发布首页资源文件类型选择 | 使用Photo Picker能力实现图片选择 |
 | 相机拍摄 | 自定义相机页面，可拍摄和预览Moving Photo图片 | 使用Camera相机组件能力自定义相机 |
 | 图片文字识别、抠取与HDR Vivid图片的展示 | 图片浏览页支持对选定图片进行主体抠取、文字提取与复制、创作编辑，以及自动识别HDR模式并展示高亮 | 使用Image组件的智能识别能力，实现OCR文字识别与抠图 |
-| 跨端相册选取 | 从其他设备的相册中选取图片，回传到本端设备 | 基于[CollaborationService (跨设备互通组件)](../harmonyos-references/servicecollaboration-collaborationservice.md) |
+| 跨端相册选取 | 从其他设备的相册中选取图片，回传到本端设备 | 基于[CollaborationService（跨设备互通组件）](../harmonyos-references/servicecollaboration-collaborationservice.md) |
 | 编辑页流转接续 | 编创内容支持在多设备之间接续编辑。开发者可以在不同设备上继续编辑内容 | 基于Ability的自由流转能力，使用ArkData数据管理和分布式文件管理实现本地创作内容的多设备之间接续编辑 |
 
 ## 场景实现
@@ -61,19 +60,19 @@ content_hash: sha256:ec4cf2f3167e46315ef012892c2a835ba8f38fbe6c0b92a13a3982e03a9
 
 ### 关键点说明
 
-使用系统Picker能力，开发者无需申请'READ\_IMAGEVIDEO'和'WRITE\_IMAGEVIDEO'权限，给开发者提供了极大的便利。
+使用系统Picker能力，开发者无需申请权限读写权限'READ\_IMAGEVIDEO'和'WRITE\_IMAGEVIDEO'，给开发者提供了极大的便利。
 
 ### 关键代码
 
 在使用前，需要先创建PhotoViewPicker实例。
 
-```screen
+```typescript
 const photoViewPicker = new photoAccessHelper.PhotoViewPicker();
 ```
 
 根据业务逻辑需要进行图片选择环节的属性设置，如设置可选择的媒体资源类型、资源数量上限。
 
-```screen
+```typescript
 const photoSelectOptions = new photoAccessHelper.PhotoSelectOptions();
 photoSelectOptions.MIMEType = photoAccessHelper.PhotoViewMIMETypes.IMAGE_TYPE;
 photoSelectOptions.maxSelectNumber = CommonConstants.LIMIT_PICKER_NUM - selectedNum;
@@ -81,18 +80,18 @@ photoSelectOptions.maxSelectNumber = CommonConstants.LIMIT_PICKER_NUM - selected
 
 发起调用，获取图片。
 
-```screen
+```typescript
 photoViewPicker.select(photoSelectOptions).then((photoSelectResult: photoAccessHelper.PhotoSelectResult) => {
   let uriArr = photoSelectResult.photoUris;
   callback(uriArr);
 }).catch((err: BusinessError) => {
   Logger.error(UIUtils.tag,
     `Invoke photoViewPicker.select failed, code is ${err.code}, message is ${err.message}`);
-  // ...
+    // ...
 });
 ```
 
-## OCR文字识别、智能抠图与HDR Vivid的使用
+## OCR文字识别、智能抠图与HDR vivid的使用
 
 ### 子场景描述
 
@@ -102,7 +101,7 @@ photoViewPicker.select(photoSelectOptions).then((photoSelectResult: photoAccessH
 
 长按图片可识别文字并实现物体抠图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/VMZbCETZSluQcrWq5aJtpA/zh-cn_image_0000002806947846.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A29C0889B17016B7F0DA31138250D7F670FA32142CC3820558BE96F39358D6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/3gmU65swRY6adG2Bt3jcog/zh-cn_image_0000002839126727.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=06A30B64E587B0F57F9D8A23584CF9C14B9768197461FD273EA2D4242F412EF8)
 
 ### 关键点说明
 
@@ -116,7 +115,7 @@ photoViewPicker.select(photoSelectOptions).then((photoSelectResult: photoAccessH
 
 开启图片智能分析属性并设置图像的动态模式。
 
-```screen
+```typescript
 Image(item)
   .objectFit(ImageFit.Contain)
   .enableAnalyzer(true)
@@ -125,7 +124,7 @@ Image(item)
 
 设置图片解码选项，配合动态模式。
 
-```screen
+```typescript
 public static options: image.DecodingOptions = {
   index: 0,
   editable: false,
@@ -190,7 +189,7 @@ static createPixelMap(uri: string): ImageInfo | undefined {
 
 申请对应权限。
 
-```screen
+```typescript
 private permissions: Permissions[] = [
   'ohos.permission.CAMERA',
   'ohos.permission.MICROPHONE',
@@ -210,7 +209,7 @@ private permissions: Permissions[] = [
 
 相机设置Moving Photo属性。
 
-```screen
+```typescript
 setEnableLivePhoto(isMovingPhoto: boolean): void {
   try {
     if (this.photoOutput?.isMovingPhotoSupported()) {
@@ -224,7 +223,7 @@ setEnableLivePhoto(isMovingPhoto: boolean): void {
 
 获取媒体库中最新图片地址与缩略图。
 
-```screen
+```typescript
 async getThumbnail(): Promise<void> {
   let requestId = ++this.thumbnailRequestId;
   try {
@@ -251,13 +250,13 @@ async getThumbnail(): Promise<void> {
 
 引入Moving Photo相关库。
 
-```screen
+```typescript
 import { MovingPhotoView, MovingPhotoViewController } from '@ohos.multimedia.movingphotoview';
 ```
 
 通过拍摄后获取的photoAccessHelper.PhotoAsset请求Moving Photo。
 
-```screen
+```typescript
   @StorageLink(CommonConstants.KEY_MOVING_DATA) src?: photoAccessHelper.MovingPhoto = undefined;
   @StorageLink(CommonConstants.KEY_IMAGE_INFO) imageInfoArr: ImageInfo[] = [];
   @State isMuted: boolean = false;
@@ -293,7 +292,7 @@ class MediaDataHandlerMovingPhoto implements photoAccessHelper.MediaAssetDataHan
 
 添加Moving Photo展示图。
 
-```screen
+```typescript
 build() {
   Flex({
     direction: new BreakpointType(
@@ -345,7 +344,7 @@ build() {
 
 **说明** 
 
-本章节只介绍主干流程的关键代码，要实现自定义相机还需要其他配置，可详细关注封装模块CameraService文件，Moving Photo的使用可查看相关API使用：[@ohos.multimedia.movingphotoview (动态照片)](../harmonyos-references/ohos-multimedia-movingphotoview.md)。
+本章节只介绍主干流程的关键代码，要实现自定义相机还需要其他配置，可详细关注封装模块CameraService文件，Moving Photo的使用可查看相关API说明：[@ohos.multimedia.movingphotoview（动态照片）](../harmonyos-references/ohos-multimedia-movingphotoview.md)。
 
 ## 跨设备互通组件的使用
 
@@ -353,7 +352,7 @@ build() {
 
 跨端相册获取新的图片
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/FzpKPnG0QmK28TtzTCk4EQ/zh-cn_image_0000002835387509.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=6546149EBFCC13744AD274EA560D516CD04709427408B4E88809AE4B4CE1A001 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/_egNfxgmSJ-SZWnN5894ew/zh-cn_image_0000002811166818.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=57CD9F74BE50E0ADA4D46E8020F4E7F3422EEFB6FB1631A29223FB880E5B05E5)
 
 ### 子场景描述
 
@@ -377,7 +376,7 @@ build() {
 
 使用createCollaborationServiceMenuItems定义设备列表选择器，显示组网内具有相机能力的设备列表。
 
-```screen
+```typescript
 import {
   CollaborationServiceFilter,
   CollaborationServiceStateDialog,
@@ -398,7 +397,7 @@ import {
 
 onState()方法的回调函数包含两个参数：stateCode表示业务完成状态，buffer表示成功返回的数据。
 
-```screen
+```typescript
 @Builder
 setCollaborationDialog() {
   CollaborationServiceStateDialog({
@@ -447,7 +446,7 @@ private doInsertPicture(stateCode: number, bufferType: string, buffer: ArrayBuff
 
 自由流转，接续编辑图文内容的功能已启用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/76JIJFsyQhWKGELHiYqSBA/zh-cn_image_0000002835547479.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FD3F5EFE53A72454E4EFE477DD94CC5F1863133329B08B2977DB317AB1102EA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/L0aoHjC8TnOZ9hsqaeyHOw/zh-cn_image_0000002839206739.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=147875D4758EF1A32B842CCDC8C4767820B78B006F55484C15940E47F6D74F97)
 
 ### 关键点说明
 
@@ -463,7 +462,7 @@ private doInsertPicture(stateCode: number, bufferType: string, buffer: ArrayBuff
 
 打开应用接续开关，在module.json5文件里的module对象的abilities字段内设置"continuable"的值为true。
 
-```screen
+```json5
 "abilities": [
   {
     // ...
@@ -475,9 +474,9 @@ private doInsertPicture(stateCode: number, bufferType: string, buffer: ArrayBuff
 
 ### 关键代码
 
-应用接续可以按需迁移路由栈，也可选择动态配置，仅对特定页面开启接续，此处仅设置最后的图文编辑页面GraphicCreationPage开启接续能力。按需迁移路由栈的方法具体可参考[按需迁移页面栈](bpta-continue-cast.md#section1924112387418)。
+应用接续可以按需迁移路由栈，也可选择动态配置，仅对特定页面开启接续，此处仅设置最后的图文编辑页面GraphicCreationPage开启接续能力。按需迁移路由栈的方法具体可参考[按需迁移页面栈](bpta-continue-cast.md#按需迁移页面栈)。
 
-```screen
+```typescript
 onPageShow(): void {
   DataUtils.context.setMissionContinueState(AbilityConstant.ContinueState.ACTIVE, (result) => {
     Logger.info('setMissionContinueState ACTIVE result: ', `${result.code}`);
@@ -496,7 +495,7 @@ aboutToDisappear(): void {
 
 设置迁移加载指定页面。
 
-```screen
+```typescript
 onWindowStageRestore(windowStage: window.WindowStage) {
   windowStage.loadContent('pages/GraphicCreationPage', (err, data) => {
     // ...
@@ -504,9 +503,9 @@ onWindowStageRestore(windowStage: window.WindowStage) {
 }
 ```
 
-迁移端实现onContinue()接口，多图片自由流转，使用资产卡片数组的方式传递，与其他文本数据分装成一个数据对象。
+迁移端实现onContinue接口，多图片自由流转，使用资产卡片数组的方式传递，与其他文本数据分装成一个数据对象。
 
-```screen
+```typescript
 async onContinue(wantParam: Record<string, Object | undefined>): Promise<AbilityConstant.OnContinueResult> {
   try {
     // get distribute id
@@ -575,7 +574,7 @@ private getAssetInfo(append: ImageInfo): commonType.Asset | undefined {
 
 接收端实现onCreate()接口和onNewWant()接口，onCreate()接口用于冷启动或多实例热启动，onNewWant()接口用于单实例热启动。仅在应用接续状态下，注册数据监听，恢复页面流转的数据。
 
-```screen
+```typescript
 onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
   DataUtils.context = this.context;
   // set circulation status INACTIVE
@@ -655,7 +654,7 @@ private restoreDistributedObject(want: Want, launchParam: AbilityConstant.Launch
 
 图片的流转需要借助分布式文件系统，发送侧需将文件拷贝到分布式目录下，接收侧再从分布式目录拷贝到本地沙箱使用。
 
-```screen
+```typescript
 static copyFileToDestination(sourceUri: string, destination: string): void {
   let file: fileIo.File | undefined = undefined;
   let destinationDistribute: fileIo.File | undefined = undefined;

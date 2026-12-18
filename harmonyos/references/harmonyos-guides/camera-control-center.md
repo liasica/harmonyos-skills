@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-contro
 title: 相机控制器(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 相机控制器(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:50+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:540e76fb8ce3fe7b222897bceb412cfd0653718dcabfc056e2555b377283af62
+scraped_at: 2026-12-19T07:28:13+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d591c1e74f9d71a61cf6c8bedacb8199c8cb8c216771362672142b80b5e80e30
 ---
 
 从API version 20开始，相机框架通过相机控制器，为应用在直播场景提供美颜、虚化等能力。
@@ -51,10 +51,10 @@ content_hash: sha256:540e76fb8ce3fe7b222897bceb412cfd0653718dcabfc056e2555b37728
    ```
 5. 使能相机控制器后，可以在状态栏看到新增的视频效果图标。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/PS1BSoGmSWKQSwKyGHwE0g/zh-cn_image_0000002834465705.png?HW-CC-KV=V1&HW-CC-Date=20261215T145750Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E0AEC004DC3A2A6B5FE6D7A8B5729FB94D9C91762EA08F8CA822BA4504503E2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/sTs9OdJeTaO9QUeff-oRAw/zh-cn_image_0000002810524492.png?HW-CC-KV=V1&HW-CC-Date=20261218T232813Z&HW-CC-Expire=31536000000&HW-CC-Sign=2734B5364395FF061341038B44F93E02488ABA572320FBA00B562A28CC8FFCD0)
 6. 点击视频效果图标，在弹出的二级页面中，用户可调节控制器支持的效果，如图所示为美颜和背景虚化。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/DEuvoTc6TxmpHWCTNphBmg/zh-cn_image_0000002806145954.png?HW-CC-KV=V1&HW-CC-Date=20261215T145750Z&HW-CC-Expire=31536000000&HW-CC-Sign=45551EEED7263BBBAA60B5ADF809D7351A01DE09A0628FE40B2A257408119CFF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/CLQpFMdnS965oUpeaZwujA/zh-cn_image_0000002838484425.png?HW-CC-KV=V1&HW-CC-Date=20261218T232813Z&HW-CC-Expire=31536000000&HW-CC-Sign=45C696196B6ABAB552FE3F751C4B124759D2B10D7138F985828FDC954C43B33C)
 
 ## 状态监听
 

@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-abou
 title: 使用扩展的Node-API接口创建对ArkTS对象的Sendable强引用
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API典型使用场景 > 使用扩展的Node-API接口创建对ArkTS对象的Sendable强引用
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:32+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:efae71f71c4db72d326f1bf3ad1a0414aa35867608a98f1c71bbd30e114d771d
+scraped_at: 2026-12-19T07:29:04+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:8b2f6ae2a2bba40140e445a30f6d7c6a04d3657b0cbf226b3ae6d4450fd649f3
 ---
 
-HarmonyOS的API提供进程内跨ArkTS线程共享的强引用能力。相较于napi\_ref，napi\_sendable\_ref支持跨ArkTS线程操作，但同时也存在一些限制。
+从API版本22开始，HarmonyOS的API提供进程内跨ArkTS线程共享的强引用能力。相较于napi\_ref，napi\_sendable\_ref支持跨ArkTS线程操作，但同时也存在一些限制。
 
 ## 场景介绍
 

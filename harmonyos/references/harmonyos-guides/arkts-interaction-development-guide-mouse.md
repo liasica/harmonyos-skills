@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-interac
 title: 支持鼠标输入事件
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 添加交互响应 > 输入设备与事件 > 支持鼠标输入事件
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:04+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:e85bbeb392bb9bd8895086182e32d17a3c10fc4ad8c22e94619ae654cef96a4a
+scraped_at: 2026-12-19T07:27:16+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:35985524afc06096279628e68e7ef77a1cb80ce0806d07e2c6efa69198b496a3
 ---
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/v_aVk9DKS0avWWjB53shVg/zh-cn_image_0000002805985200.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BCF7067FF074332319A07BE4FA3A0C3DA827759743127B7823277D944C0D65E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/8h9poC0YSVqxlSWwc9s5Aw/zh-cn_image_0000002810363678.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=9958E7C1666AD8E7018BF7F3AF26ADE550A2490CE8105243426594205F30C8CB)
 
 鼠标设备是PC/2in1、Tablet类型设备必不可少的输入设备，其特点是可以通过按键达成点击或滑动操作，也可以通过滚轮触发滑动，另外还有一些按键，这些分别通过[MouseEvent](../harmonyos-references/ts-universal-mouse-key.md#mouseevent对象说明)及[AxisEvent](../harmonyos-references/ts-universal-events-axis.md#axisevent)上报给应用。
 
@@ -28,7 +28,7 @@ content_hash: sha256:e85bbeb392bb9bd8895086182e32d17a3c10fc4ad8c22e94619ae654cef
 ### onMouse
 
 ```ts
-onMouse(event: (event?: MouseEvent) => void)
+onMouse(event: (event: MouseEvent) => void): T
 ```
 
 鼠标事件回调。每当鼠标指针在绑定该API的组件内产生行为（MouseAction）时，触发事件回调，参数为[MouseEvent](../harmonyos-references/ts-universal-mouse-key.md#mouseevent对象说明)对象，表示触发此次的鼠标事件。该事件支持自定义冒泡设置，默认父子冒泡。常用于开发者自定义的鼠标行为逻辑处理。
@@ -99,7 +99,7 @@ struct MouseMove {
 
    右键点击时：button = 2（MouseButton.Right的枚举值），按下时：action = 1（MouseAction.Press的枚举值），抬起时：action = 2（MouseAction.Release的枚举值）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/l_O5S7nPQpC1Dut3w1onSg/zh-cn_image_0000002834464887.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=480FCFF50BC4F824B234CC99A895BE10ABA937FFAFFDBA483E8DA9F22A7D188F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/IsK8zM6iSKK-jFH44xljaA/zh-cn_image_0000002838523575.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=C226D4EAB8007523F2A5CF9448B96BCD656061C5911EDB26FE4AC5D0BE26908A)
 
 如果需要阻止鼠标事件冒泡，可以通过调用stopPropagation方法进行设置。
 
@@ -155,7 +155,7 @@ struct StopPropagation {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/FasaTD7PRTK6JRH3To2b7A/zh-cn_image_0000002806145138.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B390FB4B128516346FB69A6FCF3F4F864E71DE2EDABA7FCE27D362CFBACF0C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/sumfLbo9RE2W-omGfm6mBQ/zh-cn_image_0000002810523672.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=24267E33774CB9F6AFA9404DD0F00A3DD95B025B8F1F70B13E1AC5284359A6CD)
 
 在子组件（Button）的onMouse中，通过回调参数event调用stopPropagation回调方法（如上）即可阻止Button子组件的鼠标事件冒泡到父组件Column上。
 
@@ -164,7 +164,7 @@ struct StopPropagation {
 如果需要感知鼠标移入或移出控件范围，建议直接使用高级事件[onHover](../harmonyos-references/ts-universal-events-hover.md#onhover)，建议避免直接处理鼠标move事件，以保持代码简洁。
 
 ```ts
-onHover(event: (isHover: boolean) => void)
+onHover(event: (isHover: boolean, event: HoverEvent) => void): T
 ```
 
 悬浮事件回调。参数isHover类型为boolean，表示鼠标进入组件或离开组件。该事件支持自定义冒泡设置，默认父子冒泡。
@@ -203,7 +203,7 @@ struct OnHover {
 
 当鼠标从Button内移动到Button外的瞬间，回调响应，isHover值等于false，又将组件变成了初始的样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/mAy5JP_8QkKOKqRzMNmQkg/zh-cn_image_0000002834384895.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=9911CE87A01661114804F208AF75D5F7513DA4498376113079A79FDFD9EC8A10)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/qoMh73TqTYKG0mE9GpqHyg/zh-cn_image_0000002838483607.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=7536446F9B39567F86224CF4BBA7AB8D9F4D437A06780C9A0C596B9B0F6CF313)
 
 ## 处理鼠标按键
 
@@ -343,7 +343,7 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/5S_x5hLqQ_KnJpny_0ep5Q/zh-cn_image_0000002805985202.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4AC954CB0C024CB792A940744E3C4AFA459125FA731B876226F29A4ABDA0DD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/G-TZEI2bSkWR9sUHYZPgKA/zh-cn_image_0000002810363680.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=875DE78B508767B07095BDF878A729B8D40D8C4DEA2DB4EA1A639B524E6DAEFE)
 
 ## 处理滚轮
 
@@ -487,7 +487,7 @@ struct MouseWheel {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/UMDh4YK7QqOT8IveWHRo6A/zh-cn_image_0000002834464889.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=05CCDB9EC5D397735CCF4E06D68660CB76782E9B3D3701BED229C8F7BE603F07)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/L7qtKCQSTGO4_sAfHaadqw/zh-cn_image_0000002838523577.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=324BA664D511FC21EBE7F62BE9490EF716760F2C60C6AA01BCC83D8985DA100C)
 
 ## 鼠标事件转换
 
@@ -497,7 +497,7 @@ struct MouseWheel {
 
 在应用的entry/src/main/resources/base/profile目录下创建配置文件easy\_go.json（示例文件名，可自行命名）。在[module.json5](module-configuration-file.md)配置文件中添加easyGo字段，并指向引用的easy\_go.json配置文件。easy\_go.json是一个标准的Object类型JSON文件，整体结构分为两层。第一层配置[鼠标事件转换生效的设备类型](arkts-interaction-development-guide-mouse.md#配置鼠标左键或轴事件转触摸)；第二层可在对应设备类型下配置[鼠标左键或轴事件转触摸](arkts-interaction-development-guide-mouse.md#配置鼠标左键或轴事件转触摸)、[鼠标右键转长按](arkts-interaction-development-guide-mouse.md#配置鼠标右键转长按)的相关参数。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/5GFkF_sAQQOwZ6F9dvz8Kg/zh-cn_image_0000002806145140.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=17C91ECF8122CC24503D717823636A903FDAB523303114CAB04694A255CFC712)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/p2d0d58cSWeLOn9_ti5MsA/zh-cn_image_0000002810523676.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=22223407D057033D36617D9D192C89BC10FABCD9C76F2B11CBB4504313C8C19B)
 
 ### 配置生效设备类型
 

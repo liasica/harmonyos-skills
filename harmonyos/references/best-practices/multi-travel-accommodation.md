@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-travel-ac
 title: 多设备旅行订票界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备旅行订票界面
 category: best-practices
-scraped_at: 2026-10-16T07:06:40+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:fee94898bba044e5794c1ab170115f7ef13026cd682de6179a08f4550cc151e1
+scraped_at: 2026-12-19T07:35:27+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6ffcfbc5a1752649183ed78d7f645e77d5087d9c749f954f0bd924ffbe2f4b06
 ---
 
 ## 概述
@@ -14,17 +14,17 @@ content_hash: sha256:fee94898bba044e5794c1ab170115f7ef13026cd682de6179a08f4550cc
 
 旅行订票应用在垂类核心功能上进行了独特设计：
 
-* [首页](multi-travel-accommodation.md#section1576042964012)支持沉浸式浏览，将整个页面设置背景图，同时设置全屏显示，使用户阅读时有更加沉浸的体验。
-* [时间选择页](multi-travel-accommodation.md#section147288193403)及[低价日历页](multi-travel-accommodation.md#section8503123314815)根据设备不同有更好的体验效果，手机支持页面跳转，其他大屏设备支持日历弹窗。
-* [查询车票页](multi-travel-accommodation.md#section1359152704212)支持车票筛选功能，方便用户快速定位目标车票。
-* [查询车票上滑](multi-travel-accommodation.md#section052546194213)支持沉浸式浏览，隐藏日期筛选等信息，方便用户获取更多信息。
-* [酒店详情页](multi-travel-accommodation.md#section185431244812)支持顶部banner根据设备不同有不同的展示效果，使用户在不同设备上有更好的体验。
+* [首页](multi-travel-accommodation.md#首页)支持沉浸式浏览，将整个页面设置背景图，同时设置全屏显示，使用户阅读时有更加沉浸的体验。
+* [时间选择页](multi-travel-accommodation.md#时间选择页)及[低价日历页](multi-travel-accommodation.md#低价日历页)根据设备不同有更好的体验效果，手机支持页面跳转，其他大屏设备支持日历弹窗。
+* [查询车票页](multi-travel-accommodation.md#查询车票页)支持车票筛选功能，方便用户快速定位目标车票。
+* [查询车票上滑](multi-travel-accommodation.md#查询车票上滑)支持沉浸式浏览，隐藏日期筛选等信息，方便用户获取更多信息。
+* [酒店详情页](multi-travel-accommodation.md#酒店详情页)支持顶部banner根据设备不同有不同的展示效果，使用户在不同设备上有更好的体验。
 
 当前系统的产品形态包括直板机、双折叠（Mate X系列）、平板三种。下文的具体实践将围绕这些产品形态展开，并从UX设计、架构设计和页面开发三个角度提供符合“一多”原则的参考样例，介绍“一多”旅行订票应用在开发过程中的最佳实践。
 
-* [UX设计](multi-travel-accommodation.md#section896911343456)章节介绍旅行订票应用的交互逻辑和通用的设计要点，对于类似的设计要点，开发者可以直接拿来使用。
-* [架构设计](multi-travel-accommodation.md#section35961357151114)章节推荐“一多”应用使用目录结构更清晰的三层架构，具体包括：数据层、逻辑层和展示层。
-* [页面开发](multi-travel-accommodation.md#section183977201404)章节会将页面划分为不同区域，按照区域的开发顺序，介绍如何使用自适应布局和响应式布局实现不同的UI效果，具体区域包括：头部、内容区和底部。
+* [UX设计](multi-travel-accommodation.md#ux设计)章节介绍旅行订票应用的交互逻辑和通用的设计要点，对于类似的设计要点，开发者可以直接拿来使用。
+* [架构设计](multi-travel-accommodation.md#架构设计)章节推荐“一多”应用使用目录结构更清晰的三层架构，具体包括：数据层、逻辑层和展示层。
+* [页面开发](multi-travel-accommodation.md#页面开发)章节会将页面划分为不同区域，按照区域的开发顺序，介绍如何使用自适应布局和响应式布局实现不同的UI效果，具体区域包括：头部、内容区和底部。
 
 **说明** 
 
@@ -55,11 +55,11 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
   | 区域编号 | 简介 | 实现方案 |
   | --- | --- | --- |
-  | 1 | 底部/侧边栏 | 借助[栅格](bpta-multi-device-responsive-layout.md#section1061332817545)监听断点变化改变位置。 |
+  | 1 | 底部/侧边栏 | 借助[栅格](bpta-multi-device-responsive-layout.md#栅格)监听断点变化改变位置。 |
   | 2 | 顶部控件 | [Select](../harmonyos-references/ts-basic-components-select.md)和[TextInput](../harmonyos-references/ts-basic-components-textinput.md)中间增加[Blank](../harmonyos-references/ts-basic-components-blank.md)，实现拉伸能力。 |
   | 3 | 火车票选择 | 使用Tabs组件实现拉伸能力。 |
   | 4 | 功能入口 | 使用[Swiper](../harmonyos-references/ts-container-swiper.md)，设置在不同断点下的displayCount属性来实现自适应布局的延伸能力。 |
-  | 5 | 热门资讯 | 利用响应式布局的[栅格](bpta-multi-device-responsive-layout.md#section1061332817545)，结合[Stack](../harmonyos-references/ts-container-stack.md)和[Grid](../harmonyos-references/ts-container-grid.md)，设置aspectRatio属性实现缩放能力。 |
+  | 5 | 热门资讯 | 利用响应式布局的[栅格](bpta-multi-device-responsive-layout.md#栅格)，结合[Stack](../harmonyos-references/ts-container-stack.md)和[Grid](../harmonyos-references/ts-container-grid.md)，设置aspectRatio属性实现缩放能力。 |
   | 6 | 酒店预订 | 利用响应式布局的栅格布局，结合Stack组件和Grid组件，设置aspectRatio属性实现缩放能力。 |
 
 ### 时间选择页
@@ -331,28 +331,28 @@ Swiper() {
 
   ```typescript
   getFoldStatus() {
-    if (this.isShowingCalendar) {
-      this.dialogController.open();
-    } else {
-      this.dialogController.close()
-    }
+   if (this.isShowingCalendar) {
+     this.dialogController.open();
+   } else {
+     this.dialogController.close()
+   }
   }
   ```
 
   ```typescript
   Column() {
-    Image($r("app.media.cheap_day"))
-      .width('15vp')
-    Text(CommonConstants.ROOM_BUTTON_MESSAGES[5])
-      .font({ size: '8fp', weight: 500 })
-      .opacity(0.4)
+   Image($r("app.media.cheap_day"))
+     .width('15vp')
+   Text(CommonConstants.ROOM_BUTTON_MESSAGES[5])
+     .font({ size: '8fp', weight: 500 })
+     .opacity(0.4)
   }
   .onClick(() => {
-    if (this.breakPoint === 'sm') {
-      this.pageInfos.pushPath(new NavPathInfo('LowPriceCalendarPage',[]));
-    } else {
-      this.isShowingCalendar = true;
-    }
+   if (this.breakPoint === 'sm') {
+     this.pageInfos.pushPath(new NavPathInfo('LowPriceCalendarPage',[]));
+   } else {
+     this.isShowingCalendar = true;
+   }
   })
   ```
 

@@ -3,16 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-trig
 title: 使用JSVM-API进行异常的定制化处理
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API进行异常的定制化处理
 category: harmonyos-guides
-scraped_at: 2026-10-17T06:43:14+08:00
-doc_updated_at: 2026-10-16
-content_hash: sha256:ed40837a9256271ad15acdc73d842b58fe807de33d00453eb7ca28ff238e5956
+scraped_at: 2026-12-19T07:29:05+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:fceec01811686f7fd4cb5eb07d0ecf2454988021a35c69e7d4856232d73677e5
 ---
 
 ## 简介
 
-JSVM-API提供了一组用于处理JSVM异常的接口。通过这些接口，可以向JSVM注册回调函数。当JSVM触发异常时，会调用已注册的回调函数。
-
-这些接口提供对JS引擎错误的定制化处理，帮助开发者管理运行时错误和异常。
+从API版本18开始，支持通过[OH\_JSVM\_SetHandlerForOOMError](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_sethandlerforoomerror)、[OH\_JSVM\_SetHandlerForFatalError](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_sethandlerforfatalerror)、[OH\_JSVM\_SetHandlerForPromiseReject](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_sethandlerforpromisereject)为虚拟机设置内存溢出（Out of Memory，OOM）、致命错误与未捕获Promise拒绝的定制化处理函数，帮助开发者管理运行时错误和异常。
 
 ## 基本概念
 

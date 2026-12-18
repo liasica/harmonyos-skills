@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-faqs
 title: 窗口开发常见问题
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口开发常见问题
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:14+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:7b141acbed5c88635345bcdfcfcc157940072ae1c76e5df6380279ca3497f1dd
+scraped_at: 2026-12-19T07:27:25+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:9d34865224fa78c9c6cf7bff812f2694b088f110b30e2d3da8fd781c0221d560
 ---
 
 ## 如何在应用A启动过程中拉起另一个应用B
@@ -313,9 +313,9 @@ struct OrientationTestView {
   private windowClass = (this.context as common.UIAbilityContext).windowStage.getMainWindowSync();
   setOrientation(orientation: number) {
     this.windowClass.setPreferredOrientation(orientation).then(() => {
-      console.info('setWindowOrientation: ' + orientation + ' Succeeded.');
+      console.info('setPreferredOrientation: ' + orientation + ' Succeeded.');
     }).catch((err: BusinessError) => {
-      console.error('setWindowOrientation: ' + orientation + ' Failed. Cause: ' + JSON.stringify(err));
+      console.error('setPreferredOrientation: ' + orientation + ' Failed. Cause: ' + JSON.stringify(err));
     })
   }
   build() {

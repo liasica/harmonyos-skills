@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.nearlink.constant (星闪公共常量定义)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.nearlink.constant (星闪公共常量定义)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:58+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:f67b699972d529641042d3f1201f820e7970170769798089e908ad79bce0bf33
+scraped_at: 2026-12-19T07:32:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:eec162de8922c9fca94104d305e222eeba1cd310dca12d58e978cb718e28830c
 ---
 
 本模块提供了星闪通信中共用的一些常量定义，包括设备配对状态、设备连接状态、设备类型等枚举值。
@@ -85,7 +85,7 @@ import { nearlinkConstant } from '@kit.ConnectivityKit';
 | DEVICE\_ECHO\_WALL | 0x000602 | 回音设备。 |
 | DEVICE\_AUDIO\_CAPTURE | 0x000700 | 录音器。 |
 | DEVICE\_KARAOKE\_MICROPHONE | 0x000701 | 卡拉OK麦克风。 |
-| DEVICE\_LAPEL\_MICROPHONE | 0x000702 | 佩戴式话筒。 |
+| DEVICE\_LAPEL\_MICROPHONE | 0x000702 | 领夹式话筒。 |
 | DEVICE\_WEARABLE\_AUDIO | 0x000800 | 穿戴音频设备。 |
 | DEVICE\_IN\_EAR\_EARPHONE | 0x000801 | 入耳式耳机。 |
 | DEVICE\_HEADSET | 0x000802 | 头戴式耳麦。 |
@@ -94,7 +94,7 @@ import { nearlinkConstant } from '@kit.ConnectivityKit';
 | DEVICE\_PERSONAL\_CARE | 0x000900 | 个人护理。 |
 | DEVICE\_INTELLIGENT\_TOOTHBRUSH | 0x000901 | 智能牙刷。 |
 | DEVICE\_SMART\_CUP | 0x000902 | 智能杯。 |
-| DEVICE\_INTELLIGENT\_SHAVER | 0x000903 | 智能剃刀。 |
+| DEVICE\_INTELLIGENT\_SHAVER | 0x000903 | 智能剃须刀。 |
 | DEVICE\_HVAC | 0x000A00 | 通用暖通空调。 |
 | DEVICE\_AIR\_PURIFIER | 0x000A01 | 空气净化器。 |
 | DEVICE\_HUMIDIFIER | 0x000A02 | 加湿器。 |

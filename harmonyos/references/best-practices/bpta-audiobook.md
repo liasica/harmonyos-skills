@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audiobook
 title: 听书解决方案
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 听书解决方案
 category: best-practices
-scraped_at: 2026-12-16T17:15:21+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:a24a8870635708fc072d00455bbc6282439d77af4abd2a736c3a4777ba635104
+scraped_at: 2026-12-19T07:35:31+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:7ebe65c2ea7f0811bb5d44ffd3cc78597d8e6394e99249afbc9053a1e610ff71
 ---
 
 ## 概述
@@ -16,7 +16,7 @@ content_hash: sha256:a24a8870635708fc072d00455bbc6282439d77af4abd2a736c3a4777ba6
 
 应用采用分层架构设计，分为三层：UI层、业务逻辑层、原生播放层，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/a6_HbjnYQpa20ltWyfrimg/zh-cn_image_0000002835388181.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C4FCE71FC204F20AE48CCE4D4F83BEB8C44326B858677B7DE3E1FEDE668864C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/sXGXOf6DRlGMyG5iivA4AQ/zh-cn_image_0000002811006850.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=A83A131B760E4514C4CD1834A06376C859EE7E457B0B29C65442F058C7923DE4)
 
 **UI层**：负责界面展示和用户交互，包括播放器页面、章节列表、歌词显示、控制按钮等组件。
 
@@ -37,7 +37,7 @@ content_hash: sha256:a24a8870635708fc072d00455bbc6282439d77af4abd2a736c3a4777ba6
 
 音频播放是听书场景的基础功能，支持播放控制、进度拖拽跳转、设置倍速等操作，播放效果图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/XpcbprsRQQSMHsMQw7Am3g/zh-cn_image_0000002806948526.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9A83A5296FF7FBB3B8A5DEA9CE36A8343CA4609CC048269827AA982FFF6C7DC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/9YM-cnc8RsCxdLChqjSQ0A/zh-cn_image_0000002839126745.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC19318EDBDAB8417E5EF5609B4230885F8FA7DCA5B2F8BE3BA1DE9736F6DD16)
 
 ### 实现原理
 
@@ -221,7 +221,7 @@ void OHAudioPlayer::ReleasePlayer() {
 
 在音频跳转时，需要同步刷新内容页面，使页面的内容与音频播放的内容保持一致，效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/zWWnC-YsScKbOJli7xJpVg/zh-cn_image_0000002835388179.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=18E407774DA263079DF88D50A08D65CF8257161C08D4E06189EEC66C2880008C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/vwV-9We_SHKGfFwR-HHgAg/zh-cn_image_0000002811166836.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1B0F684E0D33D0BC095E25B5DDF34C1BCDB040DAC77B5AA1926EF53056BE20D)
 
 ### 实现原理
 
@@ -566,7 +566,7 @@ public async unregisterSessionListener() {
 
 1.在entry/src/main/module.json5中，声明后台运行权限。
 
-```json
+```json5
 "requestPermissions": [
   {
     "name": "ohos.permission.KEEP_BACKGROUND_RUNNING",
@@ -667,7 +667,7 @@ private async localPlay(): Promise<void> {
 
 ### 实现原理
 
-投播功能的实现基于AVSession媒体会话和[AVCastController](../harmonyos-references/arkts-apis-avsession-avcastcontroller.md)投播控制器的协同工作，具体原理可参考[音频投播](bpta-audio-cast.md)。
+投播功能的实现基于AVSession媒体会话和[Interface (AVCastController)](../harmonyos-references/arkts-apis-avsession-avcastcontroller.md)投播控制器的协同工作，具体原理可参考[音频投播](bpta-audio-cast.md)。
 
 ### 开发步骤
 
@@ -889,7 +889,7 @@ public async prepareAndPlay(chapter: AudioBookChapter, startPosition: number = 0
 }
 ```
 
-5. 发送投播控制命令，包含播放、暂停、跳转、倍速等功能。
+1. 发送投播控制命令，包含播放、暂停、跳转、倍速等功能。
 
 ```typescript
 public sendPlayCommand(): void {
@@ -932,7 +932,7 @@ public sendStopCommand(): void {
 }
 ```
 
-6. 停止投播。
+1. 停止投播。
 
 ```typescript
 public async stopCasting(): Promise<void> {
@@ -960,7 +960,7 @@ public async stopCasting(): Promise<void> {
 
 用户在应用内播放后，上滑结束应用进程，再进入播控中心，点击播放键正常拉起应用播放。冷启动效果如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/mlyQLsIqRjKx6FaqVOt0eg/zh-cn_image_0000002806948524.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=71D041790B7942EB2EFC339C306F8A0AEDA2E3C497BD80548A24E8AB442220F3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ZPQrZqtDRfK6xWt2j-BElw/zh-cn_image_0000002839206757.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAF15FF80ED03766F1003962794A9C84241FA7E12FD755A85D3FC05837BFCA8A)
 
 ### 实现原理
 
@@ -1145,7 +1145,7 @@ void OnAudioInterruptEvent(OH_AudioRenderer *audioRenderer, [[maybe_unused]] voi
 (void)OH_AudioStreamBuilder_SetRendererInterruptCallback(rendererBuilder, OnAudioInterruptEvent, nullptr);
 ```
 
-3. 在ArkTS层处理播放状态变化。
+1. 在ArkTS层处理播放状态变化。
 
 ```typescript
 private async initAudioPlayer() {

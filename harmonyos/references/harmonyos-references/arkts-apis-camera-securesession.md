@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (SecureSession)
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > ArkTS API > @ohos.multimedia.camera (相机管理) > Interface (SecureSession)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:01+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:46fa9290cfbf00f535be34c74ad30b271b5cd98ac3e10f74a515245309ca9568
+scraped_at: 2026-12-19T07:33:40+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:21fcb101ed467d96cb8ac0b339e3d740afcebec7766571a442cd524824f420e2
 ---
 
 SecureSession继承自[Session](arkts-apis-camera-session.md)、[Flash](arkts-apis-camera-flash.md)、[AutoExposure](arkts-apis-camera-autoexposure.md)、[WhiteBalance](arkts-apis-camera-whitebalance.md)、[Focus](arkts-apis-camera-focus.md)、[Zoom](arkts-apis-camera-zoom.md)。
@@ -164,7 +164,9 @@ function callback(err: BusinessError, focusState: camera.FocusState): void {
 }
 
 function registerFocusStateChange(secureSession: camera.SecureSession): void {
-  secureSession.on('focusStateChange', callback);
+  if (secureSession.getFocusMode() == camera.FocusMode.FOCUS_MODE_AUTO) {
+    secureSession.on('focusStateChange', callback);
+  }
 }
 ```
 

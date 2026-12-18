@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-deferr
 title: 分段式拍照(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 分段式拍照(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:01+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:6bdd3edf91920f2f76924cfdd196a483d76bfe8ad99d907f426b6b25ac8a9e30
+scraped_at: 2026-12-19T07:28:13+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:b71fe3384748e6407bf21215bb967188d4320c9f4876da257819f28d0b3efe98
 ---
 
 分段式拍照是相机的重要功能之一，即应用下发拍照任务后，系统将分多阶段上报不同质量的图片。
@@ -141,7 +141,7 @@ content_hash: sha256:6bdd3edf91920f2f76924cfdd196a483d76bfe8ad99d907f426b6b25ac8
 
    落盘图片参考媒体库接口：[saveCameraPhoto](../harmonyos-references/arkts-apis-photoaccesshelper-mediaassetchangerequest.md#savecameraphoto12)
 
-   请求图片参考媒体库接口：[requestImageData](../harmonyos-references/arkts-apis-photoaccesshelper-mediaassetmanager.md#requestimagedata11) 和 [onDataPrepared](../harmonyos-references/arkts-apis-photoaccesshelper-mediaassetdatahandler.md#ondataprepared11)
+   请求图片参考媒体库接口：[requestImageData](../harmonyos-references/arkts-apis-photoaccesshelper-mediaassetmanager.md#requestimagedata11)和[onDataPrepared](../harmonyos-references/arkts-apis-photoaccesshelper-mediaassetdatahandler.md#ondataprepared11)
 5. 拍照时的会话配置及触发拍照的方式，与普通拍照相同，请参考[拍照](camera-shooting.md)的步骤6-7。
 
 ## 状态监听

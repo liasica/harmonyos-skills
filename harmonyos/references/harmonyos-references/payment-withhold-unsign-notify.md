@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-w
 title: 解约结果回调通知
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 直连商户 > 签约代扣 > 解约结果回调通知
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:06+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:7a8678b51ce0c3965eec8ec12ad0a3c2735007bea09eb25dc27c24b44f490676
+scraped_at: 2026-12-19T07:34:56+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:b349201cac885ab48ef41eec538b11673a12d474038a94a0e6e39fcd3081ac8e
 ---
 
 开发者完成解约申请成功后，华为支付服务器调用此接口向开发者服务器发送解约关键事件通知。
@@ -52,7 +52,7 @@ content_hash: sha256:7a8678b51ce0c3965eec8ec12ad0a3c2735007bea09eb25dc27c24b44f4
 
 ## 请求示例
 
-```json
+```http
 POST /hw/pay/callback HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 {
@@ -86,7 +86,7 @@ Content-Type: application/json;charset=UTF-8
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

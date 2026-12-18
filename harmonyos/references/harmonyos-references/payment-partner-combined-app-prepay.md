@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 预下单
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 合单支付（仅支持平台类商户） > 预下单
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:08+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:0e856c6feec7ac3303131adc05e2191c3315483dbae0a6ebf04f675522317240
+scraped_at: 2026-12-19T07:34:58+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6556be09650b90040dfe95670b6e30a50e32a905110fe00ad9bfcaf9df9750dd
 ---
 
 ## 功能介绍
@@ -22,7 +22,7 @@ content_hash: sha256:0e856c6feec7ac3303131adc05e2191c3315483dbae0a6ebf04f6755223
 * **接口方向：** 开发者服务器 -> 华为支付服务器
 * **接口URL：** https://petalpay-developer.cloud.huawei.com.cn/api/v2/partner/combined/preorder/create/app
 
-  说明：元服务预下单接口请使用<https://petalpay-developer.cloud.huawei.com.cn/api/v2/partner/combined/preorder/create/fa>
+  说明：元服务预下单接口请使用https://petalpay-developer.cloud.huawei.com.cn/api/v2/partner/combined/preorder/create/fa
 * **数据格式：**
 
   请求消息：Content-Type: application/json
@@ -54,7 +54,7 @@ content_hash: sha256:0e856c6feec7ac3303131adc05e2191c3315483dbae0a6ebf04f6755223
 
 ## 请求示例
 
-```json
+```http
 POST /api/v2/partner/combined/preorder/create/app HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":1684117602555,"authId":"120291744647139***","headerSign":"u+H1Oe3fXV9mGCES89XA7tSjp8+TELY******************Yaq1jDH/+VmefC29ZXpK54c5DwKJH7rMv6SB******************N1jKg/lOG7eAFfwjEWJu5JyvY5KunSeE6DiKs=","bodySign":"yWDtXOBqDoItPgHmF57L6U5G7F/LhsILChu8YSp******************xPAHE0TIkTxHMcUWx7N6405QrcBimTcTN7pBpFA7pvFexUasPj10******************vta6J5UxIUmAp+wGdV/juGEvQ="}
@@ -101,7 +101,7 @@ Accept: application/json
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

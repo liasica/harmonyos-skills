@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-render-mo
 title: Web组件渲染模式
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > Web渲染和布局 > Web组件渲染模式
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:11+08:00
+scraped_at: 2026-12-19T07:27:25+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:9dc11f41ade5cf9b932dbd5a8ab5c15ec6791832025b80d0ba53cff31992e90e
+content_hash: sha256:26f72a5ef07897d8b7d5ee079d0bb5f25a74ee87efc6506ddca8af6dea9987fb
 ---
 
 Web组件提供了两种可配置的渲染模式，能够根据不同的容器大小进行适配，从而满足使用场景中对容器尺寸的需求。
@@ -21,7 +21,7 @@ Web组件提供了两种可配置的渲染模式，能够根据不同的容器�
 
 **图一 异步渲染模式场景**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/pLgxWGgUQWygcvArb6ebpg/zh-cn_image_0000002834385207.png?HW-CC-KV=V1&HW-CC-Date=20261215T145711Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCF95E2757D49742E80A2D895E6290A319C690E6955A7BB2E21F26241CC3ADCB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/yLA-fLTfQYWgL2EOaTgoEg/zh-cn_image_0000002810363994.png?HW-CC-KV=V1&HW-CC-Date=20261218T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D4090A62226B7A394EF56261FA9D2CC6EE2DEE286EA05B4E00471AAC310A3C1)
 
 ## 同步渲染模式
 
@@ -35,7 +35,7 @@ Web组件提供了两种可配置的渲染模式，能够根据不同的容器�
 
 **图二 同步渲染模式场景**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Bb4txfuEToiYHrqYcmRRaQ/zh-cn_image_0000002805985516.png?HW-CC-KV=V1&HW-CC-Date=20261215T145711Z&HW-CC-Expire=31536000000&HW-CC-Sign=6968FB9F2A9C9390ACA2D2F168D2E7FB17347F0ED20863E9146422F5B015A12A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/9gEEjOBqSSWHiHr2o1P-cQ/zh-cn_image_0000002838523891.png?HW-CC-KV=V1&HW-CC-Date=20261218T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E610C1E41AD348B700CB04D1E4D1C5FFA61C55ABA1E1278A44B59600C472CD1)
 
 ## 示例代码
 

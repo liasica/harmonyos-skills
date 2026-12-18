@@ -3,22 +3,22 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-reco
 title: 基于AudioCapturer录制PCM音频（ArkTS）
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频录制系列开发实践 > 基于AudioCapturer录制PCM音频（ArkTS）
 category: best-practices
-scraped_at: 2026-12-16T17:15:17+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:67a856eb0619349c2d6dc1418e4aba59bf786e3c01801359c0219d7f50c00bbf
+scraped_at: 2026-12-19T07:35:25+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:33c99dcedfd753ac54660aaa89e04b287114c4c7bd677815b8339a22b68ec448
 ---
 
 ## 概述
 
-AudioCapturer（[Interface (AudioCapturer)](../doccenter-references/api/arkts-apis-audio-audiocapturer.md)）是用于音频录制的ArkTS API，仅支持PCM格式录制。本文适用于音频录制类应用的开发，针对主流应用场景介绍如何基于AudioCapturer实现PCM音频录制功能。
+AudioCapturer（[Interface (AudioCapturer)](../doccenter-references/api/arkts-apis-audio-audiocapturer.md)）是用于音频录制的ArkTS API，仅支持PCM格式录制。本文适用于音频录制类应用的开发，针对主流应用场景，介绍如何基于AudioCapturer实现PCM音频录制功能。
 
 基于AudioCapturer录制PCM音频（ArkTS）实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/kyiqptTUQny0mEyQ15omhQ/zh-cn_image_0000002806947424.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FDF883FB0952274BF3760E3EA968DB0D2AE3F10A0805CD72D9C8BF9328CFEC6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/3Mstoa84QS-W6HEB-k5e4g/zh-cn_image_0000002810445408.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=6428593262010F19FE00BEF77DE01E477A16657328DD43C97C7114BD702A14AE)
 
 本文的主要内容如下：
 
-[基本录制功能](bpta-audio-record-base-on-audiocapturer.md#section20569101215108)：基于AudioCapturer录制PCM音频，包括开始录制、结束录制。
+[基本录制功能](bpta-audio-record-base-on-audiocapturer.md#基本录制功能)：基于AudioCapturer录制PCM音频，包括开始录制、结束录制。
 
 ## 基本录制功能
 
@@ -28,7 +28,7 @@ AudioCapturer可以录制PCM（Pulse Code Modulation）音频数据，能够快�
 
 **图1** AudioCapturer状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/lv5MA-SVSJ-_XDMi_sfzZA/zh-cn_image_0000002807107334.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=170956FA7985AE55726C25C0C3879AD1D56E9C375C211B411F9B0763383A092E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/wKBG37K3Q4KOqigzfN3MRw/zh-cn_image_0000002838605305.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=7639B15860F6F9E970CDF3C93EE49D6355129663CFA10BA7C3FE55138A5BBE41)
 
 ### 开发步骤
 
@@ -38,7 +38,7 @@ AudioCapturer可以录制PCM（Pulse Code Modulation）音频数据，能够快�
 * 将配置好的参数audioCapturerOptions（参考：[AudioCapturerOptions](../doccenter-references/api/arkts-apis-audio-i.md#audiocaptureroptions8)）传入[audio.createAudioCapturer](../doccenter-references/api/arkts-apis-audio-f.md#audiocreateaudiocapturer8)()中，以创建音频采集器实例。
 * 设置readData回调函数。该回调用于系统向PCM文件中写入采集到的音频数据。其中，Options用来标记每次写入的数据在文件中偏移量和大小。
 
-```screen
+```typescript
 async initCapturer(): Promise<void> {
   try {
     // Config AudioStreamInfo
@@ -91,7 +91,7 @@ async initCapturer(): Promise<void> {
 
 2.开始音频录制。
 
-```screen
+```typescript
 async startCapturer(): Promise<void> {
   try {
     if (this.capturer === undefined) {
@@ -121,7 +121,7 @@ async startCapturer(): Promise<void> {
 
 3.停止音频录制。
 
-```screen
+```typescript
 async stopCapturer(): Promise<void> {
   try {
     if (this.capturer === undefined) {
@@ -145,7 +145,7 @@ async stopCapturer(): Promise<void> {
 
 4.取消监听事件，并释放资源。
 
-```screen
+```typescript
 async releaseCapturer(): Promise<void> {
   try {
     if (this.capturer === undefined) {
@@ -175,7 +175,7 @@ async releaseCapturer(): Promise<void> {
 
 开发者在创建AudioCapturer实例时，调用[setWillMuteWhenInterrupted()](../harmonyos-references/arkts-apis-audio-audiocapturer.md#setwillmutewheninterrupted20)接口设置当前录制音频流是否启用静音打断模式。
 
-```screen
+```typescript
 // Set if capturer want to be muted
 this.capturer.setWillMuteWhenInterrupted(true).catch((error: BusinessError) => {
   Logger.error(TAG, `setWillMuteWhenInterrupted error. message:${error.message}`);
@@ -188,7 +188,7 @@ this.capturer.setWillMuteWhenInterrupted(true).catch((error: BusinessError) => {
 
 ### 获取音频振幅
 
-开发者在开发通讯软件语音录制、音乐录制等场景时，为了体现当前录制音量的大小，需要实现音频录制波形。关于音频录制波形可以参考[基于AudioRenderer和AudioCapturer实现音频波形动画](bpta-audio-ripple-animation.md)。
+开发者在开发通讯软件语音录制、音乐录制等场景时，为了体现当前录制音量的大小，需要实现音频录制波形。关于音频录制波形可以参考[基于AudioRenderer和AudioCapturer实现音频波形动画](../doccenter-scenario/bpta-audio-ripple-animation.md)。
 
 ## 示例代码
 

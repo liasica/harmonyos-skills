@@ -1,6 +1,6 @@
 # 最佳实践（best-practices）
 
-共 490 篇文档。
+共 491 篇文档。
 
 - [电脑异形窗口](bpta-2in1-window-shape.md)
 - [基于AbcKitTS实现字节码插桩](bpta-abckitts-implements-instrumentation.md)
@@ -126,7 +126,7 @@
 - [概述](bpta-general-comments.md)
 - [基于StateStore的全局状态管理](bpta-global-state-management-state-store.md)
 - [基于ScrollComponents实现网格](bpta-grid-based-on-scrollcomponents.md)
-- [基于DialogHub的通用弹窗](bpta-hadss_dialoghub.md)
+- [基于DialogHub的通用弹窗](bpta-hadss-dialoghub.md)
 - [弹窗的响应式变化](bpta-half-modal-responsive.md)
 - [运维态高效处理DMA资源泄漏](bpta-handling-dma-resource-leaks.md)
 - [运维态高效处理GPU内核泄漏](bpta-handling-gpu-kernel-leaks.md)
@@ -187,6 +187,7 @@
 - [内存基础知识](bpta-memory-basic-knowledge.md)
 - [应用内存占用优化](bpta-memory-optimization.md)
 - [模块化设计](bpta-modular-design.md)
+- [应用按需加载方案](bpta-modules-on-demand-loading.md)
 - [自适应布局](bpta-multi-device-adaptive-layout.md)
 - [界面元素自适应变化](bpta-multi-device-adaptive.md)
 - [AI辅助多设备应用开发](bpta-multi-device-ai-adaptation.md)
@@ -214,6 +215,7 @@
 - [窗口模式](bpta-multi-device-window-mode.md)
 - [多设备窗口形态](bpta-multi-device-window.md)
 - [多设备功能开发](bpta-multi-device.md)
+- [多设备游戏界面](bpta-multi-game.md)
 - [多设备交互](bpta-multi-interaction.md)
 - [多设备移动支付界面](bpta-multi-mobile-payment.md)
 - [多设备音乐界面](bpta-multi-music-app-overview.md)
@@ -221,7 +223,6 @@
 - [常见导航样式案例](bpta-multi-tab-practice.md)
 - [多目标产物构建](bpta-multi-target.md)
 - [多窗](bpta-multi-window.md)
-- [多设备游戏界面](bpta-multi_game.md)
 - [音乐播放场景低功耗规则](bpta-music-playback-scenarios.md)
 - [开发态快速定位Native泄漏](bpta-native-leak-in-develop.md)
 - [运维态高效处理Native泄漏](bpta-native-leak-in-operation.md)
@@ -229,8 +230,8 @@
 - [导航定位场景低功耗规则](bpta-navigation-scenarios.md)
 - [网络性能问题定位指导](bpta-network-performance-issue-localization.md)
 - [网络资源低功耗建议](bpta-network-resources.md)
+- [首页信息流体验优化](bpta-news-homepage.md)
 - [新闻阅读](bpta-news-reading.md)
-- [首页信息流体验优化](bpta-news_homepage.md)
 - [对象序列化性能优化](bpta-object-serialization-performance.md)
 - [性能分析简介](bpta-optimization-overview.md)
 - [性能分析](bpta-optimization-tool-practice.md)

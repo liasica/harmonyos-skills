@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-animate
 title: 动画动效
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 动效开发指导 > JS动画 > 插值器动画 > 动画动效
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:09+08:00
+scraped_at: 2026-12-19T07:27:22+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:5a92b571914f7ed13c8b4242f90c1e1310ccafba5cca49a032363fce0dc88753
+content_hash: sha256:78d214cf1bc26b9c0185827055762076a9622c342cdaf987f7b0d45cbc0336a1
 ---
 
 通过设置插值器来实现动画效果。
@@ -78,7 +78,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/-EOQKxfWS7-qHm7ihvAjsg/zh-cn_image_0000002806145380.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=1415749556768811B16B48BBE5DB1C38D3A69769A5A4F45651F79F515A5FF9E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/wc32TWWGTN6jwVEEOsmLfA/zh-cn_image_0000002838483851.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232722Z&HW-CC-Expire=31536000000&HW-CC-Sign=C97B01092AF5B6DD8E00B6599DAB7B685D6CC532197B471D14DE86EF7FE881AA)
 
 **说明** 
 
@@ -230,7 +230,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/F48C-0z5Qgexx7LMWRrq1w/zh-cn_image_0000002834385137.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF1453FC013259E1B75E4B43CFA292F557EB388F77EBDEB91F33EE9FEBE09760)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/SR9m-HlLSGWJOX2wrfBn8Q/zh-cn_image_0000002810363924.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232722Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA1AC4DA6BCF7F5199CED2410C6C66E1B918E0BDD426C08BCB7101765598C4A5)
 
 **说明** 
 

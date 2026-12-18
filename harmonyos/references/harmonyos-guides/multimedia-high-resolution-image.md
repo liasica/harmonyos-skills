@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/multimedia-hi
 title: 如何正确处理高像素图片
 breadcrumb: 指南 > 媒体 > Media Library Kit（媒体文件管理服务） > Media Library Kit常见问题 > 如何正确处理高像素图片
 category: harmonyos-guides
-scraped_at: 2026-10-29T07:57:25+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:d8db76e7d85d9c8536b85b336b7fa674c5890ecdc6ff9d991cf169793263ac30
+scraped_at: 2026-12-19T07:28:19+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:ba48a3b246ba0fe68e50b019ce5019e478c05a47acc029362b932aa693c843f8
 ---
 
 ## 概述
@@ -180,7 +180,7 @@ function getImageMimeType(filePath: string): string {
 target_link_libraries(entry PUBLIC libimage_source.so libimage_common.so)
 ```
 
-```cpp
+```
 #include <cstdlib>
 #include <cstring>
 #include <multimedia/image_framework/image/image_source_native.h>
@@ -286,7 +286,7 @@ function isHighPixelImage(fd: number): boolean {
 target_link_libraries(entry PUBLIC libimage_source.so)
 ```
 
-```cpp
+```
 #include <cstdint>
 #include <multimedia/image_framework/image/image_common.h>
 #include <multimedia/image_framework/image/image_source_native.h>

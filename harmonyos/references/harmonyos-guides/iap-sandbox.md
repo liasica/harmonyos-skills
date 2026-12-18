@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-sandbox
 title: 沙盒测试
 breadcrumb: 指南 > 应用服务 > IAP Kit（应用内支付服务） > 沙盒测试
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:12+08:00
+scraped_at: 2026-12-19T07:28:40+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:023809a1a2847c3403c27f168cb4710c82c17c551ff53456a72490acf05c9458
+content_hash: sha256:ff0aefe3652d78578b42a805d5c6684469e1a6fd4ea4b244d3ca61f6ae06a854
 ---
 
 沙盒测试允许开发者在接入华为应用内支付调测过程中对订单进行虚拟支付。
@@ -25,10 +25,10 @@ content_hash: sha256:023809a1a2847c3403c27f168cb4710c82c17c551ff53456a72490acf05
   1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)网站，选择“开发者管理 > 用户与访问”。
   2. 选择“沙盒测试账号”，点击“新增”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/3m8gdkDFQyKjcylZRc9YCw/zh-cn_image_0000002805986442.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2D60A086B24B71A7574BF2659B76E65C5BC75B90BE022CF4AD1AAD69518EF54)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ctRYgejRRSurG6eeKhUH9g/zh-cn_image_0000002838524809.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BE14EED28C859340A83D05EBD635B2C85061AD93BE1DB9B3CB019B2DC0A84E7)
   3. 填写测试账号信息后，点击“确认”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/JhjNW5E2QjiGMFsXsEC1Cw/zh-cn_image_0000002834466125.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CC0FDDF53C732DBFBE0B43144BE632156DEA2A2445E5DD600F7BA97F9CB2955)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/GU31yxIrSJe3QcC534GTPw/zh-cn_image_0000002810524906.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=4462D16F0E64845D1052E98008F859435AFBFB4DE346304EDA56028E9620FB54)
 
   **说明** 
 
@@ -62,7 +62,7 @@ content_hash: sha256:023809a1a2847c3403c27f168cb4710c82c17c551ff53456a72490acf05
 
 如果未显示截图的提示页面，表示本次交易未进入沙盒测试环境，继续测试会实际扣费，请参照[沙盒测试能力未生效自检](iap-sandbox.md#沙盒测试能力未生效自检)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/34LkF77SRuKI8qs35H6aow/zh-cn_image_0000002806146372.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6A7279680D823152221D408D66920E475B859166B364D75390AAF0E863C4C95) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/tEEPOhYUSSuAkLWAJJR7yw/zh-cn_image_0000002834386131.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFCD3DB8FCD671E93F27AF1127DE0B374895FB064C68279A5DCCDAE996976897)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/-D6Bm4KOQAqvXN-bXCaAVw/zh-cn_image_0000002838484839.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=B369B805CC7E2F427F545D1E9D9F2F11C769AC6016EEC90DDAF693D2E71DC833) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/kUGwP8lhTAiOc12nMOn0oQ/zh-cn_image_0000002810364912.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCD6BF702F76FA2231F476432E4B6023AE21DCC53E85CB604B942C33F8D9D1D8)
 
 ## 测试自动续期订阅商品
 
@@ -74,7 +74,7 @@ content_hash: sha256:023809a1a2847c3403c27f168cb4710c82c17c551ff53456a72490acf05
 * 在沙盒测试环境下，用户发起订阅首期会自动续期五次（累计共六期），后续需用户手动操作以恢复订阅。若同时涉及[促销场景](iap-subscription-functions.md#提供优惠)，系统将优先完成优惠周期内的自动续期，再继续进行六次续期，此场景下总续期次数为优惠周期数与六次续期之和。
 * 沙盒测试拉起收银台时，会在收银台展示沙盒测试提示语，支付结果页也有沙盒环境的提示语，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/pBQA0TCOT6SjTziWVAN2QA/zh-cn_image_0000002805986444.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=B16E2CED78CDF26B6CAB99D6F50741CA65426529A7F580C1E2A4781C2347326F) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/rSyZj6ZBTdiyNhhHnstCFg/zh-cn_image_0000002834466127.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B92E483B230E753ED715523022E00417F8E990E87B14A8A07A78FC2705CED74)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/ibhOq415Tde4PUP4oZXaRQ/zh-cn_image_0000002838524811.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=19850F2BA6FBFF6262C0FB1EEEB3DC1F6FF690B982EB983DAFFC521BE88DC36F) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/8maxVD04SOysCKPul-xkVA/zh-cn_image_0000002810524908.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC5CE51369CDBEB9B4F99B7C00F36EB779DCF9072B8C242EFD85E9724ECE22FD)
 
 ## 测试非续期订阅商品购买
 
@@ -84,7 +84,7 @@ content_hash: sha256:023809a1a2847c3403c27f168cb4710c82c17c551ff53456a72490acf05
 * IAP购买成功后的收据信息[PurchaseOrderPayload](../harmonyos-references/iap-data-model.md#purchaseorderpayload)中，会携带值为"SANDBOX"的environment字段，标识此次购买为沙盒测试的记录。
 * 沙盒测试拉起收银台时，会在收银台展示沙盒测试提示，结果页也有沙盒环境的标志，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/QRtdnbN2QFeCRisy-kibqw/zh-cn_image_0000002806146374.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DDF44630E3FE289FE291141D7DF5B592EAC3EB41C63ECB94FAC4E1D81F6BD51) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/nS90x383TH6lZzOvXGE4YA/zh-cn_image_0000002834386133.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2456B11478AEDB46D20099306376F928A5CBC6A7E6403EA4C9B771E9BC785EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/JZzFRJdnRy6MXjeYsaoo_A/zh-cn_image_0000002838484841.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CC8D9FED82A49FB98E57987F5BD1D60C814497C565F005CE6415916E49190B7) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/yg9QTjU7RhO47bi27-5GVQ/zh-cn_image_0000002810364914.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=17604DC0515BDB09CF9D45B7BCB841FA5951C7E4465AEA143F9B9B0E8088DBF1)
 
 ## 测试退款请求
 
@@ -95,10 +95,10 @@ content_hash: sha256:023809a1a2847c3403c27f168cb4710c82c17c551ff53456a72490acf05
 1. 在应用沙盒测试环境使用沙盒账号购买商品后，在测试设备上“手机设置 > 华为账号 > 付款与账单 > 购买记录”中会自动生成沙盒订单。
 2. 点击待测试退款请求的沙盒订单，跳转至详情页面，点击“对订单有疑问”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/t2lFZJemT6OBOCVS0eoXmg/zh-cn_image_0000002805986446.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A39396B00C4901D5AAE11392E34D3B987087A90F3FA95F954348456EDEE2690)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/d8oxkLQoQ0-aCFTDa7w_4w/zh-cn_image_0000002838524813.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=F216CF48F700D16B7987918F85880F1AEE2B7CC9052F852DCE3FC71E48B28607)
 3. 在“对订单有疑问”页面，点击“申请退款”，选择任意的退款原因和填写任意必填资料后，提交退款申请。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/3YDTfxIiQmqN8WCLs643Hg/zh-cn_image_0000002834466129.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=1214D391FB36C6C2D1DFCBB461EBE20FCA6BC55147DBC2A9971D40C7261BAED3)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/1rLg6J0RSauzUVJgE2T5MA/zh-cn_image_0000002806146376.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ADDF066597CF461D9498868362A16D576840188984CEDB321D39236AE640E2F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/tHyh87b5RqSk_cZ7ezESbg/zh-cn_image_0000002810524910.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=439831B896EF556C151DD801DF0253F6FEF10B0731C869FEEEF1B932040A6460)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/ACsxQ3owRhafTMzMLj3PSg/zh-cn_image_0000002838484843.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=595FAD048E529671BFDBEA88096CA6DA6D297179F7B6846EC8E38ACF83C3083C)
 4. 退款申请提交后，IAP服务器默认跳过退款审核和款项原路退回流程，自动同意该笔退款申请，同时给开发者服务器发送退款成功事件通知（NotificationSubtype：REFUND\_TRANSACTION）。如果开发者配置了沙盒环境服务器地址，则该笔通知发送至沙盒环境服务器，详情请参考“[事件通知配置](../app/parameters-0000001931995692.md)”。
 5. 开发者收到退款成功事件通知后，在测试环境中模拟应用内对该沙盒账号进行权益回收等操作，以实现测试目的。
 
@@ -110,13 +110,13 @@ content_hash: sha256:023809a1a2847c3403c27f168cb4710c82c17c551ff53456a72490acf05
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)网站，选择“开发者管理 > 用户与访问”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Eor_7jcOQk6DvBHCrYSddQ/zh-cn_image_0000002834386135.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=52F5D753C691207434E399924CA69E8DA453274831F26B4B670ACCB2F86086EE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/-CrDUb-RR0G-Z6mDAlxx8Q/zh-cn_image_0000002810364916.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=39188159790FF2D9596F74E1B573B7175531FB4DEDC5981D6216B5F4CF1546DF)
 2. 左侧导航栏选择“沙盒测试账号”，勾选对应的测试账号，点击右上角的“清除购买历史记录”按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/rCualX-SQBS8VuGD7laodw/zh-cn_image_0000002805986448.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E92F884C74CBB169B7AEF58E8F988595BE0807541B01015BD02E91CD9F0239E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/xmj6O1DgSl2c62q3_NVBmw/zh-cn_image_0000002838524815.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=940B09F09C92A6B26832AD2A5DDEE7BD131CF31C4C503809F9EAA098CBD51CD2)
 3. 在出现的提示弹窗中，点击“确认”按钮，随后该账号在沙盒环境中产生的购买历史记录将被清除，此操作无法被撤销。如果该沙盒账号的购买次数较多，则清除其购买历史记录可能需要更长时间。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/xB5cVmXtTfKa1NxpqgUycQ/zh-cn_image_0000002834466131.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DE2ABAB692F061E752F331CDA8204473FA8E1F70BA3EE76B4A069A0CB035DE6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/2o7aBhphQUWHR3uBiKqUYQ/zh-cn_image_0000002810524912.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE69675E3661C9D142AA98D6B2FB9ABCD192CFC4E3D6BBA0541A6353DBC1EF07)
 
 ## 测试商品购买失败场景
 

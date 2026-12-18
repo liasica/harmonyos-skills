@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-animate
 title: 使用Image_NativeModule完成动图解码
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(C/C++) > 图片解码 > 使用Image_NativeModule完成动图解码
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ffbc11f3dc3386a30cebdd508ca1e6c83be2689ff306d3f56c988abafbaf800c
+scraped_at: 2026-12-19T07:28:15+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:acb712013765c73fd30cd4bd93da589621d431c4fac90cb70cf9131721df2664
 ---
 
 使用Image\_NativeModule解码GIF、WebP等动图资源，获取动图帧数、帧延迟时间，并根据业务需要选择全量解码或逐帧解码方式获取PixelMap。
@@ -22,7 +22,7 @@ content_hash: sha256:ffbc11f3dc3386a30cebdd508ca1e6c83be2689ff306d3f56c988abafba
 
 ### 添加链接库
 
-在进行应用开发之前，开发者需要打开native工程的src/main/cpp/CMakeLists.txt，在target\_link\_libraries依赖中添加libimage\_source.so、libpixelmap.so以及日志功能依赖的libhilog\_ndk.z.so。
+在进行应用开发之前，开发者需要打开Native工程的src/main/cpp/CMakeLists.txt，在target\_link\_libraries依赖中添加libimage\_source.so、libpixelmap.so以及日志功能依赖的libhilog\_ndk.z.so。
 
 ```txt
 target_link_libraries(entry PUBLIC libhilog_ndk.z.so libimage_source.so libpixelmap.so)
@@ -57,7 +57,7 @@ target_link_libraries(entry PUBLIC libhilog_ndk.z.so libimage_source.so libpixel
    ```
 3. 定义动图解码相关类，用于保存ImageSource实例、帧数和解码得到的PixelMap对象。
 
-   ```c
+   ```
    class ImageAnimatedNative {
    public:
        OH_ImageSourceNative *source = nullptr;

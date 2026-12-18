@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/abilityconnec
 title: 跨设备连接UIAbility开发指南
 breadcrumb: 指南 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > 应用跨设备连接管理 > 跨设备连接UIAbility开发指南
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:30+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:de6ee7ad7c17a215ccb813d2f98dcd1f16a2549431a888f226094fe4994a863b
+scraped_at: 2026-12-19T07:27:48+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:b8579bf7d2b05c3065bb0b9f9dfbfbf109b6632ae05175b6889c0b2bd87218a8
 ---
 
 ## 简介
@@ -37,12 +37,13 @@ content_hash: sha256:de6ee7ad7c17a215ccb813d2f98dcd1f16a2549431a888f226094fe4994
 
 **图1** 应用跨设备连接运行机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/xt65TXJXR3WOcAVZ7-tX3A/zh-cn_image_0000002834465489.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4364F0280B4273F53C3758D7DBFEF056E3720FF85324437525FCB4D5ED91C06)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/ccW8-PfIQ9uGHqdFAasGog/zh-cn_image_0000002810524278.png?HW-CC-KV=V1&HW-CC-Date=20261218T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BADF0AB5A573BFE1C856C42629F5899FFB7049B66EDE2FF2245A913DFF4EDD5)
 
 ### 约束与限制
 
 * 仅限于API version 18及以上版本设备。
 * 双端设备登录同账号的场景下，支持相同或不同bundleName的应用间协同；非同账号场景下，系统侧会校验应用AppID，仅支持相同AppID的应用间协同。
+* 从Phone等设备向Car设备发起协同连接时，默认连接Car设备中控屏所在用户空间的应用，不支持指定副驾屏、后排屏等其它用户空间的应用作为协同连接目标。
 * 业务协同完毕后需及时结束协同状态。为了系统的安全和资源合理利用考虑，未申请长时任务的应用，在锁屏或退至后台5秒以上，会被结束掉协同生命周期。
 * 分布式组件管理框架在协同过程中不会对传输内容进行审查。涉及隐私敏感数据时，建议业务通过弹框提醒等方式提醒用户。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-musi
 title: 多设备音乐界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备音乐界面
 category: best-practices
-scraped_at: 2026-12-16T17:15:19+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:f17a0f73188726e8e9f80f56428c736200c4f0397110ac35a9c1eb755da6f934
+scraped_at: 2026-12-19T07:35:27+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6309eb836d5a7f40f3a3a049adce64ed4669fb80e3caa2c310be130288d9aa75
 ---
 
 ## 概述
@@ -18,15 +18,15 @@ content_hash: sha256:f17a0f73188726e8e9f80f56428c736200c4f0397110ac35a9c1eb755da
 
 下文将从UX设计、工程管理、页面开发三个方面系统介绍音乐播放类应用在实际开发中的最佳实践，为开发者提供可借鉴的实现思路。
 
-* [UX设计](bpta-multi-music-app-overview.md#section1496102654513)：介绍音乐播放类应用的交互逻辑与通用设计要点，开发者可直接参考同类设计要点。
-* [工程管理](bpta-multi-music-app-overview.md#section2146193418540)：介绍“一多”工程所需配置，并推荐采用结构更清晰的三层架构。
-* [移动端页面](bpta-multi-music-app-overview.md#section169906412567)、[电脑端页面](bpta-multi-music-app-overview.md#section3647191712520)、[智慧屏页面](bpta-multi-music-app-overview.md#section13448146153217)、[智能穿戴页面](bpta-multi-music-app-overview.md#section95447563587)：遵循实际应用开发流程，以页面为基本单元，依次讲解窗口适配、页面开发的设计思路与实现方法。
+* [UX设计](bpta-multi-music-app-overview.md#ux设计)：介绍音乐播放类应用的交互逻辑与通用设计要点，开发者可直接参考同类设计要点。
+* [工程管理](bpta-multi-music-app-overview.md#工程管理)：介绍“一多”工程所需配置，并推荐采用结构更清晰的三层架构。
+* [移动端页面](bpta-multi-music-app-overview.md#移动端页面)、[电脑端页面](bpta-multi-music-app-overview.md#电脑端页面)、[智慧屏页面](bpta-multi-music-app-overview.md#智慧屏页面)、[智能穿戴页面](bpta-multi-music-app-overview.md#智能穿戴页面)：遵循实际应用开发流程，以页面为基本单元，依次讲解窗口适配、页面开发的设计思路与实现方法。
 
 ## UX设计
 
 应用的UX设计可参考[音乐听书](../design-guides/responsive-design-examples1-0000001957369849.md#section12973333171715)的多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/-rrJhwk3R1uRztycC0Oh5w/zh-cn_image_0000002806948356.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D228B5D991AA78129E29411A79C5918E2E869109F14B76645860F0171ACC469 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Dvw_8Q54TECJepvE5pKWqA/zh-cn_image_0000002838771641.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3236A3C11B3A6ADDFAFC86AEE3C31E6FEE273F157B2B9AB883EF795D1997945)
 
 ## 工程管理
 
@@ -123,13 +123,13 @@ content_hash: sha256:f17a0f73188726e8e9f80f56428c736200c4f0397110ac35a9c1eb755da
 
 * 窗口模式
 
-  适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](bpta-multi-device-window-mode.md)。其中，分屏模式与悬浮窗无需特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](bpta-multi-device-responsive-layout.md#section175001836203617)，即可自动适配全屏、分屏、悬浮窗和自由窗口模式下的布局。
+  适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](bpta-multi-device-window-mode.md)。其中，分屏模式与悬浮窗无需特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](bpta-multi-device-responsive-layout.md#通过断点刷新ui)，即可自动适配全屏、分屏、悬浮窗和自由窗口模式下的布局。
 * 窗口方向
 
-  在类直板机上推荐仅竖屏显示，在双折叠展开态、三折叠展开态、平板等大屏幕场景下推荐四方向旋转并受控制中心的旋转开关控制。在移动端应用推荐在[module.json5](https://gitcode.com/HarmonyOS_Samples/MusicHome/blob/master/products/default/src/main/module.json5)配置文件中将orientation字段设置为follow\_desktop（跟随桌面的旋转模式），具体说明可参考[为应用配置旋转策略](bpta-multi-device-window-direction.md#section714419371037)。
+  在类直板机上推荐仅竖屏显示，在双折叠展开态、三折叠展开态、平板等大屏幕场景下推荐四方向旋转并受控制中心的旋转开关控制。在移动端应用推荐在[module.json5](https://gitcode.com/HarmonyOS_Samples/MusicHome/blob/master/products/default/src/main/module.json5)配置文件中将orientation字段设置为follow\_desktop（跟随桌面的旋转模式），具体说明可参考[为应用配置旋转策略](bpta-multi-device-window-direction.md#为应用配置旋转策略)。
 * 窗口沉浸式
 
-  根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）下的沉浸式效果，可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)。推荐开发者使用[实现沉浸式效果](bpta-multi-device-window-immersive.md#section180431120426)中的组件级沉浸方案（组件设置页面沉浸），同时进行动态安全区避让，确保沉浸式显示效果。自由窗口模式下，使用[window.setWindowDecorVisible(false)](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)隐藏标题栏，仅保留右上角三键，使应用页面延伸至标题栏区域，实现沉浸式显示效果。
+  根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）下的沉浸式效果，可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)。推荐开发者使用[实现沉浸式效果](bpta-multi-device-window-immersive.md#实现沉浸式效果)中的组件级沉浸方案（组件设置页面沉浸），同时进行动态安全区避让，确保沉浸式显示效果。自由窗口模式下，使用window.[setWindowDecorVisible](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)(false)隐藏标题栏，仅保留右上角三键，使应用页面延伸至标题栏区域，实现沉浸式显示效果。
 
 ### 首页
 
@@ -150,8 +150,8 @@ content_hash: sha256:f17a0f73188726e8e9f80f56428c736200c4f0397110ac35a9c1eb755da
 | 1 | 底部页签 | 借助[HdsTabs](../harmonyos-references/ui-design-hdstabs.md)实现。同时在api版本低的设备上降级使用[Tabs](../harmonyos-references/ts-container-tabs.md)组件。 |
 | 2 | 顶部页签及搜索框 | 使用响应式布局实现。通过监听断点变化，实现折行显示。在横向断点为sm时，组件两行显示；在横向断点为md、lg或xl时，组件单行显示。 |
 | 3 | 歌单卡片列表 | 使用响应式组件[Scroll](../harmonyos-references/ts-container-scroll.md)结合[Row](../harmonyos-references/ts-container-row.md)组件实现横向滚动。 |
-| 4 | 分类标签区域 |
-| 5 | 为你推荐区域 |
+| 4 | 分类标签区域 | 使用响应式组件[Scroll](../harmonyos-references/ts-container-scroll.md)结合[Row](../harmonyos-references/ts-container-row.md)组件实现横向滚动。 |
+| 5 | 为你推荐区域 | 使用响应式组件[Scroll](../harmonyos-references/ts-container-scroll.md)结合[Row](../harmonyos-references/ts-container-row.md)组件实现横向滚动。 |
 | 6 | 音乐列表 | 使用[List](../harmonyos-references/ts-container-list.md)结合[LazyForEach](../harmonyos-references/ts-rendering-control-lazyforeach.md)实现列表渲染，并通过lanes()属性设置响应式列数，根据横向断点为sm展示一列，md展示两列，lg或者xl展示三列。 |
 
 ### 列表页
@@ -173,9 +173,8 @@ content_hash: sha256:f17a0f73188726e8e9f80f56428c736200c4f0397110ac35a9c1eb755da
 
 实现方案如下表：
 
-|  |  |  |
-| --- | --- | --- |
 | **区域编号** | **简介** | **实现方案** |
+| --- | --- | --- |
 | 1 | 标题栏 | 使用[HdsNavDestination](../harmonyos-references/ui-design-hdsnavdestination.md)实现，并支持滚动渐变效果 (IMMERSIVE\_GRADIENT\_BLUR）。 |
 | 2 | 封面信息 | 使用响应式组件[Flex](../harmonyos-references/ts-container-flex.md)实现，当横向断点为sm、md时采用水平布局，当断点为lg、xl时实现垂直布局。 |
 | 3 | 列表区 | 使用[List](../harmonyos-references/ts-container-list.md)结合[LazyForEach](../harmonyos-references/ts-rendering-control-lazyforeach.md)实现列表渲染，并通过lanes()属性设置响应式列数，根据横向断点为sm展示一列，md、lg、xl时展示两列。 |
@@ -201,9 +200,8 @@ content_hash: sha256:f17a0f73188726e8e9f80f56428c736200c4f0397110ac35a9c1eb755da
 
 实现方案如下表：
 
-|  |  |  |
-| --- | --- | --- |
 | **区域编号** | **简介** | **实现方案** |
+| --- | --- | --- |
 | 1 | 顶部栏 | 使用[Row](../harmonyos-references/ts-container-row.md)组件实现，包含返回图标以及分享按钮。 |
 | 2 | 封面区域 | 使用[Image](../harmonyos-references/ts-basic-components-image.md)组件实现，并通过scale()属性实现下滑关闭缩放动画。 |
 | 3 | 控制区域 | 采用[Column](../harmonyos-references/ts-container-column.md)组件实现垂直布局，进度条由[Slider](../harmonyos-references/ts-basic-components-slider.md)组件实现。 |
@@ -219,7 +217,7 @@ content_hash: sha256:f17a0f73188726e8e9f80f56428c736200c4f0397110ac35a9c1eb755da
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/4_R6NHeXQ6KNWkEGrs0g4A/zh-cn_image_0000002807108278.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E799CC309B6BB84F74E8CE521C15549FC2D93B0D4F6F5EE5151AED7A5ADFD85 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/K7P64OsyRbOdK1ONhfIeag/zh-cn_image_0000002838651627.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=555459A6B38029CD487C2C5AA802E87AE5789C51B98D9CDCADD1DC582467A971)
 
 **界面开发**
 
@@ -228,11 +226,11 @@ content_hash: sha256:f17a0f73188726e8e9f80f56428c736200c4f0397110ac35a9c1eb755da
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
 | 1 | 侧边页签 | 使用侧边栏容器[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)实现。 |
-| 2 | 顶部页签及搜索框 | 同移动端[首页](bpta-multi-music-app-overview.md#section29721612105717)对应区域的布局实现方案。 |
-| 3 | 歌单卡片列表 |
-| 4 | 分类标签区域 |
-| 5 | 为你推荐区域 |
-| 6 | 音乐列表 |
+| 2 | 顶部页签及搜索框 | 同移动端[首页](bpta-multi-music-app-overview.md#首页)对应区域的布局实现方案。 |
+| 3 | 歌单卡片列表 | 同移动端[首页](bpta-multi-music-app-overview.md#首页)对应区域的布局实现方案。 |
+| 4 | 分类标签区域 | 同移动端[首页](bpta-multi-music-app-overview.md#首页)对应区域的布局实现方案。 |
+| 5 | 为你推荐区域 | 同移动端[首页](bpta-multi-music-app-overview.md#首页)对应区域的布局实现方案。 |
+| 6 | 音乐列表 | 同移动端[首页](bpta-multi-music-app-overview.md#首页)对应区域的布局实现方案。 |
 | 7 | 播放条 | 使用[Row](../harmonyos-references/ts-container-row.md)组件实现，分为封面区域和音乐控制区两部分，封面通过[Stack](../harmonyos-references/ts-container-stack.md)层叠环形进度条。 |
 
 ### 列表页
@@ -241,24 +239,23 @@ content_hash: sha256:f17a0f73188726e8e9f80f56428c736200c4f0397110ac35a9c1eb755da
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/W4NhJ_lnTUSLU_kMvlA3Kg/zh-cn_image_0000002835547995.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C845847DC74BF3670D37FC6E889149C0A249E5B7236E5442FDA2C701EB81382 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Odn5YqHTS_ObjPj30HRSDQ/zh-cn_image_0000002838771649.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=0285AA65E0D27A37E3837C3ACCD014C56C95A5AAB758CEE6438C7FCEAD34A25A)
 
 **界面开发**
 
 实现方案如下表：
 
-|  |  |  |
-| --- | --- | --- |
 | **区域编号** | **简介** | **实现方案** |
+| --- | --- | --- |
 | 1 | 侧边页签 | 使用侧边栏容器[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)实现。 |
-| 2 | 标题栏 | 同移动端[列表页](bpta-multi-music-app-overview.md#section15311254145716)对应区域的布局实现方案。 |
-| 3 | 封面信息 |
-| 4 | 列表区 |
-| 5 | 播放条 |
+| 2 | 标题栏 | 同移动端[列表页](bpta-multi-music-app-overview.md#列表页)对应区域的布局实现方案。 |
+| 3 | 封面信息 | 同移动端[列表页](bpta-multi-music-app-overview.md#列表页)对应区域的布局实现方案。 |
+| 4 | 列表区 | 同移动端[列表页](bpta-multi-music-app-overview.md#列表页)对应区域的布局实现方案。 |
+| 5 | 播放条 | 同移动端[列表页](bpta-multi-music-app-overview.md#列表页)对应区域的布局实现方案。 |
 
 ### 播放页
 
-电脑端播放页面与移动端播放页面实现效果一致，可参考移动端[播放页](bpta-multi-music-app-overview.md#section143891320165811)实现。
+电脑端播放页面与移动端播放页面实现效果一致，可参考移动端[播放页](bpta-multi-music-app-overview.md#播放页)实现。
 
 ## 智慧屏页面
 
@@ -270,7 +267,7 @@ content_hash: sha256:f17a0f73188726e8e9f80f56428c736200c4f0397110ac35a9c1eb755da
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/nISDHJfeQiKdfZqxF21-XA/zh-cn_image_0000002806948366.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=09635CE9BD2FCC3D8A9C5124E86CD5F530F3CF3371B52549B781ACA31E3B65CC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/aeXFwJ56SK-o3tt9IF3j4g/zh-cn_image_0000002810491718.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=292F4C56C9C86E6CD5A151828600F8657A91EE1B812744E9BA5AFBA5F26AC2BF)
 
 **界面开发**
 
@@ -279,9 +276,9 @@ content_hash: sha256:f17a0f73188726e8e9f80f56428c736200c4f0397110ac35a9c1eb755da
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
 | 1 | 顶部胶囊导航 | 使用[Row](../harmonyos-references/ts-container-row.md)组件实现横向布局，使用[List](../harmonyos-references/ts-container-list.md)组件实现胶囊导航。 |
-| 2 | 歌单卡片列表 | 与移动端[首页](bpta-multi-music-app-overview.md#section29721612105717)对应区域的布局实现方案一致。 |
-| 3 | 为你推荐区域 |
-| 4 | 音乐列表 |
+| 2 | 歌单卡片列表 | 与移动端[首页](bpta-multi-music-app-overview.md#首页)对应区域的布局实现方案一致。 |
+| 3 | 为你推荐区域 | 与移动端[首页](bpta-multi-music-app-overview.md#首页)对应区域的布局实现方案一致。 |
+| 4 | 音乐列表 | 与移动端[首页](bpta-multi-music-app-overview.md#首页)对应区域的布局实现方案一致。 |
 
 ### 列表页
 
@@ -289,21 +286,20 @@ content_hash: sha256:f17a0f73188726e8e9f80f56428c736200c4f0397110ac35a9c1eb755da
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/-23fTGCwSfaH6152nAyUjg/zh-cn_image_0000002806948362.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CCF1C580AD4F0DC0DF91B84B5D380A4D32E598E3199C4EA4A3A62F08FEA5FA9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/qkDALeHtTWGJFXFGBu8-Cw/zh-cn_image_0000002810651710.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=22503804DF8744D4B312F55DA521311BB61054BA209C54028787A841A10DDD79)
 
 **界面开发**
 
 实现方案如下表：
 
-|  |  |  |
-| --- | --- | --- |
 | **区域编号** | **简介** | **实现方案** |
+| --- | --- | --- |
 | 1 | 歌单信息 | 使用[Row](../harmonyos-references/ts-container-row.md)组件实现水平布局。 |
 | 2 | 列表区 | 使用[List](../harmonyos-references/ts-container-list.md)结合[LazyForEach](../harmonyos-references/ts-rendering-control-lazyforeach.md)实现列表渲染。 |
 
 ### 播放页
 
-智慧屏播放页与移动端播放页实现效果一致，参考移动端[播放页](bpta-multi-music-app-overview.md#section143891320165811)实现。
+智慧屏播放页与移动端播放页实现效果一致，参考移动端[播放页](bpta-multi-music-app-overview.md#播放页)实现。
 
 ## 智能穿戴页面
 
@@ -313,13 +309,12 @@ content_hash: sha256:f17a0f73188726e8e9f80f56428c736200c4f0397110ac35a9c1eb755da
 
 穿戴首页通过[ArcSwiper](../harmonyos-references/ts-container-arcswiper.md)实现首页与歌单列表的横向切换，并在首页显示当前播放的音乐以方便用户操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/qnCnjSt0Rmyp2lOi-U94sQ/zh-cn_image_0000002835548009.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F3BE72AC5A7B7CAFF2A6E2F0768165A1B58D35CE170A12D504A75681AE1D01F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/g4rI5zH5RNOHkTh__-iJQw/zh-cn_image_0000002838651629.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=442301684440808323696103180D1DBE9D9A91E8BD38BEA50F97FFED6B271EBC)
 
 实现方案如下表：
 
-|  |  |  |
-| --- | --- | --- |
 | **区域编号** | **简介** | **实现方案** |
+| --- | --- | --- |
 | 1 | 顶部标题栏 | 使用[Row](../harmonyos-references/ts-container-row.md)组件实现标题与搜索按钮的水平布局。 |
 | 2 | 播控条 | 使用[Row](../harmonyos-references/ts-container-row.md)组件实现，分为封面区域和音乐控制区。 |
 | 3 | 推荐区域 | 使用[Stack](../harmonyos-references/ts-container-stack.md)组件实现图片堆叠效果。 |
@@ -328,26 +323,24 @@ content_hash: sha256:f17a0f73188726e8e9f80f56428c736200c4f0397110ac35a9c1eb755da
 
 穿戴列表页主要展示歌曲列表内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/-iozfTYIQe6DxQxDC2W4fA/zh-cn_image_0000002835547991.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=95B58025D3B951D4531F4DE030D0A012D70FB82CAD72CFD6F37A7EC7FD64B58B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/1Q3M-p-mTuGD0Z9w3ZN61w/zh-cn_image_0000002838771651.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA1B42AEA1A355AA073E72CE71B9E3D153485755AE494A4647BFA0C3E9611450)
 
 实现方案如下表：
 
-|  |  |  |
-| --- | --- | --- |
 | **区域编号** | **简介** | **实现方案** |
+| --- | --- | --- |
 | 1 | 歌单列表页 | 使用[ArcList](../harmonyos-references/ts-container-arclist.md)实现列表展示。 |
 
 ### 播放页
 
 穿戴播放页划分为三个区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/_PSKKh9zREi4AVj8JPl1fw/zh-cn_image_0000002807108280.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=75051867F95D33537F03BB57C1FC877C69005575C554831C2D6CE5C866DD89E1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/nMiKo2UdTkK5UEzz0wYyeA/zh-cn_image_0000002810491720.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=436649F33B52528DE806B42F70F18B8F3C54EFD2B072BD5E0F471AFCF7BDAC71)
 
 实现方案如下表：
 
-|  |  |  |
-| --- | --- | --- |
 | **区域编号** | **简介** | **实现方案** |
+| --- | --- | --- |
 | 1 | 歌曲信息 | 使用[Column](../harmonyos-references/ts-container-column.md)组件实现歌名与歌手名的垂直布局。 |
 | 2 | 控制区域 | 使用[Row](../harmonyos-references/ts-container-row.md)组件实现上一首、播放/暂停、下一首的水平布局。 |
 | 3 | 辅助功能区 | 使用[Row](../harmonyos-references/ts-container-row.md)组件实现水平布局。 |
@@ -358,8 +351,9 @@ content_hash: sha256:f17a0f73188726e8e9f80f56428c736200c4f0397110ac35a9c1eb755da
 
 * 表冠调节音量
 
-  穿戴设备支持[onDigitalCrown](../harmonyos-references/ts-universal-events-crown.md#ondigitalcrown)事件，当组件获焦后旋转表冠触发该事件。音乐应用可在播放页面监听此事件，通过旋转表冠调节音量大小，具体交互逻辑请参见[示例代码](bpta-multi-music-app-overview.md#section520865982117)。
+  穿戴设备支持[onDigitalCrown](../harmonyos-references/ts-universal-events-crown.md#ondigitalcrown)事件，当组件获焦后旋转表冠触发该事件。音乐应用可在播放页面监听此事件，通过旋转表冠调节音量大小，具体交互逻辑请参见[示例代码](bpta-multi-music-app-overview.md#示例代码)。
 
 ## 示例代码
 
 * [多设备音乐界面](https://gitcode.com/HarmonyOS_Samples/MusicHome)
+* 前往[HMOS代码工坊](https://gitcode.com/HarmonyOS_Samples/sample_in_harmonyos)APP体验更多案例效果

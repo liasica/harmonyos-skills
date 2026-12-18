@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: 实现秒级启动
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏启动加速服务 > 秒级启动 > 实现秒级启动
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:00+08:00
+scraped_at: 2026-12-19T07:28:25+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:d3b87e2688a9053dfd0956f2ea465d6edc0b154d3457c9f7cd3303688977b9be
+content_hash: sha256:bca875a766bb730624153aaafdd52752fc84d72bade30e7045ef6dcff24dc1cb
 ---
 
 ## 业务流程
@@ -16,7 +16,7 @@ content_hash: sha256:d3b87e2688a9053dfd0956f2ea465d6edc0b154d3457c9f7cd330368897
 
 注意：团结引擎1.8.1～1.9.0版本在Tablet设备上存在未捕获异常的问题，详细信息请参见[本文FAQ](graphics-accelerate-launch-faq-11.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/61WPiIYfQHSkc3HNczp33Q/zh-cn_image_0000002805986222.png?HW-CC-KV=V1&HW-CC-Date=20261215T145759Z&HW-CC-Expire=31536000000&HW-CC-Sign=D709BE0713413C0B60596EF8EFBCDFC51D854ED645099AE1E502E34D7B2649F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/L8p4sWArQaiBaZ2cAzadIA/zh-cn_image_0000002838524591.png?HW-CC-KV=V1&HW-CC-Date=20261218T232824Z&HW-CC-Expire=31536000000&HW-CC-Sign=D018076967730E61A25A586C01B3E3F82013D792CE672890C5AE3D19A83CD8E7)
 
 1. 用户启动游戏。
 2. 游戏在onCreate生命周期中调用[setSupportedProcessCache](../harmonyos-references/js-apis-inner-application-applicationcontext.md#applicationcontextsetsupportedprocesscache12)接口，设置游戏支持缓存后快速启动。
@@ -40,7 +40,7 @@ content_hash: sha256:d3b87e2688a9053dfd0956f2ea465d6edc0b154d3457c9f7cd330368897
 
 ## 生命周期
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/EDxSJ0IXTWq8KiMnPIxkiA/zh-cn_image_0000002834465905.png?HW-CC-KV=V1&HW-CC-Date=20261215T145759Z&HW-CC-Expire=31536000000&HW-CC-Sign=35BF5D9311E379984D029154574760E04CA85D06833E44D7658CCE72BBBC252E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/ga8qWU4PRsuc-TbhrU1HDQ/zh-cn_image_0000002810524690.png?HW-CC-KV=V1&HW-CC-Date=20261218T232824Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DA18158DD603A4707706994272DE4D01487C0AC0E0908A045CA575C7BA680C7)
 
 * 游戏冷启动场景
 

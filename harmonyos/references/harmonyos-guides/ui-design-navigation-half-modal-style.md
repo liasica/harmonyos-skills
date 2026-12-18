@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-nav
 title: 半模态样式
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 组件导航 > 半模态样式
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:18+08:00
+scraped_at: 2026-12-19T07:27:32+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:b2a928989a937bd1b3d096c8119d6499670b4fee7e1e419750712b0401d23b7d
+content_hash: sha256:22691289103a005e8366336053afa75cadf768cac68ef3ee6febad185a4d9175
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:b2a928989a937bd1b3d096c8119d6499670b4fee7e1e419750712b0401d
 
 用于半模态弹窗中使用导航组件场景。通过设置[HdsNavigationTitleMode](../harmonyos-references/ui-design-hdsnavigation.md#hdsnavigationtitlemode)为MODAL可以实现标题栏半模态样式及动态模糊。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/pl9LGGm2Qre7MYy51Nc5Lw/zh-cn_image_0000002805985700.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145717Z&HW-CC-Expire=31536000000&HW-CC-Sign=A195BA8F98BF1CF1AB1F1B3F4DDC0D91918155E729EB0174874141F9B4DC9EA3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/2oitNylHSTmu3LeuZ8LAIQ/zh-cn_image_0000002838524073.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=78F9AB1EC7583C6C71EE418D9EE650149FE095038699C726F3CBB95476BC486A)
 
 ## 开发步骤
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservi
 title: 批量转换teamPlayerId
 breadcrumb: API参考 > 应用服务 > Game Service Kit（游戏服务） > REST API > 批量转换teamPlayerId
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:49+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:50acbd5b9295079ca8d9d8f57f128524dc315cf3f0d7a8931b6e35d1e9b25932
+scraped_at: 2026-12-19T07:34:36+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:340f9ce0fe48433699a1e19a6349586722f8e1c579a0d9644f5d90957efa3d9d
 ---
 
 ## 功能介绍
@@ -30,7 +30,7 @@ content_hash: sha256:50acbd5b9295079ca8d9d8f57f128524dc315cf3f0d7a8931b6e35d1e9b
 
     **说明** 
 
-    调用[获取Token](../AppGallery-connect-References/agcapi-obtain_token-0000001158365043.md)接口时使用的域名需与本接口域名保持一致，例如本接口使用“connect-api.cloud.huawei.com”，则调用[获取Token](../AppGallery-connect-References/agcapi-obtain_token-0000001158365043.md)接口需使用“https://connect-api.cloud.huawei.com/api/jas/open/players/player-accounts/team-player/convert”。
+    调用[获取Token](../AppGallery-connect-References/agcapi-obtain_token-0000001158365043.md)接口时使用的域名需与本接口域名保持一致，例如本接口使用“connect-api.cloud.huawei.com”，则调用[获取Token](../AppGallery-connect-References/agcapi-obtain_token-0000001158365043.md)接口需使用“https://connect-api.cloud.huawei.com/api/oauth2/v1/token”。
 * **数据格式**：
 
   + 请求：Content-Type: application/json

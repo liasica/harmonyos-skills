@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: CppCrash类问题分析方法
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 应用崩溃类问题分析 > CppCrash类问题分析方法
 category: best-practices
-scraped_at: 2026-12-16T17:15:28+08:00
+scraped_at: 2026-12-19T07:35:40+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:80d3d32c0ec039d1fdf81b2b85049c6a66cdce4456a79db1910d2062a5da7f13
+content_hash: sha256:7ec78342a3203a0c999f44230f75a677959869bf03360d0ad6ed485d00a8bfc0
 ---
 
 本文分为[获取日志](bpta-stability-app-crash-cpp-way.md#获取日志)、[分析步骤](bpta-stability-app-crash-cpp-way.md#分析步骤)、[CppCrash常见问题分类与原因](bpta-stability-app-crash-cpp-way.md#cppcrash常见问题分类与原因)三个小节，重点介绍如何获取CppCrash日志、如何查看日志以及如何分析问题。开发者可阅读[应用崩溃类问题检测方法](bpta-stability-runtime-crash-detection.md)了解系统检测CppCrash问题的原理和机制。开发者还可以参考[CppCrash类问题案例](bpta-scenario-stability-cppcrash.md)，结合实际案例分析CppCrash类问题。
@@ -68,7 +68,7 @@ ffbe9000-ffc0a000 rw-p 00000000 [stack] <- 栈地址范围，sp小于栈的低�
 
    在应用开发场景，对于应用自身的动态库，生成的cppcrash调用栈可直接跳转到代码行处，支持Native栈帧和JS栈帧，无需开发者自行进行解行号操作。对于部分未能解析跳转到对应行号的栈帧，可参考方式二解析。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/OcnXc-IQSTaocog_W7m0Pw/zh-cn_image_0000002807782658.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD75E8092A4006827B9D3B170387C82192D34AC7FEB31E16C6EABAC1D9D0DFBD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/Q510dHW1Tj682Dgf08hLug/zh-cn_image_0000002838670963.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=E62D475814452570C40F87FF1781ADC02ED5B17BD0EC6334060E1486B24DCC74)
 2. 通过SDK llvm-addr2line 工具定位行号。
 
    1. 获取符号表。
@@ -126,7 +126,7 @@ ffbe9000-ffc0a000 rw-p 00000000 [stack] <- 栈地址范围，sp小于栈的低�
 
 在分析CppCrash日志内容和定位行号后，回到代码中检视上下文，分析具体是什么业务逻辑导致崩溃。借助hilog提供的崩溃现场日志分析业务场景，找出代码中的可疑点。如下图所示，hello.cpp中的48行是一个空指针解引用的代码问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/reeD-MxeSqu_mJjqWWj8-g/zh-cn_image_0000002835662659.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1580EC7A06DA9CA4B3B0F788D3AD36887AD871624B03DD3F4881C85A4EC4431)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/XRCaGfCjQDSSIgEvvrKr8g/zh-cn_image_0000002810551032.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFEA61EEA77C7F42FF6EEDDF78E44C8E3AFE3C05C8780F952C72ACDB071E2BBD)
 
 本场景是一个故障构造的应用，实际场景需要结合具体业务进行分析。
 

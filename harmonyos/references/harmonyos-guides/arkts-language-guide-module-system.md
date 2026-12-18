@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-languag
 title: 模块系统
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > ArkTS语法 > 模块系统
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:16+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:c4ce5072b562b277a71f115a6ae3efed7636c5ec1836f3a6d4491b5d0e86a4f4
+scraped_at: 2026-12-19T07:26:57+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:cf2c0d3922544be47a366208a5bde1d74f7461242627d39a88cf0b84e670c490
 ---
 
 模块系统用于把代码拆分为边界清晰、可复用、可维护的文件。本章介绍模块的基础概念、导出与导入语法、动态导入与懒加载、模块路径与模块组织方式、顶层语句的执行时机，以及.d.ets声明文件。
@@ -140,7 +140,7 @@ let logger: Logger = new Logger();
 logger.info('module loaded');
 ```
 
-大型项目中，公共API通常优先使用命名导出，因为命名导出在代码检索、重构维护和接口约束方面具有明显优势。
+大型项目中，公开API通常优先使用命名导出，因为命名导出在代码检索、重构维护和接口约束方面具有明显优势。
 
 ### 重新导出
 
@@ -190,7 +190,14 @@ console.info(`${user ? user.name : 'not found'}`);
 
 ## 静态导入
 
-通过import引入其他模块导出的绑定，在当前文件中使用其类型、函数或类，支持命名导入和整体导入。
+通过import引入其他模块导出的绑定，在当前文件中使用其类型、函数或类。静态导入支持以下几种形式：
+
+* 命名导入
+* 重命名导入
+* 默认导入
+* 默认导入与命名导入组合
+* 命名空间导入
+* 副作用导入
 
 ### 命名导入
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/implement-sys
 title: 实现录制系统音频
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频录制 > 开发录制系统音频(内录)功能 > 实现录制系统音频
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:46+08:00
+scraped_at: 2026-12-19T07:28:08+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:6e478a88dd0c850acf5fb9cf47a995ef582f44853d1df926884e9601f5d0b8c0
+content_hash: sha256:577dcab6913b36e933e66b3f6e11e2e04a0714421e112befa0eff158ffd4a501
 ---
 
 从API版本26.0.0开始，Audio Kit支持应用使用AudioCapturer（ArkTS）或OH\_AudioCapturer（C/C++）录制系统音频。本文介绍具体开发方法。
@@ -42,7 +42,7 @@ C/C++开发建议搭配[OH\_AudioStreamBuilderStruct](../harmonyos-references/ca
 
 **系统弹框示意图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/oKMK28bgROW9FUZvAivs0A/zh-cn_image_0000002806145884.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145746Z&HW-CC-Expire=31536000000&HW-CC-Sign=8670C7D352703A9D9834CCA3D3873CAC0FAD0106D8852BB1C419F6361203CBA5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/bybGbehGTjuGxl-tgnkv_A/zh-cn_image_0000002838484355.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232808Z&HW-CC-Expire=31536000000&HW-CC-Sign=02DCBEBF8CD7C380842CC3B19919CEE0883F94CC9A6515CD26D74FDE50C8EFC3 "单击放大")
 
 ### 开发步骤及注意事项(ArkTS)
 

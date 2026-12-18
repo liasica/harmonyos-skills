@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-inspect
 title: 检查页面布局
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > UI系统场景化能力 > 检查页面布局
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:16+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:1efd63375f5fd3ac14cbd1b45c6bdf9d4ca3e84b036af5f937a7b10577796658
+scraped_at: 2026-12-19T07:27:18+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:73258a86f08cca023724322527c470087a40448138007361abf54c7620d19daa
 ---
 
 inspector用于检查页面布局，通过双向定位功能帮助开发者在DevEco Studio中快速定位组件、修改属性和调试组件，以提高开发效率。
@@ -30,16 +30,25 @@ ArkUI提供@ohos.arkui.UIContext([UIContext](../harmonyos-references/arkts-apis-
 import { UIContext } from '@kit.ArkUI';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
+interface InspectorNode {
+  $type: string;
+  $ID?: number;
+  $children?: InspectorNode[];
+}
+
 @Entry
 @Component
 struct ComponentPage {
-  loopConsole(inspectorStr: string, i: string) {
-    hilog.info(0x0000, `InsTree ${i}| type: ${JSON.parse(inspectorStr).$type}, ID: ${JSON.parse(inspectorStr).$ID}`,
-      'InsTree');
-    if (JSON.parse(inspectorStr).$children) {
+  loopConsole(node: InspectorNode, i: string) {
+    if (node.$ID === undefined) {
+      hilog.info(0x0000, 'InsTree', 'InsTree %{public}s| type: %{public}s', i, node.$type);
+    } else {
+      hilog.info(0x0000, 'InsTree', 'InsTree %{public}s| type: %{public}s, ID: %{public}d', i, node.$type, node.$ID);
+    }
+    if (node.$children) {
       i += '-';
-      for (let index = 0; index < JSON.parse(inspectorStr).$children.length; index++) {
-        this.loopConsole(JSON.stringify(JSON.parse(inspectorStr).$children[index]), i);
+      for (let index = 0; index < node.$children.length; index++) {
+        this.loopConsole(node.$children[index], i);
       }
     }
   }
@@ -51,30 +60,47 @@ struct ComponentPage {
         .id('TEXT')
       Button('content').onClick(() => {
         const uiContext: UIContext = this.getUIContext();
-        let inspectorStr = uiContext.getFilteredInspectorTree(['content']);
-        hilog.info(0x0000,`InsTree : ${inspectorStr}`, 'InsTree');
-        inspectorStr = JSON.stringify(JSON.parse(inspectorStr));
-        this.loopConsole(inspectorStr, '-');
+        const inspectorStr = uiContext.getFilteredInspectorTree(['content']);
+        hilog.info(0x0000, 'InsTree', 'getFilteredInspectorTree(filters=%{public}s) -> %{public}s',
+          '[content]', inspectorStr);
+        try {
+          this.loopConsole(JSON.parse(inspectorStr) as InspectorNode, '-');
+        } catch (e) {
+          hilog.error(0x0000, 'InsTree', 'getFilteredInspectorTree(filters=%{public}s) error: %{public}s',
+            '[content]', `${e}`);
+        }
       })
       Button('isLayoutInspector').onClick(() => {
         const uiContext: UIContext = this.getUIContext();
-        let inspectorStr = uiContext.getFilteredInspectorTree(['isLayoutInspector']);
-        hilog.info(0x0000,`InsTree : ${inspectorStr}`, 'InsTree');
-        inspectorStr = JSON.stringify(JSON.parse(inspectorStr).content);
-        this.loopConsole(inspectorStr, '-');
+        const inspectorStr = uiContext.getFilteredInspectorTree(['isLayoutInspector']);
+        hilog.info(0x0000, 'InsTree', 'getFilteredInspectorTree(filters=%{public}s) -> %{public}s',
+          '[isLayoutInspector]', inspectorStr);
+        try {
+          this.loopConsole(JSON.parse(inspectorStr).content as InspectorNode, '-');
+        } catch (e) {
+          hilog.error(0x0000, 'InsTree', 'getFilteredInspectorTree(filters=%{public}s) error: %{public}s',
+            '[isLayoutInspector]', `${e}`);
+        }
       })
       Button('getFilteredInspectorTreeById').onClick(() => {
         const uiContext: UIContext = this.getUIContext();
         try {
           let inspectorStr = uiContext.getFilteredInspectorTreeById('TEXT', 1, ['id', 'src']);
-          hilog.info(0x0000,`result1: ${inspectorStr}`, 'result1');
+          hilog.info(0x0000, 'InsTree',
+            'result1: getFilteredInspectorTreeById(id=%{public}s, depth=%{public}d, filters=%{public}s) -> %{public}s',
+            'TEXT', 1, '[id, src]', inspectorStr);
           inspectorStr = JSON.stringify(JSON.parse(inspectorStr)['$children'][0]);
-          hilog.info(0x0000,`result2: ${inspectorStr}`, 'result2');
+          hilog.info(0x0000, 'InsTree',
+            'result2: $children[0] (id=%{public}s, depth=%{public}d, filters=%{public}s) -> %{public}s',
+            'TEXT', 1, '[id, src]', inspectorStr);
           inspectorStr = uiContext.getFilteredInspectorTreeById('TEXT', 1, ['src']);
           inspectorStr = JSON.stringify(JSON.parse(inspectorStr)['$children'][0]);
-          hilog.info(0x0000,`result3: ${inspectorStr}`, 'result3');
+          hilog.info(0x0000, 'InsTree',
+            'result3: $children[0] (id=%{public}s, depth=%{public}d, filters=%{public}s) -> %{public}s',
+            'TEXT', 1, '[src]', inspectorStr);
         } catch (e) {
-          hilog.error(0x0000, `getFilteredInspectorTreeById error: ${e}`, 'error');
+          hilog.error(0x0000, 'InsTree', 'getFilteredInspectorTreeById(id=%{public}s) error: %{public}s', 'TEXT',
+            `${e}`);
         }
       })
 
@@ -166,15 +192,15 @@ struct ComponentPage {
         .fontSize(20)
         .id('TEXT')
         .onClick(() => {
-          hilog.info(0x0000,`Text is clicked`, 'isClicked');
+          hilog.info(0x0000, 'isClicked', 'Text is clicked');
         })
       Button('getInspectorByKey').onClick(() => {
         let result = getInspectorByKey('TEXT');
-        hilog.info(0x0000,`result is ${result}`, 'result');
+        hilog.info(0x0000, 'result', 'result is %{public}s', result);
       })
       Button('getInspectorTree').onClick(() => {
         let result = getInspectorTree();
-        hilog.info(0x0000,`result is ${JSON.stringify(result)}`, 'result');
+        hilog.info(0x0000, 'result', 'result is %{public}s', JSON.stringify(result));
       })
       Button('sendEventByKey').onClick(() => {
         sendEventByKey('TEXT', 10, '');

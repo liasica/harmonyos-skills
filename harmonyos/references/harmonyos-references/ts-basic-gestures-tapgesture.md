@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: TapGesture
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 手势处理 > 基础手势 > TapGesture
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:58+08:00
+scraped_at: 2026-12-19T07:30:41+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:239947e16da79f2cabd445282459ff198aae01491f0d9a3a1a89bca190ed1b0d
+content_hash: sha256:b7be7b10fe9099ccc6cca8ab011de3bf458c169adfc2a03e5d5521c455180dc1
 ---
 
 支持单击、双击和多次点击事件的识别，适用于为组件绑定点击交互、区分不同点击次数并触发对应业务逻辑的场景。
@@ -153,7 +153,7 @@ struct TapGestureExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/zVrVZg9ZRpKD98qh8hl7_w/zh-cn_image_0000002805987202.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145957Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDB4C4F427BCDEACE5B1D57A17927203702B00CCFE86E812406A66BD8E008C1B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/v5vOem2TRYa8ASXkQphwDw/zh-cn_image_0000002838525565.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233040Z&HW-CC-Expire=31536000000&HW-CC-Sign=402BFA1F018046CC95282ECAF8A1C81D7B1C8388E41E29D05A47849CB2594AF3)
 
 ### 示例2（获取单击手势坐标）
 
@@ -194,7 +194,7 @@ struct TapGestureExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Qk1o_yV_TC26KyoPDD3KIA/zh-cn_image_0000002834466889.png?HW-CC-KV=V1&HW-CC-Date=20261215T145957Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AA9E1DA96AAA18972F621B5D195B72B59A49393F8D7267065C82BAF9809F21B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/UehvAPdhS8ehdytfoQwEtQ/zh-cn_image_0000002810525662.png?HW-CC-KV=V1&HW-CC-Date=20261218T233040Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D144E432DA25B9716C974AA0C231F4BC8742497208FFA2B78ACB3ABF288CE54)
 
 ### 示例3（获取组件实时位置）
 
@@ -233,4 +233,4 @@ struct GetCurrentLocalPositionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/pwnAYF_1T0KvqyoF_ljJ8A/zh-cn_image_0000002834386761.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145957Z&HW-CC-Expire=31536000000&HW-CC-Sign=430714BACDE3A3EE78F180A110F0E0E53AF51ACA69C546D87EC588B8C6A2FC51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/BdjhZv-iTj-zLU33otA1jA/zh-cn_image_0000002810365534.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233040Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACD7E8E806F2C3459B0D632C562F246396CFBFBE4C45E7B91FFF38B2CDDF84E8)

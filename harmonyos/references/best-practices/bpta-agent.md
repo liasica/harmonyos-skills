@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-agent
 title: 智能体场景开发案例
 breadcrumb: 最佳实践 > AI使能 > 智能体场景开发案例
 category: best-practices
-scraped_at: 2026-12-16T17:15:21+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:16c3debec70cc89cd32dd1f73da1d074970bb207647dd5e8eaf7cd79ab08c470
+scraped_at: 2026-12-19T07:35:31+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f86669e926766732ff2433b1f6b4c25b6c2ec9a6c52dd0dab6ce75bc04908276
 ---
 
 ## 简介
@@ -14,15 +14,15 @@ content_hash: sha256:16c3debec70cc89cd32dd1f73da1d074970bb207647dd5e8eaf7cd79ab0
 
 [小艺开放平台](https://developer.huawei.com/consumer/cn/hag/hagindex.html#/)是小艺结合了意图框架与华为AI大模型能力面向开发者的能力开放平台。基于该平台的[小艺智能体平台](https://developer.huawei.com/consumer/cn/hag/hagindex.html?isInFrame=true&lang=zh_CN#/agentHome/square)允许开发者构建智能体，为用户提供大模型时代的智能新体验，同时实现业务增长。开发者可以基于小艺智能体平台开发专属智能体。
 
-本文主要介绍如何基于[智能问答场景](bpta-agent.md#section2907103562520)和[音频播放场景](bpta-agent.md#section15781420152616)，在小艺智能体平台上快速搭建智能体并适配相应需求场景。
+本文主要介绍如何基于[智能问答场景](bpta-agent.md#智能问答场景)和[音频播放场景](bpta-agent.md#音频播放场景)，在小艺智能体平台上快速搭建智能体并适配相应需求场景。
 
 智能体从创建到上架主要包含以下五个步骤：
 
-1. [智能体创建](bpta-agent.md#section524618504324)：开发者需在[小艺开放平台](https://developer.huawei.com/consumer/cn/hag/hagindex.html#/)完成企业/个人账号注册，获取HarmonyOS生态的开发权限，基于智能体平台快速初始化项目，自定义开发专属智能体。
-2. [模式选择](bpta-agent.md#section59501510153311)：不同模式的智能体，适配的场景也有所不同，开发者可按照业务需求选择合适模式的智能体，开发构建智能场景的智能体。
-3. [智能体编排](bpta-agent.md#section109683238339)：可视化流程的编排框架，自定义智能体能力点，优化完善智能体场景。
-4. [功能验证](bpta-agent.md#section864165923316)：实时性、可视化、场景化的验证模式，可实时交互验证，或真实场景验证。
-5. [上架/升级](bpta-agent.md#section74742275511)：通过[Agent上架审核规范](../doccenter-celia/audit-specifications-0000002469548113.md)的审核上架，保障对外发布信息的安全与合规，进一步提升用户体验。
+1. [智能体创建](bpta-agent.md#智能体创建)：开发者需在[小艺开放平台](https://developer.huawei.com/consumer/cn/hag/hagindex.html#/)完成企业/个人账号注册，获取HarmonyOS生态的开发权限，基于智能体平台快速初始化项目，自定义开发专属智能体。
+2. [模式选择](bpta-agent.md#模式选择)：不同模式的智能体，适配的场景也有所不同，开发者可按照业务需求选择合适模式的智能体，开发构建智能场景的智能体。
+3. [智能体编排](bpta-agent.md#智能体编排)：可视化流程的编排框架，自定义智能体能力点，优化完善智能体场景。
+4. [功能验证](bpta-agent.md#功能验证)：实时性、可视化、场景化的验证模式，可实时交互验证，或真实场景验证。
+5. [上架/升级](bpta-agent.md#上架升级)：通过[Agent上架审核规范](../doccenter-celia/audit-specifications-0000002469548113.md)的审核上架，保障对外发布信息的安全与合规，进一步提升用户体验。
 
 ## 开发步骤
 
@@ -32,7 +32,7 @@ content_hash: sha256:16c3debec70cc89cd32dd1f73da1d074970bb207647dd5e8eaf7cd79ab0
 
 准备条件：真机调试及端插件开发需在HarmonyOS 5.1.0 Release及以上版本的设备上进行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/xmqgEuuRSia7jFnAr0hr3A/zh-cn_image_0000002806948002.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=04A9B62544024C59F8773BD4BA97A53492D31D5FFF787E0B47A74285E8479D7B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/YgeFwFFQRPe22OyzPDNMwA/zh-cn_image_0000002838579391.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=099058D455BD209374D4F40F34CC7D5C6A096B5FC490B389A547623A2713A7C5)
 
 ### 模式选择
 
@@ -52,7 +52,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
 不同编排模式的智能体，能力拓展部分的功能点也会有所区别。各编排模式的区别可参考开发者指导文档[快速开始](../doccenter-celia/quickstart-0000002762985731.md)，开发者可根据不同模式的区别，考虑使用场景应该适配何种编排模式的智能体，选择对应的编排模式，并设定智能体相关信息，便可创建对应模式的智能体。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/ahUYjcINRGiP89YDOyVv3A/zh-cn_image_0000002806948006.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=707AC54AB22AD2F6A4CBDA577102EBCE8CA0C7E2047B974F806929C278E65EB5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/BhFhONLXSP6x1z-OfmqtrQ/zh-cn_image_0000002810579480.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C1326940566615726EB862DB3075662028BF1975D3D6145B0F5694B3F342E4E)
 
 ### 智能体编排
 
@@ -60,13 +60,13 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
 以下为LLM模式和工作流模式的编排页面：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/HR5MV-10RViObqiqew8FmA/zh-cn_image_0000002806948012.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=877B7A4664B8DADE4647240BC4FB9080297C1C25A6E0B33F690E0BFEA26B4C08 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/krrssE1xTxGrIRFpa4mVZw/zh-cn_image_0000002838699413.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EAD966584BB4160F63BC260CE29D21828464EAC22004692C78C73751513E321)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/kuSFIrxTQuKVCea6ks9nCw/zh-cn_image_0000002835547631.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6DC93959048827A1362A802BD794340540CD5444E8802516230BFC1E8763051 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/lNlTFcLvToONJM2nYh6z2g/zh-cn_image_0000002810419482.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=F823D21B151247F5532B11DE4A928E02E26AB37B5A93BF14AAE1F305602D0CE0)
 
 ### 功能验证
 
-在搭建完成智能体后，开发者可以在调试与预览区域与智能体进行对话，测试该智能体功能是否与预期相同，并根据智能体执行过程及响应信息对智能体配置进行优化与调整，具体调试过程可参考开发者指导文档[调试与预览](../doccenter-celia/debug-and-preview-0000002762838261.md)，包括真机测试与调试两种功能验证方式。
+在搭建完成智能体后，开发者可以在调试与预览区域与智能体进行对话，测试该智能体功能是否与预期相同，并根据智能体执行过程及响应信息对智能体配置进行优化与调整，具体调试过程可参考开发者指导文档[调试与预览](../doccenter-celia/debug-and-preview-workflow-0000002765445953.md)，包括真机测试与调试两种功能验证方式。
 
 ### 上架/升级
 
@@ -100,7 +100,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
 **LLM模式智能体创建**
 
-1. 创建智能体：参考上述[开发步骤](bpta-agent.md#section369116225258)，创建一个LLM模式的智能体。
+1. 创建智能体：参考上述[开发步骤](bpta-agent.md#开发步骤)，创建一个LLM模式的智能体。
 2. 编排智能体：进入智能体编排页面，编辑智能体的开场对话，并添加上架完成的知识库，开发者也可按照实际业务需求自行编排。
 
 **功能验证**
@@ -109,7 +109,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
 1. 调试测试：调试与预览界面可以进行交互测试，预览实际交互场景，也可点击右上角调试按钮，进入调试详情页，查看详细的调测信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/e21zj_4DT3OBLQGzlUfzkQ/zh-cn_image_0000002806947992.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=200E44ADD8D198839B9C92A23C5BC045F58F1E549B7E6DFC3593D1B1CBEEBC59 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/lnopkkXuRceKW_hxbOjJ9A/zh-cn_image_0000002838579393.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=F73992B7875C5D0C59FF9372FD3EF4A5CD59239A324CD59A353471F9ADA17618)
 2. 真机测试：点击调试与预览页面右上角的真机测试，可发布真机测试。真机测试前需配置白名单，开发者（团队账户需管理员权限）可通过新增组来管理真机调试用户，每个团队最多可创建100个用户组，每个用户组最多可添加100个用户。 开发者在服务发布至真机调试后，处于真机调试用户白名单中的用户可以访问到该开发测试服务，详见开发者指导文档[真机测试](../doccenter-celia/debug-and-preview-0000002762838261.md#section2389456174816)。
 
 **上架升级**
@@ -156,7 +156,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
    intentName对应工具名称，intentVersion对应工具版本号，srcEntry为基于意图框架[InsightIntentExecutor](../harmonyos-references/js-apis-app-ability-insightintentexecutor.md#insightintentexecutor)类方法的业务逻辑处理文件。
 
-   ```screen
+   ```json
    {
      "insightIntents": [
        {
@@ -201,7 +201,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
    ```
 2. 绑定的端插件被调用时的业务逻辑处理。
 
-   ```screen
+   ```typescript
    import { insightIntent, InsightIntentExecutor } from '@kit.AbilityKit';
    import { BusinessError } from '@kit.BasicServicesKit';
    import { window } from '@kit.ArkUI';
@@ -286,9 +286,10 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
    }
    ```
 3. 功能开发。
+
    * 实现获取歌曲名称的功能，并返回读取结果。
 
-     ```screen
+     ```typescript
      import { insightIntent } from '@kit.AbilityKit';
      import { BusinessError } from '@kit.BasicServicesKit';
      import { MediaService } from '../../utils/audioplayer/MediaService';
@@ -318,7 +319,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
      配置module.json5文件中的[skills标签](../harmonyos-guides/module-configuration-file.md#skills标签)，标识跳转场景。
 
-     ```screen
+     ```json5
      "skills": [
        {
          "entities": [
@@ -342,7 +343,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
      在EntryAbility.ets文件中的onNewWant()生命周期回调中，获取、解析拉起方传入的应用链接，开发者可自定义后续的业务处理。
 
-     ```screen
+     ```typescript
      onNewWant(want: Want, launchParam: AbilityConstant.LaunchParam): void {
        hilog.info(DOMAIN, 'testTag', 'Received URI:', want.uri);
        const uri = want.uri;
@@ -365,7 +366,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
      执行页面跳转并返回跳转结果。
 
-     ```screen
+     ```typescript
      import { insightIntent } from '@kit.AbilityKit';
      import { BusinessError } from '@kit.BasicServicesKit';
      import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -397,7 +398,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
      ```
    * 音频播放功能的实现，开发者可根据实际业务需求自定义实现该功能。
 
-     ```screen
+     ```typescript
      import { insightIntent } from '@kit.AbilityKit';
      import { BusinessError } from '@kit.BasicServicesKit';
      import { MediaService } from '../../utils/audioplayer/MediaService';
@@ -432,6 +433,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
 1. [创建工作流](../service/create-workflow-0000002471344157.md)：在小艺开放平台工作空间的工作流界面点击【新建工作流】，填写工作流对应信息后，点击【确定】，创建工作流成功并进入工作流编辑页面。
 2. 编排工作流：
+
    1. 创建工作流后，在画布中点击【添加节点】后，选择【插件】按钮，在工作空间中选择已上架的端插件点击【添加】，即可将所需插件添加至画布中。
    2. 获取歌曲名称、跳转播放页、播放音频三个功能场景为并列关系，可在画布中点击【添加节点】，添加【选择器】，点击添加好的选择器，在右侧的选择器编辑页面设定不同分支对应的条件，条件成立则下一步运行对应的分支（点击条件分支右侧的+号，可添加一条分支）。
 
@@ -440,16 +442,16 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
       |  |  |
    3. 按照任务执行顺序连接对应节点
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/RtBaYwZcRD-O2CCFAutabQ/zh-cn_image_0000002807107902.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A3D3EC90B003D479BC44793F0A3BCBA18A7F4DA22BE946C93865D38AFECDD06 "单击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/slqvzoYCSFaZrFWF-G5kIw/zh-cn_image_0000002838699419.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BECFF1F0035D00344783887872FAAFC446D061F855728B62D64FE274A1EAA65)
 3. 测试上架：点击【试运行】后，进入调试页面，可自行测试整体流程（无法在小艺开放平台调试端插件适配情况，只能测试工作流整体流程）。测试无误后，点击【上架】，进入上架审核阶段，待审核通过，即可在智能体中添加插件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/k55LmdR-REebKLWylESoqA/zh-cn_image_0000002806948000.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=68612CA5D712A8D7970B2E752DEAD1FA1BAE0E4796D5D19DC632519C5D9286E1 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/OMH2VaIZS-iREe3UplqZDQ/zh-cn_image_0000002810419488.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=87BE0A06C2ECB551775291D7447D27C6C137548303983FCB8C990B7FD411C02C)
 
 **工作流模式智能体编排**
 
 音频播放场景所需的端插件、工作流都已经开发完成，并成功上架成功后，接下来就是智能体的搭建过程了。
 
-1. 创建智能体：可参考上述[开发步骤](bpta-agent.md#section369116225258)，创建一个工作流模式的智能体；
+1. 创建智能体：可参考上述[开发步骤](bpta-agent.md#开发步骤)，创建一个工作流模式的智能体；
 2. 编排智能体：进入智能体编排页面，编排智能体的开场对话，添加上架完成的工作流，开发者可按照实际业务需求自行搭建；
 
 **功能验证**
@@ -463,9 +465,9 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
 **上架升级**
 
-功能测试完成后，点击【保存】【上架】即可将智能体提交到上架审核阶段，具体流程可参考开发者指导文档[入门指南](../doccenter-celia/harmonyos-service-0000001238266717.md)。上架完成后，可在端侧小艺的智能体页面搜索查询到创建的智能体并使用。效果如下：
+功能测试完成后，点击【保存】【上架】即可将智能体提交到上架审核阶段，具体流程可参考开发者指导文档[入门指南](../service/process-introduction-0000002509696971.md)。上架完成后，可在端侧小艺的智能体页面搜索查询到创建的智能体并使用。效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/EbmbUjTOSmmIiciXboftWg/zh-cn_image_0000002807107922.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=2849A772DDF6FF41724A99B2BB4017B36D7DE314364D8F47DC026110B2D83E9B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/blsqAWZ1QqqSoF08XvoPvg/zh-cn_image_0000002838699423.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3FFD2149F1796CAB8611320F493E662170F0B374068E1AC9208640F6ADE2C44)
 
 ## 总结
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-reco
 title: 基于AVRecorder录制格式化音频（C++）
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频录制系列开发实践 > 基于AVRecorder录制格式化音频（C++）
 category: best-practices
-scraped_at: 2026-12-16T17:15:17+08:00
-doc_updated_at: 2026-09-20
-content_hash: sha256:226c2c608c56f7ffcef5fb3cd4cd5e8eb38adbdb792add1fdb9cbbbe252b5ad8
+scraped_at: 2026-12-19T07:35:25+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:b899e8b750496578f5fa3872633c75f78037c786cbb8df3c8162915be561f9cd
 ---
 
 ## 概述
@@ -14,11 +14,11 @@ content_hash: sha256:226c2c608c56f7ffcef5fb3cd4cd5e8eb38adbdb792add1fdb9cbbbe252
 
 基于[AVRecorder](../harmonyos-references/capi-avrecorder.md)录制格式化音频（C++）实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/HPcuwsPMTYW5Apgkk1x5UQ/zh-cn_image_0000002835547899.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=3504B244D7B1A5DAA3A593148EF8D46BB6BD186EF857E0EEB6CBE0773017D9AE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/OE6aQNBcTmqGNjWakizAmg/zh-cn_image_0000002810445410.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=559AD848E8090B6E70ABD77B7E61A4AF9900DFA2DF27E71E02A8B8246C3E242E)
 
 本文的主要内容如下：
 
-[基础录制](bpta-audio-record-base-on-avrecorder.md#section20569101215108)：介绍了在C/C++侧基于[AVRecorder](../harmonyos-references/capi-avrecorder.md)录制格式化音频，包括开始录制、暂停录制和结束录制。
+[基础录制](bpta-audio-record-base-on-avrecorder.md#基础录制)：介绍了在C/C++侧基于[AVRecorder](../harmonyos-references/capi-avrecorder.md)录制格式化音频，包括开始录制、暂停录制和结束录制。
 
 ## 基础录制
 
@@ -28,13 +28,13 @@ content_hash: sha256:226c2c608c56f7ffcef5fb3cd4cd5e8eb38adbdb792add1fdb9cbbbe252
 
 **图1** 录制状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/8QdKxywvR4imx0CPS9RZVg/zh-cn_image_0000002835547901.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=02908BB4E649DB6E10CEA14B83692857E7D3349767D8B73F0DDE00DC89751FF0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/LLCIwPU0T-2V0GzIFmknTA/zh-cn_image_0000002838605307.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=96EE46C1EDA12471F56D9DD5C48860A232D695FF06301B811C009F2F167EB6E0)
 
 ### 开发步骤
 
 1.在CMake脚本中链接动态库libavrecorder.so、libnative\_media\_core.so等。
 
-```screen
+```cpp
 target_link_libraries(entry PUBLIC libace_napi.z.so libavrecorder.so libnative_media_core.so libhilog_ndk.z.so)
 ```
 
@@ -44,7 +44,7 @@ target_link_libraries(entry PUBLIC libace_napi.z.so libavrecorder.so libnative_m
 * 根据实际需要，设置音频录制的回调函数，如错误回调函数[OH\_AVRecorder\_SetErrorCallback()](../harmonyos-references/capi-avrecorder-h.md#oh_avrecorder_seterrorcallback)等。
 * 调用[OH\_AVRecorder\_Prepare()](../harmonyos-references/capi-avrecorder-h.md#oh_avrecorder_prepare)接口，让[AVRecorder](../harmonyos-references/capi-avrecorder.md)进入prepared状态。
 
-```screen
+```cpp
 // Set AVRecorder Config
 void SetConfig(OH_AVRecorder_Config &config) {
     config.audioSourceType = AVRECORDER_MIC;
@@ -103,7 +103,7 @@ napi_value AVRecorder::PrepareAVRecorder(napi_env env, napi_callback_info info) 
 
 3.启动音频录制。
 
-```screen
+```cpp
 // Start AVRecorder
 napi_value AVRecorder::StartAVRecorder(napi_env env, napi_callback_info info) {
     (void)info;
@@ -120,7 +120,7 @@ napi_value AVRecorder::StartAVRecorder(napi_env env, napi_callback_info info) {
 
 4.暂停音频录制。
 
-```screen
+```cpp
 // Pause AVRecorder
 napi_value AVRecorder::PauseAVRecorder(napi_env env, napi_callback_info info) {
     (void)info;
@@ -136,7 +136,7 @@ napi_value AVRecorder::PauseAVRecorder(napi_env env, napi_callback_info info) {
 
 5.继续音频录制。
 
-```screen
+```cpp
 // Resume AVRecorder
 napi_value AVRecorder::ResumeAVRecorder(napi_env env, napi_callback_info info) {
     (void)info;
@@ -152,7 +152,7 @@ napi_value AVRecorder::ResumeAVRecorder(napi_env env, napi_callback_info info) {
 
 6.停止音频录制。
 
-```screen
+```cpp
 // Stop AVRecorder
 napi_value AVRecorder::StopAVRecorder(napi_env env, napi_callback_info info) {
     (void)info;
@@ -169,7 +169,7 @@ napi_value AVRecorder::StopAVRecorder(napi_env env, napi_callback_info info) {
 
 7.释放音频录制资源。
 
-```screen
+```cpp
 // Release AVRecorder
 napi_value AVRecorder::ReleaseAVRecorder(napi_env env, napi_callback_info info) {
     (void)info;

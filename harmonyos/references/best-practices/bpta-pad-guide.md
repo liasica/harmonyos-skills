@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-pad-guide
 title: 平板应用开发
 breadcrumb: 最佳实践 > 多设备体验进阶 > 平板 > 平板应用开发
 category: best-practices
-scraped_at: 2026-12-16T17:15:20+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:a014fdaf75d0f505d242d23241c7e1ab8b017218aa9c1210e52bf05e10a8b9bc
+scraped_at: 2026-12-19T07:35:30+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:cb835c4b349f49c9ab9730fed4b309e925840ab74dcbf3053e4da9fd31708ec5
 ---
 
 ## 概述
@@ -21,7 +21,7 @@ content_hash: sha256:a014fdaf75d0f505d242d23241c7e1ab8b017218aa9c1210e52bf05e10a
 
 当前平板产品主要包括：MatePad Edge系列、MatePad Pro系列、MatePad Mini系列、MatePad Air系列、MatePad系列和MatePad SE系列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/bdAQNRBXQnCdkxHpqihNgA/zh-cn_image_0000002835388073.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=1401A91B1F50F2C18B76AD6A4487D014F60B375AC3704B25B76BA028B5489F9A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/8yY3cdt2R8mJhQMqtOZXoA/zh-cn_image_0000002838771091.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8D1DA68B9311518126F9C33FA2660157B6325277894D6CA6C26FDAF1FAC18BE)
 
 **说明** 
 
@@ -35,9 +35,8 @@ content_hash: sha256:a014fdaf75d0f505d242d23241c7e1ab8b017218aa9c1210e52bf05e10a
 
 下面以MatePad Pro 13.2英寸设备为例，介绍其效果图、分辨率以及横纵断点，请参见下表所示的对应关系。
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | 屏幕旋转角(rotation) | 0(0度) | 1(90度) | 2(180度) | 3(270度) |
+| --- | --- | --- | --- | --- |
 | **效果图** |  |  |  |  |
 | **屏幕方向([Orientation](../harmonyos-references/js-apis-display.md#orientation10))** | 横屏LANDSCAPE | 竖屏PORTRAIT | 反向横屏LANDSCAPE\_INVERTED | 反向竖屏PORTRAIT\_INVERTED |
 | 屏幕ID | 0 | 0 | 0 | 0 |
@@ -56,7 +55,7 @@ MatePad Pro 13.2英寸 2025、MatePad Pro 12.2英寸 2025、MatePad Air 12英寸
 
 常见平板设备的分辨率(px)、分辨率(vp)及断点，具体可参考下表。
 
-| 常见平板产品型号 | 分辨率px | 分辨率vp**(向下取整)** | 横向断点+纵向断点 |
+| 常见平板产品型号 | 分辨率px | 分辨率vp **(向下取整)** | 横向断点+纵向断点 |
 | --- | --- | --- | --- |
 | **MatePad Pro 13.2英寸 2025** | 2880\*1920 | 1440\*960 | 横屏/反向横屏：xl/sm，竖屏/反向竖屏：lg/lg |
 | **MatePad Pro 12.2英寸 2025** | 2800\*1840 | 1317\*865 | 横屏/反向横屏：lg/sm，竖屏/反向竖屏lg/lg |
@@ -68,9 +67,8 @@ MatePad Pro 13.2英寸 2025、MatePad Pro 12.2英寸 2025、MatePad Air 12英寸
 
 平板相机有默认的[相机镜头安装角度](../harmonyos-guides/camera-rotation-term.md#相机镜头安装角度)，在使用时需要考虑镜头角度和设备的旋转角度，具体定义可参考[预览旋转角度](../harmonyos-guides/camera-rotation-term.md#预览旋转角度)。平板相机前置和后置镜头角度和需要设置的预览流旋转角度如下。
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | 屏幕旋转角度(rotation) | 0(0度) | 1(90度) | 2(180度) | 3(270度) |
+| --- | --- | --- | --- | --- |
 | 示意图 |  |  |  |  |
 | 后置相机镜头角度 | 90度 | 90度 | 90度 | 90度 |
 | 后置相机拍摄预览流旋转角度 | 90度 | 180度 | 270度 | 0度 |
@@ -85,12 +83,12 @@ MatePad Pro 13.2英寸 2025、MatePad Pro 12.2英寸 2025、MatePad Air 12英寸
 
 1. **跟手弹框**：为了减少用户操作路径过长的情况，在平板上可通过跟手弹窗进行展示，弹出框的弹出位置离手更近，以便用户能够快速操作。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ZuO956OeSJinvWtg_DyG_A/zh-cn_image_0000002835548067.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=4191ACC94FD353743BD5906711232E6555058539AB309C71D8D2F0910AF078D9 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/DhpqtGrpSvK5YTTJCT4eJA/zh-cn_image_0000002810651168.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F2938FE64E02BA2E0E9D5E0F29BFB768BA1DC040BAA56695BDC37D447606FD0)
 
    通过订阅握持手状态变化感知事件[motion.on('holdingHandChanged')](../harmonyos-references/js-apis-awareness-motion.md#motiononholdinghandchanged-20)，获取到握持手信息后，更改组件的显示位置。
 2. **跟手半模态**：在平板上，可以考虑跟手半模态窗口或者居中半模态窗口显示，具体根据业务需要选择。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/36mO8GDTRRGZHnxJ9AA4gA/zh-cn_image_0000002835388061.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E2A08DD765C2D85B224C35AB633D7968D2472A26EDA3D8FE7C1E4E309DA8E03 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/LoXG_aYNQb-NBMkBcPOFuQ/zh-cn_image_0000002810491166.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EFBFB43B3158D582B69FDF34178F20C6C768F1C6A704B9AD99B02588575DF49)
 
    使用[bindSheet](../harmonyos-references/ts-universal-attributes-sheet-transition.md#bindsheet)绑定半模态转场时，设置半模态属性preferType为[SheetType](../harmonyos-references/ts-universal-attributes-sheet-transition.md#sheettype11枚举说明).POPUP。设置该属性后，窗口宽度小于600vp的设备将默认显示底部弹窗，其他设备则自动适配为跟手弹窗。
 
@@ -98,13 +96,13 @@ MatePad Pro 13.2英寸 2025、MatePad Pro 12.2英寸 2025、MatePad Air 12英寸
 
 在平板设备上，可借助[HdsTab](../harmonyos-references/ui-design-hdstabs.md)组件的[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性实现悬浮导航栏，进一步释放屏幕可视区域；通过悬浮材质参数[SystemMaterialParams](../harmonyos-references/ui-design-hdstabs.md#systemmaterialparams)配置透明磨砂材质效果，提升界面通透感，适配沉浸式浏览体验。搭配[HdsTabsMiniBar](../harmonyos-references/ui-design-hdstabs.md#hdstabsminibar)可扩展迷你标签栏，拓展多维度快捷入口，可适配大屏的分区操作，有效提升操作效率与使用体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/VXHLl9KdSv-BGELrhX8Faw/zh-cn_image_0000002807108342.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=87FACBCCE1D5CFA7C036DFFD4C0C44BDB942C8BE758E65856707038F036CC003 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/lt2TyxztQfOFUt4h1C3XOg/zh-cn_image_0000002838651087.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD4A9BAC6F65ED3F2F79ECC232666ABF5A99D75543AC344CA337D2449B0F0E60)
 
 ### 视频自适应沉浸
 
-平板设备可依托大屏带来的开阔视野提升视频观看体验，同时为避免画面出现拉伸、裁剪、比例异常等问题，建议采用自适应沉浸全屏播放方案，精简界面元素、减少视觉干扰，引导用户聚焦视频内容，提升整体观看体验。具体实现方案，可参考[视频适配不同尺寸屏幕](bpta-multi-device-screen-diff.md#section1452572513130)章节。
+平板设备可依托大屏带来的开阔视野提升视频观看体验，同时为避免画面出现拉伸、裁剪、比例异常等问题，建议采用自适应沉浸全屏播放方案，精简界面元素、减少视觉干扰，引导用户聚焦视频内容，提升整体观看体验。具体实现方案，可参考[视频适配不同尺寸屏幕](bpta-multi-device-screen-diff.md#视频适配不同尺寸屏幕)章节。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/-_WzjWNOScy0xJMqxgtuOQ/zh-cn_image_0000002806948410.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=3652835DA9DBDDA9743B7B35E33E5169B0CB90FE14D05D212CFE87A8F92C2173 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/1heKp1qxT3m42xpejx3Cjw/zh-cn_image_0000002838771099.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=B080A0BFF18C5E51465A2947C96EECBF9F8D150252B9CB31468767CDB1327297)
 
 ### 手写笔适配
 
@@ -116,8 +114,8 @@ MatePad Pro 13.2英寸 2025、MatePad Pro 12.2英寸 2025、MatePad Air 12英寸
 
 除触控屏交互外，平板还支持外接键鼠进行交互，键鼠交互事件的适配应包含：
 
-* 鼠标悬浮效果：平板设备中，应用内可交互UI组件建议适配鼠标悬浮效果。开发方案请参考[交互归一](bpta-multi-interaction.md#section088812013815)进行适配。
-* 键盘快捷键：应用需支持常用快捷键响应，提升用户操作效率。开发方案请参考[交互归一](bpta-multi-interaction.md#section088812013815)进行适配。
+* 鼠标悬浮效果：平板设备中，应用内可交互UI组件建议适配鼠标悬浮效果。开发方案请参考[交互归一](bpta-multi-interaction.md#交互归一)进行适配。
+* 键盘快捷键：应用需支持常用快捷键响应，提升用户操作效率。开发方案请参考[交互归一](bpta-multi-interaction.md#交互归一)进行适配。
 
 **说明** 
 
@@ -125,11 +123,11 @@ MatePad Pro 13.2英寸 2025、MatePad Pro 12.2英寸 2025、MatePad Air 12英寸
 
 ### 焦点导航
 
-平板设备接入键盘与应用程序进行间接交互时，建议将页面中可操作元素设置为可获焦状态，并配置获焦视觉效果，清晰指示当前焦点位置，以保证交互体验。开发方案请参考[焦点事件](bpta-multi-interaction.md#section168661941154220)。
+平板设备接入键盘与应用程序进行间接交互时，建议将页面中可操作元素设置为可获焦状态，并配置获焦视觉效果，清晰指示当前焦点位置，以保证交互体验。开发方案请参考[焦点事件](bpta-multi-interaction.md#焦点事件)。
 
 **说明** 
 
-通常情况下，平板设备以触控交互为主，可通过[交互归一](bpta-multi-interaction.md#section088812013815)完成基础适配；当外接键鼠时，可额外适配鼠标悬浮效果、键盘快捷键及焦点导航，完善多输入方式的操作体验。
+通常情况下，平板设备以触控交互为主，可通过[交互归一](bpta-multi-interaction.md#交互归一)完成基础适配；当外接键鼠时，可额外适配鼠标悬浮效果、键盘快捷键及焦点导航，完善多输入方式的操作体验。
 
 ### 全景多窗
 
@@ -147,10 +145,10 @@ MatePad Pro 13.2英寸 2025、MatePad Pro 12.2英寸 2025、MatePad Air 12英寸
 
 1. 设置为屏幕高度，且窗口宽度与高度的比例为9:18。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/y-H211w2TkOGxICWr_F57Q/zh-cn_image_0000002807108340.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=623FF3FF77AF0CAFA1A88E193F6E4900EED08DBF0EA0CFE81072875A3C24B480 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/M_S36R7ERuif53DNKZYM1Q/zh-cn_image_0000002810651170.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCDC321773E607624B8FEAC6E32C46E63AC9E11E3C3E4191A6006D829E6FD16D)
 2. 设置为屏幕高度，且窗口宽度与高度的比例为1:1。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/lO9-6E5GQ4-J0mm_ICGRLg/zh-cn_image_0000002835388069.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DA6DB11B64107CF1825505AD5D9C40BC16370DDBDD471090B3D4E509203A7DB "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Tr72VHPtQxu7rpNunq9C6Q/zh-cn_image_0000002810491168.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=80EF5540DB5033C83F62D2C1C59150652342ABDA685FFE48206EB912D2729CD3)
 
 ### 兼容运行工程配置
 
@@ -178,13 +176,13 @@ MatePad Pro 13.2英寸 2025、MatePad Pro 12.2英寸 2025、MatePad Air 12英寸
 
 应用安装完成后，进入设置->显示和亮度->强制横屏，将显示比例调整为原始比例，即可退出兼容模式，用于调试适配。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/5gIZpQltSPaEt-C6X5DxKQ/zh-cn_image_0000002835388065.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E5B3BFDB31878085F284C38BE60B532FD3E4371270647B2088A772B08E86818 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/6Ub4rcxfSAOH07Oatk3dcw/zh-cn_image_0000002838651089.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=87D90B7A32723C92FC2A416E36E8DA9040EE0BEDDF142EC195D9400AD48FF967)
 
 ### 兼容运行上架配置
 
 应用上架过程中，默认将以兼容模式上架平板设备，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/JfnIDsjfTXeVO2gag0R0Ig/zh-cn_image_0000002835388083.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=798ADEFF54276DE8A453748212A5B36F71C1A0175ADCEB02C9D8B243784362C8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/4mumFj-iTr6EhSGoXp0iBg/zh-cn_image_0000002838771101.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED58AB525B2353E2C897D0A94085F53C37BA99834456652485F90A1F2B2850A3)
 
 ### 需要排查或简单适配的内容
 
@@ -209,6 +207,7 @@ MatePad Pro 13.2英寸 2025、MatePad Pro 12.2英寸 2025、MatePad Air 12英寸
   对于PhotoPicker体验差异，建议采用如下方案进行适配。
 
   应用对媒体库进行访问或保存操作时，可继续使用PhotoPicker；若应用需要访问或保存媒体库以外的文件，建议使用FilePicker。
+
   + 查看文件：FilePicker支持访问公共目录文件及媒体库（图库）中的图片和视频。
   + 保存文件：应用可通过FilePicker的save模式，由用户自主选择公共目录完成文件保存。
 
@@ -217,7 +216,7 @@ MatePad Pro 13.2英寸 2025、MatePad Pro 12.2英寸 2025、MatePad Air 12英寸
   | 用户在应用内新建文本或文档后，点击应用提供的保存按钮/选项。 | 使用FilePicker由用户选择保存路径以及文件名。 | 创建DocumentViewPicker文件选择器实例，调用save()接口拉起FilePicker界面完成文件保存；若应用后续需再次访问该文件，应调用文件持久化接口对授权文件执行持久化操作。 |
   | 用户在应用内点击打开文件按钮，对文件进行查看或编辑操作。 | 使用FilePicker由用户选择需要打开的文件。 | 创建DocumentViewPicker文件选择器实例，调用select()接口拉起FilePicker界面供用户选择文件；用户选定文件后，系统将授予应用该文件的读写权限。 |
   | 应用内打开预制3D目录下的文件（**仅限平板和电脑**）。 | 使用3D目录预授权，用户同意后，应用可访问对应文件夹下的文件。 | 调用相应系统接口：下载目录使用"ohos.permission.READ\_WRITE\_DOWNLOAD\_DIRECTORY"；文档目录使用"ohos.permission.READ\_WRITE\_DOCUMENTS\_DIRECTORY"。 |
-  | 当应用获取文件/文件夹的URI但无访问权限时，申请单文件/文件夹授权（**文件夹授权仅限****平板和电脑**）。 | 使用FilePicker授权模式，同时传递URI。 | 创建DocumentViewPicker文件选择器实例，调用select()接口并传入authMode、defaultFilePathUri参数，拉起FilePicker界面完成文件选择；该授权为临时授权，应用需额外申请文件/文件夹持久化权限。 |
+  | 当应用获取文件/文件夹的URI但无访问权限时，申请单文件/文件夹授权（**文件夹授权仅限平板和电脑**）。 | 使用FilePicker授权模式，同时传递URI。 | 创建DocumentViewPicker文件选择器实例，调用select()接口并传入authMode、defaultFilePathUri参数，拉起FilePicker界面完成文件选择；该授权为临时授权，应用需额外申请文件/文件夹持久化权限。 |
   | 应用选择指定目录保存文件。 | 使用FilePicker由用户选择需要打开的文件 | 创建DocumentViewPicker文件选择器实例，调用select()接口并将参数DocumentSelectMode设为FOLDER，拉起FilePicker界面选择文件夹；该授权为临时授权，应用需主动申请文件夹持久化权限。 |
 
 ### 兼容模式的分栏显示体验
@@ -230,15 +229,16 @@ MatePad Pro 13.2英寸 2025、MatePad Pro 12.2英寸 2025、MatePad Air 12英寸
 
   PlaceHolder显示效果如下图所示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Z5JFTRh9Sk-XFeQJN8j7qw/zh-cn_image_0000002835388071.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2F0FD6C3A42BBE031CE80C837C7F1E532A294E9B896582430B6D18553DCCEB2 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/qNBLUddATd-VH1RDr39ZhQ/zh-cn_image_0000002810651172.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE7B71E200E79EDF703D9EFA9AA654A46AF842FB6DCCF7803CF439D9C6006E1D)
 
   Page分栏显示效果如下图所示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/sQnpirD_QTqU152vdWCWfw/zh-cn_image_0000002806948426.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCB95F48753E62C0FAECCBC4AD1C482C977E0A8E4DDAD3DB9D23316B1677E2B6 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/DKXUp9WnSh-yUxRmFMseAw/zh-cn_image_0000002810491170.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=293A217B804CB90EDB0C22870BDC86B03C12903CB9CCF42003AAEF4184FBB260)
 * 强制分栏下的页面跳转规则
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/RCDZnErJRqOKGq4YaNcDPw/zh-cn_image_0000002835388077.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=596A900B869C5C7C7F696364E9FA21E8CBC5271CAC4FBDA09EAA4CC4D2D8B524 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/R5E1gyueScmaqTFbmjN3FQ/zh-cn_image_0000002838651091.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=30FF99B23E1ACFEC87FF182FBC5A2BE508ECB9B95848AFD0360A2B2DB9D1F287)
 * 分栏显示模式下的应用优化建议
+
   + 应用需根据Page页面父容器尺寸实现自适应布局，避免固定窗口或屏幕尺寸。
   + 明确应用在分栏视图间的流转逻辑，区分主视图与分栏视图的主次或平行关系。
   + 使用Navigation组件时，需适配多个页面并存场景，完善对应生命周期处理，业务逻辑需适配非单一页面展示模式。

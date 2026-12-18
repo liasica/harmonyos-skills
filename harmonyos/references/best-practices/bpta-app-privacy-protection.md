@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-privac
 title: 应用隐私保护
 breadcrumb: 最佳实践 > 安全设计 > 应用隐私保护
 category: best-practices
-scraped_at: 2026-12-16T17:15:30+08:00
+scraped_at: 2026-12-19T07:35:42+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:6e4e593800d69b15f9f72846ccd631431aa3bc6cc20655059f0a4cc7e07b5942
+content_hash: sha256:a2d7599dd3aa8721668b61a477a66cec76b7c32114426dfc84153740773f3bee
 ---
 
 ## 概述
@@ -106,7 +106,7 @@ content_hash: sha256:6e4e593800d69b15f9f72846ccd631431aa3bc6cc20655059f0a4cc7e07
 
 **图1** 权限申请弹窗
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/fbpawC_5Q_O0YMd4NrEpUw/zh-cn_image_0000002807170034.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=25A8EC3C3CCC3D0F6B9E24600A520C12ECB5322A983129079B254718DDEA1725)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ZtgnESYPSa-tEsuCcTBkdQ/zh-cn_image_0000002810392216.png?HW-CC-KV=V1&HW-CC-Date=20261218T233542Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8FB9B6867776DA4BC2332B24AF511B5330DC854A49493C11C1CD0E603363DDC)
 
 接下来介绍模糊位置申请的实现方法：
 
@@ -188,7 +188,7 @@ content_hash: sha256:6e4e593800d69b15f9f72846ccd631431aa3bc6cc20655059f0a4cc7e07
 
 用户往往不愿意授予应用对其所有照片和视频的访问权限。因此，HarmonyOS在API9版本之后引入了@ohos.file.picker，以满足用户正常的数据访问需求，同时最小化应用的数据泄露风险。通过减少授权范围，降低授权的颗粒度，例如用户在发送图片时，仅允许应用访问用户选择的图片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/TSrx9ybbT3G1L2b633MQuw/zh-cn_image_0000002835609691.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFD7F96F91B412C8320888C4E760A3FED0B866F818C3F97B455E6B1CA58FC45A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/OUiASB7ERc-BTW0v-XS-Og/zh-cn_image_0000002838552147.png?HW-CC-KV=V1&HW-CC-Date=20261218T233542Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1B39D2703F5FA0FF160BB02D170F7FA5020BAF2ACFF01B5167485D559D64D9E)
 
 示例代码如下：
 

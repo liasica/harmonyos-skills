@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-o
 title: 关闭订单
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 直连商户 > 基础支付 > 关闭订单
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:04+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:47d4e4b55925213f53653590621aa47e14ddb08e5a149aabc7ef1df336828e02
+scraped_at: 2026-12-19T07:34:54+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:e382cf8e860138ae7f6b5dfc986180784be298e424273ca16b1b15f2c4f266fc
 ---
 
 ## 功能介绍
@@ -46,7 +46,7 @@ content_hash: sha256:47d4e4b55925213f53653590621aa47e14ddb08e5a149aabc7ef1df3368
 
 ## 请求示例
 
-```json
+```http
 POST /api/v1/aggr/transactions/orders/close HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":1684117602555,"authId":"120291744647139***","headerSign":"u+H1Oe3fXV9mGCES89XA7tSjp8+********************lOG7eAFfwjEWJu5JyvY5KunSeE6DiKs=","bodySign":"yWDtXOBqDoItPgHmF57L6U5G7F/*******************asPj10iUIFeaszpiRT2aQDaqLGaxvta6J5UxIUmAp+wGdV/juGEvQ="}
@@ -76,7 +76,7 @@ Accept: application/json
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

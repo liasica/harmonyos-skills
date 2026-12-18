@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/system-font-a
 title: 系统字体的信息获取和使用（ArkTS）
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 文本 > 字体管理 > 系统字体的信息获取和使用（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:58+08:00
+scraped_at: 2026-12-19T07:28:22+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:0bd04a028411810c62bccf4fe3604bd7bca79b9707a2aa67e6f4561c2c9e8488
+content_hash: sha256:eb75999d349e3ec34ddce4dbdca9f4e98cd12895adc74783b5dcfdabbd214580
 ---
 
 ## 场景介绍
@@ -62,7 +62,7 @@ content_hash: sha256:0bd04a028411810c62bccf4fe3604bd7bca79b9707a2aa67e6f4561c2c9
 
 以下打印的示例为应用设备系统对应的部分系统字体配置信息情况，不同设备系统配置信息可能不同，此处仅示意。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/MwOyInmeTdWAai6pRTnS3A/zh-cn_image_0000002805986154.png?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCD0AEF1189BAEF100C36AA8EF11CF0CB3618905FAA0A52A5D58B0C4ED677BBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/FsUgUiD2So6WC4dSB-Zw0A/zh-cn_image_0000002838524523.png?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=769E1CAB8483B7E41E2DF31F3B32507A5594296F06A4A3077FA4E33A80969A7E)
 
 ## 使用或切换系统字体
 
@@ -126,4 +126,4 @@ content_hash: sha256:0bd04a028411810c62bccf4fe3604bd7bca79b9707a2aa67e6f4561c2c9
 
 效果展示如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/KdF4No1zQKuE5xGQvgyJlA/zh-cn_image_0000002834465837.png?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=045B656D65246294C5A4D66F8F8ACB5571B506629C975072CF7C77D1BED81217)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Yo5DVIjSTTubgcha5J69UA/zh-cn_image_0000002810524622.png?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FCA15973F2E77E90D63EFB395E469EEC0950A59582CF84877E1F2510ACC06C6)

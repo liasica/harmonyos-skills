@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ipc-capi-deve
 title: IPC与RPC通信开发指导(C/C++)
 breadcrumb: 指南 > 应用框架 > IPC Kit（进程间通信服务） > IPC与RPC通信开发指导(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:16+08:00
+scraped_at: 2026-12-19T07:27:31+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:59a695649495b82eaa409b391fcdda74eb31b46e34d3b02e839b2f6f59abdf8a
+content_hash: sha256:2b010c2bc2ca99303de7447e30aa583bb0f75b55892bb806f614ea94a8facd74
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ IPC让运行在不同进程间的Proxy和Stub实现互相通信。IPC CAPI是IPC
 
 IPC CAPI接口不直接提供获取通信代理对象的能力，该功能由[Ability Kit](abilitykit-overview.md)提供。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/qcHi2UcLQ0mtXgCcYzRe8g/zh-cn_image_0000002805985682.png?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=A50B298623A73D077AEDAAFE515AB1EF526309117F94AE0EA0D366A226BA2819)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/7Qszh83TRlO_L9HnakPIJw/zh-cn_image_0000002838524055.png?HW-CC-KV=V1&HW-CC-Date=20261218T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C36F8A176CFC12A1999248CC213C7F86273A86829C581E111539437DE7A78B3)
 
 进程间IPC通道的建立，请参考[子进程开发指导（C/C++）](capi-nativechildprocess-development-guideline.md)。本文重点介绍IPC CAPI的使用。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-languag
 title: 错误处理
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > ArkTS语法 > 错误处理
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:47+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:af169d54a6823f9adfe06b4b83abe990070349d7e122fb5de2963ae1f7a2b544
+scraped_at: 2026-12-19T07:26:57+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:36b970d1e938918140a08487dff904750123206724787da729dfb7002f5f68b6
 ---
 
 错误处理是程序开发中的重要环节，良好的错误处理机制能够提高程序的健壮性和可维护性。
@@ -106,7 +106,6 @@ ArkTS提供了多种原生错误类型，每种类型对应特定的错误场景
 ```typescript
 // TypeError: 类型错误
 function typeErrorExample(): void {
-  let num: number = 10;
   throw new TypeError('期望字符串，但得到数字');
 }
 
@@ -703,7 +702,7 @@ serialErrorHandling();
 
 ### 监听当前线程中未处理的 Promise rejection
 
-通过[errorManager](../harmonyos-references/js-apis-app-ability-errormanager.md)的unhandledRejection事件监听当前线程中未处理的Promise rejection（从API version 12开始支持）。该监听仅对当前线程生效，无法捕获Worker、TaskPool等其他运行实例中的错误。建议将监听回调保存为observer变量，在不再需要监听时（如页面销毁）调用off方法注销，避免重复注册或无法精确移除监听器。
+通过[errorManager](../harmonyos-references/js-apis-app-ability-errormanager.md)的unhandledRejection事件监听当前线程中未处理的Promise rejection（从API version 12开始支持）。该监听仅对当前线程生效，无法捕获Worker、TaskPool等其他运行实例中的错误。建议将监听回调保存为observer变量，在不再需要监听时（如页面销毁）调用off()方法注销，避免重复注册或无法精确移除监听器。
 
 ```typescript
 import { errorManager } from '@kit.AbilityKit';
@@ -713,7 +712,7 @@ let observer: errorManager.UnhandledRejectionObserver = (reason: Error, promise:
   console.error(`未处理的 Promise 拒绝: ${reason.message}`);
 };
 
-// 注册监听（只能在主线程注册）
+// 注册监听（该监听仅对当前线程生效）
 errorManager.on('unhandledRejection', observer);
 
 // 示例：触发未处理的Promise rejection
@@ -912,7 +911,7 @@ console.info(`${safeArrayAccess(fbNumbers, 5, 0)}`); // 0（索引超出范围�
 
 ### 错误重试机制的实现
 
-对可能间歇失败的异步操作封装重试逻辑：在循环中执行操作，失败时按固定间隔或指数退避等待后重试，达到最大次数仍失败则抛出累计错误，以提升调用的鲁棒性。
+对可能间歇失败的异步操作封装重试逻辑：在循环中执行操作，失败时按固定间隔或指数退避等待后重试。达到最大次数仍失败时抛出最后一次的错误，以提升调用的健壮性。
 
 ```typescript
 interface RetryExampleOptions {
@@ -1065,7 +1064,7 @@ class ApiClient {
 
     for (let attempt = 0; attempt <= this.maxRetries; attempt++) {
       try {
-        let result: string = await this.mockRequest(url);
+        let result: string = await this.requestWithTimeout(url);
         return result;
       } catch (error) {
         lastError = error as Error;
@@ -1078,6 +1077,20 @@ class ApiClient {
     }
 
     throw new Error(`请求失败: ${lastError?.message}`);
+  }
+
+  // 超时控制：请求在timeout毫秒内未完成则抛出超时错误，超时按请求失败处理并参与重试
+  private requestWithTimeout(url: string): Promise<string> {
+    return new Promise<string>((resolve: (value: string) => void, reject: (reason: Error) => void): void => {
+      let timerId: number = setTimeout(() => reject(new Error(`请求超时（${this.timeout}ms）`)), this.timeout);
+      this.mockRequest(url).then((result: string): void => {
+        clearTimeout(timerId);
+        resolve(result);
+      }, (error: Error): void => {
+        clearTimeout(timerId);
+        reject(error);
+      });
+    });
   }
 
   private delay(ms: number): Promise<void> {

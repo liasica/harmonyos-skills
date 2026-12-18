@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.nearlink.remoteDevice (星闪远端设备连接能力)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.nearlink.remoteDevice (星闪远端设备连接能力)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:59+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:6f8c0d9fed33674cc2520a7a30f1ea938b8b57ac3d74ddc7299742d0c55cd472
+scraped_at: 2026-12-19T07:32:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:74d5d358c72a80bd1df7324bcb964d04395b44b2b0a0e90eb91101335b0fc9e3
 ---
 
 本模块提供了星闪远端设备的管理能力，包括创建远端设备实例、发起配对、查询远端设备信息、订阅设备状态变化事件等。
@@ -173,7 +173,7 @@ import { remoteDevice } from '@kit.ConnectivityKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 
 let onPairingStateEvent:(data: remoteDevice.PairingStateParam) => void = (data: remoteDevice.PairingStateParam) => {
-  console.info('onPairingStateChange addr: ' + data.address + 'state:' + data.state);
+  console.info('onPairingStateChange addr: ' + data.address + ',state: ' + data.state);
 };
 try {
   remoteDevice.onPairingStateChange(onPairingStateEvent);
@@ -418,7 +418,7 @@ try {
 
 startPairing(): Promise<void>
 
-发起与远端设备的配对。使用Promise异步回调。发起配对后，将依据本端与远端设备的输入输出能力标识（即设备是否具备显示、键盘输入等能力）弹出不同类型的弹窗，需使用者进一步确认。
+发起与远端设备的配对。使用Promise异步回调。发起配对后，将依据本端设备与远端设备的输入输出能力标识（即设备是否具备显示、键盘输入等能力）弹出不同类型的弹窗，需用户进一步确认。
 
 **起始版本：** 26.0.0
 
@@ -799,7 +799,7 @@ try {
 | CONNECTION\_REMOTE\_DISCONNECT | 3 | 表示远端设备主动断连。 |
 | CONNECTION\_FAIL\_ACB\_CONNECTION | 4 | 表示ACB连接失败（可能因为远端设备关闭、设备距离过远）。 |
 | CONNECTION\_FAIL\_SERVICE\_DISCOVERY | 5 | 表示服务发现失败（可能服务发现超时）。 |
-| CONNECTION\_FAIL\_NO\_AVAILABLE\_SERVICE | 6 | 表示没有可连接/可用的profile。 |
+| CONNECTION\_FAIL\_NO\_AVAILABLE\_SERVICE | 6 | 表示没有可连接/可用的服务。 |
 | CONNECTION\_FAIL\_CONNECTION\_NUM\_LIMITED | 7 | 表示连接数超出限制。 |
 
 ## PairingStateParam

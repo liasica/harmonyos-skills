@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-fo
 title: 基于AVPlayer播放格式化音频（ArkTS）
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频播放系列开发实践 > 基于AVPlayer播放格式化音频（ArkTS）
 category: best-practices
-scraped_at: 2026-12-16T17:15:17+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:ec1c85fa7be2d8a8471d2615085edf2e35656847e3c01b2c7bfd306f2a501e5b
+scraped_at: 2026-12-19T07:35:25+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:ba4fa3391e0b68d8a6631a45893d75d4291babd5c7c793269e53df9a51fb20c7
 ---
 
 ## 概述
@@ -14,21 +14,21 @@ AVPlayer可以用于播放格式化音频，支持WAV、MP3和FLAC等格式的�
 
 本文是音频播放系列文章的第3篇，实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/K0pXTJ7uQOyqUtY9gKKzRg/zh-cn_image_0000002835386955.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A97509E487AD731724CD5F4F24C350F1600E5094ED1476824790552F090A607 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/5a3yc6OIQMmieqEPVl3hdQ/zh-cn_image_0000002835546933.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE48D1141859057F2D494BCFCA0A35146979F9F7380D6DF2260A791042591E57 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Z2aK7zECQSCuHI6YCgYmLw/zh-cn_image_0000002835386963.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=435AF59A5E65EFD7982F9B9E647B97CB8DA8BE1761D2870F6608930830C4EC3A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/4AnkVY6GT4efOg1ydS1Yeg/zh-cn_image_0000002838605297.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=E147B44D93A6F3B35AF2D5E860578A4F72A15C3BFDCBE097DF18D10B1879EB01) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/QSf2D2shSfWKSW6CIsVoIA/zh-cn_image_0000002838725303.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=E322FB51699F8C189AB54D233AB4F037529D7E5D5F087343E6112CE8C2FA30B3) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/-9LfPOdVT5mRwqF10T-Mlw/zh-cn_image_0000002810605380.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CB31870984EA30CC222092EC4807882B655EAA94344CC384D857D98171EB59E)
 
 ## 场景分析
 
 | 场景名称 | 描述 | 实现方案 |
 | --- | --- | --- |
-| [基础播控](bpta-playing-formatted-audio-based-avplayer-arkts.md#section1764813377511) | 音频资源的加载、播放、暂停、退出等操作。 | 使用[Interface (AVPlayer)](../harmonyos-references/arkts-apis-media-avplayer.md)接口实现。 |
-| [跳转播放](bpta-playing-formatted-audio-based-avplayer-arkts.md#section16920851193717) | 滑动进度条精准跳转到指定时间进行播放。 | 使用[Slider](../harmonyos-references/ts-basic-components-slider.md)组件实现进度条，在[onChange()](../harmonyos-references/ts-basic-components-slider.md#onchange)回调中触发进度调节获取目标时间，使用AVPlayer的[seek()](../harmonyos-references/arkts-apis-media-avplayer.md#seek9)接口，跳转到目标时间。 |
-| [静音播放](bpta-playing-formatted-audio-based-avplayer-arkts.md#section125715278533) | 点击按钮设置静音播放。 | 使用AVPlayer的[setMediaMuted()](../harmonyos-references/arkts-apis-media-avplayer.md#setmediamuted12)控制静音状态。 |
-| [切换歌曲播放](bpta-playing-formatted-audio-based-avplayer-arkts.md#section590418431566) | 点击上一首或下一首或歌单列表中的歌曲进行不同歌曲播放。 | 使用[reset()](../harmonyos-references/arkts-apis-media-avplayer.md#reset9-1)接口重置播放器状态，给AVPlayer的fd或fdSrc属性赋值为新的歌曲资源，实现播放不同的功能。 |
-| [倍速设置](bpta-playing-formatted-audio-based-avplayer-arkts.md#section189460361122) | 滑动倍速调节面板调节播放速度。 | 使用[setSpeed()](../harmonyos-references/arkts-apis-media-avplayer.md#setspeed9)接口设置播放倍速。 |
-| [音量设置](bpta-playing-formatted-audio-based-avplayer-arkts.md#section88718617116) | 滑动音量调节面板调节播放音量。 | 使用[setVolume()](../harmonyos-references/arkts-apis-media-avplayer.md#setvolume9)设置播放音量。 |
-| [接入播控中心](bpta-playing-pcm-audio-based-audiorenderer.md#section06660114245) | 通过播控中心，控制播放、暂停、切换音频、调整播放进度、切换循环模式 | 具体原理、方案和开发步骤参考[接入播控中心](bpta-playing-pcm-audio-based-audiorenderer.md#section06660114245)。本篇文章不再赘述。 |
-| [后台播放](bpta-playing-pcm-audio-based-audiorenderer.md#section1749719114143) | 音频切换到后台播放。 | 具体原理、方案和开发步骤参考[后台播放](bpta-playing-pcm-audio-based-audiorenderer.md#section1749719114143)。本篇文章不再赘述。 |
-| [接入播控中心冷启动和历史歌单](bpta-playing-pcm-audio-based-audiorenderer.md#section476545143517) | 应用退出后，播控中心显示历史歌单，点击播控中心播放按钮拉起应用播放，或者点击歌单拉起应用播放。 | 具体原理、方案和开发步骤参考[接入播控中心冷启动和历史歌单](bpta-playing-pcm-audio-based-audiorenderer.md#section476545143517)。本篇文章不再赘述。 |
+| [基础播控](bpta-playing-formatted-audio-based-avplayer-arkts.md#基础播控) | 音频资源的加载、播放、暂停、退出等操作。 | 使用[Interface (AVPlayer)](../harmonyos-references/arkts-apis-media-avplayer.md)接口实现。 |
+| [跳转播放](bpta-playing-formatted-audio-based-avplayer-arkts.md#跳转播放) | 滑动进度条精准跳转到指定时间进行播放。 | 使用[Slider](../harmonyos-references/ts-basic-components-slider.md)组件实现进度条，在[onChange()](../harmonyos-references/ts-basic-components-slider.md#onchange)回调中触发进度调节获取目标时间，使用AVPlayer的[seek()](../harmonyos-references/arkts-apis-media-avplayer.md#seek9)接口，跳转到目标时间。 |
+| [静音播放](bpta-playing-formatted-audio-based-avplayer-arkts.md#静音播放) | 点击按钮设置静音播放。 | 使用AVPlayer的[setMediaMuted()](../harmonyos-references/arkts-apis-media-avplayer.md#setmediamuted12)控制静音状态。 |
+| [切换歌曲播放](bpta-playing-formatted-audio-based-avplayer-arkts.md#切换歌曲播放) | 点击上一首或下一首或歌单列表中的歌曲进行不同歌曲播放。 | 使用[reset()](../harmonyos-references/arkts-apis-media-avplayer.md#reset9-1)接口重置播放器状态，给AVPlayer的fd或fdSrc属性赋值为新的歌曲资源，实现播放不同的功能。 |
+| [倍速设置](bpta-playing-formatted-audio-based-avplayer-arkts.md#倍速设置) | 滑动倍速调节面板调节播放速度。 | 使用[setSpeed()](../harmonyos-references/arkts-apis-media-avplayer.md#setspeed9)接口设置播放倍速。 |
+| [音量设置](bpta-playing-formatted-audio-based-avplayer-arkts.md#音量设置) | 滑动音量调节面板调节播放音量。 | 使用[setVolume()](../harmonyos-references/arkts-apis-media-avplayer.md#setvolume9)设置播放音量。 |
+| [接入播控中心](bpta-playing-pcm-audio-based-audiorenderer.md#接入播控中心) | 通过播控中心，控制播放、暂停、切换音频、调整播放进度、切换循环模式 | 具体原理、方案和开发步骤参考[接入播控中心](bpta-playing-pcm-audio-based-audiorenderer.md#接入播控中心)。本篇文章不再赘述。 |
+| [后台播放](bpta-playing-pcm-audio-based-audiorenderer.md#后台播放) | 音频切换到后台播放。 | 具体原理、方案和开发步骤参考[后台播放](bpta-playing-pcm-audio-based-audiorenderer.md#后台播放)。本篇文章不再赘述。 |
+| [接入播控中心冷启动和历史歌单](bpta-playing-pcm-audio-based-audiorenderer.md#接入播控中心冷启动和历史歌单) | 应用退出后，播控中心显示历史歌单，点击播控中心播放按钮拉起应用播放，或者点击歌单拉起应用播放。 | 具体原理、方案和开发步骤参考[接入播控中心冷启动和历史歌单](bpta-playing-pcm-audio-based-audiorenderer.md#接入播控中心冷启动和历史歌单)。本篇文章不再赘述。 |
 
 ## 基础播控
 
@@ -36,7 +36,7 @@ AVPlayer可以用于播放格式化音频，支持WAV、MP3和FLAC等格式的�
 
 通过[Interface (AVPlayer)](../harmonyos-references/arkts-apis-media-avplayer.md)实现核心音频播放控制能力，包括音频资源加载、播放、暂停、停止及退出等操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/3sMcqwR9QtKHgRiieROPGA/zh-cn_image_0000002835386953.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFF522C913F8D593B3EA0DB1FBF28ECF80BB594E8AFDB25B8DE9F8694306F4A7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/bIbbGIRURiqa2bw0ygMzUA/zh-cn_image_0000002810445402.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=982F49600FEB89383E62B5D1D36D40D41052039CCEC92A992AA24E1A0469D1B9)
 
 ### 实现原理
 
@@ -58,173 +58,162 @@ AVPlayer可以用于播放格式化音频，支持WAV、MP3和FLAC等格式的�
    **注意** 
 
    第4步设置完url、fdSrc等属性后，播放器并不是就立刻进入initialized状态；第5步执行完[prepare()](../harmonyos-references/arkts-apis-media-avplayer.md#prepare9)接口，播放器也不是立刻进入prepared，都是需在[on('stateChange')](../harmonyos-references/arkts-apis-media-avplayer.md#onstatechange9)事件中，监听到播放器成功触发至initialized状态后，才能执行下一步的操作，否则接口会执行异常。
-
-   7. 执行[pause()](../harmonyos-references/arkts-apis-media-avplayer.md#pause9)接口，暂停音频资源。
-
-   8. 执行[stop()](../harmonyos-references/arkts-apis-media-avplayer.md#stop9)接口，停止播放音频资源。
-
-   9. 执行[release()](../harmonyos-references/arkts-apis-media-avplayer.md#release9)，销毁播放资源。
+7. 执行[pause()](../harmonyos-references/arkts-apis-media-avplayer.md#pause9)接口，暂停音频资源。
+8. 执行[stop()](../harmonyos-references/arkts-apis-media-avplayer.md#stop9)接口，停止播放音频资源。
+9. 执行[release()](../harmonyos-references/arkts-apis-media-avplayer.md#release9)，销毁播放资源。
 
 ### 开发步骤
 
-1. 通过[media.createAVPlayer()](../harmonyos-references/arkts-apis-media-f.md#mediacreateavplayer9)创建一个AVPlayer实例。
+1. 通过[media.createAVPlayer](../harmonyos-references/arkts-apis-media-f.md#mediacreateavplayer9)创建一个AVPlayer实例。
 
-```screen
-// Initialize the player
-public async initAVPlayer() {
-  if (this.avPlayer) {
-    Logger.info(TAG, 'avPlayer already created');
-    return;
-  }
-  this.avPlayer = await media.createAVPlayer();
-  this.genSpeedMap();
-  Logger.info(TAG, `createAVPlayer success, curState is ${this.avPlayer?.state}`);
-  this.setAVPlayerCallbacks();
-  Logger.info(TAG, `setAVPlayerCallbacks success, curState is ${this.avPlayer?.state}`);
-}
-```
-
+   ```typescript
+   // Initialize the player
+   public async initAVPlayer() {
+     if (this.avPlayer) {
+       Logger.info(TAG, 'avPlayer already created');
+       return;
+     }
+     this.avPlayer = await media.createAVPlayer();
+     this.genSpeedMap();
+     Logger.info(TAG, `createAVPlayer success， curState is ${this.avPlayer?.state}`);
+     this.setAVPlayerCallbacks();
+     Logger.info(TAG, `setAVPlayerCallbacks success，curState is ${this.avPlayer?.state}`);
+   }
+   ```
 2. 注册[on('stateChange')](../harmonyos-references/arkts-apis-media-avplayer.md#onstatechange9)回调，监听当前状态变化。
 
-```screen
-// Watch state
-private stateChangeCallback() {
-  if (!this.avPlayer) {
-    Logger.error(TAG, `stateChangeCallback , avPlayer is undefined`);
-    return;
-  }
-  this.avPlayer.on('stateChange', async (state: media.AVPlayerState, reason: media.StateChangeReason) => {
-    this.currentState = state;
-    switch (state) {
-      case 'idle':
-        Logger.info(TAG, `state idle called , reason is ${reason}`);
-        break;
-      case 'initialized':
-        Logger.info(TAG, `state initialized called , reason is ${reason}`);
-        this.setAudioRendererInfo();
-        this.prepare();
-        break;
-      case 'prepared':
-        Logger.info(TAG, `state prepared called , reason is ${reason}`);
-        if (this.waitPlay) {
-          this.play();
-        }
-        break;
-      // ...
-    }
-  });
-  Logger.info(TAG, `set stateChangeCallback success`);
-}
-```
-
+   ```typescript
+   // Watch state
+   private stateChangeCallback() {
+     if (!this.avPlayer) {
+       Logger.error(TAG, `stateChangeCallback , avPlayer is undefined`);
+       return;
+     }
+     this.avPlayer.on('stateChange', async (state: media.AVPlayerState, reason: media.StateChangeReason) => {
+       this.currentState = state;
+       switch (state) {
+         case 'idle':
+           Logger.info(TAG, `state idle called , resson is ${reason}`);
+           break;
+         case 'initialized':
+           Logger.info(TAG, `state initialized called , resson is ${reason}`);
+           this.setAudioRendererInfo();
+           this.prepare();
+           break;
+         case 'prepared':
+           Logger.info(TAG, `state prepared called , resson is ${reason}`);
+           if (this.waitPlay) {
+             this.play();
+           }
+           break;
+         // ...
+       }
+     });
+     Logger.info(TAG, `set stateChangeCallback success`);
+   }
+   ```
 3. 注册[on('error')](../harmonyos-references/arkts-apis-media-avplayer.md#onerror9)回调，发生异常后，监听错误事件。
 
-```screen
-private errorCallback() {
-  if (!this.avPlayer) {
-    return;
-  }
-  this.avPlayer.on('error', (error: BusinessError) => {
-    Logger.error(TAG, `errorCallback , code is ${error.code} message is ${error.message}`);
-  });
-}
-```
+   ```typescript
+   private errorCallback() {
+     if (!this.avPlayer) {
+       return;
+     }
+     this.avPlayer.on('error', (error: BusinessError) => {
+       Logger.error(TAG, `errorCallback , code is ${error.code} message is ${error.message}`);
+     });
+   }
+   ```
+4. 通过[属性](../harmonyos-references/arkts-apis-media-avplayer.md#属性)中的url、fdSrc等属性设置播放资源。
 
-4. 通过[url](../harmonyos-references/arkts-apis-media-avplayer.md#属性)、[fdSrc](../harmonyos-references/arkts-apis-media-avplayer.md#属性)等属性设置播放资源。
-
-```screen
-async loadSongAsset(songRawFileDescriptor: resourceManager.RawFileDescriptor) {
-  if (!songRawFileDescriptor) {
-    Logger.error(TAG, `loadSongAsset failed : songRawFileDescriptor get failed`);
-    return;
-  }
-  if (!this.avPlayer) {
-    return;
-  }
-  this.avPlayer.fdSrc = songRawFileDescriptor;
-  Logger.info(TAG, `set avPlayer fdSrc is ${this.avPlayer.fdSrc}, curState is ${this.avPlayer?.state}`);
-}
-```
-
+   ```typescript
+   async loadSongAssent(songRawFileDescriptor: resourceManager.RawFileDescriptor) {
+     if (!songRawFileDescriptor) {
+       Logger.error(TAG, `loadSongAssent faile : songRawFileDescriptor get failed`);
+       return;
+     }
+     if (!this.avPlayer) {
+       return;
+     }
+     this.avPlayer.fdSrc = songRawFileDescriptor;
+     Logger.info(TAG, `set avPlayer url is ${this.avPlayer.fdSrc}, curState is ${this.avPlayer?.state}`);
+   }
+   ```
 5. 执行[prepare()](../harmonyos-references/arkts-apis-media-avplayer.md#prepare9)接口准备播放音频。
 
-```screen
-// Prepare the player
-public async prepare() {
-  if (!this.avPlayer) {
-    Logger.info(TAG, 'avPlayer is undefined')
-    return;
-  }
-  await this.avPlayer.prepare().then(() => {
-    Logger.info(TAG, `prepare success , curState is ${this.avPlayer?.state}`);
-    AppStorage.setOrCreate('totalTime', MediaTools.msToCountdownTime(this.avPlayer?.duration!));
-    AppStorage.setOrCreate('totalMsTime', this.avPlayer?.duration!);
-    AppStorage.setOrCreate('progressMax', this.avPlayer?.duration!);
-  });
-}
-```
-
+   ```typescript
+   // Prepare the player
+   public async prepare() {
+     if (!this.avPlayer) {
+       Logger.info(TAG, 'avPlayer is undefined')
+       return;
+     }
+     await this.avPlayer.prepare().then(() => {
+       Logger.info(TAG, `prepare success , curState is ${this.avPlayer?.state}`);
+       AppStorage.setOrCreate('totalTime', MediaTools.msToCountdownTime(this.avPlayer?.duration!));
+       AppStorage.setOrCreate('totalMsTime', this.avPlayer?.duration!);
+       AppStorage.setOrCreate('progressMax', this.avPlayer?.duration!);
+     });
+   }
+   ```
 6. 执行[play()](../harmonyos-references/arkts-apis-media-avplayer.md#play9)接口，开始播放音频资源。
 
-```screen
-public async play() {
-  if (!this.avPlayer) {
-    Logger.info(TAG, 'avPlayer is undefined')
-    return;
-  }
-  if (this.currentState !== 'prepared' && this.currentState !== 'paused' && this.currentState !== 'stopped' &&
-    this.currentState !== 'completed') {
-    this.waitPlay = true;
-    Logger.info(TAG, 'avPlayer current playState is not prepared')
-    return;
-  }
-  await this.avPlayer.play();
-  this.waitPlay = false;
-  Logger.info(TAG, 'play success');
-  this.updateIsPlay(true);
-  Logger.info(TAG, `curState is ${this.avPlayer?.state}`);
-}
-```
-
+   ```typescript
+   public async play() {
+     if (!this.avPlayer) {
+       Logger.info(TAG, 'avPlayer is undefined')
+       return;
+     }
+     if (this.currentState !== 'prepared' && this.currentState !== 'paused' && this.currentState !== 'stopped' &&
+       this.currentState !== 'completed') {
+       this.waitPlay = true;
+       Logger.info(TAG, 'avPlayer current playState is not prepared')
+       return;
+     }
+     await this.avPlayer.play();
+     this.waitPlay = false;
+     Logger.info(TAG, 'play success');
+     this.updateIsPlay(true);
+     Logger.info(TAG, `curState is ${this.avPlayer?.state}`);
+   }
+   ```
 7. 执行[pause()](../harmonyos-references/arkts-apis-media-avplayer.md#pause9)接口，暂停播放。
 
-```screen
-public pause() {
-  if (!this.avPlayer) {
-    Logger.info(TAG, 'avPlayer is undefined')
-    return;
-  }
-  this.avPlayer.pause();
-  this.updateIsPlay(false);
-}
-```
-
+   ```typescript
+   public pause() {
+     if (!this.avPlayer) {
+       Logger.info(TAG, 'avPlayer is undefined')
+       return;
+     }
+     this.avPlayer.pause();
+     this.updateIsPlay(false);
+   }
+   ```
 8. 执行[stop()](../harmonyos-references/arkts-apis-media-avplayer.md#stop9)接口，停止播放音频。
 
-```screen
-public async stop() {
-  if (!this.avPlayer) {
-    Logger.error(TAG, 'avPlayer is undefined')
-    return;
-  }
-  await this.avPlayer.stop();
-  await this.avPlayer.reset();
-  Logger.info(TAG, 'avPlayer stop success')
-}
-```
-
+   ```typescript
+   public async stop() {
+     if (!this.avPlayer) {
+       Logger.error(TAG, 'avPlayer is undefined')
+       return;
+     }
+     await this.avPlayer.stop();
+     await this.avPlayer.reset();
+     Logger.info(TAG, 'avPlayer stop success')
+   }
+   ```
 9. 执行[release()](../harmonyos-references/arkts-apis-media-avplayer.md#release9)，销毁播放资源。
 
-```screen
-public release() {
-  if (!this.avPlayer) {
-    Logger.error(TAG, 'avPlayer is undefined')
-    return;
-  }
-  this.avPlayer.release();
-  Logger.error(TAG, 'avPlayer release success');
-}
-```
+   ```typescript
+   public release() {
+     if (!this.avPlayer) {
+       Logger.error(TAG, 'avPlayer is undefined')
+       return;
+     }
+     this.avPlayer.release();
+     Logger.error(TAG, 'avPlayer release success');
+   }
+   ```
 
 ## 跳转播放
 
@@ -232,7 +221,7 @@ public release() {
 
 通过点击或拖动进度条精准跳转到指定时间进行播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/oYF20_ImQSyi_JoUcvlx4w/zh-cn_image_0000002835546931.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=37B12203CD602FA716481DCED4C596DFB676FA8A9A4B1A1E7911ADE5B55A2C04 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/GGt7OVTJQeC0_Znm6DpCZQ/zh-cn_image_0000002838725303.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=868A572711E4D72774A8D1C1E0FF413B50456CFB1651EA40F2E753801E718C1F)
 
 ### 实现原理
 
@@ -242,7 +231,7 @@ public release() {
 
 使用AVPlayer的[seek()](../harmonyos-references/arkts-apis-media-avplayer.md#seek9)接口，跳转到目标时间。
 
-```screen
+```typescript
 public seek(ms: number) {
   if (!this.avPlayer) {
     Logger.info(TAG, 'avPlayer is undefined')
@@ -258,7 +247,7 @@ public seek(ms: number) {
 
 通过界面按钮快捷切换音频播放静音状态，实现一键开启或关闭静音。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/RjIHrsogSKS4pvTQwhLcnA/zh-cn_image_0000002806947302.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC47E7023A994BABFE8D709722B8E203052E561F3B6BE94263BAABAE1F7A60EE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/LwgmrOiSSoagp2hG-ajc6Q/zh-cn_image_0000002838605299.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=6207EC1ED89D299EBFBE1FBE2E9E670E2B68108207BE612823F33967317A46F5)
 
 ### 实现原理
 
@@ -268,7 +257,7 @@ public seek(ms: number) {
 
 调用AVPlayer的[setMediaMuted()](../harmonyos-references/arkts-apis-media-avplayer.md#setmediamuted12)设置静音。
 
-```screen
+```typescript
 public setSilentMode(isSilentMode: boolean) {
   if (!this.avPlayer) {
     Logger.error(TAG, 'avPlayer is undefined')
@@ -285,7 +274,7 @@ public setSilentMode(isSilentMode: boolean) {
 
 点击上一首或下一首或歌单列表中的歌曲进行不同歌曲播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/znfFOFgdTAaW544eVIZbvg/zh-cn_image_0000002835386951.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=C282154130FF54B2F71A938E8F5A5632B4818A3AF753E3016610DCAA5827C806 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Gmhf6tL1RZupbL8ZYeBWxA/zh-cn_image_0000002838725305.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC17D7C4E06EE6AD8050CF7E3F50F6B7C1C29A5C0F82A3801ADC23CD861BAD2E)
 
 ### 实现原理
 
@@ -293,9 +282,9 @@ public setSilentMode(isSilentMode: boolean) {
 
 ### 开发步骤
 
-1. 停止当前播放的歌曲， 用[reset()](../harmonyos-references/arkts-apis-media-avplayer.md#reset9-1)接口重置播放器状态。
+1. 停止当前播放的歌曲，用[reset()](../harmonyos-references/arkts-apis-media-avplayer.md#reset9-1)接口重置播放器状态。
 
-```screen
+```typescript
 public async stop() {
   if (!this.avPlayer) {
     Logger.error(TAG, 'avPlayer is undefined')
@@ -307,21 +296,21 @@ public async stop() {
 }
 ```
 
-2. 给AVPlayer的fd或fdSrc属性赋值为新的歌曲资源。
+1. 给AVPlayer的fd或fdSrc属性赋值为新的歌曲资源。
 
-```screen
-async loadSongAsset(songRawFileDescriptor: resourceManager.RawFileDescriptor) {
-  if (!songRawFileDescriptor) {
-    Logger.error(TAG, `loadSongAsset failed : songRawFileDescriptor get failed`);
-    return;
-  }
-  if (!this.avPlayer) {
-    return;
-  }
-  this.avPlayer.fdSrc = songRawFileDescriptor;
-  Logger.info(TAG, `set avPlayer fdSrc is ${this.avPlayer.fdSrc}, curState is ${this.avPlayer?.state}`);
-}
-```
+   ```typescript
+   async loadSongAssent(songRawFileDescriptor: resourceManager.RawFileDescriptor) {
+     if (!songRawFileDescriptor) {
+       Logger.error(TAG, `loadSongAssent faile : songRawFileDescriptor get failed`);
+       return;
+     }
+     if (!this.avPlayer) {
+       return;
+     }
+     this.avPlayer.fdSrc = songRawFileDescriptor;
+     Logger.info(TAG, `set avPlayer url is ${this.avPlayer.fdSrc}, curState is ${this.avPlayer?.state}`);
+   }
+   ```
 
 ## 倍速设置
 
@@ -329,7 +318,7 @@ async loadSongAsset(songRawFileDescriptor: resourceManager.RawFileDescriptor) {
 
 滑动倍速调节面板调节播放速度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/F4gXF1xGQVaSWBhwduFMxQ/zh-cn_image_0000002835546929.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=5307D6535E52C0E37D127F9A51D86C226926122631F57999D1E99F9D9D57B4F9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/25kWLSeJQvyfHndih-WGBw/zh-cn_image_0000002810605380.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=4737282D3CA4CC149F4FD04758959656E1536DB901D6427F41472E07E936A64B)
 
 ### 实现原理
 
@@ -339,37 +328,36 @@ async loadSongAsset(songRawFileDescriptor: resourceManager.RawFileDescriptor) {
 
 1. 通过调节面板获取速度值，传入[setSpeed()](../harmonyos-references/arkts-apis-media-avplayer.md#setspeed9)接口中。
 
-```screen
-Slider({
-  value: this.speed,
-  min: 0.25,
-  max: 2,
-  step: 0.25,
-  style: SliderStyle.OutSet
-})
-  .layoutWeight(1)
-  .showTips(true, this.speed.toString())
-  .showSteps(true)
-  .onChange((value: number, mode: SliderChangeMode) => {
-    this.speed = value;
-    MediaControlCenter.getInstance().setSpeed(this.speed);
-    console.info('value:' + value + 'mode:' + mode.toString());
-  })
-```
-
+   ```typescript
+   Slider({
+     value: this.speed,
+     min: 0.25,
+     max: 2,
+     step: 0.25,
+     style: SliderStyle.OutSet
+   })
+     .layoutWeight(1)
+     .showTips(true, this.speed.toString())
+     .showSteps(true)
+     .onChange((value: number, mode: SliderChangeMode) => {
+       this.speed = value;
+       MediaControlCenter.getInstance().setSpeed(this.speed);
+       console.info('value:' + value + 'mode:' + mode.toString());
+     })
+   ```
 2. 使用[setSpeed()](../harmonyos-references/arkts-apis-media-avplayer.md#setspeed9)接口设置播放速度。
 
-```screen
-// Set Speed
-public setSpeed(speed: number) {
-  if (!this.avPlayer) {
-    Logger.info(TAG, 'avPlayer is undefined')
-    return;
-  }
-  Logger.info(TAG, `set speed is ${speed}`)
-  this.avPlayer.setSpeed(this.switchSpeed(speed));
-}
-```
+   ```typescript
+   // Set Speed
+   public setSpeed(speed: number) {
+     if (!this.avPlayer) {
+       Logger.info(TAG, 'avPlayer is undefined')
+       return;
+     }
+     Logger.info(TAG, `set speed is ${speed}`)
+     this.avPlayer.setSpeed(this.switchSpeed(speed));
+   }
+   ```
 
 ## 音量设置
 
@@ -377,7 +365,7 @@ public setSpeed(speed: number) {
 
 滑动音量调节面板调节播放音量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/_3eTLnRuQ_iMv_prCq8KJw/zh-cn_image_0000002806947288.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=97556DAD8E80FCAAADDB1C1BB5A604997D02B1A398E7A51840E8AE8976412AC5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/vaIsl55FSJi-LaxL5sgCXA/zh-cn_image_0000002810605382.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=654B5D4C504BD694B40C24F71B876D2B5032E71DD7040A3A04F46712C00E98B6)
 
 ### 实现原理
 
@@ -387,39 +375,38 @@ public setSpeed(speed: number) {
 
 1. 通过调节面板获取音量值，传入[setVolume()](../harmonyos-references/arkts-apis-media-avplayer.md#setvolume9)接口中。
 
-```screen
-Slider({
-  value: this.volume,
-  min: 0,
-  max: 100,
-  step: 1,
-  style: SliderStyle.OutSet
-})
-  .showTips(false)
-  .layoutWeight(1)
-  .onChange((value: number, mode: SliderChangeMode) => {
-    this.volume = value;
-    if (this.volume === 0) {
-      this.isSilentMode = true
-    } else {
-      this.isSilentMode = false;
-    }
-  })
-```
-
+   ```typescript
+   Slider({
+     value: this.volume,
+     min: 0,
+     max: 100,
+     step: 1,
+     style: SliderStyle.OutSet
+   })
+     .showTips(false)
+     .layoutWeight(1)
+     .onChange((value: number, mode: SliderChangeMode) => {
+       this.volume = value;
+       if (this.volume === 0) {
+         this.isSilentMode = true
+       } else {
+         this.isSilentMode = false;
+       }
+     })
+   ```
 2. 使用[setVolume()](../harmonyos-references/arkts-apis-media-avplayer.md#setvolume9)设置播放音量。
 
-```screen
-// Set Volume
-public setVolume(volume: number) {
-  if (!this.avPlayer) {
-    Logger.info(TAG, 'avPlayer is undefined')
-    return;
-  }
-  Logger.info(TAG, `set volume is ${volume}`)
-  this.avPlayer.setVolume(volume / 100);
-}
-```
+   ```typescript
+   // Set Volume
+   public setVolume(volume: number) {
+     if (!this.avPlayer) {
+       Logger.info(TAG, 'avPlayer is undefined')
+       return;
+     }
+     Logger.info(TAG, `set volume is ${volume}`)
+     this.avPlayer.setVolume(volume / 100);
+   }
+   ```
 
 ## 常见问题
 
@@ -442,39 +429,38 @@ AVPlayer的当前状态不支持此操作，调用接口前检查下当前AVPlay
 **解决方案**
 
 1. 先了解在AVPlayer的不同播放状态下，可以执行哪些接口。熟悉AVPlayer的播放状态和不同接口间的关系，可以参考[使用AVPlayer播放视频(ArkTS)](../harmonyos-guides/video-playback.md)一节中的播放状态变化示意图。
-
 2. 保证在正确的播放状态下，执行对应的接口。建议开发者务必注册[on('stateChange')](../harmonyos-references/arkts-apis-media-avplayer.md#onstatechange9)状态监听，当监听到AVPlayer的播放状态到达目标状态时，执行对应的接口。在[on('stateChange')](../harmonyos-references/arkts-apis-media-avplayer.md#onstatechange9)中监听到AVPlayer处于initialized状态时，再执行[prepare()](../harmonyos-references/arkts-apis-media-avplayer.md#prepare9)接口，监听到AVPlayer处于prepared状态时，再执行[play()](../harmonyos-references/arkts-apis-media-avplayer.md#play9)接口。
 
-```screen
-// Watch state
-private stateChangeCallback() {
-  if (!this.avPlayer) {
-    Logger.error(TAG, `stateChangeCallback , avPlayer is undefined`);
-    return;
-  }
-  this.avPlayer.on('stateChange', async (state: media.AVPlayerState, reason: media.StateChangeReason) => {
-    this.currentState = state;
-    switch (state) {
-      case 'idle':
-        Logger.info(TAG, `state idle called , reason is ${reason}`);
-        break;
-      case 'initialized':
-        Logger.info(TAG, `state initialized called , reason is ${reason}`);
-        this.setAudioRendererInfo();
-        this.prepare();
-        break;
-      case 'prepared':
-        Logger.info(TAG, `state prepared called , reason is ${reason}`);
-        if (this.waitPlay) {
-          this.play();
-        }
-        break;
-      // ...
-    }
-  });
-  Logger.info(TAG, `set stateChangeCallback success`);
-}
-```
+   ```typescript
+   // Watch state
+   private stateChangeCallback() {
+     if (!this.avPlayer) {
+       Logger.error(TAG, `stateChangeCallback , avPlayer is undefined`);
+       return;
+     }
+     this.avPlayer.on('stateChange', async (state: media.AVPlayerState, reason: media.StateChangeReason) => {
+       this.currentState = state;
+       switch (state) {
+         case 'idle':
+           Logger.info(TAG, `state idle called , resson is ${reason}`);
+           break;
+         case 'initialized':
+           Logger.info(TAG, `state initialized called , resson is ${reason}`);
+           this.setAudioRendererInfo();
+           this.prepare();
+           break;
+         case 'prepared':
+           Logger.info(TAG, `state prepared called , resson is ${reason}`);
+           if (this.waitPlay) {
+             this.play();
+           }
+           break;
+         // ...
+       }
+     });
+     Logger.info(TAG, `set stateChangeCallback success`);
+   }
+   ```
 
 ## 示例代码
 

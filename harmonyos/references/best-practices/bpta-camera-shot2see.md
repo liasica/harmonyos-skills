@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-camera-sho
 title: 相机分段式拍照性能优化
 breadcrumb: 最佳实践 > 媒体 > 相机 > 相机分段式拍照性能优化
 category: best-practices
-scraped_at: 2026-12-16T17:15:17+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:f63f1dfde7af0ecfff3ba6c4df5bce21f17c2c1ab5616bea6a9c470c9bc10928
+scraped_at: 2026-12-19T07:35:25+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:a38db667d83aade065bae4669e89f6a9315bd75fe1732538b1d9780522875e27
 ---
 
 ## 概述
@@ -13,23 +13,23 @@ content_hash: sha256:f63f1dfde7af0ecfff3ba6c4df5bce21f17c2c1ab5616bea6a9c470c9bc
 相机拍照性能依赖算法处理的速度，而处理效果依赖算法的复杂度，算法复杂度越高的情况下会导致处理时间越长。目前系统相机开发有两种相机拍照方案，分别是相机[分段式拍照(ArkTS)](../harmonyos-guides/camera-deferred-capture.md)和相机单段式[拍照(ArkTS)](../harmonyos-guides/camera-shooting.md)：
 
 * **分段式拍照**是系统相机开发的重要功能之一，即相机拍照可输出低质量图用作缩略图，提升用户感知拍照速度，同时使用高质量图保证最后的成图质量达到系统相机的水平，既满足了图像处理算法的需求，又不会阻塞前台的拍照速度，构筑相机性能竞争力，提升了用户的体验。
-
 * **单段式拍照**是指在拍照过程中通过多帧融合以及多个底层算法处理之后返回一张高质量图片，这样导致Shot2See（用户点击拍照控件到在缩略图显示区域显示缩略图的过程）完成时延比较长。
 
 分段式与单段式拍照的全质量图输出质量一致，但输出低质量图场景下单段式更优。如果开发者不需要获取全质量图并且也不考虑Shot2See的完成时延，建议使用单段式拍照，否则的话，建议使用分段式拍照。本篇文章主要以相机Shot2See场景为例，来展示分段式拍照Shot2See的完成时延要低于单段式拍照。
 
-**图1** **分段式拍照流程示意图**  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/UiMzbMypQais7LvQ-HUSQQ/zh-cn_image_0000002835546489.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=71EAE2FDC5F7D9310FEAB53643A474B27845400BDDEC5748B3000AC946EBA9F1 "单击放大")
+**图1** **分段式拍照流程示意图**
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Gg_8HBLfSoW3ke0t84KJnA/zh-cn_image_0000002810445436.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=D644808D0DA3B9EDC6E39FA230D65566EEE82AA8EB4577A7136438ABB8CD1157)
 
 ## 效果展示
 
 **图2** **单段式拍照效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/pPZKYN_wSbeqAGWgxM433Q/zh-cn_image_0000002807106778.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEA051CD538AB8CDFAFEB37A5EA2C7DBB65765B70225E1667AABE1A1527BBD2D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/KLge2m5cRsWsHHq7dThlXQ/zh-cn_image_0000002838605333.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=3531BF9251A0F51DF94081B70AAD3D1B44E5EFA141E2C233DE7BFA85814E686E)
 
 **图3** **分段式拍照效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/e03sZOFnT_CeWCAZoGBi9A/zh-cn_image_0000002835386519.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=46FC5EE0E729901470CA4973347BB652826A4B60A5C5E1267695B9F1BF5A9662 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/uYy1bZXvQCiqoSmzlXgHCg/zh-cn_image_0000002838725339.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=575825522EDD44E6B787856C4E6C08075585336D8E8D065B47483BCFCC115FE0)
 
 从上述效果图中可以看出，分段式拍照从用户点击拍照控件到在缩略图显示区域显示缩略图的耗时比单段式拍照要短。
 
@@ -41,14 +41,15 @@ content_hash: sha256:f63f1dfde7af0ecfff3ba6c4df5bce21f17c2c1ab5616bea6a9c470c9bc
 
 **图4** **单段式拍照性能数据图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/GcwEG6D0RCmIJvSxFXTB4w/zh-cn_image_0000002835386517.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6C84F191943534072F0ABAD5C5A64A09EC809856A1852262B1DA42E4B96E1DA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/cj0EkO6LT669Fo3qyXD1hA/zh-cn_image_0000002810605416.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C4438D3CA66F5901A0856473D32951C78290CD090A24EEC1E94A23F6C2C22C5)
 
-**图5** **分段式拍照耗时数据****图**  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/f8tSSBiaSRmts2L5t3AcLQ/zh-cn_image_0000002835546491.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5B660705C0B1BA338DC385E59CD77B8C18A02AF9CA19FD8BE70D7D6C4B795DF "单击放大")
+**图5** **分段式拍照耗时数据图**
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/KlbEpGiBT2GwlbJwYwq2yA/zh-cn_image_0000002810445438.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAE3AF8FAD007420CEF14132B6931F72932ACBFBA3CF28E356B489FCF778D2AE)
 
 **性能对比分析表**
 
-| **拍照实现方式** | **耗时（局限不同设备和场景，数据仅供参考）** |
+| **拍照实现方式** | **耗时(局限不同设备和场景，数据仅供参考)** |
 | --- | --- |
 | 单段式拍照 | 1900ms |
 | 分段式拍照 | 672.7ms |
@@ -194,6 +195,7 @@ async initCamera(surfaceId: string, cameraDeviceIndex: number): Promise<void> {
 
 ```typescript
 /**
+/**
  * Creates a photoOutPut output object
  */
 createPhotoOutputFn(cameraManager: camera.CameraManager,
@@ -234,7 +236,7 @@ async takePicture(): Promise<void> {
 }
 ```
 
-5.设置拍照photoAvailable()回调接口来获取Photo对象，点击拍照按钮，触发此回调接口，调用getComponent()方法根据图像的组件类型从图像中获取组件缓存ArrayBuffer，使用createImageSource()方法来创建图片源实例，最后通过createPixelMap()方法获取PixelMap对象。注意:如果已经注册了[on('photoAssetAvailable')](../harmonyos-references/arkts-apis-camera-photooutput.md#onphotoassetavailable12)回调接口，并且在Session开始之后又注册了on('photoAvailable')回调接口，会导致流被重启。不建议开发者同时注册这两个接口。
+5.设置拍照on('photoAvailable')回调接口来获取Photo对象，点击拍照按钮，触发此回调接口，调用getComponent()方法根据图像的组件类型从图像中获取组件缓存ArrayBuffer，使用createImageSource()方法来创建图片源实例，最后通过createPixelMap()方法获取PixelMap对象。注意:如果已经注册了[on('photoAssetAvailable')](../harmonyos-references/arkts-apis-camera-photooutput.md#onphotoassetavailable12)回调接口，并且在Session开始之后又注册了on('photoAvailable')回调接口，会导致流被重启。不建议开发者同时注册这个两个回调接口。
 
 ```typescript
 photoOutput.on('photoAvailable', (err: BusinessError, photo: camera.Photo) => {
@@ -303,7 +305,7 @@ photoOutput.on('photoAssetAvailable', (err: BusinessError, photoAsset: photoAcce
 
 6.进入预览界面通过GlobalContext.get().getT<image.PixelMap>('imageInfo')方法获取PhotoAsset信息，执行requestImage()方法中的photoAccessHelper.MediaAssetManager.requestImageData()方法根据不同的策略模式，请求图片资源数据，这里的请求策略为均衡模式BALANCE\_MODE， 最后分段式子服务会根据系统压力以及定制化场景进行调度，将后处理好的原图回传给媒体库来替换低质量图。具体代码如下所示：
 
-```screen
+```typescript
 photoBufferCallback: (arrayBuffer: ArrayBuffer) => void = (arrayBuffer: ArrayBuffer) => {
   Logger.info(TAG, 'photoBufferCallback is called');
   let imageSource = image.createImageSource(arrayBuffer);

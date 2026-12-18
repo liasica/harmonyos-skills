@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/screentimegua
 title: 启动策略
 breadcrumb: 指南 > 应用服务 > Screen Time Guard Kit（屏幕时间守护服务） > 守护策略管理 > 启动策略
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:22+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:049ea92fd303e7dea21bd820c8745b11045dc881fc001ecbd93ab9eb824303ac
+scraped_at: 2026-12-19T07:28:51+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:fb028b90c6cafc92fdf317e851ec2f5d3eae16adfcae323d70e53b6bfb8cd23e
 ---
 
 ## 场景介绍
@@ -16,11 +16,11 @@ content_hash: sha256:049ea92fd303e7dea21bd820c8745b11045dc881fc001ecbd93ab9eb824
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/e1shqk_rSwCY0Gg_DTNhcA/zh-cn_image_0000002834466383.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B0ECC1B4D920713188F76134CE25342A0C7DF3C0D9EB442142BCA4B0A91D942)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/aAS0K9OETKexVuKBQpQI5w/zh-cn_image_0000002810525164.png?HW-CC-KV=V1&HW-CC-Date=20261218T232851Z&HW-CC-Expire=31536000000&HW-CC-Sign=B88249B384F71CE4002CF7ECC50C5F1A3D76BC6F6FF12EFBA900BEF380E32B00)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/jE13d_1HRzqjTNGqzmU5Rw/zh-cn_image_0000002806146630.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE8C2482F8F3C2CC4A920C8E207A9DD6C7BB7BAD1A11890525993D5E6CCE3189)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/onW3f4KfS9GL8lLR_JXgJg/zh-cn_image_0000002838485097.png?HW-CC-KV=V1&HW-CC-Date=20261218T232851Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D295C85DE0EC9C35E8A9DEEC4DFF0A5C97E070BD3CC2E1D776426D6CE58C045)
 
 流程说明：
 
@@ -30,7 +30,7 @@ content_hash: sha256:049ea92fd303e7dea21bd820c8745b11045dc881fc001ecbd93ab9eb824
 4. 若策略不存在，则抛出相应错误码；若存在，则查询该策略是否正在执行。
 5. 若查询的策略正在执行，则抛出相应的错误码；若不在执行，则查询接口参数是否传入启动时间。
 6. 若参数传入了启动时间，则在该时间启动管控策略；若参数没有传入启动时间，立即启动管控策略，并记录启动状态。
-7. 策略启动后，系统时间被设置为不可修改，若管控发起应用在[请求用户授权](screentimeguard-request-user-auth.md#接口说明)时没有设置应用配置信息或应用配置为不可卸载，会被设置为不可卸载。
+7. 策略启动后，系统时间被设置为不可修改。若管控发起应用在[请求用户授权](screentimeguard-request-user-auth.md#接口说明)时未设置应用配置信息或应用配置为不可卸载，则该应用将被设置为不可卸载。
 8. 当到了管控生效的时间，管控开始生效，拉起extension进程，执行TimeGuardExtensionAbility的onStart回调。
 
 ## 接口说明

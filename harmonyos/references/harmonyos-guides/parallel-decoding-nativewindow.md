@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/parallel-deco
 title: 创建视频解码器和NativeWindow初始化并行
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > AVCodec Kit常见问题 > 创建视频解码器和NativeWindow初始化并行
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:55+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:892ceb292c8df2cbcae6c4d09f522033cd04b91409abe0b60085a085873360e6
+scraped_at: 2026-12-19T07:28:11+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:23158168335f2db21e4a28823b26bd339c53be3b992b210adc571ca6f849c8ea
 ---
 
 ## 场景介绍
@@ -65,30 +65,30 @@ target_link_libraries(sample PUBLIC libnative_media_vdec.so)
    ```
 4. 注册NativeImage的回调函数。
 
-   注册OH\_NativeImage的监听者OH\_OnFrameAvailableListener，包括：
+   注册OH\_NativeImage的监听者[OH\_OnFrameAvailableListener](../harmonyos-references/capi-oh-nativeimage-oh-onframeavailablelistener.md)，包括：
 
-   * context 用户自定义的上下文信息；
-   * onFrameAvailable 有buffer可获取触发时的回调函数。
+   * context：用户自定义的上下文信息。
+   * onFrameAvailable：有buffer可获取触发时的回调函数。
 
    ```
    // onFrameAvailable实现。
-   static void onFrameAvailable()
+   static void OnFrameAvailable(void *context)
    {
-     OHNativeWindowBuffer *buffer = nullptr;
-     int fenceFd;
-     // 通过消费端的OH_NativeImage获取一个OHNativeWindowBuffer。
-     OH_NativeImage_AcquireNativeWindowBuffer(image, &buffer, &fenceFd);
-     // 通过OH_NativeImage实例将OHNativeWindowBuffer归还到buffer队列中。
-     OH_NativeImage_ReleaseNativeWindowBuffer(image, buffer, fenceFd);
-   }
-
-   static void context()
-   {
-     // 开发者自定义的上下文信息。
+       OH_NativeImage *image = static_cast<OH_NativeImage *>(context);
+       OHNativeWindowBuffer *buffer = nullptr;
+       int fenceFd = -1;
+       int32_t ret = OH_NativeImage_AcquireNativeWindowBuffer(image, &buffer, &fenceFd);
+       if (ret != AV_ERR_OK) {
+           return;
+       }
+       ret = OH_NativeImage_ReleaseNativeWindowBuffer(image, buffer, fenceFd);
+       if (ret != AV_ERR_OK) {
+           // 异常处理。
+       }
    }
 
    // 设置回调监听者。
-   OH_OnFrameAvailableListener listener = {&onFrameAvailable, &context};
+   OH_OnFrameAvailableListener listener = {image, OnFrameAvailable};
    // 设置帧可用回调。
    ret = OH_NativeImage_SetOnFrameAvailableListener(image, listener);
    if (ret != AV_ERR_OK) {
@@ -119,14 +119,14 @@ target_link_libraries(sample PUBLIC libnative_media_vdec.so)
 7. 启动解码器。
 
    具体开发指导请参考[视频解码Surface模式](video-decoding.md#surface模式)“步骤-8：调用OH\_VideoDecoder\_Start()启动解码器”。
-8. 设置surface。
+8. 切换为业务实际surface。
 
    在应用业务真正的surface消费端创建成功后，可以调用OH\_VideoDecoder\_SetSurface接口，将解码输出重定向到新的surface上。
 
    本例中的nativeWindow，有两种方式获取：
 
-   1. 如果解码后直接显示，则从XComponent组件获取，获取方式请参考 [XComponent](../harmonyos-references/ts-basic-components-xcomponent.md)；
-   2. 如果解码后接OpenGL后处理，则从NativeImage获取，获取方式请参考 [NativeImage](native-image-guidelines.md)。
+   1. 如果解码后直接显示，则从XComponent组件获取，获取方式请参考[XComponent](../harmonyos-references/ts-basic-components-xcomponent.md)；
+   2. 如果解码后接OpenGL后处理，则从NativeImage获取，获取方式请参考[NativeImage](native-image-guidelines.md)。
 
    ```
    ret = OH_VideoDecoder_SetSurface(videoDec, nativeWindow);

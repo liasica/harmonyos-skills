@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-skill
 title: 功能一步达场景方案
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 技能调用方案 > 接入方案 > 功能一步达场景方案
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:49:21+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:ca0a5a2458029422e10cfd369b8028ee23652c824c90b1ebafe0496c6bc5c622
+scraped_at: 2026-12-19T07:29:00+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:37ccbbec8579ba4f1c379b64da1b8bf51428c41a1746bac43e0f1edc9ddb1449
 ---
 
 ## 方案概述
@@ -114,7 +114,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
         break;
     }
     const data: insightIntent.ExecuteResult = {
-      code: -1,
+      code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
       result: {
         message: 'unknown intent'
       }
@@ -132,7 +132,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
     return new Promise((resolve, reject) => {
       if (typeof param?.pageId !== 'string') {
         const data: insightIntent.ExecuteResult = {
-          code: -1,
+          code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
           result: {
             message: 'pageId type error'
           }
@@ -143,7 +143,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
       pageLoader.loadContent('pages/' + pageId)
         .then(() => {
           const data: insightIntent.ExecuteResult = {
-            code: 0,
+            code: 0, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
             result: {
               message: 'Intent execute success'
             }
@@ -153,7 +153,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
         .catch((err: BusinessError) => {
           console.error(`Intent execute failed, Code: ${err?.code}, message: ${err?.message}`);
           const data: insightIntent.ExecuteResult = {
-            code: -2,
+            code: -2, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
             result: {
               message: 'Intent execute failed'
             }

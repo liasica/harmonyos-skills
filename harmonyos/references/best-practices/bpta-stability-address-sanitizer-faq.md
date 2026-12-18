@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 适配常见问题
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 地址越界类问题检测 > 适配常见问题
 category: best-practices
-scraped_at: 2026-12-16T17:15:25+08:00
+scraped_at: 2026-12-19T07:35:37+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:f84b75ed318d48c7d52e51ae6ae638c1104693cd2bb10726bfdbe45311e1446f
+content_hash: sha256:1b0ec92b15bad8e68690a137c8ba098de83ab7f1c16a2ed6208235c97aaa2a2d
 ---
 
 ## HWASan napi int64转换时存在精度丢失
@@ -35,7 +35,7 @@ Thread: T0 0x005a00002000 stack: [0x007ed30ba000,0x007ed38b9000) sz: 8384512 tls
 
 开启HWASan后，使用BinXO对无源码C/C++动态库进行插桩时，编译日志中可能出现BinXO相关告警，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/JP6ONSq0TEWN5FMA4GjNpA/zh-cn_image_0000002835942977.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=69B03D80E5B25A680F470A490227450F7ED99F0EDAC1E2BD01A993ACE25032F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/GhyBLDoTSsWVhuaDvrTevQ/zh-cn_image_0000002810391878.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A711385E128EF394400CC72C3BCB0E9E458F2494A9B8C866BF872B730A45131)
 
 此类告警不会直接阻塞编译。对于无法完成插桩的动态库，工具会自动跳过该文件，不影响其他符合条件的动态库继续插桩。具体告警说明如下：
 
@@ -68,11 +68,11 @@ llvm-readelf -SW libxxx.so | findstr debug
 
 有输出：带debug段，以libtest.so为例，命令输出如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/EnMZ6zCYQ-uvS-JATO9agQ/zh-cn_image_0000002807502984.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=B799124C9CF404BDA8E93247D714B6719014C2DEE9DD787C4B42DA0BA9D240B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/tNApWDwSTYOFpHTHBXj2RQ/zh-cn_image_0000002810391880.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3CF60708CCF1F63965305684C43B7F85D7C71821DDA8376CDBB8B157864828C)
 
 无输出：不带debug段，以libtest.so为例，命令无输出，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/LgIYexW7R6CuBw9ROo1oCQ/zh-cn_image_0000002807782976.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=35FA4955996FACB52986076B44C06FBFFEF514B107DE5747ABADB28B6BC9A1AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/ML4m1vgPQn2dDWnQSMJgnA/zh-cn_image_0000002810551886.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DEC2CFB4ADF153503B0DADD1E49A419B89BE09E146EFD3856206961B0677502)
 
 **带debug段**：用llvm-strip清除debug段。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-communica
 title: 多设备即时通讯界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备即时通讯界面
 category: best-practices
-scraped_at: 2026-12-16T17:15:19+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:eb85e26d8843f7378c98ba4d228f09ff87813b225039ff171516cc52800e8515
+scraped_at: 2026-12-19T07:35:28+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:a6af23c3fd79a7db95ce6c9f3749dc8cb9ba1024f138232fffa9cd12a584a2fb
 ---
 
 ## 概述
@@ -22,15 +22,15 @@ content_hash: sha256:eb85e26d8843f7378c98ba4d228f09ff87813b225039ff171516cc52800
 
 下文将从UX设计、工程管理、页面开发三个角度，介绍即时通讯应用在多设备开发中的最佳实践。
 
-* [UX设计](multi-communication-app.md#section18771832172516)：介绍即时通讯应用的交互逻辑和通用设计要点，对于类似的设计要点，开发者可以直接参考。
-* [工程管理](multi-communication-app.md#section73711812196)：推荐“一多”项目采用分层架构，明确各层逻辑。同时，介绍即时通讯应用适用的三层架构配置。
-* [移动端页面](multi-communication-app.md#section202931220101020)和[电脑端页面](multi-communication-app.md#section5748352172710)：遵循实际应用开发流程，以页面为基本单元，逐项讲解各页面在窗口适配、页面开发的设计思路与实现方法。
+* [UX设计](multi-communication-app.md#ux设计)：介绍即时通讯应用的交互逻辑和通用设计要点，对于类似的设计要点，开发者可以直接参考。
+* [工程管理](multi-communication-app.md#工程管理)：推荐“一多”项目采用分层架构，明确各层逻辑。同时，介绍即时通讯应用适用的三层架构配置。
+* [移动端页面](multi-communication-app.md#移动端页面)和[电脑端页面](multi-communication-app.md#电脑端页面)：遵循实际应用开发流程，以页面为基本单元，逐项讲解各页面在窗口适配、页面开发的设计思路与实现方法。
 
 ## UX设计
 
 即时通讯应用的UX设计可参考社交通讯类多设备响应式设计指南的[社交通讯类](../design-guides/responsive-design-examples2-0000001793536901.md)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/YU5UNWzmSA25TiBCkuuVnw/zh-cn_image_0000002835547535.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BAAF72BCDB82A8DF31BA1876C95E8E45262EF67473377D5F319D8F0AA76485F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/FYJ-YLYCRM6wmwyBxNucqQ/zh-cn_image_0000002838771665.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=328AF2B79555B11FEEF4D643754EB0F91D29E40BF0D8DF04D7D3B3CA6D2AD491)
 
 ## 工程管理
 
@@ -52,7 +52,7 @@ content_hash: sha256:eb85e26d8843f7378c98ba4d228f09ff87813b225039ff171516cc52800
 
 ```screen
 ├──common
-│  └──commonmultidevicecommunication                                     
+│  └──commonmultidevicecommunication
 │     └──src/main
 │        ├──ets
 │        │  ├──constants                      // 公共常量定义
@@ -60,7 +60,7 @@ content_hash: sha256:eb85e26d8843f7378c98ba4d228f09ff87813b225039ff171516cc52800
 │        │  ├──utils                          // 工具类
 │        │  └──view                           // feature公共业务组件
 │        └──resources                         // 公共资源
-├──features                                   
+├──features
 │  ├──commonui                                // products公共业务组件模块
 │  │  └──src/main
 │  │     ├──ets
@@ -87,7 +87,7 @@ content_hash: sha256:eb85e26d8843f7378c98ba4d228f09ff87813b225039ff171516cc52800
 │        │  ├──view                           // 个人主页模块组件
 │        │  └──viewmodel                      // 个人主页模块视图模型
 │        └──resources                         // 个人主页模块资源
-└──products                                    
+└──products
   ├──default                                  // 手机/平板设备
   │  └──src/main
   │     ├──ets
@@ -112,13 +112,13 @@ content_hash: sha256:eb85e26d8843f7378c98ba4d228f09ff87813b225039ff171516cc52800
 
 * 窗口模式
 
-  适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](bpta-multi-device-window-mode.md)。其中，分屏模式与悬浮窗通常无特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](bpta-multi-device-responsive-layout.md#section175001836203617)，即可自动适配全屏、分屏、悬浮窗、自由窗口模式下的布局。
+  适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](bpta-multi-device-window-mode.md)。其中，分屏模式与悬浮窗通常无特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](bpta-multi-device-responsive-layout.md#通过断点刷新ui)，即可自动适配全屏、分屏、悬浮窗、自由窗口模式下的布局。
 * 窗口方向
 
-  可以通过[setPreferredOrientation](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9)设置窗口方向显示类型。窗口方向包含四种类型，分别是竖屏、横屏、反向竖屏和反向横屏。相关内容可参考[窗口方向](bpta-multi-device-window-direction.md)。在即时通讯应用中，通过module.json5配置文件，建议设置为FOLLOW\_DESKTOP。
+  可以通过[setPreferredOrientation()](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9)设置窗口方向显示类型。窗口方向包含四种类型，分别是竖屏、横屏、反向竖屏和反向横屏。相关内容可参考[窗口方向](bpta-multi-device-window-direction.md)。在即时通讯应用中，通过module.json5配置文件，建议设置为FOLLOW\_DESKTOP。
 * 窗口沉浸式
 
-  根据UX设计，需要实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）下的沉浸式效果，可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)。推荐开发者使用组件级的沉浸方案[实现沉浸效果](bpta-multi-device-window-immersive.md#section180431120426)，同时需要进行动态安全区避让，确保沉浸式显示效果。自由窗口模式下使用[setWindowDecorVisible](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)设置隐藏标题栏，仅保留右上角三键。此时，应用页面拓展至标题栏区域，实现沉浸式显示效果。
+  根据UX设计，需要实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）下的沉浸式效果，可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)。推荐开发者使用组件级的沉浸方案[实现沉浸式效果](bpta-multi-device-window-immersive.md#实现沉浸式效果)，同时需要进行动态安全区避让，确保沉浸式显示效果。自由窗口模式下使用[setWindowDecorVisible()](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)设置隐藏标题栏，仅保留右上角三键。此时，应用页面拓展至标题栏区域，实现沉浸式显示效果。
 
 ### 消息页
 
@@ -134,9 +134,9 @@ content_hash: sha256:eb85e26d8843f7378c98ba4d228f09ff87813b225039ff171516cc52800
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 顶部标题栏 | 使用响应式组件[HdsNavDestination (导航子页面容器)](../harmonyos-references/ui-design-hdsnavdestination.md)设置[titleBar](../harmonyos-references/ui-design-hdsnavigation.md#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。 |
+| 1 | 顶部标题栏 | 使用响应式组件[HdsNavDestination（导航子页面容器）](../harmonyos-references/ui-design-hdsnavdestination.md)设置[titleBar](../harmonyos-references/ui-design-hdsnavigation.md#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。 |
 | 2 | 消息列表 | 使用响应式组件[List](../harmonyos-references/ts-container-list.md)实现。通过[响应式环境变量](../harmonyos-references/responsive-env-system-property.md)监听窗口尺寸布局断点（[WindowSizeLayoutBreakpointInfo](../harmonyos-references/js-apis-arkui-observer.md#windowsizelayoutbreakpointinfo22)）变化，动态调整列表边距。 |
-| 3 | 底部导航栏 | 使用响应式组件[HdsTabs (底部页签)](../harmonyos-references/ui-design-hdstabs.md)实现。通过[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性设置页签悬浮样式。 |
+| 3 | 底部导航栏 | 使用响应式组件[HdsTabs（底部页签）](../harmonyos-references/ui-design-hdstabs.md)实现。通过[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性设置页签悬浮样式。 |
 | 4 | 消息详情 | 使用响应式组件[Scroll](../harmonyos-references/ts-container-scroll.md)实现。通过设置[layoutWeight](../harmonyos-references/ts-universal-attributes-size.md#layoutweight)属性，当设备高度小于内容高度时，可滑动查看消息信息。 |
 | 5 | 消息输入区域 | 使用沿水平方向布局容器组件[Row](../harmonyos-references/ts-container-row.md)嵌套媒体组件[image](../doccenter-atomic-service/components-image.md)实现。通过设置[layoutWeight](../harmonyos-references/ts-universal-attributes-size.md#layoutweight)属性，消息输入框在不同断点下自适应拉伸。 |
 
@@ -154,10 +154,10 @@ content_hash: sha256:eb85e26d8843f7378c98ba4d228f09ff87813b225039ff171516cc52800
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 顶部标题栏 | 使用响应式组件[HdsNavDestination (导航子页面容器)](../harmonyos-references/ui-design-hdsnavdestination.md)设置[titleBar](../harmonyos-references/ui-design-hdsnavigation.md#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。 |
+| 1 | 顶部标题栏 | 使用响应式组件[HdsNavDestination（导航子页面容器）](../harmonyos-references/ui-design-hdsnavdestination.md)设置[titleBar](../harmonyos-references/ui-design-hdsnavigation.md#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。 |
 | 2 | 搜索栏 | 使用沿水平方向布局容器组件[Row](../harmonyos-references/ts-container-row.md)实现。通过设置[layoutWeight](../harmonyos-references/ts-universal-attributes-size.md#layoutweight)属性，搜索框在不同断点下自适应拉伸。通过监听断点变化，实现响应式排列。 |
 | 3 | 通讯录列表 | 使用堆叠容器[Stack](../harmonyos-references/ts-container-stack.md)嵌套响应式组件[List](../harmonyos-references/ts-container-list.md)和[AlphabetIndexer](../harmonyos-references/ts-container-alphabet-indexer.md)实现。通过监听断点变化，动态调整列表边距。 |
-| 4 | 底部导航栏 | 使用响应式组件[HdsTabs (底部页签)](../harmonyos-references/ui-design-hdstabs.md)实现。通过[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性设置页签悬浮样式。 |
+| 4 | 底部导航栏 | 使用响应式组件[HdsTabs（底部页签）](../harmonyos-references/ui-design-hdstabs.md)实现。通过[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性设置页签悬浮样式。 |
 | 5 | 联系人主页 | 使用响应式组件[Scroll](../harmonyos-references/ts-container-scroll.md)嵌套网格容器[Grid](../harmonyos-references/ts-container-grid.md)实现。通过Grid的[aspectRatio](../harmonyos-references/ts-universal-attributes-layout-constraints.md#aspectratio)约束和设置image组件[objectFit](../harmonyos-references/ts-basic-components-image.md#objectfit)，使得Grid保持3列并横向自适应一屏。 |
 
 ### 朋友圈页
@@ -176,7 +176,7 @@ content_hash: sha256:eb85e26d8843f7378c98ba4d228f09ff87813b225039ff171516cc52800
 | --- | --- | --- |
 | 1 | 顶部标题栏 | 使用响应式组件[HdsNavDestination](../harmonyos-references/ui-design-hdsnavdestination.md)设置[titleBar](../harmonyos-references/ui-design-hdsnavigation.md#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。 |
 | 2 | 朋友圈列表 | 使用响应式组件[List](../harmonyos-references/ts-container-list.md)嵌套网格容器[Grid](../harmonyos-references/ts-container-grid.md)实现。通过Grid的[aspectRatio](../harmonyos-references/ts-universal-attributes-layout-constraints.md#aspectratio)约束和设置image组件[objectFit](../harmonyos-references/ts-basic-components-image.md#objectfit)，使得Grid保持3列并横向自适应一屏。 |
-| 3 | 底部导航栏 | 使用响应式组件[HdsTabs (底部页签)](../harmonyos-references/ui-design-hdstabs.md)实现。通过[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性设置页签悬浮样式。 |
+| 3 | 底部导航栏 | 使用响应式组件[HdsTabs（底部页签）](../harmonyos-references/ui-design-hdstabs.md)实现。通过[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性设置页签悬浮样式。 |
 
 ## 电脑端页面
 
@@ -186,7 +186,7 @@ content_hash: sha256:eb85e26d8843f7378c98ba4d228f09ff87813b225039ff171516cc52800
 
 即时通讯应用消息页主要用于展示消息列表、消息详情，满足用户聊天需求。根据功能设计，将消息页相关内容划分为5个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/mrHCdjPkTaSVPrEkQ4KY-g/zh-cn_image_0000002835387567.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2FE33C0FEE7F6737DF1CE9B6F71B959FEF52036F3B87F74979E564E6DA1667B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/rwzqNSKqTsmUtnPmLAmLGg/zh-cn_image_0000002810651730.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FC2CF4AB7E76DE77CE42463A26A271EC472A2A9FA1565AC96AF95BD0DF2B90B)
 
 **界面开发**
 
@@ -194,17 +194,17 @@ content_hash: sha256:eb85e26d8843f7378c98ba4d228f09ff87813b225039ff171516cc52800
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 顶部标题栏 | 复用移动端设备布局方案，同移动端[消息页](multi-communication-app.md#section6120145294418)对应区域的布局实现方案一致。 |
-| 2 | 消息列表 |
-| 3 | 消息详情 |
-| 4 | 消息输入区域 |
-| 5 | PC设备左侧导航栏 | 使用侧边栏容器[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)实现。通过设置[showSidebar](../harmonyos-references/ts-container-sidebarcontainer.md#showsidebar)属性，确保侧边栏固定显示。 |
+| 1 | 顶部标题栏 | 复用移动端设备布局方案，同移动端[消息页](multi-communication-app.md#消息页)对应区域的布局实现方案一致。 |
+| 2 | 消息列表 | 复用移动端设备布局方案，同移动端[消息页](multi-communication-app.md#消息页)对应区域的布局实现方案一致。 |
+| 3 | 消息详情 | 复用移动端设备布局方案，同移动端[消息页](multi-communication-app.md#消息页)对应区域的布局实现方案一致。 |
+| 4 | 消息输入区域 | 复用移动端设备布局方案，同移动端[消息页](multi-communication-app.md#消息页)对应区域的布局实现方案一致。 |
+| 5 | 电脑设备左侧导航栏 | 使用侧边栏容器[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)实现。通过设置[showSidebar](../harmonyos-references/ts-container-sidebarcontainer.md#showsidebar)属性，确保侧边栏固定显示。 |
 
 ### 通讯录页
 
 即时通讯应用通讯录页主要用于展示通讯录列表、联系人主页，满足查看联系人需求。根据功能设计，将通讯录页相关内容划分为5个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/SXV2tfuoRv2BxTNcGN4ALw/zh-cn_image_0000002835547547.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=71447F94249A87F267D01DEF5338E68DDA2CE154348D508E39AF2EB0FD5C678E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/v9O-nvi4QleeuDWweYqUzA/zh-cn_image_0000002838651649.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=350B2369F04CB074E063CF4519545764E578DFE70D089AF7BFC18D8F144048E2)
 
 **界面开发**
 
@@ -212,17 +212,17 @@ content_hash: sha256:eb85e26d8843f7378c98ba4d228f09ff87813b225039ff171516cc52800
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 顶部标题栏 | 复用移动端设备布局方案，同移动端[通讯录页](multi-communication-app.md#section36831643877)对应区域的布局实现方案一致。 |
-| 2 | 搜索栏 |
-| 3 | 通讯录列表 |
-| 4 | 联系人主页 |
-| 5 | PC设备左侧导航栏 | 使用侧边栏容器[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)实现。通过设置[showSideBar](../harmonyos-references/ts-container-sidebarcontainer.md#showsidebar)属性，确保侧边栏固定显示。 |
+| 1 | 顶部标题栏 | 复用移动端设备布局方案，同移动端[通讯录页](multi-communication-app.md#通讯录页)对应区域的布局实现方案一致。 |
+| 2 | 搜索栏 | 复用移动端设备布局方案，同移动端[通讯录页](multi-communication-app.md#通讯录页)对应区域的布局实现方案一致。 |
+| 3 | 通讯录列表 | 复用移动端设备布局方案，同移动端[通讯录页](multi-communication-app.md#通讯录页)对应区域的布局实现方案一致。 |
+| 4 | 联系人主页 | 复用移动端设备布局方案，同移动端[通讯录页](multi-communication-app.md#通讯录页)对应区域的布局实现方案一致。 |
+| 5 | 电脑设备左侧导航栏 | 使用侧边栏容器[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)实现。通过设置[showSideBar](../harmonyos-references/ts-container-sidebarcontainer.md#showsidebar)属性，确保侧边栏固定显示。 |
 
 ### 朋友圈页
 
-即时通讯应用朋友圈页主要用于展示朋友圈列表，满足查看朋友动态分享的需求。根据功能设计，将朋友圈页相关内容划分为4个区域，效果如下：
+即时通讯应用朋友圈页主要用于展示朋友圈列表，满足查看朋友动态分享的需求。根据功能设计，将朋友圈页相关内容划分为3个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/4ANJzA56Th61tXMaEs4cNQ/zh-cn_image_0000002835547531.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=93A4FFBEE8409861EDB5EBE5C5824730432D83D2E476ADE0F2FF13BA7ECD1559 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/3vEz_fgfRGqeJ48Mr2iTSg/zh-cn_image_0000002838771671.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=A06E89BDFB0E4C1F129DAB906224019712A0F04E351132C29574FC67FD377396)
 
 **界面开发**
 
@@ -230,9 +230,9 @@ content_hash: sha256:eb85e26d8843f7378c98ba4d228f09ff87813b225039ff171516cc52800
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | PC设备左侧导航栏 | 使用侧边栏容器[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)实现。通过设置[showSidebar](../harmonyos-references/ts-container-sidebarcontainer.md#showsidebar)属性，确保侧边栏固定显示。 |
-| 2 | 系统自由多窗操作栏 | 使用[setWindowDecorVisible](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)设置隐藏标题栏，仅保留右上角三键。 |
-| 3 | 朋友圈列表 | 复用移动端设备布局方案，同移动端[朋友圈页](multi-communication-app.md#section0352342123618)对应朋友圈列表布局实现方案一致。 |
+| 1 | 电脑设备左侧导航栏 | 使用侧边栏容器[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)实现。通过设置[showSidebar](../harmonyos-references/ts-container-sidebarcontainer.md#showsidebar)属性，确保侧边栏固定显示。 |
+| 2 | 系统自由多窗操作栏 | 使用[setWindowDecorVisible()](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)设置隐藏标题栏，仅保留右上角三键。 |
+| 3 | 朋友圈列表 | 复用移动端设备布局方案，同移动端[朋友圈页](multi-communication-app.md#朋友圈页)对应朋友圈列表布局实现方案一致。 |
 
 ## 示例代码
 

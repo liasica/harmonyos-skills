@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 应用终止事件介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 应用终止事件 > 应用终止事件介绍
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:02+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:697370933b3534f9e1567795527e05ab4f0d7a4f6d75250fe6f7356a59ac9f6f
+scraped_at: 2026-12-19T07:28:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:466be9b6569ccbf6f6d91340836f06c8d70d3cd80f4866c16045f029d64e1bad
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:697370933b3534f9e1567795527e05ab4f0d7a4f6d75250fe6f7356a59a
 
 应用终止是指应用程序被系统强制退出的一种现象。与应用崩溃不同，终止并非源于应用自身业务代码的异常，而是主要归因于系统基于资源管控策略而对应用实施的终止行为。
 
-HiAppEvent提供接口用于订阅应用终止事件。
+本文面向开发者介绍应用终止事件各字段的含义和规格。如需了解如何使用HiAppEvent接口订阅应用终止事件，请参考以下文档。目前提供ArkTS和C/C++两种接口，按需选择。
 
 * [订阅应用终止事件（ArkTS）](hiappevent-watcher-app-killed-events-arkts.md)
 * [订阅应用终止事件（C/C++）](hiappevent-watcher-app-killed-events-ndk.md)

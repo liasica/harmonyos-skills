@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-game-prela
 title: 游戏预启动
 breadcrumb: 最佳实践 > 场景创新 > 游戏 > 游戏预启动
 category: best-practices
-scraped_at: 2026-12-16T17:15:15+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:374be7e37e72e4140c3b01b1aa40432aeb1c5245fd19ffd97c1e89f0873db153
+scraped_at: 2026-12-19T07:35:23+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:b317f007f8003d15e305903b438f71c19544b969c81d67a273264941206b1e8d
 ---
 
 ## 概述
@@ -22,11 +22,11 @@ content_hash: sha256:374be7e37e72e4140c3b01b1aa40432aeb1c5245fd19ffd97c1e89f0873
 
 冷启动效果如图所示。用户点击图标后，需依次经过Logo展示、健康游戏公告展示和资源加载等流程才能进入登录界面，启动时间约12s。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/HhjXltAsQbyiqD3DonNZLg/zh-cn_image_0000002835387793.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=75B668B1804FFA3A60BA74EFDF969F5359BF1A7911E7317CDD9BC4990DC7C89B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/zO8gbuLoRHaMS8-jKw_-nw/zh-cn_image_0000002810427076.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFBB66D1F02DDF2DA3687E13D779287C4D89EF788DF3B8509B082FFCCCB766EF)
 
 预启动效果如图所示。用户点击游戏后，展示健康游戏公告后直接进入登录界面，并提示“启动加速中”，启动时间约3s。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/67p1mC00RcS_mB8sHr2nBg/zh-cn_image_0000002807108042.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=035026CAFA2183B8377F3C106F4BA946227A0047320A291E0E28B114AE0906AC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/VVfHl87DTSOYOXAhyJ1j3g/zh-cn_image_0000002838586991.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=776E9025FFB2C5A7BC37624AE6043ED34FF44F630DC41E5196325E2004245AE8)
 
 ## 开发步骤
 
@@ -69,7 +69,7 @@ onCreate(want: Want, _launchParam: AbilityConstant.LaunchParam): void {
 }
 ```
 
-2. 游戏启动完成状态及启动过程中的业务检测通常由引擎侧负责处理。游戏可根据不同的运行状态，主动向图形加速服务通知预启动流程的执行结果：预启动正常完成时，触发完成通知；检测到需要中断的情况（如资源更新等）时，触发终止通知。在引擎识别到对应状态后，需回调至ArkTS侧，调用相应的启动加速接口完成状态同步。
+1. 游戏启动完成状态及启动过程中的业务检测通常由引擎侧负责处理。游戏可根据不同的运行状态，主动向图形加速服务通知预启动流程的执行结果：预启动正常完成时，触发完成通知；检测到需要中断的情况（如资源更新等）时，触发终止通知。在引擎识别到对应状态后，需回调至ArkTS侧，调用相应的启动加速接口完成状态同步。
 
 ```typescript
 static async completeLaunch(context: Context) {
@@ -87,7 +87,7 @@ static async terminateLaunch(context: Context) {
 }
 ```
 
-3. 游戏ArkTS侧收到引擎侧需要退出当前预启动的通知后，需调用游戏启动加速服务[terminateGamePrelaunch()](../doccenter-references/api/graphics-accelerate-launchacceleration.md#terminategameprelaunch)接口。此时，游戏加速服务在收到退出当前预启动的请求后，会同步通知系统程序框架，随后游戏的UIAbility将进入[onDestroy](../harmonyos-references/js-apis-app-ability-uiability.md#ondestroy)生命周期，直至进程死亡。
+1. 游戏ArkTS侧收到引擎侧需要退出当前预启动的通知后，需调用游戏启动加速服务[terminateGamePrelaunch()](../doccenter-references/api/graphics-accelerate-launchacceleration.md#terminategameprelaunch)接口。此时，游戏加速服务在收到退出当前预启动的请求后，会同步通知系统程序框架，随后游戏的UIAbility将进入[onDestroy](../harmonyos-references/js-apis-app-ability-uiability.md#ondestroy)生命周期，直至进程死亡。
 
 ```typescript
 static async terminateLaunch(context: Context) {
@@ -106,7 +106,7 @@ static async terminateLaunch(context: Context) {
 }
 ```
 
-4. 在UIAbility的[onForeground](../doccenter-references/api/js-apis-app-ability-uiability.md#onforeground)生命周期中，游戏引擎会进行自渲染并运行至登录页或大厅界面。游戏启动完成后，引擎侧将调用completeLaunch方法通知ArkTS侧，ArkTS侧接收到该通知后，会调用游戏启动加速服务[completeGamePrelaunch()](../doccenter-references/api/graphics-accelerate-launchacceleration.md#completegameprelaunch)接口。此时，游戏加速服务在收到游戏已启动完成的通知后，会对游戏进程执行深度冻结和内存全量换出，同时游戏的UIAbility也将进入[onBackground](../doccenter-references/api/js-apis-app-ability-uiability.md#onbackground)生命周期。
+1. 在UIAbility的[onForeground](../doccenter-references/api/js-apis-app-ability-uiability.md#onforeground)生命周期中，游戏引擎会进行自渲染并运行至登录页或大厅界面。游戏启动完成后，引擎侧将调用completeLaunch方法通知ArkTS侧，ArkTS侧接收到该通知后，会调用游戏启动加速服务[completeGamePrelaunch()](../doccenter-references/api/graphics-accelerate-launchacceleration.md#completegameprelaunch)接口。此时，游戏加速服务在收到游戏已启动完成的通知后，会对游戏进程执行深度冻结和内存全量换出，同时游戏的UIAbility也将进入[onBackground](../doccenter-references/api/js-apis-app-ability-uiability.md#onbackground)生命周期。
 
 ```typescript
 static async completeLaunch(context: Context) {
@@ -125,7 +125,7 @@ static async completeLaunch(context: Context) {
 }
 ```
 
-5. （可选）部分开发者希望在游戏预启动后，用户首次打开游戏时显示Logo、健康游戏公告或其他自定义页面，然后再进入登录界面。为实现该效果，可以新增isFirstLaunch标识（首次打开游戏，默认值为false）。由于游戏预启动后用户首次打开游戏时会触发[onNewWant](../doccenter-references/api/js-apis-app-ability-uiability.md#onnewwant)生命周期，因此在该生命周期中，如果识别为预启动，则设置isFirstLaunch = true；如果退后台或退出游戏，在onBackground生命周期中，如果isFirstLaunch = true，则恢复默认值false，即下一次进入游戏时非首次打开。在页面展示代码中，通过isFirstLaunch标识选择不同的显示逻辑。
+1. （可选）部分开发者希望在游戏预启动后，用户首次打开游戏时显示Logo、健康游戏公告或其他自定义页面，然后再进入登录界面。为实现该效果，可以新增isFirstLaunch标识（首次打开游戏，默认值为false）。由于游戏预启动后用户首次打开游戏时会触发[onNewWant](../doccenter-references/api/js-apis-app-ability-uiability.md#onnewwant)生命周期，因此在该生命周期中，如果识别为预启动，则设置isFirstLaunch = true；如果退后台或退出游戏，在onBackground生命周期中，如果isFirstLaunch = true，则恢复默认值false，即下一次进入游戏时非首次打开。在页面展示代码中，通过isFirstLaunch标识选择不同的显示逻辑。
 
 ```typescript
 let isFirstLaunch: boolean = false;

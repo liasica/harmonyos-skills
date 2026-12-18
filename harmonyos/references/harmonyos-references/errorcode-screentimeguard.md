@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: ArkTS API错误码
 breadcrumb: API参考 > 应用服务 > Screen Time Guard Kit（屏幕时间守护服务） > ArkTS API > ArkTS API错误码
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:41+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:a44b98dcf75d9dd3c9f33782acc1737a57c362884251f30d4c7855c4ab787d2f
+scraped_at: 2026-12-19T07:35:05+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:47c6c4d5a8bc440828469609c29ff1b70f92235e6181e39c2b57cc5b61794479
 ---
 
 **说明** 
@@ -16,7 +16,7 @@ content_hash: sha256:a44b98dcf75d9dd3c9f33782acc1737a57c362884251f30d4c7855c4ab7
 
 **错误信息**
 
-Internal error.
+Internal error. Possible causes: 1. Failed to start the process. 2. Failed to access the database.
 
 **错误描述**
 
@@ -168,7 +168,7 @@ This strategy has not been started yet.
 
 **错误信息**
 
-Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.
+Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed.
 
 **错误描述**
 

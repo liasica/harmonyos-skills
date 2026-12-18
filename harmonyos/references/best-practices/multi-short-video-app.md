@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-short-vid
 title: 多设备短视频界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备短视频界面
 category: best-practices
-scraped_at: 2026-12-16T17:15:19+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:937595d7b44c2506b0f160804f560977e6b5dbcdcaa92bc369053bffc1fb591b
+scraped_at: 2026-12-19T07:35:28+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:322e091ba81b31811ff04a3c3a326a5badae7247fcfc3dd130cfcebec8cb756f
 ---
 
 ## 概述
@@ -22,15 +22,15 @@ content_hash: sha256:937595d7b44c2506b0f160804f560977e6b5dbcdcaa92bc369053bffc1f
 
 下文将从UX设计、工程管理和页面开发三个角度，详细介绍短视频应用在实际开发中的最佳实践，为开发者提供可参考落地的思路。
 
-* [UX设计](multi-short-video-app.md#section17797105112306)：介绍短视频应用的交互逻辑和通用设计要点，供同类短视频应用开发者直接参考。
-* [工程管理](multi-short-video-app.md#section189781175313)：推荐“一多”应用采用分层架构，通过清晰的目录结构组织工程，明确各层逻辑。同时，介绍短视频应用适用的架构配置。
-* [移动端页面](multi-short-video-app.md#section7318163817529)、[电脑端页面](multi-short-video-app.md#section1415242321718)、[智慧屏页面](multi-short-video-app.md#section67231377369)和[智能穿戴页面](multi-short-video-app.md#section259716292206)：遵循实际应用开发流程，以页面为基本单元，详细讲解各页面在窗口适配、页面开发、交互开发及功能开发方面的设计思路与实现方法。
+* [UX设计](multi-short-video-app.md#ux设计)：介绍短视频应用的交互逻辑和通用设计要点，供同类短视频应用开发者直接参考
+* [工程管理](multi-short-video-app.md#工程管理)：推荐“一多”应用采用分层架构，通过清晰的目录结构组织工程，明确各层逻辑。同时，介绍短视频应用适用的架构配置。
+* [移动端页面](multi-short-video-app.md#移动端页面)、[电脑端页面](multi-short-video-app.md#电脑端页面)、[智慧屏页面](multi-short-video-app.md#智慧屏页面)和[智能穿戴页面](multi-short-video-app.md#智能穿戴页面)：遵循实际应用开发流程，以页面为基本单元，详细讲解各页面在窗口适配、页面开发、交互开发及功能开发方面的设计思路与实现方法。
 
 ## UX设计
 
 短视频应用的UX设计可参考影音娱乐类多设备响应式设计指南的[短视频](../design-guides/responsive-design-examples1-0000001957369849.md#section286164710457)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Quc4QfaZSOugAsY-v1ZDIg/zh-cn_image_0000002835386553.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=A003D97DA576F0ED70BF19E362AC289A0EE211C849A73A5A4FC8499F9858749C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/uBBXmZoORy2QOmi-xESgeg/zh-cn_image_0000002810491814.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=60D46642C04EE07F9C4246F500B829CC9967F58F0FC7EE6340DF244254E41EE9)
 
 ## 工程管理
 
@@ -66,9 +66,9 @@ content_hash: sha256:937595d7b44c2506b0f160804f560977e6b5dbcdcaa92bc369053bffc1f
 │               │   │   └── MSVDataModel.ets               // 公共数据模型
 │               │   └── utils
 │               │       ├── AdaptiveImmersion.ets          // 以下为沉浸式相关算法文件
-│               │       ├── ImmersionConstants.ets               
-│               │       ├── ImmersionManager.ets                 
-│               │       ├── ImmersionRules.ets                   
+│               │       ├── ImmersionConstants.ets
+│               │       ├── ImmersionManager.ets
+│               │       ├── ImmersionRules.ets
 │               │       ├── Logger.ets                     // 打印日志
 │               │       ├── WidthBreakpointType.ets        // 断点工具类
 │               │       └── WindowUtil.ets                 // 窗口工具类
@@ -103,7 +103,7 @@ content_hash: sha256:937595d7b44c2506b0f160804f560977e6b5dbcdcaa92bc369053bffc1f
 │           └── main
 │               ├── ets
 │               │   ├── components
-│               │   │   ├── Builders.ets                 
+│               │   │   ├── Builders.ets
 │               │   │   └── Individual.ets                 // 个人作品页
 │               │   ├── model
 │               │   │   └── WorksDataModel.ets             // 个人作品页数据模型
@@ -111,7 +111,7 @@ content_hash: sha256:937595d7b44c2506b0f160804f560977e6b5dbcdcaa92bc369053bffc1f
 │               │   │   ├── IndividualByRouter.ets         // 个人作品页路由
 │               │   │   └── Works.ets                      // 个人作品页作品
 │               │   └── viewmodel
-│               │       ├── IndividualTabsViewModel.ets  // 个人作品页数据
+│               │       ├── IndividualTabsViewModel.ets    // 个人作品页数据
 │               │       └── WorksViewModel.ets             // 作品数据
 │               └── resources                              // 个人作品页资源文件
 └── products                                               // 产品定制层
@@ -119,7 +119,7 @@ content_hash: sha256:937595d7b44c2506b0f160804f560977e6b5dbcdcaa92bc369053bffc1f
     │   └── src
     │       └── main
     │           ├── ets
-    │           │   ├── components           
+    │           │   ├── components
     │           │   │   ├── Builders.ets                   // 公共Builder
     │           │   │   └── SubTabsComponent.ets           // 子页签
     │           │   ├── defaultability
@@ -189,13 +189,13 @@ content_hash: sha256:937595d7b44c2506b0f160804f560977e6b5dbcdcaa92bc369053bffc1f
 
 * 窗口模式
 
-  适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](bpta-multi-device-window-mode.md)。其中，分屏模式与悬浮窗无特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](bpta-multi-device-responsive-layout.md#section175001836203617)，即可自动适配全屏、分屏、悬浮窗、自由窗口模式下的布局。
+  适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](bpta-multi-device-window-mode.md)。其中，分屏模式与悬浮窗无特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](bpta-multi-device-responsive-layout.md#通过断点刷新ui)，即可自动适配全屏、分屏、悬浮窗、自由窗口模式下的布局。
 * 窗口方向
 
   在HAP包的module.json5文件中[abilities标签](../harmonyos-guides/module-configuration-file.md#abilities标签)下配置orientation属性为follow\_desktop，详细信息参考窗口旋转中[其他方向类型](../harmonyos-guides/window-rotation.md#其他方向类型)的跟随桌面旋转模式。
 * 窗口沉浸式
 
-  根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）的沉浸式效果，可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)方案。全屏、分屏和悬浮窗模式的沉浸式通过窗口的[setWindowLayoutFullscreen()](../harmonyos-references/arkts-apis-window-window.md#setwindowlayoutfullscreen9)方法实现。同时需进行动态安全区避让以保证显示效果。自由窗口模式下使用窗口的[setWindowDecorVisible()](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)方法传入参数false隐藏标题栏，仅保留右上角三键，使应用页面延展至标题栏区域实现沉浸式效果。
+  根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）的沉浸式效果，可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)方案。全屏、分屏和悬浮窗模式的沉浸式通过窗口的[setWindowLayoutFullscreen()](../harmonyos-references/arkts-apis-window-window.md#setwindowlayoutfullscreen9)方法实现。同时需进行动态安全区避以保证显示效果。自由窗口模式下使用窗口的[setWindowDecorVisible()](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)方法传入参数false隐藏标题栏，仅保留右上角三键，使应用页面延展至标题栏区域实现沉浸式效果。
 
 ### 首页
 
@@ -242,7 +242,7 @@ content_hash: sha256:937595d7b44c2506b0f160804f560977e6b5dbcdcaa92bc369053bffc1f
 | 横向（/纵向）断点 | sm/md | sm/lg | md | lg |
 | --- | --- | --- | --- | --- |
 | 个人作品页-切换页签进入 |  |  |  |  |
-| 个人作品页-点击头像进入 |  |  |
+| 个人作品页-点击头像进入 | 同上 | 同上 |  |  |
 
 **界面开发**
 
@@ -266,7 +266,7 @@ content_hash: sha256:937595d7b44c2506b0f160804f560977e6b5dbcdcaa92bc369053bffc1f
 
 短视频应用首页主要为推荐精品短视频。根据功能设计，将应用首页相关内容划分为5个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/IGz5wg6VSOqWy6oiZkmv8w/zh-cn_image_0000002807106810.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=911EB905FF48A6B53D5C9783263036061E148FF5980FD8F2637BF641C0723881 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/SU7vjmdORm-K1VJHC818uA/zh-cn_image_0000002838771755.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=7647E0D1BEEA73C67373D27C6A7369ACA466D7CDCA823EB1F2CD384A62B9D1F7)
 
 **界面开发**
 
@@ -276,7 +276,7 @@ content_hash: sha256:937595d7b44c2506b0f160804f560977e6b5dbcdcaa92bc369053bffc1f
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 短视频播放区 | 复用移动端界面，可参考移动端[首页](multi-short-video-app.md#section109591922155720)界面开发章节。 |
+| 1 | 短视频播放区 | 复用移动端界面，可参考移动端[首页](multi-short-video-app.md#窗口适配)界面开发章节。 |
 | 2 | 搜索框 | 使用[Search](../harmonyos-references/ts-basic-components-search.md)组件固定在右侧实现搜索框。 |
 | 3 | 信息区及交互区 | 使用基础容器组件[Row](../harmonyos-references/ts-container-row.md)及[Column](../harmonyos-references/ts-container-column.md)嵌套组合，配合基础组件实现左侧作者及视频简介，右侧头像、点赞、评论及分享交互区。 |
 | 4 | 音乐区 | 使用基础容器组件[Column](../harmonyos-references/ts-container-column.md)及[Progress](../harmonyos-references/ts-basic-components-progress.md)组件实现，宽度设置100%，自动横向撑满全屏。 |
@@ -294,7 +294,7 @@ content_hash: sha256:937595d7b44c2506b0f160804f560977e6b5dbcdcaa92bc369053bffc1f
 
 短视频应用首页主要推荐精选视频，满足用户观看需求。根据功能设计，将应用首页相关内容划分为4个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/v6mzjyudSzup2iJT83QhDg/zh-cn_image_0000002806946914.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E531477E635BC144B5B444B82EFEE1A69007267ED044CC4AA56B28801D95088 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/M-U4aQaVS7SjDpCAxeK_lQ/zh-cn_image_0000002810491822.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=800C41CA2BAF20492389AE427A70139FA70E8C1E55AC7C24BBAA89D12B8DBA77)
 
 **界面开发**
 
@@ -302,7 +302,7 @@ content_hash: sha256:937595d7b44c2506b0f160804f560977e6b5dbcdcaa92bc369053bffc1f
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 短视频播放区 | 复用移动端界面，可参考移动端[首页](multi-short-video-app.md#section109591922155720)界面开发章节。 |
+| 1 | 短视频播放区 | 复用移动端界面，可参考移动端[首页](multi-short-video-app.md#窗口适配)界面开发章节。 |
 | 2 | 顶部页签及搜索框 | 使用repeat循环渲染及[Image](../harmonyos-references/ts-basic-components-image.md#image-1)组件实现，搜索框固定在左侧，导航栏固定居中显示。 |
 | 3 | 信息区及交互区 | 使用基础容器组件[Row](../harmonyos-references/ts-container-row.md)及[Column](../harmonyos-references/ts-container-column.md)嵌套组合，配合基础组件实现左侧作者及视频简介，右侧头像、点赞、评论及分享交互区。 |
 | 4 | 音乐区 | 使用基础容器组件[Column](../harmonyos-references/ts-container-column.md)及[Progress](../harmonyos-references/ts-basic-components-progress.md)组件实现，宽度设置100%，自动横向撑满全屏。 |
@@ -319,7 +319,7 @@ content_hash: sha256:937595d7b44c2506b0f160804f560977e6b5dbcdcaa92bc369053bffc1f
 
 短视频应用首页主要推荐精选视频，满足用户观看需求。根据功能设计，将应用首页相关内容划分为4个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Eg_73MPJRKK4wzhtyHjCVg/zh-cn_image_0000002835386559.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B468D93FE7D92BB8233C6ADFEC106D7F6BD4CE0898EA15F24121E8574A808B3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/VDIudaHgTYqJm7DcgFlNPw/zh-cn_image_0000002810651814.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBCCD63E7DE163595D9F3582AF5C8D969435C75D558EF6273FA70AC614DB6AD2)
 
 **界面开发**
 
@@ -327,7 +327,7 @@ content_hash: sha256:937595d7b44c2506b0f160804f560977e6b5dbcdcaa92bc369053bffc1f
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 短视频播放区 | 复用移动端界面，可参考移动端[首页](multi-short-video-app.md#section109591922155720)界面开发章节。 |
+| 1 | 短视频播放区 | 复用移动端界面，可参考移动端[首页](multi-short-video-app.md#窗口适配)界面开发章节。 |
 | 2 | 顶部页签 | 使用[Tabs](../harmonyos-references/ts-container-tabs.md)组件，导航栏固定居中显示。 |
 | 3 | 信息区及交互区 | 使用基础容器组件[Row](../harmonyos-references/ts-container-row.md)及[Column](../harmonyos-references/ts-container-column.md)嵌套组合，配合基础组件实现左侧作者及视频简介，右侧点赞及评论交互区。 |
 | 4 | 底部页签 | 使用[Tabs](../harmonyos-references/ts-container-tabs.md)组件，导航栏固定居中显示。 |

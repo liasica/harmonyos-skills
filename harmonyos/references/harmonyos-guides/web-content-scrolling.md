@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-content-s
 title: Web页面显示内容滚动
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页交互 > Web页面显示内容滚动
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:12+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:af391b1a5b904713f19cb082d872405bd65fcba8a49230d9cccf19fedee844bd
+scraped_at: 2026-12-19T07:27:25+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:b69fdab1665ed16eaa7ee4cf0fb3cd5e6a3c577d3bdb51a34ac2dbac45342b2b
 ---
 
 当Web页面的内容高度或宽度超过可视区域时，页面才能滚动。Web页面滚动有多种方式，包括使用外接设备、ArkTS侧接口调用和JS侧接口调用。
@@ -68,7 +68,7 @@ content_hash: sha256:af391b1a5b904713f19cb082d872405bd65fcba8a49230d9cccf19fedee
 
 ## 点击状态栏回顶
 
-当Web页面处于非顶部状态或向下抛滑时，此时若需返回Web页面顶部，可以使用[backToTop](../harmonyos-references/arkts-basic-components-web-attributes.md#backtotop22)方法，开启后通过点击状态栏，打断抛滑并将Web页面滚动到页面顶部。
+从API版本22开始，当Web页面处于非顶部状态或向下抛滑时，此时若需返回Web页面顶部，可以使用[backToTop](../harmonyos-references/arkts-basic-components-web-attributes.md#backtotop22)方法，开启后通过点击状态栏，打断抛滑并将Web页面滚动到页面顶部。
 
 * 示例代码：
 
@@ -128,4 +128,4 @@ content_hash: sha256:af391b1a5b904713f19cb082d872405bd65fcba8a49230d9cccf19fedee
   ```
 * 效果展示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/d67Z9lccQZyccJX2mwy9Kg/zh-cn_image_0000002805985522.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145711Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB6A0D3B8312F6AAC2741E0319B6DE2F6F92427643EA4AD1EDFEB914B151046A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/leqUN5BJTL-QCrQW2p-Opw/zh-cn_image_0000002838523897.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=936DAF8607BBDD70BDC0278DA671012926CC826A1C9A801145723848AF83AD3F)

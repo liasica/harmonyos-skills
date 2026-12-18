@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-syste
 title: 应用与系统联动切换未成年人模式
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 未成年人模式 > 应用与系统实现未成年人模式联动 > 应用与系统联动切换未成年人模式
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:02+08:00
+scraped_at: 2026-12-19T07:28:28+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:42a7dfa8f64be89e4a094878a23f0ad5e5f57f9d8fdb6a6520eb393580e62675
+content_hash: sha256:76772a88210174b91d8c3df7f1a91db4936a68da7474866b893f1f27bcc2a0d8
 ---
 
 ## 场景介绍
@@ -23,7 +23,7 @@ content_hash: sha256:42a7dfa8f64be89e4a094878a23f0ad5e5f57f9d8fdb6a6520eb393580e
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/2eBVD-r5SbWJ1-QUfDQu2Q/zh-cn_image_0000002805986260.png?HW-CC-KV=V1&HW-CC-Date=20261215T145801Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C4DFE5855FC714672A5276E875A8ABD26759D5731C35DFDA6F6B1AC54018E43)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/H75bc1nURU2KC9JDEHraYQ/zh-cn_image_0000002838524627.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=E084CD8DC93C977ABD3203B5223C0EDE5605EB2B8084C095A0BF7986ED196E24)
 
 流程说明：
 

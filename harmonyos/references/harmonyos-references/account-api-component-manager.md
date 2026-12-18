@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-a
 title: loginComponentManager (华为账号登录组件管理)
 breadcrumb: API参考 > 应用服务 > Account Kit（华为账号服务） > ArkTS组件 > loginComponentManager (华为账号登录组件管理)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:42+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:fdc9485899f4f1bf3b79e5719857c0dc6a14986f7a84322bff9e55bb6b37973f
+scraped_at: 2026-12-19T07:34:29+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:65a2d09cb2a6c0f8b828e4dec5ca9919e1085d610d6ad1d8919f7bb99e6f419a
 ---
 
 ## 模块概述
@@ -892,7 +892,7 @@ struct WebPage {
         .backgroundColor(Color.Transparent)
         .onProgressChange((event) => {
           hilog.info(this.domainId, this.logTag,
-            'onProgressChange: ', (event ? event.newProgress : -1));
+            'onProgressChange: %{public}d', (event ? event.newProgress : -1));
           this.progress = event ? event.newProgress : 0;
         })
         .darkMode(WebDarkMode.Auto)

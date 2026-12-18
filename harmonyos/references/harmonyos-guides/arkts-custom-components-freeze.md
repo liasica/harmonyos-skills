@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-custom-
 title: 自定义组件冻结（V1）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 自定义组件 > 自定义组件冻结 > 自定义组件冻结（V1）
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:58+08:00
+scraped_at: 2026-12-19T07:27:08+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:9b09ab6a94f58fe1d979258b7897c49f6f1a730dbcdec6f56b647b7c24b9e20f
+content_hash: sha256:3cf454cdac479082bae56b714255b6cedddecf6185b1e896defeab250a08f760
 ---
 
 自定义组件冻结功能专为优化复杂UI页面的性能而设计，尤其适用于包含多个页面栈、长列表或宫格布局的场景。当状态变量绑定多个UI组件时，其变化易触发大量组件刷新，导致界面卡顿与响应延迟。为提升这类高负载UI界面的刷新性能，建议开发者使用自定义组件冻结功能。
@@ -53,7 +53,7 @@ content_hash: sha256:9b09ab6a94f58fe1d979258b7897c49f6f1a730dbcdec6f56b647b7c24b
 
 图示如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/uJnxi69ZTQqLjmrxxJCo3Q/zh-cn_image_0000002834384297.png?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A2A604625D94FBB7AB2717694062DE1CA4717F44FC23B68D540DE5B5FE1F97D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/xNOWMQx_R4WuIkeiZIyIMQ/zh-cn_image_0000002838483007.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C5A5C0C610DDCF880F4B598D8BA744320F53100B20DF18FCFBE4B1C196734EE)
 
 页面1：
 
@@ -141,7 +141,7 @@ struct PageTwo {
 
 图示如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/qwmpWPIvSlChWB6Ce4smbA/zh-cn_image_0000002805984606.png?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E12B5E4F5F31E9350CA09E26E789D312D46B61A6185407C33035BD9F52D9D59)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/ZfTcOLUiT5mYhSckrioSFA/zh-cn_image_0000002810363080.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E9770E027AAAE1D5C9ADAEAD62461872057D27A9102AA4F0AB4B3763427A140)
 
 ```typescript
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -202,7 +202,7 @@ struct FreezeChild {
 2. 点击tab1切换到另外的TabContent，该TabContent的状态由inactive变为active，对应的@Watch注册的方法onMessageUpdated被触发。
 3. 再次点击change message更改message的值，仅当前显示的TabContent子组件中的@Watch注册的方法onMessageUpdated被触发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/JSkRhfp4SzWv9DzHQDYw3A/zh-cn_image_0000002834464293.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4CC7110EA9A66E1F7ED77A7B0C8B7341E1FC53C374CF97076FEF0341EE3CF71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/-SAV5jF7QUSO1MVuDEx2GA/zh-cn_image_0000002838522979.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=7985A8764C2158F5C006C1A9BCAD3145A25022F9149F03A55295394101EF1C5D)
 
 ### LazyForEach
 
@@ -357,7 +357,7 @@ struct FreezeChild {
 2. List区域外的ListItem滑动到List区域内，状态由inactive变为active，对应的@Watch注册的方法onMessageUpdated被触发。
 3. 再次点击change message更改message的值，仅有当前显示的ListItem中的子组件@Watch注册的方法onMessageUpdated被触发。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/AAz7fYAFSDmwzIJ7Bn5_Wg/zh-cn_image_0000002806144540.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=301E45C80557FCBC0E3DDE43B33414EF04C417E7172611DE102757A63D674E55)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/pCJ8RbeiQGyDwU-V6j9DGg/zh-cn_image_0000002810523074.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=33B62ED7C046F851C942E3750B30B92955E469FD50258961EF5FF532D52036E8)
 
 ### Navigation
 
@@ -567,7 +567,7 @@ struct NavigationContentMsgStack {
 9. 再次点击Back Page回到PageOne，此时，仅PageOneStack中的NavigationContentMsgStack子组件中@Watch注册的方法info被触发。
 10. 再次点击Back Page回到初始页，此时，无任何触发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/xytwrw3QRJK5Mp0RtGascA/zh-cn_image_0000002834384299.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF81EAE8A03F5383FBFDAD2CC9BABEA1623095243248F5D9BB9E0843414C0291)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/FHqUkh0VTjOPO8auzFEGLQ/zh-cn_image_0000002838483009.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5CF53CB53D3817F0E24FB0AD88E27A65FF356703217765A7DE5AD9A108A58C2)
 
 ### 组件复用
 
@@ -820,11 +820,11 @@ struct Page {
 
 图示如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/hpuzT3OoS-6ZFdDLuPKLbA/zh-cn_image_0000002805984608.png?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFC572ADF3F9FFC816F2C41635631502A9F5195360F639EB7D3BB84347E27D5D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/DgNzDYL4TeKq4Tavo8Tj3A/zh-cn_image_0000002810363082.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=95B34652114B216AAA6F31766A650465A9F702566B06534CF1EDBEBC67C19C53)
 
 可通过trace观察，仅触发了15个ChildComponent节点的刷新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/aR7eQAwNRN6tIG9PejczWQ/zh-cn_image_0000002834464295.png?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=083C805807BAF3DCACF171FFEBA4A66FA08592A7B1BD20998C432C2BA0F3573D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/rTVNQ8ikTLC3ld_ZEYC1tw/zh-cn_image_0000002838522981.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D1740AE11148700DDEC671E0267F250A68616A77EC48D1422ED758AB3A5DDC5)
 
 **LazyForEach、if、组件复用和组件冻结混用场景**
 
@@ -1009,11 +1009,11 @@ struct Page {
 
 开启组件冻结trace：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/KOD7RMWIQgeIDjzCGpP2cA/zh-cn_image_0000002806144542.png?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C98A0D9C0BB68CC723D5CE95776819253B3C9C15579139C98411E921F6FB03B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/gRjU-ab0Tt6_zj4d_s_-sQ/zh-cn_image_0000002810523076.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=17AA0D6896901DC047FBE0DFA733C42FF5ACEBBA465FAF7BAEC33DD323F31671)
 
 没有开启组件冻结trace：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/JURNiHIcSG2xyXnyb-Bu5w/zh-cn_image_0000002834384301.png?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF579353B74A0A0C3C9C98FFD35F2C63E9B08F1D242CD6FDCE5F04190EAF793D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/LPpYb5-tTgy7WMxKP8dThw/zh-cn_image_0000002838483011.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=63FD1E2561E4BC9FF876A9F052AFF403351FCF753D3F88ED26FFAE22F94AE840)
 
 ### 组件混用
 
@@ -1197,29 +1197,29 @@ struct PageTwoStack {
 
 代码运行结果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/bLmnJ1o-Qhe0VTkhduoIJw/zh-cn_image_0000002805984610.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2303C64018A37DD1AAF70D712B99B3DEDDF9D7AE97226BB8C62DD72DB3CCA88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/JcfyzDW-RMaDUqpifEcn6A/zh-cn_image_0000002810363084.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EA7F6F452A51B62241546C18B51F5D09704696AACDB30B0F3F983A3A63B0C19)
 
 点击Next Page，进入pageOne页面，页面中存在两个tab标签，默认在Update标签，开启组件冻结功能，TabContent的标签如果未被选中，状态变量不会刷新，如以下操作。
 
 点击Incr state，日志中查询Appmonitor，存在3个打印。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/bRfCKS5UR5qHNoqq9ComRA/zh-cn_image_0000002834464297.png?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8E123B502000637D9C5B2AC79E611FD545B32E6A8CA595B6A5E6E7AFF3E58FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/lBxTxSEvRbKVlgnY5MVzNg/zh-cn_image_0000002838522983.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=E11275598C5B68B219437109820D302F9A0DD6AF807ADFE82A7A2FBA0D9CADE9)
 
 切换到DelayUpdate标签，点击Incr state，日志中查询Appmonitor，存在2个打印。DelayUpdate中状态变量不会刷新与Update标签中相关的状态变量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/e31QxrMxRym-yObOkcra_Q/zh-cn_image_0000002806144544.png?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5DA0656FF2787C57D726067D7FC7D795A075DAD51D35D447040C6E3F51F4B87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/ZfWQpwy9RReFDNL3gdPrQw/zh-cn_image_0000002810523078.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BF6CA1F882817359A3AB79A413B737284827690BEEF800318525FE2E64F6CE2)
 
 在API version 17及以下：
 
 点击Next Page进入下一个页面并返回，标签默认在DelayUpdate。再次点击Incr state，日志中查询Appmonitor，存在4个打印，页面路由返回时，会解冻TabContent所有的标签。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Iun-aafBTsGNTEkW-TOOxw/zh-cn_image_0000002834384303.png?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=E18FCB8899E6381CCEB60E83DAF5A1D721802663D5D213133501AF10069A8ED9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/m9EkqSUeTmmgmSnaYvgkfg/zh-cn_image_0000002838483013.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=06A8EC8401161211D40FD5088CCCD69E526BF5D8E83501578ECAE3FA9CED81E1)
 
 在API version 18及以上：
 
 点击Next Page进入下一个页面并返回，标签默认在DelayUpdate。再次点击Incr state，日志中查询Appmonitor，存在2个打印，页面路由返回时，只会解冻对应标签的节点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Nw9cRWwMQ0iPjWTjr-H57w/zh-cn_image_0000002805984612.png?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D5466813A3FD641B5AA2B72303750A1F731203D42DE6A8F960143DC7B5A8269)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/MtNFTuQ5QZWRkuEi1ou2Pw/zh-cn_image_0000002810363086.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9DC96842274F183952BC888404D3C3CF6B5DBE2A180EB7E3D276B46FF04D265)
 
 **页面和LazyForEach**
 
@@ -1389,23 +1389,23 @@ struct Page {
 
 在组件复用场景中，已经对LazyForEach的节点进行了详细说明，分为屏上节点和cachedCount节点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/eUCysf6bQsi3wYk9Btd_tw/zh-cn_image_0000002834464299.png?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2009156280BA4C6B7D969B3453B60546296C0B4258181B3E3E6747B35A657A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/VxlIx2c_RaqJ07NRYgzsiQ/zh-cn_image_0000002838522985.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=78CE21113CEC0A3B33ED1525A1CDD6AEC48EB2BC49BDB1A4544241C281C49C9D)
 
 向下滑动LazyForEach，让cachedCount补充节点，点击add sum，搜索打印日志：sum: Change，出现了8条打印。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/dlkd5qQaTLSan8NkJoFIxQ/zh-cn_image_0000002806144546.png?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F3AFEB4BD7407F74886629565676DE079CF4C8834410659C4AE0853BC4F07FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/09bRdvejQ9SpIX0NRvipIg/zh-cn_image_0000002810523080.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF7E789DE30C3EF0CDDD1BA8AE6FF603E5545DA664A9F2998BE3C0D5BBCAB16A)
 
 在API version 17及以下：
 
 灭屏之后亮屏，触发onPageShow，点击add sum，打印数量为屏上节点与cachedCount数量的总和。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/K5h8G36TSAq1EXI8bYqDsQ/zh-cn_image_0000002834384305.png?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5E568C1F76214A906BA415875844807D4589A1D93EDDD17B3708BC6EC624743)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/1FvLCGDhR1WGDLfIIWxHkQ/zh-cn_image_0000002838483015.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=C14E1D2CC402EC7C17DE67DA824DE018FB2AC97CA099238031740A723C9566A6)
 
 从API version 18开始：
 
 灭屏之后亮屏，触发onPageShow，点击add sum，只会打印屏上节点数量，不会再解冻cachedCount中的节点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/kzzdT4riSlar6lEGbTnxEw/zh-cn_image_0000002805984614.png?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=0162F8FC3DB51009C1CF74CBE888A68E9C06438AA98A49DB04EE1CDEE9AF6E53)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/tZoy7U-YR3CgluHj-Ojztw/zh-cn_image_0000002810363088.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3EA8A29B945F94CC4EABC8F4C196D740A8BDE658B88224A287908762CA2DA89)
 
 ## 限制条件
 
@@ -1525,7 +1525,7 @@ struct FreezeBuildNode {
 
 点击change，改变message的值，当前正在显示的TabContent组件中@Watch注册的方法onMessageUpdated被触发。未显示的TabContent中的BuilderNode节点下组件的@Watch方法onMessageUpdated也被触发，并没有被冻结。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/npqF3qhUTeGvgsxzGeUBZQ/zh-cn_image_0000002834464301.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=441C6F699109A2AEC068864671567B6F1BE1B694C5CEB8CBCF50FD230444E02B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/AxlyrGjuSdGtZu0VD76bsg/zh-cn_image_0000002838522987.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=97F0F627B5F1F944881445516BD3584956F9E838708E68E90DDB2FA5C71EF345)
 
 ### 组件冻结与组件复用混用时解冻不会触发Watch
 

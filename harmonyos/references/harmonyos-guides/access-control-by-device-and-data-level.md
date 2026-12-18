@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/access-contro
 title: 基于设备分类和数据分级的访问控制 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 数据可靠性与安全性 > 基于设备分类和数据分级的访问控制 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:02+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0d68b7fc3dc908169ca4261300bffa84dc7b5a6eb1b028e1cb799e7dc0ca4528
+scraped_at: 2026-12-19T07:27:03+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:562b3b13d5915d1187e26f158ba2cff50787dc24680b0a7ef5275ba3c9315e3c
 ---
 
 ## 基本概念
@@ -84,7 +84,7 @@ export class KvInterface {
 ```
 
 ```typescript
-public CreateKvManager = (() => {
+public createKvManager = (() => {
   Logger.info('CreateKvManager start');
   if (typeof (kvManager) === 'undefined') {
     const kvManagerConfig: distributedKVStore.KVManagerConfig = {
@@ -105,7 +105,7 @@ public CreateKvManager = (() => {
 ```
 
 ```typescript
-public GetKvStore = (() => {
+public getKvStore = (() => {
   Logger.info('GetKvStore start');
   if (kvManager === undefined) {
     Logger.info('KvManager not initialized');

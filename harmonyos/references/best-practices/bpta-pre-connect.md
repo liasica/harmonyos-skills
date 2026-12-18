@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-pre-connec
 title: 冷启网络预建链
 breadcrumb: 最佳实践 > 技术创新 > 通讯 > 冷启网络预建链
 category: best-practices
-scraped_at: 2026-12-16T17:15:15+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:93283c49df68fe3fb2277e582b52c0dd53fb6b19017c6a8f35f03ce6d79aad93
+scraped_at: 2026-12-19T07:35:22+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:32a167843a4a7530382beac82a02982af4471724061ff464dcdc8c4b4c77dd82
 ---
 
 ## 概述
@@ -24,7 +24,7 @@ content_hash: sha256:93283c49df68fe3fb2277e582b52c0dd53fb6b19017c6a8f35f03ce6d79
 
 使用预建链请求与未使用预建链请求时序对比图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/KSBTiK9hTGOZL1rJ5MEbHg/zh-cn_image_0000002806947688.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4335F5FCEEAAF7BCB2FE6475629C83733106338829DD004DC7B99C5E2EF9E47 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/cZ_qiv9FTBmbFNuGVMzcDA/zh-cn_image_0000002806947686.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=10C9B1CE9FA39A72F0987C9D2638DE888C2AB6E3E180C184F7A37C98726BE193 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/qqKRywI3SLmBHEUeC3NCZw/zh-cn_image_0000002810427092.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=73162E20173AD72463DB6B989ABC972F25531F85698E7A4D6169F148570299E5) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Q4u8h3cNSB6PQoi61uvKfw/zh-cn_image_0000002838587005.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5B86E787606E5BAB75957750AADAC222FA7AB42CB3472AA8600108A6643CE79)
 
 ## 冷启动网络预热
 
@@ -35,9 +35,7 @@ content_hash: sha256:93283c49df68fe3fb2277e582b52c0dd53fb6b19017c6a8f35f03ce6d79
 典型应用场景包括：
 
 1. 图片列表加载：新闻类、社交类应用启动后，首屏需要加载大量图片，每张图片都需要独立的网络请求。
-
 2. 配置数据拉取：应用启动时需要从服务器拉取配置信息和用户数据等，这些请求的连接建立延迟会影响首屏展示。
-
 3. 视频流媒体：视频应用启动时需要建立与媒体服务器的连接，提前建立连接可以加快视频播放的启动速度。
 
 在这些场景中，如果能在应用启动阶段提前建立与目标服务器的网络连接，当实际数据请求发生时即可直接使用已建立的连接，从而大幅提升首屏加载速度。
@@ -48,7 +46,7 @@ content_hash: sha256:93283c49df68fe3fb2277e582b52c0dd53fb6b19017c6a8f35f03ce6d79
 
 1.与目标服务器预建链：创建HTTP请求对象，并将connectOnly属性设置为true，表示仅建立连接而不传输数据，使用[getDefaultSession()](../harmonyos-references/remote-communication-rcp.md#getdefaultsession)执行预建链请求。
 
-```screen
+```typescript
 try {
   const request = new rcp.Request(item.albumUrl, 'GET');
   request.configuration = {tracing: tracingConfig, security: securityConfig};
@@ -66,11 +64,11 @@ try {
 
 在应用启动时，使用预建链请求与非预建链正常请求对比：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/hC4Xug8aSRWXLYsYf5ZxZg/zh-cn_image_0000002807107596.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D9B003F9F4F867627861B020DFB6CD58865241C0B58AD99D93D38A74737FB35)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/3LV5F4c9QVya5f2h_lscSA/zh-cn_image_0000002810587086.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=51F6474C20186A84CFA0C9BC3774F20030C37CEA0EF2E97A8E7A99AA1256DFEB)
 
 2.连接复用获取数据：当实际数据请求发起时，直接复用预建链阶段已建立的连接，跳过连接建立过程，实现向目标服务器动态预取数据，以优化资源加载。
 
-```screen
+```typescript
 const request = new rcp.Request(item.albumUrl, 'GET');
 request.configuration = {tracing: tracingConfig, security: securityConfig};
 // ...
@@ -95,7 +93,7 @@ try {
 
 从应用启动到发起请求获取数据内容，使用预建链技术与正常请求对比：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/oe1uSVwWTTykANj34whuTw/zh-cn_image_0000002835387347.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=D37BCD99F01842A97BC3E4F3A2E4E8DE390FCF1FC1B3175C5C6FBB416EA09F46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/9SI3vXidQAeHNy4w57eHRw/zh-cn_image_0000002838707021.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A17B08E82B89880F20D1EF5553A44C4E6E950A0B9BC6B5BAF9F6CBFFAC8F3DA)
 
 ## 常见问题
 

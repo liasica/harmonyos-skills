@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.util.stream (数据流基类stream)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util.stream (数据流基类stream)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:12+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:049860371482c255834ba4ad65aa264d1820b5d0aa153ef7d1556836e639fb37
+scraped_at: 2026-12-19T07:30:21+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:7b35d2dc25f83cd3f40a6389d3040e4a8c5f2871502b484773efaad1b44e1a83
 ---
 
 本模块提供基本流类型的处理能力，支持数据分块读取或写入，避免一次性加载整个数据到内存。
@@ -14,7 +14,7 @@ content_hash: sha256:049860371482c255834ba4ad65aa264d1820b5d0aa153ef7d1556836e63
 
 **说明** 
 
-本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
 
 ## 导入模块
 

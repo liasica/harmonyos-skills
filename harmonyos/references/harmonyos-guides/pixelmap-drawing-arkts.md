@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pixelmap-draw
 title: 图片绘制（ArkTS）
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 图形绘制与显示 > 图元绘制 > 图片绘制（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:57+08:00
+scraped_at: 2026-12-19T07:28:22+08:00
 doc_updated_at: 2026-11-20
-content_hash: sha256:493d326843a3bf0c6acdc8c76e5a41b6536ca988cf73ae6ab4ab19122f258ac0
+content_hash: sha256:d6651692f1a2bee068bf96d53830bc75f1ce95de1f1ad6a00704ac2f08461a93
 ---
 
 位图是一种用于在内存中存储和表示图像的数据结构，它是一个未经过压缩的像素集合，而JPEG或PNG等格式的图片是压缩格式的，两者并不相同。如果需要将JPEG或PNG绘制到屏幕上，需要先解码成位图格式，具体可参考[图片处理服务（Image Kit）](image-overview.md)图片解码相关章节。
@@ -100,7 +100,7 @@ content_hash: sha256:493d326843a3bf0c6acdc8c76e5a41b6536ca988cf73ae6ab4ab19122f2
 
    绘制效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/T3MUwDWRSPeU8_26eGerdg/zh-cn_image_0000002834385823.png?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4B5E58B993B627E97BDC1A17399F06FA6A753B6B741909172980D57FBFBE624)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/D0qHkFoST2yxW7qmj8RzXA/zh-cn_image_0000002810364606.png?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9600276AA3A8661C16DE96E969E4CE27A321D17CCEDA5AD547BCCF5F66EF51C)
 
 ## 示例代码
 

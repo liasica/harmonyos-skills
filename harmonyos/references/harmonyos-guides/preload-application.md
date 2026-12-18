@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/preload-appli
 title: 应用预加载
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用生命周期 > 应用启动 > 应用预加载
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:49+08:00
+scraped_at: 2026-12-19T07:26:59+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:c561b6bddaf61f3adf91d40438ee44e7c607a201021a42073f33d39b0efca763
+content_hash: sha256:e98754df217909a96ab1334ccdfcc9edc9970fc94c0e348680e6a46af7980121
 ---
 
 ## 概述
@@ -31,7 +31,7 @@ content_hash: sha256:c561b6bddaf61f3adf91d40438ee44e7c607a201021a42073f33d39b0ef
 * abilityStageCreated：[AbilityStage](../harmonyos-references/js-apis-app-ability-abilitystage.md)创建完成阶段。开发者配置此阶段后，预加载机制会创建空进程并初始化Application，随后触发entry模块[AbilityStage](../harmonyos-references/js-apis-app-ability-abilitystage.md)的[onCreate](../harmonyos-references/js-apis-app-ability-abilitystage.md#oncreate)回调。
 * windowStageCreated：[WindowStage](../harmonyos-references/arkts-apis-window-windowstage.md)创建完成阶段。开发者配置此阶段后，预加载机制会创建空进程并初始化Application，随后触发entry模块[AbilityStage](../harmonyos-references/js-apis-app-ability-abilitystage.md)的[onCreate](../harmonyos-references/js-apis-app-ability-abilitystage.md#oncreate)回调。接着会拉起entry模块的入口UIAbility，并触发其[onCreate](../harmonyos-references/js-apis-app-ability-uiability.md#oncreate)回调和[onWindowStageCreate](../harmonyos-references/js-apis-app-ability-uiability.md#onwindowstagecreate)回调。开发者可以在UIAbility的[onCreate](../harmonyos-references/js-apis-app-ability-uiability.md#oncreate)回调中，通过[launchParam.launchReason](../harmonyos-references/js-apis-app-ability-abilityconstant.md#launchreason)的枚举值获取启动原因。枚举值为CALL表示当前UIAbility通过[startAbilityByCall](../harmonyos-references/js-apis-inner-application-uiabilitycontext.md#startabilitybycall)接口启动，此时结合[application.getAppPreloadType()](../harmonyos-references/js-apis-app-ability-application.md#applicationgetapppreloadtype22)获取的预加载类型，可判断当前UIAbility是否由预加载机制启动。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/ovGqsCkjQsmxKiK0wRHTRQ/zh-cn_image_0000002805984496.png?HW-CC-KV=V1&HW-CC-Date=20261215T145648Z&HW-CC-Expire=31536000000&HW-CC-Sign=20774E2CB365A4E383A7814DC01A4E63A3A75F2449FFD77763647F5D886E5A92)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/h0Jin-fpQFanP6dsBRsmmg/zh-cn_image_0000002810362970.png?HW-CC-KV=V1&HW-CC-Date=20261218T232658Z&HW-CC-Expire=31536000000&HW-CC-Sign=51CF3622C721BED26116FF5DF796660482156E6A6BACD5F278CDEDDB3483B241)
 
 ## 应用预加载状态识别与判断
 
@@ -87,7 +87,7 @@ export default class MyAbilityStage extends AbilityStage {
 
   用户点击应用启动到前台时，系统会依次触发UIAbility.onNewWant()、UIAbility.onForeground()生命周期回调，走完前台启动流程。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/-kAn5CvZTb6pHy2xJe3D1w/zh-cn_image_0000002834464183.png?HW-CC-KV=V1&HW-CC-Date=20261215T145648Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB6AC840C3B7A309EB027A1F9BDFE02B0484F36091D6DC7705C5CBF05BC10977)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/lY6xWYF5STaF1LgN4n018A/zh-cn_image_0000002838522869.png?HW-CC-KV=V1&HW-CC-Date=20261218T232658Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5F5699B7152843F52197CA83A24CDEEF4A95B2EA3C8F07859DE47B5CB7608DB)
 * 支持PC/2in1且不支持Phone的应用：加载至隐藏窗口前台初始状态
 
   此类应用在UIAbility生命周期中无后台状态，详见[不同设备UIAbility生命周期的差异化行为](window-lifecycle.md#不同设备uiability生命周期的差异化行为)。
@@ -96,7 +96,7 @@ export default class MyAbilityStage extends AbilityStage {
 
   用户点击应用启动到前台时，系统会依次触发UIAbility.onNewWant()、UIAbility.onForeground()生命周期回调，走完前台启动流程。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/GRYHQ8zsTBmT8EM0Qjsh4w/zh-cn_image_0000002806144430.png?HW-CC-KV=V1&HW-CC-Date=20261215T145648Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C2DF2A9896CBB300C463372AA290437ADA6719C0A91309B340C2AF27A67365A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/nGynZ7TdR8e-WK-G8pFg6A/zh-cn_image_0000002810522964.png?HW-CC-KV=V1&HW-CC-Date=20261218T232658Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD43B3221993565931325B73369FC8CD73E8543BE7576E2514DA8F2068076B44)
 
 ## 开发步骤
 

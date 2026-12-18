@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-
 title: 单选框 (Radio)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 按钮与选择 > 单选框 (Radio)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:02+08:00
+scraped_at: 2026-12-19T07:27:14+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:17a77177786563da5680b55bbd102c42d090f8ae1b7adc8ed366dbeb403a6db9
+content_hash: sha256:28c8a369a710c08a3500104cef88ea431ebe538450dbc9b1bb104859d2bebce2
 ---
 
 Radio是单选框组件，通常用于提供相应的用户交互选择项，同一组的Radio中只有一个可以被选中。具体用法请参考[Radio](../harmonyos-references/ts-basic-components-radio.md)。
@@ -29,7 +29,7 @@ Radio({ value: 'Radio2', group: 'radioGroup' })
   .checked(true)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/3s0V0tWJSTSXNgWXEEAtXw/zh-cn_image_0000002805985124.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=26006EC9E3A52B2364805A4A1D1E69BA5B4EA8D06EA294E3558A57D75CBCD85F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/upNLR9M_QWKefYSw6fc6VA/zh-cn_image_0000002810363600.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E666F00960D85E9741ED36B6389AF7EED01BDE8017A105526C6E6C8C49963F6)
 
 ## 添加事件
 
@@ -126,7 +126,7 @@ export struct RadioExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/l-1kgSoNRcSyIFmduXHBdg/zh-cn_image_0000002834464811.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6AF4909BE0252A60EF3C1F718A806B579DAF8B6220C67E71120B60F0BAD16B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/sXIF_sQgT6aM4Ul5nltg2Q/zh-cn_image_0000002838523499.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=D22315508A406D5B07F99C73BDF7C7B81844BD1BDDB516D7765D20774566330E)
 
 为不同Swiper页中的Radio设置独立的group值，实现各季节活动选项的隔离与独立选择。
 
@@ -202,4 +202,4 @@ export struct RadioSwiperSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/4uYGLy5jTKKxZB7EeXQBDA/zh-cn_image_0000002806145062.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=6689C8F6C8C27FCDF12384CD6E7AAF16C582B1BD9460C33BAF1447E90C8F67D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ynoomzvSQo-kfx8I_jW1yw/zh-cn_image_0000002810523596.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C61AF702885182E3BD8E8AE55B5BEF1C08B22AF70BA699B9B29ACF48A6B5EB4)

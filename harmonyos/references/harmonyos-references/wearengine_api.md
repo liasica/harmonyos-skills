@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wearengin
 title: wearEngine（穿戴设备能力开放）
 breadcrumb: API参考 > 系统 > 硬件 > Wear Engine Kit（穿戴服务） > ArkTS API > wearEngine（穿戴设备能力开放）
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:41+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:5baa5ac86018072a7f92e2f273d8bd209c4e26c45e663f233419f226c7886bbe
+scraped_at: 2026-12-19T07:33:16+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:83606887ba8ae48947164b4e7ec94bfe59abc24689c7c8be788e5edcf52b48b4
 ---
 
 本模块提供手机与穿戴设备侧的交互能力。应用可调用模块内接口实现如下功能：
@@ -2292,7 +2292,7 @@ try {
 | REMOTE\_APP\_NOT\_RUNNING | 201 | 设备侧应用未运行。 |
 | REMOTE\_APP\_RUNNING | 202 | 设备侧应用运行中。 |
 | UNKNOWN\_ERROR | 203 | 未知错误。 |
-| COMMUNICATION\_FAILURE | 206 | 与设备侧应用通信失败。 |
+| COMMUNICATION\_FAILURE | 206 | 与设备侧应用通信失败，具体请参考[常见问题](../harmonyos-guides/wearengine_faq-6.md)。 |
 | COMMUNICATION\_SUCCESS | 207 | 与设备侧应用通信成功。 |
 
 ## P2pResult
@@ -3080,9 +3080,7 @@ try {
 | data | [SensorData](wearengine_api.md#sensordata)[] | 否 | 是 | 传感器正常上报的数据内容。 |
 | errorCode | number | 否 | 是 | 错误码，含义请见[SensorErrorCode](wearengine_api.md#sensorerrorcode)。 |
 
-## on/off订阅事件
-
-### wearEngine.on
+## wearEngine.on('serviceDie')
 
 on(type: 'serviceDie', callback: Callback<void>): void
 
@@ -3129,7 +3127,7 @@ try {
 }
 ```
 
-### wearEngine.off
+## wearEngine.off('serviceDie')
 
 off(type: 'serviceDie', callback?: Callback<void>): void
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/servicecollab
 title: 跨设备互通NDK特性概述
 breadcrumb: 指南 > 系统 > 网络 > Service Collaboration Kit（协同服务） > 跨设备互通NDK（C） > 跨设备互通NDK特性概述
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:32+08:00
+scraped_at: 2026-12-19T07:27:52+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:aa3a2e3de35cc913116a203f959a2e9d8a5bad8bf7f8601d5cb0cfda1dda7522
+content_hash: sha256:c485f2241416840005554d115f70fc0698522bda6eb14f8d6ec6470a767809a8
 ---
 
 跨设备互通提供相机、扫描以及图库（图片和视频）的跨设备调用能力，TV、Tablet或PC/2in1设备可以调用Phone的相机、扫描、图库等功能。
@@ -18,7 +18,7 @@ content_hash: sha256:aa3a2e3de35cc913116a203f959a2e9d8a5bad8bf7f8601d5cb0cfda1dd
 
 如果同一组网下有多台Phone或Tablet设备，用户可以选择不同的设备进行拍摄。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/9eqDsmM8RLWzc7ndAagE-g/zh-cn_image_0000002834385519.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145732Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAF7CC5358E2EF1591E9531E1B3EE1AE837C1DEF327FC5EDB286DDEA7365A43E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Ipd_oMuOTd2cm3LAfrPMfA/zh-cn_image_0000002810364306.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=E954F295FA7D68236C83702077086FEF42A5465DFB679242CD2A7FE4EED71A4C)
 
 ## 运作机制
 
@@ -28,7 +28,7 @@ content_hash: sha256:aa3a2e3de35cc913116a203f959a2e9d8a5bad8bf7f8601d5cb0cfda1dd
 
    a. 通过系统的分布式协同框架，同账号下的本端设备（PC/2in1设备/Tablet）与远端设备（Phone/Tablet）自动建立连接。系统将自动完成设备的发现、连接、认证等流程，通过[HMS\_ServiceCollaboration\_GetCollaborationDeviceInfos](../harmonyos-references/servicecollaboration-capi-module.md#hms_servicecollaboration_getcollaborationdeviceinfos)接口提供可用的具有相机、扫描和图库能力的远端设备信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/1zxecKD0SquFf0IH5J9Stw/zh-cn_image_0000002805985834.png?HW-CC-KV=V1&HW-CC-Date=20261215T145732Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9479AE4EF32C784BAA887570B5D5786BBC6ABB95D6CD0B8B7A12C498416A127)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/9b9wSmLQTF6kXFs-k-E_wQ/zh-cn_image_0000002838524207.png?HW-CC-KV=V1&HW-CC-Date=20261218T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8683EDCEA60EC4FE300B2A7E8E870643D8023AD8F669B50BAE6F3647EC20256)
 
    b. 通过[HMS\_ServiceCollaboration\_StartCollaboration](../harmonyos-references/servicecollaboration-capi-module.md#hms_servicecollaboration_startcollaboration)或者[HMS\_ServiceCollaboration\_StartCollaborationV2](../harmonyos-references/servicecollaboration-capi-module.md#hms_servicecollaboration_startcollaborationv2)拉起对应跨设备互通能力，通过[HMS\_ServiceCollaboration\_StopCollaboration](../harmonyos-references/servicecollaboration-capi-module.md#hms_servicecollaboration_stopcollaboration)终止跨设备互通能力。分布式协同框架会将远端拍摄状态信息实时回传到应用侧，应用侧会根据错误码做相关提示。
 

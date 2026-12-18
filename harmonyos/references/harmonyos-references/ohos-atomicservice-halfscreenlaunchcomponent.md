@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-atom
 title: HalfScreenLaunchComponent
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > AtomicService > HalfScreenLaunchComponent
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:43+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:74b4a3dd83c2919a2aa663ffdab3e410c44e7105b428ba34b2e0e8d9bf116960
+scraped_at: 2026-12-19T07:31:00+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:10d9f41238b26a780ab288f3ff40013ce6b0a55f191c6bc4c3739938ef6233d8
 ---
 
 半屏嵌入式启动元服务组件，当被拉起方未授权嵌入式运行元服务时，宿主将使用跳出式拉起元服务。
@@ -48,13 +48,13 @@ HalfScreenLaunchComponent({ content: Callback<void>, appId: string, options?: At
 | appId | string | 是 | - | 元服务appId。 |
 | options | [AtomicServiceOptions](js-apis-app-ability-atomicserviceoptions.md) | 否 | - | 拉起元服务参数。不填时使用默认参数拉起元服务。 |
 | onError | [ErrorCallback](js-apis-base.md#errorcallback) | 否 | - | 被拉起的元服务在运行过程中发生异常时触发本回调。 |
-| onTerminated | [Callback](js-apis-base.md#callback)<[TerminationInfo](ts-container-embedded-component.md#terminationinfo)> | 否 | - | 被拉起的嵌入式运行元服务通过点击元服务退出按钮、手势侧滑、调用[terminateSelfWithResult](js-apis-inner-application-uiabilitycontext.md#terminateselfwithresult)或者[terminateSelf](js-apis-inner-application-uiabilitycontext.md#terminateself)正常退出时，触发本回调。 |
+| onTerminated | [Callback](js-apis-base.md#callback)<[TerminationInfo](ts-container-embedded-component.md#terminationinfo)> | 否 | - | 被拉起的嵌入式运行元服务通过点击元服务退出按钮、手势侧滑、调用[terminateSelfWithResult()](js-apis-inner-application-uiabilitycontext.md#terminateselfwithresult)或者[terminateSelf()](js-apis-inner-application-uiabilitycontext.md#terminateself)正常退出时，触发本回调。 |
 | onReceive20+ | [Callback](js-apis-base.md#callback)<Record<string, Object>> | 否 | - | 被拉起的嵌入式运行元服务通过[@ohos.window (窗口)](arkts-apis-window.md)调用相关API时，触发本回调。  **元服务API：** 从API version 20开始，该接口支持在元服务中使用。 |
 
 **说明** 
 
-* 若元服务通过调用[terminateSelfWithResult](js-apis-inner-application-uiabilitycontext.md#terminateselfwithresult)退出，该方法携带的信息会传给回调函数的入参；
-* 若元服务通过调用[terminateSelf](js-apis-inner-application-uiabilitycontext.md#terminateself)退出，上述回调函数的入参中，"code"取默认值"0"，"want"为"undefined"。
+* 若元服务通过调用[terminateSelfWithResult()](js-apis-inner-application-uiabilitycontext.md#terminateselfwithresult)退出，该方法携带的信息会传给回调函数的入参；
+* 若元服务通过调用[terminateSelf()](js-apis-inner-application-uiabilitycontext.md#terminateself)退出，上述回调函数的入参中，"code"取默认值"0"，"want"为"undefined"。
 
 ## 示例
 

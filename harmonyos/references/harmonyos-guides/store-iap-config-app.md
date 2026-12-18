@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/store-iap-con
 title: 配置应用
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > 数字商品服务 > 启用数字商品服务 > 配置应用
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:03+08:00
+scraped_at: 2026-12-19T07:28:29+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:e756177b22915d9f55387e7c1362100fc407660c9ba64363427303f8b0a0e99b
+content_hash: sha256:7c26498d6abf13c77819d672de2472ad55735da768fa3b66ea59a12b8281a5d5
 ---
 
 接入数字商品服务前，需要先完成应用的bundleName配置和应用身份信息配置。
@@ -35,7 +35,7 @@ content_hash: sha256:e756177b22915d9f55387e7c1362100fc407660c9ba64363427303f8b0a
    * 下图中的APPID可用于服务器API接口请求。
    * 如果开发者应用的compatibleSdkVersion>=14，则接入IAP Kit不要求开发者[添加公钥指纹](application-dev-overview.md#条件必选添加公钥指纹)以及配置应用身份信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/s6yi7knaQHWNnGwnEZv-bQ/zh-cn_image_0000002834465953.png?HW-CC-KV=V1&HW-CC-Date=20261215T145803Z&HW-CC-Expire=31536000000&HW-CC-Sign=2653BC6E236B6AEBE86B56D6EEB7EFCC4988664B6DFEA7439FB1742546588036)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/oTDfNsazR7SlWffpAE8DWQ/zh-cn_image_0000002810524736.png?HW-CC-KV=V1&HW-CC-Date=20261218T232829Z&HW-CC-Expire=31536000000&HW-CC-Sign=67329FE3391FAD8245FC59EFF2E306D567B36D4BA7EAF96CA37D68CF2B9EF66F)
 2. 在工程“entry/src/main/module.json5”的**module**节点增加如下**client\_id**属性配置，用于数字商品服务接口的应用身份鉴权。
 
    ```json5

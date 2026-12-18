@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.nearlink.ssap (星闪SSAP连接能力)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.nearlink.ssap (星闪SSAP连接能力)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:59+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:039883b8f0ea5229dfdbfa0891f34222260c8635a7190677cdd8a5758366e927
+scraped_at: 2026-12-19T07:32:27+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2adc090c0f72d24fbea881768e704e4655356acc9a09c51bf033a1031824c2cf
 ---
 
 本模块提供了星闪服务交互协议（SparkLink Service Access Protocol，SSAP）连接功能，包括创建客户端与服务端、连接管理、服务发现、属性读写与通知、MTU协商等。
@@ -1154,7 +1154,7 @@ try {
 
 sendResponse(response: ServerResponse): void
 
-回复客户端读写请求。收到[ssap.onPropertyRead](js-apis-nearlink-ssap.md#onpropertyread)或[ssap.onPropertyWrite](js-apis-nearlink-ssap.md#onpropertywrite)上报的请求后，调用本接口向对应客户端回复数据。
+回复客户端读写请求。收到[onPropertyRead](js-apis-nearlink-ssap.md#onpropertyread)或[onPropertyWrite](js-apis-nearlink-ssap.md#onpropertywrite)上报的请求后，调用本接口向对应客户端回复数据。
 
 **起始版本：** 26.0.0
 

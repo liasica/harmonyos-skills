@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-
 title: http_interceptor.h
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > C API > 头文件 > http_interceptor.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:07+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:debe632b842122d418db32c85f8d4bb6bf73d0488bd954ffc2a9e4402397090b
+scraped_at: 2026-12-19T07:32:36+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:175ff466f6117febe0033bc3b424098840399dffa61d1566243fad2afd38149e
 ---
 
 ## 概述
@@ -59,8 +59,8 @@ int32_t OH_Http_AddReadOnlyInterceptor(struct OH_Http_Interceptor *interceptor)
 添加一个HTTP全局只读拦截器。
 
 * 当前仅支持只读响应（OH\_STAGE\_RESPONSE）拦截器。
-* 拦截器添加后将持续生效，开发者需显式调用接口释放资源。可调用[OH\_Http\_RemoveInterceptor](capi-net-http-interceptor-h.md#oh_http_removeinterceptor)移除单个拦截器，或调用[OH\_Http\_RemoveAllInterceptors](capi-net-http-interceptor-h.md#oh_http_removeallinterceptors)移除整组拦截器以释放资源。
-* 支持按需启动控制。若拦截器[OH\_Http\_Interceptor](capi-netstack-http-interceptor.md)的 enabled 属性设为 0，调用添加接口后拦截器不会立即启动，后续需调用[OH\_Http\_StartAllInterceptors](capi-net-http-interceptor-h.md#oh_http_startallinterceptors)接口以启用拦截器。若enabled 属性设为 1，也可调用[OH\_Http\_StopAllInterceptors](capi-net-http-interceptor-h.md#oh_http_stopallinterceptors)接口以停用拦截器。
+* 拦截器添加后将持续生效，开发者需显式调用接口释放资源。可调用[OH\_Http\_RemoveInterceptor()](capi-net-http-interceptor-h.md#oh_http_removeinterceptor)移除单个拦截器，或调用[OH\_Http\_RemoveAllInterceptors()](capi-net-http-interceptor-h.md#oh_http_removeallinterceptors)移除整组拦截器以释放资源。
+* 支持按需启动控制。若拦截器[OH\_Http\_Interceptor](capi-netstack-http-interceptor.md)的 enabled 属性设为 0，调用添加接口后拦截器不会立即启动，后续需调用[OH\_Http\_StartAllInterceptors()](capi-net-http-interceptor-h.md#oh_http_startallinterceptors)接口以启用拦截器。若enabled 属性设为 1，也可调用[OH\_Http\_StopAllInterceptors()](capi-net-http-interceptor-h.md#oh_http_stopallinterceptors)接口以停用拦截器。
 
 **系统能力：** SystemCapability.Communication.NetStack
 
@@ -90,8 +90,8 @@ int32_t OH_Http_AddWritableInterceptor(struct OH_Http_Interceptor *interceptor)
 
 添加一个HTTP全局可修改拦截器。
 
-* 拦截器添加后将持续生效，开发者需显式调用接口释放资源。可调用[OH\_Http\_RemoveInterceptor](capi-net-http-interceptor-h.md#oh_http_removeinterceptor)移除单个拦截器，或调用[OH\_Http\_RemoveAllInterceptors](capi-net-http-interceptor-h.md#oh_http_removeallinterceptors)移除整组拦截器以释放资源。
-* 支持按需启动控制。若拦截器[OH\_Http\_Interceptor](capi-netstack-http-interceptor.md)的 enabled 属性设为 0，调用添加接口后拦截器不会立即启动，后续需调用[OH\_Http\_StartAllInterceptors](capi-net-http-interceptor-h.md#oh_http_startallinterceptors)接口以启用拦截器。若enabled 属性设为 1，也可调用[OH\_Http\_StopAllInterceptors](capi-net-http-interceptor-h.md#oh_http_stopallinterceptors)接口以停用拦截器。
+* 拦截器添加后将持续生效，开发者需显式调用接口释放资源。可调用[OH\_Http\_RemoveInterceptor()](capi-net-http-interceptor-h.md#oh_http_removeinterceptor)移除单个拦截器，或调用[OH\_Http\_RemoveAllInterceptors()](capi-net-http-interceptor-h.md#oh_http_removeallinterceptors)移除整组拦截器以释放资源。
+* 支持按需启动控制。若拦截器[OH\_Http\_Interceptor](capi-netstack-http-interceptor.md)的 enabled 属性设为 0，调用添加接口后拦截器不会立即启动，后续需调用[OH\_Http\_StartAllInterceptors()](capi-net-http-interceptor-h.md#oh_http_startallinterceptors)接口以启用拦截器。若enabled 属性设为 1，也可调用[OH\_Http\_StopAllInterceptors()](capi-net-http-interceptor-h.md#oh_http_stopallinterceptors)接口以停用拦截器。
 
 **系统能力：** SystemCapability.Communication.NetStack
 
@@ -181,7 +181,7 @@ int32_t OH_Http_StartAllInterceptors(int32_t groupId)
 
 启用指定组ID的所有HTTP拦截器。
 
-* 调用[OH\_Http\_StopAllInterceptors](capi-net-http-interceptor-h.md#oh_http_stopallinterceptors)停止拦截器。
+* 调用[OH\_Http\_StopAllInterceptors()](capi-net-http-interceptor-h.md#oh_http_stopallinterceptors)停止拦截器。
 
 **系统能力：** SystemCapability.Communication.NetStack
 
@@ -211,7 +211,7 @@ int32_t OH_Http_StopAllInterceptors(int32_t groupId)
 
 停用指定组ID的所有HTTP拦截器。
 
-* 调用[OH\_Http\_StartAllInterceptors](capi-net-http-interceptor-h.md#oh_http_startallinterceptors)重新启用拦截器。
+* 调用[OH\_Http\_StartAllInterceptors()](capi-net-http-interceptor-h.md#oh_http_startallinterceptors)重新启用拦截器。
 
 **系统能力：** SystemCapability.Communication.NetStack
 

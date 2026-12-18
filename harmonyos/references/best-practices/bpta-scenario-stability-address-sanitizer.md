@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-scenario-s
 title: 地址越界类问题案例
 breadcrumb: 最佳实践 > 稳定性 > 稳定性案例 > 地址越界类问题案例
 category: best-practices
-scraped_at: 2026-12-16T17:15:29+08:00
+scraped_at: 2026-12-19T07:35:42+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:209997970c60f7899b2c8f412b58c8118c44f68b0385bfac7bd09f10bfa16b2d
+content_hash: sha256:c8a3254f453f7dd15e44253f5e65b66bfdcf75f93d4942015c749b3d4ca017a8
 ---
 
 本文按照[地址越界类问题分析方法](bpta-stability-address-illegal-way.md)的流程展开，以实际案例的形式指导开发者如何从CppCrash日志出发，分析、定位，修复地址越界问题。开发者可阅读[地址越界类问题检测](../doccenter-app-quality/bpta-stability-ram-detection.md)了解系统检测地址越界问题的原理和机制。
@@ -62,7 +62,7 @@ lr:0000005af25e9480 sp:0000007fba087420 pc:0000005af07df83c
 
 首先从日志可以看到这是一个SIGSEGV(SEGV\_MAPERR)的问题，这表示进程试图访问一个不存在的内存地址，或者试图访问一个没有映射到进程地址空间的内存地址。这种情况通常是由于程序中的指针错误或内存泄漏引起。接下来就要解栈初步定位出问题的代码行，根据llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）反编译#00号栈，可以看到该栈对应下图中黄色高亮代码行，该代码行在对裸指针做类型转换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/hGplSXcYTl-1CEZo_od1wg/zh-cn_image_0000002835662927.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BFC864E20B3AEC72FA4C7944A9A823786CD13B76810F6781991FE0E74F5146C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/eqQ4_rThTSKmvRFcHOGFJQ/zh-cn_image_0000002810391344.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=80315A4487F5853ADE06DA1FD2B8CDB8380FCB9E2FC9E1C6BF1B9C218819297A)
 
 用llvm-objdump工具解该栈的地址，发现出问题的是x8寄存器，从当前指针里面取其中的第一个成员（虚表地址）取到了一个异常地址，从中偏移-80取内容的时候挂了。
 
@@ -83,15 +83,15 @@ lr:0000005af25e9480 sp:0000007fba087420 pc:0000005af07df83c
 
 前方的代码如下，从fnode指针中获取其成员时出现故障，通过汇编和代码初步定位可能是地址中的内存被覆盖。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/vUe978_qQn6RN66qFBSzbg/zh-cn_image_0000002835942929.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=059A12C54F8B2441F7EDD57D860CF6A29170C47E67C16E52834E2A3B583518D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/iARYUhNjTyGe5aDuaHMHrg/zh-cn_image_0000002810551354.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=08DB5E88397FE3A25894DD5118B0B42D0D729F820EF5E286938AB45E30E71692)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/G82nOhkEQmmpQMl5DPFJoA/zh-cn_image_0000002807502936.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=6650C8301CD8E436ED0770B87BA82A0009C2E62915BDFD39946646765F0832C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/T96hPQBUTBeYSedefdY1Uw/zh-cn_image_0000002838671283.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2CB9B4FD7F3B53085359E2A5CFDF05A7E229C4C6E4E69FF4E2AEF1A09A2D0A3)
 
 **第二步：场景分析**
 
 通过走读代码，发现可疑点，几个地址越界问题的流水日志都有一个共同点，存在设置声音的操作。最终决定增加设置声音的测试用例进行压测。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/2ifvDtRmQVSaL9ndgBNmwA/zh-cn_image_0000002807782928.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1B08506265CA8A4D30C34E3617BB4CDC3EF7BFFD2B53CCAC9500E71C5F7A434)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/bBv__o7xTfmTpXIIi0MEzw/zh-cn_image_0000002838551273.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=30B2D1104EE924067D1F00803CD019AE00E18FC762FC3D8139B3A5DD8BDF44DB)
 
 **第三步：内存特征分析**
 
@@ -122,11 +122,11 @@ lr:0000005af25e9480 sp:0000007fba087420 pc:0000005af07df83c
 
 从指令add x0, x0, #864可以看出，在执行bl跳转之前，x0寄存器的值被偏移了864字节，目的是定位到类中的某个成员变量。为确定该偏移对应的具体成员，可通过gdb的ptype /o命令查看类的内存布局。如图所示，864字节的偏移恰好对应NG::FrameNode结构体中的成员变量accessibilityProperty\_的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/aKWul6W3TXSKZ2zuWcrApA/zh-cn_image_0000002835662929.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=62610E0AC7254198073859FD344C6B281C3E39918B0B00980A909FBA828ABB83)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/AzwTcbU9Toyo407_CJH38A/zh-cn_image_0000002838671285.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=848B78C3DC5CA5B0E5B7A348A2A18EAEAB95D3356B8A371883A8F00ED7CBD1E6)
 
 因此可判断，此时的x0指向的就是accessibilityProperty\_成员的地址。紧随其后的bl指令跳转至0xa5f814（DynamicCast），该函数会以x0为实参，对其执行虚表查找，并尝试进行向下类型转换。看x0的内存布局，和FrameNode结构体内存大小也能对上。说明FrameNode是正常的，但是里面的这个成员的指针指向的内容异常了，如下图所示5c3eb6ad68地址的值异常，可能是accessibilityProperty\_这个指针本身被踩，也可能是这个对象的内容被踩。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/zBfxQetKQa6DOZ1PdoPeHg/zh-cn_image_0000002835942931.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E4C7AE4209ED0D0AA604B45A81064E62ED52A68FA86302EC028990416E29210)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/hiYT8dntTBmk_zJ_9z0JUg/zh-cn_image_0000002838551279.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=F821CD4525ADB1FF0833711FDC08779A9689238A725432F8A297CBFAA50CEEEB)
 
 **第四步：用例部署**
 
@@ -193,18 +193,18 @@ Tid:3609, Name:ohos.sceneboard
 
 看汇编hwasan抓到tag不对了，从汇编看就是x0寄存器不对，也就是dest的指针有问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/jRGNQdppQGq4CrR7_YMTGQ/zh-cn_image_0000002807502938.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFDB767E1F8501DB41DE9F634CFC1626CE1A7A055E91B5961E28BEAC76C77656)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/JOVvKAA-Sy6kFjPGW_Ts5g/zh-cn_image_0000002838551275.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8D0580AAE4EC77B477C9119D33C9286D84E87749EDE2B0D7C1B38623A521245)
 
 向前回栈看：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/GwbCgwSUTvmju4GQU5yApQ/zh-cn_image_0000002807782930.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=0413401103548DA9F3E3E8E8C8DFC44AA6FC907E874D9B7C7428CDD33F0AFFA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/wPHKu6x-QiScxj5DIlWfRw/zh-cn_image_0000002810551356.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=39AF9189516677E702F065755C1E5043BC3B07357C989707EA3394A8BC86CF73)
 
 结合反编译第一个参数，是音频audiorenderer传过来找soundpool要数据填充的目的地址，看是否提前释放导致野指针了。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/kKEjVVg3RXeH16J5YULk2A/zh-cn_image_0000002835662931.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFDE2C31F50712E451500596B6040AEE1FA27FCD895C8F3A45CB68793379E485)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ckzIxKvSRDKeS8jSI0STfg/zh-cn_image_0000002838671287.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CDE5965779A28DECDC960F6BD2AB73B25DA5F4E50CAC9993A939DA0DE4719D9)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/IX_WQgINRFC7F7wUX93FUA/zh-cn_image_0000002835942933.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=94135E42F6E5A5BCECD9961AABBF837835A9675D264AAFCE0833ABB385875F55)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/N7LvoOkIQpeNsPNiVGpMIQ/zh-cn_image_0000002838671289.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=713939DC0755FCB091ECBB1230745021F8D35BDE008E68AECC77BA13A84AE099)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/7bN_WBkBR7OAdGhjbmBBZQ/zh-cn_image_0000002807502940.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=11A8B99429B1AFB675076BF9DFCDAF20E51B8B27D29E492F1275383E32C0E2BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/OEk6XxEFS2GDk_PteR_3XA/zh-cn_image_0000002810391352.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=D861B136061502D4216B33089B3F830BF3E0ACD1E9D5530A1612CB1334BE1034)
 
 问题已明确是Use-After-Free问题，GetBufferDesc函数将cbBuffer\_的裸指针返回出去，另一个线程将RendererInClientInner销毁了，生命周期不一致导致了Use-After-Free问题。

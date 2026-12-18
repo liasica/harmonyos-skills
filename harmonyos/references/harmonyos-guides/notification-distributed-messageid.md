@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-
 title: 清除跨设备场景下的重复通知
 breadcrumb: 指南 > 应用服务 > Notification Kit（用户通知服务） > 跨设备协同通知 > 清除跨设备场景下的重复通知
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:16+08:00
+scraped_at: 2026-12-19T07:28:45+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:e4b5e70d487041339ea7a3374e5bcaed5757a281017c80ddadafe83934b16a8d
+content_hash: sha256:911e4c05a3820810e4993895ac8c8144c0f767dc036d90ded2a2f8f396ff86be
 ---
 
 从API version 20开始，为了避免不同渠道发布的通知重复打扰用户（例如，手机协同到当前设备的通知与Push推送服务发布的通知重复），可以使用通知去重功能，清除跨设备场景下的重复通知。
@@ -18,7 +18,7 @@ content_hash: sha256:e4b5e70d487041339ea7a3374e5bcaed5757a281017c80ddadafe83934b
 
 **图1** 全场景通知去重流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/9bV61OYuSVyKZX7BUf8j9g/zh-cn_image_0000002834466265.png?HW-CC-KV=V1&HW-CC-Date=20261215T145816Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0B405094C46770C86ACF9404FB1BE40054824787B19B5E671F20D4CCD7C5F48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/N-25WBX-Qyix54C0JgFTlA/zh-cn_image_0000002810525046.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=E73B04C52D7A8909FE1DA9990D3F81DD7F7BD444293C2F12FBF1A806F3E1DCF9)
 
 ## 约束条件
 

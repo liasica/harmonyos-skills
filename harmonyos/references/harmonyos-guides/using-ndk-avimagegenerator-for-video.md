@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-ndk-avi
 title: 使用AVImageGenerator获取视频帧(C/C++)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(C/C++) > 媒体信息查询 > 使用AVImageGenerator获取视频帧(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:08+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0216cb86ea5b8d55e2a9849aab570698502994dab8606c9e5aa9b882c9e9926b
+scraped_at: 2026-12-19T07:28:18+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:218be97110b58a6890f70cc3b17207d17a612fb268de9330ab906974113b136e
 ---
 
 使用AVImageGenerator可以实现从原始媒体资源中获取指定时间的视频帧，本开发指导将以获取视频帧作为示例，向开发者讲解AVImageGenerator相关功能。
@@ -139,7 +139,7 @@ target_link_libraries(entry PUBLIC libavmetadata_extractor.so libnative_media_co
        int64_t offset = 0; // 媒体源在文件描述符中的偏移量。
        int32_t fileDescribe = -1; // 媒体文件描述符。
        int64_t fileSize = 0; // 媒体文件大小。
-       int32_t options = OH_AVIMAGE_GENERATOR_QUERY_CLOSEST; // OH_AVIMAGE_GENERATOR_QUERY_CLOSEST表示选取离传入时间点最近的关键帧。
+       int32_t options = OH_AVIMAGE_GENERATOR_QUERY_CLOSEST; // OH_AVIMAGE_GENERATOR_QUERY_CLOSEST表示提取距离指定时间点最近的视频帧。
    };
    // ...
    static napi_value OhAvImageGeneratorFetchFrameByTime(napi_env env, napi_callback_info info)
@@ -179,7 +179,7 @@ target_link_libraries(entry PUBLIC libavmetadata_extractor.so libnative_media_co
            napi_throw_error(env, "EFAILED", "FetchFrameByTime failed");
            return nullptr;
        }
-       // 将nativePixelMap对象转换为PixelMapnapi对象。
+       // 将OH_PixelmapNative对象转换为PixelMapnapi对象。
        napi_value pixelmapNapi = nullptr;
        Image_ErrorCode errCode = OH_PixelmapNative_ConvertPixelmapNativeToNapi(env, pixelMap, &pixelmapNapi);
        // 释放OH_PixelmapNative资源。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: ColumnSplit
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 栅格与分栏 > ColumnSplit
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:59+08:00
+scraped_at: 2026-12-19T07:30:42+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:09bdb2e13a98af86d1ac013b43aa4de233e04a6f6b624c7796e8ad6b5b133a7a
+content_hash: sha256:e7bd0c5f1a96fb5888631630836188b6c97ad0b23c88036dbe3f55017fc35ecc
 ---
 
 将子组件纵向布局，并在每个子组件之间插入横向分割线。适用于需要垂直方向上多区域布局且支持动态调整区域大小的场景，如仪表盘界面、可调节高度的上下分区布局等。通过可拖拽的分割线，用户可以灵活调整各区域高度，提升界面交互性和用户体验。
@@ -132,7 +132,7 @@ struct ColumnSplitExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/R7HsCiAVRYGlREq76TJWmQ/zh-cn_image_0000002805987228.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145958Z&HW-CC-Expire=31536000000&HW-CC-Sign=7215A48E1BDB59DBE497E60B6BE8B0C3EA8333E6E7465B7B00A5D9DAC9DC5D4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Pj7-bJNlSJCALrPvr9imhQ/zh-cn_image_0000002838525591.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=52B60BC76944F4A85B9533E6994F408A64D4E43270B53472A9877E5713BDFDC2)
 
 ### 示例2（设置带有间隔的ColumnSplit组件）
 
@@ -162,4 +162,4 @@ struct ColumnSplitDividerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/sJYHKYmdQdyn81NE6Yyn3A/zh-cn_image_0000002834466915.png?HW-CC-KV=V1&HW-CC-Date=20261215T145958Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1D542DDC2E50ED2C3213A715D4FD94201B59871C1AD4AA1BD23BFB3FD40D8FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/5GRGAIAQSt21w6f5rzF4ow/zh-cn_image_0000002810525688.png?HW-CC-KV=V1&HW-CC-Date=20261218T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=69DACC3A9CC65AD1E0D6172879CF9EA7FE5B8350A0CDCE31663546E1AA2470F8)

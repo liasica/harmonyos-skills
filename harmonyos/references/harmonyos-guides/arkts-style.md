@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-style
 title: "@Styles装饰器：定义组件重用样式"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 组件扩展 > @Styles装饰器：定义组件重用样式
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:57+08:00
+scraped_at: 2026-12-19T07:27:08+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:bf38d919a1e51aa7748d014aaafa01470168dcef71d26a45fb77e6d5fe01d41f
+content_hash: sha256:143c203c407a97009d6bb6dad05c523f6cbf4244998eb319cca90576b279f633
 ---
 
 如果每个组件的样式都需要单独设置，在开发过程中会出现大量代码在进行重复样式设置，虽然可以复制粘贴，但为了代码简洁性和后续方便维护，我们推出了可以提炼公共样式进行复用的装饰器[@Styles](../harmonyos-references/ts-custom-component-decorator-styles.md#styles)。
@@ -61,7 +61,7 @@ struct FancyUse {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/gVSvnMS1TKuduGxDAkaWWw/zh-cn_image_0000002805984638.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=1881F30EE10E720666BF85747DCAC63E24850368D6D8CCCD1674D3C9AF41ACD9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/6VCRzIgGRwiYwSVY2pjNoQ/zh-cn_image_0000002810363112.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DFA7435BD3E626B6F2C0B9D1A1BE2BA4C0AC7372013063A978B667432A89501)
 
 ## 限制条件
 
@@ -148,4 +148,4 @@ struct GlobalFancy {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/SHnUGFBrT4iR5ADG8GIsPA/zh-cn_image_0000002834464325.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7F57050432FD3644FE31826656EA2EF5DD10802FB5C1B0F5040297D07725BD4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/EDax3_H8RxWmr7YMPEv30g/zh-cn_image_0000002838523011.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CEFCF0EA15223FD89165AEF37B9EC64B52FA5A312E164E052E4AE84293DBFF2)

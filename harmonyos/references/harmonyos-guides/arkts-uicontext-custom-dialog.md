@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-uiconte
 title: 不依赖UI组件的全局自定义弹出框 (openCustomDialog)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用弹窗 > 弹出框 (Dialog) > 不依赖UI组件的全局自定义弹出框 (openCustomDialog)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:02+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f3be628bf6a72f48a0ce3727316fe82d293340fbc2dc0bba45f3d6bf05eeceac
+scraped_at: 2026-12-19T07:27:14+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:b6958a71eb34efcb70a3040fe1f6782c554f7eaa45b50d1edf43487e9972391b
 ---
 
 在广告、中奖、警告、软件更新等与用户交互响应操作的场景下，可以使用UIContext中获取到的PromptAction对象提供的[openCustomDialog](../harmonyos-references/arkts-apis-uicontext-promptaction.md#opencustomdialog12)接口来实现自定义弹出框。相较于[CustomDialogController](../harmonyos-references/ts-methods-custom-dialog-box.md#customdialogcontroller)优势点在于页面解耦，支持动态刷新[update](../harmonyos-references/js-apis-arkui-componentcontent.md#update)。
@@ -55,12 +55,12 @@ content_hash: sha256:f3be628bf6a72f48a0ce3727316fe82d293340fbc2dc0bba45f3d6bf05e
    ```typescript
    PromptActionClassNew.ctx.getPromptAction().openCustomDialog(PromptActionClassNew.contentNode, PromptActionClassNew.options)
      .then(() => {
-       hilog.info(DOMAIN, 'testTag', 'testTag', 'OpenCustomDialog complete.');
+       hilog.info(DOMAIN, 'testTag', 'OpenCustomDialog complete.');
      })
      .catch((error: BusinessError) => {
        let message = (error as BusinessError).message;
        let code = (error as BusinessError).code;
-       hilog.error(DOMAIN, 'testTag', 'testTag', `OpenCustomDialog args error code is ${code}, message is ${message}`);
+       hilog.error(DOMAIN, 'testTag', `OpenCustomDialog args error code is ${code}, message is ${message}`);
      })
    ```
 3. 关闭自定义弹出框。
@@ -72,7 +72,7 @@ content_hash: sha256:f3be628bf6a72f48a0ce3727316fe82d293340fbc2dc0bba45f3d6bf05e
    ```typescript
    PromptActionClassNew.ctx.getPromptAction().closeCustomDialog(PromptActionClassNew.contentNode)
      .then(() => {
-       hilog.info(DOMAIN, 'testTag', 'testTag', 'CloseCustomDialog complete.');
+       hilog.info(DOMAIN, 'testTag', 'CloseCustomDialog complete.');
        if (this.contentNode !== null) {
          this.contentNode.dispose();   // 释放contentNode
        }
@@ -80,7 +80,7 @@ content_hash: sha256:f3be628bf6a72f48a0ce3727316fe82d293340fbc2dc0bba45f3d6bf05e
      .catch((error: BusinessError) => {
        let message = (error as BusinessError).message;
        let code = (error as BusinessError).code;
-       hilog.error(DOMAIN, 'testTag', 'testTag', `CloseCustomDialog args error code is ${code}, message is ${message}`);
+       hilog.error(DOMAIN, 'testTag', `CloseCustomDialog args error code is ${code}, message is ${message}`);
      })
    ```
 
@@ -101,12 +101,12 @@ this.contentNode.update(new Params('update'))
 ```typescript
 PromptActionClassNew.ctx.getPromptAction().updateCustomDialog(PromptActionClassNew.contentNode, options)
   .then(() => {
-    hilog.info(DOMAIN, 'testTag', 'testTag', 'UpdateCustomDialog complete.');
+    hilog.info(DOMAIN, 'testTag', 'UpdateCustomDialog complete.');
   })
   .catch((error: BusinessError) => {
     let message = (error as BusinessError).message;
     let code = (error as BusinessError).code;
-    hilog.error(DOMAIN, 'testTag', 'testTag', `UpdateCustomDialog args error code is ${code}, message is ${message}`);
+    hilog.error(DOMAIN, 'testTag', `UpdateCustomDialog args error code is ${code}, message is ${message}`);
   })
 ```
 
@@ -187,7 +187,7 @@ export struct CustomDialogComponentWithTransition {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/nRaaI4AWTPu_i_iWPdv4Ww/zh-cn_image_0000002834464825.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2C836129BB731F48CEF08AE1FC1374E8FAFA79AE1FE45AF2936DFED78421467)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/_2sw8rUnT_GQq7A_Ehjpgg/zh-cn_image_0000002838523513.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F66518CBA916104A99370C7FA683C4F4CD8DAE5F8249653440423A6E545FB38)
 
 ## 设置弹出框避让软键盘的距离
 
@@ -244,7 +244,7 @@ export struct CustomDialogWithKeyboardAvoidDistance {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/uEwsjXIJQ1W_FxMzHbV-mA/zh-cn_image_0000002806145076.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=777FA9BFF30A55AA16F824677CAD4644E3904258D455BDF5C4791281AB6D5D40)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/b48V0tTQRyuqAa5qQ_jbTA/zh-cn_image_0000002810523610.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=23FBFDE07211F8C5AA45D5917DEB35C056001ED973F83490803D77F1C46733F5)
 
 ## 完整示例
 
@@ -277,12 +277,12 @@ export class PromptActionClassNew {
     if (PromptActionClassNew.contentNode !== null) {
       PromptActionClassNew.ctx.getPromptAction().openCustomDialog(PromptActionClassNew.contentNode, PromptActionClassNew.options)
         .then(() => {
-          hilog.info(DOMAIN, 'testTag', 'testTag', 'OpenCustomDialog complete.');
+          hilog.info(DOMAIN, 'testTag', 'OpenCustomDialog complete.');
         })
         .catch((error: BusinessError) => {
           let message = (error as BusinessError).message;
           let code = (error as BusinessError).code;
-          hilog.error(DOMAIN, 'testTag', 'testTag', `OpenCustomDialog args error code is ${code}, message is ${message}`);
+          hilog.error(DOMAIN, 'testTag', `OpenCustomDialog args error code is ${code}, message is ${message}`);
         })
     }
   }
@@ -292,12 +292,12 @@ export class PromptActionClassNew {
     if (PromptActionClassNew.contentNode !== null) {
       PromptActionClassNew.ctx.getPromptAction().closeCustomDialog(PromptActionClassNew.contentNode)
         .then(() => {
-          hilog.info(DOMAIN, 'testTag', 'testTag', 'CloseCustomDialog complete.');
+          hilog.info(DOMAIN, 'testTag', 'CloseCustomDialog complete.');
         })
         .catch((error: BusinessError) => {
           let message = (error as BusinessError).message;
           let code = (error as BusinessError).code;
-          hilog.error(DOMAIN, 'testTag', 'testTag', `CloseCustomDialog args error code is ${code}, message is ${message}`);
+          hilog.error(DOMAIN, 'testTag', `CloseCustomDialog args error code is ${code}, message is ${message}`);
         })
     }
   }
@@ -309,12 +309,12 @@ export class PromptActionClassNew {
     if (PromptActionClassNew.contentNode !== null) {
       PromptActionClassNew.ctx.getPromptAction().updateCustomDialog(PromptActionClassNew.contentNode, options)
         .then(() => {
-          hilog.info(DOMAIN, 'testTag', 'testTag', 'UpdateCustomDialog complete.');
+          hilog.info(DOMAIN, 'testTag', 'UpdateCustomDialog complete.');
         })
         .catch((error: BusinessError) => {
           let message = (error as BusinessError).message;
           let code = (error as BusinessError).code;
-          hilog.error(DOMAIN, 'testTag', 'testTag', `UpdateCustomDialog args error code is ${code}, message is ${message}`);
+          hilog.error(DOMAIN, 'testTag', `UpdateCustomDialog args error code is ${code}, message is ${message}`);
         })
     }
   }
@@ -396,4 +396,4 @@ export struct OpenDialogAndUpdate {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/re0IL-mHTJSLBXcY22dHpw/zh-cn_image_0000002834384833.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=855B9286873AF4CABCA3BBA09740DB814EEBE63460D20C4424038E6F647E14E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/APybaWm_TY6UGU-aUCqLaw/zh-cn_image_0000002838483543.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=D986B6DCEE56F4217B6AD2F35C4E5C26982400B234858C89984130A2EA901885)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-applicatio
 title: 应用切面编程设计
 breadcrumb: 最佳实践 > 应用架构 > 应用切面编程设计
 category: best-practices
-scraped_at: 2026-12-16T17:15:16+08:00
+scraped_at: 2026-12-19T07:35:23+08:00
 doc_updated_at: 2026-11-03
-content_hash: sha256:55bd25dd88158b9ecdb28392c0eec6441e1cb46e2e2d682aae69ea24f5453c98
+content_hash: sha256:4c93091acf1a20742460b5995f8af5ec9c244fbe6acf486d0141d4822a93ae43
 ---
 
 ## 概述
@@ -32,24 +32,24 @@ HarmonyOS主要通过插桩机制来实现切面编程，并提供了[Aspect](..
 addBefore()、addAfter()、replace()接口的原理基于class的ECMAScript语义，即类的静态方法是类的属性，类的实例方法是类的原型对象(prototype)的属性。
 
 **图1** class的ECMAScript语义示意  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/jkCykR9ATZqmCiuVsZ6trg/zh-cn_image_0000002835387291.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FDAC49F93847AF47548620ED57E0065BA07146A1D15FE8957AE8D3E0EE91592 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/I957j_VwSf-SRiPoO3gElg/zh-cn_image_0000002838552847.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=419E0A6ACC11E74A490CF90033FED7A3E08AD32FFCC271A77485E2AA14E977D9 "单击放大")
 
 ### 原理解析
 
 类的实例有一个属性\_\_proto\_\_（称为原型），它是指向类的prototype的引用，如图2所示。实例调用方法时，会通过\_\_proto\_\_找到类的prototype，再在prototype中找到方法并执行。类的原型对象prototype被所有实例共享，因此修改原型对象中的方法会影响所有实例。
 
 **图2** 类的实例化示意  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/dIq3cZQLSM6hUGpM9GM39g/zh-cn_image_0000002806947632.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=038A4743A51C47F75722822CC533229276A36205EFCEE3DE165355260FFC2652 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/xqRsAN_kRSCXscvd2TEdwQ/zh-cn_image_0000002838672861.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE4E6D5252536343D128524889C155C0F2B78A93607D07B50ED996E9ED875BC1 "单击放大")
 
 原型对象也有原型\_proto\_。类的继承通过原型实现。实例方法调用时，会在原型链上查找方法，找到后执行调用。具体如图3所示。
 
 **图3** 类的原型与继承  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/3b9hFVGxQ7CYnqyUM5aJyw/zh-cn_image_0000002835547257.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=13EE325890CEA1098264BC70602485154C86D5CF869A49522E22F79E9B4A7279 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/ii7L2iBXR4e19I5CD-lUUw/zh-cn_image_0000002810392914.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE950518A5C7FCCF62F8C129A55FAAA4749211F90B83587566A57BDC3850A074 "单击放大")
 
 插桩和替换的操作是将回调参数与原方法组合成新函数，再用新函数替换原方法。具体如图4所示。
 
 **图4** 插桩和替换原理示意图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/FmmOI7BESmuw_BZ-lQHKlw/zh-cn_image_0000002835547253.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A65E61A6731E1906C5368E1D19020BD301D53AE7F8B3C366FBB9DDD338606E1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/EamHUB_aTO2NBKVQlLT7yw/zh-cn_image_0000002810552928.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BCFBCFFDB008A3E45D07CD13E76F74DDDA328EE2B1BF1A71988901392ED53F4 "单击放大")
 
 ### 接口原理的伪代码示例
 

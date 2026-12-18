@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 申请退款
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 直连商户 > 支付并签约 > 申请退款
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:05+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:73b2fbb15234e5d9297a1d1f0c74d8d1a68f3e9ee1a6d51c3a2c563fcd82d8c9
+scraped_at: 2026-12-19T07:34:55+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d85f36e81aca09e04f6857ad8b88c42c7849d5e33e33a1df1fa6d090979644cc
 ---
 
 ## 功能介绍
@@ -65,7 +65,7 @@ content_hash: sha256:73b2fbb15234e5d9297a1d1f0c74d8d1a68f3e9ee1a6d51c3a2c563fcd8
 
 ## 请求示例
 
-```json
+```http
 POST /api/v1/aggr/transactions/refunds HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151442062977847","time":1684132926969,"authId":"120291744647139***","headerSign":"BpOBa8o+gJnKG+vHVI7u********************mVuKDV8iPqNJ+Y8b4XDpSi3FHgjozsWH+uLoTSIg=","bodySign":"lHjrX3dv44zyfu+PO1G+oa9tJi2********************EatA8QTjLPsSPKfM="}
@@ -106,7 +106,7 @@ Accept: application/json
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/passkey
 title: FIDO2（通行密钥服务）
 breadcrumb: API参考 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > C API > 模块 > FIDO2（通行密钥服务）
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:48+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:9f68de561606ff85f124610cf9f7f2a60b032c062a275f3bda43f90d1ae7dccd
+scraped_at: 2026-12-19T07:32:15+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:52f5405b5ff7bb456417abff4ead7145b39fe0cb2bbd0698d7fb37428200064b
 ---
 
 ## 概述
@@ -847,6 +847,8 @@ FIDO2_ErrorCode HMS_FIDO2_authenticate (const FIDO2_CredentialRequestOptions opt
 
 **起始版本：** 6.0.0(20)
 
+**资源释放：** HMS\_FIDO2\_PublicKeyAssertionCredential\_Destroy {publicKeyAssertionCredential}
+
 **参数:**
 
 | 名称 | 描述 |
@@ -908,6 +910,8 @@ FIDO2_ErrorCode HMS_FIDO2_getClientCapability (FIDO2_CapabilityArray ** capabili
 
 **起始版本：** 6.0.0(20)
 
+**资源释放：** HMS\_FIDO2\_CapabilityArray\_Destroy {capability}
+
 **参数:**
 
 | 名称 | 描述 |
@@ -929,6 +933,8 @@ FIDO2_ErrorCode HMS_FIDO2_getPlatformAuthenticator (FIDO2_AuthenticatorMetadataA
 获取支持的平台身份认证器列表。
 
 **起始版本：** 6.0.0(20)
+
+**资源释放：** HMS\_FIDO2\_AuthenticatorMetadataArray\_Destroy {authenticators}
 
 **参数:**
 
@@ -1043,6 +1049,8 @@ FIDO2_ErrorCode HMS_FIDO2_register (const FIDO2_CredentialCreationOptions option
 **申请权限：** ohos.permission.ACCESS\_FIDO2\_ONLINEAUTH
 
 **起始版本：** 6.0.0(20)
+
+**资源释放：** HMS\_FIDO2\_PublicKeyAttestationCredential\_Destroy {publicKeyAttestationCredential}
 
 **参数:**
 

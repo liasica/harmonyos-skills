@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-key-e
 title: 服务端关键事件通知
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > 服务端关键事件通知
 category: harmonyos-references
-scraped_at: 2026-12-15T23:03:30+08:00
+scraped_at: 2026-12-19T07:34:43+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:470cc8f26ee52e722a6ec4d869fe35e85cc3898d97546c1fb9eb8688ca4edef1
+content_hash: sha256:78c2d54aa9c5dd36b929f581c34cac37e7b09a46832060cfe68e579ffee0f6c1
 ---
 
 如果接入了IAP Kit订单/订阅功能，建议在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)网站[配置通知接收地址](../harmonyos-guides/iap-set-necessary-parameters.md#配置订单订阅通知接收地址)，用于接收IAP服务器发送的关键事件通知。IAP关键事件通知版本只支持v3。
@@ -57,7 +57,7 @@ content_hash: sha256:470cc8f26ee52e722a6ec4d869fe35e85cc3898d97546c1fb9eb8688ca4
 
 关键事件通知处理流程建议如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/x6y6oW_IQsiftivsH68jzA/zh-cn_image_0000002805988588.png?HW-CC-KV=V1&HW-CC-Date=20261215T150330Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC6410F3BD88BE6A81D1B6776F86FE84A0956B3B499B5D358543770D718826CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/njq8gqCuTs6z6NQ6cu2bpA/zh-cn_image_0000002838526943.png?HW-CC-KV=V1&HW-CC-Date=20261218T233441Z&HW-CC-Expire=31536000000&HW-CC-Sign=09D04811B8CD824F364D8E575D296F10A5CCAAFE2AEA7E241E4A1EAD1BB53DCB)
 
 1. IAP服务器发送订单/订阅关键事件通知。
 2. 应用服务器收到通知请求后，从通知中获取购买Token。

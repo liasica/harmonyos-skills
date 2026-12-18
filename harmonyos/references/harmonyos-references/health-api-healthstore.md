@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-ap
 title: healthStore (运动健康数据服务)
 breadcrumb: API参考 > 应用服务 > Health Service Kit（运动健康服务） > ArkTS API > healthStore (运动健康数据服务)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:19+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:8c7feacb3630be34697151ec67700edc593968dd5a884a88f33d6f0d2e7a71ed
+scraped_at: 2026-12-19T07:34:38+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:7ffc1b9198af47bd5d764e84cd123b4246437a1f9d7f791182398bc7f860dfb4
 ---
 
 本模块提供运动健康数据服务。
@@ -785,7 +785,7 @@ insertDataSource(dataSource: DataSourceBase): Promise<string>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. |
 | [1002700001](errorcode-healthservice.md#section1002700001-系统内部错误) | System internal error. |
 | [1002700002](errorcode-healthservice.md#section1002700002-数据库异常) | Database processing error. |
@@ -861,7 +861,7 @@ readDataSource(request: DataSourceReadRequest): Promise<DataSource[]>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. |
 | [1002700001](errorcode-healthservice.md#section1002700001-系统内部错误) | System internal error. |
 | [1002700002](errorcode-healthservice.md#section1002700002-数据库异常) | Database processing error. |
@@ -926,7 +926,7 @@ updateDataSource(dataSource: DataSource): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. |
 | [1002700001](errorcode-healthservice.md#section1002700001-系统内部错误) | System internal error. |
 | [1002700002](errorcode-healthservice.md#section1002700002-数据库异常) | Database processing error. |
@@ -1005,7 +1005,7 @@ saveData(sampleData: SamplePoint[] | SamplePoint): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. |
 | [1002700001](errorcode-healthservice.md#section1002700001-系统内部错误) | System internal error. |
 | [1002700002](errorcode-healthservice.md#section1002700002-数据库异常) | Database processing error. |
@@ -1076,7 +1076,7 @@ saveData(exerciseSequence: ExerciseSequence[] | ExerciseSequence): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. |
 | [1002700001](errorcode-healthservice.md#section1002700001-系统内部错误) | System internal error. |
 | [1002700002](errorcode-healthservice.md#section1002700002-数据库异常) | Database processing error. |
@@ -1195,7 +1195,7 @@ saveData(healthSequence: HealthSequence[] | HealthSequence): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. |
 | [1002700001](errorcode-healthservice.md#section1002700001-系统内部错误) | System internal error. |
 | [1002700002](errorcode-healthservice.md#section1002700002-数据库异常) | Database processing error. |
@@ -1300,7 +1300,7 @@ readData<T extends SamplePoint>(request: SamplePointReadRequest): Promise<T[]>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. |
 | [1002700001](errorcode-healthservice.md#section1002700001-系统内部错误) | System internal error. |
 | [1002700002](errorcode-healthservice.md#section1002700002-数据库异常) | Database processing error. |
@@ -1371,7 +1371,7 @@ readData<T extends ExerciseSequence>(request: ExerciseSequenceReadRequest): Prom
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. |
 | [1002700001](errorcode-healthservice.md#section1002700001-系统内部错误) | System internal error. |
 | [1002700002](errorcode-healthservice.md#section1002700002-数据库异常) | Database processing error. |
@@ -1456,7 +1456,7 @@ readData<T extends HealthSequence>(request: HealthSequenceReadRequest): Promise<
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. |
 | [1002700001](errorcode-healthservice.md#section1002700001-系统内部错误) | System internal error. |
 | [1002700002](errorcode-healthservice.md#section1002700002-数据库异常) | Database processing error. |
@@ -1531,7 +1531,7 @@ deleteData(request: SamplePointDeleteRequest | SamplePointDeleteRequest[]): Prom
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. |
 | [1002700001](errorcode-healthservice.md#section1002700001-系统内部错误) | System internal error. |
 | [1002700002](errorcode-healthservice.md#section1002700002-数据库异常) | Database processing error. |
@@ -1596,7 +1596,7 @@ deleteData(request: ExerciseSequenceDeleteRequest | ExerciseSequenceDeleteReques
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. |
 | [1002700001](errorcode-healthservice.md#section1002700001-系统内部错误) | System internal error. |
 | [1002700002](errorcode-healthservice.md#section1002700002-数据库异常) | Database processing error. |
@@ -1660,7 +1660,7 @@ deleteData(request: HealthSequenceDeleteRequest | HealthSequenceDeleteRequest[])
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. |
 | [1002700001](errorcode-healthservice.md#section1002700001-系统内部错误) | System internal error. |
 | [1002700002](errorcode-healthservice.md#section1002700002-数据库异常) | Database processing error. |
@@ -1724,7 +1724,7 @@ deleteData(samplePoint: SamplePoint | SamplePoint[]): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. |
 | [1002700001](errorcode-healthservice.md#section1002700001-系统内部错误) | System internal error. |
 | [1002700002](errorcode-healthservice.md#section1002700002-数据库异常) | Database processing error. |
@@ -1792,7 +1792,7 @@ deleteData(exerciseSequence: ExerciseSequence | ExerciseSequence[]): Promise<voi
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. |
 | [1002700001](errorcode-healthservice.md#section1002700001-系统内部错误) | System internal error. |
 | [1002700002](errorcode-healthservice.md#section1002700002-数据库异常) | Database processing error. |
@@ -1863,7 +1863,7 @@ deleteData(healthSequence: HealthSequence | HealthSequence[]): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. |
 | [1002700001](errorcode-healthservice.md#section1002700001-系统内部错误) | System internal error. |
 | [1002700002](errorcode-healthservice.md#section1002700002-数据库异常) | Database processing error. |
@@ -1933,7 +1933,7 @@ aggregateData<T extends AggregateResult>(request: AggregateRequest | AggregateRe
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. |
 | [1002700001](errorcode-healthservice.md#section1002700001-系统内部错误) | System internal error. |
 | [1002700002](errorcode-healthservice.md#section1002700002-数据库异常) | Database processing error. |
@@ -2022,7 +2022,7 @@ requestAuthorizations(context: common.UIAbilityContext, request: AuthorizationRe
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. |
 
 **示例：**
@@ -2091,7 +2091,7 @@ getAuthorizations(request: AuthorizationRequest): Promise<AuthorizationResponse>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. |
 | [1002701001](errorcode-healthservice.md#section1002701001-网络错误) | Network error. The network is unavailable. |
 | [1002702001](errorcode-healthservice.md#section1002702001-账号未登录) | Account error. The user has not logged in with HUAWEI ID. |
@@ -2155,7 +2155,7 @@ cancelAuthorizations(): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 
 **示例：**
 
@@ -2201,7 +2201,7 @@ syncAll(): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. |
+| [201](errorcode-healthservice.md#health-service-kit调用失败返回201) | Permission verification failed. The application does not have the permission required to call the API. |
 | [801](errorcode-universal.md#section801-该设备不支持此api) | Capability not supported. Failed to call the API due to limited device capabilities. |
 | [1002700001](errorcode-healthservice.md#section1002700001-系统内部错误) | System internal error. |
 | [1002700002](errorcode-healthservice.md#section1002700002-数据库异常) | Database processing error. |

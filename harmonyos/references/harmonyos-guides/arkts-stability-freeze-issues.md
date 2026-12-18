@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-stabili
 title: UI相关应用无响应常见问题
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发调试调优 > UI稳定性故障调试 > UI相关应用无响应常见问题
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:49:53+08:00
-doc_updated_at: 2026-03-09
-content_hash: sha256:c0ef82715760b3e9d75f78786ffa034b814cce2a35f03d9b400639fe18821920
+scraped_at: 2026-12-19T07:27:22+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:662b27c62507e088cab37d283b9632f12f9f8aef9ee8168751e6b22c3db4f5d7
 ---
 
 本文档收集整理了一些常见的会导致应用无响应的ArkUI API错误用法，旨在帮助开发者了解这些错误用法，从而避免在实际应用开发过程中犯类似错误。
@@ -39,7 +39,7 @@ content_hash: sha256:c0ef82715760b3e9d75f78786ffa034b814cce2a35f03d9b400639fe188
 
 相关接口详见[syncLoad](../harmonyos-references/ts-basic-components-image.md#syncload8)。
 
-## 在UI主线程执行耗时任务
+## 主线程执行耗时任务导致非主线程同步等待
 
 **问题现象**
 

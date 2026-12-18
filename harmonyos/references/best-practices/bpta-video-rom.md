@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-video-rom
 title: 视频场景ROM低功耗建议
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 前台任务低功耗 > 前台资源合理使用 > 视频场景ROM低功耗建议
 category: best-practices
-scraped_at: 2026-12-16T17:15:24+08:00
+scraped_at: 2026-12-19T07:35:35+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:95b279d7d2be36d4688c1d681710d5d8822e0a7cb8b6586ead2e0df6bf8c7458
+content_hash: sha256:1ffdb1e5a741039b78cf77ec1ebde030063f27c027f75ceb36a4a3e9e05ff88a
 ---
 
 ## 建议
@@ -34,4 +34,4 @@ fileIo.write(file.fd, str).then((writeLen: number) => {
 
 通过查看storage\_info节点的信息，如下所示：Total Host Write Data表示整机下载文件的总大小（单位为100MB）。建议文件下载的总速率不超过20MB/min。以视频播放10分钟为例，测试前后的Total Host Write Data节点差值应小于或等于2，符合要求。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/AZQ-xi_uQh2ZEggo--D8TQ/zh-cn_image_0000002835386973.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6C04EBA60D06DD899C994C8E7477D0DA6131F697347FF63FD676E46E65740A4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/fkPOGGJ2QXO2CKHVbwD5Iw/zh-cn_image_0000002810551224.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A544F02E34D5EB93745926B20A87DCE293DFEC2D0BA73981E92145D851E13CB "单击放大")

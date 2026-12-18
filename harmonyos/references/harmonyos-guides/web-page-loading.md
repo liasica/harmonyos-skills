@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-page-load
 title: 定位网页加载问题
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > Web调试维测 > 定位网页加载问题
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:19+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:8b030688080965fa5e0f1247e682378b49627000f74db973a8adb8eece40ee15
+scraped_at: 2026-12-19T07:27:27+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:52f8e18f562008b5697acbb6f4ddc79a9aa044dfc64ba7ee03cb2a39995bee13
 ---
 
 Web页面加载失败问题复杂多样，本文详细列举常见问题的排查方法，供开发者快速定位。
@@ -187,7 +187,7 @@ Web页面加载失败问题复杂多样，本文详细列举常见问题的排�
    @Entry
    @Component
    struct WebComponent {
-     controller: WebviewController = new webview.WebviewController();
+     controller: webview.WebviewController = new webview.WebviewController();
      uiContext: UIContext = this.getUIContext();
 
      build() {
@@ -286,7 +286,7 @@ Web页面加载失败问题复杂多样，本文详细列举常见问题的排�
 1. 默认User-Agent：Mozilla/5.0 (Phone;OpenHarmony 6.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 ArkWeb/6.0.0.42 Mobile。
 2. 通过inspect打开网页，查看网络，选择任一请求链接，查看请求标头中的User-Agent信息。
 3. 对比应用的自定义User-Agent和ArkWeb默认User-Agent，查看应用自定义User-Agent是否携带OpenHarmony标识。若加载失败时未携带标识，则设置自定义User-Agent携带OpenHarmony标识查看是否能加载成功；若加载失败时携带了OpenHarmony标识，则设置自定义User-Agent携带Android等其他标识查看是否能加载成功，若加载成功则说明第三方网站未适配OpenHarmony，应推动第三方做适配。 如果需要修改User-Agent，去勾选“使用浏览器默认设置”。 选择自定义User-Agent，输入自己的User-Agent即可。
-4. 修改[UserAgent](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#setcustomuseragent10)后再观察页面是否恢复正常。
+4. 通过[setCustomUserAgent()](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#setcustomuseragent10)修改User-Agent后再观察页面是否恢复正常。
 
 ```typescript
 import { webview } from '@kit.ArkWeb';
@@ -318,4 +318,4 @@ struct WebComponent {
 ## Cookie常见问题定位
 
 * 若Cookie的SameSite属性未显式指定，默认值为Lax。此时，Cookie仅在用户直接导航至源站点时发送，不会在跨站请求（如通过第三方链接跳转）中传递。若需允许跨站请求携带Cookie，需将SameSite设置为None，必须同时设置Secure属性，确保Cookie仅通过HTTPS协议加密传输，防止在HTTP明文连接中被窃取或篡改。
-* 排查[putAcceptThirdPartyCookieEnabled()](../harmonyos-references/arkts-apis-webview-webcookiemanager.md#putacceptthirdpartycookieenabled)是否使能。若未使能，需设置[putAcceptThirdPartyCookieEnabled()](../harmonyos-references/arkts-apis-webview-webcookiemanager.md#putacceptthirdpartycookieenabled)为true，使web组件实例允许发送和接收第三方Cookie。Cookie每30s周期性保存到磁盘中，设置Cookie后，30s内退出应用可能会导致Cookie没有及时落盘而丢失。此时可以使用接口[saveCookieAsync()](../harmonyos-references/arkts-apis-webview-webcookiemanager.md#savecookieasync)进行强制落盘（PC/2in1和Tablet设备不会持久化session cookie，即使调用saveCookieAsync()，也不会将session cookie写入磁盘）。
+* 排查[putAcceptThirdPartyCookieEnabled()](../harmonyos-references/arkts-apis-webview-webcookiemanager.md#putacceptthirdpartycookieenabled)是否使能。若未使能，需设置[putAcceptThirdPartyCookieEnabled()](../harmonyos-references/arkts-apis-webview-webcookiemanager.md#putacceptthirdpartycookieenabled)为true，使WebCookieManager实例允许发送和接收第三方Cookie。Cookie每30s周期性保存到磁盘中，设置Cookie后，30s内退出应用可能会导致Cookie没有及时落盘而丢失。此时可以使用接口[saveCookieAsync()](../harmonyos-references/arkts-apis-webview-webcookiemanager.md#savecookieasync)进行强制落盘（PC/2in1和Tablet设备不会持久化session cookie，即使调用saveCookieAsync()，也不会将session cookie写入磁盘）。

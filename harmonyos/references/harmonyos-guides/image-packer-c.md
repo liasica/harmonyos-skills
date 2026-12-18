@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-packer-
 title: 使用Image_NativeModule完成图片编码
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(C/C++) > 图片编码 > 使用Image_NativeModule完成图片编码
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:aa4747125b6ae4bcd8751eab9d3cbc598125a7ece6b52455a2b7e941f80b194f
+scraped_at: 2026-12-19T07:28:15+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:214689cbbadd49a714f72d089b5e50afb43306fca56add292b9444f0a5b24c6b
 ---
 
 图像编码类，用于创建以及释放ImagePacker实例。
@@ -14,7 +14,7 @@ content_hash: sha256:aa4747125b6ae4bcd8751eab9d3cbc598125a7ece6b52455a2b7e941f80
 
 ### 添加链接库
 
-在进行应用开发之前，开发者需要打开native工程的src/main/cpp/CMakeLists.txt，在target\_link\_libraries依赖中添加libimage\_packer.so 以及日志依赖libhilog\_ndk.z.so。
+在进行应用开发之前，开发者需要打开native工程的src/main/cpp/CMakeLists.txt，在target\_link\_libraries依赖中添加libimage\_packer.so以及日志依赖libhilog\_ndk.z.so。
 
 ```txt
 target_link_libraries(entry PUBLIC libhilog_ndk.z.so libimage_source.so libimage_packer.so libpixelmap.so)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-allocat
 title: 图片解码内存优化(ArkTS)
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(ArkTS) > 图片解码 > 图片解码内存优化(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:1c7c019fd3c35189ff5d7f0ac5d8f65802b837390eafb306964559865527884e
+scraped_at: 2026-12-19T07:28:15+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c60709572fc38b2b34b47c122a22ea1a800155e4788a6fc5d66441c3f9287ad8
 ---
 
 应用在进行图片解码操作时，需要申请对应内存。内存占用的大小与内存分配类型和像素格式密切相关。当前指导将介绍不同的内存类型、像素格式，以及如何组合使用以达到最优的解码性能。
@@ -75,7 +75,7 @@ stride（步幅）描述了图片在内存中每一行像素数据的存储宽�
 * stride值需为硬件平台要求字节数的整数倍。
 * 当stride值大于等于图片宽度时，系统会自动补齐填充数据（padding）。
 
-stride的值可以通过[getImageInfo()](../harmonyos-references/arkts-apis-image-imagesource.md#getimageinfo-1) 接口获取。
+stride的值可以通过[getImageInfo()](../harmonyos-references/arkts-apis-image-imagesource.md#getimageinfo-1)接口获取。
 
 1. 调用[getImageInfo()](../harmonyos-references/arkts-apis-image-imagesource.md#getimageinfo-1)方法，获取ImageInfo对象。
 2. 从ImageInfo对象中访问stride值：info.stride。

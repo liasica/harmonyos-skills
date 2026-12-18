@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-picker
 title: 通过系统相机拍照和录像(CameraPicker)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 通过系统相机拍照和录像(CameraPicker)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:03+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:1874968ab60b1e015c22cd7453e6a357f923d326494277e8c5705fc5be58d05c
+scraped_at: 2026-12-19T07:28:12+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c1575f25c536abaf713ae85c4e35cf1fa215eefafa9b3fb016e91b77f7ab5ba8
 ---
 
 应用可调用CameraPicker拍摄照片或录制视频，无需申请相机权限。
@@ -24,6 +24,7 @@ CameraPicker的相机交互界面由系统提供，在用户点击拍摄和确�
 
    ```typescript
    import { camera, cameraPicker as picker } from '@kit.CameraKit';
+   import { BusinessError } from '@kit.BasicServicesKit';
    import { fileIo, fileUri } from '@kit.CoreFileKit';
    ```
 2. 配置[PickerProfile](../harmonyos-references/js-apis-camerapicker.md#pickerprofile)。
@@ -41,13 +42,16 @@ CameraPicker的相机交互界面由系统提供，在用户点击拍摄和确�
      let pathDir = context.filesDir;
      let fileName = `${new Date().getTime()}`;
      let filePath = pathDir + `/${fileName}.tmp`;
-     fileIo.createRandomAccessFileSync(filePath, fileIo.OpenMode.CREATE);
-
-     let uri = fileUri.getUriFromPath(filePath);
      let pickerProfile: picker.PickerProfile = {
-       cameraPosition: camera.CameraPosition.CAMERA_POSITION_BACK,
-       saveUri: uri
+       cameraPosition: camera.CameraPosition.CAMERA_POSITION_BACK
      };
+     try {
+       fileIo.createRandomAccessFileSync(filePath, fileIo.OpenMode.CREATE);
+       pickerProfile.saveUri = fileUri.getUriFromPath(filePath);
+     } catch (error) {
+       let err = error as BusinessError;
+       console.error(`createRandomAccessFileSync failed, err: ${err.code}`);
+     }
      return pickerProfile;
    }
    ```
@@ -69,6 +73,7 @@ CameraPicker的相机交互界面由系统提供，在用户点击拍摄和确�
 
 ```typescript
 import { camera, cameraPicker as picker } from '@kit.CameraKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 import { fileIo, fileUri } from '@kit.CoreFileKit';
 
 @Entry
@@ -80,13 +85,16 @@ struct Index {
     let pathDir = context.filesDir;
     let fileName = `${new Date().getTime()}`;
     let filePath = pathDir + `/${fileName}.tmp`;
-    fileIo.createRandomAccessFileSync(filePath, fileIo.OpenMode.CREATE);
-
-    let uri = fileUri.getUriFromPath(filePath);
     let pickerProfile: picker.PickerProfile = {
-      cameraPosition: camera.CameraPosition.CAMERA_POSITION_BACK,
-      saveUri: uri
+      cameraPosition: camera.CameraPosition.CAMERA_POSITION_BACK
     };
+    try {
+      fileIo.createRandomAccessFileSync(filePath, fileIo.OpenMode.CREATE);
+      pickerProfile.saveUri = fileUri.getUriFromPath(filePath);
+    } catch (error) {
+      let err = error as BusinessError;
+      console.error(`createRandomAccessFileSync failed, err: ${err.code}`);
+    }
     return pickerProfile;
   }
 

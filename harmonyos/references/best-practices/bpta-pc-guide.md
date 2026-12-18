@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-pc-guide
 title: 电脑应用开发
 breadcrumb: 最佳实践 > 多设备体验进阶 > 电脑 > 电脑应用开发
 category: best-practices
-scraped_at: 2026-12-16T17:15:20+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:73fa12b71d79b807ca12c801aadcf63c0b898b9b49a0ed073eadf188f8f32d83
+scraped_at: 2026-12-19T07:35:29+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:da9d40ce0898fcc260315d6b567914530784776b725649cfefb7c79d54b418cd
 ---
 
 ## 概述
@@ -82,6 +82,52 @@ content_hash: sha256:73fa12b71d79b807ca12c801aadcf63c0b898b9b49a0ed073eadf188f8f
 
 ## 创新与体验提升
 
+### 窗口适配
+
+电脑设备默认以自由窗口模式运行应用，开发者需关注窗口启动配置、标题栏沉浸、窗口模式监听等以提升窗口化体验。
+
+* **设置窗口启动模式、尺寸和位置**
+
+  推荐开发者在module.json5配置文件中的[abilities标签](../harmonyos-guides/module-configuration-file.md#abilities标签)中配置窗口尺寸、位置、启动页和启动模式：
+
+  + 静态配置窗口尺寸和位置：应用首次启动的窗口和位置通过module.json5配置文件中的[abilities标签](../harmonyos-guides/module-configuration-file.md#abilities标签)静态配置，避免冷启动时在[onWindowStageCreate()](../doccenter-references/api/js-apis-app-ability-abilitylifecyclecallback.md#onwindowstagecreate)中调用[moveWindowTo()](../harmonyos-references/arkts-apis-window-window.md#movewindowto9)/[resize()](../harmonyos-references/arkts-apis-window-window.md#resize9)调整布局而出现窗口跳变。
+  + 静态配置启动页，实现应用秒开：通过配置[startWindowIcon](../harmonyos-guides/module-configuration-file.md#abilities标签)字段和[startWindowBackground](../harmonyos-guides/module-configuration-file.md#abilities标签)字段，定制启动页图片和背景色。
+  + 配置全屏启动：在module.json5配置文件中的[abilities标签](../harmonyos-guides/module-configuration-file.md#abilities标签)下，取消supportWindowMode字段支持的floating，仅配置[fullscreen]或[fullscreen, split]。
+
+  开发方案请参考[设置应用启动时的窗口模式、大小与位置](bpta-multi-device-window-mode.md#设置应用启动时的窗口模式大小与位置)。
+* **自由窗口标题栏沉浸**
+
+  在电脑设备的自由多窗模式下，窗口默认显示系统标题栏（含应用图标、应用名称及三键：最大化/还原、最小化、关闭）。开启沉浸式标题栏可以让应用页面延伸至标题栏区域，提升视觉一致性。具体适配要点包括：
+
+  + 隐藏标题栏并控制三键区大小；
+  + 将应用工具栏与窗口三键合一显示，右侧做避让处理。
+
+  实现方案参考[自由窗口标题栏沉浸](bpta-multi-device-window-immersive.md#自由窗口标题栏沉浸)。
+* **开启窗口尺寸记忆**
+
+  通过setWindowRectAutoSave()可启用窗口尺寸记忆，应用下次启动时自动恢复上次关闭时的窗口尺寸和位置。开发方案请参考[设置应用启动时的窗口模式、大小与位置](bpta-multi-device-window-mode.md#设置应用启动时的窗口模式大小与位置)中的窗口尺寸记忆部分。
+* **监听窗口尺寸变化**
+
+  用户拖拽缩放窗口、最大化/还原、分屏、横竖屏切换等操作均会触发窗口尺寸变化，应用需及时响应以保证内容正常展示：
+
+  + 调用window.[on('windowSizeChange')](../doccenter-references/api/arkts-apis-window-window.md#onwindowsizechange7)接口监听窗口尺寸变化，根据窗口大小刷新布局。开发方案请参考[监听窗口尺寸变化](bpta-multi-device-window-mode.md#监听窗口尺寸变化)。
+  + 电脑设备屏幕尺寸、比例的跨度较大，推荐开发者结合[自适应布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)协同适配。
+
+### 外接显示器
+
+电脑设备支持外接显示器，可实现扩展桌面、镜像显示等多屏场景。外接显示器通常工作在扩展模式，应用可在副屏上创建窗口；镜像模式下副屏与主屏内容一致，无需额外适配。应用在外接显示器场景下，需关注分辨率、DPI差异，热插拔与显示模式切换响应，及跨屏创建窗口、拉起应用等操作。实现方案参考[适配多屏共存](https://gitcode.com/yangxueli_sylus/BestPractice/blob/master/zh_CN/multi-device-development/develop-once-deploy-everywhere/multi-device-feature-development/bpta-multi-device-screen-diff.md#适配多屏共存)。
+
+### 键鼠适配
+
+电脑设备支持键鼠交互，键鼠交互事件的适配应包含：
+
+* 鼠标悬浮效果：电脑设备中，应用内可交互UI组件建议适配鼠标悬浮效果。开发方案请参考[交互归一](bpta-multi-interaction.md#交互归一)进行适配。
+* 键盘快捷键：应用需支持常用快捷键响应，提升用户操作效率。开发方案请参考[交互归一](bpta-multi-interaction.md#交互归一)进行适配。
+
+**说明** 
+
+外接键盘时，系统默认提供ESC按键事件，若应用未监听ESC事件，则返回上一页。onKeyEvent事件是默认冒泡的，若按键事件已完成处理，建议在回调方法中返回true完成事件消费，避免事件继续向上冒泡，造成上层节点重复响应，导致按键事件被触发多次。
+
 ### 性能优化
 
 电脑应用的性能优化，直接关系到用户体验、运行效率和硬件资源利用率。HarmonyOS为开发者提供[DevEco Profiler](bpta-optimization-overview.md#deveco-profiler)工具，可实现全维度性能监控（CPU/GPU/内存/帧率/能耗/网络等），并支持代码级问题定位分析，协助开发者快速发现并优化性能瓶颈。性能工具使用指导可参考[性能调优工具简介](../harmonyos-guides/ide-insight-description.md)，性能场景优化案例可参考[性能场景优化案例](bpta-scenario-performance-optimization.md)。
@@ -90,13 +136,13 @@ content_hash: sha256:73fa12b71d79b807ca12c801aadcf63c0b898b9b49a0ed073eadf188f8f
 
 ### 焦点导航
 
-电脑设备自带键盘，应用应支持通过键盘实现焦点导航，并配置获焦视觉效果，清晰指示当前焦点位置，以保证交互体验。开发方案请参考[焦点事件](bpta-multi-interaction.md#section168661941154220)。
+电脑设备自带键盘，应用应支持通过键盘实现焦点导航，并配置获焦视觉效果，清晰指示当前焦点位置，以保证交互体验。开发方案请参考[焦点事件](bpta-multi-interaction.md#焦点事件)。
 
 ### 音频焦点适配
 
-电脑上前后台应用需从以下四个方面处理音频焦点问题：[音频焦点抢占流程](bpta-audio-focus-management.md#section1747213761316)，[音频流类型正确配置](bpta-audio-focus-management.md#section2888185819153)，[自定义焦点策略设置](bpta-audio-focus-management.md#section048671914296)，[焦点中断事件正确处理](bpta-audio-focus-management.md#section1664171514332)。
+电脑上前后台应用需从以下四个方面处理音频焦点问题：[音频焦点抢占流程](bpta-audio-focus-management.md#音频焦点抢占流程)，[音频流类型正确配置](bpta-audio-focus-management.md#音频流类型正确配置)，[自定义焦点策略设置](bpta-audio-focus-management.md#自定义焦点策略设置)，[焦点中断事件正确处理](bpta-audio-focus-management.md#焦点中断事件正确处理)。
 
-电脑设备场景下的管理机制与其他设备相通，主要区别在于系统默认策略不一样，开发者可参考[自定义焦点策略设置](bpta-audio-focus-management.md#section048671914296)查看电脑与其他设备间的差异。
+电脑设备场景下的管理机制与其他设备相通，主要区别在于系统默认策略不一样，开发者可参考[自定义焦点策略设置](bpta-audio-focus-management.md#自定义焦点策略设置)查看电脑与其他设备间的差异。
 
 ### 悬浮窗
 
@@ -210,10 +256,10 @@ content_hash: sha256:73fa12b71d79b807ca12c801aadcf63c0b898b9b49a0ed073eadf188f8f
 
 * 若应用支持横屏，将以固定大小的横屏窗口展示（窗口高度为屏幕高度的2/3，宽高比为1:1）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/kihhtSNVRMyPo_HUDT9iZA/zh-cn_image_0000002835547871.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ADB6D1DC974D7EF4EF5E3ED6DD36CE6478F70F976DA4FB4BD28EAC4F39C701D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/aYodaPi4RbO034KdD1n3Zw/zh-cn_image_0000002810491108.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A8EDCCAE866A9E1DF3CE2D612351DDC1328ACF613A890C6B8015A716B8A6FA5)
 * 若应用仅支持竖屏，则以固定大小的竖屏窗口展示（窗口高度为屏幕高度的2/3，宽高比为9:18）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/uvyZQJH-SUiaGinqZtJYuA/zh-cn_image_0000002835547873.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0D989E2A2B053E429D2792A641AEFE22F1819048745E6BAEBD1267B1B3C0A92)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/9rJnbu9LTVO_sc88zcCfRQ/zh-cn_image_0000002838651029.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=B09FF7A0C2510C7E2BD21123DA480F0434DAD83FB2E05AC677668D6A517B1B6A)
 
 **说明** 
 
@@ -231,7 +277,7 @@ content_hash: sha256:73fa12b71d79b807ca12c801aadcf63c0b898b9b49a0ed073eadf188f8f
 "deviceTypes": [
     "default",
     "tablet",
-    "2in1"(去除)
+    // "2in1"
 ]
 ```
 
@@ -245,13 +291,13 @@ Entry Module所依赖的module同名配置文件也需要同步修改。
 
 应用安装后，可进入设置->显示和亮度->应用显示布局，将应用显示比例调整为原始比例，即可退出兼容模式，方便开发者调试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/kEfHAuA0TqWdFWYRe22YSg/zh-cn_image_0000002806948232.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=15FA76ABAA3F18B70B77A8ABAF17ED939F8337DA02C0557A008E304889E1C795)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/FOQl-X2URAaQzEshtZjFEg/zh-cn_image_0000002838771041.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=91B91372E99592572C136B66909BBC484E1E3F4393AAFD7A92613454790BC8D9)
 
 ### 兼容运行上架配置
 
 应用上架时，在基本信息中勾选“兼容分发到PC/2in1的AppGallery”选项，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/faMhGRJ3SYeR7iCHQPEKjQ/zh-cn_image_0000002835387881.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=E300D91635A15157A37F26A77C169C523332B9278B3D12B4438E6F5C4B9EF1A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/7DXL1_o7RfWAjUk7_wO8LA/zh-cn_image_0000002810651112.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=974D88B8CB88611B92A616FEB22CE3345140015BD4E7759BE6C7026AB5C3C0E9)
 
 **说明** 
 
@@ -283,7 +329,7 @@ Entry Module所依赖的module同名配置文件也需要同步修改。
 
   由于手机与电脑操作方式存在差异，部分页面未提供返回按钮：手机端可通过屏幕边缘向内滑动返回上一页，电脑端无该手势操作。为此电脑系统在应用窗口界面增设返回键，模拟边缘侧滑返回的交互效果，效果如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/iIDGsvD4QOm__9jeXUAIwQ/zh-cn_image_0000002807108146.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=494E985F880160D29CE5ECE9DBF7CA6847A01D91E5AA1E7B0234D1ABC9069DD0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/c_di6dLdSJaRLKaVl7G6nA/zh-cn_image_0000002810491110.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFBDD71A46F5850B203A64D0429B73981EEA95A199D9F26970D049C567FDC023)
 * 安全键盘的差异
 
   电脑设备自带物理键盘，在安全登录场景中，若应用基于私有安全键盘SDK开发，用户通过物理键盘输入密码时，可能出现密码明文显示、无法输入、输入后无法提交等问题。对于上述情况，建议采用如下方案进行优化。
@@ -341,7 +387,7 @@ Entry Module所依赖的module同名配置文件也需要同步修改。
   | Car Kit | 不支持，可兼容运行 | 接口可调用，但不执行。建议屏蔽相关功能入口。 |
   | Graphics Accelerate Kit | 不支持，可兼容运行 | 接口可调用，但不执行。建议屏蔽相关功能入口。 |
   | NFC | 不支持，不兼容 | 不可调用，建议使用前先做设备能力判断，并非所有设备均支持NFC功能。 |
-  | Camera | 仅支持前置摄像头，部分电脑设备（如matebook pro s）支持后置摄像头 | 建议屏蔽后置摄像头相关功能，优先使用前置摄像头。 |
+  | Camera | 仅支持前置摄像头，部分电脑设备（如MateBook Pro S）支持后置摄像头 | 建议屏蔽后置摄像头相关功能，优先使用前置摄像头。 |
   | Vision Kit | 不支持，可兼容运行 | 接口可调用，但返回失败。建议屏蔽相关功能入口。 |
 
 ## 设备常见适配问题
@@ -350,15 +396,15 @@ Entry Module所依赖的module同名配置文件也需要同步修改。
 
 **如何区分MateBook Pro和MateBook Fold**
 
-* 页面布局类问题：页面布局由窗口形态、窗口宽高、宽高比决定，无需区分具体产品型号或设备类型。例如：MateBook Fold横向展开态布局应与MateBook Pro保持一致；MateBook Fold其余状态对应lg横向断点，布局需与平板保持一致。因此布局适配只需判断断点、实现响应式布局即可，详情可参考[断点](bpta-multi-device-responsive-layout.md#section1532120147301)的使用。
+* 页面布局类问题：页面布局由窗口形态、窗口宽高、宽高比决定，无需区分具体产品型号或设备类型。例如：MateBook Fold横向展开态布局应与MateBook Pro保持一致；MateBook Fold其余状态对应lg横向断点，布局需与平板保持一致。因此布局适配只需判断断点、实现响应式布局即可，详情可参考[断点](bpta-multi-device-responsive-layout.md#断点)的使用。
 * 非页面布局或功能类问题：MateBook Pro与 MateBook Fold的设备类型（参考[deviceTypes标签](../harmonyos-guides/module-configuration-file.md#devicetypes标签)）均为2in1。因此，需要通过[display.isFoldable()](../harmonyos-references/js-apis-display.md#displayisfoldable10)判断是否为可折叠设备，MateBook Fold返回true，MateBook Pro返回false。
 
 ### 包管理策略
 
 电脑端HAP包的管理策略需结合使用场景灵活选择，在统一性与个性化之间实现平衡，兼顾开发效率与用户体验，具体方案如下：
 
-* 统一HAP多端部署：针对页面结构、交互逻辑高度相似的应用（可通过响应式布局适配、核心功能一致），建议采用统一HAP包，依托HarmonyOS的多设备自适应与响应式布局能力，实现手机、平板、电脑等多端统一部署，有效降低维护成本，提升应用发布与迭代效率。
-* 独立HAP精准适配：若电脑端与平板端应用在界面布局、交互功能上差异较大（例如移动端交互元素丰富，电脑端侧重图文展示，且功能范围不同），建议创建独立HAP包，分别构建适配手机/平板和电脑的模块化组件，实现设备专属的UX设计、资源优化与体验定制。
+* 统一HAP多端部署：针对页面结构、交互逻辑高度相似的应用（可通过响应式布局适配、核心功能一致），建议采用统一HAP包，依托HarmonyOS的多设备自适应与响应式布局能力，实现手机、平板、电脑等多端统一部署，降低维护成本，提升应用发布与迭代效率。
+* 独立HAP精准适配：若电脑端与平板端应用在界面布局、交互功能上差异较大（例如移动端交互元素丰富，电脑端侧重图文展示，且功能范围不同），建议创建独立HAP包。分别构建适配手机/平板和电脑的模块化组件，实现设备专属的UX设计、资源优化与体验定制。
 
 更多详情可参见[分层架构设计](bpta-layered-architecture-design.md)的产品定制层相关内容。
 
@@ -384,9 +430,9 @@ Entry Module所依赖的module同名配置文件也需要同步修改。
 
 解决措施：
 
-* 若窗口尺寸适配不合理，开发者可主动配置窗口大小，具体可参考[主动调节窗口大小](bpta-multi-device-window-mode.md#section323513274320)实现方案。
-* 针对窗口被拖动缩至过小导致布局异常的问题，可参考[如何限制自由窗窗口尺寸](bpta-multi-device-window-mode.md#section6754152523715)，确保页面正常显示。
-* 电脑端自由多窗支持鼠标点击或手指触控拖动窗口，默认标题栏的窗口由系统提供高性能拖动能力；无标题栏或自定义标题栏的窗口，需开发者调用系统拖动能力接口实现，具体可参考[如何设置窗口拖拽热区](bpta-multi-device-window-mode.md#section1758193815438)。
+* 若窗口尺寸适配不合理，开发者可主动配置窗口大小，具体可参考[主动调节窗口大小](bpta-multi-device-window-mode.md#主动调节窗口大小)实现方案。
+* 针对窗口被拖动缩至过小导致布局异常的问题，可参考[如何限制自由窗窗口尺寸](bpta-multi-device-window-mode.md#如何限制自由窗窗口尺寸)，确保页面正常显示。
+* 电脑端自由多窗支持鼠标点击或手指触控拖动窗口，默认标题栏的窗口由系统提供高性能拖动能力；无标题栏或自定义标题栏的窗口，需开发者调用系统拖动能力接口实现，具体可参考[如何设置窗口拖拽热区](bpta-multi-device-window-mode.md#如何设置窗口拖拽热区)。
 
 **窗口启动时应用闪跳**
 
@@ -480,5 +526,5 @@ onWindowStageCreate(windowStage: window.WindowStage): void {
 
 * 检测相机可用性：通过CameraManager.[getSupportedCameras()](../doccenter-references/api/arkts-apis-camera-cameramanager.md#getsupportedcameras)获取可用列表，台式机默认无相机，涉及相机的功能入口（拍照、录像、扫码等）需置灰禁用。
 * 用户点击已置灰的相机功能时，弹窗提示“当前未检测到相机硬件”，引导用户连接外接相机。
-* 监听相机热插拔：通过onCameraManager.[on('cameraStatus')](../doccenter-references/api/arkts-apis-camera-cameramanager.md#oncamerastatus)监听相机连接/断开，相机连接后，自动恢复相机功能入口的可用状态，断开后重新置灰。
+* 监听相机热插拔：通过CameraManager.[on('cameraStatus')](../doccenter-references/api/arkts-apis-camera-cameramanager.md#oncamerastatus)监听相机连接/断开，相机连接后，自动恢复相机功能入口的可用状态，断开后重新置灰。
 * 扫码功能在无可用相机场景下，建议提供文件导入作为替代方案。

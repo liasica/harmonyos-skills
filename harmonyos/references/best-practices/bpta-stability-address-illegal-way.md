@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 地址越界类问题分析方法
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 应用崩溃类问题分析 > 地址越界类问题分析方法
 category: best-practices
-scraped_at: 2026-12-16T17:15:28+08:00
+scraped_at: 2026-12-19T07:35:40+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:bdf354bfb2c3074d7bf596cce37fca9c59e7ed5303925a4b75fac75ebc3f709b
+content_hash: sha256:37539de298c9e92a67acaf06b97778e0fa468d70fafad4f16858163a4298d5a8
 ---
 
 ## 概述
@@ -24,11 +24,11 @@ content_hash: sha256:bdf354bfb2c3074d7bf596cce37fca9c59e7ed5303925a4b75fac75ebc3
 
 如下，由于地址越界问题在应用的故障现象通常为崩溃闪退（Crash），且Crash的栈可能不是第一现场，而是受害者的栈，因此这类问题分析难度较高，且经常依赖于天网版本复现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/BO4qf_OhTteteCjF6iJ_qQ/zh-cn_image_0000002807502664.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=44E1AF535F9A522305FCF736EBBAA2DEE47B0C9BB725FB89DE710A5BAEBB32A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/R9jW2NSET0SH8kKYp-hbOg/zh-cn_image_0000002838551515.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEE0930EC8F127686283FDA6AC62980BBB70F35EB66ADF63D0D3436850CBF1F8)
 
 以下为踩内存问题的通用分析流程，力求提升踩内存问题检测和定位效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/GmTdPrR3QqWlBPRkzeYe3A/zh-cn_image_0000002807782656.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=4028E3C36D34EDDC0D994335DDEA487A86E6AAC8795712679C2955BACBDE024B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/GYJ-OxdsSbehFDnKaP0Icw/zh-cn_image_0000002810551596.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=01B451D7D09DD1AE8563429609CF7D8522367E68736466999E29AAF8A4B77712)
 
 **第一步：问题类型分析**
 
@@ -64,7 +64,7 @@ content_hash: sha256:bdf354bfb2c3074d7bf596cce37fca9c59e7ed5303925a4b75fac75ebc3
 
    如下图所示，IDA（反汇编工具）展示了一个典型的函数指针数组操作，w8是数组下标，从1开始，x9是reference解引用出来的，如果blr x8这条挂了，说明x9[x8]上面的值是坏的，而如果是ldr x8, [x9,x8,LSL#3]这条挂了，说明x9[x8]这个地址是无效的。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/vV7q0T4mRSu3RhuJiZU3xA/zh-cn_image_0000002835662657.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE25808915AD7A1577AE27893F3ED926ED96B29FEE24AA1037C09508A745F1EE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/q8Ngdva9QjuTBPt1Ik1Lug/zh-cn_image_0000002810551598.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=644FFB48D19143773F081FF33CA4F1EC35D1A3E90C54FD0EDFB6DE127CF28C60)
 
 **找出现问题的内存大小**
 
@@ -72,7 +72,7 @@ content_hash: sha256:bdf354bfb2c3074d7bf596cce37fca9c59e7ed5303925a4b75fac75ebc3
 
 以native内存分配器jemalloc为例，内存统计布局如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/IOH2oc7yRA-GUNJpIhq4nw/zh-cn_image_0000002835942659.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=B592B9E2C0827CFEE4DCE6E293160D53C04BE567841F0B2B72E8DDD92CA1A0A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/k63NNyDlTU6e2NBRkHaIKA/zh-cn_image_0000002838671529.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=8420F281C6953962F7F1BF1C026FED14889326328A54D0F74964C730F94F8595)
 
 假设踩内存大小为32，查看上图右边红框标记出来的地方表示128个32字节的内存会挤在1个page上，刚好是32\*128=4096字节。同样，下面80字节的内存块，每256个都挤在5个page上，80\*256=20480=4096\*5。17-32字节的内存分配，都会从这个32档位sizeclass的内存页上去分配，也就是说，如果发生overflow，凶手前后多半也是32字节的，因此受害者是32字节的，如果发生uaf（use-after-free），那么free的内存会被另一个17-32字节的申请者拿走，这个申请者就成为了受害者。
 
@@ -189,4 +189,4 @@ SUMMARY: HWAddressSanitizer: tag-mismatch (/data/local/tmp/test.out+0x1ad0)
 
 对应的日志结构如下，以#0栈为例，可使用CppCrash类问题分析方法章节[步骤四：基于崩溃栈定位行号](../doccenter-app-quality/bpta-stability-app-crash-cpp-way.md#section14952241528)中介绍的反编译工具llvm-addr2line，输入地址的偏移0x1ad0，即可解析出对应的源代码行号。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/IpMVw2OER8KOB8xDmig34A/zh-cn_image_0000002807502666.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=967CB99B35C3FDB65F7F50D0572A95AE60C3FFFADEA33D4240C70C4A920424DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/peSDp9WcTLqaR3OdIFfttw/zh-cn_image_0000002838671531.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D5C657A41C66B8EF386821BA395A974CC8EAEAD716E4F62F78711FBA3EB0AD3)

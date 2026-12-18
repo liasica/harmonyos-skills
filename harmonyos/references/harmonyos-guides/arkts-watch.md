@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-watch
 title: "@Watch装饰器：状态变量更改通知"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V1） > 管理组件拥有的状态 > @Watch装饰器：状态变量更改通知
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:58+08:00
+scraped_at: 2026-12-19T07:27:09+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:44d13d660291b6ce15a0ff82721d93b2d970f54d5f084361473bd888714ff438
+content_hash: sha256:40f8e830aae2221a893922de13023f3dc13ab2f46001ab5dff9082158cc7cc32
 ---
 
 [@Watch](../harmonyos-references/ts-state-management-watch.md#watch)应用于对状态变量的监听。如果开发者需要关注某个状态变量的值是否改变，可以使用@Watch为状态变量设置回调函数。
@@ -141,7 +141,7 @@ struct CountModifier {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/XfvUdhDyTG-WsRu42-LB5A/zh-cn_image_0000002834384371.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=90F7DB4ED3753BD37188EC4CA55447E00EFBE120C9FF12B631DC6E1B20CB3A17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/RpgVaqrMQLOZzQ6RnDSwSg/zh-cn_image_0000002838483081.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232709Z&HW-CC-Expire=31536000000&HW-CC-Sign=C09F475F5032308D642D44A4BDE5BEFFC0870B9C8311E79D378126D5CB6AA4EA)
 
 处理步骤：
 
@@ -223,7 +223,7 @@ struct BasketModifier {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/rq9L9FPWQ4a18to20IBpEA/zh-cn_image_0000002805984680.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=25984C81F0256AB9BCC9EDD0C77045C495F856D506D94E7CC762FF4488AECC8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/YVMD9wUfR0Wb1_Jvc4m-Wg/zh-cn_image_0000002810363154.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232709Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB57CCCCDF20C33115AEAF9B72BE43F78EE5C75C429263B04CC2800F82C1F11C)
 
 ### @Watch的触发时机
 
@@ -342,7 +342,7 @@ struct ChildComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/_xcbxUR8RV-mhNnDHlqXbg/zh-cn_image_0000002834464367.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE4FF4CCB8161B47577CD021D492FC222BBC45A992AD04893107834515D20315)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/95nyA2V8R0Wq4WU_hjW4MQ/zh-cn_image_0000002838523053.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232709Z&HW-CC-Expire=31536000000&HW-CC-Sign=F71BE9BB18440CC9FBF1FCB2B364ADCDE4485CCD96C6B46D18920BC69FDD702E)
 
 处理步骤如下：
 
@@ -406,7 +406,7 @@ struct UsePropertyName {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/ClEv7N6HQqecPSOqMAk1gw/zh-cn_image_0000002806144616.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC5737717661B2337D88A67F0E8827AFCBA381BDA8EF5B6609423F3971833CC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/z_plX4M-RNmRVbNPgr1k5w/zh-cn_image_0000002810523148.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232709Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C80DAC619375DE7035984D485DE087515FFA2D95D74542B8160EE20203C0C4C)
 
 处理步骤如下：
 

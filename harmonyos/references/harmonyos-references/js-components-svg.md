@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: svg
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > svg组件 > svg
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:24+08:00
+scraped_at: 2026-12-19T07:31:11+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:3942de83767370481a62fc4f7e84d11e32dd74fded049a644ada74ce98b7dd27
+content_hash: sha256:1f95c25de347ccad1545feae9562c37c744932e23ef0f8ce39cf7c8910f5e3bd
 ---
 
 基础容器，主要作为svg的根节点使用，也可以在svg中嵌套使用。
@@ -56,4 +56,4 @@ content_hash: sha256:3942de83767370481a62fc4f7e84d11e32dd74fded049a644ada74ce98b
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/KDgYowGZRfK04vMjbXQn3w/zh-cn_image_0000002806147858.png?HW-CC-KV=V1&HW-CC-Date=20261215T150024Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA3E8C96758C20B6B431CBE412EEED52AA2919793C14A0676EE8683EBD6CB6DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/olBWMOOrSNatwDDPhp9AjQ/zh-cn_image_0000002838486311.png?HW-CC-KV=V1&HW-CC-Date=20261218T233111Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E9C356F4CBFACDF6A9E389D0BAC37D29AAC64EC72849F0A6A91D57A746DAEF6)

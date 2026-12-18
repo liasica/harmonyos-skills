@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-gloss
 title: Account Kit术语
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > Account Kit术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:52+08:00
-doc_updated_at: 2026-09-01
-content_hash: sha256:e098c47600d9c2b7e5dfd10814117e6f0e070b9898db85e3ca81e988ff04a14a
+scraped_at: 2026-12-19T07:28:28+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:4a2922bb562931b95f50e4574d2ab038ba2ab71bf9ded3eda74cb6d623d9bed9
 ---
 
 ## A
@@ -38,7 +38,7 @@ OIDC（[OpenID Connect](https://openid.net/specs/openid-connect-core-1_0.html)�
 
 ## P
 
-### permissions；数据或接口权限
+### Permissions；数据或接口权限
 
 用于判断应用是否有权限调用Account Kit接口或获取用户数据。
 
@@ -50,7 +50,7 @@ OIDC（[OpenID Connect](https://openid.net/specs/openid-connect-core-1_0.html)�
 
 ## S
 
-### scopes；应用需要访问的用户信息范围
+### Scopes；应用需要访问的用户信息范围
 
 scope列表，用于获取用户数据。开发者向华为账号服务申请不同类型用户数据的标识，比如头像昵称（profile）、匿名手机号（quickLoginAnonymousPhone）等。
 

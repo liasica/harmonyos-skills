@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smooth-swi
 title: 在线短视频流畅切换
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 在线短视频流畅切换
 category: best-practices
-scraped_at: 2026-12-16T17:15:20+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:abb7b519434dba440c4e1f40da63ca4485700b5a8f58bf7bcb561961ba763ef3
+scraped_at: 2026-12-19T07:35:30+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:08bd6e8a98f7c585330bcb0d861d7aba090c2bebd5daa7db2f10ffc42743e2ce
 ---
 
 ## 概述
@@ -16,7 +16,9 @@ content_hash: sha256:abb7b519434dba440c4e1f40da63ca4485700b5a8f58bf7bcb561961ba7
 * 绘制组件[XComponent](../doccenter-references/api/ts-basic-components-xcomponent.md)的Surface类型动态渲染视频流。
 * 使用[LazyForEach](../doccenter-references/api/ts-rendering-control-lazyforeach.md)进行数据懒加载，设置cachedCount属性指定缓存数量，搭配组件复用能力以提升性能。冷启动时创建并初始化AVPlayer到prepared阶段。轮播过程中，每次异步创建一个播放器为下一个视频播放做准备。
 
-在动画开始时使用预先准备的播放器起播，起播时延不超过230ms，具体可参考[在线短视频类应用快速切换播放起播快](../doccenter-architecture/performance-delay.md#section12851131281914)。
+在动画开始时使用预先准备的播放器起播，起播时延不超过230ms
+
+，具体可参考[在线短视频类应用快速切换播放起播快](../harmonyos-guides/performance-delay.md#section12851131281914)。
 
 **说明** 
 
@@ -26,7 +28,7 @@ content_hash: sha256:abb7b519434dba440c4e1f40da63ca4485700b5a8f58bf7bcb561961ba7
 
 **图1** **在线短视频滑动切换效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/N2LPWSlyRoiFA8hEeppdUw/zh-cn_image_0000002807107824.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=A622F1EB4C5534DAA59545157D8030B8E9A12A53DCC7FE3C96F9A002581DBFAC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/nQtTQFChR7ipaGZG1c1vvg/zh-cn_image_0000002839206789.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=21D774BF892A09DBE31A5619A43B6792860BAD1FDC5EE16AEB6D05C400F39D3F)
 
 ## 场景说明
 
@@ -44,11 +46,10 @@ content_hash: sha256:abb7b519434dba440c4e1f40da63ca4485700b5a8f58bf7bcb561961ba7
 
 3、在动画开始时使用预先准备的播放器起播，起播时延不超过230ms。
 
-|  |  |
-| --- | --- |
 | 描述 | 应用内滑动视频，新视频起播时延应≤230ms。 |
+| --- | --- |
 | 类型 | 规则 |
-| 适用设备 | 手机、折叠屏、平板 |
+| 适用设备 | 直板机、折叠屏、平板 |
 | 说明 | 无 |
 
 ## 场景分析
@@ -97,13 +98,13 @@ AVPlayer：
 
 **图2** **功能时序图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Lah5IN-5REWBnXVYlb2ZMQ/zh-cn_image_0000002835387573.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F66E2ED2719D8BF4F894998BAD850AE3157053529FDE6C7EDBD7F75B882DACC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/hLCxBrcCR2SQG-JPXIKejg/zh-cn_image_0000002811006884.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9A1F9DD54E27EDE1C49C053C8643EF37744E7FA51904B7E7CF363A37E66D91A)
 
 ### 在线短视频快速切换
 
 **图3** **实现流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/_Apjb4f8TY-lgbY6b1EbPQ/zh-cn_image_0000002806947910.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=998264D3A665227C46975F672C51BBFA8431CDC7FCCD87053C34101DFA9617C4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/vHsRdfSeTxuKCGE3fK0CaA/zh-cn_image_0000002839126779.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1C2581B3F83D9F4C75292B82E89A5E4DF2695FA084C16409FCAA5764EA8AAFF)
 
 **关键点**
 
@@ -119,8 +120,9 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 
 在通过Swiper切换时，会根据当前轮询滑动的窗口索引index到缓存池中找到对应的视频（prepared阶段），直接进行播放，从而提高切换性能。
 
-**图4** **视频懒加载示意图**  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/4rVmesIATiaYdrqEjt7odQ/zh-cn_image_0000002835387575.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=355BA69148A6ADD0184802976FBB05A524628A129C190DB6983092A4AC013268 "单击放大")
+**图4** **视频懒加载示意图**
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/3wXn0Sj9T4mXIr12EN0OXw/zh-cn_image_0000002811166870.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A63E9DAA41CB1C045F9E0D41728D4BDAC5667E847B39D84EEED578FB5A050B7)
 
 **异步视频预加载**
 
@@ -128,13 +130,15 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 
 （1）本地播放一个短视频的耗时。
 
-**图5** **单视频加载示意图**  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/n3yLpvZCRb-rPvc6hBTCXQ/zh-cn_image_0000002835547543.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CB078E48AAE2A07E80DE7FE0DDE79EB4019DD493F3D4CDD10CBD65251238CC5 "单击放大")
+**图5** **单视频加载示意图**
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/p3N5naddSI-DWkEQmdUjfg/zh-cn_image_0000002839206791.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C89C2FC71C39EFBCF86950CB2869F9EF22AB696936AF265AB92575A7B16D725)
 
 （2）播放视频A时，提前预加载视频B。切换短视频时，可以立即播放已预加载的视频B，从而减少切换时间，提升切换性能。
 
-**图6** **异步视频预加载示意图**  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/HjOWGY7QQjWgmXK3lgSJSA/zh-cn_image_0000002806947908.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=F064C8A8EA1EAD413F9898693F989A92B1EC82CDFF2D55BD39BCDD66D5734134 "单击放大")
+**图6** **异步视频预加载示意图**
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ZOznpQQzQPayxu0Yf32irw/zh-cn_image_0000002811006886.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A76ACB8C49FC0E1D19FD1E903E6A7CCBEE769EF37B73F1EF599BCED59FB113F)
 
 **视频播放预启动接力**
 
@@ -142,18 +146,19 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 
 （1）在收到AnimationStart回调时开始播放，而不是在动效结束后再播放。
 
-（2）不要使用默认的弹簧曲线（弹簧动效持续560毫秒，而视频窗口在400毫秒左右已完全展开，最后150毫秒的位移变化较小）。可以将曲线改为Curve.Ease，并将持续时间设置为300毫秒（具体时间根据APP UX确定）。
+（2）不要使用默认的弹簧曲线（弹簧动效持续560毫秒，而视频窗口在400毫秒左右已完全展开，最后150毫秒的位移变化较小）。可以将曲线改为Curve.Ease，并将持续时间设置为300毫秒（具体时间根据APP的UX确定）。
 
 视频播放预启动接力：这种预加载机制的工作方式类似于接力赛跑。为了尽快完成接力，当第一个选手接近终点时，第二个选手会提前起跑并与第一个选手完美交接接力棒，从而减少整个接力赛的时间。短视频切换也是如此，如下图所示：
 
-**图7** **视频播放预启动接力****示意图**  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/1DosEhS5QHGXkGWeM_Pqsw/zh-cn_image_0000002807107818.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB4D9DFD4D075DED01512675385D0328B5FBAC083EFF402BB65AB8C3DBE25733 "单击放大")
+**图7** **视频播放预启动接力示意图**
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/9xtYTQ6pQLOlZneFBY7Mkw/zh-cn_image_0000002839126781.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=827A2843C78E5A8D1A718F6B1A090B46E200CBD36B1277E76E68832819274A97)
 
 **开发步骤**
 
 1. 通过组件复用实现单个视频播放的自定义组件VideoPlayView。
 
-   ```screen
+   ```typescript
    // Key point: Reuse custom video playback components by using the @Reusable decorator.
    @Reusable
    @Component
@@ -165,7 +170,7 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 
    在自定义组件VideoPlayView中，设置XComponent组件用于视频流渲染，并获取SurfaceID以设置显示画面。在onLoad时，异步创建并初始化AVPlayer播放器，使其提前进入prepared状态，实现视频的异步预加载。
 
-   ```screen
+   ```typescript
    XComponent({
      id: 'player',
      type: XComponentType.SURFACE,
@@ -177,10 +182,9 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
        this.surfaceID = this.xComponentController.getXComponentSurfaceId();
        hilog.info(DOMAIN, TAG,
          `surfaceID: ${this.surfaceID}, curIndex: ${this.curIndex}, index: ${this.index}.`);
-       // Key point: Initialize the AVPlayer asynchronously so that the AVPlayer enters the prepared state
-       // in advance to implement asynchronous video preloading.
+       // Key point: Initialize the AVPlayer asynchronously so that the AVPlayer enters the prepared state in advance to implement asynchronous video preloading.
        this.initAVPlayer();
-     });
+     })
    ```
 2. 在Swiper组件中使用LazyForEach懒加载自定义组件VideoPlayView，实现视频轮播。
 
@@ -192,98 +196,98 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 
    设置弹簧曲线为.curve(Curve.Ease)。
 
-   ```screen
-   Swiper(this.swiperController) {
-     // Key point: Use LazyForEach to create an independent SurfaceID in the VideoPlayView component.
-     // (The AVPlayer is created in the VideoPlayView and does not share the AVPlayer.)
-     LazyForEach(new AVDataSource(Const.VIDEO_SOURCE), (item: string, index: number) => {
-       VideoPlayView({
-         curSource: item,
-         curIndex: this.curIndex,
-         index: index,
-         firstFlag: this.firstFlag,
-         isPageShow: this.isPageShow,
-         foldStatus: this.foldStatus,
-       });
-     }, (item: string, index: number) => item + index);
-   }
-   // Key point: Set cachedCount to implement preloading.
-   .cachedCount(this.firstFlag ? COUNT_0 : COUNT_2)
-   .width('100%')
-   .height('100%')
-   .vertical(true)
-   .loop(true)
-   // Key point: Change the spring curve to Curve.Ease.
-   .curve(Curve.Ease)
-   .duration(DURATION_MS)
-   .indicator(false)
-   .backgroundColor(Color.Black)
-   .onGestureSwipe((index: number, extraInfo: SwiperAnimationEvent) => {
-     hilog.info(DOMAIN, TAG, `onGestureSwipe index: ${index}, extraInfo: ${extraInfo}.`);
-   })
-   .onAnimationStart((index: number, targetIndex: number, extraInfo: SwiperAnimationEvent) => {
-     hilog.info(DOMAIN, TAG,
-       `onAnimationStart index: ${index}, targetIndex: ${targetIndex}, extraInfo: ${extraInfo}.`);
-     // Key point: The curIndex is updated at AnimationStart and the next video starts to be played.
-     this.curIndex = targetIndex;
-   })
+   ```typescript
+       Swiper(this.swiperController) {
+      // Key point: Use LazyForEach to create an independent SurfaceID in the VideoPlayView component.
+      // (The AVPlayer is created in the VideoPlayView and does not share the AVPlayer.)
+      LazyForEach(new AVDataSource(Const.VIDEO_SOURCE), (item: string, index: number) => {
+        VideoPlayView({
+          curSource: item,
+          curIndex: this.curIndex,
+          index: index,
+          firstFlag: this.firstFlag,
+          isPageShow: this.isPageShow,
+          foldStatus: this.foldStatus,
+        });
+      }, (item: string, index: number) => item + index);
+    }
+    // Key point: Set cachedCount to implement preloading.
+    .cachedCount(this.firstFlag ? COUNT_0 : COUNT_2)
+    .width('100%')
+    .height('100%')
+    .vertical(true)
+    .loop(true)
+    // Key point: Change the spring curve to Curve.Ease.
+    .curve(Curve.Ease)
+    .duration(DURATION_MS)
+    .indicator(false)
+    .backgroundColor(Color.Black)
+    .onGestureSwipe((index: number, extraInfo: SwiperAnimationEvent) => {
+      hilog.info(DOMAIN, TAG, `onGestureSwipe index: ${index}, extraInfo: ${extraInfo}.`);
+    })
+    .onAnimationStart((index: number, targetIndex: number, extraInfo: SwiperAnimationEvent) => {
+      hilog.info(DOMAIN, TAG,
+        `onAnimationStart index: ${index}, targetIndex: ${targetIndex}, extraInfo: ${extraInfo}.`);
+      // Key point: The curIndex is updated at AnimationStart and the next video starts to be played.
+      this.curIndex = targetIndex;
+    })
    ```
 3. 视频播放预加载。
 
    在自定义组件VideoPlayView中，使用@Watch装饰器监听Swiper轮播的curIndex值。
 
-   ```screen
+   ```typescript
    @Prop @Watch('onIndexChange') curIndex: number = DEFAULT_INDEX;
    ```
 
    将视频缓存流中的index与curIndex进行比较，判断视频流中哪个视频播放，其余视频均暂停。
 
-   ```screen
-   onIndexChange(): void {
+   ```typescript
+   onIndexChange() {
      hilog.info(DOMAIN, TAG,
        `enter onIndexChange. curIndex: ${this.curIndex}, index: ${this.index}, isPageShow: ${this.isPageShow}.`);
      if (this.curIndex !== this.index) {
        pauseVideo(this.avPlayer, this.curIndex, this.index);
        this.isPlaying = false;
        this.trackThicknessSize = Const.TRACK_SIZE_MIN;
-       return;
-     }
-     hilog.info(DOMAIN, TAG,
-       `enter indexChange play. curIndex: ${this.curIndex}, index: ${this.index}, isPageShow: ${this.isPageShow}.`);
-     // Key point: When the index(curIndex) of the current window is the same as the index of the this, playback starts.
-     if (this.flag === true) {
-       playVideo(this.avPlayer, this.curIndex, this.index);
-       this.isPlaying = true;
-       this.trackThicknessSize = Const.TRACK_SIZE_MIN;
-       return;
-     }
-     let countNum = 0;
-     let intervalFlag = setInterval(() => {
-       countNum++;
-       if (this.curIndex !== this.index) {
-         hilog.info(DOMAIN, TAG, `enter indexChange play error, clearInterval. flag: ${this.flag},
-           curIndex: ${this.curIndex}, index: ${this.index}.`);
-         clearInterval(intervalFlag);
-       }
-       // Start playing when the video is prepared and the page is visible.
-       if (this.flag === true && this.isPageShow) {
-         countNum = NUMBER_0;
+     } else {
+       hilog.info(DOMAIN, TAG,
+         `enter indexChange play. curIndex: ${this.curIndex}, index: ${this.index}, isPageShow: ${this.isPageShow}.`);
+       // Key point: When the index(curIndex) of the current window is the same as the index of the this, the playback starts.
+       if (this.flag === true) {
          playVideo(this.avPlayer, this.curIndex, this.index);
          this.isPlaying = true;
          this.trackThicknessSize = Const.TRACK_SIZE_MIN;
-         clearInterval(intervalFlag);
        } else {
-         hilog.info(DOMAIN, TAG, `enter indexChange play error, clearInterval. countNum: ${countNum},
+         let countNum = 0;
+         let intervalFlag = setInterval(() => {
+           countNum++;
+           if (this.curIndex !== this.index) {
+             hilog.info(DOMAIN, TAG, `enter indexChange play error, clearInterval. flag: ${this.flag},
+           curIndex: ${this.curIndex}, index: ${this.index}.`);
+             clearInterval(intervalFlag);
+           }
+           // Start playing when the video is prepared and the page is visible.
+           if (this.flag === true && this.isPageShow) {
+             countNum = 0;
+             playVideo(this.avPlayer, this.curIndex, this.index);
+             this.isPlaying = true;
+             this.trackThicknessSize = Const.TRACK_SIZE_MIN;
+             clearInterval(intervalFlag);
+           } else {
+             hilog.info(DOMAIN, TAG, `enter indexChange play error, clearInterval. countNum: ${countNum},
             flag: ${this.flag}, curIndex: ${this.curIndex}, index: ${this.index}.`);
-         if (countNum > COUNT_MAX) {
-           hilog.info(DOMAIN, TAG,
-             `enter indexChange play error, reinit initAVPlayer. countNum: ${countNum}, flag: ${this.flag},
+             if (countNum > COUNT_MAX) {
+               hilog.info(0x0000, TAG,
+                 `enter indexChange play error, reinit initAVPlayer. countNum: ${countNum}, flag: ${this.flag},
                curIndex: ${this.curIndex}, index: ${this.index}.`);
-           countNum = NUMBER_0;
-           this.initAVPlayer();
-         }
+               countNum = 0;
+               this.initAVPlayer();
+             }
+           }
+         }, INTERVAL_TIME);
        }
-     }, INTERVAL_TIME);
+     }
    }
    ```
 

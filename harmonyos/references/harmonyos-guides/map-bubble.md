@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-bubble
 title: 气泡
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 在地图上绘制 > 气泡
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:15+08:00
+scraped_at: 2026-12-19T07:28:43+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:0d52721a3a4fc762b7ee4dcef55c47e92d78b9ae041bb62b3fbe162082e092c1
+content_hash: sha256:84c54e375f28b5a22c62436335380519f02b28d3ea869e4cf317f848b4d39dbc
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:0d52721a3a4fc762b7ee4dcef55c47e92d78b9ae041bb62b3fbe162082e
 * 支持设置图标动画。
 * 支持添加点击事件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/gdO6CbksQGW88ErTGZui-w/zh-cn_image_0000002806146488.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=119A97F3A40B0507F71AE83CBA54E3CC3138F20ED4C65CB966A09B4D00EF90C2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/qOKVrqkqQpSu1YKqjv5vLw/zh-cn_image_0000002838484955.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=E78675B389AAD10A9EDDA6794906E56301DEBF6B042C421ED51E7F531CC35197 "单击放大")
 
 ## 接口说明
 
@@ -119,7 +119,7 @@ content_hash: sha256:0d52721a3a4fc762b7ee4dcef55c47e92d78b9ae041bb62b3fbe162082e
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/ya02mRhyTey7_B-qecLk0g/zh-cn_image_0000002834386247.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=02598E97D35B0E551664D40AD656135023F9AD57A5B8B0C8FADEE26AD4EC67E5 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/TaCjVCvGRo6OSx8W823Vrg/zh-cn_image_0000002810365028.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCCE2583F0EF696A5C409DB2B04A8DAD7DEE96A4FCBBD752AF1E59F71C396DFF "单击放大")
 
 ### 设置监听气泡点击事件
 

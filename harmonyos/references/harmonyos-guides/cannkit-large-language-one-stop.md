@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-large
 title: LLM模型一站式量化
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 模型优化 > 模型轻量化 > Transformer结构量化 > LLM模型一站式量化
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:25+08:00
+scraped_at: 2026-12-19T07:28:56+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:c3994f2ce80ab33df05938cee22c5399a699a81d7458f2ac13088bb74b709afd
+content_hash: sha256:f9df633aea0c759f7821ec9bafdbe1d9c4db7dfe19f67604ed2ba386af9249ab
 ---
 
 ## 简介
@@ -242,7 +242,7 @@ python -u \
 
 量化完成后，开发者可进行量化仿真推理，通过对比量化模型与原始浮点模型的输出结果，来评估量化模型精度是否满足要求。量化仿真推理工程可参考[qwen2模型量化仿真推理demo](cannkit-large-language-one-stop.md#qwen2模型量化仿真推理demo)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/g06k2f97TMOgaOa6UNnShQ/zh-cn_image_0000002834386473.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145825Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0F722FC44BC72154A061522B5FB6611635A78D510DB441690F4BA03C7734451)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/PqynW_vkQo6AEjroGJDWmA/zh-cn_image_0000002810365250.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232855Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB617A84A67D991C7E7AD69E313218E006C2244E9C0A55C736D948DD9B428752)
 
 ### 插件方法
 

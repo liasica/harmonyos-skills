@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: GridContainer
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 已停止维护的组件与接口 > GridContainer
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:21+08:00
+scraped_at: 2026-12-19T07:31:07+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:ccfd51e8402ae967ed044280467a82c877f639985b52024df2aaf8821ebe2ced
+content_hash: sha256:99b6b995dda520c9819bf90c0f9d6cdc0150263a1c54b564ca4057718e963115
 ---
 
 纵向排布栅格布局容器，仅在栅格布局场景中使用。栅格布局通过将容器宽度划分为指定列数，实现响应式布局，子组件可占用不同的列数和偏移量。适用于响应式页面布局、多栏目内容展示、仪表盘布局等场景。
@@ -159,4 +159,4 @@ struct GridContainerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/BxLaoGjiQeuUW0fQnhl0kw/zh-cn_image_0000002806147780.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150020Z&HW-CC-Expire=31536000000&HW-CC-Sign=3023E5114133C15CD7D44FF5338611F8DCF7DC04CAB2F9F42F2F754AA18F5D0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/h3pfONigT5iZ7u_Yev83Kg/zh-cn_image_0000002838486235.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233106Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B66736F91C9382F7EBC30EC5D496EA5097B76EB6C030181544619474A24D0B2)

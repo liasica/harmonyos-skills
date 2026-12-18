@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 应用ASHMEM内存泄漏故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > ASHMEM内存泄漏故障模式说明 > 应用ASHMEM内存泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-12-16T17:15:27+08:00
+scraped_at: 2026-12-19T07:35:39+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:023f26fe6d10a4ed7fcea1c98a67824e616b5ad1aa6384bef7ff78fe5756ae42
+content_hash: sha256:3d4aae708554b76609e86c285901fcdde10839d9aca048bf758df926251dbab5
 ---
 
 ## 概述
@@ -77,10 +77,10 @@ ASHMEM内存泄漏问题，通常情况下，有如下几种常见原因：
 3. 先排查Physical\_size较大或者存在大量重复Physical\_size的ASHMEM内存，筛选出可疑内存块的Ashmem\_name为dev/ashmem/ashmem\_leak。开发者可以根据ASHMEM内存标签在代码搜索排查相关业务，分析是否存在未调用释放接口或异常分支未走到释放程序等问题。
 4. 如果无法直接通过ASHMEM内存标签定位到具体泄漏业务，可以通过[内存栈日志获取方法](bpta-stability-ashmemleak-fault-mode-overreview.md#内存栈日志获取方法)获取ASHMEM内存栈日志后，将内存栈日志导入DevEco Studio并参考[内存栈日志分析方法](bpta-stability-ashmemleak-fault-mode-overreview.md#内存栈日志分析方法)定位到ASHMEM内存申请的调用栈如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/yqw1tURuSMm5xO3povK6TA/zh-cn_image_0000002807502882.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=8463EFCCF4B67BA694E054904182370E344FCA0F55ACBA06D4AC653F8F191AFE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/aTsxMcwqQyOTGcg0FVtCgA/zh-cn_image_0000002810551254.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=297C76DA251FB7F59B25910480F3F7521D4F86340A7CD2A1E932AC685AD946B9)
 5. 分析内存栈指向的代码段，发现应用在StartInjectAshmem()函数中通过Ashmem.create()方法创建了一块ASHMEM内存，并将ashmem\_leak\_XXX\_X作为标签对这块ASHMEM内存进行了命名，创建完成后未执行unmapAshmem()和closeAshmem()方法释放这些ASHMEM内存。泄漏点代码如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/aF_bXDtXSRyg6XQQ063J6g/zh-cn_image_0000002807782874.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=23BB9E23B88E2565BF588792A72E4472235DD222F2344778641ECB1040675392)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/QoILTZAaQMm9lXl9hrAGsQ/zh-cn_image_0000002838551171.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=F952FEAB9496E4C17942376E16B4497628A467D42E700E4BA8531F10B57D0FA0)
 
 **开发态分析思路**
 
@@ -89,13 +89,13 @@ ASHMEM内存泄漏问题，通常情况下，有如下几种常见原因：
 1. 启动录制后，遍历可疑的泄漏场景以复现ASHMEM内存泄漏问题。
 2. 完成录制后，在下图1处Memory的options按钮中选择下图2处FilePage Other复选框，观察下图3处FilePage Other内存占用，如果FilePage Other内存的占用存在明显增长，那么说明可能抓到了ASHMEM的内存泄漏点：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/u1yNGfE6RE654rHsrHTlMQ/zh-cn_image_0000002835662875.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7E99D2010C0CB4556CD5534442C6E232773B014B284B96B38DAABAFCA57B5BA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/dbZr1KnWQiapSJ3ASesTdA/zh-cn_image_0000002838671185.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D542890DE1EBDBD40589B6C53917173598289DE598E1B35A497DC4481BC6084)
 3. 选择下图1处ALL Anonymous VM中的VM:ASHMem泳道（下图2处），单击下图3处Call Trees查看内存申请调用栈，而后单击下图4处筛选Created & Existing可以找到内存增长点的内存申请调用栈，内存申请调用栈如下图5、6处框中所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/KmcCactgTWiP2zilTkv5Pg/zh-cn_image_0000002835942877.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DB149A88970722BD4712EA722B3E1344983C64EF882783DFA7F92D2BB3721C3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/7VRZQ2hwRiSgtCBGML_0KQ/zh-cn_image_0000002810551256.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=26166B64DE27C596004265221187B7F8DDE9D3072F5B7F4D6A5C7906212800EE)
 4. 根据调用栈能够找到具体的代码行，通过分析业务代码可以找到ASHMEM内存创建业务如下：应用在StartInjectAshmem()函数中通过Ashmem.create()方法创建了一块ASHMEM内存，并将ashmem\_leak\_XXX\_X作为标签对这块ASHMEM内存进行了命名，创建完成后未执行unmapAshmem()和closeAshmem()方法释放这些ASHMEM内存。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/GGjtrAl6QgS8IscAZHqnFA/zh-cn_image_0000002807782874.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=1422C690C5093FAD3C31A7700270A0131F84E1CAB7ED94A785133E855A392A64)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/HTi-jemUSwK3u0tiFzi-kw/zh-cn_image_0000002838551171.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A191ABE3D779CA060D77D8C3ED7ED5331C61FF4C1B6731570EA5BE8CC7B9877)
 
 ## 修复建议
 

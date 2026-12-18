@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-swiper
 title: Indicator
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 导航与切换 > Indicator
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:01+08:00
+scraped_at: 2026-12-19T07:30:44+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:527b4750df61f0c426f86b973b87f038165d0a70f285846c43eb4e99588baaa0
+content_hash: sha256:9316502510787bb6e3202cf08db7eccacc32ac7dd5c0262c82255a86962f4eb7
 ---
 
 导航点组件，提供圆点导航点以及数字导航点两种导航点样式。
@@ -297,7 +297,7 @@ struct DotIndicatorDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/hAiRJV0lQfiXD7bY-A5hHg/zh-cn_image_0000002834466981.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150000Z&HW-CC-Expire=31536000000&HW-CC-Sign=378E7B9B7D9496107E4FB4C469BB8D0EEBFD6C34BD9A7B5509E191AF16FB93F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/gKgYfJCQQ0GCcWQ4i6OV4Q/zh-cn_image_0000002810525752.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=84EDBCFF62AE170E87811709DDEF3394E69E433B18C0A77E25DDC2596AD482BE)
 
 ### 示例2（数字单独导航点与Swiper绑定使用）
 
@@ -359,4 +359,4 @@ struct DigitIndicatorDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/Ic493Zj0S6mUxVhkBtWf4Q/zh-cn_image_0000002806147228.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150000Z&HW-CC-Expire=31536000000&HW-CC-Sign=77FB66278125D6D023666201356A0421B08DB83116C9AB9D1D9C52DF24F4E5BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/4nB_cst8SA6kme-MFpN7sw/zh-cn_image_0000002838485685.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=090BC5018A545936E9ADB6D861802E273C8F8C5029414DD22FA5B4847750A4A2)

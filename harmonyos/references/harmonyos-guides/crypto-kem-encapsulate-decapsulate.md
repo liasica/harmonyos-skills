@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-kem-en
 title: 使用KEM进行密钥封装解封装(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥封装解封装 > 使用KEM进行密钥封装解封装(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:52+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:bd87ab89e5c9fa110b9be3d70a21d7e462b58591492f882599a6935b5663af6c
+scraped_at: 2026-12-19T07:27:38+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:83de1860d059aa87e30c304696a0e87f7546e2543b651bbe618ba830bfa739cc
 ---
 
 从API版本26.0.0开始，支持ML-KEM算法的密钥封装解封装，对应的算法规格请查看[密钥封装解封装算法规格](crypto-kem-encapsulate-decapsulate.md#算法规格)。
@@ -28,7 +28,7 @@ ML-KEM（Module-Lattice-Based Key-Encapsulation Mechanism）是一种基于格�
 2. 调用[cryptoFramework.createKem()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatekem)，指定算法参数为KemAlgNameId.ML\_KEM\_768，创建Kem实例。
 3. 调用[Kem.encapsulate()](../harmonyos-references/js-apis-cryptoframework.md#encapsulate)，基于传入的公钥（KeyPair.pubKey）进行密钥封装，返回封装结果（[KemEncapResult](../harmonyos-references/js-apis-cryptoframework.md#kemencapresult)）。
 
-   [KemEncapResult](../harmonyos-references/js-apis-cryptoframework.md#kemencapresult)包含sharedSecret（共享密钥）和wrappedKey（封装密钥）。封装方保留sharedSecret，将wrappedKey发送给解封装方。ikme参数传入null时，由算法库内部随机生成临时密钥。
+   [KemEncapResult](../harmonyos-references/js-apis-cryptoframework.md#kemencapresult)包含sharedSecret（共享密钥）和wrappedKey（封装密钥）。封装方保留sharedSecret，将wrappedKey发送给解封装方。ikme参数传入null时，由算法库内部随机生成随机数种子。
 
 **解封装**
 

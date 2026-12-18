@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cancel-authen
 title: 认证过程中取消认证
 breadcrumb: 指南 > 系统 > 安全 > User Authentication Kit（用户认证服务） > 认证过程中取消认证
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:28+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:a879aedc63ca396851b4313022f686e69bd77f453086d405da5b6254c1aab1a6
+scraped_at: 2026-12-19T07:27:47+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:1bc9d96edad69bfd279738e7f15fa3af078468f8683d8b9adb94e3501c8ccd12
 ---
 
 统一用户认证框架提供了cancel接口，当应用在认证过程中，需要取消认证时可调用该接口。
 
 ## 接口说明
 
-具体参数、返回值、错误码等描述，请参考对应的[cancel](../harmonyos-references/js-apis-useriam-userauth.md#cancel10)。
+具体参数、返回值、错误码等描述，请参考对应的[cancel()](../harmonyos-references/js-apis-useriam-userauth.md#cancel10)。
 
 此处仅展示了取消认证操作的接口，在取消认证前，需要先发起认证，发起认证的接口列表、详细说明可参考[发起认证](start-authentication.md)章节和API文档。
 
@@ -23,8 +23,8 @@ content_hash: sha256:a879aedc63ca396851b4313022f686e69bd77f453086d405da5b6254c1a
 ## 开发步骤
 
 1. [申请权限](prerequisites.md#申请权限)：ohos.permission.ACCESS\_BIOMETRIC。
-2. 指定用户认证相关参数[AuthParam](../harmonyos-references/js-apis-useriam-userauth.md#authparam10)（包括挑战值、认证类型[UserAuthType](../harmonyos-references/js-apis-useriam-userauth.md#userauthtype8)列表和认证等级[AuthTrustLevel](../harmonyos-references/js-apis-useriam-userauth.md#authtrustlevel8)），获取认证对象[UserAuthInstance](../harmonyos-references/js-apis-useriam-userauth.md#userauthinstance10)，并调用[UserAuthInstance.start](../harmonyos-references/js-apis-useriam-userauth.md#start10)发起认证。此步骤详细说明可参考[发起认证](start-authentication.md)。
-3. 使用已经成功发起认证的UserAuthInstance对象调用[UserAuthInstance.cancel](../harmonyos-references/js-apis-useriam-userauth.md#cancel10)接口取消本次认证。
+2. 指定用户认证相关参数[AuthParam](../harmonyos-references/js-apis-useriam-userauth.md#authparam10)（包括挑战值、认证类型[UserAuthType](../harmonyos-references/js-apis-useriam-userauth.md#userauthtype8)列表和认证等级[AuthTrustLevel](../harmonyos-references/js-apis-useriam-userauth.md#authtrustlevel8)），获取认证对象[UserAuthInstance](../harmonyos-references/js-apis-useriam-userauth.md#userauthinstance10)，并调用[UserAuthInstance.start()](../harmonyos-references/js-apis-useriam-userauth.md#start10)发起认证。此步骤详细说明可参考[发起认证](start-authentication.md)。
+3. 使用已经成功发起认证的UserAuthInstance对象调用[UserAuthInstance.cancel()](../harmonyos-references/js-apis-useriam-userauth.md#cancel10)接口取消本次认证。
 
 示例代码为发起认证可信等级≥ATL3的人脸+锁屏密码认证后，取消认证请求：
 

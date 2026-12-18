@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/watchface
 title: watchFace（穿戴表盘能力开放）
 breadcrumb: API参考 > 系统 > 硬件 > Wear Engine Kit（穿戴服务） > ArkTS API > watchFace（穿戴表盘能力开放）
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:14+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b47ac182f342357bd4e3ac4ab96f3cbc2519b036759e45d26a8c75a8a290f121
+scraped_at: 2026-12-19T07:33:16+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:866f52f45267cec433d77f687bbbefe152bae92d941f19134a7f5c0e37af13e1
 ---
 
 本模块提供穿戴设备上表盘的管理能力，应用可调用模块内接口实现如下功能，包括将表盘添加到穿戴设备和为表盘配置生成预览图。
@@ -73,14 +73,6 @@ getWatchFaceManager(context: common.UIAbilityContext): WatchFaceManager
 | --- | --- |
 | [WatchFaceManager](watchface_api.md#watchfacemanager) | 返回WatchFaceManager实例。 |
 
-**错误码：**
-
-以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)。
-
-| 错误码ID | 错误信息 |
-| --- | --- |
-| [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. |
-
 **示例：**
 
 ```typescript
@@ -123,14 +115,6 @@ addWatchFace(config: WatchFaceConfigUnion): Promise<void>
 | 类型 | 说明 |
 | --- | --- |
 | Promise<void> | Promise对象，无返回结果。 |
-
-**错误码：**
-
-以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)。
-
-| 错误码ID | 错误信息 |
-| --- | --- |
-| [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed. |
 
 **示例：**
 
@@ -177,14 +161,6 @@ generatePreviews(configs: WatchFaceConfigUnion[]): Promise<image.PixelMap[]>
 | 类型 | 说明 |
 | --- | --- |
 | Promise<[image.PixelMap](arkts-apis-image-pixelmap.md)[]> | Promise对象，返回预览图。返回的PixelMap对象由调用方管理，使用完毕后应及时调用release()释放资源，避免在内存有限的穿戴设备上造成内存泄漏。 |
-
-**错误码：**
-
-以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)。
-
-| 错误码ID | 错误信息 |
-| --- | --- |
-| [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed. |
 
 **示例：**
 

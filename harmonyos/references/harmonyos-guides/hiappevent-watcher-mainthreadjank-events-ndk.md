@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 订阅主线程超时事件（C/C++）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 主线程超时事件 > 订阅主线程超时事件（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:02+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:640b901e9939525a16eaf48f095c505277215d3cbe15392c3a0d11e766c3f2d2
+scraped_at: 2026-12-19T07:28:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:9dc7d1fe608ba128e19d8395030d1327edf873a9278e958dbd7ae3e260665cb1
 ---
 
 ## 简介
@@ -38,7 +38,7 @@ content_hash: sha256:640b901e9939525a16eaf48f095c505277215d3cbe15392c3a0d11e766c
                jsoncpp:    //  放置jsoncpp关联三方库的文件夹
            - types:
                libentry:
-                 - index.d.ts
+                 - Index.d.ts
            - CMakeLists.txt
            - napi_init.cpp
          ets:
@@ -86,7 +86,7 @@ content_hash: sha256:640b901e9939525a16eaf48f095c505277215d3cbe15392c3a0d11e766c
 
    ```
    // 定义一个变量，用来缓存创建的观察者的指针。
-   static HiAppEvent_Watcher *systeMainThreadJankEventWatcher;
+   static HiAppEvent_Watcher *systemMainThreadJankEventWatcher;
 
    static void HandleMainThreadJankEventInfo(const struct HiAppEvent_AppEventInfo &appEventInfos)
    {
@@ -139,15 +139,15 @@ content_hash: sha256:640b901e9939525a16eaf48f095c505277215d3cbe15392c3a0d11e766c
    {
        OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent MainThreadJank RegisterMainThreadJankWatcher");
        // 开发者自定义观察者名称，系统根据不同的名称来识别不同的观察者。
-       systeMainThreadJankEventWatcher = OH_HiAppEvent_CreateWatcher("MainThreadJankReceiverWatcher");
+       systemMainThreadJankEventWatcher = OH_HiAppEvent_CreateWatcher("MainThreadJankReceiverWatcher");
        // 设置订阅的事件为EVENT_MAIN_THREAD_JANK。
        const char *names[] = {EVENT_MAIN_THREAD_JANK};
        // 开发者订阅感兴趣的事件，此处订阅了系统事件。
-       OH_HiAppEvent_SetAppEventFilter(systeMainThreadJankEventWatcher, DOMAIN_OS, 0, names, 1);
+       OH_HiAppEvent_SetAppEventFilter(systemMainThreadJankEventWatcher, DOMAIN_OS, 0, names, 1);
        // 开发者设置已实现的回调函数，观察者接收到事件后会立即触发OnMainThreadJankReceive回调。
-       OH_HiAppEvent_SetWatcherOnReceive(systeMainThreadJankEventWatcher, OnMainThreadJankReceive);
+       OH_HiAppEvent_SetWatcherOnReceive(systemMainThreadJankEventWatcher, OnMainThreadJankReceive);
        // 使观察者开始监听订阅的事件。
-       OH_HiAppEvent_AddWatcher(systeMainThreadJankEventWatcher);
+       OH_HiAppEvent_AddWatcher(systemMainThreadJankEventWatcher);
        return {};
    }
    ```
@@ -234,23 +234,21 @@ content_hash: sha256:640b901e9939525a16eaf48f095c505277215d3cbe15392c3a0d11e766c
 1. 移除事件观察者：
 
    ```
-   static napi_value RemoveWatcher(napi_env env, napi_callback_info info)
+   static napi_value RemoveMainThreadJankWatcher(napi_env env, napi_callback_info info)
    {
        // 使观察者停止监听事件
-       // ...
-       OH_HiAppEvent_RemoveWatcher(systeMainThreadJankEventWatcher);
+       OH_HiAppEvent_RemoveWatcher(systemMainThreadJankEventWatcher);
        return {};
    }
    ```
 2. 销毁事件观察者：
 
    ```
-   static napi_value DestroyWatcher(napi_env env, napi_callback_info info)
+   static napi_value DestroyMainThreadJankWatcher(napi_env env, napi_callback_info info)
    {
-       // 销毁创建的观察者，并置eventWatcher为nullptr。
-       // ...
-       OH_HiAppEvent_DestroyWatcher(systeMainThreadJankEventWatcher);
-       systeMainThreadJankEventWatcher = nullptr;
+       // 销毁创建的观察者，并置systemMainThreadJankEventWatcher为nullptr。
+       OH_HiAppEvent_DestroyWatcher(systemMainThreadJankEventWatcher);
+       systemMainThreadJankEventWatcher = nullptr;
        return {};
    }
    ```

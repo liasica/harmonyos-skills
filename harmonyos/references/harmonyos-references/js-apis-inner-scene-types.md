@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: SceneType
 breadcrumb: API参考 > 图形 > ArkGraphics 3D（方舟3D图形） > ArkTS API > graphics3d > SceneType
 category: harmonyos-references
-scraped_at: 2026-12-15T23:03:12+08:00
+scraped_at: 2026-12-19T07:34:22+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:5959af8cc36e6ee86f3730b9cb6bd2e8a8d0aa075262d06e37e73494da8af525
+content_hash: sha256:c4d90a053a6fb85cfeb182fce6a1812ee1eabe1d2a9d9439b5cdfd9584a8264c
 ---
 
 本模块提供ArkGraphics 3D中常用的数据类型。
@@ -230,7 +230,7 @@ import { Vec2, Vec3, Vec4, Quaternion, Aabb, Color, Rect, RenderingPipelineType,
 
 以radius=0.5，height=1，segmentCount=20为例，生成圆柱体的网格以及UV布局如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/cptB8jI2Rxm92re-mA23JA/zh-cn_image_0000002834388281.png?HW-CC-KV=V1&HW-CC-Date=20261215T150312Z&HW-CC-Expire=31536000000&HW-CC-Sign=B093AEA7754C93B5E1837B3CA068AFA2D2DE891CB7859A929472296C8EF279B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/RUDaobxzTImqL6sTd5pYgw/zh-cn_image_0000002810367044.png?HW-CC-KV=V1&HW-CC-Date=20261218T233421Z&HW-CC-Expire=31536000000&HW-CC-Sign=5442DA7555C94C050F1C20A71690B907623590C6075AA49D0A28929BCC131B0B)
 
 ## Mat4x423+
 

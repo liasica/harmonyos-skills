@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigat
 title: Navigation跨包路由
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 设置组件导航和页面路由 > 组件导航(Navigation) (推荐) > Navigation跨包路由
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:00+08:00
+scraped_at: 2026-12-19T07:27:12+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:821a506ba7002f892c29a5afcdb4ed340098d81b2d2376e801676dbd705ef503
+content_hash: sha256:2d0e0ce86e8985bfb18df1581ab0e694027fda68e283c4488b686089076bb82d
 ---
 
 Navigation提供[系统路由表](arkts-navigation-cross-package.md#系统路由表)和[自定义路由表](arkts-navigation-cross-package.md#自定义路由表)两种实现方式，通过路由表的配置可以完成本包和跨包的页面跳转。
@@ -348,7 +348,7 @@ export struct pageOneTmp {
 
    **图1** HSP、HAR编译产物示意图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/LGMatI2lQuiSEpE9y7-QGw/zh-cn_image_0000002834464535.png?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=78558E2205D200837395FD7557F43E3873CBBBEAF4C252B5893A27EED5462656)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/O8PHebL4QomCNxMeonzOlQ/zh-cn_image_0000002838523223.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=F542A69B0ECC994151875CB219685408A459809DB0B09E7448A052240566821B)
 
    在HAP的oh-package.json5配置文件中配置对HAR与HSP的依赖。
 
@@ -371,4 +371,4 @@ export struct pageOneTmp {
 
    **图2** Navigation跨包跳转示例
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/mtoqgLR2Tye3y62-JDsKng/zh-cn_image_0000002806144784.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=C92339325F51BDBF50F57DB1DA5032F3FCB4F166D7EE77088CC18452B7D7666F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/0yeodz-xS6y8J-Sqd7Mx6Q/zh-cn_image_0000002810523320.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8806FC43B0C99F5D2B78C7D57125E991CD25F20D1DC668B2FA0CA51FB2B7E01)

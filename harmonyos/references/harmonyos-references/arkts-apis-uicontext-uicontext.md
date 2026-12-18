@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (UIContext)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (UIContext)
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:45+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:877f473385c55adcdc747c6dee15afb084989a89a47e3ae1f0e536d80d3150fe
+scraped_at: 2026-12-19T07:30:28+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:840ea399f68cd6e2c48fa1526cce31976c2bdef809f6697cf5fcf894cd709426
 ---
 
 UIContext实例对象，用于提供与当前UI实例关联的上下文能力，支持获取UI相关控制器、管理弹窗与动画、查询节点和窗口信息、进行像素单位转换等，适用于在指定UI实例中管理页面、组件和交互行为的场景。
@@ -18,7 +18,7 @@ UIContext实例对象，用于提供与当前UI实例关联的上下文能力，
 
 **示例：**
 
-以下示例展示了三种获取UIContext实例的方法，三种方法获取到的UIContext没有差异。三种方法分布在两个文件中，因此由两个互相独立的示例脚本承载：示例脚本一须完整拷贝到UIAbility文件EntryAbility.ets中，示例脚本二须完整拷贝到页面文件index.ets中，请勿将两个脚本拷贝到同一个文件。
+以下示例展示了三种获取UIContext实例的方法，三种方法获取到的UIContext没有差异。三种方法分布在两个文件中，因此由两个互相独立的示例脚本承载：示例脚本一需完整拷贝到UIAbility文件EntryAbility.ets中，示例脚本二需完整拷贝到页面文件index.ets中，请勿将两个脚本拷贝到同一个文件。
 
 **示例脚本一（EntryAbility.ets）：**
 
@@ -477,7 +477,7 @@ struct UIContextCompare {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/1cN3A8MAQViXZkjhHQ2Ynw/zh-cn_image_0000002834386693.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F2444A44C8B6A4017914D8D464AB1CE6157AAEBCD8DE57265222325A9E5037E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/iX_93g_DTGuYHq8ieNAW1A/zh-cn_image_0000002810365466.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233026Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5D004A960DBD558540C610041F345E2120DCEA1AD198E8A5D63D80DDFA3AA64)
 
 ## getFont
 
@@ -888,7 +888,7 @@ struct AnimateToImmediatelyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/C4uHHwhxTtiqRdXJlA3aDw/zh-cn_image_0000002805987002.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E6994FB26869C34E05BD13325CEA518CFAAF4623D6D7040657F8223B654F3B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/N_LMY1d8QaKSqqa0DE5aRA/zh-cn_image_0000002838525365.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233026Z&HW-CC-Expire=31536000000&HW-CC-Sign=F60F1490428EF9A2F1F12D272CFC1E3775076A58B79EBE61A5AAEE3EEF63EBD4)
 
 ## animateTo
 
@@ -1413,7 +1413,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/iWQo6OauSL6SVNCIvXecWQ/zh-cn_image_0000002834466685.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB4A6554E2A9C1998FEF24AB5E0C975EC61AA87FF334CC75107483183BB315C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/HtqalNgXTgiFDWjaVRdfoQ/zh-cn_image_0000002810525462.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233026Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCFC3A2F646E658DC48A37BB2851912A8770D41ADFD455F096D65B69D0C4FCF5)
 
 ## showActionSheet
 
@@ -1487,7 +1487,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/moU1IwytRXmyuip-fWnlRQ/zh-cn_image_0000002806146930.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=671FF962D53216DBF0506F1257354CC2BC28D0D51424A81A20627020B4F1AE81)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/97FvFSCrTDCdajymYFz6KQ/zh-cn_image_0000002838485395.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233026Z&HW-CC-Expire=31536000000&HW-CC-Sign=5706FB52E2AA79FF807DC2EF9E6757931589CCCDEEEC8D958B6AA8245C0505EC)
 
 ## showDatePickerDialog
 
@@ -1566,7 +1566,7 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/CdUryEqzQJ-Z__IO1yBZYQ/zh-cn_image_0000002834386695.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B4E5A00B8C2E639715F7751F0F8EBD1D1D40354D4F83682042A367C002A917A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/7rLmaDrkS_Wg4viYdpjtfQ/zh-cn_image_0000002810365468.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233026Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3255EDCD74C881DA22315955C8E6BA5C8853AD274A3AEE0B72F33EE51A4E8DB)
 
 ## showTimePickerDialog
 
@@ -1716,7 +1716,7 @@ struct TextPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/2A_euSMyRcCJJ9s4EaDitw/zh-cn_image_0000002805987004.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=228F4BE43BB219A508076A1D1B4AC806FF062D8A809D76D80A447DF59534E44D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/6lLN0bl5R9moQ2xsQwGhkw/zh-cn_image_0000002838525367.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233026Z&HW-CC-Expire=31536000000&HW-CC-Sign=1441CE0CB13FE6218BCE546E44A800A9EE11156876C14A3A8D3F6BB6DB15C72F)
 
 ## showTextPickerDialog20+
 
@@ -3761,7 +3761,7 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/UHHs1WfsQCm3Z-g7SWmoSQ/zh-cn_image_0000002834466689.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFFD4B16C6355134DF3CF31C8A04A62AE349FFBD88AEF839B9888EC86E9C27AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/1FX6hYacQ1KW70X_V0RZWQ/zh-cn_image_0000002810525464.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233026Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6C5C82FE59A70D8D31422F507C67A298AD7806844952B19CA08743265C5AE03)
 
 ## unbindTabsFromScrollable13+
 
@@ -4418,7 +4418,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/zwtOSMKBTdKOkfdMqRk62w/zh-cn_image_0000002806146932.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=13068331740214543870BF45A3E3D772489D1911D3939CD583E6A6B4E55CDCBA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/113qZDYDR56B8eoSyPu83w/zh-cn_image_0000002838485397.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233026Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7EA5CFB50756057C355F4A2B1C82D2C58F074659F1861A92704914492BF00B5)
 
 ## getPageRootNode24+
 
@@ -4571,7 +4571,7 @@ export struct PageThree {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/MkjsVYXQSDKgSIEgTyhIUg/zh-cn_image_0000002834386697.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=6370816090AA8FD322DB4ADB73B9A27F5FBA7FCC23CB05F1015A1432E6CB914F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/aFD-B5zkQSWff0UjLbQxCw/zh-cn_image_0000002810365470.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233026Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B6B07B904479D5B20965FDCC094D818F77DA97684BA11D878DE6810C529A525)
 
 ## isEasySplit24+
 

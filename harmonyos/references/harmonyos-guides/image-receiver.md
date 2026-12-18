@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-receive
 title: 使用ImageReceiver完成图片接收
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(ArkTS) > 图片接收 > 使用ImageReceiver完成图片接收
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:e2b4a1a528096b67391b5c0f172c68d7d9bd9a8aee37a7948157dbc5b8a847bd
+scraped_at: 2026-12-19T07:28:15+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:4c1a34100e9409250bc4dbfb65907c36c6e3e732fd2e8f242b698462988b58b9
 ---
 
 图片接收类ImageReceiver用于获取组件SurfaceId，接收最新的图片和读取下一张图片，以及释放ImageReceiver实例。
@@ -111,11 +111,11 @@ ImageReceiver可以接收相机预览流中的图片，实现[双路预览](came
 
 ```typescript
 // stride与width不一致。
-const dstBufferSize = width * height * 1.5
-const dstArr = new Uint8Array(dstBufferSize)
+const dstBufferSize = width * height * 1.5;
+const dstArr = new Uint8Array(dstBufferSize);
 for (let j = 0; j < height * 1.5; j++) {
-  const srcBuf = new Uint8Array(imgComponent.byteBuffer, j * stride, width)
-  dstArr.set(srcBuf, j * width)
+  const srcBuf = new Uint8Array(imgComponent.byteBuffer, j * stride, width);
+  dstArr.set(srcBuf, j * width);
 }
 let pixelMap = await image.createPixelMap(dstArr.buffer, {
   size: { height: height, width: width },

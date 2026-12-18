@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (VideoSession)
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > ArkTS API > @ohos.multimedia.camera (相机管理) > Interface (VideoSession)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:02+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:3f3a4c4095a8194fa836cd8544468e7aed13dee98046e0a65771a96464ae1aa7
+scraped_at: 2026-12-19T07:33:39+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:85d118d028e5fde9b30255459064870b6d5db89b579d9fb748aa9fe6313703e7
 ---
 
 VideoSession继承自[Session](arkts-apis-camera-session.md)、[Flash](arkts-apis-camera-flash.md)、[AutoExposure](arkts-apis-camera-autoexposure.md)、[WhiteBalance](arkts-apis-camera-whitebalance.md)、[Focus](arkts-apis-camera-focus.md)、[Zoom](arkts-apis-camera-zoom.md)、[Stabilization](arkts-apis-camera-stabilization.md)、[ColorManagement](arkts-apis-camera-colormanagement.md)、[AutoDeviceSwitch](arkts-apis-camera-autodeviceswitch.md)、[Macro](arkts-apis-camera-macro.md)、[ControlCenter](arkts-apis-camera-controlcenter.md)、[ManualExposure](arkts-apis-camera-manualexposure.md)、[ManualFocus](arkts-apis-camera-manualfocus.md)、[ManualIso](arkts-apis-camera-manualiso.md)、[OIS](arkts-apis-camera-ois.md)、[Aperture](arkts-apis-camera-aperture.md)。
@@ -212,7 +212,9 @@ function callback(err: BusinessError, focusState: camera.FocusState): void {
 }
 
 function registerFocusStateChange(videoSession: camera.VideoSession): void {
-  videoSession.on('focusStateChange', callback);
+  if (videoSession.getFocusMode() == camera.FocusMode.FOCUS_MODE_AUTO) {
+    videoSession.on('focusStateChange', callback);
+  }
 }
 ```
 

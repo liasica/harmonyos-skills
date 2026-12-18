@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 星闪错误码
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > 错误码 > 星闪错误码
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:59+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:fd11837bb9e27bde69d04f89bfee83248f51fac251f2a094c155978bed27d1b8
+scraped_at: 2026-12-19T07:32:28+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:65180dcf9ca31c155881d1f8cb8edeac12ad8f2944cb4a8824947bfa8b2bc07f
 ---
 
 **说明** 
@@ -218,7 +218,7 @@ Coordinated Devices Set Management not supported.
 
 **处理步骤**
 
-如需使用合作设备集合管理功能，请使用支持星闪合作设备集合管理特性的设备，例如支持星闪音频的部分手机、平板等。也可通过查询设备能力接口确认设备是否支持该特性，或请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题。
+如需使用合作设备集合管理功能，请使用支持星闪合作设备集合管理功能的设备，例如支持星闪音频的部分手机、平板等。也可通过查询设备能力接口确认设备是否支持该功能，或请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题。
 
 ## 36100099 操作失败
 

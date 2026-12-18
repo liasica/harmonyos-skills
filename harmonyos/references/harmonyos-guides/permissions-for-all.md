@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/permissions-f
 title: 开放权限（系统授权）
 breadcrumb: 指南 > 系统 > 安全 > 程序访问控制 > 应用权限管控 > 应用权限列表 > 开放权限（系统授权）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:31+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:fa15cb9acc79057a3c41283f61c807890974faffb8d4241960bafe5f17fb9269
+scraped_at: 2026-12-19T07:27:34+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:372837478644ecd1b84415f6d2938f04a3d534b87e447fd3883949becca85957
 ---
 
 此列表内所有权限均为系统授权（system\_grant）的开放权限，面向所有应用开放。
@@ -929,3 +929,17 @@ content_hash: sha256:fa15cb9acc79057a3c41283f61c807890974faffb8d4241960bafe5f17f
 **支持设备**：Phone | PC/2in1 | Tablet | Car | TV
 
 **起始版本**：26.0.1
+
+## ohos.permission.DCAS\_OTA\_PERMISSION
+
+允许应用接入端侧模型部署态管理。
+
+获取该权限后，应用可接入端侧模型部署态管理能力，完成模型的快速下载和更新。
+
+**权限级别**：normal
+
+**授权方式**：系统授权（system\_grant）
+
+**支持设备**：General
+
+**起始版本**：26.0.0

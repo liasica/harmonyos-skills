@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hdr-vivid-tra
 title: HDR Vivid视频转码SDR视频开发实践
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码开发实践 > HDR Vivid视频转码SDR视频开发实践
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:49+08:00
+scraped_at: 2026-12-19T07:28:11+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:15a1dcf09c85aacda0862bc6df967147bf94e6d51fdd325bd3e9f15b9c4f8873
+content_hash: sha256:48c5f6428f891a59ef2d01586613c045ea20beb37d06ce5ab6d81a7b1942abc8
 ---
 
 ## 概述
@@ -29,7 +29,7 @@ content_hash: sha256:15a1dcf09c85aacda0862bc6df967147bf94e6d51fdd325bd3e9f15b9c4
 
 使用[AVTranscoder](media-kit-intro.md#avtranscoder)可以实现视频转码功能，从API version 20开始支持视频转码的C/C++开发，转码功能可在手机、平板、PC/2in1等设备上作为系统提供的基础能力使用。可以通过调用[canIUse()](../harmonyos-references/js-apis-syscap.md#caniuse)接口来判断当前设备是否支持AVTranscoder，当canIUse("SystemCapability.Multimedia.Media.AVTranscoder")的返回值为true时，表示可以使用转码能力。转码步骤如下：初始化与准备阶段，调用[OH\_AVTranscoder\_Create()](../harmonyos-references/capi-avtranscoder-h.md#oh_avtranscoder_create)创建`OH\_AVTranscoder` 对象；启动与运行阶段，调用OH\_AVTranscoder\_Start()启动转码任务，此时可调用[OH\_AVTranscoder\_Pause()](../harmonyos-references/capi-avtranscoder-h.md#oh_avtranscoder_pause)暂停任务。在暂停状态下，可调用[OH\_AVTranscoder\_Resume()](../harmonyos-references/capi-avtranscoder-h.md#oh_avtranscoder_resume)恢复任务；任务进行时，若想取消该任务，可调用[OH\_AVTranscoder\_Cancel()](../harmonyos-references/capi-avtranscoder-h.md#oh_avtranscoder_cancel)终止转码任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/XWvx0Je6RlWu-28IWTAAxg/zh-cn_image_0000002805985988.png?HW-CC-KV=V1&HW-CC-Date=20261215T145748Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7ED54951C6C6A592EBD82C21E60D5256A6FA016C3CEFEFE8A665ED62D147F4D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/vcXtDy1HQ7WlLu7eE18JkA/zh-cn_image_0000002838524361.png?HW-CC-KV=V1&HW-CC-Date=20261218T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5F4A7A7A6D8868ABA5CB7AA02D5C2FE83528DB9365F7FC95F00B7D447469B18)
 
 ### 开发步骤
 

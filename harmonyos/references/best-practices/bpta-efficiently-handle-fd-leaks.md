@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-efficientl
 title: 运维态高效处理FD资源泄漏
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 运维态稳定性分析 > 资源泄漏类问题分析 > 运维态高效处理FD资源泄漏
 category: best-practices
-scraped_at: 2026-12-16T17:15:29+08:00
+scraped_at: 2026-12-19T07:35:41+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:9ae224670f686e472cbf67d3f0f072637b44f414cc617c6fffd485e9ca3f8772
+content_hash: sha256:5f71388cd41d35725ab165fe52e8903fd01e2a1823f6588a7e5328dcc97d7897
 ---
 
 ## 概述
@@ -18,7 +18,7 @@ FD（全称：File Descriptor，文件描述符）资源泄漏是一种比较常
 
 **整体流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/yVFe50IHSya-e9ptxkshBw/zh-cn_image_0000002807782748.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=0104C984FDF85B70FE8B8FB418A884B635AE8B47CEB23184E7798C973FBF9858)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/kBumrJutQZS1j7Yq8qa4nA/zh-cn_image_0000002838551627.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=01EF5A0AEFBCBE39C52EAA02ED72AD01BA53337DDE118F2CBBFD60D55243B0B8)
 
 **排查步骤**
 
@@ -36,7 +36,7 @@ FD（全称：File Descriptor，文件描述符）资源泄漏是一种比较常
 
 如下图所示，页面入口：故障分析->资源泄漏->资源泄漏信息详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/CUu9InFKTcGyFuiX8IvqOw/zh-cn_image_0000002835662749.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C3E72B6772F3F75A247B1FBA73ABE2E232D05A5E9F2BB7F14EB68E5A55BF7E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/YgCMxgviTcK4JFZw5BTy7Q/zh-cn_image_0000002838551631.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=8701FE6089B600D6457E41B591F6F53F5A21B104685744D0A048FCC5729D0231)
 
 **关键指标说明**
 
@@ -50,7 +50,7 @@ FD（全称：File Descriptor，文件描述符）资源泄漏是一种比较常
 
 通过点击查看按钮，进入到故障详情页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/H-1ae4mYSE6fp5kS7vIfcg/zh-cn_image_0000002835942751.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=E06A656FA16ED572556B390904D08132DB9C5EEB924BDC1B536A12BA2454EE0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/BJLu7oLYQZ2S4C7O3W35Aw/zh-cn_image_0000002810391698.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CDFED3CDBE94A23ABA4A420683109E1273E741DC9C0855621B33B2CA8AB9AAA)
 
 故障详情页面可以通过证据链、现场数据、句柄栈信息进一步深入分析泄漏的原因。
 
@@ -58,19 +58,19 @@ FD（全称：File Descriptor，文件描述符）资源泄漏是一种比较常
 
 证据链列表根据泄漏数量的大小排序，优先查看泄漏数量最大的句柄名称。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/cOJkgBwqQLaKX95ES1jUkQ/zh-cn_image_0000002807502758.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=5771E66282B7BCBE74333E37CAE7366FC76E705A70FA63D92915E25970C0F7C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/LxwFtjU5Q1qiaxBp0C-LSw/zh-cn_image_0000002838551629.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=11438AA0006CA502E4B92DD251670D5A864B47B22A41AB9F703F27624D7E1662)
 
 **现场数据**
 
 现场数据展示了当前FD泄漏的Top10的句柄名称，可结合代码、日志分析对应的FD泄漏对象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/ZyEbEPxRTFeaLljS8Z3pYw/zh-cn_image_0000002807782750.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=33B924CB216B4FF35D5861D402D4D3D4AA4D50F715A071863010DCAEB9B2BEC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/xL7IjN83QvymXv4OhJwIng/zh-cn_image_0000002810391700.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAC16E5047562A5F7A3A452F825767F0AF1451BFECAD85EC04F5A08FB6AC38A3)
 
 **句柄栈信息**
 
 句柄栈信息中可查看对应的堆栈信息，以及疑似泄漏点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/4QNUEdwzTUCnnnW2HAsQWg/zh-cn_image_0000002835662751.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F89E3353EF5A1349E1FF1A28581381B1225EB50D7A9EE50A7F3EE76E6146EA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/iQY5xLJFTI6q7jy70GBYFw/zh-cn_image_0000002810551718.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=6315D5A9D1C064F629960FE26668F12928E02FC05DEE7E56E072AF3D8CAC36BF)
 
 ## APMS平台FD泄漏分析案例
 
@@ -82,11 +82,11 @@ FD（全称：File Descriptor，文件描述符）资源泄漏是一种比较常
 
 在故障预警平台的告警规则页面新建FD泄漏告警。根据实际的业务情况，选择合适监控时段、监控频率、告警触发条件以及其他告警指标，其中FD泄漏对应的指标类型为FD\_LEAK。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/QGQOGAycSDKpky0AWfPQXg/zh-cn_image_0000002835942753.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=084E082B6107CAFE4F365A5D50B71337F2B3ED92A4C8EB5A9B638E6D4B89F55A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/JG3CFzgLTECZcfcSqsKsLg/zh-cn_image_0000002810551704.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=29C725C827440944CA08AFC016D542E225D0AA03BFD8F1D202195CA448B54682)
 
 创建告警之后，后台会开始收集数据。当达到设置的告警阈值后，会触发故障预警。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/FOBKhj8ZQ66w02TOXlKMsQ/zh-cn_image_0000002807502760.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4590D3E68E97BFC7F47F527E4AD464E575BAFCABC5DE74A4E3E0DACF74B7524)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/2YzqPbnjTb-MQTGi3xu-kg/zh-cn_image_0000002810551716.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=14735A72626A07017AC1C1E061DC551C5DD8FDC0D137049296683BD987DA0DB2)
 
 ### 问题查看与聚类
 
@@ -100,7 +100,7 @@ FD资源泄漏聚类规则请参考[句柄泄漏聚类规则](../harmonyos-guide
 
 通过故障告警的指引，在故障分析页面筛选出FD\_LEAK的泄漏类型。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/dH5N1gXzToqXhB3ELo8hWA/zh-cn_image_0000002807782752.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB682BB2A0A81098DA818C88097D276F91E3D59E3F6DEB280A675FD4A4F7E47C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/PRp4JC3wRdqMKwA_9J1rbA/zh-cn_image_0000002838551639.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A26D822A337ABD0EECF2A9804F18BDF28E40DDA4AF82A6833F4F16A88F0B104)
 
 点击查看按钮，即可跳转到Top问题查看页签下的FD资源泄漏问题列表。
 
@@ -108,41 +108,41 @@ FD资源泄漏聚类规则请参考[句柄泄漏聚类规则](../harmonyos-guide
 
 在左侧页面APMS菜单下的故障分析菜单中，在资源泄漏页签下选择泄漏类型为FD\_LEAK，点击查询按钮，过滤出此应用的FD资源泄漏问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/C52Xhg0kQ6OyfoFZSoOqJg/zh-cn_image_0000002835662753.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=0887D487B4ABE4ED83CEC7CA04DD4B7C19E51B0B849F88C873A75A8B177935C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/UEBhLzQTRqCm7A46yUOxdA/zh-cn_image_0000002810551712.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D2F42FF9142779567784983E0679DAB9C0916E17FD6EE7C8CD5793C3BE17F8C)
 
 在资源泄漏信息详情中，可查看当前应用的FD资源泄漏情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/kfheV51eQv-0YYAN9RFL0A/zh-cn_image_0000002835942755.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3F355EF736A5FD621F364A476D9155E5412F1266DBDB701A6CFC9C91F74AA3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/8HtgN92GRpmbrcjDiCFBvQ/zh-cn_image_0000002838671655.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AE40B56B1E2D45A04B2B1CA7D14A4DAB0571D9FD8EFF8C2BE8A566EC137FFFB)
 
 ### 根因定位与分析
 
 过滤出FD资源泄漏故障列表后，点击查看按钮，进入到问题个例分析详情页，可查看当前故障的分析报告，包含故障发生时间、泄漏句柄、故障模块、版本信息以及修复建议等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/DAH9BOQNT9-_110D5YQ_aA/zh-cn_image_0000002807502758.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2D4E4AFB49B9B3A9F1B7DE7E9BFF60DFAE0F7A079B0BEB0F3043C34147EE6D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Q1o9Y5mNSWqJYP6ByzRxRw/zh-cn_image_0000002838551629.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A43732F8D5905CBA410C211DB9CCA9A090159C923141555B6506EBA0020EF37)
 
 **证据链分析**
 
 证据链列表中按照泄漏数量倒序排序，将FD泄漏的句柄名称展示出来，开发者可根据泄漏数量较大的句柄名称，结合代码分析FD泄漏根因。同时提供了日志下载功能，便于进一步分析。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/-OEGNkU1RjKCLfMj2pTmBQ/zh-cn_image_0000002807502758.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=1068FF7B7C9B8DBEF21C1E63DDB4F34165F1682B10DFA53130E09259EF3A4EEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/1_g0YeLQQuyPURO_EPy-7w/zh-cn_image_0000002838551629.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=15596C5192855BAC1F1D103EBE0B5D765E3A5C1729E2A981EC3EFF442F24A62D)
 
 **现场数据分析**
 
 现场数据页中，将展示Top10的泄漏句柄名称，开发者根据泄漏数量较大的句柄名称，并结合代码分析FD泄漏根因。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/m9q56c5FRW2g7pHHKxSW3Q/zh-cn_image_0000002807782750.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9B45A48E184F5089914061252AD170493A9218AC06164217631DED5993CF153)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/dUhig0LESXWbfh25HRtx2A/zh-cn_image_0000002810391700.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECD915D68D638509B1A227356B59FCF80228E5E151A0DC031179CF4139863EED)
 
 **句柄栈信息分析**
 
 句柄栈信息是发生FD泄漏故障并达到一定条件后，系统从堆栈中抓取的堆栈信息，存在一定的滞后性。开发者可参考堆栈中的疑似泄漏点，进行堆栈还原后，结合代码分析具体的FD泄漏根因，并进行修复。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/STI8uCE5QjyaNCgrI0arLw/zh-cn_image_0000002807502762.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=50440E9E646E7A61E21821EDE98E02217BD86D74B92734F270E721D6A506C558)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/A77Aob93Rau-TRCBhQFIZQ/zh-cn_image_0000002810391706.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=48DA77B9AB1A0549B421B4E230CA66F9002521C17568FCF118190431B3EABF5A)
 
 **下钻分析**
 
 下钻分析的核心逻辑是从一个汇总的指标或表象问题出发，将其拆分成多个组成部分，然后挑出最关键的线索继续向下拆分，不断重复这个过程，直到定位到具体的根因。平台会根据故障特征ID进行聚类并筛选Top应用版本，系统版本以及设备型号。开发者可根据此重点关注问题高发的版本及设备，更精确的定位问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/hVmnkwfoSi6VB6iFlw7_OA/zh-cn_image_0000002807782754.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA3683526F80F620D5329211EC3FC57855DC68CD1D0B2D333DD7E1C4AE3530CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/XIjATbY0Q-2RwFDrC6SkWA/zh-cn_image_0000002838671653.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D58FD42E8E3580A484665672D41EBD02EEDA6ED3075872FCB9C9AC9CEBCAA7D)
 
 ### 修复建议验证与闭环
 
@@ -152,7 +152,7 @@ FD资源泄漏聚类规则请参考[句柄泄漏聚类规则](../harmonyos-guide
 
 一般来说，开发者需要根据引用链尝试定位并断开应用侧的引用链路，释放对应的可疑泄漏对象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/jFRgkjFeSaGbamxZDDSQ3g/zh-cn_image_0000002835662755.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3A213733743471A7FDBAAC1246A6FA6ABB2A2DFBEC5ACA7A16FF3214976CF32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/gGopKd6qTFi0iK6Lug9CTQ/zh-cn_image_0000002838671651.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9471732B8C3BCA8D97A6785A92490020B2DEBF5847920E8F11EF8515444801A)
 
 **问题修复与闭环**
 
@@ -176,7 +176,7 @@ Operation Analyzer平台是指DevEco Studio的Operation Analyzer插件，通过�
 
 打开DevEco Studio后，在Tool Windows栏的Operation Analyzer进入平台，点击后根据包名选择应用，再点击资源泄漏（Resource Leak）即可查看该类故障相关数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/VntXG7DVS_G3YzKd30IdGg/zh-cn_image_0000002835942757.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE8F1F9E3AE9C3CE45EB1A231D233A8FB40AA93C3513E78189818C631C03FB6B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/CDy7vjm1Rkmf7-nA29RTBA/zh-cn_image_0000002810391710.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FD33C130B4D738C3789FC3F9682D76792AE8B5B745A7F4D146F5EB32F2654C4)
 
 ### 问题分析
 
@@ -184,16 +184,16 @@ Operation Analyzer平台是指DevEco Studio的Operation Analyzer插件，通过�
 
 证据链列表中按照泄漏数量排序，将FD泄漏的句柄名称展示出来，开发者可根据泄漏数量较大的句柄名称，结合代码分析FD泄漏根因。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/75RJ8sZWR7-5WiOIu4X_ug/zh-cn_image_0000002807502764.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=3234BA1AD67707AE865CA4500F7D6F575012CA560B1690189FBF522D6DCBF3B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/heHeBIfKTm-3wyDtUgHH7Q/zh-cn_image_0000002810391712.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=36D58B5B1AC622426116B008CC373E98E00B1AB32B1A012F9F4D4977F0FC399F)
 
 **现场数据分析**
 
 现场数据页面将展示Top10的泄漏句柄名称，开发者根据泄漏数量较大的句柄名称，并结合代码分析FD泄漏根因。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/2IDXHCpnQrynZc6Za7qxpQ/zh-cn_image_0000002807782756.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC73EBA6B87B456E94AADD68B5B77F8326A7846298DCCB171D3EA8C568657A63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/70IgHEMiTV2v3dgq1yDpQQ/zh-cn_image_0000002838551637.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF05646559152A14D76566CF8ADF5FD1736586C0E5D6993F29376E9EC39004FC)
 
 **句柄栈信息分析**
 
 句柄栈信息中将抓取的堆栈信息中疑似泄漏点进行展示，开发者进行堆栈还原后，结合代码分析具体的FD泄漏根因，并进行修复。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/zItkpGgORGi1-ng0Ml88-Q/zh-cn_image_0000002835662757.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BB609E0286162D61BB8CEA814B862EC1DDFCB51B3BF66793801D5DC78A4F993)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/In6efWEUQXun5ngavu_xtQ/zh-cn_image_0000002810391702.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD566DD0AA3060A85DAB59A2EC2A148DCA68BB8A1004082203EBC84F3433C9DF)

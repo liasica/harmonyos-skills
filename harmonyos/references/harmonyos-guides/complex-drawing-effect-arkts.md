@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/complex-drawi
 title: 复杂绘制效果（ArkTS）
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 图形绘制与显示 > 绘制效果 > 复杂绘制效果（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:58+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b7e8325dd1a9ecbce6ae6ff09e5b808c9e60f8f151299682358de6c257825dbe
+scraped_at: 2026-12-19T07:28:22+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:b4d9c9ff82bf482fe38e9c858e54d2693ea8528941a1c0778f9a74253bdb862b
 ---
 
 除了基础填充颜色、描边颜色和一些样式设置的绘制效果外，还支持通过画刷和画笔实现更多复杂的绘制效果。比如：
@@ -13,7 +13,7 @@ content_hash: sha256:b7e8325dd1a9ecbce6ae6ff09e5b808c9e60f8f151299682358de6c2578
 * 混合模式。
 * 路径效果，如虚线效果。
 * 着色器效果，如线性渐变、径向渐变等。
-* 滤波效果，如模糊效果等。
+* 滤波器效果，如模糊效果等。
 
 ## 混合模式
 
@@ -53,7 +53,7 @@ function drawRenderNode(canvas: drawing.Canvas) {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/3n_mMsMiSTCrnxgqqqAY_g/zh-cn_image_0000002834385807.png?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B2482A3E4AC39E76B8CE8BBED64282E74739D480A71A4789CB91273929F6C7C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/nV1cJOs4QmSpJdMU4hLczg/zh-cn_image_0000002810364590.png?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A9C51D03786372307E7A9E546A07C3EF70A95A41942BEF89266AD706731B8E5)
 
 ## 路径效果
 
@@ -144,7 +144,7 @@ canvas.drawRect(rect);
 canvas.detachBrush();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/kswLJnWPTE6jYDNax5GQJA/zh-cn_image_0000002806146048.png?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E43131C8647FDF016F8DD59F70979BD37BB4C16054E49E52DD1A390A3EC4B4E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/pHqYhwYcTA6ud8TpBRsaTg/zh-cn_image_0000002838484519.png?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAC7CECF09862763E1FC358DED97461FBC3E4A37116B205D0C479D893DE81ABF)
 
 ### 径向渐变着色器效果
 
@@ -177,7 +177,7 @@ canvas.drawRect(rect);
 canvas.detachBrush();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/sYNTf0qfTjuIzmjQtFaoOA/zh-cn_image_0000002834385809.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=420E98BAB17465D0F790E064F11E30418DB3E64968603488870104EABAF3F469)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/9H63p9jtTTud92ItpdTn8g/zh-cn_image_0000002810364592.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC55AA5B7838CFBCE96D5DD4A333B995744F21937F0C1F9F30B63B94036D1509)
 
 ### 扇形渐变着色器效果
 
@@ -210,7 +210,7 @@ canvas.drawRect(rect);
 canvas.detachBrush();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/FpZhFk2fQ06sMrCHj_4w4A/zh-cn_image_0000002805986120.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB3CF7C5798BC69444367568F4C03DBAC01E4218125C9A6094F54C9EFE1EEE34)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/aOpvyR0mT0Co9mbky94Pkw/zh-cn_image_0000002838524489.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=70E3AF7653AFC327A35E4ACA5D2CFF90A4B3C43C50A0C9BA332F3A56F5049EB8)
 
 ## 滤波器效果
 
@@ -300,7 +300,7 @@ canvas.detachBrush();
   可通过createFromColorFilter()接口实现，接口接受2个参数，颜色滤波器colorFilter和图像滤波器imageFilter，即把颜色滤波器的效果叠加到图像滤波器imageFilter上，imageFilter可为空，imageFilter为空则只添加颜色滤波器效果。
 * 具有模糊效果的图像滤波器。
 
-  可通过createBlurImageFilter()接口实现，接口接受4个参数，sigmaX，sigmaY，cTileMode和imageFilter。sigmaX和sigmaY是模糊的标准差，cTileMode是平铺模式，imageFilter是输入的图像滤波器。
+  可通过createBlurImageFilter()接口实现，接口接受4个参数，sigmaX，sigmaY，tileMode和imageFilter。sigmaX和sigmaY是模糊的标准差，tileMode是平铺模式，imageFilter是输入的图像滤波器。
 
   最终效果即为在输入的图像滤波器imageFilter的基础上进行模糊化处理，即滤波器效果可叠加，imageFilter可为空，imageFilter为空则只添加模糊效果。
 

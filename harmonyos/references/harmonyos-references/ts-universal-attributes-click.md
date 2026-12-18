@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 点击控制
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 已停止维护的组件与接口 > 点击控制
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:21+08:00
+scraped_at: 2026-12-19T07:31:07+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:5018a120766a935231877d3206ef69ebb2d30a63bb1d818ed1bd7cb1b4526fc3
+content_hash: sha256:afa854f0556fc20be9dff942257a35e6ad42df5ef16cc69b023486856ec18407
 ---
 
 用于根据交互需求设置组件是否可以响应点击事件、触摸事件等手指交互事件，满足不同场景下对组件交互响应的控制需求。
@@ -68,4 +68,4 @@ struct TouchableExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ozEeqXF5QXKUnXJv-jn2tw/zh-cn_image_0000002806147782.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150020Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AC016DA20626F0B15A85D947519F94ADFF66E8437BAEC1A2CC3765E690A0592)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/UkrR8T8eTA2w7DFPKTpsWA/zh-cn_image_0000002838486237.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233107Z&HW-CC-Expire=31536000000&HW-CC-Sign=A64EA4BCCF3C28BBFFA15FEA913414133CC606994762B36A6173770A54ADEAAD)

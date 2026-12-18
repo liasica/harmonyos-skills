@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/screentim
 title: "@hms.utilityApplication.screenTimeGuard.TimeGuardExtensionAbility（屏幕时间守护扩展Ability）"
 breadcrumb: API参考 > 应用服务 > Screen Time Guard Kit（屏幕时间守护服务） > ArkTS API > @hms.utilityApplication.screenTimeGuard.TimeGuardExtensionAbility（屏幕时间守护扩展Ability）
 category: harmonyos-references
-scraped_at: 2026-09-25T07:14:32+08:00
-doc_updated_at: 2026-09-24
-content_hash: sha256:8d052c0ab520da3ffc4168efc741d71ec80a7132a6f1dd76bb8144fcc89e25da
+scraped_at: 2026-12-19T07:35:12+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:20741cc434ad2e624fbd7958de81db9d8883b658362ff8562a0e57a278114938
 ---
 
 ## 模块概述
 
-TimeGuardExtensionAbility为屏幕时间守护扩展Ability，继承自[ExtensionAbility](js-apis-app-ability-extensionability.md)。为管控应用提供在守护策略生效和结束、获取授权和撤销授权场景下的生命周期回调。开发者通过定义该回调函数，可以在上述场景中执行特定逻辑。
+屏幕时间守护扩展Ability模块为管控应用提供在守护策略生效和结束、获取授权和撤销授权场景下的生命周期回调。开发者可通过定义回调函数，在上述场景中执行特定业务逻辑。
 
 TimeGuardExtensionAbility为轻量级的独立子进程，不允许唤醒主进程。
 

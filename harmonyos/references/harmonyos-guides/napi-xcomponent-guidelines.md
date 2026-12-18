@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/napi-xcompone
 title: 自定义渲染 (XComponent)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 添加组件 > 自定义渲染 (XComponent)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:03+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:753557adacaeaa6098f54440710db0dc5b7c51c179de54c9be37b8ba7a323409
+scraped_at: 2026-12-19T07:27:14+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:a11a3e2a7b37a1c4a1814ae849ea7fa038337eb49591b3106f6411658ce0315c
 ---
 
 ## 概述
@@ -61,21 +61,21 @@ XComponent推荐使用两种方式获取XComponent持有Surface的生命周期�
 
   ArkTS侧onSurfaceCreated的时序如下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/KU0DjNLfTdaF2KW54FzJmg/zh-cn_image_0000002834464815.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=33493DF2FB606C62E58EACDECA5A63AD220648BF5CBF7EDDC27F6ACD07F0D91D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/YzxBG6L9SN-g3qJ-0U0jmw/zh-cn_image_0000002838523503.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=A35920AC297345DF0CCF82D8640594310194ECB255796AB31EF78CC973D9F9A2)
 * onSurfaceChanged回调
 
   触发时刻：Surface大小变化触发重新布局之后触发。
 
   ArkTS侧onSurfaceChanged的时序如下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/XqctYpOBRNewwi55jDNmJQ/zh-cn_image_0000002806145066.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=179EAC4AEDEBAADE8B59ADC87489C485917466AA3C3BCBA9551074D035A76E59)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/noHC9ONgRgKiPuTFuB_mqA/zh-cn_image_0000002810523600.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=420728057D23EF6656898CEBE64505361B76EFF21B4C410717E9E53367A821D4)
 * onSurfaceDestroyed回调
 
   触发时刻：XComponent组件被销毁时触发，与一般ArkUI的组件销毁时机一致。
 
   ArkTS侧onSurfaceDestroyed的时序图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Nez7w_x_TMKfou7pymqQMQ/zh-cn_image_0000002834384823.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA760DD77A991AB8A4CC4191845EBE7143803BA7E626282D8D617AE3A6ED201B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/Ix-HA0w1TNOviXgq8qI18A/zh-cn_image_0000002838483533.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9862F9E23A625F75E85FC1C368FA1447F959FA0C41C83FA5B1997C26B44D845)
 
 对于复杂的交互逻辑需跨语言开发，追求极致渲染性能或业务需求自主控制Surface的创建和销毁的，建议在Native侧使用[OH\_ArkUI\_SurfaceHolder](../harmonyos-references/capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfaceholder.md)管理Surface生命周期。其生命周期触发时机如下：
 
@@ -88,21 +88,21 @@ XComponent推荐使用两种方式获取XComponent持有Surface的生命周期�
 
   Native侧OnSurfaceCreated的时序如下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/r9NY2QSHQGiUmrIOW6af2A/zh-cn_image_0000002805985130.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9C0F339B50075569DFB62F241B24C631DD27B2B55A12382C82366177C0C7E5D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/DHqDUGe_R8-FveDvr1AvXQ/zh-cn_image_0000002810363606.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8C7F03E9629E710B7145DC2E9D67C2212D52FF6DCB4F0D83B784A6DB46205E9)
 * OnSurfaceChanged()回调
 
   触发时刻：OnSurfaceCreated()回调成功触发且Surface大小变化触发重新布局之后触发。
 
   Native侧OnSurfaceChanged的时序如下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/5qZITROjSRu3AyliYUyPPA/zh-cn_image_0000002834464817.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=97B411FF7E4F52F11AEDAE48ADD7E0D2F3609E87CE60AAEF37FE0019ED4E4804)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/7DLxR2BKQgWON9BgkmH1Ag/zh-cn_image_0000002838523505.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE6401CE903430E8F147A67F008BA0BA03155DE3DE4F82E4D2154F9C35F45C54)
 * OnSurfaceDestroyed()回调
 
   触发时刻：组件下树且autoInitialize=true 或者调用[OH\_ArkUI\_XComponent\_Finalize](../harmonyos-references/capi-native-interface-xcomponent-h.md#oh_arkui_xcomponent_finalize)后触发。
 
   Native侧OnSurfaceDestroyed的时序图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/z2zTutPGRc--IchJ4ilLsg/zh-cn_image_0000002806145068.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=12331FDC43F938000617F053BB13355B1E6C23F3CFDA7B771915F76354035516)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/DR5OuVB8SLmpnwKsmYu-rg/zh-cn_image_0000002810523602.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFC2150B3333248D5B310079BF57A6BBBB8CFE252D5045CC0CB8CAB74B2C6F03)
 
 ### XComponent的开发范式
 
@@ -472,7 +472,7 @@ XComponent推荐使用两种方式获取XComponent持有Surface的生命周期�
 * OH\_NativeXComponent实例生命周期与XComponent组件强相关，开发者如果在XComponent组件销毁后仍然操作该对象将可能出现稳定性问题，造成应用的崩溃。
 * OH\_NativeXComponent提供的交互事件接口不够丰富，只提供基础的触摸、鼠标、键盘交互接口，开发者若想识别长按、拖拽等高级手势需要自己写识别逻辑。
 
-基于上述问题，建议使用OH\_ArkUI\_SurfaceHolder相关接口代替OH\_NativeXComponent相关接口，以下以使用ArkTS声明式UI描述创建组件为例，介绍如何将使用OH\_NativeXComponent管理Surface生命周期切换为使用OH\_ArkUI\_SurfaceHolder管理Surface生命周期。
+基于上述问题，从API版本19开始，建议使用OH\_ArkUI\_SurfaceHolder相关接口代替OH\_NativeXComponent相关接口，以下以使用ArkTS声明式UI描述创建组件为例，介绍如何将使用OH\_NativeXComponent管理Surface生命周期切换为使用OH\_ArkUI\_SurfaceHolder管理Surface生命周期。
 
 ### 组件创建
 
@@ -1649,7 +1649,7 @@ XComponent推荐使用两种方式获取XComponent持有Surface的生命周期�
 
    上述用例具体实现可参考[NativeXComponent](https://gitcode.com/openharmony/applications_app_samples/tree/master/code/DocsSample/ArkUISample/NativeXComponentSample)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/bD4lVgu2Tumpi6sWkp7_wQ/zh-cn_image_0000002834384825.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEFEA00393D85CC686890DA46D0065CD01D6C03D7FF3257E71439DC617D9360D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/hPIHyf1NSCSUcvsmPjnD5g/zh-cn_image_0000002838483535.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=57A89DE2E911A6372DD2014397273AA9A11A9B853BD921C865B75C213316F5AF)
 
 ### 在ArkTS侧使用SurfaceId进行渲染绘制
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avscreencaptu
 title: 录屏常见问题
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(C/C++) > 录制 > 使用AVScreenCapture录屏取码流(C/C++) > 录屏常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:17+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:5347bc420fc1119a8cc24a24c5299fa113dcd6a9bf124efed5ca38e470c0ac21
+scraped_at: 2026-12-19T07:28:18+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d88df96869c8a4532e9c7fead7c5f82af204259dd76a6c526132ade0bb6b58c8
 ---
 
 ## 录屏启动报错AV\_SCREEN\_CAPTURE\_ERR\_OPERATE\_NOT\_PERMIT
@@ -70,7 +70,7 @@ OH\_CAPTURE\_FILE模式下生成的mp4文件可播放，但视频轨帧率远低
 
 **处理手段**：在画面上出现/消失隐私窗口时，通过OH\_AVScreenCapture\_OnStateChange()回调通知应用。涂黑范围也可以通过OH\_AVScreenCapture\_StrategyForPrivacyMaskMode()接口配置。
 
-* 出现隐私窗口时回调SCREEN\_CAPTURE\_STATE\_ENTER\_PRIVATE\_SCENE，消失时回调SCREEN\_CAPTURE\_STATE\_EXIT\_PRIVATE\_SCENE，应用据此感知当前画面是否包含隐私窗口。
+* 出现隐私窗口时回调OH\_SCREEN\_CAPTURE\_STATE\_ENTER\_PRIVATE\_SCENE，消失时回调OH\_SCREEN\_CAPTURE\_STATE\_EXIT\_PRIVATE\_SCENE，应用据此感知当前画面是否包含隐私窗口。
 * 涂黑范围可通过OH\_AVScreenCapture\_StrategyForPrivacyMaskMode()接口配置：
   + 值为0：出现隐私窗口时，**整屏输出全黑**。
   + 值为1：出现隐私窗口时，**仅对隐私窗口区域涂黑**，其余区域正常录制。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-js-quer
 title: 查询需要用户认证的关键资产(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit开发指导(ArkTS) > 查询需要用户认证的关键资产(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:50+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:850fc04d4ba64e59bab7172bb6c775a619b1ba233c89c6ef4bc472c6b2fbaf38
+scraped_at: 2026-12-19T07:27:36+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:04db6e5dd318797f072289198f549545bfd728241d8ffc1cad63ff9838df43e0
 ---
 
 ## 接口介绍
@@ -91,7 +91,7 @@ content_hash: sha256:850fc04d4ba64e59bab7172bb6c775a619b1ba233c89c6ef4bc472c6b2f
 
 在查询前，需确保已有需要用户认证的关键资产，可参考[指南文档](asset-js-add.md)新增关键资产，否则将抛出NOT\_FOUND错误（错误码24000002）。
 
-查询别名是demo\_alias且需要用户认证的关键资产。示例中引入的@ohos.userIAM.userAuth用法详见userAuth文档中的[start()](../harmonyos-references/js-apis-useriam-userauth.md#start10)接口。
+查询别名是user\_auth\_asset且需要用户认证的关键资产。示例中引入的@ohos.userIAM.userAuth用法详见userAuth文档中的[start()](../harmonyos-references/js-apis-useriam-userauth.md#start10)接口。
 
 1. 引用头文件，定义工具函数。
 
@@ -193,7 +193,7 @@ content_hash: sha256:850fc04d4ba64e59bab7172bb6c775a619b1ba233c89c6ef4bc472c6b2f
            // 解析secret。
            let secret: Uint8Array = res[i].get(asset.Tag.SECRET) as Uint8Array;
            // 将Uint8Array转换为string类型。
-           let secretStr: string = arrayToString(secret);
+           let secretStr: string = arrayToString(secret); // 密文变量不在示例代码中使用，实际情况中请根据业务需求使用。
          }
          // step4. 关键资产明文查询成功后，需要调用asset.postQuery进行查询的后置处理。
          postQueryAsset(challenge);

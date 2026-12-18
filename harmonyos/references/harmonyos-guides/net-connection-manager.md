@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/net-connectio
 title: 管理网络连接
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 连接网络 > 管理网络连接
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:31+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:317eee07f7e811648e8a8a85069944f6a64e8163ffc4a52d9e913343a7c5b34b
+scraped_at: 2026-12-19T07:27:49+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:ccb655a68c48e626bb5b0e5125612f951c3cf538ca893ac73b880d96d665030e
 ---
 
 ## 简介
@@ -49,7 +49,7 @@ content_hash: sha256:317eee07f7e811648e8a8a85069944f6a64e8163ffc4a52d9e913343a7c
    import { BusinessError } from '@kit.BasicServicesKit';
    import { hilog } from '@kit.PerformanceAnalysisKit';
    ```
-3. 调用[createNetConnection](../harmonyos-references/js-apis-net-connection.md#connectioncreatenetconnection)方法，指定网络能力、网络类型和超时时间(可选，如不传入代表默认网络；创建不同于默认网络时可通过指定这些参数完成)，创建一个NetConnection对象。
+3. 调用[createNetConnection()](../harmonyos-references/js-apis-net-connection.md#connectioncreatenetconnection)方法，指定网络能力、网络类型和超时时间(可选，如不传入代表默认网络；创建不同于默认网络时可通过指定这些参数完成)，创建一个NetConnection对象。
 
    ```typescript
    let netSpecifier: connection.NetSpecifier = {
@@ -279,7 +279,7 @@ try {
    此权限级别为normal，在申请权限前，请保证符合[权限使用的基本原则](app-permission-mgmt-overview.md#权限使用的基本原则)。然后参考[访问控制-声明权限](declare-permissions.md)声明对应权限。
 2. 查询默认网络或指定网络连接信息代码示例
 
-   通过调用[getDefaultNet](../harmonyos-references/js-apis-net-connection.md#connectiongetdefaultnet)方法，获取默认的数据网络（NetHandle）；调用[getNetCapabilities](../harmonyos-references/js-apis-net-connection.md#connectiongetnetcapabilities)方法，获取该NetHandle对应网络的能力信息。能力信息包含了网络类型（蜂窝网络、Wi-Fi网络、以太网网络等）、网络具体能力等网络信息。也可以调用[getConnectionProperties](../harmonyos-references/js-apis-net-connection.md#connectiongetconnectionproperties)方法，获取该NetHandle对应网络的连接信息。
+   通过调用[getDefaultNet()](../harmonyos-references/js-apis-net-connection.md#connectiongetdefaultnet)方法，获取默认的数据网络（NetHandle）；调用[getNetCapabilities()](../harmonyos-references/js-apis-net-connection.md#connectiongetnetcapabilities)方法，获取该NetHandle对应网络的能力信息。能力信息包含了网络类型（蜂窝网络、Wi-Fi网络、以太网网络等）、网络具体能力等网络信息。也可以调用[getConnectionProperties()](../harmonyos-references/js-apis-net-connection.md#connectiongetconnectionproperties)方法，获取该NetHandle对应网络的连接信息。
 
    ```typescript
    // 从@kit.NetworkKit中导入connection命名空间。
@@ -355,7 +355,7 @@ try {
    ```
 3. 查询所有网络连接信息代码示例
 
-   通过调用[getAllNets](../harmonyos-references/js-apis-net-connection.md#connectiongetallnets)方法，获取所有处于连接状态的网络列表（Array<NetHandle>）。然后遍历获取到的NetHandle数组，分别调用[getNetCapabilities](../harmonyos-references/js-apis-net-connection.md#connectiongetnetcapabilities)方法，获取该NetHandle对应网络的能力信息，能力信息包含了网络类型（蜂窝网络、Wi-Fi网络、以太网网络等）、网络具体能力等网络信息。也可以调用[getConnectionProperties](../harmonyos-references/js-apis-net-connection.md#connectiongetconnectionproperties)方法，获取该NetHandle对应网络的连接信息。
+   通过调用[getAllNets()](../harmonyos-references/js-apis-net-connection.md#connectiongetallnets)方法，获取所有处于连接状态的网络列表（Array<NetHandle>）。然后遍历获取到的NetHandle数组，分别调用[getNetCapabilities()](../harmonyos-references/js-apis-net-connection.md#connectiongetnetcapabilities)方法，获取该NetHandle对应网络的能力信息，能力信息包含了网络类型（蜂窝网络、Wi-Fi网络、以太网网络等）、网络具体能力等网络信息。也可以调用[getConnectionProperties()](../harmonyos-references/js-apis-net-connection.md#connectiongetconnectionproperties)方法，获取该NetHandle对应网络的连接信息。
 
    ```typescript
    // 从@kit.NetworkKit中导入connection命名空间。
@@ -395,7 +395,7 @@ try {
    此权限级别为normal，在申请权限前，请保证符合[权限使用的基本原则](app-permission-mgmt-overview.md#权限使用的基本原则)。然后参考[访问控制-声明权限](declare-permissions.md)声明对应权限。
 2. 代码示例
 
-   调用[getDefaultNetSync](../harmonyos-references/js-apis-net-connection.md#connectiongetdefaultnetsync9)方法获取当前默认网络的netHandle。若netHandle有效，再调用[getNetCapabilitiesSync](../harmonyos-references/js-apis-net-connection.md#connectiongetnetcapabilitiessync10)方法获取该NetHandle对应网络的能力信息，并根据能力信息中networkCap数组的取值判断网络是否可用。
+   调用[getDefaultNetSync()](../harmonyos-references/js-apis-net-connection.md#connectiongetdefaultnetsync9)方法获取当前默认网络的netHandle。若netHandle有效，再调用[getNetCapabilitiesSync()](../harmonyos-references/js-apis-net-connection.md#connectiongetnetcapabilitiessync10)方法获取该NetHandle对应网络的能力信息，并根据能力信息中networkCap数组的取值判断网络是否可用。
 
    NET\_CAPABILITY\_CHECKING\_CONNECTIVITY：表示系统正在进行连通性校验，此时网络可用性尚不确定。
 
@@ -442,7 +442,7 @@ try {
    此权限级别为normal，在申请权限前，请保证符合[权限使用的基本原则](app-permission-mgmt-overview.md#权限使用的基本原则)。然后参考[访问控制-声明权限](declare-permissions.md)声明对应权限。
 2. 代码示例
 
-   调用[getAddressesByName](../harmonyos-references/js-apis-net-connection.md#connectiongetaddressesbyname)方法，使用默认网络解析主机名以获取所有IP地址。
+   调用[getAddressesByName()](../harmonyos-references/js-apis-net-connection.md#connectiongetaddressesbyname)方法，使用默认网络解析主机名以获取所有IP地址。
 
    ```typescript
    // 从@kit.NetworkKit中导入connection命名空间。

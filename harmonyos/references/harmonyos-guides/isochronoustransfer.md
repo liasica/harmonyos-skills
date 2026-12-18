@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/isochronoustr
 title: USB实时传输（ArkTS）
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > USB服务 > 开发USB服务 > USB Host模式开发 > USB实时传输（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:48:18+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:e4adb13cfe233b73d5c5b096f800cf63cc278d6fd60b68479d3de4f6c8fd6988
+scraped_at: 2026-12-19T07:27:53+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:26eb3297c818632c5df1f1ce61b59ee1f171c1bb4965d0d4c4e5ca4c77d14870
 ---
 
 ## 场景介绍
@@ -184,7 +184,7 @@ content_hash: sha256:e4adb13cfe233b73d5c5b096f800cf63cc278d6fd60b68479d3de4f6c8f
    } catch (error) {
      let errorObj: BusinessError = error as BusinessError;
      console.error(`connectDevice failed: code=${errorObj.code}, message=${errorObj.message}`);
-     this.logInfo_ += '\n[ERROR] connectDevice: code=' + errorObj.code + ', message=' + errorObj.message;
+     this.logInfo_ += '\n[ERROR] connectDevice failed: code=' + errorObj.code + ', message=' + errorObj.message;
      return
    }
    let usbConfigs: usbManager.USBConfiguration[] = usbDevice.configs;
@@ -248,7 +248,7 @@ content_hash: sha256:e4adb13cfe233b73d5c5b096f800cf63cc278d6fd60b68479d3de4f6c8f
      return;
    }
 
-   // 传输类型为“实时传输”时，需设置设备接口。设置成功返回0，注册失败返回其他错误码。
+   // 传输类型为“实时传输”时，需设置设备接口。设置成功返回0，设置失败返回其他错误码。
    if (usbEndpoint.type === usbManager.UsbEndpointTransferType.TRANSFER_TYPE_ISOCHRONOUS) {
      try {
        let setInterfaceResult = usbManager.setInterface(devicePipe, usbInterface);

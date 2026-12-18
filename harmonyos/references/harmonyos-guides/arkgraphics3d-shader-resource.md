@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkgraphics3d
 title: .shader资源文件格式要求
 breadcrumb: 指南 > 图形 > ArkGraphics 3D（方舟3D图形） > 资源创建与使用 > .shader资源文件格式要求
 category: harmonyos-guides
-scraped_at: 2026-10-17T06:42:18+08:00
-doc_updated_at: 2026-10-16
-content_hash: sha256:3e91ecfe3ac8cbc2dd1bd744bcf1d248f7d55bb5444699f0e9416db1d6e87bdc
+scraped_at: 2026-12-19T07:28:24+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d8afee271442275c452e08fcffe8dbccb5d6f249e6e2a38f35ff72ab353bfac6
 ---
 
 ArkGraphics 3D中支持的.shader文件基于JSON格式，书写.shader文件时需符合JSON语法要求。文件包含以下部分：
@@ -25,35 +25,53 @@ ArkGraphics 3D中支持的.shader文件基于JSON格式，书写.shader文件时
 
 * 类型：string
 * 说明：指定使用该Shader的DrawCall中使用的vertex shader文件。
-* 默认值：
+* 路径说明：
 
-  ```json
-  "vert": "3dshaders://shader/core3d_dm_fw.vert.spv"
-  ```
-* 自定义路径：
+  vert字段支持以下两种路径前缀：
 
-  ```json
-  "vert": "appshaders://yourDir/yourShader.vert.spv"
-  ```
+  + 3dshaders://：默认路径前缀，只读。默认路径如下：
 
-  其中yourDir/yourShader.vert.spv是用户使用的shader文件在文件沙箱中的路径。
+    ```json
+    "vert": "3dshaders://shader/core3d_dm_fw.vert.spv"
+    ```
+  + appshaders://：自定义路径前缀，对应应用HAP包rawfile/shaders目录。自定义着色器文件必须放在自定义路径下。自定义路径格式要求与包含字段如下：
+
+    ```json
+    "vert": "appshaders://yourDir/yourShader.vert.spv"
+    ```
+
+    其中yourDir/yourShader.vert.spv是用户使用的shader文件在应用HAP包rawfile/shaders目录下的路径。
+* 其他约束：
+
+  .vert.spv和同名.vert.spv.lsb反射文件必须放在同一路径下。
+
+  .lsb是编译.spv时自动生成的反射数据文件，可以通过[ArkGraphics Editor](../doccenter-capabilities/arkgraphics-editor.md)编译获取。若缺失.lsb文件，引擎将无法获取反射数据，导致创建shader module失败，进而引发渲染异常。
 
 ## frag
 
 * 类型：string
 * 说明：指定使用该Shader的DrawCall中使用的fragment shader文件。
-* 默认值：
+* 路径说明：
 
-  ```json
-  "frag": "3dshaders://shader/core3d_dm_fw.frag.spv"
-  ```
-* 自定义路径：
+  frag字段支持以下两种路径前缀：
 
-  ```json
-  "frag": "appshaders://yourDir/yourShader.frag.spv"
-  ```
+  + 3dshaders://：默认路径前缀，只读。默认路径如下：
 
-  其中yourDir/yourShader.frag.spv是用户使用的shader文件在文件沙箱中的路径。
+    ```json
+    "frag": "3dshaders://shader/core3d_dm_fw.frag.spv"
+    ```
+  + appshaders://：自定义路径前缀，对应应用HAP包rawfile/shaders目录。自定义着色器文件必须放在自定义路径下。自定义路径格式要求与包含字段如下：
+
+    ```json
+    "frag": "appshaders://yourDir/yourShader.frag.spv"
+    ```
+
+    其中yourDir/yourShader.frag.spv是用户使用的shader文件在应用HAP包rawfile/shaders目录下的路径。
+* 其他约束：
+
+  .frag.spv和同名.frag.spv.lsb反射文件必须放在同一路径下。
+
+  .lsb是编译.spv时自动生成的反射数据文件，可以通过[ArkGraphics Editor](../doccenter-capabilities/arkgraphics-editor.md)编译获取。若缺失.lsb文件，引擎将无法获取反射数据，导致创建shader module失败，进而引发渲染异常。
 
 ## vertexInputDeclaration
 

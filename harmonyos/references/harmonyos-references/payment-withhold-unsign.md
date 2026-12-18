@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-w
 title: 申请解约
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 直连商户 > 签约代扣 > 申请解约
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:05+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:dee6d4c05f74eb52d6db2d152fc8db52a056a854b0382b2b25332b37ac8636a5
+scraped_at: 2026-12-19T07:34:56+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:8accc095832555c3fc23526e4ca92fe6e8e6e350b7c78f72478cc5ed3357baf7
 ---
 
 ## 功能介绍
@@ -47,7 +47,7 @@ content_hash: sha256:dee6d4c05f74eb52d6db2d152fc8db52a056a854b0382b2b25332b37ac8
 
 ## 请求示例
 
-```json
+```http
 POST /api/v2/contract/unsign HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151442062977847","time":1684132926969,"authId":"120291744647139***","headerSign":"BpOBa8o+gJnKG+vHVI7u********************mVuKDV8iPqNJ+Y8b4XDpSi3FHgjozsWH+uLoTSIg=","bodySign":"lHjrX3dv44zyfu+PO1G+oa9tJi2********************EatA8QTjLPsSPKfM="}
@@ -81,7 +81,7 @@ Accept: application/json
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

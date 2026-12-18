@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/start-intent-
 title: 拉起指定类型的应用概述
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用间跳转 > 拉起指定类型的应用 > 拉起指定类型的应用概述
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:49+08:00
+scraped_at: 2026-12-19T07:26:59+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:5014314fc8bee388ba4f10479cc27faa6af4b5eff25851b38b8e866b4b16b957
+content_hash: sha256:3ee71fdcd3ca8a615f4f167bbb1598ceb4ccf854f702e9f826321dff131966f8
 ---
 
 本章节主要介绍拉起方应用如何通过指定应用类型、而非某个具体的应用，来实现应用跳转。通常有以下几种方式：
@@ -22,10 +22,10 @@ content_hash: sha256:5014314fc8bee388ba4f10479cc27faa6af4b5eff25851b38b8e866b4b1
 
 * 如果当前设备已安装应用中存在匹配的应用，选择框中将展示已接入的垂类应用，由用户选择打开指定应用以实现相应的意图。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/_H3Q9gCLQCGPnqIV7ZL6mA/zh-cn_image_0000002834464189.png?HW-CC-KV=V1&HW-CC-Date=20261215T145649Z&HW-CC-Expire=31536000000&HW-CC-Sign=F14B2CD111E4CD7FFC56F5D7403AE2D53037172C6AF294C46DF208B569A1FDE7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/278dX88uRbOL0colGGBfiw/zh-cn_image_0000002838522875.png?HW-CC-KV=V1&HW-CC-Date=20261218T232659Z&HW-CC-Expire=31536000000&HW-CC-Sign=6618BE947E3865C93CA1404736207EA9CD465C100F4F14407445A968C9514A14)
 * 如果当前设备已安装应用中没有匹配的应用，系统将自动弹窗提示用户没有相关应用（下图以导航类应用匹配失败为例）。无需开发者适配。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/urP5UYh_QsWfRWIC_XWXsQ/zh-cn_image_0000002806144436.png?HW-CC-KV=V1&HW-CC-Date=20261215T145649Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6CCD2936CEBBA2EAB6D04C8E9AD2544AB694A5B7232E8C081C662260BD46CAB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/yUPurywqT4u10onr8HPh1g/zh-cn_image_0000002810522970.png?HW-CC-KV=V1&HW-CC-Date=20261218T232659Z&HW-CC-Expire=31536000000&HW-CC-Sign=047A2F23BF23DFBD30D782BDF6E8088FE59B1BF7FDE42E5772B30D2637476222)
 
 这种方式可以为调用方提供统一的安全、可信的目标方应用，同时降低调用方的接入成本。
 

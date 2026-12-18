@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-s
 title: 应用启动流程
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用生命周期 > 应用启动 > 应用启动流程
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:49+08:00
+scraped_at: 2026-12-19T07:26:58+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:71bcda674e3474222e473166227c086b450d6e16e855846347ce723481b83ab8
+content_hash: sha256:77e8444a0348e570567628b2a354ae154f185470995dad2c0a79a69de63fd90a
 ---
 
 ## 概述
@@ -18,7 +18,7 @@ content_hash: sha256:71bcda674e3474222e473166227c086b450d6e16e855846347ce723481b
 
 进程、AbilityStage与UIAbility生命周期的关系如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/6mG1oaAIRhu-M7ro9CxgSg/zh-cn_image_0000002834384183.png?HW-CC-KV=V1&HW-CC-Date=20261215T145648Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8F8442928E736EDD9CFF167948AAA60BFE5812E8C264B8FDDA7EFF55DA70EDF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/15AnJ6ZDTJq0WFhgXXE0AQ/zh-cn_image_0000002838482893.png?HW-CC-KV=V1&HW-CC-Date=20261218T232658Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5B9CDE6AF54ECF59007417230BE2187676920773B5CE56D3F7AB2D946FBCE5A)
 
 | 阶段 | 触发时机 | 主要职责 |
 | --- | --- | --- |

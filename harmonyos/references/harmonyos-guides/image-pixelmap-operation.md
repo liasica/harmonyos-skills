@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-pixelma
 title: 使用PixelMap完成位图操作
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(ArkTS) > 图片编辑和处理 > 使用PixelMap完成位图操作
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:52+08:00
+scraped_at: 2026-12-19T07:28:15+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:fc30f1f5a2ea31f655ecb6da0cec0329da61ec8ca1890fb43d2073f4ad6b626e
+content_hash: sha256:c2e93585af841842a90dbd4e8a2a20bf4cc24a042001c9e1507632b0646d1c87
 ---
 
 当需要对目标图片中的部分区域进行处理时，可以使用位图操作功能。此功能常用于图片美化等操作。
@@ -14,7 +14,7 @@ content_hash: sha256:fc30f1f5a2ea31f655ecb6da0cec0329da61ec8ca1890fb43d2073f4ad6
 
 **图1** 位图操作示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/42uNNJi8QBCRQJ6nkHh5dg/zh-cn_image_0000002834385735.png?HW-CC-KV=V1&HW-CC-Date=20261215T145751Z&HW-CC-Expire=31536000000&HW-CC-Sign=13CED0DD8D254ECEAF1E584E712E9A71293AC2E786898517B196C7EFCC4E6D18)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Na1l1rl7Qhe6TsHC3ppALg/zh-cn_image_0000002810364518.png?HW-CC-KV=V1&HW-CC-Date=20261218T232815Z&HW-CC-Expire=31536000000&HW-CC-Sign=B623C538DE150CFF2393285D7154BA8EA45B4EE7E6939DE0A34425FC8865B35E)
 
 ## 开发步骤
 

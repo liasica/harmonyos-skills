@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-gesture
 title: 多层级手势事件
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 添加交互响应 > 添加手势响应 > 多层级手势事件
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:14+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:182f05cce288e834c06b3b9dbcea880b07d0b05618231bc8b9021fe0cecb84e2
+scraped_at: 2026-12-19T07:27:16+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c8ae37b58a5bf0ea109f92a53aa6edeee19dae2e97aaf73447983475f2cdd897
 ---
 
 多层级手势事件指父子组件嵌套时，父子组件均绑定了手势或事件。在该场景下，手势或者事件的响应受到多个因素的影响，相互之间发生传递和竞争，容易出现预期外的响应。
@@ -179,7 +179,7 @@ HitTestMode.Transparent自身响应触摸测试，不会阻塞兄弟节点的触
 
 当组件C未设置hitTestBehavior时，点击组件B和组件C的重叠区域时，Stack A和组件C的onTouch事件会触发，组件C的点击事件会触发，组件B的onTouch事件和点击手势均不触发。
 
-而当组件C设置hitTestBehavior为HitTestMode.Transparent时，点击组件B和组件C的重叠区域，组件A和组件C不受到影响与之前一致，组件A和组件C的onTouch事件会触发，组件C的点击手势会触发。而组件B因为组件C设置了HitTestMode.Transparent，组件B也收到了Touch事件，从而组件B的onTouch事件触发。
+而当组件C设置hitTestBehavior为HitTestMode.Transparent时，点击组件B和组件C的重叠区域，组件A和组件C的响应与之前一致，两者的onTouch事件会触发，组件C的点击手势会触发；而组件B也收到了Touch事件，其onTouch事件也触发。
 
 ```typescript
 Column() {

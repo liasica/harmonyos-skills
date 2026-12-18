@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/build-and-ver
 title: 构建并校验证书链
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 构建并校验证书链
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:53+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:407bde43f1d99db614c5649e47bc317ee9faf8b05e40befcfe59a69ef6d79f93
+scraped_at: 2026-12-19T07:27:40+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c4047598af70d32c5add7aed41f5ebe962689d5eaea62f72a758f89f6dda3778
 ---
 
 从API版本26.0.0开始，证书链校验器提供证书链构建和校验能力，支持通过[CertValidationParams](../harmonyos-references/js-apis-cert.md#certvalidationparams)参数配置构建和校验行为，包括信任锚设置、证书吊销检查、日期校验等。
@@ -87,7 +87,7 @@ async function validateCertChainWithCustomTrustAnchor(): Promise<void> {
     // 校验失败
     let error = err as BusinessError;
     console.error('validate failed, errCode: ' + error.code + ', errMsg: ' + error.message);
-    throw new Error(error.message)
+    throw new Error(error.message);
   }
 }
 ```
@@ -155,7 +155,7 @@ async function validateCertChainWithSystemCa(): Promise<void> {
   } catch (err) {
     let error = err as BusinessError;
     console.error('validate failed, errCode: ' + error.code + ', errMsg: ' + error.message);
-    throw new Error(error.message)
+    throw new Error(error.message);
   }
 }
 ```
@@ -256,7 +256,7 @@ async function validateCertChainWithCrl(): Promise<void> {
       console.error('certificate has been revoked');
     } else {
       console.error('validate failed, errCode: ' + error.code + ', errMsg: ' + error.message);
-      throw new Error(error.message)
+      throw new Error(error.message);
     }
   }
 }
@@ -325,13 +325,13 @@ async function validateSm2CertChain(): Promise<void> {
     for (let i = 0; i < result.certChain.length; i++) {
       let subject = result.certChain[i].getSubjectX500DistinguishedName().getName(cert.EncodingType.ENCODING_UTF8);
       console.info(`Cert ${i} subject: ${subject}`);
-      let alg = result.certChain[i].getSignatureAlgName()
+      let alg = result.certChain[i].getSignatureAlgName();
       console.info(`Cert ${i} Signature Algorithm: ${alg}`);
     }
   } catch (err) {
     let error = err as BusinessError;
     console.error('validate failed, errCode: ' + error.code + ', errMsg: ' + error.message);
-    throw new Error(error.message)
+    throw new Error(error.message);
   }
 }
 ```

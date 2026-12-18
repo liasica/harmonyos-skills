@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-glossa
 title: Camera Kit术语
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > Camera Kit术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:45+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:f617225a1164e3730805ef24ac107cdd18e6e729713a84c5555388d6e25998f2
+scraped_at: 2026-12-19T07:28:14+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d7a24d3c7247e1bd3542a2a5f54fb5674aa9652b1a8807b74a7df43e7960f8ec
 ---
 
 ## C
@@ -52,7 +52,7 @@ content_hash: sha256:f617225a1164e3730805ef24ac107cdd18e6e729713a84c5555388d6e25
 
 ### Focus Mode；对焦模式
 
-相机对焦的控制方式，包括手动对焦、连续自动对焦和自动对焦。
+相机对焦的控制方式，包括手动对焦、连续自动对焦、自动对焦和对焦锁定。
 
 ### Frame Rate Range；帧率范围
 

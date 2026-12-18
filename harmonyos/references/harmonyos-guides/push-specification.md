@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-specific
 title: 学习Push Kit接入规范
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 开发准备 > 学习Push Kit接入规范
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:34+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c4f0236eec327df2fa5c6743444544090cb456ba295b6c00c70ab9d1ad76951c
+scraped_at: 2026-12-19T07:28:48+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:21904718a0bc90effd669dc0c3cf31849ba3ece9cc81ba6f7a640e4c31d7d749
 ---
 
-为维护华为通知生态秩序，保障用户合法权益和良好的使用体验，根据现行法律法规及[《华为开发者服务协议》](../start/agreement-0000001052728169.md)、[《华为APIs使用协议》](../20209.md)、[《华为推送服务使用协议》](../app/20213.md)、[《应用审核指南》](../app/50104.md)、[《元服务审核指南》](../app/50129.md)，特制定本规范。
+为维护华为通知生态秩序，保障用户合法权益和良好的使用体验，根据现行法律法规及[《华为开发者服务协议》](../app/hdc-agreement-service-0000002765328539.md)、[《华为APIs使用协议》](../20209.md)、[《华为推送服务使用协议》](../app/hdc-agreement-pushkit-0000002765488443.md)、[《应用审核指南》](../app/50104.md)、[《元服务审核指南》](../app/50129.md)，特制定本规范。
 
-所有发布上架到华为应用市场且使用推送通知行为的HarmonyOS应用、联运应用及元服务（以下简称应用）应当遵守本规范，若开发者的行为违反本规范或[《华为应用市场联运服务协议》](../app/20204.md)，华为有权根据本规范和[《华为应用市场联运违规处罚规定》](../app/20204.md)对开发者进行处罚。
+所有发布上架到华为应用市场且使用推送通知行为的HarmonyOS应用、联运应用及元服务（以下简称应用）应当遵守本规范，若开发者的行为违反本规范或[《华为应用市场联运服务协议》](../app/hdc-agreement-20204-0000002735809104.md)，华为有权根据本规范和[《华为应用市场联运违规处罚规定》](../app/hdc-agreement-20204-0000002735809104.md)对开发者进行处罚。
 
 ## Push Kit使用基本原则
 

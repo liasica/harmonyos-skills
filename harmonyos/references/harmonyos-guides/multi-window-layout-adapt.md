@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/multi-window-
 title: 应用布局适配智慧多窗
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口模式 > 智慧多窗应用开发指导 > 应用布局适配智慧多窗
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:10+08:00
+scraped_at: 2026-12-19T07:27:23+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:bf665923884c5f80053d50a34fb2a782a316744357bd30712ded5a192e0aea94
+content_hash: sha256:b875b602f6bc400e6ae919e8e0be185d42990ee508faabd4c9cf380d02ddcb54
 ---
 
 ## 应用布局适配智慧多窗的意义
@@ -36,7 +36,7 @@ content_hash: sha256:bf665923884c5f80053d50a34fb2a782a316744357bd30712ded5a192e0
 
 目前支持两种分屏样式：“上下分屏”和“左右分屏”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/3H2z1i1dSCiNZgEb-dDeSg/zh-cn_image_0000002834385185.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145710Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFA2E96FF963B681630E1B778A62A985A5E6848808D178CB42935DE3D6F11F7C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/kYYHTx50Qt-U1nmjMGt9PA/zh-cn_image_0000002810363972.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=88A484310928C8CF9AB20EB92590803EAE1B83822321EACF9E1517DEFBD110D2)
 
 分屏比例指的是分屏下两应用间尺寸的比例，调整分屏比例会调整应用窗口的大小。
 
@@ -119,4 +119,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/vufecGFXSu6g4ya_kNaowQ/zh-cn_image_0000002805985494.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145710Z&HW-CC-Expire=31536000000&HW-CC-Sign=1532CAEC1CC3595296CFC206DE3A631F380586DCBA80CAB850ABAECCB5C8910C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/UejJu4iPTOOXFejvB4c2Lg/zh-cn_image_0000002838523869.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=734DA3BE21FBDFB976A6D0326503926D423C4FF6D6BA8DD52C503A971B78D277)

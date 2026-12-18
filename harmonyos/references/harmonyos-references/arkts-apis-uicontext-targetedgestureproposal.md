@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (TargetedGestureProposal)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (TargetedGestureProposal)
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:44+08:00
+scraped_at: 2026-12-19T07:30:25+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:f7e5f1696671a5b42f3b11614e90bf0b098d3c87d882534088cc37990310c6b7
+content_hash: sha256:59f0c7c67817490e21b0b4c9a1bc363faf052380a3e6171c856910e5f0b9aed0
 ---
 
 带目标节点的智慧手势处理基类。
@@ -82,4 +82,4 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/ajxXj_UeSICIKobjwmg9yw/zh-cn_image_0000002805986998.png?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=88B88EA608085BE0A7EC079C6930A2F0F9A135AB79AA2341AE1BA735A5CC7FBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/O8gpgY-QS5qVVmubhTmFFA/zh-cn_image_0000002838525361.png?HW-CC-KV=V1&HW-CC-Date=20261218T233025Z&HW-CC-Expire=31536000000&HW-CC-Sign=A43575C7B8134C045E71277CF3859A76A9A824A8653934DA012A4315F90D4A36)

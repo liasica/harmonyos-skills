@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.data.UdmfComponents (内容卡片)"
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > ArkTS 组件 > @ohos.data.UdmfComponents (内容卡片)
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:28+08:00
+scraped_at: 2026-12-19T07:30:07+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:58bf6a4b535f305aa9e8315a2cbe820378e46b94f3184e93b84f33e7d7c25203
+content_hash: sha256:2a89458a750b805fd1c3b9224907376fc22c6c0e00b3d92628a0b12f536649f4
 ---
 
 针对[ContentForm](js-apis-data-uniformdatastruct.md#contentform14)标准数据结构的内容卡片，支持设置标题（必选）、描述、应用图标、应用名称、跳转链接、内容图片。用户点击卡片时，执行传入的回调事件函数，若设置的跳转链接不为空，则跳转到指定的页面。
@@ -139,4 +139,4 @@ struct Index {
 
 本例效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/smAxxeyKQeaBhux4-8HdxA/zh-cn_image_0000002834466659.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T145928Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB8BBCB3AF386A0EBEF612CA49026E65B32F926527D0D2001BF9F28B5DA59AE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/tNKzx0E5R6yNHH0vIFObiw/zh-cn_image_0000002810525438.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T233007Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3D2A98ADCD68D59C28F14BF076DA275541E8CF1AFC98A394FE5D921950F95B6)

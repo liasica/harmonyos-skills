@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-in-page-a
 title: 前端页面调用应用侧函数
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 在应用中使用前端页面JavaScript > 前端页面调用应用侧函数
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:12+08:00
+scraped_at: 2026-12-19T07:27:25+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:a389d716fe296219e80b6a50f8dae8beffdaaa465c229e4e2e87b0b3fdd9d3bf
+content_hash: sha256:b9ca77011fc026eb5f4d75f955007fe594dde7db51a52239e22c0925ea02601a
 ---
 
 开发者使用Web组件将应用侧代码注册到前端页面中，注册完成之后，前端页面中使用注册的对象名称就可以调用应用侧的方法。
@@ -915,4 +915,4 @@ struct Index {
 
    使用[复杂类型使用方法](web-in-page-app-function-invoking.md#复杂类型使用方法)中应用侧和前端页面之间传递Array作为示例，调试结果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/7FIOeD6FSV23BG_kK0jH0A/zh-cn_image_0000002806145454.png?HW-CC-KV=V1&HW-CC-Date=20261215T145711Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7F4DEFCF7493BC5B4D54692809374BE94FDCBBDE6BCE25B81D494E41E7444AF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/QQocE0ZKRii9leX1HB_sVg/zh-cn_image_0000002838483925.png?HW-CC-KV=V1&HW-CC-Date=20261218T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=7031B92EBDAA167A30CE14D4C52FF267F7165D1A8562FEB386864198A33B0BE3)

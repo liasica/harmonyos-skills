@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-tab-
 title: 常见导航样式案例
 breadcrumb: 最佳实践 > 手势与导航 > 常见导航样式案例
 category: best-practices
-scraped_at: 2026-12-16T17:15:16+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:5c9b559449f0337a2bfdb39eff1082c81ef15bbc497a8072ae7ba47f1535d75a
+scraped_at: 2026-12-19T07:35:24+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:98ca7c0a8d0e3d38b69ff3a89b94dfef8a9de14342505c22bcb9605c688fbb39
 ---
 
 ## 概述
@@ -14,14 +14,17 @@ content_hash: sha256:5c9b559449f0337a2bfdb39eff1082c81ef15bbc497a8072ae7ba47f153
 
 本文基于常见应用的页签导航效果，给出对应的实现方案。不同页签导航效果如下图所示。
 
-**图1** 底部导航效果示意图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/jV6PhRefQlWmupP-_NhQJg/zh-cn_image_0000002835387643.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=740D6B90F91445462623512089DDB22946BEBCC8F7C88CDF394B4AE5371B427E "单击放大")
+**图1** 底部导航效果示意图
 
-**图2** 顶部导航效果示意图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/RYt_zFu-QeagKRQBeQLG8g/zh-cn_image_0000002807107886.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=B445304F058FF2D70360238515D5311AE98E6FE76F88508B5774FD4EC199B10F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/EOA07p-XSLyebURGTehXZg/zh-cn_image_0000002810425820.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=66DB5EE50526C15E7FEA84AA4D45B3989A162A86CCAF82FEB0CD771976B96853)
 
-**图3** 侧边导航效果示意图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/er5akaXYTJO8hfxOztZYww/zh-cn_image_0000002835387633.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=91CC105039CBCF43EF4F646689FFF27F75B8850F24CE8E74B10F9E3E7EB1FA28 "单击放大")
+**图2** 顶部导航效果示意图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/5F_SmJv9SMGuqeJ-VajcWg/zh-cn_image_0000002810585806.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B8967F6613D4794C1F371C96F6A697CC6BF8FD0CB9467E5C9B92E02828FC87F)
+
+**图3** 侧边导航效果示意图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/U7eCLdcMSvmqWajtoBFDIA/zh-cn_image_0000002838585727.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=65ABDF8AD247EA85A2EAECE1F72F9CA20808375A200833B242B970172D6130AD)
 
 ## 底部导航
 
@@ -29,7 +32,7 @@ content_hash: sha256:5c9b559449f0337a2bfdb39eff1082c81ef15bbc497a8072ae7ba47f153
 
 基础底部导航属于常规导航，一般以图标加文字的形式展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ZhYJ1IevSbyqCwk8I2amJA/zh-cn_image_0000002835547619.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3979ABAFF9EC2FB3BF90AA33AA8A896D79C6C234D7D721825BC93822C8A8CA3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/1bXwab-2RMKzoqVEPMsXvw/zh-cn_image_0000002838705741.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=58179696586D98233BC9EB687BF05BD133F329E8486CE4C066070A5CF4865D66)
 
 1. 使用Tabs组件，设置barPosition为BarPosition.End控制导航条底部展示。Tabs组件嵌套tabContentBuilder自定义组件。
 
@@ -132,7 +135,7 @@ content_hash: sha256:5c9b559449f0337a2bfdb39eff1082c81ef15bbc497a8072ae7ba47f153
 
 舵式导航是基础底部导航的一种扩展，中间按钮一般为核心功能，并且在设计效果上中心图标可以超出导航条的高度，两侧为普通操作按钮。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ximMui3DQPqqE5KwXkv6LA/zh-cn_image_0000002806947974.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A0FD599D3816534FB38ABC070A09CC80A86BF9D596A43778F2DCB03AC44676B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/o-2ma2W3Qdi7EM4cwGRtdw/zh-cn_image_0000002810425822.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=66FD283C1B2C69F33FE06038C09744DF9A03DF8148E682A7C64430F90FE951E3)
 
 1. 使用Tabs组件，设置barPosition为BarPosition.End控制导航条底部展示。Tabs组件嵌套TabContent组件实现内容区。
 
@@ -219,7 +222,7 @@ content_hash: sha256:5c9b559449f0337a2bfdb39eff1082c81ef15bbc497a8072ae7ba47f153
 
 居左对齐导航属于常规导航，由于Tabs组件导航只能居中展示，无法通过tabBar属性设置导航条。为实现居左对齐样式，可使用自定义布局替代tabBar控制按钮对齐方向。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/XsXN3JPeS8Cv8G_drFTuhQ/zh-cn_image_0000002807107896.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A39F6E151AA0820E58E1D6426C9EAF9E5E367775FB90039819941AD4334AAE0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/L3vfxhbGQWuT7wFkoy8ORQ/zh-cn_image_0000002810585808.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=84F2389A027E877A4BFC75ABA6491DCD6EB92FDC09F6BE8C9789AF1A2D9B750A)
 
 1. Stack组件中嵌套Row组件和Column组件，实现导航条文字和下划线两部分。
 
@@ -318,7 +321,7 @@ content_hash: sha256:5c9b559449f0337a2bfdb39eff1082c81ef15bbc497a8072ae7ba47f153
    ```
 4. 在左右滑动页面过程中，当滑动距离超出屏幕宽度一半时，更新下划线的位置和宽度。
 
-   ```screen
+   ```typescript
        .onGestureSwipe((index: number, event: TabsAnimationEvent) => {
          let currentIndicator = this.getCurrentIndicatorInfo(index, event);
          this.currentIndex = currentIndicator.index;
@@ -353,7 +356,7 @@ content_hash: sha256:5c9b559449f0337a2bfdb39eff1082c81ef15bbc497a8072ae7ba47f153
 
 可滑动导航样式在居左对齐基础上增加滑动功能，适合页签数较多场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/x1Tr_KKyS4-FFR8hJG00pA/zh-cn_image_0000002806947978.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4EB0C1D98DE2C6857476A1346009617A254B4FAEFE40B868F8F2937F448F17E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/Q0BuymydT8SpKUxGQiLHQQ/zh-cn_image_0000002838585729.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=26C522EEC80FFC32DBC8988224DE41B7C6D0FD2D3F995E3E242384CEF50F78A1)
 
 实现方式与居左对齐样式相同，唯一区别在于导航布局中嵌套List组件实现可滑动效果。
 
@@ -386,7 +389,7 @@ Row() {
 
 下划线导航样式属于常规导航，以文字加下划线的形式展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/a494PqN-TvKItj86vTdKtg/zh-cn_image_0000002835547621.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBFF77C50155ECB01468094AD9CB4CD8770B167152A8E87A8752265062E6AC10 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/VWvXljUlSgOteI3i_jBvRg/zh-cn_image_0000002838705743.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ED63B49FAF6F66336962234A9E17799D2FEC95BC9393B5F6354FCBE35D8C17F)
 
 1. 使用Tabs组件，设置barPosition为BarPosition.Start控制导航条顶部展示。通过tabBar属性和Builder装饰器实现导航。
 
@@ -431,11 +434,11 @@ Row() {
 
 背景高亮导航样式属于常规导航，通过背景色突出选中页签。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/aolSDDDcStuqLzfK3tboug/zh-cn_image_0000002807107900.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=5965049CDC651A5DBFF8A2F1F5E5BD9DBCC298499AF2D5FB89E53D5A1A9AEF0B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/y4BcA_UVRV-TqNkYksOCdg/zh-cn_image_0000002810425824.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=0400A946F6929E3A89F01C266AC03030C614EE4EEA6D3D63E79E70B75247808B)
 
 1. 使用Tabs组件，设置barPosition为BarPosition.Start控制导航条顶部展示。通过自定义布局实现导航背景高亮样式。
 
-   ```screen
+   ```typescript
    Tabs({ barPosition: BarPosition.Start, controller: this.controller }) {
      ForEach(this.tabArray.slice(0, 6),
        (item: TabItem) => {
@@ -455,7 +458,7 @@ Row() {
    ```
 2. 使用List组件实现可滑动效果。
 
-   ```screen
+   ```typescript
    List({ scroller: this.listScroller }) {
      ForEach(this.tabArray.slice(0, 6),
        (item: TabItem, index: number) => {
@@ -465,7 +468,7 @@ Row() {
    ```
 3. 其中在tabBuilder组件中判断tab的索引值与激活tab索引是否相同，控制背景色的变化。
 
-   ```screen
+   ```typescript
    @Builder
    tabBuilder(tabName: string | Resource, tabIndex: number) {
      Row() {
@@ -491,7 +494,7 @@ Row() {
 
 文字缩放式导航样式属于常规导航，通过字体加粗放大突出选中页签。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/-Q2w9A_rSmO_DYYvQwTIMw/zh-cn_image_0000002835547623.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6B619EBD39477681754F164C885736B746F59EDE3631DE3926E658D8D9502B4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/HBzrw-1gRiqkycHw--svbw/zh-cn_image_0000002810585810.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=D40631520859E7F2DC3CA04864C17A4C30CF4F50582CCFD419A5714F8C739CDB)
 
 1. 使用Tabs组件，设置barPosition为BarPosition.Start。通过tabBar属性和Builder装饰器实现导航。
 
@@ -529,7 +532,7 @@ Row() {
 
 双层嵌套样式拥有两层导航，外层嵌套内层，与单层导航相比可以容纳更多页签。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/_9CJ62d9QSW7pPtpW4cX_Q/zh-cn_image_0000002807107890.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C42E8E2484369F4EA3FFF1ABF5271926AB034205D540330CDC2B42444BAF5E0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/k__luBumR2eo8rlx-rwCFw/zh-cn_image_0000002838585731.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=B11407A4A607E0CA5F4164E6517C6525643FC9D2AA31C9188C63248C47D16112)
 
 外层导航通过在TabContent组件设置tabBar属性，其中TabContent中嵌套List和子级Tabs。List组件嵌套subTabBuilder自定义组件实现内层导航。子级Tabs组件嵌套TabContent组件实现内容区。
 
@@ -597,7 +600,7 @@ subTabBuilder(tabName: string | Resource, tabIndex: number) {
 
 属于侧边导航类，通过List去实现左侧导航条区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/CJmqunk8TTODcFLmbWXzxg/zh-cn_image_0000002835547615.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CB69861CE3F443C51B5010102C294F02F03AF4FD75A3C5860F5E8F25AB2BEED "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/iJ7zz9MrTtSHxBZXlSEU0Q/zh-cn_image_0000002838705745.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9100B1C2A69E257C2B9EDA66D7AA9F4B28FDE24C25FCE24350D43565D6C600B)
 
 基础侧边导航使用左右布局：左侧通过List组件与ListItem组件实现导航布局，右侧实现导航内容区。
 
@@ -636,9 +639,9 @@ Column() {
 
 抽屉式导航属于侧边导航类，核心思路是“隐藏”，点击入口或侧滑可以像“抽屉”一样拉出菜单。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/htmRRuU5SJG52jIa2fOySw/zh-cn_image_0000002807107892.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=E86CF578BC4269B4AF84210CA1BDCD77B67DD6D9D2513706D4BFC0E74BCA0387 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/IqrHx-HWSXu3yGm2t2p9Mw/zh-cn_image_0000002810425826.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F4DBEBC78B135F18BFB8E992C7B78B89DCD7E41D492F80104A76CA1B232B111)
 
-1. 使用[SideBarContainer组件](../harmonyos-references/ts-container-sidebarcontainer.md#示例)实现侧边导航，并且通过设置该组件的showSideBar控制显示隐藏。在SideBarContainer实现左侧导航样式和右侧内容区。controlButton属性控制侧边导航按钮位置。
+1. 使用[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)组件实现侧边导航，并且通过设置该组件的showSideBar控制显示隐藏。在SideBarContainer实现左侧导航样式和右侧内容区。controlButton属性控制侧边导航按钮位置。
 
    ```typescript
    SideBarContainer(SideBarContainerType.Overlay) {

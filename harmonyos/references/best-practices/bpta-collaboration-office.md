@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-collaborat
 title: 办公编辑全场景协同
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 典型全场景协同开发案例 > 办公编辑全场景协同
 category: best-practices
-scraped_at: 2026-12-16T17:15:14+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c34320d
+scraped_at: 2026-12-19T07:35:23+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f9a79c990f48d587bf6af3add140918143fbcc5ed3c5ece89fc3dfd25c024474
 ---
 
 ## 概述
@@ -14,13 +14,13 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
 本文主要面向办公场景的开发者/产品经理，提供场景范例和开发指导。在开始前，建议对ArkTS项目有基础了解，若想调试开发本项目代码，建议有两台以上设备，目前全场景的能力暂不支持模拟器调试。
 
-目前，在商务办公应用中，集成Web编辑页面已成为主流方案。然而，这一架构下应用侧与Web侧如何通信，正是全场景协同能力接入时面临的主要难点。本文将以集成Web编辑页面的应用为基础，介绍如何[插入其他设备的图文](bpta-collaboration-office.md#section94919784915)、[切换设备继续编辑](bpta-collaboration-office.md#section1099115610472)、[分享协作](bpta-collaboration-office.md#section1739891118221)，具体目录如下：
+目前，在商务办公应用中，集成Web编辑页面已成为主流方案。然而，这一架构下应用侧与Web侧如何通信，正是全场景协同能力接入时面临的主要难点。本文将以集成Web编辑页面的应用为基础，介绍如何[插入其他设备的图文](bpta-collaboration-office.md#插入其他设备的图文)、[切换设备继续编辑](bpta-collaboration-office.md#切换设备继续编辑)、[分享协作](bpta-collaboration-office.md#分享协作)，具体目录如下：
 
-* [用户体验](bpta-collaboration-office.md#section11739191313401)：通过图文形式介绍应用按照本文建议接入后的具体体验提升，以及用户使用时的约束限制。
-* [插入其他设备的图文](bpta-collaboration-office.md#section94919784915)：在办公编辑时，若需要来源于其他设备的图文数据，本章介绍应用如何通过不同方式快速获取其他设备的数据。
-* [切换设备继续编辑](bpta-collaboration-office.md#section1099115610472)：随着使用场景的变化，例如上班路上通过手机编辑文档，到公司之后需要通过电脑继续编辑时，适宜的办公设备亦会相应切换。本章介绍应用如何实现设备的快速切换编辑。
-* [分享协作](bpta-collaboration-office.md#section1739891118221)：办公编辑业务往往涉及多人协同，本章介绍应用如何实现通过设备间的互动快速邀请其他用户编辑文档。
-* [示例代码](bpta-collaboration-office.md#section149086232359)：开发者可以下载安装，配合本文一起使用，也可自行调试和参考开发。
+* [用户体验](bpta-collaboration-office.md#用户体验)：通过图文形式介绍应用按照本文建议接入后的具体体验提升，以及用户使用时的约束限制。
+* [插入其他设备的图文](bpta-collaboration-office.md#插入其他设备的图文)：在办公编辑时，若需要来源于其他设备的图文数据，本章介绍应用如何通过不同方式快速获取其他设备的数据。
+* [切换设备继续编辑](bpta-collaboration-office.md#切换设备继续编辑)：随着使用场景的变化，例如上班路上通过手机编辑文档，到公司之后需要通过电脑继续编辑时，适宜的办公设备亦会相应切换。本章介绍应用如何实现设备的快速切换编辑。
+* [分享协作](bpta-collaboration-office.md#分享协作)：办公编辑业务往往涉及多人协同，本章介绍应用如何实现通过设备间的互动快速邀请其他用户编辑文档。
+* [示例代码](bpta-collaboration-office.md#示例代码)：开发者可以下载安装，配合本文一起使用，也可自行调试和参考开发。
 
 **说明** 
 
@@ -32,25 +32,25 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
 |  | 特性 | 特性体验 | 体验视频 |
 | --- | --- | --- | --- |
-| 插入其他设备图文 | 跨设备互通插入图片 | 1、用户使用平板/电脑打开应用。  2、点击应用跨设备互通按钮。  3、弹窗选择设备拍照/图库。  4、用其他设备拍照/选择插入的图片。  5、插入图片到文档中。 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/67/v3/ebF_ijMcS2y5wt2_q4COKQ/zh-cn_media_0000002806947160.mp4?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=294C85F2F2D800C785448FC5786B692DCC400676D6F3BF1120E4349ED8243361) |
-| 插入其他设备图文 | 碰一碰文件/图片插入 | 1、用户在电脑上打开应用。  2、通过手机碰电脑窗口触发，手机向电脑传输图片/文件。  3、文档接收文件，图片直接展示，文件形成链接。 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/5c/v3/105w7oujSuWpHX1Nos7_gA/zh-cn_media_0000002807107070.mp4?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=E51A3D60CC72180DB41910BE2C9CCECF3374B4DEFFDC817E1B165D0983A645D1) |
-| 插入其他设备图文 | 跨设备剪贴板 | 1、用户使用两台/多台设备（至少包含一台电脑），均打开键鼠穿越，选择共享的设备。  2、复制图文。  3、粘贴选中图文到另一台设备的应用，图文正常落入。 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/72/v3/YK9V4SjfRFui3-RdqFSO4w/zh-cn_media_0000002806947156.mp4?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=15C16F6BB83E30544185CD218F952971CE04942FB29000A43399EFFB4545603F) |
-| 插入其他设备图文 | 跨设备拖拽 | 1、用户使用两台/多台设备，均打开键鼠穿越，并链接鼠标。  2、拖拽图文到另一台设备的应用窗口。  3、图文正常落入。 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/22/v3/2IWAoo41To66BHblTjuwvw/zh-cn_media_0000002835386821.mp4?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=F246F7E5E9A4169CF7AB3D72BD7006A5C4C7D6601A63D8DF9F5C13F9F5FD2944) |
-| 切换设备继续编辑 | 应用接续 | 1、应用在源端设备打开，想切换到对端设备继续编辑。  2、点击对端设备docker栏应用图标。  3、对端设备正常打开文档。 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/b0/v3/2Y7gjcmHQGSf0ydUua2hGg/zh-cn_media_0000002807107066.mp4?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=85ABC6DD43DF83D2C3C2D095826DBE711ECFB1356DAF399284CA916C3A55C649) |
-| 分享协作 | 碰一碰邀请协同 | 1、用户A打开应用。  2、A的设备和B的设备之间相碰。  3、用户B的设备打开文档。 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/f3/v3/_4tQ61SMRmGL19PX9CuTtg/zh-cn_media_0000002835546785.mp4?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=6689C7DAF1B9E9FA4389C4EF1A0E855EF0350E1C64D020317396886DCB7C4BBE) |
-| 分享协作 | 隔空传送邀请协同 | 1、用户A打开应用。  2、用户A做隔空传送手势到用户B的设备，手势见[场景介绍](../harmonyos-guides/gestures-share-overview.md#场景介绍)。  3、用户B的设备打开文档。 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/2f/v3/u37MSVlERM6VQrQXIDuXYw/zh-cn_media_0000002835546793.mp4?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E87D6A33B2BB1A0CB4F7D86F3461D9B372AD481149A904DF9D239034A2D547C) |
+| 插入其他设备图文 | 跨设备互通插入图片 | 1、用户使用平板/电脑打开应用。  2、点击应用跨设备互通按钮。  3、弹窗选择设备拍照/图库。  4、用其他设备拍照/选择插入的图片。  5、插入图片到文档中。 |  |
+| 插入其他设备图文 | 碰一碰文件/图片插入 | 1、用户在电脑上打开应用。  2、通过手机碰电脑窗口触发，手机向电脑传输图片/文件。  3、文档接收文件，图片直接展示，文件形成链接。 |  |
+| 插入其他设备图文 | 跨设备剪贴板 | 1、用户使用两台/多台设备（至少包含一台电脑），均打开键鼠穿越，选择共享的设备。  2、复制图文。  3、粘贴选中图文到另一台设备的应用，图文正常落入。 |  |
+| 插入其他设备图文 | 跨设备拖拽 | 1、用户使用两台/多台设备，均打开键鼠穿越，并链接鼠标。  2、拖拽图文到另一台设备的应用窗口。  3、图文正常落入。 |  |
+| 切换设备继续编辑 | 应用接续 | 1、应用在源端设备打开，想切换到对端设备继续编辑。  2、点击对端设备docker栏应用图标。  3、对端设备正常打开文档。 |  |
+| 分享协作 | 碰一碰邀请协同 | 1、用户A打开应用。  2、A的设备和B的设备之间相碰。  3、用户B的设备打开文档。 |  |
+| 分享协作 | 隔空传送邀请协同 | 1、用户A打开应用。  2、用户A做隔空传送手势到用户B的设备，手势见[场景介绍](../harmonyos-guides/gestures-share-overview.md#场景介绍)。  3、用户B的设备打开文档。 |  |
 
 ### 使用限制
 
 |  | 特性 | 设备版本 | 设备类型（垂域常见设备手机、平板、电脑） | 双端登录同一华为账号 | 双端打开WLAN 和蓝牙开关 | 设置配置 | 其他限制 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 插入其他设备图文 | 跨设备互通插入图片 | HarmonyOS NEXT Developer Preview0以上 | * 本端设备：平板或电脑设备。 * 远端设备：具有相机能力的手机或平板设备。 | √ | √（条件允许时，建议双端设备接入同一个局域网，可提升唤醒相机的速度。） | 设置中开启“多设备协同 >**跨设备互通**”功能 | 电脑设备可以调用平板和手机，平板可以调用手机，同类型设备不可调用。 |
-| 碰一碰文件/图片插入 | 手机和电脑均6.0及以上，手机nova畅想系列不支持 | * 发起端设备：手机或折叠手机直板态 * 接收端设备：电脑设备 | √ | × | 双端在设置中开启“多设备协同 > 华为分享 >更多华为分享设置 >**启用华为分享服务**”功能 | * 需要电脑打开应用窗口 * 对碰一碰的角度、手机壳厚度限制见[使用约束](../harmonyos-guides/knock-share-pc-phones-overview.md#使用约束)。 |
-| 跨设备剪贴板 | HarmonyOS NEXT Developer Preview0及以上 | 手机、平板、电脑 | √ | √ | 双端在设置中开启“多设备协同 >**跨设备剪贴板**”功能 | / |
-| 跨设备拖拽 | HarmonyOS NEXT Developer Preview0 | 必须有电脑设备接入，或者部分支持电脑模式的平板设备接入 | √ | √ | 双端在设置中开启“多设备协同 >**键鼠穿越**”功能 | / |
+| 插入其他设备图文 | 跨设备互通插入图片 | HarmonyOS NEXT Developer Preview0以上 | - 本端设备：平板或电脑设备。  - 远端设备：具有相机能力的手机或平板设备。 | √ | √（条件允许时，建议双端设备接入同一个局域网，可提升唤醒相机的速度。） | 设置中开启“多设备协同 >**跨设备互通**”功能 | 电脑设备可以调用平板和手机，平板可以调用手机，同类型设备不可调用。 |
+| 插入其他设备图文 | 碰一碰文件/图片插入 | 手机和电脑均6.0及以上，手机nova畅想系列不支持 | - 发起端设备：手机或折叠手机直板态  - 接收端设备：电脑设备 | √ | × | 双端在设置中开启“多设备协同 >华为分享 >更多华为分享设置 >**启用华为分享服务**”功能 | - 需要电脑打开应用窗口  - 对碰一碰的角度、手机壳厚度限制见[使用约束](../harmonyos-guides/knock-share-pc-phones-overview.md#使用约束)。 |
+| 插入其他设备图文 | 跨设备剪贴板 | HarmonyOS NEXT Developer Preview0及以上 | 手机、平板、电脑 | √ | √ | 双端在设置中开启“多设备协同 >**跨设备剪贴板**”功能 | / |
+| 插入其他设备图文 | 跨设备拖拽 | HarmonyOS NEXT Developer Preview0 | 必须有电脑设备接入，或者部分支持电脑模式的平板设备接入 | √ | √ | 双端在设置中开启“多设备协同 >**键鼠穿越**”功能 | / |
 | 切换设备继续编辑 | 应用接续 | HarmonyOS NEXT Developer Preview0以上 | 手机、平板、电脑 | √ | √ | 双端在设置中开启“多设备协同 >**接续**”功能 | / |
 | 分享协作 | 碰一碰邀请协同 | 5.0及以上，nova畅想系列不支持 | 手机或折叠手机直板态 | × | √ | 双端在设置中开启“多设备协同 >华为分享 >更多华为分享设置 >**启用华为分享服务**”功能 | 手机和电脑也可以进行链接分享，但双端需要登录同一个华为账号，且手机和电脑版本均需6.0及以上。 |
-| 隔空传送邀请协同 | [6.0.0(20) Beta1](../harmonyos-releases/overview-600.md#section1836613212578)及以上版本 | 均支持 | × | × | 双端在设置中开启“多设备协同 >华为分享 >更多华为分享设置 >**启用华为分享服务**”功能 | 设备型号限制见[哪些华为手机 / 平板支持和鸿蒙电脑隔空传送文件](https://consumer.huawei.com/cn/support/content/zh-cn16074833/?source=weknow)。 |
+| 分享协作 | 隔空传送邀请协同 | [6.0.0(20) Beta1](../harmonyos-releases/overview-600.md#section1836613212578)及以上版本 | 均支持 | × | × | 双端在设置中开启“多设备协同 >华为分享 >更多华为分享设置 >**启用华为分享服务**”功能 | 设备型号限制见[哪些华为手机 / 平板支持和鸿蒙电脑隔空传送文件](https://consumer.huawei.com/cn/support/content/zh-cn16074833/?source=weknow)。 |
 
 ## 插入其他设备的图文
 
@@ -64,234 +64,259 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
 通过同层渲染在Web页面中嵌入按钮，点击后调用[createCollaborationServiceMenuItems()](../harmonyos-references/servicecollaboration-collaborationservice.md#createcollaborationservicemenuitems-1)创建设备选择菜单。使用对端设备执行操作（如拍照）后，通过[onState()](../harmonyos-references/servicecollaboration-collaborationservice.md#onstate)回调返回数据（Buffer或URI）。应用根据数据类型上传到服务器，再通过[runJavaScript()](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#runjavascript)将图片插入Web编辑器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/tmE6cYrDR8CDMSo3LhbMkw/zh-cn_image_0000002835386809.png?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=03E128724507C0ABE0C74BB226954064DE0243497C9D50F6D358D3AC371317C0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/dd8bdlSlRbWOlh1-DRtusg/zh-cn_image_0000002838707035.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=349C4611F3B062874E4C085F380B39C50098A28DAC82DFC4AC36A86179316010)
 
 **开发步骤**
 
 1. web页面同层渲染。
-   1. 在Web页面中标记需要同层渲染的HTML标签，在本案例中，使用object标签进行渲染，也可选择embed标签，可参考[Web网页的同层渲染标签](../harmonyos-guides/web-same-layer.md#web网页的同层渲染标签)。
 
-      ```screen
-      <object type="test" id="crossDeviceEmbed" class="crossDevice-btn" title="Cross-Device Share"></object>
-      ```
-   2. 应用侧使用[enableNativeEmbedMode()](../harmonyos-references/arkts-basic-components-web-attributes.md#enablenativeembedmode11)开启同层渲染，并使用[registerNativeEmbedRule()](../harmonyos-references/arkts-basic-components-web-attributes.md#registernativeembedrule12)注册object标签，第二个参数'test'，需要与a步骤中HTML标签中的type值相同。
+   1.1 在Web页面中标记需要同层渲染的HTML标签，在本案例中，使用object标签进行渲染，也可选择embed标签，可参考[Web网页的同层渲染标签](../harmonyos-guides/web-same-layer.md#web网页的同层渲染标签)。
 
-      ```screen
-      Web({
-        src: `${this.viewModel.SERVER_URL}/edit.html?docId=${encodeURIComponent(this.getSafeDocIdForUrl())}`,
-        controller: this.viewModel.controller
-      })
-      // ...
-        .enableNativeEmbedMode(true)
-        .registerNativeEmbedRule('object', 'test')
-      ```
-   3. 创建自定义组件，该ArkTS组件将会被渲染进Web页面中。
+   html <object type="test" id="crossDeviceEmbed" class="crossDevice-btn" title="Cross-Device Share"></object>
 
-      创建[Component](../doccenter-atomic-service/custom-components-component.md)，封装Button按钮，并为按钮增加[onClick()](../harmonyos-references/ts-universal-events-click.md#onclick12)点击事件以响应用户手势，通过[bindContextMenu()](../harmonyos-references/ts-universal-attributes-menu.md#bindcontextmenu12)绑定菜单，第一个参数为显隐控制，响应点击事件。
+   1.2 应用侧使用[enableNativeEmbedMode()](../harmonyos-references/arkts-basic-components-web-attributes.md#enablenativeembedmode11)开启同层渲染，并使用[registerNativeEmbedRule()](../harmonyos-references/arkts-basic-components-web-attributes.md#registernativeembedrule12)注册object标签，第二个参数'test'，需要与a步骤中HTML标签中的type值相同。
 
-      ```screen
-      @Component
-      struct CrossDeviceComponent {
-        // Whether cross-device relay is active.
-        @State isCrossDevice: boolean = false;
-        // Builder params (position, size, onClick).
-        @Prop param: CrossDeviceEmbedParams;
+   ```typescript
+    Web({
+      src: `${this.viewModel.SERVER_URL}/edit.html?docId=${encodeURIComponent(this.getSafeDocIdForUrl())}`,
+      controller: this.viewModel.controller
+    })
+    // ...
+      .enableNativeEmbedMode(true)
+      .registerNativeEmbedRule('object', 'test')
+   ```
 
-        build() {
-          Button() {
-            // ...
-          }
+   1.3 创建自定义组件，该ArkTS组件将会被渲染进Web页面中。
+
+   创建[Component](../doccenter-atomic-service/custom-components-component.md)，封装Button按钮，并为按钮增加[onClick()](../harmonyos-references/ts-universal-events-click.md#onclick12)点击事件以响应用户手势，通过[bindContextMenu()](../harmonyos-references/ts-universal-attributes-menu.md#bindcontextmenu12)绑定菜单，第一个参数为显隐控制，响应点击事件。
+
+   ```typescript
+    @Component
+    struct CrossDeviceComponent {
+      // Whether cross-device relay is active.
+      @State isCrossDevice: boolean = false;
+      // Builder params (position, size, onClick).
+      @Prop param: CrossDeviceEmbedParams;
+    
+      build() {
+        Button() {
           // ...
-          .onClick(() => {
-            this.isCrossDevice = true;
-          })
-          .bindContextMenu(this.isCrossDevice, crossDeviceMenu(), {
-            aboutToDisappear: () => {
-              this.isCrossDevice = false;
-            }
-          })
         }
-      }
-      ```
-
-      将[Component](../doccenter-atomic-service/custom-components-component.md)封装为Builder（详见[@Builder装饰器：自定义构建函数](../harmonyos-guides/arkts-builder.md)），以便后续调用。
-
-      ```screen
-      /**
-       * Builder for cross-device button content in native embed.
-       */
-      @Builder
-      export function CrossDeviceEmbedBuilder(params: CrossDeviceEmbedParams) {
-        CrossDeviceComponent({ param: params })
-      }
-      ```
-   4. 创建节点控制器[NodeController](../harmonyos-references/js-apis-arkui-nodecontroller.md)，用于实现自定义节点的创建、显示、更新等操作的管理，并负责将自定义节点挂载到[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)上。
-      * 重写[makeNode()](../harmonyos-references/js-apis-arkui-nodecontroller.md#makenode)方法，创建UI节点：检查销毁状态，已销毁则返回null；如果根节点已存在，直接返回对应的FrameNode，否则创建新的BuildFerNode并构建跨设备嵌入UI。
-      * 定义updateNode()，更新节点参数，调用根节点的update()方法。
-      * 定义getEmbedId()，返回嵌入标识符。
-      * 定义setDestroy()，设置销毁状态，销毁时会清空根节点。
-      * 定义postEvent()，处理触摸事件，转发给根节点处理。
-
-        ```screen
-        export class CrossDeviceNodeController extends NodeController {
-          // Builder node for cross-device button UI.
-          private rootNode: BuilderNode<CrossDeviceEmbedParams[]> | undefined | null = null;
-          // Embed id from Web.
-          private embedId: string = '';
-          // Surface id for native embed.
-          private surfaceId: string = '';
-          // Render type (display/texture).
-          private renderType: NodeRenderType = NodeRenderType.RENDER_TYPE_DISPLAY;
-          // Node width in vp.
-          private width: number = 0;
-          // Node height in vp.
-          private height: number = 0;
-          // Whether controller is destroyed.
-          private isDestroy: boolean = false;
-
-          setRenderOption(params: NodeControllerParams): void {
-            this.surfaceId = params.surfaceId;
-            this.renderType = params.renderType;
-            this.embedId = params.embedId;
-            this.width = params.width;
-            this.height = params.height;
-          }
-
-          makeNode(uiContext: UIContext): FrameNode | null {
-            if (this.isDestroy) {
-              return null;
-            }
-            if (this.rootNode) {
-              return this.rootNode.getFrameNode();
-            }
-            this.rootNode = new BuilderNode(uiContext, {
-              surfaceId: this.surfaceId,
-              type: this.renderType
-            });
-            if (!this.rootNode) {
-              return null;
-            }
-            this.rootNode.build(wrapBuilder(CrossDeviceEmbedBuilder), {
-              width: this.width,
-              height: this.height,
-            });
-            return this.rootNode.getFrameNode();
-          }
-
-          updateNode(arg: CrossDeviceEmbedParams): void {
-            this.rootNode?.update(arg);
-          }
-
-          getEmbedId(): string {
-            return this.embedId;
-          }
-
-          setDestroy(isDestroy: boolean): void {
-            this.isDestroy = isDestroy;
-            if (this.isDestroy) {
-              this.rootNode = null;
-            }
-          }
-
-          postEvent(event: TouchEvent | undefined): boolean {
-            return (this.rootNode?.postTouchEvent(event) as boolean) ?? false;
-          }
-        }
-        ```
-   5. 监听同层渲染的生命周期变化。
-
-      开启该功能后，当网页中存在同层渲染支持的标签时，ArkWeb内核会触发回调函数。开发者则需要调用[onNativeEmbedLifecycleChange()](../harmonyos-references/arkts-basic-components-web-events.md#onnativeembedlifecyclechange11)来监听同层渲染标签的生命周期变化。Web的同层渲染标签创建、更新、销毁时，同层渲染组件也应创建、更新、销毁。
-
-      ```screen
-      Web({
-        src: `${this.viewModel.SERVER_URL}/edit.html?docId=${encodeURIComponent(this.getSafeDocIdForUrl())}`,
-        controller: this.viewModel.controller
-      })
-      // ...
-        .onNativeEmbedLifecycleChange((embed: NativeEmbedDataInfo) => {
-          const componentId = embed.info?.id?.toString() ?? '';
-          const uiContext = this.getUIContext();
-          if (embed.status === NativeEmbedStatus.CREATE) {
-            this.viewModel.embedLifecycleCreate(embed, uiContext, componentId);
-            this.componentIdArr = [...this.componentIdArr, componentId];
-          } else if (embed.status === NativeEmbedStatus.UPDATE) {
-            this.viewModel.embedLifecycleUpdate(embed, uiContext, componentId, this.isCrossDevice)
-          } else if (embed.status === NativeEmbedStatus.DESTROY) {
-            hilog.info(Constant.HILOG_DOMAIN, LOG_TAG, `NativeEmbed destroy: ${componentId}`);
-            this.viewModel.embedLifecycleDestroy(componentId);
-            this.componentIdArr = this.componentIdArr.filter((id: string) => id !== componentId);
+        // ...
+        .onClick(() => {
+          this.isCrossDevice = true;
+        })
+        .bindContextMenu(this.isCrossDevice, crossDeviceMenu(), {
+          aboutToDisappear: () => {
+            this.isCrossDevice = false;
           }
         })
-      ```
-
-      组件创建：
-
-      ```screen
-      embedLifecycleCreate(embed: NativeEmbedDataInfo, uiContext: UIContext, componentId: string) {
-        const params: NodeControllerParams = {
-          surfaceId: embed.surfaceId as string,
-          type: embed.info?.type as string,
-          renderType: NodeRenderType.RENDER_TYPE_TEXTURE,
-          embedId: embed.embedId as string,
-          width: uiContext.px2vp(embed.info?.width ?? 0),
-          height: uiContext.px2vp(embed.info?.height ?? 0),
-        };
-        const nodeController = new CrossDeviceNodeController();
-        nodeController.setRenderOption(params);
-        nodeController.setDestroy(false);
-        this.nodeControllerMap.set(componentId, nodeController);
-        this.widthMap.set(componentId, params.width);
-        this.heightMap.set(componentId, params.height);
-        let edges: Edges = {
-          left: `${embed.info?.position?.x as number}px`,
-          top: `${embed.info?.position?.y as number}px`
-        };
-        this.positionMap.set(componentId, edges);
       }
-      ```
+    }
+   ```
 
-      组件更新：
+   将[Component](../doccenter-atomic-service/custom-components-component.md)封装为Builder（详见[@Builder装饰器：自定义构建函数](../harmonyos-guides/arkts-builder.md)），以便后续调用。
 
-      ```screen
-      embedLifecycleUpdate(embed: NativeEmbedDataInfo, uiContext: UIContext, componentId: string, isCrossDevice: boolean) {
-        const nodeController = this.nodeControllerMap.get(componentId);
-        let edges: Edges = {
-          left: `${embed.info?.position?.x as number}px`,
-          top: `${embed.info?.position?.y as number}px`
-        };
-        this.positionMap.set(componentId, edges);
-        const width = uiContext.px2vp(embed.info?.width ?? 0);
-        const height = uiContext.px2vp(embed.info?.height ?? 0);
-        this.widthMap.set(componentId, width);
-        this.heightMap.set(componentId, height);
-        nodeController?.updateNode({
-          width: width,
-          height: height,
-          crossButtonX: edges.left,
-          crossButtonY: edges.top,
-          isCrossDevice: isCrossDevice,
-          onClick: () => {
-          }
-        });
-      }
-      ```
+   ```screen
+   <!-- @[Collaboration3](https://gitcode.com/HarmonyOS_Samples/OnlineEditorCollaboration/blob/master/entry/src/main/ets/viewmodel/EditViewModel.ets) -->
+   ```
 
-      组件销毁：
+   ```typescript
+    /**
+     * Builder for cross-device button content in native embed.
+     */
+    @Builder
+    export function CrossDeviceEmbedBuilder(params: CrossDeviceEmbedParams) {
+      CrossDeviceComponent({ param: params })
+    }
+   ```
 
-      ```screen
-      embedLifecycleDestroy(componentId: string) {
-        const nodeController = this.nodeControllerMap.get(componentId);
-        nodeController?.setDestroy(true);
-        this.nodeControllerMap.delete(componentId);
-        this.positionMap.delete(componentId);
-        this.widthMap.delete(componentId);
-        this.heightMap.delete(componentId);
-      }
-      ```
-2. 跨设备服务互通菜单实现
+   1.4 创建节点控制器[NodeController](../harmonyos-references/js-apis-arkui-nodecontroller.md)，用于实现自定义节点的创建、显示、更新等操作的管理，并负责将自定义节点挂载到[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)上。
+
+   - 重写[makeNode()](../harmonyos-references/js-apis-arkui-nodecontroller.md#makenode)方法，创建UI节点：检查销毁状态，已销毁则返回null；如果根节点已存在，直接返回对应的FrameNode，否则创建新的BuilderNode并构建跨设备嵌入UI。
+
+   - 定义updateNode()，更新节点参数，调用根节点的update()方法。
+
+   - 定义getEmbedId()，返回嵌入标识符。
+
+   - 定义setDestroy()，设置销毁状态，销毁时会清空根节点。
+
+   - 定义postEvent()，处理触摸事件，转发给根节点处理。
+
+   ```typescript
+       export class CrossDeviceNodeController extends NodeController {
+         // Builder node for cross-device button UI.
+         private rootNode: BuilderNode<CrossDeviceEmbedParams[]> | undefined | null = null;
+         // Embed id from Web.
+         private embedId: string = '';
+         // Surface id for native embed.
+         private surfaceId: string = '';
+         // Render type (display/texture).
+         private renderType: NodeRenderType = NodeRenderType.RENDER_TYPE_DISPLAY;
+         // Node width in vp.
+         private width: number = 0;
+         // Node height in vp.
+         private height: number = 0;
+         // Whether controller is destroyed.
+         private isDestroy: boolean = false;
+       
+         setRenderOption(params: NodeControllerParams): void {
+           this.surfaceId = params.surfaceId;
+           this.renderType = params.renderType;
+           this.embedId = params.embedId;
+           this.width = params.width;
+           this.height = params.height;
+         }
+       
+         makeNode(uiContext: UIContext): FrameNode | null {
+           if (this.isDestroy) {
+             return null;
+           }
+           if (this.rootNode) {
+             return this.rootNode.getFrameNode();
+           }
+           this.rootNode = new BuilderNode(uiContext, {
+             surfaceId: this.surfaceId,
+             type: this.renderType
+           });
+           if (!this.rootNode) {
+             return null;
+           }
+           this.rootNode.build(wrapBuilder(CrossDeviceEmbedBuilder), {
+             width: this.width,
+             height: this.height,
+           });
+           return this.rootNode.getFrameNode();
+         }
+       
+         updateNode(arg: CrossDeviceEmbedParams): void {
+           this.rootNode?.update(arg);
+         }
+       
+         getEmbedId(): string {
+           return this.embedId;
+         }
+       
+         setDestroy(isDestroy: boolean): void {
+           this.isDestroy = isDestroy;
+           if (this.isDestroy) {
+             this.rootNode = null;
+           }
+         }
+       
+         postEvent(event: TouchEvent | undefined): boolean {
+           return (this.rootNode?.postTouchEvent(event) as boolean) ?? false;
+         }
+       }
+   ```
+
+   1.5 监听同层渲染的生命周期变化。
+
+   开启该功能后，当网页中存在同层渲染支持的标签时，ArkWeb内核会触发回调函数。开发者则需要调用[onNativeEmbedLifecycleChange()](../harmonyos-references/arkts-basic-components-web-events.md#onnativeembedlifecyclechange11)来监听同层渲染标签的生命周期变化。Web的同层渲染标签创建、更新、销毁时，同层渲染组件也应创建、更新、销毁。
+
+   ```typescript
+    Web({
+      src: `${this.viewModel.SERVER_URL}/edit.html?docId=${encodeURIComponent(this.getSafeDocIdForUrl())}`,
+      controller: this.viewModel.controller
+    })
+    // ...
+      .onNativeEmbedLifecycleChange((embed: NativeEmbedDataInfo) => {
+        const componentId = embed.info?.id?.toString() ?? '';
+        const uiContext = this.getUIContext();
+        if (embed.status === NativeEmbedStatus.CREATE) {
+          this.viewModel.embedLifecycleCreate(embed, uiContext, componentId);
+          this.componentIdArr = [...this.componentIdArr, componentId];
+        } else if (embed.status === NativeEmbedStatus.UPDATE) {
+          this.viewModel.embedLifecycleUpdate(embed, uiContext, componentId, this.isCrossDevice)
+        } else if (embed.status === NativeEmbedStatus.DESTROY) {
+          hilog.info(Constant.HILOG_DOMAIN, LOG_TAG, `NativeEmbed destroy: ${componentId}`);
+          this.viewModel.embedLifecycleDestroy(componentId);
+          this.componentIdArr = this.componentIdArr.filter((id: string) => id !== componentId);
+        }
+      })
+   ```
+
+   组件创建：
+
+   ```screen
+   <!-- @[Collaboration7](https://gitcode.com/HarmonyOS_Samples/OnlineEditorCollaboration/blob/master/entry/src/main/ets/viewmodel/EditViewModel.ets) -->
+   ```
+
+   ```typescript
+    embedLifecycleCreate(embed: NativeEmbedDataInfo, uiContext: UIContext, componentId: string) {
+      const params: NodeControllerParams = {
+        surfaceId: embed.surfaceId as string,
+        type: embed.info?.type as string,
+        renderType: NodeRenderType.RENDER_TYPE_TEXTURE,
+        embedId: embed.embedId as string,
+        width: uiContext.px2vp(embed.info?.width ?? 0),
+        height: uiContext.px2vp(embed.info?.height ?? 0),
+      };
+      const nodeController = new CrossDeviceNodeController();
+      nodeController.setRenderOption(params);
+      nodeController.setDestroy(false);
+      this.nodeControllerMap.set(componentId, nodeController);
+      this.widthMap.set(componentId, params.width);
+      this.heightMap.set(componentId, params.height);
+      let edges: Edges = {
+        left: `${embed.info?.position?.x as number }px`,
+        top: `${embed.info?.position?.y  as number }px`
+      };
+      this.positionMap.set(componentId, edges);
+    }
+   ```
+
+   组件更新：
+
+   ```screen
+   <!-- @[Collaboration8](https://gitcode.com/HarmonyOS_Samples/OnlineEditorCollaboration/blob/master/entry/src/main/ets/viewmodel/EditViewModel.ets) -->
+   ```
+
+   ```typescript
+    embedLifecycleUpdate(embed: NativeEmbedDataInfo, uiContext: UIContext, componentId: string, isCrossDevice: boolean) {
+      const nodeController = this.nodeControllerMap.get(componentId);
+      let edges: Edges = {
+        left: `${embed.info?.position?.x as number}px`,
+        top: `${embed.info?.position?.y as number}px`
+      };
+      this.positionMap.set(componentId, edges);
+      const width = uiContext.px2vp(embed.info?.width ?? 0);
+      const height = uiContext.px2vp(embed.info?.height ?? 0);
+      this.widthMap.set(componentId, width);
+      this.heightMap.set(componentId, height);
+      nodeController?.updateNode({
+        width: width,
+        height: height,
+        crossButtonX: edges.left,
+        crossButtonY: edges.top,
+        isCrossDevice: isCrossDevice,
+        onClick: () => {
+        }
+      });
+    }
+   ```
+
+   组件销毁：
+
+   ```screen
+   <!-- @[Collaboration9](https://gitcode.com/HarmonyOS_Samples/OnlineEditorCollaboration/blob/master/entry/src/main/ets/viewmodel/EditViewModel.ets) -->
+   ```
+
+   ```typescript
+    embedLifecycleDestroy(componentId: string) {
+      const nodeController = this.nodeControllerMap.get(componentId);
+      nodeController?.setDestroy(true);
+      this.nodeControllerMap.delete(componentId);
+      this.positionMap.delete(componentId);
+      this.widthMap.delete(componentId);
+      this.heightMap.delete(componentId);
+    }
+   ```
+2. 跨设备服务互通菜单实现。
+
    1. 构建列表选择器。createCollaborationServiceMenuItems()组件是设备列表选择器，需要在[Menu](../harmonyos-references/ts-basic-components-menu.md)组件内调用。用于显示组网内具有对应能力的设备列表。
 
-      ```screen
+      ```typescript
       @Builder
       function crossDeviceMenu() {
         Menu() {
@@ -302,7 +327,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
       ```
    2. 在页面中弹窗提示对端应用状态，并实现[onState()](../harmonyos-references/servicecollaboration-collaborationservice.md#onstate)方法作为数据接收回调。该方法接收三个参数：stateCode表示操作完成状态，bufferType表示回传的数据类型，buffer为回传的数据内容。在回调中调用应用封装的webViewHelper.doInsertPicture()方法，将数据传递至Web端。
 
-      ```screen
+      ```typescript
       // Cross-device communication state dialog component.
       CollaborationServiceStateDialog({
         onState: (stateCode: number, bufferType: string, buffer: ArrayBuffer): void => {
@@ -310,10 +335,11 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
         }
       })
       ```
-3. web的图片插入
+3. web的图片插入。
+
    1. 实现doInsertPicture()，最终将文件进行封装为WebFileData，使用[runJavaScript()](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#runjavascript)执行web端的函数。
 
-      ```screen
+      ```typescript
       /**
        * Process image data returned from remote device
        * @param stateCode Completion status code
@@ -331,7 +357,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
       }
       ```
 
-      ```screen
+      ```typescript
       public async handleCrossDeviceImage(buffer: ArrayBuffer, fileName: string, mimeType: string): Promise<void> {
         // ...
           const serverFilePath = await this.fileUploadUtil.uploadBufferToServer(buffer, fileName, mimeType);
@@ -349,7 +375,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
       ```
    2. 图片注入前端页面，该步骤开发时由具体业务实现和原有的编辑器代码框架决定。前端网页获取arkts传递的uri参数，用于页面展示。
 
-      ```screen
+      ```typescript
       function registerReceiveFileToEditor() {
         window.receiveFileToEditor = function (fileData) {
           const parsedData = parseNativeFileData(fileData);
@@ -380,13 +406,14 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
 1. 优先处理HTML类型数据：若存在，则解析HTML，提取其中的图片，并按顺序插入文本和图片。
 2. 若无HTML数据，则根据数据类型分别处理：
+
    * -- 文本：直接插入；
    * -- 图片、文件、视频：先上传，再插入；
-   * -- 超链接：直接插入
+   * -- 超链接：直接插入。
 
    拖拽落入时序图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/BCc9wyWwTzah7kipT0BxHw/zh-cn_image_0000002835546791.png?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=957EC659CBB66EB7273C84F573C68B810D35A527812046EF23602E58222BA2B5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/W8wrWqw0St-2B9kt8MBeZw/zh-cn_image_0000002810427108.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=7189D1FB9C7ED2F5FD1ADA8E5DAB82BC8B6DCEFE4335CAC5ACF0B0447C6412E9)
 
 拖拽拖出：
 
@@ -395,9 +422,10 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 **开发步骤**
 
 1. web落入
+
    1. 自定义落入，使用[onDrop()](../harmonyos-references/ts-universal-events-drag-drop.md#ondrop)接口进行监听，当Web组件监听到拖拽落入时，将会触发此监听，应用应当处理拖拽数据。
 
-      ```screen
+      ```typescript
       Web({
         src: `${this.viewModel.SERVER_URL}/edit.html?docId=${encodeURIComponent(this.getSafeDocIdForUrl())}`,
         controller: this.viewModel.controller
@@ -428,7 +456,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
       异步处理拖拽数据，当存在HTML数据时，优先处理HTML类型；无HTML数据时，支持文本、图片、文件、超链接、视频等多种数据类型，不同的类型使用不同的处理方式。
 
-      ```screen
+      ```typescript
       public async processDragData(dragEvent: DragEvent): Promise<void> {
         try {
           const unifiedData = dragEvent.getData();
@@ -512,7 +540,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
       数据处理，以图片拖拽为例。先通过uploadFileToServer()将本地图片URI上传到服务器，再通过[runJavaScript()](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#runjavascript)注入方式将文件信息传递给前端编辑器。
 
-      ```screen
+      ```typescript
       private async processImageDrag(imageRecord: unifiedDataChannel.Image): Promise<void> {
         const imageUri = imageRecord.imageUri;
         // ...
@@ -559,7 +587,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
 首先获取剪贴板权限，通过[onContextMenuShow()](../harmonyos-references/arkts-basic-components-web-events.md#oncontextmenushow9)显示上下文菜单，使用[hasDataSync()](../harmonyos-references/js-apis-pasteboard.md#hasdatasync11)检查剪贴板是否有数据。用户点击粘贴后调用[paste()](../harmonyos-references/arkts-basic-components-web-webcontextmenuresult.md#paste9)，系统自动将剪贴板内容插入WebView。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/XxlQDPLQSdSeHwcwhQM3Og/zh-cn_image_0000002835386811.png?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=45E30DEFC678B6E59E373567D95AF1AD1CDC1A960EAFE7888FE242CAC5A66A4B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/SwzcfvHNSiakn3E0zQVr8g/zh-cn_image_0000002838587021.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=A577D0872B3286F6142DA7E65412B7513D1E0F7488AAF2F126B3F7C4F9487AE9)
 
 **开发步骤**
 
@@ -567,9 +595,10 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
    复制与粘贴的常用快捷键系统默认已经适配，开发不需要适配，电脑端Web组件左键/长按需要适配弹窗。
 2. 粘贴数据
+
    1. 授权获取，通过[checkAccessTokenSync()](../harmonyos-references/js-apis-abilityaccessctrl.md#checkaccesstokensync10)检测是否由剪贴板权限。
 
-      ```screen
+      ```typescript
       // Use synchronous method to get application bundle info.
       const bundleInfo: bundleManager.BundleInfo =
         bundleManager.getBundleInfoForSelfSync(bundleManager.BundleFlag.GET_BUNDLE_INFO_WITH_APPLICATION);
@@ -583,7 +612,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
       通过[requestPermissionsFromUser()](../harmonyos-references/js-apis-abilityaccessctrl.md#requestpermissionsfromuser9)获取授权。
 
-      ```screen
+      ```typescript
       const requestResult =
         await atManager.requestPermissionsFromUser(context, ['ohos.permission.READ_PASTEBOARD']);
       ```
@@ -591,7 +620,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
       创建弹出[Menu](../harmonyos-references/ts-basic-components-menu.md)，是以垂直列表形式显示的菜单，会垂直展示[MenuItem](../harmonyos-references/ts-basic-components-menuitem.md)子组件。
 
-      ```screen
+      ```typescript
       @Builder
       MenuBuilder() {
         Menu() {
@@ -632,7 +661,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
       Web组件绑定[onContextMenuShow()](../harmonyos-references/arkts-basic-components-web-events.md#oncontextmenushow9)回调，其中param为[Class (WebContextMenuParam)](../harmonyos-references/arkts-basic-components-web-webcontextmenuparam.md)类型，包含点击位置对应HTML元素信息和位置信息，result为[Class (WebContextMenuResult)](../harmonyos-references/arkts-basic-components-web-webcontextmenuresult.md)类型，提供常见的菜单能力。回调返回false表示触发的自定义菜单无效，以允许自定义显示上下文菜单，通过bindPopup()绑定展示。
 
-      ```screen
+      ```typescript
       Web({
         src: `${this.viewModel.SERVER_URL}/edit.html?docId=${encodeURIComponent(this.getSafeDocIdForUrl())}`,
         controller: this.viewModel.controller
@@ -690,13 +719,13 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
 编辑页加载时注册[on('dataReceive')](../harmonyos-references/share-harmony-share.md#ondatareceive)监听，支持指定MEDIA和FILE类型。电脑端通过碰一碰发送文件后触发回调，调用[receive()](../harmonyos-references/share-harmony-share.md#receive)接收数据。解析[getRecords()](../harmonyos-references/share-system-share.md#getrecords)获取文件URI，上传到服务器后通过[runJavaScript()](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#runjavascript)插入编辑器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/PbPXRaTDTGCR7zvpJMJ53A/zh-cn_image_0000002835386825.png?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=861BDE2794BF41C989FC5CAF970E5B95DB154B50727EB6ABC69DB9A9C0198ED8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/e9woUo8ASOaThDECg6QWog/zh-cn_image_0000002810587102.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBC928391E0009DE5D921F9AAA5E52EA920EE7BBC2DBB0270540CE695CF9F174)
 
 **开发步骤**
 
 1. 使用[canIUse()](../harmonyos-references/js-apis-syscap.md#caniuse)判断是否可以使用接口。
 
-   ```screen
+   ```typescript
    if (!canIUse('SystemCapability.Collaboration.HarmonyShare')) {
      hilog.error(Constant.HILOG_DOMAIN, LOG_TAG, 'Device does not support HarmonyShare functionality');
      return;
@@ -704,7 +733,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
    ```
 2. 注册监听事件on('dataReceive')实现应用沙箱接收文件。该方法需要传入当前应用的窗口ID，并且需要传入capabilities属性，以表示当前应用支持接收的文件标准化数据类型及其最大接收数量，该属性不能传入空数组。
 
-   ```screen
+   ```typescript
    // Use correct dataReceive event listening, implemented according to example structure.
    harmonyShare.on('dataReceive', {
      windowId: mainWindowID,
@@ -784,7 +813,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
    ```
 3. 将沙箱图片上传到web侧。
 
-   ```screen
+   ```typescript
    public async sendFileToWeb(fileData: FileData): Promise<void> {
      if (fileData && fileData.data) {
        try {
@@ -813,7 +842,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
 源端在[onContinue()](../harmonyos-references/js-apis-app-ability-uiability.md#oncontinue)中获取当前WebView的URL并保存到wantParam.webUrl，系统传输到目标设备。目标设备在[onCreate()](../harmonyos-references/js-apis-app-ability-uiability.md#oncreate)/[onNewWant()](../harmonyos-references/js-apis-app-ability-uiability.md#onnewwant)中检测launchReason.CONTINUATION，从want.parameters获取URL，设置给continuationUrl静态变量。页面加载时检查continuationUrl，若为编辑页则调用loadUrl加载接续URL。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/hhi7NqyYTm-Fo-QWo8H_cw/zh-cn_image_0000002806947166.png?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=D19B4AAEBA3CCACC71CADC5FC9ED12857EA7462DBEDB9A9E0B4B61F4D08ADB32 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/gPdJ6gQPTs2m3Yi9jB3opA/zh-cn_image_0000002838707037.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE8D2DE05CF8A215CB8D45FA6E514204A548D2494A42E503BAAE3E258A541702)
 
 **开发步骤**
 
@@ -821,9 +850,9 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
    **说明** 
 
-   若应用需要接续的不同设备存在于多个hap打包中，可参考[支持同应用中不同Ability跨端迁移](bpta-continue-cast.md#section1082952515)进行配置，以支持不同hap包之间的应用接续。
+   若应用需要接续的不同设备存在于多个hap打包中，可参考[支持同应用中不同Ability跨端迁移](bpta-continue-cast.md#支持同应用中不同ability跨端迁移)进行配置，以支持不同hap包之间的应用接续。
 
-   ```screen
+   ```json5
    {
      "module": {
        // ...
@@ -842,9 +871,9 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
    **说明** 
 
-   若需要接续的数据大于100KB或需要文件接续时，[使用分布式数据对象迁移数据](bpta-continue-data.md#section1842122135815)。
+   若需要接续的数据大于100KB或需要文件接续时，[使用分布式对象迁移数据](bpta-continue-data.md#使用分布式对象迁移数据)。
 
-   ```screen
+   ```typescript
    onContinue(wantParam: Record<string, Object>): AbilityConstant.OnContinueResult |
    Promise<AbilityConstant.OnContinueResult> {
      // ...
@@ -863,7 +892,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
    ```
 3. 实现在[onCreate()](../harmonyos-references/js-apis-app-ability-uiability.md#oncreate)与[onNewWant()](../harmonyos-references/js-apis-app-ability-uiability.md#onnewwant)生命周期中恢复数据。
 
-   ```screen
+   ```typescript
    onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
      // ...
      // Check if it's launched from continuation - use launchParam.launchReason.
@@ -875,7 +904,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
    }
    ```
 
-   ```screen
+   ```typescript
    onNewWant(want: Want, launchParam: AbilityConstant.LaunchParam): void {
      // ...
      // Check if it's launched from continuation - use launchParam.launchReason.
@@ -887,7 +916,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
    }
    ```
 
-   ```screen
+   ```typescript
    restoreWebProgress(want: Want): void {
      try {
        // Get saved webUrl.
@@ -921,13 +950,13 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
 初始化时注册[on('knockShare')](../harmonyos-references/share-harmony-share.md#onknockshare-1)事件监听。用户触发分享时保存当前文档URL和docId。设备碰一碰或执行手势后触发事件，优先使用预保存缩略图，创建SharedData对象（类型为HYPERLINK）并调用[share()](../harmonyos-references/share-harmony-share.md#share)分享链接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/tq3n0XeDQ9KoMK_abIXR0w/zh-cn_image_0000002806947170.png?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5841B91D099D89F1E90F4D0FEFC7C87258E33A0E8B8B2DD74D7F3C9AE89423F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/KCtvpz9cR7i9UZeDuMLM4Q/zh-cn_image_0000002810427110.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E03E64A31C06DCE6B5F702E8DF858C62B6748D049441033AD5742BCAEB7F437)
 
 **开发步骤**
 
 1. 配置App Linking服务。App Linking的配置和使用开发者可以参考[使用App Linking实现应用间跳转](../harmonyos-guides/app-linking-startup.md)。
 
-   ```screen
+   ```json5
    {
      "module": {
        // ...
@@ -975,7 +1004,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
    注册监听和取消监听的时机非常重要，如果设置错误将无法触发碰一碰功能或者触发后无法正常分享。
 
-   ```screen
+   ```typescript
    if (canIUse('SystemCapability.Collaboration.HarmonyShare')) {
      window.getLastWindow(this.context).then((windowData) => {
        try {
@@ -998,7 +1027,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
    }
    ```
 
-   ```screen
+   ```typescript
    if (canIUse('SystemCapability.Collaboration.HarmonyShare') && this.windowId > 0) {
      try {
        harmonyShare.off('knockShare', { windowId: this.windowId });
@@ -1014,7 +1043,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
    先使用预保存的预览图进行分享，同时通过预览图延迟更新的能力获取页面截图作为预览图，当完成截图后，调用[updateShareData()](../harmonyos-references/share-harmony-share.md#updatesharedata)刷新预览图。
 
-   ```screen
+   ```typescript
    let thumbnailUri: string | undefined;
    const docIdSafe = this.docIdToShare && CommonUtil.isSafeDocIdForPath(this.docIdToShare);
    const thumbnailPath = (this.context && docIdSafe) ?
@@ -1046,7 +1075,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
    调用sharableTarget.share()方法发起分享，并设置分享卡片的信息，包括数据类型（utd）、content（数据内容）、标题（title）、描述（description）和缩略图URI（thumbnailUri）。这些参数将用于生成特定的卡片模板。
 
-   ```screen
+   ```typescript
    // Create link share data.
    const shareData: systemShare.SharedData = new systemShare.SharedData({
      // Set share data type to link.
@@ -1069,7 +1098,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
    ```
 4. （对端已安装应用）对端在[onCreate()](../harmonyos-references/js-apis-app-ability-uiability.md#oncreate)与[onNewWant()](../harmonyos-references/js-apis-app-ability-uiability.md#onnewwant)生命周期中获取链接，并进行跳转。
 
-   ```screen
+   ```typescript
    onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
      // ...
      this.getShareData(want);
@@ -1081,7 +1110,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
    }
    ```
 
-   ```screen
+   ```typescript
    private getShareData(want: Want) {
      let uri = want?.uri;
      if (uri && typeof uri === 'string') {
@@ -1104,9 +1133,9 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
 **实现原理**
 
-初始化时注册[on('gesturesShare')](../harmonyos-references/share-harmony-share.md#ongesturesshare-1)事件监听。用户触发分享时保存当前文档URL和docId。设备检测到隔空手势后触发事件，构建[SharedRecord](../harmonyos-references/share-system-share.md#sharedrecord)对象，并调用SharableTarget.share()分享链接。
+初始化时注册[on('gesturesShare')](../harmonyos-references/share-harmony-share.md#ongesturesshare-1)事件监听。用户触发分享时保存当前文档URL和docId。设 备检测到隔空手势后触发事件，构建[SharedRecord](../harmonyos-references/share-system-share.md#sharedrecord)对象，并调用SharableTarget.share()分享链接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/rcrXzixuRueA9a2S_3NIfQ/zh-cn_image_0000002835386819.png?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=439EA23F4CFD75111D0FBBB4D31CA26F6389626583F72748E7416E182655D6CB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/gAM8QhAwRgWOq9D2g9fxBg/zh-cn_image_0000002838587023.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=065EED20A468EDBF883E32B98808E05CA68124527DA729FB7C806D172CCEB6D3)
 
 **开发步骤**
 
@@ -1118,7 +1147,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
 
    注册监听和取消监听的时机非常重要，如果设置错误将无法触发碰一碰功能或者触发后无法正常分享。
 
-   ```screen
+   ```typescript
    if (canIUse('SystemCapability.Collaboration.HarmonyShare')) {
      window.getLastWindow(this.context).then((windowData) => {
        // ...
@@ -1135,7 +1164,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
    }
    ```
 
-   ```screen
+   ```typescript
    if (canIUse('SystemCapability.Collaboration.HarmonyShare')) {
      // ...
        harmonyShare.off('gesturesShare', { windowId: this.windowId });
@@ -1144,7 +1173,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
    ```
 2. 调用sharableTarget.share()方法发起分享，并设置分享卡片的信息，包括数据类型（utd）、content（数据内容）、标题（title）、描述（description）和缩略图URI（thumbnailUri）。这些参数将用于生成特定的卡片模板。
 
-   ```screen
+   ```typescript
    private handleGestureShare(target: harmonyShare.SharableTarget): void {
      // ...
        let shareData: systemShare.SharedData = new systemShare.SharedData({
@@ -1171,7 +1200,7 @@ content_hash: sha256:313c6792aa08d5a7237baf65001a2d2ada3e2d36da923cfce4abf0e12c3
        // ...
    }
    ```
-3. 对端拉起和引导下载，和碰一碰邀请协同[第4步](bpta-collaboration-office.md#li616744215363)和[第5步](bpta-collaboration-office.md#li474162221318)相同。
+3. 对端拉起和引导下载，和碰一碰邀请协同第4步和第5步相同。
 
 ## 示例代码
 

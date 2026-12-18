@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/build-with-nd
 title: 使用DevEco Studio模板构建NDK工程
 breadcrumb: 指南 > NDK开发 > 构建NDK工程 > 使用DevEco Studio模板构建NDK工程
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:30+08:00
+scraped_at: 2026-12-19T07:29:02+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:d13eaf2cd6c53de150538da6f81187c81fa64aaffe25abf0f059a1cbb60f15d3
+content_hash: sha256:47a13058241808cf371ebc0c2b9708f7278e51a4a8505f7be52836c6cbc5092f
 ---
 
 NDK通过CMake和Ninja编译应用的C/C++代码，编译过程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/K5wnp6PaQfy4GrEhfqvaxg/zh-cn_image_0000002834386589.png?HW-CC-KV=V1&HW-CC-Date=20261215T145830Z&HW-CC-Expire=31536000000&HW-CC-Sign=54C988B11E9F7411227BC3C2B7C9DF862285904C8CAD58FBF53B01E36D596F67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/ULgl7l4pSs-q5RaGhJyGRQ/zh-cn_image_0000002810365366.png?HW-CC-KV=V1&HW-CC-Date=20261218T232902Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CB3454A5B9749EC78DF875EC1EB962374B2E60AC9C9EC023C32C5B0F596F08E)
 
 核心编译过程如下：
 

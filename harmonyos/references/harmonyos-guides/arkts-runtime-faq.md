@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-runtime
 title: ArkTS运行时常见问题
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS运行时 > ArkTS运行时常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:55+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:de7fad42e806956d6a0908726e77a4565c7d15760d62cc2e3fdb86b6fa184a4b
+scraped_at: 2026-12-19T07:27:06+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f195b1074fe53be83e2ff66f138888d17ea4785bdf92e842b88203582425951f
 ---
 
 ## 正则运算与预期输出结果不一致场景
@@ -274,7 +274,7 @@ let res = str.replace(/^/, 'abc');
 
 然后点击DevEco Studio下方HiLog选项卡，输入过滤条件“Throw error:”，即可查看到Async函数内产生的异常信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/2D5m1TPAQFCF-qQKO06KKg/zh-cn_image_0000002806144496.png?HW-CC-KV=V1&HW-CC-Date=20261215T145655Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D949E2CCA952E364646F967CB9936E6434E819383E37B30D2D377BAAC330038)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/bU9xNIMRRXGlNaBu_Shi0A/zh-cn_image_0000002810523030.png?HW-CC-KV=V1&HW-CC-Date=20261218T232706Z&HW-CC-Expire=31536000000&HW-CC-Sign=681C571A685DD3C8B0D982456D58BC8C3A2C36E53184210A6146C5E78CACD46F)
 
 ## Array.flatMap()接口常见问题
 
@@ -338,7 +338,7 @@ let res = arr3.flatMap(x => x);
 let res = arr3.map(x => x).flat();
 ```
 
-### Proxy的handler对象中key类型与ECMAScript规范定义不一致
+## Proxy的handler对象中key类型与ECMAScript规范定义不一致
 
 在Proxy对象的handler函数中，对于数字类型的key，ArkTS当前实现是采用保持数字类型不变，但是按照ECMAScript规范，应当转为string类型。
 
@@ -428,7 +428,7 @@ let res = arr3.map(x => x).flat();
 
 上述demo中部分语法，如 "3 in px", "delete px[2]", "Reflect.deleteProperty"，在ets文件中不可用。
 
-### JSON.stringify()接口的replacer函数中数组索引的key类型与ECMAScript规范定义不一致
+## JSON.stringify()接口的replacer函数中数组索引的key类型与ECMAScript规范定义不一致
 
 JSON.stringify()接口的replacer函数中，对于数组索引key的类型，ArkTS当前实现是采用保持数字类型不变，但是按照ECMAScript规范，应当转为string类型。
 

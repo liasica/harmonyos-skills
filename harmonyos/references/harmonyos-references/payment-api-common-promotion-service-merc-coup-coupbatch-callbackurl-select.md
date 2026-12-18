@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 查询回调通知地址
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 通用接口 > 运营工具 > 商家券 > 券批次 > 查询回调通知地址
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:08+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:61b7a6858fa13f430a2a521194c9ac54a7ba43a92d6c2ba95e61ca63d712c3d7
+scraped_at: 2026-12-19T07:34:59+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6c304b2c545dae19e175f96cace58772ce0195c06812e496588ae20819b7e355
 ---
 
 ## 功能介绍
@@ -40,7 +40,7 @@ content_hash: sha256:61b7a6858fa13f430a2a521194c9ac54a7ba43a92d6c2ba95e61ca63d71
 
 ## **请求示例**
 
-```json
+```http
 GET /api/merchantgrow/v1/merchantcoupon/callback/address/query?mercNo=10132120*** HTTP/1.1
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":1684117602555,"authId":"120291744647139***","headerSign":"u+H1Oe3fXV9mGCES89XA7tSjp8+TELYgG4bKyECwrVGwwExHtdWTnKc4WvEpfjLzpzKE2/+KYaq1jDH/+Vm*********************eR8r6X46b7491N1jKg/lOG7eAFfwjEWJu5JyvY5KunSeE6DiKs=","bodySign":"yWDtXOBqDoItPgHmF57L6U5G7F/LhsILChu8YSpVV0HwRQCzdGAz53wDkCRLiAEVGDDu6E6KxPAHE0TIkTxHMcUWx7N6405QrcBi*********************zpiRT2aQDaqLGaxvta6J5UxIUmAp+wGdV/juGEvQ="}
 ```
@@ -68,7 +68,7 @@ PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":
 
 ## **响应示例**
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

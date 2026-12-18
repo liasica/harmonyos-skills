@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-glossar
 title: Image Kit术语
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > Image Kit术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:46+08:00
-doc_updated_at: 2026-06-12
-content_hash: sha256:af058f6a1a019ef5578f22aad05f543285f1df6fde3fad7068702bce0a9b787c
+scraped_at: 2026-12-19T07:28:16+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:779a88089e1d8c01a3a0bb3158613319801be05957e89cc5f7be47a03339a6a0
 ---
 
 ## A
@@ -76,7 +76,7 @@ Adobe推出的公开RAW图像文件格式，用于保存相机传感器采集的
 
 ### HDR Dual-layer Image；HDR双层图
 
-由主图和GainMap等辅助数据共同表达HDR效果的图像形态，处理时可按需合成为单层HDR图。
+由主图和GainMap等辅助数据共同表达HDR效果的图像形态，处理时可按需合成为HDR单层图。
 
 ### HDR Single-layer Image；HDR单层图
 

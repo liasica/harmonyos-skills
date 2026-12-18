@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-business-
 title: 多设备商务办公界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备商务办公界面
 category: best-practices
-scraped_at: 2026-12-16T17:15:19+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:a014ecdad88088ecae39f1c0caef299369b1e2017c4422813f6851712f4a46a3
+scraped_at: 2026-12-19T07:35:27+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f5aadf741c8450d5e80d9bb31a6277b881245483cdf265191f4320d18351098d
 ---
 
 ## 概述
@@ -18,8 +18,7 @@ content_hash: sha256:a014ecdad88088ecae39f1c0caef299369b1e2017c4422813f6851712f4
 
   分栏布局：分栏布局通过[Navigation](../harmonyos-references/ts-basic-components-navigation.md)实现，监听断点变化，根据不同断点或状态改变Navigation的mode属性，实现单双栏切换的效果。
 
-  宫格卡片：用网格布局[Grid](../harmonyos-references/ts-container-grid.md)组件，在不同断点下将父组件分为不同列数，来实现自适应布局的占比能力，可参考多设备长视频界面中[首页](multi-video-app.md#section109591922155720)的推荐视频实现方案。
-
+  宫格卡片：用网格布局[Grid](../harmonyos-references/ts-container-grid.md)组件，在不同断点下将父组件分为不同列数，来实现自适应布局的占比能力，可参考多设备长视频界面中首页的推荐视频实现方案，详细请见[推荐页](multi-video-app.md#推荐页)。
 * 关键场景：
 
   入口-多实例：监听断点变化，设置[List](../harmonyos-references/ts-container-list.md)组件的listDirection属性。在断点为sm时，设置为Vertical纵向展示；其余断点为Horizontal横向展示。实现入口组件根据不同断点切换横向/纵向排列的效果。使用[startAbility()](../harmonyos-references/js-apis-inner-application-uiabilitycontext.md#startability)实现点击子组件时拉起新实例的效果。
@@ -28,7 +27,7 @@ content_hash: sha256:a014ecdad88088ecae39f1c0caef299369b1e2017c4422813f6851712f4
 
   日历-navigation的单双栏变化：监听断点变化，根据不同断点或状态改变[Navigation](../harmonyos-references/ts-basic-components-navigation.md)的mode属性，实现单双栏切换的效果。
 
-下面的章节将分别从[UX设计](multi-business-office.md#section896911343456)、[架构设计](multi-business-office.md#section35961357151114)、[页面开发](multi-business-office.md#section183977201404)三个角度给出推荐的参考样例，介绍“一多”商务办公类应用在开发过程中的最佳实践。
+下面的章节将分别从[UX设计](multi-business-office.md#ux设计)、[架构设计](multi-business-office.md#架构设计)、[页面开发](multi-business-office.md#页面开发)三个角度给出推荐的参考样例，介绍“一多”商务办公类应用在开发过程中的最佳实践。
 
 **说明** 
 
@@ -38,7 +37,7 @@ content_hash: sha256:a014ecdad88088ecae39f1c0caef299369b1e2017c4422813f6851712f4
 
 本示例中的商务办公应用包含入口、备忘录、笔记汇总、笔记、日历等页面。以平板端为例，应用的基本业务逻辑如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/Xu9iZYG6TrOFV9qxwOWNiQ/zh-cn_image_0000002835387077.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AFE3B729A58BF5C82CD1CD7A84276B78AAA3AA838BA3BC74D6B4EE40A8BE2DD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/HXWUfNBuR1abNzTVEvB62w/zh-cn_image_0000002838651633.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E9BFD678CBC40140AF3A5CBCD481DF885E12928204A448561BC96A8E9984DA4)
 
 ## 架构设计
 
@@ -61,7 +60,6 @@ HarmonyOS的分层架构主要包括产品定制层、基础特性层和公共�
   | --- | --- | --- |
   | 1 | 标题 | [Text](../harmonyos-references/ts-basic-components-text.md)组件实现。 |
   | 2 | 多实例入口 | 设置[List](../harmonyos-references/ts-container-list.md)组件的listDirection属性在断点为sm时为Vertical纵向展示，其余断点为Horizontal横向展示，同时点击子组件使用[startAbility()](../harmonyos-references/js-apis-inner-application-uiabilitycontext.md#startability)拉起新实例。 |
-
 * 多实例入口的实现：
 
   监听断点变化，设置List组件的listDirection属性。当断点为sm时，设置为Vertical纵向展示；其余断点时，设置为Horizontal横向展示，实现入口组件根据不同断点横向或纵向排列的效果。使用startAbility()实现点击子组件时拉起新实例的效果。
@@ -114,13 +112,12 @@ HarmonyOS的分层架构主要包括产品定制层、基础特性层和公共�
 
   | 区域编号 | 简介 | 实现方案 |
   | --- | --- | --- |
-  | 1 | 侧边栏 | 监听断点变化，设置[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)的SideBarContainerType属性在断点为lg时为Embed，其余断点为Overlay，实现侧边栏根据不同断点显示类型变化的效果，代码可参考[侧边栏显示类型变化](multi-business-office.md#li46232105014)。 |
-  | 2 | 侧边栏显隐控件 | 监听断点变化，设置SideBarContainer组件的showSideBar属性，实现侧边栏根据不同断点显示隐藏的效果，代码可参考[侧边栏显隐变化](multi-business-office.md#li68811147079)。 |
+  | 1 | 侧边栏 | 监听断点变化，设置[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)的SideBarContainerType属性在断点为lg时为Embed，其余断点为Overlay，实现侧边栏根据不同断点显示类型变化的效果，代码可参考侧边栏显示类型变化。 |
+  | 2 | 侧边栏显隐控件 | 监听断点变化，设置SideBarContainer组件的showSideBar属性，实现侧边栏根据不同断点显示隐藏的效果，代码可参考侧边栏显隐变化。 |
   | 3 | navigation导航页 | 通过[Navigation](../harmonyos-references/ts-basic-components-navigation.md)路由栈[NavPathStack](../harmonyos-references/ts-basic-components-navigation.md#navpathstack10)，将NavDestination页面信息入栈，实现NavDestination页面的展示。 |
   | 4 | navigation内容页 | NavDestination页面信息。 |
-  | 5 | navigation内容页-控制按钮 | 给控制按钮添加onClick事件，通过自定义变量notesNavMode改变Navigation中mode属性的值，控制单双栏的变化，并通过自定义变量sideBarStatus改变SideBarContainer组件中showSideBar属性的值，控制侧边栏的显隐，实现内容页全屏展示或退出全屏的效果，代码可参考[navigation内容页-控制按钮](multi-business-office.md#li14995047141210)。 |
+  | 5 | navigation内容页-控制按钮 | 给控制按钮添加onClick()事件，通过自定义变量notesNavMode改变Navigation中mode属性的值，控制单双栏的变化，并通过自定义变量sideBarStatus改变SideBarContainer组件中showSideBar属性的值，控制侧边栏的显隐，实现内容页全屏展示或退出全屏的效果，代码可参考navigation内容页-控制按钮。 |
   | 6 | 按钮组件 | 监听断点变化，不同断点展示的位置不同。 |
-
 * 侧边栏显示类型变化
 
   监听断点变化，同时设置SideBarContainer组件的SideBarContainerType属性在断点为lg时为Embed，其余断点为Overlay，实现侧边栏根据不同断点显示类型变化的效果。
@@ -131,7 +128,6 @@ HarmonyOS的分层架构主要包括产品定制层、基础特性层和公共�
     // ...
   }
   ```
-
 * 侧边栏显隐变化
 
   监听断点变化，同时设置SideBarContainer组件的showSideBar属性，实现侧边栏根据不同断点显示隐藏的效果。
@@ -139,10 +135,9 @@ HarmonyOS的分层架构主要包括产品定制层、基础特性层和公共�
   ```typescript
   .showSideBar(this.breakPoint === CommonConstants.BREAK_POINT_LG ? this.arrowStatus : false)
   ```
-
 * navigation内容页-控制按钮
 
-  给控制按钮添加onClick事件，通过自定义变量notesNavMode改变Navigation中mode属性的值，控制单双栏的变化，并通过自定义变量sideBarStatus改变SideBarContainer组件中showSideBar属性的值，控制侧边栏的显隐，实现内容页全屏展示或退出全屏的效果。
+  给控制按钮添加onClick()事件，通过自定义变量notesNavMode改变Navigation中mode属性的值，控制单双栏的变化，并通过自定义变量sideBarStatus改变SideBarContainer组件中showSideBar属性的值，控制侧边栏的显隐，实现内容页全屏展示或退出全屏的效果。
 
   ```typescript
   Row() {
@@ -195,8 +190,7 @@ HarmonyOS的分层架构主要包括产品定制层、基础特性层和公共�
   | 1 | 侧边栏 | 监听断点变化，设置[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)组件的SideBarContainerType属性在断点为lg时为Embed，其余断点为Overlay，实现侧边栏根据不同断点显示类型变化的效果。 |
   | 2 | 侧边栏显隐控件 | 监听断点变化，设置SideBarContainer组件的showSideBar属性，实现侧边栏根据不同断点显示隐藏的效果。 |
   | 3 | 标题栏 | 空白部分使用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充，实现拉伸能力。电脑设备需设置setWindowDecorVisible()接口，隐藏标题栏后避让系统绘制的右上角三键区域。 |
-  | 4 | 笔记汇总 | 使用网格布局[Grid](../harmonyos-references/ts-container-grid.md)组件，在不同断点下将父组件分为不同列数，来实现自适应布局的占比能力，可参考多设备长视频界面中[首页](multi-video-app.md#section109591922155720)的推荐视频实现方案。 |
-
+  | 4 | 笔记汇总 | 使用网格布局[Grid](../harmonyos-references/ts-container-grid.md)组件，在不同断点下将父组件分为不同列数，来实现自适应布局的占比能力，可参考多设备长视频界面中首页的推荐视频实现方案，详细请见[推荐页](multi-video-app.md#推荐页)。 |
 * 整个页面使用的是宫格卡片，点击某一个笔记时，可打开笔记实例。
 
 ### 笔记
@@ -230,8 +224,7 @@ HarmonyOS的分层架构主要包括产品定制层、基础特性层和公共�
   | 3 | 标题栏 | 空白部分使用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充，实现拉伸能力。电脑设备需设置setWindowDecorVisible()接口，隐藏标题栏后避让系统绘制的右上角三键区域。 |
   | 4 | navigation导航页 | 使用[Grid](../harmonyos-references/ts-container-grid.md)组件设置columnsTemplate和rowsTemplate属性，实现五行七列的自适应布局。  通过[Navigation](../harmonyos-references/ts-basic-components-navigation.md)路由栈[NavPathStack](../harmonyos-references/ts-basic-components-navigation.md#navpathstack10)，将NavDestination页面信息入栈，并监听断点变化，根据不同断点或状态改变Navigation的mode属性，实现单双栏切换及navigation内容页显隐的效果。 |
   | 5 | navigation内容页 | NavDestination页面信息。 |
-  | 6 | navigation控制按钮 | 给控制按钮添加onClick事件，用来改变Navigation的mode属性，实现单双栏切换及控制navigation内容页显隐的效果，代码可参考[单双栏切换](multi-business-office.md#li12736428201)。 |
-
+  | 6 | navigation控制按钮 | 给控制按钮添加onClick()事件，用来改变Navigation的mode属性，实现单双栏切换及控制navigation内容页显隐的效果，代码可参考单双栏切换。 |
 * 单双栏切换
 
   监听断点的变化，通过控制按钮的点击事件，用来改变Navigation的mode属性，实现单双栏切换及navigation内容页显隐。同时监听navigationMode变化，控制页面是否跳转。

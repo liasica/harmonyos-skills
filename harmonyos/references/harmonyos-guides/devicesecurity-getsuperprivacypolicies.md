@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 查询超级隐私模式管控策略
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 超级隐私模式 > 查询超级隐私模式管控策略
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:25+08:00
+scraped_at: 2026-12-19T07:27:42+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a011f1649f4704632c7be08ccc956f799b255674541e6fbab98591746fd0faf3
+content_hash: sha256:24a9eef70c06739bab3ecbd4b8cca81735c234c0faaad8c4a678d3388b206403
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:a011f1649f4704632c7be08ccc956f799b255674541e6fbab98591746fd
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/cc5yezLgQ4u-vBXj9JuMvg/zh-cn_image_0000002805985782.png?HW-CC-KV=V1&HW-CC-Date=20261215T145725Z&HW-CC-Expire=31536000000&HW-CC-Sign=5413D0A6BFE12192814040B6F6945D29861AA5BF804B12E415DF16894B936D11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/89wumQvKR7-L02An5qGRqA/zh-cn_image_0000002838524155.png?HW-CC-KV=V1&HW-CC-Date=20261218T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B06DF0070DEAEE22D768E656376D5AD474B9C8B5DD0D6CD46E183FD34DD1576)
 
 **流程说明：**
 

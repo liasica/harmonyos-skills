@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-waterflow-
 title: 基于ScrollComponents实现瀑布流
 breadcrumb: 最佳实践 > 布局与弹窗 > 基于ScrollComponents实现瀑布流
 category: best-practices
-scraped_at: 2026-12-16T17:15:15+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:24166d0a35a14f4d8fa92f5c5a529097c3b20802f7c09860419308ac0dacf87e
+scraped_at: 2026-12-19T07:35:24+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:77fc0e7bc7bd6b2c1e000e70247ff1de9011164ab4007bcf9ca368acb012d559
 ---
 
 ## 概述
@@ -33,18 +33,19 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
 如图1是RecyclerView整体流程图，当节点从可视区移除时，NodeAdapter会通知视图管理器将组件回收，经NodeFactory回收处理之后，组件最终被存入到组件复用池。当节点需要创建时，NodeAdapter通知视图管理器开始创建，NodeFactory会向复用池请求复用节点，获取到节点之后经过一系列更新组件、组件拼接之后返回，最后由NodeAdapter将节点添加到可视区。
 
-**图1** RecyclerView整体流程图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/J2pvh90WSfiUmHYkKuikMA/zh-cn_image_0000002807107358.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A28C1926D1CBCE803F049F77D6E30BBB99C6B558DA8C3F1932F96D7731F4EF6 "单击放大")
+**图1** RecyclerView整体流程图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/8SZt5gdhQuOvN50dElv-zg/zh-cn_image_0000002810585840.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=E732544BCD0939709665CB70B039AEBB022C3E285154230667091A05D787567F)
 
 ### 开发流程
 
 1. 创建瀑布流视图管理器。
 
-   WaterFlowManager仅具备基础的视图能力，开发者需自定义一个继承自WaterFlowManager的类，可以实现onWillCreateItem()方法，从复用池获取组件，开启复用能力，具体参考[复用子节点模板](bpta-waterflow-based-on-scrollcomponents.md#li18448145318540)。
+   WaterFlowManager仅具备基础的视图能力，开发者需自定义一个继承自WaterFlowManager的类，可以实现onWillCreateItem()方法，从复用池获取组件，开启复用能力，具体参考复用子节点模板。
 
    创建视图管理器的实例对象中，defaultNodeItem属性表示默认节点模板名称，context属性表示UI上下文。
 
-   ```screen
+   ```typescript
    import { type NodeItem, RecyclerView, WaterFlowManager } from '@hadss/scroll_components';
 
    class MyWaterFlowManager extends WaterFlowManager {
@@ -72,7 +73,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
    页面初始化时，开发者通过视图管理器的setViewStyle()方法，给瀑布流组件设置属性。
 
-   ```screen
+   ```typescript
    this.waterFlowView.setViewStyle({ scroller: this.scroller })
      .height(CommonConstants.FULL_HEIGHT)
      .columnsTemplate(CommonConstants.WATER_FLOW_COLUMNS_TEMPLATE)
@@ -87,79 +88,80 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
      .fadingEdge(true, { fadingEdgeLength: LengthMetrics.vp(80) });
    ```
 3. 设置数据源渲染组件
+
    1. 通过视图管理器的setDataSource()方法设置数据。ScrollComponents库默认支持懒加载，提供了基于懒加载的数据增删改查能力，开发者无需关心LazyForEach的使用限制，无需定义DataSource，引入即用。懒加载接口可参考：基于[LazyNodeAdapter 类](https://gitcode.com/openharmony-sig/scroll_components/blob/master/docs/Reference_zh.md#lazynodeadapter-类)为视图管理器提供懒加载能力。
    2. 通过视图管理器的registerNodeItem方法注册item子节点模板，需要传入模板名称和子节点@Builder构造函数。
    3. ScrollComponents提供了视图占位组件 RecyclerView，RecyclerView绑定视图容器实例即可渲染瀑布流列表。
 
-      ```screen
-      import { type NodeItem, RecyclerView, WaterFlowManager } from '@hadss/scroll_components';
+   ```typescript
+   import { type NodeItem, RecyclerView, WaterFlowManager } from '@hadss/scroll_components';
 
-      @Entry
-      @Component
-      struct StandardWaterFlowPage {
-        waterFlowView: MyWaterFlowManager = new MyWaterFlowManager({
-          defaultNodeItem: 'StandardGridImageContainer',
-          context: this.getUIContext()
-        });
+   @Entry
+   @Component
+   struct StandardWaterFlowPage {
+     waterFlowView: MyWaterFlowManager = new MyWaterFlowManager({
+       defaultNodeItem: 'StandardGridImageContainer',
+       context: this.getUIContext()
+     });
 
-        // ...
-        @State dataArray: BlogData[] = []; // Bind data source for data iteration
+     // ...
+     @State dataArray: BlogData[] = []; // Bind data source for data iteration
 
-        /**
-         * Disable the page transition animation when jumping from Index to this page.
-         */
-        pageTransition() {
-          PageTransitionEnter({ duration: 0 });
-          PageTransitionExit({ duration: 0 });
-        }
+     /**
+      * Disable the page transition animation when jumping from Index to this page.
+      */
+     pageTransition() {
+       PageTransitionEnter({ duration: 0 });
+       PageTransitionExit({ duration: 0 });
+     }
 
-        aboutToAppear(): void {
-          // ...
-          generateRandomBlogData().then((data: BlogData[]) => {
-            this.waterFlowView.setDataSource(data);
-            this.dataArray = data;
-          }).catch((error: BusinessError) => {
-            Logger.error('Failed to load blog data. Cause:' + JSON.stringify(error));
-          });
-          this.waterFlowView.registerNodeItem('StandardGridImageContainer', wrapBuilder(standardGridImageContainerBuilder));
-          // ...
-        }
+     aboutToAppear(): void {
+       // ...
+       generateRandomBlogData().then((data: BlogData[]) => {
+         this.waterFlowView.setDataSource(data);
+         this.dataArray = data;
+       }).catch((error: BusinessError) => {
+          Logger.error('Failed to load blog data. Cause:' + JSON.stringify(error));
+       });
+       this.waterFlowView.registerNodeItem('StandardGridImageContainer', wrapBuilder(standardGridImageContainerBuilder));
+       // ...
+     }
 
-        // ...
-        build() {
-          Column() {
-            // ...
+     // ...
+     build() {
+       Column() {
+         // ...
 
-            RecyclerView({
-              viewManager: this.waterFlowView
-            });
+         RecyclerView({
+           viewManager: this.waterFlowView
+         });
 
-          }
-          .height(CommonConstants.FULL_HEIGHT)
-          .backgroundColor($r('app.color.home_background_color'));
-        }
-      }
+       }
+       .height(CommonConstants.FULL_HEIGHT)
+       .backgroundColor($r('app.color.home_background_color'));
+     }
+   }
 
-      // Define an item template
-      @Builder
-      function standardGridImageContainerBuilder($$: Params): void {
-        GridImageView({ blogItem: $$.blogItem });
-      }
-      ```
+   // Define an item template
+   @Builder
+   function standardGridImageContainerBuilder($$: Params): void {
+     GridImageView({ blogItem: $$.blogItem });
+   }
+   ```
 
    **说明** 
 
    1. 注册子节点模板registerNodeItem()方法中使用的@Builder函数目前仅支持全局定义。
-
    2. 开发者如果使用this.waterFlowView.preCreate()实现组件预创建，则需要在registerNodeItem()方法注册节点模板后使用。
 4. 复用子节点模板
 
    开发者自定义模板后，在定义瀑布流视图管理器时需要实现onWillCreateItem()接口，并在此接口中通过dequeueReusableNodeByType()获取可复用node，实现组件复用，同时也需要在复用组件的aboutToReuse生命期中，对数据进行更新。
+
    1. 列表项结构类型相同
 
       如果复用的FlowItem组件结构相同，直接注册节点模板。
 
-      ```screen
+      ```typescript
       class MyWaterFlowManager extends WaterFlowManager {
         onWillCreateItem(index: number, data: BlogData): NodeItem<Params> | null {
           let node: NodeItem<Params> | null = this.dequeueReusableNodeByType('StandardGridImageContainer');
@@ -207,19 +209,21 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
       当组件将要被销毁时，会移出视图容器并进入到item复用池。当组件将要被创建时，会向item复用池获取item节点，当item节点和目标节点类型存在差异时，会先将差异部分即PartReuse中的组件回收到对应的组件复用池，然后将目标组件所需要的差异组件从对应组件复用池中取出，并和item节点拼接，成为目标组件，并进入到视图容器中。
 
-      **图2** 可拆分组件复用创建流程图  
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/X3hpc8IDQbuPqS66k5Uc9A/zh-cn_image_0000002835387105.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECDBF0CEC564F0A2289691BAA2E7762D2BB3438A8CB33B135D904A8F81754018 "单击放大")
+      **图2** 可拆分组件复用创建流程图
+
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/TS2t-7AQR9uw4BYtWSiMFw/zh-cn_image_0000002838585761.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E1EBD70E8CCE6BD7F82B07FABDD45F4158645793B31D2CB0B524234AD2956A2)
 
       开发者可参考图3日志打印"generateItem reuse "表示复用，检验是否复用成功。
 
-      **图3** 日志效果图  
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/iYSfUt5eQU6b33hjTrR32g/zh-cn_image_0000002807107368.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E0B75A34CCEDB6DDFDF311838393F48E056F70200D143786D502E6399A46E9E "单击放大")
+      **图3** 日志效果图
+
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/5RECUCuqRySkrrbH377kdg/zh-cn_image_0000002810585832.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF543D6B6FD43D9C06545C4C51F23FDBDC406675018E9E0C5278A71E12C08AFB)
 
       **说明** 
 
       日志默认不开启，开启日志需要在WaterFlowManager的初始化方法中设置Config参数，将debug设置为true。
 
-      ```screen
+      ```typescript
       import { type NodeItem, PartReuse, RecyclerView, WaterFlowManager } from '@hadss/scroll_components';
 
       @Component
@@ -277,7 +281,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
       如果FlowItem结构差异较大，包括布局差异大、差异的组件数量较多、组件类型不同等因素，导致直接复用同一个FlowItem困难，则可定义多个复用模板。
 
-      ```screen
+      ```typescript
       class MyWaterFlowManager extends WaterFlowManager {
         onWillCreateItem(index: number, data: BlogData): NodeItem<Params> {
           let node: NodeItem<Params>;
@@ -350,8 +354,9 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
 开发者可能存在多个页面间复用WaterFlow，比如Tab栏切换。ScrollComponents提供了全局复用能力。
 
-**图4** 效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/XUg-jD7fT8uW1vDAxGNkwQ/zh-cn_image_0000002835387115.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=86A779AFEDE681B510C4E3CB17EFED81AE542BC79502CDC973A943FC0DCB8CFD "单击放大")
+**图4** 效果图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Q4R8HioDT4q6ncf9MPMk-A/zh-cn_image_0000002838705767.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=50EB7C91AB86A9EE2710416A35971313D3211F85D07864C5927BF4E0D07A1798)
 
 ### 开发步骤
 
@@ -359,7 +364,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
    ScrollComponents默认会生成一个RecycledPool对象，通过定义复用池单例存储该pool对象，提供跨页面使用。以下单例仅做参考，开发者可自行封装。
 
-   ```screen
+   ```typescript
    import type { RecycledPool } from '@hadss/scroll_components';
 
    export class Utils {
@@ -373,7 +378,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
    WaterFlowManager提供getRecyclePool()方法可获取RecyclePool对象，然后存储到全局单例中。
 
-   ```screen
+   ```typescript
    if (Utils.getInstance().nodePool) {
      // Registration Reuse Pool
      this.waterFlowView.registerRecyclePool(Utils.getInstance().nodePool!);
@@ -385,7 +390,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
    跨页面使用registerRecyclePool()方法，将全局单例中的RecyclePool对象注册到该页面定义的WaterFlow视图类对象上，实现跨页面不同RecyclerView视图的复用池共享。
 
-   ```screen
+   ```typescript
    @Component
    export struct SharedPoolSecondPage {
      waterFlowView: MyWaterFlowManager = new MyWaterFlowManager({
@@ -415,14 +420,15 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
 冷启动后首次打开瀑布流页面，由于页面的图片或者视频等媒体资源过多，出现白屏或者白块，等好几秒才慢慢刷出内容。ScrollComponents库支持组件预创建，能打开页面后瞬间看到文字、图片骨架，减少卡顿。
 
-**图5** 效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/f8EWeDz7RHuJ9q5fFk0FLQ/zh-cn_image_0000002807107352.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAD604290AAE84BA2AB2F477495BE5388D8EE69A0A4477D5E938767CB53D6C99 "单击放大")
+**图5** 效果图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/vE7yki9QTSKLHPHfytRdVQ/zh-cn_image_0000002838705775.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A385966DB0921F3488037A5D4E200B667C22346A3E5569A15C90E0BD3BF0128)
 
 ### 开发步骤
 
 通过preCreate()方法对复用模板进行预创建，核心代码参考如下：
 
-```screen
+```typescript
 public aboutToAppear(): void {
   // ...
   // register components.
@@ -443,13 +449,15 @@ public aboutToAppear(): void {
 
 @Reusable：网络请求期间主线程大段空闲，请求结束后首屏组件绘帧耗时较长。
 
-**图6** @Reusable测试结果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/GpP7Ti4xRTCt8tn4h253fQ/zh-cn_image_0000002807107364.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F3BA1AABC7F13FA5EA9F7D1EB6EF662BEE5701D8D7763D9AFCD060739114C41 "单击放大")
+**图6** @Reusable测试结果
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/r3T3mGFKQfaAkIQ1CRxe2A/zh-cn_image_0000002810585834.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D590FEB76FC605312619E5AD2679410FC91D542027CCBB03A6568FD3BBFC95D)
 
 ScrollComponents：网络请求期间主线程空闲较少，请求结束后首屏组件绘帧耗时较短
 
-**图7** ScrollComponents测试结果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/V8A1lUNJQ6SNV1CIWW_NHw/zh-cn_image_0000002806947448.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BFBA620499A3E64AD5555E6664FCEE984C8E7F6DD9327AFAAC4E02A8FFC5AA6 "单击放大")
+**图7** ScrollComponents测试结果
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/9Wic9nQWSQOZ4pLqxAp4rQ/zh-cn_image_0000002838585755.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C2673742BFC6E34FE2BE7289A44B175E32A810D4247705EE552865CA84C7A6C)
 
 **表1** 首屏组件创建时间对比表
 
@@ -468,14 +476,15 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
 
 为了减少快速滑动过程中网络不好产生的白块，ScrollComponents内置了内容预取能力Prefetcher，支持动态自适应网络状态。通过提前下载图片或资源，确保资源在需要时立即显示，减少白块出现。动态预加载适用于数据请求耗时较长的场景，如滑动列表中包含大量图片资源。
 
-**图8** 效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/gH_9USf9TraBWB__M2eJdw/zh-cn_image_0000002835387101.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2BA5328B7235E43F89EDEA3751890C72AC0541BD2E59D76B8D813E64FEB5FC7 "单击放大")
+**图8** 效果图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/7dmK9xKKTO-EOz5Li7Z0Rg/zh-cn_image_0000002810585836.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=B74D8E15E210C4FEC8CF2DDF80534BBC92ED2AEB8997F2C097FBA692A9295C05)
 
 ### 开发步骤
 
 1. 创建组件实例时，注册fetch和cancel回调到视图管理器，并设置数据源。
 
-   ```screen
+   ```typescript
    // Registers the callback that prefetcher invokes when a data referenced by a data source item needs to be fetched.
    this.waterFlowView.registerFetchCallback(this.fetchCallback);
    /**
@@ -493,7 +502,7 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
    ```
 2. 实现fetchCallback()和cancelCallback()方法。
 
-   ```screen
+   ```typescript
    fetchCallback: (item: ESObject, fetchId: number) => Promise<void> = (item: ESObject, fetchId: number) => {
      let data = item as BlogData;
      if (data.images.length === 0) {
@@ -528,7 +537,7 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
    ```
 3. 监听滑动组件子组件变化事件。
 
-   ```screen
+   ```typescript
    this.waterFlowView.setViewStyle({
      scroller: this.scroller
    })
@@ -563,7 +572,7 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
    ```
 4. 修改数据结构。
 
-   ```screen
+   ```typescript
    // Preload images using prefetch.
    Image(this.fetchUrl)
      .sourceSize({ width: 100, height: 100 })
@@ -581,14 +590,13 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
 
 **表2** 不同网络白块率对比表
 
-|  |  |  |  |  |
+|  | 白块加载时长 | 白块率 | 白块率 | 降低值 |
 | --- | --- | --- | --- | --- |
-|  | 白块加载时长 | 白块率 | | 降低值 |
-| 原生 | prefetch |
+| / | / | 原生 | prefetch | / |
 | 中网 | 超100ms | 18.89% | 8.27% | 10.62% |
-| 超40ms | 19.23% | 8.47% | 10.76% |
+| 中网 | 超40ms | 19.23% | 8.47% | 10.76% |
 | 弱网 | 超100ms | 55.38% | 38.03% | 17.35% |
-| 超40ms | 55.43% | 38.05% | 17.38% |
+| 弱网 | 超40ms | 55.43% | 38.05% | 17.38% |
 
 ## 瀑布流下拉刷新场景
 
@@ -596,8 +604,9 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
 
 下拉刷新是提升用户体验的关键功能，既要保证数据无缝加载，又要维持流畅的交互效果。推荐使用懒加载刷新数据避免媒体资源加载造成UI渲染阻塞。实现逻辑可参考[示例6（实现下拉刷新上拉加载更多）](../harmonyos-references/ts-container-refresh.md#示例6实现下拉刷新上拉加载更多)。
 
-**图9** 效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/lKT6AL51SMKEYd6tcU8hQA/zh-cn_image_0000002835387107.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=45BF5A83BF0E9FDF3D93948071B78DF8359925F7E07AFFBF0C3A7EF73938EEE8 "单击放大")
+**图9** 效果图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/UKoxitdFRr-FM9zypL9ekA/zh-cn_image_0000002810425856.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=C268227478E7D7F9D944003D31ACD6D09612112CB64E67E9706688F2E5679DFB)
 
 ### 开发步骤
 
@@ -605,7 +614,7 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
 
 1. 定义刷新监听函数，模拟数据更新。
 
-   ```screen
+   ```typescript
    generateRandomBlogData().then((data: BlogData[]) => {
      this.isRefreshing = false;
      this.data = data;
@@ -616,44 +625,55 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
    ```
 2. 将瀑布流页面绑定到Refresh刷新组件上。
 
-   ```screen
-   this.waterFlowView.setViewStyle({ scroller: this.scroller })
-     .edgeEffect(EdgeEffect.Spring)
-     .width(CommonConstants.FULL_WIDTH)
-     .height(CommonConstants.FULL_HEIGHT)
-     .columnsTemplate(CommonConstants.WATER_FLOW_COLUMNS_TEMPLATE)
-     .columnsGap(CommonConstants.COLUMNS_GAP)
-     .rowsGap(CommonConstants.ROWS_GAP)
-     .padding({
-       top: CommonConstants.PADDING,
-       left: CommonConstants.PADDING,
-       right: CommonConstants.PADDING
-     })
-     .onReachEnd(() => {
-       if (!this.isLoadMore) {
-         this.isLoadMore = true;
-         setTimeout(() => {
-           generateRandomBlogData().then((data: ESObject) => {
-             this.waterFlowView.nodeAdapter.pushData(data);
-             this.isLoadMore = false;
-           }).catch((error: BusinessError) => {
-             Logger.error(`Failed to load blog data. Cause: code = ${error.code}, message = ${error.message}`);
-           });
-         }, 100);
+   ```typescript
+   Refresh({ refreshing: $$this.isRefreshing }) {
+     Column() {
+       RecyclerView({
+         viewManager: this.waterFlowView
+       });
+
+       if (this.isLoadMore) {
+         Row() {
+           LoadingProgress()
+             .width(20)
+             .height(20)
+             .color('#999999');
+           Text($r('app.string.loading'))
+             .fontSize(14)
+             .fontColor('#999999')
+             .margin({ left: 8 });
+         }
+         .width(CommonConstants.FULL_WIDTH)
+         .height(50)
+         .justifyContent(FlexAlign.Center);
        }
+     }
+     .width(CommonConstants.FULL_WIDTH)
+     .height(CommonConstants.FULL_HEIGHT);
+   }
+   .layoutWeight(1)
+   .onRefreshing(() => {
+     generateRandomBlogData().then((data: BlogData[]) => {
+       this.isRefreshing = false;
+       this.data = data;
+       this.waterFlowView.setDataSource(data);
+     }).catch((error: BusinessError) => {
+       Logger.error(`Failed to load blog data. Cause: code = ${error.code}, message = ${error.message}`);
      });
+   });
    ```
 
 ## 瀑布流上拉加载场景
 
 当开发瀑布流页面涉及大量数据，需要进行分页请求时，结合ScrollComponents提供的懒加载能力实现上拉分页加载的效果。
 
-**图10** 效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/WryKfEY6Tx6DIt5qgmkOiA/zh-cn_image_0000002835547081.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2EDB61C98A05FF90CC7E95A2C127FDA5E6E293519C90443BC616B3C266902CE "单击放大")
+**图10** 效果图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/x4vwVSWwQnqXXszVKsrw5Q/zh-cn_image_0000002810425850.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=B25871B230A148C64E67363E85679ACA89AD262F1E7C67200FE4A6BCDF103166)
 
 核心代码参考如下：
 
-```screen
+```typescript
 this.waterFlowView.setViewStyle({ scroller: this.scroller })
   .edgeEffect(EdgeEffect.Spring)
   .width(CommonConstants.FULL_WIDTH)
@@ -689,12 +709,13 @@ FrameNode创建WaterFlow目前暂不支持设置[footer和footerContent](../harm
 
 长按时显示删除按钮，点击按钮可以删除对应item。
 
-**图11** 效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/qeJjksaDRzKRcP8ynf6v-A/zh-cn_image_0000002806947442.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=D88AB1F70240AF7EEE2CA33E1C5CA3AB8A8C20878E7393AA105E30506DD43794 "单击放大")
+**图11** 效果图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/eFmDtkSYTguZ99G7S1rAZw/zh-cn_image_0000002810585844.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABBACE026A0E2A83BC0E74F07AA6332D679BA3B1C05C2FCDBB41615851055C5B)
 
 1. 绑定长按手势。
 
-   ```screen
+   ```typescript
    Stack() {
      Image(this.blogItem.images[0])
        // ...
@@ -709,8 +730,8 @@ FrameNode创建WaterFlow目前暂不支持设置[footer和footerContent](../harm
    ```
 2. 从数据源中删除目标数据，删除组件。
 
-   ```screen
-     this.context.eventHub.on(CommonConstants.EVENT_REMOVE_ITEM, (blogItem: BlogData) => {
+   ```typescript
+    this.context.eventHub.on(CommonConstants.EVENT_REMOVE_ITEM, (blogItem: BlogData) => {
 
        let foundIndex =
          this.dataArray.findIndex((value: BlogData) => JSON.stringify(value) ===
@@ -744,8 +765,9 @@ FrameNode创建WaterFlow目前暂不支持设置[footer和footerContent](../harm
 
 分组混排瀑布流中，不同区域展示不同的item效果，例如前三个每行一个item，中间每行两个item，每个item保持高度一致，后面的每行两个item，每个item高度不一致。瀑布流分组功能参考：[分组混合布局](../harmonyos-guides/arkts-layout-development-create-waterflow.md#分组混合布局)。
 
-**图12** 效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/32A4_eMXS7-Q-JKGwJtwBQ/zh-cn_image_0000002806947454.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4D675C6AD20D0EA75F2E032EBF5C8453F65A6837595ABB6DA3B539147822521 "单击放大")
+**图12** 效果图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/axq1iOPnSni59qgx4N6gZQ/zh-cn_image_0000002810425830.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=B70EECE6E6691FB02F484F2504A0AF1B2CB9C661751FB6D9A256543C3B9EF04C)
 
 ### 开发步骤
 
@@ -753,7 +775,7 @@ FrameNode创建WaterFlow目前暂不支持设置[footer和footerContent](../harm
 
 1. 设置多个SectionOptions。
 
-   ```screen
+   ```typescript
    @State sections: WaterFlowSections = new WaterFlowSections();
 
    oneColumnSection: SectionOptions = {
@@ -785,7 +807,7 @@ FrameNode创建WaterFlow目前暂不支持设置[footer和footerContent](../harm
    ```
 2. 初始化时为section绑定SectionOptions，并且绑定到WaterFlow上。
 
-   ```screen
+   ```typescript
    initView(): void {
      let sectionOptions: SectionOptions[] = [];
      let count = 0;
@@ -808,7 +830,7 @@ FrameNode创建WaterFlow目前暂不支持设置[footer和footerContent](../harm
    ```
 3. 滚动时更新section。FrameNode创建的WaterFlow组件，在分组section更新之后必须使用[initialize](../harmonyos-references/js-apis-arkui-framenode.md#typedframenode12)更新组件，section的更新才会生效。
 
-   ```screen
+   ```typescript
    this.waterFlowView.setViewStyle({ scroller: this.scroller, sections: this.sections })
      // ...
      .onScrollIndex((_first: number, last: number) => {
@@ -843,8 +865,9 @@ FrameNode创建WaterFlow目前暂不支持设置[footer和footerContent](../harm
 
 向上滑动瀑布流，当横向列表组件滑动到顶部，达到吸顶效果时，其下方的瀑布流列表可以继续滑动。
 
-**图13** 效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/qpICINjeRxGwgCznN4srag/zh-cn_image_0000002835547087.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A5139446CF5EC1562261629BAE6379BD9ECD44BC994D4655FD2AEC8A8A2CC97 "单击放大")
+**图13** 效果图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/ttb3PYDXSYKfubbdaY-6Qg/zh-cn_image_0000002838585763.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0AE2157D8681E9461CC0193073D2FA0A0966D28ABF3940C1CFBC3FB806060B7)
 
 ### 开发步骤
 
@@ -852,7 +875,7 @@ FrameNode创建WaterFlow目前暂不支持设置[footer和footerContent](../harm
 
 1. 设置SectionOptions信息。
 
-   ```screen
+   ```typescript
    @State sections: WaterFlowSections = new WaterFlowSections();
 
    oneColumnSection: SectionOptions = {
@@ -884,7 +907,7 @@ FrameNode创建WaterFlow目前暂不支持设置[footer和footerContent](../harm
    ```
 2. 初始化时为section绑定SectionOptions，并且绑定到WaterFlow上。
 
-   ```screen
+   ```typescript
    initView(): void {
      let sectionOptions: SectionOptions[] = [];
      let count = 0;
@@ -907,8 +930,8 @@ FrameNode创建WaterFlow目前暂不支持设置[footer和footerContent](../harm
    ```
 3. 在预留位置中添加吸顶组件，同时渲染FlowItem排除吸顶组件的索引。
 
-   ```screen
-     this.waterFlowView.setViewStyle({ scroller: this.scroller, sections: this.sections })
+   ```typescript
+   this.waterFlowView.setViewStyle({ scroller: this.scroller, sections: this.sections })
        // ...
        .onWillScroll((offset: number) => {
          // Dynamically get the offset position of a waterfall flow
@@ -930,8 +953,7 @@ FrameNode创建WaterFlow目前暂不支持设置[footer和footerContent](../harm
        .hitTestBehavior(HitTestMode.Transparent)
        // Set the sticky component's offset.
        .position({ x: 0, y: this.scrollOffset >= 220 ? 0 : 220 - this.scrollOffset });
-     }
-     .backgroundColor($r('app.color.home_background_color'));
+     };
    }
    ```
 
@@ -939,7 +961,7 @@ FrameNode创建WaterFlow目前暂不支持设置[footer和footerContent](../harm
 
 通过动态调整瀑布流的列数，应用能够实现在列表模式与瀑布流模式间的切换，或适应屏幕宽度的变化。WaterFlow视图是继承FrameNode，需要使用节点的[attribute](../harmonyos-references/js-apis-arkui-framenode.md#typedframenode12)属性修改WaterFlow的属性，具体代码参考如下：
 
-```screen
+```typescript
 aboutToAppear(): void {
   let orientation = window.Orientation.AUTO_ROTATION;
   this.windowClass.setPreferredOrientation(orientation, (err: BusinessError) => {
@@ -984,9 +1006,9 @@ initView(): void {
 
 ### 边缘渐隐效果
 
-通过[fadingEdge](../harmonyos-references/ts-container-scrollable-common.md#fadingedge14)实现了WaterFlow组件开启边缘渐隐效果，并通过fadingEdgeLength参数设置边缘渐隐长度。效果参考：[示例5（设置边缘渐隐效果）](../harmonyos-references/ts-container-waterflow.md#示例5设置边缘渐隐效果)。
+通过[fadingEdge](../harmonyos-references/ts-container-scrollable-common.md#fadingedge14)实现了WaterFlow组件开启边缘渐隐效果，并通过fadingEdgeLength参数设置边缘渐隐长度。效果参考：[示例5设置边缘渐隐效果](../harmonyos-references/ts-container-waterflow.md#示例5设置边缘渐隐效果)。
 
-```screen
+```typescript
 this.waterFlowView.setViewStyle({ scroller: this.scroller })
   .height(CommonConstants.FULL_HEIGHT)
   .columnsTemplate(CommonConstants.WATER_FLOW_COLUMNS_TEMPLATE)
@@ -1005,7 +1027,7 @@ this.waterFlowView.setViewStyle({ scroller: this.scroller })
 
 在组件删除时添加动画效果[animateTo](../harmonyos-references/arkts-apis-uicontext-uicontext.md#animateto)即可实现删除过渡效果。
 
-```screen
+```typescript
 this.context.eventHub.on(CommonConstants.EVENT_REMOVE_ITEM, (blogItem: BlogData) => {
 
   let foundIndex =

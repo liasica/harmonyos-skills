@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-ads-segm
 title: 使用SegmentMap查询维护区间信息
 breadcrumb: 指南 > 系统 > 基础功能 > FAST Kit（算法加速服务） > 高阶数据结构 > 使用SegmentMap查询维护区间信息
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:35+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:aaf36614342468e410d218dfcef9326a7e87717c79c3059d68dd99cad85f7696
+scraped_at: 2026-12-19T07:27:55+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:da279d2116b67f1bd0e67bd72f4bb2904aa189b7adca9dd2022d7e54200586fe
 ---
 
 FAST Kit提供Segment Map用于查询维护区间信息，实现数据序列区间段的快速更新和快速查询。线段表（Segment Map）是一种用于高效处理区间段信息的数据结构，适用于需要频繁对数据序列的某个区间段进行统计或修改的场景。其典型操作包括单点修改、区间修改、区间查询等。
 
-线段表有多种实现方式，其中最常见的是使用二分树的方案，也被称为线段树（Segment Tree）。与直接遍历区间相比，线段表能将许多区间操作的时间复杂度从 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Hrow-1xAQPyp2Wre4dwd8A/zh-cn_image_0000002806145782.png?HW-CC-KV=V1&HW-CC-Date=20261215T145735Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC7BD0B1CF65A069D92E8CE86F885E1C800E79E6365F61D02FFC601C1D3D66E8) 优化至![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/VnJ776wwQm6DVXcQxYXO6A/zh-cn_image_0000002834385539.png?HW-CC-KV=V1&HW-CC-Date=20261215T145735Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A2B32361401F292A58DFD025EF8D2FFC7FA7C706B551F8CF900DF11C867F336)，在处理大规模数据时优势显著，为构建高性能、响应迅速的应用程序提供数据结构基础。
+线段表有多种实现方式，其中最常见的是使用二分树的方案，也被称为线段树（Segment Tree）。与直接遍历区间相比，线段表能将许多区间操作的时间复杂度从 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/GLB09FBqTRe2HoPkVmpoQA/zh-cn_image_0000002838484253.png?HW-CC-KV=V1&HW-CC-Date=20261218T232754Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0D09107AD50670A77A89943DD7AF1149B6CB8B055E68771875045ACF631B556) 优化至![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/T8oC1oAuTgq-H3m8SDNU2A/zh-cn_image_0000002810364326.png?HW-CC-KV=V1&HW-CC-Date=20261218T232754Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EE64DF96A969FABF2A7BA18A5C1DDD33F861D697227056DC78E70B325B3F26F)，在处理大规模数据时优势显著，为构建高性能、响应迅速的应用程序提供数据结构基础。
 
 ## 接口说明
 
@@ -23,7 +23,7 @@ FAST Kit提供Segment Map用于查询维护区间信息，实现数据序列区�
 | FAST\_EXPORT [FAST\_ErrorCode](../harmonyos-references/fast-kit-fast.md#fast_errorcode-1) [HMS\_FAST\_SegmentMap\_SetQueryType](../harmonyos-references/fast-kit-fast.md#hms_fast_segmentmap_setquerytype) ([FAST\_SegmentMapConfig](../harmonyos-references/fast-kit-fast.md#fast_segmentmapconfig) \*config, [FAST\_SegmentMapQueryType](../harmonyos-references/fast-kit-fast.md#fast_segmentmapquerytype-1) type) | 设置线段表不透明配置中的查询类型。 |
 | FAST\_EXPORT [FAST\_ErrorCode](../harmonyos-references/fast-kit-fast.md#fast_errorcode-1) [HMS\_FAST\_SegmentMap\_SetUpdateType](../harmonyos-references/fast-kit-fast.md#hms_fast_segmentmap_setupdatetype) ([FAST\_SegmentMapConfig](../harmonyos-references/fast-kit-fast.md#fast_segmentmapconfig) \*config, [FAST\_SegmentMapUpdateType](../harmonyos-references/fast-kit-fast.md#fast_segmentmapupdatetype-1) type) | 设置线段表不透明配置中的更新类型。 |
 | FAST\_EXPORT [FAST\_ErrorCode](../harmonyos-references/fast-kit-fast.md#fast_errorcode-1) [HMS\_FAST\_SegmentMap\_Create](../harmonyos-references/fast-kit-fast.md#hms_fast_segmentmap_create) ([FAST\_SegmentMapHandle](../harmonyos-references/fast-kit-fast.md#fast_segmentmaphandle) \*handle, size\_t size, const int32\_t \*array, [FAST\_SegmentMapConfig](../harmonyos-references/fast-kit-fast.md#fast_segmentmapconfig) \*config) | 创建线段表。 |
-| FAST\_EXPORT void [HMS\_FAST\_SegmentMap\_Destroy](../harmonyos-references/fast-kit-fast.md#hms_fast_segmentmap_destroy) ([FAST\_SegmentMapHandle](../harmonyos-references/fast-kit-fast.md#fast_segmentmaphandle) handle) | 销毁线段表实例，释放内存，再次调用为未定义行为。 |
+| FAST\_EXPORT void [HMS\_FAST\_SegmentMap\_Destroy](../harmonyos-references/fast-kit-fast.md#hms_fast_segmentmap_destroy) ([FAST\_SegmentMapHandle](../harmonyos-references/fast-kit-fast.md#fast_segmentmaphandle) handle) | 销毁线段表实例。 |
 | FAST\_EXPORT [FAST\_ErrorCode](../harmonyos-references/fast-kit-fast.md#fast_errorcode-1) [HMS\_FAST\_SegmentMap\_Update](../harmonyos-references/fast-kit-fast.md#hms_fast_segmentmap_update) ([FAST\_SegmentMapHandle](../harmonyos-references/fast-kit-fast.md#fast_segmentmaphandle) handle, size\_t left, size\_t right, int32\_t value) | 更新线段表的区间，根据配置按照赋值、加法、减法等操作更新。 |
 | FAST\_EXPORT [FAST\_ErrorCode](../harmonyos-references/fast-kit-fast.md#fast_errorcode-1) [HMS\_FAST\_SegmentMap\_Query](../harmonyos-references/fast-kit-fast.md#hms_fast_segmentmap_query) ([FAST\_SegmentMapHandle](../harmonyos-references/fast-kit-fast.md#fast_segmentmaphandle) handle, size\_t left, size\_t right, int32\_t \*result) | 查询线段表的区间，根据配置返回最大值、最小值、求和等数据。 |
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesec
 title: DeviceVerify（应用设备状态检测）
 breadcrumb: API参考 > 系统 > 安全 > Device Security Kit（设备安全服务） > ArkTS API > DeviceVerify（应用设备状态检测）
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:44+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:604c3168a51fd5b62a0693af55dc44c002fa27738b53f75f85a5f217c9766f19
+scraped_at: 2026-12-19T07:32:10+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c33c1d86f1030f87a67884c5bc7a08630ed79ff3e11e31753594c5be7e9359b6
 ---
 
 本模块提供应用设备状态检测能力，对应用在某台设备上的使用状态进行管理和检测，用于判断应用是否在该设备上首次安装，或在该设备上用户是否已获取了优惠券等的状态检测，以支撑业务进行新用户营销活动。
@@ -48,7 +48,7 @@ getDeviceToken(): Promise<string>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](errorcode-devicesecurity-deviceverify.md#section201-权限校验失败) | has no permission. |
+| [201](errorcode-devicesecurity-deviceverify.md#section201-权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [1003300005](errorcode-devicesecurity-deviceverify.md#section1003300005-内部异常) | internal error. Possible causes: 1. IPC communication failed;  2. Memory operation error; 3. Access device certificate failed. |
 | [1003300006](errorcode-devicesecurity-deviceverify.md#section1003300006-访问云端服务器异常) | access cloud server fail. |
 

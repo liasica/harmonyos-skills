@@ -3,18 +3,18 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-video-adap
 title: Web页面视频适配
 breadcrumb: 最佳实践 > 应用框架 > ArkWeb > Web页面视频适配
 category: best-practices
-scraped_at: 2026-12-16T17:15:16+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:91e1166d80f52a44ab315a591b0e795bd8fe9a73ef3d85a5db9f5df94f6648b2
+scraped_at: 2026-12-19T07:35:25+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:32fb65861729c863c23d8559967287133a29fec8fd8b4f1fdf66553a7b6f44fc
 ---
 
 ## 概述
 
 在Web页面中，通常会包含一些像图片、视频一类的媒体资源，在使用Web组件加载这一类页面时，就会遇到视频播放适配的问题，本文汇总了以下常见的Web页面内视频适配场景：
 
-* [全屏播放视频](bpta-video-adaptation-based-web.md#section6164167185112)：默认情况下视频点击全屏播放后，会以竖屏的形式进行播放，导致视频画面较小影响用户体验，通过适配全屏播放视频，可以让用户拥有更好的视频观看体验。
-* [长按复制视频链接](bpta-video-adaptation-based-web.md#section17915201314510)：Web页面内视频无法通过有效的方式快速地在用户间分享，限制了内容的分享传播，通过适配长按复制视频链接，可以让用户快速精确地获得视频地址，更好地促进应用内容传播。
-* [长按下载视频](bpta-video-adaptation-based-web.md#section101341622115114)：H5提供的video标签默认带有保存功能，但是在使用Web组件加载时，下载按钮实际不可用，不便于用户保存感兴趣的视频内容，通过适配长按下载视频，可以让Web页面内的视频便捷地保存到本地设备。
+* [全屏播放视频](bpta-video-adaptation-based-web.md#全屏播放视频)：默认情况下视频点击全屏播放后，会以竖屏的形式进行播放，导致视频画面较小，影响用户体验，通过适配全屏播放视频，可以让用户拥有更好的视频观看体验。
+* [长按复制视频链接](bpta-video-adaptation-based-web.md#长按复制视频链接)：Web页面内视频无法通过有效的方式快速地在用户间分享，限制了内容的分享传播，通过适配长按复制视频链接，可以让用户快速精确地获得视频地址，更好地促进应用内容传播。
+* [长按下载视频](bpta-video-adaptation-based-web.md#长按下载视频)：H5提供的video标签默认带有保存功能，但是在使用Web组件加载时，下载按钮实际不可用，不便于用户保存感兴趣的视频内容，通过适配长按下载视频，可以让Web页面内的视频便捷地保存到本地设备。
 
 ## 全屏播放视频
 
@@ -24,16 +24,17 @@ content_hash: sha256:91e1166d80f52a44ab315a591b0e795bd8fe9a73ef3d85a5db9f5df94f6
 
 **图1** 默认情况下进入视频全屏播放效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/gxtoM-EDTLi9atQUAED1PQ/zh-cn_image_0000002806947730.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC001A481D9AA20A809C2350C7501723D750F9C76F40BF4F99929CCBBFFBC5DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/jzOdP9zBQeys47Nv-UF_9w/zh-cn_image_0000002810445376.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=081AB3D6A099E30178833D0B2FA43367B8555980903A329F06DEDB3476D4A2DB)
 
 ### 实现原理
 
-**图2** Web页面适配全屏播放视频流程图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/UAWFeUt7TkyKG-dqh4aJ2w/zh-cn_image_0000002835387397.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1E5B189995DC771E04886A80A524ED1F8B1CBD1F65554091DC47B5830D430E4 "单击放大")
+**图2** Web页面适配全屏播放视频流程图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/418xpXEFQYanpUqHT9DN9g/zh-cn_image_0000002838605273.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=030B36BB1B73FC9FC1F137747F0BFC070F5CC4D64506CE3FD0718D0B9AB63884)
 
 全屏播放视频首先需要Web页面做沉浸式展示，才能保证在进入全屏显示后，视频能够在非安全区展示。具体实现可以参考[开发应用沉浸式效果](../harmonyos-guides/arkts-develop-apply-immersive-effects.md)。
 
-为解决点击全屏后视频竖屏显示的问题，需要在Web页面进入全屏的事件回调[onFullScreenEnter()](../harmonyos-references/arkts-basic-components-web-events.md#onfullscreenenter9)中，通过手动[setPreferredOrientation()](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9)接口将屏幕设置为横屏显示。
+为解决点击全屏后视频竖屏显示的问题，需要在Web页面进入全屏的事件回调[onFullScreenEnter()](../harmonyos-references/arkts-basic-components-web-events.md#onfullscreenenter9)中，通过手动调用[setPreferredOrientation()](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9)接口将屏幕设置为横屏显示。
 
 为保证退出全屏后，页面继续保持正常的竖屏显示，需要在Web页面退出全屏的事件回调[onFullScreenExit()](../harmonyos-references/arkts-basic-components-web-events.md#onfullscreenexit9)中，手动通过[setPreferredOrientation()](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9)接口将屏幕设置为竖屏显示。
 
@@ -42,8 +43,9 @@ content_hash: sha256:91e1166d80f52a44ab315a591b0e795bd8fe9a73ef3d85a5db9f5df94f6
 * 若为入口页面，则可在[onBackPress()](../harmonyos-references/ts-custom-component-lifecycle.md#onbackpress)页面生命周期函数中，通过调用[exitFullScreen()](../harmonyos-references/arkts-apis-webview-nativemediaplayerbridge.md#exitfullscreen12)退出全屏。
 * 若为使用Navigation加载的页面，则可在NavDestination的[onBackPressed()](../harmonyos-references/ts-basic-components-navdestination.md#onbackpressed10)回调中，同样通过调用[exitFullScreen()](../harmonyos-references/arkts-apis-webview-nativemediaplayerbridge.md#exitfullscreen12)退出全屏。
 
-**图3** Web页面适配全屏播放效果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/JqF4uHnUTRioQu5C3UidzQ/zh-cn_image_0000002835387393.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=463D4C4B922BA8B695FA550B5E64134608E73B2D790C167538B06A0607242795)
+**图3** Web页面适配全屏播放效果
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/1UEDDkZ1R8eSXYmSgACZdg/zh-cn_image_0000002838725279.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=90D94212945C15BAC282E98C8F583D53CD2F7F2086E5E1F3A9785978E7E57BA0)
 
 ### 实现步骤
 
@@ -51,7 +53,7 @@ content_hash: sha256:91e1166d80f52a44ab315a591b0e795bd8fe9a73ef3d85a5db9f5df94f6
 
 1. Web页面实现时需要注意进行非安全区内容避让，Web组件在加载Web页面时通过[expandSafeArea()](../harmonyos-references/ts-universal-attributes-expand-safe-area.md#expandsafearea)扩展其安全区域，从而让视频沉浸式显示。
 
-   ```screen
+   ```typescript
    Web({
      src: $rawfile(/zh/.test(this.language) ? 'index_cn.html' : 'index_en.html'),
      controller: this.webController
@@ -61,7 +63,7 @@ content_hash: sha256:91e1166d80f52a44ab315a591b0e795bd8fe9a73ef3d85a5db9f5df94f6
    ```
 2. 自定义改变设备横竖屏状态函数，此处定义了changeOrientation()函数，在函数内通过[setPreferredOrientation()](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9)接口改变屏幕方向。
 
-   ```screen
+   ```typescript
    @Entry
    @Component
    struct Index {
@@ -96,11 +98,12 @@ content_hash: sha256:91e1166d80f52a44ab315a591b0e795bd8fe9a73ef3d85a5db9f5df94f6
 
      build() {
        // ...
+     }
    }
    ```
-3. 设置Web组件的[onFullScreenEnter()](../harmonyos-references/arkts-basic-components-web-events.md#onfullscreenenter9)方法，在方法内通过刚刚定义的changeOrientation()方法改变设备的横竖屏状态，将屏幕方向设置为[@ohos.window（窗口）](../doccenter-references/api/js-apis-window.md)中[Orientation](../harmonyos-references-V5/js-apis-window-V5.md#orientation9)的LANDSCAPE属性。此时需要存储event中的[handler](../harmonyos-references/arkts-basic-components-web-i.md#fullscreenenterevent12)，该函数句柄中存储了退出全屏的方法[exitFullScreen()](../harmonyos-references/arkts-basic-components-web-fullscreenexithandler.md#exitfullscreen9)。
+3. 设置Web组件的[onFullScreenEnter()](../harmonyos-references/arkts-basic-components-web-events.md#onfullscreenenter9)方法，在方法内通过刚刚定义的changeOrientation()方法改变设备的横竖屏状态，将屏幕方向设置为[@ohos.window (窗口)](../doccenter-references/api/js-apis-window.md)中[Orientation](../doccenter-references/api/arkts-apis-window-e.md#orientation9)的LANDSCAPE属性。此时需要存储event中的[handler](../harmonyos-references/arkts-basic-components-web-i.md#fullscreenenterevent12)，该函数句柄中存储了退出全屏的方法[exitFullScreen()](../harmonyos-references/arkts-basic-components-web-fullscreenexithandler.md#exitfullscreen9)。
 
-   ```screen
+   ```typescript
    @Entry
    @Component
    struct Index {
@@ -130,9 +133,9 @@ content_hash: sha256:91e1166d80f52a44ab315a591b0e795bd8fe9a73ef3d85a5db9f5df94f6
 
 **退出全屏播放**
 
-1. 设置Web组件的[onFullScreenExit()](../harmonyos-references/arkts-basic-components-web-events.md#onfullscreenexit9)回调，在回调内通过changeOrientation()方法改变设备的横竖屏状态，将屏幕方向设置为[@ohos.window（窗口）](../doccenter-references/api/js-apis-window.md)中[Orientation](../harmonyos-references-V5/js-apis-window-V5.md#orientation9)的PORTRAIT属性。
+1. 设置Web组件的[onFullScreenExit()](../harmonyos-references/arkts-basic-components-web-events.md#onfullscreenexit9)回调，在回调内通过changeOrientation()方法改变设备的横竖屏状态，将屏幕方向设置为[@ohos.window (窗口)](../doccenter-references/api/js-apis-window.md)中[Orientation](../doccenter-references/api/arkts-apis-window-e.md#orientation9)的PORTRAIT属性。
 
-   ```screen
+   ```typescript
    Web({
      src: $rawfile(/zh/.test(this.language) ? 'index_cn.html' : 'index_en.html'),
      controller: this.webController
@@ -145,7 +148,7 @@ content_hash: sha256:91e1166d80f52a44ab315a591b0e795bd8fe9a73ef3d85a5db9f5df94f6
    ```
 2. 处理手势返回，以下以首页返回为例，需要在[onBackPress()](../harmonyos-references/ts-custom-component-lifecycle.md#onbackpress)页面生命周期函数中，判断当前是否处于全屏显示状态，若处于全屏显示，则调用之前存储的handler中的[exitFullScreen()](../harmonyos-references/arkts-basic-components-web-fullscreenexithandler.md#exitfullscreen9)退出全屏。
 
-   ```screen
+   ```typescript
    onBackPress(): boolean | void {
      if (this.isFullScreen && this.handler) {
        this.handler.exitFullScreen();
@@ -161,21 +164,22 @@ content_hash: sha256:91e1166d80f52a44ab315a591b0e795bd8fe9a73ef3d85a5db9f5df94f6
 
 长按复制视频链接经常被应用于社交分享的场景，用户在应用内看到感兴趣的视频内容希望分享给周边的人，通过长按希望分享的视频选中“复制视频链接地址”选项，可以帮助用户快捷准确地获取到视频的链接地址。
 
-**图4** 长按复制视频链接地址效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/deyqHvr8TdOFBng0Oh6nTA/zh-cn_image_0000002807107644.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=733ABCCCA13432110A8966AA8E68B734B92DEBA0E3C36C4E851C0E88203998D8)
+**图4** 长按复制视频链接地址效果图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/D6qW1oYSTfiLB4Z1961vKg/zh-cn_image_0000002810605356.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A1AFBD787327F5B7A52D5F18351610DBE1C2ABF3608AFE161E35BD4A83DD910)
 
 ### 实现原理
 
 长按复制视频链接功能在实现上有以下两个关键部分。
 
 * 长按菜单功能主要依靠[bindPopup()](../harmonyos-references/ts-universal-attributes-popup.md#bindpopup)实现，该方法能为组件绑定Popup弹窗，并通过布尔类型的状态变量控制弹窗的打开关闭，开发者可以通过设置[CustomPopupOptions](../harmonyos-references/ts-universal-attributes-popup.md#custompopupoptions8类型说明)定制弹窗内容与样式。
-* 复制视频链接功能主要依靠[onContextMenuShow()](../harmonyos-references/arkts-basic-components-web-events.md#oncontextmenushow9)回调，该回调会在长按特定页面元素（图片、视频、链接等）时被调用，其事件参数中会携带长按元素的相关属性，对于视频而言，可通过事件参数的[getSourceUrl()](../harmonyos-references/arkts-basic-components-web-webcontextmenuparam.md#getsourceurl9)方法获取到视频地址，并通过改变弹窗控制的状态变量来打开弹窗。在点击“复制视频链接地址”时将该链接地址通过[setData()](../harmonyos-references/js-apis-pasteboard.md#setdata9)方法写入系统剪贴板。
+* 复制视频链接功能主要依靠[onContextMenuShow()](../harmonyos-references/arkts-basic-components-web-events.md#oncontextmenushow9)回调，该回调会在长按特定页面元素（图片、视频、链接等）时被调用，其事件参数中会携带长按元素的相关属性，对于视频而言，可通过event的[getSourceUrl()](../harmonyos-references/arkts-basic-components-web-webcontextmenuparam.md#getsourceurl9)方法获取到视频地址，并通过改变弹窗控制的状态变量来打开弹窗。在点击“复制视频链接地址”时将该链接地址通过[setData()](../harmonyos-references/js-apis-pasteboard.md#setdata9)方法写入系统剪贴板。
 
 ### 开发步骤
 
 1. 定义弹窗内容组件，此处使用[Menu](../harmonyos-references/ts-basic-components-menu.md)作为弹窗内容，通过循环渲染menus菜单数据生成对应的菜单列表。
 
-   ```screen
+   ```typescript
    //src/main/ets/view/CustomPopupMenu.ets
 
    /**
@@ -218,7 +222,7 @@ content_hash: sha256:91e1166d80f52a44ab315a591b0e795bd8fe9a73ef3d85a5db9f5df94f6
    ```
 2. 定义isShow作为弹窗显示控制的状态变量，并为Web组件绑定Popup弹窗。
 
-   ```screen
+   ```typescript
    @Entry
    @Component
    struct Index {
@@ -259,9 +263,9 @@ content_hash: sha256:91e1166d80f52a44ab315a591b0e795bd8fe9a73ef3d85a5db9f5df94f6
      }
    }
    ```
-3. 使用Web组件的[onContextMenuShow()](../harmonyos-references/arkts-basic-components-web-events.md#oncontextmenushow9)事件，当触发自定义弹窗时，通过事件参数的[getSourceUrl()](../harmonyos-references/arkts-basic-components-web-webcontextmenuparam.md#getsourceurl9)方法获取到Web视频链接地址。
+3. 使用Web组件的[onContextMenuShow()](../harmonyos-references/arkts-basic-components-web-events.md#oncontextmenushow9)事件，当触发自定义弹窗时，通过事件参数的[getSourceUrl()](../harmonyos-references/arkts-basic-components-web-webcontextmenuparam.md#getsourceurl9)获取到Web视频链接地址。
 
-   ```screen
+   ```typescript
    @Entry
    @Component
    struct Index {
@@ -292,7 +296,7 @@ content_hash: sha256:91e1166d80f52a44ab315a591b0e795bd8fe9a73ef3d85a5db9f5df94f6
    ```
 4. 将获取的链接地址通过[setData()](../harmonyos-references/js-apis-pasteboard.md#setdata9)方法写入到系统剪贴板，即可完成视频地址的复制。
 
-   ```screen
+   ```typescript
    /**
     * Copies a URI to the system clipboard.
     *
@@ -326,12 +330,13 @@ content_hash: sha256:91e1166d80f52a44ab315a591b0e795bd8fe9a73ef3d85a5db9f5df94f6
 
 ### 实现原理
 
-**图5** 长按下载视频整体适配流程图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/OPmQkMUcQhGMyhWFss9HyA/zh-cn_image_0000002806947732.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F9D06D4A5137CA791BDF32FA52002D6D07914DB4EFD0181E56ADB1347C85B45 "单击放大")
+**图5** 长按下载视频整体适配流程图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/Yn8jOtR5QHqtkGP2VFgIrg/zh-cn_image_0000002810445378.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=54F0CB57B7B4929B36490112B5823BE24DFA9EFCB14D34144257389686FD5D3C)
 
 长按视频区域后，可通过在[onContextMenuShow()](../harmonyos-references/arkts-basic-components-web-events.md#oncontextmenushow9)接口中事件参数的[getSourceUrl()](../harmonyos-references/arkts-basic-components-web-webcontextmenuparam.md#getsourceurl9)方法获取到视频链接地址。
 
-开发者可参考[使用Web组件的下载能力](../harmonyos-guides/web-download.md)，通过绑定WebDownloadDelegate委托类（参考[Class (WebDownloadDelegate)](../doccenter-references/api/arkts-apis-webview-webdownloaddelegate.md)）进行下载控制与状态感知，该类会通过以下四个回调注册方法通知下载状态。
+开发者可参考[使用Web组件的下载能力](../harmonyos-guides/web-download.md)，通过绑定WebDownloadDelegate委托类（参考[Class (WebDownloadDelegate)](../harmonyos-references/arkts-apis-webview-webdownloaddelegate.md)）进行下载控制与状态感知，该类会通过以下四个回调注册方法通知下载状态。
 
 * [onBeforeDownload()](../harmonyos-references/arkts-apis-webview-webdownloaddelegate.md#onbeforedownload11)：下载开始前的回调注册方法，方法内通常用于做下载前的校验，同时在该方法内还需要通过WebDownloadItem.start('xxx')方式指定下载路径。
 * [onDownloadUpdated()](../harmonyos-references/arkts-apis-webview-webdownloaddelegate.md#ondownloadupdated11)：下载过程中的回调注册方法，方法内通常用于维护下载过程中的状态变量，例如下载进度、下载速度等信息，并将这些信息可视化地呈现给用户。
@@ -340,14 +345,15 @@ content_hash: sha256:91e1166d80f52a44ab315a591b0e795bd8fe9a73ef3d85a5db9f5df94f6
 
 通过Web组件关联的WebviewController调用[startDownload()](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#startdownload11)并传入视频链接地址触发下载。
 
-**图6** 长按下载视频效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/7IOhAqE6Tvm-_zpd161KSw/zh-cn_image_0000002807107650.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1219106793C3CC34A1E1F01E3A5CDC43469EDA50FD0ECCA103CE10A05F39F59)
+**图6** 长按下载视频效果图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/UDTlnENqR1K-l4h7dhc3LA/zh-cn_image_0000002838605275.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FD28E09B2A1FCBB01D691EC559E7AC49CA0DE89AAD4FF82984ABD62E8D5A582)
 
 ### 开发步骤
 
 1. 通过Web组件的[onContextMenuShow()](../harmonyos-references/arkts-basic-components-web-events.md#oncontextmenushow9)事件，在事件参数event中通过[getSourceUrl()](../harmonyos-references/arkts-basic-components-web-webcontextmenuparam.md#getsourceurl9)方法获取到视频链接地址。
 
-   ```screen
+   ```typescript
    @Entry
    @Component
    struct Index {
@@ -378,7 +384,7 @@ content_hash: sha256:91e1166d80f52a44ab315a591b0e795bd8fe9a73ef3d85a5db9f5df94f6
    ```
 2. 通过[setDownloadDelegate()](../harmonyos-references/arkts-apis-webview-webdownloadmanager.md#setdownloaddelegate11)为Web组件关联的控制器WebviewController绑定下载委托类WebDownloadDelegate。
 
-   ```screen
+   ```typescript
    export class WebDownloadManager extends AbstractWebDownloadManager
    implements ControllerManager {
      // ...
@@ -390,6 +396,7 @@ content_hash: sha256:91e1166d80f52a44ab315a591b0e795bd8fe9a73ef3d85a5db9f5df94f6
        return new Promise((resolve, reject) => {
          const controller = this.getController(controllerName);
          // ...
+         try {
            // Associate the download delegate with the webview controller.
            controller?.setDownloadDelegate(this.delegate);
            // ...
@@ -404,66 +411,91 @@ content_hash: sha256:91e1166d80f52a44ab315a591b0e795bd8fe9a73ef3d85a5db9f5df94f6
    }
    ```
 3. 为WebDownloadDelegate下载委托类设置相关事件回调。
-   1. 下载开始前需要指定文件的存储路径，开发者可通过UIAbilityContent上的filesDir传入[应用沙箱目录](../harmonyos-guides/app-sandbox-directory.md)作为下载地址，通过WebDownloadItem的[start()](../harmonyos-references/arkts-apis-webview-webdownloaditem.md#start11)方法传入下载路径即可完成配置。
 
-      ```screen
-      this.delegate.onBeforeDownload((webDownloadItem: webview.WebDownloadItem) => {
-        this.currentTask = webDownloadItem;
-        this.sourcePath = path + '/' + webDownloadItem.getSuggestedFileName();
-        this.currentTask.start(this.sourcePath);
-        // Specify the download path before downloading.
-        this.taskStatus = webDownloadItem.getState();
-      })
-      ```
-   2. 任务下载过程中，开发者可按需维护下载相关信息，例如此处维护了下载的进度downloadProgress与下载速度downloadSpeed提供给UI组件进行展示，下载进度通过webDownloadItem调用[getPercentComplete()](../harmonyos-references/arkts-apis-webview-webdownloaditem.md#getpercentcomplete11)方法获取，下载速度通过webDownloadItem调用[getCurrentSpeed()](../harmonyos-references/arkts-apis-webview-webdownloaditem.md#getcurrentspeed11)方法获取。
-
-      ```screen
-      this.delegate.onDownloadUpdated((webDownloadItem: webview.WebDownloadItem) => {
-        this.currentTask = webDownloadItem;
-        // maintain download progress.
-        this.downloadProgress = webDownloadItem.getPercentComplete();
-        this.downloadSpeed = webDownloadItem.getCurrentSpeed();
-        this.taskStatus = webDownloadItem.getState();
-      })
-      ```
-   3. 当任务下载成功后，开发者可以向用户提示下载完成，并按需执行后续的业务逻辑。例如将视频分享给其他软件或保存到其他位置，此处以用户提示下载完成为例。
-
-      ```screen
-      this.delegate.onDownloadFinish((webDownloadItem: webview.WebDownloadItem) => {
-        this.taskStatus = webDownloadItem.getState();
-        resolve(this.sourcePath);
-      })
-      ```
-   4. WebDownloadDelegate也提供了下载失败的事件回调，并提供了序列化下载任务的方法，开发者可以使用[serialize()](../harmonyos-references/arkts-apis-webview-webdownloaditem.md#serialize11)方法将下载失败的任务进行序列化，便于之后恢复下载。
-
-      ```screen
-      this.delegate.onDownloadFailed((webDownloadItem: webview.WebDownloadItem) => {
-        // Serialize the download data when the download fails to resume the download.
-        this.failedData = webDownloadItem.serialize();
-        this.taskStatus = webDownloadItem.getState();
-        reject(new Error('download failed'));
-      })
-      ```
-   5. 在合适的时机首先通过webview.WebDownloadManager上的[setDownloadDelegate()](../harmonyos-references/arkts-apis-webview-webdownloadmanager.md#setdownloaddelegate11)方法重新绑定下载委托类，再通过[deserialize()](../harmonyos-references/arkts-apis-webview-webdownloaditem.md#deserialize11)将失败数据反序列化，最后通过[resumeDownload()](../harmonyos-references/arkts-apis-webview-webdownloadmanager.md#resumedownload11)方法恢复下载任务，被恢复任务会自动开始下载。
-
-      ```screen
-      // Provides an external interface for resuming downloads.
-      public resume() {
-        try {
-          const state = this.currentTask.getState();
-          if (state === webview.WebDownloadState.CANCELED) {
-            webview.WebDownloadManager.setDownloadDelegate(this.delegate);
-            webview.WebDownloadManager.resumeDownload(webview.WebDownloadItem.deserialize(this.failedData));
-          }
-        } catch (error) {
-          hilog.error(0x0000, 'testTag', 'Execution failed, code = %{public}d, message = %{public}s',
-            error.code, error.message);
-        }
-      }
-      ```
-4. 通过WebviewController提供的[startDownload()](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#startdownload11)方法并传入获取到的视频链接来启动下载。
+   a. 下载开始前需要指定文件的存储路径，开发者可通过UIAbilityContext上的filesDir传入[应用沙箱目录](../harmonyos-guides/app-sandbox-directory.md)作为下载地址，通过WebDownloadItem的[start()](../harmonyos-references/arkts-apis-webview-webdownloaditem.md#start11)方法传入下载路径即可完成配置。
 
    ```screen
+   <!-- @[gate](https://gitcode.com/HarmonyOS_Samples/VideoProcessBaseWeb/blob/master/entry/src/main/ets/utils/WebDownloadManager.ets) --> 
+
+   ``` TypeScript
+   this.delegate.onBeforeDownload((webDownloadItem: webview.WebDownloadItem) => {
+     this.currentTask = webDownloadItem;
+     this.sourcePath = path + '/' + webDownloadItem.getSuggestedFileName();
+     this.currentTask.start(this.sourcePath);
+     // Specify the download path before downloading.
+     this.taskStatus = webDownloadItem.getState();
+   })
+   ```
+   ```
+
+   b. 任务下载过程中，开发者可按需维护下载相关信息，例如此处维护了下载的进度downloadProgress与下载速度downloadSpeed提供给UI组件进行展示，下载进度通过webDownloadItem调用[getPercentComplete()](../harmonyos-references/arkts-apis-webview-webdownloaditem.md#getpercentcomplete11)方法获取，下载速度通过webDownloadItem调用[getCurrentSpeed()](../harmonyos-references/arkts-apis-webview-webdownloaditem.md#getcurrentspeed11)方法获取。
+
+   ```screen
+   <!-- @[update](https://gitcode.com/HarmonyOS_Samples/VideoProcessBaseWeb/blob/master/entry/src/main/ets/utils/WebDownloadManager.ets) --> 
+
+   ``` TypeScript
+   this.delegate.onDownloadUpdated((webDownloadItem: webview.WebDownloadItem) => {
+     this.currentTask = webDownloadItem;
+     // maintain download progress.
+     this.downloadProgress = webDownloadItem.getPercentComplete();
+     this.downloadSpeed = webDownloadItem.getCurrentSpeed();
+     this.taskStatus = webDownloadItem.getState();
+   })
+   ```
+   ```
+
+   c. 当任务下载成功后，开发者可以向用户提示下载完成，并按需执行后续的业务逻辑。例如将视频分享给其他软件或保存到其他位置，此处以向用户提示下载完成为例。
+
+   ```screen
+   <!-- @[finish1](https://gitcode.com/HarmonyOS_Samples/VideoProcessBaseWeb/blob/master/entry/src/main/ets/utils/WebDownloadManager.ets) --> 
+
+   ``` TypeScript
+   this.delegate.onDownloadFinish((webDownloadItem: webview.WebDownloadItem) => {
+     this.taskStatus = webDownloadItem.getState();
+     resolve(this.sourcePath);
+   })
+   ```
+   ```
+
+   d. WebDownloadDelegate也提供了下载失败的事件回调，并提供了序列化下载任务的方法，开发者可以使用[serialize()](../harmonyos-references/arkts-apis-webview-webdownloaditem.md#serialize11)方法将下载失败的任务进行序列化，便于之后恢复下载。
+
+   ```screen
+   <!-- @[fail2](https://gitcode.com/HarmonyOS_Samples/VideoProcessBaseWeb/blob/master/entry/src/main/ets/utils/WebDownloadManager.ets) --> 
+
+   ``` TypeScript
+   this.delegate.onDownloadFailed((webDownloadItem: webview.WebDownloadItem) => {
+     // Serialize the download data when the download fails to resume the download.
+     this.failedData = webDownloadItem.serialize();
+     this.taskStatus = webDownloadItem.getState();
+     reject(new Error('download failed'));
+   })
+   ```
+   ```
+
+   e. 在合适的时机首先通过webview.WebDownloadManager上的[setDownloadDelegate()](../harmonyos-references/arkts-apis-webview-webdownloadmanager.md#setdownloaddelegate11)方法重新绑定下载委托类，再通过[deserialize()](../harmonyos-references/arkts-apis-webview-webdownloaditem.md#deserialize11)将失败数据反序列化，最后通过[resumeDownload()](../harmonyos-references/arkts-apis-webview-webdownloadmanager.md#resumedownload11)方法恢复下载任务，被恢复任务会自动开始下载。
+
+   ```screen
+   <!-- @[resume](https://gitcode.com/HarmonyOS_Samples/VideoProcessBaseWeb/blob/master/entry/src/main/ets/utils/WebDownloadManager.ets) --> 
+
+   ``` TypeScript
+   // Provides an external interface for resuming downloads.
+   public resume() {
+     try {
+       const state = this.currentTask.getState();
+       if (state === webview.WebDownloadState.CANCELED) {
+         webview.WebDownloadManager.setDownloadDelegate(this.delegate);
+         webview.WebDownloadManager.resumeDownload(webview.WebDownloadItem.deserialize(this.failedData));
+       }
+     } catch (error) {
+       hilog.error(0x0000, 'testTag', 'Execution failed, code = %{public}d, message = %{public}s',
+         error.code, error.message);
+     }
+   }
+   ```
+   ```
+4. 通过WebviewController提供的[startDownload()](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#startdownload11)方法并传入获取到的视频链接来启动下载。
+
+   ```typescript
    controller?.startDownload(url);
    ```
 

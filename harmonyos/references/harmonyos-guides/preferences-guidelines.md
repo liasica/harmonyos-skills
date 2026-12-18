@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/preferences-g
 title: 通过用户首选项实现数据持久化 (C/C++)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 应用数据持久化 > 通过用户首选项实现数据持久化 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:46:52+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:61b1861a546177626922fc409f5850787b9c6a5282e756bb6ab83bd35fdd096d
+scraped_at: 2026-12-19T07:27:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d2bfe72d823eb6bb477ddad9a2c90bb95d8c8010ba928dcbe6381cfc304d4e5e
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:61b1861a546177626922fc409f5850787b9c6a5282e756bb6ab83bd35fd
 
 ## 接口说明
 
-详细的接口说明请参考[Preferences接口文档](../harmonyos-references/capi-preferences.md)。
+以下是部分接口信息，详细的接口说明请参考[Preferences接口文档](../harmonyos-references/capi-preferences.md)。
 
 | 接口名称 | 描述 |
 | --- | --- |

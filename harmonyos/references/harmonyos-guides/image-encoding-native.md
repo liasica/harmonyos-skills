@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-encodin
 title: 图片编码
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(依赖JS对象)(不再推荐) > 图片编码
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:53+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:fc76b44f8d6943281e521d1b19ea32766461fc633119f0d5f95e15777eae864e
+scraped_at: 2026-12-19T07:28:16+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:8656fd81dcc25de916f44160a3e99065c1501c310c0e8ac913fa6963b88b432f
 ---
 
 **说明** 
@@ -39,9 +39,9 @@ content_hash: sha256:fc76b44f8d6943281e521d1b19ea32766461fc633119f0d5f95e15777ea
 
 如下为图片编码调用关系图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/tztlbWWCRw6DS77PYNoFUQ/zh-cn_image_0000002805986046.png?HW-CC-KV=V1&HW-CC-Date=20261215T145752Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FA81AE9B20285030685949664CA48E52C8CFB58A4C3E8CD06977882EBD4D717)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/NL8UEXZ7TEeJ1sfSk48lew/zh-cn_image_0000002838524417.png?HW-CC-KV=V1&HW-CC-Date=20261218T232816Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A7413A74AF7863F070B9DD9D854B4703FD3E894260EA2F7AAD9BBA4EEF8047C)
 
-### 在 CMake 脚本中链接动态库
+### 在CMake脚本中链接动态库
 
 ```cmake
 target_link_libraries(entry PUBLIC libace_napi.z.so)

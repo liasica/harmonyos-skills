@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-mult
 title: 多UI控件组合
 breadcrumb: 指南 > 应用框架 > Accessibility Kit（无障碍服务） > 提升应用的无障碍体验 > 提升屏幕朗读无障碍体验 > 多UI控件组合
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:50+08:00
+scraped_at: 2026-12-19T07:27:01+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:9fb7ec3c2eb4f5c2de280df0f6588d4676594ffa140e5700eb188f1fa278e58c
+content_hash: sha256:fdb69961574d5945a8a1e598990339065c8497c6621fc5b1b7284499c8508ca6
 ---
 
 ## 设计场景
 
 在一些场景中，一个功能上完整的UI对象可能是由若干个更小的UI组件组合而成的。若每一个小的UI组件都可以获焦并朗读，则会造成信息冗余和效率降低。同时由于可聚焦的组件过多过细，也会影响触摸浏览时走焦的性能体验。在这种情况下，将它们在功能或语义上聚合成一个自然组并作为一个独立可获焦的UI元素来向视障用户表达内容更加合理，且更加高效。总体原则是：对于表示同一个对象信息的多个组件，需要进行组合标注，对外只暴露一个无障碍焦点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/A4L5cZgUT9KsP0i2fp84KQ/zh-cn_image_0000002834384217.png?HW-CC-KV=V1&HW-CC-Date=20261215T145650Z&HW-CC-Expire=31536000000&HW-CC-Sign=FED7095F7435B0A292AB655194A4AC791A74881F6F125881F76D04F53711FF31)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/Y2LiVh_jRta5nzVxJ74smQ/zh-cn_image_0000002838482927.png?HW-CC-KV=V1&HW-CC-Date=20261218T232701Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DAF9F17905E63898833DBC337A75838C36FE5F430C82A19CBA9F53526B5DA45)
 
 ## 开发流程
 

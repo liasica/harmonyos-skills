@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-ads-conc
 title: 使用ConcurrentHashmap在多线程下完成键值信息的查找维护
 breadcrumb: 指南 > 系统 > 基础功能 > FAST Kit（算法加速服务） > 高阶数据结构 > 使用ConcurrentHashmap在多线程下完成键值信息的查找维护
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:56+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:f731e27c20df9883a919a83b15c8ade6941e151d9aa9db066f82a6ff54f46c6a
+scraped_at: 2026-12-19T07:27:54+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:69be715530379fef3df374dc7b79e7ed881d62bb8a5878b22828c78683790f3d
 ---
 
-FAST Kit提供的Concurrent HashMap（并发哈希表）专为高并发场景下的键值对数据管理而设计。主要用于实现多线程环境下的安全存储、快速访问与高效更新，适用于对并发吞吐量和数据一致性要求较高的增删改查操作，典型场景包括单点插入、删除、查询及并发修改等。
+FAST Kit提供的Concurrent Hashmap（并发哈希表）专为高并发场景下的键值对数据管理而设计。主要用于实现多线程环境下的安全存储、快速访问与高效更新，适用于对并发吞吐量和数据一致性要求较高的增删改查操作，典型场景包括单点插入、删除、查询及并发修改等。
 
 ## 接口说明
 

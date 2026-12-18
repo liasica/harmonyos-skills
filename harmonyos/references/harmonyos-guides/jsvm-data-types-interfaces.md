@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/jsvm-data-typ
 title: JSVM-API支持的数据类型和接口
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API支持的数据类型和接口
 category: harmonyos-guides
-scraped_at: 2026-10-17T06:43:13+08:00
-doc_updated_at: 2026-10-16
-content_hash: sha256:b7bd9d53be663c8d0f3a7a3d6dfb9ab9601346300c0bbf550f3623d43fe31d60
+scraped_at: 2026-12-19T07:29:05+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d8a89e9661d63d6a21ffc0892ab917b51194ffbe61e957a2341cae53712cf36a
 ---
 
 ## JSVM-API 的数据类型
@@ -25,7 +25,7 @@ content_hash: sha256:b7bd9d53be663c8d0f3a7a3d6dfb9ab9601346300c0bbf550f3623d43fe
         JSVM_NAME_EXPECTED,                   /* 期待传入名字 */
         JSVM_FUNCTION_EXPECTED,               /* 期待传入函数类型 */
         JSVM_NUMBER_EXPECTED,                 /* 期待传入数字类型 */
-        JSVM_BOOL_EXPECTED,                   /* 期待传入布尔类型 */
+        JSVM_BOOLEAN_EXPECTED,                /* 期待传入布尔类型 */
         JSVM_ARRAY_EXPECTED,                  /* 期待传入数组类型 */
         JSVM_GENERIC_FAILURE,                 /* 通用失败状态 */
         JSVM_PENDING_EXCEPTION,               /* 挂起异常状态 */
@@ -187,12 +187,12 @@ typedef enum {
 
 **JSVM\_CompileMode**
 
-当 id 为 JSVM\_COMPILE\_MODE 时，content 类型的每个值代表一种编译模式。
+当id为JSVM\_COMPILE\_MODE时，content类型的每个值代表一种编译模式：
 
-* JSVM\_COMPILE\_MODE\_DEFAULT : 默认的编译选项。
-* JSVM\_COMPILE\_MODE\_CONSUME\_CODE\_CACHE : 消耗 codecache 进行编译。
-* JSVM\_COMPILE\_MODE\_EAGER\_COMPILE : 进行全量编译，不再进行 lazy compile。
-* JSVM\_COMPILE\_MODE\_PRODUCE\_COMPILE\_PROFILE/JSVM\_COMPILE\_MODE\_CONSUME\_COMPILE\_PROFILE : 当前暂无效果，请等待后续更新。
+* JSVM\_COMPILE\_MODE\_DEFAULT：默认的编译选项。
+* JSVM\_COMPILE\_MODE\_CONSUME\_CODE\_CACHE：消耗codecache进行编译。
+* JSVM\_COMPILE\_MODE\_EAGER\_COMPILE：进行全量编译，不再进行lazy compile。
+* JSVM\_COMPILE\_MODE\_PRODUCE\_COMPILE\_PROFILE/JSVM\_COMPILE\_MODE\_CONSUME\_COMPILE\_PROFILE：当前暂无效果，请等待后续更新。
 
 ```c
 typedef enum {
@@ -213,8 +213,8 @@ typedef enum {
 
 当 id 为 JSVM\_COMPILE\_CODE\_CACHE 时，content 的类型为：
 
-* cache : 指向 code cache 的指针。
-* length : 代表 code cache 的大小。
+* cache：指向code cache的指针。
+* length：代表code cache的大小。
 
 ```c
 typedef struct {
@@ -227,12 +227,12 @@ typedef struct {
 
 **JSVM\_ScriptOrigin**
 
-当 id 为 JSVM\_COMPILE\_SCRIPT\_ORIGIN 时，content 存放待编译脚本的源码信息。
+当id为JSVM\_COMPILE\_SCRIPT\_ORIGIN时，content存放待编译脚本的源码信息：
 
-* sourceMapUrl : sourceMap 的路径，当前仅支持运行设备上的本地路径，可以为空。
-* resourceName : 待编译的 js script 的名字。
-* resourceLineOffset : 这段代码在源文件中的起始行号。
-* resourceColumnOffset : 这段代码在源文件中的起始列号。
+* sourceMapUrl：sourceMap的路径，当前仅支持运行设备上的本地路径，可以为空。
+* resourceName：待编译的js script的名字。
+* resourceLineOffset：这段代码在源文件中的起始行号。
+* resourceColumnOffset：这段代码在源文件中的起始列号。
 
 ```c
 typedef struct {
@@ -386,17 +386,17 @@ typedef JSVM_PropertyHandlerConfigurationStruct* JSVM_PropertyHandlerCfg;
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_Init | 初始化JavaScript引擎实例 |
-| OH\_JSVM\_CreateVM | 创建JavaScript引擎实例 |
-| OH\_JSVM\_DestroyVM | 销毁JavaScript引擎实例 |
-| OH\_JSVM\_OpenVMScope | 打开一个新的VM scope，引擎实例只能在scope范围内使用，可以保证引擎实例不被销毁 |
-| OH\_JSVM\_CloseVMScope | 关闭VM scope |
-| OH\_JSVM\_CreateEnv | 创建一个新的JS执行上下文环境，并注册指定的Native函数 |
-| OH\_JSVM\_DestroyEnv | 销毁一个JS执行上下文环境 |
-| OH\_JSVM\_OpenEnvScope | 打开一个新的Env scope，Env只能在scope范围内使用 |
-| OH\_JSVM\_CloseEnvScope | 关闭Env scope |
-| OH\_JSVM\_OpenHandleScope | 打开一个Handle scope，确保scope范围内的JSVM\_Value不被GC回收 |
-| OH\_JSVM\_CloseHandleScope | 关闭Handle scope |
+| OH\_JSVM\_Init | 初始化JavaScript引擎实例。 |
+| OH\_JSVM\_CreateVM | 创建JavaScript引擎实例。 |
+| OH\_JSVM\_DestroyVM | 销毁JavaScript引擎实例。 |
+| OH\_JSVM\_OpenVMScope | 打开一个新的VM scope，引擎实例只能在scope范围内使用，可以保证引擎实例不被销毁。 |
+| OH\_JSVM\_CloseVMScope | 关闭VM scope。 |
+| OH\_JSVM\_CreateEnv | 创建一个新的JS执行上下文环境，并注册指定的Native函数。 |
+| OH\_JSVM\_DestroyEnv | 销毁一个JS执行上下文环境。 |
+| OH\_JSVM\_OpenEnvScope | 打开一个新的Env scope，Env只能在scope范围内使用。 |
+| OH\_JSVM\_CloseEnvScope | 关闭Env scope。 |
+| OH\_JSVM\_OpenHandleScope | 打开一个Handle scope，确保scope范围内的JSVM\_Value不被GC回收。 |
+| OH\_JSVM\_CloseHandleScope | 关闭Handle scope。 |
 
 **JSVM\_InitOptions 的使用描述**
 
@@ -484,7 +484,7 @@ static void LowGCFrequencyInit(bool &vmInit) {
 
 场景示例:
 
-创建及销毁 JavaScript 引擎实例，包含创建及销毁 JS 执行上下文环境
+创建及销毁JavaScript引擎实例，包含创建及销毁JS执行上下文环境。
 
 ```
 bool VM_INIT = false;
@@ -593,17 +593,17 @@ static napi_value MyJSVMDemo([[maybe_unused]] napi_env _env, [[maybe_unused]] na
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_CompileScript | 编译JavaScript代码并返回绑定到当前环境的编译脚本 |
-| OH\_JSVM\_CompileScriptWithOrigin | 编译JavaScript代码并返回绑定到当前环境的编译脚本，同时传入包括 sourceMapUrl 和源文件名在内的源代码信息，用于处理 source map 信息 |
-| OH\_JSVM\_CompileScriptWithOptions | 通用的编译接口，通过传入 option 数组完成前面的 compile 接口全部功能，同时支持后续选项扩展 |
-| OH\_JSVM\_CreateCodeCache | 为编译脚本创建code cache |
-| OH\_JSVM\_RunScript | 执行编译脚本，如果没有 JIT 权限支持，执行含Wasm的脚本会失败，在特定场景下存在性能差异，并打印一行日志提示开发者 |
+| OH\_JSVM\_CompileScript | 编译JavaScript代码并返回绑定到当前环境的编译脚本。 |
+| OH\_JSVM\_CompileScriptWithOrigin | 编译JavaScript代码并返回绑定到当前环境的编译脚本，同时传入包括sourceMapUrl和源文件名在内的源代码信息，用于处理source map信息。 |
+| OH\_JSVM\_CompileScriptWithOptions | 通用的编译接口，通过传入option数组完成前面的compile接口全部功能，同时支持后续选项扩展。 |
+| OH\_JSVM\_CreateCodeCache | 为编译脚本创建code cache。 |
+| OH\_JSVM\_RunScript | 执行编译脚本，如果没有JIT权限支持，执行含Wasm的脚本会失败，在特定场景下存在性能差异，并打印一行日志提示开发者。 |
 
 场景示例：
 
-编译及执行 JS 代码（创建 VM 实例，注册函数，执行 JS，销毁 VM 实例）
+编译及执行JS代码（创建VM实例，注册函数，执行JS，销毁VM实例）。
 
-cpp 部分代码
+cpp部分代码：
 
 ```
 #include <cstring>
@@ -822,7 +822,7 @@ static JSVM_PropertyDescriptor descriptor[] = {
 const char *srcCallNative = R"JS(RunDemo("WithOrigin"); RunDemo("WithOption"))JS";
 ```
 
-预期输出结果
+预期输出结果：
 
 ```ts
 RunWithOption: success: 1
@@ -863,19 +863,19 @@ JSVM-API WebAssembly 接口提供了 WebAssembly 字节码编译、WebAssembly �
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_Throw | 抛出一个JS值 |
-| OH\_JSVM\_ThrowTypeError | 抛出一个JS TypeError |
-| OH\_JSVM\_ThrowRangeError | 抛出一个JS RangeError |
-| OH\_JSVM\_IsError | 判断JS值是否为JS异常 |
-| OH\_JSVM\_CreateError | 创建一个JS异常 |
-| OH\_JSVM\_CreateTypeError | 创建一个JS TypeError并返回 |
-| OH\_JSVM\_CreateRangeError | 创建一个JS RangeError并返回 |
-| OH\_JSVM\_ThrowError | 抛出一个JS异常 |
-| OH\_JSVM\_GetAndClearLastException | 清理并返回最后一个JS异常 |
-| OH\_JSVM\_IsExceptionPending | 判断当前是否有异常 |
-| OH\_JSVM\_GetLastErrorInfo | 获取最后一个异常的信息 |
-| OH\_JSVM\_ThrowSyntaxError | 抛出一个JS SyntaxError |
-| OH\_JSVM\_CreateSyntaxError | 创建一个JS SyntaxError并返回 |
+| OH\_JSVM\_Throw | 抛出一个JS值。 |
+| OH\_JSVM\_ThrowTypeError | 抛出一个JS TypeError。 |
+| OH\_JSVM\_ThrowRangeError | 抛出一个JS RangeError。 |
+| OH\_JSVM\_IsError | 判断JS值是否为JS异常。 |
+| OH\_JSVM\_CreateError | 创建一个JS异常。 |
+| OH\_JSVM\_CreateTypeError | 创建一个JS TypeError并返回。 |
+| OH\_JSVM\_CreateRangeError | 创建一个JS RangeError并返回。 |
+| OH\_JSVM\_ThrowError | 抛出一个JS异常。 |
+| OH\_JSVM\_GetAndClearLastException | 清理并返回最后一个JS异常。 |
+| OH\_JSVM\_IsExceptionPending | 判断当前是否有异常。 |
+| OH\_JSVM\_GetLastErrorInfo | 获取最后一个异常的信息。 |
+| OH\_JSVM\_ThrowSyntaxError | 抛出一个JS SyntaxError。 |
+| OH\_JSVM\_CreateSyntaxError | 创建一个JS SyntaxError并返回。 |
 
 场景示例：
 
@@ -935,18 +935,18 @@ if (status != JSVM_OK) // 当执行失败出现异常时
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_OpenHandleScope | 打开一个新的scope，在关闭该scope之前创建的对象在scope范围内不会被GC回收 |
-| OH\_JSVM\_CloseHandleScope | 关闭一个scope，在此scope范围内创建的对象在关闭scope后可以被GC回收 |
-| OH\_JSVM\_OpenEscapableHandleScope | 打开一个新的scope逃逸handle scope，在关闭该scope之前创建的对象与父作用域有相同的生命周期 |
-| OH\_JSVM\_CloseEscapableHandleScope | 关闭一个scope，在此scope范围外创建的对象不受父作用域保护 |
-| OH\_JSVM\_EscapeHandle | 将 JavaScript 对象的句柄提升到外部作用域，确保在外部作用域中可以持续地使用该对象 |
-| OH\_JSVM\_CreateReference | 以指定的引用计数为JavaScript对象创建一个新的引用，该引用将指向传入的对象，引用允许在不同的上下文中使用和共享对象，并且可以有效地监测对象的生命周期 |
-| OH\_JSVM\_DeleteReference | 释放由 OH\_JSVM\_CreateReference 创建的引用，确保对象在不再被使用时能够被正确地释放和回收，避免内存泄漏 |
-| OH\_JSVM\_ReferenceRef | 增加由OH\_JSVM\_CreateReference 创建的引用的引用计数，以确保对象在有引用时不会被提前释放 |
-| OH\_JSVM\_ReferenceUnref | 减少由OH\_JSVM\_CreateReference 创建的引用的引用计数，以确保没有任何引用指向该对象时能正确地释放和回收 |
-| OH\_JSVM\_GetReferenceValue | 返回由 OH\_JSVM\_CreateReference 创建的引用的对象 |
-| OH\_JSVM\_RetainScript | 持久化保存一个 JSVM\_Script, 使其能够跨过当前 scope 使用 |
-| OH\_JSVM\_ReleaseScript | 释放持久化保存过的 JSVM\_Script，释放之后 JSVM\_Script 不再可用，应当置为空 |
+| OH\_JSVM\_OpenHandleScope | 打开一个新的scope，在关闭该scope之前创建的对象在scope范围内不会被GC回收。 |
+| OH\_JSVM\_CloseHandleScope | 关闭一个scope，在此scope范围内创建的对象在关闭scope后可以被GC回收。 |
+| OH\_JSVM\_OpenEscapableHandleScope | 打开一个新的scope逃逸handle scope，在关闭该scope之前创建的对象与父作用域有相同的生命周期。 |
+| OH\_JSVM\_CloseEscapableHandleScope | 关闭一个scope，在此scope范围外创建的对象不受父作用域保护。 |
+| OH\_JSVM\_EscapeHandle | 将JavaScript对象的句柄提升到外部作用域，确保在外部作用域中可以持续地使用该对象。 |
+| OH\_JSVM\_CreateReference | 以指定的引用计数为JavaScript对象创建一个新的引用，该引用将指向传入的对象，引用允许在不同的上下文中使用和共享对象，并且可以有效地监测对象的生命周期。 |
+| OH\_JSVM\_DeleteReference | 释放由OH\_JSVM\_CreateReference创建的引用，确保对象在不再被使用时能够被正确地释放和回收，避免内存泄漏。 |
+| OH\_JSVM\_ReferenceRef | 增加由OH\_JSVM\_CreateReference创建的引用的引用计数，以确保对象在有引用时不会被提前释放。 |
+| OH\_JSVM\_ReferenceUnref | 减少由OH\_JSVM\_CreateReference创建的引用的引用计数，以确保没有任何引用指向该对象时能正确地释放和回收。 |
+| OH\_JSVM\_GetReferenceValue | 返回由OH\_JSVM\_CreateReference创建的引用的对象。 |
+| OH\_JSVM\_RetainScript | 持久化保存一个JSVM\_Script，使其能够跨过当前scope使用。 |
+| OH\_JSVM\_ReleaseScript | 释放持久化保存过的JSVM\_Script，释放之后JSVM\_Script不再可用，应当置为空。 |
 
 场景示例：
 
@@ -1027,29 +1027,29 @@ JSVM_CALL(OH_JSVM_CloseHandleScope(env, scope));
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_CreateArray | 创建一个新的 JavaScript 数组对象 |
-| OH\_JSVM\_CreateArrayWithLength | 创建一个指定长度的 JavaScript 数组对象 |
-| OH\_JSVM\_CreateArraybuffer | 创建一个指定大小的 ArrayBuffer 对象 |
-| OH\_JSVM\_CreateDate | 创建了一个表示给定毫秒数的 Date 对象 |
-| OH\_JSVM\_CreateExternal | 创建一个包装了外部指针的 JavaScript 对象 |
-| OH\_JSVM\_CreateObject | 创建一个默认的JavaScript Object对象 |
-| OH\_JSVM\_CreateSymbol | 根据给定的描述符创建一个 Symbol 对象 |
-| OH\_JSVM\_SymbolFor | 在全局注册表中搜索具有给定描述的现有Symbol，如果该Symbol已经存在，它将被返回，否则将在注册表中创建一个新Symbol |
-| OH\_JSVM\_CreateTypedarray | 在现有的 ArrayBuffer 上创建一个 JavaScript TypedArray 对象，TypedArray 对象在底层数据缓冲区上提供类似数组的视图，其中每个元素都具有相同的底层二进制标量数据类型 |
-| OH\_JSVM\_CreateDataview | 在现有的 ArrayBuffer 上创建一个 JavaScript DataView 对象，DataView 对象在底层数据缓冲区上提供类似数组的视图 |
-| OH\_JSVM\_CreateInt32 | 根据 Int32\_t 类型对象创建 JavaScript number 对象 |
-| OH\_JSVM\_CreateUint32 | 根据 Uint32\_t 类型对象创建 JavaScript number 对象 |
-| OH\_JSVM\_CreateInt64 | 根据 Int64\_t 类型对象创建 JavaScript number 对象 |
-| OH\_JSVM\_CreateDouble | 根据 Double 类型对象创建 JavaScript number 对象 |
-| OH\_JSVM\_CreateBigintInt64 | 根据 Int64 类型对象创建 JavaScript Bigint 对象 |
-| OH\_JSVM\_CreateBigintUint64 | 根据 Uint64 类型对象创建 JavaScript Bigint 对象 |
-| OH\_JSVM\_CreateBigintWords | 根据给定的 Uint64\_t 数组创建一个 JavaScript BigInt 对象 |
-| OH\_JSVM\_CreateStringLatin1 | 根据 Latin-1 编码的字符串创建一个 JavaScript string 对象 |
-| OH\_JSVM\_CreateStringUtf16 | 根据 UTF-16 编码的字符串创建一个 JavaScript string 对象 |
-| OH\_JSVM\_CreateStringUtf8 | 根据 UTF-8 编码的字符串创建一个 JavaScript string 对象 |
-| OH\_JSVM\_CreateMap | 创建一个新的 JavaScript Map对象 |
-| OH\_JSVM\_CreateRegExp | 根据输入的字符串创建一个JavaScript 正则对象 |
-| OH\_JSVM\_CreateSet | 创建一个新的 JavaScript Set对象 |
+| OH\_JSVM\_CreateArray | 创建一个新的JavaScript数组对象。 |
+| OH\_JSVM\_CreateArrayWithLength | 创建一个指定长度的JavaScript数组对象。 |
+| OH\_JSVM\_CreateArraybuffer | 创建一个指定大小的ArrayBuffer对象。 |
+| OH\_JSVM\_CreateDate | 创建了一个表示给定毫秒数的Date对象。 |
+| OH\_JSVM\_CreateExternal | 创建一个包装了外部指针的JavaScript对象。 |
+| OH\_JSVM\_CreateObject | 创建一个默认的JavaScript Object对象。 |
+| OH\_JSVM\_CreateSymbol | 根据给定的描述符创建一个Symbol对象。 |
+| OH\_JSVM\_SymbolFor | 在全局注册表中搜索具有给定描述的现有Symbol，如果该Symbol已经存在，它将被返回，否则将在注册表中创建一个新Symbol。 |
+| OH\_JSVM\_CreateTypedarray | 在现有的ArrayBuffer上创建一个JavaScript TypedArray对象，TypedArray对象在底层数据缓冲区上提供类似数组的视图，其中每个元素都具有相同的底层二进制标量数据类型。 |
+| OH\_JSVM\_CreateDataview | 在现有的ArrayBuffer上创建一个JavaScript DataView对象，DataView对象在底层数据缓冲区上提供类似数组的视图。 |
+| OH\_JSVM\_CreateInt32 | 根据Int32\_t类型对象创建JavaScript number对象。 |
+| OH\_JSVM\_CreateUint32 | 根据Uint32\_t类型对象创建JavaScript number对象。 |
+| OH\_JSVM\_CreateInt64 | 根据Int64\_t类型对象创建JavaScript number对象。 |
+| OH\_JSVM\_CreateDouble | 根据Double类型对象创建JavaScript number对象。 |
+| OH\_JSVM\_CreateBigintInt64 | 根据Int64类型对象创建JavaScript Bigint对象。 |
+| OH\_JSVM\_CreateBigintUint64 | 根据Uint64类型对象创建JavaScript Bigint对象。 |
+| OH\_JSVM\_CreateBigintWords | 根据给定的Uint64\_t数组创建一个JavaScript BigInt对象。 |
+| OH\_JSVM\_CreateStringLatin1 | 根据Latin-1编码的字符串创建一个JavaScript string对象。 |
+| OH\_JSVM\_CreateStringUtf16 | 根据UTF-16编码的字符串创建一个JavaScript string对象。 |
+| OH\_JSVM\_CreateStringUtf8 | 根据UTF-8编码的字符串创建一个JavaScript string对象。 |
+| OH\_JSVM\_CreateMap | 创建一个新的JavaScript Map对象。 |
+| OH\_JSVM\_CreateRegExp | 根据输入的字符串创建一个JavaScript正则对象。 |
+| OH\_JSVM\_CreateSet | 创建一个新的JavaScript Set对象。 |
 
 场景示例:
 
@@ -1133,28 +1133,28 @@ OH_JSVM_CreateSet(env, &value);
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_GetArrayLength | 返回 Array 对象的长度 |
-| OH\_JSVM\_GetArraybufferInfo | 检索 ArrayBuffer 的底层数据缓冲区及其长度 |
-| OH\_JSVM\_GetPrototype | 获取给定 JavaScript 对象的原型 |
-| OH\_JSVM\_GetTypedarrayInfo | 获取 TypedArray（类型化数组）对象的信息 |
-| OH\_JSVM\_GetDataviewInfo | 获取 Dataview 对象的信息 |
-| OH\_JSVM\_GetDateValue | 获取给定 JavaScript Date 的时间值的 Double 基础类型值 |
-| OH\_JSVM\_GetValueBool | 获取给定 JavaScript Boolean 的 C 布尔基础类型值 |
-| OH\_JSVM\_GetValueDouble | 获取给定 JavaScript number 的 Double 基础类型值 |
-| OH\_JSVM\_GetValueBigintInt64 | 获取给定 JavaScript BigInt 的 Int64\_t 基础类型值 |
-| OH\_JSVM\_GetValueBigintUint64 | 获取给定 JavaScript BigInt 的 Uint64\_t 基础类型值 |
-| OH\_JSVM\_GetValueBigintWords | 获取给定 JavaScript BigInt 对象的底层数据，即 BigInt 数据的字词表示 |
-| OH\_JSVM\_GetValueExternal | 获取先前传递给 OH\_JSVM\_CreateExternal 的外部数据指针 |
-| OH\_JSVM\_GetValueInt32 | 获取给定 JavaScript number 的 Int32 基础类型值 |
-| OH\_JSVM\_GetValueInt64 | 获取给定 JavaScript number 的 Int64 基础类型值 |
-| OH\_JSVM\_GetValueStringLatin1 | 获取给定 JavaScript string 对象的 Latin1 编码字符串 |
-| OH\_JSVM\_GetValueStringUtf8 | 获取给定 JavaScript string 对象的 UTF-8 编码字符串 |
-| OH\_JSVM\_GetValueStringUtf16 | 获取给定 JavaScript string 对象的 UTF-16 编码字符串 |
-| OH\_JSVM\_GetValueUint32 | 获取给定 JavaScript number 的 Uint32 基础类型值 |
-| OH\_JSVM\_GetBoolean | 返回用于表示给定布尔值的 JavaScript 单例对象 |
-| OH\_JSVM\_GetGlobal | 返回当前环境中的全局 global 对象 |
-| OH\_JSVM\_GetNull | 返回 JavaScript null 对象 |
-| OH\_JSVM\_GetUndefined | 返回 JavaScript Undefined 对象 |
+| OH\_JSVM\_GetArrayLength | 返回Array对象的长度。 |
+| OH\_JSVM\_GetArraybufferInfo | 检索ArrayBuffer的底层数据缓冲区及其长度。 |
+| OH\_JSVM\_GetPrototype | 获取给定JavaScript对象的原型。 |
+| OH\_JSVM\_GetTypedarrayInfo | 获取TypedArray（类型化数组）对象的信息。 |
+| OH\_JSVM\_GetDataviewInfo | 获取Dataview对象的信息。 |
+| OH\_JSVM\_GetDateValue | 获取给定JavaScript Date的时间值的Double基础类型值。 |
+| OH\_JSVM\_GetValueBool | 获取给定JavaScript Boolean的C布尔基础类型值。 |
+| OH\_JSVM\_GetValueDouble | 获取给定JavaScript number的Double基础类型值。 |
+| OH\_JSVM\_GetValueBigintInt64 | 获取给定JavaScript BigInt的Int64\_t基础类型值。 |
+| OH\_JSVM\_GetValueBigintUint64 | 获取给定JavaScript BigInt的Uint64\_t基础类型值。 |
+| OH\_JSVM\_GetValueBigintWords | 获取给定JavaScript BigInt对象的底层数据，即BigInt数据的字词表示。 |
+| OH\_JSVM\_GetValueExternal | 获取先前传递给OH\_JSVM\_CreateExternal的外部数据指针。 |
+| OH\_JSVM\_GetValueInt32 | 获取给定JavaScript number的Int32基础类型值。 |
+| OH\_JSVM\_GetValueInt64 | 获取给定JavaScript number的Int64基础类型值。 |
+| OH\_JSVM\_GetValueStringLatin1 | 获取给定JavaScript string对象的Latin1编码字符串。 |
+| OH\_JSVM\_GetValueStringUtf8 | 获取给定JavaScript string对象的UTF-8编码字符串。 |
+| OH\_JSVM\_GetValueStringUtf16 | 获取给定JavaScript string对象的UTF-16编码字符串。 |
+| OH\_JSVM\_GetValueUint32 | 获取给定JavaScript number的Uint32基础类型值。 |
+| OH\_JSVM\_GetBoolean | 返回用于表示给定布尔值的JavaScript单例对象。 |
+| OH\_JSVM\_GetGlobal | 返回当前环境中的全局global对象。 |
+| OH\_JSVM\_GetNull | 返回JavaScript null对象。 |
+| OH\_JSVM\_GetUndefined | 返回JavaScript Undefined对象。 |
 
 场景示例：
 
@@ -1225,18 +1225,18 @@ JS值操作和抽象操作。
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_CoerceToBool | 将目标值转换为 Boolean 类型对象 |
-| OH\_JSVM\_CoerceToNumber | 将目标值转换为 Number 类型对象 |
-| OH\_JSVM\_CoerceToObject | 将目标值转换为 Object 类型对象 |
-| OH\_JSVM\_CoerceToString | 将目标值转换为 String 类型对象 |
-| OH\_JSVM\_CoerceToBigInt | 将目标值转换为 BigInt 类型对象 |
-| OH\_JSVM\_Typeof | 返回 JavaScript 对象的类型 |
-| OH\_JSVM\_Instanceof | 判断一个对象是否是某个构造函数的实例 |
-| OH\_JSVM\_IsArray | 判断一个 JavaScript 对象是否为 Array 类型对象 |
-| OH\_JSVM\_IsArraybuffer | 判断一个 JavaScript 对象是否为 ArrayBuffer 类型对象 |
-| OH\_JSVM\_IsDate | 判断一个 JavaScript 对象是否为 Date 类型对象 |
-| OH\_JSVM\_IsTypedarray | 判断一个 JavaScript 对象是否为 TypedArray 类型对象 |
-| OH\_JSVM\_IsDataview | 判断一个 JavaScript 对象是否为 DataView 类型对象 |
+| OH\_JSVM\_CoerceToBool | 将目标值转换为Boolean类型对象。 |
+| OH\_JSVM\_CoerceToNumber | 将目标值转换为Number类型对象。 |
+| OH\_JSVM\_CoerceToObject | 将目标值转换为Object类型对象。 |
+| OH\_JSVM\_CoerceToString | 将目标值转换为String类型对象。 |
+| OH\_JSVM\_CoerceToBigInt | 将目标值转换为BigInt类型对象。 |
+| OH\_JSVM\_Typeof | 返回JavaScript对象的类型。 |
+| OH\_JSVM\_Instanceof | 判断一个对象是否是某个构造函数的实例。 |
+| OH\_JSVM\_IsArray | 判断一个JavaScript对象是否为Array类型对象。 |
+| OH\_JSVM\_IsArraybuffer | 判断一个JavaScript对象是否为ArrayBuffer类型对象。 |
+| OH\_JSVM\_IsDate | 判断一个JavaScript对象是否为Date类型对象。 |
+| OH\_JSVM\_IsTypedarray | 判断一个JavaScript对象是否为TypedArray类型对象。 |
+| OH\_JSVM\_IsDataview | 判断一个JavaScript对象是否为DataView类型对象。 |
 | OH\_JSVM\_IsUndefined | 此API检查传入的值是否为Undefined。这相当于JS中的value === undefined。 |
 | OH\_JSVM\_IsNull | 此API检查传入的值是否为Null对象。这相当于JS中的value === null。 |
 | OH\_JSVM\_IsNullOrUndefined | 此API检查传入的值是否为Null或Undefined。这相当于JS中的value == null。 |
@@ -1251,14 +1251,14 @@ JS值操作和抽象操作。
 | OH\_JSVM\_IsMap | 此API检查传入的值是否为Map。 |
 | OH\_JSVM\_IsSet | 此API检查传入的值是否为Set。 |
 | OH\_JSVM\_IsRegExp | 此API检查传入的值是否为RegExp。 |
-| OH\_JSVM\_StrictEquals | 判断两个 JSVM\_Value 对象是否严格相等 |
-| OH\_JSVM\_Equals | 判断两个 JSVM\_Value 对象是否宽松相等 |
-| OH\_JSVM\_DetachArraybuffer | 调用 ArrayBuffer 对象的Detach操作 |
-| OH\_JSVM\_IsDetachedArraybuffer | 检查给定的 ArrayBuffer 是否已被分离(detached) |
+| OH\_JSVM\_StrictEquals | 判断两个JSVM\_Value对象是否严格相等。 |
+| OH\_JSVM\_Equals | 判断两个JSVM\_Value对象是否宽松相等。 |
+| OH\_JSVM\_DetachArraybuffer | 调用ArrayBuffer对象的Detach操作。 |
+| OH\_JSVM\_IsDetachedArraybuffer | 检查给定的ArrayBuffer是否已被分离（detached）。 |
 
 场景示例:
 
-判断JS值是否为Array类型
+判断JS值是否为Array类型。
 
 ```
 JSVM_Value array = nullptr;
@@ -1267,7 +1267,7 @@ bool isArray = false;
 OH_JSVM_IsArray(env, array, &isArray);
 ```
 
-将int32类型的目标值转换为string类型
+将int32类型的目标值转换为string类型。
 
 ```
 int32_t num = 123;
@@ -1284,7 +1284,7 @@ OH_JSVM_GetValueStringUtf8(env, stringValue, buffer, bufferSize, &copied);
 // buffer:"123";
 ```
 
-将boolean类型的目标值转换为bigint类型
+将boolean类型的目标值转换为bigint类型。
 
 ```
 JSVM_Value boolValue;
@@ -1320,7 +1320,7 @@ OH_JSVM_Equals(env, lhs, rhs, &isEquals); // 这里isEquals的值是true
 OH_JSVM_CloseHandleScope(env, handleScope);
 ```
 
-判断传入的JS值是否为构造函数
+判断传入的JS值是否为构造函数。
 
 ```
 JSVM_Value SayHello(JSVM_Env env, JSVM_CallbackInfo info)
@@ -1336,7 +1336,7 @@ bool isConstructor = false;
 OH_JSVM_IsConstructor(env, value, &isConstructor); // 这里isConstructor的值是true
 ```
 
-判断传入的JS值是否为Map类型
+判断传入的JS值是否为Map类型。
 
 ```
 JSVM_Value value = nullptr;
@@ -1345,7 +1345,7 @@ bool isMap = false;
 OH_JSVM_IsMap(env, value, &isMap); // 这里isMap的值是true
 ```
 
-判断传入的JS值是否为Set类型
+判断传入的JS值是否为Set类型。
 
 ```
 JSVM_Value value;
@@ -1354,7 +1354,7 @@ bool isSet = false;
 OH_JSVM_IsSet(env, value, &isSet); // 这里isSet的值是true
 ```
 
-判断JS值是否为RegExp类型
+判断JS值是否为RegExp类型。
 
 ```
 JSVM_Value value = nullptr;
@@ -1472,12 +1472,12 @@ JS函数操作。
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_CallFunction | 在C/C++侧调用JS方法 |
-| OH\_JSVM\_CreateFunction | 用于创建JavaScript函数,用于从JavaScript环境中调用C/C++代码中的函数 |
-| OH\_JSVM\_GetCbInfo | 从给定的callback info中获取有关调用的详细信息，如参数和this指针 |
-| OH\_JSVM\_GetNewTarget | 获取构造函数调用的new.target |
-| OH\_JSVM\_NewInstance | 通过给定的构造函数，构建一个实例 |
-| OH\_JSVM\_CreateFunctionWithScript | 根据传入的函数体和函数参数列表，创建一个新的 JavaScript Function对象 |
+| OH\_JSVM\_CallFunction | 在C/C++侧调用JS方法。 |
+| OH\_JSVM\_CreateFunction | 用于创建JavaScript函数，用于从JavaScript环境中调用C/C++代码中的函数。 |
+| OH\_JSVM\_GetCbInfo | 从给定的callback info中获取有关调用的详细信息，如参数和this指针。 |
+| OH\_JSVM\_GetNewTarget | 获取构造函数调用的new.target。 |
+| OH\_JSVM\_NewInstance | 通过给定的构造函数，构建一个实例。 |
+| OH\_JSVM\_CreateFunctionWithScript | 根据传入的函数体和函数参数列表，创建一个新的JavaScript Function对象。 |
 
 场景示例:
 
@@ -2048,7 +2048,7 @@ static napi_value TestDefineClassWithProperty(napi_env env1, napi_callback_info 
 }
 ```
 
-场景示例：设置父类并通过DefineClassOptions设置监听拦截属性操作
+场景示例：设置父类并通过DefineClassOptions设置监听拦截属性操作。
 
 具体示例参考[使用JSVM-API接口进行class相关开发](use-jsvm-about-class.md)。
 
@@ -2062,8 +2062,8 @@ static napi_value TestDefineClassWithProperty(napi_env env1, napi_callback_info 
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_GetVersion | 返回JSVM运行时支持的最高JSVM API版本 |
-| OH\_JSVM\_GetVMInfo | 返回虚拟机的信息 |
+| OH\_JSVM\_GetVersion | 返回JSVM运行时支持的最高JSVM API版本。 |
+| OH\_JSVM\_GetVMInfo | 返回虚拟机的信息。 |
 
 场景示例：
 
@@ -2133,7 +2133,7 @@ OH_JSVM_GetHeapStatistics(vm, &mem);
 OH_LOG_INFO(LOG_APP, "%{public}zu\n", mem.usedHeapSize); // 触发垃圾回收后
 ```
 
-BackingStore 正确使用示例
+BackingStore正确使用示例：
 
 ```
 void *backingStore;
@@ -2196,10 +2196,10 @@ Promise相关操作。
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_CreatePromise | 创建一个延迟对象和一个JavaScript promise |
-| OH\_JSVM\_ResolveDeferred | 通过与之关联的延迟对象来解析JavaScript promise |
-| OH\_JSVM\_RejectDeferred | 通过与之关联的延迟对象来拒绝JavaScript Promise |
-| OH\_JSVM\_IsPromise | 查询Promise是否为原生Promise对象 |
+| OH\_JSVM\_CreatePromise | 创建一个延迟对象和一个JavaScript promise。 |
+| OH\_JSVM\_ResolveDeferred | 通过与之关联的延迟对象来解析JavaScript promise。 |
+| OH\_JSVM\_RejectDeferred | 通过与之关联的延迟对象来拒绝JavaScript Promise。 |
+| OH\_JSVM\_IsPromise | 查询Promise是否为原生Promise对象。 |
 
 场景示例：
 
@@ -2241,8 +2241,8 @@ JSON操作。
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_JsonParse | 解析JSON字符串，并返回成功解析的值 |
-| OH\_JSVM\_JsonStringify | 将对象字符串化，并返回成功转换后的字符串 |
+| OH\_JSVM\_JsonParse | 解析JSON字符串，并返回成功解析的值。 |
+| OH\_JSVM\_JsonStringify | 将对象字符串化，并返回成功转换后的字符串。 |
 
 场景示例：
 
@@ -2266,8 +2266,8 @@ OH_JSVM_JsonParse(env, jsonString, &result);
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_CreateSnapshot | 用于创建虚拟机的启动快照 |
-| OH\_JSVM\_CreateEnvFromSnapshot | 基于启动快照创建jsvm环境 |
+| OH\_JSVM\_CreateSnapshot | 用于创建虚拟机的启动快照。 |
+| OH\_JSVM\_CreateEnvFromSnapshot | 基于启动快照创建jsvm环境。 |
 
 场景示例：
 
@@ -2283,7 +2283,7 @@ OH_JSVM_JsonParse(env, jsonString, &result);
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_IsCallable | 检查传入的值是否可调用 |
+| OH\_JSVM\_IsCallable | 检查传入的值是否可调用。 |
 
 场景示例：
 
@@ -2364,9 +2364,9 @@ Lock操作。
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_IsLocked | 判断当前线程是否持有指定环境的锁 |
-| OH\_JSVM\_AcquireLock | 获取指定环境的锁 |
-| OH\_JSVM\_ReleaseLock | 释放指定环境的锁 |
+| OH\_JSVM\_IsLocked | 判断当前线程是否持有指定环境的锁。 |
+| OH\_JSVM\_AcquireLock | 获取指定环境的锁。 |
+| OH\_JSVM\_ReleaseLock | 释放指定环境的锁。 |
 
 场景示例：
 
@@ -2471,8 +2471,8 @@ static napi_value Add([[maybe_unused]] napi_env _env, [[maybe_unused]] napi_call
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_SetInstanceData | 设置与当前运行的JSVM环境相关联的数据 |
-| OH\_JSVM\_GetInstanceData | 获取与当前运行的JSVM环境相关联的数据 |
+| OH\_JSVM\_SetInstanceData | 设置与当前运行的JSVM环境相关联的数据。 |
+| OH\_JSVM\_GetInstanceData | 获取与当前运行的JSVM环境相关联的数据。 |
 
 场景示例：
 
@@ -2568,8 +2568,8 @@ static napi_value GetInstanceData(napi_env env1, napi_callback_info info)
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_PumpMessageLoop | 启动任务队列的运行 |
-| OH\_JSVM\_PerformMicrotaskCheckpoint | 执行任务队列里的微任务 |
+| OH\_JSVM\_PumpMessageLoop | 启动任务队列的运行。 |
+| OH\_JSVM\_PerformMicrotaskCheckpoint | 执行任务队列里的微任务。 |
 
 场景示例：
 

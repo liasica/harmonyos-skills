@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.usbManager.serial (串口管理)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 设备管理 > @ohos.usbManager.serial (串口管理)
 category: harmonyos-references
-scraped_at: 2026-12-15T23:01:51+08:00
+scraped_at: 2026-12-19T07:32:48+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:263605d90743f18708dfb1589e1cac83561400da876cf2939d69c817d6094d85
+content_hash: sha256:9d292c78605d7c950fa42557d26f2a54a438507376f1ebc71c95b489b6dfe22c
 ---
 
 本模块主要用于管理串口设备的访问和通信，提供打开和关闭设备、读写数据、配置参数、权限管理等功能，解决了应用与串口设备通信时的权限申请、设备配置、数据传输等问题，使用该模块可以简化串口设备访问流程，提高开发效率。
 
 **典型使用流程：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/c8xZ5rKhSZyRGpD5Y_2_IA/zh-cn_image_0000002806148162.png?HW-CC-KV=V1&HW-CC-Date=20261215T150150Z&HW-CC-Expire=31536000000&HW-CC-Sign=3992180AB6C8A60FCA9EE045AE1E939EC1BC7C241DA4204CDEC60830CC01EE9D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/QqsHD1jwTCGjH40W_kOJxw/zh-cn_image_0000002838486615.png?HW-CC-KV=V1&HW-CC-Date=20261218T233246Z&HW-CC-Expire=31536000000&HW-CC-Sign=13E36711B215B31A525407069C5569425F232FCDCE3AFC728BFD587C1E5819AE)
 
 **使用场景**：
 

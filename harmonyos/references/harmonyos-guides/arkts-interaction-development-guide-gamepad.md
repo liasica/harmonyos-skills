@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-interac
 title: 支持游戏手柄输入事件
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 添加交互响应 > 输入设备与事件 > 支持游戏手柄输入事件
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:04+08:00
+scraped_at: 2026-12-19T07:27:16+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:817debbe60239bb57cd976658177b2e5679ef62a765170bb67d88407361d332a
+content_hash: sha256:ae104497da90bcd4809a66b66bc5223df50ec7ae354ec178ad463ee7c8475249
 ---
 
 从API version 15开始，支持使用游戏手柄作为输入设备。当用户使用手柄进行操作时，系统会识别其输入行为并上报为按键事件或焦点轴事件。开发者可以通过注册相应的回调函数，接收并处理这些事件，进而实现与游戏手柄的交互逻辑。
@@ -14,7 +14,7 @@ content_hash: sha256:817debbe60239bb57cd976658177b2e5679ef62a765170bb67d88407361
 
 下面以常见的游戏手柄为例，说明其按键及操纵杆的常见映射关系：按键通常被映射为离散的键值（方向键有时也可映射为轴值），操纵杆则映射为连续的轴值。[KeyCode](../harmonyos-references/js-apis-keycode.md#keycode)针对游戏手柄提供了可支持的键值，[AxisModel](../harmonyos-references/ts-appendix-enums.md#axismodel15)则提供了可支持的轴值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/amJrzM21Qx-TcVdXg-SpfQ/zh-cn_image_0000002806145146.png?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=6707A6267D7CA016ADF0E9FE25609E5D24A25582AB26753EBBEAEBDA0B53561D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/RIKaBKXsRo62W_gWfu83bA/zh-cn_image_0000002810523682.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=C399713A976DA4C3D97C063256ED437815ABA7CE6F4E98C4245183E786FA14EE)
 
 ## 处理按键输入
 
@@ -62,7 +62,7 @@ struct CommonKey {
 
 手柄的方向键输入在触发按键事件时也会带来默认的走焦效果。当开发者仅需利用方向键进行游戏内操作（如控制角色移动、旋转视角等）时，这种默认的走焦行为可能会干扰正常操作。使用焦点组可以解决这一问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/qmRRA-emR62xLmtMT_JmAg/zh-cn_image_0000002834384903.png?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C77B7B7F9C758D8A257670434547A32E38641270E81353BD6A96662C0A9D742)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/WIyTRpHTSWOBHMXXSmECzA/zh-cn_image_0000002838483615.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=1209E5547C7B5AB52DECE8DFEF9C5BC98EA5DF43E2D0E211950B6D09C645912A)
 
 如图所示，在没有焦点组的情况下，方向键操作会使焦点在组件A、B、C之间自由移动。当使用焦点组容器将特定组件包裹起来时，就可以在该容器内部独立控制焦点行为。通过[focusScopeId](../harmonyos-references/ts-universal-attributes-focus.md#focusscopeid14)可以设置焦点组，并通过设置arrowStepOut参数为false来限制方向键走焦行为，以下示例展示了如何实现这一逻辑：
 
@@ -197,7 +197,7 @@ struct GamepadSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/DAVnOVLfTY6ryk9nWBOVwg/zh-cn_image_0000002805985210.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1BFAE30797E577732D5DE5A14D184F0BA80F4AD2AF1FF08D89563B2E0E4F129)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/orurb9vrTmOiFvuvuKXN6w/zh-cn_image_0000002810363688.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD1520F0CEF6CEF29833546BA5D7AC4F0B33E4CF3D2070BF5BAB93B6AAFCB616)
 
 运行示例，分别使用游戏手柄进行以下操作：
 

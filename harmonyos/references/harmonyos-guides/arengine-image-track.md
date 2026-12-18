@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-imag
 title: 图像跟踪（ArkTS）
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 图像跟踪 > 图像跟踪（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:48:45+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:b147032dce94fc08c0ba9595ce6586647652c397741559afd29dd132b60cc875
+scraped_at: 2026-12-19T07:28:21+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:5885646d84719413ffd3f853ffe18262b94dd1619bdfa14f3bd82e2226b0b950
 ---
 
 本章节给出了关键开发步骤，完整代码可以参考[示例代码](https://gitcode.com/HarmonyOS_Samples/arengine_samplecode_clientdemo_arkts)。
@@ -173,7 +173,7 @@ struct ARImage {
      @State addFailedMessage: string[] = [];
      private imagePathArray: string[] = [];
      @State totalImageCounts: number = this.imagePathArray.length;
-     // 当destroy设置为true时，addImage函数用于判断是否继续添加图片。
+     // 当isProgramExits设置为true时，addImage函数用于判断是否继续添加图片。
      private isProgramExits: boolean = false;
      private isSaveDatabase: boolean = false;
 
@@ -404,14 +404,6 @@ struct ARImage {
        // ...
      }
    }
-
-   const errcode: collections.Map<number, string> = new collections.Map<number, string>([
-     [0, 'success'],
-     [1, 'size not match'],
-     [2, 'too bright or too dark'],
-     [3, 'image color is relatively single'],
-     [4, 'other error']
-   ])
    ```
 
 ### ARImageByDatabase页面
@@ -609,7 +601,7 @@ struct ARImage {
      let buf: ArrayBuffer;
      try {
        fileStat = fileIo.statSync(srcFile.fd);
-       // 读取源文件的内容并写入目标文件。
+       // 读取源文件内容到缓冲区。
        let readSize: number = 0;
        buf = new ArrayBuffer(fileStat.size);
        let readOptions: ReadOptions = {

@@ -3,18 +3,17 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@arkts.lang (ArkTS语言基础能力)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.lang (ArkTS语言基础能力)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:05+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:55f085af5adf2c47201df31d30228f5153c875db000bc3c0a889edefa61309c1
+scraped_at: 2026-12-19T07:30:14+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:31a2c097f3a5919fe65f7eb15aa5a2a18c972eaac8d3f5332fc81394f2767a60
 ---
 
 本模块提供ArkTS语言的基础类型定义，支持跨线程传递数据结构、注解保留策略控制等功能。当前提供ISendable类型、RetentionPolicy枚举类型和Retention注解。
 
 **说明** 
 
-本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-本模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+* 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 本模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
 
 ## 导入模块
 
@@ -32,9 +31,9 @@ ArkTS中，ISendable类型的对象是Object类型的实例，遵循Object类型
 
 ISendable主要用在开发者自定义Sendable数据结构的场景中。ArkTS语言标准库中的Sendable容器类型（如[Array](arkts-apis-arkts-collections-array.md)、[Map](arkts-apis-arkts-collections-map.md)、[Set](arkts-apis-arkts-collections-set.md)等）隐式地继承并实现了ISendable。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **示例：**
 
@@ -58,7 +57,7 @@ class CustomData implements lang.ISendable {
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 | 名称 | 值 | 说明 |
 | --- | --- | --- |
@@ -71,7 +70,7 @@ class CustomData implements lang.ISendable {
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-moving
 title: 动态照片拍摄(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 动态照片拍摄(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:01+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:0064b914852e758d0cc086a20877ab9f117f97d991e7e1be3cab8707428e11cb
+scraped_at: 2026-12-19T07:28:13+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:aa10ae089b7b2bcc22e91dec7504fad78118faeb1821562ab7b0566b99cc7175
 ---
 
 相机框架提供动态照片拍摄能力，业务应用可以类似拍摄普通照片一样，一键式拍摄得到动态照片。
@@ -31,6 +31,7 @@ content_hash: sha256:0064b914852e758d0cc086a20877ab9f117f97d991e7e1be3cab8707428
    import { camera } from '@kit.CameraKit';
    import { photoAccessHelper } from '@kit.MediaLibraryKit';
    import { BusinessError } from '@kit.BasicServicesKit';
+   import { image } from '@kit.ImageKit';
    ```
 2. 确定拍照输出流。
 

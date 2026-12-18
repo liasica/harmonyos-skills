@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-impleme
 title: 基于colorFilter实现图片滤镜效果
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 媒体展示 > 基于colorFilter实现图片滤镜效果
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:02+08:00
+scraped_at: 2026-12-19T07:27:14+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:f30550bcedeacbf0b5a2648de4e0f38dde1f619497f93cfb4bdeeb99395fc7bc
+content_hash: sha256:7cb88c050b04051be21aeb69f2bdafcd541dd79004dd5357b1b4680b37e946be
 ---
 
 ## 概述
@@ -32,7 +32,7 @@ ArkUI框架在[Image](../harmonyos-references/ts-basic-components-image.md)组�
 
 在图形学中，像素由RGBA（红色、绿色、蓝色以及透明度）四个通道组成。颜色转换矩阵的定义公式如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/3ehQSZK9RQeW6uvH2nPjvg/zh-cn_image_0000002805985098.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ACC0CB306A4B9133A4A50D2AF4AFCC5FF262CD41E7530B60A8363AF709EFBD4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/PEm8opS7RAWQlOteLUEJGA/zh-cn_image_0000002810363574.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AC3ED9AFD48AF3CA1F718FD9FFBC0076F9A7AFCB9508D511A0E65155B325FD1)
 
 其中：
 
@@ -132,7 +132,7 @@ export const ORIGINAL_MATRIX: number[] = [
 
 **效果图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/BBy8OT_RTpqQoAaivbBdyA/zh-cn_image_0000002834384799.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=C31C1B556FE9E398C95BFFB0108BDF3F347C2C004E7D8D472512EBEFC3E2C18E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-EbsDIrvRQ-fNQf9WOxQ3w/zh-cn_image_0000002838483509.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=19BC0F2F3E943AA8324A6B217373B953AD6453936FA72FD894D3EC84952BD225)
 
 ### 实现复古灰度滤镜功能
 
@@ -151,7 +151,7 @@ const RETRO_COLOR_MATRIX: number[] = [
 
 * RGB三通道使用相同的权重系数（0.213, 0.715, 0.072），这是标准的灰度转换系数，源自ITU-R BT.709国际标准（高清视频色彩空间标准）中的亮度计算公式，具体公式如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/yQP3qORbSZWJ9T_5piRqLQ/zh-cn_image_0000002805985106.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA954CD3D20B0E688032829608E51C57A8FE71D478877C95F85292CB83AA6632)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/M_YIS70lQbq8YqCtDKY7WQ/zh-cn_image_0000002810363582.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DC2A17C7CC256F8FAD0E55AAB5BAF39C8A4F9E5DE60C502B04061D3012E3A04)
 
   灰度图的特点是每个像素的R、G、B值相等，因此通过转换矩阵使R' = G' = B'时，图片颜色将失去色相，仅保留亮度。基于此原理，使用上述灰度值转换公式，将R'、G'、B'均设置为L即可实现复古灰度滤镜效果。
 * 每个通道都基于相同的亮度值，产生单色调的灰度效果。
@@ -175,11 +175,11 @@ A' = 0 \* 255 + 0 \* 255 + 0 \* 0 + 1 \* 255 + 0 \* 255 = 255（透明度）。
 
 转换后的像素颜色分量（取整后）为：rgba(237, 237, 237, 255)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/owQg6mowSVGsh86qVHVXlg/zh-cn_image_0000002834464793.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=B27F8267E9DF30E4DC783A421C6E597CC8FB90913447CA93BAE7CAD61C89BFC2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/wQQAdBQDSlqqVNTd5sTAvQ/zh-cn_image_0000002838523481.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7D6F408284EB33D0F002F41C202829D006227C9E6FE3786DE743A6266A4BD36)
 
 **效果图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Qyjgzv3vR-2ccy9_d5F87g/zh-cn_image_0000002806145044.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A53A5CFD2178C58472504CE4B301A0E5E87ABE45027B3A277F98C7FAFC7C9E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/JVlV7EhsRxWty4lR3IU-3A/zh-cn_image_0000002810523578.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2141ABA0501150657EE1CDCB8A1FEF0D403461B6DABFE7D8F9B7F1A6723AA1E)
 
 ### 实现反色滤镜功能
 
@@ -202,7 +202,7 @@ const REVERSE_COLOR_MATRIX: number[] = [
 
 **效果图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/CR4UrbQXSka2lOURGARwvw/zh-cn_image_0000002834384801.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF6ACADF78BBF4C4439FCDF0C247C1E181FF330C95EB0C1D86F0D6677AEB8F87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/QzlcPanmRCegY1FLOQ29sQ/zh-cn_image_0000002838483511.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=38C3BABDFEF780035D03ED26108D25E727DB00F5515694BC754970E6D235AF3F)
 
 ### 实现饱和度增强滤镜功能
 
@@ -229,21 +229,21 @@ const ENHANCE_COLOR_MATRIX: number[] = [
 
 * **核心算法**：基于线性插值原理，在“灰度图像”与“原图”之间进行加权混合。公式为：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/bVUqKW6WSzimd08_iPMnQw/zh-cn_image_0000002805985108.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A1E5D49CDC9E56C6507BFD75561C1E24138D6440B97B8DB84DE30C8AADE5124)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/wOccptJnQySKOC8j3_h3lg/zh-cn_image_0000002810363584.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A4A021EC7D721E6E8710926604F2B5DECBDE03D6B128CEDED2E79C337EDCDED)
 
   其中，S表示饱和度系数，本例中S ≈ 1.8，即提升饱和度约80%；Gray表示像素的亮度值，基于ITU-R BT.709国际标准（高清视频色彩空间标准）中的亮度计算公式，具体公式见上文[实现复古灰度滤镜功能](arkts-implementing-image-filters.md#实现复古灰度滤镜功能)中的原理解析。
 * **系数推导**：以红色通道的主对角线元素（1.63）为例：
   + 公式展开：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/MRGgVWatQWK9KlnRVpYsyA/zh-cn_image_0000002834464795.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8A5A8CD0DACEA8E48BBC23F6165B0AEB36A175B83DAC7B47E9AC1395D527160)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/kpOUPPxlSqCXphdL-fWMQg/zh-cn_image_0000002838523483.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF3841AF6DFB6C847FB5B272143238E0CCC794076854DDCDB57C92ADEA425613)
   + 合并系数：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/olvwyosJQPeYPpMp8fjpNw/zh-cn_image_0000002806145046.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BA0DC28165686F8DB359233C9D29B7FEB689DDE0313E0975735AB07B7F553F3)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/hPQu3fm6RLCxLbaFIRUvDg/zh-cn_image_0000002810523580.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=257968D326B861254F491FD1FDDCC997220B11C6984A9F4C6A4CE683DD3FC8D7)
 * **效果**：通过公式计算出的矩阵，既保留了图像的亮度信息，又显著增强了RGB通道的差异，从而实现色彩鲜艳通透的效果。
 
 **效果图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/CNPxi4CYSeScOLFixEvU6w/zh-cn_image_0000002834384803.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C7FE3D14CD3BC06F31C6A9D4BAB1CDB7376359C2628AE92C1139BF59C10E893)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/EhfDm5sITaanpKK75HC-IQ/zh-cn_image_0000002838483513.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E305853C0D17CCD6BD9322C5A818D4C7148726E629E4E69FD2790D79FA7000E)
 
 ### 实现美白滤镜功能
 
@@ -270,7 +270,7 @@ const WHITENING_COLOR_FILTER =
 
 **效果图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/wKC-LxSpSkG-6STCl12o3A/zh-cn_image_0000002805985110.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=28F5D84BA1A93FB8897F8A7087171F59F28D2F6702D7A4445B18592306FFBC0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/noXOdb7sR9e8GFtPQnP1QA/zh-cn_image_0000002810363586.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=22AF7AA0275D14038A04FA37E646C1C780EFC5DF1D92D26ECB7E90E284D31D50)
 
 ## 开发步骤
 

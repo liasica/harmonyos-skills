@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotati
 title: 适配相机旋转角度(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 相机旋转 > 适配相机旋转角度(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:50+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f4e3cf3dca18d0911d274c555c6cc9efc33b22b7fa4607ae34cb1c355321301c
+scraped_at: 2026-12-19T07:28:14+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:3e2a35520e177ae5e21965fd86c1a89f590181ef4cc4c9831c3c77c7f77ac932
 ---
 
 屏幕处于不同的屏幕状态时，原始图像需旋转不同的角度，以确保图像在合适的方向显示，效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/qLL66VRRQeu4uHOlboWyEg/zh-cn_image_0000002834385713.png?HW-CC-KV=V1&HW-CC-Date=20261215T145750Z&HW-CC-Expire=31536000000&HW-CC-Sign=739CE2015B807000914B73ACC6D60FE4C516ED04309B6DC40519D8091B7ADA75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/sEOlcJ5wReyx9Psw8ujOtg/zh-cn_image_0000002810364498.png?HW-CC-KV=V1&HW-CC-Date=20261218T232813Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDACD05EE9BCE45C396326E6B3E8F42D250CBAA17256D70FC7AFB3DA552EEECB)
 
 本开发指导将指导开发者在预览、拍照、录像等不同场景下，如何适配相机的旋转角度。
 
@@ -83,18 +83,15 @@ content_hash: sha256:f4e3cf3dca18d0911d274c555c6cc9efc33b22b7fa4607ae34cb1c35532
      + isDisplayLocked：可选入参，默认为false。当设置为false，即屏幕方向未锁定，[预览旋转角度](camera-rotation-term.md#预览旋转角度)将根据[相机镜头角度](camera-rotation-term.md#相机镜头安装角度)和[屏幕显示旋转角度](camera-rotation-term.md#屏幕旋转角度)的值计算；当设置为true，Surface旋转锁定，不跟随窗口变化，旋转角度仅取相机镜头角度计算。
 
      ```typescript
-     import { display } from '@kit.ArkUI';
-     import { camera } from '@kit.CameraKit';
-
-     GetAndSetPreviewRotation(previewOutput: camera.PreviewOutput) {
-       // previewOutput是创建的预览输出
+     GetAndSetPreviewRotation() {
+       // this.output是创建的预览输出。
        try {
          let displayRotation = display.getDefaultDisplaySync().rotation;
-         let previewRotation = previewOutput.getPreviewRotation(displayRotation * camera.ImageRotation.ROTATION_90);
-         let isDisplayLocked: boolean = false; // 建议与setXComponentSurfaceRotation入参的lock属性保持一致
-         previewOutput.setPreviewRotation(previewRotation, isDisplayLocked);
+         let previewRotation = this.output?.getPreviewRotation(displayRotation * camera.ImageRotation.ROTATION_90);
+         let isDisplayLocked: boolean = false; // 建议与setXComponentSurfaceRotation入参的lock属性保持一致。
+         this.output?.setPreviewRotation(previewRotation, isDisplayLocked);
        } catch (error) {
-         // 失败返回错误码error.code并处理
+         // 失败返回错误码error.code并处理。
          let err = error as BusinessError;
          console.error(`GetAndSetPreviewRotation call failed. error code: ${err.code}`);
        }
@@ -107,16 +104,14 @@ content_hash: sha256:f4e3cf3dca18d0911d274c555c6cc9efc33b22b7fa4607ae34cb1c35532
      + isDisplayLocked：可选入参，默认为false。当设置为false，即屏幕方向未锁定，[预览旋转角度](camera-rotation-term.md#预览旋转角度)将根据[相机镜头角度](camera-rotation-term.md#相机镜头安装角度)和[屏幕显示旋转角度](camera-rotation-term.md#屏幕旋转角度)的值计算；当设置为true，Surface旋转锁定，不跟随窗口变化，旋转角度仅取相机镜头角度计算。
 
      ```typescript
-     import { camera } from '@kit.CameraKit';
-
-     GetAndSetPreviewRotationWithoutDisplayRotation(previewOutput: camera.PreviewOutput) {
-       // previewOutput是创建的预览输出
+     GetAndSetPreviewRotationWithoutDisplayRotation() {
+       // this.output是创建的预览输出。
        try {
-         let previewRotation = previewOutput.getPreviewRotation();
-         let isDisplayLocked: boolean = false; // 建议与setXComponentSurfaceRotation入参的lock属性保持一致
-         previewOutput.setPreviewRotation(previewRotation, isDisplayLocked);
+         let previewRotation = this.output?.getPreviewRotation();
+         let isDisplayLocked: boolean = false; // 建议与setXComponentSurfaceRotation入参的lock属性保持一致。
+         this.output?.setPreviewRotation(previewRotation, isDisplayLocked);
        } catch (error) {
-         // 失败返回错误码error.code并处理
+         // 失败返回错误码error.code并处理。
          let err = error as BusinessError;
          console.error(`GetAndSetPreviewRotationWithoutDisplayRotation call failed. error code: ${err.code}`);
        }
@@ -129,7 +124,7 @@ content_hash: sha256:f4e3cf3dca18d0911d274c555c6cc9efc33b22b7fa4607ae34cb1c35532
      ```typescript
      display.off('change');
      display.on('change', () => {
-       GetAndSetPreviewRotation(previewOutput);
+       outputManager.GetAndSetPreviewRotation();
      });
      ```
    * **方案二：**
@@ -139,7 +134,7 @@ content_hash: sha256:f4e3cf3dca18d0911d274c555c6cc9efc33b22b7fa4607ae34cb1c35532
      ```typescript
      display.off('change');
      display.on('change', () => {
-       GetAndSetPreviewRotationWithoutDisplayRotation(previewOutput);
+       outputManager.GetAndSetPreviewRotationWithoutDisplayRotation();
      });
      ```
 
@@ -160,7 +155,7 @@ content_hash: sha256:f4e3cf3dca18d0911d274c555c6cc9efc33b22b7fa4607ae34cb1c35532
          photoRotation = photoOutput.getPhotoRotation(deviceDegree);
          console.info(`Photo rotation is: ${photoRotation}`);
        } catch (error) {
-         // 失败返回错误码error.code并处理
+         // 失败返回错误码error.code并处理。
          let err = error as BusinessError;
          console.error(`The photoOutput.getPhotoRotation call failed. error code: ${err.code}`);
        }
@@ -178,7 +173,7 @@ content_hash: sha256:f4e3cf3dca18d0911d274c555c6cc9efc33b22b7fa4607ae34cb1c35532
          photoRotation = photoOutput.getPhotoRotation();
          console.info(`Photo rotation is: ${photoRotation}`);
        } catch (error) {
-         // 失败返回错误码error.code并处理
+         // 失败返回错误码error.code并处理。
          let err = error as BusinessError;
          console.error(`The photoOutput.getPhotoRotationWithoutDeviceDegree call failed. error code: ${err.code}`);
        }
@@ -205,7 +200,7 @@ content_hash: sha256:f4e3cf3dca18d0911d274c555c6cc9efc33b22b7fa4607ae34cb1c35532
          videoRotation = videoOutput.getVideoRotation(deviceDegree);
          console.info(`Video rotation is: ${videoRotation}`);
        } catch (error) {
-         // 失败返回错误码error.code并处理
+         // 失败返回错误码error.code并处理。
          let err = error as BusinessError;
          console.error(`The videoOutput.getVideoRotation call failed. error code: ${err.code}`);
        }
@@ -223,7 +218,7 @@ content_hash: sha256:f4e3cf3dca18d0911d274c555c6cc9efc33b22b7fa4607ae34cb1c35532
          videoRotation = videoOutput.getVideoRotation();
          console.info(`Video rotation is: ${videoRotation}`);
        } catch (error) {
-         // 失败返回错误码error.code并处理
+         // 失败返回错误码error.code并处理。
          let err = error as BusinessError;
          console.error(`The videoOutput.getVideoRotationWithoutDeviceDegree call failed. error code: ${err.code}`);
        }
@@ -235,7 +230,7 @@ content_hash: sha256:f4e3cf3dca18d0911d274c555c6cc9efc33b22b7fa4607ae34cb1c35532
 
 ## 计算设备旋转角度
 
-当前可通过调用[once(type: SensorId.GRAVITY, callback: Callback<GravityResponse>)](../harmonyos-references/js-apis-sensor.md#sensoronsensoridgravity9)获取一次重力传感器在x、y、z三个方向上的数据，计算得出设备旋转角度deviceDegree，示例如下所示。
+当前可通过调用[once(type: SensorId.GRAVITY, callback: Callback<GravityResponse>)](../doccenter-references/api/js-apis-sensor.md#sensoroncesensoridgravity9)获取一次重力传感器在x、y、z三个方向上的数据，计算得出设备旋转角度deviceDegree，示例如下所示。
 
 如果无法获得重力传感器数据，需要申请重力传感器权限ohos.permission.ACCELEROMETER。权限申请请参考[声明权限](declare-permissions.md)，如何获取传感器数据请参考[传感器开发指导](sensor-guidelines.md)。
 
@@ -269,7 +264,7 @@ async getGravity() : Promise<number> {
   } catch (error) {
     let err = error as BusinessError;
     console.error(`getSensorList failed, error: ${err.code}`);
-    return -1; // 异常场景下返回默认值
+    return -1; // 异常场景下返回默认值。
   }
 
   for (let i = 0; i < data.length; i++) {
@@ -297,11 +292,11 @@ async getGravity() : Promise<number> {
   } catch (error) {
     let err = error as BusinessError;
     console.error(`gePromise failed, error: ${err.code}`);
-    return -1; // 异常场景下返回默认值
+    return -1; // 异常场景下返回默认值。
   }
 }
 
-// 获取当前设备旋转角度
+// 获取当前设备旋转角度。
 async getCurrentDeviceDegree() : Promise<number> {
   getDeviceDegree = await getGravity(); // 调用使用await
   return getDeviceDegree;
@@ -327,15 +322,15 @@ async getCurrentDeviceDegree() : Promise<number> {
 
 ```typescript
 enablePhysicalCameraOrientation(cameraInput: camera.CameraInput) {
-  // 查询设备的相机镜头安装角度是否可变
+  // 查询设备的相机镜头安装角度是否可变。
   let isVariable: boolean = cameraInput.isPhysicalCameraOrientationVariable();
 
   if (isVariable) {
-    // 获取设备当前折叠状态下真实的相机镜头安装角度
+    // 获取设备当前折叠状态下真实的相机镜头安装角度。
     let physicalOrientation: number = cameraInput.getPhysicalCameraOrientation();
     console.info(`physical Orientation is ${physicalOrientation}`);
 
-    // 选择是否使用真实的相机镜头安装角度, 以实现无损出图
+    // 选择是否使用真实的相机镜头安装角度, 以实现无损出图。
     let isUsed: boolean = true;
     cameraInput.usePhysicalCameraOrientation(isUsed);
   }
@@ -366,8 +361,8 @@ import { common } from '@kit.AbilityKit';
 import { BusinessError, deviceInfo  } from '@kit.BasicServicesKit';
 
 // ....
-let previewOutput : camera.PreviewOutput; // 根据具体使用场景创建的预览输出流
-let cameraDevice : camera.CameraDevice; // 根据使用诉求选择符合的相机设备
+let previewOutput : camera.PreviewOutput; // 根据具体使用场景创建的预览输出流。
+let cameraDevice : camera.CameraDevice; // 根据使用诉求选择符合的相机设备。
 @Entry
 @Component
 struct Index {
@@ -380,7 +375,7 @@ struct Index {
   private mWindowWidth = 0;
 
   private windowClass = (this.getUIContext().getHostContext() as common.UIAbilityContext).windowStage.getMainWindowSync();
-  getBundleInfoForSelf() { // 获取应用的编译版本
+  getBundleInfoForSelf() { // 获取应用的编译版本。
     let bundleFlags = bundleManager.BundleFlag.GET_BUNDLE_INFO_WITH_APPLICATION | bundleManager.BundleFlag.GET_BUNDLE_INFO_WITH_METADATA;
     try {
       bundleManager.getBundleInfoForSelf(bundleFlags).then((data) => {
@@ -395,7 +390,7 @@ struct Index {
     }
   }
 
-  isIsolateForSpecialType(): boolean { // 兼容平板API14之前的设备
+  isIsolateForSpecialType(): boolean { // 兼容平板API14之前的设备。
     return deviceInfo.deviceType == "tablet" && this.targetVersion <= 50000013;
   }
 
@@ -418,14 +413,14 @@ struct Index {
     }
     display.on('change', () => {
       if (this.mRotate!= rotation * camera.ImageRotation.ROTATION_90) {
-        this.mRotate= rotation * camera.ImageRotation.ROTATION_90; // 获取屏幕旋转角度
+        this.mRotate= rotation * camera.ImageRotation.ROTATION_90; // 获取屏幕旋转角度。
         this.updateXComponentSize();
         let imageRotation = this.getImageRotation();
         if (!imageRotation) {
           console.error(`current get image rotation is undefined`);
           return;
         }
-        let previewRotation = previewOutput.getPreviewRotation(imageRotation); // previewOutput是创建的预览流
+        let previewRotation = previewOutput.getPreviewRotation(imageRotation); // previewOutput是创建的预览流。
         previewOutput.setPreviewRotation(previewRotation, false);
       }
     });
@@ -466,7 +461,7 @@ struct Index {
   async aboutToDisAppear(): Promise<void> {
     display.off('change');
     this.windowClass.off('windowSizeChange');
-    // 解注册
+    // 解注册。
   }
   build() {
     // 根据使用诉求补充界面处理逻辑。
@@ -488,11 +483,11 @@ import { BusinessError } from '@kit.BasicServicesKit';
 import { image } from '@kit.ImageKit';
 import { display } from '@kit.ArkUI';
 
-let previewOutputReceiver: camera.PreviewOutput | undefined = undefined; // 回调流定义
+let previewOutputReceiver: camera.PreviewOutput | undefined = undefined; // 回调流定义。
 let curCameraPosition = camera.CameraPosition.CAMERA_POSITION_FRONT; // 相机设备的位置定义，此处以前置为例。
 // .....
 function  onImageArrival(receiver: image.ImageReceiver): void {
-  receiver.on('imageArrival', () => { // imageRecevier回调
+  receiver.on('imageArrival', () => { // imageRecevier回调。
     // 获取图像
     receiver.readNextImage((err: BusinessError, nextImage: image.Image) => {
       if (err || nextImage === undefined) {
@@ -506,19 +501,19 @@ function  onImageArrival(receiver: image.ImageReceiver): void {
         }
 
         if (imgComponent.byteBuffer) {
-          let width = nextImage.size.width; // 获取图片的宽
-          let height = nextImage.size.height; // 获取图片的高
-          let stride = imgComponent.rowStride; // 获取图片的stride
-          // stride与width一致
+          let width = nextImage.size.width; // 获取图片的宽。
+          let height = nextImage.size.height; // 获取图片的高。
+          let stride = imgComponent.rowStride; // 获取图片的stride。
+          // stride与width一致。
           if (stride == width) {
             let pixelMap = await image.createPixelMap(imgComponent.byteBuffer, {
               size: { height: height, width: width },
-              srcPixelFormat: image.PixelMapFormat.NV21, // 此处以NV21为例
+              srcPixelFormat: image.PixelMapFormat.NV21, // 此处以NV21为例。
             })
             updatePixelMap(pixelMap);
           } else {
-            // stride与width不一致
-            const dstBufferSize = width * height * 1.5 // 以NV21为例（YUV_420_SP格式的图片）YUV_420_SP内存计算公式：长x宽+(长x宽)/2
+            // stride与width不一致。
+            const dstBufferSize = width * height * 1.5 // 以NV21为例（YUV_420_SP格式的图片）YUV_420_SP内存计算公式：长x宽+(长x宽)/2。
             const dstArr = new Uint8Array(dstBufferSize)
             for (let j = 0; j < height * 1.5; j++) {
               const srcBuf = new Uint8Array(imgComponent.byteBuffer, j * stride, width)
@@ -526,7 +521,7 @@ function  onImageArrival(receiver: image.ImageReceiver): void {
             }
             let pixelMap = await image.createPixelMap(dstArr.buffer, {
               size: { height: height, width: width },
-              srcPixelFormat: image.PixelMapFormat.NV21, // 此处以NV21为例
+              srcPixelFormat: image.PixelMapFormat.NV21, // 此处以NV21为例。
             });
             updatePixelMap(pixelMap);
           }
@@ -593,21 +588,21 @@ let previewProfileObj: camera.Profile = {
     height: 720
   }
 };
-// 根据屏幕初步计算比例，长边/短边
+// 根据屏幕初步计算比例，长边/短边。
 function getConfigRation(cameraDevice: camera.CameraDevice, cameraManager: camera.CameraManager) : number {
-  let previewProfile = getSurfaceSize(cameraDevice, mConfigRatio, cameraManager); // 获取最接近的分辨率
+  let previewProfile = getSurfaceSize(cameraDevice, mConfigRatio, cameraManager); // 获取最接近的分辨率。
   if (previewProfile === undefined || previewProfile.size === undefined) {
     return 0;
   }
-  mConfigRatio = previewProfile.size.width / previewProfile.size.height; // 以新的比例重新计算显示宽高
+  mConfigRatio = previewProfile.size.width / previewProfile.size.height; // 以新的比例重新计算显示宽高。
   return mConfigRatio;
 }
 
-// 获取最接近屏幕的分辨率
+// 获取最接近屏幕的分辨率。
 function getSurfaceSize(cameraDevice: camera.CameraDevice, configRatio: number, cameraManager: camera.CameraManager): camera.Profile | undefined {
   console.info(`previewProfiles is ${configRatio}`);
   let cameraOutputCapability =
-    cameraManager.getSupportedOutputCapability(cameraDevice, camera.SceneMode.NORMAL_PHOTO); // 此处以NORMAL_PHOTO为例
+    cameraManager.getSupportedOutputCapability(cameraDevice, camera.SceneMode.NORMAL_PHOTO); // 此处以NORMAL_PHOTO为例。
   return getPreviewProfile(cameraOutputCapability, configRatio);
 }
 function getPreviewProfile(cameraOutputCapability: camera.CameraOutputCapability, configRatio: number): camera.Profile | undefined {
@@ -618,22 +613,22 @@ function getPreviewProfile(cameraOutputCapability: camera.CameraOutputCapability
   console.info(`previewProfiles this.foramt: ${previewProfileObj.format} configRatio = ${configRatio}`);
   let optimalSize: camera.Profile|undefined;
   let minDiff = Number.MAX_VALUE;
-  // 计算屏幕的宽高比
+  // 计算屏幕的宽高比。
   for (let i = 0; i < previewProfiles.length; i++) {
     if (previewProfiles[i].format !== previewProfileObj.format) {
       continue;
     }
-    let ratio = previewProfiles[i].size.width / previewProfiles[i].size.height; // 1088*1080
-    // 检查宽高比是否匹配
-    if (Math.abs(ratio - configRatio) > 0.2) continue; // 0.2的误差可自行调整
-    // 选择最接近的分辨率
+    let ratio = previewProfiles[i].size.width / previewProfiles[i].size.height; // 1088*1080。
+    // 检查宽高比是否匹配。
+    if (Math.abs(ratio - configRatio) > 0.2) continue; // 0.2的误差可自行调整。
+    // 选择最接近的分辨率。
     if (Math.abs(previewProfiles[i].size.height - reConfigType) < minDiff) {
       optimalSize = previewProfiles[i];
       minDiff = Math.abs(previewProfiles[i].size.height - reConfigType);
     }
   }
 
-  // 如果没有找到合适的分辨率，选择第一个
+  // 如果没有找到合适的分辨率，选择第一个。
   if (optimalSize === undefined) {
     minDiff = Number.MAX_VALUE;
     for (let i = 0; i < previewProfiles.length; i++) {
@@ -655,12 +650,12 @@ function getPreviewProfile(cameraOutputCapability: camera.CameraOutputCapability
 通过设置[PhotoCaptureSetting](../harmonyos-references/arkts-apis-camera-i.md#photocapturesetting)中的mirror属性改变拍照镜像。
 
 ```ts
-// this.photoOutput是拍照输出output, this.getDeviceDegree是重力角度
+// this.photoOutput是拍照输出output, this.getDeviceDegree是重力角度。
 let photoSettings: camera.PhotoCaptureSetting = {
   quality: camera.QualityLevel.QUALITY_LEVEL_HIGH,
-  mirror: this.photoOutput?.isMirrorSupported() // 设置拍照镜像，true表示镜像，false表示非镜像
+  mirror: this.photoOutput?.isMirrorSupported() // 设置拍照镜像，true表示镜像，false表示非镜像。
 };
-// ... 省略获取代码
+// ... 省略获取代码。
 this.photoRotation = getPhotoRotation(this.photoOutput!!,this.getDeviceDegree)
-photoSettings.rotation = this.photoRotation // 指定拍照旋转角度
+photoSettings.rotation = this.photoRotation // 指定拍照旋转角度。
 ```

@@ -3,20 +3,20 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-user-de
 title: 自定义组件节点 (FrameNode)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用自定义能力 > 自定义节点 > 自定义组件节点 (FrameNode)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:06+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:9b6acc8fba205e8cbf6cb2c2137801be8e43a9ef9fa73bc7e367822984929ddf
+scraped_at: 2026-12-19T07:27:18+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:aae6386bae7816ed9e89db93d5f5c4a29969502c9aee8a36c662bcd2a8f2c2b9
 ---
 
 ## 概述
 
 对于拥有自定义前端的第三方框架（如JSON、XML、DOM树等），需将特定的DSL转换为ArkUI的声明式描述。如下图描述了JSON定义的前端框架和ArkUI声明式描述的对应关系。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/J_xPYgq7Ss2vzBkpSksNXA/zh-cn_image_0000002834384981.png?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=11CF3764E9EE4822BA6A545682F2893E8C9E68B9036FBFFA1C731E53E7A63F08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/UWkhC0LDT3afumHjwq2luQ/zh-cn_image_0000002838483695.png?HW-CC-KV=V1&HW-CC-Date=20261218T232717Z&HW-CC-Expire=31536000000&HW-CC-Sign=44C62D024343CC98EE328C43CD21D0AB7B091EFFA4D9440FC46DD58F8EE87841)
 
 上述转换过程需要依赖额外的数据驱动，绑定至[Builder](arkts-builder.md)中，较为复杂且性能欠佳。这类框架通常依赖于ArkUI的布局、事件处理、基础的节点操作和自定义能力。大部分组件通过自定义实现，但需结合使用部分系统组件以实现混合显示，如下图示例既使用了[FrameNode](../harmonyos-references/js-apis-arkui-framenode.md)的自定义方法进行绘制，又使用了系统组件[Column](../harmonyos-references/ts-container-column.md)及其子组件[Text](../harmonyos-references/ts-basic-components-text.md)，通过[BuilderNode](../harmonyos-references/js-apis-arkui-buildernode.md)的方式将其挂载到根节点的FrameNode上混合显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/tvirBRPKT7qK6GBdlIN7eg/zh-cn_image_0000002805985288.png?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=36AF73CAF7FC62C27D54A105F1F285A341E40D6D89319682F1B195C7E9FE736E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/jv1uONb0QnW8jN2Um6o8TA/zh-cn_image_0000002810363768.png?HW-CC-KV=V1&HW-CC-Date=20261218T232717Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BC2A018A7BE4283A1607DF462F8AE23D9120426AEAAAECD6AB6273C06A24F63)
 
 [FrameNode](../harmonyos-references/js-apis-arkui-framenode.md)的设计初衷正是为了解决上述转换问题。FrameNode表示组件树中的实体节点，与自定义占位容器组件[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)相配合，实现在占位容器内构建一棵自定义的节点树。该节点树支持动态操作，如节点的增加、修改和删除。基础的FrameNode具备设置通用属性和事件回调的功能，同时提供完整的自定义能力，涵盖自定义测量、布局和绘制等方面。
 
@@ -363,7 +363,7 @@ struct Index {
 
 ## 使用moveTo移动命令式节点
 
-使用[moveTo](../harmonyos-references/js-apis-arkui-framenode.md#moveto18)接口可以将FrameNode节点移动到新的父节点下，从而按需改变节点树结构。
+从API版本18开始，支持使用[moveTo](../harmonyos-references/js-apis-arkui-framenode.md#moveto18)接口将FrameNode节点移动到新的父节点下，从而按需改变节点树结构。
 
 **说明** 
 
@@ -435,7 +435,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/qz7WUc_zTjGeJqkKOVPSWQ/zh-cn_image_0000002834464975.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=09411DAAE52011EB797AA1847739EF02EFAFAC8D94AA7AB4BBC0FF2447124D06)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/P_oJFgK-RnOU34SgHDAALg/zh-cn_image_0000002838523665.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232717Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A95E24E726FD6FD1D86B17A620AD07940A04A56189F6C6FAF8DAB86046350D4)
 
 ## 设置节点通用属性和事件回调
 
@@ -815,11 +815,13 @@ FrameNode提供了查询接口用于返回实体节点的基础信息。具体�
 
 ## 获取节点位置偏移信息
 
-FrameNode提供了查询节点相对窗口、父组件以及屏幕位置偏移的信息接口（[getPositionToWindow](../harmonyos-references/js-apis-arkui-framenode.md#getpositiontowindow12)，[getPositionToParent](../harmonyos-references/js-apis-arkui-framenode.md#getpositiontoparent12)，[getPositionToScreen](../harmonyos-references/js-apis-arkui-framenode.md#getpositiontoscreen12)，[getGlobalPositionOnDisplay](../harmonyos-references/js-apis-arkui-framenode.md#getglobalpositionondisplay20)，[getPositionToWindowWithTransform](../harmonyos-references/js-apis-arkui-framenode.md#getpositiontowindowwithtransform12)，[getPositionToParentWithTransform](../harmonyos-references/js-apis-arkui-framenode.md#getpositiontoparentwithtransform12)，[getPositionToScreenWithTransform](../harmonyos-references/js-apis-arkui-framenode.md#getpositiontoscreenwithtransform12)，[getLayoutPosition](../harmonyos-references/js-apis-arkui-framenode.md#getlayoutposition12)，[getUserConfigBorderWidth](../harmonyos-references/js-apis-arkui-framenode.md#getuserconfigborderwidth12)，[getUserConfigPadding](../harmonyos-references/js-apis-arkui-framenode.md#getuserconfigpadding12)，[getUserConfigMargin](../harmonyos-references/js-apis-arkui-framenode.md#getuserconfigmargin12)）。
+FrameNode提供了查询节点相对窗口、父组件以及屏幕位置偏移的信息接口（[getPositionToWindow](../harmonyos-references/js-apis-arkui-framenode.md#getpositiontowindow12)，[getPositionToParent](../harmonyos-references/js-apis-arkui-framenode.md#getpositiontoparent12)，[getPositionToScreen](../harmonyos-references/js-apis-arkui-framenode.md#getpositiontoscreen12)，[getPositionToWindowWithTransform](../harmonyos-references/js-apis-arkui-framenode.md#getpositiontowindowwithtransform12)，[getPositionToParentWithTransform](../harmonyos-references/js-apis-arkui-framenode.md#getpositiontoparentwithtransform12)，[getPositionToScreenWithTransform](../harmonyos-references/js-apis-arkui-framenode.md#getpositiontoscreenwithtransform12)，[getLayoutPosition](../harmonyos-references/js-apis-arkui-framenode.md#getlayoutposition12)，[getUserConfigBorderWidth](../harmonyos-references/js-apis-arkui-framenode.md#getuserconfigborderwidth12)，[getUserConfigPadding](../harmonyos-references/js-apis-arkui-framenode.md#getuserconfigpadding12)，[getUserConfigMargin](../harmonyos-references/js-apis-arkui-framenode.md#getuserconfigmargin12)）。
+
+从API版本20开始，支持使用[getGlobalPositionOnDisplay](../harmonyos-references/js-apis-arkui-framenode.md#getglobalpositionondisplay20)接口获取FrameNode相对于全局屏幕的位置偏移。
 
 [getPositionToWindow](../harmonyos-references/js-apis-arkui-framenode.md#getpositiontowindow12)，[getPositionToParent](../harmonyos-references/js-apis-arkui-framenode.md#getpositiontoparent12)，[getPositionToScreen](../harmonyos-references/js-apis-arkui-framenode.md#getpositiontoscreen12)三个接口获取到的位置信息关系如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/VMA8_UEFTOiORXPvJlpXoA/zh-cn_image_0000002806145226.png?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE0E48C857A1667A6E11C9F88A45451485DAFC3AFF37D69C5805DA5125BFBEB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/DVew58x4SrqEITWL46HaQA/zh-cn_image_0000002810523762.png?HW-CC-KV=V1&HW-CC-Date=20261218T232717Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C01065E0C47E9EDB4B976BF1F32C45A17F56646AD0681F1CAEC36DC9089B36B)
 
 ```typescript
 import { NodeController, FrameNode, UIContext } from '@kit.ArkUI';
@@ -2099,7 +2101,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/WV5oLa0wTLy9QUYBTZAnFw/zh-cn_image_0000002834384983.png?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FC4DF34225B559F7A0D8CAB3714C0AFA8E3321CD20C0B4819DEB2A5F1D0EC77)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/9LSkEr8tTPa6qYlJx45huA/zh-cn_image_0000002838483697.png?HW-CC-KV=V1&HW-CC-Date=20261218T232717Z&HW-CC-Expire=31536000000&HW-CC-Sign=08EC41268F719190D2A869043B6488C5BEB3A16933DB43395FD1CEF7893A3663)
 
 ## 更新当前帧节点
 
@@ -2199,7 +2201,7 @@ struct ListNodeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/D8wI4ospS1WMW13tK8oEAA/zh-cn_image_0000002805985290.png?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BDFC09254B5932EB38511D16DF89B3523DF6D75C19CB38708E17BB46749DFFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/OJObcQTWRkK_vsi_ANRPcQ/zh-cn_image_0000002810363770.png?HW-CC-KV=V1&HW-CC-Date=20261218T232717Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DF30B35ED23D65255BF362791A352AD298A4F9391303116C280B0D93485A8C7)
 
 ## 判断节点是否处于渲染状态
 
@@ -2270,4 +2272,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/ts4JY_4vSDmf4_KZSSb84Q/zh-cn_image_0000002834464977.png?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC1ED0546CFC59CFE09B35AC7546CB6C4B768528E57EF49085A3D57538F19A9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/0LZXupsqTSKV3r-I5SXsug/zh-cn_image_0000002838523667.png?HW-CC-KV=V1&HW-CC-Date=20261218T232717Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B172E37A7A726D15C9F51A69E434783186ABC3E01CACF53D491A6DDC1A5D37B)

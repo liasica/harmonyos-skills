@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.net.netFirewall (网络防火墙)"
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > ArkTS API > @ohos.net.netFirewall (网络防火墙)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:40+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:1a0a233b0e062f7c329233983bcbd6d6c7592dea818e0f3224491bfa8917de80
+scraped_at: 2026-12-19T07:32:32+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2f8632b6590d7fde30dcf23318be571c28d9c5cdcefa430563bb817718f060ae
 ---
 
 本模块为应用程序提供网络防火墙能力。应用程序可以对机器进行防火墙规则设置和查询。
@@ -134,13 +134,13 @@ addNetFirewallRule(rule: NetFirewallRule): Promise<number>
 
 **说明** 
 
-1. 防火墙规则优先级说明（[setNetFirewallPolicy](js-apis-net-netfirewall.md#netfirewallsetnetfirewallpolicy)和[addNetFirewallRule](js-apis-net-netfirewall.md#netfirewalladdnetfirewallrule)无调用顺序要求）：
+1. 防火墙规则优先级说明（[setNetFirewallPolicy()](js-apis-net-netfirewall.md#netfirewallsetnetfirewallpolicy)和[addNetFirewallRule()](js-apis-net-netfirewall.md#netfirewalladdnetfirewallrule)无调用顺序要求）：
 
-   * 调用[setNetFirewallPolicy](js-apis-net-netfirewall.md#netfirewallsetnetfirewallpolicy)设置默认策略为阻止，调用[addNetFirewallRule](js-apis-net-netfirewall.md#netfirewalladdnetfirewallrule)新增显式规则，规则优先级由高到低为：
+   * 调用[setNetFirewallPolicy()](js-apis-net-netfirewall.md#netfirewallsetnetfirewallpolicy)设置默认策略为阻止，调用[addNetFirewallRule()](js-apis-net-netfirewall.md#netfirewalladdnetfirewallrule)新增显式规则，规则优先级由高到低为：
      + 显式阻止规则
      + 显式允许规则
      + 默认阻止策略
-   * 调用[setNetFirewallPolicy](js-apis-net-netfirewall.md#netfirewallsetnetfirewallpolicy)设置默认策略为允许，调用[addNetFirewallRule](js-apis-net-netfirewall.md#netfirewalladdnetfirewallrule)新增显式规则，规则优先级由高到低为：
+   * 调用[setNetFirewallPolicy()](js-apis-net-netfirewall.md#netfirewallsetnetfirewallpolicy)设置默认策略为允许，调用[addNetFirewallRule()](js-apis-net-netfirewall.md#netfirewalladdnetfirewallrule)新增显式规则，规则优先级由高到低为：
      + 显式允许规则
      + 显式阻止规则
      + 默认允许策略
@@ -654,7 +654,7 @@ netFirewall.getNetFirewallRule(100, 1).then((rule: netFirewall.NetFirewallRule) 
 
 **说明** 
 
-[getNetFirewallRules](js-apis-net-netfirewall.md#netfirewallgetnetfirewallrules)接口，仅支持ORDER\_BY\_RULE\_NAME字段。
+[getNetFirewallRules()](js-apis-net-netfirewall.md#netfirewallgetnetfirewallrules)接口，仅支持ORDER\_BY\_RULE\_NAME字段。
 
 **系统能力**：SystemCapability.Communication.NetManager.NetFirewall
 
@@ -724,7 +724,7 @@ netFirewall.getNetFirewallRule(100, 1).then((rule: netFirewall.NetFirewallRule) 
 
 **说明** 
 
-当[addNetFirewallRule](js-apis-net-netfirewall.md#netfirewalladdnetfirewallrule)的入参rule.type配置为RULE\_DNS时，该字段不能为空。
+当[addNetFirewallRule()](js-apis-net-netfirewall.md#netfirewalladdnetfirewallrule)的入参rule.type配置为RULE\_DNS时，该字段不能为空。
 
 **系统能力**：SystemCapability.Communication.NetManager.NetFirewall
 

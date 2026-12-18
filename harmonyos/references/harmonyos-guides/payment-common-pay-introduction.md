@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-commo
 title: 业务规则说明
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 通用收银台接入 > 业务规则说明
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:17+08:00
+scraped_at: 2026-12-19T07:28:45+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:fdbe8189739b01c4f816f036509074e62219fadf68088dc08dee7b4a4053cef3
+content_hash: sha256:0d447648e5a0355ccdb0fdb2d5155e14b6c3b5091698bf819f8d16448ff210f3
 ---
 
 **说明** 
@@ -40,7 +40,7 @@ Payment Kit通用收银台上可以包含多种支付方式，支持自由组合
 
 可参考如下表格格式填写配置提供：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Z51-RdmKRj6bVeEAT2ufww/zh-cn_image_0000002834386303.png?HW-CC-KV=V1&HW-CC-Date=20261215T145817Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAD844979EA70AC28BF12F20C8F1948AC1894889238E910CE7BD8CB3808AD0AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/7x8htKSzSGeQJ1UZRce3yA/zh-cn_image_0000002810365082.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=369CFC90E1D053A7974C08D6FEC4AE0F3F186D6D71401D7DD2476DD539CAC389)
 
 ## 约束与限制
 

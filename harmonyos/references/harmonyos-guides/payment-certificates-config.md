@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-certi
 title: 准备证书
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 开发准备 > 准备证书
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:17+08:00
+scraped_at: 2026-12-19T07:28:45+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:69a9eae2e5cac94ed95e706cf68de071a94648f82fe3ecae4de48af3ebaeee09
+content_hash: sha256:bb611f262370143657475efc899d0b10e2a7d9c9f4146139c0ece7c3a25c996c
 ---
 
 开发者接入华为支付开放API接口，需要通过证书来对请求内容及响应内容做签名和验证签名，以保证请求的安全性和可靠性。
@@ -18,7 +18,7 @@ content_hash: sha256:69a9eae2e5cac94ed95e706cf68de071a94648f82fe3ecae4de48af3eba
 
 证书使用如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/DiqbLB_sSYKYLYu70vFUTw/zh-cn_image_0000002834386291.png?HW-CC-KV=V1&HW-CC-Date=20261215T145816Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E555DD7FAF683098AE44D2E3CD7D45EE5A95E7B349A55267FF2F53BA75F5DA4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/M_LVIR3tRwiNFn7D6ptsZA/zh-cn_image_0000002810365072.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=12D0E505C2841DF643D52135EDB2812FF7664BDB5E6814A7A808A6317AAC1A51)
 
 ## 商户证书
 
@@ -42,7 +42,7 @@ content_hash: sha256:69a9eae2e5cac94ed95e706cf68de071a94648f82fe3ecae4de48af3eba
 * 商户需将生成的证书公钥上传到[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/)来获取证书ID，证书ID为请求华为支付开放API接口时请求头鉴权信息[PayMercAuth](../harmonyos-references/payment-model.md#paymercauth)对象中的authId字段以及订单信息参数[orderStr](../harmonyos-references/payment-model.md#orderstr)中的auth\_id字段。
 * 证书上传（参见[上传商户证书](payment-certificates-config.md#上传商户证书)）后，可以在“商户中心 > 证书管理 > 上传商户证书 > 证书ID”处获取。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/Qaux5bbcT7qAcdvo7fJcNg/zh-cn_image_0000002805986604.png?HW-CC-KV=V1&HW-CC-Date=20261215T145816Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D0FE5F5B3CC78FCD0D54C9BE73249F08E556C28E0FDDE9CE7E8C327FFD334D4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/GJLVpsVETBOXI4Qpv6J2FA/zh-cn_image_0000002838524971.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=437A05472F46AAA4A9DB34689E742A4D598D57D2F129AC96DC3DF231BB2956E3)
 
 ### 生成商户证书
 
@@ -52,7 +52,7 @@ content_hash: sha256:69a9eae2e5cac94ed95e706cf68de071a94648f82fe3ecae4de48af3eba
 
    登录[Node.js](https://nodejs.org/en/download/)官方网站，下载Node.js软件包。请选择LTS版本，并根据电脑操作系统选择对应的软件包。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/HPPbF4yqQP6nIL5FI059eQ/zh-cn_image_0000002834466287.png?HW-CC-KV=V1&HW-CC-Date=20261215T145816Z&HW-CC-Expire=31536000000&HW-CC-Sign=838A67A6F31D19E31F0E081DD3BB13E665756666740E17ABAE5A617C75A42238)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/sOIgbbZxRDi85SlJIiWmTQ/zh-cn_image_0000002810525068.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=845B1CD3EE5771EED2D5A61CD08135911D49F35828A6E9C0C7B6A73EAFB9850E)
 
    双击下载后的软件包进行安装。全部按照默认设置点击“Next”，直至“Finish”。安装过程中，Node.js会自动在系统的path环境变量中配置node.exe的目录路径。
 
@@ -62,7 +62,7 @@ content_hash: sha256:69a9eae2e5cac94ed95e706cf68de071a94648f82fe3ecae4de48af3eba
 
    打开命令行工具，输入**node -v**命令，能正常查询Node.js的版本号，说明Node.js执行环境配置完成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/jSpbRfehS_eBjkectBksyg/zh-cn_image_0000002806146534.png?HW-CC-KV=V1&HW-CC-Date=20261215T145816Z&HW-CC-Expire=31536000000&HW-CC-Sign=678B9A62DFF03C3B5C4FAEC329595669B9C04390096D527BC5758EC5E2679458)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/opVhyMycRJmJKS2D5MqEHg/zh-cn_image_0000002838485001.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA56E4DABDC4F372E595DA72E1EFE00504E0EC7B1277038C11BAD0B4BC9C4E75)
 2. 使用文本编辑器新建文件（编码为UTF-8），拷贝以下代码到文件中并保存命名为“generateKeyPair.js”。
 
    ```typescript
@@ -87,7 +87,7 @@ content_hash: sha256:69a9eae2e5cac94ed95e706cf68de071a94648f82fe3ecae4de48af3eba
 3. 打开命令行工具，进入generateKeyPair.js所在目录，执行**node generateKeyPair.js**命令。
 4. 从结果中拷贝生成的公私钥并保存。结果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/oT-H0otWTFCZZqA31K1QWg/zh-cn_image_0000002834386293.png?HW-CC-KV=V1&HW-CC-Date=20261215T145816Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA3839D14F3438BFF6A05402B4A4FD07D320DD227D7D1D7016D8FD1EB3AF44A9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/p7g-JB2FR6ebF5m0yzSbjA/zh-cn_image_0000002810365074.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=63F7D9B18747BDA75D7CD5E1D2EBC1068EAB060535C9B0081F6AFFAA37847041)
 
 **方式2：使用在线工具生成**
 
@@ -138,4 +138,4 @@ DQIDAQAB
 
 登录[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/)后，通过“商户中心 > 证书管理 > 华为支付证书”页签进行华为支付证书下载，该证书用于校验华为支付给商户业务系统发送的信息，如支付结果信息等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/K1BTaa2dQUyHm-bI5warTw/zh-cn_image_0000002805986606.png?HW-CC-KV=V1&HW-CC-Date=20261215T145816Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EAB707E179B55A136DF836A5BA99F7335E1B7F4A92C1BAE3739265A2B46D315)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/KXr6tN4eTeqobQiQwPwbPg/zh-cn_image_0000002838524973.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=D88208A487B0A7939B1843DA639A4BAC9D5EE0C3CFC49992ACA2E08CE3778466)

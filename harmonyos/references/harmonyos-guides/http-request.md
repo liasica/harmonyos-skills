@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/http-request
 title: 使用HTTP访问网络
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 访问网络 > 使用HTTP访问网络
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:31+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:f294cc02f0a76efa902f1f64be79d9c835d24c5511f52c624fd0c3736f00035a
+scraped_at: 2026-12-19T07:27:49+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:7f2ed10618bd2424fa12cb560027dee9a36281dde383a7c4abcfd3da1b78fcb3
 ---
 
 ## 场景介绍
 
-应用通过HTTP发起一个数据请求，支持常见的GET、POST、OPTIONS、HEAD、PUT、DELETE、TRACE、CONNECT方法。当前提供了2种HTTP请求方式，若请求发送或接收的数据量较少，可使用[HttpRequest.request](../harmonyos-references/js-apis-http.md#request)，若是大文件的上传或者下载，且关注数据发送和接收进度，可使用HTTP请求流式传输[HttpRequest.requestInStream](../harmonyos-references/js-apis-http.md#requestinstream10)。从API version 22开始，若是需要在“HTTP请求-响应”生命周期中的关键节点插入自定义逻辑，可以使用[HTTP拦截器](http-request.md#http拦截器)。
+应用通过HTTP发起一个数据请求，支持常见的GET、POST、OPTIONS、HEAD、PUT、DELETE、TRACE、CONNECT方法。当前提供了2种HTTP请求方式，若请求发送或接收的数据量较少，可使用[HttpRequest.request()](../harmonyos-references/js-apis-http.md#request)，若是大文件的上传或者下载，且关注数据发送和接收进度，可使用HTTP请求流式传输[HttpRequest.requestInStream()](../harmonyos-references/js-apis-http.md#requestinstream10)。从API version 22开始，若是需要在“HTTP请求-响应”生命周期中的关键节点插入自定义逻辑，可以使用[HTTP拦截器](http-request.md#http拦截器)。
 
 **说明** 
 
@@ -641,7 +641,7 @@ struct Index {
 
 **调试参考**
 
-* 通过API校验指定证书是否可信：可参考[networkSecurity.certVerification](../harmonyos-references/js-apis-networksecurity.md#networksecuritycertverification)。
+* 通过API校验指定证书是否可信：可参考[networkSecurity.certVerification()](../harmonyos-references/js-apis-networksecurity.md#networksecuritycertverification)。
 * 通过openssl命令校验域名服务器证书链是否被系统信任：hdc shell openssl s\_client -connect 主机名:端口 -CApath /etc/security/certificates -brief。若出现Verification: OK说明证书链可信。将-brief替换为-trace -showcerts可以打印详细的TLS握手信息。
 
 ### 证书锁定

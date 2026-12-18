@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 轴事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 基础输入事件 > 轴事件
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:53+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:2f4a648a25237b4a84a5ddfbd2e87156c6fa0523663b9cde644b22db3f78c4c7
+scraped_at: 2026-12-19T07:30:35+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2084be69507ffcb48159e4f3a42e2b564b40569ae491f46b5094509204655927
 ---
 
 轴事件是指当鼠标或触控板等带指针输入设备的指针位于组件区域内时，因操作滚轮、触控板双指沿特定方向（轴）滑动或触控板双指捏合时触发的事件。“轴”指二维坐标系中的方向，分为水平（X轴）和垂直（Y轴）。
@@ -52,8 +52,8 @@ onAxisEvent(event: Callback<AxisEvent>): T
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
 | action | [AxisAction](ts-appendix-enums.md#axisaction17) | 否 | 否 | 轴事件的动作类型。  **元服务API：** 从API version 17开始，该接口支持在元服务中使用。 |
-| x | number | 否 | 否 | 鼠标光标以目标组件为基准的[组件坐标系](../harmonyos-guides/arkui-glossary.md#组件坐标系)中的X坐标。  单位：vp  **元服务API：** 从API version 17开始，该接口支持在元服务中使用。 |
-| y | number | 否 | 否 | 鼠标光标以目标组件为基准的[组件坐标系](../harmonyos-guides/arkui-glossary.md#组件坐标系)中的Y坐标。  单位：vp  **元服务API：** 从API version 17开始，该接口支持在元服务中使用。 |
+| x | number | 否 | 否 | 鼠标光标以目标组件为基准的[组件坐标系](../harmonyos-guides/arkui-glossary.md#component-coordinate-system组件坐标系)中的X坐标。  单位：vp  **元服务API：** 从API version 17开始，该接口支持在元服务中使用。 |
+| y | number | 否 | 否 | 鼠标光标以目标组件为基准的[组件坐标系](../harmonyos-guides/arkui-glossary.md#component-coordinate-system组件坐标系)中的Y坐标。  单位：vp  **元服务API：** 从API version 17开始，该接口支持在元服务中使用。 |
 | windowX | number | 否 | 否 | 鼠标光标在当前应用窗口坐标系中的X坐标。  单位：vp  **元服务API：** 从API version 17开始，该接口支持在元服务中使用。 |
 | windowY | number | 否 | 否 | 鼠标光标在当前应用窗口坐标系中的Y坐标。  单位：vp  **元服务API：** 从API version 17开始，该接口支持在元服务中使用。 |
 | displayX | number | 否 | 否 | 鼠标光标在当前应用屏幕坐标系中的X坐标。  单位：vp  **元服务API：** 从API version 17开始，该接口支持在元服务中使用。 |
@@ -192,7 +192,7 @@ struct AxisEventExample {
 
 鼠标滚轮滚动时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/-2vM3TH4TIK7FjURANvSjg/zh-cn_image_0000002806147002.png?HW-CC-KV=V1&HW-CC-Date=20261215T145952Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD4C9E568B5500596974274ED789A8FBA58FC5D569A88ADC251225F13AE200E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/M8JlJMFAQuu3btsc9R_jJA/zh-cn_image_0000002838485463.png?HW-CC-KV=V1&HW-CC-Date=20261218T233035Z&HW-CC-Expire=31536000000&HW-CC-Sign=03F152A8FBB8C6E1C779969BFD925FB989333FEC4F45B700DF8A331F7C390061)
 
 ### 示例2（获取组件实时位置）
 
@@ -228,4 +228,4 @@ struct GetCurrentLocalPositionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/7JGOuzzbRlWuQLyxPTXzrA/zh-cn_image_0000002834466755.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145952Z&HW-CC-Expire=31536000000&HW-CC-Sign=932FAD3D8AF6F2CF395BC0B84E31D9659C6DB2DC6BB7FA83EAD6A4BA53C0BA23)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/abljkfHbQV-MQGZb-PYEkw/zh-cn_image_0000002810525530.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233035Z&HW-CC-Expire=31536000000&HW-CC-Sign=E39B27D8A7C647C4794ABA10C2CF62BD62CCDC6E095A0575F64003A8BECA700B)

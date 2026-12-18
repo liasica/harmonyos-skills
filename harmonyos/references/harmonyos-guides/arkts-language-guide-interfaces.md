@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-languag
 title: 接口
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > ArkTS语法 > 接口
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:18:58+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:8b99b5057111b874735c4a13136f064d1373bc214a9ad38f47d9d2f34f54eab7
+scraped_at: 2026-12-19T07:26:57+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:8098d535bbfd1c1833ac12d6679d82ae3fdf8492366b7b510dfe314e7a72a0b1
 ---
 
 接口是ArkTS中定义对象结构的重要方式。接口定义了一组属性和方法的契约，用于约束对象的结构，实现代码的解耦和复用。
@@ -480,7 +480,7 @@ console.info(`${strContainer.getValue()}`); // 'Hello'
 
 ### 接口作为类的类型约束
 
-接口可用作泛型参数的约束（如<T extends Comparable<T>>），限制类型参数必须实现指定接口，从而在泛型代码中安全调用接口成员。
+接口可用作类型参数的约束（如<T extends EquatableComparable<T>>），限制类型参数必须实现指定接口，从而在泛型代码中安全调用接口成员。
 
 ```typescript
 interface EquatableComparable<T> {

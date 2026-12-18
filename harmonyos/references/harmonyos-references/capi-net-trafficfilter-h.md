@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-
 title: net_trafficfilter.h
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > C API > 头文件 > net_trafficfilter.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:06+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:182592c8664ed81f821b93d12ead46a05a4f65f43f2438e969cb8a48e5973060
+scraped_at: 2026-12-19T07:32:36+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d7c21c1a07f80e31ae4196a5101f52c3a7b617417b2fff5efad28410ab5ea57f
 ---
 
 ## 概述
@@ -30,16 +30,16 @@ content_hash: sha256:182592c8664ed81f821b93d12ead46a05a4f65f43f2438e969cb8a48e59
 
 | 名称 | 描述 |
 | --- | --- |
-| [int32\_t OH\_TrafficFilter\_CreateRedirector(uint32\_t group\_id, uint32\_t priority, OH\_TrafficFilter\_Redirector\*\* redirector)](capi-net-trafficfilter-h.md#oh_trafficfilter_createredirector) | 创建流量重定向实例，用于将TCP流量重定向到代理服务器。资源管理：必须调用[OH\_TrafficFilter\_DestroyRedirector](capi-net-trafficfilter-h.md#oh_trafficfilter_destroyredirector)释放资源。如果该函数失败，不会返回有效的重定向器。 |
+| [int32\_t OH\_TrafficFilter\_CreateRedirector(uint32\_t group\_id, uint32\_t priority, OH\_TrafficFilter\_Redirector\*\* redirector)](capi-net-trafficfilter-h.md#oh_trafficfilter_createredirector) | 创建流量重定向实例，用于将TCP流量重定向到代理服务器。资源管理：必须调用[OH\_TrafficFilter\_DestroyRedirector()](capi-net-trafficfilter-h.md#oh_trafficfilter_destroyredirector)释放资源。如果该函数失败，不会返回有效的重定向器。 |
 | [int32\_t OH\_TrafficFilter\_DestroyRedirector(OH\_TrafficFilter\_Redirector\* redirector)](capi-net-trafficfilter-h.md#oh_trafficfilter_destroyredirector) | 销毁重定向实例并释放相关资源（包括规则），调用后句柄将失效。 |
-| [int32\_t OH\_TrafficFilter\_AddRedirectRule(OH\_TrafficFilter\_Redirector\* redirector, const OH\_TrafficFilter\_RedirectRule\* rule)](capi-net-trafficfilter-h.md#oh_trafficfilter_addredirectrule) | 添加TCP流量重定向规则，将匹配的流量重定向到指定的代理服务器。如需清除重定向规则，需要调用[OH\_TrafficFilter\_ClearRedirectRule](capi-net-trafficfilter-h.md#oh_trafficfilter_clearredirectrule)。 |
+| [int32\_t OH\_TrafficFilter\_AddRedirectRule(OH\_TrafficFilter\_Redirector\* redirector, const OH\_TrafficFilter\_RedirectRule\* rule)](capi-net-trafficfilter-h.md#oh_trafficfilter_addredirectrule) | 添加TCP流量重定向规则，将匹配的流量重定向到指定的代理服务器。如需清除重定向规则，需要调用[OH\_TrafficFilter\_ClearRedirectRule()](capi-net-trafficfilter-h.md#oh_trafficfilter_clearredirectrule)。 |
 | [int32\_t OH\_TrafficFilter\_ClearRedirectRule(OH\_TrafficFilter\_Redirector\* redirector)](capi-net-trafficfilter-h.md#oh_trafficfilter_clearredirectrule) | 清除所有重定向规则。 |
 | [int32\_t OH\_TrafficFilter\_QueryProcess(const OH\_TrafficFilter\_ConnectionInfo\* connection\_info, OH\_TrafficFilter\_ProcessInfo\* process\_info)](capi-net-trafficfilter-h.md#oh_trafficfilter_queryprocess) | 根据网络连接信息查询对应的进程信息。通过源IP、目的IP、源端口、目的端口和协议类型组成的五元组连接信息，查询发起该连接的进程信息。 |
-| [int32\_t OH\_TrafficFilter\_CreatePacketController(uint32\_t groupId, uint32\_t priority, const OH\_TrafficFilter\_Config\* config, OH\_TrafficFilter\_PacketController\*\* controller)](capi-net-trafficfilter-h.md#oh_trafficfilter_createpacketcontroller) | 创建报文控制器实例，用于拦截和过滤网络报文。资源管理：必须调用[OH\_TrafficFilter\_DestroyPacketController](capi-net-trafficfilter-h.md#oh_trafficfilter_destroypacketcontroller)释放资源。如果该函数失败，不会返回有效的控制器。 |
+| [int32\_t OH\_TrafficFilter\_CreatePacketController(uint32\_t groupId, uint32\_t priority, const OH\_TrafficFilter\_Config\* config, OH\_TrafficFilter\_PacketController\*\* controller)](capi-net-trafficfilter-h.md#oh_trafficfilter_createpacketcontroller) | 创建报文控制器实例，用于拦截和过滤网络报文。资源管理：必须调用[OH\_TrafficFilter\_DestroyPacketController()](capi-net-trafficfilter-h.md#oh_trafficfilter_destroypacketcontroller)释放资源。如果该函数失败，不会返回有效的控制器。 |
 | [int32\_t OH\_TrafficFilter\_DestroyPacketController(OH\_TrafficFilter\_PacketController\* controller)](capi-net-trafficfilter-h.md#oh_trafficfilter_destroypacketcontroller) | 销毁报文控制器实例并释放相关资源（包括规则），调用后句柄将失效。 |
 | [int32\_t OH\_TrafficFilter\_RegisterPacketCallback(OH\_TrafficFilter\_PacketController\* controller, OH\_TrafficFilter\_PacketCallback callback, void\* userData)](capi-net-trafficfilter-h.md#oh_trafficfilter_registerpacketcallback) | 注册一个回调函数用于处理拦截到的报文，当报文匹配到过滤规则时，将触发该回调。 |
 | [int32\_t OH\_TrafficFilter\_UnregisterPacketCallback(OH\_TrafficFilter\_PacketController\* controller)](capi-net-trafficfilter-h.md#oh_trafficfilter_unregisterpacketcallback) | 注销报文回调函数。 |
-| [int32\_t OH\_TrafficFilter\_AddPacketRule(OH\_TrafficFilter\_PacketController\* controller, const OH\_TrafficFilter\_FilterRule\* rule)](capi-net-trafficfilter-h.md#oh_trafficfilter_addpacketrule) | 添加报文过滤规则，当报文匹配到该规则时，将触发报文回调。如需清除过滤规则，需要调用[OH\_TrafficFilter\_ClearPacketRule](capi-net-trafficfilter-h.md#oh_trafficfilter_clearpacketrule)。 |
+| [int32\_t OH\_TrafficFilter\_AddPacketRule(OH\_TrafficFilter\_PacketController\* controller, const OH\_TrafficFilter\_FilterRule\* rule)](capi-net-trafficfilter-h.md#oh_trafficfilter_addpacketrule) | 添加报文过滤规则，当报文匹配到该规则时，将触发报文回调。如需清除过滤规则，需要调用[OH\_TrafficFilter\_ClearPacketRule()](capi-net-trafficfilter-h.md#oh_trafficfilter_clearpacketrule)。 |
 | [int32\_t OH\_TrafficFilter\_ClearPacketRule(OH\_TrafficFilter\_PacketController\* controller)](capi-net-trafficfilter-h.md#oh_trafficfilter_clearpacketrule) | 清除报文过滤规则。 |
 
 ## 函数说明
@@ -52,7 +52,7 @@ int32_t OH_TrafficFilter_CreateRedirector(uint32_t group_id, uint32_t priority, 
 
 **描述**
 
-创建流量重定向实例，用于将TCP流量重定向到代理服务器。资源管理：必须调用[OH\_TrafficFilter\_DestroyRedirector](capi-net-trafficfilter-h.md#oh_trafficfilter_destroyredirector)释放资源。如果该函数失败，不会返回有效的重定向器。
+创建流量重定向实例，用于将TCP流量重定向到代理服务器。资源管理：必须调用[OH\_TrafficFilter\_DestroyRedirector()](capi-net-trafficfilter-h.md#oh_trafficfilter_destroyredirector)释放资源。如果该函数失败，不会返回有效的重定向器。
 
 **需要权限：** ohos.permission.kernel.TRAFFIC\_FILTER
 
@@ -106,7 +106,7 @@ int32_t OH_TrafficFilter_AddRedirectRule(OH_TrafficFilter_Redirector* redirector
 
 **描述**
 
-添加TCP流量重定向规则，将匹配的流量重定向到指定的代理服务器。如需清除重定向规则，需要调用[OH\_TrafficFilter\_ClearRedirectRule](capi-net-trafficfilter-h.md#oh_trafficfilter_clearredirectrule)。
+添加TCP流量重定向规则，将匹配的流量重定向到指定的代理服务器。如需清除重定向规则，需要调用[OH\_TrafficFilter\_ClearRedirectRule()](capi-net-trafficfilter-h.md#oh_trafficfilter_clearredirectrule)。
 
 **需要权限：** ohos.permission.kernel.TRAFFIC\_FILTER
 
@@ -191,7 +191,7 @@ int32_t OH_TrafficFilter_CreatePacketController(
 
 **描述**
 
-创建报文控制器实例。用于拦截和过滤网络报文。资源管理：该实例占用系统资源，必须调用[OH\_TrafficFilter\_DestroyPacketController](capi-net-trafficfilter-h.md#oh_trafficfilter_destroypacketcontroller)释放资源。如果该函数失败，不会返回有效的控制器。
+创建报文控制器实例。用于拦截和过滤网络报文。资源管理：该实例占用系统资源，必须调用[OH\_TrafficFilter\_DestroyPacketController()](capi-net-trafficfilter-h.md#oh_trafficfilter_destroypacketcontroller)释放资源。如果该函数失败，不会返回有效的控制器。
 
 **需要权限：** ohos.permission.kernel.TRAFFIC\_FILTER
 
@@ -307,7 +307,7 @@ int32_t OH_TrafficFilter_AddPacketRule(
 
 **描述**
 
-添加报文过滤规则。单个[OH\_TrafficFilter\_FilterRule](capi-trafficfilter-oh-trafficfilter-filterrule.md)结构内的条件为逻辑与关系。添加到同一[OH\_TrafficFilter\_PacketController](capi-trafficfilter-oh-trafficfilter-packetcontroller.md)的多个规则为逻辑或关系。如需清除过滤规则，需调用[OH\_TrafficFilter\_ClearPacketRule](capi-net-trafficfilter-h.md#oh_trafficfilter_clearpacketrule)。
+添加报文过滤规则。单个[OH\_TrafficFilter\_FilterRule](capi-trafficfilter-oh-trafficfilter-filterrule.md)结构内的条件为逻辑与关系。添加到同一[OH\_TrafficFilter\_PacketController](capi-trafficfilter-oh-trafficfilter-packetcontroller.md)的多个规则为逻辑或关系。如需清除过滤规则，需调用[OH\_TrafficFilter\_ClearPacketRule()](capi-net-trafficfilter-h.md#oh_trafficfilter_clearpacketrule)。
 
 **需要权限：** ohos.permission.kernel.TRAFFIC\_FILTER
 

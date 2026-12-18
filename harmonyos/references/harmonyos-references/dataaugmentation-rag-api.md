@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/dataaugme
 title: rag（检索增强生成）
 breadcrumb: API参考 > 应用框架 > Data Augmentation Kit（数据增强服务） > ArkTS API > rag（检索增强生成）
 category: harmonyos-references
-scraped_at: 2026-12-15T23:01:01+08:00
+scraped_at: 2026-12-19T07:31:53+08:00
 doc_updated_at: 2026-11-20
-content_hash: sha256:1b07621fc36e77683dc78ba8ec20147b0b8fe4411d7116f25477250e50c97675
+content_hash: sha256:dff093c815a2698180e8c65b3882b1d70b9ce63e218d87b058d1a615fbd7a3ad
 ---
 
 本模块提供创建和关闭会话（[RagSession](dataaugmentation-rag-api.md#ragsession)）、流式请求大语言模型（[ChatLLM](dataaugmentation-rag-api.md#chatllm)）以及流式问答（[streamRun](dataaugmentation-rag-api.md#streamrun)）的能力。
@@ -37,7 +37,7 @@ RAG（Retrieval-Augmented Generation，检索增强生成）模块提供基于�
 
 ### UML类图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/x1MzSEcPTdeXRgD-cxwgow/zh-cn_image_0000002806148134.png?HW-CC-KV=V1&HW-CC-Date=20261215T150100Z&HW-CC-Expire=31536000000&HW-CC-Sign=25E50FD350C238F4ED3B637501B838688F1AC503DB0B721787C9775BAE8B0A36)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/2XDIuuoGQcGnBrOsykCERQ/zh-cn_image_0000002838486587.png?HW-CC-KV=V1&HW-CC-Date=20261218T233152Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7E631BEE69FFC749401875A28FDA3AF5970A5FA527B9E4083982D1BCDE62B4A)
 
 ## 导入模块
 

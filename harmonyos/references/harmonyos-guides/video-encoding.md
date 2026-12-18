@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-encodin
 title: 视频编码
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码 > 视频编码
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:47+08:00
+scraped_at: 2026-12-19T07:28:10+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:9cdc9ac3b744bf1e3fd45985260710aa43c03706c2566df9a80847c02980196c
+content_hash: sha256:4bbe710fc49d3f1ec873f4a9a36db7d13f656308ad6e49c4548b6b3b877016b2
 ---
 
 视频编码是多媒体处理流程中的重要环节，功能是将未压缩的视频数据压缩成视频码流，旨在降低原始视频数据的大小以便存储或传输。视频编码支持同步模式与异步模式两种运行机制，两者主要区别为buffer获取方式的同异步之分，开发者可根据自身业务选择适合的接口调用模式。
@@ -53,7 +53,7 @@ AVCodec支持的视频编码格式请参考[视频编码](avcodec-support-format
 
 **图1** 状态机调用关系示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/Wj_G1sW8R-GDnQ1igiJjdw/zh-cn_image_0000002805985966.png?HW-CC-KV=V1&HW-CC-Date=20261215T145747Z&HW-CC-Expire=31536000000&HW-CC-Sign=482239621948BDC6548E41FCCA7AF05F43B7AB2F48C67E428F9ED1557EF87424)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/H21eQ-19T5WeCoqc6MS0lA/zh-cn_image_0000002838524339.png?HW-CC-KV=V1&HW-CC-Date=20261218T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC39543ACE4AEFF857C5856459473068769D111B691D34A58E8C47F2A9DB5DBF)
 
 ## 开发指导
 
@@ -64,7 +64,7 @@ AVCodec支持的视频编码格式请参考[视频编码](avcodec-support-format
 * 虚线表示可选。
 * 实线表示必选。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/DLyBcmeOTW2LigRZArKHtw/zh-cn_image_0000002834465649.png?HW-CC-KV=V1&HW-CC-Date=20261215T145747Z&HW-CC-Expire=31536000000&HW-CC-Sign=4013B377D18499685EC711E65DF2B1A05C37C175B94221C0439A95623508AAA1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/VubmU-oCRR6UoV26KFlocw/zh-cn_image_0000002810524438.png?HW-CC-KV=V1&HW-CC-Date=20261218T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C2028927311D7DDEC70D0A04B6F78D1E95D1EA761B6BDFA92FA4CE01156AEED)
 
 ### 在 CMake 脚本中链接动态库
 
@@ -873,7 +873,7 @@ target_link_libraries(sample PUBLIC libnative_media_venc.so)
 
    **图3** NV12图像排布示意图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/12iblYuZQpyJpjwa2pH_ew/zh-cn_image_0000002806145900.png?HW-CC-KV=V1&HW-CC-Date=20261215T145747Z&HW-CC-Expire=31536000000&HW-CC-Sign=758A938A489C1EA3B8331EF3320786F811A127CC4FEF945CF3A5F80BC04A783E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/0RKP_I_eQqSQmWmopFVnGg/zh-cn_image_0000002838484371.png?HW-CC-KV=V1&HW-CC-Date=20261218T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=153488CFFC73B4BD1867F2A142A577295D3773C7053879AFC53502FFF04FB203)
 
    添加头文件。
 
@@ -948,11 +948,11 @@ target_link_libraries(sample PUBLIC libnative_media_venc.so)
 
    **图4** YUVI420图像排布示意图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/go8vw5PMSQSHQke1H0D7Ew/zh-cn_image_0000002834385659.png?HW-CC-KV=V1&HW-CC-Date=20261215T145747Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB21DD8E8D76230B6D3A165DD0CB9626963AFB0B6C82A56644629AF75C1B2249)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/lYHpctW2RB2YQDA94hWPmA/zh-cn_image_0000002810364444.png?HW-CC-KV=V1&HW-CC-Date=20261218T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=5860CBAA76C8CE9DE5F2523955CAD534BE90E75D0266AC0C47AEBBAEB756F30D)
 
    **图5** RGBA1010102图像排布示意图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/p39kf0kKTsGnUJnIx83XSQ/zh-cn_image_0000002805985968.png?HW-CC-KV=V1&HW-CC-Date=20261215T145747Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C5C4B4FECB41B3340DDEF115E9D170BA5E0E1BC3D1D46C7D112B92F59F55779)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/2hokf4aGSxSDN2-BWcCvxA/zh-cn_image_0000002838524341.png?HW-CC-KV=V1&HW-CC-Date=20261218T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF31ED07971AFA90B7F4B367D00649D9444340D5B0F7341314D999B4214DB205)
 9. 通知编码器结束。
 
    在编码过程中，当最后一帧数据被送入编码输入队列时，需要设置bufferInfo的flag标识为AVCODEC\_BUFFER\_FLAGS\_EOS，通知编码器输入结束。

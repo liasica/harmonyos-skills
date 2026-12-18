@@ -3,14 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-trig
 title: 使用JSVM-API感知JSVM引擎生命周期管理
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API感知JSVM引擎生命周期管理
 category: harmonyos-guides
-scraped_at: 2026-09-02T15:00:17+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:61be7f671fefdf42bf497854b93b1d7aea93aa182732d3fd28a3f4c0bbdf85e6
+scraped_at: 2026-12-19T07:29:05+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:fc03051b1e85d3c4261121559c023e207d4fe2e63cf21155d4752b12b524c806
 ---
 
 ## 简介
 
 JSVM-API提供了注册回调函数的能力，用于监测JavaScript虚拟机的内存GC。开发者可以在垃圾回收前后添加自定义逻辑，从而在垃圾回收时执行优化、调试或性能监控操作。
+
+从API版本18开始，支持通过[OH\_JSVM\_AddHandlerForGC](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_addhandlerforgc)与[OH\_JSVM\_RemoveHandlerForGC](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_removehandlerforgc)注册和移除在垃圾回收前后触发的自定义回调。
 
 ## 基本概念
 

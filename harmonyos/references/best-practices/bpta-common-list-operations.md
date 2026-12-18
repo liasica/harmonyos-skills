@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-common-lis
 title: 常见列表操作
 breadcrumb: 最佳实践 > 布局与弹窗 > 常见列表操作
 category: best-practices
-scraped_at: 2026-12-16T17:15:16+08:00
-doc_updated_at: 2026-11-24
-content_hash: sha256:a77a2ec9d77e541a53f5ddd9bf2204a46b071980112b1ee6f53c7f81f1eb7838
+scraped_at: 2026-12-19T07:35:24+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:bd7573fb96c90267ea99d28911cae241b52bfabd60a34ef5aa3921b2a84ca72f
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ content_hash: sha256:a77a2ec9d77e541a53f5ddd9bf2204a46b071980112b1ee6f53c7f81f1e
 
 列表滚动主要通过List组件的scroller参数绑定一个[Scroller](../harmonyos-references/ts-container-scroll.md#scroller)对象，进行列表的滚动控制。
 
-```screen
+```typescript
 private scroller: Scroller = new Scroller();
 @StorageProp('topRectHeight') topRectHeight: number = 0;
 
@@ -32,11 +32,11 @@ private scroller: Scroller = new Scroller();
 
 根据滚动位置的不同，本文介绍列表滚动常见的三种形式：滚动到底部、滚动到指定索引、指定偏移量滚动，其实现方式如下：
 
-**滚动到底部：**通过initialIndex或者[scrollToIndex()](../harmonyos-references/ts-container-scroll.md#scrolltoindex)接口实现。
+**滚动到底部：** 通过initialIndex或者[scrollToIndex()](../harmonyos-references/ts-container-scroll.md#scrolltoindex)接口实现。
 
 * 使用List组件的[ListOptions对象说明](../harmonyos-references/ts-container-list.md#listoptions18对象说明)-initialIndex设置列表初始化显示到最后一个ListItem的位置。
 
-  ```screen
+  ```typescript
   List({ space: 20, initialIndex: this.arr.length - 1, scroller: this.scroller }) {
 
     ForEach(this.arr, (item: number) => {
@@ -50,25 +50,25 @@ private scroller: Scroller = new Scroller();
   ```
 * 使用[scrollToIndex()](../harmonyos-references/ts-container-scroll.md#scrolltoindex)接口实现滚动到最后一个ListItem的索引位置。
 
-  ```screen
+  ```typescript
   this.scroller.scrollToIndex(this.arr.length - 1);
   ```
 
   需要注意的是，scrollToIndex与initialIndex都能实现滚动到底部（最后一个ListItem），若ListItem高度过高则不能展示到最底部，可以搭配使用[scrollEdge()](../harmonyos-references/ts-container-scroll.md#scrolledge)滚动到列表底部。
 
-  ```screen
+  ```typescript
   this.scroller.scrollEdge(Edge.Bottom);
   ```
 
-**滚动到指定索引：**通过[scrollToIndex()](../harmonyos-references/ts-container-scroll.md#scrolltoindex)接口滚动到列表数组的指定索引Index。
+**滚动到指定索引：** 通过[scrollToIndex()](../harmonyos-references/ts-container-scroll.md#scrolltoindex)接口滚动到列表数组的指定索引Index。
 
 **说明** 
 
 在使用scrollToIndex()等场景时，若滚动过程中ListItem大小动态变化，将会导致获取到的currentOffset不准确，无法准确的跳转到指定位置。可以使用[childrenMainSize()](../harmonyos-references/ts-container-list.md#childrenmainsize12)给ListItem固定高度，该属性通过向List组件提供所有子组件在主轴方向的大小信息，确保List组件能够维护其滚动位置准确性。
 
-**指定偏移量滚动：**通过[scrollTo()](../harmonyos-references/ts-container-scroll.md#scrollto)接口实现，可以配置上下偏移量、左右偏移量以及动画方式。
+**指定偏移量滚动：** 通过[scrollTo()](../harmonyos-references/ts-container-scroll.md#scrollto)接口实现，可以配置上下偏移量、左右偏移量以及动画方式。
 
-```screen
+```typescript
 Button('scroll 200')
   .height('5%')
   .onClick(() => {
@@ -86,7 +86,7 @@ Button('scroll 200')
 
 当列表项过多时，通常需要监听列表的滚动偏移量，基于此来展示额外信息或辅助功能。例如，在选择商品时，滚动至一定距离后，用户希望能返回顶部，就需要进行滚动监听。通过在List组件的[onWillScroll()](../harmonyos-references/ts-container-scrollable-common.md#onwillscroll12)或者[onDidScroll()](../harmonyos-references/ts-container-scrollable-common.md#ondidscroll12)方法里面执行scroller.currentOffset()实时监听位移偏移量。
 
-```screen
+```typescript
 .onWillScroll(() => {
   // Trigger before scrolling component scrolling.
   console.info('currentOffset:' + this.scroller.currentOffset().yOffset)
@@ -99,17 +99,17 @@ Button('scroll 200')
 
 **说明** 
 
-scroller.currentOffset()偏移量是相对于组件最顶端的偏移量，并非相对于当前显示Item的偏移量。如果想要获取此次滚动偏移量，可以通过onWillScroll()或者onDidScroll()接口的回调参数获取。onwillscroll()中回调的偏移量为计算得到的将要滚动的偏移量值，并非最终实际滚动偏移。可以通过该回调返回值指定Scroll将要滚动的偏移。具体可参考：[示例1（设置scroller控制器）](../harmonyos-references/ts-container-scroll.md#示例1设置scroller控制器)。
+scroller.currentOffset()偏移量是相对于组件最顶端的偏移量，并非相对于当前显示Item的偏移量。如果想要获取此次滚动偏移量，可以通过onWillScroll()或者onDidScroll()接口的回调参数获取。onWillScroll()中回调的偏移量为计算得到的将要滚动的偏移量值，并非最终实际滚动偏移。可以通过该回调返回值指定Scroll将要滚动的偏移。具体可参考：[示例1（设置scroller控制器）](../harmonyos-references/ts-container-scroll.md#示例1设置scroller控制器)。
 
 ### 嵌套滚动
 
 嵌套滚动是指多个滚动容器相互嵌套，并能协同工作的滚动机制。例如：在移动端应用中，一个页面整体可以垂直滚动，而其中某个子组件（如Tab内容、评论区、图片列表）也支持独立滚动。根据滚动对象的不同，嵌套滚动主要分为Scroll组件嵌套List组件、Web组件嵌套List组件、List组件嵌套List组件等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/oy8p_t2mQO2TOAw3QE199g/zh-cn_image_0000002806947282.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA160134238DFB1426FC9140C3DBDFBEB6E114BDC455FF2D4C7ECE7A98886360 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/_alCZvvmQN21IfSRVTQWow/zh-cn_image_0000002810585812.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=82C14EDB76F9D9465D89152A428633F154FC5D46969DAF379C10F4A902871251)
 
 * List组件与Scroll组件的嵌套滚动：[示例2（嵌套滚动实现方式一）](../harmonyos-references/ts-container-scroll.md#示例2嵌套滚动实现方式一)
 * Web组件与List组件嵌套：[Web组件嵌套滚动](../doccenter-capabilities/web-nested-scrolling.md)
-* List组件与List组件嵌套滚动：[双层嵌套List中LazyForEach如何正常生效](bpta-common-list-operations.md#section19211347152113)
+* List组件与List组件嵌套滚动：[双层嵌套List中LazyForEach如何正常生效](bpta-common-list-operations.md#双层嵌套List中LazyForEach如何正常生效)
 
 **说明** 
 
@@ -117,7 +117,7 @@ scroller.currentOffset()偏移量是相对于组件最顶端的偏移量，并�
 
 ### 滚动效果
 
-列表滚动效果指的是当用户通过上下或左右滚动屏幕来浏览超出当前视口范围的内容时，列表项如何平滑地进入和离开视口，以及在此过程中可能伴随的视觉效果，例如单边回弹、滚动过程中禁用滚动、列表项左滑等**。**
+列表滚动效果指的是当用户通过上下或左右滚动屏幕来浏览超出当前视口范围的内容时，列表项如何平滑地进入和离开视口，以及在此过程中可能伴随的视觉效果，例如单边回弹、滚动过程中禁用滚动、列表项左滑等 **。**
 
 **单边回弹效果：**
 
@@ -125,7 +125,7 @@ scroller.currentOffset()偏移量是相对于组件最顶端的偏移量，并�
 
 * 在[onDidScroll()](../harmonyos-references/ts-container-scrollable-common.md#ondidscroll12)里获取currentOffset().yOffset，然后拿获取的值与0比较，当其值小于等于0时，说明已到达或超越顶部，此时设置[edgeEffect](../harmonyos-references/ts-container-scrollable-common.md#edgeeffect11)属性设置边缘滚动效果。
 
-  ```screen
+  ```typescript
   List({ space: 20, initialIndex: 0, scroller: this.scroller }) {
     // ...
   }
@@ -139,7 +139,7 @@ scroller.currentOffset()偏移量是相对于组件最顶端的偏移量，并�
   ```
 * 通过[onScrollIndex()](../harmonyos-references/ts-container-list.md#onscrollindex)实现单边回弹效果，List显示区域内第一个子组件的索引值为0时，说明已到达顶部，此时设置[edgeEffect](../harmonyos-references/ts-container-scrollable-common.md#edgeeffect11)属性设置边缘滚动效果。
 
-  ```screen
+  ```typescript
   .edgeEffect(this.isTop ? EdgeEffect.Spring : EdgeEffect.None)
   .onScrollIndex((firstIndex: number) => {
     this.isTop = firstIndex === 0;
@@ -149,24 +149,24 @@ scroller.currentOffset()偏移量是相对于组件最顶端的偏移量，并�
 
 当List组件内容大小小于组件自身时，默认不开启滚动效果，可以设置[edgeEffect](../harmonyos-references/ts-container-scrollable-common.md#edgeeffect11)(EdgeEffect.Spring, { alwaysEnabled: true })开启滚动效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/D1kswF9hTF6HkLqwQgs5Mg/zh-cn_image_0000002806947278.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=40C2728B8A90626A2A136A97E3FCA633184B2E7FBF811296A995FAC83CC7E140 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/E5earF-qQTCAfGf0rhWYzg/zh-cn_image_0000002838585733.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0F8263D10D75BCFC8CD6AD5F4CE71AB72623837E293EA79D88B36E1C154C2FB)
 
-**滚动过程中禁用滚动：**可以通过enabled(false)关闭滚动使能，但是如果是惯性滚动触发的，List仍然能依靠惯性滚动一段距离。如果想要实现禁用滚动及惯性滚动，可使用以下2种方式：
+**滚动过程中禁用滚动：** 可以通过enabled(false)关闭滚动使能，但是如果是惯性滚动触发的，List仍然能依靠惯性滚动一段距离。如果想要实现禁用滚动及惯性滚动，可使用以下2种方式：
 
 * 设置[enableScrollInteraction(false)](../harmonyos-references/ts-container-list.md#enablescrollinteraction10)来禁用List滚动。
 * 在列表开始滚动时触发[onScrollFrameBegin](../harmonyos-references/ts-container-list.md#onscrollframebegin9)事件，事件参数传入即将发生的滚动量，在事件处理函数中根据应用场景计算实际需要的滚动量，并将其作为事件处理函数的返回值返回，列表将按照返回值的实际滚动量进行滚动，例如，可以将返回值设置为0，则表示不滚动。
 
-  ```screen
+  ```typescript
   .onScrollFrameBegin((offset: number, state: ScrollState) => {
     return { offsetRemain: 0 } // If the return value is set to 0, it means that there will be no scrolling.
   })
   ```
 
-**列表项左滑：**通过给列表项ListItem添加SwiperAction组件实现，可以实现左滑删除、置顶等功能。具体实现方案和示例代码请参见下一章节[案例一：实现简单聊天列表](bpta-common-list-operations.md#section312414023718)中的左滑删除/置顶。
+**列表项左滑：** 通过给列表项ListItem添加SwiperAction组件实现，可以实现左滑删除、置顶等功能。具体实现方案和示例代码请参见下一章节[案例一：实现简单聊天列表](bpta-common-list-operations.md#案例一实现简单聊天列表)中的左滑删除/置顶。
 
-**循环滚动：**当用户滚动到列表的末尾或开头时，列表会自动循环回到开头或结尾。例如，实现一个可左右滑动的循环滚动列表，可以通过[onScrollFrameBegin](../harmonyos-references/ts-container-list.md#onscrollframebegin9)事件计算当前的滚动偏移量和即将发生的滚动量之和，与ListItem的总宽度作比较，从而判断用户是左滑还是右滑，计算出列表滚动时实际需要的滚动量，示例代码如下：
+**循环滚动：** 当用户滚动到列表的末尾或开头时，列表会自动循环回到开头或结尾。例如，实现一个可左右滑动的循环滚动列表，可以通过[onScrollFrameBegin](../harmonyos-references/ts-container-list.md#onscrollframebegin9)事件计算当前的滚动偏移量和即将发生的滚动量之和，与ListItem的总宽度作比较，从而判断用户是左滑还是右滑，计算出列表滚动时实际需要的滚动量，示例代码如下：
 
-```screen
+```typescript
 .onScrollFrameBegin((offset: number, state: ScrollState) => {
   let currentOffset = this.scroller.currentOffset().xOffset;
   let newOffset = currentOffset + offset;
@@ -180,7 +180,7 @@ scroller.currentOffset()偏移量是相对于组件最顶端的偏移量，并�
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/8IqYAmQiS62DeufhShCrsQ/zh-cn_image_0000002806947276.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BAC2BC34F03FCBA6AE2F09B5ABEE18804B4D8A92570B374D519D744E9B6F7D6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/1VBdbhFrTDKsnXC_QNliVQ/zh-cn_image_0000002838705747.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B52D59453FBA026E949568B755E57264A199790F35062FA79A341E3BA9952E2)
 
 ## 列表排版
 
@@ -190,15 +190,15 @@ scroller.currentOffset()偏移量是相对于组件最顶端的偏移量，并�
 
 列表内容显示的方式决定了用户能否快速获取信息，直接影响整体的视觉体验和交互效率。主要包括边栏索引、列表底部留白、列表吸顶、边缘模糊效果等，具体说明和实现方式如下：
 
-**边栏索引：**可以通过监听List组件的onScrollIndex事件来实现，右侧索引栏需要使用字母表索引组件[AlphabetIndexer](../harmonyos-references/ts-container-alphabet-indexer.md)。具体请参见：[响应滚动位置](../harmonyos-guides/arkts-layout-development-create-list.md#响应滚动位置)
+**边栏索引：** 可以通过监听List组件的onScrollIndex事件来实现，右侧索引栏需要使用字母表索引组件[AlphabetIndexer](../harmonyos-references/ts-container-alphabet-indexer.md)。具体请参见：[响应滚动位置](../harmonyos-guides/arkts-layout-development-create-list.md#响应滚动位置)
 
-**列表底部留白：**可以通过[contentEndOffset](../harmonyos-references/ts-container-list.md#contentendoffset11)设置内容区末尾偏移量。列表滚动到末尾位置时，列表内容与列表显示区域边界保留指定距离。
+**列表底部留白：** 可以通过[contentEndOffset](../harmonyos-references/ts-container-list.md#contentendoffset11)设置内容区末尾偏移量。列表滚动到末尾位置时，列表内容与列表显示区域边界保留指定距离。
 
-**列表吸顶：**List组件的sticky属性配合ListItemGroup组件使用，用于设置ListItemGroup中的头部组件是否呈现吸顶效果或者尾部组件是否呈现吸底效果。通过给List组件设置sticky属性为StickyStyle.Header，即可实现列表的粘性标题效果。如果需要支持吸底效果，可以通过footer参数初始化ListItemGroup的底部组件，并将sticky属性设置为StickyStyle.Footer。具体请参见：[添加粘性标题](../harmonyos-guides/arkts-layout-development-create-list.md#添加粘性标题)
+**列表吸顶：** List组件的sticky属性配合ListItemGroup组件使用，用于设置ListItemGroup中的头部组件是否呈现吸顶效果或者尾部组件是否呈现吸底效果。通过给List组件设置sticky属性为StickyStyle.Header，即可实现列表的粘性标题效果。如果需要支持吸底效果，可以通过footer参数初始化ListItemGroup的底部组件，并将sticky属性设置为StickyStyle.Footer。具体请参见：[添加粘性标题](../harmonyos-guides/arkts-layout-development-create-list.md#添加粘性标题)
 
-**边缘模糊效果：**例如实现List上下渐隐效果，可以在List组件上添加overlay浮层，通过linearGradient属性给overlay叠加模糊渐变效果实现。
+**边缘模糊效果：** 例如实现List上下渐隐效果，可以在List组件上添加overlay浮层，通过linearGradient属性给overlay叠加模糊渐变效果实现。
 
-```screen
+```typescript
 @Builder
 overlayBuilder() {
   Stack().width('100%').height('100%')
@@ -229,9 +229,9 @@ build() {
     .overlay(this.overlayBuilder())
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/mxtQPIY_S2q19tkTHHcrlw/zh-cn_image_0000002806947286.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=D48C38A4B12686224F3B337395CE81D7EDDB4B01609EBC6DFC6F4F13D2C18EEE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/dhbuEHN7Svq_byPqC32McQ/zh-cn_image_0000002810425828.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E53B9EE83533DCE3E5027919082254A4CEDE82A7580B684B2A99E541FAE0DCE)
 
-**折叠展开：**列表项的折叠与展开用途广泛，常用于信息清单的展示、填写等应用场景。通过改变ListItem的状态，来控制每个列表项是否展开，并通过animation和animateTo来实现展开与折叠过程中的动效效果。具体请参见：**[折叠与展开](../harmonyos-guides/arkts-layout-development-create-list.md#折叠与展开)**
+**折叠展开：** 列表项的折叠与展开用途广泛，常用于信息清单的展示、填写等应用场景。通过改变ListItem的状态，来控制每个列表项是否展开，并通过animation和animateTo来实现展开与折叠过程中的动效效果。具体请参见： **[折叠与展开](../harmonyos-guides/arkts-layout-development-create-list.md#折叠与展开)**
 
 ## 列表数据更新
 
@@ -241,9 +241,9 @@ build() {
 
 列表刷新指的是在不重新加载整个页面或组件的前提下，根据新的数据源动态地对列表内容进行刷新、替换或局部更新，主要方式包括上拉加载、下拉刷新、左右滚动刷新、局部数据刷新。
 
-**上拉加载：**在列表底部添加LoadingProgress()组件用于显示加载动画，并在onScrollIndex()回调中判断显示区域是否到底，当显示到底时加载更多数据。示例如下：
+**上拉加载：** 在列表底部添加LoadingProgress()组件用于显示加载动画，并在onScrollIndex()回调中判断显示区域是否到底，当显示到底时加载更多数据。示例如下：
 
-```screen
+```typescript
 List({ space: 20 }) {
   ForEach(this.arr, (item: number) => {
     ListItem() {
@@ -277,11 +277,11 @@ List({ space: 20 }) {
 })
 ```
 
-**下拉刷新：**可通过[Refresh](../harmonyos-references/ts-container-refresh.md)容器进行页面下拉操作并绑定显示刷新动效的容器组件，实现下拉刷新效果。具体实现方案和示例代码请参见下一章节[案例一：实现简单聊天列表](bpta-common-list-operations.md#section312414023718)中的下拉加载更多聊天记录。
+**下拉刷新：** 可通过[Refresh](../harmonyos-references/ts-container-refresh.md)容器进行页面下拉操作并绑定显示刷新动效的容器组件，实现下拉刷新效果。具体实现方案和示例代码请参见下一章节[案例一：实现简单聊天列表](bpta-common-list-operations.md#案例一实现简单聊天列表)中的下拉加载更多聊天记录。
 
-**左右滚动刷新：**由于refresh没有横滑交互，可以使用Column容器包裹refresh，然后给Column容器设置rotate属性使其旋转90度。
+**左右滚动刷新：** 由于refresh没有横滑交互，可以使用Column容器包裹refresh，然后给Column容器设置rotate属性使其旋转90度。
 
-```screen
+```typescript
 Column() {
   Refresh({ refreshing: $$this.isRefreshing }) {
     List({ space: 10 }) {
@@ -335,11 +335,11 @@ Column() {
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/yB6Rcf-YSLGwWDcEJxcHMg/zh-cn_image_0000002835546919.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=91BDC9D7918A4759D9528CE48008B5554D6A0465C4B542E9F1DFAB3109788449 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/AW_2DwbNScmeWle-jE6TVQ/zh-cn_image_0000002810585814.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=035C41FFDA14EACED158DDF38DFFC5B69319F5C3DE7BFF76BED038F2FE959A11)
 
-**局部数据刷新：**通过直接修改单一ListItem的数据源即可实现。
+**局部数据刷新：** 通过直接修改单一ListItem的数据源即可实现。
 
-```screen
+```typescript
 Button('Partial_Refresh')
   .height('5%')
   .margin({ top: 8, bottom: 8 })
@@ -352,7 +352,7 @@ Button('Partial_Refresh')
 
 增删列表项是指用户可以动态地向列表中添加新项或从列表中删除已有项，通常伴随着数据更新与界面刷新。使用数组的Push()、Pop()或splice()等方法即可实现插入列表项、删除列表项、删除ListItem子元素等操作。
 
-```screen
+```typescript
 public addData(index: number, data: TextClass): void {
   this.dataArray.splice(index, 0, data);
   this.notifyDataAdd(index);
@@ -368,9 +368,9 @@ public pushData(data: TextClass): void {
 
 保持可见区域内容是指在用户滚动列表时，确保当前正在查看的内容不会因为数据更新、界面刷新或组件重新渲染而被替换或消失。例如在一些动态更新的列表中，如聊天消息、任务状态更新、股票行情等，如果每次更新都重新加载整个列表，可能会导致用户正在查看的内容被顶上去或消失，造成体验中断。针对此需求，主要有两种解决方案，参考如下：
 
-**方案一：**使用[maintainVisibleContentPosition](../harmonyos-references/ts-container-list.md#maintainvisiblecontentposition12)设置显示区域上方插入或删除数据时是否要保持可见内容位置不变。需要注意的是，此方案只有在[LazyForEach：数据懒加载](../harmonyos-guides/arkts-rendering-control-lazyforeach.md)场景下才能生效。
+**方案一：** 使用[maintainVisibleContentPosition](../harmonyos-references/ts-container-list.md#maintainvisiblecontentposition12)设置显示区域上方插入或删除数据时是否要保持可见内容位置不变。需要注意的是，此方案只有在[LazyForEach：数据懒加载](../harmonyos-guides/arkts-rendering-control-lazyforeach.md)场景下才能生效。
 
-```screen
+```typescript
 List({ space: 3 }) {
   LazyForEach(this.data, (item: TextClass) => {
     ListItem() {
@@ -388,11 +388,11 @@ List({ space: 3 }) {
 .maintainVisibleContentPosition(true)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/9X5BlppJRmiN0qTD2swSWw/zh-cn_image_0000002807107196.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CA91DA7EC0741CD2312B98A60C82434FBBAA5CB1A1D2AE4635249EEE7BA6131 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/wIMFhclrSxW5X-J8wMnqiQ/zh-cn_image_0000002838585735.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9E460C58A4044B366686F3F290C06AE58CDCDBA609ED25A7B93D7D535BA7321)
 
-**方案二：**可以给List添加scroller控制器，将列表跳回至原先所在位置this.scroller.scrollToIndex，示例代码如下：
+**方案二：** 可以给List添加scroller控制器，将列表跳回至原先所在位置this.scroller.scrollToIndex，示例代码如下：
 
-```screen
+```typescript
 @State isRefreshing: boolean = false;
 @State arr: String[] = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10'];
 // Used to control the scrolling position of the list and maintain consistency of the view after refreshing
@@ -436,7 +436,7 @@ build() {
 
 ## 列表拖拽
 
-列表拖拽指的是用户通过长按或点击并拖动某个列表项ListItem，将其移动到另一个位置或区域的操作。这种交互通常用于列表项优先级调整、列表排序等。可以通过List组件的拖拽方法[onItemDragStart()](../harmonyos-references/ts-container-list.md#onitemdragstart8)和[onItemDragMove()](../harmonyos-references/ts-container-list.md#onitemdragmove8)方法，在列表开始拖拽时和拖拽状态的回调中处理被拖拽的ListItem，当结束拖拽时，在新的位置或区域插入ListItem。具体实现方案和示例代码请参见下一章节[案例一：实现简单聊天列表](bpta-common-list-operations.md#section312414023718)中的消息列表拖拽排序。
+列表拖拽指的是用户通过长按或点击并拖动某个列表项ListItem，将其移动到另一个位置或区域的操作。这种交互通常用于列表项优先级调整、列表排序等。可以通过List组件的拖拽方法[onItemDragStart()](../harmonyos-references/ts-container-list.md#onitemdragstart8)和[onItemDragMove()](../harmonyos-references/ts-container-list.md#onitemdragmove8)方法，在列表开始拖拽时和拖拽状态的回调中处理被拖拽的ListItem，当结束拖拽时，在新的位置或区域插入ListItem。具体实现方案和示例代码请参见下一章节[案例一：实现简单聊天列表](bpta-common-list-operations.md#案例一实现简单聊天列表)中的消息列表拖拽排序。
 
 ## 列表场景案例
 
@@ -458,13 +458,13 @@ build() {
 * 支持下拉加载历史聊天记录
 * 实时新增并展示最新聊天内容
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/gECZtReoQlujBqTImKDtVA/zh-cn_image_0000002835386939.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7245095A4EBF1FC7EE1E2B9FA72A881DA272CA9E49405E9A6B74E5D462E5616 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/KvmlMKRCT8ioeJ7o1kwlwA/zh-cn_image_0000002838705749.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=4060EBE4CBE27C80413337D9116E236C58BCFEBD28A688BB0B7554E3BFCD13D2)
 
 **消息气泡**
 
 在ListItem中使用[Badge](../harmonyos-references/ts-container-badge.md)组件可实现给列表项添加标记功能。Badge是可以附加在单个组件上用于信息标记的容器组件。例如，在消息列表中，若希望在联系人头像右上角添加标记，可在实现消息列表项ListItem的联系人头像时，将头像Image组件作为Badge的子组件。在Badge组件中，count和position参数用于设置需要展示的消息数量和提示点显示位置，还可以通过style参数灵活设置标记的样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/R-wuHE5PQ-uG7-qwcdOm4A/zh-cn_image_0000002807107188.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DE54C577D45262B4BFD53AA7AF218EEDFECF2AEFDC9FB5C6C393ABF3DB2F52C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/39k96ajcQPe_VRBBhdpHfA/zh-cn_image_0000002810425830.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=506B75601C6F1B95AF07FAA5E88B32F83B8BF26A599C0B15C9AEBF81C7E3D664)
 
 **实现方案**
 
@@ -472,7 +472,7 @@ build() {
 
 **示例代码**
 
-```screen
+```typescript
 if (item.isNewMessage) {
   // The Badge component can be used to add tags to list items.
   Badge({
@@ -493,7 +493,7 @@ if (item.isNewMessage) {
 
 **左滑删除/置顶**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/u5JxF-TDTomQik4YjorqFQ/zh-cn_image_0000002806947274.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=54A722B571E1EF00CA950C002B06F914FE979E3A84BF4FC7AC04A7B2BA4FF407 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/--9u7euUSTWw1t3dxKS6lQ/zh-cn_image_0000002810585816.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2542397C9EBB8406FF903914C410FA8FDC87E17401D612DE97F3FD9478C0368)
 
 **实现方案**
 
@@ -504,7 +504,7 @@ if (item.isNewMessage) {
 
 **示例代码**
 
-```screen
+```typescript
 @Builder
 itemEnd(item: Item, index: number) {
   Row() {
@@ -529,7 +529,7 @@ itemEnd(item: Item, index: number) {
 }
 ```
 
-```screen
+```typescript
 .swipeAction({
   end: {
     builder: () => {
@@ -548,15 +548,15 @@ itemEnd(item: Item, index: number) {
 
 **滚动后跳转到指定位置**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/eVLIefveS2ajrO07SMFrPw/zh-cn_image_0000002806947284.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D6F24FD932D68F2C6648A2F350A73C0A2DAFDB17E3373FE47FE96CED03F6A2F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/8axL1DVNRYyAKYJvB3nqZg/zh-cn_image_0000002838585737.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAAC9ECC9DA2581172C0E3B46D4A6221B365E7C810B4AC1346694424F734F042)
 
 **实现方案**
 
-以滚动后跳转到顶部为例，在回调.onWillScroll()中通过scroll组件自带的接口currentOffset()获取当前滚动偏移量，将偏移量与临界值进行对比，当超过临界值时显示按钮，点击后调用scrolltoindex(0)即可跳转到顶部。
+以滚动后跳转到顶部为例，在回调.onWillScroll()中通过scroll组件自带的接口currentOffset()获取当前滚动偏移量，将偏移量与临界值进行对比，当超过临界值时显示按钮，点击后调用scrollToIndex(0)即可跳转到顶部。
 
 **示例代码**
 
-```screen
+```typescript
 .onWillScroll(() => {
   if (this.scroller.currentOffset().yOffset > 100) {
     this.isFlag = true;
@@ -566,7 +566,7 @@ itemEnd(item: Item, index: number) {
 })
 ```
 
-```screen
+```typescript
 if (this.isFlag) {
   Image($r('app.media.arrow_up_circle_fill'))
     .width(36)
@@ -581,7 +581,7 @@ if (this.isFlag) {
 
 **消息列表拖拽排序**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/7QChiw1eR1eVHOxOWfJ9Yg/zh-cn_image_0000002835386933.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9EF7D4289C6D5F5CF74EE2081FE37A2D56037FBCBF1202AD7C4B5FEC32BF042 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/lr2uskYqRSeUemzuzQe8gQ/zh-cn_image_0000002838705751.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=C38B138B884800E79671C1947F0A1B17BF93268A63F0134351B360D0DD75B395)
 
 **实现方案**
 
@@ -589,7 +589,7 @@ if (this.isFlag) {
 
 1. 开始拖拽列表元素时，[onItemDragStart()](../harmonyos-references/ts-container-list.md#onitemdragstart8)方法被触发，在回调里记录当前拖拽的ListItem并赋值给自定义对象dragItem，返回并展示拖拽时的UI函数dragFloatView()。
 
-   ```screen
+   ```typescript
    .onItemDragStart((event: ItemDragInfo, itemIndex: number) => {
      // Triggered when starting to drag and drop list elements.
      this.dragItem = this.sortedList[itemIndex];
@@ -598,7 +598,7 @@ if (this.isFlag) {
    ```
 2. 拖拽列表元素在列表范围内移动时触发[onItemDragMove](../harmonyos-references/ts-container-list.md#onitemdragmove8)()方法，在回调里分别记录被拖拽ListItem的索引deleteIndex和拖拽插入位置索引insertIndex，然后通过Item数组的splice方法删除被拖拽的ListItem，同时将被删除的ListItem添加至insertIndex所在的位置。
 
-   ```screen
+   ```typescript
    .onItemDragMove((event: ItemDragInfo, itemIndex: number, insertIndex: number) => {
      // Triggered when dragging and moving within the range of a list element.
      this.getUIContext().animateTo({ duration: 200, curve: Curve.Linear }, () => {
@@ -610,7 +610,7 @@ if (this.isFlag) {
    ```
 3. 定义一个dragFloatView[私有自定义构建函数](../harmonyos-guides/arkts-builder.md#私有自定义构建函数)作为拖拽时临时展示的UI元素，直至拖拽结束。
 
-   ```screen
+   ```typescript
    @Builder
    dragFloatView(item: Item) {
      Row() {
@@ -663,13 +663,13 @@ if (this.isFlag) {
    ```
 4. 在拖拽时，被拖拽的ListItem若与记录的dragItem相同，则对其隐藏，避免页面中同时出现相同的ListItem。
 
-   ```screen
+   ```typescript
    .visibility(item == this.dragItem ? Visibility.Hidden : Visibility.Visible)
    ```
 
 **初始化显示到底部**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ny_9sLaqSjGizk9DZm1dmw/zh-cn_image_0000002835386943.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EADB5393A24DA676AA1A98B41ADC5F0F47C1DA821DC387B09837E598C7C958F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/kbvtEUROTEWf5K9DmyKYTw/zh-cn_image_0000002810425832.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC1C83430BCFB9DF207DFD557FEB4C523AC732788CBE189F6BA851CB638A82BA)
 
 **实现方案**
 
@@ -677,7 +677,7 @@ if (this.isFlag) {
 
 **示例代码**
 
-```screen
+```typescript
 List({ space: 10, scroller: this.scroller, initialIndex: this.itemInfo.message.length - 1 }) {
   ForEach(this.showItemMessage, (item: messageObj, index: number) => {
     ListItem() {
@@ -735,7 +735,7 @@ List({ space: 10, scroller: this.scroller, initialIndex: this.itemInfo.message.l
 
 **下拉加载更多聊天记录**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/KuojltpmSqqlOzROmGSK4A/zh-cn_image_0000002835386945.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=7853467C85207C95E0AF6335EDE404324A7C62E28BDEEABBFE468D0466940258 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/FI4JFcFlSbKH3y_i9-8h0w/zh-cn_image_0000002810585818.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEF9B053A21DE6C5CCC3F55F489B4C6300A8A3D5BE61CEABDE0373FF6ABBBE66)
 
 **实现方案**
 
@@ -743,7 +743,7 @@ List({ space: 10, scroller: this.scroller, initialIndex: this.itemInfo.message.l
 
 **示例代码**
 
-```screen
+```typescript
 Refresh({ refreshing: $$this.isRefreshing }) {
   List({ space: 10, scroller: this.scroller, initialIndex: this.itemInfo.message.length - 1 }) {
     ForEach(this.showItemMessage, (item: messageObj, index: number) => {
@@ -817,7 +817,7 @@ Refresh({ refreshing: $$this.isRefreshing }) {
 
 **新增聊天记录**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/M39PcaDsT76P4ERjfpB0pA/zh-cn_image_0000002807107202.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF10FEA7FCF427C424AE9759DF2F63271AD81303A82A225108989FBF90200659 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/VINn46iiSCqRJytwW7SeNg/zh-cn_image_0000002838585739.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=959165B828D6F761C9E3389E820C0831DAFDA147158F0AFB0A7F8E3A2C9C1AD6)
 
 **实现方案**
 
@@ -825,7 +825,7 @@ Refresh({ refreshing: $$this.isRefreshing }) {
 
 **示例代码**
 
-```screen
+```typescript
 TextInput({ placeholder: 'input your word...', text: this.inputMessage })
   .height(40)
   .width(200)
@@ -843,7 +843,7 @@ TextInput({ placeholder: 'input your word...', text: this.inputMessage })
 
 点击图标发送消息，通过数组的push()方法将输入的内容添加至List数据源itemMessage数组中，然后调用scrollEdge(Edge.Bottom)使List滚动到底部，同时清空输入框的内容。
 
-```screen
+```typescript
 Image(this.inputMessage === '' ? $r('app.media.send_off') : $r('app.media.send_on'))
   .width(28)
   .height(28)
@@ -877,7 +877,7 @@ Image(this.inputMessage === '' ? $r('app.media.send_off') : $r('app.media.send_o
 
 固定内层List高度。参考如下代码：
 
-```screen
+```typescript
 import { NestedListItemDataSource } from '../utils/DataSource';
 
 const bgColors: ResourceColor[] = [Color.Blue, Color.Gray];

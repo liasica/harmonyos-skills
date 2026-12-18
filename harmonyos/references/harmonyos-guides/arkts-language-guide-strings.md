@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-languag
 title: 字符串
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > ArkTS语法 > 字符串
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:47+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:febf5be62e85d58a36353d317585911f33f533c3de7480e6ca09966dcfe85c24
+scraped_at: 2026-12-19T07:26:57+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:84a678d33726086725fb017f203bcf7dc94263b90c4a2d794252e7d6428e5ab9
 ---
 
 字符串是表示文本数据的基本类型。ArkTS提供丰富的字符串操作方法，支持模板字符串、Unicode处理等功能。
@@ -161,7 +161,7 @@ APP_NAME = 'NewApp';  // 编译错误：不能重新赋值
 
 ## 字符串常用操作
 
-字符串常用操作包括拼接、长度、索引、子串、比较、大小写转换、查找、替换、填充和正则匹配等。本文涉及的部分方法来自ES2015及之后的各ES版本，ArkTS均支持。
+字符串常用操作包括拼接、长度、索引、子字符串、比较、大小写转换、查找、替换、填充和正则匹配等。本文涉及的部分方法来自ES2015及之后的各ES版本，ArkTS均支持。
 
 ### 字符串拼接
 
@@ -247,7 +247,7 @@ console.info(`${countCharacters('').toString()}`);  // 1（length为2，字�
 
 ### 字符串索引
 
-字符串可通过索引或charAt访问指定位置字符，indexOf/lastIndexOf定位子串位置。charAt和索引访问获取单个字符，charCodeAt获取字符编码。索引访问的静态类型为string，不随索引取值变化；越界索引访问在运行时返回undefined，使用前需判空；charAt越界时返回空字符串：
+字符串可通过索引或charAt()访问指定位置字符，indexOf()/lastIndexOf()定位子字符串位置。charAt()和索引访问获取单个字符，charCodeAt()获取字符编码。索引访问的静态类型为string，不随索引取值变化；越界索引访问在运行时返回undefined，使用前需判空；charAt()越界时返回空字符串：
 
 ```typescript
 let indexText: string = 'Hello World';
@@ -265,7 +265,7 @@ let outOfBounds: string = indexText[100];  // 运行时为 undefined，但静态
 let outOfBounds2: string = indexText.charAt(100);      // ''（空字符串）
 ```
 
-indexOf查找子字符串位置，lastIndexOf从后向前查找：
+indexOf()查找子字符串位置，lastIndexOf()从后向前查找：
 
 ```typescript
 let searchText: string = 'Hello World';
@@ -332,7 +332,7 @@ let charFromCode: string = String.fromCharCode(72);  // 'H'
 
 ### 子字符串
 
-子字符串操作提取、查找、替换文本片段。substring和slice方法提取字符串片段，split分割为数组。**两者的关键区别**：substring会自动调整参数顺序（如substring(5, 0)等价于substring(0, 5)），负数参数被视为0；slice不调整参数顺序，支持负索引（从末尾开始计数）。
+子字符串操作提取、查找、替换文本片段。substring()和slice()方法提取字符串片段，split()分割为数组。**substring()和slice()的关键区别**：substring()会自动调整参数顺序（如substring(5, 0)等价于substring(0, 5)），负数参数被视为0；slice()不调整参数顺序，支持负索引（从末尾开始计数）。
 
 ```typescript
 let extractText: string = 'Hello World';
@@ -398,7 +398,7 @@ let equalIgnoreCase: boolean =
   str1.toLowerCase() === upper.toLowerCase();  // true
 ```
 
-startsWith方法检查字符串是否以指定文本开头，用于格式验证：
+startsWith()方法检查字符串是否以指定文本开头，用于格式验证：
 
 ```typescript
 let startsWithText: string = 'Hello World';
@@ -416,7 +416,7 @@ function hasPrefix(text: string, prefix: string): boolean {
 }
 ```
 
-endsWith()判断字符串是否以指定子串结尾：
+endsWith()判断字符串是否以指定子字符串结尾：
 
 ```typescript
 let endsWithText: string = 'Hello World';
@@ -485,7 +485,7 @@ console.info(`${isLowerCase('Hello')}`);  // false
 
 ### 查找方法
 
-查找方法用于定位子字符串或字符在字符串中的位置。本节为常用查找方法汇总，indexOf/lastIndexOf的详细示例参见[字符串索引](arkts-language-guide-strings.md#字符串索引)小节，startsWith/endsWith的详细示例参见[字符串比较](arkts-language-guide-strings.md#字符串比较)小节。
+查找方法用于定位子字符串或字符在字符串中的位置。本节为常用查找方法汇总，indexOf()/lastIndexOf()的详细示例参见[字符串索引](arkts-language-guide-strings.md#字符串索引)小节，startsWith()/endsWith()的详细示例参见[字符串比较](arkts-language-guide-strings.md#字符串比较)小节。
 
 ```typescript
 let searchText2: string = 'Hello World';
@@ -496,11 +496,17 @@ let hasWorld: boolean = searchText2.includes('World'); // true
 
 ### 提取方法
 
-提取方法用于从字符串中获取指定范围的子字符串，slice/substring/split的用法与示例统一参见[子字符串](arkts-language-guide-strings.md#子字符串)小节，此处不再重复。
+提取方法用于从字符串中获取指定范围的子字符串，或将字符串按分隔符分割为数组。slice()/substring()的用法与示例统一参见[子字符串](arkts-language-guide-strings.md#子字符串)小节，此处不再重复；split()按分隔符将字符串分割为字符串数组，返回新数组，原字符串保持不变：
+
+```typescript
+// split：按分隔符分割为数组
+let splitParts: string[] = 'one,two,three'.split(',');
+console.info(`${splitParts.join(', ')}`); // 'one, two, three'
+```
 
 ### 修改方法
 
-修改方法用于改变字符串内容，如替换、切割、拼接等。本节为常用修改方法汇总，replace的详细示例参见[子字符串](arkts-language-guide-strings.md#子字符串)小节，padStart/padEnd/repeat的详细示例参见[字符串填充与重复](arkts-language-guide-strings.md#字符串填充与重复)小节。
+修改方法返回修改后的新字符串，原字符串不变：replaceAll()替换所有匹配的子字符串，trim()去除首尾空格，trimStart()去除开头空格，trimEnd()去除结尾空格；单次替换replace()的详细示例参见[子字符串](arkts-language-guide-strings.md#子字符串)小节。
 
 ```typescript
 // replaceAll：替换所有
@@ -519,7 +525,9 @@ let trimEnd: string = '  Hello ArkTS  '.trimEnd();  // '  Hello ArkTS'
 
 ### 其他方法
 
-字符串还提供localeCompare方法比较两个字符串，返回值仅保证为负数、0或正数（具体数值由实现决定）。判断时应使用< 0/=== 0/> 0，不要依赖具体数值。另外，除null与undefined外，各类型均可用toString方法转为字符串（如数值(42).toString()）。对null/undefined应先判空或使用${value}插值。toString在[bigint](arkts-language-guide-types.md#bigint)等章节已有使用。
+字符串还提供localeCompare()方法比较两个字符串，返回值仅保证为负数、0或正数（具体数值由实现决定）。判断时应使用< 0/=== 0/> 0，不要依赖具体数值。
+
+除null与undefined外，各类型均可用toString()方法转为字符串（如数值(42).toString()）。对null/undefined应先判空或使用${value}插值。toString()在[bigint](arkts-language-guide-types.md#bigint)等章节已有使用。
 
 ```typescript
 // localeCompare：按本地化规则比较两个字符串，返回负数、0或正数
@@ -529,7 +537,7 @@ let sameComparison: number = 'a'.localeCompare('a');  // 0（相等）
 
 ### 字符串填充与重复
 
-padStart和padEnd用于在字符串开头或末尾填充到指定长度，repeat用于重复字符串。
+padStart()和padEnd()用于在字符串开头或末尾填充到指定长度，repeat()用于重复字符串。
 
 ```typescript
 // padStart：在开头填充
@@ -553,14 +561,14 @@ console.info(`${prS4}`);  // 'ababab'
 正则表达式用于字符串的匹配、查找和替换，可通过字面量/模式/或RegExp对象创建，以下示例使用字面量写法：
 
 ```typescript
-// match：匹配正则（/quick/表示匹配子串'quick'）
+// match：匹配正则（/quick/表示匹配子字符串'quick'）
 let regexText: string = 'The quick brown fox';
 let matches: RegExpMatchArray | null = regexText.match(/quick/);
 
-// search：查找匹配位置（/brown/表示查找子串'brown'首次出现的位置）
+// search：查找匹配位置（/brown/表示查找子字符串'brown'首次出现的位置）
 let regexPos: number = regexText.search(/brown/);  // 10
 
-// replace：正则替换（/fox/表示将被替换的子串'fox'）
+// replace：正则替换（/fox/表示将被替换的子字符串'fox'）
 let regexReplaced: string = regexText.replace(/fox/, 'cat');  // 'The quick brown cat'
 
 // split：正则分割（/\d/表示以单个数字为分隔符）
@@ -580,7 +588,7 @@ Unicode编码表示国际化字符，支持多种编码形式。
 
 ### Unicode标量值
 
-Unicode标量值是有效的Unicode编码点范围，排除代理项代码点。
+Unicode标量值是除代理项码点（U+D800～U+DFFF）之外的任意Unicode码点，取值范围为U+0000～U+D7FF与U+E000～U+10FFFF。
 
 ```typescript
 // Unicode字符表示
@@ -603,7 +611,7 @@ let fromEmoji: string = String.fromCodePoint(128512); // ''
 
 ### 不同Unicode表示形式的转换
 
-在字符串、Unicode码点数组和Unicode转义序列三种表示形式之间相互转换，使用codePointAt和fromCodePoint方法。
+在字符串、Unicode码点数组和Unicode转义序列三种表示形式之间相互转换，使用codePointAt()和fromCodePoint()方法。
 
 ```typescript
 let unicodeText: string = 'Hello';
@@ -633,7 +641,7 @@ console.info(`${unicodeEscaped}`);  // '\u0048\u0065\u006c\u006c\u006f'
 
 ### Unicode字符处理
 
-字符串中的字符可能由多个UTF-16编码单元组成（如emoji），使用codePointAt和fromCodePoint处理完整Unicode码点。
+字符串中的字符可能由多个UTF-16代码单元组成（如emoji），使用codePointAt()和fromCodePoint()处理完整Unicode码点。
 
 ```typescript
 let unicodeEmoji: string = '';
@@ -645,7 +653,7 @@ if (unicodeCode !== undefined) {
 let unicodeChar: string = String.fromCodePoint(128516);
 console.info(`${unicodeChar}`);  // ''
 
-// 按Unicode码点遍历（而非UTF-16编码单元）
+// 按Unicode码点遍历（而非UTF-16代码单元）
 let unicodeText2: string = 'ab';
 for (let uc of unicodeText2) {
   console.info(`${uc}`);  // 依次输出: a, , b

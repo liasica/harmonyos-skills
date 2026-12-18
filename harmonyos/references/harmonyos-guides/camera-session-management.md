@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-sessio
 title: 会话管理(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用必选能力(ArkTS) > 会话管理(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:01+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-19T07:28:12+08:00
+doc_updated_at: 2026-12-18
 content_hash: sha256:2621040dbc3dd7bd559f58b1f3f3df45d051364d9af884615aaca975503198a9
 ---
 

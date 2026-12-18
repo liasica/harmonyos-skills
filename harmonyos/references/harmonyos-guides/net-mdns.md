@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/net-mdns
 title: 使用MDNS访问局域网服务
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 访问网络 > 使用MDNS访问局域网服务
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:44+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:6bd50d0030adfbb6af854a27a67354db71335fb224fefb607017058631236f99
+scraped_at: 2026-12-19T07:27:49+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:e363157b4760aa8dff85c6db4072d2cf02ef91eae613f8279361cdd8881057ac
 ---
 
 ## 简介
@@ -41,7 +41,7 @@ MDNS管理的典型场景有：
    import { common } from '@kit.AbilityKit';
    import { hilog } from '@kit.PerformanceAnalysisKit';
    ```
-3. 调用[addLocalService](../harmonyos-references/js-apis-net-mdns.md#mdnsaddlocalservice-1)方法，添加本地服务。
+3. 调用[addLocalService()](../harmonyos-references/js-apis-net-mdns.md#mdnsaddlocalservice-1)方法，添加本地服务。
 
    ```typescript
    // 建立LocalService对象。
@@ -63,7 +63,7 @@ MDNS管理的典型场景有：
      })
      // ...
    ```
-4. 通过[resolveLocalService](../harmonyos-references/js-apis-net-mdns.md#mdnsresolvelocalservice-1)方法，解析本地网络的IP地址（非必要，根据需求使用）。
+4. 通过[resolveLocalService()](../harmonyos-references/js-apis-net-mdns.md#mdnsresolvelocalservice-1)方法，解析本地网络的IP地址（非必要，根据需求使用）。
 
    ```typescript
    // resolveLocalService解析本地服务对象（非必要，根据需求使用）。
@@ -72,7 +72,7 @@ MDNS管理的典型场景有：
      hilog.info(0x0000, 'testTag', `Resolved Local Service: ${JSON.stringify(data)}`);
    })
    ```
-5. 通过[removeLocalService](../harmonyos-references/js-apis-net-mdns.md#mdnsremovelocalservice-1)方法，移除本地服务。
+5. 通过[removeLocalService()](../harmonyos-references/js-apis-net-mdns.md#mdnsremovelocalservice-1)方法，移除本地服务。
 
    ```typescript
    // removeLocalService移除本地服务。

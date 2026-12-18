@@ -3,28 +3,28 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-xcomponent
 title: XComponent图形渲染常见问题定位指导
 breadcrumb: 最佳实践 > 行业场景解决方案 > 拍摄美化 > XComponent图形渲染常见问题定位指导
 category: best-practices
-scraped_at: 2026-12-16T17:15:21+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:17f3fc8f90ede131714c5bb30aa60d9fdebcd6b6a37223e06a13db880147a880
+scraped_at: 2026-12-19T07:35:31+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:9045c0dc5ee259320b411dd19b7a2f648f41641735dee89c96d06961bd284563
 ---
 
 ## 概述
 
-[XComponent](../harmonyos-references/ts-basic-components-xcomponent.md)组件作为一种渲染组件，可用于满足开发者实现高级自定义渲染的需求，例如相机预览流的显示和游戏画面的渲染。XComponent渲染时可能出现黑屏、卡顿等问题，本文从[XComponent渲染原理](bpta-xcomponent-render-problem-guide.md#section626613618205)、[图形渲染定位工具链](bpta-xcomponent-render-problem-guide.md#section074510384219)、[典型案例分析思路](bpta-xcomponent-render-problem-guide.md#section1140135819212)三个方面提供定位排查指导。
+[XComponent](../harmonyos-references/ts-basic-components-xcomponent.md)组件作为一种渲染组件，可用于满足开发者实现高级自定义渲染的需求，例如相机预览流的显示和游戏画面的渲染。XComponent渲染时可能出现黑屏、卡顿等问题，本文从[XComponent渲染原理](bpta-xcomponent-render-problem-guide.md#xcomponent渲染原理)、[图形渲染定位工具链](bpta-xcomponent-render-problem-guide.md#图形渲染定位工具链)、[典型案例分析思路](bpta-xcomponent-render-problem-guide.md#典型案例分析思路)三个方面提供定位排查指导。
 
 ## XComponent渲染原理
 
 XComponent组件负责创建Surface，并通过回调将Surface的相关信息告知应用。应用可以通过一系列接口设定Surface的属性。该组件本身不对所绘制的内容进行感知，亦不提供渲染绘制的接口。XComponent渲染的架构图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/pYPUa2LOSUuBH0dyZXM0ZA/zh-cn_image_0000002835546879.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBB90997732A38ACC769C9C97F71BBDF12FEC6B1F8604924226052590E1A20A2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/W4nCJg9qSIGn35QQPEIhOA/zh-cn_image_0000002811166808.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0CB9A3F3062D109A9C3773EAFF4B1CBC10859B7D6AF6B99FE2BAC7F65C71DB5)
 
 XComponent持有一个Surface，开发者能通过调用[NativeWindow](../harmonyos-references/capi-nativewindow.md)模块的接口，申请并提交Buffer至图形队列，以此方式将自绘制内容传送至该Surface，其主体流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Osjh5IOzRQGySjtaJMtQ1g/zh-cn_image_0000002806947260.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4AB4FAD788D5D59ABE7657A10922C04B0354C136879985487F8371F05591755 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/89M1iV25Q92EX5glYD2LQw/zh-cn_image_0000002839206729.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=49C1D1DB4462DF33719525196009AB610D1376676BF58AED8DDA49D278F5D844)
 
 数据流向图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ntXhaZMGRlqlq-_4oRFkPw/zh-cn_image_0000002807107170.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=B75D6AE26475076F38DA48A74D55FB723721E69DDB65B43E2AE18A7B21DA516D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/YUzhs2QLSe-RUbdCoO7H3A/zh-cn_image_0000002811006824.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E39639FFAAFA8CF6AE17ACD0910EFA41CD1FD2087353AE75C51C5E55373E262)
 
 经过上述流程，应用自绘制的内容就可以显示在XComponent持有的Surface区域，而XComponent则负责将此Surface整合进UI界面，其中展示的内容正是开发者发送的自绘制内容。Surface的默认位置与大小与XComponent组件一致，开发者可利用[setXComponentSurfaceRect()](../harmonyos-references/ts-basic-components-xcomponent.md#setxcomponentsurfacerect12)接口自定义调整Surface的位置和大小。
 
@@ -36,13 +36,12 @@ XComponent持有一个Surface，开发者能通过调用[NativeWindow](../harmon
 
   在日志里面搜索XComponent，可以获取组件id信息、[onSurfaceCreated()](../harmonyos-references/ts-basic-components-xcomponent.md#onsurfacecreated12)和[onLoad()](../harmonyos-references/ts-basic-components-xcomponent.md#onload)的触发信息、通过[getXComponentSurfaceId()](../harmonyos-references/ts-basic-components-xcomponent.md#getxcomponentsurfaceid9)获取的Surface id信息，如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/OLxEUUjNSsO6EzwznzPBGg/zh-cn_image_0000002806947254.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAEDF4C3424A0F21B2F72ECA8567EECA3C329D3E8BC49CC5B25732464938D374 "单击放大")
-
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/ElHBxCdhRniC2u1koXyjWg/zh-cn_image_0000002839126719.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA0208DC7BC2C0A10794E6CBAA6F28072C99C1B825B3B649B77573D1B7EE7F10)
 * 图形渲染异常信息及错误码
 
   在日志中搜索C01401或Bufferqueue，可以获取图形渲染异常信息和对应的错误码。错误码可参考[OHNativeErrorCode](../harmonyos-references/capi-graphic-error-code-h.md#ohnativeerrorcode)，异常信息如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/MjEv_brqRD2DmpS45SDMww/zh-cn_image_0000002835386911.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=98DE71471330F0D118A7D3534C5B358A2B33C62D04EF2A3C770F5CE4A101EDCD "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/xC7hX1NnTCSMdzbFZsXvqw/zh-cn_image_0000002811166810.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD11EC056D950DF6F7371ABCFDC7A167F522685E143162D835B9D06409AFDBD9)
 
 ### Hidumper查询图形渲染信息
 
@@ -50,36 +49,32 @@ XComponent持有一个Surface，开发者能通过调用[NativeWindow](../harmon
 
   参考[获取期望应用组件树](../harmonyos-guides/hidumper.md#获取期望应用组件树)获取组件树信息，然后搜索XComponent，可获取XComponent组件信息，如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/PtvDamFPTL-TYpMfVAyTBQ/zh-cn_image_0000002835546893.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=311F6AC50954BE3CA9EB26C24A3852CCC1734AC4CFAC1167AF900C40D258000F "单击放大")
-
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/BSXS9KvTRyaN8sbgqG9XGw/zh-cn_image_0000002839206731.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=62C8AC85723F0FD0800363FA66D4F6EA18BA8C6FDACC8B5316F672B4914A66B3)
 * 查询Render Service服务能力
 
   参考[获取系统服务详细信息](../harmonyos-guides/hidumper.md#获取系统服务详细信息)获取Render Service信息，如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/_a-0bolZRf-tCnpoXXHjuA/zh-cn_image_0000002806947258.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=6795D8C0BF51899F760E1D93E135096700F86FF281A4EDECE624A7CC2C66080A "单击放大")
-
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/EgCNC0JITkuf2WXhgAKf5w/zh-cn_image_0000002811006826.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=588815896BA4DF7E84B1EC2EE132001FCA35937F137919596FCCFE9115F94D5D)
 * 查询Render Service常见信息
 
   使用hdc shell "hidumper -s RenderService -a allInfo"命令可同时获取Surface、RS树等信息。
 
   1. 获取RS树信息
 
-  RS树是Render Service根据UI组件树转换成的渲染树信息。使用hdc shell "hidumper -s RenderService -a RSTree" > RSTree.dump命令获取RS树信息，然后搜索SURFACE\_NODE，可获取XComponent组件对应的节点信息，如下图所示：
+     RS树是Render Service根据UI组件树转换成的渲染树信息。使用hdc shell "hidumper -s RenderService -a RSTree" > RSTree.dump命令获取RS树信息，然后搜索SURFACE\_NODE，可获取XComponent组件对应的节点信息，如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/miHT2gXzS4mt_QQtJMYucQ/zh-cn_image_0000002835386919.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=598256AE763B2F12F8DE75907112AE8A25E996A0DF49239391E248D57794A9B2 "单击放大")
-
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/uSZXKT-JQdmHNJu3Y1akxg/zh-cn_image_0000002839126721.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=6477DD23BF6A7A1F1473A877B2A3D046D3B634BE84CF261CB0E7C65CB6F7FFC9)
   2. 获取Surface信息
 
-  使用hdc shell "hidumper -s RenderService -a surface" > surface.dump命令获取Surface信息，然后根据XComponent id或者XComponent的Surface id搜索，可获取XComponent组件对应的Surface信息和图形队列信息，如下图所示：
+     使用hdc shell "hidumper -s RenderService -a surface" > surface.dump命令获取Surface信息，然后根据XComponent id或者XComponent的Surface id搜索，可获取XComponent组件对应的Surface信息和图形队列信息，如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/epNZYeOERGurtbUAIpofpQ/zh-cn_image_0000002835386917.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=93CF56F0CF33186524A3B19B34B67CD6DD4A23B369AC66888F04668D21F2238D "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/yRZKP9wXSVG4kxQD7FNQeA/zh-cn_image_0000002811166812.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=53914A1612A927ED46923A8719EAFFAB45E728221231064FD65CEFD531CC5AD0)
 
 ### Frame分析图形渲染帧异常信息
 
 * 查看Frame数据信息
 
   参考[查看指定时间段内所有进程的Frame数据统计信息](../harmonyos-guides/ide-insight-session-frame.md#section670916141348)。
-
 * 分析Frame数据信息
 
   参考[分析Frame数据](../harmonyos-guides/ide-frame-case.md#section116411449153910)。
@@ -130,8 +125,8 @@ XComponent持有一个Surface，开发者能通过调用[NativeWindow](../harmon
 
 **解决方案**
 
-1. 参考[XComponent组件关键日志信息](bpta-xcomponent-render-problem-guide.md#li1487614291715)，排查[onSurfaceCreated()](../harmonyos-references/ts-basic-components-xcomponent.md#onsurfacecreated12)/[onLoad()](../harmonyos-references/ts-basic-components-xcomponent.md#onload)是否触发成功、Surface id是否正常。参考[创建XComponent和管理Surface生命周期](../harmonyos-guides/napi-xcomponent-guidelines.md#创建xcomponent和管理surface生命周期)，选择合适的方式创建XComponent并管理XComponent持有Surface的生命周期。
-2. 参考[Hidumper查询图形渲染信息](bpta-xcomponent-render-problem-guide.md#section18599934133515)，排查UI树和RS树是否存在XComponent节点，节点的宽高是否正常，visibility等属性是否正常。
+1. 参考XComponent组件关键日志信息，排查[onSurfaceCreated()](../harmonyos-references/ts-basic-components-xcomponent.md#onsurfacecreated12)/[onLoad()](../harmonyos-references/ts-basic-components-xcomponent.md#onload)是否触发成功、Surface id是否正常。参考[创建XComponent和管理Surface生命周期](../harmonyos-guides/napi-xcomponent-guidelines.md#创建xcomponent和管理surface生命周期)，选择合适的方式创建XComponent并管理XComponent持有Surface的生命周期。
+2. 参考[Hidumper查询图形渲染信息](bpta-xcomponent-render-problem-guide.md#hidumper查询图形渲染信息)，排查UI树和RS树是否存在XComponent节点，节点的宽高是否正常，visibility等属性是否正常。
 3. 排查上层链路的功能是否正常，例如相机预览、解码器出帧、OpenGL处理等是否正常。
 
 ### 画面闪烁问题分析思路
@@ -146,7 +141,7 @@ XComponent组件销毁重建或XComponent属性发生变化。
 
 **解决方案**
 
-参考[Hidumper查询图形渲染信息](bpta-xcomponent-render-problem-guide.md#section18599934133515)，排查UI树和RS树上的XComponent节点信息是否有变化，例如id、宽高、背景色、透明度等属性是否有变化。
+参考[Hidumper查询图形渲染信息](bpta-xcomponent-render-problem-guide.md#hidumper查询图形渲染信息)，排查UI树和RS树上的XComponent节点信息是否有变化，例如id、宽高、背景色、透明度等属性是否有变化。
 
 ### 画面撕裂问题分析思路
 
@@ -160,7 +155,7 @@ XComponent组件销毁重建或XComponent属性发生变化。
 
 **解决方案**
 
-调用[OH\_NativeWindow\_NativeWindowRequestBuffer()](../harmonyos-references/capi-external-window-h.md#oh_nativewindow_nativewindowrequestbuffer)后，等待fenceFd等于-1（-1表示消费者已完成Buffer消费）后，再将生产的内容写入Buffer。详细使用方法可参考[NativeWindow开发指导 (C/C++)](../harmonyos-guides/native-window-guidelines.md)。
+调用[OH\_NativeWindow\_NativeWindowRequestBuffer()](../harmonyos-references/capi-external-window-h.md#oh_nativewindow_nativewindowrequestbuffer)后，等待fenceFd等于-1（-1表示消费者已完成Buffer消费）后，再将生产的内容写入Buffer。详细使用方法可参考[NativeWindow开发指导（C/C++）](../harmonyos-guides/native-window-guidelines.md)。
 
 ### 画面卡顿问题分析思路
 
@@ -176,7 +171,7 @@ XComponent组件销毁重建或XComponent属性发生变化。
 **解决方案**
 
 1. 提高生产端的生产速度，例如使用硬件解码、优化后处理算法等。
-2. 参考[NativeVSync开发指导 (C/C++)](../harmonyos-guides/native-vsync-guidelines.md)，在提交Buffer时，申请VSync。
+2. 参考[NativeVSync开发指导（C/C++）](../harmonyos-guides/native-vsync-guidelines.md)，在提交Buffer时，申请VSync。
 
 ### 渲染内存泄漏问题分析思路
 

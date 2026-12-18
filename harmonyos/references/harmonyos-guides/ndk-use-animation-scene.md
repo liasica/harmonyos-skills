@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-use-anima
 title: 使用动画开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (基于NDK构建UI) > 使用动画 > 使用动画开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:07+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:112069899aaf529a052b894f7cea1957a0eead4bc4b110e8fae71d229e32e295
+scraped_at: 2026-12-19T07:27:20+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:66a2859c8f8b549449e55589f18311304c36f178b336a2577207c49b0c638747
 ---
 
 本篇中的所有示例仅提供核心接口的调用方法，完整的示例工程请参考[AnimationNDK](https://gitcode.com/openharmony/applications_app_samples/tree/master/code/DocsSample/ArkUISample/AnimationNDK)。
@@ -120,7 +120,7 @@ content_hash: sha256:112069899aaf529a052b894f7cea1957a0eead4bc4b110e8fae71d229e3
    animateApi->animateTo(context, option, update, completeCallback);
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/OYqmfnkKQwO33TGyynIPFQ/zh-cn_image_0000002806145298.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145707Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFB4B47B2051F38DE5D2EF4358C0B9255459038BF192B2AC55AB159E5D55036A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/TQAt2NrrRAqiRqjAAIWCMw/zh-cn_image_0000002838483769.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232719Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D5FEE72F9166D366F567A5D48A4A3D14A01FFD1A6D961B37B58FD358065B083)
 
 ## 组件出现/消失转场
 
@@ -258,7 +258,7 @@ content_hash: sha256:112069899aaf529a052b894f7cea1957a0eead4bc4b110e8fae71d229e3
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/nPL-FN7oQPWuJ8pByEdf0g/zh-cn_image_0000002834385055.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145707Z&HW-CC-Expire=31536000000&HW-CC-Sign=7054A497CBAEEF1EA3E27EA6E24F4BB3E6A26B5368AE28F4B54032FD74BD016E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/WBYVGOAuSJWiYpf-iFsw7Q/zh-cn_image_0000002810363842.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232719Z&HW-CC-Expire=31536000000&HW-CC-Sign=03116F310EDEF0EB5431F102B5D59E85FE3816617220448A44AB9327E7AB0AE6)
 
 ## 一镜到底转场
 
@@ -406,7 +406,7 @@ content_hash: sha256:112069899aaf529a052b894f7cea1957a0eead4bc4b110e8fae71d229e3
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/bBCBMnxoRCCuPd26CbISvA/zh-cn_image_0000002805985362.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145707Z&HW-CC-Expire=31536000000&HW-CC-Sign=9074241471B94274431AC19492DFC13094E0BE322D9EEFBCB69DE9CD9FB49476)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/y4MyE81GSpqM01I8ZUOIjg/zh-cn_image_0000002838523739.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232719Z&HW-CC-Expire=31536000000&HW-CC-Sign=23B75076E8F34E4D89D18938B17E0FB835909EE215BA15A0530090E639721F90)
 
 ## 使用关键帧动画
 
@@ -424,7 +424,7 @@ auto textNode = std::make_shared<ArkUITextNode>();
 textNode->SetTextContent("这是关键帧动画");
 // 设置宽度为120，NUM_120 = 120
 textNode->SetWidth(NUM_120);
-// 设置高度为120，NUM_120 = 120
+// 设置高度为50，NUM_50 = 50
 textNode->SetHeight(NUM_50);
 // 创建Button，后续创建的关键帧动画作用在Button组件上
 auto button = std::make_shared<ArkUIButtonNode>();
@@ -507,7 +507,7 @@ auto onTouch = [](ArkUI_NodeEvent *event) {
         auto delay = OH_ArkUI_KeyframeAnimateOption_GetDelay(option);
         auto iter = OH_ArkUI_KeyframeAnimateOption_GetIterations(option);
         auto expected = OH_ArkUI_KeyframeAnimateOption_GetExpectedFrameRate(option); // 获取关键帧动画参数的期望帧率
-        auto dur0 = OH_ArkUI_KeyframeAnimateOption_GetDuration(option, NUM_1); // NUM_1 = 1
+        auto dur0 = OH_ArkUI_KeyframeAnimateOption_GetDuration(option, NUM_0);
         auto dur1 = OH_ArkUI_KeyframeAnimateOption_GetDuration(option, NUM_1);
         auto curves = OH_ArkUI_KeyframeAnimateOption_GetCurve(option, NUM_1); // 获取关键帧动画某段状态动画曲线
         g_keyframe_text->KeyframeAnimatetoToString(dur0, dur1, delay, iter, *expected);
@@ -521,7 +521,7 @@ column->AddChild(textNode);
 column->AddChild(button);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/f2AljQL4S2SoDhRxfq4TsA/zh-cn_image_0000002834465049.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145707Z&HW-CC-Expire=31536000000&HW-CC-Sign=020D14E0D64A0666D625A6077B377F1C2AFBC5FA85690DDD616D41F9777BD052)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/2K6CHGJKSKiS31MdTdfdMQ/zh-cn_image_0000002810523838.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232719Z&HW-CC-Expire=31536000000&HW-CC-Sign=180327D3E66D3E722E8EB7AF02BE80FACC8D1FCD38A7AE46AE1029812ECD6A79)
 
 ## 使用帧动画
 
@@ -739,4 +739,4 @@ std::shared_ptr<ArkUIBaseNode> CreateAnimator()
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ZSBrAGfuRY6xsypUv_kWtA/zh-cn_image_0000002806145300.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145707Z&HW-CC-Expire=31536000000&HW-CC-Sign=B48938DBB988EE84104C284B640FB470327CEA312030108D4F63F018AFC3AF7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/1J142gsLRdKXPhWNcwt8eQ/zh-cn_image_0000002838483771.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232719Z&HW-CC-Expire=31536000000&HW-CC-Sign=77486D3639E9815DBAB111E1727A012F4197EFD3E8209CB0F6135D38A176DBF6)

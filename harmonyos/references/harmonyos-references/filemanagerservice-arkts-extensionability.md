@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanag
 title: "@hms.filemanagement.FileManagerExtensionAbility (文件管理扩展能力)"
 breadcrumb: API参考 > 应用服务 > File Manager Service Kit（文件管理服务） > ArkTS API > @hms.filemanagement.FileManagerExtensionAbility (文件管理扩展能力)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:13+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:796a05bc32cd739fc60f3656c613c31e99bbf40a1013009020cd3a5cdde02243
+scraped_at: 2026-12-19T07:34:35+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2f699b59dc023124b595de7e201d09846347508637aab7ca9f3c486dcab8ba50
 ---
 
 FileManagerExtensionAbility提供以下能力：在打开文件管理应用进入文件目录时，展示三方应用自定义的动态文件角标；在文件管理应用内单击右键时，展示三方应用自定义菜单。继承自[ExtensionAbility](../doccenter-references/api/js-apis-app-ability-extensionability.md)
@@ -90,7 +90,7 @@ export default class MyExtensionAbility extends FileManagerExtensionAbility {
 
 ## onObserveDir
 
-onObserveDir(params: ObserveDirectoryParams): void
+onObserveDir(params: fileManagerService.ObserveDirectoryParams): void
 
 文件管理应用进入指定目录时回调。
 
@@ -104,7 +104,7 @@ onObserveDir(params: ObserveDirectoryParams): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| params | [ObserveDirectoryParams](filemanagerservice-arkts-filemanagerservice.md#observedirectoryparams) | 是 | 进入目录参数，接收到用户打开文件目录。 |
+| params | [fileManagerService.ObserveDirectoryParams](filemanagerservice-arkts-filemanagerservice.md#observedirectoryparams) | 是 | 进入目录参数，接收到用户打开文件目录。 |
 
 **示例：**
 
@@ -122,7 +122,7 @@ export default class MyExtensionAbility extends FileManagerExtensionAbility {
 
 ## onStopObservingDir
 
-onStopObservingDir(params: ObserveDirectoryParams): void
+onStopObservingDir(params: fileManagerService.ObserveDirectoryParams): void
 
 文件管理应用离开指定目录时回调。
 
@@ -136,7 +136,7 @@ onStopObservingDir(params: ObserveDirectoryParams): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| params | [ObserveDirectoryParams](filemanagerservice-arkts-filemanagerservice.md#observedirectoryparams) | 是 | 离开目录参数，接收到用户离开文件目录。 |
+| params | [fileManagerService.ObserveDirectoryParams](filemanagerservice-arkts-filemanagerservice.md#observedirectoryparams) | 是 | 离开目录参数，接收到用户离开文件目录。 |
 
 **示例：**
 
@@ -154,7 +154,7 @@ export default class MyExtensionAbility extends FileManagerExtensionAbility {
 
 ## onQueryBadges
 
-onQueryBadges(params: QueryBadgesParams): Promise<QueryBadgesResult>
+onQueryBadges(params: fileManagerService.QueryBadgesParams): Promise<fileManagerService.QueryBadgesResult>
 
 文件管理应用查询指定目录下文件的角标。当文件管理应用查询指定目录下文件的角标时触发，开发者在此回调中返回需要刷新的文件角标信息。使用Promise异步回调。
 
@@ -172,13 +172,13 @@ onQueryBadges(params: QueryBadgesParams): Promise<QueryBadgesResult>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| params | [QueryBadgesParams](filemanagerservice-arkts-filemanagerservice.md#querybadgesparams) | 是 | 角标查询参数。 |
+| params | [fileManagerService.QueryBadgesParams](filemanagerservice-arkts-filemanagerservice.md#querybadgesparams) | 是 | 角标查询参数。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise<[QueryBadgesResult](filemanagerservice-arkts-filemanagerservice.md#querybadgesresult)> | Promise对象，返回角标查询结果。 |
+| Promise<[fileManagerService.QueryBadgesResult](filemanagerservice-arkts-filemanagerservice.md#querybadgesresult)> | Promise对象，返回角标查询结果。 |
 
 **示例：**
 
@@ -201,7 +201,7 @@ export default class MyExtensionAbility extends FileManagerExtensionAbility {
 
 ## onQueryMenu
 
-onQueryMenu(params: QueryMenuParams): Promise<MenuConfig[]>
+onQueryMenu(params: fileManagerService.QueryMenuParams): Promise<fileManagerService.MenuConfig[]>
 
 右键单击菜单时查询扩展菜单配置。当用户在文件管理应用目录或桌面单击右键时触发，开发者在此回调中返回菜单配置列表。限制最多3级菜单。使用Promise异步回调。
 
@@ -215,13 +215,13 @@ onQueryMenu(params: QueryMenuParams): Promise<MenuConfig[]>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| params | [QueryMenuParams](filemanagerservice-arkts-filemanagerservice.md#querymenuparams) | 是 | 菜单查询参数。 |
+| params | [fileManagerService.QueryMenuParams](filemanagerservice-arkts-filemanagerservice.md#querymenuparams) | 是 | 菜单查询参数。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise<[MenuConfig](filemanagerservice-arkts-filemanagerservice.md#menuconfig)[]> | Promise对象，返回菜单配置列表。如果返回空数组，表示用户未选择文件。 |
+| Promise<[fileManagerService.MenuConfig](filemanagerservice-arkts-filemanagerservice.md#menuconfig)[]> | Promise对象，返回菜单配置列表。如果返回空数组，表示用户未选择文件。 |
 
 **示例：**
 
@@ -246,7 +246,7 @@ export default class MyExtensionAbility extends FileManagerExtensionAbility {
 
 ## onMenuAction
 
-onMenuAction(params: MenuActionParams): Promise<void>
+onMenuAction(params: fileManagerService.MenuActionParams): Promise<void>
 
 菜单项点击处理。当用户点击菜单项时触发，开发者在此回调中处理自定义动作。使用Promise异步回调。
 
@@ -260,7 +260,7 @@ onMenuAction(params: MenuActionParams): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| params | [MenuActionParams](filemanagerservice-arkts-filemanagerservice.md#menuactionparams) | 是 | 菜单点击参数。 |
+| params | [fileManagerService.MenuActionParams](filemanagerservice-arkts-filemanagerservice.md#menuactionparams) | 是 | 菜单点击参数。 |
 
 **返回值：**
 
@@ -285,7 +285,7 @@ export default class MyExtensionAbility extends FileManagerExtensionAbility {
 
 ## notifyBadgeChange
 
-notifyBadgeChange(params: BadgeChangeNotify): void
+notifyBadgeChange(params: fileManagerService.BadgeChangeNotify): void
 
 推送角标变更至文件管理器。当文件角标发生变化（如文件状态更新）时调用，单次推送的数据量限制为200kb。文件管理器会监听指定目录下角标信息。
 
@@ -299,7 +299,7 @@ notifyBadgeChange(params: BadgeChangeNotify): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| params | [BadgeChangeNotify](filemanagerservice-arkts-filemanagerservice.md#badgechangenotify) | 是 | 角标变更通知参数。 |
+| params | [fileManagerService.BadgeChangeNotify](filemanagerservice-arkts-filemanagerservice.md#badgechangenotify) | 是 | 角标变更通知参数。 |
 
 **示例：**
 

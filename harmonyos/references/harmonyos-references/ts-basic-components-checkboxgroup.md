@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: CheckboxGroup
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 按钮与选择 > CheckboxGroup
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:02+08:00
+scraped_at: 2026-12-19T07:30:48+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:88b7201e847ef3caa03916aeba1618ce30159b89df957ac64c1dd29429e49d60
+content_hash: sha256:75bea42ad7d25706422b3f18938bb624e1e08b67daddb20e1c90ae7a0918fafa
 ---
 
 多选框群组，用于控制多选框全选或取消全选状态。适用于需要批量管理多个Checkbox选择状态的场景，如列表项批量选择、表单全选等，可简化用户操作，提升交互体验。
@@ -448,7 +448,7 @@ struct CheckboxExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/4_Q0CO88THK2uGYVu-yL9A/zh-cn_image_0000002834387031.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150001Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E2CFF0457B906F68D9EDC0CF0D9295C2EC248DD9E6A3B101DEAC849C485107F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/XfuyeF1jT5exeS26p9uwrw/zh-cn_image_0000002810365804.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF05785B7B6B34049CCE97BA112408ACFB5A3DF81BF5E1DDA70AF635DEB97CF9)
 
 ### 示例2（自定义勾选样式）
 
@@ -527,7 +527,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/3gXwDgyWQ_Cpg7P0nFKI_g/zh-cn_image_0000002805987342.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150001Z&HW-CC-Expire=31536000000&HW-CC-Sign=D37784F7E678E6ABC30AC305BA96F75CD954387D551D18095C5901EEB307E038)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/olGw0Zy6S-S_JiErl_ymIA/zh-cn_image_0000002838525703.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=08770BB1475AC62D1C595A007853890F6ADA1D6EE118EC37F2D4EDAC6F580BEA)
 
 ### 示例3（自定义多选框样式）
 
@@ -649,7 +649,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Gz0YmTWtTTaalexHc-keVQ/zh-cn_image_0000002834467029.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150001Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8AFBCE45834BCFCBC34E39875911D85951C36A35C7F6A87C653DAEB21B10140)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/HQapWUz9R-aO9zaUcDTmYA/zh-cn_image_0000002810525800.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3D25F0A1CB7C2E90C1FFA8E19A87A7C3EDD06E15AFE09E92D8318397208043F)
 
 ### 示例4（设置全选）
 
@@ -806,4 +806,4 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/X8pjxf5hQfaNI94O97_cpg/zh-cn_image_0000002806147276.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150001Z&HW-CC-Expire=31536000000&HW-CC-Sign=0265742D1683DBECE42C4420D13C8314368C894A793B566B794AA05783517772)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/yC0rC73nRj2URKSE-G5wuA/zh-cn_image_0000002838485733.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=4547BCD8022EAD407DCA2F6D9D99CDD0EA8E439F881CD72BB40DBC3DA8A0F9AE)

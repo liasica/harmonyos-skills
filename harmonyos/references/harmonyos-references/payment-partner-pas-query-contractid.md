@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 通过contractId查询签约信息
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 支付并签约 > 查询签约订单 > 通过contractId查询签约信息
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:07+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:f532a1902b890bf41c41a9132518b112f0cbb387d7f9f0c6a93c40677973e698
+scraped_at: 2026-12-19T07:34:57+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:a9a3b8c11e827d5de326eed8051934871ab93abec3f2a5d983907a45cddd5aad
 ---
 
 ## 功能介绍
@@ -44,7 +44,7 @@ content_hash: sha256:f532a1902b890bf41c41a9132518b112f0cbb387d7f9f0c6a93c4067797
 
 ## 请求示例
 
-```json
+```http
 GET /api/v1/partner/contract/sign/contracts/{contractId} HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":1684117602555,"authId":"120291744647139***","headerSign":"u+H1Oe3fXV9mGCES89XA7tSjp8+TELYgG4bKyECwrVGwwExHtdWTnKc4WvEpfjLzpzKE2/+KYaq1jDH/+VmefC2********************g/lOG7eAFfwjEWJu5JyvY5KunSeE6DiKs=","bodySign":"yWDtXOBqDoItPgHmF57L6U5G7F/LhsILChu8YSpVV0HwRQCzdGAz53wDkCRLiAEVGDDu6E6KxPA********************0iUIFeaszpiRT2aQDaqLGaxvta6J5UxIUmAp+wGdV/juGEvQ="}
@@ -81,7 +81,7 @@ PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

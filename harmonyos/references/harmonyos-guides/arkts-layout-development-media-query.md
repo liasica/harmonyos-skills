@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-
 title: 媒体查询 (@ohos.mediaquery)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > UI系统场景化能力 > 媒体查询 (@ohos.mediaquery)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:06+08:00
+scraped_at: 2026-12-19T07:27:19+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:2886b3437f2241686e7a191359e6bc521dfcfbf853bcfe0a5658a54e891f56f1
+content_hash: sha256:2befb30a91425fc8f1613cd2eb9dba436b122e1a33535645abac78abaf1547a7
 ---
 
 ## 概述
@@ -217,11 +217,11 @@ struct MediaQueryExample {
 
 **图1** 竖屏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/-KKuncIPQcazWTO7fsH5jA/zh-cn_image_0000002806145284.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145706Z&HW-CC-Expire=31536000000&HW-CC-Sign=8215342818E739D6E0237484669999F514196A8FEFAE82D08D62296659763CA3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/3jRvzRKXR8yZx1onZDgn0g/zh-cn_image_0000002810523822.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232718Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6FBB75905BDDB65C31ACA1900B831429E12F67BE0F8F358BAFFA3C52C8674A2)
 
 **图2** 横屏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/_W_LKPZYQzSdHYDHnyQFbA/zh-cn_image_0000002834385041.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145706Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CCFEB4DDEDC5AC72EB312D77A6D3FFCAE43883B7E9F7540D48365ED82FC9266)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/q3DR7ht8Q_y1M-Z0Y9jbnA/zh-cn_image_0000002838483755.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232718Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA570104887CE4FB79D52AB5A92639FB9ED908AE9DA9FCBE40154FA4DF356941)
 
 示例二使用媒体查询实现屏幕横竖屏切换时Flex组件的不同布局，竖屏时Flex采用垂直方向布局，横屏时采用水平方向布局。
 
@@ -324,8 +324,8 @@ struct ObtainMediaQueryFlex {
 
 **图3** 竖屏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/nIpUT1mwRVSRL0N_T62oBA/zh-cn_image_0000002805985348.png?HW-CC-KV=V1&HW-CC-Date=20261215T145706Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B03434BCC670E7E0B75B5E99E35718081D35DAB117E6C9DBCE05F53B0EC2AE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/lSqefvDXSQS26U7H03Bj2Q/zh-cn_image_0000002810363828.png?HW-CC-KV=V1&HW-CC-Date=20261218T232718Z&HW-CC-Expire=31536000000&HW-CC-Sign=565051DDF8314E11104A0559687106E39E79949D7668164F68807F99C6D96015)
 
 **图4** 横屏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/VLLkXBzaS1-49Qwhqk8LSw/zh-cn_image_0000002834465035.png?HW-CC-KV=V1&HW-CC-Date=20261215T145706Z&HW-CC-Expire=31536000000&HW-CC-Sign=105AF361C9839F27A5E0E12EE691FBE0048E45D064257DFD894BEA76CAAA11C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/Rst-uMD7RieXIyAsg_us1Q/zh-cn_image_0000002838523725.png?HW-CC-KV=V1&HW-CC-Date=20261218T232718Z&HW-CC-Expire=31536000000&HW-CC-Sign=2370B0109C3B85F57E949FA98D02B2658DF04259C96A289F4429598EF2B592FF)

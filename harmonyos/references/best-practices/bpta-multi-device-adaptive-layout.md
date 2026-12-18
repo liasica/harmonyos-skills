@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 自适应布局
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 界面元素自适应变化 > 自适应布局
 category: best-practices
-scraped_at: 2026-12-16T17:15:18+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:79ae09708719e54fba20ea4adf77d67bb5803b57903cefbaf9fa511c18f120c8
+scraped_at: 2026-12-19T07:35:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:43a5758389d53e22814b66da1c03d47b8a1aa08562a7c3d5fe9f409d4b528ffa
 ---
 
 针对常见的开发场景，方舟开发框架提炼了七种自适应布局能力，这些布局可以独立使用，也可多种布局叠加使用。
@@ -18,7 +18,7 @@ content_hash: sha256:79ae09708719e54fba20ea4adf77d67bb5803b57903cefbaf9fa511c18f
 |  | [缩放能力](bpta-multi-device-adaptive-layout.md#缩放能力) | 子组件的宽高**按照预设的比例**，随容器组件发生变化，且变化过程中子组件的**宽高比不变**。 | [布局约束](../harmonyos-references/ts-universal-attributes-layout-constraints.md)的aspectRatio属性 |
 | 自适应延伸 | [延伸能力](bpta-multi-device-adaptive-layout.md#延伸能力) | 容器组件内的子组件，按照其**在列表中的先后顺序**，随容器组件尺寸变化显示或隐藏。 | 基于容器组件的两种实现方式：  - 通过[List](../harmonyos-references/ts-container-list.md)实现  - 通过[Scroll](../harmonyos-references/ts-container-scroll.md)配合[Row](../harmonyos-references/ts-container-row.md)或[Column](../harmonyos-references/ts-container-column.md)实现 |
 |  | [隐藏能力](bpta-multi-device-adaptive-layout.md#隐藏能力) | 容器组件内的子组件，按照其**预设的显示优先级**，随容器组件尺寸变化显示或隐藏。**相同显示优先级的子组件同时显示或隐藏**。 | [布局约束](../harmonyos-references/ts-universal-attributes-layout-constraints.md)的displayPriority属性 |
-| 自适应折行 | [折行能力](bpta-multi-device-adaptive-layout.md#折行能力) | 容器组件尺寸发生变化时，如果布局方向尺寸不足以显示完整内容，**自动换行**。 | [Flex](../harmonyos-references/ts-container-flex.md)的wrap属性设置为FlexWrap.Wrap |
+| 自适应折行 | [折行能力](bpta-multi-device-adaptive-layout.md#折行能力) | 容器组件尺寸发生变化时，如果布局方向尺寸不足以显示完整内容，**自动换行**。 | [Flex](../harmonyos-references/ts-container-flex.md)组件的wrap属性设置为FlexWrap.Wrap |
 
 下面我们依次介绍这几种自适应布局能力。
 
@@ -38,7 +38,7 @@ content_hash: sha256:79ae09708719e54fba20ea4adf77d67bb5803b57903cefbaf9fa511c18f
 
 * 开发者期望将父容器的剩余空间全部分配给某空白区域时，也可以通过[Blank](../harmonyos-references/ts-basic-components-blank.md)组件实现。注意仅当父组件为Row\Column\Flex组件时，Blank组件才会生效。
 * 类Web开发范式也是通过flex-grow和flex-shrink实现拉伸能力，同时也支持配置flex-basis，详见[通用样式](../harmonyos-references/js-components-common-styles.md)。
-* 类Web开发范式没有提供Blank组件，但可以通过div组件模拟Blank组件的行为，如“<div style='flex-grow: 1; flex-shrink: 0; flex-basis: 0px'></div>”。
+* 类Web开发范式没有提供Blank组件，但可以通过div组件模拟Blank组件的行为，如“<div style='flex-grow: 1; flex-shrink: 0; flex-basis: 0'></div>”。
 
 **示例1**
 
@@ -54,7 +54,7 @@ content_hash: sha256:79ae09708719e54fba20ea4adf77d67bb5803b57903cefbaf9fa511c18f
 * 当父容器的尺寸大于600vp时，父容器中多余的空间全部分配给中间内容区。
 * 当父容器的尺寸小于600vp时，左右两侧的留白区按照“1:1”的比例收缩（即平均分配父容器的不足空间）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/WddKgoOGTzOMIX5zGpJYig/zh-cn_image_0000002807107500.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=D98924F2147B24773E416DF1B1A7AF23F03B842CA7463603E0F7E6A583E51E18 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/EHkhIX-fTL--sU7j7pYSYg/zh-cn_image_0000002838651591.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB5E0D3951DF43A241C75A6305B9E96973F79EDC4B7CD8E3D5365B54AF525E0D)
 
 ```typescript
 @Entry
@@ -115,7 +115,7 @@ struct FlexibleCapability1 {
 
 文字和开关的尺寸固定，仅有中间空白区域（Blank组件）随父容器尺寸变化而伸缩。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/MgyFTP-2TTe_23shB-hNXA/zh-cn_image_0000002835387243.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=30F27CFB84EF2072578911FDFEBDDF17E807B3A4DE69096ABF9EA8D0B8445CD2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/WdROfP1SSGK99yMV1y8JsA/zh-cn_image_0000002838771613.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=A575BC96B444DE72D2FBCE0DE23CD4419303E65E73CE5B9C622995EE56B5CEF1)
 
 ```typescript
 @Entry
@@ -182,7 +182,7 @@ struct FlexibleCapability2 {
 
 父容器尺寸变化过程中，图标及文字的尺寸不变，图标间的间距及图标离左右边缘的距离同时均等改变。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/BeD79HtfRzCBvdM-gEDPRA/zh-cn_image_0000002835547211.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D1078FC9F7B45CDFA298F8DD823F0EB4594FC250C0158EED93ED62495F3DA52 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/9Dk_44FDS1G4hzjLLBG6NQ/zh-cn_image_0000002810491682.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=38960532FB098B6998703E0E183956BFB16C3B5F83D0BB5CCDD19944905D142E)
 
 ```typescript
 @Entry
@@ -275,7 +275,7 @@ layoutWeight存在使用限制，所以实际使用过程中大多通过将子�
 
 **说明** 
 
-* 占比能力在实际开发中使用的非常广泛，可以通过很多不同的方式实现占比能力，如还可以通过[Grid](../harmonyos-references/ts-container-grid.md)组件的columnsTemplate属性设置网格容器中列的数量及其宽度比例，或通过配置子组件在[栅格](bpta-multi-device-responsive-layout.md#section1061332817545)中占据不同的列数来实现占比能力。
+* 占比能力在实际开发中使用的非常广泛，可以通过很多不同的方式实现占比能力，如还可以通过[Grid](../harmonyos-references/ts-container-grid.md)组件的columnsTemplate属性设置网格容器中列的数量及其宽度比例，或通过配置子组件在[栅格](bpta-multi-device-responsive-layout.md#栅格)中占据不同的列数来实现占比能力。
 * 类Web开发范式同样支持以百分比的形式设置组件的宽高，详见[通用样式](../harmonyos-references/js-components-common-styles.md)中关于width和height的介绍以及[长度类型](../harmonyos-references/js-appendix-types.md#长度类型)。
 * 与声明式开发范式中的layoutWeight属性类似，类Web开发范式提供了[占比能力](../harmonyos-references/js-components-common-atomic-layout.md#占比能力)用于配置互为兄弟关系的组件在父容器主轴方向的布局权重。
 
@@ -285,7 +285,7 @@ layoutWeight存在使用限制，所以实际使用过程中大多通过将子�
 
 将三个按钮的.layoutWeight(1)分别替换为.width('33%')、.width('34%')、.width('33%')，也可以实现与当前同样的显示效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/HBrb5IwERiiQdHIlUZ2TRA/zh-cn_image_0000002835547213.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=B96563874BE11AFA30896857FBC4B86969759ECA6697B48AE7ECBFABD4BDF7D6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/PQuOVZ9hQsi2oNGISES7Uw/zh-cn_image_0000002810651674.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=52E74F523A68614D38951ABF883EF7FEF4ECF3F4C86A5A64CA811DD296EFD14D)
 
 ```typescript
 @Entry
@@ -370,7 +370,7 @@ struct ProportionCapability {
 
 为方便查看效果，示例中特意给Column组件加了边框。可以看到Column组件随着其Flex父组件尺寸变化而缩放的过程中，始终保持预设的宽高比，其中的图片也始终正常显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/t7ac11CwTEywlpdafzLwig/zh-cn_image_0000002807107506.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=E10824B759142624EBA4560EBFD634FADF1B3B57A92D3127B6C3DA19285F4D7F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/2MpqwE2dTAm7eeqxguL3Dw/zh-cn_image_0000002838651593.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=55EFAC2A2D1325D1435CFE9752BBFCC122FFB39757ECD5245C1DFAD61FAB0ECF)
 
 ```typescript
 @Entry
@@ -461,7 +461,7 @@ struct ScaleCapability {
 
 分别通过List组件实现及通过Scroll组件配合Row组件实现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/58QcOMZTQl-jXHreV_xurQ/zh-cn_image_0000002835547209.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE0D35BBB9E7B8C6E5DEDE6E0E0932D1C09D9328130AA71BF674E98F5FAC5542 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/1ZSpqysCSImwXigo8kHz1A/zh-cn_image_0000002838771615.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=54FB2A24F6E6A2E98DBB1BB1323C53BC468AE76CB21A5AE7118AA5BBC235D343)
 
 （1）通过List组件实现。
 
@@ -610,7 +610,7 @@ struct ExtensionCapability1 {
 
 父容器尺寸发生变化时，其子元素按照预设的优先级显示或隐藏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/AGhCp0mPTSW4AyHz7yTSKQ/zh-cn_image_0000002806947586.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=52571B6C30B8E640457FB2D2C2B9FCB2CCB7D800485506D6B4213330EE1DA5D6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/QFM74jhMSo6vcQNXVI_ogA/zh-cn_image_0000002810491684.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CBDB0B5F24F08F0A491D53E78DB8A7F9AA855286BCECE51019607CEF57D5B3E)
 
 ```typescript
 @Entry
@@ -716,7 +716,7 @@ struct HiddenCapability {
 
 父容器中的图片尺寸固定，当父容器尺寸发生变化，其中的内容做自适应换行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/fnlultjVSCuZob3JvefHjA/zh-cn_image_0000002806947588.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=58C0C3A401906844381E1479F3C52DB1B85C09CD9A858CD09E73FBD6D3ACDA40 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/05MSqDlKTw2h7cEK8CnFlg/zh-cn_image_0000002810651676.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7A652795004E4DA2835942687A3F0D5921A9304E0ED005E0C4777E7021003CF)
 
 ```typescript
 @Entry

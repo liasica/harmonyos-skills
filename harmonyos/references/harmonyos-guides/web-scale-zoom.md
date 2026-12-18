@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-scale-zoo
 title: 使用Web组件管理网页缩放
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页交互 > 使用Web组件管理网页缩放
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:12+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:9b790a009f64e0f8fdee2d6b312bd497cea9aeee3c6be3cf2b2834e254d15114
+scraped_at: 2026-12-19T07:27:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:fd7ddc21129800df288d0df6f115b0e453ea9ae0d75139c4ecebf7de1dd3c925
 ---
 
 Web组件支持手势缩放、鼠标滚轮、键盘缩放，以方便用户调整到舒适的显示大小。并对应用提供监听、控制页面缩放比例的功能，以便应用实现个性化的视觉效果。
@@ -47,7 +47,7 @@ struct WebComponent {
 
 ### 启用/禁用手势强制缩放
 
-通过属性[forceEnableZoom](../harmonyos-references/arkts-basic-components-web-attributes.md#forceenablezoom21)控制网页强制缩放功能，当设置为true时，手势缩放行为不受minimum-scale和maximum-scale以及user-scalable=no的限制。
+从API版本21开始，通过属性[forceEnableZoom](../harmonyos-references/arkts-basic-components-web-attributes.md#forceenablezoom21)控制网页强制缩放功能，当设置为true时，手势缩放行为不受minimum-scale和maximum-scale以及user-scalable=no的限制。
 
 ### 启用/禁用网页键盘鼠标缩放
 
@@ -209,7 +209,7 @@ struct WebComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/y2w4sIuJQZa4F_bJcOiZlQ/zh-cn_image_0000002806145462.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145712Z&HW-CC-Expire=31536000000&HW-CC-Sign=390E0433913A157DF9499760AFD31B06AD209585BBEFFF720B49A4992A6E0ECD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/IWbj9LSiRh6ycdbbywZJlg/zh-cn_image_0000002838483933.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=7437824F17EE1574D56B79FA696F33C246ED56B73099D8F7618EF9E5BF45D286)
 
 ### 缩放页面到目标比例:
 
@@ -260,4 +260,4 @@ struct WebComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/tcnaT2sEQE2qLfTzkIbUgQ/zh-cn_image_0000002834385219.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145712Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA58C7FFD97C66282E26961E6F99D631C1A82946DA89C32BD5C4E479240319E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/7W4F-hWtQXSLwZvRY6wpug/zh-cn_image_0000002810364006.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=6047BCB070F0FF940B6470A1E3415444057457A4FBBFB4B6715361B5A34B9435)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-w
 title: 预签约
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 直连商户 > 签约代扣 > 预签约
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:05+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:1043fede1f702f8b9852cd4891eab6cd0889ba3a3bac9ea02a35fc033e5b1f37
+scraped_at: 2026-12-19T07:34:56+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:3b74ae08b4f66994af8142e8fa79ba6c39cff0c73cb089484c1bb411fa6a67ca
 ---
 
 ## 功能介绍
@@ -22,7 +22,7 @@ content_hash: sha256:1043fede1f702f8b9852cd4891eab6cd0889ba3a3bac9ea02a35fc033e5
 * **接口方向：** 开发者服务器 -> 华为支付服务器
 * **接口URL：** https://petalpay-developer.cloud.huawei.com.cn/api/v2/contract/presign/app
 
-  说明：元服务预签约接口请使用<https://petalpay-developer.cloud.huawei.com.cn/api/v2/contract/presign/fa>
+  说明：元服务预签约接口请使用https://petalpay-developer.cloud.huawei.com.cn/api/v2/contract/presign/fa
 * **数据格式：**
 
   请求消息：Content-Type: application/json; charset=UTF-8
@@ -52,7 +52,7 @@ content_hash: sha256:1043fede1f702f8b9852cd4891eab6cd0889ba3a3bac9ea02a35fc033e5
 
 ## 请求示例
 
-```json
+```http
 POST /api/v2/contract/presign/app HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":1684117602555,"authId":"120291744647139***","headerSign":"u+H1Oe3fXV9mGCES89XA7tSjp8+********************lOG7eAFfwjEWJu5JyvY5KunSeE6DiKs=","bodySign":"yWDtXOBqDoItPgHmF57L6U5G7F/*******************asPj10iUIFeaszpiRT2aQDaqLGaxvta6J5UxIUmAp+wGdV/juGEvQ="}
@@ -87,7 +87,7 @@ Accept: application/json
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

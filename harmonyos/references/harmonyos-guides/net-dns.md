@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/net-dns
 title: 使用DNS解析域名
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 访问网络 > 使用DNS解析域名
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:51+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:2940882e398c58eb40c5e92cd451f28e478c39845a6f2117dc3a4991fe42b3fc
+scraped_at: 2026-12-19T07:27:49+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c3a921f3635374c7b4fffb1aacc1afd72d39806eb9ad4823d1e4e0ff194fd417
 ---
 
 ## 场景介绍
@@ -60,7 +60,7 @@ content_hash: sha256:2940882e398c58eb40c5e92cd451f28e478c39845a6f2117dc3a4991fe4
      this.ipResult = '';
      connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
        if (netHandle.netId === 0) {
-         // 当前没有已连接的网络时，netHandler的netId为0，属于异常场景。可根据实际情况添加处理机制。
+         // 当前没有已连接的网络时，netHandle的netId为0，属于异常场景。可根据实际情况添加处理机制。
          return;
        }
        if (isChange) {

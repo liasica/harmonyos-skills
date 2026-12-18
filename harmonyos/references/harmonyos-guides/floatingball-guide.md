@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/floatingball-
 title: 闪控球开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口类型 > 闪控球开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:10+08:00
+scraped_at: 2026-12-19T07:27:23+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:05bac58c1fd2999a4d93876c1634d55444138a609cc769d928aae629204fbb5e
+content_hash: sha256:abcd17bf49260f79c9e83e9f1a2329ebcf856d687e4ce2b531d877f9e2ee5471
 ---
 
 ## 场景介绍
@@ -68,49 +68,49 @@ content_hash: sha256:05bac58c1fd2999a4d93876c1634d55444138a609cc769d928aae629204
 
 **图1** 静态布局
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/QqalY8m3QeGXhYOb7-wQZg/zh-cn_image_0000002834385161.png?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CAC77B6F44D6AC398F5A51BF574BDEF133A820A3D452B1CE0F6FFEA75A98E7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/OAxc9XnFTaiyIkF1O19Hvg/zh-cn_image_0000002810363948.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2A32CC6158E4EF072607205B6E04028DB44547A4C55A2D3E450598EC1EE96B8)
 
 **图2** 静态布局-超长文本标题
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/zDQgmPZLQaasWIHnek2IPQ/zh-cn_image_0000002805985470.png?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B5A5D70E3A9C55F60F6F7F6DB6099E68E794F4C2A9D5700982FA8C1585AC111)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/3f92D8OjRWehUqvuuunhFA/zh-cn_image_0000002838523845.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1336E1D7DEFCE078F1A22BF1F7A58311F4C4A05AC7D4AB480170B00579DC431)
 
 **图3** 普通文本布局
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/ANAU2bPxT7ahl6LqTeG5hQ/zh-cn_image_0000002834465155.png?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=6114619DCD350DEFCEB8C3205AAF7F3A65A43DFCC8FD9A64CC69A599FED2C990)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/m8zOb014Rg2ZT2LNPwouKA/zh-cn_image_0000002810523944.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B7FB289E33713665A43FE1C1AD9A319F4DF64869435FCD877B957981533C56D)
 
 **图4** 普通文本布局-超长文本内容
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/VDf37e58TtyYdeVBaiF5_g/zh-cn_image_0000002806145406.png?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C8158C73B344B6E97E14F8513711C701D9190DD61CD9F7B1C486618ACF12F8E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Rt79RsWKTfGCtanyf9XtJg/zh-cn_image_0000002838483877.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=D35D5C5A128C5EA8D9B6919E5D91C814BF68E0C28825C9219F9B212A72E3D020)
 
 **图5** 强调文本布局
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/17Fr-ToSSWmHEHAkl5FU9A/zh-cn_image_0000002834385163.png?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=39245F383451F15576D19C1F3926E250B7952DE5E11DCD23DC0D631FB8CBD03F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/1UL-NVm5REOEj8h57Wy7UA/zh-cn_image_0000002810363950.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=372690243EAB4808AFF411B6DF9E77D44185473535B96E0413CDAE10B714DEC5)
 
 **图6** 强调文本布局-超长文本内容
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/NEfnmUbMSuKO-63gYUbzwA/zh-cn_image_0000002805985472.png?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=63DB796D74E88B8F4BA5BCAA9BCB0E8E53200A7C9B0B8E228E878C4A54939DB1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/fXEm_whoReWWL7nG4B-WiA/zh-cn_image_0000002838523847.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=69FEB3E1051FFFA9B4063D727C409F08A5B72E4F8BBE7AC37F4CCE20ED40B936)
 
 **图7** 强调文本布局-图标
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/X4fVzB87RyKgoG-I6exo_w/zh-cn_image_0000002834465157.png?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD59D2BDC0BE720114FB322E0A6795476F3AC15F038ECC9CDB0D52CA7E771933)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/GjNC0mcTQbuK4CXB5CKvKw/zh-cn_image_0000002810523946.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB10CCB71F3344A15BFB1BA1F5393BD708776738906C79EEE9349AF6FA525625)
 
 **图8** 强调文本布局-图标和超长文本内容
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/fqrqn3DsR0uYtG1Qnb9dwg/zh-cn_image_0000002806145408.png?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=58FA528171BA27F7B8701CEC0957CA91F574E4C7270D77478D4E3A13E45B24A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/8yhwIRk8TDyHWCdL5s9M4w/zh-cn_image_0000002838483879.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=D118B6168662569CA13F521432F523D6EF457CD87D7AA43BD148954F61493323)
 
 **图9** 纯文本布局
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/hsREOTi6RXGsQHMZ24vFwg/zh-cn_image_0000002834385165.png?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2677CABCEB65D0CB0D5E8D71CA529628F64C91FDDF517C271DE4B05D8841E6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/5PlDrD50SRyoM-UOV-_lXw/zh-cn_image_0000002810363952.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=8830702AA5948D9F00BA615C26559924B90D3E26A2706D2FBF885395BB9CA830)
 
 **图10** 纯文本布局-超长文本标题
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/CO5rxP6aTd-W7OYCIsqoCQ/zh-cn_image_0000002805985474.png?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=B15E4A8E950EFD9C54ACBD5D84785E359C046AB112698CDF2D4DC21A0BAA5CF0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/GoUiwAMzRU2VGuyvSPWvsg/zh-cn_image_0000002838523849.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB2B7944AB4F8A6123C5936EC88250C330E3567BE006DDC42B3FE01B23DDF427)
 
 当有两个应用启动了闪控球后，闪控球将合并展示，如下图所示。整体高度为76vp。
 
 **图11** 闪控球上下合并展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/WT6PIZhcSZiuzpeJ7smxBw/zh-cn_image_0000002834465159.png?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=28B55023CA0E9001C3164150FD15B0AF5B7C6840FE14C900D3767553F720DE19)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/rDnPQX9IRdOttn4X0tKEvA/zh-cn_image_0000002810523948.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B62193E5765BCA04A9E8AF920385099F542BBA7E5469F3DB7688BE95001EA42)
 
 ## 开发步骤
 

@@ -3,18 +3,17 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (BitVector)
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.collections (ArkTS容器集) > Class (BitVector)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:06+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:a05f06e937dfaaee45afb0c94f1ac2e37710b3ee19fafbcd79e006c6b9f3fe32
+scraped_at: 2026-12-19T07:30:16+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:52513fca78cc4b8d040b53ffc9790ad7a9cab69ca75d216e5a8c62b7e6588aff
 ---
 
 BitVector是一种线性数据结构，底层基于数组实现。BitVector中存储元素为bit值，能存储和处理bit级别的操作。
 
 **说明** 
 
-本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+* 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
 
 **装饰器类型：**@Sendable
 
@@ -26,7 +25,7 @@ import { collections } from '@kit.ArkTS';
 
 ## 属性
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -40,7 +39,7 @@ constructor(length: number)
 
 BitVector的构造函数。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -62,7 +61,7 @@ push(element: number): boolean
 
 在BitVector尾部插入元素。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -104,7 +103,7 @@ pop(): number
 
 弹出BitVector尾部的元素。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -142,7 +141,7 @@ has(element: number, fromIndex: number, toIndex: number): boolean
 
 判断范围内是否包含特定bit值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -189,7 +188,7 @@ setBitsByRange(element: number, fromIndex: number, toIndex: number): void
 
 将BitVector中指定范围的元素均设为特定bit值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -229,7 +228,7 @@ setAllBits(element: number): void
 
 将BitVector中所有元素均设为特定bit值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -266,7 +265,7 @@ getBitsByRange(fromIndex: number, toIndex: number): BitVector
 
 获取指定范围内的bit值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -316,7 +315,7 @@ resize(size: number): void
 
 若size小于等于原BitVector的长度，则将原BitVector按size长度大小裁剪。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -356,7 +355,7 @@ getBitCountByRange(element: number, fromIndex: number, toIndex: number): number
 
 统计指定范围内指定bit值的数量。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -403,7 +402,7 @@ getIndexOf(element: number, fromIndex: number, toIndex: number): number
 
 返回指定bit值首次出现时的索引值，查找失败返回-1。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -450,7 +449,7 @@ getLastIndexOf(element: number, fromIndex: number, toIndex: number): number
 
 返回指定bit值最后一次出现时的索引值，查找失败返回-1。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -497,7 +496,7 @@ flipBitByIndex(index: number): void
 
 翻转BitVector指定索引处的bit值，0翻转为1，1翻转为0。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -535,7 +534,7 @@ flipBitsByRange(fromIndex: number, toIndex: number): void
 
 翻转BitVector指定范围内的bit值，0翻转为1，1翻转为0。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -574,7 +573,7 @@ values(): IterableIterator<number>
 
 返回一个新的迭代器对象，该对象包含BitVector中每个元素的值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -620,7 +619,7 @@ while (!temp.done) {
 
 本接口不支持在.ets文件中使用。
 
-**元服务API**： 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -659,7 +658,7 @@ for (let item of bitVector) {
 
 返回BitVector指定索引位置的元素。
 
-**元服务API**： 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 

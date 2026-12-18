@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-ap
 title: healthFields (运动健康数据字段)(Lite)
 breadcrumb: API参考 > 应用服务 > Health Service Kit（运动健康服务） > ArkTS API > 运动健康数据类型常量及模型定义 > healthFields (运动健康数据字段)(Lite)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:18+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:62a1154cca4cad749e7829f560ca2a08415858768eebe480545aad06d4b887c1
+scraped_at: 2026-12-19T07:34:42+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:9866d436a12b5631551ce5068c45f0077059e12b4590e7f0c25ae50a2888ea3f
 ---
 
 本模块提供运动健康数据字段列表。
@@ -152,8 +152,8 @@ type ExerciseHeartRateSummary = QuantitySummary
 
 | **名称** | **类型** | 必填 | **说明** |
 | --- | --- | --- | --- |
-| aerobic | number | 是 | 有氧训练压力。 |
-| anaerobic | number | 是 | 无氧训练压力。 |
+| aerobic | number | 是 | 有氧训练压力, 取值范围：[0,5]。 |
+| anaerobic | number | 是 | 无氧训练压力, 取值范围：[0,5]。 |
 
 ## CalorieSummary
 
@@ -252,9 +252,9 @@ type CadenceSummary = QuantitySummary
 
 ## AnalogPowerSummary
 
-type AnalogPowerSummary = Omit<QuantitySummary, 'max'>
+type AnalogPowerSummary = Omit<QuantitySummary, 'max' | 'min'>
 
-模拟功率统计数据字段列表，继承自统计基类数据字段列表中max以外字段。
+模拟功率统计数据字段列表，继承自统计基类数据字段列表中max和min以外字段。
 
 **系统能力：** SystemCapability.Health.HealthStore.Lite
 
@@ -264,7 +264,7 @@ type AnalogPowerSummary = Omit<QuantitySummary, 'max'>
 
 | **类型** | **说明** |
 | --- | --- |
-| Omit<[QuantitySummary](health-api-healthfields-lite.md#quantitysummary), 'max'> | 统计基类数据字段列表max以外字段。 |
+| Omit<[QuantitySummary](health-api-healthfields-lite.md#quantitysummary), 'max' | 'min'> | 统计基类数据字段列表max和min以外字段。 |
 
 ## RunPaceZoneSummary
 
@@ -342,7 +342,7 @@ type AnalogPowerSummary = Omit<QuantitySummary, 'max'>
 
 | **名称** | **类型** | 必填 | **说明** |
 | --- | --- | --- | --- |
-| temperature | number | 是 | 温度，单位：℃。 |
+| temperature | number | 是 | 平均温度，单位：℃。 |
 
 ## SkiPisteRegionSummary
 
@@ -395,17 +395,17 @@ type AnalogPowerSummary = Omit<QuantitySummary, 'max'>
 | carving | number | 是 | 卡宾次数，取值范围：[0,9999]。 |
 | carvingRatio | number | 是 | 卡宾占比，取值范围：[0,100]。 |
 | turnRoundness | number | 是 | 弯形圆润度，取值范围：[0,100]。 |
-| turnSymmetry | number | 是 | 弯形对称度，取值范围：[0,100]。 |
-| averageParallelism | number | 是 | 平均平行率，取值范围：[0,100]。 |
-| averageEdgingSync | number | 是 | 平均立刃同步率，取值范围：[0,100]。 |
+| turnSymmetry | number | 是 | 弯形对称度，单位：%，取值范围：[0,100]。 |
+| averageParallelism | number | 是 | 平均平行率，单位：%，取值范围：[0,100]。 |
+| averageEdgingSync | number | 是 | 平均立刃同步率，单位：%，取值范围：[0,100]。 |
 | averageEdgeAngle | number | 是 | 平均立刃，单位：°，取值范围：[0,90]。 |
 | maxEdgeAngle | number | 是 | 最大立刃，单位：°，取值范围：[0,90]。 |
-| earlyMovementIndex | number | 是 | 提前移动指数，取值范围：[0,100]。 |
+| earlyMovementIndex | number | 是 | 提前移动指数，单位：%，取值范围：[0,100]。 |
 | earlyWeightTransfer | number | 是 | 提前重心变化，取值范围：[0,100]。 |
-| earlyEdging | number | 是 | 提前立刃启动动作在整个转弯周期中所占的时间比例，取值范围：[0,100]。 |
+| earlyEdging | number | 是 | 提前立刃启动动作在整个转弯周期中所占的时间比例，单位：%，取值范围：[0,100]。 |
 | progressiveEdging | number | 是 | 渐进式立刃，单位：°/s，取值范围：[0,100]。 |
 | outsideSkiPressureIndex | number | 是 | 外侧压感指数，单位：kg，取值范围：[0,100]。 |
-| pressureSmoothnessIndex | number | 是 | 压力平滑指数，取值范围：[0,100]。 |
+| pressureSmoothnessIndex | number | 是 | 压力平滑指数，单位：%，取值范围：[0,100]。 |
 
 ## InclineSummary
 
@@ -916,7 +916,7 @@ type SwingSpeedSummary = Omit<QuantitySummary, 'min'>
 | **名称** | **类型** | 必填 | **说明** |
 | --- | --- | --- | --- |
 | skiDuration | [SkiDurationSummary](health-api-healthfields-lite.md#skidurationsummary) | 是 | 滑雪时长统计。 |
-| exerciseHeartRate | [ExerciseHeartRateSummary](health-api-healthfields-lite.md#exerciseheartratesummary) | 否 | 运动心率统计。 |
+| exerciseHeartRate | [ExerciseHeartRateSummary](health-api-healthfields-lite.md#exerciseheartratesummary) | 否 | 运动心率统计，若未填写，默认为空。 |
 | heartRateZone | [HeartRateZonesSummary](health-api-healthfields-lite.md#heartratezonessummary) | 是 | 心率区间统计。 |
 | trainingLoad | [TrainingLoadSummary](health-api-healthfields-lite.md#trainingloadsummary) | 是 | 训练负荷统计。 |
 | trainingStress | [TrainingStressSummary](health-api-healthfields-lite.md#trainingstresssummary) | 是 | 训练压力统计。 |
@@ -993,7 +993,7 @@ type OutdoorSkiingDetail = OutdoorSnowboardDetail
 | **名称** | **类型** | 必填 | **说明** |
 | --- | --- | --- | --- |
 | skiDuration | [SkiDurationSummary](health-api-healthfields-lite.md#skidurationsummary) | 是 | 滑雪时长统计。 |
-| exerciseHeartRate | [ExerciseHeartRateSummary](health-api-healthfields-lite.md#exerciseheartratesummary) | 否 | 运动心率统计。 |
+| exerciseHeartRate | [ExerciseHeartRateSummary](health-api-healthfields-lite.md#exerciseheartratesummary) | 否 | 运动心率统计，若未填写，默认为空。 |
 | heartRateZone | [HeartRateZonesSummary](health-api-healthfields-lite.md#heartratezonessummary) | 是 | 心率区间统计。 |
 | trainingLoad | [TrainingLoadSummary](health-api-healthfields-lite.md#trainingloadsummary) | 是 | 训练负荷统计。 |
 | trainingStress | [TrainingStressSummary](health-api-healthfields-lite.md#trainingstresssummary) | 是 | 训练压力统计。 |
@@ -1064,7 +1064,7 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 
 | **名称** | **类型** | 必填 | **说明** |
 | --- | --- | --- | --- |
-| exerciseHeartRate | [ExerciseHeartRateSummary](health-api-healthfields-lite.md#exerciseheartratesummary) | 否 | 运动心率统计。 |
+| exerciseHeartRate | [ExerciseHeartRateSummary](health-api-healthfields-lite.md#exerciseheartratesummary) | 否 | 运动心率统计，若未填写，默认为空。 |
 | heartRateZone | [HeartRateZonesSummary](health-api-healthfields-lite.md#heartratezonessummary) | 是 | 心率区间统计。 |
 | trainingLoad | [TrainingLoadSummary](health-api-healthfields-lite.md#trainingloadsummary) | 是 | 训练负荷统计。 |
 | trainingStress | [TrainingStressSummary](health-api-healthfields-lite.md#trainingstresssummary) | 是 | 训练压力统计。 |
@@ -1102,7 +1102,7 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 
 | **名称** | **类型** | 必填 | **说明** |
 | --- | --- | --- | --- |
-| exerciseHeartRate | [ExerciseHeartRateSummary](health-api-healthfields-lite.md#exerciseheartratesummary) | 否 | 运动心率统计。 |
+| exerciseHeartRate | [ExerciseHeartRateSummary](health-api-healthfields-lite.md#exerciseheartratesummary) | 否 | 运动心率统计，若未填写，默认为空。 |
 | heartRateZone | [HeartRateZonesSummary](health-api-healthfields-lite.md#heartratezonessummary) | 是 | 心率区间统计。 |
 | trainingLoad | [TrainingLoadSummary](health-api-healthfields-lite.md#trainingloadsummary) | 是 | 训练负荷统计。 |
 | trainingStress | [TrainingStressSummary](health-api-healthfields-lite.md#trainingstresssummary) | 是 | 训练压力统计。 |
@@ -1141,7 +1141,7 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 
 | **名称** | **类型** | 必填 | **说明** |
 | --- | --- | --- | --- |
-| exerciseHeartRate | [ExerciseHeartRateSummary](health-api-healthfields-lite.md#exerciseheartratesummary) | 否 | 运动心率统计。 |
+| exerciseHeartRate | [ExerciseHeartRateSummary](health-api-healthfields-lite.md#exerciseheartratesummary) | 否 | 运动心率统计，若未填写，默认为空。 |
 | heartRateZone | [HeartRateZonesSummary](health-api-healthfields-lite.md#heartratezonessummary) | 是 | 心率区间统计。 |
 | trainingLoad | [TrainingLoadSummary](health-api-healthfields-lite.md#trainingloadsummary) | 是 | 训练负荷统计。 |
 | trainingStress | [TrainingStressSummary](health-api-healthfields-lite.md#trainingstresssummary) | 是 | 训练压力统计。 |
@@ -1179,7 +1179,7 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 
 | **名称** | **类型** | 必填 | **说明** |
 | --- | --- | --- | --- |
-| exerciseHeartRate | [ExerciseHeartRateSummary](health-api-healthfields-lite.md#exerciseheartratesummary) | 否 | 运动心率统计。 |
+| exerciseHeartRate | [ExerciseHeartRateSummary](health-api-healthfields-lite.md#exerciseheartratesummary) | 否 | 运动心率统计，若未填写，默认为空。 |
 | heartRateZone | [HeartRateZonesSummary](health-api-healthfields-lite.md#heartratezonessummary) | 是 | 心率区间统计。 |
 | trainingLoad | [TrainingLoadSummary](health-api-healthfields-lite.md#trainingloadsummary) | 是 | 训练负荷统计。 |
 | trainingStress | [TrainingStressSummary](health-api-healthfields-lite.md#trainingstresssummary) | 是 | 训练压力统计。 |
@@ -1212,7 +1212,7 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 
 | **名称** | **类型** | 必填 | **说明** |
 | --- | --- | --- | --- |
-| exerciseHeartRate | [ExerciseHeartRateSummary](health-api-healthfields-lite.md#exerciseheartratesummary) | 否 | 运动心率统计。 |
+| exerciseHeartRate | [ExerciseHeartRateSummary](health-api-healthfields-lite.md#exerciseheartratesummary) | 否 | 运动心率统计，若未填写，默认为空。 |
 | heartRateZone | [HeartRateZonesSummary](health-api-healthfields-lite.md#heartratezonessummary) | 是 | 心率区间统计。 |
 | trainingLoad | [TrainingLoadSummary](health-api-healthfields-lite.md#trainingloadsummary) | 是 | 训练负荷统计。 |
 | trainingStress | [TrainingStressSummary](health-api-healthfields-lite.md#trainingstresssummary) | 是 | 训练压力统计。 |
@@ -1245,7 +1245,7 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 
 | **名称** | **类型** | 必填 | **说明** |
 | --- | --- | --- | --- |
-| exerciseHeartRate | [ExerciseHeartRateSummary](health-api-healthfields-lite.md#exerciseheartratesummary) | 否 | 运动心率统计。 |
+| exerciseHeartRate | [ExerciseHeartRateSummary](health-api-healthfields-lite.md#exerciseheartratesummary) | 否 | 运动心率统计，若未填写，默认为空。 |
 | heartRateZone | [HeartRateZonesSummary](health-api-healthfields-lite.md#heartratezonessummary) | 是 | 心率区间统计。 |
 | trainingLoad | [TrainingLoadSummary](health-api-healthfields-lite.md#trainingloadsummary) | 是 | 训练负荷统计。 |
 | trainingStress | [TrainingStressSummary](health-api-healthfields-lite.md#trainingstresssummary) | 是 | 训练压力统计。 |
@@ -1286,7 +1286,7 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 
 | **名称** | **类型** | 必填 | **说明** |
 | --- | --- | --- | --- |
-| exerciseHeartRate | [ExerciseHeartRateSummary](health-api-healthfields-lite.md#exerciseheartratesummary) | 否 | 运动心率统计。 |
+| exerciseHeartRate | [ExerciseHeartRateSummary](health-api-healthfields-lite.md#exerciseheartratesummary) | 否 | 运动心率统计，若未填写，默认为空。 |
 | heartRateZone | [HeartRateZonesSummary](health-api-healthfields-lite.md#heartratezonessummary) | 是 | 心率区间统计。 |
 | trainingLoad | [TrainingLoadSummary](health-api-healthfields-lite.md#trainingloadsummary) | 是 | 训练负荷统计。 |
 | trainingStress | [TrainingStressSummary](health-api-healthfields-lite.md#trainingstresssummary) | 是 | 训练压力统计。 |

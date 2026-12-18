@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-torch-
 title: 手电筒使用(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 手电筒使用(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:01+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-19T07:28:13+08:00
+doc_updated_at: 2026-12-18
 content_hash: sha256:38be3ac3a2dcb1a23c63797985cd8927e45272c76a768cf01715a5448a443df0
 ---
 

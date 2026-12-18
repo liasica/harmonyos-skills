@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-applicatio
 title: 碰一碰链接分享
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 碰一碰链接分享
 category: best-practices
-scraped_at: 2026-12-16T17:15:14+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:f2dfae9a781c15e745cc4ab02c8e2763c1d6ef97bcbd7f42a77b116a623625fc
+scraped_at: 2026-12-19T07:35:22+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:7ad0289c85a942c4659c85eb1a4ced0ac9fe823718a1ac348cd972d1bc540dc5
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:f2dfae9a781c15e745cc4ab02c8e2763c1d6ef97bcbd7f42a77b116a623
 
 本文以视频分享场景为例，详细介绍碰一碰快速分享视频的原理与开发步骤。
 
-[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/31/v3/3KswJAwSSziATXHYKmCcKw/zh-cn_media_0000002835547183.mp4?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=537E87FAA7755234D93C231600907CC83607CB5C1F6F812419AABEA44D78C86D)
+[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/48/v3/qyZ6S77VTHGJuQQ2j2wRmw/zh-cn_media_0000002306538056.mp4?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4661F64F86CE5A64C46C15B22AF7A97BD51EB9059DBD4667FE37C43A60EFC73)
 
 ## 典型场景
 
@@ -24,19 +24,19 @@ content_hash: sha256:f2dfae9a781c15e745cc4ab02c8e2763c1d6ef97bcbd7f42a77b116a623
 
 系统直接拉起目标应用视频播放页面播放视频，无需经过浏览器中转，实现一键直达，极大提高便捷度和转化率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/NbNan8c0SrudORTpuJxeUA/zh-cn_image_0000002807107460.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=67C0596948599796BE93F6DF1A51BD8FDD5E5F277B4C29D6E2EBDA6C8A85F23F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/yxxGxPulR7KATvXYaG3JxQ/zh-cn_image_0000002811259640.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A2A0EE76EB65AF5B34EEA60B06AA3972B8110D3933DF27D0C7D85A92DC7C477 "单击放大")
 
 ### 场景二：目标应用未安装，已配置直达应用市场
 
 当对端未安装目标应用且开发者配置了直达应用市场功能时，将直接跳转到应用市场的应用详情页。安装完成后，首次打开应用将[通过延迟链接跳转至应用详情页](../harmonyos-guides/applinking-deferredlink.md)功能自动跳转到视频播放页面，无需用户重新搜索或操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/F1q4dBFKRMeTKCncVzIMYQ/zh-cn_image_0000002806947552.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=16590E82AD3100B9AFAE7EB2C746D19615A9E3E5810B964D1EAD12CEFC3BA2ED "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/N0KsFs24QFSPLgRG_VDHJA/zh-cn_image_0000002811099724.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=85E795A5CF41C4501D3996FBB9B057156BDB0D18A769E0CF6E41DC19B0085F5D "单击放大")
 
 ### 场景三：目标应用未安装，未配置直达应用市场（有Web页面）
 
 对端收到分享的视频链接之后，系统通过浏览器打开Web页面，用户可直接查看内容。在Web页面可提供“下载”按钮，引导用户安装应用获取更佳体验，安装后仍可通过[延迟链接](../harmonyos-guides/applinking-deferredlink.md)直达原内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/NRmCeJwBTs6JWbIQWq-qAg/zh-cn_image_0000002807107470.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=963453E728D7349C4EE71B88E759C200175B311C2E048A315163773BF6D0D391 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/unlQwx7IRe2rDdHL4PlHiw/zh-cn_image_0000002811259722.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB1D12A94DE516970D5FA7331E372CAC0C2F8C1A17AE595E8913A6AF9E662F0B "单击放大")
 
 **说明** 
 
@@ -48,11 +48,11 @@ content_hash: sha256:f2dfae9a781c15e745cc4ab02c8e2763c1d6ef97bcbd7f42a77b116a623
 
 碰一碰视频分享后对端跳转目标应用的流程图如下，对端无论是否安装视频应用，用户都能获得连贯流畅的体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/4qz2vBizTaKVvmKCRDeQRA/zh-cn_image_0000002835387207.png?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBF733793AB037940F40C7E02C6A9DB0D84280C447730DFD03B3BECF40E280D9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/1t-_PlZfQyK_JhOA_2_rUg/zh-cn_image_0000002838707055.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5B6D7EDCADFFAEE3D37F5A3D95587516F41DCF8AB6A6C74422BEB1A8DA09C1B)
 
 碰一碰视频分享时序图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/FXTHE-mPStKwIPAQ30p1DQ/zh-cn_image_0000002807107472.png?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF95EC3E3E9BC19B12989778EFF6800BF221263A3D1D92CC77392FB0A79396DA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/jf4LaLqqQ7CyHF0Mo6BBSw/zh-cn_image_0000002810427128.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=941F21D6D2BC0758BB2C439964D58908026FBB9C9433E233C5DDEA0DC6D5DD3B)
 
 **说明** 
 
@@ -62,11 +62,10 @@ content_hash: sha256:f2dfae9a781c15e745cc4ab02c8e2763c1d6ef97bcbd7f42a77b116a623
 
 本章将详细介绍视频应用使用碰一碰分享App Linking实现直达应用，主要开发步骤如下：
 
-* [配置App Linking服务](bpta-application-knock-video-share.md#section97421941152319)
-
-* [碰一碰分享事件监听/取消](bpta-application-knock-video-share.md#section1261410588212)
-* [加载预览图和发起分享](bpta-application-knock-video-share.md#section89721840192313)
-* [对端跳转处理](bpta-application-knock-video-share.md#section3655631162511)
+* [配置App Linking服务](bpta-application-knock-video-share.md#配置app-linking服务)
+* [碰一碰分享事件监听/取消](bpta-application-knock-video-share.md#碰一碰分享事件监听取消)
+* [加载预览图和发起分享](bpta-application-knock-video-share.md#加载预览图和发起分享)
+* [对端跳转处理](bpta-application-knock-video-share.md#对端跳转处理)
 
 ### 配置App Linking服务
 
@@ -74,7 +73,7 @@ content_hash: sha256:f2dfae9a781c15e745cc4ab02c8e2763c1d6ef97bcbd7f42a77b116a623
 
 App Linking的配置和使用开发者可以参考[使用App Linking实现应用间跳转](../harmonyos-guides/app-linking-startup.md)。例如这里配置的App Linking的链接为：https://www.example.com，开发者需要在entry模块的module.json5进行如下配置：
 
-```json
+```json5
 {
   "module": {
     // ...
@@ -121,7 +120,7 @@ App Linking的配置和使用开发者可以参考[使用App Linking实现应用
 
 KnockController用于管理碰一碰事件监听的添加与取消，以及分享功能，支持手机和PC端碰一碰分享。它封装了[harmonyShare（华为分享）](../harmonyos-references/share-harmony-share.md)模块的相关方法，将碰一碰分享事件的监听[on('knockShare')](../harmonyos-references/share-harmony-share.md#onknockshare)、取消监听[off('knockShare')](../harmonyos-references/share-harmony-share.md#offknockshare)以及分享功能[share()](../harmonyos-references/share-harmony-share.md#share)分别进行了封装。需要注意的是PC端碰一碰事件的监听和取消监听需要传入窗口的ID，如immersiveListeningPC()和immersiveDisableListeningPC()方法所示。
 
-```screen
+```typescript
 import { harmonyShare, systemShare } from '@kit.ShareKit';
 import { fileUri } from '@kit.CoreFileKit';
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -193,7 +192,7 @@ export class KnockController {
       }
     } catch (err) {
       let error = err as BusinessError;
-      Logger.error(TAG, `getWindowProperties err, errCode: ${error.code}, error message: ${error.message}`);
+      Logger.error(TAG, `getWindowProperties err, errCode: ${error.code}, error mesage: ${error.message}`);
     }
   }
 
@@ -212,7 +211,7 @@ export class KnockController {
       }
     } catch (err) {
       let error = err as BusinessError;
-      Logger.error(TAG, `getWindowProperties err, errCode: ${error.code}, error message: ${error.message}`);
+      Logger.error(TAG, `getWindowProperties err, errCode: ${error.code}, error mesage: ${error.message}`);
     }
   }
 }
@@ -270,13 +269,13 @@ struct VideoPlay {
 
 **说明** 
 
-收到碰一碰分享事件回调后，需尽快调用sharableTarget.[share()](../harmonyos-references/share-harmony-share.md#share)方法发起分享，超过3秒可能会失败。
+收到碰一碰分享事件回调后，需尽快调用sharableTarget.*share*(https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#share)方法发起分享，超过3秒可能会失败。
 
 ### 加载预览图和发起分享
 
-收到碰一碰事件分享回调后，调用sharableTarget.[share()](../harmonyos-references/share-harmony-share.md#share)方法发起分享，并设置分享卡片的信息，包括标题（title）、描述（description）和缩略图URI（thumbnailUri）。这些参数将用于生成特定的卡片模板，详情可参考[通过分享面板发起分享](../harmonyos-guides/share-mobilephone-app-share.md)。
+收到碰一碰事件分享回调后，调用sharableTarget.[share](../harmonyos-references/share-harmony-share.md#share)()方法发起分享，并设置分享卡片的信息，包括标题（title）、描述（description）和缩略图URI（thumbnailUri）。这些参数将用于生成特定的卡片模板，详情可参考[通过分享面板发起分享](../harmonyos-guides/share-mobilephone-app-share.md)。
 
-utd需要设置为utd.UniformDataType.HYPERLINK，表示分享的内容为链接；content设置为[配置App Linking服务](bpta-application-knock-video-share.md#section97421941152319)章节中配置的链接，链接中拼接视频的唯一标识符videoIndex。
+utd需要设置为utd.UniformDataType.HYPERLINK，表示分享的内容为链接；content设置为[配置App Linking服务](bpta-application-knock-video-share.md#配置app-linking服务)章节中配置的链接，链接中拼接视频的唯一标识符videoIndex。
 
 ```typescript
 /**
@@ -320,7 +319,7 @@ public immersiveCallback(target: harmonyShare.SharableTarget) {
 
 thumbnailUri仅支持沙箱文件URI或用户文件URI。若需将网络图片作为缩略图，请先将其下载并保存至应用沙箱内。下面的代码示例展示了如何将media目录下的图片保存到应用沙箱路径中，以便于后续图片分享操作。
 
-```screen
+```typescript
 import { BusinessError } from '@kit.BasicServicesKit';
 import { common } from '@kit.AbilityKit';
 import { Logger } from './Logger';
@@ -354,7 +353,7 @@ export class ImageUtil {
       })
     } catch (err) {
       let error = err as BusinessError;
-      Logger.error(TAG, `saveImage err, errCode: ${error.code}, error message: ${error.message}`);
+      Logger.error(TAG, `saveImage err, errCode: ${error.code}, error mesage: ${error.message}`);
     }
   }
 }
@@ -362,17 +361,17 @@ export class ImageUtil {
 
 卡片效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/53-lljetTa-tiSEMTrsf4w/zh-cn_image_0000002806947546.png?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FF6B3D07D58C29EB65BED751A27C1CD3E53591B12390E5AFFB96E100DB5E0AA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/ev5J9KwoRimeNE1d6IbzVg/zh-cn_image_0000002838587041.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD195E7F5D6978CE771A8780657D7BDD8BE7972B88FA029685B1B8AC176E2F76)
 
 ### 对端跳转处理
 
-1. 拉起应用
+1. 拉起应用。
 
    对端收到分享的App Linking之后，系统拉起应用时有以下两种情况：
 
    1. 应用未在后台运行：此时跳转应用，应在onCreate()方法中获取链接中的视频唯一标识符videoIndex。
 
-      ```screen
+      ```typescript
       import { AbilityConstant, ConfigurationConstant, UIAbility, Want } from '@kit.AbilityKit';
       import { BusinessError } from '@kit.BasicServicesKit';
       import { window } from '@kit.ArkUI';
@@ -394,7 +393,7 @@ export class ImageUtil {
               videoIndex = urlObject.params.get('videoIndex') as string;
             } catch (err) {
               let error = err as BusinessError;
-              Logger.error(TAG, `parseURL err, errCode: ${error.code}, error message: ${error.message}`);
+              Logger.error(TAG, `parseURL err, errCode: ${error.code}, error mesage: ${error.message}`);
             }
             Logger.info(TAG, `getAid aid:${videoIndex}`);
           }
@@ -410,7 +409,7 @@ export class ImageUtil {
 
       在onWindowStageCreate()回调中使用windowStage.loadContent()方法加载详情页的URL为“pages/VideoPlay”。
 
-      ```screen
+      ```typescript
       onWindowStageCreate(windowStage: window.WindowStage): void {
         // ...
         let pageUrl: string = 'pages/Index';
@@ -426,14 +425,14 @@ export class ImageUtil {
             this.uiContext = windowObj.getUIContext();
           } catch (err) {
             let error = err as BusinessError;
-            Logger.error(TAG, `getMainWindowSync err, errCode: ${error.code}, error message: ${error.message}`);
+            Logger.error(TAG, `getMainWindowSync err, errCode: ${error.code}, error mesage: ${error.message}`);
           }
         });
       }
       ```
    2. 应用已在后台运行：此时跳转应用，需在onNewWant()方法中获取链接中的视频唯一标识符videoIndex，并通过UIContext.getRouter().pushUrl()实现页面跳转。
 
-      ```screen
+      ```typescript
       export default class EntryAbility extends UIAbility {
         private uiContext: UIContext | undefined = undefined;
         private mVideoIndex: string = '';
@@ -455,7 +454,7 @@ export class ImageUtil {
                   videoIndex: videoIndex
                 }
               }).catch((error: BusinessError) => {
-                Logger.error(TAG, `pushUrl err, errCode: ${error.code}, error message: ${error.message}`);
+                Logger.error(TAG, `pushUrl err, errCode: ${error.code}, error mesage: ${error.message}`);
               });
             }
           }
@@ -492,17 +491,17 @@ export class ImageUtil {
         }
       }
       ```
-2. 配置直达应用市场与延迟链接
+2. 配置直达应用市场与延迟链接。
 
    为提升用户未安装应用时的体验，可配置直达应用市场功能，引导用户下载安装应用，具体可参考：[通过直达应用市场能力跳转至应用市场下载详情页](../harmonyos-guides/applinking-direct-to-ag.md)。配置完成后，当对端收到源端分享的App Linking链接时，若设备未安装目标应用，系统将直接跳转至应用市场的应用详情页，支持一键下载安装。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/paQ66k8VQcyMsgH3FqFvUw/zh-cn_image_0000002807107474.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BB3B0757E20E11C8D631DAC162722F46E26F444AA026AB1584D9C99B36A932D "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/hOxiLko4ToicW0hsrmAw-w/zh-cn_image_0000002811259800.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B0623F37D119D023B3E034B5DF720CCD96B9CD2E5F55ED273B232339080B4D5 "单击放大")
 
    同时，需要实现[延迟链接](../harmonyos-guides/applinking-deferredlink.md)功能，确保安装后首次启动可直达内容。安装完应用之后，开发者可以在用户首次打开应用时，使用延迟链接，直接跳转到视频播放页面，这一流程不仅优化了用户体验，还有助于提升链接的转化率。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/GKm__-_eQVW0_LVjc_hCjQ/zh-cn_image_0000002806947548.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=33288C24C9A0DF307DC3961B1FC718D0FF2017D484E150F1C7EFF28083AD3591 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/3P72ncxyTTmWnbl83Nu0cQ/zh-cn_image_0000002839339707.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=64BDEFDE8A69EA278D71B56C9A05470398477A99EC6C1DDC0088B9440BD0C3DC "单击放大")
 
-   通过deferredLink.[popDeferredLink()](../harmonyos-references/applinking-deferredlink-api.md#popdeferredlink)接口获取原始App Linking链接，并根据解析该链接直接跳转至视频播放页面。
+   通过deferredLink.[popDeferredLink](../harmonyos-references/applinking-deferredlink-api.md#popdeferredlink)()接口获取原始App Linking链接，并根据解析该链接直接跳转至视频播放页面。
 
    ```typescript
    @Entry
@@ -529,11 +528,11 @@ export class ImageUtil {
      // ...
    }
    ```
-3. Web页面开发与部署
+3. Web页面开发与部署。
 
-   当应用未安装且未配置直达应用市场时，系统会打开浏览器加载视频播放Web页面来播放视频，保证应用在未安装的情况下也能体验播放视频功能，特别是与[通过延迟链接跳转至应用详情页功能](../harmonyos-guides/applinking-deferredlink.md)结合使用，详细请参见[Web页面开发与部署（可选）](../harmonyos-guides/social-sharing-redirection.md#web页面开发与部署可选)。
+   当应用未安装且未配置直达应用市场时，系统会打开浏览器加载视频播放Web页面来播放视频，保证应用在未安装的情况下也能体验播放视频功能，特别是与[通过延迟链接跳转至应用详情页](../harmonyos-guides/applinking-deferredlink.md)结合使用，详细请参见[Web页面开发与部署（可选）](../harmonyos-guides/social-sharing-redirection.md#web页面开发与部署可选)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/yJ1u7Pn7RJ-rPreJq4mDpQ/zh-cn_image_0000002835547177.png?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=0914D61A9FDC2770A68A958F130CB6EE9AC8DCB255973CFE5FBB8FE76ABD3E78 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/LG_qVlAISaq1KUHU25nRDQ/zh-cn_image_0000002811099822.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1E45AACC0DAC835FA66DBCDD191485A0DD97703242D9A65449E897016A46F00 "单击放大")
 
 ## 常见问题
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-x
 title: "@ohos.xml (XML解析与生成)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.xml (XML解析与生成)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:12+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:1882547681ebc3cafda9c007e5de1c20e5ea43c17213b65b11ebc93bba0b4ded
+scraped_at: 2026-12-19T07:30:22+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:61e2d413360cb25e6b45fe1a8d88450862c34ea21a53e0a77fc223914a7e6822
 ---
 
 本模块提供XML生成和解析的接口，支持多种方式的XML文本生成与解析，可帮助开发者高效处理结构化XML数据。
@@ -22,7 +22,7 @@ content_hash: sha256:1882547681ebc3cafda9c007e5de1c20e5ea43c17213b65b11ebc93bba0
 
 **说明** 
 
-本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
 
 ## 导入模块
 
@@ -44,7 +44,7 @@ constructor(buffer: ArrayBuffer | DataView, encoding?: string)
 
 buffer是开发者根据需要自定义大小的缓冲区，用于临时存储生成的XML文本。在使用过程中必须确保缓冲区足以容纳生成的文本内容。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -74,7 +74,7 @@ setAttributes(name: string, value: string): void
 
 该接口对所添加数据不做标准XML校验处理，请确保所添加的数据符合标准XML规范。例如不允许添加数字开头的属性名称以及添加多个同名的属性名称。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -110,7 +110,7 @@ addEmptyElement(name: string): void
 
 该接口对所添加数据不做标准XML校验处理，请确保所添加的数据符合标准XML规范。例如不允许添加数字开头的元素名称。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -139,7 +139,7 @@ setDeclaration(): void
 
 设置带有编码信息的文件声明，调用后将在XML文本中生成<?xml version="1.0" encoding="utf-8"?>格式的声明。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -168,7 +168,7 @@ startElement(name: string): void
 * 调用该接口后须调用[endElement](js-apis-xml.md#endelement)写入元素结束标记，以确保节点正确闭合。
 * 该接口对所添加数据不做标准XML校验处理，请确保所添加的数据符合标准XML规范。例如不允许添加数字开头的元素名称。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -204,7 +204,7 @@ endElement(): void
 
 调用该接口前必须先调用[startElement](js-apis-xml.md#startelement)接口写入元素开始标记。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -236,7 +236,7 @@ setNamespace(prefix: string, namespace: string): void
 
 该接口对所添加数据不做标准XML校验处理，请确保所添加的数据符合标准XML规范。例如禁止添加数字开头的前缀以及为同一个元素设置多个命名空间。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -269,7 +269,7 @@ setComment(text: string): void
 
 添加注释内容，所生成的注释结构为：<!-- + 注释内容 + -->。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -302,7 +302,7 @@ setCDATA(text: string): void
 
 该接口对所添加数据不做标准XML校验处理，请确保所添加的数据符合标准XML规范。例如不允许在CDATA标签中添加包含"]]>"字符串的数据。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -331,7 +331,7 @@ setText(text: string): void
 
 添加标签值，标签值将作为当前元素的文本内容，写入元素的开始标记与结束标记之间。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -363,7 +363,7 @@ setDocType(text: string): void
 
 添加文档类型，调用后将在XML文本中生成<!DOCTYPE ...>格式的文档类型声明。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -400,7 +400,7 @@ constructor(encoding?: string)
 
 构造并返回一个XmlDynamicSerializer对象，该对象支持动态扩容生成XML字符串，无需预先指定缓存大小。
 
-**元服务API**：从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -430,7 +430,7 @@ getOutput(): ArrayBuffer
 
 返回XML字符串的ArrayBuffer。
 
-**元服务API**：从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -467,7 +467,7 @@ setAttributes(name: string, value: string): void
 
 该接口对所添加数据不做标准XML校验处理，请确保所添加的数据符合标准XML规范。例如不允许添加数字开头的属性名称以及添加多个同名的属性名称。
 
-**元服务API**：从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -513,7 +513,7 @@ addEmptyElement(name: string): void
 
 该接口对所添加数据不做标准XML校验处理，请确保所添加的数据符合标准XML规范。例如不允许添加数字开头的元素名称。
 
-**元服务API**：从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -551,7 +551,7 @@ setDeclaration(): void
 
 编写带有编码的文件声明，调用后将在XML文本中生成<?xml version="1.0" encoding="utf-8"?>格式的声明。
 
-**元服务API**：从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -588,7 +588,7 @@ startElement(name: string): void
 * 调用该接口后须调用[endElement20+](js-apis-xml.md#endelement20)写入元素结束标记，以确保节点正确闭合。
 * 该接口对所添加数据不做标准XML校验处理，请确保所添加的数据符合标准XML规范。例如不允许添加数字开头的元素名称。
 
-**元服务API**：从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -632,7 +632,7 @@ endElement(): void
 
 调用该接口前必须先调用[startElement20+](js-apis-xml.md#startelement20)接口写入元素开始标记。
 
-**元服务API**：从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -672,7 +672,7 @@ setNamespace(prefix: string, namespace: string): void
 
 该接口对所添加数据不做标准XML校验处理，请确保所添加的数据符合标准XML规范。例如不允许添加数字开头的前缀以及为同一个元素设置多个命名空间。
 
-**元服务API**：从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -713,7 +713,7 @@ setComment(text: string): void
 
 写入注释内容，所生成的注释结构为：<!-- + 注释内容 + -->。
 
-**元服务API**：从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -755,7 +755,7 @@ setCdata(text: string): void
 
 该接口对所添加数据不做标准XML校验处理，请确保所添加的数据符合标准XML规范。例如不允许在CDATA标签中添加包含"]]>"字符串的数据。
 
-**元服务API**：从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -797,7 +797,7 @@ setText(text: string): void
 
 该接口必须在[startElement20+](js-apis-xml.md#startelement20)之后、[endElement20+](js-apis-xml.md#endelement20)之前调用，用于设置当前元素的文本内容。
 
-**元服务API**：从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -838,7 +838,7 @@ setDocType(text: string): void
 
 写入文档类型。
 
-**元服务API**：从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -880,7 +880,7 @@ constructor(buffer: ArrayBuffer | DataView, encoding?: string)
 
 构造并返回一个XmlPullParser对象。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -908,7 +908,7 @@ parseXml(option: ParseOptions): void
 
 解析XML，调用后将根据ParseOptions中配置的回调函数触发相应的解析事件，通过回调函数传递标签、属性、文本等解析信息。
 
-**元服务API**：从API version 14开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 14开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -955,7 +955,7 @@ parse(option: ParseOptions): void
 
 从API version 8开始支持，从API version 14开始废弃，建议使用[parseXml14+](js-apis-xml.md#parsexml14)替代。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1003,7 +1003,7 @@ type AttributeWithTagCb = (tagName: string, key: string, value: string) => boole
 
 ParseOptions中attributeWithTagCallbackFunction的回调方法，三个字符串参数都是由XML解析器在解析过程中自动提取的，开发者无法直接自定义这些值。开发者只能在回调函数中通过返回值来决定如何处理这些已存在的属性。
 
-**元服务API**：从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1029,12 +1029,12 @@ XML解析选项，用于配置XmlPullParser的解析行为。开发者可通过s
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| supportDoctype | boolean | 否 | 是 | 是否解析文档类型，false表示不解析文档类型，true表示解析文档类型，默认值为false。  **元服务API**：从API version 11开始，该接口支持在元服务中使用。 |
-| ignoreNameSpace | boolean | 否 | 是 | 是否忽略命名空间，忽略命名空间后，将不会对其进行解析。true表示忽略命名空间，false表示不忽略命名空间，默认值为false。  **元服务API**：从API version 11开始，该接口支持在元服务中使用。 |
-| tagValueCallbackFunction | (name: string, value: string) => boolean | 否 | 是 | 解析开始标签、标签值和结束标签，返回true表示继续解析，返回false表示停止解析，默认值为undefined，表示不解析。  **元服务API**：从API version 11开始，该接口支持在元服务中使用。 |
-| attributeValueCallbackFunction | (name: string, value: string) => boolean | 否 | 是 | 解析属性和属性值，返回true表示继续解析，返回false表示停止解析，默认值为undefined，表示不解析。  **元服务API**：从API version 11开始，该接口支持在元服务中使用。 |
-| tokenValueCallbackFunction | (eventType: [EventType](js-apis-xml.md#eventtype), value: [ParseInfo](js-apis-xml.md#parseinfo)) => boolean | 否 | 是 | 解析元素事件类型([EventType](js-apis-xml.md#eventtype))和[ParseInfo](js-apis-xml.md#parseinfo)属性，默认值为undefined，表示不解析。  **元服务API**：从API version 11开始，该接口支持在元服务中使用。 |
-| attributeWithTagCallbackFunction20+ | [AttributeWithTagCb](js-apis-xml.md#attributewithtagcb20) | 否 | 是 | 解析标签名称、属性名称及属性的值，默认值为undefined，表示不执行解析。  **元服务API**：从API version 20开始，该接口支持在元服务中使用。 |
+| supportDoctype | boolean | 否 | 是 | 是否解析文档类型，false表示不解析文档类型，true表示解析文档类型，默认值为false。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
+| ignoreNameSpace | boolean | 否 | 是 | 是否忽略命名空间，忽略命名空间后，将不会对其进行解析。true表示忽略命名空间，false表示不忽略命名空间，默认值为false。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
+| tagValueCallbackFunction | (name: string, value: string) => boolean | 否 | 是 | 解析开始标签、标签值和结束标签，返回true表示继续解析，返回false表示停止解析，默认值为undefined，表示不解析。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
+| attributeValueCallbackFunction | (name: string, value: string) => boolean | 否 | 是 | 解析属性和属性值，返回true表示继续解析，返回false表示停止解析，默认值为undefined，表示不解析。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
+| tokenValueCallbackFunction | (eventType: [EventType](js-apis-xml.md#eventtype), value: [ParseInfo](js-apis-xml.md#parseinfo)) => boolean | 否 | 是 | 解析元素事件类型([EventType](js-apis-xml.md#eventtype))和[ParseInfo](js-apis-xml.md#parseinfo)属性，默认值为undefined，表示不解析。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
+| attributeWithTagCallbackFunction20+ | [AttributeWithTagCb](js-apis-xml.md#attributewithtagcb20) | 否 | 是 | 解析标签名称、属性名称及属性的值，默认值为undefined，表示不执行解析。  **元服务API：** 从API version 20开始，该接口支持在元服务中使用。 |
 
 ## ParseInfo
 
@@ -1046,7 +1046,7 @@ getColumnNumber(): number
 
 获取当前列号，从1开始计数。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1086,7 +1086,7 @@ getDepth(): number
 
 标签内的空白事件深度与标签的深度保持一致。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1126,7 +1126,7 @@ getLineNumber(): number
 
 获取当前行号，从1开始。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1162,7 +1162,7 @@ getName(): string
 
 获取当前元素名称。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1198,7 +1198,7 @@ getNamespace(): string
 
 获取当前元素的命名空间。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1238,7 +1238,7 @@ getPrefix(): string
 
 获取当前元素的命名空间前缀。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1278,7 +1278,7 @@ getText(): string
 
 获取当前事件的文本内容。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1314,7 +1314,7 @@ isEmptyElementTag(): boolean
 
 判断当前元素是否为空元素。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1354,7 +1354,7 @@ isWhitespace(): boolean
 
 判断当前事件是否只包含空格字符。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1394,7 +1394,7 @@ getAttributeCount(): number
 
 获取当前开始标记的属性数量。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1428,7 +1428,7 @@ console.info(str);
 
 事件类型枚举，定义了XmlPullParser在解析XML过程中可能触发的各类事件。解析时事件按START\_DOCUMENT→START\_TAG→TEXT/CDSECT→END\_TAG→END\_DOCUMENT等顺序依次触发，开发者可通过tokenValueCallbackFunction回调接收对应事件。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1464,7 +1464,7 @@ constructor(inputStream: stream.Readable, encoding?: string)
 
 * inputStream参数必须传入继承自[Readable](js-apis-stream.md#readable)且实现[doRead](js-apis-stream.md#doread)的类。可以传入其他模块中满足该条件的类，如[ReadStream](js-apis-file-fs.md#readstream12)。
 
-**元服务API**：从API version 24开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 24开始，该接口支持在元服务中使用。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1507,7 +1507,7 @@ parse(xmlSAXHandler: XmlSAXHandler): void
 * 可以配合自动控制数据的流使用，如[ReadStream](js-apis-file-fs.md#readstream12)，此时用户不再需要手动控制数据。
 * parse接口注册了流的on监听器，会自动读取流中的数据。不建议再对流的监听器进行操作或者读取数据，以免发生冲突导致接口能力失效。
 
-**元服务API**：从API version 24开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 24开始，该接口支持在元服务中使用。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1563,7 +1563,7 @@ startDocument(): void
 
 当解析器在XML文本开始解析时触发的回调函数。该回调函数需要开发者自行实现。具体使用示例可见[characters24+](js-apis-xml.md#characters24)。
 
-**元服务API**：从API version 24开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 24开始，该接口支持在元服务中使用。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1579,7 +1579,7 @@ endDocument(): void
 
 当可读流结束时触发此回调。在stream中调用push()，传入null值，从而触发该回调。
 
-**元服务API**：从API version 24开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 24开始，该接口支持在元服务中使用。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1591,7 +1591,7 @@ startElement(elementName: string, namespaceURI: string | undefined, qName: strin
 
 当解析器遇到XML元素的开始标签时触发的回调函数。该回调函数需要开发者自行实现。具体使用示例可见[characters24+](js-apis-xml.md#characters24)。
 
-**元服务API**：从API version 24开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 24开始，该接口支持在元服务中使用。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1612,7 +1612,7 @@ endElement(elementName: string, namespaceURI: string | undefined, qName: string 
 
 当解析器遇到XML元素的结束标签时触发的回调函数。该回调函数需要开发者自行实现。具体使用示例可见[characters24+](js-apis-xml.md#characters24)。
 
-**元服务API**：从API version 24开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 24开始，该接口支持在元服务中使用。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1632,7 +1632,7 @@ characters(content: string): void
 
 当解析器在XML元素内部遇到文本内容时调用的回调函数。该回调函数需要开发者自行实现。
 
-**元服务API**：从API version 24开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 24开始，该接口支持在元服务中使用。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/serial-guidel
 title: 串口通信服务开发指导
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 串口通信服务 > 开发串口通信服务 > 串口通信服务开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:34+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:7ef3aec63e7f47160e35d6a9a843a70a9723b91679bd21a22501e336f5ff7d44
+scraped_at: 2026-12-19T07:27:53+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6b3d8b2d884dd811c613f87ee8f5f99f65045253044eeb2f4d2af7d07d5bd24b
 ---
 
 ## 场景介绍
@@ -87,7 +87,7 @@ content_hash: sha256:7ef3aec63e7f47160e35d6a9a843a70a9723b91679bd21a22501e336f5f
 
 | 接口名 | 描述 |
 | --- | --- |
-| [SerialPort.getSerialPortList](../harmonyos-references/js-apis-busmanager-serial.md#serialgetserialportlist)(): Promise<[SerialPort](../harmonyos-references/js-apis-busmanager-serial.md#serialport)[]> | 查询串口设备列表，返回[SerialPort](../harmonyos-references/js-apis-busmanager-serial.md#serialport)对象数组。使用Promise异步回调。 |
+| [serial.getSerialPortList](../harmonyos-references/js-apis-busmanager-serial.md#serialgetserialportlist)(): Promise<[SerialPort](../harmonyos-references/js-apis-busmanager-serial.md#serialport)[]> | 查询串口设备列表，返回[SerialPort](../harmonyos-references/js-apis-busmanager-serial.md#serialport)对象数组。使用Promise异步回调。 |
 | [SerialPort.open](../harmonyos-references/js-apis-busmanager-serial.md#open)(config?: [SerialConfigs](../harmonyos-references/js-apis-busmanager-serial.md#serialconfigs)): Promise<void> | 打开串口设备。首次打开时系统会弹窗请求用户授权访问目标串口，用户拒绝则抛出35700007错误码。授权在USB虚拟串口拔出、系统切换用户、整机重启后失效，需重新授权。使用Promise异步回调。 |
 | [SerialPort.close](../harmonyos-references/js-apis-busmanager-serial.md#close)(): Promise<void> | 关闭串口设备。使用Promise异步回调。 |
 | [SerialPort.write](../harmonyos-references/js-apis-busmanager-serial.md#write)(data: Uint8Array, timeout?: number): Promise<number> | 向串口设备发送数据，每次发送数据长度范围：(0, 4096]。使用Promise异步回调。 |
@@ -309,7 +309,7 @@ content_hash: sha256:7ef3aec63e7f47160e35d6a9a843a70a9723b91679bd21a22501e336f5f
      console.error(`${TAG} onDisconnect failed, code: ${e.code}, message: ${e.message}`);
    }
    ```
-9. 注销数据接收回调和关闭串口设备。
+9. 关闭串口设备。
 
    ```typescript
    try {

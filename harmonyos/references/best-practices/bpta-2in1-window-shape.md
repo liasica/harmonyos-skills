@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-2in1-windo
 title: 电脑异形窗口
 breadcrumb: 最佳实践 > 应用框架 > 窗口与屏幕管理 > 电脑异形窗口
 category: best-practices
-scraped_at: 2026-12-16T17:15:16+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:a525fa8c66375d9bd82a536dbba3fbd31815ba4268e7e1a3f3f03c7cfc194734
+scraped_at: 2026-12-19T07:35:24+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:720c16134a2c20ef126db1510804bb7a0a5f1a4dfc2ad12ea06c5fd197c18c74
 ---
 
 ## 概述
@@ -14,8 +14,8 @@ content_hash: sha256:a525fa8c66375d9bd82a536dbba3fbd31815ba4268e7e1a3f3f03c7cfc1
 
 本文主要介绍在电脑设备上实现异形窗口。根据窗口的形状类别，可分为以下场景：
 
-* [图形形状窗口](bpta-2in1-window-shape.md#section6137113512381)
-* [不规则形状窗口](bpta-2in1-window-shape.md#section42071254407)
+* [图形形状窗口](bpta-2in1-window-shape.md#图形形状窗口)
+* [不规则形状窗口](bpta-2in1-window-shape.md#不规则形状窗口)
 
 ## 实现原理
 
@@ -86,6 +86,7 @@ content_hash: sha256:a525fa8c66375d9bd82a536dbba3fbd31815ba4268e7e1a3f3f03c7cfc1
 ### 设置窗口形状
 
 1. 根据要实现的异形窗口形状，计算二维数组掩码windowMask。
+
    * 以下是以原矩形中点为圆心、直径为500的圆。最终效果见圆形子窗口效果。
 
      ```typescript
@@ -176,11 +177,13 @@ content_hash: sha256:a525fa8c66375d9bd82a536dbba3fbd31815ba4268e7e1a3f3f03c7cfc1
 
 ### 实现效果
 
-**图1** 圆形子窗口效果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/ZKSRq6Z-QsCWF8vrp-vFyA/zh-cn_image_0000002807108160.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A3F04C678650460170F585A02904D59A55F3777CDB21DEE104F02E029EA842C "单击放大")
+**图1** 圆形子窗口效果
 
-**图2** 三角形子窗口效果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/eUwNIKCNTkmmWz_SxyGPaA/zh-cn_image_0000002835387911.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE2D7675E3B51BE40AA08481DC9F800EE624CF451019C6B11575B03EADF53AC4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/7pUa7t1sQWqim4riwxdAIQ/zh-cn_image_0000002810605374.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F888B1BE1F14596AD906FC6FBCEC6A135672B4F9F2D37E84B4DE9C1C2541982)
+
+**图2** 三角形子窗口效果
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/LCpgX1RLQOS7S5eBaQzI1w/zh-cn_image_0000002810445396.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DAE0D9B5A5F7A0AA24FD1716B7D3A0A0649BB6696D86A9AF25C385404EF4C57)
 
 ## 不规则形状窗口
 
@@ -188,14 +191,15 @@ content_hash: sha256:a525fa8c66375d9bd82a536dbba3fbd31815ba4268e7e1a3f3f03c7cfc1
 
 待开发的异形窗口，呈现出不规则的形状。这种情况通常先由设计人员提供图形文件，开发人员以文件为输入，基于ArkUI提供的图片处理能力，转化为相应的形状掩码，最后实现不规则的窗口形状。
 
-**图3** 不规则示例图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/eXHccWi1RJOobcxmt64fmw/zh-cn_image_0000002807108162.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=539607B7A492DE08413D2F3533753F0CC4ED6DE906BB6E3C5F3DBA9122B006A0)
+**图3** 不规则示例图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Y460RLq4TeKLfAVvjLtjBw/zh-cn_image_0000002838605293.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=4832EE9B9F197CB502DC664E82B71A54CD18F4215EC10551332AA932C7BF8E0F)
 
 本节以上图为例说明不规则形状窗口的实现过程。
 
 ### 开发步骤
 
-首先同样需要先[创建子窗口](bpta-2in1-window-shape.md#section10343161441819)，然后再依以下步骤开发。
+首先同样需要先[创建子窗口](bpta-2in1-window-shape.md#创建子窗口)，然后再依以下步骤开发。
 
 1. 读取图片文件，将其转化为pixelMap数据。
 
@@ -225,7 +229,7 @@ content_hash: sha256:a525fa8c66375d9bd82a536dbba3fbd31815ba4268e7e1a3f3f03c7cfc1
    ```
 2. 从pixelMap数据中取出颜色信息数组，将每个像素的透明度单独提取至allPixels，再转化生成为对应形状的二维数组掩码maskArray。
 
-   ```screen
+   ```typescript
    export async function getPicMask(Context: Context,width: number, height: number, picPath: string): Promise<number[][]> {
      const maskArray: number[][] = new Array(height).fill(null).map(() => new Array(width).fill(0));
      const pixelMap: image.PixelMap = await image2PixelMap(Context, picPath, width, height);
@@ -249,7 +253,7 @@ content_hash: sha256:a525fa8c66375d9bd82a536dbba3fbd31815ba4268e7e1a3f3f03c7cfc1
    ```
 3. 使用setWindowMask(windowMask)接口，设置窗口形状。
 
-   ```screen
+   ```typescript
    async function setWindowShape(win: window.Window, width: number,
      height: number, getMaskFunc: (w: number, h: number, picPath?: string) => Promise<number[][]>,
      picPath?: string): Promise<void> {
@@ -287,6 +291,20 @@ content_hash: sha256:a525fa8c66375d9bd82a536dbba3fbd31815ba4268e7e1a3f3f03c7cfc1
      height: number): Promise<void> {
      setWindowShape(win, width, height, getTriangleMask)
    }
+
+   /**
+    * Set the window with pic shape
+    * @param win The target window
+    * @param width The original window width
+    * @param height The original window height
+    * @param picPath The pic path in rawfile
+    */
+   export async function setWindowPicShape(win: window.Window, Context: Context, width: number,
+     height: number, picPath: string): Promise<void> {
+     setWindowShape(win, width, height, (w, h, picPath) => {
+       return getPicMask(Context,w, h, picPath!)
+     }, picPath)
+   }
    ```
 4. 使用showWindow()接口显示异形子窗口。
 
@@ -296,8 +314,9 @@ content_hash: sha256:a525fa8c66375d9bd82a536dbba3fbd31815ba4268e7e1a3f3f03c7cfc1
 
 ### 实现效果
 
-**图4** 不规则形状子窗口效果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/CdEpJSqXS_qTbwy9wEuuyA/zh-cn_image_0000002835547889.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=75AF85AC7680DD394A94243DCEE9D3779BA5AB0AC0B30CA1E675C270DB6BF355 "单击放大")
+**图4** 不规则形状子窗口效果
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/a8MklwB6QxmZ-EWgIj5PMw/zh-cn_image_0000002838725299.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=D542A5F9CF03B5B3D24E2C6334D297F96D403D875DA0090BC74A7E013D15D055)
 
 ## **示例代码**
 

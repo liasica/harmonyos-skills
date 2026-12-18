@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-concur
 title: 多摄同开(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 多摄同开(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:02+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-19T07:28:13+08:00
+doc_updated_at: 2026-12-18
 content_hash: sha256:8f42e2ba3174979fa4d3003794afe4c7a58210f8ab8fbcbcde1e9fc302554db3
 ---
 

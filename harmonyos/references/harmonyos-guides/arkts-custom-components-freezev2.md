@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-custom-
 title: 自定义组件冻结（V2）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 自定义组件 > 自定义组件冻结 > 自定义组件冻结（V2）
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:57+08:00
+scraped_at: 2026-12-19T07:27:08+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:b1aa3c833d0ef5ca920f4c864edf9b776db9b1ac99647816b7a0a7a3bd79f5b7
+content_hash: sha256:df2a440428c6f5ab15bb0a5bca42b562953eead755e0dd738e62050a9ba6a390
 ---
 
 当@ComponentV2装饰的自定义组件处于非激活状态时，状态变量将不响应更新，即[@Monitor](arkts-new-monitor.md)不会调用，状态变量关联的节点不会刷新。该冻结机制在复杂UI场景下能显著优化性能，避免非激活组件因状态变量更新进行无效刷新，从而减少资源消耗。通过[freezeWhenInactive](../harmonyos-references/ts-custom-component-parameter.md#componentoptions)属性来决定是否使用冻结功能，不传参数时默认不使用。支持的场景有：[页面路由](../harmonyos-references/js-apis-router.md)、[TabContent](../harmonyos-references/ts-container-tabcontent.md)、[Navigation](../harmonyos-references/ts-basic-components-navigation.md)、[Repeat](../harmonyos-references/ts-rendering-control-repeat.md)。
@@ -34,7 +34,7 @@ content_hash: sha256:b1aa3c833d0ef5ca920f4c864edf9b776db9b1ac99647816b7a0a7a3bd7
 
 图示如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/pGt_hdORT8SYmQHlZG5z1g/zh-cn_image_0000002834384297.png?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=C67E31AC557D781E02CD4E0824C6DEE58F9CC9BEF1FD7E1A67EE7EA7B3553AD4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/itu7K0VbQxelTN4X9-3L9Q/zh-cn_image_0000002838483007.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A3B01E35F8C1F68AAE8BAC09535F1CDFF05C1DBDF013B550DED1F9D34544ABB)
 
 页面1：
 
@@ -109,10 +109,10 @@ struct Page2 {
 
    Trace如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/ySV5Bz0YRy-qi1_qLe64EQ/zh-cn_image_0000002806144548.png?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=51C03B4C133A196706032708B49EE1407DBBAC12941A2075ECBC53A669C3D9E0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/ASNxjGhjRV6te3Ma1OKF1Q/zh-cn_image_0000002810523082.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=764F7934B544C1214890B628B21D40E84464A17EC766A4D1824EB4BB75B63F6B)
 3. 点击Back，页面2被销毁，页面1的状态由inactive变为active。状态变量bookTest的更新被观察到，@Monitor中注册的方法onMessageChange被调用，对应的Text显示内容改变。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/_xsaz3HnTpCt1qQ_PMfoNQ/zh-cn_image_0000002834384307.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=57CC4BF11AC6AA8DB68A2547942321FE0738E31F565CA5697A81F0F8CDA8EC2D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/9icVOCKjREmLlL2FYxBkrg/zh-cn_image_0000002838483017.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DDA8637DF4F5BEB0B7B74538D86D24C7D4A337BB0CD9A57FF18FB7B9649704E)
 
 ### TabContent
 
@@ -122,7 +122,7 @@ struct Page2 {
 
 图示如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/uKfLcvSpRk6rfLKszYeSQg/zh-cn_image_0000002805984606.png?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A3B5012A85E127825CE212B1FAD6F0EC372702CB65D957C8B3E0F5C246FED79)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/KKFGEqTDRlqyRXNaUgTw7g/zh-cn_image_0000002810363080.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A73C572A58AB0CD8C9913C8AF22D48BBF2A9BE915FE135A51E848F3A3FC937F)
 
 ```typescript
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -181,7 +181,7 @@ struct FreezeChild {
 2. 点击tab1切换到另外的TabContent，该TabContent的状态由inactive变为active，对应的@Monitor注册的方法onMessageUpdated被触发。
 3. 再次点击change message更改message的值，仅当前显示的TabContent子组件中@Monitor注册的方法onMessageUpdated被触发。其他inactive的TabContent组件不会触发@Monitor。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/PyZUVwyZQhK6ktnoJP_Kog/zh-cn_image_0000002834464293.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEFC089A9B5C598383EB55CA01C3010E1ABB364A1CE6B57868797902D10949C8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/WRe-YqQmQeqPIimxboDjWw/zh-cn_image_0000002838522979.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBC3D7C06D0EBA017C3DD11086E4BDD92E61DE0B0D656B9EA3172B1618AD0C56)
 
 ### Navigation
 
@@ -361,7 +361,7 @@ struct NavigationContentMsgStack {
 9. 再次点击Back Page回到PageOne，此时，PageOneStack节点状态由inactive变为active，其NavigationContentMsgStack子组件中@Monitor注册的方法info被触发。
 10. 再次点击Back Page回到初始页，此时，无任何触发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/8jYkSz-xSaadXwEF64utDQ/zh-cn_image_0000002834384299.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8FF957C2A890CF13FD0A1F9C3737D6486DE5D2670C345EB11D38EF319ED1073)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/849w_eKyS7G_5XyQlnJakg/zh-cn_image_0000002838483009.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=12396EF1377F505ADB01D82874F69C0E385D882E68FB36ED44FF37B9C805E824)
 
 ### Repeat
 
@@ -448,7 +448,7 @@ struct ChildComponent {
 
 开启组件冻结（freezeWhenInactive: true），只有剩余节点中@Monitor装饰的方法onBgColorChange被触发，如示例中屏上的5个节点会刷新并打印5条日志，缓存池中的节点则不会。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/a9GbgAMJRP-4jIrnGxDVxQ/zh-cn_image_0000002805984616.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=A37D07A557E5760B74CB44896D9E215D8A32781C90417E5E17CBA50610914101)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/MgbYPJ0PQbK1mcM2Uz5gBw/zh-cn_image_0000002810363090.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=742F7D1A637F738C87AFBC99A21FC324900B7ECD9C1CB5C18BE05B64ABF4517B)
 
 ```typescript
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -477,7 +477,7 @@ struct ChildComponent1 {
 
 不开启组件冻结（freezeWhenInactive: false，当未指定freezeWhenInactive参数时默认不开启组件冻结），剩余节点和缓存池节点中@Monitor装饰的方法onBgColorChange都会被触发，即会有7个节点会刷新并打印7条日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/3uNSkj48Qva62SabvW52qA/zh-cn_image_0000002834464303.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC2FB7A1788FB0C85F4D7189AF7B2208E7F888614F9C6479E9549B1D20D2B3BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/OOsq93RlSM-NBy0Lwyc4tQ/zh-cn_image_0000002838522989.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8BC567FFD3EACA3FC7DC4922930DAFAFEEDF9FA5D94A61652E522E6C26E5810)
 
 ### 仅子组件开启组件冻结
 
@@ -931,4 +931,4 @@ struct FreezeBuildNode {
 
 点击change，改变message的值，当前正在显示的TabContent组件中@Monitor注册的方法onMessageChange被触发。未显示的TabContent中的BuilderNode节点下组件的@Monitor方法onMessageChange也被触发，并没有被冻结。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/rNcU7Qv4Tjq5GwK5ESWhvw/zh-cn_image_0000002834464301.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EB6368EF3E7BBD30A2A1A395F711C0EB3EE91419A821B7E41CED9F336474443)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/HVLYg3ZcQlmUamyJDwIT_w/zh-cn_image_0000002838522987.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=E04E21835DC5C178FB322BFA376C06E9B2206B7852B5D5B8D890B98DF9A02C4A)

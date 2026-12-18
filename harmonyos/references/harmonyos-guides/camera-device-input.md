@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-device
 title: 设备输入(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用必选能力(ArkTS) > 设备输入(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:01+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-19T07:28:12+08:00
+doc_updated_at: 2026-12-18
 content_hash: sha256:a5a63277f3946e72023d592bb42cf196bbb24110692e1862b573f919f9afd8d9
 ---
 

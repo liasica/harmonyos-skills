@@ -1,6 +1,6 @@
 # HarmonyOS 文档全量索引
 
-共 16729 篇文档。先在本文件 grep 关键词获取相对路径，再 Read 对应 `.md`。
+共 16734 篇文档。先在本文件 grep 关键词获取相对路径，再 Read 对应 `.md`。
 
 ## 版本说明（`harmonyos-releases`）— 1319 篇
 
@@ -1324,7 +1324,7 @@
 - [应用升级适配指导——向26.0.0升级](harmonyos-releases/upgrade-adaptation.md)
 - [版本号格式调整说明](harmonyos-releases/version-number-26.md)
 
-## 指南（`harmonyos-guides`）— 5620 篇
+## 指南（`harmonyos-guides`）— 5622 篇
 
 - [24h功耗器件分解统计事件](harmonyos-guides/24-hour-battery-usage-event.md)
 - [aa工具](harmonyos-guides/aa-tool.md)
@@ -2489,6 +2489,8 @@
 - [开发准备](harmonyos-guides/car-preparations.md)
 - [超级桌面应用接入分布式相机](harmonyos-guides/car-superlauncher-camera-distributed.md)
 - [下车步行导航流转](harmonyos-guides/car-walk-navi-hop.md)
+- [车辆感知个人数据处理说明](harmonyos-guides/carawareness-description-of-personal-data.md)
+- [车辆感知开发指导](harmonyos-guides/carawareness-guidelines.md)
 - [cem工具](harmonyos-guides/cem-tool.md)
 - [证书算法库框架概述](harmonyos-guides/certificate-framework-overview.md)
 - [证书算法库框架](harmonyos-guides/certificate-framework.md)
@@ -6947,7 +6949,7 @@
 - [XML概述](harmonyos-guides/xml-overview.md)
 - [XML解析](harmonyos-guides/xml-parsing.md)
 
-## API 参考（`harmonyos-references`）— 4861 篇
+## API 参考（`harmonyos-references`）— 4863 篇
 
 - [AuthenticationExtensionsClientOutputs](harmonyos-references/_authentication_extensions_client_outputs.md)
 - [FIDO2_AttestationFormatsArray](harmonyos-references/_f_i_d_o2___attestation_formats_array.md)
@@ -9547,6 +9549,7 @@
 - [Camera错误码](harmonyos-references/errorcode-camera.md)
 - [Canvas组件错误码](harmonyos-references/errorcode-canvas.md)
 - [ArkTS API错误码](harmonyos-references/errorcode-car.md)
+- [车辆感知错误码](harmonyos-references/errorcode-carawareness.md)
 - [证书错误码](harmonyos-references/errorcode-cert.md)
 - [证书管理错误码](harmonyos-references/errorcode-certmanager.md)
 - [证书管理对话框错误码](harmonyos-references/errorcode-certmanagerdialog.md)
@@ -10090,6 +10093,7 @@
 - [@ohos.advertising.AutoAdComponent (轮播广告展示组件)](harmonyos-references/js-apis-autoadcomponent.md)
 - [@ohos.multimedia.avCastPickerParam (投播组件参数)](harmonyos-references/js-apis-avcastpickerparam.md)
 - [@ohos.multimedia.avsession (媒体会话管理)](harmonyos-references/js-apis-avsession.md)
+- [@ohos.multimodalAwareness.carAwareness (车辆感知)](harmonyos-references/js-apis-awareness-carawareness.md)
 - [@ohos.multimodalAwareness.deviceStatus (设备状态感知)](harmonyos-references/js-apis-awareness-devicestatus.md)
 - [@ohos.multimodalAwareness.metadataBinding (元数据绑定)](harmonyos-references/js-apis-awareness-metadatabinding.md)
 - [@ohos.multimodalAwareness.motion (动作感知能力)](harmonyos-references/js-apis-awareness-motion.md)
@@ -11811,7 +11815,7 @@
 - [XEngine](harmonyos-references/xengine-kit-xengine.md)
 - [zlib](harmonyos-references/zlib.md)
 
-## 最佳实践（`best-practices`）— 490 篇
+## 最佳实践（`best-practices`）— 491 篇
 
 - [电脑异形窗口](best-practices/bpta-2in1-window-shape.md)
 - [基于AbcKitTS实现字节码插桩](best-practices/bpta-abckitts-implements-instrumentation.md)
@@ -11937,7 +11941,7 @@
 - [概述](best-practices/bpta-general-comments.md)
 - [基于StateStore的全局状态管理](best-practices/bpta-global-state-management-state-store.md)
 - [基于ScrollComponents实现网格](best-practices/bpta-grid-based-on-scrollcomponents.md)
-- [基于DialogHub的通用弹窗](best-practices/bpta-hadss_dialoghub.md)
+- [基于DialogHub的通用弹窗](best-practices/bpta-hadss-dialoghub.md)
 - [弹窗的响应式变化](best-practices/bpta-half-modal-responsive.md)
 - [运维态高效处理DMA资源泄漏](best-practices/bpta-handling-dma-resource-leaks.md)
 - [运维态高效处理GPU内核泄漏](best-practices/bpta-handling-gpu-kernel-leaks.md)
@@ -11998,6 +12002,7 @@
 - [内存基础知识](best-practices/bpta-memory-basic-knowledge.md)
 - [应用内存占用优化](best-practices/bpta-memory-optimization.md)
 - [模块化设计](best-practices/bpta-modular-design.md)
+- [应用按需加载方案](best-practices/bpta-modules-on-demand-loading.md)
 - [自适应布局](best-practices/bpta-multi-device-adaptive-layout.md)
 - [界面元素自适应变化](best-practices/bpta-multi-device-adaptive.md)
 - [AI辅助多设备应用开发](best-practices/bpta-multi-device-ai-adaptation.md)
@@ -12025,6 +12030,7 @@
 - [窗口模式](best-practices/bpta-multi-device-window-mode.md)
 - [多设备窗口形态](best-practices/bpta-multi-device-window.md)
 - [多设备功能开发](best-practices/bpta-multi-device.md)
+- [多设备游戏界面](best-practices/bpta-multi-game.md)
 - [多设备交互](best-practices/bpta-multi-interaction.md)
 - [多设备移动支付界面](best-practices/bpta-multi-mobile-payment.md)
 - [多设备音乐界面](best-practices/bpta-multi-music-app-overview.md)
@@ -12032,7 +12038,6 @@
 - [常见导航样式案例](best-practices/bpta-multi-tab-practice.md)
 - [多目标产物构建](best-practices/bpta-multi-target.md)
 - [多窗](best-practices/bpta-multi-window.md)
-- [多设备游戏界面](best-practices/bpta-multi_game.md)
 - [音乐播放场景低功耗规则](best-practices/bpta-music-playback-scenarios.md)
 - [开发态快速定位Native泄漏](best-practices/bpta-native-leak-in-develop.md)
 - [运维态高效处理Native泄漏](best-practices/bpta-native-leak-in-operation.md)
@@ -12040,8 +12045,8 @@
 - [导航定位场景低功耗规则](best-practices/bpta-navigation-scenarios.md)
 - [网络性能问题定位指导](best-practices/bpta-network-performance-issue-localization.md)
 - [网络资源低功耗建议](best-practices/bpta-network-resources.md)
+- [首页信息流体验优化](best-practices/bpta-news-homepage.md)
 - [新闻阅读](best-practices/bpta-news-reading.md)
-- [首页信息流体验优化](best-practices/bpta-news_homepage.md)
 - [对象序列化性能优化](best-practices/bpta-object-serialization-performance.md)
 - [性能分析简介](best-practices/bpta-optimization-overview.md)
 - [性能分析](best-practices/bpta-optimization-tool-practice.md)

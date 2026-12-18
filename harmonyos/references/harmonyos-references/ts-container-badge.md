@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: Badge
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 信息展示 > Badge
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:09+08:00
+scraped_at: 2026-12-19T07:30:55+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:1e37df6576b41d43d7be940b91c954f4b3e7eec68eca700a892833092a12370d
+content_hash: sha256:4716a8dccab77dbc5a2fdbd92441fdf916ea27742738fded99d32354bbed29a5
 ---
 
 信息标记容器组件，可以附加在单个组件上用于信息提醒。支持数字、字符串和圆点三种标记形式，可自定义标记样式（文本颜色、大小、标记颜色和大小）和显示位置。适用于需要提示用户有新消息或未读消息的场景，例如未读消息计数、新功能提示等，帮助用户快速识别和关注重要信息，提升用户体验。
@@ -313,7 +313,7 @@ struct BadgeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/ws2y9Y7FReanAa2kde2xpg/zh-cn_image_0000002806147500.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F774EC1F07B81C463DE09080C46205522F471376AFD933875C4732BEEA81120)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/K1EUpFOmTiWRiHJa9OYhVQ/zh-cn_image_0000002838485957.png?HW-CC-KV=V1&HW-CC-Date=20261218T233054Z&HW-CC-Expire=31536000000&HW-CC-Sign=68B37A40344C8ABD2B680B23AF630277113977ADF0A33E8A84875CDB45CE5756)
 
 ### 示例2（设置数字控制标记显隐）
 
@@ -350,7 +350,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/5Tp8Ggb5SQuG-Z4IaBuSeg/zh-cn_image_0000002834387257.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=65C9BE0205AAFC58059B0AEA57BE101C8B6708B97AD71026F6EB9C4B2659889C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/t33hNhtkRSe7d0rkfOyj4A/zh-cn_image_0000002810366030.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233054Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB4A2F77E17610E3D45FF7C895546604ADE326B009A6C4C9B6567DD10A912926)
 
 ### 示例3（设置外描边和文本延伸方式）
 
@@ -400,4 +400,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/2NK9v-GfQReXW3Gs-EFXgg/zh-cn_image_0000002805987568.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8E581007CBDAF547C43F08BAEE19020A0CF0AE5B6DC6D5D7D951227C77FCB1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/wn6ooqijST6BPc-eW8jqaA/zh-cn_image_0000002838525929.png?HW-CC-KV=V1&HW-CC-Date=20261218T233054Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2E64E159FC7BF92207B6CAAD60E58C60DFF0E9F44AB512E7CBB1ECEB92CFD38)

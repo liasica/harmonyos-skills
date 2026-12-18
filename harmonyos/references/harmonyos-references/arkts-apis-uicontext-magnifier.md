@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (Magnifier)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (Magnifier)
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:43+08:00
+scraped_at: 2026-12-19T07:30:25+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:84d4c2b68abc6085438d4011b75d176c93d227c49d21ef87b29e25ced3230c8a
+content_hash: sha256:accf772b0a985c5b93e644616fe34e965526dd7d535f8813aae3021512f8dc26
 ---
 
 提供控制放大镜的显示与隐藏的能力，放大镜会对组件内容进行放大显示，便于查看组件细节。适用于非文本类组件（如图片）需要查看细节的场景。
@@ -80,7 +80,7 @@ struct MagnifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Dm0NMEWaSseW7zhrv8iTZQ/zh-cn_image_0000002834466675.png?HW-CC-KV=V1&HW-CC-Date=20261215T145943Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D28ADD094D7AA3B83A1F9FCADCAE229C26C594C75A18CD9D72B064956B37CEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/UxmiTkvKRyy91WF1MHzGgw/zh-cn_image_0000002810525454.png?HW-CC-KV=V1&HW-CC-Date=20261218T233025Z&HW-CC-Expire=31536000000&HW-CC-Sign=62D53D99F89160E8448A8CA0C22975D34B6713D820CF117FD87FE3D56A0428F4)
 
 ## show
 

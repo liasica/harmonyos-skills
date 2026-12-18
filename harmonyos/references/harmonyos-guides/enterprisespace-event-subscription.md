@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/enterprisespa
 title: 空间事件订阅
 breadcrumb: 指南 > 应用服务 > Enterprise Space Kit（企业数字空间服务） > 空间管理 > 空间事件订阅
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:48:16+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:1fe127550d1e6e9d820f4d8dca211b5d83529f588f8a88bb209fd268158b7c7b
+scraped_at: 2026-12-19T07:28:34+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:94cd55767039cab921ad52fbe53a7cf697491d7e3bb010069b17b466fed09415
 ---
 
 从API版本6.0.0(20)开始，支持订阅和取消订阅空间事件的能力。
@@ -85,7 +85,7 @@ Enterprise Space Kit为应用提供订阅空间事件的能力。订阅空间切
          if (error) {
            hilog.error(DOMAIN, TAG, `error info:${error?.code}, err message:${error?.message}`);
          } else {
-           hilog.info(DOMAIN, TAG, `event: ${data.event},currentWorkSpaceId: ${data.currentWorkspaceId}`);
+           hilog.info(DOMAIN, TAG, `event: ${data.event}, currentWorkSpaceId: ${data.currentWorkspaceId}`);
            // 处理事件
          }
        };

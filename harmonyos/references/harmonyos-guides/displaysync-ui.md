@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/displaysync-u
 title: 请求UI绘制帧率
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 使用可变帧率能力定制不同内容的绘制帧率 > 请求UI绘制帧率
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:11+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:25ab4c1c4c5e8b5da281cffcf143a63b48c72da6d970629769834facda63cbfc
+scraped_at: 2026-12-19T07:28:22+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f9e2783ce8f1f93762f02fbe99d86b77d2915b32ee8724047e920fe85b1cf361
 ---
 
-如果开发者需要以独立的帧率绘制更新操作UI界面时，可以通过DisplaySync来实现。应用中绘制内容的帧率可以使用DisplaySync实例来控制，具体请查阅[@ohos.graphics.displaySync (可变帧率)](../harmonyos-references/js-apis-graphics-displaysync.md)。
+如果开发者需要以独立的帧率绘制、更新或操作UI界面时，可以通过DisplaySync来实现。应用中绘制内容的帧率可以使用DisplaySync实例来控制，具体请查阅[@ohos.graphics.displaySync (可变帧率)](../harmonyos-references/js-apis-graphics-displaysync.md)。
 
 ## 开发步骤
 
@@ -59,7 +59,7 @@ content_hash: sha256:25ab4c1c4c5e8b5da281cffcf143a63b48c72da6d970629769834facda6
    订阅函数运行于UI主线程，故涉及UI线程的耗时操作不应运行于订阅函数中，以免影响性能。
 
    ```typescript
-   CreateDisplaySyncSlow() {
+   createDisplaySyncSlow() {
      let range: ExpectedFrameRateRange = {
        expected: 30,
        min: 0,
@@ -96,10 +96,10 @@ content_hash: sha256:25ab4c1c4c5e8b5da281cffcf143a63b48c72da6d970629769834facda6
      .fontColor(Color.White)
      .onClick((): void => {
        if (this.backDisplaySyncSlow == undefined) {
-         this.CreateDisplaySyncSlow();
+         this.createDisplaySyncSlow();
        }
        if (this.backDisplaySyncFast == undefined) {
-         this.CreateDisplaySyncFast();
+         this.createDisplaySyncFast();
        }
        if (this.backDisplaySyncSlow) {
          this.backDisplaySyncSlow.start();

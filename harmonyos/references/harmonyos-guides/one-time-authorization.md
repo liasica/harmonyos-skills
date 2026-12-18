@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/one-time-auth
 title: 向用户申请单次授权
 breadcrumb: 指南 > 系统 > 安全 > 程序访问控制 > 应用权限管控 > 申请应用权限 > 向用户申请单次授权
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:18+08:00
+scraped_at: 2026-12-19T07:27:34+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:0df9fe2a8d1181908267a10953193a86d133692bb5baaf0e45af539eb8dfc87b
+content_hash: sha256:e5ffc663bb033ffd2fd0cf5d3654fd3b42367e61479dfc4bc18356d899f4256a
 ---
 
 基于授权最小化原则，防止应用获取和滥用用户数据。针对部分应用敏感权限，在弹窗向用户申请授权时，新增“允许本次使用”的授权选项。
@@ -14,7 +14,7 @@ content_hash: sha256:0df9fe2a8d1181908267a10953193a86d133692bb5baaf0e45af539eb8d
 
 授权弹窗如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/3zJw3v-XTpKzv95ATK-ypg/zh-cn_image_0000002834385409.png?HW-CC-KV=V1&HW-CC-Date=20261215T145718Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA05C4AFB16BF92CA92248CE999BA82A16A204FB70BB5E733C95B82829780AEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/i6_88pVZT0aopeYnD1YNhw/zh-cn_image_0000002810364196.png?HW-CC-KV=V1&HW-CC-Date=20261218T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=F35DC6E5E61CA7C054E2D391543AE8B20F0973F27346E14266611A32F715784C)
 
 同时，用户可以在“设置”中修改授权。修改路径：设置 > 隐私 > 权限管理 > 应用 > 目标应用 > 位置信息。
 
@@ -40,5 +40,5 @@ content_hash: sha256:0df9fe2a8d1181908267a10953193a86d133692bb5baaf0e45af539eb8d
 
     如下图样例所示，小艺建议处于卡片可见状态：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/QPxZizRwSCuREsw0dTKDQg/zh-cn_image_0000002805985720.png?HW-CC-KV=V1&HW-CC-Date=20261215T145718Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C17AA8040869F6E181B81C504A994410DBC3D378B5C78A2676F495E71163211)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/P6ZkWYyuSGqep-C7V1PO6Q/zh-cn_image_0000002838524093.png?HW-CC-KV=V1&HW-CC-Date=20261218T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=68F4DAFE56420330682FD858E753F0DC9CEDDFA6C3925D1A706A3C8B49AEADFA)
 * 当用户在权限设置中选择“每次询问”时，应用将获得模糊位置和位置临时权限。取消临时授权的操作与此相同。

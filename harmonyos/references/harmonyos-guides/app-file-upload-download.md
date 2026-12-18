@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-file-uplo
 title: 应用文件上传下载
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 上传下载 > 应用文件上传下载
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:48+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:d0b0edeff1b7e379b00e9bd0a73d9d05574531e70640363042473b207a60df61
+scraped_at: 2026-12-19T07:27:54+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2f27f54c9b06da503c4004142fb76413a664e2160764a957d24d67902b8c0f31
 ---
 
 应用支持将文件上传到网络服务器，也支持从网络服务器下载资源文件到本地目录。
@@ -161,8 +161,8 @@ async requestDownloadFile(url: string, fileName: string, callback: (progress: nu
   context: common.UIAbilityContext) {
   // 获取应用文件路径
   // 请在组件内获取context，确保this.getUIContext().getHostContext()返回结果为UIAbilityContext
-  let filesDir = context.cacheDir;
-  let filePath = filesDir + '/' + fileName;
+  let cacheDir = context.cacheDir;
+  let filePath = cacheDir + '/' + fileName;
   this.clearExistFile(filePath);
   try {
     await request.downloadFile(context, {
@@ -191,7 +191,7 @@ async requestAgentDownload(url: string, fileName: string, callback: (progress: n
   context: common.UIAbilityContext) {
   // 获取应用文件路径
   // 请在组件内获取context，确保this.getUIContext().getHostContext()返回结果为UIAbilityContext
-  let filesDir = context.cacheDir;
+  let cacheDir = context.cacheDir;
 
   let config: request.agent.Config = {
     action: request.agent.Action.DOWNLOAD,
@@ -213,7 +213,7 @@ async requestAgentDownload(url: string, fileName: string, callback: (progress: n
     })
     task.on('completed', async () => {
       logger.info(TAG, `Request download completed`);
-      let filePath = filesDir + '/' + fileName;
+      let filePath = cacheDir + '/' + fileName;
       // 获取文件状态信息，其中包含大小
       let fileStat = fileIo.statSync(filePath);
       let fileSize = fileStat.size;
@@ -483,7 +483,7 @@ async speedLimitDownload(url: string, fileName: string, callback: (progress: num
   context: common.UIAbilityContext) {
   // 获取应用文件路径
   // 请在组件内获取context，确保this.getUIContext().getHostContext()返回结果为UIAbilityContext
-  let filesDir = context.cacheDir;
+  let cacheDir = context.cacheDir;
 
   let config: request.agent.Config = {
     action: request.agent.Action.DOWNLOAD,
@@ -533,8 +533,7 @@ async speedLimitDownload(url: string, fileName: string, callback: (progress: num
     })
     task.on('completed', async () => {
       logger.info(TAG, `Request download completed`);
-      // 获取文件状态信息，其中包含大小
-      let filePath = filesDir + '/' + fileName;
+      let filePath = cacheDir + '/' + fileName;
       // 获取文件状态信息，其中包含大小
       let fileStat = fileIo.statSync(filePath);
       let fileSize = fileStat.size;
@@ -626,7 +625,7 @@ async wantAgentDownload(url: string, fileName: string, callback: (progress: numb
     return;
   }
 
-  let filesDir = context.cacheDir;
+  let cacheDir = context.cacheDir;
   // 创建下载任务配置，包含wantAgent参数
   let config: request.agent.Config = {
     action: request.agent.Action.DOWNLOAD,
@@ -655,12 +654,11 @@ async wantAgentDownload(url: string, fileName: string, callback: (progress: numb
         }
       });
       task.on('progress', async (progress) => {
-        logger.error(TAG, `Request download status ${progress.state}, downloaded ${progress.processed}`);
+        logger.info(TAG, `Request download status ${progress.state}, downloaded ${progress.processed}`);
       })
       task.on('completed', async (progress) => {
         logger.info(TAG, `Request download completed, ${JSON.stringify(progress)}`);
-        // 获取文件状态信息，其中包含大小
-        let filePath = filesDir + '/' + fileName;
+        let filePath = cacheDir + '/' + fileName;
         // 获取文件状态信息，其中包含大小
         let fileStat = fileIo.statSync(filePath);
         let fileSize = fileStat.size;

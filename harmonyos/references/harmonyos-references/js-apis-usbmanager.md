@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-u
 title: "@ohos.usbManager (USB管理)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 设备管理 > @ohos.usbManager (USB管理)
 category: harmonyos-references
-scraped_at: 2026-12-15T23:01:52+08:00
+scraped_at: 2026-12-19T07:32:48+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:0c5c67a6cba1226b69db08296017719d0e38108ee45d71c826cfd87256d07c1e
+content_hash: sha256:f713ed0033d618acecc2ef6e73b6882ec05afb2c9610a832f538a9c6fcb5f8d6
 ---
 
 本模块主要提供管理USB设备的相关功能，包括主机端的查询USB设备列表、批量数据传输、控制命令传输、权限控制等；设备端的端口管理、功能切换及查询等。适用于需要与USB设备进行数据交互、管理USB设备权限、动态切换USB设备模式等场景。
@@ -36,7 +36,7 @@ import { usbManager } from '@kit.BasicServicesKit';
 
 **图1** usbManager接口使用流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/v_RzJBtUTp-seD3Zsoi5Ow/zh-cn_image_0000002805988224.png?HW-CC-KV=V1&HW-CC-Date=20261215T150150Z&HW-CC-Expire=31536000000&HW-CC-Sign=485DDC173EA7EC771C0AB8CC43CEEDF47F469B2739073A48932FAEBC6A1B0BC3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/6QhWPelARm-WHbzrv1-eiw/zh-cn_image_0000002838526585.png?HW-CC-KV=V1&HW-CC-Date=20261218T233246Z&HW-CC-Expire=31536000000&HW-CC-Sign=391013424048B95477D0587530F7F9A509F7921C4FA3BC480301B7891B3080E0)
 
 ## usbManager.getDevices
 
@@ -1724,7 +1724,7 @@ type字段决定协议层打包数据时所采用的传输特性，包括数据�
 
 **图2** USB端点示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/mHdVgLD4RCeVLsJSF3y1Ng/zh-cn_image_0000002834467919.png?HW-CC-KV=V1&HW-CC-Date=20261215T150150Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD1697FCCEF4BFE979EF6DE58850210128888A9B87728CD750571BB1F229A601)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/mPEcKOiFR8q_SkEltcpQIw/zh-cn_image_0000002810526682.png?HW-CC-KV=V1&HW-CC-Date=20261218T233246Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5FA6C9E1A2939BCCD85DD5862AEC33E8BE4952DA838153C85186E4370A8B55A)
 
 **系统能力：** SystemCapability.USB.USBManager
 

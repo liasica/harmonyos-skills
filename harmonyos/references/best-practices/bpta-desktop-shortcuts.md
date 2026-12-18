@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-desktop-sh
 title: 桌面快捷方式
 breadcrumb: 最佳实践 > 应用框架 > 程序包结构 > 桌面快捷方式
 category: best-practices
-scraped_at: 2026-12-16T17:15:16+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:f3edc54088e3d4ea17efecc8249ac737252e61b727d127afba652054f98d55c3
+scraped_at: 2026-12-19T07:35:24+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f83c229b839b38ea828b07c314acccd1ab7360f0d3854e22ff7dbaa4ca788382
 ---
 
 ## 概述
 
-随着应用的功能越来越复杂，用户在使用应用时，找到某个功能的操作步骤也在变得更加繁琐。为了提升用户体验，可以对应用中常用的功能创建对应的桌面快捷方式，以达到快速启动应用、一键直达特定功能等目的。例如相机应用的 “快速拍照”、便签应用的 “新建便签” 和地图应用的“常用地点导航”等功能的快捷方式，用户通过快捷方式可以快速进入特定功能页面，既能大大提高操作效率，同时也增加了用户对应用的依赖性。使用快捷方式，还可以实现个性化定制的需求，创建多个快捷方式，以满足个性化的工作流程和操作偏好。
+随着应用的功能越来越复杂，用户在使用应用时，找到某个功能的操作步骤也在变得更加繁琐。为了提升用户体验，可以对应用中常用的功能创建对应的桌面快捷方式，以达到快速启动应用、一键直达特定功能等目的。例如相机应用的“快速拍照”、便签应用的“新建便签”和地图应用的“常用地点导航”等功能的快捷方式，用户通过快捷方式可以快速进入特定功能页面，既能大大提高操作效率，同时也增加了用户对应用的依赖性。使用快捷方式，还可以实现个性化定制的需求，创建多个快捷方式，以满足个性化的工作流程和操作偏好。
 
 ## 场景介绍
 
@@ -20,14 +20,14 @@ content_hash: sha256:f3edc54088e3d4ea17efecc8249ac737252e61b727d127afba652054f98
 
 * 点击快捷方式入口列表中的“回家”项，即可快速打开地图应用，开启从当前位置到家的导航路线选择。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/9eDIta2IQdme6Rxmh-j00A/zh-cn_image_0000002806947622.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=B849E68E3E934BEB43162C1CDF9C4D1A9B48183DEEC2F29E2F9CD550C7C786F8 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/iyV__0QjQreVF0kezGzcgA/zh-cn_image_0000002838605291.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEBC0FE3074901925E39C24858A8C7848088CF7F347C6BCB07B3C8750B255854)
 * 长按快捷方式入口列表中的“回家”项，可将其拖动至桌面，点击桌面对应图标，即可开启从当前位置到家的导航路线选择。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/52vAjtKxQaiESjd8BrIzWQ/zh-cn_image_0000002835387285.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=856F26516ED882BD42908D4B2425344F0F92BDC5F5305F25BDD08CF207269A3D "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/5QExLaj2RRKPB_aqA6LcFA/zh-cn_image_0000002838725297.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=61139ACA576D7042D4E37440721756FF6DD006383BA829D7B781AA5577109435)
 
 **说明** 
 
-本文以单[HAP](../harmonyos-guides/hap-package.md)包为场景，讲述了快捷方式的实现步骤。多[HAP](../harmonyos-guides/hap-package.md)包的场景下， 步骤与单[HAP](../harmonyos-guides/hap-package.md)包一致，都是在entry文件夹下进行shortcuts\_config.json的创建和module.json5的配置。
+本文以单[HAP](../harmonyos-guides/hap-package.md)包为场景，讲述了快捷方式的实现步骤。多[HAP](../harmonyos-guides/hap-package.md)包的场景下，步骤与单[HAP](../harmonyos-guides/hap-package.md)包一致，都是在entry文件夹下进行shortcuts\_config.json的创建和module.json5的配置。
 
 ## 实现原理
 
@@ -37,23 +37,23 @@ content_hash: sha256:f3edc54088e3d4ea17efecc8249ac737252e61b727d127afba652054f98
 
 * shortcutId：标识快捷方式的ID，取值为长度不超过63字节的字符串。
 * label：标识快捷方式的标签信息，即快捷方式对外显示的文字描述信息。取值为长度不超过255字节的字符串，可以是描述性内容，也可以是标识label的资源索引。
-* icon：标识快捷方式的图标，取值为资源文件的索引。快捷方式图标规范详见[快捷方式图标规范](../doccenter-ux-design/shortcat-0000002550987962.md#section1989093019508)，若使用Svg格式的图标资源，相关规格需满足如下限制：
+* icon：标识快捷方式的图标，取值为资源文件的索引。快捷方式图标规范详见[快捷方式图标规范](../doccenter-ux-design/shortcat-0000002550987962.md#section1989093019508)，若使用Svg格式的图标资源，相关规格需要满足如下限制：
 
   | 规格类型 | 限制 |
   | --- | --- |
   | 构建时DOM深度，渲染时节点和内部引用的统一递归路径 | 256 |
   | XML元素和文本节点总数 | 100,000 |
   | XML DOM arena中受计费分配的累计字节数 | 64 MiB |
-  | 整个文档所有 `<style>` 文本回调的累计字节数 | 1 MiB |
-  | 单个 `<text>` 子树的UTF-8文本长度 | 1 MiB |
+  | 整个文档所有<style>文本回调的累计字节数 | 1 MiB |
+  | 单个<text>子树的UTF-8文本长度 | 1 MiB |
   | CSS style map中不同selector key的数量 | 10,000 |
   | 单条CSS规则的声明数 | 1,000 |
-  | 整个DOM中所有 `class` 属性实际展开的属性总数 | 1,000,000 |
+  | 整个DOM中所有class属性实际展开的属性总数 | 1,000,000 |
   | 单个通用list属性值的字节数 | 1,000,000 |
   | 单个polyline/polygon解析出的点数 | 100,000 |
   | 单个path解析出的非move verb数 | 100,000 |
   | mask/filter/opacity累计设备像素消耗 | 500,000,000 |
-  | 单个 `<feMerge>` 的输入数 | 10 |
+  | 单个<feMerge>的输入数 | 10 |
 * wants：标识快捷方式内定义的目标wants信息集合，[wants标签](../harmonyos-guides/module-configuration-file.md#wants标签)中可配置如下参数：
 
   | 属性名称 | 含义 |
@@ -63,7 +63,7 @@ content_hash: sha256:f3edc54088e3d4ea17efecc8249ac737252e61b727d127afba652054f98
   | abilityName | 表示快捷方式的目标组件名。 |
   | parameters | 表示拉起快捷方式时的自定义数据，仅支持配置字符串类型的数据。其中键值均最大支持1024长度的字符串。 |
 
-shortcuts配置完成后，还需要在[module.json5配置文件](../harmonyos-guides/module-configuration-file.md)中配置metadata字段（参考[metadata标签](../doccenter-getting-started/module-configuration-file.md#metadata标签)）来指定应用的快捷方式配置文件，从而完成快捷方式的基本配置。
+[shortcuts标签](../harmonyos-guides/module-configuration-file.md#shortcuts标签)配置完成后，还需要在[module.json5配置文件](../harmonyos-guides/module-configuration-file.md)中配置metadata字段（参考[metadata标签](../harmonyos-guides/module-configuration-file.md#metadata标签)）来指定应用的快捷方式配置文件，从而完成快捷方式的基本配置。
 
 **说明** 
 
@@ -124,7 +124,7 @@ shortcuts配置完成后，还需要在[module.json5配置文件](../harmonyos-g
    ```
 3. 在[module.json5配置文件](../harmonyos-guides/module-configuration-file.md)中的[abilities标签](../harmonyos-guides/module-configuration-file.md#abilities标签)下的metadata中设置resource属性值为$profile:shortcuts\_config，指定应用的快捷方式配置文件，即使用shortcuts\_config.json文件中的shortcuts配置。
 
-   ```json
+   ```typescript
    {
      "module": {
        // ...
@@ -155,9 +155,9 @@ shortcuts配置完成后，还需要在[module.json5配置文件](../harmonyos-g
      }
    }
    ```
-4. 定义跳转到指定页面的方法。在步骤2中，通过parameters参数来指定了拉起快捷方式时的自定义数据 ，如"shortCutKey": "HousePage"。此时，可以通过获取want中的parameters里的shortCutKey来判断用户使用了哪种快捷方式，从而进行对应的页面跳转。如用户使用了“回家”的快捷方式进行导航，则获取到的shortCutKey的值为HousePage。
+4. 定义跳转到指定页面的方法。在步骤2中，通过parameters参数来指定了拉起快捷方式时的自定义数据，如"shortCutKey": "HousePage"。此时，可以通过获取want中的parameters里的shortCutKey来判断用户使用了哪种快捷方式，从而进行对应的页面跳转。如用户使用了“回家”的快捷方式进行导航，则获取到的shortCutKey的值为HousePage。
 
-   ```screen
+   ```typescript
    export function goToSpecifyPage(context: UIContext, want?: Want) {
      let shortCutKey = want?.parameters?.shortCutKey;
 
@@ -179,7 +179,7 @@ shortcuts配置完成后，还需要在[module.json5配置文件](../harmonyos-g
    ```
 5. 最后，需要在Index.ets文件中定义newWantChange()方法，并在该方法中调用步骤4的goToSpecifyPage()方法，并将want作为参数传入。其中，want需要在EntryAbility.ets文件中的[onNewWant()](../harmonyos-references/js-apis-app-ability-uiability.md#onnewwant)方法中通过AppStorage存入，然后在newWantChange()方法中获取。
 
-   ```screen
+   ```typescript
    newWantChange(): void {
      if (this.isNewWant && AppStorage.has('want')) {
        let want: Want | undefined = AppStorage.get('want');

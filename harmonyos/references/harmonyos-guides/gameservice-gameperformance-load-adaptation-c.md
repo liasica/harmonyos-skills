@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-g
 title: 设置游戏负载自适应（C/C++）
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 游戏场景感知（可选） > 开发指导（C/C++） > 设置游戏负载自适应（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:09+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:2e64432cd7afe56de89df5755fa68daf243916a258a2d1f180f6f4ae3ffcbed4
+scraped_at: 2026-12-19T07:28:35+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:3a925516669732eccabf885ba678dd32ad18426e425d163e68aad700b28cc4a5
 ---
 
 从5.0.0(12)版本开始，游戏场景感知服务支持负载自适应能力。
@@ -15,7 +15,7 @@ content_hash: sha256:2e64432cd7afe56de89df5755fa68daf243916a258a2d1f180f6f4ae3ff
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Zuz7OMoAQwC6iBeEYKZUZA/zh-cn_image_0000002834386101.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=6199206DAA9B2FF82D22C71B6FF915080884899D480C2B6E6BD85500EF82FCB5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/C-tUD6MwSEaUv2JwCKz56w/zh-cn_image_0000002810364882.png?HW-CC-KV=V1&HW-CC-Date=20261218T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=35C718D2C948C3CA6EEBEB473E662463363DD3451A34518E57B51A3AB49AA4EC)
 
 1. 游戏启动后调用[HMS\_GamePerformance\_Init()](../harmonyos-references/gameservice-game-performance.md#hms_gameperformance_init)接口对游戏场景感知进行初始化。
 2. 初始化成功后，游戏调用[HMS\_GamePerformance\_RegisterThermalLevelChangedCallback()](../harmonyos-references/gameservice-game-performance.md#hms_gameperformance_registerthermallevelchangedcallback)接口注册设备状态变化事件监听，订阅设备状态变化通知。
@@ -169,7 +169,7 @@ static void onThermalLevelChanged(GamePerformance_DeviceInfo *deviceInfo, void *
 // 注册回调
 void registerCallback() {
     // 按需订阅设备信息类型
-    int size = 2; // 订阅的设备信息类型的数量，即下文array数组的长度
+    int size = 3; // 订阅的设备信息类型的数量，即下文array数组的长度
     GamePerformance_DeviceInfoType **array =
         (GamePerformance_DeviceInfoType **)malloc(sizeof(GamePerformance_DeviceInfoType *) * size);
     if (array == NULL) {
@@ -177,11 +177,13 @@ void registerCallback() {
     }
     array[0] = (GamePerformance_DeviceInfoType *)malloc(sizeof(GamePerformance_DeviceInfoType));
     array[1] = (GamePerformance_DeviceInfoType *)malloc(sizeof(GamePerformance_DeviceInfoType));
-    if (!array[0] || !array[1]) {
+    array[2] = (GamePerformance_DeviceInfoType *)malloc(sizeof(GamePerformance_DeviceInfoType));
+    if (!array[0] || !array[1] || !array[2]) {
         // 异常处理
     }
     *(array[0]) = GAME_PERFORMANCE_DEVICEINFO_TYPE_GPU;
     *(array[1]) = GAME_PERFORMANCE_DEVICEINFO_TYPE_THERMAL;
+    *(array[2]) = GAME_PERFORMANCE_DEVICEINFO_TYPE_CPU;
     void *userData = (void *)"mydata"; // 用户自定义任意类型，callback透传返回
     GamePerformance_ErrorCode ret =
         HMS_GamePerformance_RegisterThermalLevelChangedCallback(array, size, onThermalLevelChanged, userData);

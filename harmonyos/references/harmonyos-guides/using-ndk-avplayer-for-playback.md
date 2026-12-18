@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-ndk-avp
 title: 使用AVPlayer播放音频(C/C++)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(C/C++) > 播放 > 使用AVPlayer播放音频(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:54+08:00
+scraped_at: 2026-12-19T07:28:18+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:8204196ab1ccf1830acc7daa3658535b9ce8a56936390064a1902df7f5c45903
+content_hash: sha256:c4282f6b715ed3e9631518992e34484f2c92d2aec135588626112db0c372de23
 ---
 
 使用[AVPlayer](media-kit-intro.md#avplayer)可以实现端到端播放原始媒体资源，本开发指导将以完整地播放一首音乐作为示例，向开发者讲解AVPlayer音频播放相关功能。
@@ -16,7 +16,7 @@ content_hash: sha256:8204196ab1ccf1830acc7daa3658535b9ce8a56936390064a1902df7f5c
 
 **图1** 播放状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/b-vueoffTiiJdrfCFkyoBA/zh-cn_image_0000002834465751.png?HW-CC-KV=V1&HW-CC-Date=20261215T145753Z&HW-CC-Expire=31536000000&HW-CC-Sign=C42082D1F936740586238E5850532C52368552B650CDE36775003CCB1A3F6A35)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/B_cL9Bo6QJOgOJxTy2AzgQ/zh-cn_image_0000002810524538.png?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=0000B976377190A6EF5A93E53B98C6751B12BD4B195FC5B966C5597E9D94E093)
 
 状态的详细说明请参考[AVPlayerState](../harmonyos-references/capi-avplayer-base-h.md#avplayerstate)。当播放处于prepared / playing / paused / completed状态时，播放引擎处于工作状态，这需要占用系统较多的运行内存。当客户端暂时不使用播放器时，调用reset()或release()回收内存资源，做好资源利用。
 

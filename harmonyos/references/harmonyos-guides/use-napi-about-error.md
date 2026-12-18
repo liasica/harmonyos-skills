@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-abou
 title: 使用Node-API接口进行错误处理开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API使用指导 > 使用Node-API接口进行错误处理开发
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:31+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:08ca665feba910ecf11d1d7a76f72a6f42273f8ecb8c394800a9a226a2da30d4
+scraped_at: 2026-12-19T07:29:03+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2aaf01fa64e5d256aa418c0ba859e84e2ecb687e1f0e1b4ecfd32f8107b69f42
 ---
 
 ## 简介
@@ -302,7 +302,7 @@ try {
 
 ### napi\_throw\_business\_error
 
-[napi\_throw\_business\_error](../harmonyos-references/napi.md#napi_throw_business_error)用于抛出一个带文本信息的ArkTS Error，其错误对象的code属性类型为number。该接口抛出的是一个原生的Error对象，并不是ArkTS的SDK中声明的BusinessError对象。
+从API版本23开始，[napi\_throw\_business\_error](../harmonyos-references/napi.md#napi_throw_business_error)用于抛出一个带文本信息的ArkTS Error，其错误对象的code属性类型为number。该接口抛出的是一个原生的Error对象，并不是ArkTS的SDK中声明的BusinessError对象。
 
 cpp部分代码
 

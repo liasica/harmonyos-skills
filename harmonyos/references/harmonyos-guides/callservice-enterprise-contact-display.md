@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/callservice-e
 title: 企业联系人信息来去电页面显示
 breadcrumb: 指南 > 应用服务 > Call Service Kit（通话服务） > 企业联系人信息来去电页面显示
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:06+08:00
+scraped_at: 2026-12-19T07:28:32+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:c114be92c7c73db3a0a08e1433aef5601896f08fcb5041ce6314e0f748d43a17
+content_hash: sha256:b88aec016b58d5bf6f6c7fbc52fcab75291a34d895fcc764849f5112b79b76e0
 ---
 
 本功能仅供企业应用开发者接入。
@@ -36,11 +36,11 @@ content_hash: sha256:c114be92c7c73db3a0a08e1433aef5601896f08fcb5041ce6314e0f748d
 
 3.进入“项目设置 > 开放能力管理”页面，点击“企业来电显示”对应的“申请”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/CmDgKS2nQ02jQaZIMt02ug/zh-cn_image_0000002834466021.png?HW-CC-KV=V1&HW-CC-Date=20261215T145805Z&HW-CC-Expire=31536000000&HW-CC-Sign=7457964020D5743F5E8A0B3641E165CBF667FF4DDBBDDE1F30C1ADA8370AC00E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/gnJGIgzuTCeKm3JYomAxBg/zh-cn_image_0000002810524804.png?HW-CC-KV=V1&HW-CC-Date=20261218T232832Z&HW-CC-Expire=31536000000&HW-CC-Sign=49249EC8CBC403325D40FF556D777EDCE316EF0826F4E880021599DACBF31679)
 
 4.请根据实际业务需求在弹框中填写对应信息，完成后，点击右上角“提交”，提交后将在3个工作日内回复。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/dmHP-F8gTFy16UvjKM1LKg/zh-cn_image_0000002806146270.png?HW-CC-KV=V1&HW-CC-Date=20261215T145805Z&HW-CC-Expire=31536000000&HW-CC-Sign=07F9B39E0101B3D98EB0559E4C6BE363F5CC7A2C449C348B8DB59F0B4DCAEB9F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/9ffwYBukRWmTuUVS3DRoJQ/zh-cn_image_0000002838484737.png?HW-CC-KV=V1&HW-CC-Date=20261218T232832Z&HW-CC-Expire=31536000000&HW-CC-Sign=3816084297364A23E3ACDF60843AF685630A5168F81D741C8392F43F77237C8C)
 
 ## 替换调试Profile
 

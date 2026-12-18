@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.security.cert (证书模块)"
 breadcrumb: API参考 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > ArkTS API > @ohos.security.cert (证书模块)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:52+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:636630d38a5926d3be1ba62a11e9f9b13ef178fed4f8a9612801a347b27d82d1
+scraped_at: 2026-12-19T07:32:19+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:a3e8e72abd7c9dcc4c3aa3ef9799fa111f1a4bb00e0fe49850d4d2779afdc9a9
 ---
 
 证书算法库框架提供证书相关接口。其中，依赖加解密算法库框架的基础算法能力的部分，详细接口说明可参考[@ohos.security.cryptoFramework (加解密算法库框架)](js-apis-cryptoframework.md)。
@@ -14930,7 +14930,7 @@ async function createX509Cert(inStream: string): Promise<cert.X509Cert> {
   return x509Cert;
 }
 
-async function testCmsVerifyTest() {
+async function testGetCerts() {
   try {
     let plainText: Uint8Array = new Uint8Array([0x01, 0x02, 0x03, 0x04, 0x05, 0x06, 0x07]);
     let x509CertEntry: cert.X509Cert = await createX509Cert(ECC_256_PUB_ENTRY_CERT);
@@ -14958,9 +14958,10 @@ async function testCmsVerifyTest() {
     let signerCerts: cert.X509Cert[] = await verify.getCerts(cert.CmsCertType.SIGNER_CERTS);
     console.info('getCerts result: success, signerCerts.length = ' + signerCerts.length);
     await verify.getContentData();
+    console.info('getContentData result: success.');
   } catch (err) {
     let e: BusinessError = err as BusinessError;
-    console.error(`verifySignedData failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    console.error(`testGetCerts failed: errCode: ${e.code}, errMsg: ${e.message}`);
   }
 }
 ```

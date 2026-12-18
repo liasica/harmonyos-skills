@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-rsa-si
 title: 使用RSA密钥对签名验签(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 签名验签 > 使用RSA密钥对签名验签(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:52+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:61e1c25cd771d211979d00f5c7d089fb822ef8361794bfcaa85e7261ef1f30c2
+scraped_at: 2026-12-19T07:27:38+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c4048874a69a1a5a04abf3f37b776bb784060d20cd6ee65e64f5d6afd215e2bc
 ---
 
 对应的算法规格请查看[签名验签算法规格：RSA](crypto-sign-sig-verify-overview.md#rsa)。
@@ -35,7 +35,7 @@ content_hash: sha256:61e1c25cd771d211979d00f5c7d089fb822ef8361794bfcaa85e7261ef1
 
    当前单次update长度没有限制，开发者可以根据数据量判断如何调用update。
 
-   * 当待验签的数据较短时，可以在init完成后直接调用verify。
+   * 当待验证的数据较短时，可以在init完成后直接调用verify。
    * 当数据量较大时，可以多次调用update，即[分段签名验签](crypto-rsa-sign-sig-verify.md#使用rsa密钥对pkcs1模式分段签名验签)。
 4. 调用[Verify.verify()](../harmonyos-references/js-apis-cryptoframework.md#verify-1)，对数据进行验签。
 
@@ -152,7 +152,7 @@ content_hash: sha256:61e1c25cd771d211979d00f5c7d089fb822ef8361794bfcaa85e7261ef1
 4. 调用[cryptoFramework.createAsyKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)、[AsyKeyGenerator.generateKeyPair()](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair-1)，生成密钥算法为RSA、密钥长度为1024位、素数个数为2的非对称密钥对象（KeyPair），包括公钥（PubKey）和私钥（PriKey）。
 
    如何生成RSA非对称密钥，开发者可参考下文示例，并结合[非对称密钥生成和转换规格：RSA](crypto-key-generation-conversion.md#rsa)和[随机生成非对称密钥对](crypto-generate-asym-key-pair-randomly.md)理解，参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
-5. 调用[cryptoFramework.createSign()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesign)，指定字符串参数'RSA1024|PKCS1|SHA256|OnlySign'，创建非对称密钥类型为RSA1024、填充模式为PKCS1、摘要算法为SHA256的Sign实例，用于完成签名操作。
+5. 调用[cryptoFramework.createSign()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesign)，指定字符串参数'RSA1024|PKCS1|SHA256|OnlySign'，创建非对称密钥类型为RSA1024、填充模式为PKCS1、摘要算法为SHA256、签名模式为OnlySign的Sign实例，用于完成签名操作。
 6. 调用[Sign.init()](../harmonyos-references/js-apis-cryptoframework.md#init-3)，使用私钥（PriKey）初始化Sign实例。
 7. 调用[Sign.sign()](../harmonyos-references/js-apis-cryptoframework.md#sign-1)，生成摘要数据签名。
 
@@ -272,7 +272,7 @@ content_hash: sha256:61e1c25cd771d211979d00f5c7d089fb822ef8361794bfcaa85e7261ef1
 1. 调用[cryptoFramework.createAsyKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)、[AsyKeyGenerator.generateKeyPair()](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair-1)，生成密钥算法为RSA、密钥长度为1024位、素数个数为2的非对称密钥对象（KeyPair），包括公钥（PubKey）和私钥（PriKey）。
 
    如何生成RSA非对称密钥，开发者可参考下文示例，并结合[非对称密钥生成和转换规格：RSA](crypto-key-generation-conversion.md#rsa)和[随机生成非对称密钥对](crypto-generate-asym-key-pair-randomly.md)理解，参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
-2. 调用[cryptoFramework.createSign()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesign)，指定字符串参数'RSA1024|PKCS1|NoHash|OnlySign'，创建非对称密钥类型为RSA1024、填充模式为PKCS1、签名模式为OnlySign的Sign实例，用于完成仅签名操作。
+2. 调用[cryptoFramework.createSign()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesign)，指定字符串参数'RSA1024|PKCS1|NoHash|OnlySign'，创建非对称密钥类型为RSA1024、填充模式为PKCS1、摘要算法为NoHash、签名模式为OnlySign的Sign实例，用于完成仅签名操作。
 3. 调用[Sign.init()](../harmonyos-references/js-apis-cryptoframework.md#init-3)，使用私钥（PriKey）初始化Sign实例。
 4. 调用[Sign.sign()](../harmonyos-references/js-apis-cryptoframework.md#sign-1)，生成数据签名。
 
@@ -289,7 +289,6 @@ content_hash: sha256:61e1c25cd771d211979d00f5c7d089fb822ef8361794bfcaa85e7261ef1
   import { buffer } from '@kit.ArkTS';
   import { BusinessError } from '@kit.BasicServicesKit';
 
-  // 完整的明文被拆分为input1和input2
   let input1: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from('This is Sign test plan1', 'utf-8').buffer) };
 
   async function signMessagePromise(priKey: cryptoFramework.PriKey) {
@@ -335,7 +334,6 @@ content_hash: sha256:61e1c25cd771d211979d00f5c7d089fb822ef8361794bfcaa85e7261ef1
   import { buffer } from '@kit.ArkTS';
   import { BusinessError } from '@kit.BasicServicesKit';
 
-  // 完整的明文被拆分为input1和input2
   let input1: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from('This is Sign test plan1', 'utf-8').buffer) };
 
   function signMessageSync(priKey: cryptoFramework.PriKey) {
@@ -539,7 +537,7 @@ content_hash: sha256:61e1c25cd771d211979d00f5c7d089fb822ef8361794bfcaa85e7261ef1
 
 **签名**
 
-1. 调用[cryptoFramework.createAsyKeyGeneratorBySpec()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygeneratorbyspec10)、[AsyKeyGeneratorBySpec.generateKeyPair()](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair10)，指定密钥参数，生成RSA非对称密钥对（KeyPair）。
+1. 调用[cryptoFramework.createAsyKeyGeneratorBySpec()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygeneratorbyspec10)、[AsyKeyGeneratorBySpec.generateKeyPair()](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair10)，指定密钥参数，生成RSA非对称密钥对象（KeyPair）。
 
    如何生成RSA非对称密钥，开发者可参考下文示例，并结合[非对称密钥生成和转换规格：RSA](crypto-key-generation-conversion.md#rsa)和[指定密钥参数生成非对称密钥对](crypto-generate-asym-key-pair-from-key-spec.md)理解，参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
 2. 调用[cryptoFramework.createSign()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesign)，指定字符串参数'RSA|PSS|SHA256|MGF1\_SHA256'，创建非对称密钥类型为不带长度的RSA、填充模式为PSS、摘要算法为SHA256、掩码算法为MGF1\_SHA256的Sign实例，用于完成签名操作。
@@ -552,7 +550,7 @@ content_hash: sha256:61e1c25cd771d211979d00f5c7d089fb822ef8361794bfcaa85e7261ef1
 **验签**
 
 1. 调用[cryptoFramework.createVerify()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateverify)，指定字符串参数'RSA2048|PSS|SHA256|MGF1\_SHA256'，创建非对称密钥类型为RSA2048、填充模式为PSS、摘要算法为SHA256、掩码算法为MGF1\_SHA256的Verify实例，用于完成验签操作。
-2. 调用[Verify.setVerifySpec()](../harmonyos-references/js-apis-cryptoframework.md#setverifyspec10)，设置签名参数。需要与签名时设置的保持一致。
+2. 调用[Verify.setVerifySpec()](../harmonyos-references/js-apis-cryptoframework.md#setverifyspec10)，设置验签参数。需要与签名时设置的保持一致。
 3. 调用[Verify.init()](../harmonyos-references/js-apis-cryptoframework.md#init-5)，使用公钥（PubKey）初始化Verify实例。
 4. 调用[Verify.update()](../harmonyos-references/js-apis-cryptoframework.md#update-5)，传入待验证的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update。
 5. 调用[Verify.verify()](../harmonyos-references/js-apis-cryptoframework.md#verify-1)，对数据进行验签。

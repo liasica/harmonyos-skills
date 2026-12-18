@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-l
 title: "@ohos.util.LightWeightMap (非线性容器LightWeightMap)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util.LightWeightMap (非线性容器LightWeightMap)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:10+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:bb7aed89b96c59af1170412a2737a246958d8c8bc6905ba6d5407ce2e2aa54e2
+scraped_at: 2026-12-19T07:30:20+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:a0aa533b765b370582f63f5530635236c4cbdb2a35305ef2b1e039c1f5899993
 ---
 
 LightWeightMap可用于存储具有关联关系的key-value键值对，其中key值唯一，每个key对应一个value。
@@ -25,9 +25,8 @@ LightWeightMap和[HashMap](js-apis-hashmap.md)都是用来存储键值对的容�
 
 **说明** 
 
-本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
+* 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
 
 ## 规格限制
 

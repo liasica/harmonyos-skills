@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-ear-mon
 title: 实现低时延耳返
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频录制 > 实现低时延耳返
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:46+08:00
+scraped_at: 2026-12-19T07:28:08+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:e3e90265989335e01ed63a08822f8d4cfe34fc947760814be372f6fcf9bcf829
+content_hash: sha256:db8774286ffa9d65e0f9f5cbec3b2a0e365575a5b7c8ab6f6783c2f9547523bc
 ---
 
 从API version 20开始，支持音频低时延耳返。
@@ -37,7 +37,7 @@ AudioLoopback是音频返听器，可将音频以更低时延的方式实时传�
 
 **AudioLoopback状态变化示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/dJtDRZuZQ8SaaGpgdeLVrw/zh-cn_image_0000002805985952.png?HW-CC-KV=V1&HW-CC-Date=20261215T145746Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D22D0FA92301C850B63290DBCBE1DF575E89BEB6332B0EFBC4018628E263E78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/qKIweSJRQsuBaTOkehLQtA/zh-cn_image_0000002838524325.png?HW-CC-KV=V1&HW-CC-Date=20261218T232808Z&HW-CC-Expire=31536000000&HW-CC-Sign=B13D139C25AEE01C72B6DD48405FF27B453CF0AB6621FFF5DF56D0C5D1D93052)
 
 使用[on('statusChange')](../harmonyos-references/arkts-apis-audio-audioloopback.md#onstatuschange20)方法可以监听AudioLoopback的状态变化，每个状态对应值与说明见[AudioLoopbackStatus](../harmonyos-references/arkts-apis-audio-e.md#audioloopbackstatus20)。
 

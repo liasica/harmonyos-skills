@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 订阅任务执行超时事件（C/C++）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 任务执行超时事件 > 订阅任务执行超时事件（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:02+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:8f7202da09f37b3504ec6e22e5392681779ca27d46d11e2f84b451dbee599a0a
+scraped_at: 2026-12-19T07:28:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:02b29dc744a35eda2c0e07f2d027f89ce22de9e3fc7ba3c0c3c5658350d3a7c5
 ---
 
 ## 简介
@@ -38,7 +38,7 @@ content_hash: sha256:8f7202da09f37b3504ec6e22e5392681779ca27d46d11e2f84b451dbee5
              jsoncpp:    //  放置jsoncpp关联三方库的文件夹
            types:
              libentry:
-               - index.d.ts
+               - Index.d.ts
            - CMakeLists.txt
            - napi_init.cpp
          ets:
@@ -309,7 +309,7 @@ content_hash: sha256:8f7202da09f37b3504ec6e22e5392681779ca27d46d11e2f84b451dbee5
        napi_default, nullptr },
    ```
 
-   编辑工程中的“entry > src > main > cpp > types > libentry > Index.ets”文件，定义ArkTS接口：
+   编辑工程中的“entry > src > main > cpp > types > libentry > Index.d.ts”文件，定义ArkTS接口：
 
    ```typescript
    export const TestHiCollieTimerNdk: () => void;
@@ -363,7 +363,7 @@ content_hash: sha256:8f7202da09f37b3504ec6e22e5392681779ca27d46d11e2f84b451dbee5
 
 ### 验证观察者是否订阅到任务执行超时事件
 
-应用工程崩溃退出后再次运行可以在Log窗口看到对系统事件数据的处理日志。
+应用触发并订阅任务执行超时事件后，可在Log窗口查看系统事件数据处理日志。
 
 ```text
 HiAppEvent eventInfo.domain=OS
@@ -380,7 +380,7 @@ HiAppEvent eventInfo.params.exception={"message":"","name":"APP_HICOLLIE"}
 HiAppEvent eventInfo.params.hilog.size=77
 HiAppEvent eventInfo.params.peer_binder.size=18
 HiAppEvent eventInfo.params.memory={"pss":0,"rss":124668,"sys_avail_mem":2220032,"sys_free_mem":526680,"sys_total_mem":11692576,"vss":4238700}
-HiAppEvent eventInfo.params.external_log=["/data/storage/el2/log/hiappevent/APP_HICOLLIE_1740993644458_26215.log"]
+HiAppEvent eventInfo.params.external_log=["/data/storage/el2/log/hiappevent/APP_HICOLLIE_1740993644458_26251.log"]
 HiAppEvent eventInfo.params.log_over_limit=0
 HiAppEvent eventInfo.params.external_callback_log=THREAD_BLOCK_3S:log3s THREAD_BLOCK_6S:log6s
 ```

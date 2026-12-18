@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-reco
 title: 基于OHAudio录制PCM音频（C++）
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频录制系列开发实践 > 基于OHAudio录制PCM音频（C++）
 category: best-practices
-scraped_at: 2026-12-16T17:15:17+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:8baaa1c651c25940c025bab074df1f28f2b64fa45a64678bdc79ad6f720ffde2
+scraped_at: 2026-12-19T07:35:25+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:e5d166654cf61f8d78c7423ee39695b5f7b039a38727fa3bc4539cb03183b9a1
 ---
 
 ## 概述
@@ -14,11 +14,11 @@ content_hash: sha256:8baaa1c651c25940c025bab074df1f28f2b64fa45a64678bdc79ad6f720
 
 基于OHAudio录制PCM音频（C++）实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/PWd69s97S-SJN7scZjwmhA/zh-cn_image_0000002806947228.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4AE91ED03F100D239B3B35416C165F472CBEEEB39A29F1036DEEC90DCF34FCD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/mmtIYRy2SHOWpW1PRchB3Q/zh-cn_image_0000002810605390.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D9A35881EC2EFA4C982BE827469466CE623D8A8D75C9D2997B3B4C17FB934B5)
 
 本文的主要内容如下：
 
-[基础录制](bpta-audio-record-base-on-ohaudio.md#section20569101215108)：介绍了基于OHAudio录制PCM音频，包括开始录制、暂停录制、结束录制。
+[基础录制](bpta-audio-record-base-on-ohaudio.md#基础录制)：介绍了基于OHAudio录制PCM音频，包括开始录制、暂停录制、结束录制。
 
 ## 基础录制
 
@@ -28,7 +28,7 @@ OH\_AudioCapturer仅支持PCM格式，同时支持设置低时延通路、静音
 
 **图1** OHAudio音频录制状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/lIQZ5WP0RaawD2o2ReU7aw/zh-cn_image_0000002835386885.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=AACBF7443D0B66F68BF57777013E908FF7D9EF883AEA3B2DCE08AAB2577BC404 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/rIoBtQkVS12VdxGyqormGw/zh-cn_image_0000002810445412.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE89FB66CFCC16BD62DCE295D75A7A6CC4ACA96F14397F4F0D97E34B25B40EFA)
 
 ### 开发步骤
 
@@ -36,7 +36,7 @@ OH\_AudioCapturer仅支持PCM格式，同时支持设置低时延通路、静音
 
 * 在CMake脚本中链接动态库libohaudio.so、libnative\_media\_codecbase.so等。
 
-```screen
+```cpp
 target_link_libraries(entry PUBLIC libace_napi.z.so libohaudio.so libhilog_ndk.z.so libnative_media_codecbase.so)
 ```
 
@@ -44,9 +44,9 @@ target_link_libraries(entry PUBLIC libace_napi.z.so libohaudio.so libhilog_ndk.z
 
 * 创建OH\_AudioStreamBuilder，用于采集器的相关配置。
 * 通过OH\_AudioStreamBuilder设置环境配置，包括采样率、采样通道数、回调函数等。其中，回调函数[OH\_AudioCapturer\_OnReadData()](../doccenter-references/api/capi-ohaudio-oh-audiocapturer-callbacks-struct.md#oh_audiocapturer_onreaddata)是向PCM文件中写入采集到的音频数据。
-* 通过[OH\_AudioStreamBuilder\_GenerateCapturer()](../doccenter-references/api/capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer)创建音频采集器。
+* 通过[OH\_AudioStreamBuilder\_GenerateCapturer()](../doccenter-references/api/capi-ohaudio-oh-audiocapturer-callbacks-struct.md#oh_audiocapturer_onstreamevent)创建音频采集器。
 
-```screen
+```cpp
 static int32_t AudioCapturerOnReadData(OH_AudioCapturer *capturer, void *userData, void *buffer, int32_t bufferLen) {
     size_t count = 1;
     // Write data to buffer
@@ -75,7 +75,7 @@ static napi_value AudioCapturerLowLatencyInit(napi_env env, napi_callback_info i
     OH_AudioStream_Type type = AUDIOSTREAM_TYPE_CAPTURER;
     OH_AudioStreamBuilder_Create(&builder, type);
     // 2. set params and callbacks
-    OH_AudioStreamBuilder_SetSamplingRate(builder, g_samplingRate); // Set SamplingRate 
+    OH_AudioStreamBuilder_SetSamplingRate(builder, g_samplingRate); // Set SamplingRate
     OH_AudioStreamBuilder_SetChannelCount(builder, g_channelCount); // Set ChannelCount
     OH_AudioStreamBuilder_SetLatencyMode(builder, AUDIOSTREAM_LATENCY_MODE_FAST); // Set LatencyMode
     OH_AudioStreamBuilder_SetEncodingType(builder, AUDIOSTREAM_ENCODING_TYPE_RAW); // Set EncodingType

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/usbserial-com
 title: USB串口通信管理
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > USB服务 > 开发USB串口通信服务 > USB串口通信管理
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:48:18+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:f7cac990069df184fcd033a048acfb293518edf546ef4e80dd27faea84c553bd
+scraped_at: 2026-12-19T07:27:53+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:138511298d5d0a32f1c55071f56e3339738fb33a0b23b67b7e555a0da7b1c91c
 ---
 
 ## 简介
@@ -50,7 +50,7 @@ USB串口通信服务中通过Host设备的USB接口连接串口设备的串口�
 2. 获取设备列表。
 
    ```typescript
-   // 获取连接主设备的USB设备列表
+   // 获取连接主设备的串口设备列表
    let portList: serialManager.SerialPort[] = serialManager.getPortList();
    console.info(`usbSerial portList: ${portList}`);
    this.logInfo_ += '\n[INFO] usbSerial portList: ' + JSON.stringify(portList);
@@ -76,8 +76,8 @@ USB串口通信服务中通过Host设备的USB接口连接串口设备的串口�
        console.info('serial device request right result: ' + result);
        this.logInfo_ += '\n[INFO] serial device request right result: ' + JSON.stringify(result);
      }).catch((error: BusinessError) => {
-       console.error(`usb device request right failed : code=${error.code}, message=${error.message}`);
-       this.logInfo_ += '\n[ERROR] usb device request right failed: code=' + error.code + ', message=' + error.message;
+       console.error(`serial device request right failed : code=${error.code}, message=${error.message}`);
+       this.logInfo_ += '\n[ERROR] serial device request right failed: code=' + error.code + ', message=' + error.message;
      });
    } else {
      console.info('serial device already request right');

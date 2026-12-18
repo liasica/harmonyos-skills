@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/speech-ai
 title: AICaptionComponent（AI字幕组件）
 breadcrumb: API参考 > AI > Speech Kit（场景化语音服务） > ArkTS组件 > AICaptionComponent（AI字幕组件）
 category: harmonyos-references
-scraped_at: 2026-12-15T23:03:57+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c50933888dc60d1bbaf9560298d38b4d5856dd499941a6d990059212c5a8db47
+scraped_at: 2026-12-19T07:35:14+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:b7a6c3655a1998f8efc10b0ca179ee92d16a6718aab4561f84d4399c4a72c0f4
 ---
 
 AI字幕控件使用AI能力将语音实时转化成文本并翻译，提供原文、译文的展示。适用于一些音乐类、视频类等音视频内容App，帮助用户在一些无法直接浏览音频内容或者对音频源语言不熟悉的场景下，通过字幕来高效获取信息。
@@ -91,7 +91,7 @@ struct Index {
 
 组件如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/KYVcHETYT8ml93qipKeIAQ/zh-cn_image_0000002806148548.png?HW-CC-KV=V1&HW-CC-Date=20261215T150356Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8765A506C6C10FD2C9517C9E44FA4D4440FD51826151E72B22CC84A6D848AD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ARhExqU9S5a8EFMq7xMquA/zh-cn_image_0000002838486999.png?HW-CC-KV=V1&HW-CC-Date=20261218T233513Z&HW-CC-Expire=31536000000&HW-CC-Sign=01EC50F637D4FB5DE6ABAF114C548211BBF41F53C7BE8FCB3666268FBDBFB86F)
 
 ## AICaptionController
 
@@ -258,7 +258,7 @@ writeAudio(audioData: AudioData): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 | 1012900012 | Audio recognition failed. |
 
 **示例：**
@@ -307,7 +307,7 @@ try {
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| data | Uint8Array | 否 | 否 | 音频数据。  当前仅支持音频数据长度为640字节或1280字节。 建议每次发送音频调用间隔为20ms（传输音频长度为640字节）或40ms（传输音频长度为1280字节）。 |
+| data | Uint8Array | 否 | 否 | 音频数据。  当前仅支持音频数据长度为640~1280个字节。 建议每次发送音频调用间隔为20ms（传输音频长度为640字节）或40ms（传输音频长度为1280字节）。 |
 
 ## AICaptionOptions
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-h
 title: "@ohos.util.HashMap (非线性容器HashMap)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util.HashMap (非线性容器HashMap)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:10+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:11bb3e45dd3ff958d00826a8e8b8477e96a60bc68634f1ae89d86d9c0652ea76
+scraped_at: 2026-12-19T07:30:19+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d79c28f404b0f31545cfc2ff0950c173ed01c9e365891b0a6d1a5fdd6ffdd99f
 ---
 
 HashMap底层采用数组、链表和红黑树实现，支持高效查询、插入和删除。HashMap存储内容基于键值对映射，不允许重复的key，且一个key只能对应一个value。
@@ -23,9 +23,8 @@ HashMap和[TreeMap](js-apis-treemap.md)相比，HashMap依据键的hashCode（�
 
 **说明** 
 
-本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
+* 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
 
 ## 导入模块
 

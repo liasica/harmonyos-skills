@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-
 title: 为通知添加自定义铃声
 breadcrumb: 指南 > 应用服务 > Notification Kit（用户通知服务） > 发布通知 > 为通知添加自定义铃声
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:48:25+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:491cb40f5ade0c07d40a08d97257bcdc8571412251cf6b85951b5ee088e454e2
+scraped_at: 2026-12-19T07:28:45+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:b03da10a2011939acdb21a49339c9c16bf4044d0474f775656581d7b99bb1790
 ---
 
 从API version 12开始，应用发布通知时，可以使用自定义的通知铃声，该铃声的音频资源需要预置在应用中。从API version 24开始，系统增强了该字段的能力，应用可以使用非预置的音频资源作为通知铃声，比如从网络下载或者用户生成的音频资源。
@@ -80,8 +80,11 @@ content_hash: sha256:491cb40f5ade0c07d40a08d97257bcdc8571412251cf6b85951b5ee088e
        fs.mkdirSync(sandboxDir, true);
      }
      const file = fs.openSync(sandboxFilePath, fs.OpenMode.CREATE | fs.OpenMode.WRITE_ONLY);
-     fs.writeSync(file.fd, rawFileData.buffer);
-     fs.closeSync(file);
+     try {
+       fs.writeSync(file.fd, rawFileData.buffer);
+     } finally {
+       fs.closeSync(file);
+     }
      hilog.info(DOMAIN_NUMBER, TAG, 'copy file to sandbox success.');
    } catch (error) {
      hilog.error(DOMAIN_NUMBER, TAG, `copy file to sandbox error: ${JSON.stringify(error)}`);

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wearengine_se
 title: 管理应用与Wear Engine服务的连接状态
 breadcrumb: 指南 > 系统 > 硬件 > Wear Engine Kit（穿戴服务） > 手机侧应用开发 > 应用开发 > 管理应用与Wear Engine服务的连接状态
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:59+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:b1ed82126575c9454d8d5a1ca95b0322a602e452d727ded4d559a30cd96acab1
+scraped_at: 2026-12-19T07:27:59+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:174a40172d02296ea578ac33ac8b28832e83b6fc2b0aca1256941d12ad70acac
 ---
 
 ## 监测应用与Wear Engine服务的连接状态
@@ -26,7 +26,7 @@ content_hash: sha256:b1ed82126575c9454d8d5a1ca95b0322a602e452d727ded4d559a30cd96
    };
    // ...
    ```
-3. 调用[wearEngine](../harmonyos-references/wearengine_api.md)中的[on](../harmonyos-references/wearengine_api.md#wearengineon)方法，订阅监听应用与Wear Engine服务的断联事件。
+3. 调用[wearEngine](../harmonyos-references/wearengine_api.md)中的[on](../harmonyos-references/wearengine_api.md#wearengineonservicedie)方法，订阅监听应用与Wear Engine服务的断联事件。
 
    ```typescript
    try {
@@ -39,7 +39,7 @@ content_hash: sha256:b1ed82126575c9454d8d5a1ca95b0322a602e452d727ded4d559a30cd96
      console.error(`Failed to subscribe the service destruction event. Code is ${err.code}, message is ${err.message}`);
    };
    ```
-4. 调用[wearEngine](../harmonyos-references/wearengine_api.md)中的[off](../harmonyos-references/wearengine_api.md#wearengineoff)方法，取消监听应用与Wear Engine服务的断联事件。需要传入订阅监听时的同一个回调函数对象。
+4. 调用[wearEngine](../harmonyos-references/wearengine_api.md)中的[off](../harmonyos-references/wearengine_api.md#wearengineoffservicedie)方法，取消监听应用与Wear Engine服务的断联事件。需要传入订阅监听时的同一个回调函数对象。
 
    ```typescript
    // ...

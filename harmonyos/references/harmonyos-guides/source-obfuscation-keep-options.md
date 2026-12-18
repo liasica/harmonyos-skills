@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfusc
 title: ArkGuard混淆保留选项
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard源码混淆工具 > ArkGuard混淆保留选项
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:56+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:0cfcb5d0c4dad4efa966788c58543b27acdcdc27d4c2472ce4ab1ca460271faa
+scraped_at: 2026-12-19T07:27:07+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6d1a21b293d6609457dc8c288c86d50b55b356797dc5eae6c0d535d99e879221
 ---
 
-从API version 10开始，开启混淆后代码中的方法、属性或路径将被混淆。但在运行时，通过混淆前的原始名称访问已被混淆的方法、属性或路径，可能会导致功能失效。因此需要根据不同的场景配置相应的保留选项。
+从API版本10开始，开启混淆后代码中的方法、属性或路径将被混淆。但在运行时，通过混淆前的原始名称访问已被混淆的方法、属性或路径，可能会导致功能失效。因此需要根据不同的场景配置相应的保留选项。
 
 排查场景和配置字段时，推荐使用[混淆助手配置保留选项](ide-build-obfuscation.md#section19439175917123)，快速识别需要配置的保留选项和白名单字段。
 
@@ -94,7 +94,7 @@ lastName
      exampleAge = 100;
    }
    ```
-3. 在ArkTS/TS/JS文件中使用so库的API（如示例中的addNum）时，需手动保留API名称。
+3. 在ArkTS/TS/JS文件中使用so库的API（如示例中的addNum()）时，需手动保留API名称。
 
    ```typescript
    // src/main/cpp/types/libentry/Index.d.ts
@@ -281,13 +281,13 @@ file
      const result = modules.foo();
    }
    ```
-3. 对于API version 19及之前版本，使用[Navigation跨包路由](arkts-navigation-cross-package.md)进行路由跳转时，传递给动态路由的路径应被保留。动态路由提供系统路由表和自定义路由表两种方式：
+3. 对于API版本19及之前，使用[Navigation跨包路由](arkts-navigation-cross-package.md)进行路由跳转时，传递给动态路由的路径应被保留。动态路由提供系统路由表和自定义路由表两种方式：
 
    若采用自定义路由表进行跳转，配置白名单的方式与第二种动态导入场景一致。
 
    若采用系统路由表进行跳转，则需将模块下resources/base/profile/route\_map.json文件中pageSourceFile字段对应的路径添加到白名单中。
 
-   对于API version 20及之后版本，不再需要手动配置白名单。
+   对于API版本20及之后，不再需要手动配置白名单。
 
    ```json
    {
@@ -303,9 +303,9 @@ file
      ]
    }
    ```
-4. 对于API version 19及之前版本，使用[应用启动框架AppStartup](app-startup.md)时，启动参数配置文件和启动任务文件的路径应保留。这些路径配置在本模块的resources/base/profile/startup\_config.json文件中，分别对应configEntry字段和startupTasks对象的srcEntry字段。
+4. 对于API版本19及之前，使用[应用启动框架AppStartup](app-startup.md)时，启动参数配置文件和启动任务文件的路径应保留。这些路径配置在本模块的resources/base/profile/startup\_config.json文件中，分别对应configEntry字段和startupTasks对象的srcEntry字段。
 
-   对于API version 20及之后版本，不再需要手动配置白名单。
+   对于API版本20及之后，不再需要手动配置白名单。
 
    startup\_config.json文件示例如下：
 
@@ -410,7 +410,7 @@ filepath仅支持相对路径，./和../为相对于混淆配置文件所在目�
 
 模块级oh\_modules和工程级oh\_modules在DevEco Studio中的目录结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/z24YorWwRAiW-LWiEjoUJg/zh-cn_image_0000002806144498.png?HW-CC-KV=V1&HW-CC-Date=20261215T145655Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F437428BAD0751E26A80C853E0F0ACB50DDF0A7C62556D7D30466869ACC85D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/OHEOpsdFT_iYSxuGdd4aAA/zh-cn_image_0000002810523032.png?HW-CC-KV=V1&HW-CC-Date=20261218T232707Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3726D7845CB85FF9627330D8FC542A5C621E29697A20D0CF670DD487D7563FD)
 
 **使用该选项时，需要注意以下事项：**
 

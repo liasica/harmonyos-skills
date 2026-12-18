@@ -3,18 +3,18 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/car-preparati
 title: 开发准备
 breadcrumb: 指南 > 系统 > 硬件 > Car Kit（车服务） > 开发准备
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:36+08:00
+scraped_at: 2026-12-19T07:27:56+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:51608ebe9a0c31169a2dfcaf63287d0077ef7315866bcc95f87ee0225ea13214
+content_hash: sha256:419c2a500c3f223b8dc247a7fe387309d93b3a9b9f947553e3b33ecde96ce9fc
 ---
 
 应用在使用Car Kit能力前，开发者需要完成的配置：配置编译模式、配置权限、配置能力。
 
 ## 配置编译模式
 
-在打包应用时，请在DevEco Studio中，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/hzNi9DQ4QhWk-7XZTDWr8A/zh-cn_image_0000002834385559.png?HW-CC-KV=V1&HW-CC-Date=20261215T145736Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BCC5442D3B7D25AA50330CD8A7B6932A679EA42A2F7C27076D44DFF66F64951)图标，将编译模式修改为“release”，然后点击右下角的“Apply”即可。
+在打包应用时，请在DevEco Studio中，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/ZTo0CL1ERX6wnoev9rVxxw/zh-cn_image_0000002810364346.png?HW-CC-KV=V1&HW-CC-Date=20261218T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F6FB096C500D79C69C627B8D74791CA2CF63FC308BD11D3747A99CD8DBD0369)图标，将编译模式修改为“release”，然后点击右下角的“Apply”即可。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/2yNK69mmTc-27PJeT-1Btw/zh-cn_image_0000002805985870.png?HW-CC-KV=V1&HW-CC-Date=20261215T145736Z&HW-CC-Expire=31536000000&HW-CC-Sign=C94C1D3B9D85390144B6A0F1C5523340FBFF978860D9FC36ED288678DD77AE1B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/KFqdTGTISOeyVsnfOkzd6A/zh-cn_image_0000002838524243.png?HW-CC-KV=V1&HW-CC-Date=20261218T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2F4C4F76BE07DBB52F65C926F0EA37A3B3A436C002E3C4A286908C75F1FB43B)
 
 ## 配置权限
 

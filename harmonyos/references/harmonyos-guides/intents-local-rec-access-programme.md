@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-local
 title: 接入方案
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 位置推荐方案 > 接入方案
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:28+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:ee1b15135cf60b308341d56a3c20b67091ecf92d2a67663a55dcf7ff61e8f9f9
+scraped_at: 2026-12-19T07:29:00+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:48a316bbf925ffb6555b5bde854fc9b7f0792122a9d327d08d349f3257c3c22e
 ---
 
 ## 方案概述
 
 位置感知推荐能力支持开发者云侧共享位置信息与关联推荐的内容，结合实时位置、设备状态与习惯标签完成系统智慧决策，在小艺建议智慧推荐更符合用户诉求的内容信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/fVYEs3ZFQ5GXt4k1LwTKnw/zh-cn_image_0000002834386541.png?HW-CC-KV=V1&HW-CC-Date=20261215T145828Z&HW-CC-Expire=31536000000&HW-CC-Sign=69DD9138C7F779B96E39CB8F910CA50E3CA6A8998FCAA0927520F17531ECC8FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/-REuRFaGRSe00S6_rr6rVQ/zh-cn_image_0000002810365318.png?HW-CC-KV=V1&HW-CC-Date=20261218T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B903DF15FA82F6C2118D2D44D29D952AFA32327EA5F81A063F44DBED233D78B)
 
 ## 开通近场服务权限
 
@@ -20,7 +20,7 @@ content_hash: sha256:ee1b15135cf60b308341d56a3c20b67091ecf92d2a67663a55dcf7ff61e
 
 ## 意图声明
 
-以“搜索旅游攻略”特性为例，开发者首先要注册“查看旅游攻略”（ViewTravelGuides），其他意图见[各垂域意图Schema](../service/intents-schema-0000001901962713.md)。
+以“搜索旅游攻略”特性为例，开发者首先要注册“查看旅游攻略”（ViewTravelGuides），其他意图见[各垂域意图Schema](../doccenter-celia/intents-schema-0000002762846649.md)。
 
 开发者需要编辑对应的意图配置insight\_intent.json文件实现意图声明。insight\_intent.json文件需要放置在任意一个module下面的指定目录：src/main/resources/base/profile/insight\_intent.json，并且整个工程中只能存在一个insight\_intent.json文件。
 
@@ -36,8 +36,7 @@ content_hash: sha256:ee1b15135cf60b308341d56a3c20b67091ecf92d2a67663a55dcf7ff61e
       "intentName": "ViewTravelGuides",
       // 意图所属的垂域
       "domain": "TravelDomain",
-      // 意图版本号
-      // 插件引用意图时会校验该版本号，只有和插件定义的版本号一致才能正常调用
+      // 意图版本号，起始值为1.0.1，用来标识不同版本的意图声明
       "intentVersion": "1.0.1",
       // 意图调用逻辑入口
       "srcEntry": "./ets/entryability/InsightIntentExecutorImpl.ets",
@@ -93,7 +92,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
         break;
     }
     const data: insightIntent.ExecuteResult = {
-      code: -1,
+      code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
       result: {
         message: 'unknown intent'
       }
@@ -115,7 +114,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
           const entityId: string = (typeof param.entityId === 'string') ? param.entityId : '';
           console.info(`Intent param, entityId: ${entityId}`);
           const data: insightIntent.ExecuteResult = {
-            code: 0,
+            code: 0, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
             result: {
               message: 'Intent execute succeed'
             }
@@ -125,7 +124,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
         .catch((err: BusinessError) => {
           console.error(`Intent execute failed, Code: ${err?.code}, message: ${err?.message}`);
           const data: insightIntent.ExecuteResult = {
-            code: -1,
+            code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
             result: {
               message: 'Intent execute failed'
             }

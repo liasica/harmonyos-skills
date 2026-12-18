@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-skill-cl
 title: 通知消息自分类权益推荐Skill
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > （可选）接入Skill > 通知消息自分类权益推荐Skill
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:19+08:00
+scraped_at: 2026-12-19T07:28:49+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:3e4981680cc3ef64b791a0cc9a3ada8c93dc7d9d81794cf4b72af36266905604
+content_hash: sha256:c28118e2c1b121f84f64bae75d2b4e265eaa80ce58cc47465a0823a1ccc0bd99
 ---
 
 ## 概述
@@ -39,4 +39,4 @@ content_hash: sha256:3e4981680cc3ef64b791a0cc9a3ada8c93dc7d9d81794cf4b72af362669
 3. **获取推荐结果**：Skill分析后返回推荐类别和申请材料清单。
 4. **准备材料并申请通知消息自分类权益**：根据推荐结果准备相应材料，在[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站提交申请，详情见[申请步骤](push-apply-right.md#申请步骤)。下图为金融应用的示例，描述场景然后通过Skill名称触发调用，AI返回相应推荐结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/bs0sqZN2Ri2V3mOp73phXg/zh-cn_image_0000002834466351.png?HW-CC-KV=V1&HW-CC-Date=20261215T145819Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC648188AFABB4F1F9E5AFB77FC81ACE492DC68BED1F9C308D135FD3F00DBE46)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/TlrFB3RiRR-AzgNDMOl83g/zh-cn_image_0000002810525132.png?HW-CC-KV=V1&HW-CC-Date=20261218T232849Z&HW-CC-Expire=31536000000&HW-CC-Sign=27E08A67AE6704DBD80A3A1C4737A0A8F3B2C9D7DD9B57E96FDAAC5EB7756855)

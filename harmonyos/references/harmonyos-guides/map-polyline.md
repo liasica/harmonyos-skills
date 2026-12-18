@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-polyline
 title: 折线
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 在地图上绘制 > 折线
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:15+08:00
+scraped_at: 2026-12-19T07:28:43+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:5758c182dbe53a6e703acbbf374f1410f0211f5ce96424595fa13d1f342a231b
+content_hash: sha256:867b4ac21c6da6be39480288da5cc0ab14495a980d58ef6ff047698f4da4fc9f
 ---
 
 ## 场景介绍
@@ -16,7 +16,7 @@ content_hash: sha256:5758c182dbe53a6e703acbbf374f1410f0211f5ce96424595fa13d1f342
 
 5.0.3(15)开始，支持折线绘制纹理功能；26.0.0开始，支持折线添加文字。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/s-rZ2HzbTzqk1MLoHfRxjw/zh-cn_image_0000002834386235.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE85E9FEB6BA96D8686B684DF238F5556E248932FB71A0F785087E872FDF115B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/ttFNoODoTvm7EKFpVLf_qw/zh-cn_image_0000002810365016.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=39B5E5963A965113074433F9CCE499C88472E65AC5C99B7A198F418151E29577 "单击放大")
 
 ## 接口说明
 
@@ -107,7 +107,7 @@ content_hash: sha256:5758c182dbe53a6e703acbbf374f1410f0211f5ce96424595fa13d1f342
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/rXJNYPg1R_G2khfRTREpBg/zh-cn_image_0000002805986548.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBCA10EDAA4D8C5A46DCA2891CB813031570394770138774E606A0AEC6B09C74 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/UpNt6sHgTWG7Y7AoZ_XUtg/zh-cn_image_0000002838524915.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3DF0A892787D1C098F48980216DD1EBE1B28C05C8DC4B004F5A93B4BBC7F625 "单击放大")
 
 ### 设置折线分段颜色
 
@@ -141,7 +141,7 @@ let colors = [0xffffff00, 0xff000000];
 this.mapPolyline.setColors(colors);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/LXA1ibnFSWSxlXT008xUpw/zh-cn_image_0000002834466231.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B0C615C6B6B24232D849004B0F30E53A5C28071054B70061B1558A31102D91B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/m2rhuacjQtWfqSedUV1Pmg/zh-cn_image_0000002810525012.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=7270845E25675DADF3404C73DBB13F1EF47EE726BEEA04CF4F10B7F31CEEA8F7 "单击放大")
 
 ### 设置折线可渐变
 
@@ -174,7 +174,7 @@ let polylineOption: mapCommon.MapPolylineOptions = {
 this.mapPolyline.setGradient(true);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/Si3IHOKGTTuUi7-KaOftMg/zh-cn_image_0000002806146478.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=837338C586F0F901E7C42049D043EB5B7F24F1ACBC3AAF59BA01115FDAEF2034 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ksfmSr6zS2GJmc-XSlWNlA/zh-cn_image_0000002838484945.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=7325AFA65555931C5D96A62AEC685312325AA72A118374965E5179C614C8777B "单击放大")
 
 ### 绘制纹理
 
@@ -203,7 +203,7 @@ let polylineOption: mapCommon.MapPolylineOptions = {
 await this.mapPolyline.setCustomTexture('icon/naviline_arrow.png');
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/38Gy_egvTL-9qlvPq_D_hQ/zh-cn_image_0000002834386237.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=111551EC1D571A474E279A6C4419C98D44503FE45576A556C991095C7121AF2F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/oS7eB5ysTnSzEFxpzEo9DA/zh-cn_image_0000002810365018.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=E98D8CCB8BF32D3645149E06E1B7135F07DFFB761CCE502260BB50DC0C86BF35 "单击放大")
 
 ### 折线设置分段纹理
 
@@ -240,7 +240,7 @@ let polylineOption: mapCommon.MapPolylineOptions = {
 let mapPolyline = await this.mapController.addPolyline(polylineOption);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/qLl6n_CrRF6cVvA4yiEJFQ/zh-cn_image_0000002805986550.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5CCE73977EDC54496CEE0B3D26FF52FD4544A75DE2F420543AC4B25B9FA3ACC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/M8-AfIi8TDWV0GXy8OX_Qw/zh-cn_image_0000002838524917.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=96303F1BB0432B1ED7749734F0E5E6C34D30D134AD50604707901B3B9AF5A036 "单击放大")
 
 ### 折线添加文字
 
@@ -264,4 +264,4 @@ this.mapPolyline.addLineText(textLine);
 this.mapPolyline.removeLineText();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ktrG_wIhQHaj2yh2pYkCGg/zh-cn_image_0000002834466233.png?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=08DE4A4E0C7A8FA2DD01E177A477A01402C0C1919520DF0BDE7D2290DE899FFB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/uECNkawZRdet1DXBm3h4TQ/zh-cn_image_0000002810525014.png?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=30B5B2E1D63770B258C55D507B1CB984B86B251FBC09D46A0E2AD5D20DD9F4B2 "单击放大")

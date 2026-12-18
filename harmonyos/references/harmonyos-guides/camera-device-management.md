@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-device
 title: 相机管理(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用必选能力(ArkTS) > 相机管理(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:56+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:2ff35b3d11de998716b359a54ee15f15af74c9056ad668bdea67da7d455c2005
+scraped_at: 2026-12-19T07:28:12+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:b124a440c217e243050a8b2653b294ffc64f435d57f768ef2adfdcce9628c53f
 ---
 
 在开发一个相机应用前，需要先通过调用相机接口来创建一个相机管理实例。
@@ -97,7 +97,7 @@ content_hash: sha256:2ff35b3d11de998716b359a54ee15f15af74c9056ad668bdea67da7d455
          console.info(`cameraId : ${cameraArray[index].cameraId}`);  // 获取相机ID。
          console.info(`cameraPosition : ${cameraArray[index].cameraPosition}`);  // 获取相机位置。
          console.info(`cameraType : ${cameraArray[index].cameraType}`);  // 获取相机类型。
-         console.info(`isLogicalCamera : ${cameraArray[index].isLogicalCamera}`);  // 获取相机连接类型。
+         console.info(`isLogicalCamera : ${cameraArray[index].isLogicalCamera}`);  // 是否是逻辑相机。
        }
        // 过滤掉逻辑相机，只保留物理相机。
        cameraArray = cameraArray.filter((item: camera.CameraDevice) => !item.isLogicalCamera);

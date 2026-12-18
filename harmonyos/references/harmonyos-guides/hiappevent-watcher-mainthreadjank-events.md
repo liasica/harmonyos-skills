@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 主线程超时事件介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 主线程超时事件 > 主线程超时事件介绍
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:47+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:bc14f8ebb6b817858853e50782d24a685aba4023a8ef092bb637b83f6e8e6397
+scraped_at: 2026-12-19T07:28:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c4e5efce172a454a35645a04b8df1431e329ed2de41d261cd43289b2a9652049
 ---
 
 ## 简介
@@ -71,7 +71,7 @@ log\_type=1时，所有参数均需设置。
    3. 开发者要结合需求场景，进行合理的设置。
 2. 参数设置示例
 
-   导入头文件。
+   编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，导入依赖模块。示例代码如下：
 
    ```typescript
    import { BusinessError } from '@kit.BasicServicesKit';
@@ -327,7 +327,7 @@ MAIN\_THREAD\_JANK\_PARAM\_AUTO\_STOP\_SAMPLING为"true"或"false"，转换为�
 | MAIN\_THREAD\_JANK\_PARAM\_LOG\_TYPE | const char\* | 否 | 采集日志的类型。  值为"0"：默认值，主线程连续两次超时150ms~450ms，采集调用栈；主线程超时450ms，采集trace。  值为"1"：仅采集调用栈。  值为"2"：仅采集trace。 |
 | MAIN\_THREAD\_JANK\_PARAM\_SAMPLE\_INTERVAL | const char\* | 否 | 主线程超时检测间隔和采样间隔。  单位为ms，默认值：150，取值范围为[50, 500]。  系统根据开发者设置的MAIN\_THREAD\_JANK\_PARAM\_SAMPLE\_INTERVAL的值进行超时检测判断，并使用该值作为周期性任务检测的间隔。 |
 | MAIN\_THREAD\_JANK\_PARAM\_IGNORE\_STARTUP\_TIME | const char\* | 否 | 忽略启动时间内的主线程超时检测。  单位为s，最小值：3，默认值：10。  线程启动一定时间内，不进行超时检测。一些进程启动时间较长，此时抓全的超时采样栈，分析意义不大。因此，在开发者定义启动时间间隔内，不进行超时检测。 |
-| MAIN\_THREAD\_JANK\_PARAM\_SAMPLE\_COUNT | const char\* | 否 | 主线程超时采样次数。系统检测到当前主线程执行任务时长达到可采样阈值时，系统检测到当前主线程执行任务超过采样限制后，开始周期性采集堆栈，每个间隔采集一次堆栈，共采集MAIN\_THREAD\_JANK\_PARAM\_SAMPLE\_COUNT次。  默认值：10次。  最小值：1次，最大值需要结合自定义的MAIN\_THREAD\_JANK\_PARAM\_SAMPLE\_INTERVAL进行动态计算，计算公式：MAIN\_THREAD\_JANK\_PARAM\_SAMPLE\_COUNT <= (2500 / MAIN\_THREAD\_JANK\_PARAM\_SAMPLE\_INTERVAL - 4)。 |
+| MAIN\_THREAD\_JANK\_PARAM\_SAMPLE\_COUNT | const char\* | 否 | 主线程超时采样次数。系统检测到当前主线程执行任务时长达到可采样阈值时，开始周期性采集堆栈，每个间隔采集一次堆栈，共采集MAIN\_THREAD\_JANK\_PARAM\_SAMPLE\_COUNT次。  默认值：10次。  最小值：1次，最大值需要结合自定义的MAIN\_THREAD\_JANK\_PARAM\_SAMPLE\_INTERVAL进行动态计算，计算公式：MAIN\_THREAD\_JANK\_PARAM\_SAMPLE\_COUNT <= (2500 / MAIN\_THREAD\_JANK\_PARAM\_SAMPLE\_INTERVAL - 4)。 |
 | MAIN\_THREAD\_JANK\_PARAM\_REPORT\_TIMES\_PER\_APP | const char\* | 否 | 同一个应用的PID一个生命周期内，主线程超时采样上报次数。一个生命周期内只能设置一次。  默认值：1次，单位：次。  开发者选项打开，每小时范围：[1, 3]。  开发者选项关闭，每天上报次数范围：[1, 3]。 |
 | MAIN\_THREAD\_JANK\_PARAM\_AUTO\_STOP\_SAMPLING | const char\* | 否 | 主线程超时结束时，是否自动停止采样主线程堆栈。  true: 超时结束或达到设置的采样次数，停止采样。  false：达到设置的采样次数时停止采样。  默认值：false。 |
 

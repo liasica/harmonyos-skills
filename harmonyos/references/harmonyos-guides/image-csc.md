@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-csc
 title: 图片色彩空间转换
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(C/C++) > 图片编辑和处理 > 使用ImageProcessing处理图片 > 图片色彩空间转换
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:52+08:00
+scraped_at: 2026-12-19T07:28:16+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:f30ccc76edc3765f06d157e94cb3aa2e9c476d18fd1e02c22dd307df1c4f3be9
+content_hash: sha256:d98c02225c5fbb31195386ea0474048cce14b6b50933287f9f690a13be3c24a3
 ---
 
 调用者可以调用本模块提供的[C API接口](../harmonyos-references/capi-imageprocessing.md)，实现HDR2SDR、SDR2HDR、SDR2SDR的图片色彩空间转换。
 
 该能力常用于图片编辑中，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/NtwfRNE4RkeZQAKcdDlfLg/zh-cn_image_0000002834465727.png?HW-CC-KV=V1&HW-CC-Date=20261215T145752Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A6BE6F91150606A5CF577D057143FCACECA3DC7422976B03B7514CD2F8DE06A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/RUW9dgnITlOkrfNVX0TdWg/zh-cn_image_0000002810524514.png?HW-CC-KV=V1&HW-CC-Date=20261218T232815Z&HW-CC-Expire=31536000000&HW-CC-Sign=0050DE04984830AAD7C869210CBD9618E06B1A2942DE3E3D6FC2369D90847231)
 
 ## 规格说明
 

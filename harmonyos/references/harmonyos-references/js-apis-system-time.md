@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.systemTime (系统时间、时区)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 已停止维护的接口 > @ohos.systemTime (系统时间、时区)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:23+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:25af78acf0d4450f8c3dc6136e96bfdf760ad11cecfceb3964b8e4eac6820a12
+scraped_at: 2026-12-19T07:32:54+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:7a8d9b6ac12f3424216c0f8d385d2d5d948742f667b48c2f4651df824cda70a2
 ---
 
 本模块主要由系统时间和系统时区功能组成。开发者可以设置、获取系统时间及系统时区。
@@ -128,7 +128,7 @@ getCurrentTime(isNano?: boolean): Promise<number>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| isNano | boolean | 否 | 返回结果是否为纳秒数，默认值为false。  默认值为false。  - true：表示返回结果为纳秒数（ns）。  - false：表示返回结果为毫秒数（ms）。 |
+| isNano | boolean | 否 | 返回结果是否为纳秒数，默认值为false。  - true：表示返回结果为纳秒数（ns）。  - false：表示返回结果为毫秒数（ms）。 |
 
 **返回值：**
 
@@ -408,7 +408,7 @@ getRealTime(isNano?: boolean): Promise<number>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| isNano | boolean | 否 | 返回结果是否为纳秒数，默认值为false。  默认值为false。  - true：表示返回结果为纳秒数（ns）。  - false：表示返回结果为毫秒数（ms）。 |
+| isNano | boolean | 否 | 返回结果是否为纳秒数，默认值为false。  - true：表示返回结果为纳秒数（ns）。  - false：表示返回结果为毫秒数（ms）。 |
 
 **返回值：**
 

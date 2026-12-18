@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-kit-
 title: FAST
 breadcrumb: API参考 > 系统 > 基础功能 > FAST Kit（算法加速服务） > C API > 模块 > FAST
 category: harmonyos-references
-scraped_at: 2026-12-15T23:02:00+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:139c871e80107c37bb2728c781f8731d0e7dd1354d7adde68aa2da402bc2386d
+scraped_at: 2026-12-19T07:32:59+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:ab6c4c5fad9f4963539d24b8ff8e94efe856ee705f29a8775865264e5ecb5646
 ---
 
 ## 概述
@@ -297,7 +297,7 @@ typedef struct FAST_Poly FAST_Poly
 
 **描述**
 
-定义稀疏格式多项式的数据结构。多项式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/4tdY9ELJTB-ocPXfHVpO4Q/zh-cn_image_0000002805988228.png?HW-CC-KV=V1&HW-CC-Date=20261215T150158Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE2873C2B9F5CEEFEF81E28FA5816F38C8648BB7D9C98D2BD32ECBE5C6508CAB)由系数数组coeff和指数数组pow共同描述，且需按指数升序排列。
+定义稀疏格式多项式的数据结构。多项式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/TRUiOyTcTbqsOECCLmKIMA/zh-cn_image_0000002838526589.png?HW-CC-KV=V1&HW-CC-Date=20261218T233257Z&HW-CC-Expire=31536000000&HW-CC-Sign=B54E21A3D8D908A4FE7B6141EA7DA7262C94F8DC132C2F2E064B4C47E187F119)由系数数组coeff和指数数组pow共同描述，且需按指数升序排列。
 
 **起始版本：** 26.0.0
 
@@ -755,7 +755,7 @@ const uint32_t FAST_MAX_FFT_LOG2N = 16;
 
 **描述**
 
-FFT支持的最大点数N对应的以2为底的对数值。即FAST\_MAX\_FFT\_LOG2N=![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ojE_f0auQtehAVyQ3oBZpQ/zh-cn_image_0000002834467923.png?HW-CC-KV=V1&HW-CC-Date=20261215T150158Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2AA9CDE6BC6E4AC2B0E76288DA7F43E34C8BD1E6A3B257C9B9EB2848E5B3F6E)，其中N为FFT支持的最大点数，例如该值为16时，最大点数为65536。
+FFT支持的最大点数N对应的以2为底的对数值。即FAST\_MAX\_FFT\_LOG2N=![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/7OOij4nxSe6o8bHjfOJ84w/zh-cn_image_0000002810526686.png?HW-CC-KV=V1&HW-CC-Date=20261218T233257Z&HW-CC-Expire=31536000000&HW-CC-Sign=36FEE311F300104E1E1ADB3C18EED571A2283B2254403E59DAE6D9ABB2EBA8A7)，其中N为FFT支持的最大点数，例如该值为16时，最大点数为65536。
 
 **起始版本**：26.0.0
 
@@ -1139,7 +1139,7 @@ FAST_EXPORT FAST_ErrorCode HMS_FAST_SegmentMap_Create (FAST_SegmentMapHandle * h
 | handle | 指向线段表句柄[FAST\_SegmentMapHandle](fast-kit-fast.md#fast_segmentmaphandle)的指针。 |
 | size | 底层数组的大小（元素数量）。 |
 | array | 可选；用于初始化线段表的底层数组。如果为NULL，则线段表中的元素均初始化为0，否则数组大小必须与参数size保持一致。 |
-| config | 线段表的不透明配置[FAST\_SegmentMapConfig](fast-kit-fast.md#fast_segmentmapconfig)，若该参数为NULL或未配置，默认查询类型为[FAST\_SEGMENTMAP\_QUERY\_TYPE\_SUM](fast-kit-fast.md#fast_segmentmapquerytype-1)、更新类型为[FAST\_SEGMENTMAP\_UPDATE\_TYPE\_SET](fast-kit-fast.md#fast_segmentmapupdatetype-1)。 |
+| config | 线段表的不透明配置[FAST\_SegmentMapConfig](fast-kit-fast.md#fast_segmentmapconfig)，若该参数为未配置，默认查询类型为[FAST\_SEGMENTMAP\_QUERY\_TYPE\_SUM](fast-kit-fast.md#fast_segmentmapquerytype-1)、更新类型为[FAST\_SEGMENTMAP\_UPDATE\_TYPE\_SET](fast-kit-fast.md#fast_segmentmapupdatetype-1)。 |
 
 **返回：**
 
@@ -3820,7 +3820,7 @@ FAST_ErrorCode HMS_FAST_ConcurrentHashmap_Erase(
 
 **描述**
 
-在并发哈希表中删除给定的键及其对应的值，并将其值保存在originalKey和originalValue中以便于开发者进行内存管理；实际使用时也可根据需求将originalKey或originalValue设为NULL，此时则不会将键或值的地址返回。
+在并发哈希表中删除给定的键及其对应的值，并将其值保存在originKey和originValue中以便于开发者进行内存管理；实际使用时也可根据需求将originKey或originValue设为NULL，此时则不会将键或值的地址返回。
 
 **起始版本：** 6.1.1(24)
 

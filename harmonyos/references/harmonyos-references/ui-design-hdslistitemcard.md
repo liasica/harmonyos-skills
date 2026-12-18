@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design
 title: HdsListItemCard (列表卡片)
 breadcrumb: API参考 > 应用框架 > UI Design Kit（UI设计套件） > ArkTS组件 > HdsListItemCard (列表卡片)
 category: harmonyos-references
-scraped_at: 2026-12-15T23:01:12+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:8ee7932f90a82cb50ec9da28fad21a567ebeead5c3d73d8185445e41adb99d6d
+scraped_at: 2026-12-19T07:32:05+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:602f9648d0a2a340020817bdc36bfabc2318300389b397327b10d6f30ba206ec
 ---
 
 本模块提供一个HdsListItemCard组件，提升视觉体验，统一组件风格样式，应用使用HdsListItemCard组件实现多设备上的系统列表样式。
@@ -974,7 +974,7 @@ SuffixArrowIconText继承自父类[SuffixItem](ui-design-hdslistitemcard.md#suff
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| options | [SuffixArrowIconTextOptions](ui-design-hdslistitemcard.md#suffixarrowicontextoptions) | 否 | 是 | C区（列表右侧）Text、Arrow和Icon组合元素的配置项。 |
+| options | [SuffixArrowIconTextOptions](ui-design-hdslistitemcard.md#suffixarrowicontextoptions) | 否 | 是 | C区（列表右侧）Arrow、Text和Arrow组合元素的配置项。 |
 
 ### constructor
 
@@ -1729,4 +1729,4 @@ struct HdsListItemCardExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/LScXyxm5QfqWXZo6mZ1wSw/zh-cn_image_0000002806148150.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T150110Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFFA910EDA33912D314E9F82C6200EE7D7FBA559E728A307AA7BFD9F7E76B75A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/GmhZXwtURneHJp3o7S91WQ/zh-cn_image_0000002838486603.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233204Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6D2B88A7903F7D38673377E495930609EF30886B0A9C0191A73CCE18F836B33)

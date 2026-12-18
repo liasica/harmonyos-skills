@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/performance-a
 title: Performance Analysis Kit术语
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > Performance Analysis Kit术语
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:42+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:1e3b41c226ee10024d8633f43624a0408eaee70b5968dac825a93f4d6fc690bf
+scraped_at: 2026-12-19T07:28:03+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:377eae069f3833a3b435778cddbdf4d0d7c508064800c234dbb25d3272d79eca
 ---
 
 ## 通用
@@ -81,7 +81,7 @@ UBSan（Undefined Behavior Sanitizer）可以检测代码中出现的未定义�
 
 ## 性能
 
-### 丢帧
+### Frame Drop；丢帧
 
 丢帧指在视频播放、游戏渲染或图像采集过程中，因系统性能不足、硬件限制或软件问题导致帧率低于预期，造成画面卡顿或数据丢失的现象。技术角度上讲丢帧是指单帧绘制时长超过1000ms/刷新率，导致设备不能按照刷新率绘帧的现象。丢帧与单帧绘制时长的关系主要体现在：单帧绘制时长超过显示设备的刷新周期（如16.7ms/帧）会导致丢帧。
 

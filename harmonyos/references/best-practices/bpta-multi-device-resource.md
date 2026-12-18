@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 多设备资源文件
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备资源文件
 category: best-practices
-scraped_at: 2026-12-16T17:15:18+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:98f3c379e7365b42719a232768ee6c1f8d59b54edeafed6be2e62a93e1e70f2c
+scraped_at: 2026-12-19T07:35:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:76218c8ee96fc2760f9ae28c4ee59045cae9436a929a21ad4f6e09146acf1e83
 ---
 
 在页面开发过程中，经常需要用到颜色、字体、间距、图片等资源，在不同的设备或配置中，这些资源的值可能不同。有两种方式处理：
@@ -21,15 +21,15 @@ content_hash: sha256:98f3c379e7365b42719a232768ee6c1f8d59b54edeafed6be2e62a93e1e
 
 ```screen
 └──entry/src/main/resources                                  // 资源区
-   ├──base                                                   // 默认存在的目录                                
-   │  ├──element        
+   ├──base                                                   // 默认存在的目录
+   │  ├──element
    │  │  ├──color.json                                       // 颜色资源
    │  │  ├──float.json                                       // 数字资源
    │  │  └──string.json                                      // 字符串资源
    │  ├──media                                               // 媒体资源
    │  └──profile                                             // 路由资源
-   ├──en_US                                                  // 限定词目录示例，需要开发者自行创建 
-   ├──zh_CN                                                  // 限定词目录示例，需要开发者自行创建 
+   ├──en_US                                                  // 限定词目录示例，需要开发者自行创建
+   ├──zh_CN                                                  // 限定词目录示例，需要开发者自行创建
    └──rawfile                                                // 原始文件目录
 ```
 
@@ -50,7 +50,7 @@ base目录与限定词目录下面可以创建资源组目录，用于存放特�
 
 在element目录的各个资源文件中，以“name-value”的形式定义资源，如下所示。而在media目录中，直接以文件名作为name，故开发者将文件放入media目录即可，无需再额外定义name。
 
-```screen
+```json
 {
     "color": [
         {
@@ -67,7 +67,7 @@ base目录与限定词目录下面可以创建资源组目录，用于存放特�
 
 ### 访问应用资源
 
-在工程中，通过 "$r('app.type.name')" 的形式引用应用资源。app代表是应用模块内resources目录中定义的资源；type 代表资源类型（或资源的存放位置），可以取 color、float、string、plural和media，name代表资源命名，由开发者添加资源时确定。
+在工程中，通过"$r('app.type.name')"的形式引用应用资源。app代表是应用模块内resources目录中定义的资源；type 代表资源类型（或资源的存放位置），可以取color、float、string、plural和media，name代表资源命名，由开发者添加资源时确定。
 
 **说明** 
 
@@ -84,9 +84,9 @@ base目录与限定词目录下面可以创建资源组目录，用于存放特�
 | my\_float | float | 60vp | 80vp |
 | my\_image | media | my\_image.png（太阳图标） | my\_image.png（月亮图标） |
 
-在代码中通过 "$r('app.type.name')" 的形式使用应用资源，并分别在默认设备和平板上查看代码的运行效果，可以发现同一资源在不同设备上的取值不同。
+在代码中通过"$r('app.type.name')"的形式使用应用资源，并分别在默认设备和平板上查看代码的运行效果，可以发现同一资源在不同设备上的取值不同。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/J1TW9nmRQtm2TcrYFo3csA/zh-cn_image_0000002806948062.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A03B4C1ED10F0256A735E521B2604DA1544D4C83138649C0BC5947E0004033D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/iPNMXqQESwyq_jjdb0tWlw/zh-cn_image_0000002838651599.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=65E3FDCA03D8822226480A6BA6BADFD09220FF0B217FC2F5319E312409F6601E)
 
 ```typescript
 @Entry

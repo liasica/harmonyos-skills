@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-ndk-avm
 title: 使用AVMetadataExtractor获取元数据(C/C++)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(C/C++) > 媒体信息查询 > 使用AVMetadataExtractor获取元数据(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:08+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:7656c38fd556c98b3bd6ae81eca6f8d56afa4b323421a7f6d8bd1882f7a09a42
+scraped_at: 2026-12-19T07:28:18+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:53d1ac28222fdccfc7ce3957f67a3ec1a87a41f947f18084908308f9fc5f228c
 ---
 
 使用AVMetadataExtractor可以实现从原始媒体资源中获取元数据，本开发指导将以获取一个媒体资源的元数据作为示例，向开发者讲解AVMetadataExtractor元数据相关功能。
@@ -32,7 +32,7 @@ target_link_libraries(entry PUBLIC libavmetadata_extractor.so libace_napi.z.so )
 target_link_libraries(entry PUBLIC libnative_media_core.so)
 ```
 
-使用[OH\_PixelmapNative\_ConvertPixelmapNativeToNapi()](../harmonyos-references/capi-pixelmap-native-h.md#oh_pixelmapnative_convertpixelmapnativetonapi)接口将nativePixelMap对象转换为PixelMapnapi对象、[OH\_PixelmapNative\_Release()](../harmonyos-references/capi-pixelmap-native-h.md#oh_pixelmapnative_release)接口释放OH\_PixelmapNative对象资源，需引入如下头文件。
+使用[OH\_PixelmapNative\_ConvertPixelmapNativeToNapi()](../harmonyos-references/capi-pixelmap-native-h.md#oh_pixelmapnative_convertpixelmapnativetonapi)接口将OH\_PixelmapNative对象转换为PixelMapnapi对象、[OH\_PixelmapNative\_Release()](../harmonyos-references/capi-pixelmap-native-h.md#oh_pixelmapnative_release)接口释放OH\_PixelmapNative对象资源，需引入如下头文件。
 
 ```
 #include <multimedia/image_framework/image/pixelmap_native.h>
@@ -97,7 +97,7 @@ target_link_libraries(entry PUBLIC libhilog_ndk.z.so)
    // 获取元数据。
    avErrCode = OH_AVMetadataExtractor_FetchMetadata(mainExtractor, avMetadata);
    ```
-4. 对于视频资源：可以通过OH\_AVMetadataExtractor\_FetchMetadata设置的OH\_AVFormat对象，根据每种元信息的类型，通过OH\_AVFormat\_GetIntValue、GetStringValueFromAVFormat等函数获取宽、高等数据。
+4. 对于视频资源：可以通过OH\_AVMetadataExtractor\_FetchMetadata设置的OH\_AVFormat对象，根据每种元信息的类型，通过OH\_AVFormat\_GetIntValue等函数获取宽、高等数据。
 
    ```
    // 从OH_AVFormat对象中解析出int32_t类型的视频资源宽高信息。

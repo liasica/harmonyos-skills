@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/huks-external
 title: 密钥管理扩展介绍
 breadcrumb: 指南 > 系统 > 安全 > Universal Keystore Kit（密钥管理服务） > 密钥管理扩展 > 密钥管理扩展介绍
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:28+08:00
+scraped_at: 2026-12-19T07:27:46+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:200fccab18be57798731b880d166ea8a84e1a21a18df78b8d71fb23c1dc0fc45
+content_hash: sha256:2572171bb6a8ab11b5df145119e80a8527138ac531666207cb5b631f8aaec72d
 ---
 
 应用在数字签名、证书认证等场景中需要使用外部密钥管理设备（如UKey）。不同厂商的外部密钥管理设备接口和实现差异较大，应用直接对接需要适配多种协议，开发成本高且难以维护。
@@ -21,7 +21,7 @@ HUKS框架保持设备无关，既支持UKey物理设备，也支持软件形态
 
 ## 整体框架
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/zNFmODwNQkiKlpCdIa3xnw/zh-cn_image_0000002805985794.png?HW-CC-KV=V1&HW-CC-Date=20261215T145728Z&HW-CC-Expire=31536000000&HW-CC-Sign=19AC84E9E59E9D02DD74F6279D15542A7B157435A767C61F47C2E7D273A7310B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Fg0OGBbeQo-Lk5Hidv02Lw/zh-cn_image_0000002838524167.png?HW-CC-KV=V1&HW-CC-Date=20261218T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=53A87203F4C88F0A27E68B9FAE07C567BCDA4FB90ED9C5FDB5DE8BD64D8ADE38)
 
 密钥管理扩展采用分层架构，自上而下划分为生态伙伴层、应用层、系统服务层与密钥管理扩展应用层，各层之间通过IPC协同。
 

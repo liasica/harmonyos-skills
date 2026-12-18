@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-video-back
 title: 基于长时任务与实况窗的视频后台导出方案
 breadcrumb: 最佳实践 > 场景创新 > 生产力 > 编创 > 基于长时任务与实况窗的视频后台导出方案
 category: best-practices
-scraped_at: 2026-12-16T17:15:15+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:f7e13ffaadff287eee5140448bca248fa14c2f1a6f09f2dbab70cd222be346a5
+scraped_at: 2026-12-19T07:35:23+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c38be71a77aa0caa590488eb5649f75bd9bd74325dbf48cd6d4790b15824a42c
 ---
 
 ## 概述
 
-视频编辑类的应用在完成视频编辑导出视频时，如果应用切换到后台，或者锁屏、熄屏后，系统将冻结应用进程，导致视频导出暂停，影响用户体验和导出效率。为解决这一问题，系统提供了[长时任务](../harmonyos-guides/continuous-task.md)机制和[Live View Kit（实况窗服务）](../harmonyos-guides/live-view-kit-guide.md)，使应用能够在后台持续执行视频导出，并通过实况窗向用户实时展示进度。本文旨在介绍如何基于系统能力实现完整的后台视频导出方案，通过使用长时任务和实况窗功能来实现视频的后台导出，当视频导出开始后，应用在切屏、锁屏、灭屏情况下依然可以在后台持续导出视频。
+视频编辑类的应用在完成视频编辑导出视频时，如果应用切换到后台，或者锁屏、熄屏后，系统将冻结应用进程，导致视频导出暂停，影响用户体验和导出效率。为解决这一问题，系统提供了[长时任务(ArkTS)](../harmonyos-guides/continuous-task.md)和[Live View Kit（实况窗服务）](../harmonyos-guides/live-view-kit-guide.md)，使应用能够在后台持续执行视频导出，并通过实况窗向用户实时展示进度。本文旨在介绍如何基于系统能力实现完整的后台视频导出方案，通过使用长时任务和实况窗功能来实现视频的后台导出，当视频导出开始后，应用在切屏、锁屏、灭屏情况下依然可以在后台持续导出视频。
 
 **说明** 
 
@@ -18,15 +18,15 @@ content_hash: sha256:f7e13ffaadff287eee5140448bca248fa14c2f1a6f09f2dbab70cd222be
 
 本文的主要内容包括：
 
-1. [视频导出与进度回调](bpta-video-background-export.md#section13136152013591)：基于AVCodec NDK在C++ Native层构建多线程视频处理管线，完成视频解码、OpenGL ES水印合成与重新编码，通过解码帧数实时回调进度。
-2. [后台任务管理](bpta-video-background-export.md#section12921528142116)：基于[Background Tasks Kit（后台任务开发服务）](../harmonyos-guides/background-task-kit.md)申请长时任务，保障视频导出在后台持续运行。
-3. [实况窗进度展示](bpta-video-background-export.md#section532517811223)：通过[Live View Kit（实况窗服务）](../harmonyos-guides/live-view-kit-guide.md)创建实况窗，实时展示导出进度并在完成后通知用户。
+1. [视频导出与进度回调](bpta-video-background-export.md#视频导出与进度回调)：基于AVCodec NDK在C++ Native层构建多线程视频处理管线，完成视频解码、OpenGL ES水印合成与重新编码，通过解码帧数实时回调进度。
+2. [后台任务管理](bpta-video-background-export.md#后台任务管理)：基于[Background Tasks Kit（后台任务开发服务）](../harmonyos-guides/background-task-kit.md)申请长时任务，保障视频导出在后台持续运行。
+3. [实况窗进度展示](bpta-video-background-export.md#实况窗进度展示)：通过[Live View Kit（实况窗服务）](../harmonyos-guides/live-view-kit-guide.md)创建实况窗，实时展示导出进度并在完成后通知用户。
 
 ## 整体方案
 
 下图展示了正常导出流程中各模块的完整交互：用户点击导出后，应用依次完成草稿持久化、实况窗创建、长时任务启动、C++ Native管线逐帧解码-合成-编码与进度回调，最终将视频写入系统相册并结束实况窗和后台任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/nPakPUeBTkmNN2QBHGwYWQ/zh-cn_image_0000002835547549.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0B5B60FF769C5D014D82B124C9D2185A7F576C80B8A87EA19A8C1D1A76DC4B6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/grZGSSGNRke4K-ToBQfTMQ/zh-cn_image_0000002810587072.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=31077C7FDA067670CED8DA2279D1A2F73F9F86F1E3DC9E95269D0F48270584F4)
 
 ## 视频导出与进度回调
 
@@ -38,7 +38,7 @@ content_hash: sha256:f7e13ffaadff287eee5140448bca248fa14c2f1a6f09f2dbab70cd222be
 
 视频导出通过NativeExportUtil调用C++ Native模块，Native层内部使用[音视频编解码](../harmonyos-guides/audio-video-codec.md)完成视频解封装、硬件解码、OpenGL ES水印合成、硬件编码和封装的全流程。ArkTS层只需打开输入输出文件获取文件描述符，将水印参数和旋转角度传入，通过回调函数接收进度和完成通知。支持通过nativeexport.cancelExport()随时取消正在执行的导出任务。视频导出流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/hxfI7T3YTF2djFxpWYSigA/zh-cn_image_0000002806947914.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F2DA4CDA13ED5287F11A05ED05E9F6188963231AAF6E9E774BB58BEE4611311 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/hRjYFg4hT4mmrhchok6HDw/zh-cn_image_0000002838707007.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0152D6662E8B08F071F041C73C50FF978D62EA4A4EFD993B43EB34661ADDDC4)
 
 关键接口：
 
@@ -103,7 +103,7 @@ content_hash: sha256:f7e13ffaadff287eee5140448bca248fa14c2f1a6f09f2dbab70cd222be
 
 [Background Tasks Kit（后台任务开发服务）](../harmonyos-guides/background-task-overview.md)提供了ContinuousTaskRequest机制，应用通过声明MODE\_SPECIAL\_SCENARIO\_PROCESSING模式和SUBMODE\_MEDIA\_PROCESS\_NORMAL\_NOTIFICATION子模式，向系统申请特殊场景的后台长时任务。该任务允许应用在后台持续运行，同时系统会在通知栏展示任务状态。后台任务管理流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/I_HnxGaWTZ65rfZlyvLbdQ/zh-cn_image_0000002807107830.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=2973D5FE051B265A02B86AE6D7A8D968340D8700BA91F9E3CA607FD40C03DE09 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/-1PskEkmQgKLskJcxO5kzw/zh-cn_image_0000002810427080.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0E2B1BFBFBE3C4CDFADC6C1838212AC183646744A5F84D63D172CEAFBDC787A)
 
 关键接口：
 
@@ -162,7 +162,7 @@ content_hash: sha256:f7e13ffaadff287eee5140448bca248fa14c2f1a6f09f2dbab70cd222be
      return continuousTaskRequest;
    }
    ```
-3. 检查权限并启动后台长时任务：先通过isRunning()防止重复启动，构建WantAgent用于通知栏点击跳转，调用[startBackgroundRunning()](../harmonyos-references/js-apis-resourceschedule-backgroundtaskmanager.md#backgroundtaskmanagerstartbackgroundrunning21)启动任务并保存返回的continuousTaskId。
+3. 检查权限并启动后台长时任务：先通过isRunning()防止重复启动，构建WantAgent用于通知栏点击跳转，调用[backgroundTaskManager.startBackgroundRunning()](../harmonyos-references/js-apis-resourceschedule-backgroundtaskmanager.md#backgroundtaskmanagerstartbackgroundrunning21)启动任务并保存返回的continuousTaskId。
 
    ```typescript
    public isRunning(): boolean {
@@ -277,7 +277,7 @@ content_hash: sha256:f7e13ffaadff287eee5140448bca248fa14c2f1a6f09f2dbab70cd222be
 
 实况窗的生命周期分为三个阶段：创建（startLiveView）、更新（updateLiveView）和结束（stopLiveView）。导出开始时创建实况窗并显示初始进度，Native管线每回调一次进度就更新实况窗内容，导出完成或失败时更新为最终状态并结束实况窗。实况窗管理流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/3ouy5LyJQdCCxpQlyM7kww/zh-cn_image_0000002835387577.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=33CA9EB8590D3C3D16C136E771BFDE52CD4BCBD9E275438718091F7609B71892 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/aXMA9oBgTeSlCzUmf8dfVA/zh-cn_image_0000002838586993.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9EC237CA8D7970DBBD6A90B52D94E1270BF462C8CBB7B7ACDE2ADE3B745AFF2)
 
 关键接口：
 
@@ -347,7 +347,6 @@ content_hash: sha256:f7e13ffaadff287eee5140448bca248fa14c2f1a6f09f2dbab70cd222be
      return undefined;
    }
    ```
-
 3. 响应进度回调更新实况窗：在Native导出进度回调中，将进度值同步到实况窗。为避免更新过于频繁触发限流（错误码1003500008），通过isUpdating标志和nextProgress缓存实现更新合并。
 
    ```typescript
@@ -380,7 +379,6 @@ content_hash: sha256:f7e13ffaadff287eee5140448bca248fa14c2f1a6f09f2dbab70cd222be
      return;
    }
    ```
-
 4. 控制更新频率防止限流：在executeLiveViewUpdate()中检查距上次更新是否不足1秒，以及进度是否回退，满足条件则跳过本次更新。更新成功后记录时间戳和进度值，用于下次判断。
 
    ```typescript
@@ -438,7 +436,6 @@ content_hash: sha256:f7e13ffaadff287eee5140448bca248fa14c2f1a6f09f2dbab70cd222be
        // ...
      }
    ```
-
 6. 处理实况窗不可用时的降级通知：当实况窗开关关闭或API调用失败（错误码1003500009）时，降级为系统通知，通过NotificationController.publish()发送普通文本通知，确保用户仍能收到导出结果。
 
    ```typescript
@@ -449,7 +446,6 @@ content_hash: sha256:f7e13ffaadff287eee5140448bca248fa14c2f1a6f09f2dbab70cd222be
      return undefined;
    }
    ```
-
 7. 应用被系统回收时批量结束实况窗：在[onDestroy()](../harmonyos-references/js-apis-app-ability-uiability.md#ondestroy)中调用stopAllActiveLiveView()遍历所有活跃的实况窗Id，根据导出状态调用对应方法结束实况窗。
 
    ```typescript

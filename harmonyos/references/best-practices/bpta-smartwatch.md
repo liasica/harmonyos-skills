@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smartwatch
 title: 智能穿戴应用开发
 breadcrumb: 最佳实践 > 多设备体验进阶 > 穿戴 > 智能穿戴应用开发
 category: best-practices
-scraped_at: 2026-12-16T17:15:20+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:c0268b3fb2a4795cafe645d6495800703f3c8ebdaef9b93d886eb5c401778696
+scraped_at: 2026-12-19T07:35:29+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:ee41393c31bd715766c8456a724d97240dd3177d1ab5bab6ee6e499d680b8d5a
 ---
 
 智能穿戴是一种腕部可穿戴设备，提供沟通功能和与移动设备的数据交互功能，包括成人智能表和儿童智能表。智能穿戴设备具有以下显著特点：
@@ -26,7 +26,7 @@ content_hash: sha256:c0268b3fb2a4795cafe645d6495800703f3c8ebdaef9b93d886eb5c4017
 **说明** 
 
 * 本文聚焦于智能穿戴应用的体验提升开发指导。如需多设备开发的基础通用能力指导，请参考“[一次开发，多端部署概览](bpta-multi-device-overview.md)”系列文章。
-* 儿童智能表应用在发布时，除通用智能穿戴应用要求外，还存在额外审核和材料要求，开发者在开发前需参考[儿童智能表发布注意事项](bpta-smartwatch.md#section46521457810)。
+* 儿童智能表应用在发布时，除通用智能穿戴应用要求外，还存在额外审核和材料要求，开发者在开发前需参考[儿童智能表发布注意事项](bpta-smartwatch.md#儿童智能表发布注意事项)。
 
 ## 产品硬件说明
 
@@ -37,9 +37,9 @@ content_hash: sha256:c0268b3fb2a4795cafe645d6495800703f3c8ebdaef9b93d886eb5c4017
 | 产品名称 | 屏幕规格信息（宽\*高） | 示意图 |
 | --- | --- | --- |
 | WATCH 5 | 分辨率(vp)(向下取整)：233\*233 |  |
-| 分辨率(px)：466\*466 |
+| WATCH 5 | 分辨率(px)：466\*466 | 同上 |
 | 超新星 X1 Pro | 分辨率(vp)(向下取整)：240\*204 |  |
-| 分辨率(px)：480\*408 |
+| 超新星 X1 Pro | 分辨率(px)：480\*408 | 同上 |
 
 **说明** 
 
@@ -47,18 +47,16 @@ content_hash: sha256:c0268b3fb2a4795cafe645d6495800703f3c8ebdaef9b93d886eb5c4017
 
 ### 相机硬件信息
 
-部分智能穿戴设备（如儿童智能表超新星 X系列产品）配置前置和后置摄像头，在进行摄像头相关开发时需要关注镜头安装角度和预览流旋转角度。相关定义可参考[相机镜头安装角度](../harmonyos-guides/camera-rotation-term.md#相机镜头安装角度)和[预览旋转角度](../harmonyos-guides/camera-rotation-term.md#预览旋转角度)。镜头参数可参考下表。
+部分智能穿戴设备（如儿童智能表超新星 X系列产品）配置前置和后置摄像头，在进行摄像头相关开发时需要关注镜头安装角度和预览流旋转角度。相关定义可参考[相机镜头安装角度](../harmonyos-guides/camera-rotation-term.md#相机镜头安装角度)和[预览旋转角度](../harmonyos-guides/camera-rotation-term.md#预览旋转角度)。镜头参数可参考下表：
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | 屏幕旋转角度(rotation) | 0(0度) | 1(90度) | 2(180度) | 3(270度) |
+| --- | --- | --- | --- | --- |
 | 前置相机示意图 |  | 不支持 | 不支持 | 不支持 |
 | 前置相机镜头角度 | 0度 | 不支持 | 不支持 | 不支持 |
 | 前置相机拍摄预览流旋转角度 | 0度 | 不支持 | 不支持 | 不支持 |
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | 屏幕旋转角度(rotation) | 0(0度) | 1(90度) | 2(180度) | 3(270度) |
+| --- | --- | --- | --- | --- |
 | 后置相机示意图 |  | 不支持 | 不支持 | 不支持 |
 | 后置相机镜头角度 | 0度 | 不支持 | 不支持 | 不支持 |
 | 后置相机拍摄预览流旋转角度 | 0度 | 不支持 | 不支持 | 不支持 |
@@ -130,7 +128,7 @@ content_hash: sha256:c0268b3fb2a4795cafe645d6495800703f3c8ebdaef9b93d886eb5c4017
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/5EMk9wZ0SOCnO4nlFwifXw/zh-cn_image_0000002835386801.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E2EF517612286E7DD6100420D6D2B7F08E694CC203C9C85C17EA417783A3B1D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/fGwQ05QMTp2-FaXFwhbR3A/zh-cn_image_0000002838651099.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=78F6AC5C8B186F04C5D9F1193947C242040101FF1F29ABF132AA735D1912E31E)
 
 * 滑动切焦：切换当前焦点，以确认下一步操作，通过将拇指沿食指第二关节向指尖快速滑动两下切换焦点，后续再进行确认操作，可以用于切换到取消按钮，或切换到播放下一首按钮上，用于取消消息、切换歌曲等操作场景。
 
@@ -150,7 +148,7 @@ content_hash: sha256:c0268b3fb2a4795cafe645d6495800703f3c8ebdaef9b93d886eb5c4017
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/6X685yLzRP-UFBBdfgw5jQ/zh-cn_image_0000002835546755.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=A86BA96990F3F074828D5EEDAD5047A6CAC77A0C8415B1FF94EDAD599EF5C29F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/-qgS9f-EQJK_PX6mHZpi4A/zh-cn_image_0000002838771109.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFF9ED08752BD2E82264B6ED1FA583E65E8AB36CF0F65F4B32AC198CE4774A40)
 
 智慧手势交互的前提是组件获焦。首先使用[activate()](../harmonyos-references/arkts-apis-uicontext-focuscontroller.md#activate14)激活当前界面的焦点激活态。
 
@@ -178,14 +176,17 @@ aboutToDisappear(): void {
 为提升智能穿戴设备续航能力并给用户带来更持久、更流畅的使用体验，可以采取以下措施：
 
 * 显示优化配置
+
   1. 默认启用深色主题模式降低显示能耗。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/6sODllI9Qw6lADgPekyStA/zh-cn_image_0000002835386777.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F48A93AD02E539ADE6C57F5CBA8F47F08CBB99CBB83D74AC49BBA0962643127 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/XarYLFesTj62rE78squgVg/zh-cn_image_0000002810651180.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B93FC5A00774715428AE99E1C34E90020AB94BE130EFF46CD8A7F2ACA8BFF64)
   2. 仅允许视频、游戏、导航等必要场景保持屏幕常亮。
 * 后台应用管理
+
   1. 关键服务类应用（闹钟、日程提醒、邮件、IM类应用）可依据实际需求启动。
   2. 除被前台应用拉起的情况外，闹钟、日程提醒、邮件、IM类应用按需自启，禁止非必要应用以任何形式自启动。
 * 定位服务规范
+
   1. 后台GPS仅对导航、运动健康等核心功能开放。
   2. 严禁非用户交互场景在后台调用定位服务。
 
@@ -235,7 +236,7 @@ aboutToDisappear(): void {
 
 ### 跨设备互通
 
-手机与智能穿戴设备的互联通信是智能穿戴设备的核心开发场景，开发者可通过[wearEngine](../harmonyos-references/wearengine_api.md)提供的标准化接口实现跨设备交互，具体开发流程如下：
+手机与智能穿戴设备的互联通信是智能穿戴设备的核心开发场景，开发者可通过[wearEngine（穿戴设备能力开放）](../harmonyos-references/wearengine_api.md)提供的标准化接口实现跨设备交互，具体开发流程如下：
 
 1. 通过[wearEngine.getDeviceClient()](../harmonyos-references/wearengine_api.md#wearenginegetdeviceclient)获取Device模块的客户端用于获取连接设备。
 
@@ -318,7 +319,9 @@ aboutToDisappear(): void {
          hilog.info(0x0000, TAG, 'registerMessageReceiver is ok');
        }
      } catch (err) {
-       hilog.error(0x0000, TAG, 'registerMessageReceiver is err ', JSON.stringify(err));
+      let error = err as BusinessError;
+      hilog.error(0x0000, TAG,
+        `registerMessageReceiver failed,error.code is ${error.code},error.msg is ${error.message}`);
      }
    }
 
@@ -330,7 +333,9 @@ aboutToDisappear(): void {
          hilog.info(0x0000, TAG, 'unregisterMessageReceiver is ok');
        }
      } catch (err) {
-       hilog.error(0x0000, TAG, 'unregisterMessageReceiver is err ', JSON.stringify(err));
+       let error = err as BusinessError;
+       hilog.error(0x0000, TAG,
+         `unregisterMessageReceiver failed,is error.code is ${error.code},error.msg is ${error.message}`);
      }
    }
    ```
@@ -371,7 +376,7 @@ aboutToDisappear(): void {
 
 **手机主动推送**
 
-手机应用可以通过[wearEngine](../harmonyos-references/wearengine_api.md)的[notify()](../harmonyos-references/wearengine_api.md#notify)实现手机向智能穿戴设备主动推送消息通知，开发步骤如下：
+手机应用可以通过[wearEngine（穿戴设备能力开放）](../harmonyos-references/wearengine_api.md)的[notify()](../harmonyos-references/wearengine_api.md#notify)实现手机向智能穿戴设备主动推送消息通知，开发步骤如下：
 
 1. 通过[wearEngine.getNotifyClient()](../harmonyos-references/wearengine_api.md#wearenginegetnotifyclient)获取Notify客户端类。
 
@@ -429,7 +434,7 @@ aboutToDisappear(): void {
 
 **智能穿戴设备本地通知**
 
-智能穿戴设备应用可以通过[NotificationManager模块](../harmonyos-references/js-apis-notificationmanager.md)实现自主发送通知。
+智能穿戴设备应用可以通过[@ohos.notificationManager (NotificationManager模块)](../harmonyos-references/js-apis-notificationmanager.md)实现自主发送通知。
 
 1. 请求通知授权。
 
@@ -493,7 +498,7 @@ aboutToDisappear(): void {
 
 ### 工程调试
 
-**智能穿戴设备****上如何进行工程调试**
+**智能穿戴设备上如何进行工程调试**
 
 问题描述：拿到智能穿戴设备后，不知如何将应用部署到智能穿戴设备上调试应用功能。
 
@@ -505,17 +510,17 @@ aboutToDisappear(): void {
 
 ### 工程配置
 
-**智能穿戴设备****上如何进行工程配置**
+**智能穿戴设备上如何进行工程配置**
 
 问题描述：不知道智能穿戴设备需要完成哪些工程配置，成人智能表和儿童智能表的工程配置有哪些不同。
 
-解决方案：开发在智能穿戴设备上的应用，需要在module.json5配置文件的module字段中，为deviceTypes字段设置wearable类型。更多详情可参考[deviceType标签](../lite-wearable-guides/module-structure.md#devicetype标签)。若当前已有适配轻量级智能表的工程，需要迁移适配成人智能表设备，可以参考[FA工程迁移](bpta-smartwatch.md#section14111733132515)。
+解决方案：开发在智能穿戴设备上的应用，需要在module.json5配置文件的module字段中，为deviceTypes字段设置wearable类型。更多详情可参考[deviceTypes标签](../lite-wearable-guides/module-structure.md#devicetype标签)。若当前已有适配轻量级智能表的工程，需要迁移适配成人智能表设备，可以参考[FA工程迁移](bpta-smartwatch.md#fa工程迁移)。
 
 成人智能表应用完成以上配置即可，儿童智能表应用需要额外添加儿童智能表分发策略配置，DevEco Studio需更新至6.1.0 Release及以上，具体步骤如下：
 
 1. 在resources/base/profile目录下新增distributionFilter\_config.json，配置方形屏和屏幕尺寸，文件内容如下：
 
-   ```screen
+   ```json5
    {
      "distributionFilter": {
        "screenShape": {
@@ -535,7 +540,7 @@ aboutToDisappear(): void {
    ```
 2. 在module.json5中关联该分发策略文件，并声明儿童智能表设备特征。以下为配置片段，开发者需按实际工程结构合入module字段：
 
-   ```screen
+   ```json5
    {
      "module": {
        "deviceTypes": [
@@ -558,7 +563,7 @@ aboutToDisappear(): void {
    ```
 3. 儿童智能表应用项目的API版本不低于API 23，需要修改工程级build-profile.json5文件的相关字段：
 
-   ```screen
+   ```json5
    {
      "targetSdkVersion": "6.1.0(23)",
      "compatibleSdkVersion": "6.1.0(23)"
@@ -567,11 +572,11 @@ aboutToDisappear(): void {
 
 ### 包管理策略
 
-**采用“一次开发，多端部署”分层架构开发的应用工程，如何管理智能穿戴设备与其他设备上的应用[HAP](../harmonyos-guides/application-package-glossary.md#hap-harmony-ability-package)包**
+**采用“一次开发，多端部署”分层架构开发的应用工程，如何管理智能穿戴设备与其他设备上的应用HAP包**
 
 问题描述：应用采用“一次开发，多端部署”将手机端、智能穿戴端的应用在一个工程中管理，不知该如何管理HAP包。
 
-解决方案：由于应用在智能穿戴设备上的页面设计、功能形态会与其他设备有明显差异，因此推荐通过独立管理HAP包的方式，实现应用的精准匹配：
+解决方案：由于应用在智能穿戴设备上的页面设计、功能形态会与其他设备有明显差异，因此推荐通过独立管理HAP包的方式，实现应用的精准适配：
 
 * 独立HAP精准适配：智能穿戴设备与其他设备在页面设计、功能形态上存在显著差异，应创建独立HAP包，分别构建面向手机/平板与穿戴等设备的模块化组件，实现设备专属的UX设计、资源优化与体验定制。
 * 对于儿童智能表场景，当前不支持同一个应用同时精准分发到成人智能表和儿童智能表，需要采用独立工程或独立包开发与发布。
@@ -586,22 +591,22 @@ aboutToDisappear(): void {
 
 1. 手表应用在发布时，仅可选择“手表”设备，无法对智能穿戴与轻量级智能穿戴做区分。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/PYMtY3LJQR-4Y3BatKQjKg/zh-cn_image_0000002806947148.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C988CF7C81FCCE8D560DE4BC53B99696C32CCED3126E49A29062A244E4B9D99 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/hXLCMhKpQMSUILa1gfC1Gw/zh-cn_image_0000002810491178.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EAFE23160B1F2CD7B7E87419D7B2827FA9C48E680A5C3DB48FC16872C3FA28B)
 2. 应用涉及两种穿戴设备时，应用发布是否需要上传两个对应的发布包。
 
 解决方案：
 
 1. 点击确认后跳转至发布页，可在发布页具体选择设备类型。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/qYBQAUN7TcSnABAYtRQUsw/zh-cn_image_0000002835386781.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B8C231768BA0F114E2BD0AF31B3BB850D67F9C20A2D9FAA7BD3FDD90190D993 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ADEW7PNYSk2G0-Ym9Tr00g/zh-cn_image_0000002838651101.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A8EC04A6A595F8945C3E5DDEE138555F3FBDDA9A728A428B738086EAAEC3D3C)
 2. 智能穿戴支持ArkTS与JS，轻量级智能穿戴仅支持JS，若应用发布包支持在智能穿戴与轻量级智能穿戴上运行，则无需对应用发布包做区分，若应用发布包仅支持某一种穿戴设备，则需要分别为智能穿戴设备与轻量级智能穿戴设备创建AppID，并上传其对应的发布包。
 3. APP创建流程可参考[创建HarmonyOS应用](../app/agc-help-create-app-0000002247955506.md)。
 
-儿童智能表除上述流程外，还存在额外审核和材料要求，请参考[儿童智能表发布注意事项](bpta-smartwatch.md#section46521457810)。
+儿童智能表除上述流程外，还存在额外审核和材料要求，请参考[儿童智能表发布注意事项](bpta-smartwatch.md#儿童智能表发布注意事项)。
 
 ### 功能开发
 
-**应用在某智能穿戴设备上能够正常使用，安装到另一款设备产品上后应用崩溃闪退****/功能无响应**
+**应用在某智能穿戴设备上能够正常使用，安装到另一款设备产品上后应用崩溃闪退/功能无响应**
 
 问题描述：应用在某款智能穿戴设备上能够正常使用功能，在另一款智能穿戴设备上使用时应用崩溃闪退/功能无响应。
 
@@ -640,7 +645,7 @@ try {
 
 可能原因：应用使用指纹信息来验证进行应用间的通信，迁移后应查询新应用的APP ID并在配置文件中更改值。
 
-解决方案：通过"hdc shell bm dump –n YourBundleName | grep appIdentifier"获取穿戴侧应用的APP ID，在两侧应用的配置文件中更改fingerprint。
+解决方案：通过“hdc shell bm dump –n YourBundleName | grep appIdentifier”获取穿戴侧应用的APP ID，在两侧应用的配置文件中更改fingerprint。
 
 ## 儿童智能表发布注意事项
 
@@ -656,38 +661,37 @@ try {
 
 1. 儿童智能表应用上架准许申请。
 
-   儿童智能表开发前，发送邮件**【**华为儿童智能手表应用上架申请】到邮箱*developer@huawei.com*，邮件内提供如下信息，已与华为接口人取得联系的开发者，可将相关信息提交给接口人，由接口人配置应用白名单，接口人包括商业拓展（BD）和解决方案（SA）负责人：
+   儿童智能表开发前，发送邮件【华为儿童智能手表应用上架申请】到邮箱\_developer@huawei.com\_，邮件内提供如下信息，已与华为接口人取得联系的开发者，可将相关信息提交给接口人，由接口人配置应用白名单，接口人包括商业拓展（BD）和解决方案（SA）负责人：
 
-   |  |  |
+   | APP名称 | xxx |
    | --- | --- |
-   | *APP名称* | *xxx* |
-   | *包名* | *xxx.xxx.xxx* |
-   | *APP版本号* | *xxx* |
-   | *APP ID* | *xxx（APP ID的创建，可参考[创建HarmonyOS应用](../doccenter-getting-started/agc-help-create-app-0000002247955506.md)）* |
-   | *分发的表侧* | *仅儿童智能表；成人智能表+儿童智能表* |
-   | *APP名称是否与成人智能表相同* | *是/否**（如果APP名称相同，则包名不能相同，包名需要核准，可参考[HarmonyOS应用核准（备案）](../app/50130.md#section1098967080)）* |
-   | *APP名称是否与手机、平板、电脑等其他品类相同* | *是/否**（**如果APP名称相同，则包名不能相同，包名需要核准，可参考[HarmonyOS应用核准（备案）](../app/50130.md#section1098967080)）* |
-   | *开发者名称* | *xxx* |
-   | ***其他说明（重要）*** | *含应用介绍、免费内容占比、应用功能说明（形式不限）等* |
+   | 包名 | xxx.xxx.xxx |
+   | APP版本号 | xxx |
+   | APP ID | xxx（APP ID的创建，可参考[创建HarmonyOS应用](../doccenter-getting-started/agc-help-create-app-0000002247955506.md#section16423184171915)） |
+   | 分发的表侧 | 仅儿童智能表；成人智能表+儿童智能表 |
+   | APP名称是否与成人智能表相同 | 是/否\_（如果APP名称相同，则包名不能相同，包名需要核准，可参考[HarmonyOS应用核准（备案）](../app/50130.md#section1098967080)） |
+   | APP名称是否与手机、平板、电脑等其他品类相同 | 是/否\_（\_如果APP名称相同，则包名不能相同，包名需要核准，可参考[HarmonyOS应用核准（备案）](../app/50130.md#section1098967080)） |
+   | 开发者名称 | xxx |
+   | **其他说明（重要）** | 含应用介绍、免费内容占比、应用功能说明（形式不限）等 |
 
    申请结果会在十个工作日内反馈。
 2. 开发准备。
 
-   准许通过后，请开发者参照[《华为儿童智能表三方应用守则》](https://developer.huawei.com/consumer/cn/blog/topic/03212947909493241)评估开发，并在开发完成后提供《华为儿童智能表三方应用守则》的自检回执到邮箱*developer@huawei.com*或对应的华为接口人。
+   准许通过后，请开发者参照[《华为儿童智能表三方应用守则》](https://developer.huawei.com/consumer/cn/blog/topic/03212947909493241)评估开发，并在开发完成后提供《华为儿童智能表三方应用守则》的自检回执到邮箱\_developer@huawei.com\_或对应的华为接口人。
 3. 提交上架。
 
    儿童智能表应用开发完成后，提交应用时选择智能手表选项，儿童智能表应用在智能手表选项下。发布应用的通用配置和流程可参考[发布HarmonyOS应用](../app/agc-help-release-app-0000002271695230.md)。在提交时，忽略以下弹窗，点击确认或关闭按钮以继续下一步操作：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/DIcyKlIrTCynWoSunTsAAQ/zh-cn_image_0000002835546773.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7D839ED032DE13A556B9F42176C9F5137B212B75F50299C02871BA3386EE78C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/XDYRLHltSQuSSSf3-YTXkA/zh-cn_image_0000002838771111.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8752E8465B6AFE8B2261DD6703B2D31B45BC5BEB41B294382C34BB31061A4D7)
 4. 选择应用分类标签。
 
    **应用分类**：根据应用特性选择相关分类（如音乐、休闲娱乐、儿童等），“应用/儿童”为非必选项。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/OilBrFOfS7O8QiSSvRUR9A/zh-cn_image_0000002806947136.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADD47CB2AB75534DF318D0770C7244AF6C5B79DD4EFCA817AC7C8F53790D3384)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ypK7TpprQSqabLkB_i8CPg/zh-cn_image_0000002810651182.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=56734F5D3C7845135A9DDA6C9DE6AB66DF392C9EC6594A45EB32DB33078610F6)
 
    **应用标签**：至少选择一个标签作为应用主标签，同时可以再选择一个或多个其它标签作为补充（非必须）。根据应用特性选择标签，“儿童”为非必选项。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/BdmJu0zkRmSMtR7MFBpK_g/zh-cn_image_0000002806947130.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=983B587C8515112C2E6EFC49F1E8AD1F005AD205BE02CE9ED935C072B6345D8E "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/8UQe93i7TSqWeU8r16Ln0Q/zh-cn_image_0000002810491180.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=257F66A0E6EBE2943360C28A825653C72120426256941464B587AD99980F6821)
 
 ## FA工程迁移
 
@@ -697,45 +701,41 @@ try {
 
 1. 使用DevEco Studio创建项目。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/FTmACiZJSrqqnDeUUQFxqg/zh-cn_image_0000002806947142.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=2400CFAF909C86549EF70558BB099CB34EA9EAE0D14409F8FF7D5009A01BDAA1 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Gzy-tiFhSWyHuUbtbRyE9Q/zh-cn_image_0000002838651103.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=E88BC5B97A271E9A94E9B5B248E8E5CEE1796BA38E999DF8D081EECAAB3F6975)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/t2OVJHRvT_aJzO0V8iUqcw/zh-cn_image_0000002835546763.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F3142F7A1FC25824221C9717262D884C517B78A8E29CBA255E44EC1512112E0 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/2dJijpv4Q72ts8Ioo4oj3Q/zh-cn_image_0000002838771113.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=498C9261EC131530A5FA853A340AE5D29D7BD7C80933EA62F0E65676C74D1953)
 
    工程名目录右键选择“New”->“Module”创建模块。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/_XcPKjUUShi9bgWgy6RCzg/zh-cn_image_0000002835546757.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=F01F64BA90EB929CE1D4E03EDAE012C27517B30A5C1DA31B514A819CD9CB56CA "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/8qHyvUBQQVCgz3HAIGdbGA/zh-cn_image_0000002810651184.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=583719C766C6A6641F986F291C2796004E4563F37037960F79B354AC960B1F9E)
 
    选择“Empty Ability”，点击“Next”进入下一步。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/tCkQ2B_MStiOgdQHZ-1VMw/zh-cn_image_0000002835386785.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=67C0ED4BD7C130FDF0EE2C4AD8A0AF79619176CE26A0106AD4FD39BAE273AA22 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ViWZy5GhRUmJMKtsSrd6tQ/zh-cn_image_0000002810491182.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=579623C390AF824A88D4AC1D18BF02E34583EB29A3ABB526A94C10695D74A2C5)
 
    默认配置无需修改，点击“Next”进入下一步。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/C3P3M74kTaO0RG770gd1Rg/zh-cn_image_0000002835386795.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4213EFA40F47E494B624BCDF18222FDB969C2F91EDED2335295243764E981CD "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/PjOkoOAzSYObk9NqYNGm6w/zh-cn_image_0000002838651105.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC24B472F9461B49EB56C9D5A903305F60D33FE1601A2DE76370C1E9B678B65B)
 
    为了兼容智能穿戴，需要修改Ability name为“HiWearMainAbility”。点击“Finish”完成智能穿戴兼容模块创建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/WJOH5XLAQp2AtyhXmOk1OQ/zh-cn_image_0000002835386789.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDCE2A583736F1F687D11B63ED594BA234197C0BDC2F5D4CE38C8A46F608755C "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/JaLdDH53StGxZII8NpYDWA/zh-cn_image_0000002838771115.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=2039602C9A1167D0C92BD4E23B092FC8EF11AD6CE20843B6806CF22657BEA907)
 
    删除工程默认创建的entry模块，此时实现轻量级智能穿戴项目迁移的基础框架创建完成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/oPX8nK4USTqhi62VsJHOMw/zh-cn_image_0000002835546759.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=B62C727132C9E2F1074BFFE1783D33E30BD734B175470D9FAE1C404CCDC4B9C5 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/4bd6u734SGKcgofksnuMwQ/zh-cn_image_0000002810651186.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=56F98225FFDC48090CA8D109DCDA8DB26084048A7FF932C0770173E24079EAD0)
 2. 将原轻量级智能穿戴项目/entry/src/main/js目录下的代码文件及资源文件按对应位置迁移至新工程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/awSGd0VJS1yUlrYV-RRTcQ/zh-cn_image_0000002835386779.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BFFEFC481F84CF637DA93B06D07EBB22A64159166E7ADEAFAF05B1EACD5B11F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/7RpPQvFnTs6LxWnuFCroDw/zh-cn_image_0000002810491184.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=56F33FDF8CC93F09728B0CB6C81D4D76878522E6487D1461111517640B6B5609)
 3. 修改适配智能穿戴所需的配置文件。
 
    文件迁移后需要修改config.json。修改资源文件的引用；pages目录下如果有新页面文件需添加至config.json；修改页面设计基线宽度为466。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/1wTw87DDQ46G_MvZHlV1wQ/zh-cn_image_0000002835386799.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A99942DD31F7E27CA9F43C8E06AB40599A44A11048880C05CA8896BF7A4B6EC "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/-5usdN_lSzSDUsoHlGs0nA/zh-cn_image_0000002838651107.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=95032DE1863EEAC8BA054941C5C9501BAAAE3BDAA7E849799774AC697DC10DA1)
 
    config.json文件中补充所需的权限。如果原项目中使用了震动功能，需添加震动权限。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/SZMUBcGWS82_Pju9e4_zwg/zh-cn_image_0000002807107050.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=638D3AAFF72FC0656F0B8F515200D145C3E6C903C486FAEB0914C0F8F7E0B46D "单击放大")
-
-   如果项目中使用了[Wear Engine](../harmonyos-guides/we-business_introduction.md)，需要在config.json文件中“abilities”同级的位置补充metaData配置。Wear Engine接入准备可参考[申请接入Wear Engine服务](../harmonyos-guides/wearengine_apply.md)。
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/5iP6vO_nQc6QPjtZtlI9eg/zh-cn_image_0000002835546769.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=06E6C4A8A7B5B9FFF838485C96BE9643EF7D63D70ECF4967A6D0C3B07F8AFD7E "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/qzVIkkSfTwSwkyiFmmfAGg/zh-cn_image_0000002838771117.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1755CD38CE5AF1E7F7643A87D11E09611CD59C362AEDE87D6648B615D075C73)
 4. 代码适配。由于轻量级智能穿戴和智能穿戴的同步/异步机制不同，因此在迁移时，需要对相关接口进行修改。以Huks接口为例，说明如何进行这些修改。
 
    ```typescript

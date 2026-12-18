@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-static-sce
 title: 静态场景低功耗规则
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 前台任务低功耗 > 前台资源合理使用 > 静态场景低功耗规则
 category: best-practices
-scraped_at: 2026-12-16T17:15:24+08:00
+scraped_at: 2026-12-19T07:35:35+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:5c01d4ebb569962255da605905f802aa60cdf5c2e9e3dc0ab274a5f294cdbcd6
+content_hash: sha256:0ea5207dbf948bf0153ac6c6e57ebbeac269c4b356b6cbd5dc7b4cc2928dee7a
 ---
 
 ## 规则
@@ -48,16 +48,16 @@ content_hash: sha256:5c01d4ebb569962255da605905f802aa60cdf5c2e9e3dc0ab274a5f294c
 
 * 开机后，桌面静置。连接Wi-Fi后，lottie动效异常，导致UI和RS空跑。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/x57CrdqGRFefUeIyhBsRGw/zh-cn_image_0000002835547475.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0D3203E77350BF06ECF4B5C39834B3C9A2FCF51190CE0CF3B0F80D56951A243 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Le9fMcKqShOGDOoxgBr7-Q/zh-cn_image_0000002838552701.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=D38945116A39134E93CE7FB163DC31C3B6C0B7A2D8AA094C5BEC76D1179454F1 "单击放大")
 * 应用静置界面时，应用以120 fps响应vsync事件但无实际显示，导致应用进程和RS负载较高。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/OHM4zzyZT9G-7ZizfO1RIQ/zh-cn_image_0000002806947836.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4A3D0EF0FE93008E517392174BC2E10AF6F1CD25A86ADCCB7B8F18E32C9ADB5 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ZupyGOomRFmZGuAgRJGICw/zh-cn_image_0000002810552786.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D6693E29A3DAE60C17FE299A7AF68C0ED02796B21296DDAF3777E51C3536B44 "单击放大")
 
 ## 调测验证
 
 * 查看日志：在控制台输入top指令，可直接获取进程负载。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/uCEmyKzdTIGvRb4iUrO94g/zh-cn_image_0000002806947838.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3004D25097BE4789F771D7EBBDAE561DCAEFC198921B0EC20F539EC26BD5D40 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/1sr53PExS7mjYSYLaHM9xw/zh-cn_image_0000002810392768.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC20775DB5542B7FD1C7CE2AD4ECFC9D3DBC6ACC45227EA7B395B6A6168D59FC "单击放大")
 * 抓取trace：通过trace中的进程耗时和绝对耗时，计算进程负载。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/aM5Vz5ZpTl-T3F2PKzBjuw/zh-cn_image_0000002835387505.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F48E79767539F555F602E21DDE7B67D205A6AFA1452F28DD3F8158AAF8C8580 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/-Rojx4RTTqKm_KfLhBLFrQ/zh-cn_image_0000002838672713.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5BD244F14F47252AEE9943391787BDF2BF8D9161DE191CFC0AB8913774E5401 "单击放大")

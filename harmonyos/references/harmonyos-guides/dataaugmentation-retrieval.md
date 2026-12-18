@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/dataaugmentat
 title: 智慧化数据检索-ArkTS
 breadcrumb: 指南 > 应用框架 > Data Augmentation Kit（数据增强服务） > 智慧化数据检索-ArkTS
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:15+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:9f52c9f9015c9298aebab8b9748c12bdae38baa71739452e7135366e27419c50
+scraped_at: 2026-12-19T07:27:30+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2eefb949664c6b54660127e84560ff88d1db177bd26f124eaf04f41413104eec
 ---
 
 ## 场景介绍
@@ -68,9 +68,9 @@ content_hash: sha256:9f52c9f9015c9298aebab8b9748c12bdae38baa71739452e7135366e274
 
 ### 档内排序算法：RRF算法
 
-以多路召回结果作为输入，基于RRF算法实现多路召回结果的重排，并支持多路召回的每路进行权重配置。RRF算法通常会根据元素在各个召回策略中的排名来计算RRF得分。例如，对于一个元素在不同召回策略中的排名分别为 \_r\_1,\_r\_2,⋯,r\*\*n，其 RRF得分可以通过以下公式来计算。
+以多路召回结果作为输入，基于RRF算法实现多路召回结果的重排，并支持多路召回的每路进行权重配置。RRF算法通常会根据元素在各个召回策略中的排名来计算RRF得分。例如，对于一个元素在不同召回策略中的排名分别为\_r\_1,\_r\_2,⋯,r\*\*n，其RRF得分可以通过以下公式来计算。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/woh-0Q08RfGeYHb25iYgGQ/zh-cn_image_0000002806145542.png?HW-CC-KV=V1&HW-CC-Date=20261215T145715Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE618A93D4330F7CB1126CFFB136D46CBD7865BCA0B337E8AE8B1599E7598681)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/Pfwo4o4sTEuHSMRg8upuiw/zh-cn_image_0000002838484013.png?HW-CC-KV=V1&HW-CC-Date=20261218T232729Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4808FC8137C1FCB7B3EA2B4A95F871742E5A6FA68728F5EFA9CE11BBCE0C7CA)
 
 其中\_k\_是一个常数，用于调整排名的影响程度。通过计算每个元素的RRF得分，将元素根据得分进行排序，得到结果列表。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-apply-ri
 title: 申请推送场景化消息权益
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 开发准备 > 申请推送场景化消息权益
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:19+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:3dff125a0fb1e18651862ed2cafc94edbded47793394585075152bf50c842d28
+scraped_at: 2026-12-19T07:28:48+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:17aff51291c879073ba7d233a33fd5fe53d6aeb49398ef7c5d88e60ab44bfd5a
 ---
 
 ## 场景化消息权益简介
@@ -31,7 +31,7 @@ Push Kit支持多种场景化消息类型，其中部分场景化消息类型需
 
 分类方式示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/fpQ7LcnJRluG6ZeUWkwDng/zh-cn_image_0000002834386325.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E7A3505A6BE1CC5E00DBCE35D85B804340E6D68F3F609D3B876410F7791E547)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/eso21Cy6TZelCkRAS1b60A/zh-cn_image_0000002810365104.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=C23C2CD537C651CD7252A3FF4B4E04BB5685837424526BD50349C2084C7321E5)
 
 **说明** 
 
@@ -85,7 +85,7 @@ Push Kit支持多种场景化消息类型，其中部分场景化消息类型需
 
 **订阅流程示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/eeNO9-p3RVSgScfvpm9yUg/zh-cn_image_0000002805986636.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA2C89B02C710E961F2BA044A9B2D0EFDF50120D073FF11406618534B6803CB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/oZBZrfWLSMeJJ8nMsTl0vg/zh-cn_image_0000002838525003.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E6D066985051714AEEB87B00E3BE3194EE12F74D678435E3260427FBBA32A36)
 
 **资讯营销类-内容资讯**
 
@@ -167,7 +167,7 @@ Wearable上为锁屏+铃声+振动（实际提醒方式以应用在通知管理�
 当您充分了解了[通知消息分类方式](push-apply-right.md#通知消息分类方式)，准备申请通知消息自分类权益前，建议您先确认申请是否满足以下原则：
 
 1. 应用的推送消息按照一定维度进行分类，且分类符合[通知消息分类标准](push-apply-right.md#通知消息分类标准与提醒方式)。
-2. 应用遵守[《华为推送服务使用协议》](../app/20213.md)和相关规范，且未产生违规记录。
+2. 应用遵守[《华为推送服务使用协议》](../app/hdc-agreement-pushkit-0000002765488443.md)和相关规范，且未产生违规记录。
 3. 消息类型需与分类规则要求一致，消息内容示例需与消息类型描述对应。
 
 **使用Skill智能推荐自分类权益（可选）**
@@ -178,16 +178,16 @@ Wearable上为锁屏+铃声+振动（实际提醒方式以应用在通知管理�
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，点击“开发与服务”，在项目列表中找到您的项目，通过“增长 > 推送服务 > 配置”，在“配置”页签下选择需要申请自分类权益的应用，点击**自分类权益**后的“申请”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/L2krq-n5Q7eUl1PI5DfOhQ/zh-cn_image_0000002834466319.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=945A714E743351EAB982B6B4516ED83AEF67DD4C739CA4DAE0275751CA955C7B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/iXJoORYQRoOp1bsO8sL8-A/zh-cn_image_0000002810525100.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CA4D5C9C91E3BF8B2FD792CDE3550F781042FB3FE659CE7E78F942400613C44)
 2. 选择消息发送类型，下一步补充消息示例（订阅消息类型需要额外补充场景说明和图片），备注可以补充说明此条消息的发送场景（可选），提交完成后可以通过“查看进展”按钮查看审批进展。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/cugRsTfhRRKjQMtBNn4g4g/zh-cn_image_0000002806146566.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D9FA7F8711763AFECF564D776293497B722525160EDAE8A6D5181B59BA3E500)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/7YCtyzMURMyf45buIdkqtQ/zh-cn_image_0000002838485033.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5012A37C55C1298356979ECD8351CFD11E8DFB83329C20C14C7BED0A6C6C10C)
 
    **说明** 
 
    若某消息类型已经申请通过，后续满足此类型的场景范围的消息无需重复申请。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/G2UjFEORSxWkftncfDsXLw/zh-cn_image_0000002834386327.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=54259887237460EC73017835DD9D876E950DB70022C2DD059708D78DCF054E12)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/fnHCd_vZTiywooJxS6xoMw/zh-cn_image_0000002810365106.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=82CA597DC1AF40C2F33ACA12602880328A7E583B03886B6951B1CD2C85BB2B2C)
 
    **说明** 
 
@@ -207,21 +207,21 @@ Wearable上为锁屏+铃声+振动（实际提醒方式以应用在通知管理�
 
    即时聊天：企业内部办公应用，同事间的点对点聊天消息、群聊天消息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/kTGFg9vISl681yvsgbrjmw/zh-cn_image_0000002805986638.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=66D133720EC5B4C02195C0F37D5573ED1EAFEC9D90A8FC3F606C2179A99A49FB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/-Vk0NSkBTcyii3lOhmx1tg/zh-cn_image_0000002838525005.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBD32CB2E6727D57EB9F9B491EEF0D6AEFD239A944AC60EFABD94604E18DE4D9)
 3. 非首次申请时可以点击“新增类型”按钮跳转进行消息类型的申请。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/QPu4cOgdQfuwLw-DWQst0g/zh-cn_image_0000002834466321.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E626DC9B7348DAD5BAFF496A8C981C57F8D22B886F3BA47282875B0A9F99DC9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/ngDR1G2iT6G8HuvIff7fGQ/zh-cn_image_0000002810525102.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=E174A9F4D2EED4852E679A64B4F1A494B89DAC7509FC70950D70E2D967488A74)
 4. 消息类型申请审核周期为3个工作日，您可以点击自分类权益后的“**详情**”查看已申请通过的消息类型。也可以通过“申请记录”查看申请过的消息类型。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/F3clQvWiTG-6D6gry0GizA/zh-cn_image_0000002806146568.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD996697B915E035AF979599E2D2194D325358FA86EE03F07F3B29814E8D6881)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/zWqt6HduT3GHmB5PsDgrSw/zh-cn_image_0000002838485035.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6F833FAF09CDFC421DAEC00D512A2928FE62524FB5320F2662385BC882A3653)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/6Anl_wi1Q7uT7s8DEPH6Vw/zh-cn_image_0000002834386329.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE07AE5013AF71A13AA5B2DB13DAB2A5180014282F00C6881AABB114E2D70D04)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/oVGR8VGkTbKbeCWdA0SNyQ/zh-cn_image_0000002810365108.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=30465BD82D600D11D7FD3F1282259A6764EC497A9D55592773EFACB4929308AB)
 
    点击“申请记录”可以查看申请过的消息类型，对申请记录进行查看、编辑、删除等操作。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Zcd4_XO-TgeXGTr6alNJ_g/zh-cn_image_0000002805986640.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=21C1968224CF9414A83B6524C198E8531D9F969B85DF9B942DC6B246BF5E76BE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/-8ECa7WhQ8qzQqNXN_v8Qg/zh-cn_image_0000002838525007.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=7154BA9B8D25C184FC71D80D64BB28570D4F415C047FBE0976B5A72FBAFB5952)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/dZlYI4KbRPOXEi_ldFZv2A/zh-cn_image_0000002834466323.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=780BD5820490EE5B52967477A88BDF3B79EFF810BC24648A5DA31E5CF6312894)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/xiyT5-ODRHOt3SiAW4ju6g/zh-cn_image_0000002810525104.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=563E7FCAD08FF8B17267F1140886072001B479FEC2542C28D70F77519CCB5306)
 5. 若您的申请已经审核通过（审核通过5分钟后，您申请的自分类权益生效），请根据申请自分类类型适配云端category字段。
 
    自分类权益生效后，应用推送的通知消息类型将根据您发送消息时的云端[category](../harmonyos-references/push-scenariozed-api-request-param.md#notification)字段进行归类。
@@ -241,11 +241,11 @@ Wearable上为锁屏+铃声+振动（实际提醒方式以应用在通知管理�
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，点击“开发与服务”。
 2. 在项目列表中找到您的项目，通过“项目设置 > 选择应用”，在“开放能力管理”页签下找到推送服务的“推送应用内通话消息”权益，点击“申请”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/MGGaQ_RbQ0KhxnR-_gc78Q/zh-cn_image_0000002806146570.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE3D627D3B5F62A24FA4EEC6A2A59A67E25C4D65B2E7160AC0CC243BE2ECE10B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/wV861O74SUqAY1i3Ypy6GA/zh-cn_image_0000002838485037.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=230809D30D7E353B3252C5D33A242C104EF340B9D9AB421911615CD6EE52A9FC)
 
    进入申请页面，按照申请原因现有模板，补充应用信息，上传附件，点击“提交”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/IGND0v6mSSS4WTEQfYWaZg/zh-cn_image_0000002834386331.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=86E85F6CB56A0CEABFD07FB60C7116656A9D5C5921128D50BAD16CEFAA164417)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/usbA3KZZR5-jYZuI7D4sgA/zh-cn_image_0000002810365110.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=38006CA1593260D0FA69B1CF2DABEA46CA289C0543FB8396687EB4352F29830E)
 
    **说明** 
 
@@ -276,10 +276,10 @@ Wearable上为锁屏+铃声+振动（实际提醒方式以应用在通知管理�
    XXXX年XX月XX日
 3. 申请提交之后，进入“互动中心”页面，审批进展会由智能助手通知，审核期限为3个工作日。如果退出互动中心页面，后续可以点击AGC平台右上角气泡图标再次进入。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/_0xP3q-JTTi3tg1SNNsPHA/zh-cn_image_0000002805986642.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=33808731A26B0F39064C48B5C0ACA3C3FD6F6DC57C22FC16BA32C9D58F0A6142)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/AFfJ6JO6TZyp_bqTLcE17Q/zh-cn_image_0000002838525009.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7A5F71B9AFF79C1260C0C1784FDE73EAAD74DA58E812E7CDA61BA893FA854FD)
 4. 审核通过，权益立即生效，推送服务的“推送应用内通话消息”权益被勾选。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/hbfdlEDySCeYZe5W-hTtxw/zh-cn_image_0000002834466325.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=3685CE965C4B73E96CFFB16913E47C5ECE48616F4A7B4FCDD2F1F4E7826E66C0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/NmpnLYqNRW-joRbNtzHJ4A/zh-cn_image_0000002810525106.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DC31815B297D85AEFC35CB408B931C4676C6474938E09060005A97307BA94BC)
 
 ## 申请推送语音播报消息权益
 
@@ -300,21 +300,21 @@ Wearable上为锁屏+铃声+振动（实际提醒方式以应用在通知管理�
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，点击“开发与服务”。
 2. 在项目列表中找到您的项目，通过“项目设置 > 选择应用”，在“开放能力管理”页签下找到推送服务的“推送语音播报消息”权益，点击“申请”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/0NG8IhApTAGdDCnswXIahA/zh-cn_image_0000002806146572.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B1560F84B456AD7AC25D725105408E831787B192BBCF3DDB9C2283F580B4AD6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/NscIndqvQyix7YdJLjSauw/zh-cn_image_0000002838485039.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4E5F84D11043C5AC95D733165778695923C808DE7435F9C1C3555B994DC72D1)
 
    进入申请页面，按照申请原因现有模板，补充应用信息，上传附件，点击“提交”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/6MVBWBmYQHy47XHC8pAdSw/zh-cn_image_0000002834386333.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=0265B0106D0AF78B605748C3F318793F79820E622D0AE6E058399A47CB82A0B5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/QO7qL2BaQlGHv5tm6xEGhQ/zh-cn_image_0000002810365112.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3E3E96A95930C7EE06E22405C9B98190B4D5FA372DE7263235F40EC17B6303D)
 
    **说明** 
 
    申请权益时，请在附件中上传语音消息通知界面截图或示意图或语音播报录像。
 3. 申请提交之后，进入“互动中心”页面，审批进展会由智能助手通知，审核期限为3个工作日。如果退出互动中心页面，后续可以点击AGC平台右上角气泡图标再次进入。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/EXqsbeFRRY2WEzhZc0defg/zh-cn_image_0000002805986644.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=0644D7587526415CABBF0C815AFE632D6C63A90510770E79B1ADFE18AF63823E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/cR4tid2tSdeCCR39oY2xxw/zh-cn_image_0000002838525011.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE6346B1E73015C12DD70810FA10326E21A45BA680E3EAA8871D17BF37EE3D90)
 4. 审核通过，权益立即生效，推送服务的“推送语音播报消息”权益被勾选。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/w-dW0cDoSE6e9PPv4T35wA/zh-cn_image_0000002834466327.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=8458DD668D0CFF48FFE954560E7EF7903B6FB6E6E15C655AF6660075C9910A55)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/_XUFT4q1SB6kkmyOuhbUQQ/zh-cn_image_0000002810525108.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AB4C4061475CF96B5239FAF02762C13EF5E8C56256A71F528826E5E2A8ABB1F)
 
 ## 申请推送MDM消息权益
 
@@ -330,11 +330,11 @@ MDM（Mobile Device Management）消息用于设备管理场景，支持向终�
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，点击“应用管理”。
 2. 在应用列表中找到您的应用，通过“基础信息 > 开放能力管理”，在“开放能力申请”页签下找到推送服务的“推送MDM消息”权益，勾选并点击“保存”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/DMXKjcd3RaqBVElMoRSdHg/zh-cn_image_0000002806146574.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=8233F1FF77986BB4234C5A40B051DF4428DEB9E00076E5A884E5E7E1602C34E4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/unPPHY_ISeWWWocsGOUtvA/zh-cn_image_0000002838485041.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=BECCED4827B33DF88B4D3E066DAFCF02CA8A8524E4160C0E92384103D22EE0A4)
 
    保存之后权益立即生效，“推送MDM消息”权益变为已勾选状态。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/FiS6j4h8TtuGptE6MLNHqQ/zh-cn_image_0000002834386335.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=35DFCE0541024E485C762F4B9E01BA4E182DF6328BBFDC7891F132423244EEF3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/fjg7Gvz6SXOfo5QDBanSbg/zh-cn_image_0000002810365114.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C573EE3C8D586C9DEEA7DFF09CDCEA3C309AF37F85827AE3211840F4201B227)
 
 ## 申请自定义铃声权益
 

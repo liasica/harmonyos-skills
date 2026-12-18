@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-
 title: 支持智慧手势输入事件
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 添加交互响应 > 输入设备与事件 > 支持智慧手势输入事件
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:04+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:bed8c194d118505257b38d1e83172e2c4743c0f24eaa4272869d092e472f6676
+scraped_at: 2026-12-19T07:27:16+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c5f7256c915c8a05874ad7506ac97d88b5b9956de10ec260bc1146ee6f4cc3f4
 ---
 
 从API版本26.0.0开始支持智慧手势。智慧手势指用户通过设备上的“敲一敲”，“划一划”和“翻腕”的隔空手势，实现对界面组件的选中、点击、滚动、翻页和返回等交互动作的能力。系统会根据用户的操作意图自动推断目标组件和执行动作，开发者也可接收当前手势的默认动作处理并进行自定义干预。
@@ -333,7 +333,7 @@ struct Demo1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/NqV8WPsbQ16DhBXGCwk_nQ/zh-cn_image_0000002806145148.png?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0AFACCC9471F5D81D97F2B002EFA0493582CB390AC5264DA1359603A3A0021D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/leQLpV-8QheMmppwyyJoFg/zh-cn_image_0000002810523684.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=A228906BB6C1ADD0AB2329A17DB62B149C0827EE2EF44C9E9065387CECF02A10)
 
 ### 长列表场景
 
@@ -479,7 +479,7 @@ struct Demo2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/OR1glB9TRFO4H_59dcsheg/zh-cn_image_0000002834384905.png?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=579BF2CEC508A07903AB5CE79D5C777F55AF42F86BC9CE7F9DD48052E5E29FB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/JYU6UTuOQWGj2VkHKvmspg/zh-cn_image_0000002838483617.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1C1D3839AA748FAB1D3B56371AC2683FE463992F7C1E638C4AD5F6F7EFF4BF5)
 
 ### 多组件类型场景手动控制选中态
 
@@ -513,7 +513,6 @@ struct Demo3 {
   @State btnCount: number = 0; // 按钮点击计数
   @State textClickCount: number = 0; // 文本点击计数
   @State toggleOn: boolean = false; // Toggle开关状态
-  @State sliderVal: number = 30; // Slider滑块值
 
   // Monitor回调接收BaseGestureHandlingProposal参数，根据手势动作类型动态决策处理方案
   // BaseGestureHandlingProposal是基类，包含action(动作类型)和operateIntention(操作意图)
@@ -664,7 +663,7 @@ struct Demo3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/E1q04e8VTlaR9LcwA0cJOQ/zh-cn_image_0000002805985212.png?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=62D2D2623BD1DCE974871CA8E54D3BEDC9BA023367C2D48ED34665E95AEEF107)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/AlaGAnjPQlSbic9rCPKMiw/zh-cn_image_0000002810363690.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=E95BF30B000D28C4AFA8D33B147F6090053DAEC7CB210B4992FB02761DD952DD)
 
 ### Swiper组件翻页场景
 
@@ -866,4 +865,4 @@ struct Demo4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/nfURBykDQ8-hBIPh4Hj6ow/zh-cn_image_0000002834464899.png?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=488C35736B12B386E0D9ADF42D73990FA01D74FE07F3F995A5B137E9945D062E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/iFFDmSYNRIeHEjLnk8DNFQ/zh-cn_image_0000002838523587.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD8728A5D7E73CA07DC30823D9B4DCA5F19213B245DD15F32E9402C116FF3B4F)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 查询用户可用平台券
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 通用接口 > 运营工具 > 查询用户可用平台券
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:09+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:5c10e838740e2dd75a49be3e9c09aa6a28aae7b5f0200d0886e9e56500f3e082
+scraped_at: 2026-12-19T07:35:00+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:296533439f47e4e9acb274b2ced808c68ed47c475ba236d637817e40a86c842e
 ---
 
 ## 功能介绍
@@ -44,7 +44,7 @@ content_hash: sha256:5c10e838740e2dd75a49be3e9c09aa6a28aae7b5f0200d0886e9e56500f
 
 以下请求示例中，匹配券的场景有2个，场景id（sceneId）分别为uuid1和uuid2。对于响应，如果场景id对应传递的sceneParams参数能匹配上券，券号信息（matchedCoupon）则会返回对应券号，否则不返回。
 
-```json
+```http
 POST /api/merchantgrow/v1/ecocoupon/coupon/query/usable HTTP/1.1
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":1684117602555,"authId":"120291744647139***","headerSign":"u+H1Oe3fXV9mGCES89XA7tSjp8+TELYgG4bKyECwrVGwwExHtdWTnKc4WvEpfjLzpzKE2/+K*********************/z0UcN9QrxXSeR8r6X46b7491N1jKg/lOG7eAFfwjEWJu5JyvY5KunSeE6DiKs=","bodySign":"yWDtXOBqDoItPgHmF57L6U5G7F/LhsILChu8YSpVV0HwRQCzdGAz53wDkCRLiAEVGDDu6E6KxPAHE0TIkTxH*********************iUIFeaszpiRT2aQDaqLGaxvta6J5UxIUmAp+wGdV/juGEvQ="}
 Content-Type: application/json
@@ -102,7 +102,7 @@ Content-Type: application/json
 
 以下响应示例中，只有场景id（sceneId）为uuid1对应传递的sceneParams参数能匹配上券，sceneId为uuid2的场景没有匹配上任何券，所以券号信息（matchedCoupon）只返回sceneId为uuid1所匹配的券号。
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

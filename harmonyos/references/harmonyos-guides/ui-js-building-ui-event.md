@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-buildin
 title: 手势事件
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 构建用户界面 > 手势事件
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:08+08:00
+scraped_at: 2026-12-19T07:27:21+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:2d939c59d81079e649c8036cabe9d0196381d808a677711ad1356ebbb44508d1
+content_hash: sha256:bd38f042acc81bfb7230f6129a6bedb9f8849ae5748a64fe469eed385ca76843
 ---
 
 手势表示由单个或多个事件识别的语义动作（例如：触摸、点击和长按）。一个完整的手势也可能由多个事件组成，对应手势的生命周期。支持的事件有：
@@ -112,4 +112,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/ZTGNWll4TnabDp0UCxE8ag/zh-cn_image_0000002834465065.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=4697B015263123544D7252D8C89C2BDD65F3E6F1183F51848200E8FD6EF8E9A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/1raX7AGTRHeeRLVTtl8vZw/zh-cn_image_0000002810523854.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3CB27A09737B320E2926E258CAAEDD738550AE39F8F4F73FF95A925AC28C35F)

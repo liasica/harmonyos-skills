@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-verify
 title: 证书链校验器对象的创建和校验
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书链校验器对象的创建和校验
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:23+08:00
+scraped_at: 2026-12-19T07:27:39+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:8c2c15dfc7785baa1710feafe95e8488f1033264aaeae36c593f06241f995eef
+content_hash: sha256:4da117b942f76aea4bac4b072d050b0fc21352b1381d43bba8da8c9343d71b3e
 ---
 
 证书链是由一组证书组成的证书集合，以图中样例证书文件为例，即可放在一个证书链中。
 
 样例中可以看到GlobalSign自签名了证书，GlobalSign也签发了GlobalSign RSA OV SSL CA 2018的证书，GlobalSign RSA OV SSL CA 2018又签发了第三级证书。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/mt2b9cySQiabfxvNPUMkpw/zh-cn_image_0000002805985746.png?HW-CC-KV=V1&HW-CC-Date=20261215T145723Z&HW-CC-Expire=31536000000&HW-CC-Sign=6237C99555B95DA4D481835E5CF2C3AF1E6BB186936CA61C0C27B25FDB1A2C15)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/r0dczgrgQmmJpD09_OkJDQ/zh-cn_image_0000002838524119.png?HW-CC-KV=V1&HW-CC-Date=20261218T232739Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2496B26A61A653BC0B6AD10F121AFF791990E9CBF31E8E4091C4E1779D99315)
 
 开发者可以参考示例将已有的多个证书构建出证书链数据。
 

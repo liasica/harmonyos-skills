@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/screentimegua
 title: 删除策略
 breadcrumb: 指南 > 应用服务 > Screen Time Guard Kit（屏幕时间守护服务） > 守护策略管理 > 删除策略
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:22+08:00
+scraped_at: 2026-12-19T07:28:51+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:aebf181d0e8f18a20a1bc72740c0c9a169adaee22c93602683d8581b2acc7bad
+content_hash: sha256:cf3ee546aab1870fc29d9a886bc882e032ab184e981f679d385b8792072cff4a
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:aebf181d0e8f18a20a1bc72740c0c9a169adaee22c93602683d8581b2ac
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/7o5PW-xfTQixybT_whGFFA/zh-cn_image_0000002806146632.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=09B817951B3B7E63EBE0DECE486401DF8B97BB77DEA4F1FBBFE64748C7886E4A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/-Q8uWE1bQ2-d26jkbMFmCw/zh-cn_image_0000002838485099.png?HW-CC-KV=V1&HW-CC-Date=20261218T232851Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E7D57C43C2CF7D51234B8C0CBB6B5ABEF6BCE28E423391F23A9F0676B50E987)
 
 流程说明：
 

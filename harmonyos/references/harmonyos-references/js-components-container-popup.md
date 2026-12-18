@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: popup
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 容器组件 > popup
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:23+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:643d20b154892975e08b61d43f78616c2302be7b480e77f1582b59b3ef79cfc5
+scraped_at: 2026-12-19T07:31:09+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:e2c78a4cb09d93fc7229fc2207a3150d56980152bcee48a6abee156e8d634efc
 ---
 
 **说明** 
@@ -44,7 +44,7 @@ content_hash: sha256:643d20b154892975e08b61d43f78616c2302be7b480e77f1582b59b3ef7
 
 | 名称 | 类型 | 默认值 | 必填 | 描述 |
 | --- | --- | --- | --- | --- |
-| mask-color | <color> | - | 否 | 遮罩层的颜色，默认值为全透明。 |
+| mask-color | <color> | transparent | 否 | 遮罩层的颜色，默认值为全透明。 |
 
 **说明** 
 
@@ -129,4 +129,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/fR4Q0p-XQUy0F-cYze-l8A/zh-cn_image_0000002834467553.png?HW-CC-KV=V1&HW-CC-Date=20261215T150022Z&HW-CC-Expire=31536000000&HW-CC-Sign=B986B84F15A63A2C6B8356910E07937D61BB04FE224F854EE3E52C51A2C4D28A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/fph9db8FSIKUoszExnlq1g/zh-cn_image_0000002810526322.png?HW-CC-KV=V1&HW-CC-Date=20261218T233108Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B0E73F8051E5DCF9DD4CA0F1AD186AF8A740F75CD1AC97C6B5673562057E05D)

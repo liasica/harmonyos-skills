@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uniform-data-
 title: 标准化数据结构 (C/C++)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 标准化数据定义 > 标准化数据结构 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:194ab544195a21a3dc314cd7dba23f31027570e0f2f9a453c17766e1aa7265ca
+scraped_at: 2026-12-19T07:27:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2b8274d621f028284e5ddbb1c2473162a840b402c682653f3cbde615a3bb6e5c
 ---
 
 ## 场景介绍
 
-针对[utd.h](../harmonyos-references/capi-utd-h.md)中定义的部分常见UTD标准化数据类型，为了方便业务使用，提供了标准化数据结构。例如，系统定义的桌面图标类型（标准化数据类型标识为'OH\_UdsAppItem'）明确定义了相关描述信息。
+针对[utd.h](../harmonyos-references/capi-utd-h.md)中定义的部分常见UTD标准化数据类型，为了方便业务使用，提供了标准化数据结构。例如，系统定义的桌面图标类型（标准化数据类型标识为'openharmony.app-item'）明确定义了相关描述信息。
 
 某些业务场景下应用可以直接使用我们具体定义的UTD标准化数据结构，例如跨应用拖拽场景。拖出方应用可以按照标准化数据结构将拖拽数据写入[绑定拖拽事件](ndk-drag-event.md)，拖入方应用从拖拽事件中读取拖拽数据并按照标准化数据结构进行数据的解析。这使得不同应用间的数据交互遵从相同的标准定义，有效减少了跨应用数据交互的开发工作量。
 

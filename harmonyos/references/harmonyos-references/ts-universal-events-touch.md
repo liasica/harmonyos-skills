@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 触摸事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 基础输入事件 > 触摸事件
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:53+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:de1f922d06ba6c5d0a508df27b17425a10adf53216b14b1a2f79c751c7224166
+scraped_at: 2026-12-19T07:30:35+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d25d31ff62d296b86d68c0724fe6fc5fd6cb253d9f12f03ed469ebff8fc627dc
 ---
 
 触摸事件由手指、手写笔或鼠标左键在组件上按下、滑动或抬起时触发，可用于获取触摸类型、触点位置、触点变化和历史点等信息，适用于处理点击、滑动、多指触控等交互场景，帮助应用根据用户触摸行为进行响应。
@@ -89,8 +89,8 @@ getHistoricalPoints(): Array<HistoricalPoint>
 | --- | --- | --- | --- | --- |
 | type | [TouchType](ts-appendix-enums.md#touchtype) | 否 | 否 | 触摸事件的类型。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
 | id | number | 否 | 否 | 手指唯一标识符。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
-| x | number | 否 | 否 | 触摸点在事件响应组件为基准的[组件坐标系](../harmonyos-guides/arkui-glossary.md#组件坐标系)中的X坐标。  单位：vp  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
-| y | number | 否 | 否 | 触摸点在事件响应组件为基准的[组件坐标系](../harmonyos-guides/arkui-glossary.md#组件坐标系)中的Y坐标。  单位：vp  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
+| x | number | 否 | 否 | 触摸点在事件响应组件为基准的[组件坐标系](../harmonyos-guides/arkui-glossary.md#component-coordinate-system组件坐标系)中的X坐标。  单位：vp  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
+| y | number | 否 | 否 | 触摸点在事件响应组件为基准的[组件坐标系](../harmonyos-guides/arkui-glossary.md#component-coordinate-system组件坐标系)中的Y坐标。  单位：vp  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
 | windowX10+ | number | 否 | 否 | 触摸点在当前应用窗口坐标系中的X坐标。  单位：vp  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。  **模型约束：** 此接口仅可在Stage模型下使用。 |
 | windowY10+ | number | 否 | 否 | 触摸点在当前应用窗口坐标系中的Y坐标。  单位：vp  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。  **模型约束：** 此接口仅可在Stage模型下使用。 |
 | displayX10+ | number | 否 | 否 | 触摸点在当前应用屏幕坐标系中的X坐标。  单位：vp  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。  **模型约束：** 此接口仅可在Stage模型下使用。 |
@@ -138,7 +138,7 @@ getCurrentLocalPosition?(): Coordinate2D
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
 | touchObject | [TouchObject](ts-universal-events-touch.md#touchobject) | 否 | 否 | 历史点对应触摸事件的基础信息。 |
-| size | number | 否 | 否 | 历史点对应触摸事件中手指与屏幕的触摸区域大小。  默认值：0  取值范围：[0, +∞) |
+| size | number | 否 | 否 | 历史点对应触摸事件中手指与屏幕的触摸区域大小。  单位：px  默认值：0  取值范围：[0, +∞) |
 | force | number | 否 | 否 | 历史点对应触摸事件的压力大小。  默认值：0  取值范围：[0,65535)，压力越大，值越大。 |
 | timestamp | number | 否 | 否 | 历史点对应触摸事件的时间戳，表示触发事件时距离系统启动的时间间隔。  单位：ns |
 
@@ -228,7 +228,7 @@ struct TouchExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/IWUI2TmmR0mbX_sGUiPIrg/zh-cn_image_0000002806147000.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145953Z&HW-CC-Expire=31536000000&HW-CC-Sign=C45B503254133D6FFAC615701DA1812BF43A4FA42D3B766A90629CB7FA16662C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Dp9J6xfJQpS-MgP6XqEasQ/zh-cn_image_0000002838485461.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=020C7F0355CF65C47AA1AA1B7193CF912F99B83703DFC156F9F2A68C89B37D58)
 
 ### 示例2（获取组件实时位置）
 
@@ -263,4 +263,4 @@ struct GetCurrentLocalPositionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/wzEm344DR5qO1Cn7_pFKPA/zh-cn_image_0000002834386761.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145953Z&HW-CC-Expire=31536000000&HW-CC-Sign=03717EC0BC2A155259C18F2866B97601D81F9E3B75BDE99F93C552D1B84334FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/9sCBMRT5QA68xHmV-ZFbuA/zh-cn_image_0000002810365534.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=91D8747EFDD6DFDCC741F72720323A0F75E87540202D5C22AAF7B6D71FDC6B5D)

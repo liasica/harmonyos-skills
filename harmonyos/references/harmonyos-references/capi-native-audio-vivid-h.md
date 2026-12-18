@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_audio_vivid.h
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 头文件 > native_audio_vivid.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:54+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:14a49dc75a17d44281ce3bac7d0ec6ef008bc1404c8883bc08edeae39973ba5b
+scraped_at: 2026-12-19T07:33:30+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c063509f3f7bc57231ec937f036d3036bca9475d21782380bbface97df35ba96
 ---
 
 ## 概述
@@ -268,7 +268,7 @@ OH_AVErrCode OH_AudioVividMetaBuilder_CreateEmptyBuilder(OH_AudioVividMetaBuilde
 
 | 类型 | 说明 |
 | --- | --- |
-| [OH\_AVErrCode](capi-native-averrors-h.md#oh_averrcode) | * AV\_ERR\_OK：执行成功。  * AV\_ERR\_INVALID\_VAL：参数builder为空指针或无效。  * AV\_ERR\_UNSUPPORT：当前设备不支持此功能。  * AV\_ERR\_UNKNOWN：创建构建器失败，属于未知错误，请查看日志获取详细信息。 |
+| [OH\_AVErrCode](capi-native-averrors-h.md#oh_averrcode) | AV\_ERR\_OK：执行成功。  AV\_ERR\_INVALID\_VAL：参数builder为空指针或无效。  AV\_ERR\_UNSUPPORT：当前设备不支持此功能。  AV\_ERR\_UNKNOWN：创建构建器失败，属于未知错误，请查看日志获取详细信息。 |
 
 ### OH\_AudioVividMetaBuilder\_UpdateBaseMeta()
 
@@ -331,7 +331,7 @@ Audio Vivid元数据构造器内添加一个音频对象。添加音频对象后
 
 | 类型 | 说明 |
 | --- | --- |
-| [OH\_AVErrCode](capi-native-averrors-h.md#oh_averrcode) | * AV\_ERR\_OK：执行成功。  * AV\_ERR\_INVALID\_VAL：参数builder、objectIndex为空指针或无效。  * AV\_ERR\_UNKNOWN：添加对象失败，属于未知错误，请查看日志获取详细信息。 |
+| [OH\_AVErrCode](capi-native-averrors-h.md#oh_averrcode) | AV\_ERR\_OK：执行成功。  AV\_ERR\_INVALID\_VAL：参数builder、objectIndex为空指针或无效。  AV\_ERR\_UNKNOWN：添加对象失败，属于未知错误，请查看日志获取详细信息。 |
 
 ### OH\_AudioVividMetaBuilder\_RemoveObject()
 
@@ -356,4 +356,4 @@ OH_AVErrCode OH_AudioVividMetaBuilder_RemoveObject(OH_AudioVividMetaBuilder *bui
 
 | 类型 | 说明 |
 | --- | --- |
-| [OH\_AVErrCode](capi-native-averrors-h.md#oh_averrcode) | * AV\_ERR\_OK：执行成功。  * AV\_ERR\_INVALID\_VAL：  * 1. 参数builder为空指针或无效；  * 2. 参数objectIndex无效。 |
+| [OH\_AVErrCode](capi-native-averrors-h.md#oh_averrcode) | AV\_ERR\_OK：执行成功。  AV\_ERR\_INVALID\_VAL：  1. 参数builder为空指针或无效；  2. 参数objectIndex无效。 |

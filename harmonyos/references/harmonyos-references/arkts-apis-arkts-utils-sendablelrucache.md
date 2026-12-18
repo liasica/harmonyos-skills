@@ -3,20 +3,18 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (SendableLruCache)
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.utils (ArkTS工具库) > Class (SendableLruCache)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:08+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:55a88016dcd46a119e04778391aa0f611e9702c67676e110eaf8ba13bfbbf8f3
+scraped_at: 2026-12-19T07:30:18+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:937063e9a88d201c261c7119d01cb44f84704e17c2e85a96641a100f1df77448
 ---
 
 SendableLruCache在缓存空间不足时，会用新数据替换近期最少使用的数据。此设计基于资源访问的考虑：近期访问的数据可能在不久的将来再次访问，因此最少访问的数据价值最小，应优先移出缓存。SendableLruCache支持Sendable（可跨线程安全共享的）特性，可保存Sendable对象，确保跨线程安全访问。
 
 **说明** 
 
-本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-SendableLruCache首批接口从API version 18开始支持。
-
-此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+* 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* SendableLruCache首批接口从API version 18开始支持。
+* 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
 
 **装饰器类型：**@Sendable
 
@@ -396,7 +394,7 @@ put(key: K, value: V): V
 
 | 类型 | 说明 |
 | --- | --- |
-| V | 返回与添加的键关联的值。 |
+| V | 返回与添加的键关联的值；若要添加的键已存在，则返回传入的value值。 |
 
 **示例：**
 

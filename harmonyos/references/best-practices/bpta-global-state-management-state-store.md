@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-global-sta
 title: 基于StateStore的全局状态管理
 breadcrumb: 最佳实践 > 声明式语法 > 基于StateStore的全局状态管理
 category: best-practices
-scraped_at: 2026-12-16T17:15:16+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:3ef30921bbc015127033d0d48d52945c058447c44b50c1eb94b3427855168594
+scraped_at: 2026-12-19T07:35:24+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:031048fd04e4dbb53a4ae2ed8ad12369e478a9b6e4e962e5e7a7a7199397486c
 ---
 
 ## 概述
@@ -28,15 +28,15 @@ StateStore提供了下列功能特性：
 
 **图1** 待办列表效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/96tKi1wLQhCXKTf5FV95Gg/zh-cn_image_0000002806947566.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=A312CFB7ECA7C34ED8BD0E0CDB77B960A5C2B4929421B68F8BCD9B21C3EDA54E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/si9A4y-SRuOFeOeQAX7mVA/zh-cn_image_0000002838585717.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=9028D6824A5CBDCD4B1A0CE2CA0C6C6C1EA3A79E58710C13D6375CF5FBA3010D)
 
 新增和删除功能按钮分别位于两个兄弟组件中。在开发时，父组件需要维护一个listDatas列表，并通过@Link装饰器实现数据的双向同步，从而实现兄弟组件之间的状态同步。删除功能和新增功能逻辑分别由两个子组件处理，但是这两个组件都需要引入与UI渲染无关的listDatas数据，造成了状态与UI的高耦合。使得状态管理变得复杂，难以维护和扩展。组件结构图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/1DTOhMiMT0GtAOgROGOzaw/zh-cn_image_0000002806947562.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=A083A536CEC8E70BD86C40A9F2BB2930A9F14F2893892DC855847413069F39FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/WlDQd5KIRrSJcoRZNkWniw/zh-cn_image_0000002838705731.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ADBD19A66361181309F9A3FB18E6058CB6BB2039531736B9FB24716DC52B1B7)
 
 引入StateStore库后，开发者可以将listDatas数据存储在全局仓库（Store）中，组件从Store中获取数据进行UI渲染，并通过向Store发送事件来更新数据。这样，状态更新逻辑被集中管理，组件无需额外引入状态进行逻辑处理，从而实现了状态与UI的低耦合。组件结构图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/ZXukNXkHT8WuNumiCUy88g/zh-cn_image_0000002835547197.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CA85D29787DA0E52E48AD19AAA25C408B5732ED4B2D4C5A7C3BF3BB583EA2C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/rhOBihNxRTOT7j-XvqwgkQ/zh-cn_image_0000002810425812.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EF5DB31F0DBAE7E88238418C02DD7C2295F202C7746FB861AEDF478A7ACA3CA)
 
 ## 实现原理
 
@@ -45,14 +45,12 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 具体步骤如下
 
 1. @ObservedV2装饰类实现数据监听
-
 2. Store集中管理被观察对象
-
 3. 状态变更通过装饰器触发UI更新
 
 **图2** **运行原理图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/ZAl1bhIfRKSgiKE8d8ZYbA/zh-cn_image_0000002835387231.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=07C543F2D2774B99AF95326090D0753B05ECB114EF6D30DF1EFA30EB75C8DCB8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Hy3_tsiXSv2xdXNju74tCQ/zh-cn_image_0000002810585798.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=82CF2DC3298751E407F2C3642B9E48602A8A35B42C4AAADE8D6F2B89DEDEADC4)
 
 **核心概念解释**
 
@@ -65,9 +63,9 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 * Reducer：状态刷新逻辑处理函数
 
   Reducer是一个专门负责状态刷新逻辑的函数。它会根据传入的Action事件指令，对状态进行更新。每一个Action事件都携带着特定的指令，Reducer会根据这些指令来精确地修改状态。
-* Dispatch：事件分发方法
+* Dispatch()：事件分发方法
 
-  Dispatch是UI侧与Store进行交互的桥梁，也是UI侧触发状态更新的唯一途径。UI侧通过调用Dispatch()方法，将封装了事件类型的Action对象发送到Store，从而触发后续的状态更新流程。
+  Dispatch()是UI侧与Store进行交互的桥梁，也是UI侧触发状态更新的唯一途径。UI侧通过调用Dispatch()方法，将封装了事件类型的Action对象发送到Store，从而触发后续的状态更新流程。
 * Action：事件描述对象
 
   Action是一个用于描述指示发生了何种事件的对象。它包含了两个重要的属性：type和payload。type属性用于标识事件的类型，而payload属性则携带了事件相关的具体数据。通过这两个属性，Action能够完整地描述一个事件，并引导Reducer进行状态更新。
@@ -95,6 +93,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
    在组件内部，开发者通过调用Store对象的getState()方法来获取业务数据，并据此编写UI结构。这样，组件即可根据获取到的数据进行渲染。
 5. **组件UI的刷新**
+
    1. 创建Action事件对象
 
       这一步的目的是告诉store对象，你要做什么；例如，我们需要添加某个数据，则创建一个添加事件——AddAction。
@@ -115,7 +114,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
 **图3** **效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/vBKtyUNxRW-4U0GrwtUjew/zh-cn_image_0000002807107484.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B0CD20DC659883D6E908D7B31AEF82F7D72B5A00FEB4B6EF0BD446BFFBF9103 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/vgyh1CZhTd6j9pDRaJ0gZw/zh-cn_image_0000002838585719.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=02F4D42C9C8D099C41F3F87183E97084FF3DFFF1608AD675E487B8CF56270C5D)
 
 ### 开发步骤
 
@@ -123,7 +122,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
    使用@ObservedV2定义页面需要的数据TodoList、TodoItem。
 
-   ```screen
+   ```typescript
    @ObservedV2
    export class TodoStoreModel {
      @Trace public todoList: TodoItemData[] = [];
@@ -143,7 +142,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
    }
    ```
 
-   ```screen
+   ```typescript
    @ObservedV2
    export class TodoItemData {
      public id: number = NUM_0;
@@ -162,9 +161,10 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
    }
    ```
 2. 创建状态管理仓库
+
    * 定义状态更新事件类型Action
 
-     ```screen
+     ```typescript
      export default class TodoListActions {
        public static getTodoList: Action = StateStore.createAction('getTodoList');
        public static addTodoList: Action = StateStore.createAction('addTodoList');
@@ -174,9 +174,9 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
        // ...
      };
      ```
-   * 定义状态处理函数TodoReducer
+   * 定义状态处理函数TodoReducer()
 
-     ```screen
+     ```typescript
      export const todoReducer: Reducer<TodoStoreModel> = (state: TodoStoreModel, action: Action) => {
        let globalContent = GlobalContext.getInstance();
        uiContext = globalContent.getUIContext();
@@ -184,7 +184,6 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
          case TodoListActions.getTodoList.type:
            return async () => {
              state.todoList = (await RdbUtil.getInstance(uiContext?.getHostContext()!)).query();
-           };
          case TodoListActions.addTodoList.type:
            if (state.addTaskTextInputValue === '') {
              uiContext!.getPromptAction().showToast({ message: $r('app.string.empty') });
@@ -210,19 +209,20 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
      ```
    * 创建状态管理仓库
 
-     ```screen
+     ```typescript
      export const TODO_LIST_STORE_ID = 'todoListStore';
 
      export const todoStore: Store<TodoStoreModel> =
        StateStore.createStore(TODO_LIST_STORE_ID, new TodoStoreModel(), todoReducer, [logMiddleware]);
      ```
 3. 在UI中使用
+
    * 通过getState()方法拿到Store中的状态数据。
    * 使用dispatch()方法派发一个状态更新事件来刷新UI。
 
    如下例子中：Index组件内，通过getState()方法获取状态数据并绑定UI，通过dispatch()方法触发GetTodoList事件获取全量数据并更新状态；TodoItem子组件中通过dispatch()方法派发一个CompleteTodoItem事件来改变全局状态，将当前项设置为已完成。
 
-   ```screen
+   ```typescript
    @Entry
    @ComponentV2
    struct Index {
@@ -258,7 +258,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
    }
    ```
 
-   ```screen
+   ```typescript
    @ComponentV2
    export struct TodoItem {
      @Param @Require itemData: TodoItemData;
@@ -283,7 +283,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
    }
    ```
 
-通过StateStore库的使用，在UI上就没有任何状态更新逻辑，UI层面只需要关注界面描述和事件分发，保持了UI层的纯粹性。UI界面通过事件触发dispatch操作发送Action给Store来执行具体的逻辑，达到UI和状态解耦的效果。
+通过StateStore库的使用，在UI上就没有任何状态更新逻辑，UI层面只需要关注界面描述和事件分发，保持了UI层的纯粹性。UI界面通过事件触发dispatch()操作发送Action给Store来执行具体的逻辑，达到UI和状态解耦的效果。
 
 ## 子线程同步数据库
 
@@ -297,7 +297,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
 **图4** **效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/WMchWIyWRfKFrIsvza5WxQ/zh-cn_image_0000002835387227.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C3CD1DA38078A7CF068294F8F98D2D0F2134831F4F3D2CFBA958F97176FA719)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/FlSDDeusRsOjAjQEDPloxg/zh-cn_image_0000002838705733.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=A63B9F62BD97B21488068401898112E7768886A4BC57C425C4D526FE56095B6D)
 
 上图效果图中，用户点击同步数据库按钮，子线程去读写数据库，同时更新进度条。
 
@@ -305,7 +305,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
 1. 定义数据
 
-   ```screen
+   ```typescript
    @Sendable
    export class ToDoItemSendable implements lang.ISendable {
      public id: number;
@@ -331,7 +331,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
    * type: string，必选参数，用于描述当前的sendableAction的事件类型，需要在reducer中有对应的类型逻辑事件。
    * payload?: ESObject，可选参数，事件的参数。
 
-     ```screen
+     ```typescript
      @Concurrent
      async function concurrentUpdateProgress(context: Context, data: ToDoItemSendable[]): Promise<void> {
        const NUM_0: number = 0;
@@ -365,7 +365,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
    主线程中使用onReceiveData接收sendData发送的sendableAction事件，然后调用StateStore.receiveSendableAction来执行这个事件通知reducer修改状态。
 
-   ```screen
+   ```typescript
    export async function syncDatabase(): Promise<void> {
      try {
        const todos: TodoItemData[] = todoStore.getState().todoList;
@@ -384,7 +384,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
    ```
 4. Reducer定义数据操作逻辑
 
-   ```screen
+   ```typescript
    case TodoListActions.updateProgress.type:
      let item = state.syncTodoList.find(item => item.id === action.payload);
      item?.updateState(NUM_1);
@@ -397,7 +397,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
    ```
 5. UI渲染
 
-   ```screen
+   ```typescript
    @CustomDialog
    export struct AsyncProgressBuilder {
      controller: CustomDialogController;
@@ -429,12 +429,13 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
 在本节中，我们将通过日志埋点场景，展示如何利用中间件优雅地扩展状态管理功能。
 
-**图5** **日志效果图**  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Zmg6YhvzSnu7YhjrDmqPAw/zh-cn_image_0000002835547203.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FA3DF09C4058B27567EDCB3B76BF6365A883A7BE61DE9BE40C6780C388BABFE "单击放大")
+**图5** **日志效果图**
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/R8eVPlqySmmiHfX4W88dEA/zh-cn_image_0000002810425814.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=65EAC9A4584DDD2A938A5C090F5D24266C0507EFC425B3762E18AD36669C2404)
 
 **图6** **中间件执行流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/t6GUFm37QnSkMc8mnYnc0g/zh-cn_image_0000002807107480.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=90DA1252005C338F8FE54924F35EDC602BE780EBFE42C1944E94E074E69AB0B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/pLDwM_jvRGK1T39Fz_cNag/zh-cn_image_0000002810585800.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE50CF8CF1C83B08FC98833B74F4C53A85B009B4731370DB3B09729C6ABD2508)
 
 ### 开发步骤
 
@@ -442,7 +443,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
    开发者根据业务逻辑需要来实现beforeAction和afterAction两个钩子方法，分别在状态更新前后执行自定义逻辑。
 
-   ```screen
+   ```typescript
    export class MiddlewareInstance<T> extends Middleware<T> {
      public beforeAction: MiddlewareFuncType<T>;
      public afterAction: MiddlewareFuncType<T>;
@@ -465,7 +466,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
    ```
 2. 使用中间件
 
-   ```screen
+   ```typescript
    export const TODO_LIST_STORE_ID = 'todoListStore';
 
    export const todoStore: Store<TodoStoreModel> =

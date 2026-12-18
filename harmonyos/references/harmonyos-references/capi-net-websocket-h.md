@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-
 title: net_websocket.h
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > C API > 头文件 > net_websocket.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:07+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:613f75213185da4e78e4d44a1ea3676b468a96720c748616d50ef27f76697c0d
+scraped_at: 2026-12-19T07:32:36+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:4c96cea9ea51e45d7b60093e57a73270f31933b8f8cc56c680adf82512c83c4a
 ---
 
 ## 概述
@@ -192,12 +192,12 @@ int OH_WebSocketClient_Destroy(struct WebSocket *client)
 
 释放WebSocket连接上下文和资源。使用方式如下：
 
-1. 调用[WebSocket\_OnCloseCallback](capi-net-websocket-type-h.md#websocket_onclosecallback)订阅WebSocket连接关闭事件，并在该回调函数中调用[OH\_WebSocketClient\_Destroy](capi-net-websocket-h.md#oh_websocketclient_destroy)方法。
-2. 调用[OH\_WebSocketClient\_Close](capi-net-websocket-h.md#oh_websocketclient_close)关闭WebSocket连接。
+1. 调用[WebSocket\_OnCloseCallback](capi-net-websocket-type-h.md#websocket_onclosecallback)订阅WebSocket连接关闭事件，并在该回调函数中调用[OH\_WebSocketClient\_Destroy()](capi-net-websocket-h.md#oh_websocketclient_destroy)方法。
+2. 调用[OH\_WebSocketClient\_Close()](capi-net-websocket-h.md#oh_websocketclient_close)关闭WebSocket连接。
 
 **注意** 
 
-确保触发[WebSocket\_OnCloseCallback](capi-net-websocket-type-h.md#websocket_onclosecallback)回调后再调用该接口，否则系统内存资源被释放后可能出现socket泄露以及连接未关闭的情况。
+确保触发[WebSocket\_OnCloseCallback](capi-net-websocket-type-h.md#websocket_onclosecallback)回调后再调用该接口，否则系统内存资源被释放后可能出现socket泄漏以及连接未关闭的情况。
 
 **系统能力：** SystemCapability.Communication.NetStack
 

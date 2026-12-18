@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-dark-mode-
 title: 深色模式适配
 breadcrumb: 最佳实践 > 主题与样式 > 深色模式适配
 category: best-practices
-scraped_at: 2026-12-16T17:15:16+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:78e4652b565f7c315b9a34484c3149f06e1c5c1ad3a3d75cea9bfe143329301a
+scraped_at: 2026-12-19T07:35:24+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:e5b8fffa98eb92c72f401f6500163cd21e764566e01b7faf4d4a4c26cbe46b14
 ---
 
 ## 概述
@@ -26,23 +26,24 @@ content_hash: sha256:78e4652b565f7c315b9a34484c3149f06e1c5c1ad3a3d75cea9bfe14332
 
 **说明** 
 
-在进行资源定义时，需要在base目录与dark目录中定义同名的资源。例如在base/element/color.json文件中定义text\_color为黑色，在dark/element/color.json文件中定义text\_color为白色，那么当深浅色切换时，应用内使用了$('app.color.text\_color')作为颜色值的元素会自动切换到对应的颜色，而无需使用其他逻辑判断进行控制。
+在进行资源定义时，需要在base目录与dark目录中定义同名的资源。例如在base/element/color.json文件中定义text\_color为黑色，在dark/element/color.json文件中定义text\_color为白色，那么当深浅色切换时，应用内使用了$r('app.color.text\_color')作为颜色值的元素会自动切换到对应的颜色，而无需使用其他逻辑判断进行控制。
 
 一般情况下深浅色模式切换不会导致应用界面产生结构上的变化，而是保持应用界面结构一致的同时展示不同的主题配色、配图等，使得整个应用在切换到深色模式后依然保持自然美观。以下为深色模式适配的UX示例。
 
-**图1** 深色模式适配UX示例图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/T-GF5Y8tRha3UOAZl3ch5w/zh-cn_image_0000002807108594.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F6E21B0D0F84B03C626367888771EE2688958136034AA95E415C856B4AD7EA4 "单击放大")
+**图1** 深色模式适配UX示例图
 
-从图1中可以看到，在应用进行深色模式适配过程中主要的适配项有[颜色资源适配](bpta-dark-mode-adaptation.md#section1292642062514)、[媒体资源适配](bpta-dark-mode-adaptation.md#section07671855272)、[状态栏适配](bpta-dark-mode-adaptation.md#section1618831013284)，除此之外若应用内使用了Web组件加载Web页面，那么还需实现[Web页面适配深色模式](bpta-dark-mode-adaptation.md#section157048320276)。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/2AGCDFGHSR-kgq43pseV8A/zh-cn_image_0000002838705777.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C573F3FC606B859DE51F221D6C4AA2DE33C00BFD492E836175437764AA76D5E)
+
+从图1中可以看到，在应用进行深色模式适配过程中主要的适配项有[颜色资源适配](bpta-dark-mode-adaptation.md#颜色资源适配)、[媒体资源适配](bpta-dark-mode-adaptation.md#媒体资源适配)、[状态栏适配](bpta-dark-mode-adaptation.md#状态栏适配)，除此之外若应用内使用了Web组件加载Web页面，那么还需实现[Web页面适配深色模式](bpta-dark-mode-adaptation.md#web页面适配深色模式)。
 
 目前应用向用户提供的深浅色模式切换有以下两种方式。
 
 * 应用跟随系统深浅色模式切换
 
-  实现上，需要开发者使用[ApplicationContext.setColorMode()](../doccenter-references/api/js-apis-inner-application-applicationcontext.md#applicationcontextsetcolormode11)方法将[ColorMode](../harmonyos-references/js-apis-app-ability-configurationconstant.md#colormode)设置为COLOR\_MODE\_NOT\_SET（未设置颜色模式），然后应用在运行过程中就可以自动感知到系统颜色模式切换，若应用完成了深浅色模式适配，将自动切换到对应的颜色模式。
+  实现上，需要开发者使用[ApplicationContext.setColorMode()](../harmonyos-references/js-apis-inner-application-applicationcontext.md#applicationcontextsetcolormode11)方法将[ColorMode](../harmonyos-references/js-apis-app-ability-configurationconstant.md#colormode)设置为COLOR\_MODE\_NOT\_SET（未设置颜色模式），然后应用在运行过程中就可以自动感知到系统颜色模式切换，若应用完成了深浅色模式适配，将自动切换到对应的颜色模式。
 * 应用内提供手动控制深浅色的开关供用户自行选择
 
-  实现上，切换深色模式需要调用[setColorMode()](../harmonyos-references/js-apis-inner-application-applicationcontext.md#applicationcontextsetcolormode11)方法将[ColorMode](../harmonyos-references/js-apis-app-ability-configurationconstant.md#colormode)设置为COLOR\_MODE\_DARK（深色模式），切换浅色模式需要将[ColorMode](../harmonyos-references/js-apis-app-ability-configurationconstant.md#colormode)设置为COLOR\_MODE\_LIGHT（浅色模式），这样就可以完成对应用深浅色的手动控制。
+  实现上，切换深色模式需要调用[ApplicationContext.setColorMode()](../harmonyos-references/js-apis-inner-application-applicationcontext.md#applicationcontextsetcolormode11)方法将[ColorMode](../harmonyos-references/js-apis-app-ability-configurationconstant.md#colormode)设置为COLOR\_MODE\_DARK（深色模式），切换浅色模式需要将[ColorMode](../harmonyos-references/js-apis-app-ability-configurationconstant.md#colormode)设置为COLOR\_MODE\_LIGHT（浅色模式），这样就可以完成对应用深浅色的手动控制。
 
 综上分析，深色模式适配内容如下表所示。
 
@@ -50,9 +51,9 @@ content_hash: sha256:78e4652b565f7c315b9a34484c3149f06e1c5c1ad3a3d75cea9bfe14332
 
 | 适配项 | 适配内容 | 适配方式 |
 | --- | --- | --- |
-| 颜色资源适配 | 组件背景色，字体颜色等 | 1. 使用受支持的系统资源 2. 使用color.json资源文件 |
-| 媒体资源适配 | 应用内使用到的图片、图标等 | 1. SVG类型图标可使用[fillColor()](../harmonyos-references/ts-basic-components-image.md#fillcolor)属性 2. 使用media资源目录 |
-| 状态栏适配 | 深浅模式下不同的状态栏表现，包括状态栏的背景色以及状态栏内时间等内容的字体颜色 | 1. [对应用背景色进行深浅色适配](bpta-dark-mode-adaptation.md#li11588855163020) 2. [根据当前深浅色状态动态设置状态栏字体颜色](bpta-dark-mode-adaptation.md#li6588125519306) |
+| 颜色资源适配 | 组件背景色，字体颜色等 | 1. 使用受支持的系统资源  2. 使用color.json资源文件 |
+| 媒体资源适配 | 应用内使用到的图片、图标等 | 1. SVG类型图标可使用[fillColor()](../harmonyos-references/ts-basic-components-image.md#fillcolor)属性  2. 使用media资源目录 |
+| 状态栏适配 | 深浅模式下不同的状态栏表现，包括状态栏的背景色以及状态栏内时间等内容的字体颜色 | 1. 对应用背景色进行深浅色适配  2. 根据当前深浅色状态动态设置状态栏字体颜色  参考[状态栏适配](bpta-dark-mode-adaptation.md#状态栏适配) |
 | Web内容适配 | 应用内使用Web组件加载的Web页面 | 参考[Web深色模式适配](../harmonyos-guides/web-set-dark-mode.md) |
 
 ## 深色模式适配
@@ -67,10 +68,11 @@ content_hash: sha256:78e4652b565f7c315b9a34484c3149f06e1c5c1ad3a3d75cea9bfe14332
 | --- | --- |
 |  |  |
 
-表2中页面效果在浅色模式下显示正常，但是当切换到深色模式后 ，弹窗内文字与背景色的对比度低于5:1，用户识别弹窗内容困难。上述效果的关键问题在于使用自定义弹窗时，若未手动指定弹窗背景色，系统默认对弹窗背景色做了深浅色适配，但是系统无法对弹窗内容（特别是开发者的自定义内容）自动适配深色模式，于是当系统切换到深色模式下，弹窗背景色自动深色，而弹窗内容保持与浅色模式一致的颜色，导致内容无法看清，该类问题对应解决方案有以下两种。
+表2中页面效果在浅色模式下显示正常，但是当切换到深色模式后，弹窗内文字与背景色的对比度低于5:1，用户识别弹窗内容困难。上述效果的关键问题在于使用自定义弹窗时，若未手动指定弹窗背景色，系统默认对弹窗背景色做了深浅色适配，但是系统无法对弹窗内容（特别是开发者的自定义内容）自动适配深色模式，于是当系统切换到深色模式下，弹窗背景色自动变为深色，而弹窗内容保持与浅色模式一致的颜色，导致内容无法看清，该类问题对应解决方案有以下两种。
 
-* 方式一：使用系统资源（优先建议）。使用受支持的系统资源会自动适配深色模式，开发者可以通过[HarmonyOS Symbol](../design-guides/system-icons-0000001929854962.md)、[系统基础与语义 Token 全量表](../design-guides/color-0000001776857164.md#section17672143841113)获取系统图标、颜色等资源信息。
+* 方式一：使用系统资源（优先建议）。使用受支持的系统资源，应用会自动适配深色模式，开发者可以通过[HarmonyOS Symbol](../design-guides/system-icons-0000001929854962.md)、[系统基础与语义 Token 全量表](../design-guides/color-0000001776857164.md#section17672143841113)获取系统图标、颜色等资源信息。
 * 方式二：使用自定义主题，若开发者需要定制在深浅色模式下不同的颜色表现，就需要使用自定义主题，以下为具体实现步骤参考。
+
   1. 在src/main/resources/base/element/color.json文件中定义页面元素在浅色模式下的颜色值，此处定义了弹窗内文字在浅色模式下颜色为黑色。
 
      ```json
@@ -97,7 +99,7 @@ content_hash: sha256:78e4652b565f7c315b9a34484c3149f06e1c5c1ad3a3d75cea9bfe14332
      ```
   3. 在代码中引用自定义的颜色资源值，使用[$r](../harmonyos-references/js-apis-arkui-resource.md#r)加载自定义颜色资源，系统将自动在应用深浅色变化时，加载对应限定词目录下的资源文件，从而改变页面元素的颜色完成深浅色适配。此处定义了弹窗内文字颜色为text\_color。
 
-     ```screen
+     ```typescript
      @Entry
      @Component
      struct Index {
@@ -147,10 +149,11 @@ content_hash: sha256:78e4652b565f7c315b9a34484c3149f06e1c5c1ad3a3d75cea9bfe14332
 | --- | --- |
 |  |  |
 
-上述错误示例效果的关键问题在于对于应用内的图标并未做深色模式下的适配，于是图标的颜色在深浅色下始终不变。而深色模式下，图标颜色与背景色对比度过低，导致用户无法看清应用内图标。该类问题对应解决方案有以下两种。
+上述错误示例效果的关键在于应用内的图标并未做深色模式下的适配，于是图标的颜色在深浅色下始终不变。而深色模式下，图标颜色与背景色对比度过低，导致用户无法看清应用内图标。该类问题对应解决方案有以下两种。
 
-* 方式一：若适配简单图标并且图标格式为SVG类型，那么只需要结合[颜色资源适配](bpta-dark-mode-adaptation.md#section1292642062514)并使用Image组件的fillColor属性（若使用Symbol则使用[SymbolGlyph](../doccenter-references/api/ts-basic-components-symbolglyph.md)的fontColor属性），在不同的深浅色下设置为不同的填充色即可完成深色模式的适配。
+* 方式一：若适配简单图标并且图标格式为SVG类型，那么只需要结合[颜色资源适配](bpta-dark-mode-adaptation.md#颜色资源适配)并使用Image组件的fillColor属性（若使用Symbol则使用[SymbolGlyph](../doccenter-references/api/ts-basic-components-symbolglyph.md)的fontColor属性），在不同的深浅色下设置为不同的填充色即可完成深色模式的适配。
 * 方式二：若需要适配图片或适配图标，但图标不为SVG类型，那么就需要使用资源目录的方式进行深色模式的适配，具体实现步骤参考如下。
+
   1. 在src/main/resources/base/media目录中放入浅色模式下的图片资源，并按需重命名。
   2. 在src/main/resources/dark/media目录中放入深色模式下的图片资源（若有不存在的目录需自行创建），并保证资源名称与上一步放入的资源名称一致。
   3. 在代码中使用Image组件加载对应的图片资源，此处放入资源名称为bell。
@@ -189,16 +192,17 @@ content_hash: sha256:78e4652b565f7c315b9a34484c3149f06e1c5c1ad3a3d75cea9bfe14332
 
 ### 状态栏适配
 
-状态栏适配即在深浅色模式下，采用不同的状态栏背景色与字体颜色。若应用未启用沉浸式布局（[Immersive Layout：沉浸式布局](../doccenter-capabilities/window-terminology.md#immersive-layout沉浸式布局)），那么默认情况下，浅色模式下状态栏为白底黑字，深色模式下状态栏为黑底白字。当应用启用了沉浸式，状态栏背景色与应用背景色保持一致，而状态栏文字默认在浅色模式下显示黑色，在深色模式下切换成白色。此时如果应用在浅色模式下设置了偏暗的背景或在深色模式下设置了偏亮的背景，都会造成状态栏背景色与状态栏字体颜色对比度过低而显示异常。错误效果示例见图2。
+状态栏适配即在深浅色模式下，采用不同的状态栏背景色与字体颜色。若应用未启用沉浸式布局（[Immersive Layout；沉浸式布局](../harmonyos-guides/window-terminology.md#immersive-layout沉浸式布局)），那么默认情况下，浅色模式下状态栏为白底黑字，深色模式下状态栏为黑底白字。当应用启用了沉浸式，状态栏背景色与应用背景色保持一致，而状态栏文字默认在浅色模式下显示黑色，在深色模式下切换成白色。此时如果应用在浅色模式下设置了偏暗的背景或在深色模式下设置了偏亮的背景，都会造成状态栏背景色与状态栏字体颜色对比度过低而显示异常。错误效果示例见图2。
 
-**图2** 状态栏适配错误效果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/8gzQ8YjWTHigATZ19kGW2Q/zh-cn_image_0000002835548317.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBF772C0EB2E86997D79580F6AEFCD72E521902DBCECC826A2AA3330A857AA67 "单击放大")
+**图2** 状态栏适配错误效果
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/hZhCn4y_T4CTXYiTjcEBVg/zh-cn_image_0000002810425862.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C7CF347386275C07683D922EF47475C9ABBE548344ACC9B97F7BEB8393D785D)
 
 上述错误效果的主要问题在于页面的背景色固定为黑色，当系统切换到浅色模式后，状态栏文字默认切换到黑色，此时状态栏背景色与文字颜色一致，对比度过低，于是状态栏中的文字就不可见了，此类问题对应解决方案有以下两种。
 
-* 若背景色可以做深浅色适配，则采用[颜色资源适配](bpta-dark-mode-adaptation.md#section1292642062514)的方案对应用背景色进行适配，背景色适配时需考虑到状态栏文字在深浅色模式下的默认表现。
+* 若背景色可以做深浅色适配，则采用[颜色资源适配](bpta-dark-mode-adaptation.md#颜色资源适配)的方案对应用背景色进行适配，背景色适配时需考虑到状态栏文字在深浅色模式下的默认表现。
 
-  ```screen
+  ```typescript
   // src/main/ets/pages/Index.ets
   @Entry
   @Component
@@ -215,7 +219,8 @@ content_hash: sha256:78e4652b565f7c315b9a34484c3149f06e1c5c1ad3a3d75cea9bfe14332
   }
   ```
 * 若背景色无法做深浅色适配，或做了深浅色适配，但是背景的沉浸式颜色与默认的状态栏文字颜色对比度较低，这种情况下需要获取当前的深浅色状态并动态设置状态栏字体颜色。
-  1. 在EntryAbility中获取并维护当前深浅色状态，在onCreate()时将当前colorMode放在AppStorage中，并在系统环境变量发生变化会触发的[Ability.onConfigurationUpdate()](../doccenter-references/api/js-apis-app-ability-ability.md#abilityonconfigurationupdate)回调中动态更新深浅色状态。
+
+  1. 在EntryAbility中获取并维护当前深浅色状态，在onCreate()时将当前colorMode放在[AppStorage：应用全局的UI状态存储](../doccenter-capabilities/arkts-appstorage.md)中，在系统环境变量发生变化时触发的[Ability.onConfigurationUpdate()](../harmonyos-references/js-apis-app-ability-ability.md#abilityonconfigurationupdate)回调中动态更新深浅色状态。
 
      ```typescript
      export default class EntryAbility extends UIAbility {
@@ -283,8 +288,9 @@ content_hash: sha256:78e4652b565f7c315b9a34484c3149f06e1c5c1ad3a3d75cea9bfe14332
      }
      ```
 
-**图3** 状态栏适配深色模式后效果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/DL6CVtjaQfKiLE4z_G_Fbg/zh-cn_image_0000002807108590.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3CF1515B050F60A71A406A903CCF1D3E10096AA3A3F134A49386F0208B3B221 "单击放大")
+**图3** 状态栏适配深色模式后效果
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/BL6SCE-7SZel4Xgr94b1wQ/zh-cn_image_0000002810585850.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C9DFD20EBE2E11784F48DB4E6133DEC67792258E6F457B1A08F0725DA7AF30D)
 
 ### Web页面适配深色模式
 
@@ -304,7 +310,7 @@ Web页面的内容不会自动跟随系统颜色模式进行切换。
 
 **解决措施**
 
-参考[上述适配过程](bpta-dark-mode-adaptation.md#section1292642062514)对弹窗内容进行适配。
+参考[颜色资源适配](bpta-dark-mode-adaptation.md#颜色资源适配)对弹窗内容进行适配。
 
 ### 媒体资源适配时显示文件已存在
 

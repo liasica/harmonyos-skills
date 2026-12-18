@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-glossar
 title: ArkTS术语
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:14+08:00
-doc_updated_at: 2026-06-12
-content_hash: sha256:3b9675af13e7ca46b5115fdee6ee0c124935a0fcb83923080b181285c1b80872
+scraped_at: 2026-12-19T07:27:07+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:9b2b0df16ce2af098adfa500217eaa6f280a50170fdf2db36dfb8412babf2e52
 ---
 
 ## A
@@ -26,7 +26,7 @@ ArkTS提供的Sendable对象序列化与反序列化工具，功能类似于JSON
 
 ### es2abc
 
-ArkTS源码到ArkTS字节码（abc文件）的编译器。负责将ArkTS源代码编译生成方舟字节码，是ArkCompiler编译工具链的核心组件之一。
+ArkTS源码到方舟字节码（abc文件）的编译器。负责将ArkTS源代码编译生成方舟字节码，是ArkCompiler编译工具链的核心组件之一。
 
 ## S
 

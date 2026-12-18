@@ -3,18 +3,17 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (ArrayBuffer)
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.collections (ArkTS容器集) > Class (ArrayBuffer)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:05+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:15027323e2a0e31540a902746740392b37f4f8aad4d8d0677b47f38c154c8de8
+scraped_at: 2026-12-19T07:30:14+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:9e3efa6336a817ea0f5fffae5ee60b6caf520e2ab5a6ee2db398f3d461b647c6
 ---
 
 ArkTS TypedArray（[Int8Array](arkts-apis-arkts-collections-int8array.md)、[Uint8Array](arkts-apis-arkts-collections-uint8array.md)、[Int16Array](arkts-apis-arkts-collections-int16array.md)、[Uint16Array](arkts-apis-arkts-collections-uint16array.md)、[Int32Array](arkts-apis-arkts-collections-int32array.md)、[Uint32Array](arkts-apis-arkts-collections-uint32array.md)、[Uint8ClampedArray](arkts-apis-arkts-collections-uint8clampedarray.md)、[Float32Array](arkts-apis-arkts-collections-float32array.md)）的底层数据结构。
 
 **说明** 
 
-本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+* 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
 
 **装饰器类型：**@Sendable
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-w
 title: 代扣结果回调通知
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 直连商户 > 签约代扣 > 代扣结果回调通知
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:05+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:2b29e631b0272cd1952892d0c4ef90dc91b31720c029365074a6fd6602ce6236
+scraped_at: 2026-12-19T07:34:55+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:fcc9f889f1974c8258787ccfa1c50ae1406ea21ab608cef3156d9ebda5b607ac
 ---
 
 ## 功能介绍
@@ -61,7 +61,7 @@ content_hash: sha256:2b29e631b0272cd1952892d0c4ef90dc91b31720c029365074a6fd6602c
 
 ## 请求示例
 
-```json
+```http
 POST /hw/pay/callback HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 {
@@ -103,7 +103,7 @@ Content-Type: application/json;charset=UTF-8
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

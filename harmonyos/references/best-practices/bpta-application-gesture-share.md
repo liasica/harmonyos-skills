@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-applicatio
 title: 隔空传送快速分享
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 隔空传送快速分享
 category: best-practices
-scraped_at: 2026-12-16T17:15:14+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:e22e860226ccffc919b41b4b097baa6f9fa6073cb170944fd6547d828a86345e
+scraped_at: 2026-12-19T07:35:22+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:0ea87b0ddc88a8cc7a0c1d9985d1d95e646802f701bc5569cc118447c0a1fb41
 ---
 
 ## 概述
 
 [Share Kit（分享服务）](../harmonyos-guides/share-kit-guide.md)提供隔空传送分享，支持用户通过“一抓一放”手势实现跨设备文件分享（图片、视频、文档等）以及跨设备链接分享。
 
-|  |  |
+| 场景 | 效果图 |
 | --- | --- |
 | 隔空传送分享文件 | 通过隔空传送手势触发文件分享，接收端为手机、平板设备会将媒体文件存储至图库，非媒体文件存储至文件管理器，接收端为电脑设备则会将媒体以及非媒体文件存储至文件管理器。 |
 | 隔空传送分享链接 | 通过隔空传送手势触发分享App Linking链接，接收端已安装应用可直接打开应用查看内容。 |
@@ -21,7 +21,7 @@ content_hash: sha256:e22e860226ccffc919b41b4b097baa6f9fa6073cb170944fd6547d828a8
 
 ### 关键技术
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/2dPRx2CGRfOr4InsXCBRUA/zh-cn_image_0000002806947434.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=11B9AA2063590D080B6A03116A6AB1D247E733B8D7A0C64A1594EBCC95FD4868 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/JFc1jnM3RweGP6RMnkRZXg/zh-cn_image_0000002810587114.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6A7C4E25437D8AE2F1C0A568EE02855A8692890209973F6D616D0F81771340E)
 
 隔空传送基于分享服务，允许用户通过简单的“一抓一放”手势实现跨设备分享，当前支持手机、平板、电脑，使用体验一致，应用接入只需监听harmonyShare.on('gesturesShare')方法。
 
@@ -35,14 +35,15 @@ content_hash: sha256:e22e860226ccffc919b41b4b097baa6f9fa6073cb170944fd6547d828a8
 
 ### 开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/XM8QHrqLSeynZDzU5rUUqQ/zh-cn_image_0000002835387095.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAEF1D6082A94A69E8FDD24A89C7CBDC37C65C44B21E9380542E4F33FCDC2753 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/o95bWhpyRwme32lKyoWcqA/zh-cn_image_0000002838707049.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=C819B99CBD121E8BA716431C57183D63D025A961EFEEE81A4B279D27FAFC0CED)
 
-1. **分享注册监听与取消监听**：在分享页面的生命周期函数（如aboutToAppear或onPageShow）中，注册 harmonyShare.on('gesturesShare') 事件监听，以监听隔空传送事件。当页面即将隐藏或应用退至后台时，通过harmonyShare.off('gesturesShare')取消该监听。
+1. **分享注册监听与取消监听**：在分享页面的生命周期函数（如aboutToAppear或onPageShow）中，注册harmonyShare.on('gesturesShare')事件监听，以监听隔空传送事件。当页面即将隐藏或应用退至后台时，通过harmonyShare.off('gesturesShare')取消该监听。
 2. **构建分享数据**：定义需要分享的数据[SharedData](../harmonyos-references/share-system-share.md#shareddata)。
-3. **分享数据**：在监听回调中调用[share()](../harmonyos-references/share-harmony-share.md#share)方法来分享数据。
+3. **分享数据**：在监听回调中调用[share](../harmonyos-references/share-harmony-share.md#share)()方法来分享数据。
 4. **文件接收策略及对端跳转处理**：
-   1. **文件分享**：隔空传送文件分享的接收由对端系统处理，见[文件接收策略](bpta-application-gesture-share.md#section177815256291)。
-   2. **链接分享**：隔空传送链接分享需[配置App Linking](bpta-application-gesture-share.md#section1685558173015)并在接收端进行数据处理参考[对端跳转处理](bpta-application-gesture-share.md#section20788652163113)。
+
+   1. **文件分享**：隔空传送文件分享的接收由对端系统处理，见[文件接收策略](bpta-application-gesture-share.md#文件接收策略)。
+   2. **链接分享**：隔空传送链接分享需[配置App Linking](bpta-application-gesture-share.md#配置app-linking)并在接收端进行数据处理参考[对端跳转处理](bpta-application-gesture-share.md#对端跳转处理)。
 
 **说明** 
 
@@ -54,15 +55,11 @@ content_hash: sha256:e22e860226ccffc919b41b4b097baa6f9fa6073cb170944fd6547d828a8
 
 ### 分享注册监听与取消监听
 
-[harmonyShare（华为分享）](../harmonyos-references/share-harmony-share.md)模块提供了隔空传送分享事件的监听方法[on('gesturesShare')](../harmonyos-references/share-harmony-share.md#ongesturesshare)及取消监听的方法[off('gesturesShare')](../harmonyos-references/share-harmony-share.md#ongesturesshare)。
+[harmonyShare（华为分享）](../harmonyos-references/share-harmony-share.md)模块提供了隔空传送分享事件的监听方法[on('gesturesShare')](../harmonyos-references/share-harmony-share.md#ongesturesshare)及取消监听的方法[off('gesturesShare')](../doccenter-references/api/share-harmony-share.md#offgesturesshare)。
 
 **说明** 
 
-隔空传送监听方法：
-
-```screen
-on(event: 'gesturesShare', capability: SendCapabilityRegistry, callback: Callback<SharableTarget>): void
-```
+隔空传送监听方法：on(event: 'gesturesShare', capability: SendCapabilityRegistry, callback: Callback<SharableTarget>): void。
 
 该方法需传入capability参数，类型为[SendCapabilityRegistry](../harmonyos-references/share-harmony-share.md#sendcapabilityregistry)，继承自[BaseCapabilityRegistry](../harmonyos-references/share-harmony-share.md#basecapabilityregistry)。其包含windowId属性，需要传入当前应用的窗口ID。在电脑或平板自由窗口模式中，系统会根据窗口ID判断当前应用是否获取了窗口焦点。只有在获取焦点后，当用户触发隔空传送事件时，才会触发应用注册的隔空传送方法。
 
@@ -81,7 +78,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 import { FileData, ShareType, VIDEO_SOURCES } from './FileData';
 ```
 
-将隔空传送监听方法[on('gesturesShare')](../harmonyos-references/share-harmony-share.md#ongesturesshare)封装为immersiveListening()，取消监听的方法[off('gesturesShare')](../harmonyos-references/share-harmony-share.md#ongesturesshare)封装为immersiveDisableListening()。在分享页面可通过初始化ShareModel类并调用immersiveListening()方法来启动监听，调用immersiveDisableListening()方法取消监听。
+将隔空传送监听方法[on('gesturesShare')](../harmonyos-references/share-harmony-share.md#ongesturesshare)封装为immersiveListening()，取消监听的方法[off('gesturesShare')](../doccenter-references/api/share-harmony-share.md#offgesturesshare)封装为immersiveDisableListening()。在分享页面可通过初始化ShareModel类并调用immersiveListening()方法来启动监听，调用immersiveDisableListening()方法取消监听。
 
 ```typescript
 /**
@@ -188,7 +185,7 @@ export struct FileSharePageComponent {
 **说明** 
 
 * uri是指要分享的文件URI，而非文件路径，例如沙箱路径content.fileDir，应通过[fileUri.getUriFromPath](../harmonyos-references/js-apis-file-fileuri.md#fileurigeturifrompath)获取其URI。
-* utd则是当前文件的标准化数据类型（[UTD预置列表](../doccenter-capabilities/uniform-data-type-list.md)），需要传入与分享的数据匹配的类型，以便系统匹配精确的目标应用，推荐使用[uniformTypeDescriptor.getUniformDataTypeByFilenameExtension](../harmonyos-references/js-apis-data-uniformtypedescriptor.md#uniformtypedescriptorgetuniformdatatypebyfilenameextension11)方法，通过给定的文件后缀名查询标准化数据类型的ID。
+* utd则是当前文件的[UTD预置列表](../harmonyos-guides/uniform-data-type-list.md)，需要传入与分享的数据匹配的类型，以便系统匹配精确的目标应用，推荐使用[uniformTypeDescriptor.getUniformDataTypeByFilenameExtension](../harmonyos-references/js-apis-data-uniformtypedescriptor.md#uniformtypedescriptorgetuniformdatatypebyfilenameextension11)()方法，通过给定的文件后缀名查询标准化数据类型的ID。
 
 在ShareModel模块中定义getShareRecord()方法，用于根据当前的文件类型构建分享数据。定义getFileShareData()方法，当需要分享多个文件时，该方法会通过循环处理来获取分享数据。
 
@@ -253,20 +250,20 @@ public immersiveCallback(target: harmonyShare.SharableTarget, shareType: ShareTy
 
 ### 文件接收策略
 
-分享接收端接收数据时遵循统一规则，详情请参考[目标设备接收分享数据一步直达体验](../harmonyos-guides/share-access-one-step.md)。当传入的分享参数utd为uniformTypeDescriptor.UniformDataType.IMAGE且文件确认为图片文件时，接收端为phone、tablet设备时默认将其存储在图库中。当传入的utd为uniformTypeDescriptor.UniformDataType.FILE时，文件会默认存储到文件管理中。接收端为PC/2in1设备类型时则会将媒体以及非媒体文件存储至文件管理器。系统预置了常用类型，详情可参考[UTD预置列表](../harmonyos-guides/uniform-data-type-list.md)。
+分享接收端接收数据时遵循统一规则，详情请参考[目标设备接收分享数据一步直达体验](../harmonyos-guides/share-access-one-step.md)。当传入的分享参数utd为uniformTypeDescriptor.UniformDataType.IMAGE且文件确认为图片文件时，接收端为phone、tablet设备时默认将其存储在图库中。当传入的utd为uniformTypeDescriptor.UniformDataType.FILE时，文件会默认存储到文件管理中。接收端为电脑时则会将媒体以及非媒体文件存储至文件管理器。系统预置了常用类型，详情可参考[UTD预置列表](../harmonyos-guides/uniform-data-type-list.md)。
 
 ## 分享链接
 
-开发者可以通过分享 AppLinking 链接实现应用间的无缝跳转和内容精准直达。当用户通过隔空传送分享链接时，接收端接收链接后：
+开发者可以通过分享App Linking链接实现应用间的无缝跳转和内容精准直达。当用户通过隔空传送分享链接时，接收端接收链接后：
 
 * 如果目标应用已安装，将直接启动目标应用。
 * 如果目标应用未安装，将直接跳转到应用市场或启动浏览器打开网页查看内容。
 
-详情请参考碰一碰视频分享[典型场景](bpta-application-knock-video-share.md#section95975396464)章节。
+详情请参考碰一碰视频分享[典型场景](bpta-application-knock-video-share.md#典型场景)章节。
 
 ### 分享注册监听及取消监听
 
-分享链接的注册监听及取消监听与分享文件章节下的[分享注册监听与取消监听](bpta-application-gesture-share.md#section18279162912273)处理过程一致，开发者可参考分享文件这一章节的内容，在调用immersiveListening()方法需传入ShareType.LINK\_SHARE来注册链接分享事件监听，调用this.shareModel.immersiveDisableListening()来取消监听。
+分享链接的注册监听及取消监听与分享文件章节下的[分享注册监听与取消监听](bpta-application-gesture-share.md#分享注册监听与取消监听)处理过程一致，开发者可参考分享文件这一章节的内容，在调用immersiveListening()方法需传入ShareType.LINK\_SHARE来注册链接分享事件监听，调用this.shareModel.immersiveDisableListening()来取消监听。
 
 在分享链接页面，当用户点击不同的视频集数时，会触发onClick()方法。在该方法中，调用setVideoIndex()方法将当前集数存储到shareModel实例中，以便在生成分享链接时使用。
 
@@ -329,7 +326,7 @@ export struct LinkSharePageComponent {
 
 **说明** 
 
-* utd需设置为uniformTypeDescriptor.UniformDataType.HYPERLINK，表示分享内容为链接；content设置为[配置App Linking](bpta-application-gesture-share.md#section1685558173015)章节中配置的链接，链接中拼接视频唯一标识符videoIndex。
+* utd需设置为uniformTypeDescriptor.UniformDataType.HYPERLINK，表示分享内容为链接；content设置为[配置App Linking](bpta-application-gesture-share.md#配置app-linking)章节中配置的链接，链接中拼接视频唯一标识符videoIndex。
 * 为提升分享预览模板缩略图的清晰度和整体用户体验，建议开发者优先使用thumbnailUri参数设置缩略图。尽管thumbnailUri和thumbnail两个参数均可实现缩略图效果，但thumbnail参数因大小限制为32KB，实际应用中可能导致图片模糊，影响用户体验。因此，采用thumbnailUri指定高质量缩略图更为推荐。
 
 ```typescript
@@ -357,7 +354,7 @@ getLinkShareData(): systemShare.SharedData {
 
 开发者可参考[使用App Linking实现应用间跳转](../harmonyos-guides/app-linking-startup.md)进行配置和使用。例如，此处配置的App Linking的链接为：www.example.com，开发者需在entry模块的module.json5中进行如下配置：
 
-```typescript
+```json5
 {
   "module": {
     // ...
@@ -400,9 +397,9 @@ getLinkShareData(): systemShare.SharedData {
 
 ### 对端跳转处理
 
-当对端设备已安装应用并收到分享的 App Linking 链接后，系统会拉起应用。根据应用是否已在运行，有以下两种情况需处理：
+当对端设备已安装应用并收到分享的App Linking链接后，系统会拉起应用。根据应用是否已在运行，有以下两种情况需处理：
 
-应用未运行：此时跳转应用，应在onCreate()方法中获取链接中的视频唯一标识符videoIndex并存储到AppStorage中。同时存储GesturesShare\_isShareLink为true，表示当前应用通过分享系统启动，以便于跳转到隔空传送链接分享页面播放视频。
+应用未运行：此时跳转应用，应在onCreate()方法中获取链接中的视频唯一标识符videoIndex并存储到AppStorage中，同时存储GesturesShare\_isShareLink为true，表示当前应用通过分享系统启动，以便于跳转到隔空传送链接分享页面播放视频。
 
 ```typescript
 onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {

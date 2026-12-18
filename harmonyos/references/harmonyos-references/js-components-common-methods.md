@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: 通用方法
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 组件通用信息 > 通用方法
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:21+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:0be6404841af88cf2e7a707a99a349d550b79b8d66525c1b9c7e112a5380a5c4
+scraped_at: 2026-12-19T07:31:08+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:1072b0d79811d85383fab5c0600bbf2882f0ec7aa512b54d74e8658035176252
 ---
 
 **说明** 
@@ -189,7 +189,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/pxt1OWB5SxKhTwxeLF4fRg/zh-cn_image_0000002834387541.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150021Z&HW-CC-Expire=31536000000&HW-CC-Sign=784387211785DEF10451634C673A495C6228AFA3B9E8B4618B24099B9AD5F6B9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/Irr3DG0aSdqsO095WWYydA/zh-cn_image_0000002810366314.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233107Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB481C13FF0FE1DECE6940E747BB577F673DE32BD308834909FFC9D8C9DEDAE4)
 
 ## getBoundingClientRect
 
@@ -226,7 +226,7 @@ createIntersectionObserver(param?: ObserverParam): Observer
 
 | 参数名 | 参数类型 | 必填 | 描述 |
 | --- | --- | --- | --- |
-| param | ObserverParam | - | 获取observer的回调。 |
+| param | ObserverParam | 否 | 获取observer的回调。 |
 
 **表6** ObserverParam对象说明6+
 

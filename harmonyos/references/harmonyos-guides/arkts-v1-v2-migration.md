@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-m
 title: V1-V2迁移概述
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理V1-V2迁移指导 > V1-V2迁移概述
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:59+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:2b9c10f800cdbe5e40e6f547d3b18efa6a5ee60b96fdfbd218a41f5a632af5c2
+scraped_at: 2026-12-19T07:27:10+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:b753d6f3710d4a4e3d3955a223d0c426e93c536de441e69a1364e6167f57a26c
 ---
 
 ## 概述
@@ -32,7 +32,7 @@ content_hash: sha256:2b9c10f800cdbe5e40e6f547d3b18efa6a5ee60b96fdfbd218a41f5a632
 | --- | --- | --- |
 | [@Component](arkts-create-custom-components.md#component) | [@ComponentV2](arkts-create-custom-components.md#componentv2) | @Component为搭配V1状态变量使用的自定义组件装饰器。  @ComponentV2为搭配V2状态变量使用的自定义组件装饰器。 |
 | [@State](arkts-state.md) | 无外部初始化：[@Local](arkts-new-local.md)  外部初始化一次：[@Param](arkts-new-param.md)、[@Once](arkts-new-once.md) | @State和@Local类似都是数据源的概念，在不需要外部传入初始化时，可直接迁移。如果需要外部传入初始化，则可以迁移为@Param @Once。详情见迁移场景--[@State->@Local](arkts-v1-v2-migration-inner-component.md#state---local)。如果使用滚动组件关联的[WaterFlowSections](../harmonyos-references/ts-container-waterflow.md#waterflowsections12)/[ChildrenMainSize](../harmonyos-references/ts-container-scrollable-common.md#childrenmainsize12对象说明)，需要使用[makeObserved](arkts-new-makeobserved.md)，详情见迁移场景--[滚动组件](arkts-v1-v2-migration-inner-object.md#滚动组件)。 |
-| [@Prop](arkts-prop.md) | [@Param](arkts-new-param.md) | @Prop和@Param类似都是自定义组件参数的概念。当输入参数为复杂类型时，@Prop为深拷贝，@Param为引用。详情见迁移场景--[@Prop -> @Param](arkts-v1-v2-migration-inner-component.md#prop---param)。 |
+| [@Prop](arkts-prop.md) | [@Param](arkts-new-param.md) | @Prop和@Param类似都是自定义组件参数的概念。当输入参数为对象类型和内置类型（Array、Map、Set、Date）时，@Prop为深拷贝，@Param为引用。详情见迁移场景--[@Prop -> @Param](arkts-v1-v2-migration-inner-component.md#prop---param)。 |
 | [@Link](arkts-link.md) | [@Param](arkts-new-param.md)、[@Event](arkts-new-event.md) | @Link是框架自己封装实现的双向同步，对于V2开发者可以通过@Param@Event自己实现双向同步。详情见迁移场景--[@Link -> @Param/@Event](arkts-v1-v2-migration-inner-component.md#link---paramevent)。 |
 | [@Observed](arkts-observed-and-objectlink.md) | [@ObservedV2](arkts-new-observedv2-and-trace.md) | 表明当前对象为可观察对象。但两者能力并不相同。  @Observed可观察第一层的属性，需要搭配[@ObjectLink](arkts-observed-and-objectlink.md)使用才能生效。  @ObservedV2本身无观察能力，仅代表当前class可被观察，如果要观察其属性，需要搭配@Trace使用。详情见迁移场景---[@ObjectLink/@Observed/@Track -> @ObservedV2/@Trace](arkts-v1-v2-migration-inner-class.md#objectlinkobservedtrack---observedv2trace)。 |
 | [@ObjectLink](arkts-observed-and-objectlink.md) | [@ObservedV2](arkts-new-observedv2-and-trace.md)、[@Trace](arkts-new-observedv2-and-trace.md) | 直接兼容，@ObjectLink需要被@Observed装饰的class的实例初始化，主要应用于观察嵌套类场景。在状态管理V2中可以使用@ObservedV2@Trace。详情见迁移场景---[@ObjectLink/@Observed/@Track -> @ObservedV2/@Trace](arkts-v1-v2-migration-inner-class.md#objectlinkobservedtrack---observedv2trace)。 |

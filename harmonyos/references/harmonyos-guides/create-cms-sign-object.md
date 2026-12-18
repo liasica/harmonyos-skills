@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-cms-si
 title: 证书CMS签名
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书CMS签名
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:53+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:3921c92fdcae276ce919588d939af093ecb3965481996f91d55554d509d6ee78
+scraped_at: 2026-12-19T07:27:40+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6987b30018893904f0150a760296252dddbdd7fdac353e75096a51d7b5dd06b4
 ---
 
 从API版本18开始，支持证书CMS签名。
@@ -81,7 +81,7 @@ function stringToUint8Array(str: string): Uint8Array {
 async function testPkcs7SignByPromise() {
   let certEncodingBlob: cert.EncodingBlob = {
     data: stringToUint8Array(certData),
-    // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+    // 支持FORMAT_PEM和FORMAT_DER。
     encodingFormat: cert.EncodingFormat.FORMAT_PEM
   };
   try {
@@ -173,7 +173,7 @@ function stringToUint8Array(str: string): Uint8Array {
 async function testPkcs7SignBySync() {
   let certEncodingBlob: cert.EncodingBlob = {
     data: stringToUint8Array(certData),
-    // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+    // 支持FORMAT_PEM和FORMAT_DER。
     encodingFormat: cert.EncodingFormat.FORMAT_PEM
   };
   try {

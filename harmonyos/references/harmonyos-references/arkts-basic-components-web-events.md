@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-bas
 title: 事件
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS 组件 > Web > 事件
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:20+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:867f1c782142028196af9e54e3fafe0698e6d09ae587d6873930a06859762b02
+scraped_at: 2026-12-19T07:31:42+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:8480359de3a628d0ed214d4174278d8f38274415102afb1be13cd80346146b4b
 ---
 
 Web组件事件模块是ArkWeb框架中Web组件的事件回调接口集合，为开发者提供监听和响应Web组件各类运行时事件的机制。这些事件覆盖了Web页面加载的完整生命周期（从加载开始到完成）、JavaScript对话框交互、资源请求拦截与错误处理、安全认证（HTTP Auth、SSL错误、客户端证书）、权限管理、渲染进程状态、UI交互（上下文菜单、滚动、缩放、全屏）、窗口管理、同层渲染、性能度量以及多媒体设备状态等场景。开发者通过注册对应的事件回调，可以在Web组件运行过程中获取关键信息、拦截或自定义处理逻辑，实现应用对Web内容的精细管控和用户体验优化。
@@ -5153,11 +5153,11 @@ struct WebComponent {
 
 onMonitoredBlankScreen(callback: OnMonitorBlankScreenCallback)
 
-Web组件检测到白屏时会触发回调。
+Web组件监测到白屏并完成根因归因时会触发回调。
 
 **说明** 
 
-* 需配合[enableBlankScreenMonitor](arkts-basic-components-web-attributes.md#enableblankscreenmonitor)使用。未开启白屏检测时，不会触发本回调。
+* 需配合[enableBlankScreenMonitor](arkts-basic-components-web-attributes.md#enableblankscreenmonitor)使用。未开启白屏监控时，不会触发本回调。
 
 **起始版本：** 26.0.1
 
@@ -5169,7 +5169,7 @@ Web组件检测到白屏时会触发回调。
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [OnMonitorBlankScreenCallback](arkts-basic-components-web-t.md#onmonitorblankscreencallback) | 是 | 检测到白屏时触发。事件对象包含页面URL、白屏根因、归因详情等诊断信息。 |
+| callback | [OnMonitorBlankScreenCallback](arkts-basic-components-web-t.md#onmonitorblankscreencallback) | 是 | 监测到白屏时触发。事件对象包含页面URL、白屏根因、归因详情等诊断信息。 |
 
 **示例：**
 

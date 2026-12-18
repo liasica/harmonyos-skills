@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-encrypti
 title: 数据库加密 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 数据可靠性与安全性 > 数据库加密 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:02+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f3bd0bf00e52ed6f46d7f4e5c1dc01d81bfb1787899b6aba530ddf816f0c9fc3
+scraped_at: 2026-12-19T07:27:03+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:55657185e69d2487885107912bbc63f9b0a82a9a4e66bf18fd366a4ffc4b53e0
 ---
 
 ## 场景介绍
@@ -43,7 +43,7 @@ export class KvInterface {
 ```
 
 ```typescript
-public CreateKvManager = (() => {
+public createKvManager = (() => {
   Logger.info('CreateKvManager start');
   if (typeof (kvManager) === 'undefined') {
     const kvManagerConfig: distributedKVStore.KVManagerConfig = {
@@ -64,7 +64,7 @@ public CreateKvManager = (() => {
 ```
 
 ```typescript
-public GetKvStore = (() => {
+public getKvStore = (() => {
   Logger.info('GetKvStore start');
   if (kvManager === undefined) {
     Logger.info('KvManager not initialized');

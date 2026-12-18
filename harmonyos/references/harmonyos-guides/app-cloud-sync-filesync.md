@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-cloud-syn
 title: 端云文件协同适配指导
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 端云文件协同 > 端云文件协同适配指导
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:15+08:00
+scraped_at: 2026-12-19T07:27:29+08:00
 doc_updated_at: 2026-08-18
-content_hash: sha256:740eb40078ec02d6ab45d3c47f5b0bbd8595ce692ebfd3f75fb10b9948a62f4d
+content_hash: sha256:45d9ecdb29222538438b3be61ff400ad92d588fc1faa5759e01655a095a9f617
 ---
 
 为方便开发者使用端云文件协同的文件缓存、同步等能力，此篇指南介绍了环境准备、文件同步和文件缓存，并且在指南的最后提供了完整的应用工程示例。
@@ -33,7 +33,7 @@ content_hash: sha256:740eb40078ec02d6ab45d3c47f5b0bbd8595ce692ebfd3f75fb10b9948a
   ```
 * 安装应用：两部设备应用安装后，登录账号，在设置->云空间中找到开发应用同步开关，如下图中的端云协同demo，打开同步开关，可以借助IDE的[Device File Browser](ide-device-file-explorer.md)浏览/data/storage/el2/cloud目录。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/-iKMreeMR52761TKYI5JbA/zh-cn_image_0000002834465283.png?HW-CC-KV=V1&HW-CC-Date=20261215T145714Z&HW-CC-Expire=31536000000&HW-CC-Sign=3782FC8CFC1E50B3A3ED7FA3EE03439343E13413411E483E066557EFDCB98424)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/_Rt4oegdQ3eEfyenugHvRg/zh-cn_image_0000002810524072.png?HW-CC-KV=V1&HW-CC-Date=20261218T232729Z&HW-CC-Expire=31536000000&HW-CC-Sign=E54A29727CC3D21F13A2D5521C9F312B7A63EF8782D119A6F85BA19F441F7A29)
 
 ### 接口说明
 

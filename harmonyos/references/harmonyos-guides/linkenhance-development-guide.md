@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/linkenhance-d
 title: 增强连接开发指导
 breadcrumb: 指南 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > 应用跨设备连接管理 > 增强连接开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:30+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:08fb905b1208db95303fc21f62cb07b225f3f1bf47fa50bf1bb534be974a0a29
+scraped_at: 2026-12-19T07:27:48+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:92afbc1ff46f3003e1c613100c705d06190d73a727c22886dac7a4cd0d0b1ffe
 ---
 
 ## 简介
@@ -20,7 +20,7 @@ HarmonyOS提供了分布式增强连接能力，实现跨设备互联，完成�
 
 两个设备的交互实现如下，在使用[linkEnhance](../harmonyos-references/js-apis-link-enhance.md)能力后，当两端同时发起连接时，会自动识别合并底层多余物理链路，减少实际物理链路的个数，减少蓝牙链路资源的消耗，增加可用连接数量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/7FZANplzSyW82wH3OQtS5Q/zh-cn_image_0000002806145740.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DD23C64CDF2574A042FB06F84CC500E1E0834CCDF3B39E2FA9E26A982E7A6C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ylOWG9HpRkGH-Yi6owyZyw/zh-cn_image_0000002838484211.png?HW-CC-KV=V1&HW-CC-Date=20261218T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=37AD5BEAB9B58E79D1CE15F4BA5772F45EB5A952E96A79C345ADB17DF091E5AE)
 
 ### 约束与限制
 
@@ -105,7 +105,7 @@ HarmonyOS提供了分布式增强连接能力，实现跨设备互联，完成�
    const TAG = 'TEST';
    // server端注册服务
    linkEnhanceStart(name: string) {
-     console.info(TAG + 'start server deviceId = ' + name);
+     console.info(TAG + 'start server name = ' + name);
      try {
      // 使用服务名构造Server
      let server: linkEnhance.Server = linkEnhance.createServer(name);
@@ -115,7 +115,7 @@ HarmonyOS提供了分布式增强连接能力，实现跨设备互联，完成�
          console.info(TAG + 'serverOnCallback');
        });
        server.on('serverStopped', (reason: number): void => {
-         console.info(TAG, 'serverStopped, reason= ' + reason);
+         console.info(TAG + 'serverStopped, reason= ' + reason);
        });
        // 启动服务
        server.start();

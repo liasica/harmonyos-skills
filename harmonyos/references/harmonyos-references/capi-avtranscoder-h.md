@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avtr
 title: avtranscoder.h
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > C API > 头文件 > avtranscoder.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:17+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:93b370a5dbc93846ea6e0a8650772de0fd6d0b7d216a782267f4fd0010bb6d1f
+scraped_at: 2026-12-19T07:33:59+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f43412ad76da6bc3e5b1d0999c9208a74a0ebac54037db3c511e162526ef0261
 ---
 
 ## 概述
@@ -334,8 +334,8 @@ OH_AVErrCode OH_AVTranscoderConfig_SetDstVideoResolution(OH_AVTranscoder_Config 
 | 参数项 | 描述 |
 | --- | --- |
 | [OH\_AVTranscoder\_Config](capi-avtranscoder-oh-avtranscoder-config.md) \*config | 指向OH\_AVTranscoder\_Config实例的指针。传入的config指针必须为[OH\_AVTranscoderConfig\_Create](capi-avtranscoder-h.md#oh_avtranscoderconfig_create)创建的实例。 |
-| int32\_t width | 输出视频帧的宽，支持范围[240-3840]，默认设置为源视频帧的宽。 |
-| int32\_t height | 输出视频帧的高，支持范围[240-2160]，默认设置为源视频帧的高。 |
+| int32\_t width | 输出视频帧的宽。  在API版本26.0.1之前，取值范围为[240, 3840]。  在API版本26.0.1及之后，取值范围为[240, 设备最大编码宽度]。  默认设置为源视频帧的宽。 |
+| int32\_t height | 输出视频帧的高。  在API版本26.0.1之前，取值范围为[240, 2160]。  在API版本26.0.1及之后，取值范围为[240, 设备最大编码高度]。  默认设置为源视频帧的高。 |
 
 **返回：**
 

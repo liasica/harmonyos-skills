@@ -3,14 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口处理异步操作
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口处理异步操作
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:49+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:d4649d19db5dbd79a4ce1cabf12e107f9ab8b310fc4106b0c2eda3c8e261dd86
+scraped_at: 2026-12-19T07:29:05+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:daa054b06453f8b9fc76acc7bc8e0c0aaa1d45983e6d1cd23162b22a165f8c97
 ---
 
 ## 简介
 
 使用JSVM-API接口处理异步操作。异步操作是指需要一定时间才能完成的操作，例如从网络下载数据或读取大型文件。与同步操作不同，异步操作不会阻塞主线程，而是会在后台执行。当异步操作完成后，事件循环将把它放入任务队列中，等待主线程空闲时执行。
+
+从API版本18开始，支持通过[OH\_JSVM\_PromiseRegisterHandler](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_promiseregisterhandler)为Promise注册兑现或拒绝后的回调，等效于调用原生的Promise.then()或Promise.catch()。
 
 ## 基本概念
 

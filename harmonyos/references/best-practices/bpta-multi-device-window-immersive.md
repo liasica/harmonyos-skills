@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 窗口沉浸式
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备窗口形态 > 窗口沉浸式
 category: best-practices
-scraped_at: 2026-12-16T17:15:18+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:e70ae93d5a6af15faf4e1d1627ab131187e3a0d78073ef72c179dbfae20247fc
+scraped_at: 2026-12-19T07:35:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:3cb260d5f9ee739dbc1b69187c0b5e8861bed08f97cacccedf0b7c51d6fa6258
 ---
 
 ## 概述
@@ -16,13 +16,13 @@ content_hash: sha256:e70ae93d5a6af15faf4e1d1627ab131187e3a0d78073ef72c179dbfae20
 * 布局扩展：充分利用屏幕可视区域，使页面内容延伸到状态栏和导航条区域（即“安全区”之外的避让区），获得更大的布局空间。
 * 沉浸体验：在游戏、视频等场景中隐藏系统元素，提供无干扰的全屏体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Sdn3ygBoQPeGvwAEGUGXew/zh-cn_image_0000002835546775.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=97B05C54041F09810C37992EEF152AA492E6B3FE963BCF9044ADF054C957C584 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/LRxLmxZRQweVzk7fELboVQ/zh-cn_image_0000002810651920.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=3333B215C4DEDD0369C129BB5D075D00F3478D514706EFBE9C680483292E459F)
 
 本文将介绍沉浸式原理、实现方案，并提供常见沉浸式页面开发场景下适配问题的解决方案。
 
-* [顶部或底部背景延伸案例](bpta-multi-device-window-immersive.md#section166836535168)
-* [挖孔避让案例](bpta-multi-device-window-immersive.md#section35561799107)
-* [自由窗口标题栏沉浸案例](bpta-multi-device-window-immersive.md#section18705614278)
+* [顶部或底部背景延伸案例](bpta-multi-device-window-immersive.md#顶部或底部背景延伸案例)
+* [挖孔避让案例](bpta-multi-device-window-immersive.md#挖孔避让案例)
+* [自由窗口标题栏沉浸案例](bpta-multi-device-window-immersive.md#自由窗口标题栏沉浸案例)
 
 ## 实现原理
 
@@ -77,7 +77,7 @@ content_hash: sha256:e70ae93d5a6af15faf4e1d1627ab131187e3a0d78073ef72c179dbfae20
   + 滚动容器限制：当父容器是滚动容器时，expandSafeArea属性设置无效。
 * 方案四：窗口设置沉浸式显示（窗口级）
 
-  调用窗口强制全屏布局接口[setWindowLayoutFullScreen()](../harmonyos-references/arkts-apis-window-window.md#setwindowlayoutfullscreen9)设置窗口为沉浸式布局。页面布局范围从安全区域扩展为整个窗口（包括状态栏和导航条），布局范围扩展效果同[组件设置页面沉浸](bpta-multi-device-window-immersive.md#table11224183514210)。
+  调用窗口强制全屏布局接口[setWindowLayoutFullScreen()](../harmonyos-references/arkts-apis-window-window.md#setwindowlayoutfullscreen9)设置窗口为沉浸式布局。页面布局范围从安全区域扩展为整个窗口（包括状态栏和导航条），布局范围扩展效果同组件设置页面沉浸。
 
   该方案为窗口级沉浸方案，沉浸式布局生效时，所有页面均开启全屏模式，需要开发者在各页面进行避让处理。
 
@@ -99,14 +99,16 @@ content_hash: sha256:e70ae93d5a6af15faf4e1d1627ab131187e3a0d78073ef72c179dbfae20
 
 * 使用Window.[setWindowSystemBarEnable()](../harmonyos-references/arkts-apis-window-window.md#setwindowsystembarenable9)方法或Window.[setSpecificSystemBarEnabled()](../harmonyos-references/arkts-apis-window-window.md#setspecificsystembarenabled11)方法设置状态栏和导航条的显隐。
 
-  | 显示状态栏和导航条 | 隐藏状态栏和导航条 |
-  | --- | --- |
-  |  |  |
+| 显示状态栏和导航条 | 隐藏状态栏和导航条 |
+| --- | --- |
+|  |  |
+
 * 使用Window.[getWindowAvoidArea()](../harmonyos-references/arkts-apis-window-window.md#getwindowavoidarea9)方法获取避让区域的高度，设置应用页面内容的上下padding实现避让状态栏和导航条。
 
-  | 避让前 | 避让后 |
-  | --- | --- |
-  |  |  |
+| 避让前 | 避让后 |
+| --- | --- |
+|  |  |
+
 * 使用[on('avoidAreaChange')](../harmonyos-references/arkts-apis-window-window.md#onavoidareachange9)动态监听避让区变化。
   + 通过[AvoidAreaType](../doccenter-references/api/arkts-apis-window-e.md#avoidareatype7).TYPE\_SYSTEM获取状态栏区域信息。
   + 通过AvoidAreaType.TYPE\_NAVIGATION\_INDICATOR获取底部导航条区域信息。
@@ -124,7 +126,7 @@ content_hash: sha256:e70ae93d5a6af15faf4e1d1627ab131187e3a0d78073ef72c179dbfae20
 * 使用[getTitleButtonRect()](../harmonyos-references/arkts-apis-window-window.md#gettitlebuttonrect11)获取窗口标题栏上的三键区位置和大小，用于不同场景下的页面布局避让。
 * 使用[on('windowTitleButtonRectChange')](../harmonyos-references/arkts-apis-window-window.md#onwindowtitlebuttonrectchange11)注册右上角三键大小变化监听。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/LIPVGJwsQY69d2y6XBxJsQ/zh-cn_image_0000002835546779.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FFC394B368766A591F8EC7747B0A1FD5C2E73BF2AD685669B77D184023C7775 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/NUdeOi0dSEiJDoEj25Kjmw/zh-cn_image_0000002838651845.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=B59A6417167350AD72E10D3C602339B80B7AF873BF286D2FD9C02AF399D18659)
 
 ## 顶部或底部背景延伸案例
 
@@ -132,9 +134,9 @@ content_hash: sha256:e70ae93d5a6af15faf4e1d1627ab131187e3a0d78073ef72c179dbfae20
 
 页面背景需延伸至状态栏与导航条区域，页面内容在安全区内展示。
 
-| 全屏 | 分屏 | | 悬浮窗 | |
-| --- | --- | --- | --- | --- |
-|  |  | |  | |
+| 全屏 | 分屏 | 悬浮窗 |
+| --- | --- | --- |
+|  |  |  |
 
 ### 开发步骤
 
@@ -150,11 +152,12 @@ content_hash: sha256:e70ae93d5a6af15faf4e1d1627ab131187e3a0d78073ef72c179dbfae20
    .background('#F1F3F5')
    ```
 2. 方案二：组件设置页面沉浸 + 避让处理
+
    * 通过设置[ignoreLayoutSafeArea()](../harmonyos-references/ts-universal-attributes-expand-safe-area.md#ignorelayoutsafearea20)并设置高度为LayoutPolicy.matchParent适应父组件，将页面扩展至避让区。
 
      ```typescript
      Column() {
-       // ...
+      // ...
      }
      // Expands the layout safe area of a component.
      .ignoreLayoutSafeArea()
@@ -270,6 +273,7 @@ content_hash: sha256:e70ae93d5a6af15faf4e1d1627ab131187e3a0d78073ef72c179dbfae20
      };
    ```
 4. 根据挖孔区方位，确定避让方向，并记录在状态变量avoidAreaPadding中。
+
    * 挖孔区在顶部，则顶部避让 = 挖孔区距屏幕顶部边缘的距离 + 挖孔区域的高度。
    * 挖孔区在左侧，则左侧避让 = 挖孔区距屏幕左侧边缘的距离 + 挖孔区域的宽度。
    * 挖孔区在右侧，则右侧避让 = 屏幕宽度 - 挖孔区距屏幕左侧边缘的距离。
@@ -319,7 +323,7 @@ content_hash: sha256:e70ae93d5a6af15faf4e1d1627ab131187e3a0d78073ef72c179dbfae20
 
 自由窗口模式下，需隐藏默认标题栏，保留关闭、最小化、最大化三键区，使页面延伸至原标题栏区域，实现窗口沉浸式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/kVvqiywdQj6U46mbmHBn8g/zh-cn_image_0000002835386805.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=961DBD1430BDCD18779935695EDBD9053AB21EA78D4D62F7453421229AB00A88 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/cfINFSyvT0uJBEQn2bVAQw/zh-cn_image_0000002838651849.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DEADF7CE9906AD2845B6638A4D9694E19438EA6CF261328F5DB9E0B45FF5BAA)
 
 ### 开发步骤
 
@@ -331,7 +335,7 @@ content_hash: sha256:e70ae93d5a6af15faf4e1d1627ab131187e3a0d78073ef72c179dbfae20
 2. 使用[setWindowDecorHeight()](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorheight11)接口设置标题栏高度，控制右上角三键区显示高度。
 
    ```typescript
-   this.mainWindow.setWindowDecorHeight(56);
+    this.mainWindow.setWindowDecorHeight(56);
    ```
 3. 使用[setDecorButtonStyle()](../harmonyos-references/arkts-apis-window-window.md#setdecorbuttonstyle14)接口设置右上角按钮大小，和页面顶部icon大小保持一致。
 
@@ -361,4 +365,4 @@ content_hash: sha256:e70ae93d5a6af15faf4e1d1627ab131187e3a0d78073ef72c179dbfae20
 
 ## 示例代码
 
-[沉浸式页面开发](https://gitcode.com/harmonyos_samples/Immersive)
+[实现沉浸式页面效果](https://gitcode.com/harmonyos_samples/Immersive)

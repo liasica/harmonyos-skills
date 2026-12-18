@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-aes-sy
 title: 使用AES对称密钥加解密(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用AES对称密钥加解密(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:51+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:536f3db8c0e2fea5e8acf215df467b6a9620b8961f371c7c820f53c0f6438631
+scraped_at: 2026-12-19T07:27:37+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6e977812040c9973e7395322c31f219714b894a5fde1f6ab1af9359fb9243571
 ---
 
 对应的算法规格请查看[对称密钥加解密算法规格：AES](crypto-encryption-decryption.md#aes)。
@@ -24,7 +24,7 @@ content_hash: sha256:536f3db8c0e2fea5e8acf215df467b6a9620b8961f371c7c820f53c0f64
    当前单次update无长度限制，开发者可根据数据量调用update。
 
    * 当数据量较小时，可以在init完成后直接调用doFinal。
-   * 当数据量较大时，可以多次调用update，即分段加解密，请参考[使用aes对称密钥gcm模式分段加解密](crypto-aes-sym-encrypt-decrypt.md#使用aes对称密钥gcm模式分段加解密)。
+   * 当数据量较大时，可以多次调用update，即分段加解密，请参考[使用AES对称密钥（GCM模式）分段加解密](crypto-aes-sym-encrypt-decrypt.md#使用aes对称密钥gcm模式分段加解密)。
 5. 调用[Cipher.doFinal()](../harmonyos-references/js-apis-cryptoframework.md#dofinal-1)，获取加密后的数据。注意，由于已使用update传入数据，此处data传入null。doFinal输出结果可能为null，在访问具体数据前，需要先判断结果是否为null，避免产生异常。
 6. 读取[GcmParamsSpec](../harmonyos-references/js-apis-cryptoframework.md#gcmparamsspec).authTag作为解密的认证信息。
 
@@ -459,7 +459,7 @@ AES（CCM模式）解密失败返回错误码17630001可参考[使用AES-CCM算�
     return aeadParamsSpec;
   }
 
-    let aeadParams = genCcmAeadParamsSpec();
+  let aeadParams = genCcmAeadParamsSpec();
 
   // 加密消息
   async function encryptMessagePromise(symKey: cryptoFramework.SymKey, plainText: cryptoFramework.DataBlob) {
@@ -528,7 +528,7 @@ AES（CCM模式）解密失败返回错误码17630001可参考[使用AES-CCM算�
     return aeadParamsSpec;
   }
 
-    let aeadParams = genCcmAeadParamsSpec();
+  let aeadParams = genCcmAeadParamsSpec();
 
   // 加密消息
   function encryptMessage(symKey: cryptoFramework.SymKey, plainText: cryptoFramework.DataBlob) {
@@ -1138,9 +1138,9 @@ AES（GCM模式）解密失败返回错误码17630001可参考[使用AES-GCM算�
 
 **说明** 
 
-AES对称密钥（XTS模式）加解密时，对称密钥长度需要是标准AES密钥的2倍。且只支持创建AES-128、AES-256的cipher实例进行加解密。
+AES对称密钥（XTS模式）加解密时，对称密钥长度需要是标准AES密钥的2倍。且只支持创建AES128、AES256的Cipher实例进行加解密。
 
-示例代码中创建AES256的对称密钥，AES128的cipher实例进行加解密。
+示例代码中创建AES256的对称密钥，AES128的Cipher实例进行加解密。
 
 **加密**
 
@@ -1196,8 +1196,8 @@ AES对称密钥（XTS模式）加解密时，对称密钥长度需要是标准AE
 
   export async function aesXTS() : Promise<string> {
     try {
-      let symGenerator = cryptoFramework.createSymKeyGenerator('AES256')
-      let symKey = await symGenerator.generateSymKey()
+      let symGenerator = cryptoFramework.createSymKeyGenerator('AES256');
+      let symKey = await symGenerator.generateSymKey();
       let message = 'This is a xts encrypt decrypt test';
       let plainText: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from(message, 'utf-8').buffer) };
       let encryptText = await encryptMessagePromise(symKey, plainText);
@@ -1259,8 +1259,8 @@ AES对称密钥（XTS模式）加解密时，对称密钥长度需要是标准AE
 
   export function aesXTS() : string {
     try {
-      let symGenerator = cryptoFramework.createSymKeyGenerator('AES256')
-      let symKey = symGenerator.generateSymKeySync()
+      let symGenerator = cryptoFramework.createSymKeyGenerator('AES256');
+      let symKey = symGenerator.generateSymKeySync();
       let message = 'This is a xts encrypt decrypt test';
       let plainText: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from(message, 'utf-8').buffer) };
       let encryptText = encryptMessage(symKey, plainText);

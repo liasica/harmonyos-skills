@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: Socket错误码
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > 错误码 > Socket错误码
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:09+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:004ca8a644bc36d0fdc5d546f34d9463a25ba34cb54ce452ee5cc6419cb42d0a
+scraped_at: 2026-12-19T07:32:39+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:8492433b79c3caec7eccf7eea7701612685d431686546a4b27b2fd2dcc66fc22
 ---
 
 **说明** 
@@ -780,14 +780,14 @@ SSL对象为空。
 
 **可能原因**
 
-1. [TLSSocket.connect](js-apis-socket.md#connect9)方法未调用。
-2. [TLSSocket.connect](js-apis-socket.md#connect9)方法执行失败。
+1. [TLSSocket.connect()](js-apis-socket.md#connect9)方法未调用。
+2. [TLSSocket.connect()](js-apis-socket.md#connect9)方法执行失败。
 3. SSL连接未成功建立。
 4. TLSSocket未正确绑定（未调用bind方法），日志提示"tlsSocket is null"。
 
 **处理步骤**
 
-1. 确保在调用其他方法前先成功调用[TLSSocket.connect](js-apis-socket.md#connect9)方法。
+1. 确保在调用其他方法前先成功调用[TLSSocket.connect()](js-apis-socket.md#connect9)方法。
 2. 检查connect方法的执行结果，确认连接已成功建立。
 3. 若connect失败，请排查失败原因后重新尝试连接。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-method
 title: ContextMenu
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 菜单 > ContextMenu
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:12+08:00
+scraped_at: 2026-12-19T07:30:58+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:33c8badad18368272910668794129016026b9297487cb853c35491a173957c9a
+content_hash: sha256:ad084064b531be02370adb7c3cd7c94af747411ced0eed3380b38fa1b57fcad4
 ---
 
 在页面范围内关闭通过[bindContextMenu](ts-universal-attributes-menu.md#bindcontextmenu12)属性绑定的菜单。
@@ -77,4 +77,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/kvlED1G8ToKMmKhLx3SDvQ/zh-cn_image_0000002805987668.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150012Z&HW-CC-Expire=31536000000&HW-CC-Sign=31968BAE21B66D46F09FFF939B98DE7AAFB624D1F50B7B1DA78588BDA27B6105)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/GXR_5KWsT8GdpVrpZLQpOw/zh-cn_image_0000002838526029.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233057Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0B9A1764DC9AA4FCACDD076E1BED038BA5062E2C17474DFC694E85B0D5B611E)

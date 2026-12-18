@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-sandb
 title: 沙盒环境验证
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 沙盒环境验证
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:44+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:fcb21bb73e11b558df211b038cef7900fa86bbd83bfd4cb1b434ae12f4c34d6e
+scraped_at: 2026-12-19T07:28:46+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:49052ccc8ec929a6d269aede54a1bcaee5c0928ccc926ce8a2a96b6a926d5ec9
 ---
 
 华为支付提供沙盒环境，开发者无需真实完成商户入网即可开始调试华为支付接入，模拟真实环境下华为支付交易过程，提前介入方案设计和开发联调，提升接入效率。
@@ -70,7 +70,7 @@ REST API请求说明：
    * 沙盒环境下的支付流程与正式环境的支付流程一致，相关配置信息（如mercNo、authId等）需要替换为沙盒环境的站点及配置。
    * 使用沙盒环境时，构建的[orderStr](../harmonyos-references/payment-model.md#orderstr)中需要传递沙盒环境标识sandbox\_flag。示例如下：
 
-     ```json
+     ```http
      {"app_id":"101831***","merc_no":"101610000***","prepay_id":"12507011723580897591704***","timestamp":"1751361838042","noncestr":"6f18060eee669126b98e474407cc0682","sign":"OeS+xINxcEoClk+WlsLdnZqL0aIJ5qV734StxULDIgnwz8********************qURxBMzdT2NqdwNefGfrcB5kWVic0RuLz8wqrUPoQBrcl83VVzw59jmgrupitpHMD9sHDpja92H4AMP2SBOdFR2a58qexJves26iTO2f2hsSKFSUEUlHYEW/bgZmVv83GOTo4wIaIbN94gBjkou0kBInTqP2Ht0R9gzVCdB0pYLK+PM4nCY72TkeglyuYHjzD6GlqKMO3UZmuUoqYi8=","auth_id":"101610000031***","reserved":"{\"sandbox_flag\": true}"}
      ```
    * 如果用户没有提前登录，系统会拉起华为账号登录页面让用户登录，请使用沙盒环境用户账户进行登录。

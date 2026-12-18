@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 发放优惠券
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 通用接口 > 运营工具 > 商家券 > 用户券 > 发放优惠券
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:09+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:255fbf19029eef0bd505116dc5805865691ce8177628150c83829ed0dadafb1c
+scraped_at: 2026-12-19T07:34:59+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:25e64919ff8e54f94031e59f4e4dc4d8cb86a4a4d752d7a91ee7181d06aa5053
 ---
 
 ## 功能介绍
@@ -44,7 +44,7 @@ content_hash: sha256:255fbf19029eef0bd505116dc5805865691ce8177628150c83829ed0dad
 
 ## **请求示例**
 
-```json
+```http
 POST /api/merchantgrow/v1/merchantcoupon/couponbatch/distribute HTTP/1.1
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776***","time":1684117602555,"authId":"120291744647139***","headerSign":"u+H1Oe3fXV9mGCES89XA7tSjp8+TELYgG4bKyECwrVGwwExHtdWTnKc4WvEpfjLzpzKE2/+K*********************/z0UcN9QrxXSeR8r6X46b7491N1jKg/lOG7eAFfwjEWJu5JyvY5KunSeE6DiKs=","bodySign":"yWDtXOBqDoItPgHmF57L6U5G7F/LhsILChu8YSpVV0HwRQCzdGAz53wDkCRLiAEVGDDu6E6KxPAHE0TIkTxH*********************iUIFeaszpiRT2aQDaqLGaxvta6J5UxIUmAp+wGdV/juGEvQ="}
 Content-Type: application/json
@@ -95,7 +95,7 @@ Content-Type: application/json
 
 ## **响应示例**
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

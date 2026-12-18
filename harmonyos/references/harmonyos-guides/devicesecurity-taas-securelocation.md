@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 安全地理位置场景
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 可信应用服务 > 安全地理位置场景
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:24+08:00
+scraped_at: 2026-12-19T07:27:41+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:952ff16c6e28703dca363cc2d5bdeb08ce2c3dae9e1983c2cd5b575f20124fa6
+content_hash: sha256:a3c58ceff73bc07606a46d9775f382fbe00e531f6e6baaff435eb25647b64bf5
 ---
 
 ## 场景介绍
@@ -38,7 +38,7 @@ try {
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/PGZ63LWQRAWG51_KY3iCVA/zh-cn_image_0000002805985760.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145724Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE3F016FF74B3AB37E164EB45FA3CCA55C44EB48942E0AC200F3A5FA8618C180)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/GBcA7hPQR0yhyxU5oPsFEA/zh-cn_image_0000002838524133.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBA4536303EAE381355C43BACEF49E24EDC190B303141A10BBAE2208F5D2A9B3)
 
 应用获取安全地理位置的优先级策略有两种，分别是精度优先和速度优先。如果选择精度优先策略，可信应用服务会优先返回GPS的结果，GPS获取超时后返回网络地理位置；而如果选择速度优先策略，可信应用服务会返回从二者中最先获取到的结果。
 

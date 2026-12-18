@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-detail-r
 title: 通知内容管理细则
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 附录 > 通知内容管理细则
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:20+08:00
-doc_updated_at: 2026-04-20
-content_hash: sha256:f6259c9481188583da07e44446c77bcd9db4f44cd874fce6da7306638ec14c1a
+scraped_at: 2026-12-19T07:28:50+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:8effc303b84efa3e617859fc2ba19c6928dd9d657d219904a3c643c6a88bf443
 ---
 
 ## 目的
@@ -20,7 +20,7 @@ content_hash: sha256:f6259c9481188583da07e44446c77bcd9db4f44cd874fce6da7306638ec
 
 推送各元素的定义：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/wyFvhEa6TvGiH1SfzUcMnw/zh-cn_image_0000002834466353.png?HW-CC-KV=V1&HW-CC-Date=20261215T145820Z&HW-CC-Expire=31536000000&HW-CC-Sign=4582552EAFFA9FB2EA47514DC5BDAE21BFF6250A7C17488E2EE554F3A510CB40)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/zzLeAfphSSWiHQPb_kSQ0w/zh-cn_image_0000002810525134.png?HW-CC-KV=V1&HW-CC-Date=20261218T232849Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C0A7F8F29E3473306A3DBD33B7B9D1D31471ADF4AAE114C6CC6EF0BC2A6E096)
 
 * 消息框：消息推送的整体边框、背景、布局样式。
 * 推送文字：通知标题、文本内容部分出现的所有文字。
@@ -151,6 +151,6 @@ content_hash: sha256:f6259c9481188583da07e44446c77bcd9db4f44cd874fce6da7306638ec
 
 [《互联网新闻信息服务管理规定》](http://www.cac.gov.cn/2017-05/02/c_1120902760.htm)
 
-本管理细则根据法律法规要求、[《华为开发者服务协议》](../start/agreement-0000001052728169.md)、[《华为APIs使用协议》](../20209.md)、[《华为推送服务使用协议》](../app/20213.md)、[《应用审核指南》](../app/50104.md)、[《元服务审核指南》](../app/50129.md)和平台体验要求制定。
+本管理细则根据法律法规要求、[《华为开发者服务协议》](../app/hdc-agreement-service-0000002765328539.md)、[《华为APIs使用协议》](../20209.md)、[《华为推送服务使用协议》](../app/hdc-agreement-pushkit-0000002765488443.md)、[《应用审核指南》](../app/50104.md)、[《元服务审核指南》](../app/50129.md)和平台体验要求制定。
 
 对第三方网站的内容，华为不承担任何责任。

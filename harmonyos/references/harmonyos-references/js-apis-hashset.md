@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-h
 title: "@ohos.util.HashSet (非线性容器HashSet)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util.HashSet (非线性容器HashSet)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:09+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:ddab98f7bc25298a73753838cc20d6519deb0b2b6ff3eff52ba0e35e623c15fc
+scraped_at: 2026-12-19T07:30:20+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d696ec137039f313997db00e19966fd88959d73d1601beb279b3061d2ad0d5ad
 ---
 
 HashSet是一种非线性容器，用于存储不重复的元素集合，支持高效的元素增删和存在性判断。HashSet基于[HashMap](js-apis-hashmap.md)实现，仅操作元素的值对象，不涉及键的概念。
@@ -20,9 +20,8 @@ HashSet和[TreeSet](js-apis-treeset.md)相比，HashSet中的数据按Hash值分
 
 **说明** 
 
-本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
+* 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
 
 ## 导入模块
 

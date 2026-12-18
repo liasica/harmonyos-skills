@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-styled-
 title: 属性字符串 (StyledString/MutableStyledString)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用文本 > 属性字符串 (StyledString/MutableStyledString)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:02+08:00
+scraped_at: 2026-12-19T07:27:14+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a7ed252d18f10f8cf8a9e127404e6464b9af50f1694658bbfe7a954521537f64
+content_hash: sha256:75ba7b39c7dd6d1d3e220a2f52d19676760c677b52f2a95b1f33aefc714317a1
 ---
 
 属性字符串StyledString/MutableStyledString（其中MutableStyledString继承自StyledString，下文统称为StyledString），可用于在字符或段落级别上设置文本样式。将StyledString应用到文本组件上，可以采用多种方式修改文本，包括调整字号、添加字体颜色、使文本具备可点击性，以及通过自定义方式绘制文本等。具体使用方法请参考[属性字符串](../harmonyos-references/ts-universal-styled-string.md)的API文档。
@@ -55,7 +55,7 @@ struct styled_string_demo1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/kKzNMFaBRE-F4wY4bAB79g/zh-cn_image_0000002834464741.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D4E50A11B39C4FC7DA2473E222001C71A43C691F9CCCBFB031B52A3BE543281)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/wUCM14XyR9yUi5HdDp59iA/zh-cn_image_0000002838523429.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=B570AB310D511758933B4FF56ED51D23F410DF77CA070A76A17385C73B23A9CB)
 
 ## 设置文本样式
 
@@ -113,7 +113,7 @@ struct styled_string_demo1 {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/-3mld3LgSoaUoQ0MkCkGhw/zh-cn_image_0000002806144992.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=40366BEABBA37EAF449479CA18CE30BCA1F8F7A774A7EE80D5B34847EA250900)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/PFhBN7RARISGlSLWp_dlTQ/zh-cn_image_0000002810523526.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=5700C4E3D93370E0E11AFFC620236E795E5E0556E157EDB3D6191A14EBA84873)
 * 创建及应用文本阴影对象（TextShadowStyle）
 
   ```typescript
@@ -153,7 +153,7 @@ struct styled_string_demo1 {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/lhAIbJwwQTGLwShOw1eqEg/zh-cn_image_0000002834384749.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=289FAABCD1BEE3D5818D8D633E90CDD8C0D6077B1EDC379517E6752EB09F5738)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/yR_o3FSVS9qTJx9I_8eFRA/zh-cn_image_0000002838483459.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2E618138386BAB7904871760ACE21F94B4FAF88D63991A74EEA62E869E75F57)
 * 创建及应用文本装饰线对象（DecorationStyle）
 
   ```typescript
@@ -216,7 +216,7 @@ struct styled_string_demo1 {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/bwsk7crjSr6ChSD0J57-Kw/zh-cn_image_0000002805985056.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F4691776C992817C096833FCD53EF17812CA6F4AB995F3FF6E410052FEBEDD3)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/97D8eeYPSa2LTGfPul3ijw/zh-cn_image_0000002810363532.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=004A78232A943688D6529A5BA1A88FA5CBFEFDB038ECCBE1F779418300ED630E)
 * 创建及应用文本基线偏移量对象（BaselineOffsetStyle）
 
   ```typescript
@@ -253,7 +253,7 @@ struct styled_string_demo1 {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/c7Nv2r0GRuqWyiKQXmVNqQ/zh-cn_image_0000002834464743.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F770C84CCD0824781721AE2AA20E47E0FD3D277992BE041529D97BF0BF17A60)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/JUy_l9aHQa-WK2m7WGBhdA/zh-cn_image_0000002838523431.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2ECDA94F795A18602C1C3F8FC790E9E47EEB1258E4D7B7AF32F8E3CB1241E33)
 * 创建及应用文本行高对象（LineHeightStyle）
 
   ```typescript
@@ -291,7 +291,7 @@ struct styled_string_demo1 {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/2kBVQEPPRF6izxMAK7iHyA/zh-cn_image_0000002806144994.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5C89B701AD0BD7B62BAC11E46BEF943D5DAE087E9967A769A7976E5961B1385)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/xYDwtMPiTgGsik9mA80ZHg/zh-cn_image_0000002810523528.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9D7DF5F2EC9A58CA059598395746B2782019D8AAFF7213B583B9E60848E0DB1)
 * 创建及应用文本字符间距对象（LetterSpacingStyle）
 
   ```typescript
@@ -327,13 +327,13 @@ struct styled_string_demo1 {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/BoVv8CG8SxOIViIDz2RL5A/zh-cn_image_0000002834384751.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE3F0AA0854282C12ED70D9FD91B42A348F527DB508391EB2D36ADE323935C6D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/XOCe7jQBS1u8pWa6s6mbAQ/zh-cn_image_0000002838483461.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=B740370F115E386BD3A7F7E29FDADB884FA05140EFA0449B7E3E852508516593)
 
 ## 设置段落样式
 
 可通过[ParagraphStyle](../harmonyos-references/ts-universal-styled-string.md#paragraphstyle)设置段落样式布局。下图显示了如何分割文本中的段落，段落之间以换行符\n分隔。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/Nb8aKCMpRQybGDEAxr4CMg/zh-cn_image_0000002805985058.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D36C366F3EB29103B422AEBACFD115B5B776A688C1E3F698C4E6BFD044985D7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/4ArB1Yh9TI2JOsjaXVw3JQ/zh-cn_image_0000002810363534.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=01E207ED5B14BDDBBBFF8E98CEC16336F3A3A32B99AEBE0424A43619C0A2E3F1)
 
 以下代码示例展示了如何创建ParagraphStyle并应用。如果将ParagraphStyle附加到段落开头、末尾或之间的任何位置，均会应用样式，非段落区间内则不会应用样式。
 
@@ -401,7 +401,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/5fBxPgdTRGW8mPjIP3REMA/zh-cn_image_0000002834464745.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=11574C66F50F9248B2A0AE3B6641F9C99EBB24929FFEBFA50ADFCC65E5244446)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/GVMBezUpRTON-MAyjIWXmQ/zh-cn_image_0000002838523433.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=5149A8C6372DC4726F022059DBD58907704627FCFBAB601521617B701CA59F2E)
 
 除了可以在创建属性字符串时就预设样式，也可以后续通过[replaceStyle](../harmonyos-references/ts-universal-styled-string.md#replacestyle)清空原样式替换新样式，同时需要在附加的文本组件controller上主动触发更新绑定的属性字符串。
 
@@ -489,7 +489,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/sRQfq_sOSOCktgdnDss__w/zh-cn_image_0000002806144996.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=910C9EE229C212A61CB6AFA7C70B33E6AAF51E16D8800E52F42637870D43543C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/KPnUf_wbTM6Z3IuoUnp-pQ/zh-cn_image_0000002810523530.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A8E0BCC40172EB4F6D4238EEFCFB33E99CEB7E5B26AFDF0FA553DEF5981CA4A)
 
 ## 支持将属性字符串转换成Paragraph
 
@@ -705,7 +705,7 @@ struct Index {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/55cbFQgpTe6qaUugkEHutQ/zh-cn_image_0000002834384753.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=56A7EE64706BAC509BF6E6D764165269E7800512D867A34936B321F7C538F10F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/fhF8FOz7QHS0sjKenYoy9Q/zh-cn_image_0000002838483463.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=9016F02579821CA6A9A9F605BF58EF33A40538A171A1C423ACBE6DC1636FFFAA)
 
 ## 使用图片
 
@@ -891,7 +891,7 @@ struct StyledStringImageAttachment {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/wYYKUBCbSHW44Ji3UYQl9g/zh-cn_image_0000002805985060.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=87D6968E874B689F56CAB22887CD3F5378192677FA8FA9E4C89D440BB3C018D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/k92T82hNQ-KGxwOfmX_SBA/zh-cn_image_0000002810363536.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB218EBC781D47397C1288ED38DFF3F8C6A140F67BB0756AB38E242529AA1E35)
 
 ## 设置事件
 
@@ -1050,7 +1050,7 @@ struct StyledStringGestureStyle {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/9BG3mRZaSFCggMkWV0aTnw/zh-cn_image_0000002834464747.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEF4181C831E38087B60C598BE7FC4DF28BFEFF21943FE10EF6F7F4D38FD7DFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/y6T4NDozRdmvjw2vPgT7uA/zh-cn_image_0000002838523435.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=E943A6BA62E7423A8D6F4CB3C432DEE21B84C374553504EA9024FBBF9503A198)
 
 ## 格式转换
 
@@ -1146,7 +1146,7 @@ struct StyledStringHtml {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/e3GfALH4SsCQbCM8Qn-QYA/zh-cn_image_0000002806144998.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=43318A3F7D187CFFE3FEA162428E1C6F06001BB592FD558DE9F7DEE772C9E254)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/G3eSPNzNTzefWK3e0AefqQ/zh-cn_image_0000002810523532.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=77FFDF4767D7BFA42352BC6EFC1E0C247EDA3681BE08CBE9A2DA5C0282093211)
 
 * 将HTML中<strong>、<b>、<a>、<i>、<em>、<s>、<u>、<del>、<sup>、<sub>标签及其style属性中的background-color转换为属性字符串并转回HTML。
 
@@ -1219,7 +1219,7 @@ struct StyledStringHtml {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/6ooLG2hmT6-yE-OfGQl1Kg/zh-cn_image_0000002834384755.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=A530A6710814A9380FFB1285E387FDCA7C85BE12B29F8C7E83CA46BF80618E93)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/u270OA_yRiGWvNdMDxUJ0A/zh-cn_image_0000002838483465.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=97876A3C2756949F90CB0EBE9A2E49F14D86DD28C1AAD11BF0A7469D58DE25A4)
 
 ## 场景示例
 
@@ -1388,4 +1388,4 @@ struct StyledStringSceneExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/2tDG3vm9Sm2EwdYQuzCFEA/zh-cn_image_0000002805985062.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5D9AE5DDF1AC45474E9BE78652DC0C89C0311ACDD718C976289CF6C3CBCBDB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/T8QMOabvTnG1hEH6Jke-_g/zh-cn_image_0000002810363538.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=3208270FE6F0D4E2B3D9370B139C340DA6F7C56143466A782058C17D54EB1D15)

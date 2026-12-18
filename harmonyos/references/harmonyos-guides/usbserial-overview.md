@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/usbserial-ove
 title: USB串口通信服务开发概述
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > USB服务 > 开发USB串口通信服务 > USB串口通信服务开发概述
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:33+08:00
+scraped_at: 2026-12-19T07:27:53+08:00
 doc_updated_at: 2026-10-30
-content_hash: sha256:6c00823a225b1fbc7f9d6e1dbc21c3b1bc8bf148e6be13bacb9568b2357faae3
+content_hash: sha256:3ca819aa08163b4523504f62224ea73e12403fc2c1c5fde30ab881638de1ec89
 ---
 
 ## 简介
@@ -41,7 +41,7 @@ USB串口服务主要包括两个阶段：
 
 **图1** USB串口收发数据流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/dPRz73CcSfS6B5DxVXpWNQ/zh-cn_image_0000002805985846.png?HW-CC-KV=V1&HW-CC-Date=20261215T145733Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE04FFD58E37CD82B07A64DACE1129EB0411530FABC64EA6F58D5C9F83D22B67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/Aij_-R48Q-ulbfa-2ZmD3w/zh-cn_image_0000002838524219.png?HW-CC-KV=V1&HW-CC-Date=20261218T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CAEA9C92118A372F99D5367F5F87B188F1E142D2966221F2C7DC0EE295E1B8D)
 
 ### 约束和限制
 

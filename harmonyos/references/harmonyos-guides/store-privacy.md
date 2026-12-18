@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/store-privacy
 title: 隐私管理服务
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > 隐私管理服务
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:04+08:00
+scraped_at: 2026-12-19T07:28:30+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:5b4fa2c62ef2315fb130518cd0e64ee505a9c3263d31c55c265556719071dde4
+content_hash: sha256:73b865204ec89ffdc312eceb4e487440c5f4c9ce671663e3a38462bda9ec2cee
 ---
 
 隐私管理服务为使用[标准化隐私声明托管服务](../app/agc-help-privacy-policy-0000002316794885.md)的应用/元服务提供查询隐私链接、查询隐私签署状态、撤销同意记录和拉起标准化隐私弹框请求用户同意功能。
@@ -31,7 +31,7 @@ content_hash: sha256:5b4fa2c62ef2315fb130518cd0e64ee505a9c3263d31c55c26555671907
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/8jm5j4kJSO2nrOkj79OyPA/zh-cn_image_0000002806146224.png?HW-CC-KV=V1&HW-CC-Date=20261215T145804Z&HW-CC-Expire=31536000000&HW-CC-Sign=BABCF880A37BA0D24C83F1AD49CC7DEE570907113DABA342903024F062A43775)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/yGIM5rnlQyuwlnuVqUCCpA/zh-cn_image_0000002838484691.png?HW-CC-KV=V1&HW-CC-Date=20261218T232830Z&HW-CC-Expire=31536000000&HW-CC-Sign=11DF4C9202501A13650D2C427ED96D635C3B545E6383D0AF8EBDAA54B21B5F22)
 
 ### 查询隐私链接信息
 
@@ -181,7 +181,7 @@ content_hash: sha256:5b4fa2c62ef2315fb130518cd0e64ee505a9c3263d31c55c26555671907
 
 弹框样式如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/V0XqKy3FTt6R_9GCniTUZw/zh-cn_image_0000002834385983.png?HW-CC-KV=V1&HW-CC-Date=20261215T145804Z&HW-CC-Expire=31536000000&HW-CC-Sign=1387B09D96660C86486583EEC999F40680FE8E366D8409ADC1B36BD0FBAEFA53)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/9abBnXNuQb2_nDM7_k0SKQ/zh-cn_image_0000002810364764.png?HW-CC-KV=V1&HW-CC-Date=20261218T232830Z&HW-CC-Expire=31536000000&HW-CC-Sign=391DAEEB2BDD44431AEC98EB6E9A86BE68A4E32B27C01FFB53185BDEE7E09672)
 
 用户点击同意隐私弹框，应用市场会发送隐私弹框签署结果公共事件。应用可通过监听该事件，感知用户隐私签署结果。
 

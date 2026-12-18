@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-
 title: 布局概述
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 组件布局 > 布局概述
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:00+08:00
+scraped_at: 2026-12-19T07:27:12+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:73332974a61b83b8c6750d481d090eac7e1492301c0828f45e80cc5653cbe875
+content_hash: sha256:069085bebc41fd998f12704b7ea1e427cf5ccc249eebe8faeb03564827d5e29b
 ---
 
 组件按照布局的要求依次排列，构成应用的页面。在声明式UI中，所有的页面都是由自定义组件构成，开发者可以根据自己的需求，选择合适的布局进行页面开发。
@@ -22,7 +22,7 @@ content_hash: sha256:73332974a61b83b8c6750d481d090eac7e1492301c0828f45e80cc5653c
 
 **图1** 常见页面结构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/dsmiVd2eTeqtS3awPZLgBA/zh-cn_image_0000002805984858.png?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC3B2F787A3D678C1E88B836CE9EC5A9610C6BE5C5A90B7021F03B5797DE635D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/E2suSymvQACGbj-BamUEjQ/zh-cn_image_0000002810363334.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E26DCA13834C57EA2B56D5D543AF16F12D3AA57F08BEDEE5E6A12342AF0FB1D)
 
 为实现上述效果，开发者需要在页面中声明对应的元素。其中，Page表示页面的根节点，[Column](../harmonyos-references/ts-container-column.md)/[Row](../harmonyos-references/ts-container-row.md)等元素为系统组件。针对不同的页面结构，ArkUI提供了不同的布局组件来帮助开发者实现对应布局的效果，例如Row用于实现线性布局。
 
@@ -32,7 +32,7 @@ content_hash: sha256:73332974a61b83b8c6750d481d090eac7e1492301c0828f45e80cc5653c
 
 **图2** 布局元素组成图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/UE_h-VYvS9Ch3PNL__i0Ww/zh-cn_image_0000002834464545.png?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A106BCAB9B86AB01F0D39467D92A9151778664E1ACA5DB43348DB799ACFAA94)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/LadJskkEQcaUl310kScLeA/zh-cn_image_0000002838523233.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=B65ACB7C5035CA5AD140CF30EDED8298047953847DB92663BA07EF7FB7BD938A)
 
 * 组件区域（蓝色方块）：组件区域表示组件的大小，[width](../harmonyos-references/ts-universal-attributes-size.md#width)、[height](../harmonyos-references/ts-universal-attributes-size.md#height)属性用于设置组件区域的大小。
 * 组件内容区（黄色方块）：组件内容区大小为组件区域大小减去组件的[border](../harmonyos-references/ts-universal-attributes-border.md#border)值，组件内容区大小会作为组件内容（或者子组件）进行大小测算时的布局测算限制。

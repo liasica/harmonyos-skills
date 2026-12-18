@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 表冠事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 基础输入事件 > 表冠事件
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:53+08:00
+scraped_at: 2026-12-19T07:30:36+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:990798908c17573298d22cdfc434a178d5a7510dd6f829099e628f4d9cf140e0
+content_hash: sha256:afa8c6bb879858071149d5602c37a689ad46a3841414836385fab429a77a23e0
 ---
 
 指旋转表冠时触发的事件，事件的分发依赖于应用焦点，开发者可以通过[焦点事件](ts-universal-focus-event.md)自定义事件处理。
@@ -100,4 +100,4 @@ struct CityList {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/sdTqhEUcSL6gB2M9RZWiCw/zh-cn_image_0000002834464897.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145952Z&HW-CC-Expire=31536000000&HW-CC-Sign=9711D65E7666494EA7790A76F6199A7F41FC9CC924C61445FE408D45E314B5D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/hSmpMcD-TJ-VW05wFFEk1g/zh-cn_image_0000002838523585.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233035Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CC8E5145A48E856FF2D38187571140CDD77129F8EB7E884E3A79886E5434CD9)

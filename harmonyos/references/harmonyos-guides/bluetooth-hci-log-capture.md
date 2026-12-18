@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bluetooth-hci
 title: 如何抓取蓝牙HCI日志
 breadcrumb: 指南 > 系统 > 网络 > Connectivity Kit（短距通信服务） > 蓝牙 > 蓝牙常见问题 > 如何抓取蓝牙HCI日志
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:29+08:00
+scraped_at: 2026-12-19T07:27:47+08:00
 doc_updated_at: 2026-09-23
-content_hash: sha256:c269f8e749ddb8ba3b3bf44fa0b252c1ecc9e9932ddd0b41b1a756db6edb92df
+content_hash: sha256:8fb33312c839ab624b0135cd3a28a0cd5c82ffdef718c367bb2e107a5bd44db5
 ---
 
 ## 简介
@@ -29,21 +29,21 @@ Release版本出于数据安全与隐私保护，会屏蔽HCI日志中蓝牙报�
 
 在调测手机上进入开发者模式，开启方法请参考 **[开启开发者选项](ide-developer-mode.md#section530763213432)**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/z7LFSt1KSyi7ylajyxUBMg/zh-cn_image_0000002834385491.png?HW-CC-KV=V1&HW-CC-Date=20261215T145729Z&HW-CC-Expire=31536000000&HW-CC-Sign=7537D971DB64D953DFE6005CA2ABCF551AC14FD724838FCFBE9B2F8419F5F314)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/8hzWbApZTtiP0xZzr1tkDg/zh-cn_image_0000002810364278.png?HW-CC-KV=V1&HW-CC-Date=20261218T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B89FA0298D4B9168121971A247C05A6B96EB38EC2ABEA134BC4850C0A87ACBD)
 
 ### 步骤二：连接蓝牙设备进行调试
 
 开启手机蓝牙，连接需要调试的蓝牙外设，进行设备连接调试或问题复现操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/wBOrV-GHQRKDcQ5lOtItuw/zh-cn_image_0000002805985802.png?HW-CC-KV=V1&HW-CC-Date=20261215T145729Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFB5C90F9EA32F9B79B1AE1448120639A854D7487C490EA7FE1FA67D9076E62E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/1v_3Ax9lTCekJRDXkzKjVg/zh-cn_image_0000002838524175.png?HW-CC-KV=V1&HW-CC-Date=20261218T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=63C51DD5380BF97E38B32E5DA01F8B7838239C4051F8BFE87A1EA6249F74BAC5)
 
 ### 步骤三：一键采集HCI日志
 
 连接调试操作完毕后，下拉通知栏，点击**开发者模式**卡片，卡片下方会显示**收集**按钮，点击即可一键采集HCI日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/-4MkgQ8JSEG1I7cXQjZ9xA/zh-cn_image_0000002834465485.png?HW-CC-KV=V1&HW-CC-Date=20261215T145729Z&HW-CC-Expire=31536000000&HW-CC-Sign=05EF81D76A401E14458B0979F3C68C8B4CECABF10A2F9BD67844D85C5108BDE3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/OLE3UUyhRE2IBVBUOivo2Q/zh-cn_image_0000002810524274.png?HW-CC-KV=V1&HW-CC-Date=20261218T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A52837A48DB361A10D8F24F1E0A28A18ABFC7F8CB560D3ADF7608ABAC73D513)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/zN8LQa42Q8e9SOORLw_glw/zh-cn_image_0000002806145736.png?HW-CC-KV=V1&HW-CC-Date=20261215T145729Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE269B3AB95C48F484E7C433C90AAADC4F6AE471638269CF52A5AD355D938E29)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/IqiEzywuSsObeJlgwTg1Kw/zh-cn_image_0000002838484207.png?HW-CC-KV=V1&HW-CC-Date=20261218T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=558EDAC3CC987B0C1B3237D4E6FC1D8BC16277594167D3F3D1AF501C73D501BC)
 
 **说明** 
 
@@ -55,13 +55,13 @@ Release版本出于数据安全与隐私保护，会屏蔽HCI日志中蓝牙报�
 
 采集完成后，进入手机文件管理，选择**我的手机**，点击**Documents**目录，即可找到日志压缩包
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/RnNNU_0ERair5UrtxSpqwA/zh-cn_image_0000002834385493.png?HW-CC-KV=V1&HW-CC-Date=20261215T145729Z&HW-CC-Expire=31536000000&HW-CC-Sign=65D0AB5D3E3452654498B4ABEB6377EA9109FFF04F480CB0BAC12BEEA6EFD418)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/BmXY27zkQVKyXaJhp4n1hQ/zh-cn_image_0000002810364280.png?HW-CC-KV=V1&HW-CC-Date=20261218T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C60B40234AF56723A97E5CC85FAA12342336A54E52D256776D1F00A4719110F)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/GJ393ptMT1qO2OZIx5el-g/zh-cn_image_0000002805985804.png?HW-CC-KV=V1&HW-CC-Date=20261215T145729Z&HW-CC-Expire=31536000000&HW-CC-Sign=12B5518C5F0C7460634FE14D4B31727E0108D27ECFA1800018B3152854697021)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/tJBXfNp3SFeLUm-l465auQ/zh-cn_image_0000002838524177.png?HW-CC-KV=V1&HW-CC-Date=20261218T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=F41C7180DCB34BFEFDDFC5A3993E47D7497579B05650068884BDE7EF376C7624)
 
 通过**华为分享**、**三方应用**等方式，将日志压缩包分享到PC侧。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/gVxxECzESX-n_SIXM1Zy-w/zh-cn_image_0000002834465487.png?HW-CC-KV=V1&HW-CC-Date=20261215T145729Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E4A8736F446EA7603EA6A1172016979C4BBD92417A91B68F5A714D3F89E3CE1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/4ck-kpQFS_aRgji7HIcKhA/zh-cn_image_0000002810524276.png?HW-CC-KV=V1&HW-CC-Date=20261218T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=406BDF136E6E9F35DB749CD47D29D2581E161E916A85036276EFB4631FCF4ADC)
 
 **说明** 
 

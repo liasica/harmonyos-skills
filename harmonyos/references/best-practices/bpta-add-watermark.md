@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-add-waterm
 title: 水印添加
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 水印添加
 category: best-practices
-scraped_at: 2026-12-16T17:15:21+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:8d93021dcdbd726b0d94f957d0f8995578cafe14ba866365a47b526ccd44ab1a
+scraped_at: 2026-12-19T07:35:31+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:7998416d6fb0b9f3571a01ff08ae657aaffe44a2812abd35d47d2cbc95b3ca85
 ---
 
 ## 概述
@@ -18,9 +18,9 @@ content_hash: sha256:8d93021dcdbd726b0d94f957d0f8995578cafe14ba866365a47b526ccd4
 
 本文通过图文与代码结合的方式，对以下几种常见的水印添加场景进行讲解，旨在让开发者理解水印添加的基本原理以及掌握开发的流程与细节。
 
-* [页面上添加水印](bpta-add-watermark.md#section12388834480)
-* [图片上添加水印](bpta-add-watermark.md#section987311343125)
-* [PDF文档添加水印](bpta-add-watermark.md#section7418171112138)
+* [页面上添加水印](bpta-add-watermark.md#页面上添加水印)
+* [图片上添加水印](bpta-add-watermark.md#图片上添加水印)
+* [PDF文档添加水印](bpta-add-watermark.md#pdf文档添加水印)
 
 ## 页面上添加水印
 
@@ -28,7 +28,7 @@ content_hash: sha256:8d93021dcdbd726b0d94f957d0f8995578cafe14ba866365a47b526ccd4
 
 某个页面背景上添加水印文字，实现效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Hs3M_I8_TmK10aNlOW7OSg/zh-cn_image_0000002835547629.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0B458B6E83DE0874E17AD067F9D89988CA6A36167FBEE418A8E8B27137A2FA0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/6fd5z6hNTlaR4KnpHQlE-A/zh-cn_image_0000002839126739.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0C547EBB7BC2B82F25935F26C36493B2447E5FB0173EAE2B317BF0870FA74C3)
 
 ### 实现原理
 
@@ -44,62 +44,65 @@ content_hash: sha256:8d93021dcdbd726b0d94f957d0f8995578cafe14ba866365a47b526ccd4
 ### 开发步骤
 
 1. 封装水印组件
-   1. 创建Canvas组件，监听[Canvas.onReady](../harmonyos-references/ts-components-canvas-canvas.md#事件)事件，该事件回调在Canvas组件初始化完成时或大小变化时执行，在回调中进行水印绘制draw()方法的执行。并通过设置Canvas组件的[hitTestBehavior](../harmonyos-references/ts-universal-attributes-hit-test-behavior.md#hittestbehavior)属性，使水印组件不影响其他组件的触摸测试，让页面能正常交互。
 
-      ```typescript
-      @Component
-      export struct Watermark {
-        private settings: RenderingContextSettings = new RenderingContextSettings(true);
-        private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.settings);
-        // ...
-        build() {
-          Canvas(this.context)
-            .width('100%')
-            .height('100%')
-            .hitTestBehavior(HitTestMode.Transparent)
-            .onReady(() => this.draw())
-        }
+   1.1 创建Canvas组件，监听Canvas.[onReady](../doccenter-references/api/ts-components-canvas-canvas.md#onready)事件，该事件回调在Canvas组件初始化完成时或大小变化时执行，在回调中进行水印绘制draw()方法的执行。并通过设置Canvas组件的[hitTestBehavior](../harmonyos-references/ts-universal-attributes-hit-test-behavior.md#hittestbehavior)属性，使水印组件不影响其他组件的触摸测试，让页面能正常交互。
+
+   ```typescript
+    @Component
+    export struct Watermark {
+      private settings: RenderingContextSettings = new RenderingContextSettings(true);
+      private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.settings);
+      // ...
+      build() {
+        Canvas(this.context)
+          .width('100%')
+          .height('100%')
+          .hitTestBehavior(HitTestMode.Transparent)
+          .onReady(() => this.draw())
       }
-      ```
-   2. 实现绘制水印draw()方法。绘制的起点默认为坐标轴的原点（画布的左上角），通过坐标轴的平移及旋转，实现在画布的不同位置、不同角度绘制水印。如果水印有一定旋转角度，想保证第一个水印能完整显示，需要对绘制的起点做平移，平移距离通过旋转角度及水印宽高计算。
-      * 旋转角度大于0，由下图可知，水印沿x轴方向平移距离positionX = tan(θ) \* 水印高度，即绘制起点为(positionX, 0)。
+    }
+   ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/6jk_YZMXRFaqlpk7ZZ0CZg/zh-cn_image_0000002807107906.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=611D7CAC61E98664BEA97D15462FB09A04FCCC75FD956EF2E4C9D841E5CAEB2C "单击放大")
-      * 旋转角度小于0，由下图可知，水印沿y轴方向平移距离positionY = tan(θ) \* 水印宽度，即绘制起点为(0, positionY)。
+   1.2 实现绘制水印draw()方法。绘制的起点默认为坐标轴的原点（画布的左上角），通过坐标轴的平移及旋转，实现在画布的不同位置、不同角度绘制水印。如果水印有一定旋转角度，想保证第一个水印能完整显示，需要对绘制的起点做平移，平移距离通过旋转角度及水印宽高计算。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/NcuvNprQSZaC2mzrzl2Tcw/zh-cn_image_0000002807107904.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4BCA8E5EAB8A8D32C1266A55362637F2B2AEC079358686124903AC02D0647BE "单击放大")
+   * 旋转角度大于0，由下图可知，水印沿x轴方向平移距离positionX = tan(θ) \* 水印高度，即绘制起点为(positionX, 0)。
 
-      最终通过CanvasRenderingContext2D.[fillText()](../harmonyos-references/ts-components-canvas-common-method.md#filltext)方法进行水印文字的绘制。
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Mraa056RRfuNPcZk43sv-w/zh-cn_image_0000002811166830.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=26A600815C1707BC8B1F1BD95C31072299C1995574A52067A29550A3CA9080EF)
+   * 旋转角度小于0，由下图可知，水印沿y轴方向平移距离positionY = tan(θ) \* 水印宽度，即绘制起点为(0, positionY)。
 
-      ```typescript
-      @Prop watermarkWidth: number = 120;
-      @Prop watermarkHeight: number = 120;
-      @Prop watermarkText: string = this.getWatermarkText();
-      @Prop rotationAngle: number = -30;
-      @Prop fillColor: string | number | CanvasGradient | CanvasPattern = '#10000000';
-      @Prop font: string = '16vp';
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/XVz1QZzfQJOC6E5Pah7RdA/zh-cn_image_0000002839206751.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=355009E3AD79C865BDFCEEE81FACAC91AEFA113422986D15711CAA86CCB2935E)
 
-      draw() {
-        this.context.fillStyle = this.fillColor;
-        this.context.font = this.font;
-        const colCount = Math.ceil(this.context.width / this.watermarkWidth);
-        const rowCount = Math.ceil(this.context.height / this.watermarkHeight);
-        for (let col = 0; col <= colCount; col++) {
-          let row = 0;
-          for (; row <= rowCount; row++) {
-            const angle = this.rotationAngle * Math.PI / 180;
-            this.context.rotate(angle);
-            const positionX = this.rotationAngle > 0 ? this.watermarkHeight * Math.tan(angle) : 0;
-            const positionY = this.rotationAngle > 0 ? 0 : this.watermarkWidth * Math.tan(-angle);
-            this.context.fillText(this.watermarkText, positionX, positionY);
-            this.context.rotate(-angle);
-            this.context.translate(0, this.watermarkHeight);
-          }
-          this.context.translate(0, -this.watermarkHeight * row);
-          this.context.translate(this.watermarkWidth, 0);
+   最终通过CanvasRenderingContext2D.[fillText()](../harmonyos-references/ts-components-canvas-common-method.md#filltext)方法进行水印文字的绘制。
+
+   ```typescript
+    @Prop watermarkWidth: number = 120;
+    @Prop watermarkHeight: number = 120;
+    @Prop watermarkText: string = this.getWatermarkText();
+    @Prop rotationAngle: number = -30;
+    @Prop fillColor: string | number | CanvasGradient | CanvasPattern = '#10000000';
+    @Prop font: string = '16vp';
+        
+    draw() {
+      this.context.fillStyle = this.fillColor;
+      this.context.font = this.font;
+      const colCount = Math.ceil(this.context.width / this.watermarkWidth);
+      const rowCount = Math.ceil(this.context.height / this.watermarkHeight);
+      for (let col = 0; col <= colCount; col++) {
+        let row = 0;
+        for (; row <= rowCount; row++) {
+          const angle = this.rotationAngle * Math.PI / 180;
+          this.context.rotate(angle);
+          const positionX = this.rotationAngle > 0 ? this.watermarkHeight * Math.tan(angle) : 0;
+          const positionY = this.rotationAngle > 0 ? 0 : this.watermarkWidth * Math.tan(-angle);
+          this.context.fillText(this.watermarkText, positionX, positionY);
+          this.context.rotate(-angle);
+          this.context.translate(0, this.watermarkHeight);
         }
+        this.context.translate(0, -this.watermarkHeight * row);
+        this.context.translate(this.watermarkWidth, 0);
       }
-      ```
+    }
+   ```
 2. 将水印组件与UI页面组件融合显示。
 
    方式一：使用Stack将水印组件叠加在UI组件上层。
@@ -152,7 +155,7 @@ content_hash: sha256:8d93021dcdbd726b0d94f957d0f8995578cafe14ba866365a47b526ccd4
 
 保存的图片、拍照生成的图片等场景，需要添加水印。实现效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/C7Ez29EJSImte-bQaHrD3A/zh-cn_image_0000002806947988.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=01C60F0541215B2E2F3A863D3CD3268E6F1599E61ED8ED349A0A971C92F20AB1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/h50-Xs6oQZqltm4FSQ0bzw/zh-cn_image_0000002811006846.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=23ADA59A8BEDA31A04EC080998D7372E4218BFE64F0747B44DA503CFA557707C)
 
 ### 实现原理
 
@@ -171,82 +174,92 @@ content_hash: sha256:8d93021dcdbd726b0d94f957d0f8995578cafe14ba866365a47b526ccd4
 ### 开发步骤
 
 1. 解析图片得到pixelMap数据。
-   1. 使用[resourceManager.getMediaContent()](../harmonyos-references/js-apis-resource-manager.md#getmediacontent9-1)方法获取图片内容，得到ArrayBuffer数据。使用[image.createImageSource(buf: ArrayBuffer)](../harmonyos-references/arkts-apis-image-f.md#imagecreateimagesource9-2)方法创建图片源实例。
 
-      **说明** 
+   1.1 使用resourceManager.[getMediaContent()](../harmonyos-references/js-apis-resource-manager.md#getmediacontent9-1)方法获取图片内容，得到ArrayBuffer数据。使用[image.createImageSource()](../harmonyos-references/arkts-apis-image-f.md#imagecreateimagesource9-2)方法创建图片源实例。
 
-      ImagePixelMap为自定义类型：{ pixelMap: image.PixelMap, width: number, height: number }。
+   **说明** 
 
-      ```typescript
-      async getImagePixelMap(resource: Resource): Promise<ImagePixelMap | undefined> {
-        let result: ImagePixelMap | undefined = undefined;
+   >
+
+   > ImagePixelMap为自定义类型：{ pixelMap: image.PixelMap, width: number, height: number }。
+
+   ```typescript
+    async getImagePixelMap(resource: Resource): Promise<ImagePixelMap | undefined> {
+      let result: ImagePixelMap | undefined = undefined;
+      try {
+        const data: Uint8Array =
+          await this.getUIContext().getHostContext()?.resourceManager.getMediaContent(resource.id) as Uint8Array;
+        const arrayBuffer: ArrayBuffer = data.buffer.slice(data.byteOffset, data.byteLength + data.byteOffset);
+        const imageSource: image.ImageSource = image.createImageSource(arrayBuffer);
+        result = await imageSource2PixelMap(imageSource);
+      } catch (e) {
+        let err = e as BusinessError;
+        hilog.error(0x0000, TAG, `failed code=${err.code}, message=${err.message}`);
+      }
+      return result;
+    }
+   ```
+
+   1.2 使用ImageSource.[getImageInfo()](../harmonyos-references/arkts-apis-image-imagesource.md#getimageinfo-2)方法获取图片宽、高信息，使用ImageSource.[createPixelMap()](https://developer.huawei.ditamap)方法创建PixelMap对象。
+
+   ```typescript
+    export async function imageSource2PixelMap(imageSource: image.ImageSource): Promise<ImagePixelMap> {
+      const imageInfo: image.ImageInfo = await imageSource.getImageInfo();
+      const height = imageInfo.size.height;
+      const width = imageInfo.size.width;
+      const options: image.DecodingOptions = {
+        editable: true,
+        desiredSize: { height, width }
+      };
+      const pixelMap: PixelMap = await imageSource.createPixelMap(options);
+      const result: ImagePixelMap = { pixelMap, width, height };
+      return result;
+    }
+    ```
+   ```
+2. 通过[OffscreenCanvas](../harmonyos-references/ts-components-offscreencanvas.md)离屏画布绘制图片及水印，得到融合水印后的pixelMap数据。
+
+   （1）创建与图片宽高一致的[OffscreenCanvas](../harmonyos-references/ts-components-offscreencanvas.md)离屏画布，这里注意单位保持一致。
+
+   （2）使用OffscreenCanvasRenderingContext2D.[drawImage()](../harmonyos-references/ts-components-canvas-common-method.md#drawimage-1)将图片绘制到离屏画布上。
+
+   （3）使用OffscreenCanvasRenderingContext2D.[fillText()](../harmonyos-references/ts-components-canvas-common-method.md#filltext)将水印绘制在离屏画布的指定位置。
+
+   （4）使用OffscreenCanvasRenderingContext2D.[getPixelMap()](https://developer.huawei.ditamap)以当前离屏画布指定区域内的像素创建PixelMap对象。
+
+   ```typescript
+    export function addWatermark(
+      imagePixelMap: ImagePixelMap,
+      text: string = 'watermark',
+      drawWatermark?: (OffscreenContext: OffscreenCanvasRenderingContext2D) => void
+    ): image.PixelMap {
+      const height = uiContext?.px2vp(imagePixelMap.height) as number;
+      const width = uiContext?.px2vp(imagePixelMap.width) as number;
+      const offScreenCanvas = new OffscreenCanvas(width, height);
+      const offScreenContext = offScreenCanvas.getContext('2d');
+      offScreenContext.drawImage(imagePixelMap.pixelMap, 0, 0, width, height);
+      if (drawWatermark) {
+        drawWatermark(offScreenContext);
+      } else {
+        let displayWidth: number = 0;
         try {
-          const data: Uint8Array =
-            await this.getUIContext().getHostContext()?.resourceManager.getMediaContent(resource.id) as Uint8Array;
-          const arrayBuffer: ArrayBuffer = data.buffer.slice(data.byteOffset, data.byteLength + data.byteOffset);
-          const imageSource: image.ImageSource = image.createImageSource(arrayBuffer);
-          result = await imageSource2PixelMap(imageSource);
+          displayWidth = display.getDefaultDisplaySync().width;
         } catch (e) {
           let err = e as BusinessError;
           hilog.error(0x0000, TAG, `failed code=${err.code}, message=${err.message}`);
         }
-        return result;
+        const vpWidth = uiContext?.px2vp(displayWidth) ?? displayWidth;
+        const imageScale = width / vpWidth;
+        offScreenContext.textAlign = 'right';
+        offScreenContext.fillStyle = '#A2FFFFFF';
+        offScreenContext.font = 12 * imageScale + 'vp';
+        const padding = 5 * imageScale;
+        offScreenContext.fillText(text, width - padding, height - padding);
       }
-      ```
-   2. 使用[ImageSource.getImageInfo()](../harmonyos-references/arkts-apis-image-imagesource.md#getimageinfo-2)方法获取图片宽、高信息，使用[ImageSource.createPixelMap()](../harmonyos-references/arkts-apis-image-imagesource.md#createpixelmap7)方法创建PixelMap对象。
-
-      ```typescript
-      export async function imageSource2PixelMap(imageSource: image.ImageSource): Promise<ImagePixelMap> {
-        const imageInfo: image.ImageInfo = await imageSource.getImageInfo();
-        const height = imageInfo.size.height;
-        const width = imageInfo.size.width;
-        const options: image.DecodingOptions = {
-          editable: true,
-          desiredSize: { height, width }
-        };
-        const pixelMap: PixelMap = await imageSource.createPixelMap(options);
-        const result: ImagePixelMap = { pixelMap, width, height };
-        return result;
-      }
-      ```
-2. 通过[OffscreenCanvas](../harmonyos-references/ts-components-offscreencanvas.md)离屏画布绘制图片及水印，得到融合水印后的pixelMap数据。
-   1. 创建与图片宽高一致的[OffscreenCanvas](../harmonyos-references/ts-components-offscreencanvas.md)离屏画布，这里注意单位保持一致。
-   2. 使用OffscreenCanvasRenderingContext2D.[drawImage()](../harmonyos-references/ts-components-canvas-common-method.md#drawimage-1)将图片绘制到离屏画布上。
-   3. 使用OffscreenCanvasRenderingContext2D.[fillText()](../harmonyos-references/ts-components-canvas-common-method.md#filltext)将水印绘制在离屏画布的指定位置。
-   4. 使用OffscreenCanvasRenderingContext2D.[getPixelMap()](../harmonyos-references/ts-components-canvas-common-method.md#getpixelmap)以当前离屏画布指定区域内的像素创建PixelMap对象。
-
-      ```typescript
-      export function addWatermark(
-        imagePixelMap: ImagePixelMap,
-        text: string = 'watermark',
-        drawWatermark?: (OffscreenContext: OffscreenCanvasRenderingContext2D) => void
-      ): image.PixelMap {
-        const height = uiContext?.px2vp(imagePixelMap.height) as number;
-        const width = uiContext?.px2vp(imagePixelMap.width) as number;
-        const offScreenCanvas = new OffscreenCanvas(width, height);
-        const offScreenContext = offScreenCanvas.getContext('2d');
-        offScreenContext.drawImage(imagePixelMap.pixelMap, 0, 0, width, height);
-        if (drawWatermark) {
-          drawWatermark(offScreenContext);
-        } else {
-          let displayWidth: number = 0;
-          try {
-            displayWidth = display.getDefaultDisplaySync().width;
-          } catch (e) {
-            let err = e as BusinessError;
-            hilog.error(0x0000, TAG, `failed code=${err.code}, message=${err.message}`);
-          }
-          const vpWidth = uiContext?.px2vp(displayWidth) ?? displayWidth;
-          const imageScale = width / vpWidth;
-          offScreenContext.textAlign = 'right';
-          offScreenContext.fillStyle = '#A2FFFFFF';
-          offScreenContext.font = 12 * imageScale + 'vp';
-          const padding = 5 * imageScale;
-          offScreenContext.fillText(text, width - padding, height - padding);
-        }
-        return offScreenContext.getPixelMap(0, 0, width, height);
-      }
-      ```
+      return offScreenContext.getPixelMap(0, 0, width, height);
+    }
+    ```
+   ```
 3. 将添加水印后得到的pixelMap数据写入文件中。
 
    ```typescript
@@ -264,7 +277,7 @@ content_hash: sha256:8d93021dcdbd726b0d94f957d0f8995578cafe14ba866365a47b526ccd4
        await fileIo.truncate(fd);
        await fileIo.write(fd, imageBuffer);
      } catch (err) {
-       hilog.error(0x0000, TAG, 'saveToFile error：', JSON.stringify(err) ?? '');
+       hilog.error(0x0000, TAG, 'saveToFile error：%{public}s', JSON.stringify(err) ?? '');
      } finally {
        try {
          if (fd) {
@@ -284,7 +297,7 @@ content_hash: sha256:8d93021dcdbd726b0d94f957d0f8995578cafe14ba866365a47b526ccd4
 
 在PDF预览页面点击添加水印按钮，生成带水印的PDF文档，并显示在预览页面中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/eFQXUMzHStK2X5Mdpyf3Cw/zh-cn_image_0000002835387651.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=32696E9B755959EEA743B50C8C3203C0FB7D0DEC29796DA30DD1DF61ADCA4D7F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/sze-xcThQgS9iHBhna7dag/zh-cn_image_0000002839126741.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=22DE71C0AA673DA70243C2F80D38715B1D7CC798E1883AC14F321B765F3F0F9E)
 
 ### 实现原理
 

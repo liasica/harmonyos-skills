@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-languag
 title: 类
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > ArkTS语法 > 类
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:18:58+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:6568439f4979d2dfa857abf158c555a8042e7f0c7176b360e788fc4444600641
+scraped_at: 2026-12-19T07:26:57+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c796f2cfef8fdae842a5135af5f98b77aabd9db7d7668ff38eb821c411cb8d30
 ---
 
 类是面向对象编程的核心概念，用于封装数据和行为。ArkTS提供完整的类支持，包括属性、方法、构造函数、继承、访问控制、抽象类、装饰器等特性。
@@ -92,7 +92,7 @@ console.info(`${user.getInfo()}`);
 
 **方法与独立函数的差异**
 
-方法依附于类，可通过this访问实例状态和私有成员；独立函数不依附类，无法访问实例状态。方法还支持访问修饰符控制可见性。
+方法依附于类，可通过this访问实例状态和私有成员；独立函数不依附类，无法访问实例状态。方法还支持用访问控制修饰符限定可见性。
 
 ```typescript
 // 独立函数：不依附于类
@@ -1099,7 +1099,7 @@ this作为参数类型（如sameAs(other: this)）同样不支持，使用显式
 
 ## 类的访问控制
 
-访问修饰符控制类成员的可访问性，保护内部数据：public、private、protected控制可见性，readonly控制可写性，二者可正交组合覆盖常见封装需求（如public readonly表示外部只读、private readonly表示内部只读）。
+访问控制修饰符控制类成员的可访问性，保护内部数据。public、private、protected控制可见性，readonly控制可写性，两类可自由组合，覆盖常见封装需求（如public readonly表示外部只读、private readonly表示内部只读）。
 
 ### 访问控制修饰符
 
@@ -1433,7 +1433,7 @@ console.info(`${point1.x} ${point1.y}`);  // 0 0
 console.info(`${point2.x} ${point2.y}`);  // 10 0
 console.info(`${point3.x} ${point3.y}`);  // 10 20
 
-class Color {
+class RGBColor {
   public red: number;
   public green: number;
   public blue: number;
@@ -1454,11 +1454,11 @@ class Color {
   }
 }
 
-let color1: Color = new Color('#FF0000');
-let color2: Color = new Color(255, 128, 0);
+let color1: RGBColor = new RGBColor('#FF0000');
+let color2: RGBColor = new RGBColor(255, 128, 0);
 ```
 
-**参数属性**：ArkTS不支持在构造函数参数前添加访问修饰符来自动声明属性（参数属性语法），需显式声明属性并在构造函数中赋值。
+**参数属性**：ArkTS不支持在构造函数参数前添加访问控制修饰符来自动声明属性（参数属性语法）。需显式声明属性并在构造函数中赋值。
 
 ```typescript
 class ExplicitPoint {

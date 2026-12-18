@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-g
 title: 设置游戏实况窗后台保活（C/C++）
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 游戏场景感知（可选） > 开发指导（C/C++） > 设置游戏实况窗后台保活（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:08+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:6b8b7e4f46c30b7d2223eda66b16ca2111f7a762dc0b54664ce6e5e10a03ec33
+scraped_at: 2026-12-19T07:28:35+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:0ddd1dfe8ced63e94d703e17df8de6823c7bf8acc2ae28af4ab4cb7d78591e4e
 ---
 
 从API版本26.0.0开始，游戏场景感知服务支持实况窗后台保活能力；从API版本26.0.1开始，游戏场景感知实况窗后台保活能力支持本地调试。当游戏切换到后台时，游戏继续运行并上报当前游戏场景信息，通过对应场景ID配置的实况窗内容展示当前游戏状态。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/X2dTyHlbQi2j-Vlo2eBCpQ/zh-cn_image_0000002806146342.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=7417D71EB758C8A6F2DD538EDE77EB0E8235D654DEF16FB06ECF0804F63F308E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/oBCOMasqQeG648MkXwEbwA/zh-cn_image_0000002838484809.png?HW-CC-KV=V1&HW-CC-Date=20261218T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2562D7B77B558D9506F7228D1A4D91691490E9C8CAC2A331DA0DD95C0EEC07A9)
 
 1. 游戏启动后调用[HMS\_GamePerformance\_Init()](../harmonyos-references/gameservice-game-performance.md#hms_gameperformance_init)接口对游戏场景感知进行初始化。
 2. 初始化成功后，游戏调用[HMS\_GamePerformance\_UpdateSceneInfo()](../harmonyos-references/gameservice-game-performance.md#hms_gameperformance_updatesceneinfo)接口向游戏场景感知上报游戏场景信息。
@@ -143,7 +143,7 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
         "templateId": 0,
         "maxKeepAliveTime": 300,
         "enterTitle": {"zh": "游戏运行中", "en": "Game Running"},
-        "enterDesc": {"zh": "正在%key1%", "en": "%key1% in progress"},
+        "enterDesc": {"zh": "正在游戏中", "en": "game in progress"},
         "exitTitle": {"zh": "游戏已退出", "en": "Game Exited"},
         "exitDesc": {"zh": "已退出游戏", "en": "Game exited"},
         "exitExtendData": {"zh": "扩展数据", "en": "Extend data"},
@@ -280,10 +280,10 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
 ```json
 {
   "enterDesc": {
-    "en": "%key1% finding a match ...",
-    "zh": "%key1%开始匹配，请稍后..."
+    "en": "finding a match ...",
+    "zh": "开始匹配，请稍后..."
   },
-  "enterSceneId": "0",
+  "enterSceneId": 0,
   "enterTitle": {
     "en": "Matching",
     "zh": "正在匹配中"
@@ -298,7 +298,7 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
   },
   "isAlarmOnExit": true,
   "keys": [
-    "key1"
+    ""
   ],
   "exitExtendData": {
     "en": "",
@@ -316,7 +316,7 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
   "enterDesc": {
     "zh": "%39%"
   },
-  "enterSceneId": "7",
+  "enterSceneId": 7,
   "enterTitle": {
     "zh": "复活中"
   },
@@ -340,10 +340,10 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
 ```json
 {
   "enterDesc": {
-    "en": "%key1% in game1...",
-    "zh": "%key1%正在对局中，请继续..."
+    "en": "in game...",
+    "zh": "正在对局中，请继续..."
   },
-  "enterSceneId": "3",
+  "enterSceneId": 3,
   "enterTitle": {
     "en": "In game",
     "zh": "正在对局中"
@@ -358,7 +358,7 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
   },
   "isAlarmOnExit": false,
   "keys": [
-    "key1"
+    ""
   ],
   "maxKeepAliveTime": 1,
   "templateId": 2
@@ -370,10 +370,10 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
 ```json
 {
   "enterDesc": {
-    "en": "%key1% downloading...",
-    "zh": "%key1%正在下载中，请稍后..."
+    "en": "downloading...",
+    "zh": "正在下载中，请稍后..."
   },
-  "enterSceneId": "4",
+  "enterSceneId": 4,
   "enterTitle": {
     "en": "Downloading",
     "zh": "资源下载中"
@@ -388,7 +388,7 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
   },
   "isAlarmOnExit": true,
   "keys": [
-    "key1"
+    ""
   ],
   "maxKeepAliveTime": 30,
   "templateId": 3

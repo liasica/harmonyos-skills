@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.dlpPermission (数据防泄露)"
 breadcrumb: API参考 > 系统 > 安全 > Data Protection Kit（数据保护服务） > ArkTS API > @ohos.dlpPermission (数据防泄露)
 category: harmonyos-references
-scraped_at: 2026-12-15T23:01:17+08:00
+scraped_at: 2026-12-19T07:32:11+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:31b82d96db7dacd8097ff226710145b63c6a9bb2e0c42a2bc23cdeaebf86114c
+content_hash: sha256:bb67a1e11aa32efbe6b88926af66bf4b22eaf00adbc983915849cb89cdee2ddb
 ---
 
 数据防泄露（Data Loss Prevention，简称为DLP）是系统级的数据防泄露解决方案，提供跨设备文件的权限管理、加密存储、授权访问等能力。DLP通过加密技术对敏感文件进行保护，生成.dlp格式的加密文件。当打开DLP文件时，系统会自动创建隔离的DLP沙箱环境，确保文件内容不会泄露到非授权环境。企业级DLP文件支持细粒度的权限控制，包括查看、编辑、复制、打印、截屏等操作权限的管理。
@@ -49,7 +49,7 @@ content_hash: sha256:31b82d96db7dacd8097ff226710145b63c6a9bb2e0c42a2bc23cdeaebf8
 
 * **DlpConnManager**：是数据防泄露系统的核心管理类，在SA（System Ability）中注册或注销回调能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/kp0atN03Te-xzkeoY58lgw/zh-cn_image_0000002806148152.png?HW-CC-KV=V1&HW-CC-Date=20261215T150115Z&HW-CC-Expire=31536000000&HW-CC-Sign=B462661D6C35FC7ED145275403964A7434D5349D253866DF727E735FF1B0EFD8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/7ESY9JcLS069TvJu5aC2ig/zh-cn_image_0000002838486605.png?HW-CC-KV=V1&HW-CC-Date=20261218T233209Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D844C4C122E6191F7B495CC88B76A78301FB64E7D63B75F63E1BC104A5F3BAA)
 
 ## API组合使用关系说明
 

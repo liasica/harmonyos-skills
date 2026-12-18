@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-transfo
 title: 使用PixelMap完成图像变换
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(ArkTS) > 图片编辑和处理 > 使用PixelMap完成图像变换
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:52+08:00
+scraped_at: 2026-12-19T07:28:15+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:0a8681dfc98ec27c660b36d8f0af89e3b9542fbb9b5937cd2d7f4ffe7477a575
+content_hash: sha256:620701b3c2e6d507675c921571a5684007b020340b12a0cd5afc9bcfc0dba5de
 ---
 
 图片处理指对PixelMap进行相关的操作，如获取图片信息、裁剪、缩放、偏移、旋转、翻转、设置透明度、读写像素数据等。图片处理主要包括图像变换、[位图操作](image-pixelmap-operation.md)，本文介绍图像变换。
@@ -31,7 +31,7 @@ content_hash: sha256:0a8681dfc98ec27c660b36d8f0af89e3b9542fbb9b5937cd2d7f4ffe747
 
    原图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/qAJedCeFQya-9eJ_X4IBMw/zh-cn_image_0000002834385731.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T145751Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD324222ABA61147073E8E91B14110B0654590251CE9D57CFE5A9C64319C84BD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/aXm3U3CrTm2dXGI3Nm-r1A/zh-cn_image_0000002810364514.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T232814Z&HW-CC-Expire=31536000000&HW-CC-Sign=C66B05B9564DDB07DA58E6BA0A8463CBCD4F7947E51B4A2160CD759D6EA58B0B)
 
    * 裁剪
 
@@ -48,7 +48,7 @@ content_hash: sha256:0a8681dfc98ec27c660b36d8f0af89e3b9542fbb9b5937cd2d7f4ffe747
      });
      ```
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/b8e4XENwRBWWz7nqud-MRQ/zh-cn_image_0000002805986040.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T145751Z&HW-CC-Expire=31536000000&HW-CC-Sign=3287EA15B680EA0B2BEF52430B912BE980F137387B9B7ED9E531394C7DAC85D7)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/vD3yFhrnTzG0Ox8boavDCA/zh-cn_image_0000002838524411.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T232814Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FFB8269288BC5F794DA17CFAB88C249D7D68E73A39666CF326C2C3131F8E774)
    * 缩放
 
      ```typescript
@@ -59,7 +59,7 @@ content_hash: sha256:0a8681dfc98ec27c660b36d8f0af89e3b9542fbb9b5937cd2d7f4ffe747
      });
      ```
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/R9bkxVImQuW-4SIuUtdW8A/zh-cn_image_0000002834465723.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T145751Z&HW-CC-Expire=31536000000&HW-CC-Sign=B215555FC67A3FA7EFA30542FDD47B2382F7160495C59A22CB9B10E82869A3E4)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/zLg4fgWgSKqYNzZwnFX7vQ/zh-cn_image_0000002810524510.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T232814Z&HW-CC-Expire=31536000000&HW-CC-Sign=5662329B1DDDA7AB94AAE746823B6A1B58120FDD4BDC5063E08E0C72F03D96DD)
    * 平移
 
      ```typescript
@@ -69,7 +69,7 @@ content_hash: sha256:0a8681dfc98ec27c660b36d8f0af89e3b9542fbb9b5937cd2d7f4ffe747
      });
      ```
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/ToQhEmGbThu80q0SyYez8A/zh-cn_image_0000002806145972.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T145751Z&HW-CC-Expire=31536000000&HW-CC-Sign=227A45BA9204E6219A3A9B2D79968830DE9F20EB37DBE94583B86DEC2B1C8D9D)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/y92Yx6_-TciqAVoGiDxYnA/zh-cn_image_0000002838484443.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T232814Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AD0B64DFB39B7D52B2E5F4892E507C24958718B3C3E4FCF543D4CF399045634)
    * 旋转
 
      ```typescript
@@ -79,7 +79,7 @@ content_hash: sha256:0a8681dfc98ec27c660b36d8f0af89e3b9542fbb9b5937cd2d7f4ffe747
      });
      ```
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/z6920Q_MSfy4IURjH7Piww/zh-cn_image_0000002834385733.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T145751Z&HW-CC-Expire=31536000000&HW-CC-Sign=25C771F3F1E1334E95572297D0CAADB8682887D6B1822C323CBC7CDC0DA5DCF9)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/0QVxACncRJyKNcyBIT24tQ/zh-cn_image_0000002810364516.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T232814Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AD5CF5B55720C8209DFAB7FBF04A6CD08C0D939EC73FC62F93ACC013767D692)
    * 翻转
 
      ```typescript
@@ -89,7 +89,7 @@ content_hash: sha256:0a8681dfc98ec27c660b36d8f0af89e3b9542fbb9b5937cd2d7f4ffe747
      });
      ```
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/26Hm6PX6TCSIIzXuYWmRlQ/zh-cn_image_0000002805986042.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T145751Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F764C818BBAD16B84F0EF314C875FC9F36EF71420C49DCC2D70A48DE7DCB1DB)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/UEBrVZicQUiusGtVFKAdYw/zh-cn_image_0000002838524413.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T232814Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF480534A9DD52D85C3474D8AE4B41710FC979DAFDAC176BD5D68CAD6980A79A)
 
      ```typescript
      // 水平翻转。
@@ -98,7 +98,7 @@ content_hash: sha256:0a8681dfc98ec27c660b36d8f0af89e3b9542fbb9b5937cd2d7f4ffe747
      });
      ```
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/lzFt3y5pSgW6W-ZjVnviHQ/zh-cn_image_0000002834465725.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T145751Z&HW-CC-Expire=31536000000&HW-CC-Sign=B39FBAFE21D5D4CE89D6731C0D0AF96051BDA6AB8CFC7AEC00C82D50E359884D)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/U4dKTCuSQfaoYiOh--Y3TA/zh-cn_image_0000002810524512.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T232814Z&HW-CC-Expire=31536000000&HW-CC-Sign=E40064808AD68C70FCE38043E99E43400779D5502E545F09AC0394141FAD723A)
    * 透明度
 
      ```typescript
@@ -108,4 +108,4 @@ content_hash: sha256:0a8681dfc98ec27c660b36d8f0af89e3b9542fbb9b5937cd2d7f4ffe747
      });
      ```
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/zUQKZ5yWT62opCKuim7d9A/zh-cn_image_0000002806145974.png?HW-CC-KV=V1&HW-CC-Date=20261215T145751Z&HW-CC-Expire=31536000000&HW-CC-Sign=037A5B6061CEE1DC09B281D293B9DA5AF7C34C86718199326F799D6223BDA3DC)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/K5lIOpXSQH6RS0LtsNZvfw/zh-cn_image_0000002838484445.png?HW-CC-KV=V1&HW-CC-Date=20261218T232814Z&HW-CC-Expire=31536000000&HW-CC-Sign=520F58DC827EB344DCB6C52BD48422D37851D74DA2098E1AFBB395E2B66F27BF)

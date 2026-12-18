@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-component-
 title: 组件嵌套优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 界面渲染性能优化 > 组件嵌套优化
 category: best-practices
-scraped_at: 2026-12-16T17:15:22+08:00
+scraped_at: 2026-12-19T07:35:33+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:7afcec090dbc9dc583e1af6a7c906e889c19aae2ddfd310925f0efb8e2ee950a
+content_hash: sha256:2a3cd66b558486e031dd4ee22e6eba9ce679a56280715b217f85e34576a4705e
 ---
 
 本文通过原理概念、优化场景和实践数据对比三个角度，详细介绍了组件嵌套的优化，着重从优化场景角度为开发者阐明组件嵌套的优化场景以及优化策略。
@@ -16,7 +16,7 @@ content_hash: sha256:7afcec090dbc9dc583e1af6a7c906e889c19aae2ddfd310925f0efb8e2e
 
 ### ArkUI框架执行流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/gRaMeXPiTDeGo_AFcKMDEw/zh-cn_image_0000002807782486.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DA7FD3C14F5120D9DD752384524D955331930952AA850F5F617E5A1C6988816)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/GE2rFp5qR8CWDN9YAPghoA/zh-cn_image_0000002810551742.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=75ABE3EF772744F786445522DAA84690C98F3EB2D70FDCAA934634DA0B7F4A13)
 
 如上图所示，可以看到ArkUI框架的执行顺序：
 
@@ -26,7 +26,7 @@ content_hash: sha256:7afcec090dbc9dc583e1af6a7c906e889c19aae2ddfd310925f0efb8e2e
 
 ### 自定义组件的生命周期
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/QK9Ni6RPSUyrjKWl8xCsnw/zh-cn_image_0000002835662487.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC91B6AD35170804895B5ACF794969E4A32F3AFF9D33E0BDC8D982D66A29724E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/GyUBiY9aQO-ZYqYntCc0lg/zh-cn_image_0000002838671679.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4C113C496A0A633773D3BF134062CD9DAAAFA76F11402BACEBFCC791BC2BDE8)
 
 如上图所示，自定义组件创建完成之后，在build()函数执行之前，将先执行aboutToAppear()生命周期回调函数。执行完build()函数后，还会有一些事件监听函数，例如可以使用onPageShow()监听页面显示事件，onPageHide()函数可以监听页面隐藏事件。最终在自定义组件析构销毁前执行aboutToDisappear()函数。
 
@@ -104,7 +104,7 @@ export function example1(){
 
 **图1** 自定义组件树变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/H747nJBOTMuoSbL-kedZ1A/zh-cn_image_0000002835942489.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=D56E7F0C2B7DDE27FBA89CA3C8EEDC9BC65CF0B4F0878977C583DDFED5184D3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/IWnuMiOpTgKM3qJ-3K_0NQ/zh-cn_image_0000002838671677.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=C760BD275B56A9D88886E5E3E4C9A79698CECB1B91DBAA15DFC4D6E0ABD641B6)
 
 **将自定义组件的属性移至内部**
 
@@ -256,7 +256,7 @@ export struct example2 {
 
 **图2** 使用组件属性代替嵌套组件示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/g-sGscTtQEi2OpbYdUDPHw/zh-cn_image_0000002807502496.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBE90BD2CF44D633826A051082257F33A4962904F9FE426ABC878C95CE27E8ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/KdSBnrYOQ0aUJA5_WX38AQ/zh-cn_image_0000002810551744.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=34AFD02C0F5AC246C97810D39F701AA7C31BE0E197364F94D6B703A3A8FFDD2A)
 
 **使用overlay属性实现浮层**
 

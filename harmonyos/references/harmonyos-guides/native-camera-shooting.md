@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-camera
 title: 拍照(C/C++)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(C/C++) > 拍照(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:02+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:a35ae7683da6bd0efbed4c445dc65a15c9e7d1aaf6d212ba4bc6652557b665db
+scraped_at: 2026-12-19T07:28:14+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:5d8d5661190fabe5d794732cba130e158b7a402c9e8d55ed135eaafcf46cd733
 ---
 
 ## 概述
 
-拍照是相机的重要功能之一，拍照模块基于相机复杂的逻辑，为了保证用户拍出的照片质量，在中间步骤可以设置分辨率、闪光灯、焦距、照片质量及旋转角度等信息。
+从API版本21开始，支持拍照功能。拍照是相机的重要功能之一，拍照模块基于相机复杂的逻辑，为了保证用户拍出的照片质量，在中间步骤可以设置分辨率、闪光灯、焦距、照片质量及旋转角度等信息。
 
 目前相机开发有两种相机拍照方案，分别是相机[分段式拍照](native-camera-deferred-capture.md)和相机单段式拍照（**本文将以单段式拍照为基础进行说明**）。
 
@@ -662,7 +662,7 @@ content_hash: sha256:a35ae7683da6bd0efbed4c445dc65a15c9e7d1aaf6d212ba4bc6652557b
   ```
   void PhotoOutputOnError(Camera_PhotoOutput *photoOutput, Camera_ErrorCode errorCode)
   {
-      OH_LOG_INFO(LOG_APP, "PhotoOutput errorCode = %{public}d", errorCode);
+      OH_LOG_ERROR(LOG_APP, "PhotoOutput errorCode = %{public}d", errorCode);
   }
   ```
 

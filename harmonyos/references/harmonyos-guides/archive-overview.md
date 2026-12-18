@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/archive-overv
 title: 压缩解压缩概述
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 文件压缩解压缩 > 压缩解压缩概述
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:15+08:00
+scraped_at: 2026-12-19T07:27:29+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:b8c2a7ef88aef46c175fe497d75b2cb045fa302077a84e0e71622e750c227474
+content_hash: sha256:6854391326a4532ea97525815faaa1ef66737cb356836fae6eb644fc5eb07426
 ---
 
 从API版本26.0.0开始支持压缩解压缩模块，为应用提供了数据压缩和解压缩的能力，可用于文件打包分发、减少存储占用、加速网络传输等场景。根据数据来源和处理方式的不同，模块提供了以下三种压缩解压缩方式：
@@ -24,7 +24,7 @@ content_hash: sha256:b8c2a7ef88aef46c175fe497d75b2cb045fa302077a84e0e71622e750c2
 
 采用分层设计，使模块具备良好的扩展性，开发者可以根据实际需求选择合适的压缩解压缩方式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/A6G9QLAIS-SxIKe9wZ1t_g/zh-cn_image_0000002834385291.png?HW-CC-KV=V1&HW-CC-Date=20261215T145714Z&HW-CC-Expire=31536000000&HW-CC-Sign=93B2754EA6E8FBF98C0B7CCE9746294E1657CA08AEB26ECB9F0EE83491D3D0ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/1IZwggZOS_mBGRlnGtEXVQ/zh-cn_image_0000002810364078.png?HW-CC-KV=V1&HW-CC-Date=20261218T232729Z&HW-CC-Expire=31536000000&HW-CC-Sign=D055044BC1A5E73920915F8645BD685FF7C2E25D07DAED104B34B1BCD58875E9)
 
 ## 与相关模块的关系
 

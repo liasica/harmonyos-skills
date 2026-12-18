@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-hmrouter
 title: 基于HMRouter的页面跳转
 breadcrumb: 最佳实践 > 手势与导航 > 基于HMRouter的页面跳转
 category: best-practices
-scraped_at: 2026-12-16T17:15:16+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:184904167f2ed43cc64b43c4f997aa8de1d7f7b9ded54b500be854cb4e61ae3a
+scraped_at: 2026-12-19T07:35:24+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:b2bb1c70508cce480f0b22b0fabe1f8eadc85b0b9e0f03c88825980bace0f591
 ---
 
 ## 概述
 
-HMRouter是HarmonyOS上页面跳转的场景解决方案，主要解决页面间相互跳转的问题，开发者可以参考[基于HMRouter的页面跳转](https://gitcode.com/HarmonyOS_Samples/HMRouter)HMRouter使用说明章节进行安装配置与快速上手，本文主要以实际开发中的各项场景为例，介绍HMRouter路由框架的使用。HMRouter路由框架提供了下列功能特性：
+HMRouter是HarmonyOS上页面跳转的场景解决方案，主要解决页面间相互跳转的问题，开发者可以参考[基于HMRouter的页面跳转](https://gitcode.com/harmonyos_samples/HMRouter)HMRouter使用说明章节进行安装配置与快速上手，本文主要以实际开发中的各项场景为例，介绍HMRouter路由框架的使用。HMRouter路由框架提供了下列功能特性：
 
 * 使用自定义注解实现路由跳转。
 * 支持HAR/HSP。
@@ -28,7 +28,7 @@ HMRouter提供了基于自定义注解的页面跳转与返回功能，使用步
 
 1. 为需要跳转的页面添加@HMRouter注解，并配置其中的pageUrl参数，例如此处配置为ProductContent。
 
-   ```screen
+   ```typescript
    @HMRouter({ pageUrl: 'ProductContent' })
    @Component
    export struct ProductContent {
@@ -44,7 +44,7 @@ HMRouter提供了基于自定义注解的页面跳转与返回功能，使用步
    ```
 2. 在需要进行页面跳转的位置，使用HMRouterMgr提供的to()方法进行页面跳转，在参数中配置目标页面的页面地址，如需传参可配置withParam参数。此外，也可以配置页面栈唯一标识navigationId，当使用多个HMNavigation时建议开发者手动指定navigationId，当使用单个HMNavigation时，开发者可以不传递navigationId参数，系统会默认处理。onResult参数可用于配置当从其他页面返回到当前页面时的回调函数，在回调函数内可以通过参数的srcPageInfo.name属性获取由哪个页面跳转到当前页，还可以通过参数的result属性获取返回当前页面时携带的参数。
 
-   ```screen
+   ```typescript
    HMRouterMgr.to('ProductContent')
      .withNavigation('mainNavigationId')
      .withParam({ a: 1, b: 2 })
@@ -56,7 +56,7 @@ HMRouter提供了基于自定义注解的页面跳转与返回功能，使用步
    ```
 3. 在跳转的目标页面使用HMRouterMgr.getCurrentParam()获取到传递的页面参数。
 
-   ```screen
+   ```typescript
    @Component
    export struct ProductContent {
      // ...
@@ -71,7 +71,7 @@ HMRouter提供了基于自定义注解的页面跳转与返回功能，使用步
    ```
 4. 如需使用页面返回功能，在对应的业务逻辑位置使用HMRouterMgr提供的pop()方法实现页面返回，同样的pop()方法支持传入navigationId，同时HMRouter还支持在返回时通过配置param参数向其所返回的页面传递参数。
 
-   ```screen
+   ```typescript
    HMRouterMgr.pop({ navigationId: 'mainNavigationId', param: this.param });
    ```
 
@@ -79,15 +79,16 @@ HMRouter提供了基于自定义注解的页面跳转与返回功能，使用步
 
 当页面跳转路径如HomePage->PageA->PageB->PageC，开发者希望在PageC的页面逻辑中直接返回到HomePage并携带参数，开发者仅需使用HMRouterMgr提供的to()方法，并传入需要返回的目标页面的地址以及携带的参数，即可直接带参返回到指定页面。
 
-```screen
+```typescript
 HMRouterMgr.to('MainPage')
   .withNavigation('mainNavigationId')
   .withParam(0)
   .pushAsync();
 ```
 
-**图1** 返回指定页面示意图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/51PctrRmRDKuNhChMlR1Kw/zh-cn_image_0000002835547223.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CF34F354669AFE11536FF28DDC6B806AB702D47DD279F2F1591F33C30A292F2 "单击放大")
+**图1** 返回指定页面示意图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/QexBmP9NTTaooaf2RCvWZA/zh-cn_image_0000002838585721.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D38A32CE80583E9B1696B92652AE6CED03C7F508449C66819FC0520A25C1A06)
 
 ### 应用未登录，点击跳转登录页的校验场景
 
@@ -96,10 +97,11 @@ HMRouterMgr.to('MainPage')
 1. 定义拦截器类LoginCheckInterceptor实现IHMInterceptor接口。
 2. 为定义的拦截器类添加@HMInterceptor注解，通过interceptorName配置拦截器名称LoginCheckInterceptor。
 3. 实现IHMInterceptor的intercept异步拦截器方法，在该方法中根据当前的登录状态来控制页面跳转的目标。
+
    1. 当用户已登录，通过执行chain.onContinue()，正常执行后续页面跳转逻辑。
    2. 当用户未登录，通过Toast弹窗向用户提示登录，然后跳转到登录页面，最后通过执行chain.onIntercept()来拦截此次跳转请求。
 
-      ```screen
+      ```typescript
       @HMInterceptor({ interceptorName: 'LoginCheckInterceptor' })
       export class LoginCheckInterceptor implements IHMInterceptor {
         async intercept(chain: IHMInterceptorChain): Promise<void> {
@@ -124,13 +126,13 @@ HMRouterMgr.to('MainPage')
 
 运行效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/T7DbXaHLQp2dLS3N6Lqatw/zh-cn_image_0000002807107516.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=30DCC21D5E452D66548CE33D024A38DCF5D1573D84E09451FDF14D3860D539FC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/w7gVWCTESwqdekad0xVTmA/zh-cn_image_0000002838705735.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F91B3D1038F2940991749EB9322C2E7A3C06F6D300B641F61FA3CC7C554A1A6)
 
 ### 实现单例页面的跳转
 
 当应用中存在初始化加载资源消耗大且有复用需求的页面时，就可以使用单例页面。典型的业务场景如视频类应用中的视频播放页面，此类页面通常需要加载视频解码器资源并对其初始化，且该页面在视频类应用中会频繁出现。实现上开发者只需要配置@HMRouter注解参数中的singleton参数为true即可。
 
-```screen
+```typescript
 @HMRouter({
   pageUrl: 'liveHome',
   singleton: true,
@@ -149,7 +151,7 @@ export struct LiveHome {
 
 在HMRouter路由框架中，开发者只需要设置@HMRouter注解的dialog配置为true即可将当前页面作为弹窗使用。
 
-```screen
+```typescript
 @HMRouter({
   pageUrl: PageConstant.PRIVACY_DIALOG_DETAIL,
   dialog: true,
@@ -167,7 +169,7 @@ export struct PrivacyDialogDetail {
 
 1. 开发者首先需要根据自己的业务需求，来进行自定义弹窗的开发。
 
-   ```screen
+   ```typescript
    @HMRouter({ pageUrl: 'PayCancel', dialog: true, animator:'PayCancelDialog' })
    @Component
    export struct PayCancel {
@@ -202,9 +204,9 @@ export struct PrivacyDialogDetail {
      }
    }
    ```
-2. 定义ExitPayLifecycle类来实现IHMLifecycle接口，为ExitPayLifecycle加上@HMLifecycle注解，传入生命周期名称ExitPayLifecycle，在类的内部，重写onBackPressed回调函数，当用户执行返回操作时，该回调函数触发，弹出刚刚定义的PayCancel弹窗。
+2. 定义ExitPayLifecycle类来实现IHMLifecycle接口，为ExitPayLifecycle加上@HMLifecycle注解，传入生命周期名称ExitPayLifecycle，在类的内部，重写onBackPressed()回调函数，当用户执行返回操作时，该回调函数触发，弹出刚刚定义的PayCancel弹窗。
 
-   ```screen
+   ```typescript
    @HMLifecycle({ lifecycleName: 'ExitPayLifecycle' })
    export class ExitPayLifecycle implements IHMLifecycle {
      public model: ObservedModel = new ObservedModel();
@@ -219,7 +221,7 @@ export struct PrivacyDialogDetail {
    ```
 3. 将定义的生命周期与支付页面绑定，只需要将刚刚定义的生命周期传入对应组件@HMRouter注解的lifecycle参数即可。
 
-   ```screen
+   ```typescript
    @HMRouter({
      pageUrl: 'PayDialogContent',
      dialog: true,
@@ -234,7 +236,7 @@ export struct PrivacyDialogDetail {
 
 运行效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/jmKlkE_xTlKwJIge_cYNUA/zh-cn_image_0000002835387263.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=4787D9B6473E139E3D1AEC2AAD99EEB0EB1C13DDA0FB05762D8978A75890F184 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/rTu0-Q7BRQu0H6NA8CYI3g/zh-cn_image_0000002810425816.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=54AF915C9E2264B8491C42D960415DF4BAA684AB568B453A25EB28060D533E4D)
 
 ### 首页两次返回退出应用
 
@@ -243,10 +245,11 @@ export struct PrivacyDialogDetail {
 1. 定义一个生命周期类ExitAppLifecycle实现IHMLifecycle接口。
 2. 使用@HMLifecycle注解传入生命周期名称参数lifecycleName为ExitAppLifecycle。
 3. 重写其中的onBackPressed()方法（此处是由于上述业务场景需要，实际开发中根据实际业务场景按需重写方法），通过判断上次返回操作与当前返回操作的时间间隔，按如下逻辑处理：
+
    1. 当两次返回操作的时间间隔大于设置值时（此处为1000ms），重新弹窗对用户进行提示，此处返回true，表示不执行默认返回逻辑。
    2. 当两次返回操作的时间间隔小于设置值时（此处为1000ms），返回为false表示执行默认返回逻辑，退出应用。
 
-      ```screen
+      ```typescript
       @HMLifecycle({ lifecycleName: 'ExitAppLifecycle' })
       export class ExitAppLifecycle implements IHMLifecycle {
         private lastTime: number = 0;
@@ -270,7 +273,7 @@ export struct PrivacyDialogDetail {
 
 运行效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/14Yy9nqSQoSBhW7rh7eTSQ/zh-cn_image_0000002806947600.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0B0897AA834CAA8B8A5BCE3B6AF04E16AB1E9F200199E855E05502F224BC0EB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/v_jp47UCTXGCKy11HYEyyw/zh-cn_image_0000002810585802.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DAF20662669FB8D1DABD214353449ADEB41964522A5F15436AFDB29EAE1DA2B)
 
 ## 转场动效场景
 
@@ -278,7 +281,7 @@ export struct PrivacyDialogDetail {
 
 * 定义全局页面转场效果。开发者只需要创建出IHMAnimator.Effect实例，在参数中按照业务需求对动画方向direction，透明度opacity，横纵方向页面缩放效果scale进行配置即可。
 
-  ```screen
+  ```typescript
   const globalPageTransitionEffect: IHMAnimator.Effect = new IHMAnimator.Effect({
     direction: IHMAnimator.Direction.BOTTOM_TO_TOP,
     opacity: { opacity: 0.5 },
@@ -288,7 +291,7 @@ export struct PrivacyDialogDetail {
 
   定义完成后，只需要将实例传入HMNavigation组件的dialogAnimator参数即可。
 
-  ```screen
+  ```typescript
   HMNavigation({
     navigationId: 'mainNavigationId', homePageUrl: 'HomeContent', options: {
       dialogAnimator: globalPageTransitionEffect,
@@ -297,7 +300,7 @@ export struct PrivacyDialogDetail {
   ```
 * 定义全局弹窗效果。同样的，开发者也只需要按照业务需求创建出对应的IHMAnimator.Effect实例，代码示例如下。
 
-  ```screen
+  ```typescript
   const globalPageTransitionEffect: IHMAnimator.Effect = new IHMAnimator.Effect({
     direction: IHMAnimator.Direction.BOTTOM_TO_TOP,
     opacity: { opacity: 0.5 },
@@ -307,7 +310,7 @@ export struct PrivacyDialogDetail {
 
   将创建好的实例作为dialogAnimator的参数进行传入即可。
 
-  ```screen
+  ```typescript
   HMNavigation({
     navigationId: 'mainNavigationId', homePageUrl: 'HomeContent', options: {
       dialogAnimator: globalPageTransitionEffect,
@@ -317,14 +320,14 @@ export struct PrivacyDialogDetail {
 
 ### 特定页面设置自定义转场
 
-开发者可以自定义动画类并实现IHMAnimator接口中的effect()方法，该方法会将页面进出场的效果对象enterHandle与exitHandle作为参数传入，可通过参数对象上的start、finish方法，设置对应效果的起止状态，支持设置的常用属性还有：
+开发者可以自定义动画类并实现IHMAnimator接口中的effect()方法，该方法会将页面进出场的效果对象enterHandle与exitHandle作为参数传入，可通过参数对象上的start()、finish()方法，设置对应效果的起止状态，支持设置的常用属性还有：
 
 * curve：设置动画速度曲线，支持通过Curve枚举传入值，默认Curve.EaseInOut。
 * duration：动画持续时长，单位ms。
 
 以下代码示例表示入场时由屏幕底部以线性速度向屏幕顶部运动，入场动画持续时长为400ms。出场时从屏幕顶部以线性速度向屏幕底部运动，出场动画持续时长也为400ms。
 
-```screen
+```typescript
 @HMAnimator({ animatorName: 'CustomAnimator' })
 export class CustomAnimator implements IHMAnimator {
   effect(enterHandle: HMAnimatorHandle, exitHandle: HMAnimatorHandle): void {
@@ -359,7 +362,7 @@ export class CustomAnimator implements IHMAnimator {
 
 自定义动画定义完成后，其实例可以作为新版链式API跳转方法的animator参数进行传入。
 
-```screen
+```typescript
 HMRouterMgr.to('ProductContent')
   .withAnimator(new CustomAnimator())
   .pushAsync();
@@ -367,7 +370,7 @@ HMRouterMgr.to('ProductContent')
 
 运行效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/Mc4hl0O3RgmW7LUNd_P63A/zh-cn_image_0000002835547225.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B86B6666942277DEB82C3F1DC13DE481D67F704C2BC7BFC06CDDCAE0FDEBB9E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/GJf10KF6QmibWCsdhVqLBw/zh-cn_image_0000002838585723.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CFCA4A61B4B984E9D42EBC766F5AC8BBFD092137C7D56492AF639AE0EFC96B3)
 
 ### 根据条件呈现不同转场动效
 
@@ -378,7 +381,7 @@ HMRouterMgr.to('ProductContent')
 
 此处以评论区组件打开的视角进行动画定义，定义竖屏播放时评论区进出场动画如下：
 
-```screen
+```typescript
 @HMAnimator({ animatorName: 'myAnimator1' })
 export class MyAnimator1 implements IHMAnimator {
   effect(enterHandle: HMAnimatorHandle, exitHandle: HMAnimatorHandle): void {
@@ -399,7 +402,7 @@ export class MyAnimator1 implements IHMAnimator {
 
 定义短视频横屏播放时评论区进出场动画如下：
 
-```screen
+```typescript
 @HMAnimator({ animatorName: 'myAnimator2' })
 export class MyAnimator2 implements IHMAnimator {
   effect(enterHandle: HMAnimatorHandle, exitHandle: HMAnimatorHandle): void {
@@ -422,7 +425,7 @@ export class MyAnimator2 implements IHMAnimator {
 
 最后根据条件选择不同的动效，例如此处根据视频播放方向是否为横向，在页面跳转时使用不同的animator值。
 
-```screen
+```typescript
 @Component
 export struct CommentInput {
   // ...
@@ -463,13 +466,13 @@ export struct CommentInput {
 
 运行效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/J6BTl5b_RLuHD4taTj_FZA/zh-cn_image_0000002835547227.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ED0FE4F7A438B50AD5951D0F42C0742EDFD5D8A71439F6DC17732ADA0500B9C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/1xOvpLEHTZ2mmJQXR9L0PA/zh-cn_image_0000002838705737.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=21A283470800BD683FF6E8CB73519602D0BB6EC83585E4B69018588D8B4C3E59)
 
 ### 交互式转场
 
-当应用中有页面的进出场效果与用户手势操作同步的诉求时，即当用户手指在屏幕上移动时，页面跟随用户手势移动，可以参考以下实现，通过IHMAnimator的interactive函数控制动画播放进度，在actionStart中判断向右移动执行页面返回操作，在updateProgress更新动画进度，在actionEnd中获取到动画的最终状态，根据最终状态判断是继续执行动画与页面返回还是关闭动画取消页面返回。
+当应用中有页面的进出场效果与用户手势操作同步的诉求时，即当用户手指在屏幕上移动时，页面跟随用户手势移动，可以参考以下实现，通过IHMAnimator的interactive()函数控制动画播放进度，在actionStart()中判断向右移动执行页面返回操作，在updateProgress()更新动画进度，在actionEnd()中获取到动画的最终状态，根据最终状态判断是继续执行动画与页面返回还是关闭动画取消页面返回。
 
-```screen
+```typescript
 @HMAnimator({ animatorName: 'liveInteractiveAnimator' })
 export class LiveInteractiveAnimator implements IHMAnimator {
   effect(enterHandle: HMAnimatorHandle, exitHandle: HMAnimatorHandle): void {
@@ -520,7 +523,7 @@ export class LiveInteractiveAnimator implements IHMAnimator {
 
 运行效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/DxH7l07gQ5Whg-3c2sPbCw/zh-cn_image_0000002807107518.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=5946B09BB41CA43384FA08277E4E70DF3A908B58C8F70BD0BD984B792BCBB94F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/VXcPMVh7S-WdakiUYk_2hg/zh-cn_image_0000002810425818.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=871F9D6DAF75DEAAFC7271F5C1F93617746FD54D3C81F56114735180C9F75FBD)
 
 ## 数据加载场景
 
@@ -530,15 +533,15 @@ export class LiveInteractiveAnimator implements IHMAnimator {
 
 1. 定义网络请求函数，可使用[TaskPool简介](../harmonyos-guides/taskpool-introduction.md)在其他线程执行网络请求并返回请求结果。
 
-   ```screen
+   ```typescript
    @Concurrent
    async function networkRequest(lifecycle: string): Promise<string> {
      // ...
    }
    ```
-2. 定义生命周期，在onPrepare回调函数中，执行对应的网络请求函数，该回调触发时机为拦截器执行后，路由栈真正push前。
+2. 定义生命周期，在onPrepare()回调函数中，执行对应的网络请求函数，该回调触发时机为拦截器执行后，路由栈真正push前。
 
-   ```screen
+   ```typescript
    @HMLifecycle({ lifecycleName: 'requestLifecycle' })
    export class ExampleLifecycle implements IHMLifecycle {
      private requestModel: RequestModel = new RequestModel();
@@ -553,21 +556,22 @@ export class LiveInteractiveAnimator implements IHMAnimator {
        });
      }
 
-     // ...
+    // ...
    }
    ```
 3. 关联生命周期与对应组件。将生命周期的lifecycleName作为@HMRouter注解的lifecycle参数进行传入完成关联。
 
-**图2** 数据请求预加载流程  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/2MdCt_3PQGKYma-IZb-uqQ/zh-cn_image_0000002835547221.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA21D63F6F030B141F54AD30E929B8DF7129AEC07B897E2988B577A6C14C1B8E "单击放大")
+**图2** 数据请求预加载流程
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/1UQIoYEdTHOgRxlVPsKksw/zh-cn_image_0000002810585804.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=0589D2E5B6AC55C8086A972B94DB4F34D33AFA4727F9F566A65D7BAC6CBA473C)
 
 ### 页面重开数据恢复
 
 该场景下当页面关闭时，之前浏览的相关记录依然存在，典型的场景例如短视频评论，当用户打开评论区页进行翻阅后停留在某处，此时关闭评论区再打开，评论内容会仍然停留在上一次浏览的位置。实现上可以参考如下步骤。
 
-1. 使用[BuilderNode](../harmonyos-guides/arkts-user-defined-arktsnode-buildernode.md)构造出评论区组件，在makeNode函数中，若评论区不存在则创建，存在便直接返回。
+1. 使用[自定义声明式节点 (BuilderNode)](../harmonyos-guides/arkts-user-defined-arktsnode-buildernode.md)构造出评论区组件，在makeNode()函数中，若评论区不存在则创建，存在便直接返回。
 
-   ```screen
+   ```typescript
    @Builder
    function buildComment(liveComments: LiveCommentsProduct[]) {
      // ...
@@ -604,7 +608,7 @@ export class LiveInteractiveAnimator implements IHMAnimator {
    ```
 2. 通过在@HMLifecycle生命周期中，将CommentNodeController类的实例跟随视频播放页面的生命周期创建与释放，而非跟随评论区组件的生命周期创建与释放，使得当用户处在视频播放页时，内存中保存着评论区组件的BuilderNode，从而达成当用户关闭评论区再打开，浏览进度与关闭前一致的诉求。
 
-   ```screen
+   ```typescript
    @HMLifecycle({ lifecycleName: 'liveHomeLifecycle' })
    export class LiveHomeLifecycle implements IHMLifecycle {
      public commentRenderNode: CommentNodeController = new CommentNodeController();
@@ -620,7 +624,7 @@ export class LiveInteractiveAnimator implements IHMAnimator {
    ```
 3. 在对应的UI组件处获取到生命周期内的commentRenderNode，并在后续业务逻辑中使用NodeContainer进行挂载。
 
-   ```screen
+   ```typescript
    @Component
    export struct CommentInput {
      @StorageLink('changeVideoHeight') videoHeight: string | number = CommonConstants.FULL_PERCENT;
@@ -630,8 +634,9 @@ export class LiveInteractiveAnimator implements IHMAnimator {
      }
    ```
 
-**图3** 页面重开数据恢复流程  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/SIENabvoSHC-vEvmKTXFjQ/zh-cn_image_0000002835387257.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=34D1A63B7F9AC6AF575B8F234EFA815BEBBFE63FB9110F0F7F68B973F4477492 "单击放大")
+**图3** 页面重开数据恢复流程
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/5yV1UuyPRLSmZamdOsgikw/zh-cn_image_0000002838585725.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EFC3068A424D51A19EE7281A342CDAB59E7403EFC902682DAF0372DF7FEE224)
 
 ## 维测场景
 
@@ -641,9 +646,9 @@ export class LiveInteractiveAnimator implements IHMAnimator {
 
 1. 定义一个类PageDurationLifecycle实现IHMLifecycle接口。
 2. 为该类添加@HMLifecycle注解，并配置global为true，将该生命周期配置到全局，所有页面都会执行该生命周期。
-3. 在页面显示时（onShown）记录当前的时间戳，在页面隐藏时（onHidden）计算页面停留时长。
+3. 在页面显示时（onShown()）记录当前的时间戳，在页面隐藏时（onHidden()）计算页面停留时长。
 
-   ```screen
+   ```typescript
    @HMLifecycle({ lifecycleName: 'PageDurationLifecycle', global: true })
    export class PageDurationLifecycle implements IHMLifecycle {
      private time: number = 0;
@@ -661,8 +666,8 @@ export class LiveInteractiveAnimator implements IHMAnimator {
 
 **图4** 页面埋点日志记录
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/UbIvn173SoCFvDWwkZTtRg/zh-cn_image_0000002807107512.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0709F6BAF7B246AF3EDC96DD79E2F36DE82E91948A65BEB91C64AA19C046F7E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/qOzq10w7R1muoPQVFJnXAg/zh-cn_image_0000002838705739.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=165C567077C813D36F04A8A4E8980EDAEA3DB4A5CA67BCA0C40C58ECD171A715)
 
 ## 示例代码
 
-* [基于HMRouter的页面跳转](https://gitcode.com/HarmonyOS_Samples/HMRouter)
+* [基于HMRouter的页面跳转](https://gitcode.com/harmonyos_samples/HMRouter)

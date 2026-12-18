@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-travel
 title: 概述
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 出行凭证 > 概述
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:24+08:00
+scraped_at: 2026-12-19T07:28:54+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:0b9429f478973842ffddfab2993f9d788e4845782b913f4a3433987bb7f7b24a
+content_hash: sha256:866033b06ecfd60752b23a9c0b178af7bca794ee8c7bdae9a576261dc99ba292
 ---
 
 出行凭证即在用户购买机票或车票后所产生的电子乘车凭据，用户可在华为钱包中方便查看。
 
 ## 系统架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/IbvpLbcjSiqRrj32J6XLXA/zh-cn_image_0000002805986748.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9E0A981CDC58DC1724EC120D434B7A33AAC28EB276848E6FEF4A51F308425A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/lb47zXjbRDK02SRATverQg/zh-cn_image_0000002838525115.png?HW-CC-KV=V1&HW-CC-Date=20261218T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=5137C78E3439906370DFAB159C32A4E4E669A21C377A384783FC3013111DC94C)
 
 | 角色 | 说明 |
 | --- | --- |
@@ -27,15 +27,15 @@ content_hash: sha256:0b9429f478973842ffddfab2993f9d788e4845782b913f4a3433987bb7f
 
 ### 出行凭证开通
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/FDdKPjv0S9m_j3Jn_pU7LQ/zh-cn_image_0000002834386451.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=451E586457F924230DFD350EBFEA8D2A239669AB9D0C69C31DED399A27969D3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/7FtZZbllRvCsIYgHhulaJA/zh-cn_image_0000002810365230.png?HW-CC-KV=V1&HW-CC-Date=20261218T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B8F85900EC1EB19B86DB2C903E80820B03A0C94DBF640599821D4B7D2762B62)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/jNewNTzRSrKdKDBgnGeIRA/zh-cn_image_0000002805986762.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2198927993BAA89C18067546F7FACB86210C15665624C4AFA71C13E8643B11F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/NCIjkbyNQ8ayPWfkfOfGVA/zh-cn_image_0000002838525129.png?HW-CC-KV=V1&HW-CC-Date=20261218T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=298BEF6A68AFE66D74D9196EFC2CE5C8E22719895EB7B54F09B424A94DC4EBF0)
 
 ### 出行凭证展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/eNDTwQdiTzWVTMNFFQF6zQ/zh-cn_image_0000002834466445.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6749FB7C9AE36F3E88EC5E2936E577106ECD05E69D1641414FC1237675937E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/aArKojueTqCvLyMdFRPz3w/zh-cn_image_0000002810525226.png?HW-CC-KV=V1&HW-CC-Date=20261218T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=19FDF44F1D3A2BF62253291BC24C3B22879BBC24269D2385A471242C650AE033)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/k6dYaVdSQLen75lknkYlWw/zh-cn_image_0000002806146692.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA74F08DD8226F6F814ACAD3D3CC89F94B2645D8957871A7C15E93EA841F3A7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/6uGAgYM0RtmV4G3Tes4Rog/zh-cn_image_0000002838485159.png?HW-CC-KV=V1&HW-CC-Date=20261218T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=573E505CFEB4CFAEC7DD2CB01E825060275BEDCEB4E0381D27AF61F671B692D5)
 
 ## 接入流程
 

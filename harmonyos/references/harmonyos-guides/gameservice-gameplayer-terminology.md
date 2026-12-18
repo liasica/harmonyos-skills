@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-g
 title: 基础游戏服务术语
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 基础游戏服务（必选） > 基础游戏服务术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:55+08:00
-doc_updated_at: 2026-07-03
-content_hash: sha256:e450026bc3f3009d314eae62f26d76e5c596492c2eb34914de4f7f0ca9095963
+scraped_at: 2026-12-19T07:28:35+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:bae7251887719703795751b0c8f273c5326c24af3086ffb2e1eb36aa37d963dc
 ---
 
 ## B
@@ -14,17 +14,17 @@ content_hash: sha256:e450026bc3f3009d314eae62f26d76e5c596492c2eb34914de4f7f0ca90
 
 绑定是指在HarmonyOS 5.0及以上系统中，支持玩家使用华为账号绑定游戏官方账号快速登录游戏官包，并且与使用游戏官方账号直接登录游戏官包时账号资产保持一致。
 
-## M
-
-### Multi-provider sign-in；联合登录
-
-登录面板上同时展示华为账号登录和官方账号登录，支持玩家选择合适的游戏登录方式。
-
 ## I
 
 ### Interoperability；互通
 
 互通是统一化HarmonyOS 4及以下系统与HarmonyOS 5.0及以上系统的玩家标识，支持玩家使用华为账号登录新老系统的游戏，并且新老系统下的账号资产保持一致。
+
+## M
+
+### Multi-provider sign-in；联合登录
+
+登录面板上同时展示华为账号登录和官方账号登录，支持玩家选择合适的游戏登录方式。
 
 ## U
 

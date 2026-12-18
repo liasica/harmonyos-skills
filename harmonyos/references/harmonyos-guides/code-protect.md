@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/code-protect
 title: 应用加密
 breadcrumb: 指南 > 系统 > 安全 > 应用加密
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:19+08:00
-doc_updated_at: 2026-10-30
-content_hash: sha256:4af8a7dc93f7e922a0059187b16bb543a8fb28b1e124801be5a1fa315df08881
+scraped_at: 2026-12-19T07:27:35+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:bdd6c36252dfbf5bcf6933fac32d1e3742056aa0719157857d701022eb133c6e
 ---
 
 **注意** 
@@ -16,7 +16,7 @@ content_hash: sha256:4af8a7dc93f7e922a0059187b16bb543a8fb28b1e124801be5a1fa315df
 
 为了保护应用代码安全，保护开发者的核心资产，HarmonyOS提供了端到端的应用代码保护机制，该机制以系统安全为基础，构建内核级应用生命周期内的代码安全保护能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/GkPptnEpQJmxCDDX3RaZSw/zh-cn_image_0000002805985738.png?HW-CC-KV=V1&HW-CC-Date=20261215T145631Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CC17F45E56312340D79B9D2CF4C4BDFA759F12EF470BBA8E164DDFE09572DCA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/4S_1aKGERXmywf6fBe7zng/zh-cn_image_0000002838524111.png?HW-CC-KV=V1&HW-CC-Date=20261218T232735Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8905F9017D53925E66439F3B0E5A47C9728601B99273549441355EA206B01B4)
 
 开发者向应用市场提交上架申请，上传应用包后可[选择是否加密](../app/agc-help-release-app-choose-pkg-0000002278981434.md)。
 
@@ -69,7 +69,7 @@ content_hash: sha256:4af8a7dc93f7e922a0059187b16bb543a8fb28b1e124801be5a1fa315df
   A1：应用加密特性可以有效提高应用代码文件逆向分析的难度，但应用代码防逆向是一个持续攻防对抗的过程，如对代码文件保护有更高的要求，需要结合其他安全加固措施，进一步提高逆向分析应用的难度。比如使能混淆能力、使能三方安全加固能力等。
 * **Q2：如果不使用代码加密能力，还能采取什么手段来保护应用代码资产？**
 
-  A2：使能混淆能力、使能三方安全加固能力等，请参考[应用资产保护设计-保护应用代码场景](../doccenter-architecture/bpta-app-asset-protection-design.md#section24320461547)。
+  A2：使能混淆能力、使能三方安全加固能力等，请参考[应用资产保护设计-保护应用代码场景](../doccenter-architecture/bpta-app-asset-protection-design.md#保护应用代码场景)。
 * **Q3：代码加密会对应用包产生什么影响？**
 
   A3：加密后的应用在程序启动和运行过程中可能会小幅度增加性能开销；加密后的应用相比于不加密的应用体积更大，可能会小幅度增加下载和安装时间。

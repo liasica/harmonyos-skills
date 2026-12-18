@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: ArkTS API错误码
 breadcrumb: API参考 > 应用服务 > Cloud Foundation Kit（云开发服务） > ArkTS API > ArkTS API错误码
 category: harmonyos-references
-scraped_at: 2026-09-10T06:29:10+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:44267582ec53b65bab86e6926c0af6627226feecee9c092a9a91fa5121927eb0
+scraped_at: 2026-12-19T07:34:32+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:662d8da3265faacc91d5e6e2fa69276145db34bdfcfe6fb8e2f521d64d5750ef
 ---
 
 **说明** 
@@ -66,11 +66,15 @@ Server error.
 
 **可能原因**
 
-云函数服务器出现异常，或认证失败。
+1. 真机场景下，如错误信息中包含“hmos auth app doesn't have permission”，可能是签名方式错误。
+2. 模拟器场景下，如错误信息中包含“hmos auth app doesn't have permission”，可能是未注册模拟器调试凭据。
+3. 云函数服务器出现异常，或认证失败。
 
 **处理步骤**
 
-请结合错误信息，参考[云函数服务器侧错误码](../AppGallery-connect-References/errorcode-nodejs-0000001733038624.md)进行排查。
+1. 请确认应用的签名方式正确。当前Cloud Foundation Kit支持[关联注册应用进行自动签名](../harmonyos-guides/ide-signing-auto.md#section6333421192714)和[手动签名](../harmonyos-guides/ide-signing-manual.md)两种方式。
+2. 请参考[使用模拟器调试](../harmonyos-guides/cloudfoundation-emulator.md)进行排查。
+3. 请结合错误信息，参考[云函数服务器侧错误码](../AppGallery-connect-References/errorcode-nodejs-0000001733038624.md)进行排查。
 
 ## 1008220001 云存储网络连接错误
 
@@ -126,12 +130,16 @@ Server error.
 
 **可能原因**
 
-云存储客户端请求的服务器侧文件不存在，服务器侧安全规则配置不正确，或认证失败等。
+1. 真机场景下，如错误信息中包含“hmos auth app doesn't have permission”，可能是签名方式错误。
+2. 模拟器场景下，如错误信息中包含“hmos auth app doesn't have permission”，可能是未注册模拟器调试凭据。
+3. 云存储客户端请求的服务器侧文件不存在，服务器侧安全规则配置不正确，或认证失败等。
 
 **处理步骤**
 
-1. 请参考[云存储模块常见问题](../harmonyos-guides/cloudfoundation-faq-1.md)进行排查。
-2. 请结合错误信息，参考[云存储服务器侧错误码](../AppGallery-connect-References/0000001057683679-0000001056723660.md)进行排查。
+1. 请确认应用的签名方式正确。当前Cloud Foundation Kit支持[关联注册应用进行自动签名](../harmonyos-guides/ide-signing-auto.md#section6333421192714)和[手动签名](../harmonyos-guides/ide-signing-manual.md)两种方式。
+2. 请参考[使用模拟器调试](../harmonyos-guides/cloudfoundation-emulator.md)进行排查。
+3. 请参考[云存储模块常见问题](../harmonyos-guides/cloudfoundation-faq-1.md)进行排查。
+4. 请结合错误信息，参考[云存储服务器侧错误码](../AppGallery-connect-References/0000001057683679-0000001056723660.md)进行排查。
 
 ## 1008230001 云数据库网络连接错误
 
@@ -227,11 +235,15 @@ Server error.
 
 **可能原因**
 
-云数据库服务器出现异常，或认证失败。
+1. 真机场景下，如错误信息中包含“hmos auth app doesn't have permission”，可能是签名方式错误。
+2. 模拟器场景下，如错误信息中包含“hmos auth app doesn't have permission”，可能是未注册模拟器调试凭据。
+3. 云数据库服务器出现异常，或认证失败。
 
 **处理步骤**
 
-请结合错误信息，参考[云数据库服务器侧错误码](../AppGallery-connect-Guides/agc-clouddb-error-code-0000001117436042.md)进行排查。
+1. 请确认应用的签名方式正确。当前Cloud Foundation Kit支持[关联注册应用进行自动签名](../harmonyos-guides/ide-signing-auto.md#section6333421192714)和[手动签名](../harmonyos-guides/ide-signing-manual.md)两种方式。
+2. 请参考[使用模拟器调试](../harmonyos-guides/cloudfoundation-emulator.md)进行排查。
+3. 请结合错误信息，参考[云数据库服务器侧错误码](../AppGallery-connect-Guides/agc-clouddb-error-code-0000001117436042.md)进行排查。
 
 ## 1008240009 预加载客户端内部错误
 

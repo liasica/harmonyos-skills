@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-picture-a
 title: 多设备图片美化界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备图片美化界面
 category: best-practices
-scraped_at: 2026-12-16T17:15:19+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:9860c548381d7274f7e309452aa13ff1f5afaf057e324aa968b9ee39d17494e7
+scraped_at: 2026-12-19T07:35:28+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:03c5f4725e4629c6faa801c98e9a5493180ed95464c5dac905a06eefe27919aa
 ---
 
 ## 概述
 
 本文从当前常见的多设备应用场景中，选取图片美化应用作为典型案例，详细介绍“一多”在实际开发中的应用。
 
-片美化应用的实际功能模块，如照片浏览、照片编辑、滤镜等。开发者在开发“一多”应用时，常面临多端适配问题。本文针对图片美化应用的常见多端适配问题，提供解决方案。
+图片美化应用的实际功能模块，如照片浏览、照片编辑、滤镜等。开发者在开发“一多”应用时，常面临多端适配问题。本文针对图片美化应用的常见多端适配问题，提供解决方案。
 
 应用当前已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。
 
@@ -22,15 +22,15 @@ content_hash: sha256:9860c548381d7274f7e309452aa13ff1f5afaf057e324aa968b9ee39d17
 
 下文将从UX设计、工程管理、页面开发三个角度，介绍图片美化应用在多设备开发中的最佳实践。
 
-* [UX设计](multi-picture-app.md#section18771832172516)：介绍图片美化应用的交互逻辑和通用设计要点，对于类似的设计要点，开发者可以直接参考。
-* [工程管理](multi-picture-app.md#section73711812196)：推荐“一多”项目采用分层架构，明确各层逻辑。同时，介绍图片美化应用适用的三层架构配置。
-* [移动端页面](multi-picture-app.md#section202931220101020)和[电脑端页面](multi-picture-app.md#section5748352172710)：遵循实际应用开发流程，以页面为基本单元，逐项讲解各页面在窗口适配、页面开发的设计思路与实现方法。
+* [UX设计](multi-picture-app.md#ux设计)：介绍图片美化应用的交互逻辑和通用设计要点，对于类似的设计要点，开发者可以直接参考。
+* [工程管理](multi-picture-app.md#工程管理)：推荐“一多”项目采用分层架构，明确各层逻辑。同时，介绍图片美化应用适用的三层架构配置。
+* [移动端页面](multi-picture-app.md#移动端页面)和[电脑端页面](multi-picture-app.md#电脑端页面)：遵循实际应用开发流程，以页面为基本单元，逐项讲解各页面在窗口适配、页面开发的设计思路与实现方法。
 
 ## UX设计
 
 图片美化应用的UX设计可参考社交通讯类多设备响应式设计指南的[拍摄美化类](../design-guides/responsive-design-examples3-0000001746498074.md)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/K-yMA5QESqO-jFkKhy6SRA/zh-cn_image_0000002806947932.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D867CCD45413E392CA7E02DED6746D64B3F08750AAD78DB446A31C95AA44044 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/1dKdRotXQGO0ERSbhrZLBw/zh-cn_image_0000002810491796.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=01EC3296A57F9773954482E48BEA3348C898CFB4644996A23FC8A86DCD9E33DC)
 
 ## 工程管理
 
@@ -51,7 +51,7 @@ content_hash: sha256:9860c548381d7274f7e309452aa13ff1f5afaf057e324aa968b9ee39d17
 工程结构如下：
 
 ```screen
-├──features                                   
+├──features
 │  ├──multipicturebrowsing                    // 照片浏览模块
 │  │  └──src/main
 │  │     ├──ets
@@ -69,13 +69,13 @@ content_hash: sha256:9860c548381d7274f7e309452aa13ff1f5afaf057e324aa968b9ee39d17
 │        │  ├──view                           // 照片编辑模块视图
 │        │  └──viewmodel                      // 照片编辑模块视图模型
 │        └──resources                         // 照片编辑模块资源
-├──multipicturecommon                                     
+├──multipicturecommon
 │  └──src/main
 │     ├──ets
 │     │  ├──constants                         // 公共常量定义
 │     │  └──utils                             // 工具类
 │     └──resources                            // 公共资源
-└──products                                    
+└──products
   ├──multipicturedefaultsample                // 手机/平板设备
   │  └──src/main
   │     ├──ets
@@ -108,7 +108,7 @@ content_hash: sha256:9860c548381d7274f7e309452aa13ff1f5afaf057e324aa968b9ee39d17
 
 * 窗口模式
 
-  适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](bpta-multi-device-window-mode.md)。其中，分屏模式与悬浮窗无需特殊设计，可通过系统方式进入。应用内需监听窗口尺寸变化，[通过断点刷新UI](bpta-multi-device-responsive-layout.md#section175001836203617)即可自动适配全屏、分屏、悬浮窗及自由窗口模式的布局。
+  适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](bpta-multi-device-window-mode.md)。其中，分屏模式与悬浮窗无需特殊设计，可通过系统方式进入。应用内需监听窗口尺寸变化，[通过断点刷新UI](bpta-multi-device-responsive-layout.md#通过断点刷新ui)即可自动适配全屏、分屏、悬浮窗及自由窗口模式的布局。
 * 窗口方向
 
   在类直板机型中推荐仅竖屏显示，在双折叠展开态、三折叠G态及平板等大屏幕场景下推荐支持四方向旋转，并受控于控制中心的旋转开关。图片美化类应用在module.json5配置文件中，建议设置orientation为FOLLOW\_DESKTOP，详细说明请参考[窗口方向](bpta-multi-device-window-direction.md)。
@@ -130,9 +130,9 @@ content_hash: sha256:9860c548381d7274f7e309452aa13ff1f5afaf057e324aa968b9ee39d17
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 侧边导航栏 | 使用[HdsNavigation (导航根视图容器)](../harmonyos-references/ui-design-hdsnavigation.md)实现，通过监听窗口宽度变化，动态修改mode单双栏显示。 |
-| 2 | 顶部标题栏 | 使用[HdsNavDestination (导航子页面容器)](../harmonyos-references/ui-design-hdsnavdestination.md)设置[titleBar](../harmonyos-references/ui-design-hdsnavigation.md#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。 |
-| 3 | 底部导航栏 | 使用[HdsTabs (底部页签)](../harmonyos-references/ui-design-hdstabs.md)实现，通过[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性设置页签悬浮样式。 |
+| 1 | 侧边导航栏 | 使用[HdsNavigation（导航根视图容器）](../harmonyos-references/ui-design-hdsnavigation.md)组件实现，通过监听窗口宽度变化，动态修改mode单双栏显示。 |
+| 2 | 顶部标题栏 | 使用[HdsNavDestination（导航子页面容器）](../harmonyos-references/ui-design-hdsnavdestination.md)组件设置[titleBar](../harmonyos-references/ui-design-hdsnavigation.md#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。 |
+| 3 | 底部导航栏 | 使用[HdsTabs（底部页签）](../harmonyos-references/ui-design-hdstabs.md)组件实现，通过[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性设置页签悬浮样式。 |
 | 4 | 图片内容区 | 使用[Grid](../harmonyos-references/ts-container-grid.md)组件实现，通过[@Env：环境变量](../harmonyos-references/ts-env-system-property.md)修改不同断点下columnsTemplate，显示不同的列数，并设置图片的[aspectRatio](../harmonyos-references/ts-universal-attributes-layout-constraints.md#aspectratio)属性固定宽高比。 |
 
 ### 照片编辑页
@@ -152,15 +152,15 @@ content_hash: sha256:9860c548381d7274f7e309452aa13ff1f5afaf057e324aa968b9ee39d17
 | 1 | 顶部标题栏 | 使用[Row](../harmonyos-references/ts-container-row.md)组件自定义TitleView实现。在不同的设备宽度下组件自适应占满一屏。 |
 | 2 | 底部/侧边工具栏 | 使用[Flex](../harmonyos-references/ts-container-flex.md)组件实现，通过窗口宽度与高宽比，控制窗口变化时，子组件排列方向为Row或Column。 |
 | 3 | 图片内容区 | 使用堆叠容器[Stack](../harmonyos-references/ts-container-stack.md)组件嵌套[Image](../harmonyos-references/ts-basic-components-image.md)组件实现，设置图片的[aspectRatio](../harmonyos-references/ts-universal-attributes-layout-constraints.md#aspectratio)属性固定宽高比。并通过监听断点变化，动态调整两侧边距。 |
-| 4 | 警告弹窗 | 使用[警告弹窗 (AlertDialog)](../harmonyos-references/ts-methods-alert-dialog-box.md)实现，仅在PuraX外屏等小屏场景弹出。 |
+| 4 | 警告弹窗 | 使用[警告弹窗（AlertDialog）](../harmonyos-references/ts-methods-alert-dialog-box.md)实现，仅在PuraX外屏等小屏场景弹出。 |
 
 ### 交互开发
 
 在照片浏览页面，用户可通过双指缩放手势动态调整图片宫格布局的显示大小。双指向外张开时，宫格放大，每行图片数量减少；双指向内捏合时，宫格缩小，每行图片数量增多。效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/qeZ4PgciSwapf_6SW0MKGg/zh-cn_image_0000002835387595.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=E35D96B9D8B036F61178CF828962806982DBC73BB179D0DE939F52A235F780A3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/rKH6KaYBSxe__6IWYUWUFQ/zh-cn_image_0000002810651792.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=5804711B6C0842B7954595932F2628EDBCA0A288BB14D0D8DDD1E89DD1398CA9)
 
-使用[PinchGesture](../harmonyos-references/ts-basic-gestures-pinchgesture.md)实现双指捏合手势触发时，动态修改Grid组件的显示列数。开发详情请参考[手势事件](bpta-multi-interaction.md#section182814229423)或[示例代码](multi-picture-app.md#section23671643329)。
+使用[PinchGesture](../harmonyos-references/ts-basic-gestures-pinchgesture.md)实现双指捏合手势触发时，动态修改Grid组件的显示列数。开发详情请参考[手势事件](bpta-multi-interaction.md#手势事件)或[示例代码](multi-picture-app.md#示例代码)。
 
 ## 电脑端页面
 
@@ -170,7 +170,7 @@ content_hash: sha256:9860c548381d7274f7e309452aa13ff1f5afaf057e324aa968b9ee39d17
 
 * 窗口模式
 
-  适配设备支持全屏与自由窗口模式，详情请参考[窗口模式](bpta-multi-device-window-mode.md)。应用内监听窗口尺寸变化，[通过断点刷新UI](bpta-multi-device-responsive-layout.md#section175001836203617)，即可自动适配全屏与自由窗口模式下的布局。
+  适配设备支持全屏与自由窗口模式，详情请参考[窗口模式](bpta-multi-device-window-mode.md)。应用内监听窗口尺寸变化，[通过断点刷新UI](bpta-multi-device-responsive-layout.md#通过断点刷新ui)，即可自动适配全屏与自由窗口模式下的布局。
 * 窗口方向
 
   电脑设备上应用的窗口方向跟随屏幕方向显示，不支持开发者自定义，相关内容请参考[窗口方向](bpta-multi-device-window-direction.md)。
@@ -182,7 +182,7 @@ content_hash: sha256:9860c548381d7274f7e309452aa13ff1f5afaf057e324aa968b9ee39d17
 
 图片美化应用的照片浏览页主要用于展示照片及分类导航，以满足用户查看不同相册照片的需求。根据功能设计，将照片浏览页相关内容划分为3个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/FLxi_AGwTlWzWzq3V73Yvg/zh-cn_image_0000002806947938.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=77BFEE8D9F7B876D6A89E86AABAF5430C09D944E90E4FE0716FC62705B0E90EE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/Ygaxi1ouQe-6KXsZQSiaKw/zh-cn_image_0000002838651711.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=919B3AC7381D386A2599B3DB2DF4472BF4E08D101C420CE7FAA514CC57D6A511)
 
 **界面开发**
 
@@ -190,15 +190,15 @@ content_hash: sha256:9860c548381d7274f7e309452aa13ff1f5afaf057e324aa968b9ee39d17
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 侧边导航栏 | 同移动端[照片浏览页](multi-picture-app.md#section6120145294418)对应区域的布局实现方案一致。 |
-| 2 | 顶部标题栏 |
-| 3 | 图片内容区 |
+| 1 | 侧边导航栏 | 同移动端[照片浏览页](multi-picture-app.md#照片浏览页)对应区域的布局实现方案一致。 |
+| 2 | 顶部标题栏 | 同移动端[照片浏览页](multi-picture-app.md#照片浏览页)对应区域的布局实现方案一致。 |
+| 3 | 图片内容区 | 同移动端[照片浏览页](multi-picture-app.md#照片浏览页)对应区域的布局实现方案一致。 |
 
 ### 照片编辑页
 
 图片美化应用的照片编辑页主要用于一键套用预设滤镜，以满足用户的个性化表达需求。根据功能设计，将照片编辑页的相关内容划分为3个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/y2uvYN_5RL-0BfEG95wkzQ/zh-cn_image_0000002835547569.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=6455664A10D632F418C90D8F44291E2A8F6F59DECB2FE6C7A8B63FCDC3C6FAD0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/XwgvtJM0SwCCRgwwTcr2nw/zh-cn_image_0000002838771735.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=7747AEF764EC6EF242A18F8FD039B97A4B650F1866F6A3F034A9A5ABED84789A)
 
 **界面开发**
 
@@ -206,13 +206,13 @@ content_hash: sha256:9860c548381d7274f7e309452aa13ff1f5afaf057e324aa968b9ee39d17
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 顶部标题栏 | 同移动端[照片编辑页](multi-picture-app.md#section36831643877)对应区域的布局实现方案一致。 |
-| 2 | 底部/侧边工具栏 |
-| 3 | 图片内容区 |
+| 1 | 顶部标题栏 | 同移动端[照片编辑页](multi-picture-app.md#照片编辑页)对应区域的布局实现方案一致。 |
+| 2 | 底部/侧边工具栏 | 同移动端[照片编辑页](multi-picture-app.md#照片编辑页)对应区域的布局实现方案一致。 |
+| 3 | 图片内容区 | 同移动端[照片编辑页](multi-picture-app.md#照片编辑页)对应区域的布局实现方案一致。 |
 
 ### 交互开发
 
-在照片浏览页面，电脑端支持通过触控屏或触控板的双指捏合操作实现图片宫格布局的动态缩放切换，两种交互事件均可由PinchGesture实现，详情可参考移动端[交互开发](multi-picture-app.md#section4985124512505)。
+在照片浏览页面，电脑端支持通过触控屏或触控板的双指捏合操作实现图片宫格布局的动态缩放切换，两种交互事件均可由PinchGesture实现，详情可参考移动端[交互开发](multi-picture-app.md#交互开发)。
 
 ## 示例代码
 

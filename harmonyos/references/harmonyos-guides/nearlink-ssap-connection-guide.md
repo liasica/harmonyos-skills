@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/nearlink-ssap
 title: 管理SSAP连接及服务
 breadcrumb: 指南 > 系统 > 网络 > Connectivity Kit（短距通信服务） > 星闪 > 管理SSAP连接及服务
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:43+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:90ea28ef66c4b431d8d557104a5e763ee428807f850c9953a752fc97b9a429b8
+scraped_at: 2026-12-19T07:27:48+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:70722849cdbc20e712f3a1917d728c2b0a71e49e5fe89a2c85d317884c6ab6a0
 ---
 
 星闪设备间的服务管理与交互基于星闪服务交互协议（SparkLink Service Access Protocol，SSAP）实现。该协议定义了服务的结构、发现与访问过程，以及过程中使用的信令，使星闪设备能够在服务层面互联互通。应用可分别以服务端或客户端角色参与：
@@ -208,7 +208,7 @@ SSAP客户端连接功能，完整的API说明以及示例代码请参考：[@oh
        `errCode: ${(err as BusinessError).code}, errMessage: ${(err as BusinessError).message}`);
    }
    ```
-4. 订阅连接状态变化事件。
+4. 订阅连接状态变化事件。不再需要订阅事件时，调用[offConnectionStateChange()](../harmonyos-references/js-apis-nearlink-ssap.md#offconnectionstatechange)取消订阅。
 
    ```typescript
    try {
@@ -221,7 +221,7 @@ SSAP客户端连接功能，完整的API说明以及示例代码请参考：[@oh
        `errCode: ${(err as BusinessError).code}, errMessage: ${(err as BusinessError).message}`);
    }
    ```
-5. 订阅属性变化事件。不再需要订阅事件时，调用[offConnectionStateChange()](../harmonyos-references/js-apis-nearlink-ssap.md#offconnectionstatechange)、[offPropertyChange()](../harmonyos-references/js-apis-nearlink-ssap.md#offpropertychange)取消订阅。
+5. 订阅属性变化事件。不再需要订阅事件时，调用[offPropertyChange()](../harmonyos-references/js-apis-nearlink-ssap.md#offpropertychange)取消订阅。
 
    ```typescript
    try {

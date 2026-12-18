@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-custom-hvi
 title: 定制hvigor插件
 breadcrumb: 最佳实践 > 编译构建 > 定制hvigor插件
 category: best-practices
-scraped_at: 2026-12-16T17:15:29+08:00
+scraped_at: 2026-12-19T07:35:42+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:da7dd47dbabf48f7d180324a3d5dea4e7e27fc5df641860a1875b4ee1eb77c78
+content_hash: sha256:e0706d9fac1b98769fda6a11f1e694af1c95d342c756544714bbac17bddbf74d
 ---
 
 ## 概述
@@ -41,7 +41,7 @@ content_hash: sha256:da7dd47dbabf48f7d180324a3d5dea4e7e27fc5df641860a1875b4ee1eb
 
 定制hvigor插件，就是在编译构建的过程中插入开发者需要的自定义任务，将这些自定义任务抽象后封装成可复用的部分，通过输出plugin插件的目标形式，实现编译构建个性化逻辑的复用和共享分发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/9vxWcMqwQn-TicKdGrkb4g/zh-cn_image_0000002807330230.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D887B946519628265F598119F59ACEF68FD0278A3D92424B503C02CBD715963)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/oikUa8PYRpaMzZXLfLrMNg/zh-cn_image_0000002838672795.png?HW-CC-KV=V1&HW-CC-Date=20261218T233542Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE6B98D850859FC522486517FCA9FB4B0CBB44A0EFCE67ED4056C3ABE5C67A17)
 
 如上图所示，hvigor插件的工作原理：
 
@@ -165,4 +165,4 @@ hvigor主要提供了两种方式以实现插件的开发：
    ```
 5. 执行Build -> Make Module编译，编译产物的文件名被修改为“name-version-author.har”的组成形式，同时生成路径从default目录改到了target目录下。结果如下图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/ccY4vSJVT7eMhg_kmsWEAA/zh-cn_image_0000002835449967.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C9A3FD0CABB8245593D8CFA4B50C9CC439C45B5F4E8E7C0BA96C67335C4839F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/eDF6ZeM4RF-Z5J-SNv9ICA/zh-cn_image_0000002810552860.png?HW-CC-KV=V1&HW-CC-Date=20261218T233542Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E8BE51DC1FC4183548AE9A72FD09746FBA28BBC1D4250A7CFC528E7CEF9D207)

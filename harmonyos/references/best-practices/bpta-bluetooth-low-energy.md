@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-bluetooth-
 title: 低功耗蓝牙基础使用
 breadcrumb: 最佳实践 > 网络 > 低功耗蓝牙基础使用
 category: best-practices
-scraped_at: 2026-12-16T17:15:16+08:00
-doc_updated_at: 2026-11-24
-content_hash: sha256:12693b870650d26684c564ad175df655493b76167a387bf566f962afb4c1b3df
+scraped_at: 2026-12-19T07:35:25+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a068976e
 ---
 
 ## 概述
@@ -23,11 +23,11 @@ content_hash: sha256:12693b870650d26684c564ad175df655493b76167a387bf566f962afb4c
 3. 数据传输阶段：服务端订阅描述符写请求事件，准备数据（如心率值），通过特征通知机制向已连接客户端发送数据；客户端监听特征值变化事件，接收并解析数据内容，根据业务需求更新用户界面或执行相应逻辑。
 4. 断开连接阶段：服务端在连接状态回调中处理断开事件，可以停止广播并清理资源；客户端主动断开连接，关闭GATT客户端，注销监听器，重置连接状态，可选择将设备ID持久化以便后续自动重连。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/O4U79jBCRfSIozaSkauQFA/zh-cn_image_0000002807106880.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=8950BE287FD36396B565FA15E67E156F2A4DF915B7635846B39E5BB814155BB6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/wBZTwM1lRpeTSkFQUY9L6g/zh-cn_image_0000002838605335.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A3467F89F64E84FE2AD639E5499F7A9654158FCA79517D554AEF734B686FF9C)
 
 ### 关键技术
 
-实现BLE通信能力主要需要使用[@ohos.bluetooth.ble（蓝牙ble模块）](../harmonyos-references/js-apis-bluetooth-ble.md)、[@ohos.bluetooth.access（蓝牙access模块）](../harmonyos-references/js-apis-bluetooth-access.md)中提供的API能力，服务端主要使用开启蓝牙（[access.enableBluetooth()](../doccenter-references/api/js-apis-bluetooth-ble.md#notifycharacteristicchanged)）、创建服务器实例（[ble.createGattServer()](../doccenter-references/api/js-apis-bluetooth-ble.md#blecreategattserver)）、发送BLE广播（[ble.startAdvertising()](../doccenter-references/api/js-apis-bluetooth-ble.md#blestartadvertising)）、特征值变化通知（[notifyCharacteristicChanged()](../doccenter-references/api/js-apis-bluetooth-ble.md#notifycharacteristicchanged)）等API；客户端主要使用开启蓝牙（[access.enableBluetooth()](../doccenter-references/api/js-apis-bluetooth-ble.md#notifycharacteristicchanged)）、订阅BLE设备扫描结果（[ble.on('BLEDeviceFind')](../doccenter-references/api/js-apis-bluetooth-ble.md#bleonbledevicefind)）、BLE设备扫描（[ble.startBLEScan()](../doccenter-references/api/js-apis-bluetooth-ble.md#blestartblescan)）、蓝牙连接（[connect()](../doccenter-references/api/js-apis-bluetooth-ble.md#connect)）、订阅蓝牙低功耗设备的特征值变化（[on('BLECharacteristicChange')](../doccenter-references/api/js-apis-bluetooth-ble.md#onblecharacteristicchange)）、订阅蓝牙低功耗设备的连接状态变化事件（[on('BLEConnectionStateChange')](../doccenter-references/api/js-apis-bluetooth-ble.md#onbleconnectionstatechange)）、持久化存储蓝牙设备的虚拟MAC地址（[access.addPersistentDeviceId()](../doccenter-references/api/js-apis-bluetooth-access.md#accessaddpersistentdeviceid16)）等API。
+实现BLE通信能力主要需要使用[@ohos.bluetooth.ble（蓝牙ble模块）](../harmonyos-references/js-apis-bluetooth-ble.md)、[@ohos.bluetooth.access（蓝牙access模块）](../harmonyos-references/js-apis-bluetooth-access.md)中提供的API能力，服务端主要使用开启蓝牙（[access.enableBluetooth()](../harmonyos-references/js-apis-bluetooth-access.md#accessenablebluetooth)）、创建服务器实例（[ble.createGattServer()](../harmonyos-references/js-apis-bluetooth-ble.md#blecreategattserver)）、发送BLE广播（[ble.startAdvertising()](../harmonyos-references/js-apis-bluetooth-ble.md#blestartadvertising)）、特征值变化通知（[notifyCharacteristicChanged()](../harmonyos-references/js-apis-bluetooth-ble.md#notifycharacteristicchanged)）等API；客户端主要使用开启蓝牙（[access.enableBluetooth()](../harmonyos-references/js-apis-bluetooth-access.md#accessenablebluetooth)）、订阅BLE设备扫描结果（[ble.on('BLEDeviceFind')](../harmonyos-references/js-apis-bluetooth-ble.md#bleonbledevicefind)）、BLE设备扫描（[ble.startBLEScan()](../harmonyos-references/js-apis-bluetooth-ble.md#blestartblescan)）、蓝牙连接（[connect()](../harmonyos-references/js-apis-bluetooth-ble.md#connect)）、订阅蓝牙低功耗设备的特征值变化（[on('BLECharacteristicChange')](../harmonyos-references/js-apis-bluetooth-ble.md#onblecharacteristicchange)）、订阅蓝牙低功耗设备的连接状态变化事件（[on('BLEConnectionStateChange')](../harmonyos-references/js-apis-bluetooth-ble.md#onbleconnectionstatechange)）、持久化存储蓝牙设备的虚拟MAC地址（[access.addPersistentDeviceId()](../harmonyos-references/js-apis-bluetooth-access.md#accessaddpersistentdeviceid16)）等API。
 
 ### 开发流程
 
@@ -75,7 +75,7 @@ content_hash: sha256:12693b870650d26684c564ad175df655493b76167a387bf566f962afb4c
 
 在BLE通信的扫描阶段，服务端与客户端遵循明确的工作流程，以实现高效设备发现。
 
-服务端（如心率监测设备）首先初始化BLE服务，配置广播参数，其中关键步骤是设置服务UUID（如心率服务[0000180D](bpta-bluetooth-low-energy.md#table129904207417)）和自定义制造商数据，随后开始周期性广播。这种广播不仅包含标准服务标识，还嵌入了特定的制造商ID（如[0x027D](bpta-bluetooth-low-energy.md#table129904207417)）与数据模式，为客户端提供精准过滤的基础，确保在复杂的无线环境中能被正确识别。
+服务端（如心率监测设备）首先初始化BLE服务，配置广播参数，其中关键步骤是设置服务UUID（如心率服务0000180D）和自定义制造商数据，随后开始周期性广播。这种广播不仅包含标准服务标识，还嵌入了特定的制造商ID（如0x027D）与数据模式，为客户端提供精准过滤的基础，确保在复杂的无线环境中能被正确识别。
 
 在此基础上，客户端启动受控的扫描过程：先确认蓝牙功能已启用，然后创建定制化扫描过滤器，该过滤器匹配目标服务UUID、制造商ID及特定数据模式。通过配置低功耗扫描模式与合理间隔，平衡发现速度与电量消耗。当扫描捕获到广播包时，系统依据过滤条件自动筛选，仅将匹配设备回调至应用层，应用进一步对结果进行去重和缓存，最终在UI上呈现精简后的可用设备列表。
 
@@ -83,7 +83,7 @@ content_hash: sha256:12693b870650d26684c564ad175df655493b76167a387bf566f962afb4c
 
 这种协同工作机制大幅提升了BLE连接效率。服务端的精准广播与客户端的智能过滤形成互补，避免了传统全量扫描带来的资源浪费。当用户在应用中看到设备列表时，背后已完成多层筛选：硬件层过滤掉非BLE设备，协议层过滤掉不匹配服务的设备，应用层进一步通过制造商数据确认目标设备身份。这种分层过滤策略不仅加速了设备发现过程，也显著降低了系统功耗，为后续的连接与数据传输奠定了高效基础。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/pJifSKi1QiuGeZ2Zb-LKHQ/zh-cn_image_0000002835546591.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6A7D6AA3E869C7DB75ABD36E2B4C182C79F4ECFB27FEAAE0E2E8E4FD237994D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/_aoOLgflTCCIa6H3rirVBw/zh-cn_image_0000002838725341.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=326A01AF330479647A65D7283F86F838FEE6937682098565A307FF22C8DDEFCE)
 
 **关键技术**
 
@@ -104,7 +104,7 @@ content_hash: sha256:12693b870650d26684c564ad175df655493b76167a387bf566f962afb4c
 
 **服务端**
 
-1. 开启广播前，需要先查询蓝牙是否可用，根据返回结果[BluetoothState](../harmonyos-references/js-apis-bluetooth-access.md#bluetoothstate)的值来判断蓝牙是否开启，当取值是STATE\_ON或STATE\_TURNING\_ON返回true，表示蓝牙已开启。
+1. 开启广播前，需要先查询蓝牙是否可用，根据返回结果[BluetoothState](../harmonyos-references/js-apis-bluetooth-access.md#bluetoothstate)的值来判断蓝牙是否开启，当取值是STATE\_ON或STATE\_TURNING\_ON时返回true，表示蓝牙已开启。
 
    ```typescript
    /**
@@ -127,10 +127,10 @@ content_hash: sha256:12693b870650d26684c564ad175df655493b76167a387bf566f962afb4c
    ```
 2. 如果蓝牙未开启，服务端设备需要调用[access.enableBluetooth()](../harmonyos-references/js-apis-bluetooth-access.md#accessenablebluetooth)接口开启蓝牙。
 
-   ```screen
+   ```typescript
    access.enableBluetooth();
    ```
-3. 调用[ble.createGattServer()](../harmonyos-references/js-apis-bluetooth-ble.md#blecreategattserver)创建一个Gatt服务的实例，并调用[addService()](../harmonyos-references/js-apis-bluetooth-ble.md#addservice)接口，添加服务。服务添加成功后，调用[ble.startAdvertising()](../harmonyos-references/js-apis-bluetooth-ble.md#blestartadvertising)接口开始广播。
+3. 调用[ble.createGattServer()](../harmonyos-references/js-apis-bluetooth-ble.md#blecreategattserver)创建一个GATT服务的实例，并调用[addService()](../harmonyos-references/js-apis-bluetooth-ble.md#addservice)接口，添加服务。服务添加成功后，调用[ble.startAdvertising()](../harmonyos-references/js-apis-bluetooth-ble.md#blestartadvertising)接口开始广播。
 
    ```typescript
    /**
@@ -245,7 +245,7 @@ content_hash: sha256:12693b870650d26684c564ad175df655493b76167a387bf566f962afb4c
    }
    ```
 
-   ```screen
+   ```typescript
    /**
     * Internal helper to start scanning using a custom filter.
     * @returns True if scan started successfully.
@@ -304,49 +304,46 @@ content_hash: sha256:12693b870650d26684c564ad175df655493b76167a387bf566f962afb4c
 
    ```typescript
    /**
-    * Device discovery handler; de-duplicates、 update and insert devices.
-    * @param arr List of scan results.
+    * Internal helper to start scanning using a custom filter.
+    * @returns True if scan started successfully.
     */
-   private BLEDeviceFindFunc = (arr: Array<ble.ScanResult>): void => {
-     if (!arr.length) {
-       return;
-     }
-     for (const result of arr) {
-       let deviceId: string = result.deviceId;
-       if (!deviceId) {
-         continue;
+   private startBLEScanInner(): boolean {
+     try {
+       const scanFilter = this.createCustomScanFilter();
+       const scanOptions: ble.ScanOptions = {
+         interval: 500,
+         dutyMode: ble.ScanDuty.SCAN_MODE_LOW_POWER,
+         matchMode: ble.MatchMode.MATCH_MODE_AGGRESSIVE
        }
-       let deviceName: string = result.deviceName;
-       if (!deviceName) {
-         try {
-           let data: ArrayBuffer = result.data;
-           deviceName = util.TextDecoder.create('utf-8', {
-             ignoreBOM: true
-           }).decodeToString(new Uint8Array(data), { stream: false });
-         } catch (error) {
-           Logger.error(`decode deviceName fail: ${JSON.stringify(error)}`);
-         }
-       }
-       this.upsertAvailableDevice(deviceId, deviceName);
+       ble.startBLEScan([scanFilter], scanOptions);
+       return true;
+     } catch (err) {
+       Logger.error(`startBLEScanInner: err = ${JSON.stringify(err)}`);
      }
+     return false;
    }
 
    /**
-    * Subscribe to BLE device discovery events.
+    * Create a custom scan filter that matches the demo server's manufacturer data and service UUID.
+    * @returns ble.ScanFilter object.
     */
-   private onBLEDeviceFind() {
-     try {
-       ble.on('BLEDeviceFind', (arr: Array<ble.ScanResult>) => {
-         this.BLEDeviceFindFunc(arr);
-       });
-     } catch (err) {
-       Logger.info(`onBLEDeviceFind: err = ${JSON.stringify(err)}`);
+   private createCustomScanFilter(): ble.ScanFilter {
+     // Manufacturer data broadcast by the server.
+     const manufactureValueBuffer: Uint8Array = new Uint8Array([1, 2, 3, 4]);
+     // Mask: 0xFF means match required, 0x00 means ignore that position.
+     const manufactureDataMask: Uint8Array = new Uint8Array([0xFF, 0xFF, 0x00, 0x00]);
+     const scanFilter: ble.ScanFilter = {
+       serviceUuid: BLE_SERVICE_UUID,
+       manufactureId: CUSTOM_MANUFACTURE_ID,
+       manufactureData: manufactureValueBuffer.buffer,
+       manufactureDataMask: manufactureDataMask.buffer
      }
+     return scanFilter;
    }
    ```
 2. 扫描到设备后，用户选择对应的蓝牙设备进行连接。
 
-   ```screen
+   ```typescript
    /**
     * Internal helper to connect, set listeners, and update state to CONNECTING.
     * @param gattClientDevice Target GATT client device.
@@ -391,7 +388,7 @@ content_hash: sha256:12693b870650d26684c564ad175df655493b76167a387bf566f962afb4c
 
 * 目的达成，客户端发现目标设备并建立连接后，应立即停止扫描；服务端在成功连接后可考虑降低广播频率或完全停止。
 * 用户离开场景，例如示例代码中客户端的aboutToDisappear()生命周期方法中的逻辑，当用户离开设备列表页面时，应停止扫描并关闭GATT连接。
-* 超时保护，设置合理的扫描超时阈值（如[示例代码](bpta-bluetooth-low-energy.md#li1575819531669)中的SCAN\_TIMEOUT\_MS常量），超过时限自动停止，以防止异常情况下的资源泄露。
+* 超时保护，设置合理的扫描超时阈值（如[示例代码](bpta-bluetooth-low-energy.md#示例代码)中的SCAN\_TIMEOUT\_MS常量），超过时限自动停止，以防止异常情况下的资源泄露。
 * 用户显式操作，提供UI控件（如“停止扫描”按钮），允许用户手动终止过程。
 
 **实施建议**：通过主动管理BLE扫描/广播的启停时机，可有效降低设备功耗，同时避免内存泄漏和连接冲突等异常情况。建议结合具体业务场景，建立包含状态监听、超时处理、用户交互的完整资源管理闭环。
@@ -419,8 +416,8 @@ content_hash: sha256:12693b870650d26684c564ad175df655493b76167a387bf566f962afb4c
 
 1. 调用[access.on('stateChange')](../harmonyos-references/js-apis-bluetooth-access.md#accessonstatechange)方法订阅蓝牙设备开关状态事件；
 2. 调用[on('BLEConnectionStateChange')](../harmonyos-references/js-apis-bluetooth-ble.md#onbleconnectionstatechange)方法订阅GATT profile协议的连接状态变化事件；
-3. 当[on('BLEConnectionStateChange')](../harmonyos-references/js-apis-bluetooth-ble.md#onbleconnectionstatechange)方法返回的状态值[ProfileConnectionState](../doccenter-references/api/js-apis-bluetooth-constant.md#profileconnectionstate)为STATE\_CONNECTED时，调用[access.addPersistentDeviceId()](../harmonyos-references/js-apis-bluetooth-access.md#accessaddpersistentdeviceid16)方法持久化存储蓝牙设备的虚拟MAC地址；
-4. 当应用启动或者页面显示时，调用[access.getPersistentDeviceIds()](../harmonyos-references/js-apis-bluetooth-access.md#accessgetpersistentdeviceids16)方法获取应用持久化存储过的蓝牙虚拟MAC地址，并向对端设备发起连接。
+3. 当[on('BLEConnectionStateChange')](../harmonyos-references/js-apis-bluetooth-ble.md#onbleconnectionstatechange)方法返回的状态值[ProfileConnectionState](../harmonyos-references/js-apis-bluetooth-constant.md#profileconnectionstate)为STATE\_CONNECTED时，调用[access.addPersistentDeviceId()](../harmonyos-references/js-apis-bluetooth-access.md#accessaddpersistentdeviceid16)方法持久化存储蓝牙设备的虚拟MAC地址；
+4. 当应用启动或者页面显示时，调用access.[getPersistentDeviceIds()](../harmonyos-references/js-apis-bluetooth-access.md#accessgetpersistentdeviceids16)方法获取应用持久化存储过的蓝牙虚拟MAC地址，并向对端设备发起连接。
 
 ### 实现流程
 
@@ -460,7 +457,7 @@ content_hash: sha256:12693b870650d26684c564ad175df655493b76167a387bf566f962afb4c
        this.isStateChangeListening = true;
      } catch (err) {
        this.isStateChangeListening = false;
-       Logger.error(`onBTSateChange: err = ${JSON.stringify(err)}`);
+       Logger.error(`onBTStateChange: err = ${JSON.stringify(err)}`);
      }
    }
    ```
@@ -514,36 +511,36 @@ content_hash: sha256:12693b870650d26684c564ad175df655493b76167a387bf566f962afb4c
    客户端需监听蓝牙开关状态，蓝牙开启时自动触发设备扫描流程，避免用户手动操作；蓝牙关闭时，清理已发现设备列表及当前连接状态，防止UI显示不一致。此主动状态管理确保应用行为与系统蓝牙状态同步，提供流畅的用户体验。
 
    ```typescript
-   /**
-    * Bluetooth adapter state change listener.
-    * @param data New Bluetooth state.
-    */
-   private stateChangeFunc = (data: access.BluetoothState): void => {
-     if (data === access.BluetoothState.STATE_ON) {
-       this.bluetoothEnabled = true;
-       this.notifyBluetoothStateChanged(true);
-       this.startBLEScan();
-     } else if (data === access.BluetoothState.STATE_OFF) {
-       // Clear discovered device list and current connection status.
-       // ...
-     }
-   }
-
-   /**
-    * Subscribe to Bluetooth adapter state changes.
-    */
-   private subscribeBTStateChange() {
-     if (this.isBTStateChangeSubscribed) {
-       return;
-     }
-     try {
-       access.on('stateChange', this.stateChangeFunc);
-       this.isBTStateChangeSubscribed = true;
-     } catch (err) {
-       this.isBTStateChangeSubscribed = false;
-       Logger.error(`onBTSateChange: err = ${JSON.stringify(err)}`);
-     }
-   }
+    /**
+     * Bluetooth adapter state change listener.
+     * @param data New Bluetooth state.
+     */
+    private stateChangeFunc = (data: access.BluetoothState): void => {
+      if (data === access.BluetoothState.STATE_ON) {
+        this.bluetoothEnabled = true;
+        this.notifyBluetoothStateChanged(true);
+        this.startBLEScan();
+      } else if (data === access.BluetoothState.STATE_OFF) {
+        // Clear discovered device list and current connection status.
+        // ...
+      }
+    }
+    
+    /**
+     * Subscribe to Bluetooth adapter state changes.
+     */
+    private subscribeBTStateChange() {
+      if (this.isBTStateChangeSubscribed) {
+        return;
+      }
+      try {
+        access.on('stateChange', this.stateChangeFunc);
+        this.isBTStateChangeSubscribed = true;
+      } catch (err) {
+        this.isBTStateChangeSubscribed = false;
+        Logger.error(`onBTSTateChange: err = ${JSON.stringify(err)}`);
+      }
+    }
    ```
 2. 使用[on('BLEConnectionStateChange')](../harmonyos-references/js-apis-bluetooth-ble.md#onbleconnectionstatechange)订阅GATT profile协议的连接状态变化事件，并调用[access.addPersistentDeviceId()](../harmonyos-references/js-apis-bluetooth-access.md#accessaddpersistentdeviceid16)方法持久化存储蓝牙设备的虚拟MAC地址。
 
@@ -676,6 +673,7 @@ content_hash: sha256:12693b870650d26684c564ad175df655493b76167a387bf566f962afb4c
 客户端：
 
 1. 调用[on('BLEConnectionStateChange')](../harmonyos-references/js-apis-bluetooth-ble.md#onbleconnectionstatechange)，订阅GATT profile协议的连接状态变化事件；
+
    * 根据回调返回的连接状态信息处理不同连接状态下的业务逻辑。
    * 当[ProfileConnectionState](../harmonyos-references/js-apis-bluetooth-constant.md#profileconnectionstate)连接状态为“已连接”时：
      + 首先调用[getServices()](../harmonyos-references/js-apis-bluetooth-ble.md#getservices)进行服务发现，获取服务端设备支持的所有服务；
@@ -685,6 +683,7 @@ content_hash: sha256:12693b870650d26684c564ad175df655493b76167a387bf566f962afb4c
      + 更新连接状态；
      + 打印GATT链路断开的原因日志信息。
 2. 调用[on('BLECharacteristicChange')](../harmonyos-references/js-apis-bluetooth-ble.md#onblecharacteristicchange)订阅蓝牙低功耗设备的特征值变化事件。
+
    * 在特征值变化事件中实现对蓝牙设备特征值变化的监听和处理功能（如心率特征变化等）。
 
 **流程时序总结**
@@ -751,7 +750,7 @@ content_hash: sha256:12693b870650d26684c564ad175df655493b76167a387bf566f962afb4c
    }
    ```
 
-   ```screen
+   ```typescript
    /**
     * Subscribe to connection state changes on the current GATT client device.
     */
@@ -865,9 +864,10 @@ content_hash: sha256:12693b870650d26684c564ad175df655493b76167a387bf566f962afb4c
 
 **说明** 
 
-1. 使用蓝牙虚拟MAC地址固化API需申请[ohos.permission.PERSISTENT\_BLUETOOTH\_PEERS\_MAC](../harmonyos-guides/restricted-permissions.md#ohospermissionpersistent_bluetooth_peers_mac)权限，并在[申请ACL权限](../app/agc-help-apply-acl-0000002394212138.md)审核通过后方可使用。
+1. 使用蓝牙虚拟MAC地址固化API需申请[ohos.permission.PERSISTENT\_BLUETOOTH\_PEERS\_MAC](../harmonyos-guides/restricted-permissions.md#ohospermissionpersistent_bluetooth_peers_mac)权限，并在[（可选）管理ACL权限](../app/agc-help-apply-acl-0000002394212138.md)审核通过后方可使用。
 2. 使用此接口时，开发者应明确该虚拟随机地址对应的对端蓝牙设备真实地址保持不变。若对端设备地址变更，持久化保存的地址信息也将失效，无法继续使用。
 3. 蓝牙虚拟MAC地址固化的API接口比喻：想象你常去的咖啡店会给熟客发放一张**专属会员卡**（虚拟MAC地址）。
+
    * **未固化场景**：每次进店，店员都会给你随机更换新卡（虚拟地址变化），你需要反复证明自己是熟客（重新扫描连接）。
    * **固化后场景**：店员将你的会员卡号永久记录在系统中（[access.addPersistentDeviceId()](../harmonyos-references/js-apis-bluetooth-access.md#accessaddpersistentdeviceid16)）。今后进店，直接刷旧卡（原虚拟地址），系统自动识别你的身份（快速回连），无需重新办理会员卡（无需重复扫描）。
 

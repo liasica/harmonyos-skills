@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-thre
 title: 使用JSVM-API获取堆快照及监控堆内存阈值
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API获取堆快照及监控堆内存阈值
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:49+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b8306000df88418990eae045321e75a833288e016aa1295dfe73e2ddeb91f8b4
+scraped_at: 2026-12-19T07:29:05+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:195fc44f4d0c3b5ae674ce003a5d4028dc465aa0e092a2fc55c6d419be91294a
 ---
 
 ## 简介
 
-从API版本26.0.0开始，JSVM-API提供了堆内存管理相关的核心能力，包含**获取原始堆快照**和**监控堆内存阈值**两类关键接口：
+从API版本26.0.0开始，JSVM-API提供了**获取原始堆快照**和**监控堆内存阈值**两类堆内存管理能力，包含以下三个关键接口：
 
 * OH\_JSVM\_TakeRawHeapSnapshot：获取当前JS虚拟机（VM）的原始堆快照（二进制格式）并输出到指定流，可用于堆内存分析、内存泄漏定位、调试等场景。
 * OH\_JSVM\_SetHeapThresholdCallback：为VM注册堆内存阈值回调函数，当堆内存使用量达到指定阈值时自动触发回调。
@@ -46,7 +46,7 @@ JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开�
 
 ### 具体函数使用示例代码
 
-包括OH\_JSVM\_TakeRawHeapSnapshot、OH\_JSVM\_SetHeapThresholdCallback、OH\_JSVM\_ClearHeapThresholdCallback三个函数的使用示例，涵盖堆快照采集、堆阈值回调注册/移除、边界场景（重复注册/移除、无效参数）等核心场景。
+包括OH\_JSVM\_TakeRawHeapSnapshot、OH\_JSVM\_SetHeapThresholdCallback、OH\_JSVM\_ClearHeapThresholdCallback三个函数的使用示例，涵盖堆快照采集、堆内存阈值回调注册/移除、边界场景（重复注册/移除、无效参数）等核心场景。
 
 **cpp部分代码**
 
@@ -63,8 +63,6 @@ JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开�
 
 #define LOG_DOMAIN 0x3200
 #define LOG_TAG "APP"
-
-static int g_aa = 0;
 
 static bool g_heapThresholdCalled = false;
 static uint64_t g_triggeredThreshold = 0;
@@ -205,6 +203,10 @@ static JSVM_Value HeapMgmtTest(JSVM_Env env, JSVM_CallbackInfo info)
         "/data/storage/el2/base/temp/take.rawheap", "wb");
     JSVM_Status snapshotStatus = OH_JSVM_TakeRawHeapSnapshot(
         vm, SnapshotStreamCallback, file);
+    if (file != nullptr) {
+        std::fflush(file);
+        fclose(file);
+    }
     if (snapshotStatus == JSVM_INVALID_ARG) {
         OH_LOG_ERROR(LOG_APP, "Take raw heap snapshot failed (invalid arg)");
     }
@@ -265,8 +267,8 @@ Heap management test: SUCCESS
    * vm或callback参数为NULL时，返回JSVM\_INVALID\_ARG；
    * VM已注册回调时重复注册，返回JSVM\_INVALID\_ARG；
    * 接口非线程安全，**必须**在VM运行的线程调用；
-   * 阈值检查在GC期间进行，回调在同一线程同步调用；回调执行期间会跳过阈值检查，避免递归触发；回调返回后若堆使用量仍≥阈值，下次GC会再次触发，无需重新注册。
+   * 阈值检查在GC前后进行，回调在同一线程同步调用；回调执行期间会跳过阈值检查，避免递归触发；回调返回后若堆使用量仍≥阈值，下次GC前后会再次触发，无需重新注册。
 3. OH\_JSVM\_ClearHeapThresholdCallback
    * vm/callback参数为NULL时，或（阈值+回调+用户数据）与已注册信息不匹配时，返回JSVM\_INVALID\_ARG；
    * 接口非线程安全，**必须**在VM运行的线程调用；
-   * 回调执行期间可移除自身，并重新注册新的阈值回调（需保证参数合法）。
+   * 回调执行期间可移除自身，并重新注册新的堆内存阈值回调（需保证参数合法）。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-js-grou
 title: 管理群组关键资产(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit开发指导(ArkTS) > 管理群组关键资产(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:31+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:be91a092b04e09b31ab58b94bca430be8d9363cafae7b1da2c025ff781f7d936
+scraped_at: 2026-12-19T07:27:35+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:5528bfc9f946b6f9111c2f6f31cf6fc62fd04fff3b1e20a445431c7ad5ad2996
 ---
 
 以下为管理群组关键资产使用示例，请先查看开发指导：
@@ -137,7 +137,7 @@ try {
       // 解析secret。
       let secret: Uint8Array = res[i].get(asset.Tag.SECRET) as Uint8Array;
       // 将Uint8Array转换为string类型。
-      let secretStr: string = arrayToString(secret);
+      let secretStr: string = arrayToString(secret); // 密文变量不在示例代码中使用，实际情况中请根据业务需求使用。
     }
     // ...
   }).catch((err: BusinessError) => {

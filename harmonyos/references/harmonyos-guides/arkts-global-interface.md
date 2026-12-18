@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-global-
 title: 使用UI上下文接口操作界面（UIContext）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > UI系统场景化能力 > 使用UI上下文接口操作界面（UIContext）
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:06+08:00
+scraped_at: 2026-12-19T07:27:19+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:ced2ae984bbab82431001003b1bdb082dde33189510d17c79cf32a3eb43b34b4
+content_hash: sha256:a90a9cc2fcddfc268ef6bd4962e33eaa57370f13320d61a2530e561e932bcbbd
 ---
 
 本文主要介绍了多UI实例涉及的概念，以及使用[UIContext](../harmonyos-references/arkts-apis-uicontext-uicontext.md)的方法替换全局接口的原因，并提供了相应的替换方案。
@@ -29,7 +29,7 @@ content_hash: sha256:ced2ae984bbab82431001003b1bdb082dde33189510d17c79cf32a3eb43
 
 **图1** 调用作用域原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Wuh2XaxFSFWMLdzVhiI1Og/zh-cn_image_0000002805985344.png?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4158F3350903729FD7FBA58B1F362FD0D1F9CC64FE213218B533A1F884A07C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/7zqpvd6GTnavvphipVB00A/zh-cn_image_0000002810363824.png?HW-CC-KV=V1&HW-CC-Date=20261218T232718Z&HW-CC-Expire=31536000000&HW-CC-Sign=F456D05569A686E6B9B93F367455F20DFDA5A89147DC46D2716DA6BB6CF87E26)
 
 ## UI上下文不明确
 
@@ -45,7 +45,7 @@ UI上下文不明确是指调用ArkUI全局接口时，调用点无法明确识�
 
 **图2** 多实例关系图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/ihcnlL5hSDi_7GoEHov-wg/zh-cn_image_0000002834465031.png?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=79438BB5E10E6B8D0B219DDCA9C06AF066BE1AF1271758DD19A83092CFD57F69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/3Cw91YEQTrCIESFsR0B6Fg/zh-cn_image_0000002838523721.png?HW-CC-KV=V1&HW-CC-Date=20261218T232718Z&HW-CC-Expire=31536000000&HW-CC-Sign=39E87F7B19A7700D91B5FCAEA58438AC01D5C3FE2623D4EC094A207088B3E70E)
 
 ## UIContext接口替换全局接口的关系
 

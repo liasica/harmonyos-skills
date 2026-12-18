@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-co
 title: rcp（数据请求）
 breadcrumb: API参考 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > ArkTS API > rcp（数据请求）
 category: harmonyos-references
-scraped_at: 2026-12-15T23:01:45+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:157f3a1b7142e8d0fed533b42fce5af1aaf95ec5e4cbbf6d7fe6e9a5d33f2186
+scraped_at: 2026-12-19T07:32:42+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2d3d5928d4b809a24d4845269376b61cbbf56c02b8456b2d4fb0c1101a3c615e
 ---
 
 本模块提供HTTP数据请求功能。应用程序可通过HTTP发起数据请求。常见的HTTP方法包括GET、POST、HEAD、PUT、DELETE、PATCH、OPTIONS等。
@@ -1759,7 +1759,7 @@ static create(identifier?: string): CookieRepository
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [1007900401](errorcode-remote-communication.md#section1007900401-接口参数错误) | Parameter error. |
+| [1007900401](errorcode-remote-communication.md#section1007900401-接口参数错误) | Parameter error. The identifier is incorrect. |
 
 **示例：**
 
@@ -1803,7 +1803,7 @@ setCookies(cookies: ResponseCookie | ResponseCookie[]): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [1007900401](errorcode-remote-communication.md#section1007900401-接口参数错误) | Parameter error. |
+| [1007900401](errorcode-remote-communication.md#section1007900401-接口参数错误) | Parameter error. The domain or expires is incorrect. |
 | [1007900999](errorcode-remote-communication.md#section1007900999-内部错误) | Internal Error. |
 
 **示例：**
@@ -1944,7 +1944,7 @@ deleteCookies(cookies?: ResponseCookie | ResponseCookie[]): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [1007900401](errorcode-remote-communication.md#section1007900401-接口参数错误) | Parameter error. |
+| [1007900401](errorcode-remote-communication.md#section1007900401-接口参数错误) | Parameter error. The domain or expires is incorrect. |
 | [1007900999](errorcode-remote-communication.md#section1007900999-内部错误) | Internal Error. |
 
 **示例：**
@@ -3280,7 +3280,7 @@ new (maxSize: number, pausePolicyOverride: ReceivingPausePolicy): INetworkOutput
 
 ## INetworkOutputQueue
 
-INetworkOutputQueue是用读响应体的同步读队列。通过new [NetworkOutputQueue](remote-communication-rcp.md#networkoutputqueue)()来构造。
+INetworkOutputQueue是用于读响应体的同步读队列。通过new [NetworkOutputQueue](remote-communication-rcp.md#networkoutputqueue)()来构造。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -3540,7 +3540,7 @@ type ServiceType = 'default' | 'background' | 'realtimeVoice' | 'realtimeVideo' 
 | 'livestreamingWatcher' | 表示直播观看服务类型，适用于直播平台上的观众端。 |
 | 'download' | 表示下载服务类型，适用于资源下载服务。 |
 | 'upload' | 表示上传服务类型，适用于上传资源服务。 |
-| 'browser' | 表示浏览器服务类型，适 用于浏览器中的网页加载和交互。 |
+| 'browser' | 表示浏览器服务类型，适用于浏览器中的网页加载和交互。 |
 
 ## HttpMethod
 
@@ -4005,7 +4005,7 @@ HTTP简单表单数据字段。
 
 | 类型 | 说明 |
 | --- | --- |
-| { [k: string]: [FormFieldValue](remote-communication-rcp.md#formfieldvalue) | [FormFieldValue](remote-communication-rcp.md#formfieldvalue)[] } | 表示值的类型为一个或者多个多部分表单数据字段值，值的类型为[FormFieldValue](remote-communication-rcp.md#formfieldvalue)或[FormFieldValue](remote-communication-rcp.md#formfieldvalue)的数组，可取任意值。 |
+| { [k: string]: [FormFieldValue](remote-communication-rcp.md#formfieldvalue) | [FormFieldValue](remote-communication-rcp.md#formfieldvalue)[] } | 表示值的类型为一个或者多个简单表单数据字段值，值的类型为[FormFieldValue](remote-communication-rcp.md#formfieldvalue)或[FormFieldValue](remote-communication-rcp.md#formfieldvalue)的数组，可取任意值。 |
 
 **示例：**
 
@@ -5785,7 +5785,7 @@ set(key: ResponseCacheKey, response: CachedResponse, expirationPolicy?: Expirati
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [1007900401](errorcode-remote-communication.md#section1007900401-接口参数错误) | Parameter error. |
+| [1007900401](errorcode-remote-communication.md#section1007900401-接口参数错误) | Parameter error. Reported in case parameter verification failed. |
 | [1007900985](errorcode-remote-communication.md#section1007900985-文件系统io错误) | File system IO error. |
 
 **示例：**
@@ -5854,7 +5854,7 @@ get(key: ResponseCacheKey): Promise<ResponseCacheRecord>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [1007900401](errorcode-remote-communication.md#section1007900401-接口参数错误) | Parameter error. |
+| [1007900401](errorcode-remote-communication.md#section1007900401-接口参数错误) | Parameter error. Reported in case parameter verification failed. |
 | [1007900985](errorcode-remote-communication.md#section1007900985-文件系统io错误) | File system IO error. |
 
 **示例：**
@@ -5996,7 +5996,7 @@ remove(key: ResponseCacheKey): Promise<boolean>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [1007900401](errorcode-remote-communication.md#section1007900401-接口参数错误) | Parameter error. |
+| [1007900401](errorcode-remote-communication.md#section1007900401-接口参数错误) | Parameter error. Reported in case parameter verification failed. |
 | [1007900985](errorcode-remote-communication.md#section1007900985-文件系统io错误) | File system IO error. |
 
 **示例：**
@@ -6053,7 +6053,7 @@ removeMultiple(url: URLOrString, matchKind: URLMatchKind, method?: HttpMethod): 
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [1007900401](errorcode-remote-communication.md#section1007900401-接口参数错误) | Parameter error. |
+| [1007900401](errorcode-remote-communication.md#section1007900401-接口参数错误) | Parameter error. Reported in case parameter verification failed. |
 | [1007900985](errorcode-remote-communication.md#section1007900985-文件系统io错误) | File system IO error. |
 
 **示例：**

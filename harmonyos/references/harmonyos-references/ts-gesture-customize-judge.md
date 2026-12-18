@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-gestur
 title: 自定义手势判定
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 手势处理 > 手势控制 > 自定义手势判定
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:58+08:00
+scraped_at: 2026-12-19T07:30:41+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:b492b773c8bbc400794fb02bf3c64e828e4726f6b4f3bbfa3c6938296a5bdf52
+content_hash: sha256:54a23fae8817086c4b7e4ee9abe2152fb70aac89ed735cdad675750965e4441c
 ---
 
 为组件提供自定义手势判定能力。开发者可根据需要，在手势识别期间，结合手势类型、触点位置等信息决定是否响应手势，适用于需要自定义组件手势响应逻辑、按区域控制手势响应或过滤特定手势的场景。
@@ -139,7 +139,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/BLP_ghFnTpytEXWFwL49Ww/zh-cn_image_0000002834386899.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145958Z&HW-CC-Expire=31536000000&HW-CC-Sign=41C3AD7A8262B9FE26FC9CE4FF33C2DA4277F690330C2F94CD8C5F2EB86AACBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/9R_C64iNTpq8MDj34pgW4w/zh-cn_image_0000002810365672.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=08FE9FE3212640D235AB34BDE56724A4E28FCFCE08C9C53F95AEA8670E815A62)
 
 ### 示例2（自定义区域手势判定）
 
@@ -217,7 +217,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/xZEaXsSxT4i1oC5-vD3s6g/zh-cn_image_0000002805987208.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145958Z&HW-CC-Expire=31536000000&HW-CC-Sign=565FAE53CF8EA1FA0943A67BB0D5566E5B8990118AA4734C2BD58BBCE2C4F7DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/kJxyQCFTRci8dA7SfKwXVA/zh-cn_image_0000002838525571.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=90C85086A686033F3C277C4F88F462FE286583B6BD9C8CDBBB7CFD3168512981)
 
 ### 示例3（实时监测参与手势的有效触点的数量及其简要信息）
 
@@ -304,4 +304,4 @@ struct GestureDetectorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/uqX3r3wxQmWU9kAF4S9XMw/zh-cn_image_0000002834466895.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145958Z&HW-CC-Expire=31536000000&HW-CC-Sign=123E17AB2F3D190235CA71BC2B6CB048628E398F4DA13FC1004384D7EC384FA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/jotnGdlcQAS7gqapzkFbXw/zh-cn_image_0000002810525668.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=763B9E7E72557CF567AC985DFC6FA021AB8A148580C8E1ECD5ADE44BC1F3EAD0)

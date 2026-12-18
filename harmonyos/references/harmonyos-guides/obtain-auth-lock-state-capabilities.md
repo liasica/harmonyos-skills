@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/obtain-auth-l
 title: 查询指定认证类型的认证冻结状态
 breadcrumb: 指南 > 系统 > 安全 > User Authentication Kit（用户认证服务） > 查询指定认证类型的认证冻结状态
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:42+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:13b206ec877c27982307bdfbdbb51df851d116b27e5225d513c0a0f028293e93
+scraped_at: 2026-12-19T07:27:47+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:902e2e299746ad2be93e8657a1feba7b4089794c7cabdd6c6f00858d5d2aa724
 ---
 
 从API version 22开始，开发者可以参考下述开发指导，查询指定认证类型的认证冻结状态，以及剩余可认证次数或还需等待的认证冻结时间。
 
 ## 接口说明
 
-具体参数、返回值、错误码等描述，请参考对应的[userAuth.getAuthLockState](../harmonyos-references/js-apis-useriam-userauth.md#userauthgetauthlockstate22)。
+具体参数、返回值、错误码等描述，请参考对应的[userAuth.getAuthLockState()](../harmonyos-references/js-apis-useriam-userauth.md#userauthgetauthlockstate22)。
 
 | 接口名称 | 功能描述 |
 | --- | --- |
@@ -21,7 +21,7 @@ content_hash: sha256:13b206ec877c27982307bdfbdbb51df851d116b27e5225d513c0a0f0282
 ## 开发步骤
 
 1. [申请权限](prerequisites.md#申请权限)：ohos.permission.ACCESS\_BIOMETRIC。
-2. 指定认证类型（[UserAuthType](../harmonyos-references/js-apis-useriam-userauth.md#userauthtype8)），并调用[getAuthLockState](../harmonyos-references/js-apis-useriam-userauth.md#userauthgetauthlockstate22)接口查询指定认证类型的认证冻结状态。
+2. 指定认证类型（[UserAuthType](../harmonyos-references/js-apis-useriam-userauth.md#userauthtype8)），并调用[getAuthLockState()](../harmonyos-references/js-apis-useriam-userauth.md#userauthgetauthlockstate22)接口查询指定认证类型的认证冻结状态。
 
 以查询PIN认证类型的认证冻结状态为例：
 

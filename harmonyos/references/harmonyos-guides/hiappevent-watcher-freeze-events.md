@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 应用冻屏事件介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 应用冻屏事件 > 应用冻屏事件介绍
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:40+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:9bb3d48363c1fce8d53e4f6be8ee088e33dd5f80f9baa0c04eef06b03127da70
+scraped_at: 2026-12-19T07:28:01+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:677872c4de3c8873a7915ae597cb7185f442632bd34a5194144faba97db9376a
 ---
 
 ## 简介
@@ -45,12 +45,14 @@ content_hash: sha256:9bb3d48363c1fce8d53e4f6be8ee088e33dd5f80f9baa0c04eef06b0312
 
 **参数设置示例**
 
-导入头文件。
+编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，导入依赖模块。示例代码如下：
 
 ```typescript
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hiAppEvent, hilog } from '@kit.PerformanceAnalysisKit';
 ```
+
+编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，设置页面切换日志参数。示例代码如下：
 
 ```typescript
 let policy: hiAppEvent.EventPolicy = {
@@ -155,10 +157,10 @@ hiAppEvent.configEventPolicy(policy).then(() => {
 | sys\_free\_mem | number | 空闲内存大小，单位KB。对应[Appfreeze日志](appfreeze-guidelines.md#日志头部信息)中Device Memory(kB)字段的Free。 |
 | sys\_avail\_mem | number | 可用内存大小，单位KB。对应[Appfreeze日志](appfreeze-guidelines.md#日志头部信息)中Device Memory(kB)字段的Available。 |
 | sys\_total\_mem | number | 总内存大小，单位KB。对应[Appfreeze日志](appfreeze-guidelines.md#日志头部信息)中Device Memory(kB)字段的Total。 |
-| vm\_heap\_total\_size | number | 主虚拟机总堆内存大小，单位KB。  **说明**：从API version 22开始支持。 |
-| vm\_heap\_used\_size | number | 主虚拟机的生命周期过程中，持续统计存活对象的大小，单位KB。  **说明**：从API version 22开始支持。 |
+| vm\_heap\_total\_size | number | 主虚拟机总堆内存大小，单位为byte。  **说明**：从API version 22开始支持。 |
+| vm\_heap\_used\_size | number | 主虚拟机的生命周期过程中，持续统计存活对象的大小，单位为byte。  **说明**：从API version 22开始支持。 |
 
-## 应用冻屏规格自定义参数设置
+## 应用冻屏事件自定义参数设置
 
 ### 接口说明
 

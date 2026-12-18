@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-genera
 title: 指定密钥参数生成非对称密钥对(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 指定密钥参数生成非对称密钥对(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:21+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:62e1b433102544ac13e2c15d3df1d0d5ad845b50fb6ff08adbb3494988fe9c1c
+scraped_at: 2026-12-19T07:27:36+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:a662a1a2b6e97ac6b6089ac073f4dbf6a2540c1163b0f14fbd8062b4761e7df0
 ---
 
 从API版本20开始，支持使用密钥参数生成非对称密钥对。
@@ -72,11 +72,11 @@ size_t RsaConvertHex(uint8_t* dest, size_t count, const char* src)
 
 struct RsaParams {
     Crypto_DataBlob nData;
-    Crypto_DataBlob eData;
-    Crypto_DataBlob dData;
+    Crypto_DataBlob pkData;
+    Crypto_DataBlob skData;
     uint8_t n[1024];
-    uint8_t e[20];
-    uint8_t d[1024];
+    uint8_t pk[20];
+    uint8_t sk[1024];
 };
 
 static void PrepareRsaParams(RsaParams *params)
@@ -87,8 +87,8 @@ static void PrepareRsaParams(RsaParams *params)
     "26e8932b65c5bd8c92049c210932b7afa7ac59c0e886ae5c1edb00d8ce2c57633db26bd6639bff73cee82be9275c402b4cf2a4"
     "388da8cf8c64eefe1c5a0f5ab8057c39fa5c0589c3e253f0960332300f94bea44877b588e1edbde97cf2360727a09b775262d"
     "7ee552b3319b9266f05a25";
-    std::string eStr = "010001";
-    std::string dStr = "6a7df2ca63ead4dda191d614b6b385e0d9056a3d6d5cfe07db1daabee022db08212d97613d3328e0267c"
+    std::string pkStr = "010001";
+    std::string skStr = "6a7df2ca63ead4dda191d614b6b385e0d9056a3d6d5cfe07db1daabee022db08212d97613d3328e0267c"
     "9dd23d787abde2afcb306aeb7dfce69246cc73f5c87fdf06030179a2114b767db1f083ff841c025d7dc00cd82435b9a90f6953"
     "69e94df23d2ce458bc3b3283ad8bba2b8fa1ba62e2dce9accff3799aae7c840016f3ba8e0048c0b6cc4339af7161003a5beb864"
     "a0164b2c1c9237b64bc87556994351b27506c33d4bcdfce0f9c491a7d6b0628c7c852be4f0a9c3132b2ed3a2c8881e9aab07e2"
@@ -96,12 +96,12 @@ static void PrepareRsaParams(RsaParams *params)
     "4f7cfce0c498147a9b1";
     
     size_t nLen = RsaConvertHex(params->n, nStr.size() / SPLIT_SIZE, nStr.c_str());
-    size_t eLen = RsaConvertHex(params->e, eStr.size() / SPLIT_SIZE, eStr.c_str());
-    size_t dLen = RsaConvertHex(params->d, dStr.size() / SPLIT_SIZE, dStr.c_str());
+    size_t pkLen = RsaConvertHex(params->pk, pkStr.size() / SPLIT_SIZE, pkStr.c_str());
+    size_t skLen = RsaConvertHex(params->sk, skStr.size() / SPLIT_SIZE, skStr.c_str());
     
     params->nData = {.data = params->n, .len = nLen};
-    params->eData = {.data = params->e, .len = eLen};
-    params->dData = {.data = params->d, .len = dLen};
+    params->pkData = {.data = params->pk, .len = pkLen};
+    params->skData = {.data = params->sk, .len = skLen};
 }
 
 static OH_Crypto_ErrCode CreateRsaKeySpec(RsaParams *params, OH_CryptoAsymKeySpec **keySpec)
@@ -111,13 +111,13 @@ static OH_Crypto_ErrCode CreateRsaKeySpec(RsaParams *params, OH_CryptoAsymKeySpe
         return ret;
     }
     
-    ret = OH_CryptoAsymKeySpec_SetParam(*keySpec, CRYPTO_RSA_E_DATABLOB, &params->eData);
+    ret = OH_CryptoAsymKeySpec_SetParam(*keySpec, CRYPTO_RSA_E_DATABLOB, &params->pkData);
     if (ret != CRYPTO_SUCCESS) {
         OH_CryptoAsymKeySpec_Destroy(*keySpec);
         return ret;
     }
     
-    ret = OH_CryptoAsymKeySpec_SetParam(*keySpec, CRYPTO_RSA_D_DATABLOB, &params->dData);
+    ret = OH_CryptoAsymKeySpec_SetParam(*keySpec, CRYPTO_RSA_D_DATABLOB, &params->skData);
     if (ret != CRYPTO_SUCCESS) {
         OH_CryptoAsymKeySpec_Destroy(*keySpec);
         return ret;

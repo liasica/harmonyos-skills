@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 订阅应用终止事件（ArkTS）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 应用终止事件 > 订阅应用终止事件（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:02+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:bb3eb83331f9c1e5fff28f5c38d85a6bd51c0ec6da54e17c0718b97db8ada740
+scraped_at: 2026-12-19T07:28:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:ca3608ea3de23a74126c2b7ed57d44b614d4eddf9fd15e574ce266c27f0058d5
 ---
 
 ## 应用终止事件规格说明
@@ -124,7 +124,7 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
    ```typescript
    @State message: string = 'Start To Leak';
    ```
-8. 编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，在build下增加OnClick功能，并调用Leak接口的示例代码：
+8. 编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，在build下增加onClick功能，并调用Leak接口的示例代码：
 
    ```typescript
    Button(this.message)

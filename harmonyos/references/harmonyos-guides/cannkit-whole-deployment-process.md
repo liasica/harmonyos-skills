@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-whole
 title: 部署全流程
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 端侧部署 > 部署全流程
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:26+08:00
+scraped_at: 2026-12-19T07:28:56+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:d8d81fcf3cf2ce6f60d176bc7b25c752556c1caf6be2a9588b80ba930cb2d349
+content_hash: sha256:4120a599fb23b84f04860e21fd78edbe12fd34cb195d8378ce8f15a7c2c7e336
 ---
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/AECs4DDrShm35AShj-kHpA/zh-cn_image_0000002834386477.png?HW-CC-KV=V1&HW-CC-Date=20261215T145825Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1F9D6B005614293B5350B2B09F4645E18255A6A881491ABC1F475F97810950A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/SmUOouZdRp2oHvUX3DwxDQ/zh-cn_image_0000002810365254.png?HW-CC-KV=V1&HW-CC-Date=20261218T232856Z&HW-CC-Expire=31536000000&HW-CC-Sign=223C9C3DA3FD9D334F6805D6E7756BF37AF5418A74D6794F7AF205DFE24771F2)
 
 ## 离线模型转换
 

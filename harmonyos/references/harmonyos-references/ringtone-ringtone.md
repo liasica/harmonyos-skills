@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ringtone-
 title: ringtone（铃声服务）
 breadcrumb: API参考 > 媒体 > Ringtone Kit（铃声服务） > ArkTS API > ringtone（铃声服务）
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:03+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:ab98045a5804cd3a753e66aedb7203c3faeff61d1f2e12aa6673da39db711f58
+scraped_at: 2026-12-19T07:34:05+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:601e3421269c13c70b42ce1824ebb18b661ab87021b49ddb70675245bacc5d40
 ---
 
 ringtone提供铃声设置的功能。
@@ -123,13 +123,13 @@ getSupportedRingtoneTypes(mediaType: uniformTypeDescriptor.UniformDataType): Arr
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| mediaType | [uniformTypeDescriptor.UniformDataType](js-apis-data-uniformtypedescriptor.md#uniformdatatype) | 是 | 待查询的文件类型。 |
+| mediaType | [uniformTypeDescriptor.UniformDataType](js-apis-data-uniformtypedescriptor.md#uniformdatatype) | 是 | 待查询的文件类型，仅支持general.audio和general.video类型。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| Array<[RingtoneType](ringtone-ringtone.md#ringtonetype)> | 当前系统支持自定义的铃声类型。 |
+| Array<[RingtoneType](ringtone-ringtone.md#ringtonetype)> | 当前系统支持自定义的铃声类型，mediaType非有效类型时返回空列表。 |
 
 **示例：**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 内存释放后访问故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 地址越界故障模式说明 > 内存释放后访问故障模式说明
 category: best-practices
-scraped_at: 2026-12-16T17:15:26+08:00
+scraped_at: 2026-12-19T07:35:38+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:f493ad3481192a33a2cdec22c5d2945c214502fbd9777369882fa23e9c27a74b
+content_hash: sha256:607fd2093ff90a2d2128365b415aed2110186d9645b64887c89239bec075b69d
 ---
 
 堆内存释放后或栈变量生命周期结束后，原有指针将失效，若程序继续通过失效指针读写内存，将导致内存释放后访问。此类问题可能表现为读取错误数据，导致业务异常；也可能破坏其他有效内存，使应用后续在其他位置崩溃，问题通常难以定位。开启检测能力后，可在访问失效内存时检测异常，并记录异常访问、内存分配和释放等调用栈。
@@ -116,7 +116,7 @@ content_hash: sha256:f493ad3481192a33a2cdec22c5d2945c214502fbd9777369882fa23e9c2
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/0nK3BakESbG5KRRNWr_pjg/zh-cn_image_0000002835662831.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CA0E03B6E5E43BB0E3A110E2BF2364E0A0E475D14E5F1BF2120F0E4875D70EC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/poDACYe_SQeuyRadlIpURw/zh-cn_image_0000002810391158.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=E08007A65B2A8B9122ACDB10C37D66648E12B544FA78CF6809A8CDCA4889F518)
 
    1号位置对应分配栈，通过new int(42)申请堆内存；2号位置对应释放栈，通过delete ptr释放堆内存；3号位置对应报错栈，通过\*ptr读取堆内存。
 3. 还原内存对象生命周期，确认问题根因。
@@ -196,7 +196,7 @@ content_hash: sha256:f493ad3481192a33a2cdec22c5d2945c214502fbd9777369882fa23e9c2
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/ATaxx4KoTbm-6GfpWJBJgQ/zh-cn_image_0000002835942833.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4DD9EC96B976BBD945CF4ED11ADFB7BC4B012497285B0E6FC0AB4BF2741AC66)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/xVTYaIzFQFaxZbjQHgZV6g/zh-cn_image_0000002838671103.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=F938F57F0E1FA24BC4501B7AA312E5DB2537F377B6A89DD1C5C788C6DDD6B043)
 
    1号位置对应报错栈，通过ptr[0] = 42写入堆内存；2号位置对应分配栈，通过new char[50]申请堆内存；3号位置提交异步任务；4号位置对应释放栈，通过delete[] buffer释放堆内存。
 3. 还原内存对象生命周期，确认问题根因。
@@ -322,7 +322,7 @@ content_hash: sha256:f493ad3481192a33a2cdec22c5d2945c214502fbd9777369882fa23e9c2
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/q2NBInJvQBajscgdSGxWHw/zh-cn_image_0000002807502840.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3716E8326BDDDE1A37AB4400D9300B66C135F6C8D672619CCBDAFC6D581A622)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/mi2NocOXRjOr6kMnN3rYwA/zh-cn_image_0000002838551079.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7C86F790CD5F037A12BB517C1390BD282D71028B07B0CF7E95D179386D58073)
 
    1号位置对应分配栈，通过new int(42)申请堆内存；2号位置对应释放栈，通过delete ptr释放堆内存；3号位置对应报错栈，通过\*ptr读取堆内存。
 3. 还原内存对象生命周期，确认问题根因。
@@ -431,7 +431,7 @@ content_hash: sha256:f493ad3481192a33a2cdec22c5d2945c214502fbd9777369882fa23e9c2
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/HBVpoW1JSqauUpKJMUJiOw/zh-cn_image_0000002807782832.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EF46D95CF1B60E0B905CD9C96FE6E31657F50AB873C55A995E6EEDF99134C03)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/YfjYlbsEROyKvGSXJ0CEDw/zh-cn_image_0000002838551083.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D0688107EB23E85BB693BDFD97BCDA2A6459DC1FAFD52EE846B79C858A0B1BD)
 
    1号位置对应报错栈，通过ptr[0] = 42写入堆内存；2号位置对应分配栈，通过new char[50]申请堆内存；3号位置提交异步任务；4号位置对应释放栈，通过delete[] buffer释放堆内存。
 3. 还原内存对象生命周期，确认问题根因。
@@ -526,7 +526,7 @@ content_hash: sha256:f493ad3481192a33a2cdec22c5d2945c214502fbd9777369882fa23e9c2
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Z-LgLCPhQrSreubqcgIBpQ/zh-cn_image_0000002835662833.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=83750444A4208F3B3B1F27C4847D27FA40F3B29E245753403A947ABE145D7B26)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/5gIzPwI0RTeNtmZwWbqUfQ/zh-cn_image_0000002810391162.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=91FDCF5EAD1C294860C3EE24BDFD29C5CB00CFE4D1D3EA1669E6F129B375452F)
 
    1号位置对应分配栈，通过malloc(1024)申请1024字节堆内存；2号位置对应释放栈，通过free(ptr)释放该内存；3号位置对应报错栈，通过ptr[0] = 1再次访问已经释放的内存。
 3. 还原内存对象生命周期，确认问题根因。
@@ -583,7 +583,7 @@ content_hash: sha256:f493ad3481192a33a2cdec22c5d2945c214502fbd9777369882fa23e9c2
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/eDgXMhzHS-Cud_790PmqIA/zh-cn_image_0000002835942835.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=A43DACF816174B51DEB4E6677FC448C5DCA3AC5E9BF1860AE3E466FA68A82C38)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/2nlK2K1gQq-VfbxEhCjSEA/zh-cn_image_0000002810551168.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=70F29351F3D858CD1D0875328466D0CEE3B74D719C914BC18FE28BC1F1134A8F)
 
    1号位置通过new char[UAF\_ALLOC\_SIZE]申请50字节堆内存，2号位置提交异步任务，3号位置通过delete[]释放堆内存，4号位置对应报错栈，在异步回调中通过ctx->freed\_ptrs[i][0] = 42再次访问已经释放的内存。
 3. 分析报错栈、释放栈、分配栈，还原内存对象生命周期，确认问题根因。
@@ -698,7 +698,7 @@ content_hash: sha256:f493ad3481192a33a2cdec22c5d2945c214502fbd9777369882fa23e9c2
    本案例中，首先截取报错地址0x007f8600d250的后5位，得到栈内相对偏移0x0d250；随后在Previously allocated frames列表中自上而下比较各record中的高5位栈指针偏移，找到第一个大于目标偏移的记录。本案例匹配到0x0d3f0，对应record:0x0d3f005abe7301d0。解析该record对应的函数符号后，定位到TriggerStackUseAfterScope()，说明异常的栈对象在该函数中定义。
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/BJWimrhbSpi9RaG8wtW3mg/zh-cn_image_0000002807502842.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDC30E4DE5F90382DFF9C09C39CA9AED94F14A0A7305B85A437074D963E36A50)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/p9ad0rC4TaK11Prus5gSgQ/zh-cn_image_0000002810391166.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=31047C759C26A48012C6D5A7A5CA29E8020B19E17E0A1037239704732D38F4C1)
 
    1. 定义函数内局部指针ptr。
    2. 在代码块中，定义局部数组local。
@@ -767,7 +767,7 @@ content_hash: sha256:f493ad3481192a33a2cdec22c5d2945c214502fbd9777369882fa23e9c2
    解析结果定位到napi\_init.cpp:378，对应stackUseAfterScope()函数的开栈位置，说明异常的栈对象在该函数中定义。
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/oSXn3u98S66js0IYMak6ag/zh-cn_image_0000002807782834.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EB9BEC4C9B990CA74B2B7DE43D2F4936F66CB32D5A10B1878809E3419E0179D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/vz2ojm8hSwG-iHCG3t1Lig/zh-cn_image_0000002810551164.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=478F38DA32B12A13B8A522FDFE9313325E9CD1328A55A13C60AA3BEF0215BBF2)
 
    1. 定义全局指针gp。
    2. 在代码块中，定义局部数组x。
@@ -834,7 +834,7 @@ content_hash: sha256:f493ad3481192a33a2cdec22c5d2945c214502fbd9777369882fa23e9c2
    解析结果定位到napi\_init.cpp:378，对应stackUseAfterScope()函数的开栈位置，说明异常的栈对象在该函数中定义。
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/YS2RWJcpT3S4HRtMrtsw_w/zh-cn_image_0000002835662835.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=96CC7A393A743096180AC2B9467A22136C2590F5CCD9B3563EE889A393B24AD7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/Q1tKJem1QrKo02yPQZS39Q/zh-cn_image_0000002810551160.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=31D881162FB1B8BD6C50C77F432F77DF57C82D7A7E30BE8B5667B7C82E70641B)
 
    1. 定义指针heapP，并通过new int[100]申请堆内存。
    2. 在代码块中，定义局部数组x。
@@ -933,7 +933,7 @@ content_hash: sha256:f493ad3481192a33a2cdec22c5d2945c214502fbd9777369882fa23e9c2
    日志显示异常地址位于当前函数栈帧偏移32的位置，该位置对应局部数组local，其定义位置为XsanTest.cpp:157。由此可以确认本次异常访问的对象为local。
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/P7FcXly4SGCbnnWLSPrx5A/zh-cn_image_0000002835942837.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=D349177553A809234E2496CCAB9F85A3CDA9AEB518E473B131A9312719F80750)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/zfhnMguXSDSGSZBU823G0w/zh-cn_image_0000002838551081.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=654885A925D613DC9CC367AF42C4142D3D6D2EBB7C998CD58BC0D9B5EC4FB44F)
 
    1. 定义函数内局部指针对象ptr。
    2. 在代码块中定义局部数组local。
@@ -1031,7 +1031,7 @@ TriggerStackUseAfterScope()将代码块内局部数组local的地址保存到函
    说明：踩写的内存地址0x007fa9b7e350，该栈对象在LeafFuncOfTriggerStackUseAfterReturn()中定义。
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/oNSAnBF2T_qgE53hEtOHJA/zh-cn_image_0000002807502844.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D149570DB6A06EC0115BD71F542A2039B58F8736D9B6E329F4BF2BDF22A692B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/5P82JEJPQeOqObLIWPUUVQ/zh-cn_image_0000002810551172.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CB929A5345093E084207AA329FBED8E31ADF4140FB52DF847DDCC1CA4B0C9C5)
 
    1. TriggerStackUseAfterReturn()调用LeafFuncOfTriggerStackUseAfterReturn()。
    2. LeafFuncOfTriggerStackUseAfterReturn()在函数栈中定义局部变量local\_buffer。
@@ -1101,7 +1101,7 @@ TriggerStackUseAfterScope()将代码块内局部数组local的地址保存到函
    解析结果定位到FunctionThatEscapesLocalObject()的开栈位置，说明异常的栈对象在该函数中定义。
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/qYBXADMfTRevW-RqSptOmA/zh-cn_image_0000002807782836.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A17DF8061BE713F7CA55806A71083B18018F6568D41D851D7197DFDE765BB4F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/3ZuRJkLBTb6ByW3sYqA5FA/zh-cn_image_0000002838551077.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=4327FCDC90C993E3A3ED74F4A6257871DD1DC4E3BBA224E2946F3BE91DE43F5B)
 
    1. 在StackUseAfterReturn()中定义局部指针ptr，并通过new int申请堆内存，使ptr初始指向该堆对象。
    2. 调用FunctionThatEscapesLocalObject()并传入ptr的地址，在函数内定义局部数组local。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/form-glossary
 title: Form Kit术语
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > Form Kit术语
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:20+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:abcdd9fb7c1139e708eb2f3a582efd6c3d3c9721ba82aaf14adb3422ae82ac96
+scraped_at: 2026-12-19T07:27:31+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d9537e873a8b38e66b281c294b12d700faa3b50b5f8accdd59bed3c164d7fe20
 ---
 
 ## A
@@ -66,7 +66,7 @@ ArkTS卡片创建方式之一，卡片UI和应用代码在不同module内，最�
 
 ### Static Widget；静态卡片
 
-ArkTS卡片的一种类型，仅支持UI组件和布局能力，通过FormLink组件实现与应用间的交互。卡片渲染服务将卡片内容渲染完毕后，卡片使用方会使用最后一帧渲染的数据作为静态图片显示，并释放该卡片的所有运行资源以节省内存。适用于展示静态信息（UI相对固定）的场景，功能简单但可以有效控制内存开销。
+ArkTS卡片的一种类型，仅支持UI组件和布局能力，通过FormLink组件实现与应用间的交互。卡片渲染服务将卡片内容渲染完毕后，卡片使用方会使用最后一帧渲染的数据作为静态图片显示，卡片渲染服务会释放该卡片的所有运行资源以节省内存。适用于展示静态信息（UI相对固定）的场景，功能简单但可以有效控制内存开销。
 
 ## T
 
@@ -80,13 +80,13 @@ ArkTS卡片的一种类型，仅支持UI组件和布局能力，通过FormLink�
 
 显示卡片内容的宿主应用，用于与用户直接进行交互，完成卡片添加、删除、显示功能，并能控制卡片在宿主中具体展示的位置。当前仅系统应用可以作为卡片使用方，桌面应用是典型的卡片使用方。
 
-### Widget Provider；卡片提供方
-
-提供卡片显示内容的应用或元服务，是卡片功能的具体实现者。负责设计实现卡片UI、数据更新以及点击交互处理功能，实现FormExtensionAbility生命周期接口来管理卡片的创建、更新、删除等操作。
-
 ### Widget Manager；卡片管理服务
 
 操作系统内管理整机卡片信息的系统服务，作为卡片提供方和使用方的桥梁。向卡片使用方提供卡片信息查询、添加、删除等能力，同时向卡片提供方提供卡片被添加、被删除、刷新、点击事件等通知能力，还提供卡片对象的管理与使用以及卡片周期性刷新等能力。
+
+### Widget Provider；卡片提供方
+
+提供卡片显示内容的应用或元服务，是卡片功能的具体实现者。负责设计实现卡片UI、数据更新以及点击交互处理功能，实现FormExtensionAbility生命周期接口来管理卡片的创建、更新、删除等操作。
 
 ### Widget Rendering Service；卡片渲染服务
 

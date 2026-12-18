@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 订阅应用冻屏事件（C/C++）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 应用冻屏事件 > 订阅应用冻屏事件（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:02+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:1df045d507c0f96686d2b63c0ecb73316dd6241b01a65e4e18f7c763d39659a6
+scraped_at: 2026-12-19T07:28:01+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:4afc365536f94fbeab8a5af976179be47a35d6de17f3046837de558dadea2dbf
 ---
 
 ## 简介
@@ -38,7 +38,7 @@ content_hash: sha256:1df045d507c0f96686d2b63c0ecb73316dd6241b01a65e4e18f7c763d39
                jsoncpp:    //  放置jsoncpp关联三方库的文件夹
            - types:
                libentry:
-                   - index.d.ts
+                   - Index.d.ts
            - CMakeLists.txt
            - napi_init.cpp
            ets:
@@ -104,9 +104,9 @@ content_hash: sha256:1df045d507c0f96686d2b63c0ecb73316dd6241b01a65e4e18f7c763d39
          OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.memory=%{public}s", memory.c_str());
          OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.external_log=%{public}s", externalLog.c_str());
          OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.log_over_limit=%{public}d", logOverLimit);
-         OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.event_handler_3s.size=%{public}s",
+         OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.event_handler_size_3s=%{public}s",
              handleSize3s.c_str());
-         OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.event_handler_6s.size=%{public}s",
+         OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.event_handler_size_6s=%{public}s",
              handleSize6s.c_str());
          OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.external_callback_log=%{public}s",
              externalCallbackLog.c_str());
@@ -363,7 +363,7 @@ content_hash: sha256:1df045d507c0f96686d2b63c0ecb73316dd6241b01a65e4e18f7c763d39
        }, 5000);
      })
    ```
-9. 点击DevEco Studio界面中的运行按钮，运行应用工程，然后在应用界面中点击按钮“appFreeze”，触发一次应用冻屏事件。
+9. 点击DevEco Studio界面中的运行按钮，运行应用工程，然后在应用界面中点击按钮“AppFreeze”，触发一次应用冻屏事件。
 
 ### 验证观察者是否订阅到应用冻屏事件
 
@@ -385,8 +385,8 @@ content_hash: sha256:1df045d507c0f96686d2b63c0ecb73316dd6241b01a65e4e18f7c763d39
    HiAppEvent eventInfo.params.exception={"message":"App main thread is not response!","name":"THREAD_BLOCK_6S"}
    HiAppEvent eventInfo.params.hilog.size=6
    HiAppEvent eventInfo.params.event_handler.size=16
-   HiAppEvent eventInfo.params.event_handler_3s.size=15
-   HiAppEvent eventInfo.params.event_handler_6s.size=16
+   HiAppEvent eventInfo.params.event_handler_size_3s=15
+   HiAppEvent eventInfo.params.event_handler_size_6s=16
    HiAppEvent eventInfo.params.peer_binder.size=0
    HiAppEvent eventInfo.params.threads.size=28
    HiAppEvent eventInfo.params.memory={"pss":0,"rss":0,"sys_avail_mem":1326520,"sys_free_mem":940588,"sys_total_mem":1992340,"vm_heap_total_size":"9961472","vm_heap_used_size":"7596424","vss":0}

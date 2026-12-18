@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-user-de
 title: 属性修改器 (AttributeModifier)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用自定义能力 > Modifier机制 > 属性修改器 (AttributeModifier)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a5cf1a621a2e91c178aee043f24ae413e617726889fe049cf7bab798a4beef7e
+scraped_at: 2026-12-19T07:27:19+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:e0b6bce022dcd5e1763c260a699b79efd52f5fe43afb9d93ade22428bcc461d2
 ---
 
 ## 概述
@@ -35,6 +35,8 @@ content_hash: sha256:a5cf1a621a2e91c178aee043f24ae413e617726889fe049cf7bab798a4b
 
 ## 接口定义
 
+从API版本26.0.0开始，新增[applyHoveredAttribute](../harmonyos-references/ts-universal-attributes-attribute-modifier.md#applyhoveredattribute)接口。
+
 ```typescript
 declare interface AttributeModifier<T> {
 
@@ -48,10 +50,12 @@ declare interface AttributeModifier<T> {
 
   applySelectedAttribute?(instance: T): void;
 
+  applyHoveredAttribute?(instance: T): void;
+
 }
 ```
 
-AttributeModifier是一个接口，开发者需要实现其中的applyXxxAttribute方法来实现对应场景的属性设置。Xxx表示多态的场景，支持默认态（Normal）、按压态（Pressed）、焦点态（Focused）、禁用态（Disabled）、选择态（Selected）。T是组件的属性类型，开发者可以在回调中获取到属性对象，通过该对象设置属性。
+AttributeModifier是一个接口，开发者需要实现其中的applyXxxAttribute方法来实现对应场景的属性设置。Xxx表示多态的场景，支持默认态（Normal）、按压态（Pressed）、焦点态（Focused）、禁用态（Disabled）、选择态（Selected）、悬浮态（Hovered）。T是组件的属性类型，开发者可以在回调中获取到属性对象，通过该对象设置属性。
 
 ```typescript
 declare class CommonMethod<T> {
@@ -129,7 +133,7 @@ struct Button1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/Q4PdR7o1TzeFpztE1k0AJQ/zh-cn_image_0000002834385009.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=330EBD0AFC7F02E03483BFE32C6E716386FFFF16F1FF9DDABB139639648E53A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/yPjAfrCcS2KBwx_7Lfst5A/zh-cn_image_0000002838483723.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232718Z&HW-CC-Expire=31536000000&HW-CC-Sign=56D77BA903DDB6688470C4D4F390112CB1B92928FDB13F280B5041B57CF8D13D)
 
 ```typescript
 export class MyButtonModifier implements AttributeModifier<ButtonAttribute> {
@@ -183,7 +187,7 @@ struct Button2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/kBzk4qxCSia_DCIP4in-GA/zh-cn_image_0000002805985316.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=F21C901B6CDAB0DA006028ED209F5EF0C9069BA6738F93B5871FC2E18E8FC7B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/TerKVLNFSpma2HwoBd8rdw/zh-cn_image_0000002810363796.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232718Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E77A3D38C135543F070A152E093BF299BB35F71EA805CF52AFA3E459779532A)
 
 当一个组件上多次使用applyNormalAttribute设置不同的Modifier实例时，每次状态变量刷新均会按顺序执行这些实例的方法属性设置，遵循属性覆盖原则，即后设置的属性生效。
 
@@ -254,7 +258,7 @@ struct Button3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/USKVyqfJT4WZ6VPFOjZK_A/zh-cn_image_0000002834465003.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=55D6589D9C1B43D0398E5B66DACE99F390BC657A78025F1401D0E0A9AE479C00)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/37Bkf4vpR2ynTIaLjsJf3g/zh-cn_image_0000002838523693.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232718Z&HW-CC-Expire=31536000000&HW-CC-Sign=2215FFDD52D8020DFEFF7931BA24AD1D1CDE46E8AA12C945016A1ADF02B0F328)
 
 ## 设置多态样式、事件
 
@@ -300,7 +304,7 @@ struct Button4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/2Xrh4pQeSlaywklsvohtKA/zh-cn_image_0000002806145254.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE0B0B46D06767F65C760F352A10074CF1372293566EFC18B4B76E14D1F94D39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/mDHMg4MQTCiiLyKKKBcbOQ/zh-cn_image_0000002810523792.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232718Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F320474F2206EB7B6155225DBF0F50908A72E4A642D20FAA00B21405F54173E)
 
 ## 属性或事件对attributeModifier的支持情况
 

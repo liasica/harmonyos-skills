@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/device-attest
 title: 创建密钥确立可信凭证
 breadcrumb: 指南 > 系统 > 安全 > Universal Keystore Kit（密钥管理服务） > 本地密钥管理 > 应用真实性证明 > 创建密钥确立可信凭证
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:28+08:00
+scraped_at: 2026-12-19T07:27:45+08:00
 doc_updated_at: 2026-09-20
-content_hash: sha256:354c5d42d3fb516de5fb729ebe867d8a8178963b2b7e85a155303b127e2cf3c9
+content_hash: sha256:9104fc232e7c9d346f4c38a15cdb71687fdc43678decf8b2a2df3512a1931042
 ---
 
 ## 概述
@@ -16,7 +16,7 @@ content_hash: sha256:354c5d42d3fb516de5fb729ebe867d8a8178963b2b7e85a155303b127e2
 
 **图1** 创建密钥确立可信凭证流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/nZJydBZ0Ql-ebtsxNmNgqA/zh-cn_image_0000002834385481.png?HW-CC-KV=V1&HW-CC-Date=20261215T145727Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A708C0DC0015383462F51EDF89EDDD605F016AD9EE103968CDFBCB8E28EE9A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/xrULfb3wSZe9kT-Qzp_PSQ/zh-cn_image_0000002810364268.png?HW-CC-KV=V1&HW-CC-Date=20261218T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=F72E13ED4B37F19430520DCA0DAD15CCA2FF736A86B025C880E43F8A490DD53F)
 
 ### 创建密钥确立可信凭证流程
 

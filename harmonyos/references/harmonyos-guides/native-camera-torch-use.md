@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-camera
 title: 手电筒使用(C++)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(C/C++) > 手电筒使用(C++)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:02+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:ac25f94a89d2860be41d654bf195b2ca32f057c55e48307c5697866dcab33189
+scraped_at: 2026-12-19T07:28:14+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:9f4ebd85e9ef22a3ea6b0eeb09bf87bd8778bdfc8f1476c0e051e46a82f3b967
 ---
 
 通过操作设备启用手电筒功能，可使设备的手电筒保持常亮状态。
@@ -113,9 +113,9 @@ Camera_ErrorCode NDKCamera::RegisterTorchStatusCallback(void)
     OH_LOG_INFO(LOG_APP, "NDKCamera::RegisterTorchStatusCallback start!");
     Camera_ErrorCode ret = OH_CameraManager_RegisterTorchStatusCallback(cameraManager_, TorchStatusCallback);
     if (ret != CAMERA_OK) {
-        OH_LOG_INFO(LOG_APP, "NDKCamera::RegisterTorchStatusCallback failed.");
+        OH_LOG_ERROR(LOG_APP, "NDKCamera::RegisterTorchStatusCallback failed, ret code: %{public}d!", ret);
     }
-    OH_LOG_INFO(LOG_APP, "NDKCamera::RegisterTorchStatusCallback return with ret code: %{public}d!", ret_);
+    OH_LOG_INFO(LOG_APP, "NDKCamera::RegisterTorchStatusCallback return with ret code: %{public}d!", ret);
     return ret;
 }
 ```

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/itc-with-emit
 title: 使用Emitter进行线程间通信
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 进程线程通信 > 使用Emitter进行线程间通信
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:33+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:1b5db28a9d84e7cf85fb0e4deb14d2ca0213ba65f48399ba26fadfb8db4a5b36
+scraped_at: 2026-12-19T07:27:52+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:73679c9ff32d6f0d64bef2504479ca28bdc27e48f4a289c6de5489c7d8ef328f
 ---
 
 Emitter是一种作用在进程内的事件处理机制，为应用程序提供订阅事件、发布事件、取消事件订阅的能力。
@@ -18,7 +18,7 @@ Emitter用于同一进程内相同线程或不同线程间的事件处理，事�
 
 Emitter通过维护一个内部事件队列，来进行任务分发。应用需要先订阅某个事件并设置好该事件的回调方法，当应用程序发布事件后，就会往队列里面插入一个事件。任务队列会串行执行队列里面的任务，执行任务时会调用该任务订阅者的回调方法进行事件处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/UXQaVmj3SBSDLJ81Tocomw/zh-cn_image_0000002806145778.png?HW-CC-KV=V1&HW-CC-Date=20261215T145733Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CA77B803B0957AE4E7469F13F3747F5D3913EAE540E3DE094C25DAA9035F90F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/Ys7subBXTzKEBxu4WRg1Dg/zh-cn_image_0000002838484249.png?HW-CC-KV=V1&HW-CC-Date=20261218T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8F3171792BF981221B0D033C94509017D8CBBE63A1A848932BDB08E7738E96B)
 
 ## 接口说明
 
@@ -51,10 +51,11 @@ Emitter通过维护一个内部事件队列，来进行任务分发。应用需�
    };
    // 定义一个事件的回调处理函数，当收到对应的事件后执行回调函数
    let callback: Callback<emitter.EventData> = (eventData: emitter.EventData) => {
-     this.messageOn = eventData.data!.content
+     if (eventData.data) {
+       this.messageOn = eventData.data.content
+     }
      console.info(`eventData: ${JSON.stringify(eventData)}`);
    }
-   // ···
    // 收到eventId为1的事件后执行回调函数
    emitter.on(event, callback);
    ```

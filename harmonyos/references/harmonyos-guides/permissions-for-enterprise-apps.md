@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/permissions-f
 title: 企业类应用可用权限
 breadcrumb: 指南 > 系统 > 安全 > 程序访问控制 > 应用权限管控 > 应用权限列表 > 企业类应用可用权限
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:49+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:baa0b9ddcfc8ebbc804b72c91644e50eca229f3415b93c5cb0e056416acf1561
+scraped_at: 2026-12-19T07:27:35+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:54b55ae6c5e8c4e00e3709e199e216a14736d3a3034c4efc8f5f0b7b7eb10283
 ---
 
 以下权限面向企业类应用开放。
@@ -28,8 +28,8 @@ content_hash: sha256:baa0b9ddcfc8ebbc804b72c91644e50eca229f3415b93c5cb0e056416ac
 * 企业应用安装方式：
 
   1. 通过上架企业私有应用商店（企业MDM应用）在企业内部进行统一分发安装。
-  2. 在搭载鸿蒙电脑专业版、企业版的PC/2in1设备上，[开启离线应用安装开关](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-hemchangyongdingzhiosnext-0000002524002086#section104506073517)后本地直接安装。
-  3. 设备注册纳管到华为HEM平台，在首次开机时通过[HEM平台批量部署](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-hemchangyongdingzhiosnext-0000002524002086#section104506073517)。
+  2. 在搭载鸿蒙电脑专业版、企业版的PC/2in1设备上，[开启离线应用安装开关](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-hemchangyongdingzhiosnext-0000002524002086#section151381643102911)后本地直接安装。
+  3. 设备注册纳管到华为HEM平台，在首次开机时通过[HEM平台批量部署](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-hemchangyongdingzhiosnext-0000002524002086#section151381643102911)。
   4. 企业应用无法上架华为应用市场进行公开或非公开发布。
 
 **注意** 

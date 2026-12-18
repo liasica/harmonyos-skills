@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-atom
 title: AtomicServiceSearch
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > AtomicService > AtomicServiceSearch
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:14+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:309311366da82657f50e25cd09ee2e4214bf3a609c8892505bf03a17d8c327d5
+scraped_at: 2026-12-19T07:30:59+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:723d0e6f7ae5c03c6072cf016045b720580b602bc39e52b9fc0e8292a655ee8a
 ---
 
 AtomicServiceSearch为开发者提供满足定制化需求的功能，内容包括默认显示的搜索区、可自定义的选择区和功能区（最多两个）。
@@ -95,7 +95,7 @@ AtomicServiceSearch中“搜索区”的可选属性。
 | searchKey | [ResourceStr](ts-types.md#resourcestr) | 否 | 是 | 用作标识内部search组件的唯一键值，便于外部通过该键值引用或查找对应的Search组件。默认值：undefined。 |
 | componentBackgroundColor | [ResourceColor](ts-types.md#resourcecolor) | 否 | 是 | 设置组件的背景色。默认值：$r('sys.color.ohos\_id\_color\_text\_field\_sub\_bg')。 |
 | pressedBackgroundColor | [ResourceColor](ts-types.md#resourcecolor) | 否 | 是 | 设置组件按压态的背景色。默认值：$r('sys.color.ohos\_id\_color\_click\_effect')。 |
-| searchButton | [SearchButtonParams](ohos-atomicservice-atomicservicesearch.md#searchbuttonparams) | 否 | 是 | 设置搜索框末尾搜索按钮。点击搜索按钮，触发onSubmit回调。默认值为undefined  -searchButtonValue: 搜索框末尾搜索按钮文本内容。  -options: 配置搜索框文本样式。默认值：{fontSize: '16fp', fontColor: '#ff3f97e9'}。 |
+| searchButton | [SearchButtonParams](ohos-atomicservice-atomicservicesearch.md#searchbuttonparams) | 否 | 是 | 设置搜索框末尾搜索按钮。点击搜索按钮，触发onSubmit()回调。默认值为undefined  -searchButtonValue: 搜索框末尾搜索按钮文本内容。  -options: 配置搜索框文本样式。默认值：{fontSize: '16fp', fontColor: '#ff3f97e9'}。 |
 | placeholderColor | [ResourceColor](ts-types.md#resourcecolor) | 否 | 是 | placeholder文本颜色。默认值：$r('sys.color.ohos\_id\_color\_text\_secondary')。 |
 | placeholderFont | [Font](ts-types.md#font) | 否 | 是 | 设置placeholder文本样式，包括字体大小、字体粗细、字体族、字体风格。目前仅支持默认字体族。默认值：{size: $r('sys.float.ohos\_id\_text\_size\_body1')}。 |
 | textFont | [Font](ts-types.md#font) | 否 | 是 | 设置搜索框内输入文本样式，包括字体大小、字体粗细、字体族、字体风格。目前仅支持默认字体族。默认值：{size: $r('sys.float.ohos\_id\_text\_size\_body1')}。 |
@@ -119,7 +119,7 @@ AtomicServiceSearch中“搜索区”的可选属性。
 | minFontSize | number | string | [Resource](ts-types.md#resource) | 否 | 是 | 设置文本最小显示字号。需要配合maxFontSize以及布局大小限制使用，单独设置不生效。默认值为undefined。取值为number类型时，单位：fp。 |
 | maxFontSize | number | string | [Resource](ts-types.md#resource) | 否 | 是 | 设置文本最大显示字号。需要配合minFontSize以及布局大小限制使用，单独设置不生效。默认值为undefined。取值为number类型时，单位：fp。 |
 | editMenuOptions | [EditMenuOptions](ts-text-common.md#editmenuoptions) | 否 | 是 | 设置自定义菜单扩展项，允许用户设置扩展项的文本内容、图标、回调方法。默认值为undefined。 |
-| enablePreviewText | boolean | 否 | 是 | 是否开启输入预上屏。true表示开启输入预上屏。false表示不开启输入预上屏。默认值：true。  需要配合开启输入法的预上屏功能。预上屏内容定义为文字暂存态，目前不支持文字拦截功能，因此该值为true时不触发onWillInsert、onDidInsert回调。 |
+| enablePreviewText | boolean | 否 | 是 | 是否开启输入预上屏。true表示开启输入预上屏。false表示不开启输入预上屏。默认值：true。  需要配合开启输入法的预上屏功能。预上屏内容定义为文字暂存态，目前不支持文字拦截功能，因此该值为true时不触发onWillInsert()、onDidInsert()回调。 |
 | enableHapticFeedback | boolean | 否 | 是 | 是否开启触控反馈。true表示开启触控反馈。false表示不开启触控反馈。默认值：true。 |
 | onSubmit | Callback<string> | [SearchSubmitCallback](ts-basic-components-search.md#searchsubmitcallback14) | 否 | 是 | 点击搜索图标、搜索按钮或者按下软键盘搜索按钮时触发该回调。string为当前搜索框中输入的文本内容。默认值为undefined。 |
 | onChange | [EditableTextOnChangeCallback](ts-text-common.md#editabletextonchangecallback12) | 否 | 是 | 输入内容发生变化时，触发该回调。默认值为undefined。 |
@@ -130,9 +130,9 @@ AtomicServiceSearch中“搜索区”的可选属性。
 | onContentScroll | [OnContentScrollCallback](ohos-atomicservice-atomicservicesearch.md#oncontentscrollcallback) | 否 | 是 | 文本内容滚动时，触发该回调。默认值为undefined。 |
 | onEditChange | Callback<boolean> | 否 | 是 | 输入状态变化时，触发该回调。有光标时为编辑态，无光标时为非编辑态。isEditing为true表示正在输入。默认值为undefined。 |
 | onWillInsert | Callback<[InsertValue](ts-text-common.md#insertvalue12对象说明), boolean> | 否 | 是 | 在将要输入时，触发该回调。true表示将输入内容正常插入结果字符串，false表示不插入。默认值为undefined。当enablePreviewText为true时，不触发本回调。 |
-| onDidInsert | Callback<[InsertValue](ts-text-common.md#insertvalue12对象说明)> | 否 | 是 | 在输入完成时触发该回调，在onWillInsert之后触发。当onWillInsert返回false拦截插入操作时，该回调不触发。默认值为undefined。当enablePreviewText为true时，不触发本回调。 |
+| onDidInsert | Callback<[InsertValue](ts-text-common.md#insertvalue12对象说明)> | 否 | 是 | 在输入完成时触发该回调，在onWillInsert()之后触发。当onWillInsert()返回false拦截插入操作时，该回调不触发。默认值为undefined。当enablePreviewText为true时，不触发本回调。 |
 | onWillDelete | Callback<[DeleteValue](ts-text-common.md#deletevalue12对象说明), boolean> | 否 | 是 | 在将要删除时，触发该回调。true表示正常删除，false表示不删除。默认值为undefined。 |
-| onDidDelete | Callback<[DeleteValue](ts-text-common.md#deletevalue12对象说明)> | 否 | 是 | 在删除完成时触发该回调，在onWillDelete之后触发。当onWillDelete返回false拦截删除操作时，该回调不触发。默认值为undefined。 |
+| onDidDelete | Callback<[DeleteValue](ts-text-common.md#deletevalue12对象说明)> | 否 | 是 | 在删除完成时触发该回调，在onWillDelete()之后触发。当onWillDelete()返回false拦截删除操作时，该回调不触发。默认值为undefined。 |
 
 ## OperationParams
 
@@ -306,7 +306,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/_WTjHJlmQe6Tjtbxdv-7Dg/zh-cn_image_0000002834467421.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8C2E63D3D0863D994A94F889447CA75ECD17BB2D13109B7FD418758CE9F2E08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/3Q6eKgO-R6ygIN5x2rHujw/zh-cn_image_0000002810526190.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233059Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5CD6AC6D9037733C85FE0AB906BCB5DACE094A9D5E276C25D431AB4B30510EA)
 
 ### 示例2（AtomicServiceSearch添加功能位）
 
@@ -353,7 +353,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/7Wai9LnXT0WNn09NIGqwMw/zh-cn_image_0000002806147666.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=705D075CBBE32E3DC7760CCDF94F150DC24C92B6BF7CBF86782463569F8B624B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/YQPF2W-aTHO2PDyDthmiPg/zh-cn_image_0000002838486123.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233059Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AE44F43C41E63439946D45781DF177FB45E6298FD6BF728903F9010FB7EE64F)
 
 ### 示例3（AtomicServiceSearch添加选择区及功能位）
 
@@ -419,15 +419,15 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/WLGdO66DQ4-CTKmHiHb30g/zh-cn_image_0000002834387423.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBE30B84C22404416E6DB6D862783C7CDF67EB3146ED4EF7342184021A7AEDC6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/Lu0t-YGcTkmqJVTxHVviRw/zh-cn_image_0000002810366196.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233059Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C6AEDCBAD958B19DEDF5250818D2382DCF75E0682B58A93051D9E9E694FC4C4)
 
 ### 示例4（search回调事件）
 
-该示例通过onWillInsert、onDidInsert、onWillDelete、onDidDelete接口实现了插入和删除的功能。
+该示例通过onWillInsert()、onDidInsert()、onWillDelete()、onDidDelete()接口实现了插入和删除的功能。
 
-通过onSubmit接口实现了搜索区内容提交的功能。
+通过onSubmit()接口实现了搜索区内容提交的功能。
 
-通过onChange接口实现了监听搜索区内容变化的功能。
+通过onChange()接口实现了监听搜索区内容变化的功能。
 
 ```ts
 import { AtomicServiceSearch } from '@kit.ArkUI';
@@ -550,7 +550,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/DxHSrmWcRsipLcSi99I_CA/zh-cn_image_0000002805987734.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=616D99E905EB5257499F50975133FA922E6BAB5FFBD3F2148DCC507D9402CCC0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/O5Zpb7QPTjGmHthqzEHrYQ/zh-cn_image_0000002838526095.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233059Z&HW-CC-Expire=31536000000&HW-CC-Sign=168510379423BEAA3AA731CB64DCCE477F89CE908E58B722E948AD2536923D9A)
 
 ### 示例5（AtomicServiceSearch修改样式）
 
@@ -671,7 +671,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/sS9D6AJ_QruGuL8Zq241VQ/zh-cn_image_0000002834467423.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB31B08AB7BD95DD3E7C54C7D4F5232B59E4ABF9F9E791AE9E66C5A7A0CBC32A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/BlsRwLL8RuG6TD02Lj6j2g/zh-cn_image_0000002810526192.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233059Z&HW-CC-Expire=31536000000&HW-CC-Sign=75B20CFA5AC1FFB9BC0165ED9C3A7898D236DBFDE6715615733935B68700A2BC)
 
 ### 示例6（通过controller实现光标位置的设置）
 
@@ -719,7 +719,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/oi_7C9qfR2Gw5NP1GeFa8A/zh-cn_image_0000002806147668.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BC1D8F3D1AF8D21EE71ACDFE4B02E338972FE4E799C96C7DB512E776AEDB02B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/oW78UI2aSz2nes7gVTO06A/zh-cn_image_0000002838486125.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233059Z&HW-CC-Expire=31536000000&HW-CC-Sign=75252D44BE1CCBE3201C0B6799878A2FC619F2DFF4089EE2A373983BBBD39B38)
 
 ### 示例7（设置输入法回车键类型）
 
@@ -758,7 +758,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/QMoSgxpxR2S6cbyIuG9ILw/zh-cn_image_0000002834387425.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F60AE167F9E13948F651FF0E7E9431B389DDE533A068F5C5A3B3AF28E4D4554)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/HVA2acn4SU2Gc78GwGYyrg/zh-cn_image_0000002810366198.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233059Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAC84F8E7487B17C6B9240F28667AD52E6A3F62DC0BA5F037E194E266A104F48)
 
 ### 示例8（设置文字特性效果）
 
@@ -810,7 +810,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/ilgBMKMvSNOw2jxH1yAPww/zh-cn_image_0000002805987736.png?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDC9827CA19056E0C3B73191A866BDE54A70E095083AB1BC9A9E996D9BAB4900)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/X3kUznm8SemzpPuxzEydyw/zh-cn_image_0000002838526097.png?HW-CC-KV=V1&HW-CC-Date=20261218T233059Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7F1882F3C15F4853B8AFC8702A2E252A79D979E3817B8B05C2E2B03EBD5E804)
 
 ### 示例9（设置文本自适应）
 
@@ -846,7 +846,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/8XuMvxY6Sb2qz1EH1CYUjg/zh-cn_image_0000002834467425.png?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0AC309B23EA4770E83157980D4F10661D12ADDB7B217C73B0DCB9710C274165)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/pEa1BD0dQdOwgQDCk_z8yg/zh-cn_image_0000002810526194.png?HW-CC-KV=V1&HW-CC-Date=20261218T233059Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD467BC97755665AE90D0CE0CE69A5037AF1D03B683B59DA5DC6163170535D97)
 
 ### 示例10（文本扩展自定义菜单）
 
@@ -915,7 +915,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/7JCXkamMRyeRwLP3SS1sLg/zh-cn_image_0000002806147670.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=7158B7CCD2E0CB58CA8065AA9B3C7AA428C45B8F2839485E702F73B1458EBBC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/N95_s7pIQj6mwSbVvcM2WQ/zh-cn_image_0000002838486127.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233059Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0CB3CB0B02C7205CB3E3B265785EAA36EFC6E46D1720A10CAACB0EE5CCB6588)
 
 ### 示例11（设置文本水平对齐/光标样式/选中背景色）
 
@@ -952,7 +952,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/Vb5Q9svEQEaq6SfQfK7XjQ/zh-cn_image_0000002834387427.png?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=68CDCB38FC73F1934E49EEF3AC8AFFA4A32DE62BD9EA343E9412621EF8D0D8B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/81_T-lkmSBmQazfaaEtX8Q/zh-cn_image_0000002810366200.png?HW-CC-KV=V1&HW-CC-Date=20261218T233059Z&HW-CC-Expire=31536000000&HW-CC-Sign=915AD909576BD1F8911F6957175165E8E1A79E5887B3FB60EEC96AA756F58799)
 
 ### 示例12（对输入的文本进行过滤）
 
@@ -991,4 +991,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Sy0GSuz-Sly52Xxq3Mtgdg/zh-cn_image_0000002805987738.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D124DBCE9C5E3278EE7CA7FAC60032BCA023073643080C5DB617DB2C595EB5F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/xUOTndf0S-K7q86_72nENQ/zh-cn_image_0000002838526099.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233059Z&HW-CC-Expire=31536000000&HW-CC-Sign=066AD9705577C7CD8D61EE3AA739F2945798FEFE0FB8338E41B76832D0E78228)

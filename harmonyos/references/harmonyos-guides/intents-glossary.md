@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-gloss
 title: Intents Kit术语
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > Intents Kit术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T15:00:15+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:f002e427e99ede49c111550421b917eff3caf7094db8ba8a3659abf005340426
+scraped_at: 2026-12-19T07:29:01+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:50657817f4a4c73b137432792d74bd997d36b91d5dcf65bf35f70aceb65b57d6
 ---
 
 ## C
@@ -42,13 +42,13 @@ HarmonyOS在设备侧向开发者的应用/元服务发起的意图执行请求�
 
 事件发生变动且满足推荐规则时，会在小艺建议入口向指定用户推荐该事件的提醒卡片。
 
-### Execution Mode；执行模式
-
-意图的运行方式，包括前台执行（拉起应用界面）和后台执行（在应用进程内后台处理）两种模式。开发者需在意图配置文件中通过该字段声明。
-
 ### Event Revoking；事件撤销
 
 删除数据超过时效期的事件，不再推送给用户。
+
+### Execution Mode；执行模式
+
+意图的运行方式，包括前台执行（拉起应用界面）和后台执行（在应用进程内后台处理）两种模式。开发者需在意图配置文件中通过该字段声明。
 
 ## H
 

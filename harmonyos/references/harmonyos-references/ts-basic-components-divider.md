@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Divider
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 空白与分隔 > Divider
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:11+08:00
+scraped_at: 2026-12-19T07:30:56+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:c0c4b69e7cd7d18ed261fd06d96776fa78fffe9f55eab63a0014fb2b4f488ace
+content_hash: sha256:9c993a4d4ca9730a4cc040c5ea4124635de579a68ee5b67b8fba04641be4fb67
 ---
 
 提供分割线组件，分割不同内容块/内容元素。
@@ -195,7 +195,7 @@ struct DividerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/fL4eT1dbS3yVNIhANcc_PQ/zh-cn_image_0000002834387281.png?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE7CE432ED8B841BF741E7343F85450A0ADA813850E38D74D72495C869C0D6E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/x-2UIRV2SUSzKRQvndHtHg/zh-cn_image_0000002810366054.png?HW-CC-KV=V1&HW-CC-Date=20261218T233056Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CD2663A2E30BCFB4AB8F003F2D4FE6704A1A6AA0683D02FC04EB861A22009D4)
 
 ### 示例2（定义Divider的lineCap样式）
 
@@ -234,4 +234,4 @@ struct DividerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Wffnwq10RAqq7WLjG5uGqQ/zh-cn_image_0000002805987592.png?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=1232A6C39CF5E60F97E02E031A394B4A82B89A3AFB50783549C2A2B6478133E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/wIAIEkFJRFeA6-FQhLrp1Q/zh-cn_image_0000002838525953.png?HW-CC-KV=V1&HW-CC-Date=20261218T233056Z&HW-CC-Expire=31536000000&HW-CC-Sign=87E6A3E80400ACB0E7A49C4B8D7237556473A5F7638CACF7315F6186DEA5D434)

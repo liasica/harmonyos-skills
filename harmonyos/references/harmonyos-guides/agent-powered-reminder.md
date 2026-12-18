@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agent-powered
 title: 代理提醒(ArkTS)
 breadcrumb: 指南 > 应用框架 > Background Tasks Kit（后台任务开发服务） > 代理提醒(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:13+08:00
+scraped_at: 2026-12-19T07:27:27+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:9ee910f11b2eef7b1e84e7bf2e3f19c0a37ea4ec14c5d008d899061bd031c9ad
+content_hash: sha256:fa783c6f44860d46a5b186ae9d9439d38643304d09dc9f82270ce58ec0c0a7a8
 ---
 
 ## 功能介绍
@@ -80,23 +80,23 @@ content_hash: sha256:9ee910f11b2eef7b1e84e7bf2e3f19c0a37ea4ec14c5d008d899061bd03
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，选择“应用管理”页签。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/61a-CTRoS7ysVRl4sIeLrA/zh-cn_image_0000002806145508.png?HW-CC-KV=V1&HW-CC-Date=20261215T145713Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ECDF47607D3DF54EFA67FB9E66C025C37FB54CAD378AB244A2298BF1023970E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/_dFxWnqUT52dfuhcdefC6Q/zh-cn_image_0000002838483979.png?HW-CC-KV=V1&HW-CC-Date=20261218T232727Z&HW-CC-Expire=31536000000&HW-CC-Sign=8440C1DE8424363D4CDB7D06E39ABD664E3E4EBAA3179367B36F0E1476E45793)
 2. 在左侧项目列表中找到您的项目，在项目下的应用列表中选择需要申请代理提醒的应用。如果无对应应用，请先[创建HarmonyOS应用](../app/agc-help-create-app-0000002247955506.md)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/A2AtaX6qQcmo7ui4X2xoew/zh-cn_image_0000002834385265.png?HW-CC-KV=V1&HW-CC-Date=20261215T145713Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BEE3346DDE8D8C8A6EFE3E9E2A18AA3728AAD4C1B3704EFD22CF1BA6B604DC0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/eFGUP4DZSgCw4yqcixuoRA/zh-cn_image_0000002810364052.png?HW-CC-KV=V1&HW-CC-Date=20261218T232727Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1A0BD7F03668969031F198AD0F2EB86E573F6F8D5D6AEEB1A730CFA54B574C3)
 3. 在“基础信息”->“开放能力管理”->“开放能力申请”页面，点击“代理提醒”卡片对应的“申请”按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/-lZqhQkRQm-ygiafU5THWg/zh-cn_image_0000002805985576.png?HW-CC-KV=V1&HW-CC-Date=20261215T145713Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5B8A3419119C1608E33B1C525AD4045177CD0AF287F92539A23CB61A1ED3ECA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/PhFSpAx7R_G3garYqGzdcA/zh-cn_image_0000002838523949.png?HW-CC-KV=V1&HW-CC-Date=20261218T232727Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC2853B1C69C7B17D574FE51D606D132B83B03AFE2D77CFE35B5BBA2D33C2E5F)
 4. 在“能力申请”窗口选择使用场景，填写场景描述信息，上传代理提醒功能场景截图，然后点击“提交”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/QJgoWpTYTU6k6qIMeGKC_A/zh-cn_image_0000002834465259.png?HW-CC-KV=V1&HW-CC-Date=20261215T145713Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4A2B79F8DAEBACB1F3C19C7850908EBE7EA0B0D578B154761C15BC21156C7A3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/LjpWAQsKSNGOWGyaFhaTlg/zh-cn_image_0000002810524048.png?HW-CC-KV=V1&HW-CC-Date=20261218T232727Z&HW-CC-Expire=31536000000&HW-CC-Sign=222EA3356D22A4C0E3187F0A27DB22C34FB2FA6F05B2BAE20429ED1910F9054D)
 5. 返回“开放能力管理”页面，申请状态由“未申请”变为“审核中”，3个工作日反馈申请结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/TLyMlSDbReqPri3iZFp1Aw/zh-cn_image_0000002806145510.png?HW-CC-KV=V1&HW-CC-Date=20261215T145713Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0B16FC59CFB0DDF7305896761301A6739333164DC2553452349058B7CAC47FA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/4IgByNO6STyZVs_dyn1y5Q/zh-cn_image_0000002838483981.png?HW-CC-KV=V1&HW-CC-Date=20261218T232727Z&HW-CC-Expire=31536000000&HW-CC-Sign=B43F0AF7E988DCA215A53AC25F82A63CFA1AF583CAB8504253F4B51C9850BEA3)
 6. 申请审批通过后，互动中心会发送通知给您，同时申请状态会变为“已通过”。
 7. 能力申请通过后，勾选代理提醒的能力开关，点击右上角“保存”。至此，您的应用已成功接入开放能力。此时，调试和发布应用必须重新生成Profile文件并使用[手动签名](ide-signing-manual.md)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/ekWZ_WnLSPySJnrkdGQBrw/zh-cn_image_0000002834385267.png?HW-CC-KV=V1&HW-CC-Date=20261215T145713Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DE9E34A8D435C4CDF558B56D7CF02B12353020497A343C4D9B9A75D59FF2857)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/zgbywskASdWoykMOYikh9Q/zh-cn_image_0000002810364054.png?HW-CC-KV=V1&HW-CC-Date=20261218T232727Z&HW-CC-Expire=31536000000&HW-CC-Sign=F08643C9A441E6790CB0113E9904D5B5A34511D0825B5EB4AA6AC88039820D7A)
 
 ### 申请权限
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/car-acs-audio
 title: 查询硬件音频能力
 breadcrumb: 指南 > 系统 > 硬件 > Car Kit（车服务） > 管理车机音频 > 查询硬件音频能力
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:36+08:00
+scraped_at: 2026-12-19T07:27:56+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:a9acce6cf2761114701a4f251c0ae0159358ef02a7f71bfbdeb90015a934b45c
+content_hash: sha256:87b454f03fa1ea14d7a9b1da94430d501fda45f74a23bbdf09d9b8c111c0e0a1
 ---
 
 ## 场景介绍
@@ -21,7 +21,7 @@ content_hash: sha256:a9acce6cf2761114701a4f251c0ae0159358ef02a7f71bfbdeb90015a93
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/tKA7FGRJQNOL5_HYFuzczg/zh-cn_image_0000002834385565.png?HW-CC-KV=V1&HW-CC-Date=20261215T145736Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1BC8363128B630042717DE8ECA3CF85FC159737ACA098555256C0D44EAEB876)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/VVRXduVxTbGdCjsU5vaTMQ/zh-cn_image_0000002810364352.png?HW-CC-KV=V1&HW-CC-Date=20261218T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=489E52F709C50C6C109C63ED0AD385B56BE287A827ADC6D1432857792F5E2D73)
 
 查询音频能力：应用调用[queryAudioAbilities](../harmonyos-references/js-apis-car-service-audio-control.md#autoaudioqueryaudioabilities)()接口查询当前车机支持的音频能力。
 

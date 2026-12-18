@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-v
 title: "@ohos.app.ability.VpnExtensionAbility (三方VPN能力)"
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > ArkTS API > @ohos.app.ability.VpnExtensionAbility (三方VPN能力)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:03+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:47d3a7643632b93284a22d49cee5ea6b4e3bd47660d79c80a1899aff24dee9d7
+scraped_at: 2026-12-19T07:32:31+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:96ed9a73af28b5b2dd4b0110526c8507ec9427755b777f95233f9b530e043f80
 ---
 
 VpnExtensionAbility模块提供三方VPN相关能力，提供三方VPN创建、销毁等生命周期回调。
@@ -37,7 +37,7 @@ onCreate(want: Want): void
 
 **说明** 
 
-建议配对调用[onDestroy](js-apis-vpnextensionability.md#vpnextensionabilityondestroy)监听三方VPN的销毁，执行资源清理等操作。
+建议配对调用[onDestroy()](js-apis-vpnextensionability.md#vpnextensionabilityondestroy)监听三方VPN的销毁，执行资源清理等操作。
 
 **系统能力：** SystemCapability.Ability.AbilityRuntime.Core
 

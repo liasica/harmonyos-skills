@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 单客户端订阅场景
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 安全审计 > 单客户端订阅场景
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:24+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:681ea98b3cc540233ee99d72e027363da725e015aecbc9166bb7ca1068f324e4
+scraped_at: 2026-12-19T07:27:41+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:9fe4824b55e9dd5a7683458cd0a15561123136caf9510cdcd88dfb2ce2bf02cf
 ---
 
 ## 场景介绍
 
-从5.0.0(12)开始，新增提供统一的安全审计数据单客户端订阅与取消订阅接口，应用可以获取设备上的安全审计数据（详见[API参考](../harmonyos-references/devicesecurity-securityaudit-api.md#notifyevent)），以支撑审计相关业务。
+从API版本5.0.0(12)开始，新增提供统一的安全审计数据单客户端订阅与取消订阅接口，应用可以获取设备上的安全审计数据（详见[API参考](../harmonyos-references/devicesecurity-securityaudit-api.md#notifyevent)），以支撑审计相关业务。
 
 ## 约束与限制
 
@@ -18,7 +18,7 @@ content_hash: sha256:681ea98b3cc540233ee99d72e027363da725e015aecbc9166bb7ca1068f
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/0Fm6KNsQQGiBi-T0y75Yxw/zh-cn_image_0000002834385461.png?HW-CC-KV=V1&HW-CC-Date=20261215T145724Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B568C3D0E4123FA7B068E1C5EC26B2E688F0E3E3EF950D676D753468808DB24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/bAphs4AkQVWSQUavDXMnlg/zh-cn_image_0000002810364248.png?HW-CC-KV=V1&HW-CC-Date=20261218T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=A40B6D7B2455C0518BFB00A12A6E4838BF4AF2A47CCA585BBD0AAA9C9FA9DAE3)
 
 **流程说明：**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/net-statistic
 title: 统计网络流量消耗
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 管理网络 > 统计网络流量消耗
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:51+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:ab54e797992f2d3f3c052181292cb97a84b2583456d507a6a113fe6148d53c79
+scraped_at: 2026-12-19T07:27:49+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:86f86d953560b9fd90648d73dc5fc0b32e0353db16dd309535407eb01d8960a6
 ---
 
 ## 简介
@@ -32,7 +32,7 @@ content_hash: sha256:ab54e797992f2d3f3c052181292cb97a84b2583456d507a6a113fe6148d
    ```
 2. 获取指定网卡流量数据。
 
-   分别调用[getIfaceRxBytes](../harmonyos-references/js-apis-net-statistics.md#statisticsgetifacerxbytes-1)和[getIfaceTxBytes](../harmonyos-references/js-apis-net-statistics.md#statisticsgetifacetxbytes-1)接口传入网卡名获取指定网卡从最近一次开机至今的下行和上行流量数据。
+   分别调用[getIfaceRxBytes()](../harmonyos-references/js-apis-net-statistics.md#statisticsgetifacerxbytes-1)和[getIfaceTxBytes()](../harmonyos-references/js-apis-net-statistics.md#statisticsgetifacetxbytes-1)接口传入网卡名获取指定网卡从最近一次开机至今的下行和上行流量数据。
 
    ```typescript
      // wlan0为主WiFi网卡名，获取主WiFi实时下行流量数据。
@@ -58,7 +58,7 @@ content_hash: sha256:ab54e797992f2d3f3c052181292cb97a84b2583456d507a6a113fe6148d
    ```
 3. 获取蜂窝流量数据。
 
-   分别调用[getCellularRxBytes](../harmonyos-references/js-apis-net-statistics.md#statisticsgetcellularrxbytes-1)和[getCellularTxBytes](../harmonyos-references/js-apis-net-statistics.md#statisticsgetcellulartxbytes-1)接口获取从最近一次开机至今的蜂窝下行和上行流量数据。
+   分别调用[getCellularRxBytes()](../harmonyos-references/js-apis-net-statistics.md#statisticsgetcellularrxbytes-1)和[getCellularTxBytes()](../harmonyos-references/js-apis-net-statistics.md#statisticsgetcellulartxbytes-1)接口获取从最近一次开机至今的蜂窝下行和上行流量数据。
 
    ```typescript
    // 获取蜂窝实时下行流量数据。
@@ -82,7 +82,7 @@ content_hash: sha256:ab54e797992f2d3f3c052181292cb97a84b2583456d507a6a113fe6148d
    ```
 4. 获取所有网卡流量数据。
 
-   分别调用[getAllRxBytes](../harmonyos-references/js-apis-net-statistics.md#statisticsgetallrxbytes-1)和[getAllTxBytes](../harmonyos-references/js-apis-net-statistics.md#statisticsgetalltxbytes-1)接口获取所有网卡从最近一次开机到现在的下行和上行流量数据。
+   分别调用[getAllRxBytes()](../harmonyos-references/js-apis-net-statistics.md#statisticsgetallrxbytes-1)和[getAllTxBytes()](../harmonyos-references/js-apis-net-statistics.md#statisticsgetalltxbytes-1)接口获取所有网卡从最近一次开机到现在的下行和上行流量数据。
 
    ```typescript
    // 获取所有网卡实时下行流量数据。
@@ -100,7 +100,7 @@ content_hash: sha256:ab54e797992f2d3f3c052181292cb97a84b2583456d507a6a113fe6148d
    ```
 5. 获取指定应用流量数据。
 
-   分别调用[getUidRxBytes](../harmonyos-references/js-apis-net-statistics.md#statisticsgetuidrxbytes-1)和[getUidTxBytes](../harmonyos-references/js-apis-net-statistics.md#statisticsgetuidtxbytes-1)接口，传入UID获取指定应用从最近一次开机至今的下行和上行流量数据。
+   分别调用[getUidRxBytes()](../harmonyos-references/js-apis-net-statistics.md#statisticsgetuidrxbytes-1)和[getUidTxBytes()](../harmonyos-references/js-apis-net-statistics.md#statisticsgetuidtxbytes-1)接口，传入UID获取指定应用从最近一次开机至今的下行和上行流量数据。
 
    此处仅以应用UID为20010038为例，实际调用时需修改为真实UID。
 
@@ -126,7 +126,7 @@ content_hash: sha256:ab54e797992f2d3f3c052181292cb97a84b2583456d507a6a113fe6148d
    ```
 6. 获取指定Socket流量数据。
 
-   分别调用[getSockfdRxBytes](../harmonyos-references/js-apis-net-statistics.md#statisticsgetsockfdrxbytes11-1)和[getSockfdTxBytes](../harmonyos-references/js-apis-net-statistics.md#statisticsgetsockfdtxbytes11-1)接口，传入Socket FD获取指定Socket的下行和上行流量数据。
+   分别调用[getSockfdRxBytes()](../harmonyos-references/js-apis-net-statistics.md#statisticsgetsockfdrxbytes11-1)和[getSockfdTxBytes()](../harmonyos-references/js-apis-net-statistics.md#statisticsgetsockfdtxbytes11-1)接口，传入Socket FD获取指定Socket的下行和上行流量数据。
 
    ```typescript
    // 获取指定socket实时下行流量数据。

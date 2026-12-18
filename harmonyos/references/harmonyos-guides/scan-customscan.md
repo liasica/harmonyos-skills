@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scan-customsc
 title: 自定义界面扫码
 breadcrumb: 指南 > 媒体 > Scan Kit（统一扫码服务） > 自定义界面扫码
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:55+08:00
+scraped_at: 2026-12-19T07:28:20+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:f74030069be051f85c7cc663abd5eaed4e075cc325ddfc61f00378ce6810dd9d
+content_hash: sha256:3fccd015d57f2a1b15cd784b46c0e3accf59277f79c3b2ca8cc8d41169a8975f
 ---
 
 自定义界面扫码能力提供了相机流控制接口，可根据自身需求自定义扫码界面，适用于对扫码界面有定制化需求的应用开发。
@@ -22,7 +22,7 @@ content_hash: sha256:f74030069be051f85c7cc663abd5eaed4e075cc325ddfc61f00378ce681
 
 扫码页面UX设计规范：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/4VUAkDUbTzWZBS3IrZyX5Q/zh-cn_image_0000002834465767.png?HW-CC-KV=V1&HW-CC-Date=20261215T145755Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A509B639C597B06266D1C4738826724A48AD1F2531C29E171A7CD26A01AC4EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/LQASe6k0TJ6jUT-pZUR3qw/zh-cn_image_0000002810524554.png?HW-CC-KV=V1&HW-CC-Date=20261218T232819Z&HW-CC-Expire=31536000000&HW-CC-Sign=E17D7E3B0CCBC927224A802D8E355599438A40E766C961812EC75E38EDD93C71)
 
 **说明** 
 
@@ -37,7 +37,7 @@ YUV（相机预览流图像数据）适合于扫码和识物的综合识别场�
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/C4f3eeqmT8yc4Bie1Ll4pg/zh-cn_image_0000002806146016.png?HW-CC-KV=V1&HW-CC-Date=20261215T145755Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F5BE2770A9D038FBC955E5AF4F7ED293C46A2FE44E76362A7AA36F8F7737E59)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/1FjiN6ivSmKYiK8nYnS5tw/zh-cn_image_0000002838484487.png?HW-CC-KV=V1&HW-CC-Date=20261218T232819Z&HW-CC-Expire=31536000000&HW-CC-Sign=45932CE5DF964A35CA778EC6085D1B0960F0A129F89703EB4F3A090B2A89FDB8)
 
 1. **发起请求：** 用户向开发者的应用发起扫码请求，应用拉起已定义好的扫码界面。
 2. **申请授权：** 应用需要向用户申请相机权限授权。若未同意授权，则无法使用此功能。

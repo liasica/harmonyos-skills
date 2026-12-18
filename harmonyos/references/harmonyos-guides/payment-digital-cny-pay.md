@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-digit
 title: 数字人民币支付场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 数字人民币支付场景
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:17+08:00
+scraped_at: 2026-12-19T07:28:46+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:1627d8543a863efd03cd873fbfbe334008e9582b2048f349567eaa0aea4fc4e5
+content_hash: sha256:518f311a9c0c40bbe4bf74f815d7c5ff3e2d8382d3bea7d467e8f08df441752e
 ---
 
 **说明** 
@@ -23,7 +23,7 @@ content_hash: sha256:1627d8543a863efd03cd873fbfbe334008e9582b2048f349567eaa0aea4
 
 数字人民币收银台展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Dj-WKd_FRNKRgZasdND_0Q/zh-cn_image_0000002834466295.png?HW-CC-KV=V1&HW-CC-Date=20261215T145817Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB71FA132DCA6053E7921A958A107B54D6D5E7A1DCE4978B0C0FC9B5A98D3345)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/ylpD6lrTQB-YQSE3EN4qOQ/zh-cn_image_0000002810525076.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE7E1CF32DC170952C02CE71362284D17B0677C83C46FA4A5D7E5010A7528D5A)
 
 ## 接入流程
 
@@ -38,7 +38,7 @@ content_hash: sha256:1627d8543a863efd03cd873fbfbe334008e9582b2048f349567eaa0aea4
 
 开发者接入数字人民币支付服务，可以快速实现应用的数字人民币支付能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/vGA7KfiSTLqmmbLyjMQQAQ/zh-cn_image_0000002806146542.png?HW-CC-KV=V1&HW-CC-Date=20261215T145817Z&HW-CC-Expire=31536000000&HW-CC-Sign=44896280AAC9A5168A9948799A46728A8206FC8D78BF1F1EDFBA787D217C7905)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/wX0qbNMcTA2cG4nugjy2rg/zh-cn_image_0000002838485009.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B8D639069116E51D78D065BDA0D0759BB4EF900A040AE5B2EA008F9B12C3B80)
 
 1. 商户客户端请求商户服务器创建商品订单。
 2. 商户服务器按照商户模式（运营机构商户或受理服务机构商户）调用运营机构或受理服务机构提供的下单接口到数字人民币服务端下单，接口详情请参照商户合作的[运营机构或受理服务机构提供的开发指引](payment-faq-27.md)。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-applicatio
 title: 碰一碰文件分享
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 碰一碰文件分享
 category: best-practices
-scraped_at: 2026-12-16T17:15:14+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:2ebef8840b64b72dc5891c0a22110a2e54512ef7fc90b76a1fbf404e1adcf246
+scraped_at: 2026-12-19T07:35:22+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:ce0c6fdeaa60e975de0dd90b296f6ef4c65ba3c2cf88c0ef1c2f40e1cd4dc78e
 ---
 
 ## 概述
@@ -24,15 +24,15 @@ content_hash: sha256:2ebef8840b64b72dc5891c0a22110a2e54512ef7fc90b76a1fbf404e1ad
 |  | 手机碰手机 | 手机碰电脑 |
 | --- | --- | --- |
 | 手机发送 | 通过手机顶部的相碰触发，文件被设备接收，接收端将媒体文件存储到图库中，非媒体文件存储到文件管理器中。 | **碰一碰：**  通过手机顶部与电脑窗口的相碰触发，使用约束详见手机与电脑碰一碰分享[概述](../harmonyos-guides/knock-share-pc-phones-overview.md)使用约束章节，文件应被窗口所属的应用接收，统一存储入沙箱文件中。    **碰一碰精准分享：**  手机向电脑碰一碰传输文件时，系统自动识别电脑屏幕触发点坐标位置：  若触发点位置存在展示图片或视频，接收的新文件自动插入到该位置；  若触发点位置无任何图片或视频元素，接收文件默认追加到文件列表末尾。 |
-| 手机接收 | **碰一碰：**  通过手机顶部与电脑窗口的相碰触发，使用约束详见手机与电脑碰一碰分享[概述](../harmonyos-guides/knock-share-pc-phones-overview.md)使用约束章节，文件被手机设备接收，接收端将媒体文件存储到图库中，非媒体文件存储到文件管理器中。    **碰一碰精准分享：**  电脑向手机碰一碰传输文件时，系统自动识别电脑屏幕触发点坐标位置：  若触发点位置存在展示图片或视频，则分享该文件；  若触发点位置无任何图片或视频元素，则不发送任何文件。 |
+| 手机接收 | 同上 | **碰一碰：**  通过手机顶部与电脑窗口的相碰触发，使用约束详见手机与电脑碰一碰分享[概述](../harmonyos-guides/knock-share-pc-phones-overview.md)使用约束章节，文件被手机设备接收，接收端将媒体文件存储到图库中，非媒体文件存储到文件管理器中。    **碰一碰精准分享：**  电脑向手机碰一碰传输文件时，系统自动识别电脑屏幕触发点坐标位置：  若触发点位置存在展示图片或视频，则分享该文件；  若触发点位置无任何图片或视频元素，则不发送任何文件。 |
 
 ## 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/2tD-BssYR4qmCRSVHwY_EQ/zh-cn_image_0000002835547021.png?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5606EF36ABAF269A6CE2334A6F98F03C9518E46CF0AE53D0C98786EA7424335 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/PZju0zXkSMO9WCssdTOOig/zh-cn_image_0000002838587037.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AF21910595BCCBEF6B36B82A0F9AD1CB4D0B92B6AD7A84D1CC8DE33881198F6)
 
 碰一碰文件分享基于华为分享服务，通过手机与手机碰一碰或手机与PC/2in1屏幕碰一碰实现文件的跨端传输。应用需实现监听方法[on('knockShare')](../harmonyos-references/share-harmony-share.md#onknockshare)，用户触发碰一碰后即可分享文件至对方设备。文件接收则由分享服务按照[目标设备接收分享数据一步直达体验](../harmonyos-guides/share-access-one-step.md)处理，存储于图库或文件管理中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/3WEMHiF1R_6nWHXplxFAYg/zh-cn_image_0000002807107298.png?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=A302CCF6573DF558D6F981FE67E0CBA5566DDC29EC47F624CC97CD307770040D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/TP9_XfU9R0Oext6NmurqBw/zh-cn_image_0000002810587118.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=19F891B5B864F75A52B926190D75C1354EBEBA8C3C1B4BB458AF9B7D6455D06B)
 
 PC/2in1设备除了可以默认碰一碰将文件保存到文件管理中，应用还可以注册监听文件接收接口[on('dataReceive')](../harmonyos-references/share-harmony-share.md#ondatareceive)方法，手机分享的文件将存储于应用沙箱目录下。详情可参考[手机与手机碰一碰分享](../harmonyos-guides/knock-share-between-phones.md)、[手机与PC/2in1碰一碰分享](../harmonyos-guides/knock-share-pc-phones.md)。
 
@@ -47,15 +47,15 @@ PC/2in1设备除了可以默认碰一碰将文件保存到文件管理中，应�
    **说明** 
 
    * uri是指要分享的文件URI，而非文件路径，例如沙箱路径content.fileDir，应通过[fileUri.getUriFromPath()](../harmonyos-references/js-apis-file-fileuri.md#fileurigeturifrompath)获取其URI。
-   * utd则是当前文件的[UTD预置列表](../harmonyos-guides/uniform-data-type-list.md)，需要传入准确的值，以便系统匹配精确的目标应用，推荐使用[uniformTypeDescriptor.getUniformDataTypeByFilenameExtension()](../harmonyos-references/js-apis-data-uniformtypedescriptor.md#uniformtypedescriptorgetuniformdatatypebyfilenameextension11)方法，通过给定的文件后缀名查询标准化数据类型的ID，详情可见[不同类型分享数据构建](bpta-application-knock-file-share.md#section131364139197)。
+   * utd则是当前文件的[UTD预置列表](../harmonyos-guides/uniform-data-type-list.md)，需要传入准确的值，以便系统匹配精确的目标应用，推荐使用[uniformTypeDescriptor.getUniformDataTypeByFilenameExtension()](../harmonyos-references/js-apis-data-uniformtypedescriptor.md#uniformtypedescriptorgetuniformdatatypebyfilenameextension11)方法，通过给定的文件后缀名查询标准化数据类型的ID，详情可见[不同类型分享数据构建](bpta-application-knock-file-share.md#不同类型分享数据构建)。
 
-   ```screen
+   ```typescript
    /**
-    * Knock listening callback.
-    *
-    * @param target After the Huawei Share event is triggered,
-    * you can call back the parameters and share them across devices.
-    */
+   * Knock listening callback.
+   *
+   * @param target After the Huawei Share event is triggered,
+   * you can call back the parameters and share them across devices.
+   */
    public immersiveCallback(target: harmonyShare.SharableTarget) {
      if (deviceInfo.deviceType === '2in1' && deviceInfo.apiAvailable('26.0.0')) {
        this.immersiveCallbackPcFileList(target);
@@ -67,9 +67,9 @@ PC/2in1设备除了可以默认碰一碰将文件保存到文件管理中，应�
    private immersiveCallbackDefault(target: harmonyShare.SharableTarget) {
      let fileShare = AppStorage.get(AppConstants.FILE_SHARE) as number[];
      let videoDataList = AppStorage.get(AppConstants.VIDEO_DATA_LIST) as FileData[];
-     if (!fileShare || fileShare.length === 0) {
-       return;
-     }
+       if (!fileShare || fileShare.length === 0) {
+         return;
+       }
      this.shareFiles(target, videoDataList, fileShare);
    }
 
@@ -108,13 +108,13 @@ PC/2in1设备除了可以默认碰一碰将文件保存到文件管理中，应�
        return -1;
      }
      let componentIds = this.fileItemIdProvider?.() ??
-       KnockRectUtil.buildFileItemIds(fileCount, AppConstants.FILE_ITEM_ID_PREFIX);
+     KnockRectUtil.buildFileItemIds(fileCount, AppConstants.FILE_ITEM_ID_PREFIX);
      return KnockRectUtil.hitTestComponentIds(uiContext, x, y, componentIds, hitType);
    }
 
    private shareFiles(target: harmonyShare.SharableTarget, videoDataList: FileData[], indices: number[]) {
      let shareData: systemShare.SharedData =
-       new systemShare.SharedData(this.getShareRecord(videoDataList[indices[0]]));
+     new systemShare.SharedData(this.getShareRecord(videoDataList[indices[0]]));
      for (let i = 1; i < indices.length; i++) {
        try {
          shareData.addRecord(this.getShareRecord(videoDataList[indices[i]]));
@@ -126,11 +126,11 @@ PC/2in1设备除了可以默认碰一碰将文件保存到文件管理中，应�
    }
 
    /**
-    * Get shared data.
-    *
-    * @param data File data to be shared.
-    * @returns systemShare.SharedRecord.
-    */
+   * Get shared data.
+   *
+   * @param data File data to be shared.
+   * @returns systemShare.SharedRecord.
+   */
    getShareRecord(data: FileData): systemShare.SharedRecord {
      let suffix = '.' + data.url.split('.').pop();
      // Obtain the UTD through the file extension.
@@ -153,7 +153,7 @@ PC/2in1设备除了可以默认碰一碰将文件保存到文件管理中，应�
 
    需要注意的是，PC端的碰一碰事件监听和取消监听需要传入窗口的ID，如immersiveListeningPC()和immersiveDisableListeningPC()方法所示。
 
-   ```screen
+   ```typescript
    /**
     *  Add knock listening.
     */
@@ -180,6 +180,7 @@ PC/2in1设备除了可以默认碰一碰将文件保存到文件管理中，应�
        });
      }
    }
+
    /**
     *  remove knock listening.
     */
@@ -198,7 +199,7 @@ PC/2in1设备除了可以默认碰一碰将文件保存到文件管理中，应�
          let mainWindowID: number = data.getWindowProperties().id;
          harmonyShare.off('knockShare', { windowId: mainWindowID });
        }).catch((error: BusinessError) => {
-         Logger.error(TAG, `getLastWindow failed ${JSON.stringify(error)}`);
+         hilog.error(0x0000, 'KnockFileShare', `getLastWindow failed ${JSON.stringify(error)}`);
        });
      }
    }
@@ -212,11 +213,9 @@ PC/2in1应用可以通过监听harmonyShare.on('dataReceive')方法来实现应�
 
 在dataReceive()回调方法中，通过receiveTarget.receive()传入应用接收文件的沙箱路径。当应用接收到碰一碰分享的文件后，会触发onDataReceived()回调，开发者可以通过回调参数shareData.getRecords()获取分享的数据，当碰一碰接收事件结束后，将响应onResult()回调，通过参数resultCode判断分享接收事件是否成功。
 
-```screen
-/**
- * Add dataReceive listening in 2in1 device type.
- */
-public dataReceiveListeningPC() {
+```typescript
+public
+dataReceiveListeningPC() {
   if (!canIUse('SystemCapability.Collaboration.HarmonyShare')) {
     return;
   }
@@ -226,16 +225,18 @@ public dataReceiveListeningPC() {
   }
   window.getLastWindow(this.context).then(((data) => {
     let mainWindowID: number = data.getWindowProperties().id;
-    harmonyShare.on('dataReceive', { windowId: mainWindowID, capabilities: [
-      {
-        'utd': uniformTypeDescriptor.UniformDataType.MEDIA,
-        'maxSupportedCount': 5
-      },
-      {
-        'utd': uniformTypeDescriptor.UniformDataType.FILE,
-        'maxSupportedCount': 5
-      }
-    ] },
+    harmonyShare.on('dataReceive', {
+      windowId: mainWindowID, capabilities: [
+        {
+          'utd': uniformTypeDescriptor.UniformDataType.MEDIA,
+          'maxSupportedCount': 5
+        },
+        {
+          'utd': uniformTypeDescriptor.UniformDataType.FILE,
+          'maxSupportedCount': 5
+        }
+      ]
+    },
       (receiveTarget: harmonyShare.ReceivableTarget) => {
         if (!this.context) {
           return;
@@ -312,7 +313,7 @@ public dataReceiveListeningPC() {
 
    开发时需优先增加双重校验：判断设备是否为电脑，同时校验系统API版本≥26.0.0，不满足条件时禁用碰一碰精准分享逻辑，降级为普通碰一碰分享。
 
-   ```screen
+   ```typescript
    public immersiveCallback(target: harmonyShare.SharableTarget) {
      if (deviceInfo.deviceType === '2in1' && deviceInfo.apiAvailable('26.0.0')) {
        this.immersiveCallbackPcFileList(target);
@@ -328,7 +329,7 @@ public dataReceiveListeningPC() {
    * 复用原有[on('knockShare')](../harmonyos-references/share-harmony-share.md#onknockshare-1)、[on('dataReceive')](../harmonyos-references/share-harmony-share.md#ondatareceive)监听接口；
    * 电脑端仍需传入[BaseCapabilityRegistry](../harmonyos-references/share-harmony-share.md#basecapabilityregistry)及[RecvCapabilityRegistry](../harmonyos-references/share-harmony-share.md#recvcapabilityregistry)配置，接口调用规则与普通碰一碰保持一致。
 
-     ```screen
+     ```typescript
      public immersiveListeningPC() {
        if (canIUse('SystemCapability.Collaboration.HarmonyShare')) {
          window.getLastWindow(this.context).then((data) => {
@@ -343,7 +344,7 @@ public dataReceiveListeningPC() {
      }
      ```
 
-     ```screen
+     ```typescript
      window.getLastWindow(this.context).then(((data) => {
        let mainWindowID: number = data.getWindowProperties().id;
        harmonyShare.on('dataReceive', { windowId: mainWindowID, capabilities: [
@@ -364,9 +365,10 @@ public dataReceiveListeningPC() {
      });
      ```
 3. 业务逻辑分支处理
+
    * 接收端：在onDataReceived()回调中，使用[getInfo()](../harmonyos-references/share-harmony-share.md#getinfo-1)接口获取触碰点位置，根据触发点位置执行指定位置插入或列表末尾追加逻辑；
 
-     ```screen
+     ```typescript
      let knockX: number = 0;
      let knockY: number = 0;
      let hitIndex: number = -1;
@@ -382,7 +384,7 @@ public dataReceiveListeningPC() {
      ```
    * 发送端：未手动选择文件时，使用[getInfo()](../harmonyos-references/share-harmony-share.md#getinfo)接口获取触碰点位置，通过触发点位置匹配图片，无匹配图片则直接终止分享流程。
 
-     ```screen
+     ```typescript
      private immersiveCallbackPcFileList(target: harmonyShare.SharableTarget) {
        let fileShare = AppStorage.get(AppConstants.FILE_SHARE) as number[];
        let videoDataList = AppStorage.get(AppConstants.VIDEO_DATA_LIST) as FileData[];
@@ -419,7 +421,7 @@ public dataReceiveListeningPC() {
 
 ## 不同类型分享数据构建
 
-碰一碰文件分享需要关注文件分享类型，在[发起分享](bpta-application-knock-file-share.md#section0997243321)时作为参数传入，系统提供标准化数据类型解决跨设备传输中的数据类型模糊问题，通过统一的数据格式标识，接收端可精准识别文件属性。例如图片自动匹配图库应用接收，文档类文件定向唤起文件管理器，实现数据与处理程序的自动绑定。当传入的分享参数的utd为uniformTypeDescriptor.UniformDataType.IMAGE时，且文件确认为图片文件，接收端会默认将其存储在图库中。当传入的utd为uniformTypeDescriptor.UniformDataType.FILE时，文件会默认存储到文件管理中。系统中预置了一部分常用类型，更多类型可参考[UTD预置列表](../harmonyos-guides/uniform-data-type-list.md)。
+碰一碰文件分享需要关注文件分享类型，在[发起分享](bpta-application-knock-file-share.md#发起分享)时作为参数传入，系统提供标准化数据类型解决跨设备传输中的数据类型模糊问题，通过统一的数据格式标识，接收端可精准识别文件属性。例如图片自动匹配图库应用接收，文档类文件定向唤起文件管理器，实现数据与处理程序的自动绑定。当传入的分享参数的utd为uniformTypeDescriptor.UniformDataType.IMAGE时，且文件确认为图片文件，接收端会默认将其存储在图库中。当传入的utd为uniformTypeDescriptor.UniformDataType.FILE时，文件会默认存储到文件管理中。系统中预置了一部分常用类型，更多类型可参考[UTD预置列表](../harmonyos-guides/uniform-data-type-list.md)。
 
 | **后缀名** | **UTD-ID** | **MIMEType类型** | **说明** |
 | --- | --- | --- | --- |

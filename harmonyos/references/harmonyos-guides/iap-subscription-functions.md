@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-subscript
 title: 自动续期订阅说明
 breadcrumb: 指南 > 应用服务 > IAP Kit（应用内支付服务） > 商品购买 > 自动续期订阅商品购买 > 自动续期订阅说明
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:12+08:00
+scraped_at: 2026-12-19T07:28:40+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:e11aa87628b8cc5c33cc6b8d8f463339ab4014a2743d704508dc73c41597becc
+content_hash: sha256:0dd44abd36ca556c4cdc2844eda0d37125ff7078b76e6fd40f9dccbf26c3b981
 ---
 
 订阅是指用户在购买自动续期订阅商品后，可以在一段时间访问App的增值功能或内容，并且会在订阅周期结束后自动续期（自动购买下一期服务）的能力。如果期间用户取消订阅，则订阅在当期结束后将不再自动续期。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/2OMyZf1kSaKhjKSXVQL7CQ/zh-cn_image_0000002805986436.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F72456705F837B1716D9869C204A87CE0A67C0EE3475FA0ED2FAF07D5B0D7CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/7CFzC7FtQLKbFT0Aemedtg/zh-cn_image_0000002838524803.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9B1B9525C15717E4B79DA6109B3FC6E54493AFA9EFD5643BC9706268BDCC667)
 
 ## 配置自动续期订阅商品
 
@@ -55,13 +55,13 @@ content_hash: sha256:e11aa87628b8cc5c33cc6b8d8f463339ab4014a2743d704508dc73c4159
 
 具体订阅状态的变化如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/w4kRJDJfQO2O_ZA4m14Vnw/zh-cn_image_0000002834466117.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=6969B4F46B5289E087992EDD029FE5A423DA94F82C06DD725226C5B38FCB45C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/_H4EkCqvSuWLpnNCJoWDhQ/zh-cn_image_0000002810524900.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=61A32775E9916103CF94451EF38CC357C5F3A898EAF94B2C402C7ED5BE574B33)
 
 ## 让用户管理订阅
 
 应用可以通过[iap.showManagedSubscriptions](../harmonyos-references/iap-iap.md#iapshowmanagedsubscriptions)接口跳转到订阅页或订阅详情页，让用户管理订阅。用户亦可通过"设置">"华为账号">"付款与账单">"订阅"路径进入订阅页管理订阅。包括查看订阅、取消订阅、切换订阅、恢复订阅等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/Dg0ss8v7Rse64JAR5j7w6g/zh-cn_image_0000002806146366.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=A03E67D607AD850E36DA8AEB8D77A016A77AE9C65D4708B8869DA043AE2E8F23) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/Pfkb9Ai3S12iPuc1N0zvqw/zh-cn_image_0000002834386125.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=D026291B153AE42F7F6F5969655B63E24AE86C83851BA6FC7AA4106129B45DFC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/WRDRAitWR8uwcNYbmYOg_Q/zh-cn_image_0000002838484833.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DE2FB5765BD53046B706EE47C6DF11700C28FC57BC64F7289EDA7C2107E6053) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/hxSW1wQgQKG4rO3ju1midw/zh-cn_image_0000002810364906.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=40ABCC6C45F7E2CFB3DBF7C83B046BDA521D0A2FDF48EDAD1B7D0F1F841E79CB)
 
 ## 订阅续期处理
 
@@ -69,7 +69,7 @@ content_hash: sha256:e11aa87628b8cc5c33cc6b8d8f463339ab4014a2743d704508dc73c4159
 
 在订阅周期结束前24小时，IAP服务器会尝试向用户发起扣款以完成自动续期订阅商品的续期。若扣费失败，IAP服务器会在一定期限内重新尝试扣费，从而恢复订阅。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/9F2lNiFoScSwatdhjl4aXw/zh-cn_image_0000002805986438.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED3A91EE6EC9EA59B34D0AECBDF4448217FD96D05F22612912777A0A429BAA6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/nq9jTKMjRryEEHcCjgZNXg/zh-cn_image_0000002838524805.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=044DDEADF82D34318E87D09174663954784F630C5280EFA50BD5D7D36A44311E)
 
 **说明** 
 
@@ -113,7 +113,7 @@ content_hash: sha256:e11aa87628b8cc5c33cc6b8d8f463339ab4014a2743d704508dc73c4159
      2. 用户正在享受或者下周期即将享受挽留促销时，挽留促销不可再次使用。
      3. 开发者设置了商品涨价且用户尚未同意涨价时，挽留促销不可使用。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/FPdhmIcbTvS-1RMl5SybYg/zh-cn_image_0000002834466121.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BD210BCC213F9F6994C9753A0BD087DF1B56678BA6F43BB1F9A8AE66CB89A3C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/oVM13rRjSWWvlhh7heuDBg/zh-cn_image_0000002810524902.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F29CB62A6CF12F86C208E6BD91386F05CFF9FF0B30D3852784355D3DD9DAE16)
 
 设置促销时，除了要选择促销类型，还需为每项促销选择以下任一一种付费模式。
 

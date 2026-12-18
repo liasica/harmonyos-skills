@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-optimizati
 title: 性能分析简介
 breadcrumb: 最佳实践 > 性能 > 性能分析 > 性能分析简介
 category: best-practices
-scraped_at: 2026-12-16T17:15:22+08:00
+scraped_at: 2026-12-19T07:35:32+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:01ae1fe63446336a09681415d4a4deaf9dcb256ed7b3ee49255513611725d234
+content_hash: sha256:843339e9a7cbd28353f94f04ab408ae6b4cdf87a7f6839e1b9ef60be5af32f63
 ---
 
 ## 概述
@@ -77,7 +77,7 @@ HarmonyOS的DFX子系统提供了为应用框架以及系统底座核心模块�
 
 **图1** 线程状态转化图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/nOCurSlkRlC_oCmos5onuw/zh-cn_image_0000002807782364.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=94692E53CBC9DDB98900C8B94821847805CF1D56E04E105AC0E8AC36E2ACF7CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/vZX7SaAzTe2qlPwnCLQUiw/zh-cn_image_0000002810551250.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=2823D23AC3E330DE93AA937D581723171A609BD8DB47908783010E8111AA949A)
 
 ### 通过Trace点位信息识别线程状态
 
@@ -85,31 +85,31 @@ Trace会用不同的颜色来标识不同的线程状态，在每个方法上面
 
 **（1）运行中（Running）**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/JyfmTHnQSWO0BjDiMXjzbA/zh-cn_image_0000002835662365.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C881DA7C3A7C1CE28EA3A9413290474BD40BF605F8A312DCE98B884D76DB9FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/Bf_2ikL_RU-_T_LKHxNx9A/zh-cn_image_0000002838551173.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=A333F89E4520DF0FB9CD70335C4A664AA36EFF7E467CAE854F505C97F1D17ED2)
 
 运行中（Running）表示处于该状态的线程才可能在CPU上运行。同一时刻可能有多个线程处于可执行状态，这些线程的task\_struct结构被放入对应CPU的可执行队列中，每个线程最多出现在一个CPU的可执行队列中。调度器从各个CPU的可执行队列中选择一个线程在该CPU上运行。
 
 **（2）可运行（Runnable）**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/zaw7fzM4RSWB1P7-Hpcm5Q/zh-cn_image_0000002835942367.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9FC967AEF21F7EDE45C2616E1D73C9052E44E595F15DD2AD4B95BFCEEF1BA12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/d2VR-YA-Tsa0oQoiNqnhMA/zh-cn_image_0000002810391238.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD61464BCA055CB0D308D329CED46D850E093A0FE8BD2A44F11FD44AA326469D)
 
 可运行（Runnable）表示线程可以运行但当前未被调度，在等待CPU。Runnable状态持续时间越长，说明CPU调度越忙，未能及时处理该任务。
 
 **（3）休眠中（Sleep）**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/N3f-hip8TXinK0ZbMm5pdw/zh-cn_image_0000002807502374.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CA03483DBE7EA7A991AFA9E54F1289448D4C8C5BD9372B6269A8597BBE27A47)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/yFtWSFSUT0yaEK-VcbCDiA/zh-cn_image_0000002810551248.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4185206E477E83815D3E822F0C1EFC776AD88FC7A023DAB9A30D1DC1CE4A8E6)
 
 休眠中（Sleep）表示线程没有工作，可能是因为在互斥锁上被阻塞，或在等待某些操作返回，通常是在等待事件驱动。
 
 **（4）IO阻塞下不可中断的睡眠态（Uninterruptible Sleep - IO）**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/iTcqZy7JSiWyGbzW0UNApw/zh-cn_image_0000002807782366.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BE55C76AE96D42BA993D4E336FF434CE3E3ABB77661E23343F7B13E504C7FC3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/oSdoFz5XTJGojS4DUNmC7A/zh-cn_image_0000002838671189.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=A154345FF672D0597E7D2E4254288FB79871AE074F6B9EE623CE48D2E7BF0A70)
 
 IO阻塞下不可中断的睡眠态（Uninterruptible Sleep - IO）表示线程在I/O上被阻塞或等待磁盘操作完成。当系统处于低内存状态时，申请内存的时候可能会触发page fault，从而导致有大量的不可中断的睡眠态出现。在Linux系统的page cache链表中，有时会出现一些还没准备好的page(即还没把磁盘中的内容完全地读出来) ，而正好此时用户在访问这个page时就会出现page fault。
 
 **（5）不可中断的睡眠态（Uninterruptible Sleep - non IO）**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/LQ9zudaPSk2hipJjDlqgbA/zh-cn_image_0000002835662367.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=F312AB06C11DC7A403D297A16ECA7E87C03EA0D0DD04AFA29C8800178398BD22)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Psqb0MjiSB6PPedBqot7_Q/zh-cn_image_0000002838551175.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=16C1316F9671D1C314B1478D40D73A3F44CCF80370DAAC7A6B760086897F591F)
 
 不可中断的睡眠态（Uninterruptible Sleep - non IO）表示线程在其他内核操作（如内存管理）上被阻塞。线程陷入内核态，有时是正常现象，有时则需要进一步分析。
 
@@ -119,7 +119,7 @@ IO阻塞下不可中断的睡眠态（Uninterruptible Sleep - IO）表示线程�
 
 **图2** 90Hz刷新率渲染流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/cX0pj1RMTW25Jg7ccswRrg/zh-cn_image_0000002835942369.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFE69119072FC0D61F343828C742AD722F670A1EF5B144E5EA43136093CDC2DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/OZYEklkSQByW7Oe8weWCoA/zh-cn_image_0000002810551258.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C2CF50220E87B41C62D22D1549B218EF3B6A2246D5093C4FA1F3DFEB35463F0)
 
 在整个渲染流程中，应用侧首先响应消费者的屏幕点击等输入事件，处理完成后提交给Render Service。Render Service协调GPU等资源处理，最终将图像送到屏幕上显示。
 
@@ -131,7 +131,7 @@ IO阻塞下不可中断的睡眠态（Uninterruptible Sleep - IO）表示线程�
 
 **图3** ArkUI渲染管线结构与Frame Insight性能打点
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/zEaJgV-0StWM0ReWelCFDA/zh-cn_image_0000002807502376.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED84EA3B5C528C9EEABE0B39729C35F1E1817A07586183A4BB1160FDF2417F6B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/YLdBLic6SJK6ketrLe1Uvw/zh-cn_image_0000002810391246.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=43C2E3FA794CCF757084A4E4A461D26851AC216AF4015769BF9E03B487CC4352)
 
 * Animation：动画阶段，在动画过程中会修改相应的FrameNode节点触发脏区标记，在特定场景下会执行用户侧ets代码实现自定义动画；
 * Events：事件处理阶段，比如手势事件处理。在手势处理过程中也会修改FrameNode节点触发脏区标记，在特定场景下会执行用户侧ets代码实现自定义事件；
@@ -145,11 +145,11 @@ IO阻塞下不可中断的睡眠态（Uninterruptible Sleep - IO）表示线程�
 
 **图4** 应用卡顿导致丢帧的故障模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/odAy42lLTzyygpATvcph6A/zh-cn_image_0000002807782368.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=252E552E4A181CCD144A50C72ED0983FEEED087688B42909FC1F469109BCAF27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/KFDzF45xT82-8ykPkpGqyg/zh-cn_image_0000002838671187.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E9B082E5AF474EDFF3729C0FC84734C871CB2F73A2D4C7A4D28E7ACC2879311)
 
 **图5** Render Service卡顿导致丢帧的故障模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/vNIEFjQiRISK7x6G8wl4NQ/zh-cn_image_0000002835662369.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEE7CB1261972ADE5FBA4D5101A038C589808C9BB01D9713EB6D03D574F789C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/oJ3o-wS8RQeCp0OH6Tx3eA/zh-cn_image_0000002810551252.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DD1750FD767E050C9536002C7BCCFAB1B75D57D81366FF3DD0CAC96327D9802)
 
 ### 通过Trace识别关键渲染流程
 
@@ -157,7 +157,7 @@ IO阻塞下不可中断的睡眠态（Uninterruptible Sleep - IO）表示线程�
 
 **图6** UI后端引擎渲染Trace泳道图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/mo_9zZx6Q8ajEFuj8Cq4Jw/zh-cn_image_0000002835942371.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=94A94099318F01583B50D711EFA120162FCA12B09EC3BBD02906384CBF48ED0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/eTAlOs0wS7OtgDb7lb5MFQ/zh-cn_image_0000002810391242.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=D574B57075B600ADE9D2E151C337B26102ADA5249D8D86154BDCED7D0D901DC6)
 
 各部分介绍见下表：
 
@@ -181,7 +181,7 @@ Vsync信号刷新时的Trace泳道图如下所示。
 
 **图7** RS侧渲染Trace泳道图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/U7N8AYIMQZKvExDTweElzA/zh-cn_image_0000002807502378.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCEF78BBE6221109849BFAA3AF0D798835C150D6FD76C8084D44099D27E65F11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/r3lG_F60TlCkdZcPRprbMQ/zh-cn_image_0000002810391244.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=66BF97C3DF49B334F1E2654CDBBB692787F6D8E43688D3A6BBCB49F3957B5022)
 
 各部分介绍如下表：
 
@@ -204,7 +204,7 @@ Vsync信号刷新时的Trace泳道图如下所示。
 
 下图展示了懒加载过程中一帧的Trace泳道图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/r9WceIAATQCnzTO0-4p8EA/zh-cn_image_0000002807782370.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C235D7519444BD3F3A5D08A17942C79AF1B9750FEB7150330F96D3E64803CDA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/HJAPB0rbQIaQs6fe7Fs3Ng/zh-cn_image_0000002838551167.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCE3A287025D5BD4AD6F84DFD842153F3053CE5C7692A2B818F569F9FAD5BFF9)
 
 | 序号 | Trace | 参数说明 | 描述 |
 | --- | --- | --- | --- |
@@ -223,8 +223,8 @@ Vsync信号刷新时的Trace泳道图如下所示。
 
 自定义Trace示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/55lQIbrmSDyrtyugtP5hug/zh-cn_image_0000002835662371.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E89B7D507F22FB100B05B43C2F63B8FB9E335D1A180BFF9EEC0CE2D4854983C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/JJidvUMPTDuJepidL-pSrg/zh-cn_image_0000002838671179.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7655F9EB1B36CB0FC06676A500E98FCC3ECDD9083DD19D91F3BFDCFB28973CD)
 
 自定义状态值示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/SjxGteDZQCa4r1l1CaCteA/zh-cn_image_0000002835942373.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=657AA44F07F8E3D9CBE99FAF5D8B2A1C522579367E6E258B3BAEB0E60F6E4770)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/NGyB8PcdSCqCIrleixzQOw/zh-cn_image_0000002838551165.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=579DC23114EF395D80EF86C6C9B5A98566EC8A19E6F595C53D492875F8A88F5E)

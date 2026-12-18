@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/usbserial-con
 title: USB串口配置管理
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > USB服务 > 开发USB串口通信服务 > USB串口配置管理
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:48:18+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:85a7bd5e069f647ebd3fe1d84e8c11e966872921dcd4baac6b03fc95758a4e1d
+scraped_at: 2026-12-19T07:27:53+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:523a9fb020389085d230ba598e9c0a448afcd5f2def907a0820c2732002176e7
 ---
 
 ## 简介
@@ -60,7 +60,7 @@ USB串口配置管理中，波特率、数据位、校验位和停止位是串�
 2. 获取设备列表。
 
    ```typescript
-   // 获取连接主设备的USB设备列表
+   // 获取连接主设备的串口设备列表
    let portList: serialManager.SerialPort[] = serialManager.getPortList();
    console.info(`usbSerial portList: ${portList}`);
    this.logInfo_ += '\n[INFO] usbSerial portList: ' + JSON.stringify(portList);
@@ -86,8 +86,8 @@ USB串口配置管理中，波特率、数据位、校验位和停止位是串�
        console.info('serial device request right result: ' + result);
        this.logInfo_ += '\n[INFO] serial device request right result: ' + JSON.stringify(result);
      }).catch((error: BusinessError) => {
-       console.error(`usb device request right failed : code=${error.code}, message=${error.message}`);
-       this.logInfo_ += '\n[ERROR] usb device request right failed: code=' + error.code + ', message=' + error.message;
+       console.error(`serial device request right failed : code=${error.code}, message=${error.message}`);
+       this.logInfo_ += '\n[ERROR] serial device request right failed: code=' + error.code + ', message=' + error.message;
      });
    } else {
      console.info('serial device already request right');

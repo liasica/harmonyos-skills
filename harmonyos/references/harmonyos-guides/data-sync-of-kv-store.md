@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-sync-of-
 title: 键值型数据库跨设备数据同步 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 同应用跨设备数据同步（分布式） > 键值型数据库跨设备数据同步 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:52+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:7568a22976ad5e3e22ccec84b3834c7bff07b96f2a76aa9394cb8b52c21b774d
+scraped_at: 2026-12-19T07:27:03+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:8cee012078198d3f8f192faa6aa87e781dc2a975417dcd7e35ea97e6c08b8851
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:7568a22976ad5e3e22ccec84b3834c7bff07b96f2a76aa9394cb8b52c21
 
 单版本是指数据在本地是以单个条目为单位的方式保存，当用户修改时，直接在这个条目上进行修改。在数据端端同步后多个设备全局只保留一份数据，多个设备的相同记录（主码相同）会按时间最新保留一条记录，数据不分设备，设备之间修改相同的key会覆盖。端端同步也以此为基础，按照它在本地被写入或更改的顺序将当前最新一次修改逐条同步至远端设备，常用于联系人、天气等应用存储场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/56_wax3vQ5mRQ9YffcE02Q/zh-cn_image_0000002806144464.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145652Z&HW-CC-Expire=31536000000&HW-CC-Sign=17ED3BED4C4703E712CDCBC5CFE6BDCC6CFE4CCAB5D411A8C3648FC720F6DA24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/7mvFkF9yTkGh4Qtd9UjgNA/zh-cn_image_0000002810522998.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=093894C853939A37059B527A5C2118DBA2C8C579F37D0C447782575083EE454B)
 
 ### 多设备协同数据库
 
@@ -28,7 +28,7 @@ content_hash: sha256:7568a22976ad5e3e22ccec84b3834c7bff07b96f2a76aa9394cb8b52c21
 
 底层按照设备的维度管理这些数据，多设备协同数据库支持以设备的维度查询分布式数据，但是不支持修改远端设备同步过来的数据。需要分开查询各设备数据的可以使用设备协同版本数据库。常用于图库缩略图存储场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/hNCKk9P-QxWEfpyYNVBQHg/zh-cn_image_0000002834384223.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145652Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1119BB0749EFBE511676D477B64812E03ECE1B9171E6879AB83BA2DEFB698EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/ONuP5rIXSOme6FqO6yGOig/zh-cn_image_0000002838482933.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5ACE0E525F261D7F1F2BD756F18DC663F46415B2AE2679136D7D0C01AF715CF)
 
 ## 端端同步方式
 
@@ -48,7 +48,7 @@ content_hash: sha256:7568a22976ad5e3e22ccec84b3834c7bff07b96f2a76aa9394cb8b52c21
 
 ### 数据跨设备端端同步机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/sNnUkMCZSEmAzUmcZoeUEA/zh-cn_image_0000002805984532.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145652Z&HW-CC-Expire=31536000000&HW-CC-Sign=77CF49FDAF6FE829082BD69D155CE1D70D8C6DB3CE5DF46CA9258DE7EC3864F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/aq7Tc5nwTFqpCSnZK3nuWg/zh-cn_image_0000002810363006.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EE6CE1E55CAE1AA834FF4C6990BADB5867F229BE88DCFA6D60F2F1E9E6CE6EF)
 
 如图所示，通过put、delete接口触发自动端端同步，将分布式数据通过通信适配层发送给对端设备，实现分布式数据的自动端端同步。
 
@@ -86,7 +86,7 @@ content_hash: sha256:7568a22976ad5e3e22ccec84b3834c7bff07b96f2a76aa9394cb8b52c21
 
 此处以单版本键值型数据库跨设备数据端端同步的开发为例。以下是具体的开发流程和开发步骤。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Mp2vXRC2S5acGBsospOzQA/zh-cn_image_0000002834464219.png?HW-CC-KV=V1&HW-CC-Date=20261215T145652Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ED3F4E76C52ACE6BB2100342CBF1A2369709411280294BB2ABDC422003D4BFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/HhhqhmbCTdKpfok-Ix-Wgw/zh-cn_image_0000002838522905.png?HW-CC-KV=V1&HW-CC-Date=20261218T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=044F797CFFAFA1E6C95225CD63BE05AC2DADBC7C1947FD54EC50910EFB7C8D50)
 
 **说明** 
 
@@ -105,6 +105,7 @@ content_hash: sha256:7568a22976ad5e3e22ccec84b3834c7bff07b96f2a76aa9394cb8b52c21
    let kvStore: distributedKVStore.SingleKVStore | undefined = undefined;
    let appId: string = 'com.example.kvstoresamples';
    let storeId: string = 'storeId';
+   // 获取context
    const context = EntryAbility.getContext();
    ```
 2. 请求权限。
@@ -117,7 +118,7 @@ content_hash: sha256:7568a22976ad5e3e22ccec84b3834c7bff07b96f2a76aa9394cb8b52c21
    2. 创建分布式数据库管理器实例。
 
    ```typescript
-   public CreateKvManager = (() => {
+   public createKvManager = (() => {
      Logger.info('CreateKvManager start');
      if (typeof (kvManager) === 'undefined') {
        const kvManagerConfig: distributedKVStore.KVManagerConfig = {
@@ -142,7 +143,7 @@ content_hash: sha256:7568a22976ad5e3e22ccec84b3834c7bff07b96f2a76aa9394cb8b52c21
    2. 创建分布式数据库，建议关闭自动端端同步功能（autoSync:false），方便后续对端端同步功能进行验证，需要端端同步时主动调用sync接口。
 
    ```typescript
-   public GetKvStore = (() => {
+   public getKvStore = (() => {
      Logger.info('GetKvStore start');
      if (kvManager === undefined) {
        Logger.info('KvManager not initialized');
@@ -199,7 +200,7 @@ content_hash: sha256:7568a22976ad5e3e22ccec84b3834c7bff07b96f2a76aa9394cb8b52c21
 5. 调用on()方法订阅分布式数据变化，如需关闭订阅分布式数据变化，调用[off('dataChange')](../harmonyos-references/js-apis-distributedkvstore.md#offdatachange)关闭。
 
    ```typescript
-   public On = (() =>{
+   public on = (() =>{
      Logger.info('On start');
      if(kvStore === undefined) {
        Logger.info('On: kvStore not initialized');
@@ -221,7 +222,7 @@ content_hash: sha256:7568a22976ad5e3e22ccec84b3834c7bff07b96f2a76aa9394cb8b52c21
    2. 将键值数据写入分布式数据库。
 
    ```typescript
-   public Put = (() => {
+   public put = (() => {
      Logger.info('Put start');
      if (kvStore === undefined) {
        Logger.info('Put: kvStore not initialized');
@@ -250,7 +251,7 @@ content_hash: sha256:7568a22976ad5e3e22ccec84b3834c7bff07b96f2a76aa9394cb8b52c21
    2. 从单版本分布式数据库中获取数据。
 
    ```typescript
-   public Get = (() => {
+   public get = (() => {
      Logger.info('Get start');
      if (kvStore === undefined) {
        Logger.info('Get: kvStore not initialized');
@@ -280,7 +281,7 @@ content_hash: sha256:7568a22976ad5e3e22ccec84b3834c7bff07b96f2a76aa9394cb8b52c21
    在手动端端同步的方式下，其中的deviceIds通过调用[devManager.getAvailableDeviceListSync](../harmonyos-references/js-apis-distributeddevicemanager.md#getavailabledevicelistsync)方法得到。
 
    ```typescript
-   public Sync = (() =>{
+   public sync = (() =>{
      Logger.info('Sync start');
      if(kvStore === undefined) {
        Logger.info('Sync: kvStore not initialized');

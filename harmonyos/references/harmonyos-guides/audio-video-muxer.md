@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-video-m
 title: 媒体数据封装
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 媒体数据封装与解封装 > 媒体数据封装
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:11+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:398397cbc048890d4430e20789cf5c2a70369e4f9695c09f798a0f1b446109b2
+scraped_at: 2026-12-19T07:28:11+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:534b9537121aba399ef75c0cf5bdd4a00666999c8cabc3814efa61396415f14e
 ---
 
 开发者可以调用本模块的Native API接口，完成音视频封装，即将音频、视频等编码后的媒体数据，按一定的格式存储到文件里。
@@ -38,9 +38,13 @@ content_hash: sha256:398397cbc048890d4430e20789cf5c2a70369e4f9695c09f798a0f1b446
 ### 在 CMake 脚本中链接动态库
 
 ```cmake
-target_link_libraries(sample PUBLIC libnative_media_avmuxer.so)
-target_link_libraries(sample PUBLIC libnative_media_core.so)
+target_link_libraries(recorder PUBLIC libnative_media_avmuxer.so)
+target_link_libraries(recorder PUBLIC libnative_media_core.so)
 ```
+
+**说明** 
+
+上述recorder字样仅为示例，此处由开发者根据实际工程目录自定义。
 
 示例代码引用了示例工程中自定义的工具宏与数据结构（如CHECK\_AND\_RETURN\_RET\_LOG、AVCODEC\_SAMPLE\_ERR\_\*、AVCODEC\_SAMPLE\_LOG\*、SampleInfo等），不属于SDK的接口，完整定义请参见示例工程，移植时需自行实现或替换。
 
@@ -393,9 +397,10 @@ target_link_libraries(sample PUBLIC libnative_media_core.so)
             CHECK_AND_CONTINUE_LOG(bufferInfo != nullptr, "Buffer queue is empty, continue");
 
             audioEncContext_->outputFrameCount++;
-            AVCODEC_SAMPLE_LOGW(
+            AVCODEC_SAMPLE_LOGI(
                 "Audio Out buffer count: %{public}u, size: %{public}d, flag: %{public}u, pts: %{public}" PRId64,
-                audioEncContext_->outputFrameCount, bufferInfo->attr.size, bufferInfo->attr.flags, bufferInfo->attr.pts);
+                audioEncContext_->outputFrameCount.load(), bufferInfo->attr.size, bufferInfo->attr.flags,
+                bufferInfo->attr.pts);
             const bool isEosBuffer = (bufferInfo->attr.flags & AVCODEC_BUFFER_FLAGS_EOS) != 0;
             int32_t writeRet = AVCODEC_SAMPLE_ERR_OK;
             if (!isEosBuffer && bufferInfo->attr.size > 0) {

@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口从外部内存创建ArrayBuffer
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口从外部内存创建ArrayBuffer
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:49+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3f50c21f6d7c7565e6fe19d0d8eedd1ffbbfa2aa6e76743600a6bc441accd3aa
+scraped_at: 2026-12-19T07:29:05+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:dabd7a05b841ad4e21c39a32368013787e1ce1c9aed93972a497eeabaf8430ee
 ---
 
 ## 简介
 
-ArrayBuffer是JavaScript中的一种数据类型，用于表示通用的、固定长度的原始二进制数据缓冲区。提供了一种在JavaScript中有效地表示和操作原始二进制数据的方式。
+ArrayBuffer是JavaScript中的一种数据类型，用于表示通用的、固定长度的原始二进制数据缓冲区，提供了一种在JavaScript中有效地表示和操作原始二进制数据的方式。
 
 在某些场景下，如应用已有一块外部内存（如从文件映射、硬件缓冲区、或其他Native模块分配的内存），希望将其包装为JavaScript的ArrayBuffer对象，以便在JS层进行读写操作。从API版本26.0.0开始，JSVM-API提供了[OH\_JSVM\_CreateArrayBufferFromExternalMemory](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_createarraybufferfromexternalmemory)接口来满足这类场景。
 
@@ -68,7 +68,7 @@ JSVM\_FinalizeArrayBuffer回调函数将会在关联的ArrayBuffer对象被回�
 
 ## 注意事项
 
-1. **需开启实验性宏**：在#include "ark\_runtime/jsvm.h"和#include "ark\_runtime/jsvm\_types.h"前必须#define JSVM\_EXPERIMENTAL，否则接口不可见。
+1. **需开启实验性宏**：必须在引入ark\_runtime/jsvm.h或ark\_runtime/jsvm\_types.h之前#define JSVM\_EXPERIMENTAL，否则接口及回调类型不可见（ark\_runtime/jsvm.h已包含ark\_runtime/jsvm\_types.h，通常只需引入前者）。
 2. **不保证零拷贝**：copied输出参数的值取决于当前JSVM实现，可能随版本演进而变化。开发者**不应在业务逻辑中依赖零拷贝行为**，否则会产生未定义行为。
 3. **8字节对齐**：externalData必须8字节对齐，否则返回JSVM\_INVALID\_ARG。
 4. **利用copied参数管理内存**：

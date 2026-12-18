@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-renderi
 title: 渲染控制概述
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式渲染控制 > 渲染控制概述
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:00+08:00
+scraped_at: 2026-12-19T07:27:11+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:537eca19d25e1692fd675fae7582e3651d1ab3e098cbce76040063519edc1e45
+content_hash: sha256:04f76e7a4bce23088be5da81c76056ed775e517d9908e65893e087f1475a19ba
 ---
 
 ArkUI通过[自定义组件](arkts-create-custom-components.md)的[build()函数](arkts-create-custom-components.md#build函数)和[@Builder装饰器](arkts-builder.md)中的声明式UI描述语句构建相应的UI。在声明式描述语句中开发者除了使用系统组件外，还可以使用渲染控制组件来辅助UI的构建，这些渲染控制组件包括控制组件是否显示的条件渲染组件和基于数组数据快速生成组件的循环渲染组件。
@@ -25,7 +25,7 @@ ArkUI通过[自定义组件](arkts-create-custom-components.md)的[build()函数
 
 循环渲染数组数据，通常有以下两种方式：全量加载和懒加载（配合滚动容器组件）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/59lSsxOWTw-6TTKaBHk4Nw/zh-cn_image_0000002834464483.png?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=83676AE1CD6EFCF7234EDD6238D6B982FACE05A2F58A01457F140E63076A4267)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/Se89EaBiTTykcxocwgf48A/zh-cn_image_0000002838523169.png?HW-CC-KV=V1&HW-CC-Date=20261218T232711Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AD2107173C6F2AD85625C26B1FA08EB1D02C44650D0FA7E5DD430A81339B625)
 
 全量加载场景下，组合（Composition）阶段会一次性将所有子组件节点都挂载到UI树上，后续渲染（Rendering）阶段绘制全部子组件。长列表场景下，加载所有节点会导致页面卡顿、高内存占用，尤其是当列表数据高频刷新时，非常影响页面使用体验。首次加载耗时长，但滑动时性能较好，适合数据较少的场景。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.nearlink.cdsm (星闪合作设备集合管理能力)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.nearlink.cdsm (星闪合作设备集合管理能力)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:58+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:585dd3bb631a2e73fd659301e2ad1d5eeeecfea09ba312691e72dba0c4cd2182
+scraped_at: 2026-12-19T07:32:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:013bf8b8dadb7e76b1839d4b94a6e28201e1fd35324e4cf380992e84bf55b179
 ---
 
 本模块提供了星闪合作设备集合管理（Coordinated Devices Set Management，CDSM）的能力，包括查询和订阅星闪合作设备集合信息的功能。
@@ -182,7 +182,7 @@ try {
 
 offCdsmInfoChange(callback?: Callback<CdsmInfo>): void
 
-取消订阅远端设备合作设备集合信息变化事件。使用callback异步回调。
+取消订阅远端设备合作设备集合信息变化事件。
 
 **起始版本：** 26.0.0
 

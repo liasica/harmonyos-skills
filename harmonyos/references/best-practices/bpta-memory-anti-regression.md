@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-memory-ant
 title: 分析内存劣化问题
 breadcrumb: 最佳实践 > AI使能 > 分析内存劣化问题
 category: best-practices
-scraped_at: 2026-12-16T17:15:21+08:00
+scraped_at: 2026-12-19T07:35:31+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:23811d445f32447318693bba1b2a4f29ff8d9159338975becaf60225c7985ef1
+content_hash: sha256:ac307707d61830f50f95691ca4152d9f700654bcd5e58e8c314c903f8068cd03
 ---
 
 ## 概述
@@ -33,7 +33,7 @@ HarmonyOS提供了完整的内存分析工具链，包括[hidumper](../harmonyos
 
 内存防劣化分析的整体流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/jvMWO_jqSviYGtSvwJWWcw/zh-cn_image_0000002829881969.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC9B7152688BBDD840B6F21E927641C596C9ED3D38148BF94C33D7A847D9FF86)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/gmQLmUVfQXGYB-VAp_eVXg/zh-cn_image_0000002810551580.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF2D09EF6EDA5BA7BE4BEC6DF0BD3CC3F005022FDB84816E2D5C69347E1E0936)
 
 ### 环境检查
 
@@ -168,7 +168,7 @@ Top10劣化SO详细记录各个Top10劣化SO的type\_name明细汇总，是深�
 
 将skill仓库克隆到对应Agent的skill目录，例如：~/.config/opencode/skill/。也可从[格物平台](https://matrix.openharmony.cn/#/skillSquare/details?id=6ab135ee7aa1da07b3d9ab0c)获取。下图为安装成功效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/UosYM-H_RByGvQj5IfeQ4A/zh-cn_image_0000002830001989.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8AFE318E9FB6899BEF13F5375BD22738131896A6F95FA52618970037FFD6518)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/h9herHdAQk-AWfBgPJHR2Q/zh-cn_image_0000002838551503.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=2053B8A0A0E689C3B507165B3B5636A106EF383ABEF1161E7A974CAB28EEA2D1)
 
 **2. skill启动**
 
@@ -195,13 +195,13 @@ skill安装结束后可以通过Agent触发内存防劣化分析，提供以下�
 
 内存防劣化分析skill的使用方法概览如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/qqxyFQ7FTqyY31MhN_BUXg/zh-cn_image_0000002801442180.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=191EFA4B759AA1D5804E8CBECE4ED0D1F8A5B961CFC6073179D4FC801B0873E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/i38hkR2JR-6WbyLc6qwl8w/zh-cn_image_0000002810391576.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAB515A7896A922903E54B8E9935780C4359967D19E7C0752C3283E1FC07C521)
 
 **3. 执行环境检查和数据收集分析**
 
 环境检查通过后，根据提示信息与Agent交互并完成劣化场景的复现。比如Agent提示开始收集，完成两个版本的应用的数据收集后即可自动完成后续分析流程。采集交互过程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/_0JZQfTRRP-cSmIL0BeL0A/zh-cn_image_0000002801602106.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE5067231CAF40947871CD01736E8F9771385E1259236F52A687D2C3F402D8A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Wm7dRw1WTGyrjS1skwvUZQ/zh-cn_image_0000002810391570.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=33AC1D4E291E3928F4A1713FE90E840850C0FAA9D7A9DCDC4620AF8367DF9D57)
 
 根据深度分析的结果Agent可能会询问可选产物的路径，根据实际情况选择提供与否即可，最后将生成对比报告。
 
@@ -231,13 +231,13 @@ skill安装结束后可以通过Agent触发内存防劣化分析，提供以下�
 
 以两版本的heapsnapshot产物为输入，ArkTS Heap深度分析结果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Xti6yL2eQHS8kRi2w2rFqQ/zh-cn_image_0000002829881971.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=A69DC6D934E0DEA740EF24DC12F5CF1F0CC4F06AD0042B4C96F5D05393339F04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/AcQMLsTfTuizMBvWXblauA/zh-cn_image_0000002838551495.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C6ADBFD2E32635A21D4A7F034D89AF6B065B15E45E163AD6B7FE8B345D528C1)
 
 ArkTS Heap增量极小，非本次劣化主因。
 
 Native Heap深度分析结果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/Wyb70rI3RzmlJQGhpn0qtQ/zh-cn_image_0000002830001991.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=237276CDC1188815CD4974F8C537E88E05B40F59002F9DF67BFDB299E3481E67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/dG2pd1dUQiqWG8xqpmQdqQ/zh-cn_image_0000002838671511.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FB1AB8D494F3B8414343F79AC1DA5479ACE7FCFA6E125E99011307D8AB8C521)
 
 劣化类型：新增Native Heap分配。
 
@@ -247,13 +247,13 @@ libace\_compatible.z.so的+55.20MB root delta即此同一调用栈在ace帧路�
 
 SO\_SIZE与HAP smaps对比分析结果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/yAiNheqQTtWoCHQ--Hvy7A/zh-cn_image_0000002801442182.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=85ECACE579C3461D9DD3F715E76DBB93265E158BA6E7D8F94D359B047D571061)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/SykdCeDqSG2ARTLstpgSUQ/zh-cn_image_0000002838551493.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F7487B24DE12ABA0BEB4DB9B9199E5BFB3F0FFF957FB568B3A55C594FFB1189)
 
 **Topdown总览对比**
 
 Topdown总览对比如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/naFguSHhRfGocBnrhuCSlw/zh-cn_image_0000002801602108.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=D530DC00A73B2DB6000DB497BFA51B367939038A146952EF3A458F01198F3B9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/xVENCS2JTeSAat6nAPHn1w/zh-cn_image_0000002810391574.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7AB23DB25D90C566DFB2BD0403F863E607D416427C0418D52FB3D1476F10B69)
 
 总内存差值+66.02MB，劣化显著。主要来源为Native Heap（+49.72MB）。
 
@@ -268,7 +268,7 @@ Topdown总览对比如下图所示：
 
 以SO为键累加各type\_name差值得到总差值，排除虚拟分类后按总差值降序取前10，标注各type\_name明细差值。Top10劣化SO分析如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/3UU2mDatT2mzArUf1Vpxjw/zh-cn_image_0000002829881973.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3DA161DCFAA76305F18CC539A2DA117A495001811F3D4B05579F0167F2D3D87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/yyQ360iES9GWnPHCcKJVXw/zh-cn_image_0000002810551576.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=060B036DF995DC73CC987742A9819FE56B51F9C8CDA945BDE3DF4071921D7AE6)
 
 根据Top10劣化SO的type\_name明细，将各SO分发到ArkTS Heap、Native Heap、SO\_SIZE/HAP smaps等深度分析步骤。
 

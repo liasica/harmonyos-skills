@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-picture
 title: 使用ImagePacker完成多图对象编码
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(ArkTS) > 图片编码 > 使用ImagePacker完成多图对象编码
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:bcb66fc083dced6193219f7b135f034b0cc6b3f1412786f7467722ad9a76d692
+scraped_at: 2026-12-19T07:28:15+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6017af0b3e9c387217f377556203b6514f433820eed42a0982c58af70ceef60d
 ---
 
-图片编码指将[Picture](../harmonyos-references/arkts-apis-image-picture.md)对象编码成不同格式的图片文件（当前仅支持编码为JPEG 和 HEIF 格式），用于后续处理，如保存、传输等。
+图片编码指将[Picture](../harmonyos-references/arkts-apis-image-picture.md)对象编码成不同格式的图片文件（当前仅支持编码为JPEG和HEIF格式），用于后续处理，如保存、传输等。
 
 ## 开发步骤
 

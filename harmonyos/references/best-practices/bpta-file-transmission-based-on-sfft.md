@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-file-trans
 title: 基于SFFT的大文件高速并发传输
 breadcrumb: 最佳实践 > 网络 > 基于SFFT的大文件高速并发传输
 category: best-practices
-scraped_at: 2026-12-16T17:15:17+08:00
-doc_updated_at: 2026-11-24
-content_hash: sha256:cfa50c53bc7cb9ce520e9f9fef545e7dfb97e5a194f0e4b07a711e56a016f27b
+scraped_at: 2026-12-19T07:35:25+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:9717382092f80013eb118d291649285dd5ebcaafdfc42719bf90fc7c6dc0de93
 ---
 
 ## 概述
 
 文件传输（包括上传和下载）是应用程序中极为常见的功能。然而，当应用使用HTTP协议传输长视频、数据集、压缩包等通常超过100MB的大文件时，由于网络不稳定等因素，传输过程可能会耗时较长或直接失败。因此，针对大文件传输的性能优化尤为必要，开发者需要采用特定的策略来确保传输的高效性和可靠性。
 
-目前，super\_fast\_file\_trans（以下简称SFFT）库提供了针对大文件传输过程中的多线程下载、分片上传、断点续传、断点续下及自动重试等特性的完整封装，帮助开发者快速实现大文件传输场景，提高开发效率，开发者可参考[SuperFastFileTrans](https://gitcode.com/harmonyos_samples/SuperFastFileTrans)进行安装配置与快速上手。下文将以上述SFFT支持的各个特性为例，介绍SFFT的使用。
+目前，super\_fast\_file\_trans（以下简称SFFT）库提供了针对大文件传输过程中的多线程下载、分片上传、断点续传、断点续下及自动重试等特性的完整封装，帮助开发者快速实现大文件传输场景，提高开发效率，开发者可参考[super\_fast\_file\_trans](https://gitcode.com/openharmony-sig/super_fast_file_trans)进行安装配置与快速上手。下文将以上述SFFT支持的各个特性为例，介绍SFFT的使用。
 
 ## 多线程下载
 
@@ -20,7 +20,7 @@ content_hash: sha256:cfa50c53bc7cb9ce520e9f9fef545e7dfb97e5a194f0e4b07a711e56a01
 
 多线程下载是一种通过同时开启多个线程，并行下载文件不同部分的文件传输特性，能够充分利用带宽资源，显著提升下载速度，尤其适用于下载大文件或在网络带宽受限的环境下下载文件。其核心原理是将文件分割为多个小块，由多个线程同时下载这些部分，并发写入到本地文件中，从而实现高效、稳定的下载。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Md4dfyMfR9GbL8OwsA5vPw/zh-cn_image_0000002806947346.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1F654CAF38670B105ECCF55CB943F82946C09B190C29D4BD4BDEEBE7C3B0C01 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/STsWNXjURlCLwqkwTlDvwA/zh-cn_image_0000002810605418.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B3038935D953BE411B71A4C5FC9DD99FE1E47C230650BD7E4FBB4CB1F6C51B3)
 
 ### 实现原理
 
@@ -47,17 +47,17 @@ SFFT三方库使用RCP发送HTTP请求，因此使用了以下权限。权限设
 
 * 下载初始化。
 
-  ```screen
+  ```typescript
   await DownloadManager.getInstance().init(context);
   ```
 * 开发者开启多线程下载，并指定使用的线程数。
 
-  ```screen
+  ```typescript
   let downloadConfig: DownloadConfig = {
     url: this.url, // URL of the remote file.
     fileName: this.fileName, // Local file name.
     concurrency: this.concurrency, // Number of download threads. The value is an integer ranging from 1 to 8.
-    // ...
+  // ...
   };
   // Create a download task, with downloadListener specified as an optional callback.
   const downloadTask = DownloadManager.getInstance().createDownloadTask(downloadConfig, downloadListener);
@@ -69,14 +69,13 @@ SFFT三方库使用RCP发送HTTP请求，因此使用了以下权限。权限设
   // ...
   await this.downloadInstance?.start(); // Enable multi-threaded download.
   ```
-
-* 当开发者未指定下载线程数（concurrency）时，SFFT会根据试连响应中的文件大小信息自动计算启用的线程数。详情可见[SuperFastFileTrans](https://gitcode.com/harmonyos_samples/SuperFastFileTrans)。
+* 当开发者未指定下载线程数（concurrency）时，SFFT会根据试连响应中的文件大小信息自动计算启用的线程数。详情可见[super\_fast\_file\_trans](https://gitcode.com/openharmony-sig/super_fast_file_trans)。
 
 ### 实现效果
 
 当使用SFFT进行大文件多线程下载时，下载速率相比于单线程下的普通下载，可以得到明显地提升。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/6sMIZV3pSyWsWpAtADD5ww/zh-cn_image_0000002835546983.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D3A5D59AEE794100E3587EF46E4005E2560849DA0A1F952914D05CA2AB73318 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/j9S-xHp_RYCxoKcE5TdF9A/zh-cn_image_0000002810445440.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC079169CDF09A742B3D52681CAD811E23A69CCCEBE0B38322ACC949F2777A9C)
 
 ## 分片上传
 
@@ -84,26 +83,26 @@ SFFT三方库使用RCP发送HTTP请求，因此使用了以下权限。权限设
 
 分片上传是一种将本地大文件分成多个小块（分片）后，分别上传的特性，可提升传输效率并减少网络波动的影响。若某个分片上传失败，只需重传该分片，无需重新上传整个文件。结合断点续传技术，即使传输被中断也能继续上传，确保上传过程的稳定性，特别适合复杂的网络环境。分片上传需要服务端支持将多个小文件合并成完整文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/rAbjd1qbR72modinf24FwQ/zh-cn_image_0000002807107260.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=344F5A4D5F89245D539E9471398AB1EF3F664FCBACE513DAF39D25FBCF1897CA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/cJuvZL7mSgCUOVUyoVmATg/zh-cn_image_0000002838605337.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=922E2915984EB6F9D92556CD59993944CDC6CACF146998AB2C5848BEE04AC2E6)
 
 ### 实现原理
 
 SFFT基于RCP实现了分片上传，实现步骤如下：
 
-1. 对于每一个上传任务，SFFT会先使用[fileIo.createStream](../harmonyos-references/js-apis-file-fs.md#fileiocreatestream)创建一个基于本地文件路径的文件流。
-2. 根据分片策略，SFFT会将本地文件分成若干个小块（分片），并创建与分片数量对等的Promise请求，每个Promise将计算对应分片在文件中的字节偏移量，使用Stream对象的[fileIo.read](../harmonyos-references/js-apis-file-fs.md#fileioread)接口读取对应的分片数据。
-3. SFFT控制Promise的并发度，使用RCP的[fetch](../harmonyos-references/remote-communication-rcp.md#fetch)接口并发发送上传请求。
+1. 对于每一个上传任务，SFFT会先使用[fileIo.createStream()](../harmonyos-references/js-apis-file-fs.md#fileiocreatestream)创建一个基于本地文件路径的文件流。
+2. 根据分片策略，SFFT会将本地文件分成若干个小块（分片），并创建与分片数量对等的Promise请求，每个Promise将计算对应分片在文件中的字节偏移量，使用Stream对象的[fileIo.read()](../harmonyos-references/js-apis-file-fs.md#fileioread)接口读取对应的分片数据。
+3. SFFT控制Promise的并发度，使用RCP的[fetch()](../harmonyos-references/remote-communication-rcp.md#fetch)接口并发发送上传请求。
 
 ### 开发步骤
 
 * 上传初始化。
 
-  ```screen
+  ```typescript
   await UploadManager.getInstance().init(context);
   ```
 * 开发者主动启用分片上传，并设置了分片大小。
 
-  ```screen
+  ```typescript
   let uploadConfig: UploadConfig = {
     url: this.isChunk ? CONSTANTS_CONFIG.urls.chunkUploadUrl :
          CONSTANTS_CONFIG.urls.ordinaryUploadUrl, // URL of the upload request
@@ -111,7 +110,7 @@ SFFT基于RCP实现了分片上传，实现步骤如下：
     // Enable chunk upload by setting isChunk to true, which also activates download functionality.
     isChunk: this.isChunk,
     chunkSize: 1024 * 1024 * 10, // Set chunk size to 10MB. This field is effective only when isChunk is set to true.
-    // ...
+  // ...
   };
   // Create a upload task, with uploadListener specified as an optional callback.
   const uploadTask = UploadManager.getInstance().createUploadTask(uploadConfig, uploadListener);
@@ -123,14 +122,13 @@ SFFT基于RCP实现了分片上传，实现步骤如下：
   // ...
   await this.uploadInstance?.start(); // Enable chunk upload.
   ```
-
-* 当开发者开启分片上传（isChunk），但并未设置分片大小（chunkSize）时，SFFT会根据本地待上传文件的大小采用默认策略自动计算分片大小，详情可见[SuperFastFileTrans](https://gitcode.com/harmonyos_samples/SuperFastFileTrans)。
+* 当开发者开启分片上传（isChunk），但并未设置分片大小（chunkSize）时，SFFT会根据本地待上传文件的大小采用默认策略自动计算分片大小，详情可见[super\_fast\_file\_trans](https://gitcode.com/openharmony-sig/super_fast_file_trans)。
 
 ### 实现效果
 
 当使用SFFT进行大文件分片上传时，上传速率相比于不使用分片上传，可以得到明显地提升。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/feYNu8G-T5evvjenSp57yg/zh-cn_image_0000002807107256.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=36958366FFBF35E3C2021B065BAC49D26A2B3D03C3E9670C622815CFB5B88138 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/qOm7nHsjSv22UULB4soI5w/zh-cn_image_0000002838725343.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=E47DD04CBF773F855838FBB077D2D5F2DA459C75E3B5ED9869B20CFF56259B2F)
 
 ## 断点续传/断点续下
 
@@ -144,9 +142,9 @@ SFFT基于RCP实现了分片上传，实现步骤如下：
 
 **断点续下**
 
-在SFFT中，断点续下基于上述多线程下载原理，结合关系型数据库[@ohos.data.relationalStore(关系型数据库)](../harmonyos-references/js-apis-data-relationalstore.md)实现。
+在SFFT中，断点续下基于上述多线程下载原理，结合关系型数据库[@ohos.data.relationalStore (关系型数据库)](../harmonyos-references/js-apis-data-relationalstore.md)实现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/fFJmTe2yR1ye3gMTwFTP4Q/zh-cn_image_0000002835546985.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=925009A84C64E26EA119D062567031B7E0822ACAC35DD9E2042CA4601F61A8B3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/A-GD9pEhSPeZptUk8fQaTQ/zh-cn_image_0000002810605420.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=9515AF6EAE76B697180F70B3C9F2C169C592486E1646CC8ADEB0A1706415104B)
 
 当使用断点续下时：
 
@@ -159,7 +157,7 @@ SFFT基于RCP实现了分片上传，实现步骤如下：
 
 在SFFT中，断点续传基于上述分片上传原理，结合RDB实现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/0NuQptMZQB68ZWbahxSndw/zh-cn_image_0000002806947354.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD53F54CE89096E0F91889A3CA810BB9A749BA58CDF505E767E848D2ACE807C2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/sOxBnpjbQFC5ZRXeUi2tjA/zh-cn_image_0000002810445442.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF6B79A2427DCA40DF2C7E421E93AAFD7B40CEDC95BA9584080D9967DA41B2A9)
 
 当使用断点续传时：
 
@@ -171,13 +169,13 @@ SFFT基于RCP实现了分片上传，实现步骤如下：
 
 * 断点续下。
 
-  ```screen
+  ```typescript
   let downloadConfig: DownloadConfig = {
     url: this.url, // URL of the remote file.
     fileName: this.fileName, // Local file name.
     concurrency: this.concurrency, // Number of download threads. The value is an integer ranging from 1 to 8.
     isBreakpointResume: this.isResumable, // Enable resumable download by setting isBreakpointResume to true.
-    // ...
+  // ...
   };
   // Create a download task, with downloadListener specified as an optional callback.
   const downloadTask = DownloadManager.getInstance().createDownloadTask(downloadConfig, downloadListener);
@@ -193,10 +191,9 @@ SFFT基于RCP实现了分片上传，实现步骤如下：
   // ...
   await this.downloadInstance?.resume(); // Resume the download.
   ```
-
 * 断点续传。
 
-  ```screen
+  ```typescript
   let uploadConfig: UploadConfig = {
     url: this.isChunk ? CONSTANTS_CONFIG.urls.chunkUploadUrl :
          CONSTANTS_CONFIG.urls.ordinaryUploadUrl, // URL of the upload request
@@ -204,7 +201,7 @@ SFFT基于RCP实现了分片上传，实现步骤如下：
     // Enable chunk upload by setting isChunk to true, which also activates download functionality.
     isChunk: this.isChunk,
     chunkSize: 1024 * 1024 * 10, // Set chunk size to 10MB. This field is effective only when isChunk is set to true.
-    // ...
+  // ...
   };
   // Create a upload task, with uploadListener specified as an optional callback.
   const uploadTask = UploadManager.getInstance().createUploadTask(uploadConfig, uploadListener);
@@ -223,11 +220,7 @@ SFFT基于RCP实现了分片上传，实现步骤如下：
 
 ### 实现效果
 
-当使用SFFT进行大文件传输时，文件能从应用退出时的传输断点处重新传输。
-
-| 断点续下 | 断点续传 |
-| --- | --- |
-|  |  |
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/TTIjoFZfSJKveSaxXJIhPw/zh-cn_image_0000002838605339.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E509B891F0A0AF052F08509630C041664A88DE385B30AB0A948A6B8853324D1) | ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/ungVtOcqS7uSqOLkhgQ7vg/zh-cn_image_0000002838725345.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD0E02AA75CE77AB83A7FF13CFF63899F13AB765118A2B94D2F4E7A4F1E71893) |
 
 ## 自动重连
 
@@ -246,7 +239,7 @@ SFFT基于RCP实现了分片上传，实现步骤如下：
 
 * 以文件下载为例，下面的代码使用了自动重连特性。在下载失败时，将自动尝试进行3次重连，重连间隔为2000毫秒。
 
-  ```screen
+  ```typescript
   let downloadConfig: DownloadConfig = {
     url: this.url, // URL of the remote file.
     fileName: this.fileName, // Local file name.
@@ -269,7 +262,7 @@ SFFT基于RCP实现了分片上传，实现步骤如下：
 
 当使用SFFT进行大文件传输时，应用能在网络条件恢复时自动重新连接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/-OUNm5pjSkGid1KQdUwGQA/zh-cn_image_0000002835546975.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5241BFE2A0736F40F9B15B704E7E5E14D3001861B266DDAA173BD32E41F36F2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/Tz75Z2b2TgiYGkRwmSrbkg/zh-cn_image_0000002810605422.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=501472007E994DECF6D0EB95D2B4E7748F187CE053DC336F51A314E30ED0A484)
 
 ## 服务端要求
 
@@ -289,4 +282,4 @@ SFFT依赖服务端支持实现分片上传，因此服务端需满足以下要�
 
 ## 示例代码
 
-* [SuperFastFileTrans](https://gitcode.com/harmonyos_samples/SuperFastFileTrans)
+* [基于SFFT的大文件高速并发传输](https://gitcode.com/harmonyos_samples/SuperFastTrans)

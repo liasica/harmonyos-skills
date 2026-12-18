@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 申请退券
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 通用接口 > 运营工具 > 商家券 > 用户券 > 申请退券
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:09+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:73a7378bf062469e31979a66327b20df7dfe9686b24ac5b4f4e9894c61791577
+scraped_at: 2026-12-19T07:35:00+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:e62b0380bbcc5629deaaab38c70be838621a13bfd38dc6aa5450f4aa49c62461
 ---
 
 ## 功能介绍
@@ -42,7 +42,7 @@ content_hash: sha256:73a7378bf062469e31979a66327b20df7dfe9686b24ac5b4f4e9894c617
 
 ## **请求示例**
 
-```json
+```http
 POST /api/merchantgrow/v1/merchantcoupon/coupon/refund HTTP/1.1
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":1684117602555,"authId":"120291744647139***","headerSign":"u+H1Oe3fXV9mGCES89XA7tSjp8+TELYgG4bKyECwrVGwwExHtdWTnKc4WvEpfjLzpzKE2/+K*********************UcN9QrxXSeR8r6X46b7491N1jKg/lOG7eAFfwjEWJu5JyvY5KunSeE6DiKs=","bodySign":"yWDtXOBqDoItPgHmF57L6U5G7F/LhsILChu8YSpVV0HwRQCzdGAz53wDkCRLiAEVGDDu6E6KxPAHE0TIkTx*********************Pj10iUIFeaszpiRT2aQDaqLGaxvta6J5UxIUmAp+wGdV/juGEvQ="}
 Content-Type: application/json
@@ -76,7 +76,7 @@ Content-Type: application/json
 
 ## **响应示例**
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

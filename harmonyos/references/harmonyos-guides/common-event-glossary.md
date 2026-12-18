@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/common-event-
 title: Common Event Service术语
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 进程线程通信 > 使用公共事件进行进程间通信 > Common Event Service术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:35+08:00
-doc_updated_at: 2026-08-21
-content_hash: sha256:9f8e70973c1bcedf9cd2c53aefa28b990842c628cd22a73cd78f179d41c23eea
+scraped_at: 2026-12-19T07:27:52+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:4f31cd6c4e9bf95ebf1b1a1afc23c88db974bf1175656666f649db7ad8ad7ee0
 ---
 
 ## C
@@ -38,4 +38,4 @@ content_hash: sha256:9f8e70973c1bcedf9cd2c53aefa28b990842c628cd22a73cd78f179d41c
 
 ### Unordered Common Event；无序公共事件
 
-同时投递给所有已订阅订阅者的公共事件。不涉及投递顺序与订阅者优先级，适用于无需按序处理的事件广播场景。
+同时投递给所有订阅者的公共事件。不涉及投递顺序与订阅者优先级，适用于无需按序处理的事件广播场景。

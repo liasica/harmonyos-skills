@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-netman
 title: 管理网络连接(C/C++)
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 连接网络 > 管理网络连接(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:31+08:00
+scraped_at: 2026-12-19T07:27:50+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:1d0ddb304d01df7eb07ac077ea0e692b5d5933ebf3584704327d2e8c97034d30
+content_hash: sha256:73478cfd645aec763416bdf9595099d2dd90dabf4f20b1f3ef86a91c40c187e2
 ---
 
 ## 场景介绍
@@ -237,7 +237,7 @@ libnet_connection.so
 
    如图所示，在add\_library中的entry是工程自动生成的modname。若要做修改，需和步骤3中.nm\_modname保持一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/s_usUfqYQVaTU6e3SXvW6g/zh-cn_image_0000002806145752.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0A657AEDFFA4AA89EB1ADB825DA2D03491DE4F8A2364AFDEB17AAF2729A1A54)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/W0O1BcM4Sr2nnO7cj4Z_BQ/zh-cn_image_0000002838484223.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=D35064FE0026A59F85D989A2458EF86F527ADCE346B4E8543ADF849DE9ADC9DD)
 
 经过以上步骤，整个工程的搭建已经完成，接下来就可以连接设备运行工程进行日志查看了。
 
@@ -249,10 +249,10 @@ libnet_connection.so
    * 点击GetDefaultNet时获取的是默认网络ID。
    * 点击codeNumber时获取的是接口返回的响应状态码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/Z_D1keEjRgmYYTqIuGzZXA/zh-cn_image_0000002834385509.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=B817C04A6E9216499D33F750CAEBFD911FCD6E468B2BFB2D8975FDF2FE946665)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/-oRmZ5CvT_69YAxFC1GC4g/zh-cn_image_0000002810364296.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=898768F818973A1D891AB4B07A53E59E4E94EF9A50DA693A3A79E3B89BA11A18)
 3. 点击GetDefaultNet按钮，控制台会打印日志。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/Ypx6h3M-S_ui0t1iTCMsiA/zh-cn_image_0000002805985820.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=7662388853B6D987E0103BC8F73D0A80A62EAE8FE94BEC066BF3AC7D06580E26)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/OitFEDjtT2GCpt6qYVDOdQ/zh-cn_image_0000002838524193.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=A014B75667546F0B024E27198622FD2F650B5B21AEE0A93833F387D56EDB0279)
 4. 点击codeNumber按钮，控制台会打印相应的响应状态码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/xojLiiINRmWKhcVOZ2F-1g/zh-cn_image_0000002834465503.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBB35AFD42F3E8EA715735219220615197AFAC3461AAD78E95A14F01A2EDFDCF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/AtxyHkpFRJOpbQGg1eKY4g/zh-cn_image_0000002810524292.png?HW-CC-KV=V1&HW-CC-Date=20261218T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=8546C6FBA70A12A44BC8B38F1917391C7BEDDEDC69C3325442DBC28B56537423)

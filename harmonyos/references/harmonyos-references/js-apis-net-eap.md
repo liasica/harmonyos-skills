@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.net.eap (扩展认证)"
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > ArkTS API > @ohos.net.eap (扩展认证)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:04+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:31eb27de32f6adef5582e5b5c8f0288a3700b44a8c8c4205f2d28ee48bbbca67
+scraped_at: 2026-12-19T07:32:33+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:8f282da0f4404a9a9f1a71338ed21703f36513ee04441c45bd818bc11ddb6c4f
 ---
 
 该模块提供了第三方客户端接入802.1X认证（一种基于端口的网络接入控制协议）流程的机制，支撑客户端的定制认证等功能，同时提供以太网802.1X EAP配置管理、认证控制和认证状态监听功能。
@@ -276,7 +276,7 @@ setEthEapConfig(config: EthEapConfig): void
 
 设置以太网802.1X认证配置，配置将加密并持久化保存。
 
-多次调用本接口时，若config参数中任意字段发生变化，会触发一次自动认证流程。如果802.1X功能或自动认证已禁用，则保存配置并停止自动认证；如果当前认证由企业应用通过[eap.startEthEap](js-apis-net-eap.md#eapstartetheap)发起，则仅保存配置，不触发自动认证，企业应用仍保留认证控制权。认证结果通过[eap.onStateChange](js-apis-net-eap.md#eaponstatechange)注册的回调返回，本接口调用返回不代表认证成功。
+多次调用本接口时，若config参数中任意字段发生变化，会触发一次自动认证流程。如果802.1X功能或自动认证已禁用，则保存配置并停止自动认证；如果当前认证由企业应用通过[eap.startEthEap()](js-apis-net-eap.md#eapstartetheap)发起，则仅保存配置，不触发自动认证，企业应用仍保留认证控制权。认证结果通过[eap.onStateChange()](js-apis-net-eap.md#eaponstatechange)注册的回调返回，本接口调用返回不代表认证成功。
 
 **起始版本：** 26.0.1
 
@@ -581,7 +581,7 @@ connect(action: EthEapConnectAction): Promise<void>
 
 手动触发或断开以太网802.1X认证。使用Promise异步回调。
 
-当action为ACTION\_CONNECT时，使用已保存的802.1X认证配置重新触发认证；未保存802.1X认证配置时，操作失败。认证结果通过[eap.onStateChange](js-apis-net-eap.md#eaponstatechange)注册的回调返回。若当前认证由企业应用通过eap.startEthEap发起，则本接口不生效，仍保持原有认证。
+当action为ACTION\_CONNECT时，使用已保存的802.1X认证配置重新触发认证；未保存802.1X认证配置时，操作失败。认证结果通过[eap.onStateChange()](js-apis-net-eap.md#eaponstatechange)注册的回调返回。若当前认证由企业应用通过eap.startEthEap发起，则本接口不生效，仍保持原有认证。
 
 当action为ACTION\_DISCONNECT时，停止自动认证及重试，退出当前以太网802.1X认证，并将认证状态重置为[STATE\_IDLE](js-apis-net-eap.md#etheapstate)。
 
@@ -728,7 +728,7 @@ EAP信息。
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| profile | [EthEapProfile](js-apis-net-eap.md#etheapprofile) | 否 | 否 | EAP配置信息。通过[eap.setEthEapConfig](js-apis-net-eap.md#eapsetetheapconfig)设置时，password、certPassword传入空字符串或certEntry传入空数组表示保留原值；通过[eap.getEthEapConfig](js-apis-net-eap.md#eapgetetheapconfig)获取时，password、certPassword返回空字符串，certEntry返回空数组。 |
+| profile | [EthEapProfile](js-apis-net-eap.md#etheapprofile) | 否 | 否 | EAP配置信息。通过[eap.setEthEapConfig()](js-apis-net-eap.md#eapsetetheapconfig)设置时，password、certPassword传入空字符串或certEntry传入空数组表示保留原值；通过[eap.getEthEapConfig()](js-apis-net-eap.md#eapgetetheapconfig)获取时，password、certPassword返回空字符串，certEntry返回空数组。 |
 | enabled | boolean | 否 | 否 | 是否启用802.1X功能。true表示启用，false表示禁用。 |
 | autoAuth | boolean | 否 | 否 | 是否在连接网线或设备启动时自动发起认证。true表示自动发起，false表示不自动发起。 |
 | locked | boolean | 否 | 否 | 是否锁定配置。true表示锁定，false表示未锁定。锁定后，除解锁外，不允许修改配置。 |
@@ -753,7 +753,7 @@ EAP信息。
 
 ## EthEapStateInfo
 
-以太网802.1X认证状态信息，可通过[eap.getEthEapStateInfo](js-apis-net-eap.md#eapgetetheapstateinfo)获取，也可通过[eap.onStateChange](js-apis-net-eap.md#eaponstatechange)注册的回调返回。
+以太网802.1X认证状态信息，可通过[eap.getEthEapStateInfo()](js-apis-net-eap.md#eapgetetheapstateinfo)获取，也可通过[eap.onStateChange()](js-apis-net-eap.md#eaponstatechange)注册的回调返回。
 
 **起始版本：** 26.0.1
 
@@ -769,7 +769,7 @@ EAP信息。
 
 ## EthEapConnectAction
 
-以太网802.1X认证操作枚举，用于[eap.connect](js-apis-net-eap.md#eapconnect)。
+以太网802.1X认证操作枚举，用于[eap.connect()](js-apis-net-eap.md#eapconnect)。
 
 **起始版本：** 26.0.1
 

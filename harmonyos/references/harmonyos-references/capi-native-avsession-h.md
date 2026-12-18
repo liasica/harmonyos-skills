@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_avsession.h
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > C API > 头文件 > native_avsession.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:59+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:2998be7b147c56409636ef908a2cb79c6054113bef1d7b22ef2145e0829a6f15
+scraped_at: 2026-12-19T07:33:37+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:ecaae11dde259aa4b2677a47bd4cccc70a9cdb2cc10fdda57580a2d5ba0c894f
 ---
 
 ## 概述
@@ -207,6 +207,8 @@ typedef AVSessionCallback_Result (*OH_AVSessionCallback_OutputDeviceChange)(OH_A
 设备变化的回调。
 
 **起始版本：** 23
+
+**参数：**
 
 | 参数项 | 描述 |
 | --- | --- |

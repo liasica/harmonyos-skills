@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.convertxml (XML转换JavaScript)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.convertxml (XML转换JavaScript)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:08+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:5793349df652fa4c021abbc55afc497d987d3bd73fce93c46e781868e4d06a79
+scraped_at: 2026-12-19T07:30:18+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:255f05ab330df13eda3ee6520b19c54b7b8aa8f4faecc8eccf41654e0d9bc978
 ---
 
 本模块提供将XML文本转换为JavaScript对象的解析能力，适用于XML配置文件解析、XML格式网络数据处理、数据迁移与格式转换等场景。转换过程中，XML的各类组件（声明、指令、元素、属性、文本、CDATA、注释和Doctype等）会按照ConvertOptions中配置的键名映射为JavaScript对象的属性，形成层级嵌套的对象结构，简化了XML数据的处理流程，支持通过ConvertOptions自定义键名映射实现灵活的输出结构。
 
 **说明** 
 
-本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
 
 ## 导入模块
 
@@ -36,7 +36,7 @@ fastConvertToJSObject(xml: string, options?: ConvertOptions) : Object
 
 在Windows环境中，通常以回车符（CR）和换行符（LF）一对字符来表示换行。fastConvertToJSObject接口转换后的对象以换行符（LF）表示换行。
 
-**元服务API**：从API version 14开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 14开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -113,7 +113,7 @@ largeConvertToJSObject(xml: string, options?: ConvertOptions): Object
 
 在Windows环境中，通常以回车符（CR）和换行符（LF）一对字符来表示换行。本接口转换后的对象以换行符（LF）表示换行。
 
-**元服务API**：从API version 23开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 23开始，该接口支持在元服务中使用。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -200,7 +200,7 @@ convertToJSObject(xml: string, options?: ConvertOptions) : Object
 
 在Windows环境中，通常以回车符（CR）和换行符（LF）一对字符来表示换行。本接口转换后的对象以换行符（LF）表示换行。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -335,7 +335,7 @@ console.info(result);
 
 各键属性（declarationKey、instructionKey等）的取值应唯一，不可与其他键属性值重复，否则输出对象可能出现键名冲突。
 
-**元服务API**：从API version 11开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 

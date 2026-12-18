@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 通过mercRefundOrderNo查询退款订单信息
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 合单支付（仅支持平台类商户） > 查询退款订单 > 通过mercRefundOrderNo查询退款订单信息
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:08+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:cc870dcaf8bafbc1a08994d53761d480687d0804fd7a7b09e87d4cfea534fc55
+scraped_at: 2026-12-19T07:34:59+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6e65f171f3558244d61bd829313bcd20870dcdd0a37af4436c478ff4d8b37bcd
 ---
 
 ## 功能介绍
@@ -54,7 +54,7 @@ resultCode返回“000000”表示查询退款订单成功，不代表退款成�
 
 ## 请求示例
 
-```json
+```http
 GET /api/v1/partner/aggr/transactions/refunds/merc-orders/{mercRefundOrderNo} HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151501065647518","time":1684134066769,"authId":"120291744647139***","headerSign":"Xk8v3RllpGjzfhfKW79Tqlf0HfwSCUAUb3adn********************CGiGv7pIvq22r1v6/Xi/fp9wn95kC59Rouun3cAAckpr62PSy2n6I32uJ9WjL8K4ZvwaE=","bodySign":"bo3c++ml4oNAeByL2K7dVZ0MUuvnb+TJ9jh3BhKQot9W47mVFdDEVO1G0********************k7Vpo1kMViLCvHQqYHsjoyuXGw="}
@@ -89,7 +89,7 @@ PayMercAuth: {"callerId":"10132120***","traceId":"202305151501065647518","time":
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

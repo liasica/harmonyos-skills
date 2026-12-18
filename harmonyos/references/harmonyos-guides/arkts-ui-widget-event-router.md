@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: 卡片跳转到应用页面（router事件）
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片提供方开发指导 > ArkTS卡片页面交互 > 卡片跳转到应用页面（router事件）
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:16+08:00
+scraped_at: 2026-12-19T07:27:30+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:db0debe6ad38f94f264c65ae7e7ffc81426c81cbd08c9da6a291799b5faac6f7
+content_hash: sha256:4263ff5807f627c855dc3c0b42d7dd9eef5fa2a2d8a54c416698b6def503db34
 ---
 
 在动态卡片中使用[postCardAction](../harmonyos-references/js-apis-postcardaction.md#postcardaction-1)接口的router能力，能够快速拉起动态卡片提供方应用的指定UIAbility(页面)，因此UIAbility较多的应用往往会通过卡片提供不同的跳转按钮，实现一键直达的效果。例如相机卡片，卡片上提供拍照、录像等按钮，点击不同按钮将拉起相机应用的不同UIAbility，从而提升用户的体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/I0sV3nHDRpaoicRSZVx6qQ/zh-cn_image_0000002806145556.png?HW-CC-KV=V1&HW-CC-Date=20261215T145715Z&HW-CC-Expire=31536000000&HW-CC-Sign=5410EE1C2C41546961DAE0EC7E8977D9B58FD95A9FDE6AC792E6897C57906165)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/T4wUMS8VTmaQcXpelqqf9w/zh-cn_image_0000002838484027.png?HW-CC-KV=V1&HW-CC-Date=20261218T232730Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA62298CE68A4DEE974EBBF9C203042B71C2EF4B7F3A11B2EF33D5F6AB0468A0)
 
 **说明** 
 
@@ -293,4 +293,4 @@ content_hash: sha256:db0debe6ad38f94f264c65ae7e7ffc81426c81cbd08c9da6a291799b5fa
 
 ## 运行效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/5vpBgBWcRuehvnTcY8BXuw/zh-cn_image_0000002834385313.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145715Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D7CAA097DFC696F841E4566E667552D85E4314AA1DEBCD4B92F3F6D0252DA44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Nz0b_CGeTz6bfUxkNBt9bA/zh-cn_image_0000002810364100.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232730Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C04D53A9DAB9FC562ACAFFB009DE1CCB36D0A32D6E11B07855183B88D167916)

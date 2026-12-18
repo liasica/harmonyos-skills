@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-high-perfo
 title: 高性能JSON解析
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 对象序列化性能优化 > 高性能JSON解析
 category: best-practices
-scraped_at: 2026-12-16T17:15:24+08:00
+scraped_at: 2026-12-19T07:35:34+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:3edf7caa35dfd09cb26c14012e7172e53078ae8f4a83c3f6ed2e3faca7dd3d5f
+content_hash: sha256:d0881b9f16ebbcfd3b02108196b0f6fd7a88bbdd8d0a0996ba535a107455c334
 ---
 
 ## 概述
@@ -244,7 +244,7 @@ TurboTransJSON库在大文件解析方面采用了以下技术：
 | large json | 52.06MB/s | 9.51MB/s | 44.36MB/s |
 | huge json | 86.40MB/s | 18.90MB/s | 116.10MB/s |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/QAog5DJkRZWOGZP8pAqL5Q/zh-cn_image_0000002807502528.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=942E63382810974E99CC56979581FD9D8129CF71172E958A8341B2B56D047773)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ZpVk0-46QdWKFarntqcBDg/zh-cn_image_0000002838671663.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B927350195C42D3E5E2380B1EE36C31C0700B50F9F71946379E5C525EC869DB)
 
 **反序列化性能对比**
 
@@ -255,7 +255,7 @@ TurboTransJSON库在大文件解析方面采用了以下技术：
 | large json | 82.39MB/s | 57.49MB/s | 68.81MB/s |
 | huge json | 170.10MB/s | 140.40MB/s | 207.90MB/s |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/nVJMPwzJTICXMWlmRUPXJA/zh-cn_image_0000002807782520.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=098D2D3BB36ECF55F7DDB375D9B4EF2DB7CB02AA21DF2DE81DE9A884F758058C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/PLTqmdujTPqmFWZi8OoOAw/zh-cn_image_0000002838551649.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=4494D0BED1AFBDC705E1B522F32ADCE1081B00095D499049FE4FF140257CA4ED)
 
 通过上述比对数据发现：
 

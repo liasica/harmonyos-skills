@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-
 title: AR Engine
 breadcrumb: API参考 > 图形 > AR Engine（AR引擎服务） > C API > 模块 > AR Engine
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:56+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:520dcfe44e4e9b434934fd453e0f1867b5985f8d4e3f24fa6bdf3524a3b85235
+scraped_at: 2026-12-19T07:34:10+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:260a7d333cb4e85f81e1192f55d0c17e4cfbd926fd8e261c3c76ae35fcfbc289
 ---
 
 ## 概述
@@ -791,13 +791,13 @@ enum AREngine_ARAddAugmentedImageReason
   | [1, 1.5) | Excellent |
 * 分辨率：
 
-  以640\*480为基准，按比例计算。如：选取图像分辨率为320\*240，以基准分辨率计算其比值为0.5，对应评价Fit。
+  以640\*480为基准，按比例计算。如：选取图像分辨率为480\*360，以基准分辨率计算其比值为0.5625，对应评价Fit。
 
   | 图像分辨率比值 | 评价 |
   | --- | --- |
   | [0, 0.2] | Invalid |
   | (0.2, 0.3] | Bad |
-  | (0.35, 0.45] | Unfit |
+  | (0.3, 0.45] | Unfit |
   | (0.45, 0.7] | Fit |
   | (0.7, 0.9] | Good |
   | (0.9, ∞) | Excellent |
@@ -1114,7 +1114,7 @@ enum AREngine_ARPlaneType
 | --- | --- |
 | ARENGINE\_PLANE\_FACING\_HORIZONTAL\_UPWARD | 朝上的水平面（例如地面和桌面平台）。 |
 | ARENGINE\_PLANE\_FACING\_HORIZONTAL\_DOWNWARD | 朝下的水平面（例如天花板）。 |
-| ARENGINE\_PLANE\_FACING\_VERTICAL | 垂直的水平面（例如墙壁）。 |
+| ARENGINE\_PLANE\_FACING\_VERTICAL | 垂直平面（例如墙壁）。 |
 | ARENGINE\_PLANE\_FACING\_INVALID | 无效或不支持的平面类型。这可能是由于环境变化、光线条件或其他因素导致。 |
 
 ### AREngine\_ARPointOrientationMode
@@ -4457,6 +4457,15 @@ AREngine_ARStatus HMS_AREngine_ARFaceLandmark_AcquireVertices2D(const AREngine_A
 | landmark | 当前人脸的关键点对象，参见[AREngine\_ARFaceLandmark](arengine-capi-arengine.md#arengine_arfacelandmark)。 |
 | outData | 人脸关键点2D位姿信息。 |
 
+**返回：**
+
+接口执行状态，参见[AREngine\_ARStatus](arengine-capi-arengine.md#arengine_arstatus)。
+
+| 状态码 | 状态信息 |
+| --- | --- |
+| ARENGINE\_SUCCESS | 成功状态。 |
+| ARENGINE\_ERROR\_INVALID\_ARGUMENT | 无效参数状态。如方法入参为空或非法。 |
+
 ### HMS\_AREngine\_ARFaceLandmark\_AcquireVertices3D
 
 ```cpp
@@ -6532,7 +6541,7 @@ AREngine_ARStatus HMS_AREngine_ARSemanticDense_AcquireCubeData(const AREngine_AR
 | 名称 | 描述 |
 | --- | --- |
 | session | 与AR Engine服务交互的[AREngine\_ARSession](arengine-capi-arengine.md#arengine_arsession)对象。 |
-| semanticDenseData | 高精几何重建对象数据集合，参见[AREngine\_ARSemanticDenseData](arengine-capi-arengine.md#arengine_arsemanticdensedata)。 |
+| semanticDenseData | 高精几何重建对象数据的集合，参见[AREngine\_ARSemanticDenseData](arengine-capi-arengine.md#arengine_arsemanticdensedata)。 |
 | outCubeData | 返回高精几何重建对象数据中立方体的数据，参见[AREngine\_ARSemanticDenseCubeData](arengine-struct-arsemanticdensecubedata.md)。 |
 
 **返回：**
@@ -6563,7 +6572,7 @@ AREngine_ARStatus HMS_AREngine_ARSemanticDense_AcquireCubeDataSize(const AREngin
 | 名称 | 描述 |
 | --- | --- |
 | session | 与AR Engine服务交互的[AREngine\_ARSession](arengine-capi-arengine.md#arengine_arsession)对象。 |
-| semanticDenseData | 高精几何重建对象数据集合，参见[AREngine\_ARSemanticDenseData](arengine-capi-arengine.md#arengine_arsemanticdensedata)。 |
+| semanticDenseData | 高精几何重建对象数据的集合，参见[AREngine\_ARSemanticDenseData](arengine-capi-arengine.md#arengine_arsemanticdensedata)。 |
 | outSize | 返回[AREngine\_ARSemanticDenseData](arengine-capi-arengine.md#arengine_arsemanticdensedata)对象中立方体数量的大小。 |
 
 **返回：**
@@ -6594,7 +6603,7 @@ AREngine_ARStatus HMS_AREngine_ARSemanticDense_AcquirePointData(const AREngine_A
 | 名称 | 描述 |
 | --- | --- |
 | session | 与AR Engine服务交互的[AREngine\_ARSession](arengine-capi-arengine.md#arengine_arsession)对象。 |
-| semanticDenseData | 高精几何重建对象数据集合，参见[AREngine\_ARSemanticDenseData](arengine-capi-arengine.md#arengine_arsemanticdensedata)。 |
+| semanticDenseData | 高精几何重建对象数据的集合，参见[AREngine\_ARSemanticDenseData](arengine-capi-arengine.md#arengine_arsemanticdensedata)。 |
 | outPointData | 返回高精几何重建对象数据中稠密点云的数据，参见[AREngine\_ARSemanticDensePointData](arengine-struct-arsemanticdensepointdata.md)。 |
 
 **返回：**
@@ -6625,7 +6634,7 @@ AREngine_ARStatus HMS_AREngine_ARSemanticDense_AcquirePointDataSize(const AREngi
 | 名称 | 描述 |
 | --- | --- |
 | session | 与AR Engine服务交互的[AREngine\_ARSession](arengine-capi-arengine.md#arengine_arsession)对象。 |
-| semanticDenseData | 稠密点云的数据集合，参见[AREngine\_ARSemanticDenseData](arengine-capi-arengine.md#arengine_arsemanticdensedata)。 |
+| semanticDenseData | 高精几何重建对象数据的集合，参见[AREngine\_ARSemanticDenseData](arengine-capi-arengine.md#arengine_arsemanticdensedata)。 |
 | outSize | 返回[AREngine\_ARSemanticDenseData](arengine-capi-arengine.md#arengine_arsemanticdensedata)对象中稠密点云数量的大小。 |
 
 **返回：**

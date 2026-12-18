@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-hopping
 title: 概述
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 概述
 category: best-practices
-scraped_at: 2026-12-16T17:15:13+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:a865ff11b4ccaaa0514ab9346bf6e2ac3971139acbfbe0c53ab5d6e6ebf21036
+scraped_at: 2026-12-19T07:35:20+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:5903f89eccedfe6908ffd2dee404814d697bad086d95af7c00954686b305788e
 ---
 
 随着全场景多设备的生活方式不断深入，用户拥有的设备数量日益增加。不同设备可以在适宜的场景下提供更优质的体验，如手表便于即时信息查看，电视则提供沉浸式观影体验。然而，每种设备的使用场景存在局限，例如，在电视上输入文本相较于移动设备而言，体验较差。当多个设备通过分布式操作系统能够相互感知、进而整合成一个超级终端时，设备间就可以取长补短、相互帮助，为用户提供更加自然流畅的分布式体验。
@@ -42,7 +42,7 @@ content_hash: sha256:a865ff11b4ccaaa0514ab9346bf6e2ac3971139acbfbe0c53ab5d6e6ebf
 
 自由流转依赖于HarmonyOS提供的分布式运行环境，底层依托分布式软总线，解决设备发现、连接、组网等痛点，打通1+8+N互联互通能力，对外提供硬件、数据、应用三个维度的跨设备访问能力，应用开发只需遵循框架并适配应用层提供的API，就能实现设备之间的跨端迁移和多端协同。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/GfYA1lmRR1eDKPkgOR5jxA/zh-cn_image_0000002835546821.png?HW-CC-KV=V1&HW-CC-Date=20261216T091513Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A5469B3DC0D7F5E5010933EB8AF1AB58EF15DF6E0DB020C16FC53158942AD2B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/2Vai020IT7KfFCa7xen_xA/zh-cn_image_0000002810427094.png?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=89095647DCB0EBC0C3C41014BA44229B9879F14F5DD28CA57082C20AB4ED9C8A)
 
 ### 特性
 
@@ -50,9 +50,9 @@ content_hash: sha256:a865ff11b4ccaaa0514ab9346bf6e2ac3971139acbfbe0c53ab5d6e6ebf
 | --- | --- | --- | --- |
 | 跨端迁移 | 应用接续 | 指当用户在一个设备上操作某个应用时，可以在另一个设备的同一个应用中快速切换，并无缝衔接上一个设备的应用体验。 | 可参考[应用接续概述](bpta-continue-cast.md)。 |
 | 多端协同 | 跨设备拖拽 | 跨设备拖拽提供跨设备的键鼠共享能力，支持在平板或电脑类型的任意两台设备之间拖拽文件、文本。 | 跨设备拖拽功能只需接入拖拽即可实现，可参考[统一拖拽](bpta-unified-drag-and-drop.md)实现，效果如[跨设备拖拽](bpta-distribute-drag-cast.md)。 |
-| 跨设备剪贴板 | 当用户拥有多台设备时，可以通过跨设备剪贴板的功能，在A设备的应用上复制一段文本，粘贴到B设备的应用中，高效地完成多设备间的内容共享。 | 跨设备剪贴板功能只需接入剪贴板即可实现，可参考[跨设备剪贴板](bpta-distributed-pasteboard-cast.md)实现。 |
-| 跨设备互通 | 跨设备互通提供跨设备的相机、扫描、图库访问能力，平板或电脑设备可以调用手机的相机、扫描、图库等功能。 | 可参考[跨设备互通特性简介](../harmonyos-guides/servicecollaboration-service-overview.md)实现。 |
-| 投屏 | 可在系统镜像投屏后，获取投屏设备信息，实现扩展屏模式的投播，实现双屏协作的能力。 | 可参考[扩展屏投播开发指导](../harmonyos-guides/avsession-extended-screen.md)实现。 |
-| 投播 | 使用媒体播控，可以简单高效地将音频投放到其他HarmonyOS设备上播放，如在手机上播放的音频，可以投到电脑设备上继续播放。 | 若实现音乐类投播可参考[音频投播](bpta-audio-cast.md)实践实现，视频类投播参考[视频投播](bpta-vdeocast.md)实践实现。 |
-| 隔空传送 | Share Kit新推出隔空传送分享，支持用户通过“一抓一放”实现跨端传输。 | 可以参考[隔空传送快速分享](bpta-application-gesture-share.md)实现。 |
-| 碰一碰分享 | Share Kit推出碰一碰分享，支持用户通过碰一碰发起跨端分享，可实现传输图片、共享Wi-Fi等。 | 若实现笔记、购物信息、长视频短视频一碰分享，或碰一碰游戏组队，可参考[碰一碰链接分享](bpta-application-knock-video-share.md)实现，若实现一碰发送/接收文件，可参考[碰一碰文件分享](bpta-application-knock-file-share.md)。 |
+|  | 跨设备剪贴板 | 当用户拥有多台设备时，可以通过跨设备剪贴板的功能，在A设备的应用上复制一段文本，粘贴到B设备的应用中，高效地完成多设备间的内容共享。 | 跨设备剪贴板功能只需接入剪贴板即可实现，可参考[跨设备剪贴板](bpta-distributed-pasteboard-cast.md)实现。 |
+|  | 跨设备互通 | 跨设备互通提供跨设备的相机、扫描、图库访问能力，平板或电脑设备可以调用手机的相机、扫描、图库等功能。 | 可参考[跨设备互通特性简介](../harmonyos-guides/servicecollaboration-service-overview.md)实现。 |
+|  | 投屏 | 可在系统镜像投屏后，获取投屏设备信息，实现扩展屏模式的投播，实现双屏协作的能力。 | 可参考[扩展屏投播开发指导](../harmonyos-guides/avsession-extended-screen.md)实现。 |
+|  | 投播 | 使用媒体播控，可以简单高效地将音频投放到其他HarmonyOS设备上播放，如在手机上播放的音频，可以投到电脑设备上继续播放。 | 若实现音乐类投播可参考[音频投播](bpta-audio-cast.md)实践实现，视频类投播参考[视频投播](bpta-vdeocast.md)实践实现。 |
+|  | 隔空传送 | Share Kit新推出隔空传送分享，支持用户通过“一抓一放”实现跨端传输。 | 可以参考[隔空传送快速分享](bpta-application-gesture-share.md)实现。 |
+|  | 碰一碰分享 | Share Kit推出碰一碰分享，支持用户通过碰一碰发起跨端分享，可实现传输图片、共享Wi-Fi等。 | 若实现笔记、购物信息、长视频短视频一碰分享，或碰一碰游戏组队，可参考[碰一碰链接分享](bpta-application-knock-video-share.md)实现，若实现一碰发送/接收文件，可参考[碰一碰文件分享](bpta-application-knock-file-share.md)。 |

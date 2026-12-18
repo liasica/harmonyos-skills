@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 多设备功能开发
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备功能开发 > 多设备功能开发
 category: best-practices
-scraped_at: 2026-10-29T08:03:18+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:f2919d0926259fda24c0e672cce97904f13b876966f25f6914cca837afee50b0
+scraped_at: 2026-12-19T07:35:28+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:04685809310ede9ca0dd54bec86335e2e6707612f97cd62c15fa18f7c69d7d16
 ---
 
 应用开发至少包含两部分工作： UI页面开发和底层功能开发（部分需要联网的应用还会涉及服务端开发）。前面章节介绍了如何解决页面适配的问题，本章节主要介绍应用如何解决设备系统能力差异的兼容问题。
@@ -55,14 +55,14 @@ content_hash: sha256:f2919d0926259fda24c0e672cce97904f13b876966f25f6914cca837afe
 
 DevEco Studio会根据创建的工程所支持的设备自动配置联想能力集和要求能力集，同时也支持开发者修改。
 
-```screen
+```json
 {
     "devices": {
-        "general": [            
+        "general": [
             "default",
             "tablet"
         ],
-        "custom": [            
+        "custom": [
             {
                 "Custom Device": [
                     "SystemCapability.Communication.SoftBus.Core"
@@ -70,14 +70,14 @@ DevEco Studio会根据创建的工程所支持的设备自动配置联想能力�
             }
         ]
     },
-    "development": {             
+    "development": {
         "addedSysCaps": [
             "SystemCapability.Communication.NFC.Core"
         ]
     },
-    "production": {              
-        "addedSysCaps": [],      
-        "removedSysCaps": []     
+    "production": {
+        "addedSysCaps": [],
+        "removedSysCaps": []
     }
 }
 ```

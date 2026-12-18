@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unified-data-
 title: 标准化数据定义概述
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 标准化数据定义 > 标准化数据定义概述
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:51+08:00
+scraped_at: 2026-12-19T07:27:02+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:a1e77a874a943feb5ed11d88bbf6fedf256391ad36caf78aae7fe4a6836dcb1d
+content_hash: sha256:5003d1993371dcba9e38c30a7e0c0192e357abd135dca0e372abca10c2029ee1
 ---
 
 设备、应用交互的核心在于数据的互通，高效的数据互通基础是共识。为了降低应用/业务数据交互成本，促进数据生态建设，统一数据管理框架（UDMF）提供了标准化数据定义作为统一的HarmonyOS数据语言，用于构建跨应用、跨设备的统一数据标准与交互共识。
@@ -26,6 +26,6 @@ UDMF标准化数据定义包括[标准化数据类型](uniform-data-type-descrip
 
 在设备、应用交互过程中，一次交互会存在多条记录，每条记录可能存在不同的表达形式（即样式），因此提出了多样式数据概念。在交互过程中，数据提供方提供记录的不同数据样式，数据使用方获取到数据后，根据业务需要从记录中获取样式数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/f_x7YTxJRZufH9wG7MV9nA/zh-cn_image_0000002834464215.png?HW-CC-KV=V1&HW-CC-Date=20261215T145650Z&HW-CC-Expire=31536000000&HW-CC-Sign=20C6BED44E7522D94642117123C364DA57100FC99E1D6640A876D804F440BB1B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/do-xNoOhRoq5iJI2DteFHA/zh-cn_image_0000002838522901.png?HW-CC-KV=V1&HW-CC-Date=20261218T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=60867C03D9BFB180AA8FCFA0FD058732C208BB39010011644F0F8771D8F6E96A)
 
 在上图中，不同的UnifiedRecord表示不同的记录，不同记录之间承载的内容是不一致的；在同一个UnifiedRecord中，同一内容以不同的样式存储，丰富了数据的表现形式。

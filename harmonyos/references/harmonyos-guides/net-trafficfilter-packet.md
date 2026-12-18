@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/net-trafficfi
 title: 过滤网络报文(C/C++)
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 管理网络 > 过滤网络报文(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:51+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:5c3e704def909a0a2970339f4235fc777927db95f3a928b8039f41f5a8600294
+scraped_at: 2026-12-19T07:27:50+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:4592eeafe6d91f0b4c259046488967c8b369e0193a145e3e02da3adeada57f51
 ---
 
 ## 场景介绍
@@ -78,7 +78,7 @@ libnet_trafficfilter.so
 
 1. 在源文件中编写调用该API的代码，实现报文控制器的创建。
 
-   使用[OH\_TrafficFilter\_CreatePacketController](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_createpacketcontroller)接口创建报文控制器。其中group\_id用于标识控制器的分组，priority控制规则优先级，packetCopyMode与 packetCopyLen用于配置NFQueue（Netfilter Queue，内核与用户态交互报文拷贝的队列机制）报文拷贝模式与长度，nfqueueMaxlen与nfqueueFlags用于设置队列长度与标志位。
+   使用[OH\_TrafficFilter\_CreatePacketController()](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_createpacketcontroller)接口创建报文控制器。其中group\_id用于标识控制器的分组，priority控制规则优先级，packetCopyMode与 packetCopyLen用于配置NFQueue（Netfilter Queue，内核与用户态交互报文拷贝的队列机制）报文拷贝模式与长度，nfqueueMaxlen与nfqueueFlags用于设置队列长度与标志位。
 
    ```
    // 报文控制器创建：解析 JS 入参并创建 NFQueue 报文控制器
@@ -207,7 +207,7 @@ libnet_trafficfilter.so
    ```
 2. 添加报文过滤规则。规则中可配置源/目的IP、端口、接口、UID、MAC、TCP标志位以及连接跟踪状态。
 
-   使用[OH\_TrafficFilter\_AddPacketRule](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_addpacketrule)接口向指定控制器添加规则。OH\_TrafficFilter\_FilterRule支持以下匹配条件：
+   使用[OH\_TrafficFilter\_AddPacketRule()](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_addpacketrule)接口向指定控制器添加规则。OH\_TrafficFilter\_FilterRule支持以下匹配条件：
 
    * **IP匹配**：不限制、单个、CIDR（无类别域间路由，支持如192.168.1.0/24的网络前缀）、范围（192.168.1.0~192.168.1.10）、多个（192.168.1.0,192.168.1.100，...）。
    * **端口匹配**：不限制、单个、范围（如端口5050~8080）、多个（5050,5051,8081，...）。
@@ -275,7 +275,7 @@ libnet_trafficfilter.so
    ```
 3. 注册报文回调，在回调中根据报文信息返回放行或丢弃决策。
 
-   使用[OH\_TrafficFilter\_RegisterPacketCallback](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_registerpacketcallback) 接口注册回调函数。回调运行在非JS线程，如需将报文信息展示到ArkTS层，需通过napi\_threadsafe\_function 创建线程安全函数，在回调中调用napi\_call\_threadsafe\_function将数据转发到ArkTS线程。
+   使用[OH\_TrafficFilter\_RegisterPacketCallback()](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_registerpacketcallback) 接口注册回调函数。回调运行在非JS线程，如需将报文信息展示到ArkTS层，需通过napi\_threadsafe\_function 创建线程安全函数，在回调中调用napi\_call\_threadsafe\_function将数据转发到ArkTS线程。
 
    ```
    // 注册报文回调：将内核报文通过线程安全函数转发到JS层
@@ -336,9 +336,9 @@ libnet_trafficfilter.so
 
    测试完成后，建议按**注销回调 → 清除规则 → 销毁控制器**的顺序释放资源，避免清理过程中仍有报文进入回调。
 
-   * 使用[OH\_TrafficFilter\_UnregisterPacketCallback](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_unregisterpacketcallback)注销回调。
-   * 使用[OH\_TrafficFilter\_ClearPacketRule](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_clearpacketrule)清除该控制器上的所有规则。
-   * 使用[OH\_TrafficFilter\_DestroyPacketController](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_destroypacketcontroller)销毁控制器并释放资源。
+   * 使用[OH\_TrafficFilter\_UnregisterPacketCallback()](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_unregisterpacketcallback)注销回调。
+   * 使用[OH\_TrafficFilter\_ClearPacketRule()](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_clearpacketrule)清除该控制器上的所有规则。
+   * 使用[OH\_TrafficFilter\_DestroyPacketController()](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_destroypacketcontroller)销毁控制器并释放资源。
 
    ```
    static napi_value UnregisterPacketCallbackNapi(napi_env env, napi_callback_info info)

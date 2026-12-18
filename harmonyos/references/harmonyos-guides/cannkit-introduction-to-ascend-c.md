@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-intro
 title: AscendC简介
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > AscendC简介
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:26+08:00
+scraped_at: 2026-12-19T07:28:57+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:e41e1de632c8f1522d21623c3f96145acecb5a701e05db2ab07efe47f8a289ab
+content_hash: sha256:2fc525531710b20f0025b9a12bc817ebe5cc3de220da4ff0a7f631f32f6bd78f
 ---
 
 ## 概述
 
 AscendC是CANN Kit针对算子开发场景推出的编程语言，遵循C和C++标准规范，匹配开发者开发习惯；通过多层接口抽象、自动并行计算、孪生调试等关键技术，提高算子开发效率，助力AI开发者低成本完成算子开发和模型调优部署。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ajTkA0tmSZCqwAnCEQ_jPA/zh-cn_image_0000002834386481.png?HW-CC-KV=V1&HW-CC-Date=20261215T145826Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD0BC15DEB36FA4A1858045971812178A1DE40D7430DC379ED94C5FFCF13395A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/b7JXU7lOSHa12Uctk8cnCw/zh-cn_image_0000002810365258.png?HW-CC-KV=V1&HW-CC-Date=20261218T232856Z&HW-CC-Expire=31536000000&HW-CC-Sign=215F88100D05108ABE254768C4D49F0F41465124CCBC8BE40951D2CF32301163)
 
 使用AscendC进行自定义算子开发的突出优势有：
 

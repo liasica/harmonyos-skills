@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-deve
 title: UI开发（ArkTS声明式开发范式）概述
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > UI开发（ArkTS声明式开发范式）概述
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:56+08:00
+scraped_at: 2026-12-19T07:27:08+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:dafe3732d1633ced4f38b1aff420c8d7b71c4e7ac046253394ad3a1e65097820
+content_hash: sha256:dd234f25bec3c1db4a2cc608b3046000a5815dc0fc6543975eea1346b973cd1e
 ---
 
 基于ArkTS的声明式开发范式的方舟开发框架是一套开发极简、高性能、支持跨设备的UI开发框架，提供了构建应用UI所必需的能力，主要包括：
@@ -54,7 +54,7 @@ content_hash: sha256:dafe3732d1633ced4f38b1aff420c8d7b71c4e7ac046253394ad3a1e650
 
 **图1** 整体架构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/mFFlfmYbSn6Py35WRM-fVA/zh-cn_image_0000002806144506.png?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=9297FC4A37966DEA3BAB18BB3F1216B3891AD117E67340C25B62AC0A4C302C7C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/gXu1eciyR5iFtfhveXK-_w/zh-cn_image_0000002810523040.png?HW-CC-KV=V1&HW-CC-Date=20261218T232707Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BE3E137EC3D6F484D4EFF159D97C5A6AA90B5C6BBAC75F651CF2B4FA0AC35AC)
 
 * **声明式UI前端**
 

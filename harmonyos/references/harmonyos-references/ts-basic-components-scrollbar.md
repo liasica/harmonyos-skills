@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: ScrollBar
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > ScrollBar
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:01+08:00
+scraped_at: 2026-12-19T07:30:44+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:7c388844f4548324d9c74e6f8e662936d68f77e3199f66967ac1354be826e61d
+content_hash: sha256:feb614dd9f2c452a93fbb2a6a6cc291ece38a8430927ee58c22f5dae429dd4bd
 ---
 
 滚动条组件ScrollBar，用于配合可滚动组件使用，如[ArcList](ts-container-arclist.md)、[List](ts-container-list.md)、[Grid](ts-container-grid.md)、[Scroll](ts-container-scroll.md)、[WaterFlow](ts-container-waterflow.md)，提供可视化的滚动指示和控制能力，支持自定义滚动条样式。
@@ -165,7 +165,7 @@ struct ScrollBarExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/oTaQ4XbIReetKTPJDcaBMw/zh-cn_image_0000002805987286.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150000Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEF9B3058CDC3CE30BE14BD57FF984C93CBBAD1A3532322B5E434BE61A0D8EA7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/INhBPr9cT1uot8HQO95X3Q/zh-cn_image_0000002838525647.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED8DBF1A1520336DF99B9EE44B585B6F6DFF42DA92AB83A507A53C73DED1EC80)
 
 ## 示例2（不设置子节点）
 
@@ -212,7 +212,7 @@ struct ScrollBarExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ov14PInJSna9M1etywv_ww/zh-cn_image_0000002834466973.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150000Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AB45E5DBA96A5EE2220A5D18DCE0F8220AC897484C97174205C7AD238547173)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/epu-qvr8RsWeROj8TA3DcA/zh-cn_image_0000002810525744.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B16F8A9BC8B704F53E8B04B24D7B7C60DEA0D672E8ECEB0F25BAC0851023CC1)
 
 ## 示例3（支持嵌套滚动）
 
@@ -284,4 +284,4 @@ struct StickyNestedScroll {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/xn12OTcAQbSRJRN5N7cSVQ/zh-cn_image_0000002806147220.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150000Z&HW-CC-Expire=31536000000&HW-CC-Sign=D24F70FDB39F1B9694FF50AEC22A7BC9945467AAF8D154E1EAD1F066BF9964B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/NPD3HB0nQ4WGQfey6kPlZQ/zh-cn_image_0000002838485677.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CD595BCEB6978305F2F04892C0F8ABBC8DD95102E20C51CA3A32E3BF3A688B4)

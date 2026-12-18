@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: switch
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 基础组件 > switch
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:24+08:00
+scraped_at: 2026-12-19T07:31:10+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:5ef15054fe9ab4ea0ba6a77107c841980729cddf78608399f42bdbf68326cf98
+content_hash: sha256:0e052430e4e31a97547bfd7c599ab986c4a324acb630cc37f8516868745218eb
 ---
 
 **说明** 
@@ -124,4 +124,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/VQafseajQD-TB0YhyJf1KA/zh-cn_image_0000002805987882.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150023Z&HW-CC-Expire=31536000000&HW-CC-Sign=4786EDD03D739008A81BC4C5A9D6FCCA3CC56558384B7BC1A79FFB3FAA330EBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/gGusJ2YYQ8iKips5o7nplQ/zh-cn_image_0000002838526243.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233110Z&HW-CC-Expire=31536000000&HW-CC-Sign=79D2FBBFF82EC6110AFC83DF67930D1B743D2687A5331606BE3ADA12669C3ABA)

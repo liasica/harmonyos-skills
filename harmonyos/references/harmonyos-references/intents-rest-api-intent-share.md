@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/intents-r
 title: 意图共享
 breadcrumb: API参考 > AI > Intents Kit（意图框架服务） > REST API > 意图共享
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:18+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:6c45d0a074247b0f567431cde048c7d6695cbd88bed8d3107021c4f64fcbd96d
+scraped_at: 2026-12-19T07:35:11+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:bd01e656b76d664a7d1827b10288fba11e958240dc4b1a19f918bc572499dae8
 ---
 
 ## 功能介绍
@@ -84,7 +84,7 @@ content_hash: sha256:6c45d0a074247b0f567431cde048c7d6695cbd88bed8d3107021c4f64fc
 | **成员名称** | **是否必选** | **类型** | **描述** | **取值范围** |
 | --- | --- | --- | --- | --- |
 | identifier | 是 | String | 事件的唯一标识。 | 正则Pattern：[a-zA-Z0-9-]{1,64}。 |
-| intentEntityInfo | 是 | Object | 意图实体。 | 意图实体的其他信息，表示为一个或多个键值对。其中键的类型为字符，值的类型为Object，键和值的取值范围因意图名称而异，具体请参考[各垂域意图Schema](../service/intents-schema-0000001901962713.md)。 |
+| intentEntityInfo | 是 | Object | 意图实体。 | 意图实体的其他信息，表示为一个或多个键值对。其中键的类型为字符，值的类型为Object，键和值的取值范围因意图名称而异，具体请参考[各垂域意图Schema](../doccenter-celia/intents-schema-0000002762846649.md)。 |
 
 其中，**x-appid**和**Authorization**的获取步骤如下所述：
 
@@ -124,7 +124,7 @@ x-event-type: USER
 
 以ViewRepayment意图为例，完整的请求体样例如下：
 
-```json5
+```yaml
 POST /open-ability/v2/service-events/notify HTTP/1.1
 Host: hag.cloud.huawei.com
 Content-Type: application/json
@@ -198,7 +198,7 @@ Content-Type: application/json
 * 调用成功，响应码为200，响应体为空。
 * 调用失败，响应码为400，以生失效时间无效错误为例，响应体格式如下：
 
-  ```json
+  ```yaml
   HTTP/1.1 400 Bad Request
   Content-Type: application/json
 
@@ -217,7 +217,7 @@ Content-Type: application/json
   + 调用出错（网关验证开发者权限失败），响应码为403，响应体为空。
   + 调用失败，响应码为404，表示外部推送的sid没有获取到对应的uid，响应体格式如下：
 
-    ```json
+    ```yaml
     HTTP/1.1 404 Bad Request
     Content-Type: application/json
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-persiste
 title: 通过键值型数据库实现数据持久化 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 应用数据持久化 > 通过键值型数据库实现数据持久化 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:46:52+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:75fbaea61f2b2ebde54771b4bc016d2bd9bce512cc3e90b1d864a92546d8af22
+scraped_at: 2026-12-19T07:27:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:717803981dcb337bd5f1912103e04028b5b8b2e2d5e6bafcfb41b033d2b70d5f
 ---
 
 ## 场景介绍
@@ -52,7 +52,7 @@ content_hash: sha256:75fbaea61f2b2ebde54771b4bc016d2bd9bce512cc3e90b1d864a92546d
    const context = EntryAbility.getContext();
 
    // ...
-     public CreateKvManager = (() => {
+     public createKvManager = (() => {
        Logger.info('CreateKvManager start');
        if (typeof (kvManager) === 'undefined') {
          const kvManagerConfig: distributedKVStore.KVManagerConfig = {
@@ -74,7 +74,7 @@ content_hash: sha256:75fbaea61f2b2ebde54771b4bc016d2bd9bce512cc3e90b1d864a92546d
 2. 使用getKVStore()方法创建并获取键值数据库。示例代码如下所示：
 
    ```typescript
-   public GetKvStore = (() => {
+   public getKvStore = (() => {
      Logger.info('GetKvStore start');
      if (kvManager === undefined) {
        Logger.info('KvManager not initialized');
@@ -131,7 +131,7 @@ content_hash: sha256:75fbaea61f2b2ebde54771b4bc016d2bd9bce512cc3e90b1d864a92546d
 3. 使用on()方法订阅分布式数据变化，如需关闭订阅分布式数据变化，调用[off('dataChange')](../harmonyos-references/js-apis-distributedkvstore.md#offdatachange)关闭。示例代码如下所示：
 
    ```typescript
-   public On = (() =>{
+   public on = (() =>{
      Logger.info('On start');
      if(kvStore === undefined) {
        Logger.info('On: kvStore not initialized');
@@ -150,7 +150,7 @@ content_hash: sha256:75fbaea61f2b2ebde54771b4bc016d2bd9bce512cc3e90b1d864a92546d
 4. 调用put()方法向键值数据库中插入数据。示例代码如下所示：
 
    ```typescript
-   public Put = (() => {
+   public put = (() => {
      Logger.info('Put start');
      if (kvStore === undefined) {
        Logger.info('Put: kvStore not initialized');
@@ -180,7 +180,7 @@ content_hash: sha256:75fbaea61f2b2ebde54771b4bc016d2bd9bce512cc3e90b1d864a92546d
 5. 调用get()方法获取指定键的值。示例代码如下所示：
 
    ```typescript
-   public Get = (() => {
+   public get = (() => {
      Logger.info('Get start');
      if (kvStore === undefined) {
        Logger.info('Get: kvStore not initialized');
@@ -204,7 +204,7 @@ content_hash: sha256:75fbaea61f2b2ebde54771b4bc016d2bd9bce512cc3e90b1d864a92546d
 6. 调用delete()方法删除指定键值的数据。示例代码如下所示：
 
    ```typescript
-   public Delete = (() => {
+   public delete = (() => {
      Logger.info('DeleteData start');
      if (kvStore === undefined) {
        Logger.info('DeleteData: kvStore not initialized');
@@ -228,7 +228,7 @@ content_hash: sha256:75fbaea61f2b2ebde54771b4bc016d2bd9bce512cc3e90b1d864a92546d
 7. 调用closeKVStore()方法通过storeId的值关闭指定的分布式键值数据库。示例代码如下所示：
 
    ```typescript
-   public CloseKVStore = (()=>{
+   public closeKVStore = (()=>{
      Logger.info('CloseKVStore start');
      if (kvManager === undefined) {
        Logger.info('KvManager not initialized');
@@ -253,7 +253,7 @@ content_hash: sha256:75fbaea61f2b2ebde54771b4bc016d2bd9bce512cc3e90b1d864a92546d
 8. 调用deleteKVStore()方法通过storeId的值删除指定的分布式键值数据库。示例代码如下所示：
 
    ```typescript
-   public DeleteKvStore = (()=>{
+   public deleteKVStore = (()=>{
      Logger.info('DeleteKvStore start');
      if (kvManager === undefined) {
        Logger.info('KvManager not initialized');

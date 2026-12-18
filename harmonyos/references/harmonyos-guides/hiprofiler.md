@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiprofiler
 title: hiprofiler
 breadcrumb: 指南 > 系统 > 调测调优 > 调试命令 > hiprofiler
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:45+08:00
+scraped_at: 2026-12-19T07:28:06+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:dbf030d9a6e15820b3ebe8305f0ed67f509d40989685011442d90f6ef8469f72
+content_hash: sha256:b332401965e5d54373b2af8331651ba6fe422c4200ca5877fc29fad3f151c9c9
 ---
 
 ## Hiprofiler简介
@@ -29,7 +29,7 @@ Hiprofiler工具对标业界调优工具，并提供更多能力，比如[跨语
 4. hiprofilerd进程将调优数据以proto格式存储到文件，或者实时返回给PC端；
 5. PC端解析数据，生成泳道，展示获取到的调优数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/tibYR-fLSr-EftGjmKLXyA/zh-cn_image_0000002834385629.png?HW-CC-KV=V1&HW-CC-Date=20261215T145743Z&HW-CC-Expire=31536000000&HW-CC-Sign=30F326C30E2C8A1E7EFE496B9DBF15EF8FC68485F4BFC05962EF66C29284CFF5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/EKvd5vTpS_aBpqmxV9BB3w/zh-cn_image_0000002810364414.png?HW-CC-KV=V1&HW-CC-Date=20261218T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AE893806BDAEA43207878961999F6B98DC5F6C10714EBAB0215974D7D699E42)
 
 ## 命令行说明
 
@@ -246,7 +246,7 @@ $ hiprofiler_cmd \
 CONFIG
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ag7c7v2USJyQmMr8xaRMtA/zh-cn_image_0000002805985938.png?HW-CC-KV=V1&HW-CC-Date=20261215T145743Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CC5CA68C4211B70FED3D753A1B4A6E46E750CCA9ECD4577F181F9DEB88D7BA4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/fXPkYiPsSQ2ei98j1fI0ag/zh-cn_image_0000002838524311.png?HW-CC-KV=V1&HW-CC-Date=20261218T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=E40834DAD427315AE39D3D71AC984C0837EC5C3EB3AFB2A97DC0FA73EB7CE9A8)
 
 开启dwarf回栈和跨语言回栈（可以展示出native -> js ->native的栈）：
 
@@ -292,7 +292,7 @@ $ hiprofiler_cmd \
 CONFIG
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/uSs3tnPEQX-Ks7881XcaVg/zh-cn_image_0000002834465621.png?HW-CC-KV=V1&HW-CC-Date=20261215T145743Z&HW-CC-Expire=31536000000&HW-CC-Sign=F53595B8188754390C3FCE53ADE17C1D950DAF9A89B9560F005BD0C0E3C6D4B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/oNMKyiTUSgimdUosJg_TxA/zh-cn_image_0000002810524410.png?HW-CC-KV=V1&HW-CC-Date=20261218T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=62D06E1C83BE701424DC77934318CD34DA2C0D233F1D4FC402AE9241590FAF04)
 
 开启统计模式，在此模式下，栈数据会周期性展示：
 
@@ -337,7 +337,7 @@ $ hiprofiler_cmd \
 CONFIG
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/h4xm2o6PTaq8J-wozPDNzw/zh-cn_image_0000002806145872.png?HW-CC-KV=V1&HW-CC-Date=20261215T145743Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E2EAA17FAA004CEE8F51AA03658824E7D8D94D391681ADBF067F02D241FD055)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/eH-FW9d2R9CtMvVX7K9Kmg/zh-cn_image_0000002838484343.png?HW-CC-KV=V1&HW-CC-Date=20261218T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=52159BBE7D0DA3BB7BADAB4C362FEE9DAD6CF4A05055DEBC7820BAB1694868F0)
 
 开启非统计模式，在此模式下，栈数据不会周期性展示：
 
@@ -381,7 +381,7 @@ $ hiprofiler_cmd \
 CONFIG
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/3vduplowTBKjhpNmztRkow/zh-cn_image_0000002834385631.png?HW-CC-KV=V1&HW-CC-Date=20261215T145743Z&HW-CC-Expire=31536000000&HW-CC-Sign=99742A3C35FC1AD98399761E3C14F63CD0293060FADEC011D70BA0EA7E2F3B24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/Pt5hQP1kQHWLdT6totl7fg/zh-cn_image_0000002810364416.png?HW-CC-KV=V1&HW-CC-Date=20261218T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5D982A2F64AE7B26153AEB779D4B2ADF6600CD6F745D6FC859885DFF71BAB30)
 
 ### ftrace plugin插件
 
@@ -438,7 +438,7 @@ CONFIG
 
 点击binder transaction右边的箭头，可以跳转到binder对端的进程或线程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/E5vCvx5zSBGgz9jSFeD7Xg/zh-cn_image_0000002805985940.png?HW-CC-KV=V1&HW-CC-Date=20261215T145743Z&HW-CC-Expire=31536000000&HW-CC-Sign=0791304D957F12CF9DDBF55216A69AD1E1D1C3331F2E1BF797F8DB9272EDE38E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/E33y2PXYTFWhVZsJOWgVWw/zh-cn_image_0000002838524313.png?HW-CC-KV=V1&HW-CC-Date=20261218T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=80279EE0E44D08A94DEA8002481CE76F20B6C6901A60BE242C1F5DBB76EECDD6)
 
 ### memory plugin插件
 
@@ -543,11 +543,11 @@ CONFIG
 
 此命令读取系统的内存的基本统计信息。执行命令后，通过hdc file recv /data/local/tmp/hiprofiler\_data.htrace命令将文件导出到当前目录，然后通过smartperf打开并解析。结果示例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/KzHduSqST7ejH8PI6vGTKA/zh-cn_image_0000002834465623.png?HW-CC-KV=V1&HW-CC-Date=20261215T145743Z&HW-CC-Expire=31536000000&HW-CC-Sign=89AB41BC24A946E6B79A900DE14EF2035A56DB25A65CE527FA5C0915333B6591)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Sfe5rSqGROO-udUWGYzzgA/zh-cn_image_0000002810524412.png?HW-CC-KV=V1&HW-CC-Date=20261218T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=CADBD87F2C2A1B72C022C82000888900F7D0A7E376F0DD86FDFB5F9B25698262)
 
 通过DevEco Studio 的工具获得内存的数据：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/jLxsF1cnRIK5gIzxtDfFoA/zh-cn_image_0000002806145874.png?HW-CC-KV=V1&HW-CC-Date=20261215T145743Z&HW-CC-Expire=31536000000&HW-CC-Sign=45F1E97A81727435775E31BDE27552113FF50318A9E368AAD9154B2357924A72)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/w8hGfA0mSLi5AevRB8CD2A/zh-cn_image_0000002838484345.png?HW-CC-KV=V1&HW-CC-Date=20261218T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=2680B965BEB12321F52316A6A01840DEC5E29F19DE438D4D9803AF3250B0C9F7)
 
 通过DevEco->profiler->Allocation工具，选择Memory泳道，可以使用profiler的memory plugin功能。上图展示了框选时间段的进程smaps内存信息。
 
@@ -562,7 +562,7 @@ CONFIG
 
 **结果分析**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/27hnS5a_Tie3XCgJPgyAdw/zh-cn_image_0000002834385633.png?HW-CC-KV=V1&HW-CC-Date=20261215T145743Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D76A3923CAEF39545CF29E8CC3C291AAAA5B227BA9F303C08AD48A0BDA54635)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/A-huMyuuSpKwhME7pC8w5g/zh-cn_image_0000002810364418.png?HW-CC-KV=V1&HW-CC-Date=20261218T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=8589B4214BB109384670F9865DFB55CA16AE31C825D2BC2DC98ABA37CE7EC031)
 
 通过DevEco->profiler->real time monitor工具，可以获取相关进程能耗数据。
 
@@ -628,7 +628,7 @@ CONFIG
 
 此命令读取cpu的基本统计信息。执行命令后，通过hdc file recv /data/local/tmp/hiprofiler\_data.htrace命令将文件导出到当前目录，然后通过smartperf打开并解析。结果示例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/pcntMFxbQauHsUxRG6rU6w/zh-cn_image_0000002805985942.png?HW-CC-KV=V1&HW-CC-Date=20261215T145743Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCB53F981EB9DEE963DA8C4DBBF963BA7D12F5EC238A525CFE3F529B3109EC27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/MtbmUeH7ROCNac3Ig37TRA/zh-cn_image_0000002838524315.png?HW-CC-KV=V1&HW-CC-Date=20261218T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=660BDD05AC64E90458CB04A8A96AD74FC98A89A2F42DF46F9AC1D8DF7FCFA485)
 
 ### diskio plugin插件
 
@@ -681,7 +681,7 @@ CONFIG
 
 此命令读取disk io的基本统计信息。执行命令后，通过hdc file recv /data/local/tmp/hiprofiler\_data.htrace将文件导出到当前目录，然后通过smartperf打开并解析。结果示例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/RwqLy59_SVmKMuL6SItVzA/zh-cn_image_0000002834465625.png?HW-CC-KV=V1&HW-CC-Date=20261215T145743Z&HW-CC-Expire=31536000000&HW-CC-Sign=E35C59A49D4352114A91D241A323BFB487B57026257FB19A78A7F02D30CED471)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/KUbhuvqJTJa3q6yWIKMM3g/zh-cn_image_0000002810524414.png?HW-CC-KV=V1&HW-CC-Date=20261218T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BEBA41D342E52C99737E82BBF295F8D32784D6E14C5AD76143BE322A903B723)
 
 ### hidump plugin插件
 
@@ -698,7 +698,7 @@ CONFIG
 
 该插件暂时不支持smartperf工具方式的trace数据解析，只支持DevEco Studio模式下的trace数据解析。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/yvAsISFeRa2FmnwKVVX35A/zh-cn_image_0000002806145876.png?HW-CC-KV=V1&HW-CC-Date=20261215T145743Z&HW-CC-Expire=31536000000&HW-CC-Sign=00AD060B2B2C3DCEB9B56CE624658E0963F925AA28BE708D1FB99129A85A85C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/OWP4K9pBSwGdsWVzP7dBJQ/zh-cn_image_0000002838484347.png?HW-CC-KV=V1&HW-CC-Date=20261218T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=156E56AAE428D065CA78CBBCC9CE235E4DC912C70FC667C48FBA61185867FDAC)
 
 ### hisysevent plugin插件
 
@@ -743,7 +743,7 @@ CONFIG
 
 此命令示例抓取所有hisysevent订阅事件信息。执行命令后，通过hdc file recv /data/local/tmp/hiprofiler\_data.htrace将文件导出到当前目录，然后通过smartperf打开并解析。结果示例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/RH9erUFhSBKwoNL4R4dbWg/zh-cn_image_0000002834385635.png?HW-CC-KV=V1&HW-CC-Date=20261215T145743Z&HW-CC-Expire=31536000000&HW-CC-Sign=35278B10E9A514C849B30F4CE52B334B298A9E735882892B94BCDAC9A4A2E7CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/SgyTZdR-S8SZi-Uqjbcp6Q/zh-cn_image_0000002810364420.png?HW-CC-KV=V1&HW-CC-Date=20261218T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=52EB4480E0CBC6A2DAB1D70792B0A92522DE7C399F0410E41D6DCDA2AB8A609E)
 
 ### network plugin插件
 
@@ -803,7 +803,7 @@ CONFIG
 
 此命令示例抓取整机网络数据信息。执行命令后，通过hdc file recv /data/local/tmp/hiprofiler\_data.htrace将文件导出到当前目录，然后通过smartperf打开并解析。结果示例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/kEEhq4srTyaafikMTyW_6w/zh-cn_image_0000002805985944.png?HW-CC-KV=V1&HW-CC-Date=20261215T145743Z&HW-CC-Expire=31536000000&HW-CC-Sign=048534EAF08F0EBA1A8B48BA975612B6D7680CB2A7E2AB6475892219F3BA5FB6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/N4xK38jCTO65vXCGcGGtDw/zh-cn_image_0000002838524317.png?HW-CC-KV=V1&HW-CC-Date=20261218T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=897549DD72F0F8D3D903325CBEE77DDBC9FB4D028A1705C3A37908CA938952A9)
 
 ### network profiler插件
 
@@ -1281,7 +1281,7 @@ C0 B7 E0 8F 5A 00 00 00 40 00 00 00 00 00 00 00
 
 使用hiprofiler\_cmd命令时，显示Service not started。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/5oOdBtIQR6WcjXcpvot-dA/zh-cn_image_0000002834465627.png?HW-CC-KV=V1&HW-CC-Date=20261215T145743Z&HW-CC-Expire=31536000000&HW-CC-Sign=B40586BE6A1690B631E6AE262D8F32ACACD2963B73DF11E60799F087BEF5795F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/QbH0ZtFzTrCX5OXGX1oOQA/zh-cn_image_0000002810524416.png?HW-CC-KV=V1&HW-CC-Date=20261218T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AC8DE3D6800438268406AEDFAF88931585A5B0BA5512742A0425EC8AAFA37BE)
 
 **可能原因&解决方法**
 

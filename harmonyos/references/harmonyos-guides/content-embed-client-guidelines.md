@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/content-embed
 title: 客户端应用开发
 breadcrumb: 指南 > 应用框架 > Content Embed Kit（内容嵌入服务） > 客户端应用开发
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:14+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:55ccc3dbce1bbeae34ff366d1bd11eb7a7864485e6bc2300b6b00f3dfc61f48e
+scraped_at: 2026-12-19T07:27:28+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:86f68fa27dc4d8f7cef792d35c8df3c3e37ed5a6cb1611ec883fd45194c77f2b
 ---
 
 ## 场景介绍
@@ -32,22 +32,22 @@ OE客户端应用指嵌入其他文档的应用，通过调用OE框架层[conten
 
 | 接口名称 | 功能描述 |
 | --- | --- |
-| OH\_ContentEmbed\_CreateDocumentByFile | 通过被嵌入文档路径创建[OE文档](content-embed-kit-terminology.md#oe文档)。 |
-| OH\_ContentEmbed\_CreateDocumentByOEid | 通过[OEID](content-embed-kit-terminology.md#oeid)创建OE文档。 |
-| OH\_ContentEmbed\_LoadDocumentFromFile | 通过已存在的[OE格式文件](content-embed-kit-terminology.md#oe格式文件)加载OE文档。 |
-| OH\_ContentEmbed\_CreateExtensionProxy | 创建[客户端OE对象](content-embed-kit-terminology.md#客户端oe对象)。 |
-| OH\_ContentEmbed\_DestroyExtensionProxy | 销毁客户端OE对象，释放相关资源。 |
-| OH\_ContentEmbed\_Proxy\_RegisterOnUpdateFunc | 向客户端OE对象注册OE文档更新时的回调函数。 |
-| OH\_ContentEmbed\_Proxy\_RegisterOnErrorFunc | 向客户端OE对象注册OE文档触发错误时的回调函数。 |
-| OH\_ContentEmbed\_Proxy\_RegisterOnEditingFinishedFunc | 向客户端OE对象注册OE文档编辑完成时的回调函数。 |
-| OH\_ContentEmbed\_Proxy\_RegisterOnExtensionStoppedFunc | 向客户端OE对象注册[OE Extension](content-embed-kit-terminology.md#oe-extension)停止时的回调函数。 |
-| OH\_ContentEmbed\_Proxy\_StartWork | 客户端通过客户端OE对象与Object Editor服务跨进程通信，启动OE Extension组件，并创建服务端OE对象。 |
-| OH\_ContentEmbed\_Proxy\_StopWork | 客户端通过客户端OE对象与Object Editor服务跨进程通信，销毁服务端OE对象，释放资源。 |
-| OH\_ContentEmbed\_Proxy\_GetSnapshot | 从客户端OE对象获取当前OE文档的快照图像，用于预览或缩略图显示。 |
-| OH\_ContentEmbed\_Proxy\_DoEdit | 客户端通过客户端OE对象与OE Extension组件跨进程通信，通知服务端启动UIAbility编辑OE文档。 |
-| OH\_ContentEmbed\_Proxy\_GetDocument | 从客户端OE对象获取其关联的OE文档对象。 |
-| OH\_ContentEmbed\_Document\_Read | 从OE文档中读取OE格式文件数据，存入buffer。 |
-| OH\_ContentEmbed\_DestroyDocument | 销毁OE文档对象，释放资源。 |
+| [OH\_ContentEmbed\_CreateDocumentByFile()](../harmonyos-references/capi-content-embed-document-h.md#oh_contentembed_createdocumentbyfile) | 通过被嵌入文档路径创建[OE文档](content-embed-kit-terminology.md#oe文档)。 |
+| [OH\_ContentEmbed\_CreateDocumentByOEid()](../harmonyos-references/capi-content-embed-document-h.md#oh_contentembed_createdocumentbyoeid) | 通过[OEID](content-embed-kit-terminology.md#oeid)创建OE文档。 |
+| [OH\_ContentEmbed\_LoadDocumentFromFile()](../harmonyos-references/capi-content-embed-document-h.md#oh_contentembed_loaddocumentfromfile) | 通过已存在的[OE格式文件](content-embed-kit-terminology.md#oe格式文件)加载OE文档。 |
+| [OH\_ContentEmbed\_CreateExtensionProxy()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_createextensionproxy) | 创建[客户端OE对象](content-embed-kit-terminology.md#客户端oe对象)。 |
+| [OH\_ContentEmbed\_DestroyExtensionProxy()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_destroyextensionproxy) | 销毁客户端OE对象，释放相关资源。 |
+| [OH\_ContentEmbed\_Proxy\_RegisterOnUpdateFunc()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronupdatefunc) | 向客户端OE对象注册OE文档更新时的回调函数。 |
+| [OH\_ContentEmbed\_Proxy\_RegisterOnErrorFunc()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronerrorfunc) | 向客户端OE对象注册OE文档触发错误时的回调函数。 |
+| [OH\_ContentEmbed\_Proxy\_RegisterOnEditingFinishedFunc()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeroneditingfinishedfunc) | 向客户端OE对象注册OE文档编辑完成时的回调函数。 |
+| [OH\_ContentEmbed\_Proxy\_RegisterOnExtensionStoppedFunc()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronextensionstoppedfunc) | 向客户端OE对象注册[OE Extension](content-embed-kit-terminology.md#oe-extension)停止时的回调函数。 |
+| [OH\_ContentEmbed\_Proxy\_StartWork()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_startwork) | 客户端通过客户端OE对象与Object Editor服务跨进程通信，启动OE Extension组件，并创建服务端OE对象。 |
+| [OH\_ContentEmbed\_Proxy\_StopWork()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_stopwork) | 客户端通过客户端OE对象与Object Editor服务跨进程通信，销毁服务端OE对象，释放资源。 |
+| [OH\_ContentEmbed\_Proxy\_GetSnapshot()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_getsnapshot) | 从客户端OE对象获取当前OE文档的快照图像，用于预览或缩略图显示。 |
+| [OH\_ContentEmbed\_Proxy\_DoEdit()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_doedit) | 客户端通过客户端OE对象与OE Extension组件跨进程通信，通知服务端启动UIAbility编辑OE文档。 |
+| [OH\_ContentEmbed\_Proxy\_GetDocument()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_getdocument) | 从客户端OE对象获取其关联的OE文档对象。 |
+| [OH\_ContentEmbed\_Document\_Read()](../harmonyos-references/capi-content-embed-document-h.md#oh_contentembed_document_read) | 从OE文档中读取OE格式文件数据，存入buffer。 |
+| [OH\_ContentEmbed\_DestroyDocument()](../harmonyos-references/capi-content-embed-document-h.md#oh_contentembed_destroydocument) | 销毁OE文档对象，释放资源。 |
 
 ## 开发步骤
 

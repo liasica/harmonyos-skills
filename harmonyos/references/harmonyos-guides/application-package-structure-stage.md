@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-p
 title: 应用程序包结构
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 应用程序包基础知识 > 应用程序包结构
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:45+08:00
+scraped_at: 2026-12-19T07:26:53+08:00
 doc_updated_at: 2026-06-12
-content_hash: sha256:abfad2f2ba1ee2e15c305d24872edf49ecb8640b4baff8ba18bb9c017012b628
+content_hash: sha256:7347edca3605eb0bc731354a59efad1dcb946d1432d40869879fb8210bc86101
 ---
 
 为了让开发者能对应用程序包在不同阶段的形态有更加清晰的认知，分别对开发态、编译态、发布态的应用程序结构展开介绍。
@@ -16,7 +16,7 @@ content_hash: sha256:abfad2f2ba1ee2e15c305d24872edf49ecb8640b4baff8ba18bb9c01701
 
 **图1** 项目工程结构示意图（以实际为准）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/cpzpZefdRd2NGfoTViOtyw/zh-cn_image_0000002805984456.png?HW-CC-KV=V1&HW-CC-Date=20261215T145645Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DC25BF33CE5906C0258FE189080F9281EA8F559B9DBD2411925C2648754EF5E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/SX7ZpXzjS1GKfhQNRpaifg/zh-cn_image_0000002810362930.png?HW-CC-KV=V1&HW-CC-Date=20261218T232653Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9690D1A9F85A74A5C404ED5E51B990BB918CBF7FB297644FF9C17F5B90EFA89)
 
 **说明** 
 
@@ -38,7 +38,7 @@ content_hash: sha256:abfad2f2ba1ee2e15c305d24872edf49ecb8640b4baff8ba18bb9c01701
 
 **图2** 开发态与编译态的工程结构视图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/YAoUpc9mTIqgpRoyNcehvg/zh-cn_image_0000002834464143.png?HW-CC-KV=V1&HW-CC-Date=20261215T145645Z&HW-CC-Expire=31536000000&HW-CC-Sign=594F512E014AC4004DEF52ED35EF498C8180E2C3B912526EA50CBA04D3BFAF22)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/XM0Ufqh7RNuLdyf8YryqEw/zh-cn_image_0000002838522829.png?HW-CC-KV=V1&HW-CC-Date=20261218T232653Z&HW-CC-Expire=31536000000&HW-CC-Sign=D59EF14130B28B19E2BBF505772AB41FC016A0980D80923F419D0B9E482C69FF)
 
 从开发态到编译态，Module文件变更如下：
 
@@ -59,4 +59,4 @@ content_hash: sha256:abfad2f2ba1ee2e15c305d24872edf49ecb8640b4baff8ba18bb9c01701
 
 **图3** 编译发布与上架部署流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/SCJlZS7ZTXWoFZ6icHEKvg/zh-cn_image_0000002806144390.png?HW-CC-KV=V1&HW-CC-Date=20261215T145645Z&HW-CC-Expire=31536000000&HW-CC-Sign=D481E978661C430FC4F1EE53F91561D2A51A04D385730B0A86BB630924F69CEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/OVW6XIsBQUO1pFqcHv4ytA/zh-cn_image_0000002810522924.png?HW-CC-KV=V1&HW-CC-Date=20261218T232653Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B53FD44EB91AD7C307815D2E3A811DC51F0C6F6392142339FF04EF387DAAC7A)

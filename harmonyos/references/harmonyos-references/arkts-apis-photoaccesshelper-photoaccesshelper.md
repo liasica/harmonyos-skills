@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (PhotoAccessHelper)
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS API > @ohos.file.photoAccessHelper (相册管理模块) > Interface (PhotoAccessHelper)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:21+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:5a898853baa90d00bf005d669c56f6e1b26e3bebab1efbee686cbf1fb097ba1c
+scraped_at: 2026-12-19T07:34:04+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:7ee5504ee4b98493f1b9d0925a65a9f70f4e22728f1dbedc6a52ea3232919c13
 ---
 
 PhotoAccessHelper提供图片和视频资源的访问管理能力，支持获取、创建、删除媒体资产，管理相册，监听资产变化等操作。
@@ -122,8 +122,8 @@ getAssets(options: FetchOptions): Promise<FetchResult<PhotoAsset>>
 | --- | --- |
 | 201 | Permission denied.  适用版本：20+ |
 | 13900012 | Permission denied.  适用版本：10-19 |
-| 13900020 | Invalid argument. |
-| 14000011 | System inner fail. |
+| 13900020 | Invalid parameter. Possible causes:  1. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs.  2. The number of arguments is invalid.  3. The argument list is empty.  4. The object is not a valid instance.  5. PhotoAccessHelper object is not a valid instance obtained through the proper API.  6. The callback parameter type does not match, expected AsyncCallback.  7. Invalid fetchColumns: contains unknown column name. |
+| 14000011 | MediaLibrary inner fail. Possible causes:  1.The FetchOptions parameter is invalid, the predicates property is not a valid data predicates object.  2.The predicates in FetchOptions contain invalid content or operations, please check if the predicates are valid.  3.The fetchColumns in FetchOptions contain invalid column names, please refer to PhotoKeys for valid column names.  4.Database query failed, possible causes: (1)Database exception; (2)IPC timeout. Please retry and check logs.  5.Query returned an empty result set. |
 
 **示例：**
 
@@ -254,8 +254,8 @@ createAsset(photoType: PhotoType, extension: string, options: CreateOptions, cal
 | 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 | 201 | Permission denied.  适用版本：11+ |
 | 13900012 | Permission denied.  适用版本：10 |
-| 13900020 | Invalid argument. |
-| 14000011 | System inner fail. |
+| 13900020 | Invalid parameter. Possible causes:  1. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs.  2. The number of arguments is invalid.  3. The argument list is empty.  4. The object is not a valid instance.  5. PhotoAccessHelper object is not a valid instance obtained through the proper API.  6. The callback parameter type does not match, expected AsyncCallback.  7. Failed to get the photoType parameter, please check the parameter type.  8. The photoType parameter is not a valid number type.  9. Invalid file type, must be IMAGE or VIDEO.  10. Failed to parse the extension parameter, please check if it is a valid string.  11. Failed to get the options parameter type, please check if it is an object.  12. Failed to parse CreateOptions, please check the options parameter.  13. Server returned an invalid argument error.  14. Failed to get the photoType parameter. |
+| 14000011 | MediaLibrary inner fail. Possible causes:  1. The photoType parameter is not a valid PhotoType enum value, must be IMAGE or VIDEO.  2. The extension parameter is not a valid string, please check if it is a valid file extension.  3. The options parameter is invalid, please check if it is a valid CreateOptions object.  4. Failed to create the asset, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs. |
 
 **示例：**
 

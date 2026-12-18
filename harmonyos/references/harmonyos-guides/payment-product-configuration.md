@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-produ
 title: （可选）特定场景配置操作
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 开发准备 > （可选）特定场景配置操作
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:16+08:00
+scraped_at: 2026-12-19T07:28:45+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:0201e163898556e1ea8aa7996bae4a48fa6543bf72c228b185e9712f3cd7f63a
+content_hash: sha256:d496e356440a6a8a1f847bfac0a5232faa4fd61e8ec25e7ae76108e025818cc9
 ---
 
 如涉及以下场景，需提前完成相关产品的开通或配置操作。如不涉及，请直接跳转[下一章节](payment-config-agc.md)。
@@ -29,7 +29,7 @@ content_hash: sha256:0201e163898556e1ea8aa7996bae4a48fa6543bf72c228b185e9712f3cd
 
 如需要生成及下载账单，需商户在[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/)入网时设置的管理员先在“[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/) > 商户中心 > 产品功能 > 功能设置”中开启“账单接口获取开关”，开启后**次日开始生成**前一日的账单。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/F6SHdifYRS-ymQ-b4F08qg/zh-cn_image_0000002834386285.png?HW-CC-KV=V1&HW-CC-Date=20261215T145816Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F050A7D9ED91CB13A4F65C9903CC57C3DA181BD999B79C04C1B19CD310337D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/I2VbBiMLRwqDqrCKtfAkdg/zh-cn_image_0000002810365066.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DEAA22C13F7D79BB7D653C38D924C2C703650708C0CABB1B33816744BBAF6DB)
 
 涉及商户：直连商户、服务商、平台类商户
 

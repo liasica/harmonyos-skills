@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 使用GWP-ASan检测内存错误
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 地址越界类问题检测 > 使用GWP-ASan检测内存错误
 category: best-practices
-scraped_at: 2026-12-16T17:15:25+08:00
+scraped_at: 2026-12-19T07:35:37+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:f5d74fe318177a71d916c6a0dfed40a29c89be0351b632f21f318e7559c5c98a
+content_hash: sha256:db4a2d4a0663cff586e5c8c81702d8e27f5f90dc884dbc4b8b81217d4efa9211
 ---
 
 GWP-ASan的能力概述和检测原理可参看[地址越界检测能力概述](../doccenter-app-quality/bpta-stability-address-sanitizer-overview.md)以及[GWP-ASan检测原理](../doccenter-app-quality/bpta-stability-address-sanitizer-principle.md#section555616291854)，适用于运行态商用场景。
@@ -22,7 +22,7 @@ ASan、TSan、UBSan、HWASan、GWP-ASan不能同时开启，五个只能开启�
 
 在app.json5中添加"GWPAsanEnabled": true配置，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/omvfI-c2TcqItBy-Q_lbMw/zh-cn_image_0000002835662985.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=A58FF7F7B11D8F0376FD2E7257444F573DA3ABF1AF60AFFBE1FA8954C457C23B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/4Epg1lHyTC-E25Fzx6M3HA/zh-cn_image_0000002810391654.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C67494C13958A18EBADE3339976A83DC78C3AE412D187E41EAFF8254DA54E8E)
 
 开启GWP-ASan检测后，如果应用发生地址越界问题，且该问题正好被GWP-ASan采样监控，GWP-ASan会记录地址越界事件并且使进程崩溃，开发者可以通过订阅地址越界事件来获取相关信息，请参考：[地址越界事件介绍](../harmonyos-guides/hiappevent-watcher-address-sanitizer-events.md)。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-r
 title: 公共说明
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 公共说明
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:04+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:05671231eff56539b10d826c478c122b76ffb6d7992d21eb82aaef5520940d1e
+scraped_at: 2026-12-19T07:34:54+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:9607712cea872a0c10aee5d8e8da5e0198c7f8422da88ecc79725d6c9b338d7f
 ---
 
 ## HTTPS安全要求
@@ -57,7 +57,7 @@ HTTP METHOD方式为GET的接口请求，请求URL如涉及参数拼接，拼接
 
    具体可参考[示例代码](https://gitcode.com/HarmonyOS_Samples/paymentkit-sample-code-serverdemo-java)引入华为支付提供[Maven依赖（pay-java）](../harmonyos-guides/payment-server-connect.md#集成maven依赖)中SignStringUtil.java类的signString方法，排序拼接结果示例如下：
 
-   ```json
+   ```http
    "allocationType=DELAY_ORDER_ALLOCATION&callbackUrl=https://www.xxxxxx.com/hw/pay/callback&currency=CNY&mercNo=xxxxxx&mercOrderNo=xxxxxx&totalAmount=2&tradeSummary=杂志报刊"
    ```
 3. 签名：调用给定算法对排序后的串完成签名。

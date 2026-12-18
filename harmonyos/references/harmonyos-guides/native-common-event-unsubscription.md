@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-common
 title: 取消订阅公共事件（C/C++）
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 进程线程通信 > 使用公共事件进行进程间通信 > 取消订阅公共事件（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:47+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0b8fbdc4cd4a5b0ccb823eb55fa346829078881b4bffa45ecd7a9b1bb5884b0a
+scraped_at: 2026-12-19T07:27:52+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:57dafcc23e82a9488c337e48937dd705e12d3731c1250f6b24896dc93834446d
 ---
 
 ## 场景介绍
@@ -45,7 +45,11 @@ content_hash: sha256:0b8fbdc4cd4a5b0ccb823eb55fa346829078881b4bffa45ecd7a9b1bb58
    void Unsubscribe(CommonEvent_Subscriber *subscriber)
    {
        // 通过传入订阅者来退订事件
-       int32_t ret = OH_CommonEvent_UnSubscribe(subscriber);
+       CommonEvent_ErrCode ret = OH_CommonEvent_UnSubscribe(subscriber);
+       if (ret != COMMONEVENT_ERR_OK) {
+           OH_LOG_Print(LOG_APP, LOG_ERROR, 1, "CES_TEST", "OH_CommonEvent_UnSubscribe failed, ret <%{public}d>.", ret);
+           return;
+       }
        OH_LOG_Print(LOG_APP, LOG_INFO, 1, "CES_TEST", "OH_CommonEvent_UnSubscribe ret <%{public}d>.", ret);
    }
    ```

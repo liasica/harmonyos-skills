@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-fence-
 title: GPU/CPU内存访问同步操作开发指南 (C/C++)
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 图形缓冲区 > GPU/CPU内存访问同步操作开发指南 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:13+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0ffeca605188e8954072a8d0a3672e0baaaab33e5434f8e5a3ec4c972f02f026
+scraped_at: 2026-12-19T07:28:23+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f14c7b236b644244ab7ff1303878402a2cb1be6c32f6f02e5df0fc449df5d51f
 ---
 
 ## 场景介绍
@@ -54,15 +54,15 @@ libnative_fence.so
    ```
    sigset_t mask;
    sigemptyset(&mask);
-   sigaddset(&mask, SIGINT); // Monitor SIGINT signal (Ctrl C)
-   sigaddset(&mask, SIGURG); // Generated when urgent data or out of band data arrives at the socket
+   sigaddset(&mask, SIGINT); // 将 SIGINT 信号（Ctrl+C 产生的中断信号）加入监听集合
+   sigaddset(&mask, SIGURG); // 将 SIGURG 信号加入监听集合（当套接字收到紧急数据/带外数据时产生）
    sigprocmask(SIG_BLOCK, &mask, NULL);
    int sfd = signalfd(-1, &mask, 0);
    ```
 2. **判断传入的fenceFd是否合法**。
 
    ```
-   bool isValid = OH_NativeFence_IsValid(INVALID_FD);
+   isValid = OH_NativeFence_IsValid(sfd);
    if (!isValid) {
        DRAWING_LOGW("fenceFd is invalid");
    }
@@ -72,7 +72,7 @@ libnative_fence.so
    ```
    constexpr uint32_t TIMEOUT_MS = 5000;
    // ...
-   bool result = OH_NativeFence_Wait(INVALID_FD, TIMEOUT_MS);
+   result2= OH_NativeFence_Wait(sfd, TIMEOUT_MS);
    ```
 4. **调用OH\_NativeFence\_WaitForever阻塞接口，等待fence完成后进行下一步操作**。
 

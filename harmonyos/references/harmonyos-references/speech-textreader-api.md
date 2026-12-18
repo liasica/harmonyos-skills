@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/speech-te
 title: TextReader（朗读控件）
 breadcrumb: API参考 > AI > Speech Kit（场景化语音服务） > ArkTS API > TextReader（朗读控件）
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:47+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:efc73cca3bae77eec67828665fde0ca5f38a14a41fb8116de63d03382ea759a3
+scraped_at: 2026-12-19T07:35:15+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:955683338143a6903a0a94156f127d12e78e5ec692341d7ee8a20e1f5f95873e
 ---
 
 朗读控件使用AI能力将文本实时转化成语音并进行朗读，支持多种语言、音色和语速调节，适用于一些新闻、教育、阅读类文本内容浏览类APP，帮助用户在如驾驶、运动等一些不方便直接浏览文本内容的场景下，通过文本朗读来高效获取信息。支持多种播放模式，如Minibar，播放面板等。
@@ -59,8 +59,8 @@ init(context: common.BaseContext, readParams: ReaderParam): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 201 | Permission verification failed: The app lacks permission to keep running in the background. (Permission: ohos.permission.KEEP\_BACKGROUND\_RUNNING) |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 201 | Permission denied. Interface caller does not have permission ohos.permission.KEEP\_BACKGROUND\_RUNNING. |
+| 401 | Parameter error. |
 | 1010600011 | Initialize failed. |
 
 **示例：**
@@ -135,7 +135,7 @@ start(readInfoList: ReadInfo[], articleId?: string): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 | 1010600012 | The TextReader is not initialized. |
 | 1010600013 | Text-to-speech engine error. |
 | 1010600014 | AudioRenderer play error. |
@@ -209,7 +209,7 @@ start(readInfoList: ReadInfo[], articleId: string | undefined, startParams: Star
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 | 1010600012 | The TextReader is not initialized. |
 | 1010600013 | Text-to-speech engine error. |
 | 1010600014 | AudioRenderer play error. |
@@ -320,7 +320,7 @@ resetParam(paramName: ResetParamType) : void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -689,7 +689,7 @@ queryReadState(id?: string): ReadState
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -731,7 +731,7 @@ setArticleContent(id: string, content?: string): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -771,7 +771,7 @@ setArticle(readInfo: ReadInfo): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -830,7 +830,7 @@ loadMore(readInfos: ReadInfo[], isEnd: boolean): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -959,7 +959,7 @@ queryReadStateByCategoryId(categoryId: string): ReadState
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 ```typescript
 import { TextReader } from '@kit.SpeechKit';
@@ -978,7 +978,9 @@ on(type: 'setArticle', callback: Callback<string>): void
 
 注册设置文章回调函数，点击文章或者切换文章时，若目标文章内容为空（bodyInfo值为空）时，触发该回调执行。
 
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+**说明** 
+
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1001,7 +1003,7 @@ on(type: 'setArticle', callback: Callback<string>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1044,7 +1046,7 @@ off(type: 'setArticle', callback?: Callback<string>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1064,7 +1066,9 @@ on(type: 'clickArticle', callback: Callback<string>): void
 
 注册点击事件回调函数，点击标题时，触发该回调执行。
 
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+**说明** 
+
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1087,7 +1091,7 @@ on(type: 'clickArticle', callback: Callback<string>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1130,7 +1134,7 @@ off(type: 'clickArticle', callback?: Callback<string>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1150,7 +1154,9 @@ on(type: 'clickAuthor', callback: Callback<string>): void
 
 注册点击事件回调函数，点击作者时，触发该回调执行。
 
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+**说明** 
+
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1173,7 +1179,7 @@ on(type: 'clickAuthor', callback: Callback<string>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1216,7 +1222,7 @@ off(type: 'clickAuthor', callback?: Callback<string>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1236,7 +1242,9 @@ on(type: 'clickNotification', callback: Callback<string>): void
 
 注册点击事件回调函数，点击通知栏时，触发该回调执行。
 
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+**说明** 
+
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1259,7 +1267,7 @@ on(type: 'clickNotification', callback: Callback<string>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1302,7 +1310,7 @@ off(type: 'clickNotification', callback?: Callback<string>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1322,7 +1330,9 @@ on(type: 'showPanel', callback: Callback<void>): void
 
 注册拉起播放面板回调函数，拉起播放面板时，触发该回调执行。
 
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+**说明** 
+
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1345,7 +1355,7 @@ on(type: 'showPanel', callback: Callback<void>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1388,7 +1398,7 @@ off(type: 'showPanel', callback?: Callback<void>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1409,7 +1419,9 @@ on(type: 'hidePanel', callback: Callback<void>): void
 
 注册收回播放面板回调函数，收回播放面板时，触发该回调执行。
 
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+**说明** 
+
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1432,7 +1444,7 @@ on(type: 'hidePanel', callback: Callback<void>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1475,7 +1487,7 @@ off(type: 'hidePanel', callback?: Callback<void>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1496,7 +1508,9 @@ on(type: 'stop', callback: Callback<void>): void
 
 注册停止回调函数，调用stop时，触发该回调执行。
 
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+**说明** 
+
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1519,7 +1533,7 @@ on(type: 'stop', callback: Callback<void>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1562,7 +1576,7 @@ off(type: 'stop', callback?: Callback<void>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1582,7 +1596,9 @@ on(type:'release', callback: Callback<void>): void
 
 注册释放回调函数，调用release时，触发该回调执行。
 
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+**说明** 
+
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1605,7 +1621,7 @@ on(type:'release', callback: Callback<void>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1648,7 +1664,7 @@ off(type: 'release', callback?: Callback<void>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1668,7 +1684,9 @@ on(type: 'stateChange', callback: Callback<ReadState>): void
 
 注册状态变化回调函数，当前正在播放的文章状态变更时，触发该回调执行。
 
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+**说明** 
+
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1691,7 +1709,7 @@ on(type: 'stateChange', callback: Callback<ReadState>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1734,7 +1752,7 @@ off(type: 'stateChange', callback?: Callback<ReadState>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1754,7 +1772,9 @@ on(type: 'requestMore', callback: Callback<void>): void
 
 注册请求更多文章回调函数，拉到播放列表底端或播放到文章最后一篇，触发该回调执行。
 
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+**说明** 
+
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1777,7 +1797,7 @@ on(type: 'requestMore', callback: Callback<void>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1799,7 +1819,9 @@ on(type: 'requestMore', callback: Callback<string>): void
 
 注册请求更多文章回调函数，拉到播放列表底端或播放到文章最后一篇，触发该回调执行，返回用户自定义参数。
 
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+**说明** 
+
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1822,7 +1844,7 @@ on(type: 'requestMore', callback: Callback<string>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 ```typescript
 import { TextReader } from '@kit.SpeechKit';
@@ -1863,7 +1885,7 @@ off(type: 'requestMore', callback?: Callback<void>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1904,7 +1926,7 @@ off(type: 'requestMore', callback: Callback<string>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1924,7 +1946,9 @@ on(type: 'eventNotification' , callback: Callback<NotificationEvent>): void
 
 注册播控中心状态回调函数，播控中心状态发生变化时，触发该回调执行。
 
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+**说明** 
+
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1947,7 +1971,7 @@ on(type: 'eventNotification' , callback: Callback<NotificationEvent>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -1990,7 +2014,7 @@ off(type: 'eventNotification', callback?: Callback<NotificationEvent>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -2010,7 +2034,9 @@ on(type: 'eventPanel', callback: Callback<PanelEvent>): void
 
 注册播放面板状态回调函数，播放面板状态发生变化时，触发该回调执行。
 
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+**说明** 
+
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -2033,7 +2059,7 @@ on(type: 'eventPanel', callback: Callback<PanelEvent>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -2053,7 +2079,7 @@ try {
 
 off(type: 'eventPanel', callback?: Callback<PanelEvent>): void
 
-在on(type: 'eventPanel')函数调用之后使用，用于播放面板状态发生变化的回调函数。注销监听后，可以重新注册。使用callback异步回调。
+在on(type: 'eventPanel')函数调用之后使用，用于注销播放面板状态发生变化的回调函数。注销监听后，可以重新注册。使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -2076,7 +2102,7 @@ off(type: 'eventPanel', callback?: Callback<PanelEvent>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -2097,7 +2123,9 @@ on(type: 'eventReadList', callback: Callback<Array<ListEventState>>): void
 
 注册播报列表相关事件监听，点击播报列表图标时，触发该回调执行。
 
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+**说明** 
+
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -2120,7 +2148,7 @@ on(type: 'eventReadList', callback: Callback<Array<ListEventState>>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -2165,7 +2193,7 @@ off(type: 'eventReadList', callback?: Callback<Array<ListEventState>>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -2185,7 +2213,9 @@ on(type: 'readProgress', callback: Callback<ReadProgress>): void
 
 注册已播放时长相关事件监听，例如触发暂停、停止、播放完成、初始化ReaderParam设置的reportProgressPeriod的定时操作时，触发该回调执行。
 
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+**说明** 
+
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -2208,7 +2238,7 @@ on(type: 'readProgress', callback: Callback<ReadProgress>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 
@@ -2251,7 +2281,7 @@ off(type: 'readProgress', callback?: Callback<ReadProgress>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | Parameter error. |
 
 **示例：**
 

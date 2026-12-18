@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: Chip
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > Chip
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:17+08:00
+scraped_at: 2026-12-19T07:31:02+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:7dce641aaf9bfd07c6bb87279d4c146dc854a77b1068926097e888b200b54cc7
+content_hash: sha256:c97271173e9c24fc7be39f8a2e29f48006d36656fbcbf0c9d084723b53674a7a
 ---
 
 Chip组件用于标签展示和交互场景，支持自定义样式、图标、激活态等功能，适用于搜索框历史记录、邮件发送列表等场景，可快速实现标签的创建、删除和交互能力。
@@ -347,7 +347,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/jSf88oX3R6KDdSXb6usr6w/zh-cn_image_0000002834467435.png?HW-CC-KV=V1&HW-CC-Date=20261215T150015Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA1AFEB626DB320CBAE8676B5A53FE28F665E91AB8F6C0C8B578705661F3C2D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/1xU8sJ3dT8qJi9W_MHtzhg/zh-cn_image_0000002810526204.png?HW-CC-KV=V1&HW-CC-Date=20261218T233101Z&HW-CC-Expire=31536000000&HW-CC-Sign=6903D7CAFF4F6F0D6CDEEAEA9886769782FD8576B81879CFCA9C87E586D8816C)
 
 ### 示例2（设置默认后缀图标）
 
@@ -396,7 +396,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/HMaGj165Qfuky96Zz-cR9A/zh-cn_image_0000002806147680.png?HW-CC-KV=V1&HW-CC-Date=20261215T150015Z&HW-CC-Expire=31536000000&HW-CC-Sign=C948B1F927C4ECFFF676642DA0E742E95CA493A0DBA4C6E6E2C848263D821A6B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/-g5mBgtbRWKzissxUxcMkA/zh-cn_image_0000002838486137.png?HW-CC-KV=V1&HW-CC-Date=20261218T233101Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B4E8D0A932D37D5E093B112BC5B9B3F31830BE29CF6698D0CC1A1CC04B37EC3)
 
 ### 示例3（不显示后缀图标）
 
@@ -444,7 +444,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/wpfXsG12SpiCEwp7Mp07qg/zh-cn_image_0000002834387437.png?HW-CC-KV=V1&HW-CC-Date=20261215T150015Z&HW-CC-Expire=31536000000&HW-CC-Sign=C87FD647325D7ACB264E45681B9CEA82C7A40EB8072714D05688842B80A19B71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/RRCNvSmjSkiy5TV9Ld0s_g/zh-cn_image_0000002810366210.png?HW-CC-KV=V1&HW-CC-Date=20261218T233101Z&HW-CC-Expire=31536000000&HW-CC-Sign=F355A5699F77E2B1F6E26F8D3524B4F51EBCFB222DFBADD535D91DBA902A534D)
 
 ### 示例4（激活态操作块）
 
@@ -502,7 +502,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/KG3Z_L4SQ6O-YvyDcQLK9w/zh-cn_image_0000002805987748.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150015Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0E8BD7FF9254CE0ABDB3ECBF4BF717DFC33ADD3C02011359AE698FE9E589D04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/GNlNmBTQSfmBAMkD_DVswA/zh-cn_image_0000002838526109.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233101Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DFEDCEC67A14D913547E2FB1933DC4E9CD05643AA3A8594B215F41BC754D35A)
 
 ### 示例5（设置symbol类型图标）
 
@@ -557,7 +557,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/DmDV7LUrRzeM5pvWLJLYMQ/zh-cn_image_0000002834467437.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150015Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C98540567A6C4BF3ECED190D4AD09F52BCBFDDEAEA815F961BE4C447516BBEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/wc5rkf82Qj21URcUkcrY6w/zh-cn_image_0000002810526206.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233101Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AD332B838F7C76D0D0CF62EECF1DB64AC628091B191EFBBBC51265B8EF1D58A)
 
 ### 示例6（设置镜像效果）
 
@@ -609,7 +609,7 @@ struct ChipPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/dfkU-RXuRf6Ugibdj7EY7g/zh-cn_image_0000002806147682.png?HW-CC-KV=V1&HW-CC-Date=20261215T150015Z&HW-CC-Expire=31536000000&HW-CC-Sign=822C1D713AD4FD579569AB565FF8F7ED66EC41C55E1BABB2A36798841324899D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/-eCw2ZLNQ4uPT0c8D7Ygxw/zh-cn_image_0000002838486139.png?HW-CC-KV=V1&HW-CC-Date=20261218T233101Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEFA6A0E516FBF791C4E511AF9F3D836E6CDC987AC13F67585BC830882254DC4)
 
 ### 示例7（Image类型无障碍朗读）
 
@@ -701,7 +701,7 @@ struct ChipExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/S-AJZBI8QoOPg9iuss44OA/zh-cn_image_0000002834387439.png?HW-CC-KV=V1&HW-CC-Date=20261215T150015Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8AC36C78A86D67CF5BAADD311DAF85E5215DAFCB2E073C6B230DA3CBBC029C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/LL3ycIAeS9K4qmleM0ETVw/zh-cn_image_0000002810366212.png?HW-CC-KV=V1&HW-CC-Date=20261218T233101Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB752509F8A87E8D2965BF5CE37FD63C33AF0606D12B8EC07F08279F41CCDF91)
 
 ### 示例8（symbol类型无障碍朗读）
 
@@ -831,7 +831,7 @@ struct ChipExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/C8WAbt_9SW2qIj4sTYToQw/zh-cn_image_0000002805987750.png?HW-CC-KV=V1&HW-CC-Date=20261215T150015Z&HW-CC-Expire=31536000000&HW-CC-Sign=46BE537966475CAA8DB43E9F90268A4B0DE514F1E2AC1BE0FAA191C1DF6304A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/qW4tVVneSM2fKiOuOdqmWA/zh-cn_image_0000002838526111.png?HW-CC-KV=V1&HW-CC-Date=20261218T233101Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B4B01D830EA94611F89387AA29D1D507DC73CC201149E2503B2D0AFC2E41161)
 
 ### 示例9（Chip组件无障碍朗读）
 
@@ -933,7 +933,7 @@ struct ChipAccessibilityExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Aax3-YTfRjSOelDqo3jERA/zh-cn_image_0000002834467439.png?HW-CC-KV=V1&HW-CC-Date=20261215T150015Z&HW-CC-Expire=31536000000&HW-CC-Sign=A02F3D54A1E6C90339EA61107A5F3962CCE645BE0C5CDB5D3361B1CFA5D40C3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/DSpBv2AZSA-c_74nMm0soQ/zh-cn_image_0000002810526208.png?HW-CC-KV=V1&HW-CC-Date=20261218T233101Z&HW-CC-Expire=31536000000&HW-CC-Sign=07EBC2601C629F03FC37F55DDB1A8AD4C5A573CED4E10A9B5D643D13C639BCD0)
 
 ### 示例10（设置系统材质样式）
 
@@ -1002,4 +1002,4 @@ struct ChipMaterialExample {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/bYXu-ctMSKK9oiJ1L-2ifQ/zh-cn_image_0000002806147684.png?HW-CC-KV=V1&HW-CC-Date=20261215T150015Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E83C0EAB19006558B66488B0DF252D13010860A23457267536C716CDAC4FFE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/-qKMBEfMQ6KTGUnM0vYgJA/zh-cn_image_0000002838486141.png?HW-CC-KV=V1&HW-CC-Date=20261218T233101Z&HW-CC-Expire=31536000000&HW-CC-Sign=307B1B6175D6C4EF13A4AC8E29949DE7976A1050B73CCCC5FDF921292D620F89)

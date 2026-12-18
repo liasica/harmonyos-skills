@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusi
 title: 自动补全地址表单所在地区
 breadcrumb: 指南 > 应用服务 > Scenario Fusion Kit（融合场景服务） > 智能填充服务 > 自动补全地址表单所在地区
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:21+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:fd87f27ba5d575762cb019cca81a16d11dfa721f13bae20c85e7e26d122a1917
+scraped_at: 2026-12-19T07:28:51+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:631cc908d9f64bf8de593fe6fee79ff9855c311b5965f5100415b0ccba52dc45
 ---
 
 在填写地址表单场景时，当应用使用了所在地区的省市区选择器，需要开发者对表单中的地址字段进行开发。
@@ -20,14 +20,14 @@ content_hash: sha256:fd87f27ba5d575762cb019cca81a16d11dfa721f13bae20c85e7e26d122
 
 地址表单中的所在地区能根据详细地址内容自动补全，当补全内容不符合预期时，可通过地址选择器进行修改。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/I-7rSNWgQdmSIa2fR3MmdQ/zh-cn_image_0000002805986688.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=550FFE61EB3458CC9AA789A010CCF15A77A390B2DABB86003C763D00F2773E3A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/7AD_0rORSAi1gqnuOKUfSg/zh-cn_image_0000002838525055.png?HW-CC-KV=V1&HW-CC-Date=20261218T232850Z&HW-CC-Expire=31536000000&HW-CC-Sign=83C0B323D9C8344079A1AD58E8A29D7B256432EAE0D4479EA85BC3B0CE555A48)
 
 ## 示例代码
 
 ```typescript
 import { util } from '@kit.ArkTS';
 import { i18n } from '@kit.LocalizationKit';
-import { sceneMap, site } from '@kit.MapKit';
+import { site } from '@kit.MapKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { geoLocationManager } from '@kit.LocationKit';
@@ -178,24 +178,6 @@ struct Index {
       hilog.error(0x0000, 'testTag', `Failed to search location, code: ${error.code}, message: ${error.message}`);
     }
     hilog.info(0x0000, 'testTag', 'Succeeded in searching location');
-  }
-
-  onRegionClick(): void {
-    // 用户选择行政区域后，仅显示该区域的搜索结果，以防止查询时间过长。
-    this.currentRequestTag = util.generateRandomUUID();
-    let districtSelectOptions: sceneMap.DistrictSelectOptions = {
-      countryCode: 'CN'
-    };
-    sceneMap.selectDistrict(this.getUIContext().getHostContext(), districtSelectOptions).then((data) => {
-      hilog.info(0x0000, 'testTag', 'SelectDistrict', 'Succeeded  in selecting district.');
-      let region = '';
-      for (let i = 0; i < data?.districts?.length; i++) {
-        region += data.districts[i].name;
-      }
-      this.personInfo.region = region;
-    }).catch((err: BusinessError) => {
-      hilog.error(0x0000, 'testTag', `Failed to select district, code: ${err.code}, message: ${err.message}`);
-    });
   }
 
   searchRegionByAddress(val: string): void {

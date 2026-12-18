@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 代码签名信息查询场景
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 安全审计 > 代码签名信息查询场景
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:24+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ef761e82873cad50216f074b1800709e47edc0cb64eb1c222569c7b08d7503ef
+scraped_at: 2026-12-19T07:27:41+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:ee0118043e93999aa6188c8df28cb57696a608160b97b4d6aaf477e338222883
 ---
 
-从6.1.1(24)开始，新增提供文件代码签名信息查询接口，可以获取设备上已签名的文件签名信息。
+从API版本6.1.1(24)开始，新增提供文件代码签名信息查询接口，可以获取设备上已签名的文件签名信息。
 
 ## 场景介绍
 
@@ -21,7 +21,7 @@ content_hash: sha256:ef761e82873cad50216f074b1800709e47edc0cb64eb1c222569c7b08d7
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/SWqSvOiqT9iz-3qSigORQw/zh-cn_image_0000002834385463.png?HW-CC-KV=V1&HW-CC-Date=20261215T145724Z&HW-CC-Expire=31536000000&HW-CC-Sign=A347EA345C519503BFA7FFC2B9E444C089BF74FB5172CD4272D985071C0414ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/oNaa4kWQRl6157HA4IQF5Q/zh-cn_image_0000002810364250.png?HW-CC-KV=V1&HW-CC-Date=20261218T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB74C38437AF2C61B6D0A0606DB199937162E713F2DC2D29989F2E744222737C)
 
 **流程说明：**
 

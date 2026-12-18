@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 新增对象类型
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > 云数据库 > 新增对象类型
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:06+08:00
+scraped_at: 2026-12-19T07:28:32+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:f2bc0d3b9e6272deaebda9c25ba80306e8d34e66d2af908cbab0adf43fe7b9d6
+content_hash: sha256:b37ece424bc2851541a071f7b0a390b6a01b1f23c65e6ad3ce5899fa82a3fdce
 ---
 
 开发者需要基于HarmonyOS 开发者中心创建对象类型。
@@ -19,14 +19,14 @@ content_hash: sha256:f2bc0d3b9e6272deaebda9c25ba80306e8d34e66d2af908cbab0adf43fe
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入“应用管理”页面。
 2. 点击左上角切换至项目控制台，在项目列表中点击需要配置云数据库的项目。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/0AYuep63RR27j-yJalC1RQ/zh-cn_image_0000002834386033.png?HW-CC-KV=V1&HW-CC-Date=20261215T145806Z&HW-CC-Expire=31536000000&HW-CC-Sign=F80CA853677E7575D25FC29253C42D3AB7CC9F29065C0887D85ECAA627DA602E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/1Ad-nbXTRziMddya4lzf0A/zh-cn_image_0000002810364814.png?HW-CC-KV=V1&HW-CC-Date=20261218T232832Z&HW-CC-Expire=31536000000&HW-CC-Sign=E93B480AD31D43B2689F077F7CC13812155BE36D984A117DBBE391319FD86F5F)
 3. 左侧导航栏选择“开放能力配置 > 云数据库”，进入云数据库页面。
 4. 点击“新增”，创建新的对象类型。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/ktKgZQg7SaSud5WWQxoL-Q/zh-cn_image_0000002834386055.png?HW-CC-KV=V1&HW-CC-Date=20261215T145806Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD604FEFE16F9E9D2E1F18F19985520CB32F3CC94B61FDAA981D2763AC6F83BE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/63YQDho_QTymKmPJmJPTTA/zh-cn_image_0000002810364836.png?HW-CC-KV=V1&HW-CC-Date=20261218T232832Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFB4AB8034F84D64F0CDB89BDEDAD55B0E02AF129437906EFD809D3C3AB33754)
 5. 输入“对象类型名”为“BookInfo”后，点击“下一步”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/uioZFYVGR4mj37J6CmLRyg/zh-cn_image_0000002805986368.png?HW-CC-KV=V1&HW-CC-Date=20261215T145806Z&HW-CC-Expire=31536000000&HW-CC-Sign=465DBDFBB41CC89D936E1EF737F108C30CB299CA7B724DF0396EDEF796605A2C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/Lz4n8-hXTNGl5G45DPpcgQ/zh-cn_image_0000002838524733.png?HW-CC-KV=V1&HW-CC-Date=20261218T232832Z&HW-CC-Expire=31536000000&HW-CC-Sign=42467B725A06563512EE9358B7B7BD6461C16430DB5EE80D126BECB8A5A3A4BB)
 6. 点击“+新增字段”，新增如下表字段后，点击“下一步”。
 
    | 字段名称 | 类型 | 主键 | 非空 | 加密 | 默认值 |
@@ -40,7 +40,7 @@ content_hash: sha256:f2bc0d3b9e6272deaebda9c25ba80306e8d34e66d2af908cbab0adf43fe
    | borrowerTime | Date | – | – | – | – |
 7. 点击“+”新增索引，设置“索引名”为“bookName”，点击“下一步”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/3wratltuR2udTumuP3nnvg/zh-cn_image_0000002834466049.png?HW-CC-KV=V1&HW-CC-Date=20261215T145806Z&HW-CC-Expire=31536000000&HW-CC-Sign=81FAF829D4F9137AF220EA3302CF48F01430A9575D3202D680C6F85D29CFF887)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/chCU5XB4SbuwAggT_R4twQ/zh-cn_image_0000002810524832.png?HW-CC-KV=V1&HW-CC-Date=20261218T232832Z&HW-CC-Expire=31536000000&HW-CC-Sign=44781AB52A77C5D59E88420540AD5195708A212EC611A6391312B92ABDEAD089)
 8. 按照如下要求设置各角色权限后，点击“确定”。
 
    | 角色 | query | upsert | delete | 说明 |
@@ -52,7 +52,7 @@ content_hash: sha256:f2bc0d3b9e6272deaebda9c25ba80306e8d34e66d2af908cbab0adf43fe
 9. 创建完成后返回对象类型列表，可以查看已创建的对象类型。
 10. 勾选创建的BookInfo对象类型，点击“导出”。若不勾选对象类型，默认导出所有对象类型。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/tSR9n85nSxSqPXAVRDQqtA/zh-cn_image_0000002806146298.png?HW-CC-KV=V1&HW-CC-Date=20261215T145806Z&HW-CC-Expire=31536000000&HW-CC-Sign=E53D956BC71413E688D5EC16534235DC232A2BB1198B9259C61C3B249F9F4ECA)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/zfOlh8oVRautAz_glLfQKw/zh-cn_image_0000002838484765.png?HW-CC-KV=V1&HW-CC-Date=20261218T232832Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CC070DE6E4B800A6D886DC82D2B1EB13A3D58C8DB8657CD58368E8FE6288E97)
 11. 导出“json格式”文件，点击“确定”。后续[引入对象类型文件](cloudfoundation-database-add-file.md)时，需要使用此文件。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/OGY1vw6xT72z9p-zWt5Jog/zh-cn_image_0000002834386057.png?HW-CC-KV=V1&HW-CC-Date=20261215T145806Z&HW-CC-Expire=31536000000&HW-CC-Sign=9663583F9CC2F66A46422CE0CA1090C0C37A88CE3508E89AFE331497ED17C43C)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/_Ql_thpcSUi8d6J0ZLI2yw/zh-cn_image_0000002810364838.png?HW-CC-KV=V1&HW-CC-Date=20261218T232832Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B173A839B2FA3C2D13DC0F9845C8F796202978EF1DE9D7EDCB611E4C1CC58D1)

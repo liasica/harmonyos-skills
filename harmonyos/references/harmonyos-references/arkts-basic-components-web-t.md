@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-bas
 title: Types
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS 组件 > Web > Types
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:21+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:5572af248ef0d7dc5f9d137f526f0a9b115927a16feeb764a6e395e1c06dd029
+scraped_at: 2026-12-19T07:31:43+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6e4f51fbfeee691247e1327e65d3f0d3e890b2491bae82778e04d290f4b94611
 ---
 
 本文档提供 ArkWeb 组件中使用的类型定义，包括 Web 控制器及各类事件回调函数类型。其中，WebviewController 用于控制 Web 组件的行为；各类回调函数类型为开发者提供 Web 组件运行过程中多种事件场景的事件监听和处理能力。
@@ -329,7 +329,7 @@ type OnDetectBlankScreenCallback = (event: BlankScreenDetectionEventInfo) => voi
 
 type OnMonitorBlankScreenCallback = (event: MonitoredBlankScreenEventInfo) => void
 
-Web组件检测到白屏时会触发回调。
+监测到白屏并完成根因归因时会触发此回调。
 
 **起始版本：** 26.0.1
 
@@ -341,7 +341,7 @@ Web组件检测到白屏时会触发回调。
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | [MonitoredBlankScreenEventInfo](arkts-basic-components-web-i.md#monitoredblankscreeneventinfo) | 是 | 检测到白屏时的详细信息。 |
+| event | [MonitoredBlankScreenEventInfo](arkts-basic-components-web-i.md#monitoredblankscreeneventinfo) | 是 | 监测到白屏并完成根因归因时的详细信息。 |
 
 **示例：**
 

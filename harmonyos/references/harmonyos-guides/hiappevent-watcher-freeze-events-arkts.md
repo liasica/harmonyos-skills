@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 订阅应用冻屏事件（ArkTS）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 应用冻屏事件 > 订阅应用冻屏事件（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:02+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:453ba16b8408da9d65062c84c97006f143d5f64dbfa7577f967ac09b69988e4b
+scraped_at: 2026-12-19T07:28:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:24e820d907de65a4e73fe484c6e4c75c9284ac03aae1f6ba6dacb33d377a37ce
 ---
 
 ## 简介
@@ -154,7 +154,7 @@ content_hash: sha256:453ba16b8408da9d65062c84c97006f143d5f64dbfa7577f967ac09b699
        }, 5000);
      })
    ```
-5. 点击DevEco Studio界面中的运行按钮，运行应用工程，然后在应用界面中点击按钮“appFreeze”，触发一次应用冻屏事件。
+5. 点击DevEco Studio界面中的运行按钮，运行应用工程，然后在应用界面中点击按钮“AppFreeze”，触发一次应用冻屏事件。
 
 ### 验证观察者是否订阅到应用冻屏事件
 

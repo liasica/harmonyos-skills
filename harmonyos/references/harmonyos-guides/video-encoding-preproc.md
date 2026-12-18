@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-encodin
 title: 编码支持前处理
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码 > 编码支持前处理
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:43+08:00
-doc_updated_at: 2026-06-16
-content_hash: sha256:d53a287862fe37fc04295c92e3035c5262aa45d1c6b5ec24b576fd5cef57651f
+scraped_at: 2026-12-19T07:28:10+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:7bd83163381ee1f755d44ed9486016b1633cf70260419f08f9fd72926368f3dc
 ---
 
 从API版本26.0.0开始，支持编码前处理功能，包含降采样、裁剪和丢帧能力。
@@ -85,7 +85,7 @@ content_hash: sha256:d53a287862fe37fc04295c92e3035c5262aa45d1c6b5ec24b576fd5cef5
 | 1 | 前置条件：调用方必须已设置原始帧率（OH\_MD\_KEY\_FRAME\_RATE）。 |
 | 2 | 精度要求：数值精度保留到小数点后**2位**（采用**四舍五入**方式）。 |
 | 3 | 值为0.00：丢帧功能被关闭。 |
-| 4 | 合法正值：设置为大于0且小于原始帧率的正数时，将按设定帧率进行丢帧。 |
+| 4 | 合法正值：设置为大于0且小于原始帧率的值时，将按设定帧率进行丢帧。 |
 | 5 | 非法值：设置为负数或大于等于原始帧率的值时，返回AV\_ERR\_INVALID\_VAL。 |
 | 6 | 可组合性：可与降采样参数**同时使用**。 |
 | 7 | 可组合性：可与裁剪参数**同时使用**。 |
@@ -268,7 +268,7 @@ void AdjustDownsampling(OH_AVCodec *enc, int newWidth, int newHeight)
 
 ## GetInputDescription查询
 
-启用前处理后，可通过GetInputDescription查询预处理后的实际输入信息及配置参数：
+启用前处理后，开发者可通过GetInputDescription查询前处理生效后的实际输入信息和配置参数：
 
 ```
 OH_AVFormat *inputDesc = OH_VideoEncoder_GetInputDescription(encoder);
@@ -283,4 +283,5 @@ if (inputDesc != nullptr) {
         OH_MD_KEY_VIDEO_ENCODER_PREPROC_DOWNSAMPLING_WIDTH, &dsWidth)) {
     }
 }
+OH_AVFormat_Destroy(inputDesc);
 ```

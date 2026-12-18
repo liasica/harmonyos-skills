@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/device_notifi
 title: 穿戴设备模板化通知
 breadcrumb: 指南 > 系统 > 硬件 > Wear Engine Kit（穿戴服务） > 手机侧应用开发 > 应用开发 > 穿戴设备模板化通知
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:38+08:00
+scraped_at: 2026-12-19T07:27:59+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:85a7263e5c84fe7637edf8986c1ee38591fe0bdf19857635bf60bdd2ac7382c8
+content_hash: sha256:287cdf0fd1a0ce62fda50ea3054512835aad4e09114dd4f732e4581bf32c4e64
 ---
 
 手机侧应用向穿戴设备发送通知，并在穿戴设备上按模板显示，支持穿戴设备收到通知后同步振动或响铃（跟随穿戴设备系统设置）。执行成功后，穿戴设备上会显示下图所示通知界面。
 
 该接口无需用户授权，仅需要确保应用已申请消息通知权限（参见[申请接入Wear Engine服务](wearengine_apply.md)），否则接口将调用失败。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/KHvxIM14Rwi9maizRJGw0Q/zh-cn_image_0000002805985896.png?HW-CC-KV=V1&HW-CC-Date=20261215T145738Z&HW-CC-Expire=31536000000&HW-CC-Sign=6775F586AAC99D6AB6B603BA540AF8923A7A2BC62F4DDE57FE0354084F3C91CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/oYZ5YdJhQ8aZ-WMTVk-ehQ/zh-cn_image_0000002838524269.png?HW-CC-KV=V1&HW-CC-Date=20261218T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC750A5D746C088DF3491DFFF0454FEB3F90ED5A9CD499C48F73B41B02950C4D)
 
 **说明** 
 

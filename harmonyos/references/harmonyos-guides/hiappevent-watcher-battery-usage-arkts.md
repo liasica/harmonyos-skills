@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 订阅24h功耗器件分解统计事件（ArkTS）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 24h功耗器件分解统计事件 > 订阅24h功耗器件分解统计事件（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:47+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:a76de5114b3f6e04e23930d11a7f3756fbbb92b09e4d1a999360306222200186
+scraped_at: 2026-12-19T07:28:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:5e16848f6feec23cf4a5984aa205e7075dc2aa380b836444bead37a774e09bd1
 ---
 
 ## 接口说明
@@ -58,7 +58,7 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
 
    开发者自测试可跳过此步骤，仅需完成应用安装后并断开充电（充电状态下测试会导致无数据上报），使用应用5分钟以上。
 
-   1）工程中添加“entry > src > main > ets > works> worker.ets”文件，构造一个死循环，接收到主线程的消息后触发CPU高负载事件，完整示例代码如下
+   1）工程中添加“entry > src > main > ets > workers> worker.ets”文件，构造一个死循环，接收到主线程的消息后触发CPU高负载事件，完整示例代码如下
 
    ```typescript
    import { worker } from '@kit.ArkTS';
@@ -81,11 +81,12 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
    import { worker } from '@kit.ArkTS';
       
    export default class CpuTester {
-     private workerInstance: worker.ThreadWorker = new worker.ThreadWorker('entry/ets/workers/worker.ets');
+     private workerInstances: Array<worker.ThreadWorker> = [];
      start(threadNum: number) {
        for (let index = 0; index < threadNum; index++) {
-         this.workerInstance = new worker.ThreadWorker('entry/ets/workers/worker.ets');
-         this.workerInstance.postMessage('msg');
+         let workerInstance = new worker.ThreadWorker('entry/ets/workers/worker.ets');
+         this.workerInstances.push(workerInstance);
+         workerInstance.postMessage('msg');
        }
      }
    }

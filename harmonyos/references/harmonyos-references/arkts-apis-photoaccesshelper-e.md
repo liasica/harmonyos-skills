@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Enums
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS API > @ohos.file.photoAccessHelper (相册管理模块) > Enums
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:22+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:b76e71de81f408505ad735c5ae1c5812979459af638d8638af72b13dc4ec0e4b
+scraped_at: 2026-12-19T07:34:03+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c1429c1596e75903f702e4088140d6ba7a5282f53ae151bb6458eddb6cb15044
 ---
 
 **说明** 
@@ -159,6 +159,7 @@ PhotoSubtype是不同[PhotoAsset](arkts-apis-photoaccesshelper-photoasset.md)类
 | --- | --- | --- |
 | IMAGE\_RESOURCE | 1 | 表示图片资源。 |
 | VIDEO\_RESOURCE | 2 | 表示视频资源。 |
+| PRIVATE\_MOVING\_PHOTO\_RESOURCE | 4 | 表示私有动态照片资源。  **起始版本：** 26.1.0  ​**模型约束：** 此接口仅可在Stage模型下使用。 |
 
 ## ImageFileType13+
 

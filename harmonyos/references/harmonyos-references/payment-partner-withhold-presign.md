@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 预签约
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 签约代扣 > 预签约
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:07+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:17860862c2172eca7affba0e4fbbd60f2ec8dd75998597303d02e1883fe21eca
+scraped_at: 2026-12-19T07:34:58+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:4a605890416131620e27755413221c0f45d84f27e69c03fb894ffdc8ab9f23bd
 ---
 
 ## 功能介绍
@@ -50,7 +50,7 @@ content_hash: sha256:17860862c2172eca7affba0e4fbbd60f2ec8dd75998597303d02e1883fe
 
 ## 请求示例
 
-```json
+```http
 POST /api/v1/partner/contract/presign/app HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":1684117602555,"authId":"120291744647139***","headerSign":"u+H1Oe3fXV9mGCES89XA7tSjp8+TELYgG4bpzKE2/+KYaq1jDH/+VmefC29ZXpK54c*******************5DwKJH7rMv6SBj/z0UcN9QrxXSeR8r6X45JyvY5KunSeE6DiKs=","bodySign":"yWDtXOBqDoItPgHmF57L6CzdGAz53wDkCRLiAEVGDDu6E6KxP*******************AHE0TIkTxHMcUWx7N6405QrcBimTcTN7pBpiRT2aQDaqLGaxvta6J5UxIUmAp+wGdV/juGEvQ="}
@@ -86,7 +86,7 @@ Accept: application/json
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

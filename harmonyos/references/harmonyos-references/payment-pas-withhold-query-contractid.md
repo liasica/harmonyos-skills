@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 通过contractId查询签约订单信息
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 直连商户 > 支付并签约 > 查询签约订单 > 通过contractId查询签约订单信息
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:05+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:4160f145960f21028b9b61aa51c76a2e92a9629563691fe6c8645a67f613ec0a
+scraped_at: 2026-12-19T07:34:55+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:8cbce25a3dfa58cfe7606a37560b7119e83b7186818c1a256eeecff65bdb0305
 ---
 
 ## 功能介绍
@@ -47,7 +47,7 @@ content_hash: sha256:4160f145960f21028b9b61aa51c76a2e92a9629563691fe6c8645a67f61
 
 ## 请求示例
 
-```json
+```http
 GET /api/v2/contract/sign/contracts/{contractId} HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth:
@@ -83,7 +83,7 @@ PayMercAuth:
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

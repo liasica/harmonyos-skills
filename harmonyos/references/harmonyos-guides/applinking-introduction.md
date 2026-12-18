@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/applinking-in
 title: App Linking Kit简介
 breadcrumb: 指南 > 应用服务 > App Linking Kit（应用链接服务） > App Linking Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:05+08:00
+scraped_at: 2026-12-19T07:28:31+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:b02f6964086d2ee608c8621dbd21d5f485d1eb90c5c9fdd2985cf465daeca55f
+content_hash: sha256:5ba51b179c5962e03fcd2229efb0137f7fc6b8eb9f0738c5f22042489031c92f
 ---
 
 App Linking Kit（应用链接服务）提供了一系列增强的链接特性。
@@ -30,19 +30,19 @@ App Linking Kit（应用链接服务）提供了一系列增强的链接特性�
 
 随着全场景智慧生活的不断演进，跨设备内容分享已成为用户的核心需求之一。传统分享方式普遍存在操作繁琐（需手动选择设备或应用）、依赖特定网络环境、传输效率低等问题，影响了用户体验。HarmonyOS提供的[Share Kit（分享服务）](share-introduction.md)结合App Linking Kit技术，能够实现内容的快速跨设备分享，直达目标应用，无需依赖第三方应用中转，提供高效、便捷、无缝的分享体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/3R_39UZWT6mcjfOPEpAAaw/zh-cn_image_0000002834465983.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145805Z&HW-CC-Expire=31536000000&HW-CC-Sign=96A8BE652F22FB7EBB4C29B920CF657AE5EA23C115E52029F0EF2F90D12555DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/bQfosWoUSh63ywlJLH7gAA/zh-cn_image_0000002810524766.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232831Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFFE05DE6A113DD918EB8D9174D539FAAE6B5787EA5B2527F7E08B13E032A791)
 
 ### 游戏碰一碰快速组队
 
 在《多乐中国象棋》这款组队竞技类游戏中，玩家只需轻轻碰触两台设备，即可实现秒速组队，省去了传统邀请流程中的繁琐操作，一步直达指定页面。与传统的通信软件邀请流程相比，操作步骤大幅减少。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/IcofUJTeQbm6unXukgs94A/zh-cn_image_0000002806146232.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145805Z&HW-CC-Expire=31536000000&HW-CC-Sign=4968A3AC875A00A3276AA18DF597068BCB6C0ED321FB7AC87DEE7F0503180A18)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/kSxQKMF9QG6lMkD9X-zzhw/zh-cn_image_0000002838484699.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232831Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D7CC19A2F87BA0ECA2AB40265C5E6E73D3DCD3AC3A6D68AE5731CA9BB7CAC1B)
 
 ### 通过扫码使服务快速触达用户
 
 美团App结合App Linking技术，实现用户无需打开App，通过系统扫码即可直接解锁共享单车。在负一屏、控制中心、系统相机中均可解锁，相比打开App扫码，操作入口增加了3倍，一步扫码直达，操作效率提升了30%以上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/kK8M_VaNRfig6owcAwM63A/zh-cn_image_0000002834385991.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145805Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F1B530ED99515CAECAE4B42A3636E15A03134FF0E6D744AA1F982B4A49D0354)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/CIQ1T7TGSk6NQe_kqfzY6Q/zh-cn_image_0000002810364772.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232831Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CF2B7CF38A02E0A3DC88766604E4F9BF0E7F8C33424B5D946A86DA82413EA77)
 
 ## 约束与限制
 

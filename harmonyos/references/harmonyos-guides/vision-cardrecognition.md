@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/vision-cardre
 title: 卡证识别
 breadcrumb: 指南 > AI > Vision Kit（场景化视觉服务） > 卡证识别
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:30+08:00
+scraped_at: 2026-12-19T07:29:02+08:00
 doc_updated_at: 2026-09-07
-content_hash: sha256:04da0581da8a707e4776e0a29634889d44d119e70b7919b98c858c2e7d7e7bf1
+content_hash: sha256:97f7bdb7d7601bbacd66a6093ca2c25f498ede3b83a5764b6da8a65bd7a5fe64
 ---
 
 从6.1.1(24)开始，新增支持对港澳居民来往内地通行证、台湾居民来往大陆通行证的识别。
@@ -18,7 +18,7 @@ content_hash: sha256:04da0581da8a707e4776e0a29634889d44d119e70b7919b98c858c2e7d7
 
 **图1** 银行卡识别示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/sSO5MScHRGq-7_SPXiPtNg/zh-cn_image_0000002834466579.png?HW-CC-KV=V1&HW-CC-Date=20261215T145830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E6D7D32C1BDAD6037FF1FE6D125A843BA7DD9BB68BD0B15D2293E8BF901F123)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/YgpIsCgiTb2RFclX6rnRng/zh-cn_image_0000002810525358.png?HW-CC-KV=V1&HW-CC-Date=20261218T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=47CE2BB7547B168B5F59F27F5BE28AC38C5E31BE215834076B0704E784D3CAFA)
 
 ## 约束与限制
 

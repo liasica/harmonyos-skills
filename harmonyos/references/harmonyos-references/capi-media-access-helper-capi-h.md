@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-medi
 title: media_access_helper_capi.h
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > C API > 头文件 > media_access_helper_capi.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:22+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:b837809340a548aa5c63b865bd3d85aa9aaba99a970583396ecedcc1242d016c
+scraped_at: 2026-12-19T07:34:04+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:9753d70f72fae469c50ca84c742c10cb825b728953f03eb083e7b200c6570510
 ---
 
 ## 概述
 
 定义与相册管理模块相关的API。
 
-提供创建相册的功能，以及访问和修改相册中的媒体数据信息的功能。
+提供提交媒体变更请求的能力，以及访问和修改相册中的媒体数据信息的功能。
 
 **库：** libmedia\_asset\_manager.so
 

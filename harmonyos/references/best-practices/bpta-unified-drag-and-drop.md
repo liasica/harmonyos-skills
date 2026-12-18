@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-unified-dr
 title: 统一拖拽
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 统一拖拽
 category: best-practices
-scraped_at: 2026-12-16T17:15:14+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:88585b0b461ef25cc8875980766cd097843e5012e155afb9fcea017dd7ae2431
+scraped_at: 2026-12-19T07:35:22+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:cedb4264dce88b46c9d1bcb2ff06fb2d826d4dd99f82fdd6a69609f3bf8770ad
 ---
 
 ## 概述
@@ -18,26 +18,26 @@ content_hash: sha256:88585b0b461ef25cc8875980766cd097843e5012e155afb9fcea017dd7a
 
 通过设置组件的拖拽响应，可以自定义拖出数据、拖入数据和拖拽背板图，实现如下场景：
 
-* [拖拽图像增加水印](bpta-unified-drag-and-drop.md#section197593813453)：为拖拽的图像添加水印，水印内容为图像的拖拽时间。开发者可以在应用时根据需求自定义水印内容，例如标记拖拽图片的来源信息，为图像管理与溯源提供便利。
-* [自定义拖拽背板图](bpta-unified-drag-and-drop.md#section350662014143)：将拖拽过程中的背板图设置为自定义数据内容。开发者可根据个性化需求打造独特的拖拽视觉效果。
-* [AI识别拖拽内容](bpta-unified-drag-and-drop.md#section4125035104613)：通过在接收拖拽内容时增加AI识别功能，使得只能显示文字的组件可以接收图片拖拽并显示图片中的文字信息。开发者可以将此能力应用于拖拽识图搜索。
+* [拖拽图像增加水印](bpta-unified-drag-and-drop.md#拖拽图像增加水印)：为拖拽的图像添加水印，水印内容为图像的拖拽时间。开发者可以在应用时根据需求自定义水印内容，例如标记拖拽图片的来源信息，为图像管理与溯源提供便利。
+* [自定义拖拽背板图](bpta-unified-drag-and-drop.md#自定义拖拽背板图)：将拖拽过程中的背板图设置为自定义数据内容。开发者可根据个性化需求打造独特的拖拽视觉效果。
+* [AI识别拖拽内容](bpta-unified-drag-and-drop.md#ai识别拖拽内容)：通过在接收拖拽内容时增加AI识别功能，使得只能显示文字的组件可以接收图片拖拽并显示图片中的文字信息。开发者可以将此能力应用于拖拽识图搜索。
 
 对于文件的拖拽，可以分为在线文件拖拽和本地文件拖拽：
 
-* [在线文件拖拽保存](bpta-unified-drag-and-drop.md#section17176101812472)：拖拽在线的文件，落入方根据业务需要选择是否将文件下载到本地。
-* [本地文件拖拽保存](bpta-unified-drag-and-drop.md#section722512624716)：拖拽本地的文件，落入方调用[startDataLoading()](../harmonyos-references/ts-universal-events-drag-drop.md#startdataloading15)接口获取数据，根据需要选择是否将文件保存到落入方沙箱路径。
+* [在线文件拖拽保存](bpta-unified-drag-and-drop.md#在线文件拖拽保存)：拖拽在线的文件，落入方根据业务需要选择是否将文件下载到本地。
+* [本地文件拖拽保存](bpta-unified-drag-and-drop.md#本地文件拖拽保存)：拖拽本地的文件，落入方调用[startDataLoading()](../harmonyos-references/ts-universal-events-drag-drop.md#startdataloading15)接口获取数据，根据需要选择是否将文件保存到落入方沙箱路径。
 
 对于图文混排内容的拖拽，可以使用Text组件、RichEditor组件呈现图文混排的内容，在拖拽时构造多条UnifiedRecord记录。在落入方接收多条Record记录。为了适配落入方不同的接收格式，可以为UnifiedRecord构造多条entry数据，在落入方根据需要解析出不同的entry数据。
 
-* [基于Text组件的图文混排拖拽](bpta-unified-drag-and-drop.md#section164891641978)：基于Text组件呈现图文混排内容，落入方基于UDMF多Record接收数据。
-* [基于RichEditor组件的图文混排拖拽](bpta-unified-drag-and-drop.md#section85351118482)：基于RichEditor组件呈现图文混排内容，落入方基于UDMF多Record接收数据。
-* [基于UDMF多Entry的图文混排拖拽](bpta-unified-drag-and-drop.md#section5352104013812)：基于RichEditor组件呈现图文混排内容，拖出方手动构造UDMF多Entry数据，落入方基于UDMF多Record接收数据，并适配UDMF多Entry数据的接收。
+* [基于Text组件的图文混排拖拽](bpta-unified-drag-and-drop.md#基于text组件的图文混排拖拽)：基于Text组件呈现图文混排内容，落入方基于UDMF多Record接收数据。
+* [基于RichEditor组件的图文混排拖拽](bpta-unified-drag-and-drop.md#基于richeditor组件的图文混排拖拽)：基于RichEditor组件呈现图文混排内容，落入方基于UDMF多Record接收数据。
+* [基于UDMF多Entry的图文混排拖拽](bpta-unified-drag-and-drop.md#基于udmf多entry的图文混排拖拽)：基于RichEditor组件呈现图文混排内容，拖出方手动构造UDMF多Entry数据，落入方基于UDMF多Record接收数据，并适配UDMF多Entry数据的接收。
 
 将拖拽框架与系统的分屏能力、键鼠穿越能力、小艺及中转站结合，可以实现如下场景：
 
-* [分屏拖拽](bpta-unified-drag-and-drop.md#section35671536195312)：演示了分屏拖拽的功能，可以在分屏中打开两个不同的应用，实现跨应用拖拽。
-* [跨设备拖拽](bpta-unified-drag-and-drop.md#section15501112385010)：演示了基于键鼠穿越能力的跨设备拖拽，可以在平板和2in1设备中使用此功能以直观便捷地交换数据。
-* [拖入小艺和中转站](bpta-unified-drag-and-drop.md#section1289155519508)：演示了小艺和中转站与拖拽框架结合的能力，可以利用中转站暂存拖拽内容或进行跨设备拖拽，也可以利用小艺的AI对话式分析能力处理拖拽内容。
+* [分屏拖拽](bpta-unified-drag-and-drop.md#分屏拖拽)：演示了分屏拖拽的功能，可以在分屏中打开两个不同的应用，实现跨应用拖拽。
+* [跨设备拖拽](bpta-unified-drag-and-drop.md#跨设备拖拽)：演示了基于键鼠穿越能力的跨设备拖拽，可以在平板和2in1设备中使用此功能以直观便捷地交换数据。
+* [拖入小艺和中转站](bpta-unified-drag-and-drop.md#拖入小艺和中转站)：演示了小艺和中转站与拖拽框架结合的能力，可以利用中转站暂存拖拽内容或进行跨设备拖拽，也可以利用小艺的AI对话式分析能力处理拖拽内容。
 
 ## 开发流程
 
@@ -53,7 +53,7 @@ content_hash: sha256:88585b0b461ef25cc8875980766cd097843e5012e155afb9fcea017dd7a
 
 默认支持拖出能力的组件，如[Search](../harmonyos-references/ts-basic-components-search.md)、[Hyperlink](../harmonyos-references/ts-container-hyperlink.md)等，在拖出时会使用组件的默认拖出响应。其中[Search](../harmonyos-references/ts-basic-components-search.md)组件默认拖拽内容为选中的文字，[Hyperlink](../harmonyos-references/ts-container-hyperlink.md)组件默认拖拽内容为超链接地址。如果想自定义组件的拖拽内容，需要在组件的[onDragStart()](../harmonyos-references/ts-universal-events-drag-drop.md#ondragstart)接口中将自定义数据封装成[UnifiedData](../harmonyos-references/js-apis-data-unifieddatachannel.md#unifieddata)数据对象，通过[DragEvent](../harmonyos-references/ts-universal-events-drag-drop.md#dragevent7)的[setData()](../harmonyos-references/ts-universal-events-drag-drop.md#setdata10)接口设置拖出数据。对于其他非默认组件或自定义组件，如果想实现其拖出功能，需要将组件的[draggable()](../harmonyos-references/ts-universal-attributes-drag-drop.md#draggable)属性设置为true，并自定义组件的拖拽内容。以RichEditor组件为例：
 
-```screen
+```typescript
 RichEditor({ controller: this.sourceController })
 // ...
   .onDragStart((event) => {
@@ -64,13 +64,13 @@ RichEditor({ controller: this.sourceController })
       event.setData(this.unifiedData);
     } catch (error) {
       const err = error as BusinessError;
-      hilog.error(0x0000, TAG, `%{public}s`, err.code, err.message);
+      hilog.error(0x0000, TAG, `code: %{public}d, msg: %{public}s`, err.code, err.message);
     }
   })
   // ...
 ```
 
-可以在[onDragStart()](../harmonyos-references/ts-universal-events-drag-drop.md#ondragstart)接口中处理拖拽信息，例如为图片添加水印，详情见[拖拽图像增加水印](bpta-unified-drag-and-drop.md#section197593813453)。
+可以在[onDragStart()](../harmonyos-references/ts-universal-events-drag-drop.md#ondragstart)接口中处理拖拽信息，例如为图片添加水印，详情见[拖拽图像增加水印](bpta-unified-drag-and-drop.md#拖拽图像增加水印)。
 
 ### 拖拽中
 
@@ -78,7 +78,7 @@ RichEditor({ controller: this.sourceController })
 
 自定义拖拽背板图
 
-```screen
+```typescript
 Image($r('app.media.mount'))
 // ...
   .onDragStart(() => {
@@ -93,11 +93,11 @@ Image($r('app.media.mount'))
   // ...
 ```
 
-可以将拖拽背板图设置为自定义的图片或者文字，详情见[自定义拖拽背板图](bpta-unified-drag-and-drop.md#section350662014143)。
+可以将拖拽背板图设置为自定义的图片或者文字，详情见[自定义拖拽背板图](bpta-unified-drag-and-drop.md#自定义拖拽背板图)。
 
 获取拖拽移动中的坐标等信息
 
-```screen
+```typescript
 Column() {
   // ...
 }
@@ -122,7 +122,7 @@ Column() {
 
 默认支持拖入能力的组件，如[Search](../harmonyos-references/ts-basic-components-search.md)组件等，将目标拖入组件区域内会使用默认拖入响应。如果想自定义组件的拖入响应，需要将组件的[allowDrop()](../harmonyos-references/ts-universal-attributes-drag-drop.md#allowdrop)属性设置为允许拖入的数据类型，并在其[onDrop()](../harmonyos-references/ts-universal-events-drag-drop.md#ondrop)接口中通过[DragEvent](../harmonyos-references/ts-universal-events-drag-drop.md#dragevent7)的[getData()](../harmonyos-references/ts-universal-events-drag-drop.md#getdata10)接口获取拖入数据后，读取其中的UnifiedRecord记录的集合。对于每条记录，调用[getTypes()](../harmonyos-references/js-apis-data-unifieddatachannel.md#gettypes12)方法获取其中包含的数据类型，取出所需要的数据。以Text组件获取拖拽文字为例：
 
-```screen
+```typescript
 Column() {
   Text(this.dropContent)
     // ...
@@ -148,7 +148,7 @@ Column() {
 })
 ```
 
-可以在[onDrop()](../harmonyos-references/ts-universal-events-drag-drop.md#ondrop)接口中处理接收到的数据，例如将图片识别为文字以显示在只支持文字的组件上，详情见[AI识别拖拽内容](bpta-unified-drag-and-drop.md#section4125035104613)。
+可以在[onDrop()](../harmonyos-references/ts-universal-events-drag-drop.md#ondrop)接口中处理接收到的数据，例如将图片识别为文字以显示在只支持文字的组件上，详情见[AI识别拖拽内容](bpta-unified-drag-and-drop.md#ai识别拖拽内容)。
 
 ## 拖拽图像增加水印
 
@@ -156,25 +156,26 @@ Column() {
 
 **运行效果**
 
-**图1** 拖拽图片增加水印  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/qUXbMvqGQemPNAlPh9OLWg/zh-cn_image_0000002806948680.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EC32E8F841238C9F776BA77993F57AA1E1650E08D49DAF82C9DD64E6C690DB1 "单击放大")
+**图1** 拖拽图片增加水印
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/2K9Vrzt4RAmP9cc8ejkJzQ/zh-cn_image_0000002838707071.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E9B82649D37EC5CB082FAAF94177DA2E99AD0FC165D96648ACA657254603793)
 
 **实现原理**
 
-在拖出对象的[onDragStart()](../harmonyos-references/ts-universal-events-drag-drop.md#ondragstart)接口中获取图像信息，调用[@ohos.graphics.drawing](../harmonyos-references/js-apis-graphics-drawing.md)在图像上绘制水印，通过[DragEvent](../harmonyos-references/ts-universal-events-drag-drop.md#dragevent7)的[setData()](../harmonyos-references/ts-universal-events-drag-drop.md#setdata10)接口将水印图像设置为拖拽数据。
+在拖出对象的[onDragStart()](../harmonyos-references/ts-universal-events-drag-drop.md#ondragstart)接口中获取图像信息，调用[@ohos.graphics.drawing(绘制模块)](../harmonyos-references/js-apis-graphics-drawing.md)在图像上绘制水印，通过[DragEvent](../harmonyos-references/ts-universal-events-drag-drop.md#dragevent7)的[setData()](../harmonyos-references/ts-universal-events-drag-drop.md#setdata10)接口将水印图像设置为拖拽数据。
 
 **开发步骤**
 
 1. 将拖出方Image组件的[draggable()](../harmonyos-references/ts-universal-attributes-drag-drop.md#draggable)属性设置为true。
 
-   ```screen
+   ```typescript
    Image($rawfile('river.png'))
      // ...
      .draggable(true)
    ```
-2. 在拖出对象的[onDragStart()](../harmonyos-references/ts-universal-events-drag-drop.md#ondragstart)接口中，获取图像信息并将其转换成[Interface (PixelMap)](../harmonyos-references/arkts-apis-image-pixelmap.md)。
+2. 在拖出对象的[onDragStart()](../harmonyos-references/ts-universal-events-drag-drop.md#ondragstart)接口中，获取图像信息并将其转换成[Interface (PixelMap)](https://developer.huawei.ditamap)。
 
-   ```screen
+   ```typescript
    Image($rawfile('river.png'))
      // ...
      .onDragStart((event: DragEvent) => {
@@ -187,7 +188,7 @@ Column() {
    ```
 3. 将图片绘制到[Canvas](../harmonyos-references/ts-components-canvas-canvas.md)画布上，并获取拖拽时间作为水印绘制到画布上的指定位置，得到添加水印的图像。
 
-   ```screen
+   ```typescript
    Image($rawfile('river.png'))
      // ...
      .onDragStart((event: DragEvent) => {
@@ -198,7 +199,7 @@ Column() {
      })
    ```
 
-   ```screen
+   ```typescript
    addWaterMark(watermark: string, pixelMap: image.PixelMap) {
      try {
        if (!canIUse('SystemCapability.Graphics.Drawing')) {
@@ -236,14 +237,15 @@ Column() {
        canvas.detachBrush();
        canvas.detachPen();
      } catch (error) {
-       hilog.error(0x0000, TAG, '%{public}s', 'addWaterMark failed:', (error as BusinessError).message);
+       let err = error as BusinessError;
+       hilog.error(0x0000, TAG, 'addWaterMark failed: %{public}s', err.message);
      }
      return pixelMap;
    }
    ```
 4. 将图像打包保存在文件中，调用[DragEvent](../harmonyos-references/ts-universal-events-drag-drop.md#dragevent7)的[setData()](../harmonyos-references/ts-universal-events-drag-drop.md#setdata10)接口将水印图像设置为拖拽数据。
 
-   ```screen
+   ```typescript
    Image($rawfile('river.png'))
      // ...
      .onDragStart((event: DragEvent) => {
@@ -274,18 +276,19 @@ Column() {
 
 **运行效果**
 
-**图2** 自定义拖拽背板  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/lqXtSYLjSg-zHlAFhR_8Gg/zh-cn_image_0000002806948670.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ABC6297EDE971FFA9CF650EBC39AA2906CC21C67CC4F7E777ECBE9DBE5FB3F7 "单击放大")
+**图2** 自定义拖拽背板
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ES8dZl1TSvuT-8MxhznNtg/zh-cn_image_0000002810427144.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=3756DDBF231F39AAE1085BFFCCC5603869D0FBDBFC4ACF5542ED2B66912208D1)
 
 **实现原理**
 
-在拖出对象的[onDragStart()](../harmonyos-references/ts-universal-events-drag-drop.md#ondragstart)接口中，自定义[Interface (PixelMap)](../harmonyos-references/arkts-apis-image-pixelmap.md)作为拖拽过程中的背板图。
+在拖出对象的[onDragStart()](../harmonyos-references/ts-universal-events-drag-drop.md#ondragstart)接口中，自定义[Interface (PixelMap)](https://developer.huawei.ditamap)作为拖拽过程中的背板图。
 
 **开发步骤**
 
 1. 创建自定义组件。
 
-   ```screen
+   ```typescript
    @Builder
    pixelMapBuilder() {
      Column() {
@@ -304,7 +307,7 @@ Column() {
    ```
 2. 将自定义组件转换成PixelMap，作为拖拽过程中显示的图片。
 
-   ```screen
+   ```typescript
    private getComponentSnapshot(): void {
      this.getUIContext().getComponentSnapshot().createFromBuilder(() => {
        this.pixelMapBuilder()
@@ -320,10 +323,10 @@ Column() {
 
    **说明** 
 
-   由于[CustomBuilder](../harmonyos-references/ts-types.md#custombuilder8)需要离线渲染之后才能使用，存在一定的性能开销和时延，因此推荐开发者优先使用[DragItemInfo](../harmonyos-references/ts-universal-events-drag-drop.md#dragiteminfo)中的PixelMap方式返回背板图。
+   由于[CustomBuilder](../harmonyos-references/ts-types.md#custombuilder8)需要离线渲染之后才能使用，存在一定的性能开销和时延，因此推荐开发者优先使用[DragItemInfo()](../harmonyos-references/ts-universal-events-drag-drop.md#dragiteminfo)中的PixelMap方式返回背板图。
 3. 在拖出对象的[onPreDrag()](../harmonyos-references/ts-universal-events-drag-drop.md#onpredrag12)接口中，预先创建背板图。
 
-   ```screen
+   ```typescript
    Image($r('app.media.mount'))
    // ...
      .onPreDrag((status: PreDragStatus) => {
@@ -332,7 +335,7 @@ Column() {
      // ...
    ```
 
-   ```screen
+   ```typescript
    private PreDragChange(preDragStatus: PreDragStatus): void {
      if (preDragStatus == PreDragStatus.ACTION_DETECTING_STATUS) {
        this.getComponentSnapshot();
@@ -341,7 +344,7 @@ Column() {
    ```
 4. 在拖出对象的[onDragStart()](../harmonyos-references/ts-universal-events-drag-drop.md#ondragstart)接口中，将回调的PixelMap作为拖拽过程中的背板图。
 
-   ```screen
+   ```typescript
    Image($r('app.media.mount'))
    // ...
      .onDragStart(() => {
@@ -362,8 +365,9 @@ Column() {
 
 **运行效果**
 
-**图3** AI识别拖拽内容  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/QsLQaWiwTx-BZbVVwMtBlA/zh-cn_image_0000002835388329.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC826068AAB13D2F24B1E6A4E7962A1F73C26140A6FA22C1670D10C006BE049D "单击放大")
+**图3** AI识别拖拽内容
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/sRkJkFeZQ1GSJDbGbvdSjg/zh-cn_image_0000002838587057.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=262F4556D7A1451E5D500719038B481F64978EE9E4A921F92F936270D1ADB6E9)
 
 **实现原理**
 
@@ -373,7 +377,7 @@ Column() {
 
 1. 在拖拽释放区域的[allowDrop()](../harmonyos-references/ts-universal-attributes-drag-drop.md#allowdrop)接口中设置允许拖入的数据类型为[UniformDataType](../harmonyos-references/js-apis-data-uniformtypedescriptor.md#uniformdatatype)中的IMAGE类型。
 
-   ```screen
+   ```typescript
    Column() {
      Text(this.textContent)
      // ...
@@ -384,7 +388,7 @@ Column() {
    ```
 2. 在拖入对象的[onDrop()](../harmonyos-references/ts-universal-events-drag-drop.md#ondrop)接口中，调用[DragEvent](../harmonyos-references/ts-universal-events-drag-drop.md#dragevent7)的[getData()](../harmonyos-references/ts-universal-events-drag-drop.md#getdata10)接口获取拖拽数据。
 
-   ```screen
+   ```typescript
    Column() {
      Text(this.textContent)
      // ...
@@ -405,9 +409,9 @@ Column() {
      }
    })
    ```
-3. 将拖拽数据转换成颜色数据格式为BGRA\_8888的[Interface (PixelMap)](../harmonyos-references/arkts-apis-image-pixelmap.md)类型的视觉信息。
+3. 将拖拽数据转换成颜色数据格式为BGRA\_8888的[Interface (PixelMap)](https://developer.huawei.ditamap)类型的视觉信息。
 
-   ```screen
+   ```typescript
    Column() {
      Text(this.textContent)
      // ...
@@ -459,7 +463,7 @@ Column() {
    ```
 4. 调用系统文字识别能力textRecognition获取拖拽数据中的文字信息。
 
-   ```screen
+   ```typescript
    Column() {
      Text(this.textContent)
      // ...
@@ -508,8 +512,9 @@ Column() {
 
 **运行效果**
 
-**图4** 在线图片拖拽  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/cy499eGsTf-0ZbdxmNBrqA/zh-cn_image_0000002806948674.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B73F6F0CA84BF2870E37CA83978907A3AEE5D9536F53C4DFA0E4E2D24472D28 "单击放大")
+**图4** 在线图片拖拽
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/cS0KUZIjS6GdQV3eHvziog/zh-cn_image_0000002810587138.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D0DEC8B6082E16DD8DDA5A9188792EAA760A21A8B7874C12C208004AF43295B)
 
 **使用说明**
 
@@ -523,7 +528,7 @@ Column() {
 
 1. 开启网络权限。
 
-   ```screen
+   ```json5
    "requestPermissions": [
      {
        "name": "ohos.permission.INTERNET",
@@ -539,7 +544,7 @@ Column() {
    ```
 2. 设置拖出方Image组件的[draggable()](../harmonyos-references/ts-universal-attributes-drag-drop.md#draggable)属性为true。
 
-   ```screen
+   ```typescript
    Image('https://www-file.huawei.com/-/media/corp2020/home/banner/12/pura-x-1.jpg')
    // ...
      .draggable(true)
@@ -547,7 +552,7 @@ Column() {
    ```
 3. 在落入方Image组件的[onDrop()](../harmonyos-references/ts-universal-events-drag-drop.md#ondrop)回调中获取图片的uri，绑定到落入方组件上，触发UI刷新。
 
-   ```screen
+   ```typescript
    Column() {
      Image(this.targetImage)
      // ...
@@ -575,9 +580,9 @@ Column() {
      // ...
    });
    ```
-4. 在落入方Image组件的[onDrop()](../harmonyos-references/ts-universal-events-drag-drop.md#ondrop)回调里调用[request](../doccenter-references/api/js-apis-request.md)的[request.downloadFile()](../harmonyos-references/js-apis-request.md#requestdownloadfile9)方法下载图片资源。
+4. 在落入方Image组件的[onDrop()](../harmonyos-references/ts-universal-events-drag-drop.md#ondrop)回调里调用[导入模块](../harmonyos-references/js-apis-request.md#导入模块)的[request.downloadFile()](../harmonyos-references/js-apis-request.md#requestdownloadfile9)方法下载图片资源。
 
-   ```screen
+   ```typescript
    Column() {
      Image(this.targetImage)
      // ...
@@ -621,8 +626,9 @@ Column() {
 
 **运行效果**
 
-**图5** 本地视频拖拽  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/AlGnI0QNRQClL8h8B_UF2g/zh-cn_image_0000002835388331.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE2744DBBDCD3C70DB629F254E27FA1824BC6BA3A67A946403BB2B4A1C392861 "单击放大")
+**图5** 本地视频拖拽
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/INw-aHQGSSOKJQGETTRT1Q/zh-cn_image_0000002838707073.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A208C9437741D7E69214DA1CCE9BDF22091A667B562DDCE1B02CDE36E448298)
 
 **实现原理**
 
@@ -632,7 +638,7 @@ Column() {
 
 1. 设置拖出方Video组件的[draggable()](../harmonyos-references/ts-universal-attributes-drag-drop.md#draggable)属性为true。
 
-   ```screen
+   ```typescript
    Video({
      src: $rawfile('video.mp4'),
      controller: new VideoController()
@@ -643,7 +649,7 @@ Column() {
    ```
 2. 在拖出视频的[onDragStart()](../harmonyos-references/ts-universal-events-drag-drop.md#ondragstart)回调中，将视频文件复制到沙箱目录。构造[FileUri](../harmonyos-references/js-apis-data-uniformdatastruct.md#fileuri15)类型的数据，将oriUri设置为沙箱路径下视频文件的uri。
 
-   ```screen
+   ```typescript
    Video({
      src: $rawfile('video.mp4'),
      controller: new VideoController()
@@ -673,13 +679,13 @@ Column() {
          event.setData(unifiedData);
        } catch (error) {
          const err = error as BusinessError;
-         hilog.error(0x0000, TAG, `%{public}s`, err.code, err.message);
+         hilog.error(0x0000, TAG, `code: %{public}d, msg: %{public}s`, err.code, err.message);
        }
      })
    ```
 3. 在拖入方Video组件的[onDrop()](../harmonyos-references/ts-universal-events-drag-drop.md#ondrop)回调里调用[startDataLoading()](../harmonyos-references/ts-universal-events-drag-drop.md#startdataloading15)接口获取拖拽的数据，提取uri并绑定到落入方Video组件上。同时由于设置了[datasyncoptions](../harmonyos-references/ts-universal-events-drag-drop.md#datasyncoptions15)中的destUri参数，UDMF会将视频保存到本地的沙箱路径中。
 
-   ```screen
+   ```typescript
    Column() {
      Video({ src: this.targetVideoUri, controller: new VideoController() })
        // ...
@@ -726,7 +732,7 @@ Column() {
 此场景涉及拖拽图片与文字混合的内容。对于轻量级的图文混排内容，有两个方案可供选择：
 
 1. 轻量级[Span](../doccenter-references/api/ts-basic-components-span.md)和[ImageSpan](../doccenter-references/api/ts-basic-components-imagespan.md)图文混排：可通过[Text](../doccenter-references/api/ts-basic-components-text.md)组件中嵌套ImageSpan子组件和Span子组件的方式，实现图文混排。具体实现可参考ImageSpan中的[示例1（设置对齐方式）](../doccenter-references/api/ts-basic-components-imagespan.md#示例1设置对齐方式)。
-2. 富文本[RichEditor](../doccenter-references/api/ts-basic-components-richeditor.md)支持文本交互式编辑和图文混排，通过[addTextSpan](../doccenter-references/api/ts-basic-components-richeditor.md#addtextspan)方法添加文本内容，通过[addImageSpan](../doccenter-references/api/ts-basic-components-richeditor.md#addimagespan)方法添加图片内容。具体实现可参考RichEditor中的[示例1（更新文本样式）](../doccenter-references/api/ts-basic-components-richeditor.md#示例1更新文本样式)。
+2. 富文本[RichEditor](../doccenter-references/api/ts-basic-components-richeditor.md)支持文本交互式编辑和图文混排，通过[addTextSpan()](../doccenter-references/api/ts-basic-components-richeditor.md#addtextspan)方法添加文本内容，通过[addImageSpan()](../doccenter-references/api/ts-basic-components-richeditor.md#addimagespan)方法添加图片内容。具体实现可参考RichEditor中的[示例1（更新文本样式）](../doccenter-references/api/ts-basic-components-richeditor.md#示例1更新文本样式)。
 
 在某些情况下，不同的接收方对同一内容支持的格式各不相同。此时，开发者可以自定义图文混排的拖拽内容，设置UDMF多Entry形式的拖拽数据，以适应不同的接收方。
 
@@ -734,14 +740,15 @@ Column() {
 
 **运行效果如下所示**
 
-**图6** Text组件图文混排拖拽  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/_U875LG9Sy-Z1e05B0IzTQ/zh-cn_image_0000002835388337.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=5637D2C9158C8A9169B8BE16BF6F4DAFACDEFB3902BB23C0FF22CFDCA125BB1C "单击放大")
+**图6** Text组件图文混排拖拽
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/wWJd54PiSpq3aLnVsIpT1g/zh-cn_image_0000002810427146.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=8618FB15D733C4E15FE48AA8291C2AFD33CD023C66E0B4DA478A0F976C836C8E)
 
 **实现原理**
 
-[Text](../harmonyos-references/ts-basic-components-text.md#接口)组件默认具有拖出能力，在拖入区域中分别接收文本和图片对应的UnifiedRecord数据，绑定至拖入Text组件的[Span](../harmonyos-references/ts-basic-components-span.md#接口)和[ImageSpan](../harmonyos-references/ts-basic-components-imagespan.md#接口)子组件上，实现较为简单，但是不支持交互式编辑，且拖入方组件需要预先和拖出方组件保持一致的样式，灵活性较差。
+[Text](../harmonyos-references/ts-basic-components-text.md)组件默认具有拖出能力，在拖入区域中分别接收文本和图片对应的UnifiedRecord数据，绑定至拖入Text组件的[Span](../harmonyos-references/ts-basic-components-span.md)和[ImageSpan](../harmonyos-references/ts-basic-components-imagespan.md)子组件上，实现较为简单，但是不支持交互式编辑，且拖入方组件需要预先和拖出方组件保持一致的样式，灵活性较差。
 
-```screen
+```typescript
 Column() {
   Text() {
     // ...
@@ -793,14 +800,15 @@ Column() {
 
 **运行效果展示**
 
-**图7** RichEditor组件图文混排拖拽  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/etKLCJftQWCKliNcfYS51w/zh-cn_image_0000002807108584.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=06AE2288E30A5F6F59A0FA2A5B9F2768F3CBC6CF0A6AB0ED5050FACCA499A8E1 "单击放大")
+**图7** RichEditor组件图文混排拖拽
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/f9MgztkwS2qKLE_W7vHpkw/zh-cn_image_0000002838587059.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=E12092A5F01ACED91CBAF4FF7FA2EBFAC1C25363F6F247A40F4C707065BE859D)
 
 **实现原理**
 
 RichEditor组件默认具备拖出的能力，并且支持交互式编辑，在拖出方不需要手动构造拖拽的数据，在拖入方通过[addImageSpan()](../harmonyos-references/ts-basic-components-richeditor.md#addimagespan)方法和[addTextSpan()](../harmonyos-references/ts-basic-components-richeditor.md#addtextspan)方法动态地将图片和文字的内容添加到拖入方RichEditor组件上。通过这种方式，在拖入方声明RichEditor组件即可，接收到的图文内容可以动态地添加，使用起来更加方便灵活，代码开发较为简单，核心代码如下：
 
-```screen
+```typescript
 RichEditor({ controller: this.targetController })
 // ...
   .allowDrop([uniformTypeDescriptor.UniformDataType.IMAGE,
@@ -817,7 +825,7 @@ RichEditor({ controller: this.targetController })
   })
 ```
 
-```screen
+```typescript
 async receiveDragData(event: DragEvent) {
   try {
     let dragData: UnifiedData = (event as DragEvent).getData() as UnifiedData;
@@ -877,8 +885,9 @@ async receiveDragData(event: DragEvent) {
 
 **运行效果如下所示**
 
-**图8** 多Entry图文混排拖拽  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/XgBIuZjWS_irqRGka2R8xw/zh-cn_image_0000002806948678.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAD6B07B213C39E37CE104F0B5D7EE3ACF683B361BEC3EF4EFA0524188299EFD "单击放大")
+**图8** 多Entry图文混排拖拽
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/Ypx1v10vTc2KZItV-FkVsw/zh-cn_image_0000002810587140.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=B404824F6F39B7028D9F39BF04AEDDA201C791E993AFE29481FD41EB3C5052FA)
 
 **实现原理**
 
@@ -888,7 +897,7 @@ async receiveDragData(event: DragEvent) {
 
 1. 在拖出方RichEditor组件的[onDragStart()](../harmonyos-references/ts-universal-events-drag-drop.md#ondragstart)回调中，根据选中的内容构造拖拽数据。
 
-   ```screen
+   ```typescript
    RichEditor({ controller: this.sourceController })
    // ...
      .onSelectionChange((value: RichEditorRange) => {
@@ -904,14 +913,14 @@ async receiveDragData(event: DragEvent) {
          event.setData(this.unifiedData);
        } catch (error) {
          const err = error as BusinessError;
-         hilog.error(0x0000, TAG, `%{public}s`, err.code, err.message);
+         hilog.error(0x0000, TAG, `code: %{public}d, msg: %{public}s`, err.code, err.message);
        }
      })
      // ...
    ```
 2. 封装buildUnifiedRecords()函数，构造图片和文字内容的拖拽数据。
 
-   ```screen
+   ```typescript
    buildUnifiedRecords(selection: RichEditorSelection) {
      try {
        selection.spans.forEach(async (item) => {
@@ -953,7 +962,7 @@ async receiveDragData(event: DragEvent) {
    ```
 3. 封装getOriginImageUri()函数，getOriginPixelMap()函数，和getSelectedText()函数。
 
-   ```screen
+   ```typescript
    getOriginImageUri(): string {
      let filePath = this.context.filesDir + '/river.png';
      try {
@@ -976,7 +985,7 @@ async receiveDragData(event: DragEvent) {
    }
    ```
 
-   ```screen
+   ```typescript
    getOriginPixelMap(): PixelMap | undefined {
      try {
        let data = this.context.resourceManager.getRawFileContentSync('river.png');
@@ -997,7 +1006,7 @@ async receiveDragData(event: DragEvent) {
    }
    ```
 
-   ```screen
+   ```typescript
    getSelectedText(item: RichEditorTextSpanResult): string {
      const textStart: number = item.spanPosition.spanRange[0];
      const textEnd: number = item.spanPosition.spanRange[1];
@@ -1016,7 +1025,7 @@ async receiveDragData(event: DragEvent) {
    ```
 4. 在落入方[onDrop()](../harmonyos-references/ts-universal-events-drag-drop.md#ondrop)回调里获取拖拽数据，调用[getEntry()](../harmonyos-references/js-apis-data-unifieddatachannel.md#getentry15)接口读取所需要格式的数据。
 
-   ```screen
+   ```typescript
    RichEditor({ controller: this.targetController1 })
    // ...
      .allowDrop([uniformTypeDescriptor.UniformDataType.OPENHARMONY_PIXEL_MAP,
@@ -1027,7 +1036,7 @@ async receiveDragData(event: DragEvent) {
      })
    ```
 
-   ```screen
+   ```typescript
    RichEditor({ controller: this.targetController2 })
    // ...
      .allowDrop([uniformTypeDescriptor.UniformDataType.PLAIN_TEXT, uniformTypeDescriptor.UniformDataType.TEXT,
@@ -1043,7 +1052,7 @@ async receiveDragData(event: DragEvent) {
      })
    ```
 
-   ```screen
+   ```typescript
    receiveDragData(event: DragEvent, area: DROP_AREA) {
      try {
        let dragData: UnifiedData = (event as DragEvent).getData() as UnifiedData;
@@ -1121,8 +1130,9 @@ async receiveDragData(event: DragEvent) {
 
 **运行效果如下图所示**
 
-**图9** 分屏拖拽  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/d9IM7WYjR2ONXH09rlAwRg/zh-cn_image_0000002835388327.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=4664F521975EFF7EE363C73E9CEA6B5E835D332F04A132A013833B0525DF9BCC "单击放大")
+**图9** 分屏拖拽
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/sma1cGhWTcS_wHSkTTf0SQ/zh-cn_image_0000002838707075.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B4E7D1D5A53F313B56EDE878BED7C688666E160CC4D53BB0ED8165B994CFDF9)
 
 ## 跨设备拖拽
 
@@ -1130,12 +1140,13 @@ async receiveDragData(event: DragEvent) {
 
 **使用说明**
 
-需要满足跨设备拖拽开发指导中的[约束与限制](bpta-distribute-drag-cast.md#section990465462314)，并根据需求自定义拖拽响应。
+需要满足跨设备拖拽开发指导中的[约束与限制](bpta-distribute-drag-cast.md#约束与限制)，并根据需求自定义拖拽响应。
 
 **结果展示**
 
-**图10** 跨设备拖拽效果展示  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/-MrLgSjjTYyQyLyo8UmlZg/zh-cn_image_0000002835388339.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=218517FC01AFAD85CC894EE07E2B62F32BA0613C4AD3F91191867F5CB455097D "单击放大")
+**图10** 跨设备拖拽效果展示
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Ti3L-oq8TzanIp5b109_RQ/zh-cn_image_0000002810427148.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=6535CF539FCEA3479432BE56A9F4E71DD56DF37E1EAF7E3A3B988351528E2ED1)
 
 ## 拖入小艺和中转站
 
@@ -1147,11 +1158,13 @@ async receiveDragData(event: DragEvent) {
 
 **运行效果如下图所示**
 
-**图11** 将数据拖入小艺  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/fTj8mjmCRAm7IJZcsmD1eg/zh-cn_image_0000002835388335.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=46546D8F779D74C4CDC574EBA82EA90D72E1EC1C2CD1B82E1A3CA0E8F8FBF1CD "单击放大")
+**图11** 将数据拖入小艺
 
-**图12** 将数据拖入中转站  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/5-zYM1ivQASqv2ccIy0JOA/zh-cn_image_0000002835548307.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=80C05ED0C35CEE5E6C0D088405357CD3F29B844AEFAB1FD8074BE76656D4A71E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/ClBsPVPJTg2rD28dgmr9HQ/zh-cn_image_0000002838587061.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=75FDD3D953A5FB8F510609AC6D3E217AB032F3F00A9A6B073D5EFFAC040A1895)
+
+**图12** 将数据拖入中转站
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/PYgvGTIXRVOf52YFd5Pf0w/zh-cn_image_0000002810587142.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=B826D6C07F522C2B15310F6A6CE924624C117601D1D94147044BCEFD1825E026)
 
 ## 常见问题
 
@@ -1169,7 +1182,7 @@ async receiveDragData(event: DragEvent) {
 
 ### 图文混排数据拖拽落位后与原拖出方排版格式有差异
 
-当前拖拽数据中图文混排数据可通过HTML实现，但拖拽落入方组件可能并非HTML格式，如RichEditor、RichText等。当前系统能力对各类富文本数据的格式转换能力较弱，不能保证排版样式一致。图文混排拖拽建议使用多Entry适配方案，参见[基于UDMF多Entry的图文混排拖拽](bpta-unified-drag-and-drop.md#section5352104013812)。
+当前拖拽数据中图文混排数据可通过HTML实现，但拖拽落入方组件可能并非HTML格式，如RichEditor、RichText等。当前系统能力对各类富文本数据的格式转换能力较弱，不能保证排版样式一致。图文混排拖拽建议使用多Entry适配方案，参见[基于UDMF多Entry的图文混排拖拽](bpta-unified-drag-and-drop.md#基于udmf多entry的图文混排拖拽)。
 
 ### 文字无法长按选中后再起拖
 

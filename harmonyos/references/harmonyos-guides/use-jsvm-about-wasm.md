@@ -3,18 +3,23 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口进行WebAssembly模块相关开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口进行WebAssembly模块相关开发
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:49+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:6e6cb7b23fbb796992330a9420cf3eda6536bc8c1277c0115bcf2908b62011f1
+scraped_at: 2026-12-19T07:29:05+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:51eb8756fdbfb26c418ce413b0e8fb565e60d0a7a08cfae3cf6d43eed1f8d5a1
 ---
 
 ## 简介
 
-JSVM-API WebAssembly 接口提供了 WebAssembly 字节码编译、WebAssembly 函数优化、WebAssembly cache 序列化和反序列化的能力。
+JSVM-API WebAssembly（简称Wasm）接口提供了Wasm字节码编译、Wasm函数优化、Wasm cache序列化和反序列化的能力。
 
-权限要求：WebAssembly相关接口需要应用拥有JIT权限才能执行，可参考[JSVM 申请JIT权限指导](jsvm-apply-jit-profile.md)申请对应权限。
+权限要求：Wasm相关接口对JIT权限的依赖随版本变化。
 
-运行限制：当前 JSVM 版本在坚盾守护模式下将禁用 WebAssembly 全部功能模块。开发者需针对此限制进行应用兼容性评估，具体技术规范详见[JSVM 坚盾守护模式](jsvm-secure-shield-mode.md)。
+* API版本26.0.0之前：需申请JIT权限（ohos.permission.kernel.ALLOW\_EXECUTABLE\_FORT\_MEMORY）。无该权限时，OH\_JSVM\_CompileWasmModule、OH\_JSVM\_CompileWasmFunction、OH\_JSVM\_CreateWasmCache 返回 JSVM\_JIT\_MODE\_EXPECTED；OH\_JSVM\_IsWasmModuleObject 与 OH\_JSVM\_ReleaseCache 不受JIT权限影响。
+* API版本26.0.0起：jitless场景下JSVM会自动使能Wasm解释器，无需额外配置。此时Wasm字节码仍可经解释器编译、执行，但Wasm code cache与函数编译优化（OH\_JSVM\_CompileWasmFunction）不可用。开发者可通过是否获得该ACL权限、系统是否开启坚盾守护模式来判断当前是否处于jitless。
+
+申请JIT权限的流程可参考[JSVM申请JIT权限指导](jsvm-apply-jit-profile.md)。
+
+运行限制：坚盾守护模式下Wasm的可用性随版本变化——API版本26.0.0之前整体禁用；API版本26.0.0起Wasm字节码可经解释器编译/执行，但Wasm code cache与函数编译优化不可用。开发者需据此评估应用兼容性，具体技术规范详见[JSVM坚盾守护模式](jsvm-secure-shield-mode.md)。
 
 ## 基本概念
 
@@ -26,21 +31,23 @@ JSVM-API WebAssembly 接口提供了 WebAssembly 字节码编译、WebAssembly �
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_CompileWasmModule | 将 Wasm 字节码同步编译为 wasm module。如果提供了 cache 参数，先尝试将 cache 反序列化为 wasm module，反序列化失败后再执行编译。如果没有 JIT 权限支持，则打印一行日志提示开发者。 |
-| OH\_JSVM\_CompileWasmFunction | 将 wasm module 中指定编号的函数编译为优化后的机器码，目前只使能了最高的优化等级，函数编号的合法性由接口调用者保证。如果没有 JIT 权限支持，则打印一行日志提示开发者。 |
+| OH\_JSVM\_CompileWasmModule | 将Wasm字节码同步编译为wasm module，可选传入cache先行反序列化。jitless场景的行为随API版本变化，详见 [OH\_JSVM\_CompileWasmModule](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_compilewasmmodule)。 |
+| OH\_JSVM\_CompileWasmFunction | 将wasm module中指定编号的函数编译为优化后的机器码，目前只使能了最高的优化等级，函数编号的合法性由接口调用者保证。jitless场景的行为随API版本变化，详见 [OH\_JSVM\_CompileWasmFunction](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_compilewasmfunction)。 |
 | OH\_JSVM\_IsWasmModuleObject | 判断传入的值是否是wasm module。 |
-| OH\_JSVM\_CreateWasmCache | 将 wasm module 中的机器码序列化为 wasm cache，如果 wasm module 不包含机器码，会导致序列化失败。如果没有 JIT 权限支持，则打印一行日志提示开发者。 |
+| OH\_JSVM\_CreateWasmCache | 将wasm module中的机器码序列化为wasm cache，wasm module不包含机器码时会导致序列化失败。jitless场景的行为随API版本变化，详见 [OH\_JSVM\_CreateWasmCache](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_createwasmcache)。 |
 | OH\_JSVM\_ReleaseCache | 释放由 JSVM 接口生成的 cache。传入的 cacheType 和 cacheData 必须匹配，否则会产生未定义行为。 |
 
 ## code cache 校验规格说明
 
 | 规格 | 规格说明 |
 | --- | --- |
-| 完整性校验 | 由用户保证 |
-| 兼容性校验 | 校验生成 cache 的 JSVM 版本与编译选项是否与当前一致 |
-| 一致性校验 | 由用户保证 |
+| 完整性校验 | 由用户保证。 |
+| 兼容性校验 | 校验生成cache的JSVM版本与编译选项是否与当前一致。 |
+| 一致性校验 | 由用户保证。 |
 
 ## 使用示例
+
+本示例需已申请 ohos.permission.kernel.ALLOW\_EXECUTABLE\_FORT\_MEMORY 权限；jitless场景下 OH\_JSVM\_CreateWasmCache 返回 JSVM\_OK 但不生成缓存，缓存持久化、释放与反序列化步骤均不适用，详见 [OH\_JSVM\_CreateWasmCache](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_createwasmcache)。
 
 参考 [使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md) 了解 JSVM-API 接口开发流程。本文仅展示接口对应的 C++ 代码。
 
@@ -237,4 +244,4 @@ static JSVM_PropertyDescriptor descriptor[] = {
 const char *SRC_CALL_NATIVE = R"JS(wasmDemo())JS";
 ```
 
-预期输出：无报错
+预期输出：无报错（需已申请JIT权限，jitless场景不适用本示例）。

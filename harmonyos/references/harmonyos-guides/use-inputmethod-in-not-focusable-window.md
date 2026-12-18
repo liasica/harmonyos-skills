@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-inputmeth
 title: 不可获焦窗口中输入框与输入法交互指南
 breadcrumb: 指南 > 应用框架 > IME Kit（输入法开发服务） > 不可获焦窗口中输入框与输入法交互指南
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:33+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:869d3b2640595fd547410cd2ea899202246578265660db7bb3cf04e84cabc580
+scraped_at: 2026-12-19T07:27:31+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:3e8a60140d746d37125cbc5f9cb814f9400552a57d2ecfa7a45ae7f7a7fa1c67
 ---
 
 ## 场景介绍
@@ -58,9 +58,9 @@ content_hash: sha256:869d3b2640595fd547410cd2ea899202246578265660db7bb3cf04e84ca
          this.subWindow = subWindow;
          const subWindowId: number = subWindow.getWindowProperties().id;
          AppStorage.setOrCreate('subWindowId', subWindowId);
-         // 2.设置子窗为不可获焦，true表示允许获取焦点，false表示不允许
          await subWindow.resize(500, 500);
          await subWindow.setUIContent('pages/SubWindowIndex');
+         // 2.设置子窗为不可获焦，true表示允许获取焦点，false表示不允许
          await subWindow.setWindowFocusable(false);
          // 3.显示子窗
          await subWindow.showWindow();

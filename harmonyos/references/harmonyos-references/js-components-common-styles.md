@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: 通用样式
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 组件通用信息 > 通用样式
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:21+08:00
+scraped_at: 2026-12-19T07:31:07+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:6fc655f84d18af1f0c71f30ddd127cadab9db90c7bddc37047d31336abda8b36
+content_hash: sha256:ea6ad5e849764fec3a51d8f254d4e95ca2a11f81f7416967562dc021d5b80c57
 ---
 
 **说明** 
@@ -92,4 +92,4 @@ content_hash: sha256:6fc655f84d18af1f0c71f30ddd127cadab9db90c7bddc37047d31336abd
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/B_YVHLpqQr2-cTVHBXLq5w/zh-cn_image_0000002806147786.png?HW-CC-KV=V1&HW-CC-Date=20261215T150021Z&HW-CC-Expire=31536000000&HW-CC-Sign=27435095FF2A69DD39F508E24A7D00FB3149DEF9ABE20A183933581A154DCFD3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/1amO4Oa0QnGb7SXUvBxwWA/zh-cn_image_0000002838486241.png?HW-CC-KV=V1&HW-CC-Date=20261218T233107Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEA43CB1DA68A27262B57E1433D976F41E2D50EDC0BE67201D329E8543AED6AE)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design
 title: HdsTabs (底部页签)
 breadcrumb: API参考 > 应用框架 > UI Design Kit（UI设计套件） > ArkTS组件 > HdsTabs (底部页签)
 category: harmonyos-references
-scraped_at: 2026-12-15T23:01:12+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:4c4e4d87047be78e0cea36cdcb281ab2dd2a8993f7fced34eb1d8852af72e30d
+scraped_at: 2026-12-19T07:32:04+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:265ad0d965fd11547d81c45e5c78f891091948b2b51a7151ebf83d196ec10077
 ---
 
 本模块提供Tabs容器组件的分割线样式，模糊样式和页签侧边栏半屏居中对齐样式的效果。
@@ -439,11 +439,9 @@ divider(value: Optional<HdsDividerStyle>)
 
 **说明** 
 
-1.依赖页签栏位于容器底部，barPosition设置为BarPosition.End，vertical设置为false。
-
-2.跟手滑动效果仅限支持滚动的通用接口的组件，其他类型组件由开发者自己实现。
-
-3.跟手滑动效果依赖HdsTabs控制器绑定需要设置的list滑动控制器。
+1. 依赖页签栏位于容器底部，barPosition设置为BarPosition.End，vertical设置为false。
+2. 跟手滑动效果仅限支持滚动的通用接口的组件，其他类型组件由开发者自己实现。
+3. 跟手滑动效果依赖HdsTabs控制器绑定需要设置的list滑动控制器。
 
 ### barBackgroundStyle
 
@@ -467,11 +465,9 @@ barBackgroundStyle(backgroundStyle: Optional<HdsTabsBackgroundStyle>)
 
 **说明** 
 
-1.依赖页签栏位于容器底部，barPosition设置为BarPosition.End，vertical设置为false。
-
-2.TabBar叠加在TabContent之上，barOverlap设置为true。
-
-3.去掉TabBar节点默认设置的模糊值barBackgroundBlurStyle的值为BlurStyle.NONE。
+1. 依赖页签栏位于容器底部，barPosition设置为BarPosition.End，vertical设置为false。
+2. TabBar叠加在TabContent之上，barOverlap设置为true。
+3. 去掉TabBar节点默认设置的模糊值barBackgroundBlurStyle的值为BlurStyle.NONE。
 
 ### blurStrategy
 
@@ -548,7 +544,7 @@ barFloatingStyle(barFloatingStyle?: Optional<HdsTabsFloatingStyle>)
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| barWidth | [HdsBarWidthRangeOptions](ui-design-hdstabs.md#hdsbarwidthrangeoptions) | 否 | 是 | 页签栏分档宽度。  默认值：页签个数小于等于3时，且HdsTabs宽度小于600vp，页签栏宽度等于76vp\*页签个数+8vp，当HdsTabs宽度大于等于600vp时，页签栏宽度等于80vp\*页签个数+8vp。页签个数大于等于4时，页签栏最大宽度不超过328vp。 |
+| barWidth | [HdsBarWidthRangeOptions](ui-design-hdstabs.md#hdsbarwidthrangeoptions) | 否 | 是 | 页签栏分档宽度。  默认值：页签个数小于等于3时，且HdsTabs宽度小于600vp，页签栏宽度等于76vp\*页签个数+8vp，当HdsTabs宽度大于等于600vp时，页签栏宽度等于80vp\*页签个数+8vp。页签个数大于等于4时，页签栏最大宽度不超过328vp。  **说明：** 页签栏宽度等于页签节点宽度总和+24vp。 |
 | barSideMargin | [Length](ts-types.md#length) | 否 | 是 | 页签栏与HdsTabs左右边距，不支持设置百分比单位。  默认值：HdsTabs宽度小于600vp时，默认边距16vp；HdsTabs宽度在600vp-840vp之间，默认边距24vp，HdsTabs宽度大于840vp，默认边距32vp。 |
 | barBottomMargin | [Length](ts-types.md#length) | 否 | 是 | 页签栏与HdsTabs底部距离，不支持设置百分比单位。  默认值：页签栏默认距离HdsTabs底部0vp。 |
 | gradientMask | [HdsTabsBackgroundStyle](ui-design-hdstabs.md#hdstabsbackgroundstyle) | 否 | 是 | 背板蒙层的样式设置，可用来设置背板蒙层的高度和颜色。  默认值：蒙层颜色浅色模式是#CCF1F3F5，深色模式是#99000000。蒙层高度等于页签栏默认高度加16vp。  **说明：** 蒙层高度不可设置为0。 |
@@ -1234,7 +1230,7 @@ struct Index {
 
 效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/VGjIOEbATcacmd7OTBpBDA/zh-cn_image_0000002834467905.png?HW-CC-KV=V1&HW-CC-Date=20261215T150110Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F9FD5D9128D5337844CC76983BA0DC0F573B4B886DF4A9C9186284B53BA6E0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Y5Y3f_59SiSD2-Py5hL64A/zh-cn_image_0000002810526668.png?HW-CC-KV=V1&HW-CC-Date=20261218T233203Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E191B7569F441F1721F2EEDBB1F43783D548B79D93358EC74C654D622FDB923)
 
 ### 支持出血效果
 
@@ -1283,7 +1279,7 @@ struct Index {
 
 效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ob5cEaxNRuekAlPlSVx84g/zh-cn_image_0000002806148148.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T150110Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D087BA6938A4FC5C15D66629A8B261C43649E2F585769AA6C8FCD8210CB520F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/BH9Wb0nlRG2XxvCcxH4vQg/zh-cn_image_0000002838486601.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233203Z&HW-CC-Expire=31536000000&HW-CC-Sign=37A4B474905F1A9234843D938DCA1F106E00D5BB6FF9D8703F64583AFA638CDC)
 
 ### 页签半屏居中对齐布局
 
@@ -1329,7 +1325,7 @@ struct Index {
 
 效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/sUHuqpjvRWyEeX38il6Hbg/zh-cn_image_0000002834387903.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T150110Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5635999EF07B35F558C4746B104610A293A0F6CEDA4A711CB55A49E7A984B4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/4YZXW24BRm631pdXpyov3Q/zh-cn_image_0000002810366674.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233203Z&HW-CC-Expire=31536000000&HW-CC-Sign=411AF2C7A8E999696524640308BC43F339FEC3CD14B02940255549169D826A23)
 
 ### 页签栏悬浮样式
 
@@ -1415,4 +1411,4 @@ struct Index {
 
 效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/S1zzhJ2XTNiMzL-oQc-BnA/zh-cn_image_0000002805988212.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150110Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E09C12C61471C3FC85FDA8DBF8AD69A333E9FDEC71B8B5CF585AE761AC1741D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/jGP9DSv5RIuCV32vNHFq3Q/zh-cn_image_0000002838526573.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233203Z&HW-CC-Expire=31536000000&HW-CC-Sign=F05A1B7ACBBFA6E55EE33D3F5F8B7D55BAFE28207548EC478B4563EF8011C103)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-store-k
 title: Asset Store Kit简介
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:20+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:4f8ba1ab30c8a4ddfefeb8dff3fac900885c77da04610fd3f63cd96e627ed94c
+scraped_at: 2026-12-19T07:27:35+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d4c09216565503f1408606df7739001df1ca0aa11db8e75594eb93cb1ffd2257
 ---
 
 Asset Store Kit（关键资产存储服务，简称ASSET）用于提供用户短敏感数据的安全存储及管理功能。这类短敏感数据包括但不限于密码类（账号/密码）、Token类（应用凭据）以及其他关键明文（如银行卡号）等长度较短的敏感信息。
@@ -18,7 +18,7 @@ Asset Store Kit（关键资产存储服务，简称ASSET）用于提供用户短
 
 ASSET数据存储结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/yfVBEkk4T_ekv1ZC71Bgng/zh-cn_image_0000002834465421.png?HW-CC-KV=V1&HW-CC-Date=20261215T145719Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAF768F77D2A5E3B6B17B8175F3A767F63419416BEF51A7762B58CF8E046EA3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/R2ovM8P3TLSRUa-dm2qiIA/zh-cn_image_0000002810524210.png?HW-CC-KV=V1&HW-CC-Date=20261218T232735Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C1FE8F7E31730816E635515880F972F7F5596EA29954A74722411BC48C5A26C)
 
 ## 基本概念
 
@@ -67,11 +67,11 @@ ASSET数据存储结构如下图所示：
   关键资产以密文的形式存储在ASSET数据库中，以业务身份（应用的[appId](common-problem-of-application.md#什么是appid)） + 别名作为唯一索引。故业务需要保证每条关键资产的别名唯一。
 * 批量查询关键资产
 
-  批量查询出的关键资产需要通过IPC通道传输给业务，受IPC缓冲区大小限制，建议对查询超过40条关键资产时，进行分批查询，且每次查询数量不超过40条。
+  批量查询出的关键资产需要通过IPC通道传输给业务，受IPC缓冲区大小限制，查询超过40条关键资产时，建议进行分批查询，且每次查询数量不超过40条。
 * 业务自定义数据存储
 
-  + ASSET为业务预留了12个关键资产自定义属性，名称以"DATA\_LABEL"开头。对于超过12个自定义属性的情况，业务可以将多段数据按照一定的格式（如JSON）拼接到同一个ASSET属性中。
-  + ASSET对部分属性会进行完整性保护，这部分属性名称以"DATA\_LABEL\_CRITICAL"开头，写入后不支持更新。
+  + ASSET为业务预留了12个关键资产自定义属性，名称以“DATA\_LABEL”开头。对于超过12个自定义属性的情况，业务可以将多段数据按照一定的格式（如JSON）拼接到同一个ASSET属性中。
+  + ASSET对部分属性会进行完整性保护，这部分属性名称以“DATA\_LABEL\_CRITICAL”开头，写入后不支持更新。
 * 基于群组的访问控制
 
   + ASSET不支持沙箱应用、应用分身存储或访问群组数据。

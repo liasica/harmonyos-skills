@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 签约结果回调通知
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 支付并签约 > 签约结果回调通知
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:07+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:ef4dc2a191b602f1bf4b7a03eacf0de4dfa506995192029863c67d1f7ec0fd4c
+scraped_at: 2026-12-19T07:34:57+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:ecfe7551460f1c91c8b779288ff937d2a5316fe3e6f722391eac8b080cfbeee0
 ---
 
 ## 功能介绍
@@ -52,7 +52,7 @@ content_hash: sha256:ef4dc2a191b602f1bf4b7a03eacf0de4dfa506995192029863c67d1f7ec
 
 ## 请求示例
 
-```json
+```http
 POST /hw/pay/callback HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 {
@@ -86,7 +86,7 @@ Content-Type: application/json;charset=UTF-8
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

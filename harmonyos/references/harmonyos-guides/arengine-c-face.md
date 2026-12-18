@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-c-fa
 title: 人脸跟踪（C/C++）
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 人脸识别与跟踪 > 人脸跟踪（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-10-11T07:22:02+08:00
-doc_updated_at: 2026-10-10
-content_hash: sha256:a26fde47222fc3d45c4b9a2452c7fa359c1b4a636a56f5f9215c37447081fa71
+scraped_at: 2026-12-19T07:28:21+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:269d449c8cebb1f5737e8cbdc1f5b5d691f9182ad47779b343cecdba27713717
 ---
 
 ## 约束与限制
@@ -36,7 +36,7 @@ content_hash: sha256:a26fde47222fc3d45c4b9a2452c7fa359c1b4a636a56f5f9215c3744708
 | [HMS\_AREngine\_ARFaceGeometry\_AcquireVertices](../harmonyos-references/arengine-capi-arengine.md#hms_arengine_arfacegeometry_acquirevertices) | 获取人脸Mesh中的顶点集合。 |
 | [HMS\_AREngine\_ARFaceGeometry\_GetIndicesSize](../harmonyos-references/arengine-capi-arengine.md#hms_arengine_arfacegeometry_getindicessize) | 获取人脸Mesh中三角形索引的大小。 |
 | [HMS\_AREngine\_ARFaceGeometry\_GetTexCoordSize](../harmonyos-references/arengine-capi-arengine.md#hms_arengine_arfacegeometry_gettexcoordsize) | 获取人脸Mesh中纹理坐标的大小。 |
-| [HMS\_AREngine\_ARFaceGeometry\_GetTriangleCount](../harmonyos-references/arengine-capi-arengine.md#hms_arengine_arfacegeometry_gettrianglecount) | 获取人脸Mesh中三角形的大小。 |
+| [HMS\_AREngine\_ARFaceGeometry\_GetTriangleCount](../harmonyos-references/arengine-capi-arengine.md#hms_arengine_arfacegeometry_gettrianglecount) | 获取人脸Mesh中三角形的数量。 |
 | [HMS\_AREngine\_ARFaceGeometry\_GetTriangleLabelsSize](../harmonyos-references/arengine-capi-arengine.md#hms_arengine_arfacegeometry_gettrianglelabelssize) | 获取人脸Mesh中三角形标签的大小。 |
 | [HMS\_AREngine\_ARFaceGeometry\_GetVerticesSize](../harmonyos-references/arengine-capi-arengine.md#hms_arengine_arfacegeometry_getverticessize) | 获取人脸Mesh中顶点的大小。 |
 | [HMS\_AREngine\_ARFaceGeometry\_Release](../harmonyos-references/arengine-capi-arengine.md#hms_arengine_arfacegeometry_release) | 释放当前人脸Mesh对象，即由[HMS\_AREngine\_ARFace\_AcquireGeometry](../harmonyos-references/arengine-capi-arengine.md#hms_arengine_arface_acquiregeometry)创建的对象。 |
@@ -130,7 +130,7 @@ struct ARFace {
 
 ```cpp
 // 创建AR会话。
-HMS_AREngine_ARSession_Create_Human_Perception(nullptr, nullptr, &arSession);
+HMS_AREngine_ARSession_Create_Human_Perception(nullptr, nullptr, &mArSession);
 AREngine_ARConfig *arConfig = nullptr;
 // 创建AR会话配置器。
 HMS_AREngine_ARConfig_Create(mArSession, &arConfig);
@@ -207,7 +207,7 @@ HMS_AREngine_ARSession_Configure(mArSession, arConfig);
    LOGD("HMS_AREngine_ARFaceGeometry_GetVerticesSize size=%{public}d", meshVerticesSize);
    const float *meshVertices = nullptr;
    auto ret = HMS_AREngine_ARFaceGeometry_AcquireVertices(session, firstFace, &meshVertices);
-   LOGD("HMS_AREngine_ARSceneMesh_AcquireVertexList result=%{public}d", ret);
+   LOGD("HMS_AREngine_ARFaceGeometry_AcquireVertices result=%{public}d", ret);
    ```
 5. 获取人脸的几何信息中的三角形面片。
 

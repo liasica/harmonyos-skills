@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/onlineauthent
 title: FIDO免密认证
 breadcrumb: 指南 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > 免密认证 > FIDO免密认证
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:26+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:f2016fe7e4c9927314d1824477319287d7809d9ac962b9783571d48bea33fb4b
+scraped_at: 2026-12-19T07:27:44+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:fab330694a845a714335d22c223011c283f9b632167e5516ab4f9a9e76776b2d
 ---
 
 ## 场景介绍
@@ -40,7 +40,7 @@ content_hash: sha256:f2016fe7e4c9927314d1824477319287d7809d9ac962b9783571d48bea3
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/dz_oZtQTQqeuhdlRO3xlSQ/zh-cn_image_0000002834385473.png?HW-CC-KV=V1&HW-CC-Date=20261215T145333Z&HW-CC-Expire=31536000000&HW-CC-Sign=9746F10D679C195E68516A13A59F2D5322C08FF04831D57F2AE6EB82CD76F659)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/7kfuSZKlQ5SziuP5j4Civg/zh-cn_image_0000002810364260.png?HW-CC-KV=V1&HW-CC-Date=20261218T232743Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C21DF8F3D84912C5A7423A4743BA1923E81777B7552C49024FA16B435E6337F)
 
 **注册流程说明：**
 

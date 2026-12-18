@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigat
 title: Navigation常见问题
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发调试调优 > UI开发常见问题 > Navigation常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:10+08:00
+scraped_at: 2026-12-19T07:27:23+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:31578c9923dd35142400bde010c451c890310152120e72b13a64d8c1cf93d900
+content_hash: sha256:7576ce20313ecc2118e029712475b53cd34d6c04a231e33a3c42547cfe94c070
 ---
 
 ## Dialog类型NavDestination蒙层动画不流畅
@@ -16,10 +16,10 @@ content_hash: sha256:31578c9923dd35142400bde010c451c890310152120e72b13a64d8c1cf9
 
 * 将蒙层背景色设置在页面上：pop页面的时候蒙层没有马上消失，而是等内容下滑退出后才消失。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/MerJfukMQN2D8ViB6x_C2g/zh-cn_image_0000002834465143.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5703C97AEA5E26D6E01D4E13510D07C1E08B6C5685ABADBFB48B431E4F5367C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/L7ftTcqZRSCFwaIhhrmHIw/zh-cn_image_0000002810523932.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232722Z&HW-CC-Expire=31536000000&HW-CC-Sign=03DC5EAFD3677F52CB805CCFA050B786F3F639E8D554A762BC1DD9DE7E931586)
 * 将蒙层背景色设置在内容区域：蒙层一起从上向下退出。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/4V1269nZSyGm0yT_Mv43kg/zh-cn_image_0000002806145394.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F66B2ECF9FB0E162C6757203C73C1F1874D8FA40657FA259951E8B4F1F398AE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/9DNNwzxqSU64EgQ9nUWwCA/zh-cn_image_0000002838483865.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232722Z&HW-CC-Expire=31536000000&HW-CC-Sign=422CA722865EFA598C637AF1824C3259A419C0F4B84948BD2AAF828ED5383532)
 
 期望退出时蒙层渐隐，同时内容区域向下退出。
 
@@ -67,7 +67,7 @@ export struct DialogNavDestination {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/v_2LaWFWSx-Qb9aY3qRlyw/zh-cn_image_0000002834385151.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=4485D4E0DF27C2CEC0F5C213258597D60064677CF237DB845A34424832E00321)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/1SD7Zc1FQECOEipgCotqOw/zh-cn_image_0000002810363938.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232722Z&HW-CC-Expire=31536000000&HW-CC-Sign=31F9D6AA824B509AD85CB9F4A5742E61CAA1E9D93F6BF94E0DF10FBEC0873EA1)
 
 ## router、navigation动画冲突
 

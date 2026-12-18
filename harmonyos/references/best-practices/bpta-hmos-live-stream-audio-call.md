@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-hmos-live-
 title: 基于媒体能力实现直播连麦功能
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 基于媒体能力实现直播连麦功能
 category: best-practices
-scraped_at: 2026-12-16T17:15:20+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:7d8ff639f6715f203e8731ac96d1182f42361f4c7e521b2611f05021f0a41a0b
+scraped_at: 2026-12-19T07:35:30+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:fd2e074a6ecf0cccab48ef77f2a0cc97069aa3f1a01b929eadc5e0495f833d39
 ---
 
 ## 概述
@@ -16,21 +16,21 @@ content_hash: sha256:7d8ff639f6715f203e8731ac96d1182f42361f4c7e521b2611f05021f0a
 
 因此，本文将聚焦于客户端开播侧的音视频流解码播放，详细介绍对应的技术实现方案。关于直播推拉流协议、云上服务器转码与分发等内容，本文暂不涉及。直播连麦系统的处理链路可参考下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/vXpoCGJmRC-I79N19jYwbw/zh-cn_image_0000002835386865.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=B535AB5C6A8432B52C3B9415E346BEA2483DC932910CE4A9D3B96CB73245CF04 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/yIDdubmUSImQpk1KiDgB4A/zh-cn_image_0000002811006854.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E2B6A7D02F0CC05D5175BF1F182F850D068CB601C4F88F2AA4C34D6B911EEE5)
 
 ## 直播连麦架构
 
 以两路主播连麦场景为例，云端、应用客户端及系统的分层技术架构图如下图所示。实际直播场景支持多路连麦，每一路客户端的技术方案和基本原理均相似。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/0ra3dN0yTlK2ehSy5dCJ9g/zh-cn_image_0000002835546835.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=92B72DF3E6FD869E96C816DE5033F64371705C852AB8425D390CFBD06416F5CE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/cWo4rEUbQO65y4E_JQezYQ/zh-cn_image_0000002839126749.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=73A7AC4EA8AC2A85A9523451ECAD04C022DA72CD41B5F5D3ACD5DFFD7CB15EA6)
 
-由上图可见，直播连麦的整个流程可以分为**“发起连麦”**、**“连麦建立”** 和 **“观众观看”**三个主要阶段。
+由上图可见，直播连麦的整个流程可以分为**发起连麦**、**连麦建立**和**观众观看**三个主要阶段。
 
-* **第一阶段“发起连麦”：**主播1通过其应用客户端发起连麦申请，云端业务服务器接收到连麦申请后，向主播2发送连麦请求，主播2通过其应用客户端向云端业务服务器发送同意连麦申请。
-* **第二阶段“连麦建立”：**主播1的客户端应用SDK采集主播1的音视频信息，编码后发送至云端信令服务器，同时从云端服务器拉取主播2的音视频码流，在本地客户端进行解码和渲染后，根据应用业务层设计的连麦UI布局在本端手机屏幕上合成画面后，同时展示主播1和主播2的连麦画面。主播2的流程与此类似。
-* **第三阶段“观众观看”：**云端信令服务器接收到主播1和主播2的音视频信息后，在云端进行合流操作，包括根据连麦UI布局合成主播1和主播2的画面为视频帧，以及将两路音频流混音为一路音频流。合流后，最终通过CDN分发至各观众客户端，观众客户端依据传输协议拉取连麦后的音视频码流，并通过本地播放器解码播放。
+* 第一阶段“发起连麦”：主播1通过其应用客户端发起连麦申请，云端业务服务器接收到连麦申请后，向主播2发送连麦请求，主播2通过其应用客户端向云端业务服务器发送同意连麦申请。
+* 第二阶段“连麦建立”：主播1的客户端应用SDK采集主播1的音视频信息，编码后发送至云端信令服务器，同时从云端服务器拉取主播2的音视频码流，在本地客户端进行解码和渲染后，根据应用业务层设计的连麦UI布局在本端手机屏幕上合成画面后，同时展示主播1和主播2的连麦画面。主播2的流程与此类似。
+* 第三阶段“观众观看”：云端信令服务器接收到主播1和主播2的音视频信息后，在云端进行合流操作，包括根据连麦UI布局合成主播1和主播2的画面为视频帧，以及将两路音频流混音为一路音频流。合流后，最终通过CDN分发至各观众客户端，观众客户端依据传输协议拉取连麦后的音视频码流，并通过本地播放器解码播放。
 
-由上述流程可见，业务调度、信令通信等云端服务是可以跨端通用的。与基础单播场景相比，连麦场景的主要差异在于开播端需要新增音频和视频的解码播放能力，该能力可通过系统底座的[Audio Kit（音频服务）](../doccenter-capabilities/audio-kit.md)、[AVCodec Kit（音视频编解码服务）](../doccenter-capabilities/avcodec-kit.md)、[Graphics Accelerate Kit（图形加速服务）](../doccenter-capabilities/graphics-accelerate-kit-guide.md)等接口进行开发实现。一般而言，看播端拉流的音频和视频数据来源于云端，并在云端完成了合流操作。因此，连麦场景看播端解决方案与单播场景一致，开发者可参考媒体直播单播场景的[看播端解决方案](bpta-hmos-live-stream-solution.md#section1818019424273)。
+由上述流程可见，业务调度、信令通信等云端服务是可以跨端通用的。与基础单播场景相比，连麦场景的主要差异在于开播端需要新增音频和视频的解码播放能力，该能力可通过系统底座的[Audio Kit（音频服务）](../doccenter-capabilities/audio-kit.md)、[AVCodec Kit（音视频编解码服务）](../doccenter-capabilities/avcodec-kit.md)、[Graphics Accelerate Kit（图形加速服务）](../doccenter-capabilities/graphics-accelerate-kit-guide.md)等接口进行开发实现。一般而言，看播端拉流的音频和视频数据来源于云端，并在云端完成了合流操作。因此，连麦场景看播端解决方案与单播场景一致，开发者可参考媒体直播单播场景的[看播端解决方案](bpta-hmos-live-stream-solution.md#看播端解决方案)。
 
 ## 开播端解决方案
 
@@ -42,13 +42,13 @@ content_hash: sha256:7d8ff639f6715f203e8731ac96d1182f42361f4c7e521b2611f05021f0a
 
 主播1客户端从云端拉取主播2的视频码流（通常为H.264或H.265格式）并解码，与连麦UI布局XComponent创建的Surface ID关联后，即可直接渲染上屏显示。其原理示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/u2tGguf2Raem0-TJFcQgug/zh-cn_image_0000002806947208.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FB21BA02AEFC7AD3CA7CC1A61084FB86277DF4675540A69E56730C880A86518 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/HQC5NhAeSceEdDxC0Qk8pQ/zh-cn_image_0000002811166840.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4129BF60CF02B4CE09F85790CFC52B3F9EF9B3C732E7ACACCE2590C21CD190B)
 
 ### 开发步骤
 
 **（一）本端开播录制**
 
-开播端本端主播连麦录制的场景与单播场景解决方案一致，可以参考媒体直播单播场景的[开播端解决方案](bpta-hmos-live-stream-solution.md#section1343131711158)。
+开播端本端主播连麦录制的场景与单播场景解决方案一致，可以参考媒体直播单播场景的[开播端解决方案](bpta-hmos-live-stream-solution.md#开播端解决方案)。
 
 **（二）对端解码播放**
 
@@ -63,7 +63,7 @@ int32_t VideoDecoder::Create(const std::string &videoCodecMime) {
 }
 ```
 
-2. 配置视频解码器。
+1. 配置视频解码器。
 
 ```screen
 int32_t VideoDecoder::Configure(const SampleInfo &sampleInfo) {
@@ -86,9 +86,9 @@ int32_t VideoDecoder::Configure(const SampleInfo &sampleInfo) {
 }
 ```
 
-3. 注册解码回调函数。
+1. 注册解码回调函数。
 
-```screen
+```cpp
 int32_t VideoDecoder::SetCallback(CodecUserData *codecUserData) {
     int32_t ret = AV_ERR_OK;
     // Register the decoding callback function
@@ -102,9 +102,9 @@ int32_t VideoDecoder::SetCallback(CodecUserData *codecUserData) {
 }
 ```
 
-4. 绑定解码器SurfaceID。
+1. 绑定解码器SurfaceID。
 
-```screen
+```typescript
 int32_t VideoDecoder::Config(const SampleInfo &sampleInfo, CodecUserData *codecUserData) {
     // ...
     // SetSurface from video decoder
@@ -119,9 +119,9 @@ int32_t VideoDecoder::Config(const SampleInfo &sampleInfo, CodecUserData *codecU
 }
 ```
 
-5. 启动解码器后，上屏显示。
+1. 启动解码器后，上屏显示。
 
-```screen
+```typescript
 int32_t VideoDecoder::Start() {
     CHECK_AND_RETURN_RET_LOG(decoder != nullptr, AVCODEC_SAMPLE_ERR_ERROR, "Decoder is null");
     // Start the decoder
@@ -133,8 +133,8 @@ int32_t VideoDecoder::Start() {
 
 ## 看播端解决方案
 
-由[直播连麦架构](bpta-hmos-live-stream-audio-call.md#section1270917618481)看出，看播端拉流的音频和视频数据来源于云端，并在云端完成了合流操作。因此，看播端解决方案与基础单播场景一致，开发者可参考媒体直播单播场景的[看播端解决方案](bpta-hmos-live-stream-solution.md#section1818019424273)。
+由[直播连麦架构](bpta-hmos-live-stream-audio-call.md#直播连麦架构)看出，看播端拉流的音频和视频数据来源于云端，并在云端完成了合流操作。因此，看播端解决方案与基础单播场景一致，开发者可参考媒体直播单播场景的[看播端解决方案](bpta-hmos-live-stream-solution.md#看播端解决方案)。
 
 ## 示例代码
 
-* [基于媒体能力实现直播连麦功能](https://gitcode.com/HarmonyOS_Samples/HMOS_LiveAudioCall)
+* [基于媒体子系统实现媒体直播连麦功能](https://gitcode.com/HarmonyOS_Samples/HMOS_LiveAudioCall)

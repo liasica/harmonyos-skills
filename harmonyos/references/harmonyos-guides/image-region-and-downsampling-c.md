@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-region-
 title: 图片区域解码与下采样(C/C++)
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(C/C++) > 图片解码 > 图片区域解码与下采样(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0a371ab8f3b160991955d03624dd6059e177c53ea2b59675773c72c9331bca87
+scraped_at: 2026-12-19T07:28:15+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:16254f2632abd996850d647572e37699b3ac80354dc660f7a55dc48f37ce4eb7
 ---
 
 应用在处理大尺寸图片时，直接解码整张图片可能导致内存占用过高和解码耗时较长。通过区域解码和下采样解码功能，可以有效优化这一场景：
@@ -85,7 +85,7 @@ Native C版本区域解码需使用OH\_DecodingOptions\_SetCropRegion接口，�
 
 ### 开发步骤
 
-1. 参考[图片开发指导(C/C++)](image-source-c.md)创建OH\_ImageSourceNative实例。
+1. 参考[使用Image\_NativeModule完成图片解码](image-source-c.md)创建OH\_ImageSourceNative实例。
 2. 设置desiredSize参数执行下采样解码。
 
    ```
@@ -136,7 +136,7 @@ Native C版本区域解码需使用OH\_DecodingOptions\_SetCropRegion接口，�
 
 ### 开发步骤
 
-1. 参考[图片开发指导(C/C++)](image-source-c.md)创建OH\_ImageSourceNative实例。
+1. 参考[使用Image\_NativeModule完成图片解码](image-source-c.md)创建OH\_ImageSourceNative实例。
 2. 同时设置cropRegion、desiredSize和cropAndScaleStrategy参数。
 
    ```
@@ -181,5 +181,5 @@ Native C版本区域解码需使用OH\_DecodingOptions\_SetCropRegion接口，�
 
 ## 注意事项
 
-* 同时设置cropRegion和desiredSize时，建议设置cropAndScaleStrategy为IMAGE\_CROP\_AND\_SCALE\_STRATEGY\_CROP\_FIRST，以保证解码效果一致。
+* 同时设置cropRegion和desiredSize时，需要设置cropAndScaleStrategy参数，参数值推荐设置为IMAGE\_CROP\_AND\_SCALE\_STRATEGY\_CROP\_FIRST，以保证解码效果一致。
 * 对于原始像素内存超过2GB的图片，建议使用下采样解码避免内存溢出。

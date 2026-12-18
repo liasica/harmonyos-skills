@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口进行Well-known symbols相关开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口进行Well-known symbols相关开发
 category: harmonyos-guides
-scraped_at: 2026-09-02T15:00:17+08:00
-doc_updated_at: 2026-04-24
-content_hash: sha256:f9046a8353af6e48e9082810c957f7d42d858330fd2f3f0ec759ab658d17152b
+scraped_at: 2026-12-19T07:29:05+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6b48bb438adf1fdd6a3cfbab43a0467ac42843ca91000fe2886e6d7ac932e77e
 ---
 
 ## 简介
 
-JSVM-API中Well-known symbols相关接口可以通过不同API直接获取对应的11个Well-known symbols。
+从API版本18开始，支持通过[OH\_JSVM\_GetSymbolToStringTag](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_getsymboltostringtag)等接口直接获取对应的11个JavaScript内建符号（Well-known symbols）。
 
 ## 基本概念
 

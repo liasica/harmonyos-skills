@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-rotati
 title: 窗口旋转实践案例
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口基础能力 > 窗口旋转与实践案例 > 窗口旋转实践案例
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:21+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:cbbee3fbf9f9f2e1c37a4be74da07cf171b255bf2ef27195c3a570139938b1fa
+scraped_at: 2026-12-19T07:27:24+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:86c60c1d562defa78a464e5c5c72c6d61db0d41717c934ea0b62a59167d135f2
 ---
 
 窗口旋转是应用适配不同设备形态和使用场景的重要能力，它允许应用根据设备方向自动调整界面布局，提升用户体验。
@@ -232,3 +232,7 @@ struct SpecificSceneSetOrientationIndex {
   }
 }
 ```
+
+## 相关资源
+
+* [窗口智感旋转Skill](https://matrix.HarmonyOS.cn/#/skillSquare/details?id=6ad57cd06165890296d71d0b)

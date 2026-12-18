@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm
 title: jsvm.h
 breadcrumb: API参考 > 公共基础能力 > C API > 头文件 > jsvm.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:24+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:27b953e9bb6580ed8764d2150f845abaea14ac98f185f3bc86ddd874f5788c27
+scraped_at: 2026-12-19T07:35:19+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:bb37561f192af8bb0204899b31fb425ce8eaafc13f44eca3aefad2bc918995ef
 ---
 
 ## 概述
@@ -231,10 +231,10 @@ content_hash: sha256:27b953e9bb6580ed8764d2150f845abaea14ac98f185f3bc86ddd874f57
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_RetainScript(JSVM\_Env env, JSVM\_Script script)](capi-jsvm-h.md#oh_jsvm_retainscript) | 持久保存一个JSVM\_Script并将其生命周期延长到当前作用域之外。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_ReleaseScript(JSVM\_Env env, JSVM\_Script script)](capi-jsvm-h.md#oh_jsvm_releasescript) | 释放由 OH\_JSVM\_RetainScript 保留的脚本，释放后应避免对传入 script 的再次使用。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_OpenInspectorWithName(JSVM\_Env env,int pid,const char\* name)](capi-jsvm-h.md#oh_jsvm_openinspectorwithname) | 打开一个名为 name 的 inspector，为其打开对应 pid 的 unix domain 端口。 |
-| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CompileWasmModule(JSVM\_Env env,const uint8\_t \*wasmBytecode,size\_t wasmBytecodeLength,const uint8\_t \*cacheData,size\_t cacheDataLength,bool \*cacheRejected,JSVM\_Value \*wasmModule)](capi-jsvm-h.md#oh_jsvm_compilewasmmodule) | 将 WebAssembly 字节码编译得到一个 WebAssembly 模块。如果提供了 WebAssembly 缓存，则会先尝试对缓存进行反序列化。如果没有 JIT 权限支持，则打印一行日志提示开发者。 |
-| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CompileWasmFunction(JSVM\_Env env,JSVM\_Value wasmModule,uint32\_t functionIndex,JSVM\_WasmOptLevel optLevel)](capi-jsvm-h.md#oh_jsvm_compilewasmfunction) | 对当前 WebAssembly 模块中指定索引的函数进行指定优化等级的编译优化。如果没有 JIT 权限支持，则打印一行日志提示开发者。 |
+| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CompileWasmModule(JSVM\_Env env,const uint8\_t \*wasmBytecode,size\_t wasmBytecodeLength,const uint8\_t \*cacheData,size\_t cacheDataLength,bool \*cacheRejected,JSVM\_Value \*wasmModule)](capi-jsvm-h.md#oh_jsvm_compilewasmmodule) | 将WebAssembly字节码编译得到一个WebAssembly模块。如果提供了缓存，会先尝试对缓存反序列化。jitless场景的行为随API版本变化，详见接口说明。 |
+| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CompileWasmFunction(JSVM\_Env env,JSVM\_Value wasmModule,uint32\_t functionIndex,JSVM\_WasmOptLevel optLevel)](capi-jsvm-h.md#oh_jsvm_compilewasmfunction) | 对当前WebAssembly模块中指定索引的函数进行指定优化等级的编译优化。jitless场景的行为随API版本变化，详见接口说明。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_IsWasmModuleObject(JSVM\_Env env,JSVM\_Value value,bool\* result)](capi-jsvm-h.md#oh_jsvm_iswasmmoduleobject) | 判断给定的 JSVM\_Value 是否是一个 WebAssembly 模块。 |
-| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CreateWasmCache(JSVM\_Env env,JSVM\_Value wasmModule,const uint8\_t\*\* data,size\_t\* length)](capi-jsvm-h.md#oh_jsvm_createwasmcache) | 为给定的 WebAssembly 模块生成缓存。如果没有 JIT 权限支持，则打印一行日志提示开发者。 |
+| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CreateWasmCache(JSVM\_Env env,JSVM\_Value wasmModule,const uint8\_t\*\* data,size\_t\* length)](capi-jsvm-h.md#oh_jsvm_createwasmcache) | 为给定的WebAssembly模块生成缓存。jitless场景的行为随API版本变化，详见接口说明。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_ReleaseCache(JSVM\_Env env,const uint8\_t\* cacheData,JSVM\_CacheType cacheType)](capi-jsvm-h.md#oh_jsvm_releasecache) | 释放给定类型的缓存数据。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_IsBigIntObject(JSVM\_Env env,JSVM\_Value value,bool\* result)](capi-jsvm-h.md#oh_jsvm_isbigintobject) | 判断给定的 JSVM\_Value 是否是一个 BigInt对象。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_IsBooleanObject(JSVM\_Env env,JSVM\_Value value,bool\* result)](capi-jsvm-h.md#oh_jsvm_isbooleanobject) | 判断给定的 JSVM\_Value 是否是一个 Boolean对象。 |
@@ -321,7 +321,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_CreateVM(const JSVM_CreateVMOptions* options,JSV
 
 | 类型 | 说明 |
 | --- | --- |
-| JSVM\_EXTERN [JSVM\_Status](capi-jsvm-types-h.md#jsvm_status) | 返回执行状态码 JSVM\_Status。  [JSVM\_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。  [JSVM\_INVALID\_ARG](capi-jsvm-types-h.md#jsvm_status) 表示传入的参数不合法。 |
+| JSVM\_EXTERN [JSVM\_Status](capi-jsvm-types-h.md#jsvm_status) | 返回执行状态码JSVM\_Status。  [JSVM\_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。  [JSVM\_INVALID\_ARG](capi-jsvm-types-h.md#jsvm_status) 表示result为空指针，或传入的snapshotBlobData无效。 |
 
 ### OH\_JSVM\_SetMicrotaskPolicy()
 
@@ -681,7 +681,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_CompileScript(JSVM_Env env,JSVM_Value script,con
 
 | 类型 | 说明 |
 | --- | --- |
-| JSVM\_EXTERN [JSVM\_Status](capi-jsvm-types-h.md#jsvm_status) | 返回执行状态码 JSVM\_Status。  [JSVM\_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。  [JSVM\_INVALID\_ARG](capi-jsvm-types-h.md#jsvm_status) 表示传入的 data 是空指针。 [JSVM\_STRING\_EXPECTED](capi-jsvm-types-h.md#jsvm_status) 表示传入的参数不是string类型。  [JSVM\_GENERIC\_FAILURE](capi-jsvm-types-h.md#jsvm_status) 表示有未知的原因导致执行失败，详见[常见问题](../harmonyos-guides/jsvm-frequently-questions.md#jsvm-api执行失败类)。  [JSVM\_CANNOT\_RUN\_JS](capi-jsvm-types-h.md#jsvm_status) 不能执行JS。  [JSVM\_PENDING\_EXCEPTION](capi-jsvm-types-h.md#jsvm_status) 表示执行的过程中产生了JS异常。 |
+| JSVM\_EXTERN [JSVM\_Status](capi-jsvm-types-h.md#jsvm_status) | 返回执行状态码JSVM\_Status。  [JSVM\_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。  [JSVM\_INVALID\_ARG](capi-jsvm-types-h.md#jsvm_status) 表示传入的env、script或result是空指针。  [JSVM\_STRING\_EXPECTED](capi-jsvm-types-h.md#jsvm_status) 表示传入的script不是string类型。  [JSVM\_GENERIC\_FAILURE](capi-jsvm-types-h.md#jsvm_status) 表示编译失败，排查方法请参见[常见问题](../harmonyos-guides/jsvm-frequently-questions.md#jsvm-api执行失败类)。  [JSVM\_CANNOT\_RUN\_JS](capi-jsvm-types-h.md#jsvm_status) 表示不能执行JavaScript。  [JSVM\_PENDING\_EXCEPTION](capi-jsvm-types-h.md#jsvm_status) 表示执行的过程中产生了JS异常。 |
 
 ### OH\_JSVM\_CompileScriptWithOrigin()
 
@@ -712,7 +712,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_CompileScriptWithOrigin(JSVM_Env env,JSVM_Value 
 
 | 类型 | 说明 |
 | --- | --- |
-| JSVM\_EXTERN [JSVM\_Status](capi-jsvm-types-h.md#jsvm_status) | 返回执行状态码 JSVM\_Status。  [JSVM\_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。  [JSVM\_INVALID\_ARG](capi-jsvm-types-h.md#jsvm_status) 表示传入的 data 是空指针。 [JSVM\_STRING\_EXPECTED](capi-jsvm-types-h.md#jsvm_status) 表示传入的参数不是string类型。  [JSVM\_GENERIC\_FAILURE](capi-jsvm-types-h.md#jsvm_status) 表示执行失败。  [JSVM\_CANNOT\_RUN\_JS](capi-jsvm-types-h.md#jsvm_status) 不能执行JS。  [JSVM\_PENDING\_EXCEPTION](capi-jsvm-types-h.md#jsvm_status) 表示执行的过程中产生了JS异常。 |
+| JSVM\_EXTERN [JSVM\_Status](capi-jsvm-types-h.md#jsvm_status) | 返回执行状态码JSVM\_Status。  [JSVM\_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。  [JSVM\_INVALID\_ARG](capi-jsvm-types-h.md#jsvm_status) 表示传入的env、script或result是空指针。  [JSVM\_STRING\_EXPECTED](capi-jsvm-types-h.md#jsvm_status) 表示传入的script不是string类型。  [JSVM\_GENERIC\_FAILURE](capi-jsvm-types-h.md#jsvm_status) 表示编译失败，排查方法请参见[常见问题](../harmonyos-guides/jsvm-frequently-questions.md#jsvm-api执行失败类)。  [JSVM\_CANNOT\_RUN\_JS](capi-jsvm-types-h.md#jsvm_status) 表示不能执行JavaScript。  [JSVM\_PENDING\_EXCEPTION](capi-jsvm-types-h.md#jsvm_status) 表示执行的过程中产生了JS异常。 |
 
 ### OH\_JSVM\_CompileScriptWithOptions()
 
@@ -4461,7 +4461,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_DefineClassWithPropertyHandler(JSVM_Env env,cons
 
 ### OH\_JSVM\_IsLocked()
 
-```
+```c
 JSVM_EXTERN JSVM_Status OH_JSVM_IsLocked(JSVM_Env env, bool* isLocked)
 ```
 
@@ -4486,7 +4486,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_IsLocked(JSVM_Env env, bool* isLocked)
 
 ### OH\_JSVM\_AcquireLock()
 
-```
+```c
 JSVM_EXTERN JSVM_Status OH_JSVM_AcquireLock(JSVM_Env env)
 ```
 
@@ -4510,7 +4510,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_AcquireLock(JSVM_Env env)
 
 ### OH\_JSVM\_ReleaseLock()
 
-```
+```c
 JSVM_EXTERN JSVM_Status OH_JSVM_ReleaseLock(JSVM_Env env)
 ```
 
@@ -5132,7 +5132,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_PerformMicrotaskCheckpoint(JSVM_VM vm)
 
 ### OH\_JSVM\_IsCallable()
 
-```
+```c
 JSVM_EXTERN JSVM_Status OH_JSVM_IsCallable(JSVM_Env env, JSVM_Value value, bool* isCallable)
 ```
 
@@ -5240,7 +5240,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_CompileWasmModule(JSVM_Env env,const uint8_t *wa
 
 **描述**
 
-将 WebAssembly 字节码编译得到一个 WebAssembly 模块。如果提供了 WebAssembly 缓存，则会先尝试对缓存进行反序列化。如果没有 JIT 权限支持，则打印一行日志提示开发者。
+将WebAssembly字节码编译得到一个WebAssembly模块。如果提供了WebAssembly缓存，则会先尝试对缓存进行反序列化。无JIT权限（jitless）时按版本区分：API版本26.0.0起仍编译WebAssembly字节码并返回JSVM\_OK，cacheRejected会输出true（无论是否传入缓存）。API版本26.0.0之前返回JSVM\_JIT\_MODE\_EXPECTED。
 
 **起始版本：** 12
 
@@ -5248,19 +5248,19 @@ JSVM_EXTERN JSVM_Status OH_JSVM_CompileWasmModule(JSVM_Env env,const uint8_t *wa
 
 | 参数项 | 描述 |
 | --- | --- |
-| [JSVM\_Env](capi-jsvm-jsvm-env--8h.md) env | 调用 JSVM-API 的环境。 |
-| const uint8\_t \*wasmBytecode | WebAssembly 字节码。 |
-| size\_t wasmBytecodeLength | WebAssembly 字节码的长度，单位：字节。 |
-| const uint8\_t \*cacheData | 可选的 WebAssembly 缓存。 |
-| size\_t cacheDataLength | 可选的 WebAssembly 缓存长度，单位：字节。 |
-| bool \*cacheRejected | 输出参数，表示提供的 WebAssembly 缓存是否被引擎拒绝，true为是，false为否。 |
-| [JSVM\_Value](capi-jsvm-jsvm-value--8h.md) \*wasmModule | 输出参数，表示生成的 WebAssembly 模块。 |
+| [JSVM\_Env](capi-jsvm-jsvm-env--8h.md) env | [in] 调用 JSVM-API 的环境。 |
+| const uint8\_t \*wasmBytecode | [in] WebAssembly 字节码。 |
+| size\_t wasmBytecodeLength | [in] WebAssembly 字节码的长度，单位：字节。 |
+| const uint8\_t \*cacheData | [in] 可选的 WebAssembly 缓存。 |
+| size\_t cacheDataLength | [in] 可选的 WebAssembly 缓存长度，单位：字节。 |
+| bool \*cacheRejected | [out] 可选，可传入空指针；传入空指针时不输出该结果。表示提供的WebAssembly缓存是否被引擎拒绝，true表示缓存被拒绝，false表示缓存被接受。 |
+| [JSVM\_Value](capi-jsvm-jsvm-value--8h.md) \*wasmModule | [out] 表示生成的 WebAssembly 模块。 |
 
 **返回：**
 
 | 类型 | 说明 |
 | --- | --- |
-| JSVM\_EXTERN [JSVM\_Status](capi-jsvm-types-h.md#jsvm_status) | 返回执行状态码 JSVM\_Status。  [JSVM\_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。  [JSVM\_INVALID\_ARG](capi-jsvm-types-h.md#jsvm_status) 表示 env 或 wasmBytecode 参数为空，或传入的数据长度参数无效。  [JSVM\_GENERIC\_FAILURE](capi-jsvm-types-h.md#jsvm_status) 表示编译失败。  [JSVM\_PENDING\_EXCEPTION](capi-jsvm-types-h.md#jsvm_status) 表示发生了异常。  [JSVM\_JIT\_MODE\_EXPECTED](capi-jsvm-types-h.md#jsvm_status) 表示无JIT权限。 |
+| JSVM\_EXTERN [JSVM\_Status](capi-jsvm-types-h.md#jsvm_status) | 返回执行状态码JSVM\_Status。  [JSVM\_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。  [JSVM\_INVALID\_ARG](capi-jsvm-types-h.md#jsvm_status) 表示env或wasmBytecode参数为空，或传入的数据长度参数无效。  [JSVM\_GENERIC\_FAILURE](capi-jsvm-types-h.md#jsvm_status) 表示编译失败，排查方法请参见[常见问题](../harmonyos-guides/jsvm-frequently-questions.md#jsvm-api执行失败类)。  [JSVM\_PENDING\_EXCEPTION](capi-jsvm-types-h.md#jsvm_status) 表示发生了异常。  [JSVM\_JIT\_MODE\_EXPECTED](capi-jsvm-types-h.md#jsvm_status) 表示无JIT权限。仅API版本26.0.0之前的版本在jitless场景返回；从API版本26.0.0起该场景返回JSVM\_OK。 |
 
 ### OH\_JSVM\_CompileWasmFunction()
 
@@ -5270,7 +5270,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_CompileWasmFunction(JSVM_Env env,JSVM_Value wasm
 
 **描述**
 
-对当前 WebAssembly 模块中指定索引的函数进行指定优化等级的编译优化。如果没有 JIT 权限支持，则打印一行日志提示开发者。
+对当前WebAssembly模块中指定索引的函数进行指定优化等级的编译优化。无JIT权限（jitless）时按版本区分：API版本26.0.0起直接返回JSVM\_OK，不执行函数编译优化。API版本26.0.0之前返回JSVM\_JIT\_MODE\_EXPECTED。
 
 **起始版本：** 12
 
@@ -5278,16 +5278,16 @@ JSVM_EXTERN JSVM_Status OH_JSVM_CompileWasmFunction(JSVM_Env env,JSVM_Value wasm
 
 | 参数项 | 描述 |
 | --- | --- |
-| [JSVM\_Env](capi-jsvm-jsvm-env--8h.md) env | 调用 JSVM-API 的环境。 |
-| [JSVM\_Value](capi-jsvm-jsvm-value--8h.md) wasmModule | 待编译函数所在的 WebAssembly 模块。 |
-| uint32\_t functionIndex | 待编译函数的索引，索引必须位于合法范围。 |
-| [JSVM\_WasmOptLevel](capi-jsvm-types-h.md#jsvm_wasmoptlevel) optLevel | 优化等级，当前只支持高优化等级。 |
+| [JSVM\_Env](capi-jsvm-jsvm-env--8h.md) env | [in] 调用 JSVM-API 的环境。 |
+| [JSVM\_Value](capi-jsvm-jsvm-value--8h.md) wasmModule | [in] 待编译函数所在的 WebAssembly 模块。 |
+| uint32\_t functionIndex | [in] 待编译函数的索引，索引必须位于合法范围。 |
+| [JSVM\_WasmOptLevel](capi-jsvm-types-h.md#jsvm_wasmoptlevel) optLevel | [in] 优化等级，当前只支持高优化等级。 |
 
 **返回：**
 
 | 类型 | 说明 |
 | --- | --- |
-| JSVM\_EXTERN [JSVM\_Status](capi-jsvm-types-h.md#jsvm_status) | 返回执行状态码 JSVM\_Status。  [JSVM\_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。  [JSVM\_INVALID\_ARG](capi-jsvm-types-h.md#jsvm_status) 表示 env 或 wasmModule 参数为空，或 wasmModule 不是一个真正的 WebAssembly 模块。  [JSVM\_GENERIC\_FAILURE](capi-jsvm-types-h.md#jsvm_status) 表示函数索引越界，或编译失败。  [JSVM\_PENDING\_EXCEPTION](capi-jsvm-types-h.md#jsvm_status) 表示发生了异常。  [JSVM\_JIT\_MODE\_EXPECTED](capi-jsvm-types-h.md#jsvm_status) 表示无JIT权限。 |
+| JSVM\_EXTERN [JSVM\_Status](capi-jsvm-types-h.md#jsvm_status) | 返回执行状态码JSVM\_Status。  [JSVM\_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。  [JSVM\_INVALID\_ARG](capi-jsvm-types-h.md#jsvm_status) 表示env或wasmModule参数为空，或wasmModule不是一个真正的WebAssembly模块。  [JSVM\_GENERIC\_FAILURE](capi-jsvm-types-h.md#jsvm_status) 表示函数索引越界，或编译失败。  [JSVM\_PENDING\_EXCEPTION](capi-jsvm-types-h.md#jsvm_status) 表示发生了异常。  [JSVM\_JIT\_MODE\_EXPECTED](capi-jsvm-types-h.md#jsvm_status) 表示无JIT权限。仅API版本26.0.0之前的版本在jitless场景返回；从API版本26.0.0起该场景返回JSVM\_OK。 |
 
 ### OH\_JSVM\_IsWasmModuleObject()
 
@@ -5323,7 +5323,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_CreateWasmCache(JSVM_Env env,JSVM_Value wasmModu
 
 **描述**
 
-为给定的 WebAssembly 模块生成缓存。如果没有 JIT 权限支持，则打印一行日志提示开发者。
+为给定的WebAssembly模块生成缓存。无JIT权限（jitless）时按版本区分：API版本26.0.0起返回JSVM\_OK，但未生成缓存（data为空指针、length为0）。此时不应使用该数据，也无需调用OH\_JSVM\_ReleaseCache释放。API版本26.0.0之前返回JSVM\_JIT\_MODE\_EXPECTED。
 
 **起始版本：** 12
 
@@ -5331,16 +5331,16 @@ JSVM_EXTERN JSVM_Status OH_JSVM_CreateWasmCache(JSVM_Env env,JSVM_Value wasmModu
 
 | 参数项 | 描述 |
 | --- | --- |
-| [JSVM\_Env](capi-jsvm-jsvm-env--8h.md) env | 调用 JSVM-API 的环境。 |
-| [JSVM\_Value](capi-jsvm-jsvm-value--8h.md) wasmModule | 编译好的 WebAssembly 模块。 |
-| const uint8\_t\*\* data | 输出参数，表示生成的 WebAssembly 缓存。 |
-| size\_t\* length | 输出参数，表示生成的 WebAssembly 缓存的长度，单位：字节。 |
+| [JSVM\_Env](capi-jsvm-jsvm-env--8h.md) env | [in] 调用 JSVM-API 的环境。 |
+| [JSVM\_Value](capi-jsvm-jsvm-value--8h.md) wasmModule | [in] 编译好的 WebAssembly 模块。 |
+| const uint8\_t\*\* data | [out] 表示生成的WebAssembly缓存。从API版本26.0.0起，无JIT权限（jitless）时输出空指针。 |
+| size\_t\* length | [out] 表示生成的WebAssembly缓存的长度，单位：字节。从API版本26.0.0起，无JIT权限（jitless）时输出0。 |
 
 **返回：**
 
 | 类型 | 说明 |
 | --- | --- |
-| JSVM\_EXTERN [JSVM\_Status](capi-jsvm-types-h.md#jsvm_status) | 返回执行状态码 JSVM\_Status。  [JSVM\_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。  [JSVM\_INVALID\_ARG](capi-jsvm-types-h.md#jsvm_status) 表示传入了空指针参数。  [JSVM\_GENERIC\_FAILURE](capi-jsvm-types-h.md#jsvm_status) 表示缓存生成失败。  [JSVM\_JIT\_MODE\_EXPECTED](capi-jsvm-types-h.md#jsvm_status) 表示无JIT权限。 |
+| JSVM\_EXTERN [JSVM\_Status](capi-jsvm-types-h.md#jsvm_status) | 返回执行状态码JSVM\_Status。  [JSVM\_OK](capi-jsvm-types-h.md#jsvm_status) 表示执行成功。  [JSVM\_INVALID\_ARG](capi-jsvm-types-h.md#jsvm_status) 表示传入了空指针参数。  [JSVM\_GENERIC\_FAILURE](capi-jsvm-types-h.md#jsvm_status) 表示缓存生成失败。  [JSVM\_JIT\_MODE\_EXPECTED](capi-jsvm-types-h.md#jsvm_status) 表示无JIT权限。仅API版本26.0.0之前的版本在jitless场景返回；从API版本26.0.0起该场景返回JSVM\_OK。 |
 
 ### OH\_JSVM\_ReleaseCache()
 

@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 运行应用时提示“appid **** is not in white list, to skip”
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > Cloud Foundation Kit常见问题 > 预加载 > 运行应用时提示“appid **** is not in white list, to skip”
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:07+08:00
+scraped_at: 2026-12-19T07:28:33+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:5d0bdd50d0c8fa066bff56a94344a8359d4fe958a74b3c307c1cdd54cb9138f8
+content_hash: sha256:b05f655f501fda933950164b9243608fc5a6c2315da6a7ca14e473f45171b18a
 ---
 
 **问题现象**
 
 运行应用时提示“appid \*\*\*\* is not in white list, to skip”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/2L7lQBuLSMy6dVdio64PlQ/zh-cn_image_0000002806146316.png?HW-CC-KV=V1&HW-CC-Date=20261215T145807Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1E7DD775B8D5D91B0605AB67566DC4D4C8E32EECDC0736B41AA2ED8653F01FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/LHSTpeSvS4Gffc7ACzKd6A/zh-cn_image_0000002838484783.png?HW-CC-KV=V1&HW-CC-Date=20261218T232833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A400AB83C9448B61368501D8366B5A0E7E434555838B4C34D33A9593F988440C)
 
 **解决措施**
 

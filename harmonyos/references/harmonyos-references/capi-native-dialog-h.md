@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_dialog.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > native_dialog.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:59+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:52378834e884ae61c16d175f187c53d0d9908e5c4b579a45e196ba40944914fb
+scraped_at: 2026-12-19T07:31:16+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f96a68c677eb639d41c67e25ddf286df5d5e5b8c3b19d14ed75a349f9ecc97ab
 ---
 
 ## 概述
@@ -77,7 +77,7 @@ content_hash: sha256:52378834e884ae61c16d175f187c53d0d9908e5c4b579a45e196ba40944
 | [int32\_t OH\_ArkUI\_CustomDialog\_SetAlignment(ArkUI\_CustomDialogOptions\* options, int32\_t alignment, float offsetX, float offsetY)](capi-native-dialog-h.md#oh_arkui_customdialog_setalignment) | - | 设置弹窗的对齐模式。 |
 | [int32\_t OH\_ArkUI\_CustomDialog\_SetModalMode(ArkUI\_CustomDialogOptions\* options, bool isModal)](capi-native-dialog-h.md#oh_arkui_customdialog_setmodalmode) | - | 设置自定义弹窗是否开启模态样式的弹窗。 |
 | [int32\_t OH\_ArkUI\_CustomDialog\_SetAutoCancel(ArkUI\_CustomDialogOptions\* options, bool autoCancel)](capi-native-dialog-h.md#oh_arkui_customdialog_setautocancel) | - | 设置自定义弹窗是否允许点击遮罩层退出。 |
-| [int32\_t OH\_ArkUI\_CustomDialog\_SetSubwindowMode(ArkUI\_CustomDialogOptions\* options, bool showInSubwindow)](capi-native-dialog-h.md#oh_arkui_customdialog_setsubwindowmode) | - | 设置弹窗是否在子窗口显示此弹窗。 |
+| [int32\_t OH\_ArkUI\_CustomDialog\_SetSubwindowMode(ArkUI\_CustomDialogOptions\* options, bool showInSubwindow)](capi-native-dialog-h.md#oh_arkui_customdialog_setsubwindowmode) | - | 设置弹窗是否在子窗口显示。 |
 | [int32\_t OH\_ArkUI\_CustomDialog\_SetDisplayModeInSubWindow(ArkUI\_CustomDialogOptions\* options, OH\_ArkUI\_DialogDisplayModeInSubWindow displayModeInSubWindow)](capi-native-dialog-h.md#oh_arkui_customdialog_setdisplaymodeinsubwindow) | - | 设置弹窗在子窗口中的显示模式。 |
 | [int32\_t OH\_ArkUI\_NativeModule\_CustomDialog\_SetSystemMaterial(ArkUI\_NativeDialogHandle handle, ArkUI\_ImmersiveMaterialHandle material)](capi-native-dialog-h.md#oh_arkui_nativemodule_customdialog_setsystemmaterial) | - | 设置指定弹窗的沉浸式材质。 |
 | [int32\_t OH\_ArkUI\_NativeModule\_CustomDialog\_SetSystemMaterialInOptions(ArkUI\_CustomDialogOptions\* options, ArkUI\_ImmersiveMaterialHandle material)](capi-native-dialog-h.md#oh_arkui_nativemodule_customdialog_setsystemmaterialinoptions) | - | 设置弹窗参数的沉浸式材质属性。 |

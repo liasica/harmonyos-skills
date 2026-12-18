@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-motion
 title: 路径动画 (motionPath)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 动画 > 路径动画 (motionPath)
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:13+08:00
+scraped_at: 2026-12-19T07:30:58+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:77e1a5a6f09a72dd27e13dd70e5ec5de080ca31b73aad300b53c896001e4fdd1
+content_hash: sha256:39bfbba0838fb86119990e56e2eb11669a7d77f0b7526e8737878231572983df
 ---
 
 设置组件进行路径动画时的运动路径。
@@ -81,4 +81,4 @@ struct MotionPathExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/3Z1uzy3sSQqSOa9wX-w_7Q/zh-cn_image_0000002805987676.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150012Z&HW-CC-Expire=31536000000&HW-CC-Sign=654EAA1B9D705E2FF041EF544B93EB52DE2A98620A9F88F4A10F5DCE0B83A5C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/59xjpeWrQoyzInXP_HEQPQ/zh-cn_image_0000002838526037.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233058Z&HW-CC-Expire=31536000000&HW-CC-Sign=19183FFFE13A3DBB2E7474EC2A73CA384A714796D8CDF15DB03C2A19449873C0)

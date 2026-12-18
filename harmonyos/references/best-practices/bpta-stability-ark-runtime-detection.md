@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 方舟多线程检测
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 方舟类问题检测 > 方舟多线程检测
 category: best-practices
-scraped_at: 2026-12-16T17:15:25+08:00
+scraped_at: 2026-12-19T07:35:37+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:f4c57f6349ab168fd41b6c2f4ee6f34bd1d73013789ad5f76236ec74ed26d7d1
+content_hash: sha256:08376bdc498e24fd107e37316fead15f2dc82fab472ab0d80672c2d9f446f125
 ---
 
 ## 概述
@@ -111,7 +111,7 @@ Fatal: ecma_vm cannot run in multi-thread! thread:3096 currentThread:3550
 
   点击**Run > Edit Configurations >** **Diagnostics**，勾选**Multi Thread Check**。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/SAZzr72uTC62FObspRMOpw/zh-cn_image_0000002807502998.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D4202C777F5FA1610C0EC4B481649F83E5F12BBC9D2E03313BB7E269E888106)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/f39GajdnS_afg2VHPZCRew/zh-cn_image_0000002838671427.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=89FAA6B55D666C9D83B0FE6B8248E89BD7D4E057587F0533AB8490322B172FB2)
 * **方式二**
 
   通过命令行开启。
@@ -129,4 +129,4 @@ Fatal: ecma_vm cannot run in multi-thread! thread:3096 currentThread:3550
 
 若fatal信息为Fatal: ecma\_vm cannot run in multi-thread! thread:20296 currentThread:19953，则发生了多线程安全问题，意为：当前线程号为19953，而使用的JavaScript线程是20296创建出来的，跨线程使用VM。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Jwi1xSu5TTqRgmPonoaBPQ/zh-cn_image_0000002807782990.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=810709490863DA8467B8887FA64A7662DF36FF345D84213BFB6EC59B0C7679ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/SoAKVO1hRvKvT2Uh4NsVdA/zh-cn_image_0000002810551494.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=88724E0BB0301E526466EA7F4D9474A1C2A776806F00744CECC0ECBC1507CA06)

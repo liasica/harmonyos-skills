@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 隐私遮罩
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 基础属性 > 隐私遮罩
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:54+08:00
+scraped_at: 2026-12-19T07:30:37+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:58f2189c210af1d8f63c401e7b186d61cbb1928c79b2627f2be1335fc0258f18
+content_hash: sha256:ecb001e84717c29c80c141c25c4fee7e234a4692c8ed5d0aae85cc7ce8b21e2f
 ---
 
 用于对组件内容进行隐私遮罩处理。
@@ -81,4 +81,4 @@ struct ObscuredExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/ceMZ2PIaSkWhclA7J2eLtQ/zh-cn_image_0000002805987096.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=669D9AE5B50BEACDD12EBB3C235D4DB1AD11C5E6E4A4246B55526D8A4443B6B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/RACrnhoJRLOMa5QZVsIAOg/zh-cn_image_0000002838525459.png?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A3E22C52AC8EBDCE90B87FBE380324817142B99384FB5908C8C708F724EFCA0)

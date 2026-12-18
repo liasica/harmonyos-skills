@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-skill
 title: 功能搜索方案
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 本地搜索方案 > 接入方案 > 功能搜索方案
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:29+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:ed399f0e5a3c3c8f0c2ec972c6ecbf2bfbb527337c971fd11a257ec642553123
+scraped_at: 2026-12-19T07:29:00+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:27d94d42f480cf26c61ca6beaf46682e84189f3743d33c522a1bacaca3fd6cad
 ---
 
 ## 方案概述
 
 从5.1.0(18)开始，新增功能搜索接入方案，可通过该方案实现快速打开应用内功能页面。开发者将应用内的功能在意图声明文件中声明，并实现对应的意图调用，即可实现用户在小艺搜索入口直接搜索到应用内功能，点击后可直接拉起应用，直达功能页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/UOqp6hmHQkq-v2_EWJE3dA/zh-cn_image_0000002806146802.png?HW-CC-KV=V1&HW-CC-Date=20261215T145829Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B6E8D678C072254E38FFEA92BE92BFA2773DD34E450AA5E5A6E976177A1A6E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/K7yq2H9rRqSbAIbtkQLbbQ/zh-cn_image_0000002838485267.png?HW-CC-KV=V1&HW-CC-Date=20261218T232900Z&HW-CC-Expire=31536000000&HW-CC-Sign=72A4D8A9C13CA443AC218C14412AAE40D3A735B4F0319D9D8898529E4112D955)
 
 **意图名称：跳转App功能页 JumpFunctionPage（端侧前台意图调用）**
 
@@ -28,52 +28,52 @@ content_hash: sha256:ed399f0e5a3c3c8f0c2ec972c6ecbf2bfbb527337c971fd11a257ec6425
 
 ```json5
 {
-    "insightIntents": [
-        {
-            "intentName": "JumpFunctionPage", // 功能搜意图
-            "domain": "ToolsDomain",
-            "intentVersion": "1.0.1", // 意图版本号
-            // 意图调用逻辑入口
-            "srcEntry": "./ets/entryability/InsightIntentExecutorImpl.ets",
-            "uiAbility": {
-                // 意图所在ability
-                "ability": "EntryAbility",
-                // UIAbility仅支持前台执行模式
-                "executeMode": [
-                    "foreground"
-                ]
-            },
-            "inputParams": [
-                { // 部分意图开放意图参数定义，格式整体参考JSON-Schema。
-                    "properties": { // 描述参数列表，后续可以同级别增加其他描述节点
-                        "pageId": { // 具体功能的标识的key值
-                            "type": "string", // 参数类型
-                            "enum": [
-                                {
-                                    "value": "1", // 具体功能的标识的value值
-                                    "displayName": "查找路线", // 功能名，小艺搜索展示
-                                    "keywords": [
-                                        "查路线"
-                                    ], // 参数枚举值别名，可以用于索引、过滤，最多不超过5个
-                                    "displayDescription": "查找到达目的地的路线", // 功能描述，小艺搜索展示
-                                    "icon": "https://abc.xx" // 功能图标，小艺搜索展示
-                                },
-                                {
-                                    "value": "2", // 具体功能的标识的value值
-                                    "displayName": "扫一扫", // 功能名，小艺搜索展示
-                                    "keywords": [
-                                        "扫码"
-                                    ], // 参数枚举值别名，可以用于索引、过滤
-                                    "displayDescription": "用于扫码", // 功能描述，小艺搜索展示
-                                    "icon": "https://abc.xx" // 功能图标，小艺搜索展示
-                                }
-                            ]
-                        }
-                    }
+  "insightIntents": [
+    {
+      "intentName": "JumpFunctionPage", // 功能搜意图
+      "domain": "ToolsDomain",
+      "intentVersion": "1.0.1", // 意图版本号
+      // 意图调用逻辑入口
+      "srcEntry": "./ets/entryability/InsightIntentExecutorImpl.ets",
+      "uiAbility": {
+        // 意图所在ability
+        "ability": "EntryAbility",
+        // UIAbility仅支持前台执行模式
+        "executeMode": [
+          "foreground"
+        ]
+      },
+      "inputParams": [
+        { // 部分意图开放意图参数定义，格式整体参考JSON-Schema。
+          "properties": { // 描述参数列表，后续可以同级别增加其他描述节点
+            "pageId": { // 具体功能的标识的key值
+              "type": "string", // 参数类型
+              "enum": [
+                {
+                  "value": "1", // 具体功能的标识的value值
+                  "displayName": "查找路线", // 功能名，小艺搜索展示
+                  "keywords": [
+                    "查路线"
+                  ], // 参数枚举值别名，可以用于索引、过滤，最多不超过5个
+                  "displayDescription": "查找到达目的地的路线", // 功能描述，小艺搜索展示
+                  "icon": "https://abc.xx" // 功能图标，小艺搜索展示
+                },
+                {
+                  "value": "2", // 具体功能的标识的value值
+                  "displayName": "扫一扫", // 功能名，小艺搜索展示
+                  "keywords": [
+                    "扫码"
+                  ], // 参数枚举值别名，可以用于索引、过滤
+                  "displayDescription": "用于扫码", // 功能描述，小艺搜索展示
+                  "icon": "https://abc.xx" // 功能图标，小艺搜索展示
                 }
-            ]
+              ]
+            }
+          }
         }
-    ]
+      ]
+    }
+  ]
 }
 ```
 
@@ -116,7 +116,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
         break;
     }
     const data: insightIntent.ExecuteResult = {
-      code: -1,
+      code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
       result: {
         message: 'unknown intent'
       }
@@ -135,7 +135,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
     return new Promise((resolve, reject) => {
       if (typeof param?.pageId !== 'string') {
         const data: insightIntent.ExecuteResult = {
-          code: -1,
+          code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
           result: {
             message: 'pageId type error'
           }
@@ -146,7 +146,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
       pageLoader.loadContent('pages/' + pageId)
         .then(() => {
           const data: insightIntent.ExecuteResult = {
-            code: 0,
+            code: 0, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
             result: {
               message: 'Intent execute success'
             }
@@ -157,7 +157,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
           // TODO 调用失败的情况
           console.error(`Intent execute failed, Code: ${err?.code}, message: ${err?.message}`);
           const data: insightIntent.ExecuteResult = {
-            code: -2,
+            code: -2, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
             result: {
               message: 'Intent execute failed'
             }

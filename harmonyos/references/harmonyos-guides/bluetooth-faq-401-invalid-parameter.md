@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bluetooth-faq
 title: 可选属性显式设置为undefined报401无效参数
 breadcrumb: 指南 > 系统 > 网络 > Connectivity Kit（短距通信服务） > 蓝牙 > 蓝牙常见问题 > 可选属性显式设置为undefined报401无效参数
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:50:05+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:ee120b4abbec33518e9ddafb4255a69676e97605aaa4ca635afe274f38294fc7
+scraped_at: 2026-12-19T07:27:47+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:da855421363c5f07eaa3fd85d3e0cc369f698abec0696dceb569ba51362cb95b
 ---
 
 ## 问题现象
@@ -34,7 +34,6 @@ bleScanner.startScan等接口的底层由C/C++实现。在应用侧调用这些�
 以bleScanner.startScan接口为例，示例代码如下：
 
 ```ts
-import { AsyncCallback, BusinessError } from '@kit.BasicServicesKit';
 import { ble } from '@kit.ConnectivityKit';
 
 let manufactureId: number | undefined = undefined; // 模拟实际业务中可能为空的值
@@ -77,6 +76,6 @@ try {
     bleScanner.startScan([scanFilter], scanOptions);
     console.info('startScan success');
 } catch (err) {
-    console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+    console.error(`errCode: ${err.code}, errMessage: ${err.message}`);
 }
 ```

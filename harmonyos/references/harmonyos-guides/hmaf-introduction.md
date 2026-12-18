@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hmaf-introduc
 title: Agent Framework Kit简介
 breadcrumb: 指南 > AI > Agent Framework Kit（智能体框架服务） > Agent Framework Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:25+08:00
+scraped_at: 2026-12-19T07:28:55+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:95159b357b14d92d79eeb7e96a384ad7f67fac3e5523573e8c4abe027be8c0d7
+content_hash: sha256:8b21db80cbf315685187c2b4d5531ba463fe3da2339e457939c0870995fdc9df
 ---
 
 Agent Framework Kit（智能体框架服务）提供了拉起指定智能体的能力。
@@ -18,7 +18,7 @@ Agent Framework Kit主要包含Function组件和A2A（Agent to Agent）协议模
 
 * Agent Framework Kit 通过标准化组件，满足应用在不同场景、不同界面下的智能体入口诉求。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/NMNo4sTES0K5nJ1wd29d5Q/zh-cn_image_0000002806146702.png?HW-CC-KV=V1&HW-CC-Date=20261215T145824Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5C77A8AF112B0B69879469638CAC70669443E4C88A2FB79AFEC8A6269D284AB)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/ksMNpyUFSmildb0meezJkw/zh-cn_image_0000002834386465.png?HW-CC-KV=V1&HW-CC-Date=20261215T145824Z&HW-CC-Expire=31536000000&HW-CC-Sign=7882F489576E1DFCD0797E9E8A373178175F88B6CD1ACC3D1239D4405BD6286B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/CP0__sTjQvSS_BpeevbCqw/zh-cn_image_0000002838485169.png?HW-CC-KV=V1&HW-CC-Date=20261218T232855Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CA9B5E0F9084B9D16FA2EB550AE67F38FF68688FFB421DC230188C4B14CFC78)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/_dO036gbSQ6juINoI8cnWA/zh-cn_image_0000002810365242.png?HW-CC-KV=V1&HW-CC-Date=20261218T232855Z&HW-CC-Expire=31536000000&HW-CC-Sign=93D2AA7139E6EDD284AFDC8B66ECE133C95A8C7C6948E755B216B133BD010209)
 * 通过A2A模块，在应用中智能体可以作为客户端或服务端与其它应用中的智能体进行交互。例如，当一个应用内的智能体需要调用小艺智能体完成某项任务时，可以通过 A2A 协议发起请求，实现跨应用的智能体协作。同样地，当某个智能体需要向其他应用提供服务时，也可以通过 A2A 协议作为服务端响应请求，从而实现更丰富的智能体联动能力。
 
 ## 约束与限制

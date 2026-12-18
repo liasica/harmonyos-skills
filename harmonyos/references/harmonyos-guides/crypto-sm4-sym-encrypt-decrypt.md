@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-sm4-sy
 title: 使用SM4对称密钥加解密(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用SM4对称密钥加解密(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:51+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:5e060dfa96085be3817b320900d05d5c4f83188778242fe2946a55df47148efa
+scraped_at: 2026-12-19T07:27:37+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:7e24b811e8b18de8052403fa0c25d58eaf8abfb3217aae6793bf0ffd89789d07
 ---
 
 对应的算法规格请查看[对称密钥加解密算法规格：SM4](crypto-encryption-decryption.md#sm4)。
@@ -335,7 +335,7 @@ SM4（CBC模式）解密失败返回错误码17630001可参考[使用SM4-ECB/CBC
    * doFinal输出结果可能为null，在访问具体数据前，需要先判断结果是否为null，避免产生异常。
 6. 读取[GcmParamsSpec](../harmonyos-references/js-apis-cryptoframework.md#gcmparamsspec).authTag作为解密的认证信息。
 
-   在GCM模式下，需要从加密后的数据中取出末尾16字节，作为解密时初始化的认证信息。示例中authTag恰好为16字节。
+   在GCM模式下，加密时通过doFinal获取认证信息的authTag，解密时需要将该authTag设置到GcmParamsSpec中作为初始化参数。示例中authTag恰好为16字节。
 
 **解密**
 
@@ -546,7 +546,7 @@ SM4（GCM模式）解密失败返回错误码17630001可参考[使用SM4-GCM算�
    * doFinal输出结果可能为null，在访问具体数据前，需要先判断结果是否为null，避免产生异常。
 6. 读取[GcmParamsSpec](../harmonyos-references/js-apis-cryptoframework.md#gcmparamsspec).authTag作为解密的认证信息。
 
-   在GCM模式下，需要从加密后的数据中取出末尾16字节，作为解密时初始化的认证信息。示例中authTag恰好为16字节。
+   在GCM模式下，一次加密流程中，将每次update和最后doFinal的结果拼接起来，会得到“密文 + authTag”，authTag为末尾的16字节，其余部分均为密文。如果doFinal的data参数传入null，则doFinal的结果就是authTag，作为解密时初始化的认证信息。
 
 **解密**
 

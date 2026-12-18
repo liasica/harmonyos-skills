@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-t
 title: "@ohos.taskpool (启动任务池)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.taskpool (启动任务池)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:11+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:d4d5b39b4d81db33ec845737f166bc3969ccae0b3714a5ab7a001ee434aff215
+scraped_at: 2026-12-19T07:30:21+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:bc146a01716a4e92ac2bbc7f6b4c450d7f8c2583bcb6352cb1f95ca3243adb91
 ---
 
 任务池（taskpool）为应用程序提供多线程运行环境，降低资源消耗并提升系统性能，开发者无需关心线程的生命周期。使用任务池API可创建后台任务（Task），执行或取消任务等操作。理论上，任务池API允许创建的任务数量不受限制，但由于内存限制，不建议无限制地创建大量任务。此外，不建议在任务中执行阻塞操作，尤其是无限期阻塞操作，因为阻塞操作会占用工作线程，影响其他任务的调度和应用性能。
@@ -27,7 +27,7 @@ content_hash: sha256:d4d5b39b4d81db33ec845737f166bc3969ccae0b3714a5ab7a001ee434a
 
 **说明** 
 
-本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
 
 ## 导入模块
 
@@ -568,7 +568,7 @@ executeDelayed(delayTime: number, task: Task, priority?: Priority): Promise<Obje
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| delayTime | number | 是 | 延时时间。单位：ms。delayTime值必须要大于等于0。 |
+| delayTime | number | 是 | 延时时间。单位：ms。建议传入非负整数，若传入小数，会被向零截断。取值范围为[0, 2147483647]，超出int32范围时会溢出回绕。截断或回绕后为负数的值都会报错，回绕为非负数时按回绕后的值执行。 |
 | task | [Task](js-apis-taskpool.md#task) | 是 | 需要延时执行的任务。 |
 | priority | [Priority](js-apis-taskpool.md#priority) | 否 | 延时执行的任务的优先级，该参数默认值为taskpool.Priority.MEDIUM。 |
 
@@ -627,7 +627,7 @@ executeDelayed任务的类型校验与GenericsTask的构造类型相关联，参
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| delayTime | number | 是 | 延时时间。单位：ms。delayTime值必须要大于等于0。 |
+| delayTime | number | 是 | 延时时间。单位：ms。建议传入非负整数，若传入小数，会被向零截断。取值范围为[0, 2147483647]，超出int32范围时会溢出回绕。截断或回绕后为负数的值都会报错，回绕为非负数时按回绕后的值执行。 |
 | task | [GenericsTask](js-apis-taskpool.md#genericstask13)<A, R> | 是 | 需要延时执行的泛型任务。 |
 | priority | [Priority](js-apis-taskpool.md#priority) | 否 | 延时执行的任务的优先级，默认值为taskpool.Priority.MEDIUM。 |
 
@@ -687,7 +687,7 @@ executePeriodically(period: number, task: Task, priority?: Priority): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| period | number | 是 | 周期时长。单位：ms。period值必须要大于等于0。 |
+| period | number | 是 | 周期时长。单位：ms。建议传入非负整数，若传入小数，会被向零截断。取值范围为[0, 2147483647]，超出int32范围时会溢出回绕。截断或回绕后为负数的值都会报错，回绕为非负数时按回绕后的值执行。 |
 | task | [Task](js-apis-taskpool.md#task) | 是 | 需要周期执行的任务。 |
 | priority | [Priority](js-apis-taskpool.md#priority) | 否 | 周期执行的任务的优先级，该参数默认值为taskpool.Priority.MEDIUM。 |
 
@@ -760,7 +760,7 @@ executePeriodically任务的类型校验与GenericsTask的构造类型相关联�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| period | number | 是 | 周期时长。单位：ms。period值必须要大于等于0。 |
+| period | number | 是 | 周期时长。单位：ms。建议传入非负整数，若传入小数，会被向零截断。取值范围为[0, 2147483647]，超出int32范围时会溢出回绕。截断或回绕后为负数的值都会报错，回绕为非负数时按回绕后的值执行。 |
 | task | [GenericsTask](js-apis-taskpool.md#genericstask13)<A, R> | 是 | 需要周期执行的泛型任务。 |
 | priority | [Priority](js-apis-taskpool.md#priority) | 否 | 周期执行的任务的优先级，该参数默认值为taskpool.Priority.MEDIUM。 |
 
@@ -2874,7 +2874,7 @@ function runningCancelError() {
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| timeout | number | 否 | 是 | 超时时间，单位：ms。建议传入整数，若传入小数，会被向下取整。  如果省略该参数，timeout取默认值0，不执行超时逻辑。  **注意**：  1. 该超时时间非精准时间，受线程调度影响，实际超时触发时间可能与设定值存在偏差。  2. 如果值小于1，会被默认取0。  3. timeout值受系统限制，超出2^31 - 1时会溢出，timeout值为0。 |
+| timeout | number | 否 | 是 | 超时时间，单位：ms。建议传入整数，若传入小数，会被向下取整。  如果省略该参数，timeout取默认值0，不执行超时逻辑。  **注意：**  1. 该超时时间非精准时间，受线程调度影响，实际超时触发时间可能与设定值存在偏差。  2. 如果值小于1，会被默认取0。  3. timeout值受系统限制，超出2^31 - 1时会溢出，timeout值为0。 |
 | priority | [Priority](js-apis-taskpool.md#priority) | 否 | 是 | 任务的优先级。默认值为taskpool.Priority.MEDIUM。 |
 
 ## 其他说明

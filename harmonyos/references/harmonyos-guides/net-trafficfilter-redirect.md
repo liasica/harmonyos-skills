@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/net-trafficfi
 title: 重定向网络流量(C/C++)
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 管理网络 > 重定向网络流量(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:51+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:18c6a0f32dea106e0af9a53deae8a911ad461518aa0ae60ad373950e41cd2f4f
+scraped_at: 2026-12-19T07:27:50+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c9650ec9261a4e69287db712821126e1115d3df6eb05a339d20c5974fb937eef
 ---
 
 ## 场景介绍
@@ -69,7 +69,7 @@ libnet_trafficfilter.so
 
 1. 在源文件中编写调用该API的代码，实现重定向器的创建。
 
-   使用[OH\_TrafficFilter\_CreateRedirector](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_createredirector)接口创建流量重定向实例。group\_id用于标识重定向器分组，priority控制规则优先级。
+   使用[OH\_TrafficFilter\_CreateRedirector()](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_createredirector)接口创建流量重定向实例。group\_id用于标识重定向器分组，priority控制规则优先级。
 
    ```
    // 流量重定向器创建：解析JS入参并调用OH_TrafficFilter_CreateRedirector创建实例
@@ -154,7 +154,7 @@ libnet_trafficfilter.so
    ```
 2. 添加重定向规则。规则中可配置源/目的IP、端口、接口、UID范围以及代理服务器地址。
 
-   使用[OH\_TrafficFilter\_AddRedirectRule](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_addredirectrule)接口向重定向器添加规则。OH\_TrafficFilter\_RedirectRule中protocol固定为TCP，hookPoint（Netfilter钩子点）仅支持PREROUTING和OUTPUT，proxy\_ip与proxy\_port指定代理服务器地址。
+   使用[OH\_TrafficFilter\_AddRedirectRule()](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_addredirectrule)接口向重定向器添加规则。OH\_TrafficFilter\_RedirectRule中protocol固定为TCP，hookPoint（Netfilter钩子点）仅支持PREROUTING和OUTPUT，proxy\_ip与proxy\_port指定代理服务器地址。
 
    ```
    // 添加重定向规则：解析JSON字符串并调用系统API将规则加入重定向器
@@ -206,8 +206,8 @@ libnet_trafficfilter.so
 
    测试完成后，建议先清除规则，再销毁重定向器，释放相关资源。
 
-   * 使用[OH\_TrafficFilter\_ClearRedirectRule](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_clearredirectrule)清除所有重定向规则。
-   * 使用[OH\_TrafficFilter\_DestroyRedirector](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_destroyredirector)销毁重定向器。
+   * 使用[OH\_TrafficFilter\_ClearRedirectRule()](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_clearredirectrule)清除所有重定向规则。
+   * 使用[OH\_TrafficFilter\_DestroyRedirector()](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_destroyredirector)销毁重定向器。
 
    ```
    static napi_value ClearRedirectRuleNapi(napi_env env, napi_callback_info info)
@@ -286,7 +286,7 @@ libnet_trafficfilter.so
 
 ### 查询连接所属进程
 
-[OH\_TrafficFilter\_QueryProcess](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_queryprocess) 可根据五元组（源IP、目的IP、源端口、目的端口、协议）查询发起该连接的进程信息，常用于在重定向前识别流量归属。
+[OH\_TrafficFilter\_QueryProcess()](../harmonyos-references/capi-net-trafficfilter-h.md#oh_trafficfilter_queryprocess) 可根据五元组（源IP、目的IP、源端口、目的端口、协议）查询发起该连接的进程信息，常用于在重定向前识别流量归属。
 
 ```
 // 查询连接所属进程：根据五元组信息查询发起该连接的进程

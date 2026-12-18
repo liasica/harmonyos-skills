@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-ap
 title: exerciseRealtimeHelper (实时运动数据类型常量)(Lite)
 breadcrumb: API参考 > 应用服务 > Health Service Kit（运动健康服务） > ArkTS API > 运动健康数据类型常量及模型定义 > exerciseRealtimeHelper (实时运动数据类型常量)(Lite)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:21+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:38e121d88ad05429b8bc06def2494b211d57ab711b08f0d5e3d8a46a320448ea
+scraped_at: 2026-12-19T07:34:40+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:345c94b8640ec0c16c64025648973c580882ec7e362f11db1d7ce879fb31e0ad
 ---
 
 本模块提供实时运动数据类型常量。
@@ -66,7 +66,7 @@ import healthStore  from '@hms.health.store';
 | REALTIME\_KEY\_SKIING\_MAX\_SPEED | string | 是 | 滑雪最大速度，单位：km/h。  **起始版本：** 26.0.1。 |
 | REALTIME\_KEY\_SKIING\_AVERAGE\_SPEED | string | 是 | 滑雪平均速度，单位：km/h。  **起始版本：** 26.0.1。 |
 | REALTIME\_KEY\_SKIING\_VERTICAL\_SPEED | string | 是 | 滑雪垂直速度，单位：km/h。  **起始版本：** 26.0.1。 |
-| REALTIME\_KEY\_SKI\_TRIP\_TIMES | string | 是 | 滑雪趟数。 |
+| REALTIME\_KEY\_SKI\_TRIP\_TIMES | string | 是 | 滑雪趟数。  **起始版本：** 26.0.1。 |
 | REALTIME\_KEY\_SKIING\_MAX\_SLOPE\_DEGREE | string | 是 | 滑雪最大坡度，单位：°。  **起始版本：** 26.0.1。 |
 | REALTIME\_KEY\_SKIING\_AVG\_SLOPE\_DEGREE | string | 是 | 滑雪平均坡度，单位：°。  **起始版本：** 26.0.1。 |
 | REALTIME\_KEY\_SKIING\_TOTAL\_TURN\_NUMBER | string | 是 | 滑雪转弯次数。  **起始版本：** 26.0.1。 |
@@ -81,7 +81,7 @@ import healthStore  from '@hms.health.store';
 | REALTIME\_KEY\_LOCATION\_LONGITUDE | string | 是 | 所在位置的经度，单位：°。  支持滑雪。  **起始版本：** 26.0.1。 |
 | REALTIME\_KEY\_LOCATION\_LATITUDE | string | 是 | 所在位置的纬度，单位：°。  支持滑雪。  **起始版本：** 26.0.1。 |
 | REALTIME\_KEY\_SKIING\_FALLS | string | 是 | 滑雪摔倒次数。  **起始版本：** 26.0.1。 |
-| REALTIME\_KEY\_SKIING\_SKIDDING | string | 是 | 滑雪搓雪次数。 |
+| REALTIME\_KEY\_SKIING\_SKIDDING | string | 是 | 滑雪搓雪次数。  **起始版本：** 26.0.1。 |
 | REALTIME\_KEY\_SKIING\_SKIDDING\_RATIO | string | 是 | 滑雪搓雪占比，单位：%。  **起始版本：** 26.0.1。 |
 | REALTIME\_KEY\_SKIING\_STEERING | string | 是 | 滑雪走刃次数。  **起始版本：** 26.0.1。 |
 | REALTIME\_KEY\_SKIING\_STEERING\_RATIO | string | 是 | 滑雪走刃占比，单位：%。  **起始版本：** 26.0.1。 |

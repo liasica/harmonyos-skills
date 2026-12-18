@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/core-vision-t
 title: 通用文字识别
 breadcrumb: 指南 > AI > Core Vision Kit（基础视觉服务） > 通用文字识别
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:28+08:00
+scraped_at: 2026-12-19T07:28:59+08:00
 doc_updated_at: 2026-09-07
-content_hash: sha256:8734d244131ea1be692f516bde8fe559defdacb0c2e6af793fac46bc99e86b3b
+content_hash: sha256:24df5a2a9f7f447ac06623f5a979a650a816c59e68a1c8f9d84ceba5bdb721c0
 ---
 
 ## 适用场景
@@ -18,7 +18,7 @@ content_hash: sha256:8734d244131ea1be692f516bde8fe559defdacb0c2e6af793fac46bc99e
 
 效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/ydQfg8mwSYqoCXttgV_RsQ/zh-cn_image_0000002805986834.png?HW-CC-KV=V1&HW-CC-Date=20261215T145828Z&HW-CC-Expire=31536000000&HW-CC-Sign=98552A811F2589F48946515CFE29F777B36CBC13002025D5A5ED49262B9F0BD2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/lEeETFm3TWC8pNafiPwiqw/zh-cn_image_0000002838525201.png?HW-CC-KV=V1&HW-CC-Date=20261218T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=C00C49CB1F8A4047D33A4BDFEBBC92775CEECB79F0655F13F72AE0238D7AAB56)
 
 ## 开发步骤
 

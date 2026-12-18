@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hicollie-sett
 title: 使用HiCollie监控函数执行时间超长问题（C/C++）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 业务线程超时检测 > 使用HiCollie监控函数执行时间超长问题（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:48+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:65e194ea635dcd188d610d212c6fa2af47252886f897dbe402718b0f7438ca81
+scraped_at: 2026-12-19T07:28:03+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:56d6c3c9c2d62dc1c2e2244d79ed9ee9649df5f0d8208e75bb25376953301e85
 ---
 
 ## 简介
@@ -39,7 +39,7 @@ content_hash: sha256:65e194ea635dcd188d610d212c6fa2af47252886f897dbe402718b0f743
          cpp:
            types:
              libentry:
-               - index.d.ts
+               - Index.d.ts
            - CMakeLists.txt
            - napi_init.cpp
          ets:
@@ -111,7 +111,7 @@ content_hash: sha256:65e194ea635dcd188d610d212c6fa2af47252886f897dbe402718b0f743
    ```
 5. 编辑工程中的“entry > src > main > ets > pages > Index.ets”文件。
 
-   引入调用C接口的头文件。
+   导入依赖模块。
 
    ```typescript
    import testNapi from 'libentry.so';

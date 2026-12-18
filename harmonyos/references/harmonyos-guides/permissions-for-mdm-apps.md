@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/permissions-f
 title: 仅MDM应用可用权限
 breadcrumb: 指南 > 系统 > 安全 > 程序访问控制 > 应用权限管控 > 应用权限列表 > 仅MDM应用可用权限
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:49+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:3ae6d01aeb1b72284660e2c44516eefe50a60058bd79a3b93925583bfdc0d45b
+scraped_at: 2026-12-19T07:27:35+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:1923a0aefa11240e51c6f4894d60b8e56c07934971e3c66a9b732d00e6abd4c4
 ---
 
 以下权限仅对MDM（Mobile Device Management）设备管理应用开放。
@@ -27,8 +27,8 @@ content_hash: sha256:3ae6d01aeb1b72284660e2c44516eefe50a60058bd79a3b93925583bfdc
   如果包含多个hap、hsp文件，需[打包为.app格式](packing-tool.md#app打包指令)，且需要在工程级build-profile.json5文件中，将packOptions的[appWithSignedPkg](ide-hvigor-build-profile-app.md#section03812484215)属性配置为true，保证APP里的HAP/HSP包均被签名。
 * 企业MDM应用安装方式：
 
-  + 设备注册纳管到华为HEM平台，在首次开机时通过[HEM平台批量部署](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-hemchangyongdingzhiosnext-0000002524002086#section104506073517)。
-  + 在搭载鸿蒙电脑专业版、企业版的PC设备上，[开启离线应用安装开关](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-hemchangyongdingzhiosnext-0000002524002086#section104506073517)后本地直接安装。
+  + 设备注册纳管到华为HEM平台，在首次开机时通过[HEM平台批量部署](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-hemchangyongdingzhiosnext-0000002524002086#section151381643102911)。
+  + 在搭载鸿蒙电脑专业版、企业版的PC设备上，[开启离线应用安装开关](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-hemchangyongdingzhiosnext-0000002524002086#section151381643102911)后本地直接安装。
   + 通过上架企业私有应用商店（企业MDM应用）在企业内部进行统一分发安装。
   + 企业MDM应用无法上架华为应用市场进行公开、非公开发布。
 

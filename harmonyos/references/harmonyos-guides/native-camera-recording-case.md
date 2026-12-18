@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-camera
 title: 录像实践(C/C++)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(C/C++) > 录像实践(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:51+08:00
-doc_updated_at: 2026-10-14
-content_hash: sha256:279f04688ba4cd866025080b7f8497d0a6813f905184fe1b0a89d6dc8547bb0e
+scraped_at: 2026-12-19T07:28:14+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:1a24c13f7816e0b6b3c82c2c37ab161eb25482faf70ef74632e40f8ef003cb34
 ---
 
 在开发相机应用时，需要先[申请相关权限](camera-preparation.md)。
@@ -16,7 +16,7 @@ content_hash: sha256:279f04688ba4cd866025080b7f8497d0a6813f905184fe1b0a89d6dc854
 
 在获取到相机支持的输出流能力后，开始创建录像流，开发流程如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/rK0asspPSaiOC64GY0F66A/zh-cn_image_0000002806145968.png?HW-CC-KV=V1&HW-CC-Date=20261215T145751Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD63FD3B7D7AAE59E890C8BE7624D2446A41D9E43B90635C3794237355625547)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/pz4IycDpQN2aK8cdnnqnKw/zh-cn_image_0000002838484439.png?HW-CC-KV=V1&HW-CC-Date=20261218T232813Z&HW-CC-Expire=31536000000&HW-CC-Sign=71920C523807ADCEEC547ADCEC6BAE629650D86EFADF3431C266F82E5B3F426E)
 
 ## 完整示例
 
@@ -336,7 +336,7 @@ content_hash: sha256:279f04688ba4cd866025080b7f8497d0a6813f905184fe1b0a89d6dc854
        if (ret == CAMERA_OK) {
            OH_LOG_INFO(LOG_APP, "OH_CaptureSession_Stop success ");
        } else {
-           OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Stop failed. %d ", ret);
+           OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Stop failed. %{public}d.", ret);
        }
 
        // 释放相机输入流。
@@ -344,7 +344,7 @@ content_hash: sha256:279f04688ba4cd866025080b7f8497d0a6813f905184fe1b0a89d6dc854
        if (ret == CAMERA_OK) {
            OH_LOG_INFO(LOG_APP, "OH_CameraInput_Close success ");
        } else {
-           OH_LOG_ERROR(LOG_APP, "OH_CameraInput_Close failed. %d ", ret);
+           OH_LOG_ERROR(LOG_APP, "OH_CameraInput_Close failed. %{public}d.", ret);
        }
 
        // 释放预览输出流。
@@ -352,7 +352,7 @@ content_hash: sha256:279f04688ba4cd866025080b7f8497d0a6813f905184fe1b0a89d6dc854
        if (ret == CAMERA_OK) {
            OH_LOG_INFO(LOG_APP, "OH_PreviewOutput_Release success ");
        } else {
-           OH_LOG_ERROR(LOG_APP, "OH_PreviewOutput_Release failed. %d ", ret);
+           OH_LOG_ERROR(LOG_APP, "OH_PreviewOutput_Release failed. %{public}d.", ret);
        }
 
        // 释放录像输出流。
@@ -360,7 +360,7 @@ content_hash: sha256:279f04688ba4cd866025080b7f8497d0a6813f905184fe1b0a89d6dc854
        if (ret == CAMERA_OK) {
            OH_LOG_INFO(LOG_APP, "OH_VideoOutput_Release success ");
        } else {
-           OH_LOG_ERROR(LOG_APP, "OH_VideoOutput_Release failed. %d ", ret);
+           OH_LOG_ERROR(LOG_APP, "OH_VideoOutput_Release failed. %{public}d.", ret);
        }
 
        // 释放会话。
@@ -368,7 +368,7 @@ content_hash: sha256:279f04688ba4cd866025080b7f8497d0a6813f905184fe1b0a89d6dc854
        if (ret == CAMERA_OK) {
            OH_LOG_INFO(LOG_APP, "OH_CaptureSession_Release success ");
        } else {
-           OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Release failed. %d ", ret);
+           OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Release failed. %{public}d.", ret);
        }
 
        // 资源释放。
@@ -395,4 +395,4 @@ content_hash: sha256:279f04688ba4cd866025080b7f8497d0a6813f905184fe1b0a89d6dc854
 
 ## 示例代码
 
-* 录像示例代码请参考[NDKPhotoVideoSample(C/C++)](https://gitcode.com/HarmonyOS_Samples/guide-snippets/tree/master/CameraKit/NDKPhotoVideoSample)。
+* 录像示例代码请参考[NDKPhotoVideoSample(C/C++)](https://gitcode.com/HarmonyOS_Samples/guide-snippets/tree/master/Media/Camera/NDKPhotoVideoSample)。

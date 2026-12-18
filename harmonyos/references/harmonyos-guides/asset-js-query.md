@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-js-quer
 title: 查询关键资产(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit开发指导(ArkTS) > 查询关键资产(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:50+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:1857dd0c4ddc240f2a7c6f3b20daa3b903d5406e75732e9b0ed45d6f46a8ca3b
+scraped_at: 2026-12-19T07:27:36+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:bd4af56d95ccde77bb4e3d996d786f1d271358035cdfd88324c38670964d4437
 ---
 
 ## 接口介绍
@@ -49,7 +49,7 @@ content_hash: sha256:1857dd0c4ddc240f2a7c6f3b20daa3b903d5406e75732e9b0ed45d6f46a
 
 ## 约束和限制
 
-批量查询的关键资产需要通过IPC通道传输给业务。由于IPC缓冲区大小的限制，建议当查询超过40条关键资产时，进行分批查询，每次查询数量不超过40条。
+批量查询出的关键资产需要通过IPC通道传输给业务，受IPC缓冲区大小限制，查询超过40条关键资产时，建议进行分批查询，且每次查询数量不超过40条。
 
 ## 代码示例
 
@@ -95,7 +95,7 @@ content_hash: sha256:1857dd0c4ddc240f2a7c6f3b20daa3b903d5406e75732e9b0ed45d6f46a
          // 解析secret。
          let secret: Uint8Array = res[i].get(asset.Tag.SECRET) as Uint8Array;
          // 将Uint8Array转为string类型。
-         let secretStr: string = arrayToString(secret);
+         let secretStr: string = arrayToString(secret); // 密文变量不在示例代码中使用，实际情况中请根据业务需求使用。
        }
        // ...
      }).catch((err: BusinessError) => {

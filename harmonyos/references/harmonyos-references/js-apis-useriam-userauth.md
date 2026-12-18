@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-u
 title: "@ohos.userIAM.userAuth (用户认证)"
 breadcrumb: API参考 > 系统 > 安全 > User Authentication Kit（用户认证服务） > ArkTS API > @ohos.userIAM.userAuth (用户认证)
 category: harmonyos-references
-scraped_at: 2026-12-15T23:01:27+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:10053bcebae1ba32e360ac0007f54b15a50ba61afc783107a0a7d65d37990b19
+scraped_at: 2026-12-19T07:32:22+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c43c3db23915cf5de4b45861a13d793add2b28b1bce51a451ca8114804029093
 ---
 
 **userAuth**模块是HarmonyOS系统中用于用户身份认证的核心模块，提供了设备解锁、支付验证、应用登录等场景下的身份认证能力。
@@ -49,7 +49,7 @@ content_hash: sha256:10053bcebae1ba32e360ac0007f54b15a50ba61afc783107a0a7d65d379
 * **[UserAuthInstance](js-apis-useriam-userauth.md#userauthinstance10)**：用户认证实例类，提供认证执行、取消、事件订阅等能力。
 * **[UserRecognitionMgr](js-apis-useriam-userauth.md#userrecognitionmgr)**：用户识别管理类，提供查询和订阅识别结果的能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/NTlfgUkNSQ2GNQ_7FuJvyA/zh-cn_image_0000002805988216.png?HW-CC-KV=V1&HW-CC-Date=20261215T150125Z&HW-CC-Expire=31536000000&HW-CC-Sign=447AEBEAB0E7C31114CA39C0C2A962F2C8B581BBEFB0F06B745DE3A05483D07D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/AxOo0HtzRC64IgQjvML4Kw/zh-cn_image_0000002838526577.png?HW-CC-KV=V1&HW-CC-Date=20261218T233220Z&HW-CC-Expire=31536000000&HW-CC-Sign=47C41F9B697E9ED55CC87A812AC9703372F537E09FDA3BA128B6D3A50071AFDA)
 
 ## API组合使用关系说明
 
@@ -147,7 +147,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 
 ## EnrolledState12+
 
-用户注册凭据的状态。该接口用于描述用户已注册的认证凭据（如人脸、指纹、伴随设备）的当前状态，包括凭据摘要和数量。应用可通过[getEnrolledState](js-apis-useriam-userauth.md#userauthgetenrolledstate12)接口查询凭据状态，用于检测用户凭据是否发生变化（如新增或删除指纹/人脸/伴随设备），以便做出相应的业务处理。
+用户注册凭据的状态。该接口用于描述用户已注册的认证凭据（如人脸、指纹、伴随设备）的当前状态，包括凭据摘要和数量。应用可通过[getEnrolledState()](js-apis-useriam-userauth.md#userauthgetenrolledstate12)接口查询凭据状态，用于检测用户凭据是否发生变化（如新增或删除指纹/人脸/伴随设备），以便做出相应的业务处理。
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -599,7 +599,7 @@ try {
 
 用于执行用户身份认证，并支持使用统一用户身份认证控件。该接口提供了完整的用户认证能力，包括订阅认证结果、订阅认证中间状态、启动认证和取消认证等操作。通过统一认证控件，可以为用户提供标准化的认证界面和一致的认证体验。
 
-使用以下接口前，需先通过[getUserAuthInstance](js-apis-useriam-userauth.md#userauthgetuserauthinstance10)方法获取UserAuthInstance对象。
+使用以下接口前，需先通过[getUserAuthInstance()](js-apis-useriam-userauth.md#userauthgetuserauthinstance10)方法获取UserAuthInstance对象。
 
 **说明** 
 
@@ -1141,7 +1141,7 @@ getUserAuthInstance(authParam: AuthParam, widgetParam: WidgetParam): UserAuthIns
 
 | 类型 | 说明 |
 | --- | --- |
-| [UserAuthInstance](js-apis-useriam-userauth.md#userauthinstance10) | 支持用户界面的认证器对象。获取实例后，需调用[on('result')](js-apis-useriam-userauth.md#onresult10-1)订阅认证结果，再调用[start](js-apis-useriam-userauth.md#start10)启动认证。认证完成后，可通过回调获取认证结果。 |
+| [UserAuthInstance](js-apis-useriam-userauth.md#userauthinstance10) | 支持用户界面的认证器对象。获取实例后，需调用[on('result')](js-apis-useriam-userauth.md#onresult10-1)订阅认证结果，再调用[start()](js-apis-useriam-userauth.md#start10)启动认证。认证完成后，可通过回调获取认证结果。 |
 
 **错误码：**
 
@@ -1257,7 +1257,7 @@ type UserRecognitionResultCallback = (result: UserRecognitionResult) => void
 
 ## UserRecognitionMgr
 
-提供查询和订阅用户识别结果的接口。通过[getUserRecognitionMgr](js-apis-useriam-userauth.md#userauthgetuserrecognitionmgr)获取实例。
+提供查询和订阅用户识别结果的接口。通过[getUserRecognitionMgr()](js-apis-useriam-userauth.md#userauthgetuserrecognitionmgr)获取实例。
 
 **说明** 
 
@@ -1385,7 +1385,7 @@ offUserRecognitionChange(callback?: UserRecognitionResultCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [UserRecognitionResultCallback](js-apis-useriam-userauth.md#userrecognitionresultcallback) | 否 | 要取消的回调。仅可取消通过本实例[onUserRecognitionChange](js-apis-useriam-userauth.md#onuserrecognitionchange)订阅的回调；不指定则取消本实例下所有已注册的回调。 |
+| callback | [UserRecognitionResultCallback](js-apis-useriam-userauth.md#userrecognitionresultcallback) | 否 | 要取消的回调。仅可取消通过本实例[onUserRecognitionChange()](js-apis-useriam-userauth.md#onuserrecognitionchange)订阅的回调；不指定则取消本实例下所有已注册的回调。 |
 
 **错误码：**
 
@@ -1671,7 +1671,7 @@ try {
           // do others.
       }
     }
-  } as userAuth.AuthEvent);
+  });
   auth.start();
   console.info('auth start successfully.');
 } catch (error) {
@@ -1913,7 +1913,7 @@ getAvailableStatus(authType: UserAuthType, authTrustLevel: AuthTrustLevel): void
 
 如果已注册对应执行器，功能未禁用，但密码过期时，需返回12500013。
 
-**注意** 
+**注意：**
 
 若用户注册的锁屏口令是4位PIN时，其认证可信等级为ATL3，调用该接口查询是否支持ATL4级别的密码认证时，需返回12500010。
 
@@ -1961,7 +1961,7 @@ try {
 | TRUST\_LEVEL\_NOT\_SUPPORT | 12500006 | 认证等级不支持。表示指定的认证可信等级高于当前认证类型所能达到的最高等级。建议降低认证等级或使用更安全的认证类型。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | BUSY | 12500007 | 系统繁忙。表示认证服务正忙于处理其他请求，建议稍后重试。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | INVALID\_PARAMETERS20+ | 12500008 | 参数校验失败。表示传入的参数不符合要求，如参数类型错误、参数值超出范围等。建议检查参数并重新调用。  **元服务API：** 从API version 20开始，该接口支持在元服务中使用。 |
-| LOCKED | 12500009 | 认证器已锁定。表示认证器因连续多次认证不通过而进入冻结状态，用户需等待冻结解除或使用PIN解锁后才能继续认证。可通过[getAuthLockState](js-apis-useriam-userauth.md#userauthgetauthlockstate22)查询具体冻结状态。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
+| LOCKED | 12500009 | 认证器已锁定。表示认证器因连续多次认证不通过而进入冻结状态，用户需等待冻结解除或使用PIN解锁后才能继续认证。可通过[getAuthLockState()](js-apis-useriam-userauth.md#userauthgetauthlockstate22)查询具体冻结状态。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | NOT\_ENROLLED | 12500010 | 用户未录入指定的系统身份认证凭据。表示用户未注册所请求的认证类型（如请求指纹认证但用户未录入指纹）。建议引导用户先注册相应凭据。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | CANCELED\_FROM\_WIDGET10+ | 12500011 | 用户取消了系统认证方式，选择应用自定义认证。表示用户点击了认证界面上的导航按钮，选择使用应用提供的自定义认证方式。应用需拉起自定义认证界面。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | PIN\_EXPIRED12+ | 12500013 | 锁屏密码过期。表示系统锁屏口令已过期（如企业策略要求定期更换密码），用户需更新锁屏密码后才能继续使用认证功能。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |

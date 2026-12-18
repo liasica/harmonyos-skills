@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/filemanagerse
 title: 自定义文件角标和右键菜单项
 breadcrumb: 指南 > 应用服务 > File Manager Service Kit（文件管理服务） > 自定义文件角标和右键菜单项
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:07+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:b950d66eeb818338f7ee65d1d43586fc356dab99c8f9a9cfc1826abc0944f79a
+scraped_at: 2026-12-19T07:28:34+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d68cd0643a7c9cd35903be3aaf6bbcc22afaf2db65d891896da8358847370bee
 ---
 
 从API版本26.0.1开始，新增支持自定义文件角标和右键菜单项。
@@ -16,7 +16,7 @@ content_hash: sha256:b950d66eeb818338f7ee65d1d43586fc356dab99c8f9a9cfc1826abc094
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/GkSRMGrUT3WxS1B0AoCYgQ/zh-cn_image_0000002805986390.png?HW-CC-KV=V1&HW-CC-Date=20261215T145807Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA15A8002C3F0A7364AC1EF2E916873746156565D009ED80D2D2DCD0F0E91F9F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/WoHLQzpjSu6fcGlgHAbNkA/zh-cn_image_0000002838524755.png?HW-CC-KV=V1&HW-CC-Date=20261218T232834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7899FCC4A89532755A5710D489237E515190FB6D921529C075072D943722D7A4)
 
 ## 约束限制
 
@@ -30,12 +30,12 @@ content_hash: sha256:b950d66eeb818338f7ee65d1d43586fc356dab99c8f9a9cfc1826abc094
 | --- | --- |
 | [onCreate](../harmonyos-references/filemanagerservice-arkts-extensionability.md#oncreate)(want: Want): void | FileManagerExtensionAbility创建时回调。 |
 | [onDestroy](../harmonyos-references/filemanagerservice-arkts-extensionability.md#ondestroy)(): void | FileManagerExtensionAbility销毁前回调。 |
-| [onObserveDir](../harmonyos-references/filemanagerservice-arkts-extensionability.md#onobservedir)(params: ObserveDirectoryParams): void | 文件管理应用进入指定目录时回调。 |
-| [onStopObservingDir](../harmonyos-references/filemanagerservice-arkts-extensionability.md#onstopobservingdir)(params: ObserveDirectoryParams): void | 文件管理应用离开指定目录时回调。 |
-| [onQueryBadges](../harmonyos-references/filemanagerservice-arkts-extensionability.md#onquerybadges)(params: QueryBadgesParams): Promise<QueryBadgesResult> | 文件管理应用查询指定目录下文件的角标。 |
-| [onQueryMenu](../harmonyos-references/filemanagerservice-arkts-extensionability.md#onquerymenu)(params: QueryMenuParams): Promise<MenuConfig[]> | 右键菜单时查询扩展菜单配置。 |
-| [onMenuAction](../harmonyos-references/filemanagerservice-arkts-extensionability.md#onmenuaction)(params: MenuActionParams): Promise<void> | 菜单项点击处理。 |
-| [notifyBadgeChange](../harmonyos-references/filemanagerservice-arkts-extensionability.md#notifybadgechange)(params: BadgeChangeNotify): void | 推送角标变更至文件管理器。 |
+| [onObserveDir](../harmonyos-references/filemanagerservice-arkts-extensionability.md#onobservedir)(params: fileManagerService.ObserveDirectoryParams): void | 文件管理应用进入指定目录时回调。 |
+| [onStopObservingDir](../harmonyos-references/filemanagerservice-arkts-extensionability.md#onstopobservingdir)(params: fileManagerService.ObserveDirectoryParams): void | 文件管理应用离开指定目录时回调。 |
+| [onQueryBadges](../harmonyos-references/filemanagerservice-arkts-extensionability.md#onquerybadges)(params: fileManagerService.QueryBadgesParams): Promise<fileManagerService.QueryBadgesResult> | 文件管理应用查询指定目录下文件的角标。 |
+| [onQueryMenu](../harmonyos-references/filemanagerservice-arkts-extensionability.md#onquerymenu)(params: fileManagerService.QueryMenuParams): Promise<fileManagerService.MenuConfig[]> | 右键菜单时查询扩展菜单配置。 |
+| [onMenuAction](../harmonyos-references/filemanagerservice-arkts-extensionability.md#onmenuaction)(params: fileManagerService.MenuActionParams): Promise<void> | 菜单项点击处理。 |
+| [notifyBadgeChange](../harmonyos-references/filemanagerservice-arkts-extensionability.md#notifybadgechange)(params: fileManagerService.BadgeChangeNotify): void | 推送角标变更至文件管理器。 |
 
 ## 开发步骤
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-embe
 title: embedded_component.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > embedded_component.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:57+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:4c01beb0e93e101d518f92f75a66a4d51ad1eacc0fa0988708f6cb093389b73d
+scraped_at: 2026-12-19T07:31:15+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:94062234b270ededcb824db30d0c57ef18979f7cf61cb87ab7bf27f70c135205
 ---
 
 ## 概述
@@ -116,4 +116,4 @@ void OH_ArkUI_EmbeddedComponentOption_SetOnTerminated(ArkUI_EmbeddedComponentOpt
 | 参数项 | 描述 |
 | --- | --- |
 | [ArkUI\_EmbeddedComponentOption](capi-arkui-nativemodule-arkui-embeddedcomponentoption.md)\* option | EmbeddedComponent组件选项的对象的指针。 |
-| void (\*callback)(int32\_t code, [AbilityBase\_Want](capi-arkui-nativemodule-abilitybase-want.md)\* want) | 开发者自定义回调函数。不设置该回调时，EmbeddedComponent组件正常退出时不触发回调。  - code：被拉起的[EmbeddedUIExtensionAbility](js-apis-app-ability-embeddeduiextensionability.md)退出时返回的结果码。若EmbeddedUIExtensionAbility通过调用[terminateSelfWithResult](js-apis-app-ability-uiextensioncontentsession.md#terminateselfwithresult)退出，结果码为EmbeddedUIExtensionAbility设置的值。若EmbeddedUIExtensionAbility通过调用[terminateSelf](js-apis-app-ability-uiextensioncontentsession.md#terminateself)退出，结果码为默认值"0"。  - want：被拉起的EmbeddedUIExtensionAbility退出时返回的数据。若EmbeddedUIExtensionAbility通过调用[terminateSelfWithResult](js-apis-app-ability-uiextensioncontentsession.md#terminateselfwithresult)退出，返回的数据为EmbeddedUIExtensionAbility设置的数据。若EmbeddedUIExtensionAbility通过调用[terminateSelf](js-apis-app-ability-uiextensioncontentsession.md#terminateself)退出，返回的数据为默认值。 |
+| void (\*callback)(int32\_t code, [AbilityBase\_Want](capi-arkui-nativemodule-abilitybase-want.md)\* want) | 开发者自定义回调函数。不设置该回调时，EmbeddedComponent组件正常退出时不触发回调。  - code：被拉起的[EmbeddedUIExtensionAbility](js-apis-app-ability-embeddeduiextensionability.md)退出时返回的结果码。若EmbeddedUIExtensionAbility通过调用[terminateSelfWithResult](js-apis-app-ability-uiextensioncontentsession.md#terminateselfwithresult)退出，结果码为EmbeddedUIExtensionAbility设置的值。若EmbeddedUIExtensionAbility通过调用[terminateSelf](js-apis-app-ability-uiextensioncontentsession.md#terminateself)退出，结果码为默认值0。  - want：被拉起的EmbeddedUIExtensionAbility退出时返回的数据。若EmbeddedUIExtensionAbility通过调用[terminateSelfWithResult](js-apis-app-ability-uiextensioncontentsession.md#terminateselfwithresult)退出，返回的数据为EmbeddedUIExtensionAbility设置的数据。若EmbeddedUIExtensionAbility通过调用[terminateSelf](js-apis-app-ability-uiextensioncontentsession.md#terminateself)退出，返回的数据为默认值。 |

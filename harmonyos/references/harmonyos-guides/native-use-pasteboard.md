@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-use-pa
 title: 使用剪贴板进行复制粘贴（C/C++）
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 剪贴板服务 > 使用剪贴板进行复制粘贴（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:48+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:29c637062590ab265f178f8fac518a552e7208f7ef033054e1f387a0d8615462
+scraped_at: 2026-12-19T07:27:54+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:af89f2e02e1534e4064c3077f2392ae8221fc178555e6678b36f712885baeb68
 ---
 
 ## 场景介绍
@@ -54,10 +54,10 @@ content_hash: sha256:29c637062590ab265f178f8fac518a552e7208f7ef033054e1f387a0d86
 
 1. 添加动态链接库。
 
-   ```cmake
+   ```text
    # CMakeLists.txt中添加以下lib
-   libudmf.so
-   libpasteboard.so
+   target_link_libraries(entry PUBLIC libudmf.so
+       PUBLIC libpasteboard.so)
    ```
 2. 引用头文件。
 

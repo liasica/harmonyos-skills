@@ -3,21 +3,22 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-foldable-g
 title: 双折叠应用开发
 breadcrumb: 最佳实践 > 多设备体验进阶 > 手机 > 双折叠应用开发
 category: best-practices
-scraped_at: 2026-12-16T17:15:19+08:00
-doc_updated_at: 2026-09-15
-content_hash: sha256:645b87f2aa661a7456314fa0449c3c3dd831ac8052782400cfa2266438790c16
+scraped_at: 2026-12-19T07:35:30+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:137ea31ee0e219b11a5c86bd141c00dd4af77b97f29009bac66937a0a957a25d
 ---
 
 相对于直板机，双折叠有以下明显特点：
 
 * 设备屏幕尺寸可变，具有不同大小和形态的UX界面。
 * 具有特殊的折叠状态和交互事件。包含三种状态：折叠态，展开态和悬停态。
+
   + 展开态：双折叠完全展开后的形态。有更大的屏幕尺寸，可充分显示应用内容。
   + 折叠态：双折叠折叠后的形态。折叠后屏幕尺寸变小。
   + 悬停态：双折叠处于完全展开和折叠的中间状态，可平稳放置。
 * 不同折叠状态下，相机的可用状态和位置会发生变化。
 
-双折叠目前主要的产品有Mate X系列，示意图如下。
+双折叠目前主要的产品有Mate X系列，示意图如下：
 
 | 产品名称 | 示意图 |
 | --- | --- |
@@ -35,31 +36,29 @@ content_hash: sha256:645b87f2aa661a7456314fa0449c3c3dd831ac8052782400cfa22664387
 
 **折叠态屏幕规格信息**
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | 屏幕旋转角度(rotation) | 0(0度) | 1(90度) | 2(180度) | 3(270度) |
+| --- | --- | --- | --- | --- |
 | 折叠态示意图 |  |  |  |  |
 | 屏幕方向([Orientation](../harmonyos-references/js-apis-display.md#orientation10)) | 竖屏PORTRAIT | 横屏LANDSCAPE | 反向竖屏PORTRAIT\_INVERTED | 反向横屏LANDSCAPE\_INVERTED |
 | 屏幕ID | 0 | 0 | 0 | 0 |
 | 分辨率(vp)(向下取整) | 345\*801 | 801\*345 | 345\*801 | 801\*345 |
-| 分辨率(px**)(宽\*高**) | 1080\*2504 | 2504\*1080 | 1080\*2504 | 2504\*1080 |
+| 分辨率(px **)(宽\*高**) | 1080\*2504 | 2504\*1080 | 1080\*2504 | 2504\*1080 |
 | 横纵断点 | 横向断点sm，纵向断点lg | 横向断点md，纵向断点sm | 横向断点sm，纵向断点lg | 横向断点md，纵向断点sm |
 
 **展开态屏幕规格信息**
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | 屏幕旋转角度(rotation) | 0(0度) | 1(90度) | 2(180度) | 3(270度) |
+| --- | --- | --- | --- | --- |
 | 展开态示意图 |  |  |  |  |
 | 屏幕方向([Orientation](../harmonyos-references/js-apis-display.md#orientation10)) | 竖屏PORTRAIT | 横屏LANDSCAPE | 反向竖屏PORTRAIT\_INVERTED | 反向横屏LANDSCAPE\_INVERTED |
 | 屏幕ID | 0 | 0 | 0 | 0 |
 | 分辨率(vp)(向下取整) | 711\*798 | 798\*711 | 711\*798 | 798\*711 |
-| 分辨率(px**)(宽\*高**) | 2224\*2496 | 2496\*2224 | 2224\*2496 | 2496\*2224 |
+| 分辨率(px)(宽\*高) | 2224\*2496 | 2496\*2224 | 2224\*2496 | 2496\*2224 |
 | 横纵断点 | 横向断点md，纵向断点md | 横向断点md，纵向断点md | 横向断点md，纵向断点md | 横向断点md，纵向断点md |
 
 **说明** 
 
-* 上述双折叠屏幕尺寸参数以Mate X5产品为例展示属性，其它双折叠产品可通过[display](../harmonyos-references/js-apis-display.md)的[getDefaultDisplaySync()](../harmonyos-references/js-apis-display.md#displaygetdefaultdisplaysync9)方法获取设备屏幕分辨率(px)，再调用[px2vp()](../harmonyos-references/arkts-apis-uicontext-uicontext.md#px2vp12)接口转换为vp值。
+* 上述双折叠屏幕尺寸参数以Mate X5产品为例展示属性，其它双折叠产品可通过[@ohos.display (屏幕属性)](../harmonyos-references/js-apis-display.md)的[display.getDefaultDisplaySync()](../harmonyos-references/js-apis-display.md#displaygetdefaultdisplaysync9)方法获取设备屏幕分辨率(px)，再调用[px2vp()](../harmonyos-references/arkts-apis-uicontext-uicontext.md#px2vp12)接口转换为vp值。
 * 悬停态在不同旋转角度下的硬件参数和展开态一致，适配悬停态可参考[折叠屏悬停态](bpta-folded-hover.md)。
 * 设备屏幕和窗口方向详细信息可参考[窗口方向](bpta-multi-device-window-direction.md)。
 
@@ -69,9 +68,8 @@ content_hash: sha256:645b87f2aa661a7456314fa0449c3c3dd831ac8052782400cfa22664387
 
 **折叠态相机硬件信息**
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | 屏幕旋转角度(rotation) | 0(0度) | 1(90度) | 2(180度) | 3(270度) |
+| --- | --- | --- | --- | --- |
 | 折叠态示意图 |  |  |  |  |
 | 后置相机镜头角度 | 90度 | 90度 | 90度 | 90度 |
 | 后置相机拍摄预览流旋转角度 | 90度 | 180度 | 270度 | 0度 |
@@ -80,9 +78,8 @@ content_hash: sha256:645b87f2aa661a7456314fa0449c3c3dd831ac8052782400cfa22664387
 
 **展开态相机硬件信息**
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | 屏幕旋转角度(rotation) | 0(0度) | 1(90度) | 2(180度) | 3(270度) |
+| --- | --- | --- | --- | --- |
 | 展开态示意图 |  |  |  |  |
 | 后置相机镜头角度 | 90度 | 90度 | 90度 | 90度 |
 | 后置相机拍摄预览流旋转角度 | 90度 | 180度 | 270度 | 0度 |
@@ -91,7 +88,7 @@ content_hash: sha256:645b87f2aa661a7456314fa0449c3c3dd831ac8052782400cfa22664387
 
 **说明** 
 
-* 双折叠后置相机安装角度为90°，前置相机安装角度为270°，和折叠状态无关。可通过[CameraDevice](../harmonyos-references/arkts-apis-camera-i.md#cameradevice)接口获取相机安装角度cameraOrientation。
+* 双折叠后置相机安装角度为90°，前置相机安装角度为270°，和折叠状态无关。可通过[CameraDevice()](../harmonyos-references/arkts-apis-camera-i.md#cameradevice)接口获取相机安装角度cameraOrientation。
 * 更多相机硬件差异和开发详情可参考[相机硬件差异](bpta-multi-device-camera.md)。
 
 ### 设备折叠能力
@@ -103,7 +100,7 @@ content_hash: sha256:645b87f2aa661a7456314fa0449c3c3dd831ac8052782400cfa22664387
 |  | 折叠态 | 悬停态 | 展开态 |
 | --- | --- | --- | --- |
 | **示意图** |  |  |  |
-| **isFoldable** | true | | |
+| **isFoldable** | true | true | true |
 | **FoldStatus** | FOLD\_STATUS\_FOLDED | FOLD\_STATUS\_HALF\_FOLDED | FOLD\_STATUS\_EXPANDED |
 
 ### 小折叠硬件说明
@@ -117,7 +114,7 @@ content_hash: sha256:645b87f2aa661a7456314fa0449c3c3dd831ac8052782400cfa22664387
   + 折叠态：小折叠折叠后的形态。折叠后屏幕尺寸很小，有一定的交互空间。
   + 悬停态：小折叠处于完全展开和折叠的中间状态，可平稳放置。
 
-小折叠目前共有两款产品，Pocket系列和Nova Flip系列，示意图如下。
+小折叠目前共有两款产品，Pocket系列和Nova Flip系列，示意图如下：
 
 | 产品名称 | 示意图 |
 | --- | --- |
@@ -131,12 +128,12 @@ content_hash: sha256:645b87f2aa661a7456314fa0449c3c3dd831ac8052782400cfa22664387
 |  | 折叠态 | 悬停态 | 展开态 |
 | --- | --- | --- | --- |
 | **示意图** |  |  |  |
-| **isFoldable** | false | | |
+| **isFoldable** | false | false | false |
 | **FoldStatus** | FOLD\_STATUS\_FOLDED | FOLD\_STATUS\_HALF\_FOLDED | FOLD\_STATUS\_EXPANDED |
 
 **说明** 
 
-小折叠折叠态外屏屏幕较小，外屏的开发与ArkTS卡片开发一致，实现可参考[ArkTS卡片开发](../harmonyos-guides/arkts-ui.md)，需要注意将form\_config.json配置文件中的supportShapes字段设置为“circle”。卡片的设计标准可参考[服务卡片](../design-guides/system-features-service-widget-0000002087671904.md)。
+小折叠折叠态外屏屏幕较小，外屏的开发与ArKTS卡片开发一致，实现可参考[ArkTS卡片开发（推荐）](../harmonyos-guides/arkts-ui.md)，需要注意将form\_config.json配置文件中的supportShapes字段设置为“circle”。卡片的设计标准可参考[服务卡片](../design-guides/system-features-service-widget-0000002087671904.md)。
 
 ## 创新与体验提升
 
@@ -146,25 +143,25 @@ content_hash: sha256:645b87f2aa661a7456314fa0449c3c3dd831ac8052782400cfa22664387
 
 1. **智感握姿**：系统提供感知用户当前握持手信息的能力，应用可依据获取的手部信息，自适应调整核心交互组件的显示位置，有效提升用户单手操作便捷性。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/KGoNtNGCS5iVqHHsaJO21g/zh-cn_image_0000002806948578.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C9AFE62E7240EB3599D67CDA4F2354B9A35B57FD91B9BD6CCF5211B1A426AC2 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/qhuTLRMtR-2NKN31xcMrBw/zh-cn_image_0000002838771055.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEBFD672B7F7F9268C1B51747BE7F339F5085E228A51E95C715C2E5EEC94795C)
 
    通过订阅握持手状态变化感知事件[motion.on('holdingHandChanged')](../harmonyos-references/js-apis-awareness-motion.md#motiononholdinghandchanged-20)，获取到握持手信息后，更改组件的显示位置。
 2. **跟手弹框**：为了减少用户操作路径过长的情况，在折叠态和展开态可通过跟手弹框进行展示，弹出框的弹出位置离手更近，以便用户能够快速操作。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/rXSZ1-_6QPaAiYoD0t641g/zh-cn_image_0000002835388259.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0CB3B7508D6897F4342E241E01C75DC577CAAAB6CA4CE04D2C5366E36B55782 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/NTTTf-wsTkyYyXbsZoIvhw/zh-cn_image_0000002810651126.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4CACC5F82661260809F719ADE1063234FFADEB4411B131D231F3E0D00349D98)
 
    构建UI布局时，可通过条件表达式判断：当横向断点为sm时，使用普通居中弹框；否则，使用跟手弹框[PopoverDialog](../harmonyos-references/ohos-arkui-advanced-dialog.md#popoverdialog14)，提升大屏设备的操作效率。
 3. **跟手半模态**：在折叠态，半模态窗口通常从屏幕底部弹出；在展开态，可以考虑跟手半模态窗口或者居中半模态窗口显示，具体根据业务需要选择。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/qSEZdwO0SUy-C1kux6YZZg/zh-cn_image_0000002835388247.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=977818D6B480149C969429BACDDB333F674DC67EBEC35126CD106B82C107743E "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Ja5hryf9QuytkzPNsMLfIw/zh-cn_image_0000002810491124.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=78DA27B99024CA2C02D962A8B67EC96A6ABBAE85343E0CB9C03BCED1D6CD0B94)
 
-   使用[bindSheet](../harmonyos-references/ts-universal-attributes-sheet-transition.md#bindsheet)绑定半模态转场时，设置半模态属性preferType为[SheetType](../harmonyos-references/ts-universal-attributes-sheet-transition.md#sheettype11枚举说明).POPUP。设置该属性后，窗口宽度小于600vp的设备将默认显示底部半模态弹窗，其他设备则自动适配为跟手半模态弹窗。
+   使用[bindSheet](../harmonyos-references/ts-universal-attributes-sheet-transition.md#bindsheet)绑定半模态转场时，设置半模态属性preferType为[SheetType枚举说明](../harmonyos-references/ts-universal-attributes-sheet-transition.md#sheettype11枚举说明).POPUP。设置该属性后，窗口宽度小于600vp的设备将默认显示底部弹窗，其他设备则自动适配为跟手半模态弹窗。
 
 ### 悬停态适配
 
 双折叠展开态时可切换至悬停态。悬停态支持设备平稳放置于桌面，实现免手持体验，常用于视频通话、视频播放、拍照、听歌等不需要频繁交互的场景。这种状态下，应用需要对中间折痕区域进行避让，并对上下两个界面进行悬停态布局适配。悬停态的实现方案可参考[折叠屏悬停态](bpta-folded-hover.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/_agzgObvSzi_uieWqmNsvg/zh-cn_image_0000002806948590.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6387C1D2C2C37096BA2532636F2AB6007243D839F79718D87AC45BD01E8B10B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/bhMcjDouTbugE8XzQWdNCw/zh-cn_image_0000002838651047.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDA3482048B401E7746BE3D35CA4C5068D223C0639276E1B22DD146F1815672B)
 
 ### 开合适配
 
@@ -172,21 +169,21 @@ content_hash: sha256:645b87f2aa661a7456314fa0449c3c3dd831ac8052782400cfa22664387
 
 ### 悬浮组件
 
-在双折叠设备上，可以借助[HdsTabs](../harmonyos-references/ui-design-hdstabs.md)组件的[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性实现悬浮导航栏，可适配各类形态切换场景，充分释放屏幕可视区域；通过悬浮材质参数[SystemMaterialParams](../harmonyos-references/ui-design-hdstabs.md#systemmaterialparams)配置透明磨砂材质效果，提升界面通透感，适配沉浸式浏览体验。搭配[HdsTabsMiniBar](../harmonyos-references/ui-design-hdstabs.md#hdstabsminibar)可扩展迷你标签栏，拓展多维度快捷入口，适配展开态的分区操作，同时保障折叠态和展开态下交互逻辑统一，降低用户切换成本，有效提升操作效率与使用体验。
+在双折叠设备上，可以借助[HdsTabs (底部页签)](../harmonyos-references/ui-design-hdstabs.md)组件的[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性实现悬浮导航栏，可适配各类形态切换场景，充分释放屏幕可视区域；通过悬浮材质参数[SystemMaterialParams](../harmonyos-references/ui-design-hdstabs.md#systemmaterialparams)配置透明磨砂材质效果，提升界面通透感，适配沉浸式浏览体验。搭配[HdsTabsMiniBar](../harmonyos-references/ui-design-hdstabs.md#hdstabsminibar)可扩展迷你标签栏，拓展多维度快捷入口，适配展开态的分区操作，同时保障折叠态和展开态下交互逻辑统一，降低用户切换成本，有效提升操作效率与使用体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/khVE53s7SR6m9GCU8b3JJA/zh-cn_image_0000002835388243.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=6194EA8E89E774B98CB8D4A423A75F06DA18956F36EE12C3530BF1C6CFA07198 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/c3TPnteoR3aoG5OVVYQkGg/zh-cn_image_0000002838771057.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=36066A18DBF84C0E956F07BA119A077D523EB0D3D7EE7EC6560082C18535BF18)
 
 ### 视频自适应沉浸
 
 双折叠设备可以切换折叠态和展开态，且窗口模式可以转换分屏、悬浮窗，为避免视频播放画面在形态切换时出现拉伸、裁剪、显示比例错乱等问题，可采用自适应沉浸全屏播放方案，精简界面元素、减少视觉干扰，让用户聚焦视频画面，充分利用大屏开阔视野，有效提升观看体验。具体实现方案，可参考[视频适配不同尺寸屏幕](bpta-multi-device-screen-diff.md#section1452572513130)章节。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/0FG9PbhmQpuC-f5v64FjTA/zh-cn_image_0000002806948586.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=281F3E0639490DEFE8B2F70C02507E4C9763A66A4147025167D985AF4B02D558 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/9mlDIze4Ta2TQz5hZaVVPg/zh-cn_image_0000002810651128.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA0517A24653502659C97AC3859071765F2D8467EA9E1782D370E743A76A95A0)
 
 ### 全景多窗
 
 [全景多窗](../harmonyos-guides/multi-window-intro.md#全景多窗)旨在帮助用户高效处理多个任务。通过全景多窗，用户可以突破物理屏幕局限，在同一屏幕内并行运行多款应用，实现应用间快捷切换，提升操作效率。双折叠可依托全景多窗能力，充分利用大屏空间优势，最高支持三个窗口同屏并行运行，助力用户一边浏览资讯、一边编辑内容、一边沟通办公，多任务同步处理、互不冲突，实现办公、娱乐、日常操作一站式协同。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/lxHMXpNJThyVE_S9C57ACQ/zh-cn_image_0000002835388263.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2D79714EA552EEE099D23769483A4A6E030EA78333FFA2D77258AF154FC4ED7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/Ljg7skrHTl-ljaZf8VVeGQ/zh-cn_image_0000002810491126.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=666B1C64AC0404AB8828B03065799CA7CAFB2E56F6F5FD12014825631983EA1E)
 
 ## 设备常见适配问题
 
@@ -202,4 +199,4 @@ content_hash: sha256:645b87f2aa661a7456314fa0449c3c3dd831ac8052782400cfa22664387
 
 问题描述：应用页面布局在不同折叠状态下适配方式不明确或适配出现异常。
 
-解决方案：推荐使用断点适配页面布局。依据不同断点对应的UX设计规范，分别开发对应的页面布局。通过[window.on('windowSizeChange')](../harmonyos-references/arkts-apis-window-window.md#onwindowsizechange7)监听页面的断点变化，即可实现不同折叠状态下的页面布局适配，详细开发方案参考[断点](bpta-multi-device-responsive-layout.md#section1532120147301)的开发案例。
+解决方案：推荐使用断点适配页面布局。依据不同断点对应的UX设计规范，分别开发对应的页面布局。通过[on('windowSizeChange')](../harmonyos-references/arkts-apis-window-window.md#onwindowsizechange7)监听页面的断点变化，即可实现不同折叠状态下的页面布局适配，详细开发方案参考[断点](bpta-multi-device-responsive-layout.md#section1532120147301)的开发案例。

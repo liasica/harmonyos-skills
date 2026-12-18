@@ -3,33 +3,32 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-always-on-
 title: 全链路盯盘
 breadcrumb: 最佳实践 > 场景创新 > 生产力 > 金融 > 全链路盯盘
 category: best-practices
-scraped_at: 2026-12-16T17:15:15+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:ea1fe0880b465a3ce926e584f927e1066c5a9354ee70c642e3b2f12c2f86b2b7
+scraped_at: 2026-12-19T07:35:23+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:36d63f0575251db8f21a0c1e1aa92635bffb28301fd1d51e3afb580bda4d08dd
 ---
 
 ## 概述
 
 在金融股票类应用中，用户需要实时跟踪股票行情变化，但传统金融应用仅在用户打开应用时才能查看行情，无法满足全天候盯盘需求。全链路盯盘通过闪控球、闪控窗、锁屏卡片和待机屏保卡片等多种系统级能力，覆盖用户在桌面、锁屏和待机等多种场景下的行情查看需求，并结合防窥保护能力保障用户隐私安全。
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | **闪控球** | **闪控窗** | **防窥保护** | **锁屏卡片** | **待机屏保** |
+| --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 
 全链路盯盘涉及多项系统能力的综合运用，各能力之间的协作关系如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/OmNRLmahRF22HTUq4pu28Q/zh-cn_image_0000002835547395.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=A847609BEEC33EAE7D8991DEB9E3CE0FAA753CDF55876727D0EA09F42024A523 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/_k7fJ8RQS022Z4hi6uIIow/zh-cn_image_0000002810587078.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=E26D1BFB6AAC5C5B32405FEC704C4191D0CB090DA9E08079861241289D8D37D8)
 
 本文主要内容如下：
 
-[桌面盯盘](bpta-always-on-market-watch.md#section1268892921013)：介绍闪控球与闪控窗的创建、绑定和形态切换的实现方式。
+[桌面盯盘](bpta-always-on-market-watch.md#桌面盯盘)：介绍闪控球与闪控窗的创建、绑定和形态切换的实现方式。
 
-[防窥保护](bpta-always-on-market-watch.md#section136911929191010)：介绍防窥保护状态监听与蒙层拉起的实现方式。
+[防窥保护](bpta-always-on-market-watch.md#防窥保护)：介绍防窥保护状态监听与蒙层拉起的实现方式。
 
-[锁屏盯盘](bpta-always-on-market-watch.md#section2693112916106)：介绍锁屏卡片的配置与开发方式。
+[锁屏盯盘](bpta-always-on-market-watch.md#锁屏盯盘)：介绍锁屏卡片的配置与开发方式。
 
-[待机屏保盯盘](bpta-always-on-market-watch.md#section15695529141010)：介绍待机屏保卡片的配置与开发方式。
+[待机屏保盯盘](bpta-always-on-market-watch.md#待机屏保盯盘)：介绍待机屏保卡片的配置与开发方式。
 
 ## 涉及系统能力
 
@@ -49,16 +48,14 @@ content_hash: sha256:ea1fe0880b465a3ce926e584f927e1066c5a9354ee70c642e3b2f12c2f8
 
 **闪控球**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/7VP3V33XQuaxZn--HqQ1LA/zh-cn_image_0000002835547397.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F2D240F5F56D1855ECAF455E63C88FA6068B1C62F30611A3ADA3CC5311D8FAD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/eQOW1l4MSNCHRG_4wbCOXg/zh-cn_image_0000002838707013.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=542AF3A913DA51F5E7F71398D3C2D6B0C58D4175A470F47C2494F96B54988991)
 
-|  |  |  |
-| --- | --- | --- |
 | **闪控窗正常态（直板机）** | **闪控窗正常态（双折叠展开态）** | **闪控窗正常态（平板）** |
+| --- | --- | --- |
 |  |  |  |
 
-|  |  |  |
-| --- | --- | --- |
 | **闪控窗横幅态（直板机）** | **闪控窗横幅态（双折叠展开态）** | **闪控窗横幅态（平板）** |
+| --- | --- | --- |
 |  |  |  |
 
 ### 实现原理
@@ -69,17 +66,16 @@ content_hash: sha256:ea1fe0880b465a3ce926e584f927e1066c5a9354ee70c642e3b2f12c2f8
 
 核心API说明如下：
 
-* **[floatingBall.create()](../harmonyos-references/js-apis-floatingball.md#floatingballcreate)**：创建闪控球控制器实例，传入context参数初始化。
-* **[startFloatingBall()](../harmonyos-references/js-apis-floatingball.md#startfloatingball)**：启动闪控球，传入FloatingBallParams配置标题、内容等参数。
-* **[floatView.create()](../harmonyos-references/js-apis-floatview.md#floatviewcreate)**：创建闪控窗控制器实例，配置context和templateType参数。
-* **[floatView.bind()](../harmonyos-references/js-apis-floatview.md#floatviewbind)**：将闪控窗控制器与闪控球控制器绑定，实现联动。
-* **[setWindowSize()](../harmonyos-references/js-apis-floatview.md#setwindowsize)**：设置闪控窗窗口大小。
-
-* **[switchTemplate()](../harmonyos-references/js-apis-floatview.md#switchtemplate)**：切换闪控窗的模板并改变其窗口尺寸。
+* **[floatingBall.create()](../harmonyos-references/js-apis-floatingball.md#floatingballcreate)** ：创建闪控球控制器实例，传入context参数初始化。
+* **floatingBallController.[startFloatingBall()](../harmonyos-references/js-apis-floatingball.md#startfloatingball)** ：启动闪控球，传入FloatingBallParams配置标题、内容等参数。
+* **[floatView.create()](../harmonyos-references/js-apis-floatview.md#floatviewcreate)** ：创建闪控窗控制器实例，配置context和templateType参数。
+* **[floatView.bind()](../harmonyos-references/js-apis-floatview.md#floatviewbind)** ：将闪控窗控制器与闪控球控制器绑定，实现联动。
+* **floatingBallController.[setWindowSize()](../harmonyos-references/js-apis-floatview.md#setwindowsize)** ：设置闪控窗窗口大小。
+* **[switchTemplate()](../doccenter-references/api/js-apis-floatview.md#switchtemplate)**：切换闪控窗的模板并改变其窗口尺寸。
 
 桌面盯盘的初始化流程如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/XIff2rraQf2r1h6HZBjnCw/zh-cn_image_0000002806947768.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=66234EF09BB3C5E7FAA5A9B2EA7F458BFA74616F5B2B013363F2E35D6BF3C5FD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/77j08s4pQi-hdwBvvhU2Dg/zh-cn_image_0000002810587082.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3F55947642E62D0763CBDA535D63E9453837956EA3A74AFE4730B1C7D00C9C2)
 
 ### 开发步骤
 
@@ -104,7 +100,7 @@ async function requestFloatViewPermission(context: Context): Promise<boolean> {
 }
 ```
 
-2. 创建闪控球控制器：调用floatingBall.create()方法创建[FloatingBallController](../harmonyos-references/js-apis-floatingball.md#floatingballcontroller)实例，传入UIAbilityContext参数。
+1. 创建闪控球控制器：调用floatingBall.create()方法创建[FloatingBallController](../harmonyos-references/js-apis-floatingball.md#floatingballcontroller)实例，传入UIAbilityContext参数。
 
 ```typescript
 public static async createFloatingBall(context: common.UIAbilityContext): Promise<void> {
@@ -120,7 +116,7 @@ public static async createFloatingBall(context: common.UIAbilityContext): Promis
 }
 ```
 
-3. 创建闪控窗控制器：先通过[floatView.isFloatViewEnabled()](../harmonyos-references/js-apis-floatview.md#floatviewisfloatviewenabled)检查设备是否支持闪控窗能力，再调用floatView.create()创建控制器实例。
+1. 创建闪控窗控制器：先通过[floatView.isFloatViewEnabled()](../harmonyos-references/js-apis-floatview.md#floatviewisfloatviewenabled)检查设备是否支持闪控窗能力，再调用floatView.create()创建控制器实例。
 
 ```typescript
 public static async createFloatView(context: common.UIAbilityContext): Promise<void> {
@@ -144,7 +140,7 @@ public static async createFloatView(context: common.UIAbilityContext): Promise<v
 }
 ```
 
-4. 初始化闪控窗UI和尺寸：调用setUIContent()设置闪控窗页面路径，通过DisplayUtil获取设备屏幕断点信息，根据断点值以及闪控窗模板设置闪控窗初始尺寸。
+1. 初始化闪控窗UI和尺寸：调用setUIContent设置闪控窗页面路径，通过DisPlayUtil获取设备屏幕断点信息，根据断点值设置闪控窗初始尺寸。
 
 ```typescript
 initFloatView() {
@@ -161,7 +157,7 @@ initFloatView() {
 }
 ```
 
-5. 在闪控窗页面的aboutToAppear()中监听屏幕尺寸变化，根据屏幕断点值调整闪控窗尺寸。在aboutToDisappear()中解除监听。
+1. 在闪控窗页面的aboutToAppear()中监听屏幕尺寸变化，根据屏幕断点值调整闪控窗尺寸。在aboutToDisappear()中解除监听。
 
 ```typescript
 aboutToAppear(): void {
@@ -177,7 +173,7 @@ aboutToDisappear(): void {
 }
 ```
 
-6. 在闪控窗正常态的向上箭头图标中设置单击事件，通过switchTemplate()接口切换为指定尺寸的横幅态；在闪控窗横幅态的向下箭头图标中设置单击事件，通过switchTemplate()接口切换为指定尺寸的正常态。同时在切换过程中加入过渡动效，以提升用户体验流畅度。
+1. 在闪控窗正常态的向上箭头图标中设置单击事件，通过switchTemplate()接口切换为指定尺寸的横幅态；在闪控窗横幅态的向下箭头图标中设置单击事件，通过switchTemplate()接口切换为指定尺寸的正常态。同时在切换过程中加入过渡动效，以提升用户体验流畅度。
 
 ```typescript
 @Builder
@@ -254,7 +250,7 @@ buildSwitchSymbolGlyph() {
 }
 ```
 
-7. 完成闪控窗横幅态下的UI布局以及跑马灯动效的实现。
+1. 完成闪控窗横幅态下的UI布局以及跑马灯动效的实现。
 
 ```typescript
 @Builder
@@ -312,7 +308,7 @@ buildStockRow() {
 }
 ```
 
-8. 绑定闪控球与闪控窗并启动：调用floatView.bind()将两个控制器绑定，然后调用startFloatPanel()启动闪控球。
+1. 绑定闪控球与闪控窗并启动：调用floatView.bind()将两个控制器绑定，然后调用startFloatPanel()启动闪控球。
 
 ```typescript
 bindControllers(): Promise<void> {
@@ -350,31 +346,31 @@ async startFloatPanel() {
 
 **防窥保护**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/vd_MQN0yR4W6WoJRWlEgsw/zh-cn_image_0000002806947748.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D153B20A93EBEB3E4C349C0E136EF598A32A7A47738855E12BD7EF844944EFC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/qO6ndvAUTTW482PKF8Uy9Q/zh-cn_image_0000002838707011.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5F43D618B74E25FB2DB342D3548010A65318FA85EFEB95FD396937C0D11D9D7)
 
 ### 实现原理
 
-防窥保护基于Device Security Kit中的[DlpAntiPeep（防窥保护）](../harmonyos-references/devicesecurity-dlpantipeep-api.md)模块实现。系统通过智能判断，识别长期通过人脸解锁手机的用户为机主。当检测到非机主与机主同时注视屏幕时，系统会回调通知应用进入被窥视状态。
+防窥保护基于DeviceSecurityKit中的[DlpAntiPeep（防窥保护）](../harmonyos-references/devicesecurity-dlpantipeep-api.md)模块实现。系统通过智能判断，识别长期通过人脸解锁手机的用户为机主。当检测到非机主与机主同时注视屏幕时，系统会回调通知应用进入被窥视状态。
 
 **说明** 
 
 核心API说明如下：
 
-* **[canIUse()](../harmonyos-references/js-apis-syscap.md#caniuse)：**查询系统是否具备某个系统能力。
+* **[canIUse()](../harmonyos-references/js-apis-syscap.md#caniuse)**：查询系统是否具备某个系统能力。
 * **[isDlpAntiPeepSwitchOn()](../harmonyos-references/devicesecurity-dlpantipeep-api.md#isdlpantipeepswitchon)**：异步查询当前应用的防窥保护开关是否已开启。
 * **[on("dlpAntiPeep")](../harmonyos-references/devicesecurity-dlpantipeep-api.md#ondlpantipeep)**：注册防窥保护状态监听，回调参数为DlpAntiPeepStatus枚举。
-* **[getDlpAntiPeepInfo()](../harmonyos-references/devicesecurity-dlpantipeep-api.md#getdlpantipeepinfo)：**同步获取当前窥视状态。
-* **[setAntiPeepMaskLayer()](../harmonyos-references/devicesecurity-dlpantipeep-api.md#setantipeepmasklayer)：**对指定窗口设置系统级蒙层。
+* **[getDlpAntiPeepInfo()](../harmonyos-references/devicesecurity-dlpantipeep-api.md#getdlpantipeepinfo)**：同步获取当前窥视状态。
+* **[setAntiPeepMaskLayer()](../doccenter-references/api/devicesecurity-dlpantipeep-api.md#setantipeepmasklayer)**：对指定窗口设置系统级蒙层。
 
 防窥保护的监听流程如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/gO3S9xGtTHyplV1ujbNS7Q/zh-cn_image_0000002835387433.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=482A6443157D2177D6E1EDC8841E07F162F0E4F7604BE7204BDC382B3991EC1E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/0PXfiEmsReiWjZ_SXxkNGg/zh-cn_image_0000002838707017.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD4ADEE644C15FB1BA6ED70A796C577F5E68652AE116D1E5F31B43BC03D42FDD)
 
 ### 开发步骤
 
 1. 封装防窥保护工具类：将防窥保护的核心操作封装为独立工具方法，包括canUseAntiPeep()检测当前设备是否支持防窥保护能力、isAntiPeepOn()查询防窥保护开关是否开启、getAntiPeepInfo()获取当前窥视状态的枚举。
 
-```screen
+```typescript
 /**
  * can use screen privacy capability
  * */
@@ -411,9 +407,9 @@ export function getAntiPeepInfo(): dlpAntiPeep.DlpAntiPeepStatus {
 }
 ```
 
-2. 注册防窥保护状态监听：调用dlpAntiPeep.on()注册状态回调，根据返回的DlpAntiPeepStatus枚举值更新窥视状态，枚举值为0表示无人窥视，为1则表示有除机主以外的人在窥视。
+1. 注册防窥保护状态监听：调用dlpAntiPeep.on()注册状态回调，根据返回的DlpAntiPeepStatus枚举值更新窥视状态，枚举值为0表示无人窥视，为1则表示有除机主以外的人在窥视。
 
-```screen
+```typescript
 /**
  * listen on screen privacy
  * */
@@ -437,9 +433,9 @@ export function listenOnAntiPeepStatus(antiPeepCB: AntiPeepCallback): boolean {
 }
 ```
 
-3. 在应用页面中初始化防窥保护：在onPageShow()生命周期中依次检查设备支持、开关状态和当前窥视状态，完成初始化后注册监听。
+1. 在应用页面中初始化防窥保护：在onPageShow()生命周期中依次检查设备支持、开关状态和当前窥视状态，完成初始化后注册监听。
 
-```screen
+```typescript
 private initAntiPeepStatus() {
   if (canUseAntiPeep()) { //Check if the device canUseAntiPeep
     isAntiPeepOn().then((opened) => {
@@ -474,9 +470,9 @@ private initAntiPeepStatus() {
 }
 ```
 
-4. 处理窥视状态变化：根据回调返回的DlpAntiPeepStatus值执行对应策略。当状态为HIDE时，若距上次触发已超过冷却时间，则调用setAntiPeepMaskLayer()拉起系统蒙层进行隐私保护。
+1. 处理窥视状态变化：根据回调返回的DlpAntiPeepStatus值执行对应策略。当状态为HIDE时，若距上次触发已超过冷却时间，则调用setAntiPeepMaskLayer()拉起系统蒙层进行隐私保护。
 
-```screen
+```typescript
 private async handleAntiPeepStatus(status: dlpAntiPeep.DlpAntiPeepStatus) {
   Logger.info(`[handleAntiPeepStatus] ${status}`);
   switch (status) {
@@ -508,18 +504,17 @@ private async handleAntiPeepStatus(status: dlpAntiPeep.DlpAntiPeepStatus) {
 
 **锁屏卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/p4q-wC3hQduwE8V3CpaMsA/zh-cn_image_0000002835547399.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=E513481BDD3191DD5BA7773588A9004A57ED66D34DA30F9E4B14F721D238B82A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/JbTprYLBQXmSE7APewU9fA/zh-cn_image_0000002810427090.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BC32C01758B8E58146E46BBBA953FCA080B180FCCB8CBA621460EA621A891B9)
 
 ### 实现原理
 
-锁屏盯盘基于[Form Kit（卡片开发服务）](../doccenter-capabilities/form-kit.md)提供的锁屏卡片能力实现。锁屏卡片是[服务卡片](../design-guides/system-features-service-widget-0000002087671904.md)的一种特殊展示形式，在设备锁屏界面上显示，支持1×1和1×2两种尺寸。卡片数据通过[FormExtensionAbility](../harmonyos-references/js-apis-app-form-formextensionability.md#formextensionability)管理，使用[formProvider.updateForm()](../harmonyos-references/js-apis-application-formprovider.md#formproviderupdateform)接口刷新卡片内容。
+锁屏盯盘基于[Form Kit（卡片开发服务）](../doccenter-capabilities/form-kit.md)提供的锁屏卡片能力实现。锁屏卡片是[服务卡片](../doccenter-ux-design/system-features-service-widget-0000002087671904.md)的一种特殊展示形式，在设备锁屏界面上显示，支持1×1和1×2两种尺寸。卡片数据通过[FormExtensionAbility](../doccenter-references/api/js-apis-app-form-formextensionability.md#formextensionability)管理，使用[formProvider.updateForm()](../doccenter-references/api/js-apis-application-formprovider.md#formproviderupdateform)接口刷新卡片内容。
 
 锁屏卡片与桌面卡片共享同一套FormExtensionAbility数据管理逻辑。
 
 ### 开发步骤
 
 1. 申请锁屏卡片开放能力：在HarmonyOS开发者中心中创建应用时，在“开放能力接入”页面申请锁屏卡片能力。申请审批通过后，应用即可在锁屏页面展示卡片，详见[锁屏卡片开放能力申请](../harmonyos-guides/arkts-ui-lockscreen-form-development.md#锁屏卡片开放能力申请)。
-
 2. 配置锁屏卡片信息：在form\_config.json中配置卡片名称、页面路径、尺寸和渲染模式。锁屏卡片必须配置renderingMode和supportDimensions字段。其中renderingMode字段仅支持配置为“singleColor”或者“autoColor”。supportDimensions字段取值中必须包含"1\*1"或"1\*2"。
 
 ```json
@@ -545,9 +540,9 @@ private async handleAntiPeepStatus(status: dlpAntiPeep.DlpAntiPeepStatus) {
  }
 ```
 
-3. 实现锁屏卡片UI：使用LocalStorageProp接收盯盘股票数据，通过ForEach遍历展示股票信息，包括名称、涨跌幅。
+1. 实现锁屏卡片UI：使用LocalStorageProp接收盯盘股票数据，通过ForEach遍历展示股票信息，包括名称、涨跌幅。
 
-```screen
+```typescript
 let storageUpdateByMsg = new LocalStorage();
 
 @Entry(storageUpdateByMsg)
@@ -615,7 +610,7 @@ struct LockScreenCard {
 }
 ```
 
-4. 实现卡片数据管理与刷新：通过Push Kit远端推送卡片股票行情数据刷新。详见：[推送卡片刷新消息](../harmonyos-guides/push-form-update.md#%25E5%25BC%2580%25E5%258F%2591%25E5%258D%25A1%25E7%2589%2587)。
+1. 实现卡片数据管理与刷新：通过Push Kit远端推送卡片股票行情数据刷新。详见：[推送卡片刷新消息](../harmonyos-guides/push-form-update.md#%25E5%25BC%2580%25E5%258F%2591%25E5%258D%25A1%25E7%2589%2587)。
 
 ## 待机屏保盯盘
 
@@ -623,7 +618,7 @@ struct LockScreenCard {
 
 当设备插入充电器或开启“不充电可显示”开关，设备横屏锁屏并与桌面夹角45°至90°稳定摆放（折叠机需切换为外屏；同时折叠机支持帐篷模式显示），即可进入待机屏保界面。用户可在待机屏保编辑界面添加全链路盯盘卡片，在充电待机状态下持续查看股票行情。待机屏保盯盘功能效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/2LIUO-dcRFaeXiXXVaHoUw/zh-cn_image_0000002807107668.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=11ACDB8664346F11481E14C8DA28E9BE8E04AD01B9432A8684415DB0D73ABC4B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/OdJ-kfwTQem6UivP-6FRqg/zh-cn_image_0000002838587003.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4DC4ED0F057A258D4612E021AA2C58C7BA8526CC501E0313991B43AAEA57B62)
 
 ### 实现原理
 
@@ -632,7 +627,6 @@ struct LockScreenCard {
 ### 开发步骤
 
 1. 申请待机屏保开放能力：在HarmonyOS开发者中心中创建应用时，在“开放能力接入”页面申请待机屏保卡片能力。申请审批通过后，应用即可在待机屏保界面展示卡片，详见[待机屏保开放能力申请](../harmonyos-guides/arkui-ui-standby-form-development.md#待机屏保开放能力申请)。
-
 2. 配置待机屏保卡片信息：在form\_config.json中为待机屏保卡片配置standby字段，设置isSupported为true声明支持待机屏保展示，isAdapted为true表示已适配待机屏保UX规范。
 
 ```json
@@ -662,9 +656,9 @@ struct LockScreenCard {
  }
 ```
 
-3. 实现待机屏保卡片UI：通过LocalStorageProp接收盯盘股票数据，展示股票名称和涨跌幅信息。
+1. 实现待机屏保卡片UI：通过LocalStorageProp接收盯盘股票数据，展示股票名称和涨跌幅信息。
 
-```screen
+```typescript
 let storageUpdateByMsg = new LocalStorage();
 
 @Entry(storageUpdateByMsg)

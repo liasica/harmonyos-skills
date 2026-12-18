@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-languag
 title: 注解
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > ArkTS语法 > 注解
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:18:59+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:939a23b87b8a159c0f40821c7cc65c9e9f0c0bf084ff5cd5a1ee7ecc7add1e0d
+scraped_at: 2026-12-19T07:26:56+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:940f43e0589e33ed51e2dc68aad5ecc3999aa6aae9c0d3ee93c91139a69ab371
 ---
 
 注解（Annotation）是ArkTS的语言特性，用于为类、方法等声明附加结构化的元数据。本章介绍注解的声明、使用、导入导出及源码态注解等内容。
@@ -18,7 +18,7 @@ content_hash: sha256:939a23b87b8a159c0f40821c7cc65c9e9f0c0bf084ff5cd5a1ee7ecc7ad
 
 * 描述与治理：为类、方法附加作者、版本、评审人等信息（如下文示例中的ClassAuthor）。这些信息可随编译产物和.d.ets声明文件保留，便于跨团队协作时获取。
 * 工具识别与统一处理：工具可以按注解识别出一批声明并统一处理。例如通过注解标记需要拦截的方法实现AOP（Aspect Oriented Programming，面向切面编程）插桩，统一完成日志记录、性能监控、权限校验。业务代码本身无需修改。
-* 生命周期可控：源码态注解是一类特殊形式的注解，其生命周期只在编译期，不会影响编译产物。从API version 24开始，开发者可通过ArkTS提供的Retention接口构造自定义源码态注解，详见[源码态注解](arkts-language-guide-annotations.md#源码态注解)。
+* 生命周期可控：源码态注解是一类特殊形式的注解，其生命周期只在编译时，不会影响编译产物。从API version 24开始，开发者可通过ArkTS提供的Retention接口构造用户自定义源码态注解，详见[源码态注解](arkts-language-guide-annotations.md#源码态注解)。
 
 注解是ArkTS的扩展特性，只能在.ets与.d.ets文件中声明和使用，在.ts文件中无法声明或使用。注解不是类型，不能作为类型使用，也不能对注解使用类型别名，否则会出现编译错误。
 
@@ -485,9 +485,9 @@ abstract class C {
 
 从API version 24开始，支持用户自定义源码态注解。
 
-源码态注解为一类特殊形式的注解。源码态注解的生命周期只在编译期，不会影响编译产物。
+源码态注解为一类特殊形式的注解。源码态注解的生命周期只在编译时，不会影响编译产物。
 
-开发者可以通过使用ArkTS提供的[Retention](../harmonyos-references/js-apis-arkts-lang.md#retention24)接口来构造自定义源码态注解。源码态注解有更广的使用范围，支持在以下声明上使用：
+开发者可以通过使用ArkTS提供的[Retention](../harmonyos-references/js-apis-arkts-lang.md#retention24)接口来构造用户自定义源码态注解。源码态注解有更广的使用范围，支持在以下声明上使用：
 
 * 类
 * 类成员（除构造函数外）

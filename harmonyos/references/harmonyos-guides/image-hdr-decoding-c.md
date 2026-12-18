@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-hdr-dec
 title: 使用Image_NativeModule完成HDR图片解码
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(C/C++) > 图片解码 > 使用Image_NativeModule完成HDR图片解码
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a83accc1f729ec5ff48b6269dfa1ebc3c5f58ce7ea566295b601f51dcec124ab
+scraped_at: 2026-12-19T07:28:15+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2b6da93a44bbb77b1c8a5dccf3fa027f21ce59befefb3f3f8b8ecce21723c20d
 ---
 
 使用Image\_NativeModule解码HDR图片，获取解码结果的动态范围信息，并根据业务需要处理HDR图片、SDR图片和带有GainMap辅助图的Picture对象。
@@ -81,7 +81,7 @@ target_link_libraries(entry PUBLIC libhilog_ndk.z.so libimage_source.so libpixel
    ```
 3. 定义HDR图片解码相关类，用于保存ImageSource、PixelMap、Picture和解码结果信息。
 
-   ```c
+   ```
    class ImageHdrColorSpaceNative {
    public:
        OH_ImageSourceNative *source = nullptr;

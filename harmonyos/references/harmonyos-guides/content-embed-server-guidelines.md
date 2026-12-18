@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/content-embed
 title: 服务端应用开发
 breadcrumb: 指南 > 应用框架 > Content Embed Kit（内容嵌入服务） > 服务端应用开发
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:14+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:81dc163920ad45a7247660c25a0df6ccf04a4bac7cff8f1a2940b4d1748fa0fa
+scraped_at: 2026-12-19T07:27:28+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:92f112133a5b33b8b1a0700c9f9e484ec3188d3801718fb45c36836953dde5bc
 ---
 
 ## 场景介绍
@@ -26,25 +26,25 @@ OE服务端应用使用OE Extension框架[content\_embed\_extension.h](../harmon
 
 | 接口名称 | 功能描述 |
 | --- | --- |
-| OH\_ContentEmbed\_Extension\_GetExtensionInstance | 从ExtensionAbility基类实例中获取对应的[OE Extension](content-embed-kit-terminology.md#oe-extension)实例。 |
-| OH\_ContentEmbed\_Extension\_GetContentEmbedContext | 从OE Extension实例中获取其对应的OE Extension上下文对象。 |
-| OH\_ContentEmbed\_Extension\_GetContext | 从OE Extension上下文中获取AbilityRuntime上下文。 |
-| OH\_ContentEmbed\_Extension\_RegisterOnCreateFunc | 注册OE Extension实例创建时的生命周期函数。 |
-| OH\_ContentEmbed\_Extension\_RegisterOnDestroyFunc | 注册OE Extension实例销毁时的生命周期函数。 |
-| OH\_ContentEmbed\_Extension\_RegisterOnObjectAttachFunc | 注册[客户端OE对象](content-embed-kit-terminology.md#客户端oe对象)连接时的回调函数。 |
-| OH\_ContentEmbed\_Extension\_RegisterOnObjectDetachFunc | 注册客户端OE对象断开连接时的回调函数。 |
-| OH\_ContentEmbed\_Extension\_RegisterOnWriteToDataStreamFunc | 注册[服务端OE对象](content-embed-kit-terminology.md#服务端oe对象)写入[OE文档](content-embed-kit-terminology.md#oe文档)数据流时的回调函数。 |
-| OH\_ContentEmbed\_Extension\_RegisterOnGetSnapshotFunc | 注册客户端OE对象请求获取OE文档快照时的回调函数。 |
-| OH\_ContentEmbed\_Extension\_RegisterOnDoEditFunc | 注册客户端OE对象请求编辑OE文档时的回调函数。 |
-| OH\_ContentEmbed\_Extension\_RegisterOnGetEditStatusFunc | 注册客户端OE对象请求OE文档编辑状态时的回调函数。 |
-| OH\_ContentEmbed\_Extension\_RegisterOnGetCapabilityFunc | 注册客户端OE对象查询OE Extension实例支持能力时的回调函数。 |
-| OH\_ContentEmbed\_Extension\_GetContentEmbedDocument | 获取服务端OE对象关联的OE文档实例。 |
-| OH\_ContentEmbed\_Extension\_CallbackToOnUpdate | 触发客户端OE对象注册的OE文档更新回调函数。 |
-| OH\_ContentEmbed\_Extension\_CallbackToOnError | 触发客户端OE对象注册的OE文档错误回调函数。 |
-| OH\_ContentEmbed\_Extension\_CallbackToOnEditingFinished | 触发客户端OE对象注册的OE文档编辑完成回调函数。 |
-| OH\_ContentEmbed\_Extension\_CallbackToOnExtensionStopped | 触发OE Extension关联的所有客户端OE对象注册的OE Extension停止时的回调函数。 |
-| OH\_ContentEmbed\_Extension\_SetSnapshot | 设置客户端OE对象关联的OE文档快照图像。 |
-| OH\_ContentEmbed\_Extension\_ContextStartSelfUIAbility | 通过OE Extension上下文启动自身的UIAbility。 |
+| [OH\_ContentEmbed\_Extension\_GetExtensionInstance()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_getextensioninstance) | 从ExtensionAbility基类实例中获取对应的[OE Extension](content-embed-kit-terminology.md#oe-extension)实例。 |
+| [OH\_ContentEmbed\_Extension\_GetContentEmbedContext()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_getcontentembedcontext) | 从OE Extension实例中获取其对应的OE Extension上下文对象。 |
+| [OH\_ContentEmbed\_Extension\_GetContext()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_getcontext) | 从OE Extension上下文中获取AbilityRuntime上下文。 |
+| [OH\_ContentEmbed\_Extension\_RegisterOnCreateFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registeroncreatefunc) | 注册OE Extension实例创建时的生命周期函数。 |
+| [OH\_ContentEmbed\_Extension\_RegisterOnDestroyFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registerondestroyfunc) | 注册OE Extension实例销毁时的生命周期函数。 |
+| [OH\_ContentEmbed\_Extension\_RegisterOnObjectAttachFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registeronobjectattachfunc) | 注册[客户端OE对象](content-embed-kit-terminology.md#客户端oe对象)连接时的回调函数。 |
+| [OH\_ContentEmbed\_Extension\_RegisterOnObjectDetachFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registeronobjectdetachfunc) | 注册客户端OE对象断开连接时的回调函数。 |
+| [OH\_ContentEmbed\_Extension\_RegisterOnWriteToDataStreamFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registeronwritetodatastreamfunc) | 注册[服务端OE对象](content-embed-kit-terminology.md#服务端oe对象)写入[OE文档](content-embed-kit-terminology.md#oe文档)数据流时的回调函数。 |
+| [OH\_ContentEmbed\_Extension\_RegisterOnGetSnapshotFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registerongetsnapshotfunc) | 注册客户端OE对象请求获取OE文档快照时的回调函数。 |
+| [OH\_ContentEmbed\_Extension\_RegisterOnDoEditFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registerondoeditfunc) | 注册客户端OE对象请求编辑OE文档时的回调函数。 |
+| [OH\_ContentEmbed\_Extension\_RegisterOnGetEditStatusFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registerongeteditstatusfunc) | 注册客户端OE对象请求OE文档编辑状态时的回调函数。 |
+| [OH\_ContentEmbed\_Extension\_RegisterOnGetCapabilityFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registerongetcapabilityfunc) | 注册客户端OE对象查询OE Extension实例支持能力时的回调函数。 |
+| [OH\_ContentEmbed\_Extension\_GetContentEmbedDocument()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_getcontentembeddocument) | 获取服务端OE对象关联的OE文档实例。 |
+| [OH\_ContentEmbed\_Extension\_CallbackToOnUpdate()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_callbacktoonupdate) | 触发客户端OE对象注册的OE文档更新回调函数。 |
+| [OH\_ContentEmbed\_Extension\_CallbackToOnError()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_callbacktoonerror) | 触发客户端OE对象注册的OE文档错误回调函数。 |
+| [OH\_ContentEmbed\_Extension\_CallbackToOnEditingFinished()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_callbacktooneditingfinished) | 触发客户端OE对象注册的OE文档编辑完成回调函数。 |
+| [OH\_ContentEmbed\_Extension\_CallbackToOnExtensionStopped()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_callbacktoonextensionstopped) | 触发OE Extension关联的所有客户端OE对象注册的OE Extension停止时的回调函数。 |
+| [OH\_ContentEmbed\_Extension\_SetSnapshot()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_setsnapshot) | 设置客户端OE对象关联的OE文档快照图像。 |
+| [OH\_ContentEmbed\_Extension\_ContextStartSelfUIAbility()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_contextstartselfuiability) | 通过OE Extension上下文启动自身的UIAbility。 |
 
 ## 开发步骤
 
@@ -148,7 +148,7 @@ static ContentEmbed_ExtensionInstanceHandle g_instance = nullptr;
 
 ### 注册Extension回调函数
 
-当OE服务端应用的OE Extension被系统启动以响应OE客户端请求时，首先执行[OH\_AbilityRuntime\_OnNativeExtensionCreate](../harmonyos-references/capi-extension-ability-h.md#oh_abilityruntime_onnativeextensioncreate)函数，需在该函数中注册OE Extension回调，以响应客户端请求。
+当OE服务端应用的OE Extension被系统启动以响应OE客户端请求时，首先执行[OH\_AbilityRuntime\_OnNativeExtensionCreate()](../harmonyos-references/capi-extension-ability-h.md#oh_abilityruntime_onnativeextensioncreate)函数，需在该函数中注册OE Extension回调，以响应客户端请求。
 
 ```
 extern "C" void OH_AbilityRuntime_OnNativeExtensionCreate(AbilityRuntime_ExtensionInstance *instance,
@@ -211,9 +211,9 @@ static void NativeOnDestroy(ContentEmbed_ExtensionInstanceHandle instance)
 
 ### 实现服务端OE对象绑定和解绑的回调函数
 
-当OE客户端调用[OH\_ContentEmbed\_Proxy\_StartWork](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_startwork)函数将客户端OE对象与服务端OE对象绑定时，系统会触发OE服务端的RegisterOnObjectAttachFunc回调。在此回调中，OE服务端需调用服务端OE对象的注册函数以响应OE客户端的请求。
+当OE客户端调用[OH\_ContentEmbed\_Proxy\_StartWork()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_startwork)函数将客户端OE对象与服务端OE对象绑定时，系统会触发OE服务端的RegisterOnObjectAttachFunc回调。在此回调中，OE服务端需调用服务端OE对象的注册函数以响应OE客户端的请求。
 
-当OE客户端调用[OH\_ContentEmbed\_Proxy\_StopWork](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_stopwork)函数将客户端OE对象与服务端OE对象解除绑定时，系统会触发OE服务端的RegisterOnObjectDetachFunc回调，在该回调后服务端OE对象将失效。
+当OE客户端调用[OH\_ContentEmbed\_Proxy\_StopWork()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_stopwork)函数将客户端OE对象与服务端OE对象解除绑定时，系统会触发OE服务端的RegisterOnObjectDetachFunc回调，在该回调后服务端OE对象将失效。
 
 ```
 static void RegisterOnObjectAttachFunc(ContentEmbed_ExtensionInstanceHandle instance, ContentEmbed_ObjectHandle object)
@@ -264,7 +264,7 @@ static void RegisterOnObjectDetachFunc(ContentEmbed_ExtensionInstanceHandle inst
 
 ### 实现获取OE文档快照
 
-当OE客户端通过新建对象类型或已存在文件来嵌入OE对象时，OE对象在OE客户端界面中可能呈现为文档快照（Snapshot），当OE Extension被启动后，OE客户端会通过[OH\_ContentEmbed\_Proxy\_GetSnapshot](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_getsnapshot)获取文档快照，此时会触发OE服务端的NativeOnGetSnapshot回调，在该回调中OE服务端应用需调用[OH\_ContentEmbed\_Extension\_SetSnapshot](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_setsnapshot)设置OE文档快照。
+当OE客户端通过新建对象类型或已存在文件来嵌入OE对象时，OE对象在OE客户端界面中可能呈现为文档快照（Snapshot），当OE Extension被启动后，OE客户端会通过[OH\_ContentEmbed\_Proxy\_GetSnapshot()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_getsnapshot)获取文档快照，此时会触发OE服务端的NativeOnGetSnapshot回调，在该回调中OE服务端应用需调用[OH\_ContentEmbed\_Extension\_SetSnapshot()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_setsnapshot)设置OE文档快照。
 
 ```
 static void NativeOnGetSnapshot(ContentEmbed_ObjectHandle object)
@@ -319,7 +319,7 @@ static void NativeOnGetSnapshot(ContentEmbed_ObjectHandle object)
 
 ### 实现编辑OE文档
 
-当OE Extension被启动后，OE客户端会通过[OH\_ContentEmbed\_Proxy\_DoEdit](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_doedit)通知OE服务端编辑OE文档，此时会触发OE服务端的NativeOnDoEdit回调，在该回调中OE服务端应用需调用[OH\_ContentEmbed\_Extension\_ContextStartSelfUIAbility](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_contextstartselfuiability)或[OH\_ContentEmbed\_Extension\_ContextStartSelfUIAbilityWithStartOptions](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_contextstartselfuiabilitywithstartoptions)启动OE服务端应用的UIAbility编辑文档。
+当OE Extension被启动后，OE客户端会通过[OH\_ContentEmbed\_Proxy\_DoEdit()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_doedit)通知OE服务端编辑OE文档，此时会触发OE服务端的NativeOnDoEdit回调，在该回调中OE服务端应用需调用[OH\_ContentEmbed\_Extension\_ContextStartSelfUIAbility()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_contextstartselfuiability)或[OH\_ContentEmbed\_Extension\_ContextStartSelfUIAbilityWithStartOptions()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_contextstartselfuiabilitywithstartoptions)启动OE服务端应用的UIAbility编辑文档。
 
 ```
 constexpr const char* TEMP_CACHE_PATH_PREFIX = "/data/storage/el2/base/cache/temp_";
@@ -480,7 +480,7 @@ static void NativeOnDoEdit(ContentEmbed_ObjectHandle object)
 
 ### 实现获取OE Extension能力
 
-当OE Extension被启动后，OE客户端会通过[OH\_ContentEmbed\_Proxy\_GetCapability](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_getcapability)获取OE服务端具备的能力，此时会触发OE服务端的NativeOnGetCapability回调，在该回调中OE服务端应用通过给bitmask属性赋值，通知OE客户端自身具备的能力。
+当OE Extension被启动后，OE客户端会通过[OH\_ContentEmbed\_Proxy\_GetCapability()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_getcapability)获取OE服务端具备的能力，此时会触发OE服务端的NativeOnGetCapability回调，在该回调中OE服务端应用通过给bitmask属性赋值，通知OE客户端自身具备的能力。
 
 ```
 static void NativeOnGetCapability(ContentEmbed_ObjectHandle object, uint32_t *bitmask)
@@ -495,7 +495,7 @@ static void NativeOnGetCapability(ContentEmbed_ObjectHandle object, uint32_t *bi
 
 ### 实现查询OE文档编辑状态
 
-当OE Extension被启动后，OE客户端会通过[OH\_ContentEmbed\_Proxy\_GetEditStatus](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_geteditstatus)获取OE文档编辑状态，此时会触发OE服务端的NativeOnGetEditStatusFunc回调，在该回调中OE服务端应用通知OE客户端文档编辑状态。
+当OE Extension被启动后，OE客户端会通过[OH\_ContentEmbed\_Proxy\_GetEditStatus()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_geteditstatus)获取OE文档编辑状态，此时会触发OE服务端的NativeOnGetEditStatusFunc回调，在该回调中OE服务端应用通知OE客户端文档编辑状态。
 
 ```
 static void NativeOnGetEditStatusFunc(ContentEmbed_ObjectHandle object, bool *isEditing, bool *isModified)

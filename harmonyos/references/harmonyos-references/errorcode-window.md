@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 窗口错误码
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > 错误码 > 图形图像 > 窗口错误码
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:17+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:e56f4473cac9f8cbf08f5a31171a334c8b9bf58c8d4b423d6710b465619ddf0e
+scraped_at: 2026-12-19T07:31:38+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:5f397a384c5f2ff5ff339ee8d05ae612c5cfa19de028468f1e8c6bbf16ddf83d
 ---
 
 **说明** 
@@ -838,7 +838,7 @@ Parameter error.
 
 **错误信息**
 
-API call timed out.
+Timeout.
 
 **错误描述**
 

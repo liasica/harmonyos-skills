@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 申请免密代扣
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 签约代扣 > 申请免密代扣
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:07+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:816c3a604d431fe5e00d2f665a051aea2da10e48b5138db2afbf030f5d2f39f0
+scraped_at: 2026-12-19T07:34:58+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:38c69386f986d9c0023d1840b7b6b4de91f811aa0c8cbd31a56ceb10e681b0bd
 ---
 
 ## 功能介绍
@@ -61,7 +61,7 @@ content_hash: sha256:816c3a604d431fe5e00d2f665a051aea2da10e48b5138db2afbf030f5d2
 
 ## 请求示例
 
-```json
+```http
 POST /api/v1/partner/aggr/transactions/withhold HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":1684117602555,"authId":"120291744647139***","headerSign":"u+H1Oe3fXV9mGCES89XA7tSjp8+TELYgG4bKyECwrVGwwEYaq1jD*******************JH7rMv6SBj/z0UcN9wjEWJu5JyvY5KunSeE6DiKs=","bodySign":"yWDtXOBqDoItPgHmF57L6RQCzdGAz53wDkCR*******************E6KxPAHE0TIkTxHMcUWx7N6405QaszpiRT2aQDaqLGaxvta6J5UxIUmAp+wGdV/juGEvQ="}
@@ -101,7 +101,7 @@ Accept: application/json
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

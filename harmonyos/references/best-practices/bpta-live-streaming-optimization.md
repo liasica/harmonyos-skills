@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-live-strea
 title: 弱网直播优化
 breadcrumb: 最佳实践 > 技术创新 > 通讯 > 弱网直播优化
 category: best-practices
-scraped_at: 2026-12-16T17:15:15+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:179989959e1330e43cd5faedabe1d330ddaf818b305d712a0c072e790c2cd9ea
+scraped_at: 2026-12-19T07:35:22+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:b15456fb8aecd486d70fa210d6d4199f99ff396b53a0cb9932a867a6e3feb184
 ---
 
 ## 概述
@@ -28,27 +28,31 @@ QUIC（Quick UDP Internet Connections）协议是一种基于UDP的传输协议�
 
 QUIC协议通过多路复用和拥塞控制等核心特性，在高并发、移动网络及弱网场景下实现更高效、更可靠的数据传输。多路复用允许在同一连接上并行传输多个数据流，有效避免TCP的队头阻塞问题；拥塞控制机制能更好地适应弱网环境，在高丢包、高时延的网络下仍能保持稳定传输。
 
-下面通过ijkplayer阐述RCP\_QUIC的适配过程。ijkplayer是OpenHarmony环境下的一款基于FFmpeg的视频播放器。集成[Remote Communication Kit（远场通信服务）](../harmonyos-references/remote-communication-api.md)提供的QUIC传输能力需要完成两项核心工作：[FFmpeg支持QUIC传输](bpta-live-streaming-optimization.md#section14816428203814)协议支持，[ijkplayer层](bpta-live-streaming-optimization.md#section964812492396)支持QUIC URL解析与播放。
+下面通过ijkplayer阐述RCP\_QUIC的适配过程。ijkplayer是OpenHarmony环境下的一款基于FFmpeg的视频播放器。集成[Remote Communication Kit（远场通信服务）](../harmonyos-references/remote-communication-api.md)提供的QUIC传输能力需要完成两项核心工作：[FFmpeg支持QUIC传输](bpta-live-streaming-optimization.md#FFmpeg支持QUIC传输)协议支持，[ijkplayer层](bpta-live-streaming-optimization.md#ijkplayer层)支持QUIC URL解析与播放。
 
 FFmpeg层QUIC传输的适配主要包含创建连接、终止连接、创建数据流、数据读写、关闭数据流等核心操作。整体流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/FhECCl3KT9qKrrJX0WGxJg/zh-cn_image_0000002835548031.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=69146897E64D35A958F90676862E9A6C2700B4E98DA010EDCC4CAD762538DF80)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/kfU847fSQV2xOmYYGogo_g/zh-cn_image_0000002810587084.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=066084426F0E9D15F7F18C99810FF94FE4D7523FDD1DDEDC67EFE764396201D1)
 
 ## 实现流程
 
-1. 通过[HMS\_Rcp\_QuicConnCreate](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicconncreate)()创建连接对象，需要指定ALPN协议和用户对象；通过[HMS\_Rcp\_QuicCreateSession](../harmonyos-references/remote-communication-overview.md#hms_rcp_quiccreatesession)()创建会话对象，用于管理全局资源。
-2. 设置[HMS\_Rcp\_QuicConnSetOpt](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicconnsetopt)()连接参数：
-   1. 配置RCP\_QUIC\_CONN\_ON\_CONNECTED\_FUNCTION选项，当连接建立成功时触发回调。
-   2. 配置RCP\_QUIC\_CONN\_ON\_ERROR\_FUNCTION选项，当连接发生错误时触发回调。
-   3. 配置RCP\_QUIC\_CONN\_ON\_CLOSED\_FUNCTION选项，当连接关闭时触发回调。
-   4. 配置RCP\_QUIC\_CONN\_STREAM\_INBOUND\_FUNCTION选项，当服务端创建流时触发回调。
-3. 使用[HMS\_Rcp\_QuicConnConnect](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicconnconnect)()发起连接，传入会话对象、连接对象、服务端域名和端口。
-4. 通过[HMS\_Rcp\_QuicConnStreamOpen](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicconnstreamopen)()在连接上创建新的双向数据流。
-5. 使用[HMS\_Rcp\_QuicStreamSetOpt](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicstreamsetopt)()设置RCP\_QUIC\_STREAM\_DATA\_FUNCTION流数据监听。
-6. 使用[HMS\_Rcp\_QuicConnStreamSend](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicconnstreamsend)()通过数据流发送数据。
-7. 传输完成之后使用[HMS\_Rcp\_QuicConnDestroy](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicconndestroy)()销毁连接对象，关闭所有流并释放连接资源；使用[HMS\_Rcp\_QuicDestroySession](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicdestroysession)()销毁会话对象，释放全局资源。
+1. 通过[HMS\_Rcp\_QuicConnCreate()](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicconncreate)创建连接对象，需要指定ALPN协议和用户对象；通过[HMS\_Rcp\_QuicCreateSession()](../harmonyos-references/remote-communication-overview.md#hms_rcp_quiccreatesession)创建会话对象，用于管理全局资源。
+2. 设置[HMS\_Rcp\_QuicConnSetOpt()](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicconnsetopt)连接参数：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/7GbTvneMTb2RvSpoGkHBVg/zh-cn_image_0000002835388055.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=35302434C9F30C5739B86DCCAD988AE79E30651E630B044813F40E82C5518349 "单击放大")
+   a. 配置RCP\_QUIC\_CONN\_ON\_CONNECTED\_FUNCTION选项，当连接建立成功时触发回调。
+
+   b. 配置RCP\_QUIC\_CONN\_ON\_ERROR\_FUNCTION选项，当连接发生错误时触发回调。
+
+   c. 配置RCP\_QUIC\_CONN\_ON\_CLOSED\_FUNCTION选项，当连接关闭时触发回调。
+
+   d. 配置RCP\_QUIC\_CONN\_STREAM\_INBOUND\_FUNCTION选项，当服务端创建流时触发回调。
+3. 使用[HMS\_Rcp\_QuicConnConnect()](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicconnconnect)发起连接，传入会话对象、连接对象、服务端域名和端口。
+4. 通过[HMS\_Rcp\_QuicConnStreamOpen()](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicconnstreamopen)在连接上创建新的双向数据流。
+5. 使用[HMS\_Rcp\_QuicStreamSetOpt()](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicstreamsetopt)设置RCP\_QUIC\_STREAM\_DATA\_FUNCTION流数据监听。
+6. 使用[HMS\_Rcp\_QuicConnStreamSend()](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicconnstreamsend)通过数据流发送数据。
+7. 传输完成之后使用[HMS\_Rcp\_QuicConnDestroy()](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicconndestroy)销毁连接对象，关闭所有流并释放连接资源；使用[HMS\_Rcp\_QuicDestroySession()](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicdestroysession)销毁会话对象，释放全局资源。
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/zuqI7onRTS6WjGwbeX_snw/zh-cn_image_0000002838707019.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=143D36E04D5D0C614F9511DA28DCA167E3FA20B07249260A7E303C9CA3E293F2)
 
 ## FFmpeg支持QUIC传输
 
@@ -147,7 +151,7 @@ done:
 }
 ```
 
-2.握手阶段处理
+1. 握手阶段处理
 
 QUIC协议服务端握手流程：底层协议握手→读取客户端请求头→发送响应头→握手完成。
 
@@ -190,7 +194,7 @@ static int Http3Handshake(URLContext *c)
 }
 ```
 
-3. 数据读取
+1. 数据读取
 
 通过管道转发QUIC数据流：
 
@@ -237,7 +241,7 @@ static int Http3Read(URLContext *h, uint8_t *buf, int size)
 }
 ```
 
-4. 数据写入
+1. 数据写入
 
 写入请求数据，对于分块传输编码的数据会添加对应的格式头部：
 
@@ -267,7 +271,7 @@ static int Http3Write(URLContext *h, const uint8_t *buf, int size)
 }
 ```
 
-5. 关闭连接
+1. 关闭连接
 
 资源清理与连接关闭：
 
@@ -331,16 +335,16 @@ static int Http3Close(URLContext *h)
 
 设置protocol\_whitelist参数，将"quic"和"quics"加入播放器可识别的协议列表。
 
-```arkts
+```typescript
 this.ijkplayer_napi._setOption(this.id, IjkMediaPlayer.OPT_CATEGORY_FORMAT, "protocol_whitelist",
   "async,cache,crypto,file,http,https,quic,quics,ijkhttphook,ijkinject,ijklivehook,ijklongurl,ijksegment,ijktcphook,pipe,rtp,tcp,tls,udp,ijkurlhook,data");
 ```
 
-2. URL协议转换
+1. URL协议转换
 
 在HarmonyOS应用中，根据用户选择的直播类型动态转换URL协议。当使用QUIC时，将“https://”前缀替换为“quics://”。
 
-```arkts
+```typescript
 @State testLiveUrl: string = "";
 @State httpLiveUrl: string = "";
 @State quicLiveUrl: string = "";
@@ -381,9 +385,7 @@ async aboutToAppear(){
 **解决方案**
 
 1. 检查protocol\_whitelist参数是否正确配置，确保包含"quic"和"quics"协议。
-
 2. 确认CDN服务端支持QUIC协议，查看Alt-Svc响应头是否包含h3=":443"。
-
 3. 使用支持QUIC的直播URL进行测试。
 
 ## 总结

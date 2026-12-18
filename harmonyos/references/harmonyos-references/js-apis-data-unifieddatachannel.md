@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.data.unifiedDataChannel (标准化数据通路)"
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > ArkTS API > @ohos.data.unifiedDataChannel (标准化数据通路)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:00+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:ab2d66cc885c17258182c5771db8e0fe6eca0140d8f394462f27d43dd2e1d9f1
+scraped_at: 2026-12-19T07:30:09+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d2db12ed023911428337cccf4ae287ec9eadcfc665b70c1c51c6d20b5765de50
 ---
 
 本模块为统一数据管理框架（Unified Data Management Framework，UDMF）的组成部分，针对多对多跨应用数据共享的不同业务场景提供了标准化的数据通路，提供了标准化的数据接入与读取接口。同时对文本、图片等数据类型提供了标准化定义，方便不同应用间进行数据交互，减少数据类型适配的工作量。
@@ -1428,7 +1428,7 @@ UDMF提供的数据操作接口包含三个可选参数：intention、key和visi
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| progress | number | 否 | 否 | 系统上报拖拽任务进度百分比。取值范围为[-1-100]的整数，其中-1时代表本次获取数据失败，100时表示本次获取数据完成。 |
+| progress | number | 否 | 否 | 系统上报拖拽任务进度百分比。取值范围为[-1, 100]的整数，其中-1时代表本次获取数据失败，100时表示本次获取数据完成。 |
 | status | [ListenerStatus](js-apis-data-unifieddatachannel.md#listenerstatus15) | 否 | 否 | 系统上报拖拽任务的状态码。 |
 
 ## DataProgressListener15+
@@ -1445,7 +1445,7 @@ type DataProgressListener = (progressInfo: ProgressInfo, data: UnifiedData | nul
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| progressInfo | [ProgressInfo](js-apis-data-unifieddatachannel.md#progressinfo15) | 是 | 定义进度上报的进度信息，用于接收拖拽任务的进度状态和进度百分比。包含progress（进度百分比，取值范围[-1-100]）和status（任务状态码）两个字段，其中progress为-1表示获取数据失败，100表示获取数据完成。 |
+| progressInfo | [ProgressInfo](js-apis-data-unifieddatachannel.md#progressinfo15) | 是 | 定义进度上报的进度信息，用于接收拖拽任务的进度状态和进度百分比。包含progress（进度百分比，取值范围[-1, 100]）和status（任务状态码）两个字段，其中progress为-1表示获取数据失败，100表示获取数据完成。 |
 | data | [UnifiedData](js-apis-data-unifieddatachannel.md#unifieddata) | null | 是 | 进度达到100时获取的数据，进度未到100时返回null。 |
 
 ## GetDataParams15+
@@ -2183,7 +2183,6 @@ convertRecordsToEntries(data: UnifiedData): void
 **示例：**
 
 ```ts
-import { unifiedDataChannel } from '@kit.ArkData';
 import { uniformDataStruct, uniformTypeDescriptor } from '@kit.ArkData';
 import { BusinessError } from '@kit.BasicServicesKit';
 
@@ -2212,7 +2211,7 @@ unifiedData.properties.tag = 'records_to_entries_data_format';
 try {
   unifiedDataChannel.convertRecordsToEntries(unifiedData);
   let records: Array<unifiedDataChannel.UnifiedRecord> = unifiedData.getRecords();
-  console.info(`Records size is ${records.length}`); // After conversion, its length must be less than 1
+  console.info(`Records size is ${records.length}`); // 转换后，长度必须不小于1
   if (records.length == 1) {
     let plainTextObjRead: uniformDataStruct.PlainText =
       records[0].getEntry(uniformTypeDescriptor.UniformDataType.PLAIN_TEXT) as uniformDataStruct.PlainText;

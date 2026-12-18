@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-fast-re
 title: 低时延音频录制(C/C++)
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频录制 > 开发麦克风录制(外录)功能 > 低时延音频录制(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:59+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:038778627614c3a6f26fbb77fc798ccc1a107b2fba666a4967eb74d31b5bef20
+scraped_at: 2026-12-19T07:28:08+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d343b8bd1160daf2f5a8d6ccced0f71047b68b8d76def7e4162bcf889192930b
 ---
 
 从API version 10开始支持低时延音频录制。
@@ -76,18 +76,17 @@ OH_AudioStreamBuilder_SetLatencyMode(builder, latencyMode);
 设置数据回调函数示例：
 
 ```
-int32_t MyOnReadData_Legacy(
+void MyOnReadData(
     OH_AudioCapturer* capturer,
     void* userData,
-    void* buffer,
-    int32_t length)
+    void* audioData,
+    int32_t audioDataSize)
 {
-    // 从buffer中取出length长度的录音数据。
-    return 0;
+    // 从audioData中取出audioDataSize字节的录音数据。
 }
 // ...
     // 配置读入音频数据回调函数。
-    OH_AudioCapturer_OnReadDataCallback readDataCb = MyOnReadData_NewAPI;
+    OH_AudioCapturer_OnReadDataCallback readDataCb = MyOnReadData;
     OH_AudioStreamBuilder_SetCapturerReadDataCallback(builder, readDataCb, nullptr);
 ```
 

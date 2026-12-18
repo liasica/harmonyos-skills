@@ -3,18 +3,17 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (ConcatArray)
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.collections (ArkTS容器集) > Interface (ConcatArray)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:05+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:4f437c6226b1ebacd5d10015b4449c4f08d69f8aa06203390a9ef30fd853bf9e
+scraped_at: 2026-12-19T07:30:14+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:ba0f0647df6574ec34565ef2ea006b564bd0be32ff3ca566cfed5bc57268766d
 ---
 
 该接口定义了支持数组连接操作的对象，并继承了ISendable接口，使其兼具高效数组拼接和跨线程传递能力。
 
 **说明** 
 
-本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+* 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
 
 文档中存在泛型的使用，涉及以下泛型标记符：
 
@@ -56,7 +55,7 @@ readonly [index: number]: T
 | --- | --- |
 | T | ConcatArray给定的元素数据类型。 |
 
-**错误码**：
+**错误码：**
 
 以下错误码详细介绍请参考[语言基础类库错误码](errorcode-utils.md)。
 

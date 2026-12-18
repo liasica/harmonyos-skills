@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-llm-s
 title: 简介
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > LLM大模型对接 > 简介
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:27+08:00
+scraped_at: 2026-12-19T07:28:58+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:c9bdd310ec1e8562c423de65fbcde6e06a544db3dca7a27e7a65d89cf52a1278
+content_hash: sha256:59548842c4a23713027ade4dced0124e6e5b4e8d7aac5c62c661fc8bb699090e
 ---
 
 CANN LM Engine是基于CANN Kit的大模型推理解决方案，为大模型业务提供计算链路的加速封装和计算加速服务。
@@ -14,7 +14,7 @@ LLM Engine是其在大语言模型场景下的具体应用，提供的LLM计算�
 
 ## CANN LM Engine 组件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/TKgLnBSmR_67jeykZ8mKlQ/zh-cn_image_0000002834466503.png?HW-CC-KV=V1&HW-CC-Date=20261215T145827Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E4F49C3FA66F7DD79DCE5AA13E8C4F297B141E519E38D82DA70B461949EE72B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/zWka3IlESheeMQ4_0e19og/zh-cn_image_0000002810525284.png?HW-CC-KV=V1&HW-CC-Date=20261218T232858Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDFB106AD5D9DA393E45F7D36ACC283A76BB615AA971FF3D60419215A1C6E371)
 
 * CANN LM Engine：CANN LM Engine为大模型业务提供基于计算加速服务和[标准化API接口](../harmonyos-references/cannkit-llm-engine.md)的端到端计算链路加速封装。
 * CANN工具链：提供模型转换、量化、Ascend C等[工具链](https://link.gitcode.com/?target=https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiaifoundation-preparations&from=https://gitcode.com/HarmonyOS_Samples/cannkit_samplecode_lm_engine_cpp&lang=zh&theme=white)。
@@ -34,7 +34,7 @@ CANN LLM Engine基于CANN硬件加速能力，提供高性能，低功耗的运�
 
 开发者可通过本指南按照如下pipeline的顺序完成LLM模型在CANN硬件环境上的集成：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/5SKlfpvIQmmKlHQQx4eGMA/zh-cn_image_0000002806146750.png?HW-CC-KV=V1&HW-CC-Date=20261215T145827Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D9AE6937BE716262632FEAFF4B12C1AC7C376151671D6C34D779884BAE1B780)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Sht26zn2ThCSe1wtez3Rwg/zh-cn_image_0000002838485217.png?HW-CC-KV=V1&HW-CC-Date=20261218T232858Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD31B442F216C12EE381BDB1CD5B5A11EF26B9730F4DC2F80F73303DC24111F7)
 
 1. LLM模型量化，输入是用户原始模型，输出是量化后权重和量化系数文件。
 2. 将模型结构导出到ONNX格式，输入是原始模型结构和第一步生成的量化权重，输出是ONNX模型及模型结构NPU亲和适配。

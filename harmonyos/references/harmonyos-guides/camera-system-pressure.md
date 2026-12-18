@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-system
 title: 压力管控(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 压力管控(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:04+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b6090220fae70526ad5dcb4cc3cf6d647a97366d9b95c8941babec6f5bf6b81c
+scraped_at: 2026-12-19T07:28:13+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:30d663897ee90d6025af8cb1e1a9272b0b59bc6f8a76d79d1ab5854d3a9b76a7
 ---
 
 从API version 20开始，相机框架提供对系统压力等级的监听。
@@ -18,7 +18,7 @@ content_hash: sha256:b6090220fae70526ad5dcb4cc3cf6d647a97366d9b95c8941babec6f5bf
 
 当系统压力发生变化时，callback返回SystemPressureLevel参数。
 
-参数的具体内容可参考相机管理器回调接口实例[SystemPressureLevel](../harmonyos-references/arkts-apis-camera-e.md#systempressurelevel20)。
+参数的具体内容可参考[SystemPressureLevel](../harmonyos-references/arkts-apis-camera-e.md#systempressurelevel20)枚举的说明。
 
 ```ts
 import { camera } from '@kit.CameraKit';

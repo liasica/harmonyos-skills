@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 窗口模式
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备窗口形态 > 窗口模式
 category: best-practices
-scraped_at: 2026-12-16T17:15:18+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:818783b752869c46328cc99e8cccefd118bb6821f5824520b3033c7cf7d6fa24
+scraped_at: 2026-12-19T07:35:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:90b0144d4965fa48a816697fc03df471e74b5b1841a3678b5be5bca684080325
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ content_hash: sha256:818783b752869c46328cc99e8cccefd118bb6821f5824520b3033c7cf7d
 * **自由多窗**：自由窗口的大小和位置可自由调整。同一个屏幕上可同时显示多个自由窗口，这些自由窗口按照打开或者获取焦点的顺序在Z轴排布。当自由窗口被点击或触摸时，其Z轴高度提升，并获取焦点。
 * **悬浮窗**：悬浮窗是一种在设备屏幕上悬浮的非全屏应用窗口。一般用于在已有全屏任务运行的基础上，临时处理另一个任务，或短时间多任务并行使用。如浏览网页的同时回复消息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/azYrdVHRQEa3FCkIIzlFSw/zh-cn_image_0000002835546745.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=07A30DB0D9F09DF2761AEF071F10606BCD0114D9BCD5D93A4574EDC760366BD4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/gCOz1NrbSKCguKw0IkUj4w/zh-cn_image_0000002838771873.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FDE072DF3BAA5B62C9468E87082E14B930D497B6E4E8AB82F9654C4B812F75E)
 
 ### 实现窗口模式
 
@@ -38,14 +38,14 @@ content_hash: sha256:818783b752869c46328cc99e8cccefd118bb6821f5824520b3033c7cf7d
 
 **说明** 
 
-1. 如果当前窗口处于自由多窗模式，应用可通过调用 [setSupportedWindowModes()](../harmonyos-references/arkts-apis-window-windowstage.md#setsupportedwindowmodes15)方法来动态修改其支持的窗口模式，仅在2in1和tablet上可正常调用。
+1. 如果当前窗口处于自由多窗模式，应用可通过调用[setSupportedWindowModes()](../harmonyos-references/arkts-apis-window-windowstage.md#setsupportedwindowmodes15)方法来动态修改其支持的窗口模式，仅在电脑和平板上可正常调用。
 2. 智慧多窗详情，开发者可参考[智慧多窗应用开发指导](../harmonyos-guides/multi-window-guide.md)。
 
 ### 获取窗口模式
 
 开发者可以通过获取[windowStatusType](../harmonyos-references/arkts-apis-window-e.md#windowstatustype11)的值来判断设备目前的窗口模式。
 
-```screen
+```typescript
 public onStatusTypeChange: (statusType: window.WindowStatusType) => void = (statusType: window.WindowStatusType) => {
   this.mainWindowInfo.windowStatusType = statusType;
 }
@@ -90,7 +90,6 @@ updateWindowInfo(): void {
   + **应用窗口**：应用窗口区别于系统窗口，指与应用显示相关的窗口。根据显示内容的不同，应用窗口又分为应用主窗口、应用子窗口两种类型。
     - 应用主窗口：应用主窗口用于显示应用界面，会在“任务管理界面”显示。
     - 应用子窗口：应用子窗口用于显示应用的弹窗、悬浮窗等辅助窗口，不会在“任务管理界面”显示。应用子窗口的生命周期跟随应用主窗口。
-
 * [WindowStatusType](../harmonyos-references/arkts-apis-window-e.md#windowstatustype11)表示窗口模式枚举。
 
   应用窗口模式指应用主窗口启动时的显示方式。HarmonyOS目前支持全屏、分屏、自由窗口三种应用窗口模式。这种对多种应用窗口模式的支持能力，也称为操作系统的“多窗口能力”。
@@ -109,7 +108,7 @@ updateWindowInfo(): void {
 
 开发者可通过[on('windowStatusChange')](../harmonyos-references/arkts-apis-window-window.md#onwindowstatuschange11)开启窗口模式变化的监听，当窗口windowStatusType发生变化时进行通知。
 
-```screen
+```typescript
 public onStatusTypeChange: (statusType: window.WindowStatusType) => void = (statusType: window.WindowStatusType) => {
   this.mainWindowInfo.windowStatusType = statusType;
 }
@@ -135,7 +134,7 @@ updateWindowInfo(): void {
 
 开发者获取指定窗口对象Window后，在该对象上使用[getWindowProperties()](../harmonyos-references/arkts-apis-window-window.md#getwindowproperties9)获取窗口各个属性，在属性windowRect中获取窗口宽高信息。如果要在页面中获取窗口宽高信息，需要注意获取的正确时机。参考代码如下：
 
-```screen
+```typescript
 // First time get window size.
 let width: number = this.mainWindow.getWindowProperties().windowRect.width;
 let height: number = this.mainWindow.getWindowProperties().windowRect.height;
@@ -155,7 +154,7 @@ this.mainWindowInfo.windowSize = windowSize;
 
 获取窗口实例对象后，可以通过window.[on('windowSizeChange')](../harmonyos-references/arkts-apis-window-window.md#onwindowsizechange7)方法实现对窗口尺寸大小变化的监听。
 
-```screen
+```typescript
 public onWindowSizeChange: (windowSize: window.Size) => void = (windowSize: window.Size) => {
   this.mainWindowInfo.windowSize = windowSize;
   this.mainWindowInfo.widthBp = this.uiContext?.getWindowWidthBreakpoint() ?? WidthBreakpoint.WIDTH_XS;
@@ -177,12 +176,12 @@ updateWindowInfo(): void {
 
 **说明** 
 
-需要注意的是，在window侧如果窗口大小没发生变化，此监听不会被触发。如直接旋转180度的情况下，窗口大小并没有改变，此时不会通知回调。在这种情况下，应用可以通过监听[display.on('add' | 'remove' | 'change')](../harmonyos-references/js-apis-display.md#displayonadd--remove--change)事件，感知屏幕显示方向变化。
+需要注意的是，在window侧如果窗口大小没发生变化，此监听不会被触发。如直接旋转180度的情况下，窗口大小并没有改变，此时不会通知回调。在这种情况下，应用可以通过监听[display.on('add' | 'remove' | 'change')](../doccenter-references/api/js-apis-display.md#displayonadd--remove--change)事件，感知屏幕显示方向变化。
 
 在使用多窗口功能时，窗口的尺寸会发生变化，可能影响布局。以下是两种情况的具体描述：
 
-* **进入分屏模式****：**当手机设备进入分屏模式时，窗口高度缩小为原来的1/2或1/3，宽度保持不变。由于内容页面大小未作相应调整，垂直方向的内容可能被截断，且页面无法滚动查看完整内容。开发者可参考[窗口模式变化常见问题](bpta-multi-device-window-mode.md#section2763122110135)。
-* **进入竖向悬浮窗模式**：在这种模式中，窗口内容会根据窗口大小进行等比缩放。但是，窗口的高宽比变为3:4.575，这与全屏模式（通常为16:9或4:3）的比例不同。纵向比例相对于横向较小，这也可能导致内容截断现象。开发者可参考[窗口模式变化常见问题](bpta-multi-device-window-mode.md#section2763122110135)。
+* **进入分屏模式：** 当手机设备进入分屏模式时，窗口高度缩小为原来的1/2或1/3，宽度保持不变。由于内容页面大小未作相应调整，垂直方向的内容可能被截断，且页面无法滚动查看完整内容。开发者可参考[窗口模式变化常见问题](bpta-multi-device-window-mode.md#窗口模式变化常见问题)。
+* **进入竖向悬浮窗模式**：在这种模式中，窗口内容会根据窗口大小进行等比缩放。但是，窗口的高宽比变为3:4.575，这与全屏模式（通常为16:9或4:3）的比例不同。纵向比例相对于横向较小，这也可能导致内容截断现象。开发者可参考[窗口模式变化常见问题](bpta-multi-device-window-mode.md#窗口模式变化常见问题)。
 
 ### 定制窗口模式支持策略
 
@@ -208,7 +207,7 @@ updateWindowInfo(): void {
 
 屏幕管理的生命周期如下图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/eOzNN446TTCUZZBjJXI3bQ/zh-cn_image_0000002835386767.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=4666265B2E5B1CCBA686A17645A041CD9EC59E5CE1FB5E98E843F825AB8673A4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Uzf5o3R2R6ODki6ofRHBjw/zh-cn_image_0000002810491940.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4DB7885EEB8AFC8319F1E8A4E5F538C612F4D16AF1E6A2DBF1B6587485189BB)
 
 **说明** 
 
@@ -223,7 +222,7 @@ updateWindowInfo(): void {
 
 目前支持两种分屏样式：“上下分屏”和“左右分屏”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/v15LjggDQzmr8_tnUB3nsw/zh-cn_image_0000002807107042.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B7C796A0B7CFB9DFFCD85AD02C4B096144AD273CAD482ED27994C475C4531A1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/1eVu95yiTyuxsDpBMAbeFA/zh-cn_image_0000002810651932.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCAD53B53F7262F02663F7D31E9C33B1911C5ED09B08BB35D3F89405F38044AF)
 
 分屏比例指的是分屏下两应用间尺寸的比例，调整分屏比例会调整应用窗口的大小。
 
@@ -231,15 +230,15 @@ updateWindowInfo(): void {
 
 | 设备 | 默认分屏比例 | 分屏可调节档位 |
 | --- | --- | --- |
-| 直板机、平板、Pura X展开态、三折叠单屏态 | 1:1 | “上下分屏”（竖屏）: 1:1, 1:2, 2:1  “左右分屏”（横屏）: 1:1 |
-| 双折叠展开态、三折叠双屏态 | 1:1 | “上下分屏”和 “左右分屏”: 1:1 |
-| 三折叠三屏态 | 1:1 | 当三折叠横屏：  “上下分屏”：不支持  “左右分屏” : 1:1, 1:2, 2:1  当三折叠竖屏：  “上下分屏”：1:1, 1:2, 2:1  “左右分屏” : 不支持 |
+| 直板机、平板、Pura X展开态、三折叠单屏态 | 1:1 | “上下分屏”（竖屏）：1:1, 1:2, 2:1  “左右分屏”（横屏）：1:1 |
+| 双折叠展开态、三折叠双屏态 | 1:1 | “上下分屏”和 “左右分屏”：1:1 |
+| 三折叠三屏态 | 1:1 | 当三折叠横屏：  “上下分屏”：不支持  “左右分屏”：1:1, 1:2, 2:1  当三折叠竖屏：  “上下分屏”：1:1, 1:2, 2:1  “左右分屏”：不支持 |
 
 **说明** 
 
-* 手机上下分屏开发实践，开发者可参考链接：[小方形屏](bpta-multi-device-screen-layout.md#section1395830175918)。
+* 手机上下分屏开发实践，开发者可参考链接：[小方形屏](bpta-multi-device-screen-layout.md#小方形屏)。
 
-当手机设备进入分屏模式时，窗口高度缩小为原来的1/2或1/3，宽度保持不变。由于内容页面大小未作相应调整，垂直方向的内容可能被截断，且页面无法滚动查看完整内容，开发者可参考[窗口模式变化常见问题](bpta-multi-device-window-mode.md#section2763122110135)。
+当手机设备进入分屏模式时，窗口高度缩小为原来的1/2或1/3，宽度保持不变。由于内容页面大小未作相应调整，垂直方向的内容可能被截断，且页面无法滚动查看完整内容，开发者可参考[窗口模式变化常见问题](bpta-multi-device-window-mode.md#窗口模式变化常见问题)。
 
 ### 实现应用内分屏
 
@@ -251,12 +250,12 @@ updateWindowInfo(): void {
 
 1. 在应用中获取UIAbilityContext 对象，这是启动分屏所必需的上下文对象，用于后续调用startAbility接口。
 
-   ```screen
+   ```typescript
    let context = this.uiContext?.getHostContext() as common.UIAbilityContext;
    ```
 2. 调用startAbility接口启动UIAbility，形成分屏。调用startAbility接口时，设置StartOptions对象，需要指定窗口模式[windowMode](../harmonyos-references/js-apis-app-ability-abilityconstant.md#windowmode12)（需设置为WINDOW\_MODE\_SPLIT\_PRIMARY或者WINDOW\_MODE\_SPLIT\_SECONDARY），并可根据需要设置其他StartOptions属性或startAbility参数，如Want对象。
 
-   ```screen
+   ```typescript
    setSplitScreen(bundleName: string, abilityName: string, moduleName: string): void {
      // ...
      // Create StartOptions and set them to the main window mode.
@@ -270,7 +269,7 @@ updateWindowInfo(): void {
 3. 若继续执行上述步骤，可继续启动其他UIAbility窗口，呈现左右分屏或替换一侧的分屏窗口。
 4. 如果想结束应用内分屏，则执行terminateSelf()方法。
 
-   ```screen
+   ```typescript
    cancelSplitScreen(): void {
      let context = this.uiContext?.getHostContext() as common.UIAbilityContext;
      context.terminateSelf().catch((err: BusinessError) => {
@@ -288,9 +287,9 @@ updateWindowInfo(): void {
 
 自由多窗是一种多窗口显示模式，它允许用户在同一屏幕上同时运行多个应用窗口。自由窗口是默认居中启动并向右下方层叠排布，支持无极缩放的窗口。启动后，窗口的大小和位置可自由调整。同一个屏幕上可同时显示多个自由窗口，这些自由窗口按照打开或者获取焦点的顺序在Z轴排布。当自由窗口被点击或触摸时，将导致其Z轴高度提升，并获取焦点。自由窗口下默认显示标题栏，标题栏左侧显示应用图标，右侧显示三键：放大、缩小和关闭，长按或鼠标hover可显示切换至分屏菜单。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/RsWaPywmRk6lxSyhN5PmDA/zh-cn_image_0000002835546737.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBE3731285EB36188581C6DC993F31399063D5BCA1124410CBE4F9E3FF4010EB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/GYpUODSnS5ad438VhViOsw/zh-cn_image_0000002838651851.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B0F5146DB114BA86EB804A82C1A8FABB804B5BA8BF0D3F9136C436E00C603E9)
 
-* 在电脑设备上，应用启动时默认应为自由窗口模式，而非全屏模式。在适配电脑设备时，存在拖动自由窗口导致尺寸过小而引起页面布局异常的问题，开发者可参考[如何限制自由窗窗口尺寸](bpta-multi-device-window-mode.md#section6754152523715)，确保页面正常显示。
+* 在电脑设备上，应用启动时默认应为自由窗口模式，而非全屏模式。在适配电脑设备时，存在拖动自由窗口导致尺寸过小而引起页面布局异常的问题，开发者可参考[如何限制自由窗窗口尺寸](bpta-multi-device-window-mode.md#如何限制自由窗窗口尺寸)，确保页面正常显示。
 * 在平板设备上，用户需要下拉控制中心，点击自由多窗按钮，切换至自由多窗模式，窗口默认以自由窗口层叠显示。进入自由多窗模式后设备强制横屏，不支持切换竖屏。为优化窗口显示内容，DPI默认调整为最小档，并记忆调整前的DPI，用户可在设置-显示和亮度-字体大小和界面缩放中按需调整。退出自由多窗时恢复到记忆的DPI，如果用户在自由多窗模式下主动调整过DPI，则保持当前值不恢复记忆。
 
 ### 如何限制自由窗窗口尺寸
@@ -312,41 +311,41 @@ updateWindowInfo(): void {
 
 * 通过配置文件分别限制自由窗口的最大和最小尺寸。
 
-  ```screen
+  ```json5
   {
-    "module": {
-      // ...
-      "abilities": [
-        {
-          // ...
-          "minWindowWidth": 320,
-          "minWindowHeight": 240,
-          "maxWindowWidth": 1440,
-          "maxWindowHeight": 900,
-          "minWindowRatio": 0.5,
-          "maxWindowRatio": 2
-        }
-      ],
-      // ...
-    }
+   "module": {
+     // ...
+     "abilities": [
+       {
+         // ...
+         "minWindowWidth": 320,
+         "minWindowHeight": 240,
+         "maxWindowWidth": 1440,
+         "maxWindowHeight": 900,
+         "minWindowRatio": 0.5,
+         "maxWindowRatio": 2
+       }
+     ],
+     // ...
+   }
   }
   ```
 * 通过[setWindowLimits()](../harmonyos-references/arkts-apis-window-window.md#setwindowlimits11)接口设置当前应用窗口的尺寸限制。
 
-  ```screen
+  ```typescript
   setWindowLimits(maxWidth: number, maxHeight: number, minWidth: number, minHeight: number): void {
-    let windowLimits: window.WindowLimits = {
-      maxWidth: maxWidth,
-      maxHeight: maxHeight,
-      minWidth: minWidth,
-      minHeight: minHeight
-    }
-    this.mainWindow.setWindowLimits(windowLimits).then((data: window.WindowLimits) => {
-      hilog.info(0x0000, 'testLog', `Succeeded in changing the window limits. Cause: ${JSON.stringify(data)}`);
-    }).catch((err: BusinessError) => {
-      hilog.error(0x0000, 'testLog',
-        `Failed to change the window limits. Cause code: ${err.code}, message: ${err.message}`);
-    });
+   let windowLimits: window.WindowLimits = {
+     maxWidth: maxWidth,
+     maxHeight: maxHeight,
+     minWidth: minWidth,
+     minHeight: minHeight
+   }
+   this.mainWindow.setWindowLimits(windowLimits).then((data: window.WindowLimits) => {
+     hilog.info(0x0000, 'testLog', `Succeeded in changing the window limits. Cause: ${JSON.stringify(data)}`);
+   }).catch((err: BusinessError) => {
+     hilog.error(0x0000, 'testLog',
+       `Failed to change the window limits. Cause code: ${err.code}, message: ${err.message}`);
+   });
   }
   ```
 
@@ -362,7 +361,7 @@ updateWindowInfo(): void {
 
    应用窗口拖拽缩放是在电脑和平板设备上使用自由多窗模式时常见的操作，指鼠标点击或手指触控应用窗口边缘，使得应用窗口跟随鼠标或手指位置移动而变化大小的现象，如下图所示。
 
-   [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/b1/v3/2ZkWDcv0TTWC_QtROFHW_A/zh-cn_media_0000002806947128.mp4?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AA35709257FFB8B0AF380C4D6F5459AAAA9A7024E6E066A6283A5186F4FD3FC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/byZqU5QaSJmX273VMi_cmA/zh-cn_image_0000002838771875.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6E6DC183D0A1253EBE59B4E2ECAFA5CBC849A4145A0019F75C4EE1C0BF26F84)
 
    对于窗口拖拽缩放有两种限制方式：
 
@@ -374,7 +373,7 @@ updateWindowInfo(): void {
    主窗口和带标题栏的子窗口默认可以通过热区拖拽进行窗口大小缩放，不带标题栏的子窗口和悬浮窗不可以通过热区拖拽进行窗口大小缩放。
 2. 通过[resize()](../harmonyos-references/arkts-apis-window-window.md#resize9)方法修改窗口大小。
 
-   ```screen
+   ```typescript
    resize(width: number, height: number): void {
      this.mainWindow.resize(width, height, (err: BusinessError) => {
        const errCode: number = err.code;
@@ -396,7 +395,7 @@ updateWindowInfo(): void {
 
 应用窗口拖动是在电脑和平板设备上使用自由多窗时常见的操作，指鼠标点击或手指触控应用窗口在屏幕区域内拖动，应用窗口跟随鼠标或手指位置移动的现象，如下图所示。对于使用默认标题栏的窗口，系统提供了高性能的应用窗口拖动能力。而对于没有标题栏或需要自定义标题栏的窗口，需要开发者调用系统提供的拖动能力来实现。本章节将重点探讨这一类窗口拖动场景的高性能开发方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/fBHFRkobTIOTaMmwsSV63g/zh-cn_image_0000002806947140.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=615429489026FE0E14DEA9C3821AB2D9E48E776CC0C473A4A739F1710B5E8975 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/WHWkY8aSRA-9bzW9-rBvaw/zh-cn_image_0000002810491942.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=E967019CEBD0AE97D15F6F079CD1A997E5161EA12A64F3115D90B977658F9A57)
 
 **实现方案**
 
@@ -413,7 +412,7 @@ updateWindowInfo(): void {
 
 对于采用方舟UI框架（ArkUI）开发应用程序的开发者，如下代码展示窗口跟随标题栏组件拖动的实现。当该标题栏组件收到点击事件，开发者可通过getMainWindowSync()方法获取该标题栏组件对应的窗口对象，进而对该窗口对象调用startMoving()接口进入窗口拖动逻辑。
 
-```screen
+```typescript
 import { BusinessError } from '@kit.BasicServicesKit';
 import { window } from '@kit.ArkUI';
 
@@ -459,12 +458,13 @@ struct Index {
 1. 通过双击桌面应用图片或点击应用中心图标启动应用。
 2. 通过UIAbilityContext.[startAbility()](../harmonyos-references/js-apis-inner-application-uiabilitycontext.md#startability-1)接口启动，其中startOption参数设置启动时的窗口模式、所处屏幕id、窗口位置、窗口大小等信息。
 
-应用启动自由窗口时设置主窗口的位置和大小有多种方式，按照生效优先级由高到低排序为：全屏显示 > 使用[StartOptions](../harmonyos-references/js-apis-app-ability-startoptions.md#startoptions)参数指定启动窗口的大小和位置 > 使用[setWindowRectAutoSave()](../harmonyos-references/arkts-apis-window-windowstage.md#setwindowrectautosave14)方法开启窗口尺寸记忆 > 使用[metadata标签](../harmonyos-guides/window-config-m.md#metadata标签)配置最大化 > 使用metadata标签配置大小和位置。
+应用启动自由窗口时设置主窗口的位置和大小有多种方式，按照生效优先级由高到低排序为：全屏显示 > 使用[StartOptions](../doccenter-references/api/js-apis-app-ability-startoptions.md#startoptions)参数指定启动窗口的大小和位置 > 使用[setWindowRectAutoSave()](../harmonyos-references/arkts-apis-window-windowstage.md#setwindowrectautosave14)方法开启窗口尺寸记忆 > 使用[metadata标签](../harmonyos-guides/window-config-m.md#metadata标签)配置最大化 > 使用metadata标签配置大小和位置。
 
 * 全屏显示
+
   1. 在[module.json5配置文件](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/quick-start/module-configuration-file.md)中的[abilities标签](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/quick-start/module-configuration-file.md#abilities标签)下，取消supportWindowMode字段支持的floating，仅配置[fullscreen]或[fullscreen, split]。
 
-     ```screen
+     ```json5
      "abilities": [
        {
          "name": "EntryAbility",
@@ -519,7 +519,7 @@ struct Index {
      ```
   2. 将[startAbility()](../harmonyos-references/js-apis-inner-application-uiabilitycontext.md#startability-1)接口的入参StartOptions选项中的windowMode参数设置为WINDOW\_MODE\_FULLSCREEN。
 
-     ```screen
+     ```typescript
      let want: Want = {
        bundleName: 'com.example.pcproject',
        abilityName: 'SubEntryAbility'
@@ -546,7 +546,7 @@ struct Index {
      ```
   3. 将startAbility()接口的入参StartOptions选项中的supportWindowModes参数设置为[bundleManager.SupportWindowMode.FULL\_SCREEN]或[bundleManager.SupportWindowMode.FULL\_SCREEN, bundleManager.SupportWindowMode.SPLIT]。
 
-     ```screen
+     ```typescript
      let want: Want = {
        bundleName: 'com.example.pcproject',
        abilityName: 'SubEntryAbility'
@@ -578,7 +578,7 @@ struct Index {
 
   可通过StartOptions选项的windowLeft、windowTop、windowWidth、windowHeight设置窗口的位置和大小。
 
-  ```screen
+  ```typescript
   let want: Want = {
     bundleName: 'com.example.pcproject',
     abilityName: 'SubEntryAbility'
@@ -613,7 +613,7 @@ struct Index {
 
   在同一个UIAbility下，也可以通过setWindowRectAutoSave(enabled: boolean, isSaveBySpecifiedFlag: boolean) 接口，针对每个主窗口尺寸单独进行记忆，只有在UIAbility启动模式为specified模式，且isSaveBySpecifiedFlag设置为true时，才能针对每个主窗口尺寸进行单独记忆。
 
-  窗口记忆规则及示例代码可参考[setWindowRectAutoSave()](../harmonyos-references/arkts-apis-window-windowstage.md#setwindowrectautosave14) 和[setWindowRectAutoSave](../harmonyos-references/arkts-apis-window-windowstage.md#setwindowrectautosave17)(enabled: boolean, isSaveBySpecifiedFlag: boolean)。
+  窗口记忆规则及示例代码可参考[setWindowRectAutoSave()](../harmonyos-references/arkts-apis-window-windowstage.md#setwindowrectautosave14)和[setWindowRectAutoSave](../harmonyos-references/arkts-apis-window-windowstage.md#setwindowrectautosave17)(enabled: boolean, isSaveBySpecifiedFlag: boolean) 。
 * metadata标签配置大小和位置
 
   配置主窗启动时是否以最大化状态显示，可以在module.json5的[metadata标签](../harmonyos-guides/window-config-m.md#metadata标签)属性字段中添加name为ohos.ability.window.isMaximize，value取值为true的配置项。其中，value的取值为true或false，取值为true表示最大化启动，取值为false表示不以最大化状态启动，未配置时默认为false。该方案可以避免在onWindowStageCreate里调用maximize出现闪烁的现象。
@@ -636,31 +636,32 @@ struct Index {
   | 默认窗口模式 | 支持floating模式的窗口，默认以自由窗口方式打开。 |
 
   多自由窗口层叠规则：
+
   1. 找到除了置顶窗口外的最上层窗口(包括后台窗口)，作为基准，进行层叠显示(分别向右和向下偏移)；
   2. 如果偏移后的窗口位置有部分超出了工作区，则将超出方向的坐标位置修改为工作区的起点位置；
   3. 支持多实例的应用，打开第二个窗口时，参考上一个多实例窗口的位置进行层叠。
 
 ## 悬浮窗口模式适配
 
-针对应用进入悬浮窗出现的页面内容截断、挤压、堆叠等问题，开发者可以参考多设备界面开发中的[界面布局响应式变化](bpta-multi-device-responsive.md)和[界面元素自适应变化](bpta-multi-device-adaptive.md)内容，使应用可以自适应窗口的大小变化。
+针对应用进入悬浮窗出现的页面内容截断、挤压、堆叠等问题，开发者可以参考多设备界面开发中的[界面布局响应式变化](../doccenter-multi-device/bpta-multi-device-responsive.md)和[界面元素自适应变化](../doccenter-multi-device/bpta-multi-device-adaptive.md)内容，使应用可以自适应窗口的大小变化。
 
 常见悬浮布局适配问题分为以下三类
 
-* 布局适配问题：这类问题一般是由于进入分屏/悬浮窗时，由于窗口高度缩小，导致的布局混乱、被截断等问题。详情参见[界面被截断，无法上下滑动，应用分屏后内容显示不全，无法通过上下滑动展示未显示的内容](bpta-multi-device-window-mode.md#section1611382919595)。
-* [沉浸模式下顶部窗口控制条避让问题](bpta-multi-device-window-mode.md#section561523134011)：在沉浸模式下，应用分屏后视图和悬浮窗顶部重合的区域无法响应操作的问题。
-* 横屏悬浮窗适配问题：对于横向游戏和视频应用横向的悬浮窗适配问题。详情参见[视频或游戏类应用在横屏模式下开启悬浮窗，若应用未适配横屏悬浮窗，可能会导致内容显示不全，影响用户体验](bpta-multi-device-window-mode.md#section16977171113215)。
+* 布局适配问题：这类问题一般是由于进入分屏/悬浮窗时，由于窗口高度缩小，导致的布局混乱、被截断等问题。详情参见[界面被截断，无法上下滑动，应用分屏后内容显示不全，无法通过上下滑动展示未显示的内容](bpta-multi-device-window-mode.md#界面被截断无法上下滑动应用分屏后内容显示不全无法通过上下滑动展示未显示的内容)。
+* [沉浸模式下顶部窗口控制条避让问题](bpta-multi-device-window-mode.md#沉浸模式下顶部窗口控制条避让问题)：在沉浸模式下，应用分屏后视图和悬浮窗顶部重合的区域无法响应操作的问题。
+* 横屏悬浮窗适配问题：对于横向游戏和视频应用横向的悬浮窗适配问题。详情参见[视频或游戏类应用在横屏模式下开启悬浮窗，若应用未适配横屏悬浮窗，可能会导致内容显示不全，影响用户体验](bpta-multi-device-window-mode.md#视频或游戏类应用在横屏模式下开启悬浮窗若应用未适配横屏悬浮窗可能会导致内容显示不全影响用户体验)。
 
 ## 窗口模式变化常见问题
 
 ### 界面被截断，无法上下滑动，应用分屏后内容显示不全，无法通过上下滑动展示未显示的内容
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/LO512rXlT_GE1ZHJU25Y4Q/zh-cn_image_0000002807107036.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=BECDB8D154EF38063174F20FF0409599C47AA27A62FD1B1B68C9F679AFB7D709 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/0bPZTFdVS0Ob22pBTHApQA/zh-cn_image_0000002810651934.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=28CA42ABCF184CB427224F424FA5531F8527CDE4DE12E5AD9210894B8D139C64)
 
 **原因**
 
 应用只适配了全屏大小，当应用分屏/悬浮窗后，窗口会变小，导致页面显示不全，超出窗口的区域无法显示。
 
-```screen
+```typescript
 @Component
 export struct Question1Incorrect {
   build() {
@@ -689,7 +690,7 @@ export struct Question1Incorrect {
 
 **解决措施**
 
-使用一多的[延伸能力](bpta-multi-device-adaptive-layout.md#延伸能力)，增加Scroll组件，让列表或者文字区域可以按照指定方向滑动。示例代码如下：
+使用一多的[延伸能力](../doccenter-multi-device/bpta-multi-device-adaptive-layout.md#延伸能力)，增加Scroll组件，让列表或者文字区域可以按照指定方向滑动。示例代码如下：
 
 ```typescript
 @Component
@@ -722,17 +723,17 @@ export struct Question1Correct {
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/mD7JySCLQ_mXD5ohL1A2gQ/zh-cn_image_0000002835386773.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=D208491B2FD0A81680738EC2E016CB45508BF3B33946F1D172F2605CFAC32CC3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/UVkCNw8AQmiG2nzaA5Lz5w/zh-cn_image_0000002838651853.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=83F33C9BC036A875B3FAB5D49C6B48CAF877210D99321AA3D9A721050541B00E)
 
 ### XComponent视频画面在分屏页面显示不全，视频播放界面分屏后，视频被截断显示不全
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/X74d4ZhZQeyg9VHWCy0PAg/zh-cn_image_0000002807107026.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=3439998B83A5FEAE7E32D7113EC57083696404EEBE15D03AEF70F08A2215264A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/p58cf657T-aV0jne3UKZcw/zh-cn_image_0000002838771877.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=E54C1D15A858DBA278CDC40176F5872F3843DE9669F18607891B2DC37AE83BC5)
 
 **原因**
 
 在进入分屏页面，窗口的height变成了屏幕的1/2，应用没有对这种情况进适配，导致XComponent宽度没变为之前的1/2导致视频形变。
 
-```screen
+```typescript
 @Component
 export struct Question2Incorrect {
   @State aspect: number = 9 / 16; // default video height/width ratio value
@@ -761,7 +762,7 @@ export struct Question2Incorrect {
 
 使用[aspectRatio](../harmonyos-references/ts-universal-attributes-layout-constraints.md#aspectratio)属性指定XComponent组件的宽高比。设置aspectRatio属性后，组件宽高会受父组件内容区大小限制。
 
-```screen
+```typescript
 @Component
 export struct Question2Correct {
   @State aspect: number = 9 / 16; // default video width/height ratio value
@@ -785,17 +786,17 @@ export struct Question2Correct {
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Nu2uPwnBQwCysLvrxwq_QA/zh-cn_image_0000002835386769.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=934BB97E611B0368B529722DEF32800A61BB2752A45CCA099747213F1D83FB16 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/By3_NnLKTbyi6NLhtUF_dA/zh-cn_image_0000002810491944.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AEBFAD0B485573DB527ED81F73C301921CB6EEC79F974AA801C183EC0259FF7)
 
 ### Video组件在分屏状态下截断，Video组件在分屏状态下，视频播放界面被截断显示不全
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/8fWfTG5cQci2j3UGbiyfkw/zh-cn_image_0000002807107038.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=177022EDF9190753C72B43C0C208FD712994A517FA1D711E59EA182877004814 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/17KsAIM6RBuCrB7JQzbekA/zh-cn_image_0000002810651936.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=9241DD3CD4666E0DAC6C02528C23C982B96CD97F0C1B673350FD246A31A0162E)
 
 **原因**
 
 给Video组件宽高设置的均为100%，Video组件默认保持宽高比进行缩小或者放大，使得视频铺满屏幕。当应用分屏后，由于窗口宽度不变，高度变为原来的1/2，Video组件的高度会超出窗口高度，导致视频显示不全。
 
-```screen
+```typescript
 @Component
 export struct Question3Incorrect {
   build() {
@@ -819,7 +820,7 @@ export struct Question3Incorrect {
 
 给Video组件设置.objectFit(ImageFit.Contain)属性，使视频保持宽高进行缩小或者放大，使得视频完全显示在Video组件边界内。
 
-```screen
+```typescript
 @Component
 export struct Question3Correct {
   build() {
@@ -839,17 +840,17 @@ export struct Question3Correct {
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/AbG7hDtQRHuEj4jpxttziw/zh-cn_image_0000002806947132.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=E73B861000D28A0E54E063BDE466989BBE5456FA0D3D5F254FDF2783550592C3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/kLN6T6OLSmu98GiCVeSiMA/zh-cn_image_0000002838651855.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=856513A554AD5BBCE934B925D26F30150D96DEFA4A0954CF7D884939119AC98D)
 
 ### 子组件超出父组件的范围，子组件显示超出了父组件范围，无法通过上下滑动显示完全
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/SZkVoWLtQhOB4Dh1jGMjrQ/zh-cn_image_0000002806947134.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4253D6B904CABF0402D7CF4BF2207955E7ADD7DCFC4ED4A8A3E023DE185D116 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/x1e_emQ4SxuY96fNTbSZ1g/zh-cn_image_0000002838771879.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E74162738574539798003F0288C3FBAD8215DBA84602F90BA126F35FC696DD1)
 
 **原因**
 
 子组件设置为了固定值，当应用分屏的时候，屏幕高度变为原来的1/2，父组件高度会随之变小。如果此时子组件高度大于父组件，就会导致子组件无法完全显示。
 
-```screen
+```typescript
 @Component
 export struct Question4Incorrect {
 
@@ -882,7 +883,7 @@ export struct Question4Incorrect {
 
 子组件使用constraintSize约束子组件跟随父容器的大小。建议用子组件占用父组件的高度百分比，而不是绝对值。
 
-```screen
+```typescript
 @Builder
 customDialogComp() {
   Column() {
@@ -908,17 +909,17 @@ customDialogComp() {
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/gE382tQaQiKnAF5V5_myOA/zh-cn_image_0000002807107030.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=500D6A651664EE4D30B54CE4C766665CA0D070038E5D1D2BD3BD52DF4DBBFC75 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/RmCFPp0_QEu5q9Z1RBeMpQ/zh-cn_image_0000002810491946.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=B235BED27F239A1569AD26BF4C140476408F36E7AB658A1676979A3683C42F45)
 
 ### Image组件在分屏状态下显示异常，应用进入分屏后，随着窗口变小，Image组件显示不全，页面布局显示异常
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/wogvpcJ4R9ywJR5UHd7uTA/zh-cn_image_0000002806947108.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7D2BA4765C80C301575BBFB8AFFD9176DAF7473B3A54F3DD133783BBD857C40 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/-IsbOOMJR36dWCxLMHCBPg/zh-cn_image_0000002810651938.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=42F74E9CC2E7FAA2EE3E97500642D16BE8AED9162A9940D86C0F5DF0EC466D69)
 
 **原因**
 
 在进入分屏页面，窗口的height变成了屏幕的1/2，导致image组件的height变小，image图片形变。
 
-```screen
+```typescript
 @Component
 export struct Question5Incorrect {
   build() {
@@ -953,9 +954,9 @@ export struct Question5Incorrect {
 
 **解决措施**
 
-推荐开发者通过一多的[隐藏能力](bpta-multi-device-adaptive-layout.md#隐藏能力)来实现，按照其预设的显示优先级，随容器组件尺寸变化显示或隐藏，通过设置布局优先级（displayPriority属性）来控制显隐。
+推荐开发者通过一多的[隐藏能力](../doccenter-multi-device/bpta-multi-device-adaptive-layout.md#隐藏能力)来实现，按照其预设的显示优先级，随容器组件尺寸变化显示或隐藏，通过设置布局优先级（displayPriority属性）来控制显隐。
 
-```screen
+```typescript
 @Component
 export struct Question5Correct {
   build() {
@@ -996,17 +997,17 @@ export struct Question5Correct {
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/QNSVxENrQhCHgIKcfX9o1A/zh-cn_image_0000002807107054.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B638851C9353879EAB96B33385D89AF990B525AD063A9259AE8E4F7F0315085 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/QM0B2PscRR2kZlyQnRKuDA/zh-cn_image_0000002838651857.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE6CBB5809FD3AC7A81EA0907FBC83D1B979F3B3B9C73860A7D1C9A4CE674E12)
 
 ### 弹窗布局错乱，进入分屏后弹窗页面内容显示错乱，底部按钮挡住弹窗内容
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/HTWdVdboSOSlsgnDgfd5-A/zh-cn_image_0000002835386791.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=75DACEEA92F914A353E462DD399246A276A24013AD6409692534EC2A31026750 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/IfVvU934Rcip2WZTPxrWOA/zh-cn_image_0000002838771881.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=54CB409D20A43A77CB015C63C16730F782E3CF1C6416B77C82E6C9A00E8DB118)
 
 **原因**
 
 应用未考虑分屏窗口尺寸变小的情况，弹窗高度设置为固定值，且底部按钮使用position属性设置了固定位置，导致整体布局错乱。
 
-```screen
+```typescript
 @CustomDialog
 struct CustomDialogComp1 {
   controller: CustomDialogController = new CustomDialogController({ 'builder': '' });
@@ -1046,9 +1047,9 @@ struct CustomDialogComp1 {
 
 **解决措施**
 
-使用constraintSize属性给弹窗高度限定最大值，同时使用Scroll组件包裹弹窗内容区域（一多的[延伸能力](bpta-multi-device-adaptive-layout.md#延伸能力)），通过给内容区域的Column组件设置layoutWeight（一多的[占比能力](bpta-multi-device-adaptive-layout.md#占比能力)）属性，使其占据剩余空间，使操作按钮居于底部显示。当内容高度超过内容区域高度的时候可以滚动进行查看。
+使用constraintSize属性给弹窗高度限定最大值，同时使用Scroll组件包裹弹窗内容区域（一多的[延伸能力](../doccenter-multi-device/bpta-multi-device-adaptive-layout.md#延伸能力)），通过给内容区域的Column组件设置layoutWeight（一多的[占比能力](../doccenter-multi-device/bpta-multi-device-adaptive-layout.md#占比能力)）属性，使其占据剩余空间，使操作按钮居于底部显示。当内容高度超过内容区域高度的时候可以滚动进行查看。
 
-```screen
+```typescript
 @CustomDialog
 struct CustomDialogComp {
   controller: CustomDialogController = new CustomDialogController({ 'builder': '' });
@@ -1086,19 +1087,19 @@ struct CustomDialogComp {
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/h-_t1rmTTrCNVUrs8dPIpw/zh-cn_image_0000002806947120.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=38A692441D703EAF416FB4735554EF5BBB8F52706B71F8724916BE5C83606368 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/PTg6LCsYR7e1AouoI8uSZg/zh-cn_image_0000002810491948.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=A984980F13A9E6AC4459ABF9483243CDB52ED8DE2C76316D356E434C22210538)
 
 ### 沉浸模式下顶部窗口控制条避让问题
 
 沉浸式应用在悬浮窗场景下，顶部操作栏无法操作，应用分屏后，视图和悬浮窗顶部重合的区域无法响应操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/EjVG29-8QaCjq8X9eMUhYA/zh-cn_image_0000002806947114.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=C82ABFD6759B1B87F53079941FFF516B696A2894F431B5D81C4E5D2DCA89F2A4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/VEI1qbrkQoWIzDngZXlEZA/zh-cn_image_0000002810651940.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB18C2AE9FAC7AFDB0699FF2779197C9D5EDD316A950B3F2FD75A1637841B1F5)
 
 **原因**
 
 沉浸式应用顶部没有避让，导致悬浮窗顶部bar与应用的顶部区域重叠，重叠区域中的按钮无法响应点击事件。
 
-```screen
+```typescript
 @Component
 export struct Question7Incorrect {
   private windowClass: window.Window | undefined = undefined;
@@ -1155,7 +1156,7 @@ export struct Question7Incorrect {
 
 通过[getWindowAvoidArea()](../harmonyos-references/arkts-apis-window-window.md#getwindowavoidarea9)可获取屏幕顶部需要规避的矩阵区域topRect，获取到该值后应用可对应做布局避让。同时，可通过[on('avoidAreaChange')](../harmonyos-references/arkts-apis-window-window.md#onavoidareachange9)监听系统规避区域变化以进行布局的动态调整。具体可以参考[顶部窗口控制条避让适配智慧多窗](../harmonyos-guides/multi-window-controlbar-adapt.md)。
 
-```screen
+```typescript
 @Component
 export struct Question7Correct {
   private windowClass: window.Window | undefined = undefined;
@@ -1204,17 +1205,17 @@ export struct Question7Correct {
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/pitZG6xRQlq0PLNbWr8e1g/zh-cn_image_0000002807107034.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F712E90002C775CD8C601E1848637B70BAF6211F09D8282C2FA7A9944D53A41 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/S5Ud2ZazQOeZyVXbAZS1jA/zh-cn_image_0000002838651859.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E0EEB2CE8D2D2162FACEF7207F96B995295964C4DDA9A368A6F92935778C7F3)
 
 ### 视频或游戏类应用在横屏模式下开启悬浮窗，若应用未适配横屏悬浮窗，可能会导致内容显示不全，影响用户体验
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/In3s7hEORZuI9uwbpGFrAQ/zh-cn_image_0000002835386763.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB2C21E79763DEAA8E5793C03813E081A71D11EF568051D7273B2FD021BBE8E1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/ywPDVAXbSDOI2kOofh7j4Q/zh-cn_image_0000002838771883.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=96558E2ECC6A405501DDEBA1E85B06D71A755177082D3B0D8F18F8CDDAA387FA)
 
 **原因**
 
 悬浮窗默认是竖屏，需要应用主动适配横屏的属性值。
 
-```screen
+```typescript
 @Component
 export struct Question8Incorrect {
   build() {
@@ -1239,7 +1240,7 @@ export struct Question8Incorrect {
 
 开发者可以通过在module.json5配置文件中abilities标签下的preferMultiWindowOrientation属性增加"landscape\_auto"。
 
-```screen
+```json5
 {
   "module": {
     // ...
@@ -1258,7 +1259,7 @@ export struct Question8Incorrect {
 
 该场景下多窗布局动态可变为横向，需要配合API（[enableLandscapeMultiWindow()](../harmonyos-references/arkts-apis-window-window.md#enablelandscapemultiwindow12)/[disableLandscapeMultiWindow()](../harmonyos-references/arkts-apis-window-window.md#disablelandscapemultiwindow12)）使用。
 
-```screen
+```typescript
 @Component
 export struct Question8Correct {
   private windowClass: window.Window | undefined = undefined;
@@ -1290,4 +1291,4 @@ export struct Question8Correct {
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/xu0Q-OxWR7y_JDJwPYwSPA/zh-cn_image_0000002807107024.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=955E8F2AC28960B681CD54DA298F16E33D242572FDD6823B03D7157403F4BA02 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/txXTSCI9QiG1OFfrugFsXg/zh-cn_image_0000002810491950.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=48447EB9C2A6BDA1364D01F6D55313FBDFB2462818505B18D239D3E03C05C3FE)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-dialog-enc
 title: 弹窗组件封装
 breadcrumb: 最佳实践 > 行业场景解决方案 > 新闻阅读 > 弹窗组件封装
 category: best-practices
-scraped_at: 2026-12-16T17:15:20+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:d519d2eef6d740603a1bbdd9762145005e75151a1da96d1d85820d051587aa99
+scraped_at: 2026-12-19T07:35:29+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:22c7e454095f4e750cead839e0b64bcb189638f8a37f8bc95adf2cbf248a8d58
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ content_hash: sha256:d519d2eef6d740603a1bbdd9762145005e75151a1da96d1d85820d05158
 
 以使用方点击按钮后展示自定义弹窗场景为例，若需实现下图效果，基于promptAction封装弹窗工具类和使用步骤如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/rj6gkI-QRmWAKflkPIo_Tg/zh-cn_image_0000002835547231.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=90021CCAF66FB6F0A6A71314CE7043B3B90418C4F01E4EEFA4606C104D723F2A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/ZeqF4I3AR9W9B9gKfGmH-g/zh-cn_image_0000002811006772.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=18323A6977909B53030BD0709E2680837FC8A8CC008CCAEF55C919600A5A2B67)
 
 1. 使用方通过全局@Builder封装弹窗结构。
 
@@ -60,9 +60,10 @@ content_hash: sha256:d519d2eef6d740603a1bbdd9762145005e75151a1da96d1d85820d05158
    }
    ```
 2. 提供方通过promptAction对象封装弹窗工具类的步骤如下：
+
    1. 在EntryAbility的onWindowStageCreate()方法中，通过AppStorage.setOrCreate()设置全局UIContext对象。
 
-      ```screen
+      ```typescript
       onWindowStageCreate(windowStage: window.WindowStage): void {
         // ...
         windowStage.loadContent('pages/Index', (err) => {

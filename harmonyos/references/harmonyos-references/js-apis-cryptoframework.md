@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.security.cryptoFramework (加解密算法库框架)"
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > ArkTS API > @ohos.security.cryptoFramework (加解密算法库框架)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:43+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:f4c956c23d853bbb781c9d3a7bb2c3b6db19ca671d2b5853f09c7745a1362a83
+scraped_at: 2026-12-19T07:32:09+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:3a94b5a65b73386fb2971ea47383cc9a08b117d936d1a356948ffd9b03dc460c
 ---
 
 提供统一的密码算法库加解密接口，以屏蔽底层硬件和算法库。
@@ -4268,7 +4268,7 @@ static genDHCommonParamsSpec(pLen: number, skLen?: number): DHCommonParamsSpec
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 try {
-  let DHCommonParamsSpec = cryptoFramework.DHKeyUtil.genDHCommonParamsSpec(2048);
+  let dhCommonParamsSpec = cryptoFramework.DHKeyUtil.genDHCommonParamsSpec(2048);
   console.info('genDHCommonParamsSpec result: success.');
 } catch (err) {
   let e: BusinessError = err as BusinessError;
@@ -5719,114 +5719,6 @@ sign(data: DataBlob | null, callback: AsyncCallback<DataBlob>): void
 | 17620003 | Parameter check failed.  适用版本：26.0.0+ |
 | 17630001 | Crypto operation error. |
 
-### sign
-
-sign(data: DataBlob): Promise<DataBlob>
-
-对数据进行签名，返回签名结果。使用Promise异步回调。Sign类不支持重复调用sign。
-
-**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
-
-**系统能力：**
-
-* API版本12+：SystemCapability.Security.CryptoFramework.Signature
-* API版本9-11：SystemCapability.Security.CryptoFramework
-
-**参数：**
-
-| 参数名 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| data | [DataBlob](js-apis-cryptoframework.md#datablob) | 是 | 待签名的数据。 |
-
-**返回值：**
-
-| 类型 | 说明 |
-| --- | --- |
-| Promise<[DataBlob](js-apis-cryptoframework.md#datablob)> | Promise对象，返回签名结果。 |
-
-**错误码：**
-
-以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[cryptoFramework错误码](errorcode-crypto-framework.md)。
-
-| 错误码ID | 错误信息 |
-| --- | --- |
-| 401 | [Sync/Async] Invalid parameters. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
-| 17620001 | Memory operation failed. |
-| 17620002 | Failed to obtain the native object or convert parameters. |
-| 17620003 | Parameter check failed.  适用版本：26.0.0+ |
-| 17630001 | Crypto operation error. |
-
-### sign10+
-
-sign(data: DataBlob | null): Promise<DataBlob>
-
-对数据进行签名。使用Promise异步回调。
-
-**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
-
-**系统能力：**
-
-* API版本12+：SystemCapability.Security.CryptoFramework.Signature
-* API版本10-11：SystemCapability.Security.CryptoFramework
-
-**参数：**
-
-| 参数名 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| data | [DataBlob](js-apis-cryptoframework.md#datablob) | null10+ | 是 | 传入的消息。 |
-
-**返回值：**
-
-| 类型 | 说明 |
-| --- | --- |
-| Promise<[DataBlob](js-apis-cryptoframework.md#datablob)> | Promise对象，返回签名结果。 |
-
-**错误码：**
-
-以下错误码的详细介绍请参见[cryptoFramework错误码](errorcode-crypto-framework.md)。
-
-| 错误码ID | 错误信息 |
-| --- | --- |
-| 401 | [Sync/Async] Invalid parameters. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
-| 17620001 | Memory operation failed. |
-| 17620002 | Failed to obtain the native object or convert parameters. |
-| 17630001 | Crypto operation error. |
-| 17620003 | Parameter check failed.  适用版本：26.0.0+ |
-
-### signSync12+
-
-signSync(data: DataBlob | null): DataBlob
-
-对数据进行签名，通过同步方式返回签名结果。
-
-**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
-
-**系统能力：** SystemCapability.Security.CryptoFramework.Signature
-
-**参数：**
-
-| 参数名 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| data | [DataBlob](js-apis-cryptoframework.md#datablob) | null | 是 | 传入的消息。 |
-
-**返回值：**
-
-| 类型 | 说明 |
-| --- | --- |
-| [DataBlob](js-apis-cryptoframework.md#datablob) | 返回签名结果。 |
-
-**错误码：**
-
-以下错误码的详细介绍请参见[cryptoFramework错误码](errorcode-crypto-framework.md)。
-
-| 错误码ID | 错误信息 |
-| --- | --- |
-| 401 | [Sync] Invalid parameters. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
-| 17620001 | Memory operation failed. |
-| 17620002 | Failed to obtain the native object or convert parameters. |
-| 17630001 | Crypto operation error. |
-| 17620003 | Parameter check failed.  适用版本：26.0.0+ |
-
 **示例：**
 
 此外，更多签名验签的完整示例可参考[签名验签开发指导](../harmonyos-guides/crypto-rsa-sign-sig-verify.md)。
@@ -5907,6 +5799,80 @@ function signByCallback() {
 }
 ```
 
+### sign
+
+sign(data: DataBlob): Promise<DataBlob>
+
+对数据进行签名，返回签名结果。使用Promise异步回调。Sign类不支持重复调用sign。
+
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
+
+**系统能力：**
+
+* API版本12+：SystemCapability.Security.CryptoFramework.Signature
+* API版本9-11：SystemCapability.Security.CryptoFramework
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [DataBlob](js-apis-cryptoframework.md#datablob) | 是 | 待签名的数据。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise<[DataBlob](js-apis-cryptoframework.md#datablob)> | Promise对象，返回签名结果。 |
+
+**错误码：**
+
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[cryptoFramework错误码](errorcode-crypto-framework.md)。
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| 401 | [Sync/Async] Invalid parameters. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
+| 17620001 | Memory operation failed. |
+| 17620002 | Failed to obtain the native object or convert parameters. |
+| 17620003 | Parameter check failed.  适用版本：26.0.0+ |
+| 17630001 | Crypto operation error. |
+
+### sign10+
+
+sign(data: DataBlob | null): Promise<DataBlob>
+
+对数据进行签名。使用Promise异步回调。
+
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
+
+**系统能力：**
+
+* API版本12+：SystemCapability.Security.CryptoFramework.Signature
+* API版本10-11：SystemCapability.Security.CryptoFramework
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [DataBlob](js-apis-cryptoframework.md#datablob) | null10+ | 是 | 传入的消息。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise<[DataBlob](js-apis-cryptoframework.md#datablob)> | Promise对象，返回签名结果。 |
+
+**错误码：**
+
+以下错误码的详细介绍请参见[cryptoFramework错误码](errorcode-crypto-framework.md)。
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| 401 | [Sync/Async] Invalid parameters. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
+| 17620001 | Memory operation failed. |
+| 17620002 | Failed to obtain the native object or convert parameters. |
+| 17630001 | Crypto operation error. |
+| 17620003 | Parameter check failed.  适用版本：26.0.0+ |
+
 **示例：**
 
 此外，更多签名验签的完整示例可参考[签名验签开发指导](../harmonyos-guides/crypto-rsa-sign-sig-verify.md)。
@@ -5978,6 +5944,40 @@ async function signByPromise() {
   }
 }
 ```
+
+### signSync12+
+
+signSync(data: DataBlob | null): DataBlob
+
+对数据进行签名，通过同步方式返回签名结果。
+
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
+
+**系统能力：** SystemCapability.Security.CryptoFramework.Signature
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [DataBlob](js-apis-cryptoframework.md#datablob) | null | 是 | 传入的消息。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| [DataBlob](js-apis-cryptoframework.md#datablob) | 返回签名结果。 |
+
+**错误码：**
+
+以下错误码的详细介绍请参见[cryptoFramework错误码](errorcode-crypto-framework.md)。
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| 401 | [Sync] Invalid parameters. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
+| 17620001 | Memory operation failed. |
+| 17620002 | Failed to obtain the native object or convert parameters. |
+| 17630001 | Crypto operation error. |
+| 17620003 | Parameter check failed.  适用版本：26.0.0+ |
 
 **示例：**
 
@@ -6626,117 +6626,6 @@ verify(data: DataBlob | null, signatureData: DataBlob, callback: AsyncCallback<b
 | 17620003 | Parameter check failed.  适用版本：26.0.0+ |
 | 17630001 | Crypto operation error. |
 
-### verify
-
-verify(data: DataBlob, signatureData: DataBlob): Promise<boolean>
-
-对数据进行验签，返回验签结果。使用Promise异步回调。
-
-**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
-
-**系统能力：**
-
-* API版本12+：SystemCapability.Security.CryptoFramework.Signature
-* API版本9-11：SystemCapability.Security.CryptoFramework
-
-**参数：**
-
-| 参数名 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| data | [DataBlob](js-apis-cryptoframework.md#datablob) | 是 | 待验签的数据。 |
-| signatureData | [DataBlob](js-apis-cryptoframework.md#datablob) | 是 | 签名数据。 |
-
-**返回值：**
-
-| 类型 | 说明 |
-| --- | --- |
-| Promise<boolean> | Promise对象，返回验签结果。true表示验签成功，false表示验签失败。 |
-
-**错误码：**
-
-以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[cryptoFramework错误码](errorcode-crypto-framework.md)。
-
-| 错误码ID | 错误信息 |
-| --- | --- |
-| 401 | [Sync/Async] Invalid parameters. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
-| 17620001 | Memory operation failed. |
-| 17620002 | Failed to obtain the native object or convert parameters. |
-| 17620003 | Parameter check failed.  适用版本：26.0.0+ |
-| 17630001 | Crypto operation error. |
-
-### verify10+
-
-verify(data: DataBlob | null, signatureData: DataBlob): Promise<boolean>
-
-对数据进行验签。使用Promise异步回调。
-
-**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
-
-**系统能力：**
-
-* API版本12+：SystemCapability.Security.CryptoFramework.Signature
-* API版本10-11：SystemCapability.Security.CryptoFramework
-
-**参数：**
-
-| 参数名 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| data | [DataBlob](js-apis-cryptoframework.md#datablob) | null10+ | 是 | 传入的消息。API 10之前只支持DataBlob， API 10之后增加支持null。 |
-| signatureData | [DataBlob](js-apis-cryptoframework.md#datablob) | 是 | 签名数据。 |
-
-**返回值：**
-
-| 类型 | 说明 |
-| --- | --- |
-| Promise<boolean> | Promise对象，表示验签结果。返回true表示验签成功，返回false表示验签失败。 |
-
-**错误码：**
-
-以下错误码的详细介绍请参见[cryptoFramework错误码](errorcode-crypto-framework.md)。
-
-| 错误码ID | 错误信息 |
-| --- | --- |
-| 401 | [Sync/Async] Invalid parameters. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
-| 17620001 | Memory operation failed. |
-| 17620002 | Failed to obtain the native object or convert parameters. |
-| 17630001 | Crypto operation error. |
-| 17620003 | Parameter check failed.  适用版本：26.0.0+ |
-
-### verifySync12+
-
-verifySync(data: DataBlob | null, signatureData: DataBlob): boolean
-
-对数据进行验签，通过同步方式返回验签结果。
-
-**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
-
-**系统能力：** SystemCapability.Security.CryptoFramework.Signature
-
-**参数：**
-
-| 参数名 | 类型 | 必填 | 说明 |
-| --- | --- | --- | --- |
-| data | [DataBlob](js-apis-cryptoframework.md#datablob) | null | 是 | 传入的消息。 |
-| signatureData | [DataBlob](js-apis-cryptoframework.md#datablob) | 是 | 签名数据。 |
-
-**返回值：**
-
-| 类型 | 说明 |
-| --- | --- |
-| boolean | 同步返回值，表示验签是否通过。true为通过，false为不通过。 |
-
-**错误码：**
-
-以下错误码的详细介绍请参见[cryptoFramework错误码](errorcode-crypto-framework.md)。
-
-| 错误码ID | 错误信息 |
-| --- | --- |
-| 401 | [Sync] Invalid parameters. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
-| 17620001 | Memory operation failed. |
-| 17620002 | Failed to obtain the native object or convert parameters. |
-| 17630001 | Crypto operation error. |
-| 17620003 | Parameter check failed.  适用版本：26.0.0+ |
-
 **示例：**
 
 此外，更多签名验签的完整示例可参考[签名验签开发指导](../harmonyos-guides/crypto-rsa-sign-sig-verify.md)。
@@ -6827,6 +6716,82 @@ function verifyByCallback() {
 }
 ```
 
+### verify
+
+verify(data: DataBlob, signatureData: DataBlob): Promise<boolean>
+
+对数据进行验签，返回验签结果。使用Promise异步回调。
+
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
+
+**系统能力：**
+
+* API版本12+：SystemCapability.Security.CryptoFramework.Signature
+* API版本9-11：SystemCapability.Security.CryptoFramework
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [DataBlob](js-apis-cryptoframework.md#datablob) | 是 | 待验签的数据。 |
+| signatureData | [DataBlob](js-apis-cryptoframework.md#datablob) | 是 | 签名数据。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise<boolean> | Promise对象，返回验签结果。true表示验签成功，false表示验签失败。 |
+
+**错误码：**
+
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[cryptoFramework错误码](errorcode-crypto-framework.md)。
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| 401 | [Sync/Async] Invalid parameters. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
+| 17620001 | Memory operation failed. |
+| 17620002 | Failed to obtain the native object or convert parameters. |
+| 17620003 | Parameter check failed.  适用版本：26.0.0+ |
+| 17630001 | Crypto operation error. |
+
+### verify10+
+
+verify(data: DataBlob | null, signatureData: DataBlob): Promise<boolean>
+
+对数据进行验签。使用Promise异步回调。
+
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
+
+**系统能力：**
+
+* API版本12+：SystemCapability.Security.CryptoFramework.Signature
+* API版本10-11：SystemCapability.Security.CryptoFramework
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [DataBlob](js-apis-cryptoframework.md#datablob) | null10+ | 是 | 传入的消息。API 10之前只支持DataBlob， API 10之后增加支持null。 |
+| signatureData | [DataBlob](js-apis-cryptoframework.md#datablob) | 是 | 签名数据。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise<boolean> | Promise对象，表示验签结果。返回true表示验签成功，返回false表示验签失败。 |
+
+**错误码：**
+
+以下错误码的详细介绍请参见[cryptoFramework错误码](errorcode-crypto-framework.md)。
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| 401 | [Sync/Async] Invalid parameters. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
+| 17620001 | Memory operation failed. |
+| 17620002 | Failed to obtain the native object or convert parameters. |
+| 17630001 | Crypto operation error. |
+| 17620003 | Parameter check failed.  适用版本：26.0.0+ |
+
 **示例：**
 
 更多示例请参见[签名验签开发指导](../harmonyos-guides/crypto-rsa-sign-sig-verify.md)。
@@ -6908,6 +6873,41 @@ async function verifyByPromise() {
   }
 }
 ```
+
+### verifySync12+
+
+verifySync(data: DataBlob | null, signatureData: DataBlob): boolean
+
+对数据进行验签，通过同步方式返回验签结果。
+
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
+
+**系统能力：** SystemCapability.Security.CryptoFramework.Signature
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| data | [DataBlob](js-apis-cryptoframework.md#datablob) | null | 是 | 传入的消息。 |
+| signatureData | [DataBlob](js-apis-cryptoframework.md#datablob) | 是 | 签名数据。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| boolean | 同步返回值，表示验签是否通过。true为通过，false为不通过。 |
+
+**错误码：**
+
+以下错误码的详细介绍请参见[cryptoFramework错误码](errorcode-crypto-framework.md)。
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| 401 | [Sync] Invalid parameters. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter types;  3. Parameter verification failed. |
+| 17620001 | Memory operation failed. |
+| 17620002 | Failed to obtain the native object or convert parameters. |
+| 17630001 | Crypto operation error. |
+| 17620003 | Parameter check failed.  适用版本：26.0.0+ |
 
 **示例：**
 

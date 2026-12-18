@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-best-pract
 title: 长列表加载丢帧优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 界面渲染性能优化 > 长列表加载丢帧优化
 category: best-practices
-scraped_at: 2026-12-16T17:15:23+08:00
+scraped_at: 2026-12-19T07:35:34+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:0c740220f8f31763abf2599351956155c591d1e922d9621b16cdf25e08de1458
+content_hash: sha256:bbe46127980fbfe00418b936ef1dea31b0e44d3c9aaece3fa7b925c9452b3f2a
 ---
 
 ## 概述
@@ -32,11 +32,11 @@ content_hash: sha256:0c740220f8f31763abf2599351956155c591d1e922d9621b16cdf25e08d
 
 **图1** 10000条数据量下ForEach和LazyForEach最佳实践启动对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/E8WL92mDSJ2eg7IFDPzNow/zh-cn_image_0000002807502482.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=7228F44AAD2928A61712384864AE5F0918803C3DD313E1E84483B5A65D8E90B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/133gGx6vQCiiTzk8DHVpaQ/zh-cn_image_0000002838551353.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=74289D407F1663C985D832AAEA44D90399622A0F9A6CE9C607CEEB238A0A2CC2)
 
 **图2** 10000条数据量下ForEach和LazyForEach最佳实践滑动对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/6A0GdSK-T5u5brbql6n_Yg/zh-cn_image_0000002807782474.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=B561BF7DF3F4CD8558F481AD6C67DD538D6CEE80D0398E2251FE93F14D51D30E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/-ZjFTp6JQjKFlABuAyHHoA/zh-cn_image_0000002838671381.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AD37383343F23935C4F47D530D5B2AD15526FD3E3ECF1FE92E3501346E7D513)
 
 ## 懒加载
 
@@ -94,7 +94,7 @@ ForEach循环渲染的过程：
 
 **图3** ForEach渲染过程示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/RDEU9e5qTWqjRgBRQJC31w/zh-cn_image_0000002835662475.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=2894A37B47ADC487B6067B694719430BF43FAAFAC9EEA0F3D7133DDF9018225D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/0Y5EriKvTf2liXqlDr8g6A/zh-cn_image_0000002810391448.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=85F3101FDCB501CE3B5254B98B6B556112ACC3FC1ECD179489154E80B3CADEFA)
 
 当列表数据量不大，一次性全量加载不会成为性能瓶颈时，可以直接使用ForEach。然而，当数据量较大且组件结构复杂时，ForEach会出现性能瓶颈。这是因为需要一次性加载所有列表数据，创建所有组件节点并完成组件树的构建，这在数据量大时会非常耗时，导致页面启动时间过长。此外，屏幕可视区外的组件虽然不会显示，但仍然会占用内存。在系统负载较高时，更容易出现性能问题，极端情况下可能导致应用异常退出。
 
@@ -112,7 +112,7 @@ LazyForEach懒加载的原理及渲染过程如下：
 
 **图4** LazyForEach渲染过程示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/eKfJJRDFTAyXCtw02zXI6g/zh-cn_image_0000002835942477.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=76FAAC3FF778C4235B483C6F2ABA3DFDB9EDC1FE6D57C7A9FBE0DD98B1FA223F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/klzDtbBCSgyAAWguboo3lQ/zh-cn_image_0000002810551440.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D4132B98F08DA9D7569BD3DB5E8B636D1F6BE4EF03ECBD946131B849561664A)
 
 LazyForEach实现了按需加载，适用于列表数据量大、列表组件复杂的场景。它减少了页面首次启动时一次性加载数据的时间消耗，降低了内存峰值。然而，在长列表滑动过程中，由于需要根据用户的滑动行为不断加载新内容，会增加滑动时的计算量，从而影响性能。通过在滑动停止或达到某个阈值时才进行加载，可以减少不必要的计算和请求，提高性能，提升用户体验。在实现按需加载时，需要综合考虑性能和用户体验的平衡，合理优化加载逻辑和渲染方式，以提升整体性能表现。
 
@@ -249,7 +249,7 @@ LazyForEach的数据源需要实现IDataSource接口，具体实现可参考“H
 
 **图5** ForEach和LazyForEach在不同数据量下的指标对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/XvM32oPqT0uuEvujEnTfFA/zh-cn_image_0000002807502484.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDE677DE2C013AE1F959A39C5537A75D73BAD5F1C7E7AAD8CD496F72082B49CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Lzy8A9EMTbyAooGJ3Y1uhQ/zh-cn_image_0000002810391424.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6E3AB88AB07889998E912354FC0D1D95E811E28637676BC26B5D168FB7A096E)
 
 从测试数据可以看出：
 
@@ -279,7 +279,7 @@ LazyForEach的数据源需要实现IDataSource接口，具体实现可参考“H
 
 **图6** 缓存作用区域与渲染过程示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/5sV6Yw-zQ-a3fdhWr2_Bpg/zh-cn_image_0000002807782476.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA10528DE8D506B436C2A55062CBB84B58A1C0F7E235ACD8845B946BCE70EBD0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Pjq0ftceSk2Ie_LLkGFe6A/zh-cn_image_0000002838671389.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDFB86FB585F382D4F09021F1B3207757192A58813F29C4DA851D3C9F1D55C14)
 
 ### 使用场景和规则
 
@@ -343,7 +343,7 @@ export struct LazyForEachListPage {
 
 **图7** 10000条数据量下不同cachedCount对列表滑动帧率的影响
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/iHkw4TqZRTyqTanKDMsLRg/zh-cn_image_0000002835662477.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CC09AF9F302923311ABC2C560E721007FC58FD20475E8E689E879AD53B6DC07)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/CixIM4yaSHSHym6n5gJFFA/zh-cn_image_0000002810551458.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB0E16B6FEF6FDF43FBCC3DED3214A55FFFF9AB501125368311DC9BB711FAACF)
 
 在缓存设置中，建议将cachedCount设置为n/2（n为一屏显示的列表数）。实际开发中，应根据具体场景合理调整缓存数量。例如，如果列表项需要显示网络数据，而网络数据加载较慢，为了提升列表信息的浏览效率和浏览体验，可以将cachedCount设置为大于n/2。如果列表中需要加载大图或视频等占用较大内存的数据，为了减少内存占用，可以将cachedCount设置为小于n/2。因此，实际场景中需要不断尝试和验证，以找到合适的缓存数量，平衡用户体验和内存占用。
 
@@ -367,7 +367,7 @@ LazyForEach懒加载可以通过使用Prefetcher来预取和预渲染数据。�
 
 **图8** 动态预加载渲染过程示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/ARHPMgsTRFKEGATaaZkr7A/zh-cn_image_0000002835942479.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=27ACBB89948E266F929D6D1A5B32AE885BA7BB8C7F00B00F0CA2916DE27DC80A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/0jiRyUVoTwiceL-FydJgTA/zh-cn_image_0000002838551359.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=718F53BBDA9AD9F096B16891514942EC0013873B92B8F842EA6E4001644909EB)
 
 ### 使用场景
 
@@ -535,19 +535,19 @@ export struct LazyForEachListPage {
 
 **图9** CPU占比trace图 （cachedCount=5）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/RFGZaF-YT526_nOmPd80qg/zh-cn_image_0000002835942481.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5A044B3DD9D8A8CEBB3057453F87E1795EE50EEF3F51994E395DDFF561C0123)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/0SUW8LLPToS8e-4qYJBz7Q/zh-cn_image_0000002810391426.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=18E03073F9EED05995412D6D422710254586FA7F65E05692CF71CA8042653E4E)
 
 当cachedCount设置为5时，CPU占比为3.96%。
 
 **图10** CPU占比trace图（cachedCount=40）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/h4-I5TQlSQqmFu2OtfzqTg/zh-cn_image_0000002807502488.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=12566C04CD94566F9AF69768879D84018047AEF6CEC5645233F13DA369DEE164)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/X-rskHTrQAC8HtpTfUZvDQ/zh-cn_image_0000002838551371.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4AAD9DEB4CE508D3BFBF2335017D293518ED5B6EA986B03EAD786774773001F)
 
 当cachedCount设置为40时，CPU占比为5.04%。
 
 **图11** CPU占比trace图（动态预加载）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/yNqGz0MqSfGNppzKyQK8sA/zh-cn_image_0000002807782480.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F202CA120A93B24192666084D35A62BE64C142DC8BBF3B6F136E43B19EDA69A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/lnXB0tXQTrO6ZrnvNANllA/zh-cn_image_0000002810551436.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=71C7731914FF6465E8B38DD3FA376280C0BA4395F5D62E1840E05630DBB4AEFE)
 
 动态预加载CPU占比为4.12%。
 
@@ -563,19 +563,19 @@ export struct LazyForEachListPage {
 
 **图12** 首屏加载时长trace图（cachedCount=5）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/VXeXhlllTreHE4cl5WwBxQ/zh-cn_image_0000002835662481.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=B464B6559987CFB690A11435B8B208D4344CAE994E0E482D24DA234CE03855E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/5G-n0-TRRhKUQnJUZcU4-g/zh-cn_image_0000002810391434.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C84EDE6A7C393928509DB2931CB43CD9265D655379B3ADB6C6297868E774A4E)
 
 当cachedCount设置为5时，首屏加载时长为530.4ms。
 
 **图13** 首屏加载时长trace图（cachedCount=40）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/P2c7vDBhS52PVKT67nh3hA/zh-cn_image_0000002835942483.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D7FF08B627995262968BBF29098047B286983154F956DC31CB5438E0534CBBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ZvEvtGurSuuuiiHdQusWUA/zh-cn_image_0000002838671365.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1165CE7C8EF6F069886B57FA34E83EF44BF3FA16E21B9F80E55DCD125AB6405)
 
 当cachedCount设置为40时，首屏加载时长为1.8s。
 
 **图14** 首屏加载时长trace图（动态预加载）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/z0vUTrWfRnWY_41bJ6RzjQ/zh-cn_image_0000002807502490.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FDD0EAB7E5D96C7612B3C02484C3237C23E68D95AAB4AC4F0FC035359224E58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/U_fXvGwPS7ayNGc8cwnu5g/zh-cn_image_0000002810391436.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FFA87B51B8049D40830052681A3115D7F092654B0A0D8807B1ABAE2BD3C33CB)
 
 动态预加载使首屏加载时长为545.5ms。
 
@@ -613,7 +613,7 @@ HarmonyOS应用框架支持组件复用。当复用组件从组件树中移除�
 
 **图15** 组件复用原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/gWIYxtoHTr2wKjoGb7NWDA/zh-cn_image_0000002807782482.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B2D3E44941748DE573E6B428FA49CC5361830ECF64EAE3BA33C5FE97C0E1B93)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/87EVm4efR3KXPihEs0UOng/zh-cn_image_0000002838671367.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ADF5886B5591BFABCEB7056D8C40298AB2BEC9E7CC43CC045D484F899DEA135)
 
 组件复用生效的条件如下：
 
@@ -737,17 +737,17 @@ export struct LazyForEachListPage {
 
 **图16** 未进行组件复用（均匀丢帧）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/qXahb_tzT42SUSNZHT5VXw/zh-cn_image_0000002835662483.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DF72ACBB53BA7B235B8A5A10370D478854434416DBDDBF19EAC28B0AC37AA82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ErmZ1NSXTnqXrTQNBVqhJA/zh-cn_image_0000002838671377.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=211414CE14119FB91D0A996E242DACCDDC182EB1BF1EAAEFA3C1D8E7596CFCED)
 
 从图中可以看见，泳道中红色和绿色间隔出现，其中红色区域表示丢帧，绿色表示正常，对红色丢帧区域进行耗时分析：
 
 **图17** 丢帧耗时分析
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/IK9P7zv2S26wdkXhzzqARA/zh-cn_image_0000002835942485.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=30D47E77F01919D123E00D641DC041337CAF5D757FBC2C764DF3AF432BBCB72C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Y7KPjhpER2Ob45N8A0xl7A/zh-cn_image_0000002810551432.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD07549DF00E609886E486FF91DB91F8A37EFD63FFE2B9F2C670A8921A8515B3)
 
 **图18** 对丢帧部分的放大分析（整体耗时13.430ms）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/H57ezKkJTpSRDqGkTukRRw/zh-cn_image_0000002807502492.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B81DE1EFA53D4500FCEA178B0FDA1847EC1132492DF7D7D9D5675849B141FB5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/yc27ZMDUQEerXTiGHYxVNg/zh-cn_image_0000002810551446.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BDEA0637CBCC6FF7267251423259E507D1064994949214F99BD80CFF12D6963)
 
 图中红色区域出现丢帧，缓存区中的最上面一个ListItem渲染时，BuildLazyItem操作耗时10.277ms，导致本帧总体耗时13.430ms，超过11.1ms而丢帧。
 
@@ -757,13 +757,13 @@ export struct LazyForEachListPage {
 
 **图19** 组件复用后（无丢帧）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/ZpDxOoj3S-2hpA4SSv64SQ/zh-cn_image_0000002807782484.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=A783E814F3CAFAAD102C2A915B89DC52CE16338B7E74D834CA1D4DE59FEAB220)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/xU4q-0JcRxuIk3RtFvyZ-A/zh-cn_image_0000002810551434.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=F228712233F21A2BC2FA6E5A71BDD96E8B285112FF740525ACC82DF235056CCA)
 
 上图显示列表快速滑动15.8秒，泳道全绿表示无丢帧，丢帧率为0%。放大分析某帧，如下图所示：
 
 **图20** 组件复用后某帧耗时分析
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/QpLMj8fzRqa5D5xJOWoLYg/zh-cn_image_0000002835662485.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E519DB71E67D7DD6FB75A38195AB2AE6F46AE795D7AC06A2B0A494E93E0A828)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/3QxP_PtMTFurrFUpsqY2eA/zh-cn_image_0000002838671369.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED0004FFED73659E7DEFA635EC5A2AD27B3A059320ECA19C0FD2C292923D6990)
 
 BuildLazyItem的耗时为0.749ms，远低于未进行复用时的10.277ms。复用前后的耗时数据如下表所示：
 
@@ -792,7 +792,7 @@ BuildLazyItem的耗时为0.749ms，远低于未进行复用时的10.277ms。复�
 
 **图21** 布局优化前后的层级变化
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/L59GFa_9Q8OzVZhwyWmjng/zh-cn_image_0000002835942487.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBB4F019928871C91C95DF3C20D3AB6703A9F1C60C9994FC05A853DC791DCDC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/EuxCRQHgRMKNLDFsPugQng/zh-cn_image_0000002838551351.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=F06BB135724361E6FB8EE2B664C4D94178037E178658AE858975AFFC14233037)
 
 ### 场景案例
 
@@ -873,7 +873,7 @@ BuildLazyItem的耗时为0.749ms，远低于未进行复用时的10.277ms。复�
 
 **图22** 额外嵌套后的布局层级
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/eMjFPRlMTzi_Hjc2udVJHQ/zh-cn_image_0000002807502494.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEC0F405D4C24231C1DFEEECA8B37A4D50374E9B96921DAB4E7E77DCE27559E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/0yGWpBI3TFmdqa7-blmIRA/zh-cn_image_0000002838551367.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=A775F9A52F0D260E25AE3DFE01EF6B538B9B16D3C0FE9F0CEA2B783ECD7D911C)
 
 快速滑动10000条数据后，得到布局嵌套层级对列表性能的影响对比，如下所示：
 

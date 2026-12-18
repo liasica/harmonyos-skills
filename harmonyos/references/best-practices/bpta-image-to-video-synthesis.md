@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-image-to-v
 title: 图片合成视频开发实践
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 图片合成视频开发实践
 category: best-practices
-scraped_at: 2026-12-16T17:15:21+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:890ed1123902f8523b83f361ce5a0a91c12e078ee0c8d7d5fe8a5ad2c2ca3e27
+scraped_at: 2026-12-19T07:35:31+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:1120fda0e41105cf714b37bac94c96fc9f09a72358d6330887d13e75e1e149d8
 ---
 
 ## 概述
@@ -24,21 +24,21 @@ content_hash: sha256:890ed1123902f8523b83f361ce5a0a91c12e078ee0c8d7d5fe8a5ad2c2c
 
 以将图库中的图片转换为MP4文件为例，本场景展示使用图片和编解码的基础能力来实现图片合成视频的功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/lZtqiNmaR6iFCebFdVQ69A/zh-cn_image_0000002835387281.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BFDB70DCD60AE9CFCF5FEDDD42B9F66A00631D09F7D5835CF84B49CF3FA0C8B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/tMZtrgteTlWrRQG_7a2k3w/zh-cn_image_0000002839206765.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=8709420CEB66B5AA15FD66DDF2CE87B5414C683BF5B6869E53CC3001D94EE2C8)
 
 ### 实现原理
 
-[Image Kit简介](../harmonyos-guides/image-overview.md)中的[Interface (PixelMap)](../harmonyos-references/arkts-apis-image-pixelmap.md)是用于读取或写入图像数据以及获取图像信息的图像像素类。在图片合成视频的过程中，首先将图片解码为PixelMap，然后使用[Buffer模式](../harmonyos-guides/video-encoding.md#buffer模式)编码，将PixelMap中保存的图像数据复制到编码器的输入buffer中，未压缩的YUV输出成已压缩的视频码流H.264，编码完成后封装成视频文件。
+[Image Kit简介](../harmonyos-guides/image-overview.md)中的[Interface (PixelMap)](https://developer.huawei.ditamap)是用于读取或写入图像数据以及获取图像信息的图像像素类。在图片合成视频的过程中，首先将图片解码为PixelMap，然后使用[Buffer模式](../harmonyos-guides/video-encoding.md#buffer模式)编码，将PixelMap中保存的图像数据复制到编码器的输入buffer中，未压缩的YUV输出成已压缩的视频码流H.264，编码完成后封装成视频文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/aYu3hbqbTeaeh27nPJLZXw/zh-cn_image_0000002835547243.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A5A969AFE11B86D037A46DB8AA6EA2018422E32DBC472CCC540665C8B7D53F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/eVy_UQP0T62HcJUQO8O2Rg/zh-cn_image_0000002811006860.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3B333D464A9EF9B12BDE894053A366B0871634E826D04B88DF16395132038B5)
 
-如果需要使用[Surface模式](../harmonyos-guides/video-encoding.md#surface模式)编码，将图片解码成PixelMap后，需要先从编码器的NativeWindow申请buffer，然后将PixelMap中保存的图像数据复制到申请的buffer中并提交buffer，编码完成后再封装为视频文件，具体实现可以参考[NativeWindow开发指导 (C/C++)](../harmonyos-guides/native-window-guidelines.md)。
+如果需要使用[Surface模式](../harmonyos-guides/video-encoding.md#surface模式)编码，将图片解码成PixelMap后，需要先从编码器的NativeWindow申请buffer，然后将PixelMap中保存的图像数据复制到申请的buffer中并提交buffer，编码完成后再封装为视频文件，具体实现可以参考[NativeWindow开发指导（C/C++）](../harmonyos-guides/native-window-guidelines.md)。
 
 ### 开发步骤
 
 1. 使用[Class (PhotoViewPicker)](../harmonyos-references/arkts-apis-photoaccesshelper-photoviewpicker.md)从图库中选择图片，数量不少于两张。当选择数量不足两张时，将弹出提示框。
 
-   ```typescript
+   ```screen
    // Use photoAccessHelper to pull up the gallery and select images.
    let photoSelectOptions = new photoAccessHelper.PhotoSelectOptions();
    photoSelectOptions.MIMEType = photoAccessHelper.PhotoViewMIMETypes.IMAGE_TYPE;
@@ -61,9 +61,9 @@ content_hash: sha256:890ed1123902f8523b83f361ce5a0a91c12e078ee0c8d7d5fe8a5ad2c2c
    ```
 2. 遍历处理从图库选择的图片。
 
-   （1）读取图片数据并创建ImageSource。
+   （1）读取图片数据并创建imageSource。
 
-   （2）配置图片解码参数，使用imageSource.[createPixelMap](../harmonyos-references/arkts-apis-image-imagesource.md#createpixelmap7)()获取解码后的PixelMap。
+   （2）配置图片解码参数，使用imageSource.[createPixelMap](https://developer.huawei.ditamap)()获取解码后的PixelMap。
 
    （3）将PixelMap保存到队列中。
 

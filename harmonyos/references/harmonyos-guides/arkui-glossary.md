@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossar
 title: ArkUI术语
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > ArkUI术语
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:11+08:00
-doc_updated_at: 2026-07-09
-content_hash: sha256:f6fdbee624e7225661999c7f3e3578a9d0f7b77ba94cd5799e3ca0f2be85727a
+scraped_at: 2026-12-19T07:27:25+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:bf450cc58ff6837ac8b962a4452397ee36570f1eb6a8867121d5b14bf36094fb
 ---
 
 ## A
@@ -27,6 +27,12 @@ content_hash: sha256:f6fdbee624e7225661999c7f3e3578a9d0f7b77ba94cd5799e3ca0f2be8
 由鼠标滚轮或触控板等带指针输入设备，在指针位于组件区域内时因滚动滚轮、双指沿水平、垂直轴滑动或双指捏合而触发的通用事件。“轴”指二维方向（水平X轴、垂直Y轴），事件携带水平轴值、垂直轴值和缩放比例，用于实现自定义滚动、缩放交互。
 
 ## C
+
+### Component Coordinate System；组件坐标系
+
+以组件左上角为坐标原点的坐标系，其中向右为x正轴，向下为y正轴。如果为三维坐标系，则由屏幕向外为z正轴。
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/vWqs_UNsSFyq5w4IJChKmg/zh-cn_image_0000002838523887.png?HW-CC-KV=V1&HW-CC-Date=20261218T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=353FB015D977E8B7AF85AC304C56F8D4364F22B89575C8EADED267D8A01C6C36)
 
 ### Concurrent Recognition；并发识别
 
@@ -189,11 +195,3 @@ UI实例的抽象运行环境，UI操作在该上下文中执行并最终反映�
 ### UI thread；UI线程
 
 运行ArkUI界面处理UI事件的线程，通常情况下是应用主线程，用于执行需绑定UI上下文的ArkUI接口；包括UI上下文环境初始化、销毁通知和帧回调注册等UI处理相关的接口必须在该线程调用，否则程序会主动中止。
-
-## Z
-
-### 组件坐标系
-
-以组件左上角为坐标原点的坐标系，其中向右为x正轴，向下为y正轴。如果为三维坐标系，则由屏幕向外为z正轴。
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/RLinKBYATnOvXidVWiRQ5w/zh-cn_image_0000002805985512.png?HW-CC-KV=V1&HW-CC-Date=20261215T145711Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE8332E948A250733C3FA656C06083F42D7A53817CE5D2729D8DF34C4EE9B923)

@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-environ
 title: Environment：设备环境查询
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V1） > 管理应用拥有的状态 > Environment：设备环境查询
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:58+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ab908fe199c1f9b66e24b6c48dd7ac37c656ca10a1a404387093fec924b9be5e
+scraped_at: 2026-12-19T07:27:09+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c830152580ae9f73975a578c4bb1d51c4c0a58b55c4a2fc92f85797a11a9e783
 ---
 
 如果开发者需要获取应用程序运行设备的环境参数（如多语言、深浅色模式等）以进行不同的场景判断，可以使用Environment设备环境查询。
 
-Environment是ArkUI框架在应用程序启动时创建的单例对象，为[AppStorage](arkts-appstorage.md)提供应用程序运行状态的属性。所有属性都是不可变的简单类型。
+Environment是ArkUI框架在应用程序启动时创建的单例对象，为[AppStorage](arkts-appstorage.md)提供应用程序运行状态的属性。所有属性都是不可变的简单类型（string，number和boolean）。
 
 Environment提供了读取系统环境变量并将其值写入AppStorage的功能。开发者需要通过AppStorage获取环境变量的值。详细信息请参阅 [Environment 内置参数](arkts-environment.md#environment内置参数)。
 
@@ -96,7 +96,7 @@ struct UiEnvironment {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/rJTegV-NTROuSbawmbYMmA/zh-cn_image_0000002834464387.png?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BA457398F1CB15DB3704E0FD5286B1AE718D0AE4480A9EB16C3B15E177234D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/GH5-FAuySia011cxFGzRWQ/zh-cn_image_0000002838523073.png?HW-CC-KV=V1&HW-CC-Date=20261218T232709Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A75D0B64F391A40C57C59E238CF3AC44F27C9F56D90C744531739701AAAADDE)
 
 ### 应用逻辑使用Environment
 

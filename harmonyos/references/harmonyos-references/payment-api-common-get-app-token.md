@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 获取应用级凭证
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 通用接口 > 获取应用级凭证
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:08+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:36d351256f587a187c78638aa9d67dae8b88b907963584345a6d87e480f4788b
+scraped_at: 2026-12-19T07:34:59+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:561f9ecbfa9cf10a5c0b71e005938638d4ed58f99bef56be582c335ee99ac4f0
 ---
 
 此接口用于获取访问token，该token相当于一个访问许可，部分接口请求时华为支付服务器会对其进行校验。
@@ -39,7 +39,7 @@ content_hash: sha256:36d351256f587a187c78638aa9d67dae8b88b907963584345a6d87e480f
 
 ## 请求示例
 
-```json
+```http
 POST /oauth2/v3/token?grant_type=client_credentials&client_id=<客户端ID>&client_secret=<客户端密钥> HTTP/1.1
 Content-Type: application/x-www-form-urlencoded
 ```
@@ -62,7 +62,7 @@ Content-Type: application/x-www-form-urlencoded
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

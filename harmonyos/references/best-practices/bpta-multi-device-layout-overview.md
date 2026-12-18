@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 布局概述
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 布局概述
 category: best-practices
-scraped_at: 2026-12-16T17:15:17+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:211870d85e4b95f0341586b5507f8f988daf3b980ba84759112912ffde018bf4
+scraped_at: 2026-12-19T07:35:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c7f8f1a97e1d1ac39442f536c11f9dd7204721bdc8b102b9bc44ccdba141b7a5
 ---
 
 布局可以分为自适应布局和响应式布局，二者的介绍如下表所示。
@@ -13,13 +13,15 @@ content_hash: sha256:211870d85e4b95f0341586b5507f8f988daf3b980ba84759112912ffde0
 | 名称 | 简介 |
 | --- | --- |
 | 自适应布局 | 当外部容器大小发生变化时，元素可以**根据相对关系自动变化**以适应外部容器变化的布局能力。相对关系如占比、固定宽高比、显示优先级等。当前自适应布局能力有7种：[拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力)、[均分能力](bpta-multi-device-adaptive-layout.md#均分能力)、[占比能力](bpta-multi-device-adaptive-layout.md#占比能力)、[缩放能力](bpta-multi-device-adaptive-layout.md#缩放能力)、[延伸能力](bpta-multi-device-adaptive-layout.md#延伸能力)、[隐藏能力](bpta-multi-device-adaptive-layout.md#隐藏能力)、[折行能力](bpta-multi-device-adaptive-layout.md#折行能力)。自适应布局能力可以实现界面显示随外部容器大小连续变化。 |
-| 响应式布局 | 当外部容器大小发生变化时，元素可以**根据断点、栅格或特定的特征（如屏幕方向、窗口宽高等）自动变化**以适应外部容器变化的布局能力。当前响应式布局能力有4种：[断点](bpta-multi-device-responsive-layout.md#section1532120147301)、[媒体查询](bpta-multi-device-responsive-layout.md#section1950102518311)、[栅格](bpta-multi-device-responsive-layout.md#section1061332817545)、[响应式组件](bpta-multi-device-responsive-layout.md#section1914110349546)。响应式布局可实现界面随外部容器大小的不连续变化，通常在不同特征下界面显示会有较大差异。 |
+| 响应式布局 | 当外部容器大小发生变化时，元素可以**根据断点、栅格或特定的特征（如屏幕方向、窗口宽高等）自动变化**以适应外部容器变化的布局能力。当前响应式布局能力有4种：[断点](bpta-multi-device-responsive-layout.md#断点)、[媒体查询](bpta-multi-device-responsive-layout.md#媒体查询)、[栅格](bpta-multi-device-responsive-layout.md#栅格)、[响应式组件](bpta-multi-device-responsive-layout.md#响应式组件)。响应式布局可实现界面随外部容器大小的不连续变化，通常在不同特征下界面显示会有较大差异。 |
 
 **说明** 
 
 自适应布局多用于解决页面各区域内的布局差异，响应式布局多用于解决页面各区域间的布局差异。
 
-* 自适应布局常常需要借助[Row](../harmonyos-references/ts-container-row.md)、[Column](../harmonyos-references/ts-container-column.md)或[Flex](../harmonyos-references/ts-container-flex.md)实现。
+自适应布局和响应式布局通常需要借助或搭配容器类组件实现。
+
+* 自适应布局常常需要借助[Row组件](../harmonyos-references/ts-container-row.md)、[Column组件](../harmonyos-references/ts-container-column.md)或[Flex组件](../harmonyos-references/ts-container-flex.md)实现。
 
   | 容器组件 | 组件说明 | 拉伸能力 | 均分能力 | 占比能力 |
   | --- | --- | --- | --- | --- |
@@ -32,7 +34,7 @@ content_hash: sha256:211870d85e4b95f0341586b5507f8f988daf3b980ba84759112912ffde0
   | Row | 沿水平方向布局子组件的容器 | 配置组件aspectRatio属性 | 增加Scroll父组件 | 配置子组件displayPriority属性 | — |
   | Column | 沿垂直方向布局子组件的容器 | 配置组件aspectRatio属性 | 增加Scroll父组件 | 配置子组件displayPriority属性 | — |
   | Flex | 使用弹性方式布局子组件的容器 | 配置组件aspectRatio属性 | — | 配置子组件displayPriority属性 | 将组件wrap属性  设置为FlexWrap.Wrap |
-* 响应式布局常常与[GridRow](../harmonyos-references/ts-container-gridrow.md)、[Grid](../harmonyos-references/ts-container-grid.md)、[List](../harmonyos-references/ts-container-list.md)、[Swiper](../harmonyos-references/ts-container-swiper.md)或[Tabs](../harmonyos-references/ts-container-tabs.md)搭配使用。
+* 响应式布局常常与[GridRow组件](../harmonyos-references/ts-container-gridrow.md)、[Grid组件](../harmonyos-references/ts-container-grid.md)、[List组件](../harmonyos-references/ts-container-list.md)、[Swiper组件](../harmonyos-references/ts-container-swiper.md)或[Tabs组件](../harmonyos-references/ts-container-tabs.md)搭配使用。
 
   | 容器组件 | 组件说明 | 响应式布局 |
   | --- | --- | --- |

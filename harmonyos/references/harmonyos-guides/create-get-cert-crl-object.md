@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-get-ce
 title: 证书集合及证书吊销列表集合对象的创建和获取
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书集合及证书吊销列表集合对象的创建和获取
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:53+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:f65e8fbf8f8eb34179d360e45ad88058870a0165f3cce387b5f09b887d1fa46f
+scraped_at: 2026-12-19T07:27:39+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:831a65fec202cc7c1610bdc2827281c2ec605b929c38633d6edbc7d625809493
 ---
 
 从输入的证书集合和证书吊销列表集合中选择满足条件的证书或者证书吊销列表。
@@ -42,7 +42,7 @@ async function createX509CRL(): Promise<cert.X509CRL> {
   let textEncoder = new util.TextEncoder();
   let encodingBlob: cert.EncodingBlob = {
     data: textEncoder.encodeInto(crlData),
-    // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+    // 支持FORMAT_PEM和FORMAT_DER。
     encodingFormat: cert.EncodingFormat.FORMAT_PEM
   };
   let x509CRL: cert.X509CRL = {} as cert.X509CRL;
@@ -70,7 +70,7 @@ async function createX509Cert(): Promise<cert.X509Cert> {
   let textEncoder = new util.TextEncoder();
   let encodingBlob: cert.EncodingBlob = {
     data: textEncoder.encodeInto(certData),
-    // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+    // 支持FORMAT_PEM和FORMAT_DER。
     encodingFormat: cert.EncodingFormat.FORMAT_PEM
   };
 

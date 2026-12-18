@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/sensor-guidel
 title: 传感器开发指导(C/C++)
 breadcrumb: 指南 > 系统 > 硬件 > Sensor Service Kit（传感器服务） > 传感器 > 传感器开发指导(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:38+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:7d942aaca2031ff71591c9201605843724229178bbce2450c83e0ff8e23a1f00
+scraped_at: 2026-12-19T07:27:58+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:702a3458f1ed30055871ce7f5adb5d967d2ccffd3e9ba1bb4fc82e7dada67ef7
 ---
 
 ## 场景介绍
@@ -32,7 +32,7 @@ content_hash: sha256:7d942aaca2031ff71591c9201605843724229178bbce2450c83e0ff8e23
 | OH\_SensorEvent\_GetType(Sensor\_Event\* sensorEvent, Sensor\_Type \*sensorType) | 获取传感器类型。 |
 | OH\_SensorEvent\_GetTimestamp(Sensor\_Event\* sensorEvent, int64\_t \*timestamp) | 获取传感器数据的时间戳。 |
 | OH\_SensorEvent\_GetAccuracy(Sensor\_Event\* sensorEvent, Sensor\_Accuracy \*accuracy) | 获取传感器数据的精度。 |
-| OH\_SensorEvent\_GetData(Sensor\_Event\* sensorEvent, float \*\*data, uint32\_t \*length) | 获取传感器数据。  数据的长度和内容依赖于监听的传感器类型，传感器上报的数据格式如下：  1.SENSOR\_TYPE\_ACCELEROMETER:data[0]、data[1]、data[2]分别表示设备x、y、z轴的加速度分量，单位m/s²；  2.SENSOR\_TYPE\_GYROSCOPE:data[0]、data[1]、data[2]分别表示设备x、y、z轴的旋转角速度，单位弧度/s；  3.SENSOR\_TYPE\_AMBIENT\_LIGHT:data[0]表示环境光强度，单位lux；从API Version 12开始，将返回两个额外的数据，其中data[1]表示色温，单位kelvin；data[2]表示红外亮度，单位cd/m²；  4.SENSOR\_TYPE\_MAGNETIC\_FIELD:data[0]、data[1]、data[2]分别表示设备x、y、z轴的地磁分量，单位微特斯拉；  5.SENSOR\_TYPE\_BAROMETER:data[0]表示气压值，单位hPa；  6.SENSOR\_TYPE\_HALL:data[0]表示皮套吸合状态，0表示打开，大于0表示吸附；  7.SENSOR\_TYPE\_PROXIMITY:data[0]表示接近状态，0表示接近，大于0表示远离；  8.SENSOR\_TYPE\_ORIENTATION:data[0]、data[1]、data[2]分别表示设备绕z、x、y轴的角度，单位度；  9.SENSOR\_TYPE\_GRAVITY:data[0]、data[1]、data[2]分别表示设备x、y、z轴的重力加速度分量，单位m/s²；  10.SENSOR\_TYPE\_ROTATION\_VECTOR:data[0]、data[1]、data[2]分别表示设备x、y、z轴的旋转角度，单位度，data[3]表示旋转向量元素；  11.SENSOR\_TYPE\_PEDOMETER\_DETECTION:data[0]表示计步检测状态，1表示检测到了步数变化；  12.SENSOR\_TYPE\_PEDOMETER:data[0]表示步数；  13.SENSOR\_TYPE\_HEART\_RATE:data[0]表示心率数值。 |
+| OH\_SensorEvent\_GetData(Sensor\_Event\* sensorEvent, float \*\*data, uint32\_t \*length) | 获取传感器数据。  数据的长度和内容依赖于监听的传感器类型，传感器上报的数据格式如下：  1.SENSOR\_TYPE\_ACCELEROMETER:data[0]、data[1]、data[2]分别表示设备x、y、z轴的加速度分量，单位m/s²；  2.SENSOR\_TYPE\_GYROSCOPE:data[0]、data[1]、data[2]分别表示设备x、y、z轴的旋转角速度，单位rad/s；  3.SENSOR\_TYPE\_AMBIENT\_LIGHT:data[0]表示环境光强度，单位lux；从API Version 12开始，将返回两个额外的数据，其中data[1]表示色温，单位K；data[2]表示红外亮度，单位cd/m²；  4.SENSOR\_TYPE\_MAGNETIC\_FIELD:data[0]、data[1]、data[2]分别表示设备x、y、z轴的地磁分量，单位微特斯拉；  5.SENSOR\_TYPE\_BAROMETER:data[0]表示气压值，单位hPa；  6.SENSOR\_TYPE\_HALL:data[0]表示皮套吸合状态，0表示打开，大于0表示吸附；  7.SENSOR\_TYPE\_PROXIMITY:data[0]表示接近状态，0表示接近，大于0表示远离；  8.SENSOR\_TYPE\_ORIENTATION:data[0]、data[1]、data[2]分别表示设备绕z、x、y轴的角度，单位度；  9.SENSOR\_TYPE\_GRAVITY:data[0]、data[1]、data[2]分别表示设备x、y、z轴的重力加速度分量，单位m/s²；  10.SENSOR\_TYPE\_ROTATION\_VECTOR:data[0]、data[1]、data[2]分别表示设备x、y、z轴的旋转角度，单位度，data[3]表示旋转向量元素；  11.SENSOR\_TYPE\_PEDOMETER\_DETECTION:data[0]表示计步检测状态，1表示检测到了步数变化；  12.SENSOR\_TYPE\_PEDOMETER:data[0]表示步数；  13.SENSOR\_TYPE\_HEART\_RATE:data[0]表示心率数值。 |
 | OH\_Sensor\_CreateSubscriptionId(void) | 创建一个Sensor\_SubscriptionId 实例。 |
 | OH\_Sensor\_DestroySubscriptionId(Sensor\_SubscriptionId \*id) | 销毁Sensor\_SubscriptionId 实例并回收内存。 |
 | OH\_SensorSubscriptionId\_SetType(Sensor\_SubscriptionId\* id, const Sensor\_Type sensorType) | 设置传感器类型。 |
@@ -49,7 +49,7 @@ content_hash: sha256:7d942aaca2031ff71591c9201605843724229178bbce2450c83e0ff8e23
 
 1. 新建一个Native C++工程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/n6U_L9GrSa2FjJsbo3W8UQ/zh-cn_image_0000002806145822.png?HW-CC-KV=V1&HW-CC-Date=20261215T145737Z&HW-CC-Expire=31536000000&HW-CC-Sign=160EA97B2A36F77D319F91660688A96DA909C8AD92348691724AED0B448B810A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/tgUjWXkyQhyBjHHKMUwZ2g/zh-cn_image_0000002838484293.png?HW-CC-KV=V1&HW-CC-Date=20261218T232757Z&HW-CC-Expire=31536000000&HW-CC-Sign=86E73C0C4B2A233B9AAD8CC281B24BD5C0CCAA7BB3D08982A6B83DA377CB1C19)
 2. 配置加速度传感器权限，具体配置方式请参考[声明权限](declare-permissions.md)。
 
    ```json5

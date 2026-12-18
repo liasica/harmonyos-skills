@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/intents-a
 title: insightIntent
 breadcrumb: API参考 > AI > Intents Kit（意图框架服务） > ArkTS API > insightIntent
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:34+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:aead031246f5a18571a77c098c297e07ce05a9a64e5d2e0e5bbdbbdbc1e8f963
+scraped_at: 2026-12-19T07:35:11+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:e7ca6c29f4dee1dde0570d441ef6d6feb2fa940d33024d9fa9d22d71caba5e45
 ---
 
 insightIntent是Intents Kit的子模块，提供意图开放能力，包括共享和删除InsightIntent。应用/元服务可以通过调用本模块接口，向系统共享数据。意图框架根据共享的数据学习规律，在合适的时机在系统入口将对应的InsightIntent推荐给用户，用户点击后，根据应用/元服务声明的insightIntent API，跳转到对应页面。
@@ -54,7 +54,7 @@ IntentActionInfo，表示意图的执行信息。
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| [key: string] | Object | 否 | 否 | 表示值的类型为包含一个或多个键值对的对象。其中键的类型为字符，值的类型为Object，键和值的取值范围因意图名称而异，具体请参考[各垂域意图Schema](../service/intents-schema-0000001901962713.md)。 |
+| [key: string] | Object | 否 | 否 | 表示值的类型为包含一个或多个键值对的对象。其中键的类型为字符，值的类型为Object，键和值的取值范围因意图名称而异，具体请参考[各垂域意图Schema](../doccenter-celia/intents-schema-0000002762846649.md)。 |
 
 ## IntentEntityInfo
 
@@ -71,8 +71,8 @@ IntentEntityInfo，表示意图的实体信息。
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
 | entityId | string | 否 | 否 | 表示意图实体的标识符，开发者按照自身业务需要生成，作为单条实体的唯一标识符。该字段的生成方式可参考UUID生成方式，或基于时间戳生成随机字符串。例如：'C10194368'。 |
-| entityName | string | 否 | 否 | 表示意图实体的名称。取值请参考[各垂域意图Schema](../service/intents-schema-0000001901962713.md)。 |
-| [key: string] | Object | 否 | 否 | 意图实体的其他信息，表示为一个或多个键值对。其中键的类型为字符，值的类型为Object，键和值的取值范围因意图名称而异，具体请参考[各垂域意图Schema](../service/intents-schema-0000001901962713.md)。 |
+| entityName | string | 否 | 否 | 表示意图实体的名称。取值请参考[各垂域意图Schema](../doccenter-celia/intents-schema-0000002762846649.md)。 |
+| [key: string] | Object | 否 | 否 | 意图实体的其他信息，表示为一个或多个键值对。其中键的类型为字符，值的类型为Object，键和值的取值范围因意图名称而异，具体请参考[各垂域意图Schema](../doccenter-celia/intents-schema-0000002762846649.md)。 |
 
 ## shareIntent
 

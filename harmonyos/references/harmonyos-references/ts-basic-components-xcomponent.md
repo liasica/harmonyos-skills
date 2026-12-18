@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: XComponent
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 渲染绘制 > XComponent
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:13+08:00
+scraped_at: 2026-12-19T07:30:57+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:627d604e812c2d9429aaf13698b10745ebdee5f91ab3b3aa43b9143c7904be0a
+content_hash: sha256:2bf1f73ca11b9efc3c0d069d6a8ed7df929a5b22f798461aa16cd24c8e7249ed
 ---
 
 提供用于图形绘制和媒体数据写入的Surface，XComponent负责将其嵌入到视图中，支持应用自定义Surface位置和大小。同时支持AI图像分析、HDR视频亮度调节、防截屏录屏隐私保护、画布自绘制等能力，适用于视频播放、相机预览、游戏渲染、图像AI识别等需要高性能自绘制和媒体内容展示的场景。具体指南请参考[自定义渲染（XComponent）文档](../harmonyos-guides/napi-xcomponent-guidelines.md)。
@@ -917,7 +917,7 @@ struct XComponentExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/Ch2I4NxSQqul09U9J6WyOA/zh-cn_image_0000002806147596.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A264EFC1E696E3074065AD423DCE070179E42B80E462DABC7D458A08E8334CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/KSVVM51sR0a0yGXp-wLwJA/zh-cn_image_0000002838486053.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233057Z&HW-CC-Expire=31536000000&HW-CC-Sign=3127EFCDFE955833135C7BD7009EE492B1667AA82A6F8FF954A23B22D9BAF9FA)
 
 ### 示例2（在Surface旋转过程中锁定）
 
@@ -1032,7 +1032,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/0z4VXAGwSiqkBE-NKqO2tQ/zh-cn_image_0000002834387353.png?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9F2132B268FD3FD4CBAB5514C2154A3C9B9B2E9E35D008BF8B3464CB0551664)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/rbMtJGlXQHeiklmwxfTahA/zh-cn_image_0000002810366126.png?HW-CC-KV=V1&HW-CC-Date=20261218T233057Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF428714307F46030A40F2F820A747459F0ADE51B39282EDA6FC411EE1E6E5E4)
 
 ### 示例4（XComponent实现沉浸式效果）
 
@@ -1079,7 +1079,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/8mGutj6USjeLUWdmcDFvkA/zh-cn_image_0000002805987664.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=0829222BA2BD84459EEC40377681F820D0B787B61FFD3064F4E641083274174B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/-Gh_67fSQ2iG3XXdxUa1Sw/zh-cn_image_0000002838526025.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T233057Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDB79348630757E985A737DDFE12CDF436C592F9CEE3716F416132BDF4D69257)
 
 ### 示例5（设置XComponent持有Surface在渲染时是否需要被视为不透明）
 
@@ -1183,4 +1183,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/HpEVv4DmROqLSTemgyxOCA/zh-cn_image_0000002834467353.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C361B46DEF5D2558B47EB7F9BBB2CC5F1D4B8BCF81D4B6ADA85783DB0970DF2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/uBIAtGJcQnibwQXAMVvtyg/zh-cn_image_0000002810526122.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T233057Z&HW-CC-Expire=31536000000&HW-CC-Sign=90F3BBDAF2F51B2D9FDA962830F7AA65FCE73196108B681DB120F63904F304DA)

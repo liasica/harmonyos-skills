@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-mult
 title: "@ohos.multimedia.avCastPicker (投播组件)"
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > ArkTS组件 > @ohos.multimedia.avCastPicker (投播组件)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:56+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:0320c984aca9e78179d308201761842ef93b20f88bac68ca2fc57a1a7c0bef13
+scraped_at: 2026-12-19T07:33:35+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6372f61d795dc62d40ce85fe4207433119f8ed92103145c05ea262bbbea37eac
 ---
 
 本模块提供投播组件AVCastPicker，该组件提供设备发现连接的统一入口。
@@ -56,7 +56,7 @@ AVCastPicker({
 | activeColor11+ | Color | number | string | 否 | @Prop | 设备连接成功状态下投播组件的颜色。  未设置activeColor时，如果normalColor已设置，则使用normalColor的颜色；如果normalColor也未设置，将采用colorMode下的颜色设置。 |
 | pickerStyle12+ | [AVCastPickerStyle](js-apis-avcastpickerparam.md#avcastpickerstyle12) | 否 | @Prop | 投播样式。  - STYLE\_PANEL：显示面板样式的投播组件。  - STYLE\_MENU：显示菜单样式的投播组件。  - 当sessionType是audio或者video时，默认值为STYLE\_PANEL。  - 当sessionType是voice\_call或者video\_call时，默认值为STYLE\_MENU，且不可修改为STYLE\_PANEL。 |
 | colorMode12+ | [AVCastPickerColorMode](js-apis-avcastpickerparam.md#avcastpickercolormode12) | 否 | @Prop | 显示模式。默认值为AUTO。  - 当colorMode设置为AUTO时，跟随系统的深浅色模式的默认色值。  - 当colorMode设置为DARK、LIGHT时，使用对应模式的系统预设色值。 |
-| sessionType12+ | string | 否 | @Prop | 会话类型，有效值参考[AVSessionType](arkts-apis-avsession-t.md#avsessiontype10)。默认值为当前应用创建的AVSessionType。 |
+| sessionType12+ | string | 否 | @Prop | 会话类型，有效值参考[AVSessionType](arkts-apis-avsession-t.md#avsessiontype10)。默认值为'audio'。 |
 | customPicker12+ | [CustomBuilder](ts-types.md#custombuilder8) | 否 | @Prop | 自定义样式。建议使用自定义组件样式，可有效提升组件显示速度。 |
 | onStateChange11+ | (state: [AVCastPickerState](js-apis-avcastpickerparam.md#avcastpickerstate)) => void | 否 | - | 投播状态更改回调。投播组件状态变化时触发，state为STATE\_APPEARING表示组件开始显示，STATE\_DISAPPEARING表示组件结束显示。 |
 

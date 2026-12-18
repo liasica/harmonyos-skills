@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/remote-commun
 title: 基于TracingConfiguration实现性能维测
 breadcrumb: 指南 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > 提升HTTP传输性能 > 基于TracingConfiguration实现性能维测
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:32+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:9c52896d3ee9c96b0dd599fcdade87060f4220a716ab8fb3a95f48ac87f04991
+scraped_at: 2026-12-19T07:27:51+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f532ee7410e53e697c1b8b1c22e9283e8f08e9043921300965a87694a5df04cd
 ---
 
 ## 约束与限制
@@ -14,7 +14,7 @@ content_hash: sha256:9c52896d3ee9c96b0dd599fcdade87060f4220a716ab8fb3a95f48ac87f
 
 ## 捕获有关HTTP请求/响应流的详细信息
 
-当需要进行性能维测时，可以采集应用中HTTP请求的详细跟踪信息时，利用[TracingConfiguration](../harmonyos-references/remote-communication-rcp.md#tracingconfiguration)进行相关配置。[TracingConfiguration](../harmonyos-references/remote-communication-rcp.md#tracingconfiguration)中可以设置verbose（启用详细跟踪）、infoToCollect（配置要收集的特定类型的信息事件）、collectTimeInfo（在跟踪过程中是否应收集与时间相关的信息）、httpEventsHandler（为HTTP请求/响应过程中的特定操作定义响应处理程序的回调）四个参数。
+当需要进行性能维测时，可以采集应用中HTTP请求的详细跟踪信息，利用[TracingConfiguration](../harmonyos-references/remote-communication-rcp.md#tracingconfiguration)进行相关配置。[TracingConfiguration](../harmonyos-references/remote-communication-rcp.md#tracingconfiguration)中可以设置verbose（启用详细跟踪）、infoToCollect（配置要收集的特定类型的信息事件）、collectTimeInfo（在跟踪过程中是否应收集与时间相关的信息）、httpEventsHandler（为HTTP请求/响应过程中的特定操作定义响应处理程序的回调）四个参数。
 
 下面将以获取HTTP请求/响应时的数据接收时、请求头接收时、数据传输完成时等详细信息为例，进行介绍。
 
@@ -86,7 +86,7 @@ content_hash: sha256:9c52896d3ee9c96b0dd599fcdade87060f4220a716ab8fb3a95f48ac87f
 
 下面，我们将通过图片、时间线及一段示例代码，详细解析请求过程中的关键时间点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/aFQgfSNTT2GHfh_1C6eugw/zh-cn_image_0000002806145762.png?HW-CC-KV=V1&HW-CC-Date=20261215T145732Z&HW-CC-Expire=31536000000&HW-CC-Sign=9924E507CB45F0305648DD708F28F36389F90B07FE08E52450C3B633FD5C03BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/ycuOsqmKTGSXge1H4oVYBw/zh-cn_image_0000002838484233.png?HW-CC-KV=V1&HW-CC-Date=20261218T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=B04DFE63CD6BFF1315B0AD530286651F081BF00D58A3C0D63AD59D47C8FDA2F6)
 
 从图中可以看到HTTP请求过程的基本过程，并且有一些关键的时间点，下面将以时间线的方式对其进行说明：
 

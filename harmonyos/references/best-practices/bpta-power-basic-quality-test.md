@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-power-basi
 title: 功耗基础质量测试
 breadcrumb: 最佳实践 > 功耗 > 应用功耗检测 > 开发态功耗检测 > 功耗基础质量测试
 category: best-practices
-scraped_at: 2026-12-16T17:15:24+08:00
+scraped_at: 2026-12-19T07:35:35+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:43792e0068dfa65ca7c69ccb484dea5746197c54f068c84efcceba1604f00259
+content_hash: sha256:f233efd570f95c0f2325d9282badb2fcc2f145a1224247c9f92290bdabdcfa33
 ---
 
 功耗基础质量测试用于保障HarmonyOS应用功耗质量和体验满足商用要求，识别应用存在的明显功耗异常。应用上架时，应用市场也会进行功耗基础质量测试，以避免应用上架后因高耗电导致设备快速发热、续航缩短等严重问题。常用工具包括DevEco Studio中Tools->[AppAnalyzer](../doccenter-app-quality/bpta-performance-detection.md#appanalyzer)和[DevEco Testing](../harmonyos-guides/deveco-testing.md)。建议开发者在应用上架前自行进行基础质量测试，以提高上架效率。
@@ -24,11 +24,11 @@ content_hash: sha256:43792e0068dfa65ca7c69ccb484dea5746197c54f068c84efcceba1604f
 
 测试完成后，功耗测试报告如下图所示，客观呈现了前后台功耗管控规则整体达成情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/mP8UJ26fQQStFpZkKnwsdA/zh-cn_image_0000002807502630.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=06CBF8C9B688FB00E8C3C47BAD8BB7BFE8AE11E5C8ADA6AE56BDDC12DFD97B4D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/uoxntLSSQdmMHA8Zpux2hg/zh-cn_image_0000002838551485.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB12CDDCACBA5B4714B3FA1754664A515497B5E66A362D4FD9BE39ABD3B6F2A1)
 
 其中，检测未通过项和异常项可以进一步查询详细的测试数据与日志，用户可通过测试过程截图进行问题复现，查看日志进行问题分析定位。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/dXHYdlSbSueKNKvmTwnB9A/zh-cn_image_0000002807782622.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7D7391C4D183EF8618FCD9E711201BDB719DA90C61D4D5A5209115DB490B527)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/NQc8GmdPSpqjtlfiTM6ZIA/zh-cn_image_0000002810391558.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CB3321BEFDF8FFBC6C1FDB100DA71E63F92DAEEAFDCDD578C08C8AE7DB65896)
 
 **注意** 
 

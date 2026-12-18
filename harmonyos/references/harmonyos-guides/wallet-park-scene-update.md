@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-park-s
 title: 更新园区卡
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 园区卡 > 开发场景 > 更新园区卡
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:23+08:00
+scraped_at: 2026-12-19T07:28:53+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:28b5f9169ff668ddfe3c7cb14b1d1ee52c0888cb4fe1dbdf987f7c2573a7d9fc
+content_hash: sha256:96273f8497381a78d702711f96f6c059758afb149af2f7f966cdbe7f0c002ecd
 ---
 
 当园区卡信息发生变更时，如园区卡权限、信息变更等，更新钱包中的园区卡数据。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/PRmYKU34QHy9xqqxuUpBYw/zh-cn_image_0000002834466429.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4447C58A9F6875B6BFAC13B4517A7F067E4B80812193A64C1900BEB071CAA45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/3onvI1x1RL-j6EF8XVAwnQ/zh-cn_image_0000002810525210.png?HW-CC-KV=V1&HW-CC-Date=20261218T232853Z&HW-CC-Expire=31536000000&HW-CC-Sign=61B3E34205A4DCE8781FBBCEAC3E03FAB95832915D6FC9C14AE374F2C744D92B)
 
 ## 服务端开发
 

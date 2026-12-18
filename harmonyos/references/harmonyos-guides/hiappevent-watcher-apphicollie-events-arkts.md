@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 订阅任务执行超时事件（ArkTS）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 任务执行超时事件 > 订阅任务执行超时事件（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:02+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:c6395885d9f4b93d1f04a57ee6e2ebff79ae462b25e9eea84271c1395346007c
+scraped_at: 2026-12-19T07:28:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c282bc3fa16514e97d9f297911a1bd5824a1c6b4d23b91e51783d9c3ec218f86
 ---
 
 ## 简介
@@ -177,14 +177,14 @@ content_hash: sha256:c6395885d9f4b93d1f04a57ee6e2ebff79ae462b25e9eea84271c139534
    { "HiCollieTestTimerNdk", nullptr, HiCollieTestTimerNdk, nullptr, nullptr, nullptr, napi_default, nullptr },
    ```
 
-   编辑工程中的“entry > src > main > cpp > types > libentry > Index.ets”文件，定义ArkTS接口。
+   编辑工程中的“entry > src > main > cpp > types > libentry > Index.d.ts”文件，定义ArkTS接口。
 
    ```typescript
    export const HiCollieTestTimerNdk: () => void;
    ```
 8. 编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，新增按钮触发任务执行超时事件。
 
-   引入调用C接口的头文件。
+   导入依赖模块。
 
    ```typescript
    import testNapi from 'libentry.so';
@@ -210,7 +210,7 @@ content_hash: sha256:c6395885d9f4b93d1f04a57ee6e2ebff79ae462b25e9eea84271c139534
 
 ### 验证观察者是否订阅到任务执行超时事件
 
-应用工程崩溃退出后，再次运行可在Log窗口查看系统事件数据处理日志。
+应用触发并订阅任务执行超时事件后，可在Log窗口查看系统事件数据处理日志。
 
 ```text
 HiAppEvent eventInfo.domain=OS

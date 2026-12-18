@@ -3,18 +3,17 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (Uint8ClampedArray)
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.collections (ArkTS容器集) > Class (Uint8ClampedArray)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:07+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:6ab73cecfb07062a726a49691ddba1375c227d3b6ed5becf56f37e32e30c76ea
+scraped_at: 2026-12-19T07:30:16+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:3f06586bfcbfa9c7a07678d9a3ec7dc34cd8958281cc19c38cb1879c1e3f11fb
 ---
 
 一种线性数据结构，底层基于[ArrayBuffer](arkts-apis-arkts-collections-arraybuffer.md)实现。且对元素数值有钳制，小于0的会被钳制为0，大于255的会被钳制为255，不同于Uint8Array的截断处理。
 
 **说明** 
 
-本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+* 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
 
 **装饰器类型：**[@Sendable](../harmonyos-guides/arkts-sendable.md#sendable装饰器)
 

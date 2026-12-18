@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-j
 title: "@ohos.util.json (JSON解析与生成)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util.json (JSON解析与生成)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:10+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:fa5929b0bada0a326f7204f0235386deb5a3045a6ed5a6b506d097a9cc9f1890
+scraped_at: 2026-12-19T07:30:20+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:48a5b82a2976606270bd16abaab43045c7d7c01837089f2dcd34dad7a74bafe7
 ---
 
 本模块提供了将JSON文本转换为JSON对象或值，以及将对象转换为JSON文本等功能。模块基于标准JSON规范实现解析与序列化，通过Transformer机制支持自定义转换，通过BigIntMode策略解决BigInt兼容问题，并提供has/remove操作便于对解析结果进行属性查询与删除；还提供parseSendable接口将JSON文本解析为可跨线程共享的Sendable对象。
 
 **说明** 
 
-本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
 
 ## 导入模块
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/online-video-
 title: 在线视频播放卡顿优化
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(ArkTS) > 媒体开发实践 > 在线视频播放卡顿优化
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:54+08:00
+scraped_at: 2026-12-19T07:28:18+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:4720f83b4eb1341c6e1ca33f7c6b89af7c053463856d120c066b0d8fb554fdb6
+content_hash: sha256:6262fff28d4d2f9ffcbf2cadd6985fa05bf88d4c29c5d231e6f4fbb2ca5defe6
 ---
 
 ## 概述
@@ -23,7 +23,7 @@ content_hash: sha256:4720f83b4eb1341c6e1ca33f7c6b89af7c053463856d120c066b0d8fb55
 
 **图 1** 缓冲区原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/WmxLoiG6TyGPC8FS3ua-MA/zh-cn_image_0000002834465747.png?HW-CC-KV=V1&HW-CC-Date=20261215T145753Z&HW-CC-Expire=31536000000&HW-CC-Sign=233661124ABE129C28E23B4C293270DBAE62CA934C56EFE379B2920ED523F3E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/4JEeWfscQtSY-lcZEqhuOg/zh-cn_image_0000002810524534.png?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=10746A5B9673E64E7F8DD01F346FA0A6CA9337AE07E47C3FF0ED351E76945285)
 
 如上图所示：
 
@@ -59,7 +59,7 @@ AVPlayer的缓冲区工作原理如下：
 
 **图 2** 多码率流切换示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/FLVngCkRTh2K67noWC4OEA/zh-cn_image_0000002806145996.png?HW-CC-KV=V1&HW-CC-Date=20261215T145753Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FCAA225ECEA63F44A973A5D08FE7D588FEB9EC0ED6192A78A45A8533CAFBB23)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/nbZDAKsqSLC5IYMu3HniVw/zh-cn_image_0000002838484467.png?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=6627F76E0EC2ADB6AE285E6788D9B86B6FE642E9772FDFA5244A1FF4D9385C59)
 
 如上图所示：
 
@@ -144,7 +144,7 @@ public async initAVPlayer(id: string, source: media.MediaSource, strategy: media
 
 **图 3** 视频卡顿率折线图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/DuIc_UsTRK64ZURnH0-DwQ/zh-cn_image_0000002834385757.png?HW-CC-KV=V1&HW-CC-Date=20261215T145753Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8179320DF5EFC375FEC767AA0B5B7B6B81BBA05668189C563FEF32CF7F82E74)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/YghtQmNESeaCCTi2A_NHJQ/zh-cn_image_0000002810364540.png?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8A98B83C0B77A908E3A05BDD9D4F96537D48C7F4158891AFCB54D61A8DA77D2)
 
 从实验数据可以看出，当媒体文件大小超过可设置的缓冲区最大值时，缓冲区越大，视频卡顿率越低，将缓冲区设置为最大值20MB，可最大程度减少视频卡顿。
 
@@ -166,7 +166,7 @@ AVPlayer当前默认支持HLS/DASH视频流的码率自适应调节，但此功�
 
 **图 4** 码率调整策略示例流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/zfikLOMJTwOMRCA7W2DlPg/zh-cn_image_0000002805986068.png?HW-CC-KV=V1&HW-CC-Date=20261215T145753Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B75C509269ED06FFB423DAAA3358395FBE6726C847BE8113B115702F7200E67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/tIIF5xxPQUeBA5fNOOzC5g/zh-cn_image_0000002838524437.png?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=03DC1299B34E214AA2277708E62686FE26AEA8AD1773B9EED4F88C04606BAB82)
 
 1. 注册码率信息相关回调，包括on('availableBitrates')、on('bitrateDone')、on('videoSizeChange')。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 申请解约
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 支付并签约 > 申请解约
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:07+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:53f759146df99b04cef38ea06e7a633c5e3877b5f8e6222755816343e6687621
+scraped_at: 2026-12-19T07:34:57+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:3c29fd79a8bc72d15795ea48081beaa27debd01dce47d1d0835b875d8d93edc5
 ---
 
 ## 功能介绍
@@ -48,7 +48,7 @@ content_hash: sha256:53f759146df99b04cef38ea06e7a633c5e3877b5f8e6222755816343e66
 
 ## 请求示例
 
-```json
+```http
 POST /api/v1/partner/contract/unsign HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151442062977847","time":1684132926969,"authId":"120291744647139***","headerSign":"BpOBa8o+gJnKG+vHVI7u8gz7SWuCR/ZWHvhcY5a+l1C65Jl/4EECjXDdooYZoBXgpRlnzgV*******************8E+75YpdApZ/hz5MJuTp/gsuqJFgNcAAMR0dOXqKJV27fPLsl22UWFoqcG/V9OyGWdFHEwM9ZgYZo6QUDkJCtAfqUSYE2Z6uImuufUvJnLJlRqtnqpifK8h6cFIcj87bW+OU+svQhuaaM1gLDenNWKv=","bodySign":"llCc0hjneLGAr7JgEs7mTOR1cf5odyjyuKR9A8k5pH3z/xT*******************a1OqSllyTXFiHmqYaDZH0+H0hxrEid4UvYtsmmkzy95l+1ZiCv+1S3W42T9jYJWEc5C5Wz"}
@@ -84,7 +84,7 @@ Accept: application/json
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

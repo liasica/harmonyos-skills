@@ -3,22 +3,24 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/screentimegua
 title: 停止策略
 breadcrumb: 指南 > 应用服务 > Screen Time Guard Kit（屏幕时间守护服务） > 守护策略管理 > 停止策略
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:22+08:00
-doc_updated_at: 2026-09-24
-content_hash: sha256:8cfaa6a2b74980326ab9aa7d711738e09165cc849ee71ab895d718c038b1c30c
+scraped_at: 2026-12-19T07:28:51+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:541781a2a9e7a59412ff27c6959dc2e195b44d58096f80b0724528abbe2a454f
 ---
 
 ## 场景介绍
 
-当管控应用希望停止某个管控策略时，可以调用停止管控策略的接口。根据参数中传入的策略名，应用可以停止对应管控策略。一旦策略被停止，系统将不再根据该规则对用户的屏幕使用行为进行管控。
+当管控应用希望停止某个管控策略时，可以调用停止管控策略的接口。根据参数中传入的策略名，管控应用可以停止对应管控策略。一旦策略被停止，系统将不再依据该规则对用户的屏幕使用行为进行管控。
+
+例如，在用户主动取消某项屏幕使用限制或在特定条件下临时关闭策略时，可通过调用此接口实现。该功能适用于需要动态调整策略的场景，帮助开发者灵活控制用户屏幕使用时长，提升用户体验。
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/4Q4xmP5HQyyWSo666D_gaw/zh-cn_image_0000002834386391.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=D32DFED674A08A9C77ADE2A4745FE4CFCB3B832CDD9D4E2FA8D190E03D2C925E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/CHtIE6hsRhWYZJwFK8oaKg/zh-cn_image_0000002810365170.png?HW-CC-KV=V1&HW-CC-Date=20261218T232851Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC607A85AB016D3E67D15F5ABA698E4C565B7CD871BC1D42A677870132D2E920)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/RrPTz046QTSpXSESSd7iLg/zh-cn_image_0000002805986702.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2B723517ACDFE93E45E606765FF093E6E7566B7ADC7826B90392150FE8DD5A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/-YuK8LH7RTGOOIWvKY8vHA/zh-cn_image_0000002838525069.png?HW-CC-KV=V1&HW-CC-Date=20261218T232851Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F985EDFDD5F2DAA3A3F42C8B5A935E6F074BA589A30599BDE33F6A31ECF698F)
 
 流程说明：
 

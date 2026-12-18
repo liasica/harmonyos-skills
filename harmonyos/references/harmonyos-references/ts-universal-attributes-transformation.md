@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 图形变换
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 视效与模糊 > 图形变换
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:55+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:7cf9955d2266cd6a6afe539cf0dccb0dea2bb34658cd9e4fca47d93d519b974d
+scraped_at: 2026-12-19T07:30:38+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:1f6cfbdcb946dbc3f25a61bafbbe3f61097684e62023885e8dc35c634d03fde5
 ---
 
 用于对组件进行旋转、平移、缩放、矩阵变换等操作。
@@ -34,7 +34,7 @@ rotate(value: RotateOptions): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [RotateOptions](ts-universal-attributes-transformation.md#rotateoptions对象说明) | 是 | 可使组件在以组件左上角为坐标原点的[组件坐标系](../harmonyos-guides/arkui-glossary.md#组件坐标系)中进行旋转（坐标系如下图所示）。其中，(x, y, z)指定一个矢量，作为旋转轴。  旋转轴和旋转中心点都基于坐标系设定，组件发生位移时，坐标系不会随之移动。  默认值: 在x、y、z都不指定时，x、y、z的默认值分别为0、0、1。指定了x、y、z任何一个值时，x、y、z中未指定的值默认为0。  {  centerX: '50%',  centerY: '50%',  centerZ: 0,  perspective: 0  }  centerX、centerY、centerZ的单位为vp，perspective的单位为px |
+| value | [RotateOptions](ts-universal-attributes-transformation.md#rotateoptions对象说明) | 是 | 可使组件在以组件左上角为坐标原点的[组件坐标系](../harmonyos-guides/arkui-glossary.md#component-coordinate-system组件坐标系)中进行旋转（坐标系如下图所示）。其中，(x, y, z)指定一个矢量，作为旋转轴。  旋转轴和旋转中心点都基于坐标系设定，组件发生位移时，坐标系不会随之移动。  默认值: 在x、y、z都不指定时，x、y、z的默认值分别为0、0、1。指定了x、y、z任何一个值时，x、y、z中未指定的值默认为0。  {  centerX: '50%',  centerY: '50%',  centerZ: 0,  perspective: 0  }  centerX、centerY、centerZ的单位为vp，perspective的单位为px |
 
 **返回值：**
 
@@ -60,7 +60,7 @@ rotate(options: Optional<RotateOptions>): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| options | [Optional](ts-universal-attributes-custom-property.md#optionalt)<[RotateOptions](ts-universal-attributes-transformation.md#rotateoptions对象说明)> | 是 | 可使组件在以组件左上角为坐标原点的[组件坐标系](../harmonyos-guides/arkui-glossary.md#组件坐标系)中进行旋转（坐标系如下图所示）。其中，（x, y, z）指定一个矢量，作为旋转轴。  旋转轴和旋转中心点都基于坐标系设定，组件发生位移时，坐标系不会随之移动。  默认值: 在x、y、z都不指定时，x、y、z的默认值分别为0、0、1。指定了x、y、z任何一个值时，x、y、z中未指定的值默认为0。  {  centerX: '50%',  centerY: '50%',  centerZ: 0,  perspective: 0  }  centerX、centerY、centerZ的单位为vp，perspective的单位为px  。  当options的值为undefined时，恢复为无旋转效果。 |
+| options | [Optional](ts-universal-attributes-custom-property.md#optionalt)<[RotateOptions](ts-universal-attributes-transformation.md#rotateoptions对象说明)> | 是 | 可使组件在以组件左上角为坐标原点的[组件坐标系](../harmonyos-guides/arkui-glossary.md#component-coordinate-system组件坐标系)中进行旋转（坐标系如下图所示）。其中，（x, y, z）指定一个矢量，作为旋转轴。  旋转轴和旋转中心点都基于坐标系设定，组件发生位移时，坐标系不会随之移动。  默认值: 在x、y、z都不指定时，x、y、z的默认值分别为0、0、1。指定了x、y、z任何一个值时，x、y、z中未指定的值默认为0。  {  centerX: '50%',  centerY: '50%',  centerZ: 0,  perspective: 0  }  centerX、centerY、centerZ的单位为vp，perspective的单位为px  。  当options的值为undefined时，恢复为无旋转效果。 |
 
 **返回值：**
 
@@ -86,7 +86,7 @@ rotate(options: Optional<RotateOptions | RotateAngleOptions>): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| options | [Optional](ts-universal-attributes-custom-property.md#optionalt)<[RotateOptions](ts-universal-attributes-transformation.md#rotateoptions对象说明) | [RotateAngleOptions](ts-universal-attributes-transformation.md#rotateangleoptions20对象说明)> | 是 | RotateOptions可使组件在以组件左上角为坐标原点的[组件坐标系](../harmonyos-guides/arkui-glossary.md#组件坐标系)中进行旋转（坐标系如下图所示）。其中，(x, y, z)指定一个矢量，作为旋转轴。  旋转轴和旋转中心点都基于[组件坐标系](../harmonyos-guides/arkui-glossary.md#组件坐标系)设定，组件发生位移时，坐标系不会随之移动。  默认值：在x、y、z都不指定时，x、y、z的默认值分别为0、0、1。指定了x、y、z任何一个值时，x、y、z中未指定的值默认为0。  {  centerX: '50%',  centerY: '50%',  centerZ: 0,  perspective: 0  }  RotateAngleOptions可使组件在以组件左上角为坐标原点的[组件坐标系](../harmonyos-guides/arkui-glossary.md#组件坐标系)中进行旋转（坐标系如下图所示）。其中，(angleX, angleY, angleZ)指定三个轴方向上的旋转角。  旋转中心点都基于[组件坐标系](../harmonyos-guides/arkui-glossary.md#组件坐标系)设定，组件发生位移时，坐标系不会随之移动。  默认值：  {  angleX:0,  angleY:0,  angleZ:0,  centerX: '50%',  centerY: '50%',  centerZ: 0,  perspective: 0  }    当options的值为undefined时，恢复为无旋转效果。 |
+| options | [Optional](ts-universal-attributes-custom-property.md#optionalt)<[RotateOptions](ts-universal-attributes-transformation.md#rotateoptions对象说明) | [RotateAngleOptions](ts-universal-attributes-transformation.md#rotateangleoptions20对象说明)> | 是 | RotateOptions可使组件在以组件左上角为坐标原点的[组件坐标系](../harmonyos-guides/arkui-glossary.md#component-coordinate-system组件坐标系)中进行旋转（坐标系如下图所示）。其中，(x, y, z)指定一个矢量，作为旋转轴。  旋转轴和旋转中心点都基于[组件坐标系](../harmonyos-guides/arkui-glossary.md#component-coordinate-system组件坐标系)设定，组件发生位移时，坐标系不会随之移动。  默认值：在x、y、z都不指定时，x、y、z的默认值分别为0、0、1。指定了x、y、z任何一个值时，x、y、z中未指定的值默认为0。  {  centerX: '50%',  centerY: '50%',  centerZ: 0,  perspective: 0  }  RotateAngleOptions可使组件在以组件左上角为坐标原点的[组件坐标系](../harmonyos-guides/arkui-glossary.md#component-coordinate-system组件坐标系)中进行旋转（坐标系如下图所示）。其中，(angleX, angleY, angleZ)指定三个轴方向上的旋转角。  旋转中心点都基于[组件坐标系](../harmonyos-guides/arkui-glossary.md#component-coordinate-system组件坐标系)设定，组件发生位移时，坐标系不会随之移动。  默认值：  {  angleX:0,  angleY:0,  angleZ:0,  centerX: '50%',  centerY: '50%',  centerZ: 0,  perspective: 0  }    当options的值为undefined时，恢复为无旋转效果。 |
 
 **返回值：**
 
@@ -110,7 +110,7 @@ translate(value: TranslateOptions): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [TranslateOptions](ts-universal-attributes-transformation.md#translateoptions对象说明) | 是 | 可使组件在以组件左上角为坐标原点的[组件坐标系](../harmonyos-guides/arkui-glossary.md#组件坐标系)中进行移动（坐标系如下图所示）。其中，x、y、z的值分别表示在对应轴移动的距离，值为正时表示向对应轴的正向移动，值为负时表示向对应轴的反向移动。移动距离支持数字和字符串（比如'10px'，'10%'）两种类型。  默认值：  {  x: 0,  y: 0,  z: 0  }  单位：vp    **说明：**  z轴方向移动时由于观察点位置不变，z的值接近观察点组件会有放大效果，远离则缩小。 |
+| value | [TranslateOptions](ts-universal-attributes-transformation.md#translateoptions对象说明) | 是 | 可使组件在以组件左上角为坐标原点的[组件坐标系](../harmonyos-guides/arkui-glossary.md#component-coordinate-system组件坐标系)中进行移动（坐标系如下图所示）。其中，x、y、z的值分别表示在对应轴移动的距离，值为正时表示向对应轴的正向移动，值为负时表示向对应轴的反向移动。移动距离支持数字和字符串（比如'10px'，'10%'）两种类型。  默认值：  {  x: 0,  y: 0,  z: 0  }  单位：vp    **说明：**  z轴方向移动时由于观察点位置不变，z的值接近观察点组件会有放大效果，远离则缩小。 |
 
 **返回值：**
 
@@ -136,7 +136,7 @@ translate(translate: Optional<TranslateOptions>): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| translate | [Optional](ts-universal-attributes-custom-property.md#optionalt)<[TranslateOptions](ts-universal-attributes-transformation.md#translateoptions对象说明)> | 是 | 可使组件在以组件左上角为坐标原点的[组件坐标系](../harmonyos-guides/arkui-glossary.md#组件坐标系)中进行移动（坐标系如下图所示）。其中，x，y，z的值分别表示在对应轴移动的距离，值为正时表示向对应轴的正向移动，值为负时表示向对应轴的反向移动。移动距离支持数字和字符串（比如'10px'，'10%'）两种类型。  默认值：  {  x: 0,  y: 0,  z: 0  }  单位：vp    **说明：**  z轴方向移动时由于观察点位置不变，z的值接近观察点组件会有放大效果，远离则缩小。    当translate的值为undefined时，恢复为无平移效果。 |
+| translate | [Optional](ts-universal-attributes-custom-property.md#optionalt)<[TranslateOptions](ts-universal-attributes-transformation.md#translateoptions对象说明)> | 是 | 可使组件在以组件左上角为坐标原点的[组件坐标系](../harmonyos-guides/arkui-glossary.md#component-coordinate-system组件坐标系)中进行移动（坐标系如下图所示）。其中，x，y，z的值分别表示在对应轴移动的距离，值为正时表示向对应轴的正向移动，值为负时表示向对应轴的反向移动。移动距离支持数字和字符串（比如'10px'，'10%'）两种类型。  默认值：  {  x: 0,  y: 0,  z: 0  }  单位：vp    **说明：**  z轴方向移动时由于观察点位置不变，z的值接近观察点组件会有放大效果，远离则缩小。    当translate的值为undefined时，恢复为无平移效果。 |
 
 **返回值：**
 
@@ -299,7 +299,7 @@ type Matrix4Transit = import('../api/@ohos.matrix4').default.Matrix4Transit
 | centerX | number | string | 否 | 是 | 变换中心点x轴坐标。表示组件变换中心点（即锚点）的x方向坐标。取值可为string类型，支持数字字符串和百分比字符串，如'50'，'50%'。取值范围：(-∞, +∞)。默认值：'50%'。  单位：vp  **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。 |
 | centerY | number | string | 否 | 是 | 变换中心点y轴坐标。表示组件变换中心点（即锚点）的y方向坐标。类型为string时，形式参考[Length](ts-types.md#length)的string类型。取值示例：'50'、'50%'。取值范围：(-∞, +∞)。默认值：'50%'。  单位：vp  **卡片能力：** 从API version 10开始，该接口支持在ArkTS卡片中使用。 |
 | centerZ10+ | number | 否 | 是 | z轴锚点，即3D旋转中心点的z轴分量。  默认值：0  单位：vp  **卡片能力：** 从API version 10开始，该接口支持在ArkTS卡片中使用。  **模型约束：** 此接口仅可在Stage模型下使用。 |
-| perspective10+ | number | 否 | 是 | 相机放置的z轴坐标。取值范围：(-∞, +∞)。数值大小表示视距，即相机到z=0平面的距离。取值的正负决定了相机观察的方向。当perspective=0，系统会自动计算适合的相机z轴位置，计算得到的z轴位置为负数。  旋转轴和旋转中心点都基于[组件坐标系](../harmonyos-guides/arkui-glossary.md#组件坐标系)设定，组件发生位移时，坐标系不会随之移动。  默认值：0  单位：px  **卡片能力：** 从API version 10开始，该接口支持在ArkTS卡片中使用。  **模型约束：** 此接口仅可在Stage模型下使用。 |
+| perspective10+ | number | 否 | 是 | 相机放置的z轴坐标。取值范围：(-∞, +∞)。数值大小表示视距，即相机到z=0平面的距离。取值的正负决定了相机观察的方向。当perspective=0，系统会自动计算适合的相机z轴位置，计算得到的z轴位置为负数。  旋转轴和旋转中心点都基于[组件坐标系](../harmonyos-guides/arkui-glossary.md#component-coordinate-system组件坐标系)设定，组件发生位移时，坐标系不会随之移动。  默认值：0  单位：px  **卡片能力：** 从API version 10开始，该接口支持在ArkTS卡片中使用。  **模型约束：** 此接口仅可在Stage模型下使用。 |
 
 ## RotateAngleOptions20+对象说明
 
@@ -325,7 +325,7 @@ type Matrix4Transit = import('../api/@ohos.matrix4').default.Matrix4Transit
 | centerX | number | string | 否 | 是 | 变换中心点x轴坐标。表示组件变换中心点（即锚点）的x方向坐标。类型为string时，形式参考[Length](ts-types.md#length)的string类型。取值示例：'50'、'50%'。  单位：vp  默认值：'50%'  取值范围：(-∞, +∞) |
 | centerY | number | string | 否 | 是 | 变换中心点y轴坐标。表示组件变换中心点（即锚点）的y方向坐标。类型为string时，形式参考[Length](ts-types.md#length)的string类型。取值示例：'50'、'50%'。  单位：vp  默认值：'50%'  取值范围：(-∞, +∞) |
 | centerZ | number | 否 | 是 | z轴锚点，即3D旋转中心点的z轴分量。  默认值：0  单位：vp  取值范围：(-∞, +∞) |
-| perspective | number | 否 | 是 | 相机放置的z轴坐标。数值大小表示视距，即相机到z=0平面的距离。取值的正负决定了相机观察的方向。当perspective=0，系统会自动计算相机z轴位置，计算得到的z轴位置为负数。  旋转轴和旋转中心点都基于[组件坐标系](../harmonyos-guides/arkui-glossary.md#组件坐标系)设定，组件发生位移时，坐标系不会随之移动。  默认值：0  单位：px  取值范围：(-∞, +∞) |
+| perspective | number | 否 | 是 | 相机放置的z轴坐标。数值大小表示视距，即相机到z=0平面的距离。取值的正负决定了相机观察的方向。当perspective=0，系统会自动计算相机z轴位置，计算得到的z轴位置为负数。  旋转轴和旋转中心点都基于[组件坐标系](../harmonyos-guides/arkui-glossary.md#component-coordinate-system组件坐标系)设定，组件发生位移时，坐标系不会随之移动。  默认值：0  单位：px  取值范围：(-∞, +∞) |
 
 ## TranslateOptions对象说明
 
@@ -415,7 +415,7 @@ struct TransformExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/ceGYUrH0R7yYjtyQ93B_pQ/zh-cn_image_0000002834386809.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=491D464D2494AEE895B4DB700029C386D4E1B5FB7EA9A1AF9B9B010C13BD25E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/-FvnZmNZSTuMPR_08D088Q/zh-cn_image_0000002810365582.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=A355BE5166563D787B45740D07C4E8FB4CE50D79767442881B88CC7FA2A6833A)
 
 ### 示例2（设置旋转视距）
 
@@ -459,7 +459,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/C55_9ichRHa3OK57Q_o2ZQ/zh-cn_image_0000002805987118.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=07EFF02F64BBA7733BCBE6A0F13EA71E964CDA1475136431031D2114C45728BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/ZgEdUqD6SmKLmYO7JeBQCA/zh-cn_image_0000002838525481.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=B090A0AE13E5204C652B62D79F7800D4EA876BE26E82C580FB0D447392568623)
 
 ### 示例3（按中心点旋转）
 
@@ -533,7 +533,7 @@ struct MatrixExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/2NNk_aFfS7SuZWR5uaSQIA/zh-cn_image_0000002834466803.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD22CD1C2D966206799E41498DE383BA7EB31878BA1515BD5B678FB3EC7E6D45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/AdPJjUrlTG2AfleNGsW_Zg/zh-cn_image_0000002810525578.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BE183D9A461C5BBEBE997EBAC7357EFE8080BB1A301F33257C98A2B97E9C58F)
 
 ### 示例4（通过transform3D实现图形变换）
 
@@ -571,7 +571,7 @@ struct Transform3DExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/tUDya6zeS_iZRmv0NVIxDQ/zh-cn_image_0000002806147050.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E470835F63146F981B46694D0C7AC95B0CBDDD379B9FABCE0DB3536827FE0F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ikJvBrF8SFiNOhgUPX_bAQ/zh-cn_image_0000002838485511.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F61A7FCCBCC4613F34525F952F2881B82A463628CCC4F1133C646264D70442D)
 
 ### 示例5（按各轴旋转角的方式实现旋转）
 
@@ -612,4 +612,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/qn98_7v3ROiMSbk-190Zrg/zh-cn_image_0000002834386811.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=A30A89CFEF185BD9EE18EAC52E427B4DD4B743B5D4572C8AB5342F5BA4DE515F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Ry8q02VVQkWZFUB-IdIgVQ/zh-cn_image_0000002810365584.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=5471FA43D6F35A5856EB407CF516BB469538A804E5C937B098F802F5C49DFD6E)

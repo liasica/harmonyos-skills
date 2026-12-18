@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-languag
 title: 基本运算符
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > ArkTS语法 > 基本运算符
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:18:58+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:389656b979fc208520b63dac1065900c9b1f27617dea01b49f521a5a1a703a08
+scraped_at: 2026-12-19T07:26:56+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:9e5fcc3c0f3414a4d5175b6a0a7a11fb351f879d8719ef27f0a6f3825dabe0d8
 ---
 
 ArkTS提供丰富的运算符用于数据运算、逻辑判断和赋值操作。复合赋值与逻辑赋值运算符、运算符的优先级和结合性，统一在[高级运算符](arkts-language-guide-advanced-operators.md)中介绍。
@@ -62,7 +62,7 @@ another.x = 30;    // point.x也变为30
 
 ## 算术运算符
 
-算术运算符包括加（+）、减（-）、乘（\*）、除（/）、取余（%）以及递增递减（++/--）。
+算术运算符包括加（+）、减（-）、乘（\*）、除（/）、取余（%）、一元负号（-）、指数（\*\*）以及递增递减（++/--）。
 
 ### 加法运算符 (+)
 
@@ -165,6 +165,26 @@ let power: number = base ** exponent;  // 8 (2^3)
 
 let square: number = 5 ** 2;   // 25
 let cube: number = 3 ** 3;     // 27
+```
+
+### 递增递减运算符 (++/--)
+
+递增（++）和递减（--）对数值加1或减1，前置先变后用、后置先用后变。
+
+```typescript
+let decrCount: number = 5;
+
+// 前置递增：先增加，再使用
+let preInc: number = ++decrCount;  // decrCount=6, preInc=6
+
+// 后置递增：先使用，再增加
+let postInc: number = decrCount++; // decrCount=7, postInc=6
+
+// 前置递减
+let preDec: number = --decrCount;  // decrCount=6, preDec=6
+
+// 后置递减
+let postDec: number = decrCount--; // decrCount=5, postDec=6
 ```
 
 ## 比较运算符
@@ -477,26 +497,6 @@ function expensiveDefault(): string {
 
 let provided: string | null = 'text';
 let circuitResult2: string = provided ?? expensiveDefault();  // 不执行expensiveDefault
-```
-
-## 递增递减运算符
-
-递增（++）和递减（--）对数值加1或减1，前置先变后用、后置先用后变。
-
-```typescript
-let decrCount: number = 5;
-
-// 前置递增：先增加，再使用
-let preInc: number = ++decrCount;  // decrCount=6, preInc=6
-
-// 后置递增：先使用，再增加
-let postInc: number = decrCount++; // decrCount=7, postInc=6
-
-// 前置递减
-let preDec: number = --decrCount;  // decrCount=6, preDec=6
-
-// 后置递减
-let postDec: number = decrCount--; // decrCount=5, postDec=6
 ```
 
 ## 可选链运算符

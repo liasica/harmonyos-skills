@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.util.Stack (线性容器Stack)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util.Stack (线性容器Stack)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:12+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:2d50e6624b413807f9125603e87b37252267858e7f23820cae57a53bd0f20ffd
+scraped_at: 2026-12-19T07:30:19+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:68ab36bbb9576085100d22092ee1d587d6bcfba7c71847927a5ca1ccf97ce101
 ---
 
 Stack基于数组的数据结构实现，特点是先进后出，只能在一端进行数据的插入和删除。
@@ -20,9 +20,8 @@ Stack和[Queue](js-apis-queue.md)相比，Queue基于循环队列实现，在尾
 
 **说明** 
 
-本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
+* 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
 
 ## 导入模块
 

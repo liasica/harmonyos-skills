@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotati
 title: 适配相机旋转角度(C/C++)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(C/C++) > 相机旋转 > 适配相机旋转角度(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:51+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b0145d8c86ef0202aaa7c0f30377f675ff1689d37b52fb663f4e2f101bc2183a
+scraped_at: 2026-12-19T07:28:14+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:0bfbda2c84d9d2e20dcc5ecadcb8504d8db7956f92b44dfd5e373e6666404e56
 ---
 
 屏幕处于不同的屏幕状态时，原始图像需旋转不同的角度，以确保图像在合适的方向显示，效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/jWBr25wYSGePe2FIqqIWTQ/zh-cn_image_0000002834385713.png?HW-CC-KV=V1&HW-CC-Date=20261215T145751Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC3231CF55E23528458DD4437F401CB1EF9A3E18573F0699D784E1F07463574C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/LHEQc3obQm-bWmj5yIJArQ/zh-cn_image_0000002810364498.png?HW-CC-KV=V1&HW-CC-Date=20261218T232814Z&HW-CC-Expire=31536000000&HW-CC-Sign=57F9FCCBE6126B001053441DB1A7B4DFE749D30E91C9C7C2EE093BAF5C9E27A7)
 
 本开发指导将指导开发者在预览、拍照、录像等不同场景下，如何适配相机的旋转角度。
 
@@ -397,7 +397,7 @@ int32_t CalDeviceDegree()
 
 ## 实现相机无损出图
 
-在部分折叠屏设备上，[不同折叠状态](../harmonyos-references/js-apis-display.md#foldstatus10)下的[设备自然方向](camera-rotation-term-native.md#设备自然方向)会发生改变，导致不同折叠状态下的[相机镜头安装角度](camera-rotation-term-native.md#相机镜头安装角度)不同。为了屏蔽不同设备间的差异，使得不同折叠状态下的相机镜头安装角度一致，系统会自动调整部分折叠状态下的相机采集图像方向（通过旋转裁切的方式）和相机镜头安装角度，因此会存在视场角（Field of View, FOV）损失，可能会导致相机预览、拍照、录像可见范围降低，因此如果需要实现相机无损出图，可以通过[OH\_CameraInput\_UsePhysicalCameraOrientation](../harmonyos-references/capi-camera-manager-h.md#oh_cameramanager_createcamerainput)接口来实现相机无损出图。具体方式如下：
+在部分折叠屏设备上，[不同折叠状态](../harmonyos-references/js-apis-display.md#foldstatus10)下的[设备自然方向](camera-rotation-term-native.md#设备自然方向)会发生改变，导致不同折叠状态下的[相机镜头安装角度](camera-rotation-term-native.md#相机镜头安装角度)不同。为了屏蔽不同设备间的差异，使得不同折叠状态下的相机镜头安装角度一致，系统会自动调整部分折叠状态下的相机采集图像方向（通过旋转裁切的方式）和相机镜头安装角度，因此会存在视场角（Field of View, FOV）损失，可能会导致相机预览、拍照、录像可见范围降低，因此如果需要实现相机无损出图，可以通过[OH\_CameraInput\_UsePhysicalCameraOrientation](../harmonyos-references/capi-camera-input-h.md#oh_camerainput_usephysicalcameraorientation)接口来实现相机无损出图。具体方式如下：
 
 设备是否支持无损出图，首先需要确认设备的相机镜头安装角度是否可变，可以通过[OH\_CameraInput\_IsPhysicalCameraOrientationVariable](../harmonyos-references/capi-camera-input-h.md#oh_camerainput_isphysicalcameraorientationvariable)接口查询。
 

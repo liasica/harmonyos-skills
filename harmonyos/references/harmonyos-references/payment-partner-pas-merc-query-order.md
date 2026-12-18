@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 通过mercOrderNo查询订单信息
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 支付并签约 > 查询支付订单 > 通过mercOrderNo查询订单信息
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:07+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:00d39cc924afcd4fbc3d139f767b6a1ed9d16b071a054250f91e9524e2539d2f
+scraped_at: 2026-12-19T07:34:57+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:e0c460ff47ab9ee0fb6572b1b94ac38ff47db5bdd1a202b06244cda360a6556a
 ---
 
 ## 功能介绍
@@ -53,7 +53,7 @@ resultCode返回“000000”表示查询支付订单成功，不代表支付订�
 
 ## 请求示例
 
-```json
+```http
 GET /api/v2/partner/aggr/transactions/merc-orders/{mercOrderNo} HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151047578634337","time":1684118877557,"authId":"120291744647139***","headerSign":"FB0vzUONHsvsurnKHZhc4*******************sZ3oJYeLt/4Da5n3DLXlSKYFmE=","bodySign":"DDRuPlG/QFb3OQTNHLIOaNFKnQ********************kvvni+9cVmsqHir0bRFLANqqh2zyzv4="}
@@ -95,7 +95,7 @@ PayMercAuth: {"callerId":"10132120***","traceId":"202305151047578634337","time":
 
 ## 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

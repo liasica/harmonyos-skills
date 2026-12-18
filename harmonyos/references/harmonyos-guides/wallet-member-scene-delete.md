@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-member
 title: 删除会员卡
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 会员卡 > 开发场景 > 删除会员卡
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:23+08:00
+scraped_at: 2026-12-19T07:28:53+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:ffcc4c80cb018be0fe8a65a57f0b1b4703156e09eea62d79d15c43480978d095
+content_hash: sha256:41f81881769b0f15feeec84536dc39c390150438bee3884cfb739e59511ce38c
 ---
 
 用户主动删除，将会员卡从钱包中移除。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/bRKR8fs0RRW0ssye9hLYXg/zh-cn_image_0000002805986754.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=67CD307C1384BF85967B2BDB27B35D11744F2C22319A11AA0E785E217BB26AE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/0GI2aa_bRCibkQH4nNr3Gw/zh-cn_image_0000002838525121.png?HW-CC-KV=V1&HW-CC-Date=20261218T232853Z&HW-CC-Expire=31536000000&HW-CC-Sign=D97F4B877ED1FCBDC219A06D7784D5927F79250426BFFD96031A88A2708B9CCC)
 
 ## 服务端开发
 

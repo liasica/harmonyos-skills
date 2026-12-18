@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/privacy-compu
 title: 隐私计算简介
 breadcrumb: 指南 > 系统 > 安全 > Data Protection Kit（数据保护服务） > 隐私计算 > 隐私计算简介
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:53+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:8601da7af75e70f2c100586b91a12169ea1a7c0bfe742d2de0dd417a8ddadc86
+scraped_at: 2026-12-19T07:27:39+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:54e3c87741cfc034fd8bf7b12e06dbd56e6646755369ea9c63aab46250727839
 ---
 
 ## 介绍
@@ -23,7 +23,7 @@ content_hash: sha256:8601da7af75e70f2c100586b91a12169ea1a7c0bfe742d2de0dd417a8dd
 2. 响应端调用[privacySearch()](../harmonyos-references/js-apis-privacycomputation.md#privacycomputationprivacysearch)，根据隐私目标在数据集上执行隐私搜索，返回结果密文。
 3. 发起端调用[getSearchResult()](../harmonyos-references/js-apis-privacycomputation.md#privacycomputationgetsearchresult)解密结果密文，得到是否命中及匹配项的附加值。
 
-具体的协议开发步骤，参见[使用PSI协议进行隐私集合求交](privacy-computation-psi.md)和[使用PIR协议进行隐私信息检索](privacy-computation-pir.md)。
+本功能建议用于即时场景，不建议生成隐私目标和解密结果密文之间存在过长的时间间隔。具体的协议开发步骤，参见[使用PSI协议进行隐私集合求交](privacy-computation-psi.md)和[使用PIR协议进行隐私信息检索](privacy-computation-pir.md)。
 
 ## 基本概念
 

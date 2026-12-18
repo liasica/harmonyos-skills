@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-mak
 title: makeObserved接口：将非观察数据变为可观察数据
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 辅助接口 > makeObserved接口：将非观察数据变为可观察数据
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:59+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:b0b109320e88e4fdcd577a2ae5437f93be71f89aac77bd4621dc381c653614f1
+scraped_at: 2026-12-19T07:27:11+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:71028a47aafa8959b184431e53057c4eee2adc3cd20f2c20c3c86f27e1eed6ec
 ---
 
 为了将普通不可观察数据变为可观察数据，开发者可以使用[makeObserved接口](../harmonyos-references/js-apis-statemanagement.md#makeobserved)。
@@ -110,7 +110,7 @@ makeObserved可以在@Trace无法标记的情况下使用。在阅读本文档�
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/paUsQRnGR9KI853bsIVyEw/zh-cn_image_0000002805984756.png?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA95A072517C98FCA1FCF50038DADCA6C15A06ABB8F623EF45A9EA9032DFA7D9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/WXCKZJYNTf2fOeene7_AFA/zh-cn_image_0000002810363230.png?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=02868B474795D36D24F0B78A949EA1D6BF9A329AC240B94C8B6C2393D9D34B10)
 
 ### makeObserved仅对入参对象进行深度观察
 
@@ -158,7 +158,7 @@ struct Page2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/IAF17OojRZu5tGUQl313Vg/zh-cn_image_0000002834464443.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A9B4316CA2076AE49ACE51C4F4FEE8F6B6552352C3450A72C238576D03FCF4A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/-tdIedHgRTKbFY9AefPYhQ/zh-cn_image_0000002838523129.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9241B6E37CFD59A73D4683E4E3FB94F25BD9404DA8E673A0656EF1A8AF767DF)
 
 ## 支持类型和观察变化
 
@@ -172,7 +172,7 @@ struct Page2 {
 
 ### 观察变化
 
-* makeObserved传入内置类型或collections类型的实例时，可以观测其API带来的变化：
+* makeObserved传入内置类型（Array、Map、Set、Date）或collections类型的实例时，可以观测其API带来的变化：
 
   | 类型 | 可观测变化的API |
   | --- | --- |
@@ -269,7 +269,7 @@ struct Page3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/ODxk0bURT5yhILz-8dnxNw/zh-cn_image_0000002806144692.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=20103AFDB6308160BD0855678BC084EF94E88FB7E718C4BEDC0B9BC080510C1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/EVt1TLVmTcaWi_7PrklaZg/zh-cn_image_0000002810523224.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=B69A05AEE589D4241A7F1B1DD66D53AF1DD50B1A0EE0003B01883F40F2C3BF12)
 
 需要注意：数据的构建和处理可以在子线程中完成，但有观察能力的数据不能传给子线程，只有在主线程里才可以操作可观察的数据。所以上述例子中只是将this.send的属性name传给子线程操作。
 
@@ -439,7 +439,7 @@ struct Page4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/spfgvFcMTrilAGQNUaDEAg/zh-cn_image_0000002834384451.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=740D0631C1ED454FF5F81EB111107686DC6941E87C9E7172876EF1213B97E101)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/ghVGx9HiS7C_Is_lTmVPAw/zh-cn_image_0000002838483159.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=121BF22F56BADF5D318DA0B40892B7CC2827B36B9E9D974E785CD1E43E657E13)
 
 **collections.Map**
 
@@ -508,7 +508,7 @@ struct Page5 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/cfDrcGLAQXKyVxONs7VLgA/zh-cn_image_0000002805984758.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=22B2F7C67D8A245FB284DF77445FD89C33ED1E9993A7BB6ABD064558EDE70773)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/_HxCfbQNSeWCvF0gA0axQQ/zh-cn_image_0000002810363232.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=93DCE6746D48C7FF25E53736745A00D138B91C6EC4C56C6DC96738BEE31E1EB9)
 
 **collections.Set**
 
@@ -575,7 +575,7 @@ struct Page6 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/bXCeAz6bQMOUouDKR_WjTg/zh-cn_image_0000002834464445.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=007044EA739FE39062E26AF4C67ADE9ADF318596421AAA609703A4975915CEAC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/N_fOrvbkQwigt-dn5QBWwQ/zh-cn_image_0000002838523131.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=193E3052CBB79B2A93476263364DE3FDC33CE77382BF50BB814884BA07BBE5C9)
 
 ### makeObserved的入参为JSON.parse的返回值
 
@@ -628,7 +628,7 @@ struct Page7 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/nOHyRnqNRrqbfNjfKWr8xQ/zh-cn_image_0000002806144694.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFFF11BF45C22365433DBF1A859CF268056C59A0BE70DCFF4F89DD44A765AEC0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/qsZGg3euS--PdJFaJM6M4g/zh-cn_image_0000002810523226.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC9A66249D6ADC1C2681919DE41DE4CDCC54D6B4DDAE506B55EEE7BC8EF921DF)
 
 ### makeObserved和V2装饰器配合使用
 
@@ -716,7 +716,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Vc5j6O8NQ9-iSPWYZ1HIqA/zh-cn_image_0000002834384453.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3D6D0B9F9304B66D752C07906CD8C9028BD2817294C4091F834B29A5AA2C74B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/QyVh9Bl4RT2qsvvAhvpJOg/zh-cn_image_0000002838483161.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=F830DD298E7B78B3F59EBAD235C431C2BFB39C49956384079CD4D9AB000F6E3E)
 
 ### makeObserved在@Component内使用
 
@@ -754,7 +754,7 @@ struct Page9 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/LgEDscn2TqaSFTAboB3OnA/zh-cn_image_0000002805984760.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=52B8A05C4149A0A0FD82A0C317C664BD13852556734EF847D19FB112DA6DF811)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/BzfQXc3KQ6ipVDXsRIQTng/zh-cn_image_0000002810363234.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=C96A42930C2D65CE69A7B161C7AAE21F98213485C608287F2BA33072E81DBFE7)
 
 ## 常见问题
 
@@ -806,4 +806,4 @@ struct Page10 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/XTiVB3hFR1i10nvwjcPMcw/zh-cn_image_0000002834464447.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1CC82D3D94AD747B3D65F090948C2F21AD37026011921CD9F86332BE3DAE2C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/hdxz9XgwT3CI9G0EPuVl6w/zh-cn_image_0000002838523133.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=137B7B99C9022730DD92FD915D79DADBECAED228431E33360162231CD5632CE3)

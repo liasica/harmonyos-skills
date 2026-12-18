@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-event
 title: 接入方案
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 事件推荐方案 > 接入方案
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:28+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:ade7d860e910fc0331a04644f9ef8e47199595a80c6412025623845ac6a9f6f7
+scraped_at: 2026-12-19T07:29:00+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2d84abc0b3349158439c0c6b0f11d59c05299b849053fe4d39c2fb52adc1d98b
 ---
 
 ## 方案概述
 
 当开发者有事件想要通知到用户时，可通过应用/元服务的云侧服务器向智慧分发平台推送事件内容（意图共享）。系统通过智慧决策判断事件发生的条件，在满足条件时，向用户推荐事件提醒卡片，当用户点击卡片后，可跳转到应用/元服务的详情页查看事件详情（意图调用）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/MJ_rsuMZRquwNSK7enbv5w/zh-cn_image_0000002834386539.png?HW-CC-KV=V1&HW-CC-Date=20261215T145828Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1F12ACBA8593502B882F143B007647A263BFA908EBF392024D9C7EA33113DB6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/hmwfOX6mReuSgGGORU8xzg/zh-cn_image_0000002810365316.png?HW-CC-KV=V1&HW-CC-Date=20261218T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=83E3934AFCC6CE7E5681A75D45034325B55A249B8CEBFC94DC1C890D637ED4B7)
 
 ## 流程图
 
@@ -21,11 +21,11 @@ content_hash: sha256:ade7d860e910fc0331a04644f9ef8e47199595a80c6412025623845ac6a
 3. 华为侧会根据事件和具体场景制定事件服务推出规则和时机。
 4. 在满足制定规则场景下展示对应用户事件，增加服务曝光率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/KcuRwkjuTfiOX0V--eQvpA/zh-cn_image_0000002805986848.png?HW-CC-KV=V1&HW-CC-Date=20261215T145828Z&HW-CC-Expire=31536000000&HW-CC-Sign=43A043327B8182C4376E3E5CE833F85B32C0CB46A911D3E598D2057A31F04EEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Axp8tMk0R8O9r5cHCPF2pQ/zh-cn_image_0000002838525215.png?HW-CC-KV=V1&HW-CC-Date=20261218T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=939468E189629CEF6CD3DB9486D195258FD059F69AD7C230A9F3A384B7E06F12)
 
 ## 意图注册
 
-以还款待办事件提醒特性为例，首先要注册查看还款意图（ViewRepayment），详见[各垂域意图Schema](../service/intents-schema-0000001901962713.md)。
+以还款待办事件提醒特性为例，首先要注册查看还款意图（ViewRepayment），详见[各垂域意图Schema](../doccenter-celia/intents-schema-0000002762846649.md)。
 
 开发者需要编辑对应的意图配置insight\_intent.json文件实现意图声明。insight\_intent.json文件需要放置在任意一个module下面的指定目录：src/main/resources/base/profile/insight\_intent.json，并且整个工程中只能存在一个insight\_intent.json文件。
 
@@ -41,8 +41,7 @@ content_hash: sha256:ade7d860e910fc0331a04644f9ef8e47199595a80c6412025623845ac6a
       "intentName": "ViewRepayment",
       // 意图所属的垂域
       "domain": "BankingDomain",
-      // 意图版本号
-      // 插件引用意图时会校验该版本号，只有和插件定义的版本号一致才能正常调用
+      // 意图版本号，起始值为1.0.1，用来标识不同版本的意图声明
       "intentVersion": "1.0.1",
       // 意图调用逻辑入口
       "srcEntry": "./ets/entryability/InsightIntentExecutorImpl.ets",
@@ -113,7 +112,7 @@ struct GetSidPage {
 
 ## 端侧意图调用
 
-开发者需要自己实现InsightIntentExecutor，并在对应回调实现打开落地页（点击推荐卡片跳转的界面）的能力，ViewRepayment的意图调用字段定义见对应[垂域意图Schema](../service/intents-schema-0000001901962713.md)定义表。
+开发者需要自己实现InsightIntentExecutor，并在对应回调实现打开落地页（点击推荐卡片跳转的界面）的能力，ViewRepayment的意图调用字段定义见对应[垂域意图Schema](../doccenter-celia/intents-schema-0000002762846649.md)定义表。
 
 步骤如下：
 
@@ -150,7 +149,7 @@ struct GetSidPage {
            break;
        }
        const data: insightIntent.ExecuteResult = {
-         code: -1,
+         code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
          result: {
            message: 'unknown intent'
          }
@@ -173,7 +172,7 @@ struct GetSidPage {
              const entityId: string = (typeof param.entityId === 'string') ? param.entityId : '';
              console.info(`Intent param, entityId: ${entityId}`);
              const data: insightIntent.ExecuteResult = {
-               code: 0,
+               code: 0, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
                result: {
                  message: 'Intent execute succeed'
                }
@@ -183,7 +182,7 @@ struct GetSidPage {
            .catch((err: BusinessError) => {
              console.error(`Intent execute failed, Code: ${err?.code}, message: ${err?.message}`);
              const data: insightIntent.ExecuteResult = {
-               code: -1,
+               code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
                result: {
                  message: 'Intent execute failed'
                }

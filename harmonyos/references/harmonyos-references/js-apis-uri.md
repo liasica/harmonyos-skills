@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-u
 title: "@ohos.uri (URI字符串解析)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.uri (URI字符串解析)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:09+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:0b7cbe0c0ea40fa56088811fbf0af08c12101bf547592fdd608ad0e7564e980f
+scraped_at: 2026-12-19T07:30:20+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:e7e90b45c8f37394700ce8716c868c4cf363199c780610385ad200e518025836
 ---
 
 本模块提供URI字符串解析功能，支持URI各组成部分（协议、主机、端口、路径、查询参数和片段等）的提取与设置，以及URI编码/解码、比较判断、路径规范化和查询参数操作等能力。
@@ -16,7 +16,7 @@ URI遵循RFC3986规范标准，不支持非标准场景解析。
 
 **说明** 
 
-本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
 
 ## 导入模块
 

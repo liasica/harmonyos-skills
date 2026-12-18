@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/thread-model-
 title: 线程模型
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用模型 > 线程模型
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:48+08:00
+scraped_at: 2026-12-19T07:26:58+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:c9bbd6e7845e1bd90d9e03f915cbdea4b7501506e8d25e495ca44aba111449dd
+content_hash: sha256:b5170e60a7679aef334e6d5d128cc65e41800d6df45f7f5cd1bd2bc395dc258c
 ---
 
 线程是操作系统进行运算调度的基本单位，是[进程](process-model-overview.md)中的执行流，共享进程的资源。一个进程可以包含多个线程。
@@ -28,7 +28,7 @@ content_hash: sha256:c9bbd6e7845e1bd90d9e03f915cbdea4b7501506e8d25e495ca44aba111
 
     TaskPool与Worker的运作机制、通信手段和使用方法可以参考[TaskPool和Worker的对比](taskpool-vs-worker.md)。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/H0e_Ru_pQ16KmWp0qdBHfg/zh-cn_image_0000002805984490.png?HW-CC-KV=V1&HW-CC-Date=20261215T145648Z&HW-CC-Expire=31536000000&HW-CC-Sign=911FF702ACCE1657D33B726A1AB3EA1F4F0A670ED4F87C079C5DEBB37A782001)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/UdaTQawfSuGfMgKlR60kNg/zh-cn_image_0000002810362964.png?HW-CC-KV=V1&HW-CC-Date=20261218T232658Z&HW-CC-Expire=31536000000&HW-CC-Sign=2607DE9D1386693913EC3B2F3984F80A6F9C5ACAD74DA0099DB35F6B7616F606)
 
 **说明** 
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.net.socket (Socket连接)"
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > ArkTS API > @ohos.net.socket (Socket连接)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:06+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:63e0d5c8cae8cc6d476388823d8fd8dfb159b8737e5959c4fe03b4830c928c00
+scraped_at: 2026-12-19T07:32:35+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:02cf0818a3aea980ba4e2a2af4cdfe677b4929fac29d0eed92c2274d267c8995
 ---
 
 本模块提供利用Socket进行数据传输的能力，支持TCPSocket、UDPSocket、WebSocket和TLSSocket。
@@ -45,7 +45,7 @@ let udp: socket.UDPSocket = socket.constructUDPSocketInstance();
 
 ## UDPSocket
 
-UDPSocket连接。在调用UDPSocket的方法前，需要先通过[socket.constructUDPSocketInstance](js-apis-socket.md#socketconstructudpsocketinstance)创建UDPSocket对象。
+UDPSocket连接。在调用UDPSocket的方法前，需要先通过[socket.constructUDPSocketInstance()](js-apis-socket.md#socketconstructudpsocketinstance)创建UDPSocket对象。
 
 ### bind
 
@@ -569,9 +569,9 @@ getSocketFd(): Promise<number>
 
 **说明** 
 
-* [bind](js-apis-socket.md#bind)方法调用成功后，才可调用此方法。
+* [bind()](js-apis-socket.md#bind)方法调用成功后，才可调用此方法。
 * bind异常、Socket已关闭（如调用close后）等异常情况下调用本接口会返回-1。
-* 文件描述符的生命周期由系统管理，应用可以通过[close](js-apis-socket.md#close)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
+* 文件描述符的生命周期由系统管理，应用可以通过[close()](js-apis-socket.md#close)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -1011,7 +1011,7 @@ udp.off('error');
 | --- | --- | --- | --- | --- |
 | address11+ | string | 否 | 否 | IP地址。 |
 | port | number | 否 | 否 | 端口号 ，范围0~65535。如果不指定系统随机分配端口。 |
-| family | number | 否 | 否 | 网络协议类型，可选类型：  - 1：IPv4。默认为1。  - 2：IPv6。地址为IPv6类型，该字段必须被显式指定为2。  - 3：Domain（从API version 18开始支持）。地址为Domain类型，该字段必须被显式指定为3。当前仅支持[TCPSocket.connect](js-apis-socket.md#connect)和[TLSSocket.connect](js-apis-socket.md#connect9)。 |
+| family | number | 否 | 否 | 网络协议类型，可选类型：  - 1：IPv4。默认为1。  - 2：IPv6。地址为IPv6类型，该字段必须被显式指定为2。  - 3：Domain（从API version 18开始支持）。地址为Domain类型，该字段必须被显式指定为3。当前仅支持[TCPSocket.connect()](js-apis-socket.md#connect)和[TLSSocket.connect()](js-apis-socket.md#connect9)。 |
 
 ## ProxyOptions18+
 
@@ -1124,7 +1124,7 @@ let multicast: socket.MulticastSocket = socket.constructMulticastSocketInstance(
 
 ## MulticastSocket11+
 
-MulticastSocket连接。在调用MulticastSocket的方法前，需要先通过[socket.constructMulticastSocketInstance](js-apis-socket.md#socketconstructmulticastsocketinstance11)创建MulticastSocket对象。
+MulticastSocket连接。在调用MulticastSocket的方法前，需要先通过[socket.constructMulticastSocketInstance()](js-apis-socket.md#socketconstructmulticastsocketinstance11)创建MulticastSocket对象。
 
 ### setReuseAddress
 
@@ -1136,7 +1136,7 @@ setReuseAddress(reuse: boolean): void
 
 用于控制多播Socket绑定端口时是否开启地址复用能力。
 
-如需绑定已被占用的端口，确保占用方开启了地址复用能力，同时本业务也需在调用[bind](js-apis-socket.md#bind)前调用本接口以开启地址复用能力。
+如需绑定已被占用的端口，确保占用方开启了地址复用能力，同时本业务也需在调用[bind()](js-apis-socket.md#bind)前调用本接口以开启地址复用能力。
 
 **起始版本**：26.0.0
 
@@ -1296,7 +1296,7 @@ dropMembership(multicastAddress: NetAddress, callback: AsyncCallback<void>): voi
 
 多播使用的IP地址属于特定的范围（例如224.0.0.0到239.255.255.255）。
 
-从已加入的多播组中退出，必须在加入多播组 [addMembership](js-apis-socket.md#addmembership11) 之后退出才有效。
+从已加入的多播组中退出，必须在加入多播组 [addMembership()](js-apis-socket.md#addmembership11) 之后退出才有效。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -1349,7 +1349,7 @@ dropMembership(multicastAddress: NetAddress): Promise<void>
 
 多播使用的IP地址属于特定的范围（例如224.0.0.0到239.255.255.255）。
 
-从已加入的多播组中退出，必须在加入多播组 [addMembership](js-apis-socket.md#addmembership11) 之后退出才有效。
+从已加入的多播组中退出，必须在加入多播组 [addMembership()](js-apis-socket.md#addmembership11) 之后退出才有效。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -1409,7 +1409,7 @@ setMulticastTTL(ttl: number, callback: AsyncCallback<void>): void
 
 如果一个多播数据包的 TTL 值为 1，那么它只能被直接连接到发送者的主机接收。如果 TTL 被设置为一个较大的值，那么数据包就能够被传送到更远的网络范围内。
 
-在调用 [addMembership](js-apis-socket.md#addmembership11) 之后，调用此接口才有效。
+在调用 [addMembership()](js-apis-socket.md#addmembership11) 之后，调用此接口才有效。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -1460,7 +1460,7 @@ setMulticastTTL(ttl: number): Promise<void>
 
 如果一个多播数据包的 TTL 值为 1，那么它只能被直接连接到发送者的主机接收。如果 TTL 被设置为一个较大的值，那么数据包就能够被传送到更远的网络范围内。
 
-在调用 [addMembership](js-apis-socket.md#addmembership11) 之后，调用此接口才有效。
+在调用 [addMembership()](js-apis-socket.md#addmembership11) 之后，调用此接口才有效。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -1513,7 +1513,7 @@ getMulticastTTL(callback: AsyncCallback<number>): void
 
 如果一个多播数据包的 TTL 值为 1，那么它只能被直接连接到发送者的主机接收。如果 TTL 被设置为一个较大的值，那么数据包就能够被传送到更远的网络范围内。
 
-在调用 [addMembership](js-apis-socket.md#addmembership11) 之后，调用此接口才有效。
+在调用 [addMembership()](js-apis-socket.md#addmembership11) 之后，调用此接口才有效。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -1561,7 +1561,7 @@ getMulticastTTL(): Promise<number>
 
 如果一个多播数据包的 TTL 值为 1，那么它只能被直接连接到发送者的主机接收。如果 TTL 被设置为一个较大的值，那么数据包就能够被传送到更远的网络范围内。
 
-在调用 [addMembership](js-apis-socket.md#addmembership11) 之后，调用此接口才有效。
+在调用 [addMembership()](js-apis-socket.md#addmembership11) 之后，调用此接口才有效。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -1605,7 +1605,7 @@ setLoopbackMode(flag: boolean, callback: AsyncCallback<void>): void
 
 如果一个多播通信中环回模式设置值为 true，那么它允许主机在本地循环接收自己发送的多播数据包。如果为 false，则主机不会接收到自己发送的多播数据包。
 
-在调用 [addMembership](js-apis-socket.md#addmembership11) 之后，调用此接口才有效。
+在调用 [addMembership()](js-apis-socket.md#addmembership11) 之后，调用此接口才有效。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -1652,7 +1652,7 @@ setLoopbackMode(flag: boolean): Promise<void>
 
 如果一个多播通信中环回模式设置值为 true，那么它允许主机在本地循环接收自己发送的多播数据包。如果为 false，则主机不会接收到自己发送的多播数据包。
 
-在调用 [addMembership](js-apis-socket.md#addmembership11) 之后，调用此接口才有效。
+在调用 [addMembership()](js-apis-socket.md#addmembership11) 之后，调用此接口才有效。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -1702,7 +1702,7 @@ getLoopbackMode(callback: AsyncCallback<boolean>): void
 
 如果获取的属性值为 true，表示环回模式是开启的状态，允许主机在本地循环接收自己发送的多播数据包。如果为 false，则表示环回模式是关闭的状态，主机不会接收到自己发送的多播数据包。
 
-在调用 [addMembership](js-apis-socket.md#addmembership11) 之后，调用此接口才有效。
+在调用 [addMembership()](js-apis-socket.md#addmembership11) 之后，调用此接口才有效。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -1748,7 +1748,7 @@ getLoopbackMode(): Promise<boolean>
 
 如果获取的属性值为 true，表示环回模式是开启的状态，允许主机在本地循环接收自己发送的多播数据包。如果为 false，则表示环回模式是关闭的状态，主机不会接收到自己发送的多播数据包。
 
-在调用 [addMembership](js-apis-socket.md#addmembership11) 之后，调用此接口才有效。
+在调用 [addMembership()](js-apis-socket.md#addmembership11) 之后，调用此接口才有效。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -1788,9 +1788,9 @@ getSocketFd(): Promise<number>
 
 **说明** 
 
-* [bind](js-apis-socket.md#bind)方法调用成功后，才可调用此方法。
+* [bind()](js-apis-socket.md#bind)方法调用成功后，才可调用此方法。
 * bind异常、Socket已关闭（如调用close后）等异常情况下调用本接口会返回-1。
-* 文件描述符的生命周期由系统管理，应用可以通过[close](js-apis-socket.md#close)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
+* 文件描述符的生命周期由系统管理，应用可以通过[close()](js-apis-socket.md#close)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -1859,7 +1859,7 @@ let tcp: socket.TCPSocket = socket.constructTCPSocketInstance();
 
 ## TCPSocket
 
-TCPSocket连接。在调用TCPSocket的方法前，需要先通过[socket.constructTCPSocketInstance](js-apis-socket.md#socketconstructtcpsocketinstance)创建TCPSocket对象。
+TCPSocket连接。在调用TCPSocket的方法前，需要先通过[socket.constructTCPSocketInstance()](js-apis-socket.md#socketconstructtcpsocketinstance)创建TCPSocket对象。
 
 ### bind
 
@@ -2599,7 +2599,7 @@ getSocketFd(callback: AsyncCallback<number>): void
 **说明** 
 
 * bind或connect方法调用成功后，才可调用此方法。
-* 文件描述符的生命周期由系统管理，应用可以通过[close](js-apis-socket.md#close-2)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
+* 文件描述符的生命周期由系统管理，应用可以通过[close()](js-apis-socket.md#close-2)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -2645,7 +2645,7 @@ getSocketFd(): Promise<number>
 **说明** 
 
 * bind或connect方法调用成功后，才可调用此方法。
-* 文件描述符的生命周期由系统管理，应用可以通过[close](js-apis-socket.md#close-2)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
+* 文件描述符的生命周期由系统管理，应用可以通过[close()](js-apis-socket.md#close-2)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -3143,7 +3143,7 @@ let tcpServer: socket.TCPSocketServer = socket.constructTCPSocketServerInstance(
 
 ## TCPSocketServer10+
 
-TCPSocketServer连接。在调用TCPSocketServer的方法前，需要先通过[socket.constructTCPSocketServerInstance](js-apis-socket.md#socketconstructtcpsocketserverinstance10)创建TCPSocketServer对象。
+TCPSocketServer连接。在调用TCPSocketServer的方法前，需要先通过[socket.constructTCPSocketServerInstance()](js-apis-socket.md#socketconstructtcpsocketserverinstance10)创建TCPSocketServer对象。
 
 ### listen10+
 
@@ -3383,9 +3383,9 @@ getSocketFd(): Promise<number>
 
 **说明** 
 
-* [listen](js-apis-socket.md#listen10)方法调用成功后，才可调用此方法。多次调用listen时，会获取最新监听端口绑定的文件描述符。
+* [listen()](js-apis-socket.md#listen10)方法调用成功后，才可调用此方法。多次调用listen时，会获取最新监听端口绑定的文件描述符。
 * 监听异常、Socket已关闭（如调用close后）等异常情况下调用本接口会返回-1。
-* 文件描述符的生命周期由系统管理，应用可以通过[close](js-apis-socket.md#close20)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
+* 文件描述符的生命周期由系统管理，应用可以通过[close()](js-apis-socket.md#close20)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -3848,11 +3848,11 @@ tcpServer.listen(listenAddr, (err: BusinessError) => {
 
 close(): Promise<void>
 
-TCPSocketServer停止监听并释放通过[listen](js-apis-socket.md#listen10)方法绑定的端口。若多次调用[listen](js-apis-socket.md#listen10)方法，再调用此方法时会释放TCPSocketServer的所有监听端口。使用Promise异步回调。
+TCPSocketServer停止监听并释放通过[listen()](js-apis-socket.md#listen10)方法绑定的端口。若多次调用[listen()](js-apis-socket.md#listen10)方法，再调用此方法时会释放TCPSocketServer的所有监听端口。使用Promise异步回调。
 
 **说明** 
 
-该方法不会关闭已有连接。如需关闭，请调用[TCPSocketConnection](js-apis-socket.md#tcpsocketconnection10)的[close](js-apis-socket.md#close10)方法。
+该方法不会关闭已有连接。如需关闭，请调用[TCPSocketConnection](js-apis-socket.md#tcpsocketconnection10)的[close()](js-apis-socket.md#close10)方法。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -4272,7 +4272,7 @@ getSocketFd(): Promise<number>
 
 * 与客户端建立连接后，才可调用此方法。
 * 连接断开、Socket已关闭（如调用close后）等异常情况下调用本接口会返回-1。
-* 文件描述符的生命周期由系统管理，应用可以通过[close](js-apis-socket.md#close10)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
+* 文件描述符的生命周期由系统管理，应用可以通过[close()](js-apis-socket.md#close10)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -4596,7 +4596,7 @@ let client: socket.LocalSocket = socket.constructLocalSocketInstance();
 
 ## LocalSocket11+
 
-LocalSocket连接。在调用LocalSocket的方法前，需要先通过[socket.constructLocalSocketInstance](js-apis-socket.md#socketconstructlocalsocketinstance11)创建LocalSocket对象。
+LocalSocket连接。在调用LocalSocket的方法前，需要先通过[socket.constructLocalSocketInstance()](js-apis-socket.md#socketconstructlocalsocketinstance11)创建LocalSocket对象。
 
 ### bind11+
 
@@ -4885,7 +4885,7 @@ getSocketFd(): Promise<number>
 
 * bind或connect方法调用成功后，才可调用此方法。
 * 获取由系统内核分配的唯一文件描述符，用于标识当前使用的套接字。
-* 文件描述符的生命周期由系统管理，应用可以通过[close](js-apis-socket.md#close11)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
+* 文件描述符的生命周期由系统管理，应用可以通过[close()](js-apis-socket.md#close11)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -5492,7 +5492,7 @@ let server: socket.LocalSocketServer = socket.constructLocalSocketServerInstance
 
 ## LocalSocketServer11+
 
-LocalSocketServer类。在调用LocalSocketServer的方法前，需要先通过[socket.constructLocalSocketServerInstance](js-apis-socket.md#socketconstructlocalsocketserverinstance11)创建LocalSocketServer对象。
+LocalSocketServer类。在调用LocalSocketServer的方法前，需要先通过[socket.constructLocalSocketServerInstance()](js-apis-socket.md#socketconstructlocalsocketserverinstance11)创建LocalSocketServer对象。
 
 ### listen11+
 
@@ -5785,9 +5785,9 @@ getSocketFd(): Promise<number>
 
 **说明** 
 
-* [listen](js-apis-socket.md#listen11)方法调用成功后，才可调用此方法。
+* [listen()](js-apis-socket.md#listen11)方法调用成功后，才可调用此方法。
 * 监听异常、Socket已关闭（如调用close后）等异常情况下调用本接口会返回-1。
-* 文件描述符的生命周期由系统管理，应用可以通过[close](js-apis-socket.md#close20-1)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
+* 文件描述符的生命周期由系统管理，应用可以通过[close()](js-apis-socket.md#close20-1)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -5986,11 +5986,11 @@ server.off('error');
 
 close(): Promise<void>
 
-LocalSocketServer停止监听并释放通过[listen](js-apis-socket.md#listen11)方法绑定的监听端口。使用Promise异步回调。
+LocalSocketServer停止监听并释放通过[listen()](js-apis-socket.md#listen11)方法绑定的监听端口。使用Promise异步回调。
 
 **说明** 
 
-该方法不会关闭已有连接。如需关闭，请调用[LocalSocketConnection](js-apis-socket.md#localsocketconnection11)的[close](js-apis-socket.md#close11-1)方法。
+该方法不会关闭已有连接。如需关闭，请调用[LocalSocketConnection](js-apis-socket.md#localsocketconnection11)的[close()](js-apis-socket.md#close11-1)方法。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -6213,7 +6213,7 @@ getSocketFd(): Promise<number>
 
 * 成功建立连接后，才可调用此方法。
 * 连接断开、Socket已关闭（如调用close后）等异常情况下调用本接口会返回-1。
-* 文件描述符的生命周期由系统管理，应用可以通过[close](js-apis-socket.md#close11-1)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
+* 文件描述符的生命周期由系统管理，应用可以通过[close()](js-apis-socket.md#close11-1)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -6613,7 +6613,7 @@ tcp.connect(tcpconnectoptions, (err: BusinessError) => {
 
 ## TLSSocket9+
 
-TLSSocket连接。在调用TLSSocket的方法前，需要先通过[socket.constructTLSSocketInstance](js-apis-socket.md#socketconstructtlssocketinstance9)创建TLSSocket对象。
+TLSSocket连接。在调用TLSSocket的方法前，需要先通过[socket.constructTLSSocketInstance()](js-apis-socket.md#socketconstructtlssocketinstance9)创建TLSSocket对象。
 
 ### bind9+
 
@@ -8142,7 +8142,7 @@ getSocketFd(): Promise<number>
 **说明** 
 
 * bind方法调用成功后，才可调用此方法。
-* 文件描述符的生命周期由系统管理，应用可以通过[close](js-apis-socket.md#close9)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
+* 文件描述符的生命周期由系统管理，应用可以通过[close()](js-apis-socket.md#close9)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -8420,7 +8420,7 @@ let tlsServer: socket.TLSSocketServer = socket.constructTLSSocketServerInstance(
 
 ## TLSSocketServer10+
 
-TLSSocketServer连接。在调用TLSSocketServer的方法前，需要先通过[socket.constructTLSSocketServerInstance](js-apis-socket.md#socketconstructtlssocketserverinstance10)创建TLSSocketServer对象。
+TLSSocketServer连接。在调用TLSSocketServer的方法前，需要先通过[socket.constructTLSSocketServerInstance()](js-apis-socket.md#socketconstructtlssocketserverinstance10)创建TLSSocketServer对象。
 
 ### listen10+
 
@@ -8702,9 +8702,9 @@ getSocketFd(): Promise<number>
 
 **说明** 
 
-* [listen](js-apis-socket.md#listen10-3)方法调用成功后，才可调用此方法。多次调用listen时，会获取最新监听端口绑定的文件描述符。
+* [listen()](js-apis-socket.md#listen10-3)方法调用成功后，才可调用此方法。多次调用listen时，会获取最新监听端口绑定的文件描述符。
 * 监听异常、Socket已关闭（如调用close后）等异常情况下调用本接口会返回-1。
-* 文件描述符的生命周期由系统管理，应用可以通过[close](js-apis-socket.md#close20-2)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
+* 文件描述符的生命周期由系统管理，应用可以通过[close()](js-apis-socket.md#close20-2)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -9501,11 +9501,11 @@ tlsServer.off('error');
 
 close(): Promise<void>
 
-TLSSocketServer停止监听并释放通过[listen](js-apis-socket.md#listen10-2)方法绑定的端口。使用Promise异步回调。
+TLSSocketServer停止监听并释放通过[listen()](js-apis-socket.md#listen10-2)方法绑定的端口。使用Promise异步回调。
 
 **说明** 
 
-该方法不会关闭已有连接。如需关闭，请调用[TLSSocketConnection](js-apis-socket.md#tlssocketconnection10)的[close](js-apis-socket.md#close10-2)方法。
+该方法不会关闭已有连接。如需关闭，请调用[TLSSocketConnection](js-apis-socket.md#tlssocketconnection10)的[close()](js-apis-socket.md#close10-2)方法。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -10439,7 +10439,7 @@ getSocketFd(): Promise<number>
 
 * 在TLSSocketServer通信连接成功之后，才可调用此方法。
 * 连接断开、Socket已关闭（如调用close后）等异常情况下调用本接口会返回-1。
-* 文件描述符的生命周期由系统管理，应用可以通过[close](js-apis-socket.md#close10-2)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
+* 文件描述符的生命周期由系统管理，应用可以通过[close()](js-apis-socket.md#close10-2)方法关闭Socket连接，避免直接操作文件描述符进行关闭。
 
 **需要权限**：ohos.permission.INTERNET
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.util.Deque (线性容器Deque)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util.Deque (线性容器Deque)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:10+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:a7fd3bb282ae48a4fc72b751b77a23778d33502b09f34bb977a85c2e0c471727
+scraped_at: 2026-12-19T07:30:19+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:27e54621ed243226d40f4788c5a877fcde7933ee4f496b1d03ff87d08d839e58
 ---
 
 Deque（double-ended queue）基于循环队列的数据结构实现，支持两端元素的插入和删除。Deque同时具备先进先出以及先进后出的特点，可根据操作端的不同同时作为队列和栈使用。当现有容量不足以容纳新插入的元素时，Deque会动态调整容量，每次扩容两倍，无需手动预设容量。
@@ -22,9 +22,8 @@ Deque和[Queue](js-apis-queue.md)相比，Deque允许在两端执行插入和删
 
 **说明** 
 
-本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-容器类使用静态语言实现，限制了内部存储方式和所支持的属性，不支持自定义属性和方法。
+* 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 容器类使用静态语言实现，限制了内部存储方式和所支持的属性，不支持自定义属性和方法。
 
 ## 导入模块
 

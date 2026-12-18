@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-power_over
 title: 功耗概览
 breadcrumb: 最佳实践 > 功耗 > 功耗概览
 category: best-practices
-scraped_at: 2026-12-16T17:15:23+08:00
+scraped_at: 2026-12-19T07:35:34+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:937ee06a1497ee5d431f97d7a2e4c88a7ec3f1c5f7e895e18905642cad76f041
+content_hash: sha256:ccb63d1445c5f6d03ef70c91ed62a610bb312068ecfcab1d153575dab8312fe7
 ---
 
 应用功耗体验是用户在使用应用程序时的重要考量因素之一。在开发过程中，功耗工具开发套件覆盖了应用开发的各个阶段。应用开发完成后上架，有专业的功耗测试工具用于检查和测试应用的功耗指标。功耗最佳实践板块重点介绍了在应用开发过程中使用功耗工具和功耗优化方案来检测、分析和优化功耗问题的流程。
 
 ## 功耗工具集定位分析功耗问题流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/T2CuGcIVRwuNqGZfUP4rUw/zh-cn_image_0000002835662623.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F42D2636DE12FD0FB701B4F542C5711695CF2008D377ACC0A517D6DC2B79E16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/825wfdUnTBGkbOngcOtgjw/zh-cn_image_0000002810551590.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=96D8B005D478865DE625FDD1E2F9F964C8FB36881A1C42910CCDC524219A4FD6)
 
 * HiSmartPerf工具能够快速采集应用帧率、整机功耗及温度等关键信息，并在测试结束后生成测试报告。该工具主要适用于开发人员和测试人员所开展的场景功耗测试。
 * Profiler工具是DevEco Studio内置的场景化分析工具。它提供了实时监控（Realtime Monitor）和录制后分析的功能，主要适用于开发人员对应用功耗进行度量与优化的场景。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-notif
 title: Account Kit通知事件
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > Account Kit通知事件
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:02+08:00
+scraped_at: 2026-12-19T07:28:28+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:c34a3b8eb8a15530ef36d1d57a12ae5821ac259d49da0c45e3f9f74e0e945f83
+content_hash: sha256:9ce664297d1c2cf0303ee65ebadb3942621aeef03e910b3e09ad8bab0c053365
 ---
 
 ## 概述
@@ -184,16 +184,16 @@ content_hash: sha256:c34a3b8eb8a15530ef36d1d57a12ae5821ac259d49da0c45e3f9f74e0e9
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入“开发者管理”页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/gH5ByaiVSfqwbsnYEMqMbA/zh-cn_image_0000002834465945.png?HW-CC-KV=V1&HW-CC-Date=20261215T145802Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C71EA1BE5B3C228457ACE16DCD82D31EBA0B43C2128D90AF62F616423FFC307)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/krCTAqvOTCqjK8LFNct6JQ/zh-cn_image_0000002810524728.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDDFBB82158F83B5AE061C9A1AAF704EC75FD1C44A666187E1FB75103BDC8817)
 2. 左侧导航栏选择“ID、证书和Profile > APP ID”，页面中选择“HarmonyOS”，点击“开放能力管理”页签；选择需要订阅用户信息变更事件的应用，找到“RISC”并勾选，点击“保存”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/YC2aMDypS4anj3-2E_wuTw/zh-cn_image_0000002806146194.png?HW-CC-KV=V1&HW-CC-Date=20261215T145802Z&HW-CC-Expire=31536000000&HW-CC-Sign=6157B6372E5706F85ED9C5611A41C77D5B85B75130B8FD06C25E0577F5FB12AA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/mNwvNhzdToOFsg7N5938ug/zh-cn_image_0000002838484661.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=814E5EEABD145B1F5A486C48F271C838678CAD60A4F0BD6E5FCFF15CA9C24078)
 3. 点击“RISC”对应的“管理”按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/03hUBF7oTg2x4DLLGZMxmg/zh-cn_image_0000002834385953.png?HW-CC-KV=V1&HW-CC-Date=20261215T145802Z&HW-CC-Expire=31536000000&HW-CC-Sign=D42B3C7B60766E1FAC6A1F70D273DCFEE43C3C4597A62C7F0D6A6790B811700C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/SGrQMAhiTaGiUyfOR8I3uw/zh-cn_image_0000002810364734.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5D8789FA597BDC52BB9A8B82E7FF88A4E93B165F2B5EC84272C265058457F72)
 4. 在弹窗中配置“回调地址”及“订阅范围”，然后点击“提交”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/YAr11s4zRAyJtTyst_Zo-A/zh-cn_image_0000002805986264.png?HW-CC-KV=V1&HW-CC-Date=20261215T145802Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF1AFDCD2CE00F1D10BE194E62161CABFF93309B6EE58371142BC5CA2C71A0B1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/no_WY23DS4m8gwO3l32b0A/zh-cn_image_0000002838524631.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=016A2A4E61D2022A409205EC02B8EDC6664C7EE80F061D76FA9D4047863E4EF7)
 
    **说明** 
 

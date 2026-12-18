@@ -3,28 +3,28 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 页面布局场景
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 界面布局响应式变化 > 页面布局场景
 category: best-practices
-scraped_at: 2026-12-16T17:15:18+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:46235ba656b49b62e4a10d56e5c8ebe265283e007951eadc674964e9a01b57a1
+scraped_at: 2026-12-19T07:35:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:9e7ad89f2684f378327dee685805313d5f27464e96a13310f2fc99ef4a319b24
 ---
 
-HarmonyOS基于“一次开发，多端部署”的理念设计了响应式布局，旨在帮助开发者高效构建适应不同设备的应用界面。系统通过统一的UI框架、响应式布局能力——[断点](bpta-multi-device-responsive-layout.md#section1532120147301)和[栅格](bpta-multi-device-responsive-layout.md#section1061332817545)，让应用页面能够根据代码的差异化实现自动适应从手机、折叠屏、平板到电脑等各种终端形态。
+HarmonyOS基于“一次开发，多端部署”的理念设计了响应式布局，旨在帮助开发者高效构建适应不同设备的应用界面。系统通过统一的UI框架、响应式布局能力——[断点](bpta-multi-device-responsive-layout.md#断点)和[栅格](bpta-multi-device-responsive-layout.md#栅格)，让应用页面能够根据代码的差异化实现自动适应从手机、折叠屏、平板到电脑等各种终端形态。
 
-响应式布局方式包含四种：[重复布局](bpta-multi-device-page-layout.md#section381193213517)、[分栏布局](bpta-multi-device-page-layout.md#section11897247142110)、[挪移布局](bpta-multi-device-page-layout.md#section454920411796)和[缩进布局](bpta-multi-device-page-layout.md#section74801750591)。
+响应式布局方式包含四种：[重复布局](bpta-multi-device-page-layout.md#重复布局)、[分栏布局](bpta-multi-device-page-layout.md#分栏布局)、[挪移布局](bpta-multi-device-page-layout.md#挪移布局)和[缩进布局](bpta-multi-device-page-layout.md#缩进布局)。
 
 本文将从页面布局场景的角度，通过典型布局场景的示例，展示不同横向断点下界面的展示效果，并详细说明在多设备上的实现方案。本文主要覆盖手机、折叠屏、平板和电脑设备，旨在帮助开发者高效实现跨端布局开发。
 
 | 响应式布局方式 | 布局示例 | 典型布局场景 | 实现方案 |
 | --- | --- | --- | --- |
 | [重复布局](../design-guides/design-responsive-layout-method-0000001795698449.md#section198611812185) |  | 列表布局 | List组件+断点 |
-| 瀑布流布局 | WaterFlow组件+断点 |
-| 轮播布局 | Swiper组件+断点 |
-| 网格布局 | Grid组件+断点 |
+| [重复布局](../design-guides/design-responsive-layout-method-0000001795698449.md#section198611812185) |  | 瀑布流布局 | WaterFlow组件+断点 |
+| [重复布局](../design-guides/design-responsive-layout-method-0000001795698449.md#section198611812185) |  | 轮播布局 | Swiper组件+断点 |
+| [重复布局](../design-guides/design-responsive-layout-method-0000001795698449.md#section198611812185) |  | 网格布局 | Grid组件+断点 |
 | [分栏布局](../design-guides/design-responsive-layout-method-0000001795698449.md#section20649152191817) |  | 侧边栏 | SideBarContainer组件+断点 |
-| 单/双栏 | Navigation组件+断点 |
-| 三分栏 | SideBarContainer组件+Navigation组件+断点 |
+| [分栏布局](../design-guides/design-responsive-layout-method-0000001795698449.md#section20649152191817) |  | 单/双栏 | Navigation组件+断点 |
+| [分栏布局](../design-guides/design-responsive-layout-method-0000001795698449.md#section20649152191817) |  | 三分栏 | SideBarContainer组件+Navigation组件+断点 |
 | [挪移布局](../design-guides/design-responsive-layout-method-0000001795698449.md#section114691379188) |  | 插图和文字组合布局 | GridRow/GridCol组件+断点+栅格 |
-| 底部/侧边导航 | Tabs组件+断点 |
+| [挪移布局](../design-guides/design-responsive-layout-method-0000001795698449.md#section114691379188) |  | 底部/侧边导航 | Tabs组件+断点 |
 | [缩进布局](../design-guides/design-responsive-layout-method-0000001795698449.md#section19655124713115) |  | 单列列表布局 | GridRow/GridCol组件+断点+栅格 |
 
 ## 重复布局
@@ -242,7 +242,7 @@ SideBarContainer(this.mainWindowInfo.widthBp === WidthBreakpoint.WIDTH_SM ? Side
 
 1. 根据判断条件“设备宽度≥600vp，高宽比<1.2”，计算是否需要分栏展示，当需要分栏展示时，计算导航栏与内容区占位比例。
 
-   ```screen
+   ```typescript
    public onWindowSizeChange: (windowSize: window.Size) => void = (windowSize: window.Size) => {
      this.mainWindowInfo.windowSize = windowSize;
      this.mainWindowInfo.widthBp = this.uiContext?.getWindowWidthBreakpoint() ?? WidthBreakpoint.WIDTH_XS;
@@ -297,11 +297,11 @@ SideBarContainer(this.mainWindowInfo.widthBp === WidthBreakpoint.WIDTH_SM ? Side
 
 **实现方案**
 
-使用[Navigation](../harmonyos-references/ts-basic-components-navigation.md)组件，动态控制其[NavigationMode](../harmonyos-references/ts-basic-components-navigation.md#mode9)，在路由时切换单双栏显示。聊天列表作为Navigation导航栏，通过单击不同列表条目实现右侧Navigation内容区的路由控制，这种分栏路由模式为NavigationMode.Split。单击商品链接时，设置全屏变量isNavFullScreen为true，切换Navigation为单栏展示，此时路由模式为NavigationMode.Stack。路由返回时，isNavFullScreen变量改为false，路由重新切换为NavigationMode.Split。
+使用[Navigation](../harmonyos-references/ts-basic-components-navigation.md)组件，动态控制其[mode](../harmonyos-references/ts-basic-components-navigation.md#mode9)，在路由时切换单双栏显示。聊天列表作为Navigation导航栏，通过单击不同列表条目实现右侧Navigation内容区的路由控制，这种分栏路由模式为NavigationMode.Split。单击商品链接时，设置全屏变量isNavFullScreen为true，切换Navigation为单栏展示，此时路由模式为NavigationMode.Stack。路由返回时，isNavFullScreen变量改为false，路由重新切换为NavigationMode.Split。
 
 对于聊天页面的双栏路由模式切换，开发者可以抽象为：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/DS7zV4rMS16y_8zAa5ZNTg/zh-cn_image_0000002835387093.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=E69B25C4B66B05EB9C35FD0307F055992D680A531518ECCBCFA9B19E8714DFE8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/jO4mlMBmTm2gidzTC4_sVg/zh-cn_image_0000002838771917.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=76455BA93BD87EE7261D0ECAE38CF685EA54E8B7E8ED8EA2540215413863D892)
 
 **示例代码**
 
@@ -349,11 +349,11 @@ build() {
 
 **实现方案**
 
-使用[Navigation](../harmonyos-references/ts-basic-components-navigation.md)组件动态控制[NavigationMode](../harmonyos-references/ts-basic-components-navigation.md#mode9)，根据设备宽度变化切换单栏或双栏展示。当设备宽度≥840vp、高宽比≥0.5且<1.2、isShowComment为true时，采用双栏展示，左侧为视频界面，右侧为评论区内容，路由模式为NavigationMode.Split。单击关闭评论区按钮时，设置isShowComment为false并返回上一路由，路由模式切换为NavigationMode.Stack，全屏显示视频。再次单击评论区按钮，设置isShowComment为true并加载评论区路由，路由模式变为NavigationMode.Split。当设备宽度或高宽比不满足边看边评显示条件时，路由模式切换为NavigationMode.Stack，导航栏上方为视频区，下方为评论区，此时评论区无法打开或关闭。
+使用[Navigation](../harmonyos-references/ts-basic-components-navigation.md)组件动态控制[mode](../harmonyos-references/ts-basic-components-navigation.md#mode9)，根据设备宽度变化切换单栏或双栏展示。当设备宽度≥840vp、高宽比≥0.5且<1.2、isShowComment为true时，采用双栏展示，左侧为视频界面，右侧为评论区内容，路由模式为NavigationMode.Split。单击关闭评论区按钮时，设置isShowComment为false并返回上一路由，路由模式切换为NavigationMode.Stack，全屏显示视频。再次单击评论区按钮，设置isShowComment为true并加载评论区路由，路由模式变为NavigationMode.Split。当设备宽度或高宽比不满足边看边评显示条件时，路由模式切换为NavigationMode.Stack，导航栏上方为视频区，下方为评论区，此时评论区无法打开或关闭。
 
 对于边看边评的多分栏模式变化，开发者可参考下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/7cb5CP71SlOvB1jeWRpQSw/zh-cn_image_0000002806947438.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=E95579026B3FB836D96F7FCE7FA6B0848AB459699B25EB8544CA8BFF17E1B20A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/bukZccxfRtu7EttsZF2huA/zh-cn_image_0000002810491986.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DDFB02040CC73F59D0083E5E7B5155000C3DB4DC13EEA307E9F767EC6A51FA6)
 
 **示例代码**
 
@@ -442,7 +442,7 @@ SideBarContainer(new WidthBreakpointType(SideBarContainerType.Overlay, SideBarCo
 
 对于邮箱页面的一多分栏变化，开发者可以抽象为：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/fiT73RVjRwexyhK_ldfNUg/zh-cn_image_0000002807107374.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=50CC9E310A9CD2941911E6A7362CC6262831534DA5A103914185B430FB85F86B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/uy08bXwwTwGjfczKzAWp2g/zh-cn_image_0000002810651984.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AF5B7F4636A81541F4C069036957126E98DEC31C0FD0A4BE68EC87C1B165FEA)
 
 **示例代码**
 
@@ -486,7 +486,6 @@ SideBarContainer(new WidthBreakpointType(SideBarContainerType.Overlay, SideBarCo
     .height('100%')
   }
   ```
-
 * 在SideBarContainer组件内容区中使用Navigation组件，对Navigation组件的mode属性进行赋值，如果断点为sm或xs，则为单栏，反之则为双栏。
 
   ```typescript
@@ -504,7 +503,7 @@ SideBarContainer(new WidthBreakpointType(SideBarContainerType.Overlay, SideBarCo
 
 在三分栏的单栏布局中，通常展示的重点是Navigation的内容区。但在某些场景下，内容区的优先级低于导航区，例如日历日程功能。在这种情况下，单栏布局会优先展示日历（即Navigation的导航区）。效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/3IgJu_RDTWm4T5EsBOdDMw/zh-cn_image_0000002807107380.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C0D38710DB153128159096E88AC16F8CA47EE20777EC97FDD7E11F3FB7D5F57 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/yVkI8y__T4mGsBKrJESYpw/zh-cn_image_0000002838651903.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=9208BA4E9FB623022175C40BF3CA365518662FF3BC65ECC61AC7592C02579182)
 
 日历日程分为三个层级，账户信息->日历->日程，开发者通常在单栏显示日历，双栏显示日历、日程，三栏显示账户信息、日历、日程。日历日程页面与邮箱页面的主要区别在于，日历日程页面的单栏页面重点显示Navigation导航栏，邮箱页面的单栏重点显示Navigation内容区。
 

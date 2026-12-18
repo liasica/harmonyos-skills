@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-state-
 title: "@Provide：与后代组件双向同步"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 状态管理与渲染控制 > 状态管理V1装饰器 > @Provide：与后代组件双向同步
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:49+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:27fd50a151df864c346c4f51792dd92450c428bf42f75476834ba9c01d259fc7
+scraped_at: 2026-12-19T07:31:06+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:61c4b473335f6646333b171cf2d383cd921235bba2050f79d33eab528b4b8e4c
 ---
 
 @Provide和[@Consume](ts-state-management-consume.md)配套使用，用于[状态管理V1](../harmonyos-guides/arkts-state-management-overview.md#状态管理v1)，实现跨组件层级的双向同步，适用于需要跨越多层组件传递状态、避免逐层传递的场景，能够解决组件层级较深时状态传递繁琐的问题。@Provide装饰的变量作为数据源，通过别名或变量名与@Consume装饰的变量建立双向绑定关系。当@Provide或@Consume装饰的变量发生变化时，变化会自动同步到对方。
@@ -40,7 +40,7 @@ const Provide: PropertyDecorator & ((value: string | ProvideOptions) => Property
 
 ## ProvideOptions11+
 
-ProvideOptions是@Provide的选项。允许在同一组件树上通过allowOverride重写同名的@Provide，适用于子组件需要覆盖父组件同名@Provide值的场景，提高了跨层级状态管理的灵活性。具体例子可见[@Provide支持allowOverride参数](../harmonyos-guides/arkts-provide-and-consume.md#provide支持allowoverride参数)。
+ProvideOptions是@Provide的选项。允许在同一组件树上通过allowOverride重写同名的@Provide，适用于子组件需要重写父组件同名@Provide值的场景，提高了跨层级状态管理的灵活性。具体例子可见[@Provide支持allowOverride参数](../harmonyos-guides/arkts-provide-and-consume.md#provide支持allowoverride参数)。
 
 **卡片能力：** 从API version 11开始，该接口支持在ArkTS卡片中使用。
 

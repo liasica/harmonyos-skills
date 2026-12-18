@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/enterprisespa
 title: 深度冻结策略
 breadcrumb: 指南 > 应用服务 > Enterprise Space Kit（企业数字空间服务） > 空间管理 > 深度冻结策略
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:48:16+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-19T07:28:34+08:00
+doc_updated_at: 2026-12-18
 content_hash: sha256:fbdbcb0fc25f51419b3f93a81d3e032b2a9c4e72b30c959da4d12026933428f6
 ---
 

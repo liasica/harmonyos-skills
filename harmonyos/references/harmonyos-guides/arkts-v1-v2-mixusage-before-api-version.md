@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-m
 title: 状态管理V1和V2混用指导（API version 19前）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理V1-V2迁移指导 > 状态管理V1和V2混用场景 > 状态管理V1和V2混用指导（API version 19前）
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:00+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:d68d670a94cee00d8f26a5f79865a3a0e5f9fc65fb1ee5d2ba89eb6c791f1286
+scraped_at: 2026-12-19T07:27:11+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:3b93f55c6d0b92a99aae2a7c7364d185b2b32ae8834281b7873f7159e4175da2
 ---
 
 ## 概述
@@ -46,8 +46,8 @@ content_hash: sha256:d68d670a94cee00d8f26a5f79865a3a0e5f9fc65fb1ee5d2ba89eb6c791
   V1的组件内装饰器不支持在V2的自定义组件中使用，V2的组件内装饰器也不支持在V1的自定义组件中使用，编译会报错。
 * V1装饰器不能和[@ObservedV2](arkts-new-observedv2-and-trace.md)一起使用，否则编译报错。
 * V2装饰器不能和[@Observed](arkts-observed-and-objectlink.md)一起使用，否则编译报错。
-* V1->V2传递状态变量只支持简单类型，不允许传复杂类型的状态变量。比如传递@Observed装饰的class、装饰器修饰的built-in类型（Array、Map、Set、Date），编译报错。
-* V2->V1可以传简单类型状态变量和普通class。如果传递@ObservedV2装饰的class、装饰器修饰的built-in类型（Array、Map、Set、Date），编译报错。
+* V1->V2传递状态变量只支持简单类型（string，number和boolean），不允许传对象类型和内置类型（Array、Map、Set、Date）的状态变量。比如传递@Observed装饰的class、装饰器修饰的built-in类型（Array、Map、Set、Date），编译报错。
+* V2->V1可以传简单类型（string，number和boolean）状态变量和普通class。如果传递@ObservedV2装饰的class、装饰器修饰的built-in类型（Array、Map、Set、Date），编译报错。
 * V1中@ObjectLink只接受@Observed装饰的class初始化。
 * V1中[@Link](arkts-link.md)遵循其原本初始化规则，只能被V1状态变量初始化，详情见[@Link初始化规则示意图](arkts-link.md#变量的传递访问规则说明)。
 * 多个装饰器不允许装饰同一个变量（@Watch、@Once、@Require除外）。
@@ -300,7 +300,7 @@ struct IndexFour {
 
 V2装饰器不能和@Observed一起使用，V1传递@Observed装饰的class类给V2自定义组件时，不直接用@Param接收数据，如下图所示先定义V1BridgeComponent组件作为桥接层。在桥接层监听V1组件的数据，同步到V2定义的单例数据。V1组件直接使用V1BridgeComponent，在V1BridgeComponent中引入V2自定义组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/zVmLiIQRQUeXZl7sJet1og/zh-cn_image_0000002805984782.png?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA484C81D003BBF7BE55E61D6889AF459F41E824B6C669752AB97556BF585BD5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/aPdotbcgRYCByx4ETvUAxw/zh-cn_image_0000002810363256.png?HW-CC-KV=V1&HW-CC-Date=20261218T232711Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF8C87989AE667C934CDAFA1CBC3420C3304027C2786201268A41F91F12E54BB)
 
 具体实现可参考以下示例代码：
 
@@ -664,7 +664,7 @@ V2的状态变量传递给V1的自定义组件，存在以下限制：
 
 * V1可以不使用装饰器接收数据。V1自定义组件中，不使用装饰器接收的变量被视为普通变量。
 * V1使用装饰器接收数据时，仅可通过@State、@Prop、@Provide接收。
-* V1使用装饰器接收数据时，不支持内置类型的数据，否则编译报错。
+* V1使用装饰器接收数据时，不支持内置类型（Array、Map、Set、Date）的数据，否则编译报错。
 
 ### 传递简单类型状态变量
 
@@ -802,9 +802,9 @@ struct IndexNine {
 
 ### 传递普通内置类型
 
-V2->V1传递内置类型，V2定义内置类型的装饰器和V1接收内置类型的装饰器是互斥的。
+V2->V1传递内置类型（Array、Map、Set、Date），V2定义内置类型的装饰器和V1接收内置类型的装饰器是互斥的。
 
-* V1使用装饰器接收数据时，内置类型不支持在V2中用装饰器修饰。
+* V1使用装饰器接收数据时，内置类型（Array、Map、Set、Date）不支持在V2中用装饰器修饰。
 * V1可以不使用装饰器接收数据，接收过来的变量在V1定义组件内也会是普通变量，在V2中可以用装饰器修饰。
 
 在以下示例代码中，V2向V1自定义组件传递set变量，V1组件使用@Provide接收。因此，在V2组件IndexEight中定义set变量时，为避免编译错误，set变量不能用@Local修饰。

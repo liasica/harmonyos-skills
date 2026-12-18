@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/share-termino
 title: Share Kit术语
 breadcrumb: 指南 > 应用服务 > Share Kit（分享服务） > Share Kit术语
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:23+08:00
+scraped_at: 2026-12-19T07:28:53+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:c5a22a7e8509352ee30c572afc17c6fb5c7e092773193625e24d76a838ce0ec2
+content_hash: sha256:8f24e73ad2569272d8f42f65a4be050000dfa398fa6683d908102e0ab103c1ff
 ---
 
 ## C
@@ -38,7 +38,7 @@ content_hash: sha256:c5a22a7e8509352ee30c572afc17c6fb5c7e092773193625e24d76a838c
 
 点击分享方式可跳转"分享详情页"。"分享详情页"由应用提供，用来完成分享数据的接收。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/9mtV4R0wRvWrsjnM_g7NXQ/zh-cn_image_0000002806146654.png?HW-CC-KV=V1&HW-CC-Date=20261215T145822Z&HW-CC-Expire=31536000000&HW-CC-Sign=505601C05A7CBDB2C9F79DA9EBB37CAEE76116FCB9CDB994F6C082AAAD22894C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/F_vDH878TIi-TLIB5dHyIA/zh-cn_image_0000002838485121.png?HW-CC-KV=V1&HW-CC-Date=20261218T232852Z&HW-CC-Expire=31536000000&HW-CC-Sign=C954E6924DB0F8CF7A1664E026CCFDE4CFE377AD83C87B2757DB3EF8143F5E49)
 
 ### Sharing mode area；分享方式区
 

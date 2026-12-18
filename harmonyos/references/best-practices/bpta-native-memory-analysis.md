@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-native-mem
 title: 分析native内存
 breadcrumb: 最佳实践 > 性能 > 性能分析 > 分析内存占用问题 > 分析native内存
 category: best-practices
-scraped_at: 2026-12-16T17:15:22+08:00
+scraped_at: 2026-12-19T07:35:32+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:5c33c867f434aa242006b5d0baa2148ad129a4a0f5f102a8c640d837eaa5691d
+content_hash: sha256:d07e39579a3f519426d4bf51ec9a64e336a7a101b75d8dc175c5226efd323f98
 ---
 
 本文native内存指的主要是代码中通过malloc、new、realloc、calloc函数申请的堆内存和通过mmap映射内存地址空间，native内存是进程内存中占比较高，也是容易出泄漏问题的一种内存。分析native内存分布与占用问题需要借助工具，以及一些测试，分析技巧。DevEco Studio Profiler插件的Allocation模板，通过对基础库的malloc，free等函数进行插桩记录，可以抓取native内存分配释放记录，包括大小和堆栈等数据，用以分析native内存的占用问题。
@@ -23,7 +23,7 @@ DevEco Studio Profiler插件的Allocation模板可以帮助用户分析堆内存
 5. 配置抓栈属性;
 6. 点击录制按钮，开启调优。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/0nKnwFKlT1CAkCOKTKW3xw/zh-cn_image_0000002835662425.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0D433DD35B3A41AD560675E783AA93090A900BD571E5DE2CFA45E3B94551D93)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/hcAqnZq9ScKZ5IrjQ6EkVQ/zh-cn_image_0000002810551708.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=E95C5A39BFAEFEE6A9231EE748DE0942BBDF93FB6DE080AAE4E7AE0796A16A04)
 
 **注意** 
 
@@ -35,7 +35,7 @@ DevEco Studio Profiler插件的Allocation模板可以帮助用户分析堆内存
 
 针对上节操作中第五步配置属性，对各属性进行介绍
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/bc0hfwRGSIqLD7gV7QeVeg/zh-cn_image_0000002835942427.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=510AB21F62080D406E7457141A1679E2932ADC600D55C09BFF3FEF67A2F96645)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/0EI-j5MuTM-UDFHbXRB1tw/zh-cn_image_0000002810391704.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F948F37F6B315055CFE647AD68EBBDAE258C9DA7243EE5672C2532F4ADF9F8C)
 
 * Statistics Mode：开启统计模式，此处表示10秒之内相同的调用栈会被累计在一起，在IDE上只显示一个栈，及出现次数，还有该栈总共未释放的内存。不会记录单次调用栈。关闭统计模式时，会详细记录每次内存分配栈出现的时间。对性能要求比较高的场景，可以选择开启统计模式。
 * Sampling Intervals：开启统计模式按钮才使用的参数，表示统计模式的统计间隔。
@@ -54,19 +54,19 @@ DevEco Studio Profiler插件的Allocation模板可以帮助用户分析堆内存
 
 在Persistent一栏看到进程分配但未释放的总内存。除此之外，还可以看到内存分配size聚类的信息，并根据需要进行排序查看。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/lArxRBiEQaKCouYvZVX94Q/zh-cn_image_0000002807502434.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=352162CAE5F298EED2C9D69188D6DE98BE2C4150F55802325660126D81724165)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/PlHlLprYQweVXvldFAYQxA/zh-cn_image_0000002838551635.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A3992F82F313B2EC3F83342E6ACAF871E5E74A4203A59525E3FC19DB803C305)
 
 **调用栈信息**
 
 选中Call Trees这一栏后，可以展开需要分析的栈，栈从上到下即调用链的顺序，栈底一般是operator new函数。下图中绿色部分为ArkTS栈，在开启Record JS Stack开关后可以抓到。可以根据需要选择展示已释放或者未释放部分的内存，并可以搜索需要过滤的符号。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/QkvNxhM7RuOfITtWmnYIMQ/zh-cn_image_0000002807782426.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4362C4337B61CF89B1776EBE900356992967B1DD47FDBD10426BE6544FB4D0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/3yGYGkaJSHe9Un1N7AB7MA/zh-cn_image_0000002838671645.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=17FB11D4D564585C2EC50EB45EF16A5E6CA1ED854376FA8803ECC6DAB1028F92)
 
 **统计模式信息**
 
 在使用统计模式时，抓取的信息进行了精简化，不会展示每次调用栈具体时间，而是周期性聚类展示。所以会展示周期内Native内存分配变化情况。可以通过下图Count看到栈出现的总次数和总大小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/L1yjGIzDRvuscE5EXvLioQ/zh-cn_image_0000002835662427.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=D02FB6FF0C356F8BBFDE6BC972736051F1DD631508B87C4394D66A342CF875E3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Sq-ju03gR36iCImblsHNow/zh-cn_image_0000002838671641.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=E69A3AE5EB85620E728213E060CB92D0E4E3C6A8E3F7C7D4ED13356A9A6DF5FA)
 
 ## 分析步骤
 
@@ -74,17 +74,17 @@ DevEco Studio Profiler插件的Allocation模板可以帮助用户分析堆内存
 
 1. 内存分配Top线程分析：选择Created & Existing后，在Call Trees一栏可以看到不同线程未释放内存的情况，可以从内存泄漏较多的线程入手进行分析。在Allocation List中可以搜索线程名来进一步分析调用栈。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/gDuMzuoLSG6J3T-iYFsAHA/zh-cn_image_0000002835942429.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=875F2B6289AE0A27EE23E49693D3449759B564254B3BD1D20558EA6273DD2395)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/fjbADxCnRT-ZYSZLXLfaDA/zh-cn_image_0000002810551710.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=E71F1B3EC09EB554B64AC0D97CA1E70E993BBA70B94EA789DE02F2ABA104EACD)
 
    当应用侧ArkTS/JS的代码逻辑触发napi调用然后在native层有内存分配的情况下，ArkTS/JS栈会传递到profiler侧和native栈进行缝合，展示出一套完整的调用链。所以profiler不仅可以用来分析内存泄漏问题，还可以用来分析业务逻辑和调用关系。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/g6hqFks6SWyjomheYfmxiQ/zh-cn_image_0000002807502436.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=D717DB283C59EF7C09304FF74EC20B7A302B29F958E0D029CD4626B5E01B3A61)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Oi3__LyLRheInpWVO0RcNw/zh-cn_image_0000002838671649.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ACC884AC578F035AC49D6A8A5336FAED474D5DAAEE509C1C327BC75EE7C1E3E)
 2. 内存分配Top调用栈分析：在使用非统计模式抓栈时，在Allocations List一栏可以对所有调用栈分配内存的大小进行排序，着重分析分配内存较多的栈。如果调用栈中某些帧只有地址，没有符号，则需要导入带符号的elf文件，然后重新解析。导入的按钮在过滤选项旁边。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/jkptRrpwQaKz9Fafui0v2Q/zh-cn_image_0000002807782428.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=28458C006109940F3CA80B6E545D50B1D460EF6CCFD2BF311FC8A01DFB7DAD7B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/TqnmyxykR666A0Z_gC2nBw/zh-cn_image_0000002838671643.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6BFC5EF562B87B9FA332E6B6852BDF2AC97465B751E3137DE649996BE6C590A)
 3. 分析具体调用链：在Call Trees树状图中或者Allocations List中，找到需要分析的调用栈后，可以在右侧Heaviest Stack中清晰看到具体的调用链，调用链从上到下展示了调用逻辑。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/EFppGTt-QgOsn42asKDb-Q/zh-cn_image_0000002835662429.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=C84218830B007F35DAD222C80033BE98A51976C6A6CB3D3BC5C8BF75A75FC35A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/mst74rW2Q76z5PD0YEPB1A/zh-cn_image_0000002810551706.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=00B03056CF13F396A1829F7119A44D80EB2295DDB477C341DAF23DA6E5B67A77)
 
 ## 常见问题:
 

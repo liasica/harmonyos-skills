@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: Popup
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > Popup
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:18+08:00
+scraped_at: 2026-12-19T07:31:03+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:75fcb09c1649e0896db8dd4ad33833d46f2279b136caf331d60d7a25bf9224b4
+content_hash: sha256:9686c1ec0145f09047aebb96afdb27700949d3ad041d318313a9c29f1ddbd40c
 ---
 
 Popup是用于显示特定样式气泡的组件，支持图标、文本和按钮的灵活组合，适用于通知提示、信息确认、警告提示等场景。通过可定制的样式选项，能够快速实现一致的气泡交互体验。
@@ -175,7 +175,7 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/fNcMTwL7TymSQDf33foScA/zh-cn_image_0000002805987788.png?HW-CC-KV=V1&HW-CC-Date=20261215T150017Z&HW-CC-Expire=31536000000&HW-CC-Sign=C581B3C75414FCA357466FD132C16BC7224ECF14E40CDBAF269C58B89188FAFC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Sa7AWdSfQwaRqTm2F0FDsQ/zh-cn_image_0000002838526149.png?HW-CC-KV=V1&HW-CC-Date=20261218T233102Z&HW-CC-Expire=31536000000&HW-CC-Sign=35482B8B2CD38CD6267DD1265C96E6F930DAD00273D470B975248D557339D679)
 
 ### 示例2（设置镜像效果）
 
@@ -250,7 +250,7 @@ struct PopupPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/l3itKRfJQmOU-hilBJBlkg/zh-cn_image_0000002834467477.png?HW-CC-KV=V1&HW-CC-Date=20261215T150017Z&HW-CC-Expire=31536000000&HW-CC-Sign=C74F5AEBA8450D4D41DACC9D2EF265AC7685015965EE3BE611020409730C5C2F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/CfL6eQ-gQcO8Z4o5yDeupg/zh-cn_image_0000002810526246.png?HW-CC-KV=V1&HW-CC-Date=20261218T233102Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC78BB93BFFAC20C70B156A67FBA78BD94FEE5B75C7A61D645C8D931E3C0DF67)
 
 ### 示例3（设置自定义宽度）
 
@@ -316,4 +316,4 @@ struct PopupPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/bEweaEsNQw2L4jweB3bF-A/zh-cn_image_0000002806147722.png?HW-CC-KV=V1&HW-CC-Date=20261215T150017Z&HW-CC-Expire=31536000000&HW-CC-Sign=E99505DFE74AB5EA71427171CE9625D8AB77E1C3A0EDCD01CB52DF6827464BE4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/PjlFUZObQtSso4rllnW_pA/zh-cn_image_0000002838486179.png?HW-CC-KV=V1&HW-CC-Date=20261218T233102Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4BD71DAD0EB9D9D7A32BEA311B668840C09B249ADC928D5B095126523101F55)

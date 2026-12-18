@@ -3,20 +3,20 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-skill
 title: 任务执行类场景方案（配置文件接入方式）
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 技能调用方案 > 接入方案 > 任务执行类场景方案（配置文件接入方式）
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:28+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:5f9c422545447eae581c6bec0340a87cc2660c59eaf528511c6f33319f5efbc1
+scraped_at: 2026-12-19T07:29:00+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2ea88de4af07ab1f1213e10096abf2c9e6369876b242c754b13c49f6e22b41f5
 ---
 
 ## 方案概述
 
 开发者需要按照意图定义，进行意图注册并实现意图调用；用户通过对小艺对话进行自然语言输入，小艺理解语义转换成意图调用（含意图参数），执行意图调用实现对应交互体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/PEt-YLwlTOePpMZS8JjM_g/zh-cn_image_0000002834466533.png?HW-CC-KV=V1&HW-CC-Date=20261215T145828Z&HW-CC-Expire=31536000000&HW-CC-Sign=3321BF29F03DA35AE768A179719F5D1DA5E1319E6786A4967E010B3A086BA69E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/OwNRG2_dQSq-PLSvAAlalg/zh-cn_image_0000002810525314.png?HW-CC-KV=V1&HW-CC-Date=20261218T232900Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE10E7E6F8C8DC6EDC22656B98951ED72BB69FE7B2590CFEF1C282665DF4F14B)
 
 ## 意图声明
 
-以“搜索旅游攻略”特性为例，开发者首先要注册“查看旅游攻略”（ViewTravelGuides），其他意图见[各垂域意图Schema](../service/intents-schema-0000001901962713.md)。
+以“搜索旅游攻略”特性为例，开发者首先要注册“查看旅游攻略”（ViewTravelGuides），其他意图见[各垂域意图Schema](../doccenter-celia/intents-schema-0000002762846649.md)。
 
 开发者需要编辑对应的意图配置insight\_intent.json文件实现意图注册。insight\_intent.json文件需要放置在module下面的指定目录：src/main/resources/base/profile/insight\_intent.json，并且整个工程中只能存在一个insight\_intent.json文件。
 
@@ -32,8 +32,7 @@ content_hash: sha256:5f9c422545447eae581c6bec0340a87cc2660c59eaf528511c6f33319f5
       "intentName": "ViewTravelGuides",
       // 意图所属的垂域
       "domain": "TravelDomain",
-      // 意图版本号
-      // 插件引用意图时会校验该版本号，只有和插件定义的版本号一致才能正常调用
+      // 意图版本号，起始值为1.0.1，用来标识不同版本的意图声明
       "intentVersion": "1.0.1",
       // 意图调用逻辑入口
       "srcEntry": "./ets/entryability/InsightIntentExecutorImpl.ets",
@@ -93,7 +92,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
         break;
     }
     const data: insightIntent.ExecuteResult = {
-      code: -1,
+      code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
       result: {
         message: 'unknown intent'
       }
@@ -115,7 +114,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
           const entityId: string = (typeof param.entityId === 'string') ? param.entityId : '';
           console.info(`Intent param, entityId: ${entityId}`);
           const data: insightIntent.ExecuteResult = {
-            code: 0,
+            code: 0, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
             result: {
               message: 'Intent execute succeed'
             }
@@ -125,7 +124,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
         .catch((err: BusinessError) => {
           console.error(`Intent execute failed, Code: ${err?.code}, message: ${err?.message}`);
           const data: insightIntent.ExecuteResult = {
-            code: -1,
+            code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
             result: {
               message: 'Intent execute failed'
             }
@@ -173,7 +172,7 @@ export default class IntentExecutorImpl extends InsightIntentExecutor {
         break;
     }
     const data: insightIntent.ExecuteResult = {
-      code: -1,
+      code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
       result: {
         message: 'unknown intent'
       }
@@ -194,7 +193,7 @@ export default class IntentExecutorImpl extends InsightIntentExecutor {
         console.info(`Intent param, param: ${JSON.stringify(param)}`);
         pageLoader.loadContent('pages/UiExtensionPage');
         const data: insightIntent.ExecuteResult = {
-          code: 0,
+          code: 0, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
           result: {
             message: 'Intent execute succeed'
           }
@@ -203,7 +202,7 @@ export default class IntentExecutorImpl extends InsightIntentExecutor {
       } catch (err) {
         console.error(`Intent execute failed, Code: ${err?.code}, message: ${err?.message}`);
         const data: insightIntent.ExecuteResult = {
-          code: -1,
+          code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
           result: {
             message: 'Intent execute failed'
           }

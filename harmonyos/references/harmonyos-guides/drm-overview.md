@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/drm-overview
 title: DRM Kit 简介
 breadcrumb: 指南 > 媒体 > DRM Kit（数字版权保护服务） > DRM Kit 简介
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:51+08:00
-doc_updated_at: 2026-08-18
-content_hash: sha256:62566aa22e7ff0b7c0cb380173d8ae456a66f938a56636302fba7b9ce39ae5b2
+scraped_at: 2026-12-19T07:28:14+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6ad7674a75db3774415a26c3275ddc2b1342c138728474aa28dbc5222beb2882
 ---
 
 DRM Kit（Digital Rights Management Kit，数字版权保护服务）提供了DRM加密节目授权解密的功能，包括DRM插件管理、DRM证书管理、DRM许可证管理、DRM节目授权、DRM节目解密等功能，可实现DRM解决方案的集成、DRM解决方案的证书下载、节目的授权及解密。
@@ -51,8 +51,8 @@ DRM证书管理、DRM许可证管理、DRM节目授权、DRM节目解密依赖�
   MediaKeySession用于许可证管理及媒体节目解密，生命周期由MediaKeySystem管理。
 * DRM信息（MediaKeySystemInfo）
 
-  DRM节目加密的描述信息，包括DRM解决方案UUID及pssh数据等。
-* pssh （Protection System Specific Header Box，内容保护系统专有头）
+  DRM节目加密的描述信息，包括DRM解决方案UUID及PSSH数据等。
+* PSSH （Protection System Specific Header Box，内容保护系统专有头）
 
   DRM解决方案用于描述DRM节目如何加密的数据。
 * DRM证书（DRM Certificate）
@@ -64,7 +64,7 @@ DRM证书管理、DRM许可证管理、DRM节目授权、DRM节目解密依赖�
 * 许可证（License）
 
   DRM解决方案使用许可证实现对设备的DRM授权，一般许可证支持的权限控制策略有安全级别、输出控制、起始播放时间、结束播放时间等，不同的DRM解决方案采用的DRM许可证的格式不一样，支持的权限控制策略也不同。
-* 视音频数据帧加密信息（cencinfo）
+* 视音频数据帧加密信息（CencInfo）
 
   视音频数据帧加密的描述信息，包括加密算法及模式、KeyId、IV、subsample信息等。
 
@@ -74,14 +74,14 @@ DRM插件管理功能一般由DRM解决方案集成方实现。
 
 应用集成DRM Kit工作流程如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/sMH0bb5DQwi17sstY9UqEA/zh-cn_image_0000002805986038.png?HW-CC-KV=V1&HW-CC-Date=20261215T145751Z&HW-CC-Expire=31536000000&HW-CC-Sign=07C7147837A8661CF0DC0F22C0C760C91FCCC8C38C239AC15A443253D287F158)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/14KlWayrQ4-b45dmNI-Y3Q/zh-cn_image_0000002838524409.png?HW-CC-KV=V1&HW-CC-Date=20261218T232814Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5F09F80B92E09EBEB4E8B08EA835733C9F08572B38F3F62929B72A44CA0E2A5)
 
 工作流程主要包括：
 
 1. 创建MediaKeySystem及MediaKeySession实例：应用获取节目的DRM信息，根据DRM信息中的解决方案UUID类型创建MediaKeySystem及MediaKeySession。应用可以通过业务提供的DRM描述得到节目的DRM信息，也可以根据Media Kit或AVCodec Kit抛出的mediaKeySystemInfoUpdate事件或MediaKeySystemInfo回调得到节目的DRM信息。
 2. 证书下载：在创建MediaKeySession时，如无DRM证书或DRM证书异常，DRM Kit将抛出需下载DRM证书的事件（keySystemRequired），此时可以调用MediaKeySystem的证书下载相关接口完成证书下载。也可以根据DRM解决方案实现的要求，检查DRM证书状态，如无DRM证书或DRM证书异常，也可主动调用MediaKeySystem的证书下载相关接口完成证书下载。如DRM解决方案的证书正常或DRM解决方案无需应用下载证书，则跳过此步骤。
-3. 许可证获取：应用根据DRM事件中的pssh数据调用MediaKeySession的许可证相关接口完成DRM许可证的请求、处理。
-4. DRM节目解密：应用将MediaKeySession设置到Media Kit或AVCodec Kit，用于支持DRM节目解密。采用AVCodec Kit时，可以设置视音频数据帧的cencinfo，并设置到AVBuffer中，在调用PushInputBuffer的时候实现视音频数据帧的解密、解码。
+3. 许可证获取：应用根据DRM事件中的PSSH数据调用MediaKeySession的许可证相关接口完成DRM许可证的请求、处理。
+4. DRM节目解密：应用将MediaKeySession设置到Media Kit或AVCodec Kit，用于支持DRM节目解密。采用AVCodec Kit时，可以设置视音频数据帧的CencInfo，并设置到AVBuffer中，在调用PushInputBuffer的时候实现视音频数据帧的解密、解码。
 5. 许可证更新或过期：在节目播放过程中，在许可证需要更新的情况下，MediaKeySession将抛出许可证更新事件（keyRequired），此时需要重新请求DRM许可证。MediaKeySession如抛出许可证过期事件（keyExpired），则需要停止DRM节目播放。
 
 ## 模拟器支持情况

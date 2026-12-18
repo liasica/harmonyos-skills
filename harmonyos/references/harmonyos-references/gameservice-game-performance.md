@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservi
 title: GamePerformance
 breadcrumb: API参考 > 应用服务 > Game Service Kit（游戏服务） > C API > 模块 > GamePerformance
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:16+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:5e9b1fc76e53ea705213e9810cb22ca31b0f0b269f7885bd48563846f35184bc
+scraped_at: 2026-12-19T07:34:38+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:3636154accea444c1654fa48718dba79c9ce034b7377f523b95f94a619b79806
 ---
 
 ## 概述
@@ -2957,7 +2957,7 @@ GamePerformance_ErrorCode HMS_GamePerformance_UpdatePackageInfo (GamePerformance
 
 **说明** 
 
-调用HMS\_GamePerformance\_UpdatePackageInfo前，必须已调用[HMS\_GamePerformance\_InitParameters\_SetBundleName](gameservice-game-performance.md#hms_gameperformance_initparameters_setbundlename)接口和[HMS\_GamePerformance\_InitParameters\_SetAppVersion](gameservice-game-performance.md#hms_gameperformance_initparameters_setappversion)接口，分别设置bundleName和appVersion。
+调用HMS\_GamePerformance\_UpdatePackageInfo前，必须已调用[HMS\_GamePerformance\_PackageInfo\_SetBundleName](gameservice-game-performance.md#hms_gameperformance_packageinfo_setbundlename)接口和[HMS\_GamePerformance\_PackageInfo\_SetAppVersion](gameservice-game-performance.md#hms_gameperformance_packageinfo_setappversion)接口，分别设置bundleName和appVersion。
 
 **起始版本：** 5.0.2(14)
 

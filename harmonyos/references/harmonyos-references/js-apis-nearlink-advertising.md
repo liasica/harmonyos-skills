@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.nearlink.advertising (星闪广播能力)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.nearlink.advertising (星闪广播能力)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:58+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:7bee7b00cae648da4b26f97089d186fb7e2b0173e25bd8ea02ad1aa6b9ee37b8
+scraped_at: 2026-12-19T07:32:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:bbe10693d588d0d01f3699e48f5ee07583d1711437b1bd701337a6e01edc4c1c
 ---
 
 本模块提供了发送星闪广播的相关功能，包括启动广播、停止广播、订阅广播状态等。
@@ -113,7 +113,7 @@ import { advertising } from '@kit.ConnectivityKit';
 
 ## TxPowerMode
 
-表示广播发送模式，为枚举值。
+表示广播发射功率模式，为枚举值。
 
 **起始版本：** 26.0.0
 
@@ -168,7 +168,7 @@ startAdvertising(advertisingParams: AdvertisingParams): Promise<number>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise<number> | Promise对象，返回本次开启的广播ID。广播ID是随机分配的唯一标识值，范围[0, 255]，与[advertising.stopAdvertising](js-apis-nearlink-advertising.md#advertisingstopadvertising)参数及[AdvertisingStateChangeInfo](js-apis-nearlink-advertising.md#advertisingstatechangeinfo).advertisingId一致，可用于区分本次广播实例。 |
+| Promise<number> | Promise对象，返回本次启动的广播ID。广播ID是随机分配的唯一标识值，范围[0, 255]，与[advertising.stopAdvertising](js-apis-nearlink-advertising.md#advertisingstopadvertising)参数及[AdvertisingStateChangeInfo](js-apis-nearlink-advertising.md#advertisingstatechangeinfo).advertisingId一致，可用于区分本次广播实例。 |
 
 **错误码：**
 

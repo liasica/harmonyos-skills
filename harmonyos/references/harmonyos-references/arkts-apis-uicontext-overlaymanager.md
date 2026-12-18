@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (OverlayManager)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (OverlayManager)
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:44+08:00
+scraped_at: 2026-12-19T07:30:25+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:b545fc2c10765340689876c6a814a928e3b9f35d32e69ad0227c4041b132af63
+content_hash: sha256:6d51f2f6f84d80d0725c90c2cb199905ef7d28ab2bda24aa10e5fe75ecf451b2
 ---
 
 提供绘制浮层的能力。OverlayManager支持通过配置浮层层级、显示顺序、显示模式等方式管理浮层节点，适用于需要在Page页面之上但Dialog、Popup、Menu等之下的长时间显示的浮层场景，为开发者提供灵活的浮层管理能力。
@@ -245,7 +245,7 @@ struct OverlayExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/BeAhZD18Q7ep_0M6NzPnhA/zh-cn_image_0000002805986996.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145943Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9C1EA82E6CF2C74E1D37F6BDBA4F9F5AA541FA44A3D87FB8B4EB0135A72B49E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/dFbtbA8ySkK5UlmCIjF0qA/zh-cn_image_0000002838525359.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233025Z&HW-CC-Expire=31536000000&HW-CC-Sign=08658CC9288E2E875E57EB866FC4107B3DF25022CAE18E4F64E39F59EDA7B575)
 
 ## addComponentContentWithOrder18+
 
@@ -347,7 +347,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/FkW8mDR_QzuvpOPyRlmQ4w/zh-cn_image_0000002834466677.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145943Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE8A51F4355F2596BAFB8E47D603F0D03A7E4A80E6DB0DD4903E068E38711A80)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/JIeSiy6TSEu2Tdxorq1QDg/zh-cn_image_0000002810525456.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233025Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EAF5E38115892350EB95AE26F066A59C5BC02865677B9ED936DB4B2A3478267)
 
 ## removeComponentContent12+
 

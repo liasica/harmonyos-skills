@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/screenshot-an
 title: 截图与隐私模式 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 其他开发场景 > 截图与隐私模式 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:21+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:4dae106c77670b90efcbe1b7af4f6de5fdefbec1a72e8c2fc09d4633d77f65d4
+scraped_at: 2026-12-19T07:27:24+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:ba8a9fe01bfbea6e02ed77f7f874441ec41d67d14a581fc51b5883a658dce5ac
 ---
 
 ## 场景介绍
@@ -41,7 +41,7 @@ content_hash: sha256:4dae106c77670b90efcbe1b7af4f6de5fdefbec1a72e8c2fc09d4633d77
 
 ## 窗口截图
 
-窗口截图主要提供单窗口截图、多窗口截图。通过对应监听能力可以在窗口截图时，接收到截图监听回调。
+窗口截图主要提供单窗口截图、多窗口截图。通过[on('screenshot')](../harmonyos-references/arkts-apis-window-window.md#onscreenshot9)接口能力可以在窗口截图时，接收到截图监听回调。
 
 ### 单窗口截图
 

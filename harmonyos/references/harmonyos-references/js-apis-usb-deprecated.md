@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-u
 title: "@ohos.usb (USB管理)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 已停止维护的接口 > @ohos.usb (USB管理)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:22+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:4b0dc6bb212ca453a978a7ec76e63755aae9fc8593f48dc6bf40d9bdf123feee
+scraped_at: 2026-12-19T07:32:51+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:298268ff1500b3b2aac188d1cde8955db0f34d2d5a298186b0f6514f02d461ce
 ---
 
 本模块主要提供管理USB设备的相关功能，包括查询USB设备列表、批量数据传输、控制命令传输、权限控制等。
@@ -40,7 +40,7 @@ getDevices(): Array<Readonly<USBDevice>>
 
 ```js
 let devicesList = usb.getDevices();
-console.info(`devicesList = ${devicesList}`);
+console.info(`devicesList = ${JSON.stringify(devicesList)}`);
 // devicesList  返回的数据结构
 // 此处提供一个简单的示例，如下
 /*

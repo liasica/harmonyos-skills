@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-horizontal
 title: 基于List和Scroller实现双向滚动列表
 breadcrumb: 最佳实践 > 行业场景解决方案 > 新闻阅读 > 基于List和Scroller实现双向滚动列表
 category: best-practices
-scraped_at: 2026-12-16T17:15:20+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:ab2fa36ddfd7a38067cc897cd4dc664cbffcd1d204a9cc5e50b2767c4c764b3f
+scraped_at: 2026-12-19T07:35:30+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:3758a6dbee933be7e859a663699bea3d73dacc856167f3e56a68a250248472ec
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:ab2fa36ddfd7a38067cc897cd4dc664cbffcd1d204a9cc5e50b2767c4c7
 
 然而，当表格需要同时支持纵向和横向滚动（下文简称为双向滚动）时，单一列表组件无法满足需求。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/SqFFnKLxT_ah9K8Zhszipg/zh-cn_image_0000002806947854.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F486DB8B180C97881119C5CD9FF3740043BF8F5EA99C9CD2E31399675AF32D5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/sRAFcM3pSmykZES5YBKb-g/zh-cn_image_0000002839126667.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6A7C4BBCD8E212B9A95AD6D4A44396091F56B7A16CB949DF7BAFB07E4CD60CC)
 
 本文基于List组件和Scroller控制器，封装核心组件[DualScrollTable](https://gitcode.com/HarmonyOS_Samples/DualScrollList/blob/master/tableview/src/main/ets/components/DualScrollTable.ets)（双向滚动列表组件）。提供满足基础功能的双向滚动列表解决方案，助力开发者快速实现表格双向滚动功能。
 
@@ -38,7 +38,7 @@ content_hash: sha256:ab2fa36ddfd7a38067cc897cd4dc664cbffcd1d204a9cc5e50b2767c4c7
 
 列表整体布局结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/6-TeB7DgTQiWheVP7BBIdA/zh-cn_image_0000002835387515.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=9173058BE7866382E7D252F03F1883D7E44909199BF19CF88D8DE92BEBF8B008 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/OyuPL-PNQTqilLNAtAN8vQ/zh-cn_image_0000002811166758.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCB400EC911A963907A9E82BE9FEADE9BBD84258E4FF89F429936B6FA5C0F13B)
 
 ### 关键API和模块介绍
 
@@ -52,7 +52,7 @@ content_hash: sha256:ab2fa36ddfd7a38067cc897cd4dc664cbffcd1d204a9cc5e50b2767c4c7
 
 同步滚动时序图，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/s_szNGw1SrmHcjqC0i0cSQ/zh-cn_image_0000002807107766.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F33225CFF541E20ECAF0D8AF2C8E4C786E61B524A4465AC012A994586590826 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/SHdIjqFpQgy5OIbB7XtVtg/zh-cn_image_0000002839206679.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=17BE94B8231B3F9E003E843432549BDEDC6AD137F386FF60C35989D1BF350A2B)
 
 * 横向滚动TopList时，通过[onScrollFrameBegin()](../harmonyos-references/ts-container-list.md#onscrollframebegin9)回调方法拦截滚动偏移量，调用RightList的[scrollTo()](../harmonyos-references/ts-container-scroll.md#scrollto)方法同步横向滚动。
 * 横向滚动RightList时，通过[onScrollFrameBegin()](../harmonyos-references/ts-container-list.md#onscrollframebegin9)回调方法拦截滚动偏移量，调用TopList的[scrollTo()](../harmonyos-references/ts-container-scroll.md#scrollto)方法同步横向滚动。
@@ -61,7 +61,7 @@ content_hash: sha256:ab2fa36ddfd7a38067cc897cd4dc664cbffcd1d204a9cc5e50b2767c4c7
 
 ## 自定义双向滚动列表实现
 
-本章将介绍双向滚动列表DualScrollTable的封装关键代码和步骤，具体代码实现开发者可以参考[示例代码](bpta-horizontal-vertical-scrolling-list.md#section91421919195114)。为了让开发者理解本章节内容，首先简单介绍几个关键的自定义代码类：
+本章将介绍双向滚动列表DualScrollTable的封装关键代码和步骤，具体代码实现开发者可以参考[示例代码](bpta-horizontal-vertical-scrolling-list.md#示例代码)。为了让开发者理解本章节内容，首先简单介绍几个关键的自定义代码类：
 
 * DualScrollTable：双向滚动列表组件封装，便于给不同场景使用。
 * BaseTableViewModel：定义了不同区域列表的Scroller对象、列表之间同步滚动的方法，主要用于列表滚动的控制。
@@ -71,7 +71,7 @@ content_hash: sha256:ab2fa36ddfd7a38067cc897cd4dc664cbffcd1d204a9cc5e50b2767c4c7
 
 在TableDataModel中定义TableGroup和TableRow类，用于封装分组数据与行数据，每行通过Scroller控制器关联横向滚动同步逻辑。
 
-```screen
+```typescript
 /**
  * Table group data
  * Used to store the group name and array of parameter items under this group
@@ -92,7 +92,7 @@ export class TableGroup {
 }
 ```
 
-```screen
+```typescript
 /**
  * Table row data
  * Used to store the name and info for each parameter item
@@ -120,7 +120,7 @@ export class TableRow {
 
 在DualScrollTable中定义TableSceneConfig()接口用于自定义表格样式，包括是否显示分割线、表格宽高等。
 
-```screen
+```typescript
 /**
  * Table scene configuration interface
  * Used to customize display differences for different scenarios
@@ -199,7 +199,7 @@ export interface TableLayoutConfig {
 
 本文示例采用本地模拟数据（存放于工程rawfile目录下）以方便演示。在实际开发中，开发者可根据业务需求自行重构loadTableData()方法，例如将其替换为从网络接口异步获取数据。
 
-```screen
+```typescript
 export class TableDataModel {
   /**
    * Load table data
@@ -243,7 +243,7 @@ export class TableDataModel {
 
 在DualScrollTable中采用Column嵌套Row布局方式，顶部放置TopList横向列表，底部Row内放置LeftList与RightList横向排列。同时定义BaseTableViewModel对象参数，用于后续在列表组件中调用同步滚动方法；定义TableSceneConfig对象参数，用于后续自定义表格样式。
 
-```screen
+```typescript
 export struct DualScrollTable {
   /**
    * ViewModel instance, provides data and scroll synchronization logic,
@@ -256,7 +256,6 @@ export struct DualScrollTable {
   @Param config: TableSceneConfig = {
     // ...
   };
-
   // ...
   build() {
     Column() {
@@ -268,18 +267,17 @@ export struct DualScrollTable {
       .layoutWeight(1)
     }
   }
-
   // ...
 }
 ```
 
-关于UI布局和列表加载，下面仅以TopList为例进行简单介绍。本文重点讲解列表联动实现思路，UI布局的具体实现，开发者可参考[示例代码](bpta-horizontal-vertical-scrolling-list.md#section91421919195114)。TopList主要通过以下能力来实现：
+关于UI布局和列表加载，下面仅以TopList为例进行简单介绍。本文重点讲解列表联动实现思路，UI布局的具体实现，开发者可参考[示例代码](bpta-horizontal-vertical-scrolling-list.md#示例代码)。TopList主要通过以下能力来实现：
 
 * 使用Repeat循环渲染列表，提升了列表的整体性能。
 * 给List绑定Scroller对象topListScroller，以便和其他列表进行滚动联动。
 * 给列表设置可配置参数，如表格的宽度itemWidth、字体颜色fontColor、字体大小fontSize等。
 
-```screen
+```typescript
 @Builder
 TopList() {
   Row() {
@@ -312,7 +310,7 @@ TopList() {
 
 在BaseTableViewModel中给每个列表区域定义滚动控制器对象，便于控制列表横向和纵向联动。
 
-```screen
+```typescript
 /**
  * Dual scroll table ViewModel base class
  * Provides common data loading and scroll synchronization logic
@@ -345,7 +343,7 @@ export class BaseTableViewModel {
 
    在TopList的[onScrollFrameBegin()](../harmonyos-references/ts-container-list.md#onscrollframebegin9)回调方法中获取列表滚动预估偏移量，调用syncTopListScrollToSubList()方法同步RightList横向滚动位置。
 
-   ```screen
+   ```typescript
    @Builder
    TopList() {
      Row() {
@@ -366,7 +364,7 @@ export class BaseTableViewModel {
 
    调用RightList内Scroll组件的滚动控制器rightAreaScroller的scrollTo()方法，实现横向同步滚动。
 
-   ```screen
+   ```typescript
    public syncTopListScrollToSubList(offsetX: number): void {
      // Calculate target xOffset = current offset + per-frame delta
      const xOffset: number = offsetX + this.topListScroller.currentOffset().xOffset;
@@ -374,7 +372,7 @@ export class BaseTableViewModel {
    }
    ```
 
-   ```screen
+   ```typescript
    private scrollToX(scroller: Scroller, xOffset: number): void {
      // ...
      scroller.scrollTo({ xOffset: xOffset, yOffset: 0, animation: false });
@@ -384,7 +382,7 @@ export class BaseTableViewModel {
 
    横向滚动右边列表RightList时，实际Scroll组件带着所有RightSubList一起滚动，所以需要在Scroll的[onScrollFrameBegin()](../harmonyos-references/ts-container-list.md#onscrollframebegin9)回调方法中获取列表滚动预估偏移量offset，同时调用syncSubListScrollToTopList()方法同步顶部列表TopList滚动。
 
-   ```screen
+   ```typescript
    @Builder
    RightGroupList() {
      Scroll(this.viewModel.rightAreaScroller) {
@@ -403,7 +401,7 @@ export class BaseTableViewModel {
 
    在syncSubListScrollToTopList()中调用topListScroller的[scrollTo()](../harmonyos-references/ts-container-scroll.md#scrollto)方法，同步顶部列表TopList横向滚动。
 
-   ```screen
+   ```typescript
    public syncSubListScrollToTopList(offsetX: number): void {
      // Calculate target xOffset = current offset + per-frame delta
      const xOffset: number = offsetX + this.rightAreaScroller.currentOffset().xOffset;
@@ -411,7 +409,7 @@ export class BaseTableViewModel {
    }
    ```
 
-   ```screen
+   ```typescript
    private scrollToX(scroller: Scroller, xOffset: number): void {
      // ...
      scroller.scrollTo({ xOffset: xOffset, yOffset: 0, animation: false });
@@ -424,7 +422,7 @@ export class BaseTableViewModel {
 
    在LeftList的[onScrollFrameBegin()](../harmonyos-references/ts-container-list.md#onscrollframebegin9)回调方法中获取列表滚动预估偏移量，调用syncBottomLeftScroll()方法。
 
-   ```screen
+   ```typescript
    @Builder
    LeftGroupList() {
      List({ scroller: this.viewModel.leftListScroller }) {
@@ -448,7 +446,7 @@ export class BaseTableViewModel {
    }
    ```
 
-   ```screen
+   ```typescript
    private scrollToY(scroller: Scroller, yOffset: number): void {
      // ...
      scroller.scrollTo({ xOffset: 0, yOffset: yOffset, animation: false });
@@ -458,7 +456,7 @@ export class BaseTableViewModel {
 
    在RightList下的[onScrollFrameBegin()](../harmonyos-references/ts-container-list.md#onscrollframebegin9)回调方法中获取列表滚动预估偏移量，调用syncBottomRightScroll()方法。
 
-   ```screen
+   ```typescript
    @Builder
    RightGroupList() {
      Scroll(this.viewModel.rightAreaScroller) {
@@ -477,7 +475,7 @@ export class BaseTableViewModel {
 
    在syncRightListScrollToLeftList()中调用leftListScroller的[scrollTo()](../harmonyos-references/ts-container-scroll.md#scrollto)方法，使左侧列表LeftList纵向同步滚动。
 
-   ```screen
+   ```typescript
    public syncRightListScrollToLeftList(offset: number): void {
      // Calculate target yOffset = current offset + per-frame delta
      const yOffset: number = this.rightListScroller.currentOffset().yOffset + offset;
@@ -485,7 +483,7 @@ export class BaseTableViewModel {
    }
    ```
 
-   ```screen
+   ```typescript
    private scrollToY(scroller: Scroller, yOffset: number): void {
      // ...
      scroller.scrollTo({ xOffset: 0, yOffset: yOffset, animation: false });
@@ -500,7 +498,7 @@ export class BaseTableViewModel {
 
 在股票行情场景中，多只股票的最新价、涨跌额、涨跌幅等指标需要横向排列展示。该场景不启用分组标题和列分割线，表格布局尺寸更紧凑。股票信息表如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/qOslirTUTmOFJEz1vKLMeg/zh-cn_image_0000002835387521.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F1D549264DFA63855EBAC2B3D185D28BAD0A2E34C4094D57845344541D71C1E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/yoV1APhtTaaX9-oA3DNtsA/zh-cn_image_0000002811006774.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=B27E3072559B7E66190BD90CF3E03984CCF7ECF81BF536C30C1DE075A2522A64)
 
 ### 开发步骤
 
@@ -508,7 +506,7 @@ export class BaseTableViewModel {
 
    继承BaseTableViewModel，在loadTableData()方法中调用loadData()方法加载stock.json数据。
 
-   ```screen
+   ```typescript
    /**
     * Stock info table column data
     */
@@ -561,7 +559,7 @@ export class BaseTableViewModel {
    * 表格列宽（listItemWidth）：100vp。
    * 表格行高（subListHeight）：60vp。
 
-   ```screen
+   ```typescript
    @ComponentV2
    struct StockInfoTable {
      /**
@@ -591,7 +589,7 @@ export class BaseTableViewModel {
 
    在NavDestination中添加StockTableToolbar工具栏组件和DualScrollTable表格组件，在aboutToAppear()方法中调用viewModel.loadTableData()方法加载数据。
 
-   ```screen
+   ```typescript
    @ComponentV2
    struct StockInfoTable {
      /**
@@ -637,7 +635,7 @@ export class BaseTableViewModel {
 
 左侧参数名称与右侧数据行纵向同步滚动，顶部车型名称与底部数据列横向同步滚动。汽车参数表如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/lFZfnJ6OQMi_j8a3KvwShw/zh-cn_image_0000002806947850.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=B41E198C5A374D5908544BCAE672B2A5AAF66F88EF18EFD75A634DCE244E660D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Jo2xCVopSrKH4iM9yBWPDA/zh-cn_image_0000002839126669.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=15579F635660A1D2CB90D51D6AB317792D50A1EDEEF238D5AE04943B84E97FFE)
 
 ### 开发步骤
 
@@ -645,7 +643,7 @@ export class BaseTableViewModel {
 
    继承BaseTableViewModel，在loadTableData()方法中调用loadData()方法加载car.json数据。
 
-   ```screen
+   ```typescript
    export default class CarSpecTableViewModel extends BaseTableViewModel {
      /**
       * Load table data
@@ -673,7 +671,7 @@ export class BaseTableViewModel {
 
    通过layoutConfig配置列表的布局尺寸（如表格条目宽度listItemWidth为155vp）。
 
-   ```screen
+   ```typescript
    @ComponentV2
    struct CarSpecTable {
      /**
@@ -703,7 +701,7 @@ export class BaseTableViewModel {
 
    在aboutToAppear()方法中调用viewModel.loadTableData()方法加载数据，将viewModel和config传入DualScrollTable组件。
 
-   ```screen
+   ```typescript
    @ComponentV2
    struct CarSpecTable {
      /**
@@ -742,7 +740,7 @@ export class BaseTableViewModel {
 
 本示例通过Frame分析结果显示，卡顿帧数为0，滚动过程流畅，无卡顿或掉帧现象。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/hJKhLdf4SteNkfjy1vsb8g/zh-cn_image_0000002835547491.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AA2128AEAB055F160B0100F6F8B712808D4FB0053A35D0A22C332060FC448D8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/QFsr3i8cS4-sBs2WqT_2Eg/zh-cn_image_0000002811166760.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=56547489EC63869119A8301CC431CEBF9B429D9D9CE153C1374CF790101BDD72)
 
 ## 示例代码
 

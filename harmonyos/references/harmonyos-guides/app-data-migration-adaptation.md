@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-data-migr
 title: 应用数据迁移适配指导
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 应用文件 > 应用数据备份恢复 > 设备升级应用数据迁移适配指导 > 应用数据迁移适配指导
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:14+08:00
+scraped_at: 2026-12-19T07:27:28+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:f9c2864a6b240e58402676c34d42005f52cde8117ec621ac8b50f077003ac99b
+content_hash: sha256:05efa97a4a087696ec8960df44b18f80c3599924ceed7b23df4e405d505ede17
 ---
 
 ## 环境准备
@@ -36,10 +36,10 @@ content_hash: sha256:f9c2864a6b240e58402676c34d42005f52cde8117ec621ac8b50f077003
 
 1. 在**entry/src/main/ets/**目录下，点击 **New > Directory** 创建**backupExtension**目录。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/7e21Xdx4TcyGkLi9jjzRvQ/zh-cn_image_0000002806145520.png?HW-CC-KV=V1&HW-CC-Date=20261215T145714Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3A1A4353AE2E4EA7B3F3CE7D899E9FA849766C8CD6A644E9E89E7E023EA5C85)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/WuFsK3UhSp217QzqWRNqyQ/zh-cn_image_0000002838483991.png?HW-CC-KV=V1&HW-CC-Date=20261218T232728Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CDBBCA018C6FAE10AA2645AB452F5302A850D8CCD11E031F854213B0BA4F5A8)
 2. 点击**entry/src/main/ets/backupExtension/**目录，点击 **New > File** 创建**BackupExtension.ets**文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/lakB8DvDTjGj5iTJpntvXg/zh-cn_image_0000002834385277.png?HW-CC-KV=V1&HW-CC-Date=20261215T145714Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C3F53476175941E28B503BB02706A2EC43C5F48B90A9D8E458AE523F3250F9C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/jzeTpOE9TN-f_JGXugwoJQ/zh-cn_image_0000002810364064.png?HW-CC-KV=V1&HW-CC-Date=20261218T232728Z&HW-CC-Expire=31536000000&HW-CC-Sign=0470F1C78C54D2BC87CC5ED84D7B19FC03E58C9BF876A7C5A3FDBEBDC6D4A9D4)
 3. 参考示例代码实现BackupExtensionAbility，应用的数据转换和迁移逻辑，请在指定位置填充实现。
 
    终端设备从HarmonyOS升级到HarmonyOS NEXT中，会将原有APK应用沙箱目录中文件放置到HarmonyOS备份恢复目录。对应关系详见[APK应用沙箱目录与备份恢复目录映射关系](app-data-migration-adaptation.md#apk应用沙箱目录与备份恢复目录映射关系)。

@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-ticket
 title: 查看活动/景点门票
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 活动/景点门票 > 开发场景 > 查看活动/景点门票
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:24+08:00
+scraped_at: 2026-12-19T07:28:54+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:672de6a3572a48a686dd80f78b8b6e94b5f4951788fcfb1c1cc6076a4542c061
+content_hash: sha256:fd691101294ad6399a481f0ef0fadb7a2826ddbd92faeb690b6736b7aaa52d8b
 ---
 
 查询已开通门票的状态并展示，用户可以点击跳转钱包门票详情页，查看和使用更多功能。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/GA-Px3q9TRK-OF9N9rjtmw/zh-cn_image_0000002806146682.png?HW-CC-KV=V1&HW-CC-Date=20261215T145824Z&HW-CC-Expire=31536000000&HW-CC-Sign=8034749E96B5E1808C140BFB2E841DD22F7F80DCEE49699639CE76596CA19904)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/6yZLZcTtRhug5IhPn0wXdg/zh-cn_image_0000002838485149.png?HW-CC-KV=V1&HW-CC-Date=20261218T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2D1ABACFEAB65180C44E2B2A4FC642AC7932E1E4737AF7173F1067411BF3D63)
 
 ## 客户端开发
 

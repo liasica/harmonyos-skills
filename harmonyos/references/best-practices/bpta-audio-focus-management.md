@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-focu
 title: 音频焦点管理解决方案
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频焦点管理解决方案
 category: best-practices
-scraped_at: 2026-12-16T17:15:18+08:00
-doc_updated_at: 2026-11-24
-content_hash: sha256:e3053bac2e10862c959dbab022063f7caf18199d85af533ec985a3523162767f
+scraped_at: 2026-12-19T07:35:26+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:902385c36f401518575023e54d2b9841f4ef23fda81883fbcf1c4e39eff89eb9
 ---
 
 ## 概述
@@ -20,12 +20,12 @@ content_hash: sha256:e3053bac2e10862c959dbab022063f7caf18199d85af533ec985a352316
 
 本文将从以下几个方面，通过手机场景举例详细介绍系统音频焦点管理机制原理和典型问题场景的解决思路，其他设备场景下的管理机制相通，主要区别在于系统默认策略不同：
 
-* [音频焦点抢占流程](bpta-audio-focus-management.md#section1747213761316)：了解多音频流抢占焦点的流程，熟悉系统音频焦点管理机制，有助于开发者更高效地定位和解决焦点问题。
-* [音频流类型正确配置](bpta-audio-focus-management.md#section2888185819153)：正确配置音频流类型，可以获取合理的系统默认焦点策略。同时，在音量管理、音效管理以及输入/输出设备选择上，避免出现不可预期的故障现象。
-* [自定义焦点策略设置](bpta-audio-focus-management.md#section048671914296)：使用AudioSession进行自定义焦点策略设置，可以定制化地满足用户预期的播放体验。
-* [焦点中断事件正确处理](bpta-audio-focus-management.md#section1664171514332)：正确处理焦点中断事件，可以避免出现中断后不恢复或播放UI状态错误的现象。
-* [应用内多音频流焦点处理](bpta-audio-focus-management.md#section168291861114)：同一应用内创建多个音频流时，可实现自主管控，定制不同场景下的多音频流播放体验。
-* [典型问题场景](bpta-audio-focus-management.md#section8750452171110)：通过分析典型问题场景，有助于开发者获取解决方案，以提升开发效率。
+* [音频焦点抢占流程](bpta-audio-focus-management.md#音频焦点抢占流程)：了解多音频流抢占焦点的流程，熟悉系统音频焦点管理机制，有助于开发者更高效地定位和解决焦点问题。
+* [音频流类型正确配置](bpta-audio-focus-management.md#音频流类型正确配置)：正确配置音频流类型，可以获取合理的系统默认焦点策略。同时，在音量管理、音效管理以及输入/输出设备选择上，避免出现不可预期的故障现象。
+* [自定义焦点策略设置](bpta-audio-focus-management.md#自定义焦点策略设置)：使用AudioSession进行自定义焦点策略设置，可以定制化地满足用户预期的播放体验。
+* [焦点中断事件正确处理](bpta-audio-focus-management.md#焦点中断事件正确处理)：正确处理焦点中断事件，可以避免出现中断后不恢复或播放UI状态错误的现象。
+* [应用内多音频流焦点处理](bpta-audio-focus-management.md#应用内多音频流焦点处理)：同一应用内创建多个音频流时，可实现自主管控，定制不同场景下的多音频流播放体验。
+* [典型问题场景](bpta-audio-focus-management.md#典型问题场景)：通过分析典型问题场景，有助于开发者获取解决方案，以提升开发效率。
 
 **说明** 
 
@@ -33,16 +33,16 @@ content_hash: sha256:e3053bac2e10862c959dbab022063f7caf18199d85af533ec985a352316
 
 不同应用可通过设置不同的音频焦点策略，以适配各种体验场景，满足用户良好的应用体验。同一应用内，则可通过调整焦点模式，适配不同体验场景，确保多音频播放的优质体验。同时本篇文章配套的sample覆盖了上述所有场景，效果如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/rTmuL0OlRxqZCTtAcm56KQ/zh-cn_image_0000002835547849.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=8989B1066DB38329A5D808B3702A7CF6CEB344E0C586B2A1E18CAEBEAD85BABB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/H7-P7_nHRyukMgeN58ipUg/zh-cn_image_0000002810445416.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=00C107A70EBF9EC61AA95F8289A73E59311A93C7E0C176CCA0FD2C0A3639B77A)
 
 ## 实现原理
 
 面对多样化的业务场景，为了给用户更好的音频播放体验，系统音频焦点管理机制提供了四类音频中断策略：
 
-* **终止策略（Stop）：**停止先播音频流，使其永久失焦，待后播音频流结束后，先播音频流不恢复播放。
-* **暂停策略（Pause）：**暂停先播音频流，使其暂时失焦，待后播音频流结束后，先播音频流恢复播放。
-* **降音策略（Duck）：**与先播音频流并发播放，并且降低先播音频流的音量，待后播音频流结束后，先播音频流恢复音量。
-* **并发策略（Mix）：**与先播音频流并发播放。
+* **终止策略（Stop）：** 停止先播音频流，使其永久失焦，待后播音频流结束后，先播音频流不恢复播放。
+* **暂停策略（Pause）：** 暂停先播音频流，使其暂时失焦，待后播音频流结束后，先播音频流恢复播放。
+* **降音策略（Duck）：** 与先播音频流并发播放，并且降低先播音频流的音量，待后播音频流结束后，先播音频流恢复音量。
+* **并发策略（Mix）：** 与先播音频流并发播放。
 
 为了确保业务符合用户的中断策略，系统构建了音频焦点管理机制。该机制以音频流类型为输入，自动决策并执行相应的中断策略。同时，若系统默认策略无法满足用户的音频播放体验需求，系统提供了音频会话（AudioSession），以便开发者进行精细化管理和自定义调整中断策略。
 
@@ -50,7 +50,7 @@ content_hash: sha256:e3053bac2e10862c959dbab022063f7caf18199d85af533ec985a352316
 
 在详细了解音频焦点管理机制之前，开发者应先了解多音频流抢占焦点的时序流程。流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/V31JzRQeT1qSTIOwdG1I0A/zh-cn_image_0000002835547851.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB0CC2FB918144945A5F6679267824390EB0B1FC2782D5F5548A6A67999DA726 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/KupgBrtARzG-5uo_KrkbIQ/zh-cn_image_0000002838605313.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2A2131643330098039A33DA8BBA88A26F0721E9A9AA434F0FBB41DFD7B8C083)
 
 从上图可以看出系统音频焦点管理机制，开发者在开发音频相关功能时需要关注以下3点：
 
@@ -63,9 +63,11 @@ content_hash: sha256:e3053bac2e10862c959dbab022063f7caf18199d85af533ec985a352316
 音频流类型是定义音频数据播放和录制方式的关键属性。
 
 * **播放场景**
+
   + 音频播放场景的信息，可以通过[StreamUsage](../harmonyos-references/arkts-apis-audio-e.md#streamusage)进行描述。
   + [StreamUsage](../harmonyos-references/arkts-apis-audio-e.md#streamusage)指音频流本身的用途类型，包括媒体、语音通信、语音播报、通知、铃声等。
 * **录制场景**
+
   + 音频流录制场景的信息，可以通过[SourceType](../harmonyos-references/arkts-apis-audio-e.md#sourcetype8)进行描述。
   + [SourceType](../harmonyos-references/arkts-apis-audio-e.md#sourcetype8)指音频流中录音源的类型，包括麦克风音频源、语音识别音频源、语音通话音频源等。
 
@@ -79,19 +81,18 @@ content_hash: sha256:e3053bac2e10862c959dbab022063f7caf18199d85af533ec985a352316
 
 系统根据先播和后播音频流类型，查询默认焦点策略。不同策略对应着不同的焦点处理方式，具体如下流程图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/i5yMPT9-Q6CxTrZK53BLjQ/zh-cn_image_0000002835547843.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=85DE0242CBBBFF7208FCC17FA8AA012CB256587903DD0E64A9A85C6909C4822C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/K2s7F5mfRjGjRjWauEtibw/zh-cn_image_0000002838725319.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=89789226887E47A1F3F7BC670B36372D05663754560C816FF3FC9EDFBAAB6AC2)
 
 **音频流类型设置方法**
 
-应用可采用多种方法实现音频播放或录音功能，例如AudioRenderer、OHAudio、AVPlayer、SoundPool等。因此，设置音频流类型的方式也各不相同。比如，当开发者[使用AudioRenderer开发音频播放功能(ArkTS)](../harmonyos-guides/using-audiorenderer-for-playback.md)时，可以在调用[audio.createAudioRenderer()](../harmonyos-references/arkts-apis-audio-f.md#audiocreateaudiorenderer8)时，使用[StreamUsage](../harmonyos-references/arkts-apis-audio-e.md#streamusage)来设置音频流类型。具体开发细节可参考[使用AudioRenderer开发音频播放功能(ArkTs)](../harmonyos-guides/using-audiorenderer-for-playback.md)中的[完整示例](../harmonyos-guides/using-audiorenderer-for-playback.md#完整示例)。另外，更多正确设置音频流类型的方法和详细细节，可以参考指南[设置播放流类型](../harmonyos-guides/using-right-streamusage-for-playback.md#设置播放流类型)。其他方式可参考[推荐使用OHAudio开发音频播放功能(C/C++)](../harmonyos-guides/using-ohaudio-for-playback.md)、[使用AVPlayer播放音频(ArkTS)](../harmonyos-guides/using-avplayer-for-playback.md)、[使用SoundPool播放短音频(ArkTS)](../harmonyos-guides/using-soundpool-for-playback.md)。
+应用可采用多种方法实现音频播放或录音功能，例如AudioRenderer、OHAudio、AVPlayer、SoundPool等。因此，设置音频流类型的方式也各不相同。比如，当开发者[使用AudioRenderer开发音频播放功能(ArkTS)](../harmonyos-guides/using-audiorenderer-for-playback.md)时，可以在调用[audio.createAudioRenderer()](../harmonyos-references/arkts-apis-audio-f.md#audiocreateaudiorenderer8)时，使用[StreamUsage](../harmonyos-references/arkts-apis-audio-e.md#streamusage)来设置音频流类型。具体开发细节可参考[使用AudioRenderer开发音频播放功能(ArkTS)](../harmonyos-guides/using-audiorenderer-for-playback.md)中的[完整示例](../harmonyos-guides/using-audiorenderer-for-playback.md#完整示例)。另外，更多正确设置音频流类型的方法和详细细节，可以参考指南[设置播放流类型](../harmonyos-guides/using-right-streamusage-for-playback.md#设置播放流类型)。其他方式可参考[推荐使用OHAudio开发音频播放功能(C/C++)](../harmonyos-guides/using-ohaudio-for-playback.md)、[使用AVPlayer播放音频(ArkTS)](../harmonyos-guides/using-avplayer-for-playback.md)、[使用SoundPool播放短音频(ArkTS)](../harmonyos-guides/using-soundpool-for-playback.md)。
 
 **音频流类型与典型业务场景映射表**
 
 为了开发者能够更好地选择正确的音频流类型，本文提供了常见音频流及其对应业务场景映射表以供参考。
 
-|  |  |
-| --- | --- |
 | **音频流类型** | **典型业务场景** |
+| --- | --- |
 | STREAM\_USAGE\_MUSIC | 音乐播放、游戏音效 |
 | STREAM\_USAGE\_MOVIE | 电视、电影、短视频、广告、直播、Web页面（比如商品详情介绍视频） |
 | STREAM\_USAGE\_AUDIOBOOK | 有声读物（听书、相声、评书等）、听新闻、播客 |
@@ -110,22 +111,22 @@ content_hash: sha256:e3053bac2e10862c959dbab022063f7caf18199d85af533ec985a352316
 
 对于多音频流并发冲突的场景，系统虽然提供了统一的音频焦点管理机制进行协调，但是默认策略未必适用于所有业务场景。
 
-以新闻或者公众号文章中的内嵌短视频播放中断后台音乐场景为例，短视频音频流类型正确配置为[STREAM\_USAGE\_MOVIE](bpta-audio-focus-management.md#table1513115566277)，根据系统默认策略，后台音乐会在短视频播放时停止播放，且短视频播放结束后，后台音乐不会自动恢复播放。然而，该场景下，更佳的音频播放体验应为短视频播放结束后，后台音乐自动恢复播放。此例说明开发者有需要精细化管理音频焦点策略的场景。
+以新闻或者公众号文章中的内嵌短视频播放中断后台音乐场景为例，短视频音频流类型正确配置为STREAM\_USAGE\_MOVIE，根据系统默认策略，后台音乐会在短视频播放时停止播放，且短视频播放结束后，后台音乐不会自动恢复播放。然而，该场景下，更佳的音频播放体验应为短视频播放结束后，后台音乐自动恢复播放。此例说明开发者有需要精细化管理音频焦点策略的场景。
 
 针对上述场景中系统默认策略与用户预期策略不一致的情况，系统提供了音频会话（AudioSession）机制，以便开发者自定义焦点策略。AudioSession将在系统默认策略的基础上，进行适当的策略调整。例如，将“音频A stop 音频B”调整为“音频A pause 音频B”。
 
 AudioSession提供的四种会话策略（即自定义焦点策略），具体如下：
 
-1. **默认模式（[AudioConcurrencyMode](../doccenter-references/api/arkts-apis-audio-e.md#audioconcurrencymode12)为CONCURRENCY\_DEFAULT）：**即系统默认的音频焦点策略。
-2. **并发模式（[AudioConcurrencyMode](../doccenter-references/api/arkts-apis-audio-e.md#audioconcurrencymode12)为CONCURRENCY\_MIX\_WITH\_OTHERS）：**和其他音频流并发。
-3. **降低音量模式（[AudioConcurrencyMode](../doccenter-references/api/arkts-apis-audio-e.md#audioconcurrencymode12)为CONCURRENCY\_DUCK\_OTHERS）：**和其他音频流并发，并且降低其他音频流的音量。
-4. **暂停模式（[AudioConcurrencyMode](../doccenter-references/api/arkts-apis-audio-e.md#audioconcurrencymode12)为CONCURRENCY\_PAUSE\_OTHERS）：**暂停其他音频流，待释放焦点后通知其他音频流恢复。
+1. **默认模式（[AudioConcurrencyMode](../doccenter-references/api/arkts-apis-audio-e.md#audioconcurrencymode12)为CONCURRENCY\_DEFAULT）：** 即系统默认的音频焦点策略。
+2. **并发模式（[AudioConcurrencyMode](../doccenter-references/api/arkts-apis-audio-e.md#audioconcurrencymode12)为CONCURRENCY\_MIX\_WITH\_OTHERS）：** 和其他音频流并发。
+3. **降低音量模式（[AudioConcurrencyMode](../doccenter-references/api/arkts-apis-audio-e.md#audioconcurrencymode12)为CONCURRENCY\_DUCK\_OTHERS）：** 和其他音频流并发，并且降低其他音频流的音量。
+4. **暂停模式（[AudioConcurrencyMode](../doccenter-references/api/arkts-apis-audio-e.md#audioconcurrencymode12)为CONCURRENCY\_PAUSE\_OTHERS）：** 暂停其他音频流，待释放焦点后通知其他音频流恢复。
 
 **自定义策略原理**
 
 AudioSession的自定义焦点策略原理主要通过降低音频流优先级在系统默认策略上进行调整的。例如音频A stop 音频B，说明音频A优先级大于音频B优先级，此时开发者可以降低音频A优先级，自定义焦点策略为并发模式，使其能够与音频B进行并发播放。其原理流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/OOEZB_QiRcqoQY1MsN-L1w/zh-cn_image_0000002807108118.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=67C190F056A75BC688A94C9156820DD423750B7D0D15986DC52DB0F240C3A4E7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/mafgCzncRcm7ZzYvyelO6Q/zh-cn_image_0000002810605396.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=81E3E09EE5C5CEB5AA7C5464A85BC80226105AE24403356D4FE8735AC7BE6B04)
 
 以上文的内嵌短视频播放中断后台音乐场景为例，短视频音频流类型为STREAM\_USAGE\_MOVIE，后台音乐音频流类型为STREAM\_USAGE\_MUSIC，系统默认策略为Stop模式，用户预期策略为Pause模式。
 
@@ -159,34 +160,39 @@ AudioSession自定义焦点策略的原则主要为以下2点：
 **先暂停后恢复播放**
 
 * **场景描述**
+
   + 先播音频正常播放中，当后播音频类型为闹钟、电话或铃声时，先播音频暂停播放，待后播音频结束后，先播音频恢复播放。
 * **处理方式**
+
   + 当后播应用播放音频时，系统会强制暂停先播音频播放，先播应用会监听到音频中断类型为InterruptForceType.INTERRUPT\_FORCE（强制中断），中断提示为InterruptHint.INTERRUPT\_HINT\_PAUSE（音频暂停）事件，然后需要刷新播放状态。值得注意的是，如果使用AVPlayer播放的话，那么播放状态不会自动变为暂停，先播应用需要主动调用AVPlayer的暂停接口来保证状态一致。
   + 当后播应用音频结束后，先播应用会监听到中断类型为InterruptForceType.INTERRUPT\_SHARE（共享中断），中断提示为InterruptHint.INTERRUPT\_HINT\_RESUME（音频恢复）事件，此时系统不会自动恢复先播音频播放，先播应用需要在相应的事件中主动调用AVPlayer的播放接口完成恢复。
 
 **先降低音量后恢复音量**
 
 * **场景描述**
-  + 先播音频正常播放中，当后播音频类型为导航、TextReader控件朗读语音或语音助手类短语音时，先播音频会降低音量持续播放，待后播音频结束后，先播音频音量恢复。
 
+  + 先播音频正常播放中，当后播音频类型为导航、TextReader控件朗读语音或语音助手类短语音时，先播音频会降低音量持续播放，待后播音频结束后，先播音频音量恢复。
 * **处理方式**
+
   + 当后播应用播放音频时，系统会强制降低先播音频音量，先播应用会监听到音频中断类型为InterruptForceType.INTERRUPT\_FORCE（强制中断），中断提示为InterruptHint.INTERRUPT\_HINT\_DUCK（降低音量）事件，应用无需处理，如果应用想实现其他业务逻辑，可在相应的事件类型下进行处理。
   + 当后播应用音频结束后，先播应用会监听到中断类型为InterruptForceType.INTERRUPT\_FORCE（强制中断），中断提示为InterruptHint.INTERRUPT\_HINT\_UNDUCK（恢复音量）事件，此时系统会自动恢复先播音频音量，应用无需处理，如果应用想实现其他业务逻辑，可在相应的事件类型下进行处理。
 
 **停止后不恢复播放**
 
 * **场景描述**
-  + 先播音频正常播放中，当后播音频类型为音乐、视频或VoIP时，先播音频停止播放，待后播音频结束后，先播音频不会恢复。
 
+  + 先播音频正常播放中，当后播音频类型为音乐、视频或VoIP时，先播音频停止播放，待后播音频结束后，先播音频不会恢复。
 * **处理方式**
+
   + 当后播应用播放音频时，系统会强制停止先播音频播放，先播应用会监听到音频中断类型为InterruptForceType.INTERRUPT\_FORCE（强制中断），中断提示为InterruptHint.INTERRUPT\_HINT\_STOP（音频结束）事件，然后需要刷新播放状态。值得注意的是，如果使用AVPlayer播放的话，那么播放状态不会自动变为暂停，先播应用需要主动调用AVPlayer的暂停接口来保证状态一致。
 
 **并发混音播放**
 
 * **场景描述**
-  + 先播音频正常播放中，当后播音频类型为游戏或系统音效(锁屏或按键)时，先播应用会与后播应用并发播放。
 
+  + 先播音频正常播放中，当后播音频类型为游戏或系统音效(锁屏或按键)时，先播应用会与后播应用并发播放。
 * **处理方式**
+
   + 此场景为系统默认行为，应用无需适配。
 
 不同的音频开发方式，对应的中断事件处理接口亦不相同，详情可参考[处理音频焦点变化](../harmonyos-guides/audio-playback-concurrency.md#处理音频焦点变化)章节。
@@ -197,12 +203,12 @@ AudioSession自定义焦点策略的原则主要为以下2点：
 
 系统预设了两种焦点模式：
 
-* **共享焦点模式（[InterruptMode](../doccenter-references/api/arkts-apis-audio-e.md#interruptmode9)为SHARE\_MODE）**：同一应用创建的多个音频流共享一个音频焦点。这些音频流之间的并发规则由应用自行决定，音频焦点策略不会介入。仅当其他应用创建的音频流与该应用的音频流同时播放时，才会触发音频焦点策略的管理。
-* **独立焦点模式（[InterruptMode](../doccenter-references/api/arkts-apis-audio-e.md#interruptmode9)为INDEPENDENT\_MODE）**：应用创建的每个音频流均独立拥有一个音频焦点，多个音频流同时播放时，将触发音频焦点策略的管理。
+* **共享焦点模式（[InterruptMode](../doccenter-references/api/arkts-apis-audio-e.md#interruptmode9)为SHARE\_MODE）** ：同一应用创建的多个音频流共享一个音频焦点。这些音频流之间的并发规则由应用自行决定，音频焦点策略不会介入。仅当其他应用创建的音频流与该应用的音频流同时播放时，才会触发音频焦点策略的管理。
+* **独立焦点模式（[InterruptMode](../doccenter-references/api/arkts-apis-audio-e.md#interruptmode9)为INDEPENDENT\_MODE）** ：应用创建的每个音频流均独立拥有一个音频焦点，多个音频流同时播放时，将触发音频焦点策略的管理。
 
 应用可根据需求选择合适的焦点模式。在创建音频流时，系统默认采用共享焦点模式（SHARE\_MODE），多音频流间可以并发播放，若设置为独立模式，则音频流之前的打断策略使用系统默认焦点策略。应用可根据不同场景需求主动设置所需的焦点模式。下面以同应用内有两条音频流A和B为例，展示下在不同焦点模式下A和B的播放差异。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/BK0DNr23QPmHNdn0RJMcWA/zh-cn_image_0000002806948202.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBAA39D739408969B44B14B24150EB309727A26E05E7AAB2CCAF2E5EB0AD704A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/QaIKgLRZRfe2pJvvLMh5Uw/zh-cn_image_0000002810445418.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=280F435870B61F861078F78555F463106AEF328085D9564BD3174B445B9C095E)
 
 设置焦点模式的方法：
 
@@ -219,7 +225,7 @@ AudioSession自定义焦点策略的原则主要为以下2点：
 
 ### 实现原理
 
-通过给后播短视频设置自定义焦点策略，可以实现[场景描述](bpta-audio-focus-management.md#section938014296464)中的更优体验。主要的开发步骤如下。
+通过给后播短视频设置自定义焦点策略，可以实现[场景描述](bpta-audio-focus-management.md#场景描述)中的更优体验。主要的开发步骤如下。
 
 1. 在播放视频前，利用[音频会话管理(ArkTS)](../harmonyos-guides/audio-session-management.md)，设置此次音频流所采用的音频焦点策略为暂停模式（CONCURRENCY\_PAUSE\_OTHERS）。
 2. 播放暂停或结束后，需要释放音频焦点。
@@ -240,7 +246,7 @@ async mediaPlay() {
 }
 ```
 
-```screen
+```typescript
 async activateAudioSession() {
   try {
     this.audioSessionManager.setAudioSessionScene(audio.AudioSessionScene.AUDIO_SESSION_SCENE_MEDIA)
@@ -258,7 +264,7 @@ async activateAudioSession() {
 }
 ```
 
-2. 播放暂停或结束后，调用[deactivateAudioSession()](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md#deactivateaudiosession12)释放音频焦点。
+1. 播放暂停或结束后，调用[deactivateAudioSession()](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md#deactivateaudiosession12)释放音频焦点。
 
 ```typescript
 async mediaPause() {
@@ -292,7 +298,7 @@ async mediaPause() {
 
 ### 实现原理
 
-可通过设置焦点模式（[InterruptMode](../harmonyos-references/arkts-apis-audio-e.md#interruptmode9)），可以实现同应用内不同音频流之间的并发或中断效果，详细流程参考上文[应用内多音频流焦点处理](bpta-audio-focus-management.md#section168291861114)。
+可通过设置焦点模式（[InterruptMode](../harmonyos-references/arkts-apis-audio-e.md#interruptmode9)），可以实现同应用内不同音频流之间的并发或中断效果，详细流程参考上文[应用内多音频流焦点处理](bpta-audio-focus-management.md#应用内多音频流焦点处理)。
 
 主要的开发步骤如下：
 
@@ -304,7 +310,7 @@ async mediaPause() {
 
 1. 定义播放实例类，每个实例类初始化时都需要创建一个单独的AudioRender实例，播放传入的音频流。
 
-```screen
+```typescript
 export class AudioItem {
   // ...
   public audioRenderController: AudioRenderController | undefined = undefined;
@@ -320,9 +326,9 @@ export class AudioItem {
 }
 ```
 
-2. 初始化不同播放实例类，每个实例类传入不同对应音频流，保证一个AudioRender实例控制和渲染一条音频流。
+1. 初始化不同播放实例类，每个实例类传入不同对应音频流，保证一个AudioRender实例控制和渲染一条音频流。
 
-```screen
+```typescript
 @Component
 struct MultiAudioStreamPlayScene {
   private avSessionController: AVSessionController = new AVSessionController();
@@ -339,7 +345,7 @@ struct MultiAudioStreamPlayScene {
 }
 ```
 
-3. 调用[setInterruptMode](../harmonyos-references/arkts-apis-audio-audiorenderer.md#setinterruptmode9)函数设置焦点模式。
+1. 调用[setInterruptMode](../harmonyos-references/arkts-apis-audio-audiorenderer.md#setinterruptmode9)函数设置焦点模式。
 
 ```typescript
 setInterruptMode(mode: audio.InterruptMode) {
@@ -357,7 +363,7 @@ setInterruptMode(mode: audio.InterruptMode) {
 
 ## 典型问题场景
 
-## 直播或广告被中断后不恢复问题
+### 直播或广告被中断后不恢复问题
 
 **问题现象**
 
@@ -411,11 +417,13 @@ VoIP通话场景中，播放对端通话声音的音频流类型应当设置为S
 
 因此，从系统默认焦点策略来看，出现VoIP被中断不恢复的原因，主要有以下两个可能原因：
 
-1. **音频流类型设置错误，导致系统默认策略错误。**例如：
+1. **音频流类型设置错误，导致系统默认策略错误。** 例如：
+
    * 当先播音频为VoIP通话，后播音频为运营商通话时，则：
    * 若先播音频流类型为STREAM\_USAGE\_VOICE\_COMMUNICATION，则系统默认策略为pause inprocessing，即先暂停先播音频，待后播音频结束后，先播音频恢复播放。
    * 若先播音频流类型为STREAM\_USAGE\_VOICE\_MESSAGE，则系统默认策略为stop inprocessing，即直接停止先播音频，使其永久失焦，待后播音频结束后，先播音频不恢复播放。
 2. **应用未正确处理中断事件，导致音频中断不恢复。**
+
    * 恢复中断事件类型为InterruptForceType.INTERRUPT\_SHARE（共享中断），该事件非强制性执行，系统不会自动恢复先播音频播放。当先播应用收到中断提示为InterruptHint.INTERRUPT\_HINT\_RESUME（音频恢复）时，需在相应事件中主动调用播放接口以完成恢复。
 
 **解决方案**
@@ -423,11 +431,12 @@ VoIP通话场景中，播放对端通话声音的音频流类型应当设置为S
 针对上述可能导致音频中断不恢复的原因，相应提出以下解决方案：
 
 1. **音频流类型设置解决方案**
+
    * 了解音频流类型与系统默认策略关联原理。
-   * 参考[音频流类型正确配置](bpta-audio-focus-management.md#section2888185819153)，选择正确的音频流类型。
+   * 参考[音频流类型正确配置](bpta-audio-focus-management.md#音频流类型正确配置)，选择正确的音频流类型。
    * 根据所用的音频开发方法，正确[设置播放流类型](../harmonyos-guides/using-right-streamusage-for-playback.md#设置播放流类型)。
 
-   ```screen
+   ```typescript
    initAVResource() {
      // Create an instance of AudioRenderer and set the audio stream type to STREAM_USAGE_VOICE_COMMUNICATION
      this.audioRenderController.createAndInitAudioRender(this.avSessionController, this.renderFileName,
@@ -517,6 +526,7 @@ VoIP通话场景中，播放对端通话声音的音频流类型应当设置为S
    }
    ```
 2. **焦点中断事件处理解决方案**
+
    * 由于恢复事件属于非强制类型，系统不会自动恢复先播音频播放。先播应用收到中断提示为InterruptHint.INTERRUPT\_HINT\_RESUME（音频恢复）后，需要主动在相应的事件中调用播放接口完成恢复。具体操作参考[处理音频焦点变化](../harmonyos-guides/audio-playback-concurrency.md#处理音频焦点变化)。
 
    ```typescript
@@ -599,7 +609,7 @@ async mediaPlay() {
 }
 ```
 
-```screen
+```typescript
 async activateAudioSession() {
   try {
     this.audioSessionManager.setAudioSessionScene(audio.AudioSessionScene.AUDIO_SESSION_SCENE_MEDIA)
@@ -636,7 +646,7 @@ async activateAudioSession() {
 
 **解决方案**
 
-该场景主要涉及VoIP通话与短视频之间的音频焦点冲突处理。根据VoIP通话窗口模式的不同，采用不同的音频焦点策略，以VoIP全屏专注通话场景为例（其他场景音频焦点策略设置参考：[自定义焦点策略设置](bpta-audio-focus-management.md#section048671914296)）：
+该场景主要涉及VoIP通话与短视频之间的音频焦点冲突处理。根据VoIP通话窗口模式的不同，采用不同的音频焦点策略，以VoIP全屏专注通话场景为例（其他场景音频焦点策略设置参考：[自定义焦点策略设置](bpta-audio-focus-management.md#自定义焦点策略设置)）：
 
 | 通话模式 | 短视频行为 | 音频焦点策略 |
 | --- | --- | --- |
@@ -674,6 +684,7 @@ VoIP全屏专注通话场景具体实现：
    }
    ```
 2. 根据VoIP通话状态及通话窗口模式采用对应焦点策略。
+
    * VoIP激活状态：全屏通话时，设置音频并发模式为CONCURRENCY\_PAUSE\_OTHERS，并通过自定义mediaPause()方法暂停短视频播放；小窗通话时，设置音频并发模式为CONCURRENCY\_DUCK\_OTHERS，压低短视频音量。
    * VoIP通话断开：通过avPlayerController.mediaPlay()方法恢复短视频播放。
 
@@ -721,7 +732,7 @@ VoIP全屏专注通话场景具体实现：
    }
    ```
 
-## 短视频上下滑动间隙漏音问题
+### 短视频上下滑动间隙漏音问题
 
 **问题现象**
 
@@ -734,7 +745,7 @@ VoIP全屏专注通话场景具体实现：
 
 该问题主要是因为上下两个短视频保持焦点不连贯，导致在滑动间隙后台音频重新获取焦点恢复播放。上文提到的音频会话（AudioSession）机制除了能够自定义焦点策略以外，还具有延迟焦点释放的功能。原理流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/GepvNz0NQxKIQmAB1YKQZg/zh-cn_image_0000002807108114.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=269566D30D07384DE8F6818B58D4AFEC9C87AAE884AD15048D399062497D65B6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ZOsF6JoOTmq6MthjBU0m4w/zh-cn_image_0000002838605315.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=09BB2B2274FD25CF7CFCC58224C91AFC5AEB10F7D3C65BBF12BC6C68D61FCE01)
 
 1. 若AudioSession处于激活状态，应用的音频流全部停止时，不会立刻释放音频焦点，系统会保持音频焦点进入静默等待状态，直到音频会话停用或者该应用有新的音频流申请焦点。
 2. 若应用存在音频流处于运行状态，AudioSession停用后，不会立刻释放音频焦点，系统会保持音频焦点，直到应用所有音频流均停止。
@@ -750,49 +761,49 @@ VoIP全屏专注通话场景具体实现：
 
 * 根据业务需要，选择合适的[音频会话策略](../harmonyos-guides/audio-session-management.md#音频会话策略)以满足用户播放预期。针对该场景应当选择暂停模式（CONCURRENCY\_PAUSE\_OTHERS），同时监听短视频列表的滚动状态，在滚动时即使视频暂停，也不立刻释放焦点，滚动结束后再释放焦点，达到延时释放的效果。
 
-  ```screen
+  ```typescript
   Swiper(this.swiperController) {
-    LazyForEach(this.source, (item: VideoData, index: number) => {
-      VideoPlayer({
-        curSource: item,
-        curIndex: this.curIndex,
-        index: index,
-        avSessionController: this.avSessionController,
-        avPlayerController: this.avPlayerController
-      })
-    })
+   LazyForEach(this.source, (item: VideoData, index: number) => {
+     VideoPlayer({
+       curSource: item,
+       curIndex: this.curIndex,
+       index: index,
+       avSessionController: this.avSessionController,
+       avPlayerController: this.avPlayerController
+     })
+   })
   }
   // ...
   .onScrollStateChanged((state: ScrollState) => {
-    AppStorage.setOrCreate(CommonConstants.KEY_IS_SCROLLING, true);
-    if (state === ScrollState.Idle) {
-      AppStorage.setOrCreate(CommonConstants.KEY_IS_SCROLLING, false);
-    }
-    Logger.info(TAG, `scroll state is ${state}`)
+   AppStorage.setOrCreate(CommonConstants.KEY_IS_SCROLLING, true);
+   if (state === ScrollState.Idle) {
+     AppStorage.setOrCreate(CommonConstants.KEY_IS_SCROLLING, false);
+   }
+   Logger.info(TAG, `scroll state is ${state}`)
   })
   ```
 
   ```typescript
   async mediaPause() {
-    if (this.avPlayer && this.avPlayer.state !== 'paused') {
-      try {
-        await this.avPlayer.pause().catch((error: BusinessError) => {
-          Logger.error(TAG,
-            `pause failed, code is ${error.code}, message is ${error.message}`);
-        });
-        // ...
-        let isScrolling: boolean | undefined = AppStorage.get(CommonConstants.KEY_IS_SCROLLING)
-        if (!isScrolling) {
-          this.deactivateAudioSession();
-          Logger.info(TAG, 'mediaPause success and deactivateAudioSession')
-        }
-        Logger.info(TAG, 'mediaPause');
-      } catch (error) {
-        if (error.code !== null && error.message !== null) {
-          Logger.error(TAG, `mediaPause failed, code is ${error.code}, message is ${error.message}`);
-        }
-      }
-    }
+   if (this.avPlayer && this.avPlayer.state !== 'paused') {
+     try {
+       await this.avPlayer.pause().catch((error: BusinessError) => {
+         Logger.error(TAG,
+           `pause failed, code is ${error.code}, message is ${error.message}`);
+       });
+       // ...
+       let isScrolling: boolean | undefined = AppStorage.get(CommonConstants.KEY_IS_SCROLLING)
+       if (!isScrolling) {
+         this.deactivateAudioSession();
+         Logger.info(TAG, 'mediaPause success and deactivateAudioSession')
+       }
+       Logger.info(TAG, 'mediaPause');
+     } catch (error) {
+       if (error.code !== null && error.message !== null) {
+         Logger.error(TAG, `mediaPause failed, code is ${error.code}, message is ${error.message}`);
+       }
+     }
+   }
   }
   ```
 
@@ -821,20 +832,24 @@ VoIP全屏专注通话场景具体实现：
 
 因此，后播短音中断先播音频，使其不恢复的原因主要是以下两种：
 
-1. **音频流类型设置错误，导致系统默认策略错误。**例如先播音频为音乐，其音频流类型设置为STREAM\_USAGE\_MUSIC。后播音频为闹钟。
+1. **音频流类型设置错误，导致系统默认策略错误。** 例如先播音频为音乐，其音频流类型设置为STREAM\_USAGE\_MUSIC。后播音频为闹钟。
+
    * 若后播音频流类型为STREAM\_USAGE\_ALARM，则系统默认策略为pause inprocessing，即先暂停先播音频，待后播音频结束后，先播音频恢复播放。
    * 若后播音频流类型为STREAM\_USAGE\_MUSIC，则系统默认策略为stop inprocessing，即直接停止先播音频，使其永久失焦，待后播音频结束后，先播音频不恢复播放。
-2. **系统默认策略不符合用户播放预期。**例如先播音频为音乐，其音频流类型设置为STREAM\_USAGE\_MUSIC。后播音频为动效音，其音频流类型设置为STREAM\_USAGE\_MUSIC。
+2. **系统默认策略不符合用户播放预期。** 例如先播音频为音乐，其音频流类型设置为STREAM\_USAGE\_MUSIC。后播音频为动效音，其音频流类型设置为STREAM\_USAGE\_MUSIC。
+
    * 系统默认策略为stop inprocessing，即直接停止先播音频，使其永久失焦，待后播音频结束后，先播音频不恢复播放。
    * 用户预期策略为pause inprocessing，即先暂停先播音频，待后播音频结束后，先播音频恢复播放。
 
 **解决方案**
 
 1. **音频流类型设置解决方案**
+
    * 了解音频流类型与系统默认策略关联原理。
-   * 参考[音频流类型正确配置](bpta-audio-focus-management.md#section2888185819153)，选择正确的音频流类型。
+   * 参考[音频流类型正确配置](bpta-audio-focus-management.md#音频流类型正确配置)，选择正确的音频流类型。
    * 根据所用的音频开发方法，正确[设置播放流类型](../harmonyos-guides/using-right-streamusage-for-playback.md#设置播放流类型)。
 2. **系统默认焦点策略不满足业务预期策略解决方案**
+
    * 使用AudioSession自定义焦点策略，根据业务需要，选择合适的[音频会话策略](../harmonyos-guides/audio-session-management.md#音频会话策略)以满足用户播放预期。
    * [使用SoundPool播放短音频(ArkTS)](../harmonyos-guides/using-soundpool-for-playback.md)，且[StreamUsage](../harmonyos-references/arkts-apis-audio-e.md#streamusage)指定为STREAM\_USAGE\_MUSIC、STREAM\_USAGE\_MOVIE、STREAM\_USAGE\_AUDIOBOOK等类型播放短音，则其申请焦点时默认为并发模式，不会影响其他音频。
 
@@ -861,6 +876,7 @@ VoIP全屏专注通话场景具体实现：
 综上问题原因，针对音频静音播放中断其他音频的现象，有以下两种解决方案：
 
 1. 当使用系统静音并发接口开发时，该接口让应用以静音状态开始播放音频（或视频），并且静音阶段不影响其他音频，当后续解除静音的时候，再以正常策略申请音频焦点。各类音频开发方法中的静音接口如下：
+
    * [使用AVPlayer播放音频(ArkTS)](../harmonyos-guides/using-avplayer-for-playback.md)，可以调用[setMediaMuted](../harmonyos-references/arkts-apis-media-avplayer.md#setmediamuted12)函数。
    * [使用AudioRenderer开发音频播放功能(ArkTS)](../harmonyos-guides/using-audiorenderer-for-playback.md)，可调用[setSilentModeAndMixWithOthers](../harmonyos-references/arkts-apis-audio-audiorenderer.md#setsilentmodeandmixwithothers12)函数。
    * [推荐使用OHAudio开发音频播放功能(C/C++)](../harmonyos-guides/using-ohaudio-for-playback.md)，可调用[OH\_AudioRenderer\_SetSilentModeAndMixWithOthers](../harmonyos-references/capi-native-audiorenderer-h.md#oh_audiorenderer_setsilentmodeandmixwithothers)函数。
@@ -886,13 +902,16 @@ VoIP全屏专注通话场景具体实现：
 
 因此，从系统默认焦点策略来看，可能原因如下：
 
-* **游戏配乐、配音中断后台音乐，预期是并发播放，**可参考上文[短音中断先播音频不恢复问题](bpta-audio-focus-management.md#section8811136185118)的分析思路。
+* **游戏配乐、配音中断后台音乐，预期是并发播放，** 可参考上文[短音中断先播音频不恢复问题](bpta-audio-focus-management.md#短音中断先播音频不恢复问题)的分析思路。
+
   + 音频流类型设置错误，导致系统默认策略错误。
   + 系统默认策略不符合用户播放预期。
-* **游戏语音中断后台音乐不恢复**，可参考上文[VoIP通话被中断后不恢复问题](bpta-audio-focus-management.md#section195701439164615)的分析思路。
+* **游戏语音中断后台音乐不恢复**，可参考上文[VoIP通话被中断后不恢复问题](bpta-audio-focus-management.md#voip通话被中断后不恢复问题)的分析思路。
+
   + 音频流类型设置错误，导致系统默认策略错误。
   + 应用未正确处理中断事件，导致音频中断不恢复。
-* **游戏应用内，VOIP通话音频与游戏音效存在中断，预期是并发播放。**可参考[应用内多音频流焦点处理](bpta-audio-focus-management.md#section168291861114)
+* **游戏应用内，VOIP通话音频与游戏音效存在中断，预期是并发播放。** 可参考[应用内多音频流焦点处理](bpta-audio-focus-management.md#应用内多音频流焦点处理)
+
   + 应用内不同音频流焦点模式设置错误，导致互相打断。
 
 **解决方案**
@@ -900,16 +919,20 @@ VoIP全屏专注通话场景具体实现：
 综上问题原因，有以下解决方案：
 
 1. **音频流类型设置解决方案**
+
    * 了解音频流类型与系统默认策略关联原理。
-   * 参考[音频流类型正确配置](bpta-audio-focus-management.md#section2888185819153)，选择正确的音频流类型。
+   * 参考[音频流类型正确配置](bpta-audio-focus-management.md#音频流类型正确配置)，选择正确的音频流类型。
    * 根据所用的音频开发方法，正确[设置播放流类型](../harmonyos-guides/using-right-streamusage-for-playback.md#设置播放流类型)。
 2. **游戏动效声音使用了STREAM\_USAGE\_MUSIC类型调整焦点策略方案**
+
    * 使用AudioSession自定义焦点策略，根据业务需要，选择合适的[音频会话策略](../harmonyos-guides/audio-session-management.md#音频会话策略)以满足用户播放预期。
    * [使用SoundPool播放短音频(ArkTS)](../harmonyos-guides/using-soundpool-for-playback.md)，且[StreamUsage](../harmonyos-references/arkts-apis-audio-e.md#streamusage)指定为STREAM\_USAGE\_MUSIC、STREAM\_USAGE\_MOVIE、STREAM\_USAGE\_AUDIOBOOK等类型播放短音，则其申请焦点时默认为并发模式，不会影响其他音频。
 3. **焦点中断事件处理解决方案**
+
    * 由于恢复事件属于非强制类型，系统不会自动恢复先播音频播放。先播应用收到中断提示为InterruptHint.INTERRUPT\_HINT\_RESUME（音频恢复）后，需要主动在相应的事件中调用播放接口完成恢复。具体操作参考[处理音频焦点变化](../harmonyos-guides/audio-playback-concurrency.md#处理音频焦点变化)。
 4. **焦点模式设置解决方案**
-   * 通过设置焦点模式（[InterruptMode](../harmonyos-references/arkts-apis-audio-e.md#interruptmode9)），可以实现同应用内不同音频流之间的并发或中断效果。参考上文[应用内多音频流焦点处理](bpta-audio-focus-management.md#section168291861114)。
+
+   * 通过设置焦点模式（[InterruptMode](../harmonyos-references/arkts-apis-audio-e.md#interruptmode9)），可以实现同应用内不同音频流之间的并发或中断效果。参考上文[应用内多音频流焦点处理](bpta-audio-focus-management.md#应用内多音频流焦点处理)。
 
 ### 后台长时任务与音频焦点管理的问题
 
@@ -929,7 +952,7 @@ VoIP全屏专注通话场景具体实现：
 
 1. 应用执行的业务类型与长时任务的申请类型需要保持一致，否则系统会对应用进行管控，即应用退至后台会被挂起。如系统检测到应用只申请了AUDIO\_PLAYBACK（音视频播放），但实际上除了播放音乐（对应AUDIO\_PLAYBACK类型），还在进行录制（对应AUDIO\_RECORDING类型）。
 2. 应用申请长时任务后，需要执行相应的业务，否则系统会对应用进行管控，即应用退至后台会被挂起。如系统检测到应用申请了AUDIO\_PLAYBACK（音视频播放），但实际未播放音乐。
-3. 媒体播放类（流类型为STREAM\_USAGE\_MUSIC、STREAM\_USAGE\_MOVIE和STREAM\_USAGE\_AUDIOBOOK）和游戏类（流类型为STREAM\_USAGE\_GAME）应用申请后台长时任务播放时，必须接入媒体会话服务（AVSession，参考[AVSession Kit简介](../doccenter-capabilities/avsession-overview.md)），且长时任务类型应当为AUDIO\_PLAYBACK。否则应用退至后台播放时会被系统静音并冻结，无法在后台正常播放，直到应用重新切回前台时，才会解除静音并恢复播放。
+3. 媒体播放类（流类型为STREAM\_USAGE\_MUSIC、STREAM\_USAGE\_MOVIE和STREAM\_USAGE\_AUDIOBOOK）和游戏类（流类型为STREAM\_USAGE\_GAME）应用申请后台长时任务播放时，必须接入媒体会话服务AVSession（参考[AVSession Kit简介](../harmonyos-guides/avsession-overview.md)），且长时任务类型应当为AUDIO\_PLAYBACK。否则应用退至后台播放时会被系统静音并冻结，无法在后台正常播放，直到应用重新切回前台时，才会解除静音并恢复播放。
 4. 用户主动点击音乐暂停播放时，应用需及时取消对应的长时任务；用户再次点击音乐播放时，需重新申请长时任务。
 5. 若音频在后台播放时被打断，系统会自行检测和停止长时任务，音频重启播放时，需要再次申请长时任务。
 6. 后台播放音频的应用，在停止长时任务的同时，需要暂停或停止音频流，否则应用会被系统强制终止。

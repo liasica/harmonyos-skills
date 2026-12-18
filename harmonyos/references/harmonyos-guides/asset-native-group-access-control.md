@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-native-
 title: 管理群组关键资产(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit开发指导(C/C++) > 管理群组关键资产(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:646e75538ae5d809edd13d6a6864400931d4c5b777a83d8fd4b4a8826fc79d2d
+scraped_at: 2026-12-19T07:27:35+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:0b20251a2e3627dc65e457e9c8f7a00d058b2ae4e77a36a3e94175ede473fcfc
 ---
 
 以下为管理群组关键资产使用示例，请先查看开发指导：
@@ -154,7 +154,7 @@ static napi_value QueryGroupAssetPlaintext(napi_env env, napi_callback_info info
     if (queryResult == ASSET_SUCCESS) {
         // 解析resultSet。
         for (uint32_t i = 0; i < resultSet.count; i++) {
-            // 解析secret属性：其中data数据对应是secret->blob.data，长度对应是secret->blob.size。
+            // 解析secret属性：其中数据是secret->value.blob.data，长度对应是secret->value.blob.size。
             Asset_Attr *secret = OH_Asset_ParseAttr(resultSet.results + i, ASSET_TAG_SECRET);
         }
     }
@@ -189,7 +189,7 @@ static napi_value QueryGroupAssetAttribute(napi_env env, napi_callback_info info
     if (queryResult == ASSET_SUCCESS) {
         // 解析结果。
         for (uint32_t i = 0; i < resultSet.count; i++) {
-            // 解析数据标签：其中数据是label->blob.data，长度对应是label->blob.size。
+            // 解析数据标签：其中数据是label->value.blob.data，长度对应是label->value.blob.size。
             Asset_Attr *label = OH_Asset_ParseAttr(resultSet.results + i, ASSET_TAG_DATA_LABEL_NORMAL_1);
         }
     }

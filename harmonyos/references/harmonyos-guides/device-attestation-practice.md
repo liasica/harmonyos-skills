@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/device-attest
 title: 验证应用请求真实性集成设计实践
 breadcrumb: 指南 > 系统 > 安全 > Universal Keystore Kit（密钥管理服务） > 本地密钥管理 > 应用真实性证明 > 验证应用请求真实性集成设计实践
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:28+08:00
+scraped_at: 2026-12-19T07:27:45+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:192105addcc038792d2e40ce29874043ab22dc6c11ab84949ded26d36ce6eb58
+content_hash: sha256:12bbf122ffc65f18b0a1464eaa5e2ba6e43c407830a85bb7985fae7a0cd18ed2
 ---
 
 本文档提供了验证应用请求真实性的集成设计方案实践。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/e0W88G5IQZSN9FovKl-HCg/zh-cn_image_0000002834385483.png?HW-CC-KV=V1&HW-CC-Date=20261215T145728Z&HW-CC-Expire=31536000000&HW-CC-Sign=661984E08516D8885CD2CF399F046998B96590ED85CA01DAD46EC08378E993A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/pTy9abjIRXmVOOOk_uO3sQ/zh-cn_image_0000002810364270.png?HW-CC-KV=V1&HW-CC-Date=20261218T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=19ED6D01088033506AA319BACB96A3F720721CC62E7FE43522D5F7EB2474FCEC)
 
 ## 创建密钥确立可信凭证流程
 

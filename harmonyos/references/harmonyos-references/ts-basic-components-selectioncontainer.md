@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: SelectionContainer
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 文本与输入 > SelectionContainer
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:07+08:00
+scraped_at: 2026-12-19T07:30:51+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:900f941d71d3b316138071993bfddaa8dcfa2ebe963ab453bfb43a488e5f58ca
+content_hash: sha256:02023633e20924144538e673c5b597e7f746e67d8a353250c6163cb7553be2ea
 ---
 
 SelectionContainer组件用于为多个文本节点提供跨节点文本选中、复制及菜单扩展能力，支持统一配置选中文本的手柄颜色和高亮颜色，支持灵活的文本拼接策略，支持自定义选择菜单和扩展菜单选项。适用于需要跨多个Text组件实现文本连续选中、统一复制、样式自定义及菜单扩展的场景，解决了多Text组件场景下文本选择体验割裂的问题，提升了用户在复杂文本布局中的交互体验。
@@ -492,7 +492,7 @@ struct SelectionContainerExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/UEd9NmjOQduRSRWbjPHwRQ/zh-cn_image_0000002805987474.png?HW-CC-KV=V1&HW-CC-Date=20261215T150005Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA8FC7139359AADB25281171DE97FC8CE5FE0F2A41CF0FEB8BBA07E296738385)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/t-r0e-GDR6W5dPR8Br5GXQ/zh-cn_image_0000002838525835.png?HW-CC-KV=V1&HW-CC-Date=20261218T233050Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B523C7FD2E4AC7BCDF3AE100CD6AC4D621746A397838C4D14B3A6334165749A)
 
 ### 示例2（绑定自定义选择菜单）
 
@@ -591,7 +591,7 @@ struct SelectionContainerExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/g6YXFMqNRG-XfOKZ2kQl3A/zh-cn_image_0000002834467163.png?HW-CC-KV=V1&HW-CC-Date=20261215T150005Z&HW-CC-Expire=31536000000&HW-CC-Sign=345792D72D752C8F505E75ACDED4D189D0CCCD02D7E6D7B61BBC831E2529B3F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/W4XTRIm-QVW1qSLqCT331Q/zh-cn_image_0000002810525932.png?HW-CC-KV=V1&HW-CC-Date=20261218T233050Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B45E95D5984A2CF2BDAE63610ADC5A52AB910C97C1A7ACE0629A389BB8DAFAA)
 
 ### 示例3（扩展菜单选项）
 
@@ -734,7 +734,7 @@ struct SelectionContainerExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/vD6EkzkiSpOxZTZvV8Rs4g/zh-cn_image_0000002806147408.png?HW-CC-KV=V1&HW-CC-Date=20261215T150005Z&HW-CC-Expire=31536000000&HW-CC-Sign=78BDAEF37B99A1F3A4637FF15E21BC3D435BE122C6EF73669485341E38AE02E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/LIlpVOscQ0e_4zEb1OEnWQ/zh-cn_image_0000002838485865.png?HW-CC-KV=V1&HW-CC-Date=20261218T233050Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F029E33F068A8B6A453B185B6E95794A1EF012E63F7EAA19F97FD2D88A1724A)
 
 ### 示例4（通过控制器关闭选择菜单与清除文本选中）
 
@@ -791,4 +791,4 @@ struct SelectionContainerControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/WlHUtNLvRQOHWY97Ua-QJg/zh-cn_image_0000002834387165.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150005Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAFF0D8AEBCDFAF25478FBE1FF99BF245BE5E175DAE834F1CBBEEE995A81DC9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/MesPcOIWQdm-5SaX80GjQg/zh-cn_image_0000002810365938.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233050Z&HW-CC-Expire=31536000000&HW-CC-Sign=A07808E77174E560F8898E0149F52A4141349F7868991FAE84EDF5E397788EEB)

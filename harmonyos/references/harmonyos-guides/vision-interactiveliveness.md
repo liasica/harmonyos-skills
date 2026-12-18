@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/vision-intera
 title: 人脸活体检测
 breadcrumb: 指南 > AI > Vision Kit（场景化视觉服务） > 人脸活体检测
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:30+08:00
-doc_updated_at: 2026-09-07
-content_hash: sha256:1274c86b50397738bf13fd018d81d30038d7da5780f577ea08da8919fff5ebc7
+scraped_at: 2026-12-19T07:29:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:ef5a383a695ff04d092ed77136921ab32787f38d6c7a30fb8822f9cab6d1663b
 ---
 
 ## 场景介绍
@@ -22,11 +22,11 @@ content_hash: sha256:1274c86b50397738bf13fd018d81d30038d7da5780f577ea08da8919fff
 
 **图1** 权威认证**增强级**检测报告
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/K9FNBoYYRQygUznJ8S5FHw/zh-cn_image_0000002834386585.png?HW-CC-KV=V1&HW-CC-Date=20261215T145830Z&HW-CC-Expire=31536000000&HW-CC-Sign=69F8E055ADC3C0F33C0AF1D586F027C03E6D2BACAFCFA840235CF8D88C8019F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/MKOpQM6mTmChEVQMdCZA8w/zh-cn_image_0000002810365362.png?HW-CC-KV=V1&HW-CC-Date=20261218T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4AF3AB53B7D05E1DACF20C89D8D9D8C6681886C985F0219D00C55EEE894B882)
 
 **图2** 活体检测示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/ehdpOFoWRgiuAAoUaiz8Qg/zh-cn_image_0000002805986896.png?HW-CC-KV=V1&HW-CC-Date=20261215T145830Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC13C6A0D46735ABA4EF86FC082DEE25F9416D65CAB59B834F9A9D41D831DF75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/oE4uONy-QwOugmR4CCdkig/zh-cn_image_0000002838525261.png?HW-CC-KV=V1&HW-CC-Date=20261218T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE3C83694CBF32EC5E62B6F21D0569406D6C931AE63A87141B3B9CDCD214CFB4)
 
 ## 约束与限制
 
@@ -55,7 +55,7 @@ content_hash: sha256:1274c86b50397738bf13fd018d81d30038d7da5780f577ea08da8919fff
    import { BusinessError } from '@kit.BasicServicesKit';
    import { hilog } from '@kit.PerformanceAnalysisKit';
    ```
-2. 在module.json5文件中添加CAMERA权限，其中reason，abilities标签必填，配置方式参见[requestPermissions标签说明](declare-permissions.md#在配置文件中声明权限)。
+2. 在module.json5文件中添加CAMERA权限，其中reason、abilities标签必填，配置方式参见[requestPermissions标签说明](declare-permissions.md#在配置文件中声明权限)。
 
    ```typescript
    "requestPermissions":[

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-carkey
 title: 迁移车钥匙
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 数字车钥匙 > 开发场景 > 迁移车钥匙
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:23+08:00
+scraped_at: 2026-12-19T07:28:53+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:82bf5549e9b96c2c0d3586b7beaca138b843e1f5811c32f1b4ba4f9f124e07ee
+content_hash: sha256:04dd2aeeb047d30d01dfec188bee6ccdd03ac7d155212502e56096db388e9cd3
 ---
 
 用户更换移动设备后，车钥匙自动迁移至新设备，无须重新线下配对，保障用户持续使用数字车钥匙的便捷体验。
@@ -16,7 +16,7 @@ content_hash: sha256:82bf5549e9b96c2c0d3586b7beaca138b843e1f5811c32f1b4ba4f9f124
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/dK71tmsjTFimqvJkiStOzA/zh-cn_image_0000002834386425.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=771234B020542DFAA220A2CE1B8EA0B662B3B30E523C99BE27146162ED363CEC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/PQwcUHEzQwuuglDD20RV4Q/zh-cn_image_0000002810365204.png?HW-CC-KV=V1&HW-CC-Date=20261218T232853Z&HW-CC-Expire=31536000000&HW-CC-Sign=7110A2CFCE195889861B96AF8060D4E90685D01606DE7AA336C7F27A8E49121A)
 
 ## 服务端开发
 

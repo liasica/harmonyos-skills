@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-metada
 title: 元数据（ArkTS）
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 元数据（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:01+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-19T07:28:13+08:00
+doc_updated_at: 2026-12-18
 content_hash: sha256:2d8735a8ca69609174e408c719f528f0acac715cc1bb0ccb076e2af32fffd61c
 ---
 

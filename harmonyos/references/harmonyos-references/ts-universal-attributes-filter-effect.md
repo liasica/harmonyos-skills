@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 视效设置
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 视效与模糊 > 视效设置
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:55+08:00
+scraped_at: 2026-12-19T07:30:38+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:2456206a790730e101ea0ffa22da31bd43e7a0a2b9091bf87f9922bddb3bee1b
+content_hash: sha256:40a28138e46cd80c6fbb89778c276e0a6cf2ea96d6e04b07c02ebda168f43fd2
 ---
 
 本模块提供接口设置组件视觉效果，包括滤镜效果（如：模糊、像素扩展等）和非滤镜效果（如：点光源等）。
@@ -227,4 +227,4 @@ struct FilterEffectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/umstGrD0Rte9AcUze-pMfg/zh-cn_image_0000002805987134.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145955Z&HW-CC-Expire=31536000000&HW-CC-Sign=131B3F56C4EF9B13218DB14A3E5682E7819DF296672D7342FDFC158090A0B10C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/eCELUC2ASKeGRgVUrYiBPA/zh-cn_image_0000002838525497.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=568FCF0EE3144B7A1E7F07A0AC4A58951D6EBEF22651C3D9510A5A2BB31AD14E)

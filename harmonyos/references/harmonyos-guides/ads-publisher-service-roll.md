@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ads-publisher
 title: 贴片广告
 breadcrumb: 指南 > 应用服务 > Ads Kit（广告服务） > 流量变现服务开发 > 贴片广告
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:03+08:00
+scraped_at: 2026-12-19T07:28:29+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:5da38285259aaf666cb36cdadcba64f0b64e0bdf08dd67387ccc42cf762eb5b5
+content_hash: sha256:98fdf71176f48e305a5374fd1066cbea603ba047e6c71f36ebe8a2bb496d7c77
 ---
 
 ## 场景介绍
 
 贴片广告是一种在视频播放前、视频播放中或视频播放结束后插入的视频或图片广告。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/bCx4SFP0RiilyEcm8qwCkQ/zh-cn_image_0000002805986270.png?HW-CC-KV=V1&HW-CC-Date=20261215T145803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1D071BEFCFFAB82E96737BEF78E768FBA26448704EEC9D2EB19A238C006C9AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/IwgrxpWwTk6wyr1_uYGp9g/zh-cn_image_0000002838524637.png?HW-CC-KV=V1&HW-CC-Date=20261218T232828Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FAF4DD03E2B6A46B0739E176478970F73EAF31443C874AE9BAD82FFAD0BC710)
 
 ## 约束与限制
 

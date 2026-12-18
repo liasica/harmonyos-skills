@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-arkui-f
 title: 命令式节点常见问题
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发调试调优 > UI开发常见问题 > 命令式节点常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:09+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3566cccedc188d7e499d62fd2e088db01b09fb5f427d6be716d2e688575021a8
+scraped_at: 2026-12-19T07:27:23+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:e6017160d4088e4a80dd3a55df7e21eb4c8677812d5cc029847c7621bae87de6
 ---
 
 本文档介绍命令式节点的常见问题并提供参考。
@@ -16,7 +16,7 @@ content_hash: sha256:3566cccedc188d7e499d62fd2e088db01b09fb5f427d6be716d2e688575
 
 不规范地使用[FrameNode](../harmonyos-references/js-apis-arkui-framenode.md)后出现[JS Crash](jscrash-guidelines.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/QbfIL8NPRYWumG9e4od0Qg/zh-cn_image_0000002806145402.png?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D06A39623659D0BA2849AED0A18B9457132C9864F6EEC8A11E79AA7C73E0B5F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/U3woun3wTZO5vhUaok0ygA/zh-cn_image_0000002838483873.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF698A0C87FEA4F87100F0303C0CA2E56A4BEDDCAEAC0F4EFA05E519BD8BFD20)
 
 **解决措施**
 
@@ -24,7 +24,7 @@ content_hash: sha256:3566cccedc188d7e499d62fd2e088db01b09fb5f427d6be716d2e688575
 
 **示例代码**
 
-该示例演示了FrameNode抛出[dispose](../harmonyos-references/js-apis-arkui-framenode.md#dispose12)相关异常的场景。运行示例代码后会出现JS Crash报错，参考下方的动图，跳转至具体的报错场景，发现报错的原因是调用dispose后不能调用[getMeasuredSize](../harmonyos-references/js-apis-arkui-framenode.md#getmeasuredsize12)，在本示例中，删除dispose相关代码即可正常运行。
+该示例演示了FrameNode抛出[dispose](../harmonyos-references/js-apis-arkui-framenode.md#dispose12)相关异常的场景。运行示例代码后会出现JS Crash报错，参考下图中的故障日志，提示报错的原因是调用dispose后不能调用[getMeasuredSize](../harmonyos-references/js-apis-arkui-framenode.md#getmeasuredsize12)，在本示例中，删除dispose相关代码即可正常运行。
 
 ```ts
 import { NodeController, FrameNode } from '@kit.ArkUI';
@@ -53,7 +53,7 @@ struct FrameNodeTypeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/HdWoEz7EQsa44telnIGg8Q/zh-cn_image_0000002805985468.png?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=99B7A24A325B7E69103BD5BA1FDD14359EBCFD848DA74BAC2209D575CFC9C93B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/75c0PAAyQK6ZeZL4UWONwA/zh-cn_image_0000002838523843.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4B7291B5F5BCB8E211634707E0452E64C557E11E9872B9014DC3D886E7BAF05)
 
 ## Native侧创建的ArkUI\_NodeHandle执行disposeNode后出现cppcrash
 
@@ -61,11 +61,11 @@ struct FrameNodeTypeTest {
 
 开发者对[ArkUI\_NodeHandle](../harmonyos-references/capi-arkui-nativemodule-arkui-node8h.md)执行[disposeNode](../harmonyos-references/capi-arkui-nativemodule-arkui-nativenodeapi-1.md#disposenode)前，未清理节点相关的资源对象（如回调、捕获引用等），导致节点下树后高概率发生程序崩溃，崩溃原因为释放后使用（Use After Free）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/bIbYFrzaQeC6GwD3Fo1hHA/zh-cn_image_0000002834465153.png?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC0D6685C344A1225A26CBE6A2B4C8EF39F2D61FA03B465901AE8F1DD96CF10E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/NbwNHepIT_SFI5jdAMcUWg/zh-cn_image_0000002810523942.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFA7DF2AFC9FCEB45687B17E4D2F2499FE7E5453AB7283BF4936E1EAEB981F0F)
 
 下图为此类问题的典型故障日志，日志中的Reason:Signal字段为SIGSEGV(SEGV\_MAPERR)，表示崩溃地址不固定，可能提示野指针或空指针解引用。此时崩溃栈内各个栈帧基本均为系统栈，如DetachFromMainTree、~FrameNode等系统函数，此类系统函数多与disposeNode接口和节点下树析构相关。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/NrVjAeocRjOfsSxjHH9C9g/zh-cn_image_0000002806145404.png?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=1444E82079E5767ECCE2F843F8E13A246C8F1BCF7070489F457A4C6F4D086F1A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/4k6IUSzwRgSjH7Fd2TFNdw/zh-cn_image_0000002838483875.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF6C5E05F1B5E335743958DCFF8ADF5FD1538AAE0FA35FFD73EC70A11D8CBE96)
 
 **解决措施**
 

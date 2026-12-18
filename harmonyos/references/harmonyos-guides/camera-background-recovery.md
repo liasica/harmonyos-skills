@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-backgr
 title: 相机启动恢复实践(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 相机启动恢复实践(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:50+08:00
+scraped_at: 2026-12-19T07:28:13+08:00
 doc_updated_at: 2026-08-07
-content_hash: sha256:7e27fa346a0515e2d2ab1665a36c795c62fcb98b4f93273494222c27214a9758
+content_hash: sha256:6afba328374aefd097df973e9d49d9a5f2914565ffc0186735e82aefd48bf468
 ---
 
 当前示例提供完整的相机应用从后台切换至前台启动恢复的流程介绍，方便开发者了解完整的接口调用顺序。
@@ -22,7 +22,7 @@ content_hash: sha256:7e27fa346a0515e2d2ab1665a36c795c62fcb98b4f93273494222c27214
 
 相机应用从后台切换至前台启动恢复的调用流程建议如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/v477BWIcQLOfXZ2-BcuPrg/zh-cn_image_0000002805986022.png?HW-CC-KV=V1&HW-CC-Date=20261215T145750Z&HW-CC-Expire=31536000000&HW-CC-Sign=F685E1DA6A12CC9FBB4BD4336AE4263CF6287C32F211078693AACAFD2380949A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/LJATP6zpRpWgd6CYbJ75XQ/zh-cn_image_0000002838524393.png?HW-CC-KV=V1&HW-CC-Date=20261218T232812Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9A0B2D411E286EB371E5C84A0A16B40E4630AA37769757E7DCFA2B1D1EE8968)
 
 ## 完整示例
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: namespace (locks)
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.utils (ArkTS工具库) > namespace (locks)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:08+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:fcac0e3c7c5a86ba9d39443ec7b877018bdf0bd7149157fd93cf6a7544cdb78c
+scraped_at: 2026-12-19T07:30:18+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:18070ae81126826509a0806bfe1a4b2f400af21117169b7a9a169390a29a4303
 ---
 
 为了解决多并发实例间的数据竞争问题，ArkTS语言基础库引入了异步锁能力。为了开发者的开发效率，AsyncLock对象支持跨并发实例引用传递。
@@ -300,7 +300,7 @@ let p1 = lock.lockAsync<void>(() => {
 
 lockAsync<T, U>(callback: AsyncLockCallback<T>, mode: AsyncLockMode, options: AsyncLockOptions<U>): Promise<T | U>
 
-在获取的锁下执行操作。该方法首先获取锁，然后调用回调，最后释放锁。回调在调用[lockAsync](arkts-apis-arkts-utils-locks.md#lockasync)的同一线程中以异步方式执行。在[AsyncLockOptions](arkts-apis-arkts-utils-locks.md#asynclockoptions)中可以提供一个可选的超时值。在这种情况下，如果超时前未能获取锁，lockAsync将返回被拒绝的Promise并带上一个BusinessError实例。这种情况下，错误信息将包含持有的锁和等待的锁的信息以及可能的死锁警告。
+在获取的锁下执行操作。该方法首先获取锁，然后调用回调，最后释放锁。回调在调用[lockAsync](arkts-apis-arkts-utils-locks.md#lockasync)的同一线程中以异步方式执行。在[AsyncLockOptions](arkts-apis-arkts-utils-locks.md#asynclockoptions)中可以提供一个可选的超时值。在这种情况下，如果超时前未能获取锁，lockAsync将返回被拒绝的Promise并带上一个BusinessError实例。这种情况下，错误信息将包含持有的锁和等待的锁的信息以及可能的死锁警告。当[AsyncLockOptions](arkts-apis-arkts-utils-locks.md#asynclockoptions)中的isAvailable为true且调用时锁已被其他任务持有时，请求不会进入等待队列，lockAsync将立即返回被拒绝的Promise，带上错误信息"The lock is acquired"（与是否设置超时值无关），而非上述BusinessError实例。
 
 **元服务API**：从API version 12 开始，该接口支持在元服务中使用。
 
@@ -570,7 +570,7 @@ waitFor(timeout: number): Promise<void>
 
 | 名称 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| timeout | number | 是 | 等待时间，单位为毫秒，正整数。 |
+| timeout | number | 是 | 等待时间，单位为毫秒，建议传入非负整数，若传入小数，会被向零截断。取值范围为[0, 2147483647]，超出int32范围时会溢出回绕。输入负数和回绕为负数的值都会被转换为0；回绕为非负数时按回绕后的值生效。 |
 
 **返回值：**
 

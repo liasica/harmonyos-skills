@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/displaysolois
 title: NativeDisplaySoloist开发指导 (C/C++)
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 使用可变帧率能力定制不同内容的绘制帧率 > NativeDisplaySoloist开发指导 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:12+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:64ea5bc70257c84cb56ca2619f782ed6e0bc87712309c3ee3f90b3e1ff6439d3
+scraped_at: 2026-12-19T07:28:22+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:d725dc3d215f9d86655a1a95011bccb09cc96144751a80b9f3e8a7bdef3b95f9
 ---
 
 如果开发者想在独立线程中实现帧率控制的Native侧业务，可以通过DisplaySoloist来实现，如游戏、自绘制UI框架对接等场景。
@@ -245,7 +245,7 @@ target_link_libraries(entry PUBLIC libace_napi.z.so libnative_drawing.so libnati
    * 在页面跳转时，应进行NapiUnregister和NapiDestroy操作，避免内存泄漏问题。
 
    ```
-   static std::unordered_map<std::string, OH_DisplaySoloist *> g_displaySync;
+   static std::unordered_map<std::string, OH_DisplaySoloist *> g_displaySoloist;
 
    // ...
 
@@ -253,10 +253,10 @@ target_link_libraries(entry PUBLIC libace_napi.z.so libnative_drawing.so libnati
                               OH_NativeXComponent *nativeXComponent)
    {
        OH_DisplaySoloist *nativeDisplaySoloist = nullptr;
-       if (g_displaySync.find(id) == g_displaySync.end()) {
-           g_displaySync[id] = OH_DisplaySoloist_Create(useExclusiveThread);
+       if (g_displaySoloist.find(id) == g_displaySoloist.end()) {
+           g_displaySoloist[id] = OH_DisplaySoloist_Create(useExclusiveThread);
        }
-       nativeDisplaySoloist = g_displaySync[id];
+       nativeDisplaySoloist = g_displaySoloist[id];
        OH_DisplaySoloist_SetExpectedFrameRateRange(nativeDisplaySoloist, &range);
        OH_DisplaySoloist_Start(nativeDisplaySoloist, TestCallback, nativeXComponent);
    }
@@ -310,15 +310,15 @@ target_link_libraries(entry PUBLIC libace_napi.z.so libnative_drawing.so libnati
    napi_value SampleXComponent::NapiUnregister(napi_env env, napi_callback_info info)
    {
        // ...
-           OH_DisplaySoloist_Stop(g_displaySync[id]);
+           OH_DisplaySoloist_Stop(g_displaySoloist[id]);
            // ...
    }
 
    napi_value SampleXComponent::NapiDestroy(napi_env env, napi_callback_info info)
    {
        // ...
-           OH_DisplaySoloist_Destroy(g_displaySync[id]);
-           g_displaySync.erase(id);
+           OH_DisplaySoloist_Destroy(g_displaySoloist[id]);
+           g_displaySoloist.erase(id);
            // ...
    }
 

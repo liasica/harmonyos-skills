@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Slider
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 按钮与选择 > Slider
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:05+08:00
+scraped_at: 2026-12-19T07:30:49+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:10c4768b99f05ed1fd47a62c621303f3e54eec5a1e5803210e4085fefed4a1dd
+content_hash: sha256:f9d09d5518d3853fa4df8bee4f60b039b65dcfb121e07b24615d2083810f69ab
 ---
 
 滑动条组件，通常用于快速调节设置值，如音量调节、亮度调节等应用场景。支持样式定制、方向配置、交互方式和无障碍功能，能解决UI一致性问题，提升开发效率，从而改善用户体验并降低开发成本。
@@ -1099,7 +1099,7 @@ struct SliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/fxohoZ1XTJW0xXhktPrhmA/zh-cn_image_0000002805987370.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150004Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD103BEF77FAFFE4169538B130D0F1E70A1A74319FC4870C66AB400406418FFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/v-Z_d_M_QaeDnLRLcIag0A/zh-cn_image_0000002838525731.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=58B8AD3AA2248C15F45F61D43371031D53974FEE3D44266EDDA58F1B5C474BB2)
 
 ### 示例2（设置滑动条样式）
 
@@ -1154,7 +1154,7 @@ struct SliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/stxOhmDbQU-9jFO68a-dVg/zh-cn_image_0000002834467057.png?HW-CC-KV=V1&HW-CC-Date=20261215T150004Z&HW-CC-Expire=31536000000&HW-CC-Sign=757437BE9DB981B497E3D80553B18717BEF34AB72CD7A697D6DFF476E186F91B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/aHXaMEaOTd2HJ26C4q8Msg/zh-cn_image_0000002810525828.png?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EDDC3AB2A4EEC1EAE35F02FE628529EDBE1F6DF8ADA8632A5AD128202BF30E7)
 
 ### 示例3（自定义滑动条）
 
@@ -1272,7 +1272,7 @@ struct SliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/c3E8HB2KQYWVCll0cAk_2g/zh-cn_image_0000002806147304.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150004Z&HW-CC-Expire=31536000000&HW-CC-Sign=94EED2B7AC13400B033E41A14C3A5FFF5239BD95CB2CFE1D077F8E0B0BAB7FEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/uwwYfRIgTyu1KN_EEoFceQ/zh-cn_image_0000002838485761.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF700EFED1BA34758AE2092472A9F10680AF39FFB1BD1A9067A1C1D534F25962)
 
 ### 示例4（设置滑动条渐变色）
 
@@ -1355,7 +1355,7 @@ struct SliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/VsGdpjyTRcygr-7_IpNquw/zh-cn_image_0000002834387061.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150004Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B149BDE640A06F0C0EC1A9766DAA427F2E5CB63576916028B9893DFDF62B856)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Oh-mXQj3SQOFgguL8Y7DKg/zh-cn_image_0000002810365834.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=092889CBB7CD7EAD38D28111E3D770DE3F79D2522AFD2B303B9934BD46784609)
 
 ### 示例5（滑动条设置前后缀内容）
 
@@ -1572,7 +1572,7 @@ struct SliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/rHJPq4ZcRv-NEB9KRTXPPQ/zh-cn_image_0000002805987372.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T150004Z&HW-CC-Expire=31536000000&HW-CC-Sign=501AE15466F128A4D507FC4BA17BD329680E1A189F7F682BED0F01CBB85A12A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/EPNOURYJRZ6SGAeDR0Bl0g/zh-cn_image_0000002838525733.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AD3C761CEED595574978062BE21796F7526DFED77E1EA62CE99311C5D82E540)
 
 ### 示例6（滑动条设置刻度点无障碍文本）
 
@@ -1640,7 +1640,7 @@ struct SliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/de4hKNXXRUivSP0pIloZzg/zh-cn_image_0000002834467059.png?HW-CC-KV=V1&HW-CC-Date=20261215T150004Z&HW-CC-Expire=31536000000&HW-CC-Sign=C65ED93DD530A65DECFE776E2B428D9A0A9673652FA434EE220EC01621FD63CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/0vO3h5M2SNKXywlkFtb_9w/zh-cn_image_0000002810525830.png?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=620285C9D152F18C44AA92C60438046751043FFC8650B3713E84770A752C7463)
 
 ### 示例7（设置滑动条的双向绑定）
 
@@ -1673,7 +1673,7 @@ struct SliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/6_em5CzOSnKVKO7EAZ7Q8Q/zh-cn_image_0000002806147306.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150004Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C2B6374611B58273B7A459C4450E7D46BCA479F81FEE79152EF019F7A49FC6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/mlgNnrdAR42Dr4qJV9li3A/zh-cn_image_0000002838485763.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=337098C3AB7CDB89AA8AB8CFD1BC78D82DEBEC6E39FAE2FF095D8323B82F4AEB)
 
 ### 示例8（滑块设置渐变色）
 
@@ -1792,7 +1792,7 @@ struct SliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/iJcB8icJQYiMOq52N82kiA/zh-cn_image_0000002834387063.png?HW-CC-KV=V1&HW-CC-Date=20261215T150004Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC336F59FAE0787CE3B39094443640FD8529FCC09FE524A07B9A428764C37546)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/tCbPHZiERn2c1XgN23EHIQ/zh-cn_image_0000002810365836.png?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=176A438AA529A0D88DA81EBF314FF177A1538745ECCE31443CF5E01266CFEAB0)
 
 ### 示例9（设置滑轨的背景颜色）
 
@@ -1836,7 +1836,7 @@ struct SliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/8HxnC0YrTjOxqAN4JLWrOw/zh-cn_image_0000002805987374.png?HW-CC-KV=V1&HW-CC-Date=20261215T150004Z&HW-CC-Expire=31536000000&HW-CC-Sign=56D6DC01E585B64C58541B80BDC4CE9C0B21FDDCF8ACDC3F62A8983A333F9970)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/iapLw9M3Q0-gvWme2825gQ/zh-cn_image_0000002838525735.png?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A5DA3E9DD66EECA897655C7C208AAE20720A0497ABF5F3E105373C5EC3DE915)
 
 ### 示例10（设置滑动条的沉浸光感效果）
 
@@ -1876,8 +1876,8 @@ struct SliderSystemMaterial {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/RKlHDeqrQuKp0trsQFyPFQ/zh-cn_image_0000002834467061.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150004Z&HW-CC-Expire=31536000000&HW-CC-Sign=11A43F35408F0C740F7E4467D83184A5B5C7BADB3E1C35ECCE4864475A3BA95C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/_XYqP4IbRlSpp023gd0v3Q/zh-cn_image_0000002810525832.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AFBD829EEA451C9569E4A9063794C0F1EADEA021CBAEEABDFC050C1DC5D98EE)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/kGWrDXgxR--i3DVTXFsoAw/zh-cn_image_0000002806147308.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150004Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E3BD951D9B155E15A7F60FFAEA16F771169F7520B1F817C68139A6975CF11DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/92nMa3SUSLyAWgjlpU9K0g/zh-cn_image_0000002838485765.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C3A2AE9DC9BE62F53D005C4E7E167FF1A28364402B51B8302B7BF33C8B83808)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-encodin
 title: ROI视频编码
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码 > ROI视频编码
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:48+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:15eed4da8efc450742407a7788191694c2c663b4a44328a1165882fed8d83b5e
+scraped_at: 2026-12-19T07:28:10+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:27a95483fa3e97ca1fe7b0883a53e433cf16eae55d1baba9013a6a323347f62f
 ---
 
 ## 基础概念
@@ -83,7 +83,7 @@ ROI是一个矩形区域，Top,Left和Bottom,Right分别定义了ROI的区域在
 
 **图1：ROI坐标和最大允许面积占比示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/pVMEfBtUQq-hljjS45xoeA/zh-cn_image_0000002834385663.png?HW-CC-KV=V1&HW-CC-Date=20261215T145747Z&HW-CC-Expire=31536000000&HW-CC-Sign=72F19EDC144516B267E8BD18C9B52AECDDFD8EEF1BF5D96148B80905B41EC819)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/0o1LHTibQGOWQY1LretywQ/zh-cn_image_0000002810364448.png?HW-CC-KV=V1&HW-CC-Date=20261218T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFFAAD222343290561ABD020A14B669ECA90BF4261E55F46E4A81670E255B7B1)
 
 ## 生效机制说明
 
@@ -124,7 +124,7 @@ Surface模式下，相机将视频帧输出到OH\_NativeImage的Surface上，开
 
 **图2：NativeBuffer元数据接口配置ROI流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/hBVmSXvHRcKfOENinhZ-VA/zh-cn_image_0000002805985972.png?HW-CC-KV=V1&HW-CC-Date=20261215T145747Z&HW-CC-Expire=31536000000&HW-CC-Sign=E03AAAFD97A78272280AD759862313521E522418D8447706A799C2C5194C8F2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/JvqmUXY4TPqV1BXivkig6Q/zh-cn_image_0000002838524345.png?HW-CC-KV=V1&HW-CC-Date=20261218T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=9840E139C62748249DA7E2F435FC2B99DD4384496DEC1FFD494B0128521FC06F)
 
 详细开发步骤如下：
 
@@ -183,35 +183,36 @@ Surface模式下，相机将视频帧输出到OH\_NativeImage的Surface上，开
    提取的ROI原始字符串包含区域坐标信息，开发者需要通过OH\_VideoMetadata\_GetRoiCount、OH\_VideoMetadata\_ParseRoiString和OH\_VideoMetadata\_AppendRoiString接口解析原始ROI并追加DeltaQP参数，生成完整的ROI配置字符串（如"100,50-300,200=dqp:-6"）。
 
    ```
-   if (currentRoiStr.empty()) {
-       return "";
-   }
-   uint32_t roiCount = 0;
-   OH_AVErrCode roiRet = OH_VideoMetadata_GetRoiCount(currentRoiStr.c_str(), &roiCount);
-   if (roiRet != AV_ERR_OK || roiCount == 0) {
-       return "";
-   }
-   std::vector<OH_AVFormat*> parsedFormats(roiCount, nullptr);
-   uint32_t actualCount = 0;
-   roiRet = OH_VideoMetadata_ParseRoiString(currentRoiStr.c_str(), parsedFormats.data(),
-                                            roiCount, &actualCount);
-   if (roiRet != AV_ERR_OK || actualCount == 0) {
-       return "";
-   }
-   char *assembledStr = nullptr;
-   for (uint32_t i = 0; i < actualCount; i++) {
-       if (parsedFormats[i] != nullptr) {
-           OH_AVFormat_SetIntValue(parsedFormats[i], OH_MD_KEY_VIDEO_METADATA_ROI_DELTA_QP,
-               ROI_DELTA_QP);
-           OH_VideoMetadata_AppendRoiString(&assembledStr, parsedFormats[i]);
-           OH_AVFormat_Destroy(parsedFormats[i]);
-           parsedFormats[i] = nullptr;
+   std::string RenderThread::AssembleRoiString(const std::string &currentRoiStr)
+   {
+       if (currentRoiStr.empty()) {
+           return ";";
        }
-   }
-   std::string result;
-   if (assembledStr != nullptr) {
-       result = std::string(assembledStr);
+       uint32_t roiCount = 0;
+       OH_AVErrCode roiRet = OH_VideoMetadata_GetRoiCount(currentRoiStr.c_str(), &roiCount);
+       if (roiRet != AV_ERR_OK || roiCount == 0) {
+           return ";";
+       }
+       std::vector<OH_AVFormat*> parsedFormats(roiCount, nullptr);
+       uint32_t actualCount = 0;
+       roiRet = OH_VideoMetadata_ParseRoiString(currentRoiStr.c_str(), parsedFormats.data(),
+                                                roiCount, &actualCount);
+       if (roiRet != AV_ERR_OK || actualCount == 0) {
+           return ";";
+       }
+       char *assembledStr = nullptr;
+       for (uint32_t i = 0; i < actualCount; i++) {
+           if (parsedFormats[i] != nullptr) {
+               OH_AVFormat_SetIntValue(parsedFormats[i], OH_MD_KEY_VIDEO_METADATA_ROI_DELTA_QP,
+                   ROI_DELTA_QP);
+               OH_VideoMetadata_AppendRoiString(&assembledStr, parsedFormats[i]);
+               OH_AVFormat_Destroy(parsedFormats[i]);
+               parsedFormats[i] = nullptr;
+           }
+       }
+       std::string result = assembledStr != nullptr ? assembledStr : ";";
        free(assembledStr);
+       return result;
    }
    ```
 
@@ -242,7 +243,7 @@ Surface模式下，相机将视频帧输出到OH\_NativeImage的Surface上，开
 
    **说明** 
 
-   当相机帧未检测到ROI区域时，assembledRoiStr为空字符串。方式一不支持空字符串，需写入无位置信息的字符串（如"Clear"或";"）。具体参考[生效机制说明](video-encoding-roi.md#生效机制说明)。
+   当未能组装出有效ROI配置时，AssembleRoiString返回";"。将该值写入当前帧的NativeBuffer元数据后，编码器对该帧进行普通编码。具体参考[生效机制说明](video-encoding-roi.md#生效机制说明)。
 5. 将Buffer提交给编码器并释放资源。
 
    ROI配置完成后，通过OH\_NativeWindow\_NativeWindowFlushBuffer将预览Buffer和编码器Buffer提交，并释放相机帧资源。
@@ -278,7 +279,7 @@ Surface模式下，相机将视频帧输出到OH\_NativeImage的Surface上，开
 
 **图3：编码输入参数回调接口配置ROI流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/UvRrXHATSMy4xX4RSMFfdw/zh-cn_image_0000002834465655.png?HW-CC-KV=V1&HW-CC-Date=20261215T145747Z&HW-CC-Expire=31536000000&HW-CC-Sign=83F578DFCB4B985347494E1FA1C46C9D8C5051B0AB8B3CAA4F1B39DC60EC7374)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/EXHjXRebQKG1dhvPiCjmAw/zh-cn_image_0000002810524444.png?HW-CC-KV=V1&HW-CC-Date=20261218T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFB52292DB6A2A87693A7F24FF07716A52700A4EE3A01FD5DD7DF733840B5758)
 
 详细开发步骤如下：
 
@@ -384,7 +385,7 @@ Buffer模式下，视频帧通过OH\_VideoEncoder\_PushInputBuffer送入编码�
 
 **图4：编码输入Buffer回调接口配置ROI流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/eeuSbEtuQbO2_kOlkW2M8Q/zh-cn_image_0000002806145906.png?HW-CC-KV=V1&HW-CC-Date=20261215T145747Z&HW-CC-Expire=31536000000&HW-CC-Sign=1369A3FEAA5B6370CB261045DE67400BD858A75390DD59D7C979E9B76EE356BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/p53ZXEwAQ2W9TGNp0KPV1Q/zh-cn_image_0000002838484377.png?HW-CC-KV=V1&HW-CC-Date=20261218T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=14F08651428A2E842F69A793D3A296D025FA87F8AFC99FF4FFA00C9117ABA332)
 
 详细开发步骤如下：
 

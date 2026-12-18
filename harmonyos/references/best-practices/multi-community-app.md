@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-community
 title: 多设备社区评论界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备社区评论界面
 category: best-practices
-scraped_at: 2026-12-16T17:15:19+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:862c7fcd948018261304bf9cb088b6d6847287643e8481f4f9be230da79a913a
+scraped_at: 2026-12-19T07:35:28+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f5f59abbadc66a7ff5af3371f0cf4340e062fae427848235c5a97107432faad1
 ---
 
 ## 概述
@@ -18,15 +18,15 @@ content_hash: sha256:862c7fcd948018261304bf9cb088b6d6847287643e8481f4f9be230da79
 
 下文将从UX设计、工程管理、页面开发三个方面，系统介绍多设备社区评论在实际开发中的最佳实践，为开发者提供可借鉴的实现思路。
 
-* [UX设计](multi-community-app.md#section76351055155411)：介绍多设备社区评论应用的交互逻辑与通用的设计要点，开发者可直接参考同类设计要点。
-* [工程管理](multi-community-app.md#section719020851716)：介绍“一多”工程所需配置，并推荐采用结构更清晰的三层架构。
-* [移动端页面](multi-community-app.md#section202931220101020)和[电脑端页面](multi-community-app.md#section1774914524117)：遵循实际应用开发流程，以页面为基本单元，依次讲解窗口适配、页面开发的设计思路与实现方法。
+* [UX设计](multi-community-app.md#ux设计)：介绍多设备社区评论应用的交互逻辑与通用的设计要点，开发者可直接参考同类设计要点。
+* [工程管理](multi-community-app.md#工程管理)：介绍“一多”工程所需配置，并推荐采用结构更清晰的三层架构。
+* [移动端页面](multi-community-app.md#移动端页面)和[电脑端页面](multi-community-app.md#电脑端页面)：遵循实际应用开发流程，以页面为基本单元，依次讲解窗口适配、页面开发的设计思路与实现方法。
 
 ## UX设计
 
 应用的UX设计可参考[社交通讯类](../design-guides/responsive-design-examples2-0000001793536901.md)的多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/aXPJnmqUQFaPdXRPeZR-Pg/zh-cn_image_0000002806947662.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=33FF0C903ED3429DD4F1E6D2C1AE56FE472F1B30A357166F99C12CDF85CEF60D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/-xkxOSKzTeqOoZ63ZR3RwQ/zh-cn_image_0000002810491740.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=6739DA9B8F10B8C594CA9E87B5E4F78AFEDC13767AF3DFD853BCD67D76ED47DA)
 
 ## 工程管理
 
@@ -48,7 +48,7 @@ content_hash: sha256:862c7fcd948018261304bf9cb088b6d6847287643e8481f4f9be230da79
 
 ```screen
 ├──common
-│  └──commonmulticommunityapplication                                     
+│  └──commonmulticommunityapplication
 │     └──src/main
 │        ├──ets
 │        │  ├──constants                      // 公共常量定义
@@ -56,19 +56,28 @@ content_hash: sha256:862c7fcd948018261304bf9cb088b6d6847287643e8481f4f9be230da79
 │        │  ├──utils                          // 工具类
 │        │  └──view                           // feature公共业务组件
 │        └──resources                         // 公共资源
-├──features                                   
+├──features
 │  ├──commoncommunityui                       // products公共业务组件模块
 │  │  └──src/main
 │  │     ├──ets
 │  │     │  ├──view                           // products公共业务组件
 │  │     │  └──viewmodel                      // products公共视图模型
 │  │     └──resources                         // 公共业务组件模块资源
-│  └──contentcommunity                        // 内容社区模块
+│  ├──contentcommunity                        // 内容社区模块
+│  │  └──src/main
+│  │     ├──ets
+│  │     │  ├──model                          // 帖子数据模型
+│  │     │  ├──view                           // 帖子组件
+│  │     │  └──viewmodel                      // 帖子视图模型
+│  │     └──resources                         // 帖子模块资源
+│  └──socialcommunity                         // 社交社区模块
 │     └──src/main
+│        ├──ets
+│        │  ├──model                          // 关注者/评论数据模型
 │        │  ├──view                           // 关注者/评论组件
 │        │  └──viewmodel                      // 关注者/评论视图模型
 │        └──resources                         // 社交模块资源
-├──products                                   
+├──products
 │  ├──default                                 // 手机/平板设备
 │  │  └──src/main
 │  │     ├──ets
@@ -94,13 +103,13 @@ content_hash: sha256:862c7fcd948018261304bf9cb088b6d6847287643e8481f4f9be230da79
 
 * 窗口模式
 
-  适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](bpta-multi-device-window-mode.md)。其中，分屏模式与悬浮窗无需特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](bpta-multi-device-responsive-layout.md#section175001836203617)，即可自动适配全屏、分屏、悬浮窗和自由窗口模式下的布局。
+  适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](bpta-multi-device-window-mode.md)。其中，分屏模式与悬浮窗无需特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](bpta-multi-device-responsive-layout.md#通过断点刷新ui)，即可自动适配全屏、分屏、悬浮窗和自由窗口模式下的布局。
 * 窗口方向
 
-  在[module.json5配置文件](../harmonyos-guides/module-configuration-file.md)中将orientation字段设置为follow\_desktop（跟随桌面的旋转模式），详情可参考[为应用配置旋转策略](bpta-multi-device-window-direction.md#section714419371037)。
+  在[module.json5配置文件](../harmonyos-guides/module-configuration-file.md)中将orientation字段设置为follow\_desktop（跟随桌面的旋转模式），详情可参考[为应用配置旋转策略](bpta-multi-device-window-direction.md#为应用配置旋转策略)。
 * 窗口沉浸式
 
-  根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）下的沉浸式效果，可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)。推荐开发者使用[实现沉浸式效果](bpta-multi-device-window-immersive.md#section180431120426)中的组件级沉浸方案（组件设置页面沉浸），同时进行动态安全区避让，确保沉浸式显示效果。自由窗口模式下，使用[window.setWindowDecorVisible()](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)把参数设置为false，隐藏标题栏，仅保留右上角三键，使应用页面延伸至标题栏区域，实现沉浸式显示效果。
+  根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）下的沉浸式效果，可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)。推荐开发者使用[实现沉浸式效果](bpta-multi-device-window-immersive.md#实现沉浸式效果)中的组件级沉浸方案（组件设置页面沉浸），同时进行动态安全区避让，确保沉浸式显示效果。自由窗口模式下，使用[setWindowDecorVisible](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)把参数设置为false，隐藏标题栏，仅保留右上角三键，使应用页面延伸至标题栏区域，实现沉浸式显示效果。
 
 ### 关注页
 
@@ -182,7 +191,7 @@ content_hash: sha256:862c7fcd948018261304bf9cb088b6d6847287643e8481f4f9be230da79
 
 社区评论应用首页作为业务入口，关注页相关内容划分为4个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/lIIox-cjSNWlfXtuaGvRog/zh-cn_image_0000002807107578.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FA877DFC343AA42A3EE003A7D8668490EE77D036FCCD4AF9DCE912FFA4C90A1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/THmxvvpCSC6PqCXPxNJcFw/zh-cn_image_0000002810651738.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D36F2E96B7EA100278AC6E5F030A7208C165E0174B9C94845862FF76512D803)
 
 **界面开发**
 
@@ -190,16 +199,16 @@ content_hash: sha256:862c7fcd948018261304bf9cb088b6d6847287643e8481f4f9be230da79
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 顶部页签栏 | 同移动端[关注页](multi-community-app.md#section39686592025)对应区域的布局实现方案一致。 |
-| 2 | 全部关注 |
-| 3 | 社交内容列表 |
+| 1 | 顶部页签栏 | 同移动端[关注页](multi-community-app.md#关注页)对应区域的布局实现方案一致。 |
+| 2 | 全部关注 | 同移动端[关注页](multi-community-app.md#关注页)对应区域的布局实现方案一致。 |
+| 3 | 社交内容列表 | 同移动端[关注页](multi-community-app.md#关注页)对应区域的布局实现方案一致。 |
 | 4 | 电脑设备左侧导航栏 | 使用侧边栏容器[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)实现。通过设置[showSideBar](../harmonyos-references/ts-container-sidebarcontainer.md#showsidebar)属性，确保侧边栏固定显示。 |
 
 ### 热点页
 
 热点页用于展示当前实时热点内容。根据功能设计，热点页相关内容划分为3个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/88P_D-ziQjS966hw1yYW8A/zh-cn_image_0000002835547291.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B49B40DCC3C7C0B0988A91B7BAB3AC0C5F7A0064E3675373CCA9A43AF3BC34A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/JozsZ0NwSKy5lZ8yH0u8Yg/zh-cn_image_0000002838651657.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=82F5F7456989CAB2214647D89362F8C7115C6A6F13A6C5DB9387BD252A3E6859)
 
 **界面开发**
 
@@ -207,15 +216,15 @@ content_hash: sha256:862c7fcd948018261304bf9cb088b6d6847287643e8481f4f9be230da79
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 顶部页签栏 | 同移动端[热点页](multi-community-app.md#section58391300412)对应区域的布局实现方案一致。 |
-| 2 | 社交内容区+社区评论区 |
+| 1 | 顶部页签栏 | 同移动端[热点页](multi-community-app.md#热点页)对应区域的布局实现方案一致。 |
+| 2 | 社交内容区+社区评论区 | 同移动端[热点页](multi-community-app.md#热点页)对应区域的布局实现方案一致。 |
 | 3 | 电脑设备左侧导航栏 | 使用侧边栏容器[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)实现。通过设置[showSideBar](../harmonyos-references/ts-container-sidebarcontainer.md#showsidebar)属性，确保侧边栏固定显示。 |
 
 ### 社交详情页
 
 根据功能设计，社交详情页相关内容划分为5个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/9MdZw6hPQMCtrw3SLWCy6Q/zh-cn_image_0000002807107584.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EFC94DD82760D5E7C03046D9B8B227C7412CD844B2FE3B7D3F37BCD9A1AB8E8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/PSuekOc8T7OaA_ywmWthcw/zh-cn_image_0000002838771679.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A3F3AF27F030036BDEFA6833D5359D8D1EBDAFE93386130DFD4D486099D0A9D)
 
 **界面开发**
 
@@ -223,17 +232,17 @@ content_hash: sha256:862c7fcd948018261304bf9cb088b6d6847287643e8481f4f9be230da79
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 顶部标题栏 | 同移动端[社交详情页](multi-community-app.md#section2083195216419)对应区域的布局实现方案一致。 |
-| 2 | 社交内容区+图片展示区 |
-| 3 | 社交评论区 |
-| 4 | 底部互动栏 |
+| 1 | 顶部标题栏 | 同移动端[社交详情页](multi-community-app.md#社交详情页)对应区域的布局实现方案一致。 |
+| 2 | 社交内容区+图片展示区 | 同移动端[社交详情页](multi-community-app.md#社交详情页)对应区域的布局实现方案一致。 |
+| 3 | 社交评论区 | 同移动端[社交详情页](multi-community-app.md#社交详情页)对应区域的布局实现方案一致。 |
+| 4 | 底部互动栏 | 同移动端[社交详情页](multi-community-app.md#社交详情页)对应区域的布局实现方案一致。 |
 | 5 | 电脑设备左侧导航栏 | 使用侧边栏容器[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)实现。通过设置[showSideBar](../harmonyos-references/ts-container-sidebarcontainer.md#showsidebar)属性，确保侧边栏固定显示。 |
 
 ### 图片详情页
 
 图片详情页相关内容划分为1个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/4mDKMT_fTxilZ2NasdzTxw/zh-cn_image_0000002806947656.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=81D90F7B924E20E9CCCBB9FEA0D74BD5395EAF15FC09D93238E7C87BE1620EE8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/aSSLDZmuTQyaN8x1Elp6gg/zh-cn_image_0000002810491748.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=471B1017E8558191DF4EB30B5EF6741B7A2735BA5238983E5DB2A6372DF418D7)
 
 **界面开发**
 
@@ -241,7 +250,7 @@ content_hash: sha256:862c7fcd948018261304bf9cb088b6d6847287643e8481f4f9be230da79
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 图片展示页 | 同移动端[图片详情页](multi-community-app.md#section12721617619)对应区域的布局实现方案一致。 |
+| 1 | 图片展示页 | 同移动端[图片详情页](multi-community-app.md#图片详情页)对应区域的布局实现方案一致。 |
 
 ## 示例代码
 

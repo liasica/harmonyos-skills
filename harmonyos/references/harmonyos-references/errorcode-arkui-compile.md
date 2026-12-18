@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 编译错误码
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > 错误码 > UI编译 > 编译错误码
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:17+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:69bf35de1857cf58644cd374dac0802f036b8658132dbf1bf83d8034dfedf679
+scraped_at: 2026-12-19T07:31:39+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:6c32bef433ee8d6b46b2962aa0305900cd000226637ce6b601eaf18cb01650e4
 ---
 
 **说明** 
@@ -28,7 +28,7 @@ content_hash: sha256:69bf35de1857cf58644cd374dac0802f036b8658132dbf1bf83d8034dfe
 
 **处理步骤**
 
-在struct内定义对应名称的监听函数即可。
+在struct内定义对应名称的回调函数即可。
 
 ## 10905101 @BuilderParam初始化异常
 
@@ -128,7 +128,7 @@ The property 'xxx' must specify a type.
 
 **错误描述**
 
-@ObjectLink装饰的变量类型需要是在ets文件中定义的被@Observed装饰的类或者联合类型。
+@ObjectLink装饰的变量类型需要是被@Observed装饰的类或者通过makeV1Observed初始化的类。
 
 **可能原因**
 
@@ -218,11 +218,11 @@ The inner decorator 'xxx' cannot be used together with custom decorator.
 
 **错误描述**
 
-@State等内置组件装饰器不能和自定义装饰器一起使用。
+@State等状态变量装饰器不能和自定义装饰器一起使用。
 
 **可能原因**
 
-自定义装饰器与@State等内置组件装饰器一起装饰变量导致报错。
+自定义装饰器与@State等状态变量装饰器一起装饰变量导致报错。
 
 **处理步骤**
 
@@ -646,7 +646,7 @@ V2组件不可使用可选符号传入子组件定义的@Param装饰的变量。
 
 **错误信息**
 
-'@Required' decorated 'xxx' must be initialized through the component constructor.
+'@Require' decorated 'xxx' must be initialized through the component constructor.
 
 **错误描述**
 
@@ -722,7 +722,7 @@ In a struct decorated with '@ComponentV2', '@Require' can only be used with '@Pa
 
 **错误描述**
 
-V2组件中，@Require只能与特定装饰器一起使用。
+V2组件中，@Require只能与@Param装饰器一起使用。
 
 **可能原因**
 
@@ -730,7 +730,7 @@ V2组件中，@Require只能与特定装饰器一起使用。
 
 **处理步骤**
 
-添加特定装饰器与@Require一起搭配使用即可。
+添加@Param装饰器与@Require一起搭配使用即可。
 
 ## 10905326 V2场景@Once校验异常
 
@@ -1384,7 +1384,7 @@ The 'xxx' decorator can decorate only member variables of a class.
 
 **错误信息**
 
-A function can only be decorated by one of the '@AnimatedExtend', '@Builder', '@Extend', '@Styles', '@Concurrent' and '@Sendable''.
+A function can only be decorated by one of the '@AnimatedExtend', '@Builder', '@Extend', '@Styles', '@Concurrent' and '@Sendable'.
 
 **错误描述**
 

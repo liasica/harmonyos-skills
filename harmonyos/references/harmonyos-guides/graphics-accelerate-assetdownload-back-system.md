@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: extension系统托管下载
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏资源加速服务 > 资源包后台下载 > 系统后台下载资源包 > extension系统托管下载
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:00+08:00
+scraped_at: 2026-12-19T07:28:25+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:dd01fafc400d445f46629efc5251d79b0b1c3c0fe4234711347028b9b21c4f4b
+content_hash: sha256:05e55ddd7f1dce6755e0627e63919e41bf82260575ea87f016a7017e278453b5
 ---
 
 用户在应用市场安装游戏后、或更新游戏后、设备满足闲时条件时，在游戏未启动状态下，若检测到该游戏有资源包需要更新，将使用**系统下载器**（游戏资源加速服务）自动下载资源包。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/rQf3ad4JRTaCtJe_5lhUpA/zh-cn_image_0000002834385899.png?HW-CC-KV=V1&HW-CC-Date=20261215T145759Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DBC209FB37D86A256A17E75B394B091EE61DAC6BBC18AF4184378A5683E4B09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/VDIH4nfYSRuWjlG-UUFLaw/zh-cn_image_0000002810364682.png?HW-CC-KV=V1&HW-CC-Date=20261218T232824Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D4F17F90FDD647D63C70276F703AEA76130DF40D6F9B2E75CCAB4030C3BA6F4)
 
 1. 用户在应用市场安装游戏后、用户在应用市场更新游戏后、系统检测到用户设备符合闲时条件时，游戏资源加速服务开启资源包后台下载。
 2. 游戏资源加速服务从AppGallery Connect获取相关资源下载配置信息，例如下载类型、CDN类型、 manifestUrl、域名白名单等。具体资源下载配置信息请参见[发布资源包下载任务](graphics-accelerate-assetdownload-release.md)。

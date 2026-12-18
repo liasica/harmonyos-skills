@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/remote-voip-c
 title: 外设VoIP通话控制
 breadcrumb: 指南 > 应用服务 > Call Service Kit（通话服务） > 外设VoIP通话控制
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:30+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:c04f680649146566216bb40bb54d049e42d9f9acf0e432a94c73b06d34e1c05d
+scraped_at: 2026-12-19T07:28:31+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:4569daad8b9e02e71a8fffd9546623f6c0087e2fbb854f56a04efc9deb229b9a
 ---
 
 ## 场景介绍
@@ -31,7 +31,7 @@ content_hash: sha256:c04f680649146566216bb40bb54d049e42d9f9acf0e432a94c73b06d34e
 
 ### 设备限制
 
-本端设备：支持HarmonyOS 7及以上的Phone、Tablet、PC/2in1、Wearable设备。
+本端设备：支持HarmonyOS 7及以上的Phone、Tablet、PC/2in1、Wearable、Car设备。
 
 ## 接口说明
 

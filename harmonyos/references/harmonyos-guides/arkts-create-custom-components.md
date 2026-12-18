@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-create-
 title: 创建自定义组件
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 自定义组件 > 创建自定义组件
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:57+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:2240addd5f760302cbc927b9d27911822e2ee808eca68fb4cb59315286a3665b
+scraped_at: 2026-12-19T07:27:08+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f222bc5ff31271da222311e5a866c1b2ef1deed015e8d2e8f8c17be855b7e2c8
 ---
 
 在ArkUI中，UI显示的内容均为组件，由框架直接提供的称为系统组件，由开发者定义的称为自定义组件。进行UI界面开发时，不仅要组合使用系统组件，还需考虑代码的可复用性、业务逻辑与UI的分离，以及后续版本的演进等因素。因此，将UI和部分业务逻辑封装成自定义组件是不可或缺的能力。
@@ -69,7 +69,7 @@ struct ParentComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/kpUrFblUSnq6GjmFMAJBUA/zh-cn_image_0000002834464261.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=539EF7D7AE09A0BA523CCFEE5B4E2EC41E55F4079119F304A6B6F6F7965578CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/PQ0KNGMEQtqxp8ZhDUOqzw/zh-cn_image_0000002838522947.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232707Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE9D3AE556D456C62E6015EEB5AC1E722016ABAA08189E96B3728E01B4981638)
 
 要完全理解上面的示例，需要了解自定义组件的以下概念定义，本文将在后面的小节中介绍：
 
@@ -196,7 +196,7 @@ struct MyComponent {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/bC0RqnSHSCu72uyqHU8edg/zh-cn_image_0000002806144508.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=C231C31BCD77418C225E67995162770DBCE71C9BE90C52D714BC559FCBBC9087)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/ngTph8KNTR6yGkJEBCqtTA/zh-cn_image_0000002810523042.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232707Z&HW-CC-Expire=31536000000&HW-CC-Sign=E60670E44E2D4817774ED329B23C46B017EA8CFC053AB1036E47552F54727D67)
 
 除非特别说明，@ComponentV2装饰的自定义组件将与@Component装饰的自定义组件保持相同的行为。
 
@@ -260,7 +260,7 @@ struct MyComponent {
 | [@State](arkts-state.md) | 必选 | 可选，传入非undefined值时使用传入值，否则使用本地默认值。 |
 | [@Prop](arkts-prop.md) | 可选 | 可选，无本地默认值时必选，传入非undefined值时使用传入值，否则使用本地默认值。 |
 | [@Link](arkts-link.md) | 不支持 | 必选，需传入状态变量。 |
-| [@ObjectLink](arkts-observed-and-objectlink.md) | 不支持 | 必选，需传入[@Observed](arkts-observed-and-objectlink.md)装饰的class实例（API version 19起可传入复杂类型）。 |
+| [@ObjectLink](arkts-observed-and-objectlink.md) | 不支持 | 必选，需传入[@Observed](arkts-observed-and-objectlink.md)装饰的class实例（API version 19起可传入class，interface和内置类型：Array、Map、Set、Date）。 |
 | [@Provide](arkts-provide-and-consume.md) | 必选 | 可选，传入非undefined值时使用传入值，否则使用本地默认值。 |
 | [@Consume](arkts-provide-and-consume.md) | 不支持（API version 20起可选） | 不支持，通过别名/变量名匹配@Provide初始化。 |
 | [@StorageProp](arkts-appstorage.md#storageprop) | 必选 | 不支持，通过[AppStorage](arkts-appstorage.md)对应key初始化。 |
@@ -313,7 +313,7 @@ struct ParentComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/6illuRMbSxm6vJ14bQNk2Q/zh-cn_image_0000002834384267.png?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=8995BFFC256B8D36586C98FB2CBC7B7A1F1AC31AC8AFB9FD3EB91005A0103E71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/6ujKPGvOR9iDhAE7g7807Q/zh-cn_image_0000002838482977.png?HW-CC-KV=V1&HW-CC-Date=20261218T232707Z&HW-CC-Expire=31536000000&HW-CC-Sign=897044A2CA661C49D6DDD90305946377752F4F96877F769590BC34187F60837D)
 
 以下示例代码将父组件中的函数传递给子组件，并在子组件中调用。
 
@@ -358,7 +358,7 @@ struct Son {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/7wz9DMeoTNG0swyOuungPw/zh-cn_image_0000002805984576.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBB36FA71FAFEB054480E2236672AEC0251444E0B9BE8CDDB8AE4C73463A2B8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/eeQfl3YeTYeljHa-fiWrkA/zh-cn_image_0000002810363050.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232707Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B9C3BBE3E5A19645B7F2E8E556829BD7A7F12C3E75737FDBBCA32A322946679)
 
 ## build()函数实现规则
 
@@ -549,7 +549,7 @@ struct Son {
 
   在ArkUI状态管理中，状态驱动UI更新。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/YdQyV0AtTCi8uyE100zHpw/zh-cn_image_0000002834464263.png?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0AF6F1FC3A68A245EFB21E1BCC135242618B0F8FDE64B242F8294AC4F5C613E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/BYhoOyMCRkG7BLr2UZ8ObA/zh-cn_image_0000002838522949.png?HW-CC-KV=V1&HW-CC-Date=20261218T232707Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA8403208D7771844F9CC157A461D03B3376C9EBBA7F53C57F109CD6FF5F3333)
 
   所以，不能在自定义组件的build()或@Builder方法里直接改变状态变量，这可能会造成循环渲染的风险。Text(`${this.count++}`)在全量更新或最小化更新会产生不同的影响：
 
@@ -611,7 +611,7 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/1IMBuDjdStmceJcl01cbHA/zh-cn_image_0000002806144510.png?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C4957D745C092407D1A8010486BBAD8731DFEFCA158216C9A5BCFF19886FBA0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/FT8lBt7eRxObXBYSCux46A/zh-cn_image_0000002810523044.png?HW-CC-KV=V1&HW-CC-Date=20261218T232707Z&HW-CC-Expire=31536000000&HW-CC-Sign=28BC3E421F6CAE3121B1E417B4EF9EA89F2966A9CB5E1EAA29AD39EC747F618F)
 
 **说明** 
 
@@ -852,7 +852,7 @@ struct ExtraIndex {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/mdNOXyXVST6Lv2gR-NJ9DQ/zh-cn_image_0000002834384269.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D1E48F3C0EDEA3CF72FBD41D3AD80FC12158E51BAB65C907DCA4471D6085966)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/2dW5LM84SpOFgFtowVUBaw/zh-cn_image_0000002838482979.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232707Z&HW-CC-Expire=31536000000&HW-CC-Sign=0642A51EA6DFAEFDE68D631B4B0BF37A80251426ABE0B57C3010C53D98FEE147)
 
 ## 限制条件
 

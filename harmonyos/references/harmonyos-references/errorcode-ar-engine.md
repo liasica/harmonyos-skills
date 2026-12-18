@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: AR Engine错误码
 breadcrumb: API参考 > 图形 > AR Engine（AR引擎服务） > AR Engine错误码
 category: harmonyos-references
-scraped_at: 2026-09-10T06:28:45+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:f9f071433fab57cb593dbb16b9a178b91b350fcb7f3c6549dbfe628b6c8c270e
+scraped_at: 2026-12-19T07:34:06+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:a8e86d53db75131ac1053c92afe35e8dcdce5a4497e7ae49696c7d93db03b4ee
 ---
 
 **说明** 
@@ -212,11 +212,11 @@ The number of images added exceeds the maximum.
 
 **可能原因**
 
-将图像到跟踪图像数据库超出了最大数量限制。
+将图像添加到跟踪图像数据库超出了最大数量限制。
 
 **处理步骤**
 
-排查应用在添加图像到跟踪图像数据库是否超过最大数量限制。
+排查应用在添加图像到跟踪图像数据库时是否超过最大数量限制。
 
 1. 如果使用ArkTS开发，最大数量限制可以通过[ARAugmentedImageDatabase.getCapacity](arengine-api-arengine.md#araugmentedimagedatabasegetcapacity)获取，数据库中已经存储的图像数量可通过[ARAugmentedImageDatabase.getImageCount](arengine-api-arengine.md#araugmentedimagedatabasegetimagecount)获取。
 2. 如果使用C/C++开发，最大数量限制可以通过[HMS\_AREngine\_ARAugmentedImageDatabase\_GetCapacity](arengine-capi-arengine.md#hms_arengine_araugmentedimagedatabase_getcapacity)获取，数据库中已经存储的图像数量可通过[HMS\_AREngine\_ARAugmentedImageDatabase\_GetImageCount](arengine-capi-arengine.md#hms_arengine_araugmentedimagedatabase_getimagecount)获取。

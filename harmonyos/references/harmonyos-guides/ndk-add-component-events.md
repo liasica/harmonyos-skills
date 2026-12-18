@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-add-compo
 title: 添加事件监听
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (基于NDK构建UI) > 添加事件响应 > 添加事件监听
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:17+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ff21db0b8275900d6b2c270065340d745079f8938ebf44a33e09e28cd48c17e6
+scraped_at: 2026-12-19T07:27:20+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:3c401d432f8adf313ea881b98c246aea20591e45819894becb618dc0d4fbc58e
 ---
 
 NDK接口为组件提供了事件监听能力。本文介绍组件事件监听、布局和绘制送显事件监听以及深浅色变更事件监听的使用方法。
@@ -271,6 +271,7 @@ nodeAPI->unregisterNodeEventReceiver();
                        auto type = OH_ArkUI_UIInputEvent_GetAction(uiInputEvent);
                        onTouch_(type, x, y);
                    }
+                   break;
                }
                case NODE_EVENT_ON_DISAPPEAR: {
                    if (onDisappear_) {
@@ -697,10 +698,10 @@ void onColorModeChange(ArkUI_SystemColorMode colorMode, void *userData)
     ColorModeInfo* info = static_cast<ColorModeInfo*>(userData);
     if (colorMode == ARKUI_SYSTEM_COLOR_MODE_LIGHT) {
         OH_LOG_Print(LOG_APP, LOG_INFO, LOG_PRINT_DOMAIN, "[Sample_NdkAddInteractionEvent]",
-                     "NdkAddInteractionEvent_Light mode: ", info->lightMsg);
+                     "NdkAddInteractionEvent_Light mode: %{public}s", info->lightMsg);
     } else if (colorMode == ARKUI_SYSTEM_COLOR_MODE_DARK) {
         OH_LOG_Print(LOG_APP, LOG_INFO, LOG_PRINT_DOMAIN, "[Sample_NdkAddInteractionEvent]",
-                     "NdkAddInteractionEvent_Dark mode: ", info->darkMsg);
+                     "NdkAddInteractionEvent_Dark mode: %{public}s", info->darkMsg);
     }
 }
 

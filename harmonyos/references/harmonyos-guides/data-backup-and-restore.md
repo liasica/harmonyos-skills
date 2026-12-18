@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-backup-a
 title: 数据库备份与恢复 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 数据可靠性与安全性 > 数据库备份与恢复 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:05+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:83185c0870878b75227f6c02c36e00b373a075e4342c62165e7b0824cd16ff13
+scraped_at: 2026-12-19T07:27:04+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:93974db9478d5b0949373a6ee729e5a9282cf8ae82665c2498261a88d8cc148b
 ---
 
 ## 场景介绍
@@ -49,7 +49,7 @@ content_hash: sha256:83185c0870878b75227f6c02c36e00b373a075e4342c62165e7b0824cd1
    ```
 
    ```typescript
-   public CreateKvManager = (() => {
+   public createKvManager = (() => {
      Logger.info('CreateKvManager start');
      if (typeof (kvManager) === 'undefined') {
        const kvManagerConfig: distributedKVStore.KVManagerConfig = {
@@ -70,7 +70,7 @@ content_hash: sha256:83185c0870878b75227f6c02c36e00b373a075e4342c62165e7b0824cd1
    ```
 
    ```typescript
-   public GetKvStore = (() => {
+   public getKvStore = (() => {
      Logger.info('GetKvStore start');
      if (kvManager === undefined) {
        Logger.info('KvManager not initialized');
@@ -127,7 +127,7 @@ content_hash: sha256:83185c0870878b75227f6c02c36e00b373a075e4342c62165e7b0824cd1
 2. 使用put()方法插入数据。
 
    ```typescript
-   public Put = (() => {
+   public put = (() => {
      Logger.info('Put start');
      if (kvStore === undefined) {
        Logger.info('Put: kvStore not initialized');
@@ -153,7 +153,7 @@ content_hash: sha256:83185c0870878b75227f6c02c36e00b373a075e4342c62165e7b0824cd1
 3. 使用backup()方法备份数据。
 
    ```typescript
-   public Backup = (() => {
+   public backup = (() => {
      Logger.info('Backup start');
      if (kvStore === undefined) {
        Logger.info('Backup: kvStore not initialized');
@@ -177,7 +177,7 @@ content_hash: sha256:83185c0870878b75227f6c02c36e00b373a075e4342c62165e7b0824cd1
 4. 使用delete()方法删除数据（模拟意外删除、篡改场景）。
 
    ```typescript
-   public Delete = (() => {
+   public delete = (() => {
      Logger.info('DeleteData start');
      if (kvStore === undefined) {
        Logger.info('DeleteData: kvStore not initialized');
@@ -201,7 +201,7 @@ content_hash: sha256:83185c0870878b75227f6c02c36e00b373a075e4342c62165e7b0824cd1
 5. 使用restore()方法恢复数据。
 
    ```typescript
-   public Restore = (() => {
+   public restore = (() => {
      Logger.info('Restore start');
      if (kvStore === undefined) {
        Logger.info('Restore: kvStore not initialized');
@@ -225,7 +225,7 @@ content_hash: sha256:83185c0870878b75227f6c02c36e00b373a075e4342c62165e7b0824cd1
 6. 当本地设备存储空间有限或需要重新备份时，还可使用deleteBackup()方法删除备份，释放存储空间。
 
    ```typescript
-   public DeleteBackup = (() => {
+   public deleteBackup = (() => {
      Logger.info('DeleteBackup start');
      if (kvStore === undefined) {
        Logger.info('DeleteBackup: kvStore not initialized');

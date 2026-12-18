@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: RotationGesture
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 手势处理 > 基础手势 > RotationGesture
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:59+08:00
+scraped_at: 2026-12-19T07:30:41+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:a84bc43bc12c66f696d9a828bb192e63e51b1d3b738449ca3610da864eb843af
+content_hash: sha256:10d0cb5ff129ec4346d69bcc2509d42948472014e700fbbe2d7c463f68c87a5f
 ---
 
 用于触发旋转手势，最少需要2指，最多5指，最小角度变化为1度，适用于需要识别用户多指旋转操作并实现旋转类交互的场景。该手势不支持通过触控板双指旋转操作触发。
@@ -184,4 +184,4 @@ struct RotationGestureExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/tt1h9fpIS-GyWoyopNW5iQ/zh-cn_image_0000002834386897.png?HW-CC-KV=V1&HW-CC-Date=20261215T145958Z&HW-CC-Expire=31536000000&HW-CC-Sign=9557443FE5908C5C435314DE38AAEEF5AC214672FF036D1D1B2EDAAE7DB54627)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/lESRnTp0QtyIlszQOzH9yg/zh-cn_image_0000002810365670.png?HW-CC-KV=V1&HW-CC-Date=20261218T233040Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FF647AB27C172464B655F2383F24455FBF95DCC4956B8241EEFC389C196CE86)

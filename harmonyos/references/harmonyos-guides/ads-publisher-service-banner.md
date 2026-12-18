@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ads-publisher
 title: 横幅广告
 breadcrumb: 指南 > 应用服务 > Ads Kit（广告服务） > 流量变现服务开发 > 横幅广告
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:03+08:00
+scraped_at: 2026-12-19T07:28:28+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:88bd5f0225dd219cd81245f7123ba590dd7f36ea71941de721c0888dcb027601
+content_hash: sha256:7a043963c9162a275c345f417b032ba8a13d741c49de27b8ee80cb7c7766f7ec
 ---
 
 ## 场景介绍
 
 横幅广告又名Banner广告，是在应用程序顶部、中部或底部占据一个位置的矩形图片，广告内容每隔一段时间会自动刷新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Qdz66CeATOiVrKKC8dEJjg/zh-cn_image_0000002834385955.png?HW-CC-KV=V1&HW-CC-Date=20261215T145802Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0E5366A8457FFA15638336D06CF36278E9C38A081F4EAA746E96570E559BE55)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/dYVGBJa_Q7ibhPVj1D3Eew/zh-cn_image_0000002810364736.png?HW-CC-KV=V1&HW-CC-Date=20261218T232828Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7E371A609AB3ADA059CF7585A743A18D73B291C669229D3DF56CE64997E08BE)
 
 ## 约束与限制
 

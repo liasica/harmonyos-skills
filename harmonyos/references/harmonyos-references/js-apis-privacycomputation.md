@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-p
 title: "@ohos.security.privacyComputation (隐私计算)"
 breadcrumb: API参考 > 系统 > 安全 > Data Protection Kit（数据保护服务） > ArkTS API > @ohos.security.privacyComputation (隐私计算)
 category: harmonyos-references
-scraped_at: 2026-12-15T23:01:16+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:9daf2276afc2f4396b50bf141f56e075884197bba5ca2b42bebf9aa0acaff176
+scraped_at: 2026-12-19T07:32:10+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:f4b73ce7d26113ed8d7c2472165020985ad43dc58f1398698a8abb75b0d51a91
 ---
 
 本模块提供隐私保护的计算能力，包括隐私目标生成、隐私搜索、搜索结果检索等，可用于在不向对方透露原始数据与数据集内容的前提下完成数据比对与检索。
 
-一次完整的隐私计算包含三个步骤：发起端调用[genPrivacyTarget()](js-apis-privacycomputation.md#privacycomputationgenprivacytarget)生成隐私目标，响应端调用[privacySearch()](js-apis-privacycomputation.md#privacycomputationprivacysearch)执行隐私搜索并返回结果密文，发起端调用[getSearchResult()](js-apis-privacycomputation.md#privacycomputationgetsearchresult)解密结果密文得到匹配结果及响应端的原始附加值。
+一次完整的隐私计算包含三个步骤：发起端调用[genPrivacyTarget()](js-apis-privacycomputation.md#privacycomputationgenprivacytarget)生成隐私目标，响应端调用[privacySearch()](js-apis-privacycomputation.md#privacycomputationprivacysearch)执行隐私搜索并返回结果密文，发起端调用[getSearchResult()](js-apis-privacycomputation.md#privacycomputationgetsearchresult)解密结果密文得到匹配结果及响应端的原始附加值。本功能建议用于即时场景，不建议生成隐私目标和解密结果密文之间存在过长的时间间隔。
 
 **起始版本**：26.0.1
 

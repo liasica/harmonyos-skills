@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-variabl
 title: 视频可变帧率
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码 > 视频可变帧率
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:47+08:00
+scraped_at: 2026-12-19T07:28:10+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:2a1b241cb664a5c6f6756048cb3e58ab577c8bdeaff13a5c9ffc5d13a68dba97
+content_hash: sha256:f4a8a4a4b6eed482e8cb7e0585924af1934d1a299ed69fb3fb022bb6c2c92fa9
 ---
 
 从API version 15开始，支持视频可变帧率（Variable Refresh Rate，VRR）能力。VRR是一种在播放过程中根据视频内容动态调整屏幕刷新率、在保障流畅度的基础上节省屏幕显示功耗的视频播放特性。
@@ -16,7 +16,7 @@ content_hash: sha256:2a1b241cb664a5c6f6756048cb3e58ab577c8bdeaff13a5c9ffc5d13a68
 
 适用于视频源帧率大于30fps的高帧率播放场景；视频帧率小于或等于30fps的场景建议以30Hz的刷新率运行。下图以播放一段60fps的视频为例，算法根据视频内容实时调整屏幕刷新率，调节过程中，当刷新率小于视频帧率时，会通过丢帧（显示前丢弃部分视频帧）使送显帧率与屏幕刷新率匹配，从而节省功耗。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Enqb88iwSn6TTRjVC6bMJg/zh-cn_image_0000002834385667.png?HW-CC-KV=V1&HW-CC-Date=20261215T145747Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DCFEB7D8C8B0784A4D0C9CEBAEF7F659B4252EB0DEBD72A25DF6F4AB4B13BBD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/zDBzcpKtTqSlNj7tZAPeNw/zh-cn_image_0000002810364452.png?HW-CC-KV=V1&HW-CC-Date=20261218T232810Z&HW-CC-Expire=31536000000&HW-CC-Sign=859227FDDF8FD29C66B5999A02339B44DF03306DE46945505A7D357FF1412580)
 
 ## 约束与限制
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uniform-data-
 title: 标准化数据类型 (C/C++)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 标准化数据定义 > 标准化数据类型 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b181c9faf77a85a498323a8bf87562a5ca473e83e211b7d11afb147079756031
+scraped_at: 2026-12-19T07:27:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:3b1ae7d5490ecacc81101e72cf843e64741e80a8e17d5d9de5df9ec2eb29c6c3
 ---
 
 ## 场景介绍
@@ -43,13 +43,9 @@ libudmf.so, libhilog_ndk.z.so
 ## 引用头文件
 
 ```
-#include <cstdio>
-#include <cstring>
 #include <database/udmf/utd.h>
 #include <database/udmf/uds.h>
 #include <database/udmf/udmf.h>
-#include <database/udmf/udmf_meta.h>
-#include <database/udmf/udmf_err_code.h>
 #include <hilog/log.h>
 
 #undef LOG_TAG

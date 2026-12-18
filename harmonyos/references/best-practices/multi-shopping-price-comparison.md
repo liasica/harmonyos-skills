@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-shopping-
 title: 多设备购物比价界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备购物比价界面
 category: best-practices
-scraped_at: 2026-12-16T17:15:19+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:9255cf888dd1535557cbe6b5cad2d1549999098740aecf453b27ae850d9ba37a
+scraped_at: 2026-12-19T07:35:27+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:fcdae96b447944820119b74a6b66aa0644dbf45756c034e9619b68e49f734f3b
 ---
 
 ## 概述
@@ -22,15 +22,15 @@ content_hash: sha256:9255cf888dd1535557cbe6b5cad2d1549999098740aecf453b27ae850d9
 
 下文将从UX设计、架构设计、页面开发三个方面，系统介绍购物应用在实际开发中的最佳实践，为开发者提供可借鉴的实现思路。
 
-* [UX设计](multi-shopping-price-comparison.md#section23951509373)：介绍购物应用的交互逻辑和通用设计要点，可供同类购物应用开发者直接参考复用。
-* [工程管理](multi-shopping-price-comparison.md#section189781175313)：基于分层架构搭建“一多”应用代码工程，以清晰的目录结构明确各层逻辑，同时针对购物业务场景提供适配的工程配置方案。
-* [移动端页面](multi-shopping-price-comparison.md#section1731674118398)和[电脑端页面](multi-shopping-price-comparison.md#section121051857195719)：按照实际应用开发流程，以页面为基本单元，分别讲解不同设备端页面在窗口适配、页面开发、交互开发及功能开发等环节的设计思路与具体实现方法。
+* [UX设计](multi-shopping-price-comparison.md#ux设计)：介绍购物应用的交互逻辑和通用设计要点，可供同类购物应用开发者直接参考复用。
+* [工程管理](multi-shopping-price-comparison.md#工程管理)：基于分层架构搭建“一多”应用代码工程，以清晰的目录结构明确各层逻辑，同时针对购物业务场景提供适配的工程配置方案。
+* [移动端页面](multi-shopping-price-comparison.md#移动端页面)和[电脑端页面](multi-shopping-price-comparison.md#电脑端页面)：按照实际应用开发流程，以页面为基本单元，分别讲解不同设备端页面在窗口适配、页面开发、交互开发及功能开发等环节的设计思路与具体实现方法。
 
 ## UX设计
 
 购物比价应用的UX设计可参考[电商购物类](../design-guides/responsive-design-examples5-0000001930419478.md)多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/3kt16alFSrqHXQak7gnCnQ/zh-cn_image_0000002806948268.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=64993CF0B1B80590615633A564DD6E685231261C2130671485FA36670E249463 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/UXsSAfxrSCyHoF-2DsTUkg/zh-cn_image_0000002810491802.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB1D0A42936FE51D687BD277A1690C640C1A7731635B17CB99C65B029D8DAFC8)
 
 ## 工程管理
 
@@ -164,7 +164,7 @@ content_hash: sha256:9255cf888dd1535557cbe6b5cad2d1549999098740aecf453b27ae850d9
 | 1 | 顶部搜索框 | 在sm断点下占满行宽，在md、lg、xl断点下设置justifyContent属性为End。 |
 | 2 | 侧边导航 | 使用[Navigation](../harmonyos-references/ts-basic-components-navigation.md)组件实现，设置mode属性为Split分栏显示，使用navBarWidthRange约束不同断点下的固定导航栏宽度。 |
 | 3 | 广告卡片 | 使用[Swiper](../harmonyos-references/ts-container-swiper.md)组件实现，设置displayCount在不同断点下为1、2、3设定在不同横向断点窗口下卡片展示的个数，同时在md断点下设置nextMargin露出后边距，实现自适应布局的占比能力。 |
-| 4 | 商品小图 | 使用[List](../harmonyos-references/ts-container-list.md)组件和[栅格](bpta-multi-device-responsive-layout.md#section1061332817545)布局实现每行显示固定个数的商品图。 |
+| 4 | 商品小图 | 使用[List](../harmonyos-references/ts-container-list.md)组件和[栅格](bpta-multi-device-responsive-layout.md#栅格)布局实现每行显示固定个数的商品图。 |
 
 ### 商品详情页
 
@@ -187,7 +187,7 @@ content_hash: sha256:9255cf888dd1535557cbe6b5cad2d1549999098740aecf453b27ae850d9
 
 商品详情页在折叠屏上提供分屏功能，满足用户同时查看两个商品详细参数进行比价的需求。分屏功能通过创建新的UIAbility并设置窗口显示为分屏模式实现。分屏后，左右屏幕的宽度比例为1:1。双折叠上的效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/prkW1VIhQtGRVCq-jk2jnA/zh-cn_image_0000002807108178.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B24D98A5E2B5170851DF609FB0110B0D395A3E357DA847857A92778E2A95893 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/q6pu0lYDTuml-GsJMBEasg/zh-cn_image_0000002838651717.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=20E8DF2958CC76E4AE45749CBE816C396BDE81ACA04FCC4CFC4BDE6D0C7A0752)
 
 ### 商品支付页
 
@@ -211,9 +211,9 @@ content_hash: sha256:9255cf888dd1535557cbe6b5cad2d1549999098740aecf453b27ae850d9
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 直播内容 | 使用[Stack](../harmonyos-references/ts-container-stack.md)组件控制子组件的显示层级，在sm断点下aspectRatio属性控制直播图片等比放大实现自适应能力的缩放能力，在md和lg断点下固定大小，同[商品详情页商品大图](multi-shopping-price-comparison.md#section112893356386)。 |
+| 1 | 直播内容 | 使用[Stack](../harmonyos-references/ts-container-stack.md)组件控制子组件的显示层级，在sm断点下aspectRatio属性控制直播图片等比放大实现自适应能力的缩放能力，在md和lg断点下固定大小，同[商品详情页商品大图](multi-shopping-price-comparison.md#商品详情页)。 |
 | 2 | 直播弹幕及推荐商品 | 使用[Stack](../harmonyos-references/ts-container-stack.md)组件和[List](../harmonyos-references/ts-container-list.md)组件实现，在sm和md断点下呈上下结构，两个列表显示在下方，在lg断点下呈左右结构，显示在两侧并尾部对齐。 |
-| 3 | 发表弹幕 | 使用[TextInput](../harmonyos-references/ts-basic-components-textinput.md)组件实现，设置layoutWeight实现自适应布局拉伸能力，同[首页顶部页签及搜索框](multi-shopping-price-comparison.md#section1976644133811)。 |
+| 3 | 发表弹幕 | 使用[TextInput](../harmonyos-references/ts-basic-components-textinput.md)组件实现，设置layoutWeight实现自适应布局拉伸能力，同[首页顶部页签及搜索框](multi-shopping-price-comparison.md#首页)。 |
 
 ### 直播侧边面板页
 
@@ -225,7 +225,7 @@ content_hash: sha256:9255cf888dd1535557cbe6b5cad2d1549999098740aecf453b27ae850d9
 | 侧边面板-支付页 |  |  |  |
 
 * 侧边面板-商品详情页，在sm断点下显示半模态，在md和lg断点下使用Row组件呈左右布局，设置layoutWeight属性实现自适应布局的占比能力。在md断点时商品详情与侧边面板宽度为1:1，在lg断点时为5:3。
-* 观察直播侧边面板-口袋宝贝页和支付页的设计，在sm断点下使用[半模态转场](../harmonyos-references/ts-universal-attributes-sheet-transition.md)为组件绑定半模态页面，同[商品支付页](multi-shopping-price-comparison.md#section1965713469388)，在md和lg断点下使用Row组件呈左右布局，设置layoutWeight属性实现自适应布局的占比能力。
+* 观察直播侧边面板-口袋宝贝页和支付页的设计，在sm断点下使用[半模态转场](../harmonyos-references/ts-universal-attributes-sheet-transition.md)为组件绑定半模态页面，同[商品支付页](multi-shopping-price-comparison.md#商品支付页)，在md和lg断点下使用Row组件呈左右布局，设置layoutWeight属性实现自适应布局的占比能力。
 
 ## 电脑端页面
 
@@ -238,17 +238,18 @@ content_hash: sha256:9255cf888dd1535557cbe6b5cad2d1549999098740aecf453b27ae850d9
 
 * 窗口模式
 
-  购物比价应用在电脑端上支持全屏和自由窗口两种模式，具体实现可参考[窗口模式](bpta-multi-device-window-mode.md)。应用内监听窗口尺寸变化，[通过断点刷新UI](bpta-multi-device-responsive-layout.md#section175001836203617)，即可自动适配全屏和自由窗口模式下的布局。
+  购物比价应用在电脑端上支持全屏和自由窗口两种模式，具体实现可参考[窗口模式](bpta-multi-device-window-mode.md)。应用内监听窗口尺寸变化，[通过断点刷新UI](bpta-multi-device-responsive-layout.md#通过断点刷新ui)，即可自动适配全屏和自由窗口模式下的布局。
 * 窗口沉浸式
 
   根据UX设计规范，需要实现全屏和自由窗口下的沉浸式效果，具体实现可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)。全屏模式下，通过[window.setWindowLayoutFullscreen()](../harmonyos-references/arkts-apis-window-window.md#setwindowlayoutfullscreen9)实现沉浸式。自由窗口模式下，通过[window.setWindowDecorVisible(false)](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)隐藏标题栏，仅保留右上角三键，使页面内容延伸至标题栏区域，实现沉浸式显示效果。
 
 ### 首页
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/fJIVZO1KSnK7hIfsFMROFQ/zh-cn_image_0000002806948264.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8714EA9961065DD5AB34CF031315F5584485ABB96FB836B96F3BAB0380052D1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/8MD3lV_tSVChEVImjhnFKA/zh-cn_image_0000002838771747.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=574558C6AE58EB417C07B7A036FAC2F339BAF078E72C70D7C7765EA1862781F8)
 
 使用[Navigation](../harmonyos-references/ts-basic-components-navigation.md)代替[HdsTabs](../harmonyos-references/ui-design-hdstabs.md)作为导航，其余feature层代码复用，自由窗口的布局会复用断点进行适配，可以使自由窗口无论何时都有较好的布局效果。
 
 ## 示例代码
 
-[多设备购物比价界面](https://gitcode.com/HarmonyOS_Samples/MultiShoppingPriceComparison)
+* [多设备购物比价界面](https://gitcode.com/HarmonyOS_Samples/MultiShoppingPriceComparison)
+* 前往[HMOS代码工坊](https://gitcode.com/HarmonyOS_Samples/sample_in_harmonyos)APP体验更多案例效果

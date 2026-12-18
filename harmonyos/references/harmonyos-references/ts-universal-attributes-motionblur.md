@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 运动模糊
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 视效与模糊 > 运动模糊
 category: harmonyos-references
-scraped_at: 2026-12-15T22:59:55+08:00
+scraped_at: 2026-12-19T07:30:38+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:54d2b9918128173ce0e2defc02a68fa8f65b5d7838e7ee07c8dafbf136bd66eb
+content_hash: sha256:856f3f6c1e91de9c6350be3bc891e23d07f37e1b78e1dc500e4e66708152c0d5
 ---
 
 设置组件由缩放大小或位移变化引起的运动过程中的运动模糊效果。需要与动画的[AnimateParam](ts-explicit-animation.md#animateparam对象说明)的onFinish参数配合使用。
@@ -155,4 +155,4 @@ struct MotionBlurTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/L84PcQlDSC6ScPJCEQfmIg/zh-cn_image_0000002806147066.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145955Z&HW-CC-Expire=31536000000&HW-CC-Sign=587A148A20072AC1AAC3FD6A8F535E312CA708830845EF8CAB9110FB7B5A5C84)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/Mj6q4jaMQZmS4WsIO2BmgQ/zh-cn_image_0000002838485527.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=58E8FC10F6879976B349C0D6983A6D820EB64B8920FCAD524D8637572A9A7F7B)

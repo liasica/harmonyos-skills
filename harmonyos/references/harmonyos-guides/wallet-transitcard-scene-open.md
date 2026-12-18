@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-transi
 title: 开通交通卡
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 交通卡 > 开发场景 > 开通交通卡
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:23+08:00
+scraped_at: 2026-12-19T07:28:53+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:6999aff7216772436f18c108bfc84160e91f221e02c5fa01fa0d2ed3fae0bfea
+content_hash: sha256:aa9eaf89e81e28d0f534584bda8591b75e371d9967a974952d7c4b709bde7752
 ---
 
 申请开通交通卡，将交通卡添加至钱包，实现公交、地铁等nfc刷卡能力。
@@ -14,7 +14,7 @@ content_hash: sha256:6999aff7216772436f18c108bfc84160e91f221e02c5fa01fa0d2ed3fae
 
 交通卡的开通过程分为：获取卡片开通入口、确认卡片是否支持添加、生成并支付订单和完成添卡四个步骤，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/xypZPRs2SYub1SR8BwlckA/zh-cn_image_0000002834386427.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CA0C19C5F61BFA48B3A56D6929A8E179D80F3A39A13D78ACE7491463E5BC491)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/AEc5JIYAQq-psBfg2-heBQ/zh-cn_image_0000002810365206.png?HW-CC-KV=V1&HW-CC-Date=20261218T232853Z&HW-CC-Expire=31536000000&HW-CC-Sign=4376F49DE33523208B4B518BA68950D05393EFBB8BCEF635202051D14F891E06)
 
 ## 开发步骤
 

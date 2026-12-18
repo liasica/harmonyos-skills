@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/obtain-suppor
 title: 查询支持的认证能力
 breadcrumb: 指南 > 系统 > 安全 > User Authentication Kit（用户认证服务） > 查询支持的认证能力
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:28+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:5909b8d3f258cee8cf8af332ac6344a32379d4b793d8a98cee967d5d4230f805
+scraped_at: 2026-12-19T07:27:47+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:2b81a96db88d805ad9107482be9a25ba0caa34bc5389cd1358d6d74fbf978b30
 ---
 
 不同的设备对于认证能力（人脸、指纹、口令、伴随设备）的支持性各有差异，开发者在发起认证前应当先查询当前设备支持的用户认证能力。
 
 ## 接口说明
 
-具体参数、返回值、错误码等描述，请参考对应的[userAuth.getAvailableStatus](../harmonyos-references/js-apis-useriam-userauth.md#userauthgetavailablestatus9)。
+具体参数、返回值、错误码等描述，请参考对应的[userAuth.getAvailableStatus()](../harmonyos-references/js-apis-useriam-userauth.md#userauthgetavailablestatus9)。
 
 | 接口名称 | 功能描述 |
 | --- | --- |
@@ -21,7 +21,7 @@ content_hash: sha256:5909b8d3f258cee8cf8af332ac6344a32379d4b793d8a98cee967d5d423
 ## 开发步骤
 
 1. [申请权限](prerequisites.md#申请权限)：ohos.permission.ACCESS\_BIOMETRIC。
-2. 指定认证类型（[UserAuthType](../harmonyos-references/js-apis-useriam-userauth.md#userauthtype8)）和认证等级（[AuthTrustLevel](../harmonyos-references/js-apis-useriam-userauth.md#authtrustlevel8)），调用[getAvailableStatus](../harmonyos-references/js-apis-useriam-userauth.md#userauthgetavailablestatus9)接口查询当前的设备是否支持相应的认证能力。
+2. 指定认证类型（[UserAuthType](../harmonyos-references/js-apis-useriam-userauth.md#userauthtype8)）和认证等级（[AuthTrustLevel](../harmonyos-references/js-apis-useriam-userauth.md#authtrustlevel8)），调用[getAvailableStatus()](../harmonyos-references/js-apis-useriam-userauth.md#userauthgetavailablestatus9)接口查询当前的设备是否支持相应的认证能力。
 
    认证可信等级的详细介绍请参见[认证可信等级划分原则](user-authentication-overview.md#生物认证可信等级划分原则)。
 

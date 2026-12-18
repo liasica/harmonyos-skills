@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-component
 title: Web组件长截图
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 处理网页内容 > Web组件长截图
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:13+08:00
+scraped_at: 2026-12-19T07:27:27+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:9079e760aa92cf31147a8f80fe43c792f446932df9e3d38e18967d964e89001e
+content_hash: sha256:7a24d8df5ce60995fc5431fdcaf542d6aaafc9bb58b78bd2f472f5efbe0cea3f
 ---
 
 ## 场景描述
@@ -16,7 +16,7 @@ Web组件的长截图功能可以对网页内容进行截图，旨在为用户�
 
 点击“一键截图”按钮即可完成整个网页的长截图，并可将截图保存至相册。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ojtZaeaAQcWd_gNT2WEjVA/zh-cn_image_0000002834385245.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145712Z&HW-CC-Expire=31536000000&HW-CC-Sign=340C288C48EF5122431C44699C78C741B2628D0A71F90314D949423482CE4591)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/KPBCD8NRQxObRnzSevTM-g/zh-cn_image_0000002810364032.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232726Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F7E08745EEBB9F5AA7FAE53373017C9A83C91C98214A023FA42838B1C061625)
 
 ## 功能实现
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-nav
 title: 开发实例
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 组件导航 > 开发实例
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:18+08:00
+scraped_at: 2026-12-19T07:27:33+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:40da4e17665decd1397fcb98813cc985099d4f6624d536b2fd251213d9021052
+content_hash: sha256:58e65fc50a5a872a1a5b24ac1ffde1d7230e93179b85c10cc914cdb6a421609f
 ---
 
 1. 在首页创建一级导航，适用于需要构建具有导航结构的主界面，支持动态标题栏样式切换与页面跳转功能。通过titleBar接口设置导航栏的内容和样式，包括标题、菜单项、返回按钮等元素。通过pushPath路由方法跳转至二级导航页面。
@@ -364,4 +364,4 @@ content_hash: sha256:40da4e17665decd1397fcb98813cc985099d4f6624d536b2fd251213d90
    }
    ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/RE5R5FPvSOqSYj5Kw-C7jw/zh-cn_image_0000002834385391.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145718Z&HW-CC-Expire=31536000000&HW-CC-Sign=C87C0EA6CCC471110F9CF2939C13B53508B25BEC650C005DCFFA41052AD30AAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/NuN75aZ0RFOlbAuvib4B4g/zh-cn_image_0000002810364178.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=62C0CFFACB8396B8E9126B07CDA0AAB12605E792CD49AE048D9A9F52CBE25DAA)

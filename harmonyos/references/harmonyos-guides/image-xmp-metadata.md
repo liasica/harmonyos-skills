@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-xmp-met
 title: 读取和编辑图片XMP元数据
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(ArkTS) > 图片元数据处理 > 读取和编辑图片XMP元数据
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ede3a3cedd96bf823eb39ed4099c2f5bea0415d6ae394592bd377fe568d9a131
+scraped_at: 2026-12-19T07:28:15+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:7c2664e205ca966572ce0b83f5a3a75468a816ee5fbfb7f0f15178ae73122482
 ---
 
 XMP（Extensible Metadata Platform，可扩展元数据平台）是一种用于描述数字资源（如图片、文档、音频等）元数据的标准格式。以XML为基础，允许为资源添加丰富的描述性信息，支持自定义命名空间和扩展。XMP元数据通常内嵌在JPEG、PNG、GIF、DNG、TIFF等格式图片中。
@@ -61,7 +61,7 @@ XMP（Extensible Metadata Platform，可扩展元数据平台）是一种用于�
      ```
 3. 编辑XMP元数据。
 
-   使用XMP路径定位到目标标签后，调用对应的方法进行编辑。例如：通过[setValue](../harmonyos-references/arkts-apis-image-xmpmetadata.md#setvalue)设置标签值，通过[getTag](../harmonyos-references/arkts-apis-image-xmpmetadata.md#gettag)获取标签值，通过[removeTag](../harmonyos-references/arkts-apis-image-xmpmetadata.md#removetag)删除标签。
+   使用XMP路径定位到目标标签后，调用对应的方法进行编辑。例如：通过[setValue](../harmonyos-references/arkts-apis-image-xmpmetadata.md#setvalue)设置标签值，通过[getTag](../harmonyos-references/arkts-apis-image-xmpmetadata.md#gettag)获取标签，通过[removeTag](../harmonyos-references/arkts-apis-image-xmpmetadata.md#removetag)删除标签。
 
    ```typescript
    async operateXMPMetadata(xmpMetadata: image.XMPMetadata): Promise<void> {

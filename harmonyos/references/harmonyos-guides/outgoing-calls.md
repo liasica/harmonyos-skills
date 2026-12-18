@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/outgoing-call
 title: 去电场景
 breadcrumb: 指南 > 应用服务 > Call Service Kit（通话服务） > 去电场景
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:06+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:bf632e6dd2ad8407ac3ab09498388f3a1b4dc4510345044a7a774d66dbcfb57b
+scraped_at: 2026-12-19T07:28:32+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:7ee40b4fa614efd628e906df50d37185d0dbc969e31c6366b585fe2a92dd1b01
 ---
 
 ## 场景介绍
@@ -26,11 +26,11 @@ content_hash: sha256:bf632e6dd2ad8407ac3ab09498388f3a1b4dc4510345044a7a774d66dbc
 
 ## 约束与限制
 
-去电场景支持Phone、Tablet设备，并从6.0.0(20)版本开始支持Wearable设备，6.1.1(24)版本开始支持PC/2in1设备。
+去电场景支持Phone、Tablet设备，并从API版本6.0.0(20)开始新增支持Wearable设备，API版本6.1.1(24)开始新增支持PC/2in1设备，API版本26.0.1开始新增支持Car设备。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/d1ab_ZpvRr2xrNArpZv3lQ/zh-cn_image_0000002805986340.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145805Z&HW-CC-Expire=31536000000&HW-CC-Sign=14B9619CE8199A16B3348C7B37503D3CD91D85DD412878074FEB7F86BE2D628F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/Wa5aQn7ySdis8QzXDgDylQ/zh-cn_image_0000002838524705.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232831Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BD3060A7BF49236A5FA0420ADDD4FD93FDAF839A7B68604972C9531DA94ECC5)
 
 ## 接口说明
 

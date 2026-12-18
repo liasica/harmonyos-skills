@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: CanvasGradient对象
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 画布组件 > CanvasGradient对象
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:24+08:00
+scraped_at: 2026-12-19T07:31:10+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:67e557606a6cd9fed576585e6af2d7743ec5ca23f0ca0b4e0b24794ba65abab6
+content_hash: sha256:938b27a761a9500dea3cc6072dba51e18eef9836e0373e3f5c62aed0123e0e7d
 ---
 
 **说明** 
@@ -52,4 +52,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/ez0-QKnLSEK8qcUiM91Igg/zh-cn_image_0000002805987912.png?HW-CC-KV=V1&HW-CC-Date=20261215T150024Z&HW-CC-Expire=31536000000&HW-CC-Sign=C896220542E010E546C31B466C61DF40E9DAB12940EDEE3876C4CDC2134C006D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/cJSwxnkBSkmCHtwz0F_dCA/zh-cn_image_0000002838526273.png?HW-CC-KV=V1&HW-CC-Date=20261218T233110Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EDD8F2582E7593FEC062A82169135B972C0347AA2740BBF654CAC02B63405CC)

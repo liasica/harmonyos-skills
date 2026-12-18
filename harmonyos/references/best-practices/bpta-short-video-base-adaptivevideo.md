@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-short-vide
 title: 全屏短视频缩放和沉浸
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 全屏短视频缩放和沉浸
 category: best-practices
-scraped_at: 2026-12-16T17:15:20+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:1f25dff9cbdbfe22d85ca827274c8f0ce502e19d582cef8266ef24a3628e9f23
+scraped_at: 2026-12-19T07:35:30+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:c3cfd4943b9f75aa3e0a3bc980312d5eefcd57c2f42ea491c364138efc05b9dd
 ---
 
 ## 概述
@@ -14,10 +14,10 @@ content_hash: sha256:1f25dff9cbdbfe22d85ca827274c8f0ce502e19d582cef8266ef24a3628
 
 对此，[多设备场景库](https://gitcode.com/HarmonyOS_Samples/MultiDeviceLibrary)提供了完整的适配方案，能够使短视频页面在遵循当前主流沉浸和旋转规则的同时，达到多端一致的观感体验，简化短视频页面开发。下文将介绍多设备场景库支持的短视频页面开发适配场景，主要内容如下：
 
-1. [短视频沉浸](bpta-short-video-base-adaptivevideo.md#section2355143519245)：介绍短视频布局场景层、视频填充层的规则逻辑。
-2. [短视频旋转](bpta-short-video-base-adaptivevideo.md#section1689619568351)：介绍用户改变设备的持握方向时，短视频常规播放及横屏视频全屏播放两种场景的旋转策略。
-3. [开发步骤](bpta-short-video-base-adaptivevideo.md#section921165310471)：介绍开发者如何使用多设备场景库，实现短视频的多端缩放和沉浸模式展示。
-4. [示例代码](bpta-short-video-base-adaptivevideo.md#section1629315813517)：提供多设备场景库供开发者下载使用，可结合本文内容配合使用。
+1. [短视频沉浸](bpta-short-video-base-adaptivevideo.md#短视频沉浸)：介绍短视频布局场景层、视频填充层的规则逻辑。
+2. [短视频旋转](bpta-short-video-base-adaptivevideo.md#短视频旋转)：介绍用户改变设备的持握方向时，短视频常规播放及横屏视频全屏播放两种场景的旋转策略。
+3. [开发步骤](bpta-short-video-base-adaptivevideo.md#开发步骤)：介绍开发者如何使用多设备场景库，实现短视频的多端缩放和沉浸模式展示。
+4. [示例代码](bpta-short-video-base-adaptivevideo.md#示例代码)：提供多设备场景库供开发者下载使用，可结合本文内容配合使用。
 
 ## 短视频沉浸
 
@@ -25,9 +25,8 @@ content_hash: sha256:1f25dff9cbdbfe22d85ca827274c8f0ce502e19d582cef8266ef24a3628
 
 短视频沉浸是一种通过全屏展示、弱化界面干扰，让用户专注于视频内容的呈现模式。在开发过程中，通常结合屏幕适配、视频裁剪等技术，以增强视觉沉浸感。在当前主流的沉浸式策略中，短视频的呈现方式会根据设备屏幕尺寸进行调整：大屏设备通常会完整呈现视频内容，而小屏设备则根据窗口比例对视频进行适当裁剪，以提升用户的沉浸体验。基于上述策略，短视频在各类设备上的实现效果如下表所示：
 
-|  |  |  |
-| --- | --- | --- |
 | 设备 | 直板机 | 双折叠展开态 |
+| --- | --- | --- |
 | 实现效果图 |  |  |
 | 设备 | 阔直板 | 大阔折折叠态 |
 | 实现效果图 |  |  |
@@ -76,7 +75,7 @@ content_hash: sha256:1f25dff9cbdbfe22d85ca827274c8f0ce502e19d582cef8266ef24a3628
 
 按照上述沉浸规则进行适配后，视频的沉浸效果图如下（红色部分为视频可用区域）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/rNYar9pPRbS7GDyM85TkqQ/zh-cn_image_0000002806948138.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=068C4D2CECD17B38AFF0ACDCC24DC7CA898F99D5BA7FDA6C3641EFF2B2C1A239 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/HbX_0gUGSYWvfsPbs1YRtA/zh-cn_image_0000002811166862.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=26F52B723289C2AAD03196ADE16011DE3218EE4116C07ADC061847AC22E0E66F)
 
 ### 视频填充层
 
@@ -97,9 +96,9 @@ OVERSCAN模式中采用了固定的宽度放大系数，使得视频在水平方
 | 视频宽高比r | 可用区域宽w（vp） | 可用区域宽高比x | 填充模式 |
 | --- | --- | --- | --- |
 | 9:16.1 <= r <= 9:15.9 | 320 <= w < 600 | x >= 9:14.4 | CONTAIN（等比留黑） |
-| 9:18 <= x < 9:14.4 | COVER（铺满裁切） |
-| x < 9:18 | OVERSCAN（微溢裁切） |
-| w >= 600 | - | CONTAIN（等比留黑） |
+| 9:16.1 <= r <= 9:15.9 | 320 <= w < 600 | 9:18 <= x < 9:14.4 | COVER（铺满裁切） |
+| 9:16.1 <= r <= 9:15.9 | 320 <= w < 600 | x < 9:18 | OVERSCAN（微溢裁切） |
+| 9:16.1 <= r <= 9:15.9 | w >= 600 | - | CONTAIN（等比留黑） |
 | r > 9:15.9或r < 9:16.1  (非9:16区间的视频) | - | - | CONTAIN（等比留黑） |
 
 **说明** 
@@ -108,7 +107,7 @@ OVERSCAN模式中采用了固定的宽度放大系数，使得视频在水平方
 
 视频宽高比处于9:16区间的短视频在不同可用宽高比区域的显示效果图如下（红色部分为视频显示区域，但超出可用区域即灰色区域时，会发生裁剪）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ZPI6gQqjRVimfCqEsuQKtw/zh-cn_image_0000002806948130.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB85E064633C2AB9A845AAB3135C1637548DB35E88D5678D68EE1726A0921B6D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/P-EyrYrEQsSvEP0HRGKNqg/zh-cn_image_0000002839206783.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C2B2675283656BF211AB37AA42E15CA4B47BFA28546AC4C95B31F8554C13C56)
 
 ## 短视频旋转
 
@@ -129,14 +128,14 @@ OVERSCAN模式中采用了固定的宽度放大系数，使得视频在水平方
 
 一般情况下，短视频页应保持与桌面方向一致，进入横屏播放场景时切换到新的旋转策略。[多设备场景库](https://gitcode.com/HarmonyOS_Samples/MultiDeviceLibrary)为上述两种场景预设了相应的旋转策略。
 
-* 短视频常规播放（SHORT\_VIDEO）：使用follow\_desktop，即[跟随桌面的旋转策略](bpta-multi-device-window-direction.md#section3434202623320)。
+* 短视频常规播放（SHORT\_VIDEO）：使用follow\_desktop，即[跟随桌面的旋转策略](bpta-multi-device-window-direction.md#跟随桌面的旋转策略)。
 * 横屏视频全屏播放（LANDSCAPE\_VIDEO\_FULLSCREEN）：根据屏幕长边尺寸（displayLongEdgeVp）、长短边比例（displayLongShortRatio）区分旋转策略。
 
   | displayLongEdgeVp | displayLongShortRatio | 旋转策略 | 说明 |
   | --- | --- | --- | --- |
   | 600 <= displayLongEdgeVp < 840 | displayLongShortRatio >= 9:7.2 | AUTO\_ROTATION\_LANDSCAPE\_RESTRICTED | 跟随传感器自动横向旋转，可以旋转到横屏、反向横屏，无法旋转到竖屏、反向竖屏，且受控制中心的旋转开关控制。 |
-  | 840 <= displayLongEdgeVp < 1440 | displayLongShortRatio >= 9:4.5 |
-  | 其他 | | AUTO\_ROTATION\_UNSPECIFIED | 跟随传感器自动旋转，受控制中心的旋转开关控制，且可旋转方向受系统判定。 |
+  | 840 <= displayLongEdgeVp < 1440 | displayLongShortRatio >= 9:4.5 | AUTO\_ROTATION\_LANDSCAPE\_RESTRICTED | 跟随传感器自动横向旋转，可以旋转到横屏、反向横屏，无法旋转到竖屏、反向竖屏，且受控制中心的旋转开关控制。 |
+  | 其他 | 其他 | AUTO\_ROTATION\_UNSPECIFIED | 跟随传感器自动旋转，受控制中心的旋转开关控制，且可旋转方向受系统判定。 |
 
 **说明** 
 
@@ -162,7 +161,7 @@ displayLongShortRatio：屏幕长边/屏幕短边。
      AppStorage.setOrCreate('multidevicelibrary.scene', this.scene);
    }
    ```
-2. 沉浸模式要求将视频页面的内容扩展至状态栏和导航栏，推荐开发者使用[实现沉浸式效果](bpta-multi-device-window-immersive.md#section180431120426)中的组件级沉浸方案（组件设置页面沉浸），可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)。此时组件的布局范围将从安全区域延伸至整个窗口。
+2. 沉浸模式要求将视频页面的内容扩展至状态栏和导航栏，推荐开发者使用[实现沉浸式效果](bpta-multi-device-window-immersive.md#实现沉浸式效果)中的组件级沉浸方案（组件设置页面沉浸），可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)。此时组件的布局范围将从安全区域延伸至整个窗口。
 
    ```typescript
    NavDestination() {
@@ -208,6 +207,7 @@ displayLongShortRatio：屏幕长边/屏幕短边。
      .height('100%')
    ```
 5. 按需接入横屏视频全屏播放：
+
    1. 当业务需要支持横屏视频全屏播放时，可在播放器中按需将场景切换到ScenePresets。
 
       ```typescript
@@ -221,4 +221,4 @@ displayLongShortRatio：屏幕长边/屏幕短边。
 
 ## 示例代码
 
-[多设备场景库](https://gitcode.com/HarmonyOS_Samples/MultiDeviceLibrary)
+* [多设备场景库](https://gitcode.com/HarmonyOS_Samples/MultiDeviceLibrary)

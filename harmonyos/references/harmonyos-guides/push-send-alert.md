@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-send-ale
 title: 发送通知消息
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 推送场景化消息 > 推送通知消息 > 发送通知消息
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:19+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:40d487388ce539e34e40b8de6b12c1510e2865a2cff809b5f5dfa6eac035812e
+scraped_at: 2026-12-19T07:28:48+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:aaeb6f056ba8f6a2a966287fb7db5c43fff7651d220493010c2d8cf356544d53
 ---
 
 ## 场景介绍
@@ -88,7 +88,7 @@ Push Kit根据消息内容，将通知消息分类为**服务与通讯**、**资
 
    请求示例如下（注意category参数设置为实际消息类型）：
 
-   ```json5
+   ```http
    // Request URL
    POST "https://push-api.cloud.huawei.com/v3/[projectId]/messages:send"
 
@@ -184,7 +184,7 @@ Push Kit根据消息内容，将通知消息分类为**服务与通讯**、**资
    ```
 2. 发送消息时设置**actionType**字段为0。
 
-   ```json5
+   ```http
    // Request URL
    POST "https://push-api.cloud.huawei.com/v3/[projectId]/messages:send"
 
@@ -294,7 +294,7 @@ Push Kit根据消息内容，将通知消息分类为**服务与通讯**、**资
    若您需要同时设置推送消息跳转能力和其他跳转能力（如NFC跳转、浏览器跳转等），需要在skills数组中创建不同的skill对象，分别映射对应的能力。
 2. 发送消息时[clickAction](../harmonyos-references/push-scenariozed-api-request-param.md#clickaction)中设置**actionType**字段为1。
 
-   ```json5
+   ```http
    // Request URL
    POST "https://push-api.cloud.huawei.com/v3/[projectId]/messages:send"
 
@@ -365,7 +365,7 @@ Push Kit根据消息内容，将通知消息分类为**服务与通讯**、**资
    ```
 
    data：点击消息时携带的JSON格式的数据。
-2. 在待跳转页面（以TestAbility为例）中的[onCreate](../harmonyos-references/js-apis-app-ability-uiability.md#oncreate)()方法中覆盖重写如下代码（[冷启动](uiability-intra-device-interaction.md#目标uiability冷启动)时进入该生命周期回调）：
+2. 在待跳转页面（以InnerUrisAbility为例）中的[onCreate](../harmonyos-references/js-apis-app-ability-uiability.md#oncreate)()方法中覆盖重写如下代码（[冷启动](uiability-intra-device-interaction.md#目标uiability冷启动)时进入该生命周期回调）：
 
    ```typescript
    import { AbilityConstant, UIAbility, Want } from '@kit.AbilityKit';
@@ -421,7 +421,7 @@ Push Kit提供了多种通知消息样式，您可以自定义其中内容来吸
 
 您在发送通知消息时[notification](../harmonyos-references/push-scenariozed-api-request-param.md#notification)参数中必须携带**title**与**body**字段，来设置应用收到通知消息后展示在通知中心的标题与内容。文本内容最多显示3行，超出3行以“...”截断。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/gX9s3XP0SKiuMLqDDJpTBA/zh-cn_image_0000002805986646.png?HW-CC-KV=V1&HW-CC-Date=20261215T145819Z&HW-CC-Expire=31536000000&HW-CC-Sign=60470D05042873DAF19F886B6ABBE5B654DF47694242E4BB7D8ADCB4484955CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/UZHfhgvfSc-neryu1FKYIg/zh-cn_image_0000002838525013.png?HW-CC-KV=V1&HW-CC-Date=20261218T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=678EF84BA87036F8F8FF8C46DFDADEE3E44F0223E90878FFD78EA9152C7DA343)
 
 消息体示例：
 
@@ -454,7 +454,7 @@ Wearable、TV不支持此通知样式。
 
 您可以发送通知消息时携带[badge](../harmonyos-references/push-scenariozed-api-request-param.md#badge)字段来设置应用收到通知消息后以数字的形式展示角标，提醒用户查看消息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/9dgvUb7bTXObt0PNiywlkA/zh-cn_image_0000002834466329.png?HW-CC-KV=V1&HW-CC-Date=20261215T145819Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FB1F04274CA290CAD6A45225AA470C2DB4B6A676A7C13989F6FB6F05F00380A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/CYp1XgbeSyG6At8R3a9DIg/zh-cn_image_0000002810525110.png?HW-CC-KV=V1&HW-CC-Date=20261218T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B0503CC44911DFFEFBFE78AE61B233377A3A6FA10AD401C9E6A83E2402817BB)
 
 消息体示例：
 
@@ -500,7 +500,7 @@ Wearable、Car不支持此通知样式。
 
 您可以发送通知消息时携带[image](../harmonyos-references/push-scenariozed-api-request-param.md#notification)字段设置消息大图标内容，提醒用户查看消息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/QmkewQq6TZaC2TKGZpuELA/zh-cn_image_0000002806146576.png?HW-CC-KV=V1&HW-CC-Date=20261215T145819Z&HW-CC-Expire=31536000000&HW-CC-Sign=37A5D4F2E6EDA853131F1408F94BC6D9982518FD166C92B4D5E1C7F58B812461)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/bjTM5cB4SmykMt3BtHZUTQ/zh-cn_image_0000002838485043.png?HW-CC-KV=V1&HW-CC-Date=20261218T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=15D4BC260E868DE3A5AAA86A69BA4B4E9713846F06D2168B0A0CEA82C5380090)
 
 消息体示例：
 
@@ -534,7 +534,7 @@ Wearable不支持此通知样式。
 
 您可以发送通知消息时在[notification](../harmonyos-references/push-scenariozed-api-request-param.md#notification)中携带**inboxContent**和**style**字段设置通知消息为多行文本样式。最多可展示3行内容，每行内容无法完全展示时以“...”截断。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/MOYEV32JTUa2v47O5wZ8IA/zh-cn_image_0000002834386337.png?HW-CC-KV=V1&HW-CC-Date=20261215T145819Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8561AA57FE72E9CA6A0CCDC8750585ED615520A8AC3D5BC36C6966215532120)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/22x9RTrbQFCuBc6fq2QzUw/zh-cn_image_0000002810365116.png?HW-CC-KV=V1&HW-CC-Date=20261218T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=F479EC1E3087FE24BF607D73CF63672ACD46F061918E41771F58AD95C5E77AC8)
 
 消息体示例：
 
@@ -647,7 +647,7 @@ Push Kit支持华为账号和应用账号两种账号类型：
 4. 建议您将Push Token和生成的profileId上报到应用服务端，便于应用服务端向终端推送消息。
 5. 应用服务端调用REST API推送通知消息，通知消息示例如下：
 
-   ```json5
+   ```http
    // Request URL
    POST "https://push-api.cloud.huawei.com/v3/[projectId]/messages:send"
 
@@ -803,7 +803,7 @@ Push Kit支持华为账号和应用账号两种账号类型：
 1. 将自定义铃声文件放在**客户端**工程中/resources/rawfile路径下（例如设置为**alert.mp3**，对应本地的 **/resources/rawfile/alert.mp3**文件），重新编译安装应用程序包。
 2. **服务端**调用REST API推送通知消息，消息体中携带**sound**字段。
 
-   ```json5
+   ```http
    // Request URL
    POST "https://push-api.cloud.huawei.com/v3/[projectId]/messages:send"
 

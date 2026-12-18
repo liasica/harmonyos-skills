@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-yuv-sh
 title: YUV拍照(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > YUV拍照(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:04+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b9cc732bd80fff58b406db0abcddf54aea4a1935609905a7a956e228aab7c629
+scraped_at: 2026-12-19T07:28:13+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:53a626817ebbefc0cba2e797030643462199c36209842f8371ecfef1e7a7b8dd
 ---
 
 从API version 23开始，相机框架提供YUV格式图片拍照能力。与普通拍照相比，YUV拍照获取到的是未经过编码的图像数据，完整保留了传感器捕获的原始亮度和色度信息，适用于视频编码或专业处理。同时，拍摄过程会产生更高的能耗开销，保存会占用更多的存储空间。
@@ -100,9 +100,9 @@ content_hash: sha256:b9cc732bd80fff58b406db0abcddf54aea4a1935609905a7a956e228aab
        await this.getMainPixelmap(context, picture);
        Logger.info(TAG_LOG, 'picture getMainPixelmap X');
 
-       Logger.info(TAG_LOG, 'picture releasePicture E');
+       Logger.info(TAG_LOG, 'picture Release E');
        await this.releasePicture(picture);
-       Logger.info(TAG_LOG, 'picture releasePicture X');
+       Logger.info(TAG_LOG, 'picture Release X');
      }
 
      async packToFileFromPixelMap(context : Context, pixelMap : image.PixelMap) {
@@ -178,7 +178,7 @@ content_hash: sha256:b9cc732bd80fff58b406db0abcddf54aea4a1935609905a7a956e228aab
 
      // 释放资源。
      async releasePicture(pictureObj : image.Picture) {
-       let funcName = 'releasePicture';
+       let funcName = 'Release';
        if (pictureObj != null) {
          pictureObj.release();
          if (pictureObj.getMainPixelmap() == null) {
@@ -289,7 +289,6 @@ content_hash: sha256:b9cc732bd80fff58b406db0abcddf54aea4a1935609905a7a956e228aab
      Logger.info(TAG_LOG, 'capture start.');
      const degree = await this.getPhotoDegree();
      let rotation = this.getPhotoRotation(this.output!, degree);
-     rotation = camera.ImageRotation.ROTATION_0;
      Logger.info(TAG_LOG, `rotation: ${rotation}.`);
      let settings: camera.PhotoCaptureSetting = {
        quality: camera.QualityLevel.QUALITY_LEVEL_HIGH,  // 设置图片质量。

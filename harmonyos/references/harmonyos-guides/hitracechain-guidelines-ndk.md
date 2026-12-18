@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hitracechain-
 title: 使用HiTraceChain打点（C/C++）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 分布式调用链跟踪 > 使用HiTraceChain打点（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:56+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:707d0eff0ebddd89d13ea15122670d8950e98bd5a45eccace102f6857bbd0dca
+scraped_at: 2026-12-19T07:28:03+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:45b60ba17daa3536fa382357123125cfbc9b76f3c3a1944836e575d3f5c23fb9
 ---
 
 ## 接口说明
@@ -136,9 +136,9 @@ std::thread不支持自动传递HiTraceId，开发示例展示了该场景下分
        if (OH_HiTrace_IsIdValid(&hiTraceId)) {
            OH_LOG_INFO(LogType::LOG_APP, "HiTraceId is valid");
        }
-       // 使能HITRACE_FLAG_INCLUDE_ASYNC标志位，表示会在系统支持的异步机制里自动传递HiTraceId
+       // 使能HITRACE_FLAG_INCLUDE_ASYNC标志位，表示会在系统支持的异步机制里自动传递hiTraceId
        OH_HiTrace_EnableFlag(&hiTraceId, HiTrace_Flag::HITRACE_FLAG_INCLUDE_ASYNC);
-       // 判断hitraceId的HITRACE_FLAG_INCLUDE_ASYNC标志位是否已经使能，使能则把hiTraceId设置到当前线程TLS中
+       // 判断hiTraceId的HITRACE_FLAG_INCLUDE_ASYNC标志位是否已经使能，使能则把hiTraceId设置到当前线程TLS中
        if (OH_HiTrace_IsFlagEnabled(&hiTraceId, HiTrace_Flag::HITRACE_FLAG_INCLUDE_ASYNC)) {
            OH_HiTrace_SetId(&hiTraceId);
            OH_LOG_INFO(LogType::LOG_APP, "HITRACE_FLAG_INCLUDE_ASYNC is enabled");

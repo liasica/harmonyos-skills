@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-dimensi
 title: 视频编解码宽高、跨距与裁剪信息说明
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > AVCodec Kit常见问题 > 视频编解码宽高、跨距与裁剪信息说明
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:49+08:00
-doc_updated_at: 2026-09-30
-content_hash: sha256:1b6ed0192c645d6a55fe6032a8394db155e3fe403f441b71693636a2d8914150
+scraped_at: 2026-12-19T07:28:11+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:0f94dae21d1f9faaee3347bf321896233e161b211634ceeeaefbc642b3b3e61d
 ---
 
 ## 概述
@@ -102,7 +102,7 @@ sliceHeight = height + padding_height        （垂直方向）
 
 **图1** NV12格式图像的内存布局示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/sqlnNNLTSVWDcTzy-M_dCw/zh-cn_image_0000002806145900.png?HW-CC-KV=V1&HW-CC-Date=20261215T145748Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD39B2C432D93A43861E1F4AABB486A812A0081ED7A41A3371A44F335F80DC0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/t2Z2bH2MQraJk5wutJ92XQ/zh-cn_image_0000002838484371.png?HW-CC-KV=V1&HW-CC-Date=20261218T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C411109A61AFA4DE539D8B84610CD172E00D158C58B0A6E51A677727B3F74DE)
 
 图1中各参数含义：
 
@@ -110,7 +110,7 @@ sliceHeight = height + padding_height        （垂直方向）
 | --- | --- | --- |
 | width | OH\_MD\_KEY\_WIDTH | 开发者配置的图像有效宽度。 |
 | height | OH\_MD\_KEY\_HEIGHT | 开发者配置的图像有效高度。 |
-| stride | OH\_MD\_KEY\_VIDEO\_STRIDE | Buffer中每行的实际像素数（含右侧padding）。 |
+| stride | OH\_MD\_KEY\_VIDEO\_STRIDE | Buffer中每行的实际字节数（含右侧padding）。 |
 | sliceHeight | OH\_MD\_KEY\_VIDEO\_SLICE\_HEIGHT | Y分量区域的实际行数（含底部padding）。 |
 
 **解码器侧内存布局**
@@ -119,7 +119,7 @@ sliceHeight = height + padding_height        （垂直方向）
 
 **图2** 解码器输出Buffer的内存布局示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/f63Qp_TMTECnedK6AIl3LA/zh-cn_image_0000002834465657.png?HW-CC-KV=V1&HW-CC-Date=20261215T145748Z&HW-CC-Expire=31536000000&HW-CC-Sign=903781995955F3B600CF1720DA1425C2D318DC3C73E920B9EBB517DD5742A662)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/HNCColkUTDCgFIHBmlat7A/zh-cn_image_0000002810524446.png?HW-CC-KV=V1&HW-CC-Date=20261218T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC9243BB4B74A097C63368F470A1D4C29A69671BCB3AD27741D444A756673FA2)
 
 图2中各参数含义：
 
@@ -127,7 +127,7 @@ sliceHeight = height + padding_height        （垂直方向）
 | --- | --- | --- |
 | picWidth | OH\_MD\_KEY\_VIDEO\_PIC\_WIDTH | 解码后图像的实际有效宽度。 |
 | picHeight | OH\_MD\_KEY\_VIDEO\_PIC\_HEIGHT | 解码后图像的实际有效高度。 |
-| stride | OH\_MD\_KEY\_VIDEO\_STRIDE | Buffer中每行的实际像素数（含右侧padding）。 |
+| stride | OH\_MD\_KEY\_VIDEO\_STRIDE | Buffer中每行的实际字节数（含右侧padding）。 |
 | sliceHeight | OH\_MD\_KEY\_VIDEO\_SLICE\_HEIGHT | Y分量区域的实际行数（含底部padding）。 |
 
 ### Crop（裁剪矩形）
@@ -138,7 +138,7 @@ sliceHeight = height + padding_height        （垂直方向）
 
 **图3** 含crop信息时解码器侧内存布局示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/C9QETh_mTyqqfitt254oQA/zh-cn_image_0000002806145926.png?HW-CC-KV=V1&HW-CC-Date=20261215T145748Z&HW-CC-Expire=31536000000&HW-CC-Sign=03084DDCD189BDF5E9773706C349F51556EB013574FEC26EB865DD50078DFDA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/uDGJnW13S0asYEh2DQGTlw/zh-cn_image_0000002838484397.png?HW-CC-KV=V1&HW-CC-Date=20261218T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=C37E045339B430928FA517BFC7A2AED3D1130D77EDC18B308FE5527BF8F50AFA)
 
 解码器特有的4个裁剪参数定义了**有效显示区域**的矩形范围。
 
@@ -218,13 +218,13 @@ picHeight = cropBottom - cropTop + 1
 
 ### 场景一：向编码器输入Buffer写入数据
 
-在编码器Buffer模式下，编码器通过OnNeedInputBuffer回调提供可用的输入Buffer。开发者需要将原始图像数据拷贝到OH\_AVBuffer中。当Buffer内存跨距大于配置宽高时，必须按行拷贝有效数据并跳过Padding区域，否则会导致画面错位。
+在编码器Buffer模式下，编码器通过OnNeedInputBuffer回调提供可用的输入Buffer。开发者需要将原始图像数据拷贝到OH\_AVBuffer中。当Buffer内存跨距大于配置宽高时，必须按行拷贝有效数据并跳过padding区域，否则会导致画面错位。
 
 参考代码：视频编码开发指导-[Buffer模式](video-encoding.md#buffer模式)步骤3、视频编码开发指导-[Buffer模式](video-encoding.md#buffer模式)步骤8。
 
 ### 场景二：从解码器输出Buffer读取数据
 
-在解码器Buffer模式下，读取数据时需根据有效图像尺寸和跨距按行读取，并结合裁剪信息跳过Padding及无效边缘。
+在解码器Buffer模式下，读取数据时需根据有效图像尺寸和跨距按行读取，并结合裁剪信息跳过padding及无效边缘。
 
 参考代码：视频解码开发指导-[Buffer模式](video-decoding.md#buffer模式)步骤3、视频解码开发指导-[Buffer模式](video-decoding.md#buffer模式)步骤11。
 

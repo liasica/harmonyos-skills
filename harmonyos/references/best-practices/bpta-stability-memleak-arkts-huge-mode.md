@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 申请超大对象导致OOM故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > ArkTS内存泄漏故障模式说明 > 申请超大对象导致OOM故障模式说明
 category: best-practices
-scraped_at: 2026-12-16T17:15:27+08:00
+scraped_at: 2026-12-19T07:35:38+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:d727e3dc09950710405c37b9dcecffd45ea57700268924d0d73d7aac5c90af77
+content_hash: sha256:96c7fe24176c7e6088dc2f080b2a5e70fa789ef9f3285349533ca41df25d3f86
 ---
 
 ## 概述
@@ -28,7 +28,7 @@ OOM故障根因是否为单次申请对象内存过大，无固定判定阈值�
 2. 查看jscrash日志中的Error message，若申请内存较大，则可能为一次性申请超大内存导致OOM。
 3. 查看崩溃日志中Stacktrace的ArkTS崩溃堆栈，定位到具体申请内存的代码位置。崩溃日志示例如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/xLtZ1ob6S62w55deJcpZdA/zh-cn_image_0000002835662865.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E82DD84A1C6EFB65BD8874648A3487A38B3479215B237D1C79412EFFCA16652)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/MNRrNrq8RaeRGRynDdgvlg/zh-cn_image_0000002838550949.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F59CEB502D5FF63AA6143A80F62EE5E5A1AC96B42D62424B85067F9E54353CE)
 4. 开发者对申请内存的代码进行优化，避免一次性申请超大内存。
 
 ### 关键字
@@ -47,13 +47,13 @@ Error message：崩溃日志中Error message部分显示错误信息。若Error 
 
 在Index.ets文件中，前端按钮调用HugeObj()函数，在函数中一次性申请500MB内存触发应用进程OOM故障。问题代码如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/TcnMO_cjQE60H99wpXD-iQ/zh-cn_image_0000002835942867.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=418A160902B9707A2836BA1373AFB3B727F355C73529D65FB1A3E7E7845A6E39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/71poAiX6TLqbQfKCc2ip-Q/zh-cn_image_0000002810551034.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4B5B4634F5ADAFC0661B64B274CF2B94FE89ABE404B3840D0CCEE25D0A66303)
 
 **问题分析思路**
 
 1. 应用崩溃后，通过[OOM故障事件订阅方式](bpta-overview-of-arkts-memory-leaks-overview.md#section844818101813)获取崩溃日志，崩溃日志如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/jJINzcNPRo6yzTARxUm79g/zh-cn_image_0000002807502874.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBBA1483089F44A6D57E8E404C815672F5BD34B2BC4EC4409207200D8A69E9AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/Wex1WTsYQ9C2dqL4ekOBsQ/zh-cn_image_0000002838670965.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CFAA49C8B45729BEC9A288047186577BCC977B0D014C6B8289C5D038B221C83)
 
 2. 查看崩溃日志中的Reason字段为OutOfMemory，明确应用进程崩溃原因是OOM故障。
 

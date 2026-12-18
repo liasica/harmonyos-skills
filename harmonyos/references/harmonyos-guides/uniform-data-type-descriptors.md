@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uniform-data-
 title: 标准化数据类型 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 标准化数据定义 > 标准化数据类型 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:51+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:92b3e4a9c34943c8bde59e825b5387a5921b5cb7a698955b3f5cb4f28413a7fc
+scraped_at: 2026-12-19T07:27:02+08:00
+doc_updated_at: 2026-12-18
+content_hash: sha256:fdd0aa325692645dd3bec7ba5dce1d7addc7935c3e94b1c187c15f588269b395
 ---
 
 ## 场景介绍
@@ -22,7 +22,7 @@ content_hash: sha256:92b3e4a9c34943c8bde59e825b5387a5921b5cb7a698955b3f5cb4f2841
 
 基于MIME Type或文件后缀名进行类型区分，存在另一个不足：即扁平化的数据类型定义。
 
-扁平或松散的类型定义难以准确描述不同类型间的兼容与继承关系，且在实际使用中，会增加应用处理数据类型时的开发复杂度。例如，在搜索场景中，用户从精确搜索动物相关的图片，希望进一步扩展搜索动物相关的图片、视频或音频资源。为了满足上述需求，我们需要在定义数据类型时，支持类型层级结构。
+扁平或松散的类型定义难以准确描述不同类型间的兼容与继承关系，且在实际使用中，会增加应用处理数据类型时的开发复杂度。例如，在搜索场景中，用户从精确搜索动物相关的图片，希望进一步扩展到搜索动物相关的图片、视频或音频资源。为了满足上述需求，我们需要在定义数据类型时，支持类型层级结构。
 
 构建标准类型的层级结构，定义层级结构中的类型归属关系，能够帮助系统、应用实现数据类型的分层、分类管理。当用户进行数据分享或拖拽时，如果数据中同时包含图片、视频、音频等内容，系统/应用可以根据层级按需对分享内容进行整理，如分享了几张图片、几条视频或几个媒体资源文件等。
 
@@ -39,11 +39,11 @@ UTD中定义的标准化数据类型在设计原则上按物理和逻辑分为�
 
 **图1** 物理标准化数据类型示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/PmnQxhxoQDKpF2SFoNosJQ/zh-cn_image_0000002806144462.png?HW-CC-KV=V1&HW-CC-Date=20261215T145650Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6E9757DFCAAF9254C9D498CC0EB3EBA79D330279953F757011CD469298E811D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/pMWOoG3USzCsRI2RpDBpAg/zh-cn_image_0000002810522996.png?HW-CC-KV=V1&HW-CC-Date=20261218T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=46F4A43A1D41A40F0FD03609AC581DC4725C37F413B3D2CC9FDB161237052676)
 
 **图2** 逻辑标准化数据类型示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/oNUnrNi5TlK5qOVtPuJyLw/zh-cn_image_0000002834384221.png?HW-CC-KV=V1&HW-CC-Date=20261215T145650Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5DD68A1A62D6CF20B9FB888FC3BE59465568139C620D5FB56ED33ECFA479449)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/U2IE_BlBRyCa4qR_bPrrJQ/zh-cn_image_0000002838482931.png?HW-CC-KV=V1&HW-CC-Date=20261218T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=051919EA687DAEFB9F9AAF22E912E1DF723123F3280D217D028A942D2670F3CA)
 
 ## 标准化数据类型的定义
 
