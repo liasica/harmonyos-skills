@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/package-structu
 title: 常见问题
 breadcrumb: FAQ > 应用框架开发 > 程序包结构 > 常见问题
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:46:45+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:febcd6ad4885778ce53a0cabc3ff82589541d9197b6b3b7e4a44906ca09d69ab
+scraped_at: 2026-12-22T10:08:12+08:00
+doc_updated_at: 2026-12-21
+content_hash: sha256:8a7d318b31ef028ca3cd29a1d5373dfd83919a17731c5044d1b8a2cb63dc0f2f
 ---
 
 * **[应用安装状态检查常见问题](package-structure-faq-0001.md)**
@@ -18,3 +18,4 @@ content_hash: sha256:febcd6ad4885778ce53a0cabc3ff82589541d9197b6b3b7e4a44906ca09
 * **[HAR包使用常见问题排查](package-structure-faq-0008.md)**
 * **[应用Debug与Release包判断常见问题](package-structure-faq-0009.md)**
 * **[HAP/HAR/HSP包常见问题](package-structure-faq-0010.md)**
+* **[如何解决HAR包资源被覆盖问题](package-structure-faq-0011.md)**

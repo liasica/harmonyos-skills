@@ -3,9 +3,10 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-input-meth
 title: 输入法框架
 breadcrumb: FAQ > 应用框架开发 > 输入法框架
 category: harmonyos-faqs
-scraped_at: 2026-10-30T07:58:26+08:00
-doc_updated_at: 2026-10-29
-content_hash: sha256:c9cefc3cbd76d8573f6f33239f4b60e81cb7f6b652e36f3a0d33260aecf19d6f
+scraped_at: 2026-12-22T10:09:17+08:00
+doc_updated_at: 2026-12-21
+content_hash: sha256:e095fca9c9aa8478850af4478840adad639ea9f08340bb1d13a2215840ef4121
 ---
 
 * **[常见问题](input-method-framework-faq.md)**
+* **[输入法开发（IME）](faqs-ime-kit.md)**

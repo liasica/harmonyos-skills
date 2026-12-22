@@ -3,26 +3,10 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-pdf-kit
 title: PDF文档解析服务（PDF Kit）
 breadcrumb: FAQ > 应用服务开发 > PDF文档解析服务（PDF Kit）
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:35+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:362c64ab2955e7a0787909cbff1221edd3b55e288834cc30d09104b834a84307
+scraped_at: 2026-12-22T10:09:55+08:00
+doc_updated_at: 2026-12-21
+content_hash: sha256:d213244748feb3779d5c5ef5d470167c6a0c7ae6a57b5077eee85087ebe2ab90
 ---
 
-* **[HarmonyOS应用内使用PdfView或Web组件预览PDF文件失败的排查方案](faqs-pdf-1.md)**
-* **[如何实现PDF的预览缩略图](faqs-pdf-2.md)**
-* **[在预览模式下，如何一键删除所有PDF标注](faqs-pdf-3.md)**
-* **[如何为PDF添加指定的字符串生成新的PDF文件](faqs-pdf-4.md)**
-* **[PdfView能否获取目录](faqs-pdf-5.md)**
-* **[如何将不同尺寸的图片添加到PDF里](faqs-pdf-7.md)**
-* **[PDF文档转换成的图片如何重命名](faqs-pdf-8.md)**
-* **[PDF Kit提供的PDF转图片的多个API有什么区别](faqs-pdf-9.md)**
-* **[PdfView组件如何实时显示编辑后的PDF文件](faqs-pdf-10.md)**
-* **[PDFService.searchKey如何获取关键字数量和所属页码](faqs-pdf-11.md)**
-* **[PdfView如何禁用缩放](faqs-pdf-12.md)**
-* **[如何合并多个PDF以及给PDF添加页码](faqs-pdf-13.md)**
-* **[PDFView拖拽能力](faqs-pdf-14.md)**
-* **[从相册中选择图片添加到PDF页面中](faqs-pdf-15.md)**
-* **[PDF添加SquareAnnotationInfo标注，设置fillColor无效如何解决](faqs-pdf-16.md)**
-* **[PDF Kit水印相关问题汇总](faqs-pdf-17.md)**
-* **[如何通过Canvas绘制图形并添加到PDF上](faqs-pdf-18.md)**
-* **[PDF添加水印是替换还是叠加](faqs-pdf-20.md)**
+* **[常见问题](pdf-kit-faq.md)**
+* **[故障排查](pdf-kit-troubleshooting.md)**

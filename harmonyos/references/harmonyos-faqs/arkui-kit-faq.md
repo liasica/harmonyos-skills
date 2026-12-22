@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-kit-faq
 title: 常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-05T10:28:10+08:00
-doc_updated_at: 2026-12-04
-content_hash: sha256:9b8f88035ddd272c0a2d9f076bb64cf2cca5ab0bf92f34936eec16f2aad90f83
+scraped_at: 2026-12-22T10:08:26+08:00
+doc_updated_at: 2026-12-21
+content_hash: sha256:d7ab9b128a5d95c29b34c7258a48dcaca15098bab34856de8654d3812eed3656
 ---
 
 * **[图片多场景加载与缓存问题排查](arkui-kit-faq-0001.md)**
@@ -36,3 +36,21 @@ content_hash: sha256:9b8f88035ddd272c0a2d9f076bb64cf2cca5ab0bf92f34936eec16f2aad
 * **[滚动条滑块主题色适配](arkui-kit-faq-0026.md)**
 * **[ForEach与LazyForEach界面不刷新问题排查](arkui-kit-faq-0027.md)**
 * **[解决不同主轴方向的Flex组件嵌套高度不一致问题](arkui-kit-faq-0028.md)**
+* **[Swiper指示器自定义样式问题排查](arkui-kit-faq-0029.md)**
+* **[拖拽功能跨设备应用流转及拖动区别常见问题](arkui-kit-faq-0030.md)**
+* **[导航组件页面跳转返回显隐监听问题排查](arkui-kit-faq-0031.md)**
+* **[如何监听手机音量键动作](arkui-kit-faq-0032.md)**
+* **[Web组件加载富文本及列表场景常见问题](arkui-kit-faq-0033.md)**
+* **[GridRow布局滚动拖拽及点击问题排查](arkui-kit-faq-0035.md)**
+* **[懒加载列表数据变更与树形渲染问题排查](arkui-kit-faq-0036.md)**
+* **[视频横竖屏全屏Tabs安全区适配问题排查](arkui-kit-faq-0037.md)**
+* **[Image组件点击区域调整常见问题](arkui-kit-faq-0038.md)**
+* **[PersistenceV2持久化保存数据如何实现整体赋值](arkui-kit-faq-0039.md)**
+* **[NavDestination嵌套使用Tabs，TabContent页面如何跳转至目标页面](arkui-kit-faq-0040.md)**
+* **[如何解决启动页背景和startWindowIcon属性设置为同一张图时出现的闪屏问题](arkui-kit-faq-0041.md)**
+* **[列表渲染更新复用与性能常见问题](arkui-kit-faq-0042.md)**
+* **[V2/Trace反序列化与可观测问题排查](arkui-kit-faq-0043.md)**
+* **[弹窗在平板横竖屏切换后不显示](arkui-kit-faq-0044.md)**
+* **[属性修改器常见报错与使用问题排查](arkui-kit-faq-0045.md)**
+* **[TextInput软键盘及输入法常见问题](arkui-kit-faq-0046.md)**
+* **[Video播放系统图库视频](arkui-kit-faq-0047.md)**

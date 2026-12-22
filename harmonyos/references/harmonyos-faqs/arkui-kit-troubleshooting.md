@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-kit-troub
 title: 故障排查
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 故障排查
 category: harmonyos-faqs
-scraped_at: 2026-12-03T00:08:05+08:00
-doc_updated_at: 2026-12-02
-content_hash: sha256:c8b189f379f29d20cff454876672062532ae8dc494c830fec374e7167dc68766
+scraped_at: 2026-12-22T10:08:27+08:00
+doc_updated_at: 2026-12-21
+content_hash: sha256:0ce5f4a535fede90824fa335cfab1e3d4aed1e4a2bffc10d459736e7c9104694
 ---
 
 * **[ArkUI-RichEditor键盘弹出与焦点问题定位](arkui-kit-troubleshooting-0001.md)**
@@ -21,3 +21,9 @@ content_hash: sha256:c8b189f379f29d20cff454876672062532ae8dc494c830fec374e7167dc
 * **[ArkWeb多组件拖拽手势冲突问题定位](arkui-kit-troubleshooting-0011.md)**
 * **[Swiper嵌套Image显示图片失败](arkui-kit-troubleshooting-0012.md)**
 * **[LazyForEach懒加载界面不刷新问题定位](arkui-kit-troubleshooting-0013.md)**
+* **[Pura X设备人脸识别黑屏](arkui-kit-troubleshooting-0014.md)**
+* **[PC上不能通过鼠标控制图片滑动](arkui-kit-troubleshooting-0015.md)**
+* **[TextInput输入与粘贴异常问题排查与解决](arkui-kit-troubleshooting-0016.md)**
+* **[侧滑返回关闭退出异常问题定位](arkui-kit-troubleshooting-0017.md)**
+* **[分栏模式下，页面切换无响应](arkui-kit-troubleshooting-0018.md)**
+* **[点击跳转按钮无反应](arkui-kit-troubleshooting-0019.md)**

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/app-debugging-f
 title: 常见问题
 breadcrumb: FAQ > DevEco Studio > 应用调试 > 常见问题
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:58+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:c66677055011713fc26f586fa95dbd3c8d148cfdb0bbd3ec1e818ce6e3aa7d57
+scraped_at: 2026-12-22T10:10:19+08:00
+doc_updated_at: 2026-12-21
+content_hash: sha256:16244e0babb55b0ccf51b688e6369c0eb232a6ee52f9dfdbd7ff041e6e7fb211
 ---
 
 * **[Native应用运行ABI配置报错问题排查](app-debugging-faq-0001.md)**
@@ -22,3 +22,6 @@ content_hash: sha256:c66677055011713fc26f586fa95dbd3c8d148cfdb0bbd3ec1e818ce6e3a
 * **[真机设备识别常见问题](app-debugging-faq-0012.md)**
 * **[HDC调试端口占用问题排查](app-debugging-faq-0013.md)**
 * **[DevEco Studio安装HAP报错FileTransfer Failed问题排查](app-debugging-faq-0014.md)**
+* **[云真机调试黑屏及告警问题排查](app-debugging-faq-0015.md)**
+* **[Hypium中，如何判断当前屏幕为横屏或竖屏](app-debugging-faq-0016.md)**
+* **[如何搭建远程真机平台](app-debugging-faq-0017.md)**

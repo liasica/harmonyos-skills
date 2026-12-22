@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/compiling-and-b
 title: 常见问题
 breadcrumb: FAQ > DevEco Studio > 编译构建 > 常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-05T10:29:43+08:00
-doc_updated_at: 2026-12-04
-content_hash: sha256:69097691513959897d9975826534e5fd6ac22ed63c571c628fb43e21bb08f728
+scraped_at: 2026-12-22T10:10:13+08:00
+doc_updated_at: 2026-12-21
+content_hash: sha256:efc3e9bbf2dea50b83435d337395da5f81ad6e3fe9f179e9fe79f455d9fe65d6
 ---
 
 * **[App加固与代码混淆配置常见问题](compiling-and-building-faq-0001.md)**
@@ -41,3 +41,4 @@ content_hash: sha256:69097691513959897d9975826534e5fd6ac22ed63c571c628fb43e21bb0
 * **[HAP/HAR/HSP包编译常见问题](compiling-and-building-faq-0032.md)**
 * **[构建任务与文件冲突报错](compiling-and-building-faq-0033.md)**
 * **[如何解决编译报错“ Error: 'icon' value `$media:icons` invalid value.”的问题](compiling-and-building-faq-0034.md)**
+* **[HAP安装与元服务缓存清理常见问题](compiling-and-building-faq-0035.md)**

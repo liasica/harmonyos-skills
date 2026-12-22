@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-screentime
 title: 屏幕时长守护服务（Screen Time Guard Kit）
 breadcrumb: FAQ > 应用服务开发 > 屏幕时长守护服务（Screen Time Guard Kit）
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:40+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:12fb4967b7cfbd90e2f99760a9af2531e22ca1f5117e742a4efc6655d5cde64e
+scraped_at: 2026-12-22T10:10:01+08:00
+doc_updated_at: 2026-12-21
+content_hash: sha256:1939ab59bcbe34cd2b5f1afb23452f6e93bc8a39b6cbecd195692b66bd47a825
 ---
 
-* **[屏幕时间守护服务的策略设置与使用时长查询](faqs-screentimeguard-1.md)**
+* **[常见问题](faqs-screentimeguard-kit-faq.md)**

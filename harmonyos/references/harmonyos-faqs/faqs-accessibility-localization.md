@@ -3,10 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-accessibil
 title: 无障碍和本地化
 breadcrumb: FAQ > 应用框架开发 > 无障碍和本地化
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:02+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:9729132e452c171ed705bf18258cf1dfb9e67c5fdb26a0cdd5110924c7b6fbcc
+scraped_at: 2026-12-22T10:09:23+08:00
+doc_updated_at: 2026-12-21
+content_hash: sha256:3425998f61df43892f0f62c67fbfe60d38f7a744c24d0bffa72c7bf3fbdd02f4
 ---
 
-* **[无障碍开发（Accessibility）](faqs-accessibility-kit.md)**
-* **[本地化开发（Localization）](faqs-localization-kit.md)**
+* **[常见问题](faqs-localization-kit-faq.md)**
