@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-operation
 title: 运维分析
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 发布应用 > 运维分析
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:39+08:00
+scraped_at: 2026-12-23T08:15:49+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2b39ee9c7a26f9752b4c26c741f14588149b5c63f6d91ce68df20be281e0d8ee
+content_hash: sha256:77d3d5269cd950619554003a5cdd7229aa96317a735dc52a76e4dded31bce979
 ---
 
 DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃、应用冻屏、OOM、资源泄漏等问题进行定位分析，以及查看崩溃、卡顿、丢帧、能耗等异常问题的趋势和分布情况。
@@ -18,11 +18,11 @@ DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃�
 
 在DevEco Studio菜单栏点击**View > Tool Windows > Operation Analyzer**，进入运维服务页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/jouCaI_5S6S-X4TIYhND4w/zh-cn_image_0000002821743765.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C30976DBE090CE85E821262BD307860F2E1D7C5BBEFF073733B0E6D34448E17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/mM1Ph9m2RC6Nn-nMc1KKVg/zh-cn_image_0000002838591145.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3F708AF4AE157C6FA74BC196CA66FE36644868544469133255FB7A085CEE56C)
 
 点击**Add account**按钮，登录华为账号并授权后，可以查看当前账号下应用异常情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/YrzVnolvSua3ScOFRbLWmQ/zh-cn_image_0000002821743737.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D2EBEFDC497C5D7B9292B5F99E6E01DC749133E39165904809B87AE86135DD5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/pA21gRvGT42Si33u2U9k2g/zh-cn_image_0000002810431250.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=14B7895EAB8DABDDDC44DD2CBD96FBF17FCB8C6FBF716FEC14F15030145B92CA)
 
 当前页面共分为两个部分。页面左侧为菜单栏，右侧为数据内容展示区：
 
@@ -38,7 +38,7 @@ DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃�
    5. 手机型号：当前存在异常数据的手机型号。
    6. 发布类型：当前系统的发布类型。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/TOOaUyiTRaqeludVOlfEpg/zh-cn_image_0000002821823743.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=08C0F1D22233377CD3B183DDF625FA33D8DEEBFFD9A1A750D2E1050521454524)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/2V6KY7wTTQ-a1jeLLMBd1g/zh-cn_image_0000002838711161.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EC7C6DDDF6CD086804974AD6939C363CBACA7F6AD03B0E2224C87C46DDF9193)
 
 ## Reports
 
@@ -56,25 +56,25 @@ DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃�
 * 6号区域：上半部分可以通过切换应用版本/设备型号/系统版本来查看崩溃发生的分布情况，下半部分显示该崩溃事件的可能原因和最佳实践链接。
 * 7号区域：展示崩溃事件详情页，请查看下文说明。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/hG_PlYZqROCIn2VRxeeNCg/zh-cn_image_0000002821743769.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A05881A845C6CD53F6B75424CB00636683869B26CB44C8E3F88480C56BC33AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/F5deA_okQwGS2F6La38dyA/zh-cn_image_0000002838591133.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA1ADE2AAE6D5327D6418AC446EDD1AF146564DA9A0FEFFF1FD773FFBFBA169D)
 
 * **Stack Info**：展示崩溃的堆栈日志信息，支持堆栈还原，并可跳转到具体的代码行查找问题。
   + **Raw Stack**：展示崩溃的原始堆栈信息，其中蓝色圆点代表系统栈，绿色圆点代表应用栈。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/hepAGL7BQNu4jXsVI83o6w/zh-cn_image_0000002792863826.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDACA5E143199C112F7A701075FDAFD42DF1D4A25709A20890B52F841F95CED5)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/g4z3Ou9tT7i4YWiC7t1a6Q/zh-cn_image_0000002810431212.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B2407D6273B81C13FB1542B4B8C7F0F5408F09CB2835E7E149FA261AE186B83)
   + **Symbolicated Stack**：展示还原后的堆栈信息，堆栈还原需要先关联本地符号表或将符号表上传到云端进行解析，上传后符号表信息会在**Symbol Table**页签中显示。关联本地符号表或上传到云端成功解析还原后，如下图所示：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/_457KI9VS36xmlXiugm_Vg/zh-cn_image_0000002793023796.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1DE98EC00E8AC4365619571A05F174D74B84F11DC032CC40FECA8AACC6A6501)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/he0Mrp_vSwii9SNElBGNog/zh-cn_image_0000002810591232.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=1310DC8B58C69AAA1C6E0DF74AE4323BD7FB10B0533ECF8DD2176C567D8E47B2)
 
     堆栈还原后，点击右上角的**Select related project**，关联堆栈对应的工程，即可通过堆栈中的超链接跳转到对应的源码。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/WcGfcFQqTKm-_7ZClEE3FA/zh-cn_image_0000002792863836.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CBAC3C6067EFC74BEB56F083F9FE6C7A049DF00FB9B127E91D3BA2577EC6FDB)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/_eaLMD6yQMeOSiVU1wpszA/zh-cn_image_0000002810591238.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=9628E9858C7975875F9F1A6F9EF2D6E0C2150848E3A682BD0644677E39FA7500)
 * **Context Data**：崩溃的现场数据，展示栈地址空间、寄存器信息、FD信息、页面跟踪信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/alRq0eNYRRKnP50KEHM6iQ/zh-cn_image_0000002821823753.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=91758DEC4F4D64EC38E81F222BBDE522B3D6DF6FFC434C05D407BA7FC897A891)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/rGubPoGrS_KjT2lEIdyi1A/zh-cn_image_0000002838591127.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AE1740AECAAF7DC876F5780EE7F62F34A4876413CBDEF1006D676441B31505A)
 * **Symbol Table**：展示云端的符号表和本地关联的符号表信息，此处也支持上传符号表到云端和关联本地符号表。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/UmjGSKknSaaZBkaJ-GEFAQ/zh-cn_image_0000002821743767.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE47B075A8E7240B8209AF397C0B39997985A30A2E7B3D62918DF10457525AD7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/V_RoP4ykSYu3nP3pj0jhLw/zh-cn_image_0000002838591137.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF6C8771967FA7973877D510ECA5E0B6B3308B91A06B3D5ED8E7C08440AD124D)
 
 **26.0.0以下版本**
 
@@ -89,11 +89,11 @@ DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃�
 * 7号区域：展示崩溃日志的CPU以及内存信息。该功能从DevEco Studio 5.1.0 Release版本开始支持。
 * 8号区域：展示故障日志的所有信息。支持[上传符号表](ide-publish-app.md#section4486164416341)后将现有堆栈信息还原为源码的堆栈。该功能从DevEco Studio 5.1.0 Release版本开始支持。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Rqs1HA8rSo6EOJxQNKCXFA/zh-cn_image_0000002792863846.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=20907D57F02BC9A632BF66A9626F625DDC747B265346662F11D5CB36754442C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/R3t8cN-VTjCCbzYJWFjRVA/zh-cn_image_0000002810431216.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3461FAD46C121CCA430388A927605F646AF43C5E6F00696CA61AF5C63E0E26E)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/ZS-NV8CRTnWy0dlaX1d5kQ/zh-cn_image_0000002793023798.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=42181FCAE52F12DE5DAAD73AFF0A1D4D34461279C941111B39716528665DFBE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/o6D_u8qaRimRVmYBLVsY5g/zh-cn_image_0000002838591139.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=7910B9A2FCD7ADE1D2E66979E10229D0121582CADAF3444B4931AE86AB6E02CA)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/O5_AXFJpTX6r6MZrbQGb1w/zh-cn_image_0000002821743755.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=C449CCBF3760EAD42C279B875386479FFFC564A1CEF157977BCB363F3B007A54)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/_kkQsBFRQEyYAu40rAIrGw/zh-cn_image_0000002810591208.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=D623D7CC333C2B9344F0D11700C971D0C031A704145D015119E22BCFECA05779)
 
 ### OOM分析
 
@@ -107,18 +107,18 @@ DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃�
 * 6号区域：上半部分可以通过切换应用版本/设备型号/系统版本来查看内存溢出发生的分布情况，下半部分显示该内存溢出事件的可能原因。
 * 7号区域：展示内存泄漏事件详情页，请查看下文说明。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/EuP-nvWaTweLgRw2qOkF0Q/zh-cn_image_0000002792863842.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADCD9248D533B392E97FC7BE821375B8843519D9233778991E1E071A32301EEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/wWDO-GVfQqGN1EtWN3J_Og/zh-cn_image_0000002810431218.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F562E741746C10BB5478424E07580DE0AEFBD5C54434FA69E3C5F9D6F9993E2)
 
 * **Stack Info**：展示内存泄漏事件的堆栈信息，其中蓝色圆点代表系统栈，绿色圆点代表应用栈。支持堆栈还原，并可跳转到具体的代码行查找问题，具体操作方式请参考[Crash堆栈还原](ide-operation-and-services.md#li37692225178)。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/wNu7nCGTSDyQx9o9KdEVZw/zh-cn_image_0000002821743761.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E2650B49C81EFF9ABCA511FED8648E9B2FDF60D6367596619A8F7942BA90EE8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/HaNB-y7LTzGqqhysbSTyvg/zh-cn_image_0000002810431228.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=A14F94EC5C95486FDB35CBCCD298986C1FE4078E19F05D83069BD21A69AE40A8)
 
 * **Context Data**：内存溢出的现场数据，展示页面跟踪信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/kKar2QP-QTS-zul7TzlHyw/zh-cn_image_0000002793023816.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC47B295823D3843334069BA856377887541D43F5E48B5E02126B65A572ADFFD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/CkrOg67OSzqh3AjMV2Guug/zh-cn_image_0000002810431224.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1B56FD0EF461405E53F2EE6F66EA22DC90E2DB386BDA55B1F236F7B94B0567F)
 * **Symbol Table**：展示云端的符号表和本地关联的符号表信息，此处也支持上传符号表到云端和关联本地符号表。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/dGbrN0TSQD-KSKp6VCiC_g/zh-cn_image_0000002792863866.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F6FE9989BB536FA68DAD7314691CA2621485DFA636FEBAFAD722CB34DB9F277)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/E-QHpd3lSC2OTJtEYgs6hQ/zh-cn_image_0000002838591129.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=6542336573DB796C734774A78975726256A38E5D71AB72339F8B9339237F9FAD)
 
 ### APP Freeze分析
 
@@ -132,22 +132,22 @@ DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃�
 * 6号区域：上半部分可以通过切换应用版本/设备型号/系统版本来查看应用冻屏发生的分布情况，下半部分显示该应用冻屏事件的可能原因。
 * 7号区域：展示应用冻屏事件详情页，请查看下文说明。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/5PiolD4RTwms4dVy0qKsaA/zh-cn_image_0000002821743731.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8195AC55C82C3AF13DDA9385FCE0EAE369CFB4686A7277681930AE8DC30B1CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/tjLSxjvlTzqqgg_1yoc2vA/zh-cn_image_0000002838591123.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA4540E6BA1E1615AFF68989839BB92852E5DFBA40687AF7883C22590BF5111C)
 
 不同的冻屏类型对应的详情页存在差异，此处以THREAD\_BLOCK\_6S为例。
 
 * **Evidence Chain**：展示该应用冻屏事件的证据链信息，包括3s和6s的主线程堆栈信息，其中蓝色圆点代表系统栈，绿色圆点代表应用栈。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/qXHeEsFmSUqWfnPKLFlKew/zh-cn_image_0000002821823763.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=64F34C23D53068407EE629B6EB2875862DF3F104D7873E8A2F4FE32327DC899B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/NDwCcCr1Ru2chSSScq7EUA/zh-cn_image_0000002838711163.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=85ED7C9DBF8FAF1BADA70C3C7DB6BE5223AE8EF1D3FA44437409D44E33408760)
 * **Context Data**：展示该应用冻屏事件的现场数据信息，包括堆栈信息（原始堆栈和还原堆栈，堆栈还原方法请参考[Crash堆栈还原](ide-operation-and-services.md#li37692225178)）、CPU信息、内存信息、热档位信息、页面跟踪信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/BiwJHB0eTg-RasqU5VaC7w/zh-cn_image_0000002792863852.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EF3884A03B59E5424FFC71939E131822BCC1920F0E9F78517B5A1E1EEFD9E6A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/o5VkIvwTTuyZM_52ai9zmg/zh-cn_image_0000002838591141.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=56E4E3B4E225B106FF6B6EAC6FD6B35BC6ACEDD03B60CB949E3B3D63979B05EE)
 * **Sampled Stack Logs**：展示该应用冻屏事件的采样栈日志信息，包括原始堆栈和还原堆栈。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/rJA6CF6NSLGxXPvV6KT-bQ/zh-cn_image_0000002821823739.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0EB842F5BFFC08A82937999F0034D478A34C8063314718EA182EE97C18B6BAE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/5IZtVyz2R2ysRDJEXgl3jw/zh-cn_image_0000002810431246.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=300A6A7670FCF7A3B6BB66DED7F808D9EAA402E89348F3A721AC327AD345FEE7)
 * **Symbol Table**：展示云端的符号表和本地关联的符号表信息，此处也支持上传符号表到云端和关联本地符号表。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/zfVDxjRvTxC5z1YoE8i4sA/zh-cn_image_0000002792863864.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C04A3A680EEAF23AAA3B467E72847282F18DDD5B7610C4E303D3D5CA53BC84D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/toqfPLkgQviiADnJ0ij0QA/zh-cn_image_0000002838711145.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=9986C474D92B02150B02E8815B3CEAF75AC38289F389EEC1DCED4419F4CCF85A)
 
 ### Resource Leak分析
 
@@ -161,7 +161,7 @@ DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃�
 * 6号区域：上半部分可以通过切换应用版本/设备型号/系统版本来查看资源泄漏发生的分布情况，下半部分显示该资源泄漏事件的可能原因。
 * 7号区域：展示资源泄漏事件详情页，请查看下文说明。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/3lz5ZcURQJadJ895Bm498w/zh-cn_image_0000002792863854.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AD4B558337522A04D955CAE4307C9BB6E39EDBA42087E8B8889DCA3DDABDFEC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/5LyBjzjHTH20wkoarP17oQ/zh-cn_image_0000002810591240.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EE448012A14FC1E45BF466BBBCD72B6AD9242EBAA593A08DD930B0592679626)
 
 不同的泄漏类型对应的详情页存在差异，此处以RSS\_LEAK为例。
 
@@ -169,25 +169,25 @@ DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃�
 
   堆栈分配详情：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/eitUE33YQGKsl6yKPHhfgQ/zh-cn_image_0000002793023790.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=C91BC3C435EBA81CB24E7908C45119C1F30B178183B080A719FE57DEF3A906E5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/HAbbxlpLTPu4raQBeM56xg/zh-cn_image_0000002810591236.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB03B624CEFBC2DB8346B97C2F689A23DBF59B4C71811053F14CEDBDAE3DC848)
 
   堆栈树分配：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/mGI7hv_DS5mDdCRTXmb1Cw/zh-cn_image_0000002793023802.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=C971314785167E4982AC5C60A3E0481E4DDC57F73AA8A7055FF1FE8473707EE3)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/mrpjpktmQq-Z9t-GCX8Egw/zh-cn_image_0000002838591165.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4311B2F457151980C64B7769DBD81B2D0810DB9A381AF121587C1CFA4226CE1)
 
   火焰树：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/xj5dAbYFTNCNIpMeaJz3bw/zh-cn_image_0000002793023814.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=5318FC4FA6CED81760E5076645BB82B5E9EB5960E7024BC44B61D86E20BFA352)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/VQ9w47qCQLqkFuYFlgqU0w/zh-cn_image_0000002810431226.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=19033B068F8917F9D9F9CFEDD2362EC8101B429BEF784AC789D4C87B481C4A4B)
 
   原始/还原堆栈（堆栈还原方法请参考[Crash堆栈还原](ide-operation-and-services.md#li37692225178)）：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/o_8KlNI4TQ643-0l3XOhYw/zh-cn_image_0000002792863832.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E16F2E4BE7001B28E16E086BE828F3DC96EBBEF7B366CCBA70B768702DB6CF9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/KKz1f1DcR3SMHI6QwEyM7g/zh-cn_image_0000002838711169.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=99C8F349DE53C8129BE2D716F013445A31FDFEE69E5859F534471C46AAD0BBAD)
 * **Context Data**：展示该资源泄漏事件的现场数据信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/iuCDmRMERvCpZiYzxYAYfw/zh-cn_image_0000002792863862.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=957C1628185CF6F3C3E3B3A5F62C76A164AD5F44C5B31EF788826C7DF3A6EC8A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/RG3cwgnRTQuS91k2EsldLQ/zh-cn_image_0000002838591121.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=63580A43C63752FE02136380201649C2075CE04A152DC1895B85046FF29E3357)
 * **Symbol Table**：展示云端的符号表和本地关联的符号表信息，此处也支持上传符号表到云端和关联本地符号表。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/VKyiHROuTO6m-JJIH0OEmw/zh-cn_image_0000002821823749.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=2677443684F8315881F0E9F147A8CB958C903FD9EC3F5ABC2CAF765B315ACE80)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/vtjigiUHSWSj7qtp5L-jBQ/zh-cn_image_0000002810591218.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=41AD638DFCCD41216C7A965FC015DD2F844E5352C23B962FDAC3B579930923F2)
 
 ## Metrics
 
@@ -199,7 +199,7 @@ DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃�
 
 2号区域：通过柱状图展示不同维度在所有的崩溃异常中的占比。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/gvl1FJncTxOkINWY7ko_Gg/zh-cn_image_0000002821823737.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6C3BD9D410D3C58D81DE5A8CCB61DAC2B9818B1A2932E1BDB78B260BA02D9A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/VtbAA9UXStWjvR6vxDPggA/zh-cn_image_0000002838591159.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C5C435601F8038252678A07B50AEC5BAD883CDDE18CF39DD2A07C700D27C37E)
 
 **说明** 
 
@@ -217,7 +217,7 @@ ProcessKill将通过柱状图和饼图联动，点击柱状图，通过饼图展
 
 2号区域：按照Page，Scenes两个维度展示丢帧异常率TOP N的页面或者场景。点击饼图上的某个区域，将展示具体页面或者场景的连续丢帧率情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/gIPPV89mQEyQuQmFNW_iwQ/zh-cn_image_0000002793023808.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DF42F124AE0C0303A285F8034D8029DD62112F953FDDF88594C397E9D6A4882)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/nE0yIKwhQJSJkhGtwcNQsA/zh-cn_image_0000002810431252.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C55474256744F97AB20266070BA34CD115D2BC5D220F535FBF906433390124E)
 
 ### Launch分析
 
@@ -239,7 +239,7 @@ ProcessKill将通过柱状图和饼图联动，点击柱状图，通过饼图展
 
 4号区域：展示启动当前阶段在不同时间段的耗时趋势。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/_YI0mAmWQTG1lV-4lbOw5g/zh-cn_image_0000002793023810.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=88CF61074F6B6085AFDFB46D7CFE52C3A35550121E9B969D33881087F38B3A90)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/RV9aHjeWQp2jYQ0few3ycQ/zh-cn_image_0000002821823767.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=41C32BBE84C80CC5931F69A018B7F9ADB393EF29E885E1B7FBE60DE964025156)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/J_VJIamhSM2oCzuhaqGkRQ/zh-cn_image_0000002810431232.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD10CC6B3B19C0B4707998CB1B2897A81D1A7D6B8CB16990BE31DFDE74007C48)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/T499dV9cQ0C67sdWOMCwkw/zh-cn_image_0000002838711167.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E957B704A5D965383ED8528E3FCF90452F800E915D52A73EFF54AB5686B46C8)
 
 ### Battery Usage分析
 
@@ -251,4 +251,4 @@ ProcessKill将通过柱状图和饼图联动，点击柱状图，通过饼图展
 
 3号区域：展示后台能耗和耗电时长随Top 5设备器件分布情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/35sdTpPgRFe9WpoeayngJg/zh-cn_image_0000002793023806.png?HW-CC-KV=V1&HW-CC-Date=20261217T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4D0391F70091F81D281AFFFCA9CE751D18634460A368FD1047E9AD8E8FB41A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/wog496LbQhGr0b7JB344Uw/zh-cn_image_0000002838591163.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=E352AD71AA10D8EB0DE3A3C85C4BF034EF998C141239FB6998BF2459799145A4)

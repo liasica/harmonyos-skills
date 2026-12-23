@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo
 title: 安全配置指南
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 安全配置指南
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:24+08:00
+scraped_at: 2026-12-23T08:15:35+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:74c6f168a535c88f2869673f52ab80de077e1645ed28a8ff94b115c707f12687
+content_hash: sha256:a9b75ba659de1a939735c102373a73642d5b6685225e30087249837ec90c23c7
 ---
 
 为了保障用户在使用ohpm-repo过程中更加安全可靠，我们推荐如下安全配置项，用户可以根据自己的需要采纳配置。
@@ -79,7 +79,7 @@ store:
 
 在默认设置下，ohpm-repo仓库中的所有包信息均可供任意用户自由查看，且包文件也支持任意用户下载。为了避免不相关的人访问ohpm-repo，我们建议在ohpm-repo管理界面的**系统设置>系统安全**页面，关闭匿名访问功能（默认保持开启）。关闭后，只有在.ohpmrc文件中正确[配置仓库只读或读写AccessToken](ide-ohpm-certification.md#li168806431480)的用户才能够通过ohpm工具下载三方包，只有登录ohpm-repo账户，才能够访问ohpm-repo管理界面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/DUkorAw4TeuOcZ-fa-AUhg/zh-cn_image_0000002821823445.png?HW-CC-KV=V1&HW-CC-Date=20261217T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=78C3DED65637D8A0AD6ABD1BB10D7790163F49E3AB2FC44732344D96E4852BF2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/oaSVAYSlQKmXaf5JBqs58w/zh-cn_image_0000002810430038.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2D2A5C322F09619748E4346A0FFD22319852A90F81AC72555064D70FB1DCDC7 "单击放大")
 
 ## 用户访问频率控制
 

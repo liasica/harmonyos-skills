@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-debug-nat
 title: 启动调试
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 代码调试 > Native代码调试 > 启动调试
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:33+08:00
+scraped_at: 2026-12-23T08:15:44+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:d558d1bd24526bf99511925b7216f852aa7375c9e5443e95c33050c560f7383e
+content_hash: sha256:cc3282d4558687c3d14c2f1324a70cbfe9f06563b387d279138b05c8e0090905
 ---
 
 Native代码调试依赖LLDB调试器，请参考[LLDB高性能调试器](debug-lldb.md)。
@@ -18,7 +18,7 @@ Native代码调试依赖LLDB调试器，请参考[LLDB高性能调试器](debug-
 
 * 如果调试时启用编译器优化，增加编译优化选项或使用[release编译模式](ide-hvigor-compilation-options-customizing-guide.md#section192461528194916)等，编译器会对编译后的汇编指令进行更改，从而使得代码运行更加高效。但优化后的指令难以与原始代码形成映射关系，可能会导致在调试的过程中出现异常或错误信息，例如局部变量信息被删除、无法正确跳转到期望的代码行等。因此，在调试的过程中需要关闭编译优化选项或者使用debug编译模式，避免因优化而导致的异常。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/W8Awjxc3TZ2ouBi_wvjLFA/zh-cn_image_0000002821823335.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=82B1188A7D7BDA3FECA39F0F19D91C11EF761522C51F946105C4A0C54B93FFCB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/aZjZhBW5SFa8Vw6Oc0jvJA/zh-cn_image_0000002810592146.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=9627E1D8C6402791E6D3D50B31518BBF338AFCD91910DC42BBBA938CA8AB7503)
 
 **Debugger**页签中还支持自定义以下配置：
 

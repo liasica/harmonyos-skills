@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-debug-asy
 title: 查看异步函数堆栈
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 代码调试 > ArkTS代码调试 > 查看异步函数堆栈
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:33+08:00
+scraped_at: 2026-12-23T08:15:44+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:0f269d55ba532a18e8133a67bfbb858f97f63abff46a8f2db8d4dde32d90a94b
+content_hash: sha256:e21c2d8ce639bdf78f54dc54963a0d6e6f89b2f21f67da76a549b2d7d01e556c
 ---
 
 从DevEco Studio 5.1.1 Beta1版本开始，开发者可通过打开异步堆栈跟踪开关、设置异步调用链深度来跟踪异步函数调用的顺序。
@@ -21,7 +21,7 @@ content_hash: sha256:0f269d55ba532a18e8133a67bfbb858f97f63abff46a8f2db8d4dde32d9
    * 勾选**Enable async stack traces**打开异步堆栈跟踪开关。
    * 设置异步调用链深度**Async call chain depth**大于0，才能在调试堆栈时展示调用链对应层数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/HA0dcVh1RXOICgfPCaiHFQ/zh-cn_image_0000002821743833.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=58DB17ED984D7EB09922D018C8865DE47FE158ABDC54690F9D9C8834BB5576CB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/gvM8mGQ8THKjgSi_owUm8Q/zh-cn_image_0000002810432102.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1BD8AA92A84AF9308FE5027D4619C22BFD224B0CD30FCCF86A1AC7DC82923D6)
 2. 在异步调用链中设置断点，启动调试，命中断点后，堆栈列表将展示对应调用链层数。如果实际的调用链层数比设置的异步调用链深度小，则只展示实际调用链层数。每个异步调用链以**Async call from**分隔，后面是调用函数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/DQ75yDNQSheZYRW30Q2K5Q/zh-cn_image_0000002821823839.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=D79ADCC18D4067A9508A649068C92EB62A5AD756C1B6F6454F30F8EBAC5EFA21)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/8EROn6QwQCuXrZwFVHnp1A/zh-cn_image_0000002838592013.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=A56829E910131F62BF5FC55148546F08CC0AC3B59758D368F8B1F0B2300026CD)

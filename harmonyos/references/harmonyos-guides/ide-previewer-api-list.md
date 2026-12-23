@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-previewer
 title: 支持使用预览器的API清单
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 界面预览 > 支持使用预览器的API清单
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:32+08:00
+scraped_at: 2026-12-23T08:15:43+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:6e6a231a686574ebf9a9a86e9cb79b347a75f038dab11912e97286febd3c3b4d
+content_hash: sha256:5f7e46e10ef03c87c237dc10c21a625a65f6c461afc90f7389427015bea7fa37
 ---
 
 ## 组件
@@ -223,7 +223,7 @@ content_hash: sha256:6e6a231a686574ebf9a9a86e9cb79b347a75f038dab11912e97286febd3
 
 从DevEco Studio 6.0.0 Beta5版本开始，仅支持在预览/预览调试Stage模型的HAP/HSP时，使用文件管理的相关API，并且需要先打开**Enable file operation**开关。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/bV3GkPo-Ssqs6TwDYxEbkA/zh-cn_image_0000002793023858.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6EE55F72DB5B5D2821071D7A1FEF672141CB715D8C9F70706B87E9C008FD50A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/CIcN3WuOR3qpnNZkFtnXyw/zh-cn_image_0000002838712045.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E28C1D84A8AFB884B7982A8F3C0CBC05D1BF6CF9E94CA33D1C99BF5575EA391 "单击放大")
 
 | 模块 | API |
 | --- | --- |

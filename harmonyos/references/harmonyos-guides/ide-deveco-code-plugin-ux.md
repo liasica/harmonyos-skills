@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-deveco-co
 title: UX设计稿生成代码
 breadcrumb: 指南 > DevEco Code > DevEco Code Plugin > 操作指南 > UX设计稿生成代码
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:51+08:00
+scraped_at: 2026-12-23T08:16:01+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:6a447eb225735ed13b3504ca4f24de138d62d0f2e4309a2c44a64294924a7d80
+content_hash: sha256:41362553c06272c054a3b6d4ba6dee1e7845f0bf4094933f23fb5ae734bde7e7
 ---
 
 DevEco Code插件支持将UX设计稿一键生成ArkTS代码。开发者仅需提供Pixso设计稿链接，工具即可自动将其转换为可构建、可运行的ArkTS代码。该能力以内置 Skill（hmos-design-to-arkts）的形式提供，随DevEco Code插件安装即生效，开发者无需手动安装或配置。
@@ -44,7 +44,7 @@ hmos-design-to-arkts内置完整工作流与精简工作流两种模式：完整
    }
    ```
 2. 选择Agent模式，建议使用Goal或Build模式。选择Goal默认执行完整工作流，Build默认执行精简工作流；同时，开发者也可以在输入框中指定完整工作流或精简工作流。
-3. 在对话框中输入Pixso设计稿链接和生成代码需求描述后，按**Enter键**或者点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/g5v27LoSQzmZ6RwE4N28Vg/zh-cn_image_0000002793022654.png?HW-CC-KV=V1&HW-CC-Date=20261217T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=50BCAAF1872969EAF7A8E00A9FF250A393057FFD379AB365EE866F6381E45611)发送。例如：
+3. 在对话框中输入Pixso设计稿链接和生成代码需求描述后，按**Enter键**或者点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/ae-79VyCREq1HiKAsni1QA/zh-cn_image_0000002810591398.png?HW-CC-KV=V1&HW-CC-Date=20261223T001601Z&HW-CC-Expire=31536000000&HW-CC-Sign=016F44986501DCE31B2523C48B7B0A86555523A5BB897A3C91B6A2141C128CA3)发送。例如：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/ZgorJnxzQEeLlq-uZGChpQ/zh-cn_image_0000002821742597.png?HW-CC-KV=V1&HW-CC-Date=20261217T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD25D0E8254065398E2E7FBF5A258B9C6D94FDBDB1B2B37B899201BCF6D572D1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Th6UZgoMQhu-6UPSCoLJow/zh-cn_image_0000002838591317.png?HW-CC-KV=V1&HW-CC-Date=20261223T001601Z&HW-CC-Expire=31536000000&HW-CC-Sign=B37D6F4DB9BCD661AD9F4CF63055493675CF24FEC3D00979D83CA402BAA25ACB)
 4. 等待Agent自动完成设计稿解析、工程理解、方案设计、页面实现等流程。

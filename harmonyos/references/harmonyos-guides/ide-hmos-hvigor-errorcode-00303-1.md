@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 配置错误码
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 构建报错排查 > 编译构建错误码 > 配置错误码
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:49+08:00
-doc_updated_at: 2026-12-17
-content_hash: sha256:dfff1d585084375bccd85630807e88814d5fc322567155c4cde7223b61116eb3
+scraped_at: 2026-12-23T08:15:59+08:00
+doc_updated_at: 2026-12-22
+content_hash: sha256:f60a4e7ee212f135a9bbb15b6429581419340e6b3820bd1359d5b6c0e57324a1
 ---
 
 ## 00303002 找不到某个任务对应的模块
@@ -1959,7 +1959,7 @@ hvigorfile.ts中模块的名称是空字符串。
 
 检查hvigorfile.ts文件，确保模块名称是非空字符串。
 
-## 00303139 hook必须是beforeNodeEvaluate或afterNodeEvaluate（
+## 00303139 hook必须是beforeNodeEvaluate或afterNodeEvaluate
 
 **错误信息**
 

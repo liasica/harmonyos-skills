@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-pc-guide
 title: 电脑应用开发
 breadcrumb: 最佳实践 > 多设备体验进阶 > 电脑 > 电脑应用开发
 category: best-practices
-scraped_at: 2026-12-19T07:35:29+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:da9d40ce0898fcc260315d6b567914530784776b725649cfefb7c79d54b418cd
+scraped_at: 2026-12-23T08:19:17+08:00
+doc_updated_at: 2026-12-22
+content_hash: sha256:0b0bbc59d3f739ea99c3bf1147b0ac8c4586e9510d5bf4edbd8136a84cc53070
 ---
 
 ## 概述
@@ -81,52 +81,6 @@ content_hash: sha256:da9d40ce0898fcc260315d6b567914530784776b725649cfefb7c79d54b
 * 台式机默认无内置摄像头。
 
 ## 创新与体验提升
-
-### 窗口适配
-
-电脑设备默认以自由窗口模式运行应用，开发者需关注窗口启动配置、标题栏沉浸、窗口模式监听等以提升窗口化体验。
-
-* **设置窗口启动模式、尺寸和位置**
-
-  推荐开发者在module.json5配置文件中的[abilities标签](../harmonyos-guides/module-configuration-file.md#abilities标签)中配置窗口尺寸、位置、启动页和启动模式：
-
-  + 静态配置窗口尺寸和位置：应用首次启动的窗口和位置通过module.json5配置文件中的[abilities标签](../harmonyos-guides/module-configuration-file.md#abilities标签)静态配置，避免冷启动时在[onWindowStageCreate()](../doccenter-references/api/js-apis-app-ability-abilitylifecyclecallback.md#onwindowstagecreate)中调用[moveWindowTo()](../harmonyos-references/arkts-apis-window-window.md#movewindowto9)/[resize()](../harmonyos-references/arkts-apis-window-window.md#resize9)调整布局而出现窗口跳变。
-  + 静态配置启动页，实现应用秒开：通过配置[startWindowIcon](../harmonyos-guides/module-configuration-file.md#abilities标签)字段和[startWindowBackground](../harmonyos-guides/module-configuration-file.md#abilities标签)字段，定制启动页图片和背景色。
-  + 配置全屏启动：在module.json5配置文件中的[abilities标签](../harmonyos-guides/module-configuration-file.md#abilities标签)下，取消supportWindowMode字段支持的floating，仅配置[fullscreen]或[fullscreen, split]。
-
-  开发方案请参考[设置应用启动时的窗口模式、大小与位置](bpta-multi-device-window-mode.md#设置应用启动时的窗口模式大小与位置)。
-* **自由窗口标题栏沉浸**
-
-  在电脑设备的自由多窗模式下，窗口默认显示系统标题栏（含应用图标、应用名称及三键：最大化/还原、最小化、关闭）。开启沉浸式标题栏可以让应用页面延伸至标题栏区域，提升视觉一致性。具体适配要点包括：
-
-  + 隐藏标题栏并控制三键区大小；
-  + 将应用工具栏与窗口三键合一显示，右侧做避让处理。
-
-  实现方案参考[自由窗口标题栏沉浸](bpta-multi-device-window-immersive.md#自由窗口标题栏沉浸)。
-* **开启窗口尺寸记忆**
-
-  通过setWindowRectAutoSave()可启用窗口尺寸记忆，应用下次启动时自动恢复上次关闭时的窗口尺寸和位置。开发方案请参考[设置应用启动时的窗口模式、大小与位置](bpta-multi-device-window-mode.md#设置应用启动时的窗口模式大小与位置)中的窗口尺寸记忆部分。
-* **监听窗口尺寸变化**
-
-  用户拖拽缩放窗口、最大化/还原、分屏、横竖屏切换等操作均会触发窗口尺寸变化，应用需及时响应以保证内容正常展示：
-
-  + 调用window.[on('windowSizeChange')](../doccenter-references/api/arkts-apis-window-window.md#onwindowsizechange7)接口监听窗口尺寸变化，根据窗口大小刷新布局。开发方案请参考[监听窗口尺寸变化](bpta-multi-device-window-mode.md#监听窗口尺寸变化)。
-  + 电脑设备屏幕尺寸、比例的跨度较大，推荐开发者结合[自适应布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)协同适配。
-
-### 外接显示器
-
-电脑设备支持外接显示器，可实现扩展桌面、镜像显示等多屏场景。外接显示器通常工作在扩展模式，应用可在副屏上创建窗口；镜像模式下副屏与主屏内容一致，无需额外适配。应用在外接显示器场景下，需关注分辨率、DPI差异，热插拔与显示模式切换响应，及跨屏创建窗口、拉起应用等操作。实现方案参考[适配多屏共存](https://gitcode.com/yangxueli_sylus/BestPractice/blob/master/zh_CN/multi-device-development/develop-once-deploy-everywhere/multi-device-feature-development/bpta-multi-device-screen-diff.md#适配多屏共存)。
-
-### 键鼠适配
-
-电脑设备支持键鼠交互，键鼠交互事件的适配应包含：
-
-* 鼠标悬浮效果：电脑设备中，应用内可交互UI组件建议适配鼠标悬浮效果。开发方案请参考[交互归一](bpta-multi-interaction.md#交互归一)进行适配。
-* 键盘快捷键：应用需支持常用快捷键响应，提升用户操作效率。开发方案请参考[交互归一](bpta-multi-interaction.md#交互归一)进行适配。
-
-**说明** 
-
-外接键盘时，系统默认提供ESC按键事件，若应用未监听ESC事件，则返回上一页。onKeyEvent事件是默认冒泡的，若按键事件已完成处理，建议在回调方法中返回true完成事件消费，避免事件继续向上冒泡，造成上层节点重复响应，导致按键事件被触发多次。
 
 ### 性能优化
 
@@ -256,10 +210,10 @@ content_hash: sha256:da9d40ce0898fcc260315d6b567914530784776b725649cfefb7c79d54b
 
 * 若应用支持横屏，将以固定大小的横屏窗口展示（窗口高度为屏幕高度的2/3，宽高比为1:1）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/aYodaPi4RbO034KdD1n3Zw/zh-cn_image_0000002810491108.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A8EDCCAE866A9E1DF3CE2D612351DDC1328ACF613A890C6B8015A716B8A6FA5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/qQ7-IYHhQUeTkGxqNyS01A/zh-cn_image_0000002810491108.png?HW-CC-KV=V1&HW-CC-Date=20261223T001916Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF754ACD09F59A040B2080492401A54C8DD4D63778C9D834C04813B882FBB940)
 * 若应用仅支持竖屏，则以固定大小的竖屏窗口展示（窗口高度为屏幕高度的2/3，宽高比为9:18）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/9rJnbu9LTVO_sc88zcCfRQ/zh-cn_image_0000002838651029.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=B09FF7A0C2510C7E2BD21123DA480F0434DAD83FB2E05AC677668D6A517B1B6A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/wAzyFa9UTOSuOt4i863izw/zh-cn_image_0000002838651029.png?HW-CC-KV=V1&HW-CC-Date=20261223T001916Z&HW-CC-Expire=31536000000&HW-CC-Sign=809604DF0E9A29B25A0CB037493850A2CADE8D93AA2A581EDFFE8FC692CF2499)
 
 **说明** 
 
@@ -291,13 +245,13 @@ Entry Module所依赖的module同名配置文件也需要同步修改。
 
 应用安装后，可进入设置->显示和亮度->应用显示布局，将应用显示比例调整为原始比例，即可退出兼容模式，方便开发者调试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/FOQl-X2URAaQzEshtZjFEg/zh-cn_image_0000002838771041.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=91B91372E99592572C136B66909BBC484E1E3F4393AAFD7A92613454790BC8D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/oKAXWnd8Q6qUJsqWZUVHIw/zh-cn_image_0000002838771041.png?HW-CC-KV=V1&HW-CC-Date=20261223T001916Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA50D5BB6FEA1D0C1B2273BAF0935297F3C5A01B319B031EE2B6C32D8AD999E3)
 
 ### 兼容运行上架配置
 
 应用上架时，在基本信息中勾选“兼容分发到PC/2in1的AppGallery”选项，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/7DXL1_o7RfWAjUk7_wO8LA/zh-cn_image_0000002810651112.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=974D88B8CB88611B92A616FEB22CE3345140015BD4E7759BE6C7026AB5C3C0E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/xfqDAT7cRIWvE0LOsuQjgQ/zh-cn_image_0000002810651112.png?HW-CC-KV=V1&HW-CC-Date=20261223T001916Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CA08548BA6BE9AF4B9D59221D6D8158D61794398C5BBE01503B4E8C90FD5DF8)
 
 **说明** 
 
@@ -329,7 +283,7 @@ Entry Module所依赖的module同名配置文件也需要同步修改。
 
   由于手机与电脑操作方式存在差异，部分页面未提供返回按钮：手机端可通过屏幕边缘向内滑动返回上一页，电脑端无该手势操作。为此电脑系统在应用窗口界面增设返回键，模拟边缘侧滑返回的交互效果，效果如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/c_di6dLdSJaRLKaVl7G6nA/zh-cn_image_0000002810491110.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFBDD71A46F5850B203A64D0429B73981EEA95A199D9F26970D049C567FDC023)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/zmCAUagIQxKParjUu7KDAw/zh-cn_image_0000002810491110.png?HW-CC-KV=V1&HW-CC-Date=20261223T001916Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD7CACA9F68A6C6E121485475DA271DC8F1C38A0E1CE34EBF9753ED71F16FFDE)
 * 安全键盘的差异
 
   电脑设备自带物理键盘，在安全登录场景中，若应用基于私有安全键盘SDK开发，用户通过物理键盘输入密码时，可能出现密码明文显示、无法输入、输入后无法提交等问题。对于上述情况，建议采用如下方案进行优化。

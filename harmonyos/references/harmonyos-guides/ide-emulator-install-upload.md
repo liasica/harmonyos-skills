@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-emulator-
 title: 安装应用程序包和上传文件
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 使用模拟器运行应用 > 使用模拟器 > 安装应用程序包和上传文件
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:32+08:00
+scraped_at: 2026-12-23T08:15:43+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:3d65c072c6d9d443c2a281e908966dda7b4614f7a5426821802238cb33e56bde
+content_hash: sha256:fadd7e5fbca6f5f4de9ea1291834674ef0fc665c8b41aea05cfe7f0c695bf462
 ---
 
 * 安装应用程序包
@@ -21,4 +21,4 @@ content_hash: sha256:3d65c072c6d9d443c2a281e908966dda7b4614f7a5426821802238cb33e
 
   从DevEco Studio 6.1.0 Beta2版本开始，使用API 21及以上的镜像时，上传的图片类文件将保存在图库中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/7ab-xfxjTESJBrPtID1KYg/zh-cn_image_0000002793021994.gif?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FF08B3B753B1C475E65716620652381334F36A6732C4BAA0147C505BE6A2DC0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/-BHiXgE6SNK-iLsTKVVVcQ/zh-cn_image_0000002810429784.gif?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE419ACF8CD9652CAF28DEA2077040B5070DF324E53E9B24FD3C8BB44A80C37E "单击放大")

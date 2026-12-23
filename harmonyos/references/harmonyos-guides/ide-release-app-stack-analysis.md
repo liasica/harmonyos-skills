@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-release-a
 title: 堆栈轨迹分析
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 日志与故障分析 > 故障分析 > 堆栈轨迹分析
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:34+08:00
+scraped_at: 2026-12-23T08:15:45+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:d92e1286125d589d4345c5cf30554cd15977c26ce44c1b5bd22e9fc2d62a034b
+content_hash: sha256:b18cc04ab4351510900634f338ae9b06896588e58c0d39bb4b93e72d1a9c353f
 ---
 
 对于发布的应用（Release应用），为减小应用程序大小，提高运行效率，会对代码进行优化，去除其中的调试信息。因此无法直接通过Release应用的堆栈信息定位到源码的具体文件和行位置，不易于开发者快速定位解决问题。
@@ -16,17 +16,17 @@ Release应用堆栈解析功能操作方法如下：
 
 1. 单击菜单栏**Code > Analyze Stack Trace**，或在FaultLog页面异常堆栈信息处右键选择**Analyze Stack Trace。**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/QPkDx4XXTuaX3yciUuwThA/zh-cn_image_0000002793022492.png?HW-CC-KV=V1&HW-CC-Date=20261217T232734Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F7DC973C038ED2A48FB8962E6055C3AFFE30418B24FDF925F1FF7B3B1185262)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/hr3QKpllR3-tUKrwk-SY6g/zh-cn_image_0000002838711685.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0E36C8D76D05D4940361E8F63AC8246536FB3579A894C505C36AA72D796FF82)
 2. 在弹出的**Analyze Stack Trace**对话框中，粘贴Release应用的异常堆栈信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/z804wWKQR1ygT9BIE9KL3Q/zh-cn_image_0000002821742433.png?HW-CC-KV=V1&HW-CC-Date=20261217T232734Z&HW-CC-Expire=31536000000&HW-CC-Sign=E426EF7DF20F17D0E8639123DD47C3D3D854F03228AF9505013A090F6EF0EAB8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/wGFaRF-JTB-_Pl8e6g1nRQ/zh-cn_image_0000002838591669.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=67D07451EA114845300016628F9860CADC835285C5A4DCF216C2B4ACC8336BA9)
 3. 如果当前工程为堆栈所在应用对应的工程，且存在Release构建产物，点击**Start Analyze**即可进行解析。
 
    如果当前工程不是堆栈所在应用对应的工程，则需要配置应用对应构建产物：勾选**Unscramble stack trace**, 在下方的文件选择框中，分别添加应用对应的sourceMap文件、so文件以及nameCache文件，点击**Start Analyze**进行转换。
 
    DevEco Studio将解析后的堆栈信息显示在右侧的输出框中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/QK_I20rVRNadk1QJew-frA/zh-cn_image_0000002821822431.png?HW-CC-KV=V1&HW-CC-Date=20261217T232734Z&HW-CC-Expire=31536000000&HW-CC-Sign=19894A5539A72145EC9567D9DF1687C86569D9DA940E408C30572C4C584C436D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/o1PZmbyQRMiu3HgWvQMfcQ/zh-cn_image_0000002810431758.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=839A24884DFC1B974B713F4C6E485ABCD60BD981A7B987D54B2E798E6A6A847E)
 
    在构建Release应用时，so文件是默认不包含符号表信息的，如果需要在构建Release应用时生成包含符号表的so文件，需要在工程的[模块级build-profile.json5](ide-hvigor-cpp.md)文件的buildOption属性中，配置如下信息：
 

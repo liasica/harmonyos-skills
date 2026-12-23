@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-pa
 title: 自定义.hvigor目录路径
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 配置构建流程 > 自定义.hvigor目录路径
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:35+08:00
+scraped_at: 2026-12-23T08:15:46+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:bc2922a76267fc69d83e5b25163e355c1e48e15a93058123bc6a0d1e5201bd4f
+content_hash: sha256:0748b2375c069efe983d228ed440e8091bdd30f25e900615e7526004802e50dd
 ---
 
 .hvigor目录默认位于用户目录下：
@@ -30,7 +30,7 @@ content_hash: sha256:bc2922a76267fc69d83e5b25163e355c1e48e15a93058123bc6a0d1e520
 
   变量值：自定义存放.hvigor目录的绝对路径。如D:\HvigorUserHome
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/Qu_-mjkESDqIgx_zWVkXGQ/zh-cn_image_0000002821822709.png?HW-CC-KV=V1&HW-CC-Date=20261217T232735Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9A396CDAB3818DDBC3F49496DDC92F9783782CD8049285AC4563B80A7841C6C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/xwMV9aCVQ9eLtc0KvuFc0A/zh-cn_image_0000002810431402.png?HW-CC-KV=V1&HW-CC-Date=20261223T001546Z&HW-CC-Expire=31536000000&HW-CC-Sign=69A8152BCA26B5552E9EDFDDC22EC5488273FCD3FE5712CE21B7D9A084854792)
 * macOS环境变量设置方法：
 
   在macOS上为DevEco Studio设置环境变量需要使用launchd来设置。

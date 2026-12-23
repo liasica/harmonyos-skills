@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-run-debug
 title: 自定义运行/调试配置
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 自定义运行/调试配置
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:33+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:fe699d8543c9e30dca2fca65de6b19596ac3aa946c6772dd936feec35ed480d0
+scraped_at: 2026-12-23T08:15:44+08:00
+doc_updated_at: 2026-12-22
+content_hash: sha256:a02c9555fc2e76009dcfcf36dfc9dda1a64203b750a2337bc8105222568d82de
 ---
 
 ## 配置应用可调试
@@ -23,7 +23,7 @@ content_hash: sha256:fe699d8543c9e30dca2fca65de6b19596ac3aa946c6772dd936feec35ed
 
 点击**Run > Edit Configurations > Debugger**，选择相应模块，设置Debug type即可。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/hhrRmmZIQqOlk0YjGDlsZA/zh-cn_image_0000002821823331.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBB2E2F8FACB0AA57C6559B4BFF29859F1E428FB0AFBDD501E3DB2745500CB85)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/SJRJ1TEhQbae1J2HArkLyA/zh-cn_image_0000002810431002.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=534B0DED7DE8905CB7A2A6CA8B9C45651C76B9F57CDED2B5306E04AE52FBD59E)
 
 工程调试类型默认为**Detect Automatically**，关于各调试类型的说明如下表所示：
 
@@ -49,13 +49,13 @@ content_hash: sha256:fe699d8543c9e30dca2fca65de6b19596ac3aa946c6772dd936feec35ed
 
 单击**Run > Edit Configurations**，设置指定模块的HAP安装方式，勾选**Keep Application Data**，则表示采用覆盖安装方式，保留应用/元服务缓存数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ECnAUFKZRTOD2OVZkhyX5g/zh-cn_image_0000002821823321.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=148B5D14CE506591E24E5E9F763BC4B8DE39A54678569A0338F488A0CED363BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/CD7HSxxSQu2z6N5A4tWkKQ/zh-cn_image_0000002810431000.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4253FF177DC273AB4FA52CECCC78B5804C6C6DAFD3354DF4DD02BD68B409906)
 
 ### 配置自定义调试参数
 
 如果未进行自定义，将按默认配置安装和运行应用。如果开发者需要对应用安装、运行等流程增加参数配置，可在“Installation Options”和“Launch Options”下进行配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/MlgSiofSQfmQQo66QEZclQ/zh-cn_image_0000002793023372.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=532B8FA01D3A5F1FABC044205CA4E5AE4F50154E2D1E558CB65C852BFA6CEC6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/OuePbIIQR66Y1GczlCIcSQ/zh-cn_image_0000002810591000.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFEB352A62F18B85608859134E95CF47FCD29DE89099AE8892ED44253DD43663)
 
 * Installation Options
   + DebugLine Support：勾选Enable DebugLine表示在构建产物中系统组件增加debugline属性，用于开启[ArkUI Inspector源码跳转](ide-arkui-inspector.md#section1226015494335)功能。
@@ -63,29 +63,29 @@ content_hash: sha256:fe699d8543c9e30dca2fca65de6b19596ac3aa946c6772dd936feec35ed
 * Launch Options
   + Launch：指定在安装应用后启动的Ability。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/3rspycgmQkq2whcUQh-AYg/zh-cn_image_0000002821823319.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=41E13A590C45D56CD7E536FC15876F7EBA999F0D7C1AA8DBC4F7392AC91446D7)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/a_dKS24uSXSZre-J1pkXhA/zh-cn_image_0000002838710943.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=B97CC23F6FEF81B150170A5F72B5E8823067DB9B742A8A9403C95F3DAC5314F7)
     - Nothing：只安装不启动任何Ability。
     - Default Ability：默认的EntryAbility。
       * Stage模型：module.json5文件中配置了“skills”属性的第一个ability；若无配置“skills”属性的ability，则取“mainElement”指定的ability（该ability需存在于“abilities”数组内）；若“mainElement”未指定，则取“abilities”数组内的第一个ability。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/2_dOoF0YS0Co0ANrBhTOmQ/zh-cn_image_0000002792863410.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1C24E4A08580B37F6EC5C7BEB84FB7501DEC0FB2199370674E691F72D97ED7D "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/9esNr1QiQM2A4PN9SOpcHw/zh-cn_image_0000002838590909.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A3DD7FFF1F94D062A455970A1F55BD3CD6F0EE4BCE87A8FF9754E53A28CD4CE "单击放大")
       * FA模型：config.json文件中配置了“skills”属性的第一个ability；若无配置“skills”属性的ability，则取“mainAbility”指定的ability（该ability需存在于“abilities”数组内）；若“mainAbility”未指定，则取“abilities”数组内的第一个ability。
     - Specified Ability：工程中的UIAbility或ExtensionAbility。
 
       您可以在工程中添加UIAbility或ExtensionAbility，详细请查看[UIAbility开发指导](uiability.md)或[ExtensionAbility开发指导](extensionability-overview.md)。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/NjQWSH9tRwqDeZNnKYiAHg/zh-cn_image_0000002821743317.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=8296CAA5EBFCD7AE83A36545EA17D206F206725B5DE1D3FEAF921D945722402B)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/-DSTGfglTS6ApnLx1h6r5w/zh-cn_image_0000002838590929.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=39D58C40E3F8A471C632C521A1CF3AE15F2E4908E31085D2DAEEA18591E0BF27)
   + Launch Flags：输入aa start命令相关的选项，请参见[aa start 参数](aa-tool.md)。
 
 ### 配置环境变量
 
 如果开发者需要配置和管理应用开发环境，以及控制应用程序的行为，可在**Environment Variables**下配置环境变量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/ik8zo7ATTuiS0cmtfaNAjQ/zh-cn_image_0000002793023376.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=2125820CBFF0447FAD2959439324DF833397C1C2F7728F3CAFBA87E24376B306)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/tX8odfQ0TvKKThOqza2GTQ/zh-cn_image_0000002838710925.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BE62E17F52C0CCB270C3EC74F239DE2C05914354BE834915E909A8541CBA066)
 
-点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/8ftvnpGkR8ai5v_ko_cAnQ/zh-cn_image_0000002792863414.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9CF120EE37D2206DDD7F9E10B988BD8BACF6562F5723D8034C0FED9CD9D7740)按钮，新增一行配置项。当前支持以下配置项：
+点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/9nzw-vIcRKG2SsuUPWgbzg/zh-cn_image_0000002810591012.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=E59C448494F25451F4D288AFEFC9B880C44FE1A80CA5B801B2BC746B15C4D2D2)按钮，新增一行配置项。当前支持以下配置项：
 
-* ASAN\_OPTIONS：在运行时配置ASan的行为，包括设置检测级别、输出格式、内存错误报告的详细程度等，具体可配置的value请参见[配置参数](../best-practices/bpta-stability-asan-detection.md#section1496994494018)。若开发者未配置log\_exe\_name、abort\_on\_error，DevEco Studio将自动填充。ASAN\_OPTIONS是应用级别的，只在entry和feature模块中配置生效，HAR/HSP模块配置不生效。
+* ASAN\_OPTIONS：在运行时配置ASan的行为，包括设置检测级别、输出格式、内存错误报告的详细程度等，具体可配置的value请参见[配置参数](../doccenter-app-quality/bpta-stability-asan-detection.md#配置参数)。若开发者未配置log\_exe\_name、abort\_on\_error，DevEco Studio将自动填充。ASAN\_OPTIONS是应用级别的，只在entry和feature模块中配置生效，HAR/HSP模块配置不生效。
 
 **说明** 
 
@@ -93,7 +93,7 @@ content_hash: sha256:fe699d8543c9e30dca2fca65de6b19596ac3aa946c6772dd936feec35ed
 
 环境变量配置完成后，需确保环境变量已勾选，勾选后点击**Apply**才可生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/rqzbMAFCTHGTul-5Ma24RQ/zh-cn_image_0000002821743319.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0042D5835F14D72D8026C10A6960968A0E7AD557E98D11AC264BABFC9F4BC00)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/lH7FV0vaTX6jJT4956cU6w/zh-cn_image_0000002810591016.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=695EC7B0F7F180956015A0694BF3C09064C7C62F1BF39BA0FCF4AF1B09D2EFA5)
 
 ## 自动映射WebView调试链接
 
@@ -105,11 +105,11 @@ content_hash: sha256:fe699d8543c9e30dca2fca65de6b19596ac3aa946c6772dd936feec35ed
 
 单击**Run** **>** **Edit Configurations**，在**General**中，勾选**Auto WebView Debug**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/BBoQPnWVRLqkmRfje_M4NQ/zh-cn_image_0000002821823309.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=0470BD0B1076A2A2BA871FC5149156F07C86EB8AB34444BA44598647890C1CC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/nEz7KrPyQIOaHOWudpzt5A/zh-cn_image_0000002810591014.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D5E588A77BC9B380636CE01A98E6DD290F5AF9A6A5C47B49F2B3126650FAFE3)
 
 开启后，当检测到设备上有可调试的WebView组件进程时，会在Run面板中打印转发成功的端口，通过浏览器的DevTools工具连接该端口即可进行WebView调试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/8W7h22cQQBGTwu-V-0PMbQ/zh-cn_image_0000002821743327.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=57530537EAB27135730AA934529ED59E5A2B62D439377C8C1371578C7DDDAE10)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/XRH_Je8nT0KltJ5ZHdfAZA/zh-cn_image_0000002838710945.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=90CD1DBACB286C7AA7B51EE43F452B3D7B5697BF76D88E0D30988018658CD6AA)
 
 ## 多模块调试
 
@@ -121,7 +121,7 @@ content_hash: sha256:fe699d8543c9e30dca2fca65de6b19596ac3aa946c6772dd936feec35ed
 
 单击**Run > Edit Configurations**，在**Deploy Multi Hap****/Hsp**中，勾选**Deploy Multi Hap/Hsp Packages**，选择多个模块。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/P0A6Bz6eSj6e0zBJlyvFmw/zh-cn_image_0000002792863398.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3F571423E9C0205F53CC5D18B8C42AC03F51638E64ECD15E93CC8E7DC2A783A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/0rlRqyoYTLyy27GB3CcCJQ/zh-cn_image_0000002810430996.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=816E12A02CE70556D6F7083856464FF3C59F4DFE73EEA2AE79FB5D79FA870BC1)
 
 ### 自动安装依赖
 
@@ -131,15 +131,15 @@ content_hash: sha256:fe699d8543c9e30dca2fca65de6b19596ac3aa946c6772dd936feec35ed
 
 单击**Run > Edit Configurations**，在**General**中，勾选**Auto Dependencies。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/wkrNiaEYRwOMYDJmWzbXtA/zh-cn_image_0000002821823329.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFEDA1C30DD397DB541EA9D6E6CB74A1F2A38C450D44F247A8E94DA00CDFA004)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/fk_vLaQLSdeMfyVH7xRjAg/zh-cn_image_0000002810431008.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A24A3603F566CD4110D4879F7BEBBF4ED61EF830776081E6B06919B419C92D3)
 
-在Before launch窗格中，您可以点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/P0gvdjSTTjmnlTUXE_-wLA/zh-cn_image_0000002792863416.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=79C89398A913E314A2167F06B498B86BC5BCEF620C79745A3E3AA86369F032A1)添加应用启动前的任务。
+在Before launch窗格中，您可以点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/5ln6EBVLRBuJxQZ5qwjuxA/zh-cn_image_0000002838590919.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0587762044F5524EDCDCC4E542E31BB622638C7EC238E7E421D1C3AAC8E3C46)添加应用启动前的任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ebB9GkVXRP2TKY8uzUlguA/zh-cn_image_0000002793023380.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=A49267A2BFC54E37682ECE3A4A8562EB072B73C31C323431D73AF8CAFB168012)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/XMZERvLdROeigOETGxq3ow/zh-cn_image_0000002838710939.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB8FEA841F494A9A636B2B0E5CB51C3BB40F04D3DAF5BC1ADBD710C02B130824)
 
-也可以点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/3Lv-9lgaSg6V32JPeZWB_Q/zh-cn_image_0000002793023382.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A9F4A5621BDDFA20F48F9C9EBE52A5C73BE0341585FDA86D830715A8CEC9969)移除任务。
+也可以点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/hjI3hbbVRYi9UmHmWoCtmg/zh-cn_image_0000002838710929.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=159C84C9DEC9BAA4759531DE806FAD6F95A5C76C2B3888043BF730905A7030CF)移除任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/UFhCEU0zRUml0VewCNWXHQ/zh-cn_image_0000002793023368.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=94AB8BB202565F1A8D328F859C9F745AB05E8012D8C8E7559C719A3291D26572)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/-vS12E6aTby4nFV0mvhD4A/zh-cn_image_0000002838590905.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=60EE78198C4CD6431EA9ECACA601DDF9CB3771B02229FBF32C4DD24825FAA368)
 
 在勾选**Auto Dependencies**后，可以同时勾选**Deploy Multi Hap/Hsp Packages**，从而达到推送所有包的效果。
 
@@ -149,10 +149,10 @@ content_hash: sha256:fe699d8543c9e30dca2fca65de6b19596ac3aa946c6772dd936feec35ed
 
 1. 在设备选择框中，点击**Select Multiple Devices**，弹出多设备选择框。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/gzIPdrAZSLOYY0isPCfP0Q/zh-cn_image_0000002792863402.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C985A895E3C51D38EC5F07BC03B1BF7D864BB79F6105FF44B36CD3A3A8AACE7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/p6ze8OtbRUGU8OkmPYOtFA/zh-cn_image_0000002810431012.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=87B4156ABF1CF313C0F4CF19EE2213B20A637F1C2A31CCB19AC0D72ACC0DA1D6)
 2. 选择需要推包运行的设备。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/kTh4HVU1Qc6Lk7UDTw16kg/zh-cn_image_0000002793023384.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C7BD729E80F8F9C3FBF84D76C95549EF592647D884AA53BF127C41BF00F3363)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/GZW5K6TDTsWTEzvbVkbiWQ/zh-cn_image_0000002838590917.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=93FC502B7AAF77611959F500C6A06AB6DBE9913C1AF482578F637867528FB3BE)
 3. 设备栏会出现Multiple Devices(N)，表示选中N个设备，点击运行按钮即可同时在选中设备上运行应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/uP7b8zXvTe2iTV7SdkyGHA/zh-cn_image_0000002821823327.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C6E63BA2EE42E0C2124D013628BF29458BD57CD6258819B399A485328DF954B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/dSwNki68S3aZMUrFoO4C_g/zh-cn_image_0000002838710937.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AB75FF3AC998BDFDC2BF103B230D0B1F0E74BD277455B7B4111AE84E1736200)

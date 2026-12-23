@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-profiler-
 title: 界面布局
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 优化应用性能 > DevEco Profiler调优工具简介 > 界面布局
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:37+08:00
+scraped_at: 2026-12-23T08:15:48+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:5638c6437b6ca635c99665564c36d9da6238db0b2a8e6260da7953e69cb2853a
+content_hash: sha256:3305715f1621d8305301833e56d6d5e09127691b6ed2af284ed87a2ba0e49e5a
 ---
 
 您可以通过如下三种方式打开Profiler：
@@ -19,7 +19,7 @@ content_hash: sha256:5638c6437b6ca635c99665564c36d9da6238db0b2a8e6260da7953e69cb
 * 在DevEco Studio底部/左侧的工具栏中单击“Profiler”。
 * 使用“Ctrl+Shift+A”（macOS中为双击“Shift”）打开搜索功能，搜索“Profiler”。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/cJWMkCc2RfGZiaFsaLkNAw/zh-cn_image_0000002821743475.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=A464DE392FD2EA8544C1786FC37E6B2AF3C4224EAA579C556576D38C0CF461A5 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/ocR5IGdCRNGP1S0w6f7q2w/zh-cn_image_0000002838711959.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=38A0C460E6D492FC2820BA07D2802F8358F07B04C2A95070E5F9976BCA35CB7A "单击放大")
 
 DevEco Profiler工具的界面分为两大区域：
 
@@ -31,4 +31,4 @@ DevEco Profiler工具的界面分为两大区域：
 
 ②[数据区](ide-profiler-data.md)：负责性能数据的可视化呈现。包含工具控制栏、时间轴、泳道区域、详情区域，通过不同泳道展示，直观展示调优详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/EHBN-DIvSEmQbCEw2qPHJA/zh-cn_image_0000002793023532.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=72F3F2AB0F1DE1FFA4E486CACFA3DF57B6A5672CD80DF71B36EB5DEC1868B8D2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/_EfSL8wzTa-m1vShTDd1Hg/zh-cn_image_0000002810592028.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B7DBB50057AB9390A5AB27BE25BCAD6648E74B685FAD9CB69207DA39521B5E4 "单击放大")

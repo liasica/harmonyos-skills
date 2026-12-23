@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-deveco-co
 title: Agent模式
 breadcrumb: 指南 > DevEco Code > DevEco Code TUI > Agent模式
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:51+08:00
+scraped_at: 2026-12-23T08:16:01+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:791e7c008818c959f00145a78e6d2e1585e9c186b8f774482fec2c46a5127fab
+content_hash: sha256:ad699463849a07a75250fa1dec1d35d787335015291332aed2b48cf5c889b66a
 ---
 
 ## 功能概述
@@ -25,11 +25,11 @@ DevEco Code支持四种Agent模式，分别为Build模式、Plan模式、Goal模
 
 ### 实现流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/V9avQnQsRMi8cFN3S_SjsA/zh-cn_image_0000002821823921.png?HW-CC-KV=V1&HW-CC-Date=20261217T232750Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CF2F2039B55A8A3E9987FC1189E60464097CDC3E847C3397C0C201E3BACEB82 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/YGHVmKwpQkOKDsvmro1zXQ/zh-cn_image_0000002838592219.png?HW-CC-KV=V1&HW-CC-Date=20261223T001600Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DD9AB6F01356CBD86214A9BD20B4AB2AACCD9D7074142892B9FC7B17539DB58 "单击放大")
 
 ### 示例
 
-[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/4b/v3/5lq4DMJ1R3K6eMMcGBK9SA/zh-cn_media_0000002792864014.mp4?HW-CC-KV=V1&HW-CC-Date=20261217T232750Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D72FCABC8462E7D8062ADEB3A7EB6C16483EA3B747E64FB8BD0113E4F777402)
+[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/67/v3/Dl4v1GdiQeGTyNOnSGC7bg/zh-cn_media_0000002810432304.mp4?HW-CC-KV=V1&HW-CC-Date=20261223T001600Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6C8A72A397945B500DA9ECAE5DF8163B025B85E39CFE27FD438A1B8ABDE148D)
 
 ## Plan + Build模式
 
@@ -44,7 +44,7 @@ DevEco Code支持四种Agent模式，分别为Build模式、Plan模式、Goal模
 
 ### 实现流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/8ZdNc_FSS36DjF5nlLTT-A/zh-cn_image_0000002793023976.png?HW-CC-KV=V1&HW-CC-Date=20261217T232750Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CEF03F699E21EC802880D4C3445262A79FA4DB472F065DB01A8F54207A41AFE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/hf9aSIAXQqi_Vi5fUQWsIQ/zh-cn_image_0000002810432306.png?HW-CC-KV=V1&HW-CC-Date=20261223T001600Z&HW-CC-Expire=31536000000&HW-CC-Sign=B16B264C8813E46BA2B8A4F473CABEF1E062E40B5B7C71DDEEE771953BDF9BB3 "单击放大")
 
 Plan + Build模式实现流程分为三大阶段：
 
@@ -54,7 +54,7 @@ Plan + Build模式实现流程分为三大阶段：
 
 ### 示例
 
-[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/05/v3/0tUpm4rOSc2PD4DJ8dyq7Q/zh-cn_media_0000002821743917.mp4?HW-CC-KV=V1&HW-CC-Date=20261217T232750Z&HW-CC-Expire=31536000000&HW-CC-Sign=F597672213D0FDE3B8B397266B6235CC153EC9A59A3EC14619409A4F8FBF1D45)
+[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/22/v3/j3Th0ljFQtmlk4jxTsOs6g/zh-cn_attachment_0000002811455884.mp4?HW-CC-KV=V1&HW-CC-Date=20261223T001600Z&HW-CC-Expire=31536000000&HW-CC-Sign=97892E20A5F838CF8DC12E588E183CF755DF7D8F070BCAEDAE123E6002DA9731)
 
 ## Goal模式
 
@@ -70,7 +70,7 @@ Plan + Build模式实现流程分为三大阶段：
 
 ### 实现流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/64Xg9YyiSBObD8yhsQqQYQ/zh-cn_image_0000002792864016.png?HW-CC-KV=V1&HW-CC-Date=20261217T232750Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFA191F5443A6F9485286BDC79E327F308F1BFF412CF70006B754AC5893CA441 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/W_feCqYOSw-7Z_udHfKJHg/zh-cn_image_0000002838712235.png?HW-CC-KV=V1&HW-CC-Date=20261223T001600Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F101DF7756FFDF519123F1F7BE121540510A55FC875D54B7C1F130D06C9B7A6 "单击放大")
 
 Goal模式实现流程分为两大阶段：
 
@@ -79,7 +79,7 @@ Goal模式实现流程分为两大阶段：
 
 ### 示例
 
-[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/be/v3/jCtYEouwSuaUgVPTpVYWZA/zh-cn_media_0000002821823919.mp4?HW-CC-KV=V1&HW-CC-Date=20261217T232750Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA9528766EE7353AC3B89FD951B83BDBD5475F7C5696BC64F3F474993190DF83)
+[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/bd/v3/CB-C6ZjrTXOk_yAErjMFZg/zh-cn_media_0000002838592217.mp4?HW-CC-KV=V1&HW-CC-Date=20261223T001600Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BBC631754AFDA4B9D5416B103F3576AD080A5E78B6B842F516A3BD7310B2E2E)
 
 ## Ask模式
 
@@ -91,7 +91,7 @@ Goal模式实现流程分为两大阶段：
 
 ### 实现流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/i_HErX-uR9e3tV2GToZiTw/zh-cn_image_0000002821743919.png?HW-CC-KV=V1&HW-CC-Date=20261217T232750Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B67EE89BF948222006A1DBCB93EA94A3C16CC760B3CFB9208E6A1D5AB34A591 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Te0FN-icRtaI1daLmkKq3g/zh-cn_image_0000002810592302.png?HW-CC-KV=V1&HW-CC-Date=20261223T001600Z&HW-CC-Expire=31536000000&HW-CC-Sign=D605A709DDBA90B10343CA02430786C0C60C50F92C76A8F0218CB770601B2582 "单击放大")
 
 Ask模式实现流程分为两大阶段：
 
@@ -103,4 +103,4 @@ Ask模式实现流程分为两大阶段：
 
 ### 示例
 
-[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/fb/v3/bPoBaSPKSDi7QM9LHSrevw/zh-cn_media_0000002793023972.mp4?HW-CC-KV=V1&HW-CC-Date=20261217T232750Z&HW-CC-Expire=31536000000&HW-CC-Sign=61569DF6C5559D47E96D8E5C0373E0AB11107DEE874AD2E4EC7CFE801C1BEBF3)
+[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/12/v3/H-oVcJTXSdasZqlU0kPa5A/zh-cn_media_0000002838712233.mp4?HW-CC-KV=V1&HW-CC-Date=20261223T001600Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B36418604F49281364994195F72AE820E4225F3C0E50D43F9DF9089E57F47E9)

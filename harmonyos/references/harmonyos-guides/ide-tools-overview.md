@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-tools-ove
 title: 工具概述
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工具概述
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:23+08:00
+scraped_at: 2026-12-23T08:15:34+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:8fb05bd3f988b5c01f521214658192ee993baa6b24f4989c0b4f474dabdd6f6d
+content_hash: sha256:11fc3f30bfb6e21550cec48b3ad326cc0ee12a8a4c17b7a4653141800a33f1ab
 ---
 
 ## HarmonyOS应用/元服务开发
@@ -28,7 +28,7 @@ HUAWEI DevEco Studio（获取工具请单击[链接下载](https://developer.hua
 
 开发一个应用/元服务流程如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/WXfMSikkSU-tPwoBkjt2tQ/zh-cn_image_0000002792864002.png?HW-CC-KV=V1&HW-CC-Date=20261217T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF78B63E4D43EF63401D1AC30D36C61AFE0C76E4CAFCF7FAEAF43F79C5AA113D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/akYpwiSdTDaqtZYRBzMXXg/zh-cn_image_0000002838591009.png?HW-CC-KV=V1&HW-CC-Date=20261223T001534Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C4107939CE1B99DA96750407A4B428CC17A59E8F90DB6EF7A1E9915896329E0)
 
 **一、开发准备**
 

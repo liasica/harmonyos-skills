@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-re
 title: 版本说明
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 版本说明
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:35+08:00
+scraped_at: 2026-12-23T08:15:46+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:d9acbca0c82c62e9e5fe167443d61ff3fdb4fd4f8c4ec12b8db80604c39ef2c4
+content_hash: sha256:f0699d16660be23bb97da57b604c9b2c685f001ac4d62e4a931c839045a8ce6a
 ---
 
 ## DevEco Studio 26.0.1 Release
@@ -203,7 +203,7 @@ content_hash: sha256:d9acbca0c82c62e9e5fe167443d61ff3fdb4fd4f8c4ec12b8db80604c39
 
 如果历史工程的工程级build-profile.json5文件中signingConfigs下的name字段为空字符串，编译时会报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/z0P81ziGS-SGd8jW4JS7Dw/zh-cn_image_0000002792863806.png?HW-CC-KV=V1&HW-CC-Date=20261217T232735Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF1730C64B0C2E8D0B66C139906A60C494961F28D28DC4A20E02FE3119F330F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/k0dNS49fS7qL_Q-NhrBA3Q/zh-cn_image_0000002838591807.png?HW-CC-KV=V1&HW-CC-Date=20261223T001546Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4CC7AEA2CB017085306077A63889C542A3AF7C61C2B621D7FB19C339F4C04AC)
 
 **适配指导**
 
@@ -230,7 +230,7 @@ content_hash: sha256:d9acbca0c82c62e9e5fe167443d61ff3fdb4fd4f8c4ec12b8db80604c39
 
 如果历史工程使用了Form卡片并且在卡片页面文件（form\_config.json文件src字段对应的值）中直接或间接引用了HSP模块，则编译会报错，并提示相关文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/45Wq5V_lRNi4o8hNrNOXWw/zh-cn_image_0000002821823713.png?HW-CC-KV=V1&HW-CC-Date=20261217T232735Z&HW-CC-Expire=31536000000&HW-CC-Sign=8341B4D3237C1EAE487FF6E54FCE75F486141494BDB80EDC839687F5D28906A7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/3uOFOiWISYKSPLuDU2awhQ/zh-cn_image_0000002810591892.png?HW-CC-KV=V1&HW-CC-Date=20261223T001546Z&HW-CC-Expire=31536000000&HW-CC-Sign=D15C68FB506336D3A613F08884EDCE3DA9FCBEA3B67635D3FD35924620F3D705 "单击放大")
 
 **适配指导**
 

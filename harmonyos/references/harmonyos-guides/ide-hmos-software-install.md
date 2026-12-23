@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-soft
 title: 下载与安装DevEco Studio
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 开发环境搭建 > 下载与安装DevEco Studio
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:41+08:00
+scraped_at: 2026-12-23T08:15:52+08:00
 doc_updated_at: 2026-12-17
-content_hash: sha256:06e561e5725ccea4db6dcc11eff203e2888db440c933e53a40f900877d0253b7
+content_hash: sha256:1c958e3bec78c593b3b84344a1ecd536c1ec756c8a006bc1f210c6b0ccdf418e
 ---
 
 ## 运行环境要求
@@ -22,7 +22,7 @@ content_hash: sha256:06e561e5725ccea4db6dcc11eff203e2888db440c933e53a40f900877d0
 
 1. 打开**应用市场**，点击**我的** **>** **应用尝鲜**，查找DevEco Studio点击**安装**按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/jOuUZUjmT7-aXeojWGg8uw/zh-cn_image_0000002810326940.png?HW-CC-KV=V1&HW-CC-Date=20261217T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA09CD7B9830A4CA9E35A9B74C41509C95C6D84F66E5CE088AFEA2536ECA6EAC "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/AMXF_8e5T_KIbCTox_1KYw/zh-cn_image_0000002810326940.png?HW-CC-KV=V1&HW-CC-Date=20261223T001552Z&HW-CC-Expire=31536000000&HW-CC-Sign=68C2B75AF955CF96EE0C32F1541E1B73F6037E47552F6803A48668DF2CF02947 "单击放大")
 2. 点击鸿蒙电脑左下角**应用中心**，出现如下图标即为安装成功。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/bW_5SYkZRwCxgvDBfRGuQQ/zh-cn_image_0000002838446885.png?HW-CC-KV=V1&HW-CC-Date=20261217T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=175939F0A81BDECD64605737F2D87DBEBE9C197CFFEB4BA6C62B1E56B388C422 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Le72Nf6IRymr38Cm_aiSvQ/zh-cn_image_0000002838446885.png?HW-CC-KV=V1&HW-CC-Date=20261223T001552Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B69D7C45D3DB0DBDFC80DA2377D39777C48AB3847489F41078445A71C02442D "单击放大")

@@ -3,17 +3,17 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-debu
 title: 堆栈可视化
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 应用调试 > 代码调试 > Native代码调试 > 堆栈可视化
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:46+08:00
+scraped_at: 2026-12-23T08:15:57+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:9aac10ff0c39ba0140b6c0971227df4cd4dd303652e56ce8b2c7aa2d6e508a71
+content_hash: sha256:ceb2f19cf69b0c08df8d575e55abcc2dfa949d3581251e09ed4719acb76e456f
 ---
 
 在程序停住时，并行堆栈视图可以同时展示多个线程的调用栈信息，合并重复调用栈，帮助您更好地理解程序的并发执行情况，以及发现潜在的多线程问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/CpOxA26rSi6JSVLArf4-3g/zh-cn_image_0000002810326996.png?HW-CC-KV=V1&HW-CC-Date=20261217T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=A21A4CA105A2DEF9AE3152BBDF9F5ABEDE281FADBBA3873EF4CE96CA671DE4E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/sC_uewWJRMGEVkqkCuOWvA/zh-cn_image_0000002810326996.png?HW-CC-KV=V1&HW-CC-Date=20261223T001557Z&HW-CC-Expire=31536000000&HW-CC-Sign=C53D432593BC2233092007CF4E4B4B470C79546ADB5B9C27B61F57E5607638DA)
 
 ## 线程信息查看
 
 在多个线程合并的位置处鼠标悬浮，可以显示这些线程的具体信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/NH5Ko4KhTtWoo3C4DJEr8g/zh-cn_image_0000002810326994.png?HW-CC-KV=V1&HW-CC-Date=20261217T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=C97E3C7C499E0B861F893DE47D4B6535AC2D5C25DFAAE54EC6D05ACF6BF1663B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/RBgSaihvQsyOR5cWYDSvEg/zh-cn_image_0000002810326994.png?HW-CC-KV=V1&HW-CC-Date=20261223T001557Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BD650A51E8C776D64C542C5BBE7547D8F52FE24FA6E380193E04F3A69511464)

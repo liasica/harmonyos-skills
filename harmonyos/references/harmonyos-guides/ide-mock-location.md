@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-mock-loca
 title: 位置模拟
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 位置模拟
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:33+08:00
+scraped_at: 2026-12-23T08:15:44+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:fc1c2e063614260f0c0c9333229090178ee79a4c5a79907ec37bae5297454789
+content_hash: sha256:50c0495b49ba70f2f8934323e4f8a6a2eb48648efd56462c2d7f1c03b288ef58
 ---
 
 从26.0.0版本开始，新增位置模拟能力，帮助开发者调试和测试与地理位置相关的应用功能。
@@ -26,17 +26,17 @@ content_hash: sha256:fc1c2e063614260f0c0c9333229090178ee79a4c5a79907ec37bae52974
 
 1. 点击菜单栏**View > Tool Windows > Device File Browser**，打开Device File Browser。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/TK0Ro0iUSd2OQfVfwTiCAA/zh-cn_image_0000002792863358.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEACA3C295DE05F6A82187BE6772B419075E3A10A04CB56A589CD0F5A4FEA8FB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/l42_x_JKSQmPOk1VVr-mBA/zh-cn_image_0000002810431928.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB54B300B24AD384FEF1C0F3F3827C3A620665B371AAD47C2E64657206EBAF2F)
 2. 点击图示按钮，打开位置模拟窗口。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/jstanbjuTuC03rnzSL7VBQ/zh-cn_image_0000002792863356.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=183BA5127C73C2D4AC9BBDE2ED12BFD3642231A0B4C84ECA36FE2465C2319F0B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/8gSHneOYQHCfNRGcbaWuIA/zh-cn_image_0000002810431924.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=700790827C2D1133B7EB589AE1CCB4928FAA9AFB741A6EEB3976C3C81E27142F)
 3. 设置位置信息，提供两种模式。
    * **Manual**：适用于模拟静态位置。手动输入此时所处位置的经度、纬度、海拔以及方位角。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/0J_qE-_tTwGiTIqnAqQxig/zh-cn_image_0000002821823263.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=477A72359DC0A359A0708D488EA5F1586496E6F681CE88684B4F54CB958A70B0)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/XBSLGbr_QvyNLGO2MOduLQ/zh-cn_image_0000002838591839.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=F75D13FD88D780A8AF8CAA86C85D04BB69EF5F96211E02FCFBB4317E214E6C8A)
    * **Replay**：适用于模拟移动轨迹或连续位置变化。点击**Open**导入本地的GPX文件，设置时间间隔后，点击**Apply**即可按设定的时间间隔上报GPX文件中的轨迹信息。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Ao1Lw5o6TuWsOaBmhzh_Ng/zh-cn_image_0000002821743263.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2604FE2E1A852D45512C4327F9FB96BAAD77F4FF92676F3E4C6ED0328A8CC32)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/W5SRK-pmQ9S_oSEVEzhKvg/zh-cn_image_0000002810431926.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=5551F16306AEB2CEC1E0CBB6783B3509D4B832476D315219D34CB1E8369982A8)
 4. 如需取消位置模拟能力，将**Virtual location**去勾选，即可恢复使用设备的真实地理位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/DcSGusITSyu--lOYT1Bx7A/zh-cn_image_0000002793023318.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=18B10ABF86D0899E76952E0178B4A64ECE0077E99416255655DCF665ACAE0B25)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/bUc2AWJUSL-A4k85fVAN0w/zh-cn_image_0000002838591841.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3B426E48A33C27BFA4B5BFDF0D5881C64C9DBC7CF17B05BBE4AA345971E262A)

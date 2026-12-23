@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-comp
 title: 构建产物说明
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 概述 > 构建产物说明
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:47+08:00
+scraped_at: 2026-12-23T08:15:57+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:29037dbce331e9601f5ad01b4b37ba55c9e470e1a3a2d9c215d08f454c011c6c
+content_hash: sha256:63b7cbb0a093fb38beef88dceca0526d60248f330a658886813493aa9c7cef11
 ---
 
 ## HAP/HSP构建产物说明
 
 以HAP为例，release模式的构建产物一般包含以下文件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/o0NoQJhZR0iKbu1rUco6Ug/zh-cn_image_0000002838447197.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=F09472BF1F7BFE6D2E13B01367FED9A6290DBEFB40584E8F6784D5E0467C8127)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/WdVttKWAS8ypDDQOw_JQeA/zh-cn_image_0000002838447197.png?HW-CC-KV=V1&HW-CC-Date=20261223T001557Z&HW-CC-Expire=31536000000&HW-CC-Sign=E06532BF2AF966A6877957B576299440D0F5526BE884BFB1D438646C1E078DB8)
 
 * resources：构建产物中的资源文件目录，如图片、媒体资源、配置文件等。
 * modules.abc：构建产物中通过源码编译出的字节码文件。
@@ -35,7 +35,7 @@ content_hash: sha256:29037dbce331e9601f5ad01b4b37ba55c9e470e1a3a2d9c215d08f454c0
 
 APP构建产物如下，其中包名取决于个人项目中的模块名，与下图可能不同：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/h6Vcl7nHRsOj6Qm6pmRflQ/zh-cn_image_0000002838367189.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=68E413177258903DCB5A2814B054826BAFC6585AF8E5E121C3E4CEFD5D912328)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Gwxp1mM7RV2C2fxfUtDwyA/zh-cn_image_0000002838367189.png?HW-CC-KV=V1&HW-CC-Date=20261223T001557Z&HW-CC-Expire=31536000000&HW-CC-Sign=800B8E05B20AC9FB6FC7F0B1C64C70146DE002F2D6D685B98F72D15E71CC32E1)
 
 * entry-default.hap：由字节码、资源、三方库、配置文件等打包生成的entry类型的hap包，是App应用安装和运行的基本单元，application-default.hap是feature类型的hap。
 * library1-default.hsp：由字节码、资源、三方库、配置文件等打包生成的动态共享包，可实现代码和资源共享。

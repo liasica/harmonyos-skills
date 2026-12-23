@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-no-networ
 title: 离线环境配置指导
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 离线环境配置指导
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:25+08:00
+scraped_at: 2026-12-23T08:15:37+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:716c4100a0a95a61df1114fe3c0db1bcb6d63c8edf855b6fbc8e3cb8476e9bb5
+content_hash: sha256:950e2143f9f569dd93214ec1506927e3f1d66715d33716e1d2611da129beb41c
 ---
 
 如果开发者所使用的电脑处于完全无网络的离线环境中，需要先在一台可访问网络的电脑上准备好以下文件，将这些文件拷贝到无网络电脑中。
@@ -26,7 +26,7 @@ content_hash: sha256:716c4100a0a95a61df1114fe3c0db1bcb6d63c8edf855b6fbc8e3cb8476
 
 [配置环境变量并打开命令行工具](ide-commandline-get.md#section17776863449)，执行ohpm install命令，会生成oh\_modules文件夹和oh-package-lock.json5文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/1R7LnCZ7SdiuwovbFwW1fA/zh-cn_image_0000002821743869.png?HW-CC-KV=V1&HW-CC-Date=20261217T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE3CC586B82B75099EEFF1042B01A83D1EBE4DD6E9FE65C18F5ABAD27774193E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/FY8ujYYIT-efn7ZiukHynQ/zh-cn_image_0000002838591957.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAD062A13E7E4D3D83FD39E3470507B6C5E4F9BA0F6EE24233F4A2EDAECA3E87)
 
 将oh\_modules文件夹和oh-package-lock.json5文件拷贝到无网络电脑的工程根目录下。
 
@@ -52,7 +52,7 @@ content_hash: sha256:716c4100a0a95a61df1114fe3c0db1bcb6d63c8edf855b6fbc8e3cb8476
 
   打开命令行工具，执行ohpm install命令，会生成oh\_modules文件夹和oh-package-lock.json5文件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/A2DG4NfTR5OwmQVqeXaLiA/zh-cn_image_0000002821823875.png?HW-CC-KV=V1&HW-CC-Date=20261217T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=D419CEEB2E5D885F5605B1EC55E413E1C33ECC67BF8AA20BC32BD607671CBD4F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/4URYIbLNSC--Ebks281haQ/zh-cn_image_0000002838711973.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD0FC8B7B2732DBCD35B00A34AE15E66B10603010E3DE5360660AB679EF3FB96)
 
   将oh\_modules文件夹和oh-package-lock.json5文件拷贝到无网络电脑的工程根目录下。
 

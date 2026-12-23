@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-deveco-co
 title: 配置Models
 breadcrumb: 指南 > DevEco Code > DevEco Code TUI > 配置Models
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:25+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:bdff91aa0438304bdb25248e54109056bf334548adedad9134db3d66e9207cca
+scraped_at: 2026-12-23T08:16:01+08:00
+doc_updated_at: 2026-12-22
+content_hash: sha256:2c552b820c4cdb9c8715c9487db46d8dc4cbd4257bf889da36d9cb65621218cf
 ---
 
-DevEco Code当前内置GLM-5.1和GLM-5.3模型，单账号默认每分钟50次请求，登录后即可使用，无需额外配置。如需使用第三方模型，可以通过如下方式配置。
+DevEco Code登录后可使用内置模型，无需额外配置。如需使用第三方模型，可以通过如下方式配置。
 
 在DevEco Code对话框输入**/models**进入模型切换界面。
 

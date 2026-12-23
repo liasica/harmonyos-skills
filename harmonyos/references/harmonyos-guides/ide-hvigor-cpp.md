@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-cp
 title: 配置CPP
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 配置构建流程 > 配置CPP
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:36+08:00
+scraped_at: 2026-12-23T08:15:47+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:e680d141c3632f503557913ce11620c0f275b577308f7dac6c42afe539a76d95
+content_hash: sha256:34558b1e8b37645016eabeb103823d188f75c6f623df9b993fc7862b1b117cd0
 ---
 
 Hvigor集成CMake、Ninja为cpp代码的构建工具。在初始状态下，无需额外配置，您也可以添加以下自定义配置，定制cpp代码编译。
@@ -69,7 +69,7 @@ filter是Native 库文件的筛选选项。配置后优先级高于[napiLibFilte
   + 三方包（包括远程三方包及本地har包）的优先级高于本地依赖模块的优先级。
   + 按照广度优先的遍历方式来收集依赖，如下图，优先级顺序为current > library0 > library1 > library5 > library2 > library3 > library4。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/YLsEYWWESQGEF2R8TyisjQ/zh-cn_image_0000002793022762.png?HW-CC-KV=V1&HW-CC-Date=20261217T232735Z&HW-CC-Expire=31536000000&HW-CC-Sign=D14DE10E1147CCE49DF97B14F5446FA4265AB6790E57C4A37D0A0DE906F06E3F "单击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/CJN0R4KOQDip_vbQg_8DSQ/zh-cn_image_0000002838591399.png?HW-CC-KV=V1&HW-CC-Date=20261223T001546Z&HW-CC-Expire=31536000000&HW-CC-Sign=534F1C86FF8796F4B3143DFCB4117E9CA2B28BD591158BD0F33D7637F0A4A4E0 "单击放大")
 * **select**
 
   **表4** select字段说明

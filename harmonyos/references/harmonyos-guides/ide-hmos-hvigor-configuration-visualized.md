@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 可视化配置
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 配置文件 > 可视化配置
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:47+08:00
+scraped_at: 2026-12-23T08:15:57+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:0bd50477aa1bd55d59071645a90ca4766e38fa8c661ffe98b5962c311b22c197
+content_hash: sha256:78bcc90a18a3320e7940f0bb29bdac9557878cc98d282851ab01cc5666dab002
 ---
 
 鸿蒙电脑DevEco Studio为开发者提供配置文件的可视化操作，在可视化配置界面中配置相关字段后，会自动同步到对应配置文件中。可视化界面支持对工程级[app.json5](app-configuration-file.md)、[build-profile.json5](ide-hmos-hvigor-build-profile-app.md)、[oh-package.json5](ide-hmos-oh-package-json5.md)文件和模块级[module.json5](module-configuration-file.md)、[build-profile.json5](ide-hmos-hvigor-build-profile.md)、[oh-package.json5](ide-hmos-oh-package-json5.md)文件部分字段的可视化配置。
 
 点击菜单栏**文件** **> 项目结构**进入配置文件可视化界面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/j2b3dOesQI60KvQbgmQ93A/zh-cn_image_0000002810167268.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2529AC3FD1D6457C8C26C7437C41A9A6F626F7A32C175A0776C6A4B2DF19CE0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/buMbKWNSShSAUwYIH4kKpA/zh-cn_image_0000002810167268.png?HW-CC-KV=V1&HW-CC-Date=20261223T001557Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5F6A6C1B07670B43856D4D5AD302897BCE21B22910F7583C9161C1F74B45897 "单击放大")
 
 ① Project可视化配置：配置应用信息，包含基础信息、构建信息等。
 
@@ -24,7 +24,7 @@ content_hash: sha256:0bd50477aa1bd55d59071645a90ca4766e38fa8c661ffe98b5962c311b2
 
 在可视化配置界面，点击文件名称跳转至对应映射文件查看配置字段。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/TRCGYb6-QUmUR-e1s_CX7A/zh-cn_image_0000002810327254.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=368A7FA1A28E209240F9F254B6E20C560CED99783A2ABC6119E01744B2D1D622 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/N4dEmYh2S_akyabn7fzXeg/zh-cn_image_0000002810327254.png?HW-CC-KV=V1&HW-CC-Date=20261223T001557Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D63C3B461FE840A65BD059DDBC60A07D7BC00FD45C899F0A64BA300DD1CF497 "单击放大")
 
 可视化配置内容及映射文件如下表所示：
 

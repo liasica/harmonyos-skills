@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-prof
 title: 会话区
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 优化应用性能 > DevEco Profiler调优工具简介 > 会话区
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:49+08:00
+scraped_at: 2026-12-23T08:15:59+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:d37ed3e9b5d6c74800b0ab9cd34469cacebeac9ba1587bd4ccd6545889c2e4de
+content_hash: sha256:1423b42219203e95dadb038982ff9221ccd38dd0fec796a2f94edc128e0696b9
 ---
 
 DevEco Profiler左侧为会话区，分为两个部分：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/utFOKM8SQGCkhnhcS7aekg/zh-cn_image_0000002810327072.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC06BF0D35B67A2B9B81C59C9424D36A000744E261FC1C9C3C11AB25B16E0161 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/fH0xKGz9THmwp_qn9aFcKQ/zh-cn_image_0000002810327072.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=12C83F4B8EBB8A24F8C60F221DBD5B322B86E482390E75BFE2A4AEC21FCA7561 "单击放大")
 
 ① 调优目标选择区域：选择被调优的设备、应用包及应用进程作为后续调优会话的分析对象。
 
@@ -18,12 +18,12 @@ DevEco Profiler左侧为会话区，分为两个部分：
 
 **说明** 
 
-会话录制完成出现![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/zSDC7SSORzWJRoGS2lZbTg/zh-cn_image_0000002810167084.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=67EC2FAC91E043E99F2DC3A7E6DF9979FB3B16985D2CA7272934365A3E6FC726)图标，表示数据处于解析状态，请耐心等待解析完成。
+会话录制完成出现![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/lohHawNeSYqVFxIfW7G9jQ/zh-cn_image_0000002810167084.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=0652FCDBF2A909A0D40B6DE3B1E944952242D2837176056CBEB6E00C37E5BA7E)图标，表示数据处于解析状态，请耐心等待解析完成。
 
-* **创建会话**：点击会话列表![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/8qAP-5x4R86_XR3H13RxFg/zh-cn_image_0000002838367005.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F911A4F4AD08B9EA742A6EBD98F4C6605C3DB5FEAAD62DBB709A7089C268473)图标，在弹窗中选中任意模板，点击下方**新建会话**按钮，即可创建出一个全新的会话。
+* **创建会话**：点击会话列表![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/AoJ2K5sBSqeUcoddjmn0fg/zh-cn_image_0000002838367005.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=86A9573D7C8D2D258FCA7F22245B24E047AE307C5B16F54FACD242FAA5323C97)图标，在弹窗中选中任意模板，点击下方**新建会话**按钮，即可创建出一个全新的会话。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/IKPBltVgRI6XwW559uFAOg/zh-cn_image_0000002838447019.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A7487BB530BF96DFD4C3FC2A3DD4AFABE5C1D2C2862B5138D51FA30923BC2D3 "单击放大")
-* **数据导入**：单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/48-yh0wXS2K4SOuqnd6BLQ/zh-cn_image_0000002810327076.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EA1DBEDBC0BD1D3AFE652616BB96AD50DA8AD7603D54B7F43F7CF8BEBF6A7D0)图标选择.insight文件，即可导入历史数据。
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/mkxuxuKMRJe9P0C8rZThag/zh-cn_image_0000002838447019.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=B32212E1D1491952DDB76DEA2670FE361D6041E87C98D47BDD5DE0DAF6B2B600 "单击放大")
+* **数据导入**：单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/wePyA0tpRR2bBhqfuEn4Ig/zh-cn_image_0000002810327076.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=85C46704AEFF021F7126B60D7212F64F09F920B9071ADC1865A10D27C73423D4)图标选择.insight文件，即可导入历史数据。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/RI0bFfxVQfGagdkh8uKNVA/zh-cn_image_0000002810167086.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=00E79C7C7844C259FEC5FB211A9FEE5563F0BBF7B50647C9CC8F49C650EF7EF6 "单击放大")
-* **数据导出**：待数据解析完成后，会话便会进入数据展示状态，将数据可视化展示到右侧的数据区中。此时可以点击会话面板中出现的数据导出按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/9mwMDfs-QpeyeGSycJoSFg/zh-cn_image_0000002838447017.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=43F3020BDE613181F913FAAC73B38CB6022B0B9A1E31E3D473FE37E3DB9D9AE0 "单击放大")，将录制到的数据导出到本地进行保存，借助这个能力，开发者可以方便地在团队内共享录制到的性能数据，也可以防止采集到的性能数据丢失。
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/9gPoR07rSK-XMVP5RBOzvw/zh-cn_image_0000002810167086.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=85322D041A7E4CC3A6C3EF45F2126F6897B1B1328CB2CB200DDB7F9390FD7CD5 "单击放大")
+* **数据导出**：待数据解析完成后，会话便会进入数据展示状态，将数据可视化展示到右侧的数据区中。此时可以点击会话面板中出现的数据导出按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/msOBaYhuRTmZ1POBNDpr_g/zh-cn_image_0000002838447017.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=254ED071053E5A02E38E04EF28460EDA9C66A897675A69ACA43ABE168BFC0D06 "单击放大")，将录制到的数据导出到本地进行保存，借助这个能力，开发者可以方便地在团队内共享录制到的性能数据，也可以防止采集到的性能数据丢失。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-peak-dyna
 title: 动态内存峰值占用
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 开发自测试 > 应用与元服务体检 > 附录 > 体检规则 > 动态内存峰值占用
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:35+08:00
+scraped_at: 2026-12-23T08:15:46+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:d68bee0bac02a5c2bf47bd0b68ac7c0e74c8029eab664c975a211abe4d1a201c
+content_hash: sha256:077e346b37227c21ed0c5bd77529d954620f194868e962cd7590caef08fc9be5
 ---
 
 ## 规则详情
@@ -17,7 +17,7 @@ content_hash: sha256:d68bee0bac02a5c2bf47bd0b68ac7c0e74c8029eab664c975a211abe4d1
 1. 执行hdc shell。
 2. 执行hidumper --mem <进程pid>命令，获取如图Pss字段。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ufdosbxNR62USPooS-tsxw/zh-cn_image_0000002792863758.png?HW-CC-KV=V1&HW-CC-Date=20261217T232734Z&HW-CC-Expire=31536000000&HW-CC-Sign=C29A05FAAB2A88653B7DAB66D9FD0C297E9775290B0D5EE9A5B9E87B9C49F3E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/_i-JtR_lSxKg31N_RX1_6g/zh-cn_image_0000002838592005.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=01939E8A95AC3E5C814528E7C42A863B18573589A95B6817A977027498BAD6E6)
 
 ## 计算逻辑
 

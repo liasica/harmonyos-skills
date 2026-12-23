@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/os-new-feat
 title: OS新增和增强特性
 breadcrumb: 版本说明 > 更多版本 > 6.1.1(24) > OS平台能力 > OS新增和增强特性
 category: harmonyos-releases
-scraped_at: 2026-12-09T12:36:18+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:c813ac76289f86ce5b3af4391b3ab62d634e3de65a6ef4dce37701432cf41606
+scraped_at: 2026-12-23T08:13:23+08:00
+doc_updated_at: 2026-12-22
+content_hash: sha256:d2234c5126ec1bd6d3b38dc9b76e2c104145ef98b21f54e24f675828e9ef8315
 ---
 
 ## 6.1.1(24) Release新增和增强特性
@@ -93,7 +93,7 @@ AbilityStage组件管理器新增AbilityStage即将创建第一个Ability的回�
 
 * 应用主动接入平行视界功能时，通过新API接口能够运行时获取当前平行视界的分栏状态，方便对业务逻辑&UX动效等进行调整。（[API参考](../harmonyos-references/arkts-apis-uicontext-uicontext.md)）
 * 自定义组件支持跨Ability迁移。（[指南](../harmonyos-guides/arkts-create-custom-components.md#自定义组件支持跨ability迁移)）
-* 新增多个组件的C API：[OH\_ArkUI\_DecorationStyleOptions](../harmonyos-references/capi-arkui-nativemodule-oh-arkui-decorationstyleoptions.md)、[OH\_ArkUI\_TextDataDetectorConfig](../harmonyos-references/capi-arkui-nativemodule-oh-arkui-textdatadetectorconfig.md)、[OH\_ArkUI\_TextEditorSelectionMenuOptions](../harmonyos-references/capi-arkui-nativemodule-oh-arkui-texteditorselectionmenuoptions.md)、[OH\_ArkUI\_TextEditorPlaceholderOptions](https://developer.huawei.com/consumer/en/doc/harmonyos-references/capi-arkui-nativemodule-oh-arkui-texteditorplaceholderoptions)、[OH\_ArkUI\_TextEditorStyledStringController](../harmonyos-references/capi-arkui-nativemodule-oh-arkui-texteditorstyledstringcontroller.md)、[OH\_ArkUI\_TextEditorParagraphStyle](../harmonyos-references/capi-arkui-nativemodule-oh-arkui-texteditorparagraphstyle.md)、[OH\_ArkUI\_ShadowOptions](../harmonyos-references/capi-arkui-nativemodule-oh-arkui-shadowoptions.md)、[OH\_ArkUI\_TextEditorTextStyle](../harmonyos-references/capi-arkui-nativemodule-oh-arkui-texteditortextstyle.md)。
+* 新增多个组件的C API：[OH\_ArkUI\_DecorationStyleOptions](../harmonyos-references/capi-arkui-nativemodule-oh-arkui-decorationstyleoptions.md)、[OH\_ArkUI\_TextDataDetectorConfig](../harmonyos-references/capi-arkui-nativemodule-oh-arkui-textdatadetectorconfig.md)、[OH\_ArkUI\_TextEditorSelectionMenuOptions](../harmonyos-references/capi-arkui-nativemodule-oh-arkui-texteditorselectionmenuoptions.md)、[OH\_ArkUI\_TextEditorPlaceholderOptions](../harmonyos-references/capi-arkui-nativemodule-oh-arkui-texteditorplaceholderoptions.md)、[OH\_ArkUI\_TextEditorStyledStringController](../harmonyos-references/capi-arkui-nativemodule-oh-arkui-texteditorstyledstringcontroller.md)、[OH\_ArkUI\_TextEditorParagraphStyle](../harmonyos-references/capi-arkui-nativemodule-oh-arkui-texteditorparagraphstyle.md)、[OH\_ArkUI\_ShadowOptions](../harmonyos-references/capi-arkui-nativemodule-oh-arkui-shadowoptions.md)、[OH\_ArkUI\_TextEditorTextStyle](../harmonyos-references/capi-arkui-nativemodule-oh-arkui-texteditortextstyle.md)。
 * 新增一批属性字符串的C API。（[API参考](../harmonyos-references/capi-styled-string-h.md#oh_arkui_styledstringkey)）
 * 支持将含有竞争策略的事件分发到目标UI组件节点。（[API参考](../harmonyos-references/js-apis-arkui-buildernode.md#postinputeventwithstrategy24)）
 * 新增支持获取UIContext对应页面的根节点。（[ArkTS API参考](../harmonyos-references/arkts-apis-uicontext-uicontext.md#getpagerootnode24)、[C API参考](../harmonyos-references/capi-native-node-h.md#oh_arkui_nativemodule_getpagerootnodehandlebycontext)）

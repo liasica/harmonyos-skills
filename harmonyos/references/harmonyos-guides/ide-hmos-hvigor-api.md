@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 基础构建能力
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 扩展构建能力 > 扩展构建API > 基础构建能力
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:38+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:c6efe7fff24e69078c49b56d0953b845adb678f6f483f417d64ba5c800e01f5b
+scraped_at: 2026-12-23T08:16:00+08:00
+doc_updated_at: 2026-12-22
+content_hash: sha256:05a11850337431421bd9bf14376f1c8e00e66f278a179df3cfe8d3c99ae3d514
 ---
 
 ## Hvigor预置对象
@@ -524,7 +524,7 @@ getRootNodeDescriptor(): HvigorNodeDescriptor
 | --- | --- |
 | [HvigorNodeDescriptor](ide-hmos-hvigor-api.md#section1914012226435) | 根节点的节点描述对象。 |
 
-**示例：**获取构建的所有节点描述对象。
+**示例：**
 
 ```ts
 import { hvigor } from '@ohos/hvigor';

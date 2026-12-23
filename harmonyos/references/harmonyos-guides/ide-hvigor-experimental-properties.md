@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-ex
 title: 实验特性
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 提升构建效率 > 实验特性
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:36+08:00
+scraped_at: 2026-12-23T08:15:47+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:de3ec9c08fe5302febee0d43edc86ca4512d8164a6b323dbc795265c862300b4
+content_hash: sha256:e5195ef1a522b56cda1a07186f647bf27213a15239679d57004aa5175708e966
 ---
 
 为了打造更敏捷流畅的使用体验，新版本的Hvigor带来了一系列的编译构建性能优化实验特性，这些优化特性将显著提高工程的编译速度，降低峰值内存占用等。由于部分优化方案仍处于试验性阶段，您可能在这些特性中体验到效率的提升，也可能在特定场景中遇到待完善的问题，因此，这些特性提供了开关，用户可以根据业务需求开启后使用。
@@ -158,17 +158,17 @@ content_hash: sha256:de3ec9c08fe5302febee0d43edc86ca4512d8164a6b323dbc795265c862
 1. 按照以上方式开启开关**Enable ohpm execution by hvigor**。
 2. 在工程级build-profile.json5的module字段下，添加工程中不存在的模块，如testModule。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/vA6Ca9dcSBWW1AhkO4dXOg/zh-cn_image_0000002792862904.png?HW-CC-KV=V1&HW-CC-Date=20261217T232736Z&HW-CC-Expire=31536000000&HW-CC-Sign=952AFC582F8F266D8F8B1C088BB5C21206E0B950F286DEC68CC07D0CC9167C76)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/adkqCQbJTrOu4cPGMlK6lQ/zh-cn_image_0000002810591802.png?HW-CC-KV=V1&HW-CC-Date=20261223T001547Z&HW-CC-Expire=31536000000&HW-CC-Sign=94A25D7F7F544288465C1EA66708569A28DDDC8DB76642F21E21F0EA4515739D)
 3. 调用excludeNodeByName方法，排除不存在的模块testModule。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/0snFxik-SSK-nGvNPJXR1g/zh-cn_image_0000002821742811.png?HW-CC-KV=V1&HW-CC-Date=20261217T232736Z&HW-CC-Expire=31536000000&HW-CC-Sign=81D73F9C772EEB97576F889F34243616AD897440B2FB5D138A8BFF76E7F4331C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/t91_65bdRNSP-tKE_eeB7g/zh-cn_image_0000002838591719.png?HW-CC-KV=V1&HW-CC-Date=20261223T001547Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AD53A2B4196F4C47C432FCBC30F43240BD690D195217F130FDB6911FD9D4009)
 4. 执行构建成功。
 
 **使用场景二**
 
 调用[setDependenciesOpt()](ide-build-expanding-context.md#section18789410129)、[setOverrides()](ide-build-expanding-context.md#section469812496459)等方法动态修改oh-package.json5中的依赖信息后，执行sync或build等操作时，DevEco Studio会执行两次ohpm install操作，开启开关后，Hvigor仅执行一次ohpm install，可提升构建的效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/0WrZm0GDTIi5UEFKyId8tg/zh-cn_image_0000002821822815.png?HW-CC-KV=V1&HW-CC-Date=20261217T232736Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F78FF8DABD6CE3799B8D46FB29BFD7326F5EFA61FE47354A51C6225A0ECBF8E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/lG7PwuHxTOWMKkF067JMig/zh-cn_image_0000002838711731.png?HW-CC-KV=V1&HW-CC-Date=20261223T001547Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBED9597BCD4979B6B784EE78E85D42C132BBB845AFF3D2993BC4C46DEE549D7)
 
 ## 通过IClang提升C++增量编译效率
 

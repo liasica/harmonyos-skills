@@ -3,27 +3,27 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-debu
 title: debug启动调试
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 应用调试 > 代码调试 > ArkTS代码调试 > debug启动调试
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:46+08:00
+scraped_at: 2026-12-23T08:15:57+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:3334b5de80bc09dce1339a294a31782d018c4f1cbe9ae15b27ba8942cbbb0b8e
+content_hash: sha256:344aa6b226e1be0bdf42d1e4b4ffd90baa3d705d3e619fe55c6816a730b381d3
 ---
 
 可以按照以下方式启动调试会话。
 
 1. 如果需要设置断点调试，找到需要暂停的代码片段，单击该代码行的左侧边栏。设置断点后，调试能够在正确的断点处中断，并高亮显示该行。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/ogFeUCgEThCWo1Z9geHt_Q/zh-cn_image_0000002810327078.png?HW-CC-KV=V1&HW-CC-Date=20261217T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E243A1976634DFF61AB605D93DF003B47BF64B882C81D5B784ABF18CCD44273)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/uM4v6KBGTXmwmMYIf3Ej9Q/zh-cn_image_0000002810327078.png?HW-CC-KV=V1&HW-CC-Date=20261223T001556Z&HW-CC-Expire=31536000000&HW-CC-Sign=49DF2E83CCAEC8EC9CAF37995757B2777FDDC473F699A1D62B6B6099A8C0A344)
 2. 在设备选择框中，选择调试的设备。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/7vVoJbtWTQa92mQlbzt8dQ/zh-cn_image_0000002810167088.png?HW-CC-KV=V1&HW-CC-Date=20261217T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=489101FFBA0845F5F5243215359DE9DD0374D50863A6E2058B10B3DA6408B58D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/s9I7oiohTnKSPA9XVThVpw/zh-cn_image_0000002810167088.png?HW-CC-KV=V1&HW-CC-Date=20261223T001556Z&HW-CC-Expire=31536000000&HW-CC-Sign=27066B538E127EA1E0D928E44A12680BD9C0D0EE23964C4B0B4268F713674A05)
 3. 选择启动调试的配置，在模块选择框中选择需要调试的模块。也可以[配置调试参数](ide-hmos-run-debug-configurations.md)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/Qhj-zrZRQJmeATFZGtLNxQ/zh-cn_image_0000002810167090.png?HW-CC-KV=V1&HW-CC-Date=20261217T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A98C4A52C9AAA08A9A0FCEC6A395AF5DB48BC0FFBC38F1351E26E4DE22CEAF2)
-4. 在工具栏中，单击调试 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/JLcv4ABiTAaX1-R7q-tPLQ/zh-cn_image_0000002838447023.png?HW-CC-KV=V1&HW-CC-Date=20261217T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=802B0549BA42FCF6FB67A664B1B3039B262D1603AF56C36C86D3D090811816DD)。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/e0rCCF14SA-kEo5sPZ1B-g/zh-cn_image_0000002810167090.png?HW-CC-KV=V1&HW-CC-Date=20261223T001556Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCE57442FF08F4E996813525A86CBFCB6CD24EA7F1F1F643DD33563A98DD5979)
+4. 在工具栏中，单击调试 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/CGRfYQeUSAyNSkiJElFBrg/zh-cn_image_0000002838447023.png?HW-CC-KV=V1&HW-CC-Date=20261223T001556Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AC050E74D1E1B26AEC6FE26F21409D8661DCFD6A8E15832091C25BD2B97E1A4)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/zolUhY56Q5aJoLtrTtBs_w/zh-cn_image_0000002838367007.png?HW-CC-KV=V1&HW-CC-Date=20261217T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD09DE281BFA9CB18671FAD100C77E855D23B730CB98AD382D2627463E0147CC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/pzMSARFFTYeeNkN-UM8nLQ/zh-cn_image_0000002838367007.png?HW-CC-KV=V1&HW-CC-Date=20261223T001556Z&HW-CC-Expire=31536000000&HW-CC-Sign=27F832BFA133AD0DC5FA97DDB1D9D98CF40516D9FA1720052CBC0F8CF0631ACD)
 5. 启动调试后，开发者可以通过[调试器](ide-hmos-debug-arkts-debugger.md)进行代码调试。
 
    如有断点会在断点处高亮，并展示当前断点处的帧和变量。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/5EaC3p_2QQWBAYD6BdVQJw/zh-cn_image_0000002810327080.png?HW-CC-KV=V1&HW-CC-Date=20261217T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=63B89E9AC183993FA20DD78592B1B1BF1B147269052E34F79B9D20E8F59A9B34)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/yz02yDDUQK2G_3fgznWHZQ/zh-cn_image_0000002810327080.png?HW-CC-KV=V1&HW-CC-Date=20261223T001556Z&HW-CC-Expire=31536000000&HW-CC-Sign=431BF95CCDA65CE9787467110E2023489169DD0C7223F1F7342ADA445D6A0950)

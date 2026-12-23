@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/storage-usage
 title: 存储空间使用与文件生命周期管理
 breadcrumb: 指南 > 应用体验建议 > 应用系统资源管理体验建议 > 存储空间使用与文件生命周期管理
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:59:09+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:da03638a65559a860502352148147d4715c18c2a6e2d168f9475f12022f74880
+scraped_at: 2026-12-23T08:16:01+08:00
+doc_updated_at: 2026-12-22
+content_hash: sha256:5a1785a8ffbb878d694e2d4a4bf2d3a2195c75f9307d8b0ba403cb45cbb8fdef
 ---
 
 ## 概述
@@ -239,7 +239,7 @@ HarmonyOS 公共目录按文件类型和用途划分为以下功能目录：
 
 **保障机制**
 
-【应当】 异常退出后，应在下次启动时检测并清理未清理的临时文件，或先提供恢复机制、恢复失败时清理。
+【应当】 异常退出后，应在下次启动时检测并清理残留的临时文件，或先提供恢复机制、恢复失败时清理。
 
 【推荐】 缓存和过期文件的清理可在应用启动时或空闲时触发。
 

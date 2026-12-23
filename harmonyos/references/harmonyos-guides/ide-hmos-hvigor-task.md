@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 开发hvigor任务
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 扩展构建能力 > 开发hvigor任务
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:48+08:00
+scraped_at: 2026-12-23T08:15:58+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:f8ddcd5107965ec6222fa4aa89056459825382f38c8d3e1745b673c1ff7c183c
+content_hash: sha256:fd8ab7006f02b61d726ea4a66d6949fbb67e7af85c73c8e93a06f88f62285b08
 ---
 
 ## 了解任务
@@ -65,4 +65,4 @@ Finished
    ```
 4. 查看任务执行结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/tyFbixNsSD23qDJ_hqdvIA/zh-cn_image_0000002838366965.png?HW-CC-KV=V1&HW-CC-Date=20261217T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BAE37114BA80926CCD4159766E9F4F931D17C3A335F4462511F23B80E93CA62)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/uXsvTCdIQMOLRazsUI8B_w/zh-cn_image_0000002838366965.png?HW-CC-KV=V1&HW-CC-Date=20261223T001558Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BDD1158C6FF12280224A80405DE7D9CFB56AA641AAD1C189D7824A0F3A3B1BD)

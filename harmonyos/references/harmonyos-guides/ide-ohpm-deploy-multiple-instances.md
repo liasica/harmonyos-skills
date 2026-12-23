@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-depl
 title: 多实例部署
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 部署指导 > 多实例部署
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:24+08:00
+scraped_at: 2026-12-23T08:15:35+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:7cf4951b986fecfc3de19bf5a0da2f38c42d460a1c7aece14b8242198f3c4f7a
+content_hash: sha256:ae03a6f5ca76b5c97152bce5b0db30d648c53d889fe1f1d2a5772342a2fe49ea
 ---
 
 **说明** 
@@ -31,7 +31,7 @@ content_hash: sha256:7cf4951b986fecfc3de19bf5a0da2f38c42d460a1c7aece14b8242198f3
 
 1. 解压ohpm-repo工具包。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/S-RTJfHYS46alDm73nwdKw/zh-cn_image_0000002821743521.png?HW-CC-KV=V1&HW-CC-Date=20261217T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=44FB82F8E9551200EBF85F65FAC84472B6E2B9DAE6640FC15471D8E62DAA5E62)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/4oQGYNxITAu_W6MFJS14fA/zh-cn_image_0000002810429892.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=69B54B005BE403D3121F942D55E89D1596BD630D49551CC3E1F8E008C3173130)
 2. 请将ohpm-repo工具包解压目录中bin目录的路径配置到[系统环境变量](ide-ohpm-repo-faq.md#section1270373714319)path中，执行如下查询命令:
 
    ```screen
@@ -108,7 +108,7 @@ content_hash: sha256:7cf4951b986fecfc3de19bf5a0da2f38c42d460a1c7aece14b8242198f3
 
    安装成功日志信息如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Iw1GQFfARu--3GCJkhe9zA/zh-cn_image_0000002821743513.png?HW-CC-KV=V1&HW-CC-Date=20261217T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9CA532B67AADD0DA47DAC6D870B847E2D558C71830BB4F78F469DC9A1CF701F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/YYVAm82sTfeGF9q0FDMSVQ/zh-cn_image_0000002810429888.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E55AE6F984BBBC67DA0A5C1F1CBEC754275EF74F92639B4624971976008E529 "单击放大")
 5. 安装成功后，必须根据给出的提示信息刷新环境变量，针对Windows系统和Linux/Mac系统，有不同处理方式：
 
    **说明** 
@@ -126,7 +126,7 @@ ohpm-repo start
 
 启动成功日志信息如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/lSsj38ZdSnC0X57DqdEy0Q/zh-cn_image_0000002821743519.png?HW-CC-KV=V1&HW-CC-Date=20261217T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=4828B00B898D4544A3DD866597695FAF51E35C4877D98D31941B1FEC1167DBCC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/1BFgnQVhQ42E4zUdxM4XAg/zh-cn_image_0000002810589892.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D600FAA6CE9F358760B8CF68542095C813B3895BAA67C414B06E5BDE71A5773 "单击放大")
 
 ## 打包和部署
 
@@ -146,7 +146,7 @@ ohpm-repo pack D:\ohpm-repo
 
 打包成功日志信息如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Fq0KJf8VRuGzhHPG93lViw/zh-cn_image_0000002793023580.png?HW-CC-KV=V1&HW-CC-Date=20261217T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C0B737F3DAD540D2FD826418FFF59F694A44F1FB450C4D777B16F053CB2C733 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/luXpgzQ9QEe8HZO7YG5q8Q/zh-cn_image_0000002838709821.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=29BE64246166E243E6500C1F1219F7613FE952DF5ADF595CC494D9815970475A "单击放大")
 
 ### 部署
 
@@ -163,11 +163,11 @@ ohpm-repo deploy D:\ohpm-repo\bin\pack_1695805599689.zip --deploy_root D:\new-oh
 
 部署成功日志信息如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/LPWxiPgZTIi7rZP89FTLLw/zh-cn_image_0000002792863610.png?HW-CC-KV=V1&HW-CC-Date=20261217T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DB7FBD7FDAA81B41143657A2EAAF576F046B2993160C83A8C6B934B0AA3F895 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/-pY61IOMRFa-v-DGeCqQLQ/zh-cn_image_0000002838589799.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A74AEF94DE32E9E7534EBFC6B62FE4BD91FA7894A8F50B76188A331DD4F61A3 "单击放大")
 
 部署成功后可执行ohpm-repo start启动ohpm-repo。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/g61FsZd4S9Wb74uQ_m6CEQ/zh-cn_image_0000002793023574.png?HW-CC-KV=V1&HW-CC-Date=20261217T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=840BF0145DB3672FB65EEE221CC8B1DA315BCC029F76491D6BCA9EE156EA53F8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/Fn81RnNrQtqVIoldVLdghw/zh-cn_image_0000002838709817.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C0677C15F43C9F9C642BC5F32A453C7C91841A4A18241EADF3B70E0D178DAB4 "单击放大")
 
 ## 配置自动重启（可选）
 
@@ -229,6 +229,6 @@ ohpm-repo deploy D:\ohpm-repo\bin\pack_1695805599689.zip --deploy_root D:\new-oh
    ```
 2. 按下win+R，输入shell:startup，回车：弹出启动文件框；将run-repo.bat文件剪切到启动文件夹下即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/wXexauySSPuNxsQ1_K3_mQ/zh-cn_image_0000002793023578.png?HW-CC-KV=V1&HW-CC-Date=20261217T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=98147BDAE93DB300DF0ABF3C4547129AFAC7BEA49A7350C78042FA8CC5FF8F81 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/yFs8CMKKRFOPSYbbNzFl4Q/zh-cn_image_0000002810589880.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=424173EBAEDB9C8AF1493FE36E21D8FFD1E73F5B69D4B4BEA32A20D45F011FA4 "单击放大")
 
 现在，每次系统启动时，都会自动执行run-repo.bat脚本中的命令。

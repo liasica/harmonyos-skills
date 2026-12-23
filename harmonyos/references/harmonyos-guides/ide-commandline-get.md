@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-commandli
 title: 获取Command Line Tools
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 获取Command Line Tools
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:39+08:00
+scraped_at: 2026-12-23T08:15:49+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:44ecb09f4bddbc12903954adf6fc85cb231b2ade969d5d696ab46cb518b2d901
+content_hash: sha256:b5f111cdbea103ef58365ae3cfe7f84dc1532e99abb2b8c0783af057f44760e9
 ---
 
 Command Line Tools集合了HarmonyOS应用开发所用到的系列工具，包括代码检查codelinter、堆栈解析hstack、命令行构建hvigorw、三方依赖管理ohpm和SDK中包含的一系列工具等，本文主要讲解codelinter、hstack、hvigorw等工具的使用方式，关于SDK中包含的工具的使用指导请参考[SDK命令行工具](command-line-tools-overview.md)。
@@ -28,7 +28,7 @@ HarmonyOS SDK已嵌入命令行工具中，无需额外下载配置。
 
 例如将命令行工具解压到D盘根目录，示例如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/HqqlS8LeSraZ69aUwtiXFg/zh-cn_image_0000002821823639.png?HW-CC-KV=V1&HW-CC-Date=20261217T232739Z&HW-CC-Expire=31536000000&HW-CC-Sign=865917506FD697B29140DB1370112F127EC88B71DD56F80FBCE66358D9673E4A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/rmXy5l4UQnmLpZU0ha6oKA/zh-cn_image_0000002838591191.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=5195CCF3DB0B997371C5CE9E20147026D8E40362597EE132EEB5F90750E907ED)
 
 ### macOS/Linux
 

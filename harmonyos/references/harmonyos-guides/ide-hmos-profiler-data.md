@@ -3,26 +3,26 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-prof
 title: 数据区
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 优化应用性能 > DevEco Profiler调优工具简介 > 数据区
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:49+08:00
+scraped_at: 2026-12-23T08:15:59+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:41bde9c143843d8779627226ccc934f99984cba1b249ae734106a6d2eff41c80
+content_hash: sha256:aecace9c5c9d6944a49639810872f65ca1b9d844d1b1649d5f235e5f8562c373
 ---
 
 在数据区域，DevEco Profiler提供了对性能数据的可视化呈现结果。由于每个场景化模板所提供的可视化能力各不相同，本章节对所有模板的通用能力展开介绍。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/1Y67VmqHTLK8gf9xXEUa8w/zh-cn_image_0000002810167284.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D4DEACCC50C714820C55AF5E15DAB2DB4AB2637AAED37DE766FD13222965B15 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/DiBnT6UFSN-8iUcOO5PGDw/zh-cn_image_0000002810167284.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E541034040B7A25C2E5C129045A0D34F39672E215B52B1384222DD9F0067F6B "单击放大")
 
 整个数据区可以分为五个区域：
 
 ① 工具控制栏：提供收藏、离线符号导入、泳道过滤和数据全量展示等辅助功能的管理能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/7xOk5TZySKW5RIJKhdbj4A/zh-cn_image_0000002838367209.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=05F808C5129F352E04F76FC11F2F96A6C8CA448BD05E0066D47F225102CB5577)：离线符号导入按钮。点击后可以导入带有调试符号表的Native库，对应的Native函数栈符号将被还原。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/If9P1cBGRp2AeRajV5z15Q/zh-cn_image_0000002838367209.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=E873ECAFF20DC2F9FC5A0E9FC7A3F10E0F93772EAE48317171BE3A244E4AEF3A)：离线符号导入按钮。点击后可以导入带有调试符号表的Native库，对应的Native函数栈符号将被还原。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/gkfspMFBQyu8-t578EBmRA/zh-cn_image_0000002838447215.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBE26071A3AE642ED53681511F2C2E6A367A0347BC422B4A16503D6B6F3B75B7)：收藏泳道的隐藏/折叠按钮。激活后会隐藏/折叠收藏的泳道，高亮时展示收藏的泳道。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/5crOfA1tQGuLBZslYRkz3w/zh-cn_image_0000002838447215.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=92B684A25852D5B03768F1F16DBE094D67A4A7F9DF186D54FA0E2911F9292D5E)：收藏泳道的隐藏/折叠按钮。激活后会隐藏/折叠收藏的泳道，高亮时展示收藏的泳道。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/6mGxqvtMQK67qt3hvATVdw/zh-cn_image_0000002810327274.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=B247E38005C9727DE57F4926273AF5EF6A6C0E6D0CB0E2A013EA537835945E44)：泳道筛选按钮。点击可选择泳道进行过滤。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/OyHPua9zTQOygRjNNPYDVQ/zh-cn_image_0000002810327274.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=095B155BE1B623043ED428D0E6790A3F4B9D4E0BED9AA82727DF654FB4B3DF27)：泳道筛选按钮。点击可选择泳道进行过滤。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/qCZSTir8RS68KxWx5jn-sg/zh-cn_image_0000002810167290.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=2322BD8D6AB0EC42F1A0820804DB32E5516669CB338D9BF0D7C4DE707D56F0EE)：数据全量展示按钮。点击后时间轴尺度自动调整，将展示会话完整时间范围内的数据。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/A6ecGUGYTqKYgooJW_61iQ/zh-cn_image_0000002810167290.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3F1DE9C5A46923456BC5C699E2CE423B496613A4EB19D6442020FBA6EF221C0)：数据全量展示按钮。点击后时间轴尺度自动调整，将展示会话完整时间范围内的数据。
 
 ② 时间轴：提供横向时间轴，用于显示数据时间戳。
 
@@ -43,19 +43,19 @@ content_hash: sha256:41bde9c143843d8779627226ccc934f99984cba1b249ae734106a6d2eff
 
 可以开启和结束会话的录制，点击工具栏的首个按钮即可，如下图所示分别对应开启录制、结束录制功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/AbR9RhAWRnWj3rHP8PLj9Q/zh-cn_image_0000002838367205.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1E760F8B94019A5D3B215D125C2C7821713B8DA402A5E9CE23BC54C11927923 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/ON9Xp_Y-QB-yP62Zj-3QoA/zh-cn_image_0000002838367205.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8058303FF6553BF4815AA76F634E8A200EF27EFC38598A6581DEC9E670ECDB3 "单击放大")
 
 ### 时间轴控制
 
 DevEco Profiler工具提供了各种丰富的时间轴操作功能：
 
-* 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/2e7K1S9DQVCA6e7kmhJdZg/zh-cn_image_0000002810327268.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C0A94ABA647F4DDEE966C7B1F8C7C8FD442E0EA991AC0687A922EF27DCF4034)按钮展示全量数据，时间轴尺度会自动调整，展示会话完整时间范围内的数据。
+* 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/RkV2xeUBROGXi-s5g8RtvQ/zh-cn_image_0000002810327268.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B074F996E8F3E3724DE3A2F0E74F0438D672FD8B95859202B15A1C383F9AB1D)按钮展示全量数据，时间轴尺度会自动调整，展示会话完整时间范围内的数据。
 * 鼠标单击右侧泳道数据区后，使用快捷键A/D或使用Shift+鼠标滚轮，可以调整时间轴所示的时间范围；通过快捷键W/S或使用Ctrl+鼠标滚轮，可以调整时间轴所示的时间范围的大小。
 * 拖动泳道右侧滑条或者滑动鼠标滚轮，可以控制泳道上下滚动。
 
 更多快捷键使用方式请参见[快捷键](ide-hmos-shortcut-key.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/_Dn31jSXTwCcBGOBxo_zzw/zh-cn_image_0000002810167286.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=6550BE29D8E410C3B7C29A4F1A50643FA319BAFC4D3B5CC98145FF70E86C89AD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/RZBqxVYrQmaU_VTQsxCb3Q/zh-cn_image_0000002810167286.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=58D9C4B105EA1E873ECD1BDAC69021DEE0A9E617FC7A42206312E497F360FC6F "单击放大")
 
 **说明** 
 
@@ -65,36 +65,36 @@ DevEco Profiler工具提供了各种丰富的时间轴操作功能：
 
 为了便于开发者记录分析出的关键时间点，DevEco Profiler工具提供了两种时间标记功能供开发者使用。
 
-* 方式一：单点时间标记。单击需要关注的时间点，添加的时间标记显示为![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/o4XmrKPNSNGwMxhKgE_Sug/zh-cn_image_0000002810327272.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC9FBB9B6A8291FD9D8E65BD6C221CEED5C74AC971CAC14876789CDA71DD8487)（快捷键为M，颜色可自定义）。
-* 方式二：时间段时间标记。鼠标框选要关注的时间段，单击该时间段右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/MBXZAfimQ82nRyLaVyBDtQ/zh-cn_image_0000002838367203.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=C79D9CAA9231BC4F8F0EE78B184C8D248AEFA44D25F45DDC2A6E2B463499AECA)添加时间段起始标记（快捷键为Shift+M，颜色可自定义），如下图所示。
+* 方式一：单点时间标记。单击需要关注的时间点，添加的时间标记显示为![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Y2Rb5O62QECLW2GYtiNdag/zh-cn_image_0000002810327272.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=30789A246E7AC6B3AACCDCBB5D56AA79AF6EDF43CD87A3C95FDCB5160F9A4C9A)（快捷键为M，颜色可自定义）。
+* 方式二：时间段时间标记。鼠标框选要关注的时间段，单击该时间段右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/MRc8sblhR_St8GkCYOTdzA/zh-cn_image_0000002838367203.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=49FF4EAD61EC47E665BE87C1A91780FC6559FDC2BDF910339C11476D08EA7CA9)添加时间段起始标记（快捷键为Shift+M，颜色可自定义），如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/k9Aw_NepSvS9W9kaWccZXA/zh-cn_image_0000002810167282.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB339C12710705E0389C47044423034E1CAAA6665D89DB501CA03744956D17AC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/R26YhV_jSVK9OvX8o7B4UA/zh-cn_image_0000002810167282.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=3496A3602D5825FBE5E3D760606F9179BE1DB020F77FD61C01BE77BB803567B1 "单击放大")
 
 标记放置完成后，支持使用**C****trl+**，向前选中单个标记，**C****trl+.** 向后选中单个标记；**Ctrl+[**向前选中时间段的标记，**Ctrl+]**向后选中时间段时间标记。同时，支持通过单击鼠标右键点击**编辑****标记**，在弹出的标记属性框中修改标记的描述和颜色信息，或者**删除标记**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/eQymHg9VS-q_Z-cDTMaQwQ/zh-cn_image_0000002838447211.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AE952C9DE32435DDE3842AA501ECFA00A68B7C21F15F0FBFD1ED66ABE708CBA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/ArKDkG_7T3i3lfgwhC8bwg/zh-cn_image_0000002838447211.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=301A259F1331EEE064112ABBDCD747D921E21D55EE8A9B606464FEA2D5493B4F "单击放大")
 
 ### 收藏泳道单元
 
-在使用工具分析，可能会遇到泳道单元过多，导致想分析的泳道单元间隔过远、分析低效的情况，使用收藏功能，可以帮助开发者将关注的泳道单元提拉到泳道区域的顶端。将鼠标悬停在想要收藏的泳道单元之上，出现收藏图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/QLWU1eb5S1auOLWqcbrM8A/zh-cn_image_0000002810327276.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BE90C29B8841EFCC0F95AC073849123E72B70FB101EDA045F21BDE962B2F76A)，点击该按钮即可完成收藏，再次点击该按钮则取消收藏。
+在使用工具分析，可能会遇到泳道单元过多，导致想分析的泳道单元间隔过远、分析低效的情况，使用收藏功能，可以帮助开发者将关注的泳道单元提拉到泳道区域的顶端。将鼠标悬停在想要收藏的泳道单元之上，出现收藏图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/_5Op8WqFQH2fYSjp03aCdg/zh-cn_image_0000002810327276.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD833B6665749DFE853349D04D8146E16AA80520E2FF565EBA19FEAFE4358AEC)，点击该按钮即可完成收藏，再次点击该按钮则取消收藏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/esNkaKMrRtKt9dpcPvn3EQ/zh-cn_image_0000002838447217.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=192A491C605E5E3CA7ECFD50D3EDAF22F634E067FE3DAD910BF84666223F6EBC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/_cnrdeZNSTq34BnCEYtSEg/zh-cn_image_0000002838447217.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=F69D5951002EF1A294CB2D8007B1C0791F38EA3A407C0822F63D8EC3204B56D5 "单击放大")
 
-此外，由于顶部区域空间有限，工具还提供了压缩泳道的能力，点击泳道中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/hcoXkVDpRwamnVpRxn0Rqg/zh-cn_image_0000002810327278.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=13AA2C10595CADB8122BBC14C3F06C468208185EFC7DDD1B92E7E93DDC265605)图标，可以将收藏的泳道单元进行折叠。
+此外，由于顶部区域空间有限，工具还提供了压缩泳道的能力，点击泳道中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/WDBUlOCKS3qX2t94kKSe1w/zh-cn_image_0000002810327278.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E70EEFAFDE8A3EFC5EAEBF46DC67C8A7D1F5FB136086775AB6C654D0FA70BD0)图标，可以将收藏的泳道单元进行折叠。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/o0Tb7m9TTyCNYLn66RdTtQ/zh-cn_image_0000002810327270.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=E16A0953116E48ABAFFF68F240939EA0A425A2B87C5D9CC1939CDCE1A8807446 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/2QLXZC5BR5SwRLorMiIdpQ/zh-cn_image_0000002810327270.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=9510A6834C15B93C64A2BC0BF7F4D4A273EA1B1DB93034BB8D128652AEA01A29 "单击放大")
 
 如果收藏的是父泳道，且泳道标题展示不完整，当鼠标悬浮到泳道标题区，会提示该泳道的泳道标题信息。
 
 如果收藏的是子泳道，当鼠标悬浮到收藏的子泳道标题区，会提示该泳道的父泳道和子泳道标题信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/78FfN0tHRt-PmqjyaqWGMQ/zh-cn_image_0000002838367207.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAB08D457443D547EE541BEC050F8118184111F4B12961658410EE4AC1BC7A76 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/2jUb-B-lRUGkMp7lNdEe3Q/zh-cn_image_0000002838367207.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACD56E189465B827E9A047BCB1551D219FCCACD81F3C730C755D82EC28C70790 "单击放大")
 
 ### 离线符号解析
 
-为便于开发者分析Native的函数热点，工具提供了符号导入的能力，开发者可以点击工具控制栏的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/Hd-FXsBvS3md0o9hJteyCg/zh-cn_image_0000002810167288.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=22E72815D9A26F5B438731205F3D1246EFAE5FCF7ABBEFE6C0A041B99DF95CBF)按钮，选择带有调试信息的so库导入，之后工具会利用此信息，将采集到的函数偏移信息转换为对应的源码符号（包括系统so库、用户自编译的so库、三方库）。
+为便于开发者分析Native的函数热点，工具提供了符号导入的能力，开发者可以点击工具控制栏的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ZIh9zBA-SSmp5BpuTiXeRQ/zh-cn_image_0000002810167288.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1C42CB3F084705F22795449D8949005FA88F32EB43D10D430952EA862998E8B)按钮，选择带有调试信息的so库导入，之后工具会利用此信息，将采集到的函数偏移信息转换为对应的源码符号（包括系统so库、用户自编译的so库、三方库）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/2GH3RK9hS7aHYXlVh1gv4g/zh-cn_image_0000002838447213.png?HW-CC-KV=V1&HW-CC-Date=20261217T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=B59941575D75482D539FCB7DE3055A965078D0095E75128907CA9DE45F0A57FC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/G3vcdrNBTeK_eT_SZDVTVw/zh-cn_image_0000002838447213.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=4085846B8D0B8C322034A363746D5C7DE68718E643EF3024EE6F9EA1D9B32A4F "单击放大")
 
 **说明** 
 

@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-compile-b
 title: 构建产物说明
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 概述 > 构建产物说明
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:35+08:00
+scraped_at: 2026-12-23T08:15:46+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:048366f4ee83f1852517e72eed9be45f66b0294f5d07a7b2c50a7589105bc97e
+content_hash: sha256:d241b2361f2fd358bac39afb10fedb6bc74a31dab7e1987d29a53875f4d9676d
 ---
 
 ## HAP/HSP构建产物说明
 
 以HAP为例，release模式的构建产物一般包含以下文件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/CExo0xRcRxmXO9VODOeM4Q/zh-cn_image_0000002793022662.png?HW-CC-KV=V1&HW-CC-Date=20261217T232735Z&HW-CC-Expire=31536000000&HW-CC-Sign=209817AC251ADA180DCE418E63351C5B075B4A2AD6219D99215DFF722AE8593F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/SeLi5TlASUyFYzj3mMpSGw/zh-cn_image_0000002810431482.png?HW-CC-KV=V1&HW-CC-Date=20261223T001546Z&HW-CC-Expire=31536000000&HW-CC-Sign=47361268B198BDCBABC1729BBAEA0507C5E79C66E1CB5C487E28B6CA5E677A7C)
 
 * resources：构建产物中的资源文件目录，如图片、媒体资源、配置文件等。
 * modules.abc：构建产物中通过源码编译出的字节码文件。
@@ -36,7 +36,7 @@ content_hash: sha256:048366f4ee83f1852517e72eed9be45f66b0294f5d07a7b2c50a7589105
 
 APP构建产物如下，其中包名取决于个人项目中的模块名，与下图可能不同：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/IcTM9tKvS-ybtkoNWftYUw/zh-cn_image_0000002821742601.png?HW-CC-KV=V1&HW-CC-Date=20261217T232735Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3EF78E78D38447FDB461220B65A056FEC312C2099CA530BCC0633BB5D33ED72)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/aYL3wjztSt2Hq5v91MUxSw/zh-cn_image_0000002838591395.png?HW-CC-KV=V1&HW-CC-Date=20261223T001546Z&HW-CC-Expire=31536000000&HW-CC-Sign=D605ADC5A13CE310ACAB86209EE6DCBB349DEC8EA9660F0A85E2E8EC33AB9106)
 
 * entry-default.hap：由字节码、资源、三方库、配置文件等打包生成的entry类型的hap包，是App应用安装和运行的基本单元，application-default.hap是feature类型的hap包。
 * library-default.hsp：由字节码、资源、三方库、配置文件等打包生成的动态共享包，可实现代码和资源共享。

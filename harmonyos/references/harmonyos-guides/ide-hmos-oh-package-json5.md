@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-oh-p
 title: oh-package.json5
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 命令行工具 > 三方依赖管理工具（ohpm） > oh-package.json5
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:40+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:ebde21c4cc39b06ac6ec1df922939bf431db0a50c86578e24388deb030c5d717
+scraped_at: 2026-12-23T08:16:00+08:00
+doc_updated_at: 2026-12-22
+content_hash: sha256:dea3ddbad0dde2afecab187045254dea771016e370f7b2a1ddde8a7cf3a92cfa
 ---
 
 支持区分工程级与模块级oh-package.json5配置。其中：
@@ -24,7 +24,7 @@ content_hash: sha256:ebde21c4cc39b06ac6ec1df922939bf431db0a50c86578e24388deb030c
 | **依赖配置** | dependencies | 生产依赖 | 可选 | 对象 | {} | 用于配置参与编译/运行阶段使用的依赖，声明需要在代码中import的三方库（不建议在工程级oh-package.json5中配置生产依赖）。 |
 | devDependencies | 开发依赖 | 可选 | 对象 | {} | 配置开发态依赖，配置只能参与项目的开发或测试阶段的依赖。如果被依赖的组件最终要与依赖的组件一起发布到目标机器（如手机）上使用，则不能在其中配置。 |
 | dynamicDependencies | 动态依赖 | 可选 | 对象 | {} | 配置项目动态依赖的HSP模块。在开发者需要动态加载HSP的时候配置使用（不建议在工程级oh-package.json5中配置动态依赖）。 |
-| overrides | 依赖覆盖配置 | 可选 | 对象 | {} | 支持将依赖树中的包替换为另一个指定版本，详情见[overrides](ide-hmos-oh-package-json5.md#zh-cn_topic_0000001792256137_overrides)。 |
+| overrides | 依赖覆盖配置 | 可选 | 对象 | {} | 支持将依赖树中的包替换为另一个指定版本，详情见[overrides](ide-hmos-oh-package-json5.md#section112461629142313)。 |
 | overrideDependencyMap | 重写依赖关系 | 可选 | 对象 | {} | 支持将依赖树中包的子依赖替换为配置文件中配置的依赖，详情见[overrideDependencyMap](ide-hmos-oh-package-json5.md#section106151513236)。 |
 | exclusions | 第三方依赖的子依赖排除配置 | 可选 | 对象 | {} | 支持移除第三方依赖（远程依赖、本地文件依赖）中的一个或多个子依赖，详情见[exclusions](ide-hmos-oh-package-json5.md#section18586313199)。 |
 | **其他** | scripts | 自定义脚本 | 可选 | 对象 | {} | 维护一个脚本别名到脚本内容的映射表，开发者可以通过ohpm run <脚本别名>来触发对应脚本内容的执行。 |

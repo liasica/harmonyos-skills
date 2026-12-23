@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-log-
 title: 采集日志与诊断数据
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 附录 > 采集日志与诊断数据
 category: harmonyos-guides
-scraped_at: 2026-12-18T07:27:47+08:00
+scraped_at: 2026-12-23T08:15:57+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:8abeebb749b80fd53b3d7e222edbff266b7d2fd6eac0345fa10bcc74f2f1555a
+content_hash: sha256:8a8599c9cd157ecaf671fce99cbddf5cad633e02d2af125b8b115a90b14dc0e2
 ---
 
 若开发过程中遇到鸿蒙电脑DevEco Studio卡顿、卡死或其他故障时，可通过如下两种方式回传日志信息，帮助DevEco Studio提升稳定性体验。
@@ -14,13 +14,13 @@ content_hash: sha256:8abeebb749b80fd53b3d7e222edbff266b7d2fd6eac0345fa10bcc74f2f
 
 点击**通知**弹窗中的**发送报告**，点击**确认**后向DevEco Studio回传日志信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/MVUTFu5tTki8CxL_JivpGQ/zh-cn_image_0000002810327264.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DF490F20C3C7E9B23AA1B1E5D1A21FE6428E469708318AA83D13BBE18943B37)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/U_BsPlKjSs-4laKmcXJNdw/zh-cn_image_0000002810327264.png?HW-CC-KV=V1&HW-CC-Date=20261223T001557Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B2DBBC6B1D5B73EA9CD5B5110388130B2138153718FE26FDF4F0CDB5C3512EE)
 
 **方式二**
 
 1. 请在**文件 > 设置** **> 应用程序 > 数据共享**设置界面，勾选**发送使用统计数据**，开启数据采集开关。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/6wbrH8tDRzSWqiWa44QG0A/zh-cn_image_0000002810167280.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A1B7A760C9B11D5279E9B6423F4B904A4AB713769377A9F669DF55B86837959 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/axTKDtDXSLCn5bTL0u_iHw/zh-cn_image_0000002810167280.png?HW-CC-KV=V1&HW-CC-Date=20261223T001557Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9CFBE882E9BA86C89165704915CFF4FDC4886E20062A83825A2C2C09E4928D6 "单击放大")
 2. 在菜单栏单击**帮助 > 采集日志与诊断数据**，选择并上传相关日志。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/gl4XJMxKRY2l_qgqJoUscw/zh-cn_image_0000002838367195.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D1F5D5E872EF325BDE03B2246ACEC8D9A8468D90016984F16BA830002C34E4B "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/Dm6F1RORQgyJUr_zVtbwgg/zh-cn_image_0000002838367195.png?HW-CC-KV=V1&HW-CC-Date=20261223T001557Z&HW-CC-Expire=31536000000&HW-CC-Sign=27ED645714CF0EDA78DAE668D0266D6423853FB41788C047640EB53D3F40020C "单击放大")
