@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/doc-updates
 title: 文档变更说明
 breadcrumb: 版本说明 > 文档变更与支持 > 文档变更说明
 category: harmonyos-releases
-scraped_at: 2026-12-09T12:37:15+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:2e257200020f3e45640120c0e9925d7404dbcfbf6ba2ada78a0cd33ae929b0c0
+scraped_at: 2026-12-24T08:00:46+08:00
+doc_updated_at: 2026-12-23
+content_hash: sha256:e4bf8021a97c759eadb1450d5a8f85b928845e710dd1ecd097957164867c621c
 ---
 
 ## 2026年12月1日
@@ -22,7 +22,7 @@ content_hash: sha256:2e257200020f3e45640120c0e9925d7404dbcfbf6ba2ada78a0cd33ae92
 
 标记示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/zKUhBYZYT4yyxK7QL4ujpQ/zh-cn_image_0000002701820520.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=B89BC53B94FC1644AA63983BA16BD3008F3B312F6D3A2F42B0AC330CC7A46F80 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/jHb5_HVMQS2WnEXTNiBZgQ/zh-cn_image_0000002701820520.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9EDC7AE741DA9F5F805BAB40C000CC48E6518CD141210C44D801FC0C097B22D "单击放大")
 
 ### DevEco Studio新增文档
 
@@ -251,12 +251,12 @@ content_hash: sha256:2e257200020f3e45640120c0e9925d7404dbcfbf6ba2ada78a0cd33ae92
 在文档中，选中“ExtensionAbility组件”，单击“AI提问”。
 
 **图1** AI提问   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/13i8gPevRwGvRIYMs1QyhA/zh-cn_image_0000002505654451.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DEFB9CE0BA8D32B2195EC8A81800A2D9B7860C98A5E4D9BE79A7C1F05592797 "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tcmSn6iwTsiea0xcGgUjlA/zh-cn_image_0000002505654451.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B3989BEE56DB66D9FD86C1778D999D47337C060C6A146413BBD467357B0BC57 "单击放大")
 
 在“智能客服”窗口中，可看到相关内容的生成总结。
 
 **图2** 智能客服   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/JjlRhnssT3yS12o5jJUnfQ/zh-cn_image_0000002473335124.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B8057D09DC0F35AA4F6BB3E0EA23E47CF2CA3C742488339177EEE9225210FF8)
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/4DsAXsTISMSeu_RExfTuvQ/zh-cn_image_0000002473335124.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=84DA11D7521FA5A9D13625D38C5089EC35472BC2E63275461CB391D0F703D122)
 
 ## 2025年10月20日
 
@@ -292,7 +292,7 @@ content_hash: sha256:2e257200020f3e45640120c0e9925d7404dbcfbf6ba2ada78a0cd33ae92
 将[UI开发 (基于NDK构建UI）](../harmonyos-guides/arkts-use-ndk.md)调整至“开发”-“应用框架”-“ArkUI（方舟UI框架）”目录下，调整后的目录结构更符合基于NDK接口开发UI界面的学习历程。目录结构调整不影响原页面URL链接地址，原地址可正常访问。
 
 **图3** UI开发 (基于NDK构建UI）目录调整后结构   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/pexTx0OHTvWlsnB4KuTUsA/zh-cn_image_0000002505033787.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=37C15F211277DF7FD8AEA62BD0EAE5A5936EB7A3C91A9DDB061015CE48DBA3C1)
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/ANySw99OReev6cS52Kpe3w/zh-cn_image_0000002505033787.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=39ADDEE0A79EED3AA14286C5C5C898B0AD24E6A115D7B580324EA5528C2679D1)
 
 ### 自动化测试框架指南优化结构
 
@@ -371,7 +371,7 @@ Longque JS Engine 提供了一批[Longque JS API指导指南](../harmonyos-guide
 * [变更前路径](../harmonyos-guides/multi-device-overview-path-change.md)：“指南”-“开发”-“一次开发，多端部署”
 * [变更后路径](../best-practices/bpta-multi-device-overview.md)：“最佳实践”-“多设备开发”-“一次开发，多端部署”
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/TqXBmISeTlmRBVMBjH51Dw/zh-cn_image_0000002327075390.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFE17D6FF481500889381367486F8F5EAAE496EA49AAFACFF69161CA0A96AA52 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/6LTzR2aVT6GMEi9aUIlxHA/zh-cn_image_0000002327075390.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=A05D455EFC677B5F8F96C67FEDB28F4DBD68802707170F9B1735957848D4E76A "单击放大")
 
 ## 2025年6月20日
 
@@ -403,7 +403,7 @@ API参考文档架构试点优化的范围如下：
   HarmonyOS SDK API变更查询功能为Beta体验特性，不同版本路径的变更信息持续上线中。
 
   **图4** API变更查询   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/YAxAIpRZRQOc6CYhNjnwxA/zh-cn_image_0000002324639544.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAF9FA775AC4DC4CDDE36E11647D870D55FD3F2A3ADB7FBFA3D6D556DD48B992 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/5eOft1F2Ta6h5PSj556M0w/zh-cn_image_0000002324639544.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=32EA8BDFE096D616B96A432A1A24B9205B8BC88FC65258ED8D8E55A5D7E57D54 "单击放大")
 
 ### 新增文档代码解读功能
 
@@ -416,14 +416,14 @@ API参考文档架构试点优化的范围如下：
 “代码解读”功能为Beta体验特性。
 
 **图5** 代码解读   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/UI0jRZ7gTcCNeVXheyi3nQ/zh-cn_image_0000002358677413.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AF29A50159BD03072850D10EC0A9403E4309D3E07624E65FF62B702623A96B5 "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/DvHuUPkXTMWk1Re-bGlggw/zh-cn_image_0000002358677413.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A71E1EFCC071F5B618321F6BC1C88AA5D9E18DF6A1B0CABF996808561714B0A "单击放大")
 
 ### 新增示例代码自动换行功能
 
 官网上线文档示例代码“自动换行”功能，提升的示例代码阅读体验，避免由于示例代码或注释过长显示不全的问题。
 
 **图6** 示例代码自动换行   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/XOWvir8DS1KYhBDqNMDnsQ/zh-cn_image_0000002324894130.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=55A0A45009F12450E4C9AF5086E3EAFAA7198BF17B12214354E89E7150783FA3 "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/OqrJ4kRlSs-XIP7qmMczRA/zh-cn_image_0000002324894130.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=323FC0A6E66DBCD52F147EE106958C9FFB540EF60D2E9E5806C4C78231935D6C "单击放大")
 
 ## 2025年6月11日
 
@@ -431,17 +431,17 @@ API参考文档架构试点优化的范围如下：
 
 为便于快速查看不同设备品类适用的API范围，API参考新增支持按设备品类筛选能力：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/E9ThPrtTQ86w-avO345LvA/zh-cn_image_0000002316486920.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=3587C7A495F3FE6F470923304AEB80A7F7C4761EF5EABDDE16E0B81DB2E33C92)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/dTWBtQ6PQMqW7U7IDbL_6g/zh-cn_image_0000002316486920.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8D26545487486DC75DB58AB872FC37E97401B2A7E3C6D17CEC4B91EC10675D4)
 
 同时，每个接口下也会显示其支持的设备（默认开启，可一键隐藏）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/rKfCUUbER8uP8B1eEGGQ5Q/zh-cn_image_0000002350405365.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4CE8FAF68B052BD03378264B59FD3B3CCC4CED0E5200A885B4F3438EF9E251D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/ztvjE4QmSAeSHlHH_cIa9Q/zh-cn_image_0000002350405365.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=394A134E66E74E26158261E1C8590519F70C6E1A90E9223F505ED4F2B794B0BB "单击放大")
 
 ### 版本说明新增信息
 
-* 在“[所有HarmonyOS版本](overview-allversion.md)”中新增版本定位和新开发应用、升级应用的使用建议。
+* 在“[所有HarmonyOS版本](../doccenter-release-notes/overview-allversion-allversion.md)”中新增版本定位和新开发应用、升级应用的使用建议。
 * 新增“[各版本支持设备型号清单](support-device.md)”，提供各版本开发者可使用的设备型号说明。部分版本或设备型号并非公开可获取，详见清单说明。
-* 新增“[应用兼容性说明](app-compatibility.md)”，详细解释了应用工程中配置的SDK版本相关字段的含义、用法，以及这些字段对于应用在不同系统版本运行时的兼容性影响。同时，在各版本的版本概述章节，给出该版本的SDK版本相关字段配置建议，例如[5.0.5(17)版本的应用工程版本信息配置建议](overview-505-release.md#section89454563569)。
+* 新增“[应用兼容性说明](app-compatibility.md)”，详细解释了应用工程中配置的SDK版本相关字段的含义、用法，以及这些字段对于应用在不同系统版本运行时的兼容性影响。同时，在各版本的版本概述章节，给出该版本的SDK版本相关字段配置建议，例如[5.0.5(17)版本的应用工程版本信息配置建议](../doccenter-release-notes/overview-allversion-505-release.md#section89454563569)。
 
 ## 2025年4月20日
 
@@ -463,7 +463,7 @@ API参考文档架构试点优化的范围如下：
 
 **图7** 学习ArkTS语言章节目录结构变更对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/ub_C_rXuSn6HwaQUI1Jygw/zh-cn_image_0000002247957730.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE7CE61981EEF0F62DC4A358356815F849944E988002EAA28EA975495CFEED7E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/N7Al0rf5Sae6OyXXOUWC0w/zh-cn_image_0000002247957730.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=55A80FE71098C6128B51DED3E2337EF872F7F0F2CB05B8F6262466CBF6DDC5B7 "单击放大")
 
 ## 2025年3月31日
 
@@ -486,7 +486,7 @@ API参考文档架构试点优化的范围如下：
 **变更前**：全站搜索提供多个版本搜索筛选项。
 
 **图8** 官网搜索版本筛选   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/Ni9LUYhBSjarHlatQFZUMw/zh-cn_image_0000002251337993.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DFA8F96170F610771C9BC602AE5613A86DF47E89C34B6B949D1F8D3E14123B3)
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/XGM0bUghSg2rfS1he6GlOQ/zh-cn_image_0000002251337993.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=025939D754D9AF0715A63012E84BF7A92335124F7C9F2C511E15A4EE1DA7DAB1)
 
 **变更后：**
 
@@ -504,15 +504,15 @@ API参考文档架构试点优化的范围如下：
 1. 打开API参考文档，在左侧导航栏“高级筛选”下拉选项中设置“API version”版本号。
 
    **图9** “API version”筛选   
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/mJ5u4PNDQGiUu6EyFDa5qg/zh-cn_image_0000002238136637.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=A410241723B70B6B2BE6BDEE83011154ED547C8DF328BBD8EC40D734BC7A341B)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/_vewjPU-QySCtQhBoL7bDg/zh-cn_image_0000002238136637.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EAD8F2F35652C23EC23B497D791465C492B87CD2E580E9132027E80FBAEB5E5)
 2. 设置目标API version后，默认显示支持的API范围，不支持的接口在导航栏中置灰。
 
    **图10** 导航栏筛选后效果   
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/BC8qURdSQTOSC6jkbk_YTw/zh-cn_image_0000002238138549.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=283233224E9A4AC9CE1BABAC0A7525AE1DBDFFEA14306755C0E9F18F9FF113CE "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/Nyj5xQv6SwK61R4umTs7lA/zh-cn_image_0000002238138549.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1A266CC1A6060B462BA966A1A777C8A9721599417266AFC482D5D0417699A14 "单击放大")
 3. 选择“只看筛选内容”，导航中不支持接口将被隐藏。
 
    **图11** 只看筛选内容效果   
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/LpNc8vZ-TM2QmGKjLY_e0w/zh-cn_image_0000002203059966.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=80F6D8C0210D582357AFEC4E4823CECB637F32002BA571A4090BE9554E168143)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/3oPCCHh-SEq8KuuIfuxwlQ/zh-cn_image_0000002203059966.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=C29D11500EDBD52CE0ACBFEA5C7EA47B3CC8A3225E9E2719478FC26ED40F1DA4)
 
 **官网文档默认版本变更****为“HarmonyOS 5.0.3(15)”**
 
@@ -523,11 +523,11 @@ API参考文档架构试点优化的范围如下：
 * 入口1：官网 ->开发->开发文档
 
   **图12** 开发文档入口   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/lmRL-ODUR9uFfA9n0ColKQ/zh-cn_image_0000002238234973.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=9353FA81EB1E13AF474FD8849142E8FFB19F7826173B20D90E1C188C21BF4399 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Mq5t05DNTjyNKmzsHuysyw/zh-cn_image_0000002238234973.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A7044942AA387EEADB7371342A61D7F6F0FD5DB4DD540733B9B6769976253A4 "单击放大")
 * 入口2：官网->文档->文档中心
 
   **图13** 文档中心入口   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/dLgwa1E7R7as3skK6PUUUg/zh-cn_image_0000002238159785.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=82D16079BE9BADAB9FF0790D2F9F71E5C1C4FC4F748F08009F3A1A235A10FC37 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/EPEpdr7jS82yR6EGuT_45A/zh-cn_image_0000002238159785.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAC26CA907E053FDE740B986DEAE6DB0DDA9437FF23B03CA26014F9E22077B82 "单击放大")
 
 **变更后**：以上任意入口进入文档页面，默认打开“HarmonyOS 5.0.3(15)”版本配套文档
 
@@ -616,7 +616,7 @@ HarmonyOS文档针对不同API version(如API 12/API 13/API 14等)提供多个�
 
 **XEngine Kit**
 
-[时域AI超分](../harmonyos-guides/xengine-kit-ai-temporal-upscaling.md)：介绍时域AI超分的使用场景、业务流程和接入步骤，助力开发者实现超采样率和超分辨率并达到抗锯齿效果。
+[时域AI超分](../doccenter-capabilities/xengine-kit-ai-temporal-upscaling.md)：介绍时域AI超分的使用场景、业务流程和接入步骤，助力开发者实现超采样率和超分辨率并达到抗锯齿效果。
 
 ## 2024年11月15日
 
@@ -624,7 +624,7 @@ HarmonyOS文档针对不同API version(如API 12/API 13/API 14等)提供多个�
 
 **NDK**
 
-* [Native与Sendable ArkTS对象绑定](../harmonyos-guides-V5/use-sendable-napi-V5.md)：为开发者介绍如何通过napi\_wrap\_sendable的接口将sendable ArkTS对象与Native的C++对象绑定，后续操作时再通过napi\_unwrap\_sendable将ArkTS对象绑定的C++对象取出，并对其进行操作的使用。
+* [Native与Sendable ArkTS对象绑定](../harmonyos-guides/use-sendable-napi.md)：为开发者介绍如何通过napi\_wrap\_sendable的接口将sendable ArkTS对象与Native的C++对象绑定，后续操作时再通过napi\_unwrap\_sendable将ArkTS对象绑定的C++对象取出，并对其进行操作的使用。
 
 ## 2024年11月12日
 
@@ -636,11 +636,11 @@ HarmonyOS文档针对不同API version(如API 12/API 13/API 14等)提供多个�
 
 **Remote Communication Kit**
 
-[URPC场景](../harmonyos-guides/remote-communication-urpccall.md)：介绍在URPC场景下如何实现远程函数调用**。**
+[URPC场景](../doccenter-capabilities/remote-communication-urpccall.md)：介绍在URPC场景下如何实现远程函数调用**。**
 
 **NearLink Kit**
 
-从[NearLink Kit简介](../harmonyos-guides/nearlink-introduction.md)、[查询星闪开关状态](../harmonyos-guides/nearlink-getstate.md)、[发送星闪广播](../harmonyos-guides/nearlink-send-advertising.md)、[发起星闪扫描](../harmonyos-guides/nearlink-start-scan.md)、[SSAP连接及数据传输](../harmonyos-guides/nearlink-ssap-server-connect.md)，全面介绍如何实现星闪设备之间的连接、数据交互。
+从[NearLink Kit简介](../doccenter-capabilities/nearlink-introduction.md)、[查询星闪开关状态](../doccenter-capabilities/nearlink-getstate.md)、[发送星闪广播](../doccenter-capabilities/nearlink-send-advertising.md)、[发起星闪扫描](../doccenter-capabilities/nearlink-start-scan.md)、[SSAP连接及数据传输](../doccenter-capabilities/nearlink-ssap-server-connect.md)，全面介绍如何实现星闪设备之间的连接、数据交互。
 
 ### 优化文档
 
@@ -673,33 +673,33 @@ HarmonyOS文档针对不同API version(如API 12/API 13/API 14等)提供多个�
 
 **ArkUI**
 
-* [Stage模型下ArkUI全局接口开发指导](../harmonyos-guides-V5/arkts-global-interface-V5.md)：介绍在Stage模型下，如何获取当前组件所在的[UIContext](../harmonyos-references-V5/js-apis-arkui-uicontext-V5.md#uicontext)，并使用UIContext中对应的接口获取与实例绑定的对象。解决FA模型下开放的ArkUI全局接口，在调用时无法明确运行在哪个实例里，语义不明确的问题。
+* [Stage模型下ArkUI全局接口开发指导](../harmonyos-guides/arkts-global-interface.md)：介绍在Stage模型下，如何获取当前组件所在的[UIContext](../harmonyos-references/js-apis-arkui-uicontext.md#uicontext)，并使用UIContext中对应的接口获取与实例绑定的对象。解决FA模型下开放的ArkUI全局接口，在调用时无法明确运行在哪个实例里，语义不明确的问题。
 
 **ArkWeb**
 
-* [Web渲染模式](../harmonyos-guides-V5/web-render-mode-V5.md)：介绍异步渲染模式和同步渲染模式的适用场景和相关规格约束。
-* [使用Web组件大小自适应页面内容布局](../harmonyos-guides-V5/web-fit-content-V5.md)：介绍如何使用Web组件大小自适应页面内容的布局模式，使Web组件的大小根据页面内容自适应变化。适用于Web组件需要根据网页高度撑开，与其他原生组件一起滚动的场景。
+* [Web渲染模式](../harmonyos-guides/web-render-mode.md)：介绍异步渲染模式和同步渲染模式的适用场景和相关规格约束。
+* [使用Web组件大小自适应页面内容布局](../harmonyos-guides/web-fit-content.md)：介绍如何使用Web组件大小自适应页面内容的布局模式，使Web组件的大小根据页面内容自适应变化。适用于Web组件需要根据网页高度撑开，与其他原生组件一起滚动的场景。
 
 **ArkTS**
 
-* [Buffer](../harmonyos-guides-V5/buffer-V5.md)：提供二进制Buffer的指导，说明了Buffer的核心功能和主要应用场景。
-* [Sendable对象](../harmonyos-guides-V5/arkts-sendable-V5.md)：ArkTS针对支持并发实例间引用传递的Sendable对象、共享容器、异步锁、Buffer、ASON等的使用提供了具体的原理规则和开发指导。
-* [线程间通信场景](../harmonyos-guides-V5/interthead-communication-guide-V5.md)：补充介绍线程间通信的典型场景，包括使用TaskPool执行独立的耗时任务、使用TaskPool执行多个耗时任务、TaskPool任务与主线程通信、Worker和主线程的即时通信、Worker同步调用主线程接口等。
-* [应用多线程开发实践案例](../harmonyos-guides-V5/multithread-develop-case-V5.md)：介绍应用多线程开发过程中遇到的常见场景，提供了对应的实践案例指导。
-* [ArkTS运行时](../harmonyos-guides-V5/arkts-runtime-overview-V5.md)：介绍ArkTS运行时的主要组成模块和相关能力，针对GC垃圾回收和ArkTS模块化展开了具体介绍，便于开发者高效进行开发。
-* [ArkTS编译工具链](../harmonyos-guides-V5/arkts-compilation-tool-chain-V5.md)：介绍ArkTS编译的基本阶段和实现流程，介绍方舟字节码的基础原理，同时提供了源码混淆、反汇编等工具的使用说明，以确保开发者了解语言编译运行过程中不同阶段、不同模块的重点作用和实现能力，便于开发者在编译运行相关期间更好地进行自定义修改或优化。
+* [Buffer](../harmonyos-guides/buffer.md)：提供二进制Buffer的指导，说明了Buffer的核心功能和主要应用场景。
+* [Sendable对象](../harmonyos-guides/arkts-sendable.md)：ArkTS针对支持并发实例间引用传递的Sendable对象、共享容器、异步锁、Buffer、ASON等的使用提供了具体的原理规则和开发指导。
+* [线程间通信场景](../harmonyos-guides/interthead-communication-guide.md)：补充介绍线程间通信的典型场景，包括使用TaskPool执行独立的耗时任务、使用TaskPool执行多个耗时任务、TaskPool任务与主线程通信、Worker和主线程的即时通信、Worker同步调用主线程接口等。
+* [应用多线程开发实践案例](../harmonyos-guides/multithread-develop-case.md)：介绍应用多线程开发过程中遇到的常见场景，提供了对应的实践案例指导。
+* [ArkTS运行时](../harmonyos-guides/arkts-runtime-overview.md)：介绍ArkTS运行时的主要组成模块和相关能力，针对GC垃圾回收和ArkTS模块化展开了具体介绍，便于开发者高效进行开发。
+* [ArkTS编译工具链](../harmonyos-guides/arkts-compilation-tool-chain.md)：介绍ArkTS编译的基本阶段和实现流程，介绍方舟字节码的基础原理，同时提供了源码混淆、反汇编等工具的使用说明，以确保开发者了解语言编译运行过程中不同阶段、不同模块的重点作用和实现能力，便于开发者在编译运行相关期间更好地进行自定义修改或优化。
 
 **Camera Kit**
 
-* [相机基础动效](../harmonyos-guides-V5/camera-animation-V5.md)：介绍如何使用预览流截图，并通过ArkUI提供的显示动画能力实现模式切换、前后置切换、拍照闪黑三种核心场景动效。
-* 使用相机预配置：提供了相机预配置的[ArkTS](../harmonyos-guides-V5/camera-preconfig-V5.md)、[C/C++](../harmonyos-guides-V5/camera-preconfig-native-V5.md)开发指导，相机预配置功能对常用的场景和分辨率进行了预配置集成，可简化开发相机应用流程，提高应用的开发效率。
-* [HDR拍照](../harmonyos-guides-V5/camera-hdr-shooting-V5.md)：提供完整的HDR拍照开发步骤及示例，方便开发者实现HDR拍照的功能。
-* [HDR录像](../harmonyos-guides-V5/camera-hdr-recording-V5.md)：提供完整的HDR录像开发步骤及示例，方便开发者实现HDR录像的功能。
+* [相机基础动效](../harmonyos-guides/camera-animation.md)：介绍如何使用预览流截图，并通过ArkUI提供的显示动画能力实现模式切换、前后置切换、拍照闪黑三种核心场景动效。
+* 使用相机预配置：提供了相机预配置的[ArkTS](../harmonyos-guides/camera-preconfig.md)、[C/C++](../harmonyos-guides/camera-preconfig-native.md)开发指导，相机预配置功能对常用的场景和分辨率进行了预配置集成，可简化开发相机应用流程，提高应用的开发效率。
+* [HDR拍照](../harmonyos-guides/camera-hdr-shooting.md)：提供完整的HDR拍照开发步骤及示例，方便开发者实现HDR拍照的功能。
+* [HDR录像](../harmonyos-guides/camera-hdr-recording.md)：提供完整的HDR录像开发步骤及示例，方便开发者实现HDR录像的功能。
 
 **Share Kit**
 
-* [手机应用发起华为分享](../harmonyos-guides-V5/share-mobilephone-harmony-share-V5.md)：介绍手机应用如何通过一碰发起跨端分享。
-* [共享联系人信息到分享推荐区](../harmonyos-guides-V5/share-intents-share-V5.md)：介绍目标应用如何通过Intents Kit将联系人信息共享到分享推荐区。
+* [手机应用发起华为分享](../doccenter-capabilities/knock-share-between-phones-overview.md)：介绍手机应用如何通过一碰发起跨端分享。
+* [共享联系人信息到分享推荐区](../harmonyos-guides/share-intents-share.md)：介绍目标应用如何通过Intents Kit将联系人信息共享到分享推荐区。
 
 ## 2024年10月25日
 
@@ -715,13 +715,13 @@ HarmonyOS文档针对不同API version(如API 12/API 13/API 14等)提供多个�
 
 HarmonyOS NEXT Release更名为HarmonyOS 5.0.0 Release。HarmonyOS 5.0.0 Release继承自HarmonyOS NEXT Release，隶属于HarmonyOS NEXT，标志着HarmonyOS NEXT经过概念阶段、开发者体验阶段、消费者体验阶段的打磨后，正式面向消费者发布。
 
-详情请参见[HarmonyOS 5.0.0 Release版本概览](../harmonyos-releases-V5/overview-V5.md)。
+详情请参见[HarmonyOS 5.0.0 Release版本概览](../doccenter-release-notes/overview-allversion.md)。
 
 ### 新增文档
 
 **Camera Kit**
 
-* 动态调整预览帧率：提供了[ArkTS](../harmonyos-guides-V5/camera-framerate-V5.md)、[C/C++](../harmonyos-guides-V5/camera-setframerate-native-V5.md)开发指导，介绍在直播、视频等场景下如何动态调整预览帧率，保证预览效果。
+* 动态调整预览帧率：提供了[ArkTS](../harmonyos-guides/camera-framerate.md)、[C/C++](../harmonyos-guides/camera-setframerate-native.md)开发指导，介绍在直播、视频等场景下如何动态调整预览帧率，保证预览效果。
 
 ## 2024年10月14日
 
@@ -729,24 +729,24 @@ HarmonyOS NEXT Release更名为HarmonyOS 5.0.0 Release。HarmonyOS 5.0.0 Release
 
 **Ability Kit**
 
-* 典型场景的开发指导：[配置分层图标](../harmonyos-guides-V5/layered-image-V5.md)。
+* 典型场景的开发指导：[配置分层图标](../harmonyos-guides/layered-image.md)。
 
 **Camera Kit**
 
-* [适配不同折叠状态的摄像头变更](../harmonyos-guides-V5/camera-foldable-display-V5.md)：介绍在设备折叠状态变更时，如何获取状态变化并切换到当前状态可用摄像头，保证拍摄的用户体验。
-* [适配相机旋转角度](../harmonyos-guides-V5/camera-rotation-angle-adaptation-V5.md)：介绍屏幕处于不同状态时，图像如何适配以确保图像在合适的方向显示。
-* [使用安全相机](../harmonyos-guides-V5/camera-secure-photo-V5.md)：介绍通过安全相机获取安全设备序列号的方式，与[Device Security Kit](../harmonyos-guides-V5/devicesecurity-taas-securecamera-V5.md)配合使用，可完成对安全摄像头捕捉到的图像数据进行签名，确保图像数据的真实性和完整性。
-* [通过系统相机拍照和摄像](../harmonyos-guides-V5/camera-picker-V5.md)：介绍通过CameraPicker拉起系统相机完成拍摄照片或录制视频的方式，此方式由用户主动确认，无需申请相机权限，可轻松获取即时拍摄的照片或者视频。
+* [适配不同折叠状态的摄像头变更](../harmonyos-guides/camera-foldable-display.md)：介绍在设备折叠状态变更时，如何获取状态变化并切换到当前状态可用摄像头，保证拍摄的用户体验。
+* [适配相机旋转角度](../harmonyos-guides/camera-rotation-angle-adaptation.md)：介绍屏幕处于不同状态时，图像如何适配以确保图像在合适的方向显示。
+* [使用安全相机](../harmonyos-guides/camera-secure-photo.md)：介绍通过安全相机获取安全设备序列号的方式，与[Device Security Kit](../harmonyos-guides/devicesecurity-taas-securecamera.md)配合使用，可完成对安全摄像头捕捉到的图像数据进行签名，确保图像数据的真实性和完整性。
+* [通过系统相机拍照和摄像](../harmonyos-guides/camera-picker.md)：介绍通过CameraPicker拉起系统相机完成拍摄照片或录制视频的方式，此方式由用户主动确认，无需申请相机权限，可轻松获取即时拍摄的照片或者视频。
 
 **Media Kit**
 
-* [视频缩放](../harmonyos-guides-V5/generate-super-resolution-video-V5.md)：介绍如何完成视频细节增强，可实现视频流图像内容的清晰度增强及缩放。
-* [视频动态元数据生成](../harmonyos-guides-V5/generate-video-dynamic-metadata-V5.md)：介绍如何实现HDRVivid标准动态元数据生成。
-* [视频色彩空间转换](../harmonyos-guides-V5/video-csc-V5.md)：介绍如何实现HDR2SDR、HDR2HDR、SDR2SDR的色彩空间转换。
+* [视频缩放](../harmonyos-guides/generate-super-resolution-video.md)：介绍如何完成视频细节增强，可实现视频流图像内容的清晰度增强及缩放。
+* [视频动态元数据生成](../harmonyos-guides/generate-video-dynamic-metadata.md)：介绍如何实现HDRVivid标准动态元数据生成。
+* [视频色彩空间转换](../harmonyos-guides/video-csc.md)：介绍如何实现HDR2SDR、HDR2HDR、SDR2SDR的色彩空间转换。
 
 **ArkUI**
 
-[不依赖UI组件的全局自定义弹窗](../harmonyos-guides-V5/arkts-uicontext-custom-dialog-V5.md)：介绍如何使用UIContext中获取到的PromptAction对象提供的[openCustomDialog](../harmonyos-references-V5/js-apis-arkui-uicontext-V5.md#opencustomdialog12)接口来实现自定义弹窗。
+[不依赖UI组件的全局自定义弹窗](../harmonyos-guides/arkts-uicontext-custom-dialog.md)：介绍如何使用UIContext中获取到的PromptAction对象提供的[openCustomDialog](../harmonyos-references/js-apis-arkui-uicontext.md#opencustomdialog12)接口来实现自定义弹窗。
 
 ## 2024年9月30日
 
@@ -760,7 +760,7 @@ HarmonyOS NEXT Release更名为HarmonyOS 5.0.0 Release。HarmonyOS 5.0.0 Release
 
 ### 优化文档
 
-[获取支持与帮助](../harmonyos-releases-V13/support-V13.md)：详细介绍官方面向公共开发者提供的支持与帮助渠道、官网文档“意见反馈”功能。
+[获取支持与帮助](support.md)：详细介绍官方面向公共开发者提供的支持与帮助渠道、官网文档“意见反馈”功能。
 
 ## 2024年9月18日
 
@@ -768,59 +768,59 @@ HarmonyOS NEXT Release更名为HarmonyOS 5.0.0 Release。HarmonyOS 5.0.0 Release
 
 **Ability Kit**
 
-* [拉起指定类型的应用](../harmonyos-guides-V5/start-intent-panel-V5.md)：优化章节结构。按照被拉起的应用类型，拆分为独立节点。
-* [拉起系统应用](../harmonyos-guides-V5/system-app-startup-V5.md)：优化文档结构。简要介绍跳转系统应用的方式，并提供了不同系统应用支持的跳转能力的清单。
+* [拉起指定类型的应用](../harmonyos-guides/start-intent-panel.md)：优化章节结构。按照被拉起的应用类型，拆分为独立节点。
+* [拉起系统应用](../harmonyos-guides/system-app-startup.md)：优化文档结构。简要介绍跳转系统应用的方式，并提供了不同系统应用支持的跳转能力的清单。
 
 **ArkUI**
 
-* [开发应用沉浸式效果](../harmonyos-guides-V5/arkts-develop-apply-immersive-effects-V5.md)：优化补充文档，提供窗口全屏显示且不隐藏避让区的方式下，如何通过注册监听函数、动态获取避让区、避让状态栏和导航条，最终避免UI元素重叠，实现沉浸式效果的开发过程和示例。
-* [自定义渲染 (XComponent)](../harmonyos-guides-V5/napi-xcomponent-guidelines-V5.md)：优化文档结构，从适用场景出发，分别介绍Native XComponent和ArkTS XComponent的使用方法，并提供相关生命周期的说明。
-* [共享元素转场 (一镜到底)](../harmonyos-guides-V5/arkts-shared-element-transition-V5.md)：丰富一镜到底动效的场景，提供与Stack、Navigation等组件结合实现动效的方法。
-* [焦点事件](../harmonyos-guides-V5/arkts-common-events-focus-event-V5.md)：进一步补充焦点相关概念与规范、走焦/失焦逻辑、获焦方法等。
+* [开发应用沉浸式效果](../harmonyos-guides/arkts-develop-apply-immersive-effects.md)：优化补充文档，提供窗口全屏显示且不隐藏避让区的方式下，如何通过注册监听函数、动态获取避让区、避让状态栏和导航条，最终避免UI元素重叠，实现沉浸式效果的开发过程和示例。
+* [自定义渲染 (XComponent)](../harmonyos-guides/napi-xcomponent-guidelines.md)：优化文档结构，从适用场景出发，分别介绍Native XComponent和ArkTS XComponent的使用方法，并提供相关生命周期的说明。
+* [共享元素转场 (一镜到底)](../harmonyos-guides/arkts-shared-element-transition.md)：丰富一镜到底动效的场景，提供与Stack、Navigation等组件结合实现动效的方法。
+* [焦点事件](../harmonyos-guides/arkts-common-events-focus-event.md)：进一步补充焦点相关概念与规范、走焦/失焦逻辑、获焦方法等。
 
 **ArkData**
 
-* [数据库备份与恢复](../harmonyos-guides-V5/data-backup-and-restore-V5.md)：优化补充文档，提供关系型数据库损坏重建对应的场景指导和示例。
+* [数据库备份与恢复](../harmonyos-guides/data-backup-and-restore.md)：优化补充文档，提供关系型数据库损坏重建对应的场景指导和示例。
 
 **ArkWeb**
 
-* [ArkWeb简介](../harmonyos-guides-V5/web-component-overview-V5.md)：优化ArkWeb在应用集成Web页面、浏览器网页、小程序等使用场景下提供的能力，同时说明ArkWeb内核的相关规格。
-* [同层渲染](../harmonyos-guides-V5/web-same-layer-V5.md)：优化同层渲染在Web网页和三方UI框架下的使用介绍，补充整体架构逻辑与相关规格约束，并提供更丰富的场景示例。
+* [ArkWeb简介](../harmonyos-guides/web-component-overview.md)：优化ArkWeb在应用集成Web页面、浏览器网页、小程序等使用场景下提供的能力，同时说明ArkWeb内核的相关规格。
+* [同层渲染](../harmonyos-guides/web-same-layer.md)：优化同层渲染在Web网页和三方UI框架下的使用介绍，补充整体架构逻辑与相关规格约束，并提供更丰富的场景示例。
 
 ### 新增文档
 
 **Ability Kit**
 
-* [拉起金融类应用](../harmonyos-guides-V5/start-finance-apps-V5.md)：介绍如何拉起金融类应用扩展面板。
-* [应用链接说明](../harmonyos-guides-V5/app-uri-config-V5.md)：提供了uri标签和linkFeature标签的配置说明和配置示例。
-* 典型场景的开发指导：[集成态HSP](../harmonyos-guides-V5/integrated-hsp-V5.md)、[HAR转HSP指导](../harmonyos-guides-V5/har-to-hsp-V5.md)、[HSP转HAR指导](../harmonyos-guides-V5/hsp-to-har-V5.md)、[创建应用静态快捷方式](../harmonyos-guides-V5/typical-scenario-configuration-V5.md)、[创建应用分身](../harmonyos-guides-V5/app-clone-V5.md)。
+* [拉起金融类应用](../harmonyos-guides/start-finance-apps.md)：介绍如何拉起金融类应用扩展面板。
+* [应用链接说明](../harmonyos-guides/app-uri-config.md)：提供了uri标签和linkFeature标签的配置说明和配置示例。
+* 典型场景的开发指导：[集成态HSP](../harmonyos-guides/integrated-hsp.md)、[HAR转HSP指导](../harmonyos-guides/har-to-hsp.md)、[HSP转HAR指导](../harmonyos-guides/hsp-to-har.md)、[创建应用静态快捷方式](../harmonyos-guides/typical-scenario-configuration.md)、[创建应用分身](../harmonyos-guides/app-clone.md)。
 
 **ArkUI**
 
-* [属性字符串](../harmonyos-guides-V5/arkts-styled-string-V5.md)：介绍属性字符串StyledString/MutableStyledString多样化更改文本的方式。
+* [属性字符串](../harmonyos-guides/arkts-styled-string.md)：介绍属性字符串StyledString/MutableStyledString多样化更改文本的方式。
 * [使用弹窗](../harmonyos-guides/arkts-dialog-overview.md)：介绍各类弹窗的适用场景与实现方法。
-* [自定义扩展](../harmonyos-guides-V5/arkts-user-defined-modifier-V5.md)：介绍Modifier的自定义扩展能力，通过与UI分离的方式，对已有UI组件的属性、手势、内容进行扩展修改。
-  + [AttributeModifier](../harmonyos-guides-V5/arkts-user-defined-extension-attributemodifier-V5.md)：介绍如何通过Modifier对象动态修改属性。
-  + [AttributeUpdater](../harmonyos-guides-V5/arkts-user-defined-extension-attributeupdater-V5.md)：介绍该属性对象不经过状态变量，直接更新对应属性的方法。
-* [使用镜像能力](../harmonyos-guides-V5/arkts-mirroring-display-V5.md)：介绍镜像能力的使用场景与默认支持的组件。
-* [支持适老化](../harmonyos-guides-V5/arkui-support-for-aging-adaptation-V5.md)：说明适老化的使用约束与触发方式等。
-* [粒子动画](../harmonyos-guides-V5/arkts-particle-animation-V5.md)：介绍粒子动画的概念，说明粒子在颜色、透明度、大小等维度变化的实现方法。
-* [帧动画](../harmonyos-guides-V5/arkts-animator-V5.md)：说明如何使用animator实现动画效果**。**
-* [在应用程序中使用画中画功能](../harmonyos-guides-V5/pipwindow-overview-V5.md)：新增支持[使用typeNode实现画中画功能开发](../harmonyos-guides-V5/pipwindow-typenode-V5.md)的方式，提供了对应的指导内容，同时优化了文档结构。
+* [自定义扩展](../harmonyos-guides/arkts-user-defined-modifier.md)：介绍Modifier的自定义扩展能力，通过与UI分离的方式，对已有UI组件的属性、手势、内容进行扩展修改。
+  + [AttributeModifier](../harmonyos-guides/arkts-user-defined-extension-attributemodifier.md)：介绍如何通过Modifier对象动态修改属性。
+  + [AttributeUpdater](../harmonyos-guides/arkts-user-defined-extension-attributeupdater.md)：介绍该属性对象不经过状态变量，直接更新对应属性的方法。
+* [使用镜像能力](../doccenter-capabilities/arkts-layout-development-relative-layout.md)：介绍镜像能力的使用场景与默认支持的组件。
+* [支持适老化](../harmonyos-guides/arkui-support-for-aging-adaptation.md)：说明适老化的使用约束与触发方式等。
+* [粒子动画](../harmonyos-guides/arkts-particle-animation.md)：介绍粒子动画的概念，说明粒子在颜色、透明度、大小等维度变化的实现方法。
+* [帧动画](../harmonyos-guides/arkts-animator.md)：说明如何使用animator实现动画效果**。**
+* [在应用程序中使用画中画功能](../harmonyos-guides/pipwindow-overview.md)：新增支持[使用typeNode实现画中画功能开发](../harmonyos-guides/pipwindow-typenode.md)的方式，提供了对应的指导内容，同时优化了文档结构。
 
 **ArkWeb**
 
-* [使用运动和方向传感器](../harmonyos-guides-V5/web-sensor-V5.md)：介绍Web组件如何通过W3C标准协议接口对接运动和方向相关的传感器。
-* [应用侧与前端页面的相互调用(C/C++)](../harmonyos-guides-V5/arkweb-ndk-jsbridge-V5.md)：介绍ArkWeb使用native接口实现JSBridge通信的适用场景与实现方法。
-* [建立应用侧与前端页面数据通道(C/C++)](../harmonyos-guides-V5/arkweb-ndk-page-data-channel-V5.md)：介绍前端页面和应用侧之间如何使用native方法实现两端通信。
-* [使用Web组件的广告过滤功能](../harmonyos-guides-V5/web-adsblock-V5.md)：说明Web组件如何开启网页广告过滤，收集过滤信息等。
-* [Web前进后退缓存](../harmonyos-guides-V5/web-set-back-forward-cache-V5.md)：说明Web组件开启前进后退缓存的方法，如何设置缓存的页面数量和页面留存的时间。
-* [Web组件在不同的窗口间迁移](../harmonyos-guides-V5/web-component-migrate-V5.md)：介绍Web组件在不同窗口的页面上进行挂载或移除操作的方法，实现同一个Web组件在不同窗口间的迁移。
-* [网页中安全区域计算和避让适配](../harmonyos-guides-V5/web-safe-area-insets-V5.md)：介绍Web组件如何进行安全区域计算并避让适配，支持相关设备在沉浸式效果下页面的正常显示。
+* [使用运动和方向传感器](../harmonyos-guides/web-sensor.md)：介绍Web组件如何通过W3C标准协议接口对接运动和方向相关的传感器。
+* [应用侧与前端页面的相互调用(C/C++)](../harmonyos-guides/arkweb-ndk-jsbridge.md)：介绍ArkWeb使用native接口实现JSBridge通信的适用场景与实现方法。
+* [建立应用侧与前端页面数据通道(C/C++)](../harmonyos-guides/arkweb-ndk-page-data-channel.md)：介绍前端页面和应用侧之间如何使用native方法实现两端通信。
+* [使用Web组件的广告过滤功能](../harmonyos-guides/web-adsblock.md)：说明Web组件如何开启网页广告过滤，收集过滤信息等。
+* [Web前进后退缓存](../harmonyos-guides/web-set-back-forward-cache.md)：说明Web组件开启前进后退缓存的方法，如何设置缓存的页面数量和页面留存的时间。
+* [Web组件在不同的窗口间迁移](../harmonyos-guides/web-component-migrate.md)：介绍Web组件在不同窗口的页面上进行挂载或移除操作的方法，实现同一个Web组件在不同窗口间的迁移。
+* [网页中安全区域计算和避让适配](../harmonyos-guides/web-safe-area-insets.md)：介绍Web组件如何进行安全区域计算并避让适配，支持相关设备在沉浸式效果下页面的正常显示。
 
 **NDK**
 
-* Node-API使用指导：介绍当前[已从Node-API标准库导出的接口](../harmonyos-references-V5/napi-V5.md#已从node-api组件标准库中导出的符号列表)的使用指导，包含[生命周期](../harmonyos-guides-V5/use-napi-life-cycle-V5.md)、[buffer](../harmonyos-guides-V5/use-napi-about-buffer-V5.md)、[class](../harmonyos-guides-V5/use-napi-about-class-V5.md)等开发。此外将HarmonyOS中[扩展接口](../harmonyos-guides-V5/use-napi-about-extension-V5.md)，由Node-API典型使用场景调整至Node-API使用指导。详见文档[Node-API使用指导](../harmonyos-guides-V5/napi-use-V5.md)。
+* Node-API使用指导：介绍当前[已从Node-API标准库导出的接口](../harmonyos-references/napi.md#已从node-api组件标准库中导出的符号列表)的使用指导，包含[生命周期](../harmonyos-guides/use-napi-life-cycle.md)、[buffer](../harmonyos-guides/use-napi-about-buffer.md)、[class](../harmonyos-guides/use-napi-about-class.md)等开发。此外将HarmonyOS中[扩展接口](../harmonyos-guides/use-napi-about-extension.md)，由Node-API典型使用场景调整至Node-API使用指导。详见文档[Node-API使用指导](../harmonyos-guides/napi-use.md)。
 
 ## 2024年9月4日
 
@@ -828,29 +828,29 @@ HarmonyOS NEXT Release更名为HarmonyOS 5.0.0 Release。HarmonyOS 5.0.0 Release
 
 **Car Kit**
 
-* 管理应用与系统的连接状态：介绍如何实现[注册出行业务事件监听](../harmonyos-guides-V5/car-register-events-listener-V5.md)、[取消注册出行业务事件监听](../harmonyos-guides-V5/car-unregister-events-listener-V5.md)、[获取出行业务事件信息](../harmonyos-guides-V5/car-check-sys-events-detail-V5.md)。
-* 管理应用与系统的事件通知：介绍如何实现[注册智慧出行连接状态的监听](../harmonyos-guides-V5/car-register-connection-listener-V5.md)、[取消注册智慧出行连接状态的监听](../harmonyos-guides-V5/car-unregister-connection-listener-V5.md)、[获取智慧出行连接状态](../harmonyos-guides-V5/car-get-connection-status-V5.md)。
+* 管理应用与系统的连接状态：介绍如何实现[注册出行业务事件监听](../doccenter-references/api/car-smartmobilitycommon.md#onsmartmobilityevent)、[取消注册出行业务事件监听](../doccenter-references/api/car-smartmobilitycommon.md#offsmartmobilityevent)、[获取出行业务事件信息](../doccenter-references/api/car-smartmobilitycommon.md#getsmartmobilityevent)。
+* 管理应用与系统的事件通知：介绍如何实现[注册智慧出行连接状态的监听](../doccenter-references/api/car-smartmobilitycommon.md#onsmartmobilitystatus)、[取消注册智慧出行连接状态的监听](../doccenter-references/api/car-smartmobilitycommon.md#offsmartmobilitystatus)、[获取智慧出行连接状态](../doccenter-references/api/car-smartmobilitycommon.md#getsmartmobilitystatus)。
 
 **Device Security Kit**
 
-[安全审计](../harmonyos-guides-V5/devicesecurity-securityaudit-V5.md)：介绍安全审计的使用场景、约束和限制以及接入步骤等，助力应用实现审计相关业务。
+[安全审计](../doccenter-capabilities/devicesecurity-audit.md)：介绍安全审计的使用场景、约束和限制以及接入步骤等，助力应用实现审计相关业务。
 
-**HiAI Foundation Kit**
+**CANN Kit**
 
-[单算子应用](../harmonyos-guides-V5/hiaifoundation-single-operator-application-V5.md)：介绍单算子应用场景以及接入步骤，助力三方框架性能提升。
+[单算子应用](../doccenter-capabilities/cannkit-single-operator-application.md)：介绍单算子应用场景以及接入步骤，助力三方框架性能提升。
 
 **Map Kit**
 
-[设置地图元素压盖顺序](../harmonyos-guides-V5/map-display-order-V5.md)：介绍如何设置地图和各种覆盖物元素的层级压盖关系。
+[设置地图元素压盖顺序](../doccenter-capabilities/map-display-order.md)：介绍如何设置地图和各种覆盖物元素的层级压盖关系。
 
 **Network Boost Kit**
 
-* [连接迁移通知](../harmonyos-guides-V5/networkboost-nethandovercallback-V5.md)：介绍如何实现在弱网环境下，系统发起多网迁移（WiFi<->蜂窝，主卡<->副卡等）时，给应用提供连接迁移开始和完成通知应用提供连接迁移开始和完成通知。
-* [迁移模式设置](../harmonyos-guides-V5/networkboost-reporthandovermode-V5.md)：介绍如何变更连接迁移模式。
+* [连接迁移通知](../doccenter-capabilities/networkboost-nethandovercallback.md)：介绍如何实现在弱网环境下，系统发起多网迁移（WiFi<->蜂窝，主卡<->副卡等）时，给应用提供连接迁移开始和完成通知应用提供连接迁移开始和完成通知。
+* [迁移模式设置](../doccenter-capabilities/networkboost-reporthandovermode.md)：介绍如何变更连接迁移模式。
 
 **Online Authentication Kit**
 
-[SOTER免密身份认证](../harmonyos-guides-V5/onlineauthentication-soter-V5.md)：介绍SOTER免密身份认证应用场景以及接入步骤，助力应用通过用户的生物特征来代替传统的密码验证，实现免密身份认证能力。
+[SOTER免密身份认证](../doccenter-capabilities/onlineauthentication-soter.md)：介绍SOTER免密身份认证应用场景以及接入步骤，助力应用通过用户的生物特征来代替传统的密码验证，实现免密身份认证能力。
 
 ## 2024年8月30日
 
@@ -860,7 +860,7 @@ HarmonyOS NEXT Release更名为HarmonyOS 5.0.0 Release。HarmonyOS 5.0.0 Release
 * 版本筛选入口优化，通过左侧版本筛选区域下拉方式进行版本切换。
 
   **图14** 文档中心版本筛选入口优化   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/vyqcD9LRROCn7uNJdD0z8g/zh-cn_image_0000002097856469.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C80CC256860046CC0BD15C39C446B105675DBF8B1D359C380EEF468CCE9E370 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/m2m-kC3AR9OWOpzICXxQ_Q/zh-cn_image_0000002097856469.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD553FB5DC706794D253A7840E6112BF89073ED0B9F8D99E096B575ACD8EBF89 "单击放大")
 
 ## 2024年8月28日
 
@@ -868,7 +868,7 @@ HarmonyOS NEXT Release更名为HarmonyOS 5.0.0 Release。HarmonyOS 5.0.0 Release
 
 **Pen Kit**
 
-[全局取色](../harmonyos-guides-V5/pen-image-feature-picker-V5.md)：介绍全局取色能力的使用场景以及接入步骤，助力应用获取手写笔/手指目标位置的图像颜色信息。
+[全局取色](../doccenter-capabilities/pen-image-feature-picker.md)：介绍全局取色能力的使用场景以及接入步骤，助力应用获取手写笔/手指目标位置的图像颜色信息。
 
 ### ArkUI组件参考目录结构优化
 
@@ -876,7 +876,7 @@ API参考ArkUI组件目录结构优化，将分散的组件按照使用场景进
 
 **图15** ArkUI组件参考目录变更对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/TYArjK8lST-ZWro4OQ9K_g/zh-cn_image_0000002070732800.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=3558A21189FB125F2D7B10BBBEBE1FD9D0DEEC6A5BF76DD1F51ED0A4517488A6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/T4pwpxfvRpqNHT2uk9h0ZA/zh-cn_image_0000002070732800.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DF17222C1C182098855B6FB7D5D898A60C830A2111F82A87AC64EB46EF1E45A "单击放大")
 
 ## 2024年8月20日
 
@@ -884,7 +884,7 @@ API参考ArkUI组件目录结构优化，将分散的组件按照使用场景进
 
 **Device Security Kit**
 
-[涉诈剧本检测](../harmonyos-guides-V5/devicesecurity-fraudriskdetection-V5.md)：介绍涉诈剧本检测的使用场景以及接入步骤，助力应用实现对用户支付或转账时存在欺诈威胁，给出有效提示或拦截。
+[涉诈剧本检测](../doccenter-capabilities/devicesecurity-fraudriskdetection.md)：介绍涉诈剧本检测的使用场景以及接入步骤，助力应用实现对用户支付或转账时存在欺诈威胁，给出有效提示或拦截。
 
 ## 2024年8月9日
 
@@ -901,7 +901,7 @@ API参考ArkUI组件目录结构优化，将分散的组件按照使用场景进
 文档包内搜索：支持在当前阅读的文档类型内全量搜索，如支持在版本说明书、指南、API参考等不同文档类型内全量搜索。
 
 **图16** 文档包内搜索框入口优化效果   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/llZSXxT_SZ-1I2Oa1RorrA/zh-cn_image_0000002062016246.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE121C5ABDEF1C63C953FFC3B55DD702D709239ED17B0BABAB4BC18FA3701D2B)
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/lATq9OiVS4qSmIZWyS3O6A/zh-cn_image_0000002062016246.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=006C57E319AD0E920A782EB3C33CF3B1C4D1B203DD55353F97EFB9F7F2D48936)
 
 ## 2024年8月8日
 
@@ -909,27 +909,27 @@ API参考ArkUI组件目录结构优化，将分散的组件按照使用场景进
 
 **Intents Kit**
 
-[本地搜索方案](../harmonyos-guides-V5/intents-search-rec-V5.md)：介绍本地搜索的场景以及接入步骤，助力开发者快速实现“一步搜索，内容直达”。
+[本地搜索方案](../doccenter-capabilities/intents-search-rec.md)：介绍本地搜索的场景以及接入步骤，助力开发者快速实现“一步搜索，内容直达”。
 
 **Map Kit**
 
-[弧线](../harmonyos-guides-V5/map-arc-V5.md)：介绍如何在地图上绘制弧线，包括设置弧线的位置、宽度、颜色等参数。
+[弧线](../doccenter-capabilities/map-arc.md)：介绍如何在地图上绘制弧线，包括设置弧线的位置、宽度、颜色等参数。
 
 **Network Boost Kit**
 
-[网络场景识别](../harmonyos-guides-V5/networkboost-scenecallback-V5.md)：介绍如何实现网络场景识别。
+[网络场景识别](../doccenter-capabilities/networkboost-scenecallback.md)：介绍如何实现网络场景识别。
 
 **PDF Kit**
 
-介绍[通过PdfView组件实现](../harmonyos-guides-V5/pdf-pdfservice-implements-V5.md)打开PDF文档、PDF文档与图片格式互转、添加页眉页脚、添加水印、添加背景、添加批注、添加书签。
+介绍[通过PdfView组件实现](../doccenter-capabilities/pdf-pdfservice-implements.md)打开PDF文档、PDF文档与图片格式互转、添加页眉页脚、添加水印、添加背景、添加批注、添加书签。
 
 **Ringtone Kit**
 
-介绍Ringtone Kit（铃声服务）的场景以及如何[设置铃声](../harmonyos-guides-V5/ringtone-preparations-V5.md)。
+介绍Ringtone Kit（铃声服务）的场景以及如何[设置铃声](../doccenter-capabilities/ringtone-preparations.md)。
 
 **Vision Kit**
 
-[AI识图](../harmonyos-guides-V5/vision-imageanalyzer-V5.md)：介绍如何实现AI识图。
+[AI识图](../doccenter-capabilities/vision-imageanalyzer.md)：介绍如何实现AI识图。
 
 ## 2024年8月2日
 
@@ -937,19 +937,19 @@ API参考ArkUI组件目录结构优化，将分散的组件按照使用场景进
 
 **UI Design Kit**
 
-从[UI Design Kit简介](../harmonyos-guides-V5/ui-design-introduction-V5.md)、[分层图标处理](../harmonyos-guides-V5/ui-design-layered-process-V5.md)、[单层图标处理](../harmonyos-guides-V5/ui-design-normal-process-V5.md)，全面介绍应用如何实现跟随HarmonyOS Design System高端精致设计效果UI界面。
+从[UI Design Kit简介](../doccenter-capabilities/ui-design-introduction.md)、[分层图标处理](../doccenter-capabilities/ui-design-layered-process.md)、[单层图标处理](../doccenter-capabilities/ui-design-normal-process.md)，全面介绍应用如何实现跟随HarmonyOS Design System高端精致设计效果UI界面。
 
 **Weather Service Kit**
 
-介绍如何[查询天气数据](../harmonyos-guides-V5/weather-service-introduction-V5.md)，用于支撑应用的天气预报、分钟级降水预报、天气预警、天气指数、天文数据等场景的实现。
+介绍如何[查询天气数据](../doccenter-capabilities/weather-service-introduction.md)，用于支撑应用的天气预报、分钟级降水预报、天气预警、天气指数、天文数据等场景的实现。
 
 **Wear Engine** **Kit**
 
-从[Wear Engine简介](../harmonyos-guides-V5/wearengine_introduction-V5.md)、[开发准备](../harmonyos-guides-V5/wearengine_preparation-V5.md)、[手机侧应用开发](../harmonyos-guides-V5/wearengine_phonedev-V5.md)、[手表侧应用开发](../harmonyos-guides-V5/wearengine_watchdev-V5.md)、[调测验证](../harmonyos-guides-V5/wearengine_verification-V5.md)，全面介绍如何获取穿戴设备基础信息、应用间消息通信、发送模板化的通知到穿戴设备、获取穿戴用户状态等，实现手机与穿戴设备能力共享。
+从[Wear Engine简介](../doccenter-capabilities/wearengine_introduction.md)、[开发准备](../doccenter-capabilities/wearengine_preparation.md)、[手机侧应用开发](../doccenter-capabilities/wearengine_phonedev.md)、[手表侧应用开发](../doccenter-capabilities/wearengine_watchdev.md)、[调测验证](../doccenter-capabilities/wearengine_verification.md)，全面介绍如何获取穿戴设备基础信息、应用间消息通信、发送模板化的通知到穿戴设备、获取穿戴用户状态等，实现手机与穿戴设备能力共享。
 
 **Network Boost Kit**
 
-[网络场景识别](../harmonyos-guides-V5/networkboost-scenecallback-V5.md)：介绍应用如何订阅络场景识别，网络场景信息包括数据传输的链路类型、网络场景类型、数传策略建议、弱信号信息等。
+[网络场景识别](../doccenter-capabilities/networkboost-scenecallback.md)：介绍应用如何订阅络场景识别，网络场景信息包括数据传输的链路类型、网络场景类型、数传策略建议、弱信号信息等。
 
 ## 2024年8月1日
 
@@ -957,7 +957,7 @@ API参考ArkUI组件目录结构优化，将分散的组件按照使用场景进
 
 **Core File Kit**
 
-文件授权访问(ArkTS)：文档下线，其中获取并使用公共目录，调整至[获取并使用公共目录](../harmonyos-guides-V5/request-dir-permission-V5.md)；通过FilePicker设置永久授权获取调整至[授权持久化](../harmonyos-guides-V5/file-persistpermission-V5.md)。
+文件授权访问(ArkTS)：文档下线，其中获取并使用公共目录，调整至[获取并使用公共目录](../harmonyos-guides/request-dir-permission.md)；通过FilePicker设置永久授权获取调整至[授权持久化](../harmonyos-guides/file-persistpermission.md)。
 
 ## 2024年7月19日
 
@@ -970,35 +970,35 @@ API参考ArkUI组件目录结构优化，将分散的组件按照使用场景进
 
 **AR Engine Kit**
 
-* [识别平面语义](../harmonyos-guides-V5/arengine-get-plane-target-V5.md)：介绍支持识别的平面类型以及如何实现识别平面语义。
-* [识别目标形状](../harmonyos-guides-V5/arengine-get-plane-shape-V5.md)：介绍支持识别的形状以及如何实现识别目标物体。
+* [识别平面语义](../doccenter-capabilities/get-semantics.md)：介绍支持识别的平面类型以及如何实现识别平面语义。
+* [识别目标形状](../doccenter-capabilities/arengine-c-get-plane-shape.md)：介绍支持识别的形状以及如何实现识别目标物体。
 
 **Core Vision Kit**
 
-* [多目标识别](../harmonyos-guides-V5/core-vision-object-detection-V5.md)：介绍如何检测出给定图片中的各种物体。
-* [人体骨骼点检测](../harmonyos-guides-V5/core-vision-skeleton-detection-V5.md)：介绍人体骨骼的检测点以及如何实现人体骨骼点检测。
+* [多目标识别](../doccenter-capabilities/core-vision-object-detection.md)：介绍如何检测出给定图片中的各种物体。
+* [人体骨骼点检测](../harmonyos-guides/core-vision-skeleton-detection.md)：介绍人体骨骼的检测点以及如何实现人体骨骼点检测。
 
 **Core File Kit**
 
-[应用数据迁移适配指导](../harmonyos-guides-V5/app-data-migration-guidelines-V5.md)：更新了“迁移调试”工具的获取方式，HarmonyOS NEXT Developer Beta1及之后版本，开发者需要联系华为方技术支持人员申请“迁移调试”工具，模拟进行数据迁移验证。或通过“华为开发者联盟官网”->“支持”，[在线提单](https://developer.huawei.com/consumer/cn/support/)方式获取。
+[应用数据迁移适配指导](../harmonyos-guides/app-data-migration-guidelines.md)：更新了“迁移调试”工具的获取方式，HarmonyOS NEXT Developer Beta1及之后版本，开发者需要联系华为方技术支持人员申请“迁移调试”工具，模拟进行数据迁移验证。或通过“华为开发者联盟官网”->“支持”，[在线提单](https://developer.huawei.com/consumer/cn/support/)方式获取。
 
 **Graphics Accelerate Kit**
 
-介绍如何在Vulkan图形API平台开启[超帧内插模式](../harmonyos-guides-V5/graphics-accelerate-fg-interpolation-vulkan-V5.md)和[超帧外插模式](../harmonyos-guides-V5/graphics-accelerate-fg-extrapolation-vulkan-V5.md)。
+介绍如何在Vulkan图形API平台开启[超帧内插模式](../doccenter-capabilities/graphics-accelerate-fg-interpolation-vulkan.md)和[超帧外插模式](../doccenter-capabilities/graphics-accelerate-fg-extrapolation-vulkan.md)。
 
 **Map Kit**
 
-* [绘制3D建筑物](../harmonyos-guides-V5/map-3dbuilding-V5.md)：介绍如何在地图上绘制3D建筑物。
-* [绘制动态轨迹](../harmonyos-guides-V5/map-dyntrajectories-V5.md)：介绍如何在地图上绘制动态轨迹。
+* [绘制3D建筑物](../doccenter-capabilities/map-3dbuilding.md)：介绍如何在地图上绘制3D建筑物。
+* [绘制动态轨迹](../doccenter-capabilities/map-dyntrajectories.md)：介绍如何在地图上绘制动态轨迹。
 
 **Network Boost Kit**
 
-* [系统Qos信息实时反馈](../harmonyos-guides-V5/networkboost-qoscallback-V5.md)：介绍应用如何订阅网络质量QoS评估信息，以便应用针对弱网等环境下实现网络自适应，包括缓存、码率、帧率、分辨率等策略的调整。
-* [应用实时反馈Qoe信息](../harmonyos-guides-V5/networkboost-appreportqoe-V5.md)：介绍应用如何将传输体验信息通过实时反馈接口传输给网络业务模块，网络业务模块进行精细化调度，实现网络加速。
+* [系统Qos信息实时反馈](../doccenter-capabilities/networkboost-qoscallback.md)：介绍应用如何订阅网络质量QoS评估信息，以便应用针对弱网等环境下实现网络自适应，包括缓存、码率、帧率、分辨率等策略的调整。
+* [应用实时反馈Qoe信息](../doccenter-capabilities/networkboost-appreportqoe.md)：介绍应用如何将传输体验信息通过实时反馈接口传输给网络业务模块，网络业务模块进行精细化调度，实现网络加速。
 
 **Scan Kit**
 
-[字节数组生成码图](../harmonyos-guides-V5/scan-generatearray-V5.md)：介绍如何将字节数组转换为自定义格式的码图。
+[字节数组生成码图](../doccenter-capabilities/scan-generatearray.md)：介绍如何将字节数组转换为自定义格式的码图。
 
 **Scenario Fusion Kit**
 
@@ -1007,21 +1007,21 @@ API参考ArkUI组件目录结构优化，将分散的组件按照使用场景进
 
 **Service Collaboration Kit**
 
-[跨设备互通能力](../harmonyos-guides-V5/servicecollaboration-servicendk-description-V5.md)：介绍如何通过NDK接口实现跨设备的相机、扫描、图库访问能力。
+[跨设备互通能力](../doccenter-capabilities/servicecollaboration-servicendk-description.md)：介绍如何通过NDK接口实现跨设备的相机、扫描、图库访问能力。
 
 **Speech Kit**
 
-[AI字幕控件](../harmonyos-guides-V5/speech-aicaption-guide-V5.md)：介绍如何实现AI字幕的展示。
+[AI字幕控件](../doccenter-capabilities/speech-aicaption-guide.md)：介绍如何实现AI字幕的展示。
 
-**Store Kit**
+**AppGallery Kit**
 
-[隐私管理服务](../harmonyos-guides-V5/store-privacy-V5.md)：介绍如何实现隐私链接查询、隐私签署状态查询、停止隐私协议和未上架应用接入隐私托管服务。
+[隐私管理服务](../doccenter-capabilities/store-privacy.md)：介绍如何实现隐私链接查询、隐私签署状态查询、停止隐私协议和未上架应用接入隐私托管服务。
 
 ### 优化文档
 
 **AR Engine Kit**
 
-优化文档结构，从介绍管理AR会话、获取设备位姿、检测环境中的平面、识别平面语义、识别目标形状等原子化场景如何实现，由部分到整体，引导开发者开发AR场景的应用（[AR物体摆放](../harmonyos-guides-V5/arengine-plane-detection-V5.md)）。
+优化文档结构，从介绍管理AR会话、获取设备位姿、检测环境中的平面、识别平面语义、识别目标形状等原子化场景如何实现，由部分到整体，引导开发者开发AR场景的应用（[AR物体摆放](../doccenter-capabilities/arworld.md)）。
 
 ### 获取体验增强
 
@@ -1069,7 +1069,7 @@ API参考ArkUI组件目录结构优化，将分散的组件按照使用场景进
 
 **图17** FAQ目录结构变更
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/2E2xUHlOTFuIld1-R0Qmmw/zh-cn_image_0000002062016250.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3753500F8681D71F526E9E2B6BDA1B423F36BF8B1781252CDF299416D6CE8CD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/5YOXxfnRSBSeVt64qpWUWw/zh-cn_image_0000002062016250.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=05D1DAB94B648D5A45A0D544976FB38C85915C617DE8876EFB9E49D21695080D "单击放大")
 
 ## 2024年6月21日
 
@@ -1088,31 +1088,31 @@ API参考ArkUI组件目录结构优化，将分散的组件按照使用场景进
 
 新增应用间跳转章节。
 
-* [应用间跳转概述](../harmonyos-guides-V5/link-between-apps-overview-V5.md)：介绍应用间跳转的两种类型（指向性跳转和通用意图跳转），并重点针对指向性跳转中的应用链接跳转，展开介绍的运行机制和两种方式（Deep Linking和App Linking）的对比。
+* [应用间跳转概述](../harmonyos-guides/link-between-apps-overview.md)：介绍应用间跳转的两种类型（指向性跳转和通用意图跳转），并重点针对指向性跳转中的应用链接跳转，展开介绍的运行机制和两种方式（Deep Linking和App Linking）的对比。
 * 指向性跳转：
-  + [（可选）使用canOpenLink判断应用是否可访问](../harmonyos-guides-V5/canopenlink-V5.md)：介绍如何使用canOpenLink接口判断目标应用是否可访问。
-  + [使用Deep Linking实现应用间跳转](../harmonyos-guides-V5/deep-linking-startup-V5.md)：介绍使用Deep Linking进行应用间跳转的实现原理和开发指导。
-  + [使用App Linking实现应用间跳转](../harmonyos-guides-V5/app-linking-startup-V5.md)：介绍使用App Linking进行应用间跳转的适用场景、实现原理和开发指导。
-  + [应用间显式跳转切换link跳转适配指导](../harmonyos-guides-V5/uiability-startup-adjust-V5.md)：提供从显式跳转到link跳转（即应用链接跳转）的适配指导。
+  + [（可选）使用canOpenLink判断应用是否可访问](../harmonyos-guides/canopenlink.md)：介绍如何使用canOpenLink接口判断目标应用是否可访问。
+  + [使用Deep Linking实现应用间跳转](../harmonyos-guides/deep-linking-startup.md)：介绍使用Deep Linking进行应用间跳转的实现原理和开发指导。
+  + [使用App Linking实现应用间跳转](../harmonyos-guides/app-linking-startup.md)：介绍使用App Linking进行应用间跳转的适用场景、实现原理和开发指导。
+  + [应用间显式跳转切换link跳转适配指导](../harmonyos-guides/uiability-startup-adjust.md)：提供从显式跳转到link跳转（即应用链接跳转）的适配指导。
 * 通用意图跳转
-  + [通过startAbility拉起文件处理类应用](../harmonyos-guides-V5/file-processing-apps-startup-V5.md)：介绍如何使用startAbility接口拉起文件处理类应用，来打开特定类型的文件。
-* [拉起系统应用](../harmonyos-guides-V5/system-app-startup-V5.md)：介绍拉起系统应用的方式，提供当前已支持的系统应用跳转能力清单。
+  + [通过startAbility拉起文件处理类应用](../harmonyos-guides/file-processing-apps-startup.md)：介绍如何使用startAbility接口拉起文件处理类应用，来打开特定类型的文件。
+* [拉起系统应用](../harmonyos-guides/system-app-startup.md)：介绍拉起系统应用的方式，提供当前已支持的系统应用跳转能力清单。
 
 **ArkUI**
 
-* [使用NDK接口构建UI](../harmonyos-guides-V5/ndk-build-ui-overview-V5.md)：介绍ArkUI NDK接口提供的能力，以及如何通过NDK接口创建UI界面。
-  + [接入ArkTS界面](../harmonyos-guides-V5/ndk-access-the-arkts-page-V5.md)：说明如何通过占位组件（ContentSlot）和NDK提供的UI组件接入ArkTS界面。
-  + [添加交互事件](../harmonyos-guides-V5/arkts-add-event-V5.md)：介绍如何监听组件事件和绑定手势事件。
-  + [使用动画](../harmonyos-guides-V5/ndk-use-animation-V5.md)：介绍属性动画实现组件出现/消失转场的方法。
-  + [开发长列表](../harmonyos-guides-V5/ndk-loading-long-list-V5.md)：介绍如何通过懒加载（NodeAdapter）按需生成子组件，开发长列表界面。
-  + [构建弹窗](../harmonyos-guides-V5/ndk-build-pop-up-window-V5.md)：说明如何通过弹窗控制器显示自定义弹窗，设置自定义弹窗的样式和内容。
-  + [构建自定义组件](../harmonyos-guides-V5/ndk-build-custom-components-V5.md)：介绍自定义测算、自定义布局和自定义绘制的实现方法。
-  + [嵌入ArkTS组件](../harmonyos-guides-V5/ndk-embed-arkts-components-V5.md)：介绍如何通过ComponentContent完成对ArkTS组件的封装，将封装对象转递到Native侧。
-* [Router切换Navigation](../harmonyos-guides-V5/arkts-router-to-navigation-V5.md)：介绍两种路由跳转方式的架构差异，说明各个业务场景下两种方式的能力对比，同时提供Router各个模块切换Navigation的方法。
+* [使用NDK接口构建UI](../harmonyos-guides/ndk-build-ui-overview.md)：介绍ArkUI NDK接口提供的能力，以及如何通过NDK接口创建UI界面。
+  + [接入ArkTS界面](../harmonyos-guides/ndk-access-the-arkts-page.md)：说明如何通过占位组件（ContentSlot）和NDK提供的UI组件接入ArkTS界面。
+  + [添加交互事件](../doccenter-capabilities/arkts-interaction-development-guide-overview.md)：介绍如何监听组件事件和绑定手势事件。
+  + [使用动画](../harmonyos-guides/ndk-use-animation.md)：介绍属性动画实现组件出现/消失转场的方法。
+  + [开发长列表](../harmonyos-guides/ndk-loading-long-list.md)：介绍如何通过懒加载（NodeAdapter）按需生成子组件，开发长列表界面。
+  + [构建弹窗](../harmonyos-guides/ndk-build-pop-up-window.md)：说明如何通过弹窗控制器显示自定义弹窗，设置自定义弹窗的样式和内容。
+  + [构建自定义组件](../harmonyos-guides/ndk-build-custom-components.md)：介绍自定义测算、自定义布局和自定义绘制的实现方法。
+  + [嵌入ArkTS组件](../harmonyos-guides/ndk-embed-arkts-components.md)：介绍如何通过ComponentContent完成对ArkTS组件的封装，将封装对象转递到Native侧。
+* [Router切换Navigation](../harmonyos-guides/arkts-router-to-navigation.md)：介绍两种路由跳转方式的架构差异，说明各个业务场景下两种方式的能力对比，同时提供Router各个模块切换Navigation的方法。
 
 **Graphics Accelerate Kit**
 
-[OpenGTX功能](../harmonyos-guides-V5/graphics-accelerate-opengtx-V5.md)：介绍如何通过LTPO（动态帧率/刷新率）方案，动态调整游戏的帧率/刷新率以及设备的SOC/DDR频率。
+[OpenGTX功能](../doccenter-capabilities/graphics-accelerate-opengtx.md)：介绍如何通过LTPO（动态帧率/刷新率）方案，动态调整游戏的帧率/刷新率以及设备的SOC/DDR频率。
 
 ### 文档目录结构变更
 
@@ -1120,7 +1120,7 @@ ArkWeb开发指南目录结构优化。根据实际开发旅程，从管理网�
 
 **图18** ArkWeb开发指南目录变更对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/-USaCBMHQ_-XlDsvHlL5gQ/zh-cn_image_0000002061857922.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F7B090CE9FC112B35E413F9D3C9B8945A15EDFE9D846C6C1C14DFA17B96941E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/JwtMNXhgQd2PE-KXXsJL7A/zh-cn_image_0000002061857922.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1942DACDD963FE95E3BF97EF205D49842B485013EECBDC6E0064FBEF2B8DC7E "单击放大")
 
 ## 2024年6月16日
 
@@ -1143,7 +1143,7 @@ ArkWeb开发指南目录结构优化。根据实际开发旅程，从管理网�
 仅导航结构变更，页面URL地址无变化。
 
 **图19** 开发指南导航变更对比   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/MLDQ9u6FTyqkC6mRVatZrw/zh-cn_image_0000002061857918.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC123024C47492925A577ABBF67D5D758A610A2AC747698FF27BD5A67EB68836 "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/_DeSYQjWSRusKg-OZ6SQqw/zh-cn_image_0000002061857918.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=55BA614422EC8527377886D72D7CDD8EBDE1460E940FA65E8506CA244ED66D55 "单击放大")
 
 ### 获取体验增强
 
@@ -1158,7 +1158,7 @@ ArkWeb开发指南目录结构优化。根据实际开发旅程，从管理网�
 本次优化仅涉及Section标题URL地址中携带以ZH-CN\_TOPIC\_XXX开头的文档页面。
 
 **图20** 页面内Section标题URL地址变更对比   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/U1SzhQQNR-2-qumlgEGyHQ/zh-cn_image_0000002097974957.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=B422ABA015F0560CD16AC4BC633121C8EBF36C00DC4D6D037AD9298A52C16FC5 "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/XLEydzMRRLa8kakYiqpppQ/zh-cn_image_0000002097974957.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EA626E93C4605F66E58ACDB7CAFE4A065481C5DA02AF156DA714E992F7DDF7F "单击放大")
 
 **说明** 
 
@@ -1172,115 +1172,115 @@ ArkWeb开发指南目录结构优化。根据实际开发旅程，从管理网�
 
 **ArkUI**
 
-* [自定义节点](../harmonyos-guides-V5/arkts-user-defined-node-V5.md)：介绍ArkUI框架提供底层实体节点部分基础能力。
-  + [自定义占位节点](../harmonyos-guides-V5/arkts-user-defined-place-hoder-V5.md)：可以将自定义节点挂载在占位节点上，实现自定义节点与原生组件的混合显示。
-  + [FrameNode](../harmonyos-guides-V5/arkts-user-defined-arktsnode-framenode-V5.md)：表示组件的实体节点，提供完全自定义节点和原生组件节点代理两个能力。
-  + [RenderNode](../harmonyos-guides-V5/arkts-user-defined-arktsnode-rendernode-V5.md)：仅提供了设置渲染相关属性、自定义绘制内容以及节点操作的能力。
-  + [BuilderNode](../harmonyos-guides-V5/arkts-user-defined-arktsnode-buildernode-V5.md)：通过无状态的UI方法生成组件树，可以控制开始创建的时间。
-* [旋转屏动画增强](../harmonyos-guides-V5/arkts-rotation-transition-animation-V5.md)：介绍在原旋转屏动画基础上，如何配置渐隐和渐现的转场效果。
-* [粒子动画](../harmonyos-guides-V5/arkts-particle-animation-V5.md)：介绍粒子在颜色、透明度、大小、速度、加速度、自旋角度等维度变化做动画的实现方法。
-* [事件分发](../harmonyos-guides-V5/arkts-common-events-distribute-V5.md)**：**介绍触控事件的分发机制和事件响应链的收集方法。
-* [设置主题换肤](../harmonyos-guides-V5/theme_skinning-V5.md)**：**介绍应用级和页面级的主题设置能力，并提供局部深浅色模式设置、动态换肤等功能描述。
+* [自定义节点](../harmonyos-guides/arkts-user-defined-node.md)：介绍ArkUI框架提供底层实体节点部分基础能力。
+  + [自定义占位节点](../doccenter-capabilities/arkts-user-defined-place-holder.md)：可以将自定义节点挂载在占位节点上，实现自定义节点与原生组件的混合显示。
+  + [FrameNode](../harmonyos-guides/arkts-user-defined-arktsnode-framenode.md)：表示组件的实体节点，提供完全自定义节点和原生组件节点代理两个能力。
+  + [RenderNode](../harmonyos-guides/arkts-user-defined-arktsnode-rendernode.md)：仅提供了设置渲染相关属性、自定义绘制内容以及节点操作的能力。
+  + [BuilderNode](../harmonyos-guides/arkts-user-defined-arktsnode-buildernode.md)：通过无状态的UI方法生成组件树，可以控制开始创建的时间。
+* [旋转屏动画增强](../harmonyos-guides/arkts-rotation-transition-animation.md)：介绍在原旋转屏动画基础上，如何配置渐隐和渐现的转场效果。
+* [粒子动画](../harmonyos-guides/arkts-particle-animation.md)：介绍粒子在颜色、透明度、大小、速度、加速度、自旋角度等维度变化做动画的实现方法。
+* [事件分发](../doccenter-capabilities/arkts-interaction-basic-principles.md)**：**介绍触控事件的分发机制和事件响应链的收集方法。
+* [设置主题换肤](../doccenter-capabilities/theme-skinning.md)**：**介绍应用级和页面级的主题设置能力，并提供局部深浅色模式设置、动态换肤等功能描述。
 
 **ArkTS**
 
-* [共享模块开发指导](../harmonyos-guides-V5/arkts-sendable-module-V5.md)：支持共享模块，提供共享模块的使用规格与示例。
+* [共享模块开发指导](../harmonyos-guides/arkts-sendable-module.md)：支持共享模块，提供共享模块的使用规格与示例。
 * [已接入Sendable的系统对象](../harmonyos-guides/arkts-sendable.md#sendable支持的数据类型)：目前ArkTS已支持多线程Sendable，具体可见对应支持Sendable的对象清单。
 
 **Account Kit**
 
-[应用跟随系统未成年人模式](../harmonyos-guides-V5/account-get-minorsprotection-V5.md)：介绍应用如何实现跟随系统未成年人模式。
+[应用跟随系统未成年人模式](../doccenter-capabilities/account-system-minorsprotection.md)：介绍应用如何实现跟随系统未成年人模式。
 
 **AR Engine**
 
-[命中检测与运动跟踪](../harmonyos-guides-V5/arengine-hitresult-and-tracking-V5.md)**：**介绍如何实现命中检测与运动跟踪。
+[命中检测](../doccenter-capabilities/arworld.md)与[运动跟踪](../doccenter-capabilities/get-pose.md)**：**介绍如何实现命中检测与运动跟踪。
 
 **ArkGraphics 3D**
 
 新增提供ArkGraphics 3D各模块，为开发者提供基础3D场景绘制能力，供开发者便捷、高效地构建3D场景并完成渲染。
 
-* [ArkGraphics 3D场景搭建以及管理](../harmonyos-guides-V5/arkgraphics3d-scene-V5.md)：介绍3D场景中光源、相机、模型三个关键部分的创建及管理。
-* [ArkGraphics 3D资源创建以及使用](../harmonyos-guides-V5/arkgraphics3d-resource-V5.md)：介绍3D场景中材质、着色器、图片资源及环境资源等的创建及使用。
-* [ArkGraphics 3D场景动画控制以及管理](../harmonyos-guides-V5/arkgraphics3d-animation-V5.md)：介绍3D场景中动画的创建、控制及使用。
+* [ArkGraphics 3D场景搭建以及管理](../harmonyos-guides/arkgraphics3d-scene.md)：介绍3D场景中光源、相机、模型三个关键部分的创建及管理。
+* [ArkGraphics 3D资源创建以及使用](../harmonyos-guides/arkgraphics3d-resource.md)：介绍3D场景中材质、着色器、图片资源及环境资源等的创建及使用。
+* [ArkGraphics 3D场景动画控制以及管理](../harmonyos-guides/arkgraphics3d-animation.md)：介绍3D场景中动画的创建、控制及使用。
 
 **Cloud Foundation Kit**
 
-介绍如何使用Cloud Foundation Kit在应用中[开发云函数](../harmonyos-guides-V5/cloudfoundation-function-service-V5.md)、[开发云数据库](../harmonyos-guides-V5/cloudfoundation-database-service-V5.md)、[开发云存储](../harmonyos-guides-V5/cloudfoundation-storage-service-V5.md)。
+介绍如何使用Cloud Foundation Kit在应用中[开发云函数](../doccenter-capabilities/cloudfoundation-function-service.md)、[开发云数据库](../doccenter-capabilities/cloudfoundation-database-service.md)、[开发云存储](../doccenter-capabilities/cloudfoundation-storage-service.md)。
 
 **Core Vision Kit**
 
-[主体分割](../harmonyos-guides-V5/core-vision-subject-segmentation-V5.md)：介绍如何检测出图片中区别于背景的的前景物体或区域（即“显著主体”），并将其从背景中分离出来。
+[主体分割](../doccenter-capabilities/core-vision-subject-segmentation.md)：介绍如何检测出图片中区别于背景的的前景物体或区域（即“显著主体”），并将其从背景中分离出来。
 
 **Connectivity Kit**
 
-[WLAN服务开发指南](../harmonyos-guides-V5/wlan-overview-V5.md)：介绍WLAN服务的实现原理、模式，以及P2P模块的开发指导。
+[WLAN服务开发指南](../harmonyos-guides/wlan-overview.md)：介绍WLAN服务的实现原理、模式，以及P2P模块的开发指导。
 
 **Device Certificate Kit**
 
-[设备真实性证明](../harmonyos-guides-V5/device-attestation-intro-V5.md)：介绍系统提供的设备真实性证明和应用身份证明的能力。应用可校验业务请求是否来自真实设备和合法应用，帮助开发者识别黑灰产的攻击行为。
+[设备真实性证明](../harmonyos-guides/device-attestation-intro.md)：介绍系统提供的设备真实性证明和应用身份证明的能力。应用可校验业务请求是否来自真实设备和合法应用，帮助开发者识别黑灰产的攻击行为。
 
 **Device Security Kit**
 
-从[Device Security Kit简介](../harmonyos-guides-V5/devicesecurity-introduction-V5.md)、[服务配额](../harmonyos-guides-V5/devicesecurity-quota-V5.md)、[开发准备](../harmonyos-guides-V5/devicesecurity-deviceverify-activateservice-V5.md)、[应用设备状态检测](../harmonyos-guides-V5/devicesecurity-deviceverify-develop-V5.md)、[系统完整性检测](../harmonyos-guides-V5/devicesecurity-sysintegrity-check-V5.md)、[URL检测](../harmonyos-guides-V5/devicesecurity-urlthreat-check-V5.md)、（该特性在6月11日补丁版本带入）[可信应用服务](../harmonyos-guides-V5/devicesecurity-taas-dev-V5.md)，全面介绍应用如何实现对某台设备上的使用状态、设备环境进行管理和检测。
+从[Device Security Kit简介](../doccenter-capabilities/devicesecurity-introduction.md)、[服务配额](../doccenter-capabilities/devicesecurity-quota.md)、[开发准备](../doccenter-capabilities/devicesecurity-deviceverify-activateservice.md)、[应用设备状态检测](../doccenter-capabilities/devicesecurity-deviceverify-develop.md)、[系统完整性检测](../doccenter-capabilities/devicesecurity-sysintegrity-check.md)、[URL检测](../doccenter-capabilities/devicesecurity-urlthreat-check.md)、（该特性在6月11日补丁版本带入）[可信应用服务](../doccenter-capabilities/devicesecurity-taas-dev.md)，全面介绍应用如何实现对某台设备上的使用状态、设备环境进行管理和检测。
 
 **Graphics Accelerate Kit**
 
-[顶点标记](../harmonyos-guides-V5/graphics-accelerate-fg-mv-V5.md)：介绍增强模式的运动估计原理及顶点标记方法。
+[顶点标记](../doccenter-capabilities/graphics-accelerate-fg-mv.md)：介绍增强模式的运动估计原理及顶点标记方法。
 
 **Map Kit**
 
-* [区划选择控件](../harmonyos-guides-V5/map-location-division-V5.md)：介绍如何集成区划选择控件，实现指定国家的区划信息的加载。
-* [地图截图](../harmonyos-guides-V5/map-screenshots-V5.md)：介绍如何实现地图截图，将当前屏幕显示区域进行截屏。
+* [区划选择控件](../doccenter-capabilities/map-location-division.md)：介绍如何集成区划选择控件，实现指定国家的区划信息的加载。
+* [地图截图](../doccenter-capabilities/map-screenshots.md)：介绍如何实现地图截图，将当前屏幕显示区域进行截屏。
 
 **Natural Language Kit**
 
-* [分词](../harmonyos-guides-V5/natural-language-getwordsegmentation-V5.md)：介绍如何实现将一段文本切分成独立的词语单元，识别出句子中的每个词汇。
-* [实体抽取](../harmonyos-guides-V5/natural-language-getentity-V5.md)：介绍如何实现从文本中识别出具有特定意义的实体，例如人名、地名、时间日期、数字、电话号码、邮箱地址等。
+* [分词](../doccenter-capabilities/natural-language-getwordsegmentation.md)：介绍如何实现将一段文本切分成独立的词语单元，识别出句子中的每个词汇。
+* [实体抽取](../doccenter-capabilities/natural-language-getentity.md)：介绍如何实现从文本中识别出具有特定意义的实体，例如人名、地名、时间日期、数字、电话号码、邮箱地址等。
 
 **Payment Kit**
 
-* [支付并签约](../harmonyos-guides-V5/payment-pay-and-sign-V5.md)：介绍如何接入支付并签约能力，让用户在支付完成后快速与商户建立签约代扣的关系。
-* [签约代扣](../harmonyos-references-V5/payment-partner-withhold-V5.md)：介绍如何实现服务商模式签约代扣。
+* [支付并签约](../doccenter-capabilities/payment-pay-and-sign.md)：介绍如何接入支付并签约能力，让用户在支付完成后快速与商户建立签约代扣的关系。
+* [签约代扣](../doccenter-references/api/payment-partner-withhold.md)：介绍如何实现服务商模式签约代扣。
 
 **Pen Kit**
 
-介绍如何实现接入[手写套件](../harmonyos-guides-V5/pen-suite-V5.md)、[报点预测](../harmonyos-guides-V5/pen-point-prediction-V5.md)、[一笔成形](../harmonyos-guides-V5/pen-instant-shape-V5.md)，助力应用创造更多的手写应用场景。
+介绍如何实现接入[手写套件](../doccenter-capabilities/pen-suite.md)、[报点预测](../doccenter-capabilities/pen-point-prediction.md)、[一笔成形](../doccenter-capabilities/pen-instant-shape.md)，助力应用创造更多的手写应用场景。
 
 **PDF Kit**
 
-介绍如何实现[打开PDF文档](../harmonyos-guides-V5/pdf-open-docunent-V5.md)、以及如何在PDF文档中[添加页眉页脚](../harmonyos-guides-V5/pdf-add-headerfooter-V5.md)、[添加水印](../harmonyos-guides-V5/pdf-add-watermark-V5.md)、[添加背景](../harmonyos-guides-V5/pdf-add-background-V5.md)、添加批注、[添加书签](../harmonyos-guides-V5/pdf-add-bookmark-V5.md)。
+介绍如何实现[打开PDF文档](../doccenter-capabilities/pdf-open-document.md)、以及如何在PDF文档中[添加页眉页脚](../doccenter-capabilities/pdf-add-headerfooter.md)、[添加水印](../doccenter-capabilities/pdf-add-watermark.md)、[添加背景](../doccenter-capabilities/pdf-add-background.md)、添加批注、[添加书签](../doccenter-capabilities/pdf-add-bookmark.md)。
 
 **Scan Kit**
 
-[“扫码直达”服务](../harmonyos-guides-V5/scan-directservice-V5.md)：介绍如何接入“扫码直达”服务，确保用户可通过锁屏、控制中心等系统级的常驻入口，扫应用的二维码、条形码并跳转到应用对应服务页面。
+[“扫码直达”服务](../doccenter-capabilities/scan-directservice.md)：介绍如何接入“扫码直达”服务，确保用户可通过锁屏、控制中心等系统级的常驻入口，扫应用的二维码、条形码并跳转到应用对应服务页面。
 
 **Share Kit**
 
-* [宿主应用配置操作区](../harmonyos-guides-V5/share-app-actions-V5.md)：介绍如何通过配置移除系统操作区能力。
-* [应用内处理分享内容](../harmonyos-guides-V5/share-interface-description-V5.md)：介绍目标应用如何通过UIAbility处理分享内容。
-* [二级面板关闭分享面板](../harmonyos-guides-V5/share-sec-panel-back-V5.md)：介绍二级面板如何直接关闭分享面板。
+* [宿主应用配置操作区](../doccenter-capabilities/share-app-actions.md)：介绍如何通过配置移除系统操作区能力。
+* [应用内处理分享内容](../doccenter-capabilities/share-interface-description.md)：介绍目标应用如何通过UIAbility处理分享内容。
+* [二级面板关闭分享面板](../doccenter-capabilities/share-sec-panel-back.md)：介绍二级面板如何直接关闭分享面板。
 
 **Remote Communication Kit**
 
-* [上传下载文件](../harmonyos-guides-V5/remote-communication-updownload-V5.md)：介绍如何将文件上传到服务器或者从服务器下载文件。
-* [设置TLS版本和加密套件](../harmonyos-guides-V5/remote-communication-settls-V5.md)：介绍如何设置TLS版本号以及指定加密套件。
-* 介绍如何[使用fetch发送异步网络请求 (C/C++)](../harmonyos-guides-V5/remote-communication-fetchsyncnetworkrequests-c-V5.md)、[使用fetchsync发起同步网络请求 (C/C++)](../harmonyos-guides-V5/remote-communication-fetchnetworkrequests-c-V5.md)等，实现[获取服务器资源](../harmonyos-guides-V5/remote-communication-getserverresources-c-V5.md)、[发送数据到服务器](../harmonyos-guides-V5/remote-communication-senddatatoserver-c-V5.md)、[断点续传](../harmonyos-guides-V5/remote-communication-httpresume-c-V5.md)、[双向证书校验](../harmonyos-guides-V5/remote-communication-certificateverification-c-V5.md)、[拦截器](../harmonyos-guides-V5/remote-communication-interceptor-c-V5.md)**。**
+* [上传下载文件](../doccenter-capabilities/remote-communication-filetransfer.md)：介绍如何将文件上传到服务器或者从服务器下载文件。
+* 设置TLS版本和加密套件：介绍如何设置TLS版本号以及指定加密套件。
+* 介绍如何[使用fetch发送异步网络请求 (C/C++)](../doccenter-capabilities/remote-communication-netsend-c.md#如何使用fetch发起异步网络请求)、[使用fetchsync发起同步网络请求 (C/C++)](../doccenter-capabilities/remote-communication-netsend-c.md#如何使用fetchsync发起网络请求)等，实现获取服务器资源、发送数据到服务器、断点续传、双向证书校验、拦截器**。**
 
-**Store kit**
+**AppGallery Kit**
 
-[支持应用归因服务](../harmonyos-guides-V5/store-attribution-introduction-V5.md)：介绍如何实现[登记归因来源及转化](../harmonyos-guides-V5/store-attribution-developmentguide-V5.md)、[归因结果回传](../harmonyos-guides-V5/store-attribution-receive-V5.md)。
+[支持应用归因服务](../doccenter-capabilities/store-attribution-introduction.md)：介绍如何实现[登记归因来源及转化](../doccenter-capabilities/store-attribution-developmentguide.md)、[归因结果回传](../doccenter-capabilities/store-attribution-receive.md)。
 
 **Wallet Kit**
 
-从[Wallet Kit简介](../harmonyos-guides-V5/wallet-introduction-V5.md)、[创建Wallet Kit服务](../harmonyos-guides-V5/wallet-preparations-V5.md)、[数字车钥匙](../harmonyos-guides-V5/wallet-carkey-overview-V5.md)、[接入交通卡](../harmonyos-guides-V5/wallet-transport-overview-V5.md)，全面介绍如何使用Wallet Kit在应用中接入数字车钥匙和交通卡。
+从[Wallet Kit简介](../doccenter-capabilities/wallet-introduction.md)、[创建Wallet Kit服务](../doccenter-capabilities/wallet-carkey-prepare.md#创建wallet-kit服务)、[数字车钥匙](../doccenter-capabilities/wallet-carkey-overview.md)、[接入交通卡](../doccenter-capabilities/wallet-transitcard-overview.md)，全面介绍如何使用Wallet Kit在应用中接入数字车钥匙和交通卡。
 
 ### 优化文档
 
-《DevEco Studio使用指南》中将Code Linter支持的检查规则，从表格升级为单页面的形式展示规则详情，提供正反例、配置方法、选项等信息，方便用户查阅与使用。具体请参考[Code Linter代码检查规则](../harmonyos-guides-V5/ide-codelinter-rule-V5.md)。
+《DevEco Studio使用指南》中将Code Linter支持的检查规则，从表格升级为单页面的形式展示规则详情，提供正反例、配置方法、选项等信息，方便用户查阅与使用。具体请参考[Code Linter代码检查规则](../harmonyos-guides/ide-codelinter-rule.md)。
 
 **ArkUI**
 
-[组件导航 (Navigation)](../harmonyos-guides-V5/arkts-navigation-navigation-V5.md)**：**补充页面跳转、页面返回等路由操作方法，说明页面生命周期原理与页面转场动效实现逻辑，提供系统路由表和自定义路由表定义机制与实践步骤。
+[组件导航 (Navigation)](../harmonyos-guides/arkts-navigation-navigation.md)**：**补充页面跳转、页面返回等路由操作方法，说明页面生命周期原理与页面转场动效实现逻辑，提供系统路由表和自定义路由表定义机制与实践步骤。
 
 ## 2024年5月
 
@@ -1288,85 +1288,85 @@ ArkWeb开发指南目录结构优化。根据实际开发旅程，从管理网�
 
 **标准**
 
-[应用安全隐私体验建议](../harmonyos-guides-V5/security-privacy-overview-V5.md)：介绍应用设计、开发及检测阶段需关注的应用全生命周期的安全、隐私行为。
+[应用安全隐私体验建议](../doccenter-architecture/security-privacy-experience-standards.md)：介绍应用设计、开发及检测阶段需关注的应用全生命周期的安全、隐私行为。
 
-[应用功耗体验建议](../harmonyos-guides-V5/app-power-experience-standards-overview-V5.md)：介绍提升应用功耗热体验，如何合理使用应用全生命周期软硬件资源规范建议。
+[应用功耗体验建议](../harmonyos-guides/app-power-experience-standards-overview.md)：介绍提升应用功耗热体验，如何合理使用应用全生命周期软硬件资源规范建议。
 
 **Ability Kit**
 
-[应用启动框架AppStartup](../harmonyos-guides-V5/app-startup-V5.md)：介绍如何使用AppStartup来设置组件的初始化顺序以及之间的依赖关系，加速应用启动。
+[应用启动框架AppStartup](../harmonyos-guides/app-startup.md)：介绍如何使用AppStartup来设置组件的初始化顺序以及之间的依赖关系，加速应用启动。
 
-[密码自动填充服务](../harmonyos-guides-V5/passwordvault-overview-V5.md)：介绍如何在应用中快速集成自动填充等功能，完成在登录、注册等场景下自动保存或填充用户密码。
+[密码自动填充服务](../harmonyos-guides/passwordvault-overview.md)：介绍如何在应用中快速集成自动填充等功能，完成在登录、注册等场景下自动保存或填充用户密码。
 
 **Account Kit**
 
-[获取发票抬头](../harmonyos-guides-V5/account-select-invoice-title-V5.md)：介绍如何使用获取发票抬头能力，帮助应用快速打开用户发票抬头选择页或管理页，并返回用户选择的发票抬头信息。
+[获取发票抬头](../doccenter-capabilities/account-select-invoice-title.md)：介绍如何使用获取发票抬头能力，帮助应用快速打开用户发票抬头选择页或管理页，并返回用户选择的发票抬头信息。
 
 **AR Engine**
 
-从[AR Engine](../harmonyos-guides-V5/arengine-introduction-V5.md)、[开发准备](../harmonyos-guides-V5/arengine-preparations-V5.md)、[平面检测](../harmonyos-guides-V5/arengine-plane-detection-V5.md)，介绍如何实现运动跟踪、环境跟踪和命中检测等空间计算能力。
+从[AR Engine](../doccenter-capabilities/ar-engine-guide.md)、[开发准备](../doccenter-capabilities/arengine-preparations.md)、[平面识别](../doccenter-capabilities/get-plane.md)，介绍如何实现运动跟踪、环境跟踪和命中检测等空间计算能力。
 
-**Call kit**
+**Call Service Kit**
 
-[向系统通知去电消息](../harmonyos-guides-V5/call-notify-outgoing-calls-V5.md)：介绍如何实现向系统通知去电消息，实现来电横幅通知的展示。
+[向系统通知去电消息](../doccenter-capabilities/outgoing-calls.md)：介绍如何实现向系统通知去电消息，实现来电横幅通知的展示。
 
-[应用上报通话中的静音、扬声器事件](../harmonyos-guides-V5/call-report-audio-event-V5.md)：介绍如何实现应用上报通话中的静音、扬声器事件。
+[应用上报通话中的静音、扬声器事件](../doccenter-capabilities/incoming-calls.md#开发步骤)：介绍如何实现应用上报通话中的静音、扬声器事件。
 
 **Game Service Kit**
 
-[游戏场景感知功能](../harmonyos-guides-V5/gameservice-gameperformance-dev-V5.md)**：**介绍游戏场景感知功能的使用场景、业务流程，以及如何订阅设备状态变化、上报游戏信息、取消订阅设备状态，帮助游戏应用感知游戏场景和运行状态的不同，使用不同策略调度系统资源以达到更精细化的优化效果。
+[游戏场景感知功能](../harmonyos-guides/gameservice-gameperformance-dev.md)**：**介绍游戏场景感知功能的使用场景、业务流程，以及如何订阅设备状态变化、上报游戏信息、取消订阅设备状态，帮助游戏应用感知游戏场景和运行状态的不同，使用不同策略调度系统资源以达到更精细化的优化效果。
 
 **Graphics Accelerate Kit**
 
-从[Graphics Accelerate Kit简介](../harmonyos-guides-V5/graphics-accelerate-introduction-V5.md)、超帧功能（[内插模式](../harmonyos-guides-V5/graphics-accelerate-fg-interpolation-V5.md)、[外插模式](../harmonyos-guides-V5/graphics-accelerate-fg-extrapolation-V5.md)）、[ABR功能](../harmonyos-guides-V5/graphics-accelerate-abr-V5.md)，全面介绍游戏应用如何快速构建超帧、ABR（自适应稳态渲染）等游戏渲染加速能力，实现游戏帧率和运行流畅度的提升、系统负载和功耗的降低等。
+从[Graphics Accelerate Kit简介](../doccenter-capabilities/graphics-accelerate-introduction.md)、超帧功能（[内插模式](../doccenter-capabilities/graphics-accelerate-fg-interpolation.md)、[外插模式](../doccenter-capabilities/graphics-accelerate-fg-extrapolation.md)）、[ABR功能](../doccenter-capabilities/graphics-accelerate-abr.md)，全面介绍游戏应用如何快速构建超帧、ABR（自适应稳态渲染）等游戏渲染加速能力，实现游戏帧率和运行流畅度的提升、系统负载和功耗的降低等。
 
 **IAP Kit**
 
-[沙盒测试](../harmonyos-guides-V5/iap-sandbox-V5.md)：介绍如何接入IAP Kit实现在应用调测过程中，无需真实支付即可实现支付测试。
+[沙盒测试](../doccenter-capabilities/iap-sandbox.md)：介绍如何接入IAP Kit实现在应用调测过程中，无需真实支付即可实现支付测试。
 
 **Intent Kit**
 
 优化章节组织结构，按照特性类别展示具体特性，提升开发者阅读体验。
 
-[事件推荐方案](../harmonyos-guides-V5/intents-event-rec-introduction-V5.md)：从典型场景、卡片展示效果、接入方案，介绍接入事件推荐的步骤，助力应用将新动态主动推荐给用户。
+[事件推荐方案](../doccenter-capabilities/intents-event-rec-introduction.md)：从典型场景、卡片展示效果、接入方案，介绍接入事件推荐的步骤，助力应用将新动态主动推荐给用户。
 
 **Map kit**
 
-[覆盖物](../harmonyos-guides-V5/map-coverings-V5.md)：介绍如何为地图增加覆盖物。
+[覆盖物](../doccenter-capabilities/map-coverings.md)：介绍如何为地图增加覆盖物。
 
 **Preview Kit**
 
-[文件预览](../harmonyos-guides-V5/preview-filepreview-V5.md)：新增多文件预览，用户打开文件预览可以一次性传入多个文件，可在预览窗口选择对应文件进行查看。
+[文件预览](../doccenter-capabilities/preview-filepreview.md)：新增多文件预览，用户打开文件预览可以一次性传入多个文件，可在预览窗口选择对应文件进行查看。
 
 **Remote Communication Kit**
 
-[自定义证书校验](../harmonyos-guides-V5/remote-communication-validation-V5.md)：介绍如何实现自定义服务器证书的验证。
+自定义证书校验：介绍如何实现自定义服务器证书的验证。
 
 **Scan Kit**
 
-* [识别图像数据](../harmonyos-guides-V5/scan-decodeimage-V5.md)：介绍应用如何对相机预览流数据中的码图进行扫描识别，并获取信息。
+* [识别图像数据](../doccenter-capabilities/scan-decodeimage.md)：介绍应用如何对相机预览流数据中的码图进行扫描识别，并获取信息。
 
 **Scenario Fusion Kit**
 
-* [选择收货地址场景化button](../harmonyos-guides-V5/scenario-fusion-button-ship-to-V5.md)：介绍如何使用选择收货地址Button，快速拉起地址选择页面，并返回用户选择的收货地址。
-* [选择发票抬头场景化button](../harmonyos-guides-V5/scenario-fusion-button-invoice-title-V5.md)：介绍如何使用选择发票抬头Button，跳转发票抬头选择页面，供用户完成已保存发票抬头的选择。
-* [地图选点场景化button](../harmonyos-guides-V5/scenario-fusion-button-selecting-point-V5.md)：介绍如何使用地图选点Button，拉起Map Kit的地图选点页面，实现用户在地图中选择位置后，位置相关信息返回Button界面。
-* [智能填充](../harmonyos-guides-V5/scenario-fusion-intelligent-filling-V5.md)：介绍智能填充的使用场景以及如何实现复杂表单一键填充，帮助用户轻松地完成表单填写。
+* [选择收货地址场景化button](../harmonyos-guides/scenario-fusion-button-ship-to.md)：介绍如何使用选择收货地址Button，快速拉起地址选择页面，并返回用户选择的收货地址。
+* [选择发票抬头场景化button](../harmonyos-guides/scenario-fusion-button-invoice-title.md)：介绍如何使用选择发票抬头Button，跳转发票抬头选择页面，供用户完成已保存发票抬头的选择。
+* [地图选点场景化button](../harmonyos-guides/scenario-fusion-button-selecting-point.md)：介绍如何使用地图选点Button，拉起Map Kit的地图选点页面，实现用户在地图中选择位置后，位置相关信息返回Button界面。
+* [智能填充](../harmonyos-guides/scenario-fusion-intelligent-filling.md)：介绍智能填充的使用场景以及如何实现复杂表单一键填充，帮助用户轻松地完成表单填写。
 
-**Status Bar Extension Kit**
+**Desktop Extension Kit**
 
-[应用接入状态栏](../harmonyos-guides-V5/statusbar-extension-guide-V5.md)：介绍应用如何接入状态栏，在状态栏中添加应用图标以及管理图标。
+[应用接入状态栏](../doccenter-capabilities/statusbar-extension-guide.md)：介绍应用如何接入状态栏，在状态栏中添加应用图标以及管理图标。
 
 **XEngine Kit**
 
-* [空域AI超分功能](../harmonyos-guides-V5/xengine-kit-ai-spatial-upscaling-V5.md)：介绍空域AI超分的使用场景、业务流程，以及接入步骤，助力应用基于单帧图像使用AI推理生成滤波参数进行超采样，实现比空域GPU超分更好的画质。
-* [自适应VRS功能](../harmonyos-guides-V5/xengine-kit-adaptive-vrs-V5.md)：介绍自适应VRS的使用场景、业务流程，以及接入步骤，助力应用合理分配画面的计算资源，视觉无损降低渲染频次，不同的渲染图像使用不同的渲染速率，有效提高渲染性能。
-* [Subpass](../harmonyos-guides-V5/xengine-kit-subpass-shading-V5.md)：介绍Subpass Shading功能的使用场景、业务流程，以及接入步骤，助力应用减少计算过程中的读写从而减少带宽的占用。
+* [空域AI超分功能](../doccenter-capabilities/xengine-kit-ai-spatial-upscaling.md)：介绍空域AI超分的使用场景、业务流程，以及接入步骤，助力应用基于单帧图像使用AI推理生成滤波参数进行超采样，实现比空域GPU超分更好的画质。
+* [自适应VRS功能](../doccenter-capabilities/xengine-kit-adaptive-vrs.md)：介绍自适应VRS的使用场景、业务流程，以及接入步骤，助力应用合理分配画面的计算资源，视觉无损降低渲染频次，不同的渲染图像使用不同的渲染速率，有效提高渲染性能。
+* [Subpass](../doccenter-capabilities/xengine-kit-subpass-shading.md)：介绍Subpass Shading功能的使用场景、业务流程，以及接入步骤，助力应用减少计算过程中的读写从而减少带宽的占用。
 
 ### 优化文档
 
-* 提高了《DevEco Studio使用指南》中《命令行工具》章节的层级，调整后[《命令行工具使用指南》](../harmonyos-guides-V5/ide-commandline-get-V5.md)层级与《DevEco Studio使用指南》并列，并将原有《编译构建》章节下的[《搭建流水线》](../harmonyos-guides-V5/ide-command-line-building-app-V5.md)移至《命令行工具使用指南》下。便于流水线场景的开发者快速、集中地查看命令行工具使用与流水线搭建的操作指导。
-* 由于一体化变更，hvigor和hvigor-ohos-plugin已内置进DevEco Studio，[《编译构建》](../harmonyos-guides-V5/ide-build-V5.md)章节不再按hvigor和hvigor-ohos-plugin两个维度分别介绍，调整为按编译构建场景展开介绍编译构建各项能力，分为编译构建概述（包括构建生命周期、配置文件、构建任务）、配置构建、定制构建、优化构建、扩展构建、加固构建及编译构建问题排查。
+* 提高了《DevEco Studio使用指南》中《命令行工具》章节的层级，调整后[《命令行工具使用指南》](../harmonyos-guides/ide-commandline-get.md)层级与《DevEco Studio使用指南》并列，并将原有《编译构建》章节下的[《搭建流水线》](../harmonyos-guides/ide-command-line-building-app.md)移至《命令行工具使用指南》下。便于流水线场景的开发者快速、集中地查看命令行工具使用与流水线搭建的操作指导。
+* 由于一体化变更，hvigor和hvigor-ohos-plugin已内置进DevEco Studio，[《编译构建》](../harmonyos-guides/ide-build.md)章节不再按hvigor和hvigor-ohos-plugin两个维度分别介绍，调整为按编译构建场景展开介绍编译构建各项能力，分为编译构建概述（包括构建生命周期、配置文件、构建任务）、配置构建、定制构建、优化构建、扩展构建、加固构建及编译构建问题排查。
 
 ### 获取体验增强
 
@@ -1376,7 +1376,7 @@ ArkWeb开发指南目录结构优化。根据实际开发旅程，从管理网�
 
 优化后：页面URL地址去掉随机数字，且支持优化前页面URL重定向至优化后页面URL地址。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/NX7hQZkxQLalRdUzPLc32Q/zh-cn_image_0000002097856473.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE2C36CEEB83DCC489B79CE97B4073C58B4DA398B40B3826AFB4DC6C67861C4F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/aYTsx1OHQSqtwLpF0Yrv4g/zh-cn_image_0000002097856473.png?HW-CC-KV=V1&HW-CC-Date=20261224T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=9873ED599E9742E6FE0AC01FC993EE8778DEDE3D5B8CE65F6E479EBFF2854A35 "单击放大")
 
 **说明** 
 
@@ -1388,47 +1388,47 @@ ArkWeb开发指南目录结构优化。根据实际开发旅程，从管理网�
 
 **ArkTS**
 
-[代码混淆](../harmonyos-guides-V5/source-obfuscation-V5.md)**：**介绍如何使用代码混淆，降低工程被破解攻击的风险，缩短代码的类与成员的名称，减小应用的大小。
+[代码混淆](../harmonyos-guides/source-obfuscation.md)**：**介绍如何使用代码混淆，降低工程被破解攻击的风险，缩短代码的类与成员的名称，减小应用的大小。
 
 **Account Kit**
 
-* [华为账号一键登录](../harmonyos-guides-V5/account-phone-unionid-login-V5.md)：介绍如何使用华为账号[LoginPanel](../harmonyos-references-V5/account-api-loginpanel-V5.md)组件，通过华为账号绑定的手机号实现一键登录和注册。
-* [获取收货地址](../harmonyos-guides-V5/account-choose-adress-V5.md)**：**介绍如何使用收货地址开放能力，帮忙应用快速打开用户收货地址管理页面，并获取用户的收货地址。
-* [未成年人模式](../harmonyos-guides-V5/account-minorsprotection-V5.md)**：**介绍应用如何实现获取未成年人模式的开启状态，以及年龄段信息。
-* [获取华为账号登录状态](../harmonyos-guides-V5/account-login-state-V5.md)**：**介绍应用如何实现快速检测系统账号的状态，同时判断应用登录的账号和系统账号是否一致。
+* [华为账号一键登录](../doccenter-capabilities/account-phone-unionid-login.md)：介绍如何使用华为账号[LoginPanel](../harmonyos-references/account-api-loginpanel.md)组件，通过华为账号绑定的手机号实现一键登录和注册。
+* [获取收货地址](../doccenter-capabilities/account-choose-address-dev.md)**：**介绍如何使用收货地址开放能力，帮忙应用快速打开用户收货地址管理页面，并获取用户的收货地址。
+* [未成年人模式](../doccenter-capabilities/account-minorsprotection.md)**：**介绍应用如何实现获取未成年人模式的开启状态，以及年龄段信息。
+* [获取华为账号登录状态](../doccenter-capabilities/account-notification-events.md#华为账号登录登出事件)**：**介绍应用如何实现快速检测系统账号的状态，同时判断应用登录的账号和系统账号是否一致。
 
 **Game Service Kit**
 
-[防沉迷](../harmonyos-guides-V5/gameservice-anti-indulgence-V5.md)：介绍防沉迷的场景以及未成年人游戏时间自动检测功能。
+[防沉迷](../doccenter-capabilities/gameservice-gameplayer-huawei.md)：介绍防沉迷的场景以及未成年人游戏时间自动检测功能。
 
 **Map Kit**
 
-* [UI控件和手势](../harmonyos-guides-V5/map-controls-and-gestures-V5.md)：介绍如何实现设置比例尺位置及获取当前层级的比例尺大小、指南针控件的位置、地图手势控制开关。
-* [设置地图类型](../harmonyos-guides-V5/map-type-V5.md)：介绍如何设置三种地图类型，包括标准地图、空地图、地形图。
-* [标记点聚合](../harmonyos-guides-V5/map-aggregate-V5.md)：介绍如何根据地图数据实现聚合效果。
-* [标记](../harmonyos-guides-V5/map-marker-V5.md)：介绍如何在地图的指定位置添加标记，实现自定义信息窗。
+* [UI控件和手势](../doccenter-capabilities/map-controls-and-gestures.md)：介绍如何实现设置比例尺位置及获取当前层级的比例尺大小、指南针控件的位置、地图手势控制开关。
+* [设置地图类型](../doccenter-capabilities/map-type.md)：介绍如何设置三种地图类型，包括标准地图、空地图、地形图。
+* [标记点聚合](../doccenter-capabilities/map-aggregate.md)：介绍如何根据地图数据实现聚合效果。
+* [标记](../doccenter-capabilities/map-marker.md)：介绍如何在地图的指定位置添加标记，实现自定义信息窗。
 
 **Remote Communication Kit**
 
-[拦截器](../harmonyos-guides-V5/remote-communication-interceptor-V5.md)：介绍如何实现拦截HTTP请求和响应，并修改响应、请求内容。
+拦截器：介绍如何实现拦截HTTP请求和响应，并修改响应、请求内容。
 
 **Speech Kit**
 
-[朗读控件](../harmonyos-guides-V5/speech-textreader-guide-V5.md)：介绍应用如何实现将文本实时转化成语音并进行朗读。
+[朗读控件](../doccenter-capabilities/speech-textreader-guide.md)：介绍应用如何实现将文本实时转化成语音并进行朗读。
 
 **Vision Kit**
 
-[文档扫描](../harmonyos-guides-V5/vision-documentscanner-V5.md)：介绍应用如何实现拍摄文档并将其转换为高清扫描件。
+[文档扫描](../doccenter-capabilities/vision-documentscanner.md)：介绍应用如何实现拍摄文档并将其转换为高清扫描件。
 
 **XEngine Kit**
 
-[空域GPU超分](../harmonyos-guides-V5/xengine-kit-gpu-spatial-upscaling-V5.md)：介绍如何基于单帧输入图像，使用空间邻域信息实现超采样，并提供了示例代码。
+[空域GPU超分](../doccenter-capabilities/xengine-kit-gpu-spatial-upscaling.md)：介绍如何基于单帧输入图像，使用空间邻域信息实现超采样，并提供了示例代码。
 
 ### 优化文档
 
 **Push Kit**
 
-根据开发旅程，优化开发指导文档结构，从[Push Kit简介](../harmonyos-guides-V5/push-introduction-V5.md)、[开发准备](../harmonyos-guides-V5/push-preparations-V5.md)、[发送场景化消息](../harmonyos-guides-V5/push-scenes-V5.md)到[端云调试](../harmonyos-guides-V5/push-server-intro-V5.md)等逐步展开，提升开发者阅读体验。
+根据开发旅程，优化开发指导文档结构，从[Push Kit简介](../doccenter-capabilities/push-kit-introduction.md)、[开发准备](../doccenter-capabilities/push-preparations.md)、[发送场景化消息](../doccenter-capabilities/push-scenes.md)到[端云调试](../doccenter-capabilities/push-server-intro.md)等逐步展开，提升开发者阅读体验。
 
 ## 2024年3月
 
@@ -1436,27 +1436,27 @@ ArkWeb开发指南目录结构优化。根据实际开发旅程，从管理网�
 
 **Core Vision Kit**
 
-* [人脸检测](../harmonyos-guides-V5/core-vision-face-detector-V5.md)：介绍如何实现人脸检测能力，即通过识别图片，检测是否有人脸。
-* [人脸对比](../harmonyos-guides-V5/core-vision-face-comparator-V5.md)：介绍人脸对比能力，即通过对比两张图片中的单个人脸的相似度，判断是否为同一个人。
+* [人脸检测](../doccenter-capabilities/core-vision-face-detector.md)：介绍如何实现人脸检测能力，即通过识别图片，检测是否有人脸。
+* [人脸对比](../doccenter-capabilities/core-vision-face-comparator.md)：介绍人脸对比能力，即通过对比两张图片中的单个人脸的相似度，判断是否为同一个人。
 
 **Health Service Kit**
 
-从[Health Service](../harmonyos-guides-V5/health-service-kit-ability-V5.md)、[接入流程](../harmonyos-guides-V5/health-application-access-V5.md)、[应用开发者申请资质说明](../harmonyos-guides-V5/health-application-qualifications-V5.md)、[开发接入](../harmonyos-guides-V5/health-data-overview-V5.md)，全面介绍如何实现管理用户运动健康采样数据、锻炼记录、健康记录以及读取实时三环数据。
+从[Health Service简介](../doccenter-capabilities/health-service-kit-ability.md)、[接入流程](../doccenter-capabilities/health-application-access.md)、[应用开发者申请资质说明](../doccenter-capabilities/health-application-qualifications.md)、[开发接入](../doccenter-capabilities/health-harmonyos.md)，全面介绍如何实现管理用户运动健康采样数据、锻炼记录、健康记录以及读取实时三环数据。
 
 **Map Kit**
 
-* [自定义地图样式](../harmonyos-guides-V5/map-style-V5.md)：介绍通过[Petal Maps Studio](https://developer.petalmaps.com/console/studio/StyleEditor)中定义的样式管理地图样式和传入自定义JSON管理地图样式两种方式，如何实现自定义地图样式。
-* [深色模式](../harmonyos-guides-V5/map-presenting-V5.md#section511983811718)：介绍如何实现地图的夜间模式。
+* [自定义地图样式](../doccenter-capabilities/map-style.md)：介绍通过[Petal Maps Studio](https://developer.petalmaps.com/console/studio/StyleEditor)中定义的样式管理地图样式和传入自定义JSON管理地图样式两种方式，如何实现自定义地图样式。
+* [深色模式](../doccenter-capabilities/map-presenting.md#深色模式)：介绍如何实现地图的夜间模式。
 
 **Payment Kit**
 
-[签约代扣](../harmonyos-guides-V5/payment-withhold-process-V5.md)：介绍如何实现直连商户通过预签约、申请免密代扣。
+[签约代扣](../doccenter-capabilities/payment-withhold-process.md)：介绍如何实现直连商户通过预签约、申请免密代扣。
 
-**Store Kit**
+**AppGallery Kit**
 
-[应用市场更新](../harmonyos-guides-V5/store-update-V5.md)：介绍应用市场升级检测、显示升级对话框接口，以及如何实现检测应用是否有待更新版本，并升级弹框提示用户更新。
+[应用市场更新](../doccenter-capabilities/store-update.md)：介绍应用市场升级检测、显示升级对话框接口，以及如何实现检测应用是否有待更新版本，并升级弹框提示用户更新。
 
 **Vision Kit**
 
-* [人脸活体检测](../harmonyos-guides-V5/vision-interactiveliveness-V5.md)：介绍如何验证用户是否为真实活体。
-* [卡证识别](../harmonyos-guides-V5/vision-cardrecognition-V5.md)：介绍如何实现卡证识别，包括身份证、行驶证、驾驶证、护照、银行卡等证件的结构化识别。
+* [人脸活体检测](../doccenter-capabilities/vision-interactiveliveness.md)：介绍如何验证用户是否为真实活体。
+* [卡证识别](../doccenter-capabilities/vision-cardrecognition.md)：介绍如何实现卡证识别，包括身份证、行驶证、驾驶证、护照、银行卡等证件的结构化识别。

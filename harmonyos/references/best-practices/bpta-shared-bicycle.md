@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-shared-bic
 title: 快捷骑行体验
 breadcrumb: 最佳实践 > 行业场景解决方案 > 出行导航 > 快捷骑行体验
 category: best-practices
-scraped_at: 2026-12-19T07:35:31+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:0b96e2034d5205a793a807da91dacb12d976cc4aab69c034eb2929d7713121c5
+scraped_at: 2026-12-24T08:06:47+08:00
+doc_updated_at: 2026-12-23
+content_hash: sha256:fe539eb9519bb6cce48062ab511cce1e2e50110c71dfc728a2839e16071b64a5
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:0b96e2034d5205a793a807da91dacb12d976cc4aab69c034eb2929d7713
 
 ## 效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Rwf1JxDAS0ud235xUeQj5A/zh-cn_image_0000002839206745.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFC4C551EC2BC26B0FB0B5D723BE76ADFCF3E42BC5398ABDD9422ACA679A3547)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/_vQJmp4ZRCilZvqvhraIqw/zh-cn_image_0000002839206745.gif?HW-CC-KV=V1&HW-CC-Date=20261224T000647Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3C0856F0217E1EB581CC7BECA49ECDC6D5918DC8AA2848A08B4CF4A1DF85CED)
 
 ## 场景说明
 
@@ -52,15 +52,15 @@ content_hash: sha256:0b96e2034d5205a793a807da91dacb12d976cc4aab69c034eb2929d7713
 
 左图展示了当前骑行场景的流程，右图展示了优化后的流程。优化后，省去了在应用间切换和寻找功能入口的步骤，简化了用户操作，提升了用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Zu9E8EigSqSZRRA7O9Z3Qw/zh-cn_image_0000002811006840.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=C65F809B7D9E7378712D76B60F38F92DB9E74A84DDFF5FA897019907628BF399)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/C8SNtXk6QiOTpgYdmeMziA/zh-cn_image_0000002811006840.png?HW-CC-KV=V1&HW-CC-Date=20261224T000647Z&HW-CC-Expire=31536000000&HW-CC-Sign=78201DA598E97F3F8FE2B8136D753EB0BB38B51AF3D1E15E7123BDE39D53F302)
 
 ### 骑行状态图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/IoEhpazXRn2Jr4losArnXg/zh-cn_image_0000002839126735.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=073790EDBD65516F7A2C47C6F28F7505E29C90D12BEE9B58877CB822A3CE67AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/ObRI6UHYSuuuVUhwJ3DnmA/zh-cn_image_0000002839126735.png?HW-CC-KV=V1&HW-CC-Date=20261224T000647Z&HW-CC-Expire=31536000000&HW-CC-Sign=29FE9344CAC8BEA690A07A50034C574D78C001FCAAEDF4FD2203E203A7ACB0E1)
 
 ### 时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Fa4dNdapQaSmjRw2cIpH3Q/zh-cn_image_0000002811166826.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=05AE39C768C49EA1E63EB422EEE9663917636C178DB5B2DE4EBF7E95219A3BBF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/_dUs9OHFQLOePwPryfc8QA/zh-cn_image_0000002811166826.png?HW-CC-KV=V1&HW-CC-Date=20261224T000647Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB486A123C14456D093D771B5DD932A49D8BEC9D448F8DF4E46B9E4920EE2D40)
 
 ## 扫码解锁
 
@@ -68,13 +68,13 @@ content_hash: sha256:0b96e2034d5205a793a807da91dacb12d976cc4aab69c034eb2929d7713
 
 在首页或者共享单车页面，点击扫码进入扫码界面，可以使用后置摄像头进行扫码，也可以点击图库选择二维码图片进行扫码。“扫码直达”相关的使用请参见“[接入“扫码直达”服务](../harmonyos-guides/scan-directservice.md)”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/rpyDGtCJQgeFBPYDqHHRoQ/zh-cn_image_0000002839206747.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F345D622C1A10ED92EDA730F8CE912F4D2DE076AC646DDAC1FDCA0F31AE9EAC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/30f2De9RSoSM1aXczJO8nA/zh-cn_image_0000002839206747.gif?HW-CC-KV=V1&HW-CC-Date=20261224T000647Z&HW-CC-Expire=31536000000&HW-CC-Sign=563E55DEC5853E532BBD752DCC916BB9DA7124B897612E257319F01AE4FE1FB9)
 
 ### 时序图
 
 主要业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/dOeIOofVQZu2MDSGsMFEtw/zh-cn_image_0000002811006842.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=6998DE083DE32C1A90CFB8298BCA47C4CD986774577D9556BB0E3AA2D59E73C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/C-fm8BLFT1yF0kLL7Pn3sA/zh-cn_image_0000002811006842.png?HW-CC-KV=V1&HW-CC-Date=20261224T000647Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FAEBA8EFA8B122B353E4C7299057C42F50F145F2928EB06BB0F1216B6A8A126)
 
 ### 关键点说明
 
@@ -139,17 +139,17 @@ export class ScanUtil {
 
 进入找车页面后，可以点击任意位置模拟自行车的所在地，地图将进行步行路线规划并增加标记点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/EKEa2k3ySxqLiCBy6d69Ew/zh-cn_image_0000002839126737.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=41699A97621B8DFA4556D04A16C8C24756EF46B43EA4ADA3227426D68623A291)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/zWBxRmkfSrqWLaMUL5P1rw/zh-cn_image_0000002839126737.gif?HW-CC-KV=V1&HW-CC-Date=20261224T000647Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B0F2D9E77A178903D0E379544EBECF1E0F42C79FF1E14E679572BCFC7E3D2D9)
 
 ### 时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/6C6pl1OQRiqnFCzpKdzZMg/zh-cn_image_0000002811166828.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=928C91DB85F91CFA41790827B4E151B615AD0C0C4469C77EA0F2979D4B53EDBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/N0EtVnu7Te6zjU3mtoKOOA/zh-cn_image_0000002811166828.png?HW-CC-KV=V1&HW-CC-Date=20261224T000647Z&HW-CC-Expire=31536000000&HW-CC-Sign=694C9FD3DB175E33B34DD8922EF8B4BF8E942FFA046F596CB8671FA9CE23D2C6)
 
 ### 关键点说明
 
-1、使用[Map Kit（地图服务）](https://developer.huawei.ditamap)实现地图能力，Map Kit可以帮助开发者实现个性化地图呈现、地图搜索和路线规划等功能，轻松完成地图构建工作。
+1、使用[Map Kit（地图服务）](../harmonyos-guides/map-kit-guide.md)实现地图能力，Map Kit可以帮助开发者实现个性化地图呈现、地图搜索和路线规划等功能，轻松完成地图构建工作。
 
-2、参考文档[开通地图服务](https://developer.huawei.ditamap)去HarmonyOS开发者中心开通地图服务。注意要在工程中entry模块的module.json5文件中配置client\_id。
+2、参考文档[开通地图服务](../harmonyos-guides/map-config-agc.md#开通地图服务)去HarmonyOS开发者中心开通地图服务。注意要在工程中entry模块的module.json5文件中配置client\_id。
 
 3、启用“我的位置”之前，确保应用已获取用户定位权限。需要申请ohos.permission.LOCATION和ohos.permission.APPROXIMATELY\_LOCATION权限。
 
@@ -350,11 +350,11 @@ public static async paintRoute(routeResult: navi.RouteResult, mapPolyline?: map.
 
 点击解锁后，实况窗显示骑行状态。完成还车、支付等操作后，实况窗的状态实时更新。支持在锁屏、通知中心显示卡片，状态栏显示胶囊形态。点击状态栏的胶囊后，展开悬浮卡片，方便用户查看骑行状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/yJQK35vHSyCR4cNfhGnQWQ/zh-cn_image_0000002839206749.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=430B04316402DAD7680DEF75974E6BDC306D85771698C1815449B4D6411E7AEC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/m_vTOwbsRwinjnl37rVbLw/zh-cn_image_0000002839206749.gif?HW-CC-KV=V1&HW-CC-Date=20261224T000647Z&HW-CC-Expire=31536000000&HW-CC-Sign=49A5CB02BF0391E05175BFED2513CB6C0248B060772E46D3A8AB5A1D8E6576C5)
 
 ### 时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/ShnKrRvMTlWna7T8ij7uzw/zh-cn_image_0000002811006844.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=51DA48B1B73FD610D703C44923FFC5B44D1D1962F893007A225898DC84ED5819)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/vD1wdj6HRn6Xq-vp7m_J5Q/zh-cn_image_0000002811006844.png?HW-CC-KV=V1&HW-CC-Date=20261224T000647Z&HW-CC-Expire=31536000000&HW-CC-Sign=71BE9B2BDCFD64D1DF02695C400A6CEA7C3B5CF4DEAF47829C3FEFF6A495D4AB)
 
 ### 关键点说明
 

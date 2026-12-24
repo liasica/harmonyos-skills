@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-applicatio
 title: 碰一碰文件分享
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 碰一碰文件分享
 category: best-practices
-scraped_at: 2026-12-19T07:35:22+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:ce0c6fdeaa60e975de0dd90b296f6ef4c65ba3c2cf88c0ef1c2f40e1cd4dc78e
+scraped_at: 2026-12-24T08:06:41+08:00
+doc_updated_at: 2026-12-23
+content_hash: sha256:0e0fe5443cc784c71a864789bba1ab2a8b86b052fb2b6ae2b1dbca91fefcb4e0
 ---
 
 ## 概述
 
-随着消费者终端设备不断增加，不同设备间进行文本分享（链接、文本等）和文件分享（图片、视频、文档等）已成为用户日常生活中不可或缺的需求。HarmonyOS通过[Share Kit（分享服务）](../harmonyos-guides/share-kit-guide.md)提供便捷的分享功能，其中“碰一碰”分享功能使用户能够轻松实现跨设备分享。API版本26.0.0及以上的电脑设备可以支持碰一碰精准分享。本文将重点介绍应用如何实现碰一碰文件分享。
+随着消费者终端设备不断增加，不同设备间进行文本分享（链接、文本等）和文件分享（图片、视频、文档等）已成为用户日常生活中不可或缺的需求。HarmonyOS通过[Share Kit（分享服务）](../harmonyos-guides/share-kit-guide.md)提供便捷的分享功能，其中“碰一碰”分享功能使用户能够轻松实现跨设备分享。API版本26.0.0及以上的电脑及平板设备可以支持碰一碰精准分享。本文将重点介绍应用如何在手机和电脑设备上实现碰一碰文件分享。
 
 ## 特性体验
 
@@ -28,11 +28,11 @@ content_hash: sha256:ce0c6fdeaa60e975de0dd90b296f6ef4c65ba3c2cf88c0ef1c2f40e1cd4
 
 ## 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/PZju0zXkSMO9WCssdTOOig/zh-cn_image_0000002838587037.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AF21910595BCCBEF6B36B82A0F9AD1CB4D0B92B6AD7A84D1CC8DE33881198F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/LRHMGSbxRzilZbVbLia2Ug/zh-cn_image_0000002838587037.png?HW-CC-KV=V1&HW-CC-Date=20261224T000640Z&HW-CC-Expire=31536000000&HW-CC-Sign=648B18D924FF232D93210D207759E5FA27EECA40E780362C389722D1629DE0A9)
 
 碰一碰文件分享基于华为分享服务，通过手机与手机碰一碰或手机与PC/2in1屏幕碰一碰实现文件的跨端传输。应用需实现监听方法[on('knockShare')](../harmonyos-references/share-harmony-share.md#onknockshare)，用户触发碰一碰后即可分享文件至对方设备。文件接收则由分享服务按照[目标设备接收分享数据一步直达体验](../harmonyos-guides/share-access-one-step.md)处理，存储于图库或文件管理中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/TP9_XfU9R0Oext6NmurqBw/zh-cn_image_0000002810587118.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=19F891B5B864F75A52B926190D75C1354EBEBA8C3C1B4BB458AF9B7D6455D06B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/szX-1fn2SouiIUPsuletzA/zh-cn_image_0000002810587118.png?HW-CC-KV=V1&HW-CC-Date=20261224T000640Z&HW-CC-Expire=31536000000&HW-CC-Sign=0474A4C3B843E7474DA7E55FBF906F9439D508C04A4ED31A15288053A03A12F7)
 
 PC/2in1设备除了可以默认碰一碰将文件保存到文件管理中，应用还可以注册监听文件接收接口[on('dataReceive')](../harmonyos-references/share-harmony-share.md#ondatareceive)方法，手机分享的文件将存储于应用沙箱目录下。详情可参考[手机与手机碰一碰分享](../harmonyos-guides/knock-share-between-phones.md)、[手机与PC/2in1碰一碰分享](../harmonyos-guides/knock-share-pc-phones.md)。
 
@@ -311,7 +311,7 @@ dataReceiveListeningPC() {
 
 1. 设备版本校验
 
-   开发时需优先增加双重校验：判断设备是否为电脑，同时校验系统API版本≥26.0.0，不满足条件时禁用碰一碰精准分享逻辑，降级为普通碰一碰分享。
+   开发时需优先增加双重校验：由于精准碰一碰只支持电脑及平板设备，以电脑为例，首先需要判断设备是否为电脑，同时校验系统API版本≥26.0.0，不满足条件时禁用碰一碰精准分享逻辑，降级为普通碰一碰分享。
 
    ```typescript
    public immersiveCallback(target: harmonyShare.SharableTarget) {
