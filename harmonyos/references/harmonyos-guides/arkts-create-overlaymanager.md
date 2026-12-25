@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-create-
 title: 设置浮层（OverlayManager）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用弹窗 > 设置浮层（OverlayManager）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:15+08:00
+scraped_at: 2026-12-25T07:59:23+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:d9396ed281deb309d41bd401fb1107dc044d05b3d5ae95462bd2abae15702373
+content_hash: sha256:d2affc01bdfc455acb77f1d19933b61719c5c2749081bffa09b0da22389943b1
 ---
 
 浮层（OverlayManager）用于在页面（Page）之上展示自定义的UI内容，位于Dialog、Popup、Menu、BindSheet、BindContentCover和Toast等组件之下，展示范围为当前窗口的安全区内，适用于常驻悬浮等场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/s3FSvJLbRJqoc1SHvlzLKQ/zh-cn_image_0000002810523638.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=94A2144E5CC2FCC343194247BB29C87F8F487A7169F09442C1CF1A9D18DD7704)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/8Bcn9qDWRTuIWKMcmyejrw/zh-cn_image_0000002812744792.png?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=F67AFE77CA8D6852D86529722F099E0FD626008CB7ADC96763D34A543C6ED5E6)
 
 可以通过使用[UIContext](../harmonyos-references/arkts-apis-uicontext-uicontext.md)中的[getOverlayManager](../harmonyos-references/arkts-apis-uicontext-uicontext.md#getoverlaymanager12)方法获取当前UI上下文关联的[OverlayManager](../harmonyos-references/arkts-apis-uicontext-overlaymanager.md)对象，再通过该对象调用对应方法。
 
@@ -142,7 +142,7 @@ export struct OverlayManagerComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/uafwEt7BTpq0zNorEJ8M0g/zh-cn_image_0000002838483573.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC5822D59C98C9786D24F75BA144BDC55F30973E0DECC424F6713B68261F2750)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/-bxG-aO3TC2JHCVJROK6ow/zh-cn_image_0000002840744637.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ED212FF62E3F8441B936BF9F7B3B33ACC830325733FCF1E2D27BD666CB2F876)
 
 显示一个始终在屏幕左侧的悬浮球，点击可以弹出AlertDialog弹窗。
 
@@ -215,7 +215,7 @@ export struct OverlayManagerAlertDialog {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/eILyd080Tfy27ZSI-iKfIQ/zh-cn_image_0000002810363644.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C8A87B85E6519EE733F03260F99B44E5B17DE5CC0FCE9633544A866565EE6D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/GwW3WBHvThylBMYXjFIpHQ/zh-cn_image_0000002840624645.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=42374880706ABA752DFF680E22EA3FDEE95C1787BAF9FE2FE8702176D431BE57)
 
 从API version 18开始，可以利用OverlayManager对象在指定层级上新增指定节点（[addComponentContentWithOrder](../harmonyos-references/arkts-apis-uicontext-overlaymanager.md#addcomponentcontentwithorder18)），层次高的浮层会覆盖在层级低的浮层之上。
 
@@ -315,7 +315,7 @@ export struct OverlayManagerWithOrder {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/7qYjtyRUQvWRu1zTLBfweQ/zh-cn_image_0000002838523543.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0758F9211BA6F1437FF62D86B65F7B72AAEC6F87C2AD67AD0DE02EFBC104946)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/2Vynk6EYQMWsMiYBEvQs-A/zh-cn_image_0000002812584792.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F2F7F49D76FCFF021C918DE92EDD6B2A28E105CD5C26514469E255E12DA0BEC)
 
 从API版本26.0.0开始，可通过设置[OverlayManagerOptions](../harmonyos-references/arkts-apis-uicontext-i.md#overlaymanageroptions15)中的onBackPress回调拦截Overlay的侧滑返回事件。当enableBackPressedEvent设置为true并注册onBackPress回调时，侧滑返回事件不会自动关闭Overlay，而是调用该回调由开发者决定是否拦截：返回true表示拦截该事件（事件被消费，不会向下层传递），返回false表示事件向下层组件透传。该回调需在调用getOverlayManager之前通过[setOverlayManagerOptions](../harmonyos-references/arkts-apis-uicontext-uicontext.md#setoverlaymanageroptions15)设置。
 
@@ -488,4 +488,4 @@ export struct OverlayManagerOnBackPress {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/he1DZvB9SjKOTDDoJDRSQA/zh-cn_image_0000002810523640.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A1C1E95F6BB6BFF9EF325656750F4BBA4AC90C59B79BC87BBD30775EAC63B14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Vy6LKM_YQXKms5M_-ApRlg/zh-cn_image_0000002812744794.png?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=519DC0DFCAAD38636FAE241CB48291A93277F566E410DEFBF4FE632D964DEE7C)

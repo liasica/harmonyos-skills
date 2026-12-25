@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: ArkUI_NativeNodeAPI_1
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > ArkUI_NativeNodeAPI_1
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:13+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:0d1ebd0195b7b90fdea8c7253a7d85e681f01a4b82e54f26f064aeb9818f29a5
+scraped_at: 2026-12-25T08:02:57+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:f3984083f7483df6a2a26e35eb64910922380018ee3f62c787b2d2c045f45205
 ---
 
 ```c
@@ -127,7 +127,7 @@ int32_t (*addChild)(ArkUI_NodeHandle parent, ArkUI_NodeHandle child)
 
 **描述：**
 
-将组件挂载到某个父节点之下。本接口属于节点操作接口，不建议在非主线程上调用。
+将组件挂载到某个父节点之下。本接口属于节点操作接口，不建议在非主线程上调用。如果组件在调用接口前已有父节点，本接口会将组件再次挂载到新父节点下，导致节点树混乱，不建议在此场景下使用此接口。
 
 **起始版本：** 12
 
@@ -152,7 +152,7 @@ int32_t (*removeChild)(ArkUI_NodeHandle parent, ArkUI_NodeHandle child)
 
 **描述：**
 
-将组件从父节点中移除。本接口属于节点操作接口，不建议在非主线程上调用。
+将组件从父节点中移除。本接口属于节点操作接口，不建议在非主线程上调用。如果组件并不是父节点的子节点，调用本接口不会生效，不建议在此场景下使用此接口。
 
 **起始版本：** 12
 

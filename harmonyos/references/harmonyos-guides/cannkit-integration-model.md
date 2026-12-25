@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-integ
 title: 集成模型
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 端侧部署 > App集成 > 集成模型
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:57+08:00
+scraped_at: 2026-12-25T08:00:47+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:5b9461ae124d9c61625cc7d193763585f0e370dadd4d24263e7810db099fa397
+content_hash: sha256:014d81b9ed3d5d5b592220d6a647071d683ae7f1105c4268beb7204f95a86692
 ---
 
 模型的加载、编译和推理主要是在native层实现，应用层主要作为数据传递和展示作用。
@@ -14,7 +14,7 @@ content_hash: sha256:5b9461ae124d9c61625cc7d193763585f0e370dadd4d24263e7810db099
 
 本节阐述同步模式下单模型的使用，从流程上分别阐述每个步骤在应用层和native层的实现和调用。接口请参见[API参考](../harmonyos-references/cannkit.md)，示例请参见[SampleCode](https://gitcode.com/HarmonyOS_Samples/cannkit-samplecode-clientdemo-cpp)，本示例支持加载离线模型对图片中的物体进行分类，App运行效果图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/U2moDHo7TG263Fc9Emb_UA/zh-cn_image_0000002810525252.png?HW-CC-KV=V1&HW-CC-Date=20261218T232856Z&HW-CC-Expire=31536000000&HW-CC-Sign=74731597500FBB5D27DA8982A46E85CDD652CE420EA58A80482E0CEAFC3CABD5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/2r822YJ_S0uoUr1QyMWhQw/zh-cn_image_0000002812746408.png?HW-CC-KV=V1&HW-CC-Date=20261225T000046Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7864359F18262D280335131CC0F9A756F4284EE706EF9BAB77394A7620F6D58)
 
 ## 预置模型
 

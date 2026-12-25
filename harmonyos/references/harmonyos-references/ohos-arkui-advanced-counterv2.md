@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: CounterV2
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > CounterV2
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:05+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:35bbcdfb11641ecdce17813047de4faca9dce02af15564537300746d66168b48
+scraped_at: 2026-12-25T08:02:32+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:4a71124e58982108b16e4a412d8a9eba3712ef606a81cb99c3368e71a2e2ab34
 ---
 
 CounterV2组件用于精确调节数值，包含列表型、紧凑型、数值内联型和日期内联型四种类型，适用于购物车数量调节、日期选择等场景。
@@ -162,7 +162,7 @@ CounterV2InlineStyleOptions定义了数值内联型CounterV2的属性和事件�
 | --- | --- | --- | --- | --- |
 | value | number | 否 | 是 | 设置CounterV2的初始值。  默认值：0  取值范围：[min, max]，其中min和max分别对应CounterV2的最小值和最大值。  值为undefined时，按默认值处理。  边界处理：若value小于min则按min处理，若value大于max则按max处理。 |
 | min | number | 否 | 是 | 设置CounterV2的最小值。  默认值：0  取值范围：(-∞, max]  超出取值范围时（即设置值大于max），按max处理。  值为undefined时，按默认值处理。 |
-| max | number | 否 | 是 | 设置CounterV2的最大值。  默认值：999  取值范围：[min, +∞)  超出取值范围时（即设置值小于min），min按max处理。  值为undefined时，按默认值处理。 |
+| max | number | 否 | 是 | 设置CounterV2的最大值。  默认值：999  取值范围：[min, +∞)  超出取值范围时（即设置值小于min），按min处理。  值为undefined时，按默认值处理。 |
 | textWidth | number | 否 | 是 | 设置数值文本的宽度。  默认值：自适应文本宽度。  取值范围：[0, +∞)  单位：vp  超出取值范围时（即设置值小于0），按0处理。  值为undefined时，按默认值处理。 |
 | onChange | [OnInlineCounterV2Change](ohos-arkui-advanced-counterv2.md#oninlinecounterv2change) | 否 | 是 | 数值改变时，触发该回调。回调参数value表示当前显示的数值。  使用场景：当需要在数值变化时执行自定义操作（如更新关联数据、触发业务逻辑、记录日志等）时传入此回调。  默认值：undefined，表示数值改变时不触发该回调。  值为undefined时，按默认值处理。 |
 
@@ -316,7 +316,7 @@ struct ListCounterExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/MocWgPmNR4OgFS4yYAQ0rg/zh-cn_image_0000002810366280.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233104Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E57B11EF19D11F2922A44A3DF8F10FA937B30F7B89333E9732F169F19C908F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/srBLx3FwRx-iunyAhNZCbw/zh-cn_image_0000002840627297.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000232Z&HW-CC-Expire=31536000000&HW-CC-Sign=62B1A07E207D20D27246CD224BE8595074C2926D529D379058D216F6CC0F443C)
 
 ### 示例2（紧凑型CounterV2）
 
@@ -350,7 +350,7 @@ struct CompactCounterExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/g_q7HFtxQBC_r2vW9US8Ww/zh-cn_image_0000002838526179.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233104Z&HW-CC-Expire=31536000000&HW-CC-Sign=A379E76F8917A6384FC9AF19E17273A93DC3BA65C26FC7EBCE098CD2D4C261B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/MSt3C1O8SzO_p5NsskwAMA/zh-cn_image_0000002812587440.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000232Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F31809E72CD9CF9A7A804EF27A8E1BAD098A079189105E58330EA68F3BED01F)
 
 ### 示例3（数值内联型CounterV2）
 
@@ -387,7 +387,7 @@ struct NumberStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/gcaMZyYdQZaeOtUHH2JPMA/zh-cn_image_0000002810526276.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233104Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABA190C89E66A0AA498C166069D970AB228498377C4C0873F5CB513C0D389D41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/k81GvdPBTWq1ycF5Ed8UUw/zh-cn_image_0000002812747444.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000232Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D0D773BD217AE7785008214744F0C7EA104F9746E111FE8EBEC6DCA3F3B3969)
 
 ### 示例4（日期内联型CounterV2）
 
@@ -420,7 +420,7 @@ struct DateStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ecvigy36TUyN_n19K6DC6A/zh-cn_image_0000002838486209.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233104Z&HW-CC-Expire=31536000000&HW-CC-Sign=F879A2572F0643F7FB9A7C7134DC913B4EDACC7E8FF7F93EED65136A866F3F30)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/xXMuCaE1ReqsnyKGJGQDTQ/zh-cn_image_0000002840747287.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000232Z&HW-CC-Expire=31536000000&HW-CC-Sign=D259F19DA4EDF401D310BAA0E5A4A705FCBEEB5425807B4DB072E848747132FB)
 
 ### 示例5（镜像布局展示）
 
@@ -508,4 +508,4 @@ struct CounterPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/eaUpwFN3TJum908bTgsRCA/zh-cn_image_0000002810366282.png?HW-CC-KV=V1&HW-CC-Date=20261218T233104Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9BF7D7565B03E14BB66D41AB1D3CFBCA9822F2D3398F93A521C110454DAF2C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/gNCeqkhJSbS1iCIE2YYDRw/zh-cn_image_0000002840627299.png?HW-CC-KV=V1&HW-CC-Date=20261225T000232Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE6DD8658E9B991D7E8DAFC74F235E7BC5C5CC385F6DC985A2EBF1FA7AE4EC48)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-explic
 title: 显式动画立即下发 (animateToImmediately)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 动画 > 显式动画立即下发 (animateToImmediately)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:58+08:00
+scraped_at: 2026-12-25T08:02:27+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:90dcff639dd2bd56bee226ba0e685593de0ebc55dd683bc6776433d5b5d4eb26
+content_hash: sha256:bf40bbd4255ad80d39e5d7e298de724bf7bcaa3e57a157712904fe0f538f2536
 ---
 
 animateToImmediately接口提供[显式动画](ts-explicit-animation.md)立即下发功能。典型应用场景包括：页面切换时优先展示关键过渡效果、主线程耗时期间提前刷新可见区域UI等。同时加载多个属性动画的情况下，使用该接口可以立即执行闭包代码中状态变化导致的过渡动效。
@@ -102,4 +102,4 @@ struct AnimateToImmediatelyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/dGapqQWcS7Wi3B4WyGyiZg/zh-cn_image_0000002810526138.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233058Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E5BC33C7CEC69BCD46289997FB2BD1BB8074486A6C6E5A7BC8749E293CC7697)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Yq_dEP8qQiyl2Wa9gwF6AQ/zh-cn_image_0000002812747306.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AA2D24C341AF8CBC144EA0FE9C85EC4C850E715FB71A6777A7FF023972E2E0C)

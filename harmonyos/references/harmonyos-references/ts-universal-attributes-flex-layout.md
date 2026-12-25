@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: Flex布局
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 布局与边框 > Flex布局
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:37+08:00
+scraped_at: 2026-12-25T08:02:10+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:741520fa5f2d1778d4ec96932a3d4e3f3c4fca2cb9743d12274e53b456172c8d
+content_hash: sha256:fab73e229e9ffca9a8e549c26604e61520a9dc3e76b431cea3f3f63be9b073c1
 ---
 
 Flex布局提供灵活的组件排列和对齐能力，可以动态分配容器内的子组件空间，使元素根据可用空间自动扩展或收缩。适用于响应式UI布局、动态内容布局、复杂布局实现等场景，能解决传统布局在多设备适配困难、内容变化导致布局错位、复杂对齐需求难以实现等问题。
@@ -214,4 +214,4 @@ struct FlexExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/yBaFXLz0RqmkeXLSUm_DeQ/zh-cn_image_0000002838525469.png?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A130F86C078AC0A2D5EC8DC54404C04CC5747ED6E0ED2435FBF3B51B2308DDF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/KvazzWsPRSqVKB6eecq-Rg/zh-cn_image_0000002812586718.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=D45495557ECFB69F4DC29350896703DED00948C6E6D6ABCBE6E537FE32018F12)

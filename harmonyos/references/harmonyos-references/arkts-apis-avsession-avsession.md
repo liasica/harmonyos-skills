@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (AVSession)
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > ArkTS API > @ohos.multimedia.avsession (媒体会话管理) > Interface (AVSession)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:57+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:3e20e175f0019c7c0a8257c62dc478e8691ae2a01c49642b1aa5515237a5e96f
+scraped_at: 2026-12-25T08:04:38+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:0b3b4b8f4d9c3e7e8507c4ff266c4b3e1a22052e9c471f69aa360f827381af3b
 ---
 
 应用调用[avSession.createAVSession](arkts-apis-avsession-f.md#avsessioncreateavsession10)创建会话。会话创建成功后，应用可获得会话实例，并通过该实例获取会话ID、设置元数据和播放状态等信息。
@@ -773,7 +773,7 @@ let queueItemDescription_1: avSession.AVMediaDescription = {
 let queueItem_1: avSession.AVQueueItem = {
   itemId: 1,
   description: queueItemDescription_1
-} as avSession.AVQueueItem;
+};
 let queueItemDescription_2: avSession.AVMediaDescription = {
   assetId: '002',
   title: 'music_name',
@@ -785,7 +785,7 @@ let queueItemDescription_2: avSession.AVMediaDescription = {
 let queueItem_2: avSession.AVQueueItem = {
   itemId: 2,
   description: queueItemDescription_2
-} as avSession.AVQueueItem;
+};
 let queueItemsArray: avSession.AVQueueItem[] = [queueItem_1, queueItem_2];
 currentAVSession.setAVQueueItems(queueItemsArray).then(() => {
   console.info('Succeeded in setting AVQueueItems.');
@@ -1019,7 +1019,7 @@ currentAVSession.setExtras({extras : "This is custom media packet"}, (err: Busin
     return;
   }
   console.info('Succeeded in setting extras.');
-})
+});
 ```
 
 ## sendCustomData20+
@@ -1101,7 +1101,7 @@ enableDesktopLyric(enable: boolean): Promise<void>
 if (currentAVSession !== undefined) {
   (currentAVSession as avSession.AVSession).enableDesktopLyric(true).then(() => {
     console.info('Succeeded in enabling desktop lyric.');
-  })
+  });
 }
 ```
 
@@ -1183,7 +1183,7 @@ isDesktopLyricVisible(): Promise<boolean>
 if (currentAVSession !== undefined) {
   (currentAVSession as avSession.AVSession).isDesktopLyricVisible().then((visible: boolean) => {
     console.info(`isDesktopLyricVisible: ${visible}`);
-  })
+  });
 }
 ```
 
@@ -1217,7 +1217,7 @@ onDesktopLyricVisibilityChanged(callback: Callback<boolean>): void
 ```ts
 if (currentAVSession !== undefined) {
   (currentAVSession as avSession.AVSession).onDesktopLyricVisibilityChanged((visible: boolean) => {
-    console.info(`desktop lyric visible state: ${visible}`);
+    console.info(`desktop lyric visible : ${visible}`);
   });
 }
 ```
@@ -1298,7 +1298,7 @@ let state: avSession.DesktopLyricState = {
 };
 currentAVSession.setDesktopLyricState(state).then(() => {
   console.info('Succeeded in setting desktop lyric state.');
-})
+});
 ```
 
 ## getDesktopLyricState23+
@@ -1337,7 +1337,7 @@ if (currentAVSession !== undefined) {
   (currentAVSession as avSession.AVSession).getDesktopLyricState()
     .then((state: avSession.DesktopLyricState) => {
     console.info(`getDesktopLyricState: ${state.isLocked}`);
-  })
+  });
 }
 ```
 
@@ -1372,7 +1372,7 @@ onDesktopLyricStateChanged(callback: Callback<DesktopLyricState>): void
 if (currentAVSession !== undefined) {
   (currentAVSession as avSession.AVSession).onDesktopLyricStateChanged((state: avSession.DesktopLyricState) => {
     console.info(`desktop lyric isLocked : ${state.isLocked}`);
-  })
+  });
 }
 ```
 
@@ -1630,8 +1630,8 @@ getController(): Promise<AVSessionController>
 **示例：**
 
 ```ts
-currentAVSession.getController().then((avcontroller: avSession.AVSessionController) => {
-  console.info(`Succeeded in getting controller, sessionid: ${avcontroller.sessionId}`);
+currentAVSession.getController().then((avSessionController: avSession.AVSessionController) => {
+  console.info(`Succeeded in getting controller, sessionId: ${avSessionController.sessionId}`);
 });
 ```
 
@@ -1661,12 +1661,12 @@ getController(callback: AsyncCallback<AVSessionController>): void
 **示例：**
 
 ```ts
-currentAVSession.getController((err: BusinessError, avcontroller: avSession.AVSessionController) => {
+currentAVSession.getController((err: BusinessError, avSessionController: avSession.AVSessionController) => {
   if (err) {
     console.error(`Failed to get controller, code: ${err.code}, message: ${err.message}`);
     return;
   }
-  console.info(`Succeeded in getting controller, sessionid: ${avcontroller.sessionId}`);
+  console.info(`Succeeded in getting controller, sessionId: ${avSessionController.sessionId}`);
 });
 ```
 
@@ -1699,8 +1699,8 @@ getAVCastController(): Promise<AVCastController>
 
 ```ts
 let avCastController: avSession.AVCastController;
-currentAVSession.getAVCastController().then((avcontroller: avSession.AVCastController) => {
-  avCastController = avcontroller;
+currentAVSession.getAVCastController().then((controller: avSession.AVCastController) => {
+  avCastController = controller;
   console.info('Succeeded in getting AV cast controller.');
 });
 ```
@@ -1734,12 +1734,12 @@ getAVCastController(callback: AsyncCallback<AVCastController>): void
 import { BusinessError } from '@kit.BasicServicesKit';
 
 let avCastController: avSession.AVCastController;
-currentAVSession.getAVCastController((err: BusinessError, avcontroller: avSession.AVCastController) => {
+currentAVSession.getAVCastController((err: BusinessError, controller: avSession.AVCastController) => {
   if (err) {
     console.error(`Failed to get AV cast controller, code: ${err.code}, message: ${err.message}`);
     return;
   }
-  avCastController = avcontroller;
+  avCastController = controller;
   console.info('Succeeded in getting AV cast controller.');
 });
 ```
@@ -1774,7 +1774,7 @@ getOutputDevice(): Promise<OutputDeviceInfo>
 ```ts
 currentAVSession.getOutputDevice().then((outputDeviceInfo: avSession.OutputDeviceInfo) => {
   console.info(`Succeeded in getting output device, devices length: ${outputDeviceInfo.devices.length}`);
-})
+});
 ```
 
 ## getOutputDevice10+
@@ -2711,7 +2711,7 @@ on(type: 'toggleFavorite', callback: (assetId: string) => void): void
 
 ```ts
 currentAVSession.on('toggleFavorite', (assetId: string) => {
-  console.info(`on toggleFavorite mode : ${assetId}`);
+  console.info(`on toggleFavorite, assetId : ${assetId}`);
 });
 ```
 

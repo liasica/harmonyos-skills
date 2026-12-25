@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/compilation-t
 title: ArkTS编译工具链概述
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkTS编译工具链概述
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:06+08:00
+scraped_at: 2026-12-25T07:59:15+08:00
 doc_updated_at: 2026-08-03
-content_hash: sha256:f75d26108859e9ead3008cd5a5492113e37e85580e4e94af6b2bc4358c764112
+content_hash: sha256:532b1966a57a2e10591ea151ac2c90560c28d669c90727c64ea646236a85fea1
 ---
 
 ArkTS SDK提供了一套完整的编译工具链，以支持ArkTS的应用编译，通过集成至[Hvigor](ide-hvigor.md)编译任务的编排工具上，实现将应用的ArkTS/TS/JS源码编译生成方舟字节码文件（\*.abc）。
@@ -23,4 +23,4 @@ ArkTS编译工具链目前主要包含以下功能：
 
 ArkTS编译工具链参与构建HAP的流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/7aUGnIuMTCm3ONQr88jfdQ/zh-cn_image_0000002838482965.png?HW-CC-KV=V1&HW-CC-Date=20261218T232706Z&HW-CC-Expire=31536000000&HW-CC-Sign=353FD9BC26EAD53EC2567823B727B1C40FD44CA3BB14D458CE6BD3D08BF3D012)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/RPh_j60QTju5j9qNWq2ABA/zh-cn_image_0000002840744031.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F2A1EB736F76A40BB9FBD248E17117C532FAE8D1A31041FD65D67C5FB3040F1)

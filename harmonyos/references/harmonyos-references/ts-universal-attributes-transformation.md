@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 图形变换
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 视效与模糊 > 图形变换
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:38+08:00
+scraped_at: 2026-12-25T08:02:11+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:1f6cfbdcb946dbc3f25a61bafbbe3f61097684e62023885e8dc35c634d03fde5
+content_hash: sha256:d966678b5804a059675cc68d948eec995d36a44a3d519088a3274ca815d403ce
 ---
 
 用于对组件进行旋转、平移、缩放、矩阵变换等操作。
@@ -415,7 +415,7 @@ struct TransformExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/-FvnZmNZSTuMPR_08D088Q/zh-cn_image_0000002810365582.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=A355BE5166563D787B45740D07C4E8FB4CE50D79767442881B88CC7FA2A6833A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/NEOcGaviTIiQn_TzuuvQHA/zh-cn_image_0000002840626587.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BC080B0F9841151D16A60B219B94E9DC2C326552702ECEBF1D7BD2E53FB722F)
 
 ### 示例2（设置旋转视距）
 
@@ -459,7 +459,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/ZgEdUqD6SmKLmYO7JeBQCA/zh-cn_image_0000002838525481.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=B090A0AE13E5204C652B62D79F7800D4EA876BE26E82C580FB0D447392568623)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/VimR7OfCQPKn2apWmq1CNQ/zh-cn_image_0000002812586730.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D60E105B73CEDC68FEBBFEB97CB226377E98186AC59578998C559CAE982D9B6)
 
 ### 示例3（按中心点旋转）
 
@@ -533,7 +533,7 @@ struct MatrixExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/AdPJjUrlTG2AfleNGsW_Zg/zh-cn_image_0000002810525578.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BE183D9A461C5BBEBE997EBAC7357EFE8080BB1A301F33257C98A2B97E9C58F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/nfvid7h5T663008MxVb7-Q/zh-cn_image_0000002812746736.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=A837CF1564B3470D11BCB57C078C74CD98CB4D07D5776D3FCD60706FB877675C)
 
 ### 示例4（通过transform3D实现图形变换）
 
@@ -571,7 +571,7 @@ struct Transform3DExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ikJvBrF8SFiNOhgUPX_bAQ/zh-cn_image_0000002838485511.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F61A7FCCBCC4613F34525F952F2881B82A463628CCC4F1133C646264D70442D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/fZeeKJO4TiqR_iPkkn7fKg/zh-cn_image_0000002840746577.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=2294E36ECE690B59CA7C0025A3D74E16476D054B7C5E633F4D95E3142E8ECBBD)
 
 ### 示例5（按各轴旋转角的方式实现旋转）
 
@@ -612,4 +612,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Ry8q02VVQkWZFUB-IdIgVQ/zh-cn_image_0000002810365584.png?HW-CC-KV=V1&HW-CC-Date=20261218T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=5471FA43D6F35A5856EB407CF516BB469538A804E5C937B098F802F5C49DFD6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/qsPocmz2RWSCrW6SPF08Dw/zh-cn_image_0000002840626589.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B375B9BF8A26FA32520B558E0E352173DC16424446CDB83C4219854F09AA82A)

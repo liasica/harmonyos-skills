@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-pdf-16
 title: PDF添加SquareAnnotationInfo标注，设置fillColor无效如何解决
 breadcrumb: FAQ > 应用服务开发 > PDF文档解析服务（PDF Kit） > PDF添加SquareAnnotationInfo标注，设置fillColor无效如何解决
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-08-12
+scraped_at: 2026-12-25T08:08:05+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:7c8b9d540b89a2ebcffbea872aeaaa1ce1c7e7ac15a6203e90cdc8d67882bab6
 ---
 

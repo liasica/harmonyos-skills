@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/vision-docume
 title: 文档扫描
 breadcrumb: 指南 > AI > Vision Kit（场景化视觉服务） > 文档扫描
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:01+08:00
+scraped_at: 2026-12-25T08:00:51+08:00
 doc_updated_at: 2026-09-07
-content_hash: sha256:123127b39b03e78cbf43ec3ac38faac7831b20684b3eec2ce97d6412533a2a4d
+content_hash: sha256:ab446190eefb17f84210aa6e33af20867ecf94db1441c8622cfd1d14133349b1
 ---
 
 ## 场景介绍
@@ -16,7 +16,7 @@ content_hash: sha256:123127b39b03e78cbf43ec3ac38faac7831b20684b3eec2ce97d6412533
 
 **图1** 文档扫描示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/_MCM69DVTEKsxrkg7Gzghg/zh-cn_image_0000002810525358.png?HW-CC-KV=V1&HW-CC-Date=20261218T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=169E94EA97E25BD4194696831EA4647E02120EC31051ABACFD1278352355D99D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/83grriKpRcCK1c0yJ44VrA/zh-cn_image_0000002812746514.png?HW-CC-KV=V1&HW-CC-Date=20261225T000051Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F25245BE1C4467C4D8802AD2699F77FACAB666F296263B5E2C8F9E77186C879)
 
 ## 约束与限制
 

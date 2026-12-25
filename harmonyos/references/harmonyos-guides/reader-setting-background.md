@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/reader-settin
 title: 自定义页面背景
 breadcrumb: 指南 > 应用服务 > Reader Kit（阅读服务） > 书籍内容排版 > 修改阅读设置 > 自定义页面背景
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:50+08:00
+scraped_at: 2026-12-25T08:00:41+08:00
 doc_updated_at: 2026-10-14
-content_hash: sha256:e85fac10cae60c1e6b4a3b70330c997585849393e058dd2bf538e6993934a97c
+content_hash: sha256:9509268359e125ef9323ba75daa15e9fd5f0d3480b42e58ed9f901cbe1c4a1a9
 ---
 
 当应用需要支持自定义背景时，开发者可通过[ReaderSetting](../harmonyos-references/reader-read-core.md#readersetting)的themeColor及themeBgImg属性，实现对阅读内容自定义背景色及背景图片的实时修改。
@@ -19,7 +19,7 @@ content_hash: sha256:e85fac10cae60c1e6b4a3b70330c997585849393e058dd2bf538e699393
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/p87k0jqeSSeqGduwydmDsQ/zh-cn_image_0000002838485069.png?HW-CC-KV=V1&HW-CC-Date=20261218T232849Z&HW-CC-Expire=31536000000&HW-CC-Sign=A68A628A6D7D0EC1994FA15C30103A0062A637ACDDCA39FFA33A0D9987AAD53E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/uxiX0Ha5SGK0Ii2qXVcRog/zh-cn_image_0000002840746133.png?HW-CC-KV=V1&HW-CC-Date=20261225T000041Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EEC6FE327813532DAC439F33DC2A9792AC2EF9BC27703906A748856F76B0DB9)
 
 ## 接口说明
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cpu-intensive
 title: CPU密集型任务开发指导 (TaskPool和Worker)
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS并发 > 应用多线程开发实践 > 耗时任务并发场景 > CPU密集型任务开发指导 (TaskPool和Worker)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:05+08:00
+scraped_at: 2026-12-25T07:59:14+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:5d09efb5c5a2cb2691d523d1dbd5d4f40dd94991532d721ca97e6177a6fb3860
+content_hash: sha256:fb93d164a2614a4657edc7e07feb5116535d06217838b6c1a62f6428f5c58c88
 ---
 
 CPU密集型任务是指需要占用系统资源进行大量计算的任务，这类任务需要长时间运行，会阻塞线程中其他事件的处理，因此不适合在UI主线程中执行。例如图像处理、视频编码、数据分析等。
@@ -87,7 +87,7 @@ struct Index {
 
 1. DevEco Studio提供了Worker创建的模板，创建一个Worker线程，例如命名为“MyWorker1”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/vRz2iHXyS3KeskUl-jAAxA/zh-cn_image_0000002810523016.png?HW-CC-KV=V1&HW-CC-Date=20261218T232705Z&HW-CC-Expire=31536000000&HW-CC-Sign=87305916EFA4383E7A48EA3D223A19BD912C50A4787FA549D9113B7CF7650A3B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/HBrhvOtRTBOAGFZZ6TtslQ/zh-cn_image_0000002812744174.png?HW-CC-KV=V1&HW-CC-Date=20261224T235914Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3ABE26C1217642DEC2BDEFADCD291F94CC94127A6AE41E5C8360B88F0A595DB)
 2. 在宿主线程中首先调用ThreadWorker的[constructor()](../harmonyos-references/js-apis-worker.md#constructor9)方法创建Worker对象；然后通过注册[onmessage()](../harmonyos-references/js-apis-worker.md#属性)回调接收Worker线程发送过来的消息；最后通过调用[postMessage()](../harmonyos-references/js-apis-worker.md#postmessage9)方法向Worker线程发送消息。
 
    例如，向Worker线程发送训练和预测的消息，并接收Worker线程发送回来的消息。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scen
 title: 请求体参数说明
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > REST API > 场景化消息推送 > 请求体参数说明
 category: harmonyos-references
-scraped_at: 2026-12-19T07:35:04+08:00
+scraped_at: 2026-12-25T08:05:50+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:ef46cefb4189c33bc50f6aaa54729c44d5c35503afb753550a60bc9b4fa90da5
+content_hash: sha256:6972e83982300978217e2cec42098b11e1e7ef780a244ac539fb14e7391b4923
 ---
 
 ## pushOptions
@@ -327,7 +327,7 @@ content_hash: sha256:ef46cefb4189c33bc50f6aaa54729c44d5c35503afb753550a60bc9b4fa
 
 ### Extend
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/5Pty1hCmT-q9Yhm0_jLHlQ/zh-cn_image_0000002838486987.png?HW-CC-KV=V1&HW-CC-Date=20261218T233503Z&HW-CC-Expire=31536000000&HW-CC-Sign=F732D90EE91D95556B0279C65E82D4CC0B2F27E5A40D79C7E432AE61F56A11E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/gj4GInBbQBWX1QQAmp_naA/zh-cn_image_0000002840748065.png?HW-CC-KV=V1&HW-CC-Date=20261225T000549Z&HW-CC-Expire=31536000000&HW-CC-Sign=84C8DC1292D8E251EB8AFE21230284F43D6290C29DB9046C827D472A0CD063D5)
 
 * 1 实况卡片辅助区类型，对应type字段：
   + 当辅助区类型为1时，辅助区显示普通文本，使用API字段text传入文本内容。
@@ -346,7 +346,7 @@ content_hash: sha256:ef46cefb4189c33bc50f6aaa54729c44d5c35503afb753550a60bc9b4fa
 
 ### Game
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/XM45UgSUQk-dU1w2Flxa8w/zh-cn_image_0000002810367060.png?HW-CC-KV=V1&HW-CC-Date=20261218T233503Z&HW-CC-Expire=31536000000&HW-CC-Sign=59E2D6519332B05A7C3AC6D1A1BA61E0E35A51A6B989B8BD492F4A29D2273CFF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/4MqjdD7bR0C6WbgZ4HFKJg/zh-cn_image_0000002840628079.png?HW-CC-KV=V1&HW-CC-Date=20261225T000549Z&HW-CC-Expire=31536000000&HW-CC-Sign=5367FBFB4FDB70186686615777D3AE85F6285D0D39EF337D3E319CCA6C968BB4)
 
 * 1 左侧队伍名称，对应host中的[name](push-scenariozed-api-request-param.md#team)字段。
 * 2 左侧队伍图标，对应host中的[icon](push-scenariozed-api-request-param.md#team)和[iconUrl](push-scenariozed-api-request-param.md#team)字段。
@@ -425,7 +425,7 @@ content_hash: sha256:ef46cefb4189c33bc50f6aaa54729c44d5c35503afb753550a60bc9b4fa
 
 ### SingleTextBlock
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/zaAxYyRmQEqPwmd6ndPJ4g/zh-cn_image_0000002838526961.png?HW-CC-KV=V1&HW-CC-Date=20261218T233503Z&HW-CC-Expire=31536000000&HW-CC-Sign=4646EC07329989E3C6D6521CD843E2E9D6C6695581B2D87B63D502129773F79A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/XXbV2qpbTdif61TGr_tP3w/zh-cn_image_0000002812588222.png?HW-CC-KV=V1&HW-CC-Date=20261225T000549Z&HW-CC-Expire=31536000000&HW-CC-Sign=240672917644116A5EDC50FABFB578EEA0376D88AF2C8DDDFA51907FE3969AD6)
 
 * 1 辅助标记文本，对应firstLine字段。
 * 2 强调文本内容，对应secondLine字段。
@@ -440,7 +440,7 @@ content_hash: sha256:ef46cefb4189c33bc50f6aaa54729c44d5c35503afb753550a60bc9b4fa
 
 ### FirstTextBlock
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/jE2dVgXtTqKMNDuK8e02Ow/zh-cn_image_0000002810527058.png?HW-CC-KV=V1&HW-CC-Date=20261218T233503Z&HW-CC-Expire=31536000000&HW-CC-Sign=F355A7C9EB99BA4E6B41E6776D4E2506DAD4DC02D72B3BA7AC96C3006061BD12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/0jsZBLrVSwCO_lsVoMkFVA/zh-cn_image_0000002812748226.png?HW-CC-KV=V1&HW-CC-Date=20261225T000549Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB6595CC70E379910C80D630B877503A7DD64D02BF1A0FEB40E4D5D249D5086C)
 
 * 1 左侧首行文本，对应firstLine字段。
 * 2 左侧次行文本内容，对应secondLine字段。
@@ -455,7 +455,7 @@ content_hash: sha256:ef46cefb4189c33bc50f6aaa54729c44d5c35503afb753550a60bc9b4fa
 
 ### LastTextBlock
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/4bTTwhZFTS6eAW8hOONSAA/zh-cn_image_0000002838486991.png?HW-CC-KV=V1&HW-CC-Date=20261218T233503Z&HW-CC-Expire=31536000000&HW-CC-Sign=46EB160A48A5C0562E7C3BD9632E6C34DDE55DE7DF6980C11B39BB78A0BC538D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/XXkPuF7JTPegKXrz61vOGQ/zh-cn_image_0000002840748069.png?HW-CC-KV=V1&HW-CC-Date=20261225T000549Z&HW-CC-Expire=31536000000&HW-CC-Sign=52AD56ED705794F669FEBA5DBA85E741AA6C40FFD0EF93B9B67A24343563F0C8)
 
 * 3 右侧首行文本，对应firstLine字段。
 * 4 右侧次行文本内容，对应secondLine字段。
@@ -475,7 +475,7 @@ content_hash: sha256:ef46cefb4189c33bc50f6aaa54729c44d5c35503afb753550a60bc9b4fa
 
 ### RichProgress
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/gym14ascTdO2kcwBLEyW3Q/zh-cn_image_0000002810367064.png?HW-CC-KV=V1&HW-CC-Date=20261218T233503Z&HW-CC-Expire=31536000000&HW-CC-Sign=18DB3D2FD7C3F6229846FE419CB18D3DD5887EE046E0E5146522993E7E68F2F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/A7QnuA1yQI-qqDA6laQyCA/zh-cn_image_0000002840628083.png?HW-CC-KV=V1&HW-CC-Date=20261225T000549Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E36DDF3767599CAE751A82C0461906FC8DFBB0E854FC8F03E719EA2922E0A73)
 
 * 1 进度百分比，对应progress字段。
 * 2 进度指示器左侧的进度点及节点图标的颜色，对应color字段。
@@ -503,7 +503,7 @@ content_hash: sha256:ef46cefb4189c33bc50f6aaa54729c44d5c35503afb753550a60bc9b4fa
 
 ### ExternalData
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Gng9xBDHTam2uGxJaW50PA/zh-cn_image_0000002838526963.png?HW-CC-KV=V1&HW-CC-Date=20261218T233503Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ACB607F0C02793F63F547B1B9F211E66C076EDE91CABC250281051D8CB59862)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/N9hojS3CT12unnAF7b7aFw/zh-cn_image_0000002812588224.png?HW-CC-KV=V1&HW-CC-Date=20261225T000549Z&HW-CC-Expire=31536000000&HW-CC-Sign=67DF3A32C5AAEC6605A3ABA2B9BAD254AC3BBA546D7A561CA8E58CE0CCF1EF61)
 
 * 1 自定义的外屏通知标题，对应title字段。
 * 2 自定义的外屏通知内容，对应body字段。

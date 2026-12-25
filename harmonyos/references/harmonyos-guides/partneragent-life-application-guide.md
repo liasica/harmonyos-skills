@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/partneragent-
 title: 伙伴设备与HarmonyOS设备互通的开发指南
 breadcrumb: 指南 > 系统 > 网络 > Connectivity Kit（短距通信服务） > 融合短距 > 伙伴设备与HarmonyOS设备互通的开发指南
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:48+08:00
+scraped_at: 2026-12-25T07:59:50+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:67e205323c8de4d11a4f36208608b786bc30b3fc6047115b14a25a0997d4fbb4
+content_hash: sha256:f38d263a7a60e5b0eaa70251f08c09667e25a28d45db4e448428a40dc787c9d2
 ---
 
 ## 简介
@@ -191,7 +191,7 @@ if (isBound == true) {
 
    EntryAbility中加载ets/pages/Index.ets绘制的页面，请求用户授予访问蓝牙权限。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/wvYC0MC9Sg2d-Tyi_rS0Dw/zh-cn_image_0000002810364282.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3302DDFA80C7DF82B1CB04DFBBCA6274B996989E78F749F3816296EBDE2239D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/bDkfTyrFSnuI0KF6svQrJw/zh-cn_image_0000002840625281.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235950Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE5D7E1C3C1254AC0D873FD672077CD25072AEBC3E296DD54258EE5988F67D6A)
 
    ```typescript
    import { AbilityConstant, ConfigurationConstant, UIAbility, Want } from '@kit.AbilityKit';
@@ -247,7 +247,7 @@ if (isBound == true) {
 
    调用注册设备等功能接口。Index.ets中输入要注册的设备蓝牙地址，注册输入的蓝牙设备，去注册输入的蓝牙设备、查询设备的绑定状态，获取本机绑定的设备列表等。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/b-HCYIGnTCiEpXxIoillog/zh-cn_image_0000002838524179.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0D4105815E2D4589B2025310E37CD42468F5B813A484F59E96601A8FC3224A8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/EFbv_wzoSqSqgnvwnbFxqg/zh-cn_image_0000002812585426.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235950Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC947F4A5CAE3422E0D69D0B486101D36DEE8C86B55FFF350623E54A0722CCC6)
 
    ```typescript
    import { BusinessError } from '@kit.BasicServicesKit';

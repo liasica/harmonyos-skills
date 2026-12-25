@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/displaysync-o
 title: 可变帧率简介
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 使用可变帧率能力定制不同内容的绘制帧率 > 可变帧率简介
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:22+08:00
+scraped_at: 2026-12-25T08:00:17+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:08f40ce6df83a5a036d9c1c242908d40f804fce214a2e81efcd4096a72d9102f
+content_hash: sha256:fd981924b4612f48f5b9713e91c66fad730e1ee241c605ac341c0a53fb693a6b
 ---
 
 随着设备屏幕的不断演进，当前主流设备采用LTPO屏幕，此类屏幕支持在多个档位之间切换屏幕帧率。
@@ -33,7 +33,7 @@ HarmonyOS支持可变帧率能力，开发者通过使用可变帧率接口，�
 
 开发者通过设置有效的期望绘制帧率后，系统会收集设置的请求帧率，进行决策和分发，在渲染管线上进行分频，尽量能够满足开发者的期望帧率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/tLMw9ulUTZ-NSA_sKCRGEg/zh-cn_image_0000002838524473.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232821Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FF2FF755E7A7961C69C04CBB9779E42EFC877E08697CF9F732DD0C620848A2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/x_Wx0uhXR562FdTgoXYvMg/zh-cn_image_0000002812585720.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000017Z&HW-CC-Expire=31536000000&HW-CC-Sign=72B526F1487B607EC66CD87DFB7A6A1F8A63403A3AA49BA08EA82DAC54C3A619)
 
 如上图所示，应用层的多种UI（动画组件、UI绘制、XComponent自绘制及非UI线程绘制）可以通过相对应的可变帧率接口（expectedFrameRateRange、displaySync、OH\_NativeXComponent\_SetExpectedFrameRateRange及DisplaySoloist）接入到控帧系统。控帧系统收集UI设置的期望绘制帧率，参与到框架层的整机刷新率决策；服务端根据决策出的刷新率结果进行绘制帧率分发，逐级传递到应用层的各类UI。同时，硬件层也会根据整机刷新率的决策结果，完成硬件器件的刷新率切换。
 

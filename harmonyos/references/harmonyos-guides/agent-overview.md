@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agent-overvie
 title: 端侧A2A框架概述
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 方舟智能开发框架开发指导 > 端侧A2A框架开发指导 > 端侧A2A框架概述
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:00+08:00
+scraped_at: 2026-12-25T07:59:09+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:e28d2d0ce5faab9efaa4b1819675e865da7577613111fdcf57b1655bc4900d3f
+content_hash: sha256:85d7bfed995caf4f7e987df9c2b7aa3a232ef35f7a038887c1ee25c07f5e3040
 ---
 
 ## 场景介绍
@@ -40,4 +40,4 @@ content_hash: sha256:e28d2d0ce5faab9efaa4b1819675e865da7577613111fdcf57b1655bc49
 
 **图1** 智能体架构示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/PHRLcP7rS8m7AMvKb5DxuQ/zh-cn_image_0000002838482923.png?HW-CC-KV=V1&HW-CC-Date=20261218T232700Z&HW-CC-Expire=31536000000&HW-CC-Sign=86CEFE294BF1A0D7F823D1BA1742A0E28701C05D4FC5D534D354B4DCE1B20506)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/ZmNYGDDZS_ilaAsnyJNMzA/zh-cn_image_0000002840743989.png?HW-CC-KV=V1&HW-CC-Date=20261224T235909Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDCC9C842167B7BDF529CF206ECF0124BEB64B5605A808DC5B002144A043B8C3)

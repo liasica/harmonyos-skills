@@ -3,43 +3,43 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/stationary-gl
 title: Multimodal Awareness Kit术语
 breadcrumb: 指南 > 系统 > 硬件 > Multimodal Awareness Kit（多模态融合感知服务） > Multimodal Awareness Kit术语
 category: harmonyos-guides
-scraped_at: 2026-10-15T07:04:49+08:00
-doc_updated_at: 2026-10-14
-content_hash: sha256:d30fba1869d3f6a38b79f68114758c11a59b7520663b376d11c13959c6611263
+scraped_at: 2026-12-25T07:59:57+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:ff9a5cd717e87a075a44b78a955e7658cd8f545ed87eedb33b72b1ae007d1e3a
 ---
 
 ## H
 
-### holdingHand；握持手
+### Holding Hand；握持手
 
 当前握持设备的手。开发者可通过动作感知模块订阅握持手状态变化事件，以获取该信息。该功能用于识别用户持握设备的方式（如左手或右手），识别结果受握持姿势、接触面积、是否佩戴手套等因素影响。
 
 ## M
 
-### metadataBinding；元数据绑定
+### Metadata Binding；元数据绑定
 
 元数据绑定功能用于将用户当前浏览的内容（如页面截图）与第三方应用提供的鸿蒙App Linking链接进行绑定并保存。当用户再次浏览同一内容时，系统会解析已绑定的元数据，并向用户发出提示，引导其跳转至对应的第三方应用查看详情。
 
-### multimodalAwareness.motion；多模态动作感知
-
-系统为应用提供的多模态动作感知模块，通过传感器识别用户操作设备的方式，提供操作手、握持手等动作感知能力，用于感知设备状态、识别用户行为，优化交互体验。应用使用该模块需申请相应权限。
-
-### multimodalAwareness；多模态感知
+### Multimodal Awareness；多模态感知
 
 系统为应用提供的基础服务能力之一。该能力综合利用设备上的多种传感器数据（如加速度计、陀螺仪等），对多源感知数据进行融合计算，识别用户的运动状态（如静止、行走、跑步、乘车等）和设备姿态（如平放、竖持等）信息，并将感知结果上报给应用。
 
+### Multimodal Awareness Motion；多模态动作感知
+
+系统为应用提供的多模态动作感知模块，通过传感器识别用户操作设备的方式，提供操作手、握持手等动作感知能力，用于感知设备状态、识别用户行为，优化交互体验。应用使用该模块需申请相应权限。
+
 ## O
 
-### operatingHand；操作手
+### Operating Hand；操作手
 
 当前操作设备屏幕的手。开发者可通过动作感知模块订阅操作手状态变化事件，以获取该信息。该功能用于识别用户使用左手还是右手操作屏幕。
 
 ## S
 
-### stationary；静止
+### Stationary；静止
 
 系统为应用提供的设备静止状态感知模块。该模块支持订阅绝对静止、相对静止等设备静止状态的进入与退出事件，并在状态发生变化时将结果上报给应用。
 
-### steadyStanding；支架态
+### Steady Standing；支架态
 
 设备静止且屏幕与水平面夹角处于45度至135度时的设备状态。对于折叠屏手机，该状态需设备处于折叠或完全展开状态。该状态常用于横屏摆放观看等场景，开发者可通过订阅设备静止姿态感知事件获取。

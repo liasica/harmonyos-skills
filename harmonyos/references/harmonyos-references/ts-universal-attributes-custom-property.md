@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 自定义属性设置
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 动态属性与自定义 > 自定义属性设置
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:39+08:00
+scraped_at: 2026-12-25T08:02:12+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:7be6d62146f76e2445fc7c3d0fb9a2ac75572288e04b88d42ae20a136601be2f
+content_hash: sha256:495f2b00a11a22452109239fc6992a7a105cd6a713883f1a32f13f68b6b6a3d6
 ---
 
 当开发者希望在组件上设置自定义的属性时，可以使用自定义属性设置功能。这些自定义属性可以在组件对应的FrameNode上获取，从而便于根据自定义属性管理组件。
@@ -183,4 +183,4 @@ struct CustomLayout {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/094cye8EQW-Wjacqm_BjBQ/zh-cn_image_0000002810365664.png?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF241257CB2091E4D632C1C56369BB166EAD22CD4E07E9F35BCE9C69FEA60DBD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/gIY2ZuyxR3WGGLOihxZ6Hg/zh-cn_image_0000002840626669.png?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=C23561C7CF13E600CE6184855D983E46F83377838833CDFFEAE00FD2D5A62712)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appgallery-at
 title: 管理归因策略
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > 应用归因服务 > 开发准备 > 管理归因策略
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:30+08:00
+scraped_at: 2026-12-25T08:00:25+08:00
 doc_updated_at: 2026-09-01
-content_hash: sha256:1b2729accb500bd8039db2c5d64c5414ce6ac656467dd7452089ce935ed0e455
+content_hash: sha256:4d8d3dbcebc64ba0c0d957d461aebd347097997a1384b93da71792db4cc3f788
 ---
 
 通过归因策略管理，支持开发者在应用归因云端管理台维护可归因的分发平台及归因优先级、归因窗口期、归因节点设置，从而提升归因能力拓展性，适配开发者多样化归因诉求。
@@ -16,7 +16,7 @@ content_hash: sha256:1b2729accb500bd8039db2c5d64c5414ce6ac656467dd7452089ce935ed
 
 点击左侧归因策略管理菜单栏，进入归因策略管理页面，开发者基于推广应用、转化事件等维度进行归因策略的维护，所有的归因策略都是基于开发者下具体某个推广应用配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/f2teNwuOTMya2csTj4k1rQ/zh-cn_image_0000002810524756.png?HW-CC-KV=V1&HW-CC-Date=20261218T232830Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB19430E7AFD917E884975F57DE7A814721AFCC328E2724B22801423499DCFE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/TgVegsrQQb6XGAB5cf4Pgg/zh-cn_image_0000002812745908.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD5D96285CE41697FC6CFFC2C28C4309DBF3009CF697C71F67E9EC4BC4ABA00E)
 
 **说明** 
 
@@ -26,7 +26,7 @@ content_hash: sha256:1b2729accb500bd8039db2c5d64c5414ce6ac656467dd7452089ce935ed
 
 在归因策略管理页面点击“新增”按钮，进入“新增归因策略”页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/IShbDDRIQJ-RF2b6O_fVng/zh-cn_image_0000002838484689.png?HW-CC-KV=V1&HW-CC-Date=20261218T232830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF9C51C53D949DF30C0B99BF7B524CCD090576218189C6C7758FBC0AAB4351E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/eRq2Y_mzQ6a5s5ZMpni6_Q/zh-cn_image_0000002840745753.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAC56C4BD7E6D66E700A62F1B4252D4BA011811E01DDE3D5DECE7BF3238955CB)
 
 参数填写说明如下：
 
@@ -52,7 +52,7 @@ content_hash: sha256:1b2729accb500bd8039db2c5d64c5414ce6ac656467dd7452089ce935ed
 
 在归因策略管理页面点击右侧“编辑”按钮，弹出窗口期维护页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/9OtqOKQGTqGAJZYkX3rDng/zh-cn_image_0000002810364762.png?HW-CC-KV=V1&HW-CC-Date=20261218T232830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D20287E5A06E0C5ECBCB2720EE6B3A1C2CA5211CDEB656B2FF784E7B61FEB7D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/O-nNj7m7Q5ibaIIZxogYkQ/zh-cn_image_0000002840625763.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=243175DA44B4B24EC57947D26E8986AAF5679A4BFFA1F075DF5A46564C7A168B)
 
 维护完成后，点击“确认”即可生成有效记录，若点击“取消”，则不创建相应记录。
 
@@ -60,7 +60,7 @@ content_hash: sha256:1b2729accb500bd8039db2c5d64c5414ce6ac656467dd7452089ce935ed
 
 在归因策略管理页面点击右侧“查看”按钮，弹出归因策略查看页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/2MtI6T1QQuC7xSHCAf76Yg/zh-cn_image_0000002838524659.png?HW-CC-KV=V1&HW-CC-Date=20261218T232830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BE65B1FE37D907D33F8FD6B485B2CEB7DE6E2BB65189A4CDC6A7496B1A66A22)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/X7eMyDFTQXeHa-ICQ4Sn5Q/zh-cn_image_0000002812585906.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=E54608151F4C46B2B7D71A506EB61297B7653756D2E910943C08184B821CFE9B)
 
 可点击“编辑”按钮进入编辑页面，或点击“取消”关闭当前页面返回列表页面。
 
@@ -68,7 +68,7 @@ content_hash: sha256:1b2729accb500bd8039db2c5d64c5414ce6ac656467dd7452089ce935ed
 
 在归因策略管理页面点击右侧“删除”按钮：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/FFSwMKnCS9iwD3lPGBMGfg/zh-cn_image_0000002810524758.png?HW-CC-KV=V1&HW-CC-Date=20261218T232830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C4B6DFFAD6CB4FFDB4AB5180FF1AC4BDDBD86AA6CEBD5248CFB6C2EBB96E59B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/AajnC-wnQRifYiQP6xlGGg/zh-cn_image_0000002812745910.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B331D3AE99D7C306ABC8127FF717E2CE6F19CF32612D234C5017C2DAE81D64F)
 
 点击确认该记录状态变为“删除”，删除状态的记录仅可查看。
 

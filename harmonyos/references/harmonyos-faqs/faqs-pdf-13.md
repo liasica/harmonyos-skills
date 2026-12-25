@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-pdf-13
 title: 如何合并多个PDF以及给PDF添加页码
 breadcrumb: FAQ > 应用服务开发 > PDF文档解析服务（PDF Kit） > 如何合并多个PDF以及给PDF添加页码
 category: harmonyos-faqs
-scraped_at: 2026-09-02T15:04:24+08:00
-doc_updated_at: 2026-07-30
+scraped_at: 2026-12-25T08:08:05+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:7477fbc32c69747e1094c259511a03340b3f4c8bed8beb40beeeb355153d353c
 ---
 

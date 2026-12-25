@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-m
 title: "@ohos.mediaquery (媒体查询)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.mediaquery (媒体查询)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:28+08:00
+scraped_at: 2026-12-25T08:02:03+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:c6e8fb47631113fabe3aa274ffe725c97f9eeb001827b0bde0a753c68598eae1
+content_hash: sha256:b89b7aac86fb920831b561fc678eda3205821226c45e573f74ff9d097f177870
 ---
 
 提供根据不同媒体类型定义不同的样式。
@@ -197,4 +197,4 @@ struct MediaQueryExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/yf4A-N6FTQaSem7fn_GaKg/zh-cn_image_0000002838525389.png?HW-CC-KV=V1&HW-CC-Date=20261218T233027Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B674F03B685339F74CEA131A2D98DD24BAA3DE097AB04F08E92A5DFB60A0523)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/m75XT8nQTSK9blxbY3mEFw/zh-cn_image_0000002812586638.png?HW-CC-KV=V1&HW-CC-Date=20261225T000202Z&HW-CC-Expire=31536000000&HW-CC-Sign=55C94ABFA2F36A564B1E7163E207D75997FD880EBDEFCF043F770C3360E8EB67)

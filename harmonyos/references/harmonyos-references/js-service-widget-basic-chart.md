@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-servic
 title: chart
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > JS服务卡片UI组件 > 基础组件 > chart
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:15+08:00
+scraped_at: 2026-12-25T08:02:41+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:1bc503531db0bfb69d214bfeea7b26a46f7f838b66670792931291da4c3b9ea0
+content_hash: sha256:16378da29034b867c58f9b37494622dbc145b02fb8d96b74a6ede1834fe4fe9b
 ---
 
 图表组件，用于呈现线形图、柱状图、量规图、进度类圆形图表、加载类圆形图表、占比类圆形图表界面。
@@ -253,7 +253,7 @@ content_hash: sha256:1bc503531db0bfb69d214bfeea7b26a46f7f838b66670792931291da4c3
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/VI1-Q6scSJitMO2LkyF2dQ/zh-cn_image_0000002810526566.png?HW-CC-KV=V1&HW-CC-Date=20261218T233114Z&HW-CC-Expire=31536000000&HW-CC-Sign=446AB1E7C13903C6C03DA72F5EF3971DB817734B41B32D3BACE74AC44FD0DFA3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/4FbIxR_xSNm9Lh9BbYBEZg/zh-cn_image_0000002812747734.png?HW-CC-KV=V1&HW-CC-Date=20261225T000240Z&HW-CC-Expire=31536000000&HW-CC-Sign=02A7053D7141F13CA1004E923EC434D626F6402766212B902856D00D20DD25A2)
 2. 柱状图
 
    ```html
@@ -320,7 +320,7 @@ content_hash: sha256:1bc503531db0bfb69d214bfeea7b26a46f7f838b66670792931291da4c3
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/1emlWcetTjqaux9kYAwARw/zh-cn_image_0000002838486499.png?HW-CC-KV=V1&HW-CC-Date=20261218T233114Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFF512FD60046909179292B454B66CFB369F63E5D5ED381B3BD3FA6115EBC9CF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/cAIW1enFQhaXtZimlpZGCQ/zh-cn_image_0000002840747577.png?HW-CC-KV=V1&HW-CC-Date=20261225T000240Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCA50C46BD14BE278F55DC38FE73C0B4410862C0966E48170693F83CA1216D7C)
 3. 量规图
 
    ```html
@@ -349,4 +349,4 @@ content_hash: sha256:1bc503531db0bfb69d214bfeea7b26a46f7f838b66670792931291da4c3
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/00_Az14aShWVw6wVj6IG9w/zh-cn_image_0000002810366572.png?HW-CC-KV=V1&HW-CC-Date=20261218T233114Z&HW-CC-Expire=31536000000&HW-CC-Sign=29DC5D0791A19BE7E62C5DD1E2F93B57597D724EC877272733D3D76E13A6BE58)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/DJaYqYSyQMKezv-gEXVLGg/zh-cn_image_0000002840627589.png?HW-CC-KV=V1&HW-CC-Date=20261225T000240Z&HW-CC-Expire=31536000000&HW-CC-Sign=271994C7D37E10258DE29D53FB25752B74D2D13321C2A2902487F4E827817A13)

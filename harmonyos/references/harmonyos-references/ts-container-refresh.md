@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: Refresh
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > Refresh
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:45+08:00
+scraped_at: 2026-12-25T08:02:16+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:de9cb74f59a223b82f3c2cf1289fa5797e7b99446b2b7aaab11d501e87396494
+content_hash: sha256:b2df0e50f9b2f7a63297a7c9c97794c7ab436a49d6ac0d2f4457e0a17a646962
 ---
 
 Refresh是提供下拉刷新交互的容器组件，适用于列表数据刷新、页面内容更新等需要用户触发数据更新的场景。它支持自定义刷新区域显示内容和文本、设置下拉偏移量和跟手系数、控制最大下拉距离等，可灵活适配不同应用的下拉刷新需求，提供一致且流畅的刷新体验。
@@ -341,7 +341,7 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/IBHRkzRBS2WJijwinTVf2A/zh-cn_image_0000002810365750.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE7CBDF6DEDC885435FB3E2E9082E71F41DDCB82C7AA975C9E967107C43C45A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/KqlcEGr_TNanCaEz3x5tbw/zh-cn_image_0000002840626757.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000215Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FC9491DD9E50AB8AB87464433A5B4FC527D65FF5D48AA96FC43F9EA4DBF65DC)
 
 ### 示例2（设置刷新区域显示文本）
 
@@ -401,7 +401,7 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/4T4FypIfTretRqzDHmixUQ/zh-cn_image_0000002838525649.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D35104BDD05E2E67612E33041B63457314E7664046AAA65CECA2707270E0D36)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/g2u-6eh6RxWH9QUpYTxRmQ/zh-cn_image_0000002812586902.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000215Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDECFCC2DB4E61E045B81DCB9D1816F0D90C0226203402BBB39D935E8D1EEB10)
 
 ### 示例3（自定义刷新区域显示内容-builder）
 
@@ -473,7 +473,7 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/6VLlx6TaQ8yNXT0ZY7rnwA/zh-cn_image_0000002810525746.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A85355A5F7FDF1246E25048EAC8D70FA408D375020C3182404D59512BF5D4D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/LDdlJymzS0CP3sTqV2Ul5w/zh-cn_image_0000002812746906.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000215Z&HW-CC-Expire=31536000000&HW-CC-Sign=090D397A72FDD8BE72F25546A780839292174F862E8B8B7B1FD5494E847AEA31)
 
 ### 示例4（自定义刷新区域显示内容-refreshingContent）
 
@@ -567,7 +567,7 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/C6ZtYoOQSZeWolXHHbjZAQ/zh-cn_image_0000002838485679.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DCC166132A1F15953839CD8F73421ECCA0030D69D82F651AA8161678E98CCD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/zfcC-tE1QKq8hYI_4fQ0gw/zh-cn_image_0000002840746751.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000215Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9DD9E70378656D9031369E51721E40634A629F6F3790233BFA00FB6FD2E6E9A)
 
 ### 示例5（实现最大下拉距离）
 
@@ -653,7 +653,7 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/6pnlsgFNQFmnuZcBBiQcHQ/zh-cn_image_0000002810365752.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=532856C5E71594AC3B179430109A4228D4D18243221459DDA7244A15BDBE0CB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/E59vikWeRzaBE-OCHKdxhw/zh-cn_image_0000002840626759.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000215Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C2828A1970F19C46F9F13F437DB5013A3224E92AFEFACAE58F8547C637ED92B)
 
 ### 示例6（实现下拉刷新上拉加载更多）
 
@@ -753,7 +753,7 @@ struct ListRefreshLoad {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/gyVBRDXxRWmI00kiLlXkWQ/zh-cn_image_0000002838525651.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6433D0DB038266A9974DF8C5492BC421EB1B6AEA149F47C343D5CC05B7E94F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/onv68w4rR0yqjob5Udig-g/zh-cn_image_0000002812586904.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000215Z&HW-CC-Expire=31536000000&HW-CC-Sign=496A49DF18030AB91353224A17B29868884A6D3FE11A7447BAB3E9B06D4FE6A4)
 
 ### 示例7（设置最大下拉距离）
 
@@ -813,7 +813,7 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/dsOMZZ89RWi5t4Ge2LHeBw/zh-cn_image_0000002810525748.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6F79D3E06ED342101AC158104AF7405BCA5E1B9D29C5ADE3DA34598D99518D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/udH1bBh2SMCcP8YS7QX_qQ/zh-cn_image_0000002812746910.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000215Z&HW-CC-Expire=31536000000&HW-CC-Sign=0742D819DD4F99FB1088E4C3CFC5123FD4736F88A68A870C16B9D0EEAB9D5DDB)
 
 ### 示例8（禁止下拉刷新）
 
@@ -882,7 +882,7 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/GlAnE0dpRtWzVqo13fWyiw/zh-cn_image_0000002838485681.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=E89E662BFCDAEA8E7835A0241492DB83EF957C4AB36C232780FC1E27EA1A556F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/JMKp_NMmTxirtUen3Xr2ig/zh-cn_image_0000002840746753.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000215Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6105F241289B7C67C52839DAB8C3DEE52B4CED0A50BA54B97C727EE9AB6DAEC)
 
 ### 示例9（不满一屏场景实现下拉刷新）
 
@@ -946,7 +946,7 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/SXLwN3dpQpW8PllkLG69eA/zh-cn_image_0000002810365754.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=49088F531D4F93B2D5005C7CE8534B2AAA66A60EE3817DF5D1B4BDBCD60A22E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/EieiFrcmTpKGCFKFpnAc8A/zh-cn_image_0000002840626761.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000215Z&HW-CC-Expire=31536000000&HW-CC-Sign=C42EA2540C688DA25A82105AE466BDB421DB19C8041D7E4C32A404B16F84A9E4)
 
 ### 示例10（上滑不取消刷新）
 
@@ -1049,4 +1049,4 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/_pMg3wGnROiH7ihsrWu1zg/zh-cn_image_0000002838525653.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9DDB2E2C1D35FD9EA4F63E220772540DEC43EA2FFB7AC5BC2A3217B89B557A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/rI8Uc1_eRb6cUeYcUA31HA/zh-cn_image_0000002812586906.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000215Z&HW-CC-Expire=31536000000&HW-CC-Sign=574965E540FAA80F19B24AC035B970BCE6C1F7C7C52786C909861BD1E27F441A)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-app
 title: "AppStorageV2: 应用全局UI状态存储"
 breadcrumb: "指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V2） > 管理应用拥有的状态 > AppStorageV2: 应用全局UI状态存储"
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:10+08:00
+scraped_at: 2026-12-25T07:59:18+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:76f7cbd99c131a7a88b5a6a39c140bb05851a696eae1aae4e7f3fae280496298
+content_hash: sha256:ddd1ad069a37f6dad80bb32039c0d0ac93b41f07b0bbe4f0ee30273a8023af23
 ---
 
 为了增强状态管理框架对应用全局UI状态变量的共享能力，开发者可以使用AppStorageV2存储应用全局UI的状态变量数据。
@@ -168,7 +168,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/85d_BcMQTuSUf-JbVvKIkA/zh-cn_image_0000002838483147.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=879C2FDF45E56DF582DAF582179B96D6C9E819CDDA442F5618AFCEFB4368EA8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/zwcP2pc-Sx6aoH5zsv0XWw/zh-cn_image_0000002840744215.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B8E86BBAE07AC79636FF5281B29502079C0493E959CA8768E97B9A1CCA1DA64)
 
 ### 在两个页面之间存储数据
 
@@ -321,4 +321,4 @@ struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/rHrtDUlZTmSWRl9h0W5B-Q/zh-cn_image_0000002810363220.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=09FFEFD9B1ADAA19B2039B8FDFEB8CEBE6D56D1A71545CF0831A28AAF20EFDD3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/EAO9XIBJQZCPelNHHU-lHw/zh-cn_image_0000002840624221.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=2015259A4B5F0618AC2E825B9087C1FF7DFCB346296D0A84279BFF8828E8B723)

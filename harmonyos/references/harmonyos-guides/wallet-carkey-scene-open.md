@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-carkey
 title: 开通车钥匙
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 数字车钥匙 > 开发场景 > 开通车钥匙
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:53+08:00
+scraped_at: 2026-12-25T08:00:44+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:e26005fd6c4542e575ca54930210f6c7708038fc9f6ae93c1f313345ecde42e4
+content_hash: sha256:1e97764fadcd29a4fe3c84ae20b05473af9582b4d1e6210d75d3cedef1f4159b
 ---
 
 用户可将车钥匙添加至钱包，实现刷卡开车门、无感解闭锁、远程车控等便捷能力。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/tCPZ7Qn9TlKtGkn8km9IoA/zh-cn_image_0000002810365202.png?HW-CC-KV=V1&HW-CC-Date=20261218T232853Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6CE67AB628A58F5993F73EFF2291CE06784B781221D7BCB79762F0E5B2DB0AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/nvIVa-icTPae9PNnvElMIA/zh-cn_image_0000002840626203.png?HW-CC-KV=V1&HW-CC-Date=20261225T000044Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C5ED79A79DB2C3581444409D02860F946E5622B5CE938026A6B1A477712820B)
 
 ## 开发流程
 

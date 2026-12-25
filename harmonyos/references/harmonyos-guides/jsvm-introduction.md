@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/jsvm-introduc
 title: JSVM-API简介
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API简介
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:04+08:00
+scraped_at: 2026-12-25T08:00:53+08:00
 doc_updated_at: 2026-08-03
-content_hash: sha256:3068166b158832424e4a3ea3ccbef91725e081ba0da5bcd3f1aef4ad64e80c54
+content_hash: sha256:2d1bd5bb092d4e7f491486bf7fff6b2d89e981b9a9384848cf9934a78f1b1914
 ---
 
 ## 场景介绍
@@ -28,7 +28,7 @@ JSVM-API仅支持JS与C/C++的交互，如果需要实现ArkTS与C/C++的交互�
 
 **图1** JSVM-API的组成架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/I7Wxs3rBRTuQX_xVRyX_FQ/zh-cn_image_0000002838525287.png?HW-CC-KV=V1&HW-CC-Date=20261218T232904Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFB65FEB3DBB4074EA9DFB4D5B71D7A15F5BE03DC1A1880641C36DEAF769B092)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/nfAr3qPrTDOjad2KseV4FQ/zh-cn_image_0000002812586534.png?HW-CC-KV=V1&HW-CC-Date=20261225T000053Z&HW-CC-Expire=31536000000&HW-CC-Sign=C85102B7DFA1BDB636E8301BE3EDDE9BE7184CD51FA583798326F225CF4B3448)
 
 * Native Module：开发者使用JSVM-API开发的模块，用于在Native侧使用。
 * VM Life Cycle Manager：管理JSVM\_VM的生命周期。
@@ -49,7 +49,7 @@ JSVM-API仅支持JS与C/C++的交互，如果需要实现ArkTS与C/C++的交互�
 
 **图2** JSVM-API的关键交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/2EfFs8k-SpO1rxMJpD4BqA/zh-cn_image_0000002810525384.png?HW-CC-KV=V1&HW-CC-Date=20261218T232904Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA43A9C4A7E317C4E1C295ECCF51FB19DE4CD6EAC0440820B25770E6091DC515)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/heXyRmH1RMeJSDqkfWGIag/zh-cn_image_0000002812746540.png?HW-CC-KV=V1&HW-CC-Date=20261225T000053Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D32CDCE15FBF17371B7356F3FF51C714BB6AF1A86C0831E72D8459297020510)
 
 JSVM-API与Native模块之间的交互流程主要分为以下两步：
 

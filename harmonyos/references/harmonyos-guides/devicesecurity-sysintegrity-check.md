@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 系统完整性检测
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 安全检测 > 系统完整性检测
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:41+08:00
+scraped_at: 2026-12-25T07:59:43+08:00
 doc_updated_at: 2026-10-30
-content_hash: sha256:17ab94c2226796518fae46e8e0be2d7c53901338dfe8d3a625d6854368bbca86
+content_hash: sha256:62fe6a82d8ce75a7e0b7e2e668ca54beeecdf742a7ccc76abc0c1a4b6a9e7080
 ---
 
 ## 场景介绍
@@ -21,7 +21,7 @@ content_hash: sha256:17ab94c2226796518fae46e8e0be2d7c53901338dfe8d3a625d6854368b
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/MkIgRiHgTIawn6Jg-nLddA/zh-cn_image_0000002810364234.png?HW-CC-KV=V1&HW-CC-Date=20261218T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=45512E8A90BA8D962550CFC61FE8FDA2E6A4B75759F5E35A8BFD8540AB417733)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/MgxkrgPVQfydPeAJiEg3_w/zh-cn_image_0000002840625233.png?HW-CC-KV=V1&HW-CC-Date=20261224T235943Z&HW-CC-Expire=31536000000&HW-CC-Sign=315CBAFC57F90B892886CE41D73F8E6A027CF12FEF9D32AD7801E065F3701011)
 
 **流程说明：**
 

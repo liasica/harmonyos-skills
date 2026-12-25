@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-cann-kit-1
 title: CANN Kit离线模型转换工具使用报错
 breadcrumb: FAQ > AI功能开发 > 计算平台 > CANN异构计算框架（CANN Kit） > CANN Kit离线模型转换工具使用报错
 category: harmonyos-faqs
-scraped_at: 2026-09-02T15:04:39+08:00
-doc_updated_at: 2026-07-30
+scraped_at: 2026-12-25T08:08:35+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:53733eae691da8513d90b24eb5573dcf9b9a7e93e02c52464d4e61ccd03753cb
 ---
 

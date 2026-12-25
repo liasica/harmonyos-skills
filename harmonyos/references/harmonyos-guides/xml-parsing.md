@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/xml-parsing
 title: XML解析
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS基础类库 > XML生成、解析与转换 > XML解析
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:02+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:60e8772770d6d188c87c1943f502b172ffe9f1832c77e3e6892d119768acaa13
+scraped_at: 2026-12-25T07:59:13+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:90039261a5398cfe42c93e7d66e5bef010c8915a5a94e065f0d9e481d787e7bc
 ---
 
 对于以XML作为载体传递的数据，实际使用中需要对相关的元素进行解析，一般包括[解析XML标签和标签值](xml-parsing.md#解析xml标签和标签值)、[解析XML属性和属性值](xml-parsing.md#解析xml属性和属性值)、[解析XML事件类型和元素信息](xml-parsing.md#解析xml事件类型和元素信息)三类操作。如在Web服务中，XML是SOAP（Simple Object Access Protocol）协议的基础，SOAP消息通常以XML格式封装，包含请求和响应参数，通过解析这些XML消息，Web服务可以处理来自客户端的请求并生成相应的响应。
@@ -131,10 +131,10 @@ XML模块提供XmlPullParser类用于解析XML文本，输入为包含XML数据�
    console.info(str); // 打印所有属性及其值
    ```
 
-   输出结果如下所示：
+   输出结果如下所示（note节点的属性及属性值）：
 
    ```txt
-   importance high logged true // note节点的属性及属性值
+   importance high logged true
    ```
 
 ## 解析XML事件类型和元素信息

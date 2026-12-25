@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawin
 title: Shape
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 图形绘制 > Shape
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:58+08:00
+scraped_at: 2026-12-25T08:02:26+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:cc7a964c110d49f18b828c34f963ecdd8a53a915135fe75294c49f1cae14dfbe
+content_hash: sha256:1fa320c1896d2bc22bd4f5f036c7e99be5968835a21ab6430cc525fa763a08b2
 ---
 
 绘制组件的父组件，描述所有绘制组件均支持的通用属性。
@@ -305,7 +305,7 @@ struct ShapeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/WkSnYQsWTieqwIW6yWDJtg/zh-cn_image_0000002838486051.png?HW-CC-KV=V1&HW-CC-Date=20261218T233057Z&HW-CC-Expire=31536000000&HW-CC-Sign=456AD92321C6CE906AF13F6CFFD8889AAC449E45256CAAC60E46FE1E40A5B935)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/u25t9XsnRX-CJlH-kaJWmQ/zh-cn_image_0000002840747129.png?HW-CC-KV=V1&HW-CC-Date=20261225T000226Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A93657E1E1EA804EC53B3CF086A5A3C8EEFF5BBEA896823BD22972FF1487F15)
 
 ### 示例2（使用不同参数类型绘制图形）
 
@@ -348,7 +348,7 @@ struct ShapeTypeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/4RRL8zeKSW6yiGtIMb6f0g/zh-cn_image_0000002810366124.png?HW-CC-KV=V1&HW-CC-Date=20261218T233057Z&HW-CC-Expire=31536000000&HW-CC-Sign=49E54670CC31A22BE35313A4F79C91F54504F8114E9C431054DE9185982097FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/WT4vefIHQC29OiTM5YruDQ/zh-cn_image_0000002840627139.png?HW-CC-KV=V1&HW-CC-Date=20261225T000226Z&HW-CC-Expire=31536000000&HW-CC-Sign=0686451EEDE09A701303BA9BBDABBF6BD28EA2ED3A487D7FADC4D44C5DFCB4F9)
 
 ### 示例3（使用attributeModifier动态设置Shape组件的属性）
 
@@ -392,7 +392,7 @@ struct ShapeModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/JdOk-837QMCTwGsXKgECXA/zh-cn_image_0000002838526023.png?HW-CC-KV=V1&HW-CC-Date=20261218T233057Z&HW-CC-Expire=31536000000&HW-CC-Sign=579148847870CD3566EB75BEA4F772F76828207AFAB8C53C2B7D7F35A4B9E1A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/cZMa4j-GRfSQ28wdI3sBIA/zh-cn_image_0000002812587284.png?HW-CC-KV=V1&HW-CC-Date=20261225T000226Z&HW-CC-Expire=31536000000&HW-CC-Sign=E53E3105972216B1799A541FC85CBE69B43EA0E8836920D9E5738A534C34AA48)
 
 ### 示例4（使用mesh实现图像局部扭曲）
 
@@ -436,4 +436,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/9ZVShTo-Rpek_j_dsDwADA/zh-cn_image_0000002810526120.png?HW-CC-KV=V1&HW-CC-Date=20261218T233057Z&HW-CC-Expire=31536000000&HW-CC-Sign=4845F5E15EA7FF43CD15E5838CCA947B7798384AAA90E8FCD6DBBAD08EEA10A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/hIkAgmuuTB-PxqFNwqcL4A/zh-cn_image_0000002812747288.png?HW-CC-KV=V1&HW-CC-Date=20261225T000226Z&HW-CC-Expire=31536000000&HW-CC-Sign=23D6BCF5BA31D5129BA0E71710CC3C2C12A8F4B28AC91A4A98B78AB851A3F03D)

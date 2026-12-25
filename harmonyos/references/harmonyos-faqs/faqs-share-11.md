@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-share-11
 title: 跨端分享文件接收策略
 breadcrumb: FAQ > 应用服务开发 > 内容分享服务（Share Kit） > 跨端分享文件接收策略
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-07-30
+scraped_at: 2026-12-25T08:08:10+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:5f61a1a15eaf83ab834fc49f8516530e2361048f39a2bb1c4a8a3871f413c4cd
 ---
 

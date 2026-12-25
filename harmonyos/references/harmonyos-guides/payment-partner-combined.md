@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-partn
 title: 平台类商户合单支付场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 平台类商户合单支付场景
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:45+08:00
+scraped_at: 2026-12-25T08:00:37+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:f324368329a67d18749a92b18c0dd2a60e4659d60f9a4de37f569fb336229d35
+content_hash: sha256:f800e48777c8d6269af0d2d7580b20d09ec6786606bacf0f67107d08c9fdcbe6
 ---
 
 ## 场景介绍
@@ -18,13 +18,13 @@ content_hash: sha256:f324368329a67d18749a92b18c0dd2a60e4659d60f9a4de37f569fb3362
 
 华为支付收银台合单支付展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/DJNj8a5WTjWURRJ66nH3HQ/zh-cn_image_0000002810365078.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FDB9A9B7D86997115B248DA4DE06C6957B4EB40E1F50BE7E143F0899EDCAE90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/21e9iqtVRme25uJK0m3SJQ/zh-cn_image_0000002840626079.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=822ED067F7D8EC4D9C787F4302E4D9490279D43310A797E9144EE824907DEB56)
 
 ## 业务流程
 
 开发者通过接入Payment Kit合单支付，可以将多个子订单合并到同一个主订单里完成支付。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/zQD6omMgRuCXBbR1G5CCEQ/zh-cn_image_0000002838524977.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=4206647342B97302588041CBA673D282119525759CFEAF05B844374F6F6DDC96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/53zWdsglSVKsGlvkegRwYQ/zh-cn_image_0000002812586224.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=E240EE70C3DCABB74CD9BA93427F0CD035AAB024E7DA9808DCE04D1A73479DC4)
 
 1. 商户客户端请求商户服务端创建合单支付订单。
 2. 商户服务器通过调用Payment Kit服务端[平台类商户合单支付预下单](../harmonyos-references/payment-partner-combined-app-prepay.md)接口。

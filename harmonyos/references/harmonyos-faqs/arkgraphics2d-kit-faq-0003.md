@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkgraphics2d-k
 title: Canvas图片加载绘制转换导出常见问题
 breadcrumb: FAQ > 图形开发 > 2D图形（ArkGraphics 2D） > 常见问题 > Canvas图片加载绘制转换导出常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:09:54+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:ecc3cae3482b2c57723219e634c163422e4f6e6a1f1812de001a99aeac908f21
+scraped_at: 2026-12-25T08:08:04+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:84647655b6b69155683152c1e34c4993755b8fa8bbbbf6cf10a8ef40a17ec109
 ---
 
 **Q：如何在Canvas上绘制项目资源中的图片，并调整其大小以铺满整个画布？**
@@ -19,7 +19,7 @@ content_hash: sha256:ecc3cae3482b2c57723219e634c163422e4f6e6a1f1812de001a99aeac9
    import { image } from '@kit.ImageKit';
 
    const canvas_width = 400;
-   const canvas_heith = canvas_width / 2;
+   const canvas_heigth = canvas_width / 2;
 
    @Entry
    @Component
@@ -50,7 +50,7 @@ content_hash: sha256:ecc3cae3482b2c57723219e634c163422e4f6e6a1f1812de001a99aeac9
        // 完整绘制：参数对应绘制区域左上角在x/y轴的位置
        this.context.drawImage(pixelMap, 100, 0);
        // 拉伸绘制：参数对应绘制区域左上角在x/y轴的位置以及绘制区域的宽度和高度
-       this.contextFull.drawImage(pixelMap, 0, 0, canvas_width, canvas_heith);
+       this.contextFull.drawImage(pixelMap, 0, 0, canvas_width, canvas_heigth);
      }
      build() {
        Flex({ direction: FlexDirection.Column, alignItems: ItemAlign.Center, justifyContent: FlexAlign.Start }) {
@@ -64,7 +64,7 @@ content_hash: sha256:ecc3cae3482b2c57723219e634c163422e4f6e6a1f1812de001a99aeac9
              this.drawImage();
            })
            .width(canvas_width)
-           .height(canvas_heith);
+           .height(canvas_heigth);
        };
      }
    }

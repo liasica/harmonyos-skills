@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/xengine-kit-a
 title: 时域AI超分
 breadcrumb: 指南 > 图形 > XEngine Kit（GPU加速引擎服务） > 时域AI超分
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:26+08:00
+scraped_at: 2026-12-25T08:00:22+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:58a303eb41a88e5058f5e2cc1c0ca2a8dee98249ddd9d0c30947acf52f8eb52f
+content_hash: sha256:626d0d46aa6895961fa2109f86c3bf76b3a94e0229b7bd06c0f26d316de82d88
 ---
 
 从6.0.0(20) 版本开始，新增支持OpenGL ES协议。
@@ -47,7 +47,7 @@ XEngine Kit提供时域AI超分特性，利用相机的抖动获取不同位置�
 
 * 下面是基于OpenGL ES图形API平台集成时域AI超分的主要业务流程
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/GjCe2MEfSGKC1cu0vOlheA/zh-cn_image_0000002810524698.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232826Z&HW-CC-Expire=31536000000&HW-CC-Sign=B300EC2F0784BF6F087E27FF58290859D1279D0DBD806E157E4F63C034B353AC)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/4QB0z_krQvaQuxK4LtDdHA/zh-cn_image_0000002812745850.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000021Z&HW-CC-Expire=31536000000&HW-CC-Sign=386E489BDDC56E81DD88D51B76DC6CD8689A517E0DFF5001A795E7FEAFCF01B2)
 
 1. 在游戏初始化阶段，调用[HMS\_XEG\_GetString](../harmonyos-references/xengine-kit-xengine.md#hms_xeg_getstring)接口查询XEngine Kit支持的特性列表。检查返回列表中是否包含[XEG\_TEMPORAL\_UPSCALE\_EXTENSION\_NAME](../harmonyos-references/xengine-kit-xengine.md#xeg_temporal_upscale_extension_name)。若不包含，则当前设备不支持此特性，流程终止。
 2. 调用[HMS\_XEG\_TemporalUpscaleParameter](../harmonyos-references/xengine-kit-xengine.md#hms_xeg_temporalupscaleparameter)接口配置超分相关参数。
@@ -58,7 +58,7 @@ XEngine Kit提供时域AI超分特性，利用相机的抖动获取不同位置�
 
 * 下面是基于Vulkan图形API平台集成时域AI超分的主要业务流程
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/wPJHeF_MTZKE_Mr44szXEg/zh-cn_image_0000002838484631.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232826Z&HW-CC-Expire=31536000000&HW-CC-Sign=13E42AC12E82F8A8AB6398E69A5033ECA3584FE1A6D4F1659EE8BF46DE67AE78)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/jE96fFf2SkGxP4xDZHCwig/zh-cn_image_0000002840745693.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000021Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3BBEDFFFE9323B19435F774492F9CC7A00B894A36F16C1D30C6D3132744B6F8)
 
 1. 用户进入游戏初始化场景时，调用[HMS\_XEG\_EnumerateDeviceExtensionProperties](../harmonyos-references/xengine-kit-xengine.md#hms_xeg_enumeratedeviceextensionproperties)接口查询XEngine Kit支持的特性列表。检查返回列表中是否包含[XEG\_TEMPORAL\_UPSCALE\_EXTENSION\_NAME](../harmonyos-references/xengine-kit-xengine.md#xeg_temporal_upscale_extension_name)。若不包含，则当前设备不支持此特性，流程终止。
 2. 调用[HMS\_XEG\_CreateTemporalUpscale](../harmonyos-references/xengine-kit-xengine.md#hms_xeg_createtemporalupscale)接口创建时域AI超分实例。

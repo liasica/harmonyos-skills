@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bytecode-obfu
 title: ArkGuard字节码混淆开启指南
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard字节码混淆工具 > ArkGuard字节码混淆开启指南
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:07+08:00
+scraped_at: 2026-12-25T07:59:16+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a0497f1fbc23f9d36dee92884eefc48027e683c67057ef5ccf7c045dac9c7ad0
+content_hash: sha256:9be99bef383926e2b7bd2c109a8f3c3960a766ef6f16811fd3f6c14c4ae4327e
 ---
 
 **注意** 
@@ -181,7 +181,7 @@ content_hash: sha256:a0497f1fbc23f9d36dee92884eefc48027e683c67057ef5ccf7c045dac9
 * origin目录：混淆前的modules.abc文件。
 * 配置信息文件：config.json，该文件记录了混淆的配置项和白名单列表。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/PpubsKP1TUqreS3lhBUF1A/zh-cn_image_0000002838482971.png?HW-CC-KV=V1&HW-CC-Date=20261218T232707Z&HW-CC-Expire=31536000000&HW-CC-Sign=79B4B06D39366E3A0871A8FF81D0EC35ED3EBB5418B031940B49F30A5BB77AF8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/rOCY6riNR3if_YZ4KfGIZA/zh-cn_image_0000002840744037.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=38CAC80DE84CFA7E8892A8B6C4BAE7A53A70E7906F531E1D9B1ED0A7C1ABA416)
 
 ## 报错栈还原
 
@@ -189,4 +189,4 @@ content_hash: sha256:a0497f1fbc23f9d36dee92884eefc48027e683c67057ef5ccf7c045dac9
 
 反混淆工具需要使用应用编译过程中生成的sourceMaps.json文件以及混淆名称映射文件nameCache.json文件，因此请本地备份它们；为方便问题定位，建议备份release目录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/1lcyVQAgSw2iOrmyabteLw/zh-cn_image_0000002810363044.png?HW-CC-KV=V1&HW-CC-Date=20261218T232707Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA664D5D1DAA1CF9438A74967429CF1A1075941F01F92995907713BDD3585AFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/tzUV1C_VSQGMnUWe980aSg/zh-cn_image_0000002840624043.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=60B737EB063716300C7AA70CE2B39549E2E0211C271BABF0FAD247C53875DAD3)

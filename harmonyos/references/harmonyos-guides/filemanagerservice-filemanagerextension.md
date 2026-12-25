@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/filemanagerse
 title: 自定义文件角标和右键菜单项
 breadcrumb: 指南 > 应用服务 > File Manager Service Kit（文件管理服务） > 自定义文件角标和右键菜单项
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:34+08:00
+scraped_at: 2026-12-25T08:00:28+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:d68cd0643a7c9cd35903be3aaf6bbcc22afaf2db65d891896da8358847370bee
+content_hash: sha256:e5e8e055375044468b5c0bdd657086c456b785b25b62816aff17f152592b56b8
 ---
 
 从API版本26.0.1开始，新增支持自定义文件角标和右键菜单项。
@@ -16,7 +16,7 @@ content_hash: sha256:d68cd0643a7c9cd35903be3aaf6bbcc22afaf2db65d891896da83588473
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/WoHLQzpjSu6fcGlgHAbNkA/zh-cn_image_0000002838524755.png?HW-CC-KV=V1&HW-CC-Date=20261218T232834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7899FCC4A89532755A5710D489237E515190FB6D921529C075072D943722D7A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/BONaZGZ4Qsia0IhvIvECKw/zh-cn_image_0000002812586004.png?HW-CC-KV=V1&HW-CC-Date=20261225T000028Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE4981339AB84B6174DBD87219634F87758E28F2BFFFB8C0C86EC15704A24E33)
 
 ## 约束限制
 

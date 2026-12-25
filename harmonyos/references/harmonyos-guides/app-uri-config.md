@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-uri-confi
 title: 应用链接说明
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用间跳转 > 拉起指定应用 > 应用链接说明
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:00+08:00
+scraped_at: 2026-12-25T07:59:09+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:b5659e7baca529e89cf803210d53ae54b2bb112c77be3d8756ea498c69634ece
+content_hash: sha256:d68a08de90ad3b2a396c697d861b9d6f15f9e98e795f06335a4e7e52656d1588
 ---
 
 ## uris标签说明
@@ -71,7 +71,7 @@ content_hash: sha256:b5659e7baca529e89cf803210d53ae54b2bb112c77be3d8756ea498c696
    | PrimaryContactMgmt | 从API version 23开始，新增支持该字段。指示社交通讯类应用“重要联系人列表”的设置功能。使用场景详见[优先通知权益申请](priority-notification-permission-guidelines.md)。 |
 2. 指定类型的应用被拉起时免跳转弹框：正常情况下，拉起指定类型的应用时，都会弹出确认是否打开应用的弹窗。如果您的应用有向其他应用提供登录/分享/支付的功能，可以在应用中声明对应的LinkFeature（取值参见下表）。应用通过上架审核后，当其他应用拉起您的应用时将不再弹窗提示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/RxKDCcCPRuO6p1xc0BJ4QQ/zh-cn_image_0000002838482903.png?HW-CC-KV=V1&HW-CC-Date=20261218T232659Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDA08F8B71FD3839E3C58A1164572550104E25C26ECD3BB6F648F2EF88C9D98C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/fxeqomFhTk-wuaAwYPWJMA/zh-cn_image_0000002840743969.png?HW-CC-KV=V1&HW-CC-Date=20261224T235909Z&HW-CC-Expire=31536000000&HW-CC-Sign=59F52A117A859B2DAD2FAA60E77E0BFD3AC340A156AB63851C65604A0B599D67)
 
    | 值 | 说明 |
    | --- | --- |
@@ -120,7 +120,7 @@ content_hash: sha256:b5659e7baca529e89cf803210d53ae54b2bb112c77be3d8756ea498c696
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/ICQnTK8sSQehw0njtoe87A/zh-cn_image_0000002810362976.png?HW-CC-KV=V1&HW-CC-Date=20261218T232659Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF20C0AD5AED88094490EE68708D5C4BA1755C5678D063B81EFD7C743930BD88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/6cN5OhCuTqi4gtctgE5JEA/zh-cn_image_0000002840623975.png?HW-CC-KV=V1&HW-CC-Date=20261224T235909Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E70EB83F47F9A2CF761010E8F8A7ACBA726BB84A77FFD47906DA5F6228F99E9)
 
 ### 指定类型的应用被拉起时免跳转弹框
 

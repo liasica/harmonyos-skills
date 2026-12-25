@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 触摸热区设置
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 交互属性 > 触摸交互控制 > 触摸热区设置
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:39+08:00
+scraped_at: 2026-12-25T08:02:12+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:41dd4808a4e1c6236484286537d6c5ff46146550736f63b143e749166a5f6d1c
+content_hash: sha256:3b4955f3a6cd75b2b6c5da09e6160f5ba72d2629a14e336b05fbb5949d9f506b
 ---
 
 设置组件的触摸热区。在ArkUI开发框架中，处理触屏事件和鼠标事件时，会在事件触发前进行按压点与组件响应热区的[触摸测试](../harmonyos-guides/arkts-interaction-basic-principles.md#触摸测试)，以收集需响应事件的组件。基于测试结果，框架会分发相应的事件。影响[点击事件](ts-universal-events-click.md)、[触摸事件](ts-universal-events-touch.md)、[拖拽事件](ts-universal-events-drag-drop.md)、[鼠标事件](ts-universal-mouse-key.md)、[轴事件](ts-universal-events-axis.md)、[悬浮事件](ts-universal-events-hover.md)、[无障碍悬浮事件](ts-universal-accessibility-hover-event.md)和[手势事件](ts-gesture-settings.md)的分发。
@@ -203,7 +203,7 @@ struct TouchTargetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/hVezZOgQSUuFS6L0ZAsnBA/zh-cn_image_0000002838525519.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=71E5C2F46E8E22BF2F44E9DB703664969DB6A97A685A22DA0715595F4FA340FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/rsndyCNXSoioFrRT2sQbuQ/zh-cn_image_0000002812586770.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0327D2DE8320A7CABA586D8389A07B1222E15676239DAFC451DD6134224775D)
 
 ### 示例2（通过responseRegionList接口设置触摸热区）
 
@@ -261,7 +261,7 @@ struct TouchTargetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/AHqWTBJxRF-n5Zcq7GkAQA/zh-cn_image_0000002810525616.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=997AAE2AFBA63FD9EBB95287DD9034E27407CB3FF20C38A729CEB6AA8CA0BAC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/4KV0rmExTQq8j-i6gVxuiA/zh-cn_image_0000002812746774.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3899EF939B50B48CD41FBE72F5E2F783B8F96A8DBAB7340047A29AC26293BBA)
 
 ### 示例3（设置鼠标的触摸热区以响应点击事件）
 
@@ -353,4 +353,4 @@ struct MouseResponseRegionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/vEweTtv7TkKDVD_CwcSviQ/zh-cn_image_0000002838485549.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=86F8043AC772640B894D98CE9BF44FD8ECC702774027B978ED4EA67F2D35FEB5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/eo0HTfJtQt64rx5HRWcTgg/zh-cn_image_0000002840746617.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=530FF7A30C8A46AF85E2D3C474C08330E56F53E4BC4BC7DDFA8FE56D5ABACB29)

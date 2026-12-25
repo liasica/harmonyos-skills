@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: FolderStack
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > FolderStack
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:02+08:00
+scraped_at: 2026-12-25T08:02:31+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:a517dbf5682cf742d907319001b1af14a0d2f6af1ca4389209c46e5be129bab5
+content_hash: sha256:7e0d4c71e811fd201ef196f7c931bec992173350e4e7b0e6dab7c1f95fad6dfe
 ---
 
 FolderStack继承自[Stack](ts-container-stack.md)（层叠布局）控件，新增了[折叠屏悬停](../best-practices/bpta-folded-hover.md)能力，通过在FolderStack的配置项[FolderStackOptions](ts-container-folderstack.md#folderstackoptions18对象说明)的upperItems数组上设置子组件id，使相应子组件自动避让折叠屏折痕区后移到上半屏。FolderStack适用于双折叠设备的悬停态场景，如视频播放、视频会议等应用，实现视频画面自动移至上半屏、控制面板保留在下半屏的布局。该组件能解决双折叠设备适配问题，带来提升用户体验、简化开发者布局适配工作的收益。
@@ -350,11 +350,11 @@ struct Index {
 
 **图1** 横屏展开
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/aNK73QXETEWLGMrq1uw6-A/zh-cn_image_0000002838526139.png?HW-CC-KV=V1&HW-CC-Date=20261218T233101Z&HW-CC-Expire=31536000000&HW-CC-Sign=C627AB745BB5F5A8C476E0DCEE359A19CCA86443BB254445332093D4594642DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/KSzsOQDlRYeYpkC_0L0Gbg/zh-cn_image_0000002812587400.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=16787B4E0F6F62A9004AA88EA7C0EAC1496596F36CCF3508E1110192475A6C22)
 
 **图2** 横屏半折叠
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/tsQJkXi-SkiVUNwaEgKNjg/zh-cn_image_0000002810526236.png?HW-CC-KV=V1&HW-CC-Date=20261218T233101Z&HW-CC-Expire=31536000000&HW-CC-Sign=457D3B8B19F870D707FC0AD0DCA0494BF8C37598BA3648773341D1556F1D5742)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/bahOdCc6QVuIaKjZ76TkeA/zh-cn_image_0000002812747404.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D2E12F6375E2FD79A06B02A60E4F14CCC497EF3AA533B05F54AE60C17CB078A)
 
 ### 示例2（使用attributeModifier动态设置FolderStack组件的属性及方法）
 
@@ -454,7 +454,7 @@ this appRotation:3
 
 this windowStatusType:1
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/wJgoLz6SQAKCYYZQjNhfaA/zh-cn_image_0000002838486169.png?HW-CC-KV=V1&HW-CC-Date=20261218T233101Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A287CACC51ED0440BD88A03D42412B36D530A24214D1AF5FF42856BFA2D95EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/eRbenEu8RN-9VA9LEOomAw/zh-cn_image_0000002840747247.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7532DF11A46761D64D87F4491528A12F4069DBCE15FEA756C7F878291290FD54)
 
 **图2** 横屏半折叠
 
@@ -470,4 +470,4 @@ this appRotation:3
 
 this windowStatusType:1
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/dBK6GkW-ScWnuQXhzXrXtQ/zh-cn_image_0000002810366242.png?HW-CC-KV=V1&HW-CC-Date=20261218T233101Z&HW-CC-Expire=31536000000&HW-CC-Sign=C87EC79E62F7F6892D0529BC4682D1B612351503BC36A791892495F21C5D7E7B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/LGcwTswYScKz5KzRYmLDcA/zh-cn_image_0000002840627259.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=00123B3D37E81308A66861417D2C7092CEF60CC0DF2D31F02F3E7A82E26A41CB)

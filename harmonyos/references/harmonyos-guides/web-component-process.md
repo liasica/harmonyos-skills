@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-component
 title: ArkWeb进程
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > ArkWeb进程
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:25+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:86ada3a4d74156c1d6036ebe6ac3829f1a0e90eb6111bfc96111f9231038328b
+scraped_at: 2026-12-25T07:59:31+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:8837a9583bfdd78220915d8f7eb79bed99699e8ca590895bc9c9883842726d3a
 ---
 
 ArkWeb是多进程模型，分为应用进程、Web渲染进程、Web GPU进程、Web孵化进程和Foundation进程。
@@ -16,7 +16,7 @@ Web内核对内存大小的申请无限制约束。
 
 **图1** ArkWeb进程模型图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/14jcHF3tQzKd6N-yxC_SpQ/zh-cn_image_0000002810523986.png?HW-CC-KV=V1&HW-CC-Date=20261218T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=7113CAE96E2885AA1486BF223A3CD41E20DA3A058DA0CA1E2D34D81F9D7A5281)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/EcktdzjNQzmO7gPdbGvOeQ/zh-cn_image_0000002812745136.png?HW-CC-KV=V1&HW-CC-Date=20261224T235930Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A5FD109B5F0CB540CDD957656834FCF9ED00665A6701FAD5F9C1CEDE0346D84)
 
 * 应用进程中Web相关线程（应用唯一）
 
@@ -34,14 +34,14 @@ Web内核对内存大小的申请无限制约束。
   + 负责运行Web渲染进程引擎（HTML解析、排版、绘制、渲染）。
   + 负责运行ArkWeb执行引擎（JavaScript、WebAssembly）。
   + 提供接口供应用选择多Web实例间是否共享渲染进程，满足不同场景对安全性、稳定性、内存占用的诉求。
-  + 默认策略：移动设备上共享渲染进程以节省内存，2in1设备上独立渲染进程提升安全与稳定性。
+  + 默认策略：手机上共享渲染进程以节省内存，平板和2in1设备上独立渲染进程提升安全与稳定性。
 * Web GPU进程（应用唯一）
 
   负责光栅化、合成送显等与GPU、RenderService交互功能。提升应用进程稳定性、安全性。
 
 1. 可通过[setRenderProcessMode](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#setrenderprocessmode12)设置渲染子进程的模式，从而控制渲染过程的单进程或多进程状态。
 
-   移动设备默认为单进程渲染，而2in1设备则默认采用多进程渲染。通过调用[getRenderProcessMode](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#getrenderprocessmode12)可查询当前的渲染子进程模式，其中枚举值0表示单进程模式，枚举值1对应多进程模式。若setRenderProcessMode接口传入的值不在[RenderProcessMode](../harmonyos-references/arkts-apis-webview-e.md#renderprocessmode12)枚举值范围内，系统将自动采用多进程渲染模式作为默认设置。
+   手机默认为单进程渲染，而平板和2in1设备则通常采用多进程渲染。通过调用[getRenderProcessMode](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#getrenderprocessmode12)可查询当前的渲染子进程模式，其中枚举值0表示单进程模式，枚举值1对应多进程模式。若setRenderProcessMode接口传入的值不在[RenderProcessMode](../harmonyos-references/arkts-apis-webview-e.md#renderprocessmode12)枚举值范围内，系统将自动采用多进程渲染模式作为默认设置。
 
    ```typescript
    import { webview } from '@kit.ArkWeb';
@@ -64,7 +64,7 @@ Web内核对内存大小的申请无限制约束。
              try {
                webview.WebviewController.setRenderProcessMode(webview.RenderProcessMode.MULTIPLE);
              } catch (error) {
-               console.error(`ErrorCode: ${(error as BusinessError).code},  Message: ${(error as     BusinessError).message}`);
+               console.error(`ErrorCode: ${(error as BusinessError).code}, Message: ${(error as BusinessError).message}`);
              }
            })
          Web({ src: 'www.example.com', controller: this.controller })

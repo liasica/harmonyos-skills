@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/iap-kit-faqs-00
 title: 华为应用内支付沙盒测试常见问题排查
 breadcrumb: FAQ > 应用服务开发 > 应用内支付服务（IAP Kit） > 常见问题 > 华为应用内支付沙盒测试常见问题排查
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:10:05+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:90714b76a6d5d7e4a86c8c44875320e4e67fe15285123460c8c9e4d8831091d4
+scraped_at: 2026-12-25T08:08:13+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:600732e6e9bbf7a99e775081faa2d8274863053f3baf5586b50b9a3470b3adf9
 ---
 
 **Q：HarmonyOS应用沙盒测试环境下进行订单token校验返回错误提示{"responseCode":"1001880886","responseMessage":"IWT verification failed!"}怎么解决？**
@@ -33,7 +33,7 @@ content_hash: sha256:90714b76a6d5d7e4a86c8c44875320e4e67fe15285123460c8c9e4d8831
 
 **Q：沙盒环境下，服务端调用IAP服务端接口（如[订单状态查询](../harmonyos-references/iap-query-order-status.md)、[订单确认发货](../harmonyos-references/iap-confirm-purchase-for-order.md)）时，经常出现httpStatus=401、responseCode=1001880006、responseMessage=JWT verification failed!错误，重试3次后通常恢复正常，如何解决？**
 
-**A**：该问题是JWT的签发时间（iat）大于IAP接收请求服务器的当前时间导致的。IAP服务端验签时允许一定的服务器系统时钟同步精度误差（ms级别），当JWT的iat大于IAP服务器当前时间并超出允许的误差范围时，JWT验签失败，接口返回httpStatus=401、responseCode=1001880006、responseMessage=JWT verification failed!。检查并修正服务器的系统时钟同步精度，确保JWT的签发时间（iat）不大于IAP接收请求服务器的当前时间（误差在ms级别内）。
+**A**：该问题是JWT的签发时间大于IAP接收请求服务器的当前时间导致的。IAP服务端验签时允许一定的服务器系统时钟同步精度误差（ms级别），当JWT的iat大于IAP服务器当前时间并超出允许的误差范围时，JWT验签失败，接口返回httpStatus=401、responseCode=1001880006、responseMessage=JWT verification failed!。检查并修正服务器的系统时钟同步精度，确保JWT的签发时间（iat）不大于IAP接收请求服务器的当前时间（误差在ms级别内）。
 
 **Q：发布证书打包的应用是否可以使用沙盒测试？**
 
@@ -57,7 +57,7 @@ content_hash: sha256:90714b76a6d5d7e4a86c8c44875320e4e67fe15285123460c8c9e4d8831
 
 **Q：申请沙盒测试配置信息时还未开通商户号，现已开通商户号，之前的沙盒配置信息是否还能使用？是否需要重新申请？**
 
-**A**：商户已入网，可直接使用入网商户号进行现网调试，如需使用沙盒环境进行联调，该沙盒商户号仍可使用。
+**A**：商户已入网，可直接使用入网商户号进行现网调试，如需使用沙盒环境进行联调，该沙盒商户号仍可使用。若账号已登记为沙盒测试账号，调用[iap.isSandboxActivated](../harmonyos-references/iap-iap.md)仍返回B00021（[OrS]invalid test user mode.）并报错1001860058，[iap.queryProducts](../harmonyos-references/iap-iap.md)同时返回P00033（Product info cannot be found）并报错1001860003，说明IAP云端沙盒测试用户资格校验未通过。此时可在HarmonyOS 开发者中心删除该沙盒测试账号后重新添加，该操作仅变更云端沙盒账号名单，不涉及设备本地数据。
 
 **Q：沙盒测试中自动续期订阅使用“时光机”加速时间模拟会员周期，续期结束后应用内仍显示会员状态正常且到期时间未更新，如何验证会员权益是否正确收回？**
 
@@ -73,7 +73,7 @@ content_hash: sha256:90714b76a6d5d7e4a86c8c44875320e4e67fe15285123460c8c9e4d8831
 
 **Q：如何测试应用内支付能力？是否有demo项目可用于测试？**
 
-**A**：测试支付能力建议使用[沙盒测试](../harmonyos-guides/iap-sandbox.md)，即通过debug签名加配置沙盒测试账号的形式来测试，其包名等信息与主应用相同。
+**A**：测试支付能力建议使用[沙盒测试](../harmonyos-guides/iap-sandbox.md)，即通过debug签名加配置沙盒测试账号的形式来测试，其包名等信息与主应用相同。也可以使用示例demo [IAPKit.zip](https://developer.huawei.com/consumer/cn/training/course/slightMooc/C101718762907297263?pathId=101722568130701625&choosedChapterIds=3b88a95f2d7c4b87806106e1ae2ec389,ffad932551f6406c9d0eab649c43cd78)，将项目中的bundleName、签名配置（手动配置）、productType、productIds换成自己的进行测试。
 
 **Q：沙盒测试环境下自动续期订阅进行6期续费，服务端已收到续费通知，但客户端购买记录中只显示前两期记录，如何解决？**
 
@@ -142,3 +142,19 @@ content_hash: sha256:90714b76a6d5d7e4a86c8c44875320e4e67fe15285123460c8c9e4d8831
 1. 接口预检（购买前）：调用[iap.isSandboxActivated](../harmonyos-references/iap-iap.md)，返回true表示沙盒生效，可安全发起购买。返回false时根据错误码定位：1001860057为应用非debug签名，需重新用调试证书签名打包；1001860058为华为账号非沙盒测试账号。
 2. 收银台视觉标识（拉起时）：沙盒收银台会展示沙盒测试提示语，支付结果页也有沙盒环境提示语。若未显示沙盒提示，表示本次交易未进入沙盒环境，继续测试会实际扣费，应立即取消交易并排查签名与测试账号配置。
 3. 收据字段验证（购买后）：检查[PurchaseOrderPayload](../harmonyos-references/iap-data-model.md)中的environment字段，值为“SANDBOX”即为沙盒订单记录。推荐测试流程：调用iap.isSandboxActivated确认返回true，再调用iap.createPurchase拉起收银台并检查沙盒提示语（无提示立即取消交易），购买成功后验证environment字段为“SANDBOX”。
+
+**Q：沙盒测试时iap.queryProducts查询商品成功，调用iap.createPurchase拉起收银台提示“本应用未在当前国家或地区提供服务”并返回错误码1001860001，如何解决？**
+
+**A**：该问题是应用未在module.json5中配置ClientId导致的。[iap.queryProducts](../harmonyos-references/iap-iap.md)通过Client ID鉴权即可查询到开发者账号下的商品记录，而[iap.createPurchase](../harmonyos-references/iap-iap.md)拉起收银台时会执行更完整的应用-商品-服务绑定校验，未配置ClientId时校验失败。在module.json5中配置ClientId后，该提示及错误码1001860001不再出现，可正常拉起收银台完成购买。
+
+**Q：沙盒测试环境下支付流程能正常弹出付款界面，但输入密码后提示“服务暂不可用，请稍后再试”，如何解决？**
+
+**A**：该提示是因为沙盒测试账号开启了[中断此测试账号的购买流程](../app/agc-help-testaccount-0000001146438651.md#section9546175114555)开关。该开关用于模拟购买失败或中断的情况，以验证网络问题等导致购买中断时的处理逻辑是否准确，开启后会中断此测试账号的购买流程，导致输入密码后提示“服务暂不可用，请稍后再试”。在HarmonyOS开发者中心取消勾选该开关并确认，即可正常完成购买，不再提示该错误。更改该配置后需等待3至5分钟再进行商品购买，以触发数据刷新。
+
+**Q：沙盒环境下调用iap.createPurchase支付接口失败，无法进入正常沙盒购买流程，如何解决？**
+
+**A**：支付失败的实际原因是商品未添加审核信息。审核信息包括应用内截图、应用内路径与备注信息，备注中需提供有效演示账号或全功能演示模式。在[配置商品信息](../harmonyos-guides/iap-config-product.md)时补齐上述审核信息并保存，重新调用[iap.createPurchase](../harmonyos-references/iap-iap.md)发起支付即可进入正常沙盒购买流程，购买成功后确认回执中environment字段为“SANDBOX”。
+
+**Q：沙盒支付失败时，如何确认IAP服务开通配置并按错误码定位原因？**
+
+**A**：先确认开通配置：开通商户服务，按应用打开应用内购买服务API开关并激活服务，配置公钥指纹，可参考[开启和激活应用内购买服务](../harmonyos-guides/iap-enable-in-app-purchases.md)；证书或签名方式变更后需重新配置指纹并重签。再确认沙盒环境：在HarmonyOS 开发者中心用户与访问>沙盒测试中新增真实华为账号作为测试账号，等待5至10分钟生效后在测试设备登录该账号；应用使用debug签名并配置公钥指纹；调用[iap.isSandboxActivated](../harmonyos-references/iap-iap.md)校验沙盒条件，收银台显示沙盒标识后再发起购买。仍失败时按错误码定位：1001860002检查服务开关和签名指纹，1001860003检查商品ID、商品类型、必填项、client\_id、app\_id，1001860001检查已购未发货，详见[应用内支付常见错误码和解决方案](faqs-iap-11.md)。

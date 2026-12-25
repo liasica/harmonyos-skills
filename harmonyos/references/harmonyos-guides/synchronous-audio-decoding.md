@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/synchronous-a
 title: 音频解码同步模式
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码 > 音频解码同步模式
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:10+08:00
+scraped_at: 2026-12-25T08:00:07+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:50cda09eadb1ff1688d4a577a314b4f5d77e82dfbb894c54bffa5094c15cb845
+content_hash: sha256:3a97fa279fe3138751afd7ca79b8a97200339a12bda73316f5b277b43e09dba6
 ---
 
 从API version 20开始，支持音频解码同步模式。
@@ -39,7 +39,7 @@ content_hash: sha256:50cda09eadb1ff1688d4a577a314b4f5d77e82dfbb894c54bffa5094c15
 * 虚线表示可选。
 * 实线表示必选。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/2GrurTNMSOeP6UinPfvkFA/zh-cn_image_0000002810524436.png?HW-CC-KV=V1&HW-CC-Date=20261218T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD53570948166B089A7C015407984C11CE5E54BB7AE23161E156B60FE3759244)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/khDSuSNHR0SpknOWXOqcAQ/zh-cn_image_0000002812745588.png?HW-CC-KV=V1&HW-CC-Date=20261225T000007Z&HW-CC-Expire=31536000000&HW-CC-Sign=73226CF80B9CD5F7EB3C4E0F6853AFA8DBF5D3D9E536F0E30F50EE90FFB028EA)
 
 ### 在 CMake 脚本中链接动态库
 
@@ -155,11 +155,11 @@ target_link_libraries(sample PUBLIC libnative_media_acodec.so)
 
    配置选项key值说明：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/MTBWifOgQaqkT-BMGj_cPA/zh-cn_image_0000002838484369.png?HW-CC-KV=V1&HW-CC-Date=20261218T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2391F11605C274D8B4AB7BCB254009AD5F1237FFB9D8633C9C900BB2988E341)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/bRHI5-4FR5KS48-NA3sqDg/zh-cn_image_0000002840745431.png?HW-CC-KV=V1&HW-CC-Date=20261225T000007Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EF4B242BBE7A431EF0F06EF2E700FF411A107A582CA04966C82522FB413E878)
 
    各音频解码类型参数范围说明：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/IdP8oKhZRbOIz7k2HFKPWg/zh-cn_image_0000002810364442.png?HW-CC-KV=V1&HW-CC-Date=20261218T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD6FDD1D95D77E19705A7FD497BB47B287F3B7B28FF03014E7C47ABE3B777398)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ckYIUiO6QG2Qxl4E-2pwww/zh-cn_image_0000002840625443.png?HW-CC-KV=V1&HW-CC-Date=20261225T000007Z&HW-CC-Expire=31536000000&HW-CC-Sign=56B61621520ECC76A1A8A0F5F81F828FE747A131229F9B878B2BCE6F2E2255DF)
 
    从API version 20开始，支持通过[OH\_AVCapability\_GetAudioSupportedSampleRateRanges](../harmonyos-references/capi-native-avcapability-h.md#oh_avcapability_getaudiosupportedsamplerateranges)接口进行采样率范围能力查询，以下几种音频解码类型支持对范围内的任意采样率进行解码：
 

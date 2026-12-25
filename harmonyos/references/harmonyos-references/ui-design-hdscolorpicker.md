@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design
 title: HdsColorPicker (颜色选择器组件)
 breadcrumb: API参考 > 应用框架 > UI Design Kit（UI设计套件） > ArkTS组件 > HdsColorPicker (颜色选择器组件)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:32:04+08:00
+scraped_at: 2026-12-25T08:03:22+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:141490d65f9029c5b230f9435b793e520b38d451f4d31305b0674133675aedca
+content_hash: sha256:b5f9634dd7875ddd0d3d3b5b4f81120a4e0137e3df31d796d1331069a6185d9a
 ---
 
 提供颜色选择与收藏管理功能的组件，支持网格、光谱和滑块三种颜色选择模式。
@@ -218,4 +218,4 @@ struct ColorPickerExample {
 
 执行上述示例中的代码，进行颜色选择，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/QiCw6TiJRdSRuWufheA0aQ/zh-cn_image_0000002810526672.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233203Z&HW-CC-Expire=31536000000&HW-CC-Sign=D23D841368A60494E08C5BFAA8D83227FD311BE37CD9585D809943A9A261A5E5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/uUBZRTLLQESmsphiH3H7MA/zh-cn_image_0000002812747840.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000322Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FF28535EC62017C9DC0AFCAEEFC0458A0D270D72A33EBE785F9DA2242843075 "单击放大")

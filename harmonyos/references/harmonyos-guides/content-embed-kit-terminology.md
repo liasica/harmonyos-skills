@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/content-embed
 title: Content Embed Kit术语
 breadcrumb: 指南 > 应用框架 > Content Embed Kit（内容嵌入服务） > Content Embed Kit术语
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:28+08:00
+scraped_at: 2026-12-25T07:59:33+08:00
 doc_updated_at: 2026-10-30
-content_hash: sha256:057a8b99a553e4cf898c276a2ead4f6fe4dc09497183712b53ae75984c1b30e1
+content_hash: sha256:26dd5e13bc1e79537691a5c56d411d31b2ef3c6dfe153134ac8988f2990435f3
 ---
 
 本文介绍Content Embed Kit相关术语。
@@ -26,7 +26,7 @@ OE是Object Editor（对象编辑）的缩写，代表HarmonyOS提供的对象�
 
 OE文档是一种采用结构化存储的复合文件，结构化存储定义了如何将单个文件视为由两种类型对象（存储对象和流对象）组成的层次化集合，这两种对象分别表现为目录和文件，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/wqrRmG9aR-KLKkQl-ibpDQ/zh-cn_image_0000002838483983.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232727Z&HW-CC-Expire=31536000000&HW-CC-Sign=56B6C67FCB05E4B4CD96840BF275F6969237E99232AC6F3BD9EF868397DA2D55)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/CK_vkRZPRfCY7PRDT7RKeA/zh-cn_image_0000002840745045.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235933Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E3DF04CC8049A2053E5AB4DF65919715E6C4DA996E64C9FD31D011C445DBA3B)
 
 * root storage对象：在复合文件中，这个特殊的存储对象扮演着“根节点”的角色。它不仅是storage对象和stream对象层级结构的**最顶层父对象**，在访问任何子存储对象或流对象之前，必须先访问它。
 * storage对象：复合文件中的一个对象，类似于文件系统中的目录。storage对象的父对象必须是另一个storage对象或root storage对象。

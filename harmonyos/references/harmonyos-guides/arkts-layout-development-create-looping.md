@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-
 title: 创建轮播 (Swiper)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 媒体展示 > 创建轮播 (Swiper)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:14+08:00
+scraped_at: 2026-12-25T07:59:22+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:27e00d0e4da45ae496a6441d7eb4d17c5eba856451207202c258bebfe47dd68f
+content_hash: sha256:ec2c1f19eabfd809dae21361e4232ebe380e97b26448b125f5f277b5ea095b14
 ---
 
 [Swiper](../harmonyos-references/ts-container-swiper.md)组件提供滑动轮播显示的能力。Swiper本身是一个容器组件，当设置了多个子组件后，可以对这些子组件进行轮播显示。通常，在一些应用首页显示推荐的内容时，需要用到轮播显示的能力。
@@ -51,7 +51,7 @@ Swiper() {
 .loop(true)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/1Pur_7m2RmObYsglLViqQA/zh-cn_image_0000002838483491.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=01A03B3B1AE6E79D10B1100BD782ED392C3909D3A0393BF332C23822C9971D04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/9a8kwJQ_SM-ySHkT1Wm7zw/zh-cn_image_0000002840744557.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7DECDFE7C15579C80831A3B7402708FB0A14A4F38D785A3D5A33A9888625984)
 
 * loop为false
 
@@ -63,7 +63,7 @@ Swiper() {
   .loop(false)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/sogiPzJkQ5Cp2a_6qQp3Qg/zh-cn_image_0000002810363564.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=21D3C99C7944506B1CE8F915C6C08AABEA0B634893B572EAE0D5114049233847)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/KeH1F3kPQry5wSinPBLx5g/zh-cn_image_0000002840624563.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=968D8C2A6BE7C07338415CC6FD761EA9E001A74DA2BD946EB547C527399E376C)
 
 ## 自动轮播
 
@@ -81,7 +81,7 @@ autoPlay为true时，会自动切换播放子组件，子组件与子组件之�
   .interval(1000)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/2z2DTgm9T7WEO3lNMk2l9g/zh-cn_image_0000002838523463.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=997F7860F8ABFDCF828B4C013228A3E73384BE36FFAC08445036B1E604C7F05C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/fL7g12CiSdOK4SzLI4FT1A/zh-cn_image_0000002812584712.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9929D663C812A0BD1C956396284D53CBC9BAB297F73C86504CE00E439DDA359)
 
 ## 导航点样式
 
@@ -116,7 +116,7 @@ Swiper() {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/5CHfrhMwRPeO2rJ8WZTB5A/zh-cn_image_0000002810523560.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=566A6211D1A27A1CD44A4CB7D377EF3FD5D58FB7C228B8272DCC5BF81230901E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/yHL0iXG9Qay1XvQH3YWuSg/zh-cn_image_0000002812744714.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E0C9B502A5AE2CF1F7D6A6AD357B2BE9B8D1F1FB795EC5B523693E94BED29DD)
 
 * 自定义导航点样式
 
@@ -139,7 +139,7 @@ Swiper() {
   )
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/ELt6H0pcSW-XLgROrpOzTA/zh-cn_image_0000002838483493.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FF5FCEC8DC173AD9079FCF59A21988BF675A46BB8996ACDD4B780AD106DFE78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/keF2eqgJQl2POrEyr9UfXQ/zh-cn_image_0000002840744559.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=C115ADD644DF971E1CED2301D2962D544076DD7CA5266D9AD7E68B529ADD7B0C)
 
 Swiper通过设置[displayArrow](../harmonyos-references/ts-container-swiper.md#displayarrow10)属性，可以控制导航点箭头的大小、位置、颜色，底板的大小及颜色，以及鼠标悬停时是否显示箭头。
 
@@ -153,7 +153,7 @@ Swiper通过设置[displayArrow](../harmonyos-references/ts-container-swiper.md#
   .displayArrow(true, false)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/gmYR2U5TQJWbdJmKziELSg/zh-cn_image_0000002810363566.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=5681EA6AB7E18E02EFC703809A11D7631E584EE85C201B7955F5B58E2CC7B3F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/qNDl9F_QQIOP6Wrr_qTz2A/zh-cn_image_0000002840624565.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FBDD2ED0393868F5584182835A3160E4B94B4C9FBEC8AF39D938903E6FB62A8)
 
 * 自定义箭头样式
 
@@ -174,7 +174,7 @@ Swiper通过设置[displayArrow](../harmonyos-references/ts-container-swiper.md#
   }, false)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/M875v412SHyWeqmg2yxREA/zh-cn_image_0000002838523465.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=49DE75E038CDA88695A3C3ACB059E192ACC9E5A7C5537B91D129C41F3BD31679)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/VpvrA-XYTimIOsBwsYTeHw/zh-cn_image_0000002812584714.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0E296C42D6D33E82CDF6E99FA5744ACD1DCB118F280F98B7502935294B5E623)
 
 ## 页面切换方式
 
@@ -267,7 +267,7 @@ export struct SwiperPageSwitchMethod {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/Zuw3oCGrTWmLOecueG_TcA/zh-cn_image_0000002810523562.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=B891CC10EF8E43F7F358AB9408B4BE3467B029F5D3FF484C2022102C75A1B8BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/-pZpwZcyT8qq3Xln8KIowg/zh-cn_image_0000002812744716.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=16E9AE004D5F266CC8DE157355B7F0E70308F92CE581B67AFB608DCAEF4107A3)
 
 ## 轮播方向
 
@@ -288,7 +288,7 @@ Swiper(
 .vertical(false)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/78vTYDYxQkeeNgGv7nYVJQ/zh-cn_image_0000002838483495.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DA7E6C587DB4AB8752FC4BDE70FB98AC5E63A897ECC8841FD6AB88154892B16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/34eFANypSE-WFWkR0SNMyw/zh-cn_image_0000002840744561.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9C2B71061DDAB395399AB0D79067A5260276FD1712215DA72474E7476BFE4C7)
 
 * 设置垂直方向轮播。
 
@@ -303,7 +303,7 @@ Swiper(
 .vertical(true)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/Wv6KMikJRyyvsJdQWOsMzw/zh-cn_image_0000002810363568.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=82251965B6114A69E9EF4D378715526DC1858A50CDA7946B41250FBA63FBB186)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/k4FdOX4sQT2qlz3eKtduaQ/zh-cn_image_0000002840624567.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=3814B8F5A2E8E4171755553E7DB889FD70F70791B4D61C9B160641E4092F1638)
 
 ## 每页显示多个子页面
 
@@ -341,7 +341,7 @@ Swiper() {
 .displayCount(2)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/bUwML47XRCW8OJ_O2I-lTw/zh-cn_image_0000002838523467.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=23C74E9519EB3BD9D0B1B53903E2361478D73AAE24B28DBC456A751CC52C18F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/RSjkKBVeQYq8WyPTGNe49w/zh-cn_image_0000002812584716.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB5035E9149A39EF768A3AF3AF781ED8A2F44C5848883519AC1FF676A27406DB)
 
 ## 自定义切换动画
 
@@ -427,7 +427,7 @@ export struct SwiperCustomAnimation {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/T0EsUt5MSr6Vee5czeH2Nw/zh-cn_image_0000002810523564.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A9A0BF22FC3BF9D7DBA8E9E7C0D77BE15A827F2FDC4E2DBD901F73EF0C07BF2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/nROHOwoZS8q13LjZRFCmRQ/zh-cn_image_0000002812744718.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF1EAD8ECE29A3E1FDC8E42D863380C8004D4E48566EED30C1CAA86CED789680)
 
 ## Swiper与Tabs联动
 
@@ -539,7 +539,7 @@ export struct SwiperAndTabsLinkage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/poYy7P2CSNSDeAJ56Q3zWg/zh-cn_image_0000002838483497.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=47A10808BE2EAE45F9D11B5DF338428C0712E7094B2063503A5BFF1DF1B1BC7A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/IFaGgVfbQtO6sfojAPZf3Q/zh-cn_image_0000002840744563.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AEA2BECA469BCB4515EA9B1B09160E49706E28328C4CF1BF0A52C01F6814A37)
 
 ## 设置圆点导航点间距
 
@@ -694,7 +694,7 @@ export struct SwiperIgnoreComponentSize {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/XK4KfcdKRQCQuED8kvmuqA/zh-cn_image_0000002810363570.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=80FCA3597CFA46BA962309148841C2FFDF67C67E28F5D420EC81C071835280C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/VobcL7_FQzaFXfgKQe5SFA/zh-cn_image_0000002840624569.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=71E785210BE092825DFE1DC443C300B250245D3F16BB9D779B28D33E82523B2B)
 
 ## 保持可见内容位置不变
 
@@ -797,7 +797,7 @@ export struct SwiperVisibleContentPosition {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/3c26eTg8RyK0fX0XboWvwQ/zh-cn_image_0000002838523469.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F375C0E210DBFA78EFB5D9CDFD0C81F6E99704F35B4AF2265481704FCA84414)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/wxknqT4kR1aBND3APGBWKA/zh-cn_image_0000002812584718.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=57CBAA3CD7145B4AF0F69184330FB17661439AB82A03B1877A359854DD8BE844)
 
 ## 示例代码
 

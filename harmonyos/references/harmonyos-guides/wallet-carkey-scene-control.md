@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-carkey
 title: 使用车钥匙
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 数字车钥匙 > 开发场景 > 使用车钥匙
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:53+08:00
+scraped_at: 2026-12-25T08:00:44+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:cc2a912369be716ce2510bc608a00d2134f107e9b9b3c024e41342baf6fdde93
+content_hash: sha256:cda98702798605adc048d61766073bcf31a4e32fb2237684c255bcad24687177
 ---
 
 用户可在车主App中查看钥匙连接状态，执行开锁、闭锁、开启后备箱等远程车控操作。车控操作的超时时间由车主App自行控制。
@@ -21,7 +21,7 @@ content_hash: sha256:cc2a912369be716ce2510bc608a00d2134f107e9b9b3c024e41342baf6f
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/E_3pvpLvSA-d3d6zCnGitA/zh-cn_image_0000002838485131.png?HW-CC-KV=V1&HW-CC-Date=20261218T232853Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD2777BF81681B597040753C9913AFC967FD8D799A82913EFD65C573DE8F0A0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/pjPv_9E7ST2_gUuWo5idHQ/zh-cn_image_0000002840746195.png?HW-CC-KV=V1&HW-CC-Date=20261225T000044Z&HW-CC-Expire=31536000000&HW-CC-Sign=935646C0A2606D9BB207DF8CE97E1E5F503536B25C020D730C6B1315815E5921)
 
 ## 开发流程
 

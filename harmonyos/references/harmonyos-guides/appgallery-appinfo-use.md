@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appgallery-ap
 title: 实现应用图标动态切换
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > 图标管理服务 > 实现应用图标动态切换
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:30+08:00
+scraped_at: 2026-12-25T08:00:25+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:d000e03e8f8f819864d7d2415246a05415b98faa614d794fa361510d38817e91
+content_hash: sha256:6e7e45851bbb256734d68a6fc440d2be9fe71f81a11437160748ca210261f96a
 ---
 
 AppGallery Kit为使用动态图标的应用客户端提供查询动态图标信息、切换动态图标、恢复默认图标功能。
@@ -28,7 +28,7 @@ AppGallery Kit为使用动态图标的应用客户端提供查询动态图标信
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/epWXe4edRIS1hwR-tQkZ1w/zh-cn_image_0000002838524663.png?HW-CC-KV=V1&HW-CC-Date=20261218T232830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AA3A31B1B2CB8CABBC6D3F09322AD6E8A1F974762CBA9478680EE2C3919CE19)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/_DgehAg_TG2rt6HpOTL_2w/zh-cn_image_0000002812585910.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A5C598D67DC640BA2608EEAAFF9C586A763CC707000BA7E9EDB45F5F95B72BD)
 
 ### 查询动态图标信息
 

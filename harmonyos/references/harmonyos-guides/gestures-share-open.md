@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gestures-shar
 title: 打开设备侧隔空传送开关
 breadcrumb: 指南 > 应用服务 > Share Kit（分享服务） > 隔空传送 > 打开设备侧隔空传送开关
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:52+08:00
+scraped_at: 2026-12-25T08:00:43+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:1d7b79dca11872666281ea19fdd3a3a4b1cebffc7b8ff09681595f6d0191dcd6
+content_hash: sha256:ac2f09d5ccc591c0d193e9a3bd1154bfd245299f4daa77cb1948fffcdd23bd94
 ---
 
 使用隔空传送功能前，需要先打开隔空传送开关。
 
 开启路径：设置 > 系统 > 快捷启动和手势 > 隔空传送。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/OIcXwN-ASuqQBzhm0OefwQ/zh-cn_image_0000002810365192.png?HW-CC-KV=V1&HW-CC-Date=20261218T232852Z&HW-CC-Expire=31536000000&HW-CC-Sign=919E1E9482B1256B0F46833B0083D50F1A78B1893A2D3BC951151C7E1363C769)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/fxPPQ8n9Q52yUlELgVOLfg/zh-cn_image_0000002840626193.png?HW-CC-KV=V1&HW-CC-Date=20261225T000043Z&HW-CC-Expire=31536000000&HW-CC-Sign=81A2DD20A1F1EE42375CE543024BD52FDE2A1D4D795094B7D56FD6D25B427FA1)
 
 ## 隔空传送与隔空截屏的联动
 
@@ -26,4 +26,4 @@ content_hash: sha256:1d7b79dca11872666281ea19fdd3a3a4b1cebffc7b8ff09681595f6d019
 
 用户可手动勾选“保存截屏至本机”，则传送的同时截屏图片会被保存至图库。系统会记录本次选择结果，并作为下次操作的默认值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/PbBPlLTnQQ683OaZtsNLpg/zh-cn_image_0000002838525091.png?HW-CC-KV=V1&HW-CC-Date=20261218T232852Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4844CA19B5BC9FB3745E99CDBB35866D5FF84E44070396669015CACE8DE534E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/AzztogeyReCPuyUPYkKyIQ/zh-cn_image_0000002812586338.png?HW-CC-KV=V1&HW-CC-Date=20261225T000043Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AB16D4A4B64AF89D55C1AC70C0533FEFB151D95547D5A258A3A30795F8B70D4)

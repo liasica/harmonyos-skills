@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-c
 title: switch
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Lite） > 基础组件 > switch
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:13+08:00
+scraped_at: 2026-12-25T08:02:40+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:5d7a7724ff9c501510001827f4bee3fb23139911c728dddcead3d692006815f7
+content_hash: sha256:a4239cf7a67d8361878e9c288533be574dcf1f210a7734e404b5a1cdf651bd9c
 ---
 
 开关选择器，通过开关，开启或关闭某个功能。
@@ -100,4 +100,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/QyxbCm2FTWK7hPJFl9QPjg/zh-cn_image_0000002810366556.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233113Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C56BF85E4E38FB13D6018725B6F0E55A17205FBBFD18E476CBF78F731073B46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/MXBp-ZEOQVuRoS6Wcfg0-w/zh-cn_image_0000002840627573.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000240Z&HW-CC-Expire=31536000000&HW-CC-Sign=97297FC4F85A663750E6D6C5C831384CFE683FEF6188F748BE95114A77F4B221)

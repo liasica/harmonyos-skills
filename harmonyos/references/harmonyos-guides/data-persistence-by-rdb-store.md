@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-persiste
 title: 通过关系型数据库实现数据持久化 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 应用数据持久化 > 通过关系型数据库实现数据持久化 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:03+08:00
+scraped_at: 2026-12-25T07:59:11+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:001fd001de91572123b3c319274334d60c02e2bf819fa02ddfbab2d5b77a87c2
+content_hash: sha256:d7535601e1b82c3a06bdbeef74b771e3b19732f0cd08478ad128dd4700b67ac9
 ---
 
 ## 场景介绍
@@ -30,7 +30,7 @@ content_hash: sha256:001fd001de91572123b3c319274334d60c02e2bf819fa02ddfbab2d5b77
 
 **图1** 关系型数据库运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/RatQEFe4SQu4AW4ETL_o3Q/zh-cn_image_0000002838522903.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BDC96535284DFA4BA1372D251DBE3EFA8E231FDDBC9168F747572A5964BCB7B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/y5xdYru2Re-3fWLi9gjJFg/zh-cn_image_0000002812584154.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235911Z&HW-CC-Expire=31536000000&HW-CC-Sign=43A5709DCF64E528121752A43A7C0D6F162F050679D48CA827BB99B627C6953A)
 
 ## 约束限制
 

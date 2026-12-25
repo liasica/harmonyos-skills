@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 状态管理错误码
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > 错误码 > UI界面 > 状态管理错误码
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:16+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:c6e42de322743de6917e794c8594c6d1e714efac289ffd9f57b5e0f3107a3181
+scraped_at: 2026-12-25T08:03:00+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:0701bd9e37be1f3b6a545381ef099d876b177105abe2a96acb919a66283c766c
 ---
 
 **说明** 
@@ -16,7 +16,7 @@ content_hash: sha256:c6e42de322743de6917e794c8594c6d1e714efac289ffd9f57b5e0f3107
 
 **错误信息**
 
-The target is not a custom component instance or V2 class instance.
+addMonitor/clearMonitor failed because the target is illegal. The target must be an instance of @ObservedV2 (with at least one @Trace inside) or @ComponentV2.
 
 **错误描述**
 
@@ -33,7 +33,7 @@ The target is not a custom component instance or V2 class instance.
 
 确保addMonitor/clearMonitor的目标对象合法，详情请参见[addMonitor/clearMonitor开发指南](../harmonyos-guides/arkts-new-addmonitor-clearmonitor.md#限制条件)。
 
-## 130001 addMonitor/clearMonitor非法路径
+## 130001 addMonitor/clearMonitor/@SyncMonitor非法路径
 
 **错误信息**
 
@@ -41,7 +41,7 @@ The path is invalid.
 
 **错误描述**
 
-addMonitor/clearMonitor的路径参数不合法。
+addMonitor/clearMonitor/@SyncMonitor的路径参数不合法。
 
 **可能原因**
 
@@ -49,7 +49,7 @@ addMonitor/clearMonitor的路径参数不合法。
 
 **处理步骤**
 
-确保addMonitor/clearMonitor的路径合法，详情请参见[addMonitor/clearMonitor开发指南](../harmonyos-guides/arkts-new-addmonitor-clearmonitor.md#限制条件)。
+确保addMonitor/clearMonitor/@SyncMonitor的路径合法，详情请参见[addMonitor/clearMonitor开发指南](../harmonyos-guides/arkts-new-addmonitor-clearmonitor.md#限制条件)和[@SyncMonitor装饰器](../harmonyos-guides/arkts-new-syncmonitor.md)。
 
 ## 130002 addMonitor/clearMonitor非法回调方法
 

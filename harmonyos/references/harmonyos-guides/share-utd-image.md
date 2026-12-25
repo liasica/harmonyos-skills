@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/share-utd-ima
 title: 分享图片
 breadcrumb: 指南 > 应用服务 > Share Kit（分享服务） > 系统分享 > 常见分享场景 > 分享图片
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:52+08:00
+scraped_at: 2026-12-25T08:00:43+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:d25331ca583c106c40d8b28ec9a8d4629977f1009cca82b86775e581573785e1
+content_hash: sha256:3c287c95e75776bfde5541518a838fe7f149c61fa8fa77efa2cdbb7cdf4e0314
 ---
 
 图片类型分享支持将一张或多张图片分享到目标设备/目标应用。
@@ -13,7 +13,7 @@ content_hash: sha256:d25331ca583c106c40d8b28ec9a8d4629977f1009cca82b86775e581573
 * 目标设备接收时，图片会保存到图库中。
 * 目标应用接收时，可便捷的处理图片内容。例如：将一张图片分享给畅连，发送给畅连好友。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/K1SnRcTYT0W9VkFG9DkgyQ/zh-cn_image_0000002810525174.png?HW-CC-KV=V1&HW-CC-Date=20261218T232852Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AF5EA0736B4D53CCB252CDB26954F447E066A2A0B9392B1493D2CF68CE48217)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/I98oSMsVTlaXe4swSWfK5Q/zh-cn_image_0000002812746328.png?HW-CC-KV=V1&HW-CC-Date=20261225T000043Z&HW-CC-Expire=31536000000&HW-CC-Sign=20E1E429338C40573C0923E62C7DB116D46A9DF14F04E369C138603E32D2D654)
 
 ## 开发步骤
 

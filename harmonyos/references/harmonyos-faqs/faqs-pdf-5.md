@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-pdf-5
 title: PdfView能否获取目录
 breadcrumb: FAQ > 应用服务开发 > PDF文档解析服务（PDF Kit） > PdfView能否获取目录
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:46+08:00
-doc_updated_at: 2026-06-26
+scraped_at: 2026-12-25T08:08:05+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:cf4b40a9d0c997a331dce2fa345c5d856ac473b3dc1e16fc454c487a91460e83
 ---
 

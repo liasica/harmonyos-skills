@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-resource-
 title: 自定义页面请求响应
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页加载与浏览记录 > 自定义页面请求响应
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:26+08:00
+scraped_at: 2026-12-25T07:59:32+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:1e74071f58e84ae008ab2d360fe436dfdb642c77efd8bb70a780a94db2e305a2
+content_hash: sha256:165545a3890d40a025d9399df707e837a371443a27a08b8cb79b03d8e3f7a051
 ---
 
 Web组件支持在应用拦截到页面请求后自定义响应请求能力。开发者通过[onInterceptRequest()](../harmonyos-references/arkts-basic-components-web-events.md#oninterceptrequest9)接口来实现自定义资源请求响应。自定义请求能力可以用于开发者自定义Web页面响应、自定义文件资源响应等场景。
@@ -74,7 +74,7 @@ Web网页上发起资源加载请求，应用层收到资源请求信息。应�
   ```
 * 被拦截后的页面
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/67vBBXURQwmAYLwrMjpV9g/zh-cn_image_0000002810364016.png?HW-CC-KV=V1&HW-CC-Date=20261218T232726Z&HW-CC-Expire=31536000000&HW-CC-Sign=670E1FA4AC9C1F14E053519BFCD8B58A64D3D2E39D604518AAA9DFE144384449)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/qde0QlHZSgeiBCanLbCvoQ/zh-cn_image_0000002840625013.png?HW-CC-KV=V1&HW-CC-Date=20261224T235931Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CAD0AEA84E55F3274E7F81A71A20822876BEE1BF68DA2350FB0151F36385355)
 
 为自定义的JavaScript请求响应生成CodeCache：自定义请求响应的资源类型如果是JavaScript脚本，可以在响应头中添加“ResponseDataID”字段，Web内核读取到该字段后会为该JS资源生成CodeCache，加速JS执行，并且ResponseData如果有更新时必须更新该字段。不添加“ResponseDataID”字段的情况下默认不生成CodeCache。
 
@@ -168,4 +168,4 @@ Web网页上发起资源加载请求，应用层收到资源请求信息。应�
   ```
 * 被拦截后的页面
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/tZFKJl7JRBS99paWoEfpKA/zh-cn_image_0000002838523913.png?HW-CC-KV=V1&HW-CC-Date=20261218T232726Z&HW-CC-Expire=31536000000&HW-CC-Sign=B84A7B24E111F6E6B3D4E178CB5D91CC3AB96CCA1BC3EFBA23791BC551C192D5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/xMxtFFaQR_SF1s54eB4chQ/zh-cn_image_0000002812585160.png?HW-CC-KV=V1&HW-CC-Date=20261224T235931Z&HW-CC-Expire=31536000000&HW-CC-Sign=9317AD8FE0B2C610D2E46E8BB06BC6DEFFD9517D0AA04C463829F5D57CF42504)

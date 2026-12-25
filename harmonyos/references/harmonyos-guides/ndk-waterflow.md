@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-waterflow
 title: 使用瀑布流
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (基于NDK构建UI) > 使用列表与网格 > 使用瀑布流
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:20+08:00
+scraped_at: 2026-12-25T07:59:26+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:9524fb4e318e2cfb58f041b0279355c4149e42b27822214f96e4c5ce26dc6b19
+content_hash: sha256:38391d21ffd8a441c9f6ab37b3472f66cb4c064d8f11da8fac98aebd478c63e0
 ---
 
 ArkUI开发框架在NDK接口提供了瀑布流容器组件，通过瀑布流自身的排列规则，将不同大小的"项目"自上而下如瀑布般紧密布局。
@@ -406,4 +406,4 @@ inline std::shared_ptr<ArkUIWaterflowNode> CreateWaterflowExample(napi_env env)
 #endif // MYAPPLICATION_CREATEWATERFLOWEXAMPLE_H
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/HnEgDn9HSa-lST1g7VhH8A/zh-cn_image_0000002838483765.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232719Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C14122388E206EA18270EFCEA2B47588A77480A8555DF294BFD06F2036404B9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/F-yAafR0TNOgSJtqw8UGaA/zh-cn_image_0000002840744827.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235926Z&HW-CC-Expire=31536000000&HW-CC-Sign=3941244DDAE7C2321DB9E5846FE51CC0F1C4E2343A0990FAD57720F9770B8E42)

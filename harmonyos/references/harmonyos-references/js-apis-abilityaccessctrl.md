@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.abilityAccessCtrl (程序访问控制管理)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 通用能力的接口(推荐) > @ohos.abilityAccessCtrl (程序访问控制管理)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:29:53+08:00
+scraped_at: 2026-12-25T08:01:34+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:c2c2a456ac9640537d302ec54fd64523630260124418342b20edb35235f0d180
+content_hash: sha256:fefa13e4e6a574eba50c87a46e3ceafca932bc09675ebc893b3d8ae846432a17
 ---
 
 程序访问控制提供应用程序的权限校验和管理能力，支持应用在访问受保护资源前进行权限状态判断、运行时授权申请、设置页授权引导和权限状态变化监听。权限分为system\_grant（系统自动授权）、user\_grant（需用户手动授权）和[manual\_settings](../harmonyos-guides/app-permission-mgmt-overview.md#manual_settings手动设置授权)（手动设置授权）三类，应用需在配置文件中声明所需权限。权限管理机制详见[应用权限管控概述](../harmonyos-guides/app-permission-mgmt-overview.md)。
@@ -40,7 +40,7 @@ content_hash: sha256:c2c2a456ac9640537d302ec54fd64523630260124418342b20edb35235f
 
 * **[AtManager](js-apis-abilityaccessctrl.md#atmanager)：** 程序访问控制管理类，提供权限校验、权限弹窗申请、设置页授权引导和权限状态监听等能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/JYtFYFX5Q5y_sCPeaD7Ktw/zh-cn_image_0000002810525434.png?HW-CC-KV=V1&HW-CC-Date=20261218T232952Z&HW-CC-Expire=31536000000&HW-CC-Sign=E096257B2182F6F92A3367CD423CFEF470035DD84BFE711C0E7A5A08B9E5C0FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/My0iiTWkTJGm0BtUVrzYmw/zh-cn_image_0000002812746590.png?HW-CC-KV=V1&HW-CC-Date=20261225T000133Z&HW-CC-Expire=31536000000&HW-CC-Sign=4508A0BD038EA80660813203C34F84C77D73DCB903287EA49E125CF83C73EBD5)
 
 ### API组合使用关系说明
 
@@ -391,7 +391,7 @@ requestPermissionsFromUser(context: Context, permissionList: Array<Permissions>,
 
 如果用户拒绝授权，将无法通过此接口再次拉起授权弹窗。开发者可引导用户前往系统设置界面手动授权，或调用[requestPermissionOnSetting](js-apis-abilityaccessctrl.md#requestpermissiononsetting12)拉起权限设置弹窗，引导用户完成授权。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/F5gfzy5PSwWd2phuCjgN6w/zh-cn_image_0000002838485367.png?HW-CC-KV=V1&HW-CC-Date=20261218T232952Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E05FBCD8B7A684A9212B804A4D510A33FEB5C11615A2048D72B8C4C0F192691)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/-0d2dnDOTuOz1986EnomSA/zh-cn_image_0000002840746431.png?HW-CC-KV=V1&HW-CC-Date=20261225T000133Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5D790195BE01B2641DAB5F84E69B4524EDF8117E71A4A0893F6CCBCF3CA2A24)
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -520,7 +520,7 @@ requestPermissionOnSetting(context: Context, permissionList: Array<Permissions>)
 
 在调用此接口前，应用需要先调用[requestPermissionsFromUser](js-apis-abilityaccessctrl.md#requestpermissionsfromuser9)。如果用户已在首次弹窗中授权，则调用当前接口不会拉起授权弹窗。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/wu8hYWU8RYa0WVjHRDvwxQ/zh-cn_image_0000002810365440.png?HW-CC-KV=V1&HW-CC-Date=20261218T232952Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A334DC75B2567722C6CCECC49DF943DD7F9E29C1815182F01DED3328BAB2129)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Ceonb7RZS42voR-A-kUbjg/zh-cn_image_0000002840626441.png?HW-CC-KV=V1&HW-CC-Date=20261225T000133Z&HW-CC-Expire=31536000000&HW-CC-Sign=E098DB405B6763F99DF5ABBCB739208B8FA63CC8E0AB57F2D44F0207386071CB)
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -584,7 +584,7 @@ requestGlobalSwitch(context: Context, type: SwitchType): Promise<boolean>
 
 当应用需要使用相机、麦克风或定位等需要全局开关管控的功能时，如果对应的全局开关被关闭，应用可拉起此弹窗请求用户开启对应功能。如果当前全局开关的状态为开启，则不拉起弹窗。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/E6YipnGfScCSPR7qJFgNPg/zh-cn_image_0000002838525339.png?HW-CC-KV=V1&HW-CC-Date=20261218T232952Z&HW-CC-Expire=31536000000&HW-CC-Sign=907A34ECE45BE30943A12BA1EABD0D104E251228754AB7530DFD8B182FAB9C6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/klkLWGAzRbqtQHIK4APefw/zh-cn_image_0000002812586586.png?HW-CC-KV=V1&HW-CC-Date=20261225T000133Z&HW-CC-Expire=31536000000&HW-CC-Sign=1286FFD5986ED2952DB6227C9DE06C31ACC75D6601EB1DEA1C00F5814BEEB4B0)
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 

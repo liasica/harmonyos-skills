@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigat
 title: Navigation子页面
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 设置组件导航和页面路由 > 组件导航(Navigation) (推荐) > Navigation子页面
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:12+08:00
+scraped_at: 2026-12-25T07:59:20+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:c9e030eb9a0edbee290a743a8250c97e4ea7629d7374a0e854a6ec7132356d37
+content_hash: sha256:62fd747a022b971c498bf0f89867d6c9ae30b34d72946f7d0c6391949022eb78
 ---
 
 [NavDestination](../harmonyos-references/ts-basic-components-navdestination.md)是Navigation子页面的根容器，用于承载子页面的特殊属性和生命周期。NavDestination可以配置独立的标题栏、菜单栏与工具栏等属性，使用方法与Navigation一致。NavDestination还支持通过mode属性设置不同的显示模式，以适应不同页面的需求。
@@ -79,7 +79,7 @@ NavDestination提供了两种类型。
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/2Ub0zF9rQIq2bW5DGiZAQQ/zh-cn_image_0000002810523318.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=297C5FB2BCE4EDACC5D93ED9E72DDB90E69178BCB4998D75BD92F5E6850A72EF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/PKvAvLbNQwST6zxgLUrh7A/zh-cn_image_0000002812744472.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=F25FA010B6138D73EA6C04B51C47BBC0874C7C08A063161DE0E6485EB115FA7E)
 
 ## 页面生命周期
 
@@ -87,7 +87,7 @@ NavDestination提供了两种类型。
 
 生命周期时序如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/YImixeBDS0OZ4DvVQAqZag/zh-cn_image_0000002838483251.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=42BE367ADAAAD862186F0D8FFBECF6AE1BF22A90E2DA98BA79ACAFCA52A59D6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/Ql16iwcoRQmrnOXr8IUkTg/zh-cn_image_0000002840744317.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DB1A82D1A1D0904D268557EF0061D8C80E4B64167AA20439A89ED7D120A8A87)
 
 * **[aboutToAppear](../harmonyos-references/ts-custom-component-lifecycle.md#abouttoappear)**：在创建自定义组件后，执行其build()函数之前执行（NavDestination创建之前），允许在该方法中改变状态变量，更改将在后续执行build()函数中生效。
 * **[onWillAppear](../harmonyos-references/ts-basic-components-navdestination.md#onwillappear12)**：NavDestination创建后，挂载到组件树之前执行，在该方法中更改状态变量会在当前帧显示生效。

@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-local
 title: 场景体验
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 位置推荐方案 > 场景体验
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:00+08:00
+scraped_at: 2026-12-25T08:00:49+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:5aa26801c0ea074966015995d2cbd1d703da166c5355232c4d1ebe5c94d5875d
+content_hash: sha256:cc92f778bd91dda6bb963ca2dfe71d64eb8707c2b8fc07d4a0c979ff6e486cb7
 ---
 
 ## 典型场景
 
 华为意图框架位置感知推荐能力主要支持室内位置推荐、室外近场位置推荐、跨域位置推荐等高确定性场景，结合华为智慧决策能力，在小艺建议入口推荐更贴心、更及时、更满足用户诉求的场景卡片。场景示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/rkV9tRXJQ_q5yIc485zKlg/zh-cn_image_0000002810525312.png?HW-CC-KV=V1&HW-CC-Date=20261218T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=4485DA7783C16C6E6A0729E5A3FBA9D2C9484166E72F53C6C40DFD95F6FC34D7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Dt2ArVLcTF-6l3NY5RlwEg/zh-cn_image_0000002812746468.png?HW-CC-KV=V1&HW-CC-Date=20261225T000049Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E7ADCDFCFD4E94B059A9E6E799C084A06427CDE0D3A3854B3328FA87559E081)
 
 | 推荐类型 | 能力概述 | 适用场景 |
 | --- | --- | --- |
@@ -28,4 +28,4 @@ content_hash: sha256:5aa26801c0ea074966015995d2cbd1d703da166c5355232c4d1ebe5c94d
 
 **卡片模板参考：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/WIq9tztDSh65ZvA94yqnKA/zh-cn_image_0000002838485245.png?HW-CC-KV=V1&HW-CC-Date=20261218T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=39E4AB20E2DA4A97DC24DDAFCE26662F037A85B16038D7F019CE725C266A2037)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/0I2XivEXTRqWL8Bb6jhBNw/zh-cn_image_0000002840746309.png?HW-CC-KV=V1&HW-CC-Date=20261225T000049Z&HW-CC-Expire=31536000000&HW-CC-Sign=2810A0C067195170AAEDE1BD05ED50520F6ACD9A9B5A395B3A10A5FDDE5F7DFF)

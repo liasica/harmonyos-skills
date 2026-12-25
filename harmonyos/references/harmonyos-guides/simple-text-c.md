@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/simple-text-c
 title: 简单文本绘制与显示（C/C++）
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 文本 > 文本绘制与显示 > 简单文本绘制与显示（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:23+08:00
+scraped_at: 2026-12-25T08:00:19+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:76cc4efb6ab0b85bf2b57bb72b035552cae8e5e712c721260204d9b38f88bbae
+content_hash: sha256:6c723c11a2c008d32a13a5c1955750510a36a85b2c85f9a0e6a6e06510ddf4cd
 ---
 
 ## 场景介绍
@@ -80,4 +80,4 @@ content_hash: sha256:76cc4efb6ab0b85bf2b57bb72b035552cae8e5e712c721260204d9b38f8
 
 ## 效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/qA2gx9vATuud-9n4lZaI7w/zh-cn_image_0000002810524644.png?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=447FF80AEF26DE79A7EC6D68AA4C57E94289FD80375384B6799591F440AB0D80)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/HmPNhgc4TT-EB3DUwi0vJw/zh-cn_image_0000002812745796.png?HW-CC-KV=V1&HW-CC-Date=20261225T000018Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4202D463147D9D9E76F637F9CF3ECF4E66B0526F981805F727F49583D3CA241)

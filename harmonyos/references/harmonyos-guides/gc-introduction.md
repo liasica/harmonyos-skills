@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gc-introducti
 title: GC垃圾回收
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS运行时 > GC垃圾回收
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:06+08:00
+scraped_at: 2026-12-25T07:59:15+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:95a5c42ee733e6fba992843f99f4e214acf0d00c363f02096c959a029700e961
+content_hash: sha256:a30126484182f734287e84a6d8c3f0b7a1b90077dc4ee7159ef26205e9b542ed
 ---
 
 GC（全称 Garbage Collection），即垃圾回收。在计算机领域，GC是指识别并释放内存中的不再使用的对象，以回收内存空间。目前广泛使用的编程语言实现的GC算法主要分为两大类：引用计数和对象追踪（即Tracing GC）。
@@ -48,7 +48,7 @@ function main() {
 
 **对象追踪**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/9lqRo9bQSba_l8Pv6k64TA/zh-cn_image_0000002838482951.png?HW-CC-KV=V1&HW-CC-Date=20261218T232706Z&HW-CC-Expire=31536000000&HW-CC-Sign=F626E0EAFD689F2DBA1E2A6F6DBADB59C108D42DD3644346C19CEBFFAD11823A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/LwkXCFptSY2PIj0tXAGHSg/zh-cn_image_0000002840744017.png?HW-CC-KV=V1&HW-CC-Date=20261224T235914Z&HW-CC-Expire=31536000000&HW-CC-Sign=49B2E76B86996E3E7FA91553CC61CE7EACBB56430B4C9EDB5DF5E6FACE54DFAA)
 
 根对象包括程序运行中的栈内对象和全局对象等当前时刻一定存活的对象。从根对象开始，通过引用链可以访问到的所有对象（可达对象）也是存活的。通过遍历可以找到所有存活对象。如图所示，从根对象开始遍历，所有可达对象标记为蓝色，即为活对象。剩下的不可达对象标记为黄色，即为垃圾。
 
@@ -63,7 +63,7 @@ function main() {
 
 **标记-清扫回收**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/8mG6CxtKSzWo_rgyP8w6kA/zh-cn_image_0000002810363024.png?HW-CC-KV=V1&HW-CC-Date=20261218T232706Z&HW-CC-Expire=31536000000&HW-CC-Sign=36595576DCA66B1EC9C418CFFBD524FFF3D12343BECAE7B266BD76D0AA10496E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/efT3GZrSQvyG2lma-98Yyw/zh-cn_image_0000002840624023.png?HW-CC-KV=V1&HW-CC-Date=20261224T235914Z&HW-CC-Expire=31536000000&HW-CC-Sign=88FD248F617716EF7499099EA54B02649EB0A779A2F915C415AB1E6DB4309399)
 
 完成对象图遍历后，删除不可达对象内容，并将其放入空闲队列，以便下次对象分配。
 
@@ -71,7 +71,7 @@ function main() {
 
 **标记-复制回收**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/rAqE0-ZrThOM_ADzgksPaA/zh-cn_image_0000002838522923.png?HW-CC-KV=V1&HW-CC-Date=20261218T232706Z&HW-CC-Expire=31536000000&HW-CC-Sign=8094E383802772AE0F9272E381EF15DDE2C238EFB00584E07F72241688ED5E77)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/v6ZPisScSKGH6ufl-d89mA/zh-cn_image_0000002812584174.png?HW-CC-KV=V1&HW-CC-Date=20261224T235914Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F66533E181DA301EF2C58AD2C2FA7845445652A464D1E9CE042939521ED8F1C)
 
 遍历对象图时，将可达对象复制到新内存空间。遍历完成后，回收旧内存空间。
 
@@ -79,7 +79,7 @@ function main() {
 
 **标记-整理回收**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/G0m3ssGsQcyhj3_cGLf6Zw/zh-cn_image_0000002810523018.png?HW-CC-KV=V1&HW-CC-Date=20261218T232706Z&HW-CC-Expire=31536000000&HW-CC-Sign=90E286D6799BE8662B60C2DE214135CB0FAFBFB1D342E0D7AB56C8B681B90D48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/cb0z2LtwSsuUCDzAeLQIog/zh-cn_image_0000002812744176.png?HW-CC-KV=V1&HW-CC-Date=20261224T235914Z&HW-CC-Expire=31536000000&HW-CC-Sign=61BA20DD22D7806F05A2D42BDDCA7701168F0D51B0BF1388E49FD1920373B9C6)
 
 完成对象图遍历后，将可达对象（蓝色）复制到本区域或指定区域的头部空闲位置，然后将已复制的对象回收整理到空闲队列中。
 
@@ -94,7 +94,7 @@ HPP GC（High Performance Partial Garbage Collection），即高性能部分垃�
 
 ArkTS运行时采用传统的分代模型，将对象进行分类。大多数新分配的对象会在一次GC后被回收，而大多数经过多次GC后依然存活的对象会继续存活。ArkTS运行时将对象划分为年轻代和老年代对象，并分配到不同空间。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/ee83H7hOTUWsRg8n_nyzmw/zh-cn_image_0000002838482953.png?HW-CC-KV=V1&HW-CC-Date=20261218T232706Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D4EA2193F0FAF87032B4728DEB85F2F3AC86C266D8E9924CC6ECFAAA8000949)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/58xg04VgSwOreLeUFMS_yw/zh-cn_image_0000002840744019.png?HW-CC-KV=V1&HW-CC-Date=20261224T235914Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB98AAE751474020A916A97C7C98049EB1830812C42BA703CFEEF06B4AF832E3)
 
 ArkTS运行时将新分配的对象直接分配到年轻代（YoungSpace，又称SemiSpace）的From空间。经过一次GC后依然存活的对象，会移动到To空间。经过再次GC后依然存活的对象，会被移动到老年代（OldSpace）。
 
@@ -124,7 +124,7 @@ HPP GC流程中引入了大量的并发和并行优化，以减少对应用性�
 
 ## GC流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/x8Uepo5gR8m8agmkDtpJfw/zh-cn_image_0000002810363026.png?HW-CC-KV=V1&HW-CC-Date=20261218T232706Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC38896D580AFF42336C9496D2924E3176B7A58F1569D9BD74D53F8713921CD9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/vaio3Iz9S06thKjYQcyBIQ/zh-cn_image_0000002840624025.png?HW-CC-KV=V1&HW-CC-Date=20261224T235914Z&HW-CC-Expire=31536000000&HW-CC-Sign=0053190F390EFA9BB0DF0DEB068EE81F3E7628F0FE7D1658D5CB2158FB89D21B)
 
 ### HPP GC的类型
 
@@ -219,7 +219,7 @@ Heap包含两种类型：LocalHeap和SharedHeap。LocalHeap是应用进程中每
 
 ### LocalHeap结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/GWFNGQ-HQKWFv7ANVHva5A/zh-cn_image_0000002838522925.png?HW-CC-KV=V1&HW-CC-Date=20261218T232706Z&HW-CC-Expire=31536000000&HW-CC-Sign=42CCBA99283E22CB7D91A6F66673DBE0438D5AFED0CD4CCB20E94677B10C4901)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/ae94H80JTEO_d7tIxyvQLg/zh-cn_image_0000002812584176.png?HW-CC-KV=V1&HW-CC-Date=20261224T235914Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CBC6063A1147704BBD47B5BB8123D70122C5C8F2F6E0B4C091191370ACD13F8)
 
 * YoungSpace：年轻代（Young Generation），又称SemiSpace，存放新创建出来的对象，存活率低，主要使用半空间复制算法进行内存回收。
 * OldSpace：老年代（Old Generation），存放年轻代多次回收仍存活的对象会被移动到该空间，根据场景混合多种算法进行内存回收。
@@ -312,7 +312,7 @@ Heap中生成两个SemiSpace，供复制使用。
 
 ### SharedHeap结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/ZvuGSveWQ5y6DRsVQgVO5w/zh-cn_image_0000002810523020.png?HW-CC-KV=V1&HW-CC-Date=20261218T232706Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A6F81ECA0CD79754BB623CCB524A9BB4C9C59E01A2909CE27A676AB3CCF1CE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/SHCQVG5BRoyM0DU15_Bzfw/zh-cn_image_0000002812744178.png?HW-CC-KV=V1&HW-CC-Date=20261224T235914Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D9C5850F36134A5E2A1C997963D5AD06F78F0632671563D95B08BD654141F12)
 
 * SharedOldSpace：共享堆老年代空间，存放一般的共享对象。
 * SharedHugeObjectSpace：共享堆大对象空间，使用单独的Region存放一个大对象的空间。
@@ -369,7 +369,7 @@ Smart GC是一种智能GC抑制机制，在冷启动场景和性能敏感场景�
 
 **交互流程**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/KQ2OtVxUQ6ODCl1pIH32EQ/zh-cn_image_0000002838482955.png?HW-CC-KV=V1&HW-CC-Date=20261218T232706Z&HW-CC-Expire=31536000000&HW-CC-Sign=15056C66BDAF215734D090B233E2709E23CE461C20958039630EAA3C063D3776)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/r9yNKA4NQYyl4tHkjYk61g/zh-cn_image_0000002840744021.png?HW-CC-KV=V1&HW-CC-Date=20261224T235914Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFDC371C4A86F8CC56CC1E959EF22D296176C06575D806841897C3F31EA1F6DF)
 
 ## 日志解释
 

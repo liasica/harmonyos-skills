@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/preview-kit-faq
 title: 如何实现通过文件选择器（FilePicker）选择文件进行预览
 breadcrumb: FAQ > 应用服务开发 > 通用文件预览服务（Preview Kit） > 常见问题 > 如何实现通过文件选择器（FilePicker）选择文件进行预览
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:10:02+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:fa97273748dd17266f72f9027d99ed6caeb052506bc5e283ba74f8ab17ea573c
+scraped_at: 2026-12-25T08:08:10+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:7d455e93b137489d299cece23bf865355ab8bedda709e636a4a4599d68cf2420
 ---
 
 **Q：使用文件选择器（FilePicker）选择文件进行预览时报预览失败，如何解决？**
@@ -56,7 +56,7 @@ content_hash: sha256:fa97273748dd17266f72f9027d99ed6caeb052506bc5e283ba74f8ab17e
      }
    }
    ```
-3. 通过filePreview.[canPreview](../harmonyos-references/preview-arkts.md#canpreview)判断文件是否可以预览，通过filePreview.[openPreview](../doccenter-capabilities/api/preview-arkts.md#openpreview)打开预览窗口。
+3. 通过filePreview.[canPreview](../harmonyos-references/preview-arkts.md#canpreview)判断文件是否可以预览，通过filePreview.[openPreview](../doccenter-references/api/preview-arkts.md#openpreview)打开预览窗口。
 
    ```ts
    // 根据文件的uri判断文件是否可以预览

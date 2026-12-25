@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uniform-data-
 title: 标准化数据结构 (C/C++)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 标准化数据定义 > 标准化数据结构 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:02+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:2b8274d621f028284e5ddbb1c2473162a840b402c682653f3cbde615a3bb6e5c
+scraped_at: 2026-12-25T07:59:11+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:55d7dd0b944d4ed12bb38420e15c9666373adfb907f909ebfc028b66689055d7
 ---
 
 ## 场景介绍
@@ -120,7 +120,7 @@ OH_UdsPlainText_Destroy(plainText2);
 ## fileUri类型的数据结构的使用
 
 1. 创建fileUri类型的数据结构。
-2. 设置fileUri中的URL和描述信息。
+2. 设置fileUri中的URL和文件类型信息。
 3. 创建OH\_UdmfRecord对象，并向OH\_UdmfRecord中添加fileUri类型数据。
 4. 获取fileUri数据。
 5. 使用完成后销毁指针。

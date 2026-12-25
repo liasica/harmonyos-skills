@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-g
 title: 设置游戏实况窗后台保活（ArkTS）
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 游戏场景感知（可选） > 开发指导（ArkTS） > 设置游戏实况窗后台保活（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:35+08:00
+scraped_at: 2026-12-25T08:00:29+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:da6a0e3f3a83432b84a49591c4baf8e87aa657bfc43d3491631d442e569eb488
+content_hash: sha256:b8ca8df76bc84454dae638d46c6de9938df1ac7cbb1aa98658afdfc1ea8c657f
 ---
 
 从API版本26.0.0开始，游戏场景感知服务支持实况窗后台保活能力；从API版本26.0.1开始，游戏场景感知实况窗后台保活能力支持本地调试。当游戏切换到后台时，游戏继续运行并上报当前游戏场景信息，通过对应场景ID配置的实况窗内容展示当前游戏状态。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/uf9h1pFHTW2Kcv6bmja6fg/zh-cn_image_0000002838484809.png?HW-CC-KV=V1&HW-CC-Date=20261218T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=52B3AFEC99CFF335E3A3B57C576759A6148747982369CA97132C1808C3A430C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/FooVc5deTLauU9Vw-aseBg/zh-cn_image_0000002840745873.png?HW-CC-KV=V1&HW-CC-Date=20261225T000029Z&HW-CC-Expire=31536000000&HW-CC-Sign=98D681A7EDF3A32D91899C6BCBD64DC96A9D4F2001FE7A35A31EC80DD06FB987)
 
 1. 游戏启动后调用[gamePerformance.init()](../harmonyos-references/gameservice-gameperformance.md#gameperformanceinit)接口对游戏场景感知进行初始化。
 2. 初始化成功后，游戏调用[gamePerformance.updateGameInfo()](../harmonyos-references/gameservice-gameperformance.md#gameperformanceupdategameinfo)接口向游戏场景感知上报游戏场景信息。

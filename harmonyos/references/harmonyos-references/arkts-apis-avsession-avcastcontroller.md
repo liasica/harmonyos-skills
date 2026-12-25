@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (AVCastController)
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > ArkTS API > @ohos.multimedia.avsession (媒体会话管理) > Interface (AVCastController)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:58+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:451205e7e2c38c82b1a14587f2ed0bb8f733f792dd34ecdf1a72f488fffae22b
+scraped_at: 2026-12-25T08:04:37+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:fcd903c719cd70eb727f358996471c786ae1fac362f3cf1f2a84cd7a3813e5e6
 ---
 
 在投播建立后，调用[avSession.getAVCastController](arkts-apis-avsession-avsession.md#getavcastcontroller10)后，返回会话控制器实例。控制器可查看会话ID，并可完成对会话发送命令及事件，获取会话元数据，播放状态信息等操作。
@@ -160,9 +160,9 @@ getRecommendedResolutionLevel(decoderType: DecoderType): Promise<ResolutionLevel
 **示例：**
 
 ```ts
-let decoderType = avSession.DecoderType.OH_AVCODEC_MIMETYPE_VIDEO_AVC;
+let decoderType: avSession.DecoderType = avSession.DecoderType.OH_AVCODEC_MIMETYPE_VIDEO_AVC;
 avCastController.getRecommendedResolutionLevel(decoderType).then((resolutionLevel: avSession.ResolutionLevel) => {
-  console.info('Succeeded in getting recommended resolution level.');
+  console.info(`Succeeded in getting recommended resolution level, resolutionLevel: ${resolutionLevel}`);
 }).catch((err: BusinessError) => {
   console.error(`Failed to get recommended resolution level, code: ${err.code}, message: ${err.message}`);
 });
@@ -963,7 +963,7 @@ on(type: 'mediaItemChange', callback: Callback<AVQueueItem>): void
 
 ```ts
 avCastController.on('mediaItemChange', (item: avSession.AVQueueItem) => {
-  console.info(`on mediaItemChange state : ${item.itemId}`);
+  console.info(`on mediaItemChange, itemId : ${item.itemId}`);
 });
 ```
 
@@ -1162,7 +1162,7 @@ on(type: 'requestPlay', callback: Callback<AVQueueItem>): void
 
 ```ts
 avCastController.on('requestPlay', (item: avSession.AVQueueItem) => {
-  console.info(`on requestPlay state : ${item.itemId}`);
+  console.info(`on requestPlay, itemId : ${item.itemId}`);
 });
 ```
 
@@ -1497,8 +1497,8 @@ on(type: 'error', callback: ErrorCallback): void
 import { BusinessError } from '@kit.BasicServicesKit';
 
 avCastController.on('error', (error: BusinessError) => {
-  console.error(`error happened, error code: ${error.code}, error message : ${error.message}.`)
-})
+  console.error(`error happened, error code: ${error.code}, error message : ${error.message}.`);
+});
 ```
 
 ## off('error')10+
@@ -1654,8 +1654,8 @@ on(type: 'castControlGenericError', callback: ErrorCallback): void
 import { BusinessError } from '@kit.BasicServicesKit';
 
 avCastController.on('castControlGenericError', (error: BusinessError) => {
-  console.error(`castControlGenericError happened, error code: ${error.code}, error message : ${error.message}.`)
-})
+  console.error(`castControlGenericError happened, error code: ${error.code}, error message : ${error.message}.`);
+});
 ```
 
 ## off('castControlGenericError')13+
@@ -1739,8 +1739,8 @@ on(type: 'castControlIoError', callback: ErrorCallback): void
 import { BusinessError } from '@kit.BasicServicesKit';
 
 avCastController.on('castControlIoError', (error: BusinessError) => {
-  console.error(`castControlIoError happened, error code: ${error.code}, error message : ${error.message}.`)
-})
+  console.error(`castControlIoError happened, error code: ${error.code}, error message : ${error.message}.`);
+});
 ```
 
 ## off('castControlIoError')13+
@@ -1812,8 +1812,8 @@ on(type: 'castControlParsingError', callback: ErrorCallback): void
 import { BusinessError } from '@kit.BasicServicesKit';
 
 avCastController.on('castControlParsingError', (error: BusinessError) => {
-  console.error(`castControlParsingError happened, error code: ${error.code}, error message : ${error.message}.`)
-})
+  console.error(`castControlParsingError happened, error code: ${error.code}, error message : ${error.message}.`);
+});
 ```
 
 ## off('castControlParsingError')13+
@@ -1886,8 +1886,8 @@ on(type: 'castControlDecodingError', callback: ErrorCallback): void
 import { BusinessError } from '@kit.BasicServicesKit';
 
 avCastController.on('castControlDecodingError', (error: BusinessError) => {
-  console.error(`castControlDecodingError happened, error code: ${error.code}, error message : ${error.message}.`)
-})
+  console.error(`castControlDecodingError happened, error code: ${error.code}, error message : ${error.message}.`);
+});
 ```
 
 ## off('castControlDecodingError')13+
@@ -1957,8 +1957,8 @@ on(type: 'castControlAudioRendererError', callback: ErrorCallback): void
 import { BusinessError } from '@kit.BasicServicesKit';
 
 avCastController.on('castControlAudioRendererError', (error: BusinessError) => {
-  console.error(`castControlAudioRendererError happened, error code: ${error.code}, error message : ${error.message}.`)
-})
+  console.error(`castControlAudioRendererError happened, error code: ${error.code}, error message : ${error.message}.`);
+});
 ```
 
 ## off('castControlAudioRendererError')13+
@@ -2035,8 +2035,8 @@ on(type: 'castControlDrmError', callback: ErrorCallback): void
 import { BusinessError } from '@kit.BasicServicesKit';
 
 avCastController.on('castControlDrmError', (error: BusinessError) => {
-  console.error(`castControlDrmError happened, error code: ${error.code}, error message : ${error.message}.`)
-})
+  console.error(`castControlDrmError happened, error code: ${error.code}, error message : ${error.message}.`);
+});
 ```
 
 ## off('castControlDrmError')13+

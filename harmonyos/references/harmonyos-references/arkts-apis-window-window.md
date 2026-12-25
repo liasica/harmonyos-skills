@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (Window)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > 窗口管理 > @ohos.window (窗口) > Interface (Window)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:35+08:00
+scraped_at: 2026-12-25T08:02:08+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:e753aff925d47569bbaf0d3ece9832359942ef67f048fc548734018c53c53009
+content_hash: sha256:b64598341cb3ccf4c878f2d2da65f0ca78b0addd055c3b08fa0df3fcadbb783e
 ---
 
 当前窗口实例，窗口管理器管理的基本单元。
@@ -11889,7 +11889,7 @@ convertOrientationAndRotation(from: RotationInfoType, to: RotationInfoType, valu
 
 示意图和表格展示了直板机窗口方向、屏幕方向和屏幕角度的关系。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/4bLUZRGBQGSnG10Q3UCj7A/zh-cn_image_0000002838525429.png?HW-CC-KV=V1&HW-CC-Date=20261218T233031Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE0869646DEA3C571028B49C425B38A6EA3A4488181BD8F227A57EA14B023857)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ii2OGlGFRUSShdqxfQpXDA/zh-cn_image_0000002812586678.png?HW-CC-KV=V1&HW-CC-Date=20261225T000204Z&HW-CC-Expire=31536000000&HW-CC-Sign=64A151162BB8610C9C7DA8DC0ED1B0F5E008A50E00667AE772A99D0888E7F543)
 
 | value | WINDOW\_ORIENTATION  （窗口方向） | DISPLAY\_ORIENTATION  （屏幕方向） | DISPLAY\_ROTATION  （屏幕角度） |
 | --- | --- | --- | --- |

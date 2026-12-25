@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/xengine-kit-r
 title: 光线追踪全局光照
 breadcrumb: 指南 > 图形 > XEngine Kit（GPU加速引擎服务） > 光线追踪全局光照
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:26+08:00
+scraped_at: 2026-12-25T08:00:22+08:00
 doc_updated_at: 2026-09-30
-content_hash: sha256:bd6da28d26e51b3d480fd6f600179e4c566051c193c3acaa2b7396e4ed524bd3
+content_hash: sha256:27ac1d50bc79d5bc92556b0c69367a66fb2f7547a93f511abb49e9cc4de88e11
 ---
 
 从6.0.0(20) 版本开始，新增光线追踪全局光照特性。
@@ -74,7 +74,7 @@ NNGI算法：结合了AI和光线追踪技术，通过非常小分辨率（例�
 
 * 下面是基于Vulkan图形API平台集成动态漫反射全局光照的主要业务流程
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/-sG3Ty8VRrmlK9j7o6Npsw/zh-cn_image_0000002810364708.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232826Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FE7F98C1377724228D593CB26C5DD3948866FF48513C18BC74AAF4EB38121E0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/9386VA3RTGqvMDdwwrjCdQ/zh-cn_image_0000002840625709.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000021Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E3C008E069F1B8A008797FDB549A500E8529FF3D5B3A080E85F61CC56B56B7E)
 
 1. 用户在进入游戏初始化场景时调用[HMS\_XEG\_EnumerateDeviceExtensionProperties](../harmonyos-references/xengine-kit-xengine.md#hms_xeg_enumeratedeviceextensionproperties)接口查询XEngine Kit支持的特性。检查返回列表中是否包含[XEG\_RTGI\_EXTENSION\_NAME](../harmonyos-references/xengine-kit-xengine.md#xeg_rtgi_extension_name)。若不包含，则当前设备不支持此特性，流程终止。
 2. 创建动态漫反射全局光照使用的创建信息，调用[HMS\_XEG\_CreateRTGI](../harmonyos-references/xengine-kit-xengine.md#hms_xeg_creatertgi)接口创建动态漫反射全局光照实例。
@@ -296,7 +296,7 @@ NNGI算法：结合了AI和光线追踪技术，通过非常小分辨率（例�
 
 下面是基于Vulkan图形API平台集成神经网络全局光照的主要业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/MN0j42BaRQGdfIoZnZxAaw/zh-cn_image_0000002838524605.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232826Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E844848EB3D6AE001A08DF0CA3113220C2647A80B2A2B16EC14CFF27FD113FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/9TvFQDlvT6CWm4f7SZLkpA/zh-cn_image_0000002812585852.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000021Z&HW-CC-Expire=31536000000&HW-CC-Sign=13C981D4F9C3E1F9CDB9265FA85CF20339CB46BDAD7C60A086A93DB214548362)
 
 1. 用户在进入游戏初始化场景时调用[HMS\_XEG\_EnumerateDeviceExtensionProperties](../harmonyos-references/xengine-kit-xengine.md#hms_xeg_enumeratedeviceextensionproperties)接口查询XEngine Kit支持的特性。检查返回列表中是否包含[XEG\_RTGI\_EXTENSION\_NAME](../harmonyos-references/xengine-kit-xengine.md#xeg_rtgi_extension_name)。若不包含，则当前设备不支持此特性，流程终止。
 2. 创建神经网络全局光照使用的创建信息，调用[HMS\_XEG\_CreateRTGI](../harmonyos-references/xengine-kit-xengine.md#hms_xeg_creatertgi)接口创建神经网络全局光照实例。

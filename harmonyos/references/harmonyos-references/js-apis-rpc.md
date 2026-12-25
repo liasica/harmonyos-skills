@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-r
 title: "@ohos.rpc (RPC通信)"
 breadcrumb: API参考 > 应用框架 > IPC Kit（进程间通信服务） > ArkTS API > @ohos.rpc (RPC通信)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:35+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:54d84eae3df53b07a0d27e28882b151a921a749d62c3d0c203d3514c2e79e597
+scraped_at: 2026-12-25T08:03:18+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:80b2f64be36b89b4b0d1305e369fb429b649f09c8df4a4ad6599c5d6862bce28
 ---
 
 本模块提供进程间通信能力，包括设备内的进程间通信（IPC）和设备间的进程间通信（RPC），前者基于Binder驱动，后者基于软总线驱动。
@@ -359,7 +359,7 @@ getSize(): number
 
 | 类型 | 说明 |
 | --- | --- |
-| number | 获取的MessageSequence实例的数据大小。以字节为单位。用于调整数据读取范围，建议设置为实际写入数据的大小。 |
+| number | 获取的MessageSequence实例的数据大小。以字节为单位。 |
 
 **示例：**
 
@@ -11441,7 +11441,7 @@ readDataFromAshmem(size: number, offset: number): ArrayBuffer
 
 **说明** 
 
-对Ashmem对象进行写操作时，需要先调用[mapReadWriteAshmem](js-apis-rpc.md#mapreadwriteashmem9)进行映射。
+对Ashmem对象进行读操作时，需要先调用[mapReadWriteAshmem](js-apis-rpc.md#mapreadwriteashmem9)进行映射。
 
 **系统能力：** SystemCapability.Communication.IPC.Core
 
@@ -11504,7 +11504,7 @@ readAshmem(size: number, offset: number): number[]
 
 从API version 9 开始支持，API version 11 开始废弃，建议使用[readDataFromAshmem](js-apis-rpc.md#readdatafromashmem11)替代。
 
-对Ashmem对象进行写操作时，需要先调用[mapReadWriteAshmem](js-apis-rpc.md#mapreadwriteashmem9)进行映射。
+对Ashmem对象进行读操作时，需要先调用[mapReadWriteAshmem](js-apis-rpc.md#mapreadwriteashmem9)进行映射。
 
 **系统能力：** SystemCapability.Communication.IPC.Core
 
@@ -11561,7 +11561,7 @@ readFromAshmem(size: number, offset: number): number[]
 
 从API version 8 开始支持，API version 9 开始废弃，建议使用[readDataFromAshmem](js-apis-rpc.md#readdatafromashmem11)替代。
 
-对Ashmem对象进行写操作时，需要先调用[mapReadWriteAshmem](js-apis-rpc.md#mapreadwriteashmem9)进行映射。
+对Ashmem对象进行读操作时，需要先调用[mapReadWriteAshmem](js-apis-rpc.md#mapreadwriteashmem9)进行映射。
 
 **系统能力：** SystemCapability.Communication.IPC.Core
 

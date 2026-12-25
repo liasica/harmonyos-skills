@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-pdf-11
 title: PDFService.searchKey如何获取关键字数量和所属页码
 breadcrumb: FAQ > 应用服务开发 > PDF文档解析服务（PDF Kit） > PDFService.searchKey如何获取关键字数量和所属页码
 category: harmonyos-faqs
-scraped_at: 2026-09-02T15:04:24+08:00
-doc_updated_at: 2026-07-30
+scraped_at: 2026-12-25T08:08:05+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:22873d7999c1d63fd4698f37e385208b0b1702a1c807fbe92a693aa6b0c40336
 ---
 

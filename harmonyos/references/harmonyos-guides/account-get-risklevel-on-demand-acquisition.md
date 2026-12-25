@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-get-r
 title: 华为账号其他方式登录获取用户风险等级
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 获取华为账号用户信息 > 获取风险等级 > 华为账号其他方式登录获取用户风险等级
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:27+08:00
+scraped_at: 2026-12-25T08:00:22+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:78e6808c694793305865a604e614358db65163e9423985f594e0d8d7486ab365
+content_hash: sha256:b4c84ea5c52f96182be0679bf42bea7f44942a69d0d966c10e6db015209aec4b
 ---
 
 ## 场景介绍
@@ -19,7 +19,7 @@ content_hash: sha256:78e6808c694793305865a604e614358db65163e9423985f594e0d8d7486
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/tayVrE2CT6GyNME9ctjRyQ/zh-cn_image_0000002838524625.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A092CDA3C912F1F917BB046F0CF67A5557FE607B47113C9BEC96650F6097A1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/t1nqfyapQWSP-9J9JZSjQg/zh-cn_image_0000002812585872.png?HW-CC-KV=V1&HW-CC-Date=20261225T000022Z&HW-CC-Expire=31536000000&HW-CC-Sign=539F1F2E082BCF11EE2619D8052B4CB06390BB61A03EEDC680971F7FE2867F5C)
 
 流程说明：
 

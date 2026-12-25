@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-g
 title: 接入游戏官方账号登录
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 基础游戏服务（必选） > 游戏登录 > 网络游戏登录 > 接入游戏官方账号登录
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:35+08:00
+scraped_at: 2026-12-25T08:00:28+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:e238c48274e1611a35b75d74a415c00c9faf7dd136f6c35bd4e706e2b81be542
+content_hash: sha256:eac8b09ed6625322b2e1a62bfab751c7f86f3067fb127570132e2feb80d35e63
 ---
 
 为了支持用户在HarmonyOS 5.0及以上系统上继承其他系统（例如HarmonyOS 4及以下）的官包进度继续游玩，基础游戏服务支持用户使用游戏官方账号登录HarmonyOS 5.0及以上游戏。
@@ -16,7 +16,7 @@ content_hash: sha256:e238c48274e1611a35b75d74a415c00c9faf7dd136f6c35bd4e706e2b81
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/p5ZKDCSOSN-IGIKAE25yyA/zh-cn_image_0000002810524864.png?HW-CC-KV=V1&HW-CC-Date=20261218T232834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFC27F72BB61D6016AA277B917A8D30AD6978B6D263682785126E1A9C97D613B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/IQEiN3GoQLS8KriASU52Hg/zh-cn_image_0000002812746018.png?HW-CC-KV=V1&HW-CC-Date=20261225T000028Z&HW-CC-Expire=31536000000&HW-CC-Sign=E70C909B4608A9B0021A09D8150FFF2F6DA4914FEA04A6016B35343513BDAB76)
 
 1. 玩家启动游戏。
 2. 游戏调用[init()](../harmonyos-references/gameservice-gameplayer.md#gameplayerinit-1)接口初始化Game Service Kit。初始化后，弹出华为游戏服务与隐私的声明窗口，玩家确认同意后，则继续往下执行。
@@ -51,7 +51,7 @@ content_hash: sha256:e238c48274e1611a35b75d74a415c00c9faf7dd136f6c35bd4e706e2b81
 
 接入游戏官方账号登录的接口调用流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/7LDCUspjQRe4zpTijPWixw/zh-cn_image_0000002838484797.png?HW-CC-KV=V1&HW-CC-Date=20261218T232834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D637280F7BE92B0C3A9B66B9058678CEA15E526D480397131DF74818ADB1CDA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/KsEx6RMyS5e8Kg3y74kNBw/zh-cn_image_0000002840745861.png?HW-CC-KV=V1&HW-CC-Date=20261225T000028Z&HW-CC-Expire=31536000000&HW-CC-Sign=78C86ECFCB6C9FFC32CFB6DD47B2E6ACB6D9A5715AC0883A518A750D023FEF33)
 
 ### 合规校验
 
@@ -68,5 +68,5 @@ content_hash: sha256:e238c48274e1611a35b75d74a415c00c9faf7dd136f6c35bd4e706e2b81
 
 1. 建议在游戏内为玩家提供一个“切换账号”按钮。按钮常见的位置如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Lf79dphyQjW4YLNSEAX9fA/zh-cn_image_0000002810364870.png?HW-CC-KV=V1&HW-CC-Date=20261218T232834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF4A83F9042F50B3D5284525400FBD78EE65ADE12B38EE56951A9981CA88B93E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/kuQAG2GwQF2z-5CxNu_dJQ/zh-cn_image_0000002840625871.png?HW-CC-KV=V1&HW-CC-Date=20261225T000028Z&HW-CC-Expire=31536000000&HW-CC-Sign=113607EAD69F31EC5C66497613629CA56D4FCC1E007FC0044C8FD73E16FCF95A)
 2. 玩家点击切换账号按钮时，开发者重新调用[unionLogin()](../harmonyos-references/gameservice-gameplayer.md#gameplayerunionlogin)接口，将showLoginDialog参数设置为true，即可强制拉起联合登录面板，允许玩家重新选择华为账号登录或游戏官方账号登录。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/security-comp
 title: 安全控件概述
 breadcrumb: 指南 > 系统 > 安全 > 程序访问控制 > 使用安全控件 > 安全控件概述
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:34+08:00
+scraped_at: 2026-12-25T07:59:38+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:7375ad02815a6d51c1151c31f2260afa720e0db7e84f0ee69a2d2d149a0f15b3
+content_hash: sha256:ca79d6d44cf4bdaa3a6a3475a280c16ba44e9123ebc3b3f1e2f5ec36370d659e
 ---
 
 安全控件是系统提供的一组ArkUI基础组件，包括保存控件和粘贴控件。它们可以作为一种“特殊的按钮”融入应用页面，实现用户“点击即许可”的设计思路。
@@ -43,7 +43,7 @@ content_hash: sha256:7375ad02815a6d51c1151c31f2260afa720e0db7e84f0ee69a2d2d149a0
 
 开发者调用接口时，运作流程如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/OMUOxKKBQNalyACAknjWFQ/zh-cn_image_0000002810524194.png?HW-CC-KV=V1&HW-CC-Date=20261218T232734Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5C8F66BA51F2596D7112153C81702C67DADB9DC4DA63F62ED9971EE59383A8F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/BxzP2f20TRWxqVin-1R8kg/zh-cn_image_0000002812745344.png?HW-CC-KV=V1&HW-CC-Date=20261224T235938Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ADF664FF1DC9CFED1F2F04627C358511A6741967ADB9C81FE1E2B150746267B)
 
 1. 应用开发者在ETS文件中集成安全控件，通过JS引擎解析后，在ArkUI框架中生成具体的控件。
 2. 安全控件注册控件信息到安全控件管理服务，安全控件管理服务检查控件信息的合法性。

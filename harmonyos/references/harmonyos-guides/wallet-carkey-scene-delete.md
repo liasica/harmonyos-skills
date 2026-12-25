@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-carkey
 title: 删除车钥匙
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 数字车钥匙 > 开发场景 > 删除车钥匙
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:53+08:00
+scraped_at: 2026-12-25T08:00:44+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:87990ae6e8240d469427c1ac66882cd2fffc6d0ae4eedb92c5ac6f4c2cd45c2d
+content_hash: sha256:cac7d611ab83f655a0c35e6269522f44babe80a119c4280db6c637f27f535857
 ---
 
 用户手动或系统自动删除车钥匙，从设备安全芯片中移除车钥匙数据。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/7vb8hAzsRxW8kLF3UUtnHA/zh-cn_image_0000002838525103.png?HW-CC-KV=V1&HW-CC-Date=20261218T232853Z&HW-CC-Expire=31536000000&HW-CC-Sign=4579F95863CF255B8FD2881D6CF9C658F5BD3C9FF234B913FA2073B89EABCAA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/fDZ7rHArSB2qzQR3WiKi-g/zh-cn_image_0000002812586350.png?HW-CC-KV=V1&HW-CC-Date=20261225T000044Z&HW-CC-Expire=31536000000&HW-CC-Sign=799A93B5C2903633905E103C9F46B3603411E350BB1D8A16D88C6C774F082C6A)
 
 ## 服务端开发
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/telephony-cal
 title: 拨打电话
 breadcrumb: 指南 > 系统 > 网络 > Telephony Kit（蜂窝通信服务） > 拨打电话
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:38+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:194efc1b5c41358a6e9d4827508bf84a7fb8fd95a59c4c7932ffc68405a3f040
+scraped_at: 2026-12-25T07:59:53+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:59fcf3127eabbfc71d0ce20a735cd55e033ee1ea1226c6e1732435c080b9ddd5
 ---
 
 ## 场景介绍
@@ -36,14 +36,14 @@ content_hash: sha256:194efc1b5c41358a6e9d4827508bf84a7fb8fd95a59c4c7932ffc68405a
 
 **说明** 
 
-为了保证应用的运行效率，大部分API调用都是异步的，对于异步调用的API均提供了callback和Promise两种方式，以下示例均采用callback函数，更多方式可以查阅[API参考](../harmonyos-references/js-apis-call.md)。
+为了保证应用的运行效率，大部分API调用都是异步的，对于异步调用的API均提供了callback和Promise两种方式，以下示例均采用callback函数，更多方式可以查阅[@ohos.telephony.call (拨打电话)](../harmonyos-references/js-apis-call.md)。
 
 | 接口名 | 描述 |
 | --- | --- |
-| hasVoiceCapability(): boolean; | 判断是否具有语音功能，默认false。  -true：是  -false：否 |
+| hasVoiceCapability(): boolean; | 判断是否具有语音功能。  -true：是  -false：否 |
 | makeCall(phoneNumber: string, callback: AsyncCallback<void>): void; | 转到拨号屏幕，显示被叫号码。 |
 
-observer模块为开发者提供订阅和取消订阅通话业务状态的功能。具体API说明详见[接口文档](../harmonyos-references/js-apis-observer.md)。
+observer模块为开发者提供订阅和取消订阅通话业务状态的功能。具体API说明详见[@ohos.telephony.observer (电话服务状态监听)](../harmonyos-references/js-apis-observer.md)。
 
 | 接口名 | 描述 |
 | --- | --- |

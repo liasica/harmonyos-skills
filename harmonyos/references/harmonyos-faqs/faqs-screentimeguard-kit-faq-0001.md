@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-screentime
 title: 屏幕时间守护服务使用与限制信息常见问题
 breadcrumb: FAQ > 应用服务开发 > 屏幕时长守护服务（Screen Time Guard Kit） > 常见问题 > 屏幕时间守护服务使用与限制信息常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:10:01+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:8aedb755d0db76efd7e3a5e311a1688569865ad45b5fbb9421bf68dab7885642
+scraped_at: 2026-12-25T08:08:10+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:f17885598df403097c481d496977d6fad3f2cfad5a03242925542b208a3f45d0
 ---
 
 **Q：如何通过[Screen Time Guard Kit](../harmonyos-guides/screen-time-guard-kit-guide.md)实现限制每天只能使用1个小时的手机？**
@@ -364,3 +364,13 @@ struct Index {
 **Q：应用内能否展示被限制应用的图标和应用名等信息？**
 
 **A：**暂不支持在应用内展示被限制应用的图标和应用名等信息。建议使用已有功能，根据tokens拉起许可应用跳转页。
+
+**Q：Screen Time Guard Kit是否支持跨应用用屏达到阈值后仅提醒？**
+
+**A**：不支持。Screen Time Guard Kit只能对选定范围内的应用进行立即生效的允许/禁止管理，跨应用用屏阈值回调不在Kit的实现范围内，当前不支持该场景。
+
+若尝试以下替代方案，均无法实现该需求：
+
+1. 动态订阅公共事件：可订阅亮屏（[COMMON\_EVENT\_SCREEN\_ON](../harmonyos-references/commoneventmanager-definitions.md#common_event_screen_on)）、锁屏（[COMMON\_EVENT\_SCREEN\_LOCKED](../harmonyos-references/commoneventmanager-definitions.md)）、解锁（[COMMON\_EVENT\_SCREEN\_UNLOCKED](../harmonyos-references/commoneventmanager-definitions.md)）等事件，但动态订阅不支持后台服务，无法在后台计时。
+2. 静态订阅公共事件：支持后台服务，但仅限系统应用，普通上架应用不可用。
+3. [长时任务](../harmonyos-guides/continuous-task.md)：当前长时任务支持的类型中不包含计时类，若开放计时类长时任务存在恶意保活风险，因此不支持。

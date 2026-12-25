@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: toolbar开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 基础组件 > toolbar开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:21+08:00
+scraped_at: 2026-12-25T07:59:28+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:d297078ec340bcd9d7d510e0a4fd800ae9134d23ab45771a5ab919a3fbc8d63f
+content_hash: sha256:7a17fca13f6bab70c8572c26b0454d416df81672f331d759703fb69c52baedcd
 ---
 
 toolbar为页面工具栏组件，用于展示针对当前界面的操作选项，可作为页面的一级导航。具体用法请参考[toolbar](../harmonyos-references/js-components-basic-toolbar.md)。
@@ -39,7 +39,7 @@ toolbar-item{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Rl0cF3ToQHGCgV1nEugiCA/zh-cn_image_0000002838523791.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2304B35A896E3EC26E9E4CF50CDDE85494A12B76904ACDF9DF7938638D0C7A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/GmzkiIyFTvyKlxO35qEz-Q/zh-cn_image_0000002812585038.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=307802081DC1D141853E1B0F5C862E981821656CB581C9819E01E6004DC1F702)
 
 ## 添加子组件
 
@@ -74,7 +74,7 @@ toolbar-item{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/DdOHlAkGTkGPFq2hdYw1qg/zh-cn_image_0000002810523890.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BC57EAF75CEC7AE81151C10615238091E760AAAC89E68B6E03FDEA60878939E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/dhjdpuWWQ5ieLRThiRvHxg/zh-cn_image_0000002812745040.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F75153999447C72772F5AA45405F1F1E81C3CDC129DF079EC5DB111EB8B016B)
 
 ## 设置样式
 
@@ -107,7 +107,7 @@ toolbar-item{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/pwVMOYBBR5-JeNu-k8w-Zw/zh-cn_image_0000002838483823.png?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BAB59FC0E007DAFBC07A4577B8AA22D8BEE14106DEBCD11F9D8CA9F7253DCBF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/EJ33YYeiRhib0oFDw4b6Xw/zh-cn_image_0000002840744885.png?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=099376E3983A1073FDCE99E28970E652762E65BDBB600D7E3B584DCCAD53336D)
 
 ## 绑定事件
 
@@ -157,7 +157,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/9iUXhCHVTnae9owbU4rqwQ/zh-cn_image_0000002810363896.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF25364217888B1A438672B890393483FD3425AF75ED510AF92CC9CBFDB8D6C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/sLsYu99LQliPiPfhg1muGw/zh-cn_image_0000002840624893.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=D593B64F0DEBC20D505056A31264065FEFE39DB57184B4F7BF9C99A577289A0B)
 
 **说明** 
 
@@ -212,4 +212,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/uT539-U-Ro6ssuHqJObpjg/zh-cn_image_0000002838523793.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6E67D1D9E65FA9FA5DD8C052745A9BA6FB8A6C9C7F75227F0C3346E7921E1CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/xCaj_xhrSdq2v0o3jjp1mw/zh-cn_image_0000002812585040.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCE361392EAD61285FB02D6856DEA088DDCB86D21429D795CC6C8FDDC97C388B)

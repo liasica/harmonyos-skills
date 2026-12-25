@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: switch开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 基础组件 > switch开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:21+08:00
+scraped_at: 2026-12-25T07:59:28+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:be22d6f3eb7ef92008a3356f81b47f0cae211a62c56aab25197b747a10caea84
+content_hash: sha256:456abe220a33141890f643c55e905248941b19e52cec33d8c7cc07281301f1db
 ---
 
 switch为开关选择器，切换开启或关闭状态。具体用法请参考[switch](../harmonyos-references/js-components-basic-switch.md)。
@@ -29,7 +29,7 @@ switch为开关选择器，切换开启或关闭状态。具体用法请参考[s
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/qCuvshHgSMaHZdMP55nizw/zh-cn_image_0000002810523888.png?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=46AF85F9065EF3E43A9730FFD8B6DDF0C4394F2062719FB217E765E0EB94CD52)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/bFcdg442QE-mNfLAzN3lBQ/zh-cn_image_0000002812745038.png?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CA47FF38B40F3E78329FAA14C3536A145E15F8D70D42F2933F4DC3FA4AFD0E8)
 
 ## 添加属性和方法
 
@@ -77,7 +77,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/CG6UYJjSS8C59K0ALHdwRg/zh-cn_image_0000002838483821.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E8DAB1958D8A6DA5A85105A1670D12E8F03783FB452F2E4F37E4552619B750A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/KvO4IPHmTOeUizSbeiDGEg/zh-cn_image_0000002840744883.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4E63FCE4E7F5544D34B138889BC4B8F1122375C9AD1A6CB80742174428D60A4)
 
 **说明** 
 
@@ -186,4 +186,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/ORARtg2cQH-f_VQbaMfVXQ/zh-cn_image_0000002810363894.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBCD6288912789C51EABCB60AAFB963C89B82430D95D5048ED7BE4E40CE6F76D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/cByi1OfXTNi00kQ5ZILyuA/zh-cn_image_0000002840624891.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCB1F14CE5867386C463B6828A451EFB6C75860A9853AD081BCDB400E6CDF7D3)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-
 title: 层叠布局 (Stack)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 组件布局 > 构建布局 > 层叠布局 (Stack)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:12+08:00
+scraped_at: 2026-12-25T07:59:20+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:ab47b32d05d3e20789589c8d9847352b3e06100f36f2e5e4de978318824f5e7a
+content_hash: sha256:3dcbffc9327cd7a5c9dee573a2fd08f36b25e10938f013abcd96cfc3e4804f75
 ---
 
 ## 概述
@@ -18,7 +18,7 @@ content_hash: sha256:ab47b32d05d3e20789589c8d9847352b3e06100f36f2e5e4de978318824
 
 **图1** 层叠布局
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/IIi-lqjWRSWKgMlAmExD6g/zh-cn_image_0000002810523348.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6ED352E5759BF6474873E6A76BB05E8E4F5076AEE3783DD5F0897E35B213986)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/ALZUWV04TYW4HU8pLV4LSQ/zh-cn_image_0000002812744502.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=A89181C35B4F3578F01A1F2AC0D79B8BC8CE079CBF78A5659FCCCF91D292A912)
 
 **说明** 
 
@@ -47,7 +47,7 @@ struct StackLayoutExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/THscPesMQ2yl7hc3r-inVA/zh-cn_image_0000002838483281.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0B2144F00D969E3988DBFF434A1EB9C8E6607A5939CC3ADC60A411F39AD5F06)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/muBPGq5DQsKnp9c4LMkR6g/zh-cn_image_0000002840744347.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CB2B7DF5F3FD4A83892D447419370C600481004CE35599655003762E9F4C366)
 
 ## 对齐方式
 
@@ -55,7 +55,7 @@ Stack组件通过[alignContent参数](../harmonyos-references/ts-container-stack
 
 **图2** Stack容器内元素的对齐方式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/z3YnexOKTBaA1U24W_7Jpw/zh-cn_image_0000002810363354.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=775D7AC494CD09053E52A97024016E6B66CA5DDEE402745CBCF6ABD4A734C907)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/hSOUSVWzTpiVfu4wqB_unw/zh-cn_image_0000002840624353.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=8631E1445B4F1D61B7294F0F9F1CA321AD373ECE2BCE8D38A8DE880B36164A44)
 
 ```typescript
 // xxx.ets
@@ -97,7 +97,7 @@ Stack({ alignContent: Alignment.BottomStart }) {
 }.width(350).height(350).backgroundColor(0xe0e0e0)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/fhSRpACsSK2X7VCJUoJuxQ/zh-cn_image_0000002838523253.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=8505BA2E01740FA15CF78A0908A9E8F9F461D409F1DA36E04402B1989D1EAB92)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/OAYpUPx7SjOhVsgTefqjow/zh-cn_image_0000002812584502.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=94BABAD374D36EDED0FF2C625E3D60BFBE026764B373D5A4BA2C46547688235A)
 
 上图中，最后的子元素3的尺寸大于前面的所有子元素，所以，前面两个元素完全隐藏。改变子元素1、子元素2的zIndex属性后，可以将元素展示出来。
 
@@ -120,7 +120,7 @@ Stack({ alignContent: Alignment.BottomStart }) {
 }.width(350).height(350).backgroundColor(0xe0e0e0)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/vKBGzwp6TP-D3kjgrjovag/zh-cn_image_0000002810523350.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C652ACAFA7681C9F78635445FE3BAF0EA3EC5FC43ABDC82A6C0EC0CA9CB9764)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/6L9CD_X4S3GEfFhBTzsvIg/zh-cn_image_0000002812744504.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=355C96F19348A86062E20957E0E5CEEAD5CF8359CC80D5450BF6A94291A37089)
 
 ## 场景示例
 
@@ -165,7 +165,7 @@ struct StackSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/E1yc0Uu-TvKlpnab8_sgag/zh-cn_image_0000002838483283.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=D56879B7977B20534C38C19B61BFCB7666F4E86A0192C57AE6670D66225336D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/ufIRL9MQTvmeivpH4911-g/zh-cn_image_0000002840744349.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=8063420CC874780704BDC91FAC04B8258431388D8B430EB6F6C0EBEE9D8935A5)
 
 ## 示例代码
 

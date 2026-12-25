@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/telephony-glo
 title: Telephony Kit术语
 breadcrumb: 指南 > 系统 > 网络 > Telephony Kit（蜂窝通信服务） > Telephony Kit术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:35+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:1b1fa3899c7c952d3ab958bc7a118853ef6b585a396353448df3f08e2801f8c5
+scraped_at: 2026-12-25T07:59:53+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:97381d2d85c6178fb47abae59f5bf9361db55f08132a0a2c91eb1cfd8d7e0bf3
 ---
 
 ## A
@@ -34,12 +34,8 @@ content_hash: sha256:1b1fa3899c7c952d3ab958bc7a118853ef6b585a396353448df3f08e280
 
 ### vCard；电子名片
 
-表示联系人信息（姓名、电话、地址、URL、照片等）的文件格式标准，HarmonyOS中VCard模块支持将其导入联系人数据库或反向导出。
+表示联系人信息（姓名、电话、地址、URL、照片等）的文件格式标准，HarmonyOS中vCard模块支持将其导入联系人数据库或反向导出。
 
 ### vCard File (VCF)；vCard文件
 
 符合vCard标准的联系人信息文件（扩展名.vcf），以纯文本键值对组织联系人字段，用于导入导出操作。
-
-### Voice over LTE (VoLTE)；LTE语音
-
-基于IMS架构在LTE数据承载上提供的语音业务，区别于传统CS域语音，其支持与开关受运营商配置项控制。

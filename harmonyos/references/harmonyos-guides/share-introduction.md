@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/share-introdu
 title: Share Kit简介
 breadcrumb: 指南 > 应用服务 > Share Kit（分享服务） > Share Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:52+08:00
+scraped_at: 2026-12-25T08:00:43+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:e591748dc2be618563646e8ee207815e0dfa49086bb30501f75962dc15600052
+content_hash: sha256:a354434a23c1b4d3baf004dff5a3e257dde5660ea67cffa6add01d2cee82a27d
 ---
 
 Share Kit（分享服务）为应用提供文本、图片、视频等内容跨应用、跨端分享能力。
@@ -21,15 +21,15 @@ Share Kit提供的[SampleCode示例工程](https://gitcode.com/harmonyos_samples
 
 **图1** 手机分享面板效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/koNFgCZDR9ylcjmegZpXKw/zh-cn_image_0000002810365174.png?HW-CC-KV=V1&HW-CC-Date=20261218T232851Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F3992788853DA076AAF5EDFB5DBEDF7D78D5C22E9D52B883509F71E3A2E2049)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/3y0w7VPtS5aNnRlU7-KNGw/zh-cn_image_0000002840626175.png?HW-CC-KV=V1&HW-CC-Date=20261225T000043Z&HW-CC-Expire=31536000000&HW-CC-Sign=F55D8C1ADA02D004AFE233394A67B54CF00864E2DFAB1B7FD45C6064AD522CAF)
 
 **图2** 手机碰一碰跨端发起华为分享效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/y_l-1lGTS226HwQ5IcrNLA/zh-cn_image_0000002838525073.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232851Z&HW-CC-Expire=31536000000&HW-CC-Sign=975025C87706FB2DD2BB1FD9D32D4604562B3F267A60F55B0645F817030D6D39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/C3Awg2SxQDS1IA_vq4O3FA/zh-cn_image_0000002812586320.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000043Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F16963B021321553B2B3EE96CA3D89CDF57762A3F6683CC00AE278BF7DC8A04)
 
 **图3** 手机与PC/2in1设备碰一碰分享效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/fGl3gRa_Thy2HbBAoqMuCg/zh-cn_image_0000002810525170.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232851Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D380897BD7AC3550B0EEDC5D4B7A4449025DBD0134A8B148F3F3999420D4448)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/8XooQIYbSR6INTKDUW9VOg/zh-cn_image_0000002812746324.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000043Z&HW-CC-Expire=31536000000&HW-CC-Sign=163904FA6D9FEA96C6161447ECA1F58EC2DF045207B7642844A59F4E2FA96E1E)
 
 ## 基本概念
 
@@ -61,7 +61,7 @@ Share Kit提供的[SampleCode示例工程](https://gitcode.com/harmonyos_samples
 
 **图4** 分享运行机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/FEm8W2WESKmA8ynlX2MPeg/zh-cn_image_0000002838485103.png?HW-CC-KV=V1&HW-CC-Date=20261218T232851Z&HW-CC-Expire=31536000000&HW-CC-Sign=D428ABFF11A914A6B18428D50C5D6B06D2C851A600D541BA358814668756ED41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ZldidbdKRE60xFMx93Ajog/zh-cn_image_0000002840746167.png?HW-CC-KV=V1&HW-CC-Date=20261225T000043Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBC4F23040C4BE89ACDD09F2165151B70B0ACA94052C3FE3DDB5D858CC2AE17D)
 
 | 应用类型 | 相关逻辑 |
 | --- | --- |

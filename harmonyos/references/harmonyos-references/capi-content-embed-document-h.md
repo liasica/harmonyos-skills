@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cont
 title: content_embed_document.h
 breadcrumb: API参考 > 应用框架 > Content Embed Kit（内容嵌入服务） > C API > 头文件 > content_embed_document.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:30+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:842a0a4074065b2d4b4b5cdb2b82c2feec84e2fbe375f2142ab560fffcf3d3f5
+scraped_at: 2026-12-25T08:03:09+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:6a5a7cb5f5b0c960b07c207fb866349e8eb046fddeb9ce32ad6dcb4fd4a847ea
 ---
 
 ## 概述
@@ -44,19 +44,19 @@ content_hash: sha256:842a0a4074065b2d4b4b5cdb2b82c2feec84e2fbe375f2142ab560fffcf
 
 | 名称 | 描述 |
 | --- | --- |
-| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_CreateDocumentByOEid(const char \*oeid, ContentEmbed\_Document \*\*document)](capi-content-embed-document-h.md#oh_contentembed_createdocumentbyoeid) | 使用提供的标识符OEID创建一个新的[ContentEmbed\_Document](capi-contentembed-contentembed-document.md)实例。  开发者可通过[OH\_ContentEmbed\_DestroyDocument](capi-content-embed-document-h.md#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。 |
-| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_CreateDocumentByFile(const char \*srcFilePath, size\_t length, bool isLinking, ContentEmbed\_Document \*\*document)](capi-content-embed-document-h.md#oh_contentembed_createdocumentbyfile) | 从源文件创建一个新的[ContentEmbed\_Document](capi-contentembed-contentembed-document.md)实例。  开发者可通过[OH\_ContentEmbed\_DestroyDocument](capi-content-embed-document-h.md#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。 |
-| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_LoadDocumentFromFile(const char \*srcFilePath, size\_t length, ContentEmbed\_Document \*\*document)](capi-content-embed-document-h.md#oh_contentembed_loaddocumentfromfile) | 通过已存在的OE格式文件加载[ContentEmbed\_Document](capi-contentembed-contentembed-document.md)实例。  开发者可通过[OH\_ContentEmbed\_DestroyDocument](capi-content-embed-document-h.md#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。 |
+| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_CreateDocumentByOEid(const char \*oeid, ContentEmbed\_Document \*\*document)](capi-content-embed-document-h.md#oh_contentembed_createdocumentbyoeid) | 使用提供的标识符OEID创建一个新的[ContentEmbed\_Document](capi-contentembed-contentembed-document.md)实例。  开发者可通过[OH\_ContentEmbed\_DestroyDocument()](capi-content-embed-document-h.md#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。 |
+| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_CreateDocumentByFile(const char \*srcFilePath, size\_t length, bool isLinking, ContentEmbed\_Document \*\*document)](capi-content-embed-document-h.md#oh_contentembed_createdocumentbyfile) | 从源文件创建一个新的[ContentEmbed\_Document](capi-contentembed-contentembed-document.md)实例。  开发者可通过[OH\_ContentEmbed\_DestroyDocument()](capi-content-embed-document-h.md#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。 |
+| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_LoadDocumentFromFile(const char \*srcFilePath, size\_t length, ContentEmbed\_Document \*\*document)](capi-content-embed-document-h.md#oh_contentembed_loaddocumentfromfile) | 通过已存在的OE格式文件加载[ContentEmbed\_Document](capi-contentembed-contentembed-document.md)实例。  开发者可通过[OH\_ContentEmbed\_DestroyDocument()](capi-content-embed-document-h.md#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Document\_Read(uint8\_t \*buffer, size\_t length, ContentEmbed\_Document \*document, size\_t offset, size\_t \*readSize)](capi-content-embed-document-h.md#oh_contentembed_document_read) | 从OE文档对象的指定偏移位置读取原始二进制数据到缓冲区。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Document\_GetOEid(const ContentEmbed\_Document \*document, char \*oeid)](capi-content-embed-document-h.md#oh_contentembed_document_getoeid) | 从OE文档对象获取标识符OEID。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Document\_IsLinking(const ContentEmbed\_Document \*document, bool \*isLinking)](capi-content-embed-document-h.md#oh_contentembed_document_islinking) | OE文档是否以链接方式创建。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Document\_GetNativeFilePath(const ContentEmbed\_Document \*document, char \*nativeFilePath)](capi-content-embed-document-h.md#oh_contentembed_document_getnativefilepath) | 从OE文档中获取客户端沙箱目录下存储的被嵌入源文件路径。 |
-| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Document\_GetRootStorage(ContentEmbed\_Document \*document, ContentEmbed\_Storage \*\*storage)](capi-content-embed-document-h.md#oh_contentembed_document_getrootstorage) | 从OE文档对象获取根[ContentEmbed\_Storage](capi-contentembed-contentembed-storage.md)对象。  开发者可通过[OH\_ContentEmbed\_DestroyStorage](capi-content-embed-document-h.md#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。 |
+| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Document\_GetRootStorage(ContentEmbed\_Document \*document, ContentEmbed\_Storage \*\*storage)](capi-content-embed-document-h.md#oh_contentembed_document_getrootstorage) | 从OE文档对象获取根[ContentEmbed\_Storage](capi-contentembed-contentembed-storage.md)对象。  开发者可通过[OH\_ContentEmbed\_DestroyStorage()](capi-content-embed-document-h.md#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Document\_Flush(const ContentEmbed\_Document \*document)](capi-content-embed-document-h.md#oh_contentembed_document_flush) | 将OE文档中数据落盘至OE格式文件。 |
-| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Storage\_CreateStorage(const ContentEmbed\_Storage \*parentStorage, const char \*name, ContentEmbed\_Storage \*\*childStorage)](capi-content-embed-document-h.md#oh_contentembed_storage_createstorage) | 根据OE文档父Storage对象和名称创建子[ContentEmbed\_Storage](capi-contentembed-contentembed-storage.md)对象。  开发者可通过[OH\_ContentEmbed\_DestroyStorage](capi-content-embed-document-h.md#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。 |
-| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Storage\_GetStorage(const ContentEmbed\_Storage \*parentStorage, const char \*name, ContentEmbed\_Storage \*\*childStorage)](capi-content-embed-document-h.md#oh_contentembed_storage_getstorage) | 从OE文档父Storage对象和名称获取子[ContentEmbed\_Storage](capi-contentembed-contentembed-storage.md)对象。  开发者可通过[OH\_ContentEmbed\_DestroyStorage](capi-content-embed-document-h.md#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。 |
-| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Storage\_CreateStream(ContentEmbed\_Storage \*parentStorage, const char \*name, ContentEmbed\_Stream \*\*childStream)](capi-content-embed-document-h.md#oh_contentembed_storage_createstream) | 在OE文档父Storage对象和名称创建[ContentEmbed\_Stream](capi-contentembed-contentembed-stream.md)对象。  开发者可通过[OH\_ContentEmbed\_DestroyStream](capi-content-embed-document-h.md#oh_contentembed_destroystream)销毁实例，以避免内存泄漏。 |
-| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Storage\_GetStream(ContentEmbed\_Storage \*parentStorage, const char \*name, ContentEmbed\_Stream \*\*childStream)](capi-content-embed-document-h.md#oh_contentembed_storage_getstream) | 从OE文档父Storage对象和名称获取子[ContentEmbed\_Stream](capi-contentembed-contentembed-stream.md)对象。  开发者可通过[OH\_ContentEmbed\_DestroyStream](capi-content-embed-document-h.md#oh_contentembed_destroystream)销毁实例，以避免内存泄漏。 |
+| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Storage\_CreateStorage(const ContentEmbed\_Storage \*parentStorage, const char \*name, ContentEmbed\_Storage \*\*childStorage)](capi-content-embed-document-h.md#oh_contentembed_storage_createstorage) | 根据OE文档父Storage对象和名称创建子[ContentEmbed\_Storage](capi-contentembed-contentembed-storage.md)对象。  开发者可通过[OH\_ContentEmbed\_DestroyStorage()](capi-content-embed-document-h.md#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。 |
+| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Storage\_GetStorage(const ContentEmbed\_Storage \*parentStorage, const char \*name, ContentEmbed\_Storage \*\*childStorage)](capi-content-embed-document-h.md#oh_contentembed_storage_getstorage) | 从OE文档父Storage对象和名称获取子[ContentEmbed\_Storage](capi-contentembed-contentembed-storage.md)对象。  开发者可通过[OH\_ContentEmbed\_DestroyStorage()](capi-content-embed-document-h.md#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。 |
+| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Storage\_CreateStream(ContentEmbed\_Storage \*parentStorage, const char \*name, ContentEmbed\_Stream \*\*childStream)](capi-content-embed-document-h.md#oh_contentembed_storage_createstream) | 在OE文档父Storage对象和名称创建[ContentEmbed\_Stream](capi-contentembed-contentembed-stream.md)对象。  开发者可通过[OH\_ContentEmbed\_DestroyStream()](capi-content-embed-document-h.md#oh_contentembed_destroystream)销毁实例，以避免内存泄漏。 |
+| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Storage\_GetStream(ContentEmbed\_Storage \*parentStorage, const char \*name, ContentEmbed\_Stream \*\*childStream)](capi-content-embed-document-h.md#oh_contentembed_storage_getstream) | 从OE文档父Storage对象和名称获取子[ContentEmbed\_Stream](capi-contentembed-contentembed-stream.md)对象。  开发者可通过[OH\_ContentEmbed\_DestroyStream()](capi-content-embed-document-h.md#oh_contentembed_destroystream)销毁实例，以避免内存泄漏。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Storage\_DeleteEntry(ContentEmbed\_Storage \*parentStorage, const char \*name)](capi-content-embed-document-h.md#oh_contentembed_storage_deleteentry) | 从OE文档父Storage对象删除指定名称的子Storage对象或子Stream对象。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Storage\_DeleteAllEntry(ContentEmbed\_Storage \*storage)](capi-content-embed-document-h.md#oh_contentembed_storage_deleteallentry) | 从OE文档Storage对象删除所有条目，包括子Storage对象和子Stream对象。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_DestroyStorage(ContentEmbed\_Storage \*storage)](capi-content-embed-document-h.md#oh_contentembed_destroystorage) | 销毁OE文档[ContentEmbed\_Storage](capi-contentembed-contentembed-storage.md)对象实例并回收内存。 |
@@ -69,7 +69,7 @@ content_hash: sha256:842a0a4074065b2d4b4b5cdb2b82c2feec84e2fbe375f2142ab560fffcf
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_DestroyDocument(ContentEmbed\_Document \*document)](capi-content-embed-document-h.md#oh_contentembed_destroydocument) | 销毁[ContentEmbed\_Document](capi-contentembed-contentembed-document.md)对象实例并回收内存。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Storage\_GetOEid(ContentEmbed\_Storage \*storage, char \*oeid, size\_t oeidSize)](capi-content-embed-document-h.md#oh_contentembed_storage_getoeid) | 获取OE文档Storage对象的标识符OEID。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Storage\_SetOEid(ContentEmbed\_Storage \*storage, char \*oeid, size\_t oeidSize)](capi-content-embed-document-h.md#oh_contentembed_storage_setoeid) | 设置OE文档Storage对象的标识符OEID。 |
-| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_StorageElements\_Create(ContentEmbed\_StorageElements \*\*storageElements)](capi-content-embed-document-h.md#oh_contentembed_storageelements_create) | 创建并初始化[ContentEmbed\_StorageElements](capi-contentembed-contentembed-storageelements.md)实例。  开发者可通过[OH\_ContentEmbed\_StorageElements\_Destroy](capi-content-embed-document-h.md#oh_contentembed_storageelements_destroy)销毁实例，以避免内存泄漏。 |
+| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_StorageElements\_Create(ContentEmbed\_StorageElements \*\*storageElements)](capi-content-embed-document-h.md#oh_contentembed_storageelements_create) | 创建并初始化[ContentEmbed\_StorageElements](capi-contentembed-contentembed-storageelements.md)实例。  开发者可通过[OH\_ContentEmbed\_StorageElements\_Destroy()](capi-content-embed-document-h.md#oh_contentembed_storageelements_destroy)销毁实例，以避免内存泄漏。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_StorageElements\_Destroy(ContentEmbed\_StorageElements \*storageElements)](capi-content-embed-document-h.md#oh_contentembed_storageelements_destroy) | 销毁[ContentEmbed\_StorageElements](capi-contentembed-contentembed-storageelements.md)实例并回收其占用的内存。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Storage\_GetElements(const ContentEmbed\_Storage \*storage, ContentEmbed\_StorageElements \*storageElements)](capi-content-embed-document-h.md#oh_contentembed_storage_getelements) | 获取OE文档Storage对象中的元素列表。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_StorageElements\_GetCount(const ContentEmbed\_StorageElements \*storageElements, size\_t \*count)](capi-content-embed-document-h.md#oh_contentembed_storageelements_getcount) | 获取[ContentEmbed\_StorageElements](capi-contentembed-contentembed-storageelements.md)实例的元素数量。 |
@@ -93,7 +93,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_CreateDocumentByOEid(const char *oeid, Co
 
 使用提供的标识符OEID创建一个新的[ContentEmbed\_Document](capi-contentembed-contentembed-document.md)实例。
 
-开发者可通过[OH\_ContentEmbed\_DestroyDocument](capi-content-embed-document-h.md#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。
+开发者可通过[OH\_ContentEmbed\_DestroyDocument()](capi-content-embed-document-h.md#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
@@ -120,7 +120,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_CreateDocumentByFile(const char *srcFileP
 
 从源文件创建一个新的[ContentEmbed\_Document](capi-contentembed-contentembed-document.md)实例。
 
-开发者可通过[OH\_ContentEmbed\_DestroyDocument](capi-content-embed-document-h.md#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。
+开发者可通过[OH\_ContentEmbed\_DestroyDocument()](capi-content-embed-document-h.md#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
@@ -149,7 +149,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_LoadDocumentFromFile(const char *srcFileP
 
 通过已存在的OE格式文件加载[ContentEmbed\_Document](capi-contentembed-contentembed-document.md)实例。
 
-开发者可通过[OH\_ContentEmbed\_DestroyDocument](capi-content-embed-document-h.md#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。
+开发者可通过[OH\_ContentEmbed\_DestroyDocument()](capi-content-embed-document-h.md#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
@@ -280,7 +280,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Document_GetRootStorage(ContentEmbed_Docu
 
 从OE文档对象获取根[ContentEmbed\_Storage](capi-contentembed-contentembed-storage.md)对象。
 
-开发者可通过[OH\_ContentEmbed\_DestroyStorage](capi-content-embed-document-h.md#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。
+开发者可通过[OH\_ContentEmbed\_DestroyStorage()](capi-content-embed-document-h.md#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
@@ -331,7 +331,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStorage(const ContentEmbed_
 
 根据OE文档父Storage对象和名称创建子[ContentEmbed\_Storage](capi-contentembed-contentembed-storage.md)对象。
 
-开发者可通过[OH\_ContentEmbed\_DestroyStorage](capi-content-embed-document-h.md#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。
+开发者可通过[OH\_ContentEmbed\_DestroyStorage()](capi-content-embed-document-h.md#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
@@ -339,7 +339,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStorage(const ContentEmbed_
 
 | 参数项 | 描述 |
 | --- | --- |
-| [const ContentEmbed\_Storage](capi-contentembed-contentembed-storage.md) \*parentStorage | 指向OE文档父Storage对象指针。  当需要从父Storage对象删除指定的子Storage对象时，可以调用[OH\_ContentEmbed\_Storage\_DeleteEntry](capi-content-embed-document-h.md#oh_contentembed_storage_deleteentry)。  当需要从父Storage对象删除所有的子Storage对象时，可以调用[OH\_ContentEmbed\_Storage\_DeleteAllEntry](capi-content-embed-document-h.md#oh_contentembed_storage_deleteallentry)。 |
+| [const ContentEmbed\_Storage](capi-contentembed-contentembed-storage.md) \*parentStorage | 指向OE文档父Storage对象指针。  当需要从父Storage对象删除指定的子Storage对象时，可以调用[OH\_ContentEmbed\_Storage\_DeleteEntry()](capi-content-embed-document-h.md#oh_contentembed_storage_deleteentry)。  当需要从父Storage对象删除所有的子Storage对象时，可以调用[OH\_ContentEmbed\_Storage\_DeleteAllEntry()](capi-content-embed-document-h.md#oh_contentembed_storage_deleteallentry)。 |
 | const char \*name | 要创建的子Storage的名称。该参数不能为空字符串，名称长度应不超过31个字符且不能包含非法字符，如：'/'、'\'、':'和'!'。 |
 | [ContentEmbed\_Storage](capi-contentembed-contentembed-storage.md) \*\*childStorage | 输出参数。调用成功后，该指针指向新创建的OE文档子Storage对象。 |
 
@@ -359,7 +359,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetStorage(const ContentEmbed_Sto
 
 从OE文档父Storage对象和名称获取子[ContentEmbed\_Storage](capi-contentembed-contentembed-storage.md)对象。
 
-开发者可通过[OH\_ContentEmbed\_DestroyStorage](capi-content-embed-document-h.md#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。
+开发者可通过[OH\_ContentEmbed\_DestroyStorage()](capi-content-embed-document-h.md#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
@@ -387,7 +387,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStream(ContentEmbed_Storage
 
 在OE文档父Storage对象和名称创建[ContentEmbed\_Stream](capi-contentembed-contentembed-stream.md)对象。
 
-开发者可通过[OH\_ContentEmbed\_DestroyStream](capi-content-embed-document-h.md#oh_contentembed_destroystream)销毁实例，以避免内存泄漏。
+开发者可通过[OH\_ContentEmbed\_DestroyStream()](capi-content-embed-document-h.md#oh_contentembed_destroystream)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
@@ -395,7 +395,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStream(ContentEmbed_Storage
 
 | 参数项 | 描述 |
 | --- | --- |
-| [ContentEmbed\_Storage](capi-contentembed-contentembed-storage.md) \*parentStorage | 指向OE文档父Storage对象指针。  当需要从父Storage对象删除指定的子Stream对象时，可以调用[OH\_ContentEmbed\_Storage\_DeleteEntry](capi-content-embed-document-h.md#oh_contentembed_storage_deleteentry)。  当需要从父Storage对象删除所有的子Stream对象时，可以调用[OH\_ContentEmbed\_Storage\_DeleteAllEntry](capi-content-embed-document-h.md#oh_contentembed_storage_deleteallentry)。 |
+| [ContentEmbed\_Storage](capi-contentembed-contentembed-storage.md) \*parentStorage | 指向OE文档父Storage对象指针。  当需要从父Storage对象删除指定的子Stream对象时，可以调用[OH\_ContentEmbed\_Storage\_DeleteEntry()](capi-content-embed-document-h.md#oh_contentembed_storage_deleteentry)。  当需要从父Storage对象删除所有的子Stream对象时，可以调用[OH\_ContentEmbed\_Storage\_DeleteAllEntry()](capi-content-embed-document-h.md#oh_contentembed_storage_deleteallentry)。 |
 | const char \*name | 要创建的Stream的名称，用于标识和查找该Stream。该参数不能为空字符串，名称长度应不超过31个字符且不能包含非法字符，如：'/'、'\'、':'和'!'。 |
 | [ContentEmbed\_Stream](capi-contentembed-contentembed-stream.md) \*\*childStream | 输出参数。调用成功后，该指针指向新创建的OE文档Stream对象。 |
 
@@ -415,7 +415,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetStream(ContentEmbed_Storage *p
 
 从OE文档父Storage对象和名称获取子[ContentEmbed\_Stream](capi-contentembed-contentembed-stream.md)对象。
 
-开发者可通过[OH\_ContentEmbed\_DestroyStream](capi-content-embed-document-h.md#oh_contentembed_destroystream)销毁实例，以避免内存泄漏。
+开发者可通过[OH\_ContentEmbed\_DestroyStream()](capi-content-embed-document-h.md#oh_contentembed_destroystream)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
@@ -745,7 +745,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_StorageElements_Create(ContentEmbed_Stora
 
 创建并初始化[ContentEmbed\_StorageElements](capi-contentembed-contentembed-storageelements.md)实例。
 
-开发者可通过[OH\_ContentEmbed\_StorageElements\_Destroy](capi-content-embed-document-h.md#oh_contentembed_storageelements_destroy)销毁实例，以避免内存泄漏。
+开发者可通过[OH\_ContentEmbed\_StorageElements\_Destroy()](capi-content-embed-document-h.md#oh_contentembed_storageelements_destroy)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 

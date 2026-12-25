@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-preview-2
 title: Preview Kit（文件预览服务）使用指南和注意事项
 breadcrumb: FAQ > 应用服务开发 > 通用文件预览服务（Preview Kit） > Preview Kit（文件预览服务）使用指南和注意事项
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:49+08:00
-doc_updated_at: 2026-08-12
+scraped_at: 2026-12-25T08:08:11+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:c306404adb22074aeabf22aa55cee852de9654ac96cea569e7aebaf3d7752e8d
 ---
 

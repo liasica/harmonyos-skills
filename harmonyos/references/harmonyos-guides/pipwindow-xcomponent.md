@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pipwindow-xco
 title: 使用XComponent实现画中画功能开发 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口类型 > 画中画开发指导 > 使用XComponent实现画中画功能开发 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:23+08:00
+scraped_at: 2026-12-25T07:59:29+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:aad77b82acef62d6747d0d4606e03d17c4eebaf0f43b3e0d93c84f452b954b0f
+content_hash: sha256:28e15cd251f1d34bc5840f3ef56b9fa3a97f10929082ebd7bbd2ed8c34b37631
 ---
 
 **说明** 
@@ -314,4 +314,4 @@ content_hash: sha256:aad77b82acef62d6747d0d4606e03d17c4eebaf0f43b3e0d93c84f452b9
 
 以上示例代码对应的示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/jhIpkQyhQAm2PkxRu7Qa4Q/zh-cn_image_0000002838483885.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFDEB3DE40E17E8C947E5865E03B3B80B5B3E7B67627B68DB5ED9B0336218528)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/hrahG4MlRP2zWQuXVCYL-g/zh-cn_image_0000002840744947.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235929Z&HW-CC-Expire=31536000000&HW-CC-Sign=34B7D511A300CE55323322F338FCA40FCA3E342B9AB070C90B199534AD368E16)

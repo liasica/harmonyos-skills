@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/scan-cust
 title: customScan (自定义界面扫码)
 breadcrumb: API参考 > 媒体 > Scan Kit（统一扫码服务） > ArkTS API > customScan (自定义界面扫码)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:34:06+08:00
+scraped_at: 2026-12-25T08:05:03+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a1836a0c71d714f3e6379a83a92fb70d9222f92e2cfaabc70815b57288a3007d
+content_hash: sha256:7e16b16070aa7992bcbb0c3fc8e663e1e5851a43a7f97128e6f584204e2b7d48
 ---
 
 ## 模块概述
@@ -58,7 +58,7 @@ await customScan.release();
 
 customScan模块的扫码全流程包含：初始化（init()）、启动相机流扫码（start()）、暂停相机流（stop()）、释放资源（release()），状态图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/X5vi5qM_QdOTVJhqMuwUXw/zh-cn_image_0000002810367002.png?HW-CC-KV=V1&HW-CC-Date=20261218T233405Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA7AAA75E31C9E8C61094706FA8FC53A8E5CE4DD81F575F5CED4F62B9F65069F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/bScu-XQrSDiS4qeUQbhoNQ/zh-cn_image_0000002840628021.png?HW-CC-KV=V1&HW-CC-Date=20261225T000502Z&HW-CC-Expire=31536000000&HW-CC-Sign=7613D3DCF71613F4609D7591F1F94553054978E07CED23E605EC6646658EEA75)
 
 **状态说明**
 

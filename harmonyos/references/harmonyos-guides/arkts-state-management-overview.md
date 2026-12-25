@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state-m
 title: 状态管理概述
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理概述
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:09+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:9838e0c7380dd61eb1082bb977110684ec44d37ae161e0d1e3b3a875c6803f4f
+scraped_at: 2026-12-25T07:59:17+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:0d6123ddfcf5aa1c7c33b6465c6cdcf3426ac08cbc10bc141b0b21125a24b561
 ---
 
 在前文的描述中，构建的页面主要为静态界面。如果要构建一个动态的、有交互的界面，就需要引入“状态”的概念。
 
 **图1** 效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Q1_gct5KRySh7x0n1bCK7w/zh-cn_image_0000002838482975.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=A526682CD6B74E8CFECF7CD140F503F9C4FE2F4111B46C7A2B05541CBA2EAF63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/qcupfgC3RXaWO3uHydqMAQ/zh-cn_image_0000002840744041.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3EF495300B06B8EE046BD0C359A34DECE711D0A022F278FA612B78F41C73D40)
 
 上面的示例中，用户与应用程序的交互触发了文本状态变更，状态变更引起了UI渲染，UI从“Hello World”变更为“Hello ArkUI”。
 
@@ -20,7 +20,7 @@ content_hash: sha256:9838e0c7380dd61eb1082bb977110684ec44d37ae161e0d1e3b3a875c68
 
 自定义组件中的变量，必须使用装饰器装饰，才能成为状态变量，状态变量的改变会引起UI的渲染刷新。如果不使用状态变量，UI只能在初始化时渲染，后续将不会再刷新。下图展示了State和View（UI）之间的关系。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/UnALDcSeQhKH89QDPc6SCA/zh-cn_image_0000002810523110.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E7E5038462D0F860633A698F87B0C5EF4CABD7C8A30BC0C13EF34E1683EA835)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/B09tNmsGSkis--nPqqPzXQ/zh-cn_image_0000002812744268.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C7268766ACFB723A183AF91ECBE20D1A6A656B768904CE47A42D920D76428E1)
 
 * View(UI)：UI渲染，指将build方法内的UI描述和@Builder装饰的方法内的UI描述映射到界面。
 * State：状态，指驱动UI更新的数据。通过触发组件的事件方法，改变状态数据。状态数据的改变，引起UI的重新渲染。
@@ -39,6 +39,8 @@ content_hash: sha256:9838e0c7380dd61eb1082bb977110684ec44d37ae161e0d1e3b3a875c68
 2. 对于新开发的应用，建议直接使用V2版本范式来进行开发。
 3. 对于已经使用V1的应用，如果V1的功能和性能已能满足需求，则不必立即切换到V2。
 
+有关V1向V2的迁移可参考[迁移指导](arkts-v1-v2-migration.md)，有关V1与V2的混用可参考[状态管理V1和V2混用场景](v1v2-mixing.md)。
+
 ## 状态管理（V1）
 
 开发者可以选择使用状态管理V1版本进行应用开发。
@@ -54,7 +56,7 @@ ArkUI状态管理V1提供了多种装饰器，通过使用这些装饰器，状�
 
 图示如下，具体装饰器的介绍，可详见[管理组件拥有的状态](arkts-v1-component-state-management.md)和[管理应用拥有的状态](arkts-v1-application-state-management.md)。开发者可以利用这些能力来实现数据和UI的联动。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/vKE4lYntTbSteU7kLBKa-Q/zh-cn_image_0000002838483045.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=C72A1CFE14E62CBEAE0FD3A9A120A1C88531ACC2B37767564480E6B65FF9DDE1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/DddmxwUrTfi6KHE_nBDU2Q/zh-cn_image_0000002840744111.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=D68C546CF8562CE7249289E306D7AC7494709DFD8B606355ECB0F8B61078360C)
 
 上图中，Components部分的装饰器为组件级别的状态管理，Application部分为应用的状态管理。开发者可以通过[@StorageLink](arkts-appstorage.md#storagelink)/[@LocalStorageLink](arkts-localstorage.md#localstoragelink)实现应用和组件状态的双向同步，通过[@StorageProp](arkts-appstorage.md#storageprop)/[@LocalStorageProp](arkts-localstorage.md#localstorageprop)实现应用和组件状态的单向同步。
 
@@ -96,7 +98,7 @@ ArkUI状态管理V1提供了多种装饰器，通过使用这些装饰器，状�
 * 在更改对象中属性以及更改数组中元素的场景下存在冗余更新的问题。
 * 装饰器间配合使用限制多，不易用。组件中没有明确状态变量的输入与输出，不利于组件化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/2vFBlQI7TvCHPnBJoXJ1jQ/zh-cn_image_0000002810363118.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=835692360B7230F7B3895DFB770B1790494EA8F6CE6B757922A9AD38ED945677)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/E2fA_aWuRoqM3LDNNomsrw/zh-cn_image_0000002840624119.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB2D9FB2D88E5881CAF464BB33D796BC5290C02213E17332A821B61BEE95A75D)
 
 状态管理V2增强了数据的观察能力，使数据本身可观察。更改数据时，会触发相应视图的更新。相较于状态管理V1，状态管理V2有如下优点：
 
@@ -105,7 +107,7 @@ ArkUI状态管理V1提供了多种装饰器，通过使用这些装饰器，状�
 * 支持对象中属性级精准更新及数组中元素的最小化更新。
 * 装饰器易用性高、拓展性强，在组件中明确输入与输出，有利于组件化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/6xfSW3S2Q1-5GpOAgLvWhA/zh-cn_image_0000002838523017.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=C54EB57F135817239EE447C006997E87A85679883739929923E11357309A6AA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/Q-JouE2jQ-KThN4w31wu0A/zh-cn_image_0000002812584268.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FF2909BD69DB8DEED3213601BBEB62D1921FCC6E34CDFE078C4787DA143FD80)
 
 ### 装饰器总览
 

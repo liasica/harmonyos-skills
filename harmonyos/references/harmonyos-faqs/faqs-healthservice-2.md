@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-healthserv
 title: Health Service Kit授权状态变更后未及时生效如何解决
 breadcrumb: FAQ > 应用服务开发 > 运动健康数据服务（Health Service Kit） > Health Service Kit授权状态变更后未及时生效如何解决
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:52+08:00
-doc_updated_at: 2026-08-26
+scraped_at: 2026-12-25T08:08:18+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:6a15d58f2c7934443793f49afbd9f61d20597f547a334564d9a92c121bae757e
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/multi-time-co
 title: 使用TaskPool执行多个耗时任务
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS并发 > 并发线程间通信 > 线程间通信场景 > 使用TaskPool执行多个耗时任务
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:07+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-25T07:59:14+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:db64768c93e3ba445471f9605d31f9bf725ad4dde3e7e1ee34be9d9c71f1572d
 ---
 

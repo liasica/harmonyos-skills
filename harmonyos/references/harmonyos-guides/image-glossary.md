@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-glossar
 title: Image Kit术语
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > Image Kit术语
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:16+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:779a88089e1d8c01a3a0bb3158613319801be05957e89cc5f7be47a03339a6a0
+scraped_at: 2026-12-25T08:00:13+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:8b5ceb253d31107cefbe280ae6f379e7182249afad26b274f23f1bd13aac04e5
 ---
 
 ## A
@@ -82,6 +82,10 @@ Adobe推出的公开RAW图像文件格式，用于保存相机传感器采集的
 
 在单一图像层中承载HDR显示信息的图像形态，可由HDR双层图合成得到，也可拆分为主图和GainMap等数据。
 
+### HEIF Sequence (HEIFS)；HEIF序列图像
+
+HEIF序列图像格式，通常使用.heifs扩展名，可表示多帧图像及其播放时序信息。
+
 ### High Dynamic Range (HDR)；高动态范围
 
 高动态范围图像表达方式，可记录更丰富的亮度层次和色彩信息，显示效果受图片数据、设备能力和处理链路影响。
@@ -89,10 +93,6 @@ Adobe推出的公开RAW图像文件格式，用于保存相机传感器采集的
 ### High Efficiency Image File Format (HEIF)；高效率图像文件格式
 
 一种基于容器结构的高效图像文件格式，可用于封装图像数据及相关信息。相比JPEG，HEIF通常能在保证相近图像质量的同时减小文件体积，但兼容性依赖设备和软件支持。
-
-### HEIF Sequence (HEIFS)；HEIF序列图像
-
-HEIF序列图像格式，通常使用.heifs扩展名，可表示多帧图像及其播放时序信息。
 
 ## I
 
@@ -120,13 +120,13 @@ HEIF序列图像格式，通常使用.heifs扩展名，可表示多帧图像及�
 
 Image Kit中的多图对象。由主图、辅助图和元数据组成，支持获取主图、辅助图、元数据以及合成HDR图等操作。
 
-### PixelMap；位图对象
-
-Image Kit中用于承载一张图片像素数据的位图对象，可读取或写入像素数据，并支持裁剪、缩放、旋转、镜像等图像处理操作。
-
 ### Pixel Format；像素格式
 
 描述像素数据在内存中如何排列和表达颜色分量的格式，会影响内存占用、透明度能力及解码处理路径。
+
+### PixelMap；位图对象
+
+Image Kit中用于承载一张图片像素数据的位图对象，可读取或写入像素数据，并支持裁剪、缩放、旋转、镜像等图像处理操作。
 
 ## R
 

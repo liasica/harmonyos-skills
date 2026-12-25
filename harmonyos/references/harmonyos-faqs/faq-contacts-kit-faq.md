@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-contacts-ki
 title: 常见问题
 breadcrumb: FAQ > 应用服务开发 > 联系人服务（Contacts Kit） > 常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:10:00+08:00
-doc_updated_at: 2026-12-21
+scraped_at: 2026-12-25T08:08:09+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:131706499b08ad33fae18503e171b9a3186b58d5af0e13f38fc0dfd2723831a3
 ---
 

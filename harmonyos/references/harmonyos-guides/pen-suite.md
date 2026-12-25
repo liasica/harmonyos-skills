@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pen-suite
 title: 接入手写套件
 breadcrumb: 指南 > 系统 > 硬件 > Pen Kit（手写笔服务） > 手写功能开发 > 接入手写套件
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:57+08:00
+scraped_at: 2026-12-25T07:59:57+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:143342a3b8445ccc033aa7d575c059cd48bec15bad202133aafab01635d0499d
+content_hash: sha256:32ee48908c90f4c90abc5cbeedfd214801874cbdb8e27d17808b791d87306473
 ---
 
 接入手写套件后，可以在应用中创建手写功能界面。界面包括画布和工具栏两部分，画布部分支持手写笔和手指的书写效果绘制，工具栏部分提供多种笔刷和编辑工具，并支持对手写功能进行设置。接入手写套件后将自动开启一笔成形和报点预测功能，无需再单独接入。
@@ -22,7 +22,7 @@ content_hash: sha256:143342a3b8445ccc033aa7d575c059cd48bec15bad202133aafab01635d
 
 在应用中创建手写功能界面，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/kJ3ZIW4aQN25Zk3gp-aFmA/zh-cn_image_0000002810524356.png?HW-CC-KV=V1&HW-CC-Date=20261218T232757Z&HW-CC-Expire=31536000000&HW-CC-Sign=977BB4B6ABDDDF05CCB7E60C317B07AFE9B1B8F0B947E67457E00D7C1B94AB71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ag97RxB3RXiGkpHRZfqLnw/zh-cn_image_0000002812745508.png?HW-CC-KV=V1&HW-CC-Date=20261224T235957Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE3D126C4B5C97A69A65970CBB68E27E2BA8A69973314C057518C2DDA29B61BD)
 
 1. 可以加载和显示手写文件。
 2. 可以编辑和保存手写文件。
@@ -30,7 +30,7 @@ content_hash: sha256:143342a3b8445ccc033aa7d575c059cd48bec15bad202133aafab01635d
 
 ## 开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/a9S6QUd_RxSL7slRYTTxhQ/zh-cn_image_0000002838484289.png?HW-CC-KV=V1&HW-CC-Date=20261218T232757Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB543DA9C3D6F4CC1164A50D2DE208BA6299A8549CE37ED26704D5C5F3054132)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/EoQvUKeXT5i3uFVH4Dg-9g/zh-cn_image_0000002840745351.png?HW-CC-KV=V1&HW-CC-Date=20261224T235957Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6EF413E484731755DAB4FC730DE3CBD303C86D97D9600121A5BC7E8097D6CB8)
 
 ## 接口说明
 

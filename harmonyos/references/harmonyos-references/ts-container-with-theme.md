@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: WithTheme
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 主题 > WithTheme
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:00+08:00
+scraped_at: 2026-12-25T08:02:29+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:e117e22f052c04e44c55ca69a0a604f4fb15a1ddd50bee3852272abab5c856bd
+content_hash: sha256:183efa35b9bbe1b25035cbba29be1293aeab70ae5537079ea5d87713babfa978
 ---
 
 WithTheme组件用于设置应用局部页面自定义主题风格，可设置子组件深浅色模式和自定义配色。
@@ -77,7 +77,7 @@ type CustomTheme = import('../api/@ohos.arkui.theme').CustomTheme
 
 设置局部深浅色时，需要添加dark.json资源文件，深浅色模式才会生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/cKt7w1P1TpawIlMkiIWBtA/zh-cn_image_0000002810366192.png?HW-CC-KV=V1&HW-CC-Date=20261218T233059Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C7703FDE7CCF78AF0B2532BDBA5AB523DB0F83A0AA2C563D45488889E67C2CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/lpeAcHB4TSq1IuS-XYDSkQ/zh-cn_image_0000002840627207.png?HW-CC-KV=V1&HW-CC-Date=20261225T000228Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3602FB54F7C605D5AFD3FB27E9F82DDAC91125FAEB9F0B305DFE52ECA7004A2)
 
 dark.json数据示例：
 
@@ -148,7 +148,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/iV9aP_EsR4efb9lBIw4hFw/zh-cn_image_0000002838526091.png?HW-CC-KV=V1&HW-CC-Date=20261218T233059Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A7FC20102353D3E1600FA3973F1A0043B957605150CE2EFBD94D57607CDB0E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/zB-zY4BuRSGthYSGSEGY0Q/zh-cn_image_0000002812587352.png?HW-CC-KV=V1&HW-CC-Date=20261225T000228Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FDAF8BD40145D015D2F006FB8B3D922D8CC7B929F8184B0B710BFBE676BD909)
 
 ### 示例2（自定义WithTheme作用域内组件缺省配色）
 
@@ -234,4 +234,4 @@ struct IndexPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/flD8p-Q_SZStvfKEfxWNmw/zh-cn_image_0000002810526188.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233059Z&HW-CC-Expire=31536000000&HW-CC-Sign=70B9A3A528DF88B4C56629D1878D2C8E98C2D0CEC926876D7FD8FD7A33DF04A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/MkKnoz8aRpC2weZLsrr0iQ/zh-cn_image_0000002812747356.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000228Z&HW-CC-Expire=31536000000&HW-CC-Sign=B27BD5A9C3D3C581275B1C4728EEEC1D44C56F43A91432C176AC3378B49E53E1)

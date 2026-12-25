@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkgraphics2d-k
 title: 图片视频添加水印与动态水印常见问题
 breadcrumb: FAQ > 图形开发 > 2D图形（ArkGraphics 2D） > 常见问题 > 图片视频添加水印与动态水印常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:09:53+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:f95daa89874b61f8ab433de485e9b558c28d9a3485f3523a2702215628311eb0
+scraped_at: 2026-12-25T08:08:03+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:71bfdaf9b541e65c76c706162518bbb6aa828b03c2893d04c72746286fe4bad1
 ---
 
 **Q：在图片、视频绘制过程中，如何添加水印（文字或emoji表情）？**
@@ -20,7 +20,7 @@ content_hash: sha256:f95daa89874b61f8ab433de485e9b558c28d9a3485f3523a27022156283
 
   OffscreenCanvas默认单位是vp，而PixelMap宽高是px，在创建OffscreenCanvas的时候将OffscreenCanvas宽高按vp和px比例缩放转换单位，即可避免绘制后的图片内存变大。
 
-  完整示例可参考[官方文档](../best-practices/bpta-add-watermark.md#section580010194206)及[示例demo](https://gitee.com/harmonyos_samples/watermark/tree/master)。
+  完整示例可参考[官方文档](../doccenter-scenario/bpta-add-watermark.md)及[示例demo](https://gitee.com/harmonyos_samples/watermark/tree/master)。
 
   两种方案对比：
 

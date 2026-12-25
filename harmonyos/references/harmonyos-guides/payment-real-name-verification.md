@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-real-
 title: 实名信息验证/授权场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 用户身份验证服务 > 实名信息验证/授权场景
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:46+08:00
+scraped_at: 2026-12-25T08:00:38+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:7035842816b82381d1f5803db192354d440f5cdff5e28347cdae5a3e05e8f2e7
+content_hash: sha256:c2c14a7c498932b50f8c781d13826cfbad0bb2c9ba92d02d6cd0b1d7e7a9114e
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:7035842816b82381d1f5803db192354d440f5cdff5e28347cdae5a3e05e
 
 实名信息验证授权页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/rJSeTsJ0Rd-Tj7Ypm5JuhA/zh-cn_image_0000002838485013.png?HW-CC-KV=V1&HW-CC-Date=20261218T232846Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A90070A8779E1DE3335882CC4BFC4FD70828F742EB680F90051BD65582819A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/ItSo2NgzTomujDVB_wshCg/zh-cn_image_0000002840746077.png?HW-CC-KV=V1&HW-CC-Date=20261225T000038Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E4F007359CF579F229A3AB03F5505459AF8B8AB019FBDF3FD04649EDDC1358A)
 
 ## 接入流程
 
@@ -33,7 +33,7 @@ content_hash: sha256:7035842816b82381d1f5803db192354d440f5cdff5e28347cdae5a3e05e
 
 开发者通过接入Payment Kit实名信息验证授权能力，可以简便快捷地实现用户实名信息验证或获取用户授权后的实名信息（可二选一）。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/pHkLmZtzQ0q21B6SIeK11A/zh-cn_image_0000002810365086.png?HW-CC-KV=V1&HW-CC-Date=20261218T232846Z&HW-CC-Expire=31536000000&HW-CC-Sign=00457AAAF0C1AA3038EE3BF2EB8908B2D4C5D9617407F3A3DAA44BBBC0A16ED1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/rrxZC48PS5iFZQVAIxaOWQ/zh-cn_image_0000002840626087.png?HW-CC-KV=V1&HW-CC-Date=20261225T000038Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E5D85718E987D9E59D7367166918AB4F719A01EF78ED998517DDFF3F8A71081)
 
 ### 实名信息验证
 

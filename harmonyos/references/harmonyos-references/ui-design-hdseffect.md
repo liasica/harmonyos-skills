@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design
 title: hdsEffect (hds高级视效)
 breadcrumb: API参考 > 应用框架 > UI Design Kit（UI设计套件） > ArkTS API > hdsEffect (hds高级视效)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:32:03+08:00
+scraped_at: 2026-12-25T08:03:22+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:3e539349b8892997cac11d25c7860cc410df583fde732b87560ebe9cb4c14993
+content_hash: sha256:2615e6316758c27be2a6ef070c210e836bc337f33c48ca9f1413380db17c9f45
 ---
 
 本模块提供组件的拓展视效能力，包括组件点光源效果、按压光效、动画控制。
@@ -127,7 +127,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/XEmrH5L6QaymtNB_XPdNJw/zh-cn_image_0000002810366662.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233201Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1EB4E692D60520FC30E872429C50DD22527808A0841FBE6CE30E76913B8C6F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/PI_iB6t5Tae5LbiijdQLQw/zh-cn_image_0000002840627679.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000320Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D5E00C83E99C7CEB6FD7FA82D287795CE4201CF5F1364F5FEB5FA800203AFEB)
 
 ### pressShadow
 
@@ -202,7 +202,7 @@ struct PressShadowExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/wWq-n-FQS7akh-3c2_IeIg/zh-cn_image_0000002838526561.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233201Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D8466483BBB281C0C7CEA514785E55F9DCDDD64FED2AA92712596698ABC5F5C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/GptflfGdTEalmZGvbkkOew/zh-cn_image_0000002812587822.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000320Z&HW-CC-Expire=31536000000&HW-CC-Sign=93165F252C2563E3A09A4FB1B53E089674E8DB1EC121753C4403B8C7F923DB69)
 
 ### shaderEffect
 
@@ -304,7 +304,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/wEOtRnLuS2KO6tTsCPw3_A/zh-cn_image_0000002810526658.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233201Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4D387F8EED97775AC9FFFC7BA768416110DBE157F4E9AACB9E9A6373ED00E2A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/SOws0aXNQhyR9PPhtv8ZWA/zh-cn_image_0000002812747826.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000320Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FF46B0112504AF1B21C9C1864AC9F994691ADF678CAAC730BD89074387B494E)
 
 ### buildEffect
 

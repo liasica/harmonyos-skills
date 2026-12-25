@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-audiore
 title: 使用AudioRenderer开发音频播放功能(ArkTS)
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频播放 > 使用AudioRenderer开发音频播放功能(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:07+08:00
+scraped_at: 2026-12-25T08:00:06+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:24c79bed1accdc44fa04c26c3d22f654530454ec157ecc7be381c04b3b5c257a
+content_hash: sha256:6b2abf4019df3ed4e6affee8aad1fc2ea72227e37152a4b51092bd05d5f8ee81
 ---
 
 AudioRenderer是音频渲染器，用于播放PCM（Pulse Code Modulation）音频数据，相比[AVPlayer](using-avplayer-for-playback.md)而言，可以在输入前添加数据预处理，更适合有音频开发经验的开发者，以实现更灵活的播放功能。
@@ -30,7 +30,7 @@ AudioRenderer是音频渲染器，用于播放PCM（Pulse Code Modulation）音�
 
 **图1** AudioRenderer状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/hmtpuc-cSMO7vK_srosFRA/zh-cn_image_0000002810364424.png?HW-CC-KV=V1&HW-CC-Date=20261218T232807Z&HW-CC-Expire=31536000000&HW-CC-Sign=339C6C656C5F1DC443FBA5C671779F5DD417A488C15B20BBD7DCDC422474E641)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/zuImD7reTn-YRFzUNNuw-Q/zh-cn_image_0000002840625425.png?HW-CC-KV=V1&HW-CC-Date=20261225T000006Z&HW-CC-Expire=31536000000&HW-CC-Sign=9738F50755D9CCD425F827919189FA1D1657CF776D49C71D5C589E6617A188BD)
 
 ### 开发步骤及注意事项
 

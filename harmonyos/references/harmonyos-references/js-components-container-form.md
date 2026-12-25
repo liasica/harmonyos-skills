@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: form
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 容器组件 > form
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:08+08:00
+scraped_at: 2026-12-25T08:02:36+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:0f7bd290f26662e3c61611941039ea202ce6fa5f3e0a153c8c8e0cfb7706fdec
+content_hash: sha256:6be6b149b2fc133ab5f0a9b28adae8507dbf8df4bd33cc115f20826e78aedb24
 ---
 
 **说明** 
@@ -82,4 +82,4 @@ export default{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/CXdkSKIuSw-UO9JlmOxcTA/zh-cn_image_0000002810526320.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233108Z&HW-CC-Expire=31536000000&HW-CC-Sign=B45D4FE53C7DC2F3E875244EF1B556E62F75901C19F0DE3B04F417DBA170EF2A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/69dCY-TaRF-E7TWHDwBnDQ/zh-cn_image_0000002812747488.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000235Z&HW-CC-Expire=31536000000&HW-CC-Sign=17B2546E1675C2EB114CBC7344C81B7756329113CC3B05FC0D8C106D0A4F0E05)

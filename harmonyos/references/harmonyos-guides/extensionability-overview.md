@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/extensionabil
 title: ExtensionAbility组件
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用模型 > 应用组件 > ExtensionAbility组件
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:26:58+08:00
+scraped_at: 2026-12-25T07:59:08+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:5b8b4224b91f186606c86b05b271a7b77f975a25b4b94c63b64933f98621f877
+content_hash: sha256:7e6751d182f1ac9d5b365a9ad269cc1e7f5ca13274f8c43118aaae2bc35fccf9
 ---
 
 [ExtensionAbility](../harmonyos-references/js-apis-app-ability-extensionability.md)组件是一种面向特定场景的应用组件。每一个具体场景对应一个不同类型的ExtensionAbility，例如用于卡片场景的[FormExtensionAbility](../harmonyos-references/js-apis-app-form-formextensionability.md)，用于输入法场景的[InputMethodExtensionAbility](../harmonyos-references/js-apis-inputmethod-extension-ability.md)，用于延时任务场景的[WorkSchedulerExtensionAbility](../harmonyos-references/js-apis-workschedulerextensionability.md)等。开发者通过使用不同类型的ExtensionAbility组件，可以扩展和丰富应用功能，更好地与其他应用或系统开展交互。
@@ -76,7 +76,7 @@ content_hash: sha256:5b8b4224b91f186606c86b05b271a7b77f975a25b4b94c63b64933f9862
 
 **图1** 使用InputMethodExtensionAbility组件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/SmcLb553Ts6G3_JVpY_mzw/zh-cn_image_0000002810362956.png?HW-CC-KV=V1&HW-CC-Date=20261218T232657Z&HW-CC-Expire=31536000000&HW-CC-Sign=15F0056179DC1602467ADD203357527896CDEFD8E5ADCEF4C237845E229C3FCC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/wZ4mCmmOQfGq2Ab_NCjXew/zh-cn_image_0000002840623955.png?HW-CC-KV=V1&HW-CC-Date=20261224T235908Z&HW-CC-Expire=31536000000&HW-CC-Sign=768929173DAFAAD9CFD4AB4F71C9228EDC91527E79333592A63C54B24B452201)
 
 ## 实现指定类型的ExtensionAbility组件
 
@@ -84,7 +84,7 @@ content_hash: sha256:5b8b4224b91f186606c86b05b271a7b77f975a25b4b94c63b64933f9862
 
 卡片FormExtensionAbility实现方不用关心使用方何时去请求添加、删除卡片，FormExtensionAbility实例及其所在的[ExtensionAbility](../harmonyos-references/js-apis-app-ability-extensionability.md)进程的整个生命周期，都是由卡片管理系统服务FormManagerService进行调度管理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/H5nM-P1PSI6SFS-BQxiDAg/zh-cn_image_0000002838522855.png?HW-CC-KV=V1&HW-CC-Date=20261218T232657Z&HW-CC-Expire=31536000000&HW-CC-Sign=7635114912077B0606AA7EDAABF5755AD15F38337194D5D908C41990DF613CF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/7tF3ArZ-SSWJzWowt8R8Fg/zh-cn_image_0000002812584106.png?HW-CC-KV=V1&HW-CC-Date=20261224T235908Z&HW-CC-Expire=31536000000&HW-CC-Sign=496B343506B9EF63A2756EC657DD579DA6A6474C11AB61D0461A1C88816BBB79)
 
 * **[EmbeddedUIExtensionAbility](embeddeduiextensionability.md)**
 * **[使用AppServiceExtensionAbility组件实现后台服务](app-service-extension-ability.md)**

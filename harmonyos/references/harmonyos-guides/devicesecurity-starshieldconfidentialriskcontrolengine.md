@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 星盾机密风控引擎
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 星盾机密风控引擎
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:42+08:00
+scraped_at: 2026-12-25T07:59:44+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:04393a0f0cf220b3ff73acbc0cb8e72498b48ff57e7ce7f1c480ddd62d2b0c8e
+content_hash: sha256:0f354e8952f2309f0e59151bac863fa07d69d56fedb44ca796ab200db8385d59
 ---
 
 ## 场景介绍
@@ -29,7 +29,7 @@ content_hash: sha256:04393a0f0cf220b3ff73acbc0cb8e72498b48ff57e7ce7f1c480ddd62d2
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/0LNpP8C8RIq4PlrUefC5Hw/zh-cn_image_0000002810524248.png?HW-CC-KV=V1&HW-CC-Date=20261218T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3F449FD499662D1D514EC5152DD381DC1F67BE6C43E16C4838DA6C80E7E3D21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/NSlWqBmESgGub_ld-IHmAQ/zh-cn_image_0000002812745398.png?HW-CC-KV=V1&HW-CC-Date=20261224T235944Z&HW-CC-Expire=31536000000&HW-CC-Sign=93EEAF21375165DF87EA0F7ABA2685498D4F09C6DF8D50553250A4324952AB1F)
 
 **流程说明：**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: ToolBarV2
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > ToolBarV2
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:04+08:00
+scraped_at: 2026-12-25T08:02:33+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:0c0fd118cf946e94260fca6b0ec25b2465d70d268fb3f85f6545443d068a1797
+content_hash: sha256:e67fd70ee73b6115c70c7ab1e4313fa3bdc6db903dec2b32a44493594e86abe2
 ---
 
 工具栏用于展示针对当前界面内容的操作选项，在界面底部显示。底部最多显示5个入口，超过则收纳入“更多”子项中，在最右侧显示。
@@ -546,7 +546,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/3u2KR6DUShyL57k2km5_ZA/zh-cn_image_0000002810526272.png?HW-CC-KV=V1&HW-CC-Date=20261218T233103Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0C945981B5E7EDFBB969584A0ED85CAA8D472338F4043FD71F807617A52BEDB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ipU4tQTfR4GQ9VKN_R1-Lg/zh-cn_image_0000002812747440.png?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C60D42B649F2EA0E62445ABAD707A172151B08AA69100533C7027D773892461)
 
 ### 示例2（设置工具栏自定义样式）
 
@@ -678,7 +678,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/L7yecPY_T8i9j1oRZVtKSA/zh-cn_image_0000002838486205.png?HW-CC-KV=V1&HW-CC-Date=20261218T233103Z&HW-CC-Expire=31536000000&HW-CC-Sign=A58FD9A635E84359D494154EA1019ED82FCD4630BC662C19E0678399DE58D42C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/9syWMAALQUSwlSv9W67cyQ/zh-cn_image_0000002840747283.png?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=8815582CE09594F6AD43AD8A6A54FCE9A7122E25006DA74C94F107FAB60EC64B)
 
 ### 示例3（设置工具栏自定义播报）
 
@@ -804,4 +804,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/LcbGkJpgSruHxzSt35n3Pw/zh-cn_image_0000002810526272.png?HW-CC-KV=V1&HW-CC-Date=20261218T233103Z&HW-CC-Expire=31536000000&HW-CC-Sign=D73F2DC147C04D09C10267116F1A221646B493F44EF2B4EECF403AB6931AE0E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/dG-wHCZ5R_GCS3KOO8cySg/zh-cn_image_0000002812747440.png?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=A375317585C9B3AA28524AF9F46557973072336105F8C8796DF7FE693D194801)

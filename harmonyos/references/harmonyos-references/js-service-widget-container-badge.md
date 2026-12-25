@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-servic
 title: badge
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > JS服务卡片UI组件 > 容器组件 > badge
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:14+08:00
+scraped_at: 2026-12-25T08:02:40+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:7edb336d3c76eb828067aa6b3a9a27e2fe51f63d907c6c59f57abd2b00d17f20
+content_hash: sha256:023bfdb98ba7849801aa9f0cb401252e73de3f55aced6442c5fcc443d75a66b7
 ---
 
 应用中如果有需用户关注的新事件提醒，可以采用新事件标记来标识。
@@ -99,4 +99,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/F7Dd8JZeQr6lk1R9Ww0x8Q/zh-cn_image_0000002810526562.png?HW-CC-KV=V1&HW-CC-Date=20261218T233114Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D6D228945D99602C432341DFF214A234F8142E63042B642C5F78624D86B8984)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/wsuBPeNqTrSyKH830SbOvg/zh-cn_image_0000002812747730.png?HW-CC-KV=V1&HW-CC-Date=20261225T000240Z&HW-CC-Expire=31536000000&HW-CC-Sign=C79B18565F39EB3FE98D32B3E723A7CCCCF3DBC981DB5F727224D2D1258C243F)

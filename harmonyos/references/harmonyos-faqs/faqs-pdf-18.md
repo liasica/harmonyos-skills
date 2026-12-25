@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-pdf-18
 title: 如何通过Canvas绘制图形并添加到PDF上
 breadcrumb: FAQ > 应用服务开发 > PDF文档解析服务（PDF Kit） > 如何通过Canvas绘制图形并添加到PDF上
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:47+08:00
-doc_updated_at: 2026-06-26
+scraped_at: 2026-12-25T08:08:06+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:e34ee016f542434d9a4225d51e1942b1a50c0cd4896aa657390feadb7302a9a8
 ---
 

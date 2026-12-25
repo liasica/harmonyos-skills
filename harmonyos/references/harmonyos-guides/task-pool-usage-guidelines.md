@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/task-pool-usa
 title: TaskPool使用规范
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS并发 > 多线程并发 > TaskPool使用规范
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:05+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:4b45f2a7415a1d5d4cfb1c5414eb7edaed26f398b335cd92ba1ac4bfbe010d29
+scraped_at: 2026-12-25T07:59:14+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:8326444611781913cf4830ea450285881f636af91f567f3bf2a30e4b81fb107c
 ---
 
 ## 概述
@@ -22,7 +22,7 @@ content_hash: sha256:4b45f2a7415a1d5d4cfb1c5414eb7edaed26f398b335cd92ba1ac4bfbe0
 
 在工程中导入文件和HAR时，某些文件使用了如[@Observed装饰器和@ObjectLink装饰器：嵌套类对象属性变化](../doccenter-capabilities/arkts-observed-and-objectlink.md)、[AppStorage：应用全局的UI状态存储](../doccenter-capabilities/arkts-appstorage.md)等UI装饰器或状态变量，这些UI装饰器或状态变量即使没有被显式调用也可能会被解析执行。然而目前子线程并不支持UI属性，当解析到这些UI装饰器或状态变量时，会抛出异常并返回，导致本模块的解析会被中断。访问这些包含UI的文件中的某些变量时可能会抛出错误：xxx is not initialized，导致功能失效甚至crash。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/aBGOvdRiQD2rUIAUAL6NPA/zh-cn_image_0000002810363012.png?HW-CC-KV=V1&HW-CC-Date=20261218T232704Z&HW-CC-Expire=31536000000&HW-CC-Sign=49E7617AF75CABFF93A1F5AA65A9C9C58EA264B3F3E643DB048F6D292DBEC665)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/UPsjK7MPSnSonmhtN5LqZA/zh-cn_image_0000002840624011.png?HW-CC-KV=V1&HW-CC-Date=20261224T235913Z&HW-CC-Expire=31536000000&HW-CC-Sign=562AC33C348CB09FEC1891C31D79008E6408C191C9F0229311102181435ED209)
 
 另外在一些复杂项目中，即使本模块未发生改动，也可能由于SDK或其他依赖模块发生变更而导致该问题。此类问题排查起来较为困难，因此推荐在开发和迭代阶段就做好相应的约束和验证。
 
@@ -145,7 +145,7 @@ taskpool.execute(correctConcurrentFunc)
 
 因此，当开发者有监听需求时，推荐使用长时任务，主动管理任务所在线程的生命周期。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/0MpJtWeUQx6YTReC0ejsOQ/zh-cn_image_0000002838522911.png?HW-CC-KV=V1&HW-CC-Date=20261218T232704Z&HW-CC-Expire=31536000000&HW-CC-Sign=722ABD9E6E485F203D19EA172DFD7DEE27B48DA21FE931D873E567CA34229A80)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/OgniP6kURGC3OYzaWMrHsw/zh-cn_image_0000002812584162.png?HW-CC-KV=V1&HW-CC-Date=20261224T235913Z&HW-CC-Expire=31536000000&HW-CC-Sign=50F5C399000FE13F64FDEAEA0A910260E3C5FFE9CA8AB38E62C088FA6285A645)
 
 **反例**
 
@@ -237,7 +237,7 @@ TaskPool提供了支持TaskPool子线程和宿主线程通信的接口[sendData(
 
 如果有需要，推荐使用emitter，emitter能够方便地实现宿主线程和子线程之间的双向通信。另外emitter的on()接口具有监听性质，在没有取消注册的情况下，能在任意时间被触发，因此需要在LongTask中注册。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/yyuhjuPvR7OhSbVjhEJhTw/zh-cn_image_0000002810523006.png?HW-CC-KV=V1&HW-CC-Date=20261218T232704Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9ABE68139FDE2D7F48C0AB62B6159641ADD60F5A7F1874D32B6EB0F5F2ACFF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Ii9FrwaORe2UbEOJfh5GFw/zh-cn_image_0000002812744164.png?HW-CC-KV=V1&HW-CC-Date=20261224T235913Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFEB1FAF5941E8AABC6F9A3F058798D583771F489CC79529651E8C2950752261)
 
 **反例**
 
@@ -328,7 +328,7 @@ taskpool.execute(task)
 
 在合适的场景下也可以使用[SequenceRunner](../harmonyos-references/js-apis-taskpool.md#sequencerunner11)()等API，以避免短时间内大量任务连续进入任务池，使线程数瞬间提升到最大。主线程连续处理大量任务密集返回时的回调和微任务会阻塞UI，影响用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/gFMFB5J0QkW90-GRbbsuTA/zh-cn_image_0000002838482941.png?HW-CC-KV=V1&HW-CC-Date=20261218T232704Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BDED2924A5E1245FC1A865C2FBC6E96AAB7905AFB71E79E06742BAAB9581C82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/HPgHie2NS4KBPTpeAbR4Rw/zh-cn_image_0000002840744007.png?HW-CC-KV=V1&HW-CC-Date=20261224T235913Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A97A2D2578C7B7C7A676D5ED166F68082BF1DBA748FBAFC110DF0D6B354A653)
 
 ```ts
 // Sample5.ets
@@ -620,7 +620,7 @@ ArkTS的执行是在单线程中进行的，这意味着异步函数不会自己
 
 一般来说，对于异步任务，开发者在ArkTS线程调用接口，对应接口会返回promise并挂起，异步逻辑则在工作线程中执行。异步逻辑执行完成后，通过线程间通信机制把结果返回到ArkTS线程。回到ArkTS线程后对应的Trace表示为Napi complete，在这一阶段会调用napi\_resolve\_deferred。
 
-当Promise状态变为fulfield之后会执行微任务队列，即执行开发者定义的await之后的逻辑或者then的逻辑。这段耗时和微任务的逻辑和数量密切相关，Napi complete的Trace也会统计这段耗时。这段耗时并不是系统造成的，而是开发者自己的代码的耗时。如果耗时较长，例如在forEach里对返回的数据做复杂的加工处理、渲染UI等，可能会有掉帧的风险。
+当Promise状态变为fulfilled之后会执行微任务队列，即执行开发者定义的await之后的逻辑或者then的逻辑。这段耗时和微任务的逻辑和数量密切相关，Napi complete的Trace也会统计这段耗时。这段耗时并不是系统造成的，而是开发者自己的代码的耗时。如果耗时较长，例如在forEach里对返回的数据做复杂的加工处理、渲染UI等，可能会有掉帧的风险。
 
 ## 示例代码
 

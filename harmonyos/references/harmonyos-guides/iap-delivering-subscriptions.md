@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-deliverin
 title: 权益发放
 breadcrumb: 指南 > 应用服务 > IAP Kit（应用内支付服务） > 商品购买 > 自动续期订阅商品购买 > 权益发放
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:41+08:00
+scraped_at: 2026-12-25T08:00:33+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:5dedd7d17378ab2259eeeb442245bec273d1faed4cdd84b0b8d281f825293a0d
+content_hash: sha256:86affb6b028530efc2aaa74570038c6fee3482f0bb479974dd5aacd635c2bcfa
 ---
 
 ## 对生效中的订阅发放权益
@@ -20,7 +20,7 @@ content_hash: sha256:5dedd7d17378ab2259eeeb442245bec273d1faed4cdd84b0b8d281f8252
 
 ### 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Jo1FaUqgSBqtvuo-k_KhZw/zh-cn_image_0000002810364908.png?HW-CC-KV=V1&HW-CC-Date=20261218T232840Z&HW-CC-Expire=31536000000&HW-CC-Sign=E323EF650CB177FF4563EC85794A871E9B669DCBFDC43584A3B1EEEC5977CFB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/MO6jSTuUQbeLSCl8DbWfVA/zh-cn_image_0000002840625909.png?HW-CC-KV=V1&HW-CC-Date=20261225T000033Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDF098D4E95B0B094742972F7F5D48E61B3FB443A022DD6C225A32B7C3D99C23)
 
 1. 应用客户端向IAP Kit发起[queryPurchases](../harmonyos-references/iap-iap.md#iapquerypurchases)请求，查询用户生效中的订阅列表。
 2. IAP Kit返回[PurchaseData](../harmonyos-references/iap-data-model.md#purchasedata)列表。[PurchaseData](../harmonyos-references/iap-data-model.md#purchasedata)为JWS格式的字符串，承载了相关的订阅信息。
@@ -178,7 +178,7 @@ import {
 
 ### 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/9bWPoPqtTJqcD9l39m17xg/zh-cn_image_0000002838524807.png?HW-CC-KV=V1&HW-CC-Date=20261218T232840Z&HW-CC-Expire=31536000000&HW-CC-Sign=D04A2887F430AC0100C9E8A61FBF132FF767F294D759876BD21C8CCAD0766364)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/cLZlr6EiQZmXaudKtUUGwg/zh-cn_image_0000002812586054.png?HW-CC-KV=V1&HW-CC-Date=20261225T000033Z&HW-CC-Expire=31536000000&HW-CC-Sign=55856B2F4421195F44F8F1427A6409D78F7A2B1373EF4024AAF07A15874509E3)
 
 1. 应用客户端向IAP Kit发起[queryPurchases](../harmonyos-references/iap-iap.md#iapquerypurchases)请求，查询用户已购买但未确认发货的订阅列表。
 2. IAP Kit返回[PurchaseData](../harmonyos-references/iap-data-model.md#purchasedata)列表。[PurchaseData](../harmonyos-references/iap-data-model.md#purchasedata)为JWS格式的字符串，承载了相关的订阅信息。

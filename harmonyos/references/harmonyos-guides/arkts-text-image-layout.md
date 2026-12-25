@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-text-im
 title: 图文混排
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用文本 > 图文混排
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:13+08:00
+scraped_at: 2026-12-25T07:59:21+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:907f5ab06b43dab055186a61ab5d5448148f6e1ba232e46cbecc5bb223e0d652
+content_hash: sha256:f31084350b6e9efedd43c5d565f753abc0cc38e5ee12eb285467be6c1d3ce326
 ---
 
 图文混排是指图片与文字混合排列，文字可展示于图片四周。此排列方式能够直观呈现页面信息，增强视觉冲击力，使页面展示效果更加多样化。
@@ -36,7 +36,7 @@ Text() {
 }.textVerticalAlign(TextVerticalAlign.CENTER)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/uDy_GQm4S5OnZMBCkH0QqQ/zh-cn_image_0000002838523437.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=3680B45E81516F8492D83B7908B37077D17BF4ABE8BF2A0A3A100CF4C82595B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/aUDjRvwPTvKBNqtuk-mZTw/zh-cn_image_0000002812584686.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D00CB65F8C751C8E07EABCA263DB9EF31A954EA8C741DFD92757D1F38AF62B4)
 
 ## 使用属性字符串实现图文混排
 
@@ -224,4 +224,4 @@ struct styled_string_demo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/6n8DztLaQJKzscpqbwmDng/zh-cn_image_0000002810523534.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE2D49D32C325B09A586175300D46D6A4743ECB9C4088AA08054D02467A668AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/PYxz5ZM9QX-XXHJMljoVag/zh-cn_image_0000002812744688.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=522932636B02E8919A9FAC666B8DD38C93A152A8AE5CEAAC090555007C10B403)

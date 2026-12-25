@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native_subthr
 title: Native侧子线程与UI主线程通信
 breadcrumb: 指南 > NDK开发 > 编译工具链 > Native侧子线程与UI主线程通信
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:06+08:00
+scraped_at: 2026-12-25T08:00:55+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:4f34cc37fc75ba2d63c80d917d16af1b20e4011b51ebae7c3c25350895c2c7bf
+content_hash: sha256:9098a9335d43ebda2c42a69093c893467272e8b6307c92ccd4038bdb9528c106
 ---
 
 ## 概述
@@ -42,7 +42,7 @@ HarmonyOS Node-API提供了一系列[线程安全函数](napi-data-types-interfa
 
 **调用流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/uwioEfi7Tp2XJATUbAlqYg/zh-cn_image_0000002838525323.png?HW-CC-KV=V1&HW-CC-Date=20261218T232906Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBAA50659DF9BC873D6DD2F4F4E1C4BD81047DA5159FCA4AF140485B2981D708)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/qaSkiBGNR1eEpbnXffegIA/zh-cn_image_0000002812586570.png?HW-CC-KV=V1&HW-CC-Date=20261225T000055Z&HW-CC-Expire=31536000000&HW-CC-Sign=052A9676A6F8CB9CDF4539E66A1C879340D74F98B2ECED08C19E361BA6BF05A7)
 
 首先ArkTS侧会传递一个回调函数到Native侧，然后在Native侧创建一个线程安全函数，此线程安全函数会绑定一个回调函数（通过napi\_call\_threadsafe\_function()调用线程安全函数时，会触发该回调函数），接着需要保存后续需要用到的上下文信息及参数，然后拆分子线程（子线程绑定了要用到的上下文信息及参数）。
 
@@ -63,7 +63,7 @@ libuv库提供了一个函数uv\_async\_send()，用于在非阻塞事件循环�
 
 **调用流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/j4AsTsXpRROZLkMNQdglkw/zh-cn_image_0000002810525420.png?HW-CC-KV=V1&HW-CC-Date=20261218T232906Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B4FDD518B3AE8FCC7CABB0ACDFBA077C8601B33FD5A33ACCC6C18E4831D6C2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/hMogcJ4CSBmOzs5My1y_GA/zh-cn_image_0000002812746576.png?HW-CC-KV=V1&HW-CC-Date=20261225T000055Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC40D28DD21EBE42013746BFF9F9C7F8B36A6A7822E78DF610F60277041A4D88)
 
 首先ArkTS侧会传递一个回调函数到Native侧，Native侧接收到后会保存后续需要用到的上下文信息及参数，接着通过napi\_get\_uv\_event\_loop()接口获取主线程Loop，该Loop会在主线程中执行，然后初始化async句柄并绑定后续需要在主线程调用的回调函数，运行Loop。接着拆分子线程（子线程绑定了要用到的上下文信息及参数）。
 
@@ -188,7 +188,7 @@ Native侧子线程分配到系统资源之后在子线程中调用uv\_async\_sen
 
 **结果展示**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/GH8VpfH5S-SooKcIMNvr3Q/zh-cn_image_0000002838485353.png?HW-CC-KV=V1&HW-CC-Date=20261218T232906Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A7D613175ABF6F129D19687E30B27209D68C3577D379440002098B438BADD87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/9iyBxWswRLyOc1A50HJ9oA/zh-cn_image_0000002840746417.png?HW-CC-KV=V1&HW-CC-Date=20261225T000055Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB5CD1B6DD49B2758EC351E5F57FA5E3CABF59B68129644DC675284A9BE5EBAC)
 
 ### 基于libuv异步库的uv\_async\_send方法实现
 
@@ -309,7 +309,7 @@ target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so libuv.so)
 
 **结果展示**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/-vRPTp4XRCGJOeUvf_ciJw/zh-cn_image_0000002810365426.png?HW-CC-KV=V1&HW-CC-Date=20261218T232906Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBC4CECE9F469DB2875A24E6F01BE793398646022B1A3F6D93A918563B9FBAB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/pQfU2sE4SPeJdsWKO1mFzg/zh-cn_image_0000002840626427.png?HW-CC-KV=V1&HW-CC-Date=20261225T000055Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA1F1D7F48C0CC42EA3B85779DB524B0143CAF440437FB085984AA5A9F1A8B57)
 
 ## 常见问题
 

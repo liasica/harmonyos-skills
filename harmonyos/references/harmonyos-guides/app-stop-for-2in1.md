@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-stop-for-
 title: 应用退出（PC/2in1）
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用生命周期 > 应用退出（PC/2in1）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:26:59+08:00
+scraped_at: 2026-12-25T07:59:09+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:d5c1497d746253a163faa05d55e34b157a5bd197bd166631b7f7ecc90f425a6b
+content_hash: sha256:e6a42e833a2ac1307e62be75409ec4c98a1f3bc14f3b8b68aae806eea921ca1c
 ---
 
 ## 概述
@@ -16,16 +16,16 @@ PC/2in1设备上常见的应用退出场景主要包括：
 
 * **关闭按钮退出**：用户点击主窗口三键区中的关闭按钮，关闭当前应用窗口。这是最常见的窗口退出方式。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/yA3zI4oHSVOD_auuF98Wvg/zh-cn_image_0000002810362972.png?HW-CC-KV=V1&HW-CC-Date=20261218T232659Z&HW-CC-Expire=31536000000&HW-CC-Sign=160658EFDF05AD29221469B264E302329AA3D767F7B7F6F8EB9F6A754485316D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/rdKXyi5KSU2c07JR_Bkkzg/zh-cn_image_0000002840623971.png?HW-CC-KV=V1&HW-CC-Date=20261224T235908Z&HW-CC-Expire=31536000000&HW-CC-Sign=724EE65AF8881619399CADE47AD2BE74EB4B47734216806736D8EFAE9B3CCE78)
 * **快捷栏退出**：用户在快捷栏右键点击应用图标，并选择“退出”或“关闭所有窗口”，触发应用级别的关闭流程。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/P_85v_p4RGiLKILtcBW2Jw/zh-cn_image_0000002838522871.png?HW-CC-KV=V1&HW-CC-Date=20261218T232659Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C56122F2F00A507B03745815FE89C64948CBA841A8AD84D34FDD0D66221836E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/bvpR3qBARoGtl72AacGUTQ/zh-cn_image_0000002812584122.png?HW-CC-KV=V1&HW-CC-Date=20261224T235908Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A317A036AE40B1C3BF0310EC3F5902C9A8938E66FE6AAAE4E460CBE8C17597A)
 * **托盘退出**：用户在系统托盘区域右键点击应用图标，并选择“退出”，触发应用级别的关闭流程。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/G6Ops4KBQTG2jb8QI7ESDA/zh-cn_image_0000002810522966.png?HW-CC-KV=V1&HW-CC-Date=20261218T232659Z&HW-CC-Expire=31536000000&HW-CC-Sign=65CF1DEBE932669D199F54C2E5B75EB3001EF25238608C0D971F4979BA72B082)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/g_cTpa0aTUmWuZm_NgIh5w/zh-cn_image_0000002812744124.png?HW-CC-KV=V1&HW-CC-Date=20261224T235908Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B0631FF264295B33E320DB626826724BFA354FE0133A55D57F0CF55C49876FC)
 * **关机退出**：用户执行系统关机、重启等操作时，系统会依次关闭所有应用，并触发应用退出流程。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/JE3YLgTlT9-rO4aYauQc3Q/zh-cn_image_0000002838482901.png?HW-CC-KV=V1&HW-CC-Date=20261218T232659Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9CABC76C1939619A0BE6F4D205CF531CE7418BBC6BF9040473E951EAAD16E89)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/vNoYgJwKTe6GuD9TwvWLsg/zh-cn_image_0000002840743967.png?HW-CC-KV=V1&HW-CC-Date=20261224T235908Z&HW-CC-Expire=31536000000&HW-CC-Sign=29D3776C4103B8F30C3CD076D5A200EFB67265C49C9A47359D1422BE891F7FC5)
 
 不同退出场景触发的回调机制存在差异。开发者可根据应用需求选择合适的监听方式。本文将介绍单主窗退出、应用进程退出以及预关闭机制，帮助开发者了解PC/2in1设备上的应用退出开发方式。关于应用退出流程的通用机制，请参见[应用退出流程](app-stop.md#应用退出流程)。
 

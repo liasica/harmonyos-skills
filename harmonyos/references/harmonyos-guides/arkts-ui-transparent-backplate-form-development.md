@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-tran
 title: ArkTS背板透明卡片
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片提供方开发指导 > ArkTS背板透明卡片
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:30+08:00
+scraped_at: 2026-12-25T07:59:36+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:875f86b4041875b57ae119d2253d32482f7d2659f597d3733b4a8eb726186526
+content_hash: sha256:b48d5bf36f67cc73f8df0f44342e085414f2523308a9581d1d3b9c4f648ebcac
 ---
 
 从API version 22开始，Form Kit提供卡片背板元素透明显示的能力，满足更丰富的UI设计以及美观诉求。
@@ -29,25 +29,25 @@ content_hash: sha256:875f86b4041875b57ae119d2253d32482f7d2659f597d3733b4a8eb7261
 
 1. 登录AppGallery Connect，选择“开发与服务”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/yvVp8bsZQJyZ1TWqMukLzA/zh-cn_image_0000002810524102.png?HW-CC-KV=V1&HW-CC-Date=20261218T232730Z&HW-CC-Expire=31536000000&HW-CC-Sign=600207C8C8EE59DC853ED20FDCCBF4652E559EF0BF831E3508CEB2639549E4F4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/aJSclqgjR567ViKvRVJBGw/zh-cn_image_0000002812745252.png?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=D009E7456F6382C23E0D3751D4AD9807CEF126CB81711AA6F27AFBD73B61F9F4)
 2. 在项目列表中找到您的项目，并点击选择需开启开放能力的应用/元服务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/7WcPXbw1SZuQQnMs1rixhA/zh-cn_image_0000002838484035.png?HW-CC-KV=V1&HW-CC-Date=20261218T232730Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD09757DFD58A57595C3253C238ADA39FD49B046A6FD048D2440D8B20BAD7B51)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/5MfPpT57SBCsG2b9FiM0oA/zh-cn_image_0000002840745097.png?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=C07EBEA83DEC3F9B1BD87D5636EC0D3C345441B8D85E05072B8D1B1A886E213B)
 3. 在“开放能力管理”页面，点击背板透明卡片对应的申请按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/oX9JzkJPSGOMQ6qh_C9Cyw/zh-cn_image_0000002810364108.png?HW-CC-KV=V1&HW-CC-Date=20261218T232730Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD7AEB434C04722CE18EC2451AC150B195122AB52F1542B95A27C20EC42E5CDA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/zmdYg9npQkK6sn8ZDKmRMg/zh-cn_image_0000002840625107.png?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=1000932EC6492F98093EA0F6A01548B2A1565B8041A3818E518D9BC52101BE02)
 4. 在“新建业务申请”窗口填写申请信息，然后点击“提交”。申请原因：必填，包括应用介绍、使用场景、申请用途，不超过256个字符。上传附件：必填，提供对应卡片UI设计释义材料，仅可上传1个附件，大小不超过500MB。支持文本、表格、图片、视频、压缩包格式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/XDX9021IRceIrvfFP9sD0A/zh-cn_image_0000002838524005.png?HW-CC-KV=V1&HW-CC-Date=20261218T232730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9F876C3E3E257AD6D346B94654C3DBFC9AC5C507149A57C4AAB71625259DFCD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/BVRUxky-SI-70IUnF8NoXg/zh-cn_image_0000002812585252.png?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2B386CF9FEA30EB44733D88BAC91B8ADEEB2224F16B7A4E464E6F221CDE736C)
 5. 返回“开放能力管理”页面，原“申请”按钮变为“申请中”，1-3个工作日反馈申请结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Fp-7Z3-6QoOGq3rYM5UTeQ/zh-cn_image_0000002810524104.png?HW-CC-KV=V1&HW-CC-Date=20261218T232730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F41BCF59F9ABB6DA4FC4221D11A6A8FA86049A1EE5124366CEE423397817AD06)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/UjmPwbCpRUmajGAp_ohTpg/zh-cn_image_0000002812745254.png?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=194E36C8A928C45404618EC60D86F0243C0CAD711546E7E1EAB77229E2BFE875)
 6. 申请审批通过后，互动中心会发送通知给您，同时“申请中”按钮会变为置灰显示的“申请”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/ma8_5jjVScGZaFPTRKK0Kg/zh-cn_image_0000002838484037.png?HW-CC-KV=V1&HW-CC-Date=20261218T232730Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFF8BC42DECFDE5324466269A29DD6B176E816867C35B40EE57B9F9D95C7BAE8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/Hw12UxJnTdOySF-qleDdYA/zh-cn_image_0000002840745099.png?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEFEDE3DAE50CA6E3F232BB06A93DDF299D9F99EA77D1542469296AEDB78F975)
 7. 能力申请通过后，勾选背板透明卡片的能力开关，点击右上角“保存”。至此，您的应用已成功接入开放能力。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/ZclrDpkOQZqfD0rQV9PgKA/zh-cn_image_0000002810364110.png?HW-CC-KV=V1&HW-CC-Date=20261218T232730Z&HW-CC-Expire=31536000000&HW-CC-Sign=78758C8A3419BFAAA5188A185B826BEC4FC0E5399A183E76815F6A0B8C5E659E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/rs7GgW2KTxeozUVFe6_Qug/zh-cn_image_0000002840625109.png?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=01BC0B337DF3D15BA61AD42E05E133D95D6CEBCED51F8FA87A5B75EFF25ECD65)
 
 ## 开发步骤
 
@@ -212,4 +212,4 @@ content_hash: sha256:875f86b4041875b57ae119d2253d32482f7d2659f597d3733b4a8eb7261
 4. 在应用调试或发布时，进行[手动签名](ide-signing-manual.md)后运行。
 5. 用户可在卡片中心-卡片管理页面，点击“添加至桌面”，此时在桌面即可看到新添加的背板透明卡片。结果示例如下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/ETdcPCdKQ2CvkDCQjFCMBQ/zh-cn_image_0000002838524007.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232730Z&HW-CC-Expire=31536000000&HW-CC-Sign=13214F3A05E6981FF40D9D56B3B8B10F2A1D13DDC72D3AECCBF4ADA528F031C3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/iuRa9pnYQ2yadrHzA8Obcg/zh-cn_image_0000002812585254.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FCB8D729CC7DB38CB102B25476B06C8C10002B7804086A207CC9460599E3363)

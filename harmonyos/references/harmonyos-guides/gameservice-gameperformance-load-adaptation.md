@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-g
 title: 设置游戏负载自适应（ArkTS）
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 游戏场景感知（可选） > 开发指导（ArkTS） > 设置游戏负载自适应（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:35+08:00
+scraped_at: 2026-12-25T08:00:29+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:e68d700bf87d6dc5e2409e0c7f79e1fcaf04978df755053c67d50838b1fdfd14
+content_hash: sha256:fafcdd9ec2df47007dd50845a61e43c03b2ee617658de4cdb077e7f012c5e1aa
 ---
 
 从5.0.0(12)版本开始，游戏场景感知服务支持负载自适应能力。
@@ -15,7 +15,7 @@ content_hash: sha256:e68d700bf87d6dc5e2409e0c7f79e1fcaf04978df755053c67d50838b1f
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/4m6bCZOITZ-iTQ4gbLpkAw/zh-cn_image_0000002810364876.png?HW-CC-KV=V1&HW-CC-Date=20261218T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C68A2F3A544963C2BDDBE84435F2296802ACA423F078E9F78D1D97E1C99CBF2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/ECetsFUyQvqxt0_UUFGvnA/zh-cn_image_0000002840625877.png?HW-CC-KV=V1&HW-CC-Date=20261225T000029Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B59CBC4FBEDF19085FE2C651D2053386C809594D3757F1FEB4DD1FD655D1113)
 
 1. 游戏启动后调用[gamePerformance.init()](../harmonyos-references/gameservice-gameperformance.md#gameperformanceinit)接口对游戏场景感知进行初始化。
 2. 初始化成功后，游戏调用[gamePerformance.on()](../harmonyos-references/gameservice-gameperformance.md#gameperformanceondevicestatechanged)接口注册设备状态变化事件监听，订阅设备状态变化通知。

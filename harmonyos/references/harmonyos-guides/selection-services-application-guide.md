@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/selection-ser
 title: 实现一个划词扩展能力
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 划词服务 > 实现一个划词扩展能力
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:54+08:00
+scraped_at: 2026-12-25T07:59:54+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:bb006fd13d66d22fe03296883ecb5b34817a8e164ca914aca62dc2dc0036b997
+content_hash: sha256:b7591a7aed3210b749a9d0bfe2a89b93b910d814dbc2b99576924b7430bd8423
 ---
 
 ## 接口说明
@@ -48,7 +48,7 @@ content_hash: sha256:bb006fd13d66d22fe03296883ecb5b34817a8e164ca914aca62dc2dc003
    ├── module.json5                             # 配置文件
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/nv-SHEeQRtOnzb3JpkNY2Q/zh-cn_image_0000002810364324.png?HW-CC-KV=V1&HW-CC-Date=20261218T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=A408E8ECAED402B2F250604690BA3B9424E2D21217C6D9B727B9DC65B712ED94)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/PfH046FHT7i38FzMk1IPyw/zh-cn_image_0000002840625323.png?HW-CC-KV=V1&HW-CC-Date=20261224T235954Z&HW-CC-Expire=31536000000&HW-CC-Sign=765400DBD40D66F8FE32C85B271D82769AADA523E98430FF0883BEAEAC6E4180)
 2. 在[SelectionModel.ets](https://gitcode.com/openharmony/applications_app_samples/blob/master/code/DocsSample/SelectionService/SelectionAppSample/entry/src/main/ets/models/SelectionModel.ets)文件中，开发者可自定义划词模块管理类，用于统一管理划词内容、窗口等信息。并且实现一些get、set接口，便于信息的类间传递。
 
    ```typescript

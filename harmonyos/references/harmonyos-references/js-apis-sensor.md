@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.sensor (传感器)"
 breadcrumb: API参考 > 系统 > 硬件 > Sensor Service Kit（传感器服务） > ArkTS API > @ohos.sensor (传感器)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:41+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:9e2fc06b7aca6c88c6b49ba67e38b01542e264302627e2e8cc1a905cc9b91a97
+scraped_at: 2026-12-25T08:04:22+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:5c1302eb1162b10552ec0f33f647f62dab6ee48af769de54731ad3b74a35a987
 ---
 
 @ohos.sensor 模块是鸿蒙操作系统提供的传感器服务模块，属于 SensorServiceKit。该模块为开发者提供了统一的传感器数据访问能力，涵盖设备上各类物理传感器的数据订阅、查询以及传感器算法计算。
@@ -798,7 +798,7 @@ try {
 
 on(type: SensorId.ORIENTATION, callback: Callback<OrientationResponse>, options?: Options): void
 
-订阅方向传感器数据。使用callback异步回调。方向传感器用于测量设备绕Z轴旋转的角度(alpha)、绕X轴旋转的角度(beta)和绕Y轴旋转的角度(gamma)，适用于屏幕旋转、指南针、姿态感知等场景。调用后，系统会按设定频率通过callback持续上报方向数据。调用本接口的应用或服务可以通过提示用户使用8字校准法来提高应用获取的方向传感器的精度，此传感器理论误差正负5度，具体的精度根据不同的驱动及算法实现可能存在差异。
+订阅方向传感器数据。使用callback异步回调。方向传感器用于测量设备绕Z轴旋转的角度(alpha)、绕X轴旋转的角度(beta)和绕Y轴旋转的角度(gamma)，适用于屏幕旋转、指南针、姿态感知等场景。调用后，系统会按设定频率通过callback持续上报方向数据。
 
 **说明** 
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-data-dete
 title: 使用Web组件的智能分词能力
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 处理网页内容 > 使用Web组件的智能分词能力
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:27+08:00
+scraped_at: 2026-12-25T07:59:32+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:fb34df2b655aeee8455d1d0376713344c8bcfcb420a139e6027839260e274d21
+content_hash: sha256:89dd8094f63c853303780ad7f54908b2c502811abdada1ce7f3de5968cfdde30
 ---
 
 从API version 20开始，ArkWeb提供了H5页面内的文本分词识别功能，支持文本分词高亮、分词长按预览及文本选择菜单扩展等。这些功能需将[enableDataDetector](../harmonyos-references/arkts-basic-components-web-attributes.md#enabledatadetector20)设置为true，默认为false。
@@ -82,13 +82,13 @@ struct Index {
 
 点击实体文本，弹出对应的操作菜单，如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/3YTFVxKFR3y3OK5znZWS2g/zh-cn_image_0000002810364030.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232726Z&HW-CC-Expire=31536000000&HW-CC-Sign=1346F5A7EC458D36DE1B5144FF90FB035C80FCFAE4B971D77600884B9125042E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/ibT_OKA7S6OxyQlRkV2Bgw/zh-cn_image_0000002840625027.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=50B12740E72BEA86B6AFB2D1EBFE5C95D5FBECC9A29FF7FB6E3EFA2AA705262F)
 
 鼠标右键点击、鼠标拖拽将触发超链接的默认行为。
 
 接口[dataDetectorConfig](../harmonyos-references/arkts-basic-components-web-attributes.md#datadetectorconfig20)未被使用，或其参数[TextDataDetectorConfig](../harmonyos-references/ts-text-common.md#textdatadetectorconfig11对象说明)的enablePreviewMenu设置为false时，长按、拖拽将触发超链接的默认行为，如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/4r9bBCOURbmqYcrPtJMWxQ/zh-cn_image_0000002838523927.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232726Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C924277D9B53B8FE728BC77EAEAEDD04599FAC24292CEE79EBEA1C98B60AA0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/nM-zrMQ9SeCSFoWuZmPJmQ/zh-cn_image_0000002812585174.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2B61032044B537A2C3B91BBAED1587F3D0E1B5009A63F0EC95A69FF9553BFFC)
 
 页面文本元素的计算样式存在user-select:none时，实体菜单中“选择文本”的选项无效，但在[copyOptions](../harmonyos-references/arkts-basic-components-web-attributes.md#copyoptions11)不为CopyOptions.None时，仍可以复制实体文本。
 
@@ -110,7 +110,7 @@ controller: this.webController
 
 在[copyOptions](../harmonyos-references/arkts-basic-components-web-attributes.md#copyoptions11)不为CopyOptions.None时，长按被高亮的实体文本，会弹出预览菜单，如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/LlC9oQCDT1eBuh1JflqBEg/zh-cn_image_0000002810524026.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232726Z&HW-CC-Expire=31536000000&HW-CC-Sign=52257E7C2D92F7B0A63034980074E579EE5ED1E8752877D6CEDE597167350268)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/gPXHwVnWQBK0hc1pvHdvPQ/zh-cn_image_0000002812745176.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D52EDB5BAF081F8EC35ABC2AAA57AD95687BE81635FA574ECB5D46612A38BA5)
 
 通过[bindSelectionMenu](../harmonyos-references/arkts-basic-components-web-attributes.md#bindselectionmenu13)绑定的[自定义菜单](web-menu.md#自定义菜单)与分词长按预览菜单互不影响。长按被高亮的分词超链接不会弹出自定义超链接菜单，长按普通超链接也不会弹出分词预览菜单。
 
@@ -124,6 +124,6 @@ controller: this.webController
 * 选中文本中仅包含一个匹配识别类型的实体（可通过[dataDetectorConfig](../harmonyos-references/arkts-basic-components-web-attributes.md#datadetectorconfig20)配置支持的识别类型）。
 * 不处于“全选”操作状态下的文本。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Jc6C0iuPQWegMISYo22Zfw/zh-cn_image_0000002838483959.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232726Z&HW-CC-Expire=31536000000&HW-CC-Sign=3854EC44920B58054D61C7B3578D88B660B29FFE6138A3838950FA4D21B0BB21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/Vrima1ooQp2PjG3QDYHoLQ/zh-cn_image_0000002840745021.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=98AFD81F84577715FFE8294CDC310AB5E718CAC2218DA489E63DA72F1F067292)
 
 AI菜单项的出现与是否选中高亮的实体文本无关，只要满足上述条件，AI菜单项就会显示。

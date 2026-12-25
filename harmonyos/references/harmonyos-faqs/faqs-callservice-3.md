@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-callservic
 title: 当应用主进程被终止，企业联系人信息来去电页面显示的内容如何获取
 breadcrumb: FAQ > 应用服务开发 > VoIP通话服务（Call Service Kit） > 当应用主进程被终止，企业联系人信息来去电页面显示的内容如何获取
 category: harmonyos-faqs
-scraped_at: 2026-09-23T07:00:02+08:00
-doc_updated_at: 2026-09-22
+scraped_at: 2026-12-25T08:08:06+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:bcf871b1cc926ccc95e25ab4f5ab293eb4d2238af928e1473176ce0605c3b20d
 ---
 

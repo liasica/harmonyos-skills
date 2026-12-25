@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-
 title: 常见列表流
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 列表与网格 > 常见列表流
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:13+08:00
+scraped_at: 2026-12-25T07:59:21+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:6948eab55234af714f545aa30a038fcac4f6d36252744e638df0736631ddd7e9
+content_hash: sha256:fd879ccc588368edc03b4a14e007eb76030214895f6c0ef281561fe9ab8b18f7
 ---
 
 ## 概述
@@ -56,7 +56,7 @@ Refresh组件可以进行页面下拉操作并显示刷新动效，List组件配
 
    实现效果：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/763OXlF5So6AQSSdtBPe5Q/zh-cn_image_0000002810523464.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C78AE180C47E45072D6DC0CF097D7B1397DC0AC443B2E3A331423A89E791F17)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/e62gVLBjRgyLb__8kzBFPw/zh-cn_image_0000002812744618.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=B01B001A3ED2A442BC390D1B3B585B26676E4776A45C056A5B83B7850CDFA1F0)
 2. 在List的第一个ListItem分组中，使用Swiper组件构建页面轮播图内容。
 
    ```ts
@@ -86,7 +86,7 @@ Refresh组件可以进行页面下拉操作并显示刷新动效，List组件配
 
    实现效果：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/ZFc-zRStTtyHSh2axvbPrw/zh-cn_image_0000002838483397.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA5B6F093472FEDD8DFE63602537291D86BFCD8C343EC79ABBCE4A12DEEF5F60)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/IN3WX1OZQraDKkAR9-lZDg/zh-cn_image_0000002840744463.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ADB8F66C022F155BAE8E09353449E081C243B006C0DA49F0899F1A536436395)
 3. 在List的第二个ListItem分组中，使用Grid组件构建页面网格区域。
 
    ```ts
@@ -118,7 +118,7 @@ Refresh组件可以进行页面下拉操作并显示刷新动效，List组件配
 
    实现效果：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/YNHGLXiYS3izARirUuj9tg/zh-cn_image_0000002838483375.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=027A870B7DA2B69EC0992A538FDB32B17A806BB16D92BA688128B53E3765C1DD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/Q5K2J6AKTwi7ZBHo436Cfw/zh-cn_image_0000002840744441.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=A23C831DFA218E1C84ABB195260DE895F9D6271606F7BDCEFB613F36779200DD)
 4. 推荐内容及列表内容的构建。
 
    ```ts
@@ -184,7 +184,7 @@ Refresh组件可以进行页面下拉操作并显示刷新动效，List组件配
 
    实现效果：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/S6iGoceDS923uK6bCx9oWg/zh-cn_image_0000002810363470.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3A60C249C69738EB3261A11DFE8BBE29B34C7F103E30ECAC24FDFB015418C66)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/5AQh44k4ROSSWIAMRr_qIw/zh-cn_image_0000002840624469.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=94787A542674D66D5ECE96CC0639EAB12B638768AA8D86D9873046CF879775D3)
 5. 将构建好的页面内容，放在Refresh组件内部，并给List和Refresh组件添加对应的[onReachEnd()](../harmonyos-references/ts-container-list.md#onreachend)和[onRefreshing()](../harmonyos-references/ts-container-refresh.md#onrefreshing)回调，实现下拉模拟刷新和上滑添加列表数据的效果。
 
    ```ts
@@ -307,7 +307,7 @@ Tabs组件可以在页面内快速实现视图内容的切换，让用户能够�
 
    实现效果：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/cHz_TwYxSq2481MkzqFQeg/zh-cn_image_0000002838523371.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=51A60E7335152EC3B0677AB7C1DA5B3CD60D09140FDDAB7F46DBEFA956147CC6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/2hyt2UblS0aPvsCiB3O3Jw/zh-cn_image_0000002812584620.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=84CF70C2A5C96FAC98D9ED7155869B0A7E3180351DE713EBBF6F8FB202ABD763)
 2. 构建顶部搜索区域。
 
    ```ts
@@ -326,7 +326,7 @@ Tabs组件可以在页面内快速实现视图内容的切换，让用户能够�
 
    实现效果：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/WGLucOmcRyyJQqAALXTiqw/zh-cn_image_0000002810523468.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB000EED02DFE05CA1A2DAA053031846BFD1D4102B021090A4FAD16FD5BEFE76)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/Tbp31JQsQd2FO3ldN1SRjw/zh-cn_image_0000002812744622.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=637899E33973E5668BE5E25523BC789123BB0AE3F9C5C1887B1C3DDB550E1B63)
 3. 图片占位区域、自定义导航内容及列表内容构建。
 
    ```ts
@@ -373,7 +373,7 @@ Tabs组件可以在页面内快速实现视图内容的切换，让用户能够�
 
    实现效果：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/eiLA8E1TSb-8pDJ99ppb6w/zh-cn_image_0000002838483401.png?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=29EB8643A7CEEE9ECAA22E3F24E5D0268229E8C5770D5F61C4EE3356360E7A68)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/znqoeBpNRZ6FvL6JKXaHEQ/zh-cn_image_0000002840744467.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=787DA9D2940D243EBD07426C7C915C8BEE94FA93A080EC2680D46A98C8759F80)
 4. 给List组件添加的[nestedScroll](../harmonyos-references/ts-container-list.md#nestedscroll10)属性，结合calc计算实现中间自定义Tab页签区域吸顶展示的效果。
 
    ```ts
@@ -400,7 +400,7 @@ Tabs组件可以在页面内快速实现视图内容的切换，让用户能够�
 
 **实现效果**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/4-4jYYh8SQ-VDx0iGfiw0Q/zh-cn_image_0000002810363474.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9A813F30AE82787D551383EAC804D776888123029880DBA2F3410D56DB7E448)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/lDnyjIftRWu2eZKRQPKpSw/zh-cn_image_0000002840624473.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF587B7AE36E081DF207E52075E3917D3F55A122885FA41A35D7F743515E7788)
 
 ## 分组吸顶场景
 
@@ -535,7 +535,7 @@ Tabs组件可以在页面内快速实现视图内容的切换，让用户能够�
 
 **实现效果**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/0l_R42O-RUGxQH3qakX-Dw/zh-cn_image_0000002838483403.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F1FE999E548F7D3DF5D896B90E1DB556B721926C531444FA9FCB380B951090F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/zQYMWtacTxqwf0vvB3uXSA/zh-cn_image_0000002840744469.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=E17F514931FCDA511B2895DB445397DFF489B9B143C43480F8C2C7E1E14553F3)
 
 ## 二级联动场景
 
@@ -631,7 +631,7 @@ Tabs组件可以在页面内快速实现视图内容的切换，让用户能够�
 
 **实现效果**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/3qHJVOYERMKfdRc3viOyTA/zh-cn_image_0000002810523472.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3E2EB15027954F2F60C93799A28498D920FCF9C62D78F9A0D4D9CA7084799E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/vtqP3ORKRpW6sKKCwrlqtQ/zh-cn_image_0000002812744626.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E3A505D6EBF87952544AE9C850D40DF445985508CA146DC9362C935B3E6359A)
 
 ## 示例代码
 

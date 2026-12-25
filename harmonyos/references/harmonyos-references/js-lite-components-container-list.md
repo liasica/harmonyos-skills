@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-c
 title: list
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Lite） > 容器组件 > list
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:12+08:00
+scraped_at: 2026-12-25T08:02:39+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:abb0a67615ebd6155a0350c48f077e722cc11d91d4bab3f806077adb8b65544a
+content_hash: sha256:c5854727f5ffc511bcb8cea611ba407a67dd98b44aec7705c3cc9c1937354476
 ---
 
 列表包含一系列相同宽度的列表项。适合连续、多行呈现同类数据，例如图片和文本。
@@ -140,4 +140,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/zbkSUIV3R3yQTLmJJYABFQ/zh-cn_image_0000002838526447.png?HW-CC-KV=V1&HW-CC-Date=20261218T233112Z&HW-CC-Expire=31536000000&HW-CC-Sign=852F19CE8176F18CBFFE5926615AE8462771B39BF7BA43162CDDF631CAF97BB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/jEcszIkARmKZiPZMRv5aCg/zh-cn_image_0000002812587708.png?HW-CC-KV=V1&HW-CC-Date=20261225T000239Z&HW-CC-Expire=31536000000&HW-CC-Sign=08A1072F6F4D3F781754F6F100B5F0ACEB64AA40FBB4F380F90152CD87B3DF40)

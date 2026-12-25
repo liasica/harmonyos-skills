@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/enterprisespa
 title: Enterprise Space Kit简介
 breadcrumb: 指南 > 应用服务 > Enterprise Space Kit（企业数字空间服务） > Enterprise Space Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:34+08:00
+scraped_at: 2026-12-25T08:00:28+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:2798fe0b9e584f261834971febca260894a2968e4eaea8282cb5f546d38f4eec
+content_hash: sha256:57460bc3cdff8e151fc4a5035e881390ed3786b074424632db18895696e2f627
 ---
 
 Enterprise Space Kit（企业数字空间服务）为企业[MDM](mdm-kit.md)应用提供[企业数字空间](enterprisespace-introduction.md#企业数字空间基础特性)的空间管控、空间互传管控等API，助力企业依托MDM应用实现集中管理与远程配置，确保企业数字空间适配企业业务场景，同时满足数据传输安全管控要求。
@@ -16,11 +16,11 @@ Enterprise Space Kit（企业数字空间服务）为企业[MDM](mdm-kit.md)应�
 
 **空间互传：** 企业数字空间专属应用，支持跨空间文件共享。企业可自主管控数据流转，保障数据安全，实现高效共创。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Z6pT5IMLSpO5dR1kJVh-qQ/zh-cn_image_0000002838524753.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5631D00F1E8BBF52F5498F5094104749289113729B3F4A96DE918F99C557AA8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/OfXSvZQIThan57Q6z5IgFg/zh-cn_image_0000002812586002.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000027Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CD5EBB7A67E1BECA11DA47FC1E4B797ED007917161B1E34D2F072E004F072CF)
 
 **空间切换：** 通过四指横滑、快捷键等多种便捷方式在两个空间之间丝滑切换，切换时身份、网络、数据整体切换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/vGWYvUoRSx6rtTrFRUrItw/zh-cn_image_0000002810524852.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4920CD3C26CCCE1A18318C8A4B1191C24C2B2A1F76F9091B702EF28069042DD8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/WFfckxbWQhu10nxegmPCig/zh-cn_image_0000002812746006.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000027Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F8D21113CD49F717C55559B613D828D0C69809AC25B5FD6AC443F42FA47D127)
 
 **空间开启：** 企业可通过HEM或MDM开启企业数字空间。HEM开启的具体操作步骤请参考[PC企业版配置](https://developer.huawei.com/business/cn/doc/HEM/hem_user-guide_add-reseller_management-devices-ot-0000002307766441#section1177603005511)。
 

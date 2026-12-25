@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-screentime
 title: 屏幕时间守护服务的策略设置与使用时长查询
 breadcrumb: FAQ > 应用服务开发 > 屏幕时长守护服务（Screen Time Guard Kit） > 屏幕时间守护服务的策略设置与使用时长查询
 category: harmonyos-faqs
-scraped_at: 2026-11-13T09:06:35+08:00
-doc_updated_at: 2026-11-12
+scraped_at: 2026-12-25T08:08:10+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:1f7a40290f43d3173080ed00c33f136b49a9111fbb184fd308a9dea778ec3c3c
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-core-visio
 title: 如何解决主体分割保存的图片背景非透明的问题
 breadcrumb: FAQ > AI功能开发 > 机器学习 > 基础视觉（Core Vision） > 如何解决主体分割保存的图片背景非透明的问题
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:55:00+08:00
-doc_updated_at: 2026-07-09
+scraped_at: 2026-12-25T08:08:34+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:3b763d1807e1bd3cafdce122333681f8048fa6caec6660276ea6fa78e214be95
 ---
 

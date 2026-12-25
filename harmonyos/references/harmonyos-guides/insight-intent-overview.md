@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/insight-inten
 title: 意图框架概述
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 方舟智能开发框架开发指导 > 意图框架开发指导 > 意图框架概述
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:00+08:00
+scraped_at: 2026-12-25T07:59:09+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:99bbfeda6b744a68ed1c9d3243fd81d298ef64526a657f7844ad620f4058a561
+content_hash: sha256:41f488cf297e32a02fa67fd470bad1062dd9ccb9ff25539e0f3380f64355943d
 ---
 
 ## 场景介绍
@@ -34,7 +34,7 @@ content_hash: sha256:99bbfeda6b744a68ed1c9d3243fd81d298ef64526a657f7844ad620f405
 * 意图查询：系统入口可以查询注册到意图框架的意图及其定义。
 * 意图执行：系统入口根据用户请求匹配到相应意图后，触发该意图的执行，并将必要的参数传递给应用。应用执行对应功能并返回执行结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/WgwfGl4RQzaqkLX-vwWPtw/zh-cn_image_0000002810522988.png?HW-CC-KV=V1&HW-CC-Date=20261218T232700Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2ABBDA65DAC2A356393A94191F1D98E05A2E3FD054D404F311BBB4F4650FC12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/spuwDejqQF-kXPdvM-PpOg/zh-cn_image_0000002812744146.png?HW-CC-KV=V1&HW-CC-Date=20261224T235909Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE555ACEF9B47872FAF36AA1B1ACEAFCD63B58BB44033EDC81F7F7B9963E5750)
 
 ## 意图开发方式
 

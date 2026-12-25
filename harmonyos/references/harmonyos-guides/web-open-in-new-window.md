@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-open-in-n
 title: 在新窗口中打开页面
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 设置基本属性和事件 > 在新窗口中打开页面
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:25+08:00
+scraped_at: 2026-12-25T07:59:31+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:8f59fe698077c38fd793cbcd3a203128cce7dd12d40b4f874e0b5794e6c46563
+content_hash: sha256:1b6af2c81ae2123fad016b9dfe62c6b6b92c7f3d8aa8f79312f626ea6ba05921
 ---
 
 Web组件提供了在新窗口打开页面的能力，开发者可以通过[multiWindowAccess()](../harmonyos-references/arkts-basic-components-web-attributes.md#multiwindowaccess9)接口来设置是否允许网页在新窗口打开。当有新窗口打开时，应用侧会在[onWindowNew()](../harmonyos-references/arkts-basic-components-web-events.md#onwindownew9)接口或[onWindowNewExt()](../harmonyos-references/arkts-basic-components-web-events.md#onwindownewext23)接口中收到Web组件新窗口事件。开发者需要在此接口事件中新建窗口来处理Web组件的窗口请求。
@@ -115,4 +115,4 @@ struct WebComponent {
 
 **图1** 新窗口中打开页面效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/_rlAFKOlRgSnHCRdFNY2xw/zh-cn_image_0000002838483921.png?HW-CC-KV=V1&HW-CC-Date=20261218T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0EF39369CA0CA297E7107C4CCEF461BC2949547BACC7357D3A6721703466F37)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/RNhLGUcxQjOs88BgU9UHYg/zh-cn_image_0000002840744983.png?HW-CC-KV=V1&HW-CC-Date=20261224T235930Z&HW-CC-Expire=31536000000&HW-CC-Sign=B11ED0A7A4241E72927140F76CF3EA4DA6583832A5604E30A72A5C021EDEA4EB)

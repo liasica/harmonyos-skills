@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: NavRouter
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 已停止维护的组件与接口 > NavRouter
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:07+08:00
+scraped_at: 2026-12-25T08:02:35+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:db4a8dd5185f7ac64e692c9bcf47ee331bf0ff8b503e505f9d5a9063f1afc24f
+content_hash: sha256:30f8dfc150855a07ca6701d66e36745ea1eaf242498b6fd2639a8d53e3a70e2c
 ---
 
 导航组件，默认提供点击响应处理，不需要开发者自定义点击事件逻辑。
@@ -230,4 +230,4 @@ struct NavRouterExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/JKplg2EbSTOzaXFPY1Ouhg/zh-cn_image_0000002838526207.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233107Z&HW-CC-Expire=31536000000&HW-CC-Sign=0981A84413BD4723676CBCD8E871ADCD541D3EF738CF474A317A0AB8297A445B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/BebnGiNQSNOLnD7kC6mDlQ/zh-cn_image_0000002812587468.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000234Z&HW-CC-Expire=31536000000&HW-CC-Sign=864D8DDD129F05B7B587E60FE8E5667D0D13DC945956CDA96F048C8E41BDA11C)

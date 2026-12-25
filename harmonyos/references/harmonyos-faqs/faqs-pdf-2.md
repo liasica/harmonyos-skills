@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-pdf-2
 title: 如何实现PDF的预览缩略图
 breadcrumb: FAQ > 应用服务开发 > PDF文档解析服务（PDF Kit） > 如何实现PDF的预览缩略图
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:46+08:00
-doc_updated_at: 2026-08-12
+scraped_at: 2026-12-25T08:08:05+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:8acf4e3f205a88b2feacb636c7ea73337a7864318c0d35c950666eab464da156
 ---
 

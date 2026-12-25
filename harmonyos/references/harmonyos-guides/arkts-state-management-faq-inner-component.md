@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state-m
 title: 组件内状态管理常见问题
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理常见问题 > 组件内状态管理常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:11+08:00
+scraped_at: 2026-12-25T07:59:19+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:fb19ffb59defa1903bddffcb7a32b509dc816be8bc176297446068f3de321989
+content_hash: sha256:a81159dd4aab314e134fee4b7b1930d75949eb3d601c5d54afe58826894fe75d
 ---
 
 在ArkUI应用开发中，组件内状态管理的合理使用直接影响应用的性能和开发效率。然而，开发者在实践中常因更新机制理解不足，导致组件行为异常或渲染效率下降。本文将介绍组件内状态管理的常见问题与解决方案。
@@ -806,7 +806,7 @@ struct Index {
 
 直接操作状态变量，三次触发计算函数，运行[耗时](ui-inspector-profiler.md#trace调试能力)结果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/-wGeka8-T4OtynNsxQQH6w/zh-cn_image_0000002810363262.png?HW-CC-KV=V1&HW-CC-Date=20261218T232711Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBE78F19FFF53DB80A805B53BD697592435C84B2920183A4587E0F6C31A69B3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/52XFDXTrR4mwL8mOjUhM9w/zh-cn_image_0000002840624263.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=73C676A5976B232052C6C76CEC4EE84410623F78AA35AF8A96B7E0EEBE8963FB)
 
 【正例】
 
@@ -853,7 +853,7 @@ struct Index {
 
 使用临时变量取代状态变量的计算，三次触发计算函数，运行耗时结果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/_fFvB71EQwewPEHvN6nptg/zh-cn_image_0000002838523161.png?HW-CC-KV=V1&HW-CC-Date=20261218T232711Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9A3BFCFB38D21B48754719C84945A81CD2D17EBFCF9457F222FDA726DB6CD4A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/CZfjH_XcQT6MUzaohRwpxg/zh-cn_image_0000002812584412.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=956C8FFB71146EAB1B7F1D9AB7C531B830416D23646BA0B89F1F2230E4C4A6FE)
 
 【总结】
 
@@ -1007,7 +1007,7 @@ struct MyComponent {
 
 上述代码运行效果如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/7_nfGjrbQyCJzRIfFy-IUg/zh-cn_image_0000002810523256.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232711Z&HW-CC-Expire=31536000000&HW-CC-Sign=985F5507BE7C1CECE552949F96D71DE4BE4489302F78623C5F0F243397F64301)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Wvvv2MyCQYS3b9JC9mg-rQ/zh-cn_image_0000002812744414.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=D508E28F205932C0AA0D742D32CD8DC7F3B8807CE7247A90B9D3D889D52E342C)
 
 可以观察到在点击更改message之后，图片“闪烁”了一下，同时输出了组件的onAppear日志，这说明组件进行了重建。这是因为在更改message之后，导致LazyForEach中这一项的key值发生了变化，使得LazyForEach在reloadData的时候将这一项ListItem进行了重建。Text组件仅仅更改显示的内容却发生了重建，而不是更新。而尽管Image组件没有需要重新绘制的内容，但是因为触发LazyForEach的重建，会使得同样位于ListItem下的Image组件重新创建。
 
@@ -1156,7 +1156,7 @@ struct ChildComponent {
 
 上述代码运行效果如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/4swrEnANTVSRh3Dt7edQlQ/zh-cn_image_0000002838483191.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232711Z&HW-CC-Expire=31536000000&HW-CC-Sign=A015265AED278126A3C887C84C4280D3B703670C07F724EB28CCE20083DC3CB1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/VyaDZ9goRwOlKaK-CmNkVQ/zh-cn_image_0000002840744259.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=387ED0D8BF9400AA73E95A4826BA5BA68B240837FCDFB646F9D69568E6C80365)
 
 可以观察到UI能够正常刷新，图片没有“闪烁”，且没有输出日志信息，说明没有对Text组件和Image组件进行重建。
 
@@ -1222,7 +1222,7 @@ struct Page {
 
 上述代码运行效果如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/7F2U2RE3SnKtA_KJjNKvAA/zh-cn_image_0000002810363264.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232711Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D59EA8355CFEB175D2262AAEF0950F69B170B85E2B73FAFDC872D005166AD1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/CqejooqQSP-TgptxrHbSOQ/zh-cn_image_0000002840624265.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=B853EEDD4397B82F145AD5D1895C25B8636B304DD0882EAC039615A380A4D042)
 
 由于ForEach中生成的item是一个常量，因此当点击改变item中的内容时，没有办法观测到UI刷新，尽管日志表明item的值已改变（这体现在打印了“change font size”的日志）。因此，需要使用自定义组件，配合@ObjectLink来实现观测的能力。
 
@@ -1291,7 +1291,7 @@ struct Page {
 
 上述代码的运行效果如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/PYp0MkZ-S_Ghk301D0WrdQ/zh-cn_image_0000002838523163.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232711Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAC0A770975FC12525FF092205DB7765B3500FAE22A0A9DC3B611D188E365037)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/uT3sgNJtQiiBzUeQgCs0Fw/zh-cn_image_0000002812584414.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=461AC1F977C2B24C0B367ECC782F84EF80AF4C9526E370A6E24288745ED483EC)
 
 使用@ObjectLink接受传入的item后，使得TextComponent组件内的textStyle变量具有了被观测的能力。在父组件更改styleList中的值时，由于@ObjectLink是引用传递，所以会观测到styleList每一个数据项的地址指向的对应item的fontSize的值被改变，因此触发UI的刷新。
 

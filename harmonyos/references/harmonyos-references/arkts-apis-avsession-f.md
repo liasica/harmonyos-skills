@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Functions
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > ArkTS API > @ohos.multimedia.avsession (媒体会话管理) > Functions
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:56+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:d0c1f4eb4b2f3f905aeca8795aeac8d1a0b9bc862ba262e9bee9981e6df5c5c1
+scraped_at: 2026-12-25T08:04:36+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:675cc7b54aee74048b56bcf912ce7822f728a2e8b3c2a557d15767a24bb449a8
 ---
 
 **说明** 
@@ -72,9 +72,10 @@ struct Index {
             let currentAVSession: avSession.AVSession;
             let tag = "createNewSession";
             let context: Context = this.getUIContext().getHostContext() as Context;
-            let sessionId: string;  // 供后续函数入参使用。
+            let sessionId: string;
+            let sessionType: avSession.AVSessionType = 'audio';
 
-            avSession.createAVSession(context, tag, "audio").then(async (data: avSession.AVSession) => {
+            avSession.createAVSession(context, tag, sessionType).then(async (data: avSession.AVSession) => {
             currentAVSession = data;
             sessionId = currentAVSession.sessionId;
             console.info(`Succeeded in creating AV session, sessionId: ${sessionId}`);
@@ -135,9 +136,10 @@ struct Index {
           let currentAVSession: avSession.AVSession;
           let tag = "createNewSession";
           let context: Context = this.getUIContext().getHostContext() as Context;
-          let sessionId: string;  // 供后续函数入参使用。
+          let sessionId: string;
+          let sessionType: avSession.AVSessionType = 'audio';
 
-          avSession.createAVSession(context, tag, "audio", async (err:BusinessError, data: avSession.AVSession) => {
+          avSession.createAVSession(context, tag, sessionType, async (err: BusinessError, data: avSession.AVSession) => {
               if (err) {
                 console.error(`Failed to create AV session, error code: ${err.code}, error message: ${err.message}`);
                 return;
@@ -203,7 +205,7 @@ struct Index {
           .onClick(()=>{
             let currentAVSession: avSession.AVSession;
             let context: Context = this.getUIContext().getHostContext() as Context;
-            let sessionId: string;  // 供后续函数入参使用。
+            let sessionId: string;
             let sessionTag: string;
 
             avSession.getAVSession(context).then(async (data: avSession.AVSession) => {
@@ -327,7 +329,7 @@ struct Index {
             avSession.getAllSessionDescriptors().then((descriptors: avSession.AVSessionDescriptor[]) => {
               console.info(`Succeeded in getting all session descriptors, length: ${descriptors.length}`);
               if (descriptors.length > 0 ) {
-                avSession.createController(descriptors[0]?.sessionId).then((avcontroller: avSession.AVSessionController) => {
+                avSession.createController(descriptors[0]?.sessionId).then((avSessionController: avSession.AVSessionController) => {
                   console.info('Succeeded in creating controller.');
                 });
               }

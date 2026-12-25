@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-overvie
 title: UI开发 (兼容JS的类Web开发范式)概述
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > UI开发 (兼容JS的类Web开发范式)概述
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:20+08:00
+scraped_at: 2026-12-25T07:59:27+08:00
 doc_updated_at: 2026-05-08
-content_hash: sha256:7d7a7e702b012aa0a85d4b57ffb181a4862ccc1855edc6f1a3125adffeca4a07
+content_hash: sha256:2faa78dad0c9a660ea6c7438060d10ef30b9f95fd56c65234bde078d52e093d2
 ---
 
 兼容JS的类Web开发范式的方舟开发框架，采用经典的[兼容JS的类Web开发范式API](../harmonyos-references/arkui-js-full-comp.md)、CSS、JavaScript三段式开发方式。使用HML标签文件进行布局搭建，使用CSS文件进行样式描述，使用JavaScript文件进行逻辑处理。UI组件与数据之间通过单向数据绑定的方式建立关联，当数据发生变化时，UI界面自动触发更新。此种开发方式更接近Web前端开发者的使用习惯，快速将已有的Web应用改造成方舟开发框架应用。主要适用于界面较为简单的中小型应用开发。
@@ -16,7 +16,7 @@ content_hash: sha256:7d7a7e702b012aa0a85d4b57ffb181a4862ccc1855edc6f1a3125adffec
 
 兼容JS的类Web开发范式的方舟开发框架，包括应用层（Application）、前端框架层（Framework）、引擎层（Engine）和平台适配层（Porting Layer）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/yji500RYT8-_uLAR_WLC3A/zh-cn_image_0000002810523826.png?HW-CC-KV=V1&HW-CC-Date=20261218T232720Z&HW-CC-Expire=31536000000&HW-CC-Sign=C60A24BA2C09C30EA6817371C0C9D16B0C336E4C3D1FD96BB67AE0722DE545C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Wd5KWBuVSIalLLXlDn5NqQ/zh-cn_image_0000002812744976.png?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D784364287981333BFA14EF38CE1501240AE9A6DCC7CB8160F5D136FB3EBF9F)
 
 * **Application**
 

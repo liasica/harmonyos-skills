@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/content-embed
 title: 客户端应用开发
 breadcrumb: 指南 > 应用框架 > Content Embed Kit（内容嵌入服务） > 客户端应用开发
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:28+08:00
-doc_updated_at: 2026-12-18
+scraped_at: 2026-12-25T07:59:33+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:86f68fa27dc4d8f7cef792d35c8df3c3e37ed5a6cb1611ec883fd45194c77f2b
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-notificati
 title: requestEnableNotification接口申请通知权限的机制是怎样的
 breadcrumb: FAQ > 应用服务开发 > 用户通知服务（Notification Kit） > requestEnableNotification接口申请通知权限的机制是怎样的
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:47+08:00
-doc_updated_at: 2026-10-27
+scraped_at: 2026-12-25T08:08:17+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:f10f4db5c2473ed65cfe859d34b0f8b9b140432bef7c21cefb0810ac88628a46
 ---
 

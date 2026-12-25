@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: TimePicker
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 按钮与选择 > TimePicker
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:48+08:00
+scraped_at: 2026-12-25T08:02:19+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:5f8e62482ad94cd7fd772f4a175e6816703b723ba9ec476c50de94a231f29da4
+content_hash: sha256:2237e76c8f8efae6f5dd2ea3dd19e2cff7719d5219c6348b74fbc957f2203cb3
 ---
 
 TimePicker是用于滑动选择时间的组件，支持12/24小时制、多种时间格式（小时/分钟/秒）、循环滚动、样式定制和时间范围限制等功能。适用于日程安排、时间预约、任务管理等需要用户选择时间的场景，能够提升用户体验，减少输入错误，并可快速集成到应用中。
@@ -592,7 +592,7 @@ struct TimePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/axXek5SqQi2qhbb3V8HLzQ/zh-cn_image_0000002810365820.png?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=06013C81327CC9938A07A8029730989EF778C8133369FFC094BF86A069433D8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/M8WH4YDzSIyv3ejxWKDdnQ/zh-cn_image_0000002840626829.png?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE9CBD78A9138B16CBFA514A092D6C0EB1B7BECE20FEDACC921DA82D91AA8F1F)
 
 ### 示例2（切换小时制）
 
@@ -632,7 +632,7 @@ struct TimePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Lk5cI8cRT9iGaJBGJai9LA/zh-cn_image_0000002838525719.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0BF8C5E7F29539AFEE3B2E1A04DCC488D0A3BEA6FBEAA0CD74B1D8D646E1353)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/hFrmLu1AQwGlPnI8cWjTNw/zh-cn_image_0000002812586974.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=550A040F4614E12EB222E5323A67D0E96F1EE5CA19B5D1B85C4D3FC8F48BCB24)
 
 ### 示例3（设置时间格式）
 
@@ -663,7 +663,7 @@ struct TimePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/rwPWFnJJTa-E3Ujq4ipJLQ/zh-cn_image_0000002810525816.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=E73BF62E3C7943EEDB40135D3DA956158558DA7B0C9E8868F47F8FB800AEFCA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/1Ubww3i0TG6IwWPJ9b38HA/zh-cn_image_0000002812746978.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CDEED39CCFAD6E29FF8CC845DAE34EE724E766DE0C5F7D6E7D8551613B547FF)
 
 ### 示例4（设置循环滚动）
 
@@ -704,7 +704,7 @@ struct TimePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/1aVeSww1QLyha3aALdDisg/zh-cn_image_0000002838485749.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5136EAE7EA40AFE09C42F932DC92BB4E866F1A7F8735876444F6F984F818356)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/9j7EmTnkTSaS5zSE9V65rQ/zh-cn_image_0000002840746821.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A1097628F59255B011775E39AF67D8BAD4E07DC0A1B126F3128219DB70230D7)
 
 ### 示例5（设置时间选择组件的起始时间）
 
@@ -736,7 +736,7 @@ struct TimePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/NPFffKvVRFeXQ9tZMhZJaQ/zh-cn_image_0000002810365822.png?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0BC1FACD359C9503E04324EB969351220BA0A252000E903F6D1783E4F03C66D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/nhsmnMj4SH-TuZy8zqh_qg/zh-cn_image_0000002840626831.png?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=35D5DB5B59A341F32210499D5D0A808EE86BB4BA0C37C095D2632DD03EAFC05C)
 
 ### 示例6（设置时间选择组件的结束时间）
 
@@ -768,7 +768,7 @@ struct TimePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/A7kDGc8PRxyLn4Qrt1p5aA/zh-cn_image_0000002838525721.png?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BCD6FAFA3864FCA1B6DBE4AEF00F10C634C6D6EA9DF73B2AABB0FD17A44ECFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Ut03JRSQTuiTGpvV30Eyhw/zh-cn_image_0000002812586976.png?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=7925EE6C57C7E974E1C0E3A8245F3DA27157B7CF3C9D582EA9B893CF1F951806)
 
 ### 示例7（设置上午/下午跟随时间联动）
 
@@ -802,4 +802,4 @@ struct TimePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/7CKdUj34RoStUH0Nx4XkKQ/zh-cn_image_0000002810525818.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=736951A0917826796ABBF3131FEB0B598C19AF0373561A9FC0C21B298404ED45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/JYs-NL68SQqUDeai1i0rBQ/zh-cn_image_0000002812746980.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=714D16519C96949CCCC4A969C3E23E56D980C8B918503EA31C1218E4A3196D86)

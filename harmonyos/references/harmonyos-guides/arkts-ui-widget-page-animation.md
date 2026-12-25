@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: ArkTS卡片为组件添加动效
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片提供方开发指导 > ArkTS卡片UI界面开发 > ArkTS卡片为组件添加动效
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:30+08:00
+scraped_at: 2026-12-25T07:59:35+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:0725ecfcd7df2b995d40d8c3cd538b3ef782935afdb5f2421cf84cb2da8d9857
+content_hash: sha256:b65bd765215dbbe4c7ec519031b46bbda704cb7e85a6cb5cdf770aee28aea91a
 ---
 
 ArkTS卡片开放了使用动画效果的能力，支持[显式动画](../harmonyos-references/ts-explicit-animation.md)、[属性动画](../harmonyos-references/ts-animatorproperty.md)、[组件内转场](../harmonyos-references/ts-transition-animation-component.md)能力。ArkTS卡片使用动画效果时具有以下限制：
@@ -27,7 +27,7 @@ ArkTS卡片开放了使用动画效果的能力，支持[显式动画](../harmon
 
 以下示例代码使用[animation](../harmonyos-references/ts-animatorproperty.md)接口实现了按钮旋转的动画效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/6V9bJhhVSqOnmyn1cfGOjQ/zh-cn_image_0000002810524090.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232730Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDD3634002761A066A78D2419DA579AD0FB1FD69C618D7D541797C713591DFE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/uh-JpwNdRiWsAnDlNnLIow/zh-cn_image_0000002812745240.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3A7FF108B68ECBB5860FCCE8038E186F5324A000F18C1E81E78AF86269F4D7F)
 
 ```typescript
 @Entry
@@ -59,7 +59,7 @@ struct AnimationCard {
 
 以下示例代码使用[transition](../harmonyos-references/ts-transition-animation-component.md)接口实现了在卡片内图片出现与消失的动画效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/usvXnhbTTTmPtf2HoCdJew/zh-cn_image_0000002838484023.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232730Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBD54179E12EEA6CD90CCE54F8E15BC8D7A3A2169802FBB92C932C7234F752CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/RXrPFvyRT020y4_6hpVhaA/zh-cn_image_0000002840745085.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=57095B5D953F5A0B534B64133AD48CC563FD957CEF1B052ED2A86C000A4007DD)
 
 ```typescript
 // entry/src/main/ets/widget/pages/TransitionEffectExample1.ets

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/right-click-m
 title: 配置应用右键扩展菜单（PC/2in1）
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 典型场景的开发指导 > 配置应用右键扩展菜单（PC/2in1）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:26:55+08:00
+scraped_at: 2026-12-25T07:59:06+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:0b71382403e25d35d301c80f00710359cdb09693d767e9fe29e278d3faa102cf
+content_hash: sha256:414329a4ffbf50e95848bebcd7d8b8c0d96ff5b272c0469d0d1ef33b0e34d803
 ---
 
 应用通过配置右键菜单，可以在桌面、文件管理器的右键菜单中注册自定义菜单项，用户点击后拉起应用执行对应的操作，从而将应用的能力便捷地融入系统的文件操作流程中。典型场景如下：
@@ -202,4 +202,4 @@ resources/base/profile路径下的menu.json配置文件示例如下：
 
 效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/NEwZqmEiSzat2RRK-fFklg/zh-cn_image_0000002838482863.png?HW-CC-KV=V1&HW-CC-Date=20261218T232655Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4167214907AA97FE068C6BBF91CA2206824C5AE276AEBED40F952ED27B1F714)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/BkNhkd0NQj2SWrXJg0Pg4A/zh-cn_image_0000002840743929.png?HW-CC-KV=V1&HW-CC-Date=20261224T235905Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C7D2EAAC67BEFBDD918928192B3F8D751145BC3C602543C9D5233A8B265E75C)

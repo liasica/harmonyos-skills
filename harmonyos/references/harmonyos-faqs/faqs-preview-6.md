@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-preview-6
 title: 如何实现Word文件预览功能
 breadcrumb: FAQ > 应用服务开发 > 通用文件预览服务（Preview Kit） > 如何实现Word文件预览功能
 category: harmonyos-faqs
-scraped_at: 2026-09-02T15:04:27+08:00
-doc_updated_at: 2026-08-12
+scraped_at: 2026-12-25T08:08:11+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:49f471e7c0bf4e64a4bf6ba594afe873ff47966c36a224073cc3c20624e887ff
 ---
 

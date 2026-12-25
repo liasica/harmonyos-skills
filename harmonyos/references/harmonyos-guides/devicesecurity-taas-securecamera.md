@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 安全摄像头场景
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 可信应用服务 > 安全摄像头场景
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:41+08:00
+scraped_at: 2026-12-25T07:59:44+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:ec9c474546a748cadf9d4201f6f43410eb12943c5c53c824243f701b74924710
+content_hash: sha256:950e106c64b3eb43b0a9d0860d5498a2e6b5dbca27a997b217a9496c218825b6
 ---
 
 ## 场景介绍
@@ -43,7 +43,7 @@ private getSecureCameraDevice(cameraManager: camera.CameraManager): camera.Camer
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/HqhXFxJQQhW5qZzsoFD8GQ/zh-cn_image_0000002810364236.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0AB5B39DCFA68D1BDBDA4445968EC8423FDB7BCED3500D19DB6752552DF237A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Lxn16pU0SNuxXfWEJbs3dg/zh-cn_image_0000002840625235.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235943Z&HW-CC-Expire=31536000000&HW-CC-Sign=01BAE4C51B77796173E6BC13D7F16686C2B408656FCD1C25BFEBC2416746C03E)
 
 ## 接口说明
 

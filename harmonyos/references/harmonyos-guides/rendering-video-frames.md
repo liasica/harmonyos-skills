@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/rendering-vid
 title: 渲染视频画面
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码开发实践 > 渲染视频画面
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:11+08:00
+scraped_at: 2026-12-25T08:00:09+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:dc752b0637b1fc3bfc76f33155ffe31ae9f44a0cb41a4c6d4a61f92204c1026a
+content_hash: sha256:ddd3a017e0275c9c9f54f3001c39bab244a4e25b789cb737e4ab482ecd1a6b92
 ---
 
 ## 概述
@@ -34,13 +34,13 @@ content_hash: sha256:dc752b0637b1fc3bfc76f33155ffe31ae9f44a0cb41a4c6d4a61f92204c
 2. 初始化视频解码的环境，包括初始化解封装器、初始化解码器。
 3. 启动解码器、解码输入子线程、解码输出子线程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/UtU8tlFlTMy1qnKBrr60mA/zh-cn_image_0000002810364458.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCC64D7C725424DF0847557FFFDF8D192C1A47B1C30A4C86861BDC30DA91B7BF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/U1icNA1tQOCP3KSLUmcGqg/zh-cn_image_0000002840625459.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000008Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B47DFF312A65AEC98AAB3FDAF17339F89DDDDB477ADC642CAE4B18A53EDB1A6)
 4. 通过OnNeedInputBuffer获取可用的AVBuffer（参考：[native\_avbuffer.h](../doccenter-references/api/capi-native-avbuffer-h.md)）后，在解码输入子线程中，将解封装器读取视频数据填充到AVBuffer中，并提交给解码器进行解码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/hrH4YnoUQI-jieqtqSWHTQ/zh-cn_image_0000002838524355.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=6951A900E19CC8D856FB92D2E61FE169FCF9B9AA4B8573D354D4CA6F527913CB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/P5pwiCqIT-20yb0OAKtH1Q/zh-cn_image_0000002812585602.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000008Z&HW-CC-Expire=31536000000&HW-CC-Sign=44790F91C5EEB7A0B71196530F168A06DFA4B194A0D1DDB92ED234366A0BD2D8)
 5. 通过OnNewOutputBuffer获取解码的视频数据后，在解码输出子线程中，将解码后的视频数据提交给输出Surface（即XComponent的NativeWindow）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/CPk2Z9QqTh6Weyp-qRobcQ/zh-cn_image_0000002810524454.png?HW-CC-KV=V1&HW-CC-Date=20261218T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=20038C1F82FC09051EF75AEFD42844E6E91FD57F975DD2F83EE7D221B05E6343)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Fy9T1A_dRoWCJP4TDpQBXw/zh-cn_image_0000002812745606.png?HW-CC-KV=V1&HW-CC-Date=20261225T000008Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F65F31D7FD3CD1421578B985EB2D6D29E9524F8D95FFE77C5C5AD08BF133477)
 
 ### 开发步骤
 
@@ -413,7 +413,7 @@ OpenGL(Open Graphics Library)是一种跨语言、跨平台的应用程序编程
 2. 创建NativeImage对象，并根据NativeImage获取NativeWindow对象。
 3. 获取XComponent的NativeWindow对象，并根据XComponent的NativeWindow对象创建EGLSurface。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/90HOUSmGRuCijjLXNZGIBA/zh-cn_image_0000002838484387.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAC7916C3B481480B9DF1D508E80A59F012FD0ACA3598B3C9450C91177176952)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/KLBeqxVPTIWCJi9Po6oW4A/zh-cn_image_0000002840745449.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000008Z&HW-CC-Expire=31536000000&HW-CC-Sign=57B5B7AEA4472420F49B8267592F525D921ABB3B4F2B31C4782CF1B238AA3F22)
 4. 初始化视频解码的环境，包括初始化解封装器、初始化配置解码器。
 
    **说明** 
@@ -421,15 +421,15 @@ OpenGL(Open Graphics Library)是一种跨语言、跨平台的应用程序编程
    在初始化配置解码器时，与直接使用XComponent渲染的方案不同，解码器设置Surface的入参是NativeImage的NativeWindow对象，而不是XComponent的NativeWindow对象。
 5. 启动解码器、解码输入子线程、解码输出子线程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/vYWuI1mAS3mz66d0g8y_Zw/zh-cn_image_0000002810364460.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8F11F5548595D993C1D08D3FC4499681CC649BB26E0AADED0D04409D37624D8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/d3hGETuoTcGnISSzCXxEtg/zh-cn_image_0000002840625461.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000008Z&HW-CC-Expire=31536000000&HW-CC-Sign=260D37AEFEA6C6264A698658AA69CA68CF0372FD3710BFF4D6C6CAC47782E8DB)
 6. 通过OnNeedInputBuffer获取可用的AVBuffer后，在解码输入子线程中，将解封装器读取视频数据填充到AVBuffer中，并提交给解码器进行解码。
 7. 通过OnNewOutputBuffer获取解码的视频数据后，在解码输出子线程中，将解码后的视频数据提交给输出Surface（当前Surface为NativeImage的NativeWindow对象）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/FKv2nytjTU6dxHzcdlC1NQ/zh-cn_image_0000002838524357.png?HW-CC-KV=V1&HW-CC-Date=20261218T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=3933661065E351492C5920697541E2633A6E50EBB91B782A4A297D5EB85BC862)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Z3r7LI29Qs2kau6zfbosxw/zh-cn_image_0000002812585604.png?HW-CC-KV=V1&HW-CC-Date=20261225T000008Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C647FA0736CC3AC81FAFC8A606133D9E4EA2792872EF7ADAC06B0C9D2DD75DD)
 8. 通过NativeImage，将视频图像缓存更新至OpenGL的纹理上。
 9. 通过eglSwapBuffers交换前后缓冲区的内容，并将渲染结果显示在屏幕。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/vDbKc1UdT8S6cSGZ-KtkaA/zh-cn_image_0000002810524456.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=628F6F2BC528C5F2F1D05706D6F36D7387BC09E3298B4AE927798A435996CA41)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/krShqiTLT2Si82ilYGB6Mg/zh-cn_image_0000002812745608.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000008Z&HW-CC-Expire=31536000000&HW-CC-Sign=582E2F58AFA30811C812A900ECE8F311DEE9881F4A6E38C3990A3F04FDB35EB5)
 
 ### 开发步骤
 
@@ -769,7 +769,7 @@ NativeImage是提供Surface关联OpenGL外部纹理的模块，表示图形队�
 2. 创建NativeImage对象，并根据NativeImage获取NativeWindow对象。
 3. 获取XComponent的NativeWindow对象，并根据XComponent的NativeWindow对象创建Vulkan的Surface用于显示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/-USdSzZERrqSFm2IybaYkQ/zh-cn_image_0000002838484389.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BC4DE79813E76E24178AC2A1DD431A0D43C40E2ED0C519CF546CBB70C0B624E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/xHeIp9UrQrWZPkrIsLqB1g/zh-cn_image_0000002840745451.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000008Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7FB19241A95D26319F291EF7D02565A5EDFB00C246A7FD3A835BDF515720EE7)
 4. 初始化视频解码的环境，包括初始化解封装器、初始化解码器。
 
    **说明** 
@@ -781,7 +781,7 @@ NativeImage是提供Surface关联OpenGL外部纹理的模块，表示图形队�
 8. 在NativeImage的回调onFrameAvailable()有可用数据后，通过OH\_NativeImage\_AcquireNativeWindowBuffer()获取视频数据，并通过OH\_NativeBuffer\_FromNativeWindowBuffer()转化为NativeBuffer的类型。
 9. Vulkan根据NativeBuffer创建对应的ImageView用于采样，同时，创建对应格式的采样器，通过采样器将YUV格式的图像转化成rgba的图像，最后，通过渲染管道进行显示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/c101S_jXRNK-bCRTn78kOQ/zh-cn_image_0000002810364462.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=66560E15F48CE4D17006E787D6874A5EF63C1951BD9D3762002A936EE30EF627)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/j8nVRp4bTiGxTQ-4i-_lzg/zh-cn_image_0000002840625463.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000008Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8E754C93F50753C4D14B56946949A92DDE0C33F85F8B2922D97815BF1371678)
 
 ### 开发步骤
 

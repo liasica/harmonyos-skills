@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-share-3
 title: 如何获取到其他应用分享的内容
 breadcrumb: FAQ > 应用服务开发 > 内容分享服务（Share Kit） > 如何获取到其他应用分享的内容
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:48+08:00
-doc_updated_at: 2026-08-12
+scraped_at: 2026-12-25T08:08:09+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:8098ef87a006b2bdc131d03ccadf6cf5da2aa3b30d43e9c6d49aaa2f8ed26497
 ---
 

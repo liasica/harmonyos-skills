@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/start-express
 title: 拉起快递类应用（startAbilityByType）
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用间跳转 > 拉起指定类型的应用 > 拉起快递类应用（startAbilityByType）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:26:59+08:00
+scraped_at: 2026-12-25T07:59:09+08:00
 doc_updated_at: 2026-09-20
-content_hash: sha256:fd2f581c99fa0e3ab2f97872a9d28e42e2215c114e553440b7f158ab8b349c95
+content_hash: sha256:4fe5297a15d2b09a313caac8a1e6d25523e34e5c5d25424f4035b1bad3509d6f
 ---
 
 本章节介绍如何拉起快递类应用扩展面板。
@@ -76,7 +76,7 @@ startAbilityByType接口中type字段为express，支持查询快递意图，对
 
    效果示例图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/hsWvvtIpTgK0UwU2GLpPQQ/zh-cn_image_0000002838522879.png?HW-CC-KV=V1&HW-CC-Date=20261218T232659Z&HW-CC-Expire=31536000000&HW-CC-Sign=46933DAD8D36028F7DC43EA9C40E0E1DA8940E32F23C640E73C147260A6EB02C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/hVz4nl5cTtu2vULzUdnoCQ/zh-cn_image_0000002812584130.png?HW-CC-KV=V1&HW-CC-Date=20261224T235909Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E6448F2D9BDD0E7D45F9BF13FA04D8D9C670B4DBB1E34FAB819C81C7930291B)
 
 ## 目标方开发步骤
 

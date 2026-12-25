@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/multi-thread-
 title: 多线程并发概述
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS并发 > 多线程并发 > 多线程并发概述
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:04+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:fb184566cc1661f46c51089657a856e1be9157bc91e9a23a00d067639215309c
+scraped_at: 2026-12-25T07:59:13+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:abddd6d6e929dae19e7ea2f024218595fea4bb82de7d2d0f770bdc75cc0efce5
 ---
 
 多线程并发是指在单个程序中同时运行多个线程，通过并行或交替执行任务来提升性能和资源利用率的编程模型。在ArkTS应用开发中，多线程并发适用于多种业务场景，常见的业务场景主要分为以下三类，更详细的使用请参考[应用多线程开发概述](multithread-develop-overview.md)。
@@ -38,7 +38,7 @@ Actor并发模型中，不同Actor之间不共享内存，需通过消息传递�
 
 以下示例伪代码和示意图展示了如何使用内存共享模型解决生产者消费者问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/XlXX54BNQB-YqwLnP19uqQ/zh-cn_image_0000002838522909.png?HW-CC-KV=V1&HW-CC-Date=20261218T232704Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5DFCA5CA38BE0528250BC03F695B7702C45A0FBF23D919EA58DADF796428C7B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/OHmOydlhSG2T0YMCXaPBFw/zh-cn_image_0000002812584160.png?HW-CC-KV=V1&HW-CC-Date=20261224T235913Z&HW-CC-Expire=31536000000&HW-CC-Sign=D214EE72D85E379BF317A219BE84ED5A3C0ADB3361C63741F2F3B945B5FF2217)
 
 为了避免不同生产者或消费者同时访问同一块共享内存容器时产生脏读、脏写现象，同一时间只能有一个生产者或消费者访问该容器。即不同生产者和消费者需争夺使用容器的锁。当一个角色获取锁后，其他角色需等待该角色释放锁，才能重新尝试获取锁以访问该容器。
 
@@ -150,7 +150,7 @@ export function main(): void {
 
 以下示例简单展示了如何使用基于Actor模型的TaskPool并发能力来解决生产者消费者问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Ic_TN06ATwSa0uOvHEdn0w/zh-cn_image_0000002810523004.png?HW-CC-KV=V1&HW-CC-Date=20261218T232704Z&HW-CC-Expire=31536000000&HW-CC-Sign=D82A52F99C2B948340ADC19F53D62D603B592975D11DEDBF8B2B2E84048AEADA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Tit5jZWuTou372_bz7HD7A/zh-cn_image_0000002812744162.png?HW-CC-KV=V1&HW-CC-Date=20261224T235913Z&HW-CC-Expire=31536000000&HW-CC-Sign=3147C70CC9A21771F202E27FCF11C8A822D1AB8A3F94AB636888E99C03B588C9)
 
 Actor模型中，不同角色之间并不共享内存，生产者线程和UI线程都有自己的虚拟机实例，两个虚拟机实例之间拥有独占的内存，相互隔离。生产者生产出结果后，通过序列化通信将结果发送给UI线程。UI线程消费结果后，再发送新的生产任务给生产者线程。
 

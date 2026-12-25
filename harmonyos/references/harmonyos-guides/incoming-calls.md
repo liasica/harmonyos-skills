@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/incoming-call
 title: 来电场景
 breadcrumb: 指南 > 应用服务 > Call Service Kit（通话服务） > 来电场景
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:32+08:00
+scraped_at: 2026-12-25T08:00:26+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:c452edaacce1299bd2aeb3e1dc1f0e1736fa31cf23db26d34e2d255db6de1dc2
+content_hash: sha256:1aaa50f7b1b64c9ab2e2670a1e56095fbf542e0c704496d634e72f00fb7f5d3a
 ---
 
 ## 场景介绍
@@ -28,11 +28,11 @@ content_hash: sha256:c452edaacce1299bd2aeb3e1dc1f0e1736fa31cf23db26d34e2d255db6d
 
 ### 来电场景：接听流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/4TqlTqp6RQONq_-XSJC_8A/zh-cn_image_0000002838484731.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5386634179C0911F8976192B67C206A6CAD5A1215A1B27CD88DB43B1AA95677)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/dXuIQbjFRDa8uwLW2tbu4A/zh-cn_image_0000002840745795.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000026Z&HW-CC-Expire=31536000000&HW-CC-Sign=E388C7B28AB69051C31C21A7718FD5622CE0C67FC4316C4AC1EC70E9AC277CFD)
 
 ### 来电场景：拒接流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/pWWSMgQoRyO1OrpBh6Iu_Q/zh-cn_image_0000002810364804.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FC5FE7A589B8776D9EB60035F7D7B60E23710739692CD3D5242FA8BDA1D0036)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Kq5Efh7YTKq_l5-b-UKyJg/zh-cn_image_0000002840625805.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000026Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F83C802F3A53D41F51862702DD32CFB464DC2ADE3564426B0CEF21B2B83F9EF)
 
 ## 接口说明
 

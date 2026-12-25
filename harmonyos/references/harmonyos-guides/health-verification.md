@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-verifi
 title: 申请验证获取正式权限
 breadcrumb: 指南 > 应用服务 > Health Service Kit（运动健康服务） > 申请验证获取正式权限
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:39+08:00
+scraped_at: 2026-12-25T08:00:32+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:39f15224b792e287df3b059b46b611e872baa5378cceb255e079fe00d261697f
+content_hash: sha256:6218fa8743b1a5750be7650df0575cfbe71e90b2e34d14feb14ce2a38a2d6ab1
 ---
 
 完成[申请运动健康服务](health-apply.md)后，审核通过的权限为测试权限，有100个用户数量的限制。为解除用户数的限制，应用开发完成后，在上架之前，请按照以下步骤提交验证申请，以获取正式权限。完成验证后，您的应用可支持正式大规模商用。
@@ -16,12 +16,12 @@ content_hash: sha256:39f15224b792e287df3b059b46b611e872baa5378cceb255e079fe00d26
 2. 在项目列表选择项目，并在应用列表下选择需要申请运动健康服务的应用。
 3. 进入**项目设置** > **开放能力管理**页面，点击**运动健康服务**对应的**管理**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/9o11xOgETu-DhJ6m9hqXCA/zh-cn_image_0000002810524882.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FF6FA3872A911642C87DEFC81988F87173C5CD38713731B71A7484754F512D7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/xpCcjB3ZQFqvaV69wlYgBw/zh-cn_image_0000002812746036.png?HW-CC-KV=V1&HW-CC-Date=20261225T000032Z&HW-CC-Expire=31536000000&HW-CC-Sign=C61CD52C79DCA1D60A8ACA98A0269B238BEFDA25566B8463D851C361A4E0F560)
 4. 单击“申请验证”按钮，选择验证的权限，提交审核材料由专家组进行评审，审批周期约为15个工作日，请耐心等待。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/cqgzLTOeRTOv-1GHlSuuXw/zh-cn_image_0000002838484821.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D4E2D1E2B650C910018BA70D511D883CB48115DA9F3CFAB84A44B7AA15ACE1F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/kMx20xeDT9mw_GDV9sFq7g/zh-cn_image_0000002840745885.png?HW-CC-KV=V1&HW-CC-Date=20261225T000032Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EF7463489B949325CA09CE79A1799FE2A32BF71A0396B818FB867313EF41F55)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/hlGRbY2BR8OSGEPL3_4Mfw/zh-cn_image_0000002810364894.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=80D4996C55D37A6F91FD3E171572C353A44A8AC94ACCFF10E64277EEE6D12879)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/UOfDA2yMSdSNTJp7dHOagg/zh-cn_image_0000002840625895.png?HW-CC-KV=V1&HW-CC-Date=20261225T000032Z&HW-CC-Expire=31536000000&HW-CC-Sign=001E46FF64247683827B976FFF436DA81015DFC5F57B561FC9D313099F80A8F1)
 
    审核结果会出现以下两种类型，将以短信和邮件的形式通知您。
 

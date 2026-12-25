@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: list开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 容器组件 > list开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:21+08:00
+scraped_at: 2026-12-25T07:59:28+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:2a8ab990ace006a183627680d02133aa90ca9df7677c546c4561eb96e53d7772
+content_hash: sha256:c0c3c8855f7e02572358ba6f353bd228675d8fad08c0ffbcb9179c8613a50e95
 ---
 
 list是用来显示列表的组件，包含一系列相同宽度的列表项，适合连续、多行地呈现同类数据。具体用法请参考[list API](../harmonyos-references/js-components-container-list.md)。
@@ -42,7 +42,7 @@ list是用来显示列表的组件，包含一系列相同宽度的列表项，�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/GfBH6kT8Qk6K65HAVTeLzA/zh-cn_image_0000002810363860.png?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8CA99479E758F913CB27A66E86B5917571C28A7F35CD92C6934BCB58770532C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/D8_0LnZ7TamZPXVGRYTSkQ/zh-cn_image_0000002840624857.png?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=898DDB8D24CD57E2909B710CF8803D30EDD0F05D87D3A8E0F67BE28852E64380)
 
 **说明** 
 
@@ -85,7 +85,7 @@ list是用来显示列表的组件，包含一系列相同宽度的列表项，�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/kaJJfbCCSi6vm07mQsCZrg/zh-cn_image_0000002838523757.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=5988A4960225834FBC16F1B9369069E5D1E1CE8F983C30614B7CA7B35E91C87C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/zxKRPy9aQ1GXbw7Nb1BeNg/zh-cn_image_0000002812585004.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D7D141D7FB8A1F86B186D6D14B766C859C9145660E9B9B37ED2DEAD8A385ECD)
 
 ## 添加侧边索引栏
 
@@ -113,7 +113,7 @@ list是用来显示列表的组件，包含一系列相同宽度的列表项，�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/CBePVHpzRXG5Sa1QpBaj7g/zh-cn_image_0000002810523856.png?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D920F6FA420853D78E9F99FA5454A47475DF98DDFAF80D440367096E71A53C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/HYZUwafBRFK4p4D4NzWLYw/zh-cn_image_0000002812745006.png?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C91E83321E849A09376B9B0303506CADE40E386959AC2783A89F658AE47DA0B)
 
 **说明** 
 
@@ -195,7 +195,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/uISiI78DR_CRwd__ynEuNw/zh-cn_image_0000002838483789.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=1985D01480D1C1041D02C3C052F580FD14BB241BC635C2E31B3716C51313EB77)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/OMwQMwRkSbWZ0Xu4GtAQhw/zh-cn_image_0000002840744851.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=82F20D1E3FC53C6788855F0849AB7E05E6A02E17B52E93987EA226A98E6BF728)
 
 **说明** 
 
@@ -306,4 +306,4 @@ export default {
  }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/VFXQIeUmQPKVIHpY1a3eww/zh-cn_image_0000002810363862.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E008425699B44FBCA18C0CF179730B0DEAF05125B879E5D921035C6AD74A15A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/lx2jATl9Sk-gzkWh3lS5Sg/zh-cn_image_0000002840624859.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=367A728D9FD56E4818A09B9D2CB144951CC0C58F53386A22DB7D6DDF475168E8)

@@ -1,6 +1,6 @@
 # HarmonyOS 文档全量索引
 
-共 17119 篇文档。先在本文件 grep 关键词获取相对路径，再 Read 对应 `.md`。
+共 17118 篇文档。先在本文件 grep 关键词获取相对路径，再 Read 对应 `.md`。
 
 ## 版本说明（`harmonyos-releases`）— 1319 篇
 
@@ -1324,7 +1324,7 @@
 - [应用升级适配指导——向26.0.0升级](harmonyos-releases/upgrade-adaptation.md)
 - [版本号格式调整说明](harmonyos-releases/version-number-26.md)
 
-## 指南（`harmonyos-guides`）— 5622 篇
+## 指南（`harmonyos-guides`）— 5621 篇
 
 - [24h功耗器件分解统计事件](harmonyos-guides/24-hour-battery-usage-event.md)
 - [aa工具](harmonyos-guides/aa-tool.md)
@@ -6896,7 +6896,6 @@
 - [设置窗口动效 (ArkTS)](harmonyos-guides/window-animation.md)
 - [控制窗口外观 (ArkTS)](harmonyos-guides/window-appearance.md)
 - [窗口基础能力](harmonyos-guides/window-basic-capabilities.md)
-- [ohos-window CLI工具](harmonyos-guides/window-cli.md)
 - [窗口元数据配置](harmonyos-guides/window-config-m.md)
 - [窗口开发常见问题](harmonyos-guides/window-faqs.md)
 - [窗口焦点](harmonyos-guides/window-focus-guide.md)

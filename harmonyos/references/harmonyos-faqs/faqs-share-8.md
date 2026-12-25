@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-share-8
 title: 分享不显示缩略图的原因有哪些
 breadcrumb: FAQ > 应用服务开发 > 内容分享服务（Share Kit） > 分享不显示缩略图的原因有哪些
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:48+08:00
-doc_updated_at: 2026-07-30
+scraped_at: 2026-12-25T08:08:09+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:d40dabd4dc7d852cd9d279b74565f0e9321e3c2dae7b675e4e123189e7b76c0f
 ---
 

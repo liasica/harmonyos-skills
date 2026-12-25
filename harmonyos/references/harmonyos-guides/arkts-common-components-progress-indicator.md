@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-
 title: 进度条 (Progress)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 添加组件 > 进度条 (Progress)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:14+08:00
+scraped_at: 2026-12-25T07:59:22+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:8ce0d148257abcf56ef63f75ad9d63ad9c37e08fd117e309a06d64832a32dadd
+content_hash: sha256:e716a2857aae508adde6b39e6ad59c70f332b6a39646b6b36b14b5caecad6a61
 ---
 
 Progress是进度条显示组件，显示内容通常为目标操作的当前进度。具体用法请参考[Progress](../harmonyos-references/ts-basic-components-progress.md)。
@@ -24,7 +24,7 @@ Progress(options: {value: number, total?: number, type?: ProgressType})
 Progress({ value: 24, total: 100, type: ProgressType.Linear }) // 创建一个进度总长为100，当前进度值为24的线性进度条
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/9YSN6TY0RPiONGqGhs7QBw/zh-cn_image_0000002810363608.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E15F57679577AA62EB873639CE4B8C24335FF20F06EA6C7D6E957D6B9560D0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/qHP05u-rSVCcXP23pjzWtw/zh-cn_image_0000002840624607.png?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE152ADDDCE4692B1F4400ED21D119E2C0CB318B8F4CBF089736634E049CE4F3)
 
 ## 设置进度条样式
 
@@ -41,7 +41,7 @@ Progress有5种可选类型，通过[ProgressType](../harmonyos-references/ts-ba
   Progress({ value: 20, total: 100, type: ProgressType.Linear }).width(50).height(200)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/GsTZf7KFT56q_FCJ0_HdyQ/zh-cn_image_0000002838523507.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=12E6167D843F45E8DFE204138D7BA6D5163EE3D4BFD4880CFA832B0DF46D4153)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Oe6vOO9NSkyJhOZPXzpcSQ/zh-cn_image_0000002812584756.png?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=83E91940CEC805B9FC7CF7D48E57DBBB3CB84E6B78DE5FF973D9828B9CCE104D)
 * 环形无刻度样式进度条
 
   ```typescript
@@ -53,7 +53,7 @@ Progress有5种可选类型，通过[ProgressType](../harmonyos-references/ts-ba
     .style({ strokeWidth: 15})    // 设置strokeWidth进度条宽度为15vp
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/gStSwxpaTKShGHIBN0ae2g/zh-cn_image_0000002810523604.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=587C67FB1F64119F1F27149695DC191D201590E3B380221ED64BB04BA30AD4C7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/cZgm2SJaR9m8I5lxwJk5bw/zh-cn_image_0000002812744758.png?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=67AC56B62B5F90048CE688B33286FA5ABD3E86C1CA0EBEA3C2F70880D86E803A)
 * 环形有刻度样式进度条
 
   ```typescript
@@ -68,7 +68,7 @@ Progress有5种可选类型，通过[ProgressType](../harmonyos-references/ts-ba
     .style({ strokeWidth: 15, scaleCount: 20, scaleWidth: 3 })    // 设置环形有刻度进度条宽度15vp，总刻度数为20，刻度宽度为3vp
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/DElpDj8PQweEY-r_DeEqzw/zh-cn_image_0000002838483537.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=D17F8BC3D70B48B97229CE3F37CE9686D977906EC0D995140A6FDD7ADA011530)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/t-642c2UR3GF6xLt52e83w/zh-cn_image_0000002840744603.png?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=83177DA31B9207F589DDFE9D149590F123894556C0447C0D9C9D57E474815C98)
 * 圆形样式进度条
 
   ```typescript
@@ -78,7 +78,7 @@ Progress有5种可选类型，通过[ProgressType](../harmonyos-references/ts-ba
   Progress({ value: 20, total: 150, type: ProgressType.Eclipse }).color(Color.Grey).width(100).height(100)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/nDgNgm_PT8-hy1gIa8JHYQ/zh-cn_image_0000002810363610.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D1AEF84E555E06D3B0AF3C5696F60175FE35652867D3F54F38B9F4CA383A469)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/Wh55BCCiSLuf0KvA9HkadQ/zh-cn_image_0000002840624609.png?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FF8792202F8A603F9171C2040FFE3D1C8046208943C351F8515D54F762165EC)
 * 胶囊样式进度条
 
   **说明** 
@@ -93,7 +93,7 @@ Progress有5种可选类型，通过[ProgressType](../harmonyos-references/ts-ba
   Progress({ value: 50, total: 150, type: ProgressType.Capsule }).width(50).height(100).color(Color.Blue).backgroundColor(Color.Black)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/g-CgF3xGRcij9L4K2UbJ8w/zh-cn_image_0000002838523509.png?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=78A68B69EEF2BD87DF1C263E13BB96F81666EBE89F84216ED9E4949FE3992DC7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/5TBwRNPORcueE8bF4px0gA/zh-cn_image_0000002812584758.png?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F3D6F9D2A078C6F6B05A1D07C768CE84AE5BACF0C70EDF68DE651121CC8D2AA)
 
 ## 场景示例
 
@@ -123,4 +123,4 @@ struct ProgressCase1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/UBuLW1e5Qdi1hlURoUH1Dg/zh-cn_image_0000002810523606.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5330428E7092AB8004D7B4B262E61F5A3A6EBCD9AE04A25DF82F43C0E3BC6AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Tyhe8ok-RVq2PKnPgNpDJw/zh-cn_image_0000002812744760.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FBC78BEE5246A5AA8AA8BDA5EF68417E4B632D2A5405D9F03598612A56D9963)

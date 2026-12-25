@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: GridRow
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 栅格与分栏 > GridRow
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:42+08:00
+scraped_at: 2026-12-25T08:02:14+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:3cf49d9b1fc7c3177db641efa3d37b0e081204562e94c2ccf60f144f33cb904c
+content_hash: sha256:cf43611bb48e177eb69d750b41f7fa923ee5bf98bfcad9c291d4c9d1d38b372a
 ---
 
 栅格布局可以为布局提供规律性的结构，解决多尺寸多设备的动态布局问题，保证不同设备上各个模块的布局一致性。
@@ -179,7 +179,7 @@ columns: {md:4, lg:8} // 等于配置 columns: {xs:4, sm:4, md:4, lg:8, xl:8, xx
 * 新一行的offset加上子组件的span超过总列数时，将下一个子组件放在新一行。
 * 例：Item1: GridCol({ span: 6 })， Item2: GridCol({ span: 8, offset:11 })。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/F5iCCxYBQMW16leb0WNOGQ/zh-cn_image_0000002810525686.png?HW-CC-KV=V1&HW-CC-Date=20261218T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=F93574A329074449842D908E5FB3CE4FD23C973CC020CE0E56F48E994849C140)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/cK9kSpcrQzql2VIIuhZh8w/zh-cn_image_0000002812746846.png?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=41CDDDC3B91215E7543AD0BF9EE52A479AFD5DFC7788A42719E53CF39FD1A9CC)
 
 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。
 
@@ -280,7 +280,7 @@ struct GridRowExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/qqJKDidUQm6EQLL7vTfJJg/zh-cn_image_0000002838485619.png?HW-CC-KV=V1&HW-CC-Date=20261218T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DF3DC96D2B22EF84611464D40937049CC783A07D4D6732B9444061C01916BF9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/1hKI3eHQRB2HXdTbBwRh1Q/zh-cn_image_0000002840746687.png?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BFFABA14B29B2DCAFD218CC08C1D7805C61594019072D84B2660BECB783165D)
 
 ### 示例2（AlignItems的基本用法）
 
@@ -348,4 +348,4 @@ struct GridRowExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/19usCGxNS9qfCUWRXvVENA/zh-cn_image_0000002810365692.png?HW-CC-KV=V1&HW-CC-Date=20261218T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F1CD5ED2682DF7E3D7351BF20BDF87439E08B9DAE16EBE82837E0347E642B5E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Xh_mgxQhQk6-t8ITx5d7rg/zh-cn_image_0000002840626699.png?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=43B1B1AEEF1F5DBC2A5C256C4ECF1345430CC6DF30217CF6E3EF7C49862E4D96)

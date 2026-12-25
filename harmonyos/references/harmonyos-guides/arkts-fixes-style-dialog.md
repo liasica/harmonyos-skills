@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-fixes-s
 title: 固定样式弹出框
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用弹窗 > 弹出框 (Dialog) > 固定样式弹出框
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:15+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:c72eb85f9e2839e78c2b61491fd368635c23c9ae56007930944f46be5dd80380
+scraped_at: 2026-12-25T07:59:22+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:e3b3dc4595b255b918ba9dd2c4c2ec050963991edba929563a124a5eafc63c00
 ---
 
 固定样式弹出框采用固定的布局格式，这使得开发者无需关心具体的显示布局细节，只需输入所需显示的文本内容，从而简化了使用流程，提升了便捷性。
@@ -90,7 +90,7 @@ export struct ShowActionMenuExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/OAazWzjYQcWdGnRUL_ipvQ/zh-cn_image_0000002810363620.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=C78316642DCB691EDCA8B99A156DB3E2C704ACE7FD28BD49C9E88BC981EAD2E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/gX9x2H5URE2CncJMi1NZag/zh-cn_image_0000002840624621.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=62A69334AA6D27A3BBFCE7BC4F23A5A590765E6DE1B47B087EA04349AFA373C3)
 
 ## 对话框 (showDialog)
 
@@ -154,7 +154,7 @@ export struct ShowDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/QsEIHYsfTVWU-m0-lLty0A/zh-cn_image_0000002838523519.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=508093FF6F37D2D33D99D6D1BD053756E9BAF6AE28B92449E3519ACE14B41C4E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/sXDk50I0Sua5YU-SjeJpyA/zh-cn_image_0000002812584768.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF358E7530B61F68F83A3D2C8D631C2FCC99E7AB85CCB8F441B759747D7DB391)
 
 ## 选择器弹窗 (PickerDialog)
 
@@ -219,7 +219,7 @@ export struct CalendarDialog {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/T2PY3Nf-Rh-4DCHvP-pFvg/zh-cn_image_0000002810523616.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDA537CEDF3B0378974F9A59B8E604D1BC843AA2086056FC252B6AF8FB828785)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Cs8v-tNeQVijwS04hiNHHg/zh-cn_image_0000002812744770.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=003FB5B6D083887E022DC7986DBB4325A55EB3416F97F19AA1F3B8FECED71E6E)
 
 ### 日期滑动选择器弹窗 (DatePickerDialog)
 
@@ -267,7 +267,7 @@ export struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/VKEJRW5TSCGoPTr5q3kp0A/zh-cn_image_0000002838483549.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=922A93DF61B2F52FCB1209D31A936E557284B8406A1F4A25D00D93496DE644C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/HSOcde7gS22vkMLA9XYhMA/zh-cn_image_0000002840744615.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=877C2E776D1FA685B3F43714BB05C901AFEE0CF89549D606127417C7526AE093)
 
 该示例通过配置textStyle、selectedTextStyle、acceptButtonStyle、cancelButtonStyle实现了自定义文本以及按钮样式。
 
@@ -310,7 +310,7 @@ export struct DatePickerCustomDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Ndk7YEhgRtOYeoWnxCkv6w/zh-cn_image_0000002810363622.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A9CB6385E31776151BD1F2D193961F2DD40A63E37640A93871E74BDBE3264FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/M-A420UxSOKreMBAZlBAiA/zh-cn_image_0000002840624623.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E5886677E3402BAD3CC4BC51FB62CCE0611D2219E939333F4741A06A3FDFF4C)
 
 ### 时间滑动选择器弹窗 (TimePickerDialog)
 
@@ -363,7 +363,7 @@ export struct TimePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/GOccF8qETVeoVgVNkOC3UA/zh-cn_image_0000002838523521.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=30694F56AFE7D8E937C4312A63B59DE6050D16D30058332D8B7B5778A1ED023E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/uHnptcN-TtOtvQnGOe1Kow/zh-cn_image_0000002812584770.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=F233A22EF73F4C29B6A38E7868916AEC1FD97D5DE75E842E90E9F4E2412B89A8)
 
 ### 文本滑动选择器弹窗 (TextPickerDialog)
 
@@ -417,7 +417,7 @@ export struct TextPickerCNDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/T0YbLxhVQGyrX88znKu5Hg/zh-cn_image_0000002810523618.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=F645032DE28017CAC9A94E7FCB19B9DCE8C7FAE80E03A393C6320E3BFEF9325D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/G7gB9O2mQwGrdUPtBcdOTA/zh-cn_image_0000002812744772.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=E14D31CB845A8A9EEE56B0DC8B607ABF63AF715379A2AD13DE854DED5E9105ED)
 
 ## 列表选择弹出框 (ActionSheet)
 
@@ -432,7 +432,7 @@ export struct TextPickerCNDialogExample {
 ```typescript
 @Entry
 @Component
-export struct showActionSheetExample {
+export struct ShowActionSheetExample {
 
   build() {
     NavDestination() {
@@ -501,7 +501,7 @@ export struct showActionSheetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/eNw1usN5RtSFyYsVgSxz1A/zh-cn_image_0000002838483551.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=46417E887FE5B806CFD9A71AAB7BDEACC67969BF07AC47C94D573246B498A800)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/8fN7C6EtSpyNf4f_kozVQA/zh-cn_image_0000002840744617.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B34015568E6A5942BFD396C92A940490D6E859922490600516DC990D1780A1D)
 
 ## 警告弹窗 (AlertDialog)
 
@@ -519,7 +519,7 @@ export struct showActionSheetExample {
 ```typescript
 @Entry
 @Component
-export struct showAlertDialogExample {
+export struct ShowAlertDialogExample {
   build() {
     NavDestination() {
       Column({ space: 12 }) {
@@ -575,4 +575,4 @@ export struct showAlertDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/-RPf9m75SM2xmYepacz-eQ/zh-cn_image_0000002810363624.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E6964170CCC92A159900D7B2136FFB0F13693DCF66F72AC49842D33E1816ED5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/OkYuuR6ETdWgr4WarS9I0Q/zh-cn_image_0000002840624625.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AB86D5260BE63E9F580364514FE9F8FE0C5BB72A4050828306132E7209408E2)

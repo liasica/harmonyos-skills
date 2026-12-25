@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uiability-int
 title: 启动应用内的UIAbility组件
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用模型 > 应用组件 > UIAbility组件 > 启动应用内的UIAbility组件
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:26:58+08:00
+scraped_at: 2026-12-25T07:59:08+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:4335f20fc321d556136e9a3743447f2b88268b37308c9c5451f9b625dbd05923
+content_hash: sha256:768b4923e36b3b441daa2091ea5fd52d9e7511a871538a9df2c20447d8dbad16
 ---
 
 [UIAbility](../harmonyos-references/js-apis-app-ability-uiability.md)是系统调度的最小单元。在设备内的功能模块之间跳转时，会涉及到启动特定的UIAbility，包括应用内的其他UIAbility、或者其他应用的UIAbility（例如启动三方支付UIAbility）。
@@ -442,7 +442,7 @@ export default class ColdStartAbility extends UIAbility {
 
 图1 目标UIAbility热启动
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/gWt3-tHyQwuH1T0wqFzNfA/zh-cn_image_0000002810522948.png?HW-CC-KV=V1&HW-CC-Date=20261218T232657Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7732DE9D36CCBDA28C42FEEF31A33B36A17C36FBF3938DDC4960E848DC355DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/YFIVy5VbScmgn3KFMkfb5g/zh-cn_image_0000002812744106.png?HW-CC-KV=V1&HW-CC-Date=20261224T235908Z&HW-CC-Expire=31536000000&HW-CC-Sign=913930AF2A56B7EDF0806914C7C0624BABD38D40006410D9C212EE61D715A63F)
 
 开发步骤如下所示。
 

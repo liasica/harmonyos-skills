@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-append
 title: 枚举说明
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 公共定义 > 枚举说明
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:50+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:b56b5659811b46402d87ceefd6161129904258525b6fa64c59502e2a5a0a2807
+scraped_at: 2026-12-25T08:02:36+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:b4f362e8068402f1a5d965b3d6cd01d0639b6a14548853b043a4a5ed5e143423
 ---
 
 本文档汇总ArkUI开发中的公共枚举，供开发者查询枚举值的含义和适用场景。
@@ -751,10 +751,10 @@ FontWeight是字重[fontWeight](ts-basic-components-text.md#fontweight)入参val
 | Top | 1 | 从下向上。 |
 | Right | 2 | 从左向右。 |
 | Bottom | 3 | 从上向下。 |
-| LeftTop | 4 | 从左上向右下。 |
-| LeftBottom | 5 | 从左下向右上。 |
-| RightTop | 6 | 从右上向左下。 |
-| RightBottom | 7 | 从右下向左上。 |
+| LeftTop | 4 | 从右下向左上。 |
+| LeftBottom | 5 | 从右上向左下。 |
+| RightTop | 6 | 从左下向右上。 |
+| RightBottom | 7 | 从左上向右下。 |
 | None | 8 | 无。 |
 
 ## GestureCollectIntervention

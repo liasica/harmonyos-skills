@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-pdf-20
 title: PDF添加水印是替换还是叠加
 breadcrumb: FAQ > 应用服务开发 > PDF文档解析服务（PDF Kit） > PDF添加水印是替换还是叠加
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:47+08:00
-doc_updated_at: 2026-06-26
+scraped_at: 2026-12-25T08:08:06+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:2a06834fa1e94857ec7eb4f06ff6e074f9aa9fc2a7cb1ac876066cd7077e55ea
 ---
 

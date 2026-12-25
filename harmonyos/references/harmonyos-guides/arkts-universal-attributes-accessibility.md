@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-univers
 title: 无障碍开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 无障碍与适老化 > 无障碍开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:47:45+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:c6b93eb3b572bf9e2ba57dde4896f15b80a657cc949d352a94fa5f3e03071082
+scraped_at: 2026-12-25T07:59:26+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:7c17f52f646a71e9b9b2c62008754692fca77a2871ff8fbac175fc2d61e8fb9e
 ---
 
 ## 概述
@@ -675,19 +675,19 @@ export struct AccessibilityFocusDrawLevelCase02 {
 ```typescript
 @Entry
 @Component
-export struct MailItem {
+export struct AccessibilityCustomsActionsCase01 {
   @State private mailTitle: string = '重要通知';
-  @State private mailContent: string = '这是一封重要的邮件内容';
+  @State private mailContent: string = '这是一份重要的邮件内容';
   @State private isRead: boolean = false;
 
   build() {
     Column() {
-    Text(this.mailTitle)
-      .fontSize(18)
-      .fontWeight(FontWeight.Bold)
-    Text(this.mailContent)
-      .fontSize(14)
-      .margin({ top: 8 })
+      Text(this.mailTitle)
+        .fontSize(18)
+        .fontWeight(FontWeight.Bold)
+      Text(this.mailContent)
+        .fontSize(14)
+        .margin({ top: 8 })
     }
     .padding(16)
     .backgroundColor(this.isRead ? Color.Gray : Color.White)
@@ -716,45 +716,45 @@ export struct MailItem {
 ```typescript
 @Entry
 @Component
-export struct MailItem {
-    @State private value: number = 70;
-    private gradientColor: LinearGradient = new LinearGradient([
-        { color: '#87BDF9', offset: 0.5 },
-        { color: '#3662F0', offset: 1.0 }
-    ])
+export struct AccessibilityCustomsActionsCase02 {
+  @State private value: number = 70;
+  private gradientColor: LinearGradient = new LinearGradient([
+    { color: '#87BDF9', offset: 0.5 },
+    { color: '#3662F0', offset: 1.0 }
+  ])
 
-    build() {
-        Column({ space: 15 }) {
-            Text('Linear: ')
-                .fontSize(9)
-                .fontColor(0XCCCCCC)
-                .width('90%')
-            Progress({
-                value: this.value,
-                total: 100,
-                type: ProgressType.Linear
-            })
-            .width(100)
-            .style({ strokeWidth: 20 })
-            .color(this.gradientColor)
-            .accessibilityCustomActions([
-                {
-                    name: 'IncreaseValue',
-                    onAction: () => {
-                        this.value += 10;
-                        // 其他业务能力实现
-                    }
-                },
-                {
-                    name: 'DecreaseValue',
-                    onAction: () => {
-                        this.value -= 10;
-                        // 其他业务能力实现
-                    }
-                }
-            ])
-        }
+  build() {
+    Column({ space: 15 }) {
+      Text('Linear: ')
+        .fontSize(9)
+        .fontColor(0XCCCCCC)
+        .width('90%')
+      Progress({
+        value: this.value,
+        total: 100,
+        type: ProgressType.Linear
+      })
+        .width(100)
+        .style({ strokeWidth: 20 })
+        .color(this.gradientColor)
+        .accessibilityCustomActions([
+          {
+            name: 'IncreaseValue',
+            onAction: () => {
+              this.value += 10;
+              // 其他业务能力实现
+            }
+          },
+          {
+            name: 'DecreaseValue',
+            onAction: () => {
+              this.value -= 10;
+              // 其他业务能力实现
+            }
+          }
+        ])
     }
+  }
 }
 ```
 

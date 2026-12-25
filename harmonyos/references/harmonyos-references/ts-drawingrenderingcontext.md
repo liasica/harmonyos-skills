@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawin
 title: DrawingRenderingContext
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 画布绘制 > DrawingRenderingContext
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:56+08:00
+scraped_at: 2026-12-25T08:02:25+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:c47f29f914ae8a5927fefed491fd6a11f90be87f69fce489d596b4e947fa3123
+content_hash: sha256:f860564be6593a1cd806b65bd83b71418ff6e87debaf44617d4c2f0c7154785d
 ---
 
 DrawingRenderingContext对象与Canvas组件绑定后，可在Canvas组件上进行绘制，绘制对象可以是形状、文本、图片等。绑定方式：通过Canvas组件构造函数传入DrawingRenderingContext对象建立绑定关系。绘制流程：通过canvas属性获取DrawingCanvas对象，调用drawing模块接口执行绘制操作，最后调用invalidate()方法触发重新渲染。适用于需要高性能图形绘制、自定义图表、图像编辑等场景，相比CanvasRenderingContext2D提供了更灵活的绘制接口。
@@ -169,11 +169,11 @@ struct CanvasExample {
 
 图1 绘制圆心为(200, 200)，半径为100的圆，填充色为RGBA(39, 135, 217, 255)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/eZqO5ogxSNSpVjNVF3VukA/zh-cn_image_0000002838525961.png?HW-CC-KV=V1&HW-CC-Date=20261218T233056Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F51A3259AE3378A6552F5592DD17150B0C29E5B5D2A74C6A3ADE906D9AC633A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/tbA7EiGXS_-RLjH36kRLEA/zh-cn_image_0000002812587220.png?HW-CC-KV=V1&HW-CC-Date=20261225T000224Z&HW-CC-Expire=31536000000&HW-CC-Sign=462218A86CF6804E56AE3D90C5FE9B5F80A21ECB12C23896DB1FCF48607AE0E3)
 
 图2 点击Clear按钮清空画布
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/OZ2c6bhvRVWw7rj77HbYxg/zh-cn_image_0000002810526058.png?HW-CC-KV=V1&HW-CC-Date=20261218T233056Z&HW-CC-Expire=31536000000&HW-CC-Sign=75B1B80388FCF2A87F7CA6CF880E34BD28CBB2D5B6EA7C5895F382BE659643D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/LhEmfQVTRaK73kAal8ngWw/zh-cn_image_0000002812747226.png?HW-CC-KV=V1&HW-CC-Date=20261225T000224Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C9DD2FC0D1E01D8BBFB2EF00507DB65454C1D3EFF04158C094B10B086525360)
 
 ### 示例2（绘制文本）
 
@@ -215,4 +215,4 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/TFv5ZIaqTH2mstbldBzWuw/zh-cn_image_0000002838485991.png?HW-CC-KV=V1&HW-CC-Date=20261218T233056Z&HW-CC-Expire=31536000000&HW-CC-Sign=6443C14F3953A8694633B05D32CAB3C2D641438EEDA6C2E6F4643FAEC33639A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/MzvgTXdwRU2XbI5usRdkDw/zh-cn_image_0000002840747069.png?HW-CC-KV=V1&HW-CC-Date=20261225T000224Z&HW-CC-Expire=31536000000&HW-CC-Sign=27D1310E2AE8A90789D7B6593A9FBF29A4267A319D343ABBEBE147DC996228BC)

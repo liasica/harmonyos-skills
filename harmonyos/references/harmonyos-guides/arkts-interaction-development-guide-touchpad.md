@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-interac
 title: 支持触控板输入事件
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 添加交互响应 > 输入设备与事件 > 支持触控板输入事件
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:16+08:00
+scraped_at: 2026-12-25T07:59:23+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:19ff07d0ac8a9687d781e2396e3b74a8552e73ac89d641f2c059cb0f9df041b4
+content_hash: sha256:2d81c1d3473b3f977ad9b7128c16af22f385f8083518789b11ba81aff3d6d9b8
 ---
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/i_vwb5WuTHSejBBLkOt_jA/zh-cn_image_0000002838483609.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B1A1D388747CE09BD4B78BEE955642F291D154F21570FC2190992012767FCE1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/VvdnTMRRR7y7ipoFrUp9jA/zh-cn_image_0000002840744673.png?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAACB18C095CFF80C01F58C526EF5DB501969D5A17111C3905779D0F14C76945)
 
 当用户使用触控板时，会根据不同的操作方式生成相应的事件。单指点触会产生鼠标左键点击事件，单指轻触移动会产生不按键的鼠标移动事件；双指点触会产生鼠标右键点击事件，双指轻触移动会产生轴事件。
 
@@ -18,7 +18,7 @@ content_hash: sha256:19ff07d0ac8a9687d781e2396e3b74a8552e73ac89d641f2c059cb0f9df
 
 ## 单指操作
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/WgjxJ450Rqq8DakpQvEIng/zh-cn_image_0000002810363682.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9C2F4D8B8056F6247993361535DD07EAAD4D53F6BAB4D51EE57C3C9172295C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/TsMdgmCXR_yJx1DewGGS3Q/zh-cn_image_0000002840624681.png?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CE270ACFA2F747B2A5AF041BD8FD8191512F5B3C0FF1AF16893240F31D65484)
 
 单指操作触控板与操作鼠标的方式相同。例如，轻触后滑动会产生鼠标移动事件，而重按则会产生鼠标左键按下事件。若需判断鼠标事件是来自触控板还是鼠标设备，可以通过[sourceType](../harmonyos-references/ts-gesture-settings.md#sourcetype枚举说明8)和[sourceTool](../harmonyos-references/ts-gesture-settings.md#sourcetool枚举说明9)信息进行区分。
 
@@ -26,7 +26,7 @@ content_hash: sha256:19ff07d0ac8a9687d781e2396e3b74a8552e73ac89d641f2c059cb0f9df
 
 ## 双指滑动
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/42FbpP-8SxaJDvN9wfsMIw/zh-cn_image_0000002838523579.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC1FB27C400FF1E0EA078C3100FB18E1AD0F0F39797FFFEC9B4BA2A8D1502793)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/YClvHhMYTXWBmd3DcZyHlw/zh-cn_image_0000002812584828.png?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=A88C2CD19E41233B5A250F535390239B28D00F5C69F9A8C171C415E5B8B420A6)
 
 与鼠标滚轮不同，触控板上双指滑动产生的轴事件上报的数值单位并非角度，而是位移像素，为了区分该点，在处理轴值之前，可以通过sourceType及sourceTool来区分。
 
@@ -40,6 +40,6 @@ content_hash: sha256:19ff07d0ac8a9687d781e2396e3b74a8552e73ac89d641f2c059cb0f9df
 
 ## 双指捏合
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/jdjlCWPrTzCZPqGqH0oAAQ/zh-cn_image_0000002810523678.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E5C986EDE864EDC8F14F04F2CC49748955E68281CF0172DE5D13D1F650BA4D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/bnPX4Ke0QWWDqyB8MsicYg/zh-cn_image_0000002812744830.png?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AFE0EC1E2CA418D7C2CD23E1BADD284299BA995E911E4146BC25A7F00F4A588)
 
 在触控板上通过双指捏合，可以产生捏合缩放值上报。该值表示一个相对缩放比例，可用于实现UI缩放效果。系统上报的数值为一个scale比例，其以双指开始捏合的那一刻（此时为1.0）为基准参考。当双指往外扩张时，scale逐渐从1.0增大；当双指往内合并时，scale逐渐减小。

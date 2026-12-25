@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-pdf-15
 title: 从相册中选择图片添加到PDF页面中
 breadcrumb: FAQ > 应用服务开发 > PDF文档解析服务（PDF Kit） > 从相册中选择图片添加到PDF页面中
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:47+08:00
-doc_updated_at: 2026-07-30
+scraped_at: 2026-12-25T08:08:05+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:a224a9b0c27f4017155493a7c4b721b277415ad9fd92d502f7dba1a3248f01dc
 ---
 

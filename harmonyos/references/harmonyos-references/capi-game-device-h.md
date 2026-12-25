@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game
 title: game_device.h
 breadcrumb: API参考 > 应用服务 > Game Controller Kit（游戏控制器服务） > C API > 头文件 > game_device.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:53+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:9dd76f9a2cdc5c13eb9ba3b48f8ae8c7f93df9bb7c3c6e01b4855ece210a0b21
+scraped_at: 2026-12-25T08:05:26+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:241c20a178a957e499c51d3f3c9bf0def63323eac4881fcbd514e0f32c76a9d8
 ---
 
 ## 概述
@@ -28,7 +28,7 @@ content_hash: sha256:9dd76f9a2cdc5c13eb9ba3b48f8ae8c7f93df9bb7c3c6e01b4855ece210
 
 | 名称 | typedef关键字 | 描述 |
 | --- | --- | --- |
-| [GameDevice\_AllDeviceInfos](capi-gamecontroller-gamedevice-alldeviceinfos.md) | GameDevice\_AllDeviceInfos | 定义[OH\_GameDevice\_GetAllDeviceInfos](capi-game-device-h.md#oh_gamedevice_getalldeviceinfos)接口的调用结果。 |
+| [GameDevice\_AllDeviceInfos](capi-gamecontroller-gamedevice-alldeviceinfos.md) | GameDevice\_AllDeviceInfos | 定义[OH\_GameDevice\_GetAllDeviceInfos()](capi-game-device-h.md#oh_gamedevice_getalldeviceinfos)接口的调用结果。 |
 
 ### 函数
 
@@ -87,7 +87,7 @@ GameController_ErrorCode OH_GameDevice_RegisterDeviceMonitor(GameDevice_DeviceMo
 
 | 参数项 | 描述 |
 | --- | --- |
-| [GameDevice\_DeviceMonitorCallback](capi-game-device-event-h.md#gamedevice_devicemonitorcallback) deviceMonitorCallback | 回调函数[GameDevice\_DeviceMonitorCallback](capi-game-device-event-h.md#gamedevice_devicemonitorcallback)，不能为空。 |
+| [GameDevice\_DeviceMonitorCallback](capi-game-device-event-h.md#gamedevice_devicemonitorcallback) deviceMonitorCallback | 回调函数[GameDevice\_DeviceMonitorCallback()](capi-game-device-event-h.md#gamedevice_devicemonitorcallback)，不能为空。 |
 
 **返回：**
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/multi-thread-
 title: 多线程取消TaskPool任务场景
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS并发 > 应用多线程开发实践 > 应用多线程开发实践案例 > 多线程取消TaskPool任务场景
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:08+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-25T07:59:14+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:3a3f6aceca9cef54cab4f6fb465f2116deb080446e3888fe6f055de54b75c4bd
 ---
 

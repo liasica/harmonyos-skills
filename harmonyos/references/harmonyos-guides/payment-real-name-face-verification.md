@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-real-
 title: 人脸核身实人验证场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 用户身份验证服务 > 人脸核身实人验证场景
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:46+08:00
+scraped_at: 2026-12-25T08:00:38+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:8801be554298cd1cdea86715a8ba8d568620d51da1360fe81047eecd13e9e59d
+content_hash: sha256:a74cc70225398d1fd90a7d5c5f78ee23e1f6487850c9d4589dbc273a56482b76
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:8801be554298cd1cdea86715a8ba8d568620d51da1360fe81047eecd13e
 
 人脸核身实人验证页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/4Gcq1MEtT--Hh3kvUNs5oA/zh-cn_image_0000002838524985.png?HW-CC-KV=V1&HW-CC-Date=20261218T232846Z&HW-CC-Expire=31536000000&HW-CC-Sign=77ADA747E44FD5B13EEA0606B61DFEC107E59C719B2D0E8EC592EA67656E119A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/4PAJjusURs2_3QARYPaSiA/zh-cn_image_0000002812586232.png?HW-CC-KV=V1&HW-CC-Date=20261225T000038Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFC4879B516CAEE5E1CF2330A52B274C87E94D713BA6032D80A8D4D1EBCF9739)
 
 ## 约束与限制
 
@@ -39,7 +39,7 @@ content_hash: sha256:8801be554298cd1cdea86715a8ba8d568620d51da1360fe81047eecd13e
 
 开发者通过接入人脸核身实人验证能力，可以简便快捷的实现用户信息验证及本人操作的验证。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/EV7BsblCTaamETccvObRHg/zh-cn_image_0000002810525082.png?HW-CC-KV=V1&HW-CC-Date=20261218T232846Z&HW-CC-Expire=31536000000&HW-CC-Sign=063D5CE6CB4A0C868C68999C4821135411A96302C2FD77D4D7096C6A628EB9BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/x7WKRtpjQ262t1aNlwlwQg/zh-cn_image_0000002812746236.png?HW-CC-KV=V1&HW-CC-Date=20261225T000038Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F0292E49DE0FCA1F39CB9DF34B9FAA42308BBDEA7496A7CE1989208935E7928)
 
 1. 开发者客户端收集用户实名信息加密后请求开发者服务端发起人脸核身实人预验证。
 2. 开发者服务端请求Payment Kit服务端[人脸核身实人预验证](../harmonyos-references/payment-api-common-face-verifactaion-preverify.md)接口获取预验证ID（preVerifyId）。

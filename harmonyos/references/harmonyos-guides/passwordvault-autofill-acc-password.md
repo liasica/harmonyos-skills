@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/passwordvault
 title: 账号密码填充
 breadcrumb: 指南 > 系统 > 安全 > 密码自动填充服务 > 应用接入密码保险箱 > 自动填充 > 账号密码填充
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:34+08:00
+scraped_at: 2026-12-25T07:59:39+08:00
 doc_updated_at: 2026-03-20
-content_hash: sha256:85bdb480f0ebecfe9a535b2b4d756b8f346561121ce2663ab46f3f893ed4d484
+content_hash: sha256:2ad7d424fb56c13deb4d2969586a626b146697c0badf933ad98dc51e60e3b072
 ---
 
 密码保险箱可以在登录或修改密码时，自动填充已保存的用户名和密码。
@@ -22,7 +22,7 @@ content_hash: sha256:85bdb480f0ebecfe9a535b2b4d756b8f346561121ce2663ab46f3f893ed
 
 ## 登录
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/HeWhCH3-TnC24lkvvBIbJQ/zh-cn_image_0000002838484131.png?HW-CC-KV=V1&HW-CC-Date=20261218T232734Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D802DACC2678C2EA5CD2E8AF323B99597A270E5EB7FEE300E382431CF90A495)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/V0u_FQhDQCedgVJJDPuJIw/zh-cn_image_0000002840745193.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=68F95C78EE0C2B5BC35E99AB8803653E60523CF0B4A85ADADF6668BDC1C1732C)
 
 示例代码如下：
 
@@ -120,7 +120,7 @@ function commonButtonStyles() {
 
 ## 修改密码
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/jz4ofWWcQDm31bbHFWGjgQ/zh-cn_image_0000002810364204.png?HW-CC-KV=V1&HW-CC-Date=20261218T232734Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C7AE1A246DBE936A890AA744DB61903783C30201DCC2695CA6CD41986278000)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/vyDBgZu8RTmiQCK9uWwq3w/zh-cn_image_0000002840625203.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC05BFDFCB3945CF54BD4E2E41A0584F96516D7811EE08494A328F68A1AAD8CB)
 
 示例代码如下：
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/napi-introduc
 title: Node-API简介
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API简介
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:02+08:00
+scraped_at: 2026-12-25T08:00:51+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:e9bb050196bce6199248b63ef0bbd283fe3a1dcf1bbc861fd31f51f30c54f2a0
+content_hash: sha256:13ff84849c9607c7c48e60847dfb542b962161b606dada2478db6eacbbb02dee
 ---
 
 ## 场景介绍
@@ -27,7 +27,7 @@ HarmonyOS Node-API与Node.js 18.x LTS的Node-API规范的接口异同点，详�
 
 **图1** Node-API的组成架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/SkuBWE7nSpeDwMdtvUUb3A/zh-cn_image_0000002838485311.png?HW-CC-KV=V1&HW-CC-Date=20261218T232902Z&HW-CC-Expire=31536000000&HW-CC-Sign=635B5FC0F96C7F4DA7F9A97D7C38A3525FC410BB3FC0960B4B00B1D4252E9B5D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/r6Xeg45eRMKTdcb3kNeABQ/zh-cn_image_0000002840746375.png?HW-CC-KV=V1&HW-CC-Date=20261225T000051Z&HW-CC-Expire=31536000000&HW-CC-Sign=69F54C65AF0B5FD62BBB8E25F622C69F9753C1238BFBB0749E5133B0CE36AC53)
 
 * Native Module：开发者使用Node-API开发的模块，用于在ArkTS侧导入使用。
 * Node-API：实现ArkTS与C/C++交互的逻辑。
@@ -41,7 +41,7 @@ HarmonyOS Node-API与Node.js 18.x LTS的Node-API规范的接口异同点，详�
 
 **图2** Node-API的关键交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/5Dv7Y7JxT9CmzK-nM_NiuA/zh-cn_image_0000002810365384.png?HW-CC-KV=V1&HW-CC-Date=20261218T232902Z&HW-CC-Expire=31536000000&HW-CC-Sign=927C53266575FB7DEABD261A6C9B1658EC512D5DE4740A3650387A7AD1C408CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Ev39shT2Q26to128SnV6QA/zh-cn_image_0000002840626385.png?HW-CC-KV=V1&HW-CC-Date=20261225T000051Z&HW-CC-Expire=31536000000&HW-CC-Sign=179A3BEEB6C3C9DF54F152C28D12ED8A1FF9424658116643B93D4ED54FC84BB0)
 
 ArkTS和C++之间的交互流程，主要分为以下两步：
 

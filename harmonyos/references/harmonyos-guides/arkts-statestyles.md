@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-statest
 title: stateStyles：多态样式
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 组件扩展 > stateStyles：多态样式
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:09+08:00
+scraped_at: 2026-12-25T07:59:17+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:8637674f86bd5d5e68ae4b5aaa9f32996b90129cf4f8eefc28ec446aec73676d
+content_hash: sha256:a476f49970c1fc72fdc2292c1f10e7032b2e0097df190995fa5e81a9bd942f39
 ---
 
 @Styles仅应用于静态页面的样式复用，stateStyles可以依据组件的内部状态的不同，快速设置不同样式。这就是我们本章要介绍的内容stateStyles（又称为：多态样式）。
@@ -74,7 +74,7 @@ struct StateStylesSample {
 
 **图1** 获焦态和按压态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/s4h4_kkhQOCPyzZMropIpQ/zh-cn_image_0000002810363114.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=92090AE9CFDE01F85EBBDBE4A7C8AC00C803EA6C45F5BAA63F6EEAD91B2CE27F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/pgumH5nMTwuseLPstOhpfQ/zh-cn_image_0000002840624115.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA38570A550036D43D185C8AD7801DDE755CF22BB6F43638AFA68528B5A651A2)
 
 ### @Styles和stateStyles联合使用
 
@@ -107,7 +107,7 @@ struct MyComponent {
 
 **图2** 正常态和按压态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/5_TlMdkMRoeHLVFCX7EHeA/zh-cn_image_0000002838523013.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=961ABFB7A79E3541598E4856A195EA2AA58C892A204733001B65A7C8F849184F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Q1WTLqe7ThiUjJuWo-ORqA/zh-cn_image_0000002812584264.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=C629A6C35239C564A8FBF2355EA3A67A628DBD9EA3731F5543BD1E684C69A306)
 
 ### 在stateStyles里使用常规变量和状态变量
 
@@ -146,4 +146,4 @@ Button默认normal态显示蓝色，第一次按下Tab键让Button获焦显示�
 
 **图3** 点击改变获焦态样式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/szqEnXLQROGZnmpHDZ9Ohg/zh-cn_image_0000002810523108.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDF2EBB7BB3C27062813D887E760ECFF87B859F2AB2EA4CE50AB88FB7D2FA077)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/CUERn1EvS0eYZKHp-_7Qlg/zh-cn_image_0000002812744266.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=997C41C585AEEA62A8C71FDC9A9BB862AC9284CE72F5B7D8C64A480F111C2CD2)

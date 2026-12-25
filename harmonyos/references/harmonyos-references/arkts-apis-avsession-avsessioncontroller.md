@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (AVSessionController)
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > ArkTS API > @ohos.multimedia.avsession (媒体会话管理) > Interface (AVSessionController)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:33:35+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:be9d291af45c3fde18435a6fe86b8ef3cf3fb5b06257a9c1e889a584179d8862
+scraped_at: 2026-12-25T08:04:38+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:6f95fc60567091016ab6942fb4b16c0157c54f84e53f52ae73b2c144e496dcb1
 ---
 
 AVSessionController控制器可查看会话ID，并可完成对会话发送命令及事件，获取会话元数据，播放状态信息等操作。
@@ -43,7 +43,7 @@ import { avSession } from '@kit.AVSessionKit';
 struct Index {
   private tag: string = "createNewSession";
   private sessionId: string = "";
-  private avsessionController?: avSession.AVSessionController;
+  private avSessionController?: avSession.AVSessionController;
   private currentAVSession?: avSession.AVSession;
 
   aboutToAppear(): void {
@@ -51,7 +51,7 @@ struct Index {
     avSession.createAVSession(this.getUIContext().getHostContext(), this.tag, "audio").then(async (data: avSession.AVSession) => {
       this.currentAVSession = data;
       this.sessionId = this.currentAVSession.sessionId;
-      this.avsessionController = await this.currentAVSession.getController();
+      this.avSessionController = await this.currentAVSession.getController();
       console.info(`Succeeded in creating AV session, sessionId: ${this.sessionId}`);
     });
   }
@@ -96,7 +96,7 @@ getAVPlaybackState(callback: AsyncCallback<AVPlaybackState>): void
 **示例：**
 
 ```ts
-avcontroller.getAVPlaybackState((err: BusinessError, state: avSession.AVPlaybackState) => {
+avSessionController.getAVPlaybackState((err: BusinessError, state: avSession.AVPlaybackState) => {
   if (err) {
     console.error(`Failed to get AV playback state, code: ${err.code}, message: ${err.message}`);
     return;
@@ -134,7 +134,7 @@ getAVPlaybackState(): Promise<AVPlaybackState>
 **示例：**
 
 ```ts
-avcontroller.getAVPlaybackState().then((state: avSession.AVPlaybackState) => {
+avSessionController.getAVPlaybackState().then((state: avSession.AVPlaybackState) => {
   console.info('Succeeded in getting AV playback state.');
 });
 ```
@@ -168,7 +168,7 @@ getAVMetadata(): Promise<AVMetadata>
 **示例：**
 
 ```ts
-avcontroller.getAVMetadata().then((metadata: avSession.AVMetadata) => {
+avSessionController.getAVMetadata().then((metadata: avSession.AVMetadata) => {
   console.info(`Succeeded in getting AV metadata, assetId: ${metadata.assetId}`);
 });
 ```
@@ -200,7 +200,7 @@ getAVMetadata(callback: AsyncCallback<AVMetadata>): void
 **示例：**
 
 ```ts
-avcontroller.getAVMetadata((err: BusinessError, metadata: avSession.AVMetadata) => {
+avSessionController.getAVMetadata((err: BusinessError, metadata: avSession.AVMetadata) => {
   if (err) {
     console.error(`Failed to get AV metadata, code: ${err.code}, message: ${err.message}`);
     return;
@@ -238,7 +238,7 @@ getAVQueueTitle(): Promise<string>
 **示例：**
 
 ```ts
-avcontroller.getAVQueueTitle().then((title: string) => {
+avSessionController.getAVQueueTitle().then((title: string) => {
   console.info(`Succeeded in getting AV queue title: ${title}`);
 });
 ```
@@ -270,7 +270,7 @@ getAVQueueTitle(callback: AsyncCallback<string>): void
 **示例：**
 
 ```ts
-avcontroller.getAVQueueTitle((err: BusinessError, title: string) => {
+avSessionController.getAVQueueTitle((err: BusinessError, title: string) => {
   if (err) {
     console.error(`Failed to get AV queue title, code: ${err.code}, message: ${err.message}`);
     return;
@@ -308,7 +308,7 @@ getAVQueueItems(): Promise<Array<AVQueueItem>>
 **示例：**
 
 ```ts
-avcontroller.getAVQueueItems().then((items: avSession.AVQueueItem[]) => {
+avSessionController.getAVQueueItems().then((items: avSession.AVQueueItem[]) => {
   console.info(`Succeeded in getting AV queue items, length: ${items.length}`);
 });
 ```
@@ -340,7 +340,7 @@ getAVQueueItems(callback: AsyncCallback<Array<AVQueueItem>>): void
 **示例：**
 
 ```ts
-avcontroller.getAVQueueItems((err: BusinessError, items: avSession.AVQueueItem[]) => {
+avSessionController.getAVQueueItems((err: BusinessError, items: avSession.AVQueueItem[]) => {
   if (err) {
     console.error(`Failed to get AV queue items, code: ${err.code}, message: ${err.message}`);
     return;
@@ -386,7 +386,7 @@ skipToQueueItem(itemId: number): Promise<void>
 
 ```ts
 let queueItemId = 0;
-avcontroller.skipToQueueItem(queueItemId).then(() => {
+avSessionController.skipToQueueItem(queueItemId).then(() => {
   console.info('Succeeded in skipping to queue item.');
 });
 ```
@@ -421,7 +421,7 @@ skipToQueueItem(itemId: number, callback: AsyncCallback<void>): void
 
 ```ts
 let queueItemId = 0;
-avcontroller.skipToQueueItem(queueItemId, (err: BusinessError) => {
+avSessionController.skipToQueueItem(queueItemId, (err: BusinessError) => {
   if (err) {
     console.error(`Failed to skip to queue item, code: ${err.code}, message: ${err.message}`);
     return;
@@ -458,7 +458,7 @@ getOutputDevice(): Promise<OutputDeviceInfo>
 **示例：**
 
 ```ts
-avcontroller.getOutputDevice().then((deviceInfo: avSession.OutputDeviceInfo) => {
+avSessionController.getOutputDevice().then((deviceInfo: avSession.OutputDeviceInfo) => {
   console.info('Succeeded in getting output device.');
 });
 ```
@@ -489,7 +489,7 @@ getOutputDevice(callback: AsyncCallback<OutputDeviceInfo>): void
 **示例：**
 
 ```ts
-avcontroller.getOutputDevice((err: BusinessError, deviceInfo: avSession.OutputDeviceInfo) => {
+avSessionController.getOutputDevice((err: BusinessError, deviceInfo: avSession.OutputDeviceInfo) => {
   if (err) {
     console.error(`Failed to get output device, code: ${err.code}, message: ${err.message}`);
     return;
@@ -541,7 +541,7 @@ import { Key, KeyEvent } from '@kit.InputKit';
 let keyItem: Key = {code:0x49, pressedTime:2, deviceId:0};
 let event:KeyEvent = {id:1, deviceId:0, actionTime:1, screenId:1, windowId:1, action:2, key:keyItem, unicodeChar:0, keys:[keyItem], ctrlKey:false, altKey:false, shiftKey:false, logoKey:false, fnKey:false, capsLock:false, numLock:false, scrollLock:false};
 
-avcontroller.sendAVKeyEvent(event).then(() => {
+avSessionController.sendAVKeyEvent(event).then(() => {
   console.info('Succeeded in sending AV key event.');
 });
 ```
@@ -582,7 +582,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 
 let keyItem: Key = {code:0x49, pressedTime:2, deviceId:0};
 let event:KeyEvent = {id:1, deviceId:0, actionTime:1, screenId:1, windowId:1, action:2, key:keyItem, unicodeChar:0, keys:[keyItem], ctrlKey:false, altKey:false, shiftKey:false, logoKey:false, fnKey:false, capsLock:false, numLock:false, scrollLock:false};
-avcontroller.sendAVKeyEvent(event, (err: BusinessError) => {
+avSessionController.sendAVKeyEvent(event, (err: BusinessError) => {
   if (err) {
     console.error(`Failed to send AV key event, code: ${err.code}, message: ${err.message}`);
     return;
@@ -622,7 +622,7 @@ getLaunchAbility(): Promise<WantAgent>
 ```ts
 import { WantAgent } from '@kit.AbilityKit';
 
-avcontroller.getLaunchAbility().then((agent: WantAgent) => {
+avSessionController.getLaunchAbility().then((agent: WantAgent) => {
   console.info(`Succeeded in getting launch ability: ${agent}`);
 });
 ```
@@ -656,7 +656,7 @@ getLaunchAbility(callback: AsyncCallback<WantAgent>): void
 ```ts
 import { WantAgent } from '@kit.AbilityKit';
 
-avcontroller.getLaunchAbility((err: BusinessError, agent: WantAgent) => {
+avSessionController.getLaunchAbility((err: BusinessError, agent: WantAgent) => {
   if (err) {
     console.error(`Failed to get launch ability, code: ${err.code}, message: ${err.message}`);
     return;
@@ -693,7 +693,7 @@ getRealPlaybackPositionSync(): number
 **示例：**
 
 ```ts
-let time: number = avcontroller.getRealPlaybackPositionSync();
+let time: number = avSessionController.getRealPlaybackPositionSync();
 ```
 
 ## isActive10+
@@ -725,7 +725,7 @@ isActive(): Promise<boolean>
 **示例：**
 
 ```ts
-avcontroller.isActive().then((isActive: boolean) => {
+avSessionController.isActive().then((isActive: boolean) => {
   console.info(`Succeeded in checking active state: ${isActive}`);
 });
 ```
@@ -757,7 +757,7 @@ isActive(callback: AsyncCallback<boolean>): void
 **示例：**
 
 ```ts
-avcontroller.isActive((err: BusinessError, isActive: boolean) => {
+avSessionController.isActive((err: BusinessError, isActive: boolean) => {
   if (err) {
     console.error(`Failed to check active state, code: ${err.code}, message: ${err.message}`);
     return;
@@ -794,7 +794,7 @@ destroy(): Promise<void>
 **示例：**
 
 ```ts
-avcontroller.destroy().then(() => {
+avSessionController.destroy().then(() => {
   console.info('Succeeded in destroying.');
 });
 ```
@@ -825,7 +825,7 @@ destroy(callback: AsyncCallback<void>): void
 **示例：**
 
 ```ts
-avcontroller.destroy((err: BusinessError) => {
+avSessionController.destroy((err: BusinessError) => {
   if (err) {
     console.error(`Failed to destroy controller, code: ${err.code}, message: ${err.message}`);
     return;
@@ -863,7 +863,7 @@ getValidCommands(): Promise<Array<AVControlCommandType>>
 **示例：**
 
 ```ts
-avcontroller.getValidCommands().then((validCommands: avSession.AVControlCommandType[]) => {
+avSessionController.getValidCommands().then((validCommands: avSession.AVControlCommandType[]) => {
   console.info(`Succeeded in getting valid commands, size: ${validCommands.length}`);
 });
 ```
@@ -895,7 +895,7 @@ getValidCommands(callback: AsyncCallback<Array<AVControlCommandType>>): void
 **示例：**
 
 ```ts
-avcontroller.getValidCommands((err: BusinessError, validCommands: avSession.AVControlCommandType[]) => {
+avSessionController.getValidCommands((err: BusinessError, validCommands: avSession.AVControlCommandType[]) => {
   if (err) {
     console.error(`Failed to get valid commands, code: ${err.code}, message: ${err.message}`);
     return;
@@ -948,7 +948,7 @@ sendControlCommand(command: AVControlCommand): Promise<void>
 
 ```ts
 let avCommand: avSession.AVControlCommand = {command:'play'};
-avcontroller.sendControlCommand(avCommand).then(() => {
+avSessionController.sendControlCommand(avCommand).then(() => {
   console.info('Succeeded in sending control command.');
 });
 ```
@@ -990,7 +990,7 @@ sendControlCommand(command: AVControlCommand, callback: AsyncCallback<void>): vo
 
 ```ts
 let avCommand: avSession.AVControlCommand = {command:'play'};
-avcontroller.sendControlCommand(avCommand, (err: BusinessError) => {
+avSessionController.sendControlCommand(avCommand, (err: BusinessError) => {
   if (err) {
     console.error(`Failed to send control command, code: ${err.code}, message: ${err.message}`);
     return;
@@ -1044,7 +1044,7 @@ sendCommonCommand(command: string, args: {[key: string]: Object}): Promise<void>
 
 ```ts
 let commandName = "my_command";
-avcontroller.sendCommonCommand(commandName, {command : "This is my command"}).then(() => {
+avSessionController.sendCommonCommand(commandName, {command : "This is my command"}).then(() => {
   console.info('Succeeded in sending common command.');
 });
 ```
@@ -1087,13 +1087,13 @@ sendCommonCommand(command: string, args: {[key: string]: Object}, callback: Asyn
 
 ```ts
 let commandName = "my_command";
-avcontroller.sendCommonCommand(commandName, {command : "This is my command"}, (err: BusinessError) => {
+avSessionController.sendCommonCommand(commandName, {command : "This is my command"}, (err: BusinessError) => {
   if (err) {
     console.error(`Failed to send common command, code: ${err.code}, message: ${err.message}`);
     return;
   }
   console.info('Succeeded in sending common command.');
-})
+});
 ```
 
 ## sendCustomData20+
@@ -1139,7 +1139,7 @@ import { avSession } from '@kit.AVSessionKit';
 struct Index {
   private tag: string = "createNewSession";
   private sessionId: string = "";
-  private controller: avSession.AVSessionController | undefined = undefined;
+  private avSessionController: avSession.AVSessionController | undefined = undefined;
   private currentAVSession?: avSession.AVSession;
 
   aboutToAppear(): void {
@@ -1147,9 +1147,9 @@ struct Index {
       .then(async (data: avSession.AVSession) => {
         this.currentAVSession = data;
         this.sessionId = this.currentAVSession.sessionId;
-        this.controller = await this.currentAVSession.getController();
+        this.avSessionController = await this.currentAVSession.getController();
         console.info(`Succeeded in creating AV session, sessionId: ${this.sessionId}`);
-        (this.controller as avSession.AVSessionController).sendCustomData({ customData: "This is my data" });
+        (this.avSessionController as avSession.AVSessionController).sendCustomData({ customData: "This is my data" });
       });
   }
 
@@ -1206,7 +1206,7 @@ import { avSession } from '@kit.AVSessionKit';
 struct Index {
   private tag: string = "createNewSession";
   private sessionId: string = "";
-  private controller: avSession.AVSessionController | undefined = undefined;
+  private avSessionController: avSession.AVSessionController | undefined = undefined;
   private currentAVSession?: avSession.AVSession;
 
   aboutToAppear(): void {
@@ -1215,9 +1215,9 @@ struct Index {
       .then(async (data: avSession.AVSession) => {
         this.currentAVSession = data;
         this.sessionId = this.currentAVSession.sessionId;
-        this.controller = await this.currentAVSession.getController();
+        this.avSessionController = await this.currentAVSession.getController();
         console.info(`Succeeded in creating AV session, sessionId: ${this.sessionId}`);
-        (this.controller as avSession.AVSessionController).getExtras().then((extras) => {
+        (this.avSessionController as avSession.AVSessionController).getExtras().then((extras) => {
           console.info(`Succeeded in getting extras: ${extras}`);
         });
       });
@@ -1266,7 +1266,7 @@ getExtras(callback: AsyncCallback<{[key: string]: Object}>): void
 **示例：**
 
 ```ts
-avcontroller.getExtras((err: BusinessError, extras) => {
+avSessionController.getExtras((err: BusinessError, extras) => {
   if (err) {
     console.error(`Failed to get extras, code: ${err.code}, message: ${err.message}`);
     return;
@@ -1316,15 +1316,15 @@ const COMMON_COMMAND_STRING_3 = 'AUDIO_GET_PREFERRED_OUTPUT_DEVICE_FOR_RENDERER_
 if (controller !== undefined) {
   controller.getExtrasWithEvent(COMMON_COMMAND_STRING_1).then(() => {
     console.info(`${[COMMON_COMMAND_STRING_1]}`);
-  })
+  });
 
   controller.getExtrasWithEvent(COMMON_COMMAND_STRING_2).then(() => {
     console.info(`${[COMMON_COMMAND_STRING_2]}`);
-  })
+  });
 
   controller.getExtrasWithEvent(COMMON_COMMAND_STRING_3).then(() => {
     console.info(`${[COMMON_COMMAND_STRING_3]}`);
-  })
+  });
 }
 ```
 
@@ -1358,7 +1358,7 @@ isDesktopLyricEnabled(): Promise<boolean>
 **示例：**
 
 ```ts
-avcontroller.isDesktopLyricEnabled().then((enabled: boolean) => {
+avSessionController.isDesktopLyricEnabled().then((enabled: boolean) => {
   console.info(`Succeeded in getting whether the desktop lyric feature is enabled, enabled: ${enabled}`);
 });
 ```
@@ -1391,9 +1391,9 @@ onDesktopLyricEnabled(callback: Callback<boolean>): void
 **示例：**
 
 ```ts
-avcontroller.onDesktopLyricEnabled((enabled: boolean) => {
-  console.info(`desktop lyric enabled state : ${enabled}`);
-})
+avSessionController.onDesktopLyricEnabled((enabled: boolean) => {
+  console.info(`desktop lyric enabled : ${enabled}`);
+});
 ```
 
 ## offDesktopLyricEnabled23+
@@ -1424,7 +1424,7 @@ offDesktopLyricEnabled(callback?: Callback<boolean>): void
 **示例：**
 
 ```ts
-avcontroller.offDesktopLyricEnabled();
+avSessionController.offDesktopLyricEnabled();
 ```
 
 ## setDesktopLyricVisible23+
@@ -1464,7 +1464,7 @@ setDesktopLyricVisible(visible: boolean): Promise<void>
 **示例：**
 
 ```ts
-avcontroller.setDesktopLyricVisible(true);
+avSessionController.setDesktopLyricVisible(true);
 ```
 
 ## isDesktopLyricVisible23+
@@ -1498,7 +1498,7 @@ isDesktopLyricVisible(): Promise<boolean>
 **示例：**
 
 ```ts
-avcontroller.isDesktopLyricVisible();
+avSessionController.isDesktopLyricVisible();
 ```
 
 ## onDesktopLyricVisibilityChanged23+
@@ -1529,8 +1529,8 @@ onDesktopLyricVisibilityChanged(callback: Callback<boolean>): void
 **示例：**
 
 ```ts
-avcontroller.onDesktopLyricVisibilityChanged((visible: boolean) => {
-  console.info(`desktop lyric visible state: ${visible}`);
+avSessionController.onDesktopLyricVisibilityChanged((visible: boolean) => {
+  console.info(`desktop lyric visible : ${visible}`);
 });
 ```
 
@@ -1562,7 +1562,7 @@ offDesktopLyricVisibilityChanged(callback?: Callback<boolean>): void
 **示例：**
 
 ```ts
-avcontroller.offDesktopLyricVisibilityChanged();
+avSessionController.offDesktopLyricVisibilityChanged();
 ```
 
 ## setDesktopLyricState23+
@@ -1605,7 +1605,7 @@ setDesktopLyricState(state: DesktopLyricState): Promise<void>
 let state: avSession.DesktopLyricState = {
   isLocked: true,
 };
-avcontroller.setDesktopLyricState(state);
+avSessionController.setDesktopLyricState(state);
 ```
 
 ## getDesktopLyricState23+
@@ -1639,7 +1639,7 @@ getDesktopLyricState(): Promise<DesktopLyricState>
 **示例：**
 
 ```ts
-avcontroller.getDesktopLyricState();
+avSessionController.getDesktopLyricState();
 ```
 
 ## onDesktopLyricStateChanged23+
@@ -1670,9 +1670,9 @@ onDesktopLyricStateChanged(callback: Callback<DesktopLyricState>): void
 **示例：**
 
 ```ts
-avcontroller.onDesktopLyricStateChanged((state: avSession.DesktopLyricState) => {
+avSessionController.onDesktopLyricStateChanged((state: avSession.DesktopLyricState) => {
   console.info(`desktop lyric isLocked : ${state.isLocked}`);
-})
+});
 ```
 
 ## offDesktopLyricStateChanged23+
@@ -1703,7 +1703,7 @@ offDesktopLyricStateChanged(callback?: Callback<DesktopLyricState>): void
 **示例：**
 
 ```ts
-avcontroller.offDesktopLyricStateChanged();
+avSessionController.offDesktopLyricStateChanged();
 ```
 
 ## on('metadataChange')10+
@@ -1739,11 +1739,11 @@ on(type: 'metadataChange', filter: Array<keyof AVMetadata> | 'all', callback: (d
 **示例：**
 
 ```ts
-avcontroller.on('metadataChange', 'all', (metadata: avSession.AVMetadata) => {
+avSessionController.on('metadataChange', 'all', (metadata: avSession.AVMetadata) => {
   console.info(`on metadataChange assetId : ${metadata.assetId}`);
 });
 
-avcontroller.on('metadataChange', ['assetId', 'title', 'description'], (metadata: avSession.AVMetadata) => {
+avSessionController.on('metadataChange', ['assetId', 'title', 'description'], (metadata: avSession.AVMetadata) => {
   console.info(`on metadataChange assetId : ${metadata.assetId}`);
 });
 ```
@@ -1778,7 +1778,7 @@ off(type: 'metadataChange', callback?: (data: AVMetadata) => void)
 **示例：**
 
 ```ts
-avcontroller.off('metadataChange');
+avSessionController.off('metadataChange');
 ```
 
 ## on('playbackStateChange')10+
@@ -1814,11 +1814,11 @@ on(type: 'playbackStateChange', filter: Array<keyof AVPlaybackState> | 'all', ca
 **示例：**
 
 ```ts
-avcontroller.on('playbackStateChange', 'all', (playbackState: avSession.AVPlaybackState) => {
+avSessionController.on('playbackStateChange', 'all', (playbackState: avSession.AVPlaybackState) => {
   console.info(`on playbackStateChange state : ${playbackState.state}`);
 });
 
-avcontroller.on('playbackStateChange', ['state', 'speed', 'loopMode'], (playbackState: avSession.AVPlaybackState) => {
+avSessionController.on('playbackStateChange', ['state', 'speed', 'loopMode'], (playbackState: avSession.AVPlaybackState) => {
   console.info(`on playbackStateChange state : ${playbackState.state}`);
 });
 ```
@@ -1853,7 +1853,7 @@ off(type: 'playbackStateChange', callback?: (state: AVPlaybackState) => void)
 **示例：**
 
 ```ts
-avcontroller.off('playbackStateChange');
+avSessionController.off('playbackStateChange');
 ```
 
 ## on('callMetadataChange')11+
@@ -1889,12 +1889,12 @@ on(type: 'callMetadataChange', filter: Array<keyof CallMetadata> | 'all', callba
 **示例：**
 
 ```ts
-avcontroller.on('callMetadataChange', 'all', (callmetadata: avSession.CallMetadata) => {
-  console.info(`on callMetadataChange state : ${callmetadata.name}`);
+avSessionController.on('callMetadataChange', 'all', (callmetadata: avSession.CallMetadata) => {
+  console.info(`on callMetadataChange, name : ${callmetadata.name}`);
 });
 
-avcontroller.on('callMetadataChange', ['name'], (callmetadata: avSession.CallMetadata) => {
-  console.info(`on callMetadataChange state : ${callmetadata.name}`);
+avSessionController.on('callMetadataChange', ['name'], (callmetadata: avSession.CallMetadata) => {
+  console.info(`on callMetadataChange, name : ${callmetadata.name}`);
 });
 ```
 
@@ -1928,7 +1928,7 @@ off(type: 'callMetadataChange', callback?: Callback<CallMetadata>): void
 **示例：**
 
 ```ts
-avcontroller.off('callMetadataChange');
+avSessionController.off('callMetadataChange');
 ```
 
 ## on('callStateChange')11+
@@ -1964,11 +1964,11 @@ on(type: 'callStateChange', filter: Array<keyof AVCallState> | 'all', callback: 
 **示例：**
 
 ```ts
-avcontroller.on('callStateChange', 'all', (callstate: avSession.AVCallState) => {
+avSessionController.on('callStateChange', 'all', (callstate: avSession.AVCallState) => {
   console.info(`on callStateChange state : ${callstate.state}`);
 });
 
-avcontroller.on('callStateChange', ['state'], (callstate: avSession.AVCallState) => {
+avSessionController.on('callStateChange', ['state'], (callstate: avSession.AVCallState) => {
   console.info(`on callStateChange state : ${callstate.state}`);
 });
 ```
@@ -2003,7 +2003,7 @@ off(type: 'callStateChange', callback?: Callback<AVCallState>): void
 **示例：**
 
 ```ts
-avcontroller.off('callStateChange');
+avSessionController.off('callStateChange');
 ```
 
 ## on('sessionDestroy')10+
@@ -2038,7 +2038,7 @@ on(type: 'sessionDestroy', callback: () => void)
 **示例：**
 
 ```ts
-avcontroller.on('sessionDestroy', () => {
+avSessionController.on('sessionDestroy', () => {
   console.info('Succeeded in session destroy.');
 });
 ```
@@ -2073,7 +2073,7 @@ off(type: 'sessionDestroy', callback?: () => void)
 **示例：**
 
 ```ts
-avcontroller.off('sessionDestroy');
+avSessionController.off('sessionDestroy');
 ```
 
 ## on('activeStateChange')10+
@@ -2108,7 +2108,7 @@ on(type: 'activeStateChange', callback: (isActive: boolean) => void)
 **示例：**
 
 ```ts
-avcontroller.on('activeStateChange', (isActive: boolean) => {
+avSessionController.on('activeStateChange', (isActive: boolean) => {
   console.info(`Succeeded in active state change: ${isActive}`);
 });
 ```
@@ -2143,7 +2143,7 @@ off(type: 'activeStateChange', callback?: (isActive: boolean) => void)
 **示例：**
 
 ```ts
-avcontroller.off('activeStateChange');
+avSessionController.off('activeStateChange');
 ```
 
 ## on('validCommandChange')10+
@@ -2178,7 +2178,7 @@ on(type: 'validCommandChange', callback: (commands: Array<AVControlCommandType>)
 **示例：**
 
 ```ts
-avcontroller.on('validCommandChange', (validCommands: avSession.AVControlCommandType[]) => {
+avSessionController.on('validCommandChange', (validCommands: avSession.AVControlCommandType[]) => {
   console.info(`Succeeded in valid command change, size: ${validCommands.length}`);
   console.info(`Succeeded in valid command change, validCommands: ${validCommands.values()}`);
 });
@@ -2214,7 +2214,7 @@ off(type: 'validCommandChange', callback?: (commands: Array<AVControlCommandType
 **示例：**
 
 ```ts
-avcontroller.off('validCommandChange');
+avSessionController.off('validCommandChange');
 ```
 
 ## on('outputDeviceChange')10+
@@ -2249,7 +2249,7 @@ on(type: 'outputDeviceChange', callback: (state: ConnectionState, device: Output
 **示例：**
 
 ```ts
-avcontroller.on('outputDeviceChange', (state: avSession.ConnectionState, device: avSession.OutputDeviceInfo) => {
+avSessionController.on('outputDeviceChange', (state: avSession.ConnectionState, device: avSession.OutputDeviceInfo) => {
   console.info(`on outputDeviceChange state: ${state}, device : ${device}`);
 });
 ```
@@ -2284,7 +2284,7 @@ off(type: 'outputDeviceChange', callback?: (state: ConnectionState, device: Outp
 **示例：**
 
 ```ts
-avcontroller.off('outputDeviceChange');
+avSessionController.off('outputDeviceChange');
 ```
 
 ## on('sessionEvent')10+
@@ -2320,7 +2320,7 @@ on(type: 'sessionEvent', callback: (sessionEvent: string, args: {[key: string]: 
 
 ```ts
 // Index.ets
-avcontroller.on('sessionEvent', (sessionEvent, args) => {
+avSessionController.on('sessionEvent', (sessionEvent, args) => {
   console.info(`OnSessionEvent, sessionEvent is ${sessionEvent}, args: ${JSON.stringify(args)}`);
 });
 ```
@@ -2355,7 +2355,7 @@ off(type: 'sessionEvent', callback?: (sessionEvent: string, args: {[key: string]
 **示例：**
 
 ```ts
-avcontroller.off('sessionEvent');
+avSessionController.off('sessionEvent');
 ```
 
 ## on('queueItemsChange')10+
@@ -2390,7 +2390,7 @@ on(type: 'queueItemsChange', callback: (items: Array<[AVQueueItem](arkts-apis-av
 **示例：**
 
 ```ts
-avcontroller.on('queueItemsChange', (items: avSession.AVQueueItem[]) => {
+avSessionController.on('queueItemsChange', (items: avSession.AVQueueItem[]) => {
   console.info(`OnQueueItemsChange, items length is ${items.length}`);
 });
 ```
@@ -2425,7 +2425,7 @@ off(type: 'queueItemsChange', callback?: (items: Array<[AVQueueItem](arkts-apis-
 **示例：**
 
 ```ts
-avcontroller.off('queueItemsChange');
+avSessionController.off('queueItemsChange');
 ```
 
 ## on('queueTitleChange')10+
@@ -2458,7 +2458,7 @@ on(type: 'queueTitleChange', callback: (title: string) => void): void
 **示例：**
 
 ```ts
-avcontroller.on('queueTitleChange', (title: string) => {
+avSessionController.on('queueTitleChange', (title: string) => {
   console.info(`queueTitleChange, title is ${title}`);
 });
 ```
@@ -2493,7 +2493,7 @@ off(type: 'queueTitleChange', callback?: (title: string) => void): void
 **示例：**
 
 ```ts
-avcontroller.off('queueTitleChange');
+avSessionController.off('queueTitleChange');
 ```
 
 ## on('extrasChange')10+
@@ -2526,7 +2526,7 @@ on(type: 'extrasChange', callback: (extras: {[key: string]: Object}) => void): v
 **示例：**
 
 ```ts
-avcontroller.on('extrasChange', (extras) => {
+avSessionController.on('extrasChange', (extras) => {
   console.info(`Caught extrasChange event,the new extra is: ${JSON.stringify(extras)}`);
 });
 ```
@@ -2561,7 +2561,7 @@ off(type: 'extrasChange', callback?: (extras: {[key: string]: Object}) => void):
 **示例：**
 
 ```ts
-avcontroller.off('extrasChange');
+avSessionController.off('extrasChange');
 ```
 
 ## on('customDataChange')20+
@@ -2593,7 +2593,7 @@ on(type: 'customDataChange', callback: Callback<Record<string, Object>>): void
 **示例：**
 
 ```ts
-avcontroller.on('customDataChange', (data) => {
+avSessionController.on('customDataChange', (data) => {
   console.info(`Caught customDataChange event,the new data is: ${JSON.stringify(data)}`);
 });
 ```
@@ -2627,7 +2627,7 @@ off(type: 'customDataChange', callback?: Callback<Record<string, Object>>): void
 **示例：**
 
 ```ts
-avcontroller.off('customDataChange');
+avSessionController.off('customDataChange');
 ```
 
 ## getAVPlaybackStateSync10+
@@ -2659,7 +2659,7 @@ getAVPlaybackStateSync(): AVPlaybackState
 **示例：**
 
 ```ts
-let playbackState: avSession.AVPlaybackState = avcontroller.getAVPlaybackStateSync();
+let playbackState: avSession.AVPlaybackState = avSessionController.getAVPlaybackStateSync();
 ```
 
 ## getAVMetadataSync10+
@@ -2691,7 +2691,7 @@ getAVMetadataSync(): AVMetadata
 **示例：**
 
 ```ts
-let metaData: avSession.AVMetadata = avcontroller.getAVMetadataSync();
+let metaData: avSession.AVMetadata = avSessionController.getAVMetadataSync();
 ```
 
 ## getAVCallState11+
@@ -2721,7 +2721,7 @@ getAVCallState(): Promise<AVCallState>
 **示例：**
 
 ```ts
-avcontroller.getAVCallState().then((callstate: avSession.AVCallState) => {
+avSessionController.getAVCallState().then((callstate: avSession.AVCallState) => {
   console.info(`Succeeded in getting AV call state: ${callstate.state}`);
 });
 ```
@@ -2753,7 +2753,7 @@ getAVCallState(callback: AsyncCallback<AVCallState>): void
 **示例：**
 
 ```ts
-avcontroller.getAVCallState((err: BusinessError, callstate: avSession.AVCallState) => {
+avSessionController.getAVCallState((err: BusinessError, callstate: avSession.AVCallState) => {
   if (err) {
     console.error(`Failed to get AV call state, code: ${err.code}, message: ${err.message}`);
     return;
@@ -2789,7 +2789,7 @@ getCallMetadata(): Promise<CallMetadata>
 **示例：**
 
 ```ts
-avcontroller.getCallMetadata().then((calldata: avSession.CallMetadata) => {
+avSessionController.getCallMetadata().then((calldata: avSession.CallMetadata) => {
   console.info(`Succeeded in getting call metadata, name: ${calldata.name}`);
 });
 ```
@@ -2821,7 +2821,7 @@ getCallMetadata(callback: AsyncCallback<CallMetadata>): void
 **示例：**
 
 ```ts
-avcontroller.getCallMetadata((err: BusinessError, calldata: avSession.CallMetadata) => {
+avSessionController.getCallMetadata((err: BusinessError, calldata: avSession.CallMetadata) => {
   if (err) {
     console.error(`Failed to get call metadata, code: ${err.code}, message: ${err.message}`);
     return;
@@ -2859,7 +2859,7 @@ getAVQueueTitleSync(): string
 **示例：**
 
 ```ts
-let currentQueueTitle: string = avcontroller.getAVQueueTitleSync();
+let currentQueueTitle: string = avSessionController.getAVQueueTitleSync();
 ```
 
 ## getAVQueueItemsSync10+
@@ -2891,7 +2891,7 @@ getAVQueueItemsSync(): Array<AVQueueItem>
 **示例：**
 
 ```ts
-let currentQueueItems: Array<avSession.AVQueueItem> = avcontroller.getAVQueueItemsSync();
+let currentQueueItems: Array<avSession.AVQueueItem> = avSessionController.getAVQueueItemsSync();
 ```
 
 ## getOutputDeviceSync10+
@@ -2922,7 +2922,7 @@ getOutputDeviceSync(): OutputDeviceInfo
 **示例：**
 
 ```ts
-let currentOutputDevice: avSession.OutputDeviceInfo = avcontroller.getOutputDeviceSync();
+let currentOutputDevice: avSession.OutputDeviceInfo = avSessionController.getOutputDeviceSync();
 ```
 
 ## isActiveSync10+
@@ -2954,7 +2954,7 @@ isActiveSync(): boolean
 **示例：**
 
 ```ts
-let isActive: boolean = avcontroller.isActiveSync();
+let isActive: boolean = avSessionController.isActiveSync();
 ```
 
 ## getValidCommandsSync10+
@@ -2986,7 +2986,7 @@ getValidCommandsSync(): Array<AVControlCommandType>
 **示例：**
 
 ```ts
-let validCommands: Array<avSession.AVControlCommandType> = avcontroller.getValidCommandsSync();
+let validCommands: Array<avSession.AVControlCommandType> = avSessionController.getValidCommandsSync();
 ```
 
 ## getSupportedPlaySpeeds
@@ -3023,7 +3023,7 @@ getSupportedPlaySpeeds(): Promise<Array<number>>
 **示例：**
 
 ```ts
-avcontroller.getSupportedPlaySpeeds().then((speeds: number[]) => {
+avSessionController.getSupportedPlaySpeeds().then((speeds: number[]) => {
   console.info(`Succeeded in getting supported play speeds, size: ${speeds.length}`);
 });
 ```
@@ -3062,7 +3062,7 @@ getSupportedLoopModes(): Promise<Array<LoopMode>>
 **示例：**
 
 ```ts
-avcontroller.getSupportedLoopModes().then((loopModes: avSession.LoopMode[]) => {
+avSessionController.getSupportedLoopModes().then((loopModes: avSession.LoopMode[]) => {
   console.info(`Succeeded in getting supported loop modes, size: ${loopModes.length}`);
 });
 ```
@@ -3099,7 +3099,7 @@ getMediaCenterControlType(): Promise<Array<AVMediaCenterControlType>>
 **示例：**
 
 ```ts
-avcontroller.getMediaCenterControlType().then((types: avSession.AVMediaCenterControlType[]) => {
+avSessionController.getMediaCenterControlType().then((types: avSession.AVMediaCenterControlType[]) => {
   console.info(`Succeeded in getting media center control types, size: ${types.length}`);
 });
 ```
@@ -3136,7 +3136,7 @@ onMediaCenterControlTypeChanged(callback: Callback<Array<AVMediaCenterControlTyp
 **示例：**
 
 ```ts
-avcontroller.onMediaCenterControlTypeChanged((types: avSession.AVMediaCenterControlType[]) => {
+avSessionController.onMediaCenterControlTypeChanged((types: avSession.AVMediaCenterControlType[]) => {
   console.info(`Media center control types changed, size: ${types.length}`);
 });
 ```
@@ -3173,7 +3173,7 @@ offMediaCenterControlTypeChanged(callback?: Callback<Array<AVMediaCenterControlT
 **示例：**
 
 ```ts
-avcontroller.offMediaCenterControlTypeChanged();
+avSessionController.offMediaCenterControlTypeChanged();
 ```
 
 ## onSupportedPlaySpeedsChange
@@ -3210,7 +3210,7 @@ onSupportedPlaySpeedsChange(callback: Callback<Array<number>>): void
 **示例：**
 
 ```ts
-avcontroller.onSupportedPlaySpeedsChange((speeds: number[]) => {
+avSessionController.onSupportedPlaySpeedsChange((speeds: number[]) => {
   console.info(`Supported play speeds changed, size: ${speeds.length}`);
 });
 ```
@@ -3249,7 +3249,7 @@ offSupportedPlaySpeedsChange(callback?: Callback<Array<number>>): void
 **示例：**
 
 ```ts
-avcontroller.offSupportedPlaySpeedsChange();
+avSessionController.offSupportedPlaySpeedsChange();
 ```
 
 ## onSupportedLoopModesChange
@@ -3286,7 +3286,7 @@ onSupportedLoopModesChange(callback: Callback<Array<LoopMode>>): void
 **示例：**
 
 ```ts
-avcontroller.onSupportedLoopModesChange((loopModes: avSession.LoopMode[]) => {
+avSessionController.onSupportedLoopModesChange((loopModes: avSession.LoopMode[]) => {
   console.info(`Supported loop modes changed, size: ${loopModes.length}`);
 });
 ```
@@ -3325,5 +3325,5 @@ offSupportedLoopModesChange(callback?: Callback<Array<LoopMode>>): void
 **示例：**
 
 ```ts
-avcontroller.offSupportedLoopModesChange();
+avSessionController.offSupportedLoopModesChange();
 ```

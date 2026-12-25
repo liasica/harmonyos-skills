@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/open-permissi
 title: 手动设置授权
 breadcrumb: 指南 > 系统 > 安全 > 程序访问控制 > 应用权限管控 > 申请应用权限 > 手动设置授权
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:34+08:00
+scraped_at: 2026-12-25T07:59:38+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:d159798918198101bcf1fa7228b85c313192e51b513774410a4175c357788241
+content_hash: sha256:46278d0144cb8d0cf8964e30c711daccab4f051a2e301378e545df04bf00ad7d
 ---
 
 当应用需要访问用户的隐私信息或使用敏感系统能力时，如拦截键盘输入事件，应向用户申请授权。这些权限属于[manual\_settings](app-permission-mgmt-overview.md#manual_settings手动设置授权)权限。
@@ -78,11 +78,11 @@ content_hash: sha256:d159798918198101bcf1fa7228b85c313192e51b513774410a4175c3577
 
    路径一：设置 > 隐私和安全 > 权限类型（如键盘输入辅助） > 某个应用
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ND2zfoTnS_CNo50ZRxIcyg/zh-cn_image_0000002810524192.png?HW-CC-KV=V1&HW-CC-Date=20261218T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C813507696721D76980E94B164A160E4FEFA55551BCF6BC75B10E63D7A7267A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/5a07bEeURPiBvH3oK1ChIA/zh-cn_image_0000002812745342.png?HW-CC-KV=V1&HW-CC-Date=20261224T235938Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9642F164B5B6BBE2944A7C26086D923DC767384ACBD48A1E752791C6586921E)
 
    路径二：设置 > 应用和元服务 > 某个应用 > 权限类型（如键盘输入辅助）
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/pP8Cw92_Rk2nFrLxUi3wFA/zh-cn_image_0000002838484125.png?HW-CC-KV=V1&HW-CC-Date=20261218T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=405F292A8E3CEB6A3FEE741051881ABF089BF9C16ECAAA315505BF2050B5C1C6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/jnm8svHkSl6CBAS2H_MD0Q/zh-cn_image_0000002840745187.png?HW-CC-KV=V1&HW-CC-Date=20261224T235938Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5614A50248D2874E4736B9315DE85CD348F973C796C919FB1C8B247F1CFDC1A)
 
    应用在UIAbility的onWindowStageCreate()回调中调用[openPermissionOnSetting()](../harmonyos-references/js-apis-abilityaccessctrl.md#openpermissiononsetting22)方法引导用户跳转到“设置”，或根据业务需要在UI中引导用户跳转到“设置”。
 
@@ -90,7 +90,7 @@ content_hash: sha256:d159798918198101bcf1fa7228b85c313192e51b513774410a4175c3577
 
    效果展示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ab7_gQTCQc-pKva7P2qZMQ/zh-cn_image_0000002810364198.png?HW-CC-KV=V1&HW-CC-Date=20261218T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=B74F7C484D1C19BF51990DC4FC186C43AABE9B21FE86E43DAA53AD5BAA2C5A23)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/N3vHcmKGQ5appyvneRKQ_Q/zh-cn_image_0000002840625197.png?HW-CC-KV=V1&HW-CC-Date=20261224T235938Z&HW-CC-Expire=31536000000&HW-CC-Sign=39A981D6FEC59F397A7DFCB88359A27F2100F2A8E101DCED5F29036E3B9EDC12)
 
    * 在UIAbility中引导用户跳转到系统应用“设置”中的对应路径。
 

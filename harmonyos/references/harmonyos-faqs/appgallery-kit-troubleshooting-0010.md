@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/appgallery-kit-
 title: 应用打包签名及上传上架问题排查与解决
 breadcrumb: FAQ > 应用服务开发 > 应用市场服务（AppGallery Kit） > 故障排查 > 应用打包签名及上传上架问题排查与解决
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:10:07+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:1175c9aa7954b09bf71d50261d2cb61a5818440479e4e45fbcf3739ac440d613
+scraped_at: 2026-12-25T08:08:15+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:fbc57ac2c224e06a32cb5139fc3fd7514f14a79d0f4b8ba7c551d18bbdf56812
 ---
 
 ## 证书状态或类型不匹配导致打包签名失败
@@ -27,10 +27,6 @@ hvigor ERROR: BUILD FAILED in 12 s 170 ms
 * 检查证书是否过期，是否误用了已吊销的证书。
 * 检查证书文件和调试Profile文件是否配套使用。
 * 检查调试证书和调试Profile文件的文件名是否包含中文。
-
-  参考内容：
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/G926tTUkTZaHe0kwuvigKw/zh-cn_image_0000002835064475.png?HW-CC-KV=V1&HW-CC-Date=20261222T021006Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D933DBE0881B3F32CC7E4D9EA45BAA18F50403E3055AE100E40743314CAED6A "单击放大")
 
 ### 分析结论
 

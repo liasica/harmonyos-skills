@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/mdm-kit-third
 title: 三方自定义身份认证
 breadcrumb: 指南 > 系统 > 基础功能 > MDM Kit（企业设备管理服务） > 三方自定义身份认证
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:55+08:00
+scraped_at: 2026-12-25T07:59:56+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:ae6eadee4bea9c94aef3dae3ca0f8d07b8fba323f6030bef72cbc9e58edac47d
+content_hash: sha256:16a2ca941f6202a84e28711d2fd201dc676461b2f370e7aa4aa4acc155e4e771
 ---
 
 从API版本26.0.1开始，系统支持扩展三方自定义认证能力，用于设备解锁登录。锁屏提供USB Key解锁登录界面，支持三方自定义的USB Key身份认证。
@@ -92,7 +92,7 @@ MDM（Mobile Device Management，移动设备管理）应用支持为账号添�
 4. MDM应用调用closeSession关闭会话，凭据添加完成。
 5. （可选）调用setUnlockPolicy配置设备解锁策略。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ATxyWJv7SG2FslKWg0Qv3w/zh-cn_image_0000002810524336.png?HW-CC-KV=V1&HW-CC-Date=20261218T232755Z&HW-CC-Expire=31536000000&HW-CC-Sign=E028CE1617ECF0F38FD31795D93B5E489FFDEB8B2695EAEF891003CC791A2A6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/rqIOfydVS2iRc_fnwGlkyA/zh-cn_image_0000002812745488.png?HW-CC-KV=V1&HW-CC-Date=20261224T235956Z&HW-CC-Expire=31536000000&HW-CC-Sign=2562884EE874C03EDF65D3D22DDC4D10F4FCF6850DA1A1753C05C33A08A1B1E4)
 
 **说明** 
 
@@ -195,7 +195,7 @@ export async function bindUsbKey(uiContext: UIContext): Promise<string> {
 5. MDM应用调用closeSession关闭会话，凭据删除完成。
 6. （可选）调用setUnlockPolicy将设备解锁策略重置为系统内置认证方式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/BgB8LtpVRBuxrnbapQCeKg/zh-cn_image_0000002838484269.png?HW-CC-KV=V1&HW-CC-Date=20261218T232755Z&HW-CC-Expire=31536000000&HW-CC-Sign=41A2FCA79784FF488C56C69986401556C95FF2D7C0113DC6AFA494F7C8AA3598)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/A6syrBojRza8TWYVeVbodQ/zh-cn_image_0000002840745331.png?HW-CC-KV=V1&HW-CC-Date=20261224T235956Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A56D1D47373957E74FB884FAC87F58E7986724E41F0F171F97BBAE46FC1A8A0)
 
 **说明** 
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/medialibrary-
 title: 使用PickerController将编辑后的图片替换原图
 breadcrumb: 指南 > 媒体 > Media Library Kit（媒体文件管理服务） > 使用PickerController将编辑后的图片替换原图
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:19+08:00
+scraped_at: 2026-12-25T08:00:15+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:2d2a43d68a7a074c2d875fc31c006632308a9470cabef40cd0924d817d96d5a1
+content_hash: sha256:aa172b7eec109cf16e2f629568858f89d7c9ef002a1decda8ebb7daa8634e3c7
 ---
 
 ## 替换PhotoPicker中显示的图片/视频
@@ -14,7 +14,7 @@ content_hash: sha256:2d2a43d68a7a074c2d875fc31c006632308a9470cabef40cd0924d817d9
 
 效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/RcxPoj8kQqqxL0W3PLzG_A/zh-cn_image_0000002838524449.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232818Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C0FD4B796465F491AC47A18968CD4AB62DA312FBC3D2C0BF85495E36B78D608)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/cCbmirQGQFmv-qOO0DtFjA/zh-cn_image_0000002812585696.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000015Z&HW-CC-Expire=31536000000&HW-CC-Sign=3607C7F7AC70AC3719202BD94207F1B6375BF6A3F2F2E7E34EDB8AD541CFB9E5)
 
 ### 开发步骤
 
@@ -45,7 +45,7 @@ content_hash: sha256:2d2a43d68a7a074c2d875fc31c006632308a9470cabef40cd0924d817d9
 
 效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/2RJf8mTNT321qsoQSVi9Yg/zh-cn_image_0000002810524548.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232818Z&HW-CC-Expire=31536000000&HW-CC-Sign=E38419B82F954B002A2AA7DF22F0F5FAE6E54F0F397649FD32EF271580D3D467)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/0S3mm3vcQYuG-23YeexmBA/zh-cn_image_0000002812745700.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000015Z&HW-CC-Expire=31536000000&HW-CC-Sign=36A4C32F1DF5E4A0A621EFC5FDB7BD33C2EA3A91B1EE4279175DE1621E5DD55A)
 
 ### 开发步骤
 

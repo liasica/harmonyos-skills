@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-habit
 title: 开发者测试
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 习惯推荐方案 > 开发者测试
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:00+08:00
+scraped_at: 2026-12-25T08:00:49+08:00
 doc_updated_at: 2026-09-07
-content_hash: sha256:56f1ae5b38c1056133b33b0eb6e3ab1fa70cd9bf59d3069b6d1c8b98ccadae79
+content_hash: sha256:97a89eaf6da2c1ab8ba8e33432d8ab0bdf14d136ea1aa1bc894e1c6f8b2fdae4
 ---
 
 Intents Kit向开发者提供真机测试能力，即开发者可连接设备进行调测。开发者完成代码开发之后，功能正式上架应用市场前，可以在HarmonyOS 5及以上的设备上面进行自验证，打磨体验。真机测试分为三个步骤：基础信息提供，环境准备，联调验证。
@@ -31,19 +31,19 @@ Intents Kit向开发者提供真机测试能力，即开发者可连接设备进
 1. 保持设备联网，并且设备时间和实际北京时间保持一致。
 2. 点击桌面的小艺建议卡片。此时卡片显示的是“欢迎使用小艺建议”，点击卡片打开小艺的隐私页面，并选择“同意”。如果此前已经同意过小艺的隐私协议，此步骤可以跳过。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/wfBCpF3tTeqcmJ89uOoF6g/zh-cn_image_0000002810365312.png?HW-CC-KV=V1&HW-CC-Date=20261218T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9ED679D0F030F9D8E38ED2600BA5D132961E60DFF6B2A46A9A21FD7790C85CA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/EZ1_MkzRTwygoiqHKrwtQQ/zh-cn_image_0000002840626313.png?HW-CC-KV=V1&HW-CC-Date=20261225T000049Z&HW-CC-Expire=31536000000&HW-CC-Sign=30A7BC655237EF73ACA499CF0B15BD6EBAC499FA46C586445540D30C373BC30A)
 3. 打开开发者调试模式：进入设置 > 机型 > 关于手机，连续点击软件版本7次，弹出“开启“开发者模式””，点击“确认开启”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/gt_qDXDEQEaqEK72dCccCw/zh-cn_image_0000002838525211.png?HW-CC-KV=V1&HW-CC-Date=20261218T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B83E51EE5B00F7E0CFD11AF8BE9C83712D0C2A7495AF9C74CA754F87D02818F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/QVEMIx8tS4-LkA_a7xM-HQ/zh-cn_image_0000002812586458.png?HW-CC-KV=V1&HW-CC-Date=20261225T000049Z&HW-CC-Expire=31536000000&HW-CC-Sign=E84FD64E859B8B95A482703B3089804FF450558543E389C072942DF4B74A4AD2)
 4. 长按电源键唤醒小艺，将半屏态小艺向上拉升至全屏态，点击左上角返回上层，返回后点击右上角的头像，进入“设置”，找到并进入应用网络设置，打开“WLAN下自动更新”开关。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/xzFFpmRDTNSCn-Ur0FiE_A/zh-cn_image_0000002810525308.png?HW-CC-KV=V1&HW-CC-Date=20261218T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE88648BE208B1ED17C3D3AB6D5FB3809F73BA0D70602505AE11E5DF4BB321AB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/kL8jE3YRRH2rCR_xyQSD9g/zh-cn_image_0000002812746464.png?HW-CC-KV=V1&HW-CC-Date=20261225T000049Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1B56088A9C59A0E11FDAC0150F6CDA7C892133511BDD688AD02CF22F633B7DF)
 5. 在上一步页面中下滑，点击“个性化推荐”，进入后打开“个性化推荐”的开关。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/hlXHr2zhQgCbhr1qQWTjvQ/zh-cn_image_0000002838485241.png?HW-CC-KV=V1&HW-CC-Date=20261218T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=A451DB36941527F0B7A198786771801D533F2BB51D3D23EDE43E328B69326F21)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/t8SCNWjQSr6wh4A45woDWw/zh-cn_image_0000002840746305.png?HW-CC-KV=V1&HW-CC-Date=20261225T000049Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE76DD1DD1E1541A7707A104CC0F068EDF11E97EF3234EDBCA3E055837F8F146)
 6. 进入设置 > 系统 > 开发者选项 > 意图框架调试，打开意图框架调试开关，如果下方显示已切换至真机模式并且测试应用包名在“本设备支持测试应用”下，则代表真机模式切换成功。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/sr1J9jGaTXioghP8tbKnGg/zh-cn_image_0000002810365314.png?HW-CC-KV=V1&HW-CC-Date=20261218T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=48B4E4EF98E760080B8F56431CC3B5936B46F60843073E6146E51AA4426D946D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/WhmgM037Rr237XcyATc6AQ/zh-cn_image_0000002840626315.png?HW-CC-KV=V1&HW-CC-Date=20261225T000049Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF4F5648579C7C2BB069EEE865A5DCFEC564FF4D3E57E756F5E960EE32EE9F60)
 
    【提示】如果出现意图框架调试打开后，设备长时间无法出现“已切换至真机模式”或者出现“已切换至真机模式”但没有包名的时候，可以尝试以下操作：
 

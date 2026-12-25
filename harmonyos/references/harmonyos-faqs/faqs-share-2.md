@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-share-2
 title: 分享图片到应用显示“您选择的文件不支持分享”
 breadcrumb: FAQ > 应用服务开发 > 内容分享服务（Share Kit） > 分享图片到应用显示“您选择的文件不支持分享”
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-08-12
+scraped_at: 2026-12-25T08:08:09+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:6f697bebcb5992f26b62892efd286566c1111cf124b647bf8f9cd7585bcc1000
 ---
 

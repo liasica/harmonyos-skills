@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-get
 title: getTarget接口：获取状态管理框架代理前的原始对象
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 辅助接口 > getTarget接口：获取状态管理框架代理前的原始对象
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:10+08:00
+scraped_at: 2026-12-25T07:59:18+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:916c32611aa6bf1a79aec939e86c5af95e44516e18b9926834b5b882c9547669
+content_hash: sha256:e65ce1a7a4476e0d0aca9e12bcbf2675ca44d7d168dfe00b86e59215a442520d
 ---
 
 为了获取状态管理框架代理前的原始对象，开发者可以使用[getTarget接口](../harmonyos-references/js-apis-statemanagement.md#gettarget)。
@@ -86,7 +86,7 @@ content_hash: sha256:916c32611aa6bf1a79aec939e86c5af95e44516e18b9926834b5b882c95
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/kZOBoU1lTFqW9Mx-LSGkIA/zh-cn_image_0000002838483155.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=83A30E675BBFBB95606D8C2C9B91902F9A445FB0FF8BAF5E3D9B994EFF27EBE2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/DsM2bllNS72HWRcu0H6szw/zh-cn_image_0000002840744223.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE6222E1EA2F37D17CAB8835AE3A9DA2A3A411119CAD0BF453F3D2D6DE260E7C)
 
 ## 使用场景
 
@@ -144,7 +144,7 @@ struct GetTargetNoChange {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/zEITNpQORTiu0TcRStG7og/zh-cn_image_0000002810363228.png?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=95CC720C5E5684EC1C406649679E9412009B60BC9592CBBF466348FBC4130B7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/HdLKZtdbQ9KSvt-MNv53tw/zh-cn_image_0000002840624229.png?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=A467DE57F694C810654570CAD6B65B2C4C545E634BF6FC072EC9BDA9DE422E57)
 
 使用UIUtils.getTarget接口可以获取代理前的原始对象。
 
@@ -205,7 +205,7 @@ struct GetTargetAgent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/qIXUn77xRGmZelYj1p6-oQ/zh-cn_image_0000002838523127.png?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C7DDB4127D686B919E50DCE48B41045B1ABE378D44E0AC68E30D7EB19C38495)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/SrGC1hMrRgugGFlHLlCmwA/zh-cn_image_0000002812584378.png?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AA667B737BC6A11767B950C5CF79905A166C7AF085A8C800D05C5B289778A0A)
 
 ### 获取状态管理V2代理前的原始对象
 
@@ -244,7 +244,7 @@ struct GetAgentObject {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/mvOOPODAT1-lwRBbT81uFg/zh-cn_image_0000002810523222.png?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE3BD6D089894431E8C85270B133833778685D10447DFE1EB7FF8DB74D3D1312)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/SaCIQSmuRWONzha0U3pnbQ/zh-cn_image_0000002812744380.png?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=D80D9646DC5AACADE7AF82D75A68A5F3E735AC24747FA0A986245949C793F610)
 
 使用UIUtils.getTarget接口可以获取代理前的原始对象。
 
@@ -296,7 +296,7 @@ struct GetBeforeAgent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/LduG1plSSEW5G6kJHVPbJQ/zh-cn_image_0000002838483157.png?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B5B63135E7FE88D4D9C0F1EE87F26A30F48A57206B00C481C3DC8C1A4CA1B57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/eFDUHdCCRimRPTe6YGbcCg/zh-cn_image_0000002840744225.png?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=9448786DA61CF23031E373EAE310826377319CBD3DC0614777EA3647D64A5518)
 
 状态管理V2装饰器会为装饰的变量生成getter和setter方法，同时为原有变量名添加"\_\_ob\_"的前缀。出于性能考虑，getTarget接口不会对V2装饰器生成的前缀进行处理，因此向getTarget接口传入@ObservedV2装饰的类对象实例时，返回的对象依旧为对象本身，且被@Trace装饰的属性名仍有"\_\_ob\_"前缀。
 

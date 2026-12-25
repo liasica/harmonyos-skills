@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-hardw
 title: 硬件架构抽象
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > 基本概念 > 编程模型 > 硬件架构抽象
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:57+08:00
+scraped_at: 2026-12-25T08:00:47+08:00
 doc_updated_at: 2026-05-18
-content_hash: sha256:037d8f1a8bc1f784289eda7d4049841ed5f6aa4b87fd18df1931da518301f85c
+content_hash: sha256:34268050fa79a4c68da6c0e71a49f65a8ba0dd63d2a342cd871881c5a1988677
 ---
 
 AscendC基于硬件抽象架构进行编程，屏蔽不同硬件之间的差异。
 
 **图1** 硬件架构抽象
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/F-g3BfC9QNu-DENmC9XzCw/zh-cn_image_0000002810365264.png?HW-CC-KV=V1&HW-CC-Date=20261218T232857Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF189A32768F10ABE85C4B235EBE98C3154BCFBAA253891CEFB4750D3754D9AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/9IQ67AImRoK8kqxBhl8rxw/zh-cn_image_0000002840626265.png?HW-CC-KV=V1&HW-CC-Date=20261225T000047Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFC4154133258245B1658063AC5EEB67630D20C40B6FB3B9B5FF6FC098AB126C)
 
 AI Core中包含**计算单元、存储单元、搬运单元**等核心组件。
 

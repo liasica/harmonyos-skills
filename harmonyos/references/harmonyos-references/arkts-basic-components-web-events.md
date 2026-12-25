@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-bas
 title: 事件
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS 组件 > Web > 事件
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:42+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:8480359de3a628d0ed214d4174278d8f38274415102afb1be13cd80346146b4b
+scraped_at: 2026-12-25T08:03:04+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:1b555779ddf8fa58b5c1348848eadf9a6be35f7e94dc1f6aaa47243a30f6b1ef
 ---
 
 Web组件事件模块是ArkWeb框架中Web组件的事件回调接口集合，为开发者提供监听和响应Web组件各类运行时事件的机制。这些事件覆盖了Web页面加载的完整生命周期（从加载开始到完成）、JavaScript对话框交互、资源请求拦截与错误处理、安全认证（HTTP Auth、SSL错误、客户端证书）、权限管理、渲染进程状态、UI交互（上下文菜单、滚动、缩放、全屏）、窗口管理、同层渲染、性能度量以及多媒体设备状态等场景。开发者通过注册对应的事件回调，可以在Web组件运行过程中获取关键信息、拦截或自定义处理逻辑，实现应用对Web内容的精细管控和用户体验优化。
@@ -892,7 +892,7 @@ onRenderExited(callback: Callback<OnRenderExitedEvent>)
 
 多个Web组件可能共享单个渲染进程，每个受影响的Web组件都会触发该回调。
 
-应用处理该回调时，可以调用绑定的webviewController相关接口来恢复页面。例如[refresh](arkts-apis-webview-webviewcontroller.md#refresh)、[loadUrl](arkts-apis-webview-webviewcontroller.md#loadurl)等。
+应用处理该回调时，可以调用绑定的WebviewController相关接口来恢复页面。例如[refresh](arkts-apis-webview-webviewcontroller.md#refresh)、[loadUrl](arkts-apis-webview-webviewcontroller.md#loadurl)等。
 
 组件生命周期回调详情可参考[Web组件的生命周期](../harmonyos-guides/web-event-sequence.md)。
 
@@ -5204,7 +5204,7 @@ onRenderExited(callback: (event?: { detail: object }) => boolean)
 
 多个Web组件可能共享单个渲染进程，每个受影响的Web组件都会触发该回调。
 
-应用处理该回调时，可以调用绑定的WebViewController接口来恢复页面。例如[refresh](arkts-apis-webview-webviewcontroller.md#refresh)、[loadUrl](arkts-apis-webview-webviewcontroller.md#loadurl)等。
+应用处理该回调时，可以调用绑定的WebviewController接口来恢复页面。例如[refresh](arkts-apis-webview-webviewcontroller.md#refresh)、[loadUrl](arkts-apis-webview-webviewcontroller.md#loadurl)等。
 
 详情可参考[Web组件的生命周期](../harmonyos-guides/web-event-sequence.md)。
 

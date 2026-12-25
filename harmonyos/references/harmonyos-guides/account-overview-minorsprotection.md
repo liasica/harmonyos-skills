@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-overv
 title: 概述
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 未成年人模式 > 概述
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:28+08:00
+scraped_at: 2026-12-25T08:00:22+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:8d7fdbc8b6483ec683c065ca102c266cb5a1023cce3b1032063942592ec435fb
+content_hash: sha256:9d0515150d2115336796bcc3558a30c192d536563996094159531fdcb24ccf63
 ---
 
 未成年人模式用于帮助应用与系统联动，提供未成年人网络保护。应用通过接入Account Kit提供的[未成年人模式能力](../harmonyos-references/account-api-minorsprotection.md)与系统联动，可快速实现自动切换未成年人模式状态，简化家长设置步骤，为未成年人提供安全、健康的网络环境。
@@ -123,6 +123,6 @@ content_hash: sha256:8d7fdbc8b6483ec683c065ca102c266cb5a1023cce3b1032063942592ec
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/RKlAcpZOTJqk__vjkNgr9g/zh-cn_image_0000002810364730.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEB3A65EDFD49853DA3AF1747099065B02608F923EA965FAC258521C9EAD3A7C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ZQgJEapkSRO1k7LeUeYs_Q/zh-cn_image_0000002840625731.png?HW-CC-KV=V1&HW-CC-Date=20261225T000022Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D565080AB57789DCF5C13BFD43F4D85286451BF798CB154EAD3AFADB7B2A975 "单击放大")
 
 当应用开启未成年人模式后，建议应用主页样式参考以上UX设计，保障用户体验的一致性。

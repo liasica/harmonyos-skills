@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-lazy-im
 title: 延迟加载 (lazy import)
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS运行时 > ArkTS模块化 > 延迟加载 (lazy import)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:07+08:00
+scraped_at: 2026-12-25T07:59:15+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:2f9f3b55c3dc7a06157694aa6a2648ae8e5bc4eefb47fac42cb2f765671ebc55
+content_hash: sha256:42e0e5764c467a15169c5898a1e441c32cb88a5b326dc11e75b700ecc8bc7921
 ---
 
 随着应用程序功能的扩展，冷启动时间显著增加，主要是因为启动初期加载了大量未实际执行的模块。这不仅延长了应用的初始化时间，还浪费了资源。需要精简加载流程，剔除非必需的文件执行，优化冷启动性能，确保用户体验流畅。
@@ -340,7 +340,7 @@ ReferenceError: module environment is undefined
 
 子线程文件名：data/app/el2/100/base/com.example.myapplication/files/com.example.myapplication\_18089\_redundant\_file.txt
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/gZa1-OzqQA-K9dFRxmuWgw/zh-cn_image_0000002838482957.png?HW-CC-KV=V1&HW-CC-Date=20261218T232706Z&HW-CC-Expire=31536000000&HW-CC-Sign=47861F1F33672603B789BB9F8CDBEEF8224D32510FE4A5B6A0AEA805A30DA843)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/2RRLdxjTQHymNqLtYuuYXQ/zh-cn_image_0000002840744023.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=A097B8BFA259DE69F983DF8226B5457BD37741363BFCE21F8AE4B21FD1B0699B)
 
 ### 检测原理
 
@@ -547,7 +547,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/HL_GGhoYQSuvNQX9U3OcGA/zh-cn_image_0000002810363030.png?HW-CC-KV=V1&HW-CC-Date=20261218T232706Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4176D7E30672EEDC54E0EB1CF17C0C77F0939521A5243444FEA1E25B2DCF4C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/69aOKcmjRF2SiUuJ6CodfA/zh-cn_image_0000002840624029.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F7A316AB95F9E69125484A13ACA06D7449FC8E93D9A905D5A7D00C2F6CD8CC6)
 
 通过抓取Trace图查看调用栈，可以发现应用在冷启动时加载了A文件。
 
@@ -566,7 +566,7 @@ struct Index {
    ```
 4. 对上述示例代码获取到的文件进行分析。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/IrLzZxmYRFWtBo-MWHXevw/zh-cn_image_0000002838522929.png?HW-CC-KV=V1&HW-CC-Date=20261218T232706Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EA1815FDB6C076C93A86C40BC51BDE12D6D5AF51497010A6935FA8C18337441)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/AK9hPDGUS1GOvgVKF5DaCA/zh-cn_image_0000002812584180.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADD34F95DE41A846EA72D4E7F2650572A617DEF025BFDF8CB2E028CBC6CBBBF0)
 
 **修改方式**
 
@@ -597,7 +597,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/TuE7iOyoR1qb0HL6edeTdQ/zh-cn_image_0000002810523024.png?HW-CC-KV=V1&HW-CC-Date=20261218T232706Z&HW-CC-Expire=31536000000&HW-CC-Sign=87F382AD413FA94951D7BCBAB379994CE32F7619D7F252DF19EB61AF61E0D195)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/7MYbvEH5S_u7y-fEafpFXA/zh-cn_image_0000002812744182.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA8BC4F6F737A631324DC80EF680BF90A990AE5B74187CD60D0C052466F19FEF)
 
 通过抓取Trace图查看调用栈可以发现，使用lazy-import标识后，应用在冷启动时不再加载A文件。
 

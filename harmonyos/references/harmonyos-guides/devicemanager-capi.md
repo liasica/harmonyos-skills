@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicemanager
 title: USB设备管理（C/C++）
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > USB服务 > 开发USB服务 > USB Host模式开发 > USB设备管理（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:53+08:00
+scraped_at: 2026-12-25T07:59:54+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:d06597cc80d2387b9970eeaebba9e470bc43a46bfbc8b65899551207462574a4
+content_hash: sha256:fdfdfefa43a223f10cc0ba262c2683fc00a23d28c81d6061d5a3cda6bd98a50c
 ---
 
 ## 概述
@@ -51,7 +51,7 @@ USB服务系统包含USB API、USB Service、USB HAL三层架构。
 
 **图1** USB服务运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/j8bSrfykRf-mVPX1X8azmg/zh-cn_image_0000002810364322.png?HW-CC-KV=V1&HW-CC-Date=20261218T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFC1CDB494E7451230C78BD078D984738D8A85ED7DDFFE0A07AB360BD754C4B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/_TGFOhEvQ_u_HF_HmYqMsg/zh-cn_image_0000002840625321.png?HW-CC-KV=V1&HW-CC-Date=20261224T235953Z&HW-CC-Expire=31536000000&HW-CC-Sign=1633475058F08D90BE1A8DF8CBA241002C6EDEF275FFCA79290328004806758F)
 
 * **USB API层**：提供USB基础API，包含查询USB设备列表、权限控制、设备连接等接口。OH\_UsbManager C接口属于该层，通过libohusb\_manager.so动态链接库提供。
 * **USB Service层**：实现HAL层数据的接收、解析、分发以及对设备的管理。

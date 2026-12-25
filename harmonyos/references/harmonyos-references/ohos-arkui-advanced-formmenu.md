@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: FormMenu
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > FormMenu
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:03+08:00
+scraped_at: 2026-12-25T08:02:31+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:cbf8b12204f05d574503999c4ad521ffcbf72fc8a357bad573ddba923b9ea4ab
+content_hash: sha256:85cf0e12c6c00ed4e7052b4c87efb29c38216eda32eebeab65c8dd94f248b5bc
 ---
 
 本组件封装了一个“添加至桌面”菜单，用于实现应用内长按组件生成“添加至桌面”菜单，点击该菜单，触发卡片添加至桌面操作。通过桌面访问该应用快捷卡片，可以直接访问该组件功能。在应用使用过程中，该组件作为留存和复访入口，可吸引用户将功能快捷添加到桌面。
@@ -220,10 +220,10 @@ struct WidgetCard {
 
 **高级自定义控件界面**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/TqDAeAEeTn6D3y-ElmlGoQ/zh-cn_image_0000002810526244.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T233102Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C32F51FD98D6B5DB9583C2C2623F380D94FEA6C02D1DF290F9A281E679D9227)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/7Y6leVnFTae_5HB9iS1D_A/zh-cn_image_0000002812747412.jpeg?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B5A15C061CEDE3ACAC15810A6C70D36653995B109412C47EDF1AA74A68A34EB)
 
 **调用高级自定义控件桌面加桌结果**
 
 左侧是formBindingData为空加桌结果，右侧是formBindingData为{ data: 'share' }的加桌结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/CXnK1aGyT2qgijMBE-qrDg/zh-cn_image_0000002838486177.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T233102Z&HW-CC-Expire=31536000000&HW-CC-Sign=88C34A69257E9391D10DDE9DBC5A8CCC2117E1E7E3001E34C9B9A368FD991511)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/NtxwUS13Twqpo9C7-Y3NbQ/zh-cn_image_0000002840747255.jpeg?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0C2AD6BD7CAFB80D32FC4613FB675AA6BEB6E2425918B2E44AAADE1AC475093)

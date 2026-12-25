@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-pdf-1
 title: HarmonyOS应用内使用PdfView或Web组件预览PDF文件失败的排查方案
 breadcrumb: FAQ > 应用服务开发 > PDF文档解析服务（PDF Kit） > HarmonyOS应用内使用PdfView或Web组件预览PDF文件失败的排查方案
 category: harmonyos-faqs
-scraped_at: 2026-09-02T15:04:24+08:00
-doc_updated_at: 2026-08-26
+scraped_at: 2026-12-25T08:08:05+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:023656be3d56ed36df68896a21fa36a0abc0ce64f24e3e8590c53b1531b9b4de
 ---
 

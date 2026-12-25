@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 悬浮事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 交互响应事件 > 悬浮事件
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:35+08:00
+scraped_at: 2026-12-25T08:02:09+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:48594afa6ad14a7491715bb8ae06da79854bfb211dcc9cf084bde43b30976894
+content_hash: sha256:0617ea2690c7cc9a2684a34529838786172ce5bd87ef0c2630f0c9e70e930eb8
 ---
 
 光标滑动或手写笔在屏幕上悬浮移动扫过组件时触发，用于监听鼠标或手写笔进入、退出组件以及在组件上方悬浮移动等交互状态，适用于根据悬浮状态更新组件样式、展示位置信息等交互反馈场景。
@@ -125,11 +125,11 @@ struct HoverEventExample {
 
 未悬浮时的文本内容与背景颜色：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/I9au9hJ6TTuj87bA6s46Bg/zh-cn_image_0000002838525441.png?HW-CC-KV=V1&HW-CC-Date=20261218T233035Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB11A372CCB104FAF0487152C7E04EC4895766433C7FA69A3968EFD58898772D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/d2HK8BrYTw2bcBhiK9lBCA/zh-cn_image_0000002812586690.png?HW-CC-KV=V1&HW-CC-Date=20261225T000208Z&HW-CC-Expire=31536000000&HW-CC-Sign=3396F6FD9C73F0FBF866B74048DF6D5B655A71240A610F465E4CC29C0698A13F)
 
 手写笔悬浮时改变文本内容与背景颜色：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/zhWj1pOjRHCJl2E5sS76jg/zh-cn_image_0000002810525538.png?HW-CC-KV=V1&HW-CC-Date=20261218T233035Z&HW-CC-Expire=31536000000&HW-CC-Sign=28D03EC1980890C342B89C1B6B7D92C45FDC419657734F69C2DBB9546434B9BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/P2W_PFupQX2tNU8r7jSY9w/zh-cn_image_0000002812746696.png?HW-CC-KV=V1&HW-CC-Date=20261225T000208Z&HW-CC-Expire=31536000000&HW-CC-Sign=73A3801052096FB9FFDC8CE57337D2B583F37E477635E4EAAE8E5DDBA90D1DEE)
 
 ### 示例2（使用onHoverMove）
 
@@ -162,4 +162,4 @@ struct OnHoverMoveEventExample {
 
 手写笔悬浮在Button组件上时，UI不断刷新笔尖的位置信息：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/AaUvQeGaQvyNZxMaJc_ngQ/zh-cn_image_0000002838485471.png?HW-CC-KV=V1&HW-CC-Date=20261218T233035Z&HW-CC-Expire=31536000000&HW-CC-Sign=92B204CE028263E7637E787E1F92C6B9321215BC42CBB90471AD71544086E708)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/jBVxDeZNSSGc2dZLLwqKYA/zh-cn_image_0000002840746537.png?HW-CC-KV=V1&HW-CC-Date=20261225T000208Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F45C679A962509F56044E10495DE1A5CEF83D53366B082670DC76D156A36EE5)

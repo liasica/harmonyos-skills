@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-builder
 title: "@BuilderParam装饰器：引用@Builder函数"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 组件扩展 > @BuilderParam装饰器：引用@Builder函数
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:08+08:00
+scraped_at: 2026-12-25T07:59:17+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:46b1d31de1c54685d04b2dd36ad00999743333991de3f42c5976cff5ec6e6360
+content_hash: sha256:aae08e1df54350b0b1cb4f11ab53ab47a9376591de43f63b513c4675c499842e
 ---
 
 当开发者创建[自定义组件](arkts-create-custom-components.md)并需要为其添加特定功能（例如[Navigation](../harmonyos-references/ts-basic-components-navigation.md)功能）时，如果直接在组件内嵌入事件方法，会导致所有该自定义组件的实例都增加此功能。为了解决此问题，ArkUI引入了[@BuilderParam](../harmonyos-references/ts-universal-builderparam-dynamic.md#builderparam)装饰器。@BuilderParam用于装饰指向@Builder方法的变量，开发者可以在初始化自定义组件时，使用不同的方式（如参数修改、尾随闭包、借用箭头函数等）对@BuilderParam装饰的自定义构建函数进行传参赋值。在自定义组件内部，通过调用@BuilderParam为组件增加特定功能。
@@ -85,7 +85,7 @@ content_hash: sha256:46b1d31de1c54685d04b2dd36ad00999743333991de3f42c5976cff5ec6
 
 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/lrgc71mOTjqO-u6UwJV3nQ/zh-cn_image_0000002838523003.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8D3FBEA5D11010D42EF2CB5AE7C4EAB77CDDBC8F1F07C91B60BF87627018974)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/nFQuatPuQmiWw_RshNGmLw/zh-cn_image_0000002812584254.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ADCABBB3A91A5D335D28ED1A79411CA7A87679B40D3699FE9C9F7A812A70D8E)
 
 * 需要注意this的指向。
 
@@ -145,7 +145,7 @@ content_hash: sha256:46b1d31de1c54685d04b2dd36ad00999743333991de3f42c5976cff5ec6
 
 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/bWjzj6F8S8-IZYxzCaMBbg/zh-cn_image_0000002810523098.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=48AAA218FC9D605D51D61FCDFEDCC079D9D770632FE7B6EE318B0552E379FB9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/M8_QXt5SRpCVLNLqhcCs8w/zh-cn_image_0000002812744256.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F1543FD378BE7152FFB770F44FE27B39347FAB39F1900CFE5CAF90AD38076F2)
 
 ## 限制条件
 
@@ -214,7 +214,7 @@ struct Parent {
 
 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Z5iyzVzfS7yjshpO6X23Qw/zh-cn_image_0000002838483033.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C810D8183B7301434801B77AE128486D049716E29FC9DE40FBB724FD6E813ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/eUjkJIdTRruOFUGC37Pgmg/zh-cn_image_0000002840744099.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9F22234FE1EAE57632F3C078A88CFB2EA6766FF58858F4390FA2201163BF7CC)
 
 ### 尾随闭包初始化组件
 
@@ -284,7 +284,7 @@ struct CustomContainerUser {
 
 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Lpgc8BU_R_qH6ECyUQAjwA/zh-cn_image_0000002810363106.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=20FEC84CF5E46A457BD09F0576DF6A6B7C757CAB617138E2FBF15F8B1074094E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/H-1lEZLCQpmsH6aZJ-jUkw/zh-cn_image_0000002840624107.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=C049430230F0267A7EB436C4989408E2B11CB7968E24AEFCB39D3AB9EE580561)
 
 可以使用全局或局部@Builder通过尾随闭包的形式对[@ComponentV2](arkts-create-custom-components.md#componentv2)装饰的自定义组件中的@BuilderParam装饰的方法进行初始化。
 
@@ -360,7 +360,7 @@ struct ParentPage {
 
 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ba5Sg3tNTOegDwVtmZ8QyQ/zh-cn_image_0000002838523005.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=33835C6C4C66D3DD2999687E3B465AA94EE6CD603C6BCD97A8D48DC884A4566D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/PNrg8bFIT1qeDuSNu7UmxQ/zh-cn_image_0000002812584256.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=105375300F0B1FB73F32BCDA6186F8FB4AE76B8FDFAC62E1748EF6D57B4D71DC)
 
 ### 使用@BuilderParam隔离多组件对@Builder跳转逻辑的调用
 
@@ -479,7 +479,7 @@ struct HelloWorldPage {
 
 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/v-t32xPxRfO8bLelQNsHiA/zh-cn_image_0000002810523100.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF55DC3206E3FDF6237855CA07A9AC6751C76E7450EC305A1BA4A3DF277DB2FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/3ERX6qXQShS1M8ykn_t55Q/zh-cn_image_0000002812744258.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=6384B45BBA116C414396713F5D4408291A26147C7B151394A590FFEB854A5896)
 
 ### 使用全局和局部@Builder初始化@BuilderParam
 
@@ -565,7 +565,7 @@ struct ParentPage {
 
 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/BkGQjzdpRUCjJNHJhAgZ1Q/zh-cn_image_0000002838483035.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=401A0CBCD7875135F6E0B23167ED1672F081AC327F8B981094BB75A3C1C5DFEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ZMvEzHCUSPWW5B4vDhw9vQ/zh-cn_image_0000002840744101.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2F679EE639588935CE3D52DDE083001B4D6AFAF1E16A174770409E2FAF5CD51)
 
 ### 在@ComponentV2装饰的自定义组件中使用@BuilderParam
 
@@ -651,7 +651,7 @@ struct ParentPage {
 
 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Y9u9LVOqTXOe4l-u14pccw/zh-cn_image_0000002810363108.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=B40F2F99FF7BE6177A0762C67CB9D235303B9493409CF7E9A829DB5D4FB20EDC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/QEd9N6b8QlS43uHvFocAMw/zh-cn_image_0000002840624109.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=22ED461D019ED9A3839B76079212AEDAC7B952D41AA50F61192F30D3AE4E1F1A)
 
 ## 常见问题
 

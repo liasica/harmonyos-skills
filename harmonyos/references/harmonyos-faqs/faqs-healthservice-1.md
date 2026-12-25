@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-healthserv
 title: 无法连接穿戴类设备
 breadcrumb: FAQ > 应用服务开发 > 运动健康数据服务（Health Service Kit） > 无法连接穿戴类设备
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:52+08:00
-doc_updated_at: 2026-07-02
+scraped_at: 2026-12-25T08:08:18+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:694332733b6382d3fbcb872a71b0cd8451d7782ce80dad2ea015be0940d060de
 ---
 

@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/signature-servi
 title: 应用签名失败与证书过期问题排查
 breadcrumb: FAQ > DevEco Studio > 签名服务 > 常见问题 > 应用签名失败与证书过期问题排查
 category: harmonyos-faqs
-scraped_at: 2026-11-13T09:06:49+08:00
-doc_updated_at: 2026-11-12
-content_hash: sha256:99218bfee11b18c8b891a6246a84c2726073910188bd7108cd5f424c96e71119
+scraped_at: 2026-12-25T08:08:25+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:f949069fbe3a498e56a4a018f118b9809ee8e04d9c15d6e341aa7f9b51b31c03
 ---
 
 **Q：应用在进行自动签名时，签名失败，提示“The signature does not take effect or has expired. The current system time may be inaccurate. Please calibrate the system time and sign again.”。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/rr6IXVGXQ1-IZCr3KHylWQ/zh-cn_image_0000002772993956.png?HW-CC-KV=V1&HW-CC-Date=20261112T233220Z&HW-CC-Expire=31536000000&HW-CC-Sign=0397C78AEB0B946CBED33A3FE2501535E36C728DE5C1676B1956B2966B6EC83A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/8bPN-Gh5T6uYRO_Ve8epRg/zh-cn_image_0000002772993956.png?HW-CC-KV=V1&HW-CC-Date=20261225T000825Z&HW-CC-Expire=31536000000&HW-CC-Sign=69F8A8DBE24F7D0BD9EC2218137961AAB4AF558DE802468F4F9E02076E1BC29B "单击放大")
 
 **A**：出现报错是因为电脑的系统时间与北京时间不一致。请在系统设置中将时间设置为北京时间。
 
@@ -54,5 +54,4 @@ Detail: Please check the message from tools.hvigor ERROR: BUILD FAILED in 4 s 59
 A：出现该问题的原因一般是签名过程中，DevEco Studio与查询协议链接通道异常导致。请尝试通过如下两种方式解决。
 
 * 方式一：该问题可能是由于DevEco Studio的HTTP代理问题引起的，请参考[配置代理](../harmonyos-guides/ide-environment-config.md)。
-* 方式二：进行开发者实名认证，具体指导可以参考[实名认证指导](../app/hdc-verification-introduction-0000002752607793.md)。
 * 方式二：进行开发者实名认证，具体指导可以参考[实名认证指导](../app/hdc-verification-introduction-0000002752607793.md)。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pen-point-pre
 title: 接入报点预测
 breadcrumb: 指南 > 系统 > 硬件 > Pen Kit（手写笔服务） > 手写功能开发 > 接入报点预测
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:57+08:00
+scraped_at: 2026-12-25T07:59:57+08:00
 doc_updated_at: 2026-09-17
-content_hash: sha256:8683c89c7a6b4c5faa709222be82ebe80047c65579690041b63df737a8fcf691
+content_hash: sha256:30554522785d15aec142e55ae040aa3c170b380a53e6b4314392e7928d1e15e8
 ---
 
 接入报点预测功能，可以优化应用中手写效果的绘制跟手性，提升应用中手写笔书写场景的跟手体验。
@@ -14,7 +14,7 @@ content_hash: sha256:8683c89c7a6b4c5faa709222be82ebe80047c65579690041b63df737a8f
 
 在应用的自定义界面中，获取到界面的触摸事件，通过调用报点预测的接口，可以得到预测的下一个报点的位置信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/dg6DpoxMQIG6PmTUjeK7Mw/zh-cn_image_0000002810364362.png?HW-CC-KV=V1&HW-CC-Date=20261218T232757Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6DB4EB0941DA9CEEA1FA60CEE6B40F597446459492A0B6F712A0ECECEF47DD5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/FPZPjxDcSBi91tE-ZTPjmw/zh-cn_image_0000002840625363.png?HW-CC-KV=V1&HW-CC-Date=20261224T235957Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B8A694B9CC662EEDA6EC56ED2BA7E0E97B167F9CBC5C7FBF3178F3F43D78482)
 
 ## 接口说明
 

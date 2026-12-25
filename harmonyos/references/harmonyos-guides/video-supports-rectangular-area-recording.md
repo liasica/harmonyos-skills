@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-support
 title: 屏幕录制支持矩形区域录制
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(C/C++) > 录制 > 屏幕录制支持矩形区域录制
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:48:41+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:d2e0d6838bcc1fee5e5be8ce715e0c4ef5004b756244e8953dda9c8812a3cd36
+scraped_at: 2026-12-25T08:00:14+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:3661b296a6052baebafcaf66ca010192d5065ac65c36aa8920cad3ae7f3e4149
 ---
 
 ## 基础概念
@@ -60,8 +60,7 @@ target_link_libraries(sample PUBLIC libnative_avscreen_capture.so libnative_disp
 * regionDisplayId：需要捕获区域所在的屏幕ID。
 * region：需要捕获区域的坐标和宽高。类型为OH\_Rect，包括成员变量x、y、width、height。
   + x、y分别为矩形区域起点的横坐标、纵坐标位置。
-  + width、height分别为矩形区域的宽度和高度。
-  + 多个参数之间通过";"连接，所有参数均为非负整数。
+  + width、height分别为矩形区域的宽度和高度，所有参数均为非负整数。
   + 使用前请确保传入参数有效，避免坐标和宽高为负数。
 
 **注意** 

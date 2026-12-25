@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiretrieval-i
 title: 应用灰度采集介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 应用灰度采集 > 应用灰度采集介绍
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:03+08:00
+scraped_at: 2026-12-25T08:00:02+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:6cde547b27e2549f1dda077b8fa38bebd59da24731667cccaa11ccab93679d08
+content_hash: sha256:17a895a7ce605f0109e82e4ce1b720f961b86e858020feb72466631d7aeeb6a4
 ---
 
 ## 简介
@@ -32,7 +32,7 @@ content_hash: sha256:6cde547b27e2549f1dda077b8fa38bebd59da24731667cccaa11ccab936
 
 ### 整体架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/IxyrNmOgR5qZ3U6P7nPJRw/zh-cn_image_0000002810364396.png?HW-CC-KV=V1&HW-CC-Date=20261218T232803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4C44A315441DB55446BD86BA190631A58D7708BFC0D9DDC60147D5411E95BAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/-oWi1P6nT0W0OsuVo14bww/zh-cn_image_0000002840625397.png?HW-CC-KV=V1&HW-CC-Date=20261225T000002Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF0B08835A238694B43B7343C57AC5F6A2510AAB4B2D3A6D32CA41AA7404C853)
 
 ### 集成步骤
 

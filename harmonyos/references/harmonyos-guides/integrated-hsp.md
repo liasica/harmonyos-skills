@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/integrated-hs
 title: 集成态HSP
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 典型场景的开发指导 > 集成态HSP
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:26:55+08:00
+scraped_at: 2026-12-25T07:59:06+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:fbf44acd5d44852d12ca913e6ffa0effb3044fd0d8cdcd7854bfe70bcef6dfdb
+content_hash: sha256:4e484ff06cf759f956ce49a02ff4c4916e40932501c8dfad6335119c7c71eb50
 ---
 
 集成态HSP是应用内HSP的中间编译产物，用于解决使用方的bundleName和签名之间的强耦合问题。
@@ -83,7 +83,7 @@ HSP只能给bundleName一样的工程使用，集成态HSP可以给不同的bund
 
    (2) 配置release模式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/p6Tiq-NTQkCm7cTVi-Eg4g/zh-cn_image_0000002810362936.png?HW-CC-KV=V1&HW-CC-Date=20261218T232655Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC40D3C81FF24782CEA4D8B0F664D13B1FCE32E3E0719E4F71686C4E0204AF3B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Io0HDiumSDiPJDYlj1m4zQ/zh-cn_image_0000002840623935.png?HW-CC-KV=V1&HW-CC-Date=20261224T235905Z&HW-CC-Expire=31536000000&HW-CC-Sign=C62C8AD4D8DEE9296191301A9A6FD6B49E64BF1921EABBD41EB61E3C679EEA6D)
 
    (3) 选择library目录，执行Build -> Make Module 'library'。
 

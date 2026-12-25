@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-router-fl
 title: 优化跳转至新Web组件过程中的页面闪烁现象
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > Web渲染和布局 > 优化跳转至新Web组件过程中的页面闪烁现象
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:25+08:00
+scraped_at: 2026-12-25T07:59:31+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:e3778023f95d167fd5376b57fe528299214319691b373da9e5ef6132a1edc9e1
+content_hash: sha256:b4c8e515639a4a113dde627e42eb1ea41284b112290522b767cd5b824013f922
 ---
 
 应用使用[Navigation](../harmonyos-references/ts-basic-components-navigation.md)等路由策略导航至Web组件页面时，在网页加载过程中，页面底部可能出现闪烁现象，这会影响用户体验。
@@ -14,7 +14,7 @@ content_hash: sha256:e3778023f95d167fd5376b57fe528299214319691b373da9e5ef6132a1e
 
 使用Navigation等路由策略导航至Web组件页面时，通常根据网页的回调通知判断是否隐藏系统导航栏。若决定隐藏，Web组件布局会进行调整。这一布局调整过程可简化为如下四个阶段：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/uCzujYvPT8CmAvJOoOZKjQ/zh-cn_image_0000002810523992.png?HW-CC-KV=V1&HW-CC-Date=20261218T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=5716C91CBE65C62D1C636FB8BBD883DC5670E1A5D6D48BA8B1BBDC08D52DE740)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/UlmBp72rRiyi8o9hAiaHJw/zh-cn_image_0000002812745142.png?HW-CC-KV=V1&HW-CC-Date=20261224T235931Z&HW-CC-Expire=31536000000&HW-CC-Sign=B092243309DBEB1C3939B3942C3CDCC55EBD15D67A0F0608BDA21DED6BD1AA16)
 
 图中四个状态的说明（从左至右）：
 

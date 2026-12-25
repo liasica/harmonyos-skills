@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/nonlinear-con
 title: 非线性容器
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS基础类库 > ArkTS容器类库 > 非线性容器
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:02+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:6c552bd941d6bd5f28f8ef9dc22902b8cf66090325cbce02cba003bdb254f585
+scraped_at: 2026-12-25T07:59:13+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:98a07d27ad7d590a305f2a708d4e774353183b2b01612092bd18e28878b01a5e
 ---
 
 非线性容器实现能快速查找的数据结构，其底层通过hash或者红黑树实现，包括HashMap、HashSet、TreeMap、TreeSet、LightWeightMap、LightWeightSet、PlainArray七种。非线性容器中的key及value的类型均满足ECMA标准。
@@ -141,7 +141,7 @@ LightWeightMap支持增、删、改、查操作，常用API如下：
 | 增加元素 | set(key: K, value: V) | 增加一个键值对。 |
 | 访问元素 | get(key: K) | 获取key对应的value值。 |
 | 访问元素 | getIndexOfKey(key: K) | 获取map中指定key的index。 |
-| 访问元素 | getIndexOfValue(value: V) | 获取map中指定value出现的第一个的index。 |
+| 访问元素 | getIndexOfValue(value: V) | 获取map中指定value元素第一次出现的index。 |
 | 访问元素 | keys() | 返回一个迭代器对象，包含map中的所有key值。 |
 | 访问元素 | values() | 返回一个迭代器对象，包含map中的所有value值。 |
 | 访问元素 | entries() | 返回一个迭代器对象，包含map中的所有键值对。 |
@@ -198,7 +198,7 @@ PlainArray支持增、删、改、查操作。常用API如下：
 | 增加元素 | add(key: number,value: T) | 增加一个键值对。 |
 | 访问元素 | get(key: number) | 获取key对应的value值。 |
 | 访问元素 | getIndexOfKey(key: number) | 获取PlainArray中指定key的index。 |
-| 访问元素 | getIndexOfValue(value: T) | 获取PlainArray中指定value出现的第一个的index。 |
+| 访问元素 | getIndexOfValue(value: T) | 获取PlainArray中指定value元素第一次出现的index。 |
 | 访问元素 | getKeyAt(index: number) | 获取指定index对应的key值。 |
 | 访问元素 | getValueAt(index: number) | 获取指定index对应的value值。 |
 | 访问元素 | forEach(callbackFn: (value: T, index?: number, PlainArray?: PlainArray<T>) => void, thisArg?: Object) | 遍历访问整个PlainArray的元素。 |

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-takeovers
 title: 托管网页中的媒体播放
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 使用网页多媒体 > 托管网页中的媒体播放
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:27+08:00
+scraped_at: 2026-12-25T07:59:32+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:cb32e0d1aee84cee01c4fd4663450aae3007df4c0254d52ded9050e3f82d7d77
+content_hash: sha256:0ac6c93207b280a34519c9ac2a9b7cf873d717bb49b18364a47ea50624edc6be
 ---
 
 Web组件提供了应用接管网页中媒体播放的能力，用来支持应用增强网页的媒体播放，如画质增强等。
@@ -26,7 +26,7 @@ Web组件提供了应用接管网页中媒体播放的能力，用来支持应�
 
 不开启该功能时，ArkWeb内核的播放架构如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/EeqKTcT8Rg-UY0fFabJmpg/zh-cn_image_0000002810364020.png?HW-CC-KV=V1&HW-CC-Date=20261218T232726Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7E842294804B1E0963AAAE9D9E0F153B9AEB5EC0EC5A1C671A44EBAEC631956)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/0nFPhzdISZ-SDDJ9mS2t2w/zh-cn_image_0000002840625017.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=6430AA35CB4499FC7C1FBE33442622AD27ACC088C5088B2E3A0F65D46B487FF9)
 
 **说明** 
 
@@ -35,7 +35,7 @@ Web组件提供了应用接管网页中媒体播放的能力，用来支持应�
 
 开启该功能后，ArkWeb内核的播放架构如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/3zKxWdqWQuePmay9IRk50A/zh-cn_image_0000002838523917.png?HW-CC-KV=V1&HW-CC-Date=20261218T232726Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B5365BB504525B9E51B9FD97E01901E91EC666D98E0EAC745491E542760BA13)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/bmjznIAYQIW1vRNK0gk_wA/zh-cn_image_0000002812585164.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=112C8FDFCCE8930A1FCDE204700B5C1844A855F8C8BB614F6454E1EE2D810C55)
 
 **说明** 
 
@@ -44,7 +44,7 @@ Web组件提供了应用接管网页中媒体播放的能力，用来支持应�
 
 ### ArkWeb内核与应用的交互
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/jUki1FSQRwq9QyDI9WdlGw/zh-cn_image_0000002810524016.png?HW-CC-KV=V1&HW-CC-Date=20261218T232726Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4D08627C6A2B1EE46B1E6555E9EB58EE1B2B5763121B1CF57BAD5545FADBD31)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/VRTM2HHoR6WkyCm1IC8azw/zh-cn_image_0000002812745166.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A6E3E9D2E1DD1FC2F8739D0088879D7BA4E1DD036582C4515808D10AF6D832E)
 
 **说明** 
 

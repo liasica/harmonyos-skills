@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/drm-overview
 title: DRM Kit 简介
 breadcrumb: 指南 > 媒体 > DRM Kit（数字版权保护服务） > DRM Kit 简介
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:14+08:00
+scraped_at: 2026-12-25T08:00:12+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:6ad7674a75db3774415a26c3275ddc2b1342c138728474aa28dbc5222beb2882
+content_hash: sha256:7cf6dd3fcfa020e694fa93de55302c3ca2425d9b2fb3e58d459d638dd4cd88e4
 ---
 
 DRM Kit（Digital Rights Management Kit，数字版权保护服务）提供了DRM加密节目授权解密的功能，包括DRM插件管理、DRM证书管理、DRM许可证管理、DRM节目授权、DRM节目解密等功能，可实现DRM解决方案的集成、DRM解决方案的证书下载、节目的授权及解密。
@@ -74,7 +74,7 @@ DRM插件管理功能一般由DRM解决方案集成方实现。
 
 应用集成DRM Kit工作流程如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/14KlWayrQ4-b45dmNI-Y3Q/zh-cn_image_0000002838524409.png?HW-CC-KV=V1&HW-CC-Date=20261218T232814Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5F09F80B92E09EBEB4E8B08EA835733C9F08572B38F3F62929B72A44CA0E2A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/rFV-d4qHTvKo6pcROPkA8w/zh-cn_image_0000002812585656.png?HW-CC-KV=V1&HW-CC-Date=20261225T000012Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5A38214C394C98FDCF386D4F92F5DB07505E7A1EB6361DEC1168E7CE1DBA03C)
 
 工作流程主要包括：
 

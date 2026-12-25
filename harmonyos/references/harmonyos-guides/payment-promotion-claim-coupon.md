@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-promo
 title: 领券场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 运营工具 > 平台券 > 领券场景
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:46+08:00
+scraped_at: 2026-12-25T08:00:38+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:38e36c726524e844a337933f2542f97541217ab01e000aa7f91ab2ecc9448b01
+content_hash: sha256:93156e850f539245896f74b41cdf38d79e9fa35ee0097f21942e15071fd3df04
 ---
 
 ## 场景介绍
@@ -22,7 +22,7 @@ content_hash: sha256:38e36c726524e844a337933f2542f97541217ab01e000aa7f91ab2ecc94
 
 领券场景展示效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/FGrelYK1QZC5cISoNOkHmg/zh-cn_image_0000002810365090.png?HW-CC-KV=V1&HW-CC-Date=20261218T232846Z&HW-CC-Expire=31536000000&HW-CC-Sign=77FB090D4569E6AC7F84B5E39698E3914E12F5898E70287A00ED301E72D7066A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/1VFOIEj-SFi_JWQ1sNW6nA/zh-cn_image_0000002840626091.png?HW-CC-KV=V1&HW-CC-Date=20261225T000038Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D8A641A76F6FE66F546161508F40299A2B9A14A7D8D12F75529D0619D433F50)
 
 ## 接入流程
 
@@ -35,7 +35,7 @@ content_hash: sha256:38e36c726524e844a337933f2542f97541217ab01e000aa7f91ab2ecc94
 
 关于领券场景的业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/EvgwXu63Ra2D7C70eDWCGQ/zh-cn_image_0000002838524989.png?HW-CC-KV=V1&HW-CC-Date=20261218T232846Z&HW-CC-Expire=31536000000&HW-CC-Sign=63C8D5F95069B4ACE153C5468C6408171B4B4242559D0D1B77479BE52D1BCCAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/5OnjMDMoTKyEtXTjb3yjqQ/zh-cn_image_0000002812586236.png?HW-CC-KV=V1&HW-CC-Date=20261225T000038Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E1676A41E67D8D91C75E465C529205C8A5D83FE4CFB311153A3DB0AD5BAABB7)
 
 1. 用户进入商户服务。
 2. 商户客户端调用Payment Kit客户端的[startPromotionEntryDialog](../harmonyos-references/payment-promotionservice.md#startpromotionentrydialog)拉起活动入口组件。

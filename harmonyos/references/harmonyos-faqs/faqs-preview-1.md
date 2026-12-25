@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-preview-1
 title: Preview Kit预览文件失败
 breadcrumb: FAQ > 应用服务开发 > 通用文件预览服务（Preview Kit） > Preview Kit预览文件失败
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:49+08:00
-doc_updated_at: 2026-08-12
+scraped_at: 2026-12-25T08:08:10+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:b1e3803b05fafd7be8af9c9e937a0c34b1f70b9c9d0144163cc0764bb796e5a2
 ---
 

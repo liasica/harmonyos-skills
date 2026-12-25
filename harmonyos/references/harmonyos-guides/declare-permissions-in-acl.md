@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permi
 title: 申请受限权限
 breadcrumb: 指南 > 系统 > 安全 > 程序访问控制 > 应用权限管控 > 申请应用权限 > 申请受限权限
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:34+08:00
+scraped_at: 2026-12-25T07:59:38+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:19c0a8b4a91573b0eec911ed397c9e0cabcb0aeec1f405a7c82409109ce21ec9
+content_hash: sha256:38d22d30bfa985c50fa26dd098a4ce48a16ea7bcfd9e52c1ba7ea1c3d83633a0
 ---
 
 受限开放的权限通常是不允许三方应用申请的。如果有特殊场景需要使用，请提供相关申请材料到[HarmonyOS开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)申请相应权限证书。
@@ -20,7 +20,7 @@ content_hash: sha256:19c0a8b4a91573b0eec911ed397c9e0cabcb0aeec1f405a7c82409109ce
 
 ## 申请步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/bx3rW9iASV2ztnQCd3H5Ww/zh-cn_image_0000002838524095.png?HW-CC-KV=V1&HW-CC-Date=20261218T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=08E22ECFB0541EC835522D06E92BCC0E0A2D3A3E30D85D036E17428101BC502B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/ItiwXxE6S2y3m4U9XMK4uQ/zh-cn_image_0000002812585342.png?HW-CC-KV=V1&HW-CC-Date=20261224T235938Z&HW-CC-Expire=31536000000&HW-CC-Sign=94C99609A13E168B6342C1577D04EFECB47F7F1C989453D447CB5C8E208F02A4)
 
 针对上图中的数字标注，补充说明如下：
 

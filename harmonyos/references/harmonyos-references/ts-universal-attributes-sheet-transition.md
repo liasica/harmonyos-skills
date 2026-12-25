@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 半模态转场
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 模态转场设置 > 半模态转场
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:41+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:853f0e82a6bc20833c8584ac25e3518dd9bbdca53e20280c0fd19e537fbb6961
+scraped_at: 2026-12-25T08:02:13+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:4cb2f46a8bfa6a4ba0bed64e7a2be18ed6c4f99134f086d965cc33cf0a50ce1f
 ---
 
 通过bindSheet属性为组件绑定半模态页面，支持底部、居中、跟手、侧边、全屏等多种弹窗样式，在组件插入时可通过设置自定义或默认的内置高度确定半模态大小（侧边弹窗和全屏弹窗不支持自定义高度）。
@@ -64,18 +64,18 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| height | [SheetSize](ts-universal-attributes-sheet-transition.md#sheetsize枚举说明) | [Length](ts-types.md#length) | 否 | 是 | 半模态高度，默认是LARGE。  **说明：**  1. API version 14开始，底部弹窗横屏时，无状态栏则最大高度为距离屏幕顶部8vp，有状态栏则最大高度为距离状态栏8vp。  2. 底部弹窗时，当设置detents时，该属性设置无效。  3. 底部弹窗竖屏时，最大高度为距离状态栏8vp。  4. 居中弹窗和跟手弹窗设置类型为SheetSize.LARGE和SheetSize.MEDIUM无效，显示默认高度560vp。  5. 居中弹窗和跟手弹窗最小高度为320vp，最大高度为窗口短边的90%。  6. 居中弹窗和跟手弹窗当使用Length设置的高度时，高度大于最大高度，则显示最大高度，小于最小高度，则显示最小高度。  7. 如果半模态使用SheetSize.FIT\_CONTENT自适应模式，且类型设置为居中弹窗或跟手弹窗，API version 22及之前版本，高度大于最大高度时显示最大高度，高度小于最小高度时显示最小高度。从API version 23开始，高度大于最大高度时显示最大高度，高度小于最小高度时按照实际自适应高度生效。  8. 侧边弹窗样式下，高度只支持全屏高度。  9. 全屏模态样式下，高度只支持全屏高度。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
+| height | [SheetSize](ts-universal-attributes-sheet-transition.md#sheetsize枚举说明) | [Length](ts-types.md#length) | 否 | 是 | 半模态高度，默认是LARGE。  **说明：**  1. API version 14开始，底部弹窗横屏时，无状态栏则最大高度为距离屏幕顶部8vp，有状态栏则最大高度为距离状态栏8vp。  2. 底部弹窗时，当设置detents时，该属性设置无效。  3. 底部弹窗竖屏时，最大高度为距离状态栏8vp。  4. 居中弹窗和气泡弹窗设置类型为SheetSize.LARGE和SheetSize.MEDIUM无效，显示默认高度560vp。  5. 居中弹窗和气泡弹窗最小高度为320vp，最大高度为窗口短边的90%。  6. 居中弹窗和气泡弹窗当使用Length设置的高度时，高度大于最大高度，则显示最大高度，小于最小高度，则显示最小高度。  7. 如果半模态使用SheetSize.FIT\_CONTENT自适应模式，且类型设置为居中弹窗或气泡弹窗，API version 22及之前版本，高度大于最大高度时显示最大高度，高度小于最小高度时显示最小高度。从API version 23开始，高度大于最大高度时显示最大高度，高度小于最小高度时按照实际自适应高度生效。  8. 侧边弹窗样式下，高度只支持全屏高度。  9. 全屏模态样式下，高度只支持全屏高度。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
 | detents11+ | [([SheetSize](ts-universal-attributes-sheet-transition.md#sheetsize枚举说明) | [Length](ts-types.md#length)), ( [SheetSize](ts-universal-attributes-sheet-transition.md#sheetsize枚举说明) | [Length](ts-types.md#length))?, ([SheetSize](ts-universal-attributes-sheet-transition.md#sheetsize枚举说明) | [Length](ts-types.md#length))?] | 否 | 是 | 半模态页面的切换高度挡位。不设置时默认使用height属性确定半模态高度。  **说明：**  底部弹窗时，当设置detents时，height属性设置无效。  从API version 12开始，底部弹窗横屏时该属性设置生效。  底部弹窗竖屏生效，元组中第一个高度为初始高度。  面板可跟手滑动切换挡位，松手后是否滑动至目标挡位有两个判断条件：速度和距离。速度超过阈值，则执行滑动至与手速方向一致的目标挡位；速度小于阈值，则引入距离判断条件，当位移距离>当前位置与目标位置的1/2，滑动至与手速方向一致的目标挡位；位移距离<当前位置与目标位置的1/2，返回至当前挡位。速度阈值：1000px/s，距离阈值：50%。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| preferType11+ | [SheetType](ts-universal-attributes-sheet-transition.md#sheettype11枚举说明) | 否 | 是 | 半模态页面的样式。  **说明：**  半模态在不同窗口所支持的显示类型：  1. 宽度 < 600vp：底部、全屏。默认底部样式。  2. 600vp <= 宽度 < 840vp：底部、居中、跟手、侧边、全屏。默认居中样式。  3. 宽度 >= 840vp：底部、居中、跟手、侧边、全屏。默认跟手样式。  4. API version 20开始，窗口宽度大于600vp时，preferType支持设置为SheetType.SIDE。  5. API version 20开始，preferType支持设置为SheetType.CONTENT\_COVER，支持设置为全屏模态样式。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
+| preferType11+ | [SheetType](ts-universal-attributes-sheet-transition.md#sheettype11枚举说明) | 否 | 是 | 半模态页面的样式。  **说明：**  半模态在不同窗口所支持的显示类型可参考[不同窗口尺寸下支持的半模态形态](../harmonyos-guides/arkts-sheet-page.md#不同窗口尺寸下支持的半模态形态)：  1. 宽度 < 600vp：底部、全屏。默认底部样式。  2. 600vp <= 宽度 < 840vp：底部、居中、气泡、侧边、全屏。默认居中样式。  3. 宽度 >= 840vp：底部、居中、气泡、侧边、全屏。默认气泡样式。  4. API version 20开始，窗口宽度大于600vp时，preferType支持设置为SheetType.SIDE。  5. API version 20开始，preferType支持设置为SheetType.CONTENT\_COVER，支持设置为全屏模态样式。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | showClose11+ | boolean | [Resource](ts-types.md#resource) | 否 | 是 | 是否显示关闭图标。  2in1设备默认无按钮底板。  默认值：true。  true：显示关闭图标。  false：不显示关闭图标。  **说明：**  1. Resource需要为boolean类型。  2. 全屏模态样式（CONTENT\_COVER）下不支持显示关闭按钮，该属性设置无效。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | dragBar | boolean | 否 | 是 | 是否显示控制条。  默认值：true  true：显示控制条。  false：不显示控制条。  **说明：**  半模态面板的detents属性设置多个不同高度并且设置生效时，默认显示控制条；detents未设置多挡位时，默认不显示控制条。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
 | blurStyle11+ | [BlurStyle](ts-universal-attributes-background.md#blurstyle9) | 否 | 是 | 半模态面板的模糊背景，不同BlurStyle枚举值对应不同强度的模糊效果（如Thin为轻微模糊、Regular为常规模糊、Thick为厚重模糊等）。默认无模糊背景。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | maskColor | [ResourceColor](ts-types.md#resourcecolor) | 否 | 是 | 半模态页面的背景蒙层颜色。  默认值：$r('sys.color.ohos\_id\_color\_mask\_thin')。  **说明：**  当enableOutsideInteractive设置为true时，maskColor设置无效。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
 | title11+ | [SheetTitleOptions](ts-universal-attributes-sheet-transition.md#sheettitleoptions11) | [CustomBuilder](ts-types.md#custombuilder8) | 否 | 是 | 半模态面板的标题。  **说明：**  当title传入CustomBuilder时，enableFloatingDragBar属性始终为false，不支持悬浮显示控制条。  全屏模态样式（CONTENT\_COVER）下不支持显示标题栏，该属性设置无效。不设置时默认无标题。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| enableOutsideInteractive11+ | boolean | 否 | 是 | 半模态页面显示时，其下层页面是否允许交互。  **说明：**  设置为true时允许交互，不显示蒙层；设置为false时不允许交互，显示蒙层；若不进行设置，默认底部弹窗与居中弹窗不允许交互，跟手弹窗允许交互。当设置为true时，maskColor设置无效。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| shouldDismiss11+ | (sheetDismiss: [SheetDismiss](ts-universal-attributes-sheet-transition.md#sheetdismiss11)) => void | 否 | 是 | 半模态页面交互式关闭回调函数。  **说明：**  当用户执行下拉关闭、侧拉关闭、点击遮罩层关闭、点击关闭按钮的交互操作时，如果已注册回调函数，模态窗口将不会立即关闭。要关闭半模态，需在回调函数中调用shouldDismiss.dismiss()方法来实现。  如果不注册该回调函数，则用户执行下拉关闭、侧拉关闭、点击遮罩层关闭、点击关闭按钮的交互操作时，正常关闭半模态，无其他行为。  侧拉关闭又包含侧滑（左滑/右滑）、三键back、键盘ESC关闭。  同时注册onWillSpringBackWhenDismiss回调时，下拉关闭的回弹行为由onWillSpringBackWhenDismiss控制。  shouldDismiss与[onWillDismiss](ts-universal-attributes-sheet-transition.md#sheetoptions)同为半模态交互式关闭回调函数，不建议同时注册两者。若需获取关闭操作类型并自主决定是否关闭，建议使用[onWillDismiss](ts-universal-attributes-sheet-transition.md#sheetoptions)替代shouldDismiss。  建议在[二次确认](../harmonyos-guides/arkts-sheet-page.md#二次确认能力)场景使用。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| onWillDismiss12+ | [Callback](ts-types.md#callback12)<[DismissSheetAction](ts-universal-attributes-sheet-transition.md#dismisssheetaction12)> | 否 | 是 | 半模态页面的交互式关闭回调函数。允许开发者注册，以获取关闭操作的类型，并决定是否关闭半模态状态。  **说明：**  当用户执行下拉关闭、侧拉关闭、点击遮罩层关闭、点击关闭按钮的交互操作时，若已注册回调函数，则不会立即关闭页面，而是由开发者通过回调函数[DismissSheetAction](ts-universal-attributes-sheet-transition.md#dismisssheetaction12)中的reason参数判断关闭操作的类型，进而根据具体原因自主选择是否关闭半模态页面。  如果不注册该回调函数，则用户执行关闭操作时，正常关闭半模态，无其他行为。  侧拉关闭又包含侧滑（左滑/右滑）、三键back、键盘ESC关闭。  在onWillDismiss回调中，不能再做onWillDismiss拦截。  建议在[二次确认](../harmonyos-guides/arkts-sheet-page.md#二次确认能力)场景使用。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| onWillSpringBackWhenDismiss12+ | [Callback](ts-types.md#callback12)<[SpringBackAction](ts-universal-attributes-sheet-transition.md#springbackaction12)> | 否 | 是 | 半模态页面交互式关闭前控制回弹函数。允许开发者注册，以控制半模态页面交互式关闭时的回弹效果。建议在[二次确认](../harmonyos-guides/arkts-sheet-page.md#二次确认能力)场景或需要自定义关闭交互反馈的场景中使用。  **说明：**  当用户触发执行下拉关闭操作并同时注册该回调函数与shouldDismiss或onWillDismiss时，由开发者控制下滑关闭时是否回弹。在回调函数中可以通过调用springBack来实现回弹效果。也可以通过不调用springBack来取消回弹效果。  若不注册该回调函数，但注册shouldDismiss或onWillDismiss时，则默认在下拉关闭时，会触发回弹效果，回弹后再根据shouldDismiss或onWillDismiss内的回调行为决定半模态是否关闭。  如果不注册该回调函数，且未注册shouldDismiss或onWillDismiss时，默认在下滑关闭时，触发半模态关闭。  侧边弹窗样式则是在侧拉关闭场景生效springBack。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
+| enableOutsideInteractive11+ | boolean | 否 | 是 | 半模态页面显示时，其下层页面是否允许交互。  **说明：**  设置为true时允许交互，不显示蒙层；设置为false时不允许交互，显示蒙层；若不进行设置，默认底部弹窗与居中弹窗不允许交互，气泡弹窗允许交互。当设置为true时，maskColor设置无效。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
+| shouldDismiss11+ | (sheetDismiss: [SheetDismiss](ts-universal-attributes-sheet-transition.md#sheetdismiss11)) => void | 否 | 是 | 半模态页面交互式关闭回调函数。  **说明：**  当用户执行下拉关闭、侧拉关闭、点击遮罩层关闭、点击关闭按钮的交互操作时，如果已注册回调函数，模态窗口将不会立即关闭。要关闭半模态，需在回调函数中调用shouldDismiss.dismiss()方法来实现。  如果不注册该回调函数，则用户执行下拉关闭、侧拉关闭、点击遮罩层关闭、点击关闭按钮的交互操作时，正常关闭半模态，无其他行为。  侧拉关闭又包含侧滑（左滑/右滑）、三键back、键盘ESC关闭。  同时注册onWillSpringBackWhenDismiss回调时，下拉关闭的回弹行为由onWillSpringBackWhenDismiss控制。  shouldDismiss与[onWillDismiss](ts-universal-attributes-sheet-transition.md#sheetoptions)同为半模态交互式关闭回调函数，不建议同时注册两者。若需获取关闭操作类型并自主决定是否关闭，建议使用[onWillDismiss](ts-universal-attributes-sheet-transition.md#sheetoptions)替代shouldDismiss。  建议在[设置是否关闭半模态弹窗](../harmonyos-guides/arkts-sheet-page.md#设置是否关闭半模态弹窗)场景使用。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
+| onWillDismiss12+ | [Callback](ts-types.md#callback12)<[DismissSheetAction](ts-universal-attributes-sheet-transition.md#dismisssheetaction12)> | 否 | 是 | 半模态页面的交互式关闭回调函数。允许开发者注册，以获取关闭操作的类型，并决定是否关闭半模态状态。  **说明：**  当用户执行下拉关闭、侧拉关闭、点击遮罩层关闭、点击关闭按钮的交互操作时，若已注册回调函数，则不会立即关闭页面，而是由开发者通过回调函数[DismissSheetAction](ts-universal-attributes-sheet-transition.md#dismisssheetaction12)中的reason参数判断关闭操作的类型，进而根据具体原因自主选择是否关闭半模态页面。  如果不注册该回调函数，则用户执行关闭操作时，正常关闭半模态，无其他行为。  侧拉关闭又包含侧滑（左滑/右滑）、三键back、键盘ESC关闭。  在onWillDismiss回调中，不能再做onWillDismiss拦截。  建议在[设置是否关闭半模态弹窗](../harmonyos-guides/arkts-sheet-page.md#设置是否关闭半模态弹窗)场景使用。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
+| onWillSpringBackWhenDismiss12+ | [Callback](ts-types.md#callback12)<[SpringBackAction](ts-universal-attributes-sheet-transition.md#springbackaction12)> | 否 | 是 | 半模态页面交互式关闭前控制回弹函数。允许开发者注册，以控制半模态页面交互式关闭时的回弹效果。建议在[设置是否关闭半模态弹窗](../harmonyos-guides/arkts-sheet-page.md#设置是否关闭半模态弹窗)场景或需要自定义关闭交互反馈的场景中使用。  **说明：**  当用户触发执行下拉关闭操作并同时注册该回调函数与shouldDismiss或onWillDismiss时，由开发者控制下滑关闭时是否回弹。在回调函数中可以通过调用springBack来实现回弹效果。也可以通过不调用springBack来取消回弹效果。  若不注册该回调函数，但注册shouldDismiss或onWillDismiss时，则默认在下拉关闭时，会触发回弹效果，回弹后再根据shouldDismiss或onWillDismiss内的回调行为决定半模态是否关闭。  如果不注册该回调函数，且未注册shouldDismiss或onWillDismiss时，默认在下滑关闭时，触发半模态关闭。  侧边弹窗样式则是在侧拉关闭场景生效springBack。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | onHeightDidChange12+ | [Callback](ts-types.md#callback12)<number> | 否 | 是 | 半模态页面高度变化回调函数。不设置时不触发回调。  **说明：**  底部弹窗时，只有挡位变化和拖拽跟手才返回每一帧高度，拉起半模态和避让软键盘只返回最后的高度，其他弹窗只在半模态拉起返回最后高度。  返回值为px。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | onDetentsDidChange12+ | [Callback](ts-types.md#callback12)<number> | 否 | 是 | 半模态页面挡位变化回调函数。不设置时不触发回调。  **说明：**  该回调仅在底部弹窗场景下触发，挡位变化返回最后的高度。  返回值为px。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | onWidthDidChange12+ | [Callback](ts-types.md#callback12)<number> | 否 | 是 | 半模态页面宽度变化回调函数。不设置时不触发回调。  **说明：**  宽度变化时返回最后的宽度。  返回值为px。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
@@ -89,7 +89,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 | mode12+ | [SheetMode](ts-universal-attributes-sheet-transition.md#sheetmode12枚举说明) | 否 | 是 | 设置半模态页面的显示层级。  默认值：SheetMode.OVERLAY  **说明：**  1. 半模态显示期间mode属性不支持动态切换，两种模式的显示层级完全不同，无法做到显示期间同一个半模态从一个层级变换到另一个层级。建议在使用时明确诉求固定mode值。  2. 设置SheetMode.EMBEDDED时不支持设置UIContext属性，两者对应的半模态显示层级效果互相冲突。  3. 使用[openBindSheet](arkts-apis-uicontext-uicontext.md#openbindsheet12)启动半模态页面，若未传入有效的targetId，则不支持设置为SheetMode.EMBEDDED，默认为SheetMode.OVERLAY。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | scrollSizeMode12+ | [ScrollSizeMode](ts-universal-attributes-sheet-transition.md#scrollsizemode12枚举说明) | 否 | 是 | 设置半模态面板滑动时，内容区域刷新时机。  默认值：ScrollSizeMode.FOLLOW\_DETENT  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | keyboardAvoidMode13+ | [SheetKeyboardAvoidMode](ts-universal-attributes-sheet-transition.md#sheetkeyboardavoidmode13枚举说明) | 否 | 是 | 设置半模态激活输入法时对软键盘的避让方式。  **默认值：** TRANSLATE\_AND\_SCROLL  **元服务API：** 从API version 13开始，该接口支持在元服务中使用。 |
-| enableHoverMode14+ | boolean | 否 | 是 | 是否响应悬停态。  默认值：false，默认不响应。  2in1设备默认值：true  true：响应悬停态。  false：不响应悬停态。  **说明：**  底部弹窗样式、跟手弹窗样式、侧边弹窗样式和全屏模态样式不响应悬停态。子窗模式不支持悬停态。  **元服务API：** 从API version 14开始，该接口支持在元服务中使用。 |
+| enableHoverMode14+ | boolean | 否 | 是 | 是否响应悬停态。  默认值：false，默认不响应。  2in1设备默认值：true  true：响应悬停态。  false：不响应悬停态。  **说明：**  底部弹窗样式、气泡弹窗样式、侧边弹窗样式和全屏模态样式不响应悬停态。子窗模式不支持悬停态。  **元服务API：** 从API version 14开始，该接口支持在元服务中使用。 |
 | hoverModeArea14+ | [HoverModeAreaType](ts-universal-attributes-sheet-transition.md#hovermodeareatype14) | 否 | 是 | 悬停态下弹窗默认展示区域。该属性仅在[enableHoverMode](ts-universal-attributes-sheet-transition.md#sheetoptions)设置为true时生效。  默认值：HoverModeAreaType.BOTTOM\_SCREEN  2in1设备默认值：HoverModeAreaType.TOP\_SCREEN  **说明：**  侧边弹窗样式和全屏弹窗样式不支持悬停态区域设置。  **元服务API：** 从API version 14开始，该接口支持在元服务中使用。 |
 | radius15+ | [LengthMetrics](js-apis-arkui-graphics.md#lengthmetrics12) | [BorderRadiuses](ts-types.md#borderradiuses9) | [LocalizedBorderRadiuses](ts-types.md#localizedborderradiuses12) | 否 | 是 | 设置半模态页面圆角半径。  不建议设置4个圆角大小不相等，圆角大小相等时面板视觉体验最佳。  **默认值**：32vp  **说明：**  1. 根据设置的圆角半径值显示，如果未设置，则使用默认值。底部样式不显示半模态底部2个圆角，即使设置了底部2个圆角也不生效。  2. 分别设置4个方向的圆角半径后，如果某个方向的圆角半径值为无效值（如负值），异常方向的圆角值重置为默认值，非异常方向的圆角值为已设置的值。如果统一设置的圆角半径值为无效值（如负值），4个方向的圆角都重置为默认值。  3. 半径设置为百分比时，以半模态页面的宽度为基准。  4. 当圆角的半径大于半模态页面宽度一半时，圆角的半径取值为半模态页面宽度的一半。  5. 当半模态页面高度过小且圆角半径设置过大时，可能导致显示异常。  **元服务API：** 从API version 15开始，该接口支持在元服务中使用。 |
 | detentSelection15+ | [SheetSize](ts-universal-attributes-sheet-transition.md#sheetsize枚举说明) | [Length](ts-types.md#length) | 否 | 是 | 支持非手势切换挡位。  **默认值：** detents[0]。  **说明：**  1. 该接口取值范围为detents数组范围，若设值非detents范围，该接口无效。  2. 当设置SheetSize.FIT\_CONTENT时，该接口无效。  3. 不建议手势切换挡位与该接口切换挡位同时生效使用，同时生效时挡位切换行为可能不可预期。  **元服务API：** 从API version 15开始，该接口支持在元服务中使用。 |
@@ -112,9 +112,9 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 
 | 名称 | 值 | 说明 |
 | --- | --- | --- |
-| MEDIUM | 0 | 指定半模态高度为半模态所在窗口的60%。  在TV设备上半模态高度为半模态所在窗口的50%。  **说明：**  居中弹窗和跟手弹窗设置此值无效，显示默认高度560vp。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
-| LARGE | 1 | 指定半模态高度几乎为半模态所在窗口的高度。  在TV设备上半模态高度为半模态所在窗口的高度。  **说明：**  居中弹窗和跟手弹窗设置此值无效，显示默认高度560vp。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
-| FIT\_CONTENT11+ | 2 | 指定半模态高度为适应内容的高度。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。  **说明：**  1. FIT\_CONTENT是半模态容器高度去适应子builder根节点的布局。此场景下builder根节点的高度不能使用百分比，两者不能相互依赖彼此的布局。  2. 如果半模态使用SheetSize.FIT\_CONTENT自适应模式，且类型设置为居中弹窗或跟手弹窗，API version 22及之前版本，高度大于最大高度，则显示最大高度，高度小于最小高度，则显示最小高度。  API version 23开始，高度大于最大高度，则显示最大高度，高度小于最小高度，按照实际自适应高度生效。  其中居中弹窗和跟手弹窗最小高度为320vp，最大高度为窗口短边的90%。 |
+| MEDIUM | 0 | 指定半模态高度为半模态所在窗口的60%。  在TV设备上半模态高度为半模态所在窗口的50%。  **说明：**  居中弹窗和气泡弹窗设置此值无效，显示默认高度560vp。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
+| LARGE | 1 | 指定半模态高度几乎为半模态所在窗口的高度。  在TV设备上半模态高度为半模态所在窗口的高度。  **说明：**  居中弹窗和气泡弹窗设置此值无效，显示默认高度560vp。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
+| FIT\_CONTENT11+ | 2 | 指定半模态高度为适应内容的高度。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。  **说明：**  1. FIT\_CONTENT是半模态容器高度去适应子builder根节点的布局。此场景下builder根节点的高度不能使用百分比，两者不能相互依赖彼此的布局。  2. 如果半模态使用SheetSize.FIT\_CONTENT自适应模式，且类型设置为居中弹窗或气泡弹窗，API version 22及之前版本，高度大于最大高度，则显示最大高度，高度小于最小高度，则显示最小高度。  API version 23开始，高度大于最大高度，则显示最大高度，高度小于最小高度，按照实际自适应高度生效。  其中居中弹窗和气泡弹窗最小高度为320vp，最大高度为窗口短边的90%。 |
 
 ## HoverModeAreaType14+
 
@@ -167,7 +167,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 | --- | --- | --- |
 | BOTTOM | 0 | 底部弹窗。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | CENTER | 1 | 居中弹窗。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| POPUP | 2 | 跟手弹窗。跟手弹窗面板不支持跟手滑动，下滑面板不关闭。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
+| POPUP | 2 | 气泡弹窗。气泡弹窗面板不支持跟手滑动，下滑面板不关闭。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | SIDE20+ | 3 | 侧边弹窗。  **元服务API：** 从API version 20开始，该接口支持在元服务中使用。 |
 | CONTENT\_COVER20+ | 4 | 全屏弹窗。  **元服务API：** 从API version 20开始，该接口支持在元服务中使用。 |
 
@@ -334,7 +334,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 | TRANSLATE\_AND\_RESIZE | 1 | 设置半模态先上抬面板避让软键盘；  当上抬至最大高度仍不足以避让软键盘时，则通过压缩整体内容完成避让。  **元服务API：** 从API version 13开始，该接口支持在元服务中使用。 |
 | RESIZE\_ONLY | 2 | 设置半模态通过压缩整体内容避让软键盘。  **元服务API：** 从API version 13开始，该接口支持在元服务中使用。 |
 | TRANSLATE\_AND\_SCROLL | 3 | 设置半模态先上抬面板避让软键盘；  当上抬至最大高度仍不足以避让软键盘时，则通过滚动内容完成避让。  **元服务API：** 从API version 13开始，该接口支持在元服务中使用。 |
-| POPUP\_SHEET20+ | 4 | 设置半模态popup样式弹窗避让软键盘。该避让方式仅在[preferType](ts-universal-attributes-sheet-transition.md#sheetoptions)设置为[SheetType.POPUP](ts-universal-attributes-sheet-transition.md#sheettype11枚举说明)（跟手弹窗样式）时生效，其他弹窗样式不支持此避让方式。  1. 避让软键盘时，在popup样式弹窗当前显示位置无法容纳弹窗尺寸的前提下，遵循先垂直翻转避让，后尝试90°水平旋转避让的规则调整显示位置，以预设方向为下方为例，调整避让顺序依次为：下、上、右、左。  2. 如果设置的对齐方式导致组件布局超出窗口范围，将根据该对齐方式在水平或垂直方向上进行位移，直至组件完全显示在窗口内。  3. 避让软键盘时，如果在四个方向上均无法容纳当前的popup样式弹窗，处理方式遵循开发者设置的placementOnTarget属性：  （1）若属性值为true，将依据设定的placement，向其镜像方向平移，直至弹窗能够完全显示。  （2）若属性值为false，则在四个方向中，选择能够完全展示弹窗宽度且剩余高度最大的方向，通过调整半模态高度以适应当前方向，确保弹窗能够放下，同时保持预设placement对应的对齐方式不变。  4. 若此时半模态不是跟手样式，则不具备避让软键盘能力。  **元服务API：** 从API version 20开始，该接口支持在元服务中使用。 |
+| POPUP\_SHEET20+ | 4 | 设置半模态popup样式弹窗避让软键盘。该避让方式仅在[preferType](ts-universal-attributes-sheet-transition.md#sheetoptions)设置为[SheetType.POPUP](ts-universal-attributes-sheet-transition.md#sheettype11枚举说明)（气泡弹窗样式）时生效，其他弹窗样式不支持此避让方式。  1. 避让软键盘时，在popup样式弹窗当前显示位置无法容纳弹窗尺寸的前提下，遵循先垂直翻转避让，后尝试90°水平旋转避让的规则调整显示位置，以预设方向为下方为例，调整避让顺序依次为：下、上、右、左。  2. 如果设置的对齐方式导致组件布局超出窗口范围，将根据该对齐方式在水平或垂直方向上进行位移，直至组件完全显示在窗口内。  3. 避让软键盘时，如果在四个方向上均无法容纳当前的popup样式弹窗，处理方式遵循开发者设置的placementOnTarget属性：  （1）若属性值为true，将依据设定的placement，向其镜像方向平移，直至弹窗能够完全显示。  （2）若属性值为false，则在四个方向中，选择能够完全展示弹窗宽度且剩余高度最大的方向，通过调整半模态高度以适应当前方向，确保弹窗能够放下，同时保持预设placement对应的对齐方式不变。  4. 若此时半模态不是气泡样式，则不具备避让软键盘能力。  **元服务API：** 从API version 20开始，该接口支持在元服务中使用。 |
 
 **说明** 
 
@@ -431,7 +431,7 @@ struct SheetTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/dMKh-jW7S1CMZzO0m7pk0Q/zh-cn_image_0000002838485577.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=4668AB96672CDD9B505AB9B2769D8A192491E6EAFDF0A134678AFAE6F4DEBA89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/9_HO7U0hTouEcOZBLkO99Q/zh-cn_image_0000002840746645.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=378637A8C16BCDD6EE8851456FC11B98C02C259B692AEA81006E1F4B0B7732E5)
 
 ### 示例2（设置三个不同高度的挡位）
 
@@ -484,7 +484,7 @@ struct SheetTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/ezR-HNttT8S9Dy0aPATF9Q/zh-cn_image_0000002810365650.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=F31B8C3D53C3CFC2DB3949CAD899057B82F1AAB4A6A3A0E21EF703DD3D05F969)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/bev3SH-zTg6NrHtN5LrOfA/zh-cn_image_0000002840626655.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=936750157AC45FF2D84386DF662AB7BE1C120DCDAF69CA8F020CEBA8A3D6540E)
 
 ### 示例3（使用边框宽度和颜色）
 
@@ -540,11 +540,11 @@ struct SheetTransitionExample {
 
 从左至右显示语言模式示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/KkQb_BTMRaa5fDKnQsmgmg/zh-cn_image_0000002838525549.png?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=669AA199E60160176EC51363B0F49AC070A48E72B9323D5C3DD0C8BBAB0F6184)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/HN3v_wmjSFmYby8ntkzbbg/zh-cn_image_0000002812586800.png?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D28584ADE65FEDE2077216740A249938BDFB687CFC49597AE8B803BF7949CDA)
 
 从右至左显示语言模式示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/4gANQQTeSVyRh8L49_SkdA/zh-cn_image_0000002810525646.png?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0A841ACEBEAB7E2B6C93F214469B42A3B269281749F81006768F1A4FC17C73B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/4xzvX6BBSDCnSpOPnRGiVg/zh-cn_image_0000002812746806.png?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F4A4A69F37068C1DAB56EA6EB1535DF3C7ADDC09B1399120FEAA06773E373E0)
 
 ### 示例4（使用关闭回调函数）
 
@@ -598,7 +598,7 @@ struct BindSheetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/SHOX5VCIR_-T_fCb5_TwKg/zh-cn_image_0000002838485579.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3D660B4CFDDDC497C31996E2CC79E5E1ADEEE6D22880E86AAD428B600E1FF14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/a9JU8LeIQAW0FzXPpLn_nA/zh-cn_image_0000002840746647.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DF6CC1F4F41CA7FE6CA0CEE5A1A5254053ED7937E26AB6445AC5CBB128C6230)
 
 ### 示例5（设置内容区刷新时机）
 
@@ -651,11 +651,11 @@ struct Index {
 
 跟手触发挡位切换时，松手才触发面板内容高度刷新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Aa4_5NLSSoGj1Z6U038YLw/zh-cn_image_0000002810365652.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=06CF81487327C68DD6833C008B2198961C011B57C6C6593A35153AE640F42811)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/mjR25mqGRFW1uNNdG-kFcA/zh-cn_image_0000002840626657.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CA107C056FDD3666E6613CBC9D636C439028EBCA232F8076AB7441A37EBAB08)
 
 跟手触发挡位切换时，跟手时期就会触发面板内容高度刷新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/JA8wXVA6TF-NY3iC6RhbMw/zh-cn_image_0000002838525551.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7EC16743A2B6EE417CF0BC4D5E8C465BAF6852FB9657CF10A98C687E8396677)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/yuKThhTrSeuAj-bq_rSLRQ/zh-cn_image_0000002812586802.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=73C1194757BA1939096AA6EC1C1FAA60A4D033958827ADCC17E0C1FB59D324B9)
 
 ### 示例6（设置压缩模态内容）
 
@@ -771,7 +771,7 @@ struct ListenKeyboardHeightChange {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/_d_RSgA5TUardBTczi_d-w/zh-cn_image_0000002810525648.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D758F9A801087A73971716B5A3276EA22BBEA6D48EFBC9C0BAEB0D574DE4B3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/m9DwSSS1RFyGw1QXrctoAQ/zh-cn_image_0000002812746808.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=5392D9D208AC7716746CC6701839715E1CE93AC82193A295FDD30BED6294492F)
 
 ### 示例7（镜像场景下如何设置圆角属性）
 
@@ -824,11 +824,11 @@ struct SheetTransitionExample {
 
 从左至右显示语言模式示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/uecZzKm4Rz-FMjlYOG3l3w/zh-cn_image_0000002838485581.png?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=98F7C8C2BBBF8C33D2353D433D5B9A13F377AD631B39B9DAE908BA5CB31379BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Qri_aKmRTgql5N6xH-x0Qg/zh-cn_image_0000002840746649.png?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=045B4CAEB0FFD538A4DF4CABC991F7AE9A4C1F182159F5D4690F6C26A0DDA5A6)
 
 从右至左显示语言模式示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/JOS828SCRDi7ixdb8rnXxQ/zh-cn_image_0000002810365654.png?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=0164CBE0D7BFB76F273699DB989D8FDE757E6B750EA4DE5DBCF479C186E9276A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/aXAAsezQQSaHBo3PjLw0mw/zh-cn_image_0000002840626659.png?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=C87B90CD7BA4FAE3EF4B8FF90E0CCD726C6BE6F754DC2374417A6680386C0F2E)
 
 ### 示例8（半模态Side侧边样式）
 
@@ -930,7 +930,7 @@ struct SheetSideExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/nro1BVoVRqyADY-IeSO-Xg/zh-cn_image_0000002838525553.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3D35466DB9DEE185263BAA63292ECB5E21B00C85F9C38CFE4F63B17BA349914)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/8XH4JmmjSVSuAFmHXu-60Q/zh-cn_image_0000002812586804.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7FB101DF43C5C3C7745C968901D554F5677F08F25ED84737BECD71AB7C615BA)
 
 ### 示例9（半模态ContentCover全屏样式）
 
@@ -992,7 +992,7 @@ struct ContentCoverExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ZnWIZDB9S02_s5iNY_nNCA/zh-cn_image_0000002810525650.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=64F3C6197DCB60C6D515B3400F774600475C5B65419B98D9244D628E73498A2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/VXj-KKgtREyIze4lOGLseA/zh-cn_image_0000002812746810.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=215597A677FB6558235111E650528AC0D6D4D290D693F73CAA648CCF12785769)
 
 ### 示例10（半模态设置系统材质）
 
@@ -1055,7 +1055,7 @@ struct SheetMaterialExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/N0wcDUCZQUCLycuk3lSu_Q/zh-cn_image_0000002838485583.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=86C8A8DB7E805CC001E2C16B5A2F09B7B3DCE51DD907F041C4D94BA4DD1D0228)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/FiLu9lxwSGKtwysMJ-PovQ/zh-cn_image_0000002840746651.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD1D9CE7B15F41F26E7102006F42B170CA39F00ABD151A9E4AB587311767B7DB)
 
 ### 示例11（半模态设置标题栏悬浮模式）
 
@@ -1124,7 +1124,7 @@ struct SheetMaterialExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/LshPOvsPQTSCgaaWDxq8KA/zh-cn_image_0000002810365656.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CB62482559FB5403522B8214CBE5E8624E15013220CD0AA3684B73BA75F4DBF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/UMlOBRufRT6Enb_UBVS9WA/zh-cn_image_0000002840626661.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A9971FD21ADD7C66A5DF7F2997AF8F68B8AC2153D908D22AB44BD736EDB5E81)
 
 ### 示例12（半模态自定义滚动条状态）
 
@@ -1210,4 +1210,4 @@ struct SheetMaterialExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ia1BM5JQQWGvebv_P7vFKw/zh-cn_image_0000002838525555.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=26DD65559DF48ACD7F90FC6E252B2CE928274A9EDEE39819FD4B4D8AE60492F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/o1IyQ06ASrKb0NR4wHo9qQ/zh-cn_image_0000002812586806.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=B14042D7C87A0724695BBC3273AA39DD2635D7A51436FD7990AF1AE81C135414)

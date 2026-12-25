@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-config-s
 title: 开通推送服务与接入准备
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 开发准备 > 开通推送服务与接入准备
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:48+08:00
+scraped_at: 2026-12-25T08:00:40+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:255e0b0367fa6d1194659e149092069ea7ee7ad2727a3d5ed8f07a8f455b5027
+content_hash: sha256:456bc1c66ba549977dd022613b0ba8d213ca41c371e3d0c524a46bee4ef1d661
 ---
 
 在开通和接入推送服务前，请先参考“[应用开发准备](application-dev-overview.md)”创建项目和应用工程。
@@ -20,13 +20,13 @@ content_hash: sha256:255e0b0367fa6d1194659e149092069ea7ee7ad2727a3d5ed8f07a8f455
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择“开发与服务”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/HQKVy_jpQRiscRPOqQKqDg/zh-cn_image_0000002810525094.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=29B3B687057A2B24147B01CC48409BE67B3200851B5AD4573A27CB167FC6BF94)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/vbMoEEopS3yNCYxQsmOIwQ/zh-cn_image_0000002812746248.png?HW-CC-KV=V1&HW-CC-Date=20261225T000039Z&HW-CC-Expire=31536000000&HW-CC-Sign=239EEBF147A20C151F72C3DDB52150547A3F4739906714316C48BFA0F3A947C7)
 2. 在项目列表中找到目标项目，在项目下的应用列表中选择需要配置推送服务参数的应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/LgJ9LExsREKD_rrTfHh6TA/zh-cn_image_0000002838485027.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF2F53AAC090328FA526766132701F2DC60382FEAA3ADEBF98E0971E835D7089)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/EZ-AlA69QOWJ2I9Gdwu_HA/zh-cn_image_0000002840746091.png?HW-CC-KV=V1&HW-CC-Date=20261225T000039Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E04DCFA95BC8612BCB5C3A462DC4F5A7F5E28629D0C0491F6E1AB5DFCC43681)
 3. 在左侧导航栏选择“增长 > 推送服务”，点击“立即开通”，在弹出的提示框中点击“确定”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/NBzyBgFyStyhiCvJ1HL3ZQ/zh-cn_image_0000002810365100.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=29CCD417A0039BD6DB2113D902A4642E44D25E0EB7B74A694C468264B7448914)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/mo0j0sc5QkesV7vB28LR_g/zh-cn_image_0000002840626101.png?HW-CC-KV=V1&HW-CC-Date=20261225T000039Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEC414EE3C6880F78CBDEB9F4F96DBA21EEC33F7A315F34E91BD258692311E2D)
 
    **说明** 
 
@@ -35,7 +35,7 @@ content_hash: sha256:255e0b0367fa6d1194659e149092069ea7ee7ad2727a3d5ed8f07a8f455
 
    后续需要重新设置或更新，可以参见[设置数据处理位置](push-config-setting.md#可选设置数据处理位置)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/yQflCwdQSd2TqmPXwmqhQw/zh-cn_image_0000002838524999.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=265D684003D9AD6D0650E9F352B970E11FD1EF03D4B2EA0999527DB6CC4C903C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/8eObeV6SR_uXfXgWRz9KrQ/zh-cn_image_0000002812586246.png?HW-CC-KV=V1&HW-CC-Date=20261225T000039Z&HW-CC-Expire=31536000000&HW-CC-Sign=7971A08DCFB03B1935C65E87707EA78D51E88461BE4826CBA843EAB9A131D491)
 
    **说明** 
 
@@ -44,7 +44,7 @@ content_hash: sha256:255e0b0367fa6d1194659e149092069ea7ee7ad2727a3d5ed8f07a8f455
 
 完成以上步骤后，即为项目开通了推送服务。后续可在“项目设置 > 开放能力管理”查看**推送服务**，通过“增长 > 推送服务”设置通知、查阅报告或修改配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/McOmX0PMS4GyzBrtcbFfuA/zh-cn_image_0000002810525096.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=760E84DE94572190844C2F9D3F629F56E47E3AC5E8DD0F5EB96E87201EF9CB4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/M_FDqy5-SYy276zy5v064w/zh-cn_image_0000002812746250.png?HW-CC-KV=V1&HW-CC-Date=20261225T000039Z&HW-CC-Expire=31536000000&HW-CC-Sign=27955A03ABB6091C0D16E802A2E8929BFFDBC8289CCEC9547F6242AB65787BBF)
 
 ## 开发调试
 
@@ -56,19 +56,19 @@ content_hash: sha256:255e0b0367fa6d1194659e149092069ea7ee7ad2727a3d5ed8f07a8f455
 
 1. 在DevEco Studio中打开项目，点击右上角**项目结构**，在“签名配置”页签中登录已注册待开发项目的[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)账号。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/SpIWWY4tQ9mMHB1rNLPkSg/zh-cn_image_0000002838485029.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=354BE7E2E666BFB55C440F38421F114711D8ECEC7BB636A5AF3C9F83D4C1C8F3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/LIeodmCcTFGncJoEVhft6g/zh-cn_image_0000002840746093.png?HW-CC-KV=V1&HW-CC-Date=20261225T000039Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F228819C7DC9EB8947F7F9EABC86A398B4E4F7FB95C04183A52A104E4C9A6EB)
 
    登录成功后界面如下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/cNUuI0MZSTezRRm_bVLcvg/zh-cn_image_0000002810365102.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=1554A6810C2BCB8AFCCABB3045032FB0B8FB4ACD4EC24B6F90C170E7C5F552C8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/eiJzhCuMRwOsJridCjWKpg/zh-cn_image_0000002840626103.png?HW-CC-KV=V1&HW-CC-Date=20261225T000039Z&HW-CC-Expire=31536000000&HW-CC-Sign=D72A5598FAA85E6D6763791D4536C0745D21AD771523AB3E3D967D0FC14C327B)
 2. 勾选**自动生成签名文件**和**关联已注册应用**（确保包名与项目中的应用包名一致）。
 3. 滚动至页面底部，点击**开通开放能力**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/pW6v6ouySaqrCcZkYS7R0w/zh-cn_image_0000002838525001.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC65DD1276842BC66D6C31C8AA11EE216B87A1317E98F2EB762DB5C17ADE3F2E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/PTRdHX9lR6a7kN8s94_uiQ/zh-cn_image_0000002812586248.png?HW-CC-KV=V1&HW-CC-Date=20261225T000039Z&HW-CC-Expire=31536000000&HW-CC-Sign=E49D8033EDB8372DF7F1B721175291109957F953FD08922015F3EF77EB07518B)
 
    在**能力管理**页面勾选**Push Kit**并确认。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/Au4msPGCRZmnxIHdO2WE3A/zh-cn_image_0000002810525098.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=C826DBAE25F0F5AA88A4F8CE0CCAC03E1004A52A7B82BF827452CA93BC780E6F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/02LfcpKaTF-5vnBj6osjbg/zh-cn_image_0000002812746252.png?HW-CC-KV=V1&HW-CC-Date=20261225T000039Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A7C423876E7BB9A83ED2FBAED5C6F4A72BBC283A748AFE86E8FE773FB228F1B)
 
 至此，即可在DevEco Studio中开始调试客户端代码。
 
@@ -88,7 +88,7 @@ content_hash: sha256:255e0b0367fa6d1194659e149092069ea7ee7ad2727a3d5ed8f07a8f455
 
 应用发布前，需完成发布签名的配置。先确保已按[开通步骤](push-config-setting.md#开通步骤)开通推送服务，然后重新[申请发布Profile文件](../app/agc-help-release-profile-0000002248341090.md)并完成[手动签名](push-config-setting.md#手动签名)。详情请参见[配置签名信息](ide-publish-app.md#section945904791115)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/lar8HXO2TAec5PwdAigZ8g/zh-cn_image_0000002810525096.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=A341D08ADA9EAA84684684F86861C786EB4DCB3993ECAC17E151F1EB0FDF1167)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/_cXixQgmTt-G2s43SEDI-g/zh-cn_image_0000002812746250.png?HW-CC-KV=V1&HW-CC-Date=20261225T000039Z&HW-CC-Expire=31536000000&HW-CC-Sign=21B0B7ED0B7926CF5BDA4D70CFFCC01CD552A504C2E91AF61DD27EA20400568B)
 
 ## 申请推送场景化消息权益
 
@@ -120,5 +120,5 @@ content_hash: sha256:255e0b0367fa6d1194659e149092069ea7ee7ad2727a3d5ed8f07a8f455
 3. 进入“项目设置 > 数据处理位置”页面，点击“管理”。
 4. 按需设置数据处理位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/1NjgVaSLRxeWN_Ga5qGdTQ/zh-cn_image_0000002838485031.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=349960E7FB04319B56FC9FBF524A5DC9DB6DEEF2615F8F0718F918014A12B403)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/qkxR5icETiWsQ4tWEUHJHA/zh-cn_image_0000002840746095.png?HW-CC-KV=V1&HW-CC-Date=20261225T000039Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D8B3A181B712345AF71351E3426BFC004C5E6E1A5B31E5CDFB76163593B64F7)
 5. 设置完成后，点击“保存”。

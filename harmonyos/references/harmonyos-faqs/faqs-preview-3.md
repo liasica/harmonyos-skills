@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-preview-3
 title: Reader Kit如何进行小说章节跳转
 breadcrumb: FAQ > 应用服务开发 > 通用文件预览服务（Preview Kit） > Reader Kit如何进行小说章节跳转
 category: harmonyos-faqs
-scraped_at: 2026-09-02T15:04:27+08:00
-doc_updated_at: 2026-07-30
+scraped_at: 2026-12-25T08:08:11+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:f492ef36d582015e1ee2c2b7dd96556eb53a2a521fc537cdc91b0c54372c513b
 ---
 

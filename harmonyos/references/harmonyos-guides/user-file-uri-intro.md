@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/user-file-uri
 title: 用户文件URI介绍
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 用户文件 > 用户文件URI介绍
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:28+08:00
+scraped_at: 2026-12-25T07:59:34+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:05271418820393bc6d4555f438b9654c24a493a7947279e7613b4279b13a9116
+content_hash: sha256:c617379ef0d9e9fe8134d55d34d01b7e9dcd51f21cc5aefb3a9be5a9f199c797
 ---
 
 用户文件URI是文件的唯一标识，在对用户文件进行访问与修改等操作时往往都会使用到URI，不建议开发者解析URI中的片段用于业务代码开发，不同类型的URI使用方式将在下文详细介绍。
@@ -17,7 +17,7 @@ URI类型可以归纳为文档类URI和媒体文件URI两类
 * 文档类URI：由picker拉起文件管理器选择或保存返回。具体获取方式参见[文档类URI获取方式](user-file-uri-intro.md#文档类uri获取方式)。
 * 媒体文件URI：由picker通过拉起图库选择图片或者视频返回，通过photoAccessHelper模块获取图片或者视频文件的URI，以及通过userFileManager模块获取图片、视频或者音频文件的URI。具体获取方式参见[媒体文件URI获取方式](user-file-uri-intro.md#媒体文件uri获取方式)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/rXL4fbM9QmSok0RB1-8w0g/zh-cn_image_0000002838484003.png?HW-CC-KV=V1&HW-CC-Date=20261218T232728Z&HW-CC-Expire=31536000000&HW-CC-Sign=79A22D66AE679AB8E9C8D412E860F6D38163F7B886348BADA42FB61FE3993786)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/TNHPrxwMQc6YmVUHu69XQQ/zh-cn_image_0000002840745065.png?HW-CC-KV=V1&HW-CC-Date=20261224T235933Z&HW-CC-Expire=31536000000&HW-CC-Sign=AED69A28621B0C0C71FC5D5306012D60D1902734BDC6CC47A8049712F7CA904C)
 
 ## 文档类URI
 

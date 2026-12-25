@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (AVCastPickerHelper)
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > ArkTS API > @ohos.multimedia.avsession (媒体会话管理) > Class (AVCastPickerHelper)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:33:33+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:9f0a7b0884dd8f99d7a6f46f65a3f285011cd16dcfde126aadc954db5eecc67b
+scraped_at: 2026-12-25T08:04:36+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:7e3fe6ebe385948acd82d190c0fd2cd9636208cbef765e761976370f21e92efb
 ---
 
 投播选择器对象，样式显示为半模态，实际会绑定全模态页面，可用于选择本地和投播设备。在使用前，需要创建AVCastPickerHelper实例。
@@ -235,7 +235,7 @@ off(type: 'pickerStateChange', callback?: Callback<AVCastPickerState>) : void
 import { common } from '@kit.AbilityKit';
 import { avSession } from '@kit.AVSessionKit';
 
-async function onPickerStateChange(context: common.Context) {
+async function offPickerStateChange(context: common.Context) {
   let avCastPicker = new avSession.AVCastPickerHelper(context);
   avCastPicker.off('pickerStateChange');
 }

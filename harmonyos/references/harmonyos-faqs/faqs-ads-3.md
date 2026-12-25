@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-ads-3
 title: 如何解决获取OAID异常的问题
 breadcrumb: FAQ > 应用服务开发 > 广告变现服务（Ads Kit） > 如何解决获取OAID异常的问题
 category: harmonyos-faqs
-scraped_at: 2026-11-13T09:06:33+08:00
-doc_updated_at: 2026-11-12
+scraped_at: 2026-12-25T08:08:08+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:bef972e115aaa8dfb14175a6d5967e91d2e8efb8b69d208bc90ab51594697c77
 ---
 

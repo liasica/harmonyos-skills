@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: ArkTS卡片使用自定义字体
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片提供方开发指导 > ArkTS卡片UI界面开发 > ArkTS卡片使用自定义字体
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:30+08:00
+scraped_at: 2026-12-25T07:59:35+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:d4100ddf49383bf840b4b59a711c96a5cc1c999cb8d6d66b2609808c1d2ed1df
+content_hash: sha256:724e6349ba8749763f1cabf2b8f1e2dc6bbca852dcf7f253cad2e1a8f980627d
 ---
 
 API version 22开始新增了[ohos.graphics.text.FontCollection.getLocalInstance](../harmonyos-references/js-apis-graphics-text.md#getlocalinstance22)接口获取本地字体集实例，应用可以通过这个本地实例为卡片加载自定义字体。
@@ -58,4 +58,4 @@ struct loadFontSyncCard {
 
 ### 运行结果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/St0zlXWzRzuI_HkPXaFQaA/zh-cn_image_0000002838523993.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232730Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D09C172B063D778CDE86974AB9AA2F362B042222232F74BCEA7407727C17D4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/K1YHSOCsTvi_xKBXvFCLgQ/zh-cn_image_0000002812585240.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4EF31AEFDE3C9021F1BF41D203172E250D1F8F4BDF62D97C8C1676D67A7B682)

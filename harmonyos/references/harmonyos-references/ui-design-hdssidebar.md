@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design
 title: HdsSideBar (侧边栏)
 breadcrumb: API参考 > 应用框架 > UI Design Kit（UI设计套件） > ArkTS组件 > HdsSideBar (侧边栏)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:32:04+08:00
+scraped_at: 2026-12-25T08:03:22+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:4055f60a255152b65b16446f526b5a6f592804f6e49009032534b17603ca3911
+content_hash: sha256:dc612733894431a226b0ca112e13691193ad092a3689fb329129c375e81c103b
 ---
 
 本模块支持显示和隐藏的侧边栏容器，并且可以自定义侧边栏和内容区。
@@ -137,4 +137,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/dirY1rWyT9GwsLy6z1dFhw/zh-cn_image_0000002838486597.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233203Z&HW-CC-Expire=31536000000&HW-CC-Sign=4871A99B1A52769C4440EADA995B11718E03B9FAC992C928F3F7579FB7B2621A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/cn9XUZfkQaqul-_0T8Fcyw/zh-cn_image_0000002840747675.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000322Z&HW-CC-Expire=31536000000&HW-CC-Sign=14C838A67C9484DE41AF80DD5FD04552BBAFD1C539D55683C581252EEF48B041)

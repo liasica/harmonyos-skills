@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-m
 title: 组件内状态变量迁移
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理V1-V2迁移指导 > 状态管理V1向V2迁移场景 > 组件内状态变量迁移
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:11+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:4c6f721814f4ab532c5546dafe9a92a07b3e35cabf0c6bccd0fd73e29c277bec
+scraped_at: 2026-12-25T07:59:19+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:3f57090ca9b16196120db2f998992ffe59ad799e5fffa21d65780795c51e2358
 ---
 
 本文档主要介绍组件内的状态变量的迁移场景，包含以下场景：
@@ -35,7 +35,7 @@ content_hash: sha256:4c6f721814f4ab532c5546dafe9a92a07b3e35cabf0c6bccd0fd73e29c2
 
 **示例**
 
-**简单类型（string，number和boolean）**
+**简单类型**
 
 对于简单类型（string，number和boolean）变量，V1的@State可以直接替换为V2的@Local。
 
@@ -85,7 +85,7 @@ struct Child {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/JqDR0wwkSW6qULjB_GytoA/zh-cn_image_0000002838483165.png?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=6089933AEA4BD78CE12A2700413C57F177208CB550E31A0755CCE5493A6D2123)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/IFwVQzgCQ_G6-S7t7j4A1Q/zh-cn_image_0000002840744233.png?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=83337CB412AF260E64E7233910A76CA513D7DE4BB7B448BDD8563F2E44E0D15E)
 
 **复杂类型（对象类型和内置类型）**
 
@@ -158,7 +158,7 @@ struct Example {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/L2w8F_j9Tza39h7T9cLyLA/zh-cn_image_0000002810363238.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE7A5EE95965CB2A4C51A6547E65A513257C78303A4EDBEA7EB20B316C7B786D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/hSFmyngJQAOMEzp_fiI5yA/zh-cn_image_0000002840624239.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=066BF10DC10DCC7756DB6A53DBB66741F790E94512663AA5E9F7AED32CD1417C)
 
 **外部初始化状态变量**
 
@@ -220,7 +220,7 @@ struct Parent {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/SvH4Sl_7SZOikE_sO-5X5w/zh-cn_image_0000002838523137.png?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=F04A8422A1CFD8B29CFAC064253AF5EC60B0FB28DD91828E8B8C4CB1D1D2ACF4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/98UpGdOsT-K6hr4Jvp_soA/zh-cn_image_0000002812584388.png?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BACEF9CD1A4F9EABDF44AC14CB7B617F06BA3BCE15966E2F36FB06DB48091F9)
 
 ### @Prop -> @Param
 
@@ -234,7 +234,7 @@ struct Parent {
 
 **示例**
 
-**简单类型（string，number和boolean）**
+**简单类型**
 
 对于简单类型（string，number和boolean）变量，V1的@Prop可以直接替换为V2的@Param。
 
@@ -294,7 +294,7 @@ struct Parent {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/rgL1hYrlQfWcK04fZEYcdg/zh-cn_image_0000002810523232.png?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=95EC0CB6E6FCF349DB55CD9889554770A35F40526547A79CBAE5DC2BED043D5F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/G8-kx2MsSRWrYqiB8xhxqA/zh-cn_image_0000002812744390.png?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FD03F88DAF83FAF058C91EFF4E1328952D448FC41BD385E06D16542BCC913E0)
 
 **复杂类型（对象类型和内置类型）的单向数据传递**
 
@@ -432,7 +432,7 @@ struct Parent {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/s3DORG2lTmKGlSZjnB5B3w/zh-cn_image_0000002838483167.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=97070E31E531DF5668E04F6D694D5475C45D53237CBC2BA8731FA54D67B8F437)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/y5tSzn4FSWGvGnaJycw5EQ/zh-cn_image_0000002840744235.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=6223F5A96870D261F25F425FB28ADC1DA2915A9C037048490814C32BA7ECE1EE)
 
 **子组件修改变量**
 
@@ -512,7 +512,7 @@ struct Parent {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/CopnrwqMQwSZSKtEVnPhMg/zh-cn_image_0000002810363240.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1A24957F668498C73ECF9DF51DA15477A8AD1CD8F9F6A8998B97378AC3FC9BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Y6FrtOrHR7i6k_2JLxxDWg/zh-cn_image_0000002840624241.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F114912032856E44DEC141AC98DC8BC227FE288330CB48EF08759CFEEFD3EDB)
 
 在V1中，子组件可以修改@Prop的变量，且只会在本地更新，不会同步回父组件。父组件数据源更新时，会通知子组件更新，并覆写子组件本地@Prop的值。
 
@@ -632,7 +632,7 @@ struct Parent {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/dXvuNc9pT5uWEkaimg7xYw/zh-cn_image_0000002838523139.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B4DA9AA452F5BDCD91DCD6D3312167515A56FAE5A3E6A848D22CF5F98650E15)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/QwfqJWU7SLKDb8Kp39bcIw/zh-cn_image_0000002812584390.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEC098B27AD5ED9575FE853075B691AA4DA462225DFCCDD2338FE70C99185CE4)
 
 ### @Link -> @Param/@Event
 
@@ -731,7 +731,7 @@ struct Parent {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/DqjO_-FeSu-RDZW1eKPjXA/zh-cn_image_0000002810523234.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=793AB18ECC02D4679A23BBE4EFE68216CFC6605CC73FF82FE8F721C49AA2074F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/VTLTXLr3S6CZkPo1EhQSTg/zh-cn_image_0000002812744392.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=4802DB20104A35A3D2AFEC603116FEA23155565B4A26DAA62FB2FF42C2225425)
 
 ### @ObjectLink -> @Param
 
@@ -861,7 +861,7 @@ struct Parent {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/ryeiaR7uRAu2reQV6rA-gA/zh-cn_image_0000002838483169.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2A539476535ECE8DAC120C5411B09A47AE716CC20395616FF4E3E7B5DBFF3D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/dyFMgtzyQo6pq6Lhq0Rl3g/zh-cn_image_0000002840744237.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=7344EC4B50371982AF77841FDF38DE5B3DDC13BFF17248AA98F991F6C1A4BCBB)
 
 ### @Provide/@Consume -> @Provider/@Consumer
 
@@ -957,7 +957,7 @@ struct Parent {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/G7CY-m8RTbeUvRiPBGK8YA/zh-cn_image_0000002810363242.png?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F77E39E8F58D057DD5C95D8500B94165E297175F0840AED3E662803F6096856)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/8Shh8vTmRWWWImviAsqChw/zh-cn_image_0000002840624243.png?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF4F37D95FCF479F6FF2B0773DFEF1E585FAD7C7BD7E9074E8BF1C04BA1974F0)
 
 **V1的@Consume不支持本地初始化，V2支持**
 
@@ -1021,7 +1021,7 @@ struct Parent {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/K8nZiOyaSzGahJksT_Fp5A/zh-cn_image_0000002838523141.png?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=85D68C300067D2491FB1267E1437D29A01778086C0E8EEDC877E1FCA56003AAD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/IsArcpirQ_mewjaGsXkIBA/zh-cn_image_0000002812584392.png?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=D75C1FFB2AE23E89ECC397D6C7294AE012CCB2D44CDEA1AD105E198759FF0CB0)
 
 **V1的@Provide可以从父组件初始化，V2不支持**
 
@@ -1098,7 +1098,7 @@ struct Child {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/BJ7ezf5xQFObq-XhnpyXfw/zh-cn_image_0000002810523236.png?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F58C01BC0D2BB95D5D683180AEB7E8FE8479ED543A9C75D3D2D5AC28D9B7E03)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/iOIaDrrWSN2AfaPTfM71oA/zh-cn_image_0000002812744394.png?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=45B73F994F8583FBE7A7BA47CE48075D64A8641A877420C064D769F748DE3394)
 
 **V1的@Provide默认不支持重载，V2默认支持**
 
@@ -1188,7 +1188,7 @@ struct Child {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Kxm1_4RWT3utNXNQ1ASN1g/zh-cn_image_0000002838483171.png?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6A08035C540AABC1031E1BE9DAF74B38C85055C809028C9F5C5C1D3E8AEC67B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/RwkXMPlpR5CdeOMN6Rmizg/zh-cn_image_0000002840744239.png?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D554F7A080FFD5F836B9BE22584682AB965A4BF2C44C5C1EB578CCE850D9162)
 
 ### @Watch -> @Monitor
 
@@ -1278,7 +1278,7 @@ struct MonitorExample {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/C3NFjsRIQ4aLm0_ITN6rrQ/zh-cn_image_0000002810363244.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=31A57581B7A5C983F65ACBD589AAF355EF4BBD474834FFE9BCEA86969D968F6B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/DGcwZi1OTMONriEPTeQuvw/zh-cn_image_0000002840624245.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=772FB7FFD48BCCE50A002E727712AF96ECAAFDFDDA8B0EBDF2F938A55C6B4784)
 
 **多变量监听**
 
@@ -1383,7 +1383,7 @@ struct MonitorExample {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/T3Sy23IiS4acRw6EB3U7dQ/zh-cn_image_0000002838523143.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=295F0EB057BBE8570D59FF9531F27008FA4220D679A1AE16C71B876501803D00)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/sOIeegUyT4mtSzza_wN6CQ/zh-cn_image_0000002812584394.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB337313A9CF73EE25BF6F6D78DE804063733D8E425A8BA8DAFB297A0A692090)
 
 ### 重复计算 -> @Computed计算属性
 
@@ -1462,7 +1462,7 @@ struct Index {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/G3RwUx9nQYOK42lMFprHuQ/zh-cn_image_0000002810523238.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CA3A2F53D2801B6ACAAD749CBEC9C58FDFC310492BF0A7C7FBCECBD5597A7C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/BI0h5Zp_QPOdW5JjQuDmSQ/zh-cn_image_0000002812744396.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=3971D0441AF107DA88769ACECA57250596A14DF81F07AC55E733BF373AE870CC)
 
 ### 双向绑定由$$迁移!!
 
@@ -1534,4 +1534,4 @@ struct TextInputExampleV2 {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/FqfBQTzBQBK26LZnDsTiIA/zh-cn_image_0000002838483173.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232710Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F1B97083851F9E9CEB6CC7E3059C5ABE78971D46F45217CD0A8368B621F16F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/PW1JojpwQsqCACSpFwRTMA/zh-cn_image_0000002840744241.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CD961626FA3393A619FBF8F7D90D5B9E35E2E746404FF98C94C1D9683B38037)

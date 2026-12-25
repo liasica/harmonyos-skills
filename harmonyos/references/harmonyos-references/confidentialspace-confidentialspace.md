@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/confident
 title: "@hms.security.confidentialSpace (机密空间服务)"
 breadcrumb: API参考 > 系统 > 安全 > Confidential Space Kit（机密空间服务） > ArkTS API > @hms.security.confidentialSpace (机密空间服务)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:32:06+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:453c5ee6999a13905f5e6f692c6cc3963b509cb13f11434b69e94a82eb31a531
+scraped_at: 2026-12-25T08:03:24+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:214184945e9fbc99038f96203a6eeb2824f22451b25d2dd3194c61c2465f936a
 ---
 
 机密空间服务提供了在机密空间内部运行数据应用、处理隐私数据的能力，支持应用与系统、应用与应用在空间内安全地共享数据。
@@ -373,10 +373,11 @@ runApp(appPath: string, argv: string[]): Promise<DataAppHandle>
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](errorcode-confidentialspace.md)。
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-confidentialspace.md)。
 
 | 错误码ID | 错误信息 |
 | --- | --- |
+| 801 | Capability not supported. Possible causes:  1. The hardware does not support the capability.  2. The chip does not support the capability.  3. A dependent service feature is not supported. |
 | 1028700001 | Invalid argument. |
 | 1028700002 | Signature file does not exist. |
 | 1028700003 | Failed to start the confidential space. |

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom
 title: 自定义组件的自定义布局
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 自定义组件 > 自定义组件的自定义布局
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:01+08:00
+scraped_at: 2026-12-25T08:02:30+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:95e428473b91e211ba7e0178998722c285e884296333f1037617fb04fec5caae
+content_hash: sha256:24534d290af67204fc3a0fc59d515051257f1c7aac6c4af485704bad9e1aed93
 ---
 
 自定义组件的自定义布局允许开发者通过onMeasureSize和onPlaceChildren接口，以数据计算的方式精确控制子组件的位置和尺寸，实现更灵活的布局效果。适用于需要实现复杂非标准布局、内置布局组件无法满足特定排列需求、需要根据动态数据计算子组件位置和尺寸等场景。
@@ -525,7 +525,7 @@ struct CustomLayout {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/mEu4SxI0TKit9OUseOyhBw/zh-cn_image_0000002810366206.png?HW-CC-KV=V1&HW-CC-Date=20261218T233100Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBE64746D7C9D024B04E8EA69C295EE4F429343F44AF6B570FFEC410A6BA4218)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/06PQw5p7Sium2sQjT4H06w/zh-cn_image_0000002840627221.png?HW-CC-KV=V1&HW-CC-Date=20261225T000229Z&HW-CC-Expire=31536000000&HW-CC-Sign=55F399CE865AD97BEA9DE5925CD1BEF75712672EBEC6622E415C8DC3DB2E5CBD)
 
 ### 示例2（判断是否参与布局计算）
 
@@ -628,7 +628,7 @@ struct CustomLayout {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/usi6IbmPQ2iwBIcTjLyMLA/zh-cn_image_0000002838526105.png?HW-CC-KV=V1&HW-CC-Date=20261218T233100Z&HW-CC-Expire=31536000000&HW-CC-Sign=A73CD2DFAEEAA8CC369966E044499730253A98714820036CF48208C42C4EF213)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/eXZt1Hg3SW6zGQ0ecYZazg/zh-cn_image_0000002812587366.png?HW-CC-KV=V1&HW-CC-Date=20261225T000229Z&HW-CC-Expire=31536000000&HW-CC-Sign=15A119DE80D78EF0CB5E9E6A4C42AA41CFC50CBA5826F7E837AC129E59CD85C2)
 
 ### 示例3（获取子组件FrameNode并设置相关属性）
 
@@ -705,7 +705,7 @@ struct CustomLayout {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/BzUXQulHQBaOZzzL5i2coQ/zh-cn_image_0000002810526202.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233100Z&HW-CC-Expire=31536000000&HW-CC-Sign=096198AB13D5B8404062AC9AF99539E2A7ACDBDCA1980BFA996F30BDCA42F331)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/iBTzUH5xSWqVl_yYTAvmDA/zh-cn_image_0000002812747370.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000229Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEFE6BAED1494E39F166A620D14C12BBDCB2D62B3E720A378679295C2CEBD574)
 
 ### 示例4（子组件超过父组件大小约束）
 
@@ -779,4 +779,4 @@ struct CustomLayoutText {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/U2HJWREVSHO0dFaqlILUhQ/zh-cn_image_0000002838486135.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233100Z&HW-CC-Expire=31536000000&HW-CC-Sign=B29E89DF6418B18CF267686209CEC33728D18161ECF9B86D936777ECB126BB0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/keeoRz2dTreTeA6AFha9KQ/zh-cn_image_0000002840747213.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000229Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EE2D6A2B5DED3405213E7167E28EB3D173FD0E04EA6FABE1B9A4F1AA2B7CBF7)

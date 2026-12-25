@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-acces
 title: 接入规范学习
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 接入规范学习
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:45+08:00
+scraped_at: 2026-12-25T08:00:37+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:aaa9512a7aaabf98bf64f4b18d4e4225f39a23b5bcde92a11d23d713711c0fe1
+content_hash: sha256:36293c85c50b794e2e2e8553531c2c655862ada0b4de5fa4c8e00d09847178ee
 ---
 
 为了确保用户获得良好的支付体验，Payment Kit制定了相关接入规范，请开发者遵照执行，具体要求（非强制性）如下：
@@ -22,4 +22,4 @@ content_hash: sha256:aaa9512a7aaabf98bf64f4b18d4e4225f39a23b5bcde92a11d23d713711
 1. 建议在应用的订单页或支付页内直接拉起华为支付收银台，不建议跳转空白页拉起收银台。
 2. 商户收银台展示数字人民币支付入口时，需与其他支付App在同一层级，建议不要隐藏数字人民币支付入口或满足一定条件后才在收银台页面展示。具体参考如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/MkwoqK2zRciKytf4JWSxUQ/zh-cn_image_0000002838484991.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=B31C4CB6AE341AAAC1DB512361B653128BBD0544E718669B2A7D941D721A5B1C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/-tqTX5HoSs-ol4FVXMzFDA/zh-cn_image_0000002840746055.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7FEC87E602C2BF7B3A9F659A135DFAA2D29129F5131EA1AF3CBD453742A221D)

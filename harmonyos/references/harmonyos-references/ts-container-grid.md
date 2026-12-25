@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: Grid
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > Grid
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:44+08:00
+scraped_at: 2026-12-25T08:02:15+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:4d4a2b46c2a6e0ac66eeaec19ffaa2238e27c59e792184bfcdf2b141f55404b1
+content_hash: sha256:aa1051e48f7391a1cef6bdd97237cc1ed7af12831d42c20f20a75813d4ace0e5
 ---
 
 网格容器，由“行”和“列”分割的单元格所组成，通过指定“项目”所在的单元格做出各种各样的布局。
@@ -88,7 +88,7 @@ Grid组件使用通用属性[clip12+](ts-universal-attributes-sharp-clipping.md#
 
 设置Grid的padding后，如果子组件部分位于Grid内容区且部分位于padding区域内，则会显示；如果子组件完全位于padding区域内，则不会显示。如下图所示，GridItem1显示，而GridItem2不显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/pbKdCv4dT5eGSS26YcP_Ow/zh-cn_image_0000002838525609.png?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B78ACA85D6ECB12375C8BB009697B198B106C9ADDABC6BA18808BDA58F15F3F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/ylkpHma4QbqG5dY6iXkAfw/zh-cn_image_0000002812586862.png?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CA967DCA41A7D9EFC3087561397CD8BF27CB18D4EBF719E26E230901CB1A56B)
 
 ### columnsTemplate
 
@@ -1225,7 +1225,7 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/dzKIpAEzSvC62eVjtO-upw/zh-cn_image_0000002810525706.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AB01207D50A94A1FB939A3057E742E992884B86E3D8D7A339339B8715F8B14E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/eUb53xE_R7eMWAU_hMIr0w/zh-cn_image_0000002812746866.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=D38A9B80E400046A342FAB975F697EAFB35F090EA1D3DA9548BE6BB24594923F)
 
 ### 示例2（可滚动Grid和滚动事件）
 
@@ -1374,7 +1374,7 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/QaAmJDsyRcaZGNjpt0IE3g/zh-cn_image_0000002838485639.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AC9288AA4D409736F56F69DDAD1643D575A85E906B514D11B058D183E724F99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/DtY7nSkcQDWkCX2eX1Nhmw/zh-cn_image_0000002840746707.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC466404BF23A513344EF9BE956A19A77E0E52507DD639243A474B07F769FDAC)
 
 ### 示例3（可滚动Grid设置跨行跨列节点）
 
@@ -1467,7 +1467,7 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/q_QT0ex0RKSdnm9D_E5J_g/zh-cn_image_0000002810365712.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=2573198D709A8571EA7E5ACBEAC4F319A7939793E5C89E3757E2ADD20CE676F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/NXltG3cTSLG4g6VePHFmqg/zh-cn_image_0000002840626719.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DB332452FBCD48EC024E05B27DEEA1AE9619D06A481660EC9F0D83CC0753D78)
 
 ### 示例4（Grid嵌套滚动）
 
@@ -1649,7 +1649,7 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/uDPZJFCNRvKO4Go49yURog/zh-cn_image_0000002838525611.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A0E1FEED1D6284677AE8CF5D9BA00CEFBF60B30DDF8100192B96DC85234F99B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/qxeHzwDpRta10BZ7O9oXgw/zh-cn_image_0000002812586864.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=08BCF38B81556A71B87455327A38A6C3E3FED53DE2D2BB917F9929AFA78618D4)
 
 ### 示例5（Grid拖拽场景）
 
@@ -1740,19 +1740,19 @@ struct GridExample {
 
 网格子组件开始拖拽：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/OeA71944SpK63ioIRQFsAw/zh-cn_image_0000002810525708.png?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=46C2CB0B33821AB651FE4D9D9A660BD3AF6B786728D1529BB744AF03E980AFC0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/6qFLb3LxTr25oKvyb4-KNA/zh-cn_image_0000002812746868.png?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB4ECE9BAC759EDD92921E0FCAF1FA7361AF9F9F97454B61333F0F0C4B1EE816)
 
 网格子组件拖拽过程中：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/-RFdEY-DQZCgLIx0PCSXUQ/zh-cn_image_0000002838485641.png?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA321EFED97995DC8FE3E6E10B359BD916F95228D92B88F00CA36798DFBDD826)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/AlkqBVwwRmifLUCVJ86G5Q/zh-cn_image_0000002840746709.png?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=28846F3B6814412E19F692E6BDC9760C19AF4686EED6CC88B2F7AE9757C7CF73)
 
 网格子组件1与子组件6拖拽交换位置后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/I7XCrMqlSwugYIKj7AxncQ/zh-cn_image_0000002810365714.png?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=4652546170C331798DC4345F7371399B467A23DA9859D751670BB3E640457B5C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/9m5IMWcaTL60GgR4SQtzMQ/zh-cn_image_0000002840626721.png?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=15DFC7E774FB113023ADA5BF269E47023D6FA71C3C1F00FBB981D6ED97567377)
 
 拖拽动画：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/Wjm_e9X8RZW2C0-NThVa6w/zh-cn_image_0000002838525613.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BCA6D7CE0038185FE17A872FCF714881B1CDBADF1C2C5B42BEF6FCAD6005996)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/FcsN10M5SX2IhXt1EJqkHQ/zh-cn_image_0000002812586866.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF9718691466ABB3C8C4FF6AC56C2839337885F9ADB6527A38ACEFD871B56F00)
 
 ### 示例6（自适应Grid）
 
@@ -1805,7 +1805,7 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/lahWbXQDTO-B9IBLO-BgZA/zh-cn_image_0000002810525710.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6C280D08F17258DC3E36EDE3986833F42AF9BA344882B092BE51C8FFA45B724)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/8f6jpq7ES_W4T2oYxIlw5A/zh-cn_image_0000002812746870.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E279A34F00AF31FE460D3E7238E1A380DA54D709D154FED5D4BE46FB8B34744)
 
 ### 示例7（双指缩放修改Grid列数）
 
@@ -1891,7 +1891,7 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/Bq6jJsLGQLWhejh_DZOKzA/zh-cn_image_0000002838485643.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D3BF05EA73E638CC53C42CB3F06A515CD78721EFE978C6F139600D295BE32AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/4Wr_YrDWTEKRDjJIOgYEuA/zh-cn_image_0000002840746711.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A964F70B9F21459A58E037C2E77A2950C248CEB6D9D15FF71CBAD0853A9DA9D)
 
 ### 示例8（设置自适应列数）
 
@@ -1961,7 +1961,7 @@ struct GridColumnsTemplate {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/P6SFs3MoQeupNKgSvBjEBQ/zh-cn_image_0000002810365716.png?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=37403342D2273ACF7A7A228EE27584DC9A964222045DB8AD07371CEDE35BE3DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/pS9wMQqoQVaiknoVF2KtWw/zh-cn_image_0000002840626723.png?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=517B5DDACA83717596F2EB64A949363DC8407E10F3E2FC63558E00A57CF968E4)
 
 ### 示例9（以当前行最高的GridItem的高度为其他GridItem的高度）
 
@@ -2030,7 +2030,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/VvgFH5KoS6G7TMyVH2dtvw/zh-cn_image_0000002838525615.png?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=743E75C80806631712E09B8BF5FA57FC53BFB9560CD546233220BE3532CFB09C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/GJixkaOFSTOM2SqkBBFCSg/zh-cn_image_0000002812586868.png?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=A912E9DAF470C20A480F6F5CB2BA0F346F6C2DE1C405253FFFC80242F3D90C84)
 
 ### 示例10（设置边缘渐隐）
 
@@ -2086,7 +2086,7 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/BSHWJshdTXa6btRSa-vPjg/zh-cn_image_0000002810525712.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=319E90CCAC024FC31A6B5A022AF32CF984EA0F338606EEFE14F8C51C1B27A24A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/HsG58mZWQ52tdxSi4UnWNA/zh-cn_image_0000002812746872.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=12C5843D3796D8BB2BDE820CAC0003712157497AC9AABEC89CBD9F6D583AAC5A)
 
 ### 示例11（单边边缘效果）
 
@@ -2141,7 +2141,7 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/t6GoLYLuQ4y5_JeyG9lJzQ/zh-cn_image_0000002838485645.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA572382CF695BCFE8E77518642C7B1F2CAF5E805A90ED5AECCF6FAAC67B2F45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/5OOKfNkwTeOkTq2dzqhUSA/zh-cn_image_0000002840746713.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=025C565A1701CF111DD102693BBBDF7F36A669FC98AA27542E49420AAC6C8FA2)
 
 ### 示例12（方向键走焦换行模式）
 
@@ -2227,7 +2227,7 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/1nzSpTzyRnmAECg1hH7ssA/zh-cn_image_0000002810365718.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A2917CC062979E5A1921D39944A9B8ED57447E31CC17A8E1C14A41A27056996)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/7mB6rN19R0KPOi1ZK6v-_w/zh-cn_image_0000002840626725.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C11337708D538862AAE0F60FE9804753795503D1216995EBB0385180BAB1959)
 
 ### 示例13（设置滚动事件）
 
@@ -2383,7 +2383,7 @@ struct GridScrollToIndexSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/tOChhAaWR6GXbUudxSy0sw/zh-cn_image_0000002838525617.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0CE1EDA37DEAB388EABA7931CFF8B643D717BF351D98A394E73D8A457503A43)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/QiTz206yQ02OI-GVQc4QJA/zh-cn_image_0000002812586870.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4C20A759A45DF87FCDCF83042A8F79F76E2FB6D45BAFC5FAAA1A4052B00B3C8)
 
 ### 示例15（实现Grid滑动选择）
 
@@ -2686,7 +2686,7 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/uEdFYtWvQTGrwcF5etkgWQ/zh-cn_image_0000002810525714.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=09FD1A36DEF56DFC4EFA926F77C34043A3F1468677F5F627387A02B4CFBA555E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/hTfuMd2eTXu8ABoWncH5GA/zh-cn_image_0000002812746874.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D81F9737C939A271569328EEC3CACFAEF48C540A4DE9F085F2AC306B84BC0DA)
 
 ### 示例16（实现GridItem自定义拖拽）
 
@@ -2956,7 +2956,7 @@ struct GridItemExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/A8jM9ovITse98LojHOK8XA/zh-cn_image_0000002838485647.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=E86ADF5E2EF889ADF84566CDAACC4547859FBBC4EFB081906CE17230CF8B1F77)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/7DOmiSosS3eMDlHsk8R6gA/zh-cn_image_0000002840746715.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=992E4CB75AD1F6202CDBA3CD5CE8C5A877287CDAD03338B4A0FCC3AC6147473C)
 
 ### 示例17（通过拖拽事件实现GridItem拖拽）
 
@@ -3028,7 +3028,7 @@ struct Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/FfdMa0FeQOOH6PsV8yOIeA/zh-cn_image_0000002810365720.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E53EFCEF9880B4CBECA206A94AB75BDF9E875AFC141E34072B31324E2DAB0B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/3GNgbwEaQba48_9CHf1dJQ/zh-cn_image_0000002840626727.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=094FABF7D6B5E0D85B3328288DB0F45CC5684663DAE7FD9F1365143C0CEABC97)
 
 ### 示例18（Grid组件基于断点配置列数）
 
@@ -3082,15 +3082,15 @@ struct GridExample {
 
 Grid宽度属于sm及更小的断点区间时显示2列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/3ChOgCHrSYquQu87V-hvaA/zh-cn_image_0000002838525619.png?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A8C0468BC80854FD49AF31294F9D899DAB332BB6EE4700C8C5412E7820E1F75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/pp3Uni-nTqCFMoghA3rt7w/zh-cn_image_0000002812586872.png?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE7A3764BFEFC42C4370E352F5D73022DC50EFC8329BCF322DF7B14C492B830A)
 
 Grid宽度属于md断点区间时显示3列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/RngdftvKRa-h1_1_hA4ZnQ/zh-cn_image_0000002810525716.png?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ACF9D1CA9BA55E8CFD77F8941E1000B51EB54C4E6265156AC958B3F0CC74C00)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/qd_JTyMHTjqzoLiHuH6rTQ/zh-cn_image_0000002812746876.png?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=63A2DE6240CE0AC64D6F64D839B0383344520313DB136FFEE8E1476AAC8973BA)
 
 Grid宽度属于lg及更大的断点区间时显示5列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/vK_Uzt9ZQGyfRoAfbjbFRg/zh-cn_image_0000002838485649.png?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDBD74976DD5AEC09415D36BBC24133BD433778565755B2C2DA6821997CA8434)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/kbPidyadRNOAJdoxpdGeJw/zh-cn_image_0000002840746719.png?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=77CAB5EE8C0278A89CBF30E3B42C78A46A112C99A5AB4154097144997D599486)
 
 ### 示例19（获取内容总大小）
 
@@ -3176,7 +3176,7 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Ew5NzrN3QrGxK2TQK6LVWQ/zh-cn_image_0000002810365722.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDFAFCE370110EE1CA5A8B538F54D787ABDDFBC4ED3F441C5328BF0351599ED7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/suwmf83USoyEh3tX-XiKAA/zh-cn_image_0000002840626729.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA71E9ED15FE9D568DACF204A460146BA1C7DB95E138E55845A8C11DF8B3A8BB)
 
 ### 示例20（设置多选聚拢动画）
 
@@ -3280,7 +3280,7 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/SV8wo9VaSyaZVQYHX9AMvw/zh-cn_image_0000002838525621.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8D80EDBAAA4BDC9B2735F435EF7979079B8187DD203A6CE719A00864EC7DAA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/TWWNc2fgSu223Y7t3x740Q/zh-cn_image_0000002812586874.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=B15615DD8A51717DE2352EED2A6E34AF074CDB13724C4C1EB91E64F8B697A73F)
 
 ### 示例21（设置滑动多选）
 
@@ -3377,7 +3377,7 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/I8ufmrALRZGRSte_28JDDw/zh-cn_image_0000002810525718.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=D54043A9AA29921E892BAF13AE3F68371D3AB31D511B4B5EF3CA0123565D7C64)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/cBTaLfgLTPqOaog0g41nLQ/zh-cn_image_0000002812746878.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB0C81BA92F7D4502B3DC8BF623C015CDA053980712F68CEA194B9B255D23CAC)
 
 ### 示例22（使用OnMove进行拖拽）
 
@@ -3590,4 +3590,4 @@ struct GridOnMoveExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/NC2zQS8KRpStY93f2HOIDA/zh-cn_image_0000002838485651.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=40D3ADBD690B049270538B1C7B6C7C643DDE078250583FDF6D614F0B0AB23642)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/VB-gdZ1sQ4u5ACaO4-R5qw/zh-cn_image_0000002840746721.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=331B85ACAAD189B25AE9DF858FF6CC24A6C2C1B84C54970EEC7314368E39150E)

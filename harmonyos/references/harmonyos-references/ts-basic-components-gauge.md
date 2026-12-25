@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Gauge
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 信息展示 > Gauge
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:55+08:00
+scraped_at: 2026-12-25T08:02:23+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:773246c94c44fe4ebe5a0600df7fb6615ebe803848c9c79e421bca9e196818d7
+content_hash: sha256:2e888a6ea3635105c370888fdba1f5105fed4dd887251e8554b79e1025f0b676
 ---
 
 数据量规图表组件，用于将数据展示为环形图表。适用于展示任务完成进度、性能指标、数据占比等场景，支持自定义颜色、起止角度、指针样式、阴影效果等多种视觉配置，能够直观地呈现数据状态，提升用户对数据的理解和交互体验。
@@ -382,7 +382,7 @@ struct Gauge1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/9eLm9N7qT4eLMQjOUDSlyg/zh-cn_image_0000002838485961.png?HW-CC-KV=V1&HW-CC-Date=20261218T233054Z&HW-CC-Expire=31536000000&HW-CC-Sign=810A94C00B32258AB1879D4E5A54B59120EED31747F43A0B3B9746017B6D5A76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/cmwv9UtXSxm0kQ6Ng83i5A/zh-cn_image_0000002840747039.png?HW-CC-KV=V1&HW-CC-Date=20261225T000221Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD353460CDAC936914667259FF0F01E675F51636BC511FE724F85451B6EAA773)
 
 ### 示例2（设置单色量规图）
 
@@ -426,7 +426,7 @@ struct Gauge2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/4BQ_wrEsT0OvEHPGMSeLpw/zh-cn_image_0000002810366034.png?HW-CC-KV=V1&HW-CC-Date=20261218T233054Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F70D079E0973475C28F5D7825EE149FDFBB5638FF2000E5504CCFACBD82FC10)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/rbcuiJ8EQ8-p36XTaDGnEQ/zh-cn_image_0000002840627047.png?HW-CC-KV=V1&HW-CC-Date=20261225T000221Z&HW-CC-Expire=31536000000&HW-CC-Sign=A38D73F3019E54720BF567EEF8A538D56D9D4326DBE35AF5D9E1B301DB889C1F)
 
 ### 示例3（设置定制说明区）
 
@@ -488,7 +488,7 @@ struct Gauge2 {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/DeMvdBJUQz60mrnyFhHZAg/zh-cn_image_0000002838525933.png?HW-CC-KV=V1&HW-CC-Date=20261218T233054Z&HW-CC-Expire=31536000000&HW-CC-Sign=60D510854DB509757085B7B5A5A3E499FCB3B15F4CEEAAD3DD45001B3BCF4F67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/UQ7y7MAnQ2WmXUMbsAqKcA/zh-cn_image_0000002812587192.png?HW-CC-KV=V1&HW-CC-Date=20261225T000221Z&HW-CC-Expire=31536000000&HW-CC-Sign=F174601596F2892B2E33F1B1400538CC6E1C1CF2498FFA812FABE80CAEA05A60)
 
 ### 示例4（设置辅助区）
 
@@ -543,7 +543,7 @@ struct Gauge4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/CN6fjSZJQ_G4vzpzMaWC6A/zh-cn_image_0000002810526030.png?HW-CC-KV=V1&HW-CC-Date=20261218T233054Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFF33EA26D954D72964A9410882157690ED028C46B00B27928CA97870970DAD4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/SYaGIMXGQEmpsdtiS5OnaA/zh-cn_image_0000002812747196.png?HW-CC-KV=V1&HW-CC-Date=20261225T000221Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F2BE1291E518A789D8DC393B49F9B06F0C91E9E10C18844E3C54D0F04193712)
 
 ### 示例5（设置最大最小值）
 
@@ -585,7 +585,7 @@ struct Gauge5 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/qW2f6iTBShqwZjHeN_4g9Q/zh-cn_image_0000002838485963.png?HW-CC-KV=V1&HW-CC-Date=20261218T233054Z&HW-CC-Expire=31536000000&HW-CC-Sign=5601A55FB96C58C62F1736CADCC54064A58AEF82BAD66C994658C11EC0FD82A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/7dvzHYsGQL-GVao4UyyOlA/zh-cn_image_0000002840747041.png?HW-CC-KV=V1&HW-CC-Date=20261225T000221Z&HW-CC-Expire=31536000000&HW-CC-Sign=0325F2B83C9D12EF76D31B3842AFC760612A811B5CFF4466B74201BD308B7988)
 
 ### 示例6（设置指针）
 
@@ -633,7 +633,7 @@ struct Gauge6 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/mxYXUJASStecTbjcAfq39g/zh-cn_image_0000002810366036.png?HW-CC-KV=V1&HW-CC-Date=20261218T233054Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB08783BAFB504C7A8C1C946EB616F576DB4999541FE4AD55966DD9643A13967)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/MfqbHSVkSG6PYHb937NC9A/zh-cn_image_0000002840627049.png?HW-CC-KV=V1&HW-CC-Date=20261225T000221Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FDCDAC66D909C194F5D317CFE0DBECB4C21342B6110B113B08B6998F136DED9)
 
 ### 示例7（设置起止角度）
 
@@ -673,7 +673,7 @@ struct Gauge7 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/lM3mWo1kQ12ShMRFjo1BIQ/zh-cn_image_0000002838525935.png?HW-CC-KV=V1&HW-CC-Date=20261218T233054Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B0663AD97ED4EA892C045E57647CEAEC23738F9602EF2E96D743C825E09E5A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/r5H1xX64TwaFlmHtcBMPJA/zh-cn_image_0000002812587194.png?HW-CC-KV=V1&HW-CC-Date=20261225T000221Z&HW-CC-Expire=31536000000&HW-CC-Sign=687195C5DB7672DBCC94EA68B6ED3DDDAEC3AD5B290A2688260085D940C246E7)
 
 ### 示例8（设置定制内容区）
 
@@ -756,7 +756,7 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/YUuxsQ-7SZOskVOyUkAaFw/zh-cn_image_0000002810526032.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233054Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D5FF117C792C8BA05187F2584B019A588FC891102492F505D2F9D14CE87CEC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/WkFF4Au-RGu0kwfrbxpeRQ/zh-cn_image_0000002812747198.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000221Z&HW-CC-Expire=31536000000&HW-CC-Sign=965997C6E7232F91965B008BF9D753AD3E73D8424B5DE9D36923E40BEFCC9905)
 
 ### 示例9（设置隐私隐藏）
 
@@ -787,7 +787,7 @@ struct GaugeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/3Kyjsb_nRsWjkrCCAKOiBg/zh-cn_image_0000002838485965.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233054Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2C12FCFFC25D975254C2F817CDB450D8C9634742FC1285D65091970A6786D45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/xU9tLd_PRVSuBPuIUKM9mQ/zh-cn_image_0000002840747043.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000221Z&HW-CC-Expire=31536000000&HW-CC-Sign=F97DF82064DF6DE9860AE25E6A310D39D1B451AC2D316220118CE4EF82110A1E)
 
 ### 示例10（设置自定义指针）
 
@@ -822,4 +822,4 @@ struct Gauge2 {
 </svg>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/DKxxEbiYQauf1uDymV12EQ/zh-cn_image_0000002810366038.png?HW-CC-KV=V1&HW-CC-Date=20261218T233054Z&HW-CC-Expire=31536000000&HW-CC-Sign=B125F08CF235FA2B3545400E573E51BA04E1621647AA0750536689A5582461A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/5UH9dj0zTBiJ5UNiYuRAug/zh-cn_image_0000002840627051.png?HW-CC-KV=V1&HW-CC-Date=20261225T000221Z&HW-CC-Expire=31536000000&HW-CC-Sign=10D82F0608E8AE0E837220E8A0DFF27A39CD87B66DF5BB821D9A911439D8ECE5)

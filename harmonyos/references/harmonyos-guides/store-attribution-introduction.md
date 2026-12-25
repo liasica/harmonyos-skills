@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/store-attribu
 title: 开发概述
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > 应用归因服务 > 开发概述
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:30+08:00
+scraped_at: 2026-12-25T08:00:24+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:c44df77e0d042b3b72d56d0963847195839d1c8aafac465982abb3616bbb9a2a
+content_hash: sha256:2aec0525398c7741d6b2f7b7e1dbe7b64c0aa26fc747e3f4fc9a1689df128d23
 ---
 
 应用归因服务是华为提供的不依赖用户标识符的端侧归因能力。
@@ -14,7 +14,7 @@ content_hash: sha256:c44df77e0d042b3b72d56d0963847195839d1c8aafac465982abb3616bb
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/eK9c1JwQSNe1UMOSHpab9g/zh-cn_image_0000002810364754.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232829Z&HW-CC-Expire=31536000000&HW-CC-Sign=507086089B77455D23D128DCBDC45E05F68F0595986E166915D8418C959FFDB4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/TQMJgS46TnelR2lOag8k1Q/zh-cn_image_0000002840625755.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DB46FB9B702312A34E4B39465F67D9226E53C5BAD8A3A924FD5FA9F112F30EE)
 
 业务流程中各任务描述如下：
 

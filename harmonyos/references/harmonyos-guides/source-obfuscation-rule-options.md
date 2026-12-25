@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfusc
 title: ArkGuard混淆配置选项
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard源码混淆工具 > ArkGuard混淆配置选项
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:07+08:00
-doc_updated_at: 2026-12-18
+scraped_at: 2026-12-25T07:59:16+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:36347202dd041f4dc2a0a2656096dff0b8f18e94019310a1aa7436f27ca6ecc7
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: Popup控制
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 弹窗控制 > Popup控制
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:40+08:00
+scraped_at: 2026-12-25T08:02:12+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:9c899ecc4efb0cd5762d539d06e96720734e67344e18e38359461e96e657868b
+content_hash: sha256:9c2bce647a1aed73e87df32ec21eb0f2d28a26812314a3d10de2f837ea1aa853
 ---
 
 为组件绑定Popup气泡，并设置气泡内容、交互逻辑和显示状态。
@@ -406,7 +406,7 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/vsdohMgEQ9aPWdB5O-Yasg/zh-cn_image_0000002810525620.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=049A6231A989134A199F99B32F639CCC618727325A4CFADE8F6A65944FBFD3E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Kh-kkDXbTN2-Bym68uNFIQ/zh-cn_image_0000002812746778.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=54790DB5F086A9F9B5CE0C333AD5882F5198270948DA5297F62B509D0B690B4A)
 
 ### 示例2（设置气泡的文本样式）
 
@@ -453,7 +453,7 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/dedMHD02TcSUEgqRW1_lcg/zh-cn_image_0000002838485553.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=18352CA1413F8EF01FD9D76CC37CF2A6006CA210C4768966C3B7B9BC8EDE7341)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/-Uy2ABTbTauidu786I82_Q/zh-cn_image_0000002840746621.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE67E64294348DF11B1FCBD874147A2A36F7C36B82DE9339201E5BD5704CDDAB)
 
 ### 示例3（设置气泡的样式）
 
@@ -501,7 +501,7 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/ZgqcPtYwT9u5Id0d36iB0A/zh-cn_image_0000002810365626.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FE1A5CA473DF9A9A8BC70B2BC8D6ACEA4F0D595E2617375EC67F35FF115B5A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/8gi-W4DiQKicKCGmVyrIJw/zh-cn_image_0000002840626631.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF94C3FB7D7F5E78CB438A60CE97BF46D35348A69F13681EC332806E19CAAB97)
 
 ### 示例4（设置气泡的动效）
 
@@ -571,7 +571,7 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/VcVN4Cs4TE-MdbH4CW7jlA/zh-cn_image_0000002838525525.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=E262F19FDBF893D652725853620BD0E7D6744F0B581C5CD3ECE76488F8B03C3F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/KXujpiPpT-S7hIjNuWbt5w/zh-cn_image_0000002812586776.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0C14899F175EB2A05CA760D0B238DBC05DF0BAD42F776014028823F0CB6F2A2)
 
 ### 示例5（为气泡添加事件）
 
@@ -626,7 +626,7 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/A2vW2mUeRQq_RvP7XIYk6A/zh-cn_image_0000002810525622.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBF802041F966B2920DC774A460A127346F7E8CD2E4B2D39957CD8A67AD19766)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/P4-wayQCToi-fAwIExCY5g/zh-cn_image_0000002812746780.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=21B01D8EE73E8DF1218DFC046FBBA673EB70ED58FEE2EE535944ACAC3EF3E047)
 
 ### 示例6（为气泡拦截退出事件）
 
@@ -684,7 +684,7 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/K1s9r6PKR9-HaPhS1gNzWQ/zh-cn_image_0000002838485555.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D5A8C886655FD232EAA217B2DE7CFE29B413591763C720AEBBCEE844DC6AF2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/d9r_P41-Qo6PTOdXy2LJbQ/zh-cn_image_0000002840746623.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=24E71F7AEC1CA5EACC79CA5C1546A1D4C37E32C29A5911F58F14EDC49DBE4B22)
 
 ### 示例7（为气泡内外描边设置线性渐变）
 
@@ -735,7 +735,7 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/mM0vhgkJQemVCaWwKN2bZQ/zh-cn_image_0000002810365628.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=21D91F71FA4D93839AC76431B251D57CB0D0C93D261AEDF73BF1BBDD198A9C9C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/8-r-rJlaTQWXLxfGL6MQPw/zh-cn_image_0000002840626633.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FFC74896EB11B71D2E6CC4902BA4546A88C0D82F9193BD714F993050C24B171)
 
 ### 示例8（设置气泡避让绑定的组件模式）
 
@@ -768,7 +768,7 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/DdmrKi1lRA2yfnj3Sb95ew/zh-cn_image_0000002838525527.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=844FF7770BD48B2B7318649CB45FCCA48D7F4149608E25952C794FECC59FB4B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/VuMZ4tzkRPqgts3sehu8wg/zh-cn_image_0000002812586778.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=95CF9F6C8EAD514AF4F0D154FECD45179651B30E88839C9BF9E29B39FC55AED7)
 
 ### 示例9（设置Popup的沉浸光感视觉效果）
 
@@ -819,11 +819,11 @@ struct PopupExample {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/aKICzUnAQFm8vVihpYQW1Q/zh-cn_image_0000002810525624.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=25179FDC7D45A3CD459C2C89D6A5D76929E397243F9B213B140CB13FC5F28123)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/Vp8Jxvs2T_miHxm6RGJkuA/zh-cn_image_0000002812746782.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD850E2B85E94841DFFB04E7F015D29DA142C24CC379532C378053109C36C343)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/D6b95PnJSHa4IHIoRqs9lw/zh-cn_image_0000002838485557.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C6B82B6A02285E430A116960F1775E025A565E3EE9D57F9319C0C87EBE1E71B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/WuU_AhIOT6y3fLzWe9L51g/zh-cn_image_0000002840746625.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=709D848BBE9AD4A0F28E16D718FBC17A93DB5D1A405CBD74735258959A65A59F)
 
 ### 示例10（自定义气泡背景效果参数）
 
@@ -895,7 +895,7 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/VFTuPjRzSGmYgVmW_D8Vwg/zh-cn_image_0000002810365630.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB58E3FB7CBC426A1B7BB119D8F0E47E408EEB66BD5D3E93E2E91A8631F25BE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/dkjHF8k3RUizevpnw-lXlQ/zh-cn_image_0000002840626635.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=B11145A61F69CEB033EEB272EB5BCA69BA85B987BFC8E34EB8E2715A86EEEB15)
 
 ### 示例11（设置气泡的显示层级模式）
 
@@ -957,4 +957,4 @@ struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/WOHZFZeuS3WQ2WEvUe7t_Q/zh-cn_image_0000002838525529.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=23BD499EB120C69EEBA744F860B1D7DB7B4B42D0AA89E5B4B59F797CE02741FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/kcIDMroaTVuT7e2OFzsvXg/zh-cn_image_0000002812586780.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=958C1189F22DEB7BCD1A6829BB47571E84E4F44C86763CCFC1A6F2833535A7C7)

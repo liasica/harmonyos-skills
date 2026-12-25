@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesec
 title: TrustedAuthentication（数字盾服务）
 breadcrumb: API参考 > 系统 > 安全 > Device Security Kit（设备安全服务） > ArkTS API > TrustedAuthentication（数字盾服务）
 category: harmonyos-references
-scraped_at: 2026-10-27T07:42:15+08:00
-doc_updated_at: 2026-10-26
-content_hash: sha256:8b4043b998fe0e26e7b457c09c25e8706a87386bc8f26a1ac3049b3ad348a89a
+scraped_at: 2026-12-25T08:03:29+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:49922d9fd335c9aabf7000f70d1c62d3ab23b8e9072def62a123310aa45ca3cb
 ---
 
 本模块提供数字盾密码创建、修改、删除、交易认证，开通生物特征（3D人脸/指纹）交易认证能力、生物特征交易认证，密钥信息导入导出相关接口，金融应用可以使用对应接口，支撑数字盾业务开发。
@@ -93,7 +93,8 @@ try {
     image: buffer as ArrayBuffer,
     title: "开通数字盾",
   }
-  const authToken = await trustedAuthentication.enableTrustedAuthentication(challenge, passwordInfo, label);
+  const authInfo: trustedAuthentication.AuthInfo = await trustedAuthentication.enableTrustedAuthentication(challenge, passwordInfo, label);
+  hilog.info(0x0000, TAG, `authID: ${authInfo.authID}`);
 } catch (err) {
   let e: BusinessError = err as BusinessError;
   hilog.error(0x0000, TAG, 'enableTrustedAuthentication failed: %{public}d %{public}s', e.code, e.message);
@@ -815,7 +816,7 @@ try {
  const remainTimes = await trustedAuthentication.getRemainAuthTimes(authID);
 } catch (err) {
   let e: BusinessError = err as BusinessError;
-  hilog.error(0x0000, TAG, 'getRemainAuthTimesfailed: %{public}d %{public}s', e.code, e.message);
+  hilog.error(0x0000, TAG, 'getRemainAuthTimes failed: %{public}d %{public}s', e.code, e.message);
 }
 ```
 
@@ -871,7 +872,8 @@ const TAG = 'TrustedAuthenticationJsTest';
 
 try {
  const authID: bigint = 1687413472599354502n;
- const remainTimes = await trustedAuthentication.disableTrustedBioAuthentication(authID, trustedAuthentication.AuthType.AUTH_TYPE_FACE);
+ await trustedAuthentication.disableTrustedBioAuthentication(authID, trustedAuthentication.AuthType.AUTH_TYPE_FACE);
+ hilog.info(0x0000, TAG, 'unbind biometric authentication success');
 } catch (err) {
   let e: BusinessError = err as BusinessError;
   hilog.error(0x0000, TAG, 'disableTrustedBioAuthentication: %{public}d %{public}s', e.code, e.message);

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-
 title: 容器断点 (ContainerReader)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 组件布局 > 构建布局 > 容器断点 (ContainerReader)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:13+08:00
+scraped_at: 2026-12-25T07:59:20+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:84a5abdc9b7692545c62928948c79cc6b5baf2fb67966970594e3044edb90207
+content_hash: sha256:a194b79846230ce9a1a7006a2fe98f6e2f8177c29a12511e5de89166ee3b5f28
 ---
 
 容器断点组件[ContainerReader](../harmonyos-references/ts-container-containerreader.md)是ArkUI提供的一种响应式布局解决方案，从API版本26.0.0开始，允许开发者基于容器尺寸而非窗口尺寸实现自适应布局。与传统的窗口断点相比，容器断点提供了更细粒度的布局控制能力，使得组件能够在不同的容器尺寸下呈现不同的布局效果。
@@ -63,7 +63,7 @@ struct Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/OhPGn6DDTx-t7JZFYBAqng/zh-cn_image_0000002810523390.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=94C16C394577A19706024A0778CF4B0E77CA30D2BF1DA779132A4F4FDF014779)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/_z8ih-geRO6yJL4N74iNvA/zh-cn_image_0000002812744544.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=288EEA4833E9E0DA5E0771C38DAE5D68547EA0C50FE52BCBE133303ABB793DC4)
 
 [ContainerReader](../harmonyos-references/ts-container-containerreader.md)作为Flex、Row或Column的子组件使用时，会优先为非ContainerReader类型的子组件测算尺寸，再结合父容器剩余空间与开发者设置为ContainerReader组件分配空间。这在固定内容与自适应内容并存的场景中较为适用。
 
@@ -105,7 +105,7 @@ struct Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/pu2fMsKZTd2_YNE1XeUBdA/zh-cn_image_0000002838483323.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=39EC0E1D822D1CF8D485D353A72561CB222D9198ABEEABD0766565597C5BE3FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/CJWn8QssT8CDrg9s73YsWg/zh-cn_image_0000002840744389.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC2D28719B07592FCD6616F8E50F9D338F1BB932FB9E545F898871096C2F0B57)
 
 当Flex、Row或Column容器中有多个[ContainerReader](../harmonyos-references/ts-container-containerreader.md)子组件时，按开发者书写顺序第一个ContainerReader会撑满剩余空间，此时其余ContainerReader组件的主轴大小为0。但开发者可以通过layoutWeight属性使多个ContainerReader平分剩余空间。
 
@@ -169,7 +169,7 @@ struct Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/MWXwQZT2Rjq0lkQ01AVJqA/zh-cn_image_0000002810363396.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=D14369A61CB00E58FAA79C145E6DC653D95F73B5AEF24515A5916CAC3DC3B362)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/1B8yRqWQQvek5L-6oDsoZA/zh-cn_image_0000002840624395.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=5164E16750C269B63F32AA0F5C85423195BC95C603CE8C9E4E0BFF6955D8CB98)
 
 ## 约束与限制
 
@@ -310,7 +310,7 @@ ContainerReader的主要接口和属性包括ContainerReader和breakpointConfig�
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/JfJsUK6MRy2ePg47_3r3fA/zh-cn_image_0000002810523390.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFE0263229054C12AB79B0BCA218B74B74A7C1420FC5629AF5A5D5B7D632AE5D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/XXaYxgKCT8a6j3R-IanA3g/zh-cn_image_0000002812744544.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=A284AF7959C923E9B7FF4C1B09246690E2712FEA72D90464FFDD84B76A1F7A4F)
 
 ## 实现独立断点
 
@@ -373,7 +373,7 @@ struct MultiContainerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/UKZnzlwvT3-sy1__j8rvcw/zh-cn_image_0000002838523295.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6E0CE102A4BB8DFDD7A9ACC91AADCC9F70F141BEE560E57CE168949E99E8E39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/TjwjXTw2TD6YWVyUWUCObw/zh-cn_image_0000002812584544.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E5C7DEA81C504811B02A053733EC43DD8868F2A9D8D622516FBC7F909363937)
 
 ## 网格组件根据自身容器断点设置列数
 
@@ -450,7 +450,7 @@ struct GridBreakpointExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/2zA0LzyHQ7imcpx4Z-IRxg/zh-cn_image_0000002810523392.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AB0F7A953581F3AA13340B650E4F49E5A4CCB254C24D34038EFE8A13685E4B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/8JbgXfTzQhOSCBa_J8rUYw/zh-cn_image_0000002812744546.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=20F4F627D4A397057A0049BF87B9A69D9FE685CA66F2227D2A08EB0143626DC0)
 
 ## 自定义组件根据容器断点自适应布局
 
@@ -521,7 +521,7 @@ struct AdaptiveCardExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/4vQ3AnzaQE6-iaUhD_n3rw/zh-cn_image_0000002838483325.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0C953123E062AE76612D5F57119007E93E965073588237E9164C42BE5887FA8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/FXaDnaR0TBKBKqph8OmMjw/zh-cn_image_0000002840744391.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6A338B0AC2500D632887B6AF22DDDE13BE84EB24811C25E1126AF6F75812B59)
 
 ## 左右分栏布局自适应
 
@@ -638,8 +638,8 @@ struct SplitLayoutExample {
 
 窄屏时上下排列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/TWmJ9UiOQdqyP5Yy214q5Q/zh-cn_image_0000002810363398.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6D3527FF729B435D72053D1B38584E93CF021E77117C0CB3475D0103A73AB59)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/d0qX52sySvOfMOimf3NCKg/zh-cn_image_0000002840624397.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3B31FFFBCB6F4B86DC4D2B59941B8548D28E7553D920394F93502A17828370C)
 
 宽屏时左右排列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/L8rD7ucxQBmghSQtiJGJDA/zh-cn_image_0000002838523297.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D288159EA01E664C097DC81C629E469505F18687C4CCBCC041E1C93921F2D0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/NVcOBoE3TD6cmcSWk-dmRQ/zh-cn_image_0000002812584546.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BC4B7BFBA19857151C382E909E219FE701C1CB8C4DBB4D456E16C8424AE671F)

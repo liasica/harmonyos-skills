@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-share-7
 title: 碰一碰分享提示暂无可用打开方式
 breadcrumb: FAQ > 应用服务开发 > 内容分享服务（Share Kit） > 碰一碰分享提示暂无可用打开方式
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:48+08:00
-doc_updated_at: 2026-07-30
+scraped_at: 2026-12-25T08:08:09+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:121402d76bbb9dffdf160da5af1087406fe8436c8016743a346fbe92ce07630d
 ---
 

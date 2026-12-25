@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-servic
 title: calendar
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > JS服务卡片UI组件 > 基础组件 > calendar
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:15+08:00
+scraped_at: 2026-12-25T08:02:41+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:d308d6ffb21ed06f163f1c6db9c27888c2074b788fd8d412bf187f7d19120367
+content_hash: sha256:e81f948ac06b6caced69461283b46ef08b0ef7b8033bcfd8cb1f7e89aeff4184
 ---
 
 日历组件，用于呈现日历界面。
@@ -196,4 +196,4 @@ calendardata示例：
 
 **4\*4卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/AvKO7Z6XRzmJ4DVvfOGmfQ/zh-cn_image_0000002838526469.png?HW-CC-KV=V1&HW-CC-Date=20261218T233114Z&HW-CC-Expire=31536000000&HW-CC-Sign=B54AC5D7301D008C8E08088254CFC1C78B1C5AE484C9839CC0363D9558D45183)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/O_A9WhCgTs2-oNyZwdnVog/zh-cn_image_0000002812587730.png?HW-CC-KV=V1&HW-CC-Date=20261225T000240Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF5F5076C99D7C5009CCD78988974046BC23BB2AA971EF70C6C8621690D2B7FF)

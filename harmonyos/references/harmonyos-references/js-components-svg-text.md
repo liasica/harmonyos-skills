@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: text
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > svg组件 > text
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:11+08:00
+scraped_at: 2026-12-25T08:02:38+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:f7de22beeee8bc686208bcb44fb3e1da0c6e3eafaa2a4e5623b3c75852b4e8d1
+content_hash: sha256:8122005094df84503e84571165ab23990a1005b55564caf4f2e13fef83dcb5de
 ---
 
 文本，用于呈现一段信息。
@@ -76,7 +76,7 @@ content_hash: sha256:f7de22beeee8bc686208bcb44fb3e1da0c6e3eafaa2a4e5623b3c75852b
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/qg-cBvXyR9GBXoXPJVjWfw/zh-cn_image_0000002838486315.png?HW-CC-KV=V1&HW-CC-Date=20261218T233111Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F223708567DD17603B03AC616F1566C4E9DFD813A86934B7048744B623B2055)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/4E0H0iqtTTSnYkniw2UNqA/zh-cn_image_0000002840747393.png?HW-CC-KV=V1&HW-CC-Date=20261225T000238Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DE7FEC818EB15408766ABE712C5952F365F2A84EC08950CEEAF497CE66C48AA)
 
 属性动画示例
 
@@ -105,7 +105,7 @@ content_hash: sha256:f7de22beeee8bc686208bcb44fb3e1da0c6e3eafaa2a4e5623b3c75852b
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/X7PxWAk7SF-O2S3SvY8vfw/zh-cn_image_0000002810366388.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233111Z&HW-CC-Expire=31536000000&HW-CC-Sign=2587F36A0788474DC1B61A988ADDD965B7FCF405DDA21E8C3E0443FE94054ED2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/x33gw6jhQgyfSmorosrNKA/zh-cn_image_0000002840627405.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000238Z&HW-CC-Expire=31536000000&HW-CC-Sign=660BE6FF7F23567F0F8C581FF102B7783F42215793AABAF920ADC06BF3327D45)
 
 ```html
 <!-- xxx.hml -->
@@ -120,7 +120,7 @@ content_hash: sha256:f7de22beeee8bc686208bcb44fb3e1da0c6e3eafaa2a4e5623b3c75852b
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/xTJt_B1qR8O_GzA866f2xQ/zh-cn_image_0000002838526287.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233111Z&HW-CC-Expire=31536000000&HW-CC-Sign=51C4C2325BB9DF38A749A5364D96A08DCB02C264625B171251C440ADD965B0E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/kbPDhc51SBaytsJp82jO_g/zh-cn_image_0000002812587548.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000238Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD2D7C48C7BF2F43A1692D761226285A92F5A947B26C9C8EC8721BFACC73B1A3)
 
 ```html
 <!-- xxx.hml -->
@@ -139,4 +139,4 @@ content_hash: sha256:f7de22beeee8bc686208bcb44fb3e1da0c6e3eafaa2a4e5623b3c75852b
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Xkv8PtB6QDu99gPoHroJjg/zh-cn_image_0000002810526384.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233111Z&HW-CC-Expire=31536000000&HW-CC-Sign=79627632FFD9A17BFA81CC95AC8A34854C1E9D6F1952F5D28951C0B9233A074C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/QEzA4Az-RYuJ45m1M6GGSQ/zh-cn_image_0000002812747552.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000238Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BAD96BE8D00F912F233DC180625730D4FAFCCD74E18CFF1830CC5F56A0DBB62)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 组件可见区域变化事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 组件变化事件 > 组件可见区域变化事件
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:36+08:00
+scraped_at: 2026-12-25T08:02:09+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:55ced035e82901bf3646c4c27749703c7c3d518c119c31ba02fa76ea105dc8f6
+content_hash: sha256:67ea75a911efef3511954aad7d0f725e62a3e972e0ec7849b59f216845950096
 ---
 
 组件可见区域变化事件是组件在屏幕中的显示区域面积变化时触发的事件，提供了判断组件是否完全或部分显示在屏幕中的能力，适用于广告曝光埋点之类的场景。
@@ -357,7 +357,7 @@ struct ScrollExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/ZRrnyQz7RLqsydRPHgIStQ/zh-cn_image_0000002810525544.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=72A946AD7100282EDB14D6D79E14716BA60A17BE0729FA98B4E3BA980334CC0E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/-KDASTu4STm9ywx_oiknWA/zh-cn_image_0000002812746702.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D3A96FC0379314B5FD883BCDD33334309AC1A1FD7432D65D0E71D9E6742DAFA)
 
 ### 示例3 (设置measureFromViewport子组件超出父组件显示)
 
@@ -470,4 +470,4 @@ struct OnVisibleAreaChangeSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/XjZEMVxJTBSEenznqn0vgw/zh-cn_image_0000002838485477.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=3751006EC381FFF8C066AEDFDCE8E7BCA907AE2384A81323A5E7B669809DB988)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/JTkpAmB4TM67YaitRWkjHQ/zh-cn_image_0000002840746543.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=3663441967E91818179B35D33077AC3AB76D0ED09742C2C101E0259194456C38)

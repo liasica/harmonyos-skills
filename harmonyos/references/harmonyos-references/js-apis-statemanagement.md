@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.arkui.StateManagement (状态管理)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.StateManagement (状态管理)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:17+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:ec39431fc64b574c22fb31129787c9aca8a2ee09ebb3755743357fa6be429e2f
+scraped_at: 2026-12-25T08:02:02+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:90c90d62e7bf5f9192b3ca8433c466096d8ccc23b349fba4c14a6c6d36548890
 ---
 
 状态管理模块具备应用数据存储、持久化管理以及UIAbility（包含用户界面的应用组件）数据存储能力，同时覆盖环境状态、工具和UI状态同步等场景，从而帮助开发者简化状态管理逻辑，提升应用的响应能力和数据一致性。
@@ -1165,9 +1165,9 @@ static addMonitor(target: object, path: string | string[], monitorCallback: Moni
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 130000 | The target is not a custom component instance or V2 class instance. |
-| 130001 | The path is invalid. |
-| 130002 | monitorCallback is not a function or an anonymous function. |
+| 130000 | addMonitor failed because the target is illegal. The target must be an instance of @ObservedV2 (with at least one @Trace inside) or @ComponentV2. |
+| 130001 | addMonitor failed because path must be string or Array of string. |
+| 130002 | addMonitor failed because the monitorFunc is illegal, monitorFunc must be function or but cannot be an anonymous function. |
 
 **示例：**
 
@@ -1242,9 +1242,9 @@ static clearMonitor(target: object, path: string | string[], monitorCallback?: M
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 130000 | The target is not a custom component instance or V2 class instance. |
-| 130001 | The path is invalid. |
-| 130002 | monitorCallback is not a function or an anonymous function. |
+| 130000 | clearMonitor failed because the target is illegal. The target must be an instance of @ObservedV2 (with at least one @Trace inside) or @ComponentV2. |
+| 130001 | clearMonitor failed because path must be string or Array of string. |
+| 130002 | clearMonitor failed because the monitorFunc is illegal, monitorFunc must be function or but cannot be an anonymous function. |
 
 **示例：**
 

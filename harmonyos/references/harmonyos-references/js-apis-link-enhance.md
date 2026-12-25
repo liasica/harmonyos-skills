@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-l
 title: "@ohos.distributedsched.linkEnhance (增强连接)"
 breadcrumb: API参考 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > ArkTS API > @ohos.distributedsched.linkEnhance (增强连接)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:00+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:11a8ef451ac4f6e7cfa32027be380ea90b0734a414a2c9724de6cd09d98de631
+scraped_at: 2026-12-25T08:03:43+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:bf66ae54dab12c18ab1071bbfe6e4ccd564f7c6b6670ef94286fe2262bbef601
 ---
 
 linkEnhance模块提供高效的蓝牙连接和数据传输功能，增强设备间连接的稳定性。使用多通道合并算法解决传统蓝牙连接不稳定、连接数量受限等问题，提升跨设备数据传输能力，改善用户使用体验。
@@ -83,7 +83,7 @@ try {
 
 createConnection(deviceId: string, name: string): Connection
 
-作为客户端的设备创建连接对象。创建Connection对象后，订阅on('connectResult')，然后调用connect()方法向服务端设备发起连接，连接成功后，可通过sendData()发送数据，当连接不需要使用，可调用close()销毁连接对象释放资源。
+作为客户端的设备创建连接对象。创建Connection对象后，订阅connectResult事件，然后调用connect()方法向服务端设备发起连接，连接成功后，可通过sendData()发送数据，当连接不需要使用，可调用close()销毁连接对象释放资源。
 
 **需要权限**：ohos.permission.DISTRIBUTED\_DATASYNC
 
@@ -195,7 +195,7 @@ try {
 
 stop(): void
 
-使用完服务时，调用stop停止服务，停止后可以调用start重新开启服务。
+使用完服务时，调用stop()停止服务，停止后可以调用start()重新开启服务。
 
 **需要权限**：ohos.permission.DISTRIBUTED\_DATASYNC
 
@@ -295,8 +295,8 @@ on(type: 'connectionAccepted', callback: Callback<Connection>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | string | 是 | 事件回调类型，支持的事件为'connectionAccepted'，收到对端连接，触发该事件。 |
-| callback | Callback<[Connection](js-apis-link-enhance.md#connection)> | 是 | 回调函数，用于接收服务端连接事件。回调参数connection为建立连接的连接对象，类型为[Connection](js-apis-link-enhance.md#connection)。 |
+| type | string | 是 | 事件回调类型，支持的事件为connectionAccepted，收到对端连接，触发该事件。 |
+| callback | Callback<[Connection](js-apis-link-enhance.md#connection)> | 是 | 注册的回调函数，参数为连接对象[Connection](js-apis-link-enhance.md#connection)。收到对端连接，触发该事件。 |
 
 **错误码：**
 
@@ -352,8 +352,8 @@ off(type: 'connectionAccepted', callback?: Callback<Connection>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | string | 是 | 事件回调类型，支持的事件为'connectionAccepted'，收到对端连接，触发该事件。 |
-| callback | Callback<[Connection](js-apis-link-enhance.md#connection)> | 否 | 注册的回调函数，参数为连接对象[Connection](js-apis-link-enhance.md#connection)。 需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。 |
+| type | string | 是 | 事件回调类型，支持的事件为connectionAccepted，收到对端连接，触发该事件。 |
+| callback | Callback<[Connection](js-apis-link-enhance.md#connection)> | 否 | 注册的回调函数，参数为连接对象[Connection](js-apis-link-enhance.md#connection)。收到对端连接，触发该事件。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。 |
 
 **错误码：**
 
@@ -409,7 +409,7 @@ on(type: 'serverStopped', callback: Callback<number>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | string | 是 | 事件回调类型，支持的事件为'serverStopped'，底层服务异常时触发。 |
+| type | string | 是 | 事件回调类型，支持的事件为serverStopped，底层服务异常时触发。 |
 | callback | Callback<number> | 是 | 注册的回调函数，当底层服务异常停止时触发，number为返回的错误码。 |
 
 **错误码：**
@@ -466,7 +466,7 @@ off(type: 'serverStopped', callback?: Callback<number>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | string | 是 | 事件回调类型，支持的事件为'serverStopped'，底层服务异常时触发。 |
+| type | string | 是 | 事件回调类型，支持的事件为serverStopped，底层服务异常时触发。 |
 | callback | Callback<number> | 否 | 注册的回调函数，当底层服务异常停止时触发，number为返回的错误码。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。 |
 
 **错误码：**
@@ -533,7 +533,7 @@ try {
 
 connect(): void
 
-创建Connection对象成功后，在客户端执行，向服务端设备发起连接，最大连接个数限制为10。建议先通过on('connectResult')注册回调监听，再调用本方法获取连接结果，连接成功后，可通过sendData()发送数据，当连接不再使用时调用disconnect() 断开连接。
+创建Connection对象成功后，在客户端执行，向服务端设备发起连接，最大连接个数限制为10。建议先注册connectResult事件的回调监听，再调用本方法获取连接结果，连接成功后，可通过sendData()发送数据，当连接不再使用时调用disconnect() 断开连接。
 
 **需要权限**：ohos.permission.DISTRIBUTED\_DATASYNC
 
@@ -803,8 +803,8 @@ on(type: 'connectResult', callback: Callback<ConnectResult>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | string | 是 | 事件回调类型，支持的事件为'connectResult'，完成connect()调用，触发该事件。 |
-| callback | Callback<[ConnectResult](js-apis-link-enhance.md#connectresult)> | 是 | 注册的回调函数。 |
+| type | string | 是 | 事件回调类型，支持的事件为connectResult，完成connect()调用，触发该事件。 |
+| callback | Callback<[ConnectResult](js-apis-link-enhance.md#connectresult)> | 是 | 注册的回调函数。完成connect()调用，触发该事件。 |
 
 **错误码：**
 
@@ -859,8 +859,8 @@ off(type: 'connectResult', callback?: Callback<ConnectResult>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | string | 是 | 事件回调类型，支持的事件为'connectResult'，完成connect()调用，触发该事件。 |
-| callback | Callback<[ConnectResult](js-apis-link-enhance.md#connectresult)> | 否 | 注册的回调函数。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。 |
+| type | string | 是 | 事件回调类型，支持的事件为connectResult，完成connect()调用，触发该事件。 |
+| callback | Callback<[ConnectResult](js-apis-link-enhance.md#connectresult)> | 否 | 注册的回调函数。完成connect()调用，触发该事件。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。 |
 
 **错误码：**
 
@@ -915,7 +915,7 @@ on(type: 'disconnected', callback: Callback<number>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | string | 是 | 事件回调类型，支持的事件为'disconnected'，连接被动断开或底层异常断开时，触发该事件。 |
+| type | string | 是 | 事件回调类型，支持的事件为disconnected，连接被动断开或底层异常断开时，触发该事件。 |
 | callback | Callback<number> | 是 | 注册的回调函数，连接被动断开或底层异常断开时触发，number为返回的错误码。 |
 
 **错误码：**
@@ -968,7 +968,7 @@ off(type: 'disconnected', callback?: Callback<number>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | string | 是 | 事件回调类型，支持的事件为'disconnected'，连接被动断开或底层异常断开时，触发该事件。 |
+| type | string | 是 | 事件回调类型，支持的事件为disconnected，连接被动断开或底层异常断开时，触发该事件。 |
 | callback | Callback<number> | 否 | 注册的回调函数，连接被动断开或底层异常断开时触发，number为返回的错误码。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。 |
 
 **错误码：**
@@ -1024,8 +1024,8 @@ on(type: 'dataReceived', callback: Callback<ArrayBuffer>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | string | 是 | 事件回调类型，支持的事件为'dataReceived'，收到数据时，触发该事件。 |
-| callback | Callback<[ArrayBuffer](../harmonyos-guides/arraybuffer-object.md)> | 是 | 回调函数，用于接收对端设备发送的数据。回调参数data为接收到的数据，类型为ArrayBuffer。 |
+| type | string | 是 | 事件回调类型，支持的事件为dataReceived，收到数据时，触发该事件。 |
+| callback | Callback<[ArrayBuffer](../harmonyos-guides/arraybuffer-object.md)> | 是 | 回调函数，用于接收对端设备发送的数据。回调参数data为接收到的数据，类型为ArrayBuffer。收到数据时，触发该事件。 |
 
 **错误码：**
 
@@ -1079,8 +1079,8 @@ off(type: 'dataReceived', callback?: Callback<ArrayBuffer>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | string | 是 | 事件回调类型，支持的事件为'dataReceived'，收到数据时，触发该事件。 |
-| callback | Callback<[ArrayBuffer](../harmonyos-guides/arraybuffer-object.md)> | 否 | 回调函数，用于接收对端设备发送的数据。回调参数data为接收到的数据，类型为ArrayBuffer。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。 |
+| type | string | 是 | 事件回调类型，支持的事件为dataReceived，收到数据时，触发该事件。 |
+| callback | Callback<[ArrayBuffer](../harmonyos-guides/arraybuffer-object.md)> | 否 | 回调函数，用于接收对端设备发送的数据。回调参数data为接收到的数据，类型为ArrayBuffer。收到数据时，触发该事件。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。 |
 
 **错误码：**
 

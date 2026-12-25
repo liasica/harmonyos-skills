@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-recordi
 title: 使用AVRecorder录制视频(ArkTS)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(ArkTS) > 录制 > 使用AVRecorder录制视频(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:17+08:00
+scraped_at: 2026-12-25T08:00:14+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:373c613852ed807b8f5815e960b72860b4e7140775f9ca5c5922a90f8abf9826
+content_hash: sha256:ab1d482fc82e52c0be91a55ad1e15d91cbc9c2ad3f3fca146c3a835a0c49b853
 ---
 
 当前仅支持[AVRecorder](media-kit-intro.md#avrecorder)开发视频录制，集成了音频捕获，音频编码，视频编码，音视频封装功能，适用于实现简单视频录制并直接得到视频本地文件的场景。
@@ -16,7 +16,7 @@ content_hash: sha256:373c613852ed807b8f5815e960b72860b4e7140775f9ca5c5922a90f8ab
 
 **图1** 录制状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/JcqDUdYfTtqiBIUEcFAYTA/zh-cn_image_0000002810524520.png?HW-CC-KV=V1&HW-CC-Date=20261218T232816Z&HW-CC-Expire=31536000000&HW-CC-Sign=F550D4E8EFAD6AFA0E5B1881CCD33EC862241AE3E0C4C3E7242D27788FE5A6F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/WImuQnBCTbq8quXZYX9h5A/zh-cn_image_0000002812745672.png?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2B7673F727C4C69E9CC0E025330BDD1C628B5BE917F31A85F79C09C41D56696)
 
 状态的详细说明请参考[AVRecorderState](../harmonyos-references/arkts-apis-media-t.md#avrecorderstate9)。
 

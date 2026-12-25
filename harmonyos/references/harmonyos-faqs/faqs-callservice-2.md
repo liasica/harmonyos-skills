@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-callservic
 title: 为什么企业来电显示中的"陌生号码与信息识别"页面设计两个按钮
 breadcrumb: FAQ > 应用服务开发 > VoIP通话服务（Call Service Kit） > 为什么企业来电显示中的"陌生号码与信息识别"页面设计两个按钮
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-07-30
+scraped_at: 2026-12-25T08:08:06+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:ae2f54a25760c3dae466700158543faa8a7e109584f80f9df50bf511d70a2c72
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-machine-le
 title: 拉起智能体对话框，通过queryText预设的问题没生效如何解决
 breadcrumb: FAQ > AI功能开发 > 机器学习 > 拉起智能体对话框，通过queryText预设的问题没生效如何解决
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:59+08:00
-doc_updated_at: 2026-07-09
+scraped_at: 2026-12-25T08:08:33+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:ccb3303386ae031de4f07a957e1c774f1508b626c83948e2a5aa2766ea8b419e
 ---
 

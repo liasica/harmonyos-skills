@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 全屏模态转场
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 模态转场设置 > 全屏模态转场
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:39+08:00
+scraped_at: 2026-12-25T08:02:13+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:ef5ab520b9f2baf78efaf58128bddefbb29cc0bf0cbae34e9755fcb11333e8b4
+content_hash: sha256:99ba1ceb38e0f2b1f77a7599fb8235291df084d0e92c46f13805b666a7e93704
 ---
 
 通过bindContentCover属性为组件绑定全屏模态页面，在模态页面显示和隐藏时可通过设置转场参数（ModalTransition或TransitionEffect）显示过渡动效。
@@ -197,7 +197,7 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/N-R4jbW3Qz-wO1mRyhjonA/zh-cn_image_0000002838525545.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DC8EFFE7150F0C71AF8B032A5322DF24FEA82AE87EF38A0B55306657F8B7FB0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/I9_weJsFTWWyTtHU92ecJg/zh-cn_image_0000002812586796.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=43BAA0255FEAA5FFBBCBB7F5E580651FCC947D49315A9CFBC8AD41905425C182)
 
 ### 示例2（自定义转场动画）
 
@@ -311,7 +311,7 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/A8mmefaIQaifRnTgmkdCbQ/zh-cn_image_0000002810525642.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ACCE7DF4EF78028C74A4DA1088251BAA1BE66989604B0E420B5B0B232EFA3F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/Z4qfOb8BTj6o--Ao46G_FA/zh-cn_image_0000002812746802.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0B8978995E03E7987EC58F91D3CB4A69EB9552233AFDAF4372BDA6F7D95E6EC)
 
 ### 示例3（上下切换转场）
 
@@ -409,7 +409,7 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/fHqubw8HTFSLQAQnXfvTtQ/zh-cn_image_0000002838485575.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=CED9A1BCB8BE4E54FCDB9BCC59DE1DA377D89AFA55EC702460B97A276CE888C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/vryFT_w3S_OPL5MNfufbtQ/zh-cn_image_0000002840746643.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E694786C23E25156B994409B32B808840FE4B3FD788117041266C709EEA78B5)
 
 ### 示例4（透明度渐变转场）
 
@@ -508,7 +508,7 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/hP0AlYt9RMKQfjJqKf0E4w/zh-cn_image_0000002810365648.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FE4B34CD41B6DB952214875905429121EB67A3D3733E51F124D7E59931D87A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/3zZTLQdGTDGIJFGQ0-D2sQ/zh-cn_image_0000002840626653.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=E41879F71D343CFF746EA62E7255202C40A66A2BC634BE037BAC5BCE944D50CB)
 
 ### 示例5（设置不同效果的自定义转场）
 
@@ -626,7 +626,7 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/aABI1JhTSASGKfZnFEfYxg/zh-cn_image_0000002838525547.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF583F5C9CF4DC3450D42027B357992F8D4E2CD732A034298E88FDBCD5C989A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/LPvZjQrCQHe2LZDyg99guQ/zh-cn_image_0000002812586798.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC61169881EBB10487BF5E16B0CFF3E4E270AD1AF8BB705C5C544C0C53D1D47B)
 
 ### 示例6（设置全屏模态适配安全区）
 
@@ -689,4 +689,4 @@ struct SafeAreaController {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/TG_DTHqKT7i89HGXf5gbZg/zh-cn_image_0000002810525644.png?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1B00AF96DB7CD354ADA175F65EB06CA8610D9A66815382A03354EB8901A98A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/Ui9tCTrsRVOVMLcvDtMQHQ/zh-cn_image_0000002812746804.png?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=B699513275CE825EA96261145C89B7EB40757D11CC21E3DFAA19C91DA0D43664)

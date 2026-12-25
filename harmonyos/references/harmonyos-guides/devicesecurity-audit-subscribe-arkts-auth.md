@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 订阅阻断类事件
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 安全审计 > 多客户端订阅场景 > 订阅阻断类事件
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:42+08:00
+scraped_at: 2026-12-25T07:59:44+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:3fe53289d19b4e3e90ed6f50ae8321d33804abfaa15aa42288dab809e68f2f14
+content_hash: sha256:ed77b2429269f99d02b8034517f29522382a660ab1c3fa375a2d841a02ba07e7
 ---
 
 ## 场景介绍
@@ -31,7 +31,7 @@ content_hash: sha256:3fe53289d19b4e3e90ed6f50ae8321d33804abfaa15aa42288dab809e68
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/wWS9DUl8SCGoFuGqXL-2HQ/zh-cn_image_0000002810524244.png?HW-CC-KV=V1&HW-CC-Date=20261218T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B655B30983E0834007022FD53B91DF309A4FFA9AF193039F242EB149FFDAE26)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/0hi9uHYUR-qHd9UYq1IX_A/zh-cn_image_0000002812745394.png?HW-CC-KV=V1&HW-CC-Date=20261224T235944Z&HW-CC-Expire=31536000000&HW-CC-Sign=6701959FBDC05B80FA15DC97AB3597EA245C6FF99104DE65AE254960478B0DB0)
 
 **流程说明：**
 

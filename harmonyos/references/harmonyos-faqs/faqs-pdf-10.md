@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-pdf-10
 title: PdfView组件如何实时显示编辑后的PDF文件
 breadcrumb: FAQ > 应用服务开发 > PDF文档解析服务（PDF Kit） > PdfView组件如何实时显示编辑后的PDF文件
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-08-12
+scraped_at: 2026-12-25T08:08:05+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:7e4a653e649d16c8040300537e1f9e5cb423924e57b7f38eec867480efed47fa
 ---
 

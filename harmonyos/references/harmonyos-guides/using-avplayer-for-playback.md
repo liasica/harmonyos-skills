@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-avplaye
 title: 使用AVPlayer播放音频(ArkTS)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(ArkTS) > 播放 > 使用AVPlayer播放音频(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:17+08:00
+scraped_at: 2026-12-25T08:00:13+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:4321d94e5c77209aa680a0ef223360e0f3c28e8381541fc25b7314514b00d827
+content_hash: sha256:3c7341783ada201c6f4904715b7aeddc29eed1ad107b00ae35ececfb7f738dc6
 ---
 
 使用[AVPlayer](media-kit-intro.md#avplayer)可以实现端到端播放原始媒体资源，本开发指导将以完整播放一首音乐作为示例，向开发者讲解AVPlayer音频播放相关功能。如需播放PCM音频数据，请使用[AudioRenderer](using-audiorenderer-for-playback.md)。
@@ -16,7 +16,7 @@ content_hash: sha256:4321d94e5c77209aa680a0ef223360e0f3c28e8381541fc25b7314514b0
 
 **图1** 播放状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/jegJxIzTTRedHGi326afHw/zh-cn_image_0000002838484451.png?HW-CC-KV=V1&HW-CC-Date=20261218T232816Z&HW-CC-Expire=31536000000&HW-CC-Sign=3648C67BB69A146E52E1F6BBFCA75EA9C0832FE47E6B97BDF23FD005189D5E83)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/bK00vCftRP6d-jvR_3fzDA/zh-cn_image_0000002840745513.png?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=C59AC60724C34D765EE352789B3EAB401661C547D65546A0BB770F3CF43AA8CD)
 
 状态的详细说明请参考[AVPlayerState](../harmonyos-references/arkts-apis-media-t.md#avplayerstate9)。当播放处于prepared / playing / paused / completed状态时，播放引擎处于工作状态，这需要占用系统大量的运行内存。当客户端暂时不使用播放器时，调用reset()或release()回收内存资源，做好资源利用。
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-contacts-ki
 title: 查询联系人信息常见问题
 breadcrumb: FAQ > 应用服务开发 > 联系人服务（Contacts Kit） > 常见问题 > 查询联系人信息常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-27T10:51:41+08:00
-doc_updated_at: 2026-11-26
+scraped_at: 2026-12-25T08:08:09+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:a1f68e5d24ab3663dfbd5b482a678a2c3b861a106ef3f122e5d5c1427d84d5c6
 ---
 

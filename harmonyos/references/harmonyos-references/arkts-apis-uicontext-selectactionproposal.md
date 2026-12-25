@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (SelectActionProposal)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (SelectActionProposal)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:25+08:00
+scraped_at: 2026-12-25T08:02:01+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:10ad0588cccace459ad1b941ed1d571271657e2f2a3da6266c1c522324c708d5
+content_hash: sha256:f15fb04d29bb5d821e16452b5eab3f23d7b3e655a2c3a56c4fa3cbad2fadfd29
 ---
 
 智慧手势选中动作处理。当通过[registerMonitor](arkts-apis-uicontext-smartgesturecontroller.md#registermonitor)接口动态自定义智慧手势行为时，设置返回值[Class (GestureHandlingResolution)](arkts-apis-uicontext-gesturehandlingresolution.md)的selectedProposal为该类型对象，会使目标组件被选中。
@@ -102,4 +102,4 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/ZfLsSkDmS7-QGakIOhDj_A/zh-cn_image_0000002810365464.png?HW-CC-KV=V1&HW-CC-Date=20261218T233025Z&HW-CC-Expire=31536000000&HW-CC-Sign=84DDA785443AF089D9ED16188E7B198D31B0715CC8C9188627A31C0E95314934)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/CyMQmGIBTQOVeanNqU5UJg/zh-cn_image_0000002840626467.png?HW-CC-KV=V1&HW-CC-Date=20261225T000201Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C12D430B30B392E5A3C483F6016199FCCF49646EB632C8F811F346547D291E7)

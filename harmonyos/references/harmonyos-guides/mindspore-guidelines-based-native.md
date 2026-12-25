@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/mindspore-gui
 title: 使用MindSpore Lite实现图像分类 (C/C++)
 breadcrumb: 指南 > AI > MindSpore Lite Kit（昇思推理框架服务） > 使用MindSpore Lite实现图像分类 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:01+08:00
+scraped_at: 2026-12-25T08:00:50+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:f11485b51250687599206adb697a4191cfeb160b01f535e4e53afeb8ee7e5bca
+content_hash: sha256:8bcabff99aa04b84f766b7c5124f6ffcd696f102614e5f8e2fcefdaf8a025d1f
 ---
 
 ## 场景说明
@@ -563,9 +563,9 @@ struct Index {
 
 在设备上，点击photo按钮，选择相册中的一张图片，点击确定。在图片下方显示此图片占比前4的分类信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/-wHU21mZTa6TWTqP_iSHHA/zh-cn_image_0000002810365358.png?HW-CC-KV=V1&HW-CC-Date=20261218T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C31A7A2B559EFAD31775A0FA7FEAC6ADFCB8BF6E328276331683FCF2A86B919) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/CPpUzRc0T0WxKeYmG4DyBA/zh-cn_image_0000002838525255.png?HW-CC-KV=V1&HW-CC-Date=20261218T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=12F7AD8F5D65E946EB28DD0A2E6128D21FF915C56B3DE1B25B902892F31B5AD5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/NM5BQwo-SpyoEBLJpZ3j9A/zh-cn_image_0000002840626359.png?HW-CC-KV=V1&HW-CC-Date=20261225T000050Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CDE5C63EC6022037792115C138B5AE288F459181A75E5CA6E093158451D1EE0) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/uNbX7p1sSyujapolAhku1Q/zh-cn_image_0000002812586502.png?HW-CC-KV=V1&HW-CC-Date=20261225T000050Z&HW-CC-Expire=31536000000&HW-CC-Sign=84FDC3C2FACCC78F2133CAFC34B9CF647861947227C9E6001BDCC9C83DD90EA8)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/-_l2V9BYRtGU8gxY8S31_w/zh-cn_image_0000002810525352.png?HW-CC-KV=V1&HW-CC-Date=20261218T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=E75BDE03AF25D6F9AFE39439A1F9E19B8E5AFCB87C92410A8DE1AAF74DEAF693) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/TbfZV8aWRs-PUiyo5A8zrQ/zh-cn_image_0000002838525257.png?HW-CC-KV=V1&HW-CC-Date=20261218T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6C9DC7277FB725732E32040074F9A1EEDE2158D7CA79FA048187EE9F63C0618)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/VFPQgguRTW6Uy8APRUl1YQ/zh-cn_image_0000002812746508.png?HW-CC-KV=V1&HW-CC-Date=20261225T000050Z&HW-CC-Expire=31536000000&HW-CC-Sign=F026F029E230F0B41FD528C4E0AE7948C6DF3EFA1D6BE83B13F10AC3A0D16EFA) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/3oZ5zhJ3R96IHh4iV93Bbg/zh-cn_image_0000002812586504.png?HW-CC-KV=V1&HW-CC-Date=20261225T000050Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7D49062714282C99E90E781AD2A4B7817C05369C5F3331A00EB12E912AF53DC)
 
 ## 示例代码
 

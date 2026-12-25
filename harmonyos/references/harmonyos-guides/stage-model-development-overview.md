@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/stage-model-d
 title: 应用模型概述
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用模型 > 应用模型概述
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:26:58+08:00
+scraped_at: 2026-12-25T07:59:07+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:1ffe6502f2a3101ed2c6e2e2a90ecc6f989d64437265437bbc5126ef05bccba9
+content_hash: sha256:2e9bfeeb2147681c10d9b3962e3cce10ae154e766c021c510a2bbee8e8174fbb
 ---
 
 ## 应用模型简介
@@ -27,7 +27,7 @@ Stage模型支持多个应用组件共享同一个ArkTS引擎实例，以及应�
 
 **图1** Stage模型概念图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/ZoLLd27ER7ep4gYPRaXlAQ/zh-cn_image_0000002810522944.png?HW-CC-KV=V1&HW-CC-Date=20261218T232657Z&HW-CC-Expire=31536000000&HW-CC-Sign=C14424A07BA2B4C96246C93562D8FAC415BE2E9504A67841300CE07580BD20D7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/DwZtTxn7RM6kXWxOzVB1sQ/zh-cn_image_0000002812744102.png?HW-CC-KV=V1&HW-CC-Date=20261224T235907Z&HW-CC-Expire=31536000000&HW-CC-Sign=59C894F4C481454D0581D2767C83030681FDD7AC56ED1DBD10349600C3069A00)
 
 * [AbilityStage](abilitystage.md)
 
@@ -101,7 +101,7 @@ Stage模型支持多个应用组件共享同一个ArkTS引擎实例，以及应�
 
 **图2** Stage模型构成要素
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/npNpHHeFSuC1hnB7E5eisA/zh-cn_image_0000002838482879.png?HW-CC-KV=V1&HW-CC-Date=20261218T232657Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF488618B0B3BC4D8E390B2D695D47819A570EC1CEE2C9D4A8536798DFD93BAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/TePnlPLJTb6vTUAi1xi57w/zh-cn_image_0000002840743945.png?HW-CC-KV=V1&HW-CC-Date=20261224T235907Z&HW-CC-Expire=31536000000&HW-CC-Sign=2075A066EFE1AA17E76256460183BFE7AC6F3E8771C157AF9EED32D89486CD89)
 
 **开发阶段** ：需要通过Stage模型提供的应用组件（UIAbility组件和ExtensionAbility组件）开发应用功能，并在应用的配置文件（app.json5和module.json5）中注册应用的相关信息。
 

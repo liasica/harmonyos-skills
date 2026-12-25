@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-command-li
 title: ohpm-repo私有化后删除上传包及审核上传包步骤
 breadcrumb: FAQ > DevEco Studio > 命令行工具 > ohpm-repo私有化后删除上传包及审核上传包步骤
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-27
+scraped_at: 2026-12-25T08:08:29+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:61ecf99f5b36a8ac852b2d5191b2df933acb07d7d87d6b0511655616462de152
 ---
 

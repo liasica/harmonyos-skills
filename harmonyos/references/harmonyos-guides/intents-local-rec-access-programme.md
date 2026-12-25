@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-local
 title: 接入方案
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 位置推荐方案 > 接入方案
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:00+08:00
+scraped_at: 2026-12-25T08:00:49+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:48a316bbf925ffb6555b5bde854fc9b7f0792122a9d327d08d349f3257c3c22e
+content_hash: sha256:5847234f67b4527d2a69e1da709480d41a0294c7ccc871766ebecb0d58c02659
 ---
 
 ## 方案概述
 
 位置感知推荐能力支持开发者云侧共享位置信息与关联推荐的内容，结合实时位置、设备状态与习惯标签完成系统智慧决策，在小艺建议智慧推荐更符合用户诉求的内容信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/-REuRFaGRSe00S6_rr6rVQ/zh-cn_image_0000002810365318.png?HW-CC-KV=V1&HW-CC-Date=20261218T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B903DF15FA82F6C2118D2D44D29D952AFA32327EA5F81A063F44DBED233D78B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/vMPE72OZQCm2VMAtodcQRw/zh-cn_image_0000002840626319.png?HW-CC-KV=V1&HW-CC-Date=20261225T000049Z&HW-CC-Expire=31536000000&HW-CC-Sign=939BBB53BE42192BD4BF11BF7D88CCA33519927583D9E9D64BB78C8B4CC87E66)
 
 ## 开通近场服务权限
 

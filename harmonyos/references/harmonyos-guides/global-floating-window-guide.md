@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/global-floati
 title: 全局悬浮窗开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口类型 > 全局悬浮窗开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:15+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:02f283e119978f836b5478347d39263f645ebe55eb2cb928594631bd32f3ea5d
+scraped_at: 2026-12-25T07:59:29+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:d12fa668ab6b0ddb29bc2cb2187e4976a115b1c58347a6fc1ad0b44ac85f3214
 ---
 
 ## 场景介绍
@@ -62,17 +62,14 @@ content_hash: sha256:02f283e119978f836b5478347d39263f645ebe55eb2cb928594631bd32f
        return;
      }
      console.info('Succeeded in moving the window.');
-     if (!floatWindowClass) {
-       console.error('float_windowClass is null');
+   });
+
+   floatWindowClass.resize(600, 900, (err) => {
+     if (err?.code) {
+       console.error(`Failed to change the window size. Cause code: ${err.code}, message: ${err.message}`);
        return;
      }
-     floatWindowClass.resize(600, 900, (err) => {
-       if (err?.code) {
-         console.error(`Failed to change the window size. Cause code: ${err.code}, message: ${err.message}`);
-         return;
-       }
-       console.info('Succeeded in changing the window size.');
-     });
+     console.info('Succeeded in changing the window size.');
    });
    ```
 3. 加载显示全局悬浮窗的具体内容。

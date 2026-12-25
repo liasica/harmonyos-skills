@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-deliverin
 title: 权益发放
 breadcrumb: 指南 > 应用服务 > IAP Kit（应用内支付服务） > 商品购买 > 消耗型/非消耗型商品购买 > 权益发放
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:40+08:00
+scraped_at: 2026-12-25T08:00:33+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:7f3050e1e4f7518b0ed648d6505fdb58192d6af9e50fec7b46155589a725649a
+content_hash: sha256:65822c2610496395c6e40f41b1e745124c5d1f98bcc7302eb79830eabf73fa97
 ---
 
 ## 场景介绍
@@ -26,7 +26,7 @@ content_hash: sha256:7f3050e1e4f7518b0ed648d6505fdb58192d6af9e50fec7b46155589a72
 
 ### 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/FBRbj15XSiK1clDhFr20bg/zh-cn_image_0000002810364904.png?HW-CC-KV=V1&HW-CC-Date=20261218T232839Z&HW-CC-Expire=31536000000&HW-CC-Sign=829B485B29E0BB3960AF85E27EA000B4F6B759EC5262610CE99726E45F15252D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/CsvCte_sSwap50KfZeiCdw/zh-cn_image_0000002840625905.png?HW-CC-KV=V1&HW-CC-Date=20261225T000033Z&HW-CC-Expire=31536000000&HW-CC-Sign=030EF8B0F8AB278C8B16551B5902CF9BD08D9E5F88B3331FE2EAB2E52843022E)
 
 1. 应用客户端向IAP Kit发起[queryPurchases](../harmonyos-references/iap-iap.md#iapquerypurchases)请求，查询用户已购买但未确认发货的订单信息。
 2. IAP Kit返回[PurchaseData](../harmonyos-references/iap-data-model.md#purchasedata)列表。[PurchaseData](../harmonyos-references/iap-data-model.md#purchasedata)为JWS格式的字符串，承载了相关的订单信息。

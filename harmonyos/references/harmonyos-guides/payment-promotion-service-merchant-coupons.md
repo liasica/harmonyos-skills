@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-promo
 title: 商家券场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 运营工具 > 商家券场景
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:46+08:00
+scraped_at: 2026-12-25T08:00:38+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:67abbc230e69cb6234e49f372097de7c886ac4a3f36c45da63c475116182b426
+content_hash: sha256:aad28b30d7cbade8e34cc537b1df804950477a69797a7bc6eaec2283718ba7af
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:67abbc230e69cb6234e49f372097de7c886ac4a3f36c45da63c47511618
 
 用户在华为钱包卡包可见的商家券样式（参考下图，商家自定义）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/t2dIrRK6R_ep3u56kM6oEg/zh-cn_image_0000002810365088.png?HW-CC-KV=V1&HW-CC-Date=20261218T232846Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D48369CCA6B4A604B2C6DB885F5ECED08ED5D79D002059508099C8CEB463305)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/yzT55w6xQFWYQG7o7jZ3Kg/zh-cn_image_0000002840626089.png?HW-CC-KV=V1&HW-CC-Date=20261225T000038Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE174155D3F643CEABE3CBB966BE27C28304FDE746A7A4F651788DFFDB506DF1)
 
 ## 接入前置条件
 
@@ -78,7 +78,7 @@ content_hash: sha256:67abbc230e69cb6234e49f372097de7c886ac4a3f36c45da63c47511618
 
 如果系统对商家券Code无特殊要求，则使用随机Code模式（HWPAY\_MODE），华为在代发商家券时，随机生成券码给用户发券，发券成功后会回调通知本次发券所使用的券码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Ec49Su4TQBqzLbAeYgIhmw/zh-cn_image_0000002838524987.png?HW-CC-KV=V1&HW-CC-Date=20261218T232846Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F56FB4A0F6273538532C506041AFD6E94A0005C569ED7828431483DA271D3B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/ZWUicNmFTk2TmvA3_IqxpQ/zh-cn_image_0000002812586234.png?HW-CC-KV=V1&HW-CC-Date=20261225T000038Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C62457FDC4B68E16509DC7B15DCBB2B3443DA74E1F5417463454406775F85F4)
 
 **券批次管理**
 
@@ -124,7 +124,7 @@ content_hash: sha256:67abbc230e69cb6234e49f372097de7c886ac4a3f36c45da63c47511618
 
 如果华为商家券系统中对商家券Code有特殊要求，希望华为流量场景代发券时使用自有券码，则在创建券批次时选用MERCHANT\_UPLOAD模式，并把自有券码通过[上传券预存Code](../harmonyos-references/payment-api-common-promotion-service-merc-coup-coupbatch-upload.md)接口同步到华为商家券系统。华为商家券系统在代发商家券时，随机选取已上传的券码给用户发券，发券成功后会回调通知本次发放所使用的券码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/WSzB6GfPQ0WyQRh2rbbLpQ/zh-cn_image_0000002810525084.png?HW-CC-KV=V1&HW-CC-Date=20261218T232846Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2D875169DD7A361F6A14E18B75609F3F81DC860249F943941E79D681536F460)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/y4Rrzd7NRoKaD0nO0mQN1Q/zh-cn_image_0000002812746238.png?HW-CC-KV=V1&HW-CC-Date=20261225T000038Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1C940886DF9307AE1845BBCE69212062C2EB90881B4595D4F2B10549019F1B9)
 
 **券批次管理**
 
@@ -154,7 +154,7 @@ content_hash: sha256:67abbc230e69cb6234e49f372097de7c886ac4a3f36c45da63c47511618
 
 如果系统对商家券Code有特殊要求，仅希望在华为流量场景中展示用户在自有应用中领取到的券，则使用商户平台发券和指定券Code（MERCHANT\_API）模式，在调用“发放优惠券”接口时，把券码同步到华为商家券系统。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/dRbzicHlSK6Umqr11LfZQg/zh-cn_image_0000002838485017.png?HW-CC-KV=V1&HW-CC-Date=20261218T232846Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA639E00DD51226561C1C723607522FDE26E63CED3F6BCDA33C469A6D74802C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/V-5plD7MTaqehjWcXXl1SQ/zh-cn_image_0000002840746081.png?HW-CC-KV=V1&HW-CC-Date=20261225T000038Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A7BFB563E83A82666D04BEB65CF54E1E8409D1E4D23E68F7F5BA4E21BB8B857)
 
 **券批次管理**
 

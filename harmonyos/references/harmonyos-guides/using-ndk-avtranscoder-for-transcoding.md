@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-ndk-avt
 title: 使用AVTranscoder实现音视频转码(C/C++)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(C/C++) > 视频转码 > 使用AVTranscoder实现音视频转码(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:18+08:00
+scraped_at: 2026-12-25T08:00:15+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:fff6977a25b17df1d30f0654fb1ca487757f04272c8de65bce4f462bd99035c8
+content_hash: sha256:7fe148099645d49dc6597becb7add9ec32332dd94ad7d8132e1f67919621b8d6
 ---
 
 从API version 20开始支持使用NDK接口（C/C++）实现音视频转码。
@@ -16,7 +16,7 @@ content_hash: sha256:fff6977a25b17df1d30f0654fb1ca487757f04272c8de65bce4f462bd99
 
 **图1** 转码状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/_FYT7xwoSn6N9xej4CP0vQ/zh-cn_image_0000002810364548.png?HW-CC-KV=V1&HW-CC-Date=20261218T232818Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D8B7EE7BAFD28057193F42298F37B5AD12F4865F809D839A158168B9782B2C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Z8InyAnJTGuflIQ0usvknw/zh-cn_image_0000002840625549.png?HW-CC-KV=V1&HW-CC-Date=20261225T000014Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B975FB18F06404FBC281A2F49D553C404ED2AE91EB3AFF1FA056AC07A0587DC)
 
 状态的详细说明请参考[OH\_AVTranscoder\_State](../harmonyos-references/capi-avtranscoder-base-h.md#oh_avtranscoder_state)。
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-healthserv
 title: 运动健康服务授权及取消授权失败问题
 breadcrumb: FAQ > 应用服务开发 > 运动健康数据服务（Health Service Kit） > 运动健康服务授权及取消授权失败问题
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:47+08:00
-doc_updated_at: 2026-10-27
+scraped_at: 2026-12-25T08:08:18+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:33c608bae78dc8ac3bd4aa90c8f55e20b964c515d4b2f05623b2abae1fb7a363
 ---
 

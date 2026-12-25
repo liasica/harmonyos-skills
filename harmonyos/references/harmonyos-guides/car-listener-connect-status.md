@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/car-listener-
 title: 监听HiCar的连接状态
 breadcrumb: 指南 > 系统 > 硬件 > Car Kit（车服务） > 获取HiCar连接状态 > 监听HiCar的连接状态
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:56+08:00
+scraped_at: 2026-12-25T07:59:57+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:5f32d593f338be4b2b1672eedda69227b5ef09e412f5a362b84fbfd992cc83c6
+content_hash: sha256:5f412bbd0f21fe23dcaf587499d1808fae3ffd7741a8a58c31e1dcebd6e7530f
 ---
 
 ## 场景介绍
 
 生态应用可以通过监听智慧出行连接状态接口获取连接信息，适配HiCar业务（如：应用流转）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/v_MrboZGQySROHwgwFk8hQ/zh-cn_image_0000002810524346.png?HW-CC-KV=V1&HW-CC-Date=20261218T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED63C168C3A7964C0B7CC9CD7291A88C31A09C76726C25275B63D49B8E85C308)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/aRvZ7FthTBGIaFWdJ8DTow/zh-cn_image_0000002812745498.png?HW-CC-KV=V1&HW-CC-Date=20261224T235956Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEF26321661281DF5E5E6DFCB2022D9F6BB44F131FFFE9932BA5FAC9FA6622C3)
 
 ## 接口说明
 
@@ -25,7 +25,7 @@ content_hash: sha256:5f32d593f338be4b2b1672eedda69227b5ef09e412f5a362b84fbfd992c
 
 ## 开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/vfF0fDd2TMGOUTcz5IDTXA/zh-cn_image_0000002838484279.png?HW-CC-KV=V1&HW-CC-Date=20261218T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BEBED3841E24677B8F37565437AC8DA013DBA4009130081340270A780C28250)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/0dmEpjw4ScCyAybZ3j_E9Q/zh-cn_image_0000002840745341.png?HW-CC-KV=V1&HW-CC-Date=20261224T235956Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF6B0CA62F92CB58E79936BEDB2B6D79248E0E8E6EC370641B88A5B7D76E05D3)
 
 ## 开发步骤
 

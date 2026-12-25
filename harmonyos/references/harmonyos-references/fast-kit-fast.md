@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-kit-
 title: FAST
 breadcrumb: API参考 > 系统 > 基础功能 > FAST Kit（算法加速服务） > C API > 模块 > FAST
 category: harmonyos-references
-scraped_at: 2026-12-19T07:32:59+08:00
+scraped_at: 2026-12-25T08:04:08+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:ab6c4c5fad9f4963539d24b8ff8e94efe856ee705f29a8775865264e5ecb5646
+content_hash: sha256:cfbe84eee0831e9ec10f4881f5958acf051d637c61b6555e406ba05d0b60c353
 ---
 
 ## 概述
@@ -297,7 +297,7 @@ typedef struct FAST_Poly FAST_Poly
 
 **描述**
 
-定义稀疏格式多项式的数据结构。多项式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/TRUiOyTcTbqsOECCLmKIMA/zh-cn_image_0000002838526589.png?HW-CC-KV=V1&HW-CC-Date=20261218T233257Z&HW-CC-Expire=31536000000&HW-CC-Sign=B54E21A3D8D908A4FE7B6141EA7DA7262C94F8DC132C2F2E064B4C47E187F119)由系数数组coeff和指数数组pow共同描述，且需按指数升序排列。
+定义稀疏格式多项式的数据结构。多项式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/yA2GG_0GT46QqG6K7ryy3Q/zh-cn_image_0000002812587850.png?HW-CC-KV=V1&HW-CC-Date=20261225T000406Z&HW-CC-Expire=31536000000&HW-CC-Sign=75EE560CEDBE216B85EFF96BF85F33E4AFCFC4A9154DB951C5AB7E2C6FBD50C7)由系数数组coeff和指数数组pow共同描述，且需按指数升序排列。
 
 **起始版本：** 26.0.0
 
@@ -755,7 +755,7 @@ const uint32_t FAST_MAX_FFT_LOG2N = 16;
 
 **描述**
 
-FFT支持的最大点数N对应的以2为底的对数值。即FAST\_MAX\_FFT\_LOG2N=![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/7OOij4nxSe6o8bHjfOJ84w/zh-cn_image_0000002810526686.png?HW-CC-KV=V1&HW-CC-Date=20261218T233257Z&HW-CC-Expire=31536000000&HW-CC-Sign=36FEE311F300104E1E1ADB3C18EED571A2283B2254403E59DAE6D9ABB2EBA8A7)，其中N为FFT支持的最大点数，例如该值为16时，最大点数为65536。
+FFT支持的最大点数N对应的以2为底的对数值。即FAST\_MAX\_FFT\_LOG2N=![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/4VQg98XkTR2sU-Uz-TzRxg/zh-cn_image_0000002812747854.png?HW-CC-KV=V1&HW-CC-Date=20261225T000406Z&HW-CC-Expire=31536000000&HW-CC-Sign=536915E3A4B6410C8D7CDB48804EFFCD99AFA32D891CEA749ACA0DCC2917F532)，其中N为FFT支持的最大点数，例如该值为16时，最大点数为65536。
 
 **起始版本**：26.0.0
 

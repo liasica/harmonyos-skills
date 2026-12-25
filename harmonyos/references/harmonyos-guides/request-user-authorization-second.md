@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/request-user-
 title: 再次向用户申请授权
 breadcrumb: 指南 > 系统 > 安全 > 程序访问控制 > 应用权限管控 > 申请应用权限 > 再次向用户申请授权
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:34+08:00
+scraped_at: 2026-12-25T07:59:38+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:eb6a983cf1f3c90d3c1839cfbdbede758d8babf84b197549a2fceaee27df309e
+content_hash: sha256:6257bf61e339f12d31dd3202928b9700d025f4e7b3652742ce6e8848ff394700
 ---
 
 当应用通过[requestPermissionsFromUser()](../harmonyos-references/js-apis-abilityaccessctrl.md#requestpermissionsfromuser9)拉起弹框[请求用户授权](request-user-authorization.md)时，如果用户拒绝授权，应用将无法再次通过requestPermissionsFromUser()拉起弹框。用户需要在系统设置中手动授权。
@@ -19,7 +19,7 @@ content_hash: sha256:eb6a983cf1f3c90d3c1839cfbdbede758d8babf84b197549a2fceaee27d
 
 效果展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/ahepheBmSU-GPoPnhcmqjQ/zh-cn_image_0000002838484123.png?HW-CC-KV=V1&HW-CC-Date=20261218T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDDE4D6C01B556ECA15ACD4637400458A9E4A7B0E0BFCE3C5A46D875C60B3754)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/AbXU-eiYQ3GQ2R0HD25KTA/zh-cn_image_0000002840745185.png?HW-CC-KV=V1&HW-CC-Date=20261224T235938Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E60B53743036732D8799B380937C8802E21CF4D1646655B4356BFBBCA62985D)
 
 以下示例代码展示了如何再次拉起弹框申请ohos.permission.APPROXIMATELY\_LOCATION权限。
 

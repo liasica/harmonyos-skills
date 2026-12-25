@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-preview-5
 title: 如何使用预览打开OFD文件
 breadcrumb: FAQ > 应用服务开发 > 通用文件预览服务（Preview Kit） > 如何使用预览打开OFD文件
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:49+08:00
-doc_updated_at: 2026-06-26
+scraped_at: 2026-12-25T08:08:11+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:e6378fb568e7ce84eeb635ed96a00559a33060037bfd7750071c311a517b0fe4
 ---
 

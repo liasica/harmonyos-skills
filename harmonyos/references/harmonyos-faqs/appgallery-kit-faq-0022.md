@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/appgallery-kit-
 title: 开发者账号证书申请共用与生命周期常见问题
 breadcrumb: FAQ > 应用服务开发 > 应用市场服务（AppGallery Kit） > 常见问题 > 开发者账号证书申请共用与生命周期常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:10:06+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:d3c3c5c3aa5b62acf330f5c31773388b70fff3e1fd71ae3a361263ece88b8b62
+scraped_at: 2026-12-25T08:08:14+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:a25c3384cbc004d1121da1d3933b7ab35ea02153ea571a94fa2f965093ab93e3
 ---
 
 **Q：公司账号调试证书申请数量已达上限，申请增加调试证书？**
@@ -75,7 +75,7 @@ content_hash: sha256:d3c3c5c3aa5b62acf330f5c31773388b70fff3e1fd71ae3a361263ece88
 
 **Q：企业MDM应用如何申请调试证书？**
 
-**A**：企业MDM应用可以正常申请调试证书，前提是开发者账号已有MDM应用开发权限。申请流程参考[申请调试证书和调试Profile文件](../harmonyos-guides/ide-signing.md#section15151840123413)，关键需要在申请Profile时勾选"受限ACL权限"，然后在权限选择中选择MDM的相关权限，具体需要哪些权限可以根据项目中使用的API到[MDM应用权限](../harmonyos-guides/permissions-for-mdm-apps.md)文档中查询。也可参考[证书和Profile类型及使用场景](../architecture-guides/common-v1_26-ts_c118-0000002550004637.md)。
+**A**：企业MDM应用可以正常申请调试证书，前提是开发者账号已有MDM应用开发权限。申请流程参考[申请调试证书和调试Profile文件](../doccenter-deveco-studio/ide-signing-manual.md#section294112511046)，关键需要在申请Profile时勾选"受限ACL权限"，然后在权限选择中选择MDM的相关权限，具体需要哪些权限可以根据项目中使用的API到[MDM应用权限](../harmonyos-guides/permissions-for-mdm-apps.md)文档中查询。也可参考[证书和Profile类型及使用场景](../architecture-guides/common-v1_26-ts_c118-0000002550004637.md)。
 
 **Q：一个账号最多可以创建多少个In-house发布证书？In-house发布证书废除之后，线上已安装应用还能继续使用吗？废除证书之前签名的应用还能继续安装吗？**
 

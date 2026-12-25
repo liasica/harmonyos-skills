@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-check-too
 title: 扫描工具
 breadcrumb: 指南 > 系统 > 调测调优 > 调试命令 > 扫描工具
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:04+08:00
+scraped_at: 2026-12-25T08:00:03+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:3aad014544d78257e2c7ef8e83d83873b3fdb8782755d73ded85ed1d7cc2db7a
+content_hash: sha256:aed60b9931ab50534d5ab1c1f638e99388225257aa94237749cbced0e98b23b2
 ---
 
 ## 简介
@@ -20,7 +20,7 @@ content_hash: sha256:3aad014544d78257e2c7ef8e83d83873b3fdb8782755d73ded85ed1d7cc
 
 扫描工具app\_check\_tool.jar需要从SDK路径下的toolchains目录中获取。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/-L6RBsT0Sn-phrDX_C-DOA/zh-cn_image_0000002810364408.png?HW-CC-KV=V1&HW-CC-Date=20261218T232803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8A256B1B7A8B57527CA500AFF9BD8C462739AADD74295D9DDFB9150471FC17A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/eU5T27rlTb-2KhVBvb24SQ/zh-cn_image_0000002840625409.png?HW-CC-KV=V1&HW-CC-Date=20261225T000003Z&HW-CC-Expire=31536000000&HW-CC-Sign=66A2DBDDEA7BD335ACD367D03C53E87C39CE1727E15D373DCA64B01837D25822)
 
 ## 约束与限制
 

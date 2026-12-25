@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-compone
 title: 组件动画
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 组件动画
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:17+08:00
+scraped_at: 2026-12-25T07:59:24+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:fdf92b0ef168bd0cecd99f68e5157765382576f90b97105ddc623fced3248605
+content_hash: sha256:515476bb28c606980540d5eac884200850ad068ff3a89d141cd8e4ab536b9327
 ---
 
 ArkUI为组件提供了通用的属性动画和转场动画能力的同时，还为一些组件提供了默认的动画效果。例如，[List](../harmonyos-references/ts-container-list.md)的滑动动效、[Button](../harmonyos-references/ts-basic-components-button.md)的点击动效，是组件自带的默认动画效果。在组件默认动画效果的基础上，开发者还可以通过属性动画和转场动画对容器组件内的子组件动效进行定制。
@@ -40,7 +40,7 @@ struct ComponentDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/loP89AcfR3OzdWGVKEmh1A/zh-cn_image_0000002838483663.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232716Z&HW-CC-Expire=31536000000&HW-CC-Sign=8861242AD284B0EE885D5A39AA8399A4433F0D0A1C41B01CDE36012FE1AEBCF0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/m0VE_8PLRsGwoYgUd2_U2w/zh-cn_image_0000002840744727.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=8159A59D7298B9A657A230C2EDE0A85575F2E3D3DAB52E3F590024B1142FC880)
 
 ## 打造组件定制化动效
 
@@ -352,7 +352,7 @@ export struct TaskSwitchMainPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/GNLAxCVARjqiBIUtuokzww/zh-cn_image_0000002810363736.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232716Z&HW-CC-Expire=31536000000&HW-CC-Sign=45960EE828ED45338D8EB06FCDDB74DE80B97E74451A0537FB94F9BDEB02EF6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/kfOVq9K9T_iGuiol8j1hVA/zh-cn_image_0000002840624735.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9369999F3C4AC016D5882C53C6289FE93E7D764597CF521E3D6D50B3AFDD736)
 
 通过animateTo可以实现将List中指定的Item替换到首位，List中其余Item依次向下排列。定制List组件动态替换动效的示例代码和效果如下。
 
@@ -528,7 +528,7 @@ struct ListAutoSortExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/_sWgBOcbSHqQDzsncGQzJQ/zh-cn_image_0000002838523635.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232716Z&HW-CC-Expire=31536000000&HW-CC-Sign=3277D653D493E7857019DDFA7035D0429468AD669AB257C9ADF9D787B792F28E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/LpEQjaVYSHyElOkoSj9GYg/zh-cn_image_0000002812584882.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=588DA662BBA629B6922342E7D52806C2250CBDE14ABD89F6649218B8E31F4ACA)
 
 ## 示例代码
 

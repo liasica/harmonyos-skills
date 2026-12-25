@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pdf-add-backg
 title: 添加、删除背景
 breadcrumb: 指南 > 应用服务 > PDF Kit（PDF服务） > pdfService能力 > 添加、删除背景
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:47+08:00
+scraped_at: 2026-12-25T08:00:39+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:70ab5b971f2bb77ffccf0c160f5276da78ee804e8851c8113010cedfa2d532bf
+content_hash: sha256:ed73a774064ce5ed123734258825e687ab34a703523a0a810051d928e6044e23
 ---
 
 对指定页面添加背景图片或背景颜色，并设置大小、旋转、透明度和位置等属性，支持图片格式：PNG、BMP、JPEG。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/46aIVGWqS2KqUyfDtqeC9g/zh-cn_image_0000002838485023.png?HW-CC-KV=V1&HW-CC-Date=20261218T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF22747963A4B2DF016CA3FC992F343FF3F91A9355FEC44BAC5997A10F300F97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/oM73XGFKRnSAGyfJ1LYiRA/zh-cn_image_0000002840746087.png?HW-CC-KV=V1&HW-CC-Date=20261225T000039Z&HW-CC-Expire=31536000000&HW-CC-Sign=82F9567F5943E3E888DB37DE5688A0DC211E4A4E5FED49EEE408DA07488398B8)
 
 ## 接口说明
 

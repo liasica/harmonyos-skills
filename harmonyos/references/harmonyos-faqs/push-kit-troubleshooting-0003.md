@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/push-kit-troubl
 title: 设备收不到服务端手动推送的离线消息
 breadcrumb: FAQ > 应用服务开发 > 消息推送服务（Push Kit） > 故障排查 > 设备收不到服务端手动推送的离线消息
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:10:04+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:401d11fcd101c7b8806a9552d9be11288fa2b34b00353acddf26b0a529c2e3dc
+scraped_at: 2026-12-25T08:08:13+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:70a37becd37f37c56f282e1cb43f3333dd2f4e08ce0df30ba5fea1a678c287f8
 ---
 
 ## 离线消息收不到
@@ -43,8 +43,8 @@ content_hash: sha256:401d11fcd101c7b8806a9552d9be11288fa2b34b00353acddf26b0a529c
 
   + 卸载应用后重新安装。
   + 设备恢复出厂设置。
-  + 应用显式调用[deleteToken()](../doccenter-capabilities/api/push-pushservice.md#pushservicedeletetoken)接口后重新调用getToken()接口。
-  + 应用显式调用[deleteAAID()](../doccenter-capabilities/api/push-aaid-api.md#aaiddeleteaaid)接口后重新调用getToken()接口。
+  + 应用显式调用[deleteToken()](../doccenter-references/api/push-pushservice.md#pushservicedeletetoken)接口后重新调用getToken()接口。
+  + 应用显式调用[deleteAAID()](../doccenter-references/api/push-aaid-api.md#aaiddeleteaaid)接口后重新调用getToken()接口。
   + 将设备（仅涉及Wearable设备）拿到海外其他国家或者地区后，系统会更新设备的Token。更新后的Token通过pushService.on('tokenUpdate')接口的回调返回。
 
   因此，建议在应用启动时调用getToken()接口，若设备的Push Token发生变化，及时上报到应用服务器更新Push Token。

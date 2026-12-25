@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-park-s
 title: 生成展示二维码
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 园区卡 > 开发场景 > 生成展示二维码
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:53+08:00
+scraped_at: 2026-12-25T08:00:44+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:7ad9d7b4b7995f231041d5fc4ed144e3246f3eef760cea330942224e2567de16
+content_hash: sha256:6e0768da86094686efc9f6f1358ff2e2cb488e3eb73e85b5aae37c0cb502d860
 ---
 
 用户可以通过钱包动态展示的二维码，实现支付功能，同时支持实时通知扫码结果并刷新页面。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/tliowiofTPiCMaB2J1Ia1g/zh-cn_image_0000002810365216.png?HW-CC-KV=V1&HW-CC-Date=20261218T232853Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ABD76C31D8E5830EEEE963D5BCB1781A888B7DBA487610049F26C86C5B4981D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/ShRMbzCDQCSTxurLmoTmWg/zh-cn_image_0000002840626217.png?HW-CC-KV=V1&HW-CC-Date=20261225T000044Z&HW-CC-Expire=31536000000&HW-CC-Sign=472CA5C0EC9E8311AD5369CD154D1A2345D541AAE7012FE3C81E5B005331846C)
 
 ## 服务端开发
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/mindspore-lit
 title: MindSpore Lite Kit简介
 breadcrumb: 指南 > AI > MindSpore Lite Kit（昇思推理框架服务） > MindSpore Lite Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:01+08:00
+scraped_at: 2026-12-25T08:00:50+08:00
 doc_updated_at: 2026-10-26
-content_hash: sha256:f13d03f37fae3b543bbf93bec47b3c4e55ba7736abdb569a2c9a783ef24b0889
+content_hash: sha256:5488a4d1b38f26f71f403d06a2242e094edc74a7774b9984e30bb86f6bf46878
 ---
 
 ## 使用场景
@@ -35,7 +35,7 @@ MindSpore Lite提供面向不同硬件设备的AI模型推理能力，使用Mind
 
 **图 1** 使用MindSpore Lite进行模型推理的开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/M8KDZjgpQYKSuYD4JkhcRw/zh-cn_image_0000002838525253.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232900Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE1735C9DEEACE36D3209ACA8BB0ED4B66949B9BC9D8B4802C722F4877ABBB57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/QGFBubtiTjKSbvWxQTIPNQ/zh-cn_image_0000002812586500.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000050Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A8A3A618CD0321FFD391EE2C55C351C5CC4B4AEAB0606BE8FF05A3E13A97DE4)
 
 MindSpore Lite开发流程分为两个阶段：
 

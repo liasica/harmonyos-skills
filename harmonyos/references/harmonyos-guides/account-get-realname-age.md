@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-get-r
 title: 获取实名年龄段
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 获取华为账号用户信息 > 获取实名年龄段
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:28+08:00
+scraped_at: 2026-12-25T08:00:23+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:1034f705c43ff5e748673721f3fab2940bd1778cceadceb8739feffc78ffbc37
+content_hash: sha256:cab087b5866fa4e12945f11d0d26c895e0f668eb80effde259543aa55e08a1eb
 ---
 
 ## 场景介绍
 
 当应用需要获取用户实名年龄段信息时，可使用Account Kit的年龄段授权能力。用户授权后，应用可快速获取实名年龄段信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/4oKkWypsQVqvfh7ay8oI-Q/zh-cn_image_0000002810524724.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=84EAAFC0F2BC58728B467080329420AE0D3D9BD9B6CDF13E125C8037D7B43391 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/tgjGpoR0QiGWNvQsa4Fzag/zh-cn_image_0000002812745876.png?HW-CC-KV=V1&HW-CC-Date=20261225T000022Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BAE6445FF00B2B54162BF8E0BF30FEA3BF7D4945051B171FAAB96BF235762D7 "单击放大")
 
 ## 约束与限制
 
@@ -20,7 +20,7 @@ content_hash: sha256:1034f705c43ff5e748673721f3fab2940bd1778cceadceb8739feffc78f
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/LFil-yQSQtyLyz1TIuqj3w/zh-cn_image_0000002838484657.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB6FDC6FB924A592E02D445DFFBE960D0600C4B3AA8CF28641F06D3FF66AEBE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/bbLXMKgjT4mpOH9uMuzwQQ/zh-cn_image_0000002840745719.png?HW-CC-KV=V1&HW-CC-Date=20261225T000022Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A50FDDC6F27A89BCD67C32E67E6134B6641B0BAFB2E52FC54F02ADE439336CB)
 
 流程说明：
 

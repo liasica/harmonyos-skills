@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-
 title: 创建懒加载自定义布局 (LazyDynamicLayout)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 列表与网格 > 创建懒加载自定义布局 (LazyDynamicLayout)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:13+08:00
+scraped_at: 2026-12-25T07:59:21+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:8c6fb9dbb6cf6efc841a68052faf5eae77ee453ee3f4345971b6112f0f9a82e1
+content_hash: sha256:5d5e880811f119dd2f52dd211ea0a95b32bfe379ef08c6c1fcbb72eccf2935ec
 ---
 
 ArkUI提供了[LazyColumnLayout](../harmonyos-references/ts-container-lazycolumnlayout.md)、[LazyVGridLayout](../harmonyos-references/ts-container-lazyvgridlayout.md)、[LazyVWaterFlowLayout](../harmonyos-references/ts-container-lazyvwaterflowlayout.md)三种预置懒加载布局容器，分别支持垂直线性布局、垂直网格布局和垂直瀑布流布局。当这些预置布局容器无法满足业务需求时，可以使用[LazyDynamicLayout](../harmonyos-references/ts-container-lazydynamiclayout.md)组件配合自定义布局算法实现灵活的懒加载布局。
@@ -587,7 +587,7 @@ LazyDynamicLayout(this.lazyAlgorithm) {
 
 上述示例中，点击底部按钮可以切换行间距。由于布局算法中实现了[setAdjustedOffset](../harmonyos-references/js-apis-arkui-lazylayoutalgorithm.md#setadjustedoffset)调整逻辑，切换间距后锚点子组件（正向布局时为可视区域第一个子组件，反向布局时为可视区域最后一个子组件）的位置保持不变，避免了滚动跳动。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/rEMQvNN-QGSFnojBk3OF2w/zh-cn_image_0000002838483395.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232713Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CAAA0F1E53F4D236596A727E60B6DE02844A9E9CA6B9BE4471287707685FDD2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/_nm15rfRSyC9EEjqFIsT8w/zh-cn_image_0000002840744461.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B032E96573DF8CE1F32CFF9F8C1DB407B86E5A4AB85788133D65B976C7CA32B)
 
 针对自定义懒加载布局的开发，有以下相关实例可供参考。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/restricted-pe
 title: 受限开放权限
 breadcrumb: 指南 > 系统 > 安全 > 程序访问控制 > 应用权限管控 > 应用权限列表 > 受限开放权限
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:35+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:b3396ded77be89cc70420396a67f194d7fd8ab84c1b421aeefee5e2c286ff294
+scraped_at: 2026-12-25T07:59:40+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:45504ab6e0353b74857e3c9a69b3f5af4494c5598de4a2ef958011288ee43fd1
 ---
 
 ## 申请方式
@@ -665,7 +665,11 @@ content_hash: sha256:b3396ded77be89cc70420396a67f194d7fd8ab84c1b421aeefee5e2c286
 
 **可申请此权限的特殊场景与功能：**
 
-仅当应用为UAD（User as Developer）应用可申请此权限。
+1. 仅用于 BYOD（Bring Your Own Device）场景下对员工个人设备进行有限管控：应用对个人手机、平板、PC/2in1执行企业安全限制策略，例如禁用相机、禁止 USB 拷贝，BYOD项目申请流程参考：[如何使用BYOD项目管理](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-osnext-byod-0000002502386967)。
+2. 申请本权限前需先申请并获取[ohos.permission.START\_PROVISIONING\_MESSAGE](../doccenter-capabilities/restricted-permissions.md#ohospermissionstart_provisioning_message)权限。
+3. 针对使用MDM应用管理单位配发设备的场景，请申请[ohos.permission.ENTERPRISE\_MANAGE\_RESTRICTIONS](../doccenter-capabilities/permissions-for-mdm-apps.md#ohospermissionenterprise_manage_restrictions)权限。
+
+**申请主体要求：** 仅限已完成实名认证的企业开发者账号。
 
 **申请后HarmonyOS开发者中心的审核时长：** 预计3个工作日内反馈审核结果。
 
@@ -685,7 +689,9 @@ content_hash: sha256:b3396ded77be89cc70420396a67f194d7fd8ab84c1b421aeefee5e2c286
 
 **可申请此权限的特殊场景与功能：**
 
-仅当应用为UAD（User as Developer）应用可申请此权限。
+仅用于 BYOD（Bring Your Own Device）场景下管理设备的应用，BYOD项目申请流程参考：[如何使用BYOD项目管理](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-osnext-byod-0000002502386967)。
+
+**申请主体要求：** 仅限已完成实名认证的企业开发者账号。
 
 **申请后HarmonyOS开发者中心的审核时长：** 预计3个工作日内反馈审核结果。
 
@@ -1840,6 +1846,8 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
 
 快递员职业类应用在快递员将快递放入快递柜或者让门卫代签时，需要校验快递员是否与收件客户进行过有效的通话。
 
+**申请主体要求：** 仅限在中国大陆地区注册且已完成实名认证的个人开发者账号、企业开发者账号。
+
 **申请后HarmonyOS开发者中心的审核时长：** 预计3个工作日内反馈审核结果。
 
 **[本地安装应用](local-app-install.md)的使用方式：** 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
@@ -2195,7 +2203,7 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
 * 仅面向符合条件的企业开发者开放，暂不开放给个人开发者。
 * 应用需具备给用户颁发数字凭证的资格。应用需为身份凭证颁发机构或具备至少一家身份凭证颁发机构的授权，可为用户导入真实的数字凭证，才可申请此权限。
 
-**申请主体要求：** 仅面向在中国大陆地区注册且已完成实名认证的企业开发者账号。
+**申请主体要求：** 仅限已完成实名认证的企业开发者账号。
 
 **申请后HarmonyOS开发者中心的审核时长：** 预计3个工作日内反馈审核结果。
 

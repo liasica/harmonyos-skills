@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-share-4
 title: 如何解决分享pdf文件到微信问题
 breadcrumb: FAQ > 应用服务开发 > 内容分享服务（Share Kit） > 如何解决分享pdf文件到微信问题
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:48+08:00
-doc_updated_at: 2026-06-26
+scraped_at: 2026-12-25T08:08:09+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:3219b311f322b431e25e288e7d68c560670bd3fea3c96f12b0debf9525d2a36e
 ---
 

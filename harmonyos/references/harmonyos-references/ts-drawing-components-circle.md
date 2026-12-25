@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawin
 title: Circle
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 图形绘制 > Circle
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:57+08:00
+scraped_at: 2026-12-25T08:02:26+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:422d7d85ccdcd06bc2fbad5bb1a6c69dd0e05ca2a72ca716c0ccf08d44dffb88
+content_hash: sha256:e66c2d06bad61fbf4f926396b4247040b3a736c81c66f653042e25d9b13f2d71
 ---
 
 用于绘制圆形的组件。
@@ -143,7 +143,7 @@ struct CircleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/cWDRcbNkTaWmjXAINEoY5A/zh-cn_image_0000002810526108.png?HW-CC-KV=V1&HW-CC-Date=20261218T233056Z&HW-CC-Expire=31536000000&HW-CC-Sign=77FFB277C82D90BBE0BAAF169DB7CCFF05B850F4926FB68297D679672BA8ACD6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Vnr7DN4kTtaUzdfvHSw6aw/zh-cn_image_0000002812747276.png?HW-CC-KV=V1&HW-CC-Date=20261225T000225Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF36CD79DC57F142507435F5AFAB7741540DC737BC1EB96D372DB52585DA6A33)
 
 ### 示例2（宽和高使用不同参数类型绘制圆）
 
@@ -167,7 +167,7 @@ struct CircleTypeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/xgsyNafHTJ20ZoJrR9avNw/zh-cn_image_0000002838486041.png?HW-CC-KV=V1&HW-CC-Date=20261218T233056Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA66F9215349D22A1D0A85665A1EEDC60572C03E4E7478D02ECAB996B288AC1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/AKyITNyCT8qb-1QxGkts8Q/zh-cn_image_0000002840747119.png?HW-CC-KV=V1&HW-CC-Date=20261225T000225Z&HW-CC-Expire=31536000000&HW-CC-Sign=E24A89E0CD97FF796C813C53E42DD2617B5F9741DB13FFB5169F5F4D6C9C2140)
 
 ### 示例3（使用attributeModifier动态设置Circle组件的属性）
 
@@ -205,4 +205,4 @@ struct CircleModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/LTKZf4IHQKq3OFXYEZZz0w/zh-cn_image_0000002810366114.png?HW-CC-KV=V1&HW-CC-Date=20261218T233056Z&HW-CC-Expire=31536000000&HW-CC-Sign=231E8B2F5386D741F3A0C2D135DA5B00B9B8D99AAA1B9B63AD4C19B2B34E7BBD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/HDCov9bIRDOnxmwUYoH4Ew/zh-cn_image_0000002840627129.png?HW-CC-KV=V1&HW-CC-Date=20261225T000225Z&HW-CC-Expire=31536000000&HW-CC-Sign=259D1160FAB05F0E1871CCD8A5F66D46210211198ABE8ACBEB47D6634549B911)

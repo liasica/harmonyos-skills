@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avtranscoder-
 title: 创建异步线程执行AVTranscoder视频转码(ArkTS)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(ArkTS) > 视频转码 > 创建异步线程执行AVTranscoder视频转码(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:17+08:00
+scraped_at: 2026-12-25T08:00:14+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:e7b32fd75711876071e23b19c0cc17de75ed9cd806ae58f38dd3999b34c164b6
+content_hash: sha256:981a07c1d8ceb4ce48e11f2005e7413f6ef4d2361a12d1017e918efd9dbfafab
 ---
 
 在开发过程中，应用经常会创建异步线程执行视频转码任务以满足不同诉求，主要包括：
@@ -55,13 +55,13 @@ content_hash: sha256:e7b32fd75711876071e23b19c0cc17de75ed9cd806ae58f38dd3999b34c
 
   计算过程：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/5TBL9IKMQJaW_Ty-mgwU8A/zh-cn_image_0000002838484453.png?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0B50FD747666DA5E5F9D015CDA8748527E862D5365E1103E53C0E5BC6509871)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/2wcQcuRVRxu2YhUG4Id06A/zh-cn_image_0000002840745515.png?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=078087157581C71DF1BB565ED9E486630C61BBBCB74BF98B9012791F5EC437AE)
 
   分辨率和帧率的系数由以下经验公式计算可得。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/S1dp0qZuT_y1ZXPWyRLsVw/zh-cn_image_0000002810364526.png?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B1F9F360F1FB4F779D00F40BF8C62EEA2D566C8A03CF6538EACB1D30A7BF8C5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/_JsonRnlSRCyO2RALSSLAA/zh-cn_image_0000002840625527.png?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=43783E6DAC5894B794FA9235BB64FF0C944A4FD83E050773B0C7E530DCD01411)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/A8gTPKKKSH-9infV8_XyCw/zh-cn_image_0000002838524423.png?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=7597DC6B4F040BE337AA2A4576C0BE24C9D8600D43D18262AEB4A25793A2B21A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/ThA7nVPgTNSoyqjvN7NIeg/zh-cn_image_0000002812585670.png?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD0854BA77EB064425DF5AFE3C20F12E073C1A5C20401CA55451F7039FF52B8D)
 
   上述计算帧率的公式y=clip(0.5, 2, x)表示：如果x∈[0.5, 2.0]，取y=x；如果x＜0.5，取y=0.5；如果x＞2.0，取y=2.0。
 * **码率计算**

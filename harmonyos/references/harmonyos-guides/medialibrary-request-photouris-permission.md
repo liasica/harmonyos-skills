@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/medialibrary-
 title: 设备升级继承媒体文件访问权限
 breadcrumb: 指南 > 媒体 > Media Library Kit（媒体文件管理服务） > 设备升级继承媒体文件访问权限
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:18+08:00
-doc_updated_at: 2026-04-24
-content_hash: sha256:82d20534a9cfb110a9786250211dd1d1d817332b8c395cb7e8dc3c11f70987c2
+scraped_at: 2026-12-25T08:00:15+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:3304fa1fdb9ac6ce283c8b47b6feba4fb097105d07df14c1050c8d20f06b8694
 ---
 
 应用在HarmonyOS 3.1 Release API 9及更低版本运行时，有图片/视频访问权限，并在应用内记录对应的图片/视频文件路径或uri，在进入应用特定界面时，可实时访问图片/视频显示内容。
@@ -14,13 +14,13 @@ content_hash: sha256:82d20534a9cfb110a9786250211dd1d1d817332b8c395cb7e8dc3c11f70
 
 本指南将帮助开发者了解如何在升级后，继承媒体文件的访问权限。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/sLBMOcIJT_iHS5AT3biy8w/zh-cn_image_0000002810524550.png?HW-CC-KV=V1&HW-CC-Date=20261218T232818Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DE8F1CDB771429E5ABCCDAB2FBCA43E5EB757EC66A45A8FC9A513B329A64D2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/RR-vLS_gSniuCZB_Jr819w/zh-cn_image_0000002812745702.png?HW-CC-KV=V1&HW-CC-Date=20261225T000015Z&HW-CC-Expire=31536000000&HW-CC-Sign=8739D2C44FB11E82372FADE54FB0E09C8481BA409485F3C1B349AE35FE88B507)
 
 应用在启动或是进入对应的业务界面之后，从应用数据中获取在HarmonyOS 3.1/4.0版本的应用上已有权限且需要继承权限的媒体文件uri，调用Scenario Fusion Kit的接口[convertFileUris](../harmonyos-references/scenario-fusion-fileuriresult.md#convertfileuris)，获取转换后的HarmonyOS 5.0可访问的uri。再调用Media Library Kit的接口[requestPhotoUrisReadPermission()](../harmonyos-references/arkts-apis-photoaccesshelper-photoaccesshelper.md#requestphotourisreadpermission14)，输入需要继承访问权限的媒体文件uri，拉起授权界面。在授权界面，根据应用输入的uri，将显示对应图片/视频缩略图。用户可以勾选对应的图片/视频，并同意授权，此时应用将获取该图片/视频的访问权限。
 
 在用户界面的效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/TC71s-M9SJiHLqRQVfr4Wg/zh-cn_image_0000002838484483.png?HW-CC-KV=V1&HW-CC-Date=20261218T232818Z&HW-CC-Expire=31536000000&HW-CC-Sign=E70093EDB83B9FD5B0D729185E49B24D0D38A3A20E864A26F0B6EAD453587E31)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/mfszL0q7QyCPQdnQ9kVuBQ/zh-cn_image_0000002840745545.png?HW-CC-KV=V1&HW-CC-Date=20261225T000015Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEA2A01BA41EDEB7DE72D888650D57C0752021D9A3C685B1BFD38270B258C669)
 
 ## 开发步骤
 
@@ -33,10 +33,10 @@ content_hash: sha256:82d20534a9cfb110a9786250211dd1d1d817332b8c395cb7e8dc3c11f70
    ```ts
    import { photoAccessHelper } from '@kit.MediaLibraryKit';
    ```
-2. 初始化输入的uri列表。
+2. 获取PhotoAccessHelper实例。
 
    ```ts
-   // 用于初始化时接口类实例
+   // 用于获取PhotoAccessHelper实例
    // 请在组件内获取context，确保this.getUiContext().getHostContext()返回结果为UIAbilityContext
    import { common } from '@kit.AbilityKit';
    let context: Context = this.getUIContext().getHostContext() as common.UIAbilityContext;

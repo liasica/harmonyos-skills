@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-inputmeth
 title: 在自绘编辑框中使用输入法
 breadcrumb: 指南 > 应用框架 > IME Kit（输入法开发服务） > 在自绘编辑框中使用输入法
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:31+08:00
+scraped_at: 2026-12-25T07:59:36+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:fe1c35dbfffb0fcfd35cc65dbb94327028faf8641e0533788fc969506c1c1e9e
+content_hash: sha256:2612ab94cecc7811644fd2b9e3ca52f59ef769e6a8b670c03eb876489dcc123a
 ---
 
 在输入法框架中，可以通过[getController](../harmonyos-references/js-apis-inputmethod.md#inputmethodgetcontroller9)方法获取到[InputMethodController](../harmonyos-references/js-apis-inputmethod.md#inputmethodcontroller)实例来绑定输入法并监听输入法应用的各种操作，比如插入、删除、选择、光标移动等。这样就可以在自绘编辑框中使用输入法，并实现更加灵活和自由的编辑操作。
@@ -141,7 +141,7 @@ content_hash: sha256:fe1c35dbfffb0fcfd35cc65dbb94327028faf8641e0533788fc969506c1
 
    在应用的entry/src/main/resources/base/profile目录下创建配置文件easy\_go.json（示例文件名，可自行命名）。在[module.json5](module-configuration-file.md)配置文件中添加easyGo字段，并指向引用的easy\_go.json配置文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/oLsK-sftSQ-IbftaZJe-mg/zh-cn_image_0000002838484081.png?HW-CC-KV=V1&HW-CC-Date=20261218T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF2CD9C12EE6FC670461AADE3A1C8EDE7F0F3793ADD25682812025CCAC36FFD4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/4thkF9mhRqef7X5fbL6Rrg/zh-cn_image_0000002840745143.png?HW-CC-KV=V1&HW-CC-Date=20261224T235936Z&HW-CC-Expire=31536000000&HW-CC-Sign=10F4E41E75ABD6A12069DB75106D44A3C85F73E3D88D27D48611BCA60E8842AF)
 2. 增加物理数字键转换配置
 
    在easy\_go.json配置文件中，配置自绘编辑框接收数字物理键盘输入能力相关属性。
@@ -210,4 +210,4 @@ easy\_go.json是一个标准的Object类型JSON文件，整体结构分为两层
 
 ## 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Qrp93T_ySVmZ49ybDlzHfw/zh-cn_image_0000002810364154.png?HW-CC-KV=V1&HW-CC-Date=20261218T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFE52E29B7F665D7979F434360B01E5362DF6F095CCDC94C2426581119D6F4E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/nfOmDYyeRlCmg-srQdotUQ/zh-cn_image_0000002840625153.png?HW-CC-KV=V1&HW-CC-Date=20261224T235936Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B6F48281190EACD0069EE4E18E1792D1B0440D78C02FF7F25672D4A3F851CE2)

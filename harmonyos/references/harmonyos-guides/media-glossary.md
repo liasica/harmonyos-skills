@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/media-glossar
 title: Media Kit术语
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > Media Kit术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:47+08:00
-doc_updated_at: 2026-08-07
-content_hash: sha256:35174384edcd039114891b79704532939ae217c6e9510b2d5b7b84a212b09abe
+scraped_at: 2026-12-25T08:00:15+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:b0f4e15f0571b694f0e969ef213abcf9dfe2fb27d70370bb7f31ebbaa2f90220
 ---
 
 ## A
@@ -28,7 +28,7 @@ content_hash: sha256:35174384edcd039114891b79704532939ae217c6e9510b2d5b7b84a212b
 
 ### AVPlayer；播放器
 
-提供端到端播放能力的组件，支持播放各种音视频格式（如mp4、mp3、mkv）。将媒体资源转码为可渲染的图像和音频信号，通过输出设备播放。支持流媒体播放（HLS、DASH、HTTP-FLV）、字幕添加、倍速播放等功能。
+提供端到端播放能力的组件，支持播放各种音视频格式（如mp4、mp3、mkv）。将媒体资源解码为可渲染的图像和音频信号，通过输出设备播放。支持流媒体播放（HLS、DASH、HTTP-FLV）、字幕添加、倍速播放等功能。
 
 ### AVRecorder；录制器
 

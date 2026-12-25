@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hdr-vivid-vid
 title: HDR Vivid视频播放与录制开发实践
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码开发实践 > HDR Vivid视频播放与录制开发实践
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:11+08:00
+scraped_at: 2026-12-25T08:00:09+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:84dc64425c1d38997b9468ce74228fccc4bf5da2fe6b0b208ce650501ea82314
+content_hash: sha256:acc01b9c3d026272d43e131540ca673daad13199dff0ebd875fe6418c54cad41
 ---
 
 ## 概述
@@ -29,7 +29,7 @@ HDR Vivid是高动态范围视频技术标准，中文名为“菁彩影像”�
 
 [AVPlayer](../doccenter-capabilities/media-kit-intro.md#avplayer)提供功能完善的一体化播放能力，应用只需提供流媒体来源，无需数据解析和解码，即可实现播放效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/q1Or_16cRKapO8HPvULveQ/zh-cn_image_0000002838524359.png?HW-CC-KV=V1&HW-CC-Date=20261218T232810Z&HW-CC-Expire=31536000000&HW-CC-Sign=A429C1D4593C92848552E14EF6E421C28EB649114F2BF9AB057E0636AD1B224D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/_XXTV1zvQDOE7VNA_MvAoA/zh-cn_image_0000002812585606.png?HW-CC-KV=V1&HW-CC-Date=20261225T000008Z&HW-CC-Expire=31536000000&HW-CC-Sign=01AE82DFAC858F59B68AC3FF1471EEB27E879BE20485952D663C29932A555D08)
 
 ### 开发步骤
 
@@ -41,7 +41,7 @@ HDR Vivid是高动态范围视频技术标准，中文名为“菁彩影像”�
 
 [AVCodec](../doccenter-capabilities/avcodec-kit-intro.md)模块中[视频解码](video-decoding.md)的Native API接口，可以完成视频解码功能。解码后的YUV图像数据通过回调接口返回给应用，由应用侧自行控制送显。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/89R3bSzBRjezeg-dnaVXYQ/zh-cn_image_0000002810524458.png?HW-CC-KV=V1&HW-CC-Date=20261218T232810Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED476B9E95072028D1BA549E6D4A5A09BC83A670DD4DED2AF94C4FF2E35B6780)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/2JicKj8FSFmND7tZDhg_FQ/zh-cn_image_0000002812745610.png?HW-CC-KV=V1&HW-CC-Date=20261225T000008Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1875E0F52F3345E55A30CDF87F567EC9D974A9A0C886C5B0A9BFCFFEB06D886)
 
 ### 开发步骤
 
@@ -157,7 +157,7 @@ HDR Vivid是高动态范围视频技术标准，中文名为“菁彩影像”�
 
 应用通过调用[AVRecorder](media-kit-intro.md#avrecorder)实现视频录制时，先通过Camera Kit接口调用相机服务，通过视频HDI捕获图像数据送显至应用，同时送至AVRecorder的录制服务，录制服务将图像数据编码后封装至文件中，实现视频录制功能。流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/a4mPw8r3RKSpM2U0KAmg6g/zh-cn_image_0000002838484391.png?HW-CC-KV=V1&HW-CC-Date=20261218T232810Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E84E5C9E23BF3D23D67E1AF65986CF229D7E86ECBEB4370CC94E3B1DF9B71E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/clJ5hBjZS4-jl1Q-jRYm6g/zh-cn_image_0000002840745453.png?HW-CC-KV=V1&HW-CC-Date=20261225T000008Z&HW-CC-Expire=31536000000&HW-CC-Sign=5276566341D42BA5555A35657CE59BAB0FA64AF697CBDA7127941A0A0A5F0B34)
 
 **说明** 
 
@@ -378,7 +378,7 @@ AVRecorder不支持设置AVMetadata音视频元数据的HDR类型。
 
 应用通过调用AVCodec实现视频录制时，先通过Camera Kit接口调用相机服务，通过视频HDI捕获图像数据送显至应用，同时送至AVCodec的编码模块将图像数据编码后封装至文件中，实现视频录制功能。流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/iOc26qFJTTqRhBccNAHgGg/zh-cn_image_0000002810364464.png?HW-CC-KV=V1&HW-CC-Date=20261218T232810Z&HW-CC-Expire=31536000000&HW-CC-Sign=925E82273AB3E8FB0E5EE653AD29D5FA20C765E832F4A6090B586B11E9195F76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Sbqjgk09RFi_k1ch7Kp_Ww/zh-cn_image_0000002840625465.png?HW-CC-KV=V1&HW-CC-Date=20261225T000008Z&HW-CC-Expire=31536000000&HW-CC-Sign=694AD9DC100C7DD5D88492F3BEAD515BFB9E53C11013FC7989255D5879F8D340)
 
 使用[Interface (CameraManager)](../harmonyos-references/arkts-apis-camera-cameramanager.md)+AVCodec录制HDR Vivid视频，与录制普通视频两者在组件配置上存在如下差异：
 

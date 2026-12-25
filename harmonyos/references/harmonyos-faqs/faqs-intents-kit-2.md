@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-intents-ki
 title: 小艺开放平台意图注册审核“APP名称”与应用名称不一致如何解决
 breadcrumb: FAQ > AI功能开发 > 机器学习 > 意图框架服务（Intents Kit） > 小艺开放平台意图注册审核“APP名称”与应用名称不一致如何解决
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-20
+scraped_at: 2026-12-25T08:08:34+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:0d3c85b3447b49901114e6487f3fbe135112f1ff2f30c17331e89e2b0a6e76b0
 ---
 

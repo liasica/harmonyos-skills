@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avplayer-long
 title: 基于AVPlayer播放长视频实践
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(ArkTS) > 媒体开发实践 > 基于AVPlayer播放长视频实践
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:17+08:00
+scraped_at: 2026-12-25T08:00:14+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:13ccad17fecb49fa7814fc3db9a3023b03a85b7ec0801341039e6c7e7a8d6f39
+content_hash: sha256:97fcfa9a9b5df7dcfe8bf0d58b2820d90dacc737f68013aa222650c516c7ed3e
 ---
 
 ## 概述
@@ -34,7 +34,7 @@ content_hash: sha256:13ccad17fecb49fa7814fc3db9a3023b03a85b7ec0801341039e6c7e7a8
 
 用户在横屏播放视频时可通过手势滑动调节屏幕亮度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/o280GwtbRYuu7FKMWEZX5g/zh-cn_image_0000002810524522.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=67FFF3E6FD93D561FE5BB1B2FF16A0FD1309DF9368F1FD01DF0AE40BF70425F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/ygGpjayZQ3aRgIEE0-Xrfg/zh-cn_image_0000002812745674.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ACC048890DF1751F88E545DB52FA6BF6882B838E3C1E2C9A4E77DF88803A231)
 
 ### 实现原理
 
@@ -138,7 +138,7 @@ content_hash: sha256:13ccad17fecb49fa7814fc3db9a3023b03a85b7ec0801341039e6c7e7a8
 
 通过正确设置音频流类型、中断事件处理和自定义焦点策略，完成播放过程中的音频焦点管理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/98sNsr5xSr6uUywFtEQ4hQ/zh-cn_image_0000002838484455.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=89CBEA8A0A271BC1770AD77ECDDA89845DA370F030161B4EF03277E698C3C60A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/JsqhiyPETnq-HmJpIEMJ_w/zh-cn_image_0000002840745517.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=F885FD75C767C2E2E12D0F5EA0FE46C5C4DD3D0172CEC0D2C2BFE50C559B68FB)
 
 ### 实现原理
 
@@ -200,7 +200,7 @@ content_hash: sha256:13ccad17fecb49fa7814fc3db9a3023b03a85b7ec0801341039e6c7e7a8
 
 应用从前台切到后台，再从后台切回前台时，能够保持原有进度继续播放原视频。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/dVS4ZgIKRfOR6H3ff7YEVg/zh-cn_image_0000002810364528.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=9227B8CB8DC911F21E0BC618D34419B6D5A402DB4AE3A45612A3284873777B1B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Q-QuH6MWQVSM7A4xPV-alQ/zh-cn_image_0000002840625529.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3C1EA1F1F03562E89C570D0E4672793F7C85EB37FE1F6C9DACCB3221CA1BF99)
 
 ### 实现原理
 
@@ -258,7 +258,7 @@ content_hash: sha256:13ccad17fecb49fa7814fc3db9a3023b03a85b7ec0801341039e6c7e7a8
 
 视频弹幕发送与显示是影音娱乐类应用中的高频使用场景之一，如用户在播放视频、观看直播时可以发送弹幕，实时评论互动，增强用户参与度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/eph4c_YcQgGltlEIG0L6PQ/zh-cn_image_0000002838524425.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=048B88509C94E99A5A30D873812C76A0B695208B68389879C9985F0FEA236B88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/2EvdHNc_RtulKavjhIQEhg/zh-cn_image_0000002812585672.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=F828CF0714DDC8EB6C83F44A68C51C4D55E2ABBFAC4CFC8ED7D9E3C51D5065AD)
 
 ### 实现原理
 
@@ -312,7 +312,7 @@ content_hash: sha256:13ccad17fecb49fa7814fc3db9a3023b03a85b7ec0801341039e6c7e7a8
 
 视频截图是影音娱乐类应用中的典型场景之一，如用户可在观看视频时截取画面，并对截图的前后帧进行微调，避免所截图片与预期不符。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/MW-Desg9Rwul9ccERkklAw/zh-cn_image_0000002810524524.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=49AC8A3356B9A51CCDDD5F7407A13C5E39C9B47AAC1D944E1162F5B67312C56E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/w7yppsMrS-2mMgEb1BzIxg/zh-cn_image_0000002812745676.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A28E8EB585090162A031E4BA128F253CCC46723FDCE8D1EF166900B0D86B2FC)
 
 ### 实现原理
 
@@ -369,7 +369,7 @@ content_hash: sha256:13ccad17fecb49fa7814fc3db9a3023b03a85b7ec0801341039e6c7e7a8
 
 应用在视频播放时，可以使用画中画能力将视频内容以小窗（画中画）模式呈现。切换为小窗（画中画）模式后，用户可以进行其他界面操作，提升使用体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/W0NPThXtQuGxwt93zm7N2g/zh-cn_image_0000002838484457.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB1825996E170261B6BDC7315D6504A4240A78233C950224F6D4676A1904E112)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/VCuvfAoJRs67Y-dgcCewsg/zh-cn_image_0000002840745519.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=9896D43A70E20B43623A53B75A89D36C553102C879BADF0A1AF6F1ABB13676B3)
 
 ### 实现原理
 
@@ -475,7 +475,7 @@ content_hash: sha256:13ccad17fecb49fa7814fc3db9a3023b03a85b7ec0801341039e6c7e7a8
 
 通过播控中心，控制视频的播放、暂停和上下切换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/IE2SDQ45ROqJcGrrfzlyJg/zh-cn_image_0000002810364530.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=1052D4CA97F4B7C430D70A078966B42F559A962AB9BB7E8ADC8FB56967EF14E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/30eF3zA-RtyDtwGEJCb41w/zh-cn_image_0000002840625531.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=C36444B20E4B426FBF5D18D7331062846E1E4D406B84161D469C5ADF4A1469D0)
 
 ### 实现原理
 
@@ -618,7 +618,7 @@ content_hash: sha256:13ccad17fecb49fa7814fc3db9a3023b03a85b7ec0801341039e6c7e7a8
 
 视频切换到后台播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/-welBFmkSz29clHUmvMR0g/zh-cn_image_0000002838524427.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=237DA68DBFE7811CE8B6EF9C3A1760AB3C5EFC411BA11563FC7F7B314232390F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Bm7Qb1noSAOTAMjS4s4JSg/zh-cn_image_0000002812585674.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=B558AB5DEE0A541D459133FB8212F588110FD1BEB62B836D87185162004FDFA6)
 
 ### 实现原理
 
@@ -744,7 +744,7 @@ content_hash: sha256:13ccad17fecb49fa7814fc3db9a3023b03a85b7ec0801341039e6c7e7a8
 
 在播放列表或者窗口中显示视频的首帧。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/_crMXyEEQwyYGvQtTgPJQg/zh-cn_image_0000002810524526.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=35A7CDF8753A7B8C276BD3CA7CF1A117DABDF45967C4E2C170687289AD1AE6FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/yb_NBttdR46jMvk4e5yJ_g/zh-cn_image_0000002812745678.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC9E53819D19F4EE2ABB0730E7954297CCCD9608995B0E179E0AEC074AC2127C)
 
 ### 实现原理
 
@@ -822,9 +822,9 @@ public static async getThumbnailFromVideo(src: string, timeUs: number) {
 
 用户播放视频时可以根据实际需求进行横竖屏切换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/9VD7lExpQlWo7w03jSvfLg/zh-cn_image_0000002838484459.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=212BA22522C74DFE5A9818141771C10FF3AD3466BEBCA103A8047202337F39F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/oR-4MZMlQISfqMgxmnayEw/zh-cn_image_0000002840745521.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8309878D56C41424A0B5950EE5E95379B7D1FBEC7EB748CC69A962184BBEB66)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/dcSzFef-RsWAcZqQ8_usHQ/zh-cn_image_0000002810364532.png?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=A78586E0C9168131914F3F2573ECBF1E59C5D32740883B63A38B398162FC4978)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/oQKQvOrhQm2r1k05RL14PQ/zh-cn_image_0000002840625533.png?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=D64038FC39964CB25133FA173C1D28CFF45FA2C1CC422B2B4D2AA8DD8C94D066)
 
 ### 实现原理
 
@@ -875,9 +875,9 @@ public static async getThumbnailFromVideo(src: string, timeUs: number) {
 
 用户在横竖屏切换后，视频保持原有进度继续播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/2TTj9PvAQKqtg9K7dSGojQ/zh-cn_image_0000002838524429.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CE37025ADFD0B8FCC0E008A98CE5C2008A9E1DA665C8812C69D9D6CFDF1FE9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/gXPz3IOnRcGXm33lgOI3yw/zh-cn_image_0000002812585676.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEC6BAE8E14324EE9DED0219A5E07A499F70D39945117E0C49FC20C25D294B7D)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/SZWqkkYpT92ubulg3KZtNQ/zh-cn_image_0000002810524528.png?HW-CC-KV=V1&HW-CC-Date=20261218T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=9427346EAEB7B678953C6F135C02BBC776FE3F211BA18D8AA74B6D688BF4064B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/yVzZnlhiRRW7OHZBuPLuyw/zh-cn_image_0000002812745680.png?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF0C4C5E690C41F843EF5E305755A70A2D7F98800B363EAB5EF07EC2907F9656)
 
 ### 实现原理
 

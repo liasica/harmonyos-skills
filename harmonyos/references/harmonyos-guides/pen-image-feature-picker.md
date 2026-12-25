@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pen-image-fea
 title: 接入全局取色
 breadcrumb: 指南 > 系统 > 硬件 > Pen Kit（手写笔服务） > 手写功能开发 > 接入全局取色
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:57+08:00
+scraped_at: 2026-12-25T07:59:57+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:d46d55c1b4415660712e16b29a819c7f7f31af7c311d8bf45179617bdf7c20ec
+content_hash: sha256:511df886056ee8bb7fb91af2369a5312753f2d22d7cdc33720f605b4e0424de9
 ---
 
 接入全局取色功能，用户可以使用手指或者手写笔操作取色器在屏幕上移动，在目标位置抬起手指/抬起手写笔，会生成该位置色值对应的图像信息。
@@ -14,7 +14,7 @@ content_hash: sha256:d46d55c1b4415660712e16b29a819c7f7f31af7c311d8bf45179617bdf7
 
 在应用中拉起全局取色，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/igYLMXffTou8Vg-F5ANm6w/zh-cn_image_0000002838524257.png?HW-CC-KV=V1&HW-CC-Date=20261218T232757Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6F8143934E7683373A113296F81FCF10E568B3DD1EA800048A2B86FB70E552F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/S_zgYfBGTD-ANSjCcQYsIA/zh-cn_image_0000002812585504.png?HW-CC-KV=V1&HW-CC-Date=20261224T235957Z&HW-CC-Expire=31536000000&HW-CC-Sign=992C8427789F69660F12B38785A9E6E86140E317D4195EF09832A34137C21D3A)
 
 支持获取当前屏幕上选中位置的色值和色域空间。
 

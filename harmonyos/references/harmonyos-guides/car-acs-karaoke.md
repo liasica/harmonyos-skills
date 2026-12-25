@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/car-acs-karao
 title: 接入有麦K歌
 breadcrumb: 指南 > 系统 > 硬件 > Car Kit（车服务） > 管理车机音频 > 接入有麦K歌
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:56+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:6815374d9aa6b81175db22c0b95454f3fbb8842f99d5a3de3d8da42f82a796bd
+scraped_at: 2026-12-25T07:59:57+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:6b169a58452ec42d40f14928dc41dc66a1ac62dc6ef8a0f218ccead69baba6e5
 ---
 
 ## 场景介绍
@@ -22,12 +22,18 @@ content_hash: sha256:6815374d9aa6b81175db22c0b95454f3fbb8842f99d5a3de3d8da42f82a
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/iVRnYweFQxOxzv7HleomaQ/zh-cn_image_0000002838524249.png?HW-CC-KV=V1&HW-CC-Date=20261218T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=831519B2832A9C10CA4EF378886645E531B26EF15E08676D207FEAB079AC991F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/CaDMvZfRSL-ZGCCVIjqFfw/zh-cn_image_0000002812585496.png?HW-CC-KV=V1&HW-CC-Date=20261224T235956Z&HW-CC-Expire=31536000000&HW-CC-Sign=C108A99174CD2E6AE43E3EAABED55CA3912A2F7533DD31E3731B2155D220E919)
 
 1. 获取KaraokeManager：调用[getKaraokeManager](../harmonyos-references/js-apis-car-service-audio-control.md#autoaudiogetkaraokemanager)()方法获取到KaraokeManager对象。
 2. （可选）订阅开关状态： 应用如果有同步其他来源的相关操作结果的需求（例如小艺语音操作），需要订阅有麦K歌开关状态变化的回调。
 3. 设置开关状态： 应用响应用户操作，发起开启或关闭有麦K歌的请求。
 4. （可选）处理开关状态回调： 应用如果订阅了K歌开关状态变化的回调，当K歌开关状态发生变化时，音频控制服务会执行相应的回调函数。应用需要处理回调函数，进行界面同步或者执行其他操作。
+
+## 约束与限制
+
+### 权限限制
+
+需要申请权限[ohos.permission.ACCESS\_CAR\_AUDIO](permissions-for-all.md#ohospermissionaccess_car_audio)。
 
 ## 接口说明
 

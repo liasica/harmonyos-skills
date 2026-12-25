@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/servicecollab
 title: 跨设备互通（RichEditor控件）
 breadcrumb: 指南 > 系统 > 网络 > Service Collaboration Kit（协同服务） > 跨设备互通（RichEditor控件）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:52+08:00
+scraped_at: 2026-12-25T07:59:53+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:fed049cfcb9badaefb5a07985e8c48dc6183419a1f9d336911c53fad4ad3b691
+content_hash: sha256:e387357dcc3e23ef5ca86b2d25d9e8f7d467b061f4f8652515f49a47eb0ce6c8
 ---
 
 富文本控件[RichEditor](../harmonyos-references/ts-basic-components-richeditor.md)已集成跨设备互通能力。在Tablet或PC/2in1设备上，用户可通过其右键菜单调用Phone的相机、扫描及图库（访问图片）功能。
@@ -77,19 +77,19 @@ struct Index {
 
 1. 在富文本区域右键。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/RcAYK2kUTGmJ_JOPZCCnEQ/zh-cn_image_0000002810524306.png?HW-CC-KV=V1&HW-CC-Date=20261218T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=F29F123DE6220E305880CA20ED59F671F7CDBB6C1252EF7FDA695A4FF15996B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/M_hCMThdQLqsBYi5UphT_g/zh-cn_image_0000002812745456.png?HW-CC-KV=V1&HW-CC-Date=20261224T235953Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ECD947854C1D3FAC2E7BF0C1CA9759EDE78F1033514CE8EF17952A97FF9FD20)
 
 1. 选择想要使用的能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/V_fT-FCEQ3OJpbVFIFCL1g/zh-cn_image_0000002838484239.png?HW-CC-KV=V1&HW-CC-Date=20261218T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=0166CB8D4AF8B8F70B9B3378CB77B83D257797803E79E8E40AAC26979CF31E90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/14fO1J9uRsOhtdZtCWUR1w/zh-cn_image_0000002840745301.png?HW-CC-KV=V1&HW-CC-Date=20261224T235953Z&HW-CC-Expire=31536000000&HW-CC-Sign=7810FA19A51F3E2006C307DB0D8D612A699CDE6FBEB07388F378A932AA6C18A4)
 
 1. 等待对端设备拍照回传。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/_3-WUG9OSVOfWp9aIueQKQ/zh-cn_image_0000002810364312.png?HW-CC-KV=V1&HW-CC-Date=20261218T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=94A37F38E60B40DABAC8B08EF740EDD4011ADEDF085EBBA44026F13CD4302B1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/2UP5aLzQRsCaDI1yShMCAw/zh-cn_image_0000002840625311.png?HW-CC-KV=V1&HW-CC-Date=20261224T235953Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7E7E5120C895905F07895BB4D1A8044BAE3F1C000A4B6381C5876E847359F4D)
 
 1. 图片回传后，在光标后面已嵌入一张图片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/6HYNBkBdRvuIDUW8QTfMyQ/zh-cn_image_0000002838524209.png?HW-CC-KV=V1&HW-CC-Date=20261218T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3FE8A551592FE190D55FDB61BF9583B2783F9909D9DFD3B64801535F3395506)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/6R-uLylGR_qJRVSWqJrL6A/zh-cn_image_0000002812585456.png?HW-CC-KV=V1&HW-CC-Date=20261224T235953Z&HW-CC-Expire=31536000000&HW-CC-Sign=209FC3A8242A4E72110336FF8EAD9CE59A008CBE08D374C116DD4D21B07FD63E)
 
 ## 关闭富文本跨设备互通能力
 

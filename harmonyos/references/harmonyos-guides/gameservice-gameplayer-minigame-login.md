@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-g
 title: 小游戏登录（必选）
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 基础游戏服务（必选） > 小游戏 > 小游戏登录（必选）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:35+08:00
+scraped_at: 2026-12-25T08:00:29+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:aff55f9f2e7b3de25e9d37b1a282c4f9b18baf9c7278d55e1dae81f96c514ef2
+content_hash: sha256:00beca17944478a92f41c2a2f3c87b473386ddace36a523a60e411a7a37a009e
 ---
 
 小游戏接入基础游戏服务的小游戏登录API后，支持玩家使用华为账号快速进入游戏，且小游戏的华为账号实名认证、未成年人防沉迷功能由基础游戏服务实现。
@@ -16,7 +16,7 @@ content_hash: sha256:aff55f9f2e7b3de25e9d37b1a282c4f9b18baf9c7278d55e1dae81f96c5
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/--NgTL_fRTOS97w0HPvbbA/zh-cn_image_0000002838524773.png?HW-CC-KV=V1&HW-CC-Date=20261218T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C4152CFFB4C7A07943832CFCE58DDF2ED96DCB540DF60674FE2811269F2B32F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ZhSU-jieQyenmXl2Bkz8VA/zh-cn_image_0000002812586020.png?HW-CC-KV=V1&HW-CC-Date=20261225T000028Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED8103934F774820A21FF99F059FACC5148D6F0038AD075EE81E798509E0020C)
 
 1. 玩家启动小游戏。
 2. 小游戏调用[init()](../harmonyos-references/gameservice-gameplayer.md#gameplayerinit-1)接口初始化Game Service Kit。初始化后，弹出华为隐私协议窗口，玩家确认同意后，可继续往下执行。

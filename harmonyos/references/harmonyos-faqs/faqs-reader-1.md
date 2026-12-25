@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-reader-1
 title: Reader Kit获取书籍具体页数
 breadcrumb: FAQ > 应用服务开发 > 电子书阅读服务（Reader Kit） > Reader Kit获取书籍具体页数
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:48+08:00
-doc_updated_at: 2026-07-30
+scraped_at: 2026-12-25T08:08:08+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:a29e1ce0cc88b83130808d5809c7e906e68ab80503a86a03388e6a2b39e3e1f1
 ---
 

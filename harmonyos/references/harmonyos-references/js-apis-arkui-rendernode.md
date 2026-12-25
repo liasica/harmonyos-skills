@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: RenderNode
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > arkui > RenderNode
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:31+08:00
+scraped_at: 2026-12-25T08:02:06+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:0d16bb2d083b1ab669601d1cb4dfed4b4daf3cc5a3e1c6bc03b42dbbc7686ef9
+content_hash: sha256:4640bdd6219ffa8bbdca64579214894355f479229a5063511ead8553cbdbfd6b
 ---
 
 提供自绘制渲染节点RenderNode，支持开发者通过C API进行开发，完成自定义绘制需求。RenderNode还支持渲染节点树管理（添加、删除、查询子节点）、背景色与不透明度等视觉属性设置、变换（缩放、旋转、平移、变换矩阵）、阴影、边框、遮罩与裁剪、模糊效果等能力，适用于在Stage模型下进行自定义渲染与节点树管理的场景。
@@ -1898,7 +1898,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/9v-8LMFmRP-sEJTtNykO1w/zh-cn_image_0000002810525520.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233030Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDA046A9B15B8C7DD5F4555E26B8B17EE130AC9211B58883315A504518888130)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/ms83HZDrRGeQsBYyC1155w/zh-cn_image_0000002812746676.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000204Z&HW-CC-Expire=31536000000&HW-CC-Sign=D35535FE3DDE2CC9F54FC11838B31DDC4ABABAEB0FDDAB2854DCC2BFCA5D98B1)
 
 ### shadowRadius
 
@@ -1980,7 +1980,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/zj87leLdS56Zd_zELxJQTg/zh-cn_image_0000002838485453.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233030Z&HW-CC-Expire=31536000000&HW-CC-Sign=340ACC89348359DD28845C460DB2E04330B1AB9E553695353ED2EFAFD176DFBB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/IkqOGk3lR_utFcPx1R5qAA/zh-cn_image_0000002840746519.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000204Z&HW-CC-Expire=31536000000&HW-CC-Sign=15DBFB60E67B79A7D310F613435CF1CB0813BCD284F2CCA98BD9344FB07DB163)
 
 ### draw
 
@@ -2815,7 +2815,7 @@ set markNodeGroup(isNodeGroup: boolean)
 
 标记是否优先绘制节点及其子节点。若设置为true，则透明度等属性将在节点绘制完毕后再进行合成，适用于多个半透明节点重叠且需要正确合成透明度效果的场景。设置效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/29dm1ck8QTqLdsAZyb9Saw/zh-cn_image_0000002810365526.png?HW-CC-KV=V1&HW-CC-Date=20261218T233030Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4A370914EFB745A5488995EB71231A49260D50D6BEAF2C6F9C186D9708AEBB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/f88jHMqwSFWHR_HDNIXg4w/zh-cn_image_0000002840626529.png?HW-CC-KV=V1&HW-CC-Date=20261225T000204Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E615F13578B97B98BCB0A64604CA48383BE96E47C843BA483E7C5C731ED6D3E)
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -3085,7 +3085,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/MGLcVZJTTTmyST5YBRSUyQ/zh-cn_image_0000002838525425.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233030Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE9EFCE322B10A157143244832CC40517B7B86E1AD74558294E5EFACB0E4D3DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/OKYvr2dAR5Sj_oN2L24TiA/zh-cn_image_0000002812586674.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000204Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBA9F6D32009C430244B1C91D0114E24CC6832641E6A8C18D560DE7055C11192)
 
 ### backgroundBlur
 
@@ -3209,7 +3209,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/ZQhRkXR0QB2bbKyzgSv3Zw/zh-cn_image_0000002810525522.png?HW-CC-KV=V1&HW-CC-Date=20261218T233030Z&HW-CC-Expire=31536000000&HW-CC-Sign=87EAF21A06A040C7AEDAFFA6DA6F6CB7BE899828BECC3DAD0FD9002A8213A1CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/WDoZcsvES5a-tu7ZigDoww/zh-cn_image_0000002812746678.png?HW-CC-KV=V1&HW-CC-Date=20261225T000204Z&HW-CC-Expire=31536000000&HW-CC-Sign=93C6AD0A257A9D661B1DC83275FCAE0010CAF6BBD249C5B4F34B1056255753F8)
 
 ### contentBlur
 
@@ -3333,7 +3333,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/kNTdPagFRwCBv-jYlMw3Jw/zh-cn_image_0000002838485455.png?HW-CC-KV=V1&HW-CC-Date=20261218T233030Z&HW-CC-Expire=31536000000&HW-CC-Sign=D749AA543F8815EFF4B200CEA20B017CE70E3AA22B15E07129A9478BE4E9947E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/Z3NjRIguRr2v-0V7Ejax8g/zh-cn_image_0000002840746521.png?HW-CC-KV=V1&HW-CC-Date=20261225T000204Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9730225378A5952839B2778C6C2E6FF91F0929C710CB08AD053763839E53D13)
 
 ### foregroundBlur
 
@@ -3456,4 +3456,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/9-bhKsn0QAiyAT7L-8dTcQ/zh-cn_image_0000002810365528.png?HW-CC-KV=V1&HW-CC-Date=20261218T233030Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA2CF3DF27AD9AAC5D9DF376CD3B919B1F70F9C35F7D01F81F783C266AE376D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/1PN7VSRNRJaNJBWOwq15tw/zh-cn_image_0000002840626531.png?HW-CC-KV=V1&HW-CC-Date=20261225T000204Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1A9F7C148ADD18A74C370C83E8BEC2178D7E25A35FE43221426E6323EF213A6)

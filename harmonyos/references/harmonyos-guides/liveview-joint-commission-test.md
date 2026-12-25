@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/liveview-join
 title: 接入联调测试
 breadcrumb: 指南 > 应用服务 > Live View Kit（实况窗服务） > 开发准备 > 接入联调测试
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:41+08:00
+scraped_at: 2026-12-25T08:00:34+08:00
 doc_updated_at: 2026-06-27
-content_hash: sha256:77b51c3f199eaf0554970e915af772932b529d702234eaebf40b2191d4acf015
+content_hash: sha256:7dbd24730d97321a2594d91d3aa7e5d00bbaa965bbf2e97da48e82f3148f4587
 ---
 
 若开发者需要在设备上调试、验证实况窗，可通过“调测设备管理”入口，添加设备进行调测。添加到调测名单中的设备，不做本地构建实况窗权限的校验。
@@ -24,6 +24,6 @@ content_hash: sha256:77b51c3f199eaf0554970e915af772932b529d702234eaebf40b2191d4a
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，点击“开发与服务”，在项目列表中找到开发者的项目，通过“增长 > 推送服务 > 配置”导航到“配置”页签。
 2. 选择开发者的应用，点击实况窗-调测设备管理，根据[Push Token](push-get-token.md)添加调测设备后即可进行接入调测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/wciA37MlQoOBcfftt3Bfjw/zh-cn_image_0000002838524855.png?HW-CC-KV=V1&HW-CC-Date=20261218T232841Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA1F69032AF9D6C5C990FEC239ADE68E5A11D46801E8D4086DE9D6C5FBFF3313)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/XUAqFpicSrGK8xKH448Yqg/zh-cn_image_0000002812586102.png?HW-CC-KV=V1&HW-CC-Date=20261225T000034Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E874FAB2CBA43B02F0BA4D4A1EA32AEC9850F7629D5672B6F3A1F1CC72D0278)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/UdrGjBWbRnSdgEklDwiCdw/zh-cn_image_0000002810524952.png?HW-CC-KV=V1&HW-CC-Date=20261218T232841Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FD4F83E08CD1839184EFDA68C697C238D0D91851EA5399B1202049B564B9CE4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/9sWhu3_TT1Gd8lwPDmk2CA/zh-cn_image_0000002812746106.png?HW-CC-KV=V1&HW-CC-Date=20261225T000034Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F21C9CCD96AE10180A824958BE81DDC7657AAAC2633DCBF281E0BB50E67F378)

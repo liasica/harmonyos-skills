@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bluetooth-ove
 title: 蓝牙服务开发概述
 breadcrumb: 指南 > 系统 > 网络 > Connectivity Kit（短距通信服务） > 蓝牙 > 蓝牙服务开发概述
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:47+08:00
+scraped_at: 2026-12-25T07:59:49+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:2d6de41d19cf716858265d93c828fbff2b2c38daf4f22fa6c2a3d69c4462ba32
+content_hash: sha256:9b280b83ad16bc63949bb6f8310879c9fdc9611ae8f0bba0ef8b047d41f34d70
 ---
 
 ## 概述
@@ -30,7 +30,7 @@ content_hash: sha256:2d6de41d19cf716858265d93c828fbff2b2c38daf4f22fa6c2a3d69c446
 
 在蓝牙服务开发过程中，涉及两种维度的地址类型定义。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/M1_fyAlATIuyoa6f_7icmQ/zh-cn_image_0000002810364276.png?HW-CC-KV=V1&HW-CC-Date=20261218T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=F903C7F408DF0E82F81970017B536517A76748186CA681C7A41C2B728C34A845)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/smdcJR7VTNmIo6Iih5pGrQ/zh-cn_image_0000002840625275.png?HW-CC-KV=V1&HW-CC-Date=20261224T235949Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FF4E505F247C168476C2CA38E7C8196B693AC41243B026970A072F31A684031)
 
 **图1** 蓝牙设备地址类型
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/theme-skinnin
 title: 设置应用内主题换肤
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 主题设置 > 设置应用内主题换肤
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:19+08:00
+scraped_at: 2026-12-25T07:59:26+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:ed5a358f72a255958899c3ea4080ff41060021eb50fa231277ff1ed9950feeb5
+content_hash: sha256:e6b099d2451429b3db333b2512ba8206692a10192956c4120da8f80fe58fb09f
 ---
 
 ## 概述
@@ -201,7 +201,7 @@ export let gAppTheme: CustomTheme = new AppTheme();
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/9WUs8KMRSya_AOA_lXvBNg/zh-cn_image_0000002838523701.png?HW-CC-KV=V1&HW-CC-Date=20261218T232718Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC538FB20EDAAA052C16F8123B15103E376B71E6721423D3ECFEDCAC52276712)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/lA_s51xdT3a_gDa9aF5oFA/zh-cn_image_0000002812584948.png?HW-CC-KV=V1&HW-CC-Date=20261224T235925Z&HW-CC-Expire=31536000000&HW-CC-Sign=D900A521AD4C248AF054D4CD59FA06774D7B5230287E62B9B78DCDC9C844CEEB)
 
   **说明** 
 
@@ -283,7 +283,7 @@ struct DisplayPage1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/hVLsw7VwSmSXLQGtyUxHOQ/zh-cn_image_0000002810523800.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232718Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE84B014C70BE315BD7322E496203DCC9F3DF0DC1465A92CCAF750B7B80FE9C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/_1xlN8gmT_u3XFCDipNxDQ/zh-cn_image_0000002812744950.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235925Z&HW-CC-Expire=31536000000&HW-CC-Sign=870FDF7459B24A296EFB4D4A6FBB3CB5A3E053ED4936C7918F93484C08475038)
 
 ## 设置应用页面局部深浅色
 
@@ -295,7 +295,7 @@ struct DisplayPage1 {
 
 设置局部深浅色时，需要添加dark.json资源文件，深浅色模式才会生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/9kQ-oBAFRkC6ruC3a2W9BQ/zh-cn_image_0000002838483733.png?HW-CC-KV=V1&HW-CC-Date=20261218T232718Z&HW-CC-Expire=31536000000&HW-CC-Sign=F01DEFBEFC51F127D20B159EBF41E5EA39A1A839333DA2B9D620C77FA764B987)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/KRO8cOdeQhOP_0h3mXSSJw/zh-cn_image_0000002840744795.png?HW-CC-KV=V1&HW-CC-Date=20261224T235925Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B554959A8FD3AE6D6471667785BDA1D5A5D3FA180066D5895D9B6053ECB2A33)
 
 dark.json数据示例：
 
@@ -348,7 +348,7 @@ struct DisplayPage3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/KoRlURoZRY6FSNCoVrLspQ/zh-cn_image_0000002810363806.png?HW-CC-KV=V1&HW-CC-Date=20261218T232718Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA6979D605512E971D0D7020E54B0FBE1D7CA476E926F85A7F312BBEC937ECCE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/fVmjI5xbRQ6HznBsrEZErw/zh-cn_image_0000002840624803.png?HW-CC-KV=V1&HW-CC-Date=20261224T235925Z&HW-CC-Expire=31536000000&HW-CC-Sign=5773F8644B7EB600351CBD57175E0EB1A332C2C9428CF4F617A521B986E3B4FA)
 
 ## 系统缺省token色值
 

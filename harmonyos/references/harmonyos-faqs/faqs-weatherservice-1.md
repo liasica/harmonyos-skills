@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-weatherser
 title: 查询天气数据失败怎么解决
 breadcrumb: FAQ > 应用服务开发 > 天气数据服务（Weather Service Kit） > 查询天气数据失败怎么解决
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:41+08:00
-doc_updated_at: 2026-10-27
+scraped_at: 2026-12-25T08:08:10+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:86b6955aa74bbf101c720c9b257c021723066ee6f3f2680632503c7d5e57da14
 ---
 

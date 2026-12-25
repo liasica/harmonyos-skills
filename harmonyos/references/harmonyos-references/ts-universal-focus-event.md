@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 焦点事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 交互响应事件 > 焦点事件
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:35+08:00
+scraped_at: 2026-12-25T08:02:08+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:d1c5ad393ee71351f92635f87d3ff1c1be4f2a39fb25fcb120640819668c12a4
+content_hash: sha256:7019f27c5b828993a32b4451ecfd3319d449beeed7209b4c97171207b9e4b438
 ---
 
 焦点事件指页面焦点在可获焦组件间移动时触发的事件，组件可使用焦点事件来处理相关逻辑。
@@ -119,4 +119,4 @@ struct FocusEventExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/nt6g6slTQ1KOWrXN8KndJw/zh-cn_image_0000002810365542.png?HW-CC-KV=V1&HW-CC-Date=20261218T233035Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D3DA01289148AA1105195ADA6EF607104EBA74E152BBC9559BD9F0458F54A0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/SzHsKEr4RyC8F66v7tYmOg/zh-cn_image_0000002840626545.png?HW-CC-KV=V1&HW-CC-Date=20261225T000208Z&HW-CC-Expire=31536000000&HW-CC-Sign=5309C5D106B7FDF38E230069A68EFD5A376163F493C3D89411A3FACF74BA0328)

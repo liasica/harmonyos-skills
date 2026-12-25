@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-vis
 title: 背景流光
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 视效 > 背景流光
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:33+08:00
+scraped_at: 2026-12-25T07:59:38+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:b1e0d21c052ddd54bb1909e5d238dc45f3a6f0eef3915545cb9f4fdaeb18e1b3
+content_hash: sha256:2335b8d64a85bab23d3f587d54164f1f3dec8b6dab8a3f1505bf478dd061121a
 ---
 
 ## 场景介绍
@@ -52,4 +52,4 @@ content_hash: sha256:b1e0d21c052ddd54bb1909e5d238dc45f3a6f0eef3915545cb9f4fdaeb1
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/gHB1zJsAQdWAMlhHvEXN3Q/zh-cn_image_0000002810524188.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=65A7487E791AB00F3D80D4985DC751899658A897DEAA760D70C0170289F1AE05)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/9qudLhx2R2aEBG0IpNQAmQ/zh-cn_image_0000002812745338.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235938Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAEA820B3D89FC36D2D490915423A853AB8FD8233FBEBA8D5E82F7700954DCE3)

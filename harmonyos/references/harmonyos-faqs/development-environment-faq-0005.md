@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/development-env
 title: 环境检查时显示ohpm registry access不通过问题排查
 breadcrumb: FAQ > DevEco Studio > 环境准备 > 常见问题 > 环境检查时显示ohpm registry access不通过问题排查
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:cd67098ea4943a75c347aab93188a905382cca902f2cff2331ec9ea6f0bc5c79
+scraped_at: 2026-12-25T08:08:18+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:1136c25ff237c76fae8ceadddd8c92fa74e6d475f3839936d9382dc8c8a7a5b4
 ---
 
 **Q：环境检查时显示ohpm registry access不通过，registry地址校验连接不通过，详细信息提示“check whether the ohpm repository is correctly set”时如何处理？**
 
 **A**：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/1OUfJHxCRoK48PkQVci00g/zh-cn_image_0000002802143089.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=F886308A5F867C2CCFDADFA632AC297325496B916FCC7886EA5FACFCCB7C6652 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/f7Bp3AJ5Swi0JBWYrtizAg/zh-cn_image_0000002802143089.png?HW-CC-KV=V1&HW-CC-Date=20261225T000818Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7826BA295A9C6C261068C01728C0631E88585A73DB984A4C147D6BDCE103E86 "单击放大")
 
 ohpm registry access不通过可能有以下几种情况：
 
@@ -48,15 +48,11 @@ ohpm registry access不通过可能有以下几种情况：
      ohpm info @ohos/lottie
      ```
 
-     执行结果如下图所示，则说明代理设置成功。
-
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/EXb1Uf57T3aRMaMJH_ogDg/zh-cn_image_0000002772863250.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=60B4CEBEF34823B78B3AFDADDC84AAE48122532313DBCFF4F52B2C6B2531EAE2 "点击放大")
-
 **Q：环境检查时显示ohpm registry access不通过，registry证书地址校验不通过，详细信息提示“UNABLE\_TO\_VERIFY\_LEAF\_SIGNATURE”时如何处理？**
 
 A：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/FuvZ8Su8SvS6-vsFJC13zA/zh-cn_image_0000002772863252.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9246FAFD58D0E3A42908E07A65E4986D7B01B5CD0F1451ED16CA88040E5D733 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/9qsG_s3_TWWTWnfbReX-1A/zh-cn_image_0000002772863252.png?HW-CC-KV=V1&HW-CC-Date=20261225T000818Z&HW-CC-Expire=31536000000&HW-CC-Sign=079A17297E2579049ABE9C4FE1135C27E5424E68C9CF41A61B72287BE4DF4C2F "单击放大")
 
 该问题可能是校验registry证书时出现问题。
 

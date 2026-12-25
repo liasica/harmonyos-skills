@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/sourcemap-spl
 title: SourceMap Splitter工具
 breadcrumb: 指南 > 系统 > 调测调优 > 调试命令 > 命令行工具 > SourceMap Splitter工具
 category: harmonyos-guides
-scraped_at: 2026-11-04T08:30:04+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:eb4ce74a8aba7fd9a06717a001b439171f840fe54851a5b43816cafb1fa45d8e
+scraped_at: 2026-12-25T08:00:06+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:6684acd9a6a6eb9c66cc8eb2856942a432f9c89943d71e405416f58a1fce61a8
 ---
 
 ## 概述
@@ -105,7 +105,7 @@ node split-sourcemaps.js
 # 写法一：逗号分隔
 node split-sourcemaps.js --project /path/to/project --module entry,feature,library
 # 写法二：重复传入--module
-node split-sourcemaps.js --project /path/to/project --module entry --module feature
+node split-sourcemaps.js --project /path/to/project --module entry --module feature --module library
 ```
 
 由于entry等模块的聚合SourceMap文件通常包含其所依赖模块的源映射，不同模块之间可能出现指向同一源文件的重复条目。工具会按模块的给定顺序自动去重：首个出现的条目写入，后续指向相同输出路径的条目被跳过。若后续模块存在相同路径但内容不同的条目，工具会在标准错误中打印WARNING: potential version conflict ...提示，但不会中断，仍以首个为准。

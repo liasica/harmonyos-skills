@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-preview-4
 title: 如何实现Excel文件预览功能
 breadcrumb: FAQ > 应用服务开发 > 通用文件预览服务（Preview Kit） > 如何实现Excel文件预览功能
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-08-12
+scraped_at: 2026-12-25T08:08:11+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:572ebce9a0f97e2335b2c456168ab57086ef34f842168e493edb5482560a72fb
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-ads-1
 title: 如何解决华为开屏广告闪屏问题
 breadcrumb: FAQ > 应用服务开发 > 广告变现服务（Ads Kit） > 如何解决华为开屏广告闪屏问题
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:48+08:00
-doc_updated_at: 2026-06-26
+scraped_at: 2026-12-25T08:08:08+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:b85eda74e939e80569559fe2e6da8f309cf328daccf6e4984f91a747fe805bf1
 ---
 

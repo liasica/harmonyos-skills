@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 交易信息密码认证
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 数字盾服务 > 交易信息密码认证
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:41+08:00
+scraped_at: 2026-12-25T07:59:44+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:ab774760c6b7d3bcf37e46b5ff61185b058166bda62e903e92fcec7df4abf5a5
+content_hash: sha256:7d594f558daeb5e79375b903c0813d81dba3532b795d805c57c797d9fb5b9efa
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:ab774760c6b7d3bcf37e46b5ff61185b058166bda62e903e92fcec7df4a
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/tWFFZau2T6ezArfXrJfqdA/zh-cn_image_0000002810364242.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=6476F43B0E3AA45C9BC79AAC642020D81C67F907EC8BEE4E3FE629E2FDED8879)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/cBciy_XMRl66t5bRDhM4WA/zh-cn_image_0000002840625241.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235944Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D1ABFCA99A0BA6F58614C5F1F5FBC06C567296A8BF940B153BA17475E9F48CA)
 
 ## 接口说明
 
@@ -37,15 +37,15 @@ content_hash: sha256:ab774760c6b7d3bcf37e46b5ff61185b058166bda62e903e92fcec7df4a
 
 **图1** 无翻页密码认证
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/_wkDT2BARxyxNtWriKPYgw/zh-cn_image_0000002838524139.png?HW-CC-KV=V1&HW-CC-Date=20261218T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=074E85E0670034BD72389526E39564621F63772DB221F62B154C432DD0A77B18)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/m4xDRCKXRJi7K2QRUeHJNw/zh-cn_image_0000002812585386.png?HW-CC-KV=V1&HW-CC-Date=20261224T235944Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1F34C36722D6BC2F6CEDCE24B4902CCAB902612C0C89E5478193AAAE36DE8CF)
 
 **图2** 翻页密码认证-1
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/ISJ1v8kDSESq2DnYy-Wb0g/zh-cn_image_0000002810524238.png?HW-CC-KV=V1&HW-CC-Date=20261218T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=49618D1D80AD04410C0A17067458A5CA606DCF07BAE1FEBFBE432FF1F52EEFA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/RA8COsbFTSW723yZlsfLWQ/zh-cn_image_0000002812745388.png?HW-CC-KV=V1&HW-CC-Date=20261224T235944Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FDAC1B33A29BB6DC58F52DCD810807FF779325C0897F7B27849500FBCD2BBB2)
 
 **图3** 翻页密码认证-2
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/QAP3RK9iSJmpTRWDm_FG3A/zh-cn_image_0000002838484171.png?HW-CC-KV=V1&HW-CC-Date=20261218T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC646A6DE50E47DF9A87C898749E9E3E8D81B86D137DF60E72DA99C1DE3FFB59)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/s_epMoh2ScO6Ms6Sd9rCtA/zh-cn_image_0000002840745233.png?HW-CC-KV=V1&HW-CC-Date=20261224T235944Z&HW-CC-Expire=31536000000&HW-CC-Sign=7409D42823CCBF555E99A244778F495631E18BCAC03982F17E14D53E2BF4599E)
 
 交易信息格式说明如下：
 
@@ -71,7 +71,7 @@ content_hash: sha256:ab774760c6b7d3bcf37e46b5ff61185b058166bda62e903e92fcec7df4a
 
 如图为PC端使用数字盾密码进行交易认证时对应的TUI界面示例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/5sh4J4b2QI6FhF4pnLlrxA/zh-cn_image_0000002810364244.png?HW-CC-KV=V1&HW-CC-Date=20261218T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=B631694C2E491EA7F001F97EBD1DB1E6B893D0DD21D1C0139086592CE9DFF37E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/YJfMcL_iSIqsPiWooEjdFA/zh-cn_image_0000002840625243.png?HW-CC-KV=V1&HW-CC-Date=20261224T235944Z&HW-CC-Expire=31536000000&HW-CC-Sign=7525595285B3401A54D642FECCE2C5CACA14FB1EAFBB1166F84DDBF1A46265E0)
 
 PC场景数字盾规格说明如下：
 

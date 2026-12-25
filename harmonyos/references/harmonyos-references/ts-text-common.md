@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-text-c
 title: 文本组件公共接口
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 文本与输入 > 文本组件公共接口
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:37+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:2d8f47730ee3f75f433dd1d8b4add36d3227cff64d2abe47312701ad6aa3b113
+scraped_at: 2026-12-25T08:02:24+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:72bda804e52e16aabc92400d9cd7c5a98e2a856110d7a697df5946b7ee3c0259
 ---
 
 **说明** 
@@ -413,7 +413,7 @@ getRectsForRange(range: TextRange, widthStyle: RectWidthStyle, heightStyle: Rect
 | autoFill23+ | [TextMenuItemId](ts-text-common.md#textmenuitemid12) | 是 | 否 | 自动填充，为一级菜单项。点击后会展开二级菜单项“密码保险箱”，仅支持[Search](ts-basic-components-search.md)、[TextInput](ts-basic-components-textinput.md)、[TextArea](ts-basic-components-textarea.md)或[RichEditor](ts-basic-components-richeditor.md)。  **元服务API：** 从API version 23开始，该接口支持在元服务中使用。 |
 | passwordVault23+ | [TextMenuItemId](ts-text-common.md#textmenuitemid12) | 是 | 否 | 密码保险箱，为二级菜单项。点击该菜单项后会拉起密码保险箱应用，该应用提供自动填充账号密码能力，仅支持[Search](ts-basic-components-search.md)、[TextInput](ts-basic-components-textinput.md)、[TextArea](ts-basic-components-textarea.md)或[RichEditor](ts-basic-components-richeditor.md)。  **元服务API：** 从API version 23开始，该接口支持在元服务中使用。  **模型约束：** 此接口仅可在Stage模型下使用。 |
 
-### of
+### of12+
 
 static of(id: ResourceStr): TextMenuItemId
 
@@ -435,7 +435,7 @@ static of(id: ResourceStr): TextMenuItemId
 | --- | --- |
 | [TextMenuItemId](ts-text-common.md#textmenuitemid12) | 根据传入id创建的菜单项标识对象，用于识别菜单选项。 |
 
-### equals
+### equals12+
 
 equals(id: TextMenuItemId): boolean
 

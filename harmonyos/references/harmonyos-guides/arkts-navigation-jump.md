@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigat
 title: Navigation页面路由
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 设置组件导航和页面路由 > 组件导航(Navigation) (推荐) > Navigation页面路由
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:12+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:cd8c79ea3861e0ac24ae968b090a0653b69af71303e734645601d5b16269305e
+scraped_at: 2026-12-25T07:59:20+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:8c454a73839d207c82e9d080e61f6f182b1deba578186c82cd3d4f42ffff1c3b
 ---
 
 [Navigation](../harmonyos-references/ts-basic-components-navigation.md)路由相关操作均基于导航控制器[NavPathStack](../harmonyos-references/ts-basic-components-navigation.md#navpathstack10)提供的方法实现，每个Navigation都需要创建并传入一个NavPathStack对象，用于管理页面。NavPathStack主要提供了页面跳转、页面返回、页面替换、页面删除、参数获取、路由拦截等功能。
@@ -185,7 +185,7 @@ NavPathStack可以通过Push相关的接口（如[pushPath](../harmonyos-referen
    ```typescript
    let DOMAIN = 0x0000;
    this.pageInfo.pushPathByName('temp4-pageTwo', 'temp4-pageTwo Param', (popInfo) => {
-     hilog.info(DOMAIN, 'testTag', 'Pop page name is: ', popInfo.info.name, 'result: ',
+     hilog.info(DOMAIN, 'testTag', 'Pop page name is: %{public}s %{public}s %{public}s', popInfo.info.name, 'result: ',
        JSON.stringify(popInfo.result));
      // ...
    });
@@ -196,7 +196,7 @@ NavPathStack可以通过Push相关的接口（如[pushPath](../harmonyos-referen
    const DOMAIN = 0x0000;
    this.pageStack.pushDestination({
      name: 'pageTwo', param: 'PageTwo Param'}).catch((error: BusinessError) => {
-     hilog.error(DOMAIN, 'testTag', '[pushDestination]failed', 'error code = ', error.code,
+     hilog.error(DOMAIN, 'testTag', '[pushDestination]failed %{public}s %{public}s %{public}s %{public}s', 'error code = ', error.code,
        'error.message = ', error.message);
    }).then(() => {
      hilog.info(DOMAIN, 'testTag', '[pushDestination]success.');
@@ -206,7 +206,7 @@ NavPathStack可以通过Push相关的接口（如[pushPath](../harmonyos-referen
    ```typescript
    const DOMAIN = 0x0000;
    this.pageStack.pushDestinationByName('pageTwo', 'PageTwo Param').catch((error: BusinessError) => {
-     hilog.error(DOMAIN, 'testTag', '[pushDestinationByName]failed', 'error code = ', error.code,
+     hilog.error(DOMAIN, 'testTag', '[pushDestinationByName]failed %{public}s %{public}s %{public}s %{public}s', 'error code = ', error.code,
        'error.message = ', error.message);
    }).then(() => {
      hilog.info(DOMAIN, 'testTag', '[pushDestinationByName]success.');
@@ -252,7 +252,7 @@ const DOMAIN = 0x0000;
 // 带错误码的替换，跳转结束会触发异步回调，返回错误码信息
 this.pageStack.replaceDestination({ name: 'pageTwo', param: 'PageTwo Param' })
   .catch((error: BusinessError) => {
-    hilog.error(DOMAIN, 'testTag', '[replaceDestination]failed', 'error code = ', error.code,
+    hilog.error(DOMAIN, 'testTag', '[replaceDestination]failed %{public}s %{public}s %{public}s %{public}s', 'error code = ', error.code,
       'error.message = ', error.message);
   }).then(() => {
   hilog.info(DOMAIN, 'testTag', '[replaceDestination]success.');
@@ -700,4 +700,4 @@ export struct PageTwo {
    ```
 2. 工程配置文件[module.json5](module-configuration-file.md)中配置{"routerMap": "$profile:router\_map"}。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/-exjFmtHTf-fyGGyaK-0Lg/zh-cn_image_0000002810363324.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5B0EAD906B4279D19E2610D68F41A5CD51B0F356A21C3744B41C97A74AD55D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/9gBUynW3Q16ZHunROWGnBg/zh-cn_image_0000002840624323.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B9499AD13B35AC820BE434553B392AA126F4FC1D7ED1ECD9CE5BDE5903356ED)

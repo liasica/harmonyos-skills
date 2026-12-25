@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: PerfTest错误码
 breadcrumb: API参考 > 系统 > 调测调优 > Test Kit（应用测试服务） > 错误码 > PerfTest错误码
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:45+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:e0d401f58bfce512b7963341992a6fad49609994d258675e0d7cbb4c62898538
+scraped_at: 2026-12-25T08:04:26+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:4f187127d4563bad75224d962d571f58bdfad7aeb989abf751bf0e4af052c9f4
 ---
 
 **说明** 
@@ -48,7 +48,7 @@ Internal error.
 **处理步骤**
 
 1. 尝试通过重试解决IPC传输失败问题。
-2. 判断PerfTest对象是否已被销毁，若已销毁需要重新使用[PerfTest.create](js-apis-perftest.md#create)创建PerfTest对象。
+2. 判断PerfTest对象是否已被销毁，若已销毁需要重新使用[PerfTest.create()](js-apis-perftest.md#create)创建PerfTest对象。
 
 ## 32400003 参数校验失败
 
@@ -121,7 +121,7 @@ Failed to obtain the measurement result.
 
 **处理步骤**
 
-首先保证[PerfTest.run](js-apis-perftest.md#run)接口已执行完成且未抛出异常，确保测试数据已采集完成，再获取指定数据。
+首先保证[PerfTest.run()](js-apis-perftest.md#run)接口已执行完成且未抛出异常，确保测试数据已采集完成，再获取指定数据。
 
 ## 32400007 接口不支持并行调用
 

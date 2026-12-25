@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-
 title: 创建网格 (Grid/GridItem)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 列表与网格 > 创建网格 (Grid/GridItem)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:13+08:00
+scraped_at: 2026-12-25T07:59:21+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:1d741bda50dea177806ff948a49012666442538a0ab52e873511347887e6337c
+content_hash: sha256:e0727d0aa6cb7e4c5abc91be6827e2e7fb6e4501fb251a3b41d9972e505488c3
 ---
 
 ## 概述
@@ -24,7 +24,7 @@ Grid组件为网格容器，其中容器内各条目对应一个GridItem组件�
 
 **图1** Grid与GridItem组件关系
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/3CeZitc1QjOZl3ZjisIODA/zh-cn_image_0000002838483375.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD2C8A02F2A63019F4A231F0A7FE16BF836339AB3FA72456466D09E6D3EE4BC6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/35bUyhroR6iNgfvcO8GDAg/zh-cn_image_0000002840744441.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD1C6D3C21C1FAC091A40918B7B603E4E86E2F2478FB809B5B59FE5CC51F27D6)
 
 **说明** 
 
@@ -34,7 +34,7 @@ Grid的子组件必须是GridItem组件。
 
 **图2** 网格布局
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/9eWSyEcsQqWokCCMk-aSow/zh-cn_image_0000002838523325.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C3BFD9495CC34FAAFF35A0E737EA02A46180C526B1E62F9C5DDFB18E0E1BE5E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/JVxxljJRRJ-ZW1yjt5lo2g/zh-cn_image_0000002812584574.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=6715C87B4DB0AB23941B31AB50492EDD6A19FDA5D8509461BFA3A6947A94CA38)
 
 如果Grid组件设置了宽高属性，则其尺寸为设置值。如果没有设置宽高属性，Grid组件的尺寸默认适应其父组件的尺寸。
 
@@ -54,7 +54,7 @@ rowsTemplate和columnsTemplate属性值是一个由多个空格和'数字+fr'间
 
 **图3** 行列数量占比示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/aw6271KRQgmP-G2dilIJYA/zh-cn_image_0000002810363448.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=25BC6628C5ECCA2CFA8CD326033E86230180BE13C107A4C640FE970F94FA6A83)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/LCEVGYUuQ9Cbx7ibkNQ2Tg/zh-cn_image_0000002840624447.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=0870AA1C3CEC45BDF16808F4BE284A7B7EA4AA220E35A5AEB44D23002FF294B0)
 
 如上图所示，构建的是一个三行三列的网格布局，其在垂直方向上分为三等份，每行占一份；在水平方向上分为四等份，第一列占一份，第二列占两份，第三列占一份。
 
@@ -78,13 +78,13 @@ Grid() {
 
 **图4** 不均匀网格布局
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/Bz9ZaGjZQNOXY0ntfwPxmQ/zh-cn_image_0000002838523347.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A52D9B3E1871FDD11ECAF89165999A9FEB6AFAB624E15E8DDA30A74AC8FDC02)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/jS-JwHIRSa6ce0_AbUqrlg/zh-cn_image_0000002812584596.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=E45AE451C49F3177AC2266C1C057111BE74DD4E745C503940D8E21650B81CBAF)
 
 例如计算器的按键布局就是常见的不均匀网格布局场景。如下图，计算器中的按键“0”和“=”，按键“0”横跨第一、二两列，按键“=”横跨第六、七两行。使用Grid构建的网格布局，其行列标号从0开始，依次编号。
 
 **图5** 计算器
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/43G4GZTfR9a7Q_gDUnaWrA/zh-cn_image_0000002810523444.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=B30DC37E31D71BD091639A9B829C015A7EE7A7A82BA59000F29D0E882B4B08E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/9HRDVKajRfWoqJvKxX57sw/zh-cn_image_0000002812744598.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A18EA9E8A1CCF3D515DA62BD8762EB90E2F2D94D9C9F5BFEB3DE47173290108)
 
 在网格中，可以通过onGetRectByIndex返回的[rowStart,columnStart,rowSpan,columnSpan]来实现跨行跨列布局，其中rowStart和columnStart属性表示指定当前元素起始行号和起始列号，rowSpan和columnSpan属性表示指定当前元素的占用行数和占用列数。
 
@@ -118,7 +118,7 @@ Grid(undefined, this.layoutOptions) {
 
 **图6** 主轴方向示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/3T2Vrn2BRcKwDx-WH_wk3w/zh-cn_image_0000002838483377.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=49EDD8597583F3E446E79C5FBD05B7E27BF066B5B6A2C67F6123A42AF56C3C69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/EY_GNleJTSCr3fmpbX5EPw/zh-cn_image_0000002840744443.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=A94CFC62120904C3787A5D0DAB4D109C9D59F65690EC72884BB590BDF42E04A0)
 
 当前layoutDirection设置为Row时，先从左到右排列，排满一行再排下一行。当前layoutDirection设置为Column时，先从上到下排列，排满一列再排下一列，如上图所示。此时，将maxCount属性设为3，表示主轴方向上最大显示的网格单元数量为3。
 
@@ -142,7 +142,7 @@ Grid() {
 
 **图7** 通用办公服务
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/oTV6GH5ySZG3wqAorQv0OQ/zh-cn_image_0000002810363450.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=B543676739A7EFA1EFC6E708755C5F192E13A28CAAF3BD8EF9196BF53F081BC3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/IG7dOqIiT5WXg-EwW6d8mQ/zh-cn_image_0000002840624449.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=53F22B82E5C9DAD486F753CB8383AE605DCA5EC9D9806E3A0F3EBC546F1930AF)
 
 Grid组件可以通过二维布局的方式显示一组GridItem子组件。
 
@@ -224,7 +224,7 @@ export struct DataInGrid {
 
 **图8** 网格的行列间距
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/S7Bx57miTN26DlhVHW1Jdw/zh-cn_image_0000002838523349.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=494DC1F1E50ACDDFDCE7B7B7D8BE72D0B6422918F75C9DEBFB65982B12A06290)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/2NaBTjtmQ4yslLk-HKvaQQ/zh-cn_image_0000002812584598.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=99D55A77147B8DC307DF2CAFAA7D989CCBC7F37A3D2AE852CC2BBC4A325448E3)
 
 通过Grid的[rowsGap](../harmonyos-references/ts-container-grid.md#rowsgap)和[columnsGap](../harmonyos-references/ts-container-grid.md#columnsgap)可以设置网格布局的行列间距。在图5所示的计算器中，行间距为15vp，列间距为10vp。
 
@@ -242,7 +242,7 @@ Grid() {
 
 **图9** 横向可滚动网格布局
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/Hf7oSz-eSzC5R0TCZ8X2OA/zh-cn_image_0000002810523446.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=27216FF7DFAB0B335622A4F5D90BF2020E6B02C89A555805E3186CE47173C316)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/-AYkIa9MQtW_2Q_RNEJiUw/zh-cn_image_0000002812744600.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F46156C9AB7E388A308E0AB085F31AF4BA126A74965D536566DC89A8C078E12)
 
 如果设置的是columnsTemplate，Grid的滚动方向为垂直方向；如果设置的是rowsTemplate，Grid的滚动方向为水平方向。
 
@@ -291,7 +291,7 @@ export struct ScrollableGrid {
 
 **图10** 日历翻页
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/QeMiOMi9QTyRZH_CTLcRGw/zh-cn_image_0000002838483379.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1E99707FCE261D1877B7B562E900320EA25DCB6D05360251A680D9FB03647B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/PeA_hRRpQzKE7jjd1QKMfA/zh-cn_image_0000002840744445.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBF39F5C8B64677D36166925DEC059F45210DF876FF4024855AA14CF4C7D3253)
 
 Grid组件初始化时，可以绑定一个[Scroller](../harmonyos-references/ts-container-scroll.md#scroller)对象，用于进行滚动控制，例如通过Scroller对象的[scrollPage](../harmonyos-references/ts-container-scroll.md#scrollpage9)方法进行翻页。
 
@@ -353,7 +353,7 @@ Column({ space: 5 }){
 
 **图11** 网格的外置滚动条
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/DjdjmXkrRYa20dp5EtrviQ/zh-cn_image_0000002810363452.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDEEDAD133EAEC86030C29F4E551B44CDB9DD1088DC703B99DA7D05CACF8ABD3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/53lK-7kfSGG9aRco_FPDsg/zh-cn_image_0000002840624451.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=518A5687A3BFAA28F47CF1C67D8084F3C93FE138AAD0473700F666E5A5F5BB54)
 
 **说明** 
 
@@ -366,7 +366,7 @@ Column({ space: 5 }){
 
 **Grid手指滑动多选示例效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/5SwFrpfURdSnTuHgUUyEkQ/zh-cn_image_0000002838523351.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A13499B0D2F079C3FD37313DB5D4FB6354D35235A8242159A7E4DC9A2AA4271)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/X9Z48yd_TOW5dB6Ps5OYHA/zh-cn_image_0000002812584600.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=B34B61C24273AB7B31AF94E7CDC91BBC676EF0101A5DBA5295A34A69A220A8E6)
 
 ### 设置编辑模式
 

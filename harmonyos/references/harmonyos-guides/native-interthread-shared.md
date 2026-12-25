@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-intert
 title: C++线程间数据共享场景
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS并发 > 应用多线程开发实践 > 应用多线程开发实践案例 > C++线程间数据共享场景
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:47:33+08:00
-doc_updated_at: 2026-11-18
+scraped_at: 2026-12-25T07:59:14+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:5de63a514eb7986bb126be078b4bc6d0483204ba4d165bff3350443fb3a4bea5
 ---
 

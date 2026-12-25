@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/appgallery-kit-
 title: 动态图标及名称配置切换常见问题
 breadcrumb: FAQ > 应用服务开发 > 应用市场服务（AppGallery Kit） > 常见问题 > 动态图标及名称配置切换常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:10:06+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:66635cc752431581d96ad786c20f00c6f534383c6625f1948ae6f1db98ba7179
+scraped_at: 2026-12-25T08:08:14+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:eef340c42c04ef4a4a81d2868a6df77d540f8a9a106a5b3e71fba607c28f3795
 ---
 
 **Q：动态图标切换调用selectDynamicIcon接口只能再次进入应用才能生效吗？**
@@ -49,7 +49,7 @@ content_hash: sha256:66635cc752431581d96ad786c20f00c6f534383c6625f1948ae6f1db98b
 1. 开发前准备：
 
    使用图标管理服务之前，请先[申请开通服务](../harmonyos-guides/appgallery-appinfo-manage.md#申请开通服务)。
-2. [通过HarmonyOS 开发者中心配置应用图标](../harmonyos-guides/appgallery-appinfo-manage.md#通过appgallery-connect配置应用图标)：
+2. [通过HarmonyOS 开发者中心配置应用图标](../doccenter-capabilities/appgallery-appinfo-manage.md#通过harmonyos-开发者中心配置应用图标)：
 
    登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/#/home/)，点击“APP与元服务”，在应用列表中选择已经开通图标管理服务的HarmonyOS应用，选择“分发 > 服务 > 图标管理”，进入图标管理页面，就可以管理HarmonyOS应用的个性化图标，包括[创建图标](../harmonyos-guides/appgallery-appinfo-manage.md#创建图标)、[编辑和更新图标](../harmonyos-guides/appgallery-appinfo-manage.md#编辑和更新图标)、[删除图标](../harmonyos-guides/appgallery-appinfo-manage.md#删除图标)。
 3. [实现应用图标动态切换](../harmonyos-guides/appgallery-appinfo-use.md)：

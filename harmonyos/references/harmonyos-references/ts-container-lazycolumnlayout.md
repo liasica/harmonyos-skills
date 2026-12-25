@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: LazyColumnLayout
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > LazyColumnLayout
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:43+08:00
+scraped_at: 2026-12-25T08:02:15+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:e3d213fc9b01289c0c62b2a20792b0f5886ff68427099c72f7d0fa4309fe6b2e
+content_hash: sha256:9b664647a548320f120d0d1df255cdc11c0f82c6eb40cb46bf56ce07e7d9916b
 ---
 
 该组件用于实现支持懒加载的垂直线性布局，其父组件仅限于[List](ts-container-list.md)、[Scroll](ts-container-scroll.md)、[WaterFlow](ts-container-waterflow.md)或[FlowItem](ts-container-flowitem.md)，并支持使用[自定义组件](../harmonyos-guides/arkts-create-custom-components.md)或[NodeContainer](ts-basic-components-nodecontainer.md)组件封装后应用在上述组件中。
@@ -341,7 +341,7 @@ struct LazyColumnLayoutSample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/tRMjty-IQnm5Ms-9Q1prEA/zh-cn_image_0000002810525742.png?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2956A6FC39E07662EA0C52E762EB267D7F74E6A69AD4F82956361127DC9C119)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/_xTH_Fz-Twme0tB06LUisQ/zh-cn_image_0000002812746902.png?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAE512CBF426109E41A27084067BCE6AC42FF26A8D9DED3D10AA5C6AD3A23395)
 
 ### 示例2（设置头部组件或尾部组件及吸附效果）
 
@@ -512,4 +512,4 @@ export class MyDataSource<T> extends BasicDataSource<T> {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/KRXA-0diQyGvVuF66OrgbQ/zh-cn_image_0000002838485675.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=D49253E9D9566474E2EF5DFF2E406ED0A963A88D17C3A04B2311093CC9CE3AEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/fuVgYmjjSpSulDgVmkb4Wg/zh-cn_image_0000002840746747.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=74F2BD16BFAF9421103C7BDE03E42A5F1E08250B2D8A9026E9BCE0FABF825699)

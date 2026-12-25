@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 安全区域
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 布局与边框 > 安全区域
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:37+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:96e0759d79b76e02e7b0aaca57fb510acbb3e84d0d40041cf619f37acee92596
+scraped_at: 2026-12-25T08:02:11+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:06e5548eb198e2b27d51167504823b30b3e46b58100128116457ae2b8dc60f51
 ---
 
 安全区域是指页面的显示区域，默认情况下开发者开发的界面都布局在安全区域内，不与系统设置的避让区（如状态栏、导航栏）重叠。提供属性方法允许开发者设置组件绘制内容突破安全区域限制：
@@ -16,24 +16,27 @@ content_hash: sha256:96e0759d79b76e02e7b0aaca57fb510acbb3e84d0d40041cf619f37acee
 
 页面中有标题栏等文字不希望和避让区重叠时，建议对组件设置expandSafeArea属性实现沉浸式效果，也可直接通过窗口接口[setWindowLayoutFullScreen](arkts-apis-window-window.md#setwindowlayoutfullscreen9)实现全屏沉浸式效果。
 
+从API version 12开始，可在module.json5中添加以下配置项，摄像头挖孔区域会视为避让区，实现页面默认避让挖孔：
+
+```json5
+{
+  "module": {
+    // 其他配置项省略
+    "metadata": [
+      {
+        "name": "avoid_cutout",
+        "value": "true"
+      }
+    ]
+  }
+}
+```
+
 **说明** 
 
 * 从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
 * 本模块接口仅可在Stage模型下使用。
 * 摄像头挖孔区域不属于避让区，页面默认不避让挖孔。
-* 从API version 12开始，可在module.json5中添加以下配置项，摄像头挖孔区域会视为避让区，实现页面默认避让挖孔：
-
-  "metadata": [
-
-  {
-
-  "name": "avoid\_cutout",
-
-  "value": "true",
-
-  }
-
-  ],
 
 ## expandSafeArea
 
@@ -231,7 +234,7 @@ struct SafeAreaExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/L1ZpORr-SkqovZHYQoY4xw/zh-cn_image_0000002810525566.png?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=F66B2C9A0CEC55819BB58FD9CF46428EDC54FE59C072E5D8754CDC08BECC91AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/777OxNCNQ9-0_FzVdqiVAA/zh-cn_image_0000002812746724.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B7961A33358321B7330270B9336F63C069F5AFAAC5DD557973EBF7FAFE5A63A)
 
 ### 示例2（同时设置固定宽高和expandSafeArea属性）
 
@@ -263,7 +266,7 @@ struct SafeAreaExample2 {
 
 如下图：Column组件扩展至了顶部状态栏[SafeAreaEdge.TOP]，未扩展至底部导航条[SafeAreaEdge.BOTTOM]，扩展后的组件高度维持设置值不变。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/HSN3MITASYuQsmpToKSr1A/zh-cn_image_0000002838485499.png?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3C3BF80F2499EE25C2295DB8B44D1D57EAA282763B87D77CA41857BDC97D163)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/aW2F0xAnSv6mmmksjyodiw/zh-cn_image_0000002840746565.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DD7C0DFCA03DFF682606C34082CDE1C6D35C87BD3CD842520FB37014BE6F72F)
 
 ### 示例3（键盘避让时固定背景图位置）
 
@@ -307,7 +310,7 @@ struct SafeAreaExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/7eKUdsnJQ9y5ZqQo-F5yzw/zh-cn_image_0000002810365572.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=260BD3D10D22349511EA16A90AE22F7A9953B53637FE57E821FAB59EEC9CA709)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/aetoOl5bT1OlQ-qAgqY0jQ/zh-cn_image_0000002840626577.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E7A639C7676456EF63FC5354CC41C4122A33BB5E337058ABA37B0821F3E525E)
 
 ### 示例4（设置键盘避让模式为压缩）
 
@@ -357,7 +360,7 @@ struct KeyboardAvoidExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/GXTj42AeQwC6qV3V24U3nw/zh-cn_image_0000002838525471.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=573477ABAEAD7197568FECB5B8BB58ECBD0CE069B0D36646C632C9C60BF694AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/BW8Fz-SBQs60qTVNRZtaQQ/zh-cn_image_0000002812586720.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEF5491CD710BE4799FB8721ABA760065FE31427EBFCB3F07AB8E86001B388A0)
 
 ### 示例5（设置键盘避让模式为上抬）
 
@@ -407,7 +410,7 @@ struct KeyboardAvoidExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/uo4t6KgdTRekncDFyeQhpw/zh-cn_image_0000002810525568.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E4AD8F17941A3AEF09275EE19E23DD035BC90D83EA660F20C697AE11CDB8003)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/fIUdBZM0RCWDvny9K-wkiA/zh-cn_image_0000002812746726.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=31959100D0617B5E84E6DA47F49F99FF6B8E1338CDA6198EE4C5F20C077D2B33)
 
 ### 示例6（切换避让模式）
 
@@ -466,7 +469,7 @@ struct KeyboardAvoidExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/j5W3myiUTJKy0FYxHLpTKg/zh-cn_image_0000002838485501.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E004113AD8F747A5DB453B6DD62BA88743F7F4FF9FF7096723BCE47EB826B29)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/dF2rJeibRcSkDw_4W_h7mA/zh-cn_image_0000002840746567.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AA5EB436756FCBEFD3A24C66D36BF555837FBAAC5E7CB8E1CA6A7B0BFB7835F)
 
 ### 示例7（滚动类容器扩展安全区）
 
@@ -532,7 +535,7 @@ struct ExpandSafeAreaTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/FcwBfSMTR4OflpgfK9ME2Q/zh-cn_image_0000002810365574.png?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B110DE55F6C59664D799B71F37D66E25B5AF184529FDB0451D2A52C1F97FDAE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/RWNPpuMHS9i6soWlnVS6hA/zh-cn_image_0000002840626579.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0624FB2E1C04FC81D5BF1138B3D39C72D790BB1F84F819403DB20923C061259)
 
 ### 示例8（ignoreLayoutSafeArea延伸组件布局范围）
 
@@ -573,7 +576,7 @@ struct IgnoreLayoutSafeAreaTest1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/uCB5W8qYTc27Xj62PA7png/zh-cn_image_0000002838525473.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D3C58EBA650F012A73B09458C7A3A67E820B9E3A2CDC1009A2970825E31615A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/c0idVFA1TfeeQQf1YQNwbA/zh-cn_image_0000002812586722.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EEFF68B017D2828DF47B8DEED9E0F21ACA2AB966E6E8ADE3FC91B937CECA370)
 
 ### 示例9（ignoreLayoutSafeArea配合LayoutPolicy.matchParent延伸组件布局范围）
 
@@ -612,7 +615,7 @@ struct IgnoreLayoutSafeAreaTest2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/G6oRFhmRQYGMaldrkBPmjQ/zh-cn_image_0000002810525570.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8C6D984D4E66A858368C8624187BC5B689C0BD3486CA4BE523B400A039918E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/yw3CONI9TGu6dUO0y_kN9w/zh-cn_image_0000002812746728.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EAE80004300D1CC3C5AC02B24AE8FDB59D7B695817372CC229C02411A327639)
 
 ### 示例10（expandSafeArea与ignoreLayoutSafeArea的区别）
 
@@ -684,4 +687,4 @@ struct IgnoreLayoutSafeAreaTest3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/kOuiKetUTC2QoAH8o0U4Ew/zh-cn_image_0000002838485503.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED461B041979A02167A7F05F9AE64C04EBE298088FDF17E8A75C79213A155BBC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/C4wg6jW_RjCz5WFjCYcHGQ/zh-cn_image_0000002840746569.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D3FAB1FBDF078B9F74F6F1519999E3CFAC185F0D6658249C3739AA1D0015CDF)

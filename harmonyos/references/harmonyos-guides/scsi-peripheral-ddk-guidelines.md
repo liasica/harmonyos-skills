@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scsi-peripher
 title: 开发适用SCSI协议的设备驱动
 breadcrumb: 指南 > 系统 > 硬件 > Driver Development Kit（驱动开发服务） > 扩展外设专项驱动开发 > 开发适用SCSI协议的设备驱动
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:57+08:00
+scraped_at: 2026-12-25T07:59:57+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:20fd125ee0795564c1ba9e3b94aa76c9cc2f16162615e61da1a45adbd5719973
+content_hash: sha256:8ba3ed1e3a8662c4d91bd5a4395faef09c5c26993d099faaadd7b532dc5e75d6
 ---
 
 ## 简介
@@ -49,7 +49,7 @@ ScsiPeripheralDDK支持SPC（SCSI Primary Commands）、SBC（SCSI Block Command
 
 **图1** ScsiPeripheralDDK调用原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/4d46tazvQsaA6J8g6KgXAg/zh-cn_image_0000002810364358.png?HW-CC-KV=V1&HW-CC-Date=20261218T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BDBD7AE591DAA6AE17EE4B3E0A5926BCB0CDF861F84165B982437E378D4CE24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Ji1VuUb4TRO88sQLvh9xPQ/zh-cn_image_0000002840625359.png?HW-CC-KV=V1&HW-CC-Date=20261224T235957Z&HW-CC-Expire=31536000000&HW-CC-Sign=163D85625D563E5B9BEE7B8A3C2EE06ACBC1BD3583F3DA677AB053F4808BD3B5)
 
 ### 约束与限制
 

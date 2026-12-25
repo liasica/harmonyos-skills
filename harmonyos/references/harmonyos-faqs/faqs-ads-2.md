@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-ads-2
 title: 激励广告回调中无法弹出Toast弹窗
 breadcrumb: FAQ > 应用服务开发 > 广告变现服务（Ads Kit） > 激励广告回调中无法弹出Toast弹窗
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:48+08:00
-doc_updated_at: 2026-07-30
+scraped_at: 2026-12-25T08:08:08+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:c97973a8eafa2411c43fe21444570b9e56af034274350facbb00773d3cba24aa
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-pdf-9
 title: PDF Kit提供的PDF转图片的多个API有什么区别
 breadcrumb: FAQ > 应用服务开发 > PDF文档解析服务（PDF Kit） > PDF Kit提供的PDF转图片的多个API有什么区别
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-08-12
+scraped_at: 2026-12-25T08:08:05+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:e5febb396dcb61276755ec59aa0d39ebd6d172cf93e47f46d0d90fed2fa74896
 ---
 

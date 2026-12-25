@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-withh
 title: 签约代扣场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 免密支付接入 > 签约代扣场景
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:46+08:00
+scraped_at: 2026-12-25T08:00:38+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:7d30a77d825ed28754ef29ca1f4df3242253075dccbe56e73ddd6bc3bf8d57c0
+content_hash: sha256:061726958c91d59336a3b1b9043d15d60257679e3569450d28e4b7f017457d8a
 ---
 
 ## 场景介绍
@@ -18,13 +18,13 @@ content_hash: sha256:7d30a77d825ed28754ef29ca1f4df3242253075dccbe56e73ddd6bc3bf8
 
 华为支付签约页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/gb6ztDPFSyWJU4LHDu76rA/zh-cn_image_0000002810365080.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=F393DC7987E54A7BE1DA39712A91BE7BD84A2B41759FB7923CE230E326A11A8B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/TAssh9obR9qzN2QUyceOvA/zh-cn_image_0000002840626081.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=190BD011BD4E52519168DB3FB68C61F2228A4D3CD3737F228701393BEE590DAD)
 
 ## 业务流程
 
 开发者通过接入Payment Kit 签约代扣能力，在获取用户签约授权的前提下，可以向用户的华为支付账户发起支付扣款，无需用户输入支付密码就可以优先使用签约的支付方式完成扣款。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/LPFpZ-29SB6c0rDx8RWgZQ/zh-cn_image_0000002838524979.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D3338024B59A5818F459A862F773555272341CE6BA0F209873CCD36B8C78897)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/IEVku4eWTFmTFRAr77psQg/zh-cn_image_0000002812586226.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F049EA7150E7E4C1DC4096EDF75BEFF05D6A5947F0A9028A9EE4F7B1358D927)
 
 1. 商户客户端请求商户服务端创建签约订单。
 2. 商户服务端按照商户模型调用Payment Kit服务端[直连商户预签约](../harmonyos-references/payment-withhold-presign.md)或[服务商预签约](../harmonyos-references/payment-partner-withhold-presign.md)接口。

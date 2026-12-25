@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-state-
 title: "@SyncMonitor：状态变量修改同步监听"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 状态管理与渲染控制 > 状态管理V2装饰器 > @SyncMonitor：状态变量修改同步监听
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:49+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:77c122e2980dd4fc4672d855de4851f5049a8230d678e1d53de039b6af3372f1
+scraped_at: 2026-12-25T08:02:34+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:588b672a8b8cf96d5c689a2bf80aeb7e0691bcde090de1c841f88eb47b655186
 ---
 
 @SyncMonitor用于[状态管理V2](../harmonyos-guides/arkts-state-management-overview.md#状态管理v2)，同步监听状态变量修改，使得状态变量支持深度监听。适用于需要精确监听对象嵌套属性变化、数组元素修改等深层状态变化的场景，解决了传统监听方式无法感知深层属性变化的问题，提升状态管理的精确性和开发效率。
@@ -34,7 +34,7 @@ const SyncMonitor: MonitorDecorator
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 130001 | The path is invalid. |
+| 130001 | @SyncMonitor failed to initialize, path type not valid, path(s) must be of type string |
 
 **示例：**
 

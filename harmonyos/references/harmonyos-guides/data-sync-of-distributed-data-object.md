@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-sync-of-
 title: 分布式数据对象跨设备数据同步 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 同应用跨设备数据同步（分布式） > 分布式数据对象跨设备数据同步 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:03+08:00
+scraped_at: 2026-12-25T07:59:11+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:85a4776ccaadb105167122b9275d3e31873245b20ef63941bffd03b18efbd6ad
+content_hash: sha256:27d48eb6d4f2a7f709f7ee45756f4acb40999678b511a9c1c698b83a6ec0bb86
 ---
 
 ## 场景介绍
@@ -33,7 +33,7 @@ content_hash: sha256:85a4776ccaadb105167122b9275d3e31873245b20ef63941bffd03b18ef
 
 **图1** 分布式数据对象运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/gz0qOPD7Q4Gs4q3eUKXLzw/zh-cn_image_0000002838522907.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=76C4F0403DDEF43F506419532ED53128C09E179F7A5045FBD3CD2D750ABCD543)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/vHMXnqLbTvG5Lb4Fo3_QIw/zh-cn_image_0000002812584158.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235911Z&HW-CC-Expire=31536000000&HW-CC-Sign=F44D1F0944E63C25FAAA49BED2941CA6C5291D5F8347153C2B9153D83229F469)
 
 分布式数据对象生长在分布式内存数据库之上，在分布式内存数据库上进行了JS对象型的封装，能像操作本地变量一样操作分布式数据对象，数据的跨设备同步由系统自动完成。
 
@@ -51,7 +51,7 @@ content_hash: sha256:85a4776ccaadb105167122b9275d3e31873245b20ef63941bffd03b18ef
 
 **图2** 对象的同步关系
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/X4Ouee8ES06e43YwjFcYpA/zh-cn_image_0000002810523002.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABF6F77C71EB56DB6E7B2B228AE4F33F74C84A38DB605687CAE1F931760F401F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/d9kEl5JQQuiW9sKbbG-0yw/zh-cn_image_0000002812744160.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235911Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F0052BDEBE46205ED9361DF79A16E06FF0CE41FAB3E3CFD5EC54A91C453452C)
 
 一个同步关系中，一个设备只能有一个对象加入。比如上图中，设备A的“分布式数据对象1”已经加入了session1的同步关系，所以设备A的“分布式数据对象2”就加入失败了。
 
@@ -78,7 +78,7 @@ dataObject['parents']['mom'] = "amy"; // 不支持的修改
 
 **图3** 数据同步视图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/rejlude9Q-2r4K6znWFb_A/zh-cn_image_0000002838482937.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=12E675DAD9226862FB7C8EE9035BB5D9DA0C1B7390EEC237E5B56E56CDAE516F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/g9jngCvlTbGDCdzUjhtgQw/zh-cn_image_0000002840744003.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235911Z&HW-CC-Expire=31536000000&HW-CC-Sign=596C16C73568FBEFD6D645CA0A9CF371BF2E621461206C9069996DE0F2149742)
 
 ### 对象持久化缓存机制
 

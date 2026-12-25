@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/vision-imagea
 title: AI识图
 breadcrumb: 指南 > AI > Vision Kit（场景化视觉服务） > AI识图
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:02+08:00
+scraped_at: 2026-12-25T08:00:51+08:00
 doc_updated_at: 2026-09-07
-content_hash: sha256:c44fcde9ea5e338946f09e9f70e3e3be0cf9c57d04c96c4fac798e24e7a3bd15
+content_hash: sha256:6c0480bd974ff08c0150d1b02397d89b7c9b1bf18371007c3d055e1cac49002c
 ---
 
 ## 场景介绍
@@ -34,7 +34,7 @@ AI识图是通过聚合OCR（Optical Character Recognition）、主体分割、�
 
 **图1** AI识图示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/sTO2l46-R_idUEWWR63Ilg/zh-cn_image_0000002838485291.png?HW-CC-KV=V1&HW-CC-Date=20261218T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEB6A396809D1569507DFC6E4123E115A5F296CC92D4F3CAAB3A64A84A8197AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/_102mdf8Ra2Oiagf5tIR1Q/zh-cn_image_0000002840746355.png?HW-CC-KV=V1&HW-CC-Date=20261225T000051Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2271D8A0B6722A29A1CE8FFFEE362D131FD1E48D93B944382BE70579E995ED7)
 
 ## 约束与限制
 

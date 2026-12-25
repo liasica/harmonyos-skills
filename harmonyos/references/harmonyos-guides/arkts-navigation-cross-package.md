@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigat
 title: Navigation跨包路由
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 设置组件导航和页面路由 > 组件导航(Navigation) (推荐) > Navigation跨包路由
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:12+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:2d0e0ce86e8985bfb18df1581ab0e694027fda68e283c4488b686089076bb82d
+scraped_at: 2026-12-25T07:59:20+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:dde3b058a45161e741d9719245405b9f50fed22c4d83827825fd818fc0f8d041
 ---
 
 Navigation提供[系统路由表](arkts-navigation-cross-package.md#系统路由表)和[自定义路由表](arkts-navigation-cross-package.md#自定义路由表)两种实现方式，通过路由表的配置可以完成本包和跨包的页面跳转。
@@ -204,7 +204,7 @@ export struct pageTwoTmp {
     .onBackPressed(() => {
       const popDestinationInfo = this.navPathStack.pop(); // 弹出路由栈的栈顶元素
       // $r('app.string.returnValue')需要替换为开发者所需的字符串资源文件，资源文件中的value值为“返回值”
-      hilog.info(DOMAIN, 'testTag', 'pop', this.context!.resourceManager.getStringSync($r('app.string.returnValue').id),
+      hilog.info(DOMAIN, 'testTag', 'pop %{public}s %{public}s', this.context!.resourceManager.getStringSync($r('app.string.returnValue').id),
         JSON.stringify(popDestinationInfo));
       return true;
     })
@@ -225,7 +225,7 @@ export struct pageOneTmp {
     .onBackPressed(() => {
       const popDestinationInfo = this.navPathStack.pop(); // 弹出路由栈的栈顶元素
       // $r('app.string.returnValue')需要替换为开发者所需的字符串资源文件，资源文件中的value值为“返回值”
-      hilog.info(DOMAIN, 'testTag', 'pop', this.context!.resourceManager.getStringSync($r('app.string.returnValue').id),
+      hilog.info(DOMAIN, 'testTag', 'pop %{public}s %{public}s', this.context!.resourceManager.getStringSync($r('app.string.returnValue').id),
         JSON.stringify(popDestinationInfo));
       return true;
     })
@@ -348,7 +348,7 @@ export struct pageOneTmp {
 
    **图1** HSP、HAR编译产物示意图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/O8PHebL4QomCNxMeonzOlQ/zh-cn_image_0000002838523223.png?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=F542A69B0ECC994151875CB219685408A459809DB0B09E7448A052240566821B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/PgUJsOcHQ3Kkvle0BZogxQ/zh-cn_image_0000002812584472.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB59E3607BF70E76D33D268147DED541A7EE295738078DC580A98989F699FAA6)
 
    在HAP的oh-package.json5配置文件中配置对HAR与HSP的依赖。
 
@@ -371,4 +371,4 @@ export struct pageOneTmp {
 
    **图2** Navigation跨包跳转示例
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/0yeodz-xS6y8J-Sqd7Mx6Q/zh-cn_image_0000002810523320.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232712Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8806FC43B0C99F5D2B78C7D57125E991CD25F20D1DC668B2FA0CA51FB2B7E01)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/x5CdC4vhS8KzRC6tpQuJng/zh-cn_image_0000002812744474.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=F21407D85AD5F5FF2AA803ED413EEC271592256B9DA83EF6C06D25C91574F3F5)

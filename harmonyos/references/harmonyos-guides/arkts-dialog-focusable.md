@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-dialog-
 title: 弹出框焦点策略
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用弹窗 > 弹出框 (Dialog) > 弹出框焦点策略
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:14+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:da69c720c7f83db7357e5e6d0281591bc8ecd86804d4296d5c30ca6994278825
+scraped_at: 2026-12-25T07:59:22+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:b739656c8a33c3decc2ba64868a528925b76260eba0086fe78327f3160166069
 ---
 
 ArkUI的弹出框焦点策略可以设定是否中断用户当前操作，并聚焦到新弹出的弹出框。若设定弹出框不获取焦点，则新弹出时不会中断用户当前操作，例如，当用户正在文本框中输入内容时，新弹出的弹出框不会关闭软键盘，焦点仍保留在文本框中。
@@ -61,7 +61,7 @@ ArkUI的弹出框焦点策略可以设定是否中断用户当前操作，并聚
      .justifyContent(FlexAlign.SpaceBetween)
    }
    ```
-2. 创建一个TextInput组件，在onChange事件函数中通过调用[UIContext](../harmonyos-references/arkts-apis-uicontext-uicontext.md)中的[getPromptAction](../harmonyos-references/arkts-apis-uicontext-uicontext.md#getpromptaction)方法获取[PromptAction](../harmonyos-references/arkts-apis-uicontext-promptaction.md)对象，再通过该对象调用[openCustomDialog](../harmonyos-references/arkts-apis-uicontext-promptaction.md#opencustomdialog12)接口，并设置[focusable](../harmonyos-references/js-apis-promptaction.md#basedialogoptions11)参数为false，以创建弹出框。
+2. 创建一个TextInput组件，在onChange事件函数中通过调用[UIContext](../harmonyos-references/arkts-apis-uicontext-uicontext.md)中的[getPromptAction](../harmonyos-references/arkts-apis-uicontext-uicontext.md#getpromptaction)方法获取[PromptAction](../harmonyos-references/arkts-apis-uicontext-promptaction.md)对象，再通过该对象调用[openCustomDialog](../harmonyos-references/arkts-apis-uicontext-promptaction.md#opencustomdialog12-1)接口，并设置[focusable](../harmonyos-references/js-apis-promptaction.md#basedialogoptions11)参数为false，以创建弹出框。
 
    ```typescript
    TextInput()
@@ -183,4 +183,4 @@ export struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/rqawTwHCT4-vPpknsTJhWQ/zh-cn_image_0000002838523525.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=8683D3DC21035EA53AA23530417F5508EA8D506D33BD3D54E9D4D0A2367BEA61)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/AYY1QvIFSgilcMAFyBjV_A/zh-cn_image_0000002812584774.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F992B2946CC85517766A71EC60D69BAF4686B4125E9171254597E7FA3134449)

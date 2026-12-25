@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 悬浮态效果
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 交互属性 > 悬浮态效果
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:39+08:00
+scraped_at: 2026-12-25T08:02:11+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:550cfd773513a59d5350a067de031380a7724eeb9a03c19a0b5d71a2ea571be0
+content_hash: sha256:648f1e5fe0680e969e04ab9f31846f5c649f555d5dd643ec4745e3a5a099d818
 ---
 
 设置组件的鼠标悬浮态显示效果，用于在鼠标指针悬停到组件上时呈现视觉反馈，帮助用户识别当前交互区域并提升界面交互体验。
@@ -87,4 +87,4 @@ struct HoverExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/8wueU4CZSzi_e4eSFTKV3Q/zh-cn_image_0000002810365620.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F59BE30DCD212405F9DC5173FD80E96A91EE0748E4E535CBFFEC888506E1463)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/lq1_C1N7S76EAEgXcuygxg/zh-cn_image_0000002840626625.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=65D0C65CDF012EB018C63AB3DDDC05B305C9D7C032015A70094D1A10D4507FE8)

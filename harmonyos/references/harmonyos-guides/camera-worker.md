@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-worker
 title: 在Worker线程中使用相机(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 在Worker线程中使用相机(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:13+08:00
+scraped_at: 2026-12-25T08:00:10+08:00
 doc_updated_at: 2026-11-20
-content_hash: sha256:421eff9aa1034196b330fc229742eed780b261dc90ff04dc949b223507bcd086
+content_hash: sha256:5d4f853f27ebfee59aa73424cb8736e2606941fd6b743a2cd81652adea0b9f10
 ---
 
 [Worker](worker-introduction.md)主要作用是为应用程序提供一个多线程的运行环境，可满足应用程序在执行过程中与主线程分离，在后台线程中运行一个脚本进行耗时操作，极大避免类似计算密集型或高延迟的任务阻塞主线程的运行。
@@ -251,8 +251,8 @@ content_hash: sha256:421eff9aa1034196b330fc229742eed780b261dc90ff04dc949b223507b
 
 不使用Worker：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/BkOnXKf6RYqcc6zf3LLj4g/zh-cn_image_0000002838484423.png?HW-CC-KV=V1&HW-CC-Date=20261218T232813Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B458B1C1080E0FB38DAE4FC1185E39535A60FDFFBE77A7C764F6E775E50173D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/rT6NVPpkT96RLulBpCdLDw/zh-cn_image_0000002840745485.png?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=30DEABDE1A5752CC3E5171735D75C184277473ACA1A1F32A67F025EB088B7A43)
 
 使用Worker：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/fRUY6HU-TE-7z3tkmpr2fQ/zh-cn_image_0000002810364496.png?HW-CC-KV=V1&HW-CC-Date=20261218T232813Z&HW-CC-Expire=31536000000&HW-CC-Sign=61D8AF7786F2F328F414BC5E76247CA357B3FA51A8D8ACE6E311DF08F2A32AFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/tGswo_uLQ0KIIcakviq1hQ/zh-cn_image_0000002840625497.png?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B405C7317174D7BC3A08DCFF84637FF30C12DDC08DB9BC9CD578FCC7C0CC41A)

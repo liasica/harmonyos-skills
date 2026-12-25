@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Marquee
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 信息展示 > Marquee
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:55+08:00
+scraped_at: 2026-12-25T08:02:25+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:56c4cdff6fbc8746323319c313c23c461d777329ee156f5a43df4957084916a8
+content_hash: sha256:6be0d49498170d467cdb833fc8177044cc79981ab6db662bcb9860d22c23b720
 ---
 
 跑马灯组件，用于滚动展示一段单行文本，支持自定义滚动速度、方向、循环次数等。仅当文本内容宽度大于等于跑马灯组件宽度时滚动，否则不滚动。适用于需要在有限空间内展示较长文本的场景，如新闻标题滚动、通知公告、广告轮播等，可以有效节省界面空间并吸引用户注意。
@@ -347,7 +347,7 @@ struct MarqueeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/h3HVh8ksR3GI0a10KZyMiA/zh-cn_image_0000002838485967.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233054Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAC9A9B996ECB27D663BA793ACFC3D9109FB023833F55B35338E326CD4938D01)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/gRe_0CxzQtmR-1SiPNA98w/zh-cn_image_0000002840747045.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000224Z&HW-CC-Expire=31536000000&HW-CC-Sign=6524CB0D52D0CF4C1EF567F97D24DD1ED20E75B9F6CFBA678D9AAE2A3F14857F)
 
 ### 示例2（设置跑马灯停止回调）
 
@@ -424,4 +424,4 @@ struct MarqueeStop4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/dbBFGl7GSCmGNOL8axB9Hw/zh-cn_image_0000002810366040.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233054Z&HW-CC-Expire=31536000000&HW-CC-Sign=09D254D76A5F279C1967818FCC6FC5ED23C2EA67F26CC54316135891517E95B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/a7FUehg9Q1-7R0xMS9v45Q/zh-cn_image_0000002840627053.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000224Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CD659D3708CB3BA7AAA5E79F18B641E26416627C64F69FAF88FF814D10A10E0)

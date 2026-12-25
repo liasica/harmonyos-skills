@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-form-upd
 title: 推送卡片刷新消息
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 推送场景化消息 > 推送卡片刷新消息
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:48+08:00
+scraped_at: 2026-12-25T08:00:40+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:daf150234fc9d780f7b25b4df9c3e660a344b1b15b5e9f0425f0b80f3a6ed074
+content_hash: sha256:802f27e4e27d850f010310c93459199dbbc3a9f260b2c384c9277ed632133d4e
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:daf150234fc9d780f7b25b4df9c3e660a344b1b15b5e9f0425f0b80f3a6
 
 面对需要实时更新信息的应用卡片，Push Kit向开发者提供了卡片刷新服务。应用通过集成Push Kit后获取Push Token，基于Push Kit的系统级通道，便可以在合适场景向用户即时推送卡片内容，从而提升用户的感知度和活跃度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/T4F-nk-hT6eLzWyOFD0RfA/zh-cn_image_0000002838525015.png?HW-CC-KV=V1&HW-CC-Date=20261218T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=69C93C52270760C078A8FB1B4FD861A14DB7BB83D5DBC2262F1BD50331708BA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/vXQOpEy0SweZxOHRU40pVg/zh-cn_image_0000002812586262.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=70EE5F0648BA8159E2978BF64B7432307D8CCF58AE57970892391C9C9CA351BC)
 
 ## 约束与限制
 
@@ -234,21 +234,21 @@ content_hash: sha256:daf150234fc9d780f7b25b4df9c3e660a344b1b15b5e9f0425f0b80f3a6
    * push-type：1表示服务卡片刷新场景。
    * moduleName：项目模块级别下的 **src/main/module.json5** 中的 **module **标签下的**name**值。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/jk8mWuNHQE6NoeC6WsGsew/zh-cn_image_0000002810525112.png?HW-CC-KV=V1&HW-CC-Date=20261218T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=71C92796650D5F0B96CBC74571585EB261BB459D194739E764ACE254BDC906F9)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/aNv1SQvxSMGSUZlL0NYW4w/zh-cn_image_0000002812746266.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC92DC736C1504D33BF130AEF62BBC0BD4EBF68E14B4828AB2F6D081000ACCA6)
    * abilityName：项目模块级别下的**src/main/module.json5**中的**extensionAbilities**标签下的服务卡片的ability名称。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/pepLmgLcTH-KeYWC2o7OtQ/zh-cn_image_0000002838485045.png?HW-CC-KV=V1&HW-CC-Date=20261218T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=5128EAA5671E6539FCD1BAE589015325AE8E0B54D61F8F491540C60FF79F2ACF)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/OS2ICNc8Ri64xenBtIsSsg/zh-cn_image_0000002840746109.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=5540E02B9D88AA761DC3F2C9B25DC36E3C5DF86B38AF83BF2C7A4BB086085832)
    * formName：项目模块级别下的**src/main/resources/base/profile/form\_config.json**中**forms**标签下服务卡片的名称。下图以卡片配置文件form\_config为例：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/fNKK5mBBQ6uEH2p-I26Z4g/zh-cn_image_0000002810365118.png?HW-CC-KV=V1&HW-CC-Date=20261218T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9D5D3B7C12824504D6D8E70EB3E38A4339153473F33A2340FD9F1583AFCFF8C)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Ku-ZTUPCSN2JCFxWFR_fZw/zh-cn_image_0000002840626119.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=49A266F9B8D8FE84B1C1D9C0A550A34C2566C6DB52CF255FAA590DB096D2BA48)
    * version：当前卡片刷新消息的版本号，新的卡片刷新消息的版本号需**大于**当前卡片刷新消息版本号，否则会刷新失败。详情参见[version](../harmonyos-references/push-scenariozed-api-request-param.md#formupdatepayload-卡片刷新消息)。
    * formId：服务卡片的实例ID，当卡片的[onAddForm](../harmonyos-references/js-apis-app-form-formextensionability.md#formextensionabilityonaddform)()方法被调用时（卡片使用方添加卡片至桌面）进行获取。最大值为**231-1**。
    * formData：填写待刷新服务卡片的业务数据，该数据来源于项目模块级别下的**src/main/ets/widget/pages/WidgetCard.ets**文件下的声明式范式组件名称。下图以卡片页面文件WidgetCard为例：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/Qc2-5r-CRk-lLwxFuF6seA/zh-cn_image_0000002838525017.png?HW-CC-KV=V1&HW-CC-Date=20261218T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=60A1BFBCBBC3D9A9E66C8ED8A3443EBCC7B5924AF18F94EA9BE67AF596E1B91F)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/FrYUx-m8RoSIRPt54dTxRQ/zh-cn_image_0000002812586264.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=A77418DC6DD7ED4AEE1D92CA105C5383EB86F2F7E9B6187CF8D9AA0A05814124)
    * images：待刷新服务卡片业务数据中的图片数据，其中keyName为您服务卡片中图片控件的key值，url为图片的地址，下图以卡片页面文件**WidgetCard**为例：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/FdtXyrhLToyyjiD84iOafw/zh-cn_image_0000002810525114.png?HW-CC-KV=V1&HW-CC-Date=20261218T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=034D20761B132027B7B8884E68B40F59961E8FAB546359F33A55BF51D1F560B0)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/4hjLuyYtRQuCfndpuV5zRA/zh-cn_image_0000002812746268.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=E98242C6A85456E6B0FA14BF6467679AC24C5E6F34498169BC0E39FC96D66064)
 
      **说明** 
 

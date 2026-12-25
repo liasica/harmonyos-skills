@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/car-acs-micfr
 title: 接入无麦K歌
 breadcrumb: 指南 > 系统 > 硬件 > Car Kit（车服务） > 管理车机音频 > 接入无麦K歌
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:57+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:f54f0973964157da8c9829c063605e341d38e1fb7f29d6f6dfc617b8c3a62961
+scraped_at: 2026-12-25T07:59:57+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:db381a79269263b026b9089cefb00dd7c0388faa271d8ffb70651f5aa884e3b9
 ---
 
 ## 场景介绍
@@ -30,9 +30,13 @@ content_hash: sha256:f54f0973964157da8c9829c063605e341d38e1fb7f29d6f6dfc617b8c3a
 * 硬件依赖：无麦K歌依赖车载音响系统及特定硬件支持，部分车型可能不支持，建议先通过[音频能力查询接口](car-acs-audio-capability.md)查询MIC\_FREE\_KARAOKE能力值确认设备是否支持。
 * 权益约束：无麦K歌功能可能需要付费并订阅权益，调用前可通过[needPay](../harmonyos-references/js-apis-car-service-audio-control.md#needpay)()和[isLicenseSubscribed](../harmonyos-references/js-apis-car-service-audio-control.md#islicensesubscribed)()接口查询。
 
+### 权限限制
+
+需要申请权限[ohos.permission.ACCESS\_CAR\_AUDIO](permissions-for-all.md#ohospermissionaccess_car_audio)。
+
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/klh0SbGSRXixfMrjuO3VwQ/zh-cn_image_0000002810524348.png?HW-CC-KV=V1&HW-CC-Date=20261218T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F4C4A47CE75119F6BD68AB10C833F9BFF0251AC1384D7B6D206D4BD050E1426)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/7smcoOipT5uF6ktRqDLavA/zh-cn_image_0000002812745500.png?HW-CC-KV=V1&HW-CC-Date=20261224T235956Z&HW-CC-Expire=31536000000&HW-CC-Sign=1372C7824CBFD487EDD3BEF27D797A88DF675BC53854F91CC677EB47EF041638)
 
 1. 获取MicFreeKaraokeManager： 调用[getMicFreeKaraokeManager](../harmonyos-references/js-apis-car-service-audio-control.md#autoaudiogetmicfreekaraokemanager)()获取到MicFreeKaraokeManager对象。
 2. 查询是否可用： 应用使用无麦K歌功能之前，需要查询该功能是否可用，包括车辆是否支持无麦K歌、无麦K歌是否需要订阅、无麦K歌是否已经订阅。只有在可用的情况下，后续操作才会生效。

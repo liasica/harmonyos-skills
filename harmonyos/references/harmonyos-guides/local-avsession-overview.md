@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/local-avsessi
 title: 本地媒体会话概述
 breadcrumb: 指南 > 媒体 > AVSession Kit（音视频播控服务） > 本地媒体会话 > 本地媒体会话概述
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:11+08:00
+scraped_at: 2026-12-25T08:00:09+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:202e12a25bda35f14a450bcfa34210854096a94047dfd711d418102de4d15399
+content_hash: sha256:e986dc2c485c79f589efcff6473b73b27451a878e137a2779be9fa7bebe3360e
 ---
 
 ## 交互过程
 
 本地媒体会话的数据源均在设备本地，交互过程如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/fHPPH-KpQOihZcertW_cNg/zh-cn_image_0000002838524367.png?HW-CC-KV=V1&HW-CC-Date=20261218T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=C147495676C93A461C47DCF26B5033D3FC15041C79CC5267407BA0CD406F5442)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/AVczJwq3RtOXPSSItaV66w/zh-cn_image_0000002812585614.png?HW-CC-KV=V1&HW-CC-Date=20261225T000009Z&HW-CC-Expire=31536000000&HW-CC-Sign=59EC3774F269ED7EF1AD2AFC5DE9E146557B68C71110EED0D028A64B22528134)
 
 此过程中涉及两大角色，媒体会话提供方和媒体会话控制方。
 

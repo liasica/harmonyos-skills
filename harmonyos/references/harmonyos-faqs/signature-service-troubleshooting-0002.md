@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/signature-servi
 title: 手动签名失败问题排查与解决
 breadcrumb: FAQ > DevEco Studio > 签名服务 > 故障排查 > 手动签名失败问题排查与解决
 category: harmonyos-faqs
-scraped_at: 2026-11-13T09:06:50+08:00
-doc_updated_at: 2026-11-12
-content_hash: sha256:dc7ed5de5889ecf18345428686931e0b2ca730650ea60b65f86e7e86150e777f
+scraped_at: 2026-12-25T08:08:26+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:a74f725970188fa8cf61e80478bd5d5b01ddd37e6fd96fad57346dfd665636a5
 ---
 
 ## hdc安装应用报错9568393
@@ -168,7 +168,7 @@ hvigor ERROR: BUILD FAILED in 12 s 170 ms
 * 检查证书文件和调试Profile文件是否配套使用。
 * 检查调试证书和调试Profile文件的文件名是否包含中文。参考内容：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/GP7sDq7eREWRQ37sAa5VvQ/zh-cn_image_0000002774463322.png?HW-CC-KV=V1&HW-CC-Date=20261112T233220Z&HW-CC-Expire=31536000000&HW-CC-Sign=D20595E724FBE07FA3F5EFA0D9066437224214005AFA695BF2857510C7244C75 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/FR20DylvRdedqB1CsV6qcQ/zh-cn_image_0000002774463322.png?HW-CC-KV=V1&HW-CC-Date=20261225T000825Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BE5850E76FB8E3BA138953BFC796845F2BA6E760DC4FFB0623AD6A41FE87FF0 "单击放大")
 
 ### 分析结论
 
@@ -216,7 +216,7 @@ hvigor ERROR: BUILD FAILED in 12 s 170 ms
 
 ### 问题现象
 
-在HarmonyOS 开发者中心上配置项目的SHA256指纹，其中在[手动生成签名证书指纹](../hiai-Guides/signature-information-harmonyos-0000001246159273.md#section819817413167)时报错：
+在HarmonyOS 开发者中心上配置项目的SHA256指纹，其中在手动生成签名证书指纹时报错：
 
 ```txt
 C:\Program Files\Huawei\jdk1.8.0_242\bin>keytool -list -v -keystore D:\myProject\cer1\.p12
@@ -236,12 +236,8 @@ at sun security.tools.keytool.Main.main(Main.java:359)
 ### 定位过程
 
 1. 查资料可知这个错误有可能是因为不同jdk版本间不兼容。
-2. 查看DevEco Studio的jdk版本为17.0.12：
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/B8J2fPNMSQKH7V9sS9BVRQ/zh-cn_image_0000002803623261.png?HW-CC-KV=V1&HW-CC-Date=20261112T233220Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E9510AEA534EC9DAF1939ECBD0098F7EAE65B3BA9F2BE572581EC13D26D3EAC "点击放大")
-3. 查看本地jdk版本为1.8.0：
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/G7uZD13OSG69xbOu8F1JAQ/zh-cn_image_0000002803783177.png?HW-CC-KV=V1&HW-CC-Date=20261112T233220Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBDD024257BB7C17755A128BF271138A242EB2937DF3E8EB5D2E1761F6FC97FA "点击放大")
+2. 查看DevEco Studio的jdk版本为17.0.12。
+3. 查看本地jdk版本为1.8.0。
 4. 将本地的jdk升级到与IDE一致的版本后，再手动获取证书指纹，可以获取到。
 
 ### 分析结论

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/system-font-c
 title: 系统字体的信息获取和使用（C/C++）
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 文本 > 字体管理 > 系统字体的信息获取和使用（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:23+08:00
+scraped_at: 2026-12-25T08:00:19+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a09f2d164966fa53ab477d729db9126e6d90ecd8c1443f4b798f86dfc5adc009
+content_hash: sha256:49985039edc232235774c4fdff2eb42043542257452bea1af481d56f9f345604
 ---
 
 ## 场景介绍
@@ -95,7 +95,7 @@ content_hash: sha256:a09f2d164966fa53ab477d729db9126e6d90ecd8c1443f4b798f86dfc5a
 
    以下打印的示例为应用设备系统对应的部分系统字体配置信息情况，不同设备系统配置信息可能不同，此处仅示意。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/GlFAjvXERM2meNsp4sryzQ/zh-cn_image_0000002838524525.png?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=82CF033B298D1BE7FDB7CDC718BBA469198CE630721F0313E9D87C203C99C6DA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/DEnKxpdiT-uxQ5av1k1bLA/zh-cn_image_0000002812585772.png?HW-CC-KV=V1&HW-CC-Date=20261225T000018Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C8B67D765F9D5F817C199C94D315468E38C66ECD451A02EB741B7B49EB303FE)
 5. 如若后续不再需要系统字体的系统配置信息时，则释放其占用的内存。
 
    ```

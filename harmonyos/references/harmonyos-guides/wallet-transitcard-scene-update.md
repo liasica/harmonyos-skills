@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-transi
 title: 更新交通卡
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 交通卡 > 开发场景 > 更新交通卡
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:53+08:00
+scraped_at: 2026-12-25T08:00:44+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:2dbee9a53b60a9338614f54d7b1d4d8c02e9f7edfebd58e9d13a3c980935e8c2
+content_hash: sha256:2dcb3006f9197b8acbc725c501caaa13efd4f3c75f3115a0530e4bcb67fb9382
 ---
 
 更新交通卡的相关信息，从而保持卡数据与交通卡公司系统同步。
@@ -14,7 +14,7 @@ content_hash: sha256:2dbee9a53b60a9338614f54d7b1d4d8c02e9f7edfebd58e9d13a3c98093
 
 交通卡的更新过程分为：卡片展示、生成更新业务订单和发起更新三个步骤，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/GnN0p3f5S6mp_EeEKzgFoA/zh-cn_image_0000002810525202.png?HW-CC-KV=V1&HW-CC-Date=20261218T232853Z&HW-CC-Expire=31536000000&HW-CC-Sign=1802F19EB1951D17975E2527FA100D002349CD059008EB99A34552E4EBA86975)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/Mrz7BRueRCyUcWP24ORTPg/zh-cn_image_0000002812746358.png?HW-CC-KV=V1&HW-CC-Date=20261225T000044Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BC14B7A725ABB0FAF7F3C55392F338DC0F17F7085009E91B8990E3D76105FF4)
 
 ## 开发步骤
 

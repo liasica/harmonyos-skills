@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 动态属性设置
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 动态属性与自定义 > 动态属性设置
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:41+08:00
+scraped_at: 2026-12-25T08:02:12+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:874bf7ae3b151e20f9d5b9d0b1e51f22ce734f16fcfe3c442fdb135ba641e535
+content_hash: sha256:f2b0b888cdbea2cc775ecb2a906b7d31c90f35412fad7f46c8c74f28f01437cb
 ---
 
 动态设置组件的属性，支持开发者在属性设置时使用if/else语法，且根据需要使用多态样式设置属性。适用于需要根据组件状态（如按压、获焦、禁用、选中、悬浮等）动态切换样式的场景，可提升样式管理的灵活性和代码复用性。
@@ -415,7 +415,7 @@ struct AttributeDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/arhEW4uxRSSCzmhDblU73A/zh-cn_image_0000002810525652.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0FCB31B7B9E376653EE42C47F96B40167A095825428EBFB2BF61D9ACAA25B71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/RrOHx7p2SwuMDvpGnULpAg/zh-cn_image_0000002812746812.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=1041EB8B10E53954D1705A6F0E907046E40CDBA6300A8F31E2D690CDB0003A7B)
 
 ### 示例2（组件绑定Modifier实现按压态效果）
 
@@ -452,7 +452,7 @@ struct AttributePressedDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/5cp3OoM3Tv-Kp5AyxygwUA/zh-cn_image_0000002810525652.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=516685F80446AF695DBF90156DFCA2CE3BFE71CEC80AAD178394E0F64E8475EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/eWU84clRTy-l5keoKiQylg/zh-cn_image_0000002812746812.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B47189CA0A3EC6C23B371D3B29B5C7F23F1C6467DA63CB13A6923F6941BD383)
 
 ### 示例3（自定义Modifier不支持感知@State装饰的状态数据变化）
 
@@ -509,7 +509,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/aR-UOf57SYGMwYSuHz1qdQ/zh-cn_image_0000002838485585.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9B5AE953FE8BE01CB44C36720DE6A41F6C1A8F3730FB15809595F19C52BF73D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/TvdtAgwZTF-cfeI_HF1KDg/zh-cn_image_0000002840746653.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=73D4638212A14E33E9DD59849A0BF5CF0A2989145D598784661AAB847868B309)
 
 ### 示例4（Modifier和自定义Modifier的属性同时生效）
 
@@ -574,7 +574,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/ljVcpk6STvCqYXTuXNoiUg/zh-cn_image_0000002810365658.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5055AF44E9BB4EA2936D79EBEE970CFD107FE366E594EAFB5B0941D80FF13C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/o4E-tnbSQ0y9ZMuvw4LPgA/zh-cn_image_0000002840626663.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=E893A0FB30D4C6F656BECED177EF44D5CEAAB818A80D481D0C348B9CBBB55674)
 
 ### 示例5（组件绑定Modifier获焦样式）
 
@@ -619,7 +619,7 @@ struct AttributeDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/bdmdPjD3Sc-0tKFjqJzhXw/zh-cn_image_0000002838525557.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6D779F07507DE593570A45E45CF889AE845C24D00C7FC81D12FA5CD53EB86D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/XkrBJmm3S1i-3L36h0m0cg/zh-cn_image_0000002812586808.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=065A1234205AE1DF818982BD8F32A43C03537E1F6376CD71F37C6F51C88C640D)
 
 ### 示例6（组件绑定Modifier禁用状态的样式）
 
@@ -658,7 +658,7 @@ struct AttributeDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/hrJtPFqBQeSsYjXlU-I9_w/zh-cn_image_0000002810525654.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=38F41E32C03F28DEE2824782028D0C7B49CB1E0ACBE4407ADEDE674B9CAD438C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/XG92n_IiRQa_31j3RfiUqQ/zh-cn_image_0000002812746814.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=602576A6B95F3660E17D7F8FAE16F084F15C4C611D948C90D52872F232EF6B48)
 
 ### 示例7（组件绑定Modifier选中状态样式）
 
@@ -704,7 +704,7 @@ struct AttributeDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/S7FiSpNFRZaDgZBoOFxilg/zh-cn_image_0000002838485587.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=F09DDD876DE69B29AB541EB2AE16B8466FCEBABF28C4F235335636C98DDDA152)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/veLwR3pkQsKTXWEljy1_TA/zh-cn_image_0000002840746655.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=A00FD0B5F26EB50F465EF4281EABEBC1F28458C66217BA160BFF3113247B02F5)
 
 ### 示例8（自定义组件绑定Modifier实现按压态效果）
 
@@ -754,7 +754,7 @@ struct ChildComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/MztcRuUyR82PT_VhrolzOw/zh-cn_image_0000002810365660.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=5233F2BDD2286424F92D249EC231C3E4FABF684480F19E14B9884053B40706DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/JsyquNKcSZO5vFWPPxMySA/zh-cn_image_0000002840626665.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=D388FE160146A05710289A0C73E3FD6DC9F7E69B4D2F8E1D4E1B812D435529C2)
 
 ### 示例9（组件绑定Modifier实现鼠标悬浮态效果）
 
@@ -794,4 +794,4 @@ struct AttributeHoveredDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/HsM965lkQpi8a8d4sF8I9Q/zh-cn_image_0000002838525559.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7F243BCDC3279BCD7D45BB231892AF6BDEE3692FC0F7C6C400B0D64A46DDAAA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/8PzpaHBzR3-MN1W6B6sUng/zh-cn_image_0000002812586810.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=9361613C10AFB7AB7B5E3BCD85282D8B355FB31D0635040220D6C2DC48E1ADAC)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (CursorController)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (CursorController)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:24+08:00
+scraped_at: 2026-12-25T08:02:00+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:4de6ec589b69dd30c8f556d61c3cdf9314bee67171a1a5d966fe1f8a4d9b6140
+content_hash: sha256:dcba6a4df03ca88484254c29481147a179cce6f68b7e973144d16b91e6585df6
 ---
 
 提供鼠标光标样式设置的能力，支持恢复默认鼠标光标样式、设置系统鼠标光标样式以及设置自定义鼠标光标样式，适用于需要根据界面交互状态动态调整鼠标光标显示效果的场景，有助于提升界面交互提示的清晰度。
@@ -58,7 +58,7 @@ struct CursorControlExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/1O9mxcIfRiSEkUtBx2sbGw/zh-cn_image_0000002838485381.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233024Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E8AE2D2D0F6384B9A35063FF4B182DD1BD1BA7FDE444C52F859DC9E3BC1D5C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ILF6flNhSrW1B5SvEwSYEw/zh-cn_image_0000002840746445.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000200Z&HW-CC-Expire=31536000000&HW-CC-Sign=7183DB0065C6228F119AEC104B255E9F0335A8E89B836442F56DBE173B36EBAD)
 
 ## setCursor12+
 
@@ -111,7 +111,7 @@ struct CursorControlExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/1fvDsp1HRxKo6SRWQYt9Kg/zh-cn_image_0000002810365454.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233024Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDFE863787C3101C531591C576E8BC9BFFC7EB6A28EE73D086F9F97AAC0A3EE3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/fzjEnWS4SrOuRndeQUAkaw/zh-cn_image_0000002840626457.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000200Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CDB6E8155B532B08D34B839F064F54B805235ECD99AD3B51EEDE8923719B80E)
 
 ## setCustomCursor
 
@@ -232,4 +232,4 @@ struct CustomCursorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/wIipgv4DT-CS8X5I5TYLmw/zh-cn_image_0000002838525353.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233024Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F1752F3869D47C2174110E78B744014FFD25A194C0F221D11C3112EAF376B55)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/q1G9f9WBRvO23qUPMvJABA/zh-cn_image_0000002812586600.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000200Z&HW-CC-Expire=31536000000&HW-CC-Sign=C20C22DE3E55C7EAD6F748D5BF3103EBA9BD0BF86DBC7C63A04C395EFEC6B3AB)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/attestation-s
 title: 签名验签识别真实请求
 breadcrumb: 指南 > 系统 > 安全 > Universal Keystore Kit（密钥管理服务） > 本地密钥管理 > 应用真实性证明 > 签名验签识别真实请求
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:45+08:00
+scraped_at: 2026-12-25T07:59:48+08:00
 doc_updated_at: 2026-06-12
-content_hash: sha256:c29237da66adbfcd9f783b3eb36820742bb400b89ee8c1e1b97edf99e74bc5df
+content_hash: sha256:3b83136463fcfce6a6e72b6dddeac5b2298b733685c432f7ffa971bde6b46508
 ---
 
 ## 概述
@@ -16,7 +16,7 @@ content_hash: sha256:c29237da66adbfcd9f783b3eb36820742bb400b89ee8c1e1b97edf99e74
 
 **图1** 签名验签识别真实请求流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/mdpzpceaRJ6wptyfGqlKIQ/zh-cn_image_0000002838484197.png?HW-CC-KV=V1&HW-CC-Date=20261218T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AA8416718F6013892F008244B6DA735143D0B4C8D70D24C8418D4D5E663A249)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/A6DQrDiDTzqehNslHAZANg/zh-cn_image_0000002840745259.png?HW-CC-KV=V1&HW-CC-Date=20261224T235947Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF2A0B4B1B29E9C7918452B9A8E8F75C8182FCCA1B7EEFE6A86479AC4EA63F1C)
 
 ### 签名验签识别真实请求流程
 

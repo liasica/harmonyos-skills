@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (AudioCapturer)
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > ArkTS API > @ohos.multimedia.audio (音频管理) > Interface (AudioCapturer)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:46+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:e8a2a3ba1af317526370e50cb9b37f757e21615e8f4727f4d3a61be85548bb2b
+scraped_at: 2026-12-25T08:04:27+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:351c9f3a01c25f21447f98fd27f24916b79c9d9d659d9d551e048412906af902
 ---
 
 提供音频采集的相关接口。
@@ -791,15 +791,25 @@ console.info(`Info streamId: ${info.streamId}`);
 console.info(`Info source: ${info.capturerInfo.source}`);
 console.info(`Info capturerFlags: ${info.capturerInfo.capturerFlags}`);
 console.info(`Info muted: ${info.muted}`);
-console.info(`Info type: ${info.deviceDescriptors[0].deviceType}`);
-console.info(`Info role: ${info.deviceDescriptors[0].deviceRole}`);
-console.info(`Info name: ${info.deviceDescriptors[0].name}`);
-console.info(`Info address: ${info.deviceDescriptors[0].address}`);
-console.info(`Info samplerates: ${info.deviceDescriptors[0].sampleRates[0]}`);
-console.info(`Info channelcounts: ${info.deviceDescriptors[0].channelCounts[0]}`);
-console.info(`Info channelmask: ${info.deviceDescriptors[0].channelMasks[0]}`);
-if (info.deviceDescriptors[0].encodingTypes) {
-  console.info(`Device encodingTypes: ${info.deviceDescriptors[0].encodingTypes[0]}`);
+if (info.deviceDescriptors.length > 0) {
+  console.info(`Info type: ${info.deviceDescriptors[0].deviceType}`);
+  console.info(`Info role: ${info.deviceDescriptors[0].deviceRole}`);
+  console.info(`Info name: ${info.deviceDescriptors[0].name}`);
+  console.info(`Info address: ${info.deviceDescriptors[0].address}`);
+  if (info.deviceDescriptors[0].sampleRates?.length) {
+    console.info(`Info samplerates: ${info.deviceDescriptors[0].sampleRates[0]}`);
+  }
+  if (info.deviceDescriptors[0].channelCounts?.length) {
+    console.info(`Info channelcounts: ${info.deviceDescriptors[0].channelCounts[0]}`);
+  }
+  if (info.deviceDescriptors[0].channelMasks?.length) {
+    console.info(`Info channelmask: ${info.deviceDescriptors[0].channelMasks[0]}`);
+  }
+  if (info.deviceDescriptors[0].encodingTypes?.length) {
+    console.info(`Device encodingTypes: ${info.deviceDescriptors[0].encodingTypes[0]}`);
+  }
+} else {
+  console.error('getCurrentAudioCapturerChangeInfo: no device descriptors');
 }
 ```
 

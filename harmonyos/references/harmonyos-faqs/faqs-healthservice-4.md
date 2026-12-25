@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-healthserv
 title: 华为运动健康服务中的基础运动健康数据是否包含血糖数据
 breadcrumb: FAQ > 应用服务开发 > 运动健康数据服务（Health Service Kit） > 华为运动健康服务中的基础运动健康数据是否包含血糖数据
 category: harmonyos-faqs
-scraped_at: 2026-11-21T09:19:21+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-25T08:08:18+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:b4a935294d81afc856c612285631f05baf87f1b91cddab20cdcd080fbb990f56
 ---
 

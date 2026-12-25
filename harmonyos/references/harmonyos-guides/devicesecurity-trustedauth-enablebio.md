@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 开通生物特征认证能力
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 数字盾服务 > 生物特征绑定、认证与解绑 > 开通生物特征认证能力
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:41+08:00
+scraped_at: 2026-12-25T07:59:44+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:537ca5768ed71ac1fce57a9519549dd6b3ec66745cec38001656039869d52fb0
+content_hash: sha256:7a671aa2bb102f0afc4dadf48e64d4696f61f903f7e1962099073dc2f290d513
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:537ca5768ed71ac1fce57a9519549dd6b3ec66745cec38001656039869d
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/7_3QLV_4R86HxPERHqD77A/zh-cn_image_0000002838524141.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FA015DA07A8D8596DB55363D2BB11758E46D9CA16EE64F5924D4CBB357B9A94)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/ygVsy9TEQSm43VHZTjyiLg/zh-cn_image_0000002812585388.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235944Z&HW-CC-Expire=31536000000&HW-CC-Sign=C251606521859E7D685F4DC5100E65D17CC8492CBBE03DBD5B440E7EB0A079E4)
 
 ## 接口说明
 
@@ -35,7 +35,7 @@ content_hash: sha256:537ca5768ed71ac1fce57a9519549dd6b3ec66745cec38001656039869d
 
 如图表示开通人脸认证时对应的UI界面示例，当密码认证通过后，则会拉起系统人脸认证界面进行人脸信息绑定。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/2rW3uMEwS5Ohx4au9zgP0A/zh-cn_image_0000002810524240.png?HW-CC-KV=V1&HW-CC-Date=20261218T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8A4D647D854C1C9423A30A0BF7253D31A60B03736AEED7DB05F8AB95109F270)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/PhO-zaP3RWWghRR3Jj68zg/zh-cn_image_0000002812745390.png?HW-CC-KV=V1&HW-CC-Date=20261224T235944Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EE057264CA651ACB439C1011A4A59BA0893B114F193F5B1C8679C9B650598FF)
 
 ## 开发步骤
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-vis
 title: 双边边缘流光
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 视效 > 双边边缘流光
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:33+08:00
+scraped_at: 2026-12-25T07:59:38+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:4d139d9700005af79b2dca87d73d60e0ebcd9941acfec25c51630b4f954210d7
+content_hash: sha256:6736eecea04a49c63800b504d1396769ebd3a7b2c9f2014f315baba32196e7e9
 ---
 
 ## 场景介绍
@@ -73,4 +73,4 @@ content_hash: sha256:4d139d9700005af79b2dca87d73d60e0ebcd9941acfec25c51630b4f954
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/IrscFNpzQ5iuQNW-pQ1LBQ/zh-cn_image_0000002838524089.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=38827FA0266EB0C385AFAEF93C2CF6DAE7F386197D8400CE4B5B23975284061E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/yAn2vttvT4qPee4gP7Iz_w/zh-cn_image_0000002812585336.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235938Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5B02FE5E74857983288AB555F8856C94D4AA3390F403A7D98DA574050F2EED6)

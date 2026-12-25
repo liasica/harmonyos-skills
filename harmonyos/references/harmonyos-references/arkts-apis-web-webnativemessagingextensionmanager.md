@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: "@ohos.web.webNativeMessagingExtensionManager (Web Native Messaging Extension Manager)"
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webNativeMessagingExtensionManager (Web Native Messaging Extension Manager)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:59+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a9c0e3f1fd4e42294c3ee4926c4eed247c0a2ff416d5d06995b2a71b4607b7e4
+scraped_at: 2026-12-25T08:03:03+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:0fc942b306b8096ef2fbc832f712f78359bb86d00cf0db6ae403a965008e1c2c
 ---
 
 webNativeMessagingExtensionManager模块是ArkWeb提供的Web原生消息扩展管理模块，用于在应用侧（调用方）发起并管理到[WebNativeMessagingExtensionAbility](arkts-apis-web-webnativemessagingextensionability.md)的连接。开发者可通过[connectNative](arkts-apis-web-webnativemessagingextensionmanager.md#webnativemessagingextensionmanagerconnectnative)方法指定目标扩展Ability并建立连接，通过返回的连接ID与[WebExtensionConnectionCallback](arkts-apis-web-webnativemessagingextensionmanager.md#webextensionconnectioncallback)监听连接建立、断开及失败事件，也可通过[disconnectNative](arkts-apis-web-webnativemessagingextensionmanager.md#webnativemessagingextensionmanagerdisconnectnative)主动释放连接。该模块适用于浏览器扩展与应用通信的场景；使用前需申请[ohos.permission.WEB\_NATIVE\_MESSAGING](../harmonyos-guides/restricted-permissions.md#ohospermissionweb_native_messaging)权限，且仅在Stage模型下可用。
@@ -46,8 +46,8 @@ Native Messaging的错误列表。
 | 名称 | 值 | 说明 |
 | --- | --- | --- |
 | PERMISSION\_DENY | 17100203 | 由于缺少ohos.permission.WEB\_NATIVE\_MESSAGING，权限被拒绝。 |
-| WANT\_CONTENT\_ERROR | 17100202 | Want内容无效。 |
-| INNER\_ERROR | 17100201 | 表示有内部错误发生。 |
+| WANT\_CONTENT\_ERROR | 17100202 | 所需内容无效。 |
+| INNER\_ERROR | 17100201 | 原生消息的内部错误。 |
 
 ## WebExtensionConnectionCallback
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/immersive-win
 title: 窗口沉浸式
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口基础能力 > 窗口沉浸式
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:24+08:00
+scraped_at: 2026-12-25T07:59:30+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:49265c0e3812cddbfa7dc3e11b202c6a26feb33b3a3603e58629a17119b77ddf
+content_hash: sha256:d3b038f9d8b1eaadbd52b8ee5e14dd701a6e04182a3b8aefa03409b91aacd153
 ---
 
 ## 场景介绍
@@ -28,7 +28,7 @@ content_hash: sha256:49265c0e3812cddbfa7dc3e11b202c6a26feb33b3a3603e58629a17119b
 
 典型全屏应用窗口包括系统界面元素和应用界面。其中系统界面元素包含状态栏和导航区域，通常在[沉浸式布局](immersive-window-feature.md#沉浸式布局)下称为避让区域，避让区域之外的区域称为安全区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/qwBSAA09TWm0BA6npSDCqA/zh-cn_image_0000002838483907.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=E015C6F41125D43EAD03CF16A4BCF01D3AC5345E0395FC1D8BED0DD2CD967296)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/-BrvXXwFT7anOhcTMytS4g/zh-cn_image_0000002840744969.png?HW-CC-KV=V1&HW-CC-Date=20261224T235930Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A74E341979205BF6B90EEA061CBED328245B2FB8FF128FE4502AB9C3AFFB8FA)
 
 ### 沉浸式布局
 
@@ -125,13 +125,13 @@ interface Rect {
 
 在避让区域的计算中，将窗口按照对角线分为四个三角形区域，当对应系统界面元素的位置（矩形中心点）落于某个方向上的三角形区域时，提供的避让区域将在对应的Rect中。如下图所示整个矩形为窗口区域，以窗口左上角为原点，水平向右为X轴正方向，垂直向下为Y轴正方向，窗口矩形的两条对角线将整个矩形划分为四个方向上的Rect区域，用以表示避让区域相对窗口的几何位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/6f4s9pYNRs-hS9wzUfZH5w/zh-cn_image_0000002810363982.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=A12F0F1269C8EA38C1F7725D2667B59FE03246548F5D0FF30C542E9C1935695B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/PzbsdNBsSteKQib8D3stog/zh-cn_image_0000002840624979.png?HW-CC-KV=V1&HW-CC-Date=20261224T235930Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7723F04AA09FF49AA9AB6757E1AF903008CF2D95B7FE7301F33D37F280D8A1A)
 
 其中每个Rect为(X, Y, Width, Height)构成的四元组，表示以**窗口左上角为原点**的唯一矩形区域。
 
 如下图，挖孔区域表示为 **[topRect, (x1, y1, w1, h1)]** ，底部导航区域表示为 **[bottomRect, (0, H-h2, W, h2)]** 。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/lxY4qHcUT6K5ByeiN0eueg/zh-cn_image_0000002838523879.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=E78610C9B434AE186CB53FF5C88F1577908B8714325B1C8B1262B9C8BCC876BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/LvUgRPN5RM2qcFKXnDX8HA/zh-cn_image_0000002812585126.png?HW-CC-KV=V1&HW-CC-Date=20261224T235930Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6782CE26D8430FFA2508274433A8E2F96FACCA2C6C5E93C7A8D55CBCE9B595A)
 
 ## 隐藏系统界面元素实现沉浸式效果
 
@@ -141,7 +141,7 @@ interface Rect {
 
 [setSpecificSystemBarEnabled()](../harmonyos-references/arkts-apis-window-window.md#setspecificsystembarenabled11)、[setWindowSystemBarEnable()](../harmonyos-references/arkts-apis-window-window.md#setwindowsystembarenable9)等控制系统界面元素显示的接口仅非[自由窗口](freeform-window-overview.md#自由窗口)状态下的主窗口支持调用，在[辅助窗口](window-type-overview.md#辅助窗口)中调用或[自由窗口](freeform-window-overview.md#自由窗口)状态下调用不生效。在主窗口非全屏/非最大化模式时调用不会立即生效，应用在进入全屏/最大化模式后配置生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/yKq8ksmBTNSE0H8Kjo0qug/zh-cn_image_0000002810523978.png?HW-CC-KV=V1&HW-CC-Date=20261218T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CAF41F280E1A6572CC79C2C85D288D8997960B22EEFC233D54DC9BC169B49E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/PEwBaUr1S8Sqb0qSv2Ng5w/zh-cn_image_0000002812745128.png?HW-CC-KV=V1&HW-CC-Date=20261224T235930Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EFDCEF5F4822F188647817875CADBA9A7A54AEF89F53191B678A3B09286B5B6)
 
 1. 调用[setWindowLayoutFullScreen()](../harmonyos-references/arkts-apis-window-window.md#setwindowlayoutfullscreen9)接口设置窗口进入沉浸式布局。
 2. 调用[setSpecificSystemBarEnabled()](../harmonyos-references/arkts-apis-window-window.md#setspecificsystembarenabled11)隐藏状态栏。

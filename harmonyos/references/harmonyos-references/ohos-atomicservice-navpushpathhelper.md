@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-atom
 title: NavPushPathHelper
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > AtomicService > NavPushPathHelper
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:01+08:00
+scraped_at: 2026-12-25T08:02:30+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:71cbdc2413915dd672ef79b92169c21e29a2ab4b2972937890ed20edfe485edc
+content_hash: sha256:e889f7e4856e24c6c00689a5a3b7140e168259ea96c68873bc65d24e673020e9
 ---
 
 当跳转的目标[NavDestination](ts-basic-components-navdestination.md)在不同的hsp分包且未被主包依赖时，首次运行元服务只会下载安装主包。此时需要使用NavPushPathHelper先下载安装相应hsp分包，再将指定的[NavDestination](ts-basic-components-navdestination.md)页面信息入栈或替换当前栈顶页面，从而使[Navigation](ts-basic-components-navigation.md)支持动态加载hsp分包后再跳转。
@@ -745,4 +745,4 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/RxMlaWViTF-JaAD-e9De_g/zh-cn_image_0000002838486131.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233100Z&HW-CC-Expire=31536000000&HW-CC-Sign=22DF5BAF595CBD0FF3D41971FD449D62C70C9C61DD33D639C78720B2007997F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/X1Fg7txiSnKf8XswUjtH0A/zh-cn_image_0000002840747209.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000229Z&HW-CC-Expire=31536000000&HW-CC-Sign=64E21E563E545B7DC4C3E7478DF93DCADB2AA025BB0CA87B95C1F5F41EE4B3EE)

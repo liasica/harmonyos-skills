@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-region-
 title: 图片区域解码与下采样(C/C++)
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(C/C++) > 图片解码 > 图片区域解码与下采样(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:15+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:16254f2632abd996850d647572e37699b3ac80354dc660f7a55dc48f37ce4eb7
+scraped_at: 2026-12-25T08:00:12+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:213073a27bab1e931eb642855546898c171f3def030357f589c44fd8ad92a7c3
 ---
 
 应用在处理大尺寸图片时，直接解码整张图片可能导致内存占用过高和解码耗时较长。通过区域解码和下采样解码功能，可以有效优化这一场景：
@@ -41,7 +41,7 @@ Native C版本区域解码需使用OH\_DecodingOptions\_SetCropRegion接口，�
        OH_DecodingOptions *ops = nullptr;
        OH_DecodingOptions_Create(&ops);
        
-       // 设置裁剪区域参数，使用SetCropRegion实现区域解码。
+       // 设置裁剪区域参数，使用OH_DecodingOptions_SetCropRegion实现区域解码。
        Image_Region region = {
            .x = 0,
            .y = 0,

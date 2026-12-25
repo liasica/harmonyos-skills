@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-callservic
 title: 通话服务中callId是否可以自定义，需要保持一致吗
 breadcrumb: FAQ > 应用服务开发 > VoIP通话服务（Call Service Kit） > 通话服务中callId是否可以自定义，需要保持一致吗
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:47+08:00
-doc_updated_at: 2026-08-19
+scraped_at: 2026-12-25T08:08:06+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:a8182cfd99a7aa06c4af102a6384f0cdb6e8f177f28822d08b70ed5f5c00487b
 ---
 

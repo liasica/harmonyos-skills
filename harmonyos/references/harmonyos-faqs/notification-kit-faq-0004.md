@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/notification-ki
 title: 应用内提示音与音效播放常见问题
 breadcrumb: FAQ > 应用服务开发 > 用户通知服务（Notification Kit） > 常见问题 > 应用内提示音与音效播放常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:10:09+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:aec64c45f46b50a247530c0c07e15e65886acc77aaa20b645129b44c479c22b4
+scraped_at: 2026-12-25T08:08:17+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:0693fcb6780b4fe4ef6fac75409afe7a384b47c2d291aa7322f8e412c8f5540e
 ---
 
 **Q：在App中使用WebSocket，当消息通过WebSocket推送过来时，有一个提示音播放，请问有没有相关API？**
@@ -20,4 +20,4 @@ content_hash: sha256:aec64c45f46b50a247530c0c07e15e65886acc77aaa20b645129b44c479
 **A：**处理方式如下：
 
 * 推荐优先使用SoundPool，若应用使用SoundPool开发音频播放功能，且[StreamUsage](../harmonyos-references/arkts-apis-audio-e.md#streamusage)指定为STREAM\_USAGE\_MUSIC、STREAM\_USAGE\_MOVIE、STREAM\_USAGE\_AUDIOBOOK等类型，播放短音，则其申请焦点时默认为并发模式，不会影响其他音频。
-* 若应用不希望使用SoundPool，并且当前使用的流类型会打断其他音频播放，推荐使用[音频会话策略（AudioSessionStrategy）](../harmonyos-guides/audio-playback-concurrency.md#音频会话策略audiosessionstrategy)相关接口，指定为CONCURRENCY\_MIX\_WITH\_OTHERS策略。
+* 若应用不希望使用SoundPool，并且当前使用的流类型会打断其他音频播放，推荐使用[音频会话策略（AudioSessionStrategy）](../doccenter-capabilities/audio-session-management.md#音频会话策略)相关接口，指定为CONCURRENCY\_MIX\_WITH\_OTHERS策略。

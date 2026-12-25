@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawin
 title: Path
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 图形绘制 > Path
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:57+08:00
+scraped_at: 2026-12-25T08:02:26+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:342a68f0442d8262ddcd6ce7958390f19fc5ab4b649c9cbc65f12ac02c3601ed
+content_hash: sha256:2165e92cbb09811f7ced13e46bb41d136529cec9079ad40caf5f27d4214d8b91
 ---
 
 路径绘制组件，根据绘制路径生成封闭的自定义形状，支持通过SVG路径描述规范定义复杂的几何形状。
@@ -206,7 +206,7 @@ struct PathExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/qWJf8cp9QSWtMHv607DbCw/zh-cn_image_0000002810526116.png?HW-CC-KV=V1&HW-CC-Date=20261218T233056Z&HW-CC-Expire=31536000000&HW-CC-Sign=F562138ECBA7F2DC77073D4426B1E7CEE5C8738A5A4E29F81FF7A74E84BFDED0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/k3xu8K3WTOWhFMFBtOyqOQ/zh-cn_image_0000002812747284.png?HW-CC-KV=V1&HW-CC-Date=20261225T000226Z&HW-CC-Expire=31536000000&HW-CC-Sign=75208AB369D60FAFA611DBE4D17D43830C90DAB090817F6D291EDC2ADD321BE7)
 
 ### 示例2（使用不同参数类型绘制路径）
 
@@ -243,7 +243,7 @@ struct PathTypeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/lRvw74rrRVu0l6A1B2uzpQ/zh-cn_image_0000002838486049.png?HW-CC-KV=V1&HW-CC-Date=20261218T233056Z&HW-CC-Expire=31536000000&HW-CC-Sign=1635BF59F9E8018CCDA8414B1A04BBEE9A9AC48AF7F5BECA49E52A933B41334F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/uly4TihWTUm9c_04tA1TBg/zh-cn_image_0000002840747127.png?HW-CC-KV=V1&HW-CC-Date=20261225T000226Z&HW-CC-Expire=31536000000&HW-CC-Sign=26A80A4AA9F7543368D91F4350ED272155E917BE49CDA2FDBA569A9556F62D8F)
 
 ### 示例3（使用attributeModifier动态设置Path组件的属性）
 
@@ -284,4 +284,4 @@ struct PathModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/UCBZgdIlTxiP2qsnzuo85g/zh-cn_image_0000002810366122.png?HW-CC-KV=V1&HW-CC-Date=20261218T233056Z&HW-CC-Expire=31536000000&HW-CC-Sign=B076BF57D7A9C8FE9AFF6488083B9BAB5F3021DB6262028C361CBF8286DB3AC6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/0_imo2qUQ-Gcj9UVruU8wA/zh-cn_image_0000002840627137.png?HW-CC-KV=V1&HW-CC-Date=20261225T000226Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DAB199E0A572287613C67CC923BE488304F182C3CE2F980B611DFD38FE7242E)

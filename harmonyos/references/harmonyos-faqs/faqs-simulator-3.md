@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-simulator-
 title: 模拟器运行应用报错提示设备和应用的API版本不匹配
 breadcrumb: FAQ > DevEco Studio > 模拟器 > 模拟器运行应用报错提示设备和应用的API版本不匹配
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:49:03+08:00
-doc_updated_at: 2026-10-27
+scraped_at: 2026-12-25T08:08:30+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:cc4f3342d7d03830931f3ddd0179da9e6a67f212bd809ea3121c1d75a5a6355f
 ---
 

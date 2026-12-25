@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-type
 title: 切换地图类型
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 创建地图 > 切换地图类型
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:43+08:00
+scraped_at: 2026-12-25T08:00:35+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:7337f68f1e7762914cfd47fa8be71c9036539d86d225f53908e436fe33d390f8
+content_hash: sha256:a222693ba3ca66f4aa59f0b206e097a5850741193277cdc4148ef38b2c28ae80
 ---
 
 ## 场景介绍
@@ -22,23 +22,23 @@ Map Kit支持以下地图类型：
 
 **图1** 标准地图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/FudV99lDQcqwuzDFFBK5sQ/zh-cn_image_0000002838524889.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232842Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8B17AC3F3BC519A6E152648CB12EB675781460B20A747C04AD0CB38C4310656 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/M5HASbOuSCWj0Ot9h2O8JA/zh-cn_image_0000002812586136.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9DD64C6F99DA90583C3E453B5551E6E611FE3A346A0487B5B802DEA7EF90E74 "单击放大")
 
 **图2** 空地图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/4eiU98xGTreyvv0v-YCGLw/zh-cn_image_0000002810524986.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232842Z&HW-CC-Expire=31536000000&HW-CC-Sign=444EAAB3D7EFF899751E9FE005CBC81D704E3B7E6C3AC8DA083AC810578CB5CF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/XPAt7dFJQ9KIy0vjEUihsw/zh-cn_image_0000002812746140.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=377AFB752E1B97C7EACFD41C628A507707021F69EB2CBCD0AB888EF407EDD5C7 "单击放大")
 
 **图3** 地形图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/GQFv1Vs3T169K14d-8Mx_A/zh-cn_image_0000002838484919.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232842Z&HW-CC-Expire=31536000000&HW-CC-Sign=F97268C26EB50F24C0F4C1007F9DC463E3B61F26358984B8EEE3733779CBAC1A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/3Rf6z9cQSwmey8i4W45O2w/zh-cn_image_0000002840745983.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=40AA8883C5AB51F5C8E06EDDAFB82B9FD2453F45F3CB86AEB3C965BB5751B4FD "单击放大")
 
 **图4** 卫星图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/G3VfmOaTQZ6OfC1E5Jsqwg/zh-cn_image_0000002810364992.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232842Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF32B7F414E9F80E050A7BB8F8413A871D9FF179C8CA7A46A392667A348DA210 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/UiSO-KdDTOy8RgBJQESCMw/zh-cn_image_0000002840625993.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9E3BADF18D5DE690981E1C4E4611DB26E213ABB0D111544D99CB6C214D5351F "单击放大")
 
 **图5** 混合地图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/CyEDexcjRpSNBzfaKVKOBA/zh-cn_image_0000002838524891.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232842Z&HW-CC-Expire=31536000000&HW-CC-Sign=807D8C10DDB5FE37348292DA9B3406B14D1EF9CF41655421F0FB3849358B251A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/V5qoumzOQQO5u8HbSI7oIw/zh-cn_image_0000002812586138.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BB018986F50B6D5732F5B295529BF68C7DA766445BDCA8FBB59871D4CE03420 "单击放大")
 
 ## 接口说明
 
@@ -84,7 +84,7 @@ Map Kit提供2种方式设置地图类型：
 
    显示效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/WWNnHn7WQdSkD5_7m5JP1g/zh-cn_image_0000002810524988.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232842Z&HW-CC-Expire=31536000000&HW-CC-Sign=137BB11BE8945A09A67F5B16C60BCCB0ACBE5612CD3818B160A5AC474C583FD8 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/G5AZp-NlTyC_tf-priqbcg/zh-cn_image_0000002812746142.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFD80D54317B7CBBB74CD2B09FD9A311198E8084D2F5E48B3AA3E470BDED79BB "单击放大")
 
    方式二：地图创建后，调用[setMapType](../harmonyos-references/map-map-mapcomponentcontroller.md#setmaptype)方法设置地图类型为地形图。设置为地形图时，为了获得最佳显示效果，推荐将地图缩放层级保持在5至14之间。
 
@@ -94,4 +94,4 @@ Map Kit提供2种方式设置地图类型：
 
    显示效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/kvcD2YR0RnW5z5K3WyciDw/zh-cn_image_0000002838484921.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232842Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E66CC64A73C14A1D6A595B18A6A09C60B684B809610B504E70099F9E3137494 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/WXuXgTamQgaGR47HmdSrKw/zh-cn_image_0000002840745985.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=65EA05AD83F25C2677DED3070B2CA8B740C8B0426FC2A4DC9498D08EBC6EE47C "单击放大")

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-avrecor
 title: 使用AVRecorder录制音频（ArkTS）
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(ArkTS) > 录制 > 使用AVRecorder录制音频（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:17+08:00
+scraped_at: 2026-12-25T08:00:13+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a23e16e37b224d454fad2fcd4ba8094a84db531310377f6d758140fc0d06af35
+content_hash: sha256:e90e0bbc90db8ebb56e9155906cec41ef81a654fa922a0982c39dbaf2d81ffe9
 ---
 
 使用[AVRecorder](media-kit-intro.md#avrecorder)可以实现音频录制功能，本开发指导将以“开始录制-暂停录制-恢复录制-停止录制”的一次流程为例，向开发者讲解AVRecorder音频录制相关功能。
@@ -14,7 +14,7 @@ content_hash: sha256:a23e16e37b224d454fad2fcd4ba8094a84db531310377f6d758140fc0d0
 
 **图1** 录制状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/wwIaj7EgSUGIGEAEDTWJtQ/zh-cn_image_0000002838524421.png?HW-CC-KV=V1&HW-CC-Date=20261218T232816Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AC0B5542541F2AF3D31A87C585AF7A54F5A8BC00909537F888CAE4BE15DB218)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Y3tNEnnzQ6--jtzll_fyxA/zh-cn_image_0000002812585668.png?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E1260B26D6234E68DC9547787C6D636A5A3B2890BCD577BB27485C687A3F5C4)
 
 状态的详细说明请参考[AVRecorderState](../harmonyos-references/arkts-apis-media-t.md#avrecorderstate9)。
 

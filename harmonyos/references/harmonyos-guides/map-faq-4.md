@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-faq-4
 title: 设置地图Logo始终显示
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > Map Kit常见问题 > 设置地图Logo始终显示
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:44+08:00
+scraped_at: 2026-12-25T08:00:36+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:f642269cbc62b7feae99e17bcbda25be3f36039fa87d9a22527ac8a05c73b300
+content_hash: sha256:5f7b73aa77dbfc05b2455b42157f97defd86376acbd5bb4341f892971b5a3372
 ---
 
 **现象描述**
 
 Map Kit地图Logo不可见。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/uCwg32NkQ5GffJTH3nRfGg/zh-cn_image_0000002838524943.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232844Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DD9155D320FA51D8C1DEC1A009F04D49773FA77812244FD0287ABE1FE2143E5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/ySbTcW3HTjyqCHYEl58V7Q/zh-cn_image_0000002812586190.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000036Z&HW-CC-Expire=31536000000&HW-CC-Sign=952CDDA2F8353A68949EEA9169C956BFF13D38EEEE5166BE2697CDD798237985 "单击放大")
 
 **可能原因**
 
@@ -148,4 +148,4 @@ struct MapKitAppDemo {
 
 展示效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/JwCf_uN5RqCGhoPIaqXfhg/zh-cn_image_0000002810525040.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232844Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD0A85029BD9B236F0B46A04E03F95FEFA6A5E1ACFCD5323D6236A3C04985623 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/434T3t6ASbubhxcHkvV3AQ/zh-cn_image_0000002812746194.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000036Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB15496EC7435FC65263520AD19D10C6D51CF42E2821D57B735317D8AB14EC02 "单击放大")

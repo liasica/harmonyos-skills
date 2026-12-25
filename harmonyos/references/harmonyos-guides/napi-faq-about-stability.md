@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/napi-faq-abou
 title: 稳定性相关问题汇总
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API常见问题汇总 > 稳定性相关问题汇总
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:04+08:00
+scraped_at: 2026-12-25T08:00:53+08:00
 doc_updated_at: 2026-09-17
-content_hash: sha256:262a556e11427dc3d6c801ca6347b133367c1aba6a15d8926552e9a994692fbb
+content_hash: sha256:66a211f96d295290702f76e4cea2dad7329e10d181b41268c592998a646d69ca
 ---
 
 ## 应用运行过程中出现高概率闪退怎么进行定位解决
@@ -41,7 +41,7 @@ Tid:15894, Name:e.myapplication
 
    DevEco Studio开关：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/NlX_vGX7RzuVQeq0rNFtrg/zh-cn_image_0000002810365388.png?HW-CC-KV=V1&HW-CC-Date=20261218T232904Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AB68EB2DD32A7E8E8D0A555B84AFDA100B9BF68C0F28CFD6ABDC2BE17AEF7A0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/2kvjSHuLQkKLSa7L7-ZBWg/zh-cn_image_0000002840626389.png?HW-CC-KV=V1&HW-CC-Date=20261225T000052Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E0E4A88A6BAAAA4CB3133F05612F58704304777F6E6376841103A705A3BFA2D)
 2. 使用Node-API接口时入参非法导致。
 
 * 这种情况一般是崩溃栈上的so会很浅，so调用了某个具体的Node-API接口，比如调用了napi\_call\_function之类的接口，然后Node-API又调到了libark\_jsruntime的so，然后直接崩溃在libark\_jsruntime里面。

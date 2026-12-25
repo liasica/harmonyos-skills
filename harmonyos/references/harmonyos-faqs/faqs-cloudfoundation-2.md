@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-cloudfound
 title: 使用开发者中心云数据库端云一体化开发，能否不使用服务器进行ICP备案
 breadcrumb: FAQ > 应用服务开发 > 云开发服务（Cloud Foundation Kit） > 使用开发者中心云数据库端云一体化开发，能否不使用服务器进行ICP备案
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:47+08:00
-doc_updated_at: 2026-10-27
+scraped_at: 2026-12-25T08:08:17+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:fdbaa569de4b0285070ea090c217db28e4a4c96fa6f436d45b391cab96683931
 ---
 

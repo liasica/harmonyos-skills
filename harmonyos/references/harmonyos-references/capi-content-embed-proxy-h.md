@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cont
 title: content_embed_proxy.h
 breadcrumb: API参考 > 应用框架 > Content Embed Kit（内容嵌入服务） > C API > 头文件 > content_embed_proxy.h
 category: harmonyos-references
-scraped_at: 2026-09-10T06:26:27+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:8aa98735393a3b57c37aa5e0d0f7ab4a4e08f8de740ad0d9dc06b48644162356
+scraped_at: 2026-12-25T08:03:09+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:dcd34ece6d9d9e8fd53ef5750ff15a37c26ec71daed2833d8c4ee96ab55c822f
 ---
 
 ## 概述
@@ -45,24 +45,24 @@ content_hash: sha256:8aa98735393a3b57c37aa5e0d0f7ab4a4e08f8de740ad0d9dc06b486441
 
 | 名称 | typedef关键字 | 描述 |
 | --- | --- | --- |
-| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_CreateContentEmbedInfo(ContentEmbed\_Info \*\*info)](capi-content-embed-proxy-h.md#oh_contentembed_createcontentembedinfo) | - | 创建[ContentEmbed\_Info](capi-contentembed-contentembed-info.md)实例。  开发者可通过[OH\_ContentEmbed\_DestroyContentEmbedInfo](capi-content-embed-proxy-h.md#oh_contentembed_destroycontentembedinfo)销毁实例，以避免内存泄漏。 |
+| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_CreateContentEmbedInfo(ContentEmbed\_Info \*\*info)](capi-content-embed-proxy-h.md#oh_contentembed_createcontentembedinfo) | - | 创建[ContentEmbed\_Info](capi-contentembed-contentembed-info.md)实例。  开发者可通过[OH\_ContentEmbed\_DestroyContentEmbedInfo()](capi-content-embed-proxy-h.md#oh_contentembed_destroycontentembedinfo)销毁实例，以避免内存泄漏。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_DestroyContentEmbedInfo(ContentEmbed\_Info \*info)](capi-content-embed-proxy-h.md#oh_contentembed_destroycontentembedinfo) | - | 销毁[ContentEmbed\_Info](capi-contentembed-contentembed-info.md)实例。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_GetContentEmbedInfo(const char \*locale, ContentEmbed\_Info \*info)](capi-content-embed-proxy-h.md#oh_contentembed_getcontentembedinfo) | - | 根据区域设置获取[ContentEmbed\_Info](capi-contentembed-contentembed-info.md)实例。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_GetFormatCountFromInfo(const ContentEmbed\_Info \*info, uint32\_t \*count)](capi-content-embed-proxy-h.md#oh_contentembed_getformatcountfrominfo) | - | 获取[ContentEmbed\_Info](capi-contentembed-contentembed-info.md)实例中的[ContentEmbed\_Format](capi-contentembed-contentembed-format.md)实例的数量。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_GetFormatFromInfo(const ContentEmbed\_Info \*info, uint32\_t index, ContentEmbed\_Format \*\*format)](capi-content-embed-proxy-h.md#oh_contentembed_getformatfrominfo) | - | 从[ContentEmbed\_Info](capi-contentembed-contentembed-info.md)实例中获取指定索引位置的[ContentEmbed\_Format](capi-contentembed-contentembed-format.md)实例。 |
-| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_CreateContentEmbedFormat(ContentEmbed\_Format \*\*format)](capi-content-embed-proxy-h.md#oh_contentembed_createcontentembedformat) | - | 创建[ContentEmbed\_Format](capi-contentembed-contentembed-format.md)实例。  开发者可通过[OH\_ContentEmbed\_DestroyContentEmbedFormat](capi-content-embed-proxy-h.md#oh_contentembed_destroycontentembedformat)销毁实例，以避免内存泄漏。 |
+| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_CreateContentEmbedFormat(ContentEmbed\_Format \*\*format)](capi-content-embed-proxy-h.md#oh_contentembed_createcontentembedformat) | - | 创建[ContentEmbed\_Format](capi-contentembed-contentembed-format.md)实例。  开发者可通过[OH\_ContentEmbed\_DestroyContentEmbedFormat()](capi-content-embed-proxy-h.md#oh_contentembed_destroycontentembedformat)销毁实例，以避免内存泄漏。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_DestroyContentEmbedFormat(ContentEmbed\_Format \*format)](capi-content-embed-proxy-h.md#oh_contentembed_destroycontentembedformat) | - | 销毁[ContentEmbed\_Format](capi-contentembed-contentembed-format.md)实例。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_GetContentEmbedFormatByOEidAndLocale(const char \*oeid, const char \*locale, ContentEmbed\_Format \*format)](capi-content-embed-proxy-h.md#oh_contentembed_getcontentembedformatbyoeidandlocale) | - | 根据OEID和区域设置获取[ContentEmbed\_Format](capi-contentembed-contentembed-format.md)实例。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_GetOEidFromFormat(const ContentEmbed\_Format \*format, char \*oeid)](capi-content-embed-proxy-h.md#oh_contentembed_getoeidfromformat) | - | 获取[ContentEmbed\_Format](capi-contentembed-contentembed-format.md)实例的OEID。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_GetNameAndDescriptionFromFormat(const ContentEmbed\_Format \*format, char \*name, char \*description)](capi-content-embed-proxy-h.md#oh_contentembed_getnameanddescriptionfromformat) | - | 从[ContentEmbed\_Format](capi-contentembed-contentembed-format.md)实例中获取其本地化的显示名称和描述信息。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_GetIconFromFormat(const ContentEmbed\_Format \*format, OH\_PixelmapNative \*\*icon)](capi-content-embed-proxy-h.md#oh_contentembed_geticonfromformat) | - | 获取[ContentEmbed\_Format](capi-contentembed-contentembed-format.md)实例的图标。 |
 | [char\*\* OH\_ContentEmbed\_GetFileNameExtensionsFromFormat(const ContentEmbed\_Format \*format, unsigned int \*count)](capi-content-embed-proxy-h.md#oh_contentembed_getfilenameextensionsfromformat) | - | 获取[ContentEmbed\_Format](capi-contentembed-contentembed-format.md)实例的文件扩展名列表。 |
-| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_CreateExtensionProxy(ContentEmbed\_Document \*document, ContentEmbed\_ExtensionProxy \*\*proxy, void \*contextPtr)](capi-content-embed-proxy-h.md#oh_contentembed_createextensionproxy) | - | 创建[ContentEmbed\_ExtensionProxy](capi-contentembed-contentembed-extensionproxy.md)实例。  开发者可通过[OH\_ContentEmbed\_DestroyExtensionProxy](capi-content-embed-proxy-h.md#oh_contentembed_destroyextensionproxy)销毁实例，以避免内存泄漏。 |
+| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_CreateExtensionProxy(ContentEmbed\_Document \*document, ContentEmbed\_ExtensionProxy \*\*proxy, void \*contextPtr)](capi-content-embed-proxy-h.md#oh_contentembed_createextensionproxy) | - | 创建[ContentEmbed\_ExtensionProxy](capi-contentembed-contentembed-extensionproxy.md)实例。  开发者可通过[OH\_ContentEmbed\_DestroyExtensionProxy()](capi-content-embed-proxy-h.md#oh_contentembed_destroyextensionproxy)销毁实例，以避免内存泄漏。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_DestroyExtensionProxy(ContentEmbed\_ExtensionProxy \*proxy)](capi-content-embed-proxy-h.md#oh_contentembed_destroyextensionproxy) | - | 销毁[ContentEmbed\_ExtensionProxy](capi-contentembed-contentembed-extensionproxy.md)实例。 |
-| [typedef void (\*OH\_ContentEmbed\_ClientCallbackOnUpdateFunc)(ContentEmbed\_ExtensionProxy \*proxy)](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackonupdatefunc) | OH\_ContentEmbed\_ClientCallbackOnUpdateFunc | OE文档更新时通知客户端的回调函数类型。  开发者需要实现此函数并通过[OH\_ContentEmbed\_Proxy\_RegisterOnUpdateFunc](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronupdatefunc)将此函数注册到客户端OE对象。 |
-| [typedef void (\*OH\_ContentEmbed\_ClientCallbackOnErrorFunc)(ContentEmbed\_ExtensionProxy \*proxy, ContentEmbed\_ErrorCode error)](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackonerrorfunc) | OH\_ContentEmbed\_ClientCallbackOnErrorFunc | OE文档错误时通知客户端的回调函数类型。  开发者需要实现此函数并通过[OH\_ContentEmbed\_Proxy\_RegisterOnErrorFunc](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronerrorfunc)将此函数注册到客户端OE对象。 |
-| [typedef void (\*OH\_ContentEmbed\_ClientCallbackOnEditingFinishedFunc)(ContentEmbed\_ExtensionProxy \*proxy, bool dataModified)](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackoneditingfinishedfunc) | OH\_ContentEmbed\_ClientCallbackOnEditingFinishedFunc | OE文档编辑完成时通知客户端的回调函数类型。  开发者需要实现此函数并通过[OH\_ContentEmbed\_Proxy\_RegisterOnEditingFinishedFunc](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeroneditingfinishedfunc)将此函数注册到客户端OE对象。 |
-| [typedef void (\*OH\_ContentEmbed\_ClientCallbackOnExtensionStoppedFunc)(ContentEmbed\_ExtensionProxy \*proxy)](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackonextensionstoppedfunc) | OH\_ContentEmbed\_ClientCallbackOnExtensionStoppedFunc | OE Extension停止时回调函数类型。  开发者需要实现此函数并通过[OH\_ContentEmbed\_Proxy\_RegisterOnExtensionStoppedFunc](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronextensionstoppedfunc)将此函数注册到客户端OE对象。 |
+| [typedef void (\*OH\_ContentEmbed\_ClientCallbackOnUpdateFunc)(ContentEmbed\_ExtensionProxy \*proxy)](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackonupdatefunc) | OH\_ContentEmbed\_ClientCallbackOnUpdateFunc | OE文档更新时通知客户端的回调函数类型。  开发者需要实现此函数并通过[OH\_ContentEmbed\_Proxy\_RegisterOnUpdateFunc()](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronupdatefunc)将此函数注册到客户端OE对象。 |
+| [typedef void (\*OH\_ContentEmbed\_ClientCallbackOnErrorFunc)(ContentEmbed\_ExtensionProxy \*proxy, ContentEmbed\_ErrorCode error)](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackonerrorfunc) | OH\_ContentEmbed\_ClientCallbackOnErrorFunc | OE文档错误时通知客户端的回调函数类型。  开发者需要实现此函数并通过[OH\_ContentEmbed\_Proxy\_RegisterOnErrorFunc()](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronerrorfunc)将此函数注册到客户端OE对象。 |
+| [typedef void (\*OH\_ContentEmbed\_ClientCallbackOnEditingFinishedFunc)(ContentEmbed\_ExtensionProxy \*proxy, bool dataModified)](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackoneditingfinishedfunc) | OH\_ContentEmbed\_ClientCallbackOnEditingFinishedFunc | OE文档编辑完成时通知客户端的回调函数类型。  开发者需要实现此函数并通过[OH\_ContentEmbed\_Proxy\_RegisterOnEditingFinishedFunc()](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeroneditingfinishedfunc)将此函数注册到客户端OE对象。 |
+| [typedef void (\*OH\_ContentEmbed\_ClientCallbackOnExtensionStoppedFunc)(ContentEmbed\_ExtensionProxy \*proxy)](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackonextensionstoppedfunc) | OH\_ContentEmbed\_ClientCallbackOnExtensionStoppedFunc | OE Extension停止时回调函数类型。  开发者需要实现此函数并通过[OH\_ContentEmbed\_Proxy\_RegisterOnExtensionStoppedFunc()](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronextensionstoppedfunc)将此函数注册到客户端OE对象。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Proxy\_RegisterOnUpdateFunc(ContentEmbed\_ExtensionProxy \*proxy, OH\_ContentEmbed\_ClientCallbackOnUpdateFunc onUpdateFunc)](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronupdatefunc) | - | 向客户端OE对象注册OE文档更新时的回调函数。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Proxy\_RegisterOnErrorFunc(ContentEmbed\_ExtensionProxy \*proxy, OH\_ContentEmbed\_ClientCallbackOnErrorFunc onErrorFunc)](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronerrorfunc) | - | 向客户端OE对象注册OE文档触发错误时回调函数。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Proxy\_RegisterOnEditingFinishedFunc(ContentEmbed\_ExtensionProxy \*proxy, OH\_ContentEmbed\_ClientCallbackOnEditingFinishedFunc onEditingFinishedFunc)](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeroneditingfinishedfunc) | - | 向客户端OE对象注册OE文档编辑完成时的回调函数。 |
@@ -73,7 +73,7 @@ content_hash: sha256:8aa98735393a3b57c37aa5e0d0f7ab4a4e08f8de740ad0d9dc06b486441
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Proxy\_DoEdit(ContentEmbed\_ExtensionProxy \*proxy)](capi-content-embed-proxy-h.md#oh_contentembed_proxy_doedit) | - | 客户端OE对象请求OE Extension实例进入编辑模式。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Proxy\_GetEditStatus(ContentEmbed\_ExtensionProxy \*proxy, bool \*isEditing, bool \*isModified)](capi-content-embed-proxy-h.md#oh_contentembed_proxy_geteditstatus) | - | 查询服务端OE Extension实例对OE文档的当前编辑状态和修改状态。 |
 | [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Proxy\_GetCapability(ContentEmbed\_ExtensionProxy \*proxy, uint32\_t \*bitmask)](capi-content-embed-proxy-h.md#oh_contentembed_proxy_getcapability) | - | 获取服务端OE Extension实例拥有的能力，以位掩码形式返回，各位的含义参见[ContentEmbed\_CapabilityCode](capi-content-embed-common-h.md#contentembed_capabilitycode)。 |
-| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Proxy\_GetDocument(ContentEmbed\_ExtensionProxy \*proxy, ContentEmbed\_Document \*\*ceDocument)](capi-content-embed-proxy-h.md#oh_contentembed_proxy_getdocument) | - | 从客户端OE对象获取其关联的OE文档对象。  该OE文档对象通过[OH\_ContentEmbed\_CreateDocumentByOEid](capi-content-embed-document-h.md#oh_contentembed_createdocumentbyoeid)、[OH\_ContentEmbed\_CreateDocumentByFile](capi-content-embed-document-h.md#oh_contentembed_createdocumentbyfile)或[OH\_ContentEmbed\_LoadDocumentFromFile](capi-content-embed-document-h.md#oh_contentembed_loaddocumentfromfile)方式创建。  当该OE文档不再需要时，应调用[OH\_ContentEmbed\_DestroyDocument](capi-content-embed-document-h.md#oh_contentembed_destroydocument)将其销毁。 |
+| [ContentEmbed\_ErrorCode OH\_ContentEmbed\_Proxy\_GetDocument(ContentEmbed\_ExtensionProxy \*proxy, ContentEmbed\_Document \*\*ceDocument)](capi-content-embed-proxy-h.md#oh_contentembed_proxy_getdocument) | - | 从客户端OE对象获取其关联的OE文档对象。  该OE文档对象通过[OH\_ContentEmbed\_CreateDocumentByOEid()](capi-content-embed-document-h.md#oh_contentembed_createdocumentbyoeid)、[OH\_ContentEmbed\_CreateDocumentByFile()](capi-content-embed-document-h.md#oh_contentembed_createdocumentbyfile)或[OH\_ContentEmbed\_LoadDocumentFromFile()](capi-content-embed-document-h.md#oh_contentembed_loaddocumentfromfile)方式创建。  当该OE文档不再需要时，应调用[OH\_ContentEmbed\_DestroyDocument()](capi-content-embed-document-h.md#oh_contentembed_destroydocument)将其销毁。 |
 
 ## 函数说明
 
@@ -87,7 +87,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_CreateContentEmbedInfo(ContentEmbed_Info 
 
 创建[ContentEmbed\_Info](capi-contentembed-contentembed-info.md)实例。
 
-开发者可通过[OH\_ContentEmbed\_DestroyContentEmbedInfo](capi-content-embed-proxy-h.md#oh_contentembed_destroycontentembedinfo)销毁实例，以避免内存泄漏。
+开发者可通过[OH\_ContentEmbed\_DestroyContentEmbedInfo()](capi-content-embed-proxy-h.md#oh_contentembed_destroycontentembedinfo)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
@@ -215,7 +215,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_CreateContentEmbedFormat(ContentEmbed_For
 
 创建[ContentEmbed\_Format](capi-contentembed-contentembed-format.md)实例。
 
-开发者可通过[OH\_ContentEmbed\_DestroyContentEmbedFormat](capi-content-embed-proxy-h.md#oh_contentembed_destroycontentembedformat)销毁实例，以避免内存泄漏。
+开发者可通过[OH\_ContentEmbed\_DestroyContentEmbedFormat()](capi-content-embed-proxy-h.md#oh_contentembed_destroycontentembedformat)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
@@ -351,7 +351,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_GetIconFromFormat(const ContentEmbed_Form
 | 参数项 | 描述 |
 | --- | --- |
 | [const ContentEmbed\_Format](capi-contentembed-contentembed-format.md) \*format | 指向[ContentEmbed\_Format](capi-contentembed-contentembed-format.md)对象指针。 |
-| [OH\_PixelmapNative](capi-drawing-oh-pixelmapnative.md) \*\*icon | 输出参数。用于存储图标的[OH\_PixelmapNative](capi-drawing-oh-pixelmapnative.md)实例指针。  开发者需要调用[OH\_PixelmapNative\_Destroy](capi-pixelmap-native-h.md#oh_pixelmapnative_destroy)销毁，以避免内存泄漏。 |
+| [OH\_PixelmapNative](capi-drawing-oh-pixelmapnative.md) \*\*icon | 输出参数。用于存储图标的[OH\_PixelmapNative](capi-drawing-oh-pixelmapnative.md)实例指针。  开发者需要调用[OH\_PixelmapNative\_Destroy()](capi-pixelmap-native-h.md#oh_pixelmapnative_destroy)销毁，以避免内存泄漏。 |
 
 **返回：**
 
@@ -394,7 +394,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_CreateExtensionProxy(ContentEmbed_Documen
 
 创建[ContentEmbed\_ExtensionProxy](capi-contentembed-contentembed-extensionproxy.md)实例。
 
-开发者可通过[OH\_ContentEmbed\_DestroyExtensionProxy](capi-content-embed-proxy-h.md#oh_contentembed_destroyextensionproxy)销毁实例，以避免内存泄漏。
+开发者可通过[OH\_ContentEmbed\_DestroyExtensionProxy()](capi-content-embed-proxy-h.md#oh_contentembed_destroyextensionproxy)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
@@ -446,7 +446,7 @@ typedef void (*OH_ContentEmbed_ClientCallbackOnUpdateFunc)(ContentEmbed_Extensio
 
 OE文档更新时通知客户端的回调函数类型。
 
-开发者需要实现此函数并通过[OH\_ContentEmbed\_Proxy\_RegisterOnUpdateFunc](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronupdatefunc)将此函数注册到客户端OE对象。
+开发者需要实现此函数并通过[OH\_ContentEmbed\_Proxy\_RegisterOnUpdateFunc()](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronupdatefunc)将此函数注册到客户端OE对象。
 
 **起始版本：** 24
 
@@ -466,7 +466,7 @@ typedef void (*OH_ContentEmbed_ClientCallbackOnErrorFunc)(ContentEmbed_Extension
 
 OE文档错误时通知客户端的回调函数类型。
 
-开发者需要实现此函数并通过[OH\_ContentEmbed\_Proxy\_RegisterOnErrorFunc](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronerrorfunc)将此函数注册到客户端OE对象。
+开发者需要实现此函数并通过[OH\_ContentEmbed\_Proxy\_RegisterOnErrorFunc()](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronerrorfunc)将此函数注册到客户端OE对象。
 
 **起始版本：** 24
 
@@ -487,7 +487,7 @@ typedef void (*OH_ContentEmbed_ClientCallbackOnEditingFinishedFunc)(ContentEmbed
 
 OE文档编辑完成时通知客户端的回调函数类型。
 
-开发者需要实现此函数并通过[OH\_ContentEmbed\_Proxy\_RegisterOnEditingFinishedFunc](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeroneditingfinishedfunc)将此函数注册到客户端OE对象。
+开发者需要实现此函数并通过[OH\_ContentEmbed\_Proxy\_RegisterOnEditingFinishedFunc()](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeroneditingfinishedfunc)将此函数注册到客户端OE对象。
 
 **起始版本：** 24
 
@@ -508,7 +508,7 @@ typedef void (*OH_ContentEmbed_ClientCallbackOnExtensionStoppedFunc)(ContentEmbe
 
 OE Extension停止时回调函数类型。
 
-开发者需要实现此函数并通过[OH\_ContentEmbed\_Proxy\_RegisterOnExtensionStoppedFunc](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronextensionstoppedfunc)将此函数注册到客户端OE对象。
+开发者需要实现此函数并通过[OH\_ContentEmbed\_Proxy\_RegisterOnExtensionStoppedFunc()](capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronextensionstoppedfunc)将此函数注册到客户端OE对象。
 
 **起始版本：** 24
 
@@ -535,7 +535,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Proxy_RegisterOnUpdateFunc(ContentEmbed_E
 | 参数项 | 描述 |
 | --- | --- |
 | [ContentEmbed\_ExtensionProxy](capi-contentembed-contentembed-extensionproxy.md) \*proxy | 指向[ContentEmbed\_ExtensionProxy](capi-contentembed-contentembed-extensionproxy.md)对象的指针。 |
-| [OH\_ContentEmbed\_ClientCallbackOnUpdateFunc](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackonupdatefunc) onUpdateFunc | 要注册的[OH\_ContentEmbed\_ClientCallbackOnUpdateFunc](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackonupdatefunc)回调函数。 |
+| [OH\_ContentEmbed\_ClientCallbackOnUpdateFunc](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackonupdatefunc) onUpdateFunc | 要注册的[OH\_ContentEmbed\_ClientCallbackOnUpdateFunc()](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackonupdatefunc)回调函数。 |
 
 **返回：**
 
@@ -560,7 +560,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Proxy_RegisterOnErrorFunc(ContentEmbed_Ex
 | 参数项 | 描述 |
 | --- | --- |
 | [ContentEmbed\_ExtensionProxy](capi-contentembed-contentembed-extensionproxy.md) \*proxy | 指向[ContentEmbed\_ExtensionProxy](capi-contentembed-contentembed-extensionproxy.md)对象的指针。 |
-| [OH\_ContentEmbed\_ClientCallbackOnErrorFunc](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackonerrorfunc) onErrorFunc | 要注册的[OH\_ContentEmbed\_ClientCallbackOnErrorFunc](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackonerrorfunc)回调函数。 |
+| [OH\_ContentEmbed\_ClientCallbackOnErrorFunc](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackonerrorfunc) onErrorFunc | 要注册的[OH\_ContentEmbed\_ClientCallbackOnErrorFunc()](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackonerrorfunc)回调函数。 |
 
 **返回：**
 
@@ -585,7 +585,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Proxy_RegisterOnEditingFinishedFunc(Conte
 | 参数项 | 描述 |
 | --- | --- |
 | [ContentEmbed\_ExtensionProxy](capi-contentembed-contentembed-extensionproxy.md) \*proxy | 指向[ContentEmbed\_ExtensionProxy](capi-contentembed-contentembed-extensionproxy.md)对象的指针。 |
-| [OH\_ContentEmbed\_ClientCallbackOnEditingFinishedFunc](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackoneditingfinishedfunc) onEditingFinishedFunc | 要注册的[OH\_ContentEmbed\_ClientCallbackOnEditingFinishedFunc](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackoneditingfinishedfunc)回调函数。 |
+| [OH\_ContentEmbed\_ClientCallbackOnEditingFinishedFunc](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackoneditingfinishedfunc) onEditingFinishedFunc | 要注册的[OH\_ContentEmbed\_ClientCallbackOnEditingFinishedFunc()](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackoneditingfinishedfunc)回调函数。 |
 
 **返回：**
 
@@ -610,7 +610,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Proxy_RegisterOnExtensionStoppedFunc(Cont
 | 参数项 | 描述 |
 | --- | --- |
 | [ContentEmbed\_ExtensionProxy](capi-contentembed-contentembed-extensionproxy.md) \*proxy | 指向[ContentEmbed\_ExtensionProxy](capi-contentembed-contentembed-extensionproxy.md)对象的指针。 |
-| [OH\_ContentEmbed\_ClientCallbackOnExtensionStoppedFunc](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackonextensionstoppedfunc) onExtensionStoppedFunc | 要注册的[OH\_ContentEmbed\_ClientCallbackOnExtensionStoppedFunc](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackonextensionstoppedfunc)回调函数。 |
+| [OH\_ContentEmbed\_ClientCallbackOnExtensionStoppedFunc](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackonextensionstoppedfunc) onExtensionStoppedFunc | 要注册的[OH\_ContentEmbed\_ClientCallbackOnExtensionStoppedFunc()](capi-content-embed-proxy-h.md#oh_contentembed_clientcallbackonextensionstoppedfunc)回调函数。 |
 
 **返回：**
 
@@ -687,7 +687,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Proxy_GetSnapshot(ContentEmbed_ExtensionP
 | 参数项 | 描述 |
 | --- | --- |
 | [ContentEmbed\_ExtensionProxy](capi-contentembed-contentembed-extensionproxy.md) \*proxy | 指向[ContentEmbed\_ExtensionProxy](capi-contentembed-contentembed-extensionproxy.md)对象的指针。 |
-| [OH\_PixelmapNative](capi-drawing-oh-pixelmapnative.md) \*\*snapshot | 输出参数。用于存储文档快照的[OH\_PixelmapNative](capi-drawing-oh-pixelmapnative.md)实例指针。  开发者需要调用[OH\_PixelmapNative\_Destroy](capi-pixelmap-native-h.md#oh_pixelmapnative_destroy)销毁，以避免内存泄漏。 |
+| [OH\_PixelmapNative](capi-drawing-oh-pixelmapnative.md) \*\*snapshot | 输出参数。用于存储文档快照的[OH\_PixelmapNative](capi-drawing-oh-pixelmapnative.md)实例指针。  开发者需要调用[OH\_PixelmapNative\_Destroy()](capi-pixelmap-native-h.md#oh_pixelmapnative_destroy)销毁，以避免内存泄漏。 |
 
 **返回：**
 
@@ -780,9 +780,9 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Proxy_GetDocument(ContentEmbed_ExtensionP
 
 从客户端OE对象获取其关联的OE文档对象。
 
-该OE文档对象通过[OH\_ContentEmbed\_CreateDocumentByOEid](capi-content-embed-document-h.md#oh_contentembed_createdocumentbyoeid)、[OH\_ContentEmbed\_CreateDocumentByFile](capi-content-embed-document-h.md#oh_contentembed_createdocumentbyfile)或[OH\_ContentEmbed\_LoadDocumentFromFile](capi-content-embed-document-h.md#oh_contentembed_loaddocumentfromfile)方式创建。
+该OE文档对象通过[OH\_ContentEmbed\_CreateDocumentByOEid()](capi-content-embed-document-h.md#oh_contentembed_createdocumentbyoeid)、[OH\_ContentEmbed\_CreateDocumentByFile()](capi-content-embed-document-h.md#oh_contentembed_createdocumentbyfile)或[OH\_ContentEmbed\_LoadDocumentFromFile()](capi-content-embed-document-h.md#oh_contentembed_loaddocumentfromfile)方式创建。
 
-当该OE文档不再需要时，应调用[OH\_ContentEmbed\_DestroyDocument](capi-content-embed-document-h.md#oh_contentembed_destroydocument)将其销毁。
+当该OE文档不再需要时，应调用[OH\_ContentEmbed\_DestroyDocument()](capi-content-embed-document-h.md#oh_contentembed_destroydocument)将其销毁。
 
 **起始版本：** 24
 

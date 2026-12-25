@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-animate
 title: svg动画
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 动效开发指导 > CSS动画 > svg动画
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:22+08:00
+scraped_at: 2026-12-25T07:59:28+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:0e9fa6fa8860f0fabd4af108603c12cb5c97255839282494da4b66714fe6d9ff
+content_hash: sha256:38ba77c8b52d37b1abf83422a4ef6c010d4ae05704d3be90b6774c88bc101d96
 ---
 
 为svg组件添加动画效果。
@@ -40,7 +40,7 @@ content_hash: sha256:0e9fa6fa8860f0fabd4af108603c12cb5c97255839282494da4b66714fe
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/riGJQaikTzi84aLbInVtzA/zh-cn_image_0000002838523817.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232722Z&HW-CC-Expire=31536000000&HW-CC-Sign=0746987B8A2E60BB8C0DFBF568BC400895D881DADB4861ED220C2F61E579AB62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/V586NEEjR_ODMjckx8I5Xw/zh-cn_image_0000002812585064.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=F010B5474CEC342945F734D0425B832627CBC565C83859E442272CBAA8584B30)
 
 **说明** 
 
@@ -64,7 +64,7 @@ content_hash: sha256:0e9fa6fa8860f0fabd4af108603c12cb5c97255839282494da4b66714fe
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/0OYKZWZUQ0WWaTotk_16vg/zh-cn_image_0000002810523916.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232722Z&HW-CC-Expire=31536000000&HW-CC-Sign=05CFF5EF29926D33D0B12C839DF7944FCBE0DF4A052B77C4F0924FF4FACA7AC3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Toc9Hf1cQZeuJV5sr8937g/zh-cn_image_0000002812745066.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=103294CC08687E3D50A560D78661024E36A8DE25138B1BC02B8B5A425F443DC9)
 
 ## animateTransform动画
 
@@ -106,4 +106,4 @@ content_hash: sha256:0e9fa6fa8860f0fabd4af108603c12cb5c97255839282494da4b66714fe
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Ap6UlLtSTWOKXvur2oZ4HA/zh-cn_image_0000002838483849.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232722Z&HW-CC-Expire=31536000000&HW-CC-Sign=40666CBD64CA61FA96E740F755BB074D7041F9BE31E448852F9FB5E89DA0E7D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/26zkMCUbT0239rzj7viJTw/zh-cn_image_0000002840744911.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEB26F168B72A8B0974DA24E6781C09EE68D4C79581E91E943D11DCF6C42BABC)

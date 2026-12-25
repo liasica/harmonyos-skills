@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/webgl-2d-guid
 title: 使用WebGL绘制图形
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > WebGL > 使用WebGL绘制图形
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:23+08:00
+scraped_at: 2026-12-25T07:59:29+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:a08c101a61a62fb6483c77868f70e3687aa3e3e1da22e3d83124e4a6fd7dd863
+content_hash: sha256:4ddbad7ebefe95e0461582f94a7e44a5f70622182d2ba06b6aa6b319693810f1
 ---
 
 ## 场景介绍
@@ -318,4 +318,4 @@ WebGL的全称为Web Graphics Library（网页图形库），主要用于交互�
 
 最终实现效果示意如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/px504qEpRM23d0Th_bzjlQ/zh-cn_image_0000002810363926.png?HW-CC-KV=V1&HW-CC-Date=20261218T232722Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EDD2C905055D7048A03C8E3A4F25C013B2601F19D48FEF5D24355128046BB29)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/fL_hhqLaRo-96EPpySy9pQ/zh-cn_image_0000002840624923.png?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=E085C89D5AD7C50C1F9581936E1455926A74D419FE6E84D900F647A19BDAAF1D)

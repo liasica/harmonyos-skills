@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: swiper开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 容器组件 > swiper开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:21+08:00
+scraped_at: 2026-12-25T07:59:28+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:316ad204ccbe292131467388d15ccf7c05c97bbc8a9d7b2870ec3483cc17680a
+content_hash: sha256:87920a497582e7cb34162c8bbac25cd61302fb0873baf46f38e010410dadc3c4
 ---
 
 swiper为滑动容器，提供切换显示子组件的能力。具体用法请参考[swiper](../harmonyos-references/js-components-container-swiper.md)。
@@ -58,7 +58,7 @@ text{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/EWJTU9f9QIKfWh9YQtKAGw/zh-cn_image_0000002838523767.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7C97A282275316E4192A5E2364C7D5F26AA5B172CC24EF31259B5B68AA9FBCE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/h28UT4UPSb2vG8nkMECA2A/zh-cn_image_0000002812585014.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=74A940598D07BB526F9F751607E34DC52A87CA72D5C2E7E295541667DACE50B3)
 
 **说明** 
 
@@ -115,7 +115,7 @@ text{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/nReGTfc-S8q4VzedR31UAQ/zh-cn_image_0000002810523866.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=B20FD781A99EF46BF9E24D1FC2AADE9AD5FD318EC7C87723A620FA929155B4DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/TNajWm2XSyeLBtzCWbEU1Q/zh-cn_image_0000002812745016.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=83FB77E964504812ADFEFD760E0D7E1A78A8E19ED54BFDD71C493B38BF70F86C)
 
 **说明** 
 
@@ -177,7 +177,7 @@ text{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/lmXaVK-YTfOWutLWZ-u--Q/zh-cn_image_0000002838483799.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=5047A1A1145AE0A339AAD358A798D4772A5A7C5470925D57DCBE191EAEF1D41E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/bLh5yzc0ReO-yB_855v8mg/zh-cn_image_0000002840744861.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=51C6F8AE485502B58CFE15FE761D7DCE29FBABBB60FABCCEF3B21D0ADE4AE184)
 
 ## 绑定事件
 
@@ -275,7 +275,7 @@ export default{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/l9PwhRF2TA6FbR8PMH88DQ/zh-cn_image_0000002810363872.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D75DA1588A8C4B82A6B0ED8CCCE0FADFC0D3F7CAA4DCE2BFB389AD2B144EAF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/5BxtLYD1RcizVWruAMkGSA/zh-cn_image_0000002840624869.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=11F6520B870B485503612D05854E191DF0E83224950126B8CF073E356DB5DC87)
 
 ## 场景示例
 
@@ -352,4 +352,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/UnlrW5x9TpKmaaBAC470Cw/zh-cn_image_0000002838523769.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=13220044345D702CC1999A8E9EDA7327F088576B932B874C5A43C0ADF594C8C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/eGlgFwaLT8O6BA5LPpKQ5Q/zh-cn_image_0000002812585016.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=31CCDECDAB6171CFC52089F9BB1D32A530A737155A08B06692F5E790F0E257A1)

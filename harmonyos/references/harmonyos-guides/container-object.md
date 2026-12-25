@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/container-obj
 title: 容器类对象
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS并发 > 并发线程间通信 > 线程间通信对象 > 容器类对象
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:03+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-25T07:59:13+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:be24ca18ae62c71f7750e28b94baad8e1400a8b4a2bea3b39dd9441ab093a9e4
 ---
 

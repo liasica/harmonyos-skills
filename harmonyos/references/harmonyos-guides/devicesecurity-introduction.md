@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: Device Security Kit简介
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > Device Security Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:40+08:00
+scraped_at: 2026-12-25T07:59:43+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:c30a9528e7e55558c741f89a7424b590b08a136dc37c22a90535133d2768aac7
+content_hash: sha256:4e4e8f67176db1b749b2ec85edfe28f49e3036ada0bec0dd75e5d163c8361232
 ---
 
 Device Security Kit（设备安全服务）提供应用设备状态检测（DeviceVerify）、安全检测（SafetyDetect）、可信应用服务（TrustedAppService）、数字盾服务（TrustedAuthentication）、业务风险检测（BusinessRiskIntelligentDetection）、星盾机密风控引擎（RiskControlEngine）、安全审计（SecurityAudit）、反诈选择器（AntifraudPicker）、防窥保护（DlpAntiPeep）、病毒防护服务管理（VirusProtectionServiceManager）和超级隐私模式（SuperPrivacyMode），可以保护应用程序免受安全威胁和保证应用的数据安全。
@@ -39,7 +39,7 @@ Device Security Kit（设备安全服务）提供应用设备状态检测（Devi
 
 业务关联如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/6m6TmXiBSaCP_u_pX5JtUQ/zh-cn_image_0000002838524123.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C220DE099BE1BCD071E18C10993A72A38B6E8E88B42E6F6FAD7DA62EB71B873)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/E5gwcUjmQ1CqMvceNvq8xA/zh-cn_image_0000002812585370.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235943Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2C97453F2DB3D0EFE83ED207EEDE6CE3D57E27140E8402239FDBA7F0FFBEB96)
 
 ## 约束与限制
 

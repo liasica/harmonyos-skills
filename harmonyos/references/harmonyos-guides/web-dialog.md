@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-dialog
 title: 使用Web组件显示网页弹框
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页交互 > 使用Web组件显示网页弹框
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:26+08:00
+scraped_at: 2026-12-25T07:59:31+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:f854a72e2546dc99365b975b3e468a48d167d9db0acc9e0b9670a7833d58e473
+content_hash: sha256:7c88e4ea2e8ea1f50ea3fe6681517784fd45b409014ffea469d314cec8770185
 ---
 
 在HTML中，可以使用JavaScript创建三种类型的弹框：警告框window.alert(message)、确认框window.confirm(message)和提示框window.prompt(message, defaultValue)。这些弹框可以用于向用户传递信息、确认操作或请求输入。
@@ -175,7 +175,7 @@ window.alert()用于显示一个包含可选信息的对话框。警告框用于
   </html>
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/VYL_JbHOQLqWTRxTLSa7Ig/zh-cn_image_0000002838523903.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADF2E397C23790A0639F0ABCB28383A1943C93B84066F8C5C9BCD9A261D4CEF4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/4Nm0uR1USpyxkNSYpaQ-Qw/zh-cn_image_0000002812585150.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235931Z&HW-CC-Expire=31536000000&HW-CC-Sign=314121CE7E76388FD81C4E273506018F802C2F69D334E237388FEFC007E83DB5)
 
 ## 实现Confirm弹框
 
@@ -372,7 +372,7 @@ window.confirm()用于显示一个包含可选消息的对话框，并等待用�
   </html>
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/HxLwuczrTQ-5pS3De3PSHg/zh-cn_image_0000002810524002.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EBE86C527D5ADD48C0A8692B0E16ECB0A5F6F9C167FB50AAB6ED9FA7D4A27ED)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/uzacCF7QTB6ZWMoxNlUK5w/zh-cn_image_0000002812745152.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235931Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0D1DE75E70B333E2F89DEE66B7A5EF74C5E8A753BEF94DF01A22C242E3DDDC8)
 
 ## 实现Prompt弹框
 
@@ -530,4 +530,4 @@ window.prompt()用于显示一个对话框，并等待用户提交文本或取�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/OWsd_fmERfOkXF8JlnEWHg/zh-cn_image_0000002838483935.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EEFA27F01254EAD7A83C335CA4CC7368A7C80DD2228F3731DC891367CD8185A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/8Ut7hnhZS42-z3I2u8vmYQ/zh-cn_image_0000002840744997.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235931Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DAB70979D627995F4FBE6BCD5267C380D5DCA3208B10234032DBB8243F7D0C6)

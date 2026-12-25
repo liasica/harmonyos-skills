@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: Hyperlink
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 文本与输入 > Hyperlink
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:50+08:00
+scraped_at: 2026-12-25T08:02:20+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:b92945b5e37dbe21aabb531d17366c5959fe0d15852e2b5324133aba80ef560b
+content_hash: sha256:41dc1e4364612c4d0959e237851acec20a3e77ec343b1b485d6a2895719a7f33
 ---
 
 超链接组件，支持文本和图片两种展示形式，在组件宽高范围内点击可实现跳转到指定网页。适用于应用内打开外部网页链接的场景，该组件仅支持与系统浏览器配合使用。
@@ -86,4 +86,4 @@ struct HyperlinkExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/eIfAMmfNR6WmxgrYmxDWUQ/zh-cn_image_0000002810525938.png?HW-CC-KV=V1&HW-CC-Date=20261218T233049Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B32837790906A0FA0E712B16B3DB9AAA4D26E50877853F3E62FE3A34F101C0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/QC6pepLPTE6gBYDR4xjOfw/zh-cn_image_0000002812747102.png?HW-CC-KV=V1&HW-CC-Date=20261225T000220Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9594692F998993388DE97277F5EB74B8ABD5A24DEFD4C2BD51C22710A8AFCDF)

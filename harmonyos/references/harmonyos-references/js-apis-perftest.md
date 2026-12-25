@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-p
 title: "@ohos.test.PerfTest"
 breadcrumb: API参考 > 系统 > 调测调优 > Test Kit（应用测试服务） > ArkTS API > @ohos.test.PerfTest
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:45+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:1a89f32833e559dedd39a84fb1f36b9cc648962008f0d6f5c22b2807e0f3236c
+scraped_at: 2026-12-25T08:04:26+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:31d54e80c684bc68d9e6baecc5e66b679180c5a43440222a0c794b2670dddd3c
 ---
 
 PerfTest提供白盒性能测试能力，供开发者在测试场景使用。支持对指定代码段或指定场景自动化执行测试，并采集耗时、CPU、内存、时延、帧率等性能数据。
@@ -102,7 +102,7 @@ import { PerfMetric, PerfTest, PerfTestStrategy, PerfMeasureResult } from '@kit.
 
 ## PerfTest
 
-PerfTest类为白盒性能测试框架的总入口，提供测试任务创建、测试代码段执行和数据采集、测量结果获取等能力。通过[PerfTest.create](js-apis-perftest.md#create)创建实例。
+PerfTest类为白盒性能测试框架的总入口，提供测试任务创建、测试代码段执行和数据采集、测量结果获取等能力。通过[PerfTest.create()](js-apis-perftest.md#create)创建实例。
 
 ### create
 
@@ -170,7 +170,7 @@ async function demo() {
 
 run(): Promise<void>
 
-运行性能测试，按配置次数迭代执行测试代码段并采集性能数据，使用Promise回调。每次迭代中，框架依次执行actionCode和resetCode（若已配置），并在actionCode执行期间采集性能数据。执行完成后，可通过[getMeasureResult](js-apis-perftest.md#getmeasureresult)获取采集到的测量结果数据。
+运行性能测试，按配置次数迭代执行测试代码段并采集性能数据，使用Promise回调。每次迭代中，框架依次执行actionCode和resetCode（若已配置），并在actionCode执行期间采集性能数据。执行完成后，可通过[getMeasureResult()](js-apis-perftest.md#getmeasureresult)获取采集到的测量结果数据。
 
 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
@@ -277,7 +277,7 @@ async function demo() {
 
 destroy(): void
 
-销毁PerfTest对象，释放该对象占用的相关资源。与[create](js-apis-perftest.md#create)方法配对使用，在PerfTest对象使用完毕后调用，未调用此方法可能导致资源无法释放。调用后不应再使用该PerfTest对象。
+销毁PerfTest对象，释放该对象占用的相关资源。与[create()](js-apis-perftest.md#create)方法配对使用，在PerfTest对象使用完毕后调用，未调用此方法可能导致资源无法释放。调用后不应再使用该PerfTest对象。
 
 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 

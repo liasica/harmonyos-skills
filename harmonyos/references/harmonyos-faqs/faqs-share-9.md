@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-share-9
 title: 应用中如何拦截弹出分享窗口
 breadcrumb: FAQ > 应用服务开发 > 内容分享服务（Share Kit） > 应用中如何拦截弹出分享窗口
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:48+08:00
-doc_updated_at: 2026-06-26
+scraped_at: 2026-12-25T08:08:10+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:740842155ff6fa6a261b5e66bc968f74cdab718f186d6d862abc775295dd348b
 ---
 

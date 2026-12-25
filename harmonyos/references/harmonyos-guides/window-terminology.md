@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-termin
 title: 窗口开发术语
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口开发术语
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:25+08:00
+scraped_at: 2026-12-25T07:59:30+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:3e0c0aa992d43d9acc28df508810d414e06db01fa8998c484a8f4f4403e949b6
+content_hash: sha256:fb605aaf3a9abf8e0d2e28f9b52fec13b6a1ac634169f39b3ffd1ffbb9e31385
 ---
 
 ## F
@@ -44,7 +44,7 @@ content_hash: sha256:3e0c0aa992d43d9acc28df508810d414e06db01fa8998c484a8f4f4403e
 
 部分Phone设备上，可通过下拉控制中心，点击“自由多窗”按钮开启自由多窗。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/nv3YUwhkSGaf3yuv_h7vwA/zh-cn_image_0000002810363976.png?HW-CC-KV=V1&HW-CC-Date=20261218T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=3370F5FE7E534CA60E131BE01E419DE1E58CEF883BB346C86447134FC5C5E27B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/qbpHXCLURaS-He90UI2FlA/zh-cn_image_0000002840624973.png?HW-CC-KV=V1&HW-CC-Date=20261224T235930Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2ABEF387359BAFCB3DEEEAB4D83006FD96F49903D1B3C90117D7AE8EECA7EA1)
 
 ### Freeform Window；自由窗口
 
@@ -58,7 +58,7 @@ content_hash: sha256:3e0c0aa992d43d9acc28df508810d414e06db01fa8998c484a8f4f4403e
 
 自由窗口可以通过拖动窗口边缘调节窗口大小，可以通过拖动标题栏移动窗口位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/3Hdk3tXSS8eqR5_oPhyUMA/zh-cn_image_0000002838483903.png?HW-CC-KV=V1&HW-CC-Date=20261218T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D1D881777E4443DCE8E786E0315F4A397560004E965F1D05D6208685F7B4B87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/j4aZT63bRkeuuuBgDjBb7w/zh-cn_image_0000002840744965.png?HW-CC-KV=V1&HW-CC-Date=20261224T235930Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE389F4A8AF37EADF96B3BAF93BABB9B2547D92AC012F338A5DC86C85C77E16C)
 
 当前设备支持情况：
 
@@ -74,7 +74,7 @@ content_hash: sha256:3e0c0aa992d43d9acc28df508810d414e06db01fa8998c484a8f4f4403e
 
 在该坐标系中，所有物理屏幕被映射到同一连续的虚拟坐标空间内，各类窗口操作、坐标转换及窗口矩形变化事件均基于该坐标空间进行计算和回调。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/8OZnRWu0T_azyKxY-k0okA/zh-cn_image_0000002838483917.png?HW-CC-KV=V1&HW-CC-Date=20261218T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAA525C70E17BB10DCD1CD78F4AD157CC4CF96C070818BF2293E1802E824284F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/aw-LgyMJRKOIbdasiZ6EDA/zh-cn_image_0000002840744979.png?HW-CC-KV=V1&HW-CC-Date=20261224T235930Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C0D412B4E2048EB8E45A0C8EFDD30CCDDFB0E787D5CF6E87B8CFDC09B73ABAD)
 
 使用场景：
 
@@ -123,7 +123,7 @@ content_hash: sha256:3e0c0aa992d43d9acc28df508810d414e06db01fa8998c484a8f4f4403e
 
   桌面模式适用于折叠屏设备半折叠状态下，窗口铺满整个屏幕并在上下半屏之间适配不同布局的场景，例如视频播放、阅读等。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/-75SDzV9R9eU7blitQ_c5A/zh-cn_image_0000002810363990.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=392EDF43326BDD8249256FEFFFF61E0917933806A285BFDC21C5F45B560549C7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/BhdKejWgTs2XNdJmHFSegg/zh-cn_image_0000002840624987.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235930Z&HW-CC-Expire=31536000000&HW-CC-Sign=8387C1E81C72BDA439422AF6F898BE84ED671B20C68D8DDB2F3DCF0C193F8CA7)
 
 ### Window Privacy Mode；隐私模式
 

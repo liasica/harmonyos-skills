@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 按键事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 基础输入事件 > 按键事件
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:35+08:00
+scraped_at: 2026-12-25T08:02:09+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:ace7a5ad1cdee56ca47b93eb11ef0c3c8cbc3ed5af322597a1c69fb33e8943dc
+content_hash: sha256:bc7d7eca9cccee4db59f4574d00a9624dc3e36866932ae259d7f2a5546d88f56
 ---
 
 按键事件是指组件与物理键盘、遥控器等按键设备交互时触发的事件，适用于所有可获焦组件，例如Button。对于默认不可获焦的组件，如Text、Image等，可以将[focusable](ts-universal-attributes-focus.md#focusable)属性设置为true后使用按键事件。
@@ -220,7 +220,7 @@ struct KeyEventExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/a3Qcw1XSQGe7ozFa5Q2btA/zh-cn_image_0000002810365536.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6D59B21CB70D4631AAD9339833F8A36CA57BD47FBBFD4FF8A671B55C1A281EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/gM1GlZHER32NVAM0QzYOVw/zh-cn_image_0000002840626539.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000208Z&HW-CC-Expire=31536000000&HW-CC-Sign=7305779401E89A1CC9EE6398A3E9418162905DA1256A62A16707301C344763DB)
 
 ### 示例2（获取Unicode码值）
 
@@ -265,7 +265,7 @@ struct KeyEventExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/wbjnCdQ_TwGz4Va_u1OD9A/zh-cn_image_0000002838525435.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=68C4D7D7D5E5BB9C1E2555B3477755A944E4E03F3A3E61936C5BEC8BF9E3A0A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/7bI973BiTBW8CXMMTO0mQA/zh-cn_image_0000002812586684.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000208Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0B536120CBEFE65CEAFD1901693240FCA2F9338A13CF7A37BE601EA2C5B7252)
 
 ### 示例3（触发onKeyPreIme回调）
 
@@ -364,4 +364,4 @@ struct KeyEventExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/GcYS_uI8R5yJ4GERLzcMVg/zh-cn_image_0000002810525532.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=B18CE4FE98C1053446DB5AB12DABCC1183FAA92790EC210CC567818C75A8D749)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/veOIAC-9RTiwfPAZPiADyQ/zh-cn_image_0000002812746690.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000208Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8BB5B44E473AC6207787C526A4C7A8C0F02BEB7DD288E8643DADC17F17345DD)

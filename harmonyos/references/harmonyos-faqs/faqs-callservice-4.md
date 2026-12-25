@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-callservic
 title: 企业联系人来去电信息手机号国家码匹配
 breadcrumb: FAQ > 应用服务开发 > VoIP通话服务（Call Service Kit） > 企业联系人来去电信息手机号国家码匹配
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:47+08:00
-doc_updated_at: 2026-07-30
+scraped_at: 2026-12-25T08:08:06+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:78c2856d1079079b8c4e78b63642f9cb3c9348ed7d5b007393b6b849a5702423
 ---
 

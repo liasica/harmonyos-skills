@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-f
 title: 文件组织
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Lite） > 框架说明 > 文件组织
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:12+08:00
+scraped_at: 2026-12-25T08:02:39+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:13c9767480964c75fa0c6f51aec63fc0aa7cec9b75f2cd3bdb0a4fa716424c6d
+content_hash: sha256:1e359b1a9fbe322efd5284eb196649b102d6cbf2ac16675de58191ab69a576a8
 ---
 
 ## 目录结构
@@ -14,7 +14,7 @@ JS FA应用的JS模块(entry/src/main/js/module)的典型开发目录结构如�
 
 **图1** 目录结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/CF19aKoCQtmRzU3EryX0dQ/zh-cn_image_0000002810526468.png?HW-CC-KV=V1&HW-CC-Date=20261218T233112Z&HW-CC-Expire=31536000000&HW-CC-Sign=865C2145197259FB6BEA2F7999502FD619C2B8B2B74B323116EF0CF29C1E0593)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/rWBtOToASb-xXFafOXVsig/zh-cn_image_0000002812747636.png?HW-CC-KV=V1&HW-CC-Date=20261225T000239Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8A96E3C30F183C4F032761EF02BEAA25E372FB855592260D1171EB18AE9CAC6)
 
 目录结构中文件分类如下：
 

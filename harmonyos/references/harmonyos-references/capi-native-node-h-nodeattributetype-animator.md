@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: ArkUI_NodeAttributeType（动效、视效相关属性）
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > native_node.h > ArkUI_NodeAttributeType（动效、视效相关属性）
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:31+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:80c06a3b95255541fa8979782a85817b8d1f1714c05edc0eec95abcdfc3a96e5
+scraped_at: 2026-12-25T08:02:44+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:dc84fc486a2c622b2fdc2e053be1532349ebf314ba3664b3681902442863b94c
 ---
 
 ```c
@@ -1277,7 +1277,9 @@ NODE_BACKDROP_BLUR = 99
 NODE_BACKGROUND_IMAGE_RESIZABLE_WITH_SLICE = 100
 ```
 
-设置背景图在拉伸时可调整大小的属性，支持属性设置，属性重置和属性获取。
+设置背景图在拉伸时的切片拉伸属性，通过指定四个方向的切片宽度定义图片中可拉伸区域与固定不变的区域。支持属性设置，属性重置和属性获取接口。
+
+规格约束请参考[ResizableOptions](ts-basic-components-image.md#resizableoptions11)。
 
 作为属性设置方法参数、属性获取方法返回值[ArkUI\_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式如下。
 
@@ -1287,19 +1289,19 @@ NODE_BACKGROUND_IMAGE_RESIZABLE_WITH_SLICE = 100
 
 | 参数项 | 描述 |
 | --- | --- |
-| .value[0].f32 | 图片左部拉伸时，图片的像素值保持不变，单位为vp，默认值0。 |
-| .value[1].f32 | 图片顶部拉伸时，图片的像素值保持不变，单位为vp，默认值0。 |
-| .value[2].f32 | 图片右部拉伸时，图片的像素值保持不变，单位为vp，默认值0。 |
-| .value[3].f32 | 图片底部拉伸时，图片的像素值保持不变，单位为vp，默认值0。 |
+| .value[0].f32 | 图片左部切片宽度（对应ResizableOptions.slice中的left），拉伸时该区域图像保持不变，单位为vp，默认值0。 |
+| .value[1].f32 | 图片顶部切片宽度（对应ResizableOptions.slice中的top），拉伸时该区域图像保持不变，单位为vp，默认值0。 |
+| .value[2].f32 | 图片右部切片宽度（对应ResizableOptions.slice中的right），拉伸时该区域图像保持不变，单位为vp，默认值0。 |
+| .value[3].f32 | 图片底部切片宽度（对应ResizableOptions.slice中的bottom），拉伸时该区域图像保持不变，单位为vp，默认值0。 |
 
 **返回：**
 
 | 类型 | 说明 |
 | --- | --- |
-| .value[0].f32 | 图片左部拉伸时，图片的像素值保持不变，单位为vp。 |
-| .value[1].f32 | 图片顶部拉伸时，图片的像素值保持不变，单位为vp。 |
-| .value[2].f32 | 图片右部拉伸时，图片的像素值保持不变，单位为vp。 |
-| .value[3].f32 | 图片底部拉伸时，图片的像素值保持不变，单位为vp。 |
+| .value[0].f32 | 图片左部切片宽度（对应ResizableOptions.slice中的left），单位为vp。 |
+| .value[1].f32 | 图片顶部切片宽度（对应ResizableOptions.slice中的top），单位为vp。 |
+| .value[2].f32 | 图片右部切片宽度（对应ResizableOptions.slice中的right），单位为vp。 |
+| .value[3].f32 | 图片底部切片宽度（对应ResizableOptions.slice中的bottom），单位为vp。 |
 
 ## NODE\_TRANSLATE\_WITH\_PERCENT
 

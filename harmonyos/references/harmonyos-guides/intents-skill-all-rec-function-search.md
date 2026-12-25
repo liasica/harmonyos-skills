@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-skill
 title: 功能搜索方案
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 本地搜索方案 > 接入方案 > 功能搜索方案
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:00+08:00
+scraped_at: 2026-12-25T08:00:50+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:27d94d42f480cf26c61ca6beaf46682e84189f3743d33c522a1bacaca3fd6cad
+content_hash: sha256:3f3ec9718e0e9291e1cd95984b05bea02ac4e13e33514e5cf0b84d00d609f25d
 ---
 
 ## 方案概述
 
 从5.1.0(18)开始，新增功能搜索接入方案，可通过该方案实现快速打开应用内功能页面。开发者将应用内的功能在意图声明文件中声明，并实现对应的意图调用，即可实现用户在小艺搜索入口直接搜索到应用内功能，点击后可直接拉起应用，直达功能页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/K7yq2H9rRqSbAIbtkQLbbQ/zh-cn_image_0000002838485267.png?HW-CC-KV=V1&HW-CC-Date=20261218T232900Z&HW-CC-Expire=31536000000&HW-CC-Sign=72A4D8A9C13CA443AC218C14412AAE40D3A735B4F0319D9D8898529E4112D955)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/YzGkzkDXTgO_DmPlBBk9Qg/zh-cn_image_0000002840746331.png?HW-CC-KV=V1&HW-CC-Date=20261225T000050Z&HW-CC-Expire=31536000000&HW-CC-Sign=91ED93D2059B6F20FB89269C8BCC09A159B5246449583A52B5A231FF10EE3C6F)
 
 **意图名称：跳转App功能页 JumpFunctionPage（端侧前台意图调用）**
 

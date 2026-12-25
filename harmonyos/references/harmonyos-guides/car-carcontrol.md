@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/car-carcontro
 title: 车辆状态查询与控制设置
 breadcrumb: 指南 > 系统 > 硬件 > Car Kit（车服务） > 车辆状态查询与控制设置
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:08+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:411f5f1c67a20d756850f205538a9cc6a8b37bc726ce88a7b43044bdf2e60c6f
+scraped_at: 2026-12-25T07:59:57+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:2f154ab5fb567978b1fba41d1f19c9dcee3b666b1256c741704192dcaf6d78c2
 ---
 
 ## 场景介绍
@@ -22,6 +22,23 @@ content_hash: sha256:411f5f1c67a20d756850f205538a9cc6a8b37bc726ce88a7b43044bdf2e
 **说明** 
 
 不同车辆控制功能取决于车型的硬件能力。当前车型不支持的分区或硬件状态信号（方向盘角度、油门或制动踏板位置、剩余油量），调用对应的getXxx()或receiveXxx()方法时会抛出错误码1022620000。氛围灯仅开放自定义模式，分区颜色或亮度设置仅在自定义模式下生效。
+
+## 约束与限制
+
+### 权限限制
+
+在申请权限前，请保证符合[权限使用的基本原则](app-permission-mgmt-overview.md#权限使用的基本原则)。然后参考[配置文件权限声明指导文档](declare-permissions.md)声明对应权限。
+
+以下权限受限开放。权限申请方式请参见[申请使用受限权限](declare-permissions-in-acl.md)。
+
+| 权限名 | 说明 |
+| --- | --- |
+| [ohos.permission.vehicle.CONTROL\_INTERIOR\_LIGHT](restricted-permissions.md#ohospermissionvehiclecontrol_interior_light) | 允许程序调用设置氛围灯相关接口。 |
+| [ohos.permission.vehicle.INTERIOR\_LIGHT\_INFO](restricted-permissions.md#ohospermissionvehicleinterior_light_info) | 允许程序调用订阅或获取氛围灯相关接口。 |
+| [ohos.permission.vehicle.STEERINGWHEEL\_INFO](restricted-permissions.md#ohospermissionvehiclesteeringwheel_info) | 允许程序调用订阅或获取方向盘旋转角度相关接口。 |
+| [ohos.permission.vehicle.ACCELERATOR\_PEDAL\_INFO](restricted-permissions.md#ohospermissionvehicleaccelerator_pedal_info) | 允许程序调用订阅或获取加速踏板相关接口。 |
+| [ohos.permission.vehicle.BRAKE\_PEDAL\_INFO](restricted-permissions.md#ohospermissionvehiclebrake_pedal_info) | 允许程序调用订阅或获取加速踏板相关接口。 |
+| [ohos.permission.vehicle.DRIVE\_INFORMATION\_INFO](restricted-permissions.md#ohospermissionvehicledrive_information_info) | 允许程序调用订阅或获取剩余油量相关接口。 |
 
 ## 接口说明
 

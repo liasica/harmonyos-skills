@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-intents-ki
 title: POI场景近场服务接入
 breadcrumb: FAQ > AI功能开发 > 机器学习 > 意图框架服务（Intents Kit） > POI场景近场服务接入
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:55:00+08:00
-doc_updated_at: 2026-06-26
+scraped_at: 2026-12-25T08:08:34+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:585cf727394e823a38ef8ced4b9be46412481d46d1a4218c555cf0c79d2f0619
 ---
 

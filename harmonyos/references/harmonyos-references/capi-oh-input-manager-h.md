@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-i
 title: oh_input_manager.h
 breadcrumb: API参考 > 系统 > 基础功能 > Input Kit（多模输入服务） > C API > 头文件 > oh_input_manager.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:30+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:da0ffbb65f27326313a72b5772a205f58533bc10b77ed7739d23aa267a790d7f
+scraped_at: 2026-12-25T08:04:12+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:69d9569da69467bed632fe87c036abedafa26bef42e34405fb58c93301f31075
 ---
 
 ## 概述
@@ -4266,9 +4266,9 @@ Input_Result OH_Input_AddKeyEventHook(Input_KeyEventCallback callback)
 
 **需要权限：** ohos.permission.HOOK\_KEY\_EVENT
 
-**设备行为差异**：该接口在Wearable设备上返回801错误码，在其他设备上可正常调用。
-
 **起始版本：** 21
+
+**设备行为差异**：该接口在PC/2in1和Tablet设备上生效，在其他设备上返回错误码。
 
 **参数：**
 
@@ -5044,6 +5044,8 @@ Input_Result OH_Input_BindInputDeviceToDisplay(int32_t inputDeviceId, int32_t di
 **需要权限：** ohos.permission.INPUT\_DEVICE\_CONFIGURATOR
 
 **起始版本：** 26.0.0
+
+**设备行为差异**：该接口仅在PC/2in1设备上生效，在其他设备上返回201错误码。
 
 **参数：**
 

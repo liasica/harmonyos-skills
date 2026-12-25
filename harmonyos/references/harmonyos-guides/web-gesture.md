@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-gesture
 title: 使用Web组件的手势与应用交互
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页交互 > 使用Web组件的手势与应用交互
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:25+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:5fd20125a86d88e23862c71b228daeeaa5acdd65049376fad2f69919d049f632
+scraped_at: 2026-12-25T07:59:31+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:784d9e3a8dceb6c503301eaf1e9307e09a8f45872a0cfb2f2d2885ec440d54f6
 ---
 
 在移动端或支持触控的Web应用中，用户通过触摸屏与页面交互，Web组件支持了常见的手势识别，例如长按、滑动、点击等，以支持丰富的用户交互体验。
@@ -84,7 +84,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/FlJ-RYF8TkWlhYid3fCchA/zh-cn_image_0000002810524000.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE7D07E399D130AEDA7AEE68E81FB12AF5EDCD40C1D4EAA23F9CB58D4E42B8E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ANe_GEjnSnaldOV3mIlLNg/zh-cn_image_0000002812745150.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235931Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C438FE186240A6E26948C88970D21873E2806DA4EF8CAEA14167140A54FD278)
 
 ## Web组件的手势拦截
 
@@ -143,7 +143,7 @@ struct Index {
 }
 ```
 
-### 为什么Web组件加载后网页无法交互？
+### Web组件加载后网页无法交互的原因
 
 网页可能基于其他平台的User-Agent进行判断。为解决此问题，可以使用[setCustomUserAgent](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#setcustomuseragent10)在Web组件中设置自定义User-Agent，例如：
 

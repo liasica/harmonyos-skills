@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-agent-fram
 title: 智能体如何获取华为账号手机号
 breadcrumb: FAQ > AI功能开发 > 计算平台 > 智能体框架（Agent Framework） > 智能体如何获取华为账号手机号
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:55:00+08:00
-doc_updated_at: 2026-06-26
+scraped_at: 2026-12-25T08:08:35+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:302eee27c155d4784ddcfebf6c5edfeab6c7d0d99d35ccadcd742056cde54ea2
 ---
 

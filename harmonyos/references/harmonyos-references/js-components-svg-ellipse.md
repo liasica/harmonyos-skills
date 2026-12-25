@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: ellipse
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > svg组件 > ellipse
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:11+08:00
+scraped_at: 2026-12-25T08:02:38+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:b144d7d74f741ab248479b6292ca6281b47da9868c3038b6ef35e1c0ea483824
+content_hash: sha256:f18f756c7f21669d4479f71db97b6f7729183252ed737771dd3b7d53f524ce10
 ---
 
 **说明** 
@@ -46,4 +46,4 @@ content_hash: sha256:b144d7d74f741ab248479b6292ca6281b47da9868c3038b6ef35e1c0ea4
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/r-DKgd5ZStGTKsZKMJjZ0g/zh-cn_image_0000002810526380.png?HW-CC-KV=V1&HW-CC-Date=20261218T233111Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF472EBB0E86102EEAD4BFBFBFFCF6CBA7C29BA2CCCF330DA0D17DA576E5DB1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/74pqa_aMTaSVzDoMAEASIw/zh-cn_image_0000002812747548.png?HW-CC-KV=V1&HW-CC-Date=20261225T000238Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9FFA7FDAE113F5C647DCAABDDEDE0735AE94350A2E4446D592AD3102BB69615)

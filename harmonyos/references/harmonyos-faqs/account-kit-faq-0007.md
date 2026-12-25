@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/account-kit-faq
 title: 华为账号未成年人模式与设备发现问题排查
 breadcrumb: FAQ > 应用服务开发 > 华为账号服务（Account Kit） > 常见问题 > 华为账号未成年人模式与设备发现问题排查
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:09:59+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:ab7ca7b5ea8c0a73e98ef049907193a9c7b7426126338986b632f118ac80bbe2
+scraped_at: 2026-12-25T08:08:08+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:1bab1c3c8e1e535b663bf70206f5ad1d2805bd0c8bab69a5debab67e8dfd891b
 ---
 
 **Q：应用使用华为账号登录后怎么切换到未成年人模式？**
@@ -225,3 +225,7 @@ content_hash: sha256:ab7ca7b5ea8c0a73e98ef049907193a9c7b7426126338986b632f118ac8
 **Q：开启未成年人模式后DevEco Studio无法发现手机设备。**
 
 **A：**未成年人模式开启后，开发者选项中的USB调试会被自动关闭，需要输入未成年人模式密码重新开启。
+
+**Q：开启未成年人模式后忘记密码，无法解除未成年人模式怎么办？**
+
+**A**：通过恢复出厂设置解决该问题。关机后同时按住音量上键和电源键进入恢复模式（Recovery Mode），选择“Wipe data/factory reset”恢复出厂设置，即可解除未成年人模式。

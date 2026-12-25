@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-
 title: 申请通知横幅默开权益
 breadcrumb: 指南 > 应用服务 > Notification Kit（用户通知服务） > 申请通知横幅默开权益
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:45+08:00
+scraped_at: 2026-12-25T08:00:37+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:99097bd97d0c3aefad7e746c31bd6d5030213f294f831ea4bfebcaf7301391d0
+content_hash: sha256:3311ab68898dd7294906bc833ea05a2ee85bca1010a06e31130cb630f84fedef
 ---
 
 应用的横幅通知开关默认开启。
@@ -27,21 +27,21 @@ content_hash: sha256:99097bd97d0c3aefad7e746c31bd6d5030213f294f831ea4bfebcaf7301
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html)，选择“应用管理”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/77pczOg_Qw2DNoPGazCrwA/zh-cn_image_0000002838484985.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3A57E00417645146EF775AED9ACDF2C6604EB66F3B967456E06AD26B93D60BA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/YgSJEscnRrGkKhgGxElClA/zh-cn_image_0000002840746049.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1AC0E6B1269CD87C0F38C1EA5766565D388B482D9D60F4A6BABB8114C8C8A83)
 2. 切换至正确的项目，在项目下的应用列表中选择需要申请通知横幅默开权益的应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/3G6G47SDQCqLOPUQLcKG5g/zh-cn_image_0000002810365058.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8550ADE77D83461D620267F0F9D8F6C8389030EB8F0471EC6ADF6B660A257D5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ZiXSYF4kS8mdmEJfYFdxlQ/zh-cn_image_0000002840626059.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CF12C866EAF089E553853C27B70C54E6FD3EBF0BAF7A2CCA8C6448884D06C50)
 3. 进入“开放能力管理”->“开放能力申请”页面，点击“通知横幅默开”的“申请”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/pVP4kq8-QnGo8EDiHODgDg/zh-cn_image_0000002838524957.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=17674321373BA1ED8CDF981C67198A63F6735CEF75CF97A7A6D3BA881B1B9BCA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/UZOIUS-wTeqeaxCeYPNzeQ/zh-cn_image_0000002812586204.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C0914AAAC56B0B351EBB62298D722E107B324CDA0BB43D2498209F284D0FE65)
 4. 在申请页面，请选择您的使用场景，并上传申请原因信息以及横幅通知的使用效果截图。然后点击“提交”按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/j9hpf9vbSQqX2ojx2rZ0MA/zh-cn_image_0000002810525054.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E17E745D32469268E0BFD212EEED59F7143555BF5CA23FEF9BDA3916902CD67)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/o7dJewYfTxOWUFzMc_XEdQ/zh-cn_image_0000002812746208.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=54D6DCF780750AABEFC2560546710AACDE1365ACDDDF91774D1AE1AD83889116)
 5. 开发者可通过“开放能力管理”->“我的申请”获取通知横幅默开权益申请结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/4iW4xvZVTpmI-03pIsS7oQ/zh-cn_image_0000002838484987.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=79B40DD6855F916E8C1088E0EA541612BA925764E1F508248512A852B67B5B44)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/GT13BKRBRMei1TpGk1ftpA/zh-cn_image_0000002840746051.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAF7EA33FFC34E837EFFD3D7652C3FE63DF3B5523246A4DFF2AC55820130F261)
 6. 通知横幅默开权益申请通过后，须在“开发者管理”页签下左侧树形菜单的“ID、证书和Profile"->“Profile”菜单，点击“添加”重新生成Profile文件，并下载Profile文件到本地，然后在“[发布应用](ide-publish-app.md)”时，须将该Profile打包到应用包中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/jfNEgTEbQTq0kFMDSSfneg/zh-cn_image_0000002810365060.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=6777D84DF41EE4F3B10A0BB5DC8FECBA099AAC1B8BD20D7C355E69E499458175)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/54nHNlDARAK1eR3_Mz1bWQ/zh-cn_image_0000002840626061.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC4250EC1F1A2AA89E01E66F6C8E2DD4F704BD9130F76FF13EE669F2CC7B6929)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/0b1R_WmzQ6Gd75usl62rbw/zh-cn_image_0000002838524959.png?HW-CC-KV=V1&HW-CC-Date=20261218T232845Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEC22EAE27A42255720DC2FD4D88092D5C512B4C5B5D60262E90FAA2E0DEAA3F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/pVX94FV6QHOM4IS9zmpcuA/zh-cn_image_0000002812586206.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FF388BD53BA41D1B3A0A0040E427193B2C86B3114F48ACF30E748C8DA2BFD3E)

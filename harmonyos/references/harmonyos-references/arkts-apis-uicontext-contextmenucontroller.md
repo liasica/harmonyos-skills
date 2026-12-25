@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (ContextMenuController)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (ContextMenuController)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:24+08:00
+scraped_at: 2026-12-25T08:02:00+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:9b8e71f6936a8d9726f767b9ca6e749526a3a2837cf4479a3db13a6578e31b37
+content_hash: sha256:281aadb10d50daf4787fd6d82b24536edc34202d672b4ca2802008ca6f1d0879
 ---
 
 提供控制菜单关闭的能力。开发者可以通过此接口在特定场景下（如定时关闭、点击外部区域关闭等）主动关闭菜单。
@@ -79,4 +79,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/-kKx0rsgR_u_T_H6DmQuog/zh-cn_image_0000002810525448.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233023Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CC4A3C4630247AD1289E236EF8F4AF7136A354E0C5C3EBA90FC662C2445DC03)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/dINDIdM3RgKjcmQPio1ygA/zh-cn_image_0000002812746604.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000200Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD6A42474C656996815D3B32D042546F4FF7CFC3728AB8A7891BD71362947B1F)

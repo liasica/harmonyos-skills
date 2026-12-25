@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.arkui.Prefetcher (内容预取)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.Prefetcher (内容预取)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:24+08:00
+scraped_at: 2026-12-25T08:02:00+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:2d1f04d44a311b7a4b37c758b0c0b15c2c7bfc32803b94d68a8ab9553b68cde4
+content_hash: sha256:f4ad1ecea84a2d0064607d43c2224a9fac67ed41257952f90af209a72b1cb788
 ---
 
 配合LazyForEach，为List、Grid、WaterFlow和Swiper等容器组件滑动浏览时提供内容预取能力，提升用户浏览体验。
@@ -424,7 +424,7 @@ function create10x10Bitmap(color: number): ArrayBuffer {
 
 演示效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Mv5JSuJqR_mCgmQWn9AEZg/zh-cn_image_0000002810365450.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233023Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB467CF86B5A1C5F20DEE9B421DA77C2360584AC3AB138CC2C3B8D2167B005D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/ldneSqNjTh2dr0Ij3fna2Q/zh-cn_image_0000002840626453.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000159Z&HW-CC-Expire=31536000000&HW-CC-Sign=962080C159563B2C462F945BE9F897C5B7E8C3B2944797DCCD579D0220C53436)
 
 ## 补充说明
 

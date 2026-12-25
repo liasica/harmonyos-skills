@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-simulator-
 title: 模拟器中应用安装和运行异常的原因有哪些
 breadcrumb: FAQ > DevEco Studio > 模拟器 > 模拟器中应用安装和运行异常的原因有哪些
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:58+08:00
-doc_updated_at: 2026-06-26
+scraped_at: 2026-12-25T08:08:30+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:c8f9109bc8929b5dc83ad64c76e5b285f9c3300bd4ad10b6ba8252f09f4cb810
 ---
 

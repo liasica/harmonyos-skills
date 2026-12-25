@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/images-get-pr
 title: 图片获取与保存实践
 breadcrumb: 指南 > 媒体 > Media Library Kit（媒体文件管理服务） > 图片获取与保存实践
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:19+08:00
+scraped_at: 2026-12-25T08:00:15+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:c7fcb35f3951b4bab09419b3122c846dda59ac03207bca66df6cd748489309cf
+content_hash: sha256:7dc485f995fc85d7fd3552c3c620f06fbe6490da85f9ffdb74988d08b0d5eb21
 ---
 
 ## 概述
 
 应用在业务流程中常需要获取设备图片用于编辑、分享等操作，可能还需要读取图片信息、将图像保存到本地等。本文介绍了HarmonyOS上几种常见的获取图片的方式、获取后读取图片信息、以及将图片保存在本地的操作，可供开发者学习和参考。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/4OBORJRvSzy04Yn_BkUUuA/zh-cn_image_0000002810364556.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232819Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F1B4315F8074E9D9934656AF518C9AADCD86A23E6853814D3778FB1D1764BAA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/1sIVpM2-TWSJzroF_fmJ4g/zh-cn_image_0000002840625557.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000015Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF8E26DCBD7EA12D179EBE3B63B508F45CB291F87897961E36A4A8F872C95217)
 
 ## 获取图片
 

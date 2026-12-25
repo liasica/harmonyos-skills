@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-config
 title: module.json5配置文件
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 应用配置文件 > module.json5配置文件
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:47+08:00
-doc_updated_at: 2026-12-15
+scraped_at: 2026-12-25T07:59:06+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:cdf1ce1d1ee8e162d1d77402c6a6a6235f5d55c3b984d22ea060520624390c1b
 ---
 

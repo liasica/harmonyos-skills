@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: progress
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 基础组件 > progress
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:10+08:00
+scraped_at: 2026-12-25T08:02:37+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:66a6d17f6ac10b97de810bd65c2a3c2f1ede24326a83559240a5028ef7709d78
+content_hash: sha256:cd7acbebdbbd6a5a5a0895197317b17456179051d99725331f2279dd9123b389
 ---
 
 **说明** 
@@ -133,4 +133,4 @@ type=eclipse5+
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/xtyLUyL4RfeUNVAkMrZy4Q/zh-cn_image_0000002810526336.png?HW-CC-KV=V1&HW-CC-Date=20261218T233109Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A985FED0C74F0839307964B17FC5432F6624B012B7CE1F5859D283DEBE18E84)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/0lwfF0hpT2KHHGfn8aH9wg/zh-cn_image_0000002812747504.png?HW-CC-KV=V1&HW-CC-Date=20261225T000236Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEB71877854D634302E09467916CBD22AE878A879800C5B66322EEA60752EC1C)

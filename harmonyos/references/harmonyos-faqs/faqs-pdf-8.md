@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-pdf-8
 title: PDF文档转换成的图片如何重命名
 breadcrumb: FAQ > 应用服务开发 > PDF文档解析服务（PDF Kit） > PDF文档转换成的图片如何重命名
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-08-12
+scraped_at: 2026-12-25T08:08:05+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:ce97e2fda85a7d4162d0997ea09477e3026fd49075c230fdbd876970e6daef16
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.ability.PhotoEditorExtensionAbility (支持图片编辑能力的ExtensionAbility组件)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.app.ability.PhotoEditorExtensionAbility (支持图片编辑能力的ExtensionAbility组件)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:29:50+08:00
+scraped_at: 2026-12-25T08:01:32+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:06a87343efce682f2aa007617e6a1b29cf2c510578d10d90324eac038cedbb3c
+content_hash: sha256:3bb21aae25174046038feeb99666fc211422a0468176758fe7690af90d687b98
 ---
 
 PhotoEditorExtensionAbility继承自[ExtensionAbility](js-apis-app-ability-extensionability.md)，开发者可通过PhotoEditorExtensionAbility实现图片编辑扩展页面。应用通过[startAbilityByType](js-apis-inner-application-uiabilitycontext.md#startability)拉起图片编辑类应用扩展面板后，由用户在面板上选择实现了PhotoEditorExtensionAbility的图片编辑扩展页面并拉起该页面。
@@ -20,7 +20,7 @@ PhotoEditorExtensionAbility继承自[ExtensionAbility](js-apis-app-ability-exten
 
 下图为通过PhotoEditorExtensionAbility实现的图片编辑扩展页面示意图，页面的布局与功能可以根据实际需要开发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/8iA5P4AnQVKB1MHBcS6YOg/zh-cn_image_0000002838485365.png?HW-CC-KV=V1&HW-CC-Date=20261218T232950Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D073367F26B4657EAC97CEF5B27F7037D80EFC9690DA8659F317D4EB37C18F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/YbV3c4zNQnmzVn3PVhN1ug/zh-cn_image_0000002840746429.png?HW-CC-KV=V1&HW-CC-Date=20261225T000132Z&HW-CC-Expire=31536000000&HW-CC-Sign=17637B1FCA615BFB2FD1C00C5DAF8C38A4D15BD1A906564A6532E25D6ACDDD66)
 
 ## 导入模块
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-json
 title: JSON扩展库
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS基础类库 > JSON扩展库
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:10:57+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:94c0c6eb1f84cd889dc6b8a70e352237af1443bc26cf2a549101f0fc573f6c62
+scraped_at: 2026-12-25T07:59:13+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:809f0dd670d9ba7173b275b6121d5ea7a96f22a48f3b5f6fd104cc6c9921b287
 ---
 
 ## 场景介绍
@@ -73,6 +73,8 @@ has(obj: object, property: string): boolean
 remove(obj: object, property: string): void
 
 从对象中删除指定的属性。
+
+**与原生的区别：**
 
 | 特性 | 原生方式（delete obj.key） | 本库remove |
 | --- | --- | --- |

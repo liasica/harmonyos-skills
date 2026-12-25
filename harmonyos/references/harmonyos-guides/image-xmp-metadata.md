@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-xmp-met
 title: 读取和编辑图片XMP元数据
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(ArkTS) > 图片元数据处理 > 读取和编辑图片XMP元数据
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:15+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:7c2664e205ca966572ce0b83f5a3a75468a816ee5fbfb7f0f15178ae73122482
+scraped_at: 2026-12-25T08:00:12+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:767e54c6db0697f6ccdb772627c2f253df20b0acb961a0573517f119420b8e3d
 ---
 
 XMP（Extensible Metadata Platform，可扩展元数据平台）是一种用于描述数字资源（如图片、文档、音频等）元数据的标准格式。以XML为基础，允许为资源添加丰富的描述性信息，支持自定义命名空间和扩展。XMP元数据通常内嵌在JPEG、PNG、GIF、DNG、TIFF等格式图片中。
@@ -287,7 +287,7 @@ async setLanguageQualifier(xmpMetadata: image.XMPMetadata): Promise<void> {
 ```typescript
 async enumerateNamespaceTags(xmpMetadata: image.XMPMetadata): Promise<void> {
   try {
-    // 遍历Dublin Core命名空间下的全部字段。
+    // 遍历Dublin Core命名空间下的全部标签。
     xmpMetadata.enumerateTags((path: string, tag: image.XMPTag): boolean => {
       console.info(`path: ${path}, name: ${tag.name}, value: ${tag.value}`);
       return true;  // 返回true继续遍历。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/app-debugging-f
 title: HAP包安装到其他手机方法与常见问题
 breadcrumb: FAQ > DevEco Studio > 应用调试 > 常见问题 > HAP包安装到其他手机方法与常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-13T09:06:50+08:00
-doc_updated_at: 2026-11-12
-content_hash: sha256:3082f6d1a532253f7418869a3a1124be7cd9ec5032f3e5d0b8c098d74c60f35f
+scraped_at: 2026-12-25T08:08:26+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:ac70186c5b0d59f1fbde9d0b622f63c0b486881dbd898f996289b7d738ba4b4b
 ---
 
 **Q：如何将HAP包安装到其他手机供测试使用？**
@@ -18,7 +18,7 @@ content_hash: sha256:3082f6d1a532253f7418869a3a1124be7cd9ec5032f3e5d0b8c098d74c6
   3. 使用hdc安装包体：hdc install src（src：软件包所在文件目录）。
 
   注：从API version 22开始，支持安装APP包，即第2步打包APP即可。
-* 通过[DevEco Testing](https://developer.huawei.com/consumer/cn/deveco-testing/?ha_source=sousuo&ha_sourceId=89000251)安装：连接真机后，选择实用工具，点击开始投屏，点击右侧安装应用即可选择HAP包进行安装。
+* 通过DevEco Testing安装：连接真机后，选择实用工具，点击开始投屏，点击右侧安装应用即可选择HAP包进行安装。
 * 通过应用市场能力安装：[指定设备发布](../app/agc-help-internal-test-0000002270709477.md)将应用发布上传至您的服务器或者第三方云上，团队参与测试的人员可以将应用下载到授权的设备上测试。
 * 安装到模拟器：[安装应用程序包和上传文件](../harmonyos-guides/ide-emulator-install-upload.md)。
 

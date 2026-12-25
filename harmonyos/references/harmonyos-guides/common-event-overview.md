@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/common-event-
 title: 公共事件简介
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 进程线程通信 > 使用公共事件进行进程间通信 > 公共事件简介
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:52+08:00
+scraped_at: 2026-12-25T07:59:53+08:00
 doc_updated_at: 2026-04-24
-content_hash: sha256:a66148d0ccfd945d5b7b0c24a5a40362bb7fe02bb36d1ccc9754848412e50cdc
+content_hash: sha256:67637e30d1ca6f066dfb2b57088ea4caefdf64ad24c178ef1ec5f7e15472e673
 ---
 
 CES（Common Event Service，公共事件服务）为应用程序提供订阅、发布、退订公共事件的能力。
@@ -29,7 +29,7 @@ CES（Common Event Service，公共事件服务）为应用程序提供订阅、
 
 **图1** 公共事件示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/kT08etv5TueXHG_oBJ0ocg/zh-cn_image_0000002810524316.png?HW-CC-KV=V1&HW-CC-Date=20261218T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=10C30154F545460981EBB6419533F1667C8583FCD77801ED37EB00D85AC2E282)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/vvIqliDmQKmUMNxgqUI7-w/zh-cn_image_0000002812745468.png?HW-CC-KV=V1&HW-CC-Date=20261224T235953Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2B5574E809E0F88849DBCFA2E31EBC5EE2300B0C082CC8D41ABC312EAE31B77)
 
 ## 安全注意事项
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/custom-font-a
 title: 自定义字体的注册和使用（ArkTS）
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 文本 > 字体管理 > 自定义字体的注册和使用（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:22+08:00
+scraped_at: 2026-12-25T08:00:18+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:8c4a20a19c3462d45211afc4b9c541868857d259290a04fe170ea3d9c711a5e7
+content_hash: sha256:32cf277fd1b3143801a5915bedc8547f643f13b47a90f2c2e7057e5f73169426
 ---
 
 ## 场景介绍
@@ -105,6 +105,6 @@ content_hash: sha256:8c4a20a19c3462d45211afc4b9c541868857d259290a04fe170ea3d9c71
 
 ## 效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/TSNk_UEFSEeI-8gkT-xXwg/zh-cn_image_0000002838484553.png?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=E55278B260742C5CC1E55F3053ACCB01412B035D7F9F717CA6511EDA8A29A312)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/M1g5FdKUQjiMnHxXBTVuGA/zh-cn_image_0000002840745615.png?HW-CC-KV=V1&HW-CC-Date=20261225T000018Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9FCE56E719E87CE2B574A94E7D6C3DBACA9C1EBD1355CA030978E7DAFE27260)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/93SWWYr3RwOEoAyWepG6cA/zh-cn_image_0000002810364626.png?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB576890D976757307271CA787CF854638C725ECF4D8F8952CF3375E964C31E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/4fWOzNbFRMivQLujbvvlcQ/zh-cn_image_0000002840625627.png?HW-CC-KV=V1&HW-CC-Date=20261225T000018Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCCDD421E722741CB523EA732B81F0891104B2A6B9EB6F23FDEDC2307574847B)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-body
 title: 人体骨骼点识别与跟踪介绍
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 人体骨骼点识别与跟踪 > 人体骨骼点识别与跟踪介绍
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:21+08:00
+scraped_at: 2026-12-25T08:00:17+08:00
 doc_updated_at: 2026-04-24
-content_hash: sha256:5da545a38b61319f554016479df611c840c78f9b4a5098d30e379af290d3a41f
+content_hash: sha256:d6641d13053d20e308687146a985e433af53e86fe864f756db67bdd0329a2c54
 ---
 
 AR Engine提供骨骼关键点识别的能力，检测场景中是否存在人体，识别之后输出人体20个骨骼关键点坐标。
@@ -14,7 +14,7 @@ AR Engine提供骨骼关键点识别的能力，检测场景中是否存在人�
 
 **图1** 人体骨骼点示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/WyqyJpoiQYKaYKTh2rnZGQ/zh-cn_image_0000002810364572.png?HW-CC-KV=V1&HW-CC-Date=20261218T232821Z&HW-CC-Expire=31536000000&HW-CC-Sign=0190C2F8319AC3C1041508E7CDB5526963F67C46EB9BA461283E4A51BE938C12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/6sS4T3faTGWYm1Bn9ofFRA/zh-cn_image_0000002840625573.png?HW-CC-KV=V1&HW-CC-Date=20261225T000017Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCB9EDDF96007936FC2D8A83692DDDE54C46798532F910D0E9CBC04223001888)
 
 **说明** 
 

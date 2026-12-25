@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-builder
 title: "@Builder装饰器：自定义构建函数"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 组件扩展 > @Builder装饰器：自定义构建函数
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:09+08:00
+scraped_at: 2026-12-25T07:59:17+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:b379883ed333e72b1f6ab650e5602f7e84f0b9429b8d8b622728afed309b501e
+content_hash: sha256:2806bebcb6ceaa65c2c91ee64c5bc6949351d7b869494a5661e2ac0dfb049d80
 ---
 
 ArkUI提供轻量的UI元素复用机制[@Builder](../harmonyos-references/ts-universal-builder-dynamic.md#builder)，其内部UI结构固定，仅与使用方进行数据传递。开发者可将重复使用的UI元素抽象成函数，在build函数中调用。
@@ -279,7 +279,7 @@ struct PrivateBuilder {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/RQnPScAxRxO__phXTV_9ww/zh-cn_image_0000002838522991.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A78CB28D3B7E291812E6CF979BCEE81496D00BBCED8402B331799CA0822C4A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/k4nWzkMzQQ-dBMBTpqRg4g/zh-cn_image_0000002812584242.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=9991D8167D4D4C2687BE875ED1BC423676D6E750D2C769BA835F40FF5180A5FA)
 
 ### 使用全局自定义构建函数
 
@@ -375,7 +375,7 @@ struct ParentDemo {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/YnM1gtVQRzy54wxpWef5AQ/zh-cn_image_0000002810523086.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A7EF30312F8C967133E8F657B12DEDEAEE1CF354DDDC2978B39D2A672C61726)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/JCweRJLySLezTuvSXtnbHQ/zh-cn_image_0000002812744244.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B38A81CA4BEDACEB21A6017A63D3B94F2C794E554E1D9645C7CF2DEB044B02D)
 
 ### 修改装饰器修饰的变量触发UI刷新
 
@@ -433,7 +433,7 @@ struct ParentSample {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/n3hSy5MKSC6Avo9cHZ3XOA/zh-cn_image_0000002838483021.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BA7503BED601358C30972A4263249B0524A9D56EE68A02FBD0371C8ECA1A70D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/ZzNFktdGSdWPAGdpM1ZcIQ/zh-cn_image_0000002840744087.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=88E3325148F38ACD7440F139FCD982B682566322D942BF2A8FBEFC33A7D5C07E)
 
 ### 将@Builder装饰的函数当作CustomBuilder类型使用
 
@@ -498,7 +498,7 @@ struct customBuilderDemo {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/WCKakTOhSfqNsJEBbJg7GA/zh-cn_image_0000002810363094.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8DF4C370C723E6B4288F50ECD7C744D6A4FC98B63EDE6B3EA1983059670251D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/jvZ_R1gxS0CVZELRxbCB2g/zh-cn_image_0000002840624095.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFDCDED6957D298C385E524D327FCF8C9892239CB966B24D4B1BA3A843F4A2F0)
 
 ### 多层@Builder函数嵌套
 
@@ -642,7 +642,7 @@ struct ParentExample {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/WRY4WguPR8KV_UB5B_y6Rw/zh-cn_image_0000002838522993.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC3B410DFDB59DCE70FE267E025B959744CE8E77400530ABC0036B3CE3D6B5B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/2C09YzL6T8ypoRjZgHDwXw/zh-cn_image_0000002812584244.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF41A86871EE2C30711099F7B4BC38A5CF8BDD11E47D6CA184BF89C0131F7160)
 
 ### @Builder函数联合V2装饰器
 
@@ -742,7 +742,7 @@ struct ParentPage {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/YkTIRUK3SUePPj4gbWqHYw/zh-cn_image_0000002810523088.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C4291100B070BB1277E5904752060796E114386E9AC09C9D39389F218CD494C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/MAilZ8nJQ8685KLXjV7PGQ/zh-cn_image_0000002812744246.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=369DA719DB34D59A7CF39EB68C8B276AC919E9ADEF175635ECE3EC7870164571)
 
 当通过引用传递方式向@Builder传递参数时，若参数为[@Local](arkts-new-local.md)装饰的对象，对该对象进行整体赋值会触发@Builder中UI刷新。
 
@@ -832,7 +832,7 @@ struct ParentLocalPage {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/weiZqDQYToKy5HkS_JgvZw/zh-cn_image_0000002838483023.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=50DE395EBB883FA44D522E10014774FEFF05B2E6A370074163842D2A0BB338D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/oWbGnHEBTWGullWx1uc9fg/zh-cn_image_0000002840744089.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=01D666A57C5385F750BFE9BCEAA5A9D06BA8B1E7C79F28F4C5D9EEC6036A23D7)
 
 ### 跨组件复用的全局@Builder
 
@@ -936,7 +936,7 @@ struct ReusableChildTwoPage {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/aeMqrEkBSDGnL6zGB5uAzA/zh-cn_image_0000002810363096.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=23EAC3FA9EAEB8768A4A618BBC680F3E0C93EA323891F7533EF11611D983753B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/BdriijuDQjeyzh1Rra4gkg/zh-cn_image_0000002840624097.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6923080CDA63CE88D59885ADC1B8DE18488A5A72E81980261D02E94ED58B0FB)
 
 ### @Builder支持状态变量刷新
 
@@ -1058,7 +1058,7 @@ struct Single {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/VEI95pEZQ-ySWe1ydg-lrQ/zh-cn_image_0000002838522995.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E55317DA11F46A4DF7B8FB3561B41882F21599B6169496BF61D9C4352D5F30D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/9GkIe88BSOic8SnOZ-pWxw/zh-cn_image_0000002812584246.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=B22E00E90604669DCA04917C0A37C4CFFA4F494A375636F638396FB9E3ADF801)
 
 ## 常见问题
 
@@ -1580,7 +1580,7 @@ struct BackGround2 {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Ve2MaATgTWGlpp06YxROGg/zh-cn_image_0000002810523090.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FA01EBE4F00A55C023E1955B3CE31F6C82DEC9B956C5222ED5AED6075FCB74D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/kVlZjES7RPKgNgLDPhJIsw/zh-cn_image_0000002812744248.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1E99BBB27E03FDDA276596EEEB73A13D8ABADBA79F5FD69CBC81B1268434D01)
 
 ### 在@Builder方法中使用MutableBinding未传递set访问器
 
@@ -1686,7 +1686,7 @@ struct MakeBindingTest2 {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/4-XEq8ZdQk-V4LdCwbydUg/zh-cn_image_0000002838483025.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F6EDACC0B920EAB91841648E9A988C46132EA91AFC398F912846D8B3CAA2642)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/LrOKqWZwTq2sA_--G5Z7XA/zh-cn_image_0000002840744091.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4E19F22525BBCCD94E92DE8CB6AD63FB3A3EBB0884BC34447C2C7655CDF8FA9)
 
 ### 在@Builder装饰的函数内部修改入参内容
 
@@ -1851,7 +1851,7 @@ struct ParentMod2 {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/97pwVRB3ReCoh89k6-fQ4w/zh-cn_image_0000002810363098.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=151FE7255F1A8FF88C0766625E2EC0417AB51259AE2774E5E1449DCB325722CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/SrQ5LMK9Qr-HfFWo08SSNQ/zh-cn_image_0000002840624099.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC91A2CD705B8825906F56BF7A63B08C6562422DD42298BF04A466E41C09E10C)
 
 ### 在@Watch函数中执行@Builder函数
 
@@ -1931,4 +1931,4 @@ struct Child2 {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/CpwsSqdnQem4H53KSDVA9Q/zh-cn_image_0000002838522997.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=066167704D0DE35B6740B96971DA65D63E1007E805226574FE2EF7D790741908)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/_hSNt-iPTqir-b9V7SQmew/zh-cn_image_0000002812584248.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=57AF8AEBE4022EB7C4A7F505AE0FDA0099D2AF2529E3935CF59C0BBA13BF343B)

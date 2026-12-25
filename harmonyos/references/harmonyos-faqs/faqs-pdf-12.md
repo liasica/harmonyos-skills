@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-pdf-12
 title: PdfView如何禁用缩放
 breadcrumb: FAQ > 应用服务开发 > PDF文档解析服务（PDF Kit） > PdfView如何禁用缩放
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:47+08:00
-doc_updated_at: 2026-07-30
+scraped_at: 2026-12-25T08:08:05+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:d570a67e2c55f32ef4567ab25456a06b315c684f67a9a427545c8cc5c43067cf
 ---
 

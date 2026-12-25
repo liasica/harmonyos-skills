@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 背景设置
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 基础属性 > 背景设置
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:37+08:00
+scraped_at: 2026-12-25T08:02:10+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:b49e6eef087ebcb1a3e30a06b1821282f86878e1e4bc1f416f62a542225ccec6
+content_hash: sha256:148140a59aee6470613fa4b4c17e536375b563b16d468e1b144d10cc27203296
 ---
 
 设置组件的背景样式。
@@ -789,7 +789,7 @@ struct BackgroundExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/GlGA4QV0QsiqkuFYa0hg1w/zh-cn_image_0000002838525449.png?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DDDCA03988936039098F1B7733115959696CC2C33BE0F3965BD050E947A1A88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/jNJ12HHkSPCqUEq2bcYx-A/zh-cn_image_0000002812586698.png?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=87A4EAABABDCF01A47D97FFDC0D2CDDD9A59F5E618A4A8657D3366CFD3604CA0)
 
 ### 示例2（设置背景模糊样式）
 
@@ -820,7 +820,7 @@ struct BackgroundBlurStyleDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/dX6gszUWRuOVh170Wew63w/zh-cn_image_0000002810525546.png?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E791DC1A046BFE14099DCEF46F6260449D890724C78B31F02D8506ACCE77060)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/07JCELmwT6uhYDd4BflgRQ/zh-cn_image_0000002812746704.png?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=959C6946DB49423B25AE5C83F76128F6C8CCE8FCC03250FC37ADA7D564872643)
 
 ### 示例3（设置组件背景）
 
@@ -855,7 +855,7 @@ struct BackgroundExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Eb7Rjw7HTh6JodD-rKhmcg/zh-cn_image_0000002838485479.png?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3F76B17322BC965B1A42D8538715034789553451EFA3D735DD1BD57EA9CE7D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/2-TF_UKkQlevhQKEjkV9tA/zh-cn_image_0000002840746545.png?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=008891AC76B0FC7BC5BE8D2534948798856A775B920A06E6C96276B8246C3902)
 
 ### 示例4（设置组件背景提亮效果）
 
@@ -890,15 +890,15 @@ struct BackgroundBrightnessDemo {
 
 rate和lightUpDegree参数值为0.5,0.5：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/tV7iz8vFSlKbLfVbGt02Yw/zh-cn_image_0000002810365552.png?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD22B97FEC0A4349AAB846E52E6FDDA1CE76432173658FD5EA13C0E8E1F81918)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/qgx28tzQSpqGnxEK9Ygqcw/zh-cn_image_0000002840626555.png?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=80942C4093F0A105C7DAEFA60B4468DFA9EE49C66A377F2F6FF6510AE875B1D7)
 
 修改rate和lightUpDegree参数值为0.5,-0.1：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/4YFE9OHETU-rKFDAlB9rCw/zh-cn_image_0000002838525451.png?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=96F8D38679438A2120FE160DCC497E56CA74035B2FD1074DA367922370264403)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/-ZJIKWqVTzq3MLUITXEVsQ/zh-cn_image_0000002812586700.png?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D3AE6468C0D353023A1F1A8E2DA492DC3871382D06DDA03F9C5F1070081294D)
 
 去掉backgroundBrightness的设置，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/lOpJx8TIT-GXReY355e-Vw/zh-cn_image_0000002810525548.png?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCDAAF24D9664772ACAF512AB8BE4F6066046950D2EE3C4AC1A7D2F900FCD6E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/ButeJLb6TrKB02WD63pNLg/zh-cn_image_0000002812746706.png?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=A124EFA5F6522868991C1919D29FB850634483E282C3A3C479ED51A97FBF836D)
 
 ### 示例5（设置模糊属性）
 
@@ -939,7 +939,7 @@ struct BlurEffectsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/w43Bc94tRCeGDFRfxScQwg/zh-cn_image_0000002838485481.png?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3F13A6906C4DBDD5C9BF9F53FE7A0D8F355AA10B9E5EE6A9DE3CC9A76C61176)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/8c6xdRt-SheMpHYIpynYMg/zh-cn_image_0000002840746547.png?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=48C89B8D2BA9736693BE8A419371B8908E5A70C7CD3797D8A74313815B0B086D)
 
 ### 示例6（设置文字异形模糊效果）
 
@@ -1039,7 +1039,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/IhBCGGYiTU-vzVBfAMmKAQ/zh-cn_image_0000002810365554.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=06106A48F53607007BF2F01D28B88B1948F962A303BF3E68332E91A29201F4C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/HzvKtYebQtG3rcqDv1GeZw/zh-cn_image_0000002840626557.jpeg?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=8759048CE4D80BC99C8C8C5B8F699FA7C896FB8ED7EC299BB8D88B14EAE4FC6F)
 
 ### 示例7（模糊效果对比）
 
@@ -1096,7 +1096,7 @@ struct BackgroundBlur {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/4PcZmkIRRRmyiTJpIVaSTQ/zh-cn_image_0000002838525453.png?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B62637DD81833314F280A751DC225630F24A08FB490E5489221177B02E740FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/fZPCikoXRUeGBCztoUbxGQ/zh-cn_image_0000002812586702.png?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=388EC0B598D42D0A292102E3E86BAF4590BE79C167E0D08BD61ACFC0DF562717)
 
 ### 示例8（设置P3色域背景效果）
 
@@ -1123,7 +1123,7 @@ struct P3BackgroundDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/0w9iGswNS4m82hEjjsce4g/zh-cn_image_0000002810525550.png?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=F693C74E642D554306663BBA44FE5B4E30A2521FA70F7EAAF189EE95BCE8C839)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ym5wYBSbQBeKPbP_QcRnJA/zh-cn_image_0000002812746708.png?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAEF142040E4A3A873947588C6A41CAE0977819D4A6BA2ADE273AAF5E9B02986)
 
 ### 示例9（设置组件背景扩展）
 
@@ -1176,4 +1176,4 @@ struct BackgroundExtension {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/L0hQEMfiQci3GMoRVDmRdQ/zh-cn_image_0000002838485483.png?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=033C12A798D88CE4F4C517C0823C94B5472F73251F4DAC8B33098CEE8B829E4E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/M4NLWuihRxy83jvmpkT02w/zh-cn_image_0000002840746549.png?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=94CF64930EB7A0BBBBBB3D9D7AFE15D70FED3F0012D23D3CB020EAE812DDE788)

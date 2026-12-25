@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-ticket
 title: 更新活动/景点门票
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 活动/景点门票 > 开发场景 > 更新活动/景点门票
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:54+08:00
+scraped_at: 2026-12-25T08:00:45+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:a517d026cba1079c54dff449b6abd60ac653098e615f550ed1b845964b75edde
+content_hash: sha256:77396171bb8f4993adb5be4911a1430c63a55be630e349ba5f0b2a7abfc0a69e
 ---
 
 当门票信息发生变更时，如座位变更、入场提醒等，更新钱包中的凭证数据。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/0xTr8RGEQlKOVLBLivFf8w/zh-cn_image_0000002810365222.png?HW-CC-KV=V1&HW-CC-Date=20261218T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=4625205FD63102A2F580D718385318B0CE15799E34EDC6E9B0AB5BACA0379861)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/AZxzEt9vRb65B1Xmo8j06Q/zh-cn_image_0000002840626223.png?HW-CC-KV=V1&HW-CC-Date=20261225T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F7135B6424DDA5AB215C067ACF6543789E58F1705EDB6DFBD928B7049B96ED3)
 
 ## 服务端开发
 

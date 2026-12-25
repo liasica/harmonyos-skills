@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/file-processi
 title: 拉起文件处理类应用（startAbility）
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用间跳转 > 拉起指定类型的应用 > 拉起文件处理类应用（startAbility）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:26:59+08:00
+scraped_at: 2026-12-25T07:59:09+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a7ec73dfb61c7f1ae3e73defcc229c1ef70704c626a5d35e4d1290a73900e789
+content_hash: sha256:ea3f19cdbab815b90964f123f467f5e3fd2af9481b85eacb85bf4755de9ba9d7
 ---
 
 ## 使用场景
@@ -16,7 +16,7 @@ content_hash: sha256:a7ec73dfb61c7f1ae3e73defcc229c1ef70704c626a5d35e4d1290a7390
 
 图1 效果示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/tIAKOKuITbqDGS2K8l6N5Q/zh-cn_image_0000002838482909.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T232659Z&HW-CC-Expire=31536000000&HW-CC-Sign=00D5CFC70AD2DB45239297BA33A93CF2325EB6551F8F62B861FA09281CADE349)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/q2rQ4TlyRtauL-6wd-zv2A/zh-cn_image_0000002840743975.jpeg?HW-CC-KV=V1&HW-CC-Date=20261224T235909Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E90A33BA9FB25177A3C97FE6241840A5A6E485BC8FC630895D4D79471D2D3B9)
 
 ## 接口关键参数说明
 

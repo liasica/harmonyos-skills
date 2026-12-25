@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-popup-c
 title: 弹窗组件常见问题
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发调试调优 > UI开发常见问题 > 弹窗组件常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:22+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:e9ed7b3e92f86893456f5282dadeb5160306bab327be6bf241766863b50f310f
+scraped_at: 2026-12-25T07:59:29+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:dd3553d7033e78023a66b16cec88fe023e00b87d0c77d33566ee3abcf909fa8c
 ---
 
 本文档介绍弹窗组件的常见问题并提供参考。
@@ -18,16 +18,15 @@ content_hash: sha256:e9ed7b3e92f86893456f5282dadeb5160306bab327be6bf241766863b50
 
 **可能原因**
 
-Popup气泡的默认显示区域是绑定组件以外的窗口区域，框架内部会根据可用空间自动调整气泡位置，而非严格按照开发者设置的placement位置显示。
+Popup气泡的默认显示区域是绑定组件以外的窗口区域（如下图所示），框架内部会根据可用空间自动调整气泡位置，而非严格按照开发者设置的placement位置显示。
 
-Popup气泡优先在开发者设置的placement位置显示，当空间不足时会按以下策略自动避让。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/PEgxa6sVSrmF55R9qWw7qQ/zh-cn_image_0000002812585084.png?HW-CC-KV=V1&HW-CC-Date=20261224T235929Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4C8A3C40D5F51BCAF8DC6F3444EFE0B170474D660149A78EE2C95CD03583881)
 
-1. Popup气泡的默认显示区域是绑定组件以外的窗口区域，如下示意图所示：
+Popup气泡优先在开发者设置的placement位置显示，当空间不足时会按以下策略自动避让：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/B81LW6a5SYakP9GYqJF2ew/zh-cn_image_0000002838523837.png?HW-CC-KV=V1&HW-CC-Date=20261218T232722Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA2D81A14B00E92202011CA3A3A9EFA1094BB5C40D4C8C2691DB45EC8758A443)
-2. 如果设置的位置可用空间不够完整显示气泡，ArkUI框架会判断该位置的镜像位置是否可以显示。例如Placement.Bottom的镜像位置是Placement.Top，Placement.Left的镜像位置是Placement.Right。
-3. 如果镜像位置的空间仍然不足，会切换到另一轴方向的位置显示，即跨轴避让（cross-axis fallback）。例如垂直方向（Top/Bottom）都不够时，会尝试水平方向（Left/Right），反之亦然。
-4. 如果四周空间均不足以完整显示气泡，则默认气泡会遮挡绑定组件进行显示。如果开发者不期望遮挡绑定组件，可通过设置[avoidTarget](../harmonyos-references/ts-universal-attributes-popup.md#popupoptions类型说明)属性为AvoidanceMode.AVOID\_AROUND\_TARGET来解决，此时气泡在剩余空间不足的情况下会进行压缩以避免遮挡绑定组件。
+1. 如果指定位置（可用空间）不足以完整显示气泡，ArkUI框架会判断该位置的镜像位置能否完整显示。例如Placement.Bottom的镜像位置是Placement.Top，Placement.Left的镜像位置是Placement.Right。
+2. 如果镜像位置的空间仍然不足，会切换到另一轴方向的位置显示，即跨轴避让（cross-axis fallback）。例如垂直方向（Top/Bottom）都不够时，会尝试水平方向（Left/Right），反之亦然。
+3. 如果四周空间均不足以完整显示气泡，则默认气泡会遮挡绑定组件进行显示。如果开发者不期望遮挡绑定组件，可通过设置[avoidTarget](../harmonyos-references/ts-universal-attributes-popup.md#popupoptions类型说明)属性为AvoidanceMode.AVOID\_AROUND\_TARGET来解决，此时气泡在剩余空间不足的情况下会进行压缩以避免遮挡绑定组件。
 
 **参考链接**
 

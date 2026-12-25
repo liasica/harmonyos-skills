@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game
 title: game_device_event.h
 breadcrumb: API参考 > 应用服务 > Game Controller Kit（游戏控制器服务） > C API > 头文件 > game_device_event.h
 category: harmonyos-references
-scraped_at: 2026-12-15T23:03:24+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:299fb6f7ef0c5000e99fc760bd64d02edde6cc0251dcbcb46c7c26b22da2bf13
+scraped_at: 2026-12-25T08:05:26+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:d48b7686da60ced208d4460bdb7972a6c58e59458227a14fac740c8604894370
 ---
 
 ## 概述
@@ -42,7 +42,7 @@ content_hash: sha256:299fb6f7ef0c5000e99fc760bd64d02edde6cc0251dcbcb46c7c26b22da
 
 | 名称 | typedef关键字 | 描述 |
 | --- | --- | --- |
-| [typedef void(\*GameDevice\_DeviceMonitorCallback)(const struct GameDevice\_DeviceEvent\* deviceEvent)](capi-game-device-event-h.md#gamedevice_devicemonitorcallback) | GameDevice\_DeviceMonitorCallback | 定义[OH\_GameDevice\_RegisterDeviceMonitor](capi-game-device-h.md#oh_gamedevice_registerdevicemonitor)中使用的回调函数。当设备上线或下线时，该回调函数将被调用。 |
+| [typedef void(\*GameDevice\_DeviceMonitorCallback)(const struct GameDevice\_DeviceEvent\* deviceEvent)](capi-game-device-event-h.md#gamedevice_devicemonitorcallback) | GameDevice\_DeviceMonitorCallback | 定义[OH\_GameDevice\_RegisterDeviceMonitor()](capi-game-device-h.md#oh_gamedevice_registerdevicemonitor)中使用的回调函数。当设备上线或下线时，该回调函数将被调用。 |
 | [GameController\_ErrorCode OH\_GameDevice\_DeviceEvent\_GetChangedType(const struct GameDevice\_DeviceEvent\* deviceEvent, GameDevice\_StatusChangedType\* statusChangedType)](capi-game-device-event-h.md#oh_gamedevice_deviceevent_getchangedtype) | - | 从设备状态变化事件中获取状态变化类型。 |
 | [GameController\_ErrorCode OH\_GameDevice\_DeviceEvent\_GetDeviceInfo(const struct GameDevice\_DeviceEvent\* deviceEvent, GameDevice\_DeviceInfo\*\* deviceInfo)](capi-game-device-event-h.md#oh_gamedevice_deviceevent_getdeviceinfo) | - | 从设备状态变化事件中获取设备信息。 |
 | [GameController\_ErrorCode OH\_GameDevice\_DestroyDeviceInfo(GameDevice\_DeviceInfo\*\* deviceInfo)](capi-game-device-event-h.md#oh_gamedevice_destroydeviceinfo) | - | 销毁设备信息实例。 |
@@ -104,7 +104,7 @@ typedef void(*GameDevice_DeviceMonitorCallback)(const struct GameDevice_DeviceEv
 
 **描述**
 
-定义[OH\_GameDevice\_RegisterDeviceMonitor](capi-game-device-h.md#oh_gamedevice_registerdevicemonitor)中使用的回调函数。当设备上线或下线时，该回调函数将被调用。
+定义[OH\_GameDevice\_RegisterDeviceMonitor()](capi-game-device-h.md#oh_gamedevice_registerdevicemonitor)中使用的回调函数。当设备上线或下线时，该回调函数将被调用。
 
 **系统能力：** SystemCapability.Game.GameController
 

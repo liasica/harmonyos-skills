@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-perform
 title: 提升音频性能体验
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频性能调优 > 提升音频性能体验
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:08+08:00
+scraped_at: 2026-12-25T08:00:07+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:9e232bc3c12c21ea56e7c925cff517107c5f4b13bba18e7f341fcab9991c60fd
+content_hash: sha256:9cdf6277ad3fee1505dd872ddca210409f3aa31c9d4dab6864ca0a7bfa1df074
 ---
 
 在各种终端设备的使用过程中，对于音频相关功能的体验，用户在不同场景下，有多方面的核心性能诉求，包含流畅度、响应速度、省电等，典型的场景如下：
@@ -77,35 +77,35 @@ HiSmartPerf工具完整的介绍可参考指南：[HiSmartPerf](../AppGallery-co
 
 1. 进入CPU Trace。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/274bnWIWTIiEpMnH_7HVYw/zh-cn_image_0000002810524424.png?HW-CC-KV=V1&HW-CC-Date=20261218T232808Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC74CE651C65658E8C2BB012595DF6229004B0460AF5223067703082B5278155)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/838ggOXaQ46YYxg_J8EXbw/zh-cn_image_0000002812745576.png?HW-CC-KV=V1&HW-CC-Date=20261225T000006Z&HW-CC-Expire=31536000000&HW-CC-Sign=E219A7E68E7EE7339FAF62AA53F01CDF15F6283664DAA88A348A429CB6FF9B44)
 
    打开HiSmartPerf工具，进入游戏性能分析的CPU Trace页面。虽然标题是游戏性能分析，但分析场景并不仅限于游戏场景。
 2. 抓取配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/dPeWMPxHT2mFB4HPHYrzig/zh-cn_image_0000002838484357.png?HW-CC-KV=V1&HW-CC-Date=20261218T232808Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDC2ADB7D8300387F8F3A43818529D8D6D1AD63817AB7259B1A9F616AA8F4CBA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/0Iw0H84qQiOYcfM6_I9a1Q/zh-cn_image_0000002840745419.png?HW-CC-KV=V1&HW-CC-Date=20261225T000006Z&HW-CC-Expire=31536000000&HW-CC-Sign=757595E5BD1A05CA2C032C984349A4C4C2477C5769D07A582361C1C0621E294D)
 
    配置项主要有数据文件名、缓存容量、最大文件大小、数据项和采集时间。要抓取系统音频相关的数据项，需要勾选zaudio。采集时间可以按测试场景进行调节，需要注意，测试时长和勾选的数据项数量会影响文件大小，往往需要同步调节。
 3. 开始采集。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Ufs4R1WNQVye1LxfNj3s4g/zh-cn_image_0000002810364430.png?HW-CC-KV=V1&HW-CC-Date=20261218T232808Z&HW-CC-Expire=31536000000&HW-CC-Sign=B95764DACC03954E498A24125E2C78F9095A035AD7DCB729C1E11ACF9448F4DE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Yn5SwODtTTaTm1uNY6qwlg/zh-cn_image_0000002840625431.png?HW-CC-KV=V1&HW-CC-Date=20261225T000006Z&HW-CC-Expire=31536000000&HW-CC-Sign=791F496919B3E3C7839DF681320227F64883DB4D38A479A52D47FB6083045051)
 
    采集完成后将提示文件回传，当文件较大时请耐心等待。
 4. 查看Trace。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/k8a17sV1RFKcjgET45Tx-Q/zh-cn_image_0000002838524327.png?HW-CC-KV=V1&HW-CC-Date=20261218T232808Z&HW-CC-Expire=31536000000&HW-CC-Sign=606999AF3FDB0F63B1CEA995E55FE944624326AC0DAD4D23E68CE6173042C275)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/aSRxJLBPQBCceYNhYSUBOg/zh-cn_image_0000002812585574.png?HW-CC-KV=V1&HW-CC-Date=20261225T000006Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1617606FAC2931FEF23E47253874B888A61ABEB6EE442B927E30E76E0FFFF00)
 
    采集时间内的cpu性能分析结果。
 5. 找到音频数据处理线程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/waeGbBw6QAqjjrrUP7PClQ/zh-cn_image_0000002810524426.png?HW-CC-KV=V1&HW-CC-Date=20261218T232808Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D98F5A6807CDF1B051CA9DAB962E2722BA469E8BA266C8EFA3C500D597B3414)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/rVFGwTu5SJCKnfz_i6Dpog/zh-cn_image_0000002812745578.png?HW-CC-KV=V1&HW-CC-Date=20261225T000006Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAA0AA85FE2245D6C82744F42BDA7807DE38B18AC2136596A0C3B55A32FB9A8F)
 
    对于音频播放业务，可以通过OnWriteData搜索目标测试应用为系统输入播放数据的位置，进一步分析数据的生产来源的性能情况。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/NG-u7NeVQU6yNhcUEMT-LQ/zh-cn_image_0000002838484359.png?HW-CC-KV=V1&HW-CC-Date=20261218T232808Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AA403D9672FA7770A6D25080822A8DFBFD7142D935F3ED6DB95BCD26F3BDD59)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/6_gln5aHS_GuRdfXATu_4w/zh-cn_image_0000002840745421.png?HW-CC-KV=V1&HW-CC-Date=20261225T000006Z&HW-CC-Expire=31536000000&HW-CC-Sign=46A7C56A1287E04E88A7AAD209BA113FB4FD64EA1899EF40FB5045F56B0F3743)
 
    Runnable表示线程在等待调度，当存在由于过长的Runnable导致数据未能被及时写入的情况，包括应用自身的数据生产线程，则需要考虑接入音频工作组，以提升线程的优先级并保障CPU资源分配。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/sZdoFp1sTRCgYx_cnjDf-w/zh-cn_image_0000002810364432.png?HW-CC-KV=V1&HW-CC-Date=20261218T232808Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1BA9ECC3D98CB21599C84A7CC9D704EBDAB18C07B97A4C62A629F2220C4781D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/AicEkwBMQ4OKPzwmbOD7ww/zh-cn_image_0000002840625433.png?HW-CC-KV=V1&HW-CC-Date=20261225T000006Z&HW-CC-Expire=31536000000&HW-CC-Sign=47B98F329961EEFDA73A78047748B681713F17EBC2C4A916EC1A05121021B5C3)
 
    在CPU Usage中可以查看每个任务的CPU占用情况。
 

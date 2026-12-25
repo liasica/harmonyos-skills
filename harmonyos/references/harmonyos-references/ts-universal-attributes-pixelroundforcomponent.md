@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 组件级像素取整
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 布局与边框 > 组件级像素取整
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:36+08:00
+scraped_at: 2026-12-25T08:02:10+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:ac059f5fd21774992965bee9a8339f8ac19be608b2d254620494c55074ac9100
+content_hash: sha256:f37ee1e78a51478ea174a7818acfbc04fe752bf1b512c2a758e0b82fec0af5e5
 ---
 
 组件级像素取整的目标是将像素取整功能作为组件的属性，从而在组件层面实现系统像素取整的开启或关闭。
@@ -140,8 +140,8 @@ struct PixelRoundExample {
 
 **图1** 使用pixelRound指导布局效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/wDP-HEzhTYqJDvgb236APg/zh-cn_image_0000002810365576.png?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=92BE539613553BFF16D4633A011E19CD23AD2F597C1109168C7278857066E189)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/9Rrlt0e4R5yuN3lTPSJeeQ/zh-cn_image_0000002840626581.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=872042E9B2BA0ED7E40FD60F84E42CB2A05FD1E28DBDB856C74F1F9C0E5ED256)
 
 **图2** 不使用pixelRound指导布局效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/6tyxTdXYSdmfoMkPa6L7DQ/zh-cn_image_0000002838525475.png?HW-CC-KV=V1&HW-CC-Date=20261218T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=15450AAEB707E8E1B6F096715D52F7782A260BB3F26EBD77C1AB6205BC479384)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/UZm0LwKHSeCq0GpS_XyRpA/zh-cn_image_0000002812586724.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=82E7A23FBE6F7ADFB5C330429EBC1567BAB3CD2C2D7C18537FC68F0C7DF0D44D)

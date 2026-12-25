@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-cloudfound
 title: 如何开通手机号码认证服务
 breadcrumb: FAQ > 应用服务开发 > 云开发服务（Cloud Foundation Kit） > 如何开通手机号码认证服务
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-27
+scraped_at: 2026-12-25T08:08:17+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:3ef63eded71b08fad9014eb7f17bd59b737e518baca87398e1ed62c4093c1b0e
 ---
 

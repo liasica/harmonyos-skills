@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-u
 title: "@ohos.graphics.uiEffect (效果级联)"
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.uiEffect (效果级联)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:34:11+08:00
+scraped_at: 2026-12-25T08:05:07+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:12b3e33ab9a7411fd2399fa24b5d16977184aa0848f97e23c4c8aeba71bf32df
+content_hash: sha256:0bede7bd45ecd7e8e00375607fadb794eabf36da959e279be1bff3e8d6d0bd83
 ---
 
 本模块提供组件效果的一些基础能力，包括模糊、边缘像素扩展、提亮等。效果被分为Filter和VisualEffect大类，同类效果可以级联在一个效果大类的实例下。在实际开发中，模糊可用于背景虚化，提亮可用于亮屏显示等。
@@ -118,7 +118,7 @@ struct UIEffectFilterExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/bXxlcRqSQ5KXMInhGNuHVQ/zh-cn_image_0000002838486971.png?HW-CC-KV=V1&HW-CC-Date=20261218T233411Z&HW-CC-Expire=31536000000&HW-CC-Sign=9705A8C7A3E7FA604603CD1A841C0B8098927625A121C08D0118C96E83D4182F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/j2ujJI39QbiZ6YSgLS9zig/zh-cn_image_0000002840748049.png?HW-CC-KV=V1&HW-CC-Date=20261225T000507Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0DB97EFCC5C1812E1DCBC9593BD0D38EFDF8CFBF522B8CFE133C15B216F4274)
 
 ### hdrBrightnessRatio24+
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-playbac
 title: 音频焦点介绍
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频焦点和音频会话管理 > 音频焦点介绍
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:07+08:00
+scraped_at: 2026-12-25T08:00:06+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:98cb15c746d88910fc4a332ca60a40fbd3ca2c6b71dc0e0c6e1140564b1bae72
+content_hash: sha256:b8ca93c6720035a34b5c4059f2575d345c552967d66818b67535528ccc86138f
 ---
 
 ## 音频焦点概述
@@ -228,7 +228,7 @@ async function onAudioInterrupt(): Promise<void> {
 
 **规格图例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/o_N5oi-VQF24YIaILS8toA/zh-cn_image_0000002810524418.png?HW-CC-KV=V1&HW-CC-Date=20261218T232806Z&HW-CC-Expire=31536000000&HW-CC-Sign=76DA0A808C20F70955A63486C55CA1949E7439B0C20AB19814ECAFC248106F1A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/MUbEHc6DSSyliR9nnxNhJQ/zh-cn_image_0000002812745570.png?HW-CC-KV=V1&HW-CC-Date=20261225T000005Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BE72465E7CD5B5745F15423108CBF3E345AF4FC0FACBE411ABBA19469939ED7)
 
 推荐使用共享焦点模式（SHARE\_MODE）。应用可按需自行管控各流的播放、暂停、恢复等操作，避免系统默认策略（如STOP）导致音频流无法恢复。
 

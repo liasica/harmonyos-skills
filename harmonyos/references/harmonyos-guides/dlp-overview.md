@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/dlp-overview
 title: 数据防泄漏服务简介
 breadcrumb: 指南 > 系统 > 安全 > Data Protection Kit（数据保护服务） > 数据防泄漏服务 > 数据防泄漏服务简介
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:39+08:00
+scraped_at: 2026-12-25T07:59:42+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:c8830772746843c3aac63cbaa5da2e7fba6d5d6ef686117d0acfd3ce646add78
+content_hash: sha256:8da2fba023b1c7ced599899d1882e6a8aeb334183e39ab2f6fb8a0a4fcc2846c
 ---
 
 数据防泄漏服务（Data Loss Prevention，简称为DLP），是系统提供的系统级的数据防泄漏解决方案，提供文件权限管理、加密存储、授权访问等能力，数据所有者可以基于账号认证对机密文件进行权限配置，允许设置只读、编辑、拥有者等权限，随后机密文件会通过密文存储，在支持DLP机制的设备上可以通过端云协同进行认证授权，获取对数据的访问和修改的能力。
@@ -26,7 +26,7 @@ DLP整体解决方案由3个主要部件构成。
 
 ## 运作流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/L4vcVj-bROq6-1ZFB8pLnQ/zh-cn_image_0000002838484147.png?HW-CC-KV=V1&HW-CC-Date=20261218T232739Z&HW-CC-Expire=31536000000&HW-CC-Sign=9020D0835DA9B27FE1AB9E718BC73DE0B54E3CB4A755FBC7E77CF2270663A4C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/KQbxGM06RRCTgD19pfKhOQ/zh-cn_image_0000002840745209.png?HW-CC-KV=V1&HW-CC-Date=20261224T235942Z&HW-CC-Expire=31536000000&HW-CC-Sign=21397920CCF52FA13F245A47B3029E494724D0C3206BC492C68CB182E1F60FB1)
 
 **DLP文件生成**
 

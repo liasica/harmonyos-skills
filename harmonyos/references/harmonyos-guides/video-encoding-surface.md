@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-encodin
 title: 基于Surface模式进行视频编码
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码开发实践 > 基于Surface模式进行视频编码
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:11+08:00
+scraped_at: 2026-12-25T08:00:09+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:af2fd1fca07a9a95f560bfe8ed295c6bbc472ca0db5778ede63d1caef4ec36be
+content_hash: sha256:b2214de4a44d390f9fc842cd499ec4bccfa04447accdc2502f4fc41cfdbdbc0b
 ---
 
 ## 概述
@@ -28,7 +28,7 @@ Surface分为生产者ProducerSurface和消费者ConsumerSurface。NativeWindow�
 
 Surface轮转流程如下所示，生产者先申请到一块Buffer，填充数据后将Buffer返回给BufferQueue。在触发回调函数后，通知消费者Buffer已经被生产者填充好数据。之后，消费者可以获取填充好数据的Buffer，直到不再需要该Buffer后，释放对应的Buffer。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/t-R4ith0Rka8L85PynMTvQ/zh-cn_image_0000002810364468.png?HW-CC-KV=V1&HW-CC-Date=20261218T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=6734DEE1830E7A167150112E7C166523C1F191C98C4632FE2A082605E5CA7928)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/MO1E7x3QQPiR3Lr4jWt-ZA/zh-cn_image_0000002840625469.png?HW-CC-KV=V1&HW-CC-Date=20261225T000008Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CCBED4A7D7C02DA4083B19DCE4D645C947CA0C638763749B3F6EF9D5F4D7C24)
 
 视频编码器提供了获取NativeWindow的接口，通过NativeWindow可以将相机产生的数据与视频编码器进行对接。视频编码器作为消费者，将Buffer数据进行消费编码，从而实现视频编码的操作。下面我们将通过相机录制和屏幕录制，介绍基于Surface模式进行视频编码。
 
@@ -50,7 +50,7 @@ Surface模式是通过NativeWindow包含的Surface传递录屏数据进行视频
 6. 创建并启动编码输出子线程。
 7. 将从编码器中获取的NativeWindow对象设置给AVScreenCapture，启动屏幕录制。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/1fWoO83cSki6yYwunwXMHA/zh-cn_image_0000002838524365.png?HW-CC-KV=V1&HW-CC-Date=20261218T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=64E730CECC2D065E91E78CC8B032E4BBFF8F80C32847E29923FC9E4BFB58E427)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/IoihwFhERQW2PJQn48oiAw/zh-cn_image_0000002812585612.png?HW-CC-KV=V1&HW-CC-Date=20261225T000008Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5A7B902F3B896B6A7A24D415F076CCFE5C20E2F1C7D3000E96157CEF3831521)
 
 ### 开发步骤
 
@@ -308,7 +308,7 @@ Surface模式是通过NativeWindow包含的Surface传递录屏数据进行视频
 5. 启动视频编码器。
 6. 创建并启动编码输出子线程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/SQkXtbYlStOmwYnw0i_YIw/zh-cn_image_0000002810524464.png?HW-CC-KV=V1&HW-CC-Date=20261218T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=780C85254F6C2CEF17A97C3A28FF9E8721AD98161D70697AF9B10FAFD513C558)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/ycZP3MsaQsuhO8ByVBwZAA/zh-cn_image_0000002812745616.png?HW-CC-KV=V1&HW-CC-Date=20261225T000008Z&HW-CC-Expire=31536000000&HW-CC-Sign=23460BFC312174BFDE1283E29AE15F72F9FC6CD8839C6D0B4C0B0E4318AA625E)
 
 ### 开发步骤
 

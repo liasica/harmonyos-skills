@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pen-instant-s
 title: 接入一笔成形
 breadcrumb: 指南 > 系统 > 硬件 > Pen Kit（手写笔服务） > 手写功能开发 > 接入一笔成形
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:57+08:00
+scraped_at: 2026-12-25T07:59:57+08:00
 doc_updated_at: 2026-09-17
-content_hash: sha256:5d6b0a0f54c68b93f93ce85f8a74e7055b7fb178e27ba4b69408a19aa2b528ed
+content_hash: sha256:9ed697129663a1695cfd42507e5905aeccfb5ff205c4448c60bb3e97d9c4c8d3
 ---
 
 接入一笔成形功能，可以传入手写笔迹的点位信息、通过手写笔/手指在屏幕上停顿一定的时间后触发此功能，触发功能后将自动识别当前绘制的图形，并生成对应的图像信息。
@@ -14,7 +14,7 @@ content_hash: sha256:5d6b0a0f54c68b93f93ce85f8a74e7055b7fb178e27ba4b69408a19aa2b
 
 在应用中实现一笔成形，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/bCFFuBToS8aa_RT1cEpLBQ/zh-cn_image_0000002810364360.png?HW-CC-KV=V1&HW-CC-Date=20261218T232757Z&HW-CC-Expire=31536000000&HW-CC-Sign=1486BC62C8A45393BB496B929DD001E637CF878E74FA75C440F223F078CDCA38)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/r1-8tPZ5TFWNtuTFEKRVYQ/zh-cn_image_0000002840625361.png?HW-CC-KV=V1&HW-CC-Date=20261224T235957Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C86A758C196F9EE732B64D700EE1E0D38375D3237032EFAE55068F5DDE58C89)
 
 1. 支持获取识别的图像信息，图像信息支持存储。
 2. 支持从存储的图像信息中读取信息。

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-agent-fram
 title: 如何查看智能体AgentID
 breadcrumb: FAQ > AI功能开发 > 计算平台 > 智能体框架（Agent Framework） > 如何查看智能体AgentID
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-06-26
+scraped_at: 2026-12-25T08:08:35+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:8b7c6bb6877407aadb1b81c2f7df0ea0ef268c6508a6a5bb6574e401be9bf4a5
 ---
 

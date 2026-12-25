@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/packing-tool
 title: 打包工具
 breadcrumb: 指南 > 系统 > 调测调优 > 调试命令 > 打包拆包工具 > 打包工具
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:05+08:00
+scraped_at: 2026-12-25T08:00:05+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:71a9be45ce9c04ed1c29fbefe4f1c8a7dabaf254add926a2b2b588c061c1cdc2
+content_hash: sha256:84ccf0749cf79df0abe1a3c204f8d73718f6c5bf749b363a265c67ad5520eefd
 ---
 
 打包工具用于在程序编译完成后，对编译出的文件等进行打包，以供安装发布。开发者可以使用DevEco Studio进行打包，也可使用打包工具的JAR包进行打包，JAR包通常存放在SDK路径下的toolchains目录中。
@@ -1329,7 +1329,7 @@ Check shared App mode invalid.
 
 1. 存在两个以上的[HSP包](in-app-hsp.md)。例如下图使用DevEco Studio构建App时，工程中包含了两个HSP包library和library1，此时打包APP包失败。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/pDYn5mMlRIyh1BQ7qOsd4w/zh-cn_image_0000002838484335.png?HW-CC-KV=V1&HW-CC-Date=20261218T232803Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F9C62DFC787FFE943E55D9E0F9B9DCD38D434187CC17C1F082031FD2AF9AD5A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/8sixRwcOQtq6F5Q8uaz1kw/zh-cn_image_0000002840745397.png?HW-CC-KV=V1&HW-CC-Date=20261225T000003Z&HW-CC-Expire=31536000000&HW-CC-Sign=3593ED200AF2662AB340A824B7BEB6CFD5CFBEE18F2B32A09AA9331804DB2B33)
 2. HSP包在module.json5中配置了dependencies。
 
 **处理步骤**

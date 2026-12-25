@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/customize-byt
 title: 编译期自定义修改方舟字节码
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > 方舟字节码 > 编译期自定义修改方舟字节码
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:06+08:00
+scraped_at: 2026-12-25T07:59:15+08:00
 doc_updated_at: 2026-08-03
-content_hash: sha256:45b88a47a9e5ba73acf9d71ba273366ff081645a3e86af8385d3f056f1ad58f6
+content_hash: sha256:e5e801f6af2f48e56187098bda1445830a57bb798f0c190dd6d23ecd955d0696
 ---
 
 如果开发者希望自定义修改方舟字节码文件的内容，可以使用ArkTS编译工具链提供的方法自定义修改方舟字节码文件。
@@ -63,5 +63,5 @@ content_hash: sha256:45b88a47a9e5ba73acf9d71ba273366ff081645a3e86af8385d3f056f1a
 
    选项中配置的路径为步骤2生成的链接库文件在项目中的路径（这里是dll目录下）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/7aw0VAY7TdOW54Xnkk8ksA/zh-cn_image_0000002810363038.png?HW-CC-KV=V1&HW-CC-Date=20261218T232706Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B5A5D7FBA9FEA3679F7B7E195D85F4D8CE4CF44C33FCA5292139F23A54C7DB1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/8_jOjnkWQpW3RPZHRsreng/zh-cn_image_0000002840624037.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=5727A9528B1CBFB134D21A20029D569B0E611AAF95522B45AA967001C5B41AB3)
 4. 重新编译项目，即可完成自定义修改方舟字节码。

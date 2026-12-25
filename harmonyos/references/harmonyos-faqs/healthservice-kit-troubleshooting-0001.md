@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/healthservice-k
 title: 运动健康服务授权与初始化故障排查
 breadcrumb: FAQ > 应用服务开发 > 运动健康数据服务（Health Service Kit） > 故障排查 > 运动健康服务授权与初始化故障排查
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:10:10+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:585cdaa21017f4ca069e4135f4c7d8734bfb6f38836ce027c7134e5a3d7b955d
+scraped_at: 2026-12-25T08:08:18+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:a2b79e496911aebe357a16f168776f4d5d037fa267abd3b4e24af53988e6c848
 ---
 
 ## 问题一：运动健康Kit无法授权，或者请求授权无回调
@@ -57,7 +57,7 @@ content_hash: sha256:585cdaa21017f4ca069e4135f4c7d8734bfb6f38836ce027c7134e5a3d7
    Ext_AuthManagement: client auth fail,error: {"code":1001502003,"message":"Invalid input parameter value.parameter invalid"}
    ```
 
-   如果client\_id配置正确但仍报错1001502003，需检查应用签名证书的指纹是否与HarmonyOS 开发者中心平台中client\_id所绑定的证书指纹一致。当前Account Kit不支持自动签名，需要手动签名，参考[配置应用签名证书指纹](../harmonyos-guides/account-sign-fingerprints.md)。若使用自动签名，需勾选[关联注册应用](../harmonyos-guides/ide-signing.md#section20943184413328)，可以自动从HarmonyOS 开发者中心获取证书和APPID；未勾选会随机生成APPID，与真实的APPID不一致导致报错。需要重新申请profile，其中包含设备信息。
+   如果client\_id配置正确但仍报错1001502003，需检查应用签名证书的指纹是否与HarmonyOS 开发者中心平台中client\_id所绑定的证书指纹一致。当前Account Kit不支持自动签名，需要手动签名，参考[配置应用签名证书指纹](../harmonyos-guides/account-sign-fingerprints.md)。若使用自动签名，需勾选[关联注册应用](../doccenter-deveco-studio/ide-signing-auto.md#section6333421192714)，可以自动从HarmonyOS 开发者中心获取证书和APPID；未勾选会随机生成APPID，与真实的APPID不一致导致报错。需要重新申请profile，其中包含设备信息。
 4. 如果调用运动健康服务接口没有回调，或者出现报错如下，说明健康服务未进行初始化，调用其他接口前，需要先调用init方法初始化：healthStore.init(this.context)；具体可参考：[运动健康数据服务](../harmonyos-references/health-api-healthstore.md)。
 
    ```shell

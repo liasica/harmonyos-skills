@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-sheet-p
 title: 绑定半模态页面（bindSheet）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用弹窗 > 绑定模态页面 > 绑定半模态页面（bindSheet）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:15+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a6aff57a46948d7895a1646dc36cccf4a43c496521fa877a5ccfbac5db7e42e7
+scraped_at: 2026-12-25T07:59:23+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:e072fc03d75a427f93bb10989bbe797c19536046c83bb40e58ba24f299f5c071
 ---
 
 [半模态页面（bindSheet）](../harmonyos-references/ts-universal-attributes-sheet-transition.md#bindsheet)默认是模态形式的非全屏弹窗式交互页面，允许部分底层父视图可见，帮助用户在与半模态交互时保留其父视图环境。
@@ -29,6 +29,18 @@ content_hash: sha256:a6aff57a46948d7895a1646dc36cccf4a43c496521fa877a5ccfbac5db7
 | onAppear | () => void | 半模态页面显示（动画结束后）回调函数。 |
 | onWillDisappear | () => void | 半模态页面回退（动画开始前）回调函数。 |
 | onDisappear | () => void | 半模态页面回退（动画结束后）回调函数。 |
+
+## 不同窗口尺寸下支持的半模态形态
+
+不同窗口宽度与高度组合下，半模态支持的形态如下表所示。
+
+| 宽高比\窗口宽度 | <320vp | [320vp, 600vp) | [600vp, 840vp) | [840vp, 1440vp) | >=1440vp |
+| --- | --- | --- | --- | --- | --- |
+| >(9:7.2) | 支持样式：底部样式、全屏样式。  默认样式：底部样式。 | 支持样式：底部样式、全屏样式。  默认样式：底部样式。 | 支持样式：PC/2in1设备、Tablet设备支持全部样式，其他只支持底部样式。  默认样式：PC/2in1设备、Tablet设备默认为居中样式，其他默认为底部样式。  **说明：**  当$r('sys.string.ohos\_id\_sheet\_bottom')资源为“center”时，只支持设置底部样式。 | 支持样式：支持全部样式。  默认样式：当$r('sys.string.ohos\_id\_sheet\_bottom')资源值为“center”时，默认为居中样式，当$r('sys.string.ohos\_id\_sheet\_bottom')资源为“popup”时，默认为气泡样式。 | 支持样式：支持全部样式。  默认样式：气泡样式。 |
+| [9:7.2, 9:10.8] | 支持样式：底部样式、全屏样式。  默认样式：底部样式。 | 支持样式：底部样式、全屏样式。  默认样式：底部样式。 | 支持样式：支持全部样式。  默认样式：居中样式。 | 支持样式：支持全部样式。  默认样式：气泡样式。 | 支持样式：支持全部样式。  默认样式：气泡样式。 |
+| <(9:10.8) | 支持样式：底部样式、全屏样式。  默认样式：底部样式。 | 支持样式：底部样式、全屏样式。  默认样式：底部样式。 | 支持样式：支持全部样式。  默认样式：居中样式。 | 支持样式：支持全部样式。  默认样式：气泡样式。 | 支持样式：支持全部样式。  默认样式：气泡样式。 |
+
+半模态通过设置[preferType](../harmonyos-references/ts-universal-attributes-sheet-transition.md#sheetoptions)指定弹窗样式，例如设置BOTTOM为底部弹窗，具体示例及效果请参考[示例1](../harmonyos-references/ts-universal-attributes-sheet-transition.md#示例1不同高度的半模态弹窗)；设置CENTER为居中弹窗；设置POPUP为气泡弹窗；设置SIDE为侧边弹窗，具体示例及效果请参考[示例8](../harmonyos-references/ts-universal-attributes-sheet-transition.md#示例8半模态side侧边样式)；设置CONTENT\_COVER为全屏弹窗，具体示例及效果请参考[示例9](../harmonyos-references/ts-universal-attributes-sheet-transition.md#示例9半模态contentcover全屏样式)。
 
 ## 使用嵌套滚动交互
 
@@ -119,9 +131,9 @@ struct SheetDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/BPekRcaCQq-tHnzAITVtgg/zh-cn_image_0000002838483569.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=1113849B8B3039A715297E66ADC8F3DD0FDC16FD495129CF1B7A25A5FFB10037)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/a4_bsM4VTda3Vydgb1P_8g/zh-cn_image_0000002840744633.png?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=65A39292703E1604761675292EEB1DDF81590C21BEB53DA787EE99B395F20223)
 
-## 二次确认能力
+## 设置是否关闭半模态弹窗
 
 推荐使用onWillDismiss，此接口支持在回调中处理二次确认，或自定义关闭行为。
 
@@ -201,7 +213,7 @@ struct OnWillDismiss_Dismiss {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/HXyWmXItTnCz-JSaWAV7Iw/zh-cn_image_0000002810363640.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=B81A79B6847BDC43D96E2C40D997CA25024936D01A3BEFF8A171A817F087F25B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/TLrc8JO5RH-9-11So7GcGg/zh-cn_image_0000002840624641.png?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6BF0201E7220B441133DF442CEAE6003251D9E7E058B2A6280058DACB736C27)
 
 ## 屏蔽部分关闭行为
 
@@ -235,12 +247,12 @@ onWillSpringBackWhenDismiss: ((SpringBackAction: SpringBackAction) => {
 }),
 ```
 
-## 半模态支持避让中轴
+## 设置半模态避让中轴
 
-半模态从API version 14开始支持中轴避让，当前在2in1设备默认开启（仅窗口处于瀑布模式时产生避让）中轴避让能力，且在2in1设备默认避让区域为上半屏。开发者可以通过[SheetOptions](../harmonyos-references/ts-universal-attributes-sheet-transition.md#sheetoptions)的enableHoverMode主动设置是否避让中轴，及[SheetOptions](../harmonyos-references/ts-universal-attributes-sheet-transition.md#sheetoptions)的hoverModeArea设置避让中轴后显示区域。
+半模态从API version 14开始支持中轴避让，当前在PC/2in1设备默认开启（仅窗口处于瀑布模式时产生避让）中轴避让能力，且在PC/2in1设备默认避让区域为上半屏。开发者可以通过[SheetOptions](../harmonyos-references/ts-universal-attributes-sheet-transition.md#sheetoptions)的enableHoverMode主动设置是否避让中轴，及[SheetOptions](../harmonyos-references/ts-universal-attributes-sheet-transition.md#sheetoptions)的hoverModeArea设置避让中轴后显示区域。
 
 * 半模态中轴避让不支持控件子窗能力，[SheetOptions](../harmonyos-references/ts-universal-attributes-sheet-transition.md#sheetoptions)中的showInSubWindow为true的场景。
-* 2in1设备上需同时满足窗口处于瀑布模式才会产生避让。
+* PC/2in1设备上需同时满足窗口处于瀑布模式才会产生避让。
 
 完整示例代码如下：
 
@@ -307,4 +319,4 @@ struct SheetTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/wMYpilABQ8e2-J_XXyQqnA/zh-cn_image_0000002838523539.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AD8FD2152B34835C8A41FFEF7FFD45BC7C56A29FEC6400D798A21E018E4A96C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Gb-qYIhkTMK8gxOooO2Ykg/zh-cn_image_0000002812584788.png?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=60319A544ABA0B896B0DB11906E8EA568E33443F8DF5A7E26485F55AF0B7288E)

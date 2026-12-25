@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-pdf-3
 title: 在预览模式下，如何一键删除所有PDF标注
 breadcrumb: FAQ > 应用服务开发 > PDF文档解析服务（PDF Kit） > 在预览模式下，如何一键删除所有PDF标注
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:47+08:00
-doc_updated_at: 2026-06-26
+scraped_at: 2026-12-25T08:08:05+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:3f0c4380d9a81d28aa5728c09fc1f137eb24a466fde5a4e10942ee2d86ad66fd
 ---
 

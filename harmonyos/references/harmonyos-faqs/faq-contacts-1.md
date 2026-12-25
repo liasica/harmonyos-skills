@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-contacts-1
 title: 如何实现联系人管理功能
 breadcrumb: FAQ > 应用服务开发 > 联系人服务（Contacts Kit） > 如何实现联系人管理功能
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:48+08:00
-doc_updated_at: 2026-06-26
+scraped_at: 2026-12-25T08:08:09+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:be3bb538d5f02240af524424d55570fe73e577e5264e0e376584290206516e50
 ---
 

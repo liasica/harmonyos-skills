@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/liveview-kit-fa
 title: 实况窗场景申请接入与显示同步问题排查
 breadcrumb: FAQ > 应用服务开发 > 实况视图服务（Live View Kit） > 常见问题 > 实况窗场景申请接入与显示同步问题排查
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:10:01+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:08dfce5ca22dc336b03dbc7db28c4034c2ec2df03d937267ed57f9510c802b99
+scraped_at: 2026-12-25T08:08:10+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:bb0f375e681befb1a3c88f3958a6b984f5a72464674cd2dcb3083ee4d05110a7
 ---
 
 **Q：实况窗有哪些支持对接的场景？以及如何申请？**
 
 **A**：具体说明如下：
 
-1. [Live View Kit（实况窗服务）](../harmonyos-guides/liveview-introduction.md)支持应用将订单或者服务的实时状态信息变化在设备的关键界面展示，并对展示信息的生命周期、用户界面UI效果等进行管理。实况窗目前为Beta阶段，优先对满足场景准入原则和适用范围的应用开放申请。[实况窗支持对接的场景](../harmonyos-guides/liveview-introduction.md#实况窗支持对接的场景)主要有出行打车、即时配送、运动锻炼、导航等。
+1. [Live View Kit（实况窗服务）](../harmonyos-guides/liveview-introduction.md)支持应用将订单或者服务的实时状态信息变化在设备的关键界面展示，并对展示信息的生命周期、用户界面UI效果等进行管理。实况窗目前为Beta阶段，优先对满足场景准入原则和适用范围的应用开放申请。[实况窗支持对接的场景](../harmonyos-guides/liveview-introduction.md#实况窗支持对接的场景)主要有出行打车、即时配送、运动锻炼、导航、课程提醒等。
 2. 实况窗权益需要开发者根据业务场景，同时满足[实况窗设计规范](../harmonyos-guides/liveview-design-formula.md)，在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)申请，具体申请方法参考[申请实况窗正式权限](../harmonyos-guides/liveview-formal-authority.md)。
 
 **Q：实况窗参考demo图片改为网络加载，实况窗不弹出来是什么原因？实况窗消息由服务器下发后，端上能够先拦截处理后再显示吗？实况窗在通知栏未展示出来，并且进入设置→应用和元服务→详情→实况窗开关也看不到，这是为什么？推送实况窗需要企业账号吗？**

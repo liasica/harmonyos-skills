@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 关闭数字盾服务
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 数字盾服务 > 数字盾密码管理 > 关闭数字盾服务
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:41+08:00
+scraped_at: 2026-12-25T07:59:44+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:af789131c8757fd7ddecbf93612805e4791a1a497369630be30f3da9ac034019
+content_hash: sha256:1b51346382fa2350dbf584a4bdb47fb412f45ca3269932a43168348e1026b1f0
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:af789131c8757fd7ddecbf93612805e4791a1a497369630be30f3da9ac0
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/y8kSmX3PThejh8AoIURx4Q/zh-cn_image_0000002810524236.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B3087F9DF0E95CA013D41352454A5A956A50A19D8E41B4034E62A8C1784BF47)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/zFzIBccmQ2a20Ds-OvdNhw/zh-cn_image_0000002812745386.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235944Z&HW-CC-Expire=31536000000&HW-CC-Sign=C819A948E5373B679A69EEC7583FDC23801E8D92E5031425C13C21BA5AA219D5)
 
 当不需要密码认证进行关闭数字盾申请时，则无需和Universal Keystore Kit交互，使用随机生成的challenge完成关闭数字盾操作。
 
@@ -34,7 +34,7 @@ content_hash: sha256:af789131c8757fd7ddecbf93612805e4791a1a497369630be30f3da9ac0
 
 如图为需要进行密码认证的方式关闭数字盾服务时对应的TUI界面示例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/D3-gEyjnRIm4p0KvxAo6UQ/zh-cn_image_0000002838484169.png?HW-CC-KV=V1&HW-CC-Date=20261218T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C9DB94501DCCA05433085DD6E588525AA77180E80BF82F5AD3C06055DF1781E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/zY_i92mWQ1GE_JqCsd2jrg/zh-cn_image_0000002840745231.png?HW-CC-KV=V1&HW-CC-Date=20261224T235944Z&HW-CC-Expire=31536000000&HW-CC-Sign=10B4AFB8C622D370086662A83BE0875F94D25EC9DF459A80452AA8A52871F108)
 
 ## 开发步骤
 

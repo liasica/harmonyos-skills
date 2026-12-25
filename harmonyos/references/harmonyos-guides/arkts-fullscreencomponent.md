@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-fullscr
 title: 全屏启动元服务 (FullScreenLaunchComponent)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > UI系统场景化能力 > 嵌入式组件 > 全屏启动元服务 (FullScreenLaunchComponent)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:19+08:00
+scraped_at: 2026-12-25T07:59:26+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:f1659e26ece8f94802af6d8e2f56adeaca29692a1f1f86089df30faf9cf002d4
+content_hash: sha256:7a425bf861be6d4bf64d318125c0fc56446c2d9e7c53d84fcbe2c2434961ec1b
 ---
 
 FullScreenLaunchComponent允许开发者以全屏方式拉起元服务，使得应用能够提供更友好的用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/uMa5ndWURWOCmVFVW8aVkA/zh-cn_image_0000002810523824.png?HW-CC-KV=V1&HW-CC-Date=20261218T232718Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACE51532D776096EFEBF29A30CFB30CB1F0AC33F1ECA2955E80EB4AC878F248C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/zucpS3eGTiGddzx2Njs7tw/zh-cn_image_0000002812744974.png?HW-CC-KV=V1&HW-CC-Date=20261224T235925Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFAC4509065D880385D1DCF6DBA9C183F549BB2B03AE70B8F744F2F271AE223B)
 
 ## 基本概念
 
@@ -27,7 +27,7 @@ FullScreenLaunchComponent提供的一种全屏启动元服务的能力。需要�
 
 跳出式运行元服务是指，非组件化的方式拉起EmbeddableUIAbility，交互体验接近独立窗口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/1zgCqtmpTTCOkaZ-VHOPPA/zh-cn_image_0000002838483757.png?HW-CC-KV=V1&HW-CC-Date=20261218T232718Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB8FD48CC8B9797152CF85F925666BAE17A2F3ECCD5E2E52A9742CB303F8DF92)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/zd5JrZd-TGGXnIzxM5maZA/zh-cn_image_0000002840744819.png?HW-CC-KV=V1&HW-CC-Date=20261224T235925Z&HW-CC-Expire=31536000000&HW-CC-Sign=8514ACE36F1DB6E09D110DD416D039427BCDB60B891B5FB4E23BA50CD12DBF2F)
 
 ## 能力范围
 

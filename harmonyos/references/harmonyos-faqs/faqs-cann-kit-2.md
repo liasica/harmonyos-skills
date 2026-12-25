@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-cann-kit-2
 title: 使用OMG工具将ONNX模型转换为OM离线模型报错
 breadcrumb: FAQ > AI功能开发 > 计算平台 > CANN异构计算框架（CANN Kit） > 使用OMG工具将ONNX模型转换为OM离线模型报错
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:55:00+08:00
-doc_updated_at: 2026-07-30
+scraped_at: 2026-12-25T08:08:35+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:a75d4d4aaf3d9b6a80650b198090ab914caee08d351a7c71582a5820f1719550
 ---
 

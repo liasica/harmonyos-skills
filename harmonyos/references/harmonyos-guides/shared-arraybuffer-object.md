@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/shared-arrayb
 title: SharedArrayBuffer对象
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS并发 > 并发线程间通信 > 线程间通信对象 > SharedArrayBuffer对象
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:05+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:9109d9f210673f6982e05d929e14ca4f412959d4760b4d3150340de9de0840fb
+scraped_at: 2026-12-25T07:59:13+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:0e7cf68f3f48d2e868f5977f007775185adbb60c87c5028f025dee2ba067f45c
 ---
 
 SharedArrayBuffer内部包含一块Native内存，其JS对象壳被分配在虚拟机本地堆（LocalHeap）。支持跨并发实例间共享Native内存，但是对共享Native内存的访问及修改需要采用Atomics类，防止数据竞争。SharedArrayBuffer可用于多个并发实例间的状态或数据共享。通信过程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/Fap9NPQZRmqZ4C3EzhhFFA/zh-cn_image_0000002838522919.png?HW-CC-KV=V1&HW-CC-Date=20261218T232704Z&HW-CC-Expire=31536000000&HW-CC-Sign=8171EED58F9684C1392D39427830C63EA79D959357EE26CCE4E8BB6B9713014A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/LBP3A2HZQeuHIpLkDCRSJg/zh-cn_image_0000002812584170.png?HW-CC-KV=V1&HW-CC-Date=20261224T235913Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB309F9A1690E0B42E3A0581EBC69BD5F321CD85826B05EBE23FE66A641EE25A)
 
 ## 使用示例
 

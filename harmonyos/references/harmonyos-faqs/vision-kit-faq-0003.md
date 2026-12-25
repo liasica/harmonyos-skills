@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/vision-kit-faq-
 title: 视觉服务文档识别与表格提取常见问题
 breadcrumb: FAQ > AI功能开发 > 机器学习 > 场景化视觉（Vision） > 常见问题 > 视觉服务文档识别与表格提取常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:10:26+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:c524ea2aa371fc1c26fceb27951c486f6df8af2f24759edffbafa316cdf3de5f
+scraped_at: 2026-12-25T08:08:33+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:7a075542672127693567fdc1991a7097b9bf8b6a60b0d558f0a3a8486e8f8d5c
 ---
 
 **Q：参考官方文档Vision Kit（场景化视觉服务）的[开发实例](../harmonyos-guides/vision-documentscanner.md#开发实例)，支持识别的文件类型配置了表格类型，生成的文件格式设置为JPEG格式，手机扫描表格后未生成EXCEL格式文档，如何解决？**
@@ -73,3 +73,11 @@ struct DocScanPage {
 **Q：如何检测设备是否支持表格提取功能？**
 
 **A：**调用[DocumentScannerController](../harmonyos-references/vision-document-scanner.md#documentscannercontroller)的[isSheetDetectionSupported](../harmonyos-references/vision-document-scanner.md#issheetdetectionsupported)方法检测当前设备是否支持表格提取。若返回false，则当前设备不支持表格提取功能，无法生成Excel格式文档。文档扫描控件仅支持手机和平板设备。
+
+**Q：应用接入文档扫描控件[DocumentScanner](../harmonyos-references/vision-document-scanner.md)后，扫描页偶尔加载不出来、界面一片白，如何解决？**
+
+**A**：根据[文档扫描开发指导](../harmonyos-guides/vision-documentscanner.md)的约束与限制，文档扫描控件不允许被其他组件或窗口遮挡，扫描页面上叠加半透明引导遮罩、悬浮按钮、Dialog等，都会导致底层[UIExtensionAbility](../harmonyos-references/js-apis-app-ability-uiextensionability.md)加载失败、界面一片白。扫描页保持控件区域干净即可。控件仅支持手机和平板设备，接入前可用[canIUse](../harmonyos-references/js-apis-syscap.md)('SystemCapability.AI.Component.DocScan')兜底校验设备是否支持。
+
+**Q：文档扫描控件扫描完成、点击“完成”按钮后，onResult回调一直不触发、扫描结果拿不到，如何解决？**
+
+**A**：文档扫描控件底层是[UIExtensionAbility](../harmonyos-references/js-apis-app-ability-uiextensionability.md)，承载控件的页面一旦从导航栈pop，UIExtensionAbility会跟着销毁，[onResult](../harmonyos-references/vision-document-scanner.md)回调随之丢失。点击“完成”按钮的瞬间如果业务侧立即pop()，就会出现收不到结果的情况。正确做法是把退页动作放进onResult回调里，拿到uris处理完再退。code为-1表示用户主动取消（无结果返回），不是异常，可以在这个分支执行退页。onResult返回的uris是临时文件，需要立即复制进应用沙箱，否则下次启动文件就失效了。saveType可区分结果是JPG/PDF还是表格的Excel，DOC和SHEET的保存选项互相独立。

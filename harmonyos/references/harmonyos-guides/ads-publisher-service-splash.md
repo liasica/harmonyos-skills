@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ads-publisher
 title: 开屏广告
 breadcrumb: 指南 > 应用服务 > Ads Kit（广告服务） > 流量变现服务开发 > 开屏广告
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:29+08:00
+scraped_at: 2026-12-25T08:00:24+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:e97f095ef0d62ccb7da8a9d270bda10a3507e05b3ddb7482ca09e392c1f8102b
+content_hash: sha256:711c72305f1553cc8e2dcfee2d1616fceaa60da1119923b06923d5b085111cc9
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:e97f095ef0d62ccb7da8a9d270bda10a3507e05b3ddb7482ca09e392c1f
 
 开屏广告分为全屏开屏广告、半屏开屏广告，其中全屏开屏广告展示形式为广告铺满整个页面；半屏开屏广告展示形式会根据媒体页面自定义布局渲染广告、icon和版权信息，一般情况下建议将icon和版权信息展示在广告下方。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/ucO2TZzGSsqzgJr9Q2oAiQ/zh-cn_image_0000002810364740.png?HW-CC-KV=V1&HW-CC-Date=20261218T232828Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A308B6C3F90DA56F24DB4F98815B31E8C7CE9B22917B0F5298F8EC7A6D8580B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/mXOqlM_BStWVr76aIpQT9g/zh-cn_image_0000002840625741.png?HW-CC-KV=V1&HW-CC-Date=20261225T000023Z&HW-CC-Expire=31536000000&HW-CC-Sign=E68AC074C92E6F96A873C7D5EC5E34D8957D62F4E0924E43EE62FFE278F783C2)
 
 ## 约束与限制
 

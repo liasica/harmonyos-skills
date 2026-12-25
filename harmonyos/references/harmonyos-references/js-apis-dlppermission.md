@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.dlpPermission (数据防泄露)"
 breadcrumb: API参考 > 系统 > 安全 > Data Protection Kit（数据保护服务） > ArkTS API > @ohos.dlpPermission (数据防泄露)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:32:11+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:bb67a1e11aa32efbe6b88926af66bf4b22eaf00adbc983915849cb89cdee2ddb
+scraped_at: 2026-12-25T08:03:28+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:97523b0a8f5a982833683dde0870690df52e398edff3835c050cf68dbb2faea0
 ---
 
 数据防泄露（Data Loss Prevention，简称为DLP）是系统级的数据防泄露解决方案，提供跨设备文件的权限管理、加密存储、授权访问等能力。DLP通过加密技术对敏感文件进行保护，生成.dlp格式的加密文件。当打开DLP文件时，系统会自动创建隔离的DLP沙箱环境，确保文件内容不会泄露到非授权环境。企业级DLP文件支持细粒度的权限控制，包括查看、编辑、复制、打印、截屏等操作权限的管理。
@@ -49,7 +49,7 @@ content_hash: sha256:bb67a1e11aa32efbe6b88926af66bf4b22eaf00adbc983915849cb89cde
 
 * **DlpConnManager**：是数据防泄露系统的核心管理类，在SA（System Ability）中注册或注销回调能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/7ESY9JcLS069TvJu5aC2ig/zh-cn_image_0000002838486605.png?HW-CC-KV=V1&HW-CC-Date=20261218T233209Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D844C4C122E6191F7B495CC88B76A78301FB64E7D63B75F63E1BC104A5F3BAA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/JxQ_JAKYTLeJztZOXAwk5g/zh-cn_image_0000002840747683.png?HW-CC-KV=V1&HW-CC-Date=20261225T000327Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF760921422E30E3543D03B1CBC7F278F4FCFFD66CB34181877346E742C0ABB0)
 
 ## API组合使用关系说明
 
@@ -837,7 +837,7 @@ getRetentionSandboxList(bundleName: string, callback: AsyncCallback<Array<Retent
 ```ts
 import { dlpPermission } from '@kit.DataProtectionKit';
 
-dlpPermission.getRetentionSandboxList('bundleName', (err, sandboxList) => {
+dlpPermission.getRetentionSandboxList('com.example.app', (err, sandboxList) => {
   if (err) {
     console.error(`Failed to get retention sandbox list. Code: ${err.code}, message: ${err.message}`);
   } else {
@@ -1196,7 +1196,7 @@ import { dlpPermission } from '@kit.DataProtectionKit';
 dlpPermission.isDLPFeatureProvided().then((isFeatureProvided) => { // 查询当前系统是否提供加密保护特性。
   console.info('isFeatureProvided', JSON.stringify(isFeatureProvided));
 }).catch((err: BusinessError) => {
-  console.error(`Failed to check if DLP feature is provided. Code: ${(err as BusinessError).code}, message: ${(err as BusinessError).message}`);
+  console.error(`Failed to check if DLP feature is provided. Code: ${err.code}, message: ${err.message}`);
 });
 ```
 

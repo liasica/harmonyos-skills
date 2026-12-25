@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-habit
 title: 接入方案
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 习惯推荐方案 > 接入方案
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:59+08:00
+scraped_at: 2026-12-25T08:00:49+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:9006a435c31c23efa55e31f767198e638c3fce49da6bc01ce2b41e12705c7da0
+content_hash: sha256:2f76de5590bd3f476193288b0a2431d13db427dc63c5e665ebedde16eb5e083a
 ---
 
 ## 方案概述
 
 当用户在应用/元服务内使用功能时，开发者需要按照标准意图Schema向系统共享行为数据，并支持意图调用（空调用与传参调用），以实现用户点击模板卡后跳转回对应页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/EnrQB_XuSr-zLUqI9xbd1g/zh-cn_image_0000002838485239.png?HW-CC-KV=V1&HW-CC-Date=20261218T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAD60A406043807F3F7A43ADD1D88A592E3E2B5EAA6BD1D817C6725C18E7958D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/0o0btArkSL-HsU3JddDmLg/zh-cn_image_0000002840746303.png?HW-CC-KV=V1&HW-CC-Date=20261225T000049Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F2951E3EF41D84FF88435C523A7F20B3CB27FF92B196A62BAC950BA18245E5F)
 
 ## 意图注册
 

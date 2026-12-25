@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.arkui.shape (形状)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.shape (形状)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:24+08:00
+scraped_at: 2026-12-25T08:01:59+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:b9c669a1bfa5aafd3ee7c7fe5b48b59f0f173774396f530b98a82e238dc18e6f
+content_hash: sha256:b7f2dedb64b51353401dec53787b432e8a46846e45cd09f26952426ddb251125
 ---
 
 @ohos.arkui.shape模块提供了CircleShape、EllipseShape、PathShape、RectShape等多种形状定义，用于在[clipShape](ts-universal-attributes-sharp-clipping.md#clipshape12)和[maskShape](ts-universal-attributes-sharp-clipping.md#maskshape12)接口中传入对应的形状，实现对组件的裁剪和遮罩效果。适用于需要将组件裁剪为圆形、椭圆、矩形等特定形状，或通过形状遮罩实现视觉效果的场景，如头像裁剪、图标遮罩等。
@@ -526,4 +526,4 @@ struct ShapeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/t9XU-W9eQJqnPFopXy-4Tg/zh-cn_image_0000002838525349.png?HW-CC-KV=V1&HW-CC-Date=20261218T233023Z&HW-CC-Expire=31536000000&HW-CC-Sign=F62AA3A625B22430C9A450A174A5F378F0AAEC89F4B56CCD2EFAE458053DF6EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/wgjgepExStO2dp3yHqqLQQ/zh-cn_image_0000002812586596.png?HW-CC-KV=V1&HW-CC-Date=20261225T000159Z&HW-CC-Expire=31536000000&HW-CC-Sign=844303853C25DA72DF13D95FB2F5391F3FD52DCB8630E9758FAD4390736D0E58)

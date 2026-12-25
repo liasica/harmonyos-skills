@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-user-de
 title: 自定义绘制
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (基于NDK构建UI) > 使用自定义能力 > 自定义绘制
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:20+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:1396afbc20e9a4852fcc3f34a35b615af7b523cbd10ec1f9541e76061fc3c37e
+scraped_at: 2026-12-25T07:59:27+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:7420b6e8ed863be8bfc6fd7557a1cb25264c07e11e2b0928f03527749e0805ec
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ content_hash: sha256:1396afbc20e9a4852fcc3f34a35b615af7b523cbd10ec1f9541e76061fc
 
 自定义绘制提供了五个绘制层级，从低到高依次为：内容背景层（drawBehind）、内容层（drawContent）、内容前景层（drawFront）、前景层（drawForeground）和浮层（drawOverlay）。开发者可以根据需求选择合适的层级进行绘制。自定义绘制层级图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/qLf8u6H8QUyoqK7SrlfqNg/zh-cn_image_0000002810523786.png?HW-CC-KV=V1&HW-CC-Date=20261218T232720Z&HW-CC-Expire=31536000000&HW-CC-Sign=47CCEA7A5362B650E66D3F8DAB8DF5FA4A8D1218B7E2F9ACED2C9366430D37BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/wsZ6s4hVThKyc9hYXhQV_g/zh-cn_image_0000002812744938.png?HW-CC-KV=V1&HW-CC-Date=20261224T235926Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3013E526E7BC2F8BCE5AE920B6531610CE3992745FCC278C907B99F17EFFD71)
 
 开发者可以通过注册相应的事件类型来实现不同层级的自定义绘制，不同层级对应的枚举如下，NDK接口支持的事件类型范围请参考[ArkUI\_NodeCustomEventType](../harmonyos-references/capi-native-node-node-attributes-custom-attributes-h.md#arkui_nodecustomeventtype)枚举值。
 
@@ -38,7 +38,7 @@ content_hash: sha256:1396afbc20e9a4852fcc3f34a35b615af7b523cbd10ec1f9541e76061fc
 
 以下场景基于[接入ArkTS页面](ndk-access-the-arkts-page.md)章节，创建前置工程。内容绘制的完整示例请参考[NativeDrawPageSample](https://gitcode.com/HarmonyOS_Samples/guide-snippets/tree/master/ArkUISample/NativeType/NativeDrawPageSample)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/2oy_-Bx8T4mh-edkFEo54w/zh-cn_image_0000002838483773.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232720Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD63E1296EA44D9699AAB169949ADF510D3A2F5468EF70C3C67B527FF9891F75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/TBemLWKBS0CCe-GcMvEf4w/zh-cn_image_0000002840744835.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235926Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2051A754F60DD763AA01C4D02B4F337B57C1E94B96228BAB405E8346C826AF5)
 
 1. 通过[ArkUI\_NativeNodeAPI\_1](../harmonyos-references/capi-arkui-nativemodule-arkui-nativenodeapi-1.md)的[createNode](../harmonyos-references/capi-arkui-nativemodule-arkui-nativenodeapi-1.md#createnode)接口，传入[ArkUI\_NodeType](../harmonyos-references/capi-native-node-h.md#arkui_nodetype)中的ARKUI\_NODE\_CUSTOM枚举值创建自定义节点。
 
@@ -57,7 +57,7 @@ content_hash: sha256:1396afbc20e9a4852fcc3f34a35b615af7b523cbd10ec1f9541e76061fc
    A *a = new A;
    a->node = customNode;
    // ...
-   nodeAPI->registerNodeCustomEvent(customNode, ARKUI_NODE_CUSTOM_EVENT_ON_FOREGROUND_DRAW, 1, a);
+   nodeAPI->registerNodeCustomEvent(customNode, ARKUI_NODE_CUSTOM_EVENT_ON_DRAW, 1, a);
    // 事件回调函数的编写
    nodeAPI->registerNodeCustomEventReceiver([](ArkUI_NodeCustomEvent *event) {
        // 事件回调函数逻辑
@@ -101,7 +101,7 @@ content_hash: sha256:1396afbc20e9a4852fcc3f34a35b615af7b523cbd10ec1f9541e76061fc
 
 以下示例创建了一个自定义绘制组件，实现自定义矩形绘制、自定义绘制内容前景层和内容背景层，并支持使用[自定义布局容器](ndk-build-custom-components.md#自定义布局容器)进行布局排布。完整示例请参考[NativeNodeUtilsSample](https://gitcode.com/HarmonyOS_Samples/guide-snippets/tree/master/ArkUISample/NativeType/NativeNodeUtilsSample)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/v27gA3bQSsKIW6j2TEVjvg/zh-cn_image_0000002810363846.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232720Z&HW-CC-Expire=31536000000&HW-CC-Sign=779B64418F3C682BE2932333076480271356A3F05C42E8AA3BA9EB23DE410967)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/HmViQjZbRmuoynwFufFz4w/zh-cn_image_0000002840624843.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235926Z&HW-CC-Expire=31536000000&HW-CC-Sign=2422D2FC9B9497C90D04146C827DAE381BAE6094F31BD21ECB0989B7D5D98113)
 
 图中深蓝矩形为drawFront内容前景层，浅蓝色矩形为drawContent内容层，白色矩形为drawBehind内容背景层。三层的叠加关系用于验证多层级绘制顺序是否符合预期。
 
@@ -388,11 +388,11 @@ content_hash: sha256:1396afbc20e9a4852fcc3f34a35b615af7b523cbd10ec1f9541e76061fc
 
 未添加消息蒙层，没有前景层叠加星标装饰效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/aRPmGdz3T66UhEd9mh_4LA/zh-cn_image_0000002838523743.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232720Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2C98F1E975C9D26DE7CF8CE4F39A1CD75605E9BFA4DB63B68BADA218FF1BB7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/4YFM3CRYRBO4OGs86D5j7g/zh-cn_image_0000002812584990.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235926Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECDAD4F5FCA4E595458DBA70E53B4EF74C30C53ED43EF98B4B22ECAD411F9BBB)
 
 添加消息蒙层，添加后有前景层叠加星标装饰效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/GgV1_Mr2R1C-ZxUt-Xj2cQ/zh-cn_image_0000002810523842.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232720Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB6AA93F0A80A967232B25B526BBFEAEC3AEF499CC39A4F6670AD6B9022CC044)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/yJ7r9csxRdGxLFcPZFB48A/zh-cn_image_0000002812744992.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235926Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0646B71D7EFC0E17FE0C870A1CC1B3065E6F569496095354500C2E8FE2010A9)
 
 1. 按照[多层级绘制示例](arkts-user-defined-draw.md#多层级绘制示例)章节准备前置工程。
 2. 创建消息蒙层组件封装对象。

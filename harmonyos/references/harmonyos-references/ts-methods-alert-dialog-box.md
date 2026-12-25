@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-method
 title: 警告弹窗 (AlertDialog)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 弹窗 > 警告弹窗 (AlertDialog)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:59+08:00
+scraped_at: 2026-12-25T08:02:28+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:d8b1d886f7e2185f8dd6ad4a0977f13128288c02ed00efb172645b450152b08f
+content_hash: sha256:824619292bd31484e81fe2b5325286a69c0d2ee6310b2476755a1f4a17589c42
 ---
 
 显示警告弹窗组件，可设置文本内容与响应回调。
@@ -436,7 +436,7 @@ struct AlertDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/uFnIBvs0QRyX-iuKkD1I8A/zh-cn_image_0000002838486071.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233058Z&HW-CC-Expire=31536000000&HW-CC-Sign=4536F04CCF70DFF91EA667F1AF5E80590D2CAAF2DE6A56BE6DEC131EB883B371)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/6wcaBLfXR8O8XGazasOh3g/zh-cn_image_0000002840747149.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=80C477589C698EE83F8C6862B6F3BE37E48197C049FC502BDA9B51AFD6382BC7)
 
 ### 示例2（可在主窗外弹出的弹窗）
 
@@ -506,7 +506,7 @@ struct AlertDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/YQn4-NMlRTCkUGKRXGOxng/zh-cn_image_0000002810366144.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233058Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7B1284EE45E756A73C1C5043C1D2F14371A1152369410F5B7AB6FE9690A4D33)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/tjatBQhWQoWLwJRwvbYmcQ/zh-cn_image_0000002840627159.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C2877094BE70EEA821E9672F04CCEB248B2C41956B5EB7A943E758F89AB5488)
 
 ### 示例3（设置弹窗的动画）
 
@@ -553,7 +553,7 @@ struct AlertDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/g1SSfY1zRY-GfbZEWAzGbQ/zh-cn_image_0000002838526043.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233058Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CC90D7421EFFE9D8B7211BAE52481C826650A7E79BD5EB49E6394BCF553083C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/22Lc8q3NRHqeDjsP6D-7vg/zh-cn_image_0000002812587304.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFCB992C1A2555BDB4B5CBBA870D6285F329D3CCE363706F09743D27E9B17B71)
 
 ### 示例4（设置弹窗的样式）
 
@@ -618,7 +618,7 @@ struct AlertDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/AqDhSZgMTHae31WMpzYMBg/zh-cn_image_0000002810526140.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233058Z&HW-CC-Expire=31536000000&HW-CC-Sign=45F20E99FADFE76D031DEDD9F504E00649C17768F912956CA704DE9A2231A12D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/QuBnsUx7RpufecIC_hlpsw/zh-cn_image_0000002812747308.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6F1BEC435154AA0DCDBF4A5076CFFF0A3ACBE226498A483EC36CCCA02422C1D)
 
 ### 示例5（悬停态弹窗）
 
@@ -670,7 +670,7 @@ struct AlertDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/kPKBzLzFTwSI5qDhfwdeMA/zh-cn_image_0000002838486073.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233058Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3DAE9DA972B6A2ECD08C23C6F7EFC005388AA23B2E4B42155E072D19A12CC3A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Ekums06aQ-GQy_eu8zRrTA/zh-cn_image_0000002840747151.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E931DDF8B2B4BDF4D17B1D4B280EC54AD83E1A7B7EE40D63FC5CE68E692B5B9)
 
 ### 示例6（弹窗生命周期）
 
@@ -726,7 +726,7 @@ struct AlertDialogLifecycleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/fAPT_jXFTtGhd-1NJui84w/zh-cn_image_0000002810366146.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233058Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DC7DBA89CA1C3C37BA71D8173624B5A6B4F7D623340105625D0AA23E92DFDD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/H-_MV6IJRTix_7TD4DbuEw/zh-cn_image_0000002840627161.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=F693B1E0F3B14A6E637D5AB08156F07BC111AFCACE98FE81F86BDB240A2CB54C)
 
 ### 示例7（自定义背景模糊效果参数）
 
@@ -777,7 +777,7 @@ struct AlertDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/soTrNyV8RdmxLExSgH5BCA/zh-cn_image_0000002838526045.png?HW-CC-KV=V1&HW-CC-Date=20261218T233058Z&HW-CC-Expire=31536000000&HW-CC-Sign=6921E2B3B5D074F2CB889E3106B8F6C373968C6FF1160FE04A48E2CE7A79643E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/v7v6vQFgRfGAeF12JzNSaA/zh-cn_image_0000002812587306.png?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CDD72C5D15A40A73843B0695405D6D0E8C659DD26259D79FAA3724B057B78D5)
 
 ### 示例8（自定义背景效果参数）
 
@@ -829,7 +829,7 @@ struct AlertDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/aEzMrgJxQxecIdqI696jgw/zh-cn_image_0000002810526142.png?HW-CC-KV=V1&HW-CC-Date=20261218T233058Z&HW-CC-Expire=31536000000&HW-CC-Sign=724974FAB1D247F9BCD2202E72EC70B948E8C41F8C9456C9FCFA88831AA3823C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/BXZx9xNaTpWnM3FFpJd0hA/zh-cn_image_0000002812747310.png?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=349CEFFD89A3AF5B1925D13AF9DAAD0E3D0C1D23B59408C4660704B14DCA62BC)
 
 ### 示例9（设置弹窗的沉浸光感效果）
 
@@ -882,8 +882,8 @@ struct AlertDialogExample {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/R6Bo6lFdQUmt8XCxC5tu7w/zh-cn_image_0000002838486075.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233058Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBC99010B1981FE71A859376AF539A20D8517AFAF87182D844F002092DCF1199)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/7QGcAnldRdulpkR8O230Lw/zh-cn_image_0000002840747153.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB60662521D81A229288F0B3BC9CDBBAF86B93329D51E2CAA69881C21DCC41DD)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/H0UWLf8PRbKZjO8MTlnsFw/zh-cn_image_0000002810366148.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233058Z&HW-CC-Expire=31536000000&HW-CC-Sign=43DAD9E5B168D4675D2A6DAA7F1A025F2BE1848440A463F1193C1A5F26C4DDBB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/I_kOSIrwQsyxLPVJLQ5Gvw/zh-cn_image_0000002840627163.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=36BD6D40C82D60C82A26DB0F1D0004C560D80E456F848F6F62A4403AC7B72DB9)

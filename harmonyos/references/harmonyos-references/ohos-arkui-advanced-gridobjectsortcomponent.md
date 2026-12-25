@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: GridObjectSortComponent
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > GridObjectSortComponent
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:03+08:00
+scraped_at: 2026-12-25T08:02:31+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:9f6a86dfa8480131a92b6c142ae1a604ef10e16919cf1b8b18931f38c34d4195
+content_hash: sha256:669f3c86f000df8f075a7301bcd8715135e0e6bee03d53f6f404f4480c523413
 ---
 
 网格对象排序组件，用于网格对象的编辑、拖动排序、新增和删除。
@@ -176,4 +176,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/G_nOkiA_QtO7TbNXrnA0DQ/zh-cn_image_0000002810366250.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233102Z&HW-CC-Expire=31536000000&HW-CC-Sign=17636D4FB003771DFD88994F404A858826F4007AB7399A5EA7B80E6851473C51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/AOPqh-OtS963tlDlOxmyyw/zh-cn_image_0000002840627267.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=65D27F24DDC83F9F2A12D7F926E5BDE6D3F045E85970B415C9B64743FE821D9B)

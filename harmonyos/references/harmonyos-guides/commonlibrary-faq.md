@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/commonlibrary
 title: 基础库常见问题
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS基础类库 > 基础库常见问题
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:47:31+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:7fde47dec8387806f73032b0f035acbee33be6b83cb25b789db35e09672a8a1f
+scraped_at: 2026-12-25T07:59:13+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:2ff3b3e2f9126b15654c497a6cfc0759fb6c0894e82b14bbbfec60ab328ccc32
 ---
 
 ## 解析大文件xml发生内存溢出（Out of Memory）
@@ -67,7 +67,7 @@ xmlCleanupParser();
 例如以下场景：
 
 ```ts
-export class testClass {
+export class TestClass {
     // 初始值设置为0
     private timeoutId: number = 0;
     private intervalId: number = 0;
@@ -84,7 +84,7 @@ export class testClass {
 
 重写globalThis.clearTimeout函数，实现在调用clearTimeout函数时打印调用栈，快速定位定时器是在哪里被删除的。
 
-调用顺序为先调用clearTimeout.ts文件中的test()函数，再调用TimerTest.ets文件中testClass类的clearAnimation()函数。
+调用顺序为先调用clearTimeout.ts文件中的test()函数，再调用TimerTest.ets文件中TestClass类的clearAnimation()函数。
 
 示例代码：
 
@@ -114,7 +114,7 @@ export function test() {
 ```ts
 // 自定义ets文件TimerTest.ets
 
-export class testClass {
+export class TestClass {
     // 初始值设置为0
     private timeoutId: number = 0;
     private intervalId: number = 0;
@@ -129,7 +129,7 @@ export class testClass {
 
 ```ts
 import { test } from './clearTimeout';
-import { testClass } from './TimerTest';
+import { TestClass } from './TimerTest';
 
 @Entry
 @Component
@@ -144,7 +144,7 @@ struct Index {
             .fontWeight(FontWeight.Bold)
             .onClick(() => {
                 test();
-                let testCase = new testClass();
+                let testCase = new TestClass();
                 testCase.clearAnimation();
                 this.message = 'success';
             })

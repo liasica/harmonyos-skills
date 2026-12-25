@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/push-kit-troubl
 title: 消息推送后手机未收到消息提示怎么处理
 breadcrumb: FAQ > 应用服务开发 > 消息推送服务（Push Kit） > 故障排查 > 消息推送后手机未收到消息提示怎么处理
 category: harmonyos-faqs
-scraped_at: 2026-12-17T09:27:41+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:0aaf1fdb618c83eb20d1bd010679e26c2a9852909d0bd558f5b50b496a6b983f
+scraped_at: 2026-12-25T08:08:13+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:39964fd817bcfdc5aecdd18095f9f854a8fb0443b97d35477329a194febed5d8
 ---
 
 ## 问题现象
@@ -55,18 +55,16 @@ content_hash: sha256:0aaf1fdb618c83eb20d1bd010679e26c2a9852909d0bd558f5b50b496a6
 
 * 当收到资讯营销类消息时，由于静默通知仅在通知中心展示，并不会弹框提示，需要去通知中心查看。通知中心如下图，可以查看对应消息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/iLBfZ3PUQwScHGD3XohV6g/zh-cn_image_0000002794653837.png?HW-CC-KV=V1&HW-CC-Date=20261217T012741Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1EBAA5C1DE413CF11C437EC67B3F7107DB04188682D398AF53B457D1B3D3ECD "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/-p-TdS4GTlq73qjgkCUNzA/zh-cn_image_0000002794653837.png?HW-CC-KV=V1&HW-CC-Date=20261225T000812Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C4BF324DC4B9C9B4B8C8E4845F9AF4AC5E1B8D8926DC169670F0C5FFA950624 "单击放大")
 * 若终端上的app手动关闭了消息提醒方式，终端收到消息不会有提醒，需要打开所需的提醒方式。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/mhyVAoSnSLm78eQRagXFJg/zh-cn_image_0000002794653841.png?HW-CC-KV=V1&HW-CC-Date=20261217T012741Z&HW-CC-Expire=31536000000&HW-CC-Sign=11F8070CE333947EA9BB86355D7F440AF5E711DB3C7E86541DA6D553A44BC4BF "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/WW3387G6TLyIFYv7p-fRLg/zh-cn_image_0000002794653841.png?HW-CC-KV=V1&HW-CC-Date=20261225T000812Z&HW-CC-Expire=31536000000&HW-CC-Sign=7825C2F1D04D1F548E6470CF3E8FA1107C3FD49A834A89BC854F4EB6AA5060F5 "单击放大")
 * 消息横幅不显示时，需引导用户开启横幅通知开关。横幅通知开关系统默认关闭，且不支持应用代码配置开启，只能由用户在设备的设置中手动开启。
 * 检查应用的"通知渠道（通知类别）开关"是否被关闭。进入设置>通知和状态栏>找到该应用，除确认顶部"允许通知"总开关外，展开下方"通知类别"列表，逐一确认各类别（尤其服务与通讯/Push相关渠道）开关均处于开启状态。"通知类别"属于独立的子开关，此前确认的应用级总开关不包含子开关。
 * 检查应用或三方SDK是否调用过pushService.turnOffPush()方法，该方法会设置不显示通知栏消息，端侧同样上报"通知栏开关关闭"回执。若存在调用记录，执行pushService.turnOnPush()恢复后重推验证。
 * 打开[HarmonyOS 开发者中心平台](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)，按查询路径：“开发与服务>增长>推送服务>自助分析”，在自助分析里面输入requestId和token，系统会自动分析消息推送失败的可能原因，注意requestId有效期为三天。
 
   也可能是Push token不是有效的token，建议您在应用启动时调用getToken()接口，若设备的Push Token发生变化，及时上报到您的应用服务器更新Push Token，以防由于Push Token失效导致收不到消息。
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/m8qLdGTuS2C_VbvFhX8KrA/zh-cn_image_0000002794573613.png?HW-CC-KV=V1&HW-CC-Date=20261217T012741Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EC57A2F9F72DF642B88C7281D46887E45C1559BAF8AAFAC222452F8374AE2F3 "单击放大")
 * 检查服务端发送请求时是否正确携带Authorization请求头，value为JWT格式字符串，是基于服务账号生成鉴权令牌。可参考：[请求体结构说明](../harmonyos-references/push-scenariozed-api-request-struct.md)。
 * [推送后台消息](../harmonyos-guides/push-background.md)用于内容不频繁更新的场景，不会显示通知、播放铃声或改变应用角标。终端设备接收到后台消息后，如果应用进程在前台则将消息内容传给应用；如果应用进程不在前台则缓存消息，等待应用启动后再传给应用。
 * 如果设备离线，Push Kit会缓存消息，待设备上线后，再将消息推送给设备。

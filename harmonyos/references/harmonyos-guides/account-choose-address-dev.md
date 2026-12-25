@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-choos
 title: 获取收货地址
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 获取华为账号用户信息 > 获取收货地址
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:27+08:00
+scraped_at: 2026-12-25T08:00:22+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:fcfc0a67e8e7732e495bc689ae553658cf716637366ba899e56b20ef07b30e1e
+content_hash: sha256:eb31383e561868a4421c4a156b032acf2be5c2d5075cd866a5a8b2e2fbd356a9
 ---
 
 ## 场景介绍
 
 当应用需要获取用户收货地址时，可使用Account Kit提供的获取收货地址的能力，引导用户添加或选择已有的收货地址，并最终获取用户的收货地址。以下对Account Kit提供的获取收货地址能力进行介绍，获取收货地址功能还可使用场景化控件[选择收货地址Button](scenario-fusion-button-ship-to.md)进行实现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/9M0iIrOGT5aBr-owdZ7Xag/zh-cn_image_0000002810364726.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=099F53FE52F00E52E2D474A5D2AED7D2C2EC19ACAB1662E84A055D70808D52F0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/OmyGkkZ5TtaDA8w2lvLoaQ/zh-cn_image_0000002840625727.png?HW-CC-KV=V1&HW-CC-Date=20261225T000022Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B795A957BCC6E2FCF9FA33607AD02329EA8FC593D7B70D2562B9100FE0AA807 "单击放大")
 
 ## 约束与限制
 
@@ -21,7 +21,7 @@ content_hash: sha256:fcfc0a67e8e7732e495bc689ae553658cf716637366ba899e56b20ef07b
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/UAFiTPoxQiGLD0B_SgTnOg/zh-cn_image_0000002838524623.png?HW-CC-KV=V1&HW-CC-Date=20261218T232827Z&HW-CC-Expire=31536000000&HW-CC-Sign=57F7766F28955D80703788CAAAE7A481BE3272EAF0B201BB162D95253D71FC82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/ZeLpfylbRBm-Pdlysi-8gA/zh-cn_image_0000002812585870.png?HW-CC-KV=V1&HW-CC-Date=20261225T000022Z&HW-CC-Expire=31536000000&HW-CC-Sign=B70AB08CAF722BA783BA0B3916C64963290D5FF0BC60C0DD417BCCF6EBE4E064)
 
 流程说明：
 

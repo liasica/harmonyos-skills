@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design
 title: MultiWindowEntryInAPP (应用内多窗)
 breadcrumb: API参考 > 应用框架 > UI Design Kit（UI设计套件） > ArkTS组件 > MultiWindowEntryInAPP (应用内多窗)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:32:04+08:00
+scraped_at: 2026-12-25T08:03:22+08:00
 doc_updated_at: 2026-10-14
-content_hash: sha256:d136a9f3d9de7d6122eabed09deb1e12ad8d5c38291fac2657de17e888759f5b
+content_hash: sha256:6335080c948c0747c297dd883f09ffc8693eb54e7a61785e47b54d9afda54f8c
 ---
 
 **说明** 
@@ -196,4 +196,4 @@ struct MultiWindowEntryInAPPTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/slfWMpgxToSwxtRHYxrmvg/zh-cn_image_0000002838526575.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233203Z&HW-CC-Expire=31536000000&HW-CC-Sign=04B1161652CE5F42B357B358C7B10781CD2F60F85C4179493F0AB5F1FD0A19DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/5s9swm7ERoap4gvKSHTeCQ/zh-cn_image_0000002812587836.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000322Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB3B04E4B6C1F7D86374234767A76D285D25E582178219E4EE998ADD38AA4A45)

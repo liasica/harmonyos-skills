@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: ArcListItem
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > ArcListItem
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:43+08:00
+scraped_at: 2026-12-25T08:02:15+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:652439434cbc00d9f8b2943298d4b0db93ba02866b87e81892ecd50490e464d5
+content_hash: sha256:c2b8f4b52b901ed7b9ba0ef3cb2120c5b367bb63e778e27a4cabc651cddf0de0
 ---
 
 用于展示弧形列表的子组件，必须配合[ArcList](ts-container-arclist.md)使用。
@@ -144,4 +144,4 @@ struct ArcListItemExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/GQpUvb8wSYmk0MBRiX4hvA/zh-cn_image_0000002810365710.png?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F32C0EA5EABA7383E8CD1B3290816F0765AA14FFA9B30BA5A6B6979971EF31C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/T7tFy7ahTNOW5L72rcqPgA/zh-cn_image_0000002840626717.png?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=E223D9BE3FE9E9C1D5760EA5B764CAF5E83C2510B3036F512EBDF33F5402C22F)

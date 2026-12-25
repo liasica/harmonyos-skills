@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: URL检测
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 安全检测 > URL检测
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:41+08:00
+scraped_at: 2026-12-25T07:59:43+08:00
 doc_updated_at: 2026-10-30
-content_hash: sha256:79e270c216767fb39367f3aadd7875eb398cc8274e2de8e04fb0d011d1cf3d57
+content_hash: sha256:69c883d11feadd2229d95a3f64e081cd8999884088a51315a843936065c1621d
 ---
 
 ## 场景介绍
@@ -21,7 +21,7 @@ content_hash: sha256:79e270c216767fb39367f3aadd7875eb398cc8274e2de8e04fb0d011d1c
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/_DfLw41-Qn-5NVj7j7SD8w/zh-cn_image_0000002838524131.png?HW-CC-KV=V1&HW-CC-Date=20261218T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EFA10829FE3FC21CD45DCBA16D5CD1ACC2A745965CC992E0A57BBB8B34C7BEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/SqSwAezrRtSxK4bPiflTTA/zh-cn_image_0000002812585378.png?HW-CC-KV=V1&HW-CC-Date=20261224T235943Z&HW-CC-Expire=31536000000&HW-CC-Sign=36D15692E3BE5E11920A105850084F400EF5D9DE50F98E3F3B5E77C958F3289B)
 
 **流程说明：**
 

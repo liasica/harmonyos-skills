@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-asyn
 title: 使用Node-API接口进行异步任务开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API典型使用场景 > 使用Node-API接口进行异步任务开发
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:03+08:00
+scraped_at: 2026-12-25T08:00:52+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:25067d199860125de3818ba5fb8415d6dbda280b1db546de7a21d5a1ceedd9fb
+content_hash: sha256:80922cab56191066e0f86b95b413fd2d45adb43b9a8a135da8e46f7772864d73
 ---
 
 ## 场景介绍
@@ -21,11 +21,11 @@ napi\_queue\_async\_work接口使用uv\_queue\_work能力，并管理回调中na
 
 异步调用支持callback和Promise两种方式，选择哪种方式由开发者决定。以下是两种方式的示例代码：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/NYWzGoBDTCurzBZg8j0B0Q/zh-cn_image_0000002810365386.png?HW-CC-KV=V1&HW-CC-Date=20261218T232903Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4ED04157C3009E2B9B1276D402DA6D455445AF9C76999C2FBDCA1DFFF6F4C49)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/9Du1MeLCStaaXMT9P3kPMA/zh-cn_image_0000002840626387.png?HW-CC-KV=V1&HW-CC-Date=20261225T000052Z&HW-CC-Expire=31536000000&HW-CC-Sign=32B27731E885790626D7E227CF3E1A42495A19B4A1EFB2D6289150B5904B9574)
 
 ## 使用Promise方式示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/5S4ZzCmxQ_qDtfxFvQb4Iw/zh-cn_image_0000002838525285.png?HW-CC-KV=V1&HW-CC-Date=20261218T232903Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B56D2A0D12562300401C688DF4155879655A2702C3765B50AE116EB7D986621)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/GLP-e_jgTXWfNeQtAvMafA/zh-cn_image_0000002812586532.png?HW-CC-KV=V1&HW-CC-Date=20261225T000052Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6A52DF7EED2111B52D68FA2DA02370EF7C78858BF9EC824A09CD1859133E021)
 
 1. CMakeLists.txt配置
 
@@ -158,7 +158,7 @@ napi\_queue\_async\_work接口使用uv\_queue\_work能力，并管理回调中na
 
 ## 使用callback方式示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/bxqvy7scTveFjT1YNX3ffg/zh-cn_image_0000002810525382.png?HW-CC-KV=V1&HW-CC-Date=20261218T232903Z&HW-CC-Expire=31536000000&HW-CC-Sign=41BB4D41894B5B5B5856D37BD7B79F5DAB263A4C5A0283A82EE7B32FE6F25A8F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/pf8TNsghQjeFQpYN0mIfZQ/zh-cn_image_0000002812746538.png?HW-CC-KV=V1&HW-CC-Date=20261225T000052Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6FE4368228475E9C750E111C1A197E0DF6739A5B8CC3777BE22B4DA1B92D46C)
 
 1. 使用napi\_create\_async\_work创建异步任务，并使用napi\_queue\_async\_work将异步任务加入队列，等待执行。
 

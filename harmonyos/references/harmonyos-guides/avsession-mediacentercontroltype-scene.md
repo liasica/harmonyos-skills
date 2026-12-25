@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avsession-med
 title: 自定义播控中心控制按钮显示布局
 breadcrumb: 指南 > 媒体 > AVSession Kit（音视频播控服务） > 自定义播控中心控制按钮显示布局
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:12+08:00
+scraped_at: 2026-12-25T08:00:09+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:649a0f4b7672c08cae73459f49ce6a6cd5914fb7244468946411f8d5ca89b68d
+content_hash: sha256:b817a96a27612b3505ce1e6eba7601b2832c712b105336e5152911db5a710c7c
 ---
 
 从API版本26.0.0开始，系统支持自定义播控中心控制按钮的显示布局。本文档介绍播控中心控制按钮的默认显示规则，以及应用如何自定义控制按钮的显示。
@@ -16,11 +16,11 @@ content_hash: sha256:649a0f4b7672c08cae73459f49ce6a6cd5914fb7244468946411f8d5ca8
 
 * **五元组**：显示五个控制按钮，如播控中心二级界面会使用五元组进行显示。如下图所示，五元组从左到右显示的位置分别称为4号位、2号位、1号位、3号位、5号位。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/WQ54kwjrQWO3TGIF2hZXEw/zh-cn_image_0000002838484409.png?HW-CC-KV=V1&HW-CC-Date=20261218T232812Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0B9A2EA9B3D93E9D4021D9F5296BF1E99AD263501FC3983E131118CA2F43012)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/p81rfEQZSKavNrVclEJZaQ/zh-cn_image_0000002840745471.png?HW-CC-KV=V1&HW-CC-Date=20261225T000009Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF1DA23DB3F3B73F581C5E3B6B707140CFE15F9C2755BC450BC7484A3DB1D180)
 
 * **三元组**：显示三个控制按钮，如播控中心一级界面会使用三元组进行显示。如下图所示，三元组从左到右显示的位置分别称为2号位、1号位、3号位。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/aFEBWxMsSTagQ361QR8Zpw/zh-cn_image_0000002810364482.png?HW-CC-KV=V1&HW-CC-Date=20261218T232812Z&HW-CC-Expire=31536000000&HW-CC-Sign=A71CD40EB7CF88D01F3FF7C186B5D05A39D66896FA241723087D8A724D13BE6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/gSvl5dO7RkKQ4TPR0Un3DQ/zh-cn_image_0000002840625483.png?HW-CC-KV=V1&HW-CC-Date=20261225T000009Z&HW-CC-Expire=31536000000&HW-CC-Sign=15801855059B5A4EF344E3C7D060E2614ADA2CFE57B9636DCF5F7202711E399C)
 
 播控中心根据应用设置的[AVSessionType](../harmonyos-references/arkts-apis-avsession-t.md#avsessiontype10)会话类型（本文提到的会话类型均指应用设置的AVSessionType）决定三元组/五元组控制按钮的显示：
 

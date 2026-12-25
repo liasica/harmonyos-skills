@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-map-signa
 title: 信号路线
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 在地图上绘制 > 信号路线
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:43+08:00
+scraped_at: 2026-12-25T08:00:35+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:23e0b0b59f300c4f26b95cc74224e543b5d2ef9f51dc764041d266e8f7d8ce13
+content_hash: sha256:e60e16ead280030d535e7ac36aa3fc76a39403faf1abcfa40cf7f3c80e757b3b
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:23e0b0b59f300c4f26b95cc74224e543b5d2ef9f51dc764041d266e8f7d
 
 信号路线是一条能够动态反映地图上信号强度的彩色折线。信号路线可预测路线中的弱信号或无信号路段，提前提醒用户下载离线地图、提升户外安全性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/ELxxX90TTp-J9VOcn9GshQ/zh-cn_image_0000002838484947.png?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=415E3EA7B7055333E1F4A9574A5E0FD12A9A993D812FD79F09D14D8D99A8F754 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/lWvUQLE8TpCY4e0-d-fJXg/zh-cn_image_0000002840746011.png?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=93C6F0D34B270462EA3FD840C09BFF5D6B58B4F795EA98006C6D2E56FCFFA249 "单击放大")
 
 ## 约束与限制
 
@@ -54,13 +54,13 @@ content_hash: sha256:23e0b0b59f300c4f26b95cc74224e543b5d2ef9f51dc764041d266e8f7d
 
 * 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)网站，在项目列表中找到需要开通“信号预测能力”的应用。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/fJO8WqA_StisL1QOyjZXpg/zh-cn_image_0000002810365020.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=49D70158EE4963578121A4FC59AE1AB730448CDDDDD17EFF5B3CCF8730B103F1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/tAHVizQpS_GwX7dT9zTKCg/zh-cn_image_0000002840626021.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0D8ACA714606675320FA14738B78289FE1213AA31AF4977BE8D294B027D2046)
 * 进入“开放能力管理”页签，找到“地图服务”开关下的“信号预测能力”，点击“申请”。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/88vxIdOvTb-MRnVsCL6SXA/zh-cn_image_0000002838524919.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B2CE223D9226E2A4236FC6ED33D41D02788B84A9FA18DD2359F54694637BB9A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/i5M9nis_SQia0aIP_3RODg/zh-cn_image_0000002812586166.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA001C4225036A742676970038FBB6F5336EA3CCDC324F59E84AFF513B046C2E)
 * 确认您已满足开通信号预测能力的所有条件后，点击“下一步”。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/pW4JDd2uRS6OjLovUl7DVA/zh-cn_image_0000002810525016.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=95B43E3F146287AB5AC0D278C2C1804800160A7E3DE9DECE74C66311C052F4DC)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/aYztlppES7muG-aYnSV5pw/zh-cn_image_0000002812746170.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=68B4C2D1F2D31F5FFCABB2B97B3E334E297152F81BFB0603F7E19AD6DA317D23)
 * 填写申请原因。
 
   **说明** 
@@ -71,11 +71,11 @@ content_hash: sha256:23e0b0b59f300c4f26b95cc74224e543b5d2ef9f51dc764041d266e8f7d
   + **使用场景**：说明权限使用场景，例如在XXX场景下，需要使用XX能力。
   + **申请用途**：描述该权限的用途，例如用户使用XXX功能后，进行XXX操作，提供XXX服务。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/7yy5FWv1Q_GdXo9XScJbzg/zh-cn_image_0000002838484949.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC9B9175F87C11658887699E3673BCA31741DD8A486558C18C83B20C11F03B95)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/S1YKrVAETc-mDoGI0gB1PA/zh-cn_image_0000002840746013.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5EE4B94B72F557A88E6617DC86FB64E7F5C4874EB57BFC9B131F62A786CC718)
 * 系统将推送消息到互动中心，请等待审核。3个工作日内审核结果会通过站内消息的形式发送到[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage)，请注意查收。
 * 审核通过后，勾选“地图服务”和“信号预测能力”以完成配置。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/HSZ8RB4sSbSYaJo2DszDEA/zh-cn_image_0000002810365022.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=290F53C0058B6D5F5F1E307E822FA7A0E774566CE360CFAEC10BABE0C6BD5BAB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/_IaK99M0QCi-ByodPQQmlQ/zh-cn_image_0000002840626023.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9A6F95B522F8252C963F98BBC09ED702CD00720A4F5903493870E37F754528D)
 
 ## 开发步骤
 

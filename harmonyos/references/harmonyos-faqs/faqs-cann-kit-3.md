@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-cann-kit-3
 title: 使用CANN Kit加载ONNX模型转换后的OM模型报错
 breadcrumb: FAQ > AI功能开发 > 计算平台 > CANN异构计算框架（CANN Kit） > 使用CANN Kit加载ONNX模型转换后的OM模型报错
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:55:00+08:00
-doc_updated_at: 2026-06-26
+scraped_at: 2026-12-25T08:08:35+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:e837f0eade2412cc3a997de484f6b009b0c3d29dbc063a433c2135aad38531fc
 ---
 

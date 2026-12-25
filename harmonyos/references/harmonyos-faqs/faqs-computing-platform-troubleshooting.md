@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-computing-
 title: 故障排查
 breadcrumb: FAQ > AI功能开发 > 计算平台 > CANN异构计算框架（CANN Kit） > 故障排查
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:10:29+08:00
-doc_updated_at: 2026-12-21
+scraped_at: 2026-12-25T08:08:35+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:a1dd08b8e9f4b45740094fdb12a06fe529320c60a5c0c7cf15ee83691f9a95c0
 ---
 

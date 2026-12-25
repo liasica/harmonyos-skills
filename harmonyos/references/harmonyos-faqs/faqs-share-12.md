@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-share-12
 title: 如何分享用户目录文件
 breadcrumb: FAQ > 应用服务开发 > 内容分享服务（Share Kit） > 如何分享用户目录文件
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:49+08:00
-doc_updated_at: 2026-07-30
+scraped_at: 2026-12-25T08:08:10+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:5f10581d2b3d25af36959f045495a9a6c8b4bf8202e1e8cb8a892a3447a169e7
 ---
 

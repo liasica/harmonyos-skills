@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkaf-overvie
 title: 方舟智能开发框架概述
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 方舟智能开发框架开发指导 > 方舟智能开发框架概述
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:00+08:00
+scraped_at: 2026-12-25T07:59:09+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:572ba581edb549629abee59618d8b577fb7670f76cf77076f02061de51d7b5c1
+content_hash: sha256:94a692973dc6ddc86c1ca0d0483003fe7b8aa7c259a5005f539167c35af74d96
 ---
 
 随着系统智能体逐步成为用户与操作系统交互的新入口，用户交互方式正从“打开应用”转向“直接表达需求”。应用通过开放能力融入系统智能体生态，为用户提供更自然、便捷的服务体验，同时拓展应用的触达场景与使用频次。
@@ -26,7 +26,7 @@ ArkAF提供三种核心能力框架，为开发者提供标准化的能力开放
 
 **图1** ArkAF架构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/snVBuO4NREuCa7Bid8tFmw/zh-cn_image_0000002838522893.png?HW-CC-KV=V1&HW-CC-Date=20261218T232700Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DF90F65104054EA02258F6735121E5AA75B179998A7F0A5A16858596A6C22E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/itobBseMQo2gbakDEMRkcw/zh-cn_image_0000002812584144.png?HW-CC-KV=V1&HW-CC-Date=20261224T235909Z&HW-CC-Expire=31536000000&HW-CC-Sign=A555AB89C0275E3FE0FF8DF1628DE854693FE9097AA47E2D204C9C3588335F13)
 
 工作流程分为四个阶段：
 

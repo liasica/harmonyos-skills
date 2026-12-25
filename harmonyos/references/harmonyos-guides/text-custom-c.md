@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/text-custom-c
 title: 自定义文本绘制与显示（C/C++）
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 文本 > 文本绘制与显示 > 自定义文本绘制与显示（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:23+08:00
+scraped_at: 2026-12-25T08:00:19+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:f470e410c6fca22ce1ceece692a48205c2b2f81845c2676bd5a18f2d7490e53e
+content_hash: sha256:418c921313b47a1a57a55c3810964c22fb90d177211e2919361f54c343b1f8c9
 ---
 
 在复杂的文本排版场景中，当系统提供的标准文本组件无法满足特定的视觉或交互需求时，开发者可以利用ArkGraphics 2D提供的底层文本绘制能力，通过直接控制画布（Canvas）和文本样式，实现对文本外观、布局的精细控制。这种能力适用于需要高度定制化文本渲染效果的场景，例如艺术字体、复杂的富文本编排或特殊的动态文字效果。
@@ -158,4 +158,4 @@ content_hash: sha256:f470e410c6fca22ce1ceece692a48205c2b2f81845c2676bd5a18f2d749
 
 效果展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/sae0qLTxQ1q8Wva3DypEfQ/zh-cn_image_0000002838484591.png?HW-CC-KV=V1&HW-CC-Date=20261218T232823Z&HW-CC-Expire=31536000000&HW-CC-Sign=79EB47D438CF5378EEECB34A9C224171FC3A3F5D19CD7D4CCB406875E234DD42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/1tFyA014RDaeiOnoKD48Dg/zh-cn_image_0000002840745653.png?HW-CC-KV=V1&HW-CC-Date=20261225T000018Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFBF7DB8DA62C4C46FCE27FF27B8D7F87DAF40A491CAE99D725A026B6AB465F7)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-uiconte
 title: 不依赖UI组件的全局自定义弹出框 (openCustomDialog)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用弹窗 > 弹出框 (Dialog) > 不依赖UI组件的全局自定义弹出框 (openCustomDialog)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:14+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:b6958a71eb34efcb70a3040fe1f6782c554f7eaa45b50d1edf43487e9972391b
+scraped_at: 2026-12-25T07:59:22+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:a2a121922056e2b7db38ef7e46aa44915c02154b2ba13e6bd68e2dbad7629f68
 ---
 
 在广告、中奖、警告、软件更新等与用户交互响应操作的场景下，可以使用UIContext中获取到的PromptAction对象提供的[openCustomDialog](../harmonyos-references/arkts-apis-uicontext-promptaction.md#opencustomdialog12)接口来实现自定义弹出框。相较于[CustomDialogController](../harmonyos-references/ts-methods-custom-dialog-box.md#customdialogcontroller)优势点在于页面解耦，支持动态刷新[update](../harmonyos-references/js-apis-arkui-componentcontent.md#update)。
@@ -187,7 +187,7 @@ export struct CustomDialogComponentWithTransition {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/_2sw8rUnT_GQq7A_Ehjpgg/zh-cn_image_0000002838523513.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F66518CBA916104A99370C7FA683C4F4CD8DAE5F8249653440423A6E545FB38)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/1vCeBEO0RzKhm08p_Sv22Q/zh-cn_image_0000002812584762.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB28AA5E5027690ECBF583D1A8159D54F6BACCD460749733CD4E3934DC0B9529)
 
 ## 设置弹出框避让软键盘的距离
 
@@ -244,12 +244,12 @@ export struct CustomDialogWithKeyboardAvoidDistance {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/b48V0tTQRyuqAa5qQ_jbTA/zh-cn_image_0000002810523610.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=23FBFDE07211F8C5AA45D5917DEB35C056001ED973F83490803D77F1C46733F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/a-6sOn1GSBGPRv3lbdlYVg/zh-cn_image_0000002812744764.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1478E60658BA1967548817BB419BAC6F6FCDADED0E189D7EA672FC2DFB07940)
 
 ## 完整示例
 
 ```typescript
-// PromptActionClassNew.ets
+// PromptActionClassNew.ts
 import { BusinessError } from '@kit.BasicServicesKit';
 import { ComponentContent, promptAction, UIContext } from '@kit.ArkUI';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -396,4 +396,4 @@ export struct OpenDialogAndUpdate {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/APybaWm_TY6UGU-aUCqLaw/zh-cn_image_0000002838483543.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232714Z&HW-CC-Expire=31536000000&HW-CC-Sign=D986B6DCEE56F4217B6AD2F35C4E5C26982400B234858C89984130A2EA901885)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/5PHiaLW-SH6csK63mwIuIg/zh-cn_image_0000002840744609.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=99AE9F61FA53EEF1C3659F0542D7D994B4434006BCB5B58F2B48C194E7BC3DCE)

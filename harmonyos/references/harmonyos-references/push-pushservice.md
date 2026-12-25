@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-push
 title: pushService（推送服务基础能力）
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > ArkTS API > pushService（推送服务基础能力）
 category: harmonyos-references
-scraped_at: 2026-12-19T07:35:02+08:00
+scraped_at: 2026-12-25T08:05:47+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:5cf1a0e6a1fbec60b4fdacbfb42aa2c2952a061ce89c7018f6325c422aa0e40d
+content_hash: sha256:711bce6eecdc5e444fdea1af042cfd0c8ff3151dfb433f46d63f71e4b9a50820
 ---
 
 本模块作为HarmonyOS消息推送的基础模块，提供Push Token管理、应用内多账号消息推送及消息接收等核心能力。
@@ -14,7 +14,7 @@ content_hash: sha256:5cf1a0e6a1fbec60b4fdacbfb42aa2c2952a061ce89c7018f6325c422aa
 
 Push Token是Push Kit为应用分配的推送令牌，每台设备上每个应用的Push Token具有唯一性。开发者获取Push Token后需上报到应用服务器，用于向终端设备推送消息，Push Cloud将根据消息体中携带的Push Token，将消息下发至目标设备的目标应用。推送消息流程图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/x37ZiFZ_QU2Q6TkX0oX35w/zh-cn_image_0000002838526957.png?HW-CC-KV=V1&HW-CC-Date=20261218T233501Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAC5E46398512D235348527CADF6348AACB4550DFAD711E503C5BD2D59B343B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/MTrILdfnTcy4gdqTLfDANQ/zh-cn_image_0000002812588218.png?HW-CC-KV=V1&HW-CC-Date=20261225T000547Z&HW-CC-Expire=31536000000&HW-CC-Sign=69560CFFFB76C975846630DD4A1D2DAC299BBF3E9A6BF2D3E07D8B5769ABB4FC)
 
 若应用服务器未及时更新Push Token，将影响消息的正常推送。
 
@@ -49,7 +49,7 @@ Push Token是设备与应用实例的唯一标识，与应用内账号无关。�
 
 接收消息流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/CxTFF3OQS3iShuSU3iHuGg/zh-cn_image_0000002810527054.png?HW-CC-KV=V1&HW-CC-Date=20261218T233501Z&HW-CC-Expire=31536000000&HW-CC-Sign=14BF0125506A0F6B08950E594A4F68E56BBF979F7E1A413D25CB55879F533334)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/AuAMsZmIQ6Sf1Aj3mI8zCg/zh-cn_image_0000002812748222.png?HW-CC-KV=V1&HW-CC-Date=20261225T000547Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AF24599E222499B6EE62ED1CB956746A124291DD39E9ED0C4F2DE3B87D166FE)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: "@ohos.i18n (国际化-I18n)"
 breadcrumb: API参考 > 应用框架 > Localization Kit（本地化开发服务） > ArkTS API > @ohos.i18n (国际化-I18n)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:37+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:055b109d1e532239f986c24d81e3f77917560ea13a36b039b0b3714434df3f3b
+scraped_at: 2026-12-25T08:03:21+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:314e2e96f5ce5a63bed8f9b9eba42978bbcaa41144604dba6c11119e61a765e8
 ---
 
 本模块提供系统相关的以及增强的[国际化](../harmonyos-guides/i18n-l10n.md)能力，包括区域管理、电话号码处理、日历等，相关接口为[ECMA 402](https://dev.ecma-international.org/publications-and-standards/standards/ecma-402/)标准中未定义的补充接口。[国际化-Intl](js-apis-intl.md)模块提供了ECMA 402标准定义的基础国际化接口，与本模块共同使用可提供完整的国际化能力。接口中使用的名词定义如下：
@@ -1601,9 +1601,9 @@ getLocationName(phoneNumber: string, locale: string): string
 import { i18n } from '@kit.LocalizationKit';
 
 // 完整电话号码的归属地获取
-let phonenumberFormat: i18n.PhoneNumberFormat = new i18n.PhoneNumberFormat('CN');
-let locationName: string = phonenumberFormat.getLocationName('158****2345', 'zh-CN'); // locationName = '广东省湛江市'
-let locName: string = phonenumberFormat.getLocationName('0039312****789', 'zh-CN'); // locName = '意大利'
+let formatter: i18n.PhoneNumberFormat = new i18n.PhoneNumberFormat('CN');
+let locationName: string = formatter.getLocationName('158****2345', 'zh-CN'); // locationName = '广东省湛江市'
+let locName: string = formatter.getLocationName('0039312****789', 'zh-CN'); // locName = '意大利'
 
 // 拨号中的电话号码归属地获取
 let option: i18n.PhoneNumberFormatOptions = { type: 'TYPING' };

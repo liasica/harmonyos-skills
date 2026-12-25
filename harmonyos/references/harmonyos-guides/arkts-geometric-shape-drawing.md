@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-geometr
 title: 绘制几何图形 (Shape)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 几何图形绘制 > 绘制几何图形 (Shape)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:15+08:00
+scraped_at: 2026-12-25T07:59:23+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:1681ef678f9d3eec746e7f02dc679095c415100afa711f411424abb189e5af5b
+content_hash: sha256:6f2e54ab462571f06ea1cd70bbf3bd320c04ad35c94bca36f34407fb260c9ad8
 ---
 
 绘制组件用于在页面绘制图形，Shape组件是绘制组件的父组件，包含所有绘制组件的通用属性。具体用法请参考[Shape](../harmonyos-references/ts-drawing-components-shape.md)。
@@ -39,7 +39,7 @@ content_hash: sha256:1681ef678f9d3eec746e7f02dc679095c415100afa711f411424abb189e
   Circle({ width: 150, height: 150 })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ewd2QxPaRc6caCDvFxdtqQ/zh-cn_image_0000002810523652.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=946C67391B6A998EF6E6AE107F1E695805125251E254BB00EC44820C27F3106C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/tvWbYFxTQhCd78FgILMnKg/zh-cn_image_0000002812744806.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDC64A2CCC8BC89ECD5034A15AB157AEE48BE20A596269CD5AB025DCA9BB2C72)
 
 ## 形状视口viewPort
 
@@ -119,7 +119,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/PmrawHFBTuWzPGrHZ-ciww/zh-cn_image_0000002838483587.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=6586589E0EB94DFA038172EC5F17BF0028897A4EAD4E2127DE0F3E936A64FD87)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/tEQ3y8kPS1-waN3nIR_M7Q/zh-cn_image_0000002840744651.png?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B3FBB1BBBF2CF87BC4D0C7FA477A97C9D0DFF512561B0347473DFE49F513318)
 * 创建一个宽高都为300的shape组件，背景色为黄色，创建一个宽高都为300的viewPort。用一个蓝色的矩形来填充viewPort，在viewPort中绘制一个半径为75的圆。
 
   ```typescript
@@ -150,7 +150,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/1SrJMTV1T9Gk_PvqAMpg9g/zh-cn_image_0000002810363660.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=A08B7E9DFCF01FC22B78289581A971ECC41CC2E3ABE0F38FF4400B90EC1A02B8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/30DOFnzDQ7ufRGE6gEwkgg/zh-cn_image_0000002840624659.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E24A871E86F3E931A303D2C3CE9E39EDB1D84C4729300A99F4A85BC48D2E6BE)
 * 创建一个宽高都为300的shape组件，背景色为黄色，创建一个宽高都为300的viewPort。用一个蓝色的矩形来填充viewPort，在viewPort中绘制一个半径为75的圆，将viewPort向右方和下方各平移150。
 
   ```typescript
@@ -181,7 +181,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/rz8ArrkLTtuiYzYatQkFXQ/zh-cn_image_0000002838523557.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=35B916B0F5156BA696A7286EC05E6E6812572FAAA04BEB366F731A5DDC0E2746)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/zJ3-bGMSTNO7OzBPmgPFzg/zh-cn_image_0000002812584806.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7B3C1CB2DE06AA31ED1454DE2DD5C0F2B981F33B74914087B4945E0D3CCEFE9)
 
 ## 自定义样式
 
@@ -202,7 +202,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
     .strokeWidth(0)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/nrZVEMUzTW2ziP0auHu5Jw/zh-cn_image_0000002810523654.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB4949D2A6EACA94BF13F222A170DC973E5928EBD357F27E6F66866A5BA7FD76)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/nzNwT3oLRb6l1Qj6mrWIjg/zh-cn_image_0000002812744808.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BB75686E57D059589310D070561B79A61BBFEE544843B842C450CA5A09275ED)
 * 通过[stroke](../harmonyos-references/ts-drawing-components-common.md#stroke)可以设置组件边框颜色。
 
   ```typescript
@@ -214,7 +214,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
     .stroke(Color.Red)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/AYyxSkAXQiynHM6HTvtGLA/zh-cn_image_0000002838483589.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E2BBA45B4D46D70541B4E44731766390F982F13356A37F686676F9AAA9C23CF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/h0JUoX3ySB61Y-s9jPkQsg/zh-cn_image_0000002840744653.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=38EC6921D335A7F22080FD2A27AD6BC40E7093C5772428A8A4F68EB7CD83A3BC)
 * 通过[strokeOpacity](../harmonyos-references/ts-drawing-components-common.md#strokeopacity)可以设置边框透明度。
 
   ```typescript
@@ -228,7 +228,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
     .strokeOpacity(0.2)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/upZ7G7a7S2O0PrNg2uhNEw/zh-cn_image_0000002810363662.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6A074A12D88EC99382FF1374C1E429673A34B3DEA17B9D8F37641C8A2C16600)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/_GKm79BJScqxfW-MT2sW9w/zh-cn_image_0000002840624661.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B36DFF29375F084E603E1D35D8AC361AF234353F3752E24B49673C5B7B822BB)
 * 通过[strokeLineJoin](../harmonyos-references/ts-drawing-components-common.md#strokelinejoin)可以设置线条拐角绘制样式。拐角绘制样式分为Bevel(使用斜角连接路径段)、Miter(使用尖角连接路径段)、Round(使用圆角连接路径段)。
 
   ```typescript
@@ -243,7 +243,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
     .strokeLineJoin(LineJoinStyle.Round)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/UTpheI6NTPiqGtZjYINqwg/zh-cn_image_0000002838523559.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB979A1772279CB31C6D994E4585C784F1E8F778E31BCEE72A1434D067B04E80)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/calE-4CRTBWGK-euJ1qfqw/zh-cn_image_0000002812584808.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=56A9CC304034A906D8F861887D0E2536BB529A9AFF3107B6241970EAF92B2B01)
 * 通过[strokeMiterLimit](../harmonyos-references/ts-drawing-components-common.md#strokemiterlimit)设置斜接长度与边框宽度比值的极限值。
 
   斜接长度表示外边框外边交点到内边交点的距离，边框宽度即[strokeWidth](../harmonyos-references/ts-drawing-components-common.md#strokewidth)属性的值。
@@ -273,7 +273,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
     .strokeMiterLimit(1.42)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/hXA7JytpQrWD4JxFuXpBOA/zh-cn_image_0000002810523656.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=8460D93BA8D32FC4DDAA7331D0CF1151006400B5B63AEADE72AC5C5C66B44D84)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/UxY5oqOcQ8mFeUizW2zlbw/zh-cn_image_0000002812744810.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=44BA7FFB732D77268E8C6AAEC5387B3F5B01422F62F166A47E9460DF5037C5E8)
 * 通过[antiAlias](../harmonyos-references/ts-drawing-components-common.md#antialias)设置是否开启抗锯齿，默认值为true（开启抗锯齿）。
 
   ```typescript
@@ -286,7 +286,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
     .stroke(Color.Black)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/X1JMl4eYSOmtpwfPyGtCzg/zh-cn_image_0000002838483591.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CE1B78D6AB80CBC52B7FFC2704F386ADE5E5454FEB6502226678F62A7DCCD83)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/mNQ5_1DFR7y8CPPWHSMswQ/zh-cn_image_0000002840744655.png?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A33871EC68E4D9470F478F41E8CA6180D536620A78A5C0A92AD180DE59539EE)
 
   ```typescript
   // 关闭抗锯齿
@@ -299,7 +299,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
     .antiAlias(false)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/EQMt1EJCS7iWwFDtMeS8FQ/zh-cn_image_0000002810363664.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=70458F2BCCF6F70B9071F121F9353396B97CBE36FFC437FB70B550AFBA15F5B0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/yeMMoY6iQGSl5a_1XG16yg/zh-cn_image_0000002840624663.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=535835404B260054BAE35CC6DCC99AC40EB997C3D9D983C71DCA2DE36B1FECFE)
 * 通过[mesh](../harmonyos-references/ts-drawing-components-shape.md#mesh8)设置网格效果，实现图像局部扭曲。
 
   **说明** 
@@ -452,7 +452,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/cYxdFkE2RQCL4fS3_eT_tQ/zh-cn_image_0000002838523561.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=85B051CE4E570104B54AF9E8BFCCA6B7DE7FECC5371794340B40599142BCC596)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ipY79NDjQBqtmjiFWRnHmQ/zh-cn_image_0000002812584810.png?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FD59B2EB487F6718444F12189C55767AF21E6586B85206F4518BA993C28D663)
 
 ## 场景示例
 
@@ -489,7 +489,7 @@ struct ShapeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/2ydXSESRSXyzaX9NdVC-HQ/zh-cn_image_0000002810523658.png?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=95EDEB4C883B5E58ED32D2AEB4116898DFB1B33F2DF8ED8F944BC11EAA3778EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/KvY6b3roRG6-aX8FBQE86w/zh-cn_image_0000002812744812.png?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=1087249DF0BF25D0D9158F62C3EF216DF4575C0B7252FAAB94F16BEC180FE805)
 
 ### 绘制圆和圆环
 
@@ -521,7 +521,7 @@ struct CircleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/ZiUkdzdRRkWrFXsMLLJeJA/zh-cn_image_0000002838483593.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E1BA910FF0C99C744043532769C972F60861E3E7946222E183EE551CD651D0F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/VeIlMDSWQhicaJNyy1YnHA/zh-cn_image_0000002840744657.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0A91B01A8889FE1A50CD0AE9E057DE19A63502F9B04AE0169FDB8EAEC22397D)
 
 ### UI视觉属性作用效果
 
@@ -546,4 +546,4 @@ struct CircleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ucCVzIdxTPqBN4_Gwq5ZqQ/zh-cn_image_0000002810363666.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232715Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F92CE6DDFA19B57DCE3BCBDAB1E60D57E59410A4238D112A19D7EC4ECA91B4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/kJ1bIvcfSsy0Py8eHGr86Q/zh-cn_image_0000002840624665.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=9611DA9BFD8B9AA5F0DCF843957DA9F784767972CAF5F28B7504DBF4D5699BFA)

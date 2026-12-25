@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-petalmaps
 title: 通过地图应用实现导航等能力
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 通过地图应用实现导航等能力
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:44+08:00
+scraped_at: 2026-12-25T08:00:36+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:6f917e53b11d35b8d166d1268272a8266d8e3f7110e4308234e667ae18c506e0
+content_hash: sha256:83be35b70f4764da2a09767e12d3ea7371dd4d4098917501dc5f6174f365986d
 ---
 
 ## 场景介绍
@@ -71,7 +71,7 @@ try {
 
 **图1** 打开地图应用首页
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/wU9PJM7ATOelIfBG3vox-A/zh-cn_image_0000002810365038.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232844Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6E976EC306C4472A358DA509E3F99DC02DA16A37A7C378EFABD88F255C4D46C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/X0AJRJ0YTb2lLq3bBJleig/zh-cn_image_0000002840626039.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000036Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA79C90A1F7651D54EC16CA38AE15F7CF0CF3B8B9B990175F1F8621DF049EEA4 "单击放大")
 
 ### 打开地图应用进行地点搜索
 
@@ -90,7 +90,7 @@ try {
 
 **图2** 打开地图应用进行地点搜索
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Tc6zbYOxRIGii66U-UCgOA/zh-cn_image_0000002838524937.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232844Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B91B0353F890B0584FB1C9C3C61A1BCC018576BE54DEEE788BD964CE3CD41EE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/gSEMIP-XSJ2OM1eZSbj49A/zh-cn_image_0000002812586184.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000036Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7075DCD922BE4CC83029B066B2AC19F3ECEFE5F291057E245C132F5B154CC53 "单击放大")
 
 ### 打开地图应用查看地点详情
 
@@ -117,7 +117,7 @@ try {
 
 **图3** 打开地图应用查看地点详情
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/sHTdHSIARyuN_RDcD1aRFQ/zh-cn_image_0000002810525034.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232844Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABD5C6230C51E3215A60049537E8169D614716B34E0B49D8C00C8E8DC1A19FFB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/zGmvXQ-CTYKTzemSu2Uo1A/zh-cn_image_0000002812746188.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000036Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBF02AD1E8AB60B3F30D7F3B679C41CCF5043587DDE0B44FAABB0D69F85E8EE5 "单击放大")
 
 ### 打开地图应用规划路线
 
@@ -139,7 +139,7 @@ try {
 
 **图4** 打开地图应用规划路线
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/tcsbotRvQyqtptwrlitJ4A/zh-cn_image_0000002838484967.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232844Z&HW-CC-Expire=31536000000&HW-CC-Sign=63A6C2635725CA83B1D4275CD35A6E40973262D26E8FE3D3CEE741BAD89473D7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/FrKAdEUySB-rGNCy9qAIsw/zh-cn_image_0000002840746031.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000036Z&HW-CC-Expire=31536000000&HW-CC-Sign=2918DCE2658FD49329A18041EFFEA6909839A77D46CD4DAB554FBFE37C0D7F7E "单击放大")
 
 ### 打开地图应用进行导航
 
@@ -161,7 +161,7 @@ try {
 
 **图5** 打开地图应用进行导航
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/R1UUDcVZStq16CsNCpl41A/zh-cn_image_0000002810365040.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232844Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CAE382577D0630F209397B7D69891E121C4D249316F11C2C30555579DCE80BD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/CzaSMZEnRb2PkrRTwg2lDg/zh-cn_image_0000002840626041.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000036Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A7A761334D24BA2D779EF092D27AF7A572CB43AF004C77657CCA91E2F9B2865 "单击放大")
 
 ### 打开地图应用打车页面
 
@@ -183,7 +183,7 @@ try {
 
 **图6** 打开地图应用进行打车
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/62UDxF9CRe-5rwHZqS-56g/zh-cn_image_0000002838524939.png?HW-CC-KV=V1&HW-CC-Date=20261218T232844Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB466B76A8396296EF0D83B4AEDD285A6B1B43310D4B2E8ADE2D547C1972853F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/KNCfP1bkRkiaduAcXfcQ-Q/zh-cn_image_0000002812586186.png?HW-CC-KV=V1&HW-CC-Date=20261225T000036Z&HW-CC-Expire=31536000000&HW-CC-Sign=29D0A3C3F5FF327DBA3687AF32ABE099F4F2D6BB64CE237076DABB03A69957CE "单击放大")
 
 ### 打开地图应用离线地图管理页面
 
@@ -227,12 +227,12 @@ try {
 
 **图7** 打开地图应用手表离线地图管理页面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/n_nT3NwlTu2PIKJY381KqA/zh-cn_image_0000002810525036.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232844Z&HW-CC-Expire=31536000000&HW-CC-Sign=33DD15AC3E25CFB2EF56EAB912866E5058B62EB6D95B30432082DB0D314A55A0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/iGaxmQ_nQ7GwCCYLXCZZtg/zh-cn_image_0000002812746190.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000036Z&HW-CC-Expire=31536000000&HW-CC-Sign=7381FE85FCFD589D545D17C4D57C9D55D6CDE26A656654E6D048DEC8C7BB2722 "单击放大")
 
 **图8** 打开地图应用地图资源（手机离线地图）管理页面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/On3TSCDlRrS5rXQPTg_ktA/zh-cn_image_0000002838484969.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232844Z&HW-CC-Expire=31536000000&HW-CC-Sign=69990C425A6AE679058EB2BBA448A19E3BD4E81D37E1874D64C031656E2A2D0B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Q0zN8gK5RjGKqaWYeMG74A/zh-cn_image_0000002840746033.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000036Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CC857BF9B5CFCEE4C63806EFC9B1F9B53E9E78DA4103A6FDA5344967C77B330 "单击放大")
 
 **图9** 打开地图应用导航语音管理页面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Bayn1rLkSqSq5ROxv2ovow/zh-cn_image_0000002810365042.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232844Z&HW-CC-Expire=31536000000&HW-CC-Sign=25494E9FD8EC998A7353DB95A794980B48A64236EB5B9C2867DDEEFF97B7EB13 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/4-rqFzqzT_CY4yR0RMBrng/zh-cn_image_0000002840626043.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000036Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BC028E8948B1B1040DF91B3C26EC406335F8AEA869E38B33DF0A31498A97FD4 "单击放大")

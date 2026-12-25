@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.continuation.continuationManager (流转/协同管理)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.continuation.continuationManager (流转/协同管理)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:39:45+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:7018c34adfa8b2837e6219c0bac74697efd5e55ea1fa5fdc73a517b84514ff3b
+scraped_at: 2026-12-25T08:01:34+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:234f7eded02c4f3edd6e111b6e70a9ca0f5769fadb24efa505c8965ad73830dc
 ---
 
 continuationManager模块提供了流转/协同入口管理服务能力，包括连接/取消流转管理服务，注册/解注册设备连接变化监听，拉起设备选择模块，更新连接状态。
@@ -990,22 +990,6 @@ updateConnectStatus(token: number, deviceId: string, status: DeviceConnectState,
 | status | [DeviceConnectState](js-apis-continuation-continuationmanager.md#deviceconnectstatedeprecated) | 是 | 设备连接状态。 |
 | callback | AsyncCallback<void> | 是 | 回调函数。当通知设备成功，err为undefined，否则返回错误对象。 |
 
-**示例：**
-
-```ts
-import { continuationManager } from '@kit.AbilityKit';
-
-let token: number = -1;
-let deviceId: string = "test deviceId";
-continuationManager.updateConnectStatus(token, deviceId, continuationManager.DeviceConnectState.CONNECTED, (err) => {
-  if (err.code != 0) {
-    console.error('updateConnectStatus failed, cause: ' + JSON.stringify(err));
-    return;
-  }
-  console.info('updateConnectStatus finished. ');
-});
-```
-
 ## continuationManager.updateConnectStatus(deprecated)
 
 updateConnectStatus(token: number, deviceId: string, status: DeviceConnectState): Promise<void>
@@ -1033,23 +1017,6 @@ updateConnectStatus(token: number, deviceId: string, status: DeviceConnectState)
 | 类型 | 说明 |
 | --- | --- |
 | Promise<void> | Promise形式返回接口调用结果。 |
-
-**示例：**
-
-```ts
-import { continuationManager } from '@kit.AbilityKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-
-let token: number = 1;
-let deviceId: string = "test deviceId";
-continuationManager.updateConnectStatus(token, deviceId, continuationManager.DeviceConnectState.CONNECTED)
-  .then(() => {
-    console.info('updateConnectStatus finished. ');
-  })
-  .catch((err: BusinessError) => {
-    console.error('updateConnectStatus failed, cause: ' + JSON.stringify(err));
-});
-```
 
 ## continuationManager.updateContinuationState(deprecated)
 
@@ -1088,26 +1055,6 @@ updateContinuationState(token: number, deviceId: string, status: DeviceConnectSt
 | 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 | 16600001 | The system ability works abnormally. |
 | 16600002 | The specified token or callback is not registered. |
-
-**示例：**
-
-```ts
-import { continuationManager } from '@kit.AbilityKit';
-
-let token: number = 1;
-let deviceId: string = "test deviceId";
-try {
-  continuationManager.updateContinuationState(token, deviceId, continuationManager.DeviceConnectState.CONNECTED, (err) => {
-    if (err.code != 0) {
-      console.error('updateContinuationState failed, cause: ' + JSON.stringify(err));
-      return;
-    }
-    console.info('updateContinuationState finished. ');
-  });
-} catch (err) {
-  console.error('updateContinuationState failed, cause: ' + JSON.stringify(err));
-}
-```
 
 ## continuationManager.updateContinuationState(deprecated)
 
@@ -1151,27 +1098,6 @@ updateContinuationState(token: number, deviceId: string, status: DeviceConnectSt
 | 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 | 16600001 | The system ability works abnormally. |
 | 16600002 | The specified token or callback is not registered. |
-
-**示例：**
-
-```ts
-import { continuationManager } from '@kit.AbilityKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-
-let token: number = 1;
-let deviceId: string = "test deviceId";
-try {
-  continuationManager.updateContinuationState(token, deviceId, continuationManager.DeviceConnectState.CONNECTED)
-    .then(() => {
-      console.info('updateContinuationState finished. ');
-    })
-    .catch((err: BusinessError) => {
-      console.error('updateContinuationState failed, cause: ' + JSON.stringify(err));
-    });
-} catch (err) {
-  console.error('updateContinuationState failed, cause: ' + JSON.stringify(err));
-}
-```
 
 ## continuationManager.unregister(deprecated)
 

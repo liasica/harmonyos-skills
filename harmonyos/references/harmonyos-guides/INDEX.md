@@ -1,6 +1,6 @@
 # 指南（harmonyos-guides）
 
-共 5622 篇文档。
+共 5621 篇文档。
 
 - [24h功耗器件分解统计事件](24-hour-battery-usage-event.md)
 - [aa工具](aa-tool.md)
@@ -5572,7 +5572,6 @@
 - [设置窗口动效 (ArkTS)](window-animation.md)
 - [控制窗口外观 (ArkTS)](window-appearance.md)
 - [窗口基础能力](window-basic-capabilities.md)
-- [ohos-window CLI工具](window-cli.md)
 - [窗口元数据配置](window-config-m.md)
 - [窗口开发常见问题](window-faqs.md)
 - [窗口焦点](window-focus-guide.md)

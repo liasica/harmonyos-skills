@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/special-text-
 title: 特殊文本识别跳转
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用间跳转 > 应用间跳转典型场景 > 特殊文本识别跳转
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:00+08:00
+scraped_at: 2026-12-25T07:59:09+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:ab0c761a3870b4bc04f17dc86cb58004c41f9261ee3ef0a08584991e3cfa8833
+content_hash: sha256:318cb2194c108e1081707622bc73202d76c2fa4df05d01d29bbb62f1b52a2c59
 ---
 
 ## 概述
@@ -114,7 +114,7 @@ Text组件提供了[enableDataDetector](../harmonyos-references/ts-basic-compone
 
    实现效果如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/ReaEqV15QS-yut5mlmq50g/zh-cn_image_0000002810522986.png?HW-CC-KV=V1&HW-CC-Date=20261218T232659Z&HW-CC-Expire=31536000000&HW-CC-Sign=589E3CF1D51CCBB7EC1A1A2D7285B3B4E08C663311EF0B81757DC84AA5A8157B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/aRT90VCeRiC1jdaTsD3e4Q/zh-cn_image_0000002812744144.png?HW-CC-KV=V1&HW-CC-Date=20261224T235909Z&HW-CC-Expire=31536000000&HW-CC-Sign=93F0D2DFB3CCE6C00930F491FAFFF398DD1CE4E65FA3C62851A7A0DB384DB29E)
 3. 启用特殊文本识别。
 
    在Text组件上启用[enableDataDetector](../harmonyos-references/ts-basic-components-text.md#enabledatadetector11)属性，即可实现对一段文字中的链接、日期、电话号码、地址、邮箱等特殊文本进行自动识别并标记。
@@ -127,7 +127,7 @@ Text组件提供了[enableDataDetector](../harmonyos-references/ts-basic-compone
 
    分别传入包含标准HTTP/HTTPS链接、App Linking链接、日期、电话号码、地址、邮箱等文字内容到TextLink组件中，均以可交互形式显示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/aPyryxTZSiuCOuzA6lVkIw/zh-cn_image_0000002838482921.png?HW-CC-KV=V1&HW-CC-Date=20261218T232659Z&HW-CC-Expire=31536000000&HW-CC-Sign=94D2DB5ECF736FCA4DF3305D52F19F9EC8A2E05091EC935316E3D6537216EA9F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/IwlmdNu8S4KognUJtXqmxg/zh-cn_image_0000002840743987.png?HW-CC-KV=V1&HW-CC-Date=20261224T235909Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E3D572835B914A1530AAEB0CDE55BBCB459F685858960C9546AFE53A2A37A07)
 
 ## 示例代码
 

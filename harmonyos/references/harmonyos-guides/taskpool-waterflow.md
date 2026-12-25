@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/taskpool-wate
 title: ArkUI瀑布流渲染场景
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS并发 > 应用多线程开发实践 > 应用多线程开发实践案例 > ArkUI瀑布流渲染场景
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:47:33+08:00
-doc_updated_at: 2026-11-18
+scraped_at: 2026-12-25T07:59:14+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:d7bf9991b310797c04f9abf24026f84c00cdca3905a4668e94b467272963fc65
 ---
 

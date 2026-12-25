@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/jsvm-locate-m
 title: JSVM 定位内存泄漏问题指导
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API典型使用场景指导 > JSVM 定位内存泄漏问题指导
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:06+08:00
+scraped_at: 2026-12-25T08:00:54+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2e1459f1102c1de4dfdc71c3148f0a08455ed3e6ecf35061ba89b08411e9a6c7
+content_hash: sha256:7e2881528d77e4f1ee879c86909bfa4ccb4812072d6ce9e491f5086e781119bb
 ---
 
 JSVM的内存占用包括Native内存占用(C/C++侧的内存占用)和底层的JS引擎的堆内存占用，JS引擎会维护一个堆来管理其生成的JS对象，其生命周期由JS引擎维护，除此之外的内存我们归为Native内存。用户在使用JSVM时，可能碰到这两种内存异常增长的情况。
@@ -20,7 +20,7 @@ JSVM的内存占用包括Native内存占用(C/C++侧的内存占用)和底层的
 hidumper --mem $(pidof dest_app)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/7RNa7-04Qo6rG0u6x7cutQ/zh-cn_image_0000002810365392.png?HW-CC-KV=V1&HW-CC-Date=20261218T232905Z&HW-CC-Expire=31536000000&HW-CC-Sign=80EDE44A2FC5CDE268144203DFE4D3A2779A56FB1C1763FE070C274502EC624E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/wVuULhGzQcCDJ6lXT6UjpA/zh-cn_image_0000002840626393.png?HW-CC-KV=V1&HW-CC-Date=20261225T000054Z&HW-CC-Expire=31536000000&HW-CC-Sign=A935F870D9F371BB5DCA89FF639CC5552956B403AB16B235DBB4CC9DBEFF8298)
 
 ## Native内存泄漏定位
 
@@ -49,10 +49,10 @@ OH_JSVM_GetReferenceValue(env, reference, &result);
 
 1. 使用Profiler的Allocation模块记录一段时间内的Native内存信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/MbTohSHqTZ6TmZctmh6NKw/zh-cn_image_0000002838525291.png?HW-CC-KV=V1&HW-CC-Date=20261218T232905Z&HW-CC-Expire=31536000000&HW-CC-Sign=396ABEA86EE122FB17EFA84A95E73264BECF3AC6F8C117EDF2C35B482A8DCB89)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/0XpnWHa6SkK4Id7UqxI2-g/zh-cn_image_0000002812586538.png?HW-CC-KV=V1&HW-CC-Date=20261225T000054Z&HW-CC-Expire=31536000000&HW-CC-Sign=82AF6A71AD43A78A6161C5D6A4F389B4BD1B4E788C790C1DB19CB935AD7CD301)
 2. 比较这段时间内"Created & Existing"的内存变化情况，如果存在占比较大且Count较大的未释放内存，则怀疑存在内存泄漏，展开进一步查看调用栈。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/YDybgMW8TVmPXa41qvU8-w/zh-cn_image_0000002810525388.png?HW-CC-KV=V1&HW-CC-Date=20261218T232905Z&HW-CC-Expire=31536000000&HW-CC-Sign=A60A09FE7D118C31069BAC42B60BF58ACD1D864B8E27907C00F9A10B7B08254D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/phtVCiP6TJOqEwleVQZwCw/zh-cn_image_0000002812746544.png?HW-CC-KV=V1&HW-CC-Date=20261225T000054Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB9C676A9370913D7E884D082466D7B01A73195DA0CF585B4B96E11135DE2DA2)
 
 ## JS引擎堆内存泄漏定位
 
@@ -77,7 +77,7 @@ JSVM目前提供了OH\_JSVM\_OpenInspector开启inspector，参考[使用OH\_JSV
 
 通过使用DevTools工具，对目标场景内的堆内存进行快照（快照前先点击上方的垃圾回收按钮进行垃圾回收），利用快照对比功能，找到未释放的JS对象和其所在源码中的位置，进一步指导定位堆内存未释放的原因。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/ajs03n4pRTuOWTll4te1vA/zh-cn_image_0000002838485321.png?HW-CC-KV=V1&HW-CC-Date=20261218T232905Z&HW-CC-Expire=31536000000&HW-CC-Sign=1947ABC9121AF9A366D35E3B72FCE2F115367F64D651463AF8447B78AFC65FDE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/4z_TXu7aQMy5QcD5jTZU4Q/zh-cn_image_0000002840746385.png?HW-CC-KV=V1&HW-CC-Date=20261225T000054Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C77308BC010F9FDE0B0AE2539486DF4227407DF42464B3849F3E0266E752C9E)
 
 ### 通过 --heap-dump-on-oom 在OOM时自动导出堆转储
 

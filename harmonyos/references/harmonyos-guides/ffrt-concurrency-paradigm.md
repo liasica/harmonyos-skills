@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ffrt-concurre
 title: Function Flow Runtime并发范式
 breadcrumb: 指南 > 系统 > 基础功能 > Function Flow Runtime Kit（任务并发调度服务） > Function Flow Runtime并发范式
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:55+08:00
+scraped_at: 2026-12-25T07:59:55+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:5a24a31c633a3aed6bad03424ee6c8bee7d8ac44b97205c21db1d7cb2e0ee36a
+content_hash: sha256:3d2a707d0e72d98325ab321d1b11409645522d0db56924bfb65e231391f35c5d
 ---
 
 为了应对实际业务中，任务执行顺序固定、灵活优先级调度以及复杂的任务依赖关系等场景，FFRT支持串行队列、并发队列和图依赖三种不同的并发范式。
@@ -20,7 +20,7 @@ content_hash: sha256:5a24a31c633a3aed6bad03424ee6c8bee7d8ac44b97205c21db1d7cb2e0
 4. **简化开发**：相较于手动管理锁和同步机制，串行队列的使用更加简洁明了。开发者只需将任务添加到队列中，系统会自动处理任务的调度和执行顺序，减少了开发和调试的复杂性。
 5. **资源管理**：在某些情况下，限制并发任务的数量可以避免资源争用和过载。串行队列可以控制并发任务的数量，优化系统资源的使用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/oQfrWJt9T1mte6f1XjUsVQ/zh-cn_image_0000002838484259.png?HW-CC-KV=V1&HW-CC-Date=20261218T232754Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AB2DE6F27AF6FE1B23F177C32243D90A04C88D37CEB5A6A6F91456F9986039A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/yum7CSZ2T3SQapLlqWqQTg/zh-cn_image_0000002840745321.png?HW-CC-KV=V1&HW-CC-Date=20261224T235955Z&HW-CC-Expire=31536000000&HW-CC-Sign=82DB14CF4B6A727931ECCB42A1BA556714E76215C5AA77A53324D14875F2E5D4)
 
 串行队列并发范式开发样例可以参考[串行队列(C)](ffrt-concurrency-serial-queue-c.md)/[串行队列(C++)](ffrt-concurrency-serial-queue-cpp.md)
 
@@ -33,7 +33,7 @@ content_hash: sha256:5a24a31c633a3aed6bad03424ee6c8bee7d8ac44b97205c21db1d7cb2e0
 3. **任务调度灵活**：并发队列允许任务按照不同的优先级（Priority）和QoS进行调度，确保关键任务能够及时执行，提高系统的响应速度。
 4. **避免资源冲击**：并发队列允许设置最大并发度，避免任务并发过多对系统资源造成的冲击，从而保证系统的稳定性和性能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/LqPSRrH6SGagDI8h0bqs5w/zh-cn_image_0000002810364332.png?HW-CC-KV=V1&HW-CC-Date=20261218T232754Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6EE583011202BA3537C645DCBFCD8F7D56FE758C999B36B8F2A43168F528317)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/WFujybLwQ6-RSFZPqKoBVA/zh-cn_image_0000002840625331.png?HW-CC-KV=V1&HW-CC-Date=20261224T235955Z&HW-CC-Expire=31536000000&HW-CC-Sign=258376223C3B87633908DB0DF50F8CD4C99E375DA9A4F794DC3463656B93585C)
 
 并发队列并发范式开发样例可以参考[并发队列(C)](ffrt-concurrency-concurrent-queue-c.md)/[并发队列(C++)](ffrt-concurrency-concurrent-queue-cpp.md)
 
@@ -46,7 +46,7 @@ content_hash: sha256:5a24a31c633a3aed6bad03424ee6c8bee7d8ac44b97205c21db1d7cb2e0
 3. **并行任务执行**：图依赖并发范式允许多个不相互依赖的任务并行执行，从而最大化利用系统的计算资源，提高并发度和执行效率。
 4. **结构化并发**：图依赖并发范式中可以通过明确的任务生命周期和依赖关系，确保并发任务的创建和完成在代码结构中清晰可见，减少并发编程的复杂性和错误。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/t078OqrkShCPXl3-ECpLMQ/zh-cn_image_0000002838524229.png?HW-CC-KV=V1&HW-CC-Date=20261218T232754Z&HW-CC-Expire=31536000000&HW-CC-Sign=802E6B8660B4AACF06835F54C94D20C8BD51551E26A0D87BF123CE45C2DEBECB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/S0tPqlE1QmyEuw6eR8qgvg/zh-cn_image_0000002812585476.png?HW-CC-KV=V1&HW-CC-Date=20261224T235955Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E53ED99AA787F5C937156509AB63975A4F0BD6ECF320C8B2A648AA2F5D5274C)
 
 图依赖并发范式开发样例可以参考[图依赖并发(C)](ffrt-concurrency-graph-c.md)/[图依赖并发(C++)](ffrt-concurrency-graph-cpp.md)
 
@@ -56,10 +56,10 @@ content_hash: sha256:5a24a31c633a3aed6bad03424ee6c8bee7d8ac44b97205c21db1d7cb2e0
 
 1. **多线程协作**：在许多实际应用中，某些功能需要在特定环境进行运行，而其他功能可以在任何环境运行，这个时候需要多线程协作，部分功能在A线程运行，然后回到B线程，最后再回到A线程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/9lIhnMpcRQSsCUNtryyzBQ/zh-cn_image_0000002810524328.png?HW-CC-KV=V1&HW-CC-Date=20261218T232754Z&HW-CC-Expire=31536000000&HW-CC-Sign=45376333349983F8AFDDE460A9EA34F3FC459EAFEA42271FB46DDEE083609596)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/XklVNExPQJm719O_L1WabQ/zh-cn_image_0000002812745480.png?HW-CC-KV=V1&HW-CC-Date=20261224T235955Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1743372791DE334DC5D1B76C17268EFBBDBC3D0FF549BD7B6C6BE28607197C0)
 2. **动态并发调度**：有些场景并发任务数量动态变化，时多时少，所以可以通过动态调整worker数量来最大提升性能，降低调度开销。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/Fm4fw7UjSRSn9q-eL43jcw/zh-cn_image_0000002838484261.png?HW-CC-KV=V1&HW-CC-Date=20261218T232754Z&HW-CC-Expire=31536000000&HW-CC-Sign=143DF25B0C6DF6559F69D5598A56C3774475872429D9281C0F6890EDE9C6A5B4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/1UlhWJsoQN66eIUoaQEJGA/zh-cn_image_0000002840745323.png?HW-CC-KV=V1&HW-CC-Date=20261224T235955Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F3EDAD72428CC6CD62DC990B8BF0324BB847B2883564444807D19276DC9648D)
 
    图中的参数如下所示：
 

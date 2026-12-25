@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/linking-kit-faq
 title: App Linking常见问题排查
 breadcrumb: FAQ > 应用服务开发 > 应用链接跳转服务（App Linking Kit） > 常见问题 > App Linking常见问题排查
 category: harmonyos-faqs
-scraped_at: 2026-12-17T09:27:41+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:bb8cc4b2b33f1f1057583c9b9052cd836acc68061e87bab6b639f4bcd62c635e
+scraped_at: 2026-12-25T08:08:13+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:524442c124bc8d72ba33df2e93ba38d8192c1b5bcbbffa6c256e446bc0c0f612
 ---
 
 **Q：开发者在HarmonyOS 开发者中心开通了App Linking服务，并且在域名服务器上配置了对应文件，HarmonyOS 开发者中心上面也显示发布成功，但是点击跳转失败，提示16000019，是什么原因呢？**
@@ -117,3 +117,13 @@ content_hash: sha256:bb8cc4b2b33f1f1057583c9b9052cd836acc68061e87bab6b639f4bcd62
 **Q：使用其他平台的App Linking SDK生成聚合链接（短链）后，在HarmonyOS手机自带浏览器中打开该链接，点击页面中的打开App按钮，为何打开的页面链接是intent://形式，而非生成链接时传入的deeplink？**
 
 **A：**intent协议是其他平台的应用拉起协议，系统不支持该协议，该聚合链接在浏览器中打开时会触发intent协议，导致打开的页面链接是intent://形式，而非生成链接时传入的deeplink。建议适配上架HarmonyOS应用，上架后可通过App Linking聚合链接实现应用跳转。
+
+**Q：使用第三方开放平台创建的厂商联合OneLink短链，在浏览器地址栏直接输入或扫码打开后，为何未跳转至应用市场详情页，而是进入兜底页面？**
+
+**A**：原因如下：
+
+1. 在浏览器地址栏直接输入链接不会触发App Linking，[直达应用市场能力](../harmonyos-guides/applinking-direct-to-ag.md)不支持扫码场景。
+2. App Linking需在域名下配置applinking.json文件，而OneLink场景下通常无法进行此类配置，无法保留原短链。
+3. App Linking属于HarmonyOS应用的能力，需应用上架应用市场后方可使用，不支持由第三方服务商提供服务的应用条目。
+
+   若需通过点击链接跳转至应用详情页，请配置App Linking，配置后即可实现跳转至应用市场下载详情页，具体配置可参考App Linking服务介绍。若OneLink链接域名下能配置对应的applinking.json文件，则只要上架HarmonyOS应用并配置App Linking，即可拉起应用市场。点击聚合链接相当于在其他平台设备上点击了对应的URL，其他品牌手机能否拉起对应应用商店，取决于各品牌手机的拉起逻辑。

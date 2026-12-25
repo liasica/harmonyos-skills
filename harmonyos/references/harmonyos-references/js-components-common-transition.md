@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: 转场样式
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 组件通用信息 > 转场样式
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:08+08:00
+scraped_at: 2026-12-25T08:02:35+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:eddc54ee5709d7989ab1524284ed9d64dcb4e427ae5a93038b366d2fbdff18ae
+content_hash: sha256:8298dada69a91268712545aba0b79a34a8f5b013827d6aaa7053d4f47439847e
 ---
 
 **说明** 
@@ -35,7 +35,7 @@ content_hash: sha256:eddc54ee5709d7989ab1524284ed9d64dcb4e427ae5a93038b366d2fbdf
 
    **图1** 共享元素转场默认效果
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/acwvQPWZRHSrSl-lnsI10w/zh-cn_image_0000002838526217.png?HW-CC-KV=V1&HW-CC-Date=20261218T233108Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D071780C1074D90F8A21F96AB6F31EC2F63636FCBAE9D1DA8F4EA3F9FFDE12A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/j72FnEfNTKmCW7SDH42tEQ/zh-cn_image_0000002812587478.png?HW-CC-KV=V1&HW-CC-Date=20261225T000235Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4F39F90B4C3BEF6C94E4CD5618F4847DBACE605107005C9BD7452D04BED08EE)
 3. 共享元素动画对元素的边框、背景色不生效。
 4. 共享元素转场时，由于页面元素会被隐藏，故页面元素配置的动画样式/动画方法失效。
 5. 动态修改shareid5+：若组件A的shareid被组件B的shareid覆盖，组件A的共享元素效果将失效。即使后续修改组件B的shareid，组件A的共享元素效果也不会恢复。
@@ -213,7 +213,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/xVcEwoVRQESr9uhJYjTRXA/zh-cn_image_0000002810526314.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233108Z&HW-CC-Expire=31536000000&HW-CC-Sign=493F9F2BC409121E640E7F48AEA4C8D2F193E5698427E084901F295B3D903A42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/StLIM0HlRlSaBc1ZRd4L8w/zh-cn_image_0000002812747482.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000235Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7D9215D05637AB9D198F2011D49CFB7984BF0D0EF23266C79083BFAB88EDBCF)
 
 ## 页面转场样式
 
@@ -234,11 +234,11 @@ export default {
 
    a. push场景下：进入页面栈的Page2.js应用transition-enter描述的动画配置；进入页面栈第二位置的Page1.js应用transition-exit描述的动画配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/iruqvklxTA6AU_qLaSLVwA/zh-cn_image_0000002838486247.png?HW-CC-KV=V1&HW-CC-Date=20261218T233108Z&HW-CC-Expire=31536000000&HW-CC-Sign=3108878F5EDD3229763C07C249169070F0B6922232014D8AE1D9E27D8375242B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/hpaVQx6OTym22WShRd0Dpg/zh-cn_image_0000002840747325.png?HW-CC-KV=V1&HW-CC-Date=20261225T000235Z&HW-CC-Expire=31536000000&HW-CC-Sign=88F2C20514036F517CCFEB810245726D29E59BFB49A92EB7574EEDDB8F7FE22F)
 
    b. back场景下：退出页面栈的Page2.js应用transition-enter描述的动画配置，并进行倒播；从页面栈第二位置进入栈顶位置的Page1.js应用transition-exit描述的动画配置，并进行倒播。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/sn135wrnRGOboJZD4Y_x5Q/zh-cn_image_0000002810366320.png?HW-CC-KV=V1&HW-CC-Date=20261218T233108Z&HW-CC-Expire=31536000000&HW-CC-Sign=6937DA24ECFF531A1FFEE375D1E3882D67F8967C05BA0201C91C1FA07F3E7EA3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/MqIZ0p7GQgS-sLfWjoFM4w/zh-cn_image_0000002840627337.png?HW-CC-KV=V1&HW-CC-Date=20261225T000235Z&HW-CC-Expire=31536000000&HW-CC-Sign=561709F1C7F1E4DDB294B61CD8E704E4F0B996EFB74620AB14EDD660BE4F39C7)
 
 ### 示例
 
@@ -377,4 +377,4 @@ Page1有一个不透明盒子，点击盒子会跳转到Page2，当点击Page2�
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/1m3-q_xVT3ufhuOvw6k7Rw/zh-cn_image_0000002838526219.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233108Z&HW-CC-Expire=31536000000&HW-CC-Sign=708B94F00A221FB8486DCB563383BBB1437059186DF9ADE45618D1B0A7582E5E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/uQZOCkeVRImuDRKku8MfdA/zh-cn_image_0000002812587480.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000235Z&HW-CC-Expire=31536000000&HW-CC-Sign=2937786692C9DC1358266818AF71C4F08830946B7BD39AB64ECE441DAAB28941)

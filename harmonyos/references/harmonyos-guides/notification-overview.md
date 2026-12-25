@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-
 title: Notification Kit简介
 breadcrumb: 指南 > 应用服务 > Notification Kit（用户通知服务） > Notification Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:44+08:00
+scraped_at: 2026-12-25T08:00:36+08:00
 doc_updated_at: 2026-09-17
-content_hash: sha256:674625e68af83575ab328f4004a6c243bb33b0f99bd42714a8b70c08e64026a9
+content_hash: sha256:7da3bb48b16a2480f4ec0310dc79ee6cae4ea1cb6a81e7fb0ae9a8de8071174c
 ---
 
 Notification Kit（[用户通知服务](notification-glossary.md#notification-kit用户通知服务)）为开发者提供[本地通知](notification-glossary.md#local-notification本地通知)发布通道，开发者可借助Notification Kit将应用产生的通知直接在客户端本地推送给用户，本地通知根据通知类型及发布场景会产生对应的铃声、振动、横幅、锁屏、自动亮屏、状态栏图标和[通知中心](notification-glossary.md#notification-center通知中心)的显示。
@@ -27,11 +27,11 @@ Notification Kit支持的能力主要包括：
 * 查询应用自身通知开关状态。
 * 应用通知用户的能力默认关闭，开发者可拉起授权框，请求用户授权发布通知。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/q5pih_BKRyepGH7owrWmEQ/zh-cn_image_0000002838524945.png?HW-CC-KV=V1&HW-CC-Date=20261218T232844Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F4FD67F13F97591B4EB8BC9E276C921158837377CF7B0C905C154562102E644)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/ZfW-ZQmqRQ2pNDij_uzgzA/zh-cn_image_0000002812586192.png?HW-CC-KV=V1&HW-CC-Date=20261225T000036Z&HW-CC-Expire=31536000000&HW-CC-Sign=858AF41C66036C85A0F023F4BE09C164CF22D7021711B8B6131D08764DAC2FF4)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/-o_2_rAjQB6obSBUQT6KPQ/zh-cn_image_0000002810525042.png?HW-CC-KV=V1&HW-CC-Date=20261218T232844Z&HW-CC-Expire=31536000000&HW-CC-Sign=76215F9A98C47D0862AC337DCAA5A9C90EF1B5A542BB2632D0B4424B3CDB3151)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/h14crKESSXCbmBb9paQtaA/zh-cn_image_0000002812746196.png?HW-CC-KV=V1&HW-CC-Date=20261225T000036Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8DE1BFD7693C5C0A71650965AA5E0109C3EA4A791B496A2CD480307739AE18B)
 
 使用Notification Kit的主要业务流程如下：
 

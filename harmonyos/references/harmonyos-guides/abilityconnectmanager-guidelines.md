@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/abilityconnec
 title: 跨设备连接UIAbility开发指南
 breadcrumb: 指南 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > 应用跨设备连接管理 > 跨设备连接UIAbility开发指南
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:48+08:00
+scraped_at: 2026-12-25T07:59:50+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:b8579bf7d2b05c3065bb0b9f9dfbfbf109b6632ae05175b6889c0b2bd87218a8
+content_hash: sha256:790a03afba1566ad24009574caeb80c98fa034d9f474c8248477afa6350cfc2d
 ---
 
 ## 简介
@@ -37,7 +37,7 @@ content_hash: sha256:b8579bf7d2b05c3065bb0b9f9dfbfbf109b6632ae05175b6889c0b2bd87
 
 **图1** 应用跨设备连接运行机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/ccW8-PfIQ9uGHqdFAasGog/zh-cn_image_0000002810524278.png?HW-CC-KV=V1&HW-CC-Date=20261218T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BADF0AB5A573BFE1C856C42629F5899FFB7049B66EDE2FF2245A913DFF4EDD5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/n9E5efMPSjCmZUoAWoLuZA/zh-cn_image_0000002812745428.png?HW-CC-KV=V1&HW-CC-Date=20261224T235950Z&HW-CC-Expire=31536000000&HW-CC-Sign=731CB749FF29418731E9E2FC26D5FF40E03ABB31DA5BF304387CEB1880388537)
 
 ### 约束与限制
 

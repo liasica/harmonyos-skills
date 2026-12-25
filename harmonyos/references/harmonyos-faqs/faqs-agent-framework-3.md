@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-agent-fram
 title: 应用内呼出智能体提示“智能体未授权给该应用”
 breadcrumb: FAQ > AI功能开发 > 计算平台 > 智能体框架（Agent Framework） > 应用内呼出智能体提示“智能体未授权给该应用”
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:55:00+08:00
-doc_updated_at: 2026-06-26
+scraped_at: 2026-12-25T08:08:35+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:596c2e5938264e6ddc1a6508118b713a99b0e30a9f5c0695674ea4610c9e0a18
 ---
 

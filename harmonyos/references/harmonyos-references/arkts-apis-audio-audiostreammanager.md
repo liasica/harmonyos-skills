@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (AudioStreamManager)
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > ArkTS API > @ohos.multimedia.audio (音频管理) > Interface (AudioStreamManager)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:47+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:0b1b140695d13a0004e2703a7ec381eb77b6a4de89ba4cd4482b228b4bc67adf
+scraped_at: 2026-12-25T08:04:28+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:f0caa70c71b5649edf2ec70a9b0f39bf5bc7eb907663d57c688f425d53a50915
 ---
 
 AudioStreamManager是音频系统中的音频流管理模块。本模块提供音频流生命周期管理能力，包括音频渲染器和采集器的信息查询、状态监听、音效模式管理等。当开发者需要实时掌握音频流状态变化以优化音频应用用户体验时，使用本模块接口完成相关操作。
@@ -145,7 +145,10 @@ audioStreamManager.getCurrentAudioCapturerInfoArray((err: BusinessError, audioCa
     console.error(`Failed to obtain current audio capturer info array. Code: ${err.code}, message: ${err.message}`);
     return;
   }
-  console.info(`Succeeded in obtaining current audio capturer info array, audioCapturerChangeInfoArray: ${JSON.stringify(audioCapturerChangeInfoArray)}.`);
+  console.info(`Succeeded in obtaining current audio capturer info array, count: ${audioCapturerChangeInfoArray.length}.`);
+  for (let i = 0; i < audioCapturerChangeInfoArray.length; i++) {
+    console.info(`streamId for ${i} is: ${audioCapturerChangeInfoArray[i].streamId}`);
+  }
 });
 ```
 

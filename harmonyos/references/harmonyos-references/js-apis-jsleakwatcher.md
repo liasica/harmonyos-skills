@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-j
 title: "@ohos.hiviewdfx.jsLeakWatcher (ArkTS泄漏检测)"
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > ArkTS API > @ohos.hiviewdfx.jsLeakWatcher (ArkTS泄漏检测)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:42+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:cc7f59b395463fc3278f4bde3c0cb21f9642f1b5e2e14c74ce4455b077cf5d3d
+scraped_at: 2026-12-25T08:04:23+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:6fbe920fc69b63d5df02e6378943fa06e3f8574af6ddc2a8b9be916ff2a415c1
 ---
 
 本模块提供了监控ArkTS对象是否发生泄漏的能力，可在应用开发、测试阶段发现并定位ArkTS对象的内存泄漏问题。
@@ -169,7 +169,7 @@ enableLeakWatcher(isEnabled: boolean, configs: Array<string>, callback: Callback
 ```ts
 let config: Array<string> = ['XComponent'];
 // 监测ArkTS对象XComponent的内存泄漏
-// 传入空数组代表监测全部对象
+// 本示例仅监测XComponent对象；如需监测全部对象，可传入空数组[]
 jsLeakWatcher.enableLeakWatcher(true, config, (filePath: Array<string>) => {
     console.info('JsLeakWatcher leaklistFileName:' + filePath[0]);
     console.info('JsLeakWatcher heapDumpFileName:' + filePath[1]);

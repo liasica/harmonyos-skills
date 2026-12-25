@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/sendable-cons
 title: Sendable使用规则与约束
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS并发 > 并发线程间通信 > 线程间通信对象 > Sendable对象 > Sendable使用规则与约束
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:47:32+08:00
-doc_updated_at: 2026-11-18
+scraped_at: 2026-12-25T07:59:14+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:8db29f55ec68e6a91d15be816c298d5a84ce86da9e91a68433a3ca59b273389f
 ---
 

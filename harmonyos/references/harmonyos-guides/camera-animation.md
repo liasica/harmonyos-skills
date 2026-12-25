@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-animat
 title: 相机基础动效(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 相机基础动效(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:13+08:00
+scraped_at: 2026-12-25T08:00:10+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:ec09f04b5dcb107d8375c484a49c85039af8136aba38b5d06b2a10de5091e2da
+content_hash: sha256:a97fbfa26bd09f7a2244eca6551f4b892731b568eacc25720b4ed715a8463837
 ---
 
 在使用相机过程中，当遇到相机模式切换、前后置镜头切换等场景时，会不可避免地出现预览流替换。为优化用户体验，可合理使用动效过渡。本文主要介绍如何使用预览流截图，并通过ArkUI提供的[animateToImmediately](../harmonyos-references/arkts-apis-uicontext-uicontext.md#animatetoimmediately23)接口触发显式动画功能，实现下方三种核心场景动效。
@@ -14,17 +14,17 @@ content_hash: sha256:ec09f04b5dcb107d8375c484a49c85039af8136aba38b5d06b2a10de509
 
   图片为从录像模式切换为拍照模式的效果。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/FpGsiVr3SAq3rVfRAtQ06w/zh-cn_image_0000002810364494.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232812Z&HW-CC-Expire=31536000000&HW-CC-Sign=A276745B089726BDCA58DFA3F7E62AF0920AA3720B65122F87E770A96141CBD0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/LXzjqaTmQt-r5oFT1hQSiQ/zh-cn_image_0000002840625495.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC5FB5E8F4479BD23FF903B00F873BB60FDA2468F90EBB0D7368560435A48847)
 * 前后置切换动效，使用预览流截图做翻转模糊动效过渡。
 
   图片为从前置相机切换为后置相机的效果。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/0omfb5KyS3S-9cUVKcX3xg/zh-cn_image_0000002838524391.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232812Z&HW-CC-Expire=31536000000&HW-CC-Sign=572EE771D340BAA5CBFD512E486CFF9CD04AEFA31B4FC1F5813B7D988B588145)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/GLARsgPhTuCN6LJeCNSY2w/zh-cn_image_0000002812585638.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=0980D3F2F40DFFE25A5C1C7BB6861CB874D8746E229B88868E4C7C6918FE2259)
 * 拍照闪黑动效，使用闪黑组件覆盖预览流实现闪黑动效过渡。
 
   图片为点击完成拍摄的效果。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/9nl87DQmSI6EvCBPT35L3w/zh-cn_image_0000002810524490.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232812Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BBD75FCC774213FC744309FDC92F6272016B3FBE87F375B52FD5BDFF4A29A7D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/dOmhu7XMQPGa0kFNOioIdg/zh-cn_image_0000002812745642.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BCBC7B9457AEB8A43F756FB7A4B74AD818F31AF46A1EBDE0E7AF1C54A971D86)
 
 ## 闪黑动效
 

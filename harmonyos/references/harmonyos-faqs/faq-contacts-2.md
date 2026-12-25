@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-contacts-2
 title: 调用queryContactsByPhoneNumber接口异常怎么解决
 breadcrumb: FAQ > 应用服务开发 > 联系人服务（Contacts Kit） > 调用queryContactsByPhoneNumber接口异常怎么解决
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:40+08:00
-doc_updated_at: 2026-10-27
+scraped_at: 2026-12-25T08:08:09+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:748256722b3239df0519166faeeb8b3f59965bbd43c83cf408d4838c92d8d458
 ---
 

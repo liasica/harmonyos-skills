@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 使用云存储上传文件失败，提示“404:Product does not exist”
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > Cloud Foundation Kit常见问题 > 云存储 > 使用云存储上传文件失败，提示“404:Product does not exist”
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:33+08:00
+scraped_at: 2026-12-25T08:00:27+08:00
 doc_updated_at: 2026-03-19
-content_hash: sha256:5ecd970a06598ade1b27c592d0d5f1f88c09b727f059b85e5659775fb1c586c1
+content_hash: sha256:63a4f701b1edaf971eb68737b26243995ba922a67c9665e538d29bed28d5c05a
 ---
 
 **问题现象**
 
 使用云存储上传文件失败，HiLog提示“404:Product does not exist”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/BfgwPqE8RrG4MYN-NBuQFg/zh-cn_image_0000002810364852.png?HW-CC-KV=V1&HW-CC-Date=20261218T232833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0C6B3FFB0F6C994A15A41C75177EE80BCB53DAEF3F2CEB9E22CB6572B8357EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/nSjEzGAnQwOuLs2LGp5I2g/zh-cn_image_0000002840625853.png?HW-CC-KV=V1&HW-CC-Date=20261225T000027Z&HW-CC-Expire=31536000000&HW-CC-Sign=638E93E3F34BDFF6B2671344808819BE033090D1FC10BA5E92B8E93DEEDCB58B)
 
 **解决措施**
 

@@ -3,11 +3,11 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: 概述
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏渲染加速服务 > 超帧功能开发 > 外插模式 > 概述
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:24+08:00
+scraped_at: 2026-12-25T08:00:19+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:d0b481f824becc7db2ad67a8afa3ec0e05cf3653157a47c6ff1f46c7e9d9e072
+content_hash: sha256:507f43d7ed76daca222b6c83701112784c7f05d7a480880b0ab4247817e7d9df
 ---
 
 超帧外插模式是利用相邻两个真实渲染帧进行超帧计算并生成未来一帧预测帧，即利用第N-1帧、第N帧真实帧预测第N+0.5帧预测帧，如下图所示。由于外插模式不改变渲染时间线和显示时间线的帧间顺序，因此不会导致响应时延的增加。但由于外插模式预测的是未来帧画面，当发生场景画面帧间差异大、相机或物体运动方向突变时，在预测帧的画面边缘和物体边缘容易出现拖影和模糊现象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/3hCP5FDoTVuVDRXh01ohaw/zh-cn_image_0000002810524668.png?HW-CC-KV=V1&HW-CC-Date=20261218T232823Z&HW-CC-Expire=31536000000&HW-CC-Sign=003F65B45B227AC59E6447D826461455ED058316AA091C444BB412FBE1E9038B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/eN7VhebkQq6xN97IaSWF_A/zh-cn_image_0000002812745820.png?HW-CC-KV=V1&HW-CC-Date=20261225T000019Z&HW-CC-Expire=31536000000&HW-CC-Sign=8051B2C4C60CA30756286379C36595DE7D321D96A83853C12DA9226F44D425FA)

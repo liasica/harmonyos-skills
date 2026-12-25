@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-skill
 title: 方案概述
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 技能调用方案 > 接入方案 > 任务执行类场景方案（装饰器接入方式） > 方案概述
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:00+08:00
+scraped_at: 2026-12-25T08:00:50+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:28eca58838bbf80c9d269f943fe298e8449c36ab0bfe23c92d7c2c4b569839f1
+content_hash: sha256:deea9e8dd1f7136784efb97c59465eca1cccd51dc7a2f5f284d9f5ebb2068ef9
 ---
 
 从6.0.0(20)开始，支持通过装饰器开发意图，支持将现有功能通过装饰器快速集成至系统入口。开发者可自定义意图，通过添加装饰器方式实现意图快速接入，支持Link跳转、Page和函数等意图装饰器，方便开发者快速开放应用内功能。
@@ -14,7 +14,7 @@ content_hash: sha256:28eca58838bbf80c9d269f943fe298e8449c36ab0bfe23c92d7c2c4b569
 
 自定义意图的触发语料要求必须包含所属应用/元服务的名称。以“XX商城”应用开发“打开购物车”的自定义意图为例，用户触发语料需包含“XX商城”，示例：打开XX商城的购物车。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/PghCoY20QnSK70SuRP7mow/zh-cn_image_0000002838485247.png?HW-CC-KV=V1&HW-CC-Date=20261218T232900Z&HW-CC-Expire=31536000000&HW-CC-Sign=19DB6CD48EA68C7D432FFC2E03F19D08509C6315FBB0106C3892539F2E80E2B9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/JtEx4bVKS3W_3dbwMutJVQ/zh-cn_image_0000002840746311.png?HW-CC-KV=V1&HW-CC-Date=20261225T000049Z&HW-CC-Expire=31536000000&HW-CC-Sign=71483AC8A308221F1AC84D881531D8B0136A6CB8F57D67D26A101CAA897C60D5)
 
 开发者可根据想要暴露的应用功能，选择不同类型的装饰器进行意图声明：
 

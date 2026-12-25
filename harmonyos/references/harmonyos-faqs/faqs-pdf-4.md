@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-pdf-4
 title: 如何为PDF添加指定的字符串生成新的PDF文件
 breadcrumb: FAQ > 应用服务开发 > PDF文档解析服务（PDF Kit） > 如何为PDF添加指定的字符串生成新的PDF文件
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:46+08:00
-doc_updated_at: 2026-07-30
+scraped_at: 2026-12-25T08:08:05+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:f61b0a5372d68117bd3bb91f92b5464e9d659bf393b48893a4d09d86c1e8bb23
 ---
 

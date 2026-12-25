@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/explicit-impl
 title: 显式Want与隐式Want匹配规则
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用模型 > 应用组件 > 信息传递载体Want > 显式Want与隐式Want匹配规则
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:26:58+08:00
+scraped_at: 2026-12-25T07:59:08+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:b920556cb4274b7f2852a2ba330f94ef4ed13adc64ae0f8f6b16c37200c28fcc
+content_hash: sha256:71dba840ed30a584e7bf875db2871b9d60df6451dcac9e5bc7f0e36ebfcc9628
 ---
 
 在启动目标应用组件时，会通过显式[Want](../harmonyos-references/js-apis-app-ability-want.md)或者隐式[Want](../harmonyos-references/js-apis-app-ability-want.md)进行目标应用组件的匹配，这里说的匹配规则就是调用方传入的[want](../harmonyos-references/js-apis-app-ability-want.md)参数中设置的参数如何与目标应用组件声明的配置文件进行匹配。
@@ -68,7 +68,7 @@ content_hash: sha256:b920556cb4274b7f2852a2ba330f94ef4ed13adc64ae0f8f6b16c37200c
 
 **图1** want参数的action匹配规则
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/4ZgOgUKSThOYtOoiYMxuPg/zh-cn_image_0000002838522857.png?HW-CC-KV=V1&HW-CC-Date=20261218T232658Z&HW-CC-Expire=31536000000&HW-CC-Sign=391A044ED61F6FAA25F47A46F9203167308D3F266427BD9C079CB9A65162022C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/WWf2Bg_DR3-UtVTWq-20XQ/zh-cn_image_0000002812584108.png?HW-CC-KV=V1&HW-CC-Date=20261224T235908Z&HW-CC-Expire=31536000000&HW-CC-Sign=F32CB4ACD8658E2D13A4AB69808EEBD9584F0A14979242150DB4793957DCE287)
 
 ### want参数的entities匹配规则
 
@@ -82,7 +82,7 @@ content_hash: sha256:b920556cb4274b7f2852a2ba330f94ef4ed13adc64ae0f8f6b16c37200c
 
 **图2** want参数的entities匹配规则
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/qFOic2lpT5eknSuqhDkzlg/zh-cn_image_0000002810522952.png?HW-CC-KV=V1&HW-CC-Date=20261218T232658Z&HW-CC-Expire=31536000000&HW-CC-Sign=28A42E8AF2F310C731FC260C906FA63B1D1D4E379C90BE59D9F101AE3C38BD1E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/FaLGUBYHT5-LcQaZZcg9kA/zh-cn_image_0000002812744110.png?HW-CC-KV=V1&HW-CC-Date=20261224T235908Z&HW-CC-Expire=31536000000&HW-CC-Sign=6388611576E4E6311F29613AD6E6ECE02F415FB6DDF258D1FDFC310887C35A80)
 
 ### want参数的uri和type匹配规则
 
@@ -113,7 +113,7 @@ content_hash: sha256:b920556cb4274b7f2852a2ba330f94ef4ed13adc64ae0f8f6b16c37200c
 
 **图3** want参数中uri和type皆不为空时的匹配规则
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/JLVuGH9TRuSrlsdBLFmf1g/zh-cn_image_0000002838482887.png?HW-CC-KV=V1&HW-CC-Date=20261218T232658Z&HW-CC-Expire=31536000000&HW-CC-Sign=926472B8AFA17C02E8F2EEFA62768CC3295F90EB37D676E6038D8CEEFB20B456)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/JHLT38gKTw-gZAyusTm8mw/zh-cn_image_0000002840743953.png?HW-CC-KV=V1&HW-CC-Date=20261224T235908Z&HW-CC-Expire=31536000000&HW-CC-Sign=37146745CB0BDD814B667555C0862493DF55CBEC60CA35748F60F34BE1917AB0)
 
 为了简化描述：
 
@@ -122,7 +122,7 @@ content_hash: sha256:b920556cb4274b7f2852a2ba330f94ef4ed13adc64ae0f8f6b16c37200c
 
 **图4** want参数中uri和type的具体匹配规则
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/oQ2fE9A0TamSWVSJuwTGXg/zh-cn_image_0000002810362960.png?HW-CC-KV=V1&HW-CC-Date=20261218T232658Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2CE617CCFAFF5E86DDDFEFDD522F929F935F135E0D16A3F63DEFCAB90F4C421)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/eJ87gfb0TE2mdHqhSJnEnw/zh-cn_image_0000002840623959.png?HW-CC-KV=V1&HW-CC-Date=20261224T235908Z&HW-CC-Expire=31536000000&HW-CC-Sign=EACB5CA9930B001510F53AE0FC502EB1C0B503A63CBB2A5C3191BC26214F0944)
 
 ### uri匹配规则
 
@@ -154,7 +154,7 @@ content_hash: sha256:b920556cb4274b7f2852a2ba330f94ef4ed13adc64ae0f8f6b16c37200c
 
 **图5** want参数中uri的匹配规则示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/KiczVBuLQ1mMw2pTi-mbdA/zh-cn_image_0000002838522859.png?HW-CC-KV=V1&HW-CC-Date=20261218T232658Z&HW-CC-Expire=31536000000&HW-CC-Sign=16D62837CA61460B7C16F941444CAFFBBF89C6B39C3333993A4963199FFCC50E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/gLj2XU_HScypjveUYunALQ/zh-cn_image_0000002812584110.png?HW-CC-KV=V1&HW-CC-Date=20261224T235908Z&HW-CC-Expire=31536000000&HW-CC-Sign=881283AEA690597DC7C851D6EFD355DFC794C6910A3E23F6A0AFFB946D427E14)
 
 ### type匹配规则
 
@@ -182,6 +182,6 @@ content_hash: sha256:b920556cb4274b7f2852a2ba330f94ef4ed13adc64ae0f8f6b16c37200c
 
 **图6** want参数中linkFeature具体匹配规则
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/fAYfwFswRk6SEoblVLiTig/zh-cn_image_0000002810522954.png?HW-CC-KV=V1&HW-CC-Date=20261218T232658Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED2FF2277544B995F4CBDB1D350F224DA76745E04160EA2F5CCB8E0D89183061)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/na5LvaO1Q6yx08kkVFt0pQ/zh-cn_image_0000002812744112.png?HW-CC-KV=V1&HW-CC-Date=20261224T235908Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B524AD6278B63023C1368B04020A4744167AA7D8586FC845D8E10F3876F87EE)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/ynLPAfhMTkilaJX7tL5kuA/zh-cn_image_0000002838482889.png?HW-CC-KV=V1&HW-CC-Date=20261218T232658Z&HW-CC-Expire=31536000000&HW-CC-Sign=92A782A23575E5872840DA2A8B4D406347DDB268B559AA9625B51077A6B968ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/TzmWxtOaQsCvO6OJg_VBhQ/zh-cn_image_0000002840743955.png?HW-CC-KV=V1&HW-CC-Date=20261224T235908Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CF03C000BEE82AF30148D2AA2BD16D63D7DBE9D7AF3362FA17664B2649FD9CC)

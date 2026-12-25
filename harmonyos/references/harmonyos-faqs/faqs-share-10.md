@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-share-10
 title: 如何隔空传送打开App Linking链接直达应用
 breadcrumb: FAQ > 应用服务开发 > 内容分享服务（Share Kit） > 如何隔空传送打开App Linking链接直达应用
 category: harmonyos-faqs
-scraped_at: 2026-11-21T09:19:14+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-25T08:08:10+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:afe5b0b2c9ba43afb2f6b0c586f911d28d6aca9735f14a1d8aeb0bd7bc811d56
 ---
 

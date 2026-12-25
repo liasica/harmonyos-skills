@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ffrt-concurre
 title: Function Flow Runtime图依赖并发(C++)
 breadcrumb: 指南 > 系统 > 基础功能 > Function Flow Runtime Kit（任务并发调度服务） > Function Flow Runtime开发样例(C++) > Function Flow Runtime图依赖并发(C++)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:55+08:00
+scraped_at: 2026-12-25T07:59:56+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:cc11b9e6ff501edab00c074ea436d6fd1959bf4ef6e834eff41ab537ba0cef32
+content_hash: sha256:d880689cc84fee2ff7aeefac82a5731a5c91d0891cbd6f2a1ccd6ef3ef2ac97b
 ---
 
 ## 概述
@@ -65,7 +65,7 @@ task4(OUT A);
 task5(OUT A);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/TR6QFt9dQ2yktcgbn2sIHA/zh-cn_image_0000002810364334.png?HW-CC-KV=V1&HW-CC-Date=20261218T232755Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2166EC35B07A8A2E22F2BAF77D4278E3EC13D108A4FAEB40437BEC3E777B33A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/_VTgjW93Rt6OsjM3x8a5yQ/zh-cn_image_0000002840625333.png?HW-CC-KV=V1&HW-CC-Date=20261224T235955Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3723B04F01238BD1233403663F55907B774D9A70641AA8AA68BEB76F335143D)
 
 为表述方便，本文中的数据流图均以圆圈表示Task，方块表示数据。
 
@@ -79,7 +79,7 @@ task5(OUT A);
 
 用户上传视频到流媒体平台，处理步骤包含：视频解析A、视频转码B、视频缩略图生成C、视频水印添加D和视频发布E，其中步骤B和步骤C可以并行执行。任务流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/pwoqXi5JR66bh0eJ4W4nZQ/zh-cn_image_0000002838524231.png?HW-CC-KV=V1&HW-CC-Date=20261218T232755Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7472EF82D10DF8639BAE3AD20A3C2CEF5AC21272B88CA5B9F6725F71DA36399)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Wf5X5a3LQuuEUGhVJzUYCg/zh-cn_image_0000002812585478.png?HW-CC-KV=V1&HW-CC-Date=20261224T235955Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C6D5E2D058A7BCCBF703556D08256AF0F6DF10429514DFE0602D42EEFF07323)
 
 借助FFRT提供的图依赖并发范式，可以描述任务依赖关系，同时并行化上述视频处理流程，代码如下所示：
 
@@ -173,7 +173,7 @@ Fibonacci(5) is 5
 
 各个任务在FFRT内部形成了一棵调用树：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/TYRe_8Y_Trid65TDgbBMlg/zh-cn_image_0000002810524330.png?HW-CC-KV=V1&HW-CC-Date=20261218T232755Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3577815461D400088D9164043115C84618970F48124842BFF18135B48A7E0F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/FOiklMKoSi2sB-ER3yDZMw/zh-cn_image_0000002812745482.png?HW-CC-KV=V1&HW-CC-Date=20261224T235955Z&HW-CC-Expire=31536000000&HW-CC-Sign=085020DB4E0B004FF91330D63184EE9C2D75AE4FDA56AD107612EF5C4DA284FE)
 
 ## 接口说明
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/car-walk-navi
 title: 下车步行导航流转
 breadcrumb: 指南 > 系统 > 硬件 > Car Kit（车服务） > 实现车机导航流转 > 下车步行导航流转
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:56+08:00
+scraped_at: 2026-12-25T07:59:56+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:5230f58ab473da4c2bc3d53ae19fecf321e458005cd6aff15e1fb98cfe1178db
+content_hash: sha256:5cf9fbc1403a91248eaeca2f55366c39301922a8cdf329872b650722b0026020
 ---
 
 支持将车机指定的地图应用的步行导航数据流转至手机。
@@ -14,7 +14,7 @@ content_hash: sha256:5230f58ab473da4c2bc3d53ae19fecf321e458005cd6aff15e1fb98cfe1
 
 下车步行导航流转：用户下车前，车机地图应用导航还未结束，下车后可将车机上的导航数据流转至手机，发起步行导航。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/YSzhnYdGRwiHnqHN_qB_TQ/zh-cn_image_0000002838484277.png?HW-CC-KV=V1&HW-CC-Date=20261218T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=0790D39F8A14960C2EF750101D1E4372E8543F6197B0B86230CCCEBAA5AB2BF9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/h0KS0KZUTUKaj-DLmBNAvw/zh-cn_image_0000002840745339.png?HW-CC-KV=V1&HW-CC-Date=20261224T235956Z&HW-CC-Expire=31536000000&HW-CC-Sign=46AB5DF963C6DEC65E5B047CB9DDD81290E3D9FDD961825CB7140E818D87A220)
 
 ## 接口说明
 
@@ -25,7 +25,7 @@ content_hash: sha256:5230f58ab473da4c2bc3d53ae19fecf321e458005cd6aff15e1fb98cfe1
 
 ## 开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Tg-i_ORVQ_yyVTZBUyuxAw/zh-cn_image_0000002810364350.png?HW-CC-KV=V1&HW-CC-Date=20261218T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=45CCBEE825F691C480D9BD401DA56838412270EAA70B1D34CCDE86053EE824B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Gw1EjQ56TsCJaMo72dMXag/zh-cn_image_0000002840625351.png?HW-CC-KV=V1&HW-CC-Date=20261224T235956Z&HW-CC-Expire=31536000000&HW-CC-Sign=428CAA5ECD3DB807B87863A8AACAEBBE8FD699BADAF2E2AC28FF114F48E6DAF4)
 
 ## 开发步骤
 

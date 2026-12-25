@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-nor
 title: 单层图标处理
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 图标处理 > 单层图标处理
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:32+08:00
+scraped_at: 2026-12-25T07:59:37+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:6ede0be6dd6dfe813fc10ca8ec12a319029a37457b97de75ec772f5868fd2259
+content_hash: sha256:64e452786b0deffd5d0861f8bdf01c1007174ff5d730c24ee66fcf6b287911d2
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:6ede0be6dd6dfe813fc10ca8ec12a319029a37457b97de75ec772f5868f
 
 ## 开发步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/RdAfVPEXQiSjPzLpBUiZ2w/zh-cn_image_0000002838524069.png?HW-CC-KV=V1&HW-CC-Date=20261218T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4639038893545750AE4CA6A0AB232D67F35D657262B3CE35B7190CD630AC453)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/aWqP7e_ERQGiuhEmaPOMgw/zh-cn_image_0000002812585316.png?HW-CC-KV=V1&HW-CC-Date=20261224T235937Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E1F7693095024D3386560B5D5C7682F2F720E20728D1E05B0C8FE57D651E739)
 
 1. 在entry/src/main/resources/base/media下，配置一张图片资源normal\_icon.png。
 2. 将图标处理的相关类添加至工程。

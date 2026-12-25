@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-
 title: 内容修改器 (ContentModifier)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用自定义能力 > Modifier机制 > 内容修改器 (ContentModifier)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:18+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:221372658bfad446cb6417db2878c51dd5ea69c8f4716c0075b9ffb266baebda
+scraped_at: 2026-12-25T07:59:25+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:1bb11f51cf3d1d56bdb57267fd2d8be0fa5a4e847bbe5afbd5b00e4d17e4e845
 ---
 
 当开发者期望自定义组件的内容区时，比如Checkbox的内部显示一个五角星等场景时，可以使用此功能。
 
-仅[Button](../harmonyos-references/ts-basic-components-button.md)、[Checkbox](../harmonyos-references/ts-basic-components-checkbox.md)、[DataPanel](../harmonyos-references/ts-basic-components-datapanel.md)、[TextTimer](../harmonyos-references/ts-basic-components-texttimer.md)、[Slider](../harmonyos-references/ts-basic-components-slider.md)、[Select](../harmonyos-references/ts-basic-components-select.md)、[Rating](../harmonyos-references/ts-basic-components-rating.md)、[Radio](../harmonyos-references/ts-basic-components-radio.md)、[Gauge](../harmonyos-references/ts-basic-components-gauge.md)、[Toggle](../harmonyos-references/ts-basic-components-toggle.md)、[TextClock](../harmonyos-references/ts-basic-components-textclock.md)组件支持该能力。
+仅[Button](../harmonyos-references/ts-basic-components-button.md)、[Checkbox](../harmonyos-references/ts-basic-components-checkbox.md)、[CheckboxGroup](../harmonyos-references/ts-basic-components-checkboxgroup.md)、[DataPanel](../harmonyos-references/ts-basic-components-datapanel.md)、[TextTimer](../harmonyos-references/ts-basic-components-texttimer.md)、[Slider](../harmonyos-references/ts-basic-components-slider.md)、[Select](../harmonyos-references/ts-basic-components-select.md)、[Rating](../harmonyos-references/ts-basic-components-rating.md)、[Radio](../harmonyos-references/ts-basic-components-radio.md)、[Gauge](../harmonyos-references/ts-basic-components-gauge.md)、[Toggle](../harmonyos-references/ts-basic-components-toggle.md)、[TextClock](../harmonyos-references/ts-basic-components-textclock.md)组件支持该能力。
 
 使用ContentModifier自定义Checkbox样式，用五边形Checkbox替换默认Checkbox。选中时，五边形内部显示红色三角图案，标题显示“选中”；取消选中时，红色三角图案消失，标题显示“非选中”。
 
@@ -104,4 +104,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/vuIXN8l-QiCT6sc3n__tgg/zh-cn_image_0000002810523788.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232718Z&HW-CC-Expire=31536000000&HW-CC-Sign=69F5FBA02D3D38136471B001469E4845E1BA4A36A993447CCF8A2EE03FD22662)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/eEU_MCDKSS2GXtFD8DXLLw/zh-cn_image_0000002812744940.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235925Z&HW-CC-Expire=31536000000&HW-CC-Sign=F267251FDA3AC021CCF6DD93EC3F5FEF03D278D39BFFB4B2675EFF0CC52AEBAA)

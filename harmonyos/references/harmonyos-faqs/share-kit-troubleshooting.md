@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/share-kit-troub
 title: 故障排查
 breadcrumb: FAQ > 应用服务开发 > 内容分享服务（Share Kit） > 故障排查
 category: harmonyos-faqs
-scraped_at: 2026-12-03T00:09:32+08:00
-doc_updated_at: 2026-12-02
+scraped_at: 2026-12-25T08:08:09+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:f1e06181e9956d2c00601689d6cbdbf843f63d72828c005b025dc879d57e904a
 ---
 

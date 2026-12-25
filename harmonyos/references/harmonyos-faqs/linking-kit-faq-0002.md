@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/linking-kit-faq
 title: 如何在上架之前测试AppLinking导向自己App的链接
 breadcrumb: FAQ > 应用服务开发 > 应用链接跳转服务（App Linking Kit） > 常见问题 > 如何在上架之前测试AppLinking导向自己App的链接
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:10:04+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:6701cdb7a362f97b5f98c6f5742f442d5ceef6e15627e1be7748c7e1d9f22f0b
+scraped_at: 2026-12-25T08:08:13+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:c5279ab111c8afe8d75dbeaa9e0c84bffe5970a7186d93978658de0ae664cab4
 ---
 
 **Q：应用还未上架，无法在应用商店找到，如何测试AppLinking拉起应用的功能？**
 
 **A：**App Linking应用链接按角色分为三种类型：
 
-1. 云端开发：[开通App Linking服务](../harmonyos-guides/applinking-enable-applinking.md)、[建立域名与应用关联关系](../harmonyos-guides/app-linking-startupapp.md#建立域名与应用关联关系)、[在HarmonyOS 开发者中心为应用创建关联的网址域名](../harmonyos-guides/app-linking-startupapp.md#在agc为应用创建关联的网址域名)。
+1. 云端开发：[开通App Linking服务](../harmonyos-guides/applinking-enable-applinking.md)、[建立域名与应用关联关系](../harmonyos-guides/app-linking-startupapp.md#建立域名与应用关联关系)、[在HarmonyOS 开发者中心为应用创建关联的网址域名](../doccenter-capabilities/app-linking-startupapp.md#在harmonyos-开发者中心为应用创建关联的网址域名)。
 2. 客户端开发：[在module.json5中配置关联的网址域名](../harmonyos-guides/app-linking-startupapp.md#在modulejson5中配置关联的网址域名)、[处理传入的链接](../harmonyos-guides/app-linking-startupapp.md#处理传入的链接)、[验证应用被拉起效果](../harmonyos-guides/app-linking-startupapp.md#验证应用被拉起效果)。
 3. 前端开发：开发链接对应的H5网页，应用未安装时呈现Web版内容。
 

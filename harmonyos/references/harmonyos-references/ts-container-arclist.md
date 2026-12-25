@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: ArcList
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > ArcList
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:43+08:00
+scraped_at: 2026-12-25T08:02:15+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:19749a606ddef40b71885f687c7d2befc01dee43187a9cbb7a6b9f562b55b645
+content_hash: sha256:f838a6a270a86c0c55f783e5a809cb9a43540a2897315aaafa16340da78f9b4d
 ---
 
 弧形列表由沿弧形排列的一系列列表项组成，适用于圆形屏幕设备。适合连续、多行呈现同类数据，例如图片和文本。
@@ -500,4 +500,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/HccfVKNHQV6Zn7s-hDZtgQ/zh-cn_image_0000002838485637.png?HW-CC-KV=V1&HW-CC-Date=20261218T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=B302408557BF28EEFCE0C5587C335DDA6A0266F4277C358F3268F1962D95ADA1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/zA-p0C1uSv6MLt0X-3YErw/zh-cn_image_0000002840746705.png?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=614B31C0D5679AF1F41E34E92DA1AD0E5FEAB56E6FB4E533CC7BFDC394D9ACC6)

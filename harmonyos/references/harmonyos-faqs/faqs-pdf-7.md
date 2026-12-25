@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-pdf-7
 title: 如何将不同尺寸的图片添加到PDF里
 breadcrumb: FAQ > 应用服务开发 > PDF文档解析服务（PDF Kit） > 如何将不同尺寸的图片添加到PDF里
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-08-12
+scraped_at: 2026-12-25T08:08:05+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:7648aea6086f2636c4755afc48c7aba0de708a850c72ecd74f4acae8f8a190ec
 ---
 

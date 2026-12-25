@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: LazyVGridLayout
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > LazyVGridLayout
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:43+08:00
+scraped_at: 2026-12-25T08:02:15+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:515ec316bd8383c4eac3fa724a48d3f10022ea219199993abc4056ec24c51e69
+content_hash: sha256:cdcb9eb0241c2c9fa8ed27e74f272c667f0f33887ef5a2e9af0f6b10949a2f7b
 ---
 
 该组件用于实现支持懒加载的网格布局，适用于在滚动容器中按需渲染大量网格项的场景，可减少首帧渲染时间和内存开销。
@@ -430,7 +430,7 @@ export class MyDataSource<T> extends BasicDataSource<T> {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/3fMVklhwSECKKpSeHEHm1g/zh-cn_image_0000002810365744.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A2FF90B93876787E7AB8B9D8F534BBF85A98CB281E3E2D69DF6C1EB9F71EBC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/m3NFsDyaRcWs8JnjfiyI0w/zh-cn_image_0000002840626751.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=D72D37EBCA28D24F194B734C1F3B2D21124E34E6AA1C97793479DC0B0B1C6D8A)
 
 ### 示例2（设置头部组件或尾部组件及吸附效果）
 
@@ -510,7 +510,7 @@ struct LazyVGridLayoutStickyDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/8AOzxGCrRYm9Qz7ExWCZ5w/zh-cn_image_0000002838525643.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9323B449E0F20B5B303DB95A9C1BE111BC19BF9D7870E91D2B79DD9AB22C134)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Tp90RTg6TDCiYBbdZaO8rA/zh-cn_image_0000002812586896.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E01B6B92129AD5AC75847345F4641E75CB5B05F338F5D6A6953BC94D75E56BB)
 
 ### 示例3（设置自适应列数）
 
@@ -644,4 +644,4 @@ struct LazyVGridLayoutColumnsTemplateDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/wrWEQVw6R0e-ccx-rBt6TA/zh-cn_image_0000002810525740.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=225A984B8AF425C929373032146807519378CAA93B99F433CE4E9E29970DB5EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/rz0Gdc6hRYibfpC63DmvVQ/zh-cn_image_0000002812746900.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1CE9644086E599A756B2DB6A392F20851C67C877992A80B7B9FF1B7BA8B2F90)

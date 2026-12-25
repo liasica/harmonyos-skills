@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-compone
 title: 组件封装
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 组件封装
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:08+08:00
+scraped_at: 2026-12-25T07:59:17+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:46f9311e7943f22348974fbc2eae8bb975a0c184dfdf063da84859b000ba5b5f
+content_hash: sha256:b604a605e63dceb287cdba6d6318a1be02d93dd8ea59f2db0e607114010d1f75
 ---
 
 ## 概述
@@ -24,7 +24,7 @@ content_hash: sha256:46f9311e7943f22348974fbc2eae8bb975a0c184dfdf063da84859b000b
 
 在开发不同的业务功能时，可能需要使用相同样式的组件。例如，登录页面的登录按钮与购物页面的结算按钮，二者在同一应用中且表示确认操作，可能会采用相同的UI样式。这时可以抽取按钮Button组件的公共样式，封装后实现全局复用。下图是一个在默认态、按压态两种不同情况下的Button按钮。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/_qtvhbTsR8CrPDlfZMx5ag/zh-cn_image_0000002810523084.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=47A4AA834B61011343093A025288AA4976E217DBF85D496109A72AD82CB7130B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/PnDvOpbzSGO549Hhlwthcw/zh-cn_image_0000002812744242.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5646BE51374E7A6362CEDA460A46E951EA4A229358314E27F91314716211B2E)
 
 ### 实现原理
 
@@ -101,7 +101,7 @@ content_hash: sha256:46f9311e7943f22348974fbc2eae8bb975a0c184dfdf063da84859b000b
 
 应用开发中，除了UI样式，布局、逻辑等也可能需要复用，这时可以考虑将相同功能或样式的UI内容封装成一个自定义组件。例如，下图是一个包含图片文字的自定义组件，由Image组件和Text组件纵向排列实现，其中Image和Text的样式可由使用方修改。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/2-MwkrY8QCCYFYj2Pm1DQA/zh-cn_image_0000002838483019.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEFB1CE1D472921AA42F581FBC1B970EF089B66D944F014382857E7472E97B42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/0Z9sEe3IQSupuADkWjqvxQ/zh-cn_image_0000002840744085.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AB9FB54ED6EAB4F7BB1AA615B2C568C19050B570B67C6AC0295B6B462F0D356)
 
 ### 实现原理
 
@@ -211,7 +211,7 @@ content_hash: sha256:46f9311e7943f22348974fbc2eae8bb975a0c184dfdf063da84859b000b
 
 如下图所示，团队A实现了一个组件工厂类，其中封装了多个组件。业务团队B在不同的开发场景下，希望通过组件名从工厂类实例中获取对应的组件。例如，当B团队向实例中传入参数"TextInput"或"Radio"，可以分别获取TextInput或Radio组件模板。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/MnGRoppYQEuFaip1x0Gq4w/zh-cn_image_0000002810363092.png?HW-CC-KV=V1&HW-CC-Date=20261218T232708Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD50B8373049EB293D44828DB29EC74F194325D32FE961F961DDCB3674138B27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/PEHMY6cdSPmSOD-0cXOzcg/zh-cn_image_0000002840624093.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B5046CB06DF33D92C039820513687140EFFC6EC3F7859B71C6C8E90C130E5EB)
 
 ### 实现原理
 

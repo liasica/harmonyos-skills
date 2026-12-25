@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/simple-text-a
 title: 简单文本绘制与显示（ArkTS）
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 文本 > 文本绘制与显示 > 简单文本绘制与显示（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:23+08:00
+scraped_at: 2026-12-25T08:00:18+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:c464e484368a5ec734720413f40f5277f05e9538a510a8aadae138a13758ab8f
+content_hash: sha256:92011304a0049e38a61fbcb7a557ab492e2d32e6f70ada935215ee4b8c749275
 ---
 
 ## 场景介绍
@@ -72,4 +72,4 @@ content_hash: sha256:c464e484368a5ec734720413f40f5277f05e9538a510a8aadae138a1375
 
 ## 效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/Wah0rSHfRwuImDzTwbpGAg/zh-cn_image_0000002810524624.png?HW-CC-KV=V1&HW-CC-Date=20261218T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=25AF7D723A749F29AE799960084D0E2C1405DFBE9EC32CF242B12547394BAD63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/FMktbwPeS7WOG3J0hc3tIA/zh-cn_image_0000002812745776.png?HW-CC-KV=V1&HW-CC-Date=20261225T000018Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B4CB7C99207A549905D13D51657D0BBF24412245C70FC756CB35A2562D5A745)

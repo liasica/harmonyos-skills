@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-core-visio
 title: 图片文字识别方法及识别准确度优化
 breadcrumb: FAQ > AI功能开发 > 机器学习 > 基础视觉（Core Vision） > 图片文字识别方法及识别准确度优化
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:55:00+08:00
-doc_updated_at: 2026-07-30
+scraped_at: 2026-12-25T08:08:34+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:c773d9587173e7ed4766a2240e4dfd9637aeddf26dc892963bd9de03321ffea8
 ---
 

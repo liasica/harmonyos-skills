@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-buildin
 title: 布局说明
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 构建用户界面 > 构建布局 > 布局说明
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:21+08:00
+scraped_at: 2026-12-25T07:59:27+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:31725eac4111282a703af8b1694990f3aa69beb29bfae55b1239d02f6a7f0fca
+content_hash: sha256:da55ba3c55c1d564285abb71f4d6f467efe09b868986372ec4a06492cbb6c7c1
 ---
 
 设备的基准宽度为720px（px为逻辑像素，非物理像素），实际显示效果会根据实际屏幕宽度进行缩放。
@@ -26,8 +26,8 @@ content_hash: sha256:31725eac4111282a703af8b1694990f3aa69beb29bfae55b1239d02f6a7
 
 **图1** 页面布局分解
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/YwHX_13LSgWBaHOuH_ZtdQ/zh-cn_image_0000002810363856.png?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=153DB667A8577C8483498F8F62F4E74A9A83BC702E44AF36F4756AAA82DC0A52)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Hc8D6cHjTXq5nXIwf1Wtdw/zh-cn_image_0000002840624853.png?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F494C9B1156F981708137F3C766F40AD15D02CA84FBE733005A49461A01A026)
 
 **图2** 留言区布局分解
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/U448XDaaT0mBPGrO4-_4TA/zh-cn_image_0000002838523753.png?HW-CC-KV=V1&HW-CC-Date=20261218T232721Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC1994D6110816C3591CF2438E033B0A0BC8926A41B5E49335C1FAFE57FF71D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/ktDTYZtoTXWJtrNARrsCiA/zh-cn_image_0000002812585000.png?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECD0CF4B0F051CDCE5C336875EC873EA7B786444620C5ED9FF4D4606F98569F9)

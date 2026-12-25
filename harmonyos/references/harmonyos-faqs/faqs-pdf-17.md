@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-pdf-17
 title: PDF Kit水印相关问题汇总
 breadcrumb: FAQ > 应用服务开发 > PDF文档解析服务（PDF Kit） > PDF Kit水印相关问题汇总
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:47+08:00
-doc_updated_at: 2026-07-30
-content_hash: sha256:9d4566c1370a7a979f7d2daad880b7c20f0507b329c36303657ec08a7dafb1b5
+scraped_at: 2026-12-25T08:08:06+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:b2ec2a0ec43dab3bc41741d5a5d2488368bc156d0f35f3644be1fceda52f378b
 ---
 
 ## 问题现象
@@ -37,4 +37,4 @@ pdfService和PdfView区别参考：[pdfService与PdfView能力比较](../harmony
 5. PDF文档添加水印是单个水印，不会平铺或重复，具体参考addWatermark。
 6. PDF添加图片水印时，对应ImageFit中的Fill，即不保持宽高比进行放大缩小，使得图片或视频充满显示边界，对齐方式可以通过[WatermarkInfo](../harmonyos-references/pdf-arkts-pdfservice.md#watermarkinfo).horizontalAlignment及WatermarkInfo.verticalAlignment进行设置。
 7. PDF添加水印和背景时，水印始终在背景的上面，与添加顺序无关。水印和背景的isOnTop配置，用来控制是否遮盖文字，isOnTop设置为true显示在文字上面遮盖文字，设置为false显示在文字下面不遮盖文字，与水印和背景层级关系无关。
-8. PDF添加水印您可以参考：[PDF文档添加水印](../best-practices/bpta-add-watermark.md#section7418171112138)。
+8. PDF添加水印您可以参考：[PDF文档添加水印](../doccenter-scenario/bpta-add-watermark.md#pdf文档添加水印)。

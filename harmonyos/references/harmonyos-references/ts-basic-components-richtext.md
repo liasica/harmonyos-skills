@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: RichText
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 文本与输入 > RichText
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:50+08:00
+scraped_at: 2026-12-25T08:02:20+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:b0627e7c76adf6593daac59c3fd4a4838f31e384962d73ca4152e56a2f8ad831
+content_hash: sha256:78e24972fdcf7534a5754b63fe9fa79b001562b8ccccf25fda5563b132d6b9bb
 ---
 
 富文本组件，解析并显示HTML格式文本。
@@ -154,7 +154,7 @@ struct RichTextExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/P4fQPZweTqePTgPTbir_GQ/zh-cn_image_0000002838485871.png?HW-CC-KV=V1&HW-CC-Date=20261218T233049Z&HW-CC-Expire=31536000000&HW-CC-Sign=4455BA7AFCAB88A3E844A3969C50FD25F43704763F3D1D8B254EFBDFF297B001)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/GF5Bm325QcqImKCzzrhu_w/zh-cn_image_0000002840746947.png?HW-CC-KV=V1&HW-CC-Date=20261225T000220Z&HW-CC-Expire=31536000000&HW-CC-Sign=9472107B287AA6B6A88041699CDDC83D714B5AC67C27D95015326B8FBA59A0D8)
 
 加载本地资源文件。
 

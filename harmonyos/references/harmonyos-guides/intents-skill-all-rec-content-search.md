@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-skill
 title: 内容搜索方案
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 本地搜索方案 > 接入方案 > 内容搜索方案
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:00+08:00
+scraped_at: 2026-12-25T08:00:50+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:582053505344a3dc9bbe5686d4af1d73e208aaa86b1f41b1eafb696565dc7824
+content_hash: sha256:12a62e518d80077775893ed94a9d5f00b31d6a0d2747402c28c95e2d88c7aab7
 ---
 
 ## 方案概述
 
 当用户使用应用/元服务时，开发者可以按照标准意图Schema（具体意图详见[各垂域意图Schema](../doccenter-celia/intents-schema-0000002762846649.md)）向系统共享数据（数据包含用户行为和内容实体），并实现意图调用（空调用与传参调用）。已实现用户点击卡片后，可后台执行功能（例如播放指定歌曲）或跳转至指定内容页面（例如指定的歌曲播放页面）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/V0Hoi1oYSUy1oBbE-LiREQ/zh-cn_image_0000002810365340.png?HW-CC-KV=V1&HW-CC-Date=20261218T232900Z&HW-CC-Expire=31536000000&HW-CC-Sign=D92DF79C4D5FD78516DC58E36268953D894348FDA0F876F7E0FA7CAE8AE787A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/1KuJrBWER1OIX8-Lu7Kmkw/zh-cn_image_0000002840626341.png?HW-CC-KV=V1&HW-CC-Date=20261225T000050Z&HW-CC-Expire=31536000000&HW-CC-Sign=5366F42F157CB4A491500DD016BD3EBDED64C6D8D848F5AF6EF9BC5D4CB64691)
 
 ## 意图声明
 

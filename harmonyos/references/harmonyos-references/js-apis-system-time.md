@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.systemTime (系统时间、时区)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 已停止维护的接口 > @ohos.systemTime (系统时间、时区)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:32:54+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:7a8d9b6ac12f3424216c0f8d385d2d5d948742f667b48c2f4651df824cda70a2
+scraped_at: 2026-12-25T08:04:04+08:00
+doc_updated_at: 2026-12-24
+content_hash: sha256:5822a5ffd901e4edc1bb56915f5fdc3c6aab32cc36457b1ea210d3ee009a71f7
 ---
 
 本模块主要由系统时间和系统时区功能组成。开发者可以设置、获取系统时间及系统时区。
@@ -627,7 +627,7 @@ setTime(time : number, callback : AsyncCallback<void>) : void
 
 从API version 7开始支持，从API version 9开始废弃。
 
-**需要权限：** ohos.permission.SET\_TIME
+**需要权限：** ohos.permission.SET\_TIME（该权限仅系统应用可用）
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -677,7 +677,7 @@ setTime(time : number) : Promise<void>
 
 从API version 7开始支持，从API version 9开始废弃。
 
-**需要权限：** ohos.permission.SET\_TIME
+**需要权限：** ohos.permission.SET\_TIME（该权限仅系统应用可用）
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -730,7 +730,7 @@ setDate(date: Date, callback: AsyncCallback<void>): void
 
 从API version 7开始支持，从API version 9开始废弃。
 
-**需要权限：** ohos.permission.SET\_TIME
+**需要权限：** ohos.permission.SET\_TIME（该权限仅系统应用可用）
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -779,7 +779,7 @@ setDate(date: Date): Promise<void>
 
 从API version 7开始支持，从API version 9开始废弃。
 
-**需要权限：** ohos.permission.SET\_TIME
+**需要权限：** ohos.permission.SET\_TIME（该权限仅系统应用可用）
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -831,7 +831,7 @@ setTimezone(timezone: string, callback: AsyncCallback<void>): void
 
 从API version 7开始支持，从API version 9开始废弃。
 
-**需要权限：** ohos.permission.SET\_TIME\_ZONE
+**需要权限：** ohos.permission.SET\_TIME\_ZONE（该权限仅系统应用可用）
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -879,7 +879,7 @@ setTimezone(timezone: string): Promise<void>
 
 从API version 7开始支持，从API version 9开始废弃。
 
-**需要权限：** ohos.permission.SET\_TIME\_ZONE
+**需要权限：** ohos.permission.SET\_TIME\_ZONE（该权限仅系统应用可用）
 
 **系统能力：** SystemCapability.MiscServices.Time
 

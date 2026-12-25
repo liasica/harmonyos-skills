@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: 卡片跳转到应用页面（router事件）
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片提供方开发指导 > ArkTS卡片页面交互 > 卡片跳转到应用页面（router事件）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:30+08:00
+scraped_at: 2026-12-25T07:59:35+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:4263ff5807f627c855dc3c0b42d7dd9eef5fa2a2d8a54c416698b6def503db34
+content_hash: sha256:1ad2a6359b5df9c4aba95feea7c4728f7b47a0210de77d7d4eb532695e36dd15
 ---
 
 在动态卡片中使用[postCardAction](../harmonyos-references/js-apis-postcardaction.md#postcardaction-1)接口的router能力，能够快速拉起动态卡片提供方应用的指定UIAbility(页面)，因此UIAbility较多的应用往往会通过卡片提供不同的跳转按钮，实现一键直达的效果。例如相机卡片，卡片上提供拍照、录像等按钮，点击不同按钮将拉起相机应用的不同UIAbility，从而提升用户的体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/T4wUMS8VTmaQcXpelqqf9w/zh-cn_image_0000002838484027.png?HW-CC-KV=V1&HW-CC-Date=20261218T232730Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA62298CE68A4DEE974EBBF9C203042B71C2EF4B7F3A11B2EF33D5F6AB0468A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/7iLzZChpTZStt3oSvnkhjw/zh-cn_image_0000002840745089.png?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4AA15093719C109737CA1B6634D03F05DB47CAE20A188A3682C215A2D1E88F9)
 
 **说明** 
 
@@ -293,4 +293,4 @@ content_hash: sha256:4263ff5807f627c855dc3c0b42d7dd9eef5fa2a2d8a54c416698b6def50
 
 ## 运行效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Nz0b_CGeTz6bfUxkNBt9bA/zh-cn_image_0000002810364100.gif?HW-CC-KV=V1&HW-CC-Date=20261218T232730Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C04D53A9DAB9FC562ACAFFB009DE1CCB36D0A32D6E11B07855183B88D167916)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/jR-qHxT5T4e1cxJ7VlUcZg/zh-cn_image_0000002840625099.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=3187A2A479F29E706761BCBC1186EE484986A5B935F5846DE844B7C3EF612497)

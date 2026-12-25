@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-overv
 title: AscendC算子工程开发概述
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > AscendC算子实现 > AscendC算子工程开发 > AscendC算子工程开发概述
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:57+08:00
+scraped_at: 2026-12-25T08:00:47+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:6fb860dd9de6774aec9cd7a5eeee4486a2a2488a739c03defdd296666f26078e
+content_hash: sha256:c1f868b31dac7fb34138e47062b4b7b50bcbda17fa315fdf59689e8e8ce5d578
 ---
 
 工程化算子开发是指基于**自定义算子工程**完成算子实现、编译部署、单算子调用代码自动生成等一系列流程。
@@ -14,7 +14,7 @@ content_hash: sha256:6fb860dd9de6774aec9cd7a5eeee4486a2a2488a739c03defdd296666f2
 
 工程化算子开发流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/j5br_8XGT9KgWE4OezQ72Q/zh-cn_image_0000002810525276.png?HW-CC-KV=V1&HW-CC-Date=20261218T232857Z&HW-CC-Expire=31536000000&HW-CC-Sign=004CF5A9EDA3AC4BC9EFA92FCADC307CF3A6D267092E446C8394AB0DDE71672A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/WGrRvuF5TFyb37OtzEEAiA/zh-cn_image_0000002812746432.png?HW-CC-KV=V1&HW-CC-Date=20261225T000047Z&HW-CC-Expire=31536000000&HW-CC-Sign=E68D3030DCBA5FE313FFE705235758D7313C19F6275D8DBAA5DFCE074098C920)
 
 1. 环境准备。
 

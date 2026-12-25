@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-agent-fram
 title: 如何使用“真机测试”中的agent_login_session_id字段
 breadcrumb: FAQ > AI功能开发 > 计算平台 > 智能体框架（Agent Framework） > 如何使用“真机测试”中的agent_login_session_id字段
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:55:00+08:00
-doc_updated_at: 2026-06-26
+scraped_at: 2026-12-25T08:08:35+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:9cf46f5aaa90b6a9c3f3f4cc7d236afc1f314842a81b60b2a2365d74025a1968
 ---
 

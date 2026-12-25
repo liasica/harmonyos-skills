@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-atom
 title: AtomicServiceNavigation
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > AtomicService > AtomicServiceNavigation
 category: harmonyos-references
-scraped_at: 2026-12-19T07:30:59+08:00
+scraped_at: 2026-12-25T08:02:29+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:cad5e0a6813b08cfd9ca01435061d667f4b27f5f4273bed48cda4600e70a30d3
+content_hash: sha256:15284812bb03ef4eb7de7ecce8f9c449bcdf5fa701ca657a1f10cd2ab5afa02f
 ---
 
 作为Page页面的根容器使用，其内部默认包含了标题栏、内容区。其中，内容区在首页默认显示导航内容，在非首页显示[NavDestination](ts-basic-components-navdestination.md)的子组件，首页和非首页通过路由进行切换。
@@ -329,7 +329,7 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/AmpQoO0NSw6MmjMxHuip8w/zh-cn_image_0000002838486121.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233059Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7C0FEC984A222332BF82EA85759CA012864257C5094AA19A6D1912BDF45E40A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/QupCbGnaTV60etzGUuzIpg/zh-cn_image_0000002840747199.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000228Z&HW-CC-Expire=31536000000&HW-CC-Sign=9056C26502D7C0A43EA4FCAD541877C6899FA579F8B08D3EA2E1CEE9E4C3BAFB)
 
 ### 示例2（抽屉样式，宽屏场景下插入自定义布局）
 
@@ -468,7 +468,7 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/g0lrT0-tTFGbaqcWGukrMQ/zh-cn_image_0000002810366194.png?HW-CC-KV=V1&HW-CC-Date=20261218T233059Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDA1AF14568AA666E2E248B7A4115BBBDED50DA7752D6A7DCB33A7E84D0D4E2B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/mR3F_aAOSpSzzRQJHH6Paw/zh-cn_image_0000002840627209.png?HW-CC-KV=V1&HW-CC-Date=20261225T000228Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2B05B1211F701FB0CFD73D02C3A8FED34522F2F9188F689903133A3FE89A9E0)
 
 ### 示例3（侧边栏使用场景）
 
@@ -608,4 +608,4 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/k5u6j0VVTqa4Rv2Q2nPZ6A/zh-cn_image_0000002838526093.png?HW-CC-KV=V1&HW-CC-Date=20261218T233059Z&HW-CC-Expire=31536000000&HW-CC-Sign=870C4D3C6F1BB16D27C578BEE7FB399CBCF9774B620634FFC219CAB025923357)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Os9s4JsBSIG1XDYUIvQ5Zg/zh-cn_image_0000002812587354.png?HW-CC-KV=V1&HW-CC-Date=20261225T000228Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C8ED138CEC385AB544D687A14E4C5BA46804D6A1C4385EBFC8949D2F1799A71)

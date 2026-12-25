@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-hds
 title: 设置页签栏的模糊样式
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 底部页签 > 设置页签栏的模糊样式
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:33+08:00
+scraped_at: 2026-12-25T07:59:37+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:302d03c900434e398a13bec106ef8a2888b91339c6af05b9bd17b1ca399fe242
+content_hash: sha256:2e10b681a7488274dc85e0c110513d1fe94a18dd9fbf7a1ed366243b7f6c7308
 ---
 
 ## 场景介绍
@@ -16,10 +16,10 @@ content_hash: sha256:302d03c900434e398a13bec106ef8a2888b91339c6af05b9bd17b1ca399
 
 * 直接模糊
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/qBTLuaG6TP-RBV5RuiuhRw/zh-cn_image_0000002838524079.png?HW-CC-KV=V1&HW-CC-Date=20261218T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A0559A2E5C1E5C3D543A3259E874F514D990F1EB01F4B19470532B94FC0655D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/zAQuukl2SLaBgbK07Z2pOA/zh-cn_image_0000002812585326.png?HW-CC-KV=V1&HW-CC-Date=20261224T235937Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CDDBFD1A666DA3D02D5E57943D8C572E5E730DDDB0DFA37844659D699721B55)
 * 渐变模糊
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/vlVaHtjZQEyCtb-U0fbSTg/zh-cn_image_0000002810524178.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=D05CB42CCEACDC27EB25ABF608634B5688FF0D60866B95FCBA9984C25CFC9D52)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/MVNq69GPRdWghzs2l1DIhQ/zh-cn_image_0000002812745328.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235937Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA145F10EDBCEA1A7496881E1418F090E1DBA5431D0FAA0BDE821FC010DEB0BE)
 
 ## 约束条件
 

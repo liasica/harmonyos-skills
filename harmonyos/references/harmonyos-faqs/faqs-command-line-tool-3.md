@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-command-li
 title: "编译时DevEco Studio报“ohpm ERROR: EINSTALL install failed, Error: Dependency node build failed Install failed”错"
 breadcrumb: "FAQ > DevEco Studio > 命令行工具 > 编译时DevEco Studio报“ohpm ERROR: EINSTALL install failed, Error: Dependency node build failed Install failed”错"
 category: harmonyos-faqs
-scraped_at: 2026-11-13T09:06:54+08:00
-doc_updated_at: 2026-11-12
+scraped_at: 2026-12-25T08:08:29+08:00
+doc_updated_at: 2026-12-24
 content_hash: sha256:77b93d520e8138588886cfba03df5a201008b5496924df328244766ce2ef6bd3
 ---
 
