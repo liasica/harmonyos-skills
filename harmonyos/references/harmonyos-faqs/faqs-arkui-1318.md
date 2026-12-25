@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-1318
 title: 应用未适配悬浮窗模式
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 窗口管理 > 应用未适配悬浮窗模式
 category: harmonyos-faqs
-scraped_at: 2026-11-12T09:58:55+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ddfc6c7b247cc8ddf60747aa1de8daaf1947ef17b6e574048b26b2846546bbbd
+scraped_at: 2026-12-26T07:53:59+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:6f6a911bafeacf06764528f70c2ced564806b60731a49c69e667f7acd7a1b08e
 ---
 
 ## 问题现象
@@ -107,4 +107,4 @@ content_hash: sha256:ddfc6c7b247cc8ddf60747aa1de8daaf1947ef17b6e574048b26b284654
 
 ### 问题三
 
-在module.json5文件中abilities标签里preferMultiWindowOrientation配置项配置支持横向悬浮窗的设置。（默认为竖向悬浮窗）可参考[官方示例](../doccenter-multi-device/bpta-multi-device-window-mode.md#section16977171113215)。
+在module.json5文件中abilities标签里preferMultiWindowOrientation配置项配置支持横向悬浮窗的设置。（默认为竖向悬浮窗）可参考[官方示例](../doccenter-multi-device/bpta-multi-device-window-mode.md#视频或游戏类应用在横屏模式下开启悬浮窗若应用未适配横屏悬浮窗可能会导致内容显示不全影响用户体验)。

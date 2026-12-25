@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-tr
 title: 跨端全屏显示适配问题排查与解决
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 故障排查 > 跨端全屏显示适配问题排查与解决
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:08:57+08:00
+scraped_at: 2026-12-26T07:54:02+08:00
 doc_updated_at: 2026-12-21
-content_hash: sha256:aba974bcb0731d8302962b1b650312e083cbd89220889cc57274a37f20233146
+content_hash: sha256:5d74f8e2fd91f3ced805e5c5093d8b1b84d0532f75179061ca3d2df22b0272ef
 ---
 
 ## 平板全屏播放视频时四周有留白
@@ -443,7 +443,7 @@ struct Index {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/5lxwW9wgRSKQjFgjfFl_Jg/zh-cn_image_0000002796377070.png?HW-CC-KV=V1&HW-CC-Date=20261222T020857Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD3F27B9BA55BF2E4CC4051593E44C2C0BCB497D15AD4A268DE8792BDF17E927 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/8ZO1FEbmS7OEF2-YfoVY7g/zh-cn_image_0000002796377070.png?HW-CC-KV=V1&HW-CC-Date=20261225T235402Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5E483AA15B2FCC1D6246497A499F7C0ECDA981F995B31F0DB9685F7868C7D6B "单击放大")
 
 ### 定位过程
 
@@ -529,8 +529,8 @@ struct Index {
 
    效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/N1wwyU1-TMCcM-Y6eDJZsg/zh-cn_image_0000002796378374.png?HW-CC-KV=V1&HW-CC-Date=20261222T020857Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C8B8DC62376BEF0F3B3BE9AA4EE6288FD453663EB71F9DE595D83E82B92495B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/68mevmsfQtiQeB_EAqDMzA/zh-cn_image_0000002796378374.png?HW-CC-KV=V1&HW-CC-Date=20261225T235402Z&HW-CC-Expire=31536000000&HW-CC-Sign=E10478AED2C5A636024443A3FB59B58779D82337D421374B6729817F0BFBBC8E "单击放大")
 
 PC上进行全屏展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/-CQOWY5eSh2f4Xmz3IPYhw/zh-cn_image_0000002825018323.png?HW-CC-KV=V1&HW-CC-Date=20261222T020857Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E20A095BB1E2CB3E3C231070A17290B90DE1DB1FF305D1DC6512094CAACBFDC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/bMjKEuadSQe_12V02CL6IA/zh-cn_image_0000002825018323.png?HW-CC-KV=V1&HW-CC-Date=20261225T235402Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB84A97EC7CF2D7F37A5346DBF96357AABEC0D35C9A0391B65901BEB742C3DEA "单击放大")

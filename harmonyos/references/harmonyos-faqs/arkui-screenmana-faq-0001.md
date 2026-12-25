@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-screenman
 title: 折叠屏状态监听与可折叠特性判断常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 屏幕管理 > 常见问题 > 折叠屏状态监听与可折叠特性判断常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-12T09:58:53+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:315527360c2251223515e6dbe151ff92b76ab25f1f7ee3985a321f6cf3e5f114
+scraped_at: 2026-12-26T07:53:57+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:9d01c25458ccb04398e4519519b317467bd9b46ae4ed988ab56db57336bd1c28
 ---
 
 **Q：在使用HarmonyOS操作系统的设备时，应当采取何种方式来确定该设备是否具备可折叠特性？若设备确为可折叠类型，又该如何获取其当前的显示模式，并实现对折叠状态变化的实时监控？**
@@ -64,7 +64,7 @@ content_hash: sha256:315527360c2251223515e6dbe151ff92b76ab25f1f7ee3985a321f6cf3e
 
 **Q：在折叠屏幕设备上，当屏幕从展开状态转换至收起状态或反之，在Webview中嵌入的H5页面能否捕捉到窗口尺寸变化？**
 
-**A**：折叠屏状态变化时，Webview内H5可以[监听到resize事件](../best-practices/bpta-web-adaptation.md#section1596042141816)。
+**A**：折叠屏状态变化时，Webview内H5可以[监听到resize事件](../doccenter-multi-device/bpta-web-adaptation.md#添加窗口事件)。
 
 **Q：折叠屏展开状态下，如何判断屏幕的横竖屏状态？**
 

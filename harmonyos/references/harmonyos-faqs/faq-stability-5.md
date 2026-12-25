@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-stability-5
 title: 应用使用时卡死无响应
 breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 应用使用时卡死无响应
 category: harmonyos-faqs
-scraped_at: 2026-12-14T17:03:27+08:00
-doc_updated_at: 2026-12-14
-content_hash: sha256:53fc1ea0fba69043969e0e73b9e5a165665cf9d4b0a622703946830373a16a9d
+scraped_at: 2026-12-26T07:53:16+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:d9dae3ec30162b92b66cde000afa7b369194ccebee9d965ccb3605643eaaf661
 ---
 
 ## 问题现象
@@ -243,7 +243,7 @@ content_hash: sha256:53fc1ea0fba69043969e0e73b9e5a165665cf9d4b0a622703946830373a
    ```
 3. 使用[HiSmartPerf](../AppGallery-connect-Guides/smartperf-tool-0000001873208929.md)工具抓取该过程的Trace信息，观察该操作的执行耗时。
 
-   当前任务运行时间Duration已达到7s，长时间占用主线程。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/iESlxKpWQrG23BjGEOxQGQ/zh-cn_image_0000002658555527.png?HW-CC-KV=V1&HW-CC-Date=20261214T090326Z&HW-CC-Expire=31536000000&HW-CC-Sign=852460FAC365D259FBE7EB1A8627E0D23CA74A5DF1AF86DE6EAB118221DC6F77 "单击放大")
+   当前任务运行时间Duration已达到7s，长时间占用主线程。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/m8RyfrhbT-Ko1h0hG2vdgw/zh-cn_image_0000002658555527.png?HW-CC-KV=V1&HW-CC-Date=20261225T235315Z&HW-CC-Expire=31536000000&HW-CC-Sign=86EE18D1EC803DBB1EF918976792CE0680778564E0EAF9D364AF5CED4F2BF371 "单击放大")
 
 ### 场景七
 
@@ -400,7 +400,7 @@ content_hash: sha256:53fc1ea0fba69043969e0e73b9e5a165665cf9d4b0a622703946830373a
 
 ### 场景二
 
-lock()和unlock()需要成对使用，以确保锁得到正确的管理，在异常分支提前返回时释放互斥锁，修复方式可参考案例[ThreadBlock类问题案例-未正确使用锁](../best-practices/bpta-scenario-stability-app-freeze.md#section7412134135816)。
+lock()和unlock()需要成对使用，以确保锁得到正确的管理，在异常分支提前返回时释放互斥锁，修复方式可参考案例[ThreadBlock类问题案例-未正确使用锁](../doccenter-app-quality/bpta-scenario-stability-app-freeze.md#threadblock类问题案例-未正确使用锁)。
 
 ### 场景三
 

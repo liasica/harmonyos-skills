@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-kit-faq-0
 title: List组件滑动与功能实现常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 常见问题 > List组件滑动与功能实现常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-05T10:28:10+08:00
-doc_updated_at: 2026-12-04
-content_hash: sha256:f93e8037efd71e02848f523bb6b1f1e1f08788a76572415080ed8960b184f321
+scraped_at: 2026-12-26T07:53:34+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:505d59352211ba8be513d9a7f379e530bc4bae94de41087c06ae055bd6c53447
 ---
 
 **Q：如何实现列表既可以左右滑、又可以上下滑动？**
@@ -480,10 +480,6 @@ content_hash: sha256:f93e8037efd71e02848f523bb6b1f1e1f08788a76572415080ed8960b18
    }
    ```
 
-   效果如下：
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/jPzetgCsRta4olHxP37-LA/zh-cn_image_0000002795262643.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=15F89E55BD80D109CBF339EBBF6E05AF3D2911E95D791DBEA5D2F24E73B1DDA6 "点击放大")
-
 **Q：在List组件中使用ListItemGroup的情况下，如何获取其中ListItem的索引值？**
 
 **A**：onScrollIndex回调将ListItemGroup作为一个整体占一个索引值，不计算ListItemGroup内部ListItem的索引值，因此就会获取不到当前ListItemGroup内ListItem的索引值。可以用[onVisibleAreaChange](../harmonyos-references/ts-universal-component-visible-area-change-event.md#onvisibleareachange)回调来监听ListItem的可见状态变化。
@@ -512,7 +508,7 @@ content_hash: sha256:f93e8037efd71e02848f523bb6b1f1e1f08788a76572415080ed8960b18
 
   控制offsetRemain，滑动速度很缓慢，效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/806ASPPuTuuVh2LbgZ9IWQ/zh-cn_image_0000002766024018.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=D19186D328CB659CA90DBD5E5FB0105DEAA36F9B0A17A10E67B2F67810078ED1 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/kqiXrWGxSAOoE405mcuMuQ/zh-cn_image_0000002766024018.png?HW-CC-KV=V1&HW-CC-Date=20261225T235333Z&HW-CC-Expire=31536000000&HW-CC-Sign=C94AD24742AFE8B1B2DAE1457CB2B4ABEF0D138528888FE21755A684D56603AA "单击放大")
 * onScrollIndex的入参firstIndex超过预期值时，表示已经滑动出了预期范围，用this.scroller.scrollToIndex()把滑动强制拉回到预期值。核心代码如下：
 
   ```ts
@@ -525,7 +521,7 @@ content_hash: sha256:f93e8037efd71e02848f523bb6b1f1e1f08788a76572415080ed8960b18
 
   下滑超过10之后继续滑动，会强制跳回10，效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/aziTbMY2TD2I4En6usFyBg/zh-cn_image_0000002795262887.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=84A3E053BA6E85400CA464D93B1A6CD57A0B25CD5BAADD7A0502A7E8832CDCC0 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/z4Fqlms8Q7KB-jtH2HrGaw/zh-cn_image_0000002795262887.png?HW-CC-KV=V1&HW-CC-Date=20261225T235333Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C90CE8CAA585619D025B75EAB7ADD9AA83CF4464F3F78A6F7BF283E8DD27B2C "单击放大")
 
   全量代码如下：
 
@@ -658,9 +654,6 @@ content_hash: sha256:f93e8037efd71e02848f523bb6b1f1e1f08788a76572415080ed8960b18
     }
   }
   ```
-* 效果图：
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/F0un30zAQcmNwIgffwtFIg/zh-cn_image_0000002795423231.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7DF34ED039EBB654DE8F75B56E71C040A58129815BCBDF36107126B646AF2A8 "点击放大")
 
 场景二：消息列表从底部开始加载，点击按钮回到最新位置。
 
@@ -726,9 +719,6 @@ content_hash: sha256:f93e8037efd71e02848f523bb6b1f1e1f08788a76572415080ed8960b18
     }
   }
   ```
-* 效果图：
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/RvkE4MarQX-JtC-bGg8Jcw/zh-cn_image_0000002765865230.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=08A0C3779B291723E92F5DA99B0847C61D222B7D2723E44CF1F45B63F04CDB3E "点击放大")
 
 场景三：图片异步加载完成后列表以顶部为锚点拉伸，最新消息被推出可视区域。
 
@@ -961,7 +951,7 @@ struct BindSheetTwoPage {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/MTl8gb8pSwqWJtjYEX8VJg/zh-cn_image_0000002795424595.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDDEF43786AE54D0562A6CDE219F89EDFDE63FBDDCF3F9DEDD9E5E740B54F324 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/lifRfzDPTR2KbiFzq5-k6A/zh-cn_image_0000002795424595.png?HW-CC-KV=V1&HW-CC-Date=20261225T235333Z&HW-CC-Expire=31536000000&HW-CC-Sign=F65A2053E63E57499FAB7BEAC9B2DF0DCE0C01DF34BFADEDD23BD31261EB7B1D "单击放大")
 
 **Q：如何通过List组件实现多标签页切换功能的界面？**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkweb-196
 title: 如何解决ArkWeb视频播放异常问题
 breadcrumb: FAQ > 应用框架开发 > Web框架 > Web开发（ArkWeb） > 如何解决ArkWeb视频播放异常问题
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:08+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:1b5045cc83a769f8517174e7a9a776f7718731a075cd70ec93b00719c0a1287d
+scraped_at: 2026-12-26T07:54:31+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:b494c8a82bd81046c1dabc89dbfdc0b262e2970fef2b3f08bd24f21b6398734d
 ---
 
 ## 问题现象
@@ -140,7 +140,7 @@ Web加载视频播放出现异常问题时，可按如下步骤进行定位排�
    </body>
    </html>
    ```
-5. 涉及到跨域的话，请参考[Web页面跨域解决方案](../best-practices/bpta-cross-domain-solutions-for-web-pages.md#section6164167185112)。
+5. 涉及到跨域的话，请参考[Web页面跨域解决方案](../doccenter-feature-dev/bpta-cross-domain-solutions-for-web-pages.md)。
 
 ## 常见FAQ
 

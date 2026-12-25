@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-windmana-
 title: 应用窗口大小变化监听常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 窗口管理 > 常见问题 > 应用窗口大小变化监听常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-15T23:05:04+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:f5d0b3905deaad83b1278c099b08c73f55ac5e03720db49d15eb2e43a555ac45
+scraped_at: 2026-12-26T07:53:58+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:100db5812cb6e125812cc27477155c57795f93453627b7845e8acbcc43fa4942
 ---
 
 **Q：如何动态监听应用窗口大小的变化？**
@@ -489,7 +489,7 @@ struct Index {
   }
   ```
 
-目前系统未提供直接判断折叠态的单一API，需通过屏幕尺寸变化监听或断点机制间接判断折叠/展开状态。另外，推荐使用断点作为折叠展开态布局判断条件。系统侧设计了横向和纵向断点分别代表窗口宽度和窗口高宽比，页面布局的一多要求使用横向和纵向断点进行判断实现，更多详情请参考[一多断点开发实践](../best-practices/bpta-multi-device-responsive-layout.md#section1532120147301)与[折叠屏开发实践](../best-practices/bpta-foldable-guide.md#section7379849135810)。针对Pura X如何判断折叠展开态，可参考[Pura X开发实践](../best-practices/bpta-purax-guide.md)之【内屏适配】。
+目前系统未提供直接判断折叠态的单一API，需通过屏幕尺寸变化监听或断点机制间接判断折叠/展开状态。另外，推荐使用断点作为折叠展开态布局判断条件。系统侧设计了横向和纵向断点分别代表窗口宽度和窗口高宽比，页面布局的一多要求使用横向和纵向断点进行判断实现，更多详情请参考[一多断点开发实践](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#断点)与[折叠屏开发实践](../doccenter-multi-device/bpta-foldable-guide.md)。针对Pura X如何判断折叠展开态，可参考[Pura X开发实践](../best-practices/bpta-purax-guide.md)之【内屏适配】。
 
 **Q：三折叠设备类型标识为手机，是否会因展开态而变成pad？**
 
@@ -497,4 +497,4 @@ struct Index {
 
 **Q：内屏（锁屏或非锁屏状态）切换到外屏时，默认显示和解锁后的应用界面接续规则是什么？**
 
-**A：**内屏（锁屏或非锁屏状态）切换到外屏，默认显示为锁屏的亮屏状态。用户解锁后，如果应用已适配外屏，应用界面将接续到外屏。详情参考[开合接续规则](../best-practices/bpta-purax-guide.md#section1159145510419)。
+**A：**内屏（锁屏或非锁屏状态）切换到外屏，默认显示为锁屏的亮屏状态。用户解锁后，如果应用已适配外屏，应用界面将接续到外屏。详情参考[开合接续规则](../doccenter-multi-device/bpta-purax-guide.md#开合适配)。

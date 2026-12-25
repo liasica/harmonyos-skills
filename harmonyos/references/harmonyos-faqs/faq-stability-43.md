@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-stability-4
 title: 跳转到新页面时，应用闪退
 breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 跳转到新页面时，应用闪退
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:53:50+08:00
-doc_updated_at: 2026-08-13
-content_hash: sha256:c058315b29efc5389b01dd6fb10e3cb99fad07ea450f5242584b89c4318db00f
+scraped_at: 2026-12-26T07:53:16+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:0de2a93ea794a38e9bd9aa1aef699d3cf8562dbaf334c87f2dab482bdd40e8f5
 ---
 
 ## 问题现象
@@ -14,7 +14,7 @@ content_hash: sha256:c058315b29efc5389b01dd6fb10e3cb99fad07ea450f5242584b89c4318
 
 ## 背景知识
 
-1. [JsCrash异常](../best-practices/bpta-quality-overview.md#section19523112309)根据不同的异常场景，在Reason字段进行了分类，分为Error、TypeError、SyntaxError、ReferenceError、RangeError等错误类型。
+1. [JsCrash异常](../doccenter-app-quality/bpta-stability-app-crash-js-way.md)根据不同的异常场景，在Reason字段进行了分类，分为Error、TypeError、SyntaxError、ReferenceError、RangeError等错误类型。
 2. TypeError（类型错误）：运行时最常见的异常，表示变量或参数不是预期类型。
 3. [getParams](../harmonyos-references/arkts-apis-uicontext-router.md#getparams)：获取发起跳转的页面往当前页传入的参数。
 

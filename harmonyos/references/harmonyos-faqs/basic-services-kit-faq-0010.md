@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/basic-services-
 title: 上传下载选型与任务管理常见问题
 breadcrumb: FAQ > 系统开发 > 基础功能 > 基础服务（Basics Service） > 常见问题 > 上传下载选型与任务管理常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:09:40+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:06384250752e3a75658f7fcda571c749b1ca2b8fbcd87ce2247cfbd81d0b45b8
+scraped_at: 2026-12-26T07:54:42+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:459a5d22801d0c95c51477ef0e2d0a32fb315e11de5a596d7ad3264924ecf0a7
 ---
 
 **Q：如何使用request.uploadFile接口上传多个文件以及注意事项有哪些？**
@@ -456,7 +456,7 @@ struct ObjectBuild {
 
 **Q：使用request.agent.show接口获取中断的任务信息，应用进程被杀死后重新进入还能获取到吗？还能断点续传吗？**
 
-**A**：[request.agent](../harmonyos-references/js-apis-request.md#requestagent10)创建的任务支持后台模式（mode: request.agent.Mode.BACKGROUND），任务由系统服务托管，而非应用进程本身。即使应用进程被杀死，任务信息仍然保存在系统侧，重新进入应用后可以通过任务ID查询恢复。建议使用pause()而非stop()暂停任务，因为stop()后任务会有被系统清理的风险。
+**A**：[request.agent](../doccenter-references/api/js-apis-request.md#requestagentmode10)创建的任务支持后台模式（mode: request.agent.Mode.BACKGROUND），任务由系统服务托管，而非应用进程本身。即使应用进程被杀死，任务信息仍然保存在系统侧，重新进入应用后可以通过任务ID查询恢复。建议使用pause()而非stop()暂停任务，因为stop()后任务会有被系统清理的风险。
 
 **Q：request.agent内部是否有并发处理？一次性传入100个任务，下载器会如何处理？**
 

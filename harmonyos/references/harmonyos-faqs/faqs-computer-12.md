@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-computer-1
 title: PC端设置窗口大小不生效
 breadcrumb: FAQ > 多设备场景 > 电脑 > 常见问题 > PC端设置窗口大小不生效
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-07-30
-content_hash: sha256:e9c9768d31a03aa0cedd32e55ba212f14d1c25102b6b7daf356bbaa6a2643da3
+scraped_at: 2026-12-26T07:53:14+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:1c3fcc95a8926b7f6a5940327c56836080422f04c7688ce63c1f9f468b25bda1
 ---
 
 ## 问题现象
@@ -14,7 +14,7 @@ content_hash: sha256:e9c9768d31a03aa0cedd32e55ba212f14d1c25102b6b7daf356bbaa6a26
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/5GLOlgKfRgK83h6pE8skuw/zh-cn_image_0000002658791751.png?HW-CC-KV=V1&HW-CC-Date=20261112T233210Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1274AA984973FFBF054140B67FAF5A92485474568D994A80015317897D3E204 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/n95VtL4ERHOZ-Bg1_AJtLQ/zh-cn_image_0000002658791751.png?HW-CC-KV=V1&HW-CC-Date=20261225T235314Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2276A96DE095B290F04310B3AECD32DFB4864028E363C8CCB442A7A5CAEFAB9 "单击放大")
 
 ## 背景知识
 
@@ -147,7 +147,7 @@ Q：PC端应用如何设置窗口大小？
 
 A：PC/2in1设备上的应用可以支持全屏或自由窗口、自定义窗口标题栏以及沉浸式体验，满足用户的多样化体验。
 
-* 可以在module.json5中配置参数设置窗口大小，参考[如何限制自由窗窗口尺寸](../best-practices/bpta-multi-device-window-mode.md#section6754152523715)。
-* 应用窗口化适配：应用从桌面启动时，默认以非全屏窗口显示，窗口大小支持自由拖动。更多详情请参考[自由窗口模式适配](../best-practices/bpta-multi-device-window-mode.md#section151195853214)。
+* 可以在module.json5中配置参数设置窗口大小，参考[如何限制自由窗窗口尺寸](../doccenter-multi-device/bpta-multi-device-window-mode.md#如何限制自由窗窗口尺寸)。
+* 应用窗口化适配：应用从桌面启动时，默认以非全屏窗口显示，窗口大小支持自由拖动。更多详情请参考[自由窗口模式适配](../doccenter-multi-device/bpta-multi-device-window-mode.md#自由窗口模式适配)。
 * 应用窗口化标题栏适配：应用窗口标题栏支持沉浸式和自定义。更多详情请参考[窗口沉浸式](../best-practices/bpta-multi-device-window-immersive.md)。
 * 自由窗口的全屏沉浸式适配：视频类应用支持自由窗口与全屏沉浸式体验。更多详情请参考[窗口沉浸式](../best-practices/bpta-multi-device-window-immersive.md)。

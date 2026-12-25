@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-kit-faq-0
 title: Web组件加载富文本及列表场景常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 常见问题 > Web组件加载富文本及列表场景常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:08:27+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:f0f34c5b2af0c40f25835f9d67e498704f52a26ad26923449aed7b1b1668be6e
+scraped_at: 2026-12-26T07:53:34+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:2950809a904f9da3f81bebbc6cdad24c2d030e40634ac31de4d969d6e1259152
 ---
 
 **Q：HarmonyOS组件如何实现加载富文本HTML文本？**
@@ -122,8 +122,6 @@ struct WebComponent {
   }
 }
 ```
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/VQWT_8wtRmSrCD1i5dMPHQ/zh-cn_image_0000002797008634.png?HW-CC-KV=V1&HW-CC-Date=20261222T020826Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE841FF08008D97E6266184AF0CD09848EE72015E75CE56290CE9212FFDAD11B "单击放大")
 
 以上介绍了HarmonyOS中主流富文本方案和可运行示例代码，可以总结出以下差异点，在实际使用过程中，可以根据适用场景来选择合适的方案实现加载富文本HTML。
 

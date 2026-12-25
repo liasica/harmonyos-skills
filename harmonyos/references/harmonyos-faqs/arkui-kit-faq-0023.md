@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-kit-faq-0
 title: bindSheet常见使用场景
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 常见问题 > bindSheet常见使用场景
 category: harmonyos-faqs
-scraped_at: 2026-12-15T23:04:40+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:0b2cb69f3a27ef6f6307a53f9ca98400ffaefde9e78954ddf4b36a18109ef04f
+scraped_at: 2026-12-26T07:53:34+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:b095dfe253f98da6174d8dfa87c400fd361bc103b2fcd85272be2719ae20ef39
 ---
 
 **Q：组件使用bindSheet属性绑定半模态页面，竖屏时，半模态页面从底部弹出，期望应用在横屏时，从右边弹出半模态页面，如何实现？**
@@ -13,7 +13,7 @@ content_hash: sha256:0b2cb69f3a27ef6f6307a53f9ca98400ffaefde9e78954ddf4b36a18109
 **A：**实现方式如下：
 
 1. 半模态在竖屏时可以满足要求，但在横屏时不能从右边弹出，需要和自定义弹窗互相搭配使用。
-2. 使用媒体查询接口监听屏幕旋转。在竖屏时弹窗弹出的是半模态弹窗，横屏后弹出的是自定义弹窗。代码运行前需要将[module.json5的orientation字段](../best-practices/bpta-landscape-and-portrait-development.md#section1188593118171)配置成auto\_rotation，让屏幕随传感器旋转。完整示例参考如下：
+2. 使用媒体查询接口监听屏幕旋转。在竖屏时弹窗弹出的是半模态弹窗，横屏后弹出的是自定义弹窗。代码运行前需要将[module.json5的orientation字段](../doccenter-scenario/bpta-landscape-and-portrait-development.md#配置modulejson5文件中的orientation字段)配置成auto\_rotation，让屏幕随传感器旋转。完整示例参考如下：
 
    ```ts
    import { mediaquery } from '@kit.ArkUI';

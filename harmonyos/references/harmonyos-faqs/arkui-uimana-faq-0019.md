@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-fa
 title: ArkUI组件手势交互与冲突常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 常见问题 > ArkUI组件手势交互与冲突常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-27T10:50:46+08:00
-doc_updated_at: 2026-11-26
-content_hash: sha256:a3c830ede450451a8df325f87b302b7883349b304332f65adec52cfd6e49484a
+scraped_at: 2026-12-26T07:54:02+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:38eb7be10ca7ec4723e8bf79dba851b5acf5025ae73b2137306054c52c3a0d3e
 ---
 
 **Q：在List组件中，单个ListItem在同时设置拖拽功能与长按功能时，实际运行之后会产生冲突，如何解决单个ListItem拖拽功能和长按功能的冲突问题？**
@@ -315,7 +315,7 @@ struct Page {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/7YOO0wINSUesIfZynEmjJQ/zh-cn_image_0000002765940926.png?HW-CC-KV=V1&HW-CC-Date=20261127T025045Z&HW-CC-Expire=31536000000&HW-CC-Sign=16AC77BCB5EDA7D66BFD2BCEA8C2D7336A1C9232707632D640EF1780DE729A00 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/mOM97qg9TgGxJsoWi60M6w/zh-cn_image_0000002765940926.png?HW-CC-KV=V1&HW-CC-Date=20261225T235401Z&HW-CC-Expire=31536000000&HW-CC-Sign=8360438EA65645C5589E62A81B122EBAE126F104E3BC3F41404BC995B9AC0714 "单击放大")
 
 **Q：Grid上下左右拖拽动画如何实现？**
 
@@ -496,7 +496,7 @@ struct ImageMovePage {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/WWivS5wZRmyJ-6fJ3NRsSg/zh-cn_image_0000002765940938.png?HW-CC-KV=V1&HW-CC-Date=20261127T025045Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F1C4D566E40B82FCCFEDB969863F889A210851DCD9CDCAC5D90CF59368E3EC4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/dWW1G37GRi2xQ7w7-h7Lgg/zh-cn_image_0000002765940938.png?HW-CC-KV=V1&HW-CC-Date=20261225T235401Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BC3191051D56C913C1BC15D23C47C3495EBBB4F2CED3F378917C868EAD9C3B1 "单击放大")
 
 **Q：横向的进度条嵌套在Scroll组件中，当触摸进度条时，手指不抬起进行拖动操作，若拖动操作起始为上下，那么后续的拖动只会影响Scroll的滚动。相反，若拖动操作起始为左右，那么后续拖动只会影响Slider进度条的变化，无法影响Scroll滚动。如何实现在单次拖动内Scroll组件和Slider进度条同时响应拖动操作？问题代码如下：**
 
@@ -632,7 +632,7 @@ struct ScrollSlider {
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/qJiG8SiuTLmQh7x3HTxuTQ/zh-cn_image_0000002795500381.png?HW-CC-KV=V1&HW-CC-Date=20261127T025045Z&HW-CC-Expire=31536000000&HW-CC-Sign=E842F430A2D24594D067A2F6DB84CC2A0B294138C715912240366AC1FBC51994 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/KxBjfb3bRCCffH-z1OhMJA/zh-cn_image_0000002795500381.png?HW-CC-KV=V1&HW-CC-Date=20261225T235401Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F04E28DAF5BE336FC1D6FEDC43B27FD73D8D43E8FD8FBBE1C2919E38258C399 "单击放大")
 
 **说明** 
 
@@ -719,7 +719,7 @@ struct GestureDragAndSwiper {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/wlpKhmQRQIyNC-Up2nw8qg/zh-cn_image_0000002766100870.png?HW-CC-KV=V1&HW-CC-Date=20261127T025045Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6D02380CF36E21093880988D1A921E9EB411CBFC07F7D19D108515F3777A78E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/yjDwbBMRSB-lIuJ9RPkAkw/zh-cn_image_0000002766100870.png?HW-CC-KV=V1&HW-CC-Date=20261225T235401Z&HW-CC-Expire=31536000000&HW-CC-Sign=874359A7BB787C29D9C5A87811305D4D1BE358D62DD92559EF0AB9DD5EC08279 "单击放大")
 
 **Q：场景二中除了使用优先识别手势priorityGesture，还有其他替代方案吗？**
 
@@ -758,7 +758,7 @@ export struct Index {
 
 实际问题：手势操作只在上层D、E、F组件上适配，无法将手势操作透传给下层目标组件B。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/riEYDTRaSyCT69lPlc0eLQ/zh-cn_image_0000002795339639.png?HW-CC-KV=V1&HW-CC-Date=20261127T025045Z&HW-CC-Expire=31536000000&HW-CC-Sign=43B142A8A4B0A62E4E7EF0963E935ADB7AE9A6444B00B6178DFF356CE39CC179 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/ynJzxhecSy-VvQv0UdOjug/zh-cn_image_0000002795339639.png?HW-CC-KV=V1&HW-CC-Date=20261225T235401Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C5F5C4EA19DC4789389F1BA3CB03534699A71014B54B7D438E29D4CC5927E45 "单击放大")
 
 **A**：针对业务场景代码梳理UI层级，预期将上层手势响应事件不作处理透传到下层组件进行处理，根据hitTestBehavior类型说明，选择HitTestMode.None模式，达到上层不响应，传递至子节点响应。
 
@@ -899,7 +899,7 @@ Executing a gesture:ComponentB
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/s9cs1dkdT2aZfIGbQvmSiA/zh-cn_image_0000002766100874.png?HW-CC-KV=V1&HW-CC-Date=20261127T025045Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEBEDE5980EA242ACDAA35C386ECD63795F49D376EC834ACD671E9E2E0EB8318 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/iSkKjNIkRH2gmabPfH2DCw/zh-cn_image_0000002766100874.png?HW-CC-KV=V1&HW-CC-Date=20261225T235401Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3B48E6A4E2B4A00D8A0D7D25C03FB5EFF786DB69A77F3EEF8F29EA3BFA2E5A4 "单击放大")
 
 **Q：页面有多个按钮，其中一个按钮用于控制按钮能否拖动，如何实现按钮可通过滑动手势改变位置，并在退出应用时保存按钮的位置？**
 
@@ -1023,10 +1023,6 @@ Executing a gesture:ComponentB
     }
   }
   ```
-
-效果图如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/IRRq3XBmRPyjyFkNg3V8ag/zh-cn_image_0000002795499441.png?HW-CC-KV=V1&HW-CC-Date=20261127T025045Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A0F2BF36D454E9B9EF54642B6D87DE7E823F17DB6EA19A44CF925FE771330CA "点击放大")
 
 **Q：Scroll滚动到顶部时继续下拖和滚动到底部时继续上拖，如何执行自定义方法？**
 

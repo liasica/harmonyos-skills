@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/changelogs-
 title: OS平台API行为的变更
 breadcrumb: 版本说明 > 更多版本 > 历史版本 > 5.0.1(13) > OS平台能力 > OS平台行为变更说明 > HarmonyOS 5.0.1(13) Release引入的行为变更 > OS平台API行为的变更
 category: harmonyos-releases
-scraped_at: 2026-12-09T12:36:49+08:00
-doc_updated_at: 2026-06-27
-content_hash: sha256:b5fdc5852edd7e8d31de056855afa5ef477b356b2b90337d08b127e0c1628fde
+scraped_at: 2026-12-26T07:46:00+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:2058909e813210dff747709e06360a34b2a2ad72c6457d507a7a86b8b3298ad3
 ---
 
 ## ArkUI
@@ -156,21 +156,21 @@ struct Example {
 }
 ```
 
-### 系统对单应用最大创建UIAbility数量限制变更
+### 系统对单应用最大创建任务数量限制变更
 
 **变更原因**
 
-系统防护机制增强，系统会针对设备上单应用最大创建UIAbility数量进行限制，如果数量超过限制，系统可能会将最早未使用的任务删除。
+系统防护机制增强，系统会针对设备上单应用最大创建任务（一个任务对应一个UIAbility）数量进行限制，如果数量超过限制，系统会将最早未使用的任务删除。
 
 **变更影响**
 
 此变更需要适配。
 
-变更前：单应用最大创建UIAbility数量限制为128。
+变更前：单应用最大创建任务数量限制为128。
 
-变更后：手机及平板单应用最大创建UIAbility数量限制默认为10，具体限制数由产品配置。
+变更后：手机及平板单应用最大创建任务数量限制默认为10，具体限制数由产品配置。
 
-当单个应用创建UIAbility数量超过限制时，再次启动新的任务系统可能会将最早未使用的任务删除。
+当单个应用创建任务数量达到限制并再次启动新的任务时，系统会将最早未使用的任务删除。
 
 **起始API Level**
 
@@ -182,7 +182,7 @@ struct Example {
 
 **适配指导**
 
-系统针对单应用有最大UIAbility数量限制机制，应用开发需保证正常使用情况下任务数量不超过系统限制；如果超过，再次启动新的UIAbility任务时系统会将最早未使用的任务删除，该情况下需保证删除最早的任务不影响应用正常功能。
+系统针对单应用有最大任务数量限制机制，应用开发需保证正常使用情况下任务数量不超过系统限制；如果超过，再次启动新的任务时系统会将最早未使用的任务删除，该情况下需保证删除最早的任务不影响应用正常功能。
 
 ### Video组件不再默认解析并自动播放拖拽信息中的视频资源
 
@@ -344,7 +344,7 @@ Openharmony SDK目录下toolchains/modulecheck/app.json scheme文件。
 
 升级SDK版本后，如果DevEco Studio编辑器中提示如下报错，请按照新规则修改应用的bundleName。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/M6gp22ORSF-kMIzRIWitvw/zh-cn_image_0000002143569014.png?HW-CC-KV=V1&HW-CC-Date=20261209T043649Z&HW-CC-Expire=31536000000&HW-CC-Sign=84E9B61BEBB048F2293F660BFD46064AD296A59E2790C1E6EADDF19A3BA54B49)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/exoBOrJlTdyXOcM9ZQvoxQ/zh-cn_image_0000002143569014.png?HW-CC-KV=V1&HW-CC-Date=20261225T234600Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD98BCA5AEB8B743EB8211DD872BCD69DE24AC6CF9852F40DBC64BE5CC99DD44)
 
 ## 工具
 

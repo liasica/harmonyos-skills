@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-stability-1
 title: 线程泄漏问题定位
 breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 线程泄漏问题定位
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:53:49+08:00
-doc_updated_at: 2026-07-30
-content_hash: sha256:b8eb4d964b26c7e0a298272e469884877e57e057c8e1b7ed89ed4a4a516512a1
+scraped_at: 2026-12-26T07:53:16+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:4cd9dc057e142cdf493d8ebbfafe6b5a3f11efd543632a40afe350c768bf75d3
 ---
 
 ## 问题现象
@@ -16,7 +16,7 @@ content_hash: sha256:b8eb4d964b26c7e0a298272e469884877e57e057c8e1b7ed89ed4a4a516
 
 * 线程泄漏：60s一次遍历进程，获取进程的总线程数，超过阈值（700个）时抓取详细线程名信息，同步上报泄漏，参考文档[实现原理](../harmonyos-guides/resource-leak-guidelines.md#实现原理)。
 * 线程泄漏日志规格可以参考[线程泄漏日志规格](../harmonyos-guides/resource-leak-guidelines.md#线程泄漏日志规格)说明。
-* 详细分析方法可见[线程泄漏分析方法](../best-practices/bpta-stability-leak-way.md#section282262074411)。
+* 详细分析方法可见[线程泄漏分析方法](../doccenter-app-quality/bpta-stability-leak-way.md#线程泄漏分析方法)。
 
 ## 问题定位
 
@@ -69,6 +69,6 @@ content_hash: sha256:b8eb4d964b26c7e0a298272e469884877e57e057c8e1b7ed89ed4a4a516
 
 ## 修改建议
 
-降低线程池大小，避免大量线程同时存在，更多参考[线程泄漏问题优化建议](../best-practices/bpta-stability-leak-opt.md#section10137113593613)。
+降低线程池大小，避免大量线程同时存在，更多参考[线程泄漏问题优化建议](../doccenter-app-quality/bpta-stability-leak-opt.md#线程泄漏问题优化建议)。
 
-确保锁得到正确的管理，在异常分支提前返回时释放互斥锁。更多参考[优化建议1：多线程操作锁时，需要合理使用lock\_guard这类自动控制持锁和释放锁的管理方式](../best-practices/bpta-stability-app-freeze-opt.md#section395763916392)。
+确保锁得到正确的管理，在异常分支提前返回时释放互斥锁。更多参考[优化建议1：多线程操作锁时，需要合理使用lock\_guard这类自动控制持锁和释放锁的管理方式](../doccenter-app-quality/bpta-stability-app-freeze-opt.md#优化建议1多线程操作锁时需要合理使用lock_guard这类自动控制持锁和释放锁的管理方式)。

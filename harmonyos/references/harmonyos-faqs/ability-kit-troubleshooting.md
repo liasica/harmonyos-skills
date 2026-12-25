@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-tro
 title: 故障排查
 breadcrumb: FAQ > 应用框架开发 > 程序框架 > 程序框架（Ability） > 故障排查
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:08:14+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:179199607f0c1ea2a76d5ff1d8eb5a4db9fb23a6a86fa75f1f2f1cdcd671985c
+scraped_at: 2026-12-26T07:53:22+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:d59e03ab12039f37fe2e77fafa6073ce4756694d33d2775318207ad16d5f8ad6
 ---
 
-* **[UIAbility生命周期与启动问题定位](ability-kit-troubleshooting-0001.md)**
+* **[UIAbility启动退出问题排查与解决](ability-kit-troubleshooting-0001.md)**
 * **[应用图标名称显示异常问题排查与解决](ability-kit-troubleshooting-0002.md)**
 * **[应用退到后台再打开，页面会回到首页](ability-kit-troubleshooting-0003.md)**
 * **[应用内点击拉起第三方应用失败](ability-kit-troubleshooting-0004.md)**

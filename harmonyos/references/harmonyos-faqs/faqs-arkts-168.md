@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkts-168
 title: 编译构建library模块时报错："Property 'xxxxx' of exported class expression may not be private or protected"
 breadcrumb: FAQ > 应用框架开发 > ArkTS语言 > 方舟编程语言（ArkTS） > 编译构建library模块时报错："Property 'xxxxx' of exported class expression may not be private or protected"
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:46:53+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:fb4e673a0249ad795ab77dc20d899eef8188bb11dfd4cb681ec8306b5e929acd
+scraped_at: 2026-12-26T07:53:28+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:a4bb8558f3aa610f7c042ef64a94dc5e432600c75044fd29b56ab2d5078621cd
 ---
 
 ## 问题现象
@@ -22,7 +22,7 @@ ArkTS提供了private、protected和public访问修饰符。默认情况下，�
 
 **说明** 
 
-如果类中包含private属性，无法通过对象字面量初始化该类，在有需要通过字面量创建、或者直接访问属性时设置为public，具体参考[给类属性添加访问修饰符](../best-practices/bpta-arkts-high-performance.md#section743155016482)。
+如果类中包含private属性，无法通过对象字面量初始化该类，在有需要通过字面量创建、或者直接访问属性时设置为public，具体参考[给类属性添加访问修饰符](../doccenter-feature-dev/bpta-arkts-high-performance.md#给类属性添加访问修饰符)。
 
 ## 问题定位
 

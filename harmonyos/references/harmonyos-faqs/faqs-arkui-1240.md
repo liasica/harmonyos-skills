@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-1240
 title: 应用未适配分屏模式
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 窗口管理 > 应用未适配分屏模式
 category: harmonyos-faqs
-scraped_at: 2026-12-15T23:05:05+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:a8346f379de13e82340cbe1918212a90e5703de7b4ae26c6e066c0058b707432
+scraped_at: 2026-12-26T07:53:58+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:dea1297bac8b800358ac5a823a973b048efede5fd1f9aaf890a3eb3b48f5ca5c
 ---
 
 ## 问题现象
@@ -27,7 +27,7 @@ content_hash: sha256:a8346f379de13e82340cbe1918212a90e5703de7b4ae26c6e066c0058b7
 * [abilities](../harmonyos-guides/module-configuration-file.md#abilities标签)标签中supportWindowMode可以设置UIAbility组件所支持的窗口模式是否支持分屏。preferMultiWindowOrientation属性主要标识当前UIAbility组件多窗布局方向，缺省默认支持。
 * 应用可以通过[on('windowStatusChange')](../harmonyos-references/arkts-apis-window-window.md#onwindowstatuschange11)方法可以检测窗口是否进入分屏状态。
 * 从全屏进入分屏模式后，窗口尺寸、宽高比例会发生变化。[on('windowSizeChange')](../harmonyos-references/arkts-apis-window-window.md#onwindowsizechange7)实现对窗口尺寸大小变化的监听，再根据窗口的尺寸变化，更新调整自身应用布局以实现适配。
-* 参考[合理控制元素显示与隐藏](../doccenter-app-quality/bpta-control-rendering-range.md#合理控制元素显示与隐藏)设置[小窗口布局](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#section8955133118444)。
+* 参考[合理控制元素显示与隐藏](../doccenter-app-quality/bpta-control-rendering-range.md#合理控制元素显示与隐藏)设置[小窗口布局](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#纵向断点的使用案例)。
 * [Scroll组件](../harmonyos-references/ts-container-scroll.md)是可滚动的容器组件，上下分屏时，窗口高度会减小至约屏幕的1/2，可能导致全屏完整显示的内容在上下分屏时显示不全。推荐使用Scroll组件实现页面支持滑动。
 
 ## 问题定位
@@ -117,7 +117,7 @@ content_hash: sha256:a8346f379de13e82340cbe1918212a90e5703de7b4ae26c6e066c0058b7
      }
    ```
 4. 窗口尺寸发生变化后需动态调整布局。UI侧通过@StorageLink绑定窗口尺寸后，AppStorage中属性key值对应的数据改变，UI侧会同步修改。@StorageLink绑定的数据是状态变量，窗口尺寸发生变化时，会引起组件的重新渲染。可以参考[应用布局适配智慧多窗的方案](../harmonyos-guides/multi-window-layout-adapt.md#应用布局适配智慧多窗的方案)。
-5. 最后检查是否设置了[小窗口布局](../best-practices-V5/bpta-phone-split-guide-V5.md#section88711672417)。在手机上下分屏1:1时，横向断点为sm，纵向断点为md；在手机上下分屏1:2时，比例为1对应窗口的横向断点为sm，纵向断点为sm，推荐使用小窗口布局。上下分屏为2：1时，对应窗口的横向断点为sm，纵向断点为lg。
+5. 最后检查是否设置了[小窗口布局](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#纵向断点的使用案例)。在手机上下分屏1:1时，横向断点为sm，纵向断点为md；在手机上下分屏1:2时，比例为1对应窗口的横向断点为sm，纵向断点为sm，推荐使用小窗口布局。上下分屏为2：1时，对应窗口的横向断点为sm，纵向断点为lg。
 
    ```screen
    // 以设置图片的高度为例，在小窗口布局中高度为24vp，手机全屏时高度为48vp。使用横纵向断点判断，设置具体的属性值。

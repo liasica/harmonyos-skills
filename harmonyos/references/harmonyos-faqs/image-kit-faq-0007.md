@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/image-kit-faq-0
 title: PixelMap图像变换与方向问题排查
 breadcrumb: FAQ > 媒体开发 > 拍照和图片 > 图片处理（Image） > 常见问题 > PixelMap图像变换与方向问题排查
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:09:46+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:c9f5fe287f251279556a36b4467a2a9571e40ba55f317d9131a1bdac407da304
+scraped_at: 2026-12-26T07:54:48+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:ebe8348911c12d74a6385e052d4cd8cb304bd4c1d8f042f3949b9bc1dc4767c6
 ---
 
 **Q：如何对图片进行裁剪、缩放、偏移、旋转、翻转、透明度修改等图像变换操作？**
@@ -77,7 +77,7 @@ content_hash: sha256:c9f5fe287f251279556a36b4467a2a9571e40ba55f317d9131a1bdac407
    }
    ```
 
-   更多[图像变换示例效果](../harmonyos-guides/image-transformation.md#示例代码)。
+   更多[图像变换示例效果](../doccenter-capabilities/image-transformation.md)。
 
    **Q：获取网络图片的PixelMap，如何进行居中剪裁（center crop）？**
 

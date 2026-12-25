@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/audio-kit-faq-0
 title: 音视频后台播放会话及长时任务问题排查
 breadcrumb: FAQ > 媒体开发 > 音频和视频 > 音频（Audio） > 常见问题 > 音视频后台播放会话及长时任务问题排查
 category: harmonyos-faqs
-scraped_at: 2026-12-17T09:27:30+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:f27b72c03ac0bd2a4f71ff64483ea1b95e1623f6d9bc38c4f2ddae2a6ce3f3fe
+scraped_at: 2026-12-26T07:54:50+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:8af9ad9727c50f6e9a05012265bc100be1d9345e7f90da3de417eb63e6d40188
 ---
 
 **Q：如何后台播放音乐？**
@@ -310,7 +310,7 @@ content_hash: sha256:f27b72c03ac0bd2a4f71ff64483ea1b95e1623f6d9bc38c4f2ddae2a6ce
 注意，应用需创建对应类型的AVSession，
 
 * 媒体类应用应创建'audio'或'video'类型的AVSession；
-  + 应用需正确通过setAVMetadata[设置元数据](../harmonyos-guides/avsession-access-scene.md#设置元数据)；至少完成一条[控制命令注册](../harmonyos-guides/avsession-access-scene.md#注册控制命令)；否则播控中心界面不显示。
+  + 应用需正确通过setAVMetadata[设置元数据](../harmonyos-guides/avsession-access-scene.md#设置元数据)；至少完成一条[控制命令注册](../doccenter-capabilities/avsession-access-scene.md#控制命令的处理)；否则播控中心界面不显示。
   + 由于媒体类应用后台播放时需要依赖播控中心的界面对音视频后台播放进行播控操作，应用需注册相应的控制命令，应用播放状态（播放进度、状态、倍速等）也需及时通过setAVPlaybackState[更新播放相关的状态](../harmonyos-guides/avsession-access-scene.md#设置播放状态)。本地媒体播放场景下控制命令需要激活AVSession后才可以生效。
   + 应用切换资源时，应重新设置正确的元数据，并注意[更新播放相关的状态。](../harmonyos-guides/avsession-access-scene.md#设置播放状态)
   + 建议应用尽可能将播控中心的生命周期和对应长时任务的生命周期一致，特殊情况仍需按实际业务特殊处理。

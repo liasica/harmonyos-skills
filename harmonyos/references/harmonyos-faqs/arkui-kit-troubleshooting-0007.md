@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-kit-troub
 title: ArkUI列表滚动展示与滑动故障排查
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 故障排查 > ArkUI列表滚动展示与滑动故障排查
 category: harmonyos-faqs
-scraped_at: 2026-12-03T00:08:06+08:00
-doc_updated_at: 2026-12-02
-content_hash: sha256:1fd4f8b75f2fe86dced431400962b251e693fa06808d069ac27976127d620fb2
+scraped_at: 2026-12-26T07:53:35+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:41aa2d0300ae6dcfc0907aa9d354b65471e95fa7c2ff9b36dd0dcb759cc304c7
 ---
 
 ## List展示不全
@@ -48,20 +48,16 @@ struct ListDisplay {
 }
 ```
 
-问题效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/MT3QiHomQMmtLfzoLWZHbA/zh-cn_image_0000002797593510.png?HW-CC-KV=V1&HW-CC-Date=20261202T160805Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFF3BF69E04C95BE24B03B91F5833F65C362DD9743ECF5407CCA58AA4A90CF21 "点击放大")
-
 ### 定位过程
 
 1. 首先观察到List组件未设置高度，根据height属性说明：**height缺省时使用元素自身内容需要的高度**。所以List组件高度为子组件之和200vp\*7。
 2. 之后根据官网List指南的[约束](../harmonyos-guides/arkts-layout-development-create-list.md#约束)得知，当子组件主轴方向总尺寸超过List父组件尺寸时，List主轴方向尺寸适应List的父组件尺寸，而200vp\*7>父组件高度100%，所以List组件高度为屏幕高度，示意图如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/n9IKM2NSTrO4cvqHb2j7zQ/zh-cn_image_0000002826113689.png?HW-CC-KV=V1&HW-CC-Date=20261202T160805Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0BD7444D5476ADD0824E9A524E1804CC739C81B7B3B58FD1921809AAF36CAD4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/UoNlilzrSQCYJPISzudlpw/zh-cn_image_0000002826113689.png?HW-CC-KV=V1&HW-CC-Date=20261225T235335Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E4B244D7D14DD3AD95401BBB65FC1559BE4EC57C10F39D225C707BFDDBD89EA "单击放大")
 3. 再然后根据layoutWeight布局说明：**不设置layoutWeight属性或者layoutWeight属性生效值为0的元素优先占位**。所以List组件会在剩余空间内占位，导致List组件被下压，下压后List组件就有部分区域会超过当前屏幕高度，所以造成List展示不全现象。
 4. 最后可以利用ArkUI Inspector可以看到List组件超出屏幕范围，超出的距离刚好是上面Text组件占据高度200vp：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/cS81o_tCRISsAR5k1m7JIg/zh-cn_image_0000002797753684.png?HW-CC-KV=V1&HW-CC-Date=20261202T160805Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8C270171804C1DE80F992BB51FFB22CEF949A681ED3DBA841234AA3162B9E77 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Vd4Om3KOS_GTXLSwe-v-mQ/zh-cn_image_0000002797753684.png?HW-CC-KV=V1&HW-CC-Date=20261225T235335Z&HW-CC-Expire=31536000000&HW-CC-Sign=019CFBF7ABCE25DFAEC1458FE32AABA487D73076D21FC6696D0769E036FD066A "单击放大")
 
 ### 分析结论
 
@@ -308,19 +304,17 @@ struct ListDisplay {
 
   以上方案均可修复List展示不全问题，修正效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/_QK29EheSz2sThp6TAd0Dw/zh-cn_image_0000002826119135.png?HW-CC-KV=V1&HW-CC-Date=20261202T160805Z&HW-CC-Expire=31536000000&HW-CC-Sign=1712F67C522E803E074EA807B6606E60A92FED11D6EA67FF7265A85B107DB9F6 "点击放大")
-
 ## 滑动组件出现不规则分隔线
 
 ### 问题现象
 
 在滑动组件中，会出现不规则分隔线的情况，例如Grid组件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/CTIWo6R2QTuOQXP6zEWvhg/zh-cn_image_0000002797599576.png?HW-CC-KV=V1&HW-CC-Date=20261202T160805Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCD016404BA9AF85BF70CFC7CF4CBB11A9AA9953E231AEADD83A70EE4FC519FA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/qGrtcyQURmGSv368fFx36Q/zh-cn_image_0000002797599576.png?HW-CC-KV=V1&HW-CC-Date=20261225T235335Z&HW-CC-Expire=31536000000&HW-CC-Sign=45C9084011CE0A214D539A58673A277CCCB1FB0F9C35726DCC03880081A68004 "单击放大")
 
 或者List组件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/5Cr27ihkRmexUZrI68BFtQ/zh-cn_image_0000002826199473.png?HW-CC-KV=V1&HW-CC-Date=20261202T160805Z&HW-CC-Expire=31536000000&HW-CC-Sign=9168E18F40F074A1BC92DD834A5314070CCD48F24158D25E0A83DA97D4D5DAE0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/e4D4e3iWR6WkTSth1DtWhQ/zh-cn_image_0000002826199473.png?HW-CC-KV=V1&HW-CC-Date=20261225T235335Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE70052AF84A2D9B857600B8B0E7EC6182858A55A581AE6EE104AA5A104C3625 "单击放大")
 
 以List列表为例，其中ListItem的height属性交替设置成162lpx以及163lpx，滚动时会出现闪烁的分隔线。问题代码如下：
 
@@ -386,7 +380,7 @@ export struct TestList {
 
   修正效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/ilc6myOWRMWn9DSUgCU5TQ/zh-cn_image_0000002826200727.png?HW-CC-KV=V1&HW-CC-Date=20261202T160805Z&HW-CC-Expire=31536000000&HW-CC-Sign=03361C40724AB56928FDF180FDE6CB5A2F4A370944A5C9C54F5318E264A63A8B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/JuNdDs_6QVmdLZZTgePXNw/zh-cn_image_0000002826200727.png?HW-CC-KV=V1&HW-CC-Date=20261225T235335Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF991C22BBF8D1DAE90FDC81ABD9363E2693A93D64319B27811674A7E0294627 "单击放大")
 
 * **方案二：设置相同的背景颜色。**
 
@@ -437,7 +431,7 @@ export struct TestList {
 
   修复效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/TeTizO7ESzSgM5MHXVewrA/zh-cn_image_0000002826121187.png?HW-CC-KV=V1&HW-CC-Date=20261202T160805Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED20BB36D3329E44EC115EBDD49827281BAAD037BBAC93864D224B446861566A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/C3_RhFziS4GGHuSBOwFIUQ/zh-cn_image_0000002826121187.png?HW-CC-KV=V1&HW-CC-Date=20261225T235335Z&HW-CC-Expire=31536000000&HW-CC-Sign=D913CF43D27F5B71BFA594A346754742F90E761751557FA100B516F75CA2F5B1 "单击放大")
 * **方案三：更换lpx单位。**
 
   在使用lpx单位时，由于单位lpx是逻辑像素单位，主要用来确保界面元素在不同屏幕尺寸的设备上保持一致的视觉比例，会导致lpx单位与屏幕的实际物理像素不完全对应，从而无法将渲染组件精确映射到物理像素上。因此当height属性交替设置为162lpx和163lpx时，由于lpx的精度问题，可能导致某些像素被重复渲染或遗漏，从而在滚动时出现闪烁的分隔线。可以采用vp单位替换lpx单位，px、fp单位也可以起到同样的作用。示例代码如下：
@@ -546,9 +540,7 @@ export struct TestList {
 
 ### 问题现象
 
-滚动条ScrollBar配合List，通过懒加载实现子组件ListItem按需加载。但是滑动ScrollBar时，若持续加载ListItem，ScrollBar组件滑动距离会骤变。问题现象图如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/AWN5kp_4SVque-vLaRfguw/zh-cn_image_0000002797762092.png?HW-CC-KV=V1&HW-CC-Date=20261202T160805Z&HW-CC-Expire=31536000000&HW-CC-Sign=47DE80753BC48CEC098DB73185DB6D005F3E35464BA8C3ABAC3EAFA92E15D363 "点击放大")
+滚动条ScrollBar配合List，通过懒加载实现子组件ListItem按需加载。但是滑动ScrollBar时，若持续加载ListItem，ScrollBar组件滑动距离会骤变。
 
 问题代码如下：
 
@@ -1022,10 +1014,6 @@ struct ReusableChildComponent {
   }
 }
 ```
-
-效果图如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/hnjxuYAARUCGs-qer0DmQQ/zh-cn_image_0000002797762736.png?HW-CC-KV=V1&HW-CC-Date=20261202T160805Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C38191D7C6E3129BBCDEF84250E23E08C222BF78305C306933B67709C58B9D8 "点击放大")
 
 ## 列表上拉加载提示常显
 

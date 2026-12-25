@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-1571
 title: 如何解决键盘弹出后原UI布局错乱问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 如何解决键盘弹出后原UI布局错乱问题
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:b2da5a87ab20b99c2ba0e799a3273e04829d468a1202d7cd4cecce2dae94372f
+scraped_at: 2026-12-26T07:54:08+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:b747d2b899d072522b4816ced996333f75fa2514ea694124bf7b51c30630ec14
 ---
 
 ## 问题现象
@@ -14,11 +14,11 @@ content_hash: sha256:b2da5a87ab20b99c2ba0e799a3273e04829d468a1202d7cd4cecce2dae9
 
 左图为初始状态，右图为错乱的场景：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ZsoMzaeiT7WhqDIEbF78uA/zh-cn_image_0000002658849129.png?HW-CC-KV=V1&HW-CC-Date=20261112T233154Z&HW-CC-Expire=31536000000&HW-CC-Sign=35B2A3C9C46F6D072BFD7A72F8C0ECBE1DB2A4492C8A24F7449848940340AD44 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/QnYNRgpLRMOS84HTjEdSYw/zh-cn_image_0000002628609864.png?HW-CC-KV=V1&HW-CC-Date=20261112T233154Z&HW-CC-Expire=31536000000&HW-CC-Sign=0363DDD6E98B35E89B25D4D654A4FB99127520BBFFE34AD0D51CEDD3C42ED761 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/k5wNadYGSEy3ZO4GGz5cTw/zh-cn_image_0000002658849129.png?HW-CC-KV=V1&HW-CC-Date=20261225T235407Z&HW-CC-Expire=31536000000&HW-CC-Sign=F66E061AA8EC1D4D68AC1AC260B9142175D9C3DEDB0C1E580AAAE70F424222B8 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/hXVqWxXGSC6pt2hIQ_MipQ/zh-cn_image_0000002628609864.png?HW-CC-KV=V1&HW-CC-Date=20261225T235407Z&HW-CC-Expire=31536000000&HW-CC-Sign=50BBB287CC09346C3868DD6F9810331BC52A965F6D5BA808C7F21B8A4015CE96 "单击放大")
 
 ## 背景知识
 
-* [软键盘避让机制](../best-practices/bpta-keyboard-layout-adapt.md#section08221814182316)：默认情况下，系统针对输入框位置，执行安全避让策略，保证输入框不会被软键盘遮挡，包含多种避让模式。
+* [软键盘避让机制](../doccenter-feature-dev/bpta-keyboard-layout-adapt.md#软键盘避让机制)：默认情况下，系统针对输入框位置，执行安全避让策略，保证输入框不会被软键盘遮挡，包含多种避让模式。
 * [KeyboardAvoidMode](../harmonyos-references/arkts-apis-uicontext-e.md#keyboardavoidmode11)：配置键盘弹出时页面的避让模式。
 * [layoutWeight](../harmonyos-references/ts-universal-attributes-size.md#layoutweight)：组件在父组件剩余空间的布局权重。
 * [expandSafeArea](../harmonyos-references/ts-universal-attributes-expand-safe-area.md#expandsafearea)：控制组件扩展其安全区域。
@@ -33,7 +33,7 @@ content_hash: sha256:b2da5a87ab20b99c2ba0e799a3273e04829d468a1202d7cd4cecce2dae9
 
   效果如下：顶部自定义组件未被顶出屏幕，底部TextArea和其他组件被键盘顶起，List组件高度被压缩。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/4fgV8Y0zQOOjF5_UzG_4iw/zh-cn_image_0000002628769762.png?HW-CC-KV=V1&HW-CC-Date=20261112T233154Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3AAF08F2D4C3DEF47F34C15203FEA7EA8D1DC789445E3186F13DFDCC57BCD5B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/e3Kq5WWYQsaz0Qnv9u8bxA/zh-cn_image_0000002628769762.png?HW-CC-KV=V1&HW-CC-Date=20261225T235407Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BEB575D2546A59E1343F8DCEC75EE9FBC7F0F357C43C41778D51C93A24A425E "单击放大")
 * 场景二：键盘弹出时控制组件是否避让。
 
   当不需要被顶起的组件被键盘顶起时，可通过expandSafeArea使该组件不避让键盘。需要注意，在KeyboardAvoidMode.RESIZE模式下，expandSafeArea属性不生效。
@@ -46,12 +46,12 @@ content_hash: sha256:b2da5a87ab20b99c2ba0e799a3273e04829d468a1202d7cd4cecce2dae9
 
   右图中，List设置了键盘避让，此时最下方的TextInput组件输入时，该输入组件被键盘遮挡。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/WSIkk5OYT02uKzUuzMgyow/zh-cn_image_0000002658969079.png?HW-CC-KV=V1&HW-CC-Date=20261112T233154Z&HW-CC-Expire=31536000000&HW-CC-Sign=41DC788AC71BCA4358FAE3A13DDCDEED0A21CF896C997620CA633987D9A0E849 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/9h_v0gywRu-3NeCCjvg_yA/zh-cn_image_0000002658849131.png?HW-CC-KV=V1&HW-CC-Date=20261112T233154Z&HW-CC-Expire=31536000000&HW-CC-Sign=51F35AC281530F4A7F4EE9854541CD0C0F8E279CF785F548D7665676FEDD6FA0 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/UhDQVMKdT3G-X31LKkkxqw/zh-cn_image_0000002658969079.png?HW-CC-KV=V1&HW-CC-Date=20261225T235407Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2410DA7AA4CC03737CBCAD85B20B8698C88AA6A5D77B4B3F14B9BFE5613D020 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/c2pR61ANTnWuscrk_06vWQ/zh-cn_image_0000002658849131.png?HW-CC-KV=V1&HW-CC-Date=20261225T235407Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B1D12E451D4D162C250C8ABBFFDCC8DF60C06CCEEB66EB7627C820793C57082 "单击放大")
 * 场景三：通过监听键盘高度或安全区域高度变化，自定义处理UI布局。
 
   自定义处理UI布局时，注意容器组件的高度是否为固定高度，推荐使用layoutWeight属性自适应容器或组件高度。当页面释放时，注意关闭键盘事件监听。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/jrOmDXYjSUKocq7-mgPcsA/zh-cn_image_0000002628609868.png?HW-CC-KV=V1&HW-CC-Date=20261112T233154Z&HW-CC-Expire=31536000000&HW-CC-Sign=98B4BA78B99E895229C0DB68502457319DA853CB8DF4ADAF93940C9BE1744956 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/qnAWXteNQJK_z4f6w_8APg/zh-cn_image_0000002628609868.png?HW-CC-KV=V1&HW-CC-Date=20261225T235407Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC2B9B8A48845BEA743022C095C4CDDA8F59DD97566E96738889EFE7148982FD "单击放大")
 
 完整示例代码如下：
 

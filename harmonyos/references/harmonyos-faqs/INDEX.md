@@ -1,6 +1,6 @@
 # FAQ（harmonyos-faqs）
 
-共 4811 篇文档。
+共 4809 篇文档。
 
 - [Context功能使用常见问题](ability-kit-faq-0001.md)
 - [Context类型与关系常见问题](ability-kit-faq-0002.md)
@@ -28,7 +28,7 @@
 - [包信息、已安装应用与MDM权限常见问题](ability-kit-faq-0024.md)
 - [生产和调试签名的appIdentifier/fingerprint是否相同](ability-kit-faq-0025.md)
 - [常见问题](ability-kit-faq.md)
-- [UIAbility生命周期与启动问题定位](ability-kit-troubleshooting-0001.md)
+- [UIAbility启动退出问题排查与解决](ability-kit-troubleshooting-0001.md)
 - [应用图标名称显示异常问题排查与解决](ability-kit-troubleshooting-0002.md)
 - [应用退到后台再打开，页面会回到首页](ability-kit-troubleshooting-0003.md)
 - [应用内点击拉起第三方应用失败](ability-kit-troubleshooting-0004.md)
@@ -4636,7 +4636,7 @@
 - [修改编译配置文件参数后导致so文件异常变大的问题如何处理](ndk-development-faq-0008.md)
 - [如何避免调用napi_release_threadsafe_function释放tsfn后js_cb被再次执行](ndk-development-faq-0009.md)
 - [常见问题](ndk-development-faq.md)
-- [NDK与Native开发问题定位](ndk-development-troubleshooting-0001.md)
+- [NDK与Native开发问题排查与解决](ndk-development-troubleshooting-0001.md)
 - [下载任务切换到后台下载中断](ndk-development-troubleshooting-0002.md)
 - [故障排查](ndk-development-troubleshooting.md)
 - [WebSocket协议支持问题](network-kit-faq-0001.md)
@@ -4714,10 +4714,8 @@
 - [如何通过hdc命令清除手机中应用的缓存](performance-analysis-kit-faq-0013.md)
 - [待机低功耗模式特性常见问题](performance-analysis-kit-faq-0014.md)
 - [常见问题](performance-analysis-kit-faq.md)
-- [Web页面点击响应慢](performance-troubleshootin-0001.md)
 - [点击页签，页面切换响应慢](performance-troubleshootin-0002.md)
 - [ArkUI-Canvas组件图片放大卡顿问题定位](performance-troubleshootin-0003.md)
-- [H5页面加载缓慢](performance-troubleshootin-0004.md)
 - [横竖屏切换卡顿问题排查与解决](performance-troubleshootin-0005.md)
 - [如何获取CPU使用率](performance-troubleshootin-0006.md)
 - [故障排查](performance-troubleshooting.md)
@@ -4788,9 +4786,9 @@
 - [应用导入大量图片后卡死](stability-kit-troubleshooting-0004.md)
 - [AVPlayer内存泄漏导致应用闪退问题定位](stability-kit-troubleshooting-0005.md)
 - [后台音频播放或录音应用闪退问题定位](stability-kit-troubleshooting-0006.md)
-- [应用闪退与崩溃问题定位](stability-kit-troubleshooting-0007.md)
+- [应用稳定性问题定位与故障排查](stability-kit-troubleshooting-0007.md)
 - [CppCrash问题定位](stability-kit-troubleshooting-0008.md)
-- [应用卡死问题定位](stability-kit-troubleshooting-0009.md)
+- [应用卡死全场景故障排查与解决](stability-kit-troubleshooting-0009.md)
 - [使用PersistenceV2.globalConnect获取持久化数据时应用闪退](stability-kit-troubleshooting-0010.md)
 - [未申请JIT权限导致应用卡死在启动页](stability-kit-troubleshooting-0011.md)
 - [点击桌面图标跳转到设置界面](stability-kit-troubleshooting-0012.md)

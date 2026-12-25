@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-stability-7
 title: 内存泄漏-gpu/gpu_rs(KERNEL_MEMORY)问题排查
 breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 内存泄漏-gpu/gpu_rs(KERNEL_MEMORY)问题排查
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:53:50+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:b2fefc80e5174b032a4f96cde5e2f9a0d2da8ca8c5219de2b6c97e1536fb8f6c
+scraped_at: 2026-12-26T07:53:17+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:c87db4ca898234c729f788ff3bbd534e20e41aa4402abc2f85f509a3c2880211
 ---
 
 ## 问题现象
@@ -169,4 +169,4 @@ content_hash: sha256:b2fefc80e5174b032a4f96cde5e2f9a0d2da8ca8c5219de2b6c97e1536f
 
 ## 修改建议
 
-程序需要正确管理分配的资源，使用完毕后需立刻释放。相关分析方法参考[gpu泄漏](../best-practices/bpta-stability-leak-way.md#section10302163291714)和[gpu\_rs泄漏](../best-practices/bpta-stability-leak-way.md#section174311514174111)。
+程序需要正确管理分配的资源，使用完毕后需立刻释放。相关分析方法参考[gpu泄漏](../doccenter-app-quality/bpta-stability-leak-way.md#gpu泄漏)和[gpu\_rs泄漏](../doccenter-app-quality/bpta-stability-leak-way.md#gpu_rs泄漏)。

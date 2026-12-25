@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-wear-engin
 title: 申请接入Wear Engine服务咨询
 breadcrumb: FAQ > 系统开发 > 硬件 > 穿戴服务（Wear Engine Kit） > 申请接入Wear Engine服务咨询
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:40+08:00
-doc_updated_at: 2026-07-09
-content_hash: sha256:0d49be595953478cd6e765c4fb05a9b4426facd7a61a18a9d9f5994fc3445f4b
+scraped_at: 2026-12-26T07:54:45+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:5084fd0e1eb9e4974292ad758d86097d6d33b8bfeea358fcba7b32b548baf2d8
 ---
 
 ## 问题现象
@@ -18,7 +18,7 @@ content_hash: sha256:0d49be595953478cd6e765c4fb05a9b4426facd7a61a18a9d9f5994fc34
 
 问题三：对基本信息选项有疑惑。
 
-问题四：运动表引入[Wear Engine SDK (Lite Wearable Devices)](https://developer.huawei.com/consumer/en/doc/connectivity-Library/litewearable-sdk-cn-0000001705004353)后编译报错，报错内容如下：
+问题四：运动表引入[Wear Engine SDK (Lite Wearable Devices)](../connectivity-Library/phone-sdk-0000001050820291.md)后编译报错，报错内容如下：
 
 ```screen
 >hvigor ERROR: Failed :entry:default@LegacyBuildJS...

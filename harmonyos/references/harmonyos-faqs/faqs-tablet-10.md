@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-tablet-10
 title: 平板端页面背景与字体颜色对比度不足
 breadcrumb: FAQ > 多设备场景 > 平板 > 常见问题 > 平板端页面背景与字体颜色对比度不足
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:c0d5fa430d971bfe3ed227eb5e771372db4f75b9a7681e1cb2260eed5487629a
+scraped_at: 2026-12-26T07:53:13+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:2c1abddf48232459c9cafe802b1a66aab135a17b4a03174f1be6a02b97e6ceb3
 ---
 
 ## 问题现象
@@ -14,7 +14,7 @@ content_hash: sha256:c0d5fa430d971bfe3ed227eb5e771372db4f75b9a7681e1cb2260eed548
 
 手机查看图与平板查看图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/9KLXnwaDS_GDtJcniy9ARw/zh-cn_image_0000002658790869.png?HW-CC-KV=V1&HW-CC-Date=20261112T233219Z&HW-CC-Expire=31536000000&HW-CC-Sign=89366AE064819842BC2B155C70E7753C3017FC8A3EA86EE21F97926A89E802FD "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/9CuUV2MMRoiVDYDS-8n2Ww/zh-cn_image_0000002628551510.png?HW-CC-KV=V1&HW-CC-Date=20261112T233219Z&HW-CC-Expire=31536000000&HW-CC-Sign=E825198E3CE33B5CA50A5DC2E84F90EC861A7310A1A7C9F8E39E1FB793809DB1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/YWd5XyyMTZuFmkhoWhxm_g/zh-cn_image_0000002658790869.png?HW-CC-KV=V1&HW-CC-Date=20261225T235313Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CB151CCF00D237AA97B49305B8EADE49F0A8EED255AAAA21309752E988CFD3E "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Q576mqXrTcqdcHFm9JwlfQ/zh-cn_image_0000002628551510.png?HW-CC-KV=V1&HW-CC-Date=20261225T235313Z&HW-CC-Expire=31536000000&HW-CC-Sign=69BBC6424325366E2F60AF2A3D03A80C199DE7DB4DE2BE09B4DD2EBDF068CA93 "单击放大")
 
 ## 背景知识
 
@@ -33,7 +33,7 @@ content_hash: sha256:c0d5fa430d971bfe3ed227eb5e771372db4f75b9a7681e1cb2260eed548
 
 ## 修改建议
 
-通过设置backgroundImageSize属性，限制背景图片尺寸，避免因页面尺寸变化导致背景图片显示异常。若不同的页面尺寸需要显示不同尺寸的背景图片，可以配合[断点](../best-practices/bpta-multi-device-responsive-layout.md#section1532120147301)进行设置。
+通过设置backgroundImageSize属性，限制背景图片尺寸，避免因页面尺寸变化导致背景图片显示异常。若不同的页面尺寸需要显示不同尺寸的背景图片，可以配合[断点](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#断点)进行设置。
 
 示例代码如下：
 

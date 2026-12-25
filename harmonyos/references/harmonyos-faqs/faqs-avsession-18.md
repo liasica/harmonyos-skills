@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-avsession-
 title: 视频播放时，播控中心状态不正确，且无法暂停视频
 breadcrumb: FAQ > 媒体开发 > 音频和视频 > 音视频播控（AVSession） > 视频播放时，播控中心状态不正确，且无法暂停视频
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:af775cc86223fe0c69bce116125e4108c4239020ee4181d8d3052aa9da97af65
+scraped_at: 2026-12-26T07:54:54+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:e581a66a69f41999b85d9e17c3612520ffc9097dd25fc25c5d6323049888f9d0
 ---
 
 ## 问题现象
@@ -14,7 +14,7 @@ content_hash: sha256:af775cc86223fe0c69bce116125e4108c4239020ee4181d8d3052aa9da9
 
 可以参见如下现象演示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/PKDdLNSFR-qqcjK84ObLMQ/zh-cn_image_0000002658912001.png?HW-CC-KV=V1&HW-CC-Date=20261112T233205Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC156A8FA5220DAACE07027BDB38851BC7A02F42F1F2D6591DA185D69A54B504 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/UpWrjGf8Tnmi_vcn7tPkmg/zh-cn_image_0000002658912001.png?HW-CC-KV=V1&HW-CC-Date=20261225T235453Z&HW-CC-Expire=31536000000&HW-CC-Sign=A398C04B97E4011271FC0E7CEEE398205E1833F9C32567F80BAF52771A65379D "单击放大")
 
 ## 背景知识
 
@@ -50,7 +50,7 @@ content_hash: sha256:af775cc86223fe0c69bce116125e4108c4239020ee4181d8d3052aa9da9
 
 根据视频播放的情况，采集当前视频的播放状态（state）、播放位置（position）、当前媒体播放时长（duration）等信息，并通过setAVPlaybackState同步给播控中心。
 
-参考如下代码示例，相关完整的介绍参见[播控中心控制应用播放](../best-practices/bpta-vdeocast.md#section537628143614)：
+参考如下代码示例，相关完整的介绍参见[播控中心控制应用播放](../doccenter-advanced-features/bpta-vdeocast.md#播控中心控制应用播放)：
 
 ```ts
 public setAvSessionPlayState(playbackState: avSession.AVPlaybackState) {

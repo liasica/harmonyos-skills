@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-kit-faq-0
 title: 自定义弹窗弹出或关闭异常如何排查
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 常见问题 > 自定义弹窗弹出或关闭异常如何排查
 category: harmonyos-faqs
-scraped_at: 2026-12-17T09:26:27+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:9e8f9c974e890efe62fa6bb8f99722155ccbbd7895ac5d5f1ff20d3a75f67989
+scraped_at: 2026-12-26T07:53:34+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:cb83ef4cad4a67f6741f3232c489e9c1bfd15e16eeddaa1393dc8c89a6be9394
 ---
 
 **Q：使用promptAction.openCustomDialog创建自定义弹窗，将全局Builder构建函数作为自定义弹窗内容构造器。弹窗弹出时应用闪退。错误日志为：**
@@ -433,4 +433,4 @@ struct Index {
 
 **Q：点击Web内组件同时弹出alert弹窗和系统弹窗，拉起alert弹窗时，Web进程会阻塞等待应用恢复如何规避？**
 
-**A**：可以给[AlertDialog](../harmonyos-references/ts-methods-alert-dialog-box.md#alertdialogparam对象说明)设置LevelMode属性（弹窗显示层级模式），设置[LevelMode](../harmonyos-references/js-apis-promptaction.md#levelmode15枚举说明)：LevelMode.EMBEDDED，会将分享弹窗和alert弹窗都显示出来，也不会卡死。
+**A**：可以给[AlertDialog](../harmonyos-references/ts-methods-alert-dialog-box.md#alertdialogparam对象说明)设置LevelMode属性（弹窗显示层级模式），设置[LevelMode](../doccenter-references/api/js-apis-promptaction.md#levelmode15)：LevelMode.EMBEDDED，会将分享弹窗和alert弹窗都显示出来，也不会卡死。

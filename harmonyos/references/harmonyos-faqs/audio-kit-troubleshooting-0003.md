@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/audio-kit-troub
 title: 音视频播放音量不同步与被打断后状态异常问题定位
 breadcrumb: FAQ > 媒体开发 > 音频和视频 > 音频（Audio） > 故障排查 > 音视频播放音量不同步与被打断后状态异常问题定位
 category: harmonyos-faqs
-scraped_at: 2026-11-21T09:19:04+08:00
-doc_updated_at: 2026-10-20
-content_hash: sha256:99eb0a56b04b9b0a9303d2951e5626687e3025f4ecde47a3f4c9ddc79697c8c2
+scraped_at: 2026-12-26T07:54:50+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:20926e38e6ef5b767b0a9f5e7d894dcb136b41210f69b06996becbbf9180fa51
 ---
 
 ## 视频音量与系统音量不同步
@@ -39,8 +39,6 @@ this.avPlayer.setVolume(this.playerModel.volume);
 
 应用在播放过程中，若播放的媒体数据涉及音频，存在会被其他应用打断后，该应用内与播控中心的播放状态显示异常的现象，以下图为例，播放视频时被语音助手小艺打断后，需连续点击2次后才继续播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/TRHAEO1tQC2Ll8Row-GNxA/zh-cn_image_0000002793692187.png?HW-CC-KV=V1&HW-CC-Date=20261121T011904Z&HW-CC-Expire=31536000000&HW-CC-Sign=31BE438DADE0723E1141C13AB390905E8DF764DFBE18EFF41A0EB197252764CE "点击放大")
-
 ### 定位过程
 
 检查是否通过[on('audioInterrupt')](../harmonyos-references/js-apis-audiohaptic.md#onaudiointerrupt)对音频打断事件[InterruptEvent](../harmonyos-references/arkts-apis-audio-i.md#interruptevent9)进行监听，并根据音频打断类型[InterruptForceType](../harmonyos-references/arkts-apis-audio-e.md#interruptforcetype9)和中断提示[InterruptHint](../harmonyos-references/arkts-apis-audio-e.md#interrupthint)正确管理视频播放状态。
@@ -59,7 +57,7 @@ this.avPlayer.setVolume(this.playerModel.volume);
 
 ### 修改建议
 
-在处理音视频打断事件时，需保持AVPlayer、AVSession和页面UI播放状态一致。以应用处理音视频播放被打断后，先暂停后恢复的场景为例（音频流状态交互可参考[音频焦点抢占流程](../best-practices/bpta-audio-focus-management.md#section1747213761316)）：
+在处理音视频打断事件时，需保持AVPlayer、AVSession和页面UI播放状态一致。以应用处理音视频播放被打断后，先暂停后恢复的场景为例（音频流状态交互可参考[音频焦点抢占流程](../doccenter-feature-dev/bpta-audio-focus-management.md#音频焦点抢占流程)）：
 
 1. 当后台应用音频开始播放时，视频应用会监听到音频打断类型[InterruptForceType](../harmonyos-references/arkts-apis-audio-e.md#interruptforcetype9)为INTERRUPT\_FORCE（强制打断），中断提示[InterruptHint](../harmonyos-references/arkts-apis-audio-e.md#interrupthint)为INTERRUPT\_HINT\_PAUSE（音频暂停）事件，此时系统内部会自动暂停视频播放，但AVPlayer播放器的状态不会自动变为暂停，应用需要主动调用AVPlayer的暂停接口来保证状态一致。
 2. 当后台应用音频结束后，视频应用会监听到打断类型为INTERRUPT\_SHARE（共享打断），中断提示为INTERRUPT\_HINT\_RESUME（音频恢复）事件，应用需要在相应的事件中主动调用AVPlayer的播放接口完成恢复。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-stability-7
 title: 使用应用过程中卡死，无法响应用户任何操作
 breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 使用应用过程中卡死，无法响应用户任何操作
 category: harmonyos-faqs
-scraped_at: 2026-09-02T15:03:26+08:00
-doc_updated_at: 2026-08-13
-content_hash: sha256:8b9ebfcfa6d07f1989fad1d9f9bdbcee31a8430ec4268bb9243fdd86207bc9c8
+scraped_at: 2026-12-26T07:53:15+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:20017055bb6729f30b8dd748bc6e06f0fd79ecdc169c92332a43964390a06cfb
 ---
 
 ## 问题现象
@@ -64,7 +64,7 @@ content_hash: sha256:8b9ebfcfa6d07f1989fad1d9f9bdbcee31a8430ec4268bb9243fdd86207
    Total dmabuf size of composer_host: 68116480 bytes
    Total dmabuf size of render_service: 5513801728 bytes
    ```
-3. 目前因为采用了统一渲染机制，大部分ION内存都是在render\_service进程分配使用的，如果发现应用使用ION超标了，那么按照历史经验，高概率怀疑是PixelMap C++对象泄漏。需要排查是否存在PixelMap C++对象泄漏，参考文档[ION泄漏](../best-practices/bpta-stability-leak-way.md#section5493141412410)。
+3. 目前因为采用了统一渲染机制，大部分ION内存都是在render\_service进程分配使用的，如果发现应用使用ION超标了，那么按照历史经验，高概率怀疑是PixelMap C++对象泄漏。需要排查是否存在PixelMap C++对象泄漏，参考文档[ION泄漏](../doccenter-app-quality/bpta-stability-leak-way.md#dmaion泄漏)。
 
 ### 场景二
 
@@ -85,7 +85,7 @@ content_hash: sha256:8b9ebfcfa6d07f1989fad1d9f9bdbcee31a8430ec4268bb9243fdd86207
    // ...
    46069784    2969996     2942807     126900      2860        186740      2653496     113136      81977       6437                          Summary
    ```
-2. 从内存映射文件中可以看到，anon\_inode:dev/ashmem/EXTRawData(图片共享内存)占用的Pss内存最大，应用出现ashmem内存泄漏，根据EXTRawData关键字基本可以断定是PixelMap对象泄漏，排查方法参考[ashmem泄漏](../best-practices/bpta-stability-leak-way.md#section2825227501)。
+2. 从内存映射文件中可以看到，anon\_inode:dev/ashmem/EXTRawData(图片共享内存)占用的Pss内存最大，应用出现ashmem内存泄漏，根据EXTRawData关键字基本可以断定是PixelMap对象泄漏，排查方法参考[ashmem泄漏](../doccenter-app-quality/bpta-stability-leak-way.md#ashmem泄漏)。
 
 ## 分析结论
 

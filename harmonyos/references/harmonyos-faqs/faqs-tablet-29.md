@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-tablet-29
 title: 分屏模式，不支持分栏显示
 breadcrumb: FAQ > 多设备场景 > 平板 > 常见问题 > 分屏模式，不支持分栏显示
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:53:48+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:0df0425ac828afaa16be73ac48fd4ace71f66efc105030f8af4f832cb5a43bbb
+scraped_at: 2026-12-26T07:53:14+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:190f1fe945b2779024676e113aa65e7486468319764f32d9a0055dd06e3bff75
 ---
 
 ## 问题现象
@@ -16,7 +16,7 @@ content_hash: sha256:0df0425ac828afaa16be73ac48fd4ace71f66efc105030f8af4f832cb5a
 
 * [Navigation](../harmonyos-references/ts-basic-components-navigation.md)：Navigation组件是路由导航的根视图容器，一般作为Page页面的根容器使用，其内部默认包含了标题栏、内容区和工具栏，其中内容区默认首页显示导航内容（Navigation的子组件）或非首页显示（NavDestination的子组件），首页和非首页通过路由进行切换。
 * [mode](../harmonyos-references/ts-basic-components-navigation.md#mode9)：Navigation的mode属性可设置导航栏的显示模式，支持单栏（Stack）、分栏（Split）和自适应（Auto）。
-* [分栏布局](../best-practices/bpta-multi-device-page-layout.md#section11897247142110)：智能终端设备种类繁多，不同设备的屏幕大小和用户使用习惯不同，开发者可以根据屏幕尺寸断点，灵活使用Navigation组件和SidebarContainer组件来实现不同的分栏效果。
+* [分栏布局](../doccenter-multi-device/bpta-multi-device-page-layout.md#分栏布局)：智能终端设备种类繁多，不同设备的屏幕大小和用户使用习惯不同，开发者可以根据屏幕尺寸断点，灵活使用Navigation组件和SidebarContainer组件来实现不同的分栏效果。
 * [显示设备的显示方向](../harmonyos-references/js-apis-display.md#orientation10)：可通过[Display](../harmonyos-references/js-apis-display.md#display)实例获取屏幕的方向。
 
 ## 问题定位

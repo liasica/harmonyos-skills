@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-tablet-20
 title: 应用横屏打开会自动切换成竖屏
 breadcrumb: FAQ > 多设备场景 > 平板 > 常见问题 > 应用横屏打开会自动切换成竖屏
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:71dd99220c94d6d00195c1f04b27c6bc9b5620e2bf9abc68ed4d14f4bb999bab
+scraped_at: 2026-12-26T07:53:13+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:ae07b36450b387c820da26c8a271e1ee7c3b379e12638a9a49def446c1f619cf
 ---
 
 ## 问题现象
@@ -14,11 +14,11 @@ content_hash: sha256:71dd99220c94d6d00195c1f04b27c6bc9b5620e2bf9abc68ed4d14f4bb9
 
 横屏状态图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/DtjY7nBBRCeblhB6PDUHkg/zh-cn_image_0000002658911553.png?HW-CC-KV=V1&HW-CC-Date=20261112T233219Z&HW-CC-Expire=31536000000&HW-CC-Sign=626E37D015C227C6579872ABA4B9AABCEB4A700FA8229B883B8214528ACB2616 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/fpuxX6VnQn6VYYGyqtFfKw/zh-cn_image_0000002658911553.png?HW-CC-KV=V1&HW-CC-Date=20261225T235313Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8C0005925F23DF143082164DB82C9CBF52E41C84F48EAD5FA1730EE772A4093 "单击放大")
 
 打开后切换为竖屏状态图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/HIl-5ZWsSYiWiOgAbEwiLg/zh-cn_image_0000002628392332.png?HW-CC-KV=V1&HW-CC-Date=20261112T233219Z&HW-CC-Expire=31536000000&HW-CC-Sign=33B1BB96E7166744E565379D9C634071EFEB13FB9BA5BF9C26FE1F7506421A8F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/QR9Y4dQsSnGZy9Y8he-W4A/zh-cn_image_0000002628392332.png?HW-CC-KV=V1&HW-CC-Date=20261225T235313Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CAE86827079ACBA973369AA314BF2FD0DDE4AC4578DA9311453AF0E860BC30F "单击放大")
 
 ## 背景知识
 
@@ -31,11 +31,11 @@ content_hash: sha256:71dd99220c94d6d00195c1f04b27c6bc9b5620e2bf9abc68ed4d14f4bb9
 
    指定竖屏打开状态如图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/Arsm8khEQmGVPOJGR8WNhA/zh-cn_image_0000002658791619.png?HW-CC-KV=V1&HW-CC-Date=20261112T233219Z&HW-CC-Expire=31536000000&HW-CC-Sign=182DD550F83B20D2076D574E8F371B45F9468B81C1A0ABE96873341C6D1F94B3 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/sI3F5TqKRwmzHjIsjIa2cQ/zh-cn_image_0000002658791619.png?HW-CC-KV=V1&HW-CC-Date=20261225T235313Z&HW-CC-Expire=31536000000&HW-CC-Sign=52F4A6D7BA1698C94B03B14DA134F2934244542154B2F7A6E2518424A0D84561 "单击放大")
 
    指定横屏打开状态如图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/6s7rMmEgRkCFqdX-AIaT1A/zh-cn_image_0000002628552234.png?HW-CC-KV=V1&HW-CC-Date=20261112T233219Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0053BE5CEDF266F46E9C93470B251D3AE07DC843A442CC2C6853FB124CC5D1F "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/chWCk08eRP-XNHwNHcXASw/zh-cn_image_0000002628552234.png?HW-CC-KV=V1&HW-CC-Date=20261225T235313Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AF2B9B5F924B73538989E7A6CDACAC7FD00060C9ADCFCE1E96BD82EB8BE3BE1 "单击放大")
 2. 对比发现问题中的横竖屏自动切换不是上图所示的横竖屏状态，考虑实际上发生横竖屏切换的是窗口而不是应用。检查EntryAbility.ets中onWindowStageCreate加载窗口时或者在应用打开时是否有以下变更窗口状态的类似操作：
 
    ```ts
@@ -58,4 +58,4 @@ content_hash: sha256:71dd99220c94d6d00195c1f04b27c6bc9b5620e2bf9abc68ed4d14f4bb9
 ## 修改建议
 
 1. 强制变更窗口状态会给用户比较差的使用体验，不必要的情况下建议不要在窗口加载时主动变更窗口状态。
-2. 如果应用只适配了竖屏，可以在module.json5中设置orientation为"portrait"，指定应用打开方式为竖屏即可。参考[配置module.json5的orientation字段](../best-practices/bpta-landscape-and-portrait-development.md#section1188593118171)。相反，如果应用只适配横屏则设置为横屏。
+2. 如果应用只适配了竖屏，可以在module.json5中设置orientation为"portrait"，指定应用打开方式为竖屏即可。参考[配置module.json5的orientation字段](../doccenter-scenario/bpta-landscape-and-portrait-development.md#配置modulejson5文件中的orientation字段)。相反，如果应用只适配横屏则设置为横屏。

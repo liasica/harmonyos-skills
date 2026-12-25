@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/stability-kit-troubleshooting-0009
-title: 应用卡死问题定位
-breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 故障排查 > 应用卡死问题定位
+title: 应用卡死全场景故障排查与解决
+breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 故障排查 > 应用卡死全场景故障排查与解决
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:46:40+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:a60129796f000e84324a1b8c53be4fdcacefd612cce82677bb2e7bafe0ce2c6e
+scraped_at: 2026-12-26T07:53:16+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:d7d484b0fbbfef732c25d26c8677370d3bdea42c8b692d61789bfc7442976621
 ---
 
 ## 问题现象
@@ -807,7 +807,7 @@ WebviewController还没有和具体的Web组件关联，无法进行相应的操
   参考[堆栈轨迹分析](../harmonyos-guides/ide-release-app-stack-analysis.md)解析堆栈后结合具体代码进行分析，传入正确的参数类型。
 * 异常信息是：Error message:unterminated entity ref。未正确转义特殊字符。
 
-  检查解析的XML/HTML中是否包含特殊字符，对特殊字符进行转义，例如：&字符需要转义成&。
+  检查解析的XML/HTML中是否包含特殊字符，对特殊字符进行转义，例如：&字符需要转义成&amp。
 * 异常信息是：Syntax Error. Invalid Url string。
 
   检查URL格式是否则正确，可参考接口文档[parseURL](../harmonyos-references/js-apis-url.md#parseurl9)中的示例。

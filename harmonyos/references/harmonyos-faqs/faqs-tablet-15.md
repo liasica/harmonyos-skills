@@ -3,22 +3,22 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-tablet-15
 title: 悬浮窗模式，组件大小与显示内容大小不一致
 breadcrumb: FAQ > 多设备场景 > 平板 > 常见问题 > 悬浮窗模式，组件大小与显示内容大小不一致
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-07-30
-content_hash: sha256:1bf61260107e84da7fd5853098db04d22b2d7013f53ed61881165a4d36119dc7
+scraped_at: 2026-12-26T07:53:13+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:bbc4dd8246b85d9f9dbbcf5a148cbfe417098e7548c8ed085ec30c733ca96ebf
 ---
 
 ## 问题现象
 
 全屏模式显示正常，悬浮窗模式下组件大小与显示大小不一致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/rSaenxWUQNa5CqBe1SJYYg/zh-cn_image_0000002658791617.png?HW-CC-KV=V1&HW-CC-Date=20261112T233219Z&HW-CC-Expire=31536000000&HW-CC-Sign=73FCCB953854D612616CA022920BED6A4534B1DB84071C7204B67EADE4E281A5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/jQElr6ZwSaCR0i1xtr9CiA/zh-cn_image_0000002658791617.png?HW-CC-KV=V1&HW-CC-Date=20261225T235313Z&HW-CC-Expire=31536000000&HW-CC-Sign=97D0A667275B07C7F27D01A8DF69C87D6E1A017F1959DD429DB1D98F508B388A "单击放大")
 
 ## 背景知识
 
 * 由于应用从全屏进入智慧多窗（悬浮窗/分屏）模式后，窗口尺寸、宽高比例会发生变化，所以需要开发者适配应用窗口在不同尺寸、不同比例下的自适应布局。
 * 自适应布局通过[响应式设计](../best-practices/bpta-multi-device-responsive-layout.md)确保应用能够在搭载HarmonyOS的多种设备上，包括不同屏幕尺寸和分辨率的设备。
-* [窗口监听](../best-practices/bpta-multi-device-window-mode.md#section16516172911324)根据需要对窗口的不同变化做出响应。以确保应用窗口在各种形态下动态调整UI布局，实现从全屏到分屏/悬浮窗的无缝切换。呈现出最佳的视觉效果，提供更好的用户体验。
+* [窗口监听](../doccenter-multi-device/bpta-multi-device-window-mode.md#监听窗口模式变化)根据需要对窗口的不同变化做出响应。以确保应用窗口在各种形态下动态调整UI布局，实现从全屏到分屏/悬浮窗的无缝切换。呈现出最佳的视觉效果，提供更好的用户体验。
 
 ## 问题定位
 

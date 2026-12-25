@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-purax-9
 title: 应用在Pura X上打开时，组件存在遮挡
 breadcrumb: FAQ > 多设备场景 > 手机 > Pura X常见问题 > 应用在Pura X上打开时，组件存在遮挡
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:53:48+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:5fb17e4cb121dcdaadac85e5097ba0af33f03dbf46ed087c5dc6ea7005b92f16
+scraped_at: 2026-12-26T07:53:13+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:7051b637a7b8519180e63f16b26a64fe3d80bbb9de583b7a9e61e7ebe8f3238c
 ---
 
 ## 问题现象
@@ -29,4 +29,4 @@ content_hash: sha256:5fb17e4cb121dcdaadac85e5097ba0af33f03dbf46ed087c5dc6ea7005b
 ## 修改建议
 
 * 阔折叠与其他折叠屏屏幕尺寸差异较大，页面布局是不同的，如果使用display.isFoldable()等折叠机设备硬件相关接口做UX布局判断条件，将无法区分Pura X内屏与大折叠（或其他折叠设备）展开态。若以此为依据，使用相同的布局，可能导致页面留白、重叠等显示异常。
-* 因此推荐采用响应式断点布局方案，确保在不同尺寸下都能提供完整的UI展示，具体可参考[官方示例](../best-practices/bpta-multi-device-responsive-layout.md#section1532120147301)。
+* 因此推荐采用响应式断点布局方案，确保在不同尺寸下都能提供完整的UI展示，具体可参考[官方示例](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#断点)。

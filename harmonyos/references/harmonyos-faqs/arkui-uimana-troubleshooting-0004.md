@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-tr
 title: ArkUI平板自由多窗挖孔区避让问题定位
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 故障排查 > ArkUI平板自由多窗挖孔区避让问题定位
 category: harmonyos-faqs
-scraped_at: 2026-10-21T07:11:10+08:00
-doc_updated_at: 2026-10-20
-content_hash: sha256:dfd0049ad58795475a1de42e2cf8f14679293248c4358a8c6bbde37bc6d33152
+scraped_at: 2026-12-26T07:54:02+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:63e020f280d129cc14acd1f2cdc11b2a64c534ee51b8f011d037c1076be34f7a
 ---
 
 ## 问题现象
@@ -22,4 +22,4 @@ content_hash: sha256:dfd0049ad58795475a1de42e2cf8f14679293248c4358a8c6bbde37bc6d
 
 ## 修改建议
 
-在module.json5文件中增加配置项metadata，将挖孔区域视为非安全区，实现页面默认避让挖孔，具体可参考官方文档安全区域顶部的[说明](../harmonyos-references/ts-universal-attributes-expand-safe-area.md)，或参考官网[挖孔避让案例](../best-practices/bpta-multi-device-window-immersive.md#section35561799107)。
+在module.json5文件中增加配置项metadata，将挖孔区域视为非安全区，实现页面默认避让挖孔，具体可参考官方文档安全区域顶部的[说明](../harmonyos-references/ts-universal-attributes-expand-safe-area.md)，或参考官网[挖孔避让案例](../doccenter-multi-device/bpta-multi-device-window-immersive.md#挖孔避让案例)。

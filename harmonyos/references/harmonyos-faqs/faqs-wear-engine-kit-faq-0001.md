@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-wear-engin
 title: Wear Engine接入与使用常见问题
 breadcrumb: FAQ > 系统开发 > 硬件 > 穿戴服务（Wear Engine Kit） > 常见问题 > Wear Engine接入与使用常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:09:43+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:b2ded3d56140597c54245aa9045ebfa5de57b44054233702776bf11b5e95631b
+scraped_at: 2026-12-26T07:54:45+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:72f1142a38da3dde769fd25f90031ffea5aba7920fc34d90983bb5bccda017da
 ---
 
 **Q：针对与旧版本穿戴应用通信的手机移动应用的兼容选项存在疑问？**
@@ -58,6 +58,10 @@ Module not found:Error: Can't resolve '@system.wearengine' in 'D:\Demo\entry\src
 **Q：HarmonyOS应用申请Wear Engine权限时，是否需要先在账号服务页面创建产品并选择产品类型？是否需要填写回调地址？**
 
 **A：**HarmonyOS应用申请Wear Engine权限不需要先在账号服务页面创建产品，也不需要填写回调地址。账号服务页面的产品类型仅面向其他平台移动应用，找不到HarmonyOS应用对应的产品类型是正常现象。HarmonyOS应用申请Wear Engine权限的前置条件为[应用开发准备](../harmonyos-guides/application-dev-overview.md)（创建项目+创建HarmonyOS应用），华为账号能力通过HarmonyOS开发者中心开放能力统一管理，对HarmonyOS应用默认开启。回调地址是其他平台特有的授权回调机制，HarmonyOS应用通过系统级Ability跳转机制完成授权回调。
+
+**Q：其他平台手机侧应用接入Wear Engine时，在完成“其他平台应用”的创建后，需要在项目的应用配置中填写Wear Engine接入专属的回调地址，该回调地址应填写什么地址？是服务端能收到信息的地址，还是文档示例的地址？**
+
+**A**：填写官网给出的示例地址，即Wear Engine接入专属的回调地址：https://h5hosting.dbankcdn.com/cch5/healthkit/oauth-h5/oauth-callback.html，具体可参考[注册申请账号](../connectivity-Guides/registering-applying-account-ios-0000001893544118.md)文档。
 
 **Q：申请Wear Engine服务时，若某个文档无法填写但必须上传，如何处理？**
 

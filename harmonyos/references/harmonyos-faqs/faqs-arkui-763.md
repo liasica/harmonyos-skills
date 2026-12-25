@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-763
 title: 如何添加并且动态修改全局水印
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 如何添加并且动态修改全局水印
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-08-20
-content_hash: sha256:0339b7d5a90a36f2efddbc0529fcfc778267fe0bc545b54e4b142eb9088cf06f
+scraped_at: 2026-12-26T07:54:11+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:c3a6f48b4baebda65d3a65608e0c971d621cc0c095f99ad5121b142d816485d5
 ---
 
 ## 问题现象
@@ -21,7 +21,7 @@ content_hash: sha256:0339b7d5a90a36f2efddbc0529fcfc778267fe0bc545b54e4b142eb9088
 
 ## 解决方案
 
-* 场景一：页面需要统一添加全局水印内容，请参考官方示例[页面上添加水印](../best-practices/bpta-add-watermark.md#section12388834480)。
+* 场景一：页面需要统一添加全局水印内容，请参考官方示例[页面上添加水印](../doccenter-scenario/bpta-add-watermark.md#页面上添加水印)。
 * 场景二：页面需要自定义各个页面的水印内容，可在场景一的方案中稍作改动，在目标页面自定义watermarkBuilder函数并将公共水印方法传入，根据需要传入不同参数可实现不同的显示内容，同时设置其触摸测试类型为None或Transparent，否则正常组件无法响应事件。
 
   在需要添加水印页面的根节点上设置overlay属性，并配置watermarkBuilder可实现添加全局水印效果。设置一个按钮通过[@State装饰器](../harmonyos-guides/arkts-state.md)声明一个状态变量可动态控制水印的显示与隐藏。详情请参考如下代码：
@@ -164,7 +164,7 @@ content_hash: sha256:0339b7d5a90a36f2efddbc0529fcfc778267fe0bc545b54e4b142eb9088
 
   场景二效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Uf0oR9YtQH26E5YtBloMZw/zh-cn_image_0000002712944509.png?HW-CC-KV=V1&HW-CC-Date=20261112T233202Z&HW-CC-Expire=31536000000&HW-CC-Sign=26309AFEDEE669789523CA44F6FB9AB1EBAEFC6BC84CE7FB6D04E8D51F724821 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/cWi-f5N4T8uVH_86qkhm-g/zh-cn_image_0000002712944509.png?HW-CC-KV=V1&HW-CC-Date=20261225T235411Z&HW-CC-Expire=31536000000&HW-CC-Sign=B57A0A7A390BF8F735A467C51DADA7767AF60291BABE1256521B7D0AAD9C86ED "单击放大")
 * 场景三：页面使用了Navigation布局想实现添加全局水印，可使用透明背景的Canvas画布绘制文字水印，再使用[Stack](../harmonyos-references/ts-container-stack.md)组件叠加在Navigation组件上即可。详情请参考如下代码：
 
   ```ts
@@ -343,7 +343,7 @@ content_hash: sha256:0339b7d5a90a36f2efddbc0529fcfc778267fe0bc545b54e4b142eb9088
 
   场景三效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/uM2zHLJ5S76knekX_9iXRg/zh-cn_image_0000002712945851.png?HW-CC-KV=V1&HW-CC-Date=20261112T233202Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AE46BB6458BBBF15254BECF9B057D1FEB3942F3C1754C015D6D977EB2F37967 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/PFzi5XPaQruFHSNWtBc6dQ/zh-cn_image_0000002712945851.png?HW-CC-KV=V1&HW-CC-Date=20261225T235411Z&HW-CC-Expire=31536000000&HW-CC-Sign=86847261A90C281B630F99F03FC70CDA76BAE4B819E933832EC764185ED80158 "单击放大")
 
 ## 常见FAQ
 

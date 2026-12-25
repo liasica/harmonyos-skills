@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/stability-kit-f
 title: 常见问题
 breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:08:07+08:00
-doc_updated_at: 2026-12-21
+scraped_at: 2026-12-26T07:53:15+08:00
+doc_updated_at: 2026-12-25
 content_hash: sha256:46d771daefe855e63b2b7718799d7c0550ec9cde989407ddee80f73dfbb2911e
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-free-flow-
 title: 应用接续功能使用失败
 breadcrumb: FAQ > 多设备场景 > 自由流转 > 常见问题 > 应用接续功能使用失败
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:53:49+08:00
-doc_updated_at: 2026-07-30
-content_hash: sha256:4cf8e9fe10bb15330d2826520bde3f63a1aa0c8098e35520623c882c3b57b050
+scraped_at: 2026-12-26T07:53:14+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:3a4d094bc6040fadd577feff471c4fe9d74be0aebb5b59f6d18db4f889dfb48e
 ---
 
 ## 问题现象
@@ -29,7 +29,7 @@ content_hash: sha256:4cf8e9fe10bb15330d2826520bde3f63a1aa0c8098e35520623c882c3b5
    * 双端设备都需要安装该应用。
    * 为了接续体验，在onContinue回调中使用wantParam传输的数据需要控制在100KB以下，大数据量请使用分布式数据对象进行同步。
 2. 若前序检查均无误，需进一步查看在应用的module.json5文件的abilities中，是否将continuable标签配置为“true”。配置为false的UIAbility将被系统识别为无法迁移且该配置默认值为false。
-3. 进一步，需要检查应用在源端UIAbility中是否实现onContinue()接口。全局搜索关键词onContinue，查看应用是否成功实现该接口，具体可参考[应用接续开发步骤](../best-practices/bpta-continue-cast.md#section49581955132610)。
+3. 进一步，需要检查应用在源端UIAbility中是否实现onContinue()接口。全局搜索关键词onContinue，查看应用是否成功实现该接口，具体可参考[应用接续开发步骤](../doccenter-advanced-features/bpta-continue-cast.md#开发步骤)。
 
 ## 分析结论
 
@@ -43,4 +43,4 @@ content_hash: sha256:4cf8e9fe10bb15330d2826520bde3f63a1aa0c8098e35520623c882c3b5
 ## 修改建议
 
 * 对于module.json5文件配置问题，建议在module.json5文件的abilities中，将continuable标签配置为“true”，表示该UIAbility可被迁移。配置为false的UIAbility将被系统识别为无法迁移且该配置默认值为false。
-* 对于onContinue()接口的调用错误，建议在源端UIAbility中实现onContinue()接口，同时在目的端的UIAbility中实现onCreate()与onNewWant()接口，恢复迁移数据，具体可参考[应用接续开发步骤](../best-practices/bpta-continue-cast.md#section49581955132610)。
+* 对于onContinue()接口的调用错误，建议在源端UIAbility中实现onContinue()接口，同时在目的端的UIAbility中实现onCreate()与onNewWant()接口，恢复迁移数据，具体可参考[应用接续开发步骤](../doccenter-advanced-features/bpta-continue-cast.md#开发步骤)。

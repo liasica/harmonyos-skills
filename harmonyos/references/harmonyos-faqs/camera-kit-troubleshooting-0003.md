@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/camera-kit-trou
 title: 相机服务异常排查指南
 breadcrumb: FAQ > 媒体开发 > 拍照和图片 > 相机开发（Camera） > 故障排查 > 相机服务异常排查指南
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:09:44+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:3bbfc78c90c819de224af878fa55085e7d982abbd3f741264cabbd7640ef7151
+scraped_at: 2026-12-26T07:54:45+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:eaac84a72049da8cd244b741d4c920dfeca09becd1228d64b7a0f592375241a8
 ---
 
 ## 问题现象
@@ -56,4 +56,4 @@ start()、stop()等方法均是异步执行，在前后台频繁快速切换的�
 
 ## 修改建议
 
-相机资源申请和释放的异步函数增加await关键词约束，确保资源的申请释放均能按序执行，代码可参考[预览开发完整示例](../harmonyos-guides/camera-preview.md#完整示例)。
+相机资源申请和释放的异步函数增加await关键词约束，确保资源的申请释放均能按序执行，代码可参考[预览开发完整示例](../doccenter-capabilities/camera-preview.md)。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-892
 title: 组件在扩展到安全区域后渲染异常如何解决
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 组件在扩展到安全区域后渲染异常如何解决
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:f746660e98d1d0f7f0b5a630f8a945a5b6abd8bc423de266d17bd60280ebc90e
+scraped_at: 2026-12-26T07:53:46+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:6b1de15749a6de1596b3f541f77c0aeb4dbfa04418d6b8b9208f81050334ffa9
 ---
 
 ## 问题现象
@@ -14,7 +14,7 @@ content_hash: sha256:f746660e98d1d0f7f0b5a630f8a945a5b6abd8bc423de266d17bd60280e
 
 问题截图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/-lHTe1muSWOOTNGU2a3ayg/zh-cn_image_0000002628399648.png?HW-CC-KV=V1&HW-CC-Date=20261112T233203Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2F8B4D825EAADE273E7DF1B57A4C1D4E75B329DDD1BA3C30526D88CCD15BDE8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/fstsDxUjTw20QkRctnhcMw/zh-cn_image_0000002628399648.png?HW-CC-KV=V1&HW-CC-Date=20261225T235345Z&HW-CC-Expire=31536000000&HW-CC-Sign=597EDCC96338E627530B70DAB6DE16E6D6B0E295A4EA442270F16CEB698E8A17 "单击放大")
 
 代码如下：
 
@@ -103,7 +103,7 @@ A：使用expandSafeArea属性常会触发以下限制，导致组件并没有�
 
 * 设置expandSafeArea属性进行组件绘制扩展时，组件不能设置固定宽高尺寸。可尝试用百分比或padding改变组件宽高。
 * 设置expandSafeArea属性的组件需与安全区域边界重合。
-* 当设置expandSafeArea属性的组件的父组件是滚动类容器，需设置父组件的clip属性，不裁剪内部组件。参考[顶部或底部背景延伸案例](../best-practices/bpta-multi-device-window-immersive.md#section166836535168)。
+* 当设置expandSafeArea属性的组件的父组件是滚动类容器，需设置父组件的clip属性，不裁剪内部组件。参考[顶部或底部背景延伸案例](../best-practices/bpta-multi-devicehttps:/developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive.md#顶部或底部背景延伸案例-window-immersive#section166836535168)。
 
 Q：左右两个Column分别设置高度为'calc(100%)'和'100%'。其中设置了'calc(100%)'的Column通过expandSafeArea扩展至状态栏后维持了原有的高度，仅仅只是实现了向上平移的效果，设置了'100%'的Column通过expandSafeArea扩展至状态栏后则是在原有高度的基础上向上延伸。这是为什么？
 

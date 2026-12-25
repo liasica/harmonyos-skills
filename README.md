@@ -41,7 +41,7 @@ HarmonyOS NEXT 离线参考库 + 采集脚本，供 AI 编程助手（Claude Cod
 
 ## 文档统计
 
-> 最后一次完整同步：**2026-12-25**
+> 最后一次完整同步：**2026-12-26**
 
 | 分类 | 数量 | 入口 |
 |---|---:|---|
@@ -49,9 +49,9 @@ HarmonyOS NEXT 离线参考库 + 采集脚本，供 AI 编程助手（Claude Cod
 | 指南 (`harmonyos-guides`) | 5621 | [INDEX.md](harmonyos/references/harmonyos-guides/INDEX.md) |
 | API 参考 (`harmonyos-references`) | 4863 | [INDEX.md](harmonyos/references/harmonyos-references/INDEX.md) |
 | 最佳实践 (`best-practices`) | 491 | [INDEX.md](harmonyos/references/best-practices/INDEX.md) |
-| FAQ (`harmonyos-faqs`) | 4811 | [INDEX.md](harmonyos/references/harmonyos-faqs/INDEX.md) |
+| FAQ (`harmonyos-faqs`) | 4809 | [INDEX.md](harmonyos/references/harmonyos-faqs/INDEX.md) |
 | 变更预告 (`harmonyos-roadmap`) | 13 | [INDEX.md](harmonyos/references/harmonyos-roadmap/INDEX.md) |
-| **合计** | **17118** | [INDEX.md](harmonyos/references/INDEX.md) |
+| **合计** | **17116** | [INDEX.md](harmonyos/references/INDEX.md) |
 
 ## SKILL 安装
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-fa
 title: 状态栏颜色设置与适配常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 常见问题 > 状态栏颜色设置与适配常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:bd39baf1b333aa6d9bdb8ebff53697e2c4b02ccf57bc6bd825ddecc6dcc4314f
+scraped_at: 2026-12-26T07:54:01+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:adf792d3ebf6b6bda1cfc41a8679a1f4af68c370e27c8fe2de66bf103ca5045f
 ---
 
 **Q：在应用开发过程中，如何通过调整状态栏、导航栏的颜色及文字颜色，以适应不同界面的设计需求？**
@@ -143,7 +143,7 @@ struct Solution1 {
 
 两种方案的实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/FyxUuG97Qaiw32fEKWWPvw/zh-cn_image_0000002802039479.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAEBA31AFB91811CF9254D38591DB527E91C059FD71DC3F1FF208FE4DD44396F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/CTKsS8OoSUuJRqNT5Peagw/zh-cn_image_0000002802039479.png?HW-CC-KV=V1&HW-CC-Date=20261225T235401Z&HW-CC-Expire=31536000000&HW-CC-Sign=A25B0D1791DD1F647D100BB078E4E08707043FD6E461C3F429AA01996982A106 "单击放大")
 
 若是想要设置导航栏，则需要在SystemBarProperties中给navigationBarColor、navigationBarContentColor赋值。
 
@@ -186,7 +186,7 @@ struct Solution1 {
 3. 监听深浅色模式的切换。
 4. 监听到颜色切换后，手动使用[setWindowSystemBarProperties](../harmonyos-references/arkts-apis-window-window.md#setwindowsystembarproperties9)设置状态栏字体颜色。
 
-关于深色模式适配，请参考[深色模式适配](../best-practices/bpta-dark-mode-adaptation.md#section128661451172714)。
+关于深色模式适配，请参考[深色模式适配](../doccenter-ui-dev/bpta-dark-mode-adaptation.md)。
 
 参考代码如下：
 

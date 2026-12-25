@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/stability-kit-t
 title: OOM内存溢出多场景问题排查与解决
 breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 故障排查 > OOM内存溢出多场景问题排查与解决
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:08:06+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:db0e88ab6abdb0c138abbd9ebcd31724c975b38b50c02e713a87838f6f179ddf
+scraped_at: 2026-12-26T07:53:15+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:7fa8884999b9521ddaf1ee320cfef8dc6035aea6071adc25f8a39bde0f70dae1
 ---
 
 ## 大对象空间分配超限
@@ -81,7 +81,7 @@ content_hash: sha256:db0e88ab6abdb0c138abbd9ebcd31724c975b38b50c02e713a87838f6f1
 5. 使用DevEco Studio Profiler的Snapshot模板进行多次对比分析，在Comparison视图对比只增不减的对象。
 6. 在Profiler Memory中开启ArkTS Snapshot + Local/Global Handle采样模式，抓取快照后筛选Distance=1、直接被LocalHandleRoot/GlobalHandleRoot持有的对象。
 7. nolog版本可订阅js\_heap快照，参考[nolog版本订阅js\_heap快照](../harmonyos-guides/hiappevent-watcher-resourceleak-events-arkts.md#nolog版本订阅js_heap快照)。
-8. 命令行可启用JsLeakWatcher进行泄漏检测，参考[JsLeakWatcher](../best-practices/bpta-js-leak-watcher.md#section18970171812512)。
+8. 命令行可启用JsLeakWatcher进行泄漏检测，参考[JsLeakWatcher](../doccenter-app-quality/bpta-js-leak-watcher.md)。
 
 ## 页面反复进出内存累积OOM
 

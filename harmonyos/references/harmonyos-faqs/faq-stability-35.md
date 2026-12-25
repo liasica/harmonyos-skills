@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-stability-3
 title: 多指操作时应用出现闪退
 breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 多指操作时应用出现闪退
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:53:49+08:00
-doc_updated_at: 2026-07-30
-content_hash: sha256:6025b7cb165673492a953bd3613fd3a61ea08a000db7079e535dbdd36548abae
+scraped_at: 2026-12-26T07:53:16+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:a16ba48e76619b5fb98985233a7d665e5abf518a5030c70f4230a1b711f372de
 ---
 
 ## 问题现象
@@ -21,7 +21,7 @@ content_hash: sha256:6025b7cb165673492a953bd3613fd3a61ea08a000db7079e535dbdd3654
 
 ## 问题定位
 
-1. 查看faultlogger目录下的故障日志，应用出现了[JS Crash](../best-practices/bpta-quality-overview.md#section19523112309)异常，故障原因是TypeError类型错误，异常信息是Cannot read property localX of undefined，无法从undefined对象中读取localX属性值。
+1. 查看faultlogger目录下的故障日志，应用出现了[JS Crash](../doccenter-app-quality/bpta-stability-app-crash-js-way.md)异常，故障原因是TypeError类型错误，异常信息是Cannot read property localX of undefined，无法从undefined对象中读取localX属性值。
 
    ```txt
    Reason:TypeError

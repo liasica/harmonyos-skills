@@ -3,21 +3,21 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-multi-devi
 title: 弹窗页面文本重叠
 breadcrumb: FAQ > 多设备场景 > 一次开发多端部署 > 常见问题 > 弹窗页面文本重叠
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:ef8f0c9ef2c64c9e65b95563e520f65c1b31fef77f7210aaa65cbff2dbd00dc7
+scraped_at: 2026-12-26T07:53:14+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:bd218111c42552b040b0caac6ea5f4c69e5a8d4e1a18b034efca39daf25768e9
 ---
 
 ## 问题现象
 
 进入应用后，弹窗页面内文本有重叠。问题效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/BRuvn-FeRXux69cqi0-Fzg/zh-cn_image_0000002658911719.png?HW-CC-KV=V1&HW-CC-Date=20261112T233214Z&HW-CC-Expire=31536000000&HW-CC-Sign=68052947CE9B14939323B2E95B3A5FC873AAC0CF9FA7BC274E19563DEE54A2B6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/acao0MkrTM2kWB5pveJMjw/zh-cn_image_0000002658911719.png?HW-CC-KV=V1&HW-CC-Date=20261225T235314Z&HW-CC-Expire=31536000000&HW-CC-Sign=81078231C1D687BF05F1D94D9CDAA181367684C9AB92289F794EF3FCD8FF21F3 "单击放大")
 
 ## 背景知识
 
 * [Text组件](../harmonyos-references/ts-basic-components-text.md)用于一段文本的显示。可以通过设置[fontSize](../harmonyos-references/ts-basic-components-text.md#fontsize)和[lineHeight](../harmonyos-references/ts-basic-components-text.md#lineheight)等属性，调整文本的样式。
-* [断点](../best-practices/bpta-multi-device-responsive-layout.md#section1532120147301)：将窗口宽度划分为不同的范围（即断点），监听窗口尺寸变化，当断点改变时同步调整页面布局。
+* [断点](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#断点)：将窗口宽度划分为不同的范围（即断点），监听窗口尺寸变化，当断点改变时同步调整页面布局。
 
 ## 问题定位
 

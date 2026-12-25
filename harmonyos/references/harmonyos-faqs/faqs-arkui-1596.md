@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-1596
 title: 如何判断当前是否处于自由多窗及监听自由多窗切换
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 窗口管理 > 如何判断当前是否处于自由多窗及监听自由多窗切换
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:47:29+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:c62a40285d54e7e3a9c2e8f6c3480877fab76a07c0636d54edbbd940045b3809
+scraped_at: 2026-12-26T07:53:59+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:7484e9be5670cf4656a9077e4ab61f1d4ffc5b4cdd3584c35e15aaa6f04e219e
 ---
 
 ## 问题现象
@@ -15,7 +15,7 @@ content_hash: sha256:c62a40285d54e7e3a9c2e8f6c3480877fab76a07c0636d54edbbd940045
 
 ## 背景知识
 
-* [自由多窗模式](../best-practices/bpta-multi-device-window-mode.md#section151195853214)：自由多窗是一种多窗口显示模式，它允许用户在同一时间、同一屏幕上同时运行多个应用窗口。开发者可以使用"window\_pcmode\_switch\_status"字段结合[settings.registerKeyObserver()](../harmonyos-references/js-apis-settings.md#settingsregisterkeyobserver11)接口和[settings.getValue()](../harmonyos-references/js-apis-settings.md#settingsgetvalue10)接口来获取并监听当前是否切换至自由多窗模式。
+* [自由多窗模式](../doccenter-multi-device/bpta-multi-device-window-mode.md#自由窗口模式适配)：自由多窗是一种多窗口显示模式，它允许用户在同一时间、同一屏幕上同时运行多个应用窗口。开发者可以使用"window\_pcmode\_switch\_status"字段结合[settings.registerKeyObserver()](../harmonyos-references/js-apis-settings.md#settingsregisterkeyobserver11)接口和[settings.getValue()](../harmonyos-references/js-apis-settings.md#settingsgetvalue10)接口来获取并监听当前是否切换至自由多窗模式。
 * [isInFreeWindowMode](../harmonyos-references/arkts-apis-window-window.md#isinfreewindowmode22)：查询当前窗口是否为自由窗口模式，该接口支持API22及以上版本。
 * [on('freeWindowModeChange')](../harmonyos-references/arkts-apis-window-window.md#onfreewindowmodechange22)：开启自由窗口模式变化事件的监听，该接口支持API22及以上版本。
 * [padding](../harmonyos-references/ts-universal-attributes-size.md#padding)：设置组件的内边距属性。

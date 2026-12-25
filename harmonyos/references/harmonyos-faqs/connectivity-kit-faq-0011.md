@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/connectivity-ki
 title: 无网Wi-Fi弹窗断连与外网访问问题排查
 breadcrumb: FAQ > 系统开发 > 网络 > 短距通信（Connectivity） > 常见问题 > 无网Wi-Fi弹窗断连与外网访问问题排查
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:09:38+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:8424d5b969d4b5da7941510758bf05c612398759e075e39986ff105868510e8a
+scraped_at: 2026-12-26T07:54:40+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:1d5c85cd27417e837cc14376e1d7773a8378d30730cd1023397e83764021d72d
 ---
 
 **Q：使用[connectToCandidateConfig](../harmonyos-references/js-apis-wifimanager.md#wifimanagerconnecttocandidateconfig)接口连接外设热点时，如果外设热点无法访问外部网络（如ap配网时），此时会提示"当前WLAN不可上网，是否继续使用此WLAN"弹窗。如果点击不使用，则有一定的概率出现指令下发失败现象，请问如何屏蔽此场景下的弹窗？另外，当应用直连设备并通过设备Wi-Fi连接时，该Wi-Fi无法连接外网，用户选择继续使用后，应用无法连接外网导致不能使用，是否有切换网络的API或解决方案？**
@@ -28,12 +28,8 @@ content_hash: sha256:8424d5b969d4b5da7941510758bf05c612398759e075e39986ff1058685
 
 **Q：是否有类似其他平台ConnectivityManager.requestNetwork的切换网络API？**
 
-**A：**可以通过register接口来拉起蜂窝网络，<https://developer.huawei.com/consumer/cn/doc/harmonyos-references-V13/js-apis-net-connection-V13#register>
-
-拉起来后，可以通过：
+**A：**可以通过[register](../doccenter-references/api/js-apis-net-connection.md#register)接口来拉起蜂窝网络，拉起来后，可以通过：
 
 1、setAppNet，使得整个app都走蜂窝网络
 
 2、bind socket，将具体的socket绑定到蜂窝网卡上
-
-<https://developer.huawei.com/consumer/cn/doc/harmonyos-references-V13/js-apis-net-connection-V13#bindsocket9>

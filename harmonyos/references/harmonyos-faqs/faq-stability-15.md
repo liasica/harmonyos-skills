@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-stability-1
 title: 应用使用卡顿，运行一段时间后出现闪退
 breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 应用使用卡顿，运行一段时间后出现闪退
 category: harmonyos-faqs
-scraped_at: 2026-09-02T15:03:26+08:00
-doc_updated_at: 2026-07-30
-content_hash: sha256:3f9427436f1c7fc1c6cad55e30c17561733c255919b1d583a70fa9e25d245ec1
+scraped_at: 2026-12-26T07:53:16+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:5dbdcefc48ee2366ed61ef287d132a99fb58634d2f711185d0878eeb0c216956
 ---
 
 ## 问题现象
@@ -87,7 +87,7 @@ content_hash: sha256:3f9427436f1c7fc1c6cad55e30c17561733c255919b1d583a70fa9e25d2
 
 ### 修改建议
 
-申请句柄后必须进行释放，特别是在异常分支提前return的场景中，示例可见[优化建议1：函数各个异常分支及时增加关闭句柄的操作](../best-practices/bpta-stability-leak-opt.md#section0221141523718)。
+申请句柄后必须进行释放，特别是在异常分支提前return的场景中，示例可见[优化建议1：函数各个异常分支及时增加关闭句柄的操作](../doccenter-app-quality/bpta-stability-leak-opt.md#优化建议函数各个异常分支及时增加关闭句柄的操作)。
 
 ## 场景二
 
@@ -156,4 +156,4 @@ content_hash: sha256:3f9427436f1c7fc1c6cad55e30c17561733c255919b1d583a70fa9e25d2
 
 ### 修改建议
 
-通过[setMemoryNameSync](../harmonyos-references/arkts-apis-image-pixelmap.md#setmemorynamesync13)或者[OH\_PixelmapNative\_SetMemoryName()](../harmonyos-references/capi-pixelmap-native-h.md#oh_pixelmapnative_setmemoryname)自定义PixelMap内存标识符，快速定位泄漏的图片资源，减少加载图片资源的数量，及时释放图片共享内存。详情参考[ashmem泄漏](../best-practices/bpta-stability-leak-way.md#section2825227501)。
+通过[setMemoryNameSync](../harmonyos-references/arkts-apis-image-pixelmap.md#setmemorynamesync13)或者[OH\_PixelmapNative\_SetMemoryName()](../harmonyos-references/capi-pixelmap-native-h.md#oh_pixelmapnative_setmemoryname)自定义PixelMap内存标识符，快速定位泄漏的图片资源，减少加载图片资源的数量，及时释放图片共享内存。详情参考[ashmem泄漏](../doccenter-app-quality/bpta-stability-leak-way.md#ashmem泄漏)。

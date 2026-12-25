@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-1118
 title: 拉起软键盘后，软键盘遮挡页面内容
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 拉起软键盘后，软键盘遮挡页面内容
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:15+08:00
-doc_updated_at: 2026-08-26
-content_hash: sha256:3ea38ef8071c29e271f8c86e1435485bcc255090702f75d29bd0cf57cee0e5d4
+scraped_at: 2026-12-26T07:54:03+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:9826c2e2593cf6750565f00c5241c94ea9203a5e5e0b2814ede2d5a1622cdb1b
 ---
 
 ## 问题现象
@@ -60,5 +60,5 @@ content_hash: sha256:3ea38ef8071c29e271f8c86e1435485bcc255090702f75d29bd0cf57cee
 ## 修改建议
 
 1. 若页面使用的是[自定义键盘避让](../harmonyos-guides/arkts-customize-keyboard.md#使用系统提供的自定义键盘避让功能)，需要手动设置TextInput组件的customKeyboard属性[supportAvoidance](../harmonyos-references/ts-basic-components-richeditor.md#keyboardoptions12)为true，开启系统提供的自定义键盘避让功能。
-2. 若页面使用的是系统默认键盘，建议在拉起软键盘的地方设置[避让模式](../best-practices/bpta-keyboard-layout-adapt.md#section19987195213425)为压缩模式，避免遮挡其他组件。
+2. 若页面使用的是系统默认键盘，建议在拉起软键盘的地方设置[避让模式](../doccenter-feature-dev/bpta-keyboard-layout-adapt.md#软键盘避让模式)为压缩模式，避免遮挡其他组件。
 3. 更多场景、案例参考[软键盘布局适配解决方案](../best-practices/bpta-keyboard-layout-adapt.md)。

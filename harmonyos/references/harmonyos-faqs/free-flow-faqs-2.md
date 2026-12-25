@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/free-flow-faqs-
 title: 不同APPID的应用如何实现应用接续
 breadcrumb: FAQ > 多设备场景 > 自由流转 > 不同APPID的应用如何实现应用接续
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:53:49+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:eb5eaf0b68aaad5dc798f5042d7d13e77ff3abdea02693de9255667e5163b6ef
+scraped_at: 2026-12-26T07:53:15+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:1b64379a26937b66ad6e0a339a38b1dbd000f73eed80b45a8dd45a91d3c564fb
 ---
 
 ## 问题现象
@@ -15,11 +15,11 @@ HarmonyOS虽然能通过一多适配将一个功能发布到不同类型的设�
 ## 背景知识
 
 * [应用接续](../best-practices/bpta-continue-cast.md)：指当用户在一个设备上操作某个应用时，可以在另一个设备的同一个应用中快速切换，并无缝衔接上一个设备的应用体验。
-* 应用接续[支持同应用不同BundleName的Ability跨端迁移](../best-practices/bpta-continue-cast.md#section1610864011610)。
+* 应用接续[支持同应用不同BundleName的Ability跨端迁移](../doccenter-advanced-features/bpta-continue-cast.md#支持同应用不同bundlename的ability跨端迁移适用于同一开发者)。
 
 ## 解决方案
 
-参考[支持同应用不同BundleName的Ability跨端迁移](../best-practices/bpta-continue-cast.md#section1610864011610)，不同APPID的应用需在module.json5配置文件中的abilities标签增加配置continueBundleName字段，指定当前ability需要接续的对端BundleName。
+参考[支持同应用不同BundleName的Ability跨端迁移](../doccenter-advanced-features/bpta-continue-cast.md#支持同应用不同bundlename的ability跨端迁移适用于同一开发者)，不同APPID的应用需在module.json5配置文件中的abilities标签增加配置continueBundleName字段，指定当前ability需要接续的对端BundleName。
 
 1. 应用A（BundleName：com.hw.mycontinuea），入口ability为EntryAbility：
    * 在module.json5的abilities标签中增加如下配置：

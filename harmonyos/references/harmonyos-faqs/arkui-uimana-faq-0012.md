@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-fa
 title: 如何获取安全区域（状态栏、导航条、三键导航等）的高度并实现沉浸式下的避让
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 常见问题 > 如何获取安全区域（状态栏、导航条、三键导航等）的高度并实现沉浸式下的避让
 category: harmonyos-faqs
-scraped_at: 2026-10-21T07:11:09+08:00
-doc_updated_at: 2026-10-20
-content_hash: sha256:b3c61376d406cdef577ab9acc9cc2d61daa2b6b36a428d949cfd4b5faf4bcb98
+scraped_at: 2026-12-26T07:54:01+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:35c6362000e26ad07ea27c6fabb407a90548d5187c079a299467dc3ed6ca536a
 ---
 
 **Q：如何获取状态栏和导航栏高度？**
@@ -196,7 +196,7 @@ class NavigationButtonInfo {
 }
 ```
 
-导航条、状态栏、挖孔区沉浸式方案参考链接：[实现沉浸式效果](../best-practices/bpta-multi-device-window-immersive.md#section180431120426)。
+导航条、状态栏、挖孔区沉浸式方案参考链接：[实现沉浸式效果](../doccenter-multi-device/bpta-multi-device-window-immersive.md#实现沉浸式效果)。
 
 **Q：如何获取屏幕顶部状态栏、底部导航栏和导航条的高度？**
 

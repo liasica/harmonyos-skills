@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-tr
 title: ArkUI一多适配布局问题定位
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 故障排查 > ArkUI一多适配布局问题定位
 category: harmonyos-faqs
-scraped_at: 2026-12-15T23:05:08+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:6f5ca2a7be35f4e0538a45dfe42dafadd051573db1eafcbcf4c76969b5d92b5e
+scraped_at: 2026-12-26T07:54:02+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:370b8abb69c8ec16c5f93b16aff2c8fc7d9e7b2366564f5b314eaf29efb94e91
 ---
 
 ## 平板竖屏场景，底部组件位置错乱
@@ -595,15 +595,15 @@ HarmonyOS页面：
 
 1. 需要确认页面布局异常是留白较多，内容稀疏的问题，还是布局错乱的问题。如果是页面留白较多的问题，建议检查页面自适应组件是否设置了[自适应布局](../best-practices/bpta-multi-device-adaptive-layout.md)，有相关组件属性设置则说明开发者仅采用了自适应布局组件进行了部分的布局适配。单纯使用自适应布局会导致页面尺寸过大时，留白较多等问题；此时可以将尺寸改为百分比属性来解决留白的问题。
 2. 如果页面布局错乱，建议排查是否采用响应式布局。
-   * 建议检查代码在UIAbility的onWindowStageCreate生命周期回调中，是否通过窗口对象获取启动时的应用窗口宽度并注册回调函数监听窗口尺寸变化。可参考官网响应式布局[断点](../best-practices/bpta-multi-device-responsive-layout.md#section1532120147301)案例。
-   * 由于监听窗口尺寸变化有多种方式，需进一步确认代码中是否已实现[媒体查询](../best-practices/bpta-multi-device-responsive-layout.md#section1950102518311)来进行监听应用窗口尺寸变化。
-   * 建议再进一步确认代码中是否已实现[栅格](../best-practices/bpta-multi-device-responsive-layout.md#section1061332817545)布局来进行布局适配。
+   * 建议检查代码在UIAbility的onWindowStageCreate生命周期回调中，是否通过窗口对象获取启动时的应用窗口宽度并注册回调函数监听窗口尺寸变化。可参考官网响应式布局[断点](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#断点)案例。
+   * 由于监听窗口尺寸变化有多种方式，需进一步确认代码中是否已实现[媒体查询](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#媒体查询)来进行监听应用窗口尺寸变化。
+   * 建议再进一步确认代码中是否已实现[栅格](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#栅格)布局来进行布局适配。
 
 Web页面：
 
 * Web页面在平板布局错乱，建议检查Web页面有没有采用相对单位、媒体查询、监听窗口变化事件等多设备适配能力进行页面开发。可以通过[使用DevTools工具调试前端页面](../harmonyos-guides/web-debugging-with-devtools.md)来进行相关设置的定位。
-  + [相对单位](../best-practices/bpta-web-adaptation.md#section13791174412139)：依赖其他值或元素属性来确定元素尺寸。当依赖的元素值变化时，相对单位定义的值也会随之变化。由于其动态特性，相对单位常用于前端页面的响应式开发。
-  + [媒体查询](../best-practices/bpta-web-adaptation.md#section767285571317)：媒体查询允许开发者根据设备特性（如屏幕尺寸、分辨率、方向等）应用不同的样式规则。这确保了网页在不同设备和屏幕尺寸下都能有良好的显示效果，从而提升用户体验。在Web页面适配HarmonyOS侧一多时，横纵向断点对应的尺寸范围与HarmonyOS侧推荐的断点划分范围保持一致。
+  + [相对单位](../doccenter-multi-device/bpta-web-adaptation.md#相对单位)：依赖其他值或元素属性来确定元素尺寸。当依赖的元素值变化时，相对单位定义的值也会随之变化。由于其动态特性，相对单位常用于前端页面的响应式开发。
+  + [媒体查询](../doccenter-multi-device/bpta-web-adaptation.md#媒体查询)：媒体查询允许开发者根据设备特性（如屏幕尺寸、分辨率、方向等）应用不同的样式规则。这确保了网页在不同设备和屏幕尺寸下都能有良好的显示效果，从而提升用户体验。在Web页面适配HarmonyOS侧一多时，横纵向断点对应的尺寸范围与HarmonyOS侧推荐的断点划分范围保持一致。
 
 ### 分析结论
 
@@ -620,7 +620,7 @@ Web页面：
   推荐采用自适应布局搭配响应式布局，采用具有自适应能力的组件搭配windowSizeChange方法监听窗口尺寸变化，或者采用响应式布局中的媒体查询和栅格布局并结合断点功能一起使用，来实现不同的布局效果。不同断点下页面组件采用不同的尺寸和布局方式。具体示例可参考：[响应式布局](../best-practices/bpta-multi-device-responsive-layout.md)。
 * Web页面：
 
-  Web页面推荐采用相对单位（%、em、rem、vw/vh），媒体查询（同HarmonyOS侧一样，断点查询）。具体示例可参考：[基于Web响应式能力实现一多布局](../best-practices/bpta-web-adaptation.md#section16635204594211)。
+  Web页面推荐采用相对单位（%、em、rem、vw/vh），媒体查询（同HarmonyOS侧一样，断点查询）。具体示例可参考：[基于Web响应式能力实现一多布局](../doccenter-multi-device/bpta-web-adaptation.md#示例代码)。
 
 ## PC打开应用布局异常
 
@@ -634,9 +634,9 @@ Web页面：
 2. 仅使用自适应布局会导致页面尺寸过大时，留白较多等问题；此时需要搭配响应式布局来解决留白过多的问题。
 3. 如果页面布局错乱，可能是未采用响应式布局。
 
-* 建议检查代码在UIAbility的onWindowStageCreate生命周期回调中，是否通过窗口对象获取启动时的应用窗口宽度并注册回调函数监听窗口尺寸变化。[可参考官网响应式布局断点案例](../best-practices/bpta-multi-device-responsive-layout.md#section1532120147301)。
-* 由于监听窗口尺寸变化有多种方式，我们还需要确认代码中是否有采用[媒体查询](../best-practices/bpta-multi-device-responsive-layout.md#section1950102518311)来进行监听应用窗口尺寸变化。
-* 还需确定的是，代码是否采用了[栅格布局](../best-practices/bpta-multi-device-responsive-layout.md#section1061332817545)来进行布局适配。
+* 建议检查代码在UIAbility的onWindowStageCreate生命周期回调中，是否通过窗口对象获取启动时的应用窗口宽度并注册回调函数监听窗口尺寸变化。[可参考官网响应式布局断点案例](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#断点)。
+* 由于监听窗口尺寸变化有多种方式，我们还需要确认代码中是否有采用[媒体查询](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#媒体查询)来进行监听应用窗口尺寸变化。
+* 还需确定的是，代码是否采用了[栅格布局](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#栅格)来进行布局适配。
 
 ### 分析结论
 

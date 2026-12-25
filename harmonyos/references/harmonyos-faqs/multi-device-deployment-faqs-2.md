@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/multi-device-de
 title: 折叠屏展开态直接打开应用与折叠后再打开应用字体大小不一致
 breadcrumb: FAQ > 多设备场景 > 一次开发多端部署 > 折叠屏展开态直接打开应用与折叠后再打开应用字体大小不一致
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:53:49+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:9234df66a8339943796697ca3bb1c989cc9b141b857b1192fa1a2712fbbfdc88
+scraped_at: 2026-12-26T07:53:14+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:2825cc9036b7bba835a8d58a2961b4838997b23c0ad3196bafc115c633a610f2
 ---
 
 ## 问题现象
@@ -15,7 +15,7 @@ content_hash: sha256:9234df66a8339943796697ca3bb1c989cc9b141b857b1192fa1a2712fbb
 ## 背景知识
 
 * [@State装饰器](../harmonyos-guides/arkts-state.md)：被@State装饰的变量称为状态变量，使普通变量具备状态属性。当状态变量改变时，会触发其直接绑定的UI组件渲染更新。
-* [断点开发](../best-practices/bpta-multi-device-responsive-layout.md#section1532120147301)：可以将窗口宽度及窗口高宽比划分为不同的范围，称之为“断点”。当窗口宽度及窗口高宽比从一个断点变化到另一个断点时，改变页面布局（如将页面内容从单列排布调整为双列排布甚至三列排布等）以获得更好的显示效果。
+* [断点开发](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#断点)：可以将窗口宽度及窗口高宽比划分为不同的范围，称之为“断点”。当窗口宽度及窗口高宽比从一个断点变化到另一个断点时，改变页面布局（如将页面内容从单列排布调整为双列排布甚至三列排布等）以获得更好的显示效果。
 * [on('windowSizeChange')](../harmonyos-references/arkts-apis-window-window.md#onwindowsizechange7)：可监听窗口尺寸的变化，进行对应的回调操作。
 
 ## 问题定位

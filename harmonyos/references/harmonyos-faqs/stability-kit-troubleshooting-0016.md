@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/stability-kit-t
 title: 内存泄漏-ion(KERNEL_MEMORY)问题排查
 breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 故障排查 > 内存泄漏-ion(KERNEL_MEMORY)问题排查
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:08:06+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:2fa182bb7a5c1d5deff4f0a083992759fc107710e89b1bf65bfeb7cdc86d9f29
+scraped_at: 2026-12-26T07:53:15+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:26138b18b3faa9afb89de658a3d03675b18308cbfa70271f21fe61023954467b
 ---
 
 ## 问题现象
@@ -75,7 +75,7 @@ content_hash: sha256:2fa182bb7a5c1d5deff4f0a083992759fc107710e89b1bf65bfeb7cdc86
    ```
 
    * 从LOGGER\_MEMCHECK\_MEMINFO整机内存统计信息中排查使用情况IonTotalUsed。
-   * 从LOGGER\_MEMCHECK\_PROC\_INFO泄漏内存节点信息的MM\_DMABUF\_INFO中，排查相同内存块size\_bytes的大小和数量，总内存的占比是否过大，并结合buf\_name和leak\_type分析使用场景是否合理，具体含义可见[ION泄漏](../best-practices/bpta-stability-leak-way.md#section5493141412410)第五点。
+   * 从LOGGER\_MEMCHECK\_PROC\_INFO泄漏内存节点信息的MM\_DMABUF\_INFO中，排查相同内存块size\_bytes的大小和数量，总内存的占比是否过大，并结合buf\_name和leak\_type分析使用场景是否合理，具体含义可见[ION泄漏](../doccenter-app-quality/bpta-stability-leak-way.md#dmaion泄漏)第五点。
 3. **结合业务代码分析泄漏点。**
 
    排查方向：

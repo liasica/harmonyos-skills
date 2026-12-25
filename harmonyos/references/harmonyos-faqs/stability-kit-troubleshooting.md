@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/stability-kit-t
 title: 故障排查
 breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 故障排查
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:08:05+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:02d3d0d7a0a1ef80b704a280cb489e7ec9290d56473e0156a3a1d8e7ea3f6f73
+scraped_at: 2026-12-26T07:53:15+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:5681405b6da9969d0b80cb90d64e30818ac68beb04931f73f47e305aaf1f144f
 ---
 
 * **[hdc file recv命令接收文件失败问题排查与解决](stability-kit-troubleshooting-0001.md)**
@@ -16,7 +16,7 @@ content_hash: sha256:02d3d0d7a0a1ef80b704a280cb489e7ec9290d56473e0156a3a1d8e7ea3
 * **[后台音频播放或录音应用闪退问题定位](stability-kit-troubleshooting-0006.md)**
 * **[应用稳定性问题定位与故障排查](stability-kit-troubleshooting-0007.md)**
 * **[CppCrash问题定位](stability-kit-troubleshooting-0008.md)**
-* **[应用卡死问题定位](stability-kit-troubleshooting-0009.md)**
+* **[应用卡死全场景故障排查与解决](stability-kit-troubleshooting-0009.md)**
 * **[使用PersistenceV2.globalConnect获取持久化数据时应用闪退](stability-kit-troubleshooting-0010.md)**
 * **[未申请JIT权限导致应用卡死在启动页](stability-kit-troubleshooting-0011.md)**
 * **[点击桌面图标跳转到设置界面](stability-kit-troubleshooting-0012.md)**

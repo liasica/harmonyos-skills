@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-kit-faq-0
 title: 实现列表标题吸顶效果的方式以及常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 常见问题 > 实现列表标题吸顶效果的方式以及常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-05T10:28:10+08:00
-doc_updated_at: 2026-12-04
-content_hash: sha256:34c8a19fd67f00d3dd0a51b45c34137008eb15b9948272267fe72b0577f7f233
+scraped_at: 2026-12-26T07:53:34+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:68416192c6fe5189085925fe1f7cc2b4cc440b28780ec11d554ed51226b18fd4
 ---
 
 **Q：在HarmonyOS中，如何使用不同的滚动与滑动组件，实现标题吸顶效果？**
@@ -64,10 +64,6 @@ content_hash: sha256:34c8a19fd67f00d3dd0a51b45c34137008eb15b9948272267fe72b0577f
        }
      }
      ```
-
-     实现效果如下：
-
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/BRqOskCKSUugQ1r2ECHJVQ/zh-cn_image_0000002800404480.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DB541EB5B394E3C5B51B4A27DD35B2E8B94A09B47233ED9D412C0CCAD13257F "点击放大")
   2. 方案二：自定义标题的吸顶实现。若要实现Tabs页面切换效果，需要自定义页面切换逻辑。
 
      参考上文中方案一，示例代码如下：
@@ -120,10 +116,6 @@ content_hash: sha256:34c8a19fd67f00d3dd0a51b45c34137008eb15b9948272267fe72b0577f
        }
      }
      ```
-
-     实现效果如下：
-
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/V-YVUfIMTgCCU1t5YWIkWQ/zh-cn_image_0000002800244582.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=D60222A9712A290EF174F032985674420AF08ACD5A5AB89D331F8A2C63B065D6 "点击放大")
 
 * 单标题滚动嵌套吸顶效果：
   1. 方案一： 通过nestedScroll属性，实现吸顶效果。由于nestedScroll属性是滚动与滑动组件的通用属性，理论上在滚动组件嵌套的过程中，支持该属性的滚动组件都可以实现吸顶效果。以Tabs组件为例，示例代码如下：
@@ -209,10 +201,6 @@ content_hash: sha256:34c8a19fd67f00d3dd0a51b45c34137008eb15b9948272267fe72b0577f
        }
      }
      ```
-
-     实现效果如下：
-
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/yoVTEJa5RtKam4hCnXFP7Q/zh-cn_image_0000002828804601.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=A64C96E5C4D263B11CA9CE9BEDE53F6694A921306AD22EEE87BD473A72CDDF9F "点击放大")
 
      **说明** 
 
@@ -332,10 +320,6 @@ content_hash: sha256:34c8a19fd67f00d3dd0a51b45c34137008eb15b9948272267fe72b0577f
        }
      }
      ```
-
-     实现效果如下：
-
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/qafF9zx3RuCLFQOoHZF8PA/zh-cn_image_0000002800244792.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=6035EEAA12CE2E44E647DB10E7C65D9038DC5A2887912C5BEDED10AC550DD2D6 "点击放大")
 
 * 多标题滚动嵌套吸顶效果：
   1. 方案一：通过nestedScroll属性对滚动组件多次滚动嵌套，参考单标题滚动嵌套吸顶效果，示例代码如下：
@@ -461,10 +445,6 @@ content_hash: sha256:34c8a19fd67f00d3dd0a51b45c34137008eb15b9948272267fe72b0577f
        }
      }
      ```
-
-     实现效果如下：
-
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/dZodZtVtSVCsXbUp5kBXMA/zh-cn_image_0000002800244830.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E8BA8219CDEEF4E060D693C5ADDA31A04B1AEF1ABFE5D9B9607EE32256917F0 "点击放大")
   2. 方案二：通过List组件的sticky属性，实现吸顶效果。
 
      常见场景一：header吸顶和footer吸底，该方案仅适用于List组件，具体实施方案参考官方示例：[吸顶/吸底](../harmonyos-references/ts-container-listitemgroup.md#示例1设置吸顶吸底)。
@@ -565,10 +545,6 @@ content_hash: sha256:34c8a19fd67f00d3dd0a51b45c34137008eb15b9948272267fe72b0577f
        }
      }
      ```
-
-     实现效果如下：
-
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/bH4pa_qHTku6uw4suqSrgw/zh-cn_image_0000002828964669.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=61CAE5B4C9F8308BA44FCFA06FA1CF31F5FF46A77DAB65EE4F36DED36641A521 "点击放大")
 * 二级标题滚动嵌套吸顶效果：
 
   第一层吸顶用Scroll嵌套List实现，第二层是利用ListItemGroup的sticky属性实现，示例代码如下：
@@ -668,10 +644,6 @@ content_hash: sha256:34c8a19fd67f00d3dd0a51b45c34137008eb15b9948272267fe72b0577f
     projects: string[];
   }
   ```
-
-  实现效果如下：
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/mufG1hQOS9WR3GleAwjQFA/zh-cn_image_0000002828964759.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=74270B5FE6FD29DE1E6B001689A9E5119D31B29EE2B282807FAF007F2F628A60 "点击放大")
 
 * 动态控制二级标题滚动嵌套吸顶效果：
 
@@ -786,10 +758,6 @@ content_hash: sha256:34c8a19fd67f00d3dd0a51b45c34137008eb15b9948272267fe72b0577f
     projects: string[];
   }
   ```
-
-  实现效果如下：
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ibVsUkHjSDO4ZD3w9fkB0w/zh-cn_image_0000002828804943.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=74DA683C99DD3C2DA2B9601430045AAFEB7B20C5B8C37A2D4CDEA1DC9D552E59 "点击放大")
 
 **Q：还有其他组件能实现吸顶效果吗？**
 

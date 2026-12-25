@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/free-flow-faqs-
 title: 应用接续任务失败
 breadcrumb: FAQ > 多设备场景 > 自由流转 > 应用接续任务失败
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-08-13
-content_hash: sha256:27f75a99d1946508043012d191e49d02a6d5a66170b3e67d9d93d1ff738f9c98
+scraped_at: 2026-12-26T07:53:14+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:d83fadb71e303b83db14ce840df5220badd8667b4c57085408a319b8e31de963
 ---
 
 ## 问题现象
@@ -16,7 +16,7 @@ content_hash: sha256:27f75a99d1946508043012d191e49d02a6d5a66170b3e67d9d93d1ff738
 
 * [应用接续](../best-practices/bpta-continue-cast.md)，指当用户在一个设备上操作某个应用时，可以在另一个设备的同一个应用中快速切换，并无缝衔接上一个设备的应用体验。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/gzMEy9rYTAOucyx0jcle1g/zh-cn_image_0000002628552418.png?HW-CC-KV=V1&HW-CC-Date=20261112T233220Z&HW-CC-Expire=31536000000&HW-CC-Sign=232B76FF44C318E3DCF678289E7F590BA6F93963E3BF95F1A7915A526A01B3E1 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/89MJlkdPRMmJH7AGQb5XWw/zh-cn_image_0000002628552418.png?HW-CC-KV=V1&HW-CC-Date=20261225T235314Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D5CE114B6FD8D87F8A490F231B79CC3C08B12082E6C6F90E7710EC67ABC2519 "单击放大")
 * [DistributedSchedule错误码](../harmonyos-references/errorcode-distributedschedule.md)为分布式调度特有错误码。
 
 ## 问题定位
@@ -47,7 +47,7 @@ content_hash: sha256:27f75a99d1946508043012d191e49d02a6d5a66170b3e67d9d93d1ff738
 
 ## 修改建议
 
-参考应用接续开发指导中[权限申请模块](../best-practices/bpta-continue-cast.md#section157187257261)申请所需权限：
+参考应用接续开发指导中[权限申请模块](../doccenter-advanced-features/bpta-continue-cast.md#约束限制)申请所需权限：
 
 1. 声明ohos.permission.DISTRIBUTED\_DATASYNC权限，详见[声明权限](../harmonyos-guides/declare-permissions.md)。
 2. 由于ohos.permission.DISTRIBUTED\_DATASYNC权限需要用户授权，应用需在首次启动、或进入接续页面时弹窗向用户申请授权，详见[向用户申请授权](../harmonyos-guides/request-user-authorization.md)。
@@ -56,4 +56,4 @@ content_hash: sha256:27f75a99d1946508043012d191e49d02a6d5a66170b3e67d9d93d1ff738
 
 Q：HarmonyOS系统的华为PC是否支持应用接续？
 
-A：支持应用接续，同时需要满足应用接续的[约束与限制](../best-practices/bpta-continue-cast.md#section157187257261)。
+A：支持应用接续，同时需要满足应用接续的[约束与限制](../doccenter-advanced-features/bpta-continue-cast.md#约束限制)。

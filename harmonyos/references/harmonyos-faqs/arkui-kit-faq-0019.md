@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-kit-faq-0
 title: ArkUI图片加载显示与处理常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 常见问题 > ArkUI图片加载显示与处理常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-15T23:04:40+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:7488c14820e1844a68460b1349fec9165dda4444ab46a6a09bc342c96c27971a
+scraped_at: 2026-12-26T07:53:34+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:5371811d0243e5b5e5c946755b8eacd1b59654578e97f05c66243ed2051a07db
 ---
 
 **Q：gif图解码出来的PixelMap放到Image组件中只显示静态图，怎么显示动图？**
@@ -224,15 +224,15 @@ struct ChatBubbleStretchDemo {
 
 正常大小
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Kf3gTLUpRZaRNH0wrR0-dA/zh-cn_image_0000002827728547.png?HW-CC-KV=V1&HW-CC-Date=20261215T150440Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EA34BB86D68B556C180B5AC2D96978512FB183BF7342B7A49AE6E864A6EA61A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/VDPFkJSEToiRTkwtFSVF8Q/zh-cn_image_0000002827728547.png?HW-CC-KV=V1&HW-CC-Date=20261225T235334Z&HW-CC-Expire=31536000000&HW-CC-Sign=E23A9496D958A75AA2920209765A62A90FBC5F5DD074AA2287F449D677F6203B)
 
 左右拉伸操作
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/SNoDAYlNT8yagTKSArs3eA/zh-cn_image_0000002827768491.png?HW-CC-KV=V1&HW-CC-Date=20261215T150440Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1C10ED9DAA0306F2765D09A43EC13AB4805DEDF2B0E15BFAAC34AD105A38C43)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/uB-BGJS3ReeODqe9i5Qb7g/zh-cn_image_0000002827768491.png?HW-CC-KV=V1&HW-CC-Date=20261225T235334Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCD0A025C86AD5114BB8DB33C6617131D3B09804489F64637BD50BB231972EED)
 
 支持多行上下左右拉伸
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/qtQjVUVeT8CwcYrN6yRISA/zh-cn_image_0000002799208628.png?HW-CC-KV=V1&HW-CC-Date=20261215T150440Z&HW-CC-Expire=31536000000&HW-CC-Sign=195ED1D6D92C5F90FE203EA96054380EA78F39675CBE5790478310C2B8885F3F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Uy4CveOyT_-_rRqXQwEKsg/zh-cn_image_0000002799208628.png?HW-CC-KV=V1&HW-CC-Date=20261225T235334Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D569FEC5C61FB0CC6A192EB32BCA61926A11656B6A637F37B519D1D94A9E65A)
 
 上述示例实现的是图片拉伸中间，四周保持不变。还有另一种拉伸方式，实现图片拉伸四周，中间保持不变，示例如下。
 
@@ -307,10 +307,6 @@ struct DrawingLatticeResizeDemo {
 
 **Q：使用Image组件时，若对图片进行尺寸放大（尤其是等比例放大），应如何解决由此导致的图片模糊和边缘锯齿问题？**
 
-效果图如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/XVCe-SOXRj6IIJrKgCIOOA/zh-cn_image_0000002799368580.png?HW-CC-KV=V1&HW-CC-Date=20261215T150440Z&HW-CC-Expire=31536000000&HW-CC-Sign=95D7B883E0B2D930375757D8980B35E2AC3DFFD972676E0DEE8E56EFF0B392D0 "单击放大")
-
 **A：**要缓解图片放大时的锯齿问题，可将Image组件的interpolation属性设置为ImageInterpolation.High，以启用高质量的插值算法。
 
 代码如下：
@@ -338,10 +334,6 @@ struct ImageScalingDemo {
   }
 }
 ```
-
-效果图如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/da1Ro_wyS0KD0b3jHuavRg/zh-cn_image_0000002827768495.png?HW-CC-KV=V1&HW-CC-Date=20261215T150440Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D874C5ED8A082168EE912480DC07241C5DEAED577B903826459B8073A6873E2)
 
 **Q：如何实现图片自适应不失真？**
 

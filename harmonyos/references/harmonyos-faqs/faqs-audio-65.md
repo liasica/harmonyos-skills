@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-audio-65
 title: 怎么在播放音频时不打断其他APP音频
 breadcrumb: FAQ > 媒体开发 > 音频和视频 > 音频（Audio） > 怎么在播放音频时不打断其他APP音频
 category: harmonyos-faqs
-scraped_at: 2026-11-04T08:40:10+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:71ddb3e2b0916c7b9a210de6845f24628583fc343fe627330e443ac24f19c403
+scraped_at: 2026-12-26T07:54:51+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:6cf48fd0f21dc4578aeb122cc22ec2775f46a889f5fbd546b69ebfd27b1a9ad5
 ---
 
 ## 问题现象
@@ -23,7 +23,7 @@ content_hash: sha256:71ddb3e2b0916c7b9a210de6845f24628583fc343fe627330e443ac24f1
 
   应用可通过配置合适的音频流类型[StreamUsage](../harmonyos-references/arkts-apis-audio-e.md#streamusage)，根据系统默认的音频焦点策略，达到降低音量或同时播放的效果。
 
-  例如先播放STREAM\_USAGE\_MUSIC音乐音频，后播STREAM\_USAGE\_NAVIGATION导航音频可实现降低先播音频音量效果，详情可参考[系统默认焦点策略表](../best-practices/bpta-audio-focus-management.md#section2888185819153)。
+  例如先播放STREAM\_USAGE\_MUSIC音乐音频，后播STREAM\_USAGE\_NAVIGATION导航音频可实现降低先播音频音量效果，详情可参考[系统默认焦点策略表](../doccenter-feature-dev/bpta-audio-focus-management.md#自定义焦点策略设置)。
 * **方案二**：
 
   当系统默认焦点策略不满足应用焦点需求时，可通过[音频会话（AudioSession）](../harmonyos-guides/audio-playback-concurrency.md#音频焦点策略)自定义本应用的焦点策略。

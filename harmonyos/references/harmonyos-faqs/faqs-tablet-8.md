@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-tablet-8
 title: 平板设备上应用的Web页面中，字体显示过大或过小
 breadcrumb: FAQ > 多设备场景 > 平板 > 常见问题 > 平板设备上应用的Web页面中，字体显示过大或过小
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:53:48+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:ce3e498628d283688185dfb29fea48011509bfb5b2de2974258a8c39ec3d6386
+scraped_at: 2026-12-26T07:53:13+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:62791900d97f1864be74e331aed5c0b3617836da9d771574e9a4f321a1a2e04d
 ---
 
 ## 问题现象
@@ -33,4 +33,4 @@ Web页面没有采用相对单位、媒体查询、窗口监听事件等方式�
 
 ## 修改建议
 
-采用Web响应式布局，通过相对单位、媒体查询、窗口尺寸监听事件等方法动态变化页面文本元素大小。具体可参考[Web响应式布局的实现](../best-practices/bpta-web-adaptation.md#section7443131674416)。
+采用Web响应式布局，通过相对单位、媒体查询、窗口尺寸监听事件等方法动态变化页面文本元素大小。具体可参考[Web响应式布局的实现](../doccenter-multi-device/bpta-web-adaptation.md#实现原理)。

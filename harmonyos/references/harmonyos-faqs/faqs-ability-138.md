@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-ability-13
 title: 深色模式下页面白屏
 breadcrumb: FAQ > 应用框架开发 > 程序框架 > 程序框架（Ability） > 深色模式下页面白屏
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:53:55+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:51d44f52dbd5d8b98237322f1a51d3c927dc20db8dfe068a9991f75c25036d0c
+scraped_at: 2026-12-26T07:53:24+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:01f9fff485980f0673960d2be6614133c82b58d4c36db4e70c393fdbde7d6451
 ---
 
 ## 问题现象
@@ -14,7 +14,7 @@ content_hash: sha256:51d44f52dbd5d8b98237322f1a51d3c927dc20db8dfe068a9991f75c250
 
 ## 背景知识
 
-[深色模式](../design-guides/dark-mode-0000001823255497.md)（Dark Mode）又称之为暗色模式，是与日常应用使用过程中的浅色模式（Light Mode）相对应的一种UI主题。当系统切换到深色模式后，例如状态栏、弹窗背景色、系统控件等没有进行[深色模式适配](../best-practices/bpta-dark-mode-adaptation.md#section1755912412277)，会导致应用内页面效果错乱。
+[深色模式](../design-guides/dark-mode-0000001823255497.md)（Dark Mode）又称之为暗色模式，是与日常应用使用过程中的浅色模式（Light Mode）相对应的一种UI主题。当系统切换到深色模式后，例如状态栏、弹窗背景色、系统控件等没有进行[深色模式适配](../doccenter-ui-dev/bpta-dark-mode-adaptation.md)，会导致应用内页面效果错乱。
 
 为应对上述情况，需要对应用进行深色模式下的内容适配，目前该适配主要依靠资源目录。当系统对应的设置项发生变化后（如系统语言、深浅色模式等），应用会自动加载对应资源目录下的资源文件。
 
@@ -31,7 +31,7 @@ content_hash: sha256:51d44f52dbd5d8b98237322f1a51d3c927dc20db8dfe068a9991f75c250
 
 方案一：
 
-参考[深色模式颜色资源适配](../best-practices/bpta-dark-mode-adaptation.md#section1292642062514)，取消页面根组件的背景颜色设置，在资源路径，dark目录中定义同名的资源，实现深色模式下的显示效果。
+参考[深色模式颜色资源适配](../doccenter-ui-dev/bpta-dark-mode-adaptation.md#颜色资源适配)，取消页面根组件的背景颜色设置，在资源路径，dark目录中定义同名的资源，实现深色模式下的显示效果。
 
 方案二：
 

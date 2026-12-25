@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-stability-4
 title: 页面发生卡死，无法响应点击或侧滑操作
 breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 页面发生卡死，无法响应点击或侧滑操作
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-27
+scraped_at: 2026-12-26T07:53:15+08:00
+doc_updated_at: 2026-12-25
 content_hash: sha256:b7acc1768e71e1353f12a4b4491b31522b28434a2e75515316b2295197e95b70
 ---
 

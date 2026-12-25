@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-tr
 title: 沉浸式状态栏显示与避让异常问题定位
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 故障排查 > 沉浸式状态栏显示与避让异常问题定位
 category: harmonyos-faqs
-scraped_at: 2026-12-03T00:08:36+08:00
-doc_updated_at: 2026-12-02
-content_hash: sha256:7d6c13c57dd8c0abe138ebe8a6de694250be5d534b5fb49150f979c7864bd98f
+scraped_at: 2026-12-26T07:54:02+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:2eafc886e3a6a41d2e7ce3dfdb0c2ba91fd4ce39340be79bdf3b65fb2feed213
 ---
 
 ## 自由多窗模式关闭后状态栏与页面内容重叠
@@ -14,7 +14,7 @@ content_hash: sha256:7d6c13c57dd8c0abe138ebe8a6de694250be5d534b5fb49150f979c7864
 
 平板从自由多窗模式退出后，应用页面内容与状态栏有重叠。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/KnSwrHyuR7yfQpWG18isOg/zh-cn_image_0000002798798440.png?HW-CC-KV=V1&HW-CC-Date=20261202T160835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B7FEDE4E3E64319A74D9A50E5BD13B8CDC01533C7F37E4ABAAEEADF4531CD53 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/SX_VW5aiSvqcMD58kMbVbg/zh-cn_image_0000002798798440.png?HW-CC-KV=V1&HW-CC-Date=20261225T235402Z&HW-CC-Expire=31536000000&HW-CC-Sign=91FCD6737C89E121AD23CBAC0E9D7E7E19FD8D35926A825C57D5AE8506E415B1 "单击放大")
 
 ### 定位过程
 
@@ -181,7 +181,7 @@ struct TabsExample {
 
 如下图所示（左边是正常模式，右边是深色模式）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/HEqtnJ0aTcybbg7_Cq8n8g/zh-cn_image_0000002827358421.png?HW-CC-KV=V1&HW-CC-Date=20261202T160835Z&HW-CC-Expire=31536000000&HW-CC-Sign=701F828A7C105DC4E0EB60E066ED9FEBDA8E0012C11A73AA974F33B4C690C0C2 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/ysCug4QeQoeRjx7DIftvZg/zh-cn_image_0000002798638514.png?HW-CC-KV=V1&HW-CC-Date=20261202T160835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BAE870DF0B4F3835899DCD55CBE7C117B258207F39F056D941F9375B2B4B637 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/sDSLJ4HoS9e4NU-8BPqvPQ/zh-cn_image_0000002827358421.png?HW-CC-KV=V1&HW-CC-Date=20261225T235402Z&HW-CC-Expire=31536000000&HW-CC-Sign=D690A36ABCE8F3C5133F2A39D9FE3AA9164D0B89BF7D6B437ACDF0BB4B41BA3A "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/GvEN7xEyRuCTFKufXpInIA/zh-cn_image_0000002798638514.png?HW-CC-KV=V1&HW-CC-Date=20261225T235402Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F933B05734E372916BAF879CE8C827B51589CE086B01953E035F0C74AEBC4BF "单击放大")
 
 沉浸式布局下，若通过setWindowSystemBarProperties接口将状态栏图标颜色（statusBarContentColor）统一设为白色，切换到深色模式时顶部背景变为浅色，白色图标将看不清。
 
@@ -223,7 +223,7 @@ struct TabsExample {
 应用需要屏蔽深色模式，或者适配深色模式。
 
 * 屏蔽深色模式：在应用启动时或者在页面内，固定应用窗口为浅色模式。以启动时为例，在onCreate生命周期回调适配：参考[应用主动设置深浅色模式](../harmonyos-guides/ui-dark-light-color-adaptation.md#应用主动设置深浅色模式)。
-* 适配深色模式，在深色模式下，替换背景图为深色背景，或者设置状态栏为其他对比明显的颜色。参考[状态栏适配](../best-practices/bpta-dark-mode-adaptation.md#section1618831013284)。
+* 适配深色模式，在深色模式下，替换背景图为深色背景，或者设置状态栏为其他对比明显的颜色。参考[状态栏适配](../doccenter-ui-dev/bpta-dark-mode-adaptation.md#状态栏适配)。
 * 动态联动状态栏图标颜色：通过颜色资源定义深浅色背景，监听系统深浅色模式切换，在模式切换时手动调用[setWindowSystemBarProperties](../harmonyos-references/arkts-apis-window-window.md#setwindowsystembarproperties9)接口修改statusBarContentColor，使状态栏图标颜色随深浅色模式联动。参考[在深色模式切换下如何适配状态栏颜色](faqs-arkui-359.md)的方案思路，将其中修改statusBarColor调整为修改statusBarContentColor。
 
 ## 平板设备上打开应用时，不显示状态栏

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-purax-10
 title: 解决应用页面通过折叠屏展开出现自动放大的问题
 breadcrumb: FAQ > 多设备场景 > 手机 > Pura X常见问题 > 解决应用页面通过折叠屏展开出现自动放大的问题
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:53:48+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:05a9bd78e74865f1b5d33da5e73864cc5ee6326ae88992f3af38e28cb0f89d20
+scraped_at: 2026-12-26T07:53:13+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:c21001b1703e29d1584bd819796f83144ee8e1d3655b0b2f40eab84d4eff6917
 ---
 
 ## 问题现象
@@ -15,7 +15,7 @@ content_hash: sha256:05a9bd78e74865f1b5d33da5e73864cc5ee6326ae88992f3af38e28cb0f
 ## 背景知识
 
 * 本案例的图标列表主要通过[自适应布局](../best-practices/bpta-multi-device-adaptive-layout.md)的[均分能力](../best-practices/bpta-multi-device-adaptive-layout.md#均分能力)实现，均分能力是指容器组件尺寸发生变化时，增加或减小的空间均匀分配给容器组件内所有空白区域。通过将Row组件、Column组件或Flex组件的justifyContent属性设置为FlexAlign.SpaceEvenly，即子元素在父容器主轴方向等间距布局，相邻元素之间的间距、第一个元素与行首的间距、最后一个元素到行尾的间距都完全一样。
-* 图片列表主要通过响应式布局的[断点](../best-practices/bpta-multi-device-responsive-layout.md#section1532120147301)能力和[媒体查询](../best-practices/bpta-multi-device-responsive-layout.md#section1950102518311)实现。需要在windowStage.loadContent()页面加载后直接获取横向断点值，并通过window.on('windowSizeChange')监听窗口尺寸变化，自定义实现断点值的更新。
+* 图片列表主要通过响应式布局的[断点](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#断点)能力和[媒体查询](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#媒体查询)实现。需要在windowStage.loadContent()页面加载后直接获取横向断点值，并通过window.on('windowSizeChange')监听窗口尺寸变化，自定义实现断点值的更新。
 
 ## 解决方案
 

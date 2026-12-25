@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkweb-195
 title: Web组件的请求拦截接口使用场景总结
 breadcrumb: FAQ > 应用框架开发 > Web框架 > Web开发（ArkWeb） > Web组件的请求拦截接口使用场景总结
 category: harmonyos-faqs
-scraped_at: 2026-12-15T23:05:37+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:222ad2ad27cd781fd8069377c4dbba82a2d42d86da74e1a8186af47eb1362885
+scraped_at: 2026-12-26T07:54:31+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:aa3f8d5acb02714470440382931b2c9cc69e9ff6fa8dff57ee427d7ed444571c
 ---
 
 ## 问题现象
@@ -39,7 +39,7 @@ Web组件中onLoadIntercept、onInterceptRequest、WebSchemeHandler、onOverride
 * onInterceptRequest可拦截所有跳转请求并返回响应数据，但无法访问POST请求体（Body）内容，且不支持分片缓冲（buffer）类型数据获取。此类场景需改用[WebSchemeHandler](../harmonyos-references/arkts-apis-webview-webschemehandler.md)实现。onInterceptRequest常用于拦截请求进行本地资源替换，提升加载速度；解决本地资源跨域等问题。实现方式可参考：
   + 拦截请求进行本地资源替换，提升加载速度，参考文档：[资源拦截替换的JavaScript生成字节码缓存](../doccenter-app-quality/bpta-web-develop-optimization.md#资源拦截替换的javascript生成字节码缓存code-cache)。
   + 解决本地资源跨域问题，参考文档：[本地资源跨域问题解决方法#方法一](../harmonyos-guides/web-cross-origin.md#本地资源跨域问题解决方法)。
-* WebSchemeHandler用于拦截指定Scheme的请求，常用于处理代理请求、解决请求跨域问题，实现方式可参考文档：[远程请求跨域](../best-practices/bpta-cross-domain-solutions-for-web-pages.md#section1281615241211)。
+* WebSchemeHandler用于拦截指定Scheme的请求，常用于处理代理请求、解决请求跨域问题，实现方式可参考文档：[远程请求跨域](../doccenter-feature-dev/bpta-cross-domain-solutions-for-web-pages.md#远程请求跨域)。
 * onOverrideUrlLoading常用于页面内导航请求的拦截，判断是否阻止url加载。实现方式可参考接口文档中示例代码：[onOverrideUrlLoading#示例](../harmonyos-references/arkts-basic-components-web-events.md#onoverrideurlloading12)。
 
 ## 常见FAQ

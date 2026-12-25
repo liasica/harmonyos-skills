@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/access-control-
 title: 应用权限申请授权与设置检查常见问题
 breadcrumb: FAQ > 系统开发 > 安全 > 程序访问控制 > 常见问题 > 应用权限申请授权与设置检查常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:09:29+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:d77589080ff3a857e00f0b1e43ed4c2744d04ecbcfa38a12abcbeae42dc5c82d
+scraped_at: 2026-12-26T07:54:32+08:00
+doc_updated_at: 2026-12-25
+content_hash: sha256:11881af24e5dd0bc5f2f8a10cf7328b134b4027603bdcb49d82b2952aa6bcb77
 ---
 
 **Q：调用[requestPermissionsFromUser()](../harmonyos-references/js-apis-abilityaccessctrl.md#requestpermissionsfromuser9)接口申请相关权限，用户拒绝后，后续再调用requestPermissionsFromUser()接口不会弹出授权弹窗。当应用需要同时申请多个权限时，可以将多个权限放入一个数组一次性传入requestPermissionsFromUser()接口，返回结果中的authResults数组与传入的permissions数组按下标一一对应，通过authResults[i]即可判断permissions[i]的授权状态。应用在调用受权限保护的接口前，若未校验权限状态直接调用相关接口，可能导致应用异常。建议在页面加载时预检权限状态并提前降级UI，避免用户点击后才暴露权限缺失问题。**
@@ -451,3 +451,35 @@ struct PermissionManager {
   }
 }
 ```
+
+**Q：Stage模型下UIAbility在后台被回收重启后，如何保证用户已勾选的授权状态不丢失？**
+
+**A**：需要区分系统权限的授权状态与应用内自定义勾选状态两种情况。
+
+对于系统权限，授权状态由系统保存，应用重启后不会丢失，直接调用[checkAccessToken()](../harmonyos-references/js-apis-abilityaccessctrl.md#checkaccesstoken9)查询即可，无需自行保存。本地持久化一个granted=true不能替代实际授权状态；普通进程重启也不等于所有权限都被清空，一次性授权到期、用户撤销等情况需要重新查询。使用前的最小查询示例如下：
+
+```ts
+import { abilityAccessCtrl, bundleManager, Permissions } from '@kit.AbilityKit';
+
+// 查询指定权限是否已授权
+async function hasPermission(permission: Permissions): Promise<boolean> {
+  const info = await bundleManager.getBundleInfoForSelf(
+    bundleManager.BundleFlag.GET_BUNDLE_INFO_WITH_APPLICATION);
+  const state = await abilityAccessCtrl.createAtManager()
+    .checkAccessToken(info.appInfo.accessTokenId, permission);
+  return state === abilityAccessCtrl.GrantStatus.PERMISSION_GRANTED;
+}
+```
+
+进入功能后查询系统权限，已授权直接使用，未授权再按用户动作申请；本地只保存业务协议版本、引导完成状态等数据。若每次重启都弹框，先记录每次查询/申请的权限名和结果，排除权限名改变、重新安装以及重复调用申请入口的情况。
+
+对于应用内自定义勾选状态，应用重启后数据会丢失，需通过持久化机制保证恢复，可选用以下两种方案：
+
+* 方案一：通过[用户首选项](../harmonyos-guides/data-persistence-by-preferences.md)实现数据持久化。
+* 方案二：通过[PersistentStorage](../harmonyos-guides/arkts-persiststorage.md)持久化存储UI状态。
+
+推荐采用用户首选项（Preferences）作为主存储，配合[appRecovery](../harmonyos-references/js-apis-app-ability-apprecovery.md)实现后台自动保存：
+
+1. 用户勾选授权时，通过Preferences的putSync()写入并调用flush()落盘，数据存储在应用沙箱内，进程被杀后磁盘文件仍然存在。
+2. 应用重启后，在UIAbility的onWindowStageCreate（或页面aboutToAppear）中通过getSync()读取授权状态，恢复UI显示。
+3. 可选增强：在AbilityStage中调用appRecovery.enableAppRecovery()配置SAVE\_WHEN\_BACKGROUND标志，应用切入后台时自动触发onSaveState()保存关键状态；重启后在onCreate()中判断launchParam.launchReason是否为AbilityConstant.LaunchReason.APP\_RECOVERY，若为恢复场景则从want.parameters读取保存的状态。
