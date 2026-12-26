@@ -3,22 +3,22 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hmaf-function
 title: 通过Function组件拉起智能体
 breadcrumb: 指南 > AI > Agent Framework Kit（智能体框架服务） > 通过Function组件拉起智能体
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:45+08:00
+scraped_at: 2026-12-27T07:29:12+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:df707143e5ae97ca1e7c286c04b0526fcec6f735d1372651cea10514d5218609
+content_hash: sha256:1ec6a3a74459cfc000987eb9349ff2e4c7703e4f3a4cde20f76404ffae13924b
 ---
 
 ## 场景介绍
 
 * Function组件分为图标组件和按钮组件，无标题时默认显示图标组件，有标题时默认显示按钮组件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/QaITr5BgQfea_vdvnjnEvw/zh-cn_image_0000002812586388.png?HW-CC-KV=V1&HW-CC-Date=20261225T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=094E7F3FE90C469B11FDE8826F02CA28F9BCE07A791C693594638FE33CE52021)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/EKGYYByKT3GnjgmMx0hvmQ/zh-cn_image_0000002815579370.png?HW-CC-KV=V1&HW-CC-Date=20261226T232912Z&HW-CC-Expire=31536000000&HW-CC-Sign=D340CB9970316D8088624705F8582EA51486E51A8BD58394F98D6D486FE6CFDC)
 * Function图标组件效果：综合型入口。不带用户意图，可作为应用内智能体主入口。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Le3G5bNCQNyOQWbGkLPZHA/zh-cn_image_0000002812746394.png?HW-CC-KV=V1&HW-CC-Date=20261225T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A3EB8F6D49DEF1A09F83F0A044D8ACE2F6099C963060EFD55B857CA6E89F19E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/4kq43w8tQnamHJvEiKH5Ng/zh-cn_image_0000002843859113.png?HW-CC-KV=V1&HW-CC-Date=20261226T232912Z&HW-CC-Expire=31536000000&HW-CC-Sign=864D3CDEB82648F3FBBB4E33AEDB5917A42DC0334DA8B4ED5EE61A5AD4E7188C)
 * Function按钮组件：允许应用自定义功能描述的组件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/p0YEz7ooTfuWi0pQscUalA/zh-cn_image_0000002840746235.png?HW-CC-KV=V1&HW-CC-Date=20261225T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8631AC5E255E059BC91E8D1628AD430B03A4E7E16D5D0DA8CE8C85F43A959D1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/0RR85JUbTXCsfS8eNNSEhA/zh-cn_image_0000002843779133.png?HW-CC-KV=V1&HW-CC-Date=20261226T232912Z&HW-CC-Expire=31536000000&HW-CC-Sign=2686A1FDC3D57EEB5BD3D77A0A64F15A41CE826B750EC90A5D819D5EFA4BF022)
 
 ## 开发前准备
 

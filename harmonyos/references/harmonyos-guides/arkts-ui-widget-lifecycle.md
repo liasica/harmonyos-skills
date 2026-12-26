@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: 管理ArkTS卡片生命周期
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > 管理ArkTS卡片生命周期
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:26+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:62db96961b9bfb31892cdd64ac8f7c7116f69f996f5ca50fc930e752bc93c9ce
+scraped_at: 2026-12-27T07:28:00+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:c8edd570b5be28fcbcabe3b77db42d824449e2b2a1789b9e7cee7b3c248eb474
 ---
 
 创建ArkTS卡片，需实现[FormExtensionAbility](../harmonyos-references/js-apis-app-form-formextensionability.md)生命周期接口。
 
-1. 在EntryFormAbility.ets中，导入相关模块。
+1. 在EntryFormAbility.ts中，导入相关模块。
 
    ```typescript
    // entry/src/main/ets/entryformability/EntryFormAbility.ts
@@ -19,7 +19,7 @@ content_hash: sha256:62db96961b9bfb31892cdd64ac8f7c7116f69f996f5ca50fc930e752bc9
    import { BusinessError } from '@kit.BasicServicesKit';
    import { hilog } from '@kit.PerformanceAnalysisKit';
    ```
-2. 在EntryFormAbility.ets中，实现[FormExtensionAbility](../harmonyos-references/js-apis-app-form-formextensionability.md)生命周期接口，其中在onAddForm的入参[want](../harmonyos-references/js-apis-app-ability-want.md)中可以通过[FormParam](../harmonyos-references/js-apis-app-form-forminfo.md#formparam)取出卡片的相关信息。
+2. 在EntryFormAbility.ts中，实现[FormExtensionAbility](../harmonyos-references/js-apis-app-form-formextensionability.md)生命周期接口，其中在onAddForm的入参[want](../harmonyos-references/js-apis-app-ability-want.md)中可以通过[FormParam](../harmonyos-references/js-apis-app-form-forminfo.md#formparam)取出卡片的相关信息。
 
    ```typescript
    // entry/src/main/ets/entryformability/EntryFormAbility.ts

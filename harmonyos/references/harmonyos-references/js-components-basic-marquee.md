@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: marquee
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 基础组件 > marquee
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:37+08:00
+scraped_at: 2026-12-27T07:30:49+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:37afaacc53957fbdabee8dc6be45e886f473b510c4194e109c7881d289844847
+content_hash: sha256:07d4663818a399dbf04e2a49ad6f7589a0c120990f134b1a038a3fcad586cfea
 ---
 
 **说明** 
@@ -144,4 +144,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/QFF9X21vTf-YlU7cFx0w9g/zh-cn_image_0000002812587496.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000236Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FA92EA52EA18BBD9208F21391CA7B595F3BB6AE4C7E56BA584AEA23E6993D2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ga_HVo1xTBS9p5Y166KN_w/zh-cn_image_0000002815580466.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233048Z&HW-CC-Expire=31536000000&HW-CC-Sign=05234861D8973905606D02FF20E62CFDC1F4730569873675510B06CAD72899E2)

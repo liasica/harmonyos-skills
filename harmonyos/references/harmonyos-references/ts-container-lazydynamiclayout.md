@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: LazyDynamicLayout
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > LazyDynamicLayout
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:15+08:00
+scraped_at: 2026-12-27T07:30:33+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:f16925a94752b976fb9f760025cc91f1000bf2a5167d3235342028baec94b4f4
+content_hash: sha256:274aa04c0c09b102b2585ffaf25730a2c3df479f99a3743e8655ab268b30129c
 ---
 
 该组件用于实现支持懒加载的动态布局容器，支持开发者自定义布局算法。适用于在可滚动组件中展示大量子组件的场景，通过按需加载和布局可视区域内的子组件，减少首帧渲染时间和内存开销。
@@ -443,4 +443,4 @@ export class MyDataSource<T> extends BasicDataSource<T> {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/P0X8VpXmSZ-_F-tY2Vbo9A/zh-cn_image_0000002840626755.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000215Z&HW-CC-Expire=31536000000&HW-CC-Sign=046EEC9CE18DEB1E1F1E91A191896211EB72DF780902EB7BA7A8105D11D7650D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/eTvJ4Mq0RKmsp48Mz6N_KA/zh-cn_image_0000002815739846.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233032Z&HW-CC-Expire=31536000000&HW-CC-Sign=F19AEBA09C676C892DD1E1F04611BD235C4A5D3FC36B955C57C7A2C5A654B8ED)

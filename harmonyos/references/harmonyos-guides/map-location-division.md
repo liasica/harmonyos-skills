@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-location-
 title: 区划选择
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 地图Picker > 区划选择
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:36+08:00
+scraped_at: 2026-12-27T07:29:03+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:1b1db50cf9fe4fe1646e65d1c664c0e3f143058930c6ceb8dcb99976b69dab66
+content_hash: sha256:a35a6c0b25fb4705f287d8693606bb7033b70e67a8a2d1790314c87482d89b9f
 ---
 
 ## 场景介绍
@@ -22,19 +22,19 @@ content_hash: sha256:1b1db50cf9fe4fe1646e65d1c664c0e3f143058930c6ceb8dcb99976b69
 
 **图1** 选择国家
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/uIpnxLj8RBy6AUqhmAZGRQ/zh-cn_image_0000002840626037.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000036Z&HW-CC-Expire=31536000000&HW-CC-Sign=65DCEDDAC4A6E88BBDC6D3DCAE9797C370D653F1C7D1F1AA5CE30A94E9921AAE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/BFQ8wQAET3aKAiE6i2gPBg/zh-cn_image_0000002815739134.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232902Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4AC607406EE9831EA6A423E67D6676879A214577435D59D985B5814D751BC48 "单击放大")
 
 **图2** 选择省市
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/I29426WUQ-OCrZJXUixGqQ/zh-cn_image_0000002812586182.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000036Z&HW-CC-Expire=31536000000&HW-CC-Sign=40ADC3950E65E31A8CD6F8C63ED64306713016DB8131DA38F4FEF735B293277F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/uloSz1qpQCG015N-d2mUbQ/zh-cn_image_0000002815579164.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232902Z&HW-CC-Expire=31536000000&HW-CC-Sign=866C4B495A50F64531B23DA0AA679F19F1B995FB2140B9D824061C382ADC2CA8 "单击放大")
 
 **图3** 搜索地区
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/_nb-2vHWT7eqztSFCrbtkg/zh-cn_image_0000002812746186.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000036Z&HW-CC-Expire=31536000000&HW-CC-Sign=48ABD428987FFD4BFD65BF0DE67D1B3FDAC8002D6A622F2D57DA460937A82476 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/5D7hew_dQFS5ODvlJ1wBoQ/zh-cn_image_0000002843858907.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232902Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD23D9B288F3366AB8375AD9AD4BC4B4832BB1F76ACFA53A7111649543DDC14A "单击放大")
 
 **图4** 子窗拉起区划控件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/1laeo9q7SaGD98jBXQVZew/zh-cn_image_0000002840746029.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000036Z&HW-CC-Expire=31536000000&HW-CC-Sign=8975DD25BF2659EBEF81BDE764C1ED27A297F1CF9E38E4818A6E5D4C557498E2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/VuCPfINHRtuRDukscdyPBA/zh-cn_image_0000002843778927.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232902Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2EBFD539E4A33362B24783F9DE55E0550F36F1AF8FE1D0CB0EBF60FF34787C3 "单击放大")
 
 ## 约束与限制
 

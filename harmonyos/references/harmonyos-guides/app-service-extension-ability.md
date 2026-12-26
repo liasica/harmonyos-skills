@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-service-e
 title: 使用AppServiceExtensionAbility组件实现后台服务
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用模型 > 应用组件 > ExtensionAbility组件 > 使用AppServiceExtensionAbility组件实现后台服务
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:08+08:00
+scraped_at: 2026-12-27T07:27:33+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:47c90513a352471d232e9ef1b680a80dc0e96240f15052ae086f1fe3d8a74af1
+content_hash: sha256:f57c3520e84fbb43f51cf8d45b7f146d4c11b8b4f17f16921c60f54947798fb5
 ---
 
 ## 概述
@@ -60,7 +60,7 @@ AppServiceExtensionAbility组件当前仅支持2in1设备。
 1. 在工程Module对应的ets目录下，右键选择“New > Directory”，新建一个目录并命名为myappserviceextability。
 2. 在myappserviceextability目录，右键选择“New > ArkTS File”，新建一个文件并命名为MyAppServiceExtAbility.ets。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/76PK50uwQ_ytidstvNjJ5Q/zh-cn_image_0000002840743951.png?HW-CC-KV=V1&HW-CC-Date=20261224T235908Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1D022B886770A80303DDDDA5BEFCD88A993E05976B79C6B0569613FE914FE3F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/PuNQ-RU8QiOKOvdsBaQcAg/zh-cn_image_0000002843776849.png?HW-CC-KV=V1&HW-CC-Date=20261226T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3C106D205B7BA72CE4C25E82539216112BD18D73E9483168E0D0CBF770B4B00)
 
    其目录结构如下所示：
 

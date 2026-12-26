@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/remote-commun
 title: 基于TracingConfiguration实现性能维测
 breadcrumb: 指南 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > 提升HTTP传输性能 > 基于TracingConfiguration实现性能维测
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:52+08:00
+scraped_at: 2026-12-27T07:28:19+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:e8e2d4ee72ae838af4cf7407333c4440dd717297cea36ba55ca6e0b039ac4e2f
+content_hash: sha256:0c6728a2d03420475ef0cf304f19b9e91c70947ad883c58489eb184ae2bface4
 ---
 
 ## 约束与限制
@@ -86,7 +86,7 @@ content_hash: sha256:e8e2d4ee72ae838af4cf7407333c4440dd717297cea36ba55ca6e0b039a
 
 下面，我们将通过图片、时间线及一段示例代码，详细解析请求过程中的关键时间点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/qoFFqR3aQHSFmdyGkUgkUw/zh-cn_image_0000002840745295.png?HW-CC-KV=V1&HW-CC-Date=20261224T235952Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B8DE354BF7B8E87AB5D1C524C764AF7ABB9AC53C997D47BC8CE5B1CBE529861)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/eWQnffkzSmOAAf_1v4JrkA/zh-cn_image_0000002815578432.png?HW-CC-KV=V1&HW-CC-Date=20261226T232818Z&HW-CC-Expire=31536000000&HW-CC-Sign=C364405FE7C33BA0D9D1897E0CACE1A449C99465A481DD5627C3170B7BC93D28)
 
 从图中可以看到HTTP请求过程的基本过程，并且有一些关键的时间点，下面将以时间线的方式对其进行说明：
 

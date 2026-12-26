@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-l
 title: 应用生命周期概述
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用生命周期 > 应用生命周期概述
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:08+08:00
+scraped_at: 2026-12-27T07:27:33+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:7b6a5f5c00c4fb41a8b7cbdd2df96ab7e965632b4cde697c1b24fc1042515b25
+content_hash: sha256:392dd3b1f9873365cf6b9cd701903ebb67747506f800e1b3a4f18e18fde93266
 ---
 
 ## 概述
@@ -20,12 +20,12 @@ content_hash: sha256:7b6a5f5c00c4fb41a8b7cbdd2df96ab7e965632b4cde697c1b24fc10425
 
   当应用的首个进程创建时，意味着应用的启动；当应用的所有进程结束时，则意味着应用退出（具体关联见下图）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/-IzkbQ9hTeOwITvwyq5MUA/zh-cn_image_0000002812584114.png?HW-CC-KV=V1&HW-CC-Date=20261224T235908Z&HW-CC-Expire=31536000000&HW-CC-Sign=8072009C2F27DF44DFF612EC976CD0CBA4510AE54F8E642B5920B50869B3FF97)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/WN-1HPlzTFu_Yn-IgyF5rg/zh-cn_image_0000002815577096.png?HW-CC-KV=V1&HW-CC-Date=20261226T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EBF5A7E0F39E5BE7B824DEC4FCA127262560F7E981FE5BCFFB8F14296575963)
 * 应用进程生命周期与UIAbility组件的关系
 
   应用进程的生命周期直接制约并影响着UIAbility组件的生命周期（具体关联见下图）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/VpHr3vs6SC-rhWq3rBi8Ww/zh-cn_image_0000002812744116.png?HW-CC-KV=V1&HW-CC-Date=20261224T235908Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2F2DE2120F458F74F848E515E258273BE2547DAD87DE19277F3EA3781F5A9F2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/T8YOG8ODQIaYsBt3Q667VQ/zh-cn_image_0000002843856839.png?HW-CC-KV=V1&HW-CC-Date=20261226T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=46C0083B873FBB4969E96CAA3DD34D6DBEA54260536F22303DC547419FFFCDDD)
 
   [UIAbility组件生命周期](uiability-lifecycle.md)的前后台回调与进程的前后台状态密切相关，但二者并非完全等同：
 

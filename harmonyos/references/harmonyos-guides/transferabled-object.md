@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/transferabled
 title: Transferable对象 (NativeBinding对象)
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS并发 > 并发线程间通信 > 线程间通信对象 > Transferable对象 (NativeBinding对象)
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:13+08:00
+scraped_at: 2026-12-27T07:27:38+08:00
 doc_updated_at: 2026-12-24
-content_hash: sha256:1ecb95ac6f08cf957ed4deea653b2133542d76c21b7a3317d9e40b213753eaa1
+content_hash: sha256:5bb6370d2817dc899a225a07c576ec02f6e6fa053db1ccd8b011f446b9447b58
 ---
 
 Transferable对象，也称为NativeBinding对象，是指绑定C++对象的JS对象，其主要功能由C++提供，JS对象壳则分配在虚拟机的本地堆（LocalHeap）中。跨线程传输时复用同一个C++对象，相比JS对象的拷贝模式，传输效率更高。因此，可共享或转移的NativeBinding对象被称为Transferable对象。开发者可以自定义Transferable对象，详细示例请参考[自定义Native Transferable对象的多线程操作场景](napi-coerce-to-native-binding-object.md)。
@@ -14,7 +14,7 @@ Transferable对象，也称为NativeBinding对象，是指绑定C++对象的JS�
 
 如果C++实现能够确保线程安全性，则NativeBinding对象的C++部分支持跨线程共享。NativeBinding对象跨线程传输后，只需重新创建JS壳即可桥接到同一个C++对象上，实现C++对象的共享。通信过程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/eIiH-P-9RF6LdMtUlnXO2w/zh-cn_image_0000002812744172.png?HW-CC-KV=V1&HW-CC-Date=20261224T235913Z&HW-CC-Expire=31536000000&HW-CC-Sign=67F4B30801CD072F41324FD2D5C2DE98651AAAE5A5B456F2CEDE73FFE27DDF3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/52ZxUZDfRW2Eskiq6CmQ_A/zh-cn_image_0000002843856895.png?HW-CC-KV=V1&HW-CC-Date=20261226T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=74F3AA5C77A9CA94167E6EB8E5F1256AA21D54A52321E5DD8E9263863409C778)
 
 常见的共享模式NativeBinding对象包括：应用上下文（[ApplicationContext](../harmonyos-references/js-apis-inner-application-applicationcontext.md)）等Context类型对象。这些上下文对象封装了应用程序组件的上下文信息，提供了访问系统服务和资源的能力，使得应用程序组件可以与系统进行交互。获取Context信息的方法可以参考[获取上下文信息](application-context-stage.md)。跨线程共享使用上下文的示例可参考[使用TaskPool进行频繁数据库操作](batch-database-operations-guide.md#使用taskpool进行频繁数据库操作)。
 
@@ -22,7 +22,7 @@ Transferable对象，也称为NativeBinding对象，是指绑定C++对象的JS�
 
 如果C++实现包含数据且无法保证线程安全性，则NativeBinding对象的C++部分需要采用转移方式传输。NativeBinding对象跨线程传输后，重新创建JS壳可桥接到C++对象上，但需移除原JS壳与C++对象的绑定关系。通信过程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/bnli8O3LTxqym3ZvDp3GRg/zh-cn_image_0000002840744015.png?HW-CC-KV=V1&HW-CC-Date=20261224T235913Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8D1260AF88F175A33857BFF77E51B039A4C8BDA00EB6A68EA3C09109AD6D122)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/y_N00KzlQZaDx7sQ6g5_Uw/zh-cn_image_0000002843776913.png?HW-CC-KV=V1&HW-CC-Date=20261226T232738Z&HW-CC-Expire=31536000000&HW-CC-Sign=A00EBC4C03BC1564171EC924F2088522AB5872AFBB82FD031B073C0622496C03)
 
 常见的转移模式NativeBinding对象包括[PixelMap](../harmonyos-references/arkts-apis-image-pixelmap.md)对象，它可以读取或写入图像数据，获取图像信息，常用于显示图片。
 

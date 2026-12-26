@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.data.uniformTypeDescriptor (标准化数据定义与描述)"
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > ArkTS API > @ohos.data.uniformTypeDescriptor (标准化数据定义与描述)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:00+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:dac20411ff434a38c91107562e5c1b19d625a42169271404c1d24821a0132bdc
+scraped_at: 2026-12-27T07:30:09+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:2d77f5841b615ecd57a6dd9a9baf14c20da3bbcace460f24c550926df5113c7b
 ---
 
 本模块对标准化数据类型进行了抽象定义与描述，用于统一表示和管理各类数据类型的层级与归属关系（如JPEG归属于IMAGE、IMAGE归属于MEDIA等），便于跨模块/跨应用的一致化数据交互。详细设计原理参见[UTD预置列表](../harmonyos-guides/uniform-data-type-list.md)。
@@ -264,6 +264,7 @@ belongsTo(type: string): boolean
 **示例：**
 
 ```ts
+ // Index.ets
 import { uniformTypeDescriptor } from '@kit.ArkData';
 import { BusinessError } from '@kit.BasicServicesKit';
 
@@ -318,6 +319,7 @@ isLowerLevelType(type: string): boolean
 **示例：**
 
 ```ts
+ // Index.ets
 import { uniformTypeDescriptor } from '@kit.ArkData';
 import { BusinessError } from '@kit.BasicServicesKit';
 
@@ -371,6 +373,7 @@ isHigherLevelType(type: string): boolean
 **示例：**
 
 ```ts
+ // Index.ets
 import { uniformTypeDescriptor } from '@kit.ArkData';
 import { BusinessError } from '@kit.BasicServicesKit';
 

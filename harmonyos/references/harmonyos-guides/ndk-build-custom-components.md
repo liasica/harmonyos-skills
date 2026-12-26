@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-build-cus
 title: 构建自定义组件
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (基于NDK构建UI) > 使用自定义能力 > 构建自定义组件
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:27+08:00
+scraped_at: 2026-12-27T07:27:51+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2ccfb17844323a08cd2d32c8eb4983457b087f5c8b12832d1015736d61c320a6
+content_hash: sha256:38d1e14f7169163c9cca3cdf91cb975fa511f6bce65721d2c6f6c382bc0c6eba
 ---
 
 ArkUI开发框架在NDK接口提供了自定义UI组件的能力，这些能力包括自定义测算，自定义布局和自定义绘制。开发者通过注册相关自定义回调事件接入ArkUI开发框架的布局渲染流程，这些事件需要使用[registerNodeCustomEvent](../harmonyos-references/capi-arkui-nativemodule-arkui-nativenodeapi-1.md#registernodecustomevent)来进行声明，并通过[addNodeCustomEventReceiver](../harmonyos-references/capi-arkui-nativemodule-arkui-nativenodeapi-1.md#addnodecustomeventreceiver)函数添加组件自定义事件的监听器，在该监听器的回调函数中处理相关自定义测算，自定义布局和自定义绘制逻辑。
@@ -24,7 +24,7 @@ ArkUI开发框架在NDK接口提供了自定义UI组件的能力，这些能力�
 
 **图1** 自定义容器组件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/U8SRv7nISOySJOAdABVc-w/zh-cn_image_0000002840624841.png?HW-CC-KV=V1&HW-CC-Date=20261224T235926Z&HW-CC-Expire=31536000000&HW-CC-Sign=09694098F47D9300A8C5F4D0B24BB100EFB0DC0194AC965CFBDAEF681E45768A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/_ZFvNB5hSWyKwUyeCQ5o-A/zh-cn_image_0000002843857713.png?HW-CC-KV=V1&HW-CC-Date=20261226T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=74A62F6EE6B3A6BF3D567EB62227514BAB4E69C90882704676528D9FD89F2EEA)
 
 1. 按照[接入ArkTS页面](ndk-access-the-arkts-page.md)创建前置工程。
 2. 创建自定义容器组件封装对象。
@@ -266,7 +266,7 @@ ArkUI开发框架在NDK接口提供了自定义UI组件的能力，这些能力�
 
 **图2** 自定义绘制组件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/hfwS6G6vRqiNG6qyqsZviw/zh-cn_image_0000002812584988.png?HW-CC-KV=V1&HW-CC-Date=20261224T235926Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED39ECE1457A9C7DF77D19E8A865E8C58760A7EB6F40684E5BF12FDD5C44CBDB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/iS96U55fSKefItV3Ip1xmA/zh-cn_image_0000002843777731.png?HW-CC-KV=V1&HW-CC-Date=20261226T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=B51100C8A723F9D603075C9797806E0C6E84DE9A14EEA9205714F29151D4474A)
 
 1. 按照[自定义布局容器](ndk-build-custom-components.md#自定义布局容器)章节准备前置工程。
 2. 创建自定义绘制组件封装对象。
@@ -481,7 +481,7 @@ ArkUI开发框架在NDK接口提供了自定义UI组件的能力，这些能力�
 
 **图3** 不规则网格布局效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/kWEmQxjSQDODKtIZB2_PWQ/zh-cn_image_0000002812744990.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235926Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0B3FE1888136654B0CF0F929AD3A52E8EE205B69DFFC4098BE8096F4D9FB175)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/0ahJFnmnTR65Sbxb-xN73w/zh-cn_image_0000002815737942.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=443D318A0CF0531EFB05CE3C494327E102DB554A9C655F8C93952633BF130956)
 
 1. 按照[自定义布局容器](ndk-build-custom-components.md#自定义布局容器)章节准备前置工程。
 2. 创建不规则网格布局容器组件封装对象。

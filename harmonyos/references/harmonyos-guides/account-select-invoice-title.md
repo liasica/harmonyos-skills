@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-selec
 title: 获取发票抬头
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 获取华为账号用户信息 > 获取发票抬头
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:22+08:00
+scraped_at: 2026-12-27T07:28:48+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:19543737774777da6d79c15c212fc40676c93096de1a88b07c5f9a914f21a04a
+content_hash: sha256:1688099b3c9bfc3c3d93f1cc0020726e82a2852a5d27eee7ef87acd048586e25
 ---
 
 ## 场景介绍
 
 当应用需要获取用户发票抬头时，可使用Account Kit提供的发票助手能力，打开发票抬头选择页面，帮助用户快速选择或管理发票抬头。以下对Account Kit提供的发票助手能力进行介绍，获取发票抬头功能还可使用场景化控件[选择发票抬头Button](scenario-fusion-button-invoice-title.md)进行实现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/bGnymRLIT3KBzdyEuJnv1A/zh-cn_image_0000002812745874.png?HW-CC-KV=V1&HW-CC-Date=20261225T000022Z&HW-CC-Expire=31536000000&HW-CC-Sign=A95025B836B5379FF7CCF6133726FDA8E4B15F3661FE13774CE5E85DEB377D5E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/Nn5Ysa27SxO1-GlRArXiXg/zh-cn_image_0000002815738824.png?HW-CC-KV=V1&HW-CC-Date=20261226T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE52B2B234615E0E250EE5CEE69BA6D07AAB21F044B9B8AA10A7F8DF6D29305B "单击放大")
 
 ## 约束与限制
 
@@ -20,7 +20,7 @@ Wearable、TV设备暂不支持使用获取发票抬头功能。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/cYYHeBAXQV2DTmuRLS1gYw/zh-cn_image_0000002840745717.png?HW-CC-KV=V1&HW-CC-Date=20261225T000022Z&HW-CC-Expire=31536000000&HW-CC-Sign=006EA9F7A2CC3DFF81FFA5F98AFE0F43095B9C63B18A9BE588369B513A061D37)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/M7vtHLuVRD6GZXIsZ9cF_A/zh-cn_image_0000002815578854.png?HW-CC-KV=V1&HW-CC-Date=20261226T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B170C59369C0C725B22889F8AB41C7FBFCAFDCABD3C8232FC7D6124F6623A71)
 
 流程说明：
 

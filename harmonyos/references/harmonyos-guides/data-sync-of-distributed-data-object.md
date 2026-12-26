@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-sync-of-
 title: 分布式数据对象跨设备数据同步 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 同应用跨设备数据同步（分布式） > 分布式数据对象跨设备数据同步 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:11+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:27d48eb6d4f2a7f709f7ee45756f4acb40999678b511a9c1c698b83a6ec0bb86
+scraped_at: 2026-12-27T07:27:36+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:36132ae24706417b3fb4fc57f48ea8439d421f866b250aafcc30f4580d342600
 ---
 
 ## 场景介绍
@@ -16,7 +16,7 @@ content_hash: sha256:27d48eb6d4f2a7f709f7ee45756f4acb40999678b511a9c1c698b83a6ec
 
 分布式数据对象即实现了对“变量”的“全局”访问。向应用开发者提供内存对象的创建、查询、删除、修改、订阅等基本数据对象的管理能力，同时具备分布式能力。为开发者在分布式应用场景下提供简单易用的JS接口，轻松实现多设备间同应用的数据协同，同时设备间可以监听对象的状态和数据变更。满足超级终端场景下，相同应用多设备间的数据对象协同需求。与传统方式相比，分布式数据对象大大减少了开发者的工作量。
 
-目前分布式数据对象只能在[跨端迁移](../best-practices/bpta-continue-data.md#section1842122135815)和[通过跨设备Call调用实现多端协同](uiability-cross-device-interaction.md)的场景中使用。
+目前分布式数据对象只能在[跨端迁移](../doccenter-advanced-features/bpta-continue-data.md#section1842122135815)和[通过跨设备Call调用实现多端协同](uiability-cross-device-interaction.md)的场景中使用。
 
 ## 基本概念
 
@@ -33,7 +33,7 @@ content_hash: sha256:27d48eb6d4f2a7f709f7ee45756f4acb40999678b511a9c1c698b83a6ec
 
 **图1** 分布式数据对象运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/vHMXnqLbTvG5Lb4Fo3_QIw/zh-cn_image_0000002812584158.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235911Z&HW-CC-Expire=31536000000&HW-CC-Sign=F44D1F0944E63C25FAAA49BED2941CA6C5291D5F8347153C2B9153D83229F469)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/F1kAAcRwQXC70f3CsrVqwQ/zh-cn_image_0000002815577140.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232736Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8210DD548F62257E8F86785BF8C328F45BBC574F6803778C9215C6712460B21)
 
 分布式数据对象生长在分布式内存数据库之上，在分布式内存数据库上进行了JS对象型的封装，能像操作本地变量一样操作分布式数据对象，数据的跨设备同步由系统自动完成。
 
@@ -51,7 +51,7 @@ content_hash: sha256:27d48eb6d4f2a7f709f7ee45756f4acb40999678b511a9c1c698b83a6ec
 
 **图2** 对象的同步关系
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/d9kEl5JQQuiW9sKbbG-0yw/zh-cn_image_0000002812744160.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235911Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F0052BDEBE46205ED9361DF79A16E06FF0CE41FAB3E3CFD5EC54A91C453452C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/8-kJ2fDeSrKochJQntfLWw/zh-cn_image_0000002843856883.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232736Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC8A3F77BBF7650E5E8D13445851AA29FA67A96FBBCB6482B3704B8EDB533EBE)
 
 一个同步关系中，一个设备只能有一个对象加入。比如上图中，设备A的“分布式数据对象1”已经加入了session1的同步关系，所以设备A的“分布式数据对象2”就加入失败了。
 
@@ -78,7 +78,7 @@ dataObject['parents']['mom'] = "amy"; // 不支持的修改
 
 **图3** 数据同步视图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/g9jngCvlTbGDCdzUjhtgQw/zh-cn_image_0000002840744003.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235911Z&HW-CC-Expire=31536000000&HW-CC-Sign=596C16C73568FBEFD6D645CA0A9CF371BF2E621461206C9069996DE0F2149742)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/bqQDhdC2T8-V93t3HqF9Uw/zh-cn_image_0000002843776901.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232736Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C67E3E05EDC816FAF72D116D6458678308D837AFFACF391C92EF4B31DF0E56B)
 
 ### 对象持久化缓存机制
 
@@ -99,7 +99,7 @@ dataObject['parents']['mom'] = "amy"; // 不支持的修改
 
 ## 约束限制
 
-* 目前分布式数据对象只能在[跨端迁移](../best-practices/bpta-continue-data.md#section1842122135815)和[通过跨设备Call调用实现多端协同](uiability-cross-device-interaction.md)的场景中使用。跨端迁移场景下，每个分布式数据对象大小不超过150KB；多端协同场景下，每个分布式数据对象大小不超过500KB。
+* 目前分布式数据对象只能在[跨端迁移](../doccenter-advanced-features/bpta-continue-data.md#section1842122135815)和[通过跨设备Call调用实现多端协同](uiability-cross-device-interaction.md)的场景中使用。跨端迁移场景下，每个分布式数据对象大小不超过150KB；多端协同场景下，每个分布式数据对象大小不超过500KB。
 * 分布式数据对象的数据同步发生在同一个应用程序下，且同sessionId之间。
 * 设备A修改1KB数据，设备B收到变更通知，50ms内完成。
 * 单个应用程序最多只能创建16个分布式数据对象实例。
@@ -154,7 +154,7 @@ dataObject['parents']['mom'] = "amy"; // 不支持的修改
 
 * 跨端迁移时，在迁移发起端调用setSessionId接口设置同步的sessionId后，必须再调用save接口保存数据到接收端。跨端迁移过程中save接口仅在首次调用时数据可以同步到接收端（原理是：首次从发起端设备获取数据后迁移任务即已完成，后续数据以接收端设备为准，不需要再同步）。
 * 在应用迁移启动时，无论是冷启动还是热启动，都会在执行完onCreate()/onNewWant()后，触发[onWindowStageRestore()](../harmonyos-references/js-apis-app-ability-uiability.md#onwindowstagerestore)生命周期函数，不执行[onWindowStageCreate()](../harmonyos-references/js-apis-app-ability-uiability.md#onwindowstagecreate)生命周期函数。开发者如果在onWindowStageCreate()中进行了一些应用启动时必要的初始化，那么迁移后需要在onWindowStageRestore()中执行同样的初始化操作，避免应用异常。
-* 跨端迁移需要配置continuable标签，详见[应用接续开发步骤](../best-practices/bpta-continue-cast.md#section49581955132610)。
+* 跨端迁移需要配置continuable标签，详见[应用接续开发步骤](../doccenter-advanced-features/bpta-continue-cast.md#section49581955132610)。
 * wantParam中的"sessionId"字段可能被其他服务占用，建议自定义一个key存取sessionId。
 * 可以使用资产类型记录资产附件（文件、图片、视频等类型文件）的相关信息，迁移资产类型数据时，对应的资产附件会一起迁移到对端。
 * 接收端需要将业务数据的初始值设置为undefined，才能恢复发起端保存的数据，否则接收端的数据会覆盖同步到发起端。如果是资产数据，需要将资产数据的各个属性设置为空字符串而不是将整个资产数据设置为undefined。

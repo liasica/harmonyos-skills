@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: 根据卡片状态刷新不同内容
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片提供方开发指导 > ArkTS卡片页面刷新 > 根据卡片状态刷新不同内容
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:27+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:85f2cc7486f22053d08de98a623a59c8e467160158b2d2cb8e1ee4f6b6236d6d
+scraped_at: 2026-12-27T07:28:00+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:b2660e9b82f400d3d75ed6d67b7dd54cebc36e1c5862cdfaa53728854e527328
 ---
 
-相同的卡片可以添加到桌面上实现不同的功能，比如添加两张桌面的卡片，一张显示杭州的天气，一张显示北京的天气，设置每天早上10:30触发定时刷新，卡片需要感知当前的配置是杭州还是北京，然后将对应城市的天气信息刷新到卡片上，以下示例介绍了如何根据卡片的状态动态选择需要刷新的内容。
+相同的卡片可以添加到桌面上实现不同的功能，比如添加两张桌面的卡片，一张显示杭州的天气，一张显示北京的天气，设置每天早上10:30触发定点刷新，卡片需要感知当前的配置是杭州还是北京，然后将对应城市的天气信息刷新到卡片上，以下示例介绍了如何根据卡片的状态动态选择需要刷新的内容。
 
-* 卡片配置文件：配置每隔30分钟自动刷新。
+* 卡片配置文件：设置每天早上10:30触发定点刷新。
 
   ```json
   {
@@ -251,4 +251,4 @@ content_hash: sha256:85f2cc7486f22053d08de98a623a59c8e467160158b2d2cb8e1ee4f6b62
 
 **说明** 
 
-通过本地数据库进行卡片信息的持久化时，建议先在[**onAddForm**](../harmonyos-references/js-apis-app-form-formextensionability.md#formextensionabilityonaddform)生命周期进行卡片信息持久化；同时需要在卡片销毁(**[onRemoveForm](../harmonyos-references/js-apis-app-form-formextensionability.md#formextensionabilityonremoveform)**)时删除当前卡片存储的持久化信息，避免反复添加删除卡片导致数据库文件持续变大。
+通过本地数据库进行卡片信息的持久化时，建议先在[FormExtensionAbility.onAddForm](../harmonyos-references/js-apis-app-form-formextensionability.md#formextensionabilityonaddform)生命周期进行卡片信息持久化；同时需要在卡片销毁[FormExtensionAbility.onRemoveForm](../harmonyos-references/js-apis-app-form-formextensionability.md#formextensionabilityonremoveform)时删除当前卡片存储的持久化信息，避免反复添加删除卡片导致数据库文件持续变大。

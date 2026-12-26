@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/onlineauthent
 title: 概述
 breadcrumb: 指南 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > 免密认证 > 通行密钥 > 概述
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:46+08:00
+scraped_at: 2026-12-27T07:28:11+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:11b06049285041276db14a37e69ea6b0343458beb18d16191873c5855638df86
+content_hash: sha256:8d60277da40c44a8999b47e59ad7408123d605b248a40a594af5b9f9c6563ba6
 ---
 
 通行密钥（Passkey）是基于[FIDO2标准协议](https://fidoalliance.org/passkeys/)（见[网站链接免责声明](onlineauthentication-website-disclaimer.md)）实现的一种简单又安全的登录方式。借用通行密钥，用户可使用指纹、人脸或手机解锁PIN码登录应用或网页。相较于传统密码，通行密钥具有更便捷、安全的优势。更多关于FIDO的背景知识，可以参见[FIDO规范介绍](https://fidoalliance.org/specifications-overview/)（见[网站链接免责声明](onlineauthentication-website-disclaimer.md)）。
@@ -24,19 +24,19 @@ content_hash: sha256:11b06049285041276db14a37e69ea6b0343458beb18d16191873c585563
 
 需要提供方便、快速、安全的本地应用或网页登录方式时，可以使用通行密钥服务的通行密钥注册能力为用户创建通行密钥。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/vXIxIMzFT6-LmrWrlgj-Mw/zh-cn_image_0000002840745251.png?HW-CC-KV=V1&HW-CC-Date=20261224T235946Z&HW-CC-Expire=31536000000&HW-CC-Sign=F90551D93BE41DEED60F70E051FA3B0B3A7060754B69E3FD7662395FB6D297DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/3usGJxu9R3a8Q_bTppX_5w/zh-cn_image_0000002815578388.png?HW-CC-KV=V1&HW-CC-Date=20261226T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=F332EDBAE60AEF6AB9CD4106C507BE93BDED9AA8335FACC8B80704645EF83367)
 
 ### 使用通行密钥登录本设备的应用或网页账号
 
 用户在登录应用或者网页时，需要验证用户的身份，可以使用通行密钥服务的本地免密认证能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/80gf3GB4RxKKBOO1TzALPw/zh-cn_image_0000002840625261.png?HW-CC-KV=V1&HW-CC-Date=20261224T235946Z&HW-CC-Expire=31536000000&HW-CC-Sign=086B34408676B180CF17208AC6448B84110BFCD0254D605A4591E76883832F6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/OJZEaNz4RHyyWztfrZN5Lg/zh-cn_image_0000002843858131.png?HW-CC-KV=V1&HW-CC-Date=20261226T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=67E60930C2E460E8167FDEDC9BE250DE6336B6518DD8B7EE585EC82DBE5F80A6)
 
 ### 使用跨设备扫码登录其他设备的应用或网页账号
 
 用户在其他设备上登录应用或网页时，需要验证用户的身份，可以使用通行密钥服务的跨设备扫码认证能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Ao-zFnqnSCyI6c155DVQVQ/zh-cn_image_0000002812585406.png?HW-CC-KV=V1&HW-CC-Date=20261224T235946Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1CEB5FFE489EECC48E18707330AC914E8A45A8B5F3FF6BFCE7424358052CA21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/yRtnKdP9SwqE6HNvkODH8g/zh-cn_image_0000002843778151.png?HW-CC-KV=V1&HW-CC-Date=20261226T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=40E6A91CEE8AE89368856E28894CE1D522B73AB3AB06E61A5D0478D87BDC3A58)
 
 **说明** 
 

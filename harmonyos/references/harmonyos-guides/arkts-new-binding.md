@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-bin
 title: "!!语法：双向绑定"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 语法糖 > !!语法：双向绑定
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:19+08:00
+scraped_at: 2026-12-27T07:27:44+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:fd6a9fee7cc1b59d31fcc843ca8b6b57d3136858acfd126469a5bdc2a6d94dd9
+content_hash: sha256:94a65173b4b74fe137e5237ed06ee983b7028c263c06b047af566d2150c75400
 ---
 
 在状态管理V1中，推荐使用[$$](arkts-two-way-sync.md)实现系统组件的双向绑定。
@@ -177,7 +177,7 @@ struct BindMenuInterface {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/e635QbgERBOR0b6XnY0tdw/zh-cn_image_0000002812744388.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=27F4098ED3BBE97DC68745B8C9BE1D403D88C3DD9BACA66B8FF63899B974D7C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/tfm1LCv7TeK_ASGHgwU8Sw/zh-cn_image_0000002843857111.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232743Z&HW-CC-Expire=31536000000&HW-CC-Sign=230121141442BC657F2B0DF2D0E6B8193A14A6222764F5049C1C1F1B6AA54278)
 
 **使用规则**
 

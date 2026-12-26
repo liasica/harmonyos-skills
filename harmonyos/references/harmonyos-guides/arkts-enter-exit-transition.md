@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-enter-e
 title: 出现/消失转场
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 转场动画 > 出现/消失转场
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:24+08:00
+scraped_at: 2026-12-27T07:27:49+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:f6a6cd2e0f5be49fa8a3cddf84fc0ce2a89deba827d51b8b838957c541187e47
+content_hash: sha256:a7aa3c92c4f504dba9757ef76b71e6938f89b07bb6ef3644c2eb7af01ab8c4d3
 ---
 
 [transition](../harmonyos-references/ts-transition-animation-component.md)是基础的组件转场接口，用于实现一个组件出现或者消失时的动画效果。可以通过[TransitionEffect10+对象说明](../harmonyos-references/ts-transition-animation-component.md#transitioneffect10对象说明)的组合使用，定义出各式效果。
@@ -137,7 +137,7 @@ struct TransitionEffectDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/NiZL8BcoQTGPYhO7FPO4ig/zh-cn_image_0000002812744866.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=61FEFCEDAA62FFA6D68F228BC53953BCF38417DCDF1293E80E076DD68577EDCD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/iRy_ZKkDQh2xidbHOG5M0Q/zh-cn_image_0000002815737818.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=50F9B2F772C7E060B684B0F16211D10C7A23E9EDF9A0EE22E34DD33A28BF77AD)
 
 对多个组件添加转场效果时，可以在[animation](../harmonyos-references/ts-animatorproperty.md#animation)动画参数中配置不同的delay值，实现组件渐次出现消失的效果：
 
@@ -202,4 +202,4 @@ struct Index1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/UDy3ROMZQyKw2U9aAyw5rg/zh-cn_image_0000002840744711.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=432624B74D2D5DB236A9C72D8E9D184B47BD41D03154FBA29595DF5FAC1622B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/vbkddevwTwmTPi-SRMRnNw/zh-cn_image_0000002815577848.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=636F2E9E2E880247AA0FC6523060C26C83A51F2A5BA708C781E58775FEB67269)

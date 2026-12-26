@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-e
 title: "@ohos.enterprise.restrictions (限制类策略)"
 breadcrumb: API参考 > 系统 > 基础功能 > MDM Kit（企业设备管理服务） > ArkTS API > @ohos.enterprise.restrictions (限制类策略)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:53+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:1af55a2c99f5ef9b8aa6b4034ca89c7227e0e57e61b1e1f7923661fc91fc7c5e
+scraped_at: 2026-12-27T07:32:06+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:69f45786ee5705df390f8dc77ecdf57143babc4e699a4829e53e2e8659aa74a4
 ---
 
 本模块提供设置通用限制类策略能力。可以全局禁用和解除禁用蓝牙、HDC、USB、Wi-Fi、蜂窝数据、相机、麦克风等特性。
@@ -1356,10 +1356,6 @@ try {
 | SYSTEM\_ROLLBACK | 51 | 系统回退能力，禁用后无法回退系统版本。当前仅支持手机、平板设备使用。  **起始版本：** 26.0.1 |
 | SATA\_ODD\_BURN | 52 | 内置光驱刻录能力。禁用后无法通过内置光驱进行刻录。当前仅支持PC/2in1设备使用；其他设备调用设置接口返回801错误码，调用查询接口返回默认值。  **起始版本：** 26.0.1 |
 | SUPER\_PRIVACY | 53 | 超级隐私模式。禁用后无法打开超级隐私模式。当前仅支持手机、平板设备使用。  **起始版本：** 26.0.1 |
-
-**说明** 
-
-"BYOD"列标识对应特性是否支持BYOD（Bring Your Own Device）场景：标记为"√"表示支持，标记为"×"表示不支持。
 
 ## FeatureForAccount
 

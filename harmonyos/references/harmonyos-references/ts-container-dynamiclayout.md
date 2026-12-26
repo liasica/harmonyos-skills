@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: DynamicLayout
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 行列与堆叠 > DynamicLayout
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:14+08:00
+scraped_at: 2026-12-27T07:30:32+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:daa3cf3303f42c3a73309f1c5e30c44246ea34b6b6f7958c6b94c1b8d3033235
+content_hash: sha256:78638fe27b4c96a255f9ae8aa454e901e7328870b1b842c8cc8ec963381fc414
 ---
 
 动态布局容器组件，支持在运行时动态切换不同的布局算法，不改变子组件的状态。使用DynamicLayout可以提升布局灵活性，简化界面适配和多视图切换的开发流程。适用于响应式布局（适配不同屏幕尺寸）、多视图模式切换（如列表/网格/瀑布流切换）、用户自定义布局等场景。
@@ -234,7 +234,7 @@ interface Product {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/H4ygJDTvS6qtGrt4O_fJHQ/zh-cn_image_0000002840626695.png?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FB7A6B3E69B724BC278F1BD3E708F2C078FD73F2F5A6809A6D7416358439888)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/gvRhSyqzQ5Cbb3sdYkemVQ/zh-cn_image_0000002815739786.png?HW-CC-KV=V1&HW-CC-Date=20261226T233031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1DEA16287C1CA6DFC13587BB3506301CEC8A6B80AE9735A7941198450923CDC)
 
 ### 示例2（切换布局算法）
 
@@ -355,7 +355,7 @@ struct LayoutSwitchExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/2u6rGJvcQGq6XPJazY4U-A/zh-cn_image_0000002812586838.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=06AED45998D1EC3ECA2D29CBE2C372974FDE0B80EAD27872A23BC264DAA6BB2B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/iXsyYFmoSGC2MrUNfY6zfg/zh-cn_image_0000002815579816.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233031Z&HW-CC-Expire=31536000000&HW-CC-Sign=244B83161DDA8B5C5B8BF2F91491FF885E3335A3E23EA54D1AFA407129FD71CB)
 
 ### 示例3（修改布局算法属性）
 
@@ -425,4 +425,4 @@ struct PropertyChangeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/hJxJPOhIQ4ujoZgg7x94tg/zh-cn_image_0000002812746844.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=C36510CE6FA2110F37D982B3F560AE224934DF209B77ABA8BC5DB17FBA538C18)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/w5aZYdrOTzC-yJaXnuWTeg/zh-cn_image_0000002843859559.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233031Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C46E67EA54B8E5EF1B038D1254ADA00B957C8A2E124AB3A8939460EA09A8C82)

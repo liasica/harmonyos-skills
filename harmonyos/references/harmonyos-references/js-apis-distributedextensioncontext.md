@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.application.DistributedExtensionContext (协同Extension上下文)"
 breadcrumb: API参考 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > ArkTS API > @ohos.application.DistributedExtensionContext (协同Extension上下文)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:59+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:c92cd9aa51a627ddac9db76a6d9aa5eca6fc722e9a7fe50d9263a26489ef6ac6
+scraped_at: 2026-12-27T07:31:41+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:dda4c5e78efa23cdea8fa7c560c319b54f209467dea1270049f03381dd3c8c53
 ---
 
 DistributedExtensionContext模块是DistributedExtensionAbility（分布式扩展能力）的上下文环境，继承自ExtensionContext（扩展上下文）。
@@ -34,7 +34,7 @@ export default class DistributedExtension extends DistributedExtensionAbility {
 
 connectServiceExtensionAbility(want: Want, options: ConnectOptions): number
 
-将当前DistributedExtensionAbility连接到远端（其他设备上的）ServiceExtensionAbility，建立连接后通过onConnect回调返回的[rpc.IRemoteObject](js-apis-rpc.md#iremoteobject)代理与远端ServiceExtensionAbility进行跨设备IPC通信，以使用其对外提供的能力。适用于多设备限定协同场景，例如在当前设备上调用其他设备的后台服务能力。使用时，开发者首先通过Want中的deviceId指定目标设备、bundleName和abilityName指定目标ServiceExtensionAbility，并构造[ConnectOptions](js-apis-inner-ability-connectoptions.md)实现onConnect、onDisconnect、onFailed三个回调分别处理连接成功、连接断开和连接失败状态；随后调用connectServiceExtensionAbility发起连接并获取返回的连接ID，连接成功后在onConnect回调中拿到IRemoteObject代理对象，基于该代理与远端ServiceExtensionAbility进行IPC通信；使用完毕后需调用[disconnectServiceExtensionAbility](js-apis-distributedextensioncontext.md#distributedextensioncontextdisconnectserviceextensionability)断开连接并释放资源。
+将当前DistributedExtensionAbility连接到远端（其他设备上的）ServiceExtensionAbility，建立连接后通过onConnect回调返回的[rpc.IRemoteObject](js-apis-rpc.md#iremoteobject)代理与远端ServiceExtensionAbility进行跨设备IPC通信，以使用其对外提供的能力。适用于多设备限定协同场景，例如在当前设备上调用其他设备的后台服务能力。使用时，开发者首先通过Want中的deviceId指定目标设备、bundleName和abilityName指定目标ServiceExtensionAbility，并构造[ConnectOptions](js-apis-inner-ability-connectoptions.md)实现onConnect、onDisconnect、onFailed三个回调分别处理连接成功、连接断开和连接失败状态；随后调用connectServiceExtensionAbility发起连接并获取返回的连接ID，连接成功后在onConnect回调中拿到IRemoteObject代理对象，基于该代理与远端ServiceExtensionAbility进行IPC通信；使用完毕后需调用[disconnectServiceExtensionAbility()](js-apis-distributedextensioncontext.md#distributedextensioncontextdisconnectserviceextensionability)断开连接并释放资源。
 
 **起始版本：** 26.0.0
 
@@ -155,7 +155,7 @@ export default class DistributedExtAbility extends DistributedExtensionAbility {
 
 disconnectServiceExtensionAbility(connection: number): Promise<void>
 
-断开与远端ServiceExtensionAbility的连接，与[connectServiceExtensionAbility](js-apis-distributedextensioncontext.md#distributedextensioncontextconnectserviceextensionability)配对使用。调用connectServiceExtensionAbility后，必须在使用完毕后调用此方法释放连接资源，需要使用connectServiceExtensionAbility返回的连接ID调用此方法。断开连接之后开发者需要将连接成功时onConnect回调中返回的remote对象置空，以避免后续误用已失效的代理对象。使用Promise异步回调。
+断开与远端ServiceExtensionAbility的连接，与[connectServiceExtensionAbility()](js-apis-distributedextensioncontext.md#distributedextensioncontextconnectserviceextensionability)配对使用。调用connectServiceExtensionAbility()后，必须在使用完毕后调用此方法释放连接资源，需要使用connectServiceExtensionAbility()返回的连接ID调用此方法。断开连接之后开发者需要将连接成功时onConnect回调中返回的remote对象置空，以避免后续误用已失效的代理对象。使用Promise异步回调。
 
 **起始版本：** 26.0.0
 

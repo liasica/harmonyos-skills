@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cppcrash-guid
 title: Cpp Crash（进程崩溃）检测
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 故障检测 > 崩溃检测 > Cpp Crash（进程崩溃）检测
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:00+08:00
+scraped_at: 2026-12-27T07:28:27+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:3809338f5d0298e5b1cd143726cb9dd644002f99ef46a04bef41e338bc06b0fa
+content_hash: sha256:8c465004bf544edab3eec381c9b8333c082b68c965094c1fbe0360a21b81f447
 ---
 
 ## 简介
@@ -569,7 +569,7 @@ pstate:0000000060001000 esr:0000000000000000
 
 原理示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/bKQCxmYXTXiflbGL41ITnQ/zh-cn_image_0000002812585526.png?HW-CC-KV=V1&HW-CC-Date=20261224T235959Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B8998E72CC0F5154B6E6F273B4486B96E7004EC9DF0CDA0B9C49B5564B6E3EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/iO4amnkSRamZ7gn1FbKvQw/zh-cn_image_0000002843778271.png?HW-CC-KV=V1&HW-CC-Date=20261226T232825Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA3E8FA239D4A58A2C8D98FD47572842FC50315B96656532E057BAC9CEDD192F)
 
 1. 提交线程搜集自身的调用栈信息，保存至进程特定区域内存的异步栈表中。
 2. 记录保存后，异步栈表返回唯一标识stackId。

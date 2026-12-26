@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/huks-key-impo
 title: 密钥导入介绍及算法规格
 breadcrumb: 指南 > 系统 > 安全 > Universal Keystore Kit（密钥管理服务） > 本地密钥管理 > 密钥生成/导入 > 密钥导入 > 密钥导入介绍及算法规格
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:46+08:00
+scraped_at: 2026-12-27T07:28:12+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:dd8ab595291b3de5884d3ed77cce0c7fec6be52d2279c7611b6cc2d20cf06a6b
+content_hash: sha256:b5af54b2d30069006e90dd065736cc0355c6016253784b86da647bd13fb58819
 ---
 
 如果业务在HUKS外部生成密钥（比如应用间协商生成、服务器端生成），业务可以将密钥导入到HUKS中由HUKS进行管理。密钥一旦导入到HUKS中，在密钥的生命周期内，其明文仅在安全环境中进行访问操作，不会传递出安全环境。
@@ -37,7 +37,7 @@ content_hash: sha256:dd8ab595291b3de5884d3ed77cce0c7fec6be52d2279c7611b6cc2d20cf
 
 下图为安全导入密钥开发时序图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/o60lTp4HRoSLL3j7r8SZaw/zh-cn_image_0000002840625265.png?HW-CC-KV=V1&HW-CC-Date=20261224T235946Z&HW-CC-Expire=31536000000&HW-CC-Sign=35FCC2ED5C63E494D2E05FEAD5966EF5ADB6E1E61780932EE8D4314D3927F847)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/yyauGsTUT2-dxivy6ko9Fw/zh-cn_image_0000002843858135.png?HW-CC-KV=V1&HW-CC-Date=20261226T232812Z&HW-CC-Expire=31536000000&HW-CC-Sign=950F405F083AF1695042C8FB53F14F502F4C608C8B1EF14780209E94A3D49CF1)
 
 根据开发流程，在安全导入密钥过程中，需要依次调用HUKS的能力包括：
 
@@ -90,7 +90,7 @@ content_hash: sha256:dd8ab595291b3de5884d3ed77cce0c7fec6be52d2279c7611b6cc2d20cf
 
 下图为数字信封导入密钥开发时序图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/U4QhI_ULRn6Np-NH82t1Hg/zh-cn_image_0000002812585410.png?HW-CC-KV=V1&HW-CC-Date=20261224T235946Z&HW-CC-Expire=31536000000&HW-CC-Sign=38D4B9175C0B48BC40B30941AD8342F887FFD29610EB9DDE463D10209BECA2ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/--pQw16-Rkuc4tQcH1Rqfw/zh-cn_image_0000002843778155.png?HW-CC-KV=V1&HW-CC-Date=20261226T232812Z&HW-CC-Expire=31536000000&HW-CC-Sign=590A81ED7BA728B3E058AC30205072EDE3D01278EE5A0EFAFF161A0A6A31C73E)
 
 根据业务流程，导入数字信封时需要调用HUKS的能力。
 

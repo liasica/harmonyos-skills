@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appgallery-pr
 title: 添加桌面快捷方式
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > 应用市场推荐 > 应用内快捷方式 > 添加桌面快捷方式
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:24+08:00
+scraped_at: 2026-12-27T07:28:51+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:eedb26169fadaa65fdbe33aeff748b59df5c0259b011beaf3f393ceaa8b92092
+content_hash: sha256:b04c5cc4d5e5cad60c035481e94ff518f618b59d2f9507598ee204c5188e2291
 ---
 
 ## 场景介绍
@@ -21,7 +21,7 @@ content_hash: sha256:eedb26169fadaa65fdbe33aeff748b59df5c0259b011beaf3f393ceaa8b
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/QqjK57qrRWaE6LrCSJnrig/zh-cn_image_0000002840745737.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9DE1362B910BDAC255F5790C78E42E1DE885D71777B537921B248A9FAE8B991)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/uaKVnM_YQR641v9d6KZ0Yw/zh-cn_image_0000002815578874.png?HW-CC-KV=V1&HW-CC-Date=20261226T232850Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DC177B6B9F25E7E96D3E6CB342083858691441D520C23173F1EA092CEE406A1)
 
 1. 应用预先调用[checkPinShortcutPermitted](../harmonyos-references/store-productviewmanager.md#productviewmanagercheckpinshortcutpermitted)接口检查是否允许快捷方式加桌。
 2. AppGallery Kit获取应用传入的快捷方式信息并生成检查结果。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/aa-tool
 title: aa工具
 breadcrumb: 指南 > 系统 > 调测调优 > 调试命令 > aa工具
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:04+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:89103db3d54ac9a8fa198c3f8d832d7abaa8aca6d43dab029453a4863b8c1e0a
+scraped_at: 2026-12-27T07:28:30+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:743ba221fbdce701a896f7c6d7252f1c160bc2301655f010e73a41489cf891ce
 ---
 
 Ability assistant（Ability助手，简称为aa），是用于启动应用和启动测试用例的工具，为开发者提供基本的应用调试和测试能力，例如启动应用组件、强制停止进程、打印应用组件相关信息等。
@@ -267,21 +267,21 @@ aa dump命令从API version 7开始支持，从API version 9废弃，替换命�
 aa dump -a
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/oqCb1kCgSsCjbZ-OGFU4Vw/zh-cn_image_0000002812585542.png?HW-CC-KV=V1&HW-CC-Date=20261225T000003Z&HW-CC-Expire=31536000000&HW-CC-Sign=703DE7567839178DF40DC9A4C45F60C14079DCA37DBFDE590AFB198CF39BD0AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/HFs2PwXyTX2S7BNgnnnEZA/zh-cn_image_0000002843778287.png?HW-CC-KV=V1&HW-CC-Date=20261226T232829Z&HW-CC-Expire=31536000000&HW-CC-Sign=990D1B3CA4FE0B772228FD338A701AA64A2DA44606277CB3ED24C72ABD0F1300)
 
 ```bash
 # 打印所有任务链
 aa dump -l
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Epwf19NvRwCEcsqOAfDaQg/zh-cn_image_0000002812745546.png?HW-CC-KV=V1&HW-CC-Date=20261225T000003Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F21ABC147D35EFF9500060950E95E823557E694C217055F863595BAA92B7DC2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/V4rFAA9wR4OrziUSCOiSnA/zh-cn_image_0000002815738496.png?HW-CC-KV=V1&HW-CC-Date=20261226T232829Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0FDA155555221CA2987217565ABC6472B5C07B7223B113E4D01BBB1AA2CD46E)
 
 ```bash
 # 打印指定应用组件详细信息
 aa dump -i 105
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/sZCNYthcRLe128QYm2hlrw/zh-cn_image_0000002840745389.png?HW-CC-KV=V1&HW-CC-Date=20261225T000003Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DD61D3103498822359FDC4F0EE9E747C5F3DEA3B1F9ACC5BB4BFD60D55241E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/VID0NDYSQAGcPojyVZcA2w/zh-cn_image_0000002815578526.png?HW-CC-KV=V1&HW-CC-Date=20261226T232829Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F4DB15A36D7CFA1B0DE3D39C856969157B4D651FB91C4CF110421435C4C40D0)
 
 ## 强制停止进程命令（force-stop）
 
@@ -961,7 +961,7 @@ The target application is under control.
 * 目标应用是系统预装应用，并且使用本地编译的版本进行覆盖安装。
 * 目标应用开发证书过期，拉起时被系统管控拦截，此时会有系统弹框提示“应用已过期”。
 * 目标应用刚完成应用克隆，处于数据恢复中，此时会有系统弹框提示“数据恢复中，请稍后再试”。
-* [创建试用调试Profile](../app/agc-help-apply-acl-0000002394212138.md#section1443958124819)的5天有效期已过期，导致应用拉起时被系统管控拦截。
+* [创建试用调试Profile](../doccenter-getting-started/agc-help-apply-acl-0000002394212138.md#section156614215418)的5天有效期已过期，导致应用拉起时被系统管控拦截。
 
 **处理步骤**
 
@@ -969,7 +969,7 @@ The target application is under control.
 * 针对可能原因2，需要先卸载该应用，再使用本地编译的版本进行安装。
 * 针对可能原因3，需要[更换证书](../app/agc-help-cert-faq-0000002329508280.md#section11365113515519)。
 * 针对可能原因4，需要等待数据恢复完成后再尝试启动。
-* 针对可能原因5，需要重新[创建试用调试Profile](../app/agc-help-apply-acl-0000002394212138.md#section1443958124819)。
+* 针对可能原因5，需要重新[创建试用调试Profile](../doccenter-getting-started/agc-help-apply-acl-0000002394212138.md#section156614215418)。
 
 ### 10106106 目标应用被EDM管控
 

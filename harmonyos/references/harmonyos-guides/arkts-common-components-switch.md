@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-
 title: 切换按钮 (Toggle)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 按钮与选择 > 切换按钮 (Toggle)
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:22+08:00
+scraped_at: 2026-12-27T07:27:46+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:bc5774fcb5337b3467db069089341e647792eadc4ed89b932797eb29abd7f7d9
+content_hash: sha256:510de53768c1e651efb79a38285b43b503be65665c237c0e8966dcdb627f4fbe
 ---
 
 Toggle组件提供状态按钮样式、勾选框样式和开关样式，一般用于两种状态之间的切换。具体用法请参考[Toggle](../harmonyos-references/ts-basic-components-toggle.md)。
@@ -33,14 +33,14 @@ Toggle(options: { type: ToggleType, isOn?: boolean })
   Toggle({ type: ToggleType.Checkbox, isOn: true }).id('toggle2') // 请开发者替换为实际的id
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/_mo8ZttKT2iia_lcmPq25Q/zh-cn_image_0000002840744595.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=902D9AB7EBF3458EDB35C2542CD152C836EE7F9E7668A7F6B08F1AF263381BDE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/200BPshcS_eEeY4lAb8Qpg/zh-cn_image_0000002815577732.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6F35F6C839279E1DC02202E95C0F22F290700A25C6D7DC94534396F189DB1C2)
 
   ```typescript
   Toggle({ type: ToggleType.Switch, isOn: false }).id('toggle3') // 请开发者替换为实际的id
   Toggle({ type: ToggleType.Switch, isOn: true }).id('toggle4') // 请开发者替换为实际的id
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/FKr111ouQgCVQD-Qu2bwYw/zh-cn_image_0000002840624601.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=A90B565206A3F54E923FE4C69E2501126F2ECB9F465EC57D59E0E26B66712C83)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/F0g-iyJ8ToWSTCazgvMdWA/zh-cn_image_0000002843857475.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EBC4E2C8157DA544EDED4DC15AC38AE98152EE964762E14AE5F68E5A926EFF2)
 * 创建包含子组件的Toggle。
 
   当ToggleType为Button时，只能包含一个子组件，如果子组件有文本设置，则相应的文本内容会显示在按钮上。
@@ -59,7 +59,7 @@ Toggle(options: { type: ToggleType, isOn?: boolean })
   }.width(100).id('toggle6') // 请开发者替换为实际的id
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/BtNq_ybyRb6IwPG45AxiAw/zh-cn_image_0000002812584750.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC8308AB98ED430BED4E36C71720E8BC221C84D29E291B403CF77C6D461127C9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/SCjtysedQZCvQhfWrTLmxg/zh-cn_image_0000002843777493.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE50859CC1B9FF0FA78FA56A523284FDD26E35830570D5CD826340C76EAD5C1D)
 
 ## 自定义样式
 
@@ -82,7 +82,7 @@ Toggle(options: { type: ToggleType, isOn?: boolean })
       // ···
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/KLZmaIJkRS6C3hjayEQiRg/zh-cn_image_0000002812744752.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=85EA02845861B46586E022E15E848C0CD9C6C1508B3283F7EBDF52DEA1A7F894)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/XU45TtNRTCSdhXJOmAAYqA/zh-cn_image_0000002815737704.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=90C32985EC62E32C0794633457648D35826FC04A2FB063B9002FE17730FB386F)
 * 通过switchPointColor属性设置Switch类型的圆形滑块颜色，仅对type为ToggleType.Switch生效。
 
   ```typescript
@@ -94,7 +94,7 @@ Toggle(options: { type: ToggleType, isOn?: boolean })
     // ···
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/IB1sKSCiRA2L29yFn5Rs7g/zh-cn_image_0000002840744597.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DAB7A415CFB52C480E2CDB89BBB5BB8555A4CF36D5BDA1247B35B5FEBE41C98)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/RO6GYehmToGnJUA7GrHkaQ/zh-cn_image_0000002815577734.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3712D44F2532FBDDE405323F2832C65E6D5F934E651C65284EF2B7F2E88676B)
 
 ## 添加事件
 
@@ -163,4 +163,4 @@ export struct ToggleSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/OZ4zewCMTEihUVztW1eZyQ/zh-cn_image_0000002840624603.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AD427BD1D127B46C0F09589E704FC31494E70BB3450C3B36C82E40ED480CE1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/_NAy-Sn8S4utF-pzTvaV7g/zh-cn_image_0000002843857477.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5E114F2D708029FE29687BC2EF9C894363CBF3B0D369046C70649DB7C3D20E9)

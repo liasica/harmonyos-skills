@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-atom
 title: InterstitialDialogAction
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > AtomicService > InterstitialDialogAction
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:29+08:00
+scraped_at: 2026-12-27T07:30:41+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:541fc6d75dcf7774b0e308db4ed23a860ebd3d1aa39311b99f670d49e7183fae
+content_hash: sha256:05280042e64b4c681238a2f6543ff3f018c03147aeedfc0ad58bbd48128ef0fa
 ---
 
 InterstitialDialogAction弹框在元服务中用于在保持当前的上下文环境时，临时展示用户需关注的信息或待处理的操作，用户点击弹框的不同区域可以触发对应的回调动作。
@@ -260,7 +260,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/DsaCk6H5Rh-EUCFI5Csdpw/zh-cn_image_0000002812587362.png?HW-CC-KV=V1&HW-CC-Date=20261225T000229Z&HW-CC-Expire=31536000000&HW-CC-Sign=62224F1E83A566CFC1F273CEC908F1DA37F746E404D2D558D88BC44F25FCA53F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/MgvClsjEQ2y_uHuIYj5aOQ/zh-cn_image_0000002815580330.png?HW-CC-KV=V1&HW-CC-Date=20261226T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=820F827315F3F4D402C90B1207FD36E4F18D1E6ADE4FCA9DA391AE0924092BED)
 
 ### 示例2
 
@@ -386,4 +386,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/BosU2WaPS56GLoa5q8oG5Q/zh-cn_image_0000002812747366.png?HW-CC-KV=V1&HW-CC-Date=20261225T000229Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5D842DFBAC1C74736E1A561A364D8AD29053E2A0ADA7A2E6CBD202AE9EC7F0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/LsDjLFy3Q9KERa976Nue1g/zh-cn_image_0000002843860073.png?HW-CC-KV=V1&HW-CC-Date=20261226T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FBAE5F447D22D0618B1F0C16AB8D08D779BFC0BCE02460B4FB1AB93EDD008E3)

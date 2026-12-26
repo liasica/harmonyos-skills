@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-module-
 title: 模块化常见问题
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS运行时 > ArkTS模块化 > 模块化常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:15+08:00
-doc_updated_at: 2026-10-16
-content_hash: sha256:0c430323f8a1e6ca2f026d99e72959e8ba54bf8b27e35c32eeaba2f848504d16
+scraped_at: 2026-12-27T07:27:40+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:1d2bd30ff6c684ea5afafc62ad2495ad242b53953833a02548fe5906883538f2
 ---
 
 ## Object is not initialized
@@ -101,18 +101,18 @@ ModuleImportStack:
 **解决措施**
 
 1. 使用clean删除DevEco Studio缓存，重新构建。
-2. 确认crash文件中的versionCode与hap包中module.json的versionCode是否一致。
+2. 确认crash文件中的versionCode与HAP包中module.json的versionCode是否一致。
 
    若不一致，则为应用版本号降级导致更新失败，应用需要更新版本号。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/fT5foaLdTjGZeeAidhqFUA/zh-cn_image_0000002812584184.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=259C55B3F31232ADD51D9717F782D57DD01018B0EE535814799A67CF8945597C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/8jM6hdNBTK62h4D48wTt3Q/zh-cn_image_0000002815577166.png?HW-CC-KV=V1&HW-CC-Date=20261226T232739Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FA21C39EC70A39DD083D9AF46155184F05B522835177B4E715EE6249883984D)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/spTHuydjQmm03WnUOvErAA/zh-cn_image_0000002812744186.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=C216E4C5FB87D991F6F5AC6736584C838CD8DEF6CDC2425E50E0EECF06BADF4E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/x5iWF3sIRzeifqsxe13KbQ/zh-cn_image_0000002843856909.png?HW-CC-KV=V1&HW-CC-Date=20261226T232739Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F63E9AC31872DA98AB7DCDC049964F5B1E8B16B9212D778FCE3FC8DFBEC555B)
 3. 检查是否使用了normalized特性但未重启应用。
 
    查看反编译后的abc文件为normalized ohmurl格式。可以在文件内搜索@normalized：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/GUNNvEuPQa2qXH-gc-iW5g/zh-cn_image_0000002840744029.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA1B36AF1BA14E43BE8BC354DBBF722525DF99B8AFE5AC9C5FD1C19733CCCD38)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/RJIyzuCKRp-NJn6BV6nGFw/zh-cn_image_0000002843776927.png?HW-CC-KV=V1&HW-CC-Date=20261226T232739Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF47E50BBFA6A59B02F6FBF6EBA5738FA3AF7F0BEA57F5A6E252208D1E709ACC)
 4. 重新启动应用，确保normalized特性生效。
 
 **参考链接**
@@ -128,7 +128,7 @@ ModuleImportStack:
 **可能原因**
 
 1. 该文件使用了动态import加载模块，但未在build-profile.json5的"buildOption"中进行[相关配置](arkts-dynamic-import.md#动态import变量表达式)。
-2. 文件路径配置错误，导致无法在hap包中找到对应文件。
+2. 文件路径配置错误，导致无法在HAP包中找到对应文件。
 
 **解决措施**
 
@@ -141,13 +141,13 @@ ModuleImportStack:
 
    情况一：搜索不到完整的文件名，但可以搜索到相似的名字。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/ZAb3OFmWTr6WZIW1bAoehw/zh-cn_image_0000002840624035.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4AF8A56E31FC8F90015723FCCD5C8A77CB00529AC4B4522378561385563C1A2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/tmvdv97jTqy3_jQo5sWC_Q/zh-cn_image_0000002815737138.png?HW-CC-KV=V1&HW-CC-Date=20261226T232739Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F35FB1973DE886785AB78566CBA16C89F75739BF8C820700FB96BDB391737E3)
 
    解决办法：每行的第一个和第二个分号之间会有完整的名字，报错中的文件名和编译产物中的文件名需要修改为一致。
 
    情况二：filesInfo.txt搜索不到这个文件，在编译产物区域也找不到对应产物的文件生成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/HslAFpKCR3yEApLycznOTw/zh-cn_image_0000002812584186.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BB40BD754D3BAD4DDC29A202ED0755B1161BE3BF71E2BB002CF2E3AD748C0D0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/R7TG0I7iSNy9twIYhtTYKg/zh-cn_image_0000002815577168.png?HW-CC-KV=V1&HW-CC-Date=20261226T232739Z&HW-CC-Expire=31536000000&HW-CC-Sign=444EE633E9AF4B86D59119AD8C96F88E8DDC8E308EC55C78AA16F19C2986D856)
 
    解决方法：每个被打入abc的文件都会在编译产物中生成，如entry包、har包。开发者如果在对应路径没有查到该文件，则排查是否为动态加载文件。
 

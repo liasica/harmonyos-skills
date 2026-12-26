@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (SecurityParams)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (SecurityParams)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:17+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:66f8f04f8917a7857bfbdd61c38b15348573b3f6aa4b3bd7d4feab5313640e68
+scraped_at: 2026-12-27T07:31:08+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:56ef9ffe89c3cf940712dc1a858f643ec607c145260bf1a106c4a5f9c20efabb
 ---
 
 安全特性选项配置。该类提供了一组布尔开关，用于控制 ArkWeb 内核中特定 Web 功能的启用状态。通过关闭业务非必需的高风险模块（如 JIT编译、WebAssembly、WebGL 等），可减小攻击面、降低潜在漏洞利用风险。所有属性均为可选，默认 false（不禁用），请根据具体业务场景按需配置。
@@ -36,4 +36,4 @@ import { webview } from '@kit.ArkWeb';
 | disablePDFViewer | boolean | 否 | 是 | 是否禁用PDF查看器。true表示禁用，false表示不禁用。默认值：false。  内置PDF解析引擎在解析复杂二进制格式和嵌入式脚本时容易存在漏洞，攻击者可构造特殊PDF文件利用字体解析或内存破坏漏洞控制应用主进程。禁用后无法在ArkWeb中加载PDF。非文档办公类App建议禁用，引导用户使用外部应用打开PDF。 |
 | disableMathML | boolean | 否 | 是 | 是否禁用MathML。true表示禁用，false表示不禁用。默认值：false。  MathML是内核中一个相对陈旧的渲染模块，往往缺乏足够的自动化审计和模糊测试，容易成为侧信道攻击或属性注入跨站脚本攻击（Cross-Site Scripting，XSS）的跳板。建议禁用，禁用后<math>标签内容将无法正确解析展示，可能影响极少数未进行JS适配的科学网站公式排版。 |
 | disableServiceWorker | boolean | 否 | 是 | 是否禁用Service Worker。true表示禁用，false表示不禁用。默认值：false。  Service Worker具有持久化控制权，可在Web页面后台常驻并拦截网络请求。若网页存在XSS漏洞，攻击者可利用其安装恶意Service Worker实施中间人攻击。禁用后失去离线访问功能、Web消息推送无法使用、失去预加载能力。银行、证券等对会话新鲜度要求极高的行业建议禁用。 |
-| disableNonProxyUDP | boolean | 否 | 是 | 是否禁用WebRTC非代理UDP。true表示禁用，false表示不禁用。默认值：false。  WebRTC开启时可能导致恶意流量绕过代理通道，暴露用户的真实物理IP地址，造成隐私泄露。禁用后强制所有流量走TCP代理会增加延迟，视频通话、实时对讲等功能可能无法建立连接。匿名社交、出海业务、强制代理等场景建议禁用。 |
+| disableNonProxyUDP | boolean | 否 | 是 | 是否禁用WebRTC（Web Real-Time Communications，网页实时通信）非代理UDP。true表示禁用，false表示不禁用。默认值：false。  WebRTC开启时可能导致恶意流量绕过代理通道，暴露用户的真实物理IP地址，造成隐私泄露。禁用后强制所有流量走TCP代理会增加延迟，视频通话、实时对讲等功能可能无法建立连接。匿名社交、出海业务、强制代理等场景建议禁用。 |

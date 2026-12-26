@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-
 title: 栅格布局 (GridRow/GridCol)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 组件布局 > 构建布局 > 栅格布局 (GridRow/GridCol)
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:20+08:00
+scraped_at: 2026-12-27T07:27:45+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:c02f135df33ed3f1525559422b48cd02fa34de77de65dc24a06bc020e0b31519
+content_hash: sha256:4e7aedca49157900c7480138da5ad640c3e58de71c8d03d31af050a2ce21dbe4
 ---
 
 ## 概述
@@ -112,7 +112,7 @@ content_hash: sha256:c02f135df33ed3f1525559422b48cd02fa34de77de65dc24a06bc020e0b
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/PvIm7jtpTLaBfeKoHeZAvw/zh-cn_image_0000002840744373.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=770488E4D4CB9C9B283DB9594D921AF32B75300DFDF60B13FD67556D1A09F881)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/FNovcmcISnG16EuUagpoyg/zh-cn_image_0000002815577510.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=5965C8A05A5521021C45AB3091013133D428D072D6A04913724A48A7EB6105D5)
 
 ### 布局的总列数
 
@@ -146,11 +146,11 @@ GridRow中通过columns设置栅格布局的总列数。
 
   API version 20之前布局显示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/tC8jsEreTdO6Msc8MSDRVg/zh-cn_image_0000002840624379.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BFC3E955D28704DEDFF2DC0F6952D5933F55381FC5F4620A2CA771620410AFE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/9DFsERTKTM6KwLhB4xyDSg/zh-cn_image_0000002843857253.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F9CC8C870505727F27E7CC85410BA40997C218787BDBC1CDE7C111BFC7E5D9C)
 
   API version 20及以后布局显示（以sm设备为例，默认栅格列数为4）：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/8BMazXy4SGKU9nYZEmgL3Q/zh-cn_image_0000002812584528.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=C87BC5111E42DBDCA9532C5FB5D49830E27B584CB81B7977F47540E721403EF2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Hw1qVP_eSxmcy4aCbmgH3A/zh-cn_image_0000002843777271.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=08ABCA0F33D38B5F017516EA492043322F452D4C8677BB596BD50EEE551B6054)
 
 columns支持number和[GridRowColumnOption](../harmonyos-references/ts-container-gridrow.md#gridrowcolumnoption)两种类型，可按两种方式设置栅格布局的总列数。
 
@@ -222,7 +222,7 @@ columns支持number和[GridRowColumnOption](../harmonyos-references/ts-container
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/NQ9lB2GUTp21Lg095Xy9BQ/zh-cn_image_0000002812744530.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E4CEF6A389BF92EF61625098A566B43CC35B89E18EE3DB74E600AC9B90C26B0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/BcWJdZwnRjy-om1eZPFQoA/zh-cn_image_0000002815737482.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D847C9743851A4A4C45EA1F6A4B452D32B1C7F7B2239A3CFACA03124ADDE895)
 * 当columns类型为[GridRowColumnOption](../harmonyos-references/ts-container-gridrow.md#gridrowcolumnoption)时，支持下面6种不同尺寸（xs，sm，md，lg，xl，xxl）设备的栅格列数设置，不同尺寸的设备支持配置不同的栅格列数。
 
   ```typescript
@@ -256,11 +256,11 @@ columns支持number和[GridRowColumnOption](../harmonyos-references/ts-container
 
   API version 20之前布局显示（xs设备未配置栅格列数，取默认列数12）：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/zeToqIv1RJKNqehGuVhIlw/zh-cn_image_0000002840744375.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA913F553ACE538E521E956710F9909951C82FB6184DEE4E118A09A2E0141AA2 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/-doIdquGQAe8JGoDWdIWAA/zh-cn_image_0000002815577512.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=E72EA509438EEF1727DE7F09AEF59B3F9BDFD00E0A1D286DD88064F61B30A6E2 "单击放大")
 
   API version 20及以后布局显示（xs设备继承sm设备栅格列数）：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/dLRJKTeST3acBjvqVA9EVg/zh-cn_image_0000002840624381.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=99101133BDD97B2B00C0D53CC23D95DBBAD2FE67990A6EEDA8FFD8C2CE858719 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Hws4Cm_DRn2CNUezcj-3ZQ/zh-cn_image_0000002843857255.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=91F04E9C78D4ABEAA3090F4173D486E19D86BE1B40AFD47B9CB231C5CC992B95 "单击放大")
 
   仅部分设置sm、md的栅格列数，未配置的xs、lg、xl、xxl设备根据栅格列数补全（见[GridRowColumnOption](../harmonyos-references/ts-container-gridrow.md#gridrowcolumnoption)）：API版本20之前，lg、xl、xxl设备取相邻较小断点md的栅格列数补全，xs设备因无相邻较小断点，以默认栅格列数12补全；从API版本20开始，lg、xl、xxl设备仍取相邻较小断点md的栅格列数补全，xs设备取相邻较大断点sm的栅格列数补全。
 
@@ -274,14 +274,14 @@ columns支持number和[GridRowColumnOption](../harmonyos-references/ts-container
   GridRow({ direction: GridRowDirection.Row }) { /* ... */ }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/-A8j1Js1QT2sUJ-nQXubwg/zh-cn_image_0000002812584530.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=11B30BE9CD37B43C6C74A7031E453AA012940A2BEE738C07EAC1D1340B264064)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/gQeFGEpJTAeJDi485YzfnA/zh-cn_image_0000002843777273.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=888B0DC169B1ED573A1D8960F8EE1B42FA841B3F756AD218F26B855312F6EE88)
 * 子组件从右往左排列。
 
   ```typescript
   GridRow({ direction: GridRowDirection.RowReverse }) { /* ... */ }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/oiueX9tuTzOkd-B15kxc_Q/zh-cn_image_0000002812744532.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F0DE153FA32C21B715421D4E08940AD76DC7A15D3A5BDC8AD0651D4D38DC2AF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/MuTHi4gWRm6RZHa0ixQw7w/zh-cn_image_0000002815737484.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=A178794B25A31F288FFE0BA65D4ABE58CB9B42ED99A51AF4B2C4EC56BB424B36)
 
 ### 子组件间距
 
@@ -293,14 +293,14 @@ GridRow中通过[gutter](../harmonyos-references/ts-container-gridrow.md#gridrow
   GridRow({ gutter: 10 }) { /* ... */ }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/38M1QJXeRWWOj-ERcrvkig/zh-cn_image_0000002840744377.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=494C5B64CDE5199F1DD71D3A22A92816BCF8048B2674093899DF14C454D2807D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/8DJyzrNfR6-F5mQh_GPr3g/zh-cn_image_0000002815577514.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=443946382E0883AC11CCCE5167AB820C6701739A2944C58639B55778861FC1B1)
 * 当gutter类型为[GutterOption](../harmonyos-references/ts-container-gridrow.md#gutteroption)时，单独设置栅格子组件水平垂直边距，x属性为水平方向间距，y为垂直方向间距。
 
   ```typescript
   GridRow({ gutter: { x: 20, y: 50 } }) { /* ... */ }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/qJwt_StKSzeTR4Wy2Us8oQ/zh-cn_image_0000002840624383.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1ED8FC60EE521F023AA2420A88AE2A5FDDEB30DB1FED17BDFC45EB060BAFEA4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/quoXzu9VRvmqw3ScOdsLKw/zh-cn_image_0000002843857257.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDFA099C27C91E0E88EBBFBD05E72CF0D10ADAC9C2A884831E1417971904BD6E)
 
 ## 子组件GridCol
 
@@ -376,7 +376,7 @@ span支持number和[GridColColumnOption](../harmonyos-references/ts-container-gr
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/fsZH2KEwRXmL0FFzYK2Bqw/zh-cn_image_0000002812584532.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=58D0D86D3C03846635B57BAC38C349FB8E6F3B709529CA7D1B700FCCC149E650)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/r5_3pTvDSyCJObEyMvETaQ/zh-cn_image_0000002843777275.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=74C079BC362D5E250C372D65DF3E7804486C89DD846733707E25CBFC379E5415)
 * 当span类型为GridColColumnOption时，支持6种不同尺寸（xs，sm，md，lg，xl，xxl）设备中子组件所占列数设置，不同尺寸的设备下子组件支持配置不同列数。若仅部分设置sm、md的列数，未配置的xs、lg、xl、xxl设备根据列数补全（见[GridColColumnOption](../harmonyos-references/ts-container-gridcol.md#gridcolcolumnoption)）取默认值。
 
   ```typescript
@@ -419,7 +419,7 @@ span支持number和[GridColColumnOption](../harmonyos-references/ts-container-gr
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/c7rJTs5bTi6XKcAXV7_v3w/zh-cn_image_0000002812744534.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D5703AE82E6D70291D736AD738B36075BDCF909D07E8F247A58A9262E5210D9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/HblxVt1UTyio_Txwneo_Ow/zh-cn_image_0000002815737486.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D212FF3268869DFE198E67868B5878819E7C94B228E4860AADAB8CEC22A3885)
 
 ### offset
 
@@ -454,7 +454,7 @@ span支持number和[GridColColumnOption](../harmonyos-references/ts-container-gr
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/fYUrq9iWRo-2prd1CzD4Ww/zh-cn_image_0000002840744379.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=14D3283BDD72982A9C43CEA2BDC72BC0F322C4A7A406737D58CEF080447FFD8C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/0g6G8Hs1S0C6fsTgcQ0t5A/zh-cn_image_0000002815577516.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=55F39ABACE907A4637E4DF7A411B71EDFBDAADAD35D7174C59EECE2A1EC2828E)
 
   在lg及以上尺寸的设备上，栅格分成12列，每一个子组件占1列，偏移2列，每个子组件及间距共占3列，1行放4个子组件。
 * 当offset类型为GridColColumnOption时，支持6种不同尺寸（xs，sm，md，lg，xl，xxl）设备中子组件所占列数设置，各个尺寸下数值可不同。
@@ -500,7 +500,7 @@ span支持number和[GridColColumnOption](../harmonyos-references/ts-container-gr
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/nh3WsMmHQumUM_GPxOR1SA/zh-cn_image_0000002840624385.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=4317C07B79FF89EE8836BDB77738149F3BE0FC775EA06922DBAC22BEE7D807DC)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/lcrA4RTJS5eBLjE0eGgCEQ/zh-cn_image_0000002843857259.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=30333AE389014C00B7088B524CCE82B57977E9305B2982F5B74B710D7C802FE6)
 
 ### order
 
@@ -538,7 +538,7 @@ span支持number和[GridColColumnOption](../harmonyos-references/ts-container-gr
   }.border({ width: 1, color: 'rgb(39,135,217)' }).height('200vp')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/3-NryJ-bSd2qnyZmXgn5AA/zh-cn_image_0000002812584534.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=89E89B9B0EBF5C353A66A7CDEB15229431C04465A18BC47AB84465289B6660A3)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/-q8FneziSNqLgXlLoiwBgw/zh-cn_image_0000002843777277.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1CFBA3C6D8EF63905185FE22F5BC0DC7B91BEFEB6980D5423E231AD8E6D5760)
 * 当order类型为GridColColumnOption时，支持6种不同尺寸（xs，sm，md，lg，xl，xxl）设备中子组件排序次序设置。在xs设备中，子组件排列顺序为1234；sm为2341，md为3412，lg为2431。
 
   ```typescript
@@ -585,7 +585,7 @@ span支持number和[GridColColumnOption](../harmonyos-references/ts-container-gr
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/5epA4xzyR_2GTrWYw_X-vA/zh-cn_image_0000002812744536.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF1767EC7963E88464E66F6417D371D83E443340942021B7B0434B3A0C65C005)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/EDNUYtqZSBGuH77LPCp0bQ/zh-cn_image_0000002815737488.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2BC0902487F8E23D2C765A4E784196415F2A26CB07C98F008A6EE4B1DA6FEBD)
 
 ## 栅格组件的嵌套使用
 
@@ -630,6 +630,6 @@ struct GridRowExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/-tD2sKhVSA--1V3w9cLegQ/zh-cn_image_0000002840744381.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7D5F84655A9D05DFF96154E6E833E058035CFDD4CDDEE2AB4D5E76791DDC5E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/RpJTkoB9REOTgJzs88XUBQ/zh-cn_image_0000002815577518.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ABA05C967497AE2CBF63F104097CD7FECE1B27E99850D152E7858E210BC285B)
 
 综上所述，栅格组件提供了丰富的自定义能力，功能非常灵活和强大。只需要明确栅格在不同断点下的[columns](../harmonyos-references/ts-container-gridrow.md#gridrowoptions对象说明)、[margin](../harmonyos-references/ts-universal-attributes-size.md#margin)、[gutter](../harmonyos-references/ts-container-gridrow.md#gridrowoptions对象说明)及[span](../harmonyos-references/ts-container-gridcol.md#gridcoloptions对象说明)等参数，即可确定最终布局，无需关心具体的设备类型及设备状态（如横竖屏）等。

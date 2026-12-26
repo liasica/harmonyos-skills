@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-languag
 title: 类型系统
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > ArkTS语法 > 类型系统
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:26:57+08:00
-doc_updated_at: 2026-12-18
+scraped_at: 2026-12-27T07:27:31+08:00
+doc_updated_at: 2026-12-26
 content_hash: sha256:1fca0364a119f28301f1da3b857369c2172158845815031d589950c67024dbd0
 ---
 

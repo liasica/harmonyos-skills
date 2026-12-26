@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-nav
 title: 设置自定义区域
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 组件导航 > 设置自定义区域
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:37+08:00
+scraped_at: 2026-12-27T07:28:02+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:b7c224ffadb17ab7cee9d7539034da58b88275119c22d41bc6df48d803a3c94e
+content_hash: sha256:3af2f2615bf65da4b4d0021bf457a66deba02292e115c78f0fe7ca14865f12c5
 ---
 
 ## 场景介绍
@@ -14,9 +14,9 @@ content_hash: sha256:b7c224ffadb17ab7cee9d7539034da58b88275119c22d41bc6df48d803a
 
 当应用开发者需要在标题栏区域增加自定义节点时，例如在标题栏上方区域增加分段按钮，标题下方区域增加搜索框、页签时，可以使用标题栏自定义区域设置能力。由于标题栏高度通常由系统或框架统一控制，开发者在添加自定义节点时需注意不要超出标题栏的可用空间，否则可能导致布局溢出或视觉混乱。自定义区域可能会覆盖或影响默认标题栏组件（如返回按钮、标题文字），需谨慎布局，避免交互冲突或遮挡关键元素。如果在标题栏中添加大量交互复杂、渲染频率高的组件，可能会对性能产生影响。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/TbnIo6HZQZ-t3Ts2qKbjgQ/zh-cn_image_0000002812745320.png?HW-CC-KV=V1&HW-CC-Date=20261224T235937Z&HW-CC-Expire=31536000000&HW-CC-Sign=90788139A413401FF273C799D0359C70323283F45DFD419608EA734115937457)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/ZUznL9MQRW2GDTyT1o29hg/zh-cn_image_0000002815738272.png?HW-CC-KV=V1&HW-CC-Date=20261226T232802Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B1BC5DBBBAAA023FED5C9B1F515E8E397961AC2BDBDEF1F7FB6131D1E3ED1C8)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/irpxEUqvQm-7Gaw2sYRNyA/zh-cn_image_0000002840745165.png?HW-CC-KV=V1&HW-CC-Date=20261224T235937Z&HW-CC-Expire=31536000000&HW-CC-Sign=68B67D7F5FFF896918CEFADF5ED22651477400533A2C2C682DA3D7176033F124)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/7Jp_FyeIRo2iiQuqdW-9oQ/zh-cn_image_0000002815578302.png?HW-CC-KV=V1&HW-CC-Date=20261226T232802Z&HW-CC-Expire=31536000000&HW-CC-Sign=742A72D51D2A2FA7E34E2631F0EA6C4FE36387A22EEFBF42FC7BC1E2338C8AE4)
 
 ## 开发步骤
 

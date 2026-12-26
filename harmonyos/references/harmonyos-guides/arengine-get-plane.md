@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-get-
 title: 检测环境中的平面（ArkTS）
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 平面识别 > 检测环境中的平面（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:10+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:36c9fc3847ed252d25c32dbd0b782542e0ad21f276a04cd5c073f1ac2664d887
+scraped_at: 2026-12-27T07:28:43+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:b0da3b90c32701af23e41f2fb5fc7d50a103d10e2a9a26294907a076a16342a3
 ---
 
 本章节给出了关键开发步骤，完整代码可以参考[示例代码](https://gitcode.com/HarmonyOS_Samples/arengine_samplecode_clientdemo_arkts)。
 
 ## 约束与限制
 
-从5.1.0(18)开始，检测环境平面能力支持部分Phone、部分Tablet设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持运动跟踪及平面识别特性（[ARENGINE\_FEATURE\_TYPE\_SLAM](../harmonyos-references/arengine-api-arengine.md#arfeaturetype)）。
+从API版本5.1.0(18)开始，检测环境平面能力支持部分Phone、部分Tablet设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持运动跟踪及平面识别特性（[ARENGINE\_FEATURE\_TYPE\_SLAM](../harmonyos-references/arengine-api-arengine.md#arfeaturetype)）。
 
 ## 接口说明
 

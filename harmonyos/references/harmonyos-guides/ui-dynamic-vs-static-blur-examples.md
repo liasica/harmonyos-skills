@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-dynamic-vs
 title: 对比动态模糊与静态模糊
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 动画效果 > 模糊 > 对比动态模糊与静态模糊
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:24+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:b5549c5c28e64640074cccfc6f794bc9bad019cfef39fe922616640215094136
+scraped_at: 2026-12-27T07:27:49+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:d513bb0491e110b7f9958c66160eafed14db2840e36de74fea2685f9d111d959
 ---
 
 ## 概述
 
 模糊效果是一种常见的图像处理技术，它通过弱化图像细节来突出主体，使焦点更加鲜明。如下图所示，模糊效果不仅能增强界面空间感，还能清晰区分元素层级。当这一效果融入动态变化，便催生了模糊动效。模糊动效被广泛应用于页面转场、图像元素缩放等需要突出内容或改变用户关注点的场景中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/CLzTNsI_TxWtMt8sctQMbQ/zh-cn_image_0000002840744735.png?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC5BC821D750DE28BD372D3D4C520D439E0F4791A7C4A084FDDBD39A7822EA1E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/VvV92RSxQby5Ay9lsJb9iw/zh-cn_image_0000002815577872.png?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=E733A18C6EE0E4FC6E35F3DDB87C264405B9ECF8C85C453C1BBE5427EABAD520)
 
 由于模糊算法需要进行精细的像素级处理，因而在组件需要实时渲染时，这要求在极短的周期内完成模糊化处理。尤其是在组件同时执行动画渲染任务时，则会进一步加剧计算资源的消耗，容易导致模糊效果处理时间不足，无法按时完成模糊动效，最终引发卡顿、丢帧等不良现象。
 
@@ -109,7 +109,7 @@ export struct MotionBlur {
 
 **图 1** 动态模糊
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/NU4gGcFjTvSgN848QqEIKQ/zh-cn_image_0000002840624743.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=F23054EA8401F018B37C5D17A451A1D5AEE811A7DC4914D2D392D062E3952FF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/45ADvExrRCyVh4joQKRN0Q/zh-cn_image_0000002843857615.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCAD3070D4ECE7B985B26753D97CCCCD859276E34D3EB1622804AE361441435A)
 
 下面是使用静态模糊对图片进行模糊处理的场景示例。主要步骤如下：
 
@@ -238,17 +238,17 @@ export struct MotionBlur {
 
 **图 2** 静态模糊
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Vy7JHScnSxKQlIM15K2CiQ/zh-cn_image_0000002812584890.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EC0E01FD0656371C011D87ED377CB6A1AEDC877EB17B5AB6A7BD3D4EEDF851F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/2xvL8J-GQFO85RVSVxA_3w/zh-cn_image_0000002843777633.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=A556BD22CE81331E4A0296A3512A1DBDCBA794D708CE305014F1CAB40C248A82)
 
 ## 效果对比
 
 下面使用DevEco Studio内置的Profiler中的帧率分析工具Frame抓取点击按钮触发转场过程的trace来分析静态模糊和动态模糊场景下的性能差异。需要说明，由于场景示例通过点击按钮触发转场，所以可以通过User Events（用户输入事件）的Click标签定位到转场过程的起点为Click标签结束位置。转场过程的终点为连续的RenderFrame（执行GPU绘制）标签不再连续的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/nUxjx6K0RtuTv6vA-6U7QA/zh-cn_image_0000002812744892.png?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=7231AF452A499A663F6BCE80252D2162EB334C595629BCB0E795884967C2574B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/0V69C8b-SI-SWf-UZsHUfQ/zh-cn_image_0000002815737844.png?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=3747F1E969984927F705FBC0B1B81ABC529D9077A9A9F6C76979A252CAB5A8EF)
 
 如上图所示，通过RenderFrame（执行GPU绘制）标签可以看出，动态模糊转场平均渲染耗时为6.113ms。同时从Present Fence（图形上屏信号）标签可以看出动态模糊转场平均帧率为108.0fps。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/V14titvLRvaqYWzdJZO3kA/zh-cn_image_0000002840744737.png?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE442B9689BB3E342816CBBE55C8A6A435BF58D63B2805D80C81484BEC530E6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/ZqmOJPzPRzq2EgBQtkDH1w/zh-cn_image_0000002815577874.png?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C5578613EDA585A33CF66DFEBE0EE3A0CF78E5D110A3B6E6EFB5240B2725D8D)
 
 如上图所示，通过RenderFrame标签可以看出，静态模糊转场平均渲染耗时为3.357ms。同时从Present Fence标签可以看出静态模糊转场平均帧率为119.9fps。和动态模糊转场相比平均渲染耗时减少了约45%（性能耗时数据因应用场景、设备型号版本而异，以实测为准）。
 

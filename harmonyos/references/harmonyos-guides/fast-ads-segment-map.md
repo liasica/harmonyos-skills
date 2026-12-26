@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-ads-segm
 title: 使用SegmentMap查询维护区间信息
 breadcrumb: 指南 > 系统 > 基础功能 > FAST Kit（算法加速服务） > 高阶数据结构 > 使用SegmentMap查询维护区间信息
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:55+08:00
+scraped_at: 2026-12-27T07:28:21+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:9ab787ae254e4a5a11c6554f8be5add24efbdb6c5d25af9f7f3f80142cb39ec3
+content_hash: sha256:b7625acae52fdb7e21f08f9d604ffdaff5ff672cf41205235e977cb544f7b81e
 ---
 
 FAST Kit提供Segment Map用于查询维护区间信息，实现数据序列区间段的快速更新和快速查询。线段表（Segment Map）是一种用于高效处理区间段信息的数据结构，适用于需要频繁对数据序列的某个区间段进行统计或修改的场景。其典型操作包括单点修改、区间修改、区间查询等。
 
-线段表有多种实现方式，其中最常见的是使用二分树的方案，也被称为线段树（Segment Tree）。与直接遍历区间相比，线段表能将许多区间操作的时间复杂度从 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/UrB5uKecSu2nLZYwdhOBSA/zh-cn_image_0000002840745315.png?HW-CC-KV=V1&HW-CC-Date=20261224T235955Z&HW-CC-Expire=31536000000&HW-CC-Sign=77DFF2D804EA2D3337C577E0D05EFEB335645E281F2B197E28607B8D0595D00E) 优化至![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/cbx8lcgaT5eJlIo4zSL6ww/zh-cn_image_0000002840625325.png?HW-CC-KV=V1&HW-CC-Date=20261224T235955Z&HW-CC-Expire=31536000000&HW-CC-Sign=B41057B940A6A87AB176D8319BBC45CCC5ECD454C83921E4BE7CD896DCB29F89)，在处理大规模数据时优势显著，为构建高性能、响应迅速的应用程序提供数据结构基础。
+线段表有多种实现方式，其中最常见的是使用二分树的方案，也被称为线段树（Segment Tree）。与直接遍历区间相比，线段表能将许多区间操作的时间复杂度从 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/UKiez9KURyquz13SeEYhCg/zh-cn_image_0000002815578452.png?HW-CC-KV=V1&HW-CC-Date=20261226T232821Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D0A1FA5A632EDD9EEFF07B00CB878D28F23FCE1014BCE32B4A86926F46B24D9) 优化至![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/zvAO7nR0QL6Uz79M-p5B1A/zh-cn_image_0000002843858195.png?HW-CC-KV=V1&HW-CC-Date=20261226T232821Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE92308290C8EADF9B16FAB95451F920952A9809186E48F6744989878D9B620E)，在处理大规模数据时优势显著，为构建高性能、响应迅速的应用程序提供数据结构基础。
 
 ## 接口说明
 

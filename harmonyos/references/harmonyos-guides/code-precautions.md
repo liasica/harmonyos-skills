@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/code-precauti
 title: 应用升级过程代码开发注意事项
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 应用文件 > 应用数据备份恢复 > 设备升级应用数据迁移适配指导 > 应用升级过程代码开发注意事项
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:34+08:00
-doc_updated_at: 2026-05-18
-content_hash: sha256:fac2b04c5f3f7256d1917b5342c5531d7730c770ed15b3695eb55df363a75f87
+scraped_at: 2026-12-27T07:27:58+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:72a50719f5144b1fb353af47f2174745d400320e80e565c79b1523734fa4592e
 ---
 
 ## 区分升级场景和克隆场景
@@ -43,20 +43,20 @@ export default class EntryBackupAbility extends BackupExtensionAbility {
       errorInfo: "app diy error info"
     }
     if (bundleVersion.name.startsWith("0.0.0.0")){
-      // 在此处实现终端设备从HarmonyOS 4.x到HarmonyOS NEXT的应用数据处理。
+      // 在此处实现终端设备从HarmonyOS 4.X到HarmonyOS 5.0及以上版本的应用数据处理。
       // 涉及异步操作请进行同步等待
-      console.info(TAG, `HarmonyOS to HarmonyOS NEXT scenario`);
+      console.info(TAG, `HarmonyOS 4.X to HarmonyOS 5.0及以上版本 scenario`);
 
       // 如果升级场景与克隆场景没有差异化数据处理诉求，此处可以忽略。
       if (this.IsOtaScenario(restoreInfo)) {
-        // 在此处实现终端设备从HarmonyOS 4.x到HarmonyOS NEXT升级场景的特有数据处理。无特殊要求，此处可以忽略。
+        // 在此处实现终端设备从HarmonyOS 4.X到HarmonyOS 5.0及以上版本升级场景的特有数据处理。无特殊要求，此处可以忽略。
         console.info(TAG, `Ota Scenario`)
       } else {
-        // 在此处实现终端设备从HarmonyOS 4.x到HarmonyOS NEXT克隆场景的特有数据处理。无特殊要求，此处可以忽略。
+        // 在此处实现终端设备从HarmonyOS 4.X到HarmonyOS 5.0及以上版本克隆场景的特有数据处理。无特殊要求，此处可以忽略。
         console.info(TAG, `Clone Scenario`)
       }
     } else {
-      // 在此处实现从HarmonyOS NEXT设备迁移到HarmonyOS NEXT设备后，应用数据的处理。无特殊要求，可以空实现。
+      // 在此处实现从HarmonyOS 5.0及以上版本设备迁移到HarmonyOS 5.0及以上版本设备后，应用数据的处理。无特殊要求，可以空实现。
       // 涉及异步操作请进行同步等待
       console.info(TAG, `Other scenario`);
     }
@@ -71,7 +71,7 @@ export default class EntryBackupAbility extends BackupExtensionAbility {
   IsOtaScenario(restoreInfo: string): boolean {
     let details:Array<DetailInfo> = JSON.parse(restoreInfo);
     return details.some((detailInfo) => {
-      // 设备从HarmonyOS 4.x升级到HarmonyOS NEXT/5.0.x场景判断条件
+      // 设备从HarmonyOS 4.X升级到HarmonyOS 5.0及以上版本场景判断条件
       return detailInfo.type == 'isSameDevice' && detailInfo.detail == 'true';
     });
   }
@@ -82,16 +82,16 @@ export default class EntryBackupAbility extends BackupExtensionAbility {
 
 ### 场景说明
 
-应用在HarmonyOS 3.1 Release API 9及更低版本运行时，开发者可通过记录公共媒体库中文件的URI或者路径，用于后续的文件访问。 当终端设备从HarmonyOS升级到HarmonyOS NEXT后，公共媒体库中的文件会由系统整体搬迁至新位置，直接继承。导致应用记录的旧有URI或者路径不可使用。
+应用在HarmonyOS 4.X版本运行时，开发者可通过记录公共媒体库中文件的URI或者路径，用于后续的文件访问。 当终端设备从HarmonyOS 4.X升级到HarmonyOS 5.0及以上版本后，公共媒体库中的文件会由系统整体搬迁至新位置，直接继承。导致应用记录的旧有URI或者路径不可使用。
 
-为解决该问题，系统提供数据迁移公共目录文件继承方案，支持应用将记录的HarmonyOS公共媒体库文件URI或者路径转换为对应的HarmonyOS NEXT公共媒体库文件URI或者路径，并且返回对应文件类型。当应用需要在HarmonyOS NEXT中访问公共媒体库中的文件时，可以使用转换后的HarmonyOS NEXT公共媒体库文件URI或者路径，通过HarmonyOS NEXT提供的公共媒体库API进行授权访问。
+为解决该问题，系统提供数据迁移公共目录文件继承方案，支持应用将记录的HarmonyOS公共媒体库文件URI或者路径转换为对应的HarmonyOS 5.0及以上版本公共媒体库文件URI或者路径，并且返回对应文件类型。当应用需要在HarmonyOS 5.0及以上版本中访问公共媒体库中的文件时，可以使用转换后的HarmonyOS 5.0及以上版本公共媒体库文件URI或者路径，通过HarmonyOS 5.0及以上版本提供的公共媒体库API进行授权访问。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/E5S-1agxSUeuBJLoAK-WZA/zh-cn_image_0000002812745220.png?HW-CC-KV=V1&HW-CC-Date=20261224T235933Z&HW-CC-Expire=31536000000&HW-CC-Sign=040E3FA52D14E844FCDDED37B986CED0BCB756009297D65C1B0CA782693B6C98)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/hZ_QaiBpQhupENfJVDbESw/zh-cn_image_0000002815738172.png?HW-CC-KV=V1&HW-CC-Date=20261226T232758Z&HW-CC-Expire=31536000000&HW-CC-Sign=26E0D5623A4F071A286FF1645603358991E2D2D7F332DDE5876215131F82D496)
 
 ### 代码实现
 
-应用可以调用Scenario Fusion Kit的接口[convertFileUris()](../harmonyos-references/scenario-fusion-fileuriresult.md#convertfileuris)，将记录的HarmonyOS公共媒体库文件URI或者路径转换为HarmonyOS NEXT可访问的URI或者路径，并获取到对应文件类型。其中媒体文件类型请参考[继承媒体文件访问权限](medialibrary-request-photouris-permission.md)，其他类型文件可通过[基础文件接口](app-file-access.md)进行操作。convertFileUris()接口详细使用指导请参考：[基于融合场景服务实现文件路径转换参考指导](scenario-fusion-api-path-conversion.md)。
+应用可以调用Scenario Fusion Kit的接口[convertFileUris()](../harmonyos-references/scenario-fusion-fileuriresult.md#convertfileuris)，将记录的HarmonyOS公共媒体库文件URI或者路径转换为HarmonyOS 5.0及以上版本可访问的URI或者路径，并获取到对应文件类型。其中媒体文件类型请参考[继承媒体文件访问权限](medialibrary-request-photouris-permission.md)，其他类型文件可通过[基础文件接口](app-file-access.md)进行操作。convertFileUris()接口详细使用指导请参考：[基于融合场景服务实现文件路径转换参考指导](scenario-fusion-api-path-conversion.md)。
 
 **说明** 
 
-开发者可以在数据迁移的过程中，通过该接口将HarmonyOS公共媒体库文件URI或者路径转换为对应的HarmonyOS NEXT公共媒体库文件URI或者路径，并重新保存，便于后续使用。
+开发者可以在数据迁移的过程中，通过该接口将HarmonyOS 4.X公共媒体库文件URI或者路径转换为对应的HarmonyOS 5.0及以上版本公共媒体库文件URI或者路径，并重新保存，便于后续使用。

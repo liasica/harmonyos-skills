@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Enums
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Enums
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:20+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:f4f4c56e9dfeece14f44fb3788b1aaafeeb729cf7bd63b744507118e12128f46
+scraped_at: 2026-12-27T07:31:10+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:e608bd5839ab469f3c6e04cd02342acacec10e3130614328ee4dc89ed897091b
 ---
 
 ArkWeb Enums模块是ArkWeb（Web子系统）的枚举类型定义集合，为WebView组件及其关联的API类提供统一的类型约束和状态描述能力。本模块定义了覆盖Web 页面交互、安全状态、DNS配置、下载任务、媒体播控、内核版本、进程模式、内存管理、离线资源、无白屏加载、站点隔离、软键盘行为、Cookie策略、滚动控制、设备形态等多领域的枚举类型，是整个WebView API体系的基础类型支撑层。
@@ -287,7 +287,7 @@ Scroll滚动类型，用于[setScrollable](arkts-apis-webview-webviewcontroller.
 
 | 名称 | 值 | 说明 |
 | --- | --- | --- |
-| ENTER\_BACK\_FORWARD\_CACHE | 0 | 页面进入BFCache。 |
+| ENTER\_BACK\_FORWARD\_CACHE | 0 | 页面进入BFCache（Back/Forward Cache，前进/后退缓存）。 |
 | ENTER\_BACKGROUND | 1 | 页面进入后台。 |
 | AUTO\_CLEANUP | 2 | 系统自动清理。 |
 

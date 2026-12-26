@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-m
 title: "@ohos.distributedHardware.mechanicManager (机械体控制模块)"
 breadcrumb: API参考 > 系统 > 硬件 > Mechanic Kit（机械设备管理服务） > ArkTS API > @ohos.distributedHardware.mechanicManager (机械体控制模块)
 category: harmonyos-references
-scraped_at: 2026-10-27T07:42:55+08:00
-doc_updated_at: 2026-10-26
-content_hash: sha256:9291d19547491ae73afbff4ee114a19cbd046466559b45fbf718695a7f5cb5ec
+scraped_at: 2026-12-27T07:32:13+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:3a3f77643bab69120fdfdebbf69e7554bb919a7bd9f36c0cac20be0cbc1e663b
 ---
 
 本模块提供与机械体设备交互的能力，包括设备连接状态监听、跟踪控制和跟踪状态监听功能。
@@ -431,6 +431,8 @@ console.info(`isSupported: ${isSupported}`);
 | 名称 | 值 | 说明 |
 | --- | --- | --- |
 | GIMBAL\_DEVICE | 0 | 便携式云台设备。 |
+| DESKTOP\_GIMBAL\_DEVICE | 1 | 桌面云台。 |
+| WHEELED\_BASE\_DEVICE | 2 | 轮式底座。 |
 
 ## AttachState
 

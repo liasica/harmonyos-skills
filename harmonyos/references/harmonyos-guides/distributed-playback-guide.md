@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/distributed-p
 title: 投播开发指导
 breadcrumb: 指南 > 媒体 > AVSession Kit（音视频播控服务） > 分布式媒体会话 > 使用投播组件 > 投播开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:49+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:da3f2307f6c1c5b33f6cd2d2dfe75856cca0464d99cdd36aa9955d689d1994ce
+scraped_at: 2026-12-27T07:28:35+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:a0ff0c47b0d8110246c9c4e84bbbba8e4444c974e56f7b40a62112244c1ea2aa
 ---
 
 系统提供了音视频发声设备统一投播组件AVCastPicker，作为播控中心系统级设备切换、投播能力选择入口。应用通过接入统一投播组件，可以实现在应用内及系统播控中心，将音视频资源通过Cast+协议/DLNA协议投播到远端设备。
@@ -566,7 +566,7 @@ export class GetLicense {
 
 系统投播功能支持用户将手机上的音视频无缝流转到其他设备（如PC/2in1设备、TV设备）上继续播放，实现跨终端自由切换。为简化开发流程，系统提供了标准化的音视频投播解决方案，开发者仅需配置资源信息、监听投播状态并实现播放控制（如播放、暂停等），即可快速集成该功能。
 
-具体可参考[音频投播](../best-practices/bpta-audio-cast.md#section122641843162812) 与[视频投播](../best-practices/bpta-audio-cast.md#section122641843162812)。
+具体可参考[音频投播](../doccenter-advanced-features/bpta-audio-cast.md) 与[视频投播](../doccenter-advanced-features/bpta-vdeocast.md)。
 
 ### 示例代码
 

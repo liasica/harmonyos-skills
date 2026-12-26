@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interfaces (其他)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > 窗口管理 > @ohos.window (窗口) > Interfaces (其他)
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:06+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:4d648d854a0ec5f8df0a50ea4fa0c9b5d07e5e435e9b95b02103256d57268259
+scraped_at: 2026-12-27T07:30:25+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:ebc17553fd254fb3bf19c072aa2a2306aa3bcfabf2dc6c6f81189b4bf437bbee
 ---
 
 **说明** 
@@ -37,10 +37,10 @@ content_hash: sha256:4d648d854a0ec5f8df0a50ea4fa0c9b5d07e5e435e9b95b02103256d572
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| statusBarColor | string | 否 | 是 | 状态栏背景颜色。作为入参时格式为十六进制RGB或ARGB颜色，不区分大小写，例如'#00FF00'或'#FF00FF00'；作为返回值时格式固定为ARGB颜色，如'#FF00FF00'，默认值为系统配置的颜色。  **系统能力：** SystemCapability.WindowManager.WindowManager.Core |
+| statusBarColor | string | 否 | 是 | 状态栏背景颜色。作为入参时格式为十六进制RGB或ARGB颜色，不区分大小写，例如'#00FF00'或'#FF00FF00'；作为返回值时格式固定为ARGB颜色，如'#FF00FF00'，默认值为'#66000000'。  **系统能力：** SystemCapability.WindowManager.WindowManager.Core |
 | isStatusBarLightIcon7+ | boolean | 否 | 是 | 状态栏图标是否为高亮状态。true表示高亮；false表示不高亮。默认值：false。  **系统能力：** SystemCapability.WindowManager.WindowManager.Core |
 | statusBarContentColor8+ | string | 否 | 是 | 状态栏文字颜色。当设置此属性后，isStatusBarLightIcon属性设置无效。默认值：'#E5FFFFFF'。  **系统能力：** SystemCapability.WindowManager.WindowManager.Core |
-| navigationBarColor | string | 否 | 是 | 三键导航栏背景颜色。作为入参时格式为十六进制RGB或ARGB颜色，不区分大小写，例如'#00FF00'或'#FF00FF00'；作为返回值时格式固定为ARGB颜色，如'#FF00FF00'，默认值为系统配置的颜色。  HarmonyOS各设备不支持此能力。  **系统能力：** SystemCapability.WindowManager.WindowManager.Core |
+| navigationBarColor | string | 否 | 是 | 三键导航栏背景颜色。作为入参时格式为十六进制RGB或ARGB颜色，不区分大小写，例如'#00FF00'或'#FF00FF00'；作为返回值时格式固定为ARGB颜色，如'#FF00FF00'，默认值为'#66000000'。  HarmonyOS各设备不支持此能力。  **系统能力：** SystemCapability.WindowManager.WindowManager.Core |
 | isNavigationBarLightIcon7+ | boolean | 否 | 是 | 三键导航栏图标是否为高亮状态。true表示高亮；false表示不高亮。默认值：false。  HarmonyOS各设备不支持此能力。  **系统能力：** SystemCapability.WindowManager.WindowManager.Core |
 | navigationBarContentColor8+ | string | 否 | 是 | 三键导航栏文字颜色。当设置此属性后，isNavigationBarLightIcon属性设置无效。默认值：'#E5FFFFFF'。  HarmonyOS各设备不支持此能力。  **系统能力：** SystemCapability.WindowManager.WindowManager.Core |
 | enableStatusBarAnimation12+ | boolean | 否 | 是 | 是否启用状态栏属性变化时的动画效果。true表示启用；false表示不启用。默认值：false。  **系统能力：** SystemCapability.Window.SessionManager |
@@ -141,7 +141,7 @@ content_hash: sha256:4d648d854a0ec5f8df0a50ea4fa0c9b5d07e5e435e9b95b02103256d572
 
 示意图展示了leftRect、topRect、rightRect、bottomRect的含义。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/fU9EBkg5R_CM6a64r7_-2Q/zh-cn_image_0000002812746684.png?HW-CC-KV=V1&HW-CC-Date=20261225T000204Z&HW-CC-Expire=31536000000&HW-CC-Sign=E826D9DA033392248650602228983AF102BE146C579412F01FCF4B5E93F25245)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/pX1aHz-5QIq-NArn_R8egg/zh-cn_image_0000002843859401.png?HW-CC-KV=V1&HW-CC-Date=20261226T233024Z&HW-CC-Expire=31536000000&HW-CC-Sign=906BD6A776195F8C5D012392BF8966C5435150D3C904A2BBC02AE0659265C314)
 
 ## UIEnvAvoidAreaVP23+
 

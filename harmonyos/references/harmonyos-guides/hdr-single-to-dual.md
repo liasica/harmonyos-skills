@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hdr-single-to
 title: 单层HDR图片转换双层
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(C/C++) > 图片编辑和处理 > 使用ImageProcessing处理图片 > 单层HDR图片转换双层
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:13+08:00
+scraped_at: 2026-12-27T07:28:39+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:b74de03b27494d33a654b9d33c4184d0d6c19b1102e2c9a4ecb2a92acd187d48
+content_hash: sha256:08a0124c0c2d951da045b52bbfb93c0bd46b84105c118e0ffed7fc356ab4af13
 ---
 
 调用者可以调用本模块提供的[C API接口](../harmonyos-references/capi-imageprocessing.md)，实现Decompose单层HDR图片转双层HDR图片。
 
 该能力常用于图片分享中，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/ReRig2FQQzeGTI0rcslTpQ/zh-cn_image_0000002840745509.png?HW-CC-KV=V1&HW-CC-Date=20261225T000012Z&HW-CC-Expire=31536000000&HW-CC-Sign=F55621A4B7BD51B284136A1EAF7A43F8C7A4A0A1D1FA8D4754DAAA6BBD8ECED8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/tBBzA-9-RR6NQGQ1qs-YSw/zh-cn_image_0000002815578646.png?HW-CC-KV=V1&HW-CC-Date=20261226T232838Z&HW-CC-Expire=31536000000&HW-CC-Sign=221F5ADAA9744ABFF15BC555DAECE2A363191BB92432081ABFE49977C80E1B60)
 
 ## 规格说明
 

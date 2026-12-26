@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-component
 title: Web组件拦截能力的使用
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页加载与浏览记录 > Web组件拦截能力的使用
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:32+08:00
+scraped_at: 2026-12-27T07:27:57+08:00
 doc_updated_at: 2026-10-26
-content_hash: sha256:7e43be2f8f14c5a7a22baa617aa4d226e7de3e61c118b959d9a9ed0c23ea41cf
+content_hash: sha256:122ca0d6545abee8d7899c8418c3d1cabea21edc86b78d887da74709f743fba0
 ---
 
 ## 概述
@@ -77,7 +77,7 @@ Web组件在加载URL前会触发[onLoadIntercept](../harmonyos-references/arkts
 
 **图 1** 基于onLoadIntercept()的请求拦截流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/b8_7irJJQAeNRpHMkoNjig/zh-cn_image_0000002812745156.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=583721DD1D6DB13AAEA131D865751BAA906BDF6B76DBB79C8A199CD89972C150)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/eTQV8TLERAOC1VYFJhU6pg/zh-cn_image_0000002815738108.png?HW-CC-KV=V1&HW-CC-Date=20261226T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3FBD2E384C6F9B3B83A16035C3624824C39D9F9CF2DB8B7F6672A61DDCEE46F)
 
 ### 请求重定向
 
@@ -87,7 +87,7 @@ Web组件在加载URL前会触发[onLoadIntercept](../harmonyos-references/arkts
 
 **图 2** 请求重定向
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/sujwUDY-SZmfr2b01CWU9w/zh-cn_image_0000002840745001.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D69F4DBCDE107C19BC70CA70797CB99664A4725244E8CB40666AA4B4E5BC853)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/jgwzkz8QTS2pFVq6rnMCjQ/zh-cn_image_0000002815578138.png?HW-CC-KV=V1&HW-CC-Date=20261226T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=30FC4AA7CF25441F8FF50F334C4602AF6763CAFE10A0447BAE8759C23203719C)
 
 **实现原理**
 
@@ -175,7 +175,7 @@ Web组件在加载URL前会触发[onLoadIntercept](../harmonyos-references/arkts
 
 **图 3** 页面白名单配置
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/K9Z9sTtfSQ-81Ov2XtPoHg/zh-cn_image_0000002840625009.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AA9DEE086B4EDF58C74A4561454EF3DFD203C1F5668A6BDBBE02412AC95D5FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/W6hg7dPnTD-ic2_pmzAV6A/zh-cn_image_0000002843857881.png?HW-CC-KV=V1&HW-CC-Date=20261226T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=A837BA352596B061822311B075C0BF843FEB5F9E5000C6372B26BA8C12ED886D)
 
 **实现原理**
 
@@ -300,7 +300,7 @@ Web组件在加载URL之前会触发[onInterceptRequest](../harmonyos-references
 
 **图 4** 基于onInterceptRequest()的请求拦截流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/Awf3Y8ieTy6IHDhtRugQDA/zh-cn_image_0000002812585156.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=46381E26419CA964E1574608B2B4BC30D62F128D1DF566D2FE2E7931A8B9CE4A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/3njubgNmQle-eYJu4w2TlQ/zh-cn_image_0000002843777899.png?HW-CC-KV=V1&HW-CC-Date=20261226T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA8A233A125A9D6590591FA0C9F6018448D9FCE9C83A7E42E430FD87D789A651)
 
 ### 本地资源替换
 
@@ -310,7 +310,7 @@ Web组件在加载URL之前会触发[onInterceptRequest](../harmonyos-references
 
 **图 5** 本地资源替换
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/g2twe_TTS6GCgXv3vGf5xg/zh-cn_image_0000002812745158.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=26EFA7A93897EB83DDE45A57300F5498F78758B4DEFE33A9D9A6EC41DCAD85B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/zB6gNV-7TqKkyBLQoSsM0A/zh-cn_image_0000002815738110.png?HW-CC-KV=V1&HW-CC-Date=20261226T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=76A7EA887EDD77C25B6E45E594899B54038C1168C41EA63D5C7C6D5CDD02E2AB)
 
 **实现原理**
 
@@ -467,11 +467,11 @@ Web组件在加载URL之前会触发[onInterceptRequest](../harmonyos-references
 
 **图 6** Wi-Fi网络环境下加载图片资源
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/hVaHJAlSS5qp4crr-8K_ig/zh-cn_image_0000002840745003.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB67C841860384C70C19B0C65EB7EC5093F90B3D68212FA85A6B51E3F39D6A6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/1WxTo7mKRVK3TlVXMk2kCw/zh-cn_image_0000002815578140.png?HW-CC-KV=V1&HW-CC-Date=20261226T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=759D32A73DB58583F4983923F950FDBFEF24F2573FA1125C3F56675DEFCB66F1)
 
 **图 7** 非Wi-Fi网络环境下加载本地占位图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/6CM7VqqpS6idHh_xe1icgQ/zh-cn_image_0000002840625011.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC25C097A513579C31B63338623683A332B9F3ECD248B8A0F7A54FBE15CA2138)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/o9dBKBR_SbWoUifpczvwGw/zh-cn_image_0000002843857883.png?HW-CC-KV=V1&HW-CC-Date=20261226T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=38DFA9CFA4D12543680B8446F47B8A64D6D662B18DC7B6A1B97C11BFF28A90D4)
 
 **实现原理**
 
@@ -595,7 +595,7 @@ Web组件在加载URL之前会触发[onInterceptRequest](../harmonyos-references
 
 **图 8** 基于WebSchemeHandler的请求拦截流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/yGGgc2ntQzeC8MLxir4OZw/zh-cn_image_0000002812585158.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2336C576CAA1F3F473604683221280D6FE8A26910D9A88D9E9DC04CAEBFA6A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/hTNM-ERBRRSqV5MxC8uWkw/zh-cn_image_0000002843777901.png?HW-CC-KV=V1&HW-CC-Date=20261226T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=D849C63DD21CD080A25B402F6260B6821BC4052E177120BE305A4506172099A4)
 
 ### 配置公共请求头
 
@@ -605,7 +605,7 @@ Web组件在加载URL之前会触发[onInterceptRequest](../harmonyos-references
 
 **图 9** 配置公共请求头
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/NHDQBykrQlC2QM6ytN9VMw/zh-cn_image_0000002812745160.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD5C27AF589D864A5866C83D0398516556FEE09FE00438EB83365F3FA1152383)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/p0hz5dkJQOujznifMcEV3A/zh-cn_image_0000002815738112.png?HW-CC-KV=V1&HW-CC-Date=20261226T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=20130020080A02CED0E3F50EEE5EF9CF0BD082AC24F6B83BE0577FA671ECCF35)
 
 **实现原理**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/certmgr-cmdli
 title: 证书管理命令行工具使用指导
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书管理服务 > 证书管理命令行工具使用指导
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:42+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:766a16c4f1e292a86ce825fb8fc24896b1138e9b2abc5db703c04fbb1f17824b
+scraped_at: 2026-12-27T07:28:09+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:b97fdba3135f893fea7aa1bcb3e9f16f7378b7a023af1c7c731af59e28f54d47
 ---
 
 从API版本26.0.1开始，提供证书管理命令行工具（certmgr），主要用于在设备上通过命令行方式安装用户CA证书。支持安装当前用户级和所有用户级（GlobalUser）的CA证书，支持PEM/DER和PKCS#7（P7B）格式的证书文件，同时支持通过管道输入证书数据。
@@ -67,7 +67,7 @@ certmgr installUserCA ca_cert.pem
 
 **说明** 
 
-* 使用-g参数安装到所有用户级（GlobalUser）目录时，受设备安全策略管控。设备安全策略可通过installGlobalUserCA\_defaultConfig、enableInstallGlobalUserCA\_userList和disableInstallGlobalUserCA\_userList配置项控制是否允许当前用户安装所有用户级CA证书。
+* 使用-g参数安装到所有用户级（GlobalUser）目录时，受设备安全策略管控。设备安全策略可通过installGlobalUserCA\_defaultConfig、enableInstallGlobalUserCA\_userList和disableInstallGlobalUserCA\_userList配置项控制是否允许当前用户安装所有用户级（GlobalUser）CA证书。
 * 安装证书时系统会拉起身份认证界面，认证界面标题会根据设备系统语言进行本地化显示。
 * P7B格式证书可能包含多张证书，安装成功后会输出每个证书的URI。
 
@@ -160,11 +160,11 @@ certmgr installUserCA ca_cert.pem
 
 **可能原因**
 
-使用-g参数安装所有用户级CA证书时，当前用户被设备安全策略禁止管理全局用户CA证书。
+使用-g参数安装所有用户级（GlobalUser）CA证书时，当前用户被设备安全策略禁止管理所有用户级（GlobalUser）CA证书。
 
 **处理步骤**
 
-确认设备安全策略配置是否允许当前用户安装所有用户级CA证书。判定逻辑如下：
+确认设备安全策略配置是否允许当前用户安装所有用户级（GlobalUser）CA证书。判定逻辑如下：
 
 * disableInstallGlobalUserCA\_userList：用户ID列表，以|分隔（如100|101）。当前用户ID在该列表中则禁止安装。
 * installGlobalUserCA\_defaultConfig：默认策略，取值为enable或disable。当取值为disable时，默认禁止所有用户安装，除非当前用户ID在enableInstallGlobalUserCA\_userList中。
@@ -174,7 +174,7 @@ certmgr installUserCA ca_cert.pem
 
 ### CM\_CMD\_ERR\_INTERNAL\_ERROR
 
-Internal error，报错提示：Install failed: Permission denied
+内部错误，报错提示：Install failed: Permission denied
 
 **可能原因**
 

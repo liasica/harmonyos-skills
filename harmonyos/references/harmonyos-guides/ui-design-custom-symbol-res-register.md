@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-cus
 title: 应用加载自定义Symbol
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 应用加载自定义Symbol
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:38+08:00
+scraped_at: 2026-12-27T07:28:03+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:4b1827761b7970a810301c3147150c553dce1ef74706583d7b447b2cd03e4a10
+content_hash: sha256:af5fe875462f612c6a34ef8ac816a08cdbaee308ddf5d34c9df38b63bd161801
 ---
 
 ## 场景介绍
@@ -22,10 +22,10 @@ content_hash: sha256:4b1827761b7970a810301c3147150c553dce1ef74706583d7b447b2cd03
 
 1. 将Symbol图标资源（TTF文件，设计规范参见[图标设计文档](../design-guides/system-icons-0000001929854962.md#section26702397263)）与动效参数资源（JSON文件）放入entry/src/main/resources/rawfile目录下，可在此目录下新建子目录。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/VickY6dMSnSDWQ1N5x29ug/zh-cn_image_0000002840625189.png?HW-CC-KV=V1&HW-CC-Date=20261224T235938Z&HW-CC-Expire=31536000000&HW-CC-Sign=19ACA2BE2F781981C281C70CCA3137CF254211ED95C791D8B2859EEF5F51B650)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/zPMmSqTLS5u1eqXwtT789A/zh-cn_image_0000002843858059.png?HW-CC-KV=V1&HW-CC-Date=20261226T232803Z&HW-CC-Expire=31536000000&HW-CC-Sign=09764B55D8B4C93BCD71B20F0DE027CB918D06CA91DFAF8682FACC015C359FA2)
 2. 多语言场景，在entry/src/main/resources目录中对应语言目录下的string.json文件中配置对应的Symbol图标Unicode值。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/IqDaADwcSiStLfofoQZ9NQ/zh-cn_image_0000002812585334.png?HW-CC-KV=V1&HW-CC-Date=20261224T235938Z&HW-CC-Expire=31536000000&HW-CC-Sign=628031D7D0D7CA2A70496C1C7275AACAC59E4840BC39998F57F3BD57DA46FD34)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/mNhi0pVdTJ-AMtZDfKPNeA/zh-cn_image_0000002843778079.png?HW-CC-KV=V1&HW-CC-Date=20261226T232803Z&HW-CC-Expire=31536000000&HW-CC-Sign=9267097AF7BC01C3D0EC148482CDBF0850FB8EB4195E4E4E70650D893B8CBA2B)
 
    ```json
    {
@@ -68,4 +68,4 @@ content_hash: sha256:4b1827761b7970a810301c3147150c553dce1ef74706583d7b447b2cd03
    }
    ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/SYUfoWgNQKiKYL6ClKYaJg/zh-cn_image_0000002812745336.png?HW-CC-KV=V1&HW-CC-Date=20261224T235938Z&HW-CC-Expire=31536000000&HW-CC-Sign=47A814735BF0908DE9532636B369609175BCC739953C92BA23ED3D1820B623EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/YFPh2j5oSDuKJi8-K97pRQ/zh-cn_image_0000002815738288.png?HW-CC-KV=V1&HW-CC-Date=20261226T232803Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C768A29C4BE1CEAFE0E484E8BDA9AD4E1740C174E8BDA387CAC0419EB472FDB)

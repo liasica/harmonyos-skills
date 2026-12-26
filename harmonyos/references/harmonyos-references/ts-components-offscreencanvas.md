@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-compon
 title: OffscreenCanvas
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 画布绘制 > OffscreenCanvas
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:25+08:00
+scraped_at: 2026-12-27T07:30:39+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:8bed03c31814d67b981b5bda7b81985c962eaf4d462a006c6ec88a2928c6fdce
+content_hash: sha256:428348a937dc89586b8df3880248ba171d014df83c7296fef90262ce5841031d
 ---
 
 OffscreenCanvas组件用于绘制自定义图形。
@@ -114,7 +114,7 @@ struct OffscreenCanvasPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/7XGBjzKpSd2dtEGtZjx7uw/zh-cn_image_0000002840747075.png?HW-CC-KV=V1&HW-CC-Date=20261225T000225Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF195CFA43E4603CFD8D9633B5A5B4297F0D817EB8508AC66236E2870D73F18A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/LOdYaPk9Qkuc86QZHC3mpA/zh-cn_image_0000002843779959.png?HW-CC-KV=V1&HW-CC-Date=20261226T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=99EB7E3C6573643E1ABEA918250DB2032B4D932D93925B24867F5D18C255A973)
 
 ### height
 
@@ -152,7 +152,7 @@ struct OffscreenCanvasPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/60KjGd_NQYqQErar_Q1kwg/zh-cn_image_0000002840627083.png?HW-CC-KV=V1&HW-CC-Date=20261225T000225Z&HW-CC-Expire=31536000000&HW-CC-Sign=022A9A5121409D1345664CD9578858446C14B6734C8B64B57E839C65FD4863BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/0GoXtnWbSZywIx-gxUVtEw/zh-cn_image_0000002815740168.png?HW-CC-KV=V1&HW-CC-Date=20261226T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=066075D0CCE7A02B934343120E0A75AF0DC5C35784CE540E74C0ABF27CE19849)
 
 ## 方法
 
@@ -214,7 +214,7 @@ struct OffscreenCanvasPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/WdHhw6JDQpComRV0rCMOlA/zh-cn_image_0000002812587228.png?HW-CC-KV=V1&HW-CC-Date=20261225T000225Z&HW-CC-Expire=31536000000&HW-CC-Sign=D036CF491CC951231F68F1BCAE871F3E3009346D8DF03093D0F34C3B6CA3E883)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/nMFGZ-iTSG2HE4Z9IFU_YQ/zh-cn_image_0000002815580198.png?HW-CC-KV=V1&HW-CC-Date=20261226T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C86CFB1B26B62F9ABA08B481EE879B1960C263A426F47F6F68BCF1EB3130A9A)
 
 ### getContext10+
 
@@ -295,7 +295,7 @@ struct OffscreenCanvasExamplePage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/1Lts-PpPQS2bgzvun3ilYQ/zh-cn_image_0000002812747234.png?HW-CC-KV=V1&HW-CC-Date=20261225T000225Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F9416896F01C9F4BF1219F525DCF1EA9A4CAD187A49502D54559494F2FD06AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/RU2DREwtQqOvsImYar2FkA/zh-cn_image_0000002843859941.png?HW-CC-KV=V1&HW-CC-Date=20261226T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=B90A7BB178E461CC47141925C340BEB80C2705E197280D0FFA76CC82D02BAFE0)
 
 ## OffscreenCanvas支持并发线程绘制
 
@@ -408,4 +408,4 @@ workerPort.onmessage = (e: MessageEvents) => {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Seu5LzeERY6laiY5qsymHA/zh-cn_image_0000002840747077.png?HW-CC-KV=V1&HW-CC-Date=20261225T000225Z&HW-CC-Expire=31536000000&HW-CC-Sign=50F1900F3C83E661C5DA9537C26E4968538C0B014C3658046BBDE3E0D257710B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/H6_svZ9nR-WRSMcZi1CO8A/zh-cn_image_0000002843779961.png?HW-CC-KV=V1&HW-CC-Date=20261226T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=589FFFF8F06FDAA5CA1F7701C2235FF964925DBE9E4250850727F01F1B481EB5)

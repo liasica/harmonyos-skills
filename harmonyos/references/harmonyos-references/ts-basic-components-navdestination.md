@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: NavDestination
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 导航与切换 > NavDestination
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:19+08:00
+scraped_at: 2026-12-27T07:30:34+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:6eb04882220241fa88afb302f475866d7c80b68fface51cde413d5cb6416e5f1
+content_hash: sha256:3ad504a1781b7037d86bfd4138b46faf973ac7344e93374f0138a13434eb83f4
 ---
 
 作为子页面的根容器，用于显示[Navigation](ts-basic-components-navigation.md)的内容区。
@@ -1264,7 +1264,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/pXs2988EToqTKCkSy_Y7nw/zh-cn_image_0000002812586920.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=20D2AC59E9166C2DB3404A977BFA71DB075D0C43F27161DC14D1E1975456E77C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/H8fQtNWfRASCcCkeAvcOPg/zh-cn_image_0000002815579896.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=E822545325D233BD7EE75D65AA82BE2FBE7BFAB45CD8465288C87456FEEC3A72)
 
 ### 示例2（设置NavDestination自定义转场）
 
@@ -1405,7 +1405,7 @@ struct NavDest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/mWxB1XwjSUWlMEBMVwyMMQ/zh-cn_image_0000002812746926.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=54BDABDA1B3995ACF627A10E7B9AD780A8D4494A4D9942C8A4F8C69A100E4030)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ghakHZf3ThyWrF9JQrpTjA/zh-cn_image_0000002843859639.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF589BD288C23A150D7A05856B80C44296F65A36F0A44F5DCDBB5EE58CC7220D)
 
 ### 示例3（设置指定的NavDestination系统转场）
 
@@ -1653,13 +1653,13 @@ struct HomeBody {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/iPCezvZ-RGKCW5Km-6cvKQ/zh-cn_image_0000002840746769.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C1BD65BCC167D079294AEA540FFDD7094207C3A4E5E0A2FE5C9B9256ADE75CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/C8G57PuRRK6zkbZfUTgDbA/zh-cn_image_0000002843779659.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3F9936913775ED84A42A33999BE273AD66E0F69D72023094D32828B9E13950F)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/mH1_ROkLQ9y9tL5ZXfFklQ/zh-cn_image_0000002840626777.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0B5D220DAF576BBE70C82F71C704C087B3D1F6B07486C5F47E1A8A135F5146F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/JZb_-OEcSuOtIdrlwxT3Eg/zh-cn_image_0000002815739868.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=1503F542085727FCF3607BC645440A13954B35C676E34905549999CA84D1492A)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/9SYed9lMQ5utcsjh2VHBzQ/zh-cn_image_0000002812586922.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=91FDD9890FAC02F8B08359FDB652DBDC5143E424AD3679E5079C5D6D5A8E9EC7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/SUkg1OLWRGSfjsa5b7iORw/zh-cn_image_0000002815579898.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DE48609374654565CAAAF78CE1714A687C15F19398475A2FB3B2501C8F350D8)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ePBYF5XNTeudF8dYIifrLA/zh-cn_image_0000002812746928.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE7F61F76951CD4ABE6AEC589702BB6BCAF68A1C57AD05B0EF686F6434275CD4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/M1qBQnpYQNy0rMhurcpM6g/zh-cn_image_0000002843859641.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=23C125F60B9FDBE1E8B3402B659B428BC2E4CC31C67FBB59E48762349601F4C5)
 
 ### 示例4（NavDestination配置页面方向和对应状态栏、导航条显隐）
 
@@ -1750,7 +1750,7 @@ struct ExamplePage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Gx5x_xZcSgyZna8yIv_m4w/zh-cn_image_0000002840746771.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8ACD1BA4221E49D93FFE36E02A19879F300A9DDAE613AD78AB43D63293226F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/WOI01b24SMeACNecHmMX9g/zh-cn_image_0000002843779661.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E66744A5B4EDA7FE127AD3C5438E9911F9543A41C8CBE480339E28EA519E7C5)
 
 ### 示例5（NavDestination的onActive与onInActive生命周期）
 
@@ -1967,6 +1967,6 @@ struct NavBody {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/dKdgOF1fTKOiGEJsNGcw3Q/zh-cn_image_0000002840626779.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=E867D926F731BCDB1061703C4321FE96F7BDC39CB5AA13D6EE3F5CB6FBC5DC5B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/_snQE37-Q828rwj9bx_csw/zh-cn_image_0000002815739870.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C24A61B774987C4EC4C10C764ACF2D54809272459108925D5D07BBC7E440334)
 
 NavDestination其他用法可参考[Navigation示例](ts-basic-components-navigation.md#示例)。

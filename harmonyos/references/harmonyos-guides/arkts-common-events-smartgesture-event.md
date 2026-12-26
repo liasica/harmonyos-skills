@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-
 title: 支持智慧手势输入事件
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 添加交互响应 > 输入设备与事件 > 支持智慧手势输入事件
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:23+08:00
+scraped_at: 2026-12-27T07:27:48+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:21241e3da6333ca9cb8ccc7b81a96e7343f49d72e5c75fc5086dade65f091713
+content_hash: sha256:10842e34918dc422b6751e1e9dedfe2ead694a53089d2d177c84bbe9ec92e092
 ---
 
 从API版本26.0.0开始支持智慧手势。智慧手势指用户通过设备上的“敲一敲”，“划一划”和“翻腕”的隔空手势，实现对界面组件的选中、点击、滚动、翻页和返回等交互动作的能力。系统会根据用户的操作意图自动推断目标组件和执行动作，开发者也可接收当前手势的默认动作处理并进行自定义干预。
@@ -333,7 +333,7 @@ struct Demo1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/HiLPA3KfTB2VgduB-S4lkg/zh-cn_image_0000002812744836.png?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=D11B0EA06EA9128297D38D1E05FAC4C4EE8B870F3D908A5C130A5E965DA09476)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/cHNJ_qtDTaOy6GHsbKALSg/zh-cn_image_0000002815737788.png?HW-CC-KV=V1&HW-CC-Date=20261226T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=D55F3DE73D97CF7DF29479FA83FF2FEDC125DF5CCCAAF749E9D3D73D944266BD)
 
 ### 长列表场景
 
@@ -479,7 +479,7 @@ struct Demo2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/CfJpEt-QQEOK81q6xab3zQ/zh-cn_image_0000002840744681.png?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C5D15043B16B3A6575D21F3A6ABB0EBDF0C7DABC72C73BAE8A9C382A3F37AFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/qJr9c9x6TpKFpQ2pThhu0w/zh-cn_image_0000002815577818.png?HW-CC-KV=V1&HW-CC-Date=20261226T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2E632EEFC3C0D32169F82E2B3D9853B4BF951DE05B5050BAAB95402024F5519)
 
 ### 多组件类型场景手动控制选中态
 
@@ -663,7 +663,7 @@ struct Demo3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/zSCi7x1qQamIL-VmQM_ggw/zh-cn_image_0000002840624689.png?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D5F911E3B4EC50EC0DE58FA53C726D107F031155A61578BB1C470332B51E396)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/NQ1KugvPQd6sYFhgwGjTAA/zh-cn_image_0000002843857561.png?HW-CC-KV=V1&HW-CC-Date=20261226T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D795823BB6B060158113D7DFCD7289C9EB9B8A4ED3498DE76FFDA84C15547D6)
 
 ### Swiper组件翻页场景
 
@@ -865,4 +865,4 @@ struct Demo4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/1ScoICGfR1q7tSVituI6Gw/zh-cn_image_0000002812584836.png?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=16FE4178C682C2F6F81965F446A53B790C922B537329B67917A10E24A3D1FD56)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/t25jwyFvQqSE2Z26oQYE0g/zh-cn_image_0000002843777579.png?HW-CC-KV=V1&HW-CC-Date=20261226T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AF92A616C8F103942C942325D27D38242C53883A110DDAD68CFE8CD6E116777)

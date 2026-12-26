@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: UIPickerComponent
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 按钮与选择 > UIPickerComponent
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:17+08:00
+scraped_at: 2026-12-27T07:30:34+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:d12320f26a41dbe2f87d07509e8b97d93307747e5ec0f81d761ceff2fc1de6cf
+content_hash: sha256:9d89c279d6a021374d6df791a671918d7bde1849bb07832df0c5ac3a3e0fc54f
 ---
 
 UIPickerComponent容器是用于实现用户选择操作的组件。它支持从一组有限的选项中让用户进行单选，采用立体滚轮样式提供直观的视觉反馈和流畅的滑动体验。该组件支持选项按需定制，包括文本类型、图片类型和图文组合类型，可根据业务需求提供更丰富的信息展示，可广泛应用于时间选择、日期选择、地区选择、状态选择等多种场景。
@@ -346,7 +346,7 @@ struct UIPickerComponentAttrsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/lxMAopiSRy6MKOzE2_amEw/zh-cn_image_0000002840626815.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A716AF0B9CFB82257F4E7F2EF1FA61857B33F9C16332C1F58FAA1230FF4B3DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/ALJSYTzkQCCxe4G7hl9h8Q/zh-cn_image_0000002815739904.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=46B0EA9F2AFCC5D9F650D113AE2F4602F465D9B8B6DFCADCCE59EEB779BA1C9B)
 
 ### 示例2（设置事件回调）
 
@@ -396,7 +396,7 @@ struct UIPickerComponentEventsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/nZIuGRIMTZur2l1rNgGeoA/zh-cn_image_0000002812586958.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=07ACC9642441091BB8C8CA3C21FA85B25FEF8A1288C9D0619C5DDC3361FECEDF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/J7pRlqjbTI-MBl_OJT-lDQ/zh-cn_image_0000002815579934.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBB9071870148BCBEC7CA8828CD98B19779E4EDA5D90E5F50FF79843A50B62C0)
 
 ### 示例3（设置选中项索引值）
 
@@ -447,7 +447,7 @@ struct UIPickerComponentSelectedIndexExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/q35ldj1HRzCZD-zCfw6rKQ/zh-cn_image_0000002812746964.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=C151A42EAE6ECE9AC968D9A1C6BF1F3C8C53538F959F72F846ADFDF04A1008B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/hD03bC4xTuaVX2KxWFiJ5A/zh-cn_image_0000002843859677.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F12428F17949A5975F4777C3517F2A14CFD488D324C7CC4FC360D3FB5D168DF)
 
 ### 示例4（设置选中项指示器）
 
@@ -746,7 +746,7 @@ struct UIPickerComponentIndicatorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/9vylQDImSNyUtu-XaqmCog/zh-cn_image_0000002840746807.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=939F4BF11DD54EFABE3D609088FA03A4163BE30E1CCE96F59E32B5CF6346F521)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/RKJKtb5CSEuyKBntr64-rg/zh-cn_image_0000002843779697.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=1577221CFA904F53B74E446B01398B79631C63F3EFD1ECED2565CBC0CBFD9AF9)
 
 ### 示例5（自定义月份选择器）
 
@@ -798,7 +798,7 @@ struct MonthUIPickerComponentExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/NjzFbYVJT5KShVwOchpuzA/zh-cn_image_0000002840626817.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D2536721C1D753018C26C605CCA0085F84DE9EF026C9DC51E5F7F96EABFC888)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/qoDa3qwnQ5eKV-MbWnWg2g/zh-cn_image_0000002815739906.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2FA50AF5CCA3A28F68390154AE53E6995927441002C52B8401B7B0CBB355CDA)
 
 ### 示例6（自定义地区选择器）
 
@@ -916,7 +916,7 @@ struct RegionUIPickerComponentExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/G_npl29iSNusXzLtHsPRYA/zh-cn_image_0000002812586960.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=32CCBED3517497FE823062878EC3CB46EB24EB8554C1B918E2965150214995A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/9QcBQzvRTRigWwPDDLg9_Q/zh-cn_image_0000002815579936.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=A32775C9B734F4F2643765D44F54ED414344CA8D125962D1A11BC5AC75243239)
 
 ### 示例7（自定义选项类型）
 
@@ -1013,7 +1013,7 @@ struct UIPickerComponentExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/Injzq4lIS52NfD3dooKM3A/zh-cn_image_0000002812746966.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=74C6F80F94EFC6BD6EADB08B788306776253D8FECE7EB9E36E9EE103A6196E5F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/_ziVnaJLSz2o_2bm3us1kQ/zh-cn_image_0000002843859679.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD19D3D794A62E682C2A27F2416918155CA67A7B15BCC902CF13FC3EBE56CEF9)
 
 ### 示例8（自定义时间选择器）
 
@@ -1486,7 +1486,7 @@ struct TimeUIPickerComponentExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/PPRZvUK3Q_SiH6l2Jf0q5g/zh-cn_image_0000002840746809.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCD8362C2E1C7C7294237254DFB0F17461EE200497A8525691E95219C0009635)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/n1YyKALdStm59W9Tfy_RPg/zh-cn_image_0000002843779699.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F8A248CB2F115B78003DFCD9270E9D0C0D492AED63DE2786BB6769F56919871)
 
 ### 示例9（设置选项高度）
 
@@ -1550,7 +1550,7 @@ struct UIPickerComponentItemHeightExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/LA1GugzOQ3qU7495bxxE1g/zh-cn_image_0000002840626819.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=8071E4747605D3BBD500B56A62A9A8BF651C72F94DD5B4BF0C59111ECCD2F37F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Z6SFtCIRTRSrF3sDH-Bs1Q/zh-cn_image_0000002815739908.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D562CBB51569157FF36318B7610F00D23B3D72A29AF04CE4833DC01D11678F7)
 
 ### 示例10（设置可见选项数量）
 
@@ -1618,4 +1618,4 @@ struct UIPickerComponentDisplayedCountExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/myiDclKGSNOWJM_KyrJq-Q/zh-cn_image_0000002812586962.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=07BF64C56B1F304AF6D3E2E53DEE378BBEAD9FF97586609546D9079576C7DA6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/2z_K-4q4TEKOheHpdu3p2w/zh-cn_image_0000002815579938.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=42BE5FD618FC1337B8483BCB214F86F059A39B2BF440D016ED07D414332FFFCD)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-servic
 title: progress
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > JS服务卡片UI组件 > 基础组件 > progress
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:41+08:00
+scraped_at: 2026-12-27T07:30:52+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:640fb4e70d26855893b0976d1d84e9ac8df697b3ad242450f60e140ff2f742d7
+content_hash: sha256:d477832636dfbf8efa8cd36dc73e4bb2ce60d2efd98c6e013e35d74f3fbe6028
 ---
 
 进度条，用于显示内容加载或操作的处理进度。
@@ -120,4 +120,4 @@ type=arc
 
 **4\*4卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/fE21tITaROex2cP9qrla1A/zh-cn_image_0000002812747738.png?HW-CC-KV=V1&HW-CC-Date=20261225T000241Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFD84AE50BE65391343CFFB06E1EA7A4FB80A291C4FFAA07E4314D7A8462DF17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/H9gVsdssRuiwlCrZHbbwPQ/zh-cn_image_0000002843860445.png?HW-CC-KV=V1&HW-CC-Date=20261226T233052Z&HW-CC-Expire=31536000000&HW-CC-Sign=274E56E47BCA6F7F33CA162BACABD4235D4A0DB5B5084B06B55ED2A529F2F254)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-eve
 title: "@Event装饰器：规范组件输出"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V2） > 管理组件拥有的状态 > @Event装饰器：规范组件输出
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:18+08:00
+scraped_at: 2026-12-27T07:27:43+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:ff884a9d725a4fcb3d6b65bd2ec04ef137bfa74e362f94e9e9b11ff89dc96602
+content_hash: sha256:53d62953bdc36dd090c7d60768e4b605b4cbcc893931d39c01009bba60c38ff4
 ---
 
 为了实现子组件向父组件要求更新@Param装饰变量的能力，开发者可以使用[@Event](../harmonyos-references/ts-state-management-event.md#event)装饰器。使用@Event装饰回调方法是一种规范，表明子组件需要传入更新数据源的回调。
@@ -120,7 +120,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/u9SCPbObRW6sw0Cnff-2QQ/zh-cn_image_0000002840744179.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA4B21A437083FFFC3358716761F14C83BACC693A55E77716F7E8DC8E45E97DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/UVl0tumyStyb2OE-IUcEIA/zh-cn_image_0000002843777077.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232743Z&HW-CC-Expire=31536000000&HW-CC-Sign=08D7EE5362D76AA3264C57AF85578E4D0635BF60B58DAE93277187C7E06B197E)
 
 值得注意的是，使用@Event修改父组件的值是立刻生效的，但从父组件将变化同步回子组件的过程是异步的，即在调用完@Event的方法后，子组件内的值不会立刻变化。这是因为@Event将子组件值实际的变化能力交由父组件处理，在父组件实际决定如何处理后，将最终值在渲染之前同步回子组件。
 
@@ -168,7 +168,7 @@ struct Index2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/1dD8xjC7S1qXCI8qnDwFZA/zh-cn_image_0000002840624187.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=71C91F8E66BA6E6E0B67A436E1259BCFA9EC36F56D35662279C2AF494E852632)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/BoF1OBKMQxuAhKwyT_N03Q/zh-cn_image_0000002815737288.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232743Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F0417682E79865C194F2D74EBC156116EB28C39189D413527A9D3CAA045A869)
 
 在上面的示例中，点击文字触发@Event函数事件改变子组件的值，打印出的日志为：
 

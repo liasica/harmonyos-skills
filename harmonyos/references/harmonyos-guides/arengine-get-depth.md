@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-get-
 title: 获取深度估计信息（ArkTS）
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 深度估计 > 获取深度估计信息（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:11+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0abf73dcd2c2e171e5a86cd71fe19b9c41a53c36c55a7dc5acad297c87443696
+scraped_at: 2026-12-27T07:28:43+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:0b2b14176b1ab2c5db38834d020760e70258c79f6c43bddc6d7768750ad62920
 ---
 
 本章节给出了关键开发步骤，完整代码可以参考[示例代码](https://gitcode.com/HarmonyOS_Samples/arengine_samplecode_clientdemo_arkts)。
 
 ## 约束与限制
 
-从5.1.0(18)开始，获取深度估计信息能力支持部分Phone、部分Tablet设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持深度估计特性（[ARENGINE\_FEATURE\_TYPE\_DEPTH](../harmonyos-references/arengine-api-arengine.md#arfeaturetype)）。
+从API版本5.1.0(18)开始，获取深度估计信息能力支持部分Phone、部分Tablet设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持深度估计特性（[ARENGINE\_FEATURE\_TYPE\_DEPTH](../harmonyos-references/arengine-api-arengine.md#arfeaturetype)）。
 
 ## 接口说明
 

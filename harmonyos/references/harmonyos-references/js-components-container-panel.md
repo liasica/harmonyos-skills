@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: panel
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 容器组件 > panel
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:37+08:00
+scraped_at: 2026-12-27T07:30:47+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:32d17e2ea2f55c3d9cad104694af75d7c1522faa15fcd114a3783fe4a00e7a4d
+content_hash: sha256:400da050292d3923b648190e2aaf034c9bdfd5cf8a4a936e65a6ea68a45e982d
 ---
 
 **说明** 
@@ -166,4 +166,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/2FNKAteCRGGrkYGpVDIiNQ/zh-cn_image_0000002812587486.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000236Z&HW-CC-Expire=31536000000&HW-CC-Sign=D16E6EBC45802E0B46EF4709A2AD90910DB709BD02AF82ECB7DC11DA6A3A542B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/Ssxc8zrGQWeVlnDP2G3FHA/zh-cn_image_0000002815580456.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC22217BE96FD8C3080F13ADBA2E780A7CED3C2A85D4237C450E26CE81522D33)

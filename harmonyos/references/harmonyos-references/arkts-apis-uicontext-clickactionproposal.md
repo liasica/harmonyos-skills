@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (ClickActionProposal)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (ClickActionProposal)
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:01+08:00
+scraped_at: 2026-12-27T07:30:21+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:99fba4933b1d16d49d43062f17c017d7f5e5428cff39287a28babb95bc6f7087
+content_hash: sha256:833ec04547d58e792aa2f4fd8ee050a5b3baac38447004e79a866378f9caefad
 ---
 
 智慧手势点击动作处理。当通过[registerMonitor](arkts-apis-uicontext-smartgesturecontroller.md#registermonitor)接口动态自定义智慧手势行为时，设置返回值[Class (GestureHandlingResolution)](arkts-apis-uicontext-gesturehandlingresolution.md)的selectedProposal为该类型对象，会触发目标组件的点击操作。
@@ -100,4 +100,4 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/in7Rj1q2SPeFgHlq0bfs4A/zh-cn_image_0000002812586608.png?HW-CC-KV=V1&HW-CC-Date=20261225T000201Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A3000CAD508D43D88E283F2F807EB471BFF9872A88AABD4E72E43ED82C6641A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/FTDZybBoTxiZ6hebkHMeHQ/zh-cn_image_0000002815579590.png?HW-CC-KV=V1&HW-CC-Date=20261226T233020Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4A8554289E8DDB0C38295383972495854BBB3F9927A4EB41FCEC95E53334528)

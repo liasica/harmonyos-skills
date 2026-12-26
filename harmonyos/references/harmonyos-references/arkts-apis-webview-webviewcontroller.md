@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (WebviewController)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (WebviewController)
 category: harmonyos-references
-scraped_at: 2026-12-25T08:03:02+08:00
-doc_updated_at: 2026-12-24
-content_hash: sha256:819da7f495ad448eccf2c8166097a71f8973f8c7159b5c086852324e7b2b9404
+scraped_at: 2026-12-27T07:31:10+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:0a17220eaf20c4913e368c8534b0e4b9737d40d8d4bfeda03b5bc0e028bee3c5
 ---
 
 WebviewController是Web组件各种行为的核心控制器，提供网页加载与导航控制、JavaScript交互、生命周期、滚动控制、页面缩放与内容查找、消息端口通信、缓存与证书管理等广泛功能。一个WebviewController对象只能控制一个Web组件，且必须在Web组件和WebviewController绑定后，才能调用WebviewController上的方法（静态方法除外）。
@@ -2098,7 +2098,7 @@ zoom(factor: number): void
 | --- | --- |
 | 17100001 | Init error. The WebviewController must be associated with a Web component. |
 | 17100004 | Function not enabled. |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
 
 **示例：**
 
@@ -3257,7 +3257,7 @@ scrollTo(x:number, y:number, duration?:number): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | 17100001 | Init error. The WebviewController must be associated with a Web component. |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
 
 **示例：**
 
@@ -3342,7 +3342,7 @@ scrollBy(deltaX:number, deltaY:number,duration?:number): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | 17100001 | Init error. The WebviewController must be associated with a Web component. |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
 
 **说明** 
 
@@ -3436,7 +3436,7 @@ scrollByWithResult(deltaX: number, deltaY: number): boolean
 | 错误码ID | 错误信息 |
 | --- | --- |
 | 17100001 | Init error. The WebviewController must be associated with a Web component. |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
 
 **说明** 
 
@@ -3520,7 +3520,7 @@ slideScroll(vx:number, vy:number): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | 17100001 | Init error. The WebviewController must be associated with a Web component. |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
 
 **示例：**
 
@@ -3988,7 +3988,7 @@ pageUp(top: boolean): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | 17100001 | Init error. The WebviewController must be associated with a Web component. |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. |
 
 **示例：**
 
@@ -4072,7 +4072,7 @@ pageDown(bottom: boolean): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | 17100001 | Init error. The WebviewController must be associated with a Web component. |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. |
 
 **示例：**
 
@@ -6501,7 +6501,7 @@ setScrollable(enable: boolean, type?: ScrollType): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed. |
 | 17100001 | Init error. The WebviewController must be associated with a Web component. |
 
 **示例：**
@@ -7382,7 +7382,11 @@ struct WebComponent {
 
 startCamera(): void
 
-开启当前网页摄像头捕获。使用摄像头功能前请在module.json5中添加权限: ohos.permission.CAMERA，具体权限的添加方法请参考[在配置文件中声明权限](../harmonyos-guides/declare-permissions.md#在配置文件中声明权限)。
+开启当前网页摄像头捕获。
+
+**说明** 
+
+请在module.json5中添加权限：ohos.permission.CAMERA，具体权限的添加方法请参考[在配置文件中声明权限](../harmonyos-guides/declare-permissions.md#在配置文件中声明权限)。
 
 **系统能力：** SystemCapability.Web.Webview.Core
 
@@ -7681,7 +7685,7 @@ precompileJavaScript(url: string, script: string | Uint8Array, cacheOptions: Cac
        try {
          controller.precompileJavaScript(config.url, content, config.options)
            .then(errCode => {
-             console.error("precompile successfully! " + errCode);
+             console.info("precompile successfully! " + errCode);
            }).catch((errCode: number) => {
              console.error("precompile failed. " + errCode);
          });
@@ -9090,6 +9094,7 @@ getScrollOffset(): ScrollOffset
 ```ts
 // xxx.ets
 import { webview } from '@kit.ArkWeb';
+import { componentUtils } from '@kit.ArkUI';
 
 @Entry
 @Component
@@ -9116,9 +9121,11 @@ struct WebComponent {
         .key("web_01")
         .overScrollMode(this.mode)
         .onTouch(() => {
-          this.controllerX = this.controller.getScrollOffset().x;
-          this.controllerY = this.controller.getScrollOffset().y;
-          let componentInfo = this.getUIContext().getComponentUtils().getRectangleById("web_01");
+          let offset = this.controller.getScrollOffset();
+          this.controllerX = offset.x;
+          this.controllerY = offset.y;
+          // 通过getRectangleById获取Web组件高度，用于判断网页向上过滚动时下边界与Web组件下边界的偏移量
+          let componentInfo: componentUtils.ComponentInfo = this.getUIContext().getComponentUtils().getRectangleById("web_01");
           let webHeight = this.getUIContext().px2vp(componentInfo.size.height);
           let pageHeight = this.controller.getPageHeight();
           if (this.controllerY < 0) {
@@ -9185,7 +9192,7 @@ getPageOffset(): ScrollOffset
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 801 | Capability not supported. |
+| 801 | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported. |
 
 **示例：**
 
@@ -9804,6 +9811,7 @@ setErrorPageEnabled(enable: boolean): void
 ```ts
 // xxx.ets
 import { webview } from '@kit.ArkWeb';
+import { BusinessError } from '@kit.BasicServicesKit';
 @Entry
 @Component
 struct WebComponent {
@@ -9812,11 +9820,13 @@ struct WebComponent {
     Column() {
       Web({ src: 'www.example.com', controller: this.controller })
        .onControllerAttached(() => {
-            this.controller.setErrorPageEnabled(true);
-            if (!this.controller.getErrorPageEnabled()) {
-                this.controller.setErrorPageEnabled(true);
-            }
-        })
+        try {
+          this.controller.setErrorPageEnabled(true);
+          console.info('errorPageEnabled: ' + this.controller.getErrorPageEnabled());
+        } catch (error) {
+          console.error(`ErrorCode: ${(error as BusinessError).code},  Message: ${(error as BusinessError).message}`);
+        }
+      })
     }
   }
 }
@@ -9849,6 +9859,7 @@ getErrorPageEnabled(): boolean
 ```ts
 // xxx.ets
 import { webview } from '@kit.ArkWeb';
+import { BusinessError } from '@kit.BasicServicesKit';
 @Entry
 @Component
 struct WebComponent {
@@ -9857,11 +9868,13 @@ struct WebComponent {
     Column() {
       Web({ src: 'www.example.com', controller: this.controller })
        .onControllerAttached(() => {
-            this.controller.setErrorPageEnabled(true);
-            if (!this.controller.getErrorPageEnabled()) {
-                this.controller.setErrorPageEnabled(true);
-            }
-        })
+        try {
+          let enabled: boolean = this.controller.getErrorPageEnabled();
+          console.info('errorPageEnabled: ' + enabled);
+        } catch (error) {
+          console.error(`ErrorCode: ${(error as BusinessError).code},  Message: ${(error as BusinessError).message}`);
+        }
+      })
     }
   }
 }
@@ -10745,7 +10758,11 @@ struct WebComponent {
 
 resumeMicrophone(): void
 
-恢复当前网页麦克风捕获。使用麦克风功能前请在module.json5中添加权限: ohos.permission.MICROPHONE，具体权限的添加方法请参考[在配置文件中声明权限](../harmonyos-guides/declare-permissions.md#在配置文件中声明权限)。
+恢复当前网页麦克风捕获。
+
+**说明** 
+
+请在module.json5中添加权限：ohos.permission.MICROPHONE，具体权限的添加方法请参考[在配置文件中声明权限](../harmonyos-guides/declare-permissions.md#在配置文件中声明权限)。
 
 **系统能力：** SystemCapability.Web.Webview.Core
 
@@ -11011,9 +11028,6 @@ struct WebComponent {
         .onControllerAttached(() => {
           try {
             this.userAgent = this.controller.getUserAgent();
-            let metaData: webview.UserAgentMetadata = new webview.UserAgentMetadata();
-            metaData.setPlatform("HarmonyOS");
-            this.controller.setCustomUserAgent(this.userAgent);
             let enabled: boolean = webview.WebviewController.getUserAgentClientHintsEnabled();
             console.info("isUserAgentClientHintsEnabled:", enabled);
             webview.WebviewController.setUserAgentClientHintsEnabled(true);

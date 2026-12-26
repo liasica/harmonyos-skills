@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-focus
 title: Web组件焦点管理
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页交互 > Web组件焦点管理
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:31+08:00
+scraped_at: 2026-12-27T07:27:56+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:a407787d4c3672266f7f49c45a3904084805e5cbdf742567029947ebd775f48c
+content_hash: sha256:885ec9c3518a6f33af3f934439bcab4652efc455ffdc40a2d2369ddaad4aa0b7
 ---
 
 开发者可利用Web组件的焦点管理功能，有效管理Web组件的获焦与失焦，同时利用H5端的W3C标准接口，管理网页界面上唯一可交互的元素获焦与失焦。
@@ -140,7 +140,7 @@ struct WebComponent {
 
 通过requestFocus()接口主动请求获焦，并监听通用接口onFocus和onBlur事件，改变Web组件边框颜色。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/zvUrTzuoSBGBgiLqj3358A/zh-cn_image_0000002840625001.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235931Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DF4E9626FF183F6D7F72A81740E92112B4FD927EB67FBEDE7EF2704B8695A40)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/2UIyp4gCTSObHtxQ35TdeQ/zh-cn_image_0000002843857873.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=B67CFACA9357BDB217B463E86EEF54FC3073D0085883DEE5F4AF9EE50AC30267)
 
 ## Web组件内H5元素焦点控制
 
@@ -228,4 +228,4 @@ form.addEventListener(
 
 通过监听W3C接口focus和blur事件，改变输入背景色。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/LAPU2DKkR-2DmPG3VtxOwA/zh-cn_image_0000002812585148.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235931Z&HW-CC-Expire=31536000000&HW-CC-Sign=06F6DFB1253FAA2875EF70FCDE2DC6F4D5A99C859A5BC5BDB69CF72D044825B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/5OEdQg-4RSu_k4crsakPvw/zh-cn_image_0000002843777891.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6FA9F3F98B5C881EFFAE2409E69F642B512F2C26FDEB7275DC48C1F9DB37C5E)

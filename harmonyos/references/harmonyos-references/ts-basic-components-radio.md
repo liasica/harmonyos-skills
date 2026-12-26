@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Radio
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 按钮与选择 > Radio
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:19+08:00
+scraped_at: 2026-12-27T07:30:35+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:f6701ece170541372174ba123b8694284fb8bb0975ed3498dae81d3478b7fdcd
+content_hash: sha256:610eedc85f1562111bb376050fa82b606fe74446bbd145c6b40a226e0e9d4c9a
 ---
 
 单选框，提供单选类型的用户交互选择项。
@@ -319,7 +319,7 @@ struct RadioExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/ryz0WOmfSWCbdmbbETD2PQ/zh-cn_image_0000002840746823.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=785A1402338FF9E2E4E07670B631E4BE6C56D5103B37E74AD9342564D662C57A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/BY8RoTsiTjK7IaMPchunaQ/zh-cn_image_0000002843779713.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233034Z&HW-CC-Expire=31536000000&HW-CC-Sign=57253B40E944AABEDC3834C6D5213440DE4BBAF397D5E9998C1E00B758EA7D43)
 
 ### 示例2 （设置选中样式）
 
@@ -376,7 +376,7 @@ struct RadioExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/9D8YCohgSbWCI2D5LYoLlA/zh-cn_image_0000002840626833.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=46AAC6750ADCCD6313E36D672845477A8A82D249FEFE14F94C0D6D4561048A8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/_TR6J6lQQi2BdnLgMdfa6A/zh-cn_image_0000002815739922.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233034Z&HW-CC-Expire=31536000000&HW-CC-Sign=B542CDCBB21CCCF08572FCFA9E79FA5B7EC4D4BA2006E9B82604FB09ACA74522)
 
 ### 示例3（设置自定义样式）
 
@@ -442,4 +442,4 @@ struct RadioExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/enpURul_RC-nkT7ZDMwG9g/zh-cn_image_0000002812586978.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D0BE10973233EB8170B62AB0F16C40B0EC6A257CA230EA1EF3FB1CB06B75883)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/pzhBRVs-RTmTT79Namy4zA/zh-cn_image_0000002815579952.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233034Z&HW-CC-Expire=31536000000&HW-CC-Sign=46A8D89FBCDD7140D6C4E422E213E4E048FA1A9DDDB723B42E4FA38EEFBFF9FC)

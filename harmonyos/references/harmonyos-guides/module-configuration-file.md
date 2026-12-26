@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-config
 title: module.json5配置文件
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 应用配置文件 > module.json5配置文件
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:06+08:00
-doc_updated_at: 2026-12-24
-content_hash: sha256:cdf1ce1d1ee8e162d1d77402c6a6a6235f5d55c3b984d22ea060520624390c1b
+scraped_at: 2026-12-27T07:27:31+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:2b1a5ac58b95cd383362d5f9b88047200407fd77803bbcd0a1edeb3238440c27
 ---
 
 模块级配置文件，包含模块的基本配置信息、UIAbility组件和ExtensionAbility组件信息，以及应用运行过程中需要的权限信息，用于向编译工具、操作系统和应用市场提供应用的基本信息。每个模块下必须包括一个module.json5配置文件，文件所在目录为工程名称/模块名称（例如entry）/src/main/module.json5。
@@ -1234,7 +1234,7 @@ resources/base/profile路径下的theme\_config.json资源文件示例如下：
 
 | 属性名称 | 含义 | 数据类型 | 是否可缺省 |
 | --- | --- | --- | --- |
-| phone | 手机设备需要支持的设备特性，当前支持取值如下：  - large\_screen：表示设备需要支持[大屏横屏](../best-practices/bpta-multi-device-screen-layout.md#section6493354468)。  - paint：表示设备屏幕需要支持手写笔绘画能力。从API version 23开始，支持使用该字段配置。 | 字符串数组 | 可缺省，缺省值为空数组。 |
+| phone | 手机设备需要支持的设备特性，当前支持取值如下：  - large\_screen：表示设备需要支持[大屏横屏](../doccenter-multi-device/bpta-multi-device-screen-layout.md#大屏横屏)。  - paint：表示设备屏幕需要支持手写笔绘画能力。从API version 23开始，支持使用该字段配置。 | 字符串数组 | 可缺省，缺省值为空数组。 |
 | 2in1 | PC/2in1设备需要支持的设备特性，当前支持取值如下：  - paint：表示设备屏幕需要支持手写笔绘画能力。从API version 23开始，支持使用该字段配置。 | 字符串数组 | 可缺省，缺省值为空数组。 |
 | wearable | 智能表需要支持的设备特性，当前支持取值如下：  - child：表示设备需要是儿童智能表。从API version 24开始，支持使用该字段配置。 | 字符串数组 | 可缺省，缺省值为空数组。 |
 

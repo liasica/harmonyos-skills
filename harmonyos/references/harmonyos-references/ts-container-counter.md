@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: Counter
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 信息展示 > Counter
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:23+08:00
+scraped_at: 2026-12-27T07:30:38+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:84aeae49ee68dbe71ba655707d7366ca2f5029cf53b08de17cdaaf29aaa08a5a
+content_hash: sha256:13ac1ca47c4115d5d5d05a4d0e2bb28db8f6733e01a0ec6ce72c29e5dc8baeac
 ---
 
 计数器组件，提供增加或减少的计数操作。适用于商品数量选择、参数调整等需要频繁修改数值的场景，帮助用户快速直观地调整数值。
@@ -152,4 +152,4 @@ struct CounterExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/EFvs8altR0OGxLqz7S8p1g/zh-cn_image_0000002812747192.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000221Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCE668F0F18446162A2B6FFC20DA1119A087E7CB8D6A9CB043CDA449537D9431)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/b8xaDX8HQYKy4qQoQA1R_Q/zh-cn_image_0000002843859901.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233038Z&HW-CC-Expire=31536000000&HW-CC-Sign=32ED0A4115DB84A7F23ED55F9A49C2B0BF414C5A82DD3C058BC75668F4B204D1)

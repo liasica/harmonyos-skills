@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口进行JSON操作
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口进行JSON操作
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:48+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:572f435c531e4f2c147b6e08c44fc06deaef90eac05606d9b4a0b512c37e06cf
+scraped_at: 2026-12-27T07:29:20+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:b0d874a8f31c8b80c067ad1049300c33306701f697b54aeff542217af0e9a50f
 ---
 
 ## 简介
@@ -27,7 +27,7 @@ content_hash: sha256:572f435c531e4f2c147b6e08c44fc06deaef90eac05606d9b4a0b512c37
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)，本文仅展示接口对应的C++相关代码。
 
-### OH\_JSVM\_JsonParse & OH\_JSVM\_JsonStringify
+### OH\_JSVM\_JsonParse() & OH\_JSVM\_JsonStringify()
 
 解析JSON对象，并输出有效的解析结果。
 
@@ -44,7 +44,7 @@ static JSVM_Value JsonParseNumber(JSVM_Env env, JSVM_CallbackInfo info)
     JSVM_Value jsonObject = nullptr;
     // 调用OH_JSVM_JsonParse函数解析JSON数字，并将结果存储在JSON对象中
     JSVM_CALL(OH_JSVM_JsonParse(env, jsonString, &jsonObject));
-    double number = 0.0f;
+    double number = 0.0;
     JSVM_CALL(OH_JSVM_GetValueDouble(env, jsonObject, &number));
     OH_LOG_INFO(LOG_APP, "Test JSVM jsonParseNumber: %{public}f", number);
     return nullptr;

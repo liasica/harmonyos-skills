@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-configura
 title: app.json5配置文件
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 应用配置文件 > app.json5配置文件
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:10:51+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:20bd104d3b5580a1e05aa68aeab80fe69ac13668fd042d7ccc765df11d806955
+scraped_at: 2026-12-27T07:27:30+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:67ea410c1c4176d87a95388b42380f2890c15cda0ab2640878fe50e4d9bafc6a
 ---
 
 应用级配置文件，包含应用的全局配置信息和特定设备类型的配置信息，用于向编译工具、操作系统和应用市场提供应用的基本信息。每个工程下必须包含一个app.json5配置文件，文件所在目录为工程名称/AppScope/app.json5。
@@ -110,7 +110,7 @@ app.json5配置文件包含以下标签。
 | targetPriority | 标识当前应用的优先级，取值范围为1~100。配置targetBundleName标签之后，才支持配置该标签。 | 数值 | 该标签可缺省，缺省值为1。 |
 | generateBuildHash | 标识当前应用的所有HAP和HSP是否由打包工具生成哈希值。  该标签配置为true时，该应用下的所有HAP和HSP都会由打包工具生成对应的哈希值。系统OTA升级时，若应用的versionCode保持不变，可根据哈希值判断应用是否需要升级。  - true：当前应用下所有HAP和HSP都会由打包工具生成对应的哈希值。  - false：当前应用下所有HAP和HSP都不会由打包工具生成对应的哈希值。  **说明：**  该标签仅对预置应用生效。 | 布尔值 | 该标签可缺省，缺省值为false。 |
 | 2in1 | 标识对PC/2in1设备做的特殊配置，可以配置的属性标签为minAPIVersion。  如果使用该属性对PC/2in1设备做了特殊配置，则应用在PC/2in1设备中会采用此处配置的属性值，并忽略在app.json5公共区域配置的属性值。 | 对象 | 该标签可缺省，缺省时PC/2in1设备使用app.json5公共区域配置的属性值。 |
-| GWPAsanEnabled | 标识应用程序是否开启[GWP-asan](../best-practices/bpta-stability-gwpasan-detection.md#section2735718353)堆内存检测工具，用于对内存越界、内存释放后使用等内存破坏问题进行分析。  - true：应用程序开启GWP-asan检测。  - false：应用程序不开启GWP-asan检测。 | 布尔值 | 该标签可缺省，缺省值为false。 |
+| GWPAsanEnabled | 标识应用程序是否开启[GWP-Asan](../doccenter-app-quality/bpta-stability-gwpasan-detection.md)堆内存检测工具，用于对内存越界、内存释放后使用等内存破坏问题进行分析。  - true：应用程序开启GWP-Asan检测。  - false：应用程序不开启GWP-Asan检测。 | 布尔值 | 该标签可缺省，缺省值为false。 |
 | [appEnvironments](app-configuration-file.md#appenvironments标签) | 标识当前应用配置的应用环境变量。 | 对象数组 | 该标签可缺省，缺省值为空。 |
 | maxChildProcess | 标识应用通过fork或clone创建的最大总进程数。若应用包含多个模块，以entry模块的配置为准。  取值范围：[0，512]，0表示最大值512，其余数值以实际配置为准。 | 数值 | 该标签可缺省，缺省时使用系统配置的默认值512。 |
 | [multiAppMode](app-configuration-file.md#multiappmode标签) | 标识当前应用配置的多开模式。仅bundleType为app的应用的entry或feature模块配置有效，存在多个模块时，以entry模块的配置为准。 | 对象 | 该标签可缺省，缺省值为空。 |

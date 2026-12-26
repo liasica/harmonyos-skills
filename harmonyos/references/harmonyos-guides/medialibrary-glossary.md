@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/medialibrary-
 title: Media Library Kit术语
 breadcrumb: 指南 > 媒体 > Media Library Kit（媒体文件管理服务） > Media Library Kit术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:48+08:00
-doc_updated_at: 2026-08-03
-content_hash: sha256:c799c3dd7825663891d327a2d6250cdc1c25d4916c40a3470fa79859d526c889
+scraped_at: 2026-12-27T07:28:41+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:8077a96929f649002a490c3816fb089e22b44a28c4ad120bb49ff9a72884ad87
 ---
 
 ## D
@@ -22,7 +22,7 @@ content_hash: sha256:c799c3dd7825663891d327a2d6250cdc1c25d4916c40a3470fa79859d52
 
 ### FetchResult；检索结果
 
-媒体资源或相册查询操作返回的结果集对象。提供对查询结果的遍历和访问能力，可通过getFirstObject、getAllObjects等方法获取查询到的媒体资产或相册对象，查询完成后需要调用close方法释放资源。
+媒体资源或相册查询操作返回的结果集对象。提供对查询结果的遍历和访问能力，可通过getFirstObject、getAllObjects等方法获取查询到的媒体资源或相册对象，查询完成后需要调用close方法释放资源。
 
 ## M
 
@@ -40,7 +40,7 @@ content_hash: sha256:c799c3dd7825663891d327a2d6250cdc1c25d4916c40a3470fa79859d52
 
 ### MediaAssetManager；媒体资产管理器
 
-用于请求和管理媒体资源数据的核心组件。支持请求图片数据、请求动态照片对象、加载应用沙箱的动态照片等功能，提供高质量模式和快速模式两种资源交付策略，用于高效获取媒体资源内容。
+用于请求和管理媒体资源数据的核心组件。支持请求图片数据、请求动态照片对象、加载应用沙箱的动态照片等功能，提供快速模式、高质量模式和均衡模式三种资源交付策略，用于高效获取媒体资源内容。
 
 ### MovingPhoto；动态照片
 

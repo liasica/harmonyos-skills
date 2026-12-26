@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-gestur
 title: 绑定手势事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 手势处理 > 绑定手势 > 绑定手势事件
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:13+08:00
+scraped_at: 2026-12-27T07:30:31+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:3c4f5338106bcda0802190ba82c3b829c510aea9f62b0fc3f73ce561748d93fe
+content_hash: sha256:aa3dea620ff5d326682a1299246b81e30049b68fe1fad48892f8ac6b4ba97678
 ---
 
 为组件绑定不同类型的手势事件，并设置事件的响应方法；支持普通手势绑定、父组件优先识别手势和父子组件同时触发手势，适用于组件交互响应、父子组件手势优先级控制以及多组件手势协同触发等场景。
@@ -188,7 +188,7 @@ struct GestureSettingsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/ioEg2CNBRq6jTNFpfQnsqg/zh-cn_image_0000002840746661.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8AD7691EEED3CCBF5A873865CD5247C0327E58F0973B583FBBAC959A0D10D9F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/pa-FuPD1SL-SDToRRh7qsg/zh-cn_image_0000002843779555.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233031Z&HW-CC-Expire=31536000000&HW-CC-Sign=340443926AAAF7CBD6F0B159A707733A2065FCBE8A592593365179002DCC1EA1)
 
 ### 示例2（实时监测参与滑动手势的有效触点数量）
 
@@ -259,4 +259,4 @@ struct PanGestureWithFingerCount {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/wIjK3n4KR0ixef49RYbt6A/zh-cn_image_0000002840626671.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000212Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFA6E8D6EC36F9353CFBE1A390D9CE2E07AD16DCABFBF8DDFE13DC68BD8BDDF0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/oyn9YM27S9W6FWh3Ak5PYA/zh-cn_image_0000002815739764.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233031Z&HW-CC-Expire=31536000000&HW-CC-Sign=01833C570811340F37D64CA883242ACB5AD4FE6BA3ABB8C737724ECF948D3010)

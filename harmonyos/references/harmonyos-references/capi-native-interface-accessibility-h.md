@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_interface_accessibility.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > native_interface_accessibility.h
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:17+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:0de78cf84f377f4e87960d6a0d4d63405587838f4a4926f434cf1ff0459a995c
+scraped_at: 2026-12-27T07:30:54+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:3462572c2a7994bd3770cb4d4f8bc16bd61f189b151f78611953e9399c46fb91
 ---
 
 ## 概述
@@ -103,7 +103,7 @@ content_hash: sha256:0de78cf84f377f4e87960d6a0d4d63405587838f4a4926f434cf1ff0459
 | [int32\_t OH\_ArkUI\_AccessibilityElementInfoSetBackgroundColor(ArkUI\_AccessibilityElementInfo\* elementInfo, const char\* backgroundColor)](capi-native-interface-accessibility-h.md#oh_arkui_accessibilityelementinfosetbackgroundcolor) | 为[ArkUI\_AccessibilityElementInfo](capi-arkui-accessibility-arkui-accessibilityelementinfo.md)设置背景色。 |
 | [int32\_t OH\_ArkUI\_AccessibilityElementInfoSetBackgroundImage(ArkUI\_AccessibilityElementInfo\* elementInfo, const char\* backgroundImage)](capi-native-interface-accessibility-h.md#oh_arkui_accessibilityelementinfosetbackgroundimage) | 为ArkUI\_AccessibilityElementInfo设置背景图片。 |
 | [int32\_t OH\_ArkUI\_AccessibilityElementInfoSetBlur(ArkUI\_AccessibilityElementInfo\* elementInfo, const char\* blur)](capi-native-interface-accessibility-h.md#oh_arkui_accessibilityelementinfosetblur) | 为[ArkUI\_AccessibilityElementInfo](capi-arkui-accessibility-arkui-accessibilityelementinfo.md)设置模糊效果。 |
-| [int32\_t OH\_ArkUI\_AccessibilityElementInfoSetHitTestBehavior(ArkUI\_AccessibilityElementInfo\* elementInfo, const char\* hitTestBehavior)](capi-native-interface-accessibility-h.md#oh_arkui_accessibilityelementinfosethittestbehavior) | 为[ArkUI\_AccessibilityElementInfo](capi-arkui-accessibility-arkui-accessibilityelementinfo.md)设置触摸测试的响应逻辑及节点阻塞规则。取值为“Default”（默认不阻断）、“Block”（阻断自身及子组件）、“Transparent”（自身不响应但子组件可响应）、“None”（自身和子组件都不响应），不能为空指针。 |
+| [int32\_t OH\_ArkUI\_AccessibilityElementInfoSetHitTestBehavior(ArkUI\_AccessibilityElementInfo\* elementInfo, const char\* hitTestBehavior)](capi-native-interface-accessibility-h.md#oh_arkui_accessibilityelementinfosethittestbehavior) | 为[ArkUI\_AccessibilityElementInfo](capi-arkui-accessibility-arkui-accessibilityelementinfo.md)设置触摸测试的响应逻辑及节点阻塞规则。取值为“Default”（默认行为，不阻塞触摸测试）、“Block”（阻断自身及子组件）、“Transparent”（自身不响应但子组件可响应）、“None”（自身和子组件都不响应），不能为空指针。 |
 | [int32\_t OH\_ArkUI\_AccessibilityElementInfoSetComponentIdentifier(ArkUI\_AccessibilityElementInfo\* elementInfo, const char\* identifier)](capi-native-interface-accessibility-h.md#oh_arkui_accessibilityelementinfosetcomponentidentifier) | 为无障碍节点信息[ArkUI\_AccessibilityElementInfo](capi-arkui-accessibility-arkui-accessibilityelementinfo.md)设置组件标识，可用于自动化测试识别特定组件。 |
 | [ArkUI\_AccessibilityElementInfo\* OH\_ArkUI\_CreateAccessibilityElementInfo(void)](capi-native-interface-accessibility-h.md#oh_arkui_createaccessibilityelementinfo) | 创建一个[ArkUI\_AccessibilityElementInfo](capi-arkui-accessibility-arkui-accessibilityelementinfo.md)对象，创建后需要调用[OH\_ArkUI\_DestoryAccessibilityElementInfo](capi-native-interface-accessibility-h.md#oh_arkui_destoryaccessibilityelementinfo)释放。 |
 | [void OH\_ArkUI\_DestoryAccessibilityElementInfo(ArkUI\_AccessibilityElementInfo\* elementInfo)](capi-native-interface-accessibility-h.md#oh_arkui_destoryaccessibilityelementinfo) | 销毁一个[ArkUI\_AccessibilityElementInfo](capi-arkui-accessibility-arkui-accessibilityelementinfo.md)对象。 |
@@ -1675,7 +1675,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetHitTestBehavior(ArkUI_AccessibilityE
 
 * hitTestBehavior用于控制组件在触摸测试过程中的响应行为，决定触摸事件是否可以穿透该组件。
 * 此属性主要供UiTest自动化测试框架使用。取值范围参考HitTestMode，包括：
-* “Default”：默认行为，不阻断触摸事件。
+* “Default”：默认行为，不阻塞触摸测试。
 * “Block”：阻断自身及子组件的触摸事件。
 * “Transparent”：自身不响应触摸事件，但子组件可以响应。
 * “None”：自身和子组件都不响应触摸事件。
@@ -1688,7 +1688,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetHitTestBehavior(ArkUI_AccessibilityE
 | 参数项 | 描述 |
 | --- | --- |
 | [ArkUI\_AccessibilityElementInfo](capi-arkui-accessibility-arkui-accessibilityelementinfo.md)\* elementInfo | 表示指向[ArkUI\_AccessibilityElementInfo](capi-arkui-accessibility-arkui-accessibilityelementinfo.md)的指针。 |
-| const char\* hitTestBehavior | 表示触摸测试响应模式，取值为“Default”（默认行为，不阻断触摸事件）、“Block”（阻断自身及子组件的触摸事件）、“Transparent”（自身不响应但子组件可响应）、“None”（自身和子组件都不响应），不能为空指针。 |
+| const char\* hitTestBehavior | 表示触摸测试响应模式，取值为“Default”（默认行为，不阻塞触摸测试）、“Block”（阻断自身及子组件的触摸事件）、“Transparent”（自身不响应但子组件可响应）、“None”（自身和子组件都不响应），不能为空指针。 |
 
 **返回：**
 

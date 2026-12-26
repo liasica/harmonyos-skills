@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/store-iap-san
 title: 测试数字商品服务
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > 数字商品服务 > 测试数字商品服务
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:24+08:00
+scraped_at: 2026-12-27T07:28:51+08:00
 doc_updated_at: 2026-09-23
-content_hash: sha256:c088024add59620b02b80a4ffc3c9f9b0d2bb38bb280719a39a6915716c367f8
+content_hash: sha256:b25172a450aafcd7e25f1e9cf25a881690b04c64adc31b3018600ae5dcff6ff7
 ---
 
 沙盒测试允许开发者在接入数字商品服务的调测过程中无需真实付款即可完成数字商品的购买等相关测试。
@@ -23,10 +23,10 @@ content_hash: sha256:c088024add59620b02b80a4ffc3c9f9b0d2bb38bb280719a39a6915716c
   1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择“用户与访问”。
   2. 左侧导航栏选择“沙盒测试 > 测试账号”，点击“新增”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/o6pe0UBgTai_WfmJT_DN0w/zh-cn_image_0000002812745890.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=D86EB9B168B1A318717CFF9FA42FE796F8286FCA7B98989E0048EBDCD3691AFB)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/qxWWeDp7TkKFq1F9zUaZxw/zh-cn_image_0000002815738840.png?HW-CC-KV=V1&HW-CC-Date=20261226T232850Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D61FD1928FB945E460AA41620459D1AE8B8E18E0201C586741D08FA752D3CD8)
   3. 填写测试账号信息后，点击“确认”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/Bb2asjy8RBqGqynVeOYLTw/zh-cn_image_0000002840745733.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=07F181A1067C3585003DC9230F7BCF5F34C99FB79B75DBC18FFA15460015137B)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/khfutzOhSQePQ3xCYe2GgA/zh-cn_image_0000002815578870.png?HW-CC-KV=V1&HW-CC-Date=20261226T232850Z&HW-CC-Expire=31536000000&HW-CC-Sign=9055B21C34EAC968FEEC0F5CCAA8590A9D7DAAAAE772B5C64081EC04FBE98691)
 
   **说明** 
 
@@ -64,7 +64,7 @@ content_hash: sha256:c088024add59620b02b80a4ffc3c9f9b0d2bb38bb280719a39a6915716c
 
 如果未显示截图的提示页面，表示本次交易未进入沙盒测试环境，继续测试会实际扣费，请检查当前是否满足沙盒测试的两个条件。开发者也可在应用中使用[isSandboxActivated](../harmonyos-references/iap-iap.md#iapissandboxactivated)接口来检查当前沙盒环境不可用的原因。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/gHPXCle4RU6kigRRgvRW_w/zh-cn_image_0000002840625745.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C8390650F7E704AF2CF693E33436621359FBADC672BCF5D3CCA6BC7FBBAA790)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/F2k-HPbZQSqWJ4vkxwfJgg/zh-cn_image_0000002843858613.png?HW-CC-KV=V1&HW-CC-Date=20261226T232850Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1D77C20A8EF59193F197CED1FF38A9BA81019E8201CF71762BDF3F0CEBC1049)
 
 ## 测试自动续期订阅商品
 
@@ -76,7 +76,7 @@ content_hash: sha256:c088024add59620b02b80a4ffc3c9f9b0d2bb38bb280719a39a6915716c
 * 在沙盒测试环境下，订阅首期由用户发起后会自动续期五次（累计共六期），后续需用户手动操作以恢复订阅；若同时涉及[促销场景](iap-subscription-functions.md#提供优惠)，系统将优先完成优惠周期内的自动续期，再继续进行六次续期，此场景下总续期次数为优惠周期数与六次续期之和。
 * 沙盒测试拉起收银台时，会在收银台展示沙盒测试提示，结果页也有沙盒环境的标志，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/ViFnrLVyQ3Khhdh3GcPYlw/zh-cn_image_0000002812585888.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=4171F76D857A03A0A4853AE4A22441C4FF3DC169A764BB221797C2242B7A490E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/4tyJnQA_Rmq1Tm_Qcgghyg/zh-cn_image_0000002843778633.png?HW-CC-KV=V1&HW-CC-Date=20261226T232850Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C5793AC96014C46B52FBD7CFEF15A3F448C08A40163CF604FAB3019ECD8C69F)
 
 ## 测试非续期订阅商品购买
 
@@ -86,7 +86,7 @@ content_hash: sha256:c088024add59620b02b80a4ffc3c9f9b0d2bb38bb280719a39a6915716c
 * IAP购买成功后的收据信息[PurchaseOrderPayload](../harmonyos-references/iap-data-model.md#purchaseorderpayload)中，会携带值为"SANDBOX"的environment字段，标识此次购买为沙盒测试的记录。
 * 沙盒测试拉起收银台时，会在收银台展示沙盒测试提示，结果页也有沙盒环境的标志，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/ekchVL5PQi6bclaJy0JsKA/zh-cn_image_0000002812745892.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A0FD1FF4D6B49E5B38D9495A38770B412A556F9AD97846704DA78332A1481A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/Eh5UlaxoTdmSewRGYhRW5w/zh-cn_image_0000002815738842.png?HW-CC-KV=V1&HW-CC-Date=20261226T232850Z&HW-CC-Expire=31536000000&HW-CC-Sign=901C6DFDA38A840445780B6E0B69FE1A8AD2AAFBFB11E1C3BBD25383AC3F5DCC)
 
 ## 清除沙盒账号的购买历史记录
 
@@ -96,10 +96,10 @@ content_hash: sha256:c088024add59620b02b80a4ffc3c9f9b0d2bb38bb280719a39a6915716c
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择“用户与访问”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/7xYwTtQpSG6NS_LMSxj04Q/zh-cn_image_0000002840745735.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=4738CBB4C919BF1EE81BCC091863D19BA38A0B7B4C05CC0CA5F8AAEFC1C70A21)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/vr-KlON3R1aojMfZ3zbFsg/zh-cn_image_0000002815578872.png?HW-CC-KV=V1&HW-CC-Date=20261226T232850Z&HW-CC-Expire=31536000000&HW-CC-Sign=9476DC946F03F71A9DAD91FEA80A18B952632CA36486FD38691DA5A09C04ADFD)
 2. 左侧导航栏选择“沙盒测试 > 测试账号”，勾选对应的测试账号，点击右上角的“清除购买历史记录”按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/l3Wk4aDhRxOl9WcI_e_ANA/zh-cn_image_0000002840625747.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2305E783715C9C41615F87E2AF149101BC9BD3F45B82AC80278EF4415C83905)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/ONYFoyPVTZWknQT3H4uU9g/zh-cn_image_0000002843858615.png?HW-CC-KV=V1&HW-CC-Date=20261226T232850Z&HW-CC-Expire=31536000000&HW-CC-Sign=F851EC470B7463D218BCCD73B2419C785DF8DEECC3093CF06111DDF56462611C)
 3. 在出现的提示弹窗中，点击“确认”按钮，随后该账号在沙盒环境中产生的购买历史记录将被清除，此操作无法被撤销。如果该沙盒账号的购买次数较多，则清除其购买历史记录可能需要更长时间。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/ttrCnVFlTEWZ1u3205f7mA/zh-cn_image_0000002812585890.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=9775FB931EC0F33140ED47567473F5A42316E63180B0833F04EF3E7F2A29AED0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/V8JvfeVQQGudc4yUvJIf1Q/zh-cn_image_0000002843778635.png?HW-CC-KV=V1&HW-CC-Date=20261226T232850Z&HW-CC-Expire=31536000000&HW-CC-Sign=F466826843B6B9D743FB90B8A4F228B8C35C48C92827275B03C3B46586DC2705)

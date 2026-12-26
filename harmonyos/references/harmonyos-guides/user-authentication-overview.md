@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/user-authenti
 title: User Authentication Kit简介
 breadcrumb: 指南 > 系统 > 安全 > User Authentication Kit（用户认证服务） > User Authentication Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:48+08:00
-doc_updated_at: 2026-09-20
-content_hash: sha256:5d78c8c5c3bb805b055febb7c2286595c3edb39956c0e49fa42b58b0076547ae
+scraped_at: 2026-12-27T07:28:14+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:60134fbc288c9fd87d3e15a27a5cfe0ab96029c6a79e293e2ffb5b4d75847faa
 ---
 
 User Authentication Kit（用户认证服务）提供了基于用户在设备本地注册的锁屏口令、人脸、指纹、伴随设备来认证用户身份的能力。
@@ -20,7 +20,7 @@ User Authentication Kit（用户认证服务）提供了基于用户在设备本
 
 ### 单设备场景（口令认证、指纹认证、人脸认证）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/1dYg8hCuQvOMQxvL8ZfbuQ/zh-cn_image_0000002812745416.png?HW-CC-KV=V1&HW-CC-Date=20261224T235948Z&HW-CC-Expire=31536000000&HW-CC-Sign=409CC5BCCFA222B284B1C997E62260BA247A9BBC80EB94AE93F88FF6020CFF74)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/RHEQ2RN_ROWxKI0xmXVENQ/zh-cn_image_0000002815738368.png?HW-CC-KV=V1&HW-CC-Date=20261226T232814Z&HW-CC-Expire=31536000000&HW-CC-Sign=A07D228336308ED57A78753BEA79F7F42B14552082E9642FB412F4FC45DF297A)
 
 ### 伴随设备场景
 
@@ -34,11 +34,11 @@ User Authentication Kit（用户认证服务）提供了基于用户在设备本
 
 伴随设备无感认证，伴随设备需具有持续跟踪用户能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/4ZqxiCDaQ2qpDShH_Ql0aw/zh-cn_image_0000002840745261.png?HW-CC-KV=V1&HW-CC-Date=20261224T235948Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3271A8A5733B23C254C5C453BEC5475971119EC3462F75D2C18976397CA7973)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/v7AeefDITpeOsWYfhrNp5g/zh-cn_image_0000002815578398.png?HW-CC-KV=V1&HW-CC-Date=20261226T232814Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB08C97103197D30F76CA596A334B7FBD743A742143F8B43A1A5C6E6C64B7A68)
 
 伴随设备代理认证，伴随设备需具备独立认证用户身份的能力。如在多屏协同场景中，PC/2in1设备作为伴随设备，用户可通过PC/2in1设备完成本地人脸或指纹认证，当前该能力仅开放给系统应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/3JwrMXuRQnCp2u3a2jEbzQ/zh-cn_image_0000002840625271.png?HW-CC-KV=V1&HW-CC-Date=20261224T235948Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6AF90C82230A167D6C2F390D44AE2F6229C0E89A6975F9461815876AA54220C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/aW6SrX9iQeu5T_aHc9rr8g/zh-cn_image_0000002843858141.png?HW-CC-KV=V1&HW-CC-Date=20261226T232814Z&HW-CC-Expire=31536000000&HW-CC-Sign=57E78457601A0EF1B8EE335E708945C030C7971B61FFCDD2EB8CA0EFAD64DA5C)
 
 ## 约束与限制
 
@@ -58,7 +58,7 @@ User Authentication Kit（用户认证服务）提供了基于用户在设备本
 
 * **归一化认证接口提供多种身份认证能力**
 
-  提供系统级身份认证能力：锁屏口令认证、人脸认证、指纹认证、伴随设备认证，核心认证逻辑下沉TEE（Trust Execution Environment，可信执行环境）中。其中伴随设备认证的方式，从API版本26.0.0开始支持。
+  提供系统级身份认证能力：锁屏口令认证、人脸认证、指纹认证、伴随设备认证，核心认证逻辑下沉TEE（Trusted Execution Environment，可信执行环境）中。其中伴随设备认证的方式，从API版本26.0.0开始支持。
 
   屏蔽不同认证因子的差异，调用锁屏口令、人脸、指纹、伴随设备认证的接口归一。
 
@@ -91,7 +91,7 @@ User Authentication Kit（用户认证服务）提供了基于用户在设备本
 
 统一用户认证框架架构如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/giZ0vIRNR3etzOH7LLCb2A/zh-cn_image_0000002812585416.png?HW-CC-KV=V1&HW-CC-Date=20261224T235948Z&HW-CC-Expire=31536000000&HW-CC-Sign=306FB8F5E27A0C502F10FFB1640228C338AD264A51CABF8A4563E06C3BC11FF5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/3nh6uZPASw-m8URkVtLYXA/zh-cn_image_0000002843778161.png?HW-CC-KV=V1&HW-CC-Date=20261226T232814Z&HW-CC-Expire=31536000000&HW-CC-Sign=E29568AB5E426F1B4650B528ED2A35885BB4B4B4FE7740861865F01E3305CB2A)
 
 用户认证框架主要包括四个部分：
 
@@ -198,7 +198,7 @@ FAR越低，FRR越高，认证的安全性越高，但合法用户被错误拒�
 
 伴随设备是一种协同认证能力，提供基于用户所持有的伴随设备对用户进行身份认证的功能。
 
-伴随设备认证是系统支持的一种用户认证执行器，按照统一用户认证定义的资源注册接口，将伴随设备认证相关资源信息注册到统一用户认证框架，并根据框架调完成可信设备的注册、删除和认证。
+伴随设备认证是系统支持的一种用户认证执行器，按照统一用户认证定义的资源注册接口，将伴随设备认证相关资源信息注册到统一用户认证框架，并根据框架调度完成可信设备的注册、删除和认证。
 
 主设备添加伴随设备过程中，主设备和伴随设备会交换各自的认证相关信息，该凭据主要用于保护认证阶段主设备与伴随设备之间交互信息的安全性。因此，主设备侧和伴随设备侧都需要在可信执行环境内保存和使用该凭据信息。
 

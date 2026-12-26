@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/screentimegua
 title: 拉起应用选择页
 breadcrumb: 指南 > 应用服务 > Screen Time Guard Kit（屏幕时间守护服务） > 应用选择页 > 拉起应用选择页
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:42+08:00
+scraped_at: 2026-12-27T07:29:09+08:00
 doc_updated_at: 2026-09-23
-content_hash: sha256:34509ce5be875ae9170421d6a39734c1e9b7819fdd8151bd68c40785141c681f
+content_hash: sha256:fafd991acc8650cd9f8a1883f9fa4b83419a60ddc3fdefc001fbc9158b80d307
 ---
 
 ## 场景介绍
@@ -14,11 +14,11 @@ content_hash: sha256:34509ce5be875ae9170421d6a39734c1e9b7819fdd8151bd68c40785141
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/-_ddbCPyRqKxfAB2LfHIsw/zh-cn_image_0000002840746157.png?HW-CC-KV=V1&HW-CC-Date=20261225T000042Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EFC1DC318B8F9CE80DF04E4C409155F9E70F82549F2C7ACDBBC3E2FA5F100C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/meGYfom_QwCmJMml23PhAw/zh-cn_image_0000002843779055.png?HW-CC-KV=V1&HW-CC-Date=20261226T232909Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0A7835ACF8767A71AA59CE3D02E768D1E0CEAEE3BE32B76F156207F245C00C8)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/yTrQswfvSlq8wQOdoeopSQ/zh-cn_image_0000002840626167.png?HW-CC-KV=V1&HW-CC-Date=20261225T000042Z&HW-CC-Expire=31536000000&HW-CC-Sign=C97E64D0F2F6E2AFC1A5D9664484E30F2055E03D0ABBBDDBD0379CDFFACADB80)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/c7j5PNR5SKy3Dg6oumiDbw/zh-cn_image_0000002815739264.png?HW-CC-KV=V1&HW-CC-Date=20261226T232909Z&HW-CC-Expire=31536000000&HW-CC-Sign=908EBEEB83C9E8D2EF92C76FBEFC244EB97D14784FC9D6FCAD9D6CAA6ED6F48F)
 
 流程说明：
 

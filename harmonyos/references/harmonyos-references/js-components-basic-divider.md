@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: divider
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 基础组件 > divider
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:36+08:00
+scraped_at: 2026-12-27T07:30:48+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:f318a9fcf9fe0173aea970c225e477cda7de66cfbc3b1488f221e925fac0400e
+content_hash: sha256:25d0ec3890fc2e890aa2bf4c4720e7056d0947a0e446c46707715498531f3380
 ---
 
 **说明** 
@@ -96,4 +96,4 @@ content_hash: sha256:f318a9fcf9fe0173aea970c225e477cda7de66cfbc3b1488f221e925fac
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/ceE2SODxTKiLt4DgiRyQPA/zh-cn_image_0000002812587492.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000236Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EF0F93650A6D70CDBC730013F31F723B8B1FAC4B93227C513B2DC6EB900349B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/MvDvDvgCSHGVpfrGllWdQA/zh-cn_image_0000002815580462.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T233048Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E1CBDC46FF44573264A6C88A7CE7628BC6EE98B5E1EA481CE1B1015D2525115)

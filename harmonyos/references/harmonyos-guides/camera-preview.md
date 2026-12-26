@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-previe
 title: 预览(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 预览(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:10+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:89d0a98560005a0d6a389723d5bc2f0d19921fbc148c704d97ca8867d5a22434
+scraped_at: 2026-12-27T07:28:36+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:8305602ce64d8cbb90a0c65e851065fc6446863fcda07e3f13ad7f6e45b97d5b
 ---
 
 ## 概述
@@ -22,7 +22,7 @@ content_hash: sha256:89d0a98560005a0d6a389723d5bc2f0d19921fbc148c704d97ca8867d5a
 
 基础预览是自定义相机核心的功能，用户打开相机应用后，首先看到的就是实时的预览画面，该功能为画面调整、拍摄等操作提供基础。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/igqJFUkET62KWjaBEFk0gQ/zh-cn_image_0000002840745473.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED63D99478F2B45F359ED7A7BB5BA59464E62F83F3856998151582072A635D28)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/BLin7eRUTlKWqMSXTmKVyA/zh-cn_image_0000002815578610.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD58CE3A035A51876D35091B0B0ADE065849328A3350BE3D7AE308BB4D4AEA01)
 
 ### 实现原理
 
@@ -40,7 +40,7 @@ content_hash: sha256:89d0a98560005a0d6a389723d5bc2f0d19921fbc148c704d97ca8867d5a
 4. 创建预览输出流。
 5. 配置相机会话Session并启动。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/QTd2yppnQGyiBSdXVt4htQ/zh-cn_image_0000002840625485.png?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3A14A47A4608986D18C746A5E39F72C1D6FCDD15656D2BDF3C77AC1C08D010C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/TdB-y-U5TryK6jHfU1IfNw/zh-cn_image_0000002843858353.png?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B080DFC81AB8470622A5B10E542E6E726CA0F46B613B5B67FD88854591FCA94)
 
 ### 开发步骤
 
@@ -323,7 +323,7 @@ content_hash: sha256:89d0a98560005a0d6a389723d5bc2f0d19921fbc148c704d97ca8867d5a
 
 ### 切换前后置镜头
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/rNco1t-NSqmpQQpeSho68w/zh-cn_image_0000002812585628.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3FF23446C58243D8D81B31D667E425F8C9CC7DD306BB994D815578A9642996D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/v5fZURWIQ9Sdgz97j1SKHQ/zh-cn_image_0000002843778373.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADA98C827E76167FC330DE52BA25B70E78E2447BDC9DACD485775F9036F70909)
 
 预览页面中用isFront属性标识前置还是后置镜头，根据isFront获取[camera.CameraPosition](../harmonyos-references/arkts-apis-camera-e.md#cameraposition)的值。关于折叠屏CameraPosition的选择可参考[相机硬件差异](../best-practices/bpta-multi-device-camera.md#section13854163154917)。
 
@@ -363,7 +363,7 @@ toggleCameraPositionButton() {
 
 ### 设置相机焦距
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/1EEdTnpPR0SWaw6gr4JWPw/zh-cn_image_0000002812745632.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B135898641400F7CDCF6A8A221AB6ECCE71A07BFFD7F06B5B9C36FDC97EC642)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Xtd-JjX7ThOkzoZ0GW1mrQ/zh-cn_image_0000002815738582.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0909E844B93567753EBF9EAE3F3658F13037ADD876D24B5110FE1686B664F154)
 
 使用[getZoomRatioRange()](../harmonyos-references/arkts-apis-camera-zoomquery.md#getzoomratiorange11)方法获取当前相机设备支持设置的焦距范围，根据业务需求在页面上生成相应焦距的按钮。
 
@@ -392,7 +392,7 @@ setSmoothZoom(zoom: number): void {
 
 ### 设置闪光灯
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/AqScmCDQRWSaCeryDWBCiw/zh-cn_image_0000002840745475.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=76875346C57C3B21DE6F8BB213D85A231FB74C3F0D277819425970EB0C21FCD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/HVjUMQxjRYehlkvdYY_QTQ/zh-cn_image_0000002815578612.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C96CEB9EC8D3AF6E7DAC7DADB72A90FB468F03F095A0320C9E732CE5F3BF87B)
 
 使用[setFlashMode()](../harmonyos-references/arkts-apis-camera-flash.md#setflashmode11)方法设置闪光灯模式，在设置前需使用[isFlashModeSupported()](../harmonyos-references/arkts-apis-camera-flashquery.md#isflashmodesupported11)方法检测设备是否支持设置所选闪光灯模式。
 
@@ -415,7 +415,7 @@ setFlashMode(flashMode: camera.FlashMode): void {
 
 点击预览区域，以点击处为焦点进行对焦，并显示对焦框。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/VzsNhQMeTFyCQnveunG62g/zh-cn_image_0000002840625487.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=070CE0E4B1E68FA98937B066F3E7C34CADFBD8DFAA574C1C552097C733D9B3BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/4zaAAmUJQr6ZANOjPphu7A/zh-cn_image_0000002843858355.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B051CE33D9F4D22BEEA84F9DD73735E33CB6D8A1BAB5A4B232C7B0EC1EFFB92)
 
 设置焦点[camera.Point](../harmonyos-references/arkts-apis-camera-i.md#point)的坐标是以充电口在右侧时横向设备方向为基准，该坐标系左上角为{ 0，0 }，右下角为{ 1，1 }。
 
@@ -425,7 +425,7 @@ setFlashMode(flashMode: camera.FlashMode): void {
 
 * 屏幕旋转角度为0：由下图可知，在焦点所处相机画面坐标系中，触碰点距原点在x轴方向的距离为y，在y轴方向的距离为w - x。由于该坐标系为0-1坐标系，所以实际焦点坐标为{ y / h, (w - x) / w }，即{ y / h, 1 - x / w }。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/bZXSKu8sTaechgytz7Hwsw/zh-cn_image_0000002812585630.png?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED39EDE1A236BD73AA20FE4A2F28BC9EAA6F21C2FDA69B9FE00AF1B4F59791C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/uM2k1unkTZ2pGsG9tnnPCw/zh-cn_image_0000002843778375.png?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB9839CF0784791461F947FBADF9160CEA7AF0EBA3E3FEA938BDCFF43C8D3C29)
 
 同理，其他屏幕旋转方向上焦点坐标同可以计算出：
 
@@ -510,7 +510,7 @@ export function getClampedChildPosition(childSize: Size, parentSize: Size, point
 
 点击预览区域，设置点击处为曝光中心点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/uL-KQzUhTFegAzTz4hD5Tg/zh-cn_image_0000002812745634.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9617DEE67E9BCEDFBEBB71677A834AD45CDFC5EAD01A944EE35EAE1CE52BA92)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/9-gahg1hTWSpzNK5PETD6w/zh-cn_image_0000002815738584.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=55255ECA74CCECE8FB1EC130DA6DF07099B3190281BEF2C23CD4CE9D7D8B4776)
 
 在相机会话启动后，使用[setExposureMode()](../harmonyos-references/arkts-apis-camera-autoexposure.md#setexposuremode11)方法设置曝光模式为EXPOSURE\_MODE\_CONTINUOUS\_AUTO，当点击预览画面时，设置曝光模式为EXPOSURE\_MODE\_AUTO，以支持曝光区域中心点设置。在设置前需检测相机是否支持该曝光模式。手动设置结束后将曝光模式切换为EXPOSURE\_MODE\_CONTINUOUS\_AUTO，以获得更好的曝光体验。
 
@@ -543,7 +543,7 @@ setMeteringPoint(point: camera.Point): void {
 
 ### 设置预览帧率
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/V-B3mIQ4SVSXRAlxik6_YQ/zh-cn_image_0000002840745477.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=B488ED0F87DA9543DCA64C1445868DEAD1D6E7D3B107B884C98DA20B668CB4BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/zLf9P9pGS7ui1-QC4AEc4A/zh-cn_image_0000002815578614.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=46BBBD71348B05F0E54F399701149F7B2C3D88791A5D714DAAB679D25BDC61D5)
 
 使用[PreviewOutput.getSupportedFrameRates()](../harmonyos-references/arkts-apis-camera-previewoutput.md#getsupportedframerates12)方法获取预览流支持的帧率范围。
 
@@ -579,7 +579,7 @@ setFrameRate(minFps: number, maxFps: number): void {
 
 在预览画面进行手势捏合操作，预览画面焦距会随捏合手势进行对应缩放调整。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/XS9Y17NCQguNKynieZn1xQ/zh-cn_image_0000002840625489.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4FA3E38E039326A00D7C3DA17F88E3D43A849EC2559FD274C2F4AA76B18F131)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/Ne23niKcRlOtqxIum07R_Q/zh-cn_image_0000002843858357.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=77AE4AE49BF6DF3EF0158AE85D21DB2ABFD0F896276B8633BD6E872EB774D7A3)
 
 使用[PinchGesture()](../harmonyos-references/ts-basic-gestures-pinchgesture.md)接口给预览区域元素绑定捏合事件。
 
@@ -616,7 +616,7 @@ XComponent({
 
 将相机预览画面划分为9个等比例区域（3×3宫格），为用户提供精准的构图参考框架。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/pTwoNu7VT0OkMkA-xqs2Cg/zh-cn_image_0000002812585632.png?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=F30FB8E8C8D62CD14F44E15C0A7DF18ED15B3F3FF09B0D3E525150503FA82D75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/M9gkMVMsRuSSp4nMfI0dOA/zh-cn_image_0000002843778377.png?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=87B2F44EDC844B8CDB4DB5F2AB27F39507E07FC5C3E978E1B2303352E021B512)
 
 获取预览区域的宽高，通过行数和列数计算出每条网格线的起始坐标，在[Canvas](../harmonyos-references/ts-components-canvas-canvas.md)上进行绘制。注意设置[hitTestBehavior](../harmonyos-references/ts-universal-attributes-hit-test-behavior.md#hittestbehavior)属性为HitTestMode.Transparent，不影响下方预览区域的正常交互。
 
@@ -683,7 +683,7 @@ Stack({
 
 设备旋转过程中，水平仪指示线始终垂直于重力方向，当设备水平时（x轴或y轴垂直于重力方向），水平仪指示线由虚线变为实线。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/Ihyy6hf5SfiyBPwf89yQgQ/zh-cn_image_0000002812745636.png?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=460D53B758F4F87CC629C676EBC3E1BA3E5F1BAF82D0E4EF8E8B0BB005E8450E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/yRrC9Z8aT8qs4vJVoUzM0A/zh-cn_image_0000002815738586.png?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE9F35D6EFC645B9315F88355FE7B44FEB8C09E968E4D32F3C07D24943E00A68)
 
 水平仪的实现需要用到重力加速度传感器。通过[sensor](../harmonyos-references/js-apis-sensor.md)模块获取重力加速度在x, y, z轴方向上的分量。以充电口在下的竖屏方向为基准，x, y, z轴的方向如下。
 
@@ -693,7 +693,7 @@ Stack({
 
 由下图可知，水平仪指示线与x轴的夹角用θ表示，若要指示线始终垂直重力方向，则tanθ = g(x) / -g(y)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/pm1b7dTCQ2maNmMtUVwLlw/zh-cn_image_0000002840745479.png?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ECA14B66049E7BCB28E653844273D5E1E45FE4C1F48E260B99BA5D557563B7A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/9hhsU0czS3Cwjg171Kxamg/zh-cn_image_0000002815578616.png?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4258357AF825545788FB001802260BA85F95CD96F82F3C92410EE6B84230D04)
 
 在module.json5中配置加速度传感器权限。
 
@@ -781,7 +781,7 @@ export struct LevelIndicator {
 
 若相机在超过特定时间内未进行任何操作，则会暂停预览并显示遮罩。点击遮罩可重新启动预览，避免相机资源长时间浪费，从而降低功耗。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/31_3OfzVTciaUf6UWapLug/zh-cn_image_0000002840625491.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=F63DED466878CF5C40A5A0BDE3D75CCA424C89D37219D8E6C0AAD930FAE42149)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/0BCuLr9JQF-f-R8HeqWcyA/zh-cn_image_0000002843858359.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA6FAE0482DB3FD88992C8448579A4175EC9F166C321EBD0B210F2518E825D80)
 
 实现带刷新方法的定时器类，初始化时传入计时结束的回调函数。需要重置计时时间，调用refresh()方法实现。
 
@@ -864,7 +864,7 @@ wakeupMask() {
 
 当相机应用在退后台之后由于安全策略会被强制断流。当从后台切换至前台时，需要重启相机设备的预览流、拍照流以及相机会话。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/OSGTKAdLRhW7K4Ey1q1wlw/zh-cn_image_0000002812585634.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE9FC742A05840212915F069F3718123D3A6E5C5D82B0FDFA8E4D9E619DAE109)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/7pMupYn_Ty6Uvta-UcvIww/zh-cn_image_0000002843778379.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=72E45CE6CFB090CC3ECA45C77610F934BACA18D70C40F8C5A168F941117A990D)
 
 使用[ApplicationContext.on('applicationStateChange')](../harmonyos-references/js-apis-inner-application-applicationcontext.md#applicationcontextonapplicationstatechange10)方法注册对当前应用前后台状态变化的监听。在切换至后台触发的[onApplicationBackground()](../harmonyos-references/js-apis-app-ability-applicationstatechangecallback.md#applicationstatechangecallbackonapplicationbackground)回调函数中释放相机相关资源。在切换至前台触发的[onApplicationForeground()](../harmonyos-references/js-apis-app-ability-applicationstatechangecallback.md#applicationstatechangecallbackonapplicationforeground)回调函数中重新启动相机及预览。
 
@@ -887,7 +887,7 @@ registerApplicationStateChange(): void {
 
 相机拍摄人像时，在预览画面上添加人脸检测框可以辅助对焦和构图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Rbc_B5RCS--0LMGyZNZzDA/zh-cn_image_0000002812745638.png?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=509C09851B512920692CB7710A729A51CDD91897089D26847A8C0CF89B50410C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/O8KWwM8HRgKB_Z00lRGAGw/zh-cn_image_0000002815738588.png?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E56E0F267E953A33C81197914B33744991604B3FE9B8E9AB3AF704E420375722)
 
 相机的[元数据](camera-metadata.md)输出流携带了人脸检测信息，应用可配置元数据输出流并读取检测信息绘制检测框。相较于[基于Core Vision Kit的人脸检测](core-vision-face-detector.md)能力，元数据输出流在相机预览时返回数据更快，性能更好，具体对比如下：
 
@@ -1036,7 +1036,7 @@ registerApplicationStateChange(): void {
 5. 监听帧到达事件。
 6. 处理并释放帧数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/knfLWdJDS5mA0qqkF2Numg/zh-cn_image_0000002840745481.png?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=9984C18B26F340E181FF1F7D04989D9BA2E3AD7B07BD2A5B1D983BCFD2269D67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/dUuvCuf5QeC79wu7xBCg1g/zh-cn_image_0000002815578618.png?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0E2C5C193C6A6F2F79B46271331AA99F3B0AB52389D44AE93DA90072E6385C8)
 
 ### 开发步骤
 

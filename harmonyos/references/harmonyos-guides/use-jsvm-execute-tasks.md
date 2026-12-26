@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-exec
 title: 使用JSVM-API接口进行任务队列相关开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口进行任务队列相关开发
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:05+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:b1a5a7ea768bce9d546af30edbbe58b1819a71f6ef0c51f2a189132d22039871
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:db58abd7d248f9ea996e3ffb30d6e82a5c9429894f801b1d8f76e30004502f01
 ---
 
 ## 简介
 
 在虚拟机内启动任务队列，检查队列中是否有待处理的微任务。任务队列可由外部事件循环执行。
 
-从API版本18开始，支持通过[OH\_JSVM\_SetMicrotaskPolicy](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_setmicrotaskpolicy)设置虚拟机实例的微任务执行策略。
+从API版本18开始，支持通过[OH\_JSVM\_SetMicrotaskPolicy()](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_setmicrotaskpolicy)设置虚拟机实例的微任务执行策略。
 
 ## 基本概念
 
@@ -31,13 +31,13 @@ content_hash: sha256:b1a5a7ea768bce9d546af30edbbe58b1819a71f6ef0c51f2a189132d220
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)，本文仅展示接口对应的C++相关代码。
 
-权限要求：示例中的WebAssembly.instantiate在API版本26.0.0之前需应用申请JIT权限（ohos.permission.kernel.ALLOW\_EXECUTABLE\_FORT\_MEMORY），无该权限时Promise会被reject；API版本26.0.0起jitless场景下可经解释器执行。申请流程可参考[JSVM申请JIT权限指导](jsvm-apply-jit-profile.md)。
+权限要求：示例中的WebAssembly.instantiate()在API版本26.0.0之前需应用申请JIT权限（ohos.permission.kernel.ALLOW\_EXECUTABLE\_FORT\_MEMORY），无该权限时Promise会被reject；API版本26.0.0起jitless场景下可经解释器执行。申请流程可参考[JSVM申请JIT权限指导](jsvm-apply-jit-profile.md)。
 
 运行限制：坚盾守护模式下WebAssembly的可用性随版本变化，具体技术规范详见[JSVM坚盾守护模式](jsvm-secure-shield-mode.md)。
 
-C接口侧（OH\_JSVM\_CompileWasmModule 等）的版本化行为与错误码，请参见[使用JSVM-API接口进行WebAssembly模块相关开发](use-jsvm-about-wasm.md)。
+C接口侧（OH\_JSVM\_CompileWasmModule() 等）的版本化行为与错误码，请参见[使用JSVM-API接口进行WebAssembly模块相关开发](use-jsvm-about-wasm.md)。
 
-### OH\_JSVM\_PumpMessageLoop & OH\_JSVM\_PerformMicrotaskCheckpoint
+### OH\_JSVM\_PumpMessageLoop() & OH\_JSVM\_PerformMicrotaskCheckpoint()
 
 启动任务队列，执行微任务。
 
@@ -160,20 +160,21 @@ JSVM API TEST: Called Finally
 
 未申请JIT权限时（API版本26.0.0之前）Promise被reject，then回调不执行，仅打印 Called Finally。示例未处理该rejection，实际工程需自行添加 .catch() 分支捕获失败原因。
 
-### OH\_JSVM\_SetMicrotaskPolicy
+### OH\_JSVM\_SetMicrotaskPolicy()
 
 设置微任务执行策略，通过该接口，用户可以将策略设置为JSVM\_MicrotaskPolicy::JSVM\_MICROTASK\_EXPLICIT或JSVM\_MicrotaskPolicy::JSVM\_MICROTASK\_AUTO。默认模式下，微任务的执行策略为JSVM\_MicrotaskPolicy::JSVM\_MICROTASK\_AUTO。
 
 微任务策略：
 
-* JSVM\_MicrotaskPolicy::JSVM\_MICROTASK\_EXPLICIT ： 微任务在用户调用 OH\_JSVM\_PerformMicrotaskCheckpoint 后执行
+* JSVM\_MicrotaskPolicy::JSVM\_MICROTASK\_EXPLICIT： 微任务在用户调用 OH\_JSVM\_PerformMicrotaskCheckpoint() 后执行
 * JSVM\_MicrotaskPolicy::JSVM\_MICROTASK\_AUTO： 微任务在 JS 调用栈为空时自动执行
 
 cpp 部分代码
 
-```cpp
+```
 // OH_JSVM_SetMicrotaskPolicy的样例方法
-static int SetMicrotaskPolicy(JSVM_VM vm, JSVM_Env env) {
+static int SetMicrotaskPolicy(JSVM_VM vm, JSVM_Env env)
+{
     // 默认或将策略设置为 JSVM_MICROTASK_AUTO 的行为
     const char *scriptEvalMicrotask = R"JS(
         evaluateMicrotask = false;
@@ -203,7 +204,8 @@ static int SetMicrotaskPolicy(JSVM_VM vm, JSVM_Env env) {
     CHECK_RET(OH_JSVM_GetValueBool(env, hasEvaluateMicrotask, &val));
     OH_LOG_INFO(
         LOG_APP,
-        "Policy: JSVM_MICROTASK_EXPLICIT, evaluateMicrotask before calling OH_JSVM_PerformMicrotaskCheckpoint: %{public}d",
+        "Policy: JSVM_MICROTASK_EXPLICIT, evaluateMicrotask before calling "
+        "OH_JSVM_PerformMicrotaskCheckpoint: %{public}d",
         val);
 
     CHECK_RET(OH_JSVM_PerformMicrotaskCheckpoint(vm));
@@ -211,19 +213,22 @@ static int SetMicrotaskPolicy(JSVM_VM vm, JSVM_Env env) {
     CHECK_RET(OH_JSVM_GetValueBool(env, hasEvaluateMicrotask, &val));
     OH_LOG_INFO(
         LOG_APP,
-        "Policy: JSVM_MICROTASK_EXPLICIT, evaluateMicrotask after calling OH_JSVM_PerformMicrotaskCheckpoint: %{public}d",
+        "Policy: JSVM_MICROTASK_EXPLICIT, evaluateMicrotask after calling "
+        "OH_JSVM_PerformMicrotaskCheckpoint: %{public}d",
         val);
 
     return 0;
 }
 
-static void RunDemo(JSVM_VM vm, JSVM_Env env) {
+static void RunDemo(JSVM_VM vm, JSVM_Env env)
+{
     if (SetMicrotaskPolicy(vm, env) != 0) {
         OH_LOG_ERROR(LOG_APP, "Run Microtask Policy failed");
     }
 }
 
-static int32_t TestJSVM() {
+static int32_t TestJSVM()
+{
     JSVM_InitOptions initOptions = {0};
     JSVM_VM vm;
     JSVM_Env env = nullptr;

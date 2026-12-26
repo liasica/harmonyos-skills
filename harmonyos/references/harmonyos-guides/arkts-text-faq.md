@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-text-fa
 title: 使用文本常见问题
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发调试调优 > UI开发常见问题 > 使用文本常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:29+08:00
+scraped_at: 2026-12-27T07:27:54+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2923e1b51d1853edddbfcb05dbde8161a1518f1ddf887ce37b4780f57151a28b
+content_hash: sha256:efd624709e408fe9c1cf0fb53bdd09e981312ed9556b0db3da45cdb8b98ce7c7
 ---
 
 本文档介绍使用文本的常见问题并提供参考。
@@ -20,7 +20,7 @@ content_hash: sha256:2923e1b51d1853edddbfcb05dbde8161a1518f1ddf887ce37b4780f5715
 
 在Text组件上未设置宽度，当内容过长时，省略号与组件边缘之间会留有较大空白，且内容更新时省略号的位置会发生变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/f2kFeUIRTKeShD51Wv7Mmg/zh-cn_image_0000002812745086.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235929Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FA89C26C3517F43D7B9788998714002DEAF8411F39ADED795CB15C018F785EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/UP5_Ke8fStuC07YdQ5oucg/zh-cn_image_0000002815738038.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6D9590CB7B5851C10564682B4A359D39B971EFC3A97989BF3EFCFC3A0414436)
 
 **原因分析**
 
@@ -65,7 +65,7 @@ struct WordBreakExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/bhdCn_KsTDG5idkdHQvAnQ/zh-cn_image_0000002840744931.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235929Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF668577A8D75FB67204190824E4F56459276A14F79031B14A3383CB9D131488)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/oR3t-v3qQo6diFEeS2vMew/zh-cn_image_0000002815578068.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1311AB21A9F8C41F1C3A9E421B2889972A0F0BF9D144C44D85044330C0DFD81)
 
 ### Text组件如何实现行末展开样式
 
@@ -126,7 +126,7 @@ struct HeightAdaptivePolicy {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/S8ZXZLIWTkCV_vGOML18Bg/zh-cn_image_0000002840624939.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235929Z&HW-CC-Expire=31536000000&HW-CC-Sign=D86DE00033626944296D9F1FD52C63085750855F2CD0E9D906BC494FBC9E5D0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/EjRx2PYGSXe1XN0k-7Qr9Q/zh-cn_image_0000002843857811.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5925906B8A708BAF4AEE4FF17C0CF3907F5DAC583CC27AFDCD46DE6CA5180BB)
 
 ### 在文本前后添加自定义标签
 
@@ -251,7 +251,7 @@ struct LengthMetric {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/qIAG-C_LTQOJxGU_q9Xs_g/zh-cn_image_0000002812585086.png?HW-CC-KV=V1&HW-CC-Date=20261224T235929Z&HW-CC-Expire=31536000000&HW-CC-Sign=53A20613C0B3F3393F70C1615E57E6D2F5B68C18F8B023ECECA4586145D3F594)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/rUb4EsldTcKmGALeJWohvw/zh-cn_image_0000002843777829.png?HW-CC-KV=V1&HW-CC-Date=20261226T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=394C7365BDB7A4C0447594EFB1C8984E4762B08CE22581DB3EA27B8055C484D5)
 
 ### Text组件如何实现表情与文字一起显示
 
@@ -364,7 +364,7 @@ struct DisplayedTogether {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/lYJvvrnHTcW1Ht0aeAMU6Q/zh-cn_image_0000002812745088.png?HW-CC-KV=V1&HW-CC-Date=20261224T235929Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAE5A1B63C561AFBA8B354D2B08FDC196C2894BC2F629CCFC446B530FCE0A8E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/N3Sq7SDPQEuch9eWIOKBpQ/zh-cn_image_0000002815738040.png?HW-CC-KV=V1&HW-CC-Date=20261226T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=7066BA4B539F836DC6C7BD47FE2FCF80A3B46C1C6EE27FA3114037221EE96798)
 
 ### 文本超长时如何展示
 
@@ -408,7 +408,7 @@ struct TextLong {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/yDdv3jA9RS-Uir43pvILWA/zh-cn_image_0000002840744933.png?HW-CC-KV=V1&HW-CC-Date=20261224T235929Z&HW-CC-Expire=31536000000&HW-CC-Sign=B684DF368DA7D0C32DDAE72A47A0D2F470A8C3489FF601EB978FFE59D9387D05)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/b0FKtdQ0TEOqMBMnifCjWg/zh-cn_image_0000002815578070.png?HW-CC-KV=V1&HW-CC-Date=20261226T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7C876D3E6F87370D1BDC4CE83446D1B0A69599C76E6D666662E2E1ED10C1F78)
 
 **解决措施二**
 
@@ -445,7 +445,7 @@ struct TextLongTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Gf1qd2kDSt-WlVwjBPkKkw/zh-cn_image_0000002840624941.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235929Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FD9E1020F1698030F366C2BEE3F822A4835265C79DDD8D0AB02AD66E4ACA164)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/uizptpiBRHmddaRqkeiV0Q/zh-cn_image_0000002843857813.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F0388AB102A518DFB09B5358F94C01E558E4E4F390A5777F48B8F4E1A26C460)
 
 ### selection如何触发弹出自定义菜单并设置菜单字体大小
 
@@ -515,7 +515,7 @@ export struct HowToSetCustomSelectionMenuExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/u9Nq52NcQFydo35fbZMCEg/zh-cn_image_0000002812585088.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235929Z&HW-CC-Expire=31536000000&HW-CC-Sign=C955F0466677E9C211AACF3A0C82E121938876D009AFA6BE2F1FF2FE4FBF0F7C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Cq-83wyfQ2mqZlkWAKzQ4A/zh-cn_image_0000002843777831.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4E8BC046EBF5B3DD60C14A3F90D4E66E8DB69296B32D8B245B2B7DB1FF84D49)
 
 ### 如何屏蔽文本的长按手势
 
@@ -634,4 +634,4 @@ export struct CursorPersistsWhenTextInputIsCoveredExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/lnTJYuzxTLeX_KAEvRcAfg/zh-cn_image_0000002812745090.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235929Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C1062DB034DE269A029B6525A16510A4A6E16C7690C92FD24A599EDCE25E000)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/g6zcgkpkQ-6FxLRCrGT2eA/zh-cn_image_0000002815738042.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=848223669BCF173BB5BFE71FC00311783772EBB86C02439D26178470DAE7A7F2)

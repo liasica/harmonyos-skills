@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-video-s
 title: 音画同步
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码开发实践 > 音画同步
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:09+08:00
-doc_updated_at: 2026-09-30
-content_hash: sha256:50f91e4eb4207abb6ff6b63acd3e56f8262604b10930ca71798ed726f8926156
+scraped_at: 2026-12-27T07:28:34+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:f4c98faaa18d462bfc4d78b960e1c8b047eae7e9f9f1c044af7fba3f860a449a
 ---
 
 ## 概述
@@ -83,7 +83,7 @@ content_hash: sha256:50f91e4eb4207abb6ff6b63acd3e56f8262604b10930ca71798ed726f89
 
 **连续播放音帧方案示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/ChYphdoWRga6DOUre1kpsA/zh-cn_image_0000002840745447.png?HW-CC-KV=V1&HW-CC-Date=20261225T000008Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C672F3FBD7F7ED4F05319ED32E13A9B4D8BE16676BFC8805681AF012111ED6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/fAhBaBRMQI-F-MtZiN9uvw/zh-cn_image_0000002815578584.png?HW-CC-KV=V1&HW-CC-Date=20261226T232834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F34A8F755168D45FBFDEB2BD8D36ED1A6CA14047BBC0D57DB35AAD7D0E342A1)
 
 音频和视频的管道必须同时以相同的时间戳呈现每帧数据。将音频播放位置用作主时间参考，而视频管道只输出与最新渲染音频帧匹配的视频帧。对于所有可能的实现，精确计算最后一次呈现的音频时间戳是至关重要的。[OH\_AudioRenderer\_GetTimestamp()](../harmonyos-references/capi-native-audiorenderer-h.md#oh_audiorenderer_gettimestamp) 接口用以查询音频管道各个阶段的音频时间戳和延迟信息，此信息可用于控制视频管道，使视频帧与音频帧匹配。
 

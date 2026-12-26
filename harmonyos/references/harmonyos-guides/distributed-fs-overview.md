@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/distributed-f
 title: 分布式文件系统概述
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 分布式文件系统 > 分布式文件系统概述
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:34+08:00
+scraped_at: 2026-12-27T07:27:59+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:71431f0b6bb3a37d8db2b036d8fd5109e7153dc36c55867470b727158449d5a0
+content_hash: sha256:b8a59688a551ad8318be3fe1f6d27b03bd46d4d7f6bf257d4a719458224b7fb7
 ---
 
 分布式文件系统（hmdfs，HarmonyOS Distributed File System）提供跨设备的文件访问能力，适用于以下场景：
@@ -18,7 +18,7 @@ hmdfs在分布式软总线动态组网的基础上，为网络上各个设备节
 
 ## 分布式文件系统架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/6JLUjoaWR6iZxA0nNkZkrA/zh-cn_image_0000002840625073.png?HW-CC-KV=V1&HW-CC-Date=20261224T235934Z&HW-CC-Expire=31536000000&HW-CC-Sign=F50F3D0903AD5739871720EF8F39BF625162BFE337D6EF49EAF024CCE6CCC0FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/hsN7NQbjSX65aMv88L8wYA/zh-cn_image_0000002843857945.png?HW-CC-KV=V1&HW-CC-Date=20261226T232758Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B032D8303077595D34747DDC9D6649A95D16F575B8FE1E344B85AC9614F8D22)
 
 * distributedfile\_daemon：主要负责设备上线监听、通过软总线建立链路，并根据分布式的设备安全等级执行不同的数据流转策略。
 * hmdfs：实现在内核的网络文件系统，包括缓存管理、文件访问、元数据管理和冲突管理等。

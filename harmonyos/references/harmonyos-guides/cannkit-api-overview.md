@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-api-o
 title: 接口概述
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > 基本概念 > 编程API > 接口概述
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:47+08:00
+scraped_at: 2026-12-27T07:29:14+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:84cbc30066e7a48f11099eb177188521a5d5e8ead11d2dc2dd796e5a1b48dd6c
+content_hash: sha256:61d8cde1e9143e6e87c0b77804ef772af40d860621678bc03b607228e96b572b
 ---
 
 AscendC算子采用标准C++语法和一组类库API进行编程，开发者可以根据自己的需求选择合适的API。AscendC编程类库API示意图如下所示，AscendC API的操作数都是Tensor类型：GlobalTensor和LocalTensor；类库API分为基础API和高阶API。
@@ -15,7 +15,7 @@ AscendC算子采用标准C++语法和一组类库API进行编程，开发者可�
 
 **图1** AscendC编程类库API示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/FVbRzm42SnKWG9J4H4JbBg/zh-cn_image_0000002840626273.png?HW-CC-KV=V1&HW-CC-Date=20261225T000047Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C2B12C97DEA51970D3FF8657A93D110C803A85948911D8458B309F3ADB9456E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/BYcOhjhIRpmuP2Oc-6VVhQ/zh-cn_image_0000002815739370.png?HW-CC-KV=V1&HW-CC-Date=20261226T232914Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE3088144494A678A254551A2CB8EC39319611CA1A5F7ECC911609664452754F)
 
 对于基础API，主要分为以下几类：
 
@@ -38,4 +38,4 @@ AscendC算子采用标准C++语法和一组类库API进行编程，开发者可�
 
 **图2** 计算API几种计算方式的特点
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/uTSaTblmRy2PG_cS69OfxQ/zh-cn_image_0000002812586418.png?HW-CC-KV=V1&HW-CC-Date=20261225T000047Z&HW-CC-Expire=31536000000&HW-CC-Sign=473FBEB7A03EF95CBC8FFCDF3EB32EBA0EFE55B587D0A2EE42FD4333A7860B44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Mkk62G5BQCGtXBNyAiDNgA/zh-cn_image_0000002815579400.png?HW-CC-KV=V1&HW-CC-Date=20261226T232914Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B8F014BC69803F52663246CD7168EA1CA01F85EFDD4ACB951BBDDAC134E41E4)

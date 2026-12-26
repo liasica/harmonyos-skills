@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 布局约束
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 布局与边框 > 布局约束
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:10+08:00
+scraped_at: 2026-12-27T07:30:28+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:86109884080cb0b15dd7f6a2bf624ef265c71488e36cb1dfd8c72695dce0d03f
+content_hash: sha256:bce1f8a079de8c9ebbf47c27ceef09eb08c095c219648981b5bfeb5024b78650
 ---
 
 通过组件的宽高比和显示优先级约束组件显示效果，支持固定宽高比设置和响应式优先级控制两个核心特性，可解决组件变形、布局错乱等问题，提升界面显示质量。
@@ -136,11 +136,11 @@ struct AspectRatioExample {
 
 **图1** 竖屏显示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/DSKGlktgS-y9ntWPEza4fw/zh-cn_image_0000002812746722.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3AB88FD56C7CA2BDD26FE41459BB66B9FDC1CFA55EF764F3F6475E927399997)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/T7gJkgvZQ3ehHwK0DqF9Hg/zh-cn_image_0000002843859439.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=C71021DA601FE79AEAA0E69984222D2545B0B42ED7F1B468B7E44847C7DC3A84)
 
 **图2** 横屏显示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/pxZ0eRMOSBqxsR8c-TKXAA/zh-cn_image_0000002840746563.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F7181F0763A6038891CF7628DB7D6FAD4FF0B65D911D677463D5A75BEB135D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/lmkFZKkJQJm2Ndj0urK8SQ/zh-cn_image_0000002843779459.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD44FD5A8BDD0D86BC4FE65655F331041FCE50CB52E6E97D67D24E83E63A63BC)
 
 ### 示例2（设置组件显示优先级）
 
@@ -204,4 +204,4 @@ struct DisplayPriorityExample {
 
 横屏显示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/EJg777B4QNWn7fgRRo0WmA/zh-cn_image_0000002840626575.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=74752D45F1F148A2B3435EC2D9415AF8E0989DF722F7D4E3176EAD64CC9975DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/_SVCSXnBR96KQg6Vnos-PQ/zh-cn_image_0000002815739668.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE1DC2C473D573D57EB8953562C9D3AA5B4939341FD83E301DAEC461F00C91EB)

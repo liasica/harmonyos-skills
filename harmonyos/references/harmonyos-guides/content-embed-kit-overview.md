@@ -3,17 +3,17 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/content-embed
 title: Content Embed Kit简介
 breadcrumb: 指南 > 应用框架 > Content Embed Kit（内容嵌入服务） > Content Embed Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:13+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:ba4684cbaf9fc204917180ee3d690d10a65daad6db2887ecdef6c34caa7c3b29
+scraped_at: 2026-12-27T07:27:58+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:7ecb8961c979c2a91ab0cff0fa26f3131e65ee063649282d32946a420b3398a8
 ---
 
 从API版本24开始，Content Embed Kit（内容嵌入服务）为开发者提供应用间文档互相嵌入与协同编辑的能力，帮助用户在本应用文档中嵌入其他格式的文档，并实现跨应用的文档编辑能力，丰富应用编辑体验。
 
 在Content Embed Kit套件中，按应用承担的职责不同，有如下应用分类模型：
 
-* 客户端应用：指面向终端用户且嵌入其它文档的应用。该应用通过调用[OE](content-embed-kit-terminology.md#oe)框架层接口实现业务逻辑，如嵌入外部文档、展示文档快照，以及按需启动OE服务端应用以触发文档编辑操作。开发详情请参见[客户端应用开发](content-embed-client-guidelines.md)。
-* 服务端应用：指为客户端应用提供特定格式文档嵌入能力的终端用户应用。该应用需向系统注册[OE Extension](content-embed-kit-terminology.md#oe-extension)信息，运行时由系统根据OE客户端应用请求动态启动，以响应文档嵌入与编辑的相关操作。开发详情请参见[服务端应用开发](content-embed-server-guidelines.md)。
+* 客户端应用：指面向终端用户且嵌入其它文档的应用。该应用通过调用[OE](content-embed-kit-terminology.md#object-editor-oe对象编辑)框架层接口实现业务逻辑，如嵌入外部文档、展示文档快照，以及按需启动OE服务端应用以触发文档编辑操作。开发详情请参见[客户端应用开发](content-embed-client-guidelines.md)。
+* 服务端应用：指为客户端应用提供特定格式文档嵌入能力的终端用户应用。该应用需向系统注册[OE Extension](content-embed-kit-terminology.md#oe-extensionoe扩展)信息，运行时由系统根据OE客户端应用请求动态启动，以响应文档嵌入与编辑的相关操作。开发详情请参见[服务端应用开发](content-embed-server-guidelines.md)。
 
 ## Kit使用场景
 

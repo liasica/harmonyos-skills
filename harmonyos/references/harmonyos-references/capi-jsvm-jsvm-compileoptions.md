@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm
 title: JSVM_CompileOptions
 breadcrumb: API参考 > 公共基础能力 > C API > 结构体 > JSVM_CompileOptions
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:22+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:6f78e4ce599ba7a9e9035736ceab30751914476709fb5179c92491ce323b35d1
+scraped_at: 2026-12-27T07:33:34+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:6ea0d64dbb461fbaade0d389fe961fc67280623722d7b52f119625e382814f40
 ---
 
 ```c
@@ -14,7 +14,7 @@ typedef struct {...} JSVM_CompileOptions
 
 ## 概述
 
-配合[OH\_JSVM\_CompileScriptWithOptions](capi-jsvm-h.md#oh_jsvm_compilescriptwithoptions)接口使用，是其参数中options数组的元素类型。
+配合[OH\_JSVM\_CompileScriptWithOptions()](capi-jsvm-h.md#oh_jsvm_compilescriptwithoptions)接口使用，是其参数中options数组的元素类型。
 
 **使用场景：** 当需要对JS脚本进行自定义编译配置时使用，例如设置编译优化级别、启用调试信息、配置模块解析策略等场景。
 

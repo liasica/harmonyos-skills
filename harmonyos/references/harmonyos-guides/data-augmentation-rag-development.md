@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-augmenta
 title: 知识问答
 breadcrumb: 指南 > 应用框架 > Data Augmentation Kit（数据增强服务） > RAG > 知识问答
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:34+08:00
+scraped_at: 2026-12-27T07:27:59+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:cf7a6f3f48c1e22f54f750f59c223be89a3e3949a96f643ddee09c34f8d93f31
+content_hash: sha256:27b1eab79edb0d64650afedbc18e3e314e9e162612891b9cd56fffef67176306
 ---
 
 知识问答是通过检索增强生成（RAG）技术，从数据源中精准提取信息并生成答案的智能交互方式。可用于企业客服、医疗辅助、IT支持等领域。
@@ -356,4 +356,4 @@ RAG关键接口如下表所示，具体API说明详见[API参考](../harmonyos-r
 
 ## 流式问答调用流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/wSm141fNS3qVWDI4kTbm3w/zh-cn_image_0000002812745230.png?HW-CC-KV=V1&HW-CC-Date=20261224T235934Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6D736CC164739D6ADB229A3A6909307B0F4653613597BF88E542940F444386F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/0kh4phYeRT6gQ_JpMKnipg/zh-cn_image_0000002815738182.png?HW-CC-KV=V1&HW-CC-Date=20261226T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DA259B68042269D75B029260D9C68F13AB2D653CFB7FEB7FBCC819EEA341BF5)

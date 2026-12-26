@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: TreeViewV2
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > TreeViewV2
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:33+08:00
+scraped_at: 2026-12-27T07:30:45+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:eaa0292f231facdb0ed742f7644b66fd9bb509e68302ad31d4079e480b3ad5ad
+content_hash: sha256:d2497d6c3193fad211281cc6dba7ecf20f9254bdc010c319f4502ecdb98de434
 ---
 
 树视图V2组件。树视图作为一种分层显示的列表，适合显示嵌套结构。拥有父列表项和子列表项，可展开或折叠。
@@ -820,7 +820,7 @@ struct TreeViewV2Demo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/R-Nxaf3tT-a5VvozuLIDjA/zh-cn_image_0000002812747442.png?HW-CC-KV=V1&HW-CC-Date=20261225T000232Z&HW-CC-Expire=31536000000&HW-CC-Sign=5911557713E71C2CCFED82DDD22DE2EAD284EFB586A26094E12E35006F2E6572)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/RKSR6xCISVy59Or2_OnsQQ/zh-cn_image_0000002843860149.png?HW-CC-KV=V1&HW-CC-Date=20261226T233044Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD3E77F23B71EE60CE26A69A2F860D3575C7BB5D8BD22A2F453594771B4A37E5)
 
 ### 示例2（设置Symbol类型图标）
 
@@ -1035,4 +1035,4 @@ struct TreeViewV2Demo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/K-f9ISS5TUClKirYMZiT_A/zh-cn_image_0000002840747285.png?HW-CC-KV=V1&HW-CC-Date=20261225T000232Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAB2F4743D79894E6085816286A5D5532BD3E00C464DD3D2962A7D47B4090463)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/DJUK8UrvSrWpe-k52NUDlg/zh-cn_image_0000002843780169.png?HW-CC-KV=V1&HW-CC-Date=20261226T233044Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1C581D1068F27AE0538D1D7E0F6091BADE6064FBC0FFD9800740CAE35227013)

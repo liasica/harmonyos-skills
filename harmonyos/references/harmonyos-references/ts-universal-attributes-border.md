@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 边框设置
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 布局与边框 > 边框设置
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:10+08:00
+scraped_at: 2026-12-27T07:30:28+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:49a933170ac5e2cb457749d6325dfac025237f2223179d621471617e4d5e21a0
+content_hash: sha256:333087b6411dfdea7719be2433db53dcd35cb97faf6c162de6055453eadc01d8
 ---
 
 设置组件边框样式。
@@ -252,7 +252,7 @@ struct BorderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/m4hiudr3QUuMFBDAYCm9Uw/zh-cn_image_0000002812746730.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=50B8607CCE784ACD1E0E624B4DEC28089ACBBFC7FFEA7F4C1411C36F15C6EB8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/6TGgXq91Q16rLRFS0QGYiA/zh-cn_image_0000002843859447.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=42A8253A2AD91864EE862C7F2DDEE75BF1CD1FC2AAF2EB9F111362248C5FE1BA)
 
 ### 示例2（边框宽度、圆角半径和颜色类型）
 
@@ -331,11 +331,11 @@ struct BorderExample {
 
 从左至右（LTR）显示语言示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/p61pzGMFR_WRK1WQpBabAw/zh-cn_image_0000002840746571.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CCE93A8635E0178489AEDB45DDD701485077709986C8C8EC5271062F55DD76E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/ESydt_QsQMqMHOhSrMC1Cw/zh-cn_image_0000002843779467.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B5603C9F59EDD4F134F600D2277BCB3573682D7E9D22013A1A6BC024E72D91E)
 
 从右至左（RTL）显示语言示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/XQRnPbL7ScKiMbA7FH4VWA/zh-cn_image_0000002840626583.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=A71F7D036B6BEF5D14A097DB6D106497DA7425FFD980788A72108B7F842DF082)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/JYS5J6UcSTWPxpis_49XGw/zh-cn_image_0000002815739676.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A534056B7F0C9CCDECBB3D79768A212A2F7192808EB80201B8E4B99BFA3C9A5)
 
 ### 示例3（设置离屏圆角）
 
@@ -416,7 +416,7 @@ struct RenderStrategyExample {
 
 快速绘制模式（RenderStrategy.FAST）通过GPU硬件加速进行实时绘制，适用于普通圆角场景；离屏绘制模式（RenderStrategy.OFFSCREEN）将组件先绘制到离屏缓冲区再合成，适用于包含模糊、滚动等复杂内容的圆角场景，可避免圆角裁剪异常。设置在线绘制模式（上方）以及离屏绘制模式（下方）的示例图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/9MrwZ9Z5T7GquqPzmLbjkA/zh-cn_image_0000002812586726.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=89298E0180F768B6258C8B898830D1B2BC68146829CE15D724BB74E801B95E73)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/5hSHtX0EThGFec_LygisIA/zh-cn_image_0000002815579706.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF9570F0BA3D45D5A19E6C4AF4780D51C1E0AD2CBEDE2297ED60B0890CF171C7)
 
 ### 示例4（设置异形圆角）
 
@@ -450,4 +450,4 @@ struct BorderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/xtVB3eBpTFSZavZDAeN3eQ/zh-cn_image_0000002812746732.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E73E9E0DFBEB767F720CB7455DA4692F591A06538D551132B09373B23E69C4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ExvVbI4pRM-SwnDHdMibtw/zh-cn_image_0000002843859449.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AB8E60A61455BEB20D3B8EAA2F048C3E1AAF44DC2C2111DA2D511C736EA34D0)

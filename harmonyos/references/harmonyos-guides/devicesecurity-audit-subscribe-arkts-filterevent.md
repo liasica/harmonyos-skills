@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 订阅通知类事件
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 安全审计 > 多客户端订阅场景 > 订阅通知类事件
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:44+08:00
+scraped_at: 2026-12-27T07:28:10+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:5760650bd85c849b97169842899c8c3cdebc36c51d4a132ab4bbe67cefd47314
+content_hash: sha256:041274539f5cd8b6768369c9f3571932a677cad1717dbc555315635ebe61f52b
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:5760650bd85c849b97169842899c8c3cdebc36c51d4a132ab4bbe67cefd
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/4rwK6zZWTO-cBV9msUT0QA/zh-cn_image_0000002812585392.png?HW-CC-KV=V1&HW-CC-Date=20261224T235944Z&HW-CC-Expire=31536000000&HW-CC-Sign=446C39BA1FE936887ABEAB20BAA53165994440AF61E2561B07FC6708D783B32D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/BiPuIeLZSKCJhIkEM0CnAQ/zh-cn_image_0000002843778137.png?HW-CC-KV=V1&HW-CC-Date=20261226T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4C1557EE026FD2C8BF2E299FF9036B886BB8218878B408600375687F459DD83)
 
 **流程说明：**
 

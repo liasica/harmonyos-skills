@@ -3,27 +3,27 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口处理异步操作
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口处理异步操作
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:05+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:daa054b06453f8b9fc76acc7bc8e0c0aaa1d45983e6d1cd23162b22a165f8c97
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:99353fce9cf3b636344847933a6412960db1fbba8cc425a3210c1edc75b16125
 ---
 
 ## 简介
 
 使用JSVM-API接口处理异步操作。异步操作是指需要一定时间才能完成的操作，例如从网络下载数据或读取大型文件。与同步操作不同，异步操作不会阻塞主线程，而是会在后台执行。当异步操作完成后，事件循环将把它放入任务队列中，等待主线程空闲时执行。
 
-从API版本18开始，支持通过[OH\_JSVM\_PromiseRegisterHandler](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_promiseregisterhandler)为Promise注册兑现或拒绝后的回调，等效于调用原生的Promise.then()或Promise.catch()。
+从API版本18开始，支持通过[OH\_JSVM\_PromiseRegisterHandler()](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_promiseregisterhandler)为Promise注册兑现或拒绝后的回调，等效于调用原生的Promise.then()或Promise.catch()。
 
 ## 基本概念
 
-Promise是JavaScript中用来处理异步操作的对象，Promise有pending（待定）、fulfilled（已兑现）和rejected（已拒绝）三种状态，Promise的初始状态是pending，resolve函数可以使其状态从pending变为fulfilled（已兑现），reject函数可以使其状态从pending变为rejected（已拒绝），一旦兑现或拒绝Promise的状态将不能更改。下面是一些基本概念：
+Promise是JavaScript中用来处理异步操作的对象，Promise有pending（待定）、fulfilled（已兑现）和rejected（已拒绝）三种状态，Promise的初始状态是pending，resolve()函数可以使其状态从pending变为fulfilled（已兑现），reject()函数可以使其状态从pending变为rejected（已拒绝），一旦兑现或拒绝Promise的状态将不能更改。下面是一些基本概念：
 
 * **同步**： 同步是指代码按照顺序一行一行地执行，每行代码的执行都会等待上一行代码执行完成后再继续执行。在同步执行中，如果某个操作需要花费较长时间，那么整个程序的执行就会被阻塞，直到该操作完成才能继续执行后续代码。
 * **异步**：异步是指任务可以同时执行，不需要等待上一个任务结束。在JavaScript中，常见的异步操作包括定时器、事件监听、网络请求等。异步任务不会阻塞后续任务的执行，而是通过回调函数或Promise对象来处理任务的结果。
-* **Promise**：Promise是一个JavaScript对象，用于处理异步操作。Promise作用于外部，通常通过then、catch和finally方法暴露给外部以添加自定义逻辑。
-* **deferred**：deferred是延迟对象，它可以与Promise对象关联，设置Promise的回调函数resolve和reject。deferred作用于内部，维护异步模型的状态并设置回调函数resolve和reject。
-* **resolve**：此函数可以将Promise的状态从pending（待定）改为fulfilled（已兑现），向resolve中传入的参数可以在Promise对象的then方法中获取。
-* **reject**：此函数可以将Promise的状态从pending（待定）改为rejected（已拒绝），向reject中传入的参数可以在Promise对象的catch方法中获取。
+* **Promise**：Promise是一个JavaScript对象，用于处理异步操作。Promise作用于外部，通常通过then()、catch()和finally()方法暴露给外部以添加自定义逻辑。
+* **deferred**：deferred是延迟对象，它可以与Promise对象关联，设置Promise的回调函数resolve()和reject()。deferred作用于内部，维护异步模型的状态并设置回调函数resolve()和reject()。
+* **resolve()**：此函数可以将Promise的状态从pending（待定）改为fulfilled（已兑现），向resolve()中传入的参数可以在Promise对象的then()方法中获取。
+* **reject()**：此函数可以将Promise的状态从pending（待定）改为rejected（已拒绝），向reject()中传入的参数可以在Promise对象的catch()方法中获取。
 
 这些基本概念在处理异步操作中非常重要，开发者需要通过适当的方法来处理异步操作，Promise可以链式调用多个异步操作，使代码清晰整洁，便于维护。JSVM-API提供的方法可以帮助开发者在JSVM模块中处理JavaScript中的异步操作。
 
@@ -41,7 +41,7 @@ Promise是JavaScript中用来处理异步操作的对象，Promise有pending（�
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)，本文仅对接口对应C++相关代码进行展示。
 
-### OH\_JSVM\_IsPromise
+### OH\_JSVM\_IsPromise()
 
 判断给定的JSVM\_Value是否表示一个Promise对象。
 
@@ -90,13 +90,15 @@ const char *SRC_CALL_NATIVE = R"JS(isPromise())JS";
 JSVM OH_JSVM_IsPromise success:0
 ```
 
-### OH\_JSVM\_CreatePromise
+### OH\_JSVM\_CreatePromise()
 
-OH\_JSVM\_CreatePromise用于创建一个Promise对象。代码示例见[下一节](use-jsvm-about-promise.md#oh_jsvm_resolvedeferred--oh_jsvm_rejectdeferred)。
+OH\_JSVM\_CreatePromise()创建一个延迟对象和一个JavaScript promise。
 
-### OH\_JSVM\_ResolveDeferred & OH\_JSVM\_RejectDeferred
+代码示例见[下一节](use-jsvm-about-promise.md#oh_jsvm_resolvedeferred--oh_jsvm_rejectdeferred)。
 
-用于对Promise关联的deferred对象进行解析，OH\_JSVM\_ResolveDeferred将其从挂起状态转换为已兑现状态，OH\_JSVM\_RejectDeferred将其从挂起状态转换为已拒绝状态。
+### OH\_JSVM\_ResolveDeferred() & OH\_JSVM\_RejectDeferred()
+
+用于对Promise关联的deferred对象进行解析，OH\_JSVM\_ResolveDeferred()将其从挂起状态转换为已兑现状态，OH\_JSVM\_RejectDeferred()将其从挂起状态转换为已拒绝状态。
 
 cpp部分代码
 
@@ -176,16 +178,14 @@ const char *SRC_CALL_NATIVE_RESOLVE_REJECT_DEFERRED2 = R"JS(resolveRejectDeferre
 预期结果：
 
 ```txt
-JSVM CreatePromise success:1
-OH_JSVM_ResolveDeferred resolve
 OH_JSVM_RejectDeferred reject
 ```
 
-### OH\_JSVM\_PromiseRegisterHandler
+### OH\_JSVM\_PromiseRegisterHandler()
 
 用于设置 Promise 解析或拒绝后的回调，等效于调用原生的 Promise.then() 或 Promise.catch()。
 
-以下仅对 cpp 部分代码进行展示，其余框架代码如 TestJSVM 函数参考 [使用JSVM-API接口进行任务队列相关开发](use-jsvm-execute-tasks.md) OH\_JSVM\_SetMicrotaskPolicy 段落中的实现。
+以下仅对 cpp 部分代码进行展示，其余框架代码如 TestJSVM 函数参考 [使用JSVM-API接口进行任务队列相关开发](use-jsvm-execute-tasks.md) OH\_JSVM\_SetMicrotaskPolicy() 段落中的实现。
 
 ```
 static int PromiseRegisterHandler(JSVM_VM vm, JSVM_Env env) {

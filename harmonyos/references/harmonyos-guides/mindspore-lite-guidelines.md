@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/mindspore-lit
 title: 使用MindSpore Lite进行模型推理 (C/C++)
 breadcrumb: 指南 > AI > MindSpore Lite Kit（昇思推理框架服务） > 模型部署 > 使用MindSpore Lite进行模型推理 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:50+08:00
+scraped_at: 2026-12-27T07:29:17+08:00
 doc_updated_at: 2026-09-07
-content_hash: sha256:6a206e395b25fa6974db822b0022cb07cdcded1195211eb2b6e617c5c252df4d
+content_hash: sha256:2188bbece8c5b60cfe3fc383792f8cfedf0ffaa8e62a2c781865aebd7e8158a6
 ---
 
 ## 场景介绍
@@ -54,7 +54,7 @@ MindSpore Lite是一款AI引擎，它提供了面向不同硬件设备AI模型�
 
 **图 1** 使用MindSpore Lite进行模型推理的开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/ro4SHW2XRX25KnA0AGIJNQ/zh-cn_image_0000002812746506.png?HW-CC-KV=V1&HW-CC-Date=20261225T000050Z&HW-CC-Expire=31536000000&HW-CC-Sign=26B205A038306372A107AEB75ACC484D2B31D2F721EAC5BEC4E17D3814DCAE4C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/-XY1V39SRNirtC8bZZUKIg/zh-cn_image_0000002843859225.png?HW-CC-KV=V1&HW-CC-Date=20261226T232917Z&HW-CC-Expire=31536000000&HW-CC-Sign=559C4E1ECD23A30FEA9C396FCAA5808A8375A8974E04A4026099FAF51603196F)
 
 进入主要流程之前需要先引用相关的头文件，并编写函数生成随机的输入，具体如下：
 

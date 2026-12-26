@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/photoaccesshe
 title: 用户相册资源使用指导
 breadcrumb: 指南 > 媒体 > Media Library Kit（媒体文件管理服务） > 受限开放能力 > 用户相册资源使用指导
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:09+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f50a79e4e8b85ed31f58f78c169cff1b1dcb41bd9e230e6f6d359214d3daa19d
+scraped_at: 2026-12-27T07:28:41+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:19f9dba0a3aa6ebf3ab16c727f536c7ec477c1bc3ac786f1a07e867874511081
 ---
 
 photoAccessHelper提供用户相册相关的接口，支持查询和重命名相册，以及添加和删除相册中的图片和视频资源。
@@ -152,7 +152,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 2. 建立图片检索条件，用于获取图片。
 3. 调用PhotoAccessHelper.getAlbums接口获取用户相册资源。
 4. 调用[FetchResult.getFirstObject](../harmonyos-references/arkts-apis-photoaccesshelper-fetchresult.md#getfirstobject-1)接口获取第一个用户相册。
-5. 调用[PhotoAccessHelper.getAssets](../harmonyos-references/arkts-apis-photoaccesshelper-photoaccesshelper.md#getassets)接口获取图片资源。
+5. 调用[PhotoAccessHelper.getAssets](../harmonyos-references/arkts-apis-photoaccesshelper-photoaccesshelper.md#getassets-1)接口获取图片资源。
 6. 调用[FetchResult.getFirstObject](../harmonyos-references/arkts-apis-photoaccesshelper-fetchresult.md#getfirstobject-1)接口获取第一张图片。
 7. 调用MediaAlbumChangeRequest.addAssets接口往用户相册中添加图片。
 8. 调用PhotoAccessHelper.applyChanges接口提交相册变更请求。

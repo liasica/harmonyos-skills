@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.dlpPermission (数据防泄露)"
 breadcrumb: API参考 > 系统 > 安全 > Data Protection Kit（数据保护服务） > ArkTS API > @ohos.dlpPermission (数据防泄露)
 category: harmonyos-references
-scraped_at: 2026-12-25T08:03:28+08:00
-doc_updated_at: 2026-12-24
-content_hash: sha256:97523b0a8f5a982833683dde0870690df52e398edff3835c050cf68dbb2faea0
+scraped_at: 2026-12-27T07:31:30+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:06f324f26e8e995d410103884f9b9c2893a32fd4ee9c024b1f4c5507b21fe4e3
 ---
 
 数据防泄露（Data Loss Prevention，简称为DLP）是系统级的数据防泄露解决方案，提供跨设备文件的权限管理、加密存储、授权访问等能力。DLP通过加密技术对敏感文件进行保护，生成.dlp格式的加密文件。当打开DLP文件时，系统会自动创建隔离的DLP沙箱环境，确保文件内容不会泄露到非授权环境。企业级DLP文件支持细粒度的权限控制，包括查看、编辑、复制、打印、截屏等操作权限的管理。
@@ -49,7 +49,7 @@ content_hash: sha256:97523b0a8f5a982833683dde0870690df52e398edff3835c050cf68dbb2
 
 * **DlpConnManager**：是数据防泄露系统的核心管理类，在SA（System Ability）中注册或注销回调能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/JxQ_JAKYTLeJztZOXAwk5g/zh-cn_image_0000002840747683.png?HW-CC-KV=V1&HW-CC-Date=20261225T000327Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF760921422E30E3543D03B1CBC7F278F4FCFFD66CB34181877346E742C0ABB0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/x1So1d-4Qi-cGeweyMidKQ/zh-cn_image_0000002843780567.png?HW-CC-KV=V1&HW-CC-Date=20261226T233128Z&HW-CC-Expire=31536000000&HW-CC-Sign=152CE4271722C141309439F0CD7FAC0B61DA3FC15D83C8279581CE5ED2F764C3)
 
 ## API组合使用关系说明
 
@@ -177,7 +177,7 @@ getDLPPermissionInfo(): Promise<DLPPermissionInfo>
 
 查询当前DLP沙箱的权限信息，包括文件授权类型及可执行操作（如查看、编辑、复制等）。仅支持在DLP沙箱应用中调用，使用Promise异步回调。
 
-建议先调用[isInSandbox](js-apis-dlppermission.md#dlppermissionisinsandbox)判断当前是否处于沙箱环境。
+建议先调用[isInSandbox()](js-apis-dlppermission.md#dlppermissionisinsandbox)判断当前是否处于沙箱环境。
 
 在DLP沙箱中处理文件时，可根据权限信息判断当前用户可以执行哪些操作，避免调用无权限的功能。
 
@@ -1671,11 +1671,11 @@ dlpPermission.queryDlpPolicy(dlpFd).then((policy) => {
 
 ## DlpConnPlugin21+
 
-被用于registerPlugin接口中，将回调能力注册到SA（System Ability）中。
+被用于[registerPlugin()](js-apis-dlppermission.md#registerplugin21)接口中，将回调能力注册到SA（System Ability）中。
 
 **说明** 
 
-[registerPlugin](js-apis-dlppermission.md#registerplugin21)接口的参数需要继承该接口，[connectServer](js-apis-dlppermission.md#connectserver21)由SA（System Ability）侧调用，通过callback进行回传参数。
+[registerPlugin()](js-apis-dlppermission.md#registerplugin21)接口的参数需要继承该接口，[connectServer()](js-apis-dlppermission.md#connectserver21)由SA（System Ability）侧调用，通过callback进行回传参数。
 
 **系统能力：** SystemCapability.Security.DataLossPrevention
 
@@ -1689,7 +1689,7 @@ connectServer(requestId: string, requestData: string, callback: Callback<string>
 
 **说明** 
 
-connectServer接口代表系统能力侧向前端通信的一次调用。
+[connectServer()](js-apis-dlppermission.md#connectserver21)接口代表系统能力侧向前端通信的一次调用。
 
 **需要权限：** 从API版本26.0.0开始，需要申请权限ohos.permission.ENTERPRISE\_ACCESS\_DLP\_FILE或ohos.permission.ACCESS\_DLP\_SERVICE；对于API版本21 - 24，需要申请权限ohos.permission.ENTERPRISE\_ACCESS\_DLP\_FILE。
 
@@ -1736,11 +1736,11 @@ let plugin: dlpPermission.DlpConnPlugin = new DataCapsulePlugin();
 
 ## DlpConnManager21+
 
-用于调用registerPlugin和unregisterPlugin接口，在SA（System Ability）中注册或注销回调能力。
+用于调用[registerPlugin()](js-apis-dlppermission.md#registerplugin21)和[unregisterPlugin()](js-apis-dlppermission.md#unregisterplugin21)接口，在SA（System Ability）中注册或注销回调能力。
 
 **说明** 
 
-registerPlugin接口将回调能力注册进SA（System Ability），而unregisterPlugin接口将回调能力从SA（System Ability）中注销。
+[registerPlugin()](js-apis-dlppermission.md#registerplugin21)接口将回调能力注册进SA（System Ability），而[unregisterPlugin()](js-apis-dlppermission.md#unregisterplugin21)接口将回调能力从SA（System Ability）中注销。
 
 **系统能力：** SystemCapability.Security.DataLossPrevention
 
@@ -1779,7 +1779,7 @@ static registerPlugin(plugin: DlpConnPlugin): number
 
 **说明** 
 
-registerPlugin将plugin注册到SA（System Ability）侧，待SA（System Ability）调用。
+[registerPlugin()](js-apis-dlppermission.md#registerplugin21)将plugin注册到SA（System Ability）侧，待SA（System Ability）调用。
 
 **需要权限：** 从API版本26.0.0开始，需要申请权限ohos.permission.ENTERPRISE\_ACCESS\_DLP\_FILE或ohos.permission.ACCESS\_DLP\_SERVICE；对于API版本21 - 24，需要申请权限ohos.permission.ENTERPRISE\_ACCESS\_DLP\_FILE。
 
@@ -1789,7 +1789,7 @@ registerPlugin将plugin注册到SA（System Ability）侧，待SA（System Abili
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| plugin | [DlpConnPlugin](js-apis-dlppermission.md#dlpconnplugin21) | 是 | 回调插件对象，用于注册回调能力到SA（System Ability）侧。需要继承DlpConnPlugin接口并实现connectServer方法，以便SA侧调用时能够通过回调返回处理结果。 |
+| plugin | [DlpConnPlugin](js-apis-dlppermission.md#dlpconnplugin21) | 是 | 回调插件对象，用于注册回调能力到SA（System Ability）侧。需要继承DlpConnPlugin接口并实现[connectServer()](js-apis-dlppermission.md#connectserver21)方法，以便SA侧调用时能够通过回调返回处理结果。 |
 
 **返回值：**
 
@@ -1845,7 +1845,7 @@ static unregisterPlugin(): void
 
 **说明** 
 
-unregisterPlugin将plugin从SA（System Ability）侧注销。
+[unregisterPlugin()](js-apis-dlppermission.md#unregisterplugin21)将plugin从SA（System Ability）侧注销。
 
 **需要权限：** 从API版本26.0.0开始，需要申请权限ohos.permission.ENTERPRISE\_ACCESS\_DLP\_FILE或ohos.permission.ACCESS\_DLP\_SERVICE；对于API版本21 - 24，需要申请权限ohos.permission.ENTERPRISE\_ACCESS\_DLP\_FILE。
 
@@ -1896,7 +1896,7 @@ queryOpenedEnterpriseDlpFiles(options?: DlpFileQueryOptions): Promise<Array<stri
 
 **说明** 
 
-* 该接口仅能查询调用方应用通过[generateDlpFileForEnterprise](js-apis-dlppermission.md#dlppermissiongeneratedlpfileforenterprise21)生成的企业DLP文件，无法查询其他应用生成的企业DLP文件。
+* 该接口仅能查询调用方应用通过[generateDlpFileForEnterprise()](js-apis-dlppermission.md#dlppermissiongeneratedlpfileforenterprise21)生成的企业DLP文件，无法查询其他应用生成的企业DLP文件。
 * 相同分类标签的只读企业DLP文件在同一个沙箱中打开。如果一个沙箱中打开了多个相同标签的只读企业DLP文件，则查询结果返回所有该沙箱打开过文件的URI（包括手动关闭的文件）。
 
 **起始版本：** 26.0.0
@@ -1957,7 +1957,7 @@ closeOpenedEnterpriseDlpFiles(options?: DlpFileQueryOptions): Promise<void>
 
 **说明** 
 
-该接口仅能关闭调用方应用通过[generateDlpFileForEnterprise](js-apis-dlppermission.md#dlppermissiongeneratedlpfileforenterprise21)生成的企业DLP文件。
+该接口仅能关闭调用方应用通过[generateDlpFileForEnterprise()](js-apis-dlppermission.md#dlppermissiongeneratedlpfileforenterprise21)生成的企业DLP文件。
 
 **起始版本：** 26.0.0
 
@@ -2072,7 +2072,7 @@ getControlledAppLists(): Promise<Array<string>>
 
 **说明** 
 
-该接口仅能查询通过[setControlledAppLists](js-apis-dlppermission.md#dlppermissionsetcontrolledapplists)设置的受企业DLP控制的应用程序列表。
+该接口仅能查询通过[setControlledAppLists()](js-apis-dlppermission.md#dlppermissionsetcontrolledapplists)设置的受企业DLP控制的应用程序列表。
 
 **起始版本：** 26.0.0
 

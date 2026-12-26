@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-custom-
 title: 自定义组件
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 自定义组件
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:28+08:00
+scraped_at: 2026-12-27T07:27:53+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:3eeaf7ef9045d2d2fea00c028005e2e87ccf0daa1b3bf35ee8cf734de113d64b
+content_hash: sha256:abe643f2a6fe3b5f683e07f328ebd5cc143b8b7c567484a5d9b5a9e0e9ac67af
 ---
 
 使用兼容JS的类Web开发范式的方舟开发框架支持自定义组件，用户可根据业务需求将已有的组件进行扩展，增加自定义的私有属性和事件，封装成新的组件，方便在工程中多次调用，提高页面布局代码的可读性。具体的封装方法示例如下：
@@ -103,4 +103,4 @@ content_hash: sha256:3eeaf7ef9045d2d2fea00c028005e2e87ccf0daa1b3bf35ee8cf734de11
 
 **图1** 自定义组件的效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/XohUFyZsTVag_F7XOodhbA/zh-cn_image_0000002840744915.png?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DA3BFF846887CA9C519051E415CFE2238007B1955639C79F9C8A200C2357D35)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/HqvkDS1rTtOfHyFsC8wF_Q/zh-cn_image_0000002815578052.png?HW-CC-KV=V1&HW-CC-Date=20261226T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=A48144A550F05D618BC10DAE48C9784994BD3183A138EE6B654B153B7A345886)

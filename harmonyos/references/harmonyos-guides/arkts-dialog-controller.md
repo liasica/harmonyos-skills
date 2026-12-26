@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-dialog-
 title: 弹出框控制器
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用弹窗 > 弹出框 (Dialog) > 弹出框控制器
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:22+08:00
+scraped_at: 2026-12-27T07:27:47+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:3cea3f578fe41d33058f69d0b99c539c25c33d22f8b149987021de584a16c511
+content_hash: sha256:1aed345773cda5944e7d60e751b9845d6983a75868d64cc05091413caa75ac21
 ---
 
 ArkUI的弹出框控制器在绑定弹出框后，可提供对弹出框的操作能力，当前支持关闭功能。可以将控制器传入弹出框内容区域后进行操作。
@@ -475,4 +475,4 @@ export struct DialogController {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/olXfMtWJSf-A5GRG3pijhA/zh-cn_image_0000002840624627.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=38343FBEC303867F74B7394BAA4CB06AC79D85B3BB72A390189B8B7E796B69F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/lyhgA8ZdRtyK6RQeKu6BNA/zh-cn_image_0000002843857499.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=16AFFED31CB4677FF00810BC0E627E12F2A24570B6D12F046AB6960A5C4CA7D4)

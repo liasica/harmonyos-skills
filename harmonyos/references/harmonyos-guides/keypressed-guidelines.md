@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/keypressed-gu
 title: 优先响应系统功能键开发指导
 breadcrumb: 指南 > 系统 > 基础功能 > Input Kit（多模输入服务） > 优先响应系统功能键开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:50+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:daff975e986828bada6bdf6293e3a1f7131e9cdbae89e5f7b60155c3c18f4953
+scraped_at: 2026-12-27T07:28:22+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:f93ced6776af03fe3768a80c3ea5bf0aaead528296a2650c8cceed6b901300a8
 ---
 
 ## 场景介绍
@@ -61,22 +61,22 @@ struct TestDemo14 {
   options1: inputConsumer.KeyPressedConfig = {
     key: KeyCode.KEYCODE_VOLUME_UP,
     action: 1, // 按下按键的行为
-    isRepeat: false, // 优先消费掉按键事件，不上报
+    isRepeat: true, // 优先消费掉按键事件，重复按键事件也上报
   }
   options2: inputConsumer.KeyPressedConfig = {
     key: KeyCode.KEYCODE_VOLUME_DOWN,
     action: 1, // 按下按键的行为
-    isRepeat: false, // 优先消费掉按键事件，不上报
+    isRepeat: true, // 优先消费掉按键事件，重复按键事件也上报
   }
   options3: inputConsumer.KeyPressedConfig = {
     key: KeyCode.KEYCODE_FINGERPRINT_SLIDE_UP,
     action: 1, // 按下按键的行为
-    isRepeat: false, // 优先消费掉按键事件，不上报
+    isRepeat: true, // 优先消费掉按键事件，重复按键事件也上报
   }
   options4: inputConsumer.KeyPressedConfig = {
     key: KeyCode.KEYCODE_FINGERPRINT_SLIDE_DOWN,
     action: 1, // 按下按键的行为
-    isRepeat: false, // 优先消费掉按键事件，不上报
+    isRepeat: true, // 优先消费掉按键事件，重复按键事件也上报
   }
   // 判断设备是否支持KEYCODE_FINGERPRINT_SLIDE_UP 和 KEYCODE_FINGERPRINT_SLIDE_DOWN
   private isFingerprintSlideKeySupported(): Promise<boolean> {

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avplayer-embe
 title: 基于AVPlayer播放嵌入式短视频实践
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(ArkTS) > 媒体开发实践 > 基于AVPlayer播放嵌入式短视频实践
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:14+08:00
+scraped_at: 2026-12-27T07:28:40+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:92edce8ff06661d3a1557d74074e31bcb33d2f4cdb3aa33bf173d53a7adaef88
+content_hash: sha256:be67474b8c35f4bfedc9fd32dd9cb98a5d3785142ef2b5f92d7436f5c666d1df
 ---
 
 ## 概述
@@ -23,7 +23,7 @@ content_hash: sha256:92edce8ff06661d3a1557d74074e31bcb33d2f4cdb3aa33bf173d53a7ad
 
 用户浏览视频列表时自动播放视频，在用户滑动视频列表时自动切换至首个完全可见的视频播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/Uk7OZiseR7u9FesgfMdb1g/zh-cn_image_0000002812745682.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD480C584D2A46D8FF1CE8132701B25EC61A524C85806C519C241567E427A27D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/StZDbEeASdqpJPs9ysaKsQ/zh-cn_image_0000002815738632.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232840Z&HW-CC-Expire=31536000000&HW-CC-Sign=88DCE5BDD7509797DD1221A2107B2CC072D1B6D0B32F93AEF7F5467B4F57596D)
 
 ### 实现原理
 
@@ -31,7 +31,7 @@ content_hash: sha256:92edce8ff06661d3a1557d74074e31bcb33d2f4cdb3aa33bf173d53a7ad
 
 逻辑如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/5FX4Pw5rTPuDNMjidUO5lw/zh-cn_image_0000002840745525.png?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=F21298E7BDEAC5231074A7BA3206CEFB93716F26983971B448F523DFB210BFA0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/_wHgFkntQmGnz-w759M7Vg/zh-cn_image_0000002815578662.png?HW-CC-KV=V1&HW-CC-Date=20261226T232840Z&HW-CC-Expire=31536000000&HW-CC-Sign=D824D9B90FDE130C8F16D9129DC26AC3BFEA9792580FCA8D129C896178FE1D90)
 
 ### 开发步骤
 
@@ -231,7 +231,7 @@ content_hash: sha256:92edce8ff06661d3a1557d74074e31bcb33d2f4cdb3aa33bf173d53a7ad
 
 视频播放无缝转场是影音娱乐类应用中的典型场景之一，如视频列表中自动播放的热门视频，点击当前播放视频跳转至视频详情页后继续播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/7lkl5R9xSCuTBv3UPtHbZQ/zh-cn_image_0000002840625537.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=E03F3CA41CDCBEC5F46B3E1BEAC32A66BE1027809AB4042234EE0B62A87C6263)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/huxQm_r6T9idmph9X0-PKQ/zh-cn_image_0000002843858405.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232840Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A7B2F80F10319511071862A94A93A7589114070197AE2E7320C20AACAA2AC65)
 
 ### 实现原理
 
@@ -243,7 +243,7 @@ content_hash: sha256:92edce8ff06661d3a1557d74074e31bcb33d2f4cdb3aa33bf173d53a7ad
 
 逻辑如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/IJPt6SKUSgOGALJk6C7HYA/zh-cn_image_0000002812585680.png?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=603C2A445C23DFD35BDC3D87BA541A440FFB243196AD7062A3BA4205513F0D7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/n3Ym07cfQYepoQu-flNJwA/zh-cn_image_0000002843778425.png?HW-CC-KV=V1&HW-CC-Date=20261226T232840Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4AF92A98DF3BE2117E0D1B9C2C813361BA9E92CDADA0BF2D2770D4801779983)
 
 ### 开发步骤
 

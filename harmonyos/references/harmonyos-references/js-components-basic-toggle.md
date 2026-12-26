@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: toggle
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 基础组件 > toggle
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:37+08:00
+scraped_at: 2026-12-27T07:30:49+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:f24807a17343caf32bae6c797b5a469eb6de8898a9b3435429ab143b280fc03d
+content_hash: sha256:de24dad5ef947cc34e882dff2ce8c8e39d7521603e8b138336a33fe52db0bba0
 ---
 
 **说明** 
@@ -131,4 +131,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/Q6IaqdPwS2i19-ShGAwmxg/zh-cn_image_0000002812587506.png?HW-CC-KV=V1&HW-CC-Date=20261225T000237Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9D8A3FD21EFFF6640460DC20979C4AB609C014CC6C1917F5C96F38EC9F64B59)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/4I28IOotSX2bFPZkPYreEQ/zh-cn_image_0000002815580476.png?HW-CC-KV=V1&HW-CC-Date=20261226T233049Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABE275043059204A429705F72F09D67D3E7B5219CF7C62B4D738B93A612FE127)

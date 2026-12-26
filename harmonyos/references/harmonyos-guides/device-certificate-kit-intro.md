@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/device-certif
 title: Device Certificate Kit简介
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > Device Certificate Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:43+08:00
+scraped_at: 2026-12-27T07:28:08+08:00
 doc_updated_at: 2026-10-30
-content_hash: sha256:f7ee5b6499bedbd87cdbc1fa2c5fdf32ac6dd5e77d7fa56a96472998f5e9e610
+content_hash: sha256:d6c32b44533bcd9a309901c5f9feddb14576ece8c7d95feb0c24edb2c8e14f3f
 ---
 
 使用Device Certificate Kit（设备证书服务）来对应用的数字证书进行管理和校验。总体而言，Device Certificate Kit支持如下两个特性：
@@ -31,7 +31,7 @@ content_hash: sha256:f7ee5b6499bedbd87cdbc1fa2c5fdf32ac6dd5e77d7fa56a96472998f5e
 
 证书管理服务在对数字证书凭据的安装和使用时，依赖[Universal Keystore Kit](huks-overview.md)的密钥存储和管理能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/SCVhEHdeTJCkNUgkx33BMA/zh-cn_image_0000002840625219.png?HW-CC-KV=V1&HW-CC-Date=20261224T235942Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B24B9E3D4A53966EF724B7F296DC0DBD0AE0465C83BE2B9CE56DC3BA1AD30F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/x-N4aFYNRB24QMOj8mpQ5g/zh-cn_image_0000002843858089.png?HW-CC-KV=V1&HW-CC-Date=20261226T232808Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E60DBEDC2E41E81A328B1ECF63C8C7F7659728FD0FBCA719DCFA4E14951A9E8)
 
 **说明** 
 

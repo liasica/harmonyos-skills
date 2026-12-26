@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesec
 title: DlpAntiPeep（防窥保护）
 breadcrumb: API参考 > 系统 > 安全 > Device Security Kit（设备安全服务） > ArkTS API > DlpAntiPeep（防窥保护）
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:43+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:db6c134538c956e82e8128f0c003f62f8b6be8ada8464dba1cd5149997d862b3
+scraped_at: 2026-12-27T07:31:31+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:0a5af8fd0962389dd3efe3ca50d1964f2a449618dc94a62add51e0695acf2a73
 ---
 
 本模块提供窥视状态相关接口，应用根据窥视状态保护用户隐私，如拉起系统级蒙层遮盖窗口，非机主状态（即有机主以外的人在注视屏幕）下不进行个性化推荐、隐藏浏览记录、支付记录、收藏记录等敏感信息。
@@ -55,7 +55,7 @@ isDlpAntiPeepSwitchOn(): Promise<boolean>
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](errorcode-devicesecurity-dlpantipeep.md)**。**
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-devicesecurity-dlpantipeep.md)**。**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -103,7 +103,7 @@ on(type: 'dlpAntiPeep', callback: Callback<DlpAntiPeepStatus>): void
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](errorcode-devicesecurity-dlpantipeep.md)**。**
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-devicesecurity-dlpantipeep.md)**。**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -148,7 +148,7 @@ off(type: 'dlpAntiPeep', callback?: Callback<DlpAntiPeepStatus>): void
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](errorcode-devicesecurity-dlpantipeep.md)**。**
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-devicesecurity-dlpantipeep.md)**。**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -192,7 +192,7 @@ getDlpAntiPeepInfo(): DlpAntiPeepStatus
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](errorcode-devicesecurity-dlpantipeep.md)**。**
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-devicesecurity-dlpantipeep.md)**。**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -235,7 +235,7 @@ passDlpAntiPeepInfo(): void
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](errorcode-devicesecurity-dlpantipeep.md)**。**
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-devicesecurity-dlpantipeep.md)**。**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -288,7 +288,7 @@ setAntiPeepMaskLayer(windowId: number): Promise<void>
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](errorcode-devicesecurity-dlpantipeep.md)**。**
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-devicesecurity-dlpantipeep.md)**。**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -344,7 +344,7 @@ requestAntiPeepOptions(context: Context): Promise<AntiPeepOptionsResult>
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](errorcode-devicesecurity-dlpantipeep.md)**。**
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-devicesecurity-dlpantipeep.md)**。**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -407,7 +407,7 @@ publishAntiPeepInformation(): Promise<void>
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](errorcode-devicesecurity-dlpantipeep.md)**。**
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-devicesecurity-dlpantipeep.md)**。**
 
 | 错误码ID | 错误信息 |
 | --- | --- |

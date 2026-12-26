@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-ndk-lpp
 title: 使用LPP播放器播放视频 (C/C++)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(C/C++) > 播放 > 使用LPP播放器播放视频 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:14+08:00
+scraped_at: 2026-12-27T07:28:40+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:415a57a5b2aae7dfd9b91a9021eb3c734fc6b70fc7a8d7f6e8a504704fb7b0ed
+content_hash: sha256:ffb15e8f55bc2e7b1928c4b76a34dd7f10bd3385da2b872ca3e08e3f10e5f39c
 ---
 
 从API version 20开始，使用LPP（low power player）播放器可以通过低功耗实现从媒体源到渲染的视频通路能力。本指南通过播放本地视频的示例，讲解如何使用LowPowerPlayer播放视频。
@@ -18,7 +18,7 @@ LowPowerPlayer播放器不支持纯视频和纯音频播放。纯音频低功耗
 
 **图1** 播放状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/7XRZtdJHTx2DlCH-eTMjXQ/zh-cn_image_0000002840745533.png?HW-CC-KV=V1&HW-CC-Date=20261225T000014Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D8CE6E614EB01A12E66234CB1D9D72306945953B3AEF456CD5E8ECD0B3730CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/wEvV66roRq633TGnipR3Mw/zh-cn_image_0000002815578670.png?HW-CC-KV=V1&HW-CC-Date=20261226T232840Z&HW-CC-Expire=31536000000&HW-CC-Sign=629BEBF28B8BECBAC1C7A681540D7750CC9C8C594325FCA16863D85674A38592)
 
 播放流程包含：创建（created）、初始化（initialized）、就绪（ready）、解码（decoding）和渲染（rendering）五个阶段。
 

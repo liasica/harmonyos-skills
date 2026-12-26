@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-languag
 title: 并发编程
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > ArkTS语法 > 并发编程
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:26:57+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:dde8f7211313b28b82dfde34f8258024ed29858c9315497201719757de04d742
+scraped_at: 2026-12-27T07:27:31+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:fd7c821f0ca6cf80d7d7baba070d7d0164288b3129277a61650e5f4e6d302b5a
 ---
 
 并发编程能够让程序同时推进多个任务而不阻塞UI主线程，是提升应用性能和响应能力的重要手段。ArkTS提供了异步并发（Promise、async/await）和多线程并发（TaskPool、Worker）两种并发能力：前者适用于单次I/O等轻量任务，后者适用于CPU密集型计算等耗时任务。
@@ -211,7 +211,7 @@ Worker的运作机制、创建方式等详情，可参见[Worker简介](worker-i
 
 TaskPool为应用程序提供由系统统一管理的多线程环境，无需开发者管理线程生命周期。工作线程数量由系统根据任务负载动态扩缩容，调度和资源利用率更优。
 
-使用TaskPool的基本流程：任务函数需要使用@Concurrent装饰器标注，通过taskpool.execute传入任务函数和参数后，任务被调度到后台线程执行，结果以Promise形式返回。相比Worker，TaskPool接口更易用、资源开销更低，是大多数耗时任务（如[耗时任务并发场景](time-consuming-task-overview.md)）的推荐选择。
+使用TaskPool的基本流程：任务函数需要使用@Concurrent装饰器标注，通过taskpool.execute()传入任务函数和参数后，任务被调度到后台线程执行，结果以Promise形式返回。相比Worker，TaskPool接口更易用、资源开销更低，是大多数耗时任务（如[耗时任务并发场景](time-consuming-task-overview.md)）的推荐选择。
 
 ```typescript
 import { taskpool } from '@kit.ArkTS';

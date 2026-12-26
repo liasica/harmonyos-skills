@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ffrt-concurre
 title: Function Flow Runtime图依赖并发(C)
 breadcrumb: 指南 > 系统 > 基础功能 > Function Flow Runtime Kit（任务并发调度服务） > Function Flow Runtime开发样例(C) > Function Flow Runtime图依赖并发(C)
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:55+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:9cd3438a56f606c6c0a24ed7bd08fb47cae52e7bdc734031f70f50fd036904ff
+scraped_at: 2026-12-27T07:28:22+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:67b641e5d7baeaa77d8331b3d84bf6d8f736f8030a7aeec295442ca831278759
 ---
 
 ## 概述
@@ -65,7 +65,7 @@ task4(OUT A);
 task5(OUT A);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/6i9XICDSQiOfuO93hz-6IQ/zh-cn_image_0000002840625333.png?HW-CC-KV=V1&HW-CC-Date=20261224T235955Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B3A06DBD2F40A7DB6299B73AA008833A63056004ED1B97937C11C0FDCD05F39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/CypvO4BCS-WUW9hfWL-NXQ/zh-cn_image_0000002843858203.png?HW-CC-KV=V1&HW-CC-Date=20261226T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=C41B64682CA93BF0D6C96E5012F41AA33DA32BEECD26C9B5330D4501C432CFA9)
 
 为表述方便，本文中的数据流图均以圆圈表示Task，方块表示数据。
 
@@ -79,7 +79,7 @@ task5(OUT A);
 
 用户上传视频到流媒体平台，处理步骤包含：视频解析A、视频转码B、视频缩略图生成C、视频水印添加D和视频发布E，其中步骤B和步骤C可以并行执行。任务流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/kvobD9yzTACVguLuClBCbA/zh-cn_image_0000002812585478.png?HW-CC-KV=V1&HW-CC-Date=20261224T235955Z&HW-CC-Expire=31536000000&HW-CC-Sign=46F43FD3F037706694405F7A056466A5594A7B18FF191920E3C9ED8D56AD7FB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/1jkIX65pQimVL1jlrwysGw/zh-cn_image_0000002843778223.png?HW-CC-KV=V1&HW-CC-Date=20261226T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C7C4D9DF116BA793F5EDFEFCF2F747C4196C3E89E6D07622979C7E1BD9B1B34)
 
 借助FFRT提供的图依赖并发范式，可以描述任务依赖关系，同时并行化上述视频处理流程，代码如下所示：
 
@@ -167,7 +167,7 @@ int DependenceCExec()
 
 **说明** 
 
-ffrt\_submit\_h\_f和ffrt\_submit\_f接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt\_alloc\_auto\_managed\_function\_storage\_base](ffrt-api-guideline-c.md#ffrt_alloc_auto_managed_function_storage_base)函数查看如何构造任务结构体。
+ffrt\_submit\_h\_f()和ffrt\_submit\_f()接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt\_alloc\_auto\_managed\_function\_storage\_base()](ffrt-api-guideline-c.md#ffrt_alloc_auto_managed_function_storage_base)查看如何构造任务结构体。
 
 ## 示例：斐波那契数列
 
@@ -249,11 +249,11 @@ Fibonacci(5) is 5
 
 **说明** 
 
-ffrt\_submit\_f接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt\_alloc\_auto\_managed\_function\_storage\_base](ffrt-api-guideline-c.md#ffrt_alloc_auto_managed_function_storage_base)函数查看如何构造任务结构体。
+ffrt\_submit\_f()接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt\_alloc\_auto\_managed\_function\_storage\_base()](ffrt-api-guideline-c.md#ffrt_alloc_auto_managed_function_storage_base)查看如何构造任务结构体。
 
 各个任务在FFRT内部形成了一棵调用树：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/2gApc_zoQWue7Fa_FVJK0w/zh-cn_image_0000002812745482.png?HW-CC-KV=V1&HW-CC-Date=20261224T235955Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C8D266A3266A95C721F3AEB0ED2EB10CD7EEBC0536F2F38F8138EAFB7096A25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/czranJABRqS0Ikml_fDH8g/zh-cn_image_0000002815738432.png?HW-CC-KV=V1&HW-CC-Date=20261226T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=D407F5D65F181D2D689FACE8BAFDFF173BDE3934490B773F2E056A4FE3BC3A50)
 
 ## 接口说明
 
@@ -272,6 +272,6 @@ ffrt\_submit\_f接口可以接收裸函数指针任务作为参数，如果任�
 
 ## 约束限制
 
-* 使用ffrt\_submit\_base接口进行任务提交时，每个任务的输入依赖和输出依赖的数量之和不能超过8个。
-* 使用ffrt\_submit\_h\_base接口进行任务提交时，每个任务的输入依赖和输出依赖的数量之和不能超过7个。
+* 使用ffrt\_submit\_base()接口进行任务提交时，每个任务的输入依赖和输出依赖的数量之和不能超过8个。
+* 使用ffrt\_submit\_h\_base()接口进行任务提交时，每个任务的输入依赖和输出依赖的数量之和不能超过7个。
 * 当参数同时作为输入依赖和输出依赖时，统计依赖数量时只统计一次，如输入依赖是{&x}，输出依赖也是{&x}，实际依赖的数量是1。

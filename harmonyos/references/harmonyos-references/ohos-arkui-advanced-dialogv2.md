@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: DialogV2
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > DialogV2
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:31+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:9f9c5323be713f07dc3b6345ce860ff4ac0e77fa6c4e5a71a01bc9255c28634b
+scraped_at: 2026-12-27T07:30:44+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:d7b00cd67ec8e7c583e083eefb3de72bfbf21b89ee42e8c54fbf54e3afd78d8a
 ---
 
 弹出框是一种模态窗口，用于在保持当前上下文环境时，临时展示用户需关注的信息或待处理的操作，用户在弹出框内完成交互。模态弹出框需要用户进行交互才能够退出模态模式。DialogV2提供了提示、选择、确认、警告、加载等多种类型的弹出框，适用于确认删除、显示加载进度、用户选择项、重要提示等场景，帮助开发者简化模态对话框的实现，提供一致的用户交互体验。
@@ -243,7 +243,7 @@ type AdvancedDialogV2ButtonAction = () => void
 | fontColor | [ColorMetrics](js-apis-arkui-graphics.md#colormetrics12) | 否 | 是 | 按钮的字体颜色。当buttonStyle和role为默认值时生效。  默认值跟随buttonStyle。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。  装饰器类型：@Trace |
 | buttonStyle | [ButtonStyleMode](ts-basic-components-button.md#buttonstylemode11枚举说明) | 否 | 是 | 按钮的样式。  默认值：2in1设备为ButtonStyleMode.NORMAL，其他设备为ButtonStyleMode.TEXTUAL。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。  装饰器类型：@Trace |
 | role | [ButtonRole](ts-basic-components-button.md#buttonrole12枚举说明) | 否 | 是 | 按钮的角色。  默认值：ButtonRole.NORMAL  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。  装饰器类型：@Trace |
-| defaultFocus | boolean | 否 | 是 | 是否为默认焦点。  true：按钮是默认焦点。  false：按钮不是默认焦点。  默认值：false  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。  装饰器类型：@Trace |
+| defaultFocus | boolean | 否 | 是 | 是否为默认焦点。按钮的实际获焦效果与弹窗内所有按钮的defaultFocus设置情况相关：  - true：该按钮是默认焦点，弹窗弹出后焦点默认落在该按钮上。  - false：该按钮不是默认焦点。若弹窗内所有按钮的defaultFocus均显式设置为false，则所有按钮均不默认获焦，焦点停留在弹窗根容器上。  - undefined（未设置）：若弹窗内所有按钮均未设置defaultFocus，或仅有部分按钮设置为false且没有任何按钮设置为true，则默认焦点为显示顺序的第一个按钮，此时按钮上显式设置的false不生效。  缺省时与取值为undefined表现一致。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。  装饰器类型：@Trace |
 | enabled | boolean | 否 | 是 | 是否可用。  true：按钮可用。  false：按钮不可用。  默认值：true  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。  装饰器类型：@Trace |
 | textAlign24+ | [TextAlign](ts-appendix-enums.md#textalign) | 否 | 是 | 按钮文本的对齐方式。  默认值：TextAlign.Start  **元服务API：** 从API version 24开始，该接口支持在元服务中使用。  装饰器类型：@Trace |
 
@@ -251,7 +251,7 @@ type AdvancedDialogV2ButtonAction = () => void
 
 buttonStyle和role优先级高于fontColor和background。当buttonStyle和role为默认值时，fontColor和background可生效。
 
-若同时给多个按钮设置defaultFocus，默认焦点为这些按钮中显示顺序的第一个。
+若同时给多个按钮设置defaultFocus为true，默认焦点为这些按钮中显示顺序的第一个按钮。
 
 ### constructor
 
@@ -283,7 +283,7 @@ AdvancedDialogV2Button的构造函数。
 | fontColor | [ColorMetrics](js-apis-arkui-graphics.md#colormetrics12) | 否 | 是 | 按钮的字体颜色。当buttonStyle和role为默认值时生效。  默认值跟随buttonStyle。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
 | buttonStyle | [ButtonStyleMode](ts-basic-components-button.md#buttonstylemode11枚举说明) | 否 | 是 | 按钮的样式。  默认值：2in1设备为ButtonStyleMode.NORMAL，其他设备为ButtonStyleMode.TEXTUAL。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
 | role | [ButtonRole](ts-basic-components-button.md#buttonrole12枚举说明) | 否 | 是 | 按钮的角色。  默认值：ButtonRole.NORMAL  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
-| defaultFocus | boolean | 否 | 是 | 是否为默认焦点。  true：按钮是默认焦点。  false：按钮不是默认焦点。  默认值：false  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
+| defaultFocus | boolean | 否 | 是 | 是否为默认焦点。按钮的实际获焦效果与弹窗内所有按钮的defaultFocus设置情况相关：  - true：该按钮是默认焦点，弹窗弹出后焦点默认落在该按钮上。  - false：该按钮不是默认焦点。若弹窗内所有按钮的defaultFocus均显式设置为false，则所有按钮均不默认获焦，焦点停留在弹窗根容器上。  - undefined（未设置）：若弹窗内所有按钮均未设置defaultFocus，或仅有部分按钮设置为false且没有任何按钮设置为true，则默认焦点为显示顺序的第一个按钮，此时按钮上显式设置的false不生效。  缺省时与取值为undefined表现一致。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
 | enabled | boolean | 否 | 是 | 是否可用。  true：按钮可用。  false：按钮不可用。  默认值：true  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
 | textAlign24+ | [TextAlign](ts-appendix-enums.md#textalign) | 否 | 是 | 按钮文本的对齐方式。  默认值：TextAlign.Start  **元服务API：** 从API version 24开始，该接口支持在元服务中使用。 |
 
@@ -355,7 +355,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/IuWHBB5IR_WSB1N0Wk9sKA/zh-cn_image_0000002812747392.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B52068EACFA10FB30681BADD17E68578ABD50A18034697D4E27915EF08073E30)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/Wvg-kDAOS_KrtQY6qPbClA/zh-cn_image_0000002843860099.png?HW-CC-KV=V1&HW-CC-Date=20261226T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0C760715E14C11FC2956FC8F7554C0B5B8D47F7464240C52F0A0EC6E2D120E0)
 
 ### 示例2（纯列表弹出框）
 
@@ -425,7 +425,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/h4KXBBQbQeWofZWv0FFCNg/zh-cn_image_0000002812747346.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED01497AFCBABF949E94D784396115A50055607B9C4919987B0F335D9D0E53DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/8DDr9dQgR9uibcaP9Z_YvA/zh-cn_image_0000002843860053.png?HW-CC-KV=V1&HW-CC-Date=20261226T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=D89202A3691272A777BAB925F8CD13C45BE1E7135504D5C4BF0ADA942A3B3F20)
 
 ### 示例3（文本与勾选弹出框）
 
@@ -493,7 +493,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/r4pCgL5DQV2_KFykWc2xxg/zh-cn_image_0000002840747189.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=122DA45C97BACC87B46EE09317741103B7EA54E9593564AC7153E4E49378FBEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/eFX96oxkT1exYG83Ao94wQ/zh-cn_image_0000002843780073.png?HW-CC-KV=V1&HW-CC-Date=20261226T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=E31FB19C5A9D413ADDAE4BE678113B1BAEF44425105B4AD6CA98DC49BDFC6E29)
 
 ### 示例4（纯文本弹出框）
 
@@ -553,7 +553,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/AqI546RGRLCikzzHthuJAQ/zh-cn_image_0000002840627199.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE82A35B7C6D36613FEB996752336975E1239E3CDCA062535D86FE9512870F0D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/YjkH6ssSQZus5wY2FSO4eQ/zh-cn_image_0000002815740282.png?HW-CC-KV=V1&HW-CC-Date=20261226T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CCB775C9CC506310E725D3E6F5F7C46D0FDF470C8A81D85BA8FCF66C4E4A44A)
 
 ### 示例5（进度加载类弹出框）
 
@@ -598,7 +598,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/OMnQ19oCTgKa8S6XWuL8aQ/zh-cn_image_0000002812587344.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=174599E8458C26CB44207BC15E1463EE5095CB10F1CEA27B05F4D3523C9F1D5A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/23rBL32NTT-hPU_iKXnRGA/zh-cn_image_0000002815580312.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D7FC0A55DFC444C77401CB37FEC6FF925FE56990B6710C8E28645C793397093)
 
 ### 示例6（使用WithTheme自定义主题的弹出框）
 
@@ -657,7 +657,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/dm4vExsgTxGgHzS7GozLVA/zh-cn_image_0000002840747235.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=58F78F962E8C249659D09E691B9980170C7087FBE00EA408231B78085095D4E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/YUDvh_wyTviMhoeUEVjAVw/zh-cn_image_0000002843780119.png?HW-CC-KV=V1&HW-CC-Date=20261226T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=018F02FD88BE161E765FC1F87BDBEEC1F06F58844DAF3343538DF4586FEAE35D)
 
 ### 示例7（自定义内容弹出框）
 
@@ -718,7 +718,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/1kCE3S1FQX-BDNTitaXMpQ/zh-cn_image_0000002840627247.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADE27BF289843C4835295B8E785780FEDA0541B6DC7C095250E66AB9ECCDCAF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/WcFvS6mYRbGus181ezeBmg/zh-cn_image_0000002815740330.png?HW-CC-KV=V1&HW-CC-Date=20261226T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=15578360D84D2C7E9403F56E6CF1DC3231897F55EF94297604DF51758FF2D442)
 
 ### 示例8（跟手弹出框）
 
@@ -776,4 +776,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/6AT6TVpQTaWPv2njbGwHXA/zh-cn_image_0000002812587390.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8590046F5F5BD2E6CA6CF588D7420A8A0A0B95E78E9B65FDD4B677495681F80)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/Q6NaeaZaQxKFa73LzS9yPw/zh-cn_image_0000002815580358.png?HW-CC-KV=V1&HW-CC-Date=20261226T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CFCC45DF9227589E6702052C31C3561E0D20B3BAE9FAC321A2776124CB6DAED)

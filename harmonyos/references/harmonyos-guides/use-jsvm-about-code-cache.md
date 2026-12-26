@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用code cache加速编译
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API典型使用场景指导 > JSVM-API调优&高性能使用示例 > 使用code cache加速编译
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:49+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:bf24c630e5b5353b1cc051ad622b1d783a1a49bd90839512d4309bdd78465e69
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:5aad226aabed362f01096cc337fa1f218d2d64bb584592af5d22486788d169ac
 ---
 
 ## code cache简介
@@ -13,8 +13,8 @@ content_hash: sha256:bf24c630e5b5353b1cc051ad622b1d783a1a49bd90839512d4309bdd784
 JSVM提供了生成并使用code cache加速编译过程的方法，其获取和使用分为下面几个部分：
 
 * 首先使用compile系列接口编译得到JSVM\_Script
-* 使用OH\_JSVM\_CreateCodeCache接口，传递编译完成后生成的JSVM\_Script
-* 将OH\_JSVM\_CreateCodeCache生成的code cache保存，等待下一次编译时，作为参数传入compile系列接口
+* 使用OH\_JSVM\_CreateCodeCache()接口，传递编译完成后生成的JSVM\_Script
+* 将OH\_JSVM\_CreateCodeCache()生成的code cache保存，等待下一次编译时，作为参数传入compile系列接口
 
 通过上述流程，将会在使用code cache的那次编译中，极大减少编译时间，其原理为将编译完成的script序列化，然后使用code cache编译时就不再需要重新解析/编译已经被序列化的函数，只需要进行一次反序列化即可，这样编译就简化为了一次数据读取。
 
@@ -104,12 +104,12 @@ JSVM_Value UseCodeCache(JSVM_Env env, JSVM_CallbackInfo info)
     return result;
 }
 
-// Register a callback.
+// 注册回调
 static JSVM_CallbackStruct param[] = {
     {.data = nullptr, .callback = UseCodeCache}
 };
 static JSVM_CallbackStruct *method = param;
-// Register the C++ callback as a JSVM globalThis.UseCodeCache property for the JS to call.
+// 将C++回调注册为JS可调用的globalThis.UseCodeCache属性
 static JSVM_PropertyDescriptor descriptor[] = {
     {"UseCodeCache", nullptr, method++, nullptr, nullptr, nullptr, JSVM_DEFAULT},
 };

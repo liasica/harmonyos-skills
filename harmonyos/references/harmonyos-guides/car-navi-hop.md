@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/car-navi-hop
 title: 导航流转至车机
 breadcrumb: 指南 > 系统 > 硬件 > Car Kit（车服务） > 实现车机导航流转 > 导航流转至车机
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:57+08:00
+scraped_at: 2026-12-27T07:28:23+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:3c69a7e4a3cbcb917c03facfe42747b23d2b37c2c502c1323cd497baaca2973c
+content_hash: sha256:79c9e5586824b8bc84df440224cf3bb2d8adb64067d045e46f140da86cdbffa5
 ---
 
 ## 场景介绍
@@ -14,13 +14,13 @@ content_hash: sha256:3c69a7e4a3cbcb917c03facfe42747b23d2b37c2c502c1323cd497baaca
 
 * 碰一碰导航流转：用户在手机地图的指定页面中（地图选点页面、规划路线页面、驾车导航页面），与车机中控屏指定区域碰一碰后，将手机上的导航数据流转至车机。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/fiDmAQ08RW2B_NUP-8hePw/zh-cn_image_0000002812745494.png?HW-CC-KV=V1&HW-CC-Date=20261224T235956Z&HW-CC-Expire=31536000000&HW-CC-Sign=486BB6F83E71EBDAD8A1C2E62A2682128F9BF545402D8E523FC4E29382051607)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/RZuykrndQK6gZByj_eXgSQ/zh-cn_image_0000002815738444.png?HW-CC-KV=V1&HW-CC-Date=20261226T232823Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C9B25B157472D9C3159D3367E83C3E4244AB1478CE7CDC02B7090390B1B5354)
 * 上车导航自动流转：用户使用手机地图应用发起驾车导航后上车，手机上的导航数据会自动流转至车机。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/BOuZea85QeipIQ6IU5Lwmw/zh-cn_image_0000002840745337.png?HW-CC-KV=V1&HW-CC-Date=20261224T235956Z&HW-CC-Expire=31536000000&HW-CC-Sign=124BD8C29F6D0F097F984638253B3D099A04DA255917CFE0A229C66F6A3AA623)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/4GyPDm5vQ2y31nkvbO_geA/zh-cn_image_0000002815578474.png?HW-CC-KV=V1&HW-CC-Date=20261226T232823Z&HW-CC-Expire=31536000000&HW-CC-Sign=46188B59131C9C79E4637C16FDE7AA5E4E915798F5EB234660A73882B4D25532)
 * 车内导航自动流转：用户在车内，使用手机地图应用发起驾车导航，手机上的导航数据会自动流转至车机。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/-qgb6JuGSvSMVPvaS5GNJQ/zh-cn_image_0000002840625349.png?HW-CC-KV=V1&HW-CC-Date=20261224T235956Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D2B8A80F601BED83CA8E9022EA2DD9A67E68CBE9DDAF5B14BB4E318F0B47CD6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/EI-kDf2bSumi13B8O4n7OQ/zh-cn_image_0000002843858217.png?HW-CC-KV=V1&HW-CC-Date=20261226T232823Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E53F5B92B85D6C91DB0C234E16B09F97CE1385671D30B8009BC1B98938AC521)
 
 ## 接口说明
 
@@ -44,7 +44,7 @@ SmartMobilityEvent事件名（eventName）取值如下：
 
 ## 开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/vEWwg2NoRIKzhXDVDaXHog/zh-cn_image_0000002812585492.png?HW-CC-KV=V1&HW-CC-Date=20261224T235956Z&HW-CC-Expire=31536000000&HW-CC-Sign=0941CEB3FDB92F6CAF1002A8033371659B4C2654BC2CEE254CE310C45FE9A097)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/xJocgFydTVOdTvqkS4iSOw/zh-cn_image_0000002843778237.png?HW-CC-KV=V1&HW-CC-Date=20261226T232823Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D3BCFAB81386CC70A4CDAD6CFEDB3FC8C81F8F0FB530DA5D024CDFE6A82788F)
 
 ## 开发步骤
 

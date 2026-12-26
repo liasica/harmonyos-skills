@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口进行primitive类型相关开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口进行primitive类型相关开发
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:49+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:125708f8763a18e1142a6298bb15c342ef5b7d4c49b32c3c14fa32d9438157eb
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:37d406718283b0b7cf9e6323e7d97b0b72d09c8711717daeb506e2909ebc6820
 ---
 
 ## 简介
@@ -36,7 +36,7 @@ content_hash: sha256:125708f8763a18e1142a6298bb15c342ef5b7d4c49b32c3c14fa32d9438
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)。本文仅展示接口对应的C++相关代码。
 
-### OH\_JSVM\_CoerceToBool
+### OH\_JSVM\_CoerceToBool()
 
 用于将一个给定的JavaScript值强制转为JavaScript boolean值。
 
@@ -84,7 +84,7 @@ const char *SRC_CALL_NATIVE = R"JS(coerceToBool("123"))JS";
 JSVM OH_JSVM_CoerceToBool success:1
 ```
 
-### OH\_JSVM\_CoerceToNumber
+### OH\_JSVM\_CoerceToNumber()
 
 用于将给定的JavaScript value强转为JavaScript number。
 
@@ -132,7 +132,7 @@ const char *SRC_CALL_NATIVE = R"JS(coerceToNumber(true))JS";
 JSVM OH_JSVM_CoerceToNumber success:1
 ```
 
-### OH\_JSVM\_CoerceToObject
+### OH\_JSVM\_CoerceToObject()
 
 用于将给定的JavaScript value强转为JavaScript Object类型。
 
@@ -179,7 +179,7 @@ const char *SRC_CALL_NATIVE = R"JS(coerceToObject(123))JS";
 JSVM OH_JSVM_CoerceToObject success
 ```
 
-### OH\_JSVM\_CoerceToString
+### OH\_JSVM\_CoerceToString()
 
 用于将给定的JavaScript value强转为JavaScript string类型。
 
@@ -226,7 +226,7 @@ const char *SRC_CALL_NATIVE = R"JS(coerceToString(22222))JS";
 JSVM OH_JSVM_CoerceToString success
 ```
 
-### OH\_JSVM\_GetBoolean
+### OH\_JSVM\_GetBoolean()
 
 获取给定布尔值的JavaScript单例对象。
 
@@ -288,7 +288,7 @@ JSVM resultType equal
 JSVM OH_JSVM_GetBoolean success:1
 ```
 
-### OH\_JSVM\_GetValueBool
+### OH\_JSVM\_GetValueBool()
 
 使用这个函数将JavaScript中的布尔值转为等价的C布尔值。
 
@@ -342,7 +342,7 @@ JSVM OH_JSVM_GetValueBool success:1
 JSVM OH_JSVM_GetValueBool success:0
 ```
 
-### OH\_JSVM\_GetGlobal
+### OH\_JSVM\_GetGlobal()
 
 用于获取全局JavaScript对象。该函数的主要作用是获取表示JavaScript全局对象的JSVM\_Value，使JSVM模块能够与JavaScript运行时的全局对象进行交互。
 
@@ -389,7 +389,7 @@ const char *SRC_CALL_NATIVE = R"JS(getGlobal())JS";
 JSVM OH_JSVM_GetGlobal success
 ```
 
-### OH\_JSVM\_GetNull
+### OH\_JSVM\_GetNull()
 
 用于获取 JavaScript null 对象。
 
@@ -432,7 +432,7 @@ const char *SRC_CALL_NATIVE = R"JS(getNull())JS";
 JSVM OH_JSVM_GetNull success
 ```
 
-### OH\_JSVM\_GetUndefined
+### OH\_JSVM\_GetUndefined()
 
 用于获取 JavaScript undefined 对象。
 

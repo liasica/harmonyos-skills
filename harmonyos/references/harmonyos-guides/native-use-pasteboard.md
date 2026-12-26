@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-use-pa
 title: 使用剪贴板进行复制粘贴（C/C++）
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 剪贴板服务 > 使用剪贴板进行复制粘贴（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:54+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:af89f2e02e1534e4064c3077f2392ae8221fc178555e6678b36f712885baeb68
+scraped_at: 2026-12-27T07:28:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:7b98c160929342f329de1fc5396e6187157b10d56f9c4e4b292faf577c11ff94
 ---
 
 ## 场景介绍
@@ -25,7 +25,7 @@ content_hash: sha256:af89f2e02e1534e4064c3077f2392ae8221fc178555e6678b36f712885b
 * 当前支持的数据类型：纯文本类型(OH\_UdsPlainText)、超文本标记语言类型(OH\_UdsHtml)、文件Uri类型(OH\_UdsFileUri)、像素图片类型(OH\_UdsPixelMap)、超链接类型(OH\_UdsHyperlink)、桌面图标类型(OH\_UdsAppItem)、自定义类型。ArkTS接口与NDK接口支持数据类型不完全一致，使用时须匹配接口支持类型，详情见[ArkTS接口与NDK接口数据类型对应关系](use-pasteboard-to-copy-and-paste.md#arkts接口与ndk接口数据类型对应关系)。
 * 自定义类型数据在复制粘贴时，指定的类型名称不能和已有的类型名称重复。
 * API version 12及之后，系统为提升用户隐私安全保护能力，剪贴板读取接口增加[权限管控](get-pastedata-permission-guidelines.md)。
-* API version 12中新增的复制、粘贴接口[setUnifiedData](../harmonyos-references/js-apis-pasteboard.md#setunifieddata12)/[getUnifiedData](../harmonyos-references/js-apis-pasteboard.md#getunifieddata12)与本文档中的复制、粘贴接口[OH\_Pasteboard\_SetData](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_setdata)/[OH\_Pasteboard\_GetData](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_getdata)当前相互独立，进行写入、读取操作时请使用对应配套接口。
+* API version 12中新增的复制、粘贴接口[setUnifiedData()](../harmonyos-references/js-apis-pasteboard.md#setunifieddata12)/[getUnifiedData()](../harmonyos-references/js-apis-pasteboard.md#getunifieddata12)与本文档中的复制、粘贴接口[OH\_Pasteboard\_SetData()](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_setdata)/[OH\_Pasteboard\_GetData()](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_getdata)当前相互独立，进行写入、读取操作时请使用对应配套接口。
 
 ## 接口说明
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-in
 title: HiAppEvent介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > HiAppEvent介绍
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:00+08:00
+scraped_at: 2026-12-27T07:28:26+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:3f018fbb21547453fdb0b49bad62976ff123f9a9f0b0d5363d4fe541e24cee0d
+content_hash: sha256:66d099c8526f9d58d2c2c9ab6069535dfff5e1424d6a408689bc913f57e4ccff
 ---
 
 ## 简介
@@ -36,7 +36,7 @@ HiAppEvent是系统为应用开发者提供的事件订阅和事件打点机制�
 
 应用调用HiAppEvent的addWatcher接口订阅系统事件并创建共享目录。当应用进程发生故障时，DFX系统捕获相关信息，生成事件和日志，并写入到共享目录。HiAppEvent监听到事件后，将事件回调给应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/0vG5909xQxC5AC0OvHfWdQ/zh-cn_image_0000002840625393.png?HW-CC-KV=V1&HW-CC-Date=20261225T000000Z&HW-CC-Expire=31536000000&HW-CC-Sign=E542B7382A6307577B7C598408A5A392A1D3049387BFCA8032360C8EF344C2CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/EAmh3AEkSB-HdZAxBQDzgg/zh-cn_image_0000002843858261.png?HW-CC-KV=V1&HW-CC-Date=20261226T232826Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE78713EC6815DFE31D9E78EE4E8A4DA20F3C2AC4BEEB1BAC9834BEAFF8162AA)
 
 ### 应用事件订阅机制
 
@@ -44,7 +44,7 @@ HiAppEvent是系统为应用开发者提供的事件订阅和事件打点机制�
 
 HiAppEvent通过事件领域和事件名称关联应用事件，并通过addWatcher接口设置的回调方式将事件回调给应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/WtdpU6jJQqqZDLREzoWW4A/zh-cn_image_0000002812585536.png?HW-CC-KV=V1&HW-CC-Date=20261225T000000Z&HW-CC-Expire=31536000000&HW-CC-Sign=07F12231708636AEA8F4673E2F9EBA2559FA3CA5FFF9F3772B5C2B24E4C05B34)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/KIpiGIPlSOmNUcTL834QPw/zh-cn_image_0000002843778281.png?HW-CC-KV=V1&HW-CC-Date=20261226T232826Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A282357CB4B67EAB8966E29998532956B26A122829ABB143B40AE5959A757E6)
 
 **说明** 
 

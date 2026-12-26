@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 调用函数
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > 云函数 > 开发云函数 > 调用函数
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:26+08:00
+scraped_at: 2026-12-27T07:28:53+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:e2ccdbeb98db07dd688c0c7c010396a407471a596ba0a49d1fc6328223cd6539
+content_hash: sha256:300a0021c32833e490cc23f1be63967a37d7ab2257de85dffb7dab22056351b2
 ---
 
 ## 约束与限制
@@ -28,7 +28,7 @@ content_hash: sha256:e2ccdbeb98db07dd688c0c7c010396a407471a596ba0a49d1fc6328223c
 
 在函数的触发器页面点击“HTTP触发器”，查看“触发URL”的后缀，获取触发器的标识，格式为“函数名-版本号”。如下图所示，“myhandlerxxxx-$latest”即为HTTP触发器标识，其中“myhandlerxxxx”为函数名，“$latest”为版本号。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/pA-9RhyXRoarX6S1JsNlRw/zh-cn_image_0000002812585980.png?HW-CC-KV=V1&HW-CC-Date=20261225T000026Z&HW-CC-Expire=31536000000&HW-CC-Sign=829438983C8680C9258CEEB5C717702067A0F38283A53A08F7788E0CCCF4568F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/Nly521-TSBWOneHy4gemDg/zh-cn_image_0000002843778723.png?HW-CC-KV=V1&HW-CC-Date=20261226T232853Z&HW-CC-Expire=31536000000&HW-CC-Sign=23C730D868ABEDCDE9F695C6656FB878498926C939C1324CF5241F07C653DD16)
 
 ## 在应用中调用函数
 

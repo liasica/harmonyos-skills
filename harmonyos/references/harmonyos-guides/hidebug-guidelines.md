@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hidebug-guide
 title: HiDebug能力概述
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 系统调试信息获取 > HiDebug能力概述
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:02+08:00
+scraped_at: 2026-12-27T07:28:29+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:bdbc95deed115b6f1289413215f97c97b014d8267e2f41529be8ef74d3daeeb5
+content_hash: sha256:4a584040983b8319b95008c25579c492237eed05e32f2a055ac20e8a3407c92a
 ---
 
 HiDebug可用于获取系统或应用进程的内存、CPU和GPU等数据，以及开启进程Trace采集。
@@ -217,7 +217,7 @@ ARM64架构函数栈帧的结构如下图所示：
 
 **图1**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/iynQPga1TDeixddPWN_-FQ/zh-cn_image_0000002840625395.png?HW-CC-KV=V1&HW-CC-Date=20261225T000002Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B6B480316CB7123F587F8678DF5EBBC8DDACE1F23CE9F38FA3FC8A859DA0128)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/hBbOKT4TQHyXtgKXohOKUQ/zh-cn_image_0000002843858263.png?HW-CC-KV=V1&HW-CC-Date=20261226T232828Z&HW-CC-Expire=31536000000&HW-CC-Sign=B55FE58972AB1667A5518B67B7377FFBB9F16FC8EC673BD99BE08645A0D257AC)
 
 FP：栈顶指针，指向一个栈帧的顶部，当函数发生跳转时，会记录当时的栈的起始位置。
 

@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-buildin
 title: 添加交互
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 构建用户界面 > 添加交互
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:27+08:00
+scraped_at: 2026-12-27T07:27:52+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:6b1a3aa06132beb4a0e3b44e4d7ea90c22af08e0bed2434e99f7a830afab2252
+content_hash: sha256:c7a528c966cd43d313e968e54480786cfae316c67c07d153ae2201c831390a1d
 ---
 
 添加交互可以通过在组件上关联事件实现。本节将介绍如何用div、text、image组件关联click事件，构建一个如下图所示的点赞按钮。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/EymV345YS_2M_JBW9_WE-w/zh-cn_image_0000002840744847.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFF87371F0FEA7D9824A6B882AD0E3E3928FA4FE304AE6F1FF902BBE7FDE5506)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/rrm4JcZNSCKWqZJrsbzApQ/zh-cn_image_0000002815577984.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=463821DB1B047EF44FFA125B68A6E0E375E5E67F7B4996E57B2B15CAB4328739)
 
 点赞按钮通过一个div组件关联click事件实现。div组件包含一个image组件和一个text组件：
 

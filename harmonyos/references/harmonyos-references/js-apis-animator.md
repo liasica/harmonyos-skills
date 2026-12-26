@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.animator (动画)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.animator (动画)
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:00+08:00
+scraped_at: 2026-12-27T07:30:19+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:638001b40af633c20071fdfdae39200708d4ec40bff8094085ca9497cd58a067
+content_hash: sha256:f9bed035418a3622c585ad34c63f66e0d57c892d44ca0c31ea0a2f76ca589ae3
 ---
 
 本模块提供组件动画效果，包括定义动画、启动动画和以相反的顺序播放动画等。
@@ -949,7 +949,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/zwTcJ-gDTWeahGmq-6K37A/zh-cn_image_0000002840746435.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000158Z&HW-CC-Expire=31536000000&HW-CC-Sign=37907A97C134CED5A3063DF44D320FFA5C95FA1CF77691B4AED29B6650E0F263)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/VrznbpdZTd-7rz-TP6FicQ/zh-cn_image_0000002843779333.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233019Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BF0815AF81F387EFC5D7AFF14C7BE77596E51C043E952CE689ECF50BF2EA52E)
 
 ### 基于ArkTS扩展的声明式开发范式
 
@@ -1121,7 +1121,7 @@ struct AnimatorTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/-iOFPXNhSaKB1_TLEfdIuw/zh-cn_image_0000002840626447.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000158Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCC703439B8E589D9E6F4113D8CAF5AA2DFE95BEEC39A6B9E2585EBD0B07104D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/dVDLPBCXSBax_C9_T3fEjQ/zh-cn_image_0000002815739542.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233019Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AEBFEEB938E51B607096FA16F5227F62E86792C8F46561FDC2A84E8B76533E6)
 
 ### 位移动画示例（简易入参）
 
@@ -1222,4 +1222,4 @@ struct AnimatorTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/db5tBOq3RVCQL2zBD77CAg/zh-cn_image_0000002812586590.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000158Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C56A5B600CCB5122EDA17227C49DA81CADD11CEFB83A25A4782E3C1AEB7E238)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/obKsq_D4SfuolpLZ-9pUsw/zh-cn_image_0000002815579572.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233019Z&HW-CC-Expire=31536000000&HW-CC-Sign=F79C083B23ADABB0B6493417B37684706CD1F24E84B9355E4369546099E59203)

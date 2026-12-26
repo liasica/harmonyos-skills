@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/c-cpp-overvie
 title: C/C++标准库机制概述
 breadcrumb: 指南 > NDK开发 > 代码开发 > C/C++标准库 > C/C++标准库机制概述
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:51+08:00
+scraped_at: 2026-12-27T07:29:18+08:00
 doc_updated_at: 2026-10-14
-content_hash: sha256:1a86f70354b5e56d422d3af4743d1791227377a2f911ffc02e031e9e5b57f2c7
+content_hash: sha256:4c8a157d2e78f0baaab493415f1f386309a73ab55a54f4b05009c91ed89f5754
 ---
 
 HarmonyOS NDK提供业界标准库[libc标准库](../harmonyos-references/musl.md)、[c++标准库](../harmonyos-references/cpp.md)，本文用于介绍C/C++标准库在HarmonyOS中的机制，开发者了解这些机制有助于在NDK开发过程中避免相关问题。
@@ -46,7 +46,7 @@ HarmonyOS中动态库加载namespace配置的情况
 1. default ns和ndk ns可以互相访问全部so，不能访问app ns的so。
 2. app ns能访问ndk ns的全部so，不能访问default ns的so。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/dyJCVwsaQ7exRxKpM6SUPA/zh-cn_image_0000002840746373.png?HW-CC-KV=V1&HW-CC-Date=20261225T000051Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F473D900C62110CFA8B331C929EB267D215E215B5FC24EAE0CA325A69869927)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/XufMxBY6Qc2yZsrKC_7QXw/zh-cn_image_0000002843779271.png?HW-CC-KV=V1&HW-CC-Date=20261226T232918Z&HW-CC-Expire=31536000000&HW-CC-Sign=00AFEA30A29065D515E5D099B4754EF41A24FE8C7FABFF56BC2A7BA95DACD17C)
 
 ### rpath机制
 
@@ -61,7 +61,7 @@ SET(CMAKE_BUILD_WITH_INSTALL_RPATH TRUE)
 SET(CMAKE_INSTALL_RPATH "\${ORIGIN}/module")
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/DHgCnVjjS46ZgZIIOEj_hg/zh-cn_image_0000002840626383.png?HW-CC-KV=V1&HW-CC-Date=20261225T000051Z&HW-CC-Expire=31536000000&HW-CC-Sign=63D802BF54A598B38DCABF6264F21B32EB860F1AB6AB73679AA104BA95F1D380)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/ocp0awnpRRyRwy_n7ztDww/zh-cn_image_0000002815739480.png?HW-CC-KV=V1&HW-CC-Date=20261226T232918Z&HW-CC-Expire=31536000000&HW-CC-Sign=96E8C811A00997846C131E1D0E42D06DF57B672443AE306248587224B90AD897)
 
 ### 支持dlclose
 

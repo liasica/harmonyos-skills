@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-event
 title: 接入方案
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 事件推荐方案 > 接入方案
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:49+08:00
+scraped_at: 2026-12-27T07:29:16+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:ccaacd36fc74ce8d23390d4fa5f864ea2d38ee5cc88cfb5551f8c591cfbb05da
+content_hash: sha256:fdc8d9e6f32812b3f6de50368f025369512c30ef4e8dbb8e3b62f26ce96da11a
 ---
 
 ## 方案概述
 
 当开发者有事件想要通知到用户时，可通过应用/元服务的云侧服务器向智慧分发平台推送事件内容（意图共享）。系统通过智慧决策判断事件发生的条件，在满足条件时，向用户推荐事件提醒卡片，当用户点击卡片后，可跳转到应用/元服务的详情页查看事件详情（意图调用）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/IKEa8O-YSr6NsVcHhOFnzw/zh-cn_image_0000002840626317.png?HW-CC-KV=V1&HW-CC-Date=20261225T000049Z&HW-CC-Expire=31536000000&HW-CC-Sign=6602B0E795A203D98E7BB8A3DCF5813AEB9A1CD95573593E4D9051B11474AD49)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/UYJGja7dRyivo-EQquB8vg/zh-cn_image_0000002815739414.png?HW-CC-KV=V1&HW-CC-Date=20261226T232916Z&HW-CC-Expire=31536000000&HW-CC-Sign=B052F2D235958B75A30B984BEF876D9DAB5882D8827F994108F951264032A1FB)
 
 ## 流程图
 
@@ -21,7 +21,7 @@ content_hash: sha256:ccaacd36fc74ce8d23390d4fa5f864ea2d38ee5cc88cfb5551f8c591cfb
 3. 华为侧会根据事件和具体场景制定事件服务推出规则和时机。
 4. 在满足制定规则场景下展示对应用户事件，增加服务曝光率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/kuLjEmPmQnCSBvjqVI936Q/zh-cn_image_0000002812586462.png?HW-CC-KV=V1&HW-CC-Date=20261225T000049Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB2881447571E6281852FCF97B1786F4BB7C8DA17C2390FA9EE38D90CB8BD2C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/IVhQTZ7SSIGt8m-z5vuURQ/zh-cn_image_0000002815579444.png?HW-CC-KV=V1&HW-CC-Date=20261226T232916Z&HW-CC-Expire=31536000000&HW-CC-Sign=18A80B7544AA871DEC902B738DD831E91FB8B5456F650DA171C75CBAD5794C2C)
 
 ## 意图注册
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-combin
 title: GestureGroup
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 手势处理 > GestureGroup
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:13+08:00
+scraped_at: 2026-12-27T07:30:31+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:9954fae00b4a1f9927bf368aa115ab73edba1b6f7e97666ff7cadf9d2906f008
+content_hash: sha256:718ff3245b6d2b38b0b464cf8af8f4cb968564bf3c60dca0f6672bad3b542fe2
 ---
 
 手势识别组合，即两种及以上手势组合为复合手势，支持顺序识别、并发识别和互斥识别，适用于需要在同一组件上组合多个基础手势并控制其识别顺序、并行关系或互斥关系的场景，可帮助开发者实现更复杂的手势交互逻辑。
@@ -129,8 +129,8 @@ struct GestureGroupExample {
 
 按顺序首先触发长按事件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/FWR5weLvRumxXkZdwE2ahw/zh-cn_image_0000002812746826.png?HW-CC-KV=V1&HW-CC-Date=20261225T000213Z&HW-CC-Expire=31536000000&HW-CC-Sign=649A3727B5A7372C30E9E8511E36070AE345BC7C52F0974EC9F2CAD04133C601)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/YwRTCeeJRGisJbVp0E2XBw/zh-cn_image_0000002843859541.png?HW-CC-KV=V1&HW-CC-Date=20261226T233030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A2DC21223EDB47426E516AB03AFA2C245E43743E8EBA6CD18BAD715BE5EEB18)
 
 按顺序首先触发长按事件，长按事件识别结束之后，触发拖动事件，向右下方拖动：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/UxQ2kUdoSy29GPcIqRpjYg/zh-cn_image_0000002840746667.png?HW-CC-KV=V1&HW-CC-Date=20261225T000213Z&HW-CC-Expire=31536000000&HW-CC-Sign=D47F41FF67AF08159C6FAF3D5AD216E40999C4A7D8382117013B0F0A27AC22EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/aa8xahKVS9W6wO298IKE5w/zh-cn_image_0000002843779561.png?HW-CC-KV=V1&HW-CC-Date=20261226T233030Z&HW-CC-Expire=31536000000&HW-CC-Sign=30EE2106C9FF58A26A73D133190346640412E5DF42CDE8EA706ED68053A51DB1)

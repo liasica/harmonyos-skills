@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-q
 title: 查询结算账单
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 直连商户 > 账单 > 查询结算账单
 category: harmonyos-references
-scraped_at: 2026-12-25T08:05:44+08:00
+scraped_at: 2026-12-27T07:33:21+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:ac663599e93031db743478ef32b80303187e1b846b48bab7c9aae5db1274490f
+content_hash: sha256:1f228e1883280f03d09662fb14e13b9b38286f8a7f247826d669482e606ecd06
 ---
 
 ## 功能介绍
@@ -16,7 +16,7 @@ content_hash: sha256:ac663599e93031db743478ef32b80303187e1b846b48bab7c9aae5db127
 
 1. 获取结算账单API接口能力需要管理员先在“[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/)”的“功能设置”中开启“结算单接口获取开关”，开启后**次日开始生成**前一日的账单。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/vgS_78zWSzeoZPVcEOz7cA/zh-cn_image_0000002840748063.png?HW-CC-KV=V1&HW-CC-Date=20261225T000543Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5DB86226553150E3C12B7E57A1C3ACA54B8684747C55622D1D18F0ACBCD63F6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/OoUzxtW1RsW3qZ9PhKNPuQ/zh-cn_image_0000002843780949.png?HW-CC-KV=V1&HW-CC-Date=20261226T233321Z&HW-CC-Expire=31536000000&HW-CC-Sign=B81C61818DB0384107C1B4E15C7392C86FBF3C4B139CB34E1CE0D08CCD7574B5)
 2. 无论是否产生交易，每日自动生成账单。如果查询日期超限或未生成，则不返回文件下载信息。其他情况会返回。
 3. 账单下载后，建议遍历附件目录以获取“.csv”后缀的文件进行解析。
 4. 解析表单内容时，需考虑表单更新，如新增列等场景。

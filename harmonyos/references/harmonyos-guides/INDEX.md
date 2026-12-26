@@ -1045,7 +1045,7 @@
 - [数据排布格式](cannkit-data-layout-format.md)
 - [NPU维测调优](cannkit-debugging-and-optimization.md)
 - [AscendC算子部署](cannkit-deploying-operators.md)
-- [部署性能优化](cannkit-deployment-erformance-optimization.md)
+- [部署性能优化](cannkit-deployment-performance-optimization.md)
 - [开发流程](cannkit-development-process.md)
 - [如何使用double buffer优化性能](cannkit-double-buffer.md)
 - [环境准备](cannkit-environment-preparation.md)

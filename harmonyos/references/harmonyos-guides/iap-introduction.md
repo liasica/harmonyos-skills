@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-introduct
 title: IAP Kit简介
 breadcrumb: 指南 > 应用服务 > IAP Kit（应用内支付服务） > IAP Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:32+08:00
+scraped_at: 2026-12-27T07:28:59+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:3fee74fa237fe668e1c692ef3e127c7fad3c3b577aa1413488aa68bd53a871d5
+content_hash: sha256:bf0c9f8b5910e49fb45fba18283c9e09df50022f8f25b1996c176f9777136cba
 ---
 
 IAP Kit（应用内支付服务）为开发者提供便捷的应用内支付体验和简便的接入流程，让开发者聚焦应用本身的业务能力，助力开发者商业变现。开发者应用可通过使用IAP Kit提供的系统级支付API快速启动IAP收银台，即可实现应用内支付。
@@ -44,7 +44,7 @@ IAP Kit（应用内支付服务）为开发者提供便捷的应用内支付体�
 
 在TV设备拉起支付收银台页面为扫码支付页，参考示例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/XsJGZTzDRkaN0RX3Zl2nng/zh-cn_image_0000002840745891.png?HW-CC-KV=V1&HW-CC-Date=20261225T000032Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E0BA096F5127EEEBE20DEB6E6D20BD3329AD3527ADD2F383D6F497B8D2CA851)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/vkAp-dLlRZ-ISB4VMIwl1A/zh-cn_image_0000002815579026.png?HW-CC-KV=V1&HW-CC-Date=20261226T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5FB9CAD3F81EDAAAFDBAAE83351F3DA8D4008C2FDCCBFE6C327045DA9EDA53D)
 
 ### 支持的国家/地区
 

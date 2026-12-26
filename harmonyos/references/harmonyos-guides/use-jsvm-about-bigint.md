@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口操作bigint类型值
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口操作bigint类型值
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:49+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0cb49397cbe856365530555eda0dc43b407929082bb826ba6d1d5f35ab810407
+scraped_at: 2026-12-27T07:29:20+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:fa665d21ea665f66070b76fab5237a2e3294cb356305a12f056fd5da9be3598f
 ---
 
 ## 简介
@@ -35,7 +35,7 @@ BigInt是JavaScript中用于表示任意精度整数的数据类型，能够处�
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)。本文仅展示接口对应的C++及ArkTS相关代码。
 
-### OH\_JSVM\_GetValueBigintWords
+### OH\_JSVM\_GetValueBigintWords()
 
 获取给定JavaScript BigInt对象的底层数据，即BigInt数据的字词表示。
 
@@ -102,7 +102,7 @@ OH_JSVM_GetValueBigintWords wordCount:1.
 OH_JSVM_GetValueBigintWords signBit: 0.
 ```
 
-### OH\_JSVM\_CreateBigintWords
+### OH\_JSVM\_CreateBigintWords()
 
 根据给定的uint64\_t数组创建一个JavaScript BigInt对象。
 
@@ -150,7 +150,7 @@ const char* SRC_CALL_NATIVE = R"JS(createBigintWords())JS";
 JSVM OH_JSVM_CreateBigintWords success
 ```
 
-### OH\_JSVM\_CreateBigintUint64
+### OH\_JSVM\_CreateBigintUint64()
 
 根据给定的uint64类型对象创建JavaScript BigInt对象。
 
@@ -196,7 +196,7 @@ const char *SRC_CALL_NATIVE = R"JS(createBigintUint64())JS";
 JSVM OH_JSVM_CreateBigintUint64 success
 ```
 
-### OH\_JSVM\_GetValueBigintUint64
+### OH\_JSVM\_GetValueBigintUint64()
 
 获取给定JavaScript BigInt的uint64\_t基础类型值。
 
@@ -248,7 +248,7 @@ const char* SRC_CALL_NATIVE = R"JS(getValueBigintUint64(BigInt(5555555555555555)
 JSVM GetValueBigintUint64 success
 ```
 
-### OH\_JSVM\_CreateBigintInt64
+### OH\_JSVM\_CreateBigintInt64()
 
 根据给定的int64\_t类型对象创建JavaScript BigInt对象。
 
@@ -293,7 +293,7 @@ const char* SRC_CALL_NATIVE = R"JS(createBigintInt64())JS";
 JSVM OH_JSVM_CreateBigintInt64 success
 ```
 
-### OH\_JSVM\_GetValueBigintInt64
+### OH\_JSVM\_GetValueBigintInt64()
 
 用于从传入的参数中提取64位整数的BigInt数据，以供后续处理。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-abou
 title: 使用Node-API进行扩展能力功能开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API使用指导 > 使用Node-API进行扩展能力功能开发
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:52+08:00
+scraped_at: 2026-12-27T07:29:19+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:b9fa2216a0ab65bc4d9819aedee61a29ff9480f99701c561925f84210150fc42
+content_hash: sha256:3e20447995be45ea18bcbb45e85b6a9c5cc54b86c532395cf2e8712f47904cf8
 ---
 
 ## 简介
@@ -641,7 +641,7 @@ test01();
 
 对ArkTS对象A调用napi\_coerce\_to\_native\_binding\_object将开发者实现的detach/attach回调和native对象信息加到A上，再将A跨线程传递。跨线程传递需要对A进行序列化和反序列化。此处的序列化与反序列化是人为控制的，需要调用后文介绍的napi\_serialize、napi\_deserialize接口。过程如下图所示：在当前线程thread1序列化A得到数据data，序列化阶段执行detach回调。然后将data传给目标线程thread2，在thread2中反序列化data，执行attach回调，最终得到ArkTS对象A。此处的detach/attach是告知开发者序列化与反序列化执行完毕的回调。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/-NqDmnn7Rz-ITu3wvBszNg/zh-cn_image_0000002840746377.png?HW-CC-KV=V1&HW-CC-Date=20261225T000051Z&HW-CC-Expire=31536000000&HW-CC-Sign=B97FEA4ADCA4B4585101CFFDAFF817F1B30924FE32C78FA3A92CA4A178FEF03D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/y7A4h1KfRfG3XaY8BfBAAg/zh-cn_image_0000002843779275.png?HW-CC-KV=V1&HW-CC-Date=20261226T232918Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D0167F1EBB6B0E43D127671EEFB4D08949573D6A7D629BFF79D9B0085968AC5)
 
 ## 事件循环
 

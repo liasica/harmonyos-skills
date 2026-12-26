@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-set-dark-
 title: Web深色模式适配
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 设置基本属性和事件 > Web深色模式适配
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:31+08:00
+scraped_at: 2026-12-27T07:27:56+08:00
 doc_updated_at: 2026-11-20
-content_hash: sha256:a3d25725ba11e985f4349aa00c80b0b7cfcf2eb44dc38546814c3e656f3973dc
+content_hash: sha256:eef1ebdb313d24ce0ba56b93d380afdce5fd03f43542ca5a11cb5ae1ac080ae0
 ---
 
 系统提供浅色和深色的主题模式供用户选择。深色模式在低光环境下能够降低屏幕亮度，减少光线刺激，改善阅读体验。Web组件根据网页样式进行渲染。若网页未适配深色模式，会造成与系统主题的割裂感。网页开发者应考虑用户的主题偏好，适配深色模式，以保证用户体验的一致性。
@@ -65,7 +65,7 @@ ArkWeb提供灵活控制Web组件深色模式的能力，支持独立于系统�
 
   **图1** color-scheme效果图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/62ERvXvGTAuSno41kHsZyg/zh-cn_image_0000002840624989.png?HW-CC-KV=V1&HW-CC-Date=20261224T235930Z&HW-CC-Expire=31536000000&HW-CC-Sign=75D69A59FFF1966CF8140D6E7336AA9CF47CD588C3379B317B02F976902A08C4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/w2X2ZfsPSYaUYhKJZGaK1A/zh-cn_image_0000002843857861.png?HW-CC-KV=V1&HW-CC-Date=20261226T232755Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9B3EB5EF1F2099329312D13B707FDF5B32DD57E899B67D567E569D5807ED71F)
 * prefers-color-scheme是CSS中的一个媒体查询功能，可以检测系统的主题颜色。网页开发者可以通过该特性，为不同的系统主题颜色定义不同的网页CSS样式，以适应用户的主题偏好。使用样例如下：
 
   ```html
@@ -100,7 +100,7 @@ ArkWeb提供灵活控制Web组件深色模式的能力，支持独立于系统�
 
   **图2** prefers-color-scheme效果图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/r2IN41zxRgOZcpY5yf0PIw/zh-cn_image_0000002812585136.png?HW-CC-KV=V1&HW-CC-Date=20261224T235930Z&HW-CC-Expire=31536000000&HW-CC-Sign=2536E68EED4F2C360E049297F94C421D6068ACBC9D1D41879F4DE29E7478F1DB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/wwA65q6bSLWglEUarY1UmA/zh-cn_image_0000002843777879.png?HW-CC-KV=V1&HW-CC-Date=20261226T232755Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0521B04B8FA14CBF7E1B39809DD1E1586D4BF60B2D0C7DFC15461467225EDA7)
 
 ## Web深色模式设置
 
@@ -175,7 +175,7 @@ darkModePage.html页面在深色模式关闭、深色模式开启及强制深色
 
 **图3** Web深色模式和强制深色模式效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/cIzep6UpRcOwbhZ7rEwbCA/zh-cn_image_0000002812745138.png?HW-CC-KV=V1&HW-CC-Date=20261224T235930Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA8F153A21B91830E04FE3DE950261E2A7018CB5E180DFA950623C2D68554445)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/6CKlvJP0QiKD-nHY7M_QKw/zh-cn_image_0000002815738090.png?HW-CC-KV=V1&HW-CC-Date=20261226T232755Z&HW-CC-Expire=31536000000&HW-CC-Sign=11BC729AA5691482F36611C0FED67020D41D13264878E4B54E461F2A5203E389)
 
 ## Web组件背景色适配
 

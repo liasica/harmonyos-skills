@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-component
 title: Web组件在不同的窗口间迁移
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页加载与浏览记录 > Web组件在不同的窗口间迁移
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:32+08:00
+scraped_at: 2026-12-27T07:27:56+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:fc5525263a330502eeb4646e051c7dd8069f1f4485bbf7beadc4180bea9f328f
+content_hash: sha256:776d0c0f5d1572d8290884c85683a99c2fe3f021d9f632265fd90878a0ecd24f
 ---
 
 Web组件能够实现在不同窗口的组件树上进行挂载或移除操作，这一能力使得开发者可以将同一个Web组件在不同窗口间迁移。例如，将浏览器的Tab页拖出成独立窗口，或拖入浏览器的另一个窗口。
@@ -14,7 +14,7 @@ Web组件在不同窗口间迁移，是基于[自定义节点](arkts-user-define
 
 在以下示例中，主窗口Ability启动时，通过命令式的方式创建了一个Web组件。开发者可以利用common.ets中提供的方法和类，实现Web组件的挂载和移除。Index.ets则提供了一种挂载和移除Web组件的实现方法。通过这种方式，开发者能够实现Web组件在不同窗口中页面的挂载与移除，即实现了Web组件在不同窗口间的迁移。下图是展示了这一迁移过程的示意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/yG-Ohh6oTSWOYrbQxTdw_Q/zh-cn_image_0000002812745162.png?HW-CC-KV=V1&HW-CC-Date=20261224T235931Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF93998E95A4A968910869198AF6D77BEC12A065BF2476340857C4E1248CDB5C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/4Z5U1m5_RnywqXD2gE43HA/zh-cn_image_0000002815738114.png?HW-CC-KV=V1&HW-CC-Date=20261226T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=20D8935955924FF8757A77CEF55657D2879BB702D115EFDF9745570BC216E3AF)
 
 **说明** 
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bytecode-obfu
 title: ArkGuard字节码混淆原理及功能
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard字节码混淆工具 > ArkGuard字节码混淆原理及功能
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:16+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:734ac2490844e8096aab31c96c5230d53d243e51c8d8d9a140581434d84607a4
+scraped_at: 2026-12-27T07:27:41+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:72d801f968c0b38ea721ac7a8a308abc27cfaa870bfc918ccfe6d01641912844
 ---
 
 ## 术语清单
@@ -99,7 +99,7 @@ test(a2);
 
 下图为应用编译的简要流程图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/sBOa02B-St6vrojrEJ4ahA/zh-cn_image_0000002812744194.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DE268C1FCDC8795135B390586201F86E5597D414EBD340C7AB152F8E0922C7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/29J_N-4FTGOogTYVAGcOHA/zh-cn_image_0000002843856917.png?HW-CC-KV=V1&HW-CC-Date=20261226T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4AB6C424CC2C8DE955D1AC0F2B3D7B9A97B1CB60EBCE49945989193E272EAAF)
 
 开发者可以在模块的build-profile.json5配置文件中开启混淆功能，详细参考[字节码混淆开启指南](bytecode-obfuscation-guide.md)，从而在编译打包的过程中自动对abc进行混淆处理。
 
@@ -408,7 +408,7 @@ if (flag) {
 
 **注意** 
 
-每次全量构建工程时都会生成新的namecache.json文件，因此开发者每次发布新版本时都要注意保存一个该文件的副本。
+每次全量构建工程时都会生成新的nameCache.json文件，因此开发者每次发布新版本时都要注意保存一个该文件的副本。
 
 ### -apply-namecache
 

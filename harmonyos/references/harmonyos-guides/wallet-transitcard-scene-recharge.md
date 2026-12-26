@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-transi
 title: 充值交通卡
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 交通卡 > 开发场景 > 充值交通卡
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:44+08:00
+scraped_at: 2026-12-27T07:29:11+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:b8e137582f76ff2ee4a27b4a61e797b800a6ce6423cf25141757914310bb4998
+content_hash: sha256:ec68f1dcaac08bfb7fc1dd15cc230fb7b15d3cd41c1eb380eecae4e6d4d8f786
 ---
 
 用户为钱包中的交通卡充值，恢复或增加卡内余额，无需排队购票，方便公交、地铁出行。
@@ -14,7 +14,7 @@ content_hash: sha256:b8e137582f76ff2ee4a27b4a61e797b800a6ce6423cf25141757914310b
 
 交通卡的充值过程分为：卡片展示、生成并支付充值订单和发起充值三个步骤，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/XyXGXIvOTmu_NHgfSkCMYw/zh-cn_image_0000002812586352.png?HW-CC-KV=V1&HW-CC-Date=20261225T000044Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EC63138EB53D23B1F5AC83CFB010D0C42E624D776822BB15F05DC7955412655)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/29ncwsmfQJqbH_VRfSdL1g/zh-cn_image_0000002815579334.png?HW-CC-KV=V1&HW-CC-Date=20261226T232910Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4B4BCB3EC3B07EBDF97AC37CF2B072B8FA5EA910309F6347F44F3CEC5898ED4)
 
 ## 开发步骤
 

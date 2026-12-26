@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-msg-rece
 title: （可选）开发消息回执
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 端云调试 > （可选）开发消息回执
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:40+08:00
+scraped_at: 2026-12-27T07:29:07+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:cc9bf120891ff3683f0aa3cd8899a8f0eabe6508ef35efad1fe9634366cf2aca
+content_hash: sha256:d181b403737e3b6a2cd63a9daa227f420acda6f9fa39cf365ed15fe97b988a8e
 ---
 
 ## 场景介绍
@@ -22,22 +22,22 @@ content_hash: sha256:cc9bf120891ff3683f0aa3cd8899a8f0eabe6508ef35efad1fe9634366c
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择“开发与服务”，在项目列表中选择对应的项目，左侧导航栏选择“项目设置”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/h-Zyef4bSqSTdeWsJiT9bA/zh-cn_image_0000002840746119.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FD588D0CF1871A1D6EEEAA3A6078C19438B32ABB7382FB61B30EF01F9F3422A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/NFd3QJArQp-11BUzpY6pbw/zh-cn_image_0000002843779017.png?HW-CC-KV=V1&HW-CC-Date=20261226T232907Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C9AF75C004BED31E2EF7F4F3FA06D53B5361E0493F21D743249D9B0745A6FF0)
 2. 在项目列表中找到您的项目，通过“增长 > 推送服务 > 配置”导航到“配置”页签。在该页面可以选择配置项目级回执或者应用级回执，需要注意的是项目级回执消息接收URL地址，对该项目下所有应用生效。如果您同时配置了项目级回执和应用级回执地址，则优先获取应用级回执地址信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/DB4n1xZ-TouUG0WcEgL3UQ/zh-cn_image_0000002840626129.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=4697D54D55ED59DBD7179CA6DB0AB076DF2E3212C299D726A5BC9B8B27A8AA20)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/YAFZejApTVarHLvlViKzSA/zh-cn_image_0000002815739226.png?HW-CC-KV=V1&HW-CC-Date=20261226T232907Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCA0C305A8A7E72673054C47525050F49FC5F6FDC56796D4E29C27A4B1D4A2E2)
 3. 这里以应用级回执举例，选择需要配置回执的应用，点击“开通”应用回执状态。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/81NOh5YNRQmsKHzhqeLvwg/zh-cn_image_0000002812586274.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3A9EED2DE190A9EE0F812071CB0114CF6DB1131E4F7D87CFFEC635E23C0166F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/_5QJtEzpQMeviVqG7ZzopQ/zh-cn_image_0000002815579256.png?HW-CC-KV=V1&HW-CC-Date=20261226T232907Z&HW-CC-Expire=31536000000&HW-CC-Sign=416F197F7F1C08330370129269923E64614B12E4B8C7AAE4D4027C6562E6DD18)
 4. 进入回执参数配置，可以选择已有回执或者新建回执。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/27J0neM0Te6y15igXleHbg/zh-cn_image_0000002812746278.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5BA26237EE42AE6E01DA538CEB4B5CCEEE311D059B914A9F85505CE68CE036E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/grEyIWq1TvulK0eo4o7dxA/zh-cn_image_0000002843858999.png?HW-CC-KV=V1&HW-CC-Date=20261226T232907Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD64062FF4C4B551530E03EEB6D0E7F0BC82C360F0601EBBA89E54753765BD8E)
 
 ## 配置回执参数
 
 点击“新建回执”后，需要配置如下参数：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/WFnSYX0-TLmgBuDGx5stxQ/zh-cn_image_0000002840746121.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=25AF041365A3E88529ED6CAD3AA08707AC75B886756623367C379836B090846C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/RfsIQYoTSCWkKUluU0dJ1A/zh-cn_image_0000002843779019.png?HW-CC-KV=V1&HW-CC-Date=20261226T232907Z&HW-CC-Expire=31536000000&HW-CC-Sign=C681FF368591CE55948997D0CC7DDFEA81E80D5C2238A17F6012CA99D9C78933)
 
 1. 配置消息回执的名称和回调地址。
 
@@ -45,10 +45,10 @@ content_hash: sha256:cc9bf120891ff3683f0aa3cd8899a8f0eabe6508ef35efad1fe9634366c
 
    * 商用CA提示：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/XofIMXFbQRCPHmbGuGFCuA/zh-cn_image_0000002840626131.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=D15A19AE882AB40637D43A57400071D13D13EFD15F0ACE5328C2075DBA5557DA)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/cUFZdSapTiOm98jFzv1-gg/zh-cn_image_0000002815739228.png?HW-CC-KV=V1&HW-CC-Date=20261226T232907Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9439A4838C7475B2078054023E68CE3D77BF00A20E4E6AD2AB2F408C6853DED)
    * 自签CA提示：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/VauOfOlBTyyT6c12Bg3zDw/zh-cn_image_0000002812586276.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=C58ACFAB84D8E3C342F1A689C686A0CB6E8D808DE321ED7BDB019C5A3579B0BD)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/mOsEi3FxTumfoP78QI-kfA/zh-cn_image_0000002815579258.png?HW-CC-KV=V1&HW-CC-Date=20261226T232907Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFFE09377B6A734FC5A3BDC1B7868C6977E2769A1F9CC26C8D73E48A6089C1C6)
 
    **说明** 
 
@@ -90,7 +90,7 @@ content_hash: sha256:cc9bf120891ff3683f0aa3cd8899a8f0eabe6508ef35efad1fe9634366c
       ```
 3. 配置回执支持版本
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/daYfhiQRR_-XbWOIFS3AmQ/zh-cn_image_0000002812746280.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A4BB37685C4AF3FCEFF187C034716A85423EBCB2E3302EA4B6DC05B866DBC59)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/YH2n7KujRgKY43bympyLIg/zh-cn_image_0000002843859001.png?HW-CC-KV=V1&HW-CC-Date=20261226T232907Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0B687C23F682701A7429A355BEE8A31E5069B374A609E4E61AA79FB52A5AAEF)
 
    V1回执不支持场景化消息发送，请使用V2回执。
 4. “测试回执”可以对回执地址进行功能测试，点击“提交”完成回执的创建。

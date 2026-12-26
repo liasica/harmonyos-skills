@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/file-native-s
 title: Native侧实现文件访问
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 文件基础服务开发实践 > Native侧实现文件访问
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:34+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:12ce869a5b9f93706922abe89523ddb4039107f63d822f74d6b35bfe0b4cd0f1
+scraped_at: 2026-12-27T07:27:59+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:9653460033f530dc99736318978ebeffc261fedf48f5e5ac8f1821b9f930a132
 ---
 
 ## 概述
@@ -28,7 +28,7 @@ content_hash: sha256:12ce869a5b9f93706922abe89523ddb4039107f63d822f74d6b35bfe0b4
 
 **图 1** ArkTS侧获取沙箱路径传递给Native侧访问文件示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/wRit3FfuTTqvfdRRpocdkQ/zh-cn_image_0000002812585222.png?HW-CC-KV=V1&HW-CC-Date=20261224T235934Z&HW-CC-Expire=31536000000&HW-CC-Sign=0877815A385A6E2AE5CD87A20581E619D9757E43B8F38C8FF7CCC069401A8199)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/l19L7aAAQHSom54aZp1Q_g/zh-cn_image_0000002843777965.png?HW-CC-KV=V1&HW-CC-Date=20261226T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=54B7F5F2445B69339CD967344C1DF3532B71A6507F4D678A1ED6267B79FBD8A6)
 
 **实现方案**
 
@@ -113,15 +113,15 @@ content_hash: sha256:12ce869a5b9f93706922abe89523ddb4039107f63d822f74d6b35bfe0b4
 
 **图 2** ArkTS侧传递沙箱路径到Native侧方案效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/RXodYD0xQPO1KtRq9j599A/zh-cn_image_0000002812745224.png?HW-CC-KV=V1&HW-CC-Date=20261224T235934Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB9CBE9B5598313D5BBC4368371FEE0F41C3B9EC3E1ADF69B7920DC17D38BF14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/aRLT7P7DT46glFJhTBQ3ag/zh-cn_image_0000002815738176.png?HW-CC-KV=V1&HW-CC-Date=20261226T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B5330E5395E2ADC9BAF4F085D177E59C29C3517C8F9634E49C6A5529D8FF615)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/BaxpG1sCSpukM0fo9AqA8A/zh-cn_image_0000002840745069.png?HW-CC-KV=V1&HW-CC-Date=20261224T235934Z&HW-CC-Expire=31536000000&HW-CC-Sign=273D248E5DEC618233E24CB1DFE0CD5DDDADE4BCF60CEA246614FA0EEABF7E21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/SzhvLYAFQIWQbGJWlgNUQQ/zh-cn_image_0000002815578206.png?HW-CC-KV=V1&HW-CC-Date=20261226T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=418FFF25F68547F2545B00956B0119A75B69B16D0C89B04842AA5FCBB9115BD5)
 
 ### 方案二：Native侧直接拼接沙箱路径访问文件
 
 **图 3** Native侧直接拼接沙箱路径访问文件示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/QXmGDYo9RVODGDQZFwW1Gw/zh-cn_image_0000002840625077.png?HW-CC-KV=V1&HW-CC-Date=20261224T235934Z&HW-CC-Expire=31536000000&HW-CC-Sign=082350FD2B5F763822144CEF5896DBD8CCF4B376D11A5F6A26052F1E9AD97926)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/mvJq5CULQiq8QGl39C4LEQ/zh-cn_image_0000002843857949.png?HW-CC-KV=V1&HW-CC-Date=20261226T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9ECA5393A223D834AE5093B8CF57E8599192CC835914B4645F9EFEF051BEB15)
 
 **实现方案**
 
@@ -206,9 +206,9 @@ content_hash: sha256:12ce869a5b9f93706922abe89523ddb4039107f63d822f74d6b35bfe0b4
 
 **图 4** Native侧拼接沙箱路径方案效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/d8LtlYbkRH6WEFN7WB2yuA/zh-cn_image_0000002812585224.png?HW-CC-KV=V1&HW-CC-Date=20261224T235934Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC94B347139A278BFF51312C09EC3DC749BB0089E90277A650443E70083A133D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/9-Kc3718Qc2KrP6buULOgg/zh-cn_image_0000002843777967.png?HW-CC-KV=V1&HW-CC-Date=20261226T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BC68EAC4C54C8AE7916B9205DE0EA63BF82A5A2BA2950D0CFB798732C52DA3E)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/dhqKyZxAQgSpa411Gw9xqQ/zh-cn_image_0000002812745226.png?HW-CC-KV=V1&HW-CC-Date=20261224T235934Z&HW-CC-Expire=31536000000&HW-CC-Sign=256F811726D8AA7EFAD17D65B9F529ED2036E0077744D97958DD1E1E816FD05D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Rult01eTQN6QBRjDcKktuQ/zh-cn_image_0000002815738178.png?HW-CC-KV=V1&HW-CC-Date=20261226T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=1432500B2041D4E0B1CC1650BF97025259A2D99B91A92A9D95785B71E89406F6)
 
 ## 访问公共目录文件
 
@@ -225,7 +225,7 @@ ArkTS侧通过文件picker在公共目录下创建文件，并传递文件描述
 
 **图 7** Native侧写入公共目录文件场景示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/NRqRZSKuSCeagGH4DjwqsA/zh-cn_image_0000002840745071.png?HW-CC-KV=V1&HW-CC-Date=20261224T235934Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E28DF97A29F5B5C6B481F2155CDD804010CAF9CC999593E77B741C660736DD0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/HkP4aLztQTKRfr2Gqk6QUg/zh-cn_image_0000002815578208.png?HW-CC-KV=V1&HW-CC-Date=20261226T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BDDFF90D59E503F76B8AA9AECDB7BC9E19D5F8899A8C3A0471809117FCE726D)
 
 **实现方案**
 
@@ -244,7 +244,7 @@ ArkTS侧通过文件picker在公共目录下创建文件，并传递文件描述
 
    ```cpp
    // Write a file using the file operation function of the C standard library.
-   size_t buffSize = write(fd, contentsBuf, contentsSize);
+   ssize_t buffSize = write(fd, contentsBuf, contentsSize);
    ```
 3. 根据write函数的返回值判断操作是否成功。
 
@@ -279,7 +279,7 @@ ArkTS侧通过文件picker在公共目录下创建文件，并传递文件描述
        napi_get_value_string_utf8(env, argv[1], contentsBuf, sizeof(contentsBuf), &contentsSize);
        ftruncate(fd, 0);
        // Write a file using the file operation function of the C standard library.
-       size_t buffSize = write(fd, contentsBuf, contentsSize);
+       ssize_t buffSize = write(fd, contentsBuf, contentsSize);
        std::string res;
        // According to the return value of the write function, judge whether
        // the operation returns the result successfully.
@@ -343,9 +343,9 @@ ArkTS侧通过文件picker在公共目录下创建文件，并传递文件描述
 
 **图 8** Native侧写公共目录文件场景方案效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Kgnd9TzdRIal7V2CSr8_lw/zh-cn_image_0000002840625081.png?HW-CC-KV=V1&HW-CC-Date=20261224T235934Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF72A872A48239AFB7677DC1E09115FB65BC3E5269D9F2C7FFD6E3098F4288C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/1orGZ9yRSc2aH4UKXyjarQ/zh-cn_image_0000002843857951.png?HW-CC-KV=V1&HW-CC-Date=20261226T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=925ECAA6185C2FE202FB7E88E5AF3D7BEA72D86F9A5B722C7A6B028401FF65CF)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/WlCELOXARL-1uzMrVcuwdQ/zh-cn_image_0000002812585226.png?HW-CC-KV=V1&HW-CC-Date=20261224T235934Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9DB75EB45728944BDEB04ED8A310676E3399A36327338B8123B2A82070A073E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Xh-vmDWKQmOW_2isvuXk-g/zh-cn_image_0000002843777969.png?HW-CC-KV=V1&HW-CC-Date=20261226T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5F2B3976564A51CB60E0486F777E1AF847596923578FA7F581167AF6061368C)
 
 ### 场景二：从公共目录文件中读取数据
 
@@ -355,7 +355,7 @@ ArkTS侧通过文件picker选择文件，并传递文件描述符到Native侧，
 
 **图 9** Native侧读取公共目录文件场景示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Fgw2yymMSjKLJ3IMtzPV9Q/zh-cn_image_0000002812745228.png?HW-CC-KV=V1&HW-CC-Date=20261224T235934Z&HW-CC-Expire=31536000000&HW-CC-Sign=76AD1A92192C4004C35CC932A0930DB4B32C5EA10F1D549FBB2618AE0600C849)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/cEJAAiILQl-FmOaraq4Sig/zh-cn_image_0000002815738180.png?HW-CC-KV=V1&HW-CC-Date=20261226T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=C32CA486CF7707EDEB0FE484D16A325D67FD03FC1F3D43B96E44DCA976C09C6E)
 
 **实现方案**
 
@@ -374,7 +374,7 @@ ArkTS侧通过文件picker选择文件，并传递文件描述符到Native侧，
    ```cpp
    // Use the file operation function of the C standard library to read the file.
    char buff[READ_SIZE];
-   size_t buffSize = read(fd, buff, sizeof(buff));
+   ssize_t buffSize = read(fd, buff, sizeof(buff));
    ```
 3. 判断读取是否成功并返回文件内容。
 
@@ -403,7 +403,7 @@ ArkTS侧通过文件picker选择文件，并传递文件描述符到Native侧，
        napi_get_value_uint32(env, argv[0], &fd);
        // Use the file operation function of the C standard library to read the file.
        char buff[READ_SIZE];
-       size_t buffSize = read(fd, buff, sizeof(buff));
+       ssize_t buffSize = read(fd, buff, sizeof(buff));
        // Judge whether the reading is successful or not and return the file content.
        napi_value contents;
        if (buffSize == -1) {
@@ -462,9 +462,9 @@ ArkTS侧通过文件picker选择文件，并传递文件描述符到Native侧，
 
 **图 10** Native侧读公共目录文件场景方案效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/HjLJoaLQR6i_jgld_g2GjA/zh-cn_image_0000002840745073.png?HW-CC-KV=V1&HW-CC-Date=20261224T235934Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DDBE87001261787087154A80245B1A32A9EDBD7591289B882E3EEB1F89742AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/GKJNQrqJS_aN1NIH3J8kSA/zh-cn_image_0000002815578210.png?HW-CC-KV=V1&HW-CC-Date=20261226T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E687EB006A23CA02007F52B2957B1D96865EF578905DFA143887E61A0BD9AB7)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/mM_w78zCRumvmawypIqorg/zh-cn_image_0000002840625083.png?HW-CC-KV=V1&HW-CC-Date=20261224T235934Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A0E8BB6EF7F59DE55C130A87708690D585BCF9EF17FE5C2B8B25E2B8C36AE7D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Y42T6eKkQCmURYFszjGxmA/zh-cn_image_0000002843857953.png?HW-CC-KV=V1&HW-CC-Date=20261226T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=C24DFDF323ECF0A0E9AC7312F858C1B0F47F1585B20D2217A696F83894569F2F)
 
 ## 示例代码
 

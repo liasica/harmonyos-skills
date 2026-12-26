@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-dynamic
 title: 图片动态元数据生成
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(C/C++) > 图片编辑和处理 > 使用ImageProcessing处理图片 > 图片动态元数据生成
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:13+08:00
+scraped_at: 2026-12-27T07:28:38+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:3380756d3fb609bdba788e48498c40a5734d49b033c791e0fa77852eeee9d940
+content_hash: sha256:47a7a3e69fe5ce64225d6e3e06726f45cabaa91a2c42a9379a7e374ecc686057
 ---
 
 调用者可以调用本模块提供的[C API接口](../harmonyos-references/capi-imageprocessing.md)，实现HDR图片动态元数据生成。
 
 该能力常用于图片编辑中，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/mtEisTHaQv2zFFe-DDwPSw/zh-cn_image_0000002812585662.png?HW-CC-KV=V1&HW-CC-Date=20261225T000012Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDB01E6B1D7CD60EA2687C62CA6AC8A5FBB7F00ABCD6978F0BB2ABD4FE29B84B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/6J9JzI0gTd2fPB1oLg3Rpg/zh-cn_image_0000002843778407.png?HW-CC-KV=V1&HW-CC-Date=20261226T232838Z&HW-CC-Expire=31536000000&HW-CC-Sign=D85680C7FEA8C418F1CAB535E26C3F52C0F5B47EE781324966D8CDEF4B42B7D1)
 
 ## 规格说明
 

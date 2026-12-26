@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-large
 title: LLM模型一站式量化
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 模型优化 > 模型轻量化 > Transformer结构量化 > LLM模型一站式量化
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:46+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:84de691dbed3aedae24ef28ea1f637afbd7223bc158a2be0141b88b3586919de
+scraped_at: 2026-12-27T07:29:13+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:c862a5b8b1e61e2fd341b45084dfe166d1f9bb335b5b946a0546d3ecf52ace34
 ---
 
 ## 简介
@@ -16,7 +16,7 @@ content_hash: sha256:84de691dbed3aedae24ef28ea1f637afbd7223bc158a2be0141b88b3586
 
 | 阶段 | 输入 | 输出 |
 | --- | --- | --- |
-| 阶段一（权重量化） | - 开发者提供  - JSON数据集（text字段作为prompt）  - HuggingFace模型路径（开发者浮点模型）  - 量化配置及执行文件  - config.yaml  - run.sh | - dopt\_config.json：开发者需完成该文件的量化策略配置后，重新执行此阶段  - trained\_quant\_weight.pth：权重量化参数  **说明：** 开发者需根据阶段一生成的dopt\_config.json文件手动进行量化策略配置后，再次执行该阶段。 |
+| 阶段一（权重量化） | - 开发者提供  - JSON数据集（text字段作为prompt）  - HuggingFace模型路径（开发者浮点模型）  - 量化配置及执行文件  - config.yaml  - run.sh | - dopt\_config.json：开发者需完成该文件的量化策略配置后，重新执行此阶段  - trained\_quant\_weight.pth：权重量化参数  **说明**：开发者需根据阶段一生成的dopt\_config.json文件手动进行量化策略配置后，再次执行该阶段。 |
 | 阶段二（激活量化） | - 开发者提供  - JSON数据集（text字段作为prompt）  - HuggingFace模型路径（开发者浮点模型）  - 量化配置及执行文件  - config.yaml  - run.sh | trained.pth：用于量化仿真验证 |
 
 动态量化则无需阶段二。
@@ -242,7 +242,7 @@ python -u \
 
 量化完成后，开发者可进行量化仿真推理，通过对比量化模型与原始浮点模型的输出结果，来评估量化模型精度是否满足要求。量化仿真推理工程可参考[qwen2模型量化仿真推理demo](cannkit-large-language-one-stop.md#qwen2模型量化仿真推理demo)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/FL9r2HWBTUePodGli0FMkA/zh-cn_image_0000002840626251.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000046Z&HW-CC-Expire=31536000000&HW-CC-Sign=135A163DCB66141482867585E4591A774DEEACB7772D7FA098AB19DAAE0A6A49)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/TEeKHJ3jTMyP6KRzyRAHBA/zh-cn_image_0000002815739348.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232912Z&HW-CC-Expire=31536000000&HW-CC-Sign=C004ABBC4054C9CC99BBAC4C0B2BFDD92AB7DDC5B048A70C06535B7B85808399)
 
 ### 插件方法
 

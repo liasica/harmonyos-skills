@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-n
 title: 传输资源包
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 游戏近场快传（可选） > 开发指导 > 传输资源包
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:29+08:00
+scraped_at: 2026-12-27T07:28:56+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:f1ee0bc68d4eeb6472b1561087cf24229adb31ae14eac291c1657be5f4558bc0
+content_hash: sha256:e56947ebdb5ca41d37e8749a872d6942aee539a7b62186ca50a077280398813a
 ---
 
 从API版本26.0.0开始，资源包传输接入流程更新，开发者无需手动绑定设备，可直接通过碰一碰开启传输，并通过want参数内的信息确认设备为接收端或发送端。
@@ -18,7 +18,7 @@ content_hash: sha256:f1ee0bc68d4eeb6472b1561087cf24229adb31ae14eac291c1657be5f45
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/izbwV_yBRhqFgIZQ4j0ZaA/zh-cn_image_0000002812746032.png?HW-CC-KV=V1&HW-CC-Date=20261225T000029Z&HW-CC-Expire=31536000000&HW-CC-Sign=58E87D5449ACF20BA943319898663B1102B983A2BC72755BF683087136C0F872)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/CYKFa-a4S_eIOp0APN3FWA/zh-cn_image_0000002815738980.png?HW-CC-KV=V1&HW-CC-Date=20261226T232855Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C6B4E9DD4606A8B36FDC81983CC6019F18CCD15A826149FCEC1C7208BDD9D59)
 
 1. 发送端游戏调用以下接口注册监听。
 

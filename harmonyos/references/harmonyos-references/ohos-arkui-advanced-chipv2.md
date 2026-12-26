@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: ChipV2
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > ChipV2
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:30+08:00
+scraped_at: 2026-12-27T07:30:44+08:00
 doc_updated_at: 2026-12-24
-content_hash: sha256:8b0f984f6b67bc73311e63c25a95abf5e045ae66a684509e7318dcdf8a265ca9
+content_hash: sha256:729a6205bca0d43dbb4fc64a0eeaf02c3737e91c6799147fada66b5908cd6baf
 ---
 
 ChipV2是提供丰富样式和交互能力的操作块组件，支持前缀图标、后缀图标、激活状态、关闭图标等特性，支持Symbol和Image两种图标类型，并提供完善的无障碍访问能力。该组件适用于搜索历史记录、邮件发送列表、标签选择、过滤器、联系人展示等场景。
@@ -1015,7 +1015,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/IPDoR1c3RBWO_Qno_DAvoA/zh-cn_image_0000002840627229.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB80AD5F80B4B196FC79C13671C3E7BAF042C73C7D0564F1DC4573FFB4760080)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/2P_K2Q4tT0qHCoLOKiCjYA/zh-cn_image_0000002815740314.png?HW-CC-KV=V1&HW-CC-Date=20261226T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADF2AED3313334671DFFAD5636F6E2CDE7908503A77785103258E466C88C9604)
 
 ### 示例2（设置ChipV2激活状态）
 
@@ -1080,7 +1080,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/gJqa_P3wTB-Ds5395XTejg/zh-cn_image_0000002812587374.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=410DBFFB22338A41743BBA8BFC7926984440CB29A881F3094FD78429B34D3B7B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/iFOLwjo4QTa1UIQppdb1rg/zh-cn_image_0000002815580342.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=804C5ABFBAD96309CBFC860E3F04D6241C00A7ED131CB6B5B91C55C595ADD3B4)
 
 ### 示例3（设置Symbol类型图标）
 
@@ -1139,7 +1139,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/u9r-osRcQ_6yN4GVOrmVtw/zh-cn_image_0000002812747378.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D1C57220B677EDF875B9F5C360F1AAE3D15A217D03790AC31219D4F52206EE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/9bKNfiXjQqCVd0FE8mG63A/zh-cn_image_0000002843860085.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=7451F87929C8B77ADFFF7910BA982CB1AAB245CA26DBC2D37BF70668B29F5BE9)
 
 ### 示例4（监听ChipV2Options内对象类型属性的内部属性变化）
 
@@ -1182,7 +1182,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/MSc8ZfWuQKiyxWv5yWW1dw/zh-cn_image_0000002840747221.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A5B98E0B8997C37CFC15016BAF9A79295FF48B1BB2BACD0ED4B57FC715EBD9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/M83tHmgpTJ2QAdNpDpJybw/zh-cn_image_0000002843780105.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D62933BE8D8A8B6C034E84EED4150500AD01BF9AAC2653CAB9907E71B925B7E)
 
 ### 示例5（设置系统材质样式）
 
@@ -1240,4 +1240,4 @@ struct Index {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/LSzy4ll9QiWAqK16_bugnQ/zh-cn_image_0000002840627231.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=961E28B4FC0B41059016D336565F0F55B45D67D91D83FB58300733F5385506CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/rBARTLACTyKeRRgVMCnAGA/zh-cn_image_0000002815740316.png?HW-CC-KV=V1&HW-CC-Date=20261226T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8CB73021A5F1DCC4C661A654ED851D09F8A12BC37DC7B7DBDAC69F31F82B731)

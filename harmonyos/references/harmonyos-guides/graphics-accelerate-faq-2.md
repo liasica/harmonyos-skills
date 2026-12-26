@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: 开启超帧外插模式后运动物体边缘出现严重拖影现象，可能的原因是什么
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > Graphics Accelerate Kit常见问题 > 游戏渲染加速服务 > 开启超帧外插模式后运动物体边缘出现严重拖影现象，可能的原因是什么
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:21+08:00
+scraped_at: 2026-12-27T07:28:47+08:00
 doc_updated_at: 2026-05-18
-content_hash: sha256:75230d300f1db95b995bcc3c1e5d08e5d1b8acb4f6e036caec757c9cd254d2f6
+content_hash: sha256:85043568901cc720091b279013ec70075005dd6b8a274cbef4007413e4c355c7
 ---
 
 由于外插模式需要标记模板缓冲（Stencil Buffer）的第8位用于区分静态物体和动态物体，即静态物体模板值第8位标记成0，动态物体模板值第8位标记成1，模板缓冲的低7位模板值开发者可自行设置。如果标记错误或漏标记，可能会在动态物体边缘产生严重的拖影现象。
@@ -14,19 +14,19 @@ content_hash: sha256:75230d300f1db95b995bcc3c1e5d08e5d1b8acb4f6e036caec757c9cd25
 
 Demo中运动角色出现头身分离等严重拖影现象，角色头部向右偏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/ojCUjKrCRVqWsjorQVt5Kw/zh-cn_image_0000002840745687.png?HW-CC-KV=V1&HW-CC-Date=20261225T000020Z&HW-CC-Expire=31536000000&HW-CC-Sign=560B59F7D09DAB4DDBDB1B1EE93C1D8496508DFC3F8214405F1DD1F183815221)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/NH2jKVyMTmalxVoLsU3j5Q/zh-cn_image_0000002815578824.png?HW-CC-KV=V1&HW-CC-Date=20261226T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE9198F85F2625F3080A6DF90FD8900800E37EB0474B6F4ECC97DD0181BA22C1)
 
 **原因分析**
 
 通过抓帧查看模板缓冲中的模板值，发现头发区域模板值为0，身体区域模板值为0x80。由于角色头、身均属于运动目标区域，应该将所有运动物体区域的模板值第8位标记为1。错误的头部区域模板值导致超帧效果出现头身分离的严重拖影现象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/bWmYeB3MSR-N2g7XwqeOHw/zh-cn_image_0000002840625699.png?HW-CC-KV=V1&HW-CC-Date=20261225T000020Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEA3CD6749824B19FEE895867A2781602252C23ADDF03F405CC00692B99AB49C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/0FOlJoARTrSwhbZguyKXbg/zh-cn_image_0000002843858567.png?HW-CC-KV=V1&HW-CC-Date=20261226T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0CFEF1954E665B66BB807C7EC3CEAD6E3CC6E861BC7280E6734E65151AF9523)
 
 **处理步骤**
 
 基于分析结论，造成头身分离拖影现象的主要原因是运动区域模板值未统一标记为1xxx xxxx。因此将运动角色头发和面部区域的模板值统一改为0x80，保持和身体模板值一致，头身分离的拖影现象消失，效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/HDx9sJaWR8WTu1PBB0mXrg/zh-cn_image_0000002812585842.png?HW-CC-KV=V1&HW-CC-Date=20261225T000020Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3330C989A53DFF5E8EF4B8B3026D540F87379C0F373C86F501D3807430363C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/R9wFCNCnTDy4ZO_xHPQGCw/zh-cn_image_0000002843778587.png?HW-CC-KV=V1&HW-CC-Date=20261226T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=094A992E0236217DFEA7D30099ACA8B1282C609B1C11B26FAE01C1B7013C3D90)
 
 **代码示例**
 

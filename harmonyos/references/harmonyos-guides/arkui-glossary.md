@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossar
 title: ArkUI术语
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > ArkUI术语
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:31+08:00
+scraped_at: 2026-12-27T07:27:55+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:04170781f9a65d4565a511618ed26d432670ac1cb24616c5c2de3d857a2b2c8a
+content_hash: sha256:352b928c39aa62f86356d468aab4097c5d9bcabbcbee10cffb34ea2dfb90e92f
 ---
 
 ## A
@@ -32,7 +32,7 @@ content_hash: sha256:04170781f9a65d4565a511618ed26d432670ac1cb24616c5c2de3d857a2
 
 以组件左上角为坐标原点的坐标系，其中向右为x正轴，向下为y正轴。如果为三维坐标系，则由屏幕向外为z正轴。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/3iqvXZK-Tci-5mo8EPQtww/zh-cn_image_0000002812585134.png?HW-CC-KV=V1&HW-CC-Date=20261224T235930Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A1FCC66BC39E09256F0480ABE5394E096489A1B62E4100EDD5F668BB8B4139F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/xNxkkzUzRmKvEZIarXAcow/zh-cn_image_0000002843777877.png?HW-CC-KV=V1&HW-CC-Date=20261226T232755Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EEE06A30AEE735C362218C5996F9AF3F67D44C4F1D4B3DD91FB180B1841871B)
 
 ### Concurrent Recognition；并发识别
 

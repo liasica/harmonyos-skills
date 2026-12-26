@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 鼠标光标控制
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 交互属性 > 鼠标光标控制
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:11+08:00
+scraped_at: 2026-12-27T07:30:30+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:99c51b5fab229365d22408675c9bc02e7c38ca47d556a3a3593e14f3bac97e2b
+content_hash: sha256:dd962eb1e0e99b619a91a97774fe6e361df3b7dbc20f471d21bff7aab7940f32
 ---
 
 鼠标光标控制用于控制鼠标光标的显示样式，适用于需要根据组件状态或交互区域切换光标样式的场景，帮助提升用户的交互识别和操作反馈体验。
@@ -111,8 +111,8 @@ struct CursorControlExample {
 
 当鼠标悬浮在蓝色区域时，显示：向西箭头光标样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/nov7S9MeRfWaklO3Il3qWw/zh-cn_image_0000002812586772.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4C44EDA1B36CC168D68BD16605DC50123E891B427CBB9084A697E90D05C9BCC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/jFxL-xtST8KkcFz99VumQA/zh-cn_image_0000002815579750.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T233029Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F3C6240D7AE6D527247D4CA9637113327AAB14037E73F1E9887936482AFFDC2)
 
 当鼠标悬浮在绿色区域时，显示：向东箭头光标样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/H8CQLdX-RRirlsNgcGFalg/zh-cn_image_0000002812746776.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=58AD18E3BE6C9BB5A3465F5163D71DB35580EB9B677BE39206BF5F1DDB41B2CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Jes2y_O0RryNvjt__mjAIg/zh-cn_image_0000002843859493.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T233029Z&HW-CC-Expire=31536000000&HW-CC-Sign=455BFA630923B6316971B59C167E3C84C60EFA08C0FC3EEC69DA773EEF81714F)

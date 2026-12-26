@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-erro
 title: 使用JSVM-API接口进行错误处理开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口进行错误处理开发
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:49+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:e6e8bc8da54c178e676b7dc4d7fb4e54f90f29ade5b11fffdd7076d00bdb04f9
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:00a8070f12208f23614d81ea354bcaf0a448b41f9a50ff7a82d7ff3212525f25
 ---
 
 ## 简介
@@ -29,7 +29,7 @@ content_hash: sha256:e6e8bc8da54c178e676b7dc4d7fb4e54f90f29ade5b11fffdd7076d00bd
 | 接口 | 功能说明 |
 | --- | --- |
 | OH\_JSVM\_CreateError、OH\_JSVM\_CreateTypeError、OH\_JSVM\_CreateRangeError、OH\_JSVM\_CreateSyntaxError | 在C/C++中需要创建一个错误对象时，可以使用这些函数。 |
-| OH\_JSVM\_Throw | 当在C/C++中出现了错误或异常情况时，通过使用OH\_JSVM\_CreateError或OH\_JSVM\_GetLastErrorInfo方法创建或获取JavaScript Error对象，使用该方法抛出已有的JavaScript Error对象。 |
+| OH\_JSVM\_Throw | 当在C/C++中出现了错误或异常情况时，通过使用OH\_JSVM\_CreateError()或OH\_JSVM\_GetLastErrorInfo()方法创建或获取JavaScript Error对象，使用该方法抛出已有的JavaScript Error对象。 |
 | OH\_JSVM\_ThrowError、OH\_JSVM\_ThrowTypeError、OH\_JSVM\_ThrowRangeError、OH\_JSVM\_ThrowSyntaxError | 当在C/C++中出现了错误或异常情况时，可以使用这些函数来抛出JavaScript中的异常。 |
 | OH\_JSVM\_IsError | 查询JSVM\_Value以检查它是否表示错误对象。 |
 | OH\_JSVM\_GetAndClearLastException | 清理并返回最后一个JS异常。 |
@@ -40,11 +40,11 @@ content_hash: sha256:e6e8bc8da54c178e676b7dc4d7fb4e54f90f29ade5b11fffdd7076d00bd
 
 JSVM-API接口开发流程可参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)，本文仅展示接口对应的C++相关代码。
 
-### OH\_JSVM\_Throw
+### OH\_JSVM\_Throw()
 
-用于抛出JavaScript Error对象。当在本机代码中发生错误或检测到不符合预期的情况时，可以使用此接口来抛出JavaScript Error，使其能够被捕获并处理。示例参考OH\_JSVM\_CreateError。
+用于抛出JavaScript Error对象。当在本机代码中发生错误或检测到不符合预期的情况时，可以使用此接口来抛出JavaScript Error，使其能够被捕获并处理。示例参考OH\_JSVM\_CreateError()。
 
-### OH\_JSVM\_CreateError
+### OH\_JSVM\_CreateError()
 
 创建并获取一个带文本信息的JavaScript Error。
 
@@ -108,7 +108,7 @@ const char *SRC_CALL_NATIVE = R"JS(jsVmCreateThrowError();)JS";
 JSVM error message: HasError, error code: -1
 ```
 
-### OH\_JSVM\_ThrowError
+### OH\_JSVM\_ThrowError()
 
 用于抛出一个带文本信息的JS Error。
 
@@ -158,7 +158,7 @@ JSVM error message: has Error, error code: -1
 JSVM error message: self defined error message, error code: self defined error code
 ```
 
-### OH\_JSVM\_ThrowTypeError
+### OH\_JSVM\_ThrowTypeError()
 
 创建并获取一个带文本信息的JavaScript TypeError。
 
@@ -208,7 +208,7 @@ JSVM error message: throwing type error, error code: -1
 JSVM error message: self defined error message, error code: self defined error code
 ```
 
-### OH\_JSVM\_ThrowRangeError
+### OH\_JSVM\_ThrowRangeError()
 
 创建并获取一个带文本信息的JavaScript RangeError。
 
@@ -252,7 +252,7 @@ const char *SRC_CALL_NATIVE = R"JS(jsVmThrowRangeError(1);)JS";
 JSVM error message: Expected two numbers as arguments, error code: OH_JSVM_ThrowRangeError
 ```
 
-### OH\_JSVM\_ThrowSyntaxError
+### OH\_JSVM\_ThrowSyntaxError()
 
 创建并获取一个带文本信息的JavaScript SyntaxError。
 
@@ -273,7 +273,7 @@ static JSVM_Value JsVmThrowSyntaxError(JSVM_Env env, JSVM_CallbackInfo info)
     // 通过OH_JSVM_RunScript接口运行JS代码
     JSVM_Status status = OH_JSVM_RunScript(env, script, &scriptResult);
     if (status != JSVM_OK) {
-        // 如果JSVM_RunScript接口返回状态不为JSVM_OK，则抛出一个SyntaxError
+        // 如果OH_JSVM_RunScript接口返回状态不为JSVM_OK，则抛出一个SyntaxError
         OH_JSVM_ThrowSyntaxError(env, "JsVmThrowSyntaxError", "throw syntax error");
         GetLastErrorAndClean(env);
         return nullptr;
@@ -301,7 +301,7 @@ const char *SRC_CALL_NATIVE = R"JS(jsVmThrowSyntaxError();)JS";
 JSVM error message: throw syntax error, error code: JsVmThrowSyntaxError
 ```
 
-### OH\_JSVM\_IsError
+### OH\_JSVM\_IsError()
 
 用于判断给定的JSVM\_Value是否表示一个Error对象。
 
@@ -347,7 +347,7 @@ const char *SRC_CALL_NATIVE = R"JS(jsVmIsError(Error()))JS";
 JSVM API call OH_JSVM_IsError success, result is 1
 ```
 
-### OH\_JSVM\_CreateTypeError
+### OH\_JSVM\_CreateTypeError()
 
 创建并获取一个带文本信息的JavaScript TypeError。
 
@@ -391,7 +391,7 @@ const char *SRC_CALL_NATIVE = R"JS(jsVmCreateTypeError();)JS";
 JSVM API Create TypeError SUCCESS
 ```
 
-### OH\_JSVM\_CreateRangeError
+### OH\_JSVM\_CreateRangeError()
 
 创建并获取一个带文本信息的JavaScript RangeError。
 
@@ -435,7 +435,7 @@ const char *SRC_CALL_NATIVE = R"JS(jsVmCreateRangeError();)JS";
 JSVM API CreateRangeError SUCCESS
 ```
 
-### OH\_JSVM\_CreateSyntaxError
+### OH\_JSVM\_CreateSyntaxError()
 
 用于创建并获取一个带文本信息的JavaScript SyntaxError。
 
@@ -479,7 +479,7 @@ const char *SRC_CALL_NATIVE = R"JS(jsVmCreateSyntaxError();)JS";
 JSVM API CreateSyntaxError SUCCESS
 ```
 
-### OH\_JSVM\_GetAndClearLastException
+### OH\_JSVM\_GetAndClearLastException()
 
 用于获取并清除最近一次出现的异常。
 
@@ -520,7 +520,7 @@ const char *SRC_CALL_NATIVE = R"JS(jsVmGetAndClearLastException();)JS";
 JSVM API OH_JSVM_GetAndClearLastException SUCCESS
 ```
 
-### OH\_JSVM\_IsExceptionPending
+### OH\_JSVM\_IsExceptionPending()
 
 用于判断是否出现了异常。
 
@@ -573,11 +573,11 @@ const char *SRC_CALL_NATIVE = R"JS(jsVmIsExceptionPending();)JS";
 JSVM API OH_JSVM_IsExceptionPending: SUCCESS
 ```
 
-### OH\_JSVM\_GetLastErrorInfo
+### OH\_JSVM\_GetLastErrorInfo()
 
 用于获取调用JSVM接口最后一次发生的错误信息（接口返回值不为JSVM\_OK），包括错误码、错误消息以及错误堆栈信息，即使存在挂起的JavaScript异常，也可以调用此API。
 
-注意：通过OH\_JSVM\_ThrowError等接口主动触发的Error不会被该接口获取，除非调用接口时返回值不为JSVM\_OK。
+注意：通过OH\_JSVM\_ThrowError()等接口主动触发的Error不会被该接口获取，除非调用接口时返回值不为JSVM\_OK。
 
 cpp部分代码：
 

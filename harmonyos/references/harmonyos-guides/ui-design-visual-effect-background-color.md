@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-vis
 title: 按压阴影
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 视效 > 按压阴影
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:38+08:00
+scraped_at: 2026-12-27T07:28:03+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:59953d7307d07fb9a4cbc07d7b1b299ea339c280c64d0105718b2250ff370840
+content_hash: sha256:fec6f8b246c3e0b09bc61f45405a2bb29f9e76ae60062c6c23ba1e01100e14be
 ---
 
 ## 场景介绍
@@ -68,4 +68,4 @@ content_hash: sha256:59953d7307d07fb9a4cbc07d7b1b299ea339c280c64d0105718b2250ff3
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/DYKobo5pTxSHruQARKjo8g/zh-cn_image_0000002840625191.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235938Z&HW-CC-Expire=31536000000&HW-CC-Sign=08212BAA7FB9E947B8ADE810FF7CF1950F60B595B7F5C7EEF21F009029401871)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/3M_d9OiPSxaA4FPQf12H-g/zh-cn_image_0000002843858061.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232803Z&HW-CC-Expire=31536000000&HW-CC-Sign=14E447F2EAFA9AA950A4C2196FAF0E06278390D1925D190BED53D7EB4C54CD04)

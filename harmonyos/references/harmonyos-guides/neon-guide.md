@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/neon-guide
 title: 使用Neon指令扩展
 breadcrumb: 指南 > NDK开发 > 硬件兼容性 > 使用Neon指令扩展
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:50+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:593733023bb5f3621e1796590078cee787b790e1a50b9cb834097e56b5349f33
+scraped_at: 2026-12-27T07:29:22+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:af26669d48ff12fb450d5edb9579aa3aa38e4a2d53d8f7862c646e9a094594b0
 ---
 
 ARM Neon是ARM架构的SIMD（Single Instruction Multiple Data）扩展实现，提供一条指令处理多个数据的并行处理能力，广泛用于多媒体编解码、2D/3D图形处理等领域，提高执行性能。
@@ -84,9 +84,9 @@ ARMv8a架构CPU默认集成Neon扩展，在AArch64与AArch32两种状态下都�
      static const ArmFeatures features = GetArmInfo().features;
      // 根据features的字段进行支持cpu features的特性判断
      if (features.neon) {
-       // Run optimized code.
+       // 运行优化后的代码
      } else {
-       // call normal function written in c
+       // 调用C语言编写的普通函数
      }
    #endif
    }

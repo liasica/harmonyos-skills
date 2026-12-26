@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-picture-i
 title: Web组件支持画中画
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 使用网页多媒体 > Web组件支持画中画
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:32+08:00
+scraped_at: 2026-12-27T07:27:57+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:487a2cc59e1967d665ff9f48876892656c0daa590a328e7bd71848dfe49d70a6
+content_hash: sha256:68dec3d1b5567a724291a899f9ea9cddd7aa4c0fc9242cb5fe6bdb04bf835105
 ---
 
 Web组件提供画中画功能支持，应用可利用W3C标准的Picture-in-Picture API在网页中创建浮动窗口以播放视频，使用户在浏览其他网页或与其他应用交互时，可通过该画中画窗口继续观看视频。
@@ -102,7 +102,7 @@ videoElement.addEventListener('leavepictureinpicture', function (event) {
 
   播放控制包含暂停，播放，前进/后退（默认显示前进/后退UI控件，若原视频不支持前进后退，单击无响应）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/uJU24LJ8TjOk4HXgKbjYQA/zh-cn_image_0000002840745011.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD1F8AFB3D932A0BCF11450EA9D18C9A9A4D6705B46DA8BDEB7E5E6683677DD1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/RF9Bun_GQuOM8TBHNsilSQ/zh-cn_image_0000002815578148.png?HW-CC-KV=V1&HW-CC-Date=20261226T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=85CA50F7651B8636865F255CE8F3DCE25095732A857FA88585F475CC49AABBE6)
 
 ## 完整示例
 

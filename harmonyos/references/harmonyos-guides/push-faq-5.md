@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-faq-5
 title: 关于通知消息被频控的问题
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > Push Kit常见问题 > 关于通知消息被频控的问题
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:40+08:00
+scraped_at: 2026-12-27T07:29:07+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:846ffbf0be2d7729d8a1dc3cb40f4c6b6d2a5747206c1b2951b8eae464307b57
+content_hash: sha256:bdcf9aaf57826564ef0445f86ef3704a579eb6bdb725593307350efb79f42c3d
 ---
 
 为了给用户提供更好的消息通知体验，营造清朗网络空间，Push Kit设置了多条频控规则。若消息超出规则限制，超出的消息将会被**丢弃**，直到**次日恢复**。
 
 ## 通知消息被频控的可能原因
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/NA-rGMW8TtGOT2lGGmaM2Q/zh-cn_image_0000002840746129.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=05CEA81CB6FD5518A8A94BE907055B5B26E25D15CFEE936B4BBF8D76AEB89A17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/r83auW5zR_Wm3Vdb19yKCA/zh-cn_image_0000002843779027.png?HW-CC-KV=V1&HW-CC-Date=20261226T232907Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD7C534B68F48E0C92D9231524BB919D0AF8679612B57F67D646AD11CFBDD1A8)
 
 具体规则如下：
 

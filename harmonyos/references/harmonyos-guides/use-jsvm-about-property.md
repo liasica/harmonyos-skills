@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口设置JavaScript对象的属性
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口设置JavaScript对象的属性
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:05+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:87a2fd9695a7ff78ff1365d671509226bbff4af1b1daab10e0cf3e8c97be0a6e
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:f17bc990266db470e7ee47b9340e2a057714127ffe548368ee366a7afdef0993
 ---
 
 ## 简介
@@ -31,9 +31,9 @@ content_hash: sha256:87a2fd9695a7ff78ff1365d671509226bbff4af1b1daab10e0cf3e8c97b
 | OH\_JSVM\_HasProperty | 用给定的属性的名称，查询目标对象是否有此属性。 |
 | OH\_JSVM\_DeleteProperty | 用给定的属性的名称，删除目标对象属性。 |
 | OH\_JSVM\_HasOwnProperty | 判断给定Object中是否有指定名称的own property。 |
-| OH\_JSVM\_SetNamedProperty | 用给定的属性的名称为目标对象设置属性，此方法等效于调用OH\_JSVM\_SetProperty， 其中，通过utf8Name传入的字符串用于创建JSVM\_Value。 |
-| OH\_JSVM\_GetNamedProperty | 用给定的属性的名称，检索目标对象的属性，此方法等效于调用OH\_JSVM\_GetProperty， 其中，通过utf8Name传入的字符串用于创建JSVM\_Value。 |
-| OH\_JSVM\_HasNamedProperty | 用给定的属性的名称，查询目标对象是否有此属性，此方法等效于使用从作为utf8Name传入的字符串创建的JSVM\_Value调用OH\_JSVM\_HasProperty。 |
+| OH\_JSVM\_SetNamedProperty | 用给定的属性的名称为目标对象设置属性，此方法等效于调用OH\_JSVM\_SetProperty()， 其中，通过utf8name传入的字符串用于创建JSVM\_Value。 |
+| OH\_JSVM\_GetNamedProperty | 用给定的属性的名称，检索目标对象的属性，此方法等效于调用OH\_JSVM\_GetProperty()， 其中，通过utf8name传入的字符串用于创建JSVM\_Value。 |
+| OH\_JSVM\_HasNamedProperty | 用给定的属性的名称，查询目标对象是否有此属性，此方法等效于使用从作为utf8name传入的字符串创建的JSVM\_Value调用OH\_JSVM\_HasProperty()。 |
 | OH\_JSVM\_DefineProperties | 批量地向给定对象中定义属性。 |
 | OH\_JSVM\_GetAllPropertyNames | 获取给定对象的所有可用属性名称，结果变量将存储一个包含所有可枚举属性名称的JavaScript数组。 |
 
@@ -41,7 +41,7 @@ content_hash: sha256:87a2fd9695a7ff78ff1365d671509226bbff4af1b1daab10e0cf3e8c97b
 
 参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)，本文仅展示接口对应的C++代码。
 
-### OH\_JSVM\_GetPropertyNames
+### OH\_JSVM\_GetPropertyNames()
 
 以字符串数组的形式获取对象的可枚举属性的名称，如果接口调用成功则返回JSVM\_OK。
 
@@ -89,7 +89,7 @@ const char *SRC_CALL_NATIVE = R"JS(
 JSVM OH_JSVM_GetPropertyNames success
 ```
 
-### OH\_JSVM\_SetProperty
+### OH\_JSVM\_SetProperty()
 
 将给定的属性与值设置入给定的Object。
 
@@ -144,7 +144,7 @@ const char *SRC_CALL_NATIVE = R"JS(
 JSVM OH_JSVM_SetProperty success
 ```
 
-### OH\_JSVM\_GetProperty
+### OH\_JSVM\_GetProperty()
 
 获取给定Object的给定属性对应的值。
 
@@ -192,7 +192,7 @@ const char *SRC_CALL_NATIVE = R"JS(
 JSVM OH_JSVM_GetProperty success
 ```
 
-### OH\_JSVM\_HasProperty
+### OH\_JSVM\_HasProperty()
 
 检查对象中是否存在指定的属性，可以避免访问不存在属性导致的异常或错误。
 
@@ -247,7 +247,7 @@ JSVM OH_JSVM_HasProperty success:1
 JSVM OH_JSVM_HasProperty success:0
 ```
 
-### OH\_JSVM\_DeleteProperty
+### OH\_JSVM\_DeleteProperty()
 
 尝试从给定的Object中删除由key指定的属性，并返回操作的结果。
 
@@ -306,7 +306,7 @@ const char *SRC_CALL_NATIVE = R"JS(
 JSVM OH_JSVM_DeleteProperty success:1
 ```
 
-### OH\_JSVM\_HasOwnProperty
+### OH\_JSVM\_HasOwnProperty()
 
 用于检查传入的Object是否具有自己的命名属性，不包括从原型链上继承的属性。
 
@@ -376,7 +376,7 @@ JSVM OH_JSVM_HasOwnProperty success:1
 JSVM OH_JSVM_HasOwnProperty success:0
 ```
 
-### OH\_JSVM\_SetNamedProperty
+### OH\_JSVM\_SetNamedProperty()
 
 用于在传入的JavaScript对象上设置一个命名属性。
 
@@ -435,7 +435,7 @@ const char *SRC_CALL_NATIVE = R"JS(
 JSVM OH_JSVM_SetNamedProperty success
 ```
 
-### OH\_JSVM\_GetNamedProperty
+### OH\_JSVM\_GetNamedProperty()
 
 用于从JavaScript对象中获取命名属性的值。
 
@@ -488,7 +488,7 @@ const char *SRC_CALL_NATIVE = R"JS(
 JSVM OH_JSVM_GetNamedProperty success
 ```
 
-### OH\_JSVM\_HasNamedProperty
+### OH\_JSVM\_HasNamedProperty()
 
 用于检查JavaScript对象中是否包含指定的命名属性。
 
@@ -544,7 +544,7 @@ const char *SRC_CALL_NATIVE = R"JS(
 JSVM OH_JSVM_HasNamedProperty success:1
 ```
 
-### OH\_JSVM\_DefineProperties
+### OH\_JSVM\_DefineProperties()
 
 用于定义对象的自定义属性，可一次性为对象设置若干个属性。
 
@@ -682,10 +682,10 @@ const char *SRC_CALL_NATIVE = R"JS(
 ```ts
 JSVM DefineMethodPropertiesExample success:26
 JSVM defineStringPropertiesExample success:Hello!
-JSVM getterCallback success:Hello world!
+JSVM getterCallback success:Hello
 ```
 
-### OH\_JSVM\_GetAllPropertyNames
+### OH\_JSVM\_GetAllPropertyNames()
 
 获取给定对象的所有可枚举属性名称，结果变量将存储一个包含这些属性名称的JavaScript数组。
 

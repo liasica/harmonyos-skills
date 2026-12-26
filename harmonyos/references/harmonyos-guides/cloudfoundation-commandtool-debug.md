@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 调试周期性预加载
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > 预加载 > （可选）使用命令行工具调试周期性预加载 > 调试周期性预加载
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:27+08:00
+scraped_at: 2026-12-27T07:28:54+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:27f0e468e5a88846891f6e9b33dfac179015657c71637ef5ca959cd7fbb221a7
+content_hash: sha256:e45fdde2368b5250efb225c5b5b4930b0b6580823387ad606b2639354bcd870e
 ---
 
 prefetch\_test\_tool是为周期性预加载功能提供的一种命令行工具，开发者集成预加载服务后，使用该工具可以更方便、更高效地进行周期性预加载功能测试和调试，提高开发效率，同时确保预加载服务的平稳运行。
@@ -25,7 +25,7 @@ prefetch\_test\_tool是为周期性预加载功能提供的一种命令行工具
 * 手机/平板终端设备的ROM版本已升级至HarmonyOS 6.0.0 Beta5及以上版本。
 * 设置HAP包的“Build Mode”为“debug”，且已[申请调试证书](../app/agc-help-debug-cert-0000002283256797.md)。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/B3ublXKwQWedd4WYuXpU8Q/zh-cn_image_0000002812585992.png?HW-CC-KV=V1&HW-CC-Date=20261225T000027Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7B1E8EAB592541CDE01D5CC0E0D2A5CD06BD0F020E88DB95DC5AD24D05EB864)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/qJN0_PYKSNGqxt8Q11N_8A/zh-cn_image_0000002843778735.png?HW-CC-KV=V1&HW-CC-Date=20261226T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCB7991B7E071614A2C33541F5CC3E2C4449D56DFCB415EBBDEB274DAA49E0A8)
 
 ## 切换shell环境
 
@@ -34,10 +34,10 @@ prefetch\_test\_tool命令行工具基于hdc shell调试，需要切换到hdc sh
 1. PC连接调试设备。连接方式请根据实际情况选择，详情请参见[设备连接管理](hdc.md#设备连接管理)。
 2. 打开DevEco Studio，菜单栏选择“View > Tool Windows > Terminal”进入Terminal窗口。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/9y6MvhT6Qqeda8ARIFdH1w/zh-cn_image_0000002812745996.png?HW-CC-KV=V1&HW-CC-Date=20261225T000027Z&HW-CC-Expire=31536000000&HW-CC-Sign=9948B04D6AC45E10BB2782201B9427FA4C2C8DC8D0B96F231410F65377A2189C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/wd3_UBr0RKe0dsY7D070-w/zh-cn_image_0000002815738944.png?HW-CC-KV=V1&HW-CC-Date=20261226T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=53B716A41608DE880F11137DAA240E4D488567A1178C0B6897DE8F25D695C43E)
 3. 输入hdc shell，切换到hdc shell命令环境。切换过程中如果出现报错，请参见[常见问题](hdc.md#常见问题)排查解决。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/KmAPy0x7QMiYixq14Bvmwg/zh-cn_image_0000002840745839.png?HW-CC-KV=V1&HW-CC-Date=20261225T000027Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE140A132B5EEC5C3CE41B4B67813D89788DCBFF38D20456A4DF9BA42C94253B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/j94hb1SFQDSeQifNa8a-HA/zh-cn_image_0000002815578974.png?HW-CC-KV=V1&HW-CC-Date=20261226T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C84C194034A7DE762BBE6261498C428DFAEDBB6B84213D0C6D1C7AE9629787B)
 
 ## 调试命令
 
@@ -61,13 +61,13 @@ cf_prefetch getcache -m <bundlename>
 
 * 输入cf\_prefetch help，获取命令行工具的使用说明。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/63-auUxtSAm0jGSZCIYTuA/zh-cn_image_0000002840625849.png?HW-CC-KV=V1&HW-CC-Date=20261225T000027Z&HW-CC-Expire=31536000000&HW-CC-Sign=70BDB7A62CD2A126C9E39D8CD523296E18918EA4B2C66EA2FD4A7727F3848EB7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/KNqyRzzUSbaNM3MgBsPkzQ/zh-cn_image_0000002843858717.png?HW-CC-KV=V1&HW-CC-Date=20261226T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6C1327AC9C3D3A8EF6D0539B182215ECD82835FB685BCA72A03C09C050753B2)
 * 输入cf\_prefetch getcache -h，获取getcache命令支持的参数信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/37-1xGSTSA22BcJzzKGMng/zh-cn_image_0000002812585994.png?HW-CC-KV=V1&HW-CC-Date=20261225T000027Z&HW-CC-Expire=31536000000&HW-CC-Sign=0974F581685BD118AA78DAE81F9250607806DA922553FEF6C4F317AAE4D1C8C1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/En2sjpdPQZCUXGUaXGovEA/zh-cn_image_0000002843778737.png?HW-CC-KV=V1&HW-CC-Date=20261226T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=723F6A580663DB5771CCC439B80FF0AD622D837D1E226FC73ED42442D6D4CB0B)
 * 输入cf\_prefetch getcache -m <bundlename>，立即向云侧请求获取一次周期性预加载数据。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/5KaetFNXQsmp_s5o4os6Gw/zh-cn_image_0000002812745998.png?HW-CC-KV=V1&HW-CC-Date=20261225T000027Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B9256EB18414379C78E7AD75DFF0F9B2A43E4C606737A8BBCB0CA1431FDEF02)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/eXc703ouRHOxmH64EoExgw/zh-cn_image_0000002815738946.png?HW-CC-KV=V1&HW-CC-Date=20261226T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=49BC4F6421207C2D4010181BDC823AABC943C2FF8B00298B147D51ABAD93E892)
 
   **说明** 
 
@@ -77,13 +77,13 @@ cf_prefetch getcache -m <bundlename>
 
 * 链路不通，例如无网络情况；或周期性预加载配置不正确。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/7wq3jkwuTKS8p0i9i7WcgA/zh-cn_image_0000002840745841.png?HW-CC-KV=V1&HW-CC-Date=20261225T000027Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9B0A5D97AA35CCA5839ECC08516A5162AF9FD293855703530888A868C702CB6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/FEq9SbInSxil-RWoxOr_6A/zh-cn_image_0000002815578976.png?HW-CC-KV=V1&HW-CC-Date=20261226T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F87D0B6F1467953492315ADDFF3F129E6F7A3C07298D56478DEB9B1397B03D0)
 * 命令行工具内部错误。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/zt5JGi4ZTam2f5SjmLXXvw/zh-cn_image_0000002840625851.png?HW-CC-KV=V1&HW-CC-Date=20261225T000027Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EDCC32149D7EE6A254DF7A8B54C6A4C1FF8740DE9CCA8DCD56E183FCB3D779B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/4FizopGaTXKB94jmsRZk2w/zh-cn_image_0000002843858719.png?HW-CC-KV=V1&HW-CC-Date=20261226T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DF90267797658BFF79A29E968D2AA56310E5241D633B861C86697A68E20D88D)
 * HAP包非debug调试模式。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/V1nqIe8JRG6ASvuAOaG6mw/zh-cn_image_0000002812585996.png?HW-CC-KV=V1&HW-CC-Date=20261225T000027Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1392756693B90E16212083540F869D0C9004E7C637B3650088351F8BF100373)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/VJuXdEHkTtalQycmbpb5Rg/zh-cn_image_0000002843778739.png?HW-CC-KV=V1&HW-CC-Date=20261226T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=4750F1290C06C7313388179C5ADB2AED24DBE4680C9C140314595F71A713A59D)
 * 应用包名输入错误。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/WaPuFrUXQFGN0p_EguJChw/zh-cn_image_0000002812746000.png?HW-CC-KV=V1&HW-CC-Date=20261225T000027Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFEAC2136AF8CB7EACA20833A21262865484EFD64A7CA233D63927D7E6BAE4A3)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/kCHbeUZ_Qtm7JSjOJ-ZY4w/zh-cn_image_0000002815738948.png?HW-CC-KV=V1&HW-CC-Date=20261226T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=9894669AF48363ABF95284D1C8FA908CC4669C1FB5E634681074B9634C9CD4D8)

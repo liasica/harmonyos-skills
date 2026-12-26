@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-app-t
 title: 应用内开启未成年人模式
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 未成年人模式 > 应用与系统实现未成年人模式联动 > 应用内开启未成年人模式
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:23+08:00
+scraped_at: 2026-12-27T07:28:49+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:abecbd5f5686bcf9cf3c1dc290e794a05ed6b5cc5a2ca1d347c7bccf088c0a13
+content_hash: sha256:49e64f1be496b5717cffe3d070320d5f44e0e5eaf75f170d093c898f4d35654d
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:abecbd5f5686bcf9cf3c1dc290e794a05ed6b5cc5a2ca1d347c7bccf088
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/4k6X1APtTHG2d0h6X9HFEw/zh-cn_image_0000002812745878.png?HW-CC-KV=V1&HW-CC-Date=20261225T000022Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC21C78D6309F2219D707838CD7D6B8555EE439698D39AE1BFC466FCBEC68A49)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Ax9nPGwbTUiASvZOvxaoBQ/zh-cn_image_0000002815738828.png?HW-CC-KV=V1&HW-CC-Date=20261226T232849Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAEA99770E2DD4863F47247BF4984C92A208300323E8B4AB0674203A174747EC)
 
 流程说明：
 

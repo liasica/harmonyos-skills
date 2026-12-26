@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: Path2D对象
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > Canvas开发指导 > Path2D对象
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:28+08:00
+scraped_at: 2026-12-27T07:27:53+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:29696ed4d37fa531550c9fdca60b17a6da540de2e6711d8b60349bb1238488e6
+content_hash: sha256:7e734ebb8f91e4f7958200e4711703384ffd5857b6c2921508b3462eb18df086
 ---
 
 路径对象，支持通过对象的接口进行路径的描述，并通过Canvas的[stroke](../harmonyos-references/ts-components-canvas-common-method.md#stroke-1)接口进行绘制。具体请参考[Path2D对象](../harmonyos-references/js-components-canvas-path2d.md)。
@@ -81,7 +81,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/HSvbc0vsRfu5WaFg6_ju0A/zh-cn_image_0000002840744899.png?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=13F90684279C9A08ABE8AC553744A1B4B1C7F8D42296B09AA277B913DB9C3918)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/UjgplgUHSt65pPe2yIKZLA/zh-cn_image_0000002815578036.png?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=59F99A45AF3064AC9DC87703263355E4482FB064F45B2EB3D8CA602B3EC45CC9)
 
 ## 画图形
 
@@ -200,4 +200,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Tumm3l_lTHG3G6j2f2UPtw/zh-cn_image_0000002840624907.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFFC0F90C4E6B9E572852E23D5A442117E8F009C2A986A8B3BF506C981885C61)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/lsNkb6uLSkGeFOmI1gOQtQ/zh-cn_image_0000002843857779.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=485A03E8EEB28C1FE6630ACF10F7F4C3A6C5BAD9092C2B5D9780F764BB9D9C38)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terms
 title: 扩展外设驱动开发术语
 breadcrumb: 指南 > 系统 > 硬件 > Driver Development Kit（驱动开发服务） > 扩展外设驱动开发术语
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:57+08:00
-doc_updated_at: 2026-12-24
-content_hash: sha256:e4073fcba278634643c0d08ac1d20cf653846046ec0609234c33d37c7c5d8f0d
+scraped_at: 2026-12-27T07:28:23+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:9a52a0332a2a035b4293c88103c13dc9e23d0bb66911638908ddfaa263acce85
 ---
 
 ## A
@@ -39,8 +39,6 @@ DDK（Driver Development Kit）是HarmonyOS基于扩展外设框架，为开发�
 HID协议是一种专门为人机交互设备设计的标准化通信协议，通过报告描述符和数据报告实现设备与主机之间的高效通信。它具有即插即用、低延迟、低带宽和高度兼容的特点，广泛应用于各种输入和控制设备中。
 
 ### Human Interface Device (HID)；人机接口设备
-
-HID设备是"Human Interface Device"的缩写，中文意思是"人机接口设备"。它是一类用于人与计算机或其他电子设备交互的设备，主要用于输入和输出操作。
 
 HID设备是"Human Interface Device"的缩写，中文意思是"人机接口设备"。它是一类用于人与计算机或其他电子设备交互的设备，主要用于输入和输出操作。
 

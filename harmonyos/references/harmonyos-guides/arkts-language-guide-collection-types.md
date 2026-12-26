@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-languag
 title: 集合
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > ArkTS语法 > 集合
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:26:57+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:41e346113e64f152a5a50dea9890efc6a43832e8d58a05229ad9c730595969f0
+scraped_at: 2026-12-27T07:27:32+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:0fa83f6eb18665b71766e894f4d5a02214ae49c9d2b804a1358f948262fd377d
 ---
 
 集合用于存储多个数据项。ArkTS提供多种集合类型，包括数组、元组、Set、Map等，每种类型有其特定的用途和特性。三类核心集合的差异是选型的前提。数组（Array）是有序、可重复的元素列表，通过索引访问，适合存储有序数据。集合（Set）存储不重复的元素，适合去重和成员存在性检查。映射（Map）存储键值对，键的类型不受限，适合通过键快速查找值。此外，集合按可变性还可区分为可变集合与只读集合（如ReadonlyArray）。
@@ -78,7 +78,7 @@ if (index >= 0 && index < arr.length) {
 
 ### 数组的遍历
 
-数组遍历常用于数据处理、查找、统计和转换。选择方式时：只需值用for...of，需要索引用for循环，函数式处理用forEach，遍历中不要修改数组长度。
+数组遍历常用于数据处理、查找、统计和转换。选择方式时：只需值用for...of，需要索引用for循环，函数式处理用forEach()，遍历中不要修改数组长度。
 
 ```typescript
 let iterArr: number[] = [1, 2, 3, 4, 5];
@@ -93,7 +93,7 @@ for (let i = 0; i < iterArr.length; i++) {
 }
 ```
 
-forEach方法以函数式风格遍历数组，对每个元素执行回调：
+forEach()方法以函数式风格遍历数组，对每个元素执行回调：
 
 ```typescript
 let forEachArr: number[] = [1, 2, 3];
@@ -103,7 +103,7 @@ forEachArr.forEach((value: number, index: number): void => {
 });
 ```
 
-forEach不支持break，需要提前退出遍历时使用for...of或for循环。
+forEach()不支持break，需要提前退出遍历时使用for...of或for循环。
 
 ```typescript
 let iterArr2: number[] = [1, 2, 3];
@@ -444,7 +444,7 @@ let opsHas10: boolean = opsSet.has(10); // false
 console.info(`${opsSet.size}`);  // 4（元素为1、3、4、5）
 ```
 
-遍历Set用for...of或forEach，也可通过values()、keys()获取迭代器：
+遍历Set用for...of或forEach()，也可通过values()、keys()获取迭代器：
 
 ```typescript
 let iterSet: Set<number> = new Set([1, 2, 3]);
@@ -586,7 +586,7 @@ console.info(`${opsMap.size}`);  // 0
 
 ### Map的遍历
 
-Map遍历使用forEach或for...of循环，可以遍历键、值或键值对。
+Map遍历使用forEach()或for...of循环，可以遍历键、值或键值对。
 
 ```typescript
 let iterMap: Map<string, number> = new Map([

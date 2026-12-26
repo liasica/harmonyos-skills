@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-arwo
 title: 物体摆放（ArkTS）
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 命中检测 > 物体摆放（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:10+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:eeb2edb035674de9923036248362216704837887fd47118d8b2c53e5f53ddf20
+scraped_at: 2026-12-27T07:28:43+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:a6d1efabca8f08157f3da9cdf2b37b9cee59d9245fa215a2f6bdcc9ca61df74c
 ---
 
 本章节给出了关键开发步骤，完整代码可以参考[示例代码](https://gitcode.com/HarmonyOS_Samples/arengine_samplecode_clientdemo_arkts)。
 
 ## 约束与限制
 
-从5.1.0(18)开始，物体摆放能力支持部分Phone、部分Tablet设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持运动跟踪及平面识别特性（[ARENGINE\_FEATURE\_TYPE\_SLAM](../harmonyos-references/arengine-api-arengine.md#arfeaturetype)）。
+从API版本5.1.0(18)开始，物体摆放能力支持部分Phone、部分Tablet设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持运动跟踪及平面识别特性（[ARENGINE\_FEATURE\_TYPE\_SLAM](../harmonyos-references/arengine-api-arengine.md#arfeaturetype)）。
 
 ## 接口说明
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: ContainerSpan
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 文本与输入 > ContainerSpan
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:20+08:00
+scraped_at: 2026-12-27T07:30:37+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:eed0ff639c5802a5ae4724f582400140f736d9b080ee1f5f6dca0310e1160433
+content_hash: sha256:e34322249d35a4f1228dc6a326034467868a3d039c3b9c5378c177bd410c5d4a
 ---
 
 [Text](ts-basic-components-text.md)组件的子组件，用于统一管理多个[Span](ts-basic-components-span.md)、[ImageSpan](ts-basic-components-imagespan.md)的背景色及圆角弧度，适用于需要为文本片段和图片组合设置统一背景样式的场景。
@@ -108,7 +108,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/VG7Sk4GQQwK7T5jfvoDsgg/zh-cn_image_0000002840746939.png?HW-CC-KV=V1&HW-CC-Date=20261225T000220Z&HW-CC-Expire=31536000000&HW-CC-Sign=D630BD69B06312F8D7764DC3046ABABC046190CD5A3CDAB7F7F429560A3BA3AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/qObCVDskSvS06_55-diKEg/zh-cn_image_0000002843779825.png?HW-CC-KV=V1&HW-CC-Date=20261226T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C62CED3CD92B211CDACAA22C11D3A219687AEBBB5EB1CF72A974251BB3849D8)
 
 ### 示例2（通过attributeModifier设置背景样式）
 
@@ -146,4 +146,4 @@ struct ContainerSpanModifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/XBFJXihgR3O13v2BSMngUQ/zh-cn_image_0000002840626947.png?HW-CC-KV=V1&HW-CC-Date=20261225T000220Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A98B22062ED74E32DDD8190EC0CA0ECE747E08E48DA90119BBC015B2F2F5851)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/95eF_bYrTiq3tdJWXWc0cA/zh-cn_image_0000002815740034.png?HW-CC-KV=V1&HW-CC-Date=20261226T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8FA9FBD2B62048A0154743D64B3B717653C356BD585D3A298B763DFC19BDFA5)

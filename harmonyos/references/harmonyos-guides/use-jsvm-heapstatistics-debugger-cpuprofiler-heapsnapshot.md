@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-heap
 title: 使用JSVM-API接口进行JavaScript代码调试调优
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口进行JavaScript代码调试调优
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:49+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:fe86bc986eff0c0c937b3fc886beb9c363a3fe01980029871486283f634c6a5d
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:b2aef8e28bce57bd3cd733870aa1c1ae2bae2331936399873b5c9c1fa7e8a34a
 ---
 
 ## 简介
@@ -14,14 +14,14 @@ content_hash: sha256:fe86bc986eff0c0c937b3fc886beb9c363a3fe01980029871486283f634
 
 ## 基本概念
 
-* **JSVM**：JavaScript虚拟机是执行JavaScript代码的环境。它负责解析和执行JavaScript代码，管理内存，并提供与其他系统资源的交互。接口如OH\_JSVM\_GetVM用于检索特定环境的虚拟机实例，这是JSVM管理的基本操作之一。
-* **调试（debug）**：调试是程序开发中的一项重要活动，它涉及到定位、分析和修复代码中的错误。OH\_JSVM\_OpenInspector和OH\_JSVM\_CloseInspector接口提供了在特定主机和端口上激活和关闭inspector的功能，inspector是一个用于调试JavaScript代码的工具，允许开发者实时查看和交互程序的运行状态。
+* **JSVM**：JavaScript虚拟机是执行JavaScript代码的环境。它负责解析和执行JavaScript代码，管理内存，并提供与其他系统资源的交互。接口如OH\_JSVM\_GetVM()用于检索特定环境的虚拟机实例，这是JSVM管理的基本操作之一。
+* **调试（debug）**：调试是程序开发中的一项重要活动，它涉及到定位、分析和修复代码中的错误。OH\_JSVM\_OpenInspector()和OH\_JSVM\_CloseInspector()接口提供了在特定主机和端口上激活和关闭inspector的功能，inspector是一个用于调试JavaScript代码的工具，允许开发者实时查看和交互程序的运行状态。
 
 ## 接口说明
 
 | 接口 | 功能说明 |
 | --- | --- |
-| OH\_JSVM\_GetVM | 将检索给定环境的虚拟机实例。 |
+| OH\_JSVM\_GetVM | 检索给定环境的虚拟机实例。 |
 | OH\_JSVM\_GetHeapStatistics | 返回一组虚拟机堆的统计数据。 |
 | OH\_JSVM\_StartCpuProfiler | 创建并启动一个CPU profiler。 |
 | OH\_JSVM\_StopCpuProfiler | 停止CPU profiler并将结果输出到流。 |
@@ -35,7 +35,7 @@ content_hash: sha256:fe86bc986eff0c0c937b3fc886beb9c363a3fe01980029871486283f634
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)，本文仅展示接口对应的C++代码。
 
-### OH\_JSVM\_GetVM
+### OH\_JSVM\_GetVM()
 
 检索给定环境中的虚拟机实例。
 
@@ -56,10 +56,10 @@ static JSVM_Value GetVM(JSVM_Env env, JSVM_CallbackInfo info)
     JSVM_Value result = nullptr;
     if (status != JSVM_OK || testVm == nullptr) {
         OH_LOG_ERROR(LOG_APP, "JSVM OH_JSVM_GetVM: failed");
-        OH_JSVM_GetBoolean(env, true, &result);
+        OH_JSVM_GetBoolean(env, false, &result);
     } else {
         OH_LOG_INFO(LOG_APP, "JSVM OH_JSVM_GetVM: success");
-        OH_JSVM_GetBoolean(env, false, &result);
+        OH_JSVM_GetBoolean(env, true, &result);
     }
     return result;
 }
@@ -82,7 +82,7 @@ const char *SRC_CALL_NATIVE = R"JS(getVM())JS";
 JSVM OH_JSVM_GetVM: success
 ```
 
-### OH\_JSVM\_GetHeapStatistics
+### OH\_JSVM\_GetHeapStatistics()
 
 返回一组虚拟机堆的统计数据。
 
@@ -162,26 +162,26 @@ JSVM API heap usedGlobalHandlesSize: 32
 
 [JSVM-API调试&定位](jsvm-debugger-cpuprofiler-heapsnapshot.md)
 
-### OH\_JSVM\_StartCpuProfiler
+### OH\_JSVM\_StartCpuProfiler()
 
 创建并启动一个CPU profiler。
 
-### OH\_JSVM\_StopCpuProfiler
+### OH\_JSVM\_StopCpuProfiler()
 
 停止CPU profiler并将结果输出到流中。
 
-### OH\_JSVM\_TakeHeapSnapshot
+### OH\_JSVM\_TakeHeapSnapshot()
 
 获取当前堆快照并输出到流中。
 
-### OH\_JSVM\_OpenInspector
+### OH\_JSVM\_OpenInspector()
 
 在指定的主机和端口上激活inspector，用于调试JS代码。
 
-### OH\_JSVM\_CloseInspector
+### OH\_JSVM\_CloseInspector()
 
 尝试关闭剩余的所有inspector连接。
 
-### OH\_JSVM\_WaitForDebugger
+### OH\_JSVM\_WaitForDebugger()
 
 等待主机与inspector建立socket连接。连接建立后，程序将继续运行并发送Runtime.runIfWaitingForDebugger命令。

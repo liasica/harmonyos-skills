@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-l
 title: "@ohos.distributedsched.linkEnhance (增强连接)"
 breadcrumb: API参考 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > ArkTS API > @ohos.distributedsched.linkEnhance (增强连接)
 category: harmonyos-references
-scraped_at: 2026-12-25T08:03:43+08:00
-doc_updated_at: 2026-12-24
-content_hash: sha256:bf66ae54dab12c18ab1071bbfe6e4ccd564f7c6b6670ef94286fe2262bbef601
+scraped_at: 2026-12-27T07:31:42+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:ae8e1fd3ea507f1f267b04690629830274fcd986895407008f8b526f280bf95d
 ---
 
 linkEnhance模块提供高效的蓝牙连接和数据传输功能，增强设备间连接的稳定性。使用多通道合并算法解决传统蓝牙连接不稳定、连接数量受限等问题，提升跨设备数据传输能力，改善用户使用体验。
@@ -550,7 +550,7 @@ connect(): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | 201 | Permission denied. |
-| 32390204 | The number of connection exceeds the limit. |
+| 32390204 | The number of connections exceeds the limit. |
 | 32390300 | Internal error. |
 
 **示例：**

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hid-ddk-guide
 title: 开发适用HID协议的设备驱动
 breadcrumb: 指南 > 系统 > 硬件 > Driver Development Kit（驱动开发服务） > 扩展外设专项驱动开发 > 开发适用HID协议的设备驱动
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:57+08:00
+scraped_at: 2026-12-27T07:28:24+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:613a41919ade93e50337f755010ed290b5fae8a3b7d3680d0c9dd94a06d7e9bf
+content_hash: sha256:2678de734f5abefde4531670600ab52a3c7599219c3f9a5bd4b883b887ee7389
 ---
 
 ## 简介
@@ -31,7 +31,7 @@ HidDdk（HID Driver Development Kit）是为开发者提供的HID设备驱动程
 
 **图1** HidDdk调用原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/5spWp5_zTsKMbTkrXiD4Zw/zh-cn_image_0000002840625359.png?HW-CC-KV=V1&HW-CC-Date=20261224T235957Z&HW-CC-Expire=31536000000&HW-CC-Sign=54BD45DC65D5599709A2C31D3387CD1FD0B340E0F83EA3F7567B1313D46E5341)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/DUZl2fT8Q5a0uZoBjt3N9Q/zh-cn_image_0000002843858227.png?HW-CC-KV=V1&HW-CC-Date=20261226T232823Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CDDB53B8DFE9FA67C79C7F722A38BE4391F4BD7715A29F9D55C6C681BA7F389)
 
 ## 约束与限制
 

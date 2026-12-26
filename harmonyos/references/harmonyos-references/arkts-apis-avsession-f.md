@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Functions
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > ArkTS API > @ohos.multimedia.avsession (媒体会话管理) > Functions
 category: harmonyos-references
-scraped_at: 2026-12-25T08:04:36+08:00
-doc_updated_at: 2026-12-24
-content_hash: sha256:675cc7b54aee74048b56bcf912ce7822f728a2e8b3c2a557d15767a24bb449a8
+scraped_at: 2026-12-27T07:32:26+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:837c7fbe2fe14c4993dcda0a77defa91e31867f4fa8542649b6e66210abd2418
 ---
 
 **说明** 
@@ -228,9 +228,7 @@ getAllSessionDescriptors(): Promise<Array<Readonly<AVSessionDescriptor>>>
 
 获取所有设置过媒体信息且注册过控制回调的会话的描述符信息。使用Promise异步回调。
 
-**需要权限：** ohos.permission.MANAGE\_MEDIA\_RESOURCES 或 ohos.permission.MANAGE\_MEDIA\_RESOURCES\_FOR\_PUBLIC
-
-系统应用可以从ohos.permission.MANAGE\_MEDIA\_RESOURCES或ohos.permission.MANAGE\_MEDIA\_RESOURCES\_FOR\_PUBLIC两个权限中选择一个进行申请，普通应用仅允许申请ohos.permission.MANAGE\_MEDIA\_RESOURCES\_FOR\_PUBLIC受限权限。
+**需要权限：** ohos.permission.MANAGE\_MEDIA\_RESOURCES（该权限仅系统应用可申请） 或 ohos.permission.MANAGE\_MEDIA\_RESOURCES\_FOR\_PUBLIC
 
 **系统能力：** SystemCapability.Multimedia.AVSession.Manager
 

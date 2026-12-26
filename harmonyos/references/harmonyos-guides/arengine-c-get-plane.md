@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-c-ge
 title: 检测环境中的平面（C/C++）
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 平面识别 > 检测环境中的平面（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:10+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:55f53c6f6ef3db0da291f048677f789897e73c9b4aae19360d33fb1d6b7aa1ee
+scraped_at: 2026-12-27T07:28:43+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:c6e927c8cdc2cf997c5cf2d20e88ff1b09dc7e1c649ae1d15df8b86a87b8c888
 ---
 
 ## 概要
@@ -14,7 +14,7 @@ content_hash: sha256:55f53c6f6ef3db0da291f048677f789897e73c9b4aae19360d33fb1d6b7
 
 ## 约束与限制
 
-从5.0.0(12)开始，检测环境平面能力支持部分Phone、部分Tablet设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持运动跟踪及平面识别特性（[ARENGINE\_FEATURE\_TYPE\_SLAM](../harmonyos-references/arengine-capi-arengine.md#arengine_featuretype)）。
+从API版本5.0.0(12)开始，检测环境平面能力支持部分Phone、部分Tablet设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持运动跟踪及平面识别特性（[ARENGINE\_FEATURE\_TYPE\_SLAM](../harmonyos-references/arengine-capi-arengine.md#arengine_featuretype)）。
 
 ## 引入AR Engine
 

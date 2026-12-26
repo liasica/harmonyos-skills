@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.continuation.continuationManager (流转/协同管理)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.continuation.continuationManager (流转/协同管理)
 category: harmonyos-references
-scraped_at: 2026-12-25T08:01:34+08:00
-doc_updated_at: 2026-12-24
-content_hash: sha256:234f7eded02c4f3edd6e111b6e70a9ca0f5769fadb24efa505c8965ad73830dc
+scraped_at: 2026-12-27T07:29:59+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:7b13d1c668a9fca8134a663f0b9bc9faa54aad49e612a64f69a0520b511dec87
 ---
 
 continuationManager模块提供了流转/协同入口管理服务能力，包括连接/取消流转管理服务，注册/解注册设备连接变化监听，拉起设备选择模块，更新连接状态。
@@ -672,7 +672,7 @@ startDeviceManager(token: number, callback: AsyncCallback<void>): void
 
 **说明** 
 
-从API version 9开始废弃，建议使用[startDiscovering](js-apis-distributeddevicemanager.md#startdiscovering)替代。
+从API version 9开始废弃，建议使用[startDiscovering()](js-apis-distributeddevicemanager.md#startdiscovering)替代。
 
 **模型约束**：此接口仅可在Stage模型下使用。
 
@@ -708,7 +708,7 @@ startDeviceManager(token: number, options: ContinuationExtraParams, callback: As
 
 **说明** 
 
-从API version 9开始废弃，建议使用[startDiscovering](js-apis-distributeddevicemanager.md#startdiscovering)替代。
+从API version 9开始废弃，建议使用[startDiscovering()](js-apis-distributeddevicemanager.md#startdiscovering)替代。
 
 **模型约束**：此接口仅可在Stage模型下使用。
 
@@ -750,7 +750,7 @@ startDeviceManager(token: number, options?: ContinuationExtraParams): Promise<vo
 
 **说明** 
 
-从API version 9开始废弃，建议使用[startDiscovering](js-apis-distributeddevicemanager.md#startdiscovering)替代。
+从API version 9开始废弃，建议使用[startDiscovering()](js-apis-distributeddevicemanager.md#startdiscovering)替代。
 
 **模型约束**：此接口仅可在Stage模型下使用。
 
@@ -795,7 +795,7 @@ startContinuationDeviceManager(token: number, callback: AsyncCallback<void>): vo
 
 **说明** 
 
-从API version 9开始支持，从API version 22开始废弃，建议使用[startDiscovering](js-apis-distributeddevicemanager.md#startdiscovering)替代。
+从API version 9开始支持，从API version 22开始废弃，建议使用[startDiscovering()](js-apis-distributeddevicemanager.md#startdiscovering)替代。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -850,7 +850,7 @@ startContinuationDeviceManager(token: number, options: ContinuationExtraParams, 
 
 **说明** 
 
-从API version 9开始支持，从API version 22开始废弃，建议使用[startDiscovering](js-apis-distributeddevicemanager.md#startdiscovering)替代。
+从API version 9开始支持，从API version 22开始废弃，建议使用[startDiscovering()](js-apis-distributeddevicemanager.md#startdiscovering)替代。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -911,7 +911,7 @@ startContinuationDeviceManager(token: number, options?: ContinuationExtraParams)
 
 **说明** 
 
-从API version 9开始支持，从API version 22开始废弃，建议使用[startDiscovering](js-apis-distributeddevicemanager.md#startdiscovering)替代。
+从API version 9开始支持，从API version 22开始废弃，建议使用[startDiscovering()](js-apis-distributeddevicemanager.md#startdiscovering)替代。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -975,7 +975,7 @@ updateConnectStatus(token: number, deviceId: string, status: DeviceConnectState,
 
 **说明** 
 
-从API version 9开始废弃，建议使用[getAvailableDeviceListSync](js-apis-distributeddevicemanager.md#getavailabledevicelistsync)替代。
+从API version 9开始废弃，建议使用[getAvailableDeviceListSync()](js-apis-distributeddevicemanager.md#getavailabledevicelistsync)替代。
 
 **模型约束**：此接口仅可在Stage模型下使用。
 
@@ -998,7 +998,7 @@ updateConnectStatus(token: number, deviceId: string, status: DeviceConnectState)
 
 **说明** 
 
-从API version 9开始废弃，建议使用[getAvailableDeviceListSync](js-apis-distributeddevicemanager.md#getavailabledevicelistsync)替代。
+从API version 9开始废弃，建议使用[getAvailableDeviceListSync()](js-apis-distributeddevicemanager.md#getavailabledevicelistsync)替代。
 
 **模型约束**：此接口仅可在Stage模型下使用。
 
@@ -1026,7 +1026,7 @@ updateContinuationState(token: number, deviceId: string, status: DeviceConnectSt
 
 **说明** 
 
-从API version 9开始支持，从API version 22开始废弃，建议使用[getAvailableDeviceListSync](js-apis-distributeddevicemanager.md#getavailabledevicelistsync)替代。
+从API version 9开始支持，从API version 22开始废弃，建议使用[getAvailableDeviceListSync()](js-apis-distributeddevicemanager.md#getavailabledevicelistsync)替代。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -1064,7 +1064,7 @@ updateContinuationState(token: number, deviceId: string, status: DeviceConnectSt
 
 **说明** 
 
-从API version 9开始支持，从API version 22开始废弃，建议使用[getAvailableDeviceListSync](js-apis-distributeddevicemanager.md#getavailabledevicelistsync)替代。
+从API version 9开始支持，从API version 22开始废弃，建议使用[getAvailableDeviceListSync()](js-apis-distributeddevicemanager.md#getavailabledevicelistsync)替代。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 

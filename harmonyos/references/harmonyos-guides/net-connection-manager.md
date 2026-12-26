@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/net-connectio
 title: 管理网络连接
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 连接网络 > 管理网络连接
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:49+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:ccb655a68c48e626bb5b0e5125612f951c3cf538ca893ac73b880d96d665030e
+scraped_at: 2026-12-27T07:28:17+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:8b9f7d79a541799820304c98fff0bd28d4c2cc96890cbaa26ac1b0a13efc8f86
 ---
 
 ## 简介
@@ -361,6 +361,7 @@ try {
    // 从@kit.NetworkKit中导入connection命名空间。
    import { connection } from '@kit.NetworkKit';
    import { hilog } from '@kit.PerformanceAnalysisKit';
+   import { BusinessError } from '@kit.BasicServicesKit';
    // ...
      getAllNetworks() {
        // 调用getAllNets,获取所有处于连接状态的网络列表(Array<NetHandle>)。
@@ -374,14 +375,20 @@ try {
              // 循环获取网络列表每个netHandle对应网络的能力信息
              connection.getNetCapabilities(item).then((data: connection.NetCapabilities) => {
                hilog.info(0x0000, 'testTag', 'getNetCapabilities get data: ' + JSON.stringify(data));
+             }).catch((error: BusinessError) => {
+               hilog.error(0x0000, 'testTag', 'getNetCapabilities error: ' + JSON.stringify(error));
              });
 
              // 循环获取网络列表每个netHandle对应的网络的连接信息
              connection.getConnectionProperties(item).then((data: connection.ConnectionProperties) => {
                hilog.info(0x0000, 'testTag', 'getConnectionProperties get data: ' + JSON.stringify(data));
+             }).catch((error: BusinessError) => {
+               hilog.error(0x0000, 'testTag', 'getConnectionProperties error: ' + JSON.stringify(error));
              });
            }
          }
+       }).catch((error: BusinessError) => {
+         hilog.error(0x0000, 'testTag', 'getAllNets error: ' + JSON.stringify(error));
        });
      }
    ```
@@ -407,31 +414,36 @@ try {
    import { hilog } from '@kit.PerformanceAnalysisKit';
    // ...
        // 获取默认激活的数据网络。
-       let netHandle = connection.getDefaultNetSync();
-       if (!netHandle || netHandle.netId === 0) {
-         hilog.error(0x0000, 'testTag', 'getDefaultNetSync fail');
-         // ...
-       } else {
-         hilog.info(0x0000, 'testTag', 'default network: ' + JSON.stringify(netHandle));
-         // 获取netHandle对应网络的能力信息。
-         let netCapabilities = connection.getNetCapabilitiesSync(netHandle);
-         let cap = netCapabilities.networkCap;
-         hilog.info(0x0000, 'testTag', 'network capabilities: ' + JSON.stringify(netCapabilities));
-         // 判断网络是否可以访问互联网。
-         if (cap?.includes(connection.NetCap.NET_CAPABILITY_CHECKING_CONNECTIVITY)) {
-           // 正在验证网络连通性，请稍后重试。
-           hilog.info(0x0000, 'testTag', 'default network is checking, please try again later');
+       try {
+         let netHandle = connection.getDefaultNetSync();
+         if (!netHandle || netHandle.netId === 0) {
+           hilog.error(0x0000, 'testTag', 'getDefaultNetSync fail');
+           // ...
          } else {
-           if (cap?.includes(connection.NetCap.NET_CAPABILITY_VALIDATED)) {
-             // 网络连通性验证成功，当前默认网络可以访问互联网。
-             hilog.info(0x0000, 'testTag', 'default network is validated');
-             // ...
+           hilog.info(0x0000, 'testTag', 'default network: ' + JSON.stringify(netHandle));
+           // 获取netHandle对应网络的能力信息。
+           let netCapabilities = connection.getNetCapabilitiesSync(netHandle);
+           let cap = netCapabilities.networkCap;
+           hilog.info(0x0000, 'testTag', 'network capabilities: ' + JSON.stringify(netCapabilities));
+           // 判断网络是否可以访问互联网。
+           if (cap?.includes(connection.NetCap.NET_CAPABILITY_CHECKING_CONNECTIVITY)) {
+             // 正在验证网络连通性，请稍后重试。
+             hilog.info(0x0000, 'testTag', 'default network is checking, please try again later');
            } else {
-             // 网络连通性验证失败，当前默认网络不可以访问互联网。
-             hilog.info(0x0000, 'testTag', 'default network is not validated');
-             // ...
+             if (cap?.includes(connection.NetCap.NET_CAPABILITY_VALIDATED)) {
+               // 网络连通性验证成功，当前默认网络可以访问互联网。
+               hilog.info(0x0000, 'testTag', 'default network is validated');
+               // ...
+             } else {
+               // 网络连通性验证失败，当前默认网络不可以访问互联网。
+               hilog.info(0x0000, 'testTag', 'default network is not validated');
+               // ...
+             }
            }
          }
+       } catch (err) {
+         let error = err as BusinessError;
+         hilog.error(0x0000, 'testTag', `getDefaultNetSync/getNetCapabilitiesSync error: code: ${error.code}, message: ${error.message}`);
        }
    ```
 

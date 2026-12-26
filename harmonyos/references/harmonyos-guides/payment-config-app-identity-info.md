@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-confi
 title: 端侧应用配置
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 开发准备 > 端侧应用配置
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:37+08:00
+scraped_at: 2026-12-27T07:29:04+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:56719e3a6f1723eb4b5ccbab5b296f8498872decd3ddfd0f8f47414e66c29fc6
+content_hash: sha256:84cf18ca7ed3b7b654f5a2b3b99dc7d8e732c17886b8c80b70443fd47d840296
 ---
 
 可下载并参考[示例代码-客户端](https://gitcode.com/HarmonyOS_Samples/payment-kit-sample-code-clientdemo-arkts)，以此来快速的完成商户端侧应用开发环境的构建。
@@ -55,4 +55,4 @@ content_hash: sha256:56719e3a6f1723eb4b5ccbab5b296f8498872decd3ddfd0f8f47414e66c
 * 其中**app\_id**的value值为应用的APP ID（在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)平台点击“开发者管理”，选择“ID、证书和Profile > APP ID”，在APP ID列表页面点击应用名称，进入应用详情页面，获取“APP ID”的值），详见下图的**标号1**处。
 * 其中**client\_id**的value值为应用的OAuth 2.0客户端ID（在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)平台“开发者管理”，选择“ID、证书和Profile > APP ID”，在APP ID列表页面点击应用名称，进入应用详情页面，获取“OAuth 2.0客户端ID（凭据）：Client ID”的值），详见下图的**标号2**处。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/NrZrUiaaQSu5gYLekDGfAg/zh-cn_image_0000002812746224.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=245F18366349268CF0231383F18D545A6377B2CEA3AF02F8C9B11839863FE9DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/sKc52DyzRlasvh6--DMSVw/zh-cn_image_0000002843858945.png?HW-CC-KV=V1&HW-CC-Date=20261226T232904Z&HW-CC-Expire=31536000000&HW-CC-Sign=24DA24B61E4192FA562BD6753EA36314ECCBD3CCC7A86DACF1321BF80D38E43A)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-typ
 title: "@Type装饰器：标记类属性的类型"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V2） > 管理数据对象的状态 > @Type装饰器：标记类属性的类型
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:18+08:00
+scraped_at: 2026-12-27T07:27:43+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:9213f1a4545174c53ab0bd2e0dbe27a15f8e659b858e6dbf1d736db9e3337b2b
+content_hash: sha256:2d154386fd300831d32ef4c58f74f8d4d5d0bd2be608fcb77a30d3258344c757
 ---
 
 为了实现序列化类时不丢失属性的复杂类型，开发者可以使用[@Type](../harmonyos-references/ts-state-management-type.md#type)装饰器装饰类属性。
@@ -105,7 +105,7 @@ struct TestCase {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/GNUFKIILQMOApNqA-X0fjw/zh-cn_image_0000002812744370.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=35819845AFA536F16A563E669D8DD172C620220CA0ACBF3243A4D0290E81AA5D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/AdJLVXkhTjigR56JGVF9Rw/zh-cn_image_0000002843857093.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232743Z&HW-CC-Expire=31536000000&HW-CC-Sign=84CA867D02FFC9AAADE424DBF86201D8BB616D171124DA3CF82808449A591F1E)
 
 ## 常见问题
 

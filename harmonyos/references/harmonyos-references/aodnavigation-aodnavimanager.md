@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/aodnaviga
 title: aodNaviManager (熄屏导航服务)
 breadcrumb: API参考 > 系统 > 硬件 > AOD Navigation Kit（熄屏导航服务） > ArkTS API > aodNaviManager (熄屏导航服务)
 category: harmonyos-references
-scraped_at: 2026-11-14T08:52:19+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:993523823018e2808a9873696fef262a347f51121829bbe98b2219c9b84bf28d
+scraped_at: 2026-12-27T07:32:15+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:69192c3b7317f8d29110a991ae1ca9f5f525f9a8b6a5c88ee568207e537fd764
 ---
 
 本模块提供AOD Navigation Kit的基础能力，包括检查设备是否支持熄屏导航服务、检查熄屏导航开关状态、获取熄屏导航扩展能力集、熄屏导航初始化配置、规划路线设置、更新熄屏导航视图数据及数据同步等核心功能。
@@ -47,7 +47,6 @@ isAodNaviSupported(): boolean
 **示例：**
 
 ```typescript
-import { abilityAccessCtrl, common } from '@kit.AbilityKit';
 import { aodNaviManager } from '@kit.AODNavigationKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -296,7 +295,6 @@ offAodNaviEvent(callback?: Callback<AodNaviEventInfo>): void
 ```typescript
 import { aodNaviManager } from '@kit.AODNavigationKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
-import { BusinessError } from '@kit.BasicServicesKit';
 
 try {
   aodNaviManager.offAodNaviEvent();

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-runtime
 title: ArkTS运行时常见问题
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS运行时 > ArkTS运行时常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:15+08:00
+scraped_at: 2026-12-27T07:27:40+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:1d57c9e0d4b93d20dc64f312b84b3141528961960ede79da33348d154b85e684
+content_hash: sha256:cf85eb36400d4332765af2a45c21d810285d2d542b4282a1158ae0f199a07b22
 ---
 
 ## 正则运算与预期输出结果不一致场景
@@ -274,7 +274,7 @@ let res = str.replace(/^/, 'abc');
 
 然后点击DevEco Studio下方HiLog选项卡，输入过滤条件“Throw error:”，即可查看到Async函数内产生的异常信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/UtEY1_PBTr6V8MPRAUlJzw/zh-cn_image_0000002812744188.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4954E9E3686CEE8F2130B0EF243CBAA1CAC29B53460E1A946D8027AE0DB78C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/D2F1iS5_TtK-eBrMZQ3EPw/zh-cn_image_0000002843856911.png?HW-CC-KV=V1&HW-CC-Date=20261226T232739Z&HW-CC-Expire=31536000000&HW-CC-Sign=53D1571BB9D764C33A84D7F486F2284049DE5E09DA268490CC06D7A09C77A75F)
 
 ## Array.flatMap()接口常见问题
 

@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/configuration
 title: 配置Client ID
 breadcrumb: 指南 > 系统 > 硬件 > Wear Engine Kit（穿戴服务） > 手机侧应用开发 > 接入准备 > 配置Client ID
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:58+08:00
+scraped_at: 2026-12-27T07:28:25+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:104475d322c6d58562b55cd1472db92d4a19730e47fa5ccf0bc01886dccb4df8
+content_hash: sha256:b5e1fae50c839755e2d39d12f1771f0eb02e2af5354676dc353e2f4d3f19043f
 ---
 
 1. 登录[HarmonyOS开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/home/101653523124949886)平台，进入“开发者管理 > ID、证书和Profile > APP ID > 项目管理”，获取客户端ID中的"Client ID"信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/IKFTeI9ASdywvGHGWYRUCw/zh-cn_image_0000002840745361.png?HW-CC-KV=V1&HW-CC-Date=20261224T235958Z&HW-CC-Expire=31536000000&HW-CC-Sign=439E8E1C4F107ADA0576318B9D00A4C04A4C4A418DCB91D6AA379E6CECF1822D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ZAqPKvAcTt24KWDjv8Ak0g/zh-cn_image_0000002815578498.png?HW-CC-KV=V1&HW-CC-Date=20261226T232825Z&HW-CC-Expire=31536000000&HW-CC-Sign=179AE3C0BCC9C184D98C498E435EB43C83BBE242E52B2C595F48A1C0D16A4C75)
 2. 在工程中entry模块的module.json5文件中，新增metadata，配置name为client\_id，value为上一步获取的Client ID的值，如下所示：
 
    ```json5

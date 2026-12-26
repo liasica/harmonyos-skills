@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/typescript-to
 title: 从TypeScript到ArkTS的适配规则
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > 从TypeScript到ArkTS的适配指导 > 从TypeScript到ArkTS的适配规则
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:47:26+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:6680991e3d5087f2dac395c5bf7853a78c3b0458cae5214baad65ad2b8c2dc83
+scraped_at: 2026-12-27T07:27:33+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:b371cea07a4bd62a534605f4d95cdba03dd05dd5bba02810e1d45b2bba7d72ed
 ---
 
 ArkTS规范约束了TypeScript（简称TS）中影响开发正确性或增加运行时开销的特性。本文罗列了ArkTS中限制的TS特性，并提供重构代码的建议。ArkTS保留了TS大部分语法特性，未在本文中约束的TS特性，ArkTS完全支持。例如，ArkTS支持自定义装饰器，语法与TS一致。按本文约束进行代码重构后，代码仍为合法有效的TS代码。
@@ -1122,7 +1122,7 @@ class NumberUtils {
 
 **错误码：10605152**
 
-ArkTS不允许使用标准库函数Function.apply和Function.call，因为这些函数用于显式设置被调用函数的this参数。在ArkTS中，this的语义仅限于传统的OOP风格，函数体中禁止使用this。
+ArkTS不允许使用标准库函数Function.apply()和Function.call()，因为这些函数用于显式设置被调用函数的this参数。在ArkTS中，this的语义仅限于传统的OOP风格，函数体中禁止使用this。
 
 **TypeScript**
 
@@ -1154,7 +1154,7 @@ let result: number = sumValues(args[0], args[1]);
 
 **错误码：10605140**
 
-ArkTS禁用标准库函数Function.bind。标准库使用这些函数显式设置被调用函数的this参数。在ArkTS中，this仅限于传统OOP风格，函数体中禁用使用this。
+ArkTS禁用标准库函数Function.bind()。标准库使用该函数显式设置被调用函数的this参数。在ArkTS中，this仅限于传统OOP风格，函数体中禁止使用this。
 
 **TypeScript**
 
@@ -3450,31 +3450,31 @@ new Logger();
 
 ArkTS不允许使用TypeScript或JavaScript标准库中的某些接口。大部分接口与动态特性有关。ArkTS中禁止使用以下接口：
 
-全局对象的属性和方法：eval
+全局对象的属性和方法：eval()
 
-Object：\_\_proto\_\_、\_\_defineGetter\_\_、\_\_defineSetter\_\_、
+Object：\_\_proto\_\_、\_\_defineGetter\_\_()、\_\_defineSetter\_\_()、
 
-\_\_lookupGetter\_\_、\_\_lookupSetter\_\_、assign、create、
+\_\_lookupGetter\_\_()、\_\_lookupSetter\_\_()、assign()、create()、
 
-defineProperties、defineProperty、freeze、
+defineProperties()、defineProperty()、freeze()、
 
-fromEntries、getOwnPropertyDescriptor、getOwnPropertyDescriptors、
+fromEntries()、getOwnPropertyDescriptor()、getOwnPropertyDescriptors()、
 
-getOwnPropertySymbols、getPrototypeOf、
+getOwnPropertySymbols()、getPrototypeOf()、
 
-hasOwnProperty、is、isExtensible、isFrozen、
+hasOwnProperty()、is()、isExtensible()、isFrozen()、
 
-isPrototypeOf、isSealed、preventExtensions、
+isPrototypeOf()、isSealed()、preventExtensions()、
 
-propertyIsEnumerable、seal、setPrototypeOf
+propertyIsEnumerable()、seal()、setPrototypeOf()
 
-Reflect：apply、construct、defineProperty、deleteProperty、
+Reflect：apply()、construct()、defineProperty()、deleteProperty()、
 
-getOwnPropertyDescriptor、getPrototypeOf、
+getOwnPropertyDescriptor()、getPrototypeOf()、
 
-isExtensible、preventExtensions、
+isExtensible()、preventExtensions()、
 
-setPrototypeOf
+setPrototypeOf()
 
 Proxy：handler.apply()、handler.construct()、
 

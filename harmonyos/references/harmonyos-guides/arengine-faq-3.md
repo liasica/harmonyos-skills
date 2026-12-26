@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-faq-
 title: 反光、光线暗或者弱纹理场景（输入图像颜色变化小）下无法识别平面
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > AR Engine常见问题 > 反光、光线暗或者弱纹理场景（输入图像颜色变化小）下无法识别平面
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:17+08:00
+scraped_at: 2026-12-27T07:28:44+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:9d1f433eb83eb579e3d138f3655b9fbbbc495968853cfe25c0d83a999ffbe3fa
+content_hash: sha256:02eccb004a9587523add308db56c2ef6608350ca6408f5efd35995fecd3e11f9
 ---
 
 ## 现象描述
@@ -16,21 +16,21 @@ content_hash: sha256:9d1f433eb83eb579e3d138f3655b9fbbbc495968853cfe25c0d83a999ff
 
    **图1** 镜面
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/oWEJpS9XTR6qNJh9pQMslg/zh-cn_image_0000002840745563.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000017Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F5F6B58418682E7710712F7DB0A4130DB8AE0E1A1C76B8639AA18A0D8212B53)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/vlonLtaqSyKo-v62r-Ayiw/zh-cn_image_0000002815578700.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=22F10E4EA2C523308367C756FB87F83DAFED7AE1C41258FA1F7FA8F4B7355CD1)
 2. 光线暗：夜晚的路面或摄像头遮挡等。
 
    **图2** 夜晚的路面
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/xpgPJ6MzQVKGnHoy9YufLQ/zh-cn_image_0000002840625575.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000017Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE32DA02549D0417067E2F0DA893A6ABCF77198777FFA4AA0D698E53C28ACD88)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/BViad0TtRaudDWBdBaBo4Q/zh-cn_image_0000002843858443.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=F08527A76F908FBB1399AC6DB907C21FB1DDEC97B2D331B7C85A526BC29964FE)
 3. 弱纹理：如单色柜子、单色桌面和墙面等。
 
    **图3** 墙面
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/1UvIuPvjRVmeEleyC2lHnQ/zh-cn_image_0000002812585718.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000017Z&HW-CC-Expire=31536000000&HW-CC-Sign=828A3A907C18E9C57A248B1FE8BDE09B5105CBC26C61A54BE2CC5CB1403FEC83)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Zmef1pftRJW8zjbgW5E6QA/zh-cn_image_0000002843778463.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=E78867BE8F5F68B09E50B679746EF9BF30F13D3EBFA0E085FE98394DECDD6103)
 
    **图4** 纯色的桌面
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/5fnEw1_uR5C-PXqdPXfizQ/zh-cn_image_0000002812745722.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000017Z&HW-CC-Expire=31536000000&HW-CC-Sign=72008EED6F0922985E463F32CCCE95A6D7BD1C86FAC084545AFBE0831D3A8D20)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/UmKTYoiUSkKS4QdhmlSWHA/zh-cn_image_0000002815738672.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BDE7DDCCB0522D1496E4EC08472718B6E2426306DFF88EC5B7CABA7996C5908)
 
 ## 可能原因
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-same-laye
 title: 同层渲染
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 同层渲染 > 同层渲染
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:33+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:a9e44994794f887d74f047d555616a675d8f8839b667c607422b53213de41e7b
+scraped_at: 2026-12-27T07:27:57+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:04347943a9b1dde94218fd6ea4d9e54423549372c0deae4305094b422af80bfa
 ---
 
 在系统中，应用可以使用Web组件加载Web网页。当非系统框架的UI组件功能或性能不如系统组件时，可使用同层渲染技术，通过ArkUI组件渲染这些组件（简称为同层组件）。
@@ -35,7 +35,7 @@ ArkWeb同层渲染特性主要提供两种能力：同层标签生命周期和�
 
 **图1** 同层渲染整体架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/uzwVpyysR3qZSO6TOlGgyw/zh-cn_image_0000002812585176.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=42EAF2B9DEEEED0FFCE0890BE069797BA01FD7076325E7F018FA87215C316754)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/23waPMn7QQC2CC51fgPWtA/zh-cn_image_0000002843777919.png?HW-CC-KV=V1&HW-CC-Date=20261226T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DC125578BFF37A857E6A8692364ADEB742AC61C4672BFAB553B0E0A42C7109F)
 
 ## 规格约束
 
@@ -115,11 +115,11 @@ display，position，z-index，visibility，opacity, background-color，backgrou
 
   **图2** 未使用Stack包裹，TextInput的位置错位
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/2hNH4aTFT7mXABUGtquevA/zh-cn_image_0000002812745178.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=9956FEEBFFE9960ED9BF745B142ED5AD3431B12F0C4684818C55B00E3779902C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/eyDPXbyzToibp8t--lJjEA/zh-cn_image_0000002815738130.png?HW-CC-KV=V1&HW-CC-Date=20261226T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD7C0EB16C579E237BDA4AEA5526476ED4AAE33EF44EA60735B5BC493AB023CF)
 
   **图3** 使用Stack包裹，TextInput的位置正常
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/W_mCoy3LSm-zFVh08ruD-Q/zh-cn_image_0000002840745023.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=330BAFA202310210B2E7FCA7B72DDF3C24AD716476D3A932C9F3C4BAFF395A53)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/sZhS8CzXQC6I1RW8vk5FuA/zh-cn_image_0000002815578160.png?HW-CC-KV=V1&HW-CC-Date=20261226T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=B964F9B80374AE4B69B79F657CA803A072B7DD8A7E824BF629147429B6BDD3EF)
 
 ## Web页面中同层渲染输入框
 
@@ -127,7 +127,7 @@ display，position，z-index，visibility，opacity, background-color，backgrou
 
 **图4** 同层渲染输入框
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/DmieE2U9TzK7xEwbpkljNQ/zh-cn_image_0000002840625031.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB9D213EC724EAD5D823FBF379FDC382DA0DA73CBCF3DD323C539504B22CDBB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/-LcTjQgCSzqrGIfYfuRRbA/zh-cn_image_0000002843857903.png?HW-CC-KV=V1&HW-CC-Date=20261226T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F0712150B07A734E981A38225317927998E1E6C9293DCD814082E29BF7CCDB8)
 
 1. 在Web页面中标记需要同层渲染的HTML标签。
 
@@ -1054,7 +1054,7 @@ struct Page{
   ```
 * 实现效果：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/pBRTCOjZRAGt1aXxFTckng/zh-cn_image_0000002812585178.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E300E9EDF65B7776674B3E389A8B0868FD36F00EAA3054EE9230CF06E99FD23)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/l7dUtltQTbS482-htIEdiQ/zh-cn_image_0000002843777921.png?HW-CC-KV=V1&HW-CC-Date=20261226T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=83CA78D4A14ECCE06262A759C741796F0DC189B6939A0F62B4A303AB1AF5C84E)
 
 ## 同层标签设置为最高层级
 
@@ -1350,11 +1350,11 @@ struct Page{
 
   未设置arkwebnativestyle的display属性：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/PBt62NhURTiFGw14LitZ-Q/zh-cn_image_0000002812745180.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=A43030C8FA8CE6B7F566CC6ABC3AB4E04CDC16B49EE30D2207E03C3245E9D180)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/M0gFZ0xDRz-farwNBdw6-Q/zh-cn_image_0000002815738132.png?HW-CC-KV=V1&HW-CC-Date=20261226T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB16FEC546987C94133E96FAAEB7A6EE0A3A984D6486B33444D26F121A1E65CF)
 
   设置arkwebnativestyle的display属性：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/qA2QA92MQz2Le2Ngf_Mb4A/zh-cn_image_0000002840745025.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=607F0237FD42DCE955CF2EA63E3DDBE4C1E5A9CC064FC90CECE67C1AF7F96FA2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/BJseyMYQTgameqOls08IFw/zh-cn_image_0000002815578162.png?HW-CC-KV=V1&HW-CC-Date=20261226T232702Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CB6A6D845A536C7F6DB4A0BAE2007276C19721C113882D11C061BFF25B04EC2)
 
 ## 同层渲染纹理贴图对齐方式
 

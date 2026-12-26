@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/quick-playbac
 title: 快捷播放
 breadcrumb: 指南 > 媒体 > AVSession Kit（音视频播控服务） > 应用接入播控自检 > 应用接入播控检查项详细说明 > 快捷播放
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:09+08:00
+scraped_at: 2026-12-27T07:28:35+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:10e5bb39912d592bcdadd1998ba063e70a0e47fa1674d0e6155e2195ee8e2d2f
+content_hash: sha256:1c5fab85bc62e407165dd4a8a4adc09112f587067feee243d0f5310d3f953db3
 ---
 
 针对音乐/听书类应用，播控中心提供一系列快捷播放能力，包括一键启动冷启动续播以及历史歌单与推荐歌单功能，其中歌单功能中支持显示的音频媒体内容有：音乐歌单、有声书专辑、播客专辑等。视频媒体内容、直播类媒体内容暂不支持歌单。应用选择PlayMusicList意图（音乐类应用）或者PlayAudio意图（听书类应用）其一，注册并适配[意图调用](intents-habit-rec-access-programme.md)，即可实现接入上述三个功能，具体实现参考[历史歌单](avsession-access-scene.md#历史歌单)。
@@ -25,7 +25,7 @@ content_hash: sha256:10e5bb39912d592bcdadd1998ba063e70a0e47fa1674d0e6155e2195ee8
   3. 未播放过的且未销毁的应用信息
   4. 最近播放过的且已销毁的应用信息（应用已接入冷启动）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/IP5oG9OHShut4_Rlkb-3TQ/zh-cn_image_0000002812745626.png?HW-CC-KV=V1&HW-CC-Date=20261225T000009Z&HW-CC-Expire=31536000000&HW-CC-Sign=9205DA2DE6D413A3B63B30E599A71418F1B91415CBBCE92AB93B791AD70D6EE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/ObnSfU1cTqW0NNR6UVsi-Q/zh-cn_image_0000002815738576.png?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4C7C74973E5845E776A1617EBB23EB2A3A52CE79510760E10E1130776795EEF)
 
 ## 历史歌单/歌单推荐
 
@@ -47,4 +47,4 @@ content_hash: sha256:10e5bb39912d592bcdadd1998ba063e70a0e47fa1674d0e6155e2195ee8
 
   如果用户开启了 “[播控推荐服务](avsession-recommendation.md)”，歌单列表展示 “为你推荐”。最多可展示 8 个基于算法推荐的歌单。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/DKo7JMg0QHG8Bs_N8rmlNg/zh-cn_image_0000002840745469.png?HW-CC-KV=V1&HW-CC-Date=20261225T000009Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD76EE42B827C2673696E8822D84098CFDD7A64AE38EEE5A0BE05AD3ACA9E545)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/i0u17942T5-RJrcGsOi-Ow/zh-cn_image_0000002815578606.png?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A87DDAC7AC5AD3502A7FE6E13CD064361D1983D4F52CF28259EA2EF81A81F031)

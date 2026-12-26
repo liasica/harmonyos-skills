@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-delivery
 title: （可选）推送报告
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 端云调试 > （可选）推送报告
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:40+08:00
+scraped_at: 2026-12-27T07:29:07+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:7f3712b8c7fd7f53dfadfdaf9c31d07f67703de4390a0b17fb5fda0d7a2ff45c
+content_hash: sha256:14500569cdb68c24173ba476269f32456a0c1dcd9a1fd78cc9bf7eaa9d3b32bd
 ---
 
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，点击“开发与服务”，在项目列表中找到您的项目，通过“增长 > 推送服务 > 推送报告”，您可以在“推送报告”中查看推送消息详情和推送用户详情。
@@ -18,13 +18,13 @@ content_hash: sha256:7f3712b8c7fd7f53dfadfdaf9c31d07f67703de4390a0b17fb5fda0d7a2
 
 您可以查看推送消息的详情，场景化消息的统计图和对应表格，同时可以按照通道维度进行查看，有“通过AGC控制台”、“通过API方式”和“全部通道”；也可以按照消息类型维度进行查看。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/VJ7I5qe_Rs2cgEfU76rK6g/zh-cn_image_0000002840746123.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C4A04B36319F41507EB98C24D5F792F736C6A15707B6E08C01CE1EB3C6FD3E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/b6PT8gWhRRer_7BzD5lxDg/zh-cn_image_0000002843779021.png?HW-CC-KV=V1&HW-CC-Date=20261226T232907Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE2B474E08F01B9BBD23BAFC9755BEE8C8A6A158141C5CE055143C1430F0C4CE)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/gAeG6Ra6QquTMMyFUUsEiA/zh-cn_image_0000002840626133.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD36F3DD0B17A459D092FBDD0C6D3AD46316C1A551E2E126322F62BA998790FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/yueT2GDYRUu0skXj9o9dyQ/zh-cn_image_0000002815739230.png?HW-CC-KV=V1&HW-CC-Date=20261226T232907Z&HW-CC-Expire=31536000000&HW-CC-Sign=77DD99F7A2A3B8E03D007BA65A17059C5F45C491675722E60300FA7741724E61)
 
-点击自定义后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/dMikvd_lQIuCf7vQS8OPuw/zh-cn_image_0000002812586278.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=995B42ABB17C15ED2D7A26F209DE7E01E111D72F80D5B4CFC6870EDFA65E8986)，可自定义推送消息报表展示的表格列，默认展示的表格列有：日期、消息类型、请求量、发送量、到达量、显示量、点击量、到达率（%）、点击率（%）、沉默设备丢弃、应用被卸载、无效TOKEN、通知关闭。全选可展示全部表格列，重置则恢复默认表格列。
+点击自定义后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/NvDIEIQUQKubGMNvMGy1hA/zh-cn_image_0000002815579260.png?HW-CC-KV=V1&HW-CC-Date=20261226T232907Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B51545B45A8AFFC27E0ECB02D45A164A32A528193F3AEDE01A699943916E8B2)，可自定义推送消息报表展示的表格列，默认展示的表格列有：日期、消息类型、请求量、发送量、到达量、显示量、点击量、到达率（%）、点击率（%）、沉默设备丢弃、应用被卸载、无效TOKEN、通知关闭。全选可展示全部表格列，重置则恢复默认表格列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/VNh6bn0fQM2wegK5iFmcEQ/zh-cn_image_0000002812746282.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=636F3923E02552B78904222DC6BD46AA70FB0A238EEFB712034418F89E0C8170)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/dB-I1JCiT7GuAYmcMUF1GA/zh-cn_image_0000002843859003.png?HW-CC-KV=V1&HW-CC-Date=20261226T232907Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAE2E9731839731CE0BF2A914B3A8D451251CBD4F2343A7BEF6A01C179AC4AF9)
 
 报表数据条目说明：
 
@@ -54,7 +54,7 @@ content_hash: sha256:7f3712b8c7fd7f53dfadfdaf9c31d07f67703de4390a0b17fb5fda0d7a2
 
 您可以查看推送用户的详情，根据时间维度查看活跃用户、新增用户和总用户的统计数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/wB1RctQVTNq7DNBA9Jhf4w/zh-cn_image_0000002840746125.png?HW-CC-KV=V1&HW-CC-Date=20261225T000040Z&HW-CC-Expire=31536000000&HW-CC-Sign=F263D25DFCCBA8474F8A1A8961C06103FF3DD0B0F4A134D4E73F56F601D6A4CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/4UW98j1YT0OqLME8IuXJnQ/zh-cn_image_0000002843779023.png?HW-CC-KV=V1&HW-CC-Date=20261226T232907Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7E010B12D03C03A214BFE63C05D8C7FBFD7885EA2A5A99720C53982E88FD13C)
 
 报表数据条目说明：
 

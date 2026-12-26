@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-grid-el
 title: Grid网格元素拖拽
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 列表与网格 > Grid网格元素拖拽
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:21+08:00
+scraped_at: 2026-12-27T07:27:46+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:de8e100d7ead4cbe027b1849e69cb1dfd5b31e67dce4f176035248ecbc767189
+content_hash: sha256:725c2951bd5fbe899769ee886c7f34fc1615bbc6d59ad36032460b9f8d48f6be
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ Grid网格元素拖拽交换功能在应用中经常会被使用，如当编辑�
 
 Grid网格布局一般由[Grid](../harmonyos-references/ts-container-grid.md)容器组件和子组件[GridItem](../harmonyos-references/ts-container-griditem.md)构建组成，Grid用于设置网格布局相关参数，GridItem定义子组件相关特征。网格布局中含有网格元素，当给Grid容器组件设置[editMode](../harmonyos-references/ts-container-grid.md#editmode8)属性为true时，可开启Grid组件的编辑模式。首先，开启编辑模式。然后，给[GridItem](../harmonyos-references/ts-container-griditem.md)组件绑定长按（[LongPressGesture](../harmonyos-references/ts-basic-gestures-longpressgesture.md)）、拖拽（[PanGesture](../harmonyos-references/ts-basic-gestures-pangesture.md)）等手势。最后，需要添加动画属性[animateTo](../harmonyos-references/arkts-apis-uicontext-uicontext.md#animateto)，并设置相应的动画效果。最终，呈现出网格元素拖拽交换的动效过程，如下示意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/iZxr3ixrTziN9zunqEdffA/zh-cn_image_0000002812744602.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2D32751FA1B8BB63C3AE3E613E69D4087F5BC720146683D58A6536054BE6388)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/FZEd-vlKRQm7W0SMFi-rwQ/zh-cn_image_0000002815737554.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=E628ED195233B92115628B15322C6A46D565D63D651575BFED60B26D2A01D008)
 
 ## 实现原理
 
@@ -46,7 +46,7 @@ Grid组件当前支持GridItem拖拽动画，通过给Grid容器组件设置[sup
 
 示意效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/IVtY0StPRCyFtWrF3MUSVw/zh-cn_image_0000002840744447.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=344A3169335B46B5CFA7C5251C89DEC0E4A4571E965C54679BFBF2D3D6817D1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/pWWTR9k8Qge_PV6z8gFh2A/zh-cn_image_0000002815577584.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=99883282CF607AE7EE65DFD3B4F84D3219009AEC1F098BBB24AFE88FDEC342D2)
 
 ### 开发步骤
 
@@ -110,7 +110,7 @@ Grid组件当前支持GridItem拖拽动画，通过给Grid容器组件设置[sup
 
 示意效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/szVKto8mRoGbbTRcMfqLsQ/zh-cn_image_0000002840624453.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE117FCAAD2213758F318C3407DC88F01999B73898F326ADB79A1317EC165E48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/fHWATY-mQMqHPgtPwNTXmQ/zh-cn_image_0000002843857327.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4DDD911BCFD9CF5CDFD707146A2327BF476A5EDA85496DDF54C1F0D24D91791)
 
 **说明** 
 
@@ -331,7 +331,7 @@ Grid组件当前支持GridItem拖拽动画，通过给Grid容器组件设置[sup
 
 示意效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/H08XXLsyR7WLK7NfMfwu_Q/zh-cn_image_0000002812584602.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5E900BD665CAFD749A746F48417A906D7C2F5CE7C4EF39809D84EC25108FD37)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Bmg2pHK9SECeHEipG65xxw/zh-cn_image_0000002843777345.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D50F5A622272995D06452FDE3E500D2E774DC86291DF982B5AC156B4573C209)
 
 ### 开发步骤
 
@@ -541,7 +541,7 @@ Grid组件当前支持GridItem拖拽动画，通过给Grid容器组件设置[sup
 
 示意效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/BAYGV619Sgq7lClhYj6L2w/zh-cn_image_0000002812744604.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=20C2C825DE72FA269286E1DCE701563E94A5BCFBC7711587380D1B4CEFA0844A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/qEfqNghSQEiMgcycKwTw9A/zh-cn_image_0000002815737556.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BA316F24D3635905E61F4857FDAE666322712E472E68B72294F2A6C418BC433)
 
 ### 开发步骤
 

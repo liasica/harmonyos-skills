@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口进行Date相关开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口进行Date相关开发
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:49+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b17f8f241aeff15dd34155ae287f98409e2ed241de0ae5f53508d513d2be80e4
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:69a6cd77454ba62ce37dff2e933432c57e204ce2f9aa4ad0fa5eab7e3f862883
 ---
 
 ## 简介
@@ -32,7 +32,7 @@ JavaScript Date对象在JavaScript中用于表示和操作日期和时间。它�
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)，本文仅展示接口对应C++相关代码。
 
-### OH\_JSVM\_CreateDate
+### OH\_JSVM\_CreateDate()
 
 创建一个表示给定毫秒数的Date对象。
 
@@ -90,7 +90,7 @@ const char *SRC_CALL_NATIVE = R"JS(createDate())JS";
 JSVM CreateDate success:Mon Jul 7 10:42:34 2025
 ```
 
-### OH\_JSVM\_GetDateValue
+### OH\_JSVM\_GetDateValue()
 
 获取给定JavaScript Date的时间值的Double基础类型值。
 
@@ -138,7 +138,7 @@ const char *SRC_CALL_NATIVE = R"JS(getDateValue(new Date(Date.now())))JS";
 JSVM GetDateValue success:Mon Jul 7 10:47:08 2025
 ```
 
-### OH\_JSVM\_IsDate
+### OH\_JSVM\_IsDate()
 
 判断一个JavaScript对象是否为Date类型对象。
 

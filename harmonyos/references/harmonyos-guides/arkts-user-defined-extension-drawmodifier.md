@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-user-de
 title: 自定义绘制修改器 (DrawModifier)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用自定义能力 > 自定义绘制 > 自定义绘制修改器 (DrawModifier)
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:25+08:00
+scraped_at: 2026-12-27T07:27:50+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:8fb148c9187ad7cf8d0d3ac1cf0b36af6d715d8ccf8fbfab58b16539d84b8489
+content_hash: sha256:7c9913f05faac669602d38751b0ff13390048882e7ef2f6c917b6fb9865cfff1
 ---
 
 ## 概述
@@ -33,7 +33,7 @@ declare class DrawModifier {
 
 DrawModifier可设置遮罩层前景（[drawOverlay](../harmonyos-references/ts-universal-attributes-draw-modifier.md#drawoverlay23)）、前景（[drawForeground](../harmonyos-references/ts-universal-attributes-draw-modifier.md#drawforeground20)）、内容前景（[drawFront](../harmonyos-references/ts-universal-attributes-draw-modifier.md#drawfront)）、内容（[drawContent](../harmonyos-references/ts-universal-attributes-draw-modifier.md#drawcontent)）和内容背景（[drawBehind](../harmonyos-references/ts-universal-attributes-draw-modifier.md#drawbehind)）的绘制方法，开发者需要重载这些方法，并通过[Canvas](arkts-drawing-customization-on-canvas.md)的接口进行自定义绘制。自定义绘制层级图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/MoYGANmdSgWABaLZ4LGLsQ/zh-cn_image_0000002812744938.png?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=021F02D2AB2F77B817CE5DF0BF805C69B15E45D223349AD309177CDC48C3AC68)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/6gsKMlojQzOZ2SD-Ne1vkA/zh-cn_image_0000002815737890.png?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC9B5E101F09B14E3555CBBAF0FA5F664D79883804299023D0F8F97AFA0819ED)
 
 DrawModifier还提供主动触发重绘的方法[invalidate](../harmonyos-references/ts-universal-attributes-draw-modifier.md#invalidate)，该接口开发者无需也无法重载，调用会触发所绑定组件的重绘。
 
@@ -250,7 +250,7 @@ struct DrawModifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/akbPksZeToO1zRoCotONww/zh-cn_image_0000002840744783.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=3101F684C884E95286CFFBDEAC9B0D83BBB471B4A5C7334BD29138CAE5DB605F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/R-ZcyAySTGixU_gWgxymPQ/zh-cn_image_0000002815577920.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=F86D3B3531121CD42708F5BE0841C4D999B5186D7674DCC33A9C6DA7A8BB93DB)
 
 ## 通过drawForeground进行自定义绘制
 
@@ -315,7 +315,7 @@ struct DrawModifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/ewnC8VTVRKS1MDVD6DVF4w/zh-cn_image_0000002840624791.png?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB91C4E3F35B16C48BEC5E80F901C8A6C00CD23FFAFF3484CB4248F502B8B192)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/x9KeWwhuROmu39MJpgX_jw/zh-cn_image_0000002843857663.png?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4102D968B5CE3AEBEE1F9ECA83BE8736E7425D4F34BC478F4A771377F2A088E)
 
 ## 调整自定义绘制Canvas的变换矩阵
 
@@ -438,4 +438,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/vkRpO8oZTpavle9IO1uhpQ/zh-cn_image_0000002812584938.png?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=20FC1A4A1B721C675051E90F495EFE18FFCFDC2795DA5A979B62B3144BD29C57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/mi8DMSxzSHOJ2LdbbP8Y5Q/zh-cn_image_0000002843777681.png?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=814EB36344D0EA416CAE112059806CDA3BAD4E3DB7A5A6E031ED9344143030B8)

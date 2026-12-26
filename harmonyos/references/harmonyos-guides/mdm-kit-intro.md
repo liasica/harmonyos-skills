@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/mdm-kit-intro
 title: MDM Kit简介
 breadcrumb: 指南 > 系统 > 基础功能 > MDM Kit（企业设备管理服务） > MDM Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:56+08:00
+scraped_at: 2026-12-27T07:28:22+08:00
 doc_updated_at: 2026-06-12
-content_hash: sha256:fe2be9d80e6a74cdad845f86d1a3570727687e96c79f14a6b81a1a382a8d233a
+content_hash: sha256:f8fa5f14fa5e1e6890cdbb8998f9fd9dc74dda2ce851e9a43a707a4dad05f425
 ---
 
 ## 业务介绍
@@ -21,7 +21,7 @@ MDM Kit（企业设备管理服务）为企业MDM（Mobile Device Management）�
 
 框架层和服务层提供了enterprise\_device\_management部件和enterprise\_device\_management\_ext部件，enterprise\_device\_management部件提供了设备管理应用程序框架和基本设备管理能力，enterprise\_device\_management\_ext部件为HarmonyOS NEXT设备提供扩展的企业设备管理能力。设备管理应用通过[EnterpriseAdminExtensionAbility](mdm-kit-admin.md)来调用MDM Kit中的接口，实现管理设备的意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/wqxqoIw9Td2gF-Wk5psfMw/zh-cn_image_0000002812585480.png?HW-CC-KV=V1&HW-CC-Date=20261224T235956Z&HW-CC-Expire=31536000000&HW-CC-Sign=84E7CC17D1C7526CE50F931B14CF7A922CC3D8EB4EFD2D452C15805506300668)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/KRuOC3lPQnWf6npJMQqqlg/zh-cn_image_0000002843778225.png?HW-CC-KV=V1&HW-CC-Date=20261226T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE2E4546D28BA084B5F5390B2D1DEE3004D28ACCBB1657DD3724FDFB6B454D00)
 
 ## 约束与限制
 

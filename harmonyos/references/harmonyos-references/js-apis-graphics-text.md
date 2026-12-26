@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-g
 title: "@ohos.graphics.text (文本模块)"
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.text (文本模块)
 category: harmonyos-references
-scraped_at: 2026-12-25T08:05:08+08:00
+scraped_at: 2026-12-27T07:32:52+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:bde474345f0814835a85cbaae68a5c76b621d92f535ebb207a6b144a1a21aea9
+content_hash: sha256:19bd9640139e4733b1adca089616eca634547229a86acdeaa300898c95ffc72e
 ---
 
 本模块提供一系列用于文本布局和字体管理的编程接口。文本布局相关的接口旨在提供高质量的排版，包括字符到字形的转换、字距调整、换行、对齐、文本测量等。字体管理接口提供字体注册、字体描述符、字体集管理等功能。
@@ -1636,13 +1636,13 @@ struct Index {
 | CENTER\_OF\_ROW\_BOX | 5 | 居中对齐。 |
 | FOLLOW\_PARAGRAPH20+ | 6 | 跟随文本排版对齐。 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/V8dKesCVTCCG8XLj4UvwtQ/zh-cn_image_0000002840628057.png?HW-CC-KV=V1&HW-CC-Date=20261225T000506Z&HW-CC-Expire=31536000000&HW-CC-Sign=96C0021186DD81B7FC74BC28383B6B1DCCEBBD6B952A8514CE7E41E0B4DAFCBD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/XtgXHLDySTuXIwTobyRtUg/zh-cn_image_0000002815741138.png?HW-CC-KV=V1&HW-CC-Date=20261226T233250Z&HW-CC-Expire=31536000000&HW-CC-Sign=F100EE04161E693C9BD0D5B6327C9C41E0520EA39A9F34FC8D5817097EFC96C5)
 
 **说明** 
 
 示意图展示了后三种对齐方式，前三种对齐方式在文本基线对齐方式上类似，比较位置是文本基线，即绿色线条部分。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Gvj1UF_3RKqg72dfPbMTtw/zh-cn_image_0000002812588198.png?HW-CC-KV=V1&HW-CC-Date=20261225T000506Z&HW-CC-Expire=31536000000&HW-CC-Sign=D588EAFA19E7C7C0C5F71A3EA01216E51A95ABBE22ACE417617AA9F873F91E8C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/AaEU8LJRSP-fFgx9goonAA/zh-cn_image_0000002815581168.png?HW-CC-KV=V1&HW-CC-Date=20261226T233250Z&HW-CC-Expire=31536000000&HW-CC-Sign=04424FFA24D81DB0F3510528E50A7C7513EC3E9BEF2D80FD1C7AA6B499E9CEFB)
 
 ## PlaceholderSpan
 
@@ -1839,7 +1839,7 @@ struct Index {
 
 示意图展示了点击按钮后layout接口示例代码的运行结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/pMMaOsCFT1WMxDPO8Z-74w/zh-cn_image_0000002812748202.png?HW-CC-KV=V1&HW-CC-Date=20261225T000506Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CEBD049071F4777496A2AD3E8D0A5449C05EDBDF60F5AA893B18E26A4F0CCCF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/DkNczgrETc2Y94gcu43Hig/zh-cn_image_0000002843860909.png?HW-CC-KV=V1&HW-CC-Date=20261226T233250Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1D7BBA59F60A528CC80463A204FE9D1433B05B7800CD8B28E5F87BF791D170A)
 
 ### layoutWithConstraints24+
 
@@ -3596,15 +3596,15 @@ struct Index {
 
 示意图展示文本行排版参数：width（包含左右空格的文本行宽度）、ascent（上升高度最高点）、descent（下降高度最低点）、leading（行间距）、top（当前行最高点）、baseline（字符基线）、bottom（当前行最低点）、next line top（下一行最高点）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/owSg8GEzRHydGIe9xXRX_w/zh-cn_image_0000002840748045.png?HW-CC-KV=V1&HW-CC-Date=20261225T000506Z&HW-CC-Expire=31536000000&HW-CC-Sign=C56D4049BEDB40E8C5E62A02CE2CABF6CBFD9EEF556B5EAC7D105DB905110C1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Xblac0dVRDG0hn-OknXs2w/zh-cn_image_0000002843780931.png?HW-CC-KV=V1&HW-CC-Date=20261226T233250Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5E6C4B9BAAA3C9EBA91CF862558550918CF8CA2B395E7007D2528BBA3F2B007)
 
 示意图展示了字符串为" a b "的排版边界。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/9Fv5T69YS1uXKvAe38PQMw/zh-cn_image_0000002840628059.png?HW-CC-KV=V1&HW-CC-Date=20261225T000506Z&HW-CC-Expire=31536000000&HW-CC-Sign=86DD988C1A51705D9E5D685F47AA45EF44A1438AA2A408B0B4CCA7BE6BFDA73D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/XsY66jmDQkWZivB96jbSvQ/zh-cn_image_0000002815741140.png?HW-CC-KV=V1&HW-CC-Date=20261226T233250Z&HW-CC-Expire=31536000000&HW-CC-Sign=30E2F12E1D1599975BC518F1C10077D264D10ABB84A4E4DC1BC366AB6108DE7F)
 
 示意图展示了字符串为"j"或"E"的排版边界。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/bKxCshzrS5KkVOkCUoZMCA/zh-cn_image_0000002812588200.png?HW-CC-KV=V1&HW-CC-Date=20261225T000506Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8AAFE27D74C4CECE5523D3B2035367AA08515B43B7CED34E455972457406BF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/AzUA_2dcS8u5aZbCCHVsbg/zh-cn_image_0000002815581170.png?HW-CC-KV=V1&HW-CC-Date=20261226T233250Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EBB9E95E124A202A1AF48FC8481C709970283A00E665A21C4661E057E19A762)
 
 ## CaretOffsetsCallback18+
 
@@ -3821,11 +3821,11 @@ getTypographicBounds(): TypographicBounds
 
 示意图展示了字符串为" a b "的排版边界。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Xg6D7lF2TIeUgBYkyEvWMw/zh-cn_image_0000002840628059.png?HW-CC-KV=V1&HW-CC-Date=20261225T000506Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAF299621BC49BB013D9E53ABF8F3FDA0C31D18091F335B76E2E4EAB4268D93F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/0fmGgzUKRDeflkcSvUZBZw/zh-cn_image_0000002815741140.png?HW-CC-KV=V1&HW-CC-Date=20261226T233250Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCEA7B149B317E903DD9491F0E954B5EE50CBC88C90501D2A880F5C747D2C1BD)
 
 示意图展示了字符串为"j"或"E"的排版边界。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/2njkjpPdQ06hDk71tUs4Cw/zh-cn_image_0000002812588200.png?HW-CC-KV=V1&HW-CC-Date=20261225T000506Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7CEA8141900011547722108AA4DC71F127AB35FC17512F38E402E8E66E08424)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/wthssO05Q-qvkDr7IR8PLA/zh-cn_image_0000002815581170.png?HW-CC-KV=V1&HW-CC-Date=20261226T233250Z&HW-CC-Expire=31536000000&HW-CC-Sign=44324B4CDB6B96BB96E28F86E12DE6BD5317AFEE7F49599426848193FFFE5F89)
 
 **系统能力**：SystemCapability.Graphics.Drawing
 
@@ -3854,11 +3854,11 @@ getImageBounds(): common2D.Rect
 
 示意图展示了字符串为" a b "的图像边界。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/UY_OSoSBQTulqDqRorrzbA/zh-cn_image_0000002812748204.png?HW-CC-KV=V1&HW-CC-Date=20261225T000506Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFF2E2548D79D1E2C6654AC953A3001C96B1EABC087C5A03CEA70AEBBA0BB38A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/iIsQZDddQcuT0E_jy9nVXQ/zh-cn_image_0000002843860911.png?HW-CC-KV=V1&HW-CC-Date=20261226T233250Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8E498A6176C56F490C60F47AFCE39D116D086BEF09F79415B2A26A1C23D3DD5)
 
 示意图展示了字符串为"j"或"E"的图像边界。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/NtjlxIpLQ36mossTkuhq4Q/zh-cn_image_0000002840748047.png?HW-CC-KV=V1&HW-CC-Date=20261225T000506Z&HW-CC-Expire=31536000000&HW-CC-Sign=49B9439C8C298408061C5CB97AF2C6F8A9F6BB67F82CBF829E08AD67CE834F2E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/-0FFUCUsQ_CyBvlX4UVIug/zh-cn_image_0000002843780933.png?HW-CC-KV=V1&HW-CC-Date=20261226T233250Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A0344A24739547220A13F4FD058330508FD7CB73CBF503341A4ABEA63EC8AEB)
 
 **系统能力**：SystemCapability.Graphics.Drawing
 
@@ -4362,11 +4362,11 @@ getImageBounds(): common2D.Rect
 
 示意图展示了字符串为" a b "的图像边界。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/IKmalR_sTeSxJdcLo0bXnw/zh-cn_image_0000002812748204.png?HW-CC-KV=V1&HW-CC-Date=20261225T000506Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8FDB9FACCBB5C11D9D8B2BDD22DBA503D34A1A0B924ECB8BA787B5A887EBD49)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/5Uy-A5swSSikSVJ7dRd_dQ/zh-cn_image_0000002843860911.png?HW-CC-KV=V1&HW-CC-Date=20261226T233250Z&HW-CC-Expire=31536000000&HW-CC-Sign=63AA15A55EE3F6D5EE2B598EBCEC8708113B32EFCEFB7CFEDAACB5A118DD23C4)
 
 示意图展示了字符串为"j"或"E"的图像边界。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/cN_Dz5VYTO-z_Pl7HAWT8w/zh-cn_image_0000002840748047.png?HW-CC-KV=V1&HW-CC-Date=20261225T000506Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9DC310CEF81C66FF5D70921D264EEAD5FC0A7BFDE00FD33B9E24813153BB1ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Eg3__V4vQaG3_cdCr2vS3w/zh-cn_image_0000002843780933.png?HW-CC-KV=V1&HW-CC-Date=20261226T233250Z&HW-CC-Expire=31536000000&HW-CC-Sign=1310E3C995B03249C73D2271276F8DD897C06D464A46A9B42B5FF44534E77634)
 
 **系统能力**：SystemCapability.Graphics.Drawing
 
@@ -4394,11 +4394,11 @@ getTypographicBounds(): TypographicBounds
 
 示意图展示了字符串为" a b "的排版边界。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/4W6IuU-ZSK6YujYLUHNE5g/zh-cn_image_0000002840628059.png?HW-CC-KV=V1&HW-CC-Date=20261225T000506Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E549572474A4F35A24C5CDB4884EDD01054F7C174956D208FA4AC02D3B24244)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ojJuhnmUQbKBzm0B_UDp0g/zh-cn_image_0000002815741140.png?HW-CC-KV=V1&HW-CC-Date=20261226T233250Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5AA116B1231ECFFF2DC1C042140B85FB277EAA79A210624009E5C1B10CB7EAB)
 
 示意图展示了字符串为"j"或"E"的排版边界。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/DUkHyMrcSm6ZrVBHE9zpYw/zh-cn_image_0000002812588200.png?HW-CC-KV=V1&HW-CC-Date=20261225T000506Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FE28B3AA1CFF024D519E4E9CFD32F0AD32F539A137264286AA4353338069E5A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/xC4tNZG6T1C9VUI6OeUqrQ/zh-cn_image_0000002815581170.png?HW-CC-KV=V1&HW-CC-Date=20261226T233250Z&HW-CC-Expire=31536000000&HW-CC-Sign=0026B7305D084D34A9B4EAC96B3F7807275A3EEED35BEAFB51466687C9FB87DB)
 
 **系统能力**：SystemCapability.Graphics.Drawing
 
@@ -4563,15 +4563,15 @@ function numberToRGBA(colorNum: number): common2D.Color {
 
 alignment为CENTER，location为200，文本为"12/t345"：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/04FHykwPS4Cz8hgb44iruA/zh-cn_image_0000002840628061.png?HW-CC-KV=V1&HW-CC-Date=20261225T000506Z&HW-CC-Expire=31536000000&HW-CC-Sign=A04890B5C4DFBBABF31B15FE49EFACDDF27EE17000CA145AD15C68A9C44A0075)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/VDDzWCO2TW6cn-mJkYCCYg/zh-cn_image_0000002815741142.png?HW-CC-KV=V1&HW-CC-Date=20261226T233250Z&HW-CC-Expire=31536000000&HW-CC-Sign=3628C85CF065173A931AB60B3FE8E2CFC65CF08F2E1C532EF00C0D15D0A0C4C0)
 
 alignment为LEFT，location为100，文本为"abccccccccc/tdef"：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/zG4d7kxXTHKvmrJb-wS1Zw/zh-cn_image_0000002812588202.png?HW-CC-KV=V1&HW-CC-Date=20261225T000506Z&HW-CC-Expire=31536000000&HW-CC-Sign=45F23064AFEBF8A61D51AFD5D7B6464CC5885B996CD1BE9183144C49C9241BAE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/-M6pZeOMTDa_Y3_XW5aACw/zh-cn_image_0000002815581172.png?HW-CC-KV=V1&HW-CC-Date=20261226T233250Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AAC513B6683FE8D1672429DC89388263C22161217F073D8223BDEF682879A5A)
 
 alignment为RIGHT，location为100，文本为"aabcdef/tg hi/tjkl/tmno/tp qr"：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/srdK8L7tSHebaFfl_pS8ew/zh-cn_image_0000002812748206.png?HW-CC-KV=V1&HW-CC-Date=20261225T000506Z&HW-CC-Expire=31536000000&HW-CC-Sign=26407CAF7CCCA6FA268269482501083AD221DB44C4B5F0915B4664127ECFA42B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/AedVRENET4WTv4Lobvtlnw/zh-cn_image_0000002843860913.png?HW-CC-KV=V1&HW-CC-Date=20261226T233250Z&HW-CC-Expire=31536000000&HW-CC-Sign=195449EC0A7C3E718E388605C0E1BC3C7293413A9C2A3F3D459A8563454267F8)
 
 ## SystemFontType14+
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigat
 title: 选项卡 (Tabs)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 组件布局 > 构建布局 > 选项卡 (Tabs)
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:21+08:00
+scraped_at: 2026-12-27T07:27:45+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:306c76aa3bdc8e09076904e20d484ebb69b228b7cd3dea36e5faf3e70d419de5
+content_hash: sha256:72d3a85a88301f1a13c7257059fbe01c48f99724ed45d9cebeb2f6fc3251d9cc
 ---
 
 ## 概述
@@ -26,7 +26,7 @@ content_hash: sha256:306c76aa3bdc8e09076904e20d484ebb69b228b7cd3dea36e5faf3e70d4
 
 Tabs组件的页面组成包含两个部分，分别是[TabContent](../harmonyos-references/ts-container-tabcontent.md)和[TabBar](../harmonyos-references/ts-container-tabcontent.md#tabbar)。TabContent是内容页，tabBar是导航页签栏，页面结构如下图所示，根据不同的导航类型，布局会有区别，可以分为底部导航、顶部导航、侧边导航，其导航栏分别位于底部、顶部和侧边。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/TotBQs3tRf617yae7ANFRQ/zh-cn_image_0000002812744548.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=935477D57FFE16723C7CCC67BA4A65AB54F4CECE14E58CC5D3274A710A4024ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/xSDxVJfVTaazrqVnB7BS2g/zh-cn_image_0000002815737500.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=31E651A05A924E924E30A4EBE428B1CD781A696E302BF589D7AA1CA0D6C91D98)
 
 **说明** 
 
@@ -35,7 +35,7 @@ Tabs组件的页面组成包含两个部分，分别是[TabContent](../harmonyos
 
 Tabs使用花括号包裹TabContent，如图，其中TabContent显示相应的内容页。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/WLnoXdXwQ4KzJG3leVDsLA/zh-cn_image_0000002840744393.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=A367B30B68E6A7F2449BA72466658C7040AA511BAB86398BD437E9DE756E0DF0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/rzQPscFSSlyqz2xxFrNk0g/zh-cn_image_0000002815577530.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=28D31C22BE7FAF5629EDF394460243D1829F28D2EEF2EC920BD77991C72AE141)
 
 每一个TabContent对应的内容需要有一个页签，可以通过TabContent的tabBar属性进行配置。在如下TabContent组件上设置tabBar属性，可以设置其对应页签中的内容，tabBar作为内容的页签。
 
@@ -93,7 +93,7 @@ Tabs() {
 
 **图3** 底部导航栏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/zlUz24DQT5ylX-frY86JmQ/zh-cn_image_0000002840624399.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF7BA8EEBD2C84B9C6A70E40E85B3EF6C9DBB96763502452CE678C337A6CCF7D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/JJuTWl2sRYuhPcPvWXPscA/zh-cn_image_0000002843857273.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C2AADA8D17A3B0E76EEECD5BE2E0EC65F7ED0B2030C29BED3A13BC969AB1CF4)
 
 导航栏位置使用Tabs的[barPosition](../harmonyos-references/ts-container-tabs.md#tabsoptions15)属性进行设置。默认情况下，导航栏位于顶部，此时，barPosition为BarPosition.Start。设置为底部导航时，需要将barPosition设置为BarPosition.End。
 
@@ -112,7 +112,7 @@ Tabs({ barPosition: BarPosition.End }) {
 
 **图4** 顶部导航栏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/TdGZ4_e_R2Sf83CABTB8kg/zh-cn_image_0000002812584548.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CA03F37D9981B47A2C444A039DE07E798126636F1875C2686A03292CA1C315D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/k0834SieQbCKHW7gnxJxxA/zh-cn_image_0000002843777291.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=E49C1D6F38524258EE75C08EE99E821BE3CDE5720B7296DE48A3B4DB7E3F04AF)
 
 ```typescript
 Tabs({ barPosition: BarPosition.Start }) {
@@ -127,7 +127,7 @@ Tabs({ barPosition: BarPosition.Start }) {
 
 **图5** 侧边导航栏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/I_Mcoc0SS8mV36yjh0LIjg/zh-cn_image_0000002812744550.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D5665BE799B56D24BD18B04873212EB5D6C09054DE0FD3E774929747F780DFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/S9cG1TpaQ6uHK-RRtP5JIA/zh-cn_image_0000002815737502.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3BBF2631EE218356D9B76C967E1A8002B8CAC03F19635AA8E59BA06AB408722)
 
 实现侧边导航栏需要将Tabs的[vertical](../harmonyos-references/ts-container-tabs.md#vertical)属性设置为true，vertical默认值为false，表明内容页和导航栏垂直方向排列。
 
@@ -155,7 +155,7 @@ Tabs({ barPosition: BarPosition.Start }) {
 
 当页签数量不足，无法铺满屏幕宽度或高度，或者铺满后影响到UI美观时，Tabs提供了自定义导航条页签对齐方式的API。例如，在应用的二级导航中，如果页签较少，可以考虑将页签居左对齐。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/7z8Zgo_MTca6nw1-qvRbpw/zh-cn_image_0000002840744395.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB5664007A85B1D39BDB359CCCE5192B887A153E3C9DE39A13FB50E7D61F0275)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/NjlsGo2dS02mHL6TdKR1Sg/zh-cn_image_0000002815577532.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B8D5CB0EE0A5E1BB6386C3314C681EF63D62F06020CDBC5A05F8FF2BE84A553)
 
 **实现原理**
 
@@ -199,7 +199,7 @@ export default struct InTabsComponent {
 
 对于底部导航栏，通常用于应用主页面的功能区分。为了更好的用户体验，开发者通常会自定义页签样式。开发者可以使用Tabs组件提供的定制页签样式的API，将页签自定义为图标加文字标题的形式，并且在选中和非选中的状态下，提供不同的样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/4SAPFZSZT4GyycKBJTu6ww/zh-cn_image_0000002840624401.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BEF2F3275D628FBE6B29BEF43274E6E7D5862C779F0CE43C4455FABD5A4F07D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/EITgtTH-S6iPaYcgU598KQ/zh-cn_image_0000002843857275.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=11D5B758224C99827D2C1570C2E748A3AF7034C1CA6BD589C53B949C3AE8F247)
 
 **实现原理**
 
@@ -262,7 +262,7 @@ Tabs组件的[tabBar](../harmonyos-references/ts-container-tabcontent.md#tabbar)
 
 在一些二级导航栏页面中，二级页签的内容上方通常会放置一些banner位或其他优先级较高的内容，并且在向上滑动时会退出显示区域。为了提供更好的用户体验，建议在上划的过程中，导航条能够吸附在顶部，便于用户进行内容切换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/U81ASVyJRBCmYQhbysWJwg/zh-cn_image_0000002812584550.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FB31AFC1F987A291E7A5499590D1804A2327BA535CC6AF97B3E5CF57A7CF73A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/flODEGTrRxmQFCHpQdtaeg/zh-cn_image_0000002843777293.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA851922CED0CAF17B01BEA40685FAF224AC3FE4B53FBF6F63E0A988C29D4172)
 
 **实现原理**
 
@@ -330,7 +330,7 @@ Scroll() {
 
   底部导航栏覆盖在内容上方，并具有毛玻璃效果。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/z-YmfBgBQrKgjScKNwWo_Q/zh-cn_image_0000002812744552.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=3183A9571F0697A935CBBD1E52C19061C87A12BAEB7864B9404D721E32A4C8BF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/n9fGHjCnQBWIF6XYgxH8JA/zh-cn_image_0000002815737504.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=38CBB78BE920D24A37645D3388819A26CC406B09BBF961476A6D89E14117B25C)
 * 通过[barModifier](../harmonyos-references/ts-container-tabs.md#tabsoptions15)设置tabBar的clip属性，实现页签超出tabBar区域显示效果。详情请参见[示例15（页签超出TabBar区域显示）](../harmonyos-references/ts-container-tabs.md#示例15页签超出tabbar区域显示)。
 
   ```ts
@@ -365,7 +365,7 @@ Scroll() {
 
   底层导航栏图标可超出导航条范围。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/u8PDDhsYRGS2erIpyepvyw/zh-cn_image_0000002840744397.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6F1887D2D21DC97C7D719E920988F466FD82DD7814008F0DAD83D990D1EDC85)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/LXpkAMZnRo6sO3nzzKkRsQ/zh-cn_image_0000002815577534.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9FAD6AB9610D50A05E104F2956DC65EA1214FB4D7288DE371D014E58C91BA86)
 * 通过配置[fadingEdge](../harmonyos-references/ts-container-tabs.md#fadingedge10)(true)实现TabBar边缘渐隐。详情请参见[示例5（设置TabBar渐隐）](../harmonyos-references/ts-container-tabs.md#示例5设置tabbar渐隐)。
 
   ```ts
@@ -377,7 +377,7 @@ Scroll() {
 
   顶部导航栏页签靠近两侧会模糊化。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/711Y9eFvSy2z0X-kSAslAw/zh-cn_image_0000002840624403.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D3A1D62419D63A6C9EC1B8E3AACFADBFF6992A00F169C72BC3C96FFE0CC335F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/TpbHY6OASIaYLKaMtufG2g/zh-cn_image_0000002843857277.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5C2E1FF2FFB8F3B6641E8EB868C2818CFE0D7E8E7F566A65CD569A6B35ADBB9)
 * 通过TabsController的[setTabBarTranslate()](../harmonyos-references/ts-container-tabs.md#settabbartranslate13)、[setTabBarOpacity()](../harmonyos-references/ts-container-tabs.md#settabbaropacity13)方法可以设置TabBar偏移量及透明度。详情请参见[示例12（设置TabBar平移距离和不透明度）](../harmonyos-references/ts-container-tabs.md#示例12设置tabbar平移距离和不透明度)。
 
   ```ts
@@ -406,7 +406,7 @@ Scroll() {
 
   顶部导航栏位置向左下偏移，并且呈现半透明效果。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/_XLHQ7oERdKHBToHpNcsBg/zh-cn_image_0000002812584552.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=70D22C5C729592DA0FA0304E6B4638761424661060A1E5FF8DFBAC8CC09EE40D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/nCVGvVFxTx-fuDZ1fv80zQ/zh-cn_image_0000002843777295.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5C8514A56AC2FCE0D7D60978C62D887E9B31401C7CFF9095F5B493D1FFC929A)
 
 **说明** 
 
@@ -420,7 +420,7 @@ Tabs组件在用户交互方面提供了丰富的特性，其中与滑动动作�
 
 当内容分类较为固定且不具有拓展性时，例如底部导航内容分类一般固定，分类数量一般在3-5个，此时使用固定导航栏。固定导航栏不可滚动，无法被拖拽滚动，内容均分tabBar的宽度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/K5YSlkERT96WuPzM0SM4TQ/zh-cn_image_0000002812744554.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1851AEA5B8AED5DDFB5A78923F838239420BAB7A8D19F06563CBF5AEBDE52DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/ywO4Up3nT2-q6x61R8BUXA/zh-cn_image_0000002815737506.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=2886C38C7E81010D05F9CCEEBE1E722D7A92264F7F4964B9E1EE21D0915EDC52)
 
 Tabs的[barMode](../harmonyos-references/ts-container-tabs.md#barmode10)属性用于控制导航栏是否可以滚动，默认值为BarMode.Fixed。
 
@@ -436,13 +436,13 @@ Tabs({ barPosition: BarPosition.End }) {
 
 在应用开发中，开发者经常遇到多层Tabs嵌套使用的场景。如果父子Tabs组件均需滑动切换时，开发者需要对父子Tabs的滑动切换行为进行约束，以避免冲突。通常做法是，让滑动操作优先切换子Tabs页签，当子Tabs页签切换到最后一个后，再触发父Tabs的页签切换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/dIgIJPwuQYmcsoQWr-3cLQ/zh-cn_image_0000002840744399.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DAA6946A450E907C52507511DCEBBFC442B1E43F3B45F4C6A524046C66B44A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/B0XkZfooQ3q-TB5twlNUYg/zh-cn_image_0000002815577536.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=4220F694BA8F3ED37931933FD9FB3BA279865351F882847E5FF053ACC70922EC)
 
 **实现原理**
 
 可以通过[PanGesture](../harmonyos-references/ts-basic-gestures-pangesture.md)结合[TabsController](../harmonyos-references/ts-container-tabs.md#tabscontroller)的changeIndex()方法实现双层Tabs的切换。具体操作为：开启子Tabs的滑动切换功能，同时关闭父Tabs的滑动切换。在子Tabs的第一个或者最后一个页面上添加PanGesture事件处理函数，用于判断滑动方向，并根据滑动方向使用TabsController的changeIndex()方法切换到父Tabs的相应页签。这样一来，子Tabs的中间页签滑动时，仅会触发子Tabs页签的切换，而最后一个页签的滑动则会通过changeIndex()方法间接触发父Tabs页签的切换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/yT99Ts3QRF-lcBJ9OqxI5g/zh-cn_image_0000002840624405.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C9B4A66480849C280F22BECE42F9C9FB0BF5518F62041E9A10E9306BE93DFE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/t7q6CYJDQCyXdWN8FovZOw/zh-cn_image_0000002843857279.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0AC17BCCB5AF620AC021FF523FE95D1A5D1C6389368491D395195D27F97D08B)
 
 **开发步骤**
 
@@ -524,7 +524,7 @@ Tabs({ barPosition: BarPosition.End }) {
 
 可滚动页签栏通常设置在顶部或侧边导航栏，当内容分类较多，屏幕显示区域无法完全展示所有分类页签时，该页签栏允许用户通过滚动来访问隐藏的页签内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/UZG1nO6qRzuH8NxDAfIciw/zh-cn_image_0000002812584554.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FF449E39709038AB36C9CE7299F45D1B6B1E687006C9C3BCD1D9E8EA775B9BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/MJuqUv7EShCXpnuBO1hsew/zh-cn_image_0000002843777297.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB2193DFBB915BE6FB1FCF16C6C1D250CD70CD9691771D57A340B9051D6AA479)
 
 **实现原理**
 
@@ -600,7 +600,7 @@ build() {
 
 Tabs组件的TabContent默认在首次切换到该标签页时加载。如果TabContent中的内容或初始化逻辑较为复杂，加载速度较慢，则会影响标签页切换的流畅性，进而影响用户体验。此时，如果应用能在切换前预加载相应的标签页，将显著提升使用流畅度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/emUbTQ7dR7ieqbe1wQiM5w/zh-cn_image_0000002812744556.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5FBFFCF578D7C6555A26494C3D47844409FD4312FE22C4F444DE1758E8C7566)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/dS-LJU06QOOpCcg-LVEsvw/zh-cn_image_0000002815737508.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C734219E8D9A05EB40B6BADED3A1B627301F67B1C22080A7FF513949B5AA741)
 
 **实现原理**
 
@@ -647,7 +647,7 @@ export default struct InTabsComponent {
 
 在不使用自定义导航栏时，默认的Tabs会实现切换逻辑。在使用了自定义导航栏后，默认的Tabs仅实现滑动内容页和点击页签时内容页的切换逻辑，页签切换逻辑需要自行实现。即用户滑动内容页和点击页签时，页签栏需要同步切换至内容页对应的页签。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/oWt-BiBqRBKk1dD_qW35gA/zh-cn_image_0000002840744401.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C5B77D8CDD9D9613C5B5802AC7D6814AC718E9E569D695A30BC15D64F6724B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/aFZICQ9HS5afXI-5d_GkJw/zh-cn_image_0000002815577538.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B1BBAE8196DEA2574E267B6D473A083BB917D3F8AF8A42E9F1E2ADE2EA51F77)
 
 从API version 18开始，支持使用Tabs提供的[onSelected](../harmonyos-references/ts-container-tabs.md#onselected18)事件方法，监听索引index的变化，并将选中元素的index值传递给selectIndex，实现页签的切换。
 
@@ -713,7 +713,7 @@ export struct ContentPageNoAndTabLinkage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/1tbI-lixS5SzXB9LICUFNA/zh-cn_image_0000002840624407.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=137ED07A582AFCA75EDF563A8EA7A47E2D223ABEC19AB5200F4BC110EEEDD296)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/YbP4LTvLR_uOli0XAXvKpw/zh-cn_image_0000002843857281.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=B97366F7C5064F6204FA45676DE980218F162401FE6B2130B9E0DFE4F858A4F5)
 
 若希望不滑动内容页和点击页签也能实现内容页和页签的切换，可以将currentIndex传给Tabs的index参数，通过改变currentIndex来实现跳转至指定索引值对应的TabContent内容。也可以使用[TabsController](../harmonyos-references/ts-container-tabs.md#tabscontroller)，TabsController是Tabs组件的控制器，用于控制Tabs组件进行内容页切换。通过TabsController的changeIndex方法来实现跳转至指定索引值对应的TabContent内容。
 
@@ -763,7 +763,7 @@ export struct ContentPageNoAndTabLinkage {
                 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/8_uPzDdLQgmL6F7rKKad1A/zh-cn_image_0000002812584556.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=886966E56AB8898A006D32BF3DA8D4314383C79D5EEA5D03CEBC6664C3438777)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/8Xa4_dXDSoOhXCW4nU1Isg/zh-cn_image_0000002843777299.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2CBD5D8E47710FA0BF6951C2AC2C2EB93260721EBF30DA6F53B3607DF77EFA2)
 
 开发者可以通过Tabs组件的[onContentWillChange](../harmonyos-references/ts-container-tabs.md#oncontentwillchange12)接口，设置自定义拦截回调函数。拦截回调函数在下一个页面即将展示时被调用，如果回调返回true，新页面可以展示；如果回调返回false，新页面不会展示，仍显示原来页面。
 
@@ -780,19 +780,19 @@ Tabs({ barPosition: BarPosition.End, index: this.currentIndex, controller: this.
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/p4YdB9zURG27G-T0cirHXQ/zh-cn_image_0000002812744558.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B69BD8AE7F861661107E7EC28CF48BF6D817CAD02F2FB6FE3B17BFDDAFEC1C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/N-3qx5vCRpeT9d960v4JBw/zh-cn_image_0000002815737510.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=148A71585D3FCF264F6F6FE97106C734DB3568E05F0BF09E1797BD214B7F9A22)
 
 ### 增删Tabs页签
 
 在日常的应用开发中，经常需要实现用户自定义选择频道的功能。通常，这些自定义选择的频道会通过Tabs组件来展示，因此需要动态地更新Tabs的页签。本示例设计了一对父子组件来演示这一功能。父组件负责显示页签及其内容，并在页签栏的最右侧设置一个“更多”按钮。点击此按钮会弹出一个窗口，供用户选择需要显示的页签。该弹窗内容由子组件提供，关闭弹窗后，父组件的页签将被更新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/8a1y_QD9SdylqsmDMw4UHw/zh-cn_image_0000002840744403.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=75729116DD7950F6D7CEC094E5CD6202AE13911D70E89BD4502CBD0368509856)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/V2JQX58kTLiZ7jFszzTFMw/zh-cn_image_0000002815577540.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDBA60DC695874924FA8B532BEE254A6EB851C0354BE3177D18BB398C71F144D)
 
 **实现原理**
 
 定义selectTabsViewModel对象，其中的数组allTabs表示所有可选择页签，数组selectedTabs表示选中的需要显示的页签，并通过[@Link](arkts-link.md)绑定到父组件InTabComponent和子组件SelectTabsComponent中。子组件SelectTabsComponent作为一个弹窗用于选择需要显示的页签。选择完成后，关闭弹窗并更新 selectTabsViewModel对象中的选中页签数组 selectedTabs，以触发父组件InTabComponent的页签更新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/f5U_MuRNS0eiSe6m51xJdA/zh-cn_image_0000002840624409.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=2435438548A1CD7001CD2127265047950754943E8AF1AE1E8B23D904822EC126)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/NdyM-wlbQp2m1f9YsubMvg/zh-cn_image_0000002843857283.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6A998BBCA4C2ECDE5CBB46A2DBA16CAE38A397BD56F178771D84C598EDBCD78)
 
 **开发步骤**
 
@@ -941,7 +941,7 @@ Tabs({ barPosition: BarPosition.End, index: this.currentIndex, controller: this.
 * TabsCacheMode枚举值为CACHE\_LATEST\_SWITCHED时，缓存当前显示的子组件和最近切换过的子组件。
 * 存在翻页动画时，从页面1直接切换到页面3，翻页动画会包含页面2，页面2也会被加载，如果此时页面2不在缓存范围内，页面切换完成后会立马释放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/ZEP3cR48SvOwTfHgDOUHPw/zh-cn_image_0000002812584558.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=93989155B78ED50D8DA23D60F7FF81FA65EDDDA3440CF5CE5BE89C4C99FF46E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/t0HhXdnfSA-hSsGS0UK5fw/zh-cn_image_0000002843777301.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=38F41DD79FE22E48E5141D1DC23512FB0587B2F35A99E6126D388CF3B837964F)
 
 ```typescript
 // 如需作为页面入口，请取消@Entry的注释并删除export关键字
@@ -1004,16 +1004,16 @@ struct MyComponent {
 
 1. 如图所示，使用默认翻页动画，CACHE\_BOTH\_SIDE模式，n设置为2，点击TabBar切换到yellow页，TabContent1~3被缓存。再切换到red页，TabContent1、2释放，TabContent3~5被缓存。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/ecWnVy16RWGxEFr1jUx8Tw/zh-cn_image_0000002812744560.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=D707014E67D04B1D3F094FAD44000DC769A0E2155266189C96800CA16583B838)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/EcwGnoPmQd6o9Le1jS5wsQ/zh-cn_image_0000002815737512.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0A7E974623870B7C0ACE63BF9631E1BD2AC229DE6C6A13374D85B1A6667682E)
 2. 如图所示，使用默认翻页动画，CACHE\_LATEST\_SWITCHED模式，n设置为2，点击TabBar切换到yellow页，TabContent1、3被缓存，TabContent2释放。再切换到red页，TabContent1、3、5被缓存，TabContent4释放。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/6ptY_OBXRAeIAuW9eRaOgA/zh-cn_image_0000002840744405.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EC88195CE49FCD6A1645F598E74C31AA6C1543F56AB8EF22BDFC51538D8CEB9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/c8R5mYGlRWKVMZ0xvAFjCQ/zh-cn_image_0000002815577542.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=427D6AD0C87794319CA04BCBBD35307971FCEAFB22888B9DBA8FCB6067718F00)
 3. 如图所示，关闭翻页动画，CACHE\_BOTH\_SIDE模式，n设置为2，点击TabBar切换到yellow页，TabContent1、3被缓存。再切换到red页，TabContent3、5被缓存，TabContent1释放。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/6kMX9JQ8QHihXaejgEfuzQ/zh-cn_image_0000002840624411.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F418E0C7B7BA3EC28982BFD471B1B7415B6B7A5E064C03C1DAA7054854A371D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/UDDjfOTqQBmBETHfwmUAaA/zh-cn_image_0000002843857285.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B60402C8FD149E3812DD7B4F671E634CF27C96A55692FEEE71E4D6107653484)
 4. 如图所示，关闭翻页动画，CACHE\_LATEST\_SWITCHED模式，n设置为2，点击TabBar切换到yellow页，TabContent1、3被缓存。再切换到red页，TabContent1、3、5被缓存。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/TIEof5PCT7GuoQbJjZJrDQ/zh-cn_image_0000002812584560.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=9487D8582B17550DAF1E549BB57A12A562A4CDB07FA5396BBBD007EA27466D3E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/PsgVp4UyTLGRZATXtGKO0Q/zh-cn_image_0000002843777303.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=83F0B751213E590C0E38CD4D8C229EF07196ED44F26309BB8CEDE2C1E1172F4B)
 
 ## Tabs切换动效
 
@@ -1021,13 +1021,13 @@ struct MyComponent {
 
 Tabs 自带的页签切换动画为平移动画。若开发者需实现更高级的动画效果，可通过Tabs提供的API实现自定义动画。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Fi0eshdRRG-2fXfBYJ7C3Q/zh-cn_image_0000002812744562.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF4AD236CFA53A70F4CFA833E93138183FB6345D96810C26501939F303FB371B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/k_Tdej1kTsq-Q8vYzl7rbA/zh-cn_image_0000002815737514.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B6185A8DAE1C6601BEF2E4BAC379E7ED54BC538F5B474FFF0CF80BB48A32888)
 
 **实现原理**
 
 使用[customContentTransition](../harmonyos-references/ts-container-tabs.md#customcontenttransition11)()函数来自定义Tabs页面的切换动画。本场景采用属性动画实现，开发者可以定义由@State修饰的可动画属性，并在build()方法中将这些属性绑定到对应的页签上。这里，淡入淡出动画选用了TabContent的尺寸属性scale和透明度属性opacity作为生成动画属性。然后，在[customContentTransition](../harmonyos-references/ts-container-tabs.md#customcontenttransition11)()函数中，设置动画的起始帧和结束帧对应的可动画属性值，系统将自动补全中间帧从而生成动画。关于属性动画详情可参考：[实现属性动画](arkts-attribute-animation-apis.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/qk6Li7Q9S0G0RpWri0zgDQ/zh-cn_image_0000002840744407.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=D88DB21B3AA1D9BAD0BDCF8D47F04C0444E3C4348A1038D7B235139F44503E98)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/ZBM4ta2wQ8S1t0HiOkvkoQ/zh-cn_image_0000002815577544.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=A025D3F6603DE5ACA3502F11A40090E4549716E3B5B30F2BD392BB20236BD022)
 
 **说明** 
 
@@ -1127,7 +1127,7 @@ Tabs 自带的页签切换动画为平移动画。若开发者需实现更高级
 
 在自定义页签样式中，页签的选中和非选中状态显示样式不同时，页签的样式依赖于Tabs组件的切换动作。这种情况下，需要实现Tabs页签的联动，页签切换时，页签样式自动变更。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/kntq7vqiRQm2TPhRRS8Qdw/zh-cn_image_0000002840624413.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1512354F89CDDF5D15B7383C06DA04D231A526C689209320E38B92A37590117)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/04Nm_h4-Qi-t6moMbhEnAw/zh-cn_image_0000002843857287.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE1175CBC1CF28DFEA47934816D2A081A027A68ED51F08CBEED60DA8C65E789D)
 
 **实现原理**
 
@@ -1183,7 +1183,7 @@ export default struct OutTabsComponent {
 
 弹窗只适用于底部页签[BottomTabBarStyle](../harmonyos-references/ts-container-tabcontent.md#bottomtabbarstyle9)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/gNFRrxVIR_C1_uqTR57eJA/zh-cn_image_0000002812584562.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAB25E809B0913E452609EDAA119EE4EC909EF2FF276DF70F8CA82FDDC012C79)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/5lHhpK-qTm6H_KJX92fToQ/zh-cn_image_0000002843777305.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=E64D3BA2FB16CECB41ACFA4CA0B165073F4C792997897F46EF85C1C29539651D)
 
 ```typescript
 // 如需作为页面入口，请取消@Entry的注释并删除export关键字
@@ -1229,7 +1229,7 @@ export struct AgeFriendlyTabs {
 
 Tabs页面不支持懒加载。 若要实现页面懒加载效果，可以通过自定义TabBar与[Swiper](arkts-layout-development-create-looping.md)组件结合[LazyForEach](arkts-rendering-control-lazyforeach.md)来实现页面的懒加载和释放。在使用Tabs组件时，仅保留TabBar，TabContent部分留空，用Swiper组件替代TabContent以显示内容。定义一个数值属性currentIndex，利用[TabsController](../harmonyos-references/ts-container-tabs.md#tabscontroller)、[SwiperController](../harmonyos-references/ts-container-swiper.md#swipercontroller)及onchange函数，使其同时绑定Tabs组件和Swiper组件，从而实现联动。这是因为Swiper组件内支持LazyForEach组件，而原生Tabs组件不支持。在Swiper中利用LazyForEach显示内容，以实现Tabs的懒加载效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/_AXWVQflQOyniAtiEvpZ1Q/zh-cn_image_0000002812744564.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=343A08017568C3795C0CFD73DC88A6FC9422E723A8C2137929702139F1C879D7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/s7zlEMPXSC-_JIL-aoCY1A/zh-cn_image_0000002815737516.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=F326BD9E2FEF4FB2B90E5E9F57444434EC9E3BD0AF1DDA4E20A0D8FBA2CB6126)
 
 详情请参见[页面懒加载和释放](../harmonyos-references/ts-container-tabs.md#示例13页面懒加载和释放)。
 

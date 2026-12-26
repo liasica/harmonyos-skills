@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/onlineauthent
 title: DID分布式数字身份
 breadcrumb: 指南 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > DID分布式数字身份
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:46+08:00
+scraped_at: 2026-12-27T07:28:12+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:2038ffb325d804121dd0955d157912d6c62cd17bf5cec836e9e3bf3a4ce90d51
+content_hash: sha256:eca2f7b759267ed3bc1906ada7b914a2c1112c11ae86398f4cf96a5b6e7de5c1
 ---
 
 从API版本26.0.0开始，Online Authentication Kit（在线认证服务）新增数字身份特性，提供了基于DID（Decentralized Identifier，分布式数字身份）协议的分布式数字身份在移动端的能力。应用部署符合DID协议的服务器之后，结合移动端的数字身份能力，可实现跨平台互通互认的数字身份业务场景。数字身份服务主要提供了以下能力：
@@ -47,7 +47,7 @@ content_hash: sha256:2038ffb325d804121dd0955d157912d6c62cd17bf5cec836e9e3bf3a4ce
 
 应用需要为用户创建数字身份时，可以使用数字身份服务创建及使用与用户DID关联的密钥、导入用户DID文档等信息至设备。创建数字身份后，应用可基于用户DID标识为用户颁发凭证，并使用用户DID密钥对数据签名授权。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/jopeB1lOT4az0SM4iS2oow/zh-cn_image_0000002812745408.png?HW-CC-KV=V1&HW-CC-Date=20261224T235946Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4AC4A97416A16E0E669D641ADD03941F4C6A68D9BA47DF64447734F52EC1B1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/AKXQlJAeSZyFq8V8tFT81w/zh-cn_image_0000002815738360.png?HW-CC-KV=V1&HW-CC-Date=20261226T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFCBB3896A35D25825200647B0FF70DB9D6DCB25858C1875BB0ADEC4D11031BD)
 
 流程说明：
 
@@ -61,7 +61,7 @@ content_hash: sha256:2038ffb325d804121dd0955d157912d6c62cd17bf5cec836e9e3bf3a4ce
 
 应用为用户颁发数字身份凭证（例如教师凭证等），可以使用数字身份服务将数字身份凭证导入至设备安全存储，用于后续便携出示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/zOkN_F59RwCSJvmFpyweEQ/zh-cn_image_0000002840745253.png?HW-CC-KV=V1&HW-CC-Date=20261224T235946Z&HW-CC-Expire=31536000000&HW-CC-Sign=807E3D847B6D4A699BCA929B4A17B3BD2D9C7E7C5D462445AAE6B817CD1FCDEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/99XgkpOhQVeJlE1UjLvJjw/zh-cn_image_0000002815578390.png?HW-CC-KV=V1&HW-CC-Date=20261226T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD14DC0F6C9AADC8E7E94A648EEB490CC55F54F9BC4ABA7CE6AA0A6D1753C7DE)
 
 流程说明：
 
@@ -73,7 +73,7 @@ content_hash: sha256:2038ffb325d804121dd0955d157912d6c62cd17bf5cec836e9e3bf3a4ce
 
 应用作为验证方，需要请求用户的数字身份凭证用于验证用户身份或者发放相应权益时，可以使用数字身份服务请求获取用户凭证，用户确认出示的凭证及披露的属性字段后，数字身份服务会将凭证出示到验证方应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/AqduLOPEQLuxghfR2uwXvA/zh-cn_image_0000002840625263.png?HW-CC-KV=V1&HW-CC-Date=20261224T235946Z&HW-CC-Expire=31536000000&HW-CC-Sign=96CBE89E748793D7EF3584291B5C8EC4DADD167FAB71F8CB8078D711DC0B6F35)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/3z2K2-N9SLqQg-_ysBVWxQ/zh-cn_image_0000002843858133.png?HW-CC-KV=V1&HW-CC-Date=20261226T232811Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD37B0AAF44EDCFF64CBB07621219D0CD49A465C1EA7E3D8C6BE4761AD556585)
 
 流程说明：
 

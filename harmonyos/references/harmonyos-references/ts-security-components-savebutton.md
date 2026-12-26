@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-securi
 title: SaveButton
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 安全 > SaveButton
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:28+08:00
+scraped_at: 2026-12-27T07:30:42+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:36521ec7fd32fdaf8d6aeb64ee6047bf7f7455c8e85e1549b373a9c1cc897dc3
+content_hash: sha256:4441107bcacc9ff982614925b40f3fe58853d1a2dcb3438b0d485a64ff7421d7
 ---
 
 安全控件的保存控件系统接口，适用于应用需要临时获取媒体库访问权限以保存图片或视频的场景，例如图片保存到相册、媒体内容导出等。
@@ -385,7 +385,7 @@ symbolRenderingStrategy(strategy: SymbolRenderingStrategy)
 
 不同渲染策略效果可参考以下示意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/H-PeFmXTST6XDc9s2Asg8g/zh-cn_image_0000002812587094.png?HW-CC-KV=V1&HW-CC-Date=20261225T000228Z&HW-CC-Expire=31536000000&HW-CC-Sign=D90BEB2C2C9BD93E7DC2648BAFEDF68216693E54FF82EFABC31349A80D311DBA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/TDe6-WU-QRS3KtelqcF3fA/zh-cn_image_0000002815580066.png?HW-CC-KV=V1&HW-CC-Date=20261226T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=F29E9581B47B6FDA90A578FFC1B6B4FF608ACA485FF810474F8B636822731FE1)
 
 ## 事件
 
@@ -486,7 +486,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/jZMF0GWjQNiWAA57onAREQ/zh-cn_image_0000002812587350.png?HW-CC-KV=V1&HW-CC-Date=20261225T000228Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A5AE0EBD59820F7DD7B0AE21CBCAC886FE45C8AC88715D65244329540CE5E66)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/gakIGQ3pT5yxrUTtuiLdOg/zh-cn_image_0000002815580318.png?HW-CC-KV=V1&HW-CC-Date=20261226T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E68209CCFE0CB3C555FF4AAAF2BCD89732DC0A62127141642EB8E134C2E557D)
 
 ## 示例2
 
@@ -561,7 +561,7 @@ struct SetIcon {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/1qK31a5LS8iw2kKfCp5hFw/zh-cn_image_0000002812747354.png?HW-CC-KV=V1&HW-CC-Date=20261225T000228Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AFE65974D55239F3A259F8E528E4FB63EE4A5DC0F44A82D63747A7282471A02)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/HzCcM5lMRHyT1RO-z8wymg/zh-cn_image_0000002843860061.png?HW-CC-KV=V1&HW-CC-Date=20261226T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DFEE8722C490575D9B5699F14D2DBD00CBBCA68E7176716181E5AED8BFB7D44)
 
 ## 示例3
 
@@ -625,4 +625,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/sleRaY0gQbufjsrD1Aiwdg/zh-cn_image_0000002840747197.jpeg?HW-CC-KV=V1&HW-CC-Date=20261225T000228Z&HW-CC-Expire=31536000000&HW-CC-Sign=59D5DEF3E3CFDE19DA9DCB3D91A15FD11DF5CBBDC2BB3159E4D354B585CA9CAB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/JLHiggfITdul4g5VwQRO1w/zh-cn_image_0000002843780081.jpeg?HW-CC-KV=V1&HW-CC-Date=20261226T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=9736435A02545CE3EE0344EA5CD54E7CF6CFAE9DCB7496787434BF90347A4EF2)

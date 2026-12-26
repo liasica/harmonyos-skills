@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/start-finance
 title: 拉起金融类应用（startAbilityByType）
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用间跳转 > 拉起指定类型的应用 > 拉起金融类应用（startAbilityByType）
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:09+08:00
+scraped_at: 2026-12-27T07:27:34+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:420813ad2c3a3d458b3d1cae297760ab15d5fa2c37d69ddf01171ba33bc3cffb
+content_hash: sha256:31a699c01b48deae86d2b9f717e9b7b68fd1a2e6f4eb57181acade64743339c6
 ---
 
 本章节介绍如何拉起金融类应用扩展面板。
@@ -74,7 +74,7 @@ startAbilityByType接口中type字段为finance，对应的wantParam参数：
 
    效果示例图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/NeJRFE55Siuz8ULwAwdyVw/zh-cn_image_0000002840743973.png?HW-CC-KV=V1&HW-CC-Date=20261224T235909Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2147FE902C1B488C6294E79542D7ACA5DC90B65D69DB0E65A1DC3282912CD26)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/c3D3u1C5T1il2npOO1-mmw/zh-cn_image_0000002843776871.png?HW-CC-KV=V1&HW-CC-Date=20261226T232734Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F79216C02A419B141FF0962EE2ACBA33812AED4262722AA13CCC4F81439D98E)
 
 ## 目标方开发步骤
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-blur-stutt
 title: 模糊卡顿问题定位与指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 动画效果 > 模糊 > 模糊卡顿问题定位与指导
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:24+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:ab100fb9b91f53cbb5d7995f897529c7b3cff443a4872f1e331eec8974259402
+scraped_at: 2026-12-27T07:27:49+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:cd8e198806d5d3751b1ee2a1f77a35da4b884ed4a2c08cbba5f47cb2cf28ddc6
 ---
 
 ## 概述
@@ -19,10 +19,10 @@ content_hash: sha256:ab100fb9b91f53cbb5d7995f897529c7b3cff443a4872f1e331eec89742
 1. 在DevEco Studio中启动AppAnalyzer工具，详细请参见[AppAnalyzer](../best-practices/bpta-performance-detection.md#section135451444171)。
 2. 默认选择场景化体检，点击任一手动性能体检项（页面间转场、页面内转场、页面滑动）即可进入对应体检界面。本文以“手动性能页面间转场体检”为例进行说明。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/c-SAJwCWRWuvs8f6BSAivQ/zh-cn_image_0000002840744743.png?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAF587D2D457DAAF706E45D991EB3441D0815681D992F771916D18B5FAAB3F94)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/069AZMvYRPaRe6tRmWFpjA/zh-cn_image_0000002815577880.png?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=75274B50CE15726AE0208AF70DB6418AEAA86DE70F45F16FE0747A388E7741DA)
 3. 完成体检后，打开体检报告并点击展开“转场卡顿率”部分。如果检测结果显示黄色或红色警告，且提示“可能故障原因”为“动态模糊绘制丢帧诊断”，则表明存在图像模糊性能问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/ZAhR5m89SSehtCCevuGtdg/zh-cn_image_0000002840624751.png?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=56BB08A8B9BF8E8121D526D53B345EA2107DC2DAEB23930DF36945C3AB0D6AEA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/DLc0E7yDSU-RwLzBQ8hyHQ/zh-cn_image_0000002843857623.png?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AECAD165F9B1592CFA6083386EEAC3BC9C1F94C52A150CAE447FD75A00D3B62)
 
 在检测出的图像模糊报告中，若“可能故障原因”为“动态模糊绘制丢帧诊断”，可参考以下两点建议进行优化：
 
@@ -35,7 +35,7 @@ content_hash: sha256:ab100fb9b91f53cbb5d7995f897529c7b3cff443a4872f1e331eec89742
 
 在使用动态模糊对图片组件进行处理时，若检测结果异常，动态模糊绘制过程中出现丢帧情况。建议改用静态模糊，以优化图片模糊性能。动态模糊与静态模糊的概念及使用场景，请参阅相关文档：[使用场景](ui-dynamic-vs-static-blur-examples.md#使用场景)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/6ooHL1AqRdujqrrX7u8Erg/zh-cn_image_0000002812584898.png?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=C08D70915253F959299A14A63C4900DE82FE91D5EE1A8485A3D3C0483F7D034D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/P2YBLIPyRuSXhHOGTJsAeA/zh-cn_image_0000002843777641.png?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF5E5338D60DF4BE3E84B5CBBF0EF60E4DB7AEFD53E3BF66A4B16FD756C04498)
 
 例如，从检测报告中的可能故障原因中，点击组件所在源码文件，可跳转定位至TestStructPage.ets页面中的Column组件处。在示例代码中，使用了[blur](../harmonyos-references/ts-universal-attributes-image-effect.md#blur)动态模糊API对图片组件进行模糊处理，导致在检测中总耗时过长和丢帧。
 
@@ -188,7 +188,7 @@ export struct StaticBlur {
 
 在对非图片组件（如Text组件）或不适用静态模糊的场景（如Gif动图）使用模糊时，若检测结果显示动态模糊绘制时出现丢帧异常，可以考虑缩小模糊半径，以优化图片模糊性能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/b4fnPPBBSh27DWDDtOLOMg/zh-cn_image_0000002812744900.png?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B3FDA5028D8711F88586BE5044B24B907DB5233EAAF88CFAA05B617C9BF9C4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/vhIoqBuPTzmn7n52VmRlYA/zh-cn_image_0000002815737852.png?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=281E49390A39BDD3BAE49D9712C0B34D6C38FCEBC1BB90B94059DCBBD7DB0F65)
 
 例如，从检测报告中可能故障原因中，点击组件所在源码文件，可跳转定位至ReduceBlurRadius.ets页面中的Text组件处。在示例代码中，使用了[backdropBlur()](../harmonyos-references/ts-universal-attributes-background.md#backdropblur)对Text组件进行背景模糊，其模糊半径为2。
 

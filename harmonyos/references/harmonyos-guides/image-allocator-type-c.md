@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-allocat
 title: 图片解码内存优化(C/C++)
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(C/C++) > 图片解码 > 图片解码内存优化(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:15+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:78731f66b1e1e0d721a4a37a04fcf792cfcccc3e0a8bda43dc3475f71d74c940
+scraped_at: 2026-12-27T07:28:38+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:863098b40aa730ab092b0423d7304733ec7c494fe830d53b418a0c1771ac664e
 ---
 
 应用在进行图片解码操作时，需要申请对应内存。内存占用的大小与内存分配类型和像素格式密切相关。当前指导将介绍不同的内存类型、像素格式，以及如何组合使用以达到最优的解码性能。
@@ -77,7 +77,7 @@ stride（步幅）描述了图片在内存中每一行像素数据的存储宽�
 
   stride的值可以通过[OH\_PixelmapNative\_GetImageInfo](../harmonyos-references/capi-pixelmap-native-h.md#oh_pixelmapnative_getimageinfo)接口获取。
 
-1. 调用[OH\_PixelmapNative\_GetImageInfo](../harmonyos-references/capi-pixelmap-native-h.md#oh_pixelmapnative_getimageinfo)方法，获取 OH\_Pixelmap\_ImageInfo对象。
+1. 调用[OH\_PixelmapNative\_GetImageInfo](../harmonyos-references/capi-pixelmap-native-h.md#oh_pixelmapnative_getimageinfo)方法，获取OH\_Pixelmap\_ImageInfo对象。
 2. 调用[OH\_PixelmapImageInfo\_GetRowStride](../harmonyos-references/capi-pixelmap-native-h.md#oh_pixelmapimageinfo_getrowstride)方法，获取stride的值。
 
 C API 获取和操作stride示例代码如下。在使用下面的示例代码之前，开发者需要打开native工程的src/main/cpp/CMakeLists.txt，在target\_link\_libraries依赖中添加libimage\_source.so以及日志依赖libhilog\_ndk.z.so。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-popup-c
 title: 弹窗组件常见问题
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发调试调优 > UI开发常见问题 > 弹窗组件常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:29+08:00
+scraped_at: 2026-12-27T07:27:54+08:00
 doc_updated_at: 2026-12-24
-content_hash: sha256:dd3553d7033e78023a66b16cec88fe023e00b87d0c77d33566ee3abcf909fa8c
+content_hash: sha256:aa8812aa96bac52a0e286ec5a69e1be03037386e361b279038751cbba1f75ed2
 ---
 
 本文档介绍弹窗组件的常见问题并提供参考。
@@ -20,7 +20,7 @@ content_hash: sha256:dd3553d7033e78023a66b16cec88fe023e00b87d0c77d33566ee3abcf90
 
 Popup气泡的默认显示区域是绑定组件以外的窗口区域（如下图所示），框架内部会根据可用空间自动调整气泡位置，而非严格按照开发者设置的placement位置显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/PEgxa6sVSrmF55R9qWw7qQ/zh-cn_image_0000002812585084.png?HW-CC-KV=V1&HW-CC-Date=20261224T235929Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4C8A3C40D5F51BCAF8DC6F3444EFE0B170474D660149A78EE2C95CD03583881)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/wfHY7PnkSKGVtELSXCysCA/zh-cn_image_0000002843777827.png?HW-CC-KV=V1&HW-CC-Date=20261226T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=5204B5AE6266AC24FA6A6D9C5029597789EB1DC49C811B6EE5937CC7CF5D5875)
 
 Popup气泡优先在开发者设置的placement位置显示，当空间不足时会按以下策略自动避让：
 

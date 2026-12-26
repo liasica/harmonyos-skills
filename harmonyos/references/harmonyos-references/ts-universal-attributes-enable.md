@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 禁用控制
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 交互属性 > 禁用控制
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:11+08:00
+scraped_at: 2026-12-27T07:30:29+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:73f9abdf5cccbe2f637cb30afd84d4fe3aab7a343652cc3452c8ba8ba3fe0e80
+content_hash: sha256:9721fd0440c0104cac3720307acaf4dd8453a88ef2e5c53dc3067dcdc5aaec07
 ---
 
 禁用控制用于设置组件是否可交互。组件可交互状态下可以响应[点击事件](ts-universal-events-click.md)、[触摸事件](ts-universal-events-touch.md)、[拖拽事件](ts-universal-events-drag-drop.md)、[按键事件](ts-universal-events-key.md)、[焦点事件](ts-universal-focus-event.md)、[鼠标事件](ts-universal-mouse-key.md)、[轴事件](ts-universal-events-axis.md)、[悬浮事件](ts-universal-events-hover.md)、[无障碍悬浮事件](ts-universal-accessibility-hover-event.md)、[手势事件](ts-gesture-settings.md)、[焦点轴事件](ts-universal-events-focus-axis.md)和[表冠事件](ts-universal-events-crown.md)；组件不可交互状态下不响应上述操作，适用于需要临时阻止用户交互的场景。
@@ -61,4 +61,4 @@ struct EnabledExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/4_l0_n5nSTqv0p9x-x85fg/zh-cn_image_0000002812746754.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000211Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F3D1B1EEB037AFE44C87655E5F3E52E8315B2214D309647C503784936B56F8E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/tDF_ivY7QaCs9XYV_9yaLA/zh-cn_image_0000002843859471.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233029Z&HW-CC-Expire=31536000000&HW-CC-Sign=23EFE3B2E74B566B43BF38E270182F53A404BB02AFDB4BE11324C27D2952D362)

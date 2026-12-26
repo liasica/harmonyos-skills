@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-longque-j
 title: Longque-JS-API使用指导
 breadcrumb: 指南 > NDK开发 > 代码开发 > Longque-JS-API > Longque-JS-API使用指导
 category: harmonyos-guides
-scraped_at: 2026-09-02T15:00:17+08:00
-doc_updated_at: 2026-03-09
-content_hash: sha256:9ccf52db43c83bf1ae94cac20fa520446d0e04bc5e09c096892dcb2ad20dd239
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:f2ee4dd29edc13284bf7811319025fe79a02f9de9db9e73be52aa305c97fcae9
 ---
 
 Longque JS API 由 Longque JS Engine 提供，适用于在 HarmonyOS 平台构建稳定、高性能的应用。所有 API 均位于 \_\_Longque\_\_ 对象下。接口的版本可通过 \_\_Longque\_\_.version 获得，开发者可使用该版本进行特性判断。
@@ -224,7 +224,7 @@ static const char *STR_TASK = R"JS(
     return obj;
   }
 
-  // 使用Longque JSVM API之后的代码
+  // 使用Longque JS API之后的代码
   function opt(underlying) {
     var delegate = __Longque__.createDelegate(
       underlying,
@@ -265,7 +265,7 @@ static const char *STR_TASK = R"JS(
     const n = 10000;
     // 测试原js代码的运行时间
     doTest('base', base, underlying, n);
-    // 测试使用Longque JSVM API之后的运行时间
+    // 测试使用Longque JS API之后的运行时间
     doTest('opt', opt, underlying, n);
   }
 

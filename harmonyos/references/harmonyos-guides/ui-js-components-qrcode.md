@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: qrcode开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 基础组件 > qrcode开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:28+08:00
+scraped_at: 2026-12-27T07:27:53+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:d5a3908bfabbc86583a05867461933d9884dc0a99cff0ba7ea958429ce9d214d
+content_hash: sha256:2a635e9408e45b21a5e3c12032cec43b0877aaeb79c1bbf72ab85e6a58655807
 ---
 
 生成并显示二维码，具体用法请参考[qrcode](../harmonyos-references/js-components-basic-qrcode.md)。
@@ -33,7 +33,7 @@ content_hash: sha256:d5a3908bfabbc86583a05867461933d9884dc0a99cff0ba7ea958429ce9
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/Z8tjmbEYRcSOPcPkzaD3_g/zh-cn_image_0000002812585044.png?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=57735238820212D5696BB8A04A7859DE8AB6A02038384ED89A261364BCB9A05E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/92nPB8AYSHG-V64GwzW1ow/zh-cn_image_0000002843777787.png?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=52797BB9DE09860182A5AAB5F805E9FE353097C8C99D8DC4E9904DC2752C968C)
 
 **说明** 
 
@@ -82,7 +82,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/izDg-LL7QmaGLqj9dOF73Q/zh-cn_image_0000002812745046.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAA70C8991763557458737693253D5CACA74667F644856D9E00817998DCFCEC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/-s0soKrmSoKciDy5NaB5tw/zh-cn_image_0000002815737998.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E626BBE7F7D20F79705278F4AD9125065860DC56FA131436A5DC880878DBD97)
 
 ## 设置样式
 
@@ -112,7 +112,7 @@ qrcode{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/qhj3PaSVRj24adDpupetiQ/zh-cn_image_0000002840744891.png?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=0696D704187C2ABB27C1EA71812F1FA024B774095EB8B9C2A9CF13029F60D4A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/rLIkNstES4aEIi87iUNIsA/zh-cn_image_0000002815578028.png?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E3B7F2A947824BAA23A9334B954E7BF304997174AD346EB229A6FB69D68C3AD)
 
 **说明** 
 
@@ -159,4 +159,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/wyAz0F6lSni5_iVoE_Mqqw/zh-cn_image_0000002840624899.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=906CA17960BDFFDC4366F566BC15073EDA2C03A4E9A0B452FA19BA95302AD9C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/ya1ytbnqS9SVbBK7LsCEtQ/zh-cn_image_0000002843857771.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=531CB89BF6F1A7D3F00F6871AF21B81ED008FEC18764D813115110E32A515F28)

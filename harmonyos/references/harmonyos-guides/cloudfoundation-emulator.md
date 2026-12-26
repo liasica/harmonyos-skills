@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 使用模拟器调试
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > 使用模拟器调试
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:27+08:00
+scraped_at: 2026-12-27T07:28:54+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:33b6853aff20a24c143286eb5d4a7d6402bc0a79ccccd744ed615e315da209a9
+content_hash: sha256:6ada61ac780806a0cfc00870c661a6befdfc1fca8c59d209b9048ec77fe3de27
 ---
 
 使用模拟器调试时，需在HarmonyOS 开发者中心云侧注册调试凭据，以保护应用/元服务对Cloud Foundation Kit的访问。在模拟器中启动应用/元服务时，开发者触发一次云函数、云数据库或云存储业务接口，该模拟器下会生成调试凭据并输出到日志；将生成的调试凭据注册到HarmonyOS 开发者中心云侧，即可在模拟器中调试应用/元服务。
@@ -27,7 +27,7 @@ content_hash: sha256:33b6853aff20a24c143286eb5d4a7d6402bc0a79ccccd744ed615e315da
       * 模拟器网络连接是否正常。
       * 应用是否使用了错误的签名方式。当前Cloud Foundation Kit支持[关联注册应用进行自动签名](ide-signing-auto.md#section6333421192714)和[手动签名](ide-signing-manual.md)两种方式，请修改后再重试。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/bXdOcHHcRU6Amb9XPUgtIg/zh-cn_image_0000002840745843.png?HW-CC-KV=V1&HW-CC-Date=20261225T000027Z&HW-CC-Expire=31536000000&HW-CC-Sign=A256392D9D5347C1D35B8083A75AB190652D597276CFB616FACD9F1498A6BC87)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/5C98DIRMRX-uCmrHlX0A7g/zh-cn_image_0000002815578978.png?HW-CC-KV=V1&HW-CC-Date=20261226T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCAB94B32D5EA17338332F8C9DE5E88A1794870E62A14134FAD0A5E9D164DAAC)
 2. 将获取的调试凭据注册到HarmonyOS 开发者中心云侧，具体可参见[注册模拟器调试凭据](../app/agc-help-add-credential-0000002415343501.md)。
 3. 调试凭据注册成功后，您即可使用模拟器调试应用/元服务。关于模拟器使用指导，请参见[使用模拟器运行应用](ide-run-emulator.md)。
 

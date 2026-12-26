@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: extension协同下载
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏资源加速服务 > 资源包后台下载 > 系统后台下载资源包 > extension协同下载
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:20+08:00
+scraped_at: 2026-12-27T07:28:47+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:a7f3767183fe4b52b814a51db9375d7b03986803fc4307fd6172b90919738ca0
+content_hash: sha256:76955e3d5ff5fc27bb15f05f36fbb5b70eecfc4062ea33393e80839f94c6b04c
 ---
 
 从5.1.1(19)版本开始，新增extension协同下载。
@@ -14,7 +14,7 @@ content_hash: sha256:a7f3767183fe4b52b814a51db9375d7b03986803fc4307fd6172b909197
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/arfV40VPSBWOzYaabDRd2A/zh-cn_image_0000002812585826.png?HW-CC-KV=V1&HW-CC-Date=20261225T000020Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFDCE3C7B311106CC4D87FBE9E4BE79EDF3D9F301D246FDBE81FEB929D66AFF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/LhadMM_0QUS2xTa1K4yfmA/zh-cn_image_0000002843778571.png?HW-CC-KV=V1&HW-CC-Date=20261226T232846Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D63923FC290F2DDDC2A4DEB9CA507F63FA2073CA6DA37AEA9619949FDBE277B)
 
 1. 用户在应用市场安装游戏后、用户在应用市场更新游戏后、系统检测到用户设备符合闲时条件时，游戏资源加速服务开启资源包后台下载。
 2. 游戏资源加速服务从AppGallery Connect获取相关资源下载配置信息，例如下载类型、CDN类型、manifestUrl、域名白名单等。具体资源下载配置信息请参见[发布资源包下载任务](graphics-accelerate-assetdownload-release.md)。

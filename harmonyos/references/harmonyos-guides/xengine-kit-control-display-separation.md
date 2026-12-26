@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/xengine-kit-c
 title: 控显分离
 breadcrumb: 指南 > 图形 > XEngine Kit（GPU加速引擎服务） > 控显分离
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:22+08:00
+scraped_at: 2026-12-27T07:28:48+08:00
 doc_updated_at: 2026-09-30
-content_hash: sha256:e9d46dbdbb4c3cd9f97592363d2a056ece349505b7ff97b9c6cc4e8c846cf7f7
+content_hash: sha256:c019432c486ef8e9cfaad12aedbd420a36e9dbe06339ee3b61fd33b93a451aeb
 ---
 
 从API版本26.0.0开始，新增控显分离特性。
@@ -31,7 +31,7 @@ XEngine Kit针对折叠屏设备推出“控显分离”创新方案。在设备
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/hSmMajTtSsWnRFf5K74jqA/zh-cn_image_0000002812745856.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000021Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCE2182D6FF3C20B695C61FDA34692811F29E82CF8432301F72BC2AD023F7236)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/F088CN2wShK8C-f-wR-Ihw/zh-cn_image_0000002815738806.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F6CB5AD70D52EC4DECCE7582A6835DAE8EC15A88A31818B3CE03229CDB489E4)
 
 1. 环境配置：游戏应用需首先在module.json5配置文件中声明控显分离特性，以启用系统级的适配能力。
 2. 设置特性的监听回调函数：用户点击启动游戏后，应用调用[HMS\_XEG\_SetControlDisplaySeparationStatusListener](../harmonyos-references/xengine-kit-xengine.md#hms_xeg_setcontroldisplayseparationstatuslistener)设置控显分离特性监听函数，返回值为true时，展示特性开关；否则不展示特性开关。

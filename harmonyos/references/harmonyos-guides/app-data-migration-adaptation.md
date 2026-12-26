@@ -3,20 +3,20 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-data-migr
 title: 应用数据迁移适配指导
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 应用文件 > 应用数据备份恢复 > 设备升级应用数据迁移适配指导 > 应用数据迁移适配指导
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:33+08:00
-doc_updated_at: 2026-04-20
-content_hash: sha256:54f62db785082b4bad5d42c531ccb1f636436ac54706b2ea17565cd13d3a63ea
+scraped_at: 2026-12-27T07:27:59+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:77c421d8315048d06b2e6c6aca5f8a62aa1fd12348f3732f4986153f87147679
 ---
 
 ## 环境准备
 
-开发者需要通过OTA升级的形式，将终端设备升级到HarmonyOS NEXT Developer Beta1及之后版本。
+开发者需要通过OTA升级的形式，将终端设备升级到HarmonyOS 5.0及以上版本。
 
 | 工具 | 版本 | 说明 |
 | --- | --- | --- |
-| “迁移调试”工具 | 205.0.0.115及之后版本 | 模拟验证数据迁移 |
+| “迁移调试”工具 | 6.0.0.190及之后版本 | 模拟验证数据迁移 |
 | DevEco Studio | DevEco Studio NEXT Developer Beta3及之后版本 | 请参考：[DevEco Studio使用指南](ide-tools-overview.md)。 |
-| Compatible SDK | 5.0.0(12) | 请参考：[版本说明](../harmonyos-releases/overview-allversion.md)。 |
+| Compatible SDK | 5.0.0(12)及以上版本 | 请参考：[版本说明](../harmonyos-releases/overview-allversion.md)。 |
 
 ## 应用数据迁移适配流程
 
@@ -26,7 +26,7 @@ content_hash: sha256:54f62db785082b4bad5d42c531ccb1f636436ac54706b2ea17565cd13d3
 
 ### BackupExtensionAbility的实现
 
-开发者可以在BackupExtension.ts文件中自定义类继承BackupExtensionAbility，通过重写其中的onBackup和onRestore方法，自定义应用数据的转换和迁移。终端设备从HarmonyOS升级到HarmonyOS NEXT数据迁移场景中，onRestore回调接口中的参数**bundleVersion.name**的**前缀**为“**0.0.0.0**”。
+开发者可以在BackupExtension.ts文件中自定义类继承BackupExtensionAbility，通过重写其中的onBackup和onRestore方法，自定义应用数据的转换和迁移。终端设备从HarmonyOS 4.X升级到HarmonyOS 5.0及以上版本数据迁移场景中，onRestore回调接口中的参数**bundleVersion.name**的**前缀**为“**0.0.0.0**”。
 
 **注意** 
 
@@ -36,13 +36,13 @@ content_hash: sha256:54f62db785082b4bad5d42c531ccb1f636436ac54706b2ea17565cd13d3
 
 1. 在**entry/src/main/ets/**目录下，点击 **New > Directory** 创建**backupExtension**目录。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/l32y3sMBRbK0rmHrMuSxaw/zh-cn_image_0000002840745053.png?HW-CC-KV=V1&HW-CC-Date=20261224T235933Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA40C00CC3B7307D184262761E508DB711AC56F144B14D2BCE4A74E9881A1730)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/DIXloZzMQMGhRXW_Zrxwjg/zh-cn_image_0000002815578190.png?HW-CC-KV=V1&HW-CC-Date=20261226T232758Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D93BAD5EAB660F6615A6ECE3A951FFB9FAE7690F6188B9D861F36698B6CB044)
 2. 点击**entry/src/main/ets/backupExtension/**目录，点击 **New > File** 创建**BackupExtension.ets**文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/snjA-5QJSlyAxs5NZqlOMg/zh-cn_image_0000002840625061.png?HW-CC-KV=V1&HW-CC-Date=20261224T235933Z&HW-CC-Expire=31536000000&HW-CC-Sign=825A30A75B68FCEAE7A4ECC4C548250ABC5AAD052CB29CFDDBE44357C5DB159C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/fRjq2ZC2Ss6LjCKf_JfB2Q/zh-cn_image_0000002843857933.png?HW-CC-KV=V1&HW-CC-Date=20261226T232758Z&HW-CC-Expire=31536000000&HW-CC-Sign=B42ED074F69DD34ED94C366093BA480CA63B41CD5CCDA5CFA5A43ACD158D7FD6)
 3. 参考示例代码实现BackupExtensionAbility，应用的数据转换和迁移逻辑，请在指定位置填充实现。
 
-   终端设备从HarmonyOS升级到HarmonyOS NEXT中，会将原有APK应用沙箱目录中文件放置到HarmonyOS备份恢复目录。对应关系详见[APK应用沙箱目录与备份恢复目录映射关系](app-data-migration-adaptation.md#apk应用沙箱目录与备份恢复目录映射关系)。
+   终端设备从HarmonyOS 4.X升级到HarmonyOS 5.0及以上版本中，会将原有APK应用沙箱目录中文件放置到HarmonyOS备份恢复目录。对应关系详见[APK应用沙箱目录与备份恢复目录映射关系](app-data-migration-adaptation.md#apk应用沙箱目录与备份恢复目录映射关系)。
 
    ```ts
    import { BackupExtensionAbility, BundleVersion } from '@kit.CoreFileKit';
@@ -65,13 +65,13 @@ content_hash: sha256:54f62db785082b4bad5d42c531ccb1f636436ac54706b2ea17565cd13d3
       */
      async onRestore (bundleVersion : BundleVersion): Promise<void> {
        console.info(TAG, `onRestore ok ${JSON.stringify(bundleVersion)}`);
-       //bundleVersion.name的前缀为“0.0.0.0”时，表示终端设备从HarmonyOS升级到HarmonyOS NEXT数据迁移场景
+       // bundleVersion.name的前缀为“0.0.0.0”时，表示终端设备从HarmonyOS 4.X升级到HarmonyOS 5.0及以上版本数据迁移场景
        if (bundleVersion.name.startsWith("0.0.0.0")){
-         // 在此处实现终端设备从HarmonyOS 4.x升级到HarmonyOS NEXT后，应用数据的转换和迁移
+         // 在此处实现终端设备从HarmonyOS 4.X升级到HarmonyOS 5.0及以上版本后，应用数据的转换和迁移
          // 涉及异步操作请进行同步等待
-         console.info(TAG, `HarmonyOS to HarmonyOS NEXT scenario`);
+         console.info(TAG, `HarmonyOS 4.X to HarmonyOS 5.0及以上版本 scenario`);
        } else {
-         // 在此处实现从HarmonyOS NEXT设备迁移到HarmonyOS NEXT设备后，应用数据的处理。无特殊要求，可以空实现
+         // 在此处实现从HarmonyOS 5.0及以上版本设备迁移到HarmonyOS 5.0及以上版本设备后，应用数据的处理。无特殊要求，可以空实现
          // 涉及异步操作请进行同步等待
          console.info(TAG, `Other scenario`);
        }

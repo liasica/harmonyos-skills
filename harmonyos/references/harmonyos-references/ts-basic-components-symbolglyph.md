@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: SymbolGlyph
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 文本与输入 > SymbolGlyph
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:21+08:00
+scraped_at: 2026-12-27T07:30:38+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:0c876ca844f8a75675091cbe0f5086e6b048ec838e03213e068016a14b10708f
+content_hash: sha256:8b0018053cb0eaa7a42dc6eeb0f99fb5550f465543cc8f07d4153a032e96e563
 ---
 
 SymbolGlyph组件用于显示系统预置的图标小符号，支持设置颜色、大小、粗细、渲染策略、动效策略等样式属性，适用于需要在应用中展示系统图标的场景，如导航栏图标、按钮图标、状态指示图标等。相比使用图片资源，SymbolGlyph具有体积小、可动态着色、支持动效等优势。相关资源可参考[系统图标](../design-guides/system-icons-0000001929854962.md)。
@@ -182,7 +182,7 @@ renderingStrategy(value: SymbolRenderingStrategy)
 
 不同渲染策略效果可参考以下示意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/9Y2DwK8TQqaAQGs184H5pw/zh-cn_image_0000002812587094.png?HW-CC-KV=V1&HW-CC-Date=20261225T000220Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DF2123047F08C36151EE56644D556A48E7491F30EA3A570EF39A5D5864496C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/ZcAC3undR4Kl281sz-ea-A/zh-cn_image_0000002815580066.png?HW-CC-KV=V1&HW-CC-Date=20261226T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBDE6890FA04B4A37689705D92A587FD1FAF6B53BF3019C6A5C81466CFCA7E8A)
 
 ### effectStrategy
 
@@ -750,7 +750,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/zf39rNQIQauL2ff0OdNQZQ/zh-cn_image_0000002812587096.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000220Z&HW-CC-Expire=31536000000&HW-CC-Sign=386EF9A5C77DC0E1E5FC97CB988A5E3B568522F6A06CFC0BC87645F1EECC5D65)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/TZnCDZy8SFOoZiwUT92iNQ/zh-cn_image_0000002815580068.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA6F0C73C3A8CE54C45EFE92355DDF44278EBAB414DB347D1A2EA90C4F1D5B88)
 
 ### 示例2（设置动效和阴影）
 
@@ -854,7 +854,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/nJnwrlgPR-my2T2tCt8HEQ/zh-cn_image_0000002812747100.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000220Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A525A3DCEC9538A7B9AE399790683C6DDF53C7B81749E4889F879299B631185)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/vrxfMCilT3qptNAkwnyckQ/zh-cn_image_0000002843859811.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=D129252EFAAA93A6231B539368F65EEA0A6C16A2E4455B2B4A778C5BD089976B)
 
 ### 示例3（设置颜色渐变）
 
@@ -994,7 +994,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/HYP-TOyTRU6ap9I1-vt4nQ/zh-cn_image_0000002840746945.jpeg?HW-CC-KV=V1&HW-CC-Date=20261225T000220Z&HW-CC-Expire=31536000000&HW-CC-Sign=004F884A3A9906AC746134BBAA3AB4583D55313D5BCBB5C574F856B59915941B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/1aTmrHpmRHa1Gtx_AjuZOg/zh-cn_image_0000002843779831.jpeg?HW-CC-KV=V1&HW-CC-Date=20261226T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=37A2DC3BDDF12BB0A75E6FD6E4B9B4D17CD689719765790E2C633DE4CACAB661)
 
 ### 示例4（设置SymbolGlyph颜色）
 
@@ -1045,7 +1045,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/pbX4owS0T8mUUkLFl9dURQ/zh-cn_image_0000002840626953.jpeg?HW-CC-KV=V1&HW-CC-Date=20261225T000220Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9F3E30C7ED51566C3070CD3F83BDAC99188F5AC0D655E7BFA6C81DFD9CC0E4A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/gjk5JV2kTYGtu3IznPBXlw/zh-cn_image_0000002815740040.jpeg?HW-CC-KV=V1&HW-CC-Date=20261226T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=D602C65478C76CC1CB8B530C91EC1347C287D24E6D669419F774D9788522EEE8)
 
 ### 示例5（设置字体粗细）
 
@@ -1109,4 +1109,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/FgG-8zEHShulDH4iccMdQg/zh-cn_image_0000002812587098.png?HW-CC-KV=V1&HW-CC-Date=20261225T000220Z&HW-CC-Expire=31536000000&HW-CC-Sign=23F2BD51531365008B679BB49D1AA60542D31194A7378FEA7EA7C6EB9ED93D3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/mZZUSJlEQsGp8hpW1qWXoQ/zh-cn_image_0000002815580070.png?HW-CC-KV=V1&HW-CC-Date=20261226T233036Z&HW-CC-Expire=31536000000&HW-CC-Sign=442BAA5AF0CE8DB01476D94C9D9D692D1422C25E0F6561746EAB8AC1F159D0D2)

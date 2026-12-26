@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口创建和获取string值
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口创建和获取string值
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:54+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:008003274e1e84e3785f697e8990494ead8a741f47c818c6906fe43eecfb364e
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:fad9d9e0aa25cd30f7098089fcec67a0d790925913dc44f894bfabd14aac86a2
 ---
 
 ## 简介
@@ -36,9 +36,9 @@ string是编程中常用的数据类型。用于存储和操作文本数据，�
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)。本文仅展示接口对应的C++相关代码。
 
-### OH\_JSVM\_GetValueStringUtf8
+### OH\_JSVM\_GetValueStringUtf8()
 
-OH\_JSVM\_GetValueStringUtf8接口可以将JavaScript的字符类型的数据转换为utf8编码的字符。
+OH\_JSVM\_GetValueStringUtf8()接口可以将JavaScript的字符类型的数据转换为utf8编码的字符。
 
 cpp部分代码：
 
@@ -100,7 +100,7 @@ JSVM GetValueStringUtf8 success: aaBC+-$%^你好123
 
 **注意事项**：getValueStringUtf8(arg)入参arg非字符串型数据时接口会调用失败。
 
-### OH\_JSVM\_CreateStringUtf8
+### OH\_JSVM\_CreateStringUtf8()
 
 用于创建一个UTF-8编码的JavaScript字符串。
 
@@ -150,9 +150,9 @@ const char *SRC_CALL_NATIVE = R"JS(
 JSVM CreateStringUtf8 success: 你好, World!, succeed in creating UTF-8 string!
 ```
 
-### OH\_JSVM\_GetValueStringUtf16
+### OH\_JSVM\_GetValueStringUtf16()
 
-OH\_JSVM\_GetValueStringUtf16，将JavaScript的字符类型的数据转换为utf16编码的字符。
+OH\_JSVM\_GetValueStringUtf16()接口可以将JavaScript的字符类型的数据转换为utf16编码的字符。
 
 cpp部分代码：
 
@@ -173,7 +173,6 @@ static JSVM_Value GetValueStringUtf16(JSVM_Env env, JSVM_CallbackInfo info)
     size_t argc = 1;
     JSVM_Value args[1] = {nullptr};
     OH_JSVM_GetCbInfo(env, info, &argc, args, nullptr, nullptr);
-    JSVM_Value result = nullptr;
     size_t length = 0;
     char16_t buffer[MAX_BUFFER_SIZE] = {0};
     // 字符串的缓冲区大小
@@ -191,7 +190,7 @@ static JSVM_Value GetValueStringUtf16(JSVM_Env env, JSVM_CallbackInfo info)
     } else {
         OH_LOG_INFO(LOG_APP, "JSVM GetValueStringUtf16 success: %{public}s", str.c_str());
     }
-    return result;
+    return nullptr;
 }
 // GetValueStringUtf16注册回调
 static JSVM_CallbackStruct param[] = {
@@ -218,7 +217,7 @@ JSVM GetValueStringUtf16 success: ahello。
 
 **注意事项**：getValueStringUtf16(arg)的参数arg必须是字符串，否则接口会调用失败。
 
-### OH\_JSVM\_CreateStringUtf16
+### OH\_JSVM\_CreateStringUtf16()
 
 用于创建一个UTF-16编码的JavaScript字符串。
 
@@ -274,9 +273,9 @@ const char *SRC_CALL_NATIVE = R"JS(
 JSVM CreateStringUtf16 success: 你好, World!, succeed in creating UTF-16 string!
 ```
 
-### OH\_JSVM\_GetValueStringLatin1
+### OH\_JSVM\_GetValueStringLatin1()
 
-OH\_JSVM\_GetValueStringLatin1接口可以将JavaScript的字符类型的数据转换为ISO-8859-1编码的字符。
+OH\_JSVM\_GetValueStringLatin1()接口可以将JavaScript的字符类型的数据转换为ISO-8859-1编码的字符。
 
 cpp部分代码：
 
@@ -326,11 +325,11 @@ const char *SRC_CALL_NATIVE = R"JS(
 
 预期输出结果（ISO-8859-1编码不支持中文，传入中文字符会导致乱码）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/6l-gt9f0Tl2fNcCLobK4-A/zh-cn_image_0000002840746381.png?HW-CC-KV=V1&HW-CC-Date=20261225T000054Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C457ECD2F6A1966EEEA941D4982ECB3B2DA1C93B25728CCF858A72CFD50E9D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/nMJPDBs0S5aq-uudg5a_Rg/zh-cn_image_0000002843779279.png?HW-CC-KV=V1&HW-CC-Date=20261226T232921Z&HW-CC-Expire=31536000000&HW-CC-Sign=E93FFC06655A5A8A2DCC5DC182A3209134C64F3FBDB0A6D2E00EE8B4639BD701)
 
 **注意事项**：getValueStringLatin1(arg)入参arg必须为字符串类型，否则接口调用会失败。
 
-### OH\_JSVM\_CreateStringLatin1
+### OH\_JSVM\_CreateStringLatin1()
 
 用于创建一个Latin1编码的JavaScript字符串。
 

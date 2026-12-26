@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-shadow-
 title: 阴影
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 动画效果 > 阴影
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:24+08:00
+scraped_at: 2026-12-27T07:27:49+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:b7565bb27d1ddb22ab43c2b9c0eaf3d5667e07db091a3d2a0b2247e863a80fdb
+content_hash: sha256:b5961fded9321ce2105dd918a3b96559219c66869da1b445f20fbeb7c72450a0
 ---
 
 阴影接口[shadow](../harmonyos-references/ts-universal-attributes-image-effect.md#shadow)可以为当前组件添加阴影效果，该接口支持两种类型参数，开发者可配置[ShadowOptions](../harmonyos-references/ts-universal-attributes-image-effect.md#shadowoptions对象说明)自定义阴影效果。ShadowOptions模式下，当color的透明度为0时，无阴影效果。
@@ -57,4 +57,4 @@ struct ShadowOptionDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/FguLoNhORF65S_wSkGYoJA/zh-cn_image_0000002812744886.png?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=C10219945D3693410253D24C20082CAAE7738D3D52EF5DD6AFC491FBAD19B2B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/zSjfmQ_3TI27ObSD22WTtg/zh-cn_image_0000002815737838.png?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=10A70DC8CDDA0F95EBAC46E610A3A917D5E29744E9CA3A4E10AECF0992D59EA8)

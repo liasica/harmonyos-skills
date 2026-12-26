@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 广告服务框架错误码
 breadcrumb: API参考 > 应用服务 > Ads Kit（广告服务） > 错误码 > 广告服务框架错误码
 category: harmonyos-references
-scraped_at: 2026-09-10T06:29:08+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:b9ce6d209e7b037ae0ed8b9dbba76b2fbe56a2feeb547634b021036c6d188af2
+scraped_at: 2026-12-27T07:33:04+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:763921b3319e60eb3d2fbf445993cfed1531c3584a81b548657df1868be25ed5
 ---
 
 **说明** 
@@ -69,7 +69,7 @@ Failed to display the ad.
 
 请检查网络状态。
 
-## 21800005 广告数据解析失败
+## 21800005 广告响应数据解析失败
 
 **错误信息**
 
@@ -77,7 +77,7 @@ Failed to parse the ad response.
 
 **错误描述**
 
-广告数据解析失败。
+广告响应数据解析失败。
 
 **可能原因**
 

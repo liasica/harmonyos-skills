@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-atom
 title: AtomicServiceTabs
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > AtomicService > AtomicServiceTabs
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:29+08:00
+scraped_at: 2026-12-27T07:30:41+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:940a38af7bd697b6db34330f1d1b97bf4f8c4dd1a5cc8049178294862114f060
+content_hash: sha256:94fbd984d774d1daaa39eeecba6769f0ebaa96d0933e0d13749392f194cdbafb
 ---
 
 AtomicServiceTabs高级组件，对Tabs组件中不需要暴露给用户进行自定义的属性进行简化，限制最多显示5个页签，固定页签的样式、位置和大小。
@@ -219,7 +219,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/CMt6GItvRku6IyvVsz5uzA/zh-cn_image_0000002812747364.png?HW-CC-KV=V1&HW-CC-Date=20261225T000229Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3FCFCC47A3D5A63F1924E2EF16A0D0D0358A136167FD973AA0ECC93885A0BF4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/7NfAl6rsSHCd4WSQvdZN5A/zh-cn_image_0000002843860071.png?HW-CC-KV=V1&HW-CC-Date=20261226T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BCA46255B1AE00D6902C9C3D24AB7D5B6DA707168DBBFD096A8B813259641FA)
 
 ### 示例2(纯图标样式)
 
@@ -291,7 +291,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/uVb4fAehTg-9lxtIvg6ZFg/zh-cn_image_0000002840747207.png?HW-CC-KV=V1&HW-CC-Date=20261225T000229Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3F1AAC1E2A510FDE012DDE038BBA4C02A36679D6FF227355466A769BC884AA3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/8Ars-rAmS6i4n0yjtf4hyw/zh-cn_image_0000002843780091.png?HW-CC-KV=V1&HW-CC-Date=20261226T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBE91896A93D8F51FAEB5B5C6653B0C2DFD3FD1DEA2DAA868401125B96EECFBC)
 
 ### 示例3(图标加文本，自定义图文排布)
 
@@ -383,4 +383,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/SskbqM9VQN6mDwlIngzMKA/zh-cn_image_0000002840627217.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000229Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8C3EF59AD88E1C0523C03B1A293071993C6FE1C6134FDC5E19C39527945560A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/NAdfHeFMTcmiGGr5tHndPw/zh-cn_image_0000002815740300.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB752E393652ACE5F796392E40647719749C6CE4816C21CAB2E8184891CC6D1B)

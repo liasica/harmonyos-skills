@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-travel
 title: 查看出行凭证
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 出行凭证 > 开发场景 > 查看出行凭证
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:45+08:00
+scraped_at: 2026-12-27T07:29:11+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:7c8d5aec68cd99fbcc63ee57797ca7b3475a750c3a5a4507ebd242236a67cf72
+content_hash: sha256:f64714eab087c68c9c1bc8256b8b64d451ea4a92cf81e147136e6f23811fe447
 ---
 
 查询已开通出行凭证的状态并展示，用户可以点击跳转钱包出行凭证详情页，查看和使用更多功能。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/GQx80N6PQ_-t7WJTivbDNQ/zh-cn_image_0000002840746213.png?HW-CC-KV=V1&HW-CC-Date=20261225T000044Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF13C58AF40C974BE9FD0BCDD748E5741FF03D8AECCF060FF144171113129AA1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/eZYDVLRlRWasWfTTTmRKQA/zh-cn_image_0000002843779111.png?HW-CC-KV=V1&HW-CC-Date=20261226T232911Z&HW-CC-Expire=31536000000&HW-CC-Sign=337C9948EC7F7E1B2FBD29AAC3EC57EB8E267132E630B2B530993313111CBC9C)
 
 ## 客户端开发
 

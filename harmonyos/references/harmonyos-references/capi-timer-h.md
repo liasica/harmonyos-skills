@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-time
 title: timer.h
 breadcrumb: API参考 > 系统 > 基础功能 > Function Flow Runtime Kit（任务并发调度服务） > C API > 头文件 > timer.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:27+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:e123c6eabb8c2c228f3b68da5a9ea54bc7363bca01688b66ff7cebda446a3977
+scraped_at: 2026-12-27T07:32:03+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:12f034f06f0f4bd37590c38c30242bc565760e366ade8a07a1eddc4c36863216
 ---
 
 ## 概述
@@ -28,7 +28,7 @@ content_hash: sha256:e123c6eabb8c2c228f3b68da5a9ea54bc7363bca01688b66ff7cebda446
 
 | 名称 | 描述 |
 | --- | --- |
-| [FFRT\_C\_API ffrt\_timer\_t ffrt\_timer\_start(ffrt\_qos\_t qos, uint64\_t timeout, void\* data, ffrt\_timer\_cb cb, bool repeat)](capi-timer-h.md#ffrt_timer_start) | 在FFRT工作线程上启动定时器。避免在cb中调用exit或[ffrt\_timer\_stop](capi-timer-h.md#ffrt_timer_stop)，以防止未定义行为或死锁。 |
+| [FFRT\_C\_API ffrt\_timer\_t ffrt\_timer\_start(ffrt\_qos\_t qos, uint64\_t timeout, void\* data, ffrt\_timer\_cb cb, bool repeat)](capi-timer-h.md#ffrt_timer_start) | 在FFRT工作线程上启动定时器。避免在cb中调用exit()或[ffrt\_timer\_stop()](capi-timer-h.md#ffrt_timer_stop)，以防止未定义行为或死锁。 |
 | [FFRT\_C\_API int ffrt\_timer\_stop(ffrt\_qos\_t qos, ffrt\_timer\_t handle)](capi-timer-h.md#ffrt_timer_stop) | 停止FFRT工作线程上的定时器。该接口为阻塞接口。请避免在回调函数内调用该接口，以防止死锁或同步问题。当handle对应的回调正在执行时，该函数会等待回调完成后再返回。 |
 
 ## 函数说明
@@ -41,7 +41,7 @@ FFRT_C_API ffrt_timer_t ffrt_timer_start(ffrt_qos_t qos, uint64_t timeout, void*
 
 **描述**
 
-在FFRT工作线程上启动定时器。避免在cb中调用exit或[ffrt\_timer\_stop](capi-timer-h.md#ffrt_timer_stop)，以防止未定义行为或死锁。
+在FFRT工作线程上启动定时器。避免在cb中调用exit()或[ffrt\_timer\_stop()](capi-timer-h.md#ffrt_timer_stop)，以防止未定义行为或死锁。
 
 **起始版本：** 12
 
@@ -63,7 +63,7 @@ FFRT_C_API ffrt_timer_t ffrt_timer_start(ffrt_qos_t qos, uint64_t timeout, void*
 
 **参考：**
 
-[ffrt\_timer\_stop](capi-timer-h.md#ffrt_timer_stop)
+[ffrt\_timer\_stop()](capi-timer-h.md#ffrt_timer_stop)
 
 ### ffrt\_timer\_stop()
 
@@ -81,8 +81,8 @@ FFRT_C_API int ffrt_timer_stop(ffrt_qos_t qos, ffrt_timer_t handle)
 
 | 参数项 | 描述 |
 | --- | --- |
-| [ffrt\_qos\_t](capi-type-def-h.md#变量) qos | 运行定时器的工作线程的QoS等级。必须与[ffrt\_timer\_start](capi-timer-h.md#ffrt_timer_start)中使用的QoS等级一致。 |
-| [ffrt\_timer\_t](capi-type-def-h.md#变量) handle | 目标定时器句柄，由[ffrt\_timer\_start](capi-timer-h.md#ffrt_timer_start)返回。 |
+| [ffrt\_qos\_t](capi-type-def-h.md#变量) qos | 运行定时器的工作线程的QoS等级。必须与[ffrt\_timer\_start()](capi-timer-h.md#ffrt_timer_start)中使用的QoS等级一致。 |
+| [ffrt\_timer\_t](capi-type-def-h.md#变量) handle | 目标定时器句柄，由[ffrt\_timer\_start()](capi-timer-h.md#ffrt_timer_start)返回。 |
 
 **返回：**
 
@@ -92,4 +92,4 @@ FFRT_C_API int ffrt_timer_stop(ffrt_qos_t qos, ffrt_timer_t handle)
 
 **参考：**
 
-[ffrt\_timer\_start](capi-timer-h.md#ffrt_timer_start)
+[ffrt\_timer\_start()](capi-timer-h.md#ffrt_timer_start)

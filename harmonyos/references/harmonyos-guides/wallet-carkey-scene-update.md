@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-carkey
 title: 更新车钥匙
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 数字车钥匙 > 开发场景 > 更新车钥匙
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:44+08:00
+scraped_at: 2026-12-27T07:29:10+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:f79c6b0b40be43f8de9e1cbfcc69f22a9f94df6fc37f9c270e598f621a2d5f50
+content_hash: sha256:5cbe68141e0c8ca44e2d7afb9005c964d6a34c0e297de5a2290aa60a55e55ca3
 ---
 
 当车钥匙信息发生变化时，车主App通知钱包更新实例数据，完成移动端数字车钥匙更新。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/EjlCrt8cSna2OxPHoitcig/zh-cn_image_0000002812746354.png?HW-CC-KV=V1&HW-CC-Date=20261225T000044Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EA6C3E6DB17A54258F193DF458E57BD322576F676AE61C28C52E7C2BB9528CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/5PN-XZKKTOa8JJWWOoE_Iw/zh-cn_image_0000002843859073.png?HW-CC-KV=V1&HW-CC-Date=20261226T232910Z&HW-CC-Expire=31536000000&HW-CC-Sign=86EEFDA99BB0CEC99C10D9970195C7B2D2317752517428D269C1D44B2FF0D64F)
 
 ## 服务端开发
 

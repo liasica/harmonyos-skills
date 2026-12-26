@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/liveview-join
 title: 接入联调测试
 breadcrumb: 指南 > 应用服务 > Live View Kit（实况窗服务） > 开发准备 > 接入联调测试
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:34+08:00
+scraped_at: 2026-12-27T07:29:00+08:00
 doc_updated_at: 2026-06-27
-content_hash: sha256:7dbd24730d97321a2594d91d3aa7e5d00bbaa965bbf2e97da48e82f3148f4587
+content_hash: sha256:8c7bbc63585e10ffee6528b65f34f7ed6d67bb287d232ece679b3edf77363a3c
 ---
 
 若开发者需要在设备上调试、验证实况窗，可通过“调测设备管理”入口，添加设备进行调测。添加到调测名单中的设备，不做本地构建实况窗权限的校验。
@@ -24,6 +24,6 @@ content_hash: sha256:7dbd24730d97321a2594d91d3aa7e5d00bbaa965bbf2e97da48e82f3148
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，点击“开发与服务”，在项目列表中找到开发者的项目，通过“增长 > 推送服务 > 配置”导航到“配置”页签。
 2. 选择开发者的应用，点击实况窗-调测设备管理，根据[Push Token](push-get-token.md)添加调测设备后即可进行接入调测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/XUAqFpicSrGK8xKH448Yqg/zh-cn_image_0000002812586102.png?HW-CC-KV=V1&HW-CC-Date=20261225T000034Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E874FAB2CBA43B02F0BA4D4A1EA32AEC9850F7629D5672B6F3A1F1CC72D0278)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/2B0z85yUQXi6G-xuMN1o0g/zh-cn_image_0000002815579084.png?HW-CC-KV=V1&HW-CC-Date=20261226T232900Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1299DA4107DF397B8F4F6F047C2977719315FA941B54B66665DDD4BFA4C61B2)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/9sWhu3_TT1Gd8lwPDmk2CA/zh-cn_image_0000002812746106.png?HW-CC-KV=V1&HW-CC-Date=20261225T000034Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F21C9CCD96AE10180A824958BE81DDC7657AAAC2633DCBF281E0BB50E67F378)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/q3ZjgbJyToi6F3HyQhP-xw/zh-cn_image_0000002843858827.png?HW-CC-KV=V1&HW-CC-Date=20261226T232900Z&HW-CC-Expire=31536000000&HW-CC-Sign=159CF577FDED2F1E4C8A1C550345094EBB2E14F2CA0EB92ED8DA4CD3D063AD7C)

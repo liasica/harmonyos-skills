@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-dyntrajec
 title: 动态轨迹
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 在地图上绘制 > 动态轨迹
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:36+08:00
+scraped_at: 2026-12-27T07:29:02+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:b96a35f1be53836e42dc91aa434f56621b86bb8a78ebbceced87506e9a602100
+content_hash: sha256:c4c2d2b70394267ac8a2149fe9c19f5648790cbfd02108584daaf38078f0e396
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:b96a35f1be53836e42dc91aa434f56621b86bb8a78ebbceced87506e9a6
 
 动态轨迹功能可用于实时展示车辆行驶路径、用户运动轨迹等，帮助用户直观了解行程信息，并支持轨迹回放、暂停、删除等操作，广泛应用于物流跟踪、出行导航、运动监测等领域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/UiH2XHKFRqyXuvUGJjd1tg/zh-cn_image_0000002840626031.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=B181E20C0949D4AEE505A7365D28DA11930B7D0D857C4363099095BF564EC6EF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/fHRNbnsRRJqGneja_YVJUg/zh-cn_image_0000002815739128.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232902Z&HW-CC-Expire=31536000000&HW-CC-Sign=48FAF9A7891551C04F6D0BA2A6B36AC77034AEB862B04067752814371C5638F3 "单击放大")
 
 ## 接口说明
 

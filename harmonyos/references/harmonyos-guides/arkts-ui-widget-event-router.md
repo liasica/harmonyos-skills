@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: 卡片跳转到应用页面（router事件）
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片提供方开发指导 > ArkTS卡片页面交互 > 卡片跳转到应用页面（router事件）
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:35+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:1ad2a6359b5df9c4aba95feea7c4728f7b47a0210de77d7d4eb532695e36dd15
+scraped_at: 2026-12-27T07:28:00+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:330ab06a683facc2c77ae2f35d2b2532154aec54041a33af18d8b863f6fb6224
 ---
 
 在动态卡片中使用[postCardAction](../harmonyos-references/js-apis-postcardaction.md#postcardaction-1)接口的router能力，能够快速拉起动态卡片提供方应用的指定UIAbility(页面)，因此UIAbility较多的应用往往会通过卡片提供不同的跳转按钮，实现一键直达的效果。例如相机卡片，卡片上提供拍照、录像等按钮，点击不同按钮将拉起相机应用的不同UIAbility，从而提升用户的体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/7iLzZChpTZStt3oSvnkhjw/zh-cn_image_0000002840745089.png?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4AA15093719C109737CA1B6634D03F05DB47CAE20A188A3682C215A2D1E88F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/DtCNXq1UQ7OHdK-PdZRKoQ/zh-cn_image_0000002815578226.png?HW-CC-KV=V1&HW-CC-Date=20261226T232800Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CC565A31CEB7B1D3A74B62DA6B87B99820B1A9AC90F4F59964CBD65A7E87F5B)
 
 **说明** 
 
@@ -164,7 +164,7 @@ content_hash: sha256:1ad2a6359b5df9c4aba95feea7c4728f7b47a0210de77d7d4eb532695e3
        Column() {
          Row() {
            // $r('app.string.ButtonA_label')需要替换为开发者所需的资源文件
-           Text(($r('app.string.ButtonA_label')))
+           Text($r('app.string.ButtonA_label'))
              .fontSize(24)
              .fontWeight(FontWeight.Bold)
              .textAlign(TextAlign.Start)
@@ -255,7 +255,6 @@ content_hash: sha256:1ad2a6359b5df9c4aba95feea7c4728f7b47a0210de77d7d4eb532695e3
 5. 在resources/base/profile下的main\_pages.json文件中配置FunA.ets和FunB.ets页面。
 
    ```json
-   // src/main/resources/base/profile/main_pages.json
    {
        "src": [
          "pages/Index",
@@ -264,10 +263,9 @@ content_hash: sha256:1ad2a6359b5df9c4aba95feea7c4728f7b47a0210de77d7d4eb532695e3
        ]
    }
    ```
-6. 资源文件如下，请开发者替换为实际使用的资源。
+6. 在src/main/resources/zh\_CN/element/下的string.json文件中配置资源，请开发者替换为实际使用的资源。
 
    ```json5
-   // src/main/resources/zh_CN/element/string.json
    {
      "string": [
        // ...
@@ -293,4 +291,4 @@ content_hash: sha256:1ad2a6359b5df9c4aba95feea7c4728f7b47a0210de77d7d4eb532695e3
 
 ## 运行效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/jR-qHxT5T4e1cxJ7VlUcZg/zh-cn_image_0000002840625099.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=3187A2A479F29E706761BCBC1186EE484986A5B935F5846DE844B7C3EF612497)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/IHLUKSs5RKy7iIilXA9vow/zh-cn_image_0000002843857969.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232800Z&HW-CC-Expire=31536000000&HW-CC-Sign=88234A6FA7129533EA38E75B213B10728E338C037788DBF494B3E2F16AD29D6C)

@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-travel
 title: 开通出行凭证
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 出行凭证 > 开发场景 > 开通出行凭证
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:45+08:00
+scraped_at: 2026-12-27T07:29:11+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:332a252690b3360c7cabd93082bd3649a4fec00bb3bcd51e37ca447a5b78be67
+content_hash: sha256:ed03d8330ba79497f9d465f8d5de3d32008209d4892f07399f51d8029872733d
 ---
 
 用户购买机票或车票后，可以将电子乘车凭据添加至钱包，在钱包中方便查看行程信息，亮证核验快速登机/乘车，实现数字化便捷出行。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/QK06oXtiQRG01A5uJPZg4Q/zh-cn_image_0000002812746372.png?HW-CC-KV=V1&HW-CC-Date=20261225T000044Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A85BF286ECFC2B64162A52C7226D09CE226068C393F39AC102E050B862A8A8C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/fXqUWNTSTlSQqaKF11mDFQ/zh-cn_image_0000002843859091.png?HW-CC-KV=V1&HW-CC-Date=20261226T232911Z&HW-CC-Expire=31536000000&HW-CC-Sign=06C61FBDC046C80138F9D774E4788F0D0E2E1513438645D27A1A6A4A77425165)
 
 ## 开发流程
 

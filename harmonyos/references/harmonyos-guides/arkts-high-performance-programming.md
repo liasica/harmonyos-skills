@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-high-pe
 title: ArkTS高性能编程实践
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > ArkTS高性能编程实践
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:50:57+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:8bb3df30cd901c92dd3f4b0af71b888fbfe9a0e35d6b3725e4eae7be703e2826
+scraped_at: 2026-12-27T07:27:32+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:5188dfe7a0c228302a162598ecb81ce0a5e373cf73d079f07d8760addf62f005
 ---
 
 ## 概述
@@ -80,6 +80,50 @@ function getNumBetter(num: number): number {
   return total;
 }
 ```
+
+### 减少使用ESObject
+
+ESObject主要用于在ArkTS和TS/JS跨语言调用的场景中作为类型标注，在非跨语言场景中使用ESObject标注类型，会引入不必要的跨语言调用，造成额外的性能开销，建议在非跨语言调用的场景下，避免使用ESObject，引入明确的类型进行标注。
+
+优化前的代码示例：
+
+```typescript
+// lib.ets
+interface TestA {
+  sum: number
+}
+
+export function getObject(value: number): TestA {
+  let obj: TestA = { sum: value };
+  return obj;
+}
+
+// app.ets
+import { getObject } from 'lib';
+let obj:ESObject = getObject(123); // Define the accepted type through ESObject.
+```
+
+优化后的代码示例：
+
+1. 导出对应的接口类型和方法。
+
+   ```typescript
+   export interface TestA {
+     sum: number
+   }
+
+   export function getObject(value: number): TestA {
+     let obj: TestA = { sum: value };
+     return obj;
+   }
+   ```
+2. 在使用该方法的文件中引入对应的类型。
+
+   ```typescript
+   import { getObject, TestA } from './segment';
+
+   let obj: TestA = getObject(123); // Explicitly introduce the label type
+   ```
 
 ## 函数
 
@@ -188,6 +232,113 @@ let arrInt: number[] = [1, 2, 3];
 let arrDouble: number[] = [0.1, 0.2, 0.3];
 let arrString: string[] = ['hello', 'world'];
 ```
+
+## 模块
+
+### 减少多层间接导出方式
+
+优化前的代码示例：在使用export导出方法时，开发者会使用export ... from 'xxx' 的写法进行变量间接导出。特别地，会有开发者在Index文件中，加载非直接导出的文件。
+
+```typescript
+// main: Hap import har file
+import { one } from '@har/Index';
+
+// har/Index.ets （one level）
+export * from './InnerIndex';
+export * from './Utils';
+export * from './Logs';
+export * from './Service';
+export * from './Common';
+export * from './Feature';
+
+// InnerIndex.ets (two level)
+export * from './ThirdIndex';
+export { two } from 'Temp';
+export * from './Utils';
+export * from './Logs';
+export * from './Service';
+
+// ...more level
+
+// LastIndex.ets (N level)
+export * from './Utils';
+export { three } from 'Temp';
+export * from './Numbers';
+
+// Numbers.ets
+export const one: number = 1;
+```
+
+Numbers文件导出变量one，最终在Index.ets中暴露出去，但例子的实际查找过程为：'@har/Index' -> 'InnerIndex' -> ... -> 'LastIndex' -> 'Numbers'，这些中间层的连接查找都是额外耗时。
+
+推荐写法：在Index.ets等暴露接口的文件中，依赖直接导出变量的文件。
+
+优化后的代码示例：去掉多层的间接export，即在Index.ets中直接export \* from './Numbers'。
+
+```typescript
+// main: Hap import har file
+import { one } from '@har/Index';
+
+// har/Index.ets
+export * from './Numbers'; // only one level
+
+// Numbers.ets
+export const one: number = 1;
+```
+
+此时，实际查找过程为：'@har/Index' -> 'Numbers'。在解析变量导入导出时，ArkTS模块化会进行两步操作：1.通过模块名查找对应的模块；2.在对应模块中查找原始的导出变量。因此，如果中间层增加，会花费更多的时间查找每个模块，增加依赖解析阶段的耗时。
+
+**注意** 
+
+跳过的中间文件如果有顶层代码等写法，可能会对其他文件的执行产生影响，需修改。具体可参考：[模块加载副作用及优化](../harmonyos-guides-V5/arkts-module-side-effects-V5.md)。
+
+### 减少同文件大量export \*导出方式
+
+export \*对于开发者而言是非常简便的导出方式，尤其在Index文件中使用间接导出时，export \*方式可以让开发者减少维护成本，只需要修改导出和导入文件即可，无需修改间接导出层。
+
+对应地，这种写法在性能上会劣化于具名导出方式，因此，在应用对性能要求较高时，推荐使用具名导出方式。
+
+优化前的代码示例：Index.ets中使用“export \* from '../Numbers'”。
+
+```typescript
+// main.ets
+import { one } from '@har/Index';
+
+// @har/Index.ets
+export * from './Numbers';
+export * from './Utils';
+export * from './Logs';
+export * from './Service';
+export * from './Common';
+export * from './Feature';
+
+// Numbers.ets
+export const one : number = 1;
+```
+
+在解析命名空间变量导出时，ArkTS模块化会根据变量名one，去Index文件查找对应的导出名，查找过程为：'main -> @har/Index -> Numbers'，在Numbers中找到导出名为one的变量后，记录这条信息。根据ECMA规范，解析命名空间导出不会在此时退出，而是会返回遍历其他导出，确认不存在非同文件的同名导出，因此，整个查找流程为：'main -> @har/Index -> Numbers -> Utils -> Logs -> Service -> Common -> Feature'，确认没有非同文件的同名导出后，才会判定Numbers的导出是正确的记录。
+
+推荐写法：在Index.ets等暴露接口的文件中，依赖直接导出变量的文件。
+
+优化后的代码示例：Index.ets中使用“export { one } from '.../Numbers'”。
+
+```typescript
+// main.ets
+import { one } from '@har/Index';
+
+// @har/Index.ets
+export { one }  from '../Numbers';  // use named export
+export * from './Utils';
+export * from './Logs';
+export * from './Service';
+export * from './Common';
+export * from './Feature';
+
+// Numbers.ets
+export const one: number = 1;
+```
+
+修改为具名导出后，整体查找流程为：'main -> @har/Index -> Numbers'，不再会去继续向下查找，减少耗时。同理，@har/Index.ets文件下其他export \*导出也推荐改用具名导出。
 
 ## 异常
 

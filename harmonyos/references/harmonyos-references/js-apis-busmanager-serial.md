@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-b
 title: "@ohos.busManager.serial (串口通信管理)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 设备管理 > @ohos.busManager.serial (串口通信管理)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:51+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a2f642f1a42afc4f0e7996cd128e6f761d1e2b1b795e47e1b8b7e772876e5302
+scraped_at: 2026-12-27T07:31:54+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:2742d66383c106169ccc31951458e3954ced5e127eda5a5a0c7b4340cd58772c
 ---
 
 本模块提供串口通信管理功能，适用于需要与串口设备进行数据交互的场景，如工业控制、传感器数据采集、嵌入式设备通信等。支持获取串口设备列表、打开和关闭串口、读写数据、硬件流控信号管理等功能，帮助开发者便捷地实现与外部串口设备的通信，提高设备互联效率。
@@ -221,7 +221,7 @@ write(data: Uint8Array, timeout?: number): Promise<number>
 
 **错误码：**
 
-以下错误码的详细介绍参见[串口管理错误码](errorcode-busmanager-serial.md)。
+以下错误码的详细介绍参见[通用错误码](errorcode-universal.md)和[串口管理错误码](errorcode-busmanager-serial.md)。
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -273,7 +273,7 @@ onDataRead(callback: Callback<Uint8Array>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | Callback<Uint8Array> | 是 | 回调函数，返回串口接收到的数据。用于监听串口数据接收事件，注册回调后，串口接收到数据时会触发该回调函数。 |
+| callback | Callback<Uint8Array> | 是 | 回调函数，返回串口接收到的数据。用于监听串口接收数据事件，注册回调后，串口接收到数据时会触发该回调函数。 |
 
 **错误码：**
 
@@ -299,7 +299,7 @@ port.onDataRead((data: Uint8Array) => {
 
 offDataRead(callback?: Callback<Uint8Array>): void
 
-取消监听串口接收数据事件。用于不再需要监听串口数据接收时释放监听资源，如应用切换到其他功能、主动断开连接后清理监听等场景。
+取消监听串口接收数据事件。用于不再需要监听串口接收数据时释放监听资源，如应用切换到其他功能、主动断开连接后清理监听等场景。
 
 **配对调用：**
 
@@ -681,7 +681,7 @@ port.getDsr().then((dsr: boolean) => {
 
 onDisconnect(callback: Callback<void>): void
 
-监听串口断开事件。使用callback异步回调。调用close后，所有回调将被清除。用于监听串口连接断开事件，如USB虚拟串口拔出、设备断电、连接中断时及时处理异常状态、提示用户或尝试重连等场景。
+监听串口断开事件。使用callback异步回调。调用close后，所有回调将被清除。用于监听串口断开事件，如USB虚拟串口拔出、设备断电、连接中断时及时处理异常状态、提示用户或尝试重连等场景。
 
 **配对调用：**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/mdm-kit-admin
 title: EnterpriseAdminExtensionAbility开发指南
 breadcrumb: 指南 > 系统 > 基础功能 > MDM Kit（企业设备管理服务） > EnterpriseAdminExtensionAbility开发指南
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:56+08:00
+scraped_at: 2026-12-27T07:28:22+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:faac7e29f799839b7e777fbc4b6564f508c43e023eda446d2c43080b83086aba
+content_hash: sha256:4858b3816feea7ae5023be1af5ce4bbb3eba7d709db2e2e96b27cfe75979a53c
 ---
 
 ## 概述
@@ -29,11 +29,11 @@ content_hash: sha256:faac7e29f799839b7e777fbc4b6564f508c43e023eda446d2c43080b830
 
 新建一个工程后，结构如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/yctYhTo9RI6V2bnb5Ke26Q/zh-cn_image_0000002840625339.png?HW-CC-KV=V1&HW-CC-Date=20261224T235956Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8EDA9F742F5CDC389F3BE6E6F09C7995068CC5EF6B5748BD957EE05ED57217F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/CEOftpQyTB6JIGQfjUL2tQ/zh-cn_image_0000002843858209.png?HW-CC-KV=V1&HW-CC-Date=20261226T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB8E8D66A4BE6163FC144B316FC6BF064A509775C18B17500E520E8A15686A90)
 
 首先，创建一个EnterpriseAdmin类型的ExtensionAbility（也就是EnterpriseAdminExtensionAbility）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/rGR5plb9ToSN6qMdYPcp4Q/zh-cn_image_0000002812585484.png?HW-CC-KV=V1&HW-CC-Date=20261224T235956Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF3A58F0E902642326E6303F013E8A5AA8742706A3C400ACE578DACCAFC94CDB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/cQt5cf7KRgKH3WAHGRF6AQ/zh-cn_image_0000002843778229.png?HW-CC-KV=V1&HW-CC-Date=20261226T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=66001073820A5F96B2991417C55C2D6A3FF2A2C5C187750E975BA60D0D00BD55)
 
 其次，打开新建的EnterpriseAdminAbility文件，导入EnterpriseAdminExtensionAbility模块，使其继承EnterpriseAdminExtensionAbility并加上需要的应用通知回调方法，如onAdminEnabled()、onAdminDisabled()等回调方法。当设备管理应用激活或者解除激活时，可以在对应回调方法中接收系统发送通知。
 

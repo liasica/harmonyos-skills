@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-arse
 title: 管理AR会话（ArkTS）
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 管理AR会话 > 管理AR会话（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:10+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:bdbce53e3cc1021bdf75fd22e0a5f72e9e2e2f35d33b629e1429d3d26ba0a0df
+scraped_at: 2026-12-27T07:28:43+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:aee1f920baa481c4e941f06a88e8229bf95b20c9a4585a3111048fd0f27c46bc
 ---
 
 本章节给出了关键开发步骤，完整代码可以参考[示例代码](https://gitcode.com/HarmonyOS_Samples/arengine_samplecode_clientdemo_arkts)。
 
 ## 约束与限制
 
-从5.1.0(18)开始，管理AR会话支持部分Phone、部分Tablet设备。并且从6.1.0(23)版本开始，新增支持TV设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持。
+从API版本5.1.0(18)开始，管理AR会话支持部分Phone、部分Tablet设备。并且从API版本6.1.0(23)版本开始，新增支持TV设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持。
 
 ## 接口说明
 
@@ -32,7 +32,7 @@ AR会话主要依赖[ARViewContext](../harmonyos-references/arengine-api-arviewc
 
 ## 开发步骤
 
-对于使用ArkTS的任何AR应用，从6.1.0(23)开始，AREngine对于任何AR特性，都可以通过[arViewController.isARTypeSupported](../harmonyos-references/arengine-api-arviewcontroller.md#arviewcontrollerisartypesupported)接口来查询当前设备是否支持该特性，当判断该设备支持特性后，进行之后的开发工作。
+对于使用ArkTS的任何AR应用，从API版本6.1.0(23)开始，AREngine对于任何AR特性，都可以通过[arViewController.isARTypeSupported](../harmonyos-references/arengine-api-arviewcontroller.md#arviewcontrollerisartypesupported)接口来查询当前设备是否支持该特性，当判断该设备支持特性后，进行之后的开发工作。
 
 首先需要创建一个AR会话[ARViewContext](../harmonyos-references/arengine-api-arviewcontroller.md#arviewcontext)，用于管理AR Engine的系统状态。
 

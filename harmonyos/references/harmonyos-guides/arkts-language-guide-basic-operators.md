@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-languag
 title: 基本运算符
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > ArkTS语法 > 基本运算符
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:26:56+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:9e5fcc3c0f3414a4d5175b6a0a7a11fb351f879d8719ef27f0a6f3825dabe0d8
+scraped_at: 2026-12-27T07:27:31+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:a48c0ce2b335fa4076570e33bc138c449b0a0cd7f31556be5f3e0efebf355647
 ---
 
 ArkTS提供丰富的运算符用于数据运算、逻辑判断和赋值操作。复合赋值与逻辑赋值运算符、运算符的优先级和结合性，统一在[高级运算符](arkts-language-guide-advanced-operators.md)中介绍。
@@ -227,7 +227,7 @@ console.info(`${nan1 === nan2}`);        // false
 console.info(`${Number.isNaN(nan1)}`);   // true
 ```
 
-NaN不等于任何值（包括自身），NaN === NaN恒为false，因此不能用===判断浮点计算结果是否为NaN，应使用Number.isNaN判断。
+NaN不等于任何值（包括自身），NaN === NaN恒为false，因此不能用===判断浮点计算结果是否为NaN，应使用Number.isNaN()判断。
 
 ArkTS还支持松散相等（==）。由于静态类型检查限制了不同类型值之间的比较，==与===的差异主要体现在对null与undefined的处理上：==将两者视为相等，===则严格区分。若无特殊需要，建议使用更严谨的===：
 

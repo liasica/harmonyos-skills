@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: ArkTS卡片主动刷新
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片提供方开发指导 > ArkTS卡片页面刷新 > ArkTS卡片主动刷新
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:35+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c93f976d9a89799bdb031d7e59b9acbabff9db4d99ae67140d5b5954ea12a864
+scraped_at: 2026-12-27T07:28:00+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:b6b015c3c42d08f52de415151a13e485aed81eb4dbae642ecd540269343809a3
 ---
 
 本文主要提供主动刷新的开发指导，刷新流程请参考[主动刷新概述](arkts-ui-widget-interaction-overview.md#主动刷新)。
@@ -189,7 +189,7 @@ content_hash: sha256:c93f976d9a89799bdb031d7e59b9acbabff9db4d99ae67140d5b5954ea1
 
 ### 运行结果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/UoUjFpvYTeaGsXkFT92iPg/zh-cn_image_0000002812585242.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=08FF6D1FB83FB4C303D458BD05E5BE37A820DA53171EBB7344E3906F6D5C2225)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/GyfXsb3tSYSTjNoVKNyvbA/zh-cn_image_0000002843777985.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232800Z&HW-CC-Expire=31536000000&HW-CC-Sign=84FD757C96FD63B7AD999513E73D8B7A7C5CCE9837CDCB3946BAC678B3FE790B)
 
 ## 卡片提供方批量请求刷新卡片内容
 
@@ -287,7 +287,7 @@ content_hash: sha256:c93f976d9a89799bdb031d7e59b9acbabff9db4d99ae67140d5b5954ea1
 4. 在UIAbility的界面中添加两个批量刷新按钮，点击按钮后通过reloadForms或reloadAllForms接口，批量触发FormExtensionAbility中的onUpdateForm回调。
 
    ```typescript
-   // entry/src/main/ets/pages/index.ets
+   // entry/src/main/ets/pages/Index.ets
    import { common } from '@kit.AbilityKit';
    import { BusinessError } from '@kit.BasicServicesKit';
    import { formProvider } from '@kit.FormKit';
@@ -354,4 +354,4 @@ content_hash: sha256:c93f976d9a89799bdb031d7e59b9acbabff9db4d99ae67140d5b5954ea1
 
 ### 运行结果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/_e3Ww6kGStSYANrP8jJR6A/zh-cn_image_0000002812745244.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=B20455B7D9696E72E661F1556A4EAF539633C300A7DAE92BAF5FD327E063C9F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/vYGQ38dmS3SDjmH_PWSFvg/zh-cn_image_0000002815738196.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232800Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8254407B3E17E402D68C150E1BD06ED5F85BF6A4464085A9657F43D22572746)

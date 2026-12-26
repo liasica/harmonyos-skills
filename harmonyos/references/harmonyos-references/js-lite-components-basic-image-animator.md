@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-c
 title: image-animator
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Lite） > 基础组件 > image-animator
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:40+08:00
+scraped_at: 2026-12-27T07:30:51+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:f05072681222ff7b419d343a5bd3f20d247a43276813cf744183d38d55f7a4b4
+content_hash: sha256:6a91968b072cf54bc5c531bfb66cd3f44724dd8b32680d8c9df6d479abb9a69e
 ---
 
 图片帧动画播放器。
@@ -203,4 +203,4 @@ export default {
 };
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/rnzTTX91SAKoXngGfPqsKw/zh-cn_image_0000002840747557.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000239Z&HW-CC-Expire=31536000000&HW-CC-Sign=32E5C19D1DCFBEC563858D20D41514D75B5C880E6724867C6340418C49C74398)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/F97BXBQVSleDtXmz-_tCow/zh-cn_image_0000002843780441.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233050Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D994A359BDCAFFB62A17AACA97522D803C65098061F37151B0DB86B7C8AF72C)

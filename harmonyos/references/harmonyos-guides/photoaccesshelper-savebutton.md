@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/photoaccesshe
 title: 保存媒体库资源
 breadcrumb: 指南 > 媒体 > Media Library Kit（媒体文件管理服务） > 保存媒体库资源
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:48:01+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:f70e1ed1f67699cf4a7092c088649ef72c56143ef7eab98731541f9de6b13bbc
+scraped_at: 2026-12-27T07:28:41+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:eee55ed2d2b152ab3822c771976ce1e830bfd17dc5aa3a037fbe9f2f8dd704c9
 ---
 
 保存图片、视频等用户文件到图库时，无需申请相册管理模块权限'ohos.permission.WRITE\_IMAGEVIDEO'，应用可以通过[安全控件](photoaccesshelper-savebutton.md#使用安全控件保存媒体库资源)或[授权弹窗](photoaccesshelper-savebutton.md#使用弹窗授权保存媒体库资源)的方式，将用户指定的媒体资源保存到图库中。
@@ -58,7 +58,7 @@ export struct Scene1 {
 async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper): Promise<string> {
   try {
     let outputText = 'Supported formats:\n';
-    // 参数为1表示支持图片，2表示支持视频。
+    // 参数为IMAGE表示支持图片，VIDEO表示支持视频。
     let imageFormat = await phAccessHelper.getSupportedPhotoFormats(photoAccessHelper.PhotoType.IMAGE);
     let result = '';
     for (let i = 0; i < imageFormat.length; i++) {

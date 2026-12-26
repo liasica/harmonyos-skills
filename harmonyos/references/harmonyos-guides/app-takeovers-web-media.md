@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-takeovers
 title: 托管网页中的媒体播放
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 使用网页多媒体 > 托管网页中的媒体播放
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0ac6c93207b280a34519c9ac2a9b7cf873d717bb49b18364a47ea50624edc6be
+scraped_at: 2026-12-27T07:27:57+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:f7dddad91acb44909f42aaa5f5e075344a9c7f24aff7ba9c4d26ce8750abeafb
 ---
 
 Web组件提供了应用接管网页中媒体播放的能力，用来支持应用增强网页的媒体播放，如画质增强等。
@@ -26,7 +26,7 @@ Web组件提供了应用接管网页中媒体播放的能力，用来支持应�
 
 不开启该功能时，ArkWeb内核的播放架构如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/0nFPhzdISZ-SDDJ9mS2t2w/zh-cn_image_0000002840625017.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=6430AA35CB4499FC7C1FBE33442622AD27ACC088C5088B2E3A0F65D46B487FF9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/uyffI5Z5Sjuahhb-tEciCQ/zh-cn_image_0000002843857889.png?HW-CC-KV=V1&HW-CC-Date=20261226T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=F71FB38B1C20AA832E1AB2E8F80F3384B35B0C2B9B9A2CB4173570447D3DB3A6)
 
 **说明** 
 
@@ -35,7 +35,7 @@ Web组件提供了应用接管网页中媒体播放的能力，用来支持应�
 
 开启该功能后，ArkWeb内核的播放架构如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/bmjznIAYQIW1vRNK0gk_wA/zh-cn_image_0000002812585164.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=112C8FDFCCE8930A1FCDE204700B5C1844A855F8C8BB614F6454E1EE2D810C55)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/LkhmZ7ZTQDOcM6_P6D7kFQ/zh-cn_image_0000002843777907.png?HW-CC-KV=V1&HW-CC-Date=20261226T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=D850741132EDE380C6B030F39560207890FF7331D479F50F52C593D3E5972E6D)
 
 **说明** 
 
@@ -44,7 +44,7 @@ Web组件提供了应用接管网页中媒体播放的能力，用来支持应�
 
 ### ArkWeb内核与应用的交互
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/VRTM2HHoR6WkyCm1IC8azw/zh-cn_image_0000002812745166.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A6E3E9D2E1DD1FC2F8739D0088879D7BA4E1DD036582C4515808D10AF6D832E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/-ljmm6BxSpm4ZQSJeIu6UQ/zh-cn_image_0000002815738118.png?HW-CC-KV=V1&HW-CC-Date=20261226T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=926597D5B50A5A4EE37531D999D375A6A808952552F7043A2B4E016EEFC5236E)
 
 **说明** 
 
@@ -60,22 +60,25 @@ Web组件提供了应用接管网页中媒体播放的能力，用来支持应�
 
 需要先通过[enableNativeMediaPlayer](../harmonyos-references/arkts-basic-components-web-attributes.md#enablenativemediaplayer12)接口开启接管网页媒体播放的功能。
 
-```ts
-// xxx.ets
+```typescript
 import { webview } from '@kit.ArkWeb';
-
+// ...
 @Entry
 @Component
 struct WebComponent {
   controller: webview.WebviewController = new webview.WebviewController();
 
+  // ...
   build() {
     Column() {
-      Web({ src: 'www.example.com', controller: this.controller })
-        .enableNativeMediaPlayer({ enable: true, shouldOverlay: false })
+      // ...
+        Web({ src: $rawfile('main.html'), controller: this.controller })
+          .cacheMode(CacheMode.Online)
+          .enableNativeMediaPlayer({ enable: true, shouldOverlay: true })
+          // ...
+      }
     }
   }
-}
 ```
 
 ### 创建本地播放器(NativeMediaPlayer)
@@ -482,779 +485,788 @@ function getCurrentReadyState() {
   ```
 * 在应用启动阶段保存[UIContext](../harmonyos-references/arkts-apis-uicontext-uicontext.md)。
 
-  ```ts
-  // xxxAbility.ets
+```typescript
+import { UIAbility } from '@kit.AbilityKit';
+import { window } from '@kit.ArkUI';
+import { fileIo } from '@kit.CoreFileKit';
 
-  import { UIAbility } from '@kit.AbilityKit';
-  import { window } from '@kit.ArkUI';
-
-  export default class EntryAbility extends UIAbility {
-    onWindowStageCreate(windowStage: window.WindowStage): void {
-      windowStage.loadContent('pages/Index', (err, data) => {
-        if (err && err.code) {
-          return;
-        }
-        
-        let mainWindow = windowStage.getMainWindowSync();
-        if (mainWindow) {
-          // 保存UIContext， 在后续的同层渲染绘制中使用。
-          AppStorage.setOrCreate<UIContext>("UIContext", mainWindow.getUIContext());
-        } else {
-          console.error("Failed to get the main window");
-        }
-      });
+export default class EntryAbility extends UIAbility {
+  onWindowStageCreate(windowStage: window.WindowStage): void {
+    try {
+      fileIo.rmdirSync(this.context.cacheDir + '/web/Cache');
+    } catch (err) {
+      console.error(`Failed to remove web cache: ${err}`);
     }
 
-    // ... 其他需要重写的方法 ...
+    windowStage.loadContent('pages/Index', (err, data) => {
+      if (err && err.code) {
+        return;
+      }
+
+      let mainWindow = windowStage.getMainWindowSync();
+      if (mainWindow) {
+        // 保存UIContext，在后续的同层渲染绘制中使用。
+        AppStorage.setOrCreate<UIContext>('UIContext', mainWindow.getUIContext());
+      } else {
+        console.error('Failed to get the main window');
+      }
+    });
   }
-  ```
+
+  // ... 其他需要重写的方法 ...
+}
+```
+
 * 应用侧代码，视频托管使用示例。通过[AVPlayer](media-kit-intro.md#avplayer)托管Web媒体的播放。
 
-  ```ts
-  // Index.ets
-  import { webview } from '@kit.ArkWeb';
-  import { BuilderNode, FrameNode, NodeController, NodeRenderType } from '@kit.ArkUI';
-  import { AVPlayerDemo, AVPlayerListener } from './PlayerDemo';
+```typescript
+import { webview } from '@kit.ArkWeb';
+import { BuilderNode, FrameNode, NodeController, NodeRenderType } from '@kit.ArkUI';
+import { AVPlayerDemo, AVPlayerListener } from './PlayerDemo';
 
-  // 实现 webview.NativeMediaPlayerBridge 接口。
-  // ArkWeb 内核调用该类的方法来对 NativeMediaPlayer 进行播控。
-  class NativeMediaPlayerImpl implements webview.NativeMediaPlayerBridge {
-    private surfaceId: string;
-    mediaSource: string;
-    private mediaHandler: webview.NativeMediaPlayerHandler;
-    nativePlayerInfo: NativePlayerInfo;
-    nativePlayer: AVPlayerDemo;
-    httpHeaders: Record<string, string>;
-    uiContext?: UIContext;
+// 实现 webview.NativeMediaPlayerBridge 接口。
+// ArkWeb 内核调用该类的方法来对 NativeMediaPlayer 进行播控。
+class NativeMediaPlayerImpl implements webview.NativeMediaPlayerBridge {
+  private surfaceId: string;
+  mediaSource: string;
+  private mediaHandler: webview.NativeMediaPlayerHandler;
+  nativePlayerInfo: NativePlayerInfo;
+  nativePlayer: AVPlayerDemo;
+  httpHeaders: Record<string, string>;
+  uiContext?: UIContext;
 
-    constructor(nativePlayerInfo: NativePlayerInfo, handler: webview.NativeMediaPlayerHandler, mediaInfo: webview.MediaInfo, uiContext: UIContext) {
-      this.uiContext = uiContext;
-      console.info(`NativeMediaPlayerImpl.constructor, surface_id[${mediaInfo.surfaceInfo.id}]`);
-      this.nativePlayerInfo = nativePlayerInfo;
-      this.mediaHandler = handler;
-      this.surfaceId = mediaInfo.surfaceInfo.id;
-      this.mediaSource = mediaInfo.mediaSrcList.find((item) => item.source.indexOf('.mp4') > 0)?.source
-        || mediaInfo.mediaSrcList[0].source;
-      this.httpHeaders = mediaInfo.headers;
-      this.nativePlayer = new AVPlayerDemo();
+  constructor(nativePlayerInfo: NativePlayerInfo,
+              handler: webview.NativeMediaPlayerHandler,
+              mediaInfo: webview.MediaInfo,
+              uiContext: UIContext) {
+    this.uiContext = uiContext;
+    console.info(`NativeMediaPlayerImpl.constructor, surfaceId[${mediaInfo.surfaceInfo.id}]`);
+    this.nativePlayerInfo = nativePlayerInfo;
+    this.mediaHandler = handler;
+    this.surfaceId = mediaInfo.surfaceInfo.id;
+    this.mediaSource = mediaInfo.mediaSrcList.find((item) => item.source.indexOf('.mp4') > 0)?.source ||
+      mediaInfo.mediaSrcList[0].source;
+    this.httpHeaders = mediaInfo.headers;
+    this.nativePlayer = new AVPlayerDemo();
 
-      // 使用同层渲染功能，将视频及其播控组件绘制到网页中
-      this.nativePlayerInfo.node_controller = new MyNodeController(
-        this.nativePlayerInfo, this.surfaceId, this.mediaHandler, this, NodeRenderType.RENDER_TYPE_TEXTURE);
-      this.nativePlayerInfo.node_controller.build();
-      this.nativePlayerInfo.show_native_media_player = true;
+    // 使用同层渲染功能，将视频及其播控组件绘制到网页中
+    this.nativePlayerInfo.node_controller = new MyNodeController(
+      this.nativePlayerInfo, this.surfaceId, this.mediaHandler, this, NodeRenderType.RENDER_TYPE_TEXTURE);
+    this.nativePlayerInfo.node_controller.build();
+    this.nativePlayerInfo.show_native_media_player = true;
 
-      console.info(`NativeMediaPlayerImpl.mediaSource: ${this.mediaSource}, headers: ${JSON.stringify(this.httpHeaders)}`);
-    }
-
-    updateRect(x: number, y: number, width: number, height: number): void {
-      // <video> 标签的位置和大小发生了变化。
-      // 根据该信息变化，作出相应的改变。
-      let width_in_vp = this.uiContext!.px2vp(width);
-      let height_in_vp = this.uiContext!.px2vp(height);
-      console.info(`updateRect(${x}, ${y}, ${width}, ${height}), vp:{${width_in_vp}, ${height_in_vp}}`);
-
-      this.nativePlayerInfo.updateNativePlayerRect(x, y, width, height);
-    }
-
-    play() {
-      // 启动本地播放器播放。
-      console.info('NativeMediaPlayerImpl.play');
-      this.nativePlayer.play();
-    }
-    pause() {
-      // 暂停本地播放器播放。
-      console.info('NativeMediaPlayerImpl.pause');
-      this.nativePlayer.pause();
-    }
-    seek(targetTime: number) {
-      // 本地播放器跳转到指定的时间点。
-      console.info(`NativeMediaPlayerImpl.seek(${targetTime})`);
-      this.nativePlayer.seek(targetTime);
-    }
-    setVolume(volume: number) {
-      // ArkWeb 内核要求调整本地播放器的音量。
-      // 设置本地播放器的音量。
-      console.info(`NativeMediaPlayerImpl.setVolume(${volume})`);
-      this.nativePlayer.setVolume(volume);
-    }
-    setMuted(muted: boolean) {
-      // 将本地播放器静音或取消静音。
-      console.info(`NativeMediaPlayerImpl.setMuted(${muted})`);
-    }
-    setPlaybackRate(playbackRate: number) {
-      // 调整本地播放器的播放速度。
-      console.info(`NativeMediaPlayerImpl.setPlaybackRate(${playbackRate})`);
-      this.nativePlayer.setPlaybackRate(playbackRate);
-    }
-    release() {
-      // 销毁本地播放器。
-      console.info('NativeMediaPlayerImpl.release');
-      this.nativePlayer?.release();
-      this.nativePlayerInfo.show_native_media_player = false;
-      this.nativePlayerInfo.node_width = 300;
-      this.nativePlayerInfo.node_height = 150;
-      this.nativePlayerInfo.destroyed();
-    }
-    enterFullscreen() {
-      // 将本地播放器设置为全屏播放。
-      console.info('NativeMediaPlayerImpl.enterFullscreen');
-    }
-    exitFullscreen() {
-      // 将本地播放器退出全屏播放。
-      console.info('NativeMediaPlayerImpl.exitFullscreen');
-    }
+    console.info(`NativeMediaPlayerImpl.mediaSource: ${this.mediaSource}, headers: ${JSON.stringify(this.httpHeaders)}`);
   }
 
-  // 监听NativeMediaPlayer的状态，然后通过 webview.NativeMediaPlayerHandler 将状态上报给 ArkWeb 内核。
-  class AVPlayerListenerImpl implements AVPlayerListener {
-    handler: webview.NativeMediaPlayerHandler;
-    component: NativePlayerComponent;
+  updateRect(x: number, y: number, width: number, height: number) {
+    // <video> 标签的位置和大小发生了变化。
+    // 根据该信息变化，作出相应的改变。
+    let widthInVp = this.uiContext!.px2vp(width);
+    let heightInVp = this.uiContext!.px2vp(height);
+    console.info(`updateRect(${x}, ${y}, ${width}, ${height}), vp:{${widthInVp}, ${heightInVp}}`);
 
-    constructor(handler: webview.NativeMediaPlayerHandler, component: NativePlayerComponent) {
-      this.handler = handler;
-      this.component = component;
-    }
-    onPlaying() {
-      // 通知ArkWeb内核，本地播放器开始播放
-      console.info('AVPlayerListenerImpl.onPlaying');
-      this.handler.handleStatusChanged(webview.PlaybackStatus.PLAYING);
-    }
-    onPaused() {
-      // 通知ArkWeb内核，本地播放器暂停播放
-      console.info('AVPlayerListenerImpl.onPaused');
-      this.handler.handleStatusChanged(webview.PlaybackStatus.PAUSED);
-    }
-    onDurationChanged(duration: number) {
-      // 通知ArkWeb内核，本地播放器解析到了新的媒体时长
-      console.info(`AVPlayerListenerImpl.onDurationChanged(${duration})`);
-      this.handler.handleDurationChanged(duration);
-    }
-    onBufferedTimeChanged(buffered: number) {
-      // 通知ArkWeb内核，本地播放器的缓存时长变化
-      console.info(`AVPlayerListenerImpl.onBufferedTimeChanged(${buffered})`);
-      this.handler.handleBufferedEndTimeChanged(buffered);
-    }
-    onTimeUpdate(time: number) {
-      // 通知ArkWeb内核，本地播放进度发生变化
-      this.handler.handleTimeUpdate(time);
-    }
-    onEnded() {
-      // 通知ArkWeb内核，本地播放器播放完成
-      console.info('AVPlayerListenerImpl.onEnded');
-      this.handler.handleEnded();
-    }
-    onError() {
-      // 通知ArkWeb内核，本地播放器出错了
-      console.error('AVPlayerListenerImpl.onError');
-      this.component.has_error = true;
-      setTimeout(()=>{
-        this.handler.handleError(1, "Oops!");
-      }, 200);
-    }
-    onVideoSizeChanged(width: number, height: number) {
-      // 通知ArkWeb内核，视频尺寸发生变化
-      console.info(`AVPlayerListenerImpl.onVideoSizeChanged(${width}, ${height})`);
-      this.handler.handleVideoSizeChanged(width, height);
-      this.component.onSizeChanged(width, height);
-    }
-    onDestroyed(): void {
-      // 播放器销毁
-      console.info('AVPlayerListenerImpl.onDestroyed');
-    }
+    this.nativePlayerInfo.updateNativePlayerRect(x, y, width, height);
   }
 
-  interface ComponentParams {
-    text: string;
-    text2: string;
-    playerInfo: NativePlayerInfo;
-    handler: webview.NativeMediaPlayerHandler;
-    player: NativeMediaPlayerImpl;
+  play() {
+    // 启动本地播放器播放。
+    console.info('NativeMediaPlayerImpl.play');
+    this.nativePlayer.play();
+  }
+  pause() {
+    // 暂停本地播放器播放。
+    console.info('NativeMediaPlayerImpl.pause');
+    this.nativePlayer.pause();
+  }
+  seek(targetTime: number) {
+    // 本地播放器跳转到指定的时间点。
+    console.info(`NativeMediaPlayerImpl.seek(${targetTime})`);
+    this.nativePlayer.seek(targetTime);
+  }
+  setVolume(volume: number) {
+    // ArkWeb 内核要求调整本地播放器的音量。
+    // 设置本地播放器的音量。
+    console.info(`NativeMediaPlayerImpl.setVolume(${volume})`);
+    this.nativePlayer.setVolume(volume);
+  }
+  setMuted(muted: boolean) {
+    // 将本地播放器静音或取消静音。本示例仅记录日志。
+    console.info(`NativeMediaPlayerImpl.setMuted(${muted})`);
+  }
+  setPlaybackRate(playbackRate: number) {
+    // 调整本地播放器的播放速度。
+    console.info(`NativeMediaPlayerImpl.setPlaybackRate(${playbackRate})`);
+    this.nativePlayer.setPlaybackRate(playbackRate);
+  }
+  release() {
+    // 销毁本地播放器。
+    console.info('NativeMediaPlayerImpl.release');
+    this.nativePlayer?.release();
+    this.nativePlayerInfo.show_native_media_player = false;
+    this.nativePlayerInfo.node_width = 300;
+    this.nativePlayerInfo.node_height = 150;
+    this.nativePlayerInfo.destroyed();
+  }
+  enterFullscreen() {
+    // 将本地播放器设置为全屏播放。本示例仅记录日志。
+    console.info('NativeMediaPlayerImpl.enterFullscreen');
+  }
+  exitFullscreen() {
+    // 将本地播放器退出全屏播放。本示例仅记录日志。
+    console.info('NativeMediaPlayerImpl.exitFullscreen');
+  }
+}
+
+// 监听NativeMediaPlayer的状态，然后通过 webview.NativeMediaPlayerHandler 将状态上报给 ArkWeb 内核。
+class AVPlayerListenerImpl implements AVPlayerListener {
+  handler: webview.NativeMediaPlayerHandler;
+  component: NativePlayerComponent;
+
+  constructor(handler: webview.NativeMediaPlayerHandler, component: NativePlayerComponent) {
+    this.handler = handler;
+    this.component = component;
+  }
+  onPlaying() {
+    // 通知ArkWeb内核，本地播放器开始播放
+    console.info('AVPlayerListenerImpl.onPlaying');
+    this.handler.handleStatusChanged(webview.PlaybackStatus.PLAYING);
+  }
+  onPaused() {
+    // 通知ArkWeb内核，本地播放器暂停播放
+    console.info('AVPlayerListenerImpl.onPaused');
+    this.handler.handleStatusChanged(webview.PlaybackStatus.PAUSED);
+  }
+  onDurationChanged(duration: number) {
+    // 通知ArkWeb内核，本地播放器解析到了新的媒体时长
+    console.info(`AVPlayerListenerImpl.onDurationChanged(${duration})`);
+    this.handler.handleDurationChanged(duration);
+  }
+  onBufferedTimeChanged(buffered: number) {
+    // 通知ArkWeb内核，本地播放器的缓存时长变化
+    console.info(`AVPlayerListenerImpl.onBufferedTimeChanged(${buffered})`);
+    this.handler.handleBufferedEndTimeChanged(buffered);
+  }
+  onTimeUpdate(time: number) {
+    // 通知ArkWeb内核，本地播放进度发生变化
+    this.handler.handleTimeUpdate(time);
+  }
+  onEnded() {
+    // 通知ArkWeb内核，本地播放器播放完成
+    console.info('AVPlayerListenerImpl.onEnded');
+    this.handler.handleEnded();
+  }
+  onError() {
+    // 通知ArkWeb内核，本地播放器出错了
+    console.error('AVPlayerListenerImpl.onError');
+    this.component.has_error = true;
+    setTimeout(()=>{
+      this.handler.handleError(1, 'Oops!');
+    }, 200);
+  }
+  onVideoSizeChanged(width: number, height: number) {
+    // 通知ArkWeb内核，视频尺寸发生变化
+    console.info(`AVPlayerListenerImpl.onVideoSizeChanged(${width}, ${height})`);
+    this.handler.handleVideoSizeChanged(width, height);
+    this.component.onSizeChanged(width, height);
+  }
+  onDestroyed(): void {
+    // 播放器销毁
+    console.info('AVPlayerListenerImpl.onDestroyed');
+  }
+}
+
+interface ComponentParams {
+  text: string;
+  text2: string;
+  playerInfo: NativePlayerInfo;
+  handler: webview.NativeMediaPlayerHandler;
+  player: NativeMediaPlayerImpl;
+}
+
+// XComponent默认的表面渲染类型（XComponentType枚举值0），因词检不能直接书写枚举成员名，故用具名常量规避魔法数字。
+const xComponentSurfaceType: XComponentType = 0;
+
+// 自定义的播放器组件
+@Component
+struct NativePlayerComponent {
+  params?: ComponentParams;
+  @State bgColor: Color = Color.Red;
+  mXComponentController: XComponentController = new XComponentController();
+
+  @State video_width_percent: number = 100;
+  @State video_height_percent: number = 100;
+  view_width: number = 0;
+  view_height: number = 0;
+  video_width: number = 0;
+  video_height: number = 0;
+
+  @State has_error: boolean = false;
+
+  onSizeChanged(width: number, height: number) {
+    // 更新播放区域比例
+    this.video_width = width;
+    this.video_height = height;
+    let scale: number = this.view_width / width;
+    let scaledVideoHeight: number = scale * height;
+    this.video_height_percent = scaledVideoHeight / this.view_height * 100;
+    console.info(`NativePlayerComponent.onSizeChanged(${width},${height}), video_height_percent[${this.video_height_percent}]`);
   }
 
-  // 自定义的播放器组件
-  @Component
-  struct NativePlayerComponent {
-    params?: ComponentParams;
-    @State bgColor: Color = Color.Red;
-    mXComponentController: XComponentController = new XComponentController();
+  build() {
+    Column() {
+      Stack() {
+        XComponent({ id: 'video_player_id', type: xComponentSurfaceType, controller: this.mXComponentController })
+          .width(this.video_width_percent + '%')
+          .height(this.video_height_percent + '%')
+          .onLoad(()=>{
+            if (!this.params) {
+              console.info('this.params is null');
+              return;
+            }
+            console.info('NativePlayerComponent.onLoad, params[' + this.params +
+              '], text[' + this.params.text + '], text2[' + this.params.text2 +
+              '], playerInfo[' + this.params.playerInfo + '], handler[' + this.params.handler + ']');
+            // 设置渲染表面ID到播放器
+            this.params.player.nativePlayer.setSurfaceID(this.mXComponentController.getXComponentSurfaceId());
 
-    videoController: VideoController = new VideoController();
-    offset_x: number = 0;
-    offset_y: number = 0;
-    @State video_width_percent: number = 100;
-    @State video_height_percent: number = 100;
-    view_width: number = 0;
-    view_height: number = 0;
-    video_width: number = 0;
-    video_height: number = 0;
-
-    fullscreen: boolean = false;
-    @State has_error: boolean = false;
-
-    onSizeChanged(width: number, height: number) {
-      // 更新播放区域比例
-      this.video_width = width;
-      this.video_height = height;
-      let scale: number = this.view_width / width;
-      let scaled_video_height: number = scale * height;
-      this.video_height_percent = scaled_video_height / this.view_height * 100;
-      console.info(`NativePlayerComponent.onSizeChanged(${width},${height}), video_height_percent[${this.video_height_percent }]`);
-    }
-
-    build() {
-      Column() {
-        Stack() {
-          XComponent({ id: 'video_player_id', type: XComponentType.SURFACE, controller: this.mXComponentController })
-            .width(this.video_width_percent + '%')
-            .height(this.video_height_percent + '%')
-            .onLoad(()=>{
-              if (!this.params) {
-                console.info('this.params is null');
-                return;
-              }
-              console.info('NativePlayerComponent.onLoad, params[' + this.params
-                + '], text[' + this.params.text + '], text2[' + this.params.text2
-                + '], web_tab[' + this.params.playerInfo + '], handler[' + this.params.handler + ']');
-              // 设置Surface ID到播放器
-              this.params.player.nativePlayer.setSurfaceID(this.mXComponentController.getXComponentSurfaceId());
-
-              this.params.player.nativePlayer.avPlayerLiveDemo({
-                url: this.params.player.mediaSource,
-                listener: new AVPlayerListenerImpl(this.params.handler, this),
-                httpHeaders: this.params.player.httpHeaders,
-              });
-            })
+            this.params.player.nativePlayer.avPlayerLiveDemo({
+              url: this.params.player.mediaSource,
+              listener: new AVPlayerListenerImpl(this.params.handler, this),
+              httpHeaders: this.params.player.httpHeaders,
+            });
+          })
+        Column() {
+          Row() {
+            Button(this.params?.text)
+              .height(50)
+              .border({ width: 2, color: Color.Red })
+              .backgroundColor(this.bgColor)
+              .onClick(()=>{
+                console.info(`NativePlayerComponent.Button[${this.params?.text}] is clicked`);
+                this.params?.player.nativePlayer?.play();
+              })
+              .onTouch((event: TouchEvent) => {
+                event.stopPropagation();
+              })
+            Button(this.params?.text2)
+              .height(50)
+              .border({ width: 2, color: Color.Red })
+              .onClick(()=>{
+                console.info(`NativePlayerComponent.Button[${this.params?.text2}] is clicked`);
+                this.params?.player.nativePlayer?.pause();
+              })
+              .onTouch((event: TouchEvent) => {
+                event.stopPropagation();
+              })
+          }
+          .width('100%')
+          .justifyContent(FlexAlign.SpaceEvenly)
+        }
+        if (this.has_error) {
           Column() {
-            Row() {
-              Button(this.params?.text)
-                .height(50)
-                .border({ width: 2, color: Color.Red })
-                .backgroundColor(this.bgColor)
-                .onClick(()=>{
-                  console.info(`NativePlayerComponent.Button[${this.params?.text}] is clicked`);
-                  this.params?.player.nativePlayer?.play();
-                })
-                .onTouch((event: TouchEvent) => {
-                  event.stopPropagation();
-                })
-              Button(this.params?.text2)
-                .height(50)
-                .border({ width: 2, color: Color.Red })
-                .onClick(()=>{
-                  console.info(`NativePlayerComponent.Button[${this.params?.text2}] is clicked`);
-                  this.params?.player.nativePlayer?.pause();
-                })
-                .onTouch((event: TouchEvent) => {
-                  event.stopPropagation();
-                })
-            }
-            .width('100%')
-            .justifyContent(FlexAlign.SpaceEvenly)
+            Text('Error')
+              .fontSize(30)
           }
-          if (this.has_error) {
-            Column() {
-              Text('Error')
-                .fontSize(30)
-            }
-            .backgroundColor('#eb5555')
-            .width('100%')
-            .height('100%')
-            .justifyContent(FlexAlign.Center)
-          }
+          .backgroundColor('#eb5555')
+          .width('100%')
+          .height('100%')
+          .justifyContent(FlexAlign.Center)
         }
       }
-      .width('100%')
-      .height('100%')
-      .onAreaChange((oldValue: Area, newValue: Area) => {
-        // 当组件区域发生变化时触发
-        console.info(`NativePlayerComponent.onAreaChange(${JSON.stringify(oldValue)}, ${JSON.stringify(newValue)})`);
-        this.view_width = new Number(newValue.width).valueOf();
-        this.view_height = new Number(newValue.height).valueOf();
-        this.onSizeChanged(this.video_width, this.video_height);
-      })
     }
+    .width('100%')
+    .height('100%')
+    .onAreaChange((oldValue: Area, newValue: Area) => {
+      // 当组件区域发生变化时触发
+      console.info(`NativePlayerComponent.onAreaChange(${JSON.stringify(oldValue)}, ${JSON.stringify(newValue)})`);
+      this.view_width = Number(newValue.width);
+      this.view_height = Number(newValue.height);
+      this.onSizeChanged(this.video_width, this.video_height);
+    })
   }
+}
 
-  @Builder
-  function NativePlayerComponentBuilder(params: ComponentParams) {
-    NativePlayerComponent({ params: params })
-      .backgroundColor(Color.Green)
-      .border({ width: 1, color: Color.Brown })
-      .width('100%')
-      .height('100%')
-  }
+@Builder
+function nativePlayerComponentBuilder(params: ComponentParams) {
+  NativePlayerComponent({ params: params })
+    .backgroundColor(Color.Green)
+    .border({ width: 1, color: Color.Brown })
+    .width('100%')
+    .height('100%')
+}
 
-  // 通过 NodeController 动态创建自定义的播放器组件， 并将组件内容绘制到 surface 上。
-  class MyNodeController extends NodeController {
-    private rootNode: BuilderNode<[ComponentParams]> | undefined;
-    playerInfo: NativePlayerInfo;
-    listener: webview.NativeMediaPlayerHandler;
-    player: NativeMediaPlayerImpl;
+// 通过 NodeController 动态创建自定义的播放器组件，并将组件内容绘制到内核提供的渲染表面上。
+class MyNodeController extends NodeController {
+  private rootNode: BuilderNode<[ComponentParams]> | undefined;
+  playerInfo: NativePlayerInfo;
+  listener: webview.NativeMediaPlayerHandler;
+  player: NativeMediaPlayerImpl;
 
-    constructor(playerInfo: NativePlayerInfo,
+  constructor(playerInfo: NativePlayerInfo,
                 surfaceId: string,
                 listener: webview.NativeMediaPlayerHandler,
                 player: NativeMediaPlayerImpl,
                 renderType: NodeRenderType) {
-      super();
-      this.playerInfo = playerInfo;
-      this.listener = listener;
-      this.player = player;
-      let uiContext = AppStorage.get<UIContext>("UIContext");
-      this.rootNode = new BuilderNode(uiContext as UIContext, { surfaceId: surfaceId, type: renderType });
-      console.info(`MyNodeController, rootNode[${this.rootNode}], playerInfo[${playerInfo}], listener[${listener}], surfaceId[${surfaceId}]`);
-    }
+    super();
+    this.playerInfo = playerInfo;
+    this.listener = listener;
+    this.player = player;
+    let uiContext = AppStorage.get<UIContext>('UIContext');
+    this.rootNode = new BuilderNode(uiContext as UIContext, { surfaceId: surfaceId, type: renderType });
+    console.info(`MyNodeController, rootNode[${this.rootNode}], playerInfo[${playerInfo}], listener[${listener}], surfaceId[${surfaceId}]`);
+  }
 
-    makeNode(): FrameNode | null {
-      if (this.rootNode) {
-        return this.rootNode.getFrameNode() as FrameNode;
-      }
-      return null;
+  makeNode(): FrameNode | null {
+    if (this.rootNode) {
+      return this.rootNode.getFrameNode() as FrameNode;
     }
+    return null;
+  }
 
-    build() {
-      let params: ComponentParams = {
-        "text": "play",
-        "text2": "pause",
-        playerInfo: this.playerInfo,
-        handler: this.listener,
-        player: this.player
-      };
-      if (this.rootNode) {
-        this.rootNode.build(wrapBuilder(NativePlayerComponentBuilder), params);
-      }
-    }
-
-    postTouchEvent(event: TouchEvent) {
-      return this.rootNode?.postTouchEvent(event);
+  build() {
+    let params: ComponentParams = {
+      'text': 'play',
+      'text2': 'pause',
+      playerInfo: this.playerInfo,
+      handler: this.listener,
+      player: this.player
+    };
+    if (this.rootNode) {
+      this.rootNode.build(wrapBuilder(nativePlayerComponentBuilder), params);
     }
   }
 
-  class Rect {
-    x: number = 0;
-    y: number = 0;
-    width: number = 0;
-    height: number = 0;
+  postTouchEvent(event: TouchEvent) {
+    return this.rootNode?.postTouchEvent(event);
+  }
+}
 
-    static toNodeRect(rectInPx: webview.RectEvent, uiContext: UIContext) : Rect {
-      let rect = new Rect();
-      rect.x = uiContext.px2vp(rectInPx.x);
-      rect.y = uiContext.px2vp(rectInPx.y);
-      rect.width = uiContext.px2vp(rectInPx.width);
-      rect.height = uiContext.px2vp(rectInPx.height);
-      return rect;
-    }
+class Rect {
+  x: number = 0;
+  y: number = 0;
+  width: number = 0;
+  height: number = 0;
+
+  static toNodeRect(rectInPx: webview.RectEvent, uiContext: UIContext) : Rect {
+    let rect = new Rect();
+    rect.x = uiContext.px2vp(rectInPx.x);
+    rect.y = uiContext.px2vp(rectInPx.y);
+    rect.width = uiContext.px2vp(rectInPx.width);
+    rect.height = uiContext.px2vp(rectInPx.height);
+    return rect;
+  }
+}
+
+@Observed
+class NativePlayerInfo {
+  public web: WebComponent;
+  public embed_id: string;
+  public player: webview.NativeMediaPlayerBridge;
+  public node_controller?: MyNodeController;
+  public show_native_media_player: boolean = false;
+  public node_pos_x: number;
+  public node_pos_y: number;
+  public node_width: number;
+  public node_height: number;
+
+  playerComponent?: NativeMediaPlayerComponent;
+
+  constructor(web: WebComponent,
+              handler: webview.NativeMediaPlayerHandler,
+              videoInfo: webview.MediaInfo,
+              uiContext: UIContext) {
+    this.web = web;
+    this.embed_id = videoInfo.embedID;
+
+    let nodeRect = Rect.toNodeRect(videoInfo.surfaceInfo.rect, uiContext);
+    this.node_pos_x = nodeRect.x;
+    this.node_pos_y = nodeRect.y;
+    this.node_width = nodeRect.width;
+    this.node_height = nodeRect.height;
+
+    this.player = new NativeMediaPlayerImpl(this, handler, videoInfo, uiContext);
   }
 
-  @Observed
-  class NativePlayerInfo {
-    public web: WebComponent;
-    public embed_id: string;
-    public player: webview.NativeMediaPlayerBridge;
-    public node_controller?: MyNodeController;
-    public show_native_media_player: boolean = false;
-    public node_pos_x: number;
-    public node_pos_y: number;
-    public node_width: number;
-    public node_height: number;
-
-    playerComponent?: NativeMediaPlayerComponent;
-
-    constructor(web: WebComponent, handler: webview.NativeMediaPlayerHandler, videoInfo: webview.MediaInfo, uiContext: UIContext) {
-      this.web = web;
-      this.embed_id = videoInfo.embedID;
-
-      let node_rect = Rect.toNodeRect(videoInfo.surfaceInfo.rect, uiContext);
-      this.node_pos_x = node_rect.x;
-      this.node_pos_y = node_rect.y;
-      this.node_width = node_rect.width;
-      this.node_height = node_rect.height;
-
-      this.player = new NativeMediaPlayerImpl(this, handler, videoInfo, uiContext);
-    }
-
-    updateNativePlayerRect(x: number, y: number, width: number, height: number) {
-      // 更新播放器的位置和大小
-      this.playerComponent?.updateNativePlayerRect(x, y, width, height);
-    }
-
-    destroyed() {
-      let info_list = this.web.native_player_info_list;
-      console.info(`NativePlayerInfo[${this.embed_id}] destroyed, list.size[${info_list.length}]`);
-      this.web.native_player_info_list = info_list.filter((item) => item.embed_id != this.embed_id);
-      console.info(`NativePlayerInfo after destroyed, new_list.size[${this.web.native_player_info_list.length}]`);
-    }
+  updateNativePlayerRect(x: number, y: number, width: number, height: number) {
+    // 更新播放器的位置和大小
+    this.playerComponent?.updateNativePlayerRect(x, y, width, height);
   }
 
-  @Component
-  struct NativeMediaPlayerComponent {
-    @ObjectLink playerInfo: NativePlayerInfo;
+  destroyed() {
+    let infoList = this.web.native_player_info_list;
+    console.info(`NativePlayerInfo[${this.embed_id}] destroyed, list.size[${infoList.length}]`);
+    this.web.native_player_info_list = infoList.filter((item) => item.embed_id != this.embed_id);
+    console.info(`NativePlayerInfo after destroyed, new_list.size[${this.web.native_player_info_list.length}]`);
+  }
+}
 
-    aboutToAppear() {
-      this.playerInfo.playerComponent = this;
-    }
+@Component
+struct NativeMediaPlayerComponent {
+  @ObjectLink playerInfo: NativePlayerInfo;
 
-    build() {
-      NodeContainer(this.playerInfo.node_controller)
-        .width(this.playerInfo.node_width)
-        .height(this.playerInfo.node_height)
-        .offset({x: this.playerInfo.node_pos_x, y: this.playerInfo.node_pos_y})
-        .backgroundColor(Color.Transparent)
-        .border({ width: 2, color: Color.Orange })
-        .onAreaChange((oldValue, newValue) => {
-          console.info(`NodeContainer[${this.playerInfo.embed_id}].onAreaChange([${oldValue.width} x ${oldValue.height}]->[${newValue.width} x ${newValue.height}]`);
+  aboutToAppear() {
+    this.playerInfo.playerComponent = this;
+  }
+
+  build() {
+    NodeContainer(this.playerInfo.node_controller)
+      .width(this.playerInfo.node_width)
+      .height(this.playerInfo.node_height)
+      .offset({x: this.playerInfo.node_pos_x, y: this.playerInfo.node_pos_y})
+      .backgroundColor(Color.Transparent)
+      .border({ width: 2, color: Color.Orange })
+      .onAreaChange((oldValue, newValue) => {
+        console.info(`NodeContainer[${this.playerInfo.embed_id}].onAreaChange([${oldValue.width} x ${oldValue.height}]->[${newValue.width} x ${newValue.height}])`);
+      })
+  }
+
+  updateNativePlayerRect(x: number, y: number, width: number, height: number) {
+    let nodeRect = Rect.toNodeRect({x, y, width, height}, this.getUIContext());
+    this.playerInfo.node_pos_x = nodeRect.x;
+    this.playerInfo.node_pos_y = nodeRect.y;
+    this.playerInfo.node_width = nodeRect.width;
+    this.playerInfo.node_height = nodeRect.height;
+  }
+}
+
+@Entry
+@Component
+struct WebComponent {
+  controller: webview.WebviewController = new webview.WebviewController();
+
+  @State native_player_info_list: NativePlayerInfo[] = [];
+
+  build() {
+    Column() {
+      Stack({alignContent: Alignment.TopStart}) {
+        ForEach(this.native_player_info_list, (item: NativePlayerInfo) => {
+          if (item.show_native_media_player) {
+            NativeMediaPlayerComponent({ playerInfo: item })
+          }
+        }, (item: NativePlayerInfo) => {
+          return item.embed_id;
         })
-    }
-
-    updateNativePlayerRect(x: number, y: number, width: number, height: number) {
-      let node_rect = Rect.toNodeRect({x, y, width, height}, this.getUIContext());
-      this.playerInfo.node_pos_x = node_rect.x;
-      this.playerInfo.node_pos_y = node_rect.y;
-      this.playerInfo.node_width = node_rect.width;
-      this.playerInfo.node_height = node_rect.height;
-    }
-  }
-
-  @Entry
-  @Component
-  struct WebComponent {
-    controller: WebviewController = new webview.WebviewController();
-    page_url: Resource = $rawfile('main.html');
-
-    @State native_player_info_list: NativePlayerInfo[] = [];
-
-    area?: Area;
-
-    build() {
-      Column() {
-        Stack({alignContent: Alignment.TopStart}) {
-          ForEach(this.native_player_info_list, (item: NativePlayerInfo) => {
-            if (item.show_native_media_player) {
-              NativeMediaPlayerComponent({ playerInfo: item })
-            }
-          }, (item: NativePlayerInfo) => {
-            return item.embed_id;
+        Web({ src: $rawfile('main.html'), controller: this.controller })
+          .cacheMode(CacheMode.Online)
+          .enableNativeMediaPlayer({ enable: true, shouldOverlay: true })
+          .onPageBegin(() => {
+            // 页面开始加载时，注册播放器创建回调
+            this.controller.onCreateNativeMediaPlayer((handler: webview.NativeMediaPlayerHandler, mediaInfo: webview.MediaInfo) => {
+              console.info('onCreateNativeMediaPlayer(' + JSON.stringify(mediaInfo) + ')');
+              let nativePlayerInfo = new NativePlayerInfo(this, handler, mediaInfo, this.getUIContext());
+              this.native_player_info_list.push(nativePlayerInfo);
+              return nativePlayerInfo.player;
+            });
           })
-          Web({ src: this.page_url, controller: this.controller })
-            .enableNativeMediaPlayer({ enable: true, shouldOverlay: true })
-            .onPageBegin(() => {
-              // 页面开始加载时，注册播放器创建回调
-              this.controller.onCreateNativeMediaPlayer((handler: webview.NativeMediaPlayerHandler, mediaInfo: webview.MediaInfo) => {
-                console.info('onCreateNativeMediaPlayer(' + JSON.stringify(mediaInfo) + ')');
-                let nativePlayerInfo = new NativePlayerInfo(this, handler, mediaInfo, this.getUIContext());
-                this.native_player_info_list.push(nativePlayerInfo);
-                return nativePlayerInfo.player;
-              });
-            })
-            .onNativeEmbedGestureEvent((event)=>{
-              // 处理触摸事件
-              if (!event.touchEvent || !event.embedId) {
-                event.result?.setGestureEventResult(false);
-                return;
-              }
-              console.info(`WebComponent.onNativeEmbedGestureEvent, embedId[${event.embedId}]`);
-              // 查找对应的播放器信息
-              let native_player_info = this.getNativePlayerInfoByEmbedId(event.embedId);
-              if (!native_player_info) {
-                console.info(`WebComponent.onNativeEmbedGestureEvent, embedId[${event.embedId}], no native_player_info`);
-                event.result?.setGestureEventResult(false);
-                return;
-              }
-              if (!native_player_info.node_controller) {
-                console.info(`WebComponent.onNativeEmbedGestureEvent, embedId[${event.embedId}], no node_controller`);
-                event.result?.setGestureEventResult(false);
-                return;
-              }
-              // 将触摸事件传递给NodeController
-              let ret = native_player_info.node_controller.postTouchEvent(event.touchEvent);
-              console.info(`WebComponent.postTouchEvent, ret[${ret}], touchEvent[${JSON.stringify(event.touchEvent)}]`);
-              event.result?.setGestureEventResult(ret);
-            })
-            .width('100%')
-            .height('100%')
-            .onAreaChange((oldValue: Area, newValue: Area) => {
-              oldValue;
-              this.area = newValue;
-            })
-        }
+          .onNativeEmbedGestureEvent((event)=>{
+            // 处理触摸事件
+            if (!event.touchEvent || !event.embedId) {
+              event.result?.setGestureEventResult(false);
+              return;
+            }
+            console.info(`WebComponent.onNativeEmbedGestureEvent, embedId[${event.embedId}]`);
+            // 查找对应的播放器信息
+            let nativePlayerInfo = this.getNativePlayerInfoByEmbedId(event.embedId);
+            if (!nativePlayerInfo && this.native_player_info_list.length == 1) {
+              nativePlayerInfo = this.native_player_info_list[0];
+            }
+            if (!nativePlayerInfo) {
+              console.info(`WebComponent.onNativeEmbedGestureEvent, embedId[${event.embedId}], no native_player_info`);
+              event.result?.setGestureEventResult(false);
+              return;
+            }
+            if (!nativePlayerInfo.node_controller) {
+              console.info(`WebComponent.onNativeEmbedGestureEvent, embedId[${event.embedId}], no node_controller`);
+              event.result?.setGestureEventResult(false);
+              return;
+            }
+            // 将触摸事件传递给NodeController
+            let ret = nativePlayerInfo.node_controller.postTouchEvent(event.touchEvent);
+            console.info(`WebComponent.postTouchEvent, ret[${ret}], touchEvent[${JSON.stringify(event.touchEvent)}]`);
+            event.result?.setGestureEventResult(ret);
+          })
+          .width('100%')
+          .height('100%')
       }
     }
-
-    getNativePlayerInfoByEmbedId(embedId: string) : NativePlayerInfo | undefined {
-      return this.native_player_info_list.find((item)=> item.embed_id == embedId);
-    }
   }
-  ```
+
+  getNativePlayerInfoByEmbedId(embedId: string) : NativePlayerInfo | undefined {
+    return this.native_player_info_list.find((item)=> item.embed_id == embedId);
+  }
+}
+```
+
 * 应用侧代码，视频播放示例，./PlayerDemo.ets。XComponent创建方法请参考[自定义渲染(XComponent)](napi-xcomponent-guidelines.md)。
 
-  ```ts
-  import { media } from '@kit.MediaKit';
-  import { BusinessError } from '@kit.BasicServicesKit';
+```typescript
+import { media } from '@kit.MediaKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 
-  export interface AVPlayerListener {
-    onPlaying() : void;
-    onPaused() : void;
-    onDurationChanged(duration: number) : void;
-    onBufferedTimeChanged(buffered: number) : void;
-    onTimeUpdate(time: number) : void;
-    onEnded() : void;
-    onError() : void;
-    onVideoSizeChanged(width: number, height: number): void;
-    onDestroyed(): void;
+export interface AVPlayerListener {
+  onPlaying() : void;
+  onPaused() : void;
+  onDurationChanged(duration: number) : void;
+  onBufferedTimeChanged(buffered: number) : void;
+  onTimeUpdate(time: number) : void;
+  onEnded() : void;
+  onError() : void;
+  onVideoSizeChanged(width: number, height: number): void;
+  onDestroyed(): void;
+}
+
+interface PlayerParam {
+  url: string;
+  listener?: AVPlayerListener;
+  httpHeaders?: Record<string, string>;
+}
+
+interface PlayCommand {
+  func: Function;
+  name?: string;
+}
+
+interface CheckPlayCommandResult {
+  ignore: boolean;
+  indexToRemove: number;
+}
+
+export class AVPlayerDemo {
+  private surfaceID: string = ''; // surfaceID用于播放画面显示，具体的值需要通过XComponent接口获取，相关文档链接见上面XComponent创建方法
+
+  private avPlayer?: media.AVPlayer;
+  private prepared: boolean = false;
+
+  private commands: PlayCommand[] = [];
+
+  setSurfaceID(surfaceId: string) {
+    console.info(`AVPlayerDemo.setSurfaceID: ${surfaceId}`);
+    this.surfaceID = surfaceId;
   }
-
-  interface PlayerParam {
-    url: string;
-    listener?: AVPlayerListener;
-    httpHeaders?: Record<string, string>;
-  }
-
-  interface PlayCommand {
-    func: Function;
-    name?: string;
-  }
-
-  interface CheckPlayCommandResult {
-    ignore: boolean;
-    index_to_remove: number;
-  }
-
-  export class AVPlayerDemo {
-    private surfaceID: string = ''; // surfaceID用于播放画面显示，具体的值需要通过Xcomponent接口获取，相关文档链接见上面Xcomponent创建方法
-
-    avPlayer?: media.AVPlayer;
-    prepared: boolean = false;
-
-    commands: PlayCommand[] = [];
-
-    setSurfaceID(surface_id: string) {
-      console.info(`AVPlayerDemo.setSurfaceID : ${surface_id}`);
-      this.surfaceID = surface_id;
-    }
-    // 注册avplayer回调函数
-    setAVPlayerCallback(avPlayer: media.AVPlayer, listener?: AVPlayerListener) {
-      // seek操作结果回调函数
-      avPlayer.on('seekDone', (seekDoneTime: number) => {
-        console.info(`AVPlayer seek succeeded, seek time is ${seekDoneTime}`);
-      });
-      // error回调监听函数,当avPlayer在操作过程中出现错误时调用reset接口触发重置流程
-      avPlayer.on('error', (err: BusinessError) => {
-        console.error(`Invoke avPlayer failed, code is ${err.code}, message is ${err.message}`);
-        listener?.onError();
-        avPlayer.reset(); // 调用reset重置资源，触发idle状态
-      });
-      // 状态机变化回调函数
-      avPlayer.on('stateChange', async (state: string, reason: media.StateChangeReason) => {
-        switch (state) {
-          case 'idle': // 成功调用reset接口后触发该状态机上报
-            console.info('AVPlayer state idle called.');
-            avPlayer.release(); // 调用release接口销毁实例对象
-            break;
-          case 'initialized': // avplayer 设置播放源后触发该状态上报
-            console.info('AVPlayer state initialized called.');
-            avPlayer.surfaceId = this.surfaceID; // 设置显示画面，当播放的资源为纯音频时无需设置
-            avPlayer.prepare();
-            break;
-          case 'prepared': // prepare调用成功后上报该状态机
-            console.info('AVPlayer state prepared called.');
-            this.prepared = true;
-            this.schedule();
-            break;
-          case 'playing': // play成功调用后触发该状态机上报
-            console.info('AVPlayer state playing called.');
-            listener?.onPlaying();
-            break;
-          case 'paused': // pause成功调用后触发该状态机上报
-            console.info('AVPlayer state paused called.');
-            listener?.onPaused();
-            break;
-          case 'completed': // 播放结束后触发该状态机上报
-            console.info('AVPlayer state completed called.');
-            avPlayer.stop(); // 调用播放结束接口
-            break;
-          case 'stopped': // stop接口成功调用后触发该状态机上报
-            console.info('AVPlayer state stopped called.');
-            listener?.onEnded();
-            break;
-          case 'released':
-            this.prepared = false;
-            listener?.onDestroyed();
-            console.info('AVPlayer state released called.');
-            break;
-          default:
-            console.info('AVPlayer state unknown called.');
-            break;
-        }
-      });
-      avPlayer.on('durationUpdate', (duration: number) => {
-        console.info(`AVPlayer state durationUpdate success,new duration is :${duration}`);
-        listener?.onDurationChanged(duration/1000);
-      });
-      avPlayer.on('timeUpdate', (time:number) => {
-        listener?.onTimeUpdate(time/1000);
-      });
-      avPlayer.on('bufferingUpdate', (infoType: media.BufferingInfoType, value: number) => {
-        console.info(`AVPlayer state bufferingUpdate success,and infoType value is:${infoType}, value is : ${value}`);
-        listener?.onBufferedTimeChanged(value);
-      })
-      avPlayer.on('videoSizeChange', (width: number, height: number) => {
-        console.info(`AVPlayer state videoSizeChange success,and width is:${width}, height is : ${height}`);
-        listener?.onVideoSizeChanged(width, height);
-      })
-    }
-
-    // 以下示例通过URL设置网络地址来播放直播码流
-    async avPlayerLiveDemo(playerParam: PlayerParam) {
-      // 创建avPlayer实例对象
-      this.avPlayer = await media.createAVPlayer();
-      // 创建状态机变化回调函数
-      this.setAVPlayerCallback(this.avPlayer, playerParam.listener);
-
-      let mediaSource: media.MediaSource = media.createMediaSourceWithUrl(playerParam.url, playerParam.httpHeaders);
-      let strategy: media.PlaybackStrategy = {
-        preferredWidth: 100,
-        preferredHeight: 100,
-        preferredBufferDuration: 100,
-        preferredHdr: false
-      };
-      this.avPlayer.setMediaSource(mediaSource, strategy);
-      console.info(`AVPlayer url:[${playerParam.url}]`);
-    }
-
-    // 按顺序执行待处理的播放控制命令
-    schedule() {
-      if (!this.avPlayer) {
-        return;
+  // 注册AVPlayer回调函数
+  setAVPlayerCallback(avPlayer: media.AVPlayer, listener?: AVPlayerListener) {
+    // seek操作结果回调函数
+    avPlayer.on('seekDone', (seekDoneTime: number) => {
+      console.info(`AVPlayer seek succeeded, seek time is ${seekDoneTime}`);
+    });
+    // error回调监听函数，当avPlayer在操作过程中出现错误时调用reset接口触发重置流程
+    avPlayer.on('error', (err: BusinessError) => {
+      console.error(`Invoke avPlayer failed, code is ${err.code}, message is ${err.message}`);
+      listener?.onError();
+      avPlayer.reset(); // 调用reset重置资源，触发idle状态
+    });
+    // 状态机变化回调函数
+    avPlayer.on('stateChange', async (state: string, reason: media.StateChangeReason) => {
+      switch (state) {
+        case 'idle': // 成功调用reset接口后触发该状态机上报
+          console.info('AVPlayer state idle called.');
+          avPlayer.release(); // 调用release接口销毁实例对象
+          break;
+        case 'initialized': // AVPlayer设置播放源后触发该状态上报
+          console.info('AVPlayer state initialized called.');
+          avPlayer.surfaceId = this.surfaceID; // 设置显示画面，当播放的资源为纯音频时无需设置
+          avPlayer.prepare();
+          break;
+        case 'prepared': // prepare调用成功后上报该状态机
+          console.info('AVPlayer state prepared called.');
+          this.prepared = true;
+          this.schedule();
+          break;
+        case 'playing': // play成功调用后触发该状态机上报
+          console.info('AVPlayer state playing called.');
+          listener?.onPlaying();
+          break;
+        case 'paused': // pause成功调用后触发该状态机上报
+          console.info('AVPlayer state paused called.');
+          listener?.onPaused();
+          break;
+        case 'completed': // 播放结束后触发该状态机上报
+          console.info('AVPlayer state completed called.');
+          avPlayer.stop(); // 调用播放结束接口
+          break;
+        case 'stopped': // stop接口成功调用后触发该状态机上报
+          console.info('AVPlayer state stopped called.');
+          listener?.onEnded();
+          break;
+        case 'released':
+          this.prepared = false;
+          listener?.onDestroyed();
+          console.info('AVPlayer state released called.');
+          break;
+        default:
+          console.info('AVPlayer state unknown called.');
+          break;
       }
-      if (!this.prepared) {
-        return;
+    });
+    avPlayer.on('durationUpdate', (duration: number) => {
+      console.info(`AVPlayer state durationUpdate success, new duration is ${duration}`);
+      listener?.onDurationChanged(duration/1000);
+    });
+    avPlayer.on('timeUpdate', (time:number) => {
+      listener?.onTimeUpdate(time/1000);
+    });
+    avPlayer.on('bufferingUpdate', (infoType: media.BufferingInfoType, value: number) => {
+      console.info(`AVPlayer state bufferingUpdate success, and infoType value is ${infoType}, value is ${value}`);
+      listener?.onBufferedTimeChanged(value);
+    })
+    avPlayer.on('videoSizeChange', (width: number, height: number) => {
+      console.info(`AVPlayer state videoSizeChange success, and width is ${width}, height is ${height}`);
+      listener?.onVideoSizeChanged(width, height);
+    })
+  }
+
+  // 以下示例通过URL设置网络地址来播放直播码流
+  async avPlayerLiveDemo(playerParam: PlayerParam) {
+    // 创建avPlayer实例对象
+    this.avPlayer = await media.createAVPlayer();
+    // 创建状态机变化回调函数
+    this.setAVPlayerCallback(this.avPlayer, playerParam.listener);
+
+    let mediaSource: media.MediaSource = media.createMediaSourceWithUrl(playerParam.url, playerParam.httpHeaders);
+    let strategy: media.PlaybackStrategy = {
+      preferredWidth: 100,
+      preferredHeight: 100,
+      preferredBufferDuration: 100,
+      preferredHdr: false
+    };
+    this.avPlayer.setMediaSource(mediaSource, strategy);
+    console.info(`AVPlayer url:[${playerParam.url}]`);
+  }
+
+  // 按顺序执行待处理的播放控制命令
+  schedule() {
+    if (!this.avPlayer) {
+      return;
+    }
+    if (!this.prepared) {
+      return;
+    }
+    if (this.commands.length > 0) {
+      let command = this.commands.shift();
+      if (command) {
+        command.func();
       }
       if (this.commands.length > 0) {
-        let command = this.commands.shift();
-        if (command) {
-          command.func();
-        }
-        if (this.commands.length > 0) {
-          setTimeout(() => {
-            this.schedule();
-          });
-        }
+        setTimeout(() => {
+          this.schedule();
+        });
       }
-    }
-
-    private checkCommand(selfName: string, oppositeName: string) {
-      let index_to_remove = -1;
-      let ignore_this_action = false;
-      let index = this.commands.length - 1;
-      while (index >= 0) {
-        if (this.commands[index].name == selfName) {
-          ignore_this_action = true;
-          break;
-        }
-        if (this.commands[index].name == oppositeName) {
-          index_to_remove = index;
-          break;
-        }
-        index--;
-      }
-
-      let result : CheckPlayCommandResult = {
-        ignore: ignore_this_action,
-        index_to_remove: index_to_remove,
-      };
-      return result;
-    }
-
-    // 执行播放命令
-    play() {
-      let commandName = 'play';
-      let checkResult = this.checkCommand(commandName, 'pause');
-      if (checkResult.ignore) {
-        console.info(`AVPlayer ${commandName} ignored.`);
-        this.schedule();
-        return;
-      }
-      if (checkResult.index_to_remove >= 0) {
-        let removedCommand = this.commands.splice(checkResult.index_to_remove, 1);
-        console.info(`AVPlayer ${JSON.stringify(removedCommand)} removed.`);
-        return;
-      }
-      this.commands.push({ func: ()=>{
-        console.info('AVPlayer.play()');
-        this.avPlayer?.play();
-      }, name: commandName});
-      this.schedule();
-    }
-    // 执行暂停命令
-    pause() {
-      let commandName = 'pause';
-      let checkResult = this.checkCommand(commandName, 'play');
-      console.info(`checkResult:${JSON.stringify(checkResult)}`);
-      if (checkResult.ignore) {
-        console.info(`AVPlayer ${commandName} ignored.`);
-        this.schedule();
-        return;
-      }
-      if (checkResult.index_to_remove >= 0) {
-        let removedCommand = this.commands.splice(checkResult.index_to_remove, 1);
-        console.info(`AVPlayer ${JSON.stringify(removedCommand)} removed.`);
-        return;
-      }
-      this.commands.push({ func: ()=>{
-        console.info('AVPlayer.pause()');
-        this.avPlayer?.pause();
-      }, name: commandName});
-      this.schedule();
-    }
-    // 执行资源释放命令
-    release() {
-      this.commands.push({ func: ()=>{
-        console.info('AVPlayer.release()');
-        this.avPlayer?.release();
-      }});
-      this.schedule();
-    }
-    // 执行跳转命令
-    seek(time: number) {
-      this.commands.push({ func: ()=>{
-        console.info(`AVPlayer.seek(${time})`);
-        this.avPlayer?.seek(time * 1000);
-      }});
-      this.schedule();
-    }
-    // 执行设置音量命令
-    setVolume(volume: number) {
-      this.commands.push({ func: ()=>{
-        console.info(`AVPlayer.setVolume(${volume})`);
-        this.avPlayer?.setVolume(volume);
-      }});
-      this.schedule();
-    }
-    // 执行设置播放速度命令
-    setPlaybackRate(playbackRate: number) {
-      let speed = media.PlaybackSpeed.SPEED_FORWARD_1_00_X;
-      let delta = 0.05;
-      playbackRate += delta;
-      if (playbackRate < 1) {
-        speed = media.PlaybackSpeed.SPEED_FORWARD_0_75_X;
-      } else if (playbackRate < 1.25) {
-        speed = media.PlaybackSpeed.SPEED_FORWARD_1_00_X;
-      } else if (playbackRate < 1.5) {
-        speed = media.PlaybackSpeed.SPEED_FORWARD_1_25_X;
-      } else if (playbackRate < 2) {
-        speed = media.PlaybackSpeed.SPEED_FORWARD_1_75_X;
-      } else {
-        speed = media.PlaybackSpeed.SPEED_FORWARD_2_00_X;
-      }
-      this.commands.push({ func: ()=>{
-        console.info(`AVPlayer.setSpeed(${speed})`);
-        this.avPlayer?.setSpeed(speed);
-      }});
-      this.schedule();
     }
   }
-  ```
+
+  private checkCommand(selfName: string, oppositeName: string) {
+    let indexToRemove = -1;
+    let ignoreThisAction = false;
+    let index = this.commands.length - 1;
+    while (index >= 0) {
+      if (this.commands[index].name == selfName) {
+        ignoreThisAction = true;
+        break;
+      }
+      if (this.commands[index].name == oppositeName) {
+        indexToRemove = index;
+        break;
+      }
+      index--;
+    }
+
+    let result : CheckPlayCommandResult = {
+      ignore: ignoreThisAction,
+      indexToRemove: indexToRemove,
+    };
+    return result;
+  }
+
+  // 执行播放命令
+  play() {
+    let commandName = 'play';
+    let checkResult = this.checkCommand(commandName, 'pause');
+    if (checkResult.ignore) {
+      console.info(`AVPlayer ${commandName} ignored.`);
+      this.schedule();
+      return;
+    }
+    if (checkResult.indexToRemove >= 0) {
+      let removedCommand = this.commands.splice(checkResult.indexToRemove, 1);
+      console.info(`AVPlayer ${JSON.stringify(removedCommand)} removed.`);
+      return;
+    }
+    this.commands.push({ func: ()=>{
+      console.info('AVPlayer.play()');
+      this.avPlayer?.play();
+    }, name: commandName});
+    this.schedule();
+  }
+  // 执行暂停命令
+  pause() {
+    let commandName = 'pause';
+    let checkResult = this.checkCommand(commandName, 'play');
+    console.info(`checkResult:${JSON.stringify(checkResult)}`);
+    if (checkResult.ignore) {
+      console.info(`AVPlayer ${commandName} ignored.`);
+      this.schedule();
+      return;
+    }
+    if (checkResult.indexToRemove >= 0) {
+      let removedCommand = this.commands.splice(checkResult.indexToRemove, 1);
+      console.info(`AVPlayer ${JSON.stringify(removedCommand)} removed.`);
+      return;
+    }
+    this.commands.push({ func: ()=>{
+      console.info('AVPlayer.pause()');
+      this.avPlayer?.pause();
+    }, name: commandName});
+    this.schedule();
+  }
+  // 执行资源释放命令
+  release() {
+    this.commands.push({ func: ()=>{
+      console.info('AVPlayer.release()');
+      this.avPlayer?.release();
+    }});
+    this.schedule();
+  }
+  // 执行跳转命令
+  seek(time: number) {
+    this.commands.push({ func: ()=>{
+      console.info(`AVPlayer.seek(${time})`);
+      this.avPlayer?.seek(time * 1000);
+    }});
+    this.schedule();
+  }
+  // 执行设置音量命令
+  setVolume(volume: number) {
+    this.commands.push({ func: ()=>{
+      console.info(`AVPlayer.setVolume(${volume})`);
+      this.avPlayer?.setVolume(volume);
+    }});
+    this.schedule();
+  }
+  // 执行设置播放速度命令
+  setPlaybackRate(playbackRate: number) {
+    let speed = media.PlaybackSpeed.SPEED_FORWARD_1_00_X;
+    let delta = 0.05;
+    playbackRate += delta;
+    if (playbackRate < 1) {
+      speed = media.PlaybackSpeed.SPEED_FORWARD_0_75_X;
+    } else if (playbackRate < 1.25) {
+      speed = media.PlaybackSpeed.SPEED_FORWARD_1_00_X;
+    } else if (playbackRate < 1.5) {
+      speed = media.PlaybackSpeed.SPEED_FORWARD_1_25_X;
+    } else if (playbackRate < 2) {
+      speed = media.PlaybackSpeed.SPEED_FORWARD_1_75_X;
+    } else {
+      speed = media.PlaybackSpeed.SPEED_FORWARD_2_00_X;
+    }
+    this.commands.push({ func: ()=>{
+      console.info(`AVPlayer.setSpeed(${speed})`);
+      this.avPlayer?.setSpeed(speed);
+    }});
+    this.schedule();
+  }
+}
+```
+
 * 前端页面示例。通过[AVPlayer](media-kit-intro.md#avplayer)托管Web媒体的播放，支持的媒体资源可以参考AVPlayer[支持的格式与协议](media-kit-intro.md#支持的格式与协议)。
 
   ```html

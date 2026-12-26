@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/speech-te
 title: TextReaderIconV2（朗读听筒图标）
 breadcrumb: API参考 > AI > Speech Kit（场景化语音服务） > ArkTS组件 > TextReaderIconV2（朗读听筒图标）
 category: harmonyos-references
-scraped_at: 2026-12-25T08:05:58+08:00
+scraped_at: 2026-12-27T07:33:33+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:5feda589a0de8a69da0b319134d774484883935f2fc25f1ceb6e1fe950dcae33
+content_hash: sha256:4dd0e07df45bb474fe1f32457d342ece53a1251286eb4ceac46c5f2732233f73
 ---
 
 朗读听筒图标，可以作为动态组件加载，并配置成为播放面板的主入口。
@@ -194,8 +194,8 @@ struct Index {
 
 静止状态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/BsWOO0ACSpKAYFpZ7e82Bw/zh-cn_image_0000002812588230.png?HW-CC-KV=V1&HW-CC-Date=20261225T000557Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7B43FBFA5D201BA01FC44CD83FD2BE1823D5D2A523630660C75D71CB7BCB080)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/XA-EOOJ9TU-QjP-IPx5Trg/zh-cn_image_0000002815581200.png?HW-CC-KV=V1&HW-CC-Date=20261226T233333Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1EF576ED51D62DC758675E2DA6C85EB717E984DAE8949EE1338683248B8EE2D)
 
 播放状态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/Zk3u2N97SHqsVxlqbWRGIw/zh-cn_image_0000002812748234.png?HW-CC-KV=V1&HW-CC-Date=20261225T000557Z&HW-CC-Expire=31536000000&HW-CC-Sign=639C18BD57BA9F1B948E31CF8E87A0DEC60B76D75A4597C510DC735F26B033B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/c-pGjt_xSfaSr9Ua-L0-Sg/zh-cn_image_0000002843860941.png?HW-CC-KV=V1&HW-CC-Date=20261226T233333Z&HW-CC-Expire=31536000000&HW-CC-Sign=65B2A40838BCD57D467BA256E7CAE3FBF432370213EF6C8555AAB66E48F504E6)

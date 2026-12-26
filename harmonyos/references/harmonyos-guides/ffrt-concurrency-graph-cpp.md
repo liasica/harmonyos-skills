@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ffrt-concurre
 title: Function Flow Runtime图依赖并发(C++)
 breadcrumb: 指南 > 系统 > 基础功能 > Function Flow Runtime Kit（任务并发调度服务） > Function Flow Runtime开发样例(C++) > Function Flow Runtime图依赖并发(C++)
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:56+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:d880689cc84fee2ff7aeefac82a5731a5c91d0891cbd6f2a1ccd6ef3ef2ac97b
+scraped_at: 2026-12-27T07:28:22+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:977b4abe976d6a58db031e6117e4b84f54db79743505fb8e8062430104eb769f
 ---
 
 ## 概述
@@ -65,7 +65,7 @@ task4(OUT A);
 task5(OUT A);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/_VTgjW93Rt6OsjM3x8a5yQ/zh-cn_image_0000002840625333.png?HW-CC-KV=V1&HW-CC-Date=20261224T235955Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3723B04F01238BD1233403663F55907B774D9A70641AA8AA68BEB76F335143D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/Iz1vfvgsT62KVtcV9bZKXw/zh-cn_image_0000002843858203.png?HW-CC-KV=V1&HW-CC-Date=20261226T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=40AC7A58D5F6C705F327AA91E4CA7BED4D148495A735987D3D93A2750314334D)
 
 为表述方便，本文中的数据流图均以圆圈表示Task，方块表示数据。
 
@@ -79,7 +79,7 @@ task5(OUT A);
 
 用户上传视频到流媒体平台，处理步骤包含：视频解析A、视频转码B、视频缩略图生成C、视频水印添加D和视频发布E，其中步骤B和步骤C可以并行执行。任务流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Wf5X5a3LQuuEUGhVJzUYCg/zh-cn_image_0000002812585478.png?HW-CC-KV=V1&HW-CC-Date=20261224T235955Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C6D5E2D058A7BCCBF703556D08256AF0F6DF10429514DFE0602D42EEFF07323)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/MyDgNvrJSLGVW75nad3cLg/zh-cn_image_0000002843778223.png?HW-CC-KV=V1&HW-CC-Date=20261226T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=85DD556CBDB1FA01995CAEEE7ADAF1FF64D836315F4E1643386E4DC9068AA7D5)
 
 借助FFRT提供的图依赖并发范式，可以描述任务依赖关系，同时并行化上述视频处理流程，代码如下所示：
 
@@ -169,11 +169,11 @@ int FibCppExec()
 Fibonacci(5) is 5
 ```
 
-示例中将fibonacci(x-1)和fibonacci(x-2)作为两个任务提交给FFRT，在两个任务完成之后将结果进行累加。虽然单个任务只是拆分成两个子任务，但是子任务又可以继续进行拆分，因此整个计算图的并行度是非常高的。
+示例中将Fib(x-1)和Fib(x-2)作为两个任务提交给FFRT，在两个任务完成之后将结果进行累加。虽然单个任务只是拆分成两个子任务，但是子任务又可以继续进行拆分，因此整个计算图的并行度是非常高的。
 
 各个任务在FFRT内部形成了一棵调用树：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/FOiklMKoSi2sB-ER3yDZMw/zh-cn_image_0000002812745482.png?HW-CC-KV=V1&HW-CC-Date=20261224T235955Z&HW-CC-Expire=31536000000&HW-CC-Sign=085020DB4E0B004FF91330D63184EE9C2D75AE4FDA56AD107612EF5C4DA284FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/uS40g5M3RXqoOU639XE9KA/zh-cn_image_0000002815738432.png?HW-CC-KV=V1&HW-CC-Date=20261226T232822Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB9AED7D37DC93E5E722C43DB5F047D885FE6C3046B077E60F09E9A8BDCC0B43)
 
 ## 接口说明
 

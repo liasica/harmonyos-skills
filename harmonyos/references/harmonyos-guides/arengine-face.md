@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-face
 title: 人脸跟踪（ArkTS）
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 人脸识别与跟踪 > 人脸跟踪（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:11+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:2897a6c940c63abdbcddd37ac151a83a04d4ac4098bf356922cd842ec44d25fa
+scraped_at: 2026-12-27T07:28:44+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:ff89dff060fc3f2376cc712e71bdff0538e199f6523081986942f9566a7f3387
 ---
 
 ## 约束与限制
 
-从6.1.0(23)开始，人脸跟踪能力支持部分Phone、部分Tablet、TV设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持人脸识别与跟踪特性（[ARENGINE\_FEATURE\_TYPE\_FACE](../harmonyos-references/arengine-api-arengine.md#arfeaturetype)）。
+从API版本6.1.0(23)开始，人脸跟踪能力支持部分Phone、部分Tablet、TV设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持人脸识别与跟踪特性（[ARENGINE\_FEATURE\_TYPE\_FACE](../harmonyos-references/arengine-api-arengine.md#arfeaturetype)）。
 
 ## 接口说明
 

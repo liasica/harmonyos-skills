@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appgallery-co
 title: 应用评论服务
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > 应用评论服务
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:25+08:00
+scraped_at: 2026-12-27T07:28:51+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:a1393bf899e5c3748a8fb8c806447975b7878387c7fb92facbeff8aa57851c8c
+content_hash: sha256:1f7485b594196260899656388411ea242fcc9eba8f25acc2807cfee2797146e0
 ---
 
 通过应用评论服务，用户无需进入应用市场应用详情页，可以直接在应用内进行评论。
@@ -18,11 +18,11 @@ content_hash: sha256:a1393bf899e5c3748a8fb8c806447975b7878387c7fb92facbeff8aa578
 
 开发者可以通过该接口拉起应用评论弹窗对应用进行评分及评论，无需进入应用市场应用详情页进行评论。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/hcK50loYQumFwsHYUbOr_g/zh-cn_image_0000002812745914.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=838FB5F2BF8133BD057521544AF45016647257A1D73CD96D9185977306FE5F57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/qbDlDL3XRF2jSBnvz6UYWA/zh-cn_image_0000002815738864.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232851Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B61AA7F4935E9410ACE0FB63DD065BDFED650079332F84A7BBF5243168922C5)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/o8_AfxihSfWcOIdhCfcbiA/zh-cn_image_0000002840745759.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=26EFCBF6C565F4B9DBC1EA3E2E3912AFAA34E94909E5C5DAFC330951B8346CC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/uyuosHLtS22o0ZTnOt2jWQ/zh-cn_image_0000002815578894.png?HW-CC-KV=V1&HW-CC-Date=20261226T232851Z&HW-CC-Expire=31536000000&HW-CC-Sign=B000EDBF24BEC593AB98F3E7D2BD8861DF0C0D6D74041F2DC2DA90F0BEB7F503)
 
 1. 用户需要在应用内评论应用。
 2. 应用调用[showCommentDialog](../harmonyos-references/appgallery-commentmanager.md#commentmanagershowcommentdialog)接口拉起应用评论弹窗。

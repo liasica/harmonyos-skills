@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-suite-m
 title: 离线编辑(C/C++)
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频编创 > 离线编辑(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:07+08:00
+scraped_at: 2026-12-27T07:28:33+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:e8b7562b8a8f279a3b1e16a78e46a2ad61d6dfb326f8275d6513a1ba98bc4721
+content_hash: sha256:7194d8b3a1ba0cc58a7e7efb94d23c7e7d5c7118e97624108a0dda05950c0260
 ---
 
 从API version 22开始，[OHAudioSuite](../harmonyos-references/capi-ohaudiosuite.md)给开发者提供音频离线编辑能力，允许在非实时预览场景下对音频数据进行处理，开发者可以组合多个音频节点实现复杂的音频处理流程。
@@ -49,7 +49,7 @@ target_link_libraries(entry PUBLIC libohaudiosuite.so)
 
 **图1**：基础离线编辑示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/xLoCmiuZTUq3x0ToXs0zgQ/zh-cn_image_0000002840745423.png?HW-CC-KV=V1&HW-CC-Date=20261225T000006Z&HW-CC-Expire=31536000000&HW-CC-Sign=C553AC671B4E01B174A77BFF8AE35A185DCDAB45CAAF9B9803EB96F25219925E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/_AhOjrOhRVGAxmGWzJpsmA/zh-cn_image_0000002815578560.png?HW-CC-KV=V1&HW-CC-Date=20261226T232832Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C1C1FCF78D1D52422FABB9BB1A75F972FE8A35F9BDEC929C0EFBF50ABB55E55)
 
 1. 创建引擎和管线。
 
@@ -219,7 +219,7 @@ target_link_libraries(entry PUBLIC libohaudiosuite.so)
 
 **图2**：音源分离编辑示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/8q43HUPLQ9i_ZqWCs21bbQ/zh-cn_image_0000002840625435.png?HW-CC-KV=V1&HW-CC-Date=20261225T000006Z&HW-CC-Expire=31536000000&HW-CC-Sign=627B1EF4EAB67F352D6C964AF9965B552BC46C927D627B1D5FE963F2CEB392DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/_iKNEtDyTzCWSm-iYoK0Ig/zh-cn_image_0000002843858303.png?HW-CC-KV=V1&HW-CC-Date=20261226T232832Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8A3CAB7C46156C3ECF9389441084F6CEF598A6CDF661359866BE0250ED1D7D5)
 
 示例代码如下：
 
@@ -409,7 +409,7 @@ target_link_libraries(entry PUBLIC libohaudiosuite.so)
 
 **图3**：级联编辑示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/LqbeLJ35QGye06uaoogKzQ/zh-cn_image_0000002812585578.png?HW-CC-KV=V1&HW-CC-Date=20261225T000006Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C9561C21AB781C9C2BDEADB6FE37A22FE789109C3A8501F1D48B37660343455)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/UdOKryBYRMegj3H30_szoA/zh-cn_image_0000002843778323.png?HW-CC-KV=V1&HW-CC-Date=20261226T232832Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8CF291559B1F8E47C62B5A092961D42845A3E37BA832B80FA6F5609C49CC2E8)
 
 示例代码如下：
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hdc
 title: hdc
 breadcrumb: 指南 > 系统 > 调测调优 > 调试命令 > hdc
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:04+08:00
+scraped_at: 2026-12-27T07:28:30+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:8ec058c075dd11dc5bb20dad0f928c04658659dde6b4339194740510bb2fd5fe
+content_hash: sha256:3a885488b0e4bb85a6270b05db108e910138e039d9cfb8d4db721cb5598d98fe
 ---
 
 hdc（HarmonyOS Device Connector）是提供给开发人员的命令行调试工具，用于与设备进行交互调试、数据传输、日志查看以及应用安装等操作。该工具支持在Windows/Linux/MacOS/HarmonyOS系统上运行，为开发者提供高效、便捷的设备调试能力。
@@ -20,7 +20,7 @@ hdc包含三部分：
 
 如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/VaUaQC-FRU2qwZYWz86imw/zh-cn_image_0000002812585540.png?HW-CC-KV=V1&HW-CC-Date=20261225T000002Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AA8F1BBEBC15AAA518266FA77036E4F8A9F78F404ADCE735648126FD0BF845D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/P7lHZxK0T0iQcdm_H5ykYQ/zh-cn_image_0000002843778285.png?HW-CC-KV=V1&HW-CC-Date=20261226T232829Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8562EFBE6D0EC54BEBF5F97E656505ED9ABF2CFD31703CA218A8F2D628591C1)
 
 **说明** 
 
@@ -401,7 +401,7 @@ TCP调试功能尚未稳定，建议仅在测试环境中使用。
 
 远程连接场景指客户端（通常是开发者使用的本地电脑）通过网络与服务器（通常是连接了调试设备的服务器或开发机）建立连接，实现客户端对目标设备的远程调试，控制和管理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/sseQ3Wt5Qgu9WjV58ZGrPg/zh-cn_image_0000002812745544.png?HW-CC-KV=V1&HW-CC-Date=20261225T000002Z&HW-CC-Expire=31536000000&HW-CC-Sign=178EC2D0CEBDF8C20E4B7688596CFB2D9C4CE54F785533BB4220F568422CE4BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/1JO89bIeQmuJa-PQ0UnR5Q/zh-cn_image_0000002815738494.png?HW-CC-KV=V1&HW-CC-Date=20261226T232829Z&HW-CC-Expire=31536000000&HW-CC-Sign=B323633110516BFBD2B3DB1CAD2E55BBCE03B36C774B463DA76B33871496B60C)
 
 远程连接使用-s参数来指定服务器的网络参数，包括地址和端口号，该设置只在当前命令执行期间有效，命令格式如下：
 
@@ -1870,7 +1870,7 @@ Linux和MacOS系统非管理员角色运行hdc后，使用USB方式连接设备�
 
 hdc文件传输命令执行出现乱码，如使用file recv从设备端发送带有中文名称的文件到本地，报错提示[Fail]Error opening file: no such file or directory, path:XXXXX，其中path显示中文乱码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/VVYs7dx2QmS5QguyH0jaMg/zh-cn_image_0000002840745387.png?HW-CC-KV=V1&HW-CC-Date=20261225T000002Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDB9977A70216D713BAF033FEC355473FD395366ECA7D9B0F5B725C66268E4CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/F9d5juuLR6GsWNyrAnde0Q/zh-cn_image_0000002815578524.png?HW-CC-KV=V1&HW-CC-Date=20261226T232829Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A5E7E74D49B3D6406B3AD26AE3C1836280C02F1849F886338EA4C98E9D149CE)
 
 **可能原因&解决方法**
 
@@ -1884,7 +1884,7 @@ API版本12开始，文件传输命令支持参数路径中包含中文，版本
 
 使用hdc list targets命令查询已连接设备，连接设备标识后显示Unauthorized。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/4c-7T-MuQcu4Gz4PXzimqg/zh-cn_image_0000002840625399.png?HW-CC-KV=V1&HW-CC-Date=20261225T000002Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDD11AC8221A160C684755CA95C26FF4F4A83DF583A9524F8F0EAC94820F2DC3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/Lp9AmybnQjegRxu-80nhiA/zh-cn_image_0000002843858267.png?HW-CC-KV=V1&HW-CC-Date=20261226T232829Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB18AB27E693C6B4936852ACF1E792B348DAC1B1D5F90AFAE7DCEEE84DFD7FFC)
 
 **可能原因&解决方法**
 

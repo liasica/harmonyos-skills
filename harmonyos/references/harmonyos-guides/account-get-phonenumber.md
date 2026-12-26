@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-get-p
 title: 获取手机号
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 获取华为账号用户信息 > 获取手机号
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:22+08:00
+scraped_at: 2026-12-27T07:28:49+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:213821dc9e1472f0135f3728d7c7dbfa7b4d61425045d7542a95baeb2a808a4d
+content_hash: sha256:788b08983fc5a591761ced6b8b71fa169c466797319877c92ae88277ddd99b30
 ---
 
 ## 场景介绍
@@ -19,11 +19,11 @@ content_hash: sha256:213821dc9e1472f0135f3728d7c7dbfa7b4d61425045d7542a95baeb2a8
 
 **图1** 手机端获取手机号（请以实际效果为准）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/AwDZFzi3TCWzkQXB-d6aPQ/zh-cn_image_0000002812585868.png?HW-CC-KV=V1&HW-CC-Date=20261225T000022Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DC1687C85287E051BECAD6314127B47AB2099A765D927E36702AE7434064AE1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/UKq0sKJXTPiW_LCgeVibtg/zh-cn_image_0000002843778613.png?HW-CC-KV=V1&HW-CC-Date=20261226T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EFE3EC66C398B0816DEF6161D7F86C0F5F5619D9179E42FED31372F430A9046 "单击放大")
 
 **图2** Wearable设备获取手机号（请以实际效果为准）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Rp8GstAgQoGxRGefTfcr4w/zh-cn_image_0000002812745872.png?HW-CC-KV=V1&HW-CC-Date=20261225T000022Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC5573832F19FFD3A31BC31CA132C794359D5008A7D90E41D723CB1FB0E853E3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/ri2E5T8RRgODOqZHzkKVvQ/zh-cn_image_0000002815738822.png?HW-CC-KV=V1&HW-CC-Date=20261226T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=791467E9E0C318332FD3E254E0BD9E2A3C304048C5D7A56448C4F3AA2F5DFC96 "单击放大")
 
 ## 约束与限制
 
@@ -34,7 +34,7 @@ content_hash: sha256:213821dc9e1472f0135f3728d7c7dbfa7b4d61425045d7542a95baeb2a8
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/522ACQrGRoGraON_eZfw9g/zh-cn_image_0000002840745715.png?HW-CC-KV=V1&HW-CC-Date=20261225T000022Z&HW-CC-Expire=31536000000&HW-CC-Sign=71ED5D0ED36F73564BA328BB079C1D53D30812F8FD8B7DDF27CB79548560A217)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/tb2fEUDXS7yN6drmcAIufg/zh-cn_image_0000002815578852.png?HW-CC-KV=V1&HW-CC-Date=20261226T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB39D6D47A44EA0BB70726ADA6115B84A92D3DF24219E8ED75FDDB34F6552491)
 
 流程说明：
 

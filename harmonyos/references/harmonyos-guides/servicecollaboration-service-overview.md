@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/servicecollab
 title: 跨设备互通特性简介
 breadcrumb: 指南 > 系统 > 网络 > Service Collaboration Kit（协同服务） > 跨设备互通（ArkTS） > 跨设备互通特性简介
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:53+08:00
+scraped_at: 2026-12-27T07:28:19+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:84e357d8439c8403df304278d0bd8d97bda3612e47851a3097dbaa5b7a5f3845
+content_hash: sha256:9de653b0275438e3de5f524ab9da6c3fb65ec64327063cd18d99d026a031b171
 ---
 
 对于API 6.0.0(20)之前版本，仅支持匹配跨端拍照、文档扫描、图库选择器；对于API 6.0.0(20)及之后版本，支持匹配跨端拍照、文档扫描、图库选择器、视频选择器、图片和视频选择器；从API 6.1.0(23)开始，TV、Phone、Tablet或PC/2in1设备可调用具备如下能力的远程设备：支持拍照、扫描及图库（图片与视频）能力的Phone和Tablet，支持图库（图片与视频）能力的PC/2in1设备。
@@ -20,13 +20,13 @@ content_hash: sha256:84e357d8439c8403df304278d0bd8d97bda3612e47851a3097dbaa5b7a5
 
 如果同一组网下有多台Phone或Tablet设备，用户可以选择不同的设备进行拍摄。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/yyWLcQonSum_Fw2llCxoKQ/zh-cn_image_0000002840625305.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235953Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D58DD402F921A930307EADDD4241BDC79760A9E6940A31E15147EE977A9564B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/lll-lLWdTo2mcJqptCNDwQ/zh-cn_image_0000002843858175.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232819Z&HW-CC-Expire=31536000000&HW-CC-Sign=60058FA01B56A360A6D17B1C76A24E15506FAA875842ACB622102B9F2734A118)
 
 ## 运作机制
 
 基于分布式协同框架面向跨设备拍照的业务场景，为您提供了[createCollaborationServiceMenuItems](../harmonyos-references/servicecollaboration-collaborationservice.md#createcollaborationservicemenuitems)（相机设备列表组件）和[CollaborationServiceStateDialog](../harmonyos-references/servicecollaboration-collaborationservice.md#collaborationservicestatedialog)（远端相机状态弹窗组件）两个组件。应用只需要调用这两个组件，即可完成跨端拍照，无需关注分布式场景下数据传输、指令控制等具体细节。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/0EpAA9FnQMyW6yR7dzWOmA/zh-cn_image_0000002812585450.png?HW-CC-KV=V1&HW-CC-Date=20261224T235953Z&HW-CC-Expire=31536000000&HW-CC-Sign=AADC551DC0D91C74D76E17B94CA1B6D0ECBD295FAA2CBB1A231A866C75FFCB79)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ACgg-8svSzKvs4ITetnbyg/zh-cn_image_0000002843778195.png?HW-CC-KV=V1&HW-CC-Date=20261226T232819Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ED5B192197B8CA731D5974A32B43D6913EE61D3CA39C3D149C8BEB126B72596)
 
 跨设备互通-拍照的具体流程如上图所示。
 

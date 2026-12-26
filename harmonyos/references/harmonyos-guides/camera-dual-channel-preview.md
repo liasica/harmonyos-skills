@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-dual-c
 title: 双路预览(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 双路预览(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:10+08:00
+scraped_at: 2026-12-27T07:28:36+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:8f70df61c558b9b21a8551aea4d09334e749478946c3ae8677a6387c8032dbb5
+content_hash: sha256:dadc35265fcdbb01f67e0dd34b8f2f8376d56b3a583864112dd6b5d884eb660f
 ---
 
 在开发相机应用时，需要先[申请相关权限](camera-preparation.md)。
@@ -27,7 +27,7 @@ content_hash: sha256:8f70df61c558b9b21a8551aea4d09334e749478946c3ae8677a6387c803
 
 双路方案调用流程图建议如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/w0DpaKG7SguVUC_VoG3v1A/zh-cn_image_0000002840625493.png?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7195CCA96B269E9F4BC9B4A164A230A6E26420C7D5AEAFEEE373A28F6446484)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/rCffx86mSr6h0I7EyMDCqg/zh-cn_image_0000002843858361.png?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E7317050E3E19046BC9DBC85D9A89B0597A2F100327401EF9F5B090272DC14B)
 
 ## 开发步骤
 

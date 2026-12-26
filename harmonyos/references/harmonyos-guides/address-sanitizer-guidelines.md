@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/address-sanit
 title: AddrSanitizer（地址越界）检测
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 故障检测 > AddrSanitizer（地址越界）检测
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:39+08:00
-doc_updated_at: 2026-08-07
-content_hash: sha256:5febe8c7371b777dddea1794f933a6c62beedfbbb44289b3a7c8f04751323562
+scraped_at: 2026-12-27T07:28:26+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:8d3a0669a9efe98697e93a76b1864058001b0c9c4b10022a1e685598edf8c759
 ---
 
 ## 简介
@@ -14,7 +14,7 @@ content_hash: sha256:5febe8c7371b777dddea1794f933a6c62beedfbbb44289b3a7c8f047513
 
 ## 常见越界类型与影响
 
-常见地址越界类型和影响可参看[地址越界经典问题类型](../best-practices/bpta-stability-address-sanitizer-catagory.md)。
+常见地址越界类型和影响可参看[地址越界经典问题类型](../doccenter-app-quality/bpta-stability-address-sanitizer-category.md)。
 
 ## 地址越界检测原理
 
@@ -423,7 +423,7 @@ Use After Free at 0x5b46ddaff0 (0 bytes into a 16-byte allocation at 0x5b46ddaff
 
    * GWP-ASan
 
-     在[GWP-ASan日志](address-sanitizer-guidelines.md#gwp-asan日志规格)中，故障类型根据原始日志中包含"at"的行提取。可能的故障类型包括Use After Free、Double Free、Invalid (Wild) Free等，详细类型说明可参考[GWP-ASan异常检测类型](../best-practices/bpta-stability-gwpasan-detection.md#section73731529454)。
+     在[GWP-ASan日志](address-sanitizer-guidelines.md#gwp-asan日志规格)中，故障类型根据原始日志中包含"at"的行提取。可能的故障类型包括Use After Free、Double Free、Invalid (Wild) Free等，详细类型说明可参考[GWP-ASan异常检测类型](../doccenter-app-quality/bpta-stability-gwpasan-detection.md#gwp-asan异常检测类型)。
    * ASan/HWASan/MemDebug
 
      在[ASan](address-sanitizer-guidelines.md#asan日志规格)、[HWASan](address-sanitizer-guidelines.md#hwasan日志规格)和[MemDebug](address-sanitizer-guidelines.md#memdebug日志规格)日志中，故障原因通过日志中的"Reason"字段提取，提取结果将作为后续聚类依据。详细字段说明可参考[AddrSanitizer日志type字段说明](hiappevent-watcher-address-sanitizer-events.md)。

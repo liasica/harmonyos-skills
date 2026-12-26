@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/core-vision-s
 title: 主体分割
 breadcrumb: 指南 > AI > Core Vision Kit（基础视觉服务） > 主体分割
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:49+08:00
+scraped_at: 2026-12-27T07:29:16+08:00
 doc_updated_at: 2026-09-07
-content_hash: sha256:0f963c417a65bdce62e3e4d97c8e63d34efb9ac9e589f0621b719bb04e00cc1f
+content_hash: sha256:a5482cab0d5e3cfe6825027195c351db3e62f645839820a3b46a584c3f6509ab
 ---
 
 ## 适用场景
@@ -19,7 +19,7 @@ content_hash: sha256:0f963c417a65bdce62e3e4d97c8e63d34efb9ac9e589f0621b719bb04e0
 
 效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/OFYWd4LySlGhQIxDbx0eKw/zh-cn_image_0000002812586450.png?HW-CC-KV=V1&HW-CC-Date=20261225T000049Z&HW-CC-Expire=31536000000&HW-CC-Sign=927D0D2B501C1B8EF4E67D35B11EAE5B490C6BF542FEB0F9BAAD9ECAEB5D6341)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/9n7jE0iOQkuTBQOWkW1wVQ/zh-cn_image_0000002815579432.png?HW-CC-KV=V1&HW-CC-Date=20261226T232915Z&HW-CC-Expire=31536000000&HW-CC-Sign=B621E4F2B4EC287CEDE452ACFD52634F30EE45613D8C61626D4BAE13BEF151AC)
 
 ## 开发步骤
 

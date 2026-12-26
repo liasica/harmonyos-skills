@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: ABR进行Buffer分辨率调整引起其他Pass渲染效果异常，该如何解决
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > Graphics Accelerate Kit常见问题 > 游戏渲染加速服务 > ABR进行Buffer分辨率调整引起其他Pass渲染效果异常，该如何解决
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:21+08:00
+scraped_at: 2026-12-27T07:28:47+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:5a5c51c85b95f2eb5dedaa2d4d7e64871c5876dcb39f9c4de4bcdc7334018aba
+content_hash: sha256:7772a6645c94537796cdf47c5858ad0c1302eefb54a3593916b2202ecdcc8e87
 ---
 
 **现象描述**
 
 以团结引擎URP管线为例，ABR对DrawOpaqueObjects绑定的Buffer进行分辨率调整时会引起SSAO shadow效果异常。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/OdSF2KFvShKmlH5MnaeIKg/zh-cn_image_0000002812745846.png?HW-CC-KV=V1&HW-CC-Date=20261225T000020Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C31F1321674A25756324519B1BCA53BFB32C1EC5765A269731A74CD0E394AC9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/Z4GEiULpRPe_XHbWQmvspQ/zh-cn_image_0000002815738796.png?HW-CC-KV=V1&HW-CC-Date=20261226T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2CFBEB8531DAD35400A5F36C44F0E5002421F102583E2C11C1850180BAD02AB)
 
 **原因分析**
 
@@ -26,7 +26,7 @@ content_hash: sha256:5a5c51c85b95f2eb5dedaa2d4d7e64871c5876dcb39f9c4de4bcdc73340
 
     在URP资产中勾选“After Opaque”：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/JCBP569BS2OkDO5ghPTLIA/zh-cn_image_0000002840745689.png?HW-CC-KV=V1&HW-CC-Date=20261225T000020Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EF90EE687663D0A2C4C52BD514B6AB051105A01097BD974C4C748BEC4634CB6)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/zESoCwMeS62rWi0Gw9kLhQ/zh-cn_image_0000002815578826.png?HW-CC-KV=V1&HW-CC-Date=20261226T232847Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2E10AE31679312B445C35B1111E687A3CF2FDA1E39D3B40C3B464AF0CFAF793)
   + **方案2**：获取实时的ABR Buffer分辨率因子，并根据Buffer分辨率因子对相关渲染数据进行同步调整。
 
     SSAO的shader会根据scaledScreenParams参数进行计算，该变量与渲染分辨率相关，在集成ABR后，scaledScreenParams需要根据实时的ABR Buffer分辨率因子调整。

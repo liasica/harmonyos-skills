@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-fibe
 title: fiber.h
 breadcrumb: API参考 > 系统 > 基础功能 > Function Flow Runtime Kit（任务并发调度服务） > C API > 头文件 > fiber.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:27+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:18be0a40ed99a429812b98e180f46418ca00f91320c01fd489e31b0e90a32442
+scraped_at: 2026-12-27T07:32:03+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:39aba36797f149768723555de3bfe2a6fb3344461b50486a20ac4de2223546f2
 ---
 
 ## 概述
@@ -29,7 +29,7 @@ content_hash: sha256:18be0a40ed99a429812b98e180f46418ca00f91320c01fd489e31b0e90a
 | 名称 | 描述 |
 | --- | --- |
 | [FFRT\_C\_API int ffrt\_fiber\_init(ffrt\_fiber\_t\* fiber, void(\*func)(void\*), void\* arg, void\* stack, size\_t stack\_size)](capi-fiber-h.md#ffrt_fiber_init) | 初始化纤程。初始化纤程结构，使其准备好被执行。调用者需负责分配stack指向的栈内存，并保证该内存在纤程整个生命周期内有效。 |
-| [FFRT\_C\_API void ffrt\_fiber\_switch(ffrt\_fiber\_t\* from, ffrt\_fiber\_t\* to)](capi-fiber-h.md#ffrt_fiber_switch) | 在两个纤程间切换执行上下文。将当前执行上下文保存到from指定的纤程中，并从to指定的纤程恢复执行上下文。from和to都必须指向已通过[ffrt\_fiber\_init](capi-fiber-h.md#ffrt_fiber_init)初始化的纤程实例；否则行为未定义。 |
+| [FFRT\_C\_API void ffrt\_fiber\_switch(ffrt\_fiber\_t\* from, ffrt\_fiber\_t\* to)](capi-fiber-h.md#ffrt_fiber_switch) | 在两个纤程间切换执行上下文。将当前执行上下文保存到from指定的纤程中，并从to指定的纤程恢复执行上下文。from和to都必须指向已通过[ffrt\_fiber\_init()](capi-fiber-h.md#ffrt_fiber_init)初始化的纤程实例；否则行为未定义。 |
 
 ## 函数说明
 
@@ -69,7 +69,7 @@ FFRT_C_API void ffrt_fiber_switch(ffrt_fiber_t* from, ffrt_fiber_t* to)
 
 **描述**
 
-在两个纤程间切换执行上下文。将当前执行上下文保存到from指定的纤程中，并从to指定的纤程恢复执行上下文。from和to都必须指向已通过[ffrt\_fiber\_init](capi-fiber-h.md#ffrt_fiber_init)初始化的纤程实例；否则行为未定义。
+在两个纤程间切换执行上下文。将当前执行上下文保存到from指定的纤程中，并从to指定的纤程恢复执行上下文。from和to都必须指向已通过[ffrt\_fiber\_init()](capi-fiber-h.md#ffrt_fiber_init)初始化的纤程实例；否则行为未定义。
 
 **起始版本：** 20
 
@@ -82,4 +82,4 @@ FFRT_C_API void ffrt_fiber_switch(ffrt_fiber_t* from, ffrt_fiber_t* to)
 
 **参考：**
 
-[ffrt\_fiber\_init](capi-fiber-h.md#ffrt_fiber_init)
+[ffrt\_fiber\_init()](capi-fiber-h.md#ffrt_fiber_init)

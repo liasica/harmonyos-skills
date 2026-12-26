@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interfaces (其他)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Interfaces (其他)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:19+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:a0f1cbab5d9ebc9fe97f2de533fa8140057e77dc5b53da5e9497053bc144ca83
+scraped_at: 2026-12-27T07:31:11+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:d2ef5384eac8f862ed3aab4fbe34262c523c77af2a489c031245eaefbf778877
 ---
 
 **说明** 
@@ -219,7 +219,7 @@ Web组件预编译JavaScript生成字节码缓存的配置对象，用于控制�
 
 ## MediaInfo12+
 
-[CreateNativeMediaPlayerCallback](arkts-apis-webview-t.md#createnativemediaplayercallback12)回调函数的一个参数。包含了网页中媒体的信息。应用可以根据这些信息来创建接管网页媒体播放的播放器。
+[CreateNativeMediaPlayerCallback](arkts-apis-webview-t.md#createnativemediaplayercallback12)回调函数的一个参数，包含了网页中媒体的信息。应用可以根据这些信息来创建接管网页媒体播放的播放器。
 
 **系统能力：** SystemCapability.Web.Webview.Core
 

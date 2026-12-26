@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: TextPicker
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 按钮与选择 > TextPicker
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:18+08:00
+scraped_at: 2026-12-27T07:30:35+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:c34f14729dfdb5b7cd7ca5791a6003f2156e85f3782000201ec98fccd86f7c02
+content_hash: sha256:39627b8e70e34df9b7138fef33c046674ddb1cf5251199f403755d3dac45e439
 ---
 
 滑动选择文本、图片或图文混排内容的组件，用户可以按需创建单列数据选择器、多列非联动数据选择器和多列联动数据选择器，适用于需要用户从预设选项中选择数据的场景，如日期选择、地区选择、配置项设置等。组件支持循环滚动、自定义文本样式、分割线样式、渐隐效果、选择项高度调整、触控反馈、表冠灵敏度设置等特性，提供流畅的滑动交互体验和灵活的数据展示方式。
@@ -908,7 +908,7 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Gj9F7yw6Q4KdwnOt1zhIaA/zh-cn_image_0000002812586966.png?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=83A32D3C8FADEC6332AA2AE5D1457E435E66C8C4CBE2A5B846B75943D557F174)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/mg_snGXpT7mS7yIgzh127g/zh-cn_image_0000002815579942.png?HW-CC-KV=V1&HW-CC-Date=20261226T233034Z&HW-CC-Expire=31536000000&HW-CC-Sign=57324809110C90FD5991F09129621566C4595128CFB3152B5723AA4D79D1EF17)
 
 ### 示例2（设置文本样式）
 
@@ -946,7 +946,7 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/cC6al0ENRPa4s5QISfI_hg/zh-cn_image_0000002812746972.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A69E06392D183270D02EFF1B75188239769C60B89C8079C26E7CB52A382635A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/QAjZI38uSHmyKLLncQte_A/zh-cn_image_0000002843859685.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233034Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B13B1E4BB390D095340F76F9BBC1E11BB4DA0159A69765560E45FA951583FC6)
 
 ### 示例3（设置无分割线样式）
 
@@ -978,7 +978,7 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/GpOCHpnZT3249aodPBp-GQ/zh-cn_image_0000002840746815.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C7F6F82232340F01C49DE34844640F334AA3C5F403A02669C30DA2BB6AF3FE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/YEtsRuVfT7WAGrwZTUSQiA/zh-cn_image_0000002843779705.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233034Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD76EF4C5ADA94DEAA3C9B60D0F7EBE8D168F261188AEBE7E60A39788F4BEC6D)
 
 ### 示例4（设置分割线样式）
 
@@ -1015,7 +1015,7 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/10RwkePiQt2Xvj485JG4WQ/zh-cn_image_0000002840626825.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=21B6C61DA46990DBBE3E74BD400F21CDD30057170A4C3E0550E8F48F982BFFBF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/D-p5kTpYRsukyNM29tZB4Q/zh-cn_image_0000002815739914.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233034Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C15ABA0531753D2A0BD75E22DB19043D7F6D2582EE0CC3EF80C3DF5E8998DB9)
 
 ### 示例5（设置渐隐效果）
 
@@ -1047,7 +1047,7 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/94J9L5qgQvGaHtdPaJmlCA/zh-cn_image_0000002812586970.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=C49D9F70237E0D5279A600CD0B3F3CA8BAF74CE2547CB0AD37B1E585E7AA7F60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/fXX4MWndTiePucVW3A5c9g/zh-cn_image_0000002815579944.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233034Z&HW-CC-Expire=31536000000&HW-CC-Sign=154D304FD97C400EC287063D2048189DBF4E7961B7E65EBC68B8CA8768706F34)
 
 ### 示例6（设置选择项高度）
 
@@ -1076,7 +1076,7 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/URFVyOzgQvWwkOwE5tC3Hg/zh-cn_image_0000002812746974.png?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=E259E168C143947E340AA75F8D458249DDFE94DA3B421ED8CC38F9A538E5C402)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/ftpsaRWlSUK6MBIB04ezyQ/zh-cn_image_0000002843859687.png?HW-CC-KV=V1&HW-CC-Date=20261226T233034Z&HW-CC-Expire=31536000000&HW-CC-Sign=97ADC9438768CE716BAECB8F2CB767C8C5F080C0956AE74B36F3244C43B2C1C6)
 
 ### 示例7（设置循环滚动）
 
@@ -1116,7 +1116,7 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/JKY36C7wQyeznVzps3v_Kg/zh-cn_image_0000002840746817.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=36D384423CCD08EDFF3AED2AB5CE9EE66FCC34824557CF5C6BA290AEF15F90E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/fBN2Mjz4Q6GgaxyC056m0w/zh-cn_image_0000002843779707.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233034Z&HW-CC-Expire=31536000000&HW-CC-Sign=70965F79B877EFB06DA5D3B91BDEAB485AE1CCD761AC619F02F8A2323881F000)
 
 ### 示例8（设置选中项索引值）
 
@@ -1144,7 +1144,7 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/rH3j6K3SSjKZnfj3dadyIw/zh-cn_image_0000002840626827.png?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=077D846843AFD274386C302D8E1C10D6E19D77C1D40F2F28AD406EA32810DD23)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/nwVD4V4PQr2qVBeZjGcxTg/zh-cn_image_0000002815739916.png?HW-CC-KV=V1&HW-CC-Date=20261226T233034Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB78AF6523A57030A17B40E5C18AF3A8C220C0072DC6A28872D1CC2A69F1B442)
 
 ### 示例9（设置关闭文本样式变化动效与对应文本样式）
 
@@ -1181,7 +1181,7 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/tGYpztVJRly4t0-ulo39lQ/zh-cn_image_0000002812586972.jpeg?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=92DDCB209F4535F8B2DB9444E575C2E4B5C83E0AD7EAFFAE466A49FB9F9AB526)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/S_D37geuSZKlBFkC0ypxQQ/zh-cn_image_0000002815579946.jpeg?HW-CC-KV=V1&HW-CC-Date=20261226T233034Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8215F92FBE97AD430D19D090765398A7A650CE4193C1B0D9130683CB12E056F)
 
 ### 示例10（设置选中项背景样式）
 
@@ -1243,7 +1243,7 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/YrFm1hCHT8CVUvhcAqlrnQ/zh-cn_image_0000002812746976.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE2C19A7553810809899FBC9062CC9EDFB3D0493D845B48FABCC0E693D1B5A7A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/d6G01KInR6apGKOwgt2lCg/zh-cn_image_0000002843859689.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233034Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BCBAB0ED7BC3B18F8C4349D583A218DB055A86F5F5D68111FF4880923EE3C4A)
 
 ### 示例11（设置文本的最大字号、最小字号、超长文本截断方式）
 
@@ -1291,4 +1291,4 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/uoYKdN1BTjOI_JxikknpVQ/zh-cn_image_0000002840746819.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=B199EDBBA9397A319929D7D1BC1898102350D8004A7FDD0BF303FB1F864AB963)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/ypgn7HYWRmO_Awhg1sR4Gg/zh-cn_image_0000002843779709.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233034Z&HW-CC-Expire=31536000000&HW-CC-Sign=234343F867D655BCBF7BD28D0C2E4DAB59C7EA850A3C7EF4661985EC1483E1D2)

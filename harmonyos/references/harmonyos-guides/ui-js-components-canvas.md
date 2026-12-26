@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: Canvas对象
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > Canvas开发指导 > Canvas对象
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:28+08:00
+scraped_at: 2026-12-27T07:27:53+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:761e4f3c59020d36cf15ab875939d21a6a34eaeb9aa034c4310a0d908de23190
+content_hash: sha256:2e7efb10a7a3254bcfb302c9f69e12a7d54e0c4b2d0fb7740c03446b9963f7d3
 ---
 
 Canvas组件提供画布，用于自定义绘制图形。具体用法请参考[CanvasRenderingContext2D对象](../harmonyos-references/js-components-canvas-canvasrenderingcontext2d.md)。
@@ -37,7 +37,7 @@ canvas {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/Mfz4NAJqSlylf9Sgdr_GSw/zh-cn_image_0000002812745050.png?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CD9A42349502C6959F1C1F061BEDCE1AF7A68ED45B586255EC5F8D673A6BC3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/oP95R_N8SgOqOt4REabj1Q/zh-cn_image_0000002815738002.png?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=96C209CE908F9FADBA6C71A97EF984F1F62DC3465EBF8B565E0F77C383624D45)
 
 **说明** 
 
@@ -74,7 +74,7 @@ canvas {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/mdMY-qFDRD6xbARt6JAG-Q/zh-cn_image_0000002840744895.png?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=04F7AFF3666A16A4A2FB73E24AB6E49813615F508B8A2601F0ED1D0CA437D2F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/AXyaYvFjQEarilhqX_PSbA/zh-cn_image_0000002815578032.png?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFDB6C4DA22B4D357046A2A7C22DA2D1292F11FFF08CA8F99436F1694A6B18E2)
 
 ## 添加事件
 
@@ -143,7 +143,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/XIOEq-JHQ-G6bj4sorWtOA/zh-cn_image_0000002840624903.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD96C5F4F8D4F96618A8B4BE453BBB7259885F06A331B5AD7E7E3B1B000A0744)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/9jhHqX_8R2C6_P7HQF2MBA/zh-cn_image_0000002843857775.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=92DD9B00EBEB6F943FE96F71CE87F3724065D4BA1FF499D6AA79C20637AA01F8)
 
 **说明** 
 

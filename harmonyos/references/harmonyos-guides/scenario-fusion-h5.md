@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusi
 title: H5接入智能填充
 breadcrumb: 指南 > 应用服务 > Scenario Fusion Kit（融合场景服务） > 智能填充服务 > 三方框架+H5接入智能填充 > H5接入智能填充
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:42+08:00
+scraped_at: 2026-12-27T07:29:08+08:00
 doc_updated_at: 2026-09-01
-content_hash: sha256:1fe3c710a835b469ad6ed46d9015c1d6d9559f894d16e157e66cfc26d3cfadbc
+content_hash: sha256:c7fd6b490e589b4cd5d8a24754f56190c83aadcd71bbb391fbfb7630ebc243c2
 ---
 
 本章节介绍在ArkWeb的Web组件加载H5文件如何实现智能填充功能。
@@ -18,7 +18,7 @@ content_hash: sha256:1fe3c710a835b469ad6ed46d9015c1d6d9559f894d16e157e66cfc26d3c
 
 ## 效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/RJ5mKQ-aQxOl-3XCdGNb1Q/zh-cn_image_0000002840746149.png?HW-CC-KV=V1&HW-CC-Date=20261225T000042Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B28889549F40216F2ED2C756A289FE2AE1E475630334FB6F8043801C84ACAAB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/eI2er_WaRBmtULv57jCXvg/zh-cn_image_0000002843779047.png?HW-CC-KV=V1&HW-CC-Date=20261226T232908Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9074B6F9655C9B687F40C7B05FFBB326633A04F56F2116D9C8FC18CC10B7964)
 
 ## 示例代码一
 

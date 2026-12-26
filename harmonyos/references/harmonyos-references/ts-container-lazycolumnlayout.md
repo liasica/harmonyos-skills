@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: LazyColumnLayout
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > LazyColumnLayout
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:15+08:00
+scraped_at: 2026-12-27T07:30:32+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:9b664647a548320f120d0d1df255cdc11c0f82c6eb40cb46bf56ce07e7d9916b
+content_hash: sha256:9e65974ca396e88d798544980121e0efb24533cb6d984cd619f08587230e2d3d
 ---
 
 该组件用于实现支持懒加载的垂直线性布局，其父组件仅限于[List](ts-container-list.md)、[Scroll](ts-container-scroll.md)、[WaterFlow](ts-container-waterflow.md)或[FlowItem](ts-container-flowitem.md)，并支持使用[自定义组件](../harmonyos-guides/arkts-create-custom-components.md)或[NodeContainer](ts-basic-components-nodecontainer.md)组件封装后应用在上述组件中。
@@ -341,7 +341,7 @@ struct LazyColumnLayoutSample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/_xTH_Fz-Twme0tB06LUisQ/zh-cn_image_0000002812746902.png?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAE512CBF426109E41A27084067BCE6AC42FF26A8D9DED3D10AA5C6AD3A23395)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/YR7ofxtiRl-8eyhn_X_YLg/zh-cn_image_0000002843859617.png?HW-CC-KV=V1&HW-CC-Date=20261226T233032Z&HW-CC-Expire=31536000000&HW-CC-Sign=17F077A140F727BE016E6C8BDFDA4A964EA507AB9AC80160A8FE478701BF058D)
 
 ### 示例2（设置头部组件或尾部组件及吸附效果）
 
@@ -512,4 +512,4 @@ export class MyDataSource<T> extends BasicDataSource<T> {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/fuVgYmjjSpSulDgVmkb4Wg/zh-cn_image_0000002840746747.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=74F2BD16BFAF9421103C7BDE03E42A5F1E08250B2D8A9026E9BCE0FABF825699)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/DoE9aTLcSWeUOqyWLx6DVw/zh-cn_image_0000002843779637.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233032Z&HW-CC-Expire=31536000000&HW-CC-Sign=09A25BA0904551C2698D1194A78C5D720E776CBB45973E62CA3BF634D50C2A07)

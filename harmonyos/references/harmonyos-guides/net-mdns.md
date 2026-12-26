@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/net-mdns
 title: 使用MDNS访问局域网服务
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 访问网络 > 使用MDNS访问局域网服务
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:49+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:e363157b4760aa8dff85c6db4072d2cf02ef91eae613f8279361cdd8881057ac
+scraped_at: 2026-12-27T07:28:16+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:2695bd496b8f6e36c98a55d1abffe041330c9e3013f622ca30555eb99900477d
 ---
 
 ## 简介
@@ -32,7 +32,7 @@ MDNS管理的典型场景有：
 ## 管理本地服务
 
 1. 设备连接Wi-Fi。
-2. 从@kit.NetworkKit里导入mdns、错误码、以及[common](../harmonyos-references/js-apis-app-ability-common.md)命名空间。
+2. 导入mdns、错误码、以及[common](../harmonyos-references/js-apis-app-ability-common.md)命名空间。
 
    ```typescript
    // 从@kit.NetworkKit中导入mdns命名空间。

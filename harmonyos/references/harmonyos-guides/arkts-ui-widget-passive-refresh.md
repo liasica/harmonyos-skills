@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: ArkTS卡片被动刷新
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片提供方开发指导 > ArkTS卡片页面刷新 > ArkTS卡片被动刷新
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:27+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:4fcda3eeceab65a5db458ff6d972dc8d0ad4fa83817961220f0229aef119738e
+scraped_at: 2026-12-27T07:28:00+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:8567dd9542a8464db35524943b1d7e8d1b7ff083aa79c8f0bc6f870bec4ee4b7
 ---
 
 本文主要提供被动刷新的开发指导，刷新流程请参考[被动刷新概述](arkts-ui-widget-interaction-overview.md#被动刷新)。
@@ -189,7 +189,7 @@ content_hash: sha256:4fcda3eeceab65a5db458ff6d972dc8d0ad4fa83817961220f0229aef11
 {
   "forms": [
     {
-      "name": "UpdateDuration",
+      "name": "conditionUpdate",
       "description": "$string:widget_updateduration_desc",
       "src": "./ets/updateduration/pages/UpdateDurationCard.ets",
       "uiSyntax": "arkts",

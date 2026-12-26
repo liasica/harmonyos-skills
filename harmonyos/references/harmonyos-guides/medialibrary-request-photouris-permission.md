@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/medialibrary-
 title: 设备升级继承媒体文件访问权限
 breadcrumb: 指南 > 媒体 > Media Library Kit（媒体文件管理服务） > 设备升级继承媒体文件访问权限
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:15+08:00
+scraped_at: 2026-12-27T07:28:41+08:00
 doc_updated_at: 2026-12-24
-content_hash: sha256:3304fa1fdb9ac6ce283c8b47b6feba4fb097105d07df14c1050c8d20f06b8694
+content_hash: sha256:f66e58050d480045443ac259e089f3e16b4095139f1019118d9364263cdf45f6
 ---
 
 应用在HarmonyOS 3.1 Release API 9及更低版本运行时，有图片/视频访问权限，并在应用内记录对应的图片/视频文件路径或uri，在进入应用特定界面时，可实时访问图片/视频显示内容。
@@ -14,13 +14,13 @@ content_hash: sha256:3304fa1fdb9ac6ce283c8b47b6feba4fb097105d07df14c1050c8d20f06
 
 本指南将帮助开发者了解如何在升级后，继承媒体文件的访问权限。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/RR-vLS_gSniuCZB_Jr819w/zh-cn_image_0000002812745702.png?HW-CC-KV=V1&HW-CC-Date=20261225T000015Z&HW-CC-Expire=31536000000&HW-CC-Sign=8739D2C44FB11E82372FADE54FB0E09C8481BA409485F3C1B349AE35FE88B507)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/ldfhj6WTR_CjRSE8r6grbA/zh-cn_image_0000002815738652.png?HW-CC-KV=V1&HW-CC-Date=20261226T232841Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F9DE275EF4CE5342A9CDFA17C84AC391BE36AEAABCD167950A159DDEC33C3CC)
 
 应用在启动或是进入对应的业务界面之后，从应用数据中获取在HarmonyOS 3.1/4.0版本的应用上已有权限且需要继承权限的媒体文件uri，调用Scenario Fusion Kit的接口[convertFileUris](../harmonyos-references/scenario-fusion-fileuriresult.md#convertfileuris)，获取转换后的HarmonyOS 5.0可访问的uri。再调用Media Library Kit的接口[requestPhotoUrisReadPermission()](../harmonyos-references/arkts-apis-photoaccesshelper-photoaccesshelper.md#requestphotourisreadpermission14)，输入需要继承访问权限的媒体文件uri，拉起授权界面。在授权界面，根据应用输入的uri，将显示对应图片/视频缩略图。用户可以勾选对应的图片/视频，并同意授权，此时应用将获取该图片/视频的访问权限。
 
 在用户界面的效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/mfszL0q7QyCPQdnQ9kVuBQ/zh-cn_image_0000002840745545.png?HW-CC-KV=V1&HW-CC-Date=20261225T000015Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEA2A01BA41EDEB7DE72D888650D57C0752021D9A3C685B1BFD38270B258C669)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/zIILxa5GTzuQZAwiHEyoTg/zh-cn_image_0000002815578682.png?HW-CC-KV=V1&HW-CC-Date=20261226T232841Z&HW-CC-Expire=31536000000&HW-CC-Sign=219FAA48DBCD6293E009FAF9A88E91745D99565C26A59043C300232921E96345)
 
 ## 开发步骤
 

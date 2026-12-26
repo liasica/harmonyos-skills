@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-more-ca
 title: 适配指导案例
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > 从TypeScript到ArkTS的适配指导 > 适配指导案例
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:56:47+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:65f6339ef57bafb5ffa363554b50754b898f1a44a8b9f44176733acdcff0a547
+scraped_at: 2026-12-27T07:27:33+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:9d6c2f54ab0fe1d1a2f1470936af6dd36d03f87a7d7e15c8badc8a907a847c62
 ---
 
 本文通过具体应用场景中的案例，提供在ArkTS语法规则下将TS代码适配成ArkTS代码的建议。各章以ArkTS语法规则的英文名称命名，每个案例展示适配前的TS代码和适配后的ArkTS代码。
@@ -423,7 +423,7 @@ let originMenusMap: Map<string, C | null> = new Map<string, C | null>
 
 **原因**
 
-(item instanceof C) ? item: null 需要声明类型为C | null，由于编译器无法推导出map的泛型类型参数，需要显式标注。
+(item instanceof C) ? item: null 需要声明类型为C | null，由于编译器无法推导出map()的泛型类型参数，需要显式标注。
 
 ## arkts-no-regexp-literals
 

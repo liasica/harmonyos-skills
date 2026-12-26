@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-immersi
 title: 沉浸光感功耗优化
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 沉浸光感 > 沉浸光感功耗优化
 category: harmonyos-guides
-scraped_at: 2026-09-18T06:45:06+08:00
-doc_updated_at: 2026-09-17
-content_hash: sha256:262a1350a07e58b52ad3026b1703ff5c9394a8ece85559ea270749db954ba58c
+scraped_at: 2026-12-27T07:27:48+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:470d9e630321bf46a829049e8f5add6ca9367bdf11ebc693c79030836024ddfb
 ---
 
-沉浸光感效果由材质滤镜、折射、高光、阴影等多层效果叠加而成，渲染时需要消耗GPU资源，不合理使用会显著增加功耗。
+从API版本26.0.0开始，ArkUI新增沉浸光感。沉浸光感效果由材质滤镜、折射、高光、阴影等多层效果叠加而成，渲染时需要消耗GPU资源，不合理使用会显著增加功耗。
 
 总体优化原则：沉浸光感效果作为一种"稀缺"视觉资源使用，需控制面积与层数、不应固定显示在视频动图动画等变化的内容之上。建议遵循以下功耗优化，获得沉浸光感体验的同时降低性能与功耗的影响。
 

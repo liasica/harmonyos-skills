@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/game-controll
 title: 监听设备上下线（C/C++）
 breadcrumb: 指南 > 应用服务 > Game Controller Kit（游戏控制器服务） > 监听设备上下线（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:28+08:00
+scraped_at: 2026-12-27T07:28:55+08:00
 doc_updated_at: 2026-12-24
-content_hash: sha256:0299a2d377e5edc6ea91427b6aa0d9af3d502fecbacb3fc9b14449e5d8aa5c6d
+content_hash: sha256:2dc6c982234d40e804f1c7c1caecf1a2b7bc43d530163d6500031a702fafdf51
 ---
 
 ## 功能介绍
@@ -14,7 +14,7 @@ content_hash: sha256:0299a2d377e5edc6ea91427b6aa0d9af3d502fecbacb3fc9b14449e5d8a
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ACwzjmoyTwyNoUJ-nQA0ng/zh-cn_image_0000002812746008.png?HW-CC-KV=V1&HW-CC-Date=20261225T000028Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A7DE374D8D20D531F0296DB9A574AD124A69F94533A9B8C22C0A53453E90C55)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/BOT55KxYSj-4EG0c2NaXGg/zh-cn_image_0000002815738956.png?HW-CC-KV=V1&HW-CC-Date=20261226T232855Z&HW-CC-Expire=31536000000&HW-CC-Sign=777A4A642D9569D2BD3FA18F0A501F9E2BDB02F9C632CC0D0B2ECCCB9D312E0C)
 
 1. 玩家启动游戏。
 2. 游戏调用[OH\_GameDevice\_RegisterDeviceMonitor()](../harmonyos-references/capi-game-device-h.md#oh_gamedevice_registerdevicemonitor)接口注册设备状态变化事件监听。

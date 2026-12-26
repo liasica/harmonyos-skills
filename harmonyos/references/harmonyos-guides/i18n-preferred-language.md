@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/i18n-preferre
 title: 应用偏好语言
 breadcrumb: 指南 > 应用框架 > Localization Kit（本地化开发服务） > 应用国际化 > 语言与用户偏好 > 应用偏好语言
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:28+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a7cda6bb1c4dade3e24a4f36e3ae04353b3ea16484dd0ae10d2a533303577b5b
+scraped_at: 2026-12-27T07:28:01+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:5cb32a71f96e788d7fc6dcbcf50628253a0e49cecac440bad214cea4a33681c4
 ---
 
 ## 功能介绍
@@ -14,7 +14,7 @@ content_hash: sha256:a7cda6bb1c4dade3e24a4f36e3ae04353b3ea16484dd0ae10d2a5333035
 
 ## 开发步骤
 
-接口具体使用方法和说明请参考[getAppPreferredLanguage](../harmonyos-references/js-apis-i18n.md#getapppreferredlanguage9)的API文档。示例代码如下：
+接口具体使用方法和说明请参考[getAppPreferredLanguage()](../harmonyos-references/js-apis-i18n.md#getapppreferredlanguage9)的API文档。示例代码如下：
 
 1. 导入模块。
 

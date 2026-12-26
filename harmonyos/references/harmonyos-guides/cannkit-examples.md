@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-examp
 title: CNN模型轻量化示例
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 模型优化 > 模型轻量化 > CNN结构量化 > CNN模型轻量化示例
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:46+08:00
+scraped_at: 2026-12-27T07:29:13+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:6317348a190a674f6a841cd1b6aba4cf126a25f5d9ba12a31118312406b24374
+content_hash: sha256:96c0bf4e6f961989c3176194048f0e43eb9db93fa40c420d6ec5b0dd9e1468e0
 ---
 
 ## TensorFlow Quant\_INT8-8无训练量化Demo
@@ -29,7 +29,7 @@ content_hash: sha256:6317348a190a674f6a841cd1b6aba4cf126a25f5d9ba12a31118312406b
 
 "dopt\_tf\_py3/demo/quant8-8/notrain/tensorflow\_mnist"中存有量化后的pb模型和量化配置文件，运行demo后生成的文件如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Cj0qkL7eQ-atEg8z23kxGA/zh-cn_image_0000002812586392.png?HW-CC-KV=V1&HW-CC-Date=20261225T000046Z&HW-CC-Expire=31536000000&HW-CC-Sign=811D097F2D1F4DCC14E8D4E7BF191E38CFDF8F7461C7FAAE5B2A7152C39353C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/AWiIL33ZQXGVwAZCFwLSVg/zh-cn_image_0000002815579374.png?HW-CC-KV=V1&HW-CC-Date=20261226T232912Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AD0B8F54BC267D7A9A6A823C0CA8512461B2921B2DBC86DC811245FF0D772BE)
 
 ## PyTorch Quant\_INT8-8无训练量化Demo
 
@@ -54,7 +54,7 @@ content_hash: sha256:6317348a190a674f6a841cd1b6aba4cf126a25f5d9ba12a31118312406b
 
 "dopt\_pytorch\_py3/demo/quant8-8/notrain/pytorch\_mnist/"中存有PyTorch无训练量化示例文件，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/bBnjRqanTJWssnIe2v5E7A/zh-cn_image_0000002812746398.png?HW-CC-KV=V1&HW-CC-Date=20261225T000046Z&HW-CC-Expire=31536000000&HW-CC-Sign=54EACC9EA2CB400EBAAF3557F1AD55DB2C6276A4369DF2632F5795851201A47E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/N--vcxdLQaixjOOsef6kfA/zh-cn_image_0000002843859117.png?HW-CC-KV=V1&HW-CC-Date=20261226T232912Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E31ADD45F016CD31D8B5B25E2C07B250EA24E10548906ED35775D62169091EA)
 
 ## ONNX Quant\_INT8-8无训练量化Demo
 
@@ -270,7 +270,7 @@ if __name__ == "__main__":
 
 分类网络Demo位于tools\_dopt/dopt\_tf\_py3/demo/nas\_ea/ea\_cls\_imagenet，包含5个文件，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/CL0ID75wQuKaqi29pHIq7Q/zh-cn_image_0000002840746239.png?HW-CC-KV=V1&HW-CC-Date=20261225T000046Z&HW-CC-Expire=31536000000&HW-CC-Sign=278668E219A0A0BE33E7BF60298042C3D3C93AE6E1871B366CCA0486456CC898)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/pRXoXHd2QlGZnt_exNpElQ/zh-cn_image_0000002843779137.png?HW-CC-KV=V1&HW-CC-Date=20261226T232912Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECE4C440082FEFE97E479F5D5CB9A7F2A51955903D65F878F1B2A8E0CB88861A)
 
 * blocks.so：搜索空间文件
 * readme.md：搜索训练指导文件
@@ -333,7 +333,7 @@ if __name__ == "__main__":
 
 检测网络Demo位于"tools\_dopt/dopt\_tf\_py3/demo/nas\_ea/ea\_det\_coco"，包含6个文件，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/NaQtJzDbQO2T0pL0HoRYZg/zh-cn_image_0000002840626249.png?HW-CC-KV=V1&HW-CC-Date=20261225T000046Z&HW-CC-Expire=31536000000&HW-CC-Sign=521A92EF2A4CF0DE2ACA05563B7F8B80E8E2006A3F6C29B70DC35E2EC6F306A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/uO_1KGpgSeeQ5R5sLzqd-g/zh-cn_image_0000002815739346.png?HW-CC-KV=V1&HW-CC-Date=20261226T232912Z&HW-CC-Expire=31536000000&HW-CC-Sign=28FF5A797F5F2B39956E97063B760112AF606541E2737071789A2B8E17A7102B)
 
 * blocks.so：搜索空间文件。
 * pre\_train.yaml：预训练的配置项。
@@ -411,7 +411,7 @@ if __name__ == "__main__":
 
 分割网络Demo位于tools\_dopt/dopt\_tf\_py3/demo/nas\_ea/ea\_seg\_voc，包含 6个文件，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/RZvrkAyLRkiqKkqiFaVlMw/zh-cn_image_0000002812586394.png?HW-CC-KV=V1&HW-CC-Date=20261225T000046Z&HW-CC-Expire=31536000000&HW-CC-Sign=1938069A1E22B6686A0B43159D89AD8184B56A02E1CB606788E2DAA5FC8872F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/H4M9AXY4RkiMYiMHDjrs0w/zh-cn_image_0000002815579376.png?HW-CC-KV=V1&HW-CC-Date=20261226T232912Z&HW-CC-Expire=31536000000&HW-CC-Sign=69B8D0CFAAD04A5C8C6DF4024C45F54CDE8A68D07503E403779FDE031B3C5580)
 
 * blocks.so：搜索空间文件。
 * pre\_train.yaml：预训练的配置项
@@ -503,7 +503,7 @@ if __name__ == "__main__":
 
 分类网络Demo位于tools\_dopt/dopt\_pytorch\_py3/demo/nas\_ea/ea\_cls\_imagenet\_pytorch，包含5个文件，如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/IZAiOBvbQ8eStxAbspYaDg/zh-cn_image_0000002812746400.png?HW-CC-KV=V1&HW-CC-Date=20261225T000046Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C2CD45F81BD2BE6A3FF2996A67535A09FCBC543EC0D3364C798313DF4F6FA6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/NNs4RWbnRtSYoidkRHHk1Q/zh-cn_image_0000002843859119.png?HW-CC-KV=V1&HW-CC-Date=20261226T232912Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0C13C74AD51B056A6DCF583A143D771B6DA48D5FA386D1AF53AEB48A6AFED5F)
 
 * blocks.so：搜索空间文件
 * readme.md：搜索训练指导文件
@@ -523,7 +523,7 @@ if __name__ == "__main__":
 
 分割网络Demo位于tools\_dopt/dopt\_pytorch\_py3/demo/nas\_ea/ea\_seg\_voc\_pytorch，包含 6个文件，如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/OcounhOnQyOH8cN6elXJUA/zh-cn_image_0000002840746241.png?HW-CC-KV=V1&HW-CC-Date=20261225T000046Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1C9AA989FC44C49284F69D7AF646102E6E0C1240EF9822DE01D5D8974C3C40E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/9pfHOdenQhC-7bRrk-JkOA/zh-cn_image_0000002843779139.png?HW-CC-KV=V1&HW-CC-Date=20261226T232912Z&HW-CC-Expire=31536000000&HW-CC-Sign=B221AED3FD7DDF75642BD45F21C713E7C9129A204209671DC28B1909A8E53296)
 
 * blocks.so：搜索空间文件
 * pre\_train.yaml：预训练的配置项

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design
 title: HdsVisualComponent (视效组件)
 breadcrumb: API参考 > 应用框架 > UI Design Kit（UI设计套件） > ArkTS组件 > HdsVisualComponent (视效组件)
 category: harmonyos-references
-scraped_at: 2026-12-25T08:03:22+08:00
+scraped_at: 2026-12-27T07:31:25+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:d9b33e60fc14219685cc3a3bc56865a488f2444120de6b3f91902f3763c0d897
+content_hash: sha256:9b73b918660c109aa81ed1b3a7450393e49983d620ff9bac1b6fc0e14792ce48
 ---
 
 HdsVisualComponent组件承载复杂视效实现，应用开发者通过HdsVisualComponent选择具体视效场景完成复杂视效的开发。
@@ -273,4 +273,4 @@ struct EdgeFlowLightVisualComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/CkdAVFRARhSkAJdFPr1ZWg/zh-cn_image_0000002840627695.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000322Z&HW-CC-Expire=31536000000&HW-CC-Sign=F46B089FE6565BAC73B79ACB268A245F3E61AAAC215F25CBBC83A9D974CCF69A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/4o6_Dd_8TlSCia9CxM7WOA/zh-cn_image_0000002815740776.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233125Z&HW-CC-Expire=31536000000&HW-CC-Sign=05266B7F97B3B739C7D96296FEEDDECAA236C75DAC63CCF805BC7A9AAC67BD1D)

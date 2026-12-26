@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 开发预加载资源接口
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > 预加载 > 开发预加载资源接口
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:27+08:00
+scraped_at: 2026-12-27T07:28:54+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:a7af811839dfebcf6199bbbf7da7726be53fdbd8039412cfac20f4b3212d17c6
+content_hash: sha256:54fa504a4192785793f2b22fa0fe08b87ab09ea876d8275b1fbd4eea972834e0
 ---
 
 使用预加载服务之前，开发者需要完成云侧接口的开发，以提供预加载所需的资源数据。华为提供两种方式供开发者选择：云函数和开发者服务器，开发者可根据实际业务需要进行选择。
@@ -14,7 +14,7 @@ content_hash: sha256:a7af811839dfebcf6199bbbf7da7726be53fdbd8039412cfac20f4b3212
 
 开发者需要先按照云函数接口规范开发函数，然后在HarmonyOS 开发者中心创建函数，并可测试函数运行是否正常。流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/giKCA8-ITcqiwRWqVcIoAw/zh-cn_image_0000002840625847.png?HW-CC-KV=V1&HW-CC-Date=20261225T000027Z&HW-CC-Expire=31536000000&HW-CC-Sign=339E2B822322978CB51124EA9DD179DECA1B73F3C536364F3D53F85791ACC778)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/hT-hNFzCSO-HivuYoscYiA/zh-cn_image_0000002843858715.png?HW-CC-KV=V1&HW-CC-Date=20261226T232853Z&HW-CC-Expire=31536000000&HW-CC-Sign=24B0A374792305961D57168AF4DF19B43D7340729F24552D0179EE098967A5EF)
 
 1. [开发函数](cloudfoundation-develop-function-nodejs.md)：按照云函数接口规范开发函数。
 2. [创建函数](cloudfoundation-create-and-config-function.md)：函数业务代码开发完成后，即可在HarmonyOS 开发者中心创建函数。

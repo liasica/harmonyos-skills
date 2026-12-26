@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 调用本地云函数
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > 云函数 > （可选）通过端云一体化开发工程调试本地云函数 > 调用本地云函数
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:26+08:00
+scraped_at: 2026-12-27T07:28:53+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:efd61ecf6df80169a68771d2f60b41da5671c31da9d12ed4c87156cff5ffc35c
+content_hash: sha256:dda2e321b34914117f6b270603160a314b831231ae387fce01ac45f13876bc5e
 ---
 
 ## 约束与限制
@@ -82,4 +82,4 @@ hdc rport tcp:18090 tcp:18090
    ```
 3. 打开entry的“Run/Debug Configurations”窗口，勾选“Allow multiple instances”。若未勾选，启动entry调试任务时，系统会终止云函数调试进程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/bqGL8bYyQgy73pJbR49rkg/zh-cn_image_0000002840745827.png?HW-CC-KV=V1&HW-CC-Date=20261225T000026Z&HW-CC-Expire=31536000000&HW-CC-Sign=49DC68EB5F9BD5101FF9C61111590DF51DB46E70A9630B0DEE7D537118145CBB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/zHswst03S6WUVdN7RLvzIA/zh-cn_image_0000002815578962.png?HW-CC-KV=V1&HW-CC-Date=20261226T232853Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAE6666F15A71F65B1DF4EC9C914D29E6CE212F277C95040D2459A77E4944B89)

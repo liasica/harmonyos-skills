@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-dialog-
 title: 弹出框焦点策略
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用弹窗 > 弹出框 (Dialog) > 弹出框焦点策略
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:22+08:00
+scraped_at: 2026-12-27T07:27:47+08:00
 doc_updated_at: 2026-12-24
-content_hash: sha256:b739656c8a33c3decc2ba64868a528925b76260eba0086fe78327f3160166069
+content_hash: sha256:ae55ea2d57797f7273732565e7f8bd0c26084e0e97f058a13a362f79f957e021
 ---
 
 ArkUI的弹出框焦点策略可以设定是否中断用户当前操作，并聚焦到新弹出的弹出框。若设定弹出框不获取焦点，则新弹出时不会中断用户当前操作，例如，当用户正在文本框中输入内容时，新弹出的弹出框不会关闭软键盘，焦点仍保留在文本框中。
@@ -183,4 +183,4 @@ export struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/AYY1QvIFSgilcMAFyBjV_A/zh-cn_image_0000002812584774.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F992B2946CC85517766A71EC60D69BAF4686B4125E9171254597E7FA3134449)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/UDieNB43QBWr4OAWBh_GiQ/zh-cn_image_0000002843777517.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E5E5C498BF4536D5FCAA2DC22C5A994383337C2D59EDCDC3030AF6DDB4E5526)

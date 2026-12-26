@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-mul
 title: 应用内多窗
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 应用内多窗
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:38+08:00
+scraped_at: 2026-12-27T07:28:03+08:00
 doc_updated_at: 2026-10-14
-content_hash: sha256:6dcd3d9f91d455ed260f1ef22c28502deff3775a4d4e735a5923eee6d433ab60
+content_hash: sha256:cebcbe4836a0a1816f39fc13b01bdc0ea0b56bab2d0374057322f578be4f18a4
 ---
 
 ## 场景介绍
@@ -76,4 +76,4 @@ content_hash: sha256:6dcd3d9f91d455ed260f1ef22c28502deff3775a4d4e735a5923eee6d43
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/hXXzPF5VTKK0a4kVv-AZpQ/zh-cn_image_0000002840625193.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235938Z&HW-CC-Expire=31536000000&HW-CC-Sign=84A4BD6CA65F8A7998B36BA907473E7B1E64FB9C129D7B3561B48A41710E9615)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/S4XeCve6Qd-etVErtF0dHQ/zh-cn_image_0000002843858063.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232803Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE4A2CA4A293605872A36181618542BBF7B9125B95422EEE2074066AEE4C2BD1)

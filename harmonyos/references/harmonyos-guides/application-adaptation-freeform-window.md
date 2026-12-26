@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-a
 title: 应用适配自由窗口
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口模式 > 自由窗口 > 应用适配自由窗口
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:30+08:00
+scraped_at: 2026-12-27T07:27:55+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:ace053a70208e6ed5902b2ab391c800401a5e27c96d91531b309b664c33fc150
+content_hash: sha256:bf1cd968ae56554f56f4786388016083b577cacbfbb715074066f01812b14802
 ---
 
 ## 场景介绍
@@ -324,7 +324,7 @@ content_hash: sha256:ace053a70208e6ed5902b2ab391c800401a5e27c96d91531b309b664c33
 
 示意图中，windowRect为窗口尺寸，类型为[Rect](../harmonyos-references/arkts-apis-window-i.md#rect7)；drawableRect为可绘制区域尺寸，类型为[Rect](../harmonyos-references/arkts-apis-window-i.md#rect7)；decorHeight为标题栏高度，类型为number，单位为vp；density为本窗口所处屏幕的系统显示大小缩放系数，类型为number；w为窗口宽度，类型为number，单位为px；h为窗口高度，类型为number，单位为px。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/_MsADtUpSB2byyKXj3Nlng/zh-cn_image_0000002812585120.png?HW-CC-KV=V1&HW-CC-Date=20261224T235929Z&HW-CC-Expire=31536000000&HW-CC-Sign=917C0B5CE58A6D8AE69140D56802989A60A4DCFE4CB44DF74DECB07046055DC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/VwbGjCEBRhmBSujs1HJZWQ/zh-cn_image_0000002843777863.png?HW-CC-KV=V1&HW-CC-Date=20261226T232754Z&HW-CC-Expire=31536000000&HW-CC-Sign=711F547F4252B9BDE6C30D0B0D4030DF8AA805803DA95CEDC381FD0A4C4A0F9B)
 
 典型场景及对应方案如下：
 
@@ -340,7 +340,7 @@ content_hash: sha256:ace053a70208e6ed5902b2ab391c800401a5e27c96d91531b309b664c33
 
 如果应用希望在窗口内有更大的可绘制区域，可以通过隐藏标题栏，并适配窗口三键的位置和尺寸。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/BjMjF7KrSvGJstad9wGkCA/zh-cn_image_0000002812745122.png?HW-CC-KV=V1&HW-CC-Date=20261224T235929Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA1568A2E700E1284CF2BCF7D28204B9EA2C84689BD64F32ACEEACC9CFE3FEDC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/htZXzWiLRye3CNL9wqQFVQ/zh-cn_image_0000002815738074.png?HW-CC-KV=V1&HW-CC-Date=20261226T232754Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CD7980393D93B188B1864E9248237A6EC8D18BEE23F06C26563327022CD1A8A)
 
 典型场景及对应方案如下：
 
@@ -472,11 +472,11 @@ content_hash: sha256:ace053a70208e6ed5902b2ab391c800401a5e27c96d91531b309b664c33
 
 下图表示不隐藏标题栏时，应用最顶部的布局区域（粉色区域）只能在标题栏之下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/JBD_BT9VQOKAja0YVEI9jg/zh-cn_image_0000002840744967.png?HW-CC-KV=V1&HW-CC-Date=20261224T235929Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBCA67648C1E0DC21E839577287D92509D16E5599B3DA847C7635B4C7E89BF4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/EM2Wl1g9T0-bGAEMtnbhFA/zh-cn_image_0000002815578104.png?HW-CC-KV=V1&HW-CC-Date=20261226T232754Z&HW-CC-Expire=31536000000&HW-CC-Sign=78FE96ED1518151E8185440C49EDFC62BDCCE8CECFD670D8471AA90F671B58E1)
 
 下图表示隐藏标题栏时，避让窗口三键后，应用最顶部可用于布局的区域（粉色区域）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/jdp-gRGATFG6c3GUehLscw/zh-cn_image_0000002840624975.png?HW-CC-KV=V1&HW-CC-Date=20261224T235929Z&HW-CC-Expire=31536000000&HW-CC-Sign=886DACE4160226AF73526CA92A7A4D76DAFFEC6BD0090EEAF07BE68BFAB916B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/RHJgTv5STRO2sPsU-uqDSw/zh-cn_image_0000002843857847.png?HW-CC-KV=V1&HW-CC-Date=20261226T232754Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D8D46631E0E21612421F574672F725586B60383EAA6D756F9311D1B4690ADE0)
 
 ## 自由窗口状态下窗口进入全屏显示
 

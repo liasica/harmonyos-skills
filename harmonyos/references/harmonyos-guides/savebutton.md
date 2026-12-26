@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/savebutton
 title: 使用保存控件
 breadcrumb: 指南 > 系统 > 安全 > 程序访问控制 > 使用安全控件 > 使用保存控件
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:38+08:00
+scraped_at: 2026-12-27T07:28:04+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2b666ea639912891c5a89223600b4b1fab03e82cb97673b80260c530771af78e
+content_hash: sha256:7f483d34ea6e04352f367d397c77ad8fd2f30315dfcd0588d7d010de5e67a622
 ---
 
 保存控件允许用户通过点击按钮临时获取存储权限，无需权限弹窗确认。
@@ -16,7 +16,7 @@ content_hash: sha256:2b666ea639912891c5a89223600b4b1fab03e82cb97673b80260c530771
 
 保存控件效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/aVZ0mTZNQ1yVHJsp9JmJPg/zh-cn_image_0000002840625199.png?HW-CC-KV=V1&HW-CC-Date=20261224T235938Z&HW-CC-Expire=31536000000&HW-CC-Sign=075686FD841DE7C2E631670AD74CF54E4761AE86C74BD726F5B34ECA005A2ACF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/CG5Lzz2iTwCejsm-ddMLow/zh-cn_image_0000002843858069.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=2752CD271E2EFCE01FB9FAAC86689DB129048B87C38FEBBD04CD35BA9273C172)
 
 ## 约束与限制
 

@@ -3,21 +3,21 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-module-
 title: 模块化调试工具
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS运行时 > ArkTS模块化 > 模块化调试工具
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:15+08:00
-doc_updated_at: 2026-08-03
-content_hash: sha256:b6d0ed6b91ca01c8b70d9a4b40fe36968068802adedb7506c158c9c8825b2b51
+scraped_at: 2026-12-27T07:27:40+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:57dfffbc56355864ee7cde438dfdc7a930cbb4a8770eb01fd2dacc14bd25c0f7
 ---
 
 ArkTS运行时提供了多种模块化调试工具，帮助开发者快速定位和解决模块化相关问题。
 
 | 工具名称 | 主要功能 | 适用场景 | API版本 |
 | --- | --- | --- | --- |
-| [模块加载链路调试工具](arkts-module-debug.md#模块加载链路调试工具) | 检测循环依赖，记录模块加载路径 | 循环依赖问题、模块加载路径分析 | 26.0.0 |
-| [模块化trace打点工具](arkts-module-debug.md#模块化trace打点工具) | 分析模块性能，统计使用情况 | 性能分析、性能优化 | 26.0.0 |
+| [模块加载链路调试工具](arkts-module-debug.md#模块加载链路调试工具) | 检测循环依赖，记录模块加载链路 | 循环依赖问题、模块加载链路分析 | 26.0.0 |
+| [模块化trace打点工具](arkts-module-debug.md#模块化trace打点工具) | 分析文件加载性能 | 性能分析、性能优化 | 26.0.0 |
 
 ## 模块加载链路调试工具
 
-当应用在模块加载阶段因异常发生崩溃，或开发者希望获取模块调用链路时，开发者可以通过该功能快速找到出问题的模块和它的调用路线，尤其适用于多层级嵌套import场景下的故障诊断。
+当应用在模块加载阶段因异常发生崩溃，或开发者希望获取模块调用链路时，开发者可以通过该功能快速找到出问题的模块和它的调用链路，尤其适用于多层级嵌套import场景下的故障诊断。
 
 ### 启用和禁用方法
 
@@ -62,7 +62,7 @@ HiLog:
 
 **CppCrash日志示例：**
 
-开启模块加载链路调试功能后，CppCrash 崩溃日志LastFatalMessage字段中将显示模块调用链。
+开启模块加载链路调试功能后，CppCrash 崩溃日志LastFatalMessage字段中将显示模块调用链路。
 
 ```text
 ...
@@ -85,9 +85,9 @@ ModuleImportStack:
 #999 entry/src/main/ets/deep/Module99.ets
 ```
 
-### 使用JsCrash追踪模块加载路径
+### 使用JsCrash追踪模块加载链路
 
-开发者若需快速定位引发问题的模块导入链路，可在问题模块的顶层抛出一个JsError。例如，在B模块的顶层抛出异常后，开发者在打开工具并复现场景时，即可查看模块加载链路。
+开发者若需快速定位引发问题的模块导入链路，可在问题模块的顶层抛出一个Error。例如，在B模块的顶层抛出异常后，开发者在打开工具并复现场景时，即可查看模块加载链路。
 
 ```js
 // entry/src/main/ets/pages/Index.ets
@@ -196,26 +196,26 @@ HiSmartPerf工具完整的介绍可参考指南：[HiSmartPerf](../AppGallery-co
 
    打开HiSmartPerf工具，进入游戏性能分析的CPU Trace页面。虽然标题是游戏性能分析，但分析场景并不仅限于游戏场景。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/9IAtQulsTt-JocA2pKhYEQ/zh-cn_image_0000002840744025.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=68624C64AEB49C41E45EDB4B7171DD97AEC527109E047FD48A07C0420D5B2E86)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/WXQ_tBQGSMC5SkMDSFOhCg/zh-cn_image_0000002843776923.png?HW-CC-KV=V1&HW-CC-Date=20261226T232739Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2CBB6306725F2692DFB2E75A71D337046F15C73C9EFB7C9FF2797C5B2474088)
 2. 配置采集时间并开始采集
 
    采集完成后将提示文件回传，当文件较大时请耐心等待。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/t-cuztgaSNeIzpXiwC2viw/zh-cn_image_0000002840624031.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=41B5A0BFE23AB06936078A03DE622208DDBBF69FD27AB5A6B13226B191A6C758)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/vmblANL9SqONisdcmjxqYw/zh-cn_image_0000002815737134.png?HW-CC-KV=V1&HW-CC-Date=20261226T232739Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DFB86B886A023389C780769277BC72E91BC31523646952FE54DB81C4C57059B)
 3. 打开trace文件并选择需要查看的应用
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/rpbLX6NGSzmg6Ja7_GFvPg/zh-cn_image_0000002812584182.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE0E6198BFB4B131AF4B2C8E9A5D7CC97ECDE19080D343050630A4256EBD5710)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/T__HGobjRqqS9791_YVjKQ/zh-cn_image_0000002815577164.png?HW-CC-KV=V1&HW-CC-Date=20261226T232739Z&HW-CC-Expire=31536000000&HW-CC-Sign=22AC1283020EE63195A49E726D18E577593433442BDAB5A32C2D91BE8E9159D2)
 
 ### trace文件分析
 
 实例化的文件以及so在SourceTextModule::Instantiate下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/adj8MRoGTPCZR6GZq4UHaA/zh-cn_image_0000002812744184.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=48176D50B009DFF2C2D7667094631D03430E662DCFC78CF81D9799B9645580BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/236eRMOfSA-gilE7hp5gEQ/zh-cn_image_0000002843856907.png?HW-CC-KV=V1&HW-CC-Date=20261226T232739Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AA25CDB2F21184366990088E24FF9DDC396B2DF08CDAAF0FBE5DDBA9540F9A3)
 
 执行的文件以及so在SourceTextModule::Evaluate下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/KAjoztFbTI6T1HkJwra0ew/zh-cn_image_0000002840744027.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B11F0F5BA21BA525C972570EFF0EA7D700C1C1B921F98ACAF26BBABA24C69C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/vEFvWQ4zRfyHVwtthE9_jg/zh-cn_image_0000002843776925.png?HW-CC-KV=V1&HW-CC-Date=20261226T232739Z&HW-CC-Expire=31536000000&HW-CC-Sign=3998D3B9544A679375B1EBBDEA297A8A047EA910780F5901A8E7605E66804C33)
 
 选中需要分析的区域，会在下方生成表格。可以根据表格数据对耗时长的文件进行性能优化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ijWBBmvFTSKWw3v70W7--w/zh-cn_image_0000002840624033.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=E54395FCF8C787CD3C0153C2CC976568354AAAEE455B7B661864FC45B8409824)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/OELimSlUTwq6mAYMsALtHg/zh-cn_image_0000002815737136.png?HW-CC-KV=V1&HW-CC-Date=20261226T232739Z&HW-CC-Expire=31536000000&HW-CC-Sign=1998EBD77706F305565CC70828B1E614DFBDED5BCD5733EEBB59448FBCB00959)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: Scene
 breadcrumb: API参考 > 图形 > ArkGraphics 3D（方舟3D图形） > ArkTS API > graphics3d > Scene
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:37+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:d37799dc2aa051715fe7a96528cb02eda3e7e3682e5b4cbbb12b9bfd69a58d63
+scraped_at: 2026-12-27T07:32:59+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:86dcf7869a4e53b7bed57f25a93bfdd43b72a784c26e2df66a9f59c9960b7e0b
 ---
 
 本模块作为ArkGraphics 3D基础模块，提供SceneResourceParameters、SceneNodeParameters等通用数据类型。同时提供glTF模型加载，场景元素、资源创建等基础方法。
@@ -1084,13 +1084,13 @@ getNodeByPath(path: string, type?: NodeType): Node | null
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | path | string | 是 | 场景节点层次中的路径。每层之间使用'/'符号进行分割。 |
-| type | [NodeType](js-apis-inner-scene-nodes.md#nodetype) | 否 | 预期返回的节点类型。当需要确保返回特定类型的节点时传入此参数，不传入时返回路径上找到的第一个节点（不限制类型）。默认值为空。 |
+| type | [NodeType](js-apis-inner-scene-nodes.md#nodetype) | 否 | 预期返回的节点类型。当需要确保返回特定类型的节点时传入此参数，不传入时返回路径上找到的第一个节点（不限制类型）。默认值为undefined。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| [Node](js-apis-inner-scene-nodes.md#node) | null | 返回请求节点的实例，如果没有找到或者找到的节点类型与传入的参数不相符则返回空。 |
+| [Node](js-apis-inner-scene-nodes.md#node) | null | 返回请求节点的实例，如果没有找到或者找到的节点类型与传入的参数不相符则返回null。 |
 
 **示例：**
 

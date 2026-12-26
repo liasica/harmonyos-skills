@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloud-sync-fi
 title: 端云文件协同概述
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 端云文件协同 > 端云文件协同概述
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:34+08:00
+scraped_at: 2026-12-27T07:27:59+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:197093fb1d257e05caf1b866e3013132f3fa5e8fa0deddd8a4fd98a43d154274
+content_hash: sha256:aa730d7da9a8354644c87660e3d24b70b003b64e453f0b07dcc134ca2839885c
 ---
 
 端云文件协同为应用开发提供端云一体的统一文件系统能力，为用户和应用提供一致的文件同步与跨端访问体验。
@@ -55,4 +55,4 @@ content_hash: sha256:197093fb1d257e05caf1b866e3013132f3fa5e8fa0deddd8a4fd98a43d1
 
 端云文件协同能力基于系统级服务构建，由 cloudfiledaemon 进程提供基础文件操作、元数据管理、分片预读等核心功能；cloudfileservice 进程则在后台自动与云端服务进行交互，根据业务需求变化触发并完成文件上下行，文件缓存，同时也提供了接口支持版本管理和主动触发同步任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/Zj71KCVPS7mh-5h2ZbUDxA/zh-cn_image_0000002812585220.png?HW-CC-KV=V1&HW-CC-Date=20261224T235934Z&HW-CC-Expire=31536000000&HW-CC-Sign=46593F5696FBDC63E064DA6F9CCFBA808EAD9EC348488887CBCD886479BFE278)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/1tAL5J5_T96Xw4rhaXkHRg/zh-cn_image_0000002843777963.png?HW-CC-KV=V1&HW-CC-Date=20261226T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=B29D0016F6B5823B069BAE47A83E21B6EC2BCD2BC5A8360020750C86BA5C21C7)

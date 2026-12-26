@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: select
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 基础组件 > select
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:37+08:00
+scraped_at: 2026-12-27T07:30:48+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:f9f4a5a727dd5e8f09f1577d64b28a0fc4426c85b089b3f9e8e54d1963028a58
+content_hash: sha256:0847d81d10a02662788df933c299702fcb8c98226bc9d506cbe59a527f081b3b
 ---
 
 下拉选择按钮，可使用下拉菜单展示并选择内容。
@@ -92,4 +92,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/rOw8IczfQDmOKPqQssiXBQ/zh-cn_image_0000002812747506.png?HW-CC-KV=V1&HW-CC-Date=20261225T000237Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF8E2E928D8E0735C332346523A37731AA7132F2B51E7708559A8E352C8AAD79)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/KAHxBtP6QhaZgqrXFe9JmQ/zh-cn_image_0000002843860213.png?HW-CC-KV=V1&HW-CC-Date=20261226T233048Z&HW-CC-Expire=31536000000&HW-CC-Sign=57A5520FFD76BB9FDCEF1F96A19A78E14971CD6EB692263DD5F2C91044F1EEDE)

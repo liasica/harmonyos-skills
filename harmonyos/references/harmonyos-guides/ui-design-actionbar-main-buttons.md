@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-act
 title: 设置有主按钮的组件
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 核心操作栏 > 设置有主按钮的组件
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:38+08:00
+scraped_at: 2026-12-27T07:28:03+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:2239d3559e2c7160fc023db88251031acf18c7e2473ac10107ab72e4d61763fe
+content_hash: sha256:292b4ad0fa0bf7680e8e8725f60fb17a4b93db0ed4651ac288bdce483a196e7d
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:2239d3559e2c7160fc023db88251031acf18c7e2473ac10107ab72e4d61
 
 [HdsActionBar (操作栏)](../harmonyos-references/ui-design-hdsactionbar.md)组件支持多个按钮的样式。当应用开发者需要多个按钮并且有主按钮，支持展开和收缩的动效时，可以通过设置主按钮配置样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/eXjCxYHtTkmGfkanp5P7uw/zh-cn_image_0000002840625187.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235937Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3CC2E3E0E95CFC6746316E54D67AA004014A2289214B6F61DC3545B5C9429CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/ElQ0eYU2TRmzGg4xmfLetw/zh-cn_image_0000002843858057.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232802Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2BB00504D74ACEC4963EFC7CD9F3047BFF4AD704CF5630B3B7EB0102606FFB8)
 
 ## 开发步骤
 

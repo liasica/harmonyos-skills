@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: SplitLayout
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > SplitLayout
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:32+08:00
+scraped_at: 2026-12-27T07:30:45+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:d0d49d4ebf882ef6de98ca96f6d9054c39745a57ec2031a6bdd74657c6f2b8d4
+content_hash: sha256:729b109daa14a0ad36136123ecac0d81caa0066c0e47feb266c73d355da766db
 ---
 
 SplitLayout组件提供了常用的页面布局样式，主要用于展示图片、标题和内容容器的组合布局，适用于需要自适应不同屏幕尺寸的分栏展示场景（如详情页、设置页等）。支持自适应不同屏幕宽度（小于等于600vp、大于600vp且小于等于840vp、大于840vp三种布局），解决了在不同尺寸设备上需要展示不同布局样式的需求，提升页面适配性和用户体验。
@@ -81,12 +81,12 @@ struct Index {
 
 小于等于600vp布局：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/7ho5UrGvTEG7LyndnW4i6w/zh-cn_image_0000002812747430.png?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5A038D14466FD8B468DC5C9547C71A59DC7B651B688099828EF22389B9ECB4D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/lScOt614QUuc41kYZKWSuA/zh-cn_image_0000002843860137.png?HW-CC-KV=V1&HW-CC-Date=20261226T233044Z&HW-CC-Expire=31536000000&HW-CC-Sign=E120D75C4A36661CD61D9A5A21ACF9B387DF0FCFA865F36AA23701749122F41F)
 
 大于600vp且小于等于840vp的布局：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/HOkRYzVDThOpebH8tjaT0A/zh-cn_image_0000002840747273.png?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=37B0CD80EC8254D327012F98C8D732E76AD666F6DD100358A91402017E492116)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/N1FYh_cNStK8Nddqf3LSJg/zh-cn_image_0000002843780157.png?HW-CC-KV=V1&HW-CC-Date=20261226T233044Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8AF3D95DFBD9726222AF3491504C637E661952AD2E9C41D6D496767B3291837)
 
 大于840vp布局：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/-2E1qUM-QRyg_lMMnBewIQ/zh-cn_image_0000002840627285.png?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D55E3D711A6587898FF3EF5B86F108D490A97BDC952081AC0F5E0E3961A8F04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/3qw9jUhsRK6lWIs6zcJg8Q/zh-cn_image_0000002815740368.png?HW-CC-KV=V1&HW-CC-Date=20261226T233044Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0FABC451E052534DEA198985AFBC34A8DA6CC1F4404F31FE3061BEC6FBD9A7C)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/websocket-con
 title: 使用WebSocket访问网络
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 访问网络 > 使用WebSocket访问网络
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:31+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:4609cf5a2a4061ad81742de977819d728b952c82ddbe34e56bbdae13ff690c35
+scraped_at: 2026-12-27T07:28:17+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:9ef53557f107d80a4328ee0539a8056c41aa6d0f94c7d80f791fad3b0acef71a
 ---
 
 ## 场景介绍
@@ -136,20 +136,18 @@ WebSocket支持[心跳检测机制](https://datatracker.ietf.org/doc/html/rfc645
    });
 
    localServer.on('messageReceive', (message: webSocket.WebSocketMessage) => {
-     try {
-       hilog.info(0x0000, 'testTag', `on message received, client: ${message.clientConnection}, data: ${message.data}`);
-       // 当收到客户端的"bye"消息时（此消息字段仅为示意，具体字段需要与客户端协商），主动断开连接。
-       if (message.data === 'bye') {
-         localServer.close(message.clientConnection).then((success: boolean) => {
-           if (success) {
-             hilog.info(0x0000, 'testTag', 'close client successfully');
-           } else {
-             hilog.error(0x0000, 'testTag', 'close client failed');
-           }
-         });
-       }
-     } catch (error) {
-       hilog.error(0x0000, 'testTag', `on messageReceive failed. Code: ${error.code}, message: ${error.message}`);
+     hilog.info(0x0000, 'testTag', `on message received, client: ${message.clientConnection}, data: ${message.data}`);
+     // 当收到客户端的"bye"消息时（此消息字段仅为示意，具体字段需要与客户端协商），主动断开连接。
+     if (message.data === 'bye') {
+       localServer.close(message.clientConnection).then((success: boolean) => {
+         if (success) {
+           hilog.info(0x0000, 'testTag', 'close client successfully');
+         } else {
+           hilog.error(0x0000, 'testTag', 'close client failed');
+         }
+       }).catch((error: BusinessError) => {
+         hilog.error(0x0000, 'testTag', `on messageReceive failed. Code: ${error.code}, message: ${error.message}`);
+       });
      }
    });
 

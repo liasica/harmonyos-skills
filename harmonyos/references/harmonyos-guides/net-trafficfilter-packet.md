@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/net-trafficfi
 title: 过滤网络报文(C/C++)
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 管理网络 > 过滤网络报文(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:50+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:4592eeafe6d91f0b4c259046488967c8b369e0193a145e3e02da3adeada57f51
+scraped_at: 2026-12-27T07:28:17+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:09457d035ad58cc746d17d894fff25865f02f56a467cbdd00b6c7c058c0d89bf
 ---
 
 ## 场景介绍
@@ -54,6 +54,8 @@ libnet_trafficfilter.so
 
 **头文件**
 
+在C++源文件中引入以下头文件：
+
 ```
 #include "napi/native_api.h"
 #include <cstdint>
@@ -66,8 +68,6 @@ libnet_trafficfilter.so
 #include "hilog/log.h"
 #include "network/netmanager_ext/net_trafficfilter.h"
 ```
-
-在C++源文件中引入以下头文件：
 
 ### 实现报文过滤
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-m
 title: Interface (Marker)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > Interface (Marker)
 category: harmonyos-references
-scraped_at: 2026-12-25T08:05:34+08:00
+scraped_at: 2026-12-27T07:33:13+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:96634d0d51caa0ae61c319adee7a78c558223845f2c2d3d93d71b08448d2d2d4
+content_hash: sha256:08e1647eda76d76228a6eb37851b397adb8042fd0f0e340deb92d2fd8d450772
 ---
 
 ## 导入模块
@@ -389,7 +389,7 @@ setMarkerAnchor(anchorU: number, anchorV: number): void
 
 设置标记的锚点位置。锚点是标记图标接触地图平面的点，图标的左顶点为（0, 0）点，右顶点为（1, 0）点，左底点为（0, 1）点，右底点为（1, 1）点。例如，在标记X（0.5, 0.3）处的锚点坐标如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/NC6uESFpQMyXv944oz69gQ/zh-cn_image_0000002812748214.png?HW-CC-KV=V1&HW-CC-Date=20261225T000533Z&HW-CC-Expire=31536000000&HW-CC-Sign=37E0751E7475129881781AB0DD2BFCBE8A4C935DA99FEB3B00B3325059B60E88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/MIgXdM7AQTabnAMOLwoqaw/zh-cn_image_0000002843860921.png?HW-CC-KV=V1&HW-CC-Date=20261226T233313Z&HW-CC-Expire=31536000000&HW-CC-Sign=74AE44D58A7BB8C7E53C3562CC9AD5852CBAE74850B87F3FC1CC20B7897A8AB6)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-buildin
 title: 添加标题行和文本区域
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 构建用户界面 > 构建布局 > 添加标题行和文本区域
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:27+08:00
+scraped_at: 2026-12-27T07:27:52+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:8f1354cb4386991246a342ffdef34e2e3b74b24652cf86dc7ade1f7200d3bbc3
+content_hash: sha256:4c38d583e83c3cee7c134880c95d21833e176e01afa702c5ddf13f799ba84420
 ---
 
 实现标题和文本区域最常用的是基础组件text。text组件用于展示文本，可以设置不同的属性和样式，文本内容需要写在标签内容区，完整属性和样式信息请参考[text](../harmonyos-references/js-components-basic-text.md)。在页面中插入标题和文本区域的示例如下：
@@ -52,4 +52,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/ZzfPh7uXTeOICQsPYp9ORA/zh-cn_image_0000002812745002.png?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A22914E78C53242B1C57243C926C8BE857F26A7298B499852749FC4B5845A16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/XDIA0uNuTvWdBece0kCXHw/zh-cn_image_0000002815737954.png?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=FED8B6B7D8BC847BFAEBF43B2E7D18FC06220D83EB0EFE3F4858694DBDCFD385)

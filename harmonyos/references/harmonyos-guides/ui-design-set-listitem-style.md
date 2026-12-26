@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-set
 title: 设置列表卡片样式
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 列表 > 设置列表卡片样式
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:38+08:00
+scraped_at: 2026-12-27T07:28:03+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:3e573ddcbee6c7f0969cadaf3b7b5e8139d2ede74dcacc8a36232a32af4fee49
+content_hash: sha256:65847e605bf1e952ec3da14b5eb0a1b7c5731107cc8e8070b45ea07458bd14d5
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:3e573ddcbee6c7f0969cadaf3b7b5e8139d2ede74dcacc8a36232a32af4
 
 应用使用[HdsListItemCard (列表卡片)](../harmonyos-references/ui-design-hdslistitemcard.md)组件实现多设备上的系统列表样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/EUUQgsjzTty3_BgpgY6bpA/zh-cn_image_0000002840745179.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235938Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE6FE04BBAF0370C77D523D6A3ECB077CF4CDABAD339BA18551C3E5E5212F83E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/zAZpvRmjS8eHQd1D5hwPLg/zh-cn_image_0000002815578316.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232803Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BC2FE7F6CE6B0734129883BCB4C219191D3158264D079ABF797507076C4871C)
 
 ## 开发步骤
 

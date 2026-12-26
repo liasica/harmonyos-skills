@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: picker-view
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 基础组件 > picker-view
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:37+08:00
+scraped_at: 2026-12-27T07:30:49+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:d75ec1f88df8cf8f37d19397d44632c81e2ac26e23c70523345b85b447e66fc2
+content_hash: sha256:8975d7b699e53cf5823f7c37efdc194bab78340c7b8c810b2915447138d55f4f
 ---
 
 **说明** 
@@ -167,7 +167,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/jFJUUYCmQZezz0wxGyvdjA/zh-cn_image_0000002840627355.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000236Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C83B65A8A701419C5EF65A2B53F96A96928B5DF1A3BC87F91D4817BFDF7CDE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/84uO5-gtTD2Vca2s2vknTA/zh-cn_image_0000002815740438.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233048Z&HW-CC-Expire=31536000000&HW-CC-Sign=87776624B998759CC0E6CF66B50AD8CD4B2145086864FCB0A3FCE6AFCA6E296B)
 
 ### 时间选择器
 
@@ -225,7 +225,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/TiBOtzMNSCeGzPFY1RzKjA/zh-cn_image_0000002812587498.png?HW-CC-KV=V1&HW-CC-Date=20261225T000236Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2E148A51BB9CBBDC438339489F2449CA1A31D95F52F19E9A5000D9D06FA787C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/WKpQr9VQTIiP-1zAdc1pPQ/zh-cn_image_0000002815580468.png?HW-CC-KV=V1&HW-CC-Date=20261226T233048Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3AC177398757841D9B7714B64B4A1738830A39B160F8BBED530BF254A49E0B8)
 
 ### 日期选择器
 
@@ -267,7 +267,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/quW--5K2S4mhY2k5T8NQaw/zh-cn_image_0000002812747502.png?HW-CC-KV=V1&HW-CC-Date=20261225T000236Z&HW-CC-Expire=31536000000&HW-CC-Sign=487FFB1FECA0A61A6D5852A82E5004497D8B86118AA27EC791556FC9EE8C17DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Ao4HH6OcQXmLV1FX915vmQ/zh-cn_image_0000002843860209.png?HW-CC-KV=V1&HW-CC-Date=20261226T233048Z&HW-CC-Expire=31536000000&HW-CC-Sign=91C49A8A1008003EA93737A9503227816492A1C6911E224B113A374A354858BD)
 
 ### 日期时间选择器
 
@@ -309,7 +309,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/MGEDH-sjRpyh40qT8OjL3w/zh-cn_image_0000002840747345.png?HW-CC-KV=V1&HW-CC-Date=20261225T000236Z&HW-CC-Expire=31536000000&HW-CC-Sign=98BFAC533CD32DB87BEB3E9C243515F7690ECE29066EF85764A1211F955094F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/_qrvud_mR9iLZLX_B4u_0g/zh-cn_image_0000002843780229.png?HW-CC-KV=V1&HW-CC-Date=20261226T233048Z&HW-CC-Expire=31536000000&HW-CC-Sign=54A37939E15CFBCCB919245E7FC43F2663F19A5E00342BADA71F5E4EA07E128A)
 
 ### 多列文本选择器
 
@@ -356,4 +356,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/OpIlwfA8R6mtT2DSotyYUA/zh-cn_image_0000002840627357.png?HW-CC-KV=V1&HW-CC-Date=20261225T000236Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DB5CFB8165FC2A1BD726951D2BEC2D7BFBBB39D9EEEDDBF3B63AC5E97AEBB2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/dgvMcnDHSR-h1RL817UOow/zh-cn_image_0000002815740440.png?HW-CC-KV=V1&HW-CC-Date=20261226T233048Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E97AA5605D36582B4079F32399A7F31870D2DD27A52353712393B62F863804E)

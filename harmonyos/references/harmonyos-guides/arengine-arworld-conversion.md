@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-arwo
 title: 命中检测介绍
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 命中检测 > 命中检测介绍
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:16+08:00
+scraped_at: 2026-12-27T07:28:43+08:00
 doc_updated_at: 2026-07-03
-content_hash: sha256:342776448c2718383fa33866b6f196da6ecf7f2d051d7be290068327e27e4075
+content_hash: sha256:12483ffbe56b7e5a8a5a86cb6b2fd590218da8412ef6f4c8729a7e3a0ef38ca0
 ---
 
 AR Engine通过命中检测（Hit Testing）技术，将终端设备屏幕上的兴趣点映射为现实环境中的兴趣点。命中检测以现实环境中的兴趣点为源，发出一条射线连接到摄像头所在位置，返回射线与平面、稀疏点云、Mesh的交点。
@@ -16,4 +16,4 @@ AR Engine通过命中检测（Hit Testing）技术，将终端设备屏幕上的
 
 **图1** 命中检测示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/tiOib-CmR1eRWt-_ExzSMg/zh-cn_image_0000002840625569.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000016Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EFD0DE4C2C4F8A9D27288110FC86707F2B6F5270E0B4DB41B5C2FC7CBD30253)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Xa53jU7mRz2WEJDUUyzR9A/zh-cn_image_0000002843858437.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232842Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AAF9AC9CF07C6C9645F38A3C7D7E1F4456FE4F4194209558232797E5C7CDAC1)

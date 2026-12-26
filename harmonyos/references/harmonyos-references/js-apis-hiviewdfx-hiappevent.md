@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-h
 title: "@ohos.hiviewdfx.hiAppEvent (应用事件打点)"
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > ArkTS API > @ohos.hiviewdfx.hiAppEvent (应用事件打点)
 category: harmonyos-references
-scraped_at: 2026-12-15T23:02:17+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:da8feb4335fba11042015b54ae2445a6d0158d87dfbdc91a450eee86323de287
+scraped_at: 2026-12-27T07:32:15+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:5cc81b2418fc420e85ae854a61658328757c1429476923d5f9740b639d417bfa
 ---
 
 本模块提供应用打点和事件订阅能力，包括事件存储、事件订阅、事件清理、打点配置等功能。HiAppEvent将应用运行过程中触发的事件信息统一归纳到[AppEventInfo](js-apis-hiviewdfx-hiappevent.md#appeventinfo)中，并将事件分为系统事件和应用事件两类。
@@ -1888,7 +1888,7 @@ try {
   hiAppEvent.registerExternalLogManager(myLogManager);
   hilog.info(0x0000, 'hiAppEvent', '[App] ExternalLogManager 注册成功');
 } catch (e) {
-  hilog.info(0x0000, 'hiAppEvent', `[App] 注册失败: ${e.code}, ${e.message}`);
+  hilog.error(0x0000, 'hiAppEvent', `[App] 注册失败: ${e.code}, ${e.message}`);
 }
 ```
 

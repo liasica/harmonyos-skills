@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: 应用前台下载资源包
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏资源加速服务 > 资源包后台下载 > 应用前台下载资源包
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:20+08:00
+scraped_at: 2026-12-27T07:28:46+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:fcee768e8f39df220ba37be37f58bbd5b845eefd2103f9ffaa20d12c1867588a
+content_hash: sha256:0c21c7f90abf1b3e11e0ac395765a99b1bbcb8ca22e3da4f443f1b90dab9fba1
 ---
 
 启动游戏后，为游戏提供管理、创建资源包下载任务功能。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/hEG7vJJzT1yuog-727KcKw/zh-cn_image_0000002812745830.png?HW-CC-KV=V1&HW-CC-Date=20261225T000020Z&HW-CC-Expire=31536000000&HW-CC-Sign=31DAA26906EF46268CF29BA1028F7D24658E77E3A7603ECDC112F5A0F2A24388)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/xzoBtoknRg6mboPHz-GFGQ/zh-cn_image_0000002815738780.png?HW-CC-KV=V1&HW-CC-Date=20261226T232846Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB942983D1F6A32A02558D8426A25F2E38E118F9258C9064A6020B6090F74266)
 
 1. 用户打开游戏App。
 2. 游戏调用[fetchManifestUrl](../harmonyos-references/graphics-accelerate-assetdownloadmanager.md#assetdownloadmanagerfetchmanifesturl)方法，从游戏资源加速服务获取manifestUrl资源清单。

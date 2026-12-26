@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-nav
 title: 设置动态模糊样式
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 组件导航 > 设置动态模糊样式
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:37+08:00
+scraped_at: 2026-12-27T07:28:02+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:ff6bca81811db5ba62b9bd4791bb875f0bff98c113b4b5154c5fdab12b501c6f
+content_hash: sha256:ee3712934f70274ad6ff0074599b95a7197a15f13382684723dab69fd08e7643
 ---
 
 ## 场景介绍
@@ -22,19 +22,19 @@ content_hash: sha256:ff6bca81811db5ba62b9bd4791bb875f0bff98c113b4b5154c5fdab12b5
 
 对组件背景进行均匀的模糊处理，模糊强度一致，边界清晰，用于强调控件与内容的层级分隔。滑动内容进入/离开标题栏区域过程中，模糊背板和分割线透明渐变出现/消失。此方式适用于非沉浸式场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/7m9eBaG-TMi8t_OCyfwglQ/zh-cn_image_0000002812745318.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235937Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3BC640B986FC6A9911B9C6638EE6AFB5AACECCC2E15696F4ABDC651812311A3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/IMepFjqXTsqE6zqrSXSXqA/zh-cn_image_0000002815738270.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232802Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF592FB39E6BD124AFAB3C63B2D9B4576E03B01FF7B6F452EDE2A3D5D79E1269 "单击放大")
 
 ### 过渡模糊样式
 
 对组件背景进行均匀的模糊处理，模糊强度一致，边界清晰，用于强调控件与内容的层级分隔。滑动时标题栏内容发生颜色/状态变化，滑动过程中，随滑动距离，标题栏样式线性变化。此方式仅适用于沉浸式页面，随内容区滚动修改标题栏样式的场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/btrm3e3VQrKDqBAdZJVjYw/zh-cn_image_0000002840745163.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235937Z&HW-CC-Expire=31536000000&HW-CC-Sign=985CCF9459DF2908EC07292A9AF44CCDF891725A7659DCF152EF1889E07C4E45 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/WHzlXEI4Q8Orj30qU5vhNg/zh-cn_image_0000002815578300.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232802Z&HW-CC-Expire=31536000000&HW-CC-Sign=50EA12A4496F0D905860EF759F6848B9F4E3EEDE519E97F74A3143ABAF043057 "单击放大")
 
 ### 渐变模糊样式
 
 模糊效果在空间维度上呈现逐渐增强/减弱的变化，模糊边界柔和，用于增强页面沉浸感。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/SA7TtHV8SQGVXCE_BNDBvQ/zh-cn_image_0000002840625173.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235937Z&HW-CC-Expire=31536000000&HW-CC-Sign=E73B78E11AC74304CDD6F65FC944164945EAD95AD09E49E64EC84C20F67FA48E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/XxBnlKsBS1aiPVmEJh9sUg/zh-cn_image_0000002843858043.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232802Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BCE686FB11F5CC8265DCA75C124D96D3935B150E7BF66BF0605CD097A602B5F "单击放大")
 
 ## 开发步骤
 

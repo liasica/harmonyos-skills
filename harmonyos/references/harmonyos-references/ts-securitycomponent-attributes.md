@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-securi
 title: 安全控件通用属性
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 安全 > 安全控件通用属性
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:28+08:00
+scraped_at: 2026-12-27T07:30:42+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:b55cb92fc94971474196c2cd6670499d6e3e4e4efbdf3b7c45df810ef1b9402b
+content_hash: sha256:a3f474df759994325c48b804157be31f1289270fd4da96a60b7ad4a2b09b7887
 ---
 
 安全控件通用属性模块，提供安全控件的布局、尺寸、文字、图标、颜色、边框和交互等通用属性的统一配置能力。
@@ -1102,7 +1102,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/0057A4YnRSOwmi2nBYxEBg/zh-cn_image_0000002840627203.png?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=A177A12D716B4A94BF86D7F5120B6659A66BA869FA9EE960BFE45E17668EBC97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/2Ts1b1tcQmGlVhmfNitimQ/zh-cn_image_0000002815740286.png?HW-CC-KV=V1&HW-CC-Date=20261226T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=22BC627725ED4166B2BBF3AF4AFC83FBFAF3704880D986827C7724F3D058B639)
 
 ### 示例2
 
@@ -1179,7 +1179,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/hW7g_UPBTPiEy4GYmXhi6Q/zh-cn_image_0000002812587348.png?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=C09B86FF706EF1355EA2F237B420641383DECA9EE4CB183F0D1CF9E87F76F14D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/RbFy1qafQWqFNsaVuDP4qg/zh-cn_image_0000002815580316.png?HW-CC-KV=V1&HW-CC-Date=20261226T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F97EFA70E4C2E3E8DE2FADAADC65FB854C09F7A5CEB0AA512490143C22E78B3)
 
 ### 示例3
 
@@ -1520,7 +1520,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/sxtcJH2ARe6ZfaT3UasqbA/zh-cn_image_0000002812747352.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=53F47363A8A916230321DD356D89071F0FD2B1E55E459674C7D017D5E32C769B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/ucWTm_05SF-7KXamPQk9GA/zh-cn_image_0000002843860059.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2CD205EA8E47CAAFDEF884CCE18A96D83EACCB2AE09BD26F78FFD9EDF25CA1A)
 
 ### 示例4
 
@@ -1591,7 +1591,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/2P5gmgG5QAWt5R8SsSsC0g/zh-cn_image_0000002840747195.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BA3F4DF7FCFCA41A125116670A295FA15E814750C01DC247F2BCC1DC60C44FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/c8Zf3bGmTbqdeGeXHSI6JA/zh-cn_image_0000002843780079.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233041Z&HW-CC-Expire=31536000000&HW-CC-Sign=99CBA42CF922922805AD9E95563C45E6E8ED669B25D71CB2FF13E421469990D4)
 
 ### 示例5
 

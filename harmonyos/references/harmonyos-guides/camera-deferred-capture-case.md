@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-deferr
 title: 分段式拍照实践(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 分段式拍照实践(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:10+08:00
+scraped_at: 2026-12-27T07:28:36+08:00
 doc_updated_at: 2026-08-07
-content_hash: sha256:2a652e3320bbda45953718f2eae9be3430d77f31c0b828e746470b42dcd1f41f
+content_hash: sha256:52b743576014ba03942a35417725f38fbab0c45a9bceaf88b2da4bb0dcdcde14
 ---
 
 在开发相机应用时，需要先[申请相关权限](camera-preparation.md)。
@@ -18,7 +18,7 @@ content_hash: sha256:2a652e3320bbda45953718f2eae9be3430d77f31c0b828e746470b42dcd
 
 在获取到相机支持的输出流能力后，开始创建拍照流，开发流程如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/BiEl-upkTxGmaNeLhg5Jyw/zh-cn_image_0000002840745483.png?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=44393432C6B0894C940DE50AC5638A77567D5FF72FCA4A5CF8E84D48C29FD258)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/hn8F16tCR7at89xO4_sBbg/zh-cn_image_0000002815578620.png?HW-CC-KV=V1&HW-CC-Date=20261226T232836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9DB2C4346D7ABD3E86FA5F57456AD7C008AB7E2CA2E253E79866B05A09D61A8)
 
 ## 完整示例
 

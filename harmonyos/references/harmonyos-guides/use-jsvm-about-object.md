@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口进行object相关开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口进行object相关开发
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:49+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3d2217bbb37cd425133f0ad07de5184550c18bf1de6809ecf8fefd8d198361e0
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:4ab2553ab9b8a2d52ffb763afa53f751b6b24473ffe3fe5189201bb288fea28b
 ---
 
 ## 简介
@@ -34,13 +34,13 @@ content_hash: sha256:3d2217bbb37cd425133f0ad07de5184550c18bf1de6809ecf8fefd8d198
 | OH\_JSVM\_CreateSymbol | 根据给定的描述符创建一个Symbol对象。 |
 | OH\_JSVM\_SymbolFor | 在全局注册表中搜索具有给定描述的现有Symbol，如果该Symbol已经存在，它将被返回，否则将在注册表中创建一个新Symbol。 |
 | OH\_JSVM\_CreateExternal | 创建一个包装了外部指针的JavaScript对象。 |
-| OH\_JSVM\_GetValueExternal | 获取先前传递给OH\_JSVM\_CreateExternal的外部数据指针。 |
+| OH\_JSVM\_GetValueExternal | 获取先前传递给OH\_JSVM\_CreateExternal()的外部数据指针。 |
 
 ## 使用示例
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)，本文仅对接口对应C++及ArkTS相关代码进行展示。
 
-### OH\_JSVM\_GetPrototype
+### OH\_JSVM\_GetPrototype()
 
 该函数用于获取给定JavaScript对象的原型。
 
@@ -88,7 +88,7 @@ const char* SRC_CALL_NATIVE = R"JS(const myObject = {};
 JSVM GetPrototype success
 ```
 
-### OH\_JSVM\_CreateObject
+### OH\_JSVM\_CreateObject()
 
 该函数创建一个默认的JavaScript Object对象。
 
@@ -141,7 +141,7 @@ const char* SRC_CALL_NATIVE = R"JS(createObject())JS";
 JSVM CreateObject success
 ```
 
-### OH\_JSVM\_ObjectFreeze
+### OH\_JSVM\_ObjectFreeze()
 
 冻结给定的对象，防止向其添加新属性，移除现有属性，防止更改现有属性的可枚举性、可配置性或可写性，并防止更改现有属性的值。
 
@@ -170,7 +170,7 @@ static JSVM_Value ObjectFreeze(JSVM_Env env, JSVM_CallbackInfo info)
     JSVM_Value value = nullptr;
     OH_JSVM_CreateInt32(env, FREEZE_TEST_VALUE, &value);
     OH_JSVM_SetNamedProperty(env, argv[0], "data", value);
-    // 将冻结后修改过的属性返回JavaScript侧
+    // 将冻结后的属性返回JavaScript侧
     return argv[0];
 }
 // ObjectFreeze注册回调
@@ -193,7 +193,7 @@ const char* SRC_CALL_NATIVE = R"JS(let obj = { data: 55, message: "hello world"}
 Test JSVM OH_JSVM_ObjectFreeze success
 ```
 
-### OH\_JSVM\_ObjectSeal
+### OH\_JSVM\_ObjectSeal()
 
 密封给定的对象。这可以防止向该对象添加新属性，以及将所有现有属性标记为不可配置。
 
@@ -258,7 +258,7 @@ const char* SRC_CALL_NATIVE = R"JS( let obj = { data: 55, message: "hello world"
 Test JSVM OH_JSVM_ObjectSeal success
 ```
 
-### OH\_JSVM\_Typeof
+### OH\_JSVM\_Typeof()
 
 返回JavaScript对象的类型。
 
@@ -346,7 +346,7 @@ const char* SRC_CALL_NATIVE = R"JS(getTypeof(true);)JS";
 JSVM Input type is boolean
 ```
 
-### OH\_JSVM\_Instanceof
+### OH\_JSVM\_Instanceof()
 
 判断一个对象是否是某个构造函数的实例。
 
@@ -404,11 +404,11 @@ const char* SRC_CALL_NATIVE = R"JS(class Person {
 JSVM InstanceOf：1
 ```
 
-### OH\_JSVM\_TypeTagObject
+### OH\_JSVM\_TypeTagObject()
 
 使用类型标签type\_tag来标记JavaScript对象，这样在后续操作中可以更精确地识别JavaScript对象。
 
-### OH\_JSVM\_CheckObjectTypeTag
+### OH\_JSVM\_CheckObjectTypeTag()
 
 检查给定的类型标签是否与对象上的类型标签匹配。
 
@@ -502,7 +502,7 @@ JSVM SetTypeTagToObject success
 JSVM CheckObjectTypeTag:1
 ```
 
-### OH\_JSVM\_CreateExternal
+### OH\_JSVM\_CreateExternal()
 
 创建一个包装了外部指针的JavaScript对象。
 
@@ -563,9 +563,9 @@ const char* SRC_CALL_NATIVE = R"JS(createExternal())JS";
 JSVM CreateExternal success
 ```
 
-### OH\_JSVM\_GetValueExternal
+### OH\_JSVM\_GetValueExternal()
 
-OH\_JSVM\_CreateExternal可以创建并包装自定义的C/C++对象，并将其公开给JavaScript代码，而OH\_JSVM\_GetValueExternal则用于获取OH\_JSVM\_CreateExternal所包装的外部对象的指针。
+OH\_JSVM\_CreateExternal()可以创建并包装自定义的C/C++对象，并将其公开给JavaScript代码，而OH\_JSVM\_GetValueExternal()则用于获取OH\_JSVM\_CreateExternal()所包装的外部对象的指针。
 
 cpp部分代码：
 
@@ -593,7 +593,7 @@ static JSVM_Value GetValueExternal(JSVM_Env env, JSVM_CallbackInfo info)
     } else {
         OH_LOG_INFO(LOG_APP, "JSVM GetValueExternal success");
     }
-    // 将符号位转化为int类型传出去
+    // 将外部对象包装的数据指针转换为int指针并取出数据值，转化为int类型传出去
     JSVM_Value returnValue = nullptr;
     int retData = *static_cast<int *>(dataValue);
     OH_JSVM_CreateInt32(env, retData, &returnValue);
@@ -619,7 +619,7 @@ JSVM OH_JSVM_CreateExternal success
 JSVM GetValueExternal success
 ```
 
-### OH\_JSVM\_CreateSymbol
+### OH\_JSVM\_CreateSymbol()
 
 用于创建一个新的Symbol。Symbol是一种特殊的数据类型，用于表示唯一的标识符。与字符串或数字不同，符号的值是唯一的，即使两个符号具有相同的描述，它们也是不相等的。符号通常用作对象属性的键，以确保属性的唯一性。
 
@@ -667,7 +667,7 @@ const char* SRC_CALL_NATIVE = R"JS(createSymbol())JS";
 JSVM CreateSymbol Success
 ```
 
-### OH\_JSVM\_SymbolFor
+### OH\_JSVM\_SymbolFor()
 
 在全局注册表中搜索具有给定描述的现有Symbol，如果该Symbol已经存在，它将被返回，否则将在注册表中创建一个新Symbol。
 

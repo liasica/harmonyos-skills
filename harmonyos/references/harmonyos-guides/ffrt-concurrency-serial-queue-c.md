@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ffrt-concurre
 title: Function Flow Runtime串行队列(C)
 breadcrumb: 指南 > 系统 > 基础功能 > Function Flow Runtime Kit（任务并发调度服务） > Function Flow Runtime开发样例(C) > Function Flow Runtime串行队列(C)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:55+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:ef2d9e27d02f28b8f99f937b43a5548d21fe79263a7104bf50c6da700437cf06
+scraped_at: 2026-12-27T07:28:22+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:e290a39b5ed34e5c92b17a14c37f4f8bc807490671abd6adc3719948613d8472
 ---
 
 ## 概述
@@ -57,7 +57,7 @@ LoggerT *LoggerCreate(const char *filename)
         return nullptr;
     }
 
-    // 打开日志文件
+    // 日志输出到标准输出（示例未实际写文件，filename仅用于日志打印）
     logger->logFile = stdout;
     if (!logger->logFile) {
         OH_LOG_ERROR(LOG_APP, "Failed to open log file");
@@ -151,7 +151,7 @@ int SerialQueueCExec()
 
 **说明** 
 
-ffrt\_queue\_submit\_h\_f接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt\_alloc\_auto\_managed\_function\_storage\_base](ffrt-api-guideline-c.md#ffrt_alloc_auto_managed_function_storage_base)函数查看如何构造任务结构体。
+ffrt\_queue\_submit\_f()接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt\_alloc\_auto\_managed\_function\_storage\_base()](ffrt-api-guideline-c.md#ffrt_alloc_auto_managed_function_storage_base)查看如何构造任务结构体。
 
 ## 接口说明
 

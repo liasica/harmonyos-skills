@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: 自定义组件的基本用法
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 自定义组件 > 自定义组件的基本用法
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:39+08:00
+scraped_at: 2026-12-27T07:30:50+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:08ebdc36f6b9cfd1698ff36ff4304544bd75e9e1170d9bc234e2040acc80360b
+content_hash: sha256:4241753f136476e0a7c6c276fa58b5cc95c74397771713d3b99503b0bd79f7a4
 ---
 
 自定义组件是用户根据业务需求，将已有的组件组合，封装成的新组件，可以在工程中多次调用，从而提高代码的可读性。自定义组件通过element引入到宿主页面，使用方法如下：
@@ -151,7 +151,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/R4I_u0ACRhu2jwR5KuItNA/zh-cn_image_0000002812747562.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000238Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7685EB442B64BF6FC03B13F4E2B094AB631425B42CF5F07F1152CA17B379658)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/eBQ4WYQ4Rfu4pHqZwVjWOQ/zh-cn_image_0000002843860269.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233050Z&HW-CC-Expire=31536000000&HW-CC-Sign=8296C58559E73F3F9E454A5BC48EBC9E774F4E2C122C10AF373F3401AD0B2303)
 
 ## 自定义组件数据
 

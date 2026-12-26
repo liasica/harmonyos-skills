@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/power-saving-
 title: 低功耗音频播放
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频播放 > 低功耗音频播放
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:06+08:00
+scraped_at: 2026-12-27T07:28:31+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:576ae616173c55dca9e8f9f52757e43bb1d69cbdd99af64818ef88bfd12d6b9f
+content_hash: sha256:101e96774d9148c8be04aefbcadb1a4e5949bc791392d83c66690bbe324220a4
 ---
 
 从API version 11开始支持低功耗音频播放。
@@ -22,13 +22,13 @@ content_hash: sha256:576ae616173c55dca9e8f9f52757e43bb1d69cbdd99af64818ef88bfd12
 
 **数据周期示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/KaAF5SGCSUK38phjeUl-2g/zh-cn_image_0000002812585568.png?HW-CC-KV=V1&HW-CC-Date=20261225T000005Z&HW-CC-Expire=31536000000&HW-CC-Sign=11A422DE8B1FE28D93C281D8D5EBB31D51FB7800D688656BB164516D02E62800)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/4bWbXcMvTj6qjK6dOO88oA/zh-cn_image_0000002843778313.png?HW-CC-KV=V1&HW-CC-Date=20261226T232831Z&HW-CC-Expire=31536000000&HW-CC-Sign=470CD182AB3FE729379188DA68D019C3E02FEE1FA026DFCBCDA83F42D68DE90F)
 
 在数据周期内，快速请求数据写满缓存时，进入休眠状态。当缓存数据消费完后，会触发下一个周期。
 
 **播放进度示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/1kOJOpmnSbGHgpLh9GgieA/zh-cn_image_0000002812745572.png?HW-CC-KV=V1&HW-CC-Date=20261225T000005Z&HW-CC-Expire=31536000000&HW-CC-Sign=4316E824ECBB75F307AB213BC49DABAFDB0DE15476E9417CCAD3764B2BADC8EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/LzYsQDCVQ1qwgf6XK81WXw/zh-cn_image_0000002815738522.png?HW-CC-KV=V1&HW-CC-Date=20261226T232831Z&HW-CC-Expire=31536000000&HW-CC-Sign=219F40EC4A9B455432B4FC992A0721E58856D50D099B8CC85CF4629FE26F24B4)
 
 在数据周期内，快速请求数据写满缓存时，播放进度按实际播放量计算。当缓存数据消费完（即播放进度到达写入数据量）后，会触发下一个周期。
 
@@ -51,4 +51,4 @@ content_hash: sha256:576ae616173c55dca9e8f9f52757e43bb1d69cbdd99af64818ef88bfd12
    * 获取时间戳接口调用频率建议大于200ms一次，以免影响系统性能。
    * 应用程序调用接口[flush](../harmonyos-references/arkts-apis-audio-audiorenderer.md#flush11)或[OH\_AudioRenderer\_Flush()](../harmonyos-references/capi-native-audiorenderer-h.md#oh_audiorenderer_flush)后，播放的数据量会重置为0。
    * 播放数据量均会小于写入数据量。由于系统帧长与时延机制，已播放的数据量不等于写入数据量。
-   * 写完数据后获取时间戳，如果2个周期内时间戳不变，即为播完；或者根据设置的倍速推算剩余播放时长，超过相应时长，即为播完。（如：记总写入数据量p1，写完后获取时间戳p2，设置倍速α且α>0，音频采样率fs且fs>0，剩余可播时长t。公式：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/xGcK07dtRJCT9GHBVhvbtg/zh-cn_image_0000002840745415.png?HW-CC-KV=V1&HW-CC-Date=20261225T000005Z&HW-CC-Expire=31536000000&HW-CC-Sign=82A35C6FC7AD0C0D62170A0DB4CA507E10AD7F9A9DA943A2241F42BA7D407ED0)）
+   * 写完数据后获取时间戳，如果2个周期内时间戳不变，即为播完；或者根据设置的倍速推算剩余播放时长，超过相应时长，即为播完。（如：记总写入数据量p1，写完后获取时间戳p2，设置倍速α且α>0，音频采样率fs且fs>0，剩余可播时长t。公式：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/D4tFPPsDTV6WqohvHOtLaQ/zh-cn_image_0000002815578552.png?HW-CC-KV=V1&HW-CC-Date=20261226T232831Z&HW-CC-Expire=31536000000&HW-CC-Sign=70B3FAED3FFDA0A5726F9725346BC18FF7617C71A30DE6D8F1FA92A270587760)）

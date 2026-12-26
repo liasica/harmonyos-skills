@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/sensor-guidel
 title: 传感器开发指导(C/C++)
 breadcrumb: 指南 > 系统 > 硬件 > Sensor Service Kit（传感器服务） > 传感器 > 传感器开发指导(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:58+08:00
+scraped_at: 2026-12-27T07:28:25+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:d8bdc8385ab678c11bb5c3df11140f3d2046f36b43442de0c3018e467604cb17
+content_hash: sha256:314956fc66b947f501ae68a62ac71f7bee62e95c2ace5115975345fab87a45f9
 ---
 
 ## 场景介绍
@@ -49,7 +49,7 @@ content_hash: sha256:d8bdc8385ab678c11bb5c3df11140f3d2046f36b43442de0c3018e46760
 
 1. 新建一个Native C++工程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/GPjEJgRPTFaY1GFxGBlONg/zh-cn_image_0000002840745355.png?HW-CC-KV=V1&HW-CC-Date=20261224T235958Z&HW-CC-Expire=31536000000&HW-CC-Sign=8901B55EA78DE2E7100FEEDFF582D20F0ECEAD28B0C51AFA96A6FDE2E2331762)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Bc-NjTSARi6VsewxO8VRAg/zh-cn_image_0000002815578492.png?HW-CC-KV=V1&HW-CC-Date=20261226T232824Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6C003508BACDF0998F61524F839C4EB2B9BADFED46BF102AEFB51DE5E0DE3B4)
 2. 配置加速度传感器权限，具体配置方式请参考[声明权限](declare-permissions.md)。
 
    ```json5

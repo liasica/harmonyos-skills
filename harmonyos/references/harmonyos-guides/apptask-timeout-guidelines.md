@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/apptask-timeo
 title: 任务超时检测
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 故障检测 > 任务超时检测
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:00+08:00
+scraped_at: 2026-12-27T07:28:26+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:48a44ae519826a4152cf128c3fce46f38aec9935db763de850790d5154bf3c35
+content_hash: sha256:120201cbb513f5b9570e13e2e06eddedfd1ffebf85d19c087aeda38efaa92516
 ---
 
 ## 简介
@@ -43,26 +43,26 @@ content_hash: sha256:48a44ae519826a4152cf128c3fce46f38aec9935db763de850790d5154b
 
    （1）第1轮检测到主线程处理超时（主线程处理时长 > 150ms），开始执行堆栈采集，每隔150ms采集1次堆栈，共采集10次堆栈，第11轮收集堆栈并上报事件，结束检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/hbq-mNjJTCyTJw0Mqpptdg/zh-cn_image_0000002812585530.png?HW-CC-KV=V1&HW-CC-Date=20261224T235959Z&HW-CC-Expire=31536000000&HW-CC-Sign=A85FAD507B12367A8B66225A590FF7B9FB9C85784DA126CD8B32F2E9DAC52F0B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/1IQb8wANQAmJdp8QNtLZ0w/zh-cn_image_0000002843778275.png?HW-CC-KV=V1&HW-CC-Date=20261226T232825Z&HW-CC-Expire=31536000000&HW-CC-Sign=D254E3AA0482EC130835A223856605A68A12C29777760D7DC1CADA4DCEC87C33)
 
    （2）第1轮未检测到主线程处理超时（主线程处理时长 < 150ms），第2轮检测到主线程处理超时（主线程处理时长 > 150ms），开始执行堆栈采集流程，每隔150ms采集1次，共采集10次堆栈，第12轮收集堆栈并上报事件，结束检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/3RB9tnzjSEm-U7ZI-Gy3LA/zh-cn_image_0000002812745534.png?HW-CC-KV=V1&HW-CC-Date=20261224T235959Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5F8685D5D51FEA5A0227BBFE91732FE69CE806C578BD74B81FB7347884E78A7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/JOWLFDVgSrmRxbMFWzCRtA/zh-cn_image_0000002815738484.png?HW-CC-KV=V1&HW-CC-Date=20261226T232825Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B5E725801D03EC1BB524953F48D949FF37506D9341453D08FE8A209DD4CA037)
 
    （3）前2轮均未检测到主线程处理超时（主线程处理时长 < 150ms），结束检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/8PrJR3PUQ121DGRX3nvqRg/zh-cn_image_0000002840745377.png?HW-CC-KV=V1&HW-CC-Date=20261224T235959Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4256E88E54479DF9A27E2693E65A93F1F27B3FEE6E75CEB5C854411A0382671)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/ipwEBx5PTSe-E6v4jcRl1g/zh-cn_image_0000002815578514.png?HW-CC-KV=V1&HW-CC-Date=20261226T232825Z&HW-CC-Expire=31536000000&HW-CC-Sign=A243713B616212BEC5B49BE1077F6C54A8A86F330C6A0E236832CA07C6F2EC38)
 2. trace采集流程
 
    当主线程处理超时（主线程处理时长 > 450ms），调用开启trace采集接口，启动周期性检测，每隔150ms检测主线程处理时长超过150ms（检测轮数 = 20）。分两种情况：
 
    （1）20轮均未检测到主线程处理超时（主线程处理时长 < 150ms），无trace文件生成，结束检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/oUNds9neQjOrYR1xU4FIYw/zh-cn_image_0000002840625389.png?HW-CC-KV=V1&HW-CC-Date=20261224T235959Z&HW-CC-Expire=31536000000&HW-CC-Sign=035BD694A0DEF48716F998DC13D71463C00964644F4D6CD9D0EE23DAAA562892)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/4Az575lDRDKC2EF4Ciq3NQ/zh-cn_image_0000002843858257.png?HW-CC-KV=V1&HW-CC-Date=20261226T232825Z&HW-CC-Expire=31536000000&HW-CC-Sign=A326996ECA638AE4EFA35916064FAC0C2C76AF3AEE9A3F9BCD9ADF216ADCE4A9)
 
    （2）20轮检测至少有一轮检测发生主线程处理超时（主线程处理时长 > 150ms），生成trace文件并上报事件，结束检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/9pmhcTERTrmTgdZ4TJ-iFw/zh-cn_image_0000002812585532.png?HW-CC-KV=V1&HW-CC-Date=20261224T235959Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D3A8FFF9E9005DD5CCAA8092D43D6ECBF415AB5B8C6573E742050304AE48F6D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/h9jBqwhgRIiJD5B7HixxrA/zh-cn_image_0000002843778277.png?HW-CC-KV=V1&HW-CC-Date=20261226T232825Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E2E4D27EA422B5DC7A2DE8D0B4ECAEF1712EB994E698CE007C4770DA5610310)
 
 ### 日志获取
 
@@ -179,7 +179,7 @@ HiAppEvent给开发者提供了故障订阅接口，详见[HiAppEvent介绍](hia
 
 检测原理如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/nvaFpbI9RkyIJPwbuUdC7Q/zh-cn_image_0000002812745536.png?HW-CC-KV=V1&HW-CC-Date=20261224T235959Z&HW-CC-Expire=31536000000&HW-CC-Sign=29DED812C6D2D5C92E561512926F9C18978A86090AD843D74BA1CB6E84198EF2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/QsgbUS1cRom4BCavAQASLA/zh-cn_image_0000002815738486.png?HW-CC-KV=V1&HW-CC-Date=20261226T232825Z&HW-CC-Expire=31536000000&HW-CC-Sign=21043F513A524AE534C2B68FBA8687C02818E4C7788227E9AE69557E3900087E)
 
 ### 日志获取
 

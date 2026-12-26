@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 调用云存储业务接口失败，app日志提示“"state":65”，upload进程日志提示“404 Not Found”
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > Cloud Foundation Kit常见问题 > 云存储 > 调用云存储业务接口失败，app日志提示“"state":65”，upload进程日志提示“404 Not Found”
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:27+08:00
+scraped_at: 2026-12-27T07:28:54+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:8a238f2c7e7bff4480581ab0fbb2081fb87823d558a92b114ec662f9e58c1480
+content_hash: sha256:5cec240dc200d17bcba40aaefc53095d7b3863c437b0c2c8ad60a42ba38223d9
 ---
 
 **问题现象**
@@ -14,10 +14,10 @@ content_hash: sha256:8a238f2c7e7bff4480581ab0fbb2081fb87823d558a92b114ec662f9e58
 
 * app日志提示“"state":65”
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/EFKj6x1eRJyy3CsIsXYO4A/zh-cn_image_0000002812585998.png?HW-CC-KV=V1&HW-CC-Date=20261225T000027Z&HW-CC-Expire=31536000000&HW-CC-Sign=07A85C45B0711A900CD2D101C4AB9B944B9834605BAB4A99279BACE29CB57280)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/namclY4ATTydleDO_aBP9g/zh-cn_image_0000002843778741.png?HW-CC-KV=V1&HW-CC-Date=20261226T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F046CA8CBC4E310215D218C4DAF199E0FC116E78286CAC6E897F131A682D6BA)
 * upload进程的日志提示“404 Not Found”（通过设置“No filters”模式、过滤“C01C50”关键字查找）
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/c82COXY2Qw6siZwrvRgFWA/zh-cn_image_0000002840745845.png?HW-CC-KV=V1&HW-CC-Date=20261225T000027Z&HW-CC-Expire=31536000000&HW-CC-Sign=96F650934F6E97AF86FB87391CF9FC2EA673CE718EC50746899E0C2BC616B5B7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/ltyECqKERlCpsl7smrIpVA/zh-cn_image_0000002815578980.png?HW-CC-KV=V1&HW-CC-Date=20261226T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB1CB7FABC0998FE3CDD24F43A93C02FC628F53AA43EFC04AC1D9502CCB6335C)
 
 **解决措施**
 

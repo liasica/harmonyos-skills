@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: 弹出框 (Dialog)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 弹窗 > 弹出框 (Dialog)
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:28+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:66c79ed8a88055583a3278cb756dd88681d516d1d9151839616cec55709bd3a0
+scraped_at: 2026-12-27T07:30:41+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:4aa76ff83dd969e54777a872c37475f00a3f30028285534112460571fadf8125
 ---
 
 弹出框是一种模态窗口，用于临时展示用户需关注的信息或待处理的操作，同时保持当前上下文环境。用户必须完成交互才能退出该模式。
@@ -194,14 +194,14 @@ PopoverDialog({visible: boolean, popover: PopoverOptions, targetBuilder: Callbac
 | fontColor | [ResourceColor](ts-types.md#resourcecolor) | 否 | 是 | 按钮的字体颜色。  默认值跟随buttonStyle。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
 | buttonStyle12+ | [ButtonStyleMode](ts-basic-components-button.md#buttonstylemode11枚举说明) | 否 | 是 | 按钮的样式。  默认值：2in1设备为ButtonStyleMode.NORMAL，其他设备为ButtonStyleMode.TEXTUAL。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | role12+ | [ButtonRole](ts-basic-components-button.md#buttonrole12枚举说明) | 否 | 是 | 按钮的角色。  默认值：ButtonRole.NORMAL  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| defaultFocus18+ | boolean | 否 | 是 | 按钮是否设置默认焦点。  true：按钮是默认焦点。  false：按钮不是默认焦点。  默认值：false  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
+| defaultFocus18+ | boolean | 否 | 是 | 按钮是否设置默认焦点。按钮的实际获焦效果与弹窗内所有按钮的defaultFocus设置情况相关：  - true：该按钮是默认焦点，弹窗弹出后焦点默认落在该按钮上。  - false：该按钮不是默认焦点。若弹窗内所有按钮的defaultFocus均显式设置为false，则所有按钮均不默认获焦，焦点停留在弹窗根容器上。  - undefined（未设置）：若弹窗内所有按钮均未设置defaultFocus，或仅有部分按钮设置为false且没有任何按钮设置为true，则默认焦点为显示顺序的第一个按钮，此时按钮上显式设置的false不生效。  缺省时与取值为undefined表现一致。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
 | textAlign24+ | [TextAlign](ts-appendix-enums.md#textalign) | 否 | 是 | 按钮文本的对齐方式。  默认值：TextAlign.Start  **元服务API：** 从API version 24开始，该接口支持在元服务中使用。 |
 
 **说明** 
 
 buttonStyle和role优先级高于fontColor和background。当buttonStyle和role设置的是默认值时，fontColor和background生效。
 
-若同时给多个按钮设置defaultFocus，则默认焦点为设置defaultFocus按钮中显示顺序的第一个按钮。
+若同时给多个按钮设置defaultFocus为true，则默认焦点为这些按钮中显示顺序的第一个按钮。
 
 ## PopoverOptions14+
 
@@ -276,7 +276,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/97Al7sh6Ru6eZQxCOfCB7g/zh-cn_image_0000002812587342.png?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=23A2E3BDAE0DD81001283D985754AB1498C6D90A27AB54D8F2786DBDA12C7A9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/2dnUr9soTsK1GiGKANYgRA/zh-cn_image_0000002815580310.png?HW-CC-KV=V1&HW-CC-Date=20261226T233040Z&HW-CC-Expire=31536000000&HW-CC-Sign=69A37C3C4DC74869A8E7273B18A5BE837E4EA5638BB062A0BC6B68DAFBE97C31)
 
 ### 示例2（纯列表弹出框）
 
@@ -343,7 +343,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Cwtz-XmYRDaHLjEiyxPzpg/zh-cn_image_0000002812747346.png?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=2258B8EE75B6716586E009EF1FD194BA1DC382B2F1BCE79AAA4CDD1F05C885C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/TK4qHAmJTgKWX2oBG4tDtA/zh-cn_image_0000002843860053.png?HW-CC-KV=V1&HW-CC-Date=20261226T233040Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CC4E215CACA8804963091BF825BF30ED07E8BF86020ED8B7B3DFD216B047302)
 
 ### 示例3（文本与勾选弹出框）
 
@@ -406,7 +406,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/WRmR1U9ySD-SH8tpoaX7_A/zh-cn_image_0000002840747189.png?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=18FD9C5B0ECF4762DD3634B3E62D64085A22AF2CA43BD60B4C9654ED6092D3C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/1-B7_O_iSOW8-OXXa4RiBw/zh-cn_image_0000002843780073.png?HW-CC-KV=V1&HW-CC-Date=20261226T233040Z&HW-CC-Expire=31536000000&HW-CC-Sign=B51CB613C8B564BE3EEEF55D4CDE975F51809C92D6CA13E331BB8AC0A7336864)
 
 ### 示例4（纯文本弹出框）
 
@@ -461,7 +461,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/P42vwst7QQqyHkFQ9_Mq7g/zh-cn_image_0000002840627199.png?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=93EA2BD23F9F4E3BDABEA05B8D8F495FC550A20F4B412488BA01985D01A78D6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/famvCT-xQqiEJRprBOvAeA/zh-cn_image_0000002815740282.png?HW-CC-KV=V1&HW-CC-Date=20261226T233040Z&HW-CC-Expire=31536000000&HW-CC-Sign=7829DD058E6078D9A914CE562A93AD0DFF09C88FAABB52DDC98C6E61D662F44D)
 
 ### 示例5（进度加载类弹出框）
 
@@ -502,7 +502,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/t0_-g52_RCa5B5uHzba76A/zh-cn_image_0000002812587344.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=7880AF26318C7049F752A4FA301E09618566BBE8D8BA504002E01A09B6155630)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/VZhrbQrlT_2JVDzW2wnhhA/zh-cn_image_0000002815580312.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233040Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBFAE75AB9345372D0C449887A2D755253B5C5C9D2A09B6F2F16477AB9A39A5B)
 
 ### 示例6（自定义主题风格弹出框）
 
@@ -559,7 +559,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/xcg9MHtWQeu1XSsu9-HA0Q/zh-cn_image_0000002812747348.png?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=392BEA042EEC6E2A0E5C8C1BCF31C1CBEACE04998021903C8AE1D91657B683A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/7AVX-XXeQpiHp7f_MGrx8Q/zh-cn_image_0000002843860055.png?HW-CC-KV=V1&HW-CC-Date=20261226T233040Z&HW-CC-Expire=31536000000&HW-CC-Sign=6427764ABD9BFDBC122E2E5A98D68F2E5D78544E30BB4F5C1F571BC3831CFD3B)
 
 ### 示例7（自定义深浅色模式弹出框）
 
@@ -601,7 +601,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/XNQvMtQDRn6TlRIspk45pQ/zh-cn_image_0000002840747191.png?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=01E03F3988969A0EC6DBC791D4CF61D2AD3FFE8F362A76E97D5A4C12A396897D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/gMqAAj2oQZ-j_VESEPYanw/zh-cn_image_0000002843780075.png?HW-CC-KV=V1&HW-CC-Date=20261226T233040Z&HW-CC-Expire=31536000000&HW-CC-Sign=E55E6A907711E3A88115A82BE9ABE1A2F5E5F9E19D770F4A2251530ADD0BF742)
 
 ### 示例8（自定义内容弹出框）
 
@@ -660,7 +660,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/JZE8bJPhQNqd9q40BxcMkw/zh-cn_image_0000002840627201.png?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F642C05A5C53BACBCD3647B01C3E80A32FCD295CD9A9F8DFEBFBE0222CD86FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/pDuo8g5QRkCINGOnMV-Wbw/zh-cn_image_0000002815740284.png?HW-CC-KV=V1&HW-CC-Date=20261226T233040Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5E4CC18BBA29342BB684111FC7FDE9C93C6DB5041D50F414338FA25BDFE2FF9)
 
 ### 示例9（跟手弹出框）
 
@@ -721,7 +721,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/1qlfhYOOQXONPEnN7ecN0A/zh-cn_image_0000002812587346.png?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F9A834DC9397857637B4C08714AD8EAE914AC79E27DAF6053794399AE638FE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/CEqXSceoQX6B3RGjcY310A/zh-cn_image_0000002815580314.png?HW-CC-KV=V1&HW-CC-Date=20261226T233040Z&HW-CC-Expire=31536000000&HW-CC-Sign=37ED7C19F933B7A6432F8C800FF648F2D66ECAD2D466BFBAA255CBF5BD350AF9)
 
 ### 示例10（弹出框按钮设置默认获焦）
 
@@ -773,4 +773,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/M8N37v90Sn2Bt_TTogRd-Q/zh-cn_image_0000002812747350.png?HW-CC-KV=V1&HW-CC-Date=20261225T000227Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E21E3F69CE30AD2D4DCAF0BB4A7F5B45B23443E25E225752BA04B7FD48CB119)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/91LfO8ZjTvml9XlwIV_L9g/zh-cn_image_0000002843860057.png?HW-CC-KV=V1&HW-CC-Date=20261226T233040Z&HW-CC-Expire=31536000000&HW-CC-Sign=8891F53E85310CD2E177EFF43224B185C84F4FB0CF2546CE78CF5500B350C05A)

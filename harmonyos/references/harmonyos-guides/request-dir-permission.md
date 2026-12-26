@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/request-dir-p
 title: 获取并使用公共目录
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 用户文件 > 获取并使用公共目录
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:21+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-27T07:27:59+08:00
+doc_updated_at: 2026-12-26
 content_hash: sha256:09c2b7687917c82abf915f9b59df0f826630bf015994f4d13b249986d89ac282
 ---
 

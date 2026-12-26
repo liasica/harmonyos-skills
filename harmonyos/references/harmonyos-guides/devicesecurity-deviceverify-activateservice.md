@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 开通Device Security服务
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 开发准备 > 开通Device Security服务
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:43+08:00
+scraped_at: 2026-12-27T07:28:09+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:8324e4d8781141f4ecc4dda3cacf5091319a09a0f8653c5b7b3a3fbc3231305d
+content_hash: sha256:433eed292b6e7653837b497e2a423cbad2cb3b1455a8308d69ce933ec805d3fd
 ---
 
 在开通Device Security服务前，请先参考“[应用开发准备](application-dev-overview.md)”完成基本准备工作，再继续进行以下开发活动。
@@ -16,27 +16,27 @@ Device Security包括应用设备状态检测、安全检测、可信应用服�
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择开发与服务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/87mQ9aQMRNyizYRh1NMn7w/zh-cn_image_0000002812745372.png?HW-CC-KV=V1&HW-CC-Date=20261224T235943Z&HW-CC-Expire=31536000000&HW-CC-Sign=6013ADDAE8588FB62D96B3AD31780FAC6D8BF85619D33CCF3757BEABAEC44887)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/gjhDSU_6SF-0bBU2arwI7A/zh-cn_image_0000002815738324.png?HW-CC-KV=V1&HW-CC-Date=20261226T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=75598B08C2B08918A0EDFB8188A895A887702E05BD3219F2B74E6D97B6864FAC)
 2. 在项目列表中找到需要开通Device Security服务的项目。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/A09NH295S1OGgvWdpK_4mg/zh-cn_image_0000002840745217.png?HW-CC-KV=V1&HW-CC-Date=20261224T235943Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D3A72846ADCAA11F95E13C07082C83DF9C60179FDB6F53C5E35399318434DB7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/4cZwQ4VlT5GFARyqvAfyKw/zh-cn_image_0000002815578354.png?HW-CC-KV=V1&HW-CC-Date=20261226T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=78FAC48D8069650F9A025E20B20EC075C3B3BB386DD2FE6A4C4ACA03B41668F3)
 3. 选择“开放能力管理”Tab页，找到需要使用的功能，点击左侧的按钮，开通相应的功能。
 
    * **应用设备状态检测**：勾选“应用设备状态检测”并点击“保存”，接入“应用设备状态检测”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/CUJNriVDQ-GNhxOAT9eFag/zh-cn_image_0000002840625227.png?HW-CC-KV=V1&HW-CC-Date=20261224T235943Z&HW-CC-Expire=31536000000&HW-CC-Sign=24ECA7EC3A443FC068D8975C82EE7A40472C22AC4039C4E0B623978049525AEA)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/kVMUV50nTDKKQfwaZGLOrg/zh-cn_image_0000002843858097.png?HW-CC-KV=V1&HW-CC-Date=20261226T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=C06C2F0DD5450FB6432EA4AC834E562DA7D961571608FE5E5D2736853C895639)
    * **安全检测**：勾选“安全检测服务”并点击“保存”，接入“安全检测服务”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/BbelD9P0QXCYzuxSksmLlw/zh-cn_image_0000002812585372.png?HW-CC-KV=V1&HW-CC-Date=20261224T235943Z&HW-CC-Expire=31536000000&HW-CC-Sign=32F70709C66A38978C879372E3C75E3620E4D5484C23D0EC58B56CFE163E3299)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/wN9B-_6lQe2WYS4wvR9NZw/zh-cn_image_0000002843778117.png?HW-CC-KV=V1&HW-CC-Date=20261226T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BF16766A4CA4B042F757C0C1DC34F1B4CE9A96108E16D6089847F891AAA24F7)
    * **可信应用服务**：点击“可信应用服务”右侧申请按钮，接入“可信应用服务”，审核通过后勾选对应服务并点击“保存”该服务配置。
 
      ① 点击“可信应用服务”右侧申请按钮，接入“可信应用服务”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/NWxlPC0oTGS80ea8_RaNWA/zh-cn_image_0000002812745374.png?HW-CC-KV=V1&HW-CC-Date=20261224T235943Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCE852CE61AABE078B414593476D2408271EEADCF569962A914D3CB4E4ADD793)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/a7O9HdY0SMani5UT8AuIOA/zh-cn_image_0000002815738326.png?HW-CC-KV=V1&HW-CC-Date=20261226T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=0144BD6EBE776D14E9B87384E8059BF440AEA36FA9ABE122A3A9261F85E50A9E)
 
      ② 参考“申请原因”中的模板，提供申请必需的相关信息，包含申请使用的服务、使用该服务的场景，然后点击“提交”按钮。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/XPyl_-bjQ0-ft_EjGJPNQQ/zh-cn_image_0000002840745219.png?HW-CC-KV=V1&HW-CC-Date=20261224T235943Z&HW-CC-Expire=31536000000&HW-CC-Sign=A266969099D78D5BC789CA18A3F754664B3FCD5FCFA64328EE9092D28950434E)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/oTM1_l9dTiKxgE4IrbHOEw/zh-cn_image_0000002815578356.png?HW-CC-KV=V1&HW-CC-Date=20261226T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4D5AD685E0C946C038480233736312D2A5A7E00600882A116917EAEE66E3081)
 
      **说明** 
 
@@ -47,11 +47,11 @@ Device Security包括应用设备状态检测、安全检测、可信应用服�
 
      ② 点击“涉诈剧本检测”右侧申请按钮，接入“涉诈剧本检测”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/uZp5ZklpRgOrjOQWkhfGcw/zh-cn_image_0000002840625229.png?HW-CC-KV=V1&HW-CC-Date=20261224T235943Z&HW-CC-Expire=31536000000&HW-CC-Sign=36E3AE21830E48AABC6F81C17A95256E2A75FE40F549C952ADD7DF31EB58BBA6)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/0J02oeC_S9mL-pEa2Hnaag/zh-cn_image_0000002843858099.png?HW-CC-KV=V1&HW-CC-Date=20261226T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=C231B3540D8153D7B82DC80BA74B7A1C30497470EEB073C1EA7844B9C5965F8E)
 
      ③ 参考“申请原因”中的模板，提供申请必需的相关信息，包含Developer ID、公司名称、应用名称、申请使用的服务、使用该服务的场景，然后点击“提交”按钮。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/KneYnz9CS-afgDjidjNDoQ/zh-cn_image_0000002812585374.png?HW-CC-KV=V1&HW-CC-Date=20261224T235943Z&HW-CC-Expire=31536000000&HW-CC-Sign=D525A73C18550A74FB19A0A7D95749D41BF00E40338A07A0FE78AF5A54509FA8)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/GRMrIiPASFqhb5aw0jmHcQ/zh-cn_image_0000002843778119.png?HW-CC-KV=V1&HW-CC-Date=20261226T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=8045D935FD7870321A88ED03CBB7B3A59A2405EAF01C0191965DE11392597830)
 
      **说明** 
 
@@ -60,7 +60,7 @@ Device Security包括应用设备状态检测、安全检测、可信应用服�
 
      ① 点击“数字盾服务”右侧申请按钮，接入“数字盾服务”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/WU9kvqUnSl-hS1_FSnvSPQ/zh-cn_image_0000002812745376.png?HW-CC-KV=V1&HW-CC-Date=20261224T235943Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B2B27CEE59070C973A3230E1D2C2A03D5239D6CE27391396F9B11F47CBF4642)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/8XSKg69QQWSiTl0dqqq3lg/zh-cn_image_0000002815738328.png?HW-CC-KV=V1&HW-CC-Date=20261226T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=94B5E0CEBBF3373AFC34DAFCC13CBE45195D51DC08E9026F0E89B7119B89F585)
 
      **说明** 
 
@@ -71,11 +71,11 @@ Device Security包括应用设备状态检测、安全检测、可信应用服�
 
      ① 点击“星盾机密风控引擎”右侧申请按钮，接入“星盾机密风控引擎”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/X5YBI5DNS0GnD6XZemHdww/zh-cn_image_0000002840745221.png?HW-CC-KV=V1&HW-CC-Date=20261224T235943Z&HW-CC-Expire=31536000000&HW-CC-Sign=AABD330482D29C87E19F3A78F96CE2B65403658A89B754046A9E203808BEF5FB)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/bPLYxURZRvCzv8iJx_XCTw/zh-cn_image_0000002815578358.png?HW-CC-KV=V1&HW-CC-Date=20261226T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=399FDB3A0B897FC828B3F28CD505BBDF5D00848D957011EABA8E1168F8F95E6E)
 
      ② 参考“申请原因”中的模板，提供申请必需的相关信息，包含公司名称、应用用户规模、使用场景及用途，然后点击“提交”按钮。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/nvwUb-2gR6WeXq6B_3Cakg/zh-cn_image_0000002840625231.png?HW-CC-KV=V1&HW-CC-Date=20261224T235943Z&HW-CC-Expire=31536000000&HW-CC-Sign=196814CF6C5CD266262FAC2E32AF85D2E222458012771E323DED52FF60B50FAF)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/WtHRqHYqRs-o7ndKvryIsA/zh-cn_image_0000002843858101.png?HW-CC-KV=V1&HW-CC-Date=20261226T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=155A39000010FCED0B14828E94A74D1155D368D283961132653FC5A11D98BF42)
 
      **说明** 
 

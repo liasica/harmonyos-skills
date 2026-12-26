@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.security.certManager (证书管理模块)"
 breadcrumb: API参考 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > ArkTS API > @ohos.security.certManager (证书管理模块)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:50+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:ebbf7126cde34d12dfff6e2f9902829f7034c240ea6d396883739b092306b853
+scraped_at: 2026-12-27T07:31:35+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:d8725f4b14771b1198900e4a4abfc2bf4ab42075185534a3dacba1cb8878d0b4
 ---
 
 证书管理主要提供系统级的证书管理能力，实现证书全生命周期（安装，存储，使用，销毁）的管理和安全使用。
@@ -687,7 +687,7 @@ installUserTrustedCertificate(certificate: CertBlob): Promise<CMResult>
 
 **起始版本：** 26.0.0
 
-**需要权限：** ohos.permission.ACCESS\_ENTERPRISE\_USER\_TRUSTED\_CERT
+**需要权限：** ohos.permission.ACCESS\_ENTERPRISE\_USER\_TRUSTED\_CERT或ohos.permission.ACCESS\_USER\_TRUSTED\_CERT（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.Security.CertificateManager
 
@@ -752,7 +752,7 @@ installUserTrustedCertificateSync(cert: Uint8Array, certScope: CertScope): CMRes
 
 安装用户CA证书。
 
-**需要权限：** ohos.permission.ACCESS\_ENTERPRISE\_USER\_TRUSTED\_CERT
+**需要权限：** ohos.permission.ACCESS\_ENTERPRISE\_USER\_TRUSTED\_CERT或ohos.permission.ACCESS\_USER\_TRUSTED\_CERT（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.Security.CertificateManager
 
@@ -811,7 +811,7 @@ uninstallUserTrustedCertificateSync(certUri: string) : void
 
 卸载用户CA证书。
 
-**需要权限：** ohos.permission.ACCESS\_ENTERPRISE\_USER\_TRUSTED\_CERT
+**需要权限：** ohos.permission.ACCESS\_ENTERPRISE\_USER\_TRUSTED\_CERT或ohos.permission.ACCESS\_USER\_TRUSTED\_CERT（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.Security.CertificateManager
 

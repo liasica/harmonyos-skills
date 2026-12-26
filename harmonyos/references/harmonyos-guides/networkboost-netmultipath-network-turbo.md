@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 多网并发网络加速
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 连接迁移（多网并发） > 多网并发网络加速
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:52+08:00
+scraped_at: 2026-12-27T07:28:18+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:19504acfccc3dab13f0d9c2d19d5c46e44225aedb16ceddff5742cb746e4b4a7
+content_hash: sha256:249f3b2575d4cf97e43de2e4051b3ac0b1d512adcd182ff8a20322ef46404502
 ---
 
 ## 概述
@@ -55,7 +55,7 @@ content_hash: sha256:19504acfccc3dab13f0d9c2d19d5c46e44225aedb16ceddff5742cb746e
 
 ### 开发步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/G7chUnxYS3K32YyJc7yEew/zh-cn_image_0000002840625303.png?HW-CC-KV=V1&HW-CC-Date=20261224T235951Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7A11398555EC51CDD6FEB9B8B8E476B0B3E5AEFD81E633C6EA4C411028E22A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/1q8uNMVTSPGBW51cy_XnXg/zh-cn_image_0000002843858173.png?HW-CC-KV=V1&HW-CC-Date=20261226T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=49881941BCE0ADCC4DAD526898E932FD48B46282C5B896F424021CA8E2FB7C7D)
 
 ### 代码实现
 
@@ -559,7 +559,7 @@ content_hash: sha256:19504acfccc3dab13f0d9c2d19d5c46e44225aedb16ceddff5742cb746e
 
 ### 开发步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/vqjPFdtcRcuvJi-uaSYR2g/zh-cn_image_0000002812585448.png?HW-CC-KV=V1&HW-CC-Date=20261224T235951Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C1CA99582E3FE3D8D9E80D7ACFBA21FE012D3153FE3A01406A907D82DEC526B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Y6vQtP_-Q5Gw8AkZz8RHKg/zh-cn_image_0000002843778193.png?HW-CC-KV=V1&HW-CC-Date=20261226T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=7931C0316459857392738A90E44A3808B793EF860B7E6D6EDAE89D55D75E8E89)
 
 ### 代码实现
 

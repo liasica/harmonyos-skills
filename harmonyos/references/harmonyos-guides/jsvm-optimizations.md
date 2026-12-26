@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/jsvm-optimiza
 title: JSVM通用调优实践
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API典型使用场景指导 > JSVM-API调优&高性能使用示例 > JSVM通用调优实践
 category: harmonyos-guides
-scraped_at: 2026-09-02T15:00:17+08:00
-doc_updated_at: 2026-03-09
-content_hash: sha256:35d23ab31b663133ce9ade54c20fb3663b34f1d9c933440a1314bc1374bd9f32
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:c853283ff488eb35c919eec16c05117f3c604f721f14a5ff36d7b7978836be17
 ---
 
 ## JSVM调用结构
@@ -120,7 +120,7 @@ if (script_run_completed) {
 
 过去发现，针对仅需要判断对象类型的场景，存在一种相对低效的使用方法：
 
-从OH\_JSVM\_TypeOf接口获取类型后，再判断是否与某个类型相同。
+从OH\_JSVM\_Typeof()接口获取类型后，再判断是否与某个类型相同。
 
 这种方法需要先查询object的类型，这种方法相对于直接使用is方法会更慢，因此我们新增了针对基础类型的IsXXX系列方法，用更高效的接口代替了相对低效的接口。下面的示例中使用到的JSVM-API可以参考 [JSVM数据类型与接口说明](jsvm-data-types-interfaces.md)，这里仅展示调用的步骤。
 
@@ -128,9 +128,9 @@ if (script_run_completed) {
 
 ```cpp
 bool Test::IsFunction(JSVM_Env env, JSVM_Value jsvmValue) const {
-    // type judgment
+    // 类型判断
     JSVM_ValueType valueType;
-    OH_JSVM_TypeOf(*env, jsvmValue, &valueType);
+    OH_JSVM_Typeof(*env, jsvmValue, &valueType);
     return valueType == JSVM_FUNCTION;
 }
 ```
@@ -139,7 +139,7 @@ bool Test::IsFunction(JSVM_Env env, JSVM_Value jsvmValue) const {
 
 ```cpp
 bool Test::IsFunction(JSVM_Env env, JSVM_Value jsvmValue) const {
-    // type judgment
+    // 类型判断
     bool result = false;
     OH_JSVM_IsFunction(*env, jsvmValue, &result); // 可直接判断是否为Function类型
     return result;
@@ -148,7 +148,7 @@ bool Test::IsFunction(JSVM_Env env, JSVM_Value jsvmValue) const {
 
 以某生态应用小程序场景为例，这个优化可以带来的性能收益端到端有150ms，总占比约5%。
 
-**直接使用OH\_JSVM\_CreateReference，避免创建冗余的object**
+**直接使用OH\_JSVM\_CreateReference()，避免创建冗余的object**
 
 过去存在这样一种创建reference的路径：
 
@@ -161,34 +161,34 @@ bool Test::IsFunction(JSVM_Env env, JSVM_Value jsvmValue) const {
 * 低效用例
 
 ```cpp
-// (1) open handle scope
+// (1) 打开HandleScope
 JSVM_HandleScope scope;
 OH_JSVM_OpenHandleScope(*env, &scope);
-// (2) get JSVM_Value
+// (2) 获取JSVM_Value
 JSVM_Value jsvmValue;
 OH_JSVM_GetNull(*env, &jsvmValue);
-// (3) create and store Reference for JSVM_Value
+// (3) 为JSVM_Value创建并存储Reference
 JSVM_Value wrappingObject;
 OH_JSVM_CreateObject(*env, &wrappingObject);
 OH_JSVM_SetElement(*env, wrappingObject, 1, jsvmValue);
 OH_JSVM_CreateReference(*env, wrappingObject, 1, &result->p_member->jsvmRef);
-// (4) close handle scope
+// (4) 关闭HandleScope
 OH_JSVM_CloseHandleScope(*env, scope);
 ```
 
 * 高效用例
 
 ```cpp
-// (1) open handle scope
+// (1) 打开HandleScope
 JSVM_HandleScope scope;
 OH_JSVM_OpenHandleScope(*env, &scope);
-// (2) get JSVM_Value
+// (2) 获取JSVM_Value
 JSVM_Value jsvmValue;
 OH_JSVM_GetNull(*env, &jsvmValue);
-// (3) create and store Reference for JSVM_Value
+// (3) 为JSVM_Value创建并存储Reference
 OH_JSVM_CreateReference(*env, jsvmValue, 1, &result->p_member->jsvmRef); // 可从任意对象类型直接创建Reference，代码更为简洁高效
-// (4) close handle scope
+// (4) 关闭HandleScope
 OH_JSVM_CloseHandleScope(*env, scope);
 ```
 
-同样以某生态应用小程序场景为例，这个改动减少了大量冗余的接口调用，最终带来的端到端时间收益有100+ms，约3%。
+同样以某生态应用小程序场景为例，这个改动减少了大量冗余的接口调用，最终带来的端到端时间收益有100ms以上，约3%。

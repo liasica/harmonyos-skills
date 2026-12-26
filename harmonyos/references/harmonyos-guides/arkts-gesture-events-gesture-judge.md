@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-gesture
 title: 手势冲突处理
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 添加交互响应 > 添加手势响应 > 手势冲突处理
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:24+08:00
+scraped_at: 2026-12-27T07:27:48+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:7af9212d796e7b29076bbb02b172494cbaa7b631468dcb04fa680f99be368594
+content_hash: sha256:802b9a85144fd342757e079dd35d165f848cd28b287929201c9c80681062cc8b
 ---
 
 手势冲突是指多个手势识别器在同一组件或重叠区域同时识别时产生竞争，导致识别结果不符合预期。常见冲突场景包括：
@@ -22,7 +22,7 @@ content_hash: sha256:7af9212d796e7b29076bbb02b172494cbaa7b631468dcb04fa680f99be3
 
 **图1** 自定义手势判定流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/WrV6ZnKUSSS5Qw1hMG9dnw/zh-cn_image_0000002840744689.png?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C71E65A62A930811102D26F81BB673F30B03B2F99E22A9C9DBFCA8A11BB0A62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/sugNlvgZTpW3u9BlKxWzFw/zh-cn_image_0000002815577826.png?HW-CC-KV=V1&HW-CC-Date=20261226T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A2E3A44D5FCDB391A54F60FE1D7B7AD7D30B77B23A3E6C270B01D85BC679196)
 
 自定义手势判定涉及以下接口。
 
@@ -35,7 +35,7 @@ content_hash: sha256:7af9212d796e7b29076bbb02b172494cbaa7b631468dcb04fa680f99be3
 
 **图2** 示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/0c9svpJYTA234XPKyIwF6g/zh-cn_image_0000002840624697.png?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1AA0A8D6A66BA07B8A83944B76F6A8BB322D3A7834701C4E3B09E5AFFDA536D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/fD_6KXPyRgqiT0eK62GxKg/zh-cn_image_0000002843857569.png?HW-CC-KV=V1&HW-CC-Date=20261226T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=700F298DAA32D817AE2488B5157A0F178016F5098505D73787922839C8DF7C79)
 
 1. Image组件设置拖拽。
 
@@ -163,7 +163,7 @@ content_hash: sha256:7af9212d796e7b29076bbb02b172494cbaa7b631468dcb04fa680f99be3
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/Soj_Pd9ORdOpKeQ_MfSnEA/zh-cn_image_0000002812584844.png?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3E169E274F1D33725471C4B74C197B2F2E7BE8C1BB77AF32335129686DC366F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/xkbYeZh1QReggYwWIrjtVg/zh-cn_image_0000002843777587.png?HW-CC-KV=V1&HW-CC-Date=20261226T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FEDC4083BC3714672E3D352C7907264CF11D10C060B656D599DBF719350EB5C)
 
 ## 手势并行动态控制
 
@@ -171,7 +171,7 @@ content_hash: sha256:7af9212d796e7b29076bbb02b172494cbaa7b631468dcb04fa680f99be3
 
 **图3** 手势并行动态控制流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/w09Rv53IQEaLxbPu3zzHDw/zh-cn_image_0000002812744846.png?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=39DB60301EBE81868EFB287419EC7C45FEA380B856EE0C182FECD6C802A30700)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/bCXh-G_kQoOndGMARC_kww/zh-cn_image_0000002815737798.png?HW-CC-KV=V1&HW-CC-Date=20261226T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC96A3F0624F792EBEEC38D3A8AB1E4360CEB720A3A4D2643DD593A9E33BF80B)
 
 手势并行动态控制的前提是手势识别成功，如果手势不成功则不会产生手势回调响应。
 
@@ -962,7 +962,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/z0Od8gsMQLGrOvEjRy1rCQ/zh-cn_image_0000002840744691.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E3702F6F7E3B4EE874B7933423358A259C81E39B657CDA6EC5B1D13BC5B5A79)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/0bOiKz-hQBuW6nsMAeD7Sg/zh-cn_image_0000002815577828.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=219E8C2F552F9F0BE0154FE436344D7C7EE349EFF653F510518BBBC8218D4D26)
 
 ## 自定义干预事件和手势的收集结果
 
@@ -978,7 +978,7 @@ struct Index {
 
 下面通过示例介绍如何实现自定义干预事件和手势的收集结果。示例中构建了如下组件树。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/dBJbMOAOQlygftKjK3Dqsw/zh-cn_image_0000002840624699.png?HW-CC-KV=V1&HW-CC-Date=20261224T235923Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDBC12F67679C6D2CE81E3CBB232979F1971845B5F1760B7935FC3C5A1C33FEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/5ih1oJBITfiiTEOhuWgXtQ/zh-cn_image_0000002843857571.png?HW-CC-KV=V1&HW-CC-Date=20261226T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=916F3290C5968E1C12DBBC2CEDFEDC787B0ED49F2D894D9DDE09CA5A96CB6CEC)
 
 Button1未绑定点击事件，Button2绑定了点击事件。当用户点击Button2时，innerColumn上的onGestureCollectIntercept回调会对触摸识别器进行干预，阻止触摸事件继续向outerColumn透传；点击Button1时则允许正常透传。
 

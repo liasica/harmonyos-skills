@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-h
 title: "@ohos.hiTraceChain (分布式跟踪)"
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > ArkTS API > @ohos.hiTraceChain (分布式跟踪)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:42+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:a98941c4bab9c87941119070bc2b101677032eb231639c592bbe19bd4fe7a349
+scraped_at: 2026-12-27T07:32:15+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:8694fb1da847610804ab75cc2ad191a09c601634ad3ece9fed6d84a95b018251
 ---
 
 本模块提供了端侧业务流程调用链跟踪的打点能力，包括业务流程跟踪的启动、结束、信息埋点等能力。
@@ -323,9 +323,9 @@ isValid(id: HiTraceId): boolean
 ```ts
 // 开始跟踪，跟踪标志是DEFAULT。
 let traceId = hiTraceChain.begin("business", hiTraceChain.HiTraceFlag.DEFAULT);
-// traceIdIsvalid为true
-let traceIdIsvalid = hiTraceChain.isValid(traceId);
-if (traceIdIsvalid) {
+// traceIdIsValid为true
+let traceIdIsValid = hiTraceChain.isValid(traceId);
+if (traceIdIsValid) {
 // 基于跟踪标识合法性校验成功的场景的处理逻辑。
 }
 // 业务结束，结束跟踪。

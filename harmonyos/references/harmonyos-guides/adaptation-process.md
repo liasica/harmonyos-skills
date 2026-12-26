@@ -3,22 +3,22 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/adaptation-pr
 title: 适配流程
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 应用文件 > 应用数据备份恢复 > 设备升级应用数据迁移适配指导 > 适配流程
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:33+08:00
-doc_updated_at: 2026-04-20
-content_hash: sha256:d8518f04e7d7955b8e59c68497fa840a4e9779e5c2d1f34312005d3bce1cf9fb
+scraped_at: 2026-12-27T07:27:58+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:6ba9ff64366818dc5de93e6225a005c022f8384f32af3d3a56b8d92a001e4d86
 ---
 
 适配流程包括：适配准备、应用适配、开发者自验证、应用上架和端到端验证。
 
 **图1** 适配流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/JjSrJbhlQAi_pLn5nX8BSQ/zh-cn_image_0000002812585206.png?HW-CC-KV=V1&HW-CC-Date=20261224T235933Z&HW-CC-Expire=31536000000&HW-CC-Sign=84F55868126502282D50DB51B3BEBEA21EE75B873A11039AA2314A963D0F648A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/CDP0oG0VSX6Hri0I-uTVCQ/zh-cn_image_0000002843777949.png?HW-CC-KV=V1&HW-CC-Date=20261226T232758Z&HW-CC-Expire=31536000000&HW-CC-Sign=1299E7443B5262A4A0F61DCC26ED1D57B67781A589DA33655E0E8C5B0104B859)
 
 ## 适配准备阶段
 
-在适配准备阶段，开发者需要分析清楚HarmonyOS中APK应用和HarmonyOS NEXT中HarmonyOS应用的数据范围和差异。
+在适配准备阶段，开发者需要分析清楚HarmonyOS 4.X中APK应用和HarmonyOS 5.0及以上版本中HarmonyOS应用的数据范围和差异。
 
-在开发之前，需要通过OTA升级的形式，将终端设备升级到HarmonyOS NEXT Developer Preview1及之后版本。
+在开发之前，需要通过OTA升级的形式，将终端设备升级到HarmonyOS 5.0及以上版本。
 
 ## 应用适配
 
@@ -30,7 +30,7 @@ content_hash: sha256:d8518f04e7d7955b8e59c68497fa840a4e9779e5c2d1f34312005d3bce1
 
 后续HarmonyOS应用通过访问HarmonyOS应用沙箱获取应用的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/pTcq-I0vTReiKbVTjPRJVA/zh-cn_image_0000002812745208.png?HW-CC-KV=V1&HW-CC-Date=20261224T235933Z&HW-CC-Expire=31536000000&HW-CC-Sign=54A45477C87F905F4A20307BA61BC1AAE6A74A3E549876FF5107F1C8CD3D95DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/4NYvND_MROerW2vXVtzI-g/zh-cn_image_0000002815738160.png?HW-CC-KV=V1&HW-CC-Date=20261226T232758Z&HW-CC-Expire=31536000000&HW-CC-Sign=B539A44062B9A4C71174DE7D05B5608E55E4CB3ED468878C09D74329070A1EA1)
 
 备份恢复目录如下表中所示：
 
@@ -49,8 +49,8 @@ HarmonyOS应用沙箱目录请参考[应用沙箱目录](app-sandbox-directory.m
 
 其中自验证所需“迁移调试”工具获取方式如下：
 
-* HarmonyOS NEXT Developer Beta1及之后版本，厂商合作伙伴可通过[IssueReporter平台](https://issuereporter.developer.huawei.com/my-created)提交工单，向华为方技术支持人员申请“迁移调试”工具，模拟进行数据迁移验证。公共开发者请通过华为开发者联盟官网->支持，[在线提单](https://developer.huawei.com/consumer/cn/support/)方式获取。
-* HarmonyOS NEXT Developer Beta1之前版本，开发者可以通过系统内置“迁移调试”工具，模拟进行数据迁移验证。
+* HarmonyOS 5.0及以上版本，厂商合作伙伴可通过[IssueReporter平台](https://issuereporter.developer.huawei.com/my-created)提交工单，向华为方技术支持人员申请“迁移调试”工具，模拟进行数据迁移验证。公共开发者请通过华为开发者联盟官网->支持，[在线提单](https://developer.huawei.com/consumer/cn/support/)方式获取。
+* HarmonyOS 5.0之前版本，开发者可以通过系统内置“迁移调试”工具，模拟进行数据迁移验证。
 
 ## 应用上架
 
@@ -62,4 +62,4 @@ HarmonyOS应用上架应用市场的时候，需要配置HarmonyOS应用和APK�
 
 ## 端到端验证
 
-在HarmonyOS应用上架到华为应用市场之后，华为方技术支持人员会为开发者推送回退版本。如果终端设备为HarmonyOS NEXT，开发者需要将终端设备回退到HarmonyOS，在HarmonyOS中使用APK应用生成数据。应用数据准备完成后，请通过OTA升级形式，将终端设备升级到华为方提供的HarmonyOS NEXT。验证HarmonyOS NEXT中的HarmonyOS应用是否成功继承原APK应用的数据。
+在HarmonyOS应用上架到华为应用市场之后，华为方技术支持人员会为开发者推送回退版本。如果终端设备为HarmonyOS 5.0及以上版本，开发者需要将终端设备回退到HarmonyOS 4.X，在HarmonyOS 4.X中使用APK应用生成数据。应用数据准备完成后，请通过OTA升级形式，将终端设备升级到华为方提供的HarmonyOS 5.0及以上版本。验证HarmonyOS 5.0及以上版本中的HarmonyOS应用是否成功继承原APK应用的数据。

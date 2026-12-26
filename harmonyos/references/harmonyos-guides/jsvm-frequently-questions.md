@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/jsvm-frequent
 title: JSVM-API常见问题
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API开发规范 > JSVM-API常见问题
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:49:25+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:91ee2df31b398ef6a0b15ff4804d3054704ab0468a765a63568badb56565fdc0
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:f9393c68a778d96c0be8f9a660108caf63147bb36cff480b7cb22e8edf4ab8a7
 ---
 
 ## 定位方法
@@ -16,7 +16,7 @@ content_hash: sha256:91ee2df31b398ef6a0b15ff4804d3054704ab0468a765a63568badb5656
 
 ## 程序崩溃类
 
-1. Q：在OH\_JSVM\_RunScript或OH\_JSVM\_CallFunction时crash，调用栈顶层为SetReturnValue。
+1. Q：在OH\_JSVM\_RunScript()或OH\_JSVM\_CallFunction()时crash，调用栈顶层为SetReturnValue。
 
    ```txt
    #00 pc 0000000000c68ef0 /system/lib64/ndk/libjsvm.so(v8impl::(anonymous namespace)::FunctionCallbackWrapper::SetReturnValue(JSVM_Value__*)+16)
@@ -62,7 +62,7 @@ content_hash: sha256:91ee2df31b398ef6a0b15ff4804d3054704ab0468a765a63568badb5656
            {"consoleinfo", NULL, &param[0], NULL, NULL, NULL, JSVM_DEFAULT},
            {"add", NULL, &param[1], NULL, NULL, NULL, JSVM_DEFAULT},
        };
-       // create env, register native method, and open env scope
+        // 创建环境，注册native方法，并打开环境作用域
        JSVM_Env env;
        OH_JSVM_CreateEnv(vm, sizeof(descriptor) / sizeof(descriptor[0]), descriptor, &env);
       // ...
@@ -72,10 +72,10 @@ content_hash: sha256:91ee2df31b398ef6a0b15ff4804d3054704ab0468a765a63568badb5656
    ```
 
    在上述示例代码中，JS引擎实例在函数结束前被关闭，因此可以直接使用栈上的param。
-3. Q：OH\_JSVM\_ReferenceRef、OH\_JSVM\_ReferenceUnRef、OH\_JSVM\_CreateReference、OH\_JSVM\_DeleteReference时程序崩溃。
+3. Q：OH\_JSVM\_ReferenceRef()、OH\_JSVM\_ReferenceUnref()、OH\_JSVM\_CreateReference()、OH\_JSVM\_DeleteReference()时程序崩溃。
 
    A：检查是否同时有多个线程持有和释放JSVM\_Ref，见[多线程共享引擎实例](jsvm-guidelines.md#多线程共享引擎实例)。
-4. Q：在虚拟机引擎实例中创建JS类型实例崩溃（如OH\_JSVM\_CreateDouble），调用栈如下：
+4. Q：在虚拟机引擎实例中创建JS类型实例崩溃（如OH\_JSVM\_CreateDouble()），调用栈如下：
 
    ```txt
    #00 pc 0000000001d209e4/system/lib64/ndk/libjsvm.so(v8::base::OS::Abort()+28)
@@ -160,19 +160,19 @@ content_hash: sha256:91ee2df31b398ef6a0b15ff4804d3054704ab0468a765a63568badb5656
 
    a) 信号为SIGTRAP(TRAP\_BRKPT)，为v8内部断言主动crash。
 
-   b) 栈顶在libv8\_shared.so的Deserializer反序列化流程中，中间出现ReadObject/ReadNewObject等数据读取动作，底层为jsvm compile调用，如OH\_JSVM\_CompileScriptWithOrigin。
+   b) 栈顶在libv8\_shared.so的Deserializer反序列化流程中，中间出现ReadObject/ReadNewObject等数据读取动作，底层为jsvm compile调用，如OH\_JSVM\_CompileScriptWithOrigin()。
 
    c) 发生在应用升级/系统OTA等更新场景，进程存活时间很短，拉起很快即crash。
 
 ## JSVM-API执行失败类
 
-1. Q：OH\_JSVM\_GetCbInfo无法获取JS函数参数。
+1. Q：OH\_JSVM\_GetCbInfo()无法获取JS函数参数。
 
    A：检查函数传递的参数是否正确，见[获取JS传入参数及其数量](jsvm-guidelines.md#获取js传入参数及其数量)。
-2. Q：OH\_JSVM\_CreateFunction等函数调用失败，返回值为JSVM\_PENDING\_EXCEPTION。
+2. Q：OH\_JSVM\_CreateFunction()等函数调用失败，返回值为JSVM\_PENDING\_EXCEPTION。
 
-   A：JSVM\_PENDING\_EXCEPTION表明当前虚拟机环境中存在未处理的异常，可能是由于本次调用产生的JS异常，也可能是之前调用产生的未被清理的异常。可以通过在函数调用前插入OH\_JSVM\_GetAndClearLastException排查之前是否有未清除的异常。如果为之前的未清理异常，检查是否有JSVM接口调用未处理异常返回值；如果是本次产生的异常，需清理异常，避免影响后续的函数调用。获取并清理异常的函数为OH\_JSVM\_GetAndClearLastException。
-3. Q：JS执行时无法找到OH\_JSVM\_DefineClass定义的类。
+   A：JSVM\_PENDING\_EXCEPTION表明当前虚拟机环境中存在未处理的异常，可能是由于本次调用产生的JS异常，也可能是之前调用产生的未被清理的异常。可以通过在函数调用前插入OH\_JSVM\_GetAndClearLastException()排查之前是否有未清除的异常。如果为之前的未清理异常，检查是否有JSVM接口调用未处理异常返回值；如果是本次产生的异常，需清理异常，避免影响后续的函数调用。获取并清理异常的函数为OH\_JSVM\_GetAndClearLastException()。
+3. Q：JS执行时无法找到OH\_JSVM\_DefineClass()定义的类。
 
    A：检查是否将定义的类绑定到上下文中，见[上下文绑定对象](jsvm-guidelines.md#上下文绑定对象)。
 4. Q：OH\_JSVM\_CompileScript()调用失败，返回值为JSVM\_GENERIC\_FAILURE。

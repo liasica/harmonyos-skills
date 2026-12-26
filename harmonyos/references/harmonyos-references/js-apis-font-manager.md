@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-f
 title: "@ohos.fontManager (字体管理)"
 breadcrumb: API参考 > 应用框架 > Localization Kit（本地化开发服务） > ArkTS API > @ohos.fontManager (字体管理)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:14+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c876f16ecf881b4200949c48acf6b5dbcf49beaac5a3f76521b97eb822b3c94f
+scraped_at: 2026-12-27T07:31:23+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:87253b7d14584d6fdf732be2b5b093c1969c4e753c3c8a9346f8f29ddfe881a2
 ---
 
 本模块为应用提供第三方字体的安装、卸载、查询以及字体服务状态监听能力。具体为：
@@ -82,7 +82,7 @@ installScopeFont(url: string, scope: FontScope): Promise<void>
 
 * 当安装应用级字体时，需先调用[fontManager.onFontObserver](js-apis-font-manager.md#fontmanageronfontobserver)接口注册字体服务状态变化监听器。
 * 安装成功后，应用可以通过字体名称使用该字体。同一字体路径不可重复安装。
-* PC/2in1和Tablet支持安装的字体文件最大数量为800，其他设备支持安装的字体文件个数最大数量为200。
+* PC/2in1和Tablet支持安装的字体文件最大数量为800，其他设备支持安装的字体文件最大数量为200。
 
 **起始版本：** 26.0.1
 

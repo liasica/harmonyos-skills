@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (WebStorage)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (WebStorage)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:31:39+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:e1115f566568e3b23ab5c8bcad92250a148efec312ded958df44833f2f1d34a8
+scraped_at: 2026-12-27T07:31:10+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:a0ffd2bc31701fe87b606f0fcec34d18ada5f9fc94c4f44130066066f2b63b02
 ---
 
 通过WebStorage可管理Web SQL数据库接口和HTML5 Web存储接口，每个应用中的所有Web组件共享一个WebStorage。
@@ -91,7 +91,7 @@ static deleteOrigin(origin: string): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | 17100011 | Invalid origin. |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
 
 **示例：**
 
@@ -235,7 +235,7 @@ static getOrigins(callback: AsyncCallback<Array<WebStorageOrigin>>): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | 17100012 | Invalid web storage origin. |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
 
 **示例：**
 
@@ -299,7 +299,7 @@ static getOrigins(): Promise<Array<WebStorageOrigin>>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | 17100012 | Invalid web storage origin. |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
 
 **示例：**
 
@@ -369,7 +369,7 @@ static getOriginQuota(origin: string, callback: AsyncCallback<number>): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | 17100011 | Invalid origin. |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
 
 **示例：**
 
@@ -441,7 +441,7 @@ static getOriginQuota(origin: string): Promise<number>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | 17100011 | Invalid origin. |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
 
 **示例：**
 
@@ -508,7 +508,7 @@ static getOriginUsage(origin: string, callback: AsyncCallback<number>): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | 17100011 | Invalid origin. |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
 
 **示例：**
 
@@ -580,7 +580,7 @@ static getOriginUsage(origin: string): Promise<number>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | 17100011 | Invalid origin. |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
 
 **示例：**
 

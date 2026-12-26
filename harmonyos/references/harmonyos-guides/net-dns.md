@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/net-dns
 title: 使用DNS解析域名
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 访问网络 > 使用DNS解析域名
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:49+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:c3a921f3635374c7b4fffb1aacc1afd72d39806eb9ad4823d1e4e0ff194fd417
+scraped_at: 2026-12-27T07:28:17+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:a0aebbad49e4bf1db66e45c74f06f387bc2390852fe7191c3b1ca9e08e7486e9
 ---
 
 ## 场景介绍
@@ -121,7 +121,9 @@ content_hash: sha256:c3a921f3635374c7b4fffb1aacc1afd72d39806eb9ad4823d1e4e0ff194
    ```typescript
    connection.getAddressesByName(this.hostName).then((data: connection.NetAddress[]) => {
      hilog.info(0x0000, 'testTag', `Succeeded to get data: ${JSON.stringify(data)}`);
-   })
+   }).catch((error: BusinessError) => {
+     hilog.error(0x0000, 'testTag', `getAddressesByName error: ${JSON.stringify(error)}`);
+   });
    ```
 4. 使用当前默认网络，指定IP类型解析主机名以获取指定IP地址。
 
@@ -131,6 +133,8 @@ content_hash: sha256:c3a921f3635374c7b4fffb1aacc1afd72d39806eb9ad4823d1e4e0ff194
    };
    connection.getAddressesByNameWithOptions(this.hostName, options).then((data: connection.NetAddress[]) => {
      hilog.info(0x0000, 'testTag', `Succeeded to get data: ${JSON.stringify(data)}`);
+   }).catch((error: BusinessError) => {
+     hilog.error(0x0000, 'testTag', `getAddressesByNameWithOptions error: ${JSON.stringify(error)}`);
    });
    ```
 5. 使用指定的网络连接（NetHandle），并按给定的IP类型解析主机名。
@@ -158,7 +162,9 @@ content_hash: sha256:c3a921f3635374c7b4fffb1aacc1afd72d39806eb9ad4823d1e4e0ff194
      // 当指定网络可用时，使用该网络连接解析主机名，并仅获取IPv4类型的地址
      handle.getAddressesByNameWithOptions(this.hostName, options).then((data: connection.NetAddress[]) => {
        hilog.info(0x0000, 'testTag', `Succeeded to get data: ${JSON.stringify(data)}`);
-     })
+     }).catch((error: BusinessError) => {
+       hilog.error(0x0000, 'testTag', `getAddressesByNameWithOptions error: ${JSON.stringify(error)}`);
+     });
    }));
    // 订阅事件，如果当前指定网络不可用，通过on_netUnavailable通知用户。
    conn.on('netUnavailable', ((data: void) => {

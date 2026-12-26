@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-u
 title: "@ohos.usbManager (USB管理)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 设备管理 > @ohos.usbManager (USB管理)
 category: harmonyos-references
-scraped_at: 2026-12-25T08:04:01+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:2ba90f7ac43b275838c112dbbda69cb27116b328bfb23524d5e6074185934496
+scraped_at: 2026-12-27T07:31:55+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:1ca76b149d4416a70b69e985e3683ce7d8738c519fce0163bd9d165b139d79f3
 ---
 
 本模块主要提供管理USB设备的相关功能，包括主机端的查询USB设备列表、批量数据传输、控制命令传输、权限控制等；设备端的端口管理、功能切换及查询等。适用于需要与USB设备进行数据交互、管理USB设备权限、动态切换USB设备模式等场景。
@@ -36,7 +36,7 @@ import { usbManager } from '@kit.BasicServicesKit';
 
 **图1** usbManager接口使用流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/tjkh5S_KTBCU-kb5xjCKQw/zh-cn_image_0000002812587846.png?HW-CC-KV=V1&HW-CC-Date=20261225T000359Z&HW-CC-Expire=31536000000&HW-CC-Sign=99704B95E9116E5B4D717158C699BA5FE96EE09101F72A94623E933AF48FC5AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/9HKWwrIOTMebNtT6tPKiUg/zh-cn_image_0000002815580816.png?HW-CC-KV=V1&HW-CC-Date=20261226T233154Z&HW-CC-Expire=31536000000&HW-CC-Sign=56F887E2652DC0BFE55B425CEEC4E91CCAC4974CC6132B64E410F965095D1119)
 
 ## usbManager.getDevices
 
@@ -500,10 +500,11 @@ async function claimInterfaceExclusive() {
     usbManager.claimInterfaceExclusive(devicePipe, interfaces, false, (conflictInfo: usbManager.InterfaceConflictInfo) => {
       console.info(`interface conflict: busNum=${conflictInfo.busNum}, devAddr=${conflictInfo.devAddr}, interfaceId=${conflictInfo.interfaceId}`);
     });
+    console.info(`claimInterfaceExclusive success`);
   } catch (err) {
     console.error(`claimInterfaceExclusive failed, err=${JSON.stringify(err)}`);
+    return;
   }
-  console.info(`claimInterfaceExclusive success`);
   // 释放接口并关闭连接
   try {
     let ret: number = usbManager.releaseInterface(devicePipe, interfaces);
@@ -1724,7 +1725,7 @@ type字段决定协议层打包数据时所采用的传输特性，包括数据�
 
 **图2** USB端点示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/G7igHcQfQqqp0n2Cwq_7WQ/zh-cn_image_0000002812747850.png?HW-CC-KV=V1&HW-CC-Date=20261225T000359Z&HW-CC-Expire=31536000000&HW-CC-Sign=D52E65B067BA53889D8B4D7869F29FF8217BD36F273E44328FC457CE818065EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Q4cGhba6QViHIvev2cVTzw/zh-cn_image_0000002843860557.png?HW-CC-KV=V1&HW-CC-Date=20261226T233154Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6735E769057998769DCD4974C0F8E0C2F248EC8FAF316BDE1358C4843BA5C38)
 
 **系统能力：** SystemCapability.USB.USBManager
 

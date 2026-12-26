@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-c-ge
 title: 获取深度图（C/C++）
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 深度估计 > 获取深度图（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:48+08:00
-doc_updated_at: 2026-08-14
-content_hash: sha256:36249ee29dcfa8b7c50d029f297c3cc4f1c96bf099ca9d4f91901527162e0c83
+scraped_at: 2026-12-27T07:28:43+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:efb104919bdb1cb683892d3eefaea38e018713ee4b0be3206b56d7ab97f2130e
 ---
 
 本章节给出了关键开发步骤，完整代码可以参考[示例代码](https://gitcode.com/harmonyos_samples/arengine_-sample-code_-clientdemo_cpp)。
 
 ## 约束与限制
 
-从5.0.5(17)开始，获取深度估计信息能力支持部分Phone、部分Tablet设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持深度估计特性（[ARENGINE\_FEATURE\_TYPE\_DEPTH](../harmonyos-references/arengine-capi-arengine.md#arengine_featuretype)）。
+从API版本5.0.5(17)开始，获取深度估计信息能力支持部分Phone、部分Tablet设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持深度估计特性（[ARENGINE\_FEATURE\_TYPE\_DEPTH](../harmonyos-references/arengine-capi-arengine.md#arengine_featuretype)）。
 
 ## 接口说明
 

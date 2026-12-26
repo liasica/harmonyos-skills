@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-travel
 title: 更新出行凭证
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 出行凭证 > 开发场景 > 更新出行凭证
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:45+08:00
+scraped_at: 2026-12-27T07:29:11+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:db8678b5f131a4ec9a83d8057f77abd28b24dc824014f8963e16f6690e995293
+content_hash: sha256:d8d5c59cf6edb591d3712da6b4a5e6c4a187b94ab39c92cf739007cb08fbe49d
 ---
 
 当出行凭证信息发生变更时，如登机口变更、延误信息等，更新钱包中的凭证数据。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/JN7Ch-IwSJ69jia3Wsk3zA/zh-cn_image_0000002840626223.png?HW-CC-KV=V1&HW-CC-Date=20261225T000044Z&HW-CC-Expire=31536000000&HW-CC-Sign=E142BDB8AB95368ACC9E06E3C4FEF2420AAE8135179BB352C2D90C6651776199)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/r47TKDfCSPWpQ66-zgP6Xg/zh-cn_image_0000002815739320.png?HW-CC-KV=V1&HW-CC-Date=20261226T232911Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC43C7DBCBB7374523F3ACF1CCA094A80DD4020711D12E35505F2568F9D22FE9)
 
 ## 服务端开发
 

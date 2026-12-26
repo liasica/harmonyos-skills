@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-
 title: 文本输入 (TextInput/TextArea/Search)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用文本 > 文本输入 (TextInput/TextArea/Search)
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:22+08:00
+scraped_at: 2026-12-27T07:27:46+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:dec0d19cd158c8b39ab84af00fa1a6a50792491fa4f728bd83a826a2d30d1e31
+content_hash: sha256:6125122b97559e355b24510db97439b4d9a35cc69f2e219d4755a13ce7aaae1a
 ---
 
 TextInput、TextArea是输入框组件，用于响应用户输入，比如评论区的输入、聊天框的输入、表格的输入等，也可以结合其它组件构建功能页面，例如登录注册页面。具体用法请参考[TextInput](../harmonyos-references/ts-basic-components-textinput.md)和[TextArea](../harmonyos-references/ts-basic-components-textarea.md)组件的API文档。Search是特殊的输入框组件，称为搜索框，默认样式包含搜索图标。具体用法请参考[Search](../harmonyos-references/ts-basic-components-search.md)组件的API文档。
@@ -36,14 +36,14 @@ Search(options?:{placeholder?: ResourceStr, value?: ResourceStr, controller?: Se
   TextInput()
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/tYTqsaBzS_isXo0fpOBOpw/zh-cn_image_0000002812584644.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A525FF914BBDEBCE7592D96637735CD751AC8D5911CA4B8FAE7486835A841E6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/0NF2RBFDQJqdFnlM-C6tEA/zh-cn_image_0000002843777387.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5FBA643278FC9FDE0EE4F23D86356043059AD992DBBDAD1B81C98F2566F509C)
 * 多行输入框。
 
   ```typescript
   TextArea()
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/8UmTc2TjTqKWzd8eKTHLtg/zh-cn_image_0000002812744646.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=99AA302FFF83F880C5B701E00721A4707A405EF69AA1E2B6F5DC17E96B798B88)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/sPlUFpRXSHG1NUVFy9oqXw/zh-cn_image_0000002815737598.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F0E77078A41EC0284D54A5B4F9B4B5ACF205F202698A55D431E6667996ECA0D)
 * 多行输入框文字超出一行时会自动折行。
 
   ```typescript
@@ -54,7 +54,7 @@ Search(options?:{placeholder?: ResourceStr, value?: ResourceStr, controller?: Se
     .width(300)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/c5T3o3UYRgS5ZewJJoLOkQ/zh-cn_image_0000002840744491.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE77959D4A2603044AB27409C22BF1FBDE25253F209EA74C4FDC12AD7E4C2890)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Q5Cj2cQJSC6eAt9XksVtXg/zh-cn_image_0000002815577628.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=E868A0E6DD327D10F54181C724D4C7CA951381D9ECFA3B334E3D129087459930)
 * 搜索框。
 
   ```typescript
@@ -63,7 +63,7 @@ Search(options?:{placeholder?: ResourceStr, value?: ResourceStr, controller?: Se
     .searchButton($r('app.string.Creat_TextInput_Content'))
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/iUOqd5lMRPmSRiP1_G7qyw/zh-cn_image_0000002840624497.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4D4599EA1755F9C918D0F461BC89EACE1E54C002248EC4118B39A852E42EBB7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/AhbFTmn1RPqtIitxGE8jWA/zh-cn_image_0000002843857371.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=1739F978FFD04FDBA9547461BC3AFA67394150E0D729D3FD333652BFC53141D0)
 
 ## 设置输入框类型
 
@@ -78,7 +78,7 @@ TextInput()
   .type(InputType.Normal)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/qG88x_L5SVqoDp0VZSrh8A/zh-cn_image_0000002812584646.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=4811E64454F256C3451267BA64572C8478FD85C346E2E4315044645DD073E686)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/iEFYhJ8gSZaYSwArx1rWmw/zh-cn_image_0000002843777389.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FB7D061E16C460ED645521EC73A5097F29C1E2873E6462BAEF9DFA4E55E5374)
 
 ### 密码模式
 
@@ -91,7 +91,7 @@ TextInput()
   .type(InputType.Password)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/EARl22oiTpOglHdqLETarA/zh-cn_image_0000002812744648.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD7762730D6F8A31D9D71084DE2772659E35472BE7E8621994E172AA430FEA5A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/YKNXjYDNRpa0r1Eu1ZoNlA/zh-cn_image_0000002815737600.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=D47C4E0F708E122902765B093BA6845653DB8FF0C26775558521B73A62FD91B8)
 
 ### 邮箱地址输入模式
 
@@ -102,7 +102,7 @@ TextInput()
   .type(InputType.Email)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/iPFXLjSrSKi_ugxGyQMZeQ/zh-cn_image_0000002840744493.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF95B61037F0DF7CC392EB0B4197C132B6DD643C3A3864D63786E581AF2BD00E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/pa9XtuIRRmqP1Ff-lqJylw/zh-cn_image_0000002815577630.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EAEA3FE0A94E9E61E6E7BA7E65CE1FCC08B18D62C20B07AC4726D90F314A6B8)
 
 ### 纯数字输入模式
 
@@ -113,7 +113,7 @@ TextInput()
   .type(InputType.Number)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/eW0wsYSaSTizL0yOIQBM9Q/zh-cn_image_0000002840624499.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DBF6FBA5E7D862D47A9A9E79114FE2A53C59A39ACC243D894C49929C2B46138)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/YF6v9CQbRH-O63o0JfHjFg/zh-cn_image_0000002843857373.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=78CBB0BB7B2C595F1239C8A691D4A6650FC4EFE6BBD49BECF3C64068BCCFF48F)
 
 ### 电话号码输入模式
 
@@ -124,7 +124,7 @@ TextInput()
   .type(InputType.PhoneNumber)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/e-RP0-G_TLiLDCd4J3GRYg/zh-cn_image_0000002812584648.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7283AE7AA6C0A62B1DBC7707C8FEBDC8B0F0FF26D3F184A01D0E9A31A263DAC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/MVS2yxk1TwWI8LTqRR0xGQ/zh-cn_image_0000002843777391.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DAB5A9A667608CB994C3C593EBFA06C426AAF25B39BD7D06334BF3D26FF0727)
 
 ### 带小数点的数字输入模式
 
@@ -135,7 +135,7 @@ TextInput()
   .type(InputType.NUMBER_DECIMAL)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/vJjYS3wkQZ6LZpsGJbmPOA/zh-cn_image_0000002812744650.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6812E519FC64D3888CCB26B8EE325E30DEF11F84565498E81061622BF64D042)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/fbPTibgbRLyBZNlxj-sxMg/zh-cn_image_0000002815737602.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B4970263C8D29BF71DFE71DBD348E82A8ECEBB3E6804C70F1BA85844CFC29F5)
 
 ### 带URL的输入模式
 
@@ -146,7 +146,7 @@ TextInput()
   .type(InputType.URL)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/7hLXWhVESMe6icUWT-J5Sw/zh-cn_image_0000002840744495.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=70A8BFBAD536DDD15E095AA65FBE5B8A1635D2F38E49D2044A19364424263849)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/ChHDuABtREiOCD4Gxx7G7w/zh-cn_image_0000002815577632.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=85C2B33C2CA56EC3EA1CA3B471E9256BF339099FEB4B1018431A01DCD96267A0)
 
 ## 设置输入框多态样式
 
@@ -163,7 +163,7 @@ TextArea()
   .style(TextContentStyle.DEFAULT)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/vR2fwb8zTRyUcUuMaIjM4A/zh-cn_image_0000002840624501.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=521C7924BB1D8C15F60F39AB4FECD4128DBDDC2914D81AD45EDF82AFA80F373F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Zu5lvB5ZQU6LS0yfoDBTNg/zh-cn_image_0000002843857375.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=93D3E0BB7C316DF0C436EBAED076919DB448010D40689C8E25B93B1EFB0E302B)
 
 ### 内联模式
 
@@ -174,7 +174,7 @@ TextArea()
   .style(TextContentStyle.INLINE)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/He3t1dIvRvWgooTe5CedKg/zh-cn_image_0000002812584650.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF5F7EE4941CD7F7E62B9850CC601955B1433407B03B66CD02711A195B5F3256)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/292N_cY7ShmZG4HTj39aTg/zh-cn_image_0000002843777393.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=8717E2D41A662275CFFBBC2CCD045E77C172A6BF39B2A92D258FC0FED6047962)
 
 ## 自定义样式
 
@@ -185,7 +185,7 @@ TextArea()
   TextInput({ placeholder: $r('app.string.i_am_placeholder') })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/TW26agxMRoqDiXgcpZTj2A/zh-cn_image_0000002812744652.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBC0B438107F8E37AE428C1E8999AFA6FF9D6C4E709D32E76E62F88B68F64F54)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/9OA2oZcvQdmNGjw7J7-IHQ/zh-cn_image_0000002815737604.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=F46515EEA32F5EF4335E9E2133AC26C27CD9CA2ECCB4CDED01EE87A69D11450E)
 * 设置输入框当前的文本内容。
 
   ```typescript
@@ -197,7 +197,7 @@ TextArea()
   })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/oUzBD4PMSzSVZ4G3PQffDQ/zh-cn_image_0000002840744497.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE95064F8FC986CED4B7DD05076713F65AA0A33FAC5D5A0D5F4FA317760707D9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/YSGR2PVpQoyG-5s6BH_GGA/zh-cn_image_0000002815577634.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ECAF56B204A10A14B1AB30C983040161AD1C33A59C5490D35C6DC99B51ABF61)
 * 添加backgroundColor改变输入框的背景颜色。
 
   ```typescript
@@ -210,7 +210,7 @@ TextArea()
     .backgroundColor(Color.Pink)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/KOWRCg-PSTmICOv5qV7rsg/zh-cn_image_0000002840624503.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=F91EF4F75C05030B24ECC7850E27CDC101720C23557DBD0F3D93E0D0C3640338)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/TOKlwseaQ_CGoZTJrke7Yg/zh-cn_image_0000002843857377.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1ACFBBB69BCAC46B9A5FEE5B52250137F5C6AFA359E5DA13915EF68DC797795)
 
   更丰富的样式可以结合[通用属性](../harmonyos-references/ts-component-general-attributes.md)实现。
 
@@ -314,7 +314,7 @@ struct TextInputEventAdd {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/FUNLjxC4RuK211VlZZs16w/zh-cn_image_0000002812584652.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0C0667212A97F3896D99353CDEA8C60D057FA5FC22AA22E9EA5A5373B44FE33)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/LMCVdSAKTmaYz2T9p6eMsQ/zh-cn_image_0000002843777395.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=23A8427B20070D854DAB85D521F29652FBC448543B7FDDA6203778C70597EA1A)
 
 ## 选中菜单
 
@@ -327,7 +327,7 @@ TextInput:
 TextInput({ text: $r('app.string.show_selected_menu') })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/oTo4zVEbSHmHw_v8JlS-VQ/zh-cn_image_0000002812744654.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=04EE4D5DFB711F650381561F042B6D191D2BD378EFEDC0E6E7CBBE8674A5F7F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/v7CcpLPfRbW-SIKksJjaHA/zh-cn_image_0000002815737606.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=A816FB22ED6E4F763C487CF24C5D0DFDE5DDD240E9E6D5B79486EDE744CD59D0)
 
 TextArea:
 
@@ -336,7 +336,7 @@ TextArea:
 TextArea({ text: $r('app.string.show_selected_menu') })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/aj1EzVCGRQaM9iC3Cqau_A/zh-cn_image_0000002840744499.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=844A5C86DA7C560F84AB5D0B3FCD1CC473FAA6C67005FFD17AEBA627682F9651)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/vQyMk4O9ToaD2VhbBAI8Cw/zh-cn_image_0000002815577636.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0D342517A97ABF8E656809123C9D78E73C8986FF4F24663CF4A691D60E4D32B)
 
 ## 禁用系统服务类菜单
 
@@ -384,7 +384,7 @@ struct DisableSystemServiceMenuItem {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/Y1TGCLGmTvqeNlorg1mFeQ/zh-cn_image_0000002840624505.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CD865755471E2971BEC7C41F1E94A88369EE55469CDE7D11F50F93F0F3377A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/wQUqGL7ARLmn-Zar0qaTMA/zh-cn_image_0000002843857379.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=20A5FAFC48F34394295C71A2D3AFD695716A62D3BF842F773B206652CB93A2E5)
 
 从API version 20开始，支持使用[disableMenuItems](../harmonyos-references/arkts-apis-uicontext-textmenucontroller.md#disablemenuitems20)方法屏蔽文本选择菜单中指定的系统服务菜单项。更多详见[disableMenuItems](../harmonyos-references/arkts-apis-uicontext-textmenucontroller.md#disablemenuitems20)的API文档接口说明。以下示例只是完整示例工程中的一个示例，为了不影响工程其他页面示例效果，仅在页面的出现和消失生命周期中进行系统服务菜单的禁用和恢复，实际场景可自行选择其他时机，比如[UIAbility](../harmonyos-references/js-apis-app-ability-uiability.md)的[onCreate](../harmonyos-references/js-apis-app-ability-uiability.md#oncreate)和[onDestroy](../harmonyos-references/js-apis-app-ability-uiability.md#ondestroy)。
 
@@ -430,7 +430,7 @@ struct DisableMenuItem {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/zHTaTGozQ1qmp3Me6v-3cQ/zh-cn_image_0000002812584654.png?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=3174A7529579A5C0DAFC3B033477E1CD07E0062DE385FDE39EBDFE23A9140EFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/_MGzTo0NSdaGO-OFwnTu_Q/zh-cn_image_0000002843777397.png?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F0092C5DA7048091E9EB85A2C0A617CEF33D4BCEEE6FE6FAFDC2FF2FDB23865)
 
 ## 自动填充
 
@@ -465,7 +465,7 @@ TextInput({ placeholder: $r('app.string.Auto_Fill_PlaceHolder') })
     .margin(30)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/rlgxz6TYSBKX4fhCjmamFw/zh-cn_image_0000002812744656.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=B626038BAA15DCD9A51F879F18DC3D3D10E4761D67681C95D2499379E0D50A82)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/TamlmQCaSZiss7CtXb1ohg/zh-cn_image_0000002815737608.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=99CC3C551FD3517A3CFAC06B310614FE683167F09CEBB8BC8465F7CFE55E3527)
 * 设置文本描边属性。
 
   从API version 20开始，输入框可以通过[strokeWidth](../harmonyos-references/ts-basic-components-textinput.md#strokewidth20)和[strokeColor](../harmonyos-references/ts-basic-components-textinput.md#strokecolor20)属性设置文本的描边宽度及颜色。
@@ -480,7 +480,7 @@ TextInput({ placeholder: $r('app.string.Auto_Fill_PlaceHolder') })
     .strokeColor(Color.Red)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/YqRFiFM5QVKhdTlbtJACTA/zh-cn_image_0000002840744501.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=37FB90E35149E3C358AE1468868176EC835B391CE8F455700F17CF3AD98DFC14)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/3jHR2GOlR9GU8V8r3g2JJg/zh-cn_image_0000002815577638.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=474C43FADD19AB9593F2E595E7D282E604A36F195513D1BEDFE1EB5821A6CFA1)
 
 ## 设置文本行间距
 
@@ -494,7 +494,7 @@ TextArea({
   .lineSpacing(LengthMetrics.px(20), { onlyBetweenLines: true })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/almZZXSETp6n8zthvhpHNg/zh-cn_image_0000002840624507.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F863AC695B2DDF9C8168847106DA261EC137580695C5D9F69768490E53CA70D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/l6dwx1hkR2qqvaPYhtrFOQ/zh-cn_image_0000002843857381.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=34DAA098D5ACA5B825050B94FF32957E0F40E964C7F878FA4421165E51B0935B)
 
 ## 键盘避让
 
@@ -522,7 +522,7 @@ struct KeyboardAvoid {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/lNinEEbASti9rN-_WddBQw/zh-cn_image_0000002812584656.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=11FEE707D437C24E81BD8A54248489A46C093314D2EF4DED5A955174D285D630)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/eRUGoQo_RauYFL7GtJ1b5w/zh-cn_image_0000002843777399.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=814ABB9753ADCA283B1725C3546CB47F4429922257B345EFFC5DE7B4C63079CF)
 
 ## 光标避让
 
@@ -597,7 +597,7 @@ struct CursorAvoid {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/lqHt9zpdTmCWlghA3pZkxQ/zh-cn_image_0000002812744658.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DADCFB8E8D21544CAFF99C47CB4F7C8C2760874876037E5115AFDC312D06304)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/iGLdiQsWRtyumUKJagmdRQ/zh-cn_image_0000002815737610.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=72E713798CDE27353C37B37D2F4C4D861409C751DD52C81CE0FCA90840DDE3A2)
 
 ## 常见问题
 
@@ -666,4 +666,4 @@ struct TextExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/hq9nFEJ6SpWaj3pvs5V62A/zh-cn_image_0000002840744503.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=C65DB64CF99706AAA3E9501188A2C245BA8D237DA1992017D81AEE493CB1BA3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/sajKbS0sTS6eOihTYpBvJQ/zh-cn_image_0000002815577640.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DF4217F70FEA15497FA3015FD328C1657F1EB0ACB2F1489DA73774F0A66A3DA)

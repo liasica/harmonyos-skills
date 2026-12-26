@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-p
 title: "@ohos.pasteboard (剪贴板)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 数据文件处理 > @ohos.pasteboard (剪贴板)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:19+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:0bff2f9c022e62cba60c4c8a77c411015d2f1517a5fdff4e73704cfdb97b0c2a
+scraped_at: 2026-12-27T07:31:56+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:56ec3b92eeaaff12798937841710ab9a628188440ccd2d0816c87d806f063d11
 ---
 
 本模块提供管理系统剪贴板的能力，支持系统复制、粘贴功能。系统剪贴板支持对文本、HTML、URI、Want、PixelMap等内容的操作。
@@ -109,7 +109,7 @@ let pasteData: pasteboard.PasteData = pasteboard.createData(pasteboard.MIMETYPE_
 
 createData(data: Record<string, ValueType>): PasteData
 
-构建一个包含多个类型数据的剪贴板内容对象，支持一次创建多个MIME类型的数据条目。调用此方法后，系统将解析Record中的多个key-value对，创建多个PasteDataRecord条目，首个MIME类型作为默认类型。非默认类型数据需通过[getData](js-apis-pasteboard.md#getdata14)接口读取。应用需要将多种不同类型的数据(如文本、URI、HTML等)同时复制到剪贴板时，可使用此接口一次性构建包含多个MIME类型数据的剪贴板内容对象。
+构建一个包含多个类型数据的剪贴板内容对象，支持一次创建多个MIME类型的数据条目。调用此方法后，系统将解析Record中的多个key-value对，创建多个PasteDataRecord条目，首个MIME类型作为默认类型。非默认类型数据需通过[getData()](js-apis-pasteboard.md#getdata14)接口读取。应用需要将多种不同类型的数据(如文本、URI、HTML等)同时复制到剪贴板时，可使用此接口一次性构建包含多个MIME类型数据的剪贴板内容对象。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -117,7 +117,7 @@ createData(data: Record<string, ValueType>): PasteData
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| data | [Record](../harmonyos-guides/arkts-language-guide-collection-types.md#recordk-v-类型)<string, [ValueType](js-apis-pasteboard.md#valuetype9)> | 是 | Record的key为剪贴板数据对应的MIME类型。可以是[常量](js-apis-pasteboard.md#常量)中已定义的类型，包括HTML类型，Want类型，纯文本类型，URI类型，PixelMap类型。也可以是自定义的MIME类型，可自定义此参数值，mimeType长度不能超过1024字节。  Record的value为key中指定MIME类型对应的数据。  Record中的首个key-value指定的MIME类型，会作为剪贴板内容对象中首个PasteDataRecord的默认MIME类型，非默认类型的数据在粘贴时只能使用[getData](js-apis-pasteboard.md#getdata14)接口读取。 |
+| data | [Record](../harmonyos-guides/arkts-language-guide-collection-types.md#recordk-v-类型)<string, [ValueType](js-apis-pasteboard.md#valuetype9)> | 是 | Record的key为剪贴板数据对应的MIME类型。可以是[常量](js-apis-pasteboard.md#常量)中已定义的类型，包括HTML类型，Want类型，纯文本类型，URI类型，PixelMap类型。也可以是自定义的MIME类型，可自定义此参数值，mimeType长度不能超过1024字节。  Record的value为key中指定MIME类型对应的数据。  Record中的首个key-value指定的MIME类型，会作为剪贴板内容对象中首个PasteDataRecord的默认MIME类型，非默认类型的数据在粘贴时只能使用[getData()](js-apis-pasteboard.md#getdata14)接口读取。 |
 
 **返回值：**
 
@@ -162,8 +162,8 @@ createRecord(mimeType: string, value: ValueType): PasteDataRecord
 
 创建一条指定类型的数据内容条目，将数据内容封装为PasteDataRecord对象。 调用此方法后，系统将根据MIME类型封装数据内容，返回可添加到PasteData中的条目对象。参数mimeType长度不能超过1024字节，value类型需与mimeType对应（如mimeType为MIMETYPE\_TEXT\_PLAIN，则value类型必须是string），参数不能为空。
 
-* 创建的条目通常需要通过[addRecord](js-apis-pasteboard.md#addrecord7)方法添加到[PasteData](js-apis-pasteboard.md#pastedata)对象中才能生效。
-* 典型使用流程：先通过[createData](js-apis-pasteboard.md#pasteboardcreatedata9)创建PasteData对象，再使用createRecord创建条目，最后通过addRecord添加条目。
+* 创建的条目通常需要通过[addRecord()](js-apis-pasteboard.md#addrecord7)方法添加到[PasteData()](js-apis-pasteboard.md#pastedata)对象中才能生效。
+* 典型使用流程：先通过[createData()](js-apis-pasteboard.md#pasteboardcreatedata9)创建PasteData对象，再使用createRecord创建条目，最后通过addRecord添加条目。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -255,7 +255,7 @@ createHtmlData(htmlText: string): PasteData
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData](js-apis-pasteboard.md#pasteboardcreatedata9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData()](js-apis-pasteboard.md#pasteboardcreatedata9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -286,7 +286,7 @@ createWantData(want: Want): PasteData
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData](js-apis-pasteboard.md#pasteboardcreatedata9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData()](js-apis-pasteboard.md#pasteboardcreatedata9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -322,7 +322,7 @@ createPlainTextData(text: string): PasteData
 
 **说明** 
 
-从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData](js-apis-pasteboard.md#pasteboardcreatedata9)替代。
+从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData()](js-apis-pasteboard.md#pasteboardcreatedata9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -352,7 +352,7 @@ createUriData(uri: string): PasteData
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData](js-apis-pasteboard.md#pasteboardcreatedata9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData()](js-apis-pasteboard.md#pasteboardcreatedata9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -382,7 +382,7 @@ createHtmlTextRecord(htmlText: string): PasteDataRecord
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord](js-apis-pasteboard.md#pasteboardcreaterecord9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord()](js-apis-pasteboard.md#pasteboardcreaterecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -413,7 +413,7 @@ createWantRecord(want: Want): PasteDataRecord
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord](js-apis-pasteboard.md#pasteboardcreaterecord9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord()](js-apis-pasteboard.md#pasteboardcreaterecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -449,7 +449,7 @@ createPlainTextRecord(text: string): PasteDataRecord
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord](js-apis-pasteboard.md#pasteboardcreaterecord9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord()](js-apis-pasteboard.md#pasteboardcreaterecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -479,7 +479,7 @@ createUriRecord(uri: string): PasteDataRecord
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord](js-apis-pasteboard.md#pasteboardcreaterecord9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord()](js-apis-pasteboard.md#pasteboardcreaterecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -503,7 +503,7 @@ let record: pasteboard.PasteDataRecord = pasteboard.createUriRecord('dataability
 
 ## PasteDataProperty7+
 
-定义剪贴板中所有内容条目的属性，包含时间戳、数据类型、粘贴范围以及一些附加数据等，该属性必须通过[setProperty](js-apis-pasteboard.md#setproperty9)方法，才能设置到剪贴板中。
+定义剪贴板中所有内容条目的属性，包含时间戳、数据类型、粘贴范围以及一些附加数据等，该属性必须通过[setProperty()](js-apis-pasteboard.md#setproperty9)方法，才能设置到剪贴板中。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -650,7 +650,7 @@ struct PasteboardTest {
 
 ## PasteDataRecord7+
 
-对于剪贴板中内容记录的抽象定义，称之为条目。剪贴板内容部分由一个或者多个条目构成，例如一条文本内容、一份HTML、一个URI或者一个Want。不支持在创建PasteDataRecord之后，修改PasteDataRecord的默认数据类型的值，应在创建PasteDataRecord时指定正确的默认数据类型的值。如需刷新PasteDataRecord的属性值，请使用[addEntry](js-apis-pasteboard.md#addentry14)。
+对于剪贴板中内容记录的抽象定义，称之为条目。剪贴板内容部分由一个或者多个条目构成，例如一条文本内容、一份HTML、一个URI或者一个Want。不支持在创建PasteDataRecord之后，修改PasteDataRecord的默认数据类型的值，应在创建PasteDataRecord时指定正确的默认数据类型的值。如需刷新PasteDataRecord的属性值，请使用[addEntry()](js-apis-pasteboard.md#addentry14)。
 
 ### 属性
 
@@ -660,12 +660,12 @@ struct PasteboardTest {
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| htmlText | string | 否 | 否 | HTML内容，需符合标准HTML格式。对此属性的修改无效，如需刷新属性值，请使用[addEntry](js-apis-pasteboard.md#addentry14)。 |
-| want | [Want](js-apis-app-ability-want.md) | 否 | 否 | Want内容。对此属性的修改无效，如需刷新属性值，请使用[addEntry](js-apis-pasteboard.md#addentry14)。 |
+| htmlText | string | 否 | 否 | HTML内容，需符合标准HTML格式。对此属性的修改无效，如需刷新属性值，请使用[addEntry()](js-apis-pasteboard.md#addentry14)。 |
+| want | [Want](js-apis-app-ability-want.md) | 否 | 否 | Want内容。对此属性的修改无效，如需刷新属性值，请使用[addEntry()](js-apis-pasteboard.md#addentry14)。 |
 | mimeType | string | 否 | 否 | 默认数据类型。对此属性的修改无效。 |
-| plainText | string | 否 | 否 | 纯文本内容。对此属性的修改无效，如需刷新属性值，请使用[addEntry](js-apis-pasteboard.md#addentry14)。 |
-| uri | string | 否 | 否 | URI内容，需符合标准URI格式。对此属性的修改无效，如需刷新属性值，请使用[addEntry](js-apis-pasteboard.md#addentry14)。 |
-| pixelMap9+ | [image.PixelMap](arkts-apis-image-pixelmap.md) | 否 | 否 | PixelMap内容。对此属性的修改无效，如需刷新属性值，请使用[addEntry](js-apis-pasteboard.md#addentry14)。 |
+| plainText | string | 否 | 否 | 纯文本内容。对此属性的修改无效，如需刷新属性值，请使用[addEntry()](js-apis-pasteboard.md#addentry14)。 |
+| uri | string | 否 | 否 | URI内容，需符合标准URI格式。对此属性的修改无效，如需刷新属性值，请使用[addEntry()](js-apis-pasteboard.md#addentry14)。 |
+| pixelMap9+ | [image.PixelMap](arkts-apis-image-pixelmap.md) | 否 | 否 | PixelMap内容。对此属性的修改无效，如需刷新属性值，请使用[addEntry()](js-apis-pasteboard.md#addentry14)。 |
 | data9+ | Record<string, ArrayBuffer> | 否 | 否 | 自定义数据内容。对此属性的修改无效。 |
 
 ### toPlainText9+
@@ -696,7 +696,7 @@ console.info(`Succeeded in converting to text. Text: ${text}`);
 
 addEntry(type: string, value: ValueType): void
 
-往一个PasteDataRecord中额外添加一种样式的数据。此方式添加的MIME类型都不是Record的默认类型，粘贴时只能使用[getData](js-apis-pasteboard.md#getdata14)接口读取对应数据。
+往一个PasteDataRecord中额外添加一种样式的数据。此方式添加的MIME类型都不是Record的默认类型，粘贴时只能使用[getData()](js-apis-pasteboard.md#getdata14)接口读取对应数据。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -831,7 +831,7 @@ convertToText(callback: AsyncCallback<string>): void
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[toPlainText](js-apis-pasteboard.md#toplaintext9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[toPlainText()](js-apis-pasteboard.md#toplaintext9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -872,7 +872,7 @@ convertToText(): Promise<string>
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[toPlainText](js-apis-pasteboard.md#toplaintext9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[toPlainText()](js-apis-pasteboard.md#toplaintext9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -1462,7 +1462,7 @@ pasteStart(): void
 
 读取剪贴板数据前，通知剪贴板服务保留跨设备通道。访问剪贴板数据中的跨端文件数据前，通知剪贴板服务保留跨设备链路。跨设备链路用于连接远端设备并提供传输远端设备文件到本端设备的能力，如未调用此方法则跨设备链路将在30秒后自动断开。适用于跨设备粘贴场景。当需要确保跨设备剪贴板数据通道保持连接，以便后续读取远端设备剪贴板数据时使用。
 
-* 必须与[pasteComplete](js-apis-pasteboard.md#pastecomplete12)方法配对使用。
+* 必须与[pasteComplete()](js-apis-pasteboard.md#pastecomplete12)方法配对使用。
 * 调用顺序：先调用pasteStart()通知保留通道，数据处理完成后必须调用pasteComplete()通知完成。
 * 未调用pasteComplete()会导致跨设备通道未正确关闭，影响后续跨设备剪贴板操作。
 
@@ -1525,7 +1525,7 @@ addHtmlRecord(htmlText: string): void
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord](js-apis-pasteboard.md#addrecord9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord()](js-apis-pasteboard.md#addrecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -1551,7 +1551,7 @@ addWantRecord(want: Want): void
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord](js-apis-pasteboard.md#addrecord9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord()](js-apis-pasteboard.md#addrecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -1582,7 +1582,7 @@ addTextRecord(text: string): void
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord](js-apis-pasteboard.md#addrecord9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord()](js-apis-pasteboard.md#addrecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -1607,7 +1607,7 @@ addUriRecord(uri: string): void
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord](js-apis-pasteboard.md#addrecord9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord()](js-apis-pasteboard.md#addrecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -1632,7 +1632,7 @@ getRecordAt(index: number): PasteDataRecord
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[getRecord](js-apis-pasteboard.md#getrecord9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[getRecord()](js-apis-pasteboard.md#getrecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -1671,7 +1671,7 @@ hasMimeType(mimeType: string): boolean
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[hasType](js-apis-pasteboard.md#hastype9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[hasType()](js-apis-pasteboard.md#hastype9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -1710,7 +1710,7 @@ removeRecordAt(index: number): boolean
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[removeRecord](js-apis-pasteboard.md#removerecord9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[removeRecord()](js-apis-pasteboard.md#removerecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -1749,7 +1749,7 @@ replaceRecordAt(index: number, record: PasteDataRecord): boolean
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[replaceRecord](js-apis-pasteboard.md#replacerecord9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[replaceRecord()](js-apis-pasteboard.md#replacerecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -1778,7 +1778,7 @@ let isReplace: boolean = pasteData.replaceRecordAt(0, record);
 
 系统剪贴板对象。
 
-在调用SystemPasteboard的接口前，需要先通过[getSystemPasteboard](js-apis-pasteboard.md#pasteboardgetsystempasteboard)获取系统剪贴板。
+在调用SystemPasteboard的接口前，需要先通过[getSystemPasteboard()](js-apis-pasteboard.md#pasteboardgetsystempasteboard)获取系统剪贴板。
 
 ```ts
 const systemPasteboard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteboard();
@@ -1868,7 +1868,7 @@ systemPasteboard.off('update', listener);
 
 clearData(callback: AsyncCallback<void>): void
 
-清空系统剪贴板内容，使用callback异步回调。调用此方法后，系统将删除剪贴板中的所有数据，触发已注册的'update'监听回调。清空成功后，剪贴板中将没有任何数据，hasData方法将返回false。适用于需要异步清空剪贴板且不阻塞主线程的场景，如UI响应优先的交互流程。与同步接口[clearDataSync](js-apis-pasteboard.md#cleardatasync11)不同，此接口不会阻塞UI线程，更适合在UI交互中使用。
+清空系统剪贴板内容，使用callback异步回调。调用此方法后，系统将删除剪贴板中的所有数据，触发已注册的'update'监听回调。清空成功后，剪贴板中将没有任何数据，hasData方法将返回false。适用于需要异步清空剪贴板且不阻塞主线程的场景，如UI响应优先的交互流程。与同步接口[clearDataSync()](js-apis-pasteboard.md#cleardatasync11)不同，此接口不会阻塞UI线程，更适合在UI交互中使用。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -1936,7 +1936,7 @@ systemPasteboard.clearData().then((data: void) => {
 
 setData(data: PasteData, callback: AsyncCallback<void>): void
 
-将数据写入系统剪贴板，使用callback异步回调。 调用此方法后，系统会将PasteData对象写入到系统剪贴板中。写入成功后，其他应用可以读取该剪贴板数据。写入的数据会替换剪贴板中已有的内容。适用于需要异步写入剪贴板内容的场景，如UI响应优先、避免阻塞主线程。与[setDataSync](js-apis-pasteboard.md#setdatasync11)相比，setData不会阻塞UI线程。
+将数据写入系统剪贴板，使用callback异步回调。 调用此方法后，系统会将PasteData对象写入到系统剪贴板中。写入成功后，其他应用可以读取该剪贴板数据。写入的数据会替换剪贴板中已有的内容。适用于需要异步写入剪贴板内容的场景，如UI响应优先、避免阻塞主线程。与[setDataSync()](js-apis-pasteboard.md#setdatasync11)相比，setData不会阻塞UI线程。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -1980,7 +1980,7 @@ systemPasteboard.setData(pasteData, (err, data) => {
 
 setData(data: PasteData): Promise<void>
 
-将数据写入系统剪贴板，使用Promise异步回调。适用于需要异步写入剪贴板且不阻塞主线程的场景，如UI响应优先的交互流程。与同步接口[setDataSync](js-apis-pasteboard.md#setdatasync11)不同，此接口不会阻塞UI线程，更适合在UI交互中调用。
+将数据写入系统剪贴板，使用Promise异步回调。适用于需要异步写入剪贴板且不阻塞主线程的场景，如UI响应优先的交互流程。与同步接口[setDataSync()](js-apis-pasteboard.md#setdatasync11)不同，此接口不会阻塞UI线程，更适合在UI交互中调用。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -2029,7 +2029,7 @@ systemPasteboard.setData(pasteData).then((data: void) => {
 
 getData(callback: AsyncCallback<PasteData>): void
 
-读取系统剪贴板内容，使用callback异步回调。将剪贴板数据封装为PasteData对象返回。 调用此方法后，系统将从剪贴板服务读取当前内容，通过callback返回PasteData对象。读取成功后，应用可以通过PasteData对象的方法获取具体的数据内容（如文本、HTML、URI等）。适用于需要异步读取剪贴板内容的场景，如UI响应优先、避免阻塞主线程。与[getDataSync](js-apis-pasteboard.md#getdatasync11)相比，getData不会阻塞UI线程，适合处理大量数据或远端数据。
+读取系统剪贴板内容，使用callback异步回调。将剪贴板数据封装为PasteData对象返回。 调用此方法后，系统将从剪贴板服务读取当前内容，通过callback返回PasteData对象。读取成功后，应用可以通过PasteData对象的方法获取具体的数据内容（如文本、HTML、URI等）。适用于需要异步读取剪贴板内容的场景，如UI响应优先、避免阻塞主线程。与[getDataSync()](js-apis-pasteboard.md#getdatasync11)相比，getData不会阻塞UI线程，适合处理大量数据或远端数据。
 
 应用使用自定义控件访问剪贴板内容需[申请访问剪贴板权限](../harmonyos-guides/get-pastedata-permission-guidelines.md)。应用[使用粘贴控件](../harmonyos-guides/pastebutton.md)访问剪贴板内容，无需申请权限。
 
@@ -2147,7 +2147,7 @@ console.info(`Succeeded in checking the remote data. Result: ${result}`);
 
 hasData(callback: AsyncCallback<boolean>): void
 
-判断系统剪贴板中是否有内容，使用callback异步回调。适用于需要异步判断剪贴板是否有内容且不阻塞主线程的场景，如UI响应优先的交互流程。与同步接口[hasDataSync](js-apis-pasteboard.md#hasdatasync11)不同，此接口不会阻塞UI线程，更适合在UI交互中调用。
+判断系统剪贴板中是否有内容，使用callback异步回调。适用于需要异步判断剪贴板是否有内容且不阻塞主线程的场景，如UI响应优先的交互流程。与同步接口[hasDataSync()](js-apis-pasteboard.md#hasdatasync11)不同，此接口不会阻塞UI线程，更适合在UI交互中调用。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -2219,7 +2219,7 @@ clear(callback: AsyncCallback<void>): void
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.clearData](js-apis-pasteboard.md#cleardata9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.clearData()](js-apis-pasteboard.md#cleardata9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -2258,7 +2258,7 @@ clear(): Promise<void>
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.clearData](js-apis-pasteboard.md#cleardata9-1)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.clearData()](js-apis-pasteboard.md#cleardata9-1)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -2289,7 +2289,7 @@ getPasteData(callback: AsyncCallback<PasteData>): void
 
 **说明** 
 
-从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[getData](js-apis-pasteboard.md#getdata9)替代。
+从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[getData()](js-apis-pasteboard.md#getdata9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -2333,7 +2333,7 @@ getPasteData(): Promise<PasteData>
 
 **说明** 
 
-从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[getData](js-apis-pasteboard.md#getdata9-1)替代。
+从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[getData()](js-apis-pasteboard.md#getdata9-1)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -2367,7 +2367,7 @@ hasPasteData(callback: AsyncCallback<boolean>): void
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[hasData](js-apis-pasteboard.md#hasdata9)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[hasData()](js-apis-pasteboard.md#hasdata9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -2408,7 +2408,7 @@ hasPasteData(): Promise<boolean>
 
 **说明** 
 
-从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[hasData](js-apis-pasteboard.md#hasdata9-1)替代。
+从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[hasData()](js-apis-pasteboard.md#hasdata9-1)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -2439,7 +2439,7 @@ setPasteData(data: PasteData, callback: AsyncCallback<void>): void
 
 **说明** 
 
-从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[setData](js-apis-pasteboard.md#setdata9)替代。
+从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[setData()](js-apis-pasteboard.md#setdata9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -2480,7 +2480,7 @@ setPasteData(data: PasteData): Promise<void>
 
 **说明** 
 
-从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[setData](js-apis-pasteboard.md#setdata9-1)替代。
+从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[setData()](js-apis-pasteboard.md#setdata9-1)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -2659,7 +2659,7 @@ try {
 
 getDataSync(): PasteData
 
-读取系统剪贴板内容，此接口为同步接口。适用于应用需要在关键业务流程中同步获取剪贴板数据，或需要立即处理剪贴板内容的场景。避免在UI线程调用此接口，以免阻塞界面；处理大量数据或远端数据时，建议使用异步接口[getData](js-apis-pasteboard.md#getdata9)。
+读取系统剪贴板内容，此接口为同步接口。适用于应用需要在关键业务流程中同步获取剪贴板数据，或需要立即处理剪贴板内容的场景。避免在UI线程调用此接口，以免阻塞界面；处理大量数据或远端数据时，建议使用异步接口[getData()](js-apis-pasteboard.md#getdata9)。
 
 应用使用自定义控件访问剪贴板内容需[申请访问剪贴板权限](../harmonyos-guides/get-pastedata-permission-guidelines.md)。应用[使用粘贴控件](../harmonyos-guides/pastebutton.md)访问剪贴板内容，无需申请权限。
 
@@ -2774,7 +2774,7 @@ try {
 
 getUnifiedData(): Promise<unifiedDataChannel.UnifiedData>
 
-读取系统剪贴板内容，使用Promise异步回调。适用于需要使用标准化数据结构[UnifiedData](js-apis-data-unifieddatachannel.md#unifieddata)进行跨应用数据交换的场景。当应用需要与其他支持UnifiedData的应用进行数据共享，或需要处理复杂的多类型数据时，使用本接口。与[getData](js-apis-pasteboard.md#getdata9)相比，getUnifiedData提供了更标准化的数据格式。
+读取系统剪贴板内容，使用Promise异步回调。适用于需要使用标准化数据结构[UnifiedData](js-apis-data-unifieddatachannel.md#unifieddata)进行跨应用数据交换的场景。当应用需要与其他支持UnifiedData的应用进行数据共享，或需要处理复杂的多类型数据时，使用本接口。与[getData()](js-apis-pasteboard.md#getdata9)相比，getUnifiedData提供了更标准化的数据格式。
 
 应用使用自定义控件访问剪贴板内容需[申请访问剪贴板权限](../harmonyos-guides/get-pastedata-permission-guidelines.md)。应用[使用粘贴控件](../harmonyos-guides/pastebutton.md)访问剪贴板内容，无需申请权限。
 
@@ -2866,7 +2866,7 @@ try {
 
 setUnifiedData(data: unifiedDataChannel.UnifiedData): Promise<void>
 
-将数据写入系统剪贴板，使用Promise异步回调。适用于需要异步写入剪贴板且不阻塞主线程的场景，如UI响应优先的交互流程。与同步接口 [setUnifiedDataSync](js-apis-pasteboard.md#setunifieddatasync12)不同，此接口不会阻塞UI线程，更适合在UI交互中调用。
+将数据写入系统剪贴板，使用Promise异步回调。适用于需要异步写入剪贴板且不阻塞主线程的场景，如UI响应优先的交互流程。与同步接口 [setUnifiedDataSync()](js-apis-pasteboard.md#setunifieddatasync12)不同，此接口不会阻塞UI线程，更适合在UI交互中调用。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -3235,7 +3235,7 @@ getChangeCount(): number
 
 执行成功时返回剪贴板内容的变化次数，否则返回0。
 
-当剪贴板内容过期或调用[clearDataSync](js-apis-pasteboard.md#cleardatasync11)等接口导致剪贴板内容为空时，内容变化次数不会因此改变。
+当剪贴板内容过期或调用[clearDataSync()](js-apis-pasteboard.md#cleardatasync11)等接口导致剪贴板内容为空时，内容变化次数不会因此改变。
 
 系统重启或剪贴板服务异常重启时，剪贴板内容变化次数重新从0开始计数。对同一内容连续多次复制会被记录为多次更改，每次复制均会导致内容变化次数增加。
 
@@ -3277,7 +3277,7 @@ onRemoteUpdate(callback: UpdateCallback): void
 
 订阅跨设备剪贴板内容变化事件，当远端设备系统剪贴板中内容变化时触发用户程序的回调。
 
-* 订阅后必须在不再需要监听时调用[offRemoteUpdate](js-apis-pasteboard.md#offremoteupdatecallback-updatecallback22)取消订阅。
+* 订阅后必须在不再需要监听时调用[offRemoteUpdate()](js-apis-pasteboard.md#offremoteupdatecallback-updatecallback22)取消订阅。
 * 未取消订阅会导致回调函数持续监听远端变化，造成内存泄漏。
 * 建议在组件/页面销毁时取消订阅。
 

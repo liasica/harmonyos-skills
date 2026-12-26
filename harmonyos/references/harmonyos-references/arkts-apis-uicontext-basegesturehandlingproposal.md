@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (BaseGestureHandlingProposal)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (BaseGestureHandlingProposal)
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:01+08:00
+scraped_at: 2026-12-27T07:30:21+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:708da7a0968ffe75f8956530af613b869458c1a1e41e124093f68e4777e1b80a
+content_hash: sha256:daba9fd9c65cd6c1b6bd13cbe2a10e1ec209222f008d01f6472165522551c905
 ---
 
 智慧手势处理基类。当通过[registerMonitor](arkts-apis-uicontext-smartgesturecontroller.md#registermonitor)接口动态自定义智慧手势行为时，其回调参数类型为具体的子类类型实例。
@@ -79,4 +79,4 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/QQhYA8P4SHqsUXJ1rUKccw/zh-cn_image_0000002812586608.png?HW-CC-KV=V1&HW-CC-Date=20261225T000201Z&HW-CC-Expire=31536000000&HW-CC-Sign=2568B1C1E06818D5E26AC1C2BD907BA48A910FA546EA8E5A7A1E888ECEE6FD6B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/5png5YT3QOWp1ifkIW4sKw/zh-cn_image_0000002815579590.png?HW-CC-KV=V1&HW-CC-Date=20261226T233020Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AF9650EE6CBB882DE671B233FFDC2B63FE51D7698BCF7378B5F4E0101E7CC29)

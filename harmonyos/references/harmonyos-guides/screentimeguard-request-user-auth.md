@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/screentimegua
 title: 请求用户授权
 breadcrumb: 指南 > 应用服务 > Screen Time Guard Kit（屏幕时间守护服务） > 用户授权管理 > 请求用户授权
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:42+08:00
+scraped_at: 2026-12-27T07:29:09+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:4ab267e74f082b05f52bd412078b21edc7067810dd5faa47c7bc0fbb4dbca584
+content_hash: sha256:201aeca76db707948f0b56d6c37e18646b29e3fb5f41f725deb82fe9eaa22b39
 ---
 
 ## 场景介绍
@@ -14,11 +14,11 @@ Screen Time Guard Kit支持对用户设备的时间管理和应用限制，因�
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/qMl__QGNSMyI-t8ckV_KMg/zh-cn_image_0000002812586308.png?HW-CC-KV=V1&HW-CC-Date=20261225T000042Z&HW-CC-Expire=31536000000&HW-CC-Sign=116D499CE33EB896467A1423102265EF6DB24B58331A61DC4412B0BED4002AFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/sdsvHRLwRl6TKAe7bnt9tw/zh-cn_image_0000002815579290.png?HW-CC-KV=V1&HW-CC-Date=20261226T232909Z&HW-CC-Expire=31536000000&HW-CC-Sign=341F8D5A13921FCFA9EEB62034702B450E8479A6568E64D446674D1032167295)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/_UlBaWMyQwmU0OlmnaNzHQ/zh-cn_image_0000002812746312.png?HW-CC-KV=V1&HW-CC-Date=20261225T000042Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D2555930B0997A86142B01D149E09176E71F0E1C385581FD20F5967894FFEBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/VP7itv9USse7NcWr0IW-EA/zh-cn_image_0000002843859033.png?HW-CC-KV=V1&HW-CC-Date=20261226T232909Z&HW-CC-Expire=31536000000&HW-CC-Sign=38CDE24642826477913D4D6ECDFD562985B3CF59681E9A9CC2E8BA651799F9E4)
 
 流程说明：
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: ArcAlphabetIndexer
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 信息展示 > ArcAlphabetIndexer
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:23+08:00
+scraped_at: 2026-12-27T07:30:38+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:9d55c717c36e280f137ee05f6c85171ff910357b67e0b20d9b705c47b2ecadf3
+content_hash: sha256:edc2f93cde116f8461d177e735f3ef57b7677fd762b232060a89019ab393bf7d
 ---
 
 弧形索引条是一种弧形的、可按字母顺序排序进行快速定位的组件，可以与容器组件联动，按逻辑结构快速定位至容器显示区域。
@@ -426,7 +426,7 @@ struct ArcListAndIndexer {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/r6d34dF4TTG2PW4zyjoXGA/zh-cn_image_0000002812587186.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000221Z&HW-CC-Expire=31536000000&HW-CC-Sign=4337EA742265DA9B174AF3E61DEAE905AEFB484FE8F49D500D4B3C7E32E49FBB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/xSDkjaMnQhOd2qJ8_im75g/zh-cn_image_0000002815580156.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233038Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8B259E3B6416F3FB5FEBAAC1C3BCDFA69843C73052CF828A8FA3331A46C54ED "单击放大")
 
 ### 示例2（设置弹窗显示）
 
@@ -524,4 +524,4 @@ struct ArcListAndIndexer {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/sm61PbgPSn23QHQuJAROUQ/zh-cn_image_0000002812747190.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000221Z&HW-CC-Expire=31536000000&HW-CC-Sign=D718569F6CB1126AA68FD0AD58905E3D8D0726D213B7FFB0469F459D072904FA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/CVl0sLmoTXefhF0RDHFStQ/zh-cn_image_0000002843859899.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233038Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3C529C17C146CFCA687FBA97239325B623F54BE8BA372F4E617ADF2AA6B8DD0 "单击放大")

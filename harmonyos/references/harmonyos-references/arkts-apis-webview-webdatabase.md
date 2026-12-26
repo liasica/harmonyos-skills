@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (WebDataBase)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (WebDataBase)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:17+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:8b933ddf5cbeaeb781bfa56f0ecf14ecd1be15a6b8a70ec16d5182b46742ae61
+scraped_at: 2026-12-27T07:31:09+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:5ead022370a8007ab5a2821829b4d6f84a6c8add62a2aef539245e155bb3d75c
 ---
 
 Web组件数据库管理对象。
@@ -43,10 +43,10 @@ WebDataBase采用静态类设计：
 import { webview } from '@kit.ArkWeb';
 
 // 保存HTTP身份验证凭据
-webview.WebDataBase.saveHttpAuthCredentials('www.example.com', 'protected', 'username', 'password');
+webview.WebDataBase.saveHttpAuthCredentials('www.example.com', 'login', 'username', 'password');
 
 // 检索凭据
-let credentials = webview.WebDataBase.getHttpAuthCredentials('www.example.com', 'protected');
+let credentials = webview.WebDataBase.getHttpAuthCredentials('www.example.com', 'login');
 
 // 检查是否存在凭据
 let exists = webview.WebDataBase.existHttpAuthCredentials();
@@ -95,7 +95,7 @@ static getHttpAuthCredentials(host: string, realm: string): Array<string>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
 
 **示例：**
 
@@ -108,8 +108,10 @@ import { BusinessError } from '@kit.BasicServicesKit';
 @Component
 struct WebComponent {
   controller: webview.WebviewController = new webview.WebviewController();
-  host: string = 'www.spincast.org';
-  realm: string = 'protected example';
+  // 主机地址，不含协议与端口，需与服务器WWW-Authenticate响应头中的值保持一致
+  host: string = 'www.example.com';
+  // 认证域，由服务器WWW-Authenticate响应头返回
+  realm: string = 'login';
   usernamePassword: string[] = [];
 
   build() {
@@ -152,7 +154,7 @@ static saveHttpAuthCredentials(host: string, realm: string, username: string, pa
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
 
 **示例：**
 
@@ -165,15 +167,17 @@ import { BusinessError } from '@kit.BasicServicesKit';
 @Component
 struct WebComponent {
   controller: webview.WebviewController = new webview.WebviewController();
-  host: string = 'www.spincast.org';
-  realm: string = 'protected example';
+  // 主机地址，不含协议与端口，需与服务器WWW-Authenticate响应头中的值保持一致
+  host: string = 'www.example.com';
+  // 认证域，由服务器WWW-Authenticate响应头返回
+  realm: string = 'login';
 
   build() {
     Column() {
       Button('saveHttpAuthCredentials')
         .onClick(() => {
           try {
-            webview.WebDataBase.saveHttpAuthCredentials(this.host, this.realm, 'Stromgol', 'Laroche');
+            webview.WebDataBase.saveHttpAuthCredentials(this.host, this.realm, 'user', 'password');
           } catch (error) {
             console.error(`ErrorCode: ${(error as BusinessError).code},  Message: ${(error as BusinessError).message}`);
           }

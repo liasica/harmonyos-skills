@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-life
 title: 使用JSVM-API接口进行生命周期相关开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口进行生命周期相关开发
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:49:26+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:dedd6a4a6c7a43362be89e74ac95d60ed6381fddb2990dfd6f0f1f44aa6048d9
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:8d38383db6b65e2d0f4d1427a893d85610c8c41edc81cac97db985838aa731eb
 ---
 
 ## 简介
@@ -14,13 +14,13 @@ content_hash: sha256:dedd6a4a6c7a43362be89e74ac95d60ed6381fddb2990dfd6f0f1f44aa6
 
 JSVM\_Value的生命周期与JavaScript值的生命周期相关。JavaScript值被垃圾回收后，JSVM\_Value将不再有效。避免在JavaScript值不存在时使用JSVM\_Value。
 
-框架层的scope通常用于管理JSVM\_Value的生命周期。在JSVM-API中，可以使用OH\_JSVM\_OpenHandleScope和OH\_JSVM\_CloseHandleScope函数来创建和销毁scope。通过在scope内创建JSVM\_Value，可以确保在scope结束时自动释放JSVM\_Value，避免内存泄漏。
+框架层的scope通常用于管理JSVM\_Value的生命周期。在JSVM-API中，可以使用OH\_JSVM\_OpenHandleScope()和OH\_JSVM\_CloseHandleScope()函数来创建和销毁scope。通过在scope内创建JSVM\_Value，可以确保在scope结束时自动释放JSVM\_Value，避免内存泄漏。
 
 JSVM\_Ref是一个JSVM-API类型，用于管理JSVM\_Value的生命周期。JSVM\_Ref允许您在JSVM\_Value的生命周期内保持对其的引用，即使它已经超出了其原始上下文的范围。这使得您可以在不同的上下文中共享JSVM\_Value，并确保在不再需要时正确释放其内存。
 
-合理使用OH\_JSVM\_OpenHandleScope和OH\_JSVM\_CloseHandleScope管理JSVM\_Value的生命周期，避免发生内存泄漏问题。
+合理使用OH\_JSVM\_OpenHandleScope()和OH\_JSVM\_CloseHandleScope()管理JSVM\_Value的生命周期，避免发生内存泄漏问题。
 
-每个JSVM\_Value属于特定的HandleScope，HandleScope通过OH\_JSVM\_OpenHandleScope和OH\_JSVM\_CloseHandleScope来建立和关闭，HandleScope关闭后，所属的JSVM\_Value就会自动释放。
+每个JSVM\_Value属于特定的HandleScope，HandleScope通过OH\_JSVM\_OpenHandleScope()和OH\_JSVM\_CloseHandleScope()来建立和关闭，HandleScope关闭后，所属的JSVM\_Value就会自动释放。
 
 ## 基本概念
 
@@ -28,7 +28,7 @@ JSVM-API提供了一组功能，使开发人员能够在JSVM-API模块中创建�
 
 * **作用域**：用于创建一个范围，在范围内声明的引用在范围外部将不再生效。JSVM-API提供了创建、关闭普通和可逃逸的作用域的函数。
 * **引用管理**：JSVM-API提供函数来创建、删除和管理对象的引用，以延长对象的生命周期，并避免在使用对象时发生内存泄漏。
-* **可逃逸的作用域**：允许在创建的作用域中声明的对象返回到父作用域，通过OH\_JSVM\_OpenEscapableHandleScope和OH\_JSVM\_CloseEscapableHandleScope进行管理。
+* **可逃逸的作用域**：允许在创建的作用域中声明的对象返回到父作用域，通过OH\_JSVM\_OpenEscapableHandleScope()和OH\_JSVM\_CloseEscapableHandleScope()进行管理。
 * **垃圾回收回调**：允许注册回调函数，以便在JavaScript对象被垃圾回收时执行特定的清理操作。
 
 这些基本概念使开发人员安全且有效地操作JavaScript对象，并确保正确管理对象的生命周期。
@@ -43,19 +43,19 @@ JSVM-API提供了一组功能，使开发人员能够在JSVM-API模块中创建�
 | OH\_JSVM\_CloseEscapableHandleScope | 关闭一个scope，在此scope范围外创建的对象不受父作用域保护。 |
 | OH\_JSVM\_EscapeHandle | 将JavaScript对象的句柄提升到外部作用域，确保在外部作用域中可以持续地使用该对象。 |
 | OH\_JSVM\_CreateReference | 以指定的引用计数为JavaScript对象创建一个新的引用，该引用将指向传入的对象，引用允许在不同的上下文中使用和共享对象，并且可以有效地跟踪对象的生命周期。 |
-| OH\_JSVM\_DeleteReference | 释放由OH\_JSVM\_CreateReference创建的引用，确保对象在不再被使用时能够被正确地释放和回收，避免内存泄漏。 |
-| OH\_JSVM\_ReferenceRef | 增加由OH\_JSVM\_CreateReference创建的引用的引用计数，以确保对象在有引用时不会被提前释放。 |
+| OH\_JSVM\_DeleteReference | 释放由OH\_JSVM\_CreateReference()创建的引用，确保对象在不再被使用时能够被正确地释放和回收，避免内存泄漏。 |
+| OH\_JSVM\_ReferenceRef | 增加由OH\_JSVM\_CreateReference()创建的引用的引用计数，以确保对象在有引用时不会被提前释放。 |
 | OH\_JSVM\_ReferenceUnref | 减少引用计数，用于管理引用计数。 |
-| OH\_JSVM\_GetReferenceValue | 获取由OH\_JSVM\_CreateReference创建的引用所关联的值。 |
-| OH\_JSVM\_AddFinalizer | 为对象添加JSVM\_Finalize回调，以便在JavaScript对象被垃圾回收时调用来释放原生对象。 |
+| OH\_JSVM\_GetReferenceValue | 获取由OH\_JSVM\_CreateReference()创建的引用所关联的值。 |
+| OH\_JSVM\_AddFinalizer | 为对象添加JSVM\_Finalize()回调，以便在JavaScript对象被垃圾回收时调用来释放原生对象。 |
 
 ## 使用示例
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)，本文仅展示接口对应的C++代码。
 
-### OH\_JSVM\_OpenHandleScope、OH\_JSVM\_CloseHandleScope
+### OH\_JSVM\_OpenHandleScope()、OH\_JSVM\_CloseHandleScope()
 
-通过接口OH\_JSVM\_OpenHandleScope创建上下文环境，并使用OH\_JSVM\_CloseHandleScope关闭。这用于管理JavaScript对象的生命周期，确保在JSVM-API模块中正确处理JavaScript对象句柄，避免垃圾回收问题。
+通过接口OH\_JSVM\_OpenHandleScope()创建上下文环境，并使用OH\_JSVM\_CloseHandleScope()关闭。这用于管理JavaScript对象的生命周期，确保在JSVM-API模块中正确处理JavaScript对象句柄，避免垃圾回收问题。
 
 cpp 部分代码：
 
@@ -107,9 +107,9 @@ const char *SRC_CALL_NATIVE = "HandleScopeFor()";
 JSVM HandleScopeFor: success
 ```
 
-### OH\_JSVM\_OpenEscapableHandleScope、OH\_JSVM\_CloseEscapableHandleScope、OH\_JSVM\_EscapeHandle
+### OH\_JSVM\_OpenEscapableHandleScope()、OH\_JSVM\_CloseEscapableHandleScope()、OH\_JSVM\_EscapeHandle()
 
-通过接口 OH\_JSVM\_OpenEscapableHandleScope 创建出一个可逃逸的 handle scope，可将 1 个范围内声明的值返回到父作用域。创建的 scope 需使用 OH\_JSVM\_CloseEscapableHandleScope 进行关闭。OH\_JSVM\_EscapeHandle 将传入的 JavaScript 对象的生命周期提升到其父作用域。
+通过接口 OH\_JSVM\_OpenEscapableHandleScope() 创建出一个可逃逸的 handle scope，可将 1 个范围内声明的值返回到父作用域。创建的 scope 需使用 OH\_JSVM\_CloseEscapableHandleScope() 进行关闭。OH\_JSVM\_EscapeHandle() 将传入的 JavaScript 对象的生命周期提升到其父作用域。
 
 通过上述接口可以更灵活地使用管理传入的 JavaScript 对象，特别是在处理跨作用域的值传递时非常有用。
 
@@ -171,17 +171,17 @@ const char *SRC_CALL_NATIVE = "escapableHandleScopeTest()";
 JSVM EscapableHandleScopeTest: success
 ```
 
-### OH\_JSVM\_CreateReference、OH\_JSVM\_DeleteReference、OH\_JSVM\_GetReferenceValue
+### OH\_JSVM\_CreateReference()、OH\_JSVM\_DeleteReference()、OH\_JSVM\_GetReferenceValue()
 
-1. 调用 OH\_JSVM\_CreateReference 为 JavaScript 变量创建一个引用，以延长其生命周期。
-2. 调用 OH\_JSVM\_GetReferenceValue 获取与引用关联的 JavaScript 变量。
-3. 调用 OH\_JSVM\_DeleteReference 删除传入的引用。
+1. 调用 OH\_JSVM\_CreateReference() 为 JavaScript 变量创建一个引用，以延长其生命周期。
+2. 调用 OH\_JSVM\_GetReferenceValue() 获取与引用关联的 JavaScript 变量。
+3. 调用 OH\_JSVM\_DeleteReference() 删除传入的引用。
 
 调用者需要自己管理引用生命周期，引用有效期间 JavaScript 变量不会被垃圾回收处理。
 
-### OH\_JSVM\_ReferenceRef、OH\_JSVM\_ReferenceUnref
+### OH\_JSVM\_ReferenceRef()、OH\_JSVM\_ReferenceUnref()
 
-增加/减少传入的引用的引用计数，并获取新的计数。当引用计数被置为 0 后，对于可以被设置为弱引用的 JavaScript 类型（对象、函数、外部变量），引用将被置为弱引用，在垃圾回收机制认为必要的时候该变量会被回收，当变量被回收后，调用 OH\_JSVM\_GetReferenceValue 会获得 C NULL；对于不可被置为弱引用的 JavaScript 类型，该引用会被清除，调用 OH\_JSVM\_GetReferenceValue 会获得 C NULL。
+增加/减少传入的引用的引用计数，并获取新的计数。当引用计数被置为 0 后，对于可以被设置为弱引用的 JavaScript 类型（对象、函数、外部变量），引用将被置为弱引用，在垃圾回收机制认为必要的时候该变量会被回收，当变量被回收后，调用 OH\_JSVM\_GetReferenceValue() 会获得 C NULL；对于不可被置为弱引用的 JavaScript 类型，该引用会被清除，调用 OH\_JSVM\_GetReferenceValue() 会获得 C NULL。
 
 cpp 部分代码：
 
@@ -261,11 +261,11 @@ JSVM OH_JSVM_ReferenceUnref, count = 1.
 JSVM UseReference success
 ```
 
-### OH\_JSVM\_AddFinalizer
+### OH\_JSVM\_AddFinalizer()
 
-为 JavaScript 对象添加 JSVM\_Finalize 回调，当 JavaScript 对象被垃圾回收时执行函数回调，该接口通常被用于释放与 JavaScript 对象相关的原生对象。如果传入的参数类型不是 JavaScript 对象，该接口调用失败并返回错误码。
+为 JavaScript 对象添加 JSVM\_Finalize() 回调，当 JavaScript 对象被垃圾回收时执行函数回调，该接口通常被用于释放与 JavaScript 对象相关的原生对象。如果传入的参数类型不是 JavaScript 对象，该接口调用失败并返回错误码。
 
-Finalizer 方法被注册后无法取消，如果在调用 OH\_JSVM\_DestroyEnv 前均未被执行，则在 OH\_JSVM\_DestroyEnv 时执行。
+Finalizer 方法被注册后无法取消，如果在调用 OH\_JSVM\_DestroyEnv() 前均未被执行，则在 OH\_JSVM\_DestroyEnv() 时执行。
 
 cpp 部分代码：
 

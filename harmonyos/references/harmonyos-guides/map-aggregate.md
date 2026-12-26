@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-aggregate
 title: 点聚合
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 在地图上绘制 > 点聚合
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:35+08:00
+scraped_at: 2026-12-27T07:29:02+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:30cb1224080214bec95338d1e14a97f8bb98e49af1e99d54317dfb8421f617c0
+content_hash: sha256:318ff5eb98bd896eade9bdc478203184ccb5bbc8318a3a52c1dc4dd82214e0ee
 ---
 
 ## 场景介绍
@@ -24,7 +24,7 @@ content_hash: sha256:30cb1224080214bec95338d1e14a97f8bb98e49af1e99d54317dfb8421f
 
 5.0.3(15)开始，支持聚合标记点击事件监听功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Uoyt1SkUQ5y3cBED9RtNLA/zh-cn_image_0000002812586174.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=6708B12767FBA83646191D86FBEC5E019E6822CC817FF518351631D686095A12 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/zsiZddm4QRqEdPaCKT1AdA/zh-cn_image_0000002815579156.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232902Z&HW-CC-Expire=31536000000&HW-CC-Sign=90ED3B90217BED32233641236F708B954428229B5D4AB094EAE013B7B990C87F "单击放大")
 
 ## 接口说明
 

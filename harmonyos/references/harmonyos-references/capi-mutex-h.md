@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-mute
 title: mutex.h
 breadcrumb: API参考 > 系统 > 基础功能 > Function Flow Runtime Kit（任务并发调度服务） > C API > 头文件 > mutex.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:27+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:78c30a89f4819fd1f6f2da3d1dfb9e38085106f517fe0ac7cb3a527cfe3037a0
+scraped_at: 2026-12-27T07:32:03+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:3f887ebd6e79bf5b3150174762c662d7ad138f731b28267aa51751830aa3e983
 ---
 
 ## 概述
@@ -28,15 +28,15 @@ content_hash: sha256:78c30a89f4819fd1f6f2da3d1dfb9e38085106f517fe0ac7cb3a527cfe3
 
 | 名称 | 描述 |
 | --- | --- |
-| [FFRT\_C\_API int ffrt\_mutexattr\_init(ffrt\_mutexattr\_t\* attr)](capi-mutex-h.md#ffrt_mutexattr_init) | 初始化mutex属性。初始化成功后，mutex属性被设置为默认值。该mutex属性不再使用时，必须通过[ffrt\_mutexattr\_destroy](capi-mutex-h.md#ffrt_mutexattr_destroy)销毁。 |
+| [FFRT\_C\_API int ffrt\_mutexattr\_init(ffrt\_mutexattr\_t\* attr)](capi-mutex-h.md#ffrt_mutexattr_init) | 初始化mutex属性。初始化成功后，mutex属性被设置为默认值。该mutex属性不再使用时，必须通过[ffrt\_mutexattr\_destroy()](capi-mutex-h.md#ffrt_mutexattr_destroy)销毁。 |
 | [FFRT\_C\_API int ffrt\_mutexattr\_settype(ffrt\_mutexattr\_t\* attr, int type)](capi-mutex-h.md#ffrt_mutexattr_settype) | 设置mutex属性的类型。类型可以是ffrt\_mutex\_normal（普通互斥锁）或ffrt\_mutex\_recursive（递归互斥锁，允许同一任务多次获取该锁）。 |
 | [FFRT\_C\_API int ffrt\_mutexattr\_gettype(ffrt\_mutexattr\_t\* attr, int\* type)](capi-mutex-h.md#ffrt_mutexattr_gettype) | 获取mutex属性的类型。调用成功后，类型值通过出参type返回。 |
-| [FFRT\_C\_API int ffrt\_mutexattr\_destroy(ffrt\_mutexattr\_t\* attr)](capi-mutex-h.md#ffrt_mutexattr_destroy) | 销毁mutex属性。该mutex属性必须已通过[ffrt\_mutexattr\_init](capi-mutex-h.md#ffrt_mutexattr_init)初始化。 |
-| [FFRT\_C\_API int ffrt\_mutex\_init(ffrt\_mutex\_t\* mutex, const ffrt\_mutexattr\_t\* attr)](capi-mutex-h.md#ffrt_mutex_init) | 初始化mutex。该mutex不再使用时，必须通过[ffrt\_mutex\_destroy](capi-mutex-h.md#ffrt_mutex_destroy)销毁。通过attr传入已配置的mutex属性，或传入空指针使用默认值。 |
-| [FFRT\_C\_API int ffrt\_mutex\_lock(ffrt\_mutex\_t\* mutex)](capi-mutex-h.md#ffrt_mutex_lock) | 加锁mutex。若mutex已被其他线程持有，则阻塞当前线程直到mutex可用。成功时，调用线程持有该mutex，直至通过[ffrt\_mutex\_unlock](capi-mutex-h.md#ffrt_mutex_unlock)释放。 |
-| [FFRT\_C\_API int ffrt\_mutex\_unlock(ffrt\_mutex\_t\* mutex)](capi-mutex-h.md#ffrt_mutex_unlock) | 解锁mutex。调用线程必须已持有该mutex，且该锁之前由[ffrt\_mutex\_lock](capi-mutex-h.md#ffrt_mutex_lock)或[ffrt\_mutex\_trylock](capi-mutex-h.md#ffrt_mutex_trylock)获取。 |
-| [FFRT\_C\_API int ffrt\_mutex\_trylock(ffrt\_mutex\_t\* mutex)](capi-mutex-h.md#ffrt_mutex_trylock) | 尝试加锁mutex。该接口为非阻塞操作：若mutex已被其他线程持有，则立即返回错误码。成功时，调用线程持有该mutex，直至通过[ffrt\_mutex\_unlock](capi-mutex-h.md#ffrt_mutex_unlock)释放。 |
-| [FFRT\_C\_API int ffrt\_mutex\_destroy(ffrt\_mutex\_t\* mutex)](capi-mutex-h.md#ffrt_mutex_destroy) | 销毁mutex。调用成功后，mutex占用的资源被释放，该mutex对象不可再使用。该mutex必须已通过[ffrt\_mutex\_init](capi-mutex-h.md#ffrt_mutex_init)初始化，且在调用本接口时不得被任何线程持有。 |
+| [FFRT\_C\_API int ffrt\_mutexattr\_destroy(ffrt\_mutexattr\_t\* attr)](capi-mutex-h.md#ffrt_mutexattr_destroy) | 销毁mutex属性。该mutex属性必须已通过[ffrt\_mutexattr\_init()](capi-mutex-h.md#ffrt_mutexattr_init)初始化。 |
+| [FFRT\_C\_API int ffrt\_mutex\_init(ffrt\_mutex\_t\* mutex, const ffrt\_mutexattr\_t\* attr)](capi-mutex-h.md#ffrt_mutex_init) | 初始化mutex。该mutex不再使用时，必须通过[ffrt\_mutex\_destroy()](capi-mutex-h.md#ffrt_mutex_destroy)销毁。通过attr传入已配置的mutex属性，或传入空指针使用默认值。 |
+| [FFRT\_C\_API int ffrt\_mutex\_lock(ffrt\_mutex\_t\* mutex)](capi-mutex-h.md#ffrt_mutex_lock) | 加锁mutex。若mutex已被其他线程持有，则阻塞当前线程直到mutex可用。成功时，调用线程持有该mutex，直至通过[ffrt\_mutex\_unlock()](capi-mutex-h.md#ffrt_mutex_unlock)释放。 |
+| [FFRT\_C\_API int ffrt\_mutex\_unlock(ffrt\_mutex\_t\* mutex)](capi-mutex-h.md#ffrt_mutex_unlock) | 解锁mutex。调用线程必须已持有该mutex，且该锁之前由[ffrt\_mutex\_lock()](capi-mutex-h.md#ffrt_mutex_lock)或[ffrt\_mutex\_trylock()](capi-mutex-h.md#ffrt_mutex_trylock)获取。 |
+| [FFRT\_C\_API int ffrt\_mutex\_trylock(ffrt\_mutex\_t\* mutex)](capi-mutex-h.md#ffrt_mutex_trylock) | 尝试加锁mutex。该接口为非阻塞操作：若mutex已被其他线程持有，则立即返回错误码。成功时，调用线程持有该mutex，直至通过[ffrt\_mutex\_unlock()](capi-mutex-h.md#ffrt_mutex_unlock)释放。 |
+| [FFRT\_C\_API int ffrt\_mutex\_destroy(ffrt\_mutex\_t\* mutex)](capi-mutex-h.md#ffrt_mutex_destroy) | 销毁mutex。调用成功后，mutex占用的资源被释放，该mutex对象不可再使用。该mutex必须已通过[ffrt\_mutex\_init()](capi-mutex-h.md#ffrt_mutex_init)初始化，且在调用本接口时不得被任何线程持有。 |
 
 ## 函数说明
 
@@ -48,7 +48,7 @@ FFRT_C_API int ffrt_mutexattr_init(ffrt_mutexattr_t* attr)
 
 **描述**
 
-初始化mutex属性。初始化成功后，mutex属性被设置为默认值。该mutex属性不再使用时，必须通过[ffrt\_mutexattr\_destroy](capi-mutex-h.md#ffrt_mutexattr_destroy)销毁。
+初始化mutex属性。初始化成功后，mutex属性被设置为默认值。该mutex属性不再使用时，必须通过[ffrt\_mutexattr\_destroy()](capi-mutex-h.md#ffrt_mutexattr_destroy)销毁。
 
 **起始版本：** 12
 
@@ -126,7 +126,7 @@ FFRT_C_API int ffrt_mutexattr_destroy(ffrt_mutexattr_t* attr)
 
 **描述**
 
-销毁mutex属性。该mutex属性必须已通过[ffrt\_mutexattr\_init](capi-mutex-h.md#ffrt_mutexattr_init)初始化。
+销毁mutex属性。该mutex属性必须已通过[ffrt\_mutexattr\_init()](capi-mutex-h.md#ffrt_mutexattr_init)初始化。
 
 **起始版本：** 12
 
@@ -150,7 +150,7 @@ FFRT_C_API int ffrt_mutex_init(ffrt_mutex_t* mutex, const ffrt_mutexattr_t* attr
 
 **描述**
 
-初始化mutex。该mutex不再使用时，必须通过[ffrt\_mutex\_destroy](capi-mutex-h.md#ffrt_mutex_destroy)销毁。通过attr传入已配置的mutex属性，或传入空指针使用默认值。
+初始化mutex。该mutex不再使用时，必须通过[ffrt\_mutex\_destroy()](capi-mutex-h.md#ffrt_mutex_destroy)销毁。通过attr传入已配置的mutex属性，或传入空指针使用默认值。
 
 **起始版本：** 10
 
@@ -175,7 +175,7 @@ FFRT_C_API int ffrt_mutex_lock(ffrt_mutex_t* mutex)
 
 **描述**
 
-加锁mutex。若mutex已被其他线程持有，则阻塞当前线程直到mutex可用。成功时，调用线程持有该mutex，直至通过[ffrt\_mutex\_unlock](capi-mutex-h.md#ffrt_mutex_unlock)释放。
+加锁mutex。若mutex已被其他线程持有，则阻塞当前线程直到mutex可用。成功时，调用线程持有该mutex，直至通过[ffrt\_mutex\_unlock()](capi-mutex-h.md#ffrt_mutex_unlock)释放。
 
 **起始版本：** 10
 
@@ -193,7 +193,7 @@ FFRT_C_API int ffrt_mutex_lock(ffrt_mutex_t* mutex)
 
 **参考：**
 
-[ffrt\_mutex\_trylock](capi-mutex-h.md#ffrt_mutex_trylock)
+[ffrt\_mutex\_trylock()](capi-mutex-h.md#ffrt_mutex_trylock)
 
 ### ffrt\_mutex\_unlock()
 
@@ -203,7 +203,7 @@ FFRT_C_API int ffrt_mutex_unlock(ffrt_mutex_t* mutex)
 
 **描述**
 
-解锁mutex。调用线程必须已持有该mutex，且该锁之前由[ffrt\_mutex\_lock](capi-mutex-h.md#ffrt_mutex_lock)或[ffrt\_mutex\_trylock](capi-mutex-h.md#ffrt_mutex_trylock)获取。
+解锁mutex。调用线程必须已持有该mutex，且该锁之前由[ffrt\_mutex\_lock()](capi-mutex-h.md#ffrt_mutex_lock)或[ffrt\_mutex\_trylock()](capi-mutex-h.md#ffrt_mutex_trylock)获取。
 
 **起始版本：** 10
 
@@ -227,7 +227,7 @@ FFRT_C_API int ffrt_mutex_trylock(ffrt_mutex_t* mutex)
 
 **描述**
 
-尝试加锁mutex。该接口为非阻塞操作：若mutex已被其他线程持有，则立即返回错误码。成功时，调用线程持有该mutex，直至通过[ffrt\_mutex\_unlock](capi-mutex-h.md#ffrt_mutex_unlock)释放。
+尝试加锁mutex。该接口为非阻塞操作：若mutex已被其他线程持有，则立即返回错误码。成功时，调用线程持有该mutex，直至通过[ffrt\_mutex\_unlock()](capi-mutex-h.md#ffrt_mutex_unlock)释放。
 
 **起始版本：** 10
 
@@ -245,7 +245,7 @@ FFRT_C_API int ffrt_mutex_trylock(ffrt_mutex_t* mutex)
 
 **参考：**
 
-[ffrt\_mutex\_lock](capi-mutex-h.md#ffrt_mutex_lock)
+[ffrt\_mutex\_lock()](capi-mutex-h.md#ffrt_mutex_lock)
 
 ### ffrt\_mutex\_destroy()
 
@@ -255,7 +255,7 @@ FFRT_C_API int ffrt_mutex_destroy(ffrt_mutex_t* mutex)
 
 **描述**
 
-销毁mutex。调用成功后，mutex占用的资源被释放，该mutex对象不可再使用。该mutex必须已通过[ffrt\_mutex\_init](capi-mutex-h.md#ffrt_mutex_init)初始化，且在调用本接口时不得被任何线程持有。
+销毁mutex。调用成功后，mutex占用的资源被释放，该mutex对象不可再使用。该mutex必须已通过[ffrt\_mutex\_init()](capi-mutex-h.md#ffrt_mutex_init)初始化，且在调用本接口时不得被任何线程持有。
 
 **起始版本：** 10
 

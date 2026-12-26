@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-page-cu
 title: 自定义组件生命周期
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 自定义组件 > 自定义组件生命周期
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:16+08:00
+scraped_at: 2026-12-27T07:27:41+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:257c244de1776b68bd5c20f4f6be1f512ef3ac89cf369b4c0620448f87049641
+content_hash: sha256:f1f8651cdaf9c57d7395a529afed9e96e32cc4af9d4dc69c070547728f0c2ac6
 ---
 
 自定义组件生命周期，即用[@Component](arkts-create-custom-components.md#component)或[@ComponentV2](arkts-create-custom-components.md#componentv2)装饰的自定义组件的生命周期，提供以下生命周期接口：
@@ -20,7 +20,7 @@ content_hash: sha256:257c244de1776b68bd5c20f4f6be1f512ef3ac89cf369b4c0620448f870
 
 自定义组件生命周期流程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/wFEw0gUXTput2gDepmDTRg/zh-cn_image_0000002840624051.png?HW-CC-KV=V1&HW-CC-Date=20261224T235916Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F968561B03BC11742716AA62D7DEF6425AE09044444C212F82046710591D41B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/3Hx55kOVRoyMuFAzhmVZlg/zh-cn_image_0000002815737154.png?HW-CC-KV=V1&HW-CC-Date=20261226T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=13C47BD60868B3B1839AD0C7E7C5A74C33C6E6495CA61F4388D12952B4C60BFF)
 
 根据上面的流程图，接下来从自定义组件的初始创建、重新渲染和删除来详细说明。
 
@@ -126,7 +126,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/gme1q-dVQMK26nSyWxQl6A/zh-cn_image_0000002812584202.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235916Z&HW-CC-Expire=31536000000&HW-CC-Sign=05D697A625FCE507B1087F4A0E15F0B300BCCBCEF9EB602D64A891CAFFF32378)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/c-QmHlEyTeCXs2kG_xgpPw/zh-cn_image_0000002815577184.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=04C5B0EF7F44769485AB08C0AAD098A0C12DCBFA76D2224FDE9F44D9F805D3B1)
 
 以上示例中，Index页面包含两个自定义组件，一个是Parent，一个是Child，Parent及其子组件Child分别声明了各自的自定义组件生命周期函数（aboutToAppear / onDidBuild / aboutToDisappear）。
 
@@ -165,4 +165,4 @@ Child onDidBuild
 
 当showChild为默认值true时，该示例的生命周期流程图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/b8FvRYBwSVC1fc_7xVav8g/zh-cn_image_0000002812744204.png?HW-CC-KV=V1&HW-CC-Date=20261224T235916Z&HW-CC-Expire=31536000000&HW-CC-Sign=E01BE3A87EAA7CFE68451BE8B9F79EC91BBC5FE133898A28658D0406CF6927DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Evg89-b5S4S_ttzvcKujew/zh-cn_image_0000002843856927.png?HW-CC-KV=V1&HW-CC-Date=20261226T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD15D7D1C8EFA53CFFFFF8E7ED602B80395C1F064B31B4B9FEF042A073461CEC)

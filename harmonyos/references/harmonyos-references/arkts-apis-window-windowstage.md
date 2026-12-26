@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (WindowStage)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > 窗口管理 > @ohos.window (窗口) > Interface (WindowStage)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:19+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:53cec0d630b0c7ed094dcb65a185ff28894305f9330dcac1f47aa01b2dd0bfe4
+scraped_at: 2026-12-27T07:30:26+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:d336ce99c9332a206a1a05ae5044a0365e93f8761b525835266e9ce1db0bcf1b
 ---
 
 **说明** 
@@ -157,6 +157,10 @@ getMainWindowSync(): Window
 
 调用该接口前，建议先通过[loadContent](arkts-apis-window-windowstage.md#loadcontent9)方法或者[setUIContent](arkts-apis-window-window.md#setuicontent9-1)方法完成页面加载。
 
+**说明** 
+
+抛出1300002错误码时，表示主窗口未创建或已销毁（窗口状态异常），应停止使用该主窗口。
+
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 **系统能力：** SystemCapability.WindowManager.WindowManager.Core
@@ -261,7 +265,7 @@ export default class EntryAbility extends UIAbility {
         windowClass = data;
         console.info(`Succeeded in creating the subwindow. Data: ${JSON.stringify(data)}`);
         if (!windowClass) {
-          console.info('Failed to create the subwindow. Cause: windowClass is null');
+          console.error('Failed to create the subwindow. Cause: windowClass is null');
         }
         else {
           windowClass.resize(500, 1000);

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-previe
 title: 相机预览花屏解决方案
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 相机预览花屏解决方案
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:11+08:00
+scraped_at: 2026-12-27T07:28:37+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:d1d22da2a117a6b7b8e48d497d185a3b9521151893de448141eed7d1784d11e2
+content_hash: sha256:d1ec65461aeeb5eb4000f0ba0fd0404283a77c4f4e5e99bcce6c1b8f6041c6f1
 ---
 
 ## 概述
@@ -26,7 +26,7 @@ stride在不同的平台底层上报的值不同，开发者需根据实际业�
 
 **图 1** 需正确处理stride
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/MtpLte5eSZ29OC5XqR8r3g/zh-cn_image_0000002812745656.png?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=858FEC8F9037FE775F840A13B1707E245E37A3652E3E5A698914066E703A544D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/c8dpdtT5QIWiNFieRIXy1A/zh-cn_image_0000002815738606.png?HW-CC-KV=V1&HW-CC-Date=20261226T232836Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7752D21B8315F91F14C74DD343FD38B59A8B551BFD4D81152979F0D02872AD1)
 
 如果开发者根据width和height数据去处理像素数据，即把0x00-0x09地址的数据当做像素去处理，就会出现解析了错误的像素数据的问题，并且使用了无效的像素0x03，0x07，会导致图片无法正常显示导致“相机花屏”现象。因此，要根据stride值处理预览数据流，去除无效的像素后送显，才能获取正确的预览流图像。
 

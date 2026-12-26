@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pdf-add-heade
 title: 添加、删除页眉页脚
 breadcrumb: 指南 > 应用服务 > PDF Kit（PDF服务） > pdfService能力 > 添加、删除页眉页脚
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:39+08:00
+scraped_at: 2026-12-27T07:29:05+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:331aa6a5c831c9b27171bc59889133dccf6b4b97ca4f4720d1e6a5cd7f05fcf9
+content_hash: sha256:1ed6de3fdea958daa75ccd9dccfcaf429c66aac6104af3891e9c663d48eb8490
 ---
 
 PDF Kit支持对指定页面添加、删除页眉页脚。页眉页脚信息包含文字、日期和页码等相关内容，并可设置字体大小、颜色和间距等相关样式，具体属性参考[HeaderFooterInfo](../harmonyos-references/pdf-arkts-pdfservice.md#headerfooterinfo)。如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/5ubtAkpvQFuCAnFcAhiQEg/zh-cn_image_0000002812586240.png?HW-CC-KV=V1&HW-CC-Date=20261225T000039Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C1D4FFCEE2CF8AB57276ABB32C9429AF3CE6047A9FDDB184090DB0BBF7C24ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/2H796MLRSL2BNMEZtq1rsw/zh-cn_image_0000002815579222.png?HW-CC-KV=V1&HW-CC-Date=20261226T232905Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFD519299C8DB6045A6B52071707933B6F27A8A776724A83A9D8EAD14BD5AF48)
 
 ## 接口说明
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-particl
 title: 粒子动画
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 粒子动画
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:24+08:00
-doc_updated_at: 2026-03-09
-content_hash: sha256:560c953924b0f30e2ea93ba4de9feff811e58745dff0cfade5455e87ee4ac2d0
+scraped_at: 2026-12-27T07:27:48+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:70f2c3bfdb55f75b6fa91b63a8d2ae310ab456f48137abbd7aa023db77a405fb
 ---
 
 [粒子动画](../harmonyos-references/ts-particle-animation.md)是通过在限定区域内随机生成大量粒子的运动，进而组合成的动画效果，通过Particle组件来实现。动画的基本构成元素为单个粒子，这些粒子可以表现为圆点或图片等形式。开发者能够通过对粒子在颜色、透明度、大小、速度、加速度、自旋角度等多个维度上的动态变化做动画，以营造特定的氛围，例如模拟下雪场景时，飘舞的雪花实际上是由一个个雪花粒子的动画效果所构成。
@@ -42,7 +42,7 @@ struct ParticleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Bdq2YQQyTD211NL-qQH10w/zh-cn_image_0000002812744880.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=678DD0356A321B3A3FA80572623A32AD0A5C253701B4FAD08E865019EAD91EC2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/AZDrE-SJRqK5diEpDacMsw/zh-cn_image_0000002815737832.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F06D155D6E1652E122B36CF0842D0C184351F4E88D5298085473E73DBCC205D)
 
 ## 实现粒子发射器
 
@@ -63,7 +63,7 @@ Particle(...).width(300).height(300).emitter(this.emitterProperties) // 动态�
 // ...
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Jt1KZlE8RNC-89ZVMxRvYg/zh-cn_image_0000002840744725.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA75CA2DCE631116056BB62CCACED936BC369C6F90F395BAA923DE01F4DDF83A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/DssHHyWeT_GJDeUI69GLQw/zh-cn_image_0000002815577862.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=102BDE71CC58370E0623972FB3288CCED30BE98EAB1093F334B5D993082BD8A3)
 
 ## 设置粒子颜色
 
@@ -78,11 +78,11 @@ color: {
 // ...
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/uYF-SNv7SxSgNi67JnsPgw/zh-cn_image_0000002840624733.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B969BC8E6C6884CB2BEFB7DC6943226CE537023ED326CEC4EAB8718F544166F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/J6fnwe0PQkCmVExOSwIkzQ/zh-cn_image_0000002843857605.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DC791E6525C67C918E3F36D22F3D670EFD1E7DBD0A7306E826EE1E0178C493B)
 
 ## 粒子的生命周期
 
-粒子的生命周期（Lifecycle）是粒子从生成至消亡的整个过程，用于确定粒子的存活时间长度。粒子的生命周期可通过设置[EmitterParticleOptions](../harmonyos-references/ts-particle-animation.md#emitterparticleoptions18)的lifetime和lifetimeRange属性来指定。
+从API版本18开始，支持设置粒子的生命周期。粒子的生命周期（Lifecycle）是粒子从生成至消亡的整个过程，用于确定粒子的存活时间长度。粒子的生命周期可通过设置[EmitterParticleOptions](../harmonyos-references/ts-particle-animation.md#emitterparticleoptions18)的lifetime和lifetimeRange属性来指定。
 
 ```ts
 // ...
@@ -102,7 +102,7 @@ color: {
 // ...
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/MLFFHGjDRMqkhq3b9T25mQ/zh-cn_image_0000002812584880.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=D16B49EE4BF5FAEBAE17B1B8146AC24253217AABF6E357F892255DBEF768146F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/Hnju-gMiTb-PF-PSsQ6zxA/zh-cn_image_0000002843777623.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=4734120E801192A7776377F76D044E69221D8977C70A12B5D5EF3A46FD946863)
 
 ## 设置粒子扰动场
 
@@ -157,4 +157,4 @@ Particle({ particles: [
 // ...
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/BHDb006aSVWkInnZWeGKvw/zh-cn_image_0000002812744882.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=218173DA6B967DCEE6CC6FAAF0A96C1F0DD817C8A4D88408E19E64033CFEE81B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/WHCcHjH9SoubX4M4yqR-9Q/zh-cn_image_0000002815737834.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EBDBE04B576C43BCF92B2DA33469DC4DD0AC3B981844FC81EFADEE3FD47B4FA)

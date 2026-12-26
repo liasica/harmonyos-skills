@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bytecode-obfu
 title: ArkGuard字节码混淆开启指南
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard字节码混淆工具 > ArkGuard字节码混淆开启指南
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:16+08:00
+scraped_at: 2026-12-27T07:27:40+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:9be99bef383926e2b7bd2c109a8f3c3960a766ef6f16811fd3f6c14c4ae4327e
+content_hash: sha256:23bab82d556868fd302c7f85d9b27b4477fa44d3a6c950ed0aa17fa6cc0e582d
 ---
 
 **注意** 
@@ -181,7 +181,7 @@ content_hash: sha256:9be99bef383926e2b7bd2c109a8f3c3960a766ef6f16811fd3f6c14c4ae
 * origin目录：混淆前的modules.abc文件。
 * 配置信息文件：config.json，该文件记录了混淆的配置项和白名单列表。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/rOCY6riNR3if_YZ4KfGIZA/zh-cn_image_0000002840744037.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=38CAC80DE84CFA7E8892A8B6C4BAE7A53A70E7906F531E1D9B1ED0A7C1ABA416)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/lmsAYa6EQKmpvsjff3MMag/zh-cn_image_0000002843776935.png?HW-CC-KV=V1&HW-CC-Date=20261226T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EC972D120D2330CE636DB3CA73BC85F82A2FD4DF907970C34B5BEF6A2D40853)
 
 ## 报错栈还原
 
@@ -189,4 +189,4 @@ content_hash: sha256:9be99bef383926e2b7bd2c109a8f3c3960a766ef6f16811fd3f6c14c4ae
 
 反混淆工具需要使用应用编译过程中生成的sourceMaps.json文件以及混淆名称映射文件nameCache.json文件，因此请本地备份它们；为方便问题定位，建议备份release目录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/tzUV1C_VSQGMnUWe980aSg/zh-cn_image_0000002840624043.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=60B737EB063716300C7AA70CE2B39549E2E0211C271BABF0FAD247C53875DAD3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/BZYXlsLLQEem5cfvwDHvDA/zh-cn_image_0000002815737146.png?HW-CC-KV=V1&HW-CC-Date=20261226T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F3A0F4C4C59B3DB6BA82BDD41EC1B31506409309182E7BCAEAF72A0736867F5)

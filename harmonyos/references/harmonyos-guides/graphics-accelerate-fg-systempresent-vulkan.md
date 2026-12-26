@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: Vulkan平台
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏渲染加速服务 > 超帧功能开发 > 系统送显模式 > Vulkan平台
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:20+08:00
+scraped_at: 2026-12-27T07:28:46+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:d8c017258d559fd672d57c10d152259703563af779c28620a90ca56880ac4809
+content_hash: sha256:57204e52003f56d27a4fdffb6bf4201f5d6c523dd4374d7c3f56eb5d8093f93a
 ---
 
 ## 业务流程
 
 基于Vulkan图形API平台，系统送显模式的主要业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/FmkDx6EhSviMj-4tcveusQ/zh-cn_image_0000002812585820.png?HW-CC-KV=V1&HW-CC-Date=20261225T000020Z&HW-CC-Expire=31536000000&HW-CC-Sign=A32B6BA5FC10739A6E50AF99A36CEDA234BE8B337F269F314E1942841A2F2425)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/hamltuK1QJGWCl2kWGc6Xg/zh-cn_image_0000002843778565.png?HW-CC-KV=V1&HW-CC-Date=20261226T232846Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6620EB3549A207BA162D438F7D4E5F5A12C05A7FA56067B613271AAE0A2A461)
 
 1. 用户进入超帧适用的游戏场景。
 2. 游戏应用调用[HMS\_FG\_CreateContext\_VK](../harmonyos-references/_graphics_accelerate.md#hms_fg_createcontext_vk)接口创建超帧上下文实例。如超帧上下文实例创建失败，则无需在步骤6提供当前帧信息，只需逐帧对场景进行渲染送显即可。

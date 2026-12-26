@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-c-fa
 title: 人脸跟踪（C/C++）
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 人脸识别与跟踪 > 人脸跟踪（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:21+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:269d449c8cebb1f5737e8cbdc1f5b5d691f9182ad47779b343cecdba27713717
+scraped_at: 2026-12-27T07:28:44+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:b7f266a527e15b446c6eeed079cf49824c6b3a9673d7b53193fb00760d787c3b
 ---
 
 ## 约束与限制
 
-从6.1.0(23)开始，人脸识别与跟踪能力支持部分Phone、部分Tablet设备、TV设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持人脸识别与跟踪特性（[ARENGINE\_FEATURE\_TYPE\_FACE](../harmonyos-references/arengine-capi-arengine.md#arengine_featuretype)）。
+从API版本6.1.0(23)开始，人脸识别与跟踪能力支持部分Phone、部分Tablet设备、TV设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持人脸识别与跟踪特性（[ARENGINE\_FEATURE\_TYPE\_FACE](../harmonyos-references/arengine-capi-arengine.md#arengine_featuretype)）。
 
 ## 接口说明
 

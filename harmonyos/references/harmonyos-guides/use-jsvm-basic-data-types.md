@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-basi
 title: 使用JSVM-API接口创建和获取数值
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口创建和获取数值
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:50+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:9b457b6b1ce5b81e389246584b1206f4892d3d7d599e0095668e5e76ee7132cc
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:a65d90983c94c7d5872202793acba06df369c1a41ea2d2c6aa5470a77158887d
 ---
 
 ## 简介
@@ -37,7 +37,7 @@ content_hash: sha256:9b457b6b1ce5b81e389246584b1206f4892d3d7d599e0095668e5e76ee7
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)，本文仅对接口对应C++相关代码进行展示。
 
-### OH\_JSVM\_GetValueUint32
+### OH\_JSVM\_GetValueUint32()
 
 将JavaScript value转为JSVM模块中的uint32\_t类型数据。
 
@@ -89,7 +89,7 @@ const char* SRC_CALL_NATIVE = R"JS(getValueUint32(123))JS";
 JSVM GetValueUint32 success: 123
 ```
 
-### OH\_JSVM\_GetValueInt32
+### OH\_JSVM\_GetValueInt32()
 
 将JavaScript value转为JSVM模块中的int32\_t类型数据。
 
@@ -140,7 +140,7 @@ const char* SRC_CALL_NATIVE = R"JS(getValueInt32(-123))JS";
 JSVM GetValueInt32 success: -123
 ```
 
-### OH\_JSVM\_GetValueInt64
+### OH\_JSVM\_GetValueInt64()
 
 将JavaScript value转为JSVM模块中的int64\_t类型数据。
 
@@ -150,6 +150,7 @@ cpp部分代码：
 #include "napi/native_api.h"
 #include "ark_runtime/jsvm.h"
 #include "hilog/log.h"
+
 // ...
 
 // OH_JSVM_GetValueInt64的样例方法
@@ -165,7 +166,7 @@ static JSVM_Value GetValueInt64(JSVM_Env env, JSVM_CallbackInfo info)
     if (status != JSVM_OK) {
         OH_LOG_ERROR(LOG_APP, "JSVM GetValueInt64 fail");
     } else {
-        OH_LOG_INFO(LOG_APP, "JSVM GetValueInt64 success: %{public}d", result64);
+        OH_LOG_INFO(LOG_APP, "JSVM GetValueInt64 success: %{public}lld", result64);
     }
     return args[0];
 }
@@ -190,7 +191,7 @@ const char* SRC_CALL_NATIVE = R"JS(getValueInt64(-123))JS";
 JSVM GetValueInt64 success: -123
 ```
 
-### OH\_JSVM\_GetValueDouble
+### OH\_JSVM\_GetValueDouble()
 
 将JavaScript value转为JSVM模块中的double类型数据。
 
@@ -238,7 +239,7 @@ const char* SRC_CALL_NATIVE = R"JS(getDouble(-110.0456))JS";
 JSVM GetDouble success: -110.045600
 ```
 
-### OH\_JSVM\_CreateInt32
+### OH\_JSVM\_CreateInt32()
 
 根据int32\_t数据创建JavaScript number对象。
 
@@ -287,7 +288,7 @@ const char* SRC_CALL_NATIVE = R"JS(createInt32())JS";
 JSVM CreateInt32 success: -20
 ```
 
-### OH\_JSVM\_CreateUint32
+### OH\_JSVM\_CreateUint32()
 
 根据uint32\_t数据创建JavaScript number对象。
 
@@ -340,7 +341,7 @@ const char* SRC_CALL_NATIVE = R"JS(createUint32())JS";
 JSVM CreateUint32 success: 26
 ```
 
-### OH\_JSVM\_CreateInt64
+### OH\_JSVM\_CreateInt64()
 
 根据int64\_t数据创建JavaScript number对象。如果需要表示JS超大数，建议使用BigInt接口。
 
@@ -350,6 +351,7 @@ cpp部分代码：
 #include "napi/native_api.h"
 #include "ark_runtime/jsvm.h"
 #include "hilog/log.h"
+
 // ...
 
 // OH_JSVM_CreateInt64的样例方法
@@ -366,7 +368,7 @@ static JSVM_Value CreateInt64(JSVM_Env env, JSVM_CallbackInfo info)
     } else {
         int64_t number = 0;
         OH_JSVM_GetValueInt64(env, result, &number);
-        OH_LOG_INFO(LOG_APP, "JSVM CreateInt64 success: %{public}ld", number);
+        OH_LOG_INFO(LOG_APP, "JSVM CreateInt64 success: %{public}lld", number);
     }
     return result;
 }
@@ -391,7 +393,7 @@ const char* SRC_CALL_NATIVE = R"JS(createInt64())JS";
 JSVM CreateInt64 success: 2147483648
 ```
 
-### OH\_JSVM\_CreateDouble
+### OH\_JSVM\_CreateDouble()
 
 根据double数据创建JavaScript number对象。
 

@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-habit
 title: 场景体验
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 习惯推荐方案 > 场景体验
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:49+08:00
+scraped_at: 2026-12-27T07:29:16+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:d1e9c6e59962da938c6997ecbaa60493e710251d9dfc3b871ff377ab37c8a829
+content_hash: sha256:60fe33a4a51a9fd486deae86507d4fcc6643207e17a1197fa31105c17dc35976
 ---
 
 ## 典型场景
 
 当前习惯推荐可在小艺建议入口分发，在不同垂域中，填充功能详细参数或内容的逻辑不同，主要典型场景可分为常用接续、常用复访、常用推新三类。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/jjEXTBRHTU-mfam-2drF8g/zh-cn_image_0000002812586456.png?HW-CC-KV=V1&HW-CC-Date=20261225T000049Z&HW-CC-Expire=31536000000&HW-CC-Sign=119A33613D9A9CA58D9C1A175F8F038541B3B726C181EFD1589EC1885A58504E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/GNRrPbcxS_WYrfGlCYB52A/zh-cn_image_0000002815579438.png?HW-CC-KV=V1&HW-CC-Date=20261226T232916Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6AE66B296AFEA58F141E81A4FAE9A115F53EF0AE02551B7594AD071D4E29F2B)
 
 以常看视频续播为例，系统预测当前用户使用华为视频的播放视频功能概率较高，会选择用户最近观看且还没看完的视频内容来补充功能细节，在小艺建议中以模板卡形式推荐展示，用户点击卡片后，实现一步跳转进应用的视频播放页。
 
@@ -22,4 +22,4 @@ content_hash: sha256:d1e9c6e59962da938c6997ecbaa60493e710251d9dfc3b871ff377ab37c
 
 以下为播放歌曲-习惯推荐的卡片示例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/TKDPvofZSUC6KsqgzIurPw/zh-cn_image_0000002812746462.png?HW-CC-KV=V1&HW-CC-Date=20261225T000049Z&HW-CC-Expire=31536000000&HW-CC-Sign=C50252436213E423043482FD0794AD71A610DF064E6C005D3AE28673CC266E90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/od1pvgygQDeeHBi2Nu2FpA/zh-cn_image_0000002843859181.png?HW-CC-KV=V1&HW-CC-Date=20261226T232916Z&HW-CC-Expire=31536000000&HW-CC-Sign=05C8E66D536074E57805A55245878CE0F7C7141161EA695171F6899AE4046E78)

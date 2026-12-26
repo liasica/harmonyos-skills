@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-use-anima
 title: 使用动画开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (基于NDK构建UI) > 使用动画 > 使用动画开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:26+08:00
+scraped_at: 2026-12-27T07:27:51+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:6716bb6c73ccb40d2b992074fa33d25d7210ad5216759e381bb84c0546fee50c
+content_hash: sha256:e43673c6c7f6b68b98875a0472fb7ed3295167e295e734d42ffb7c8ab2973786
 ---
 
 本篇中的所有示例仅提供核心接口的调用方法，完整的示例工程请参考[AnimationNDK](https://gitcode.com/openharmony/applications_app_samples/tree/master/code/DocsSample/ArkUISample/AnimationNDK)。
@@ -120,7 +120,7 @@ content_hash: sha256:6716bb6c73ccb40d2b992074fa33d25d7210ad5216759e381bb84c0546f
    animateApi->animateTo(context, option, update, completeCallback);
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/s-AcqucfR2ybI6llYDZ40Q/zh-cn_image_0000002840744831.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235926Z&HW-CC-Expire=31536000000&HW-CC-Sign=D735A953C3C5ED8F767CFD12A1CE2C6F67344693F948CA4D752DFE9061094F74)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/i2c6os_OR7Wqgp6WqfUvWQ/zh-cn_image_0000002815577968.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=799A2222A465512278FEDEA9D552D1BBF73D3BB318AF47F40D9CD441609F70B6)
 
 ## 组件出现/消失转场
 
@@ -258,7 +258,7 @@ content_hash: sha256:6716bb6c73ccb40d2b992074fa33d25d7210ad5216759e381bb84c0546f
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/PJRhDl8_Tlu3sbMMu-jHQg/zh-cn_image_0000002840624839.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235926Z&HW-CC-Expire=31536000000&HW-CC-Sign=D954FCB99A996678E438520417A0E54471C649BFE585E8FF81AF0164B85D22A9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/FnEIZ3BKRyO1zp7tn1ey_g/zh-cn_image_0000002843857711.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=209DA0EFA7612A2941B4CE6AA7387E2FA62B67E91A6CC190CB81701A3DA08461)
 
 ## 一镜到底转场
 
@@ -406,7 +406,7 @@ content_hash: sha256:6716bb6c73ccb40d2b992074fa33d25d7210ad5216759e381bb84c0546f
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/FgAljrzjQbSg0qMll1RSnQ/zh-cn_image_0000002812584986.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235926Z&HW-CC-Expire=31536000000&HW-CC-Sign=37C93A8737C10D27D3FBCB1E54273F71C9A9571923411862746A771AD18236DE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/3fkWj2JyTFOEsm-wjBvclw/zh-cn_image_0000002843777729.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD1BF4661ECDA06FD6A2056A892F7C680A473BA9D7C75B430C5D0ED4FD62459C)
 
 ## 使用关键帧动画
 
@@ -521,7 +521,7 @@ column->AddChild(textNode);
 column->AddChild(button);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/lQsPipLxTPm7L0CoK5Mp7A/zh-cn_image_0000002812744988.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235926Z&HW-CC-Expire=31536000000&HW-CC-Sign=421A61404F2303C277E0E2FA08EF2B1F0A82E75AF293D3C24AA09C488343EC2E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/wfu8Q38KSFGylnjk107mDw/zh-cn_image_0000002815737940.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=422925D100A5D6B893FD9AFC51E6EBE463D56A99FD1AF8258E4D9713CBC81A07)
 
 ## 使用帧动画
 
@@ -739,4 +739,4 @@ std::shared_ptr<ArkUIBaseNode> CreateAnimator()
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/89CJspWqTrqwSnjPz-1aYQ/zh-cn_image_0000002840744833.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235926Z&HW-CC-Expire=31536000000&HW-CC-Sign=24C9AA66B9ABF909733796B466FA5FE8FF10C958E7F226B3F178C358E64D0D78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/DjOu-fVbR7u8XDyCLrHdJg/zh-cn_image_0000002815577970.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCCD4028414A7A1D19BEB87800AD5059E266CE985FF6B430B9FB7CF60D69B46B)

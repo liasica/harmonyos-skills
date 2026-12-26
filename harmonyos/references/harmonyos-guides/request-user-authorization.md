@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/request-user-
 title: 向用户申请授权
 breadcrumb: 指南 > 系统 > 安全 > 程序访问控制 > 应用权限管控 > 申请应用权限 > 向用户申请授权
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:38+08:00
+scraped_at: 2026-12-27T07:28:03+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:b71437189b566f87924daf414777cd4d66c6a7574c4db4fe48ce55ba5cf21d36
+content_hash: sha256:d5dd778056f53918ad373e1501357ad7be0b97ec5c6997b94c3399708926ea6e
 ---
 
 当应用需要访问用户的隐私信息或使用系统能力时，如获取位置信息、访问日历、使用相机拍摄照片或录制视频等，应向用户申请授权。这些权限属于user\_grant权限。
@@ -46,7 +46,7 @@ content_hash: sha256:b71437189b566f87924daf414777cd4d66c6a7574c4db4fe48ce55ba5cf
 
 效果展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/AM5luHyxQi2_Z6yN7RoTNw/zh-cn_image_0000002812745340.png?HW-CC-KV=V1&HW-CC-Date=20261224T235938Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AD008BBFAB63BB879AC54BA9382B24DDD0B50FE2B94725CC4CAE7EABD49EEE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ge7ykGi4S62Sd8KhQdygeQ/zh-cn_image_0000002815738292.png?HW-CC-KV=V1&HW-CC-Date=20261226T232803Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFCE3BF5CF0E5DF0C4AB9165BCDE12125C678D9942F7127C549D14C853831D47)
 
 1. 申请ohos.permission.LOCATION、ohos.permission.APPROXIMATELY\_LOCATION权限，配置方式请参见[声明权限](declare-permissions.md)。
 2. 校验当前是否已经授权。

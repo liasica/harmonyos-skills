@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口进行Well-known symbols相关开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口进行Well-known symbols相关开发
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:05+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:6b48bb438adf1fdd6a3cfbab43a0467ac42843ca91000fe2886e6d7ac932e77e
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:7756fec1c536d84a6145f8a23134881b2e6de96775cf5d70d535334846fa202b
 ---
 
 ## 简介
 
-从API版本18开始，支持通过[OH\_JSVM\_GetSymbolToStringTag](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_getsymboltostringtag)等接口直接获取对应的11个JavaScript内建符号（Well-known symbols）。
+从API版本18开始，支持通过[OH\_JSVM\_GetSymbolToStringTag()](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_getsymboltostringtag)等接口直接获取对应的11个JavaScript内建符号（Well-known symbols）。
 
 ## 基本概念
 
@@ -36,7 +36,7 @@ content_hash: sha256:6b48bb438adf1fdd6a3cfbab43a0467ac42843ca91000fe2886e6d7ac93
 
 参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)中的JSVM-API接口开发流程，本文仅展示接口对应的C++代码。
 
-### 使用接口获取Well-known symbols（以OH\_JSVM\_GetSymbolToStringTag为例）
+### 使用接口获取Well-known symbols（以OH\_JSVM\_GetSymbolToStringTag()为例）
 
 cpp部分代码：
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-set
 title: 设置附带横滑的列表样式
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 列表 > 设置附带横滑的列表样式
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:38+08:00
+scraped_at: 2026-12-27T07:28:03+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:c090b67b55c171fb599d26105b1983d8e8a4c3fada6b77a294aae1b5344872f5
+content_hash: sha256:90b7dc2ee1349a93e25ef43eab3a258299588a42e1d36e398f1114c042870c14
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:c090b67b55c171fb599d26105b1983d8e8a4c3fada6b77a294aae1b5344
 
 应用使用[HdsListItem (列表项)](../harmonyos-references/ui-design-hdslistitem.md)组件实现多设备上的系统列表的横滑动效按钮的内容和样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/Pw-UbKWeR8G4v-PNolpcuw/zh-cn_image_0000002812745334.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235938Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8D73B3AB32B2805BEF512D677AA47EE79B53203029B041945D9CBBB7C42B417)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Nb-b2GKHQsaMJXkH6bkWOg/zh-cn_image_0000002815738286.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232803Z&HW-CC-Expire=31536000000&HW-CC-Sign=42DB77FA8657BBC2E4BFDA17F8505F7E6B784F85CCE9328AF6165572D825B702)
 
 ## 开发步骤
 

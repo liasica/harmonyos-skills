@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-over
 title: AR Engine简介
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > AR Engine简介
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:16+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:4768d9bdf37313450e5c39d586432d69e7ea1b288a5d33022086256efa829110
+scraped_at: 2026-12-27T07:28:42+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:a50122b199175e887e601ea04b62fa365337d141362dd2ad42f07b2bbb504886
 ---
 
 AR Engine（AR引擎服务）是一个用于在HarmonyOS上构建增强现实应用的引擎，提供了运动跟踪、环境跟踪等空间计算能力。
@@ -50,7 +50,7 @@ AR Engine主要包含运动跟踪与平面识别特性、平面语义及物体�
 
 **图1** 重力对齐世界坐标系示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/AGT_jjxtQi-Z4DRrOPOVcQ/zh-cn_image_0000002812585706.png?HW-CC-KV=V1&HW-CC-Date=20261225T000016Z&HW-CC-Expire=31536000000&HW-CC-Sign=1843F1CA4ABEA613013D3289483BBB33915865243DAD6F179EC31794D805FA10)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/iQD6sAFXRi2WDnwYNNPdSQ/zh-cn_image_0000002843778451.png?HW-CC-KV=V1&HW-CC-Date=20261226T232842Z&HW-CC-Expire=31536000000&HW-CC-Sign=B203E97703910FAED8218E029B6D882CF3018312C2DFE7B86F9F04961FA5EAA8)
 
 ### AR Engine重力对齐北向坐标系
 
@@ -62,7 +62,7 @@ AR Engine主要包含运动跟踪与平面识别特性、平面语义及物体�
 
 **图2** 重力对齐北向坐标系示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/svZtMythSPWzgpr2zrmxww/zh-cn_image_0000002812745710.png?HW-CC-KV=V1&HW-CC-Date=20261225T000016Z&HW-CC-Expire=31536000000&HW-CC-Sign=10F97EDF94460D3CCADF2442F5BEAB17CE7DB32B915941763D64176BD00CBABB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/uciqbdXuRzGFzjMw1xM1hg/zh-cn_image_0000002815738660.png?HW-CC-KV=V1&HW-CC-Date=20261226T232842Z&HW-CC-Expire=31536000000&HW-CC-Sign=48ED0301379263229015C47ED2F111E88A59D8FC5F282B6C0B053680A73F8CC7)
 
 ### AGP世界坐标系
 
@@ -73,12 +73,12 @@ AR Engine主要包含运动跟踪与平面识别特性、平面语义及物体�
 
 **图3** AGP世界坐标系示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/5W45yQprRxiferXgfhu37Q/zh-cn_image_0000002840745553.png?HW-CC-KV=V1&HW-CC-Date=20261225T000016Z&HW-CC-Expire=31536000000&HW-CC-Sign=132E7275964DAF01A17EEE458E3773F97A16F37255BB1464D2FED2575374247C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/N-wzwJoiT-6jXXaCbSufTg/zh-cn_image_0000002815578690.png?HW-CC-KV=V1&HW-CC-Date=20261226T232842Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C95325065D69AF8125BB482F45449BD60CF3318B78A5E8F108CC7474524B34E)
 
 ## 约束与限制
 
 * 在调用AR Engine能力前，需要先通过[canIUse](../harmonyos-references/syscap.md#使用caniuse判断syscap是否可调用)查询您的目标设备是否支持SystemCapability.AREngine.Core系统能力。
-* 支持的设备类型：Phone、Tablet。从6.1.0(23)版本开始，新增支持TV。
+* 支持的设备类型：Phone、Tablet。从API版本6.1.0(23)版本开始，新增支持TV。
 * 不同设备支持的特性范围有所差异，可以通过以下方式查询设备是否支持对应的特性：
 
   + 对于C API，使用[HMS\_AREngine\_CheckSupported](../harmonyos-references/arengine-capi-arengine.md#hms_arengine_checksupported)拓展特性查询接口进行查询。

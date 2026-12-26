@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/movingphotovi
 title: 使用MovingPhotoView播放动态照片
 breadcrumb: 指南 > 媒体 > Media Library Kit（媒体文件管理服务） > 动态照片 > 使用MovingPhotoView播放动态照片
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:15+08:00
+scraped_at: 2026-12-27T07:28:41+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:5c40f2f397ccf45260d51bb725a03ca825b0a1c30ba52fa70f9a8d84448ecb3e
+content_hash: sha256:eee57a6932170016d2431c21a5379886db21ad324d9ebe37ca6df4962b00d2ac
 ---
 
 系统提供了MovingPhotoView组件，在一些社交类、图库类应用中，可用于播放动态照片文件。
@@ -128,4 +128,4 @@ content_hash: sha256:5c40f2f397ccf45260d51bb725a03ca825b0a1c30ba52fa70f9a8d84448
 
 ## 效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/qzjWcZpbSQ6SpW4h-udQQg/zh-cn_image_0000002812585698.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000015Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C7B94D0CEB8DA042C2CE18622DAEA2DFFB71F3EC7C7CDF44B6049DD0F2A85B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/nkKLpzgHTy6wME5c7nI2Xg/zh-cn_image_0000002843778443.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232841Z&HW-CC-Expire=31536000000&HW-CC-Sign=15D19AD64D781CA4B9BC9547816000A4EB29B856F18D461CF197104899D972F7)

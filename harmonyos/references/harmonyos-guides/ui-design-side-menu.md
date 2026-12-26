@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-sid
 title: 侧边栏菜单样式
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 侧边栏菜单样式
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:37+08:00
+scraped_at: 2026-12-27T07:28:02+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:b39771f3c929bb908cfa068b65c0617be085fef3874331b2fbbf81e5d58427e0
+content_hash: sha256:63cb7163510e9c28675805569a8b650f6a11b50662597b44a8b272b2d1682eea
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:b39771f3c929bb908cfa068b65c0617be085fef3874331b2fbbf81e5d58
 
 [HdsSideMenu (侧边菜单)](../harmonyos-references/ui-design-hdssidemenu.md)提供一种菜单栏样式组件。设置侧边栏对应的一级菜单和二级菜单，并显示其新消息数量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/GX1iK2zkRPuweo9iKvqZ1g/zh-cn_image_0000002812585324.png?HW-CC-KV=V1&HW-CC-Date=20261224T235937Z&HW-CC-Expire=31536000000&HW-CC-Sign=98B9E64219326E23BB4A03464A6E994B416FD36EC5A20AB7DD551ECFEB8145F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/qbZQ_3yGQd-Br7i9rRfHiw/zh-cn_image_0000002843778069.png?HW-CC-KV=V1&HW-CC-Date=20261226T232802Z&HW-CC-Expire=31536000000&HW-CC-Sign=85B98C7526CD76D4DA64D212ABF0CA619A577BC5D7ACA3908B0383530440C65B)
 
 ## 开发步骤
 

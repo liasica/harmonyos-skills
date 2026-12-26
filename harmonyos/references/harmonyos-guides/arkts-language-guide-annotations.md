@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-languag
 title: 注解
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > ArkTS语法 > 注解
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:26:56+08:00
-doc_updated_at: 2026-12-18
+scraped_at: 2026-12-27T07:27:32+08:00
+doc_updated_at: 2026-12-26
 content_hash: sha256:940f43e0589e33ed51e2dc68aad5ecc3999aa6aae9c0d3ee93c91139a69ab371
 ---
 

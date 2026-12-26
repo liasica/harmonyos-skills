@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 前景色设置
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 视效与模糊 > 前景色设置
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:10+08:00
+scraped_at: 2026-12-27T07:30:28+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:2841af91f15c420782775ca5fe3608614c1129676e3a71ca38cc71f600f26455
+content_hash: sha256:177876b8b85ec519a3a7d3c298ed262b04f69d1796965ec38b7de36f2d847a88
 ---
 
 设置组件的前景色。与背景色相对应，前景色会影响绘制组件内容的颜色。主要影响文字的颜色、形状绘制组件（如Circle、Rect、Path等）的填充色。
@@ -81,7 +81,7 @@ struct ForegroundColorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/yXms0iczQKmIljH7_ilT1g/zh-cn_image_0000002812586744.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=005ADD6390022765EA062BD9D98705410CA93CBC824255548CC900CA2EDC69CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/cOUsNrhGTMuzWm55Vxx5FA/zh-cn_image_0000002815579722.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FE326F52A86067D292AB02E8B86F08D64A39399C3633052AC36521D96EE8D5E)
 
 ### 示例2（设置前景色为组件背景色反色）
 
@@ -105,7 +105,7 @@ struct ColoringStrategyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/HGrYwLOzRXecugOZKo1X6Q/zh-cn_image_0000002812746748.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B9AE96E57F50270E7FBE902D55B40693869280D6474FF0DF90340CEC4EEE758)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/UXnTlM80TIepP2H8xypwgg/zh-cn_image_0000002843859465.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=11102A17E00060D2BED83DF9CA9F8CCF2CF6418CE6F807BD2F2AE6ABC2298A7E)
 
 ### 示例3（前景色未继承父组件）
 
@@ -126,4 +126,4 @@ struct ForegroundColorInherit {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/UUqdI2qrTzmOZkqe8oAa2A/zh-cn_image_0000002840746589.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A9686A2E56421AD29072D675091A53100811C15CC55E1D566A5F217B73883C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/xHEiys8OQSm_OB94Pwn1Rg/zh-cn_image_0000002843779485.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=472440BAA85E42EE7C26B80C10BF44F7645DF2535B628E26A8C5F708A241A863)

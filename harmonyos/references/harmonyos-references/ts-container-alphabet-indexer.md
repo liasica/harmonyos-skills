@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: AlphabetIndexer
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 信息展示 > AlphabetIndexer
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:23+08:00
+scraped_at: 2026-12-27T07:30:38+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:bdaec6f017a440f1ce81a8d8b39c47103a42afd0193de6f95e987bc9419f91e8
+content_hash: sha256:2ed03523aaacbe04c68f1979612c8e8c2f235f86cc1abb77b743eac2bb7df5a7
 ---
 
 可以与容器组件联动用于按逻辑结构快速定位容器显示区域的组件。
@@ -729,7 +729,7 @@ struct AlphabetIndexerSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/FjSHauBGQgaGYilzJ2_wBA/zh-cn_image_0000002840627039.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000221Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D9F977BE2F432D17E9F02905E6F93E24518085B6973751A26D05BD80361958F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/_XjVaKdHSjWeNeIkwH3RaQ/zh-cn_image_0000002815740124.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=6318A0FE75D6C4DA18515E94FF4EBEFAC26B75505AB39F1C838CF7F38667FA2A)
 
 ### 示例2（开启自适应折叠模式）
 
@@ -871,7 +871,7 @@ struct AlphabetIndexerSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/cc7XVTSJRfSjR7wo3f2Ofw/zh-cn_image_0000002812587184.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000221Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8A0E45D6BC9CDA98611981C11575222F38AECA1B8A4342DC480E76231686F18)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/dj6l3o4tSNuc2ItETjyk4A/zh-cn_image_0000002815580154.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDD366F91A8C6EEBC5124DEECCEE4AE2C5AEA5DB9C3B4571D93C43FEF796DC8F)
 
 ### 示例3（设置提示弹窗背景模糊材质）
 
@@ -1002,7 +1002,7 @@ struct AlphabetIndexerSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/BcelwBYaSoaxHLDnPcnibA/zh-cn_image_0000002812747188.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000221Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FE790B15C9838EAB033A83891C49B06A0B23DA9212246BE375D9233E09A76B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/wjITwEIaRMCDrfi9GkI6Qw/zh-cn_image_0000002843859897.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233037Z&HW-CC-Expire=31536000000&HW-CC-Sign=49984520774389BAA2C0883593ABFA32176F39F556E0CD1FC3668A6FB74D5701)
 
 ### 示例4（设置提示弹窗的沉浸光感效果）
 

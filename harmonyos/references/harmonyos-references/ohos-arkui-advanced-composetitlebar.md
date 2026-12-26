@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: ComposeTitleBar
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > ComposeTitleBar
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:31+08:00
+scraped_at: 2026-12-27T07:30:43+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:22b260b8688dccba42b0e67af204549c96a2beee7038b68052e701819886cee2
+content_hash: sha256:756bb095d9e52282caef77af84e04badbaf6c5ff67e09a5bcd6e4354f4850358
 ---
 
 一种普通标题栏，支持设置标题、头像（可选）和副标题（可选），可用于一级页面、二级及其以上界面配置返回键。
@@ -149,7 +149,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/xpbRPcRkSnyFzuugGs_JMQ/zh-cn_image_0000002840747231.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B83D9413E406C05A52452837DD80361C83AA9F8F10E5B1AFBFA3DC39488EB8C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/uaWfH4epRX-wjKn2MtIJ-w/zh-cn_image_0000002843780115.png?HW-CC-KV=V1&HW-CC-Date=20261226T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBDEA4FDDD66896FC20572DEFAFA8CDC0926BF46D6B7A050AA62BE388894C7A3)
 
 ### 示例2（右侧自定义按钮播报）
 
@@ -244,7 +244,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/qgT2n_51RKeGwX1WX6rHmQ/zh-cn_image_0000002840627243.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C5294C0B7041226646FF8255FD4798BAEBEAA1F068E13B1764550C1F1E581C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/WrwWmfuDTbiF4HEc5agx6g/zh-cn_image_0000002815740326.png?HW-CC-KV=V1&HW-CC-Date=20261226T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8577C325274C24C0999D93032596B2ECAC2C64D420658A2FF9BB03F97828A2A)
 
 ### 示例3（设置Symbol类型图标）
 
@@ -326,4 +326,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Sn_xgrQfRDOWw7pakJL0EA/zh-cn_image_0000002812587386.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=72999BC3D2C7F03B72B0670CA294272A0CF51EE9AFAE74A9EECC0ADF62953BFA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/sCDChDlXRUCtiV6XNnP1yA/zh-cn_image_0000002815580354.png?HW-CC-KV=V1&HW-CC-Date=20261226T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D45CB1FB50808DC9A73A523346831614C831936613713E744A64E5BB7A68918)

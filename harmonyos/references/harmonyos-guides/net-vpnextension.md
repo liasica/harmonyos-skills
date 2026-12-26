@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/net-vpnextens
 title: 连接VPN
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 连接网络 > 连接VPN
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:49+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:b82dddda7c2e656e19ea2ffa7209628c2e1218c99fb4465141b6bb16b2ab69aa
+scraped_at: 2026-12-27T07:28:17+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:6be504d8386ac5c52a9c2ffea75fbacb27ed1c299ea1278d1ec7d185f1756fdf
 ---
 
 ## 简介
@@ -118,7 +118,7 @@ struct StartVpn {
 }
 ```
 
-如果您的VPN应用未获取用户信任，系统将弹出VPN连接的授权对话框，当获取用户授权后，系统将自动调用并启动您实现的VPN Extension Ability的[onCreate()](../harmonyos-references/js-apis-vpnextensionability.md#vpnextensionabilityoncreate)方法将被调用。
+如果您的VPN应用未获取用户信任，系统将弹出VPN连接的授权对话框，当获取用户授权后，系统将自动调用并启动您实现的VPN Extension Ability的[onCreate()](../harmonyos-references/js-apis-vpnextensionability.md#vpnextensionabilityoncreate)方法。
 
 目前系统仅支持启动一个VPN连接服务，当VPN已经启动时应用新调用启动接口会收到系统拒绝错误，此时建议您的应用可以提醒用户先断开当前已经激活的VPN应用连接。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-u
 title: "@ohos.security.UkeyAuthExtensionContext (UKey认证扩展能力上下文)"
 breadcrumb: API参考 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > ArkTS API > @ohos.security.UkeyAuthExtensionContext (UKey认证扩展能力上下文)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:26+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:03aab13e95f6a847c01313b5712a7344d62607d2b60903ea029645634fc000e2
+scraped_at: 2026-12-27T07:31:34+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:36b6ad9e1c00cafffa7f8b73f67616461ea2cc79f7659ad183f1b5eaaf85551f
 ---
 
 UkeyAuthExtensionContext是[UkeyAuthExtensionAbility](js-apis-ukeyauthextensionability.md)的上下文，继承自[ExtensionContext](js-apis-inner-application-extensioncontext.md)，仅提供终止能力。
@@ -20,7 +20,7 @@ import { UkeyAuthExtensionContext } from '@kit.DeviceCertificateKit';
 
 ## UkeyAuthExtensionContext
 
-表示UkeyAuthExtensionAbility的上下文，提供终止UkeyAuthExtensionAbility等能力。
+表示UkeyAuthExtensionAbility的上下文，提供终止UkeyAuthExtensionAbility能力。
 
 **起始版本：** 26.0.1
 

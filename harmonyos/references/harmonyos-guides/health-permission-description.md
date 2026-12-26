@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-permis
 title: 开放数据和权限总览
 breadcrumb: 指南 > 应用服务 > Health Service Kit（运动健康服务） > 应用开发 > Phone/Tablet应用开发 > 开放数据类型 > 开放数据和权限总览
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:30+08:00
+scraped_at: 2026-12-27T07:28:57+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:e42d47814a98eb3d6164f93a26040673cf2176b41633e15bb48a8ade3859713e
+content_hash: sha256:5e1741712da354d9a65669988dc50d3c1a04563331af8f8f60179347d5bd0856
 ---
 
 ## 开放数据总览
 
-当前提供如下Health Service Kit数据，开发者可申请对应数据权限进行应用开发。开放等级中，![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/_Felb4NHTZWXnQn0xvXxkw/zh-cn_image_0000002840745883.png?HW-CC-KV=V1&HW-CC-Date=20261225T000029Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F612321D5774465D8F2685FD7E44E253B4B6809CFEAF8F90723A35301FCBBC9)表示该数据权限为高阶数据，暂不对个人开发者开放。如需使用，请使用企业账号重新注册并申请权限；![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/AKTdMkl5T-KKxp31LtW17g/zh-cn_image_0000002840625893.png?HW-CC-KV=V1&HW-CC-Date=20261225T000029Z&HW-CC-Expire=31536000000&HW-CC-Sign=86BD77BDFBF1669E50A0182892BA38939ACAA2D6ABD35EAD799CBE6DBB42336E)表示该数据权限为基础数据，个人及企业开发者均可申请查询/使用。
+当前提供如下Health Service Kit数据，开发者可申请对应数据权限进行应用开发。开放等级中，![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/BQDAXMEfQcSDWZC3YY3bPQ/zh-cn_image_0000002815579018.png?HW-CC-KV=V1&HW-CC-Date=20261226T232856Z&HW-CC-Expire=31536000000&HW-CC-Sign=539F7D1632731725FB17D1B97AC7129321FB8CA11DC465B2AF9DE82C187DC77B)表示该数据权限为高阶数据，暂不对个人开发者开放。如需使用，请使用企业账号重新注册并申请权限；![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/84a_JIy5QvOUAuljEi9tHw/zh-cn_image_0000002843858761.png?HW-CC-KV=V1&HW-CC-Date=20261226T232856Z&HW-CC-Expire=31536000000&HW-CC-Sign=74994D2AB061A65C6B8F68F69CAA159FC2B40D73812E00E7C6024218EF081DC7)表示该数据权限为基础数据，个人及企业开发者均可申请查询/使用。
 
 **说明** 
 

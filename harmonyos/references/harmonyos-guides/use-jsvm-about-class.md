@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口进行class相关开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口进行class相关开发
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:05+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:924173ad4868529367aa604455d11464731cc9bb2952ab4ba99e34940ecd56b6
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:f9346ee8e6495247c961aaffe7257130d4195de3a7642a31461f35013c7ba3e7
 ---
 
 ## 简介
 
 使用JSVM-API接口进行class相关开发，处理JavaScript中的类，例如定义类、构造实例等。
 
-从API版本18开始，支持通过[OH\_JSVM\_DefineClassWithOptions](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_defineclasswithoptions)定义带选项的JavaScript类。
+从API版本18开始，支持通过[OH\_JSVM\_DefineClassWithOptions()](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_defineclasswithoptions)定义带选项的JavaScript类。
 
 ## 基本概念
 
@@ -37,7 +37,7 @@ content_hash: sha256:924173ad4868529367aa604455d11464731cc9bb2952ab4ba99e34940ec
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)，本文仅对接口对应C++相关代码进行展示。
 
-### OH\_JSVM\_NewInstance
+### OH\_JSVM\_NewInstance()
 
 通过给定的构造函数，构建一个实例。
 
@@ -109,11 +109,11 @@ const char *srcCallNative = R"JS(
 NewInstance:{"name":"apple"}
 ```
 
-### OH\_JSVM\_GetNewTarget
+### OH\_JSVM\_GetNewTarget()
 
 用于获取函数的元属性new.target值。在JavaScript中，new.target是一个特殊的元属性，用于检测函数或构造函数是否是通过 'new' 运算符被调用的。
 
-### OH\_JSVM\_DefineClass
+### OH\_JSVM\_DefineClass()
 
 用于在JavaScript中定义一个类，并与对应的C类进行封装和交互。它提供了创建类的构造函数、定义属性和方法的能力，以及在C和JavaScript之间进行数据交互的支持。
 
@@ -223,15 +223,15 @@ NAPI MyObject::New newTarget == nullptr
 NewInstance:{"name":"lilei"}
 ```
 
-### OH\_JSVM\_Wrap
+### OH\_JSVM\_Wrap()
 
 在JavaScript对象中封装原生实例。稍后可以使用OH\_JSVM\_Unwrap()解包原生实例。
 
-### OH\_JSVM\_Unwrap
+### OH\_JSVM\_Unwrap()
 
 解包JavaScript对象中先前封装的原生实例
 
-### OH\_JSVM\_RemoveWrap
+### OH\_JSVM\_RemoveWrap()
 
 解包先前封装在JavaScript对象中的原生实例并释放封装
 
@@ -345,11 +345,11 @@ JSVM OH_JSVM_RemoveWrap success
 JSVM deref_item
 ```
 
-### OH\_JSVM\_DefineClassWithOptions
+### OH\_JSVM\_DefineClassWithOptions()
 
 **Note:**
 
-传入的父类class必须是通过OH\_JSVM\_DefineClass系列接口创建出来的，否则被视为无效参数，返回JSVM\_INVALID\_ARG错误码。
+传入的父类class必须是通过OH\_JSVM\_DefineClass()系列接口创建出来的，否则被视为无效参数，返回JSVM\_INVALID\_ARG错误码。
 
 目前支持以下的DefineClassOptions：
 

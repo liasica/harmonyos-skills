@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avcastpicker
 title: 音视频投播
 breadcrumb: 指南 > 媒体 > AVSession Kit（音视频播控服务） > 应用接入播控自检 > 应用接入播控检查项详细说明 > 音视频投播
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:09+08:00
+scraped_at: 2026-12-27T07:28:35+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:42c4cd21ae5ace37aefbb812c5ef8c4fd472eb3acd5543998ca5759d6634596f
+content_hash: sha256:d13649d05c0738547252527e7a91ce63664200276f10fe874ffc2a9c50fb0d3d
 ---
 
 针对音视频类应用，播控中心提供系统级设备切换、投播能力选择入口，提供音视频发声设备统一投播组件。应用通过接入统一投播组件，可以实现在应用内及系统播控中心，将应用音视频资源通过Cast+协议/DLNA协议投播到远端设备。应用需先按自检要求接入[基础播控](basic-playback-control.md)，才可正常接入音视频投播组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/6rAdKgvRTfyBrb-sWYT1yg/zh-cn_image_0000002840625481.png?HW-CC-KV=V1&HW-CC-Date=20261225T000009Z&HW-CC-Expire=31536000000&HW-CC-Sign=83BB4AC6E89C0661259148DC490850C4A2E59461EDAB3AFA4FE9C91D89290E92) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/YyEEWG3xRMWfVeTpzpCPmw/zh-cn_image_0000002812585624.png?HW-CC-KV=V1&HW-CC-Date=20261225T000009Z&HW-CC-Expire=31536000000&HW-CC-Sign=836F31D1E42E96AB09BAD48BFA8E55706419E9319FC1B17B88C507A7A17FCF25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/dLArENSzR-KJ0tOVbAkaWQ/zh-cn_image_0000002843858349.png?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=397312261B6F2F2643C862D11A6DBB4353D8D5F5486F904242A64D106E05B3D9) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/qinJK1OrQWmQH8ND1dxYQg/zh-cn_image_0000002843778369.png?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6660F12B25D08908CF65404D5EBF06F3EF8021904155DE4BD0CDE03DF63B9BD9)
 
 ## 基础投播能力
 

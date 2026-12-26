@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-kit-
 title: FAST_Poly
 breadcrumb: API参考 > 系统 > 基础功能 > FAST Kit（算法加速服务） > C API > 头文件和结构体 > 结构体 > FAST_Poly
 category: harmonyos-references
-scraped_at: 2026-12-25T08:04:07+08:00
+scraped_at: 2026-12-27T07:32:02+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:bedf2458729d65779f11fcbd14c171eb33a58bcf846745e89b57d491876ac6ed
+content_hash: sha256:128b00bba2176e4afccaa99326c95a4d6f4425c2b400429ed2d247588b5f7d92
 ---
 
 ## 概述
 
-定义稀疏格式多项式的数据结构。多项式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Rr4RI97iSr6OtV1MDwn9yA/zh-cn_image_0000002812587850.png?HW-CC-KV=V1&HW-CC-Date=20261225T000407Z&HW-CC-Expire=31536000000&HW-CC-Sign=36B9F6AAA881A782ECED4D1C41375A8F74B7DF24E32D867717ACA873AA076C11)由系数数组coeff和指数数组pow共同描述，且需按指数升序排列。
+定义稀疏格式多项式的数据结构。多项式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/E4a8M1h4R4KuZ34Ft3q1Ow/zh-cn_image_0000002815580820.png?HW-CC-KV=V1&HW-CC-Date=20261226T233202Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4B3A5D90C545A555F7E0C12C3EF4ABFD5E264E7CC74F87E1DFEBF892A8FF050)由系数数组coeff和指数数组pow共同描述，且需按指数升序排列。
 
 **系统能力：** SystemCapability.FAST.Core
 

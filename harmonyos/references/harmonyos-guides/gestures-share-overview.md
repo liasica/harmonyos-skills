@@ -3,17 +3,17 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gestures-shar
 title: 概述
 breadcrumb: 指南 > 应用服务 > Share Kit（分享服务） > 隔空传送 > 概述
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:43+08:00
+scraped_at: 2026-12-27T07:29:10+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:9bd956fa8e252fb1154e6b78e1b598cfe13dcd0288d4e1b9ca6df1b61f22afa3
+content_hash: sha256:901cc9389e3dde1abd352fd683135cc124af4d361eb0b93369437b8dffce9042
 ---
 
 ## 场景介绍
 
 Share Kit新推出隔空传送分享，支持用户通过“一抓一放”实现跨端传输。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/VioT5P-YRTaQflgbtNjHYg/zh-cn_image_0000002812746340.png?HW-CC-KV=V1&HW-CC-Date=20261225T000043Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE24C4A32351589C6622363C1643BDFB8D6A7A8FDB5C3DD748326032C2148F83)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/dRVtiySjROiDLmt46US5Yw/zh-cn_image_0000002843859061.png?HW-CC-KV=V1&HW-CC-Date=20261226T232910Z&HW-CC-Expire=31536000000&HW-CC-Sign=24F515B43C406CE3D369C82D3B4D19D22BCE23E8247F1CA53D99E38F9A7605F8)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/yPXDH9elQQ6OSw00L89obQ/zh-cn_image_0000002840746183.png?HW-CC-KV=V1&HW-CC-Date=20261225T000043Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC1FFAF7D4EE3356ED96814D3FF1F308ED853A3D9E4C824DC30ABFE1CEBAA875)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/ooHz385OTne2_wUDEDFCeQ/zh-cn_image_0000002843779081.png?HW-CC-KV=V1&HW-CC-Date=20261226T232910Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F3B7B0CBE5FD29C414FF81941CDDFC5D457E93D9E583E45864B44A2C2C7C1F9)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/js-ui-widget-
 title: JS卡片开发指导（Stage模型）
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > JS卡片开发 > JS卡片开发指导（Stage模型）
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:36+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ebfbe9730616aa986582e64ca3ad2c8de1fc5bd4a7dc87756ec5a69ad8918fc8
+scraped_at: 2026-12-27T07:28:01+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:3cc784e64146123e05b7ae63c77f8ed104c48a46565265a068f36e783b74c10a
 ---
 
 Stage模型是从API version 9开始支持，目前主推且会长期演进的模型。该模型采用面向对象的方式，将应用组件以类接口的形式开放给开发者，可以进行派生，利于扩展能力。
@@ -207,7 +207,7 @@ FormExtensionAbility不能常驻后台，即在卡片生命周期回调函数中
    | scheduledUpdateTime | 表示卡片的定点刷新的时刻，采用24小时制，精确到分钟。  updateDuration参数优先级高于scheduledUpdateTime，两者同时配置时，以updateDuration配置的刷新时间为准。 | 字符串 | 可缺省，缺省值为“0:0”，缺省时不进行定点刷新。 |
    | updateDuration | 表示卡片定时刷新的更新周期，单位为30分钟，取值为自然数。  当取值为0时，表示该参数不生效。  当取值为正整数N时，表示刷新周期为30\*N分钟。  updateDuration参数优先级高于scheduledUpdateTime，两者同时配置时，以updateDuration配置的刷新时间为准。 | 数值 | 可缺省，缺省值为0。 |
    | formConfigAbility | 表示卡片的配置跳转链接，采用URI格式。 | 字符串 | 可缺省，缺省值为空。 |
-   | formVisibleNotify | 标识是否允许卡片使用卡片可见性通知。 | 字符串 | 可缺省，缺省值为空。 |
+   | formVisibleNotify | 标识是否允许卡片使用卡片可见性通知。 | 布尔类型 | 可缺省，缺省值为false。 |
    | metaData | 表示卡片的自定义信息，包含customizeData数组标签。 | 对象 | 可缺省，缺省值为空。 |
 
    配置示例如下：
@@ -371,7 +371,7 @@ export default class JsCardFormAbility extends FormExtensionAbility {
 
 开发者可以使用类Web范式（HML+CSS+JSON）开发JS卡片页面。生成如下卡片页面，可以这样配置卡片页面文件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/UkZuxbi5SRqxd99Iawp2Dg/zh-cn_image_0000002812745296.png?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EAF3E4B60B898463A293907F4323DA770BC7BE0EC8E7082179B60908F08F39D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/7SM2SHReRmeg63kIbuitJw/zh-cn_image_0000002815738248.png?HW-CC-KV=V1&HW-CC-Date=20261226T232800Z&HW-CC-Expire=31536000000&HW-CC-Sign=047CB0B58DEC4C425FDE30B00A8FD095E27466DD486F2C977ED32DC5BC0A65D2)
 
 * HML：使用类Web范式的组件描述卡片的页面信息。
 

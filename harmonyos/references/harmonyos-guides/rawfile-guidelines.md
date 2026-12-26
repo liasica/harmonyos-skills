@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/rawfile-guide
 title: Rawfile开发指导
 breadcrumb: 指南 > NDK开发 > 代码开发 > 资源管理 > Rawfile开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:55+08:00
-doc_updated_at: 2026-12-24
-content_hash: sha256:b99d25b7ad362ac8c752a4e3b1f9d2bc3f26015ada813609f73f6d6afcab7d72
+scraped_at: 2026-12-27T07:29:22+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:528d77b68d1a8dfb1da7fadcd7d3740d485b5d21a33ebfa05e79cbfa74406bea
 ---
 
 ## 场景介绍
@@ -40,7 +40,7 @@ content_hash: sha256:b99d25b7ad362ac8c752a4e3b1f9d2bc3f26015ada813609f73f6d6afca
 
 **1. 创建工程**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/GR4mwFWuStqGe0IB5Ug1Xg/zh-cn_image_0000002840626403.png?HW-CC-KV=V1&HW-CC-Date=20261225T000055Z&HW-CC-Expire=31536000000&HW-CC-Sign=E05276A45E2B51331F8EFD0E1BCE90AD69A75B089643BB8B95FA16BC974CB339)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/c1ik_ANbRpWLNHdcct3Xog/zh-cn_image_0000002815739500.png?HW-CC-KV=V1&HW-CC-Date=20261226T232921Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F527290A39E0F53373D052EC0B2228B8985603AAADF114F36115EA105EE5EFB)
 
 **2. 添加依赖**
 

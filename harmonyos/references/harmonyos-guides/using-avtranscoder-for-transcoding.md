@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-avtrans
 title: 使用AVTranscoder实现音视频转码(ArkTS)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(ArkTS) > 视频转码 > 使用AVTranscoder实现音视频转码(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:17+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:e10f2ac3fd50ad4418853bb4160692c2583fca86f6a92d797111e86a6ccdcb65
+scraped_at: 2026-12-27T07:28:40+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:79ba9b2260a2013d908936af6986355b846b011e4e24dcc90ff1e904e44a0d93
 ---
 
-使用[AVTranscoder](media-kit-intro.md#avtranscoder)可以实现视频转码功能，从API 20开始支持视频转码的C/C++开发，转码功能可在手机、平板、2in1设备上作为系统提供的基础能力使用。可以通过调用[canIUse](../harmonyos-references/js-apis-syscap.md#caniuse)接口来判断当前设备是否支持AVTranscoder，当canIUse("SystemCapability.Multimedia.Media.AVTranscoder")的返回值为true时，表示可以使用转码能力。
+使用[AVTranscoder](media-kit-intro.md#avtranscoder)可以实现音视频转码功能，从API 20开始支持视频转码的C/C++开发，转码功能可在手机、平板、2in1设备上作为系统提供的基础能力使用。可以通过调用[canIUse()](../harmonyos-references/js-apis-syscap.md#caniuse)接口来判断当前设备是否支持AVTranscoder，当canIUse("SystemCapability.Multimedia.Media.AVTranscoder")的返回值为true时，表示可以使用转码能力。
 
-本开发指导将以“开始转码-暂停转码-恢复转码-转码完成”的一次流程为示例，向开发者讲解AVTranscoder视频转码相关功能。
+本开发指导将以“开始转码-暂停转码-恢复转码-转码完成”的一次流程为示例，向开发者讲解AVTranscoder音视频转码相关功能。
 
 ## 整体框架与头文件引用
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/code-protect
 title: 应用加密
 breadcrumb: 指南 > 系统 > 安全 > 应用加密
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:39+08:00
+scraped_at: 2026-12-27T07:28:04+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:9b9b3e71422de47e1d337872c15a1cdac8287e8436b43aa7c17a5b5030b57667
+content_hash: sha256:386e04a54d7ca7d4aa392668dde13d5e4ba63b12b9bc849e76bad94c7681566a
 ---
 
 **注意** 
@@ -16,7 +16,7 @@ content_hash: sha256:9b9b3e71422de47e1d337872c15a1cdac8287e8436b43aa7c17a5b5030b
 
 为了保护应用代码安全，保护开发者的核心资产，HarmonyOS提供了端到端的应用代码保护机制，该机制以系统安全为基础，构建内核级应用生命周期内的代码安全保护能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/nCZIJOR_QsyM8kLNqWa6Ww/zh-cn_image_0000002812585358.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=E453FEE30117F0F9162A8990C10F1E2651CB0B9E60D7E716D2FFD37E8F2AFB77)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/yHbHYLMgQ5CY1YhxCro7pQ/zh-cn_image_0000002843778103.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=96F5385F050B9543E955E61075E70E9AC79AAB4C0AF68D7B5BC083433B4E1BD2)
 
 开发者向应用市场提交上架申请，上传应用包后可[选择是否加密](../app/agc-help-release-app-choose-pkg-0000002278981434.md)。
 

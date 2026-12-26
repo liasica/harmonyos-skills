@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/js-ui-widget-
 title: JS卡片概述
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > JS卡片开发 > JS卡片概述
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:36+08:00
+scraped_at: 2026-12-27T07:28:01+08:00
 doc_updated_at: 2026-08-24
-content_hash: sha256:4cae273a66a674bd8f77d3ed291498c4b5c628e7876beee06e658ba6d916a0d8
+content_hash: sha256:0351c91dfd1ce916bdd18c8f8ea2aca0e03082f796f3a6f1215a60ab2af2ab58
 ---
 
 JS卡片是使用类Web范式（HML+CSS+JSON）开发页面的卡片，现在已经支持FA模型和Stage模型两种[应用模型](stage-model-development-overview.md)。开发指导请参见[JS卡片开发指导（Stage模型）](js-ui-widget-development.md)和[JS卡片开发指导（FA模型）](widget-development-fa.md)。在开发新卡片时，推荐采用ArkTS声明式来构建UI，声明式和类Web范式差异点可参考[ArkUI简介](arkui-overview.md)。
@@ -16,7 +16,7 @@ JS卡片实现原理如图1所示。
 
 **图1** JS卡片实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/81pHjRsQSHa-T5gKcc3p3Q/zh-cn_image_0000002812585294.png?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E2A39C0EDB061157F519D4EC745A0F11D676C49BFC576352B1033267C7D0414)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/JAPhBaN8QJWRn9licq2F5g/zh-cn_image_0000002843778039.png?HW-CC-KV=V1&HW-CC-Date=20261226T232800Z&HW-CC-Expire=31536000000&HW-CC-Sign=27231EEB2E2DB026418C704F03CA86FBAE0B1D5A5A4737BE450F7624A148B09E)
 
 卡片使用方包含以下模块：
 

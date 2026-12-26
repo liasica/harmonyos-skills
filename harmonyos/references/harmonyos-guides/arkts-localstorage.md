@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-localst
 title: LocalStorage：页面级UI状态存储
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V1） > 管理应用拥有的状态 > LocalStorage：页面级UI状态存储
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:18+08:00
+scraped_at: 2026-12-27T07:27:43+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:8f59650fbb53a9846fd0351d81990f63ccf3e790e05bf430fc6192c2abf4ded9
+content_hash: sha256:c6b092399abbafbbb83587d045abb4b3e15c2ccc85e62bc339cb640a84e8981c
 ---
 
 LocalStorage是页面级的UI状态存储，通过@Entry装饰器接收的参数可以在页面内共享同一个LocalStorage实例。LocalStorage支持[UIAbility](uiability-overview.md)实例内多个页面间状态共享。
@@ -67,7 +67,7 @@ LocalStorage根据与@Component装饰的组件的同步类型不同，提供了�
 | 初始化子节点 | 支持，可用于初始化[@State](arkts-state.md)、[@Link](arkts-link.md)、[@Prop](arkts-prop.md)、[@Provide](arkts-provide-and-consume.md)。 |
 | 是否支持组件外访问 | 否。 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/lfny8Q6GS2qDnT1_zS0iNQ/zh-cn_image_0000002812744308.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACD75A81A26EFD38D6F7F6AD3A999F4838261176A44071CACB5D139D6A1955AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/xu1riaQLSNebOBd-ceZOjA/zh-cn_image_0000002843857031.png?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9C1E72C2E23B960C8500B3629075FDB5132DA8430B34EE008DF7660A9A19F41)
 
 **图1** @LocalStorageProp初始化规则图示
 
@@ -89,7 +89,7 @@ LocalStorage根据与@Component装饰的组件的同步类型不同，提供了�
 
 **LocalStorage与@LocalStorageProp数据同步如下图所示**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/BnBOKweARKGknqNOYcj2-g/zh-cn_image_0000002840744151.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=605F1A2951A43845E0BF2A750DCC66FBFD6C2BCFB8A5B6BF7DE5C93EA55C557B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/_7ZogxdkSuKJ638JnNQBXQ/zh-cn_image_0000002843777049.png?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAC59C7DAC9AC39E0138BB65E20DB3C42EA3A2DFA5FC002DA08DF40000D84362)
 
 **图2** LocalStorage与@LocalStorageProp数据同步图示
 
@@ -123,7 +123,7 @@ LocalStorage根据与@Component装饰的组件的同步类型不同，提供了�
 | 初始化子节点 | 支持，可用于初始化@State、@Link、@Prop、@Provide。 |
 | 是否支持组件外访问 | 否。 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Hu-uZ3dhRK6gMg00ruil5Q/zh-cn_image_0000002840624159.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A66F8F5B873C1D539930FD0588D06C2DC6EE263318C417BC09093559F961212)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/OYaZMsziRZe34cusEjnczA/zh-cn_image_0000002815737260.png?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=00AF4217514E6A2558F058A39188EE59B3FF720941C0A28A8903348E10F2D862)
 
 **图3** @LocalStorageLink初始化规则图示
 
@@ -145,7 +145,7 @@ LocalStorage根据与@Component装饰的组件的同步类型不同，提供了�
 
 **LocalStorage与@LocalStorageLink数据同步如下图所示**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/p7434i5LRXuA-yF_LaWrgw/zh-cn_image_0000002812584308.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5668AE4B17C15C33538CF02384877A550543950FB8FE51074704171DD02DD89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/lsICRjbVQwupL4FQbLW43g/zh-cn_image_0000002815577290.png?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B26A58795A64EA43C0F2231CD776BB4CF5818BA3BA642C3945214AA0E7DB187)
 
 **图4** LocalStorage与@LocalStorageLink数据同步图示
 
@@ -272,7 +272,7 @@ struct Parent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/Wz4Ji7veSlKaqyQynSWmbA/zh-cn_image_0000002812744310.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=E40AE09B4206F7389173867AC93A9C8AB81FCC4352DFC886932DFC77C8D31765)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/NLeT_YFETbG6kcoRESEN5A/zh-cn_image_0000002843857033.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B8A176910D605F536B2909B939963DF4038AF5031FD5A2CE8AA6C6594974487)
 
 ### @LocalStorageProp和LocalStorage单向同步的简单场景
 
@@ -325,7 +325,7 @@ struct ChildOne {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/9vear3KPQdODJZvgw98M8A/zh-cn_image_0000002840744153.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBC0C0A8FF44A0D8C89808D040FE22E0EA95C55E7C54A64C6D97584F592D3DCD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Pmb5Gi2OQNyyhRXok5MWaw/zh-cn_image_0000002843777051.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=74B4D039CA75A6AFD9F8573DD458B020B5C4B8EDECA91A5814A7DF2D78A587BF)
 
 ### @LocalStorageLink和LocalStorage双向同步的简单场景
 
@@ -364,7 +364,7 @@ struct ParentTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/FvTLQOBeTJ-leic-UqpRQQ/zh-cn_image_0000002840624161.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=BED3F6E4D88A043746D5D83E0D967E572E79C35A8C0826348469304D18A98021)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/YJEBrThHQgepx9czHIOzwA/zh-cn_image_0000002815737262.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=D15D6457071319D9FD3335B59F1E930BD1BB3179F3C199DDAD9C26043DA385C0)
 
 ### 兄弟组件之间同步状态变量
 
@@ -471,7 +471,7 @@ struct ParentFour {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/ITnGIhAqTmCvJUi0I-YVGA/zh-cn_image_0000002812584310.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=57B199425A510F3E7949FE339DD90558CB352D21FEB77C8C4EB475814B6A0747)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/mDWypiI6REuM5TCK7eNR0A/zh-cn_image_0000002815577292.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F80F51858B980C232B6C2BC4333D312EF2DE4629F58D02E0FD47802FFAA2436)
 
 ### 将LocalStorage实例从UIAbility共享到一个或多个页面
 
@@ -603,7 +603,7 @@ struct PageFiveShareChange {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/V58Wb3eVT8muo6oKnpX2pw/zh-cn_image_0000002812744312.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FC363C5ECD2186B0DACDA6890717E9565753540BDBA85793168AE08FA14D4B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/ifROkM5aSamyKtqLeC6c7A/zh-cn_image_0000002843857035.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=C655F653CE8C1447650C8D112B27F25CDEEB3C3F9B3063BCA7B86D85447E56E9)
 
 **说明** 
 
@@ -675,7 +675,7 @@ struct ChildSix {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/UrM5x3ZHRLmnPic0KBoOxw/zh-cn_image_0000002840744155.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=23EF61568BB5B1C918F2FD83DC3AC61AE271A1D694735F6AB965815F437D2987)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/RslT4gkeSMyZD1XkRwTqIQ/zh-cn_image_0000002843777053.png?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=61770D99186DF9AAC59936641FF7B9A7D2414801AE64DFF26AC24EDA51CA978F)
 
 1. 当自定义组件没有定义属性时，可以只传入一个LocalStorage实例作为入参。
 
@@ -718,7 +718,7 @@ struct ChildSix {
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/-ph6jvJ-QvGZ5VArz8myew/zh-cn_image_0000002840624163.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=93C07476D824313F2ADB8AA4449C5D479151EDEEB260E2BB61495F371276669A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/NVEgD9-9SGyw3at6n5XiRA/zh-cn_image_0000002815737264.png?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=01F72E7BDEAFC895DE4C194488513BEC02A54CEBF2EB82087D3BDD7CFFA0A48F)
 2. 当定义的属性不需要从父组件初始化变量时，第一个参数需要传{}。
 
    ```typescript
@@ -764,7 +764,7 @@ struct ChildSix {
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/dSyvQm1AR5CKywQ2jFcnPA/zh-cn_image_0000002812584312.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BE4A514101DDF1B677779CC8005A7A8DA9E10494FCEB09BDD97BC4F93314150)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/pORGAPrpQeCwxtTyGG1crA/zh-cn_image_0000002815577294.png?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECC5A36BE77C50FA65FE7F9B8EC0377C23BD290CFC78736A5D12128BECC55A2D)
 
 ### Navigation组件和LocalStorage联合使用
 
@@ -931,7 +931,7 @@ struct NavigationContentMsgStack {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/XdH827uyQpG_ZRSMt6j-3Q/zh-cn_image_0000002812744314.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D5D3DE5F84A12A256C6BDC0D737DABAB748D4B18B9D03BE352BC8EE540BDC84)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/-6kwbz8rT8euf6r5cfAevg/zh-cn_image_0000002843857037.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=19BA93AD0A31618402ED4BE3CFD45056707B3BC351486F7E38A6875094444254)
 
 ### LocalStorage支持联合类型
 
@@ -1014,7 +1014,7 @@ struct LinkIndex {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Zs8aK5iNS5iivJR-SLtscg/zh-cn_image_0000002840744157.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=71F86EEE3BC53792806C4B8B8AD7DE5FE0E8C12AB6EFEBD617A94A455F6C2C14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/deZOX2fdTZG_KeoCA8lvKA/zh-cn_image_0000002843777055.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE971E92CC5B5BF55F252BFCB06DD35797A8C624347B2960DB67EB8437D47AAD)
 
 ### 装饰Array类型变量
 
@@ -1067,7 +1067,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/29O7tEpoT5KneDkh_rUkuA/zh-cn_image_0000002840624165.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=0359152BA10A18C4A7829A29E9FCBE24E6DCEE410FC35DAB069141D582BD306A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/HOpQgfH-RP2uI4lgeMGjxQ/zh-cn_image_0000002815737266.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=7995E88432BA2249B51206DF6C75CD825F869C13424D79B3EF6DB7D36E4DD2E2)
 
 ### 装饰Date类型变量
 
@@ -1120,7 +1120,7 @@ struct LocalDateSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/oPTkDP7bRkKyspbeQGEvxQ/zh-cn_image_0000002812584314.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAD63D37DCDED3AF63A3BB35774EA025844F12E0B44794AF9508629FBB3E9DBA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/LcBvNSJ-TVmeDWQBh0JuSQ/zh-cn_image_0000002815577296.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=425CBF17DD8BC98F9D5985FFAE464E9E2D03D077CA065722CC98CE1135375C23)
 
 ### 装饰Map类型变量
 
@@ -1187,7 +1187,7 @@ struct LocalMapSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/JTkCOrXUQ0uBW3F7SpwXJw/zh-cn_image_0000002812744316.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=E27222CC2C43779C9CFF28A0F0D3A0850B8D3ED2A7BFB9B7D9E28A49BBC74EB6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/-JYrsU1XQZGXK9KMKXCskQ/zh-cn_image_0000002843857039.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8B16C26FE22547815C6BA2E5056A69E273C2BB586F95AF99A3EE9CD14B92BDC)
 
 ### 装饰Set类型变量
 
@@ -1245,7 +1245,7 @@ struct LocalSetSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/d8aHi4R0QEGud4tNsEiBXA/zh-cn_image_0000002840744159.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=79833EF1D6B5A6A88162F00B7C483D8164526B8585495E38F61D6AAF230C9E09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/ba5jGU9mSDaHJcfaWlKYSQ/zh-cn_image_0000002843777057.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=556C52501C2C1378823F59F57B21EB0E56FD4B7BF66DEF5C0B9AF4860924DCBB)
 
 ### 自定义组件外改变状态变量
 
@@ -1286,4 +1286,4 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/c-J1t6qGQMeyt7ZvwrQuxA/zh-cn_image_0000002840624167.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6375C4B91F135104AD161BC263CF9FF415619D8E70AB12301BF9D5EB2AF1E24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/0u-ooN4_RCS2Z-Vg7Q-Png/zh-cn_image_0000002815737268.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE172658D5AF699A79A99E82DC48D3495D3F3F2AEA11E9A1D36A3B8CE65E2DDC)

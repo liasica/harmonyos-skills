@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-heat
 title: 热力图
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 在地图上绘制 > 热力图
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:36+08:00
+scraped_at: 2026-12-27T07:29:02+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:79659bd7ed8278d7d086f20265bb94a85d325265a6babae586377a1849da8d1b
+content_hash: sha256:8e922638ab93e88b1b19ea98d5ce7d7398490e6682ffa884f1e111a6586734c2
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:79659bd7ed8278d7d086f20265bb94a85d325265a6babae586377a1849d
 
 6.0.0(20)开始，支持热力图功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/y78bIpR0RDmQ-1etjz7iuA/zh-cn_image_0000002840746023.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000036Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F8E357286D9358AD538FF6B3B061C0279D6147D1DD22B88595AA267EEEC52B5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/-fgj036cReuOQEi5t9SiRg/zh-cn_image_0000002843778921.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232902Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EF5C70B335C284C725D6420D5EBAEB8CADD984D8BBEDAD9D9A03AA0C2EB0FB0 "单击放大")
 
 ## 接口说明
 

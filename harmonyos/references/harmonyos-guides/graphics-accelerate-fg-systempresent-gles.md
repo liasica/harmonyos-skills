@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: OpenGL ES平台
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏渲染加速服务 > 超帧功能开发 > 系统送显模式 > OpenGL ES平台
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:20+08:00
+scraped_at: 2026-12-27T07:28:46+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:45f39a55b5c125214560e5ffcced12676aef1c41920f30d0b7d6ff744cdaac5d
+content_hash: sha256:0ea9e7196be6fb4bfdd462a12c869e5f2c9e3452ba43de88ea752b0ad0df3949
 ---
 
 ## 业务流程
 
 基于OpenGL ES图形API平台，系统送显模式的主要业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/eAnErIaFTniI659G3OueQw/zh-cn_image_0000002840625677.png?HW-CC-KV=V1&HW-CC-Date=20261225T000019Z&HW-CC-Expire=31536000000&HW-CC-Sign=4110D1CCFD799A5A41DA15405ABAE66CFA6DDBAFC3FB86A777AD7B4BECA17878)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/w2hz-cmwQXq7DTfTKPkRvw/zh-cn_image_0000002843858545.png?HW-CC-KV=V1&HW-CC-Date=20261226T232846Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2ED30F5113A691187FA1FA0FBFA6FA45E904E90052493617BF11D4EE7AEDC4A)
 
 1. 用户进入超帧适用的游戏场景。
 2. 游戏应用调用[HMS\_FG\_CreateContext\_GLES](../harmonyos-references/_graphics_accelerate.md#hms_fg_createcontext_gles)接口创建超帧上下文实例。如超帧上下文实例创建失败，则无需在步骤6提供当前帧信息，只需逐帧对场景进行渲染送显即可。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口进行ArrayBuffer相关开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口进行ArrayBuffer相关开发
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:49+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:7d2a98ba190e3db068daa82b313c928bb810165a9cb1b77fa167514ecf16ee6f
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:e1d4490b006c8ca87b30a2f40eb29c5461ca497686ae7df9105546559d6a1bd7
 ---
 
 ## 简介
@@ -31,7 +31,7 @@ ArrayBuffer 是 JavaScript 中的一种数据类型，用于表示通用的、�
 
 JSVM-API 接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)，本文仅对接口对应 C++ 相关代码进行展示。
 
-### OH\_JSVM\_GetArraybufferInfo
+### OH\_JSVM\_GetArraybufferInfo()
 
 检索 ArrayBuffer 的底层数据缓冲区及其长度。
 
@@ -88,7 +88,7 @@ getArraybufferInfo(new ArrayBuffer(10));
 JSVM GetArraybufferInfo: success
 ```
 
-### OH\_JSVM\_IsArraybuffer
+### OH\_JSVM\_IsArraybuffer()
 
 判断一个 JavaScript 对象是否为 ArrayBuffer 类型对象。
 
@@ -141,13 +141,13 @@ JSVM IsArrayBuffer: success
 JSVM IsArrayBuffer: 1
 ```
 
-### OH\_JSVM\_DetachArraybuffer
+### OH\_JSVM\_DetachArraybuffer()
 
 调用 ArrayBuffer 对象的 Detach 操作。
 
-示例代码与OH\_JSVM\_IsDetachedArraybuffer合并展示，请参考下文[OH\_JSVM\_IsDetachedArraybuffer](use-jsvm-about-arraybuffer.md#oh_jsvm_isdetachedarraybuffer)中的DetachArraybuffer方法。
+示例代码与OH\_JSVM\_IsDetachedArraybuffer()合并展示，请参考下文[OH\_JSVM\_IsDetachedArraybuffer](use-jsvm-about-arraybuffer.md#oh_jsvm_isdetachedarraybuffer)中的DetachArraybuffer方法。
 
-### OH\_JSVM\_IsDetachedArraybuffer
+### OH\_JSVM\_IsDetachedArraybuffer()
 
 检查给定的 ArrayBuffer 是否已被分离。
 
@@ -220,7 +220,7 @@ JSVM IsDetachedArraybuffer: success
 JSVM IsDetachedArraybuffer: 1
 ```
 
-### OH\_JSVM\_CreateArraybuffer
+### OH\_JSVM\_CreateArraybuffer()
 
 创建一个指定大小的 ArrayBuffer 对象。
 

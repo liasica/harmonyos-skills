@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/network-conne
 title: 网络连接安全配置
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 连接网络 > 连接网络开发实践 > 网络连接安全配置
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:51+08:00
+scraped_at: 2026-12-27T07:28:17+08:00
 doc_updated_at: 2026-09-23
-content_hash: sha256:01a783ebac51c8ec5bdff2a1670f651cf7ab7ef3e01949fbfacff504f87e82d3
+content_hash: sha256:c375b8df98c02c6ab3019e33388e14eaf0e76b136c5aae090d980e4373fbe3a0
 ---
 
 ## 概述
@@ -16,7 +16,7 @@ content_hash: sha256:01a783ebac51c8ec5bdff2a1670f651cf7ab7ef3e01949fbfacff504f87
 
 本文介绍如何配置CA证书以进行合法性校验，避免应用或云侧服务器的安全风险。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/8l4FsLtXSjOSCaO5exZ_pw/zh-cn_image_0000002812745446.png?HW-CC-KV=V1&HW-CC-Date=20261224T235951Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A07EEC3AD7D91AA0317762A84E0C90B505A4152318EF9DCDE33B73951193C7A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/OjpPbRaXQcSGz5n1SC_G7w/zh-cn_image_0000002815738398.png?HW-CC-KV=V1&HW-CC-Date=20261226T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=1530D1087FE892A65070476731A1041EA385932149FAA783758BDFC53B227EEF)
 
 ## 配置CA证书对服务器进行合法性校验
 

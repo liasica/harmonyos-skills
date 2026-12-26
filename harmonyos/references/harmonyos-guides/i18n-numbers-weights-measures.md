@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/i18n-numbers-
 title: 数字与度量衡国际化
 breadcrumb: 指南 > 应用框架 > Localization Kit（本地化开发服务） > 应用国际化 > 数字与度量衡国际化
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:20+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:335b2a4b2eff4de6567c6acce7973bfb553047e0ea6dfa1c5979206c33e0e1b5
+scraped_at: 2026-12-27T07:28:01+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:846181d435f8b39d3e3f09e88a76856e524a0e42ea9b4e7fa7f23238e31d020f
 ---
 
 ## 功能介绍
@@ -20,7 +20,7 @@ content_hash: sha256:335b2a4b2eff4de6567c6acce7973bfb553047e0ea6dfa1c5979206c33e
 
 ### 数字范围格式化
 
-数字范围格式化请参考[formatRange](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat/formatRange)。
+数字范围格式化请参考[formatRange()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat/formatRange)。
 
 ### 货币和单位格式化
 
@@ -28,7 +28,7 @@ content_hash: sha256:335b2a4b2eff4de6567c6acce7973bfb553047e0ea6dfa1c5979206c33e
 
 ### 度量衡转换
 
-度量衡包括长度单位、面积单位、体积单位和容量单位等，通过[I18NUtil](../harmonyos-references/js-apis-i18n.md#i18nutil9)类的[unitConvert](../harmonyos-references/js-apis-i18n.md#unitconvert9)接口实现度量衡转换和格式化。
+度量衡包括长度单位、面积单位、体积单位和容量单位等，通过[I18NUtil](../harmonyos-references/js-apis-i18n.md#i18nutil9)类的[unitConvert()](../harmonyos-references/js-apis-i18n.md#unitconvert9)接口实现度量衡转换和格式化。
 
 **格式化风格**
 

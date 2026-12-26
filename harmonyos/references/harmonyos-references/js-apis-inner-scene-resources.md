@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: SceneResources
 breadcrumb: API参考 > 图形 > ArkGraphics 3D（方舟3D图形） > ArkTS API > graphics3d > SceneResources
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:37+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:d38416addcc64b6630c6c3921e9a58e48c6a2f108137b84a5aa37c3dbcf74277
+scraped_at: 2026-12-27T07:32:59+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:4e3275f4725dd33a6c2882513f553480754356a6d8f794c189baf32756561773
 ---
 
 本模块提供ArkGraphics 3D中常用的基本资源类型，包括着色器、材质、网格、动画、环境或图片等用于构建3D场景的各类资源。
@@ -120,7 +120,7 @@ setShaderInputs(inputs: Record<string, number | Vec2 | Vec3 | Vec4 | Image>): vo
 ```ts
 import { Image, MaterialType, Scene, SceneResourceFactory, Shader, ShaderMaterial } from '@kit.ArkGraphics3D';
 
-function setinputs(): void {
+function setShaderInputs(): void {
   // 加载场景资源，支持.gltf和.glb格式，路径和文件名可根据项目实际资源自定义
   let scene: Promise<Scene> = Scene.load($rawfile("gltf/CubeWithFloor/glTF/AnimatedCube.glb"));
   scene.then(async (result: Scene) => {

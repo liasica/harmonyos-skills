@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 浮层
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 基础属性 > 浮层
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:10+08:00
+scraped_at: 2026-12-27T07:30:28+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:fcf79e2be1f07524c9a7bec296c7b9721a56ed5f46fc81684c4e703fbee663b0
+content_hash: sha256:848047ccd22f2487a0681d2eee651529dd230df0399c9ed8801be73ba205fc42
 ---
 
 设置组件的浮层，可用于在当前组件上叠加遮罩文本、自定义组件或ComponentContent，并支持基于当前组件进行定位，适用于提示信息展示、水印等需要在组件上方叠加内容的场景。
@@ -137,7 +137,7 @@ struct OverlayExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/W671p54uSAehozR80rZZ_A/zh-cn_image_0000002840626559.png?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=72AFB1A272DCB2B80A2100B2F3AC84528665F14E656012158DDAFBAC1D4B186D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/DQBrUYuGQ86IQXrovZyNLA/zh-cn_image_0000002815739654.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BBDFFDFD8630D36B59EC030D1AD6C4A94B2055CBE419C18F1EEB286C8BE7E92)
 
 ### 示例2（通过builder设置浮层）
 
@@ -173,7 +173,7 @@ struct OverlayExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/hhzbyj_yRbuI9CRj_Ey8oQ/zh-cn_image_0000002812586704.png?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FB6AB618E36B67F5E42DA727BBAA50F0BE2F59615865A015624E37C8AACBF58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/BkfQQ0PjQLiCShRUqioMzA/zh-cn_image_0000002815579684.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=1856D960920F10D7BE937AA99403478285FDD3FCB28CE47A577CE87E95F1FAFD)
 
 ### 示例3（通过ComponentContent设置浮层）
 
@@ -232,4 +232,4 @@ struct OverlayContentPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/_tIRCm_UQ7KI-uQ-tcAVlg/zh-cn_image_0000002812746710.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=B82DF0D542EB55B7FBC7D1F8A03D1D442240D40409AFF13885A96ADB7AF758B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/JxtMdr7ORW--qJvpH2gsSA/zh-cn_image_0000002843859427.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DED7307A467F5EA4A0177CD8C6055180EB2E3D5E8DB5DAE026FA4A219B23F53)

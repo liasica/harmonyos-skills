@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-trac
 title: trace.h
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > C API > 头文件 > trace.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:44+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:59d36927727704a22d7720d03398f149624bc97775301ae8a621e358b9248eda
+scraped_at: 2026-12-27T07:32:16+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:aadba695b9a73851960ac1c7f94065b7ee5ae3f5dd6fc07ae0c6f1ac7827d8d4
 ---
 
 ## 概述
@@ -74,19 +74,19 @@ HiTraceMeter和HiTraceChain模块接口定义，通过这些接口实现性能�
 | [uint64\_t OH\_HiTrace\_GetParentSpanId(const HiTraceId \*id)](capi-trace-h.md#oh_hitrace_getparentspanid) | - | 获取当前[HiTraceId](capi-hitrace-hitraceid.md)中的父分支ID。 |
 | [void OH\_HiTrace\_SetParentSpanId(HiTraceId \*id, uint64\_t parentSpanId)](capi-trace-h.md#oh_hitrace_setparentspanid) | - | 设置[HiTraceId](capi-hitrace-hitraceid.md)结构的parentSpanId字段。 |
 | [int OH\_HiTrace\_IdToBytes(const HiTraceId\* id, uint8\_t\* pIdArray, int len)](capi-trace-h.md#oh_hitrace_idtobytes) | - | 将[HiTraceId](capi-hitrace-hitraceid.md)序列化为大端序字节数组，支持本地缓存及跨设备传输。 |
-| [void OH\_HiTrace\_StartTrace(const char \*name)](capi-trace-h.md#oh_hitrace_starttrace) | - | 标记一个同步跟踪耗时任务的开始。  同步跟踪打点接口[OH\_HiTrace\_StartTrace](capi-trace-h.md#oh_hitrace_starttrace)和[OH\_HiTrace\_FinishTrace](capi-trace-h.md#oh_hitrace_finishtrace)必须配对使用。  [OH\_HiTrace\_StartTrace](capi-trace-h.md#oh_hitrace_starttrace)和[OH\_HiTrace\_FinishTrace](capi-trace-h.md#oh_hitrace_finishtrace)函数对可以嵌套使用，跟踪解析时使用栈式数据结构进行匹配。  从API version 19开始，建议使用[OH\_HiTrace\_StartTraceEx](capi-trace-h.md#oh_hitrace_starttraceex)接口，以便分级控制跟踪输出。 |
-| [void OH\_HiTrace\_FinishTrace(void)](capi-trace-h.md#oh_hitrace_finishtrace) | - | 标记一个同步跟踪耗时任务的结束。  必须和[OH\_HiTrace\_StartTrace](capi-trace-h.md#oh_hitrace_starttrace)配对使用。跟踪解析时，和其前执行流程中最近的[OH\_HiTrace\_StartTrace](capi-trace-h.md#oh_hitrace_starttrace)进行匹配。  从API version 19开始，建议使用[OH\_HiTrace\_FinishTraceEx](capi-trace-h.md#oh_hitrace_finishtraceex)接口，以便分级控制跟踪输出。 |
-| [void OH\_HiTrace\_StartAsyncTrace(const char \*name, int32\_t taskId)](capi-trace-h.md#oh_hitrace_startasynctrace) | - | 标记一个异步跟踪耗时任务的开始。  用于在异步操作前调用进行开始打点，异步跟踪开始和结束数据由于不是顺序发生的，所以解析时需要通过一个唯一的taskId进行识别。  必须和[OH\_HiTrace\_FinishAsyncTrace](capi-trace-h.md#oh_hitrace_finishasynctrace)配对使用，参数name和taskId相同的开始与结束打点相匹配，构成一个异步跟踪耗时任务。  如果有多个相同name的任务需要跟踪或者对同一个任务跟踪多次，并且任务同时被执行，则每次调用的taskId需不相同。  如果具有相同name的任务是串行执行的，则taskId可以相同。  从API version 19开始，建议使用[OH\_HiTrace\_StartAsyncTraceEx](capi-trace-h.md#oh_hitrace_startasynctraceex)接口，以便分级控制跟踪输出与跟踪聚类。 |
-| [void OH\_HiTrace\_FinishAsyncTrace(const char \*name, int32\_t taskId)](capi-trace-h.md#oh_hitrace_finishasynctrace) | - | 标记一个异步跟踪耗时任务的结束。  在异步操作完成后如回调函数中调用，进行结束打点。  和[OH\_HiTrace\_StartAsyncTrace](capi-trace-h.md#oh_hitrace_startasynctrace)配对使用，参数name和taskId必须与异步跟踪的开始打点接口的对应参数值保持一致。  从API version 19开始，建议使用[OH\_HiTrace\_FinishAsyncTraceEx](capi-trace-h.md#oh_hitrace_finishasynctraceex)接口，以便分级控制跟踪输出。 |
-| [void OH\_HiTrace\_CountTrace(const char \*name, int64\_t count)](capi-trace-h.md#oh_hitrace_counttrace) | - | 用于跟踪给定整数变量名和整数值。  多次执行该接口可以跟踪给定整数变量在不同时刻的数值变化。  从API version 19开始，建议使用[OH\_HiTrace\_CountTraceEx](capi-trace-h.md#oh_hitrace_counttraceex)接口，以便分级控制跟踪输出。 |
-| [void OH\_HiTrace\_StartTraceEx(HiTrace\_Output\_Level level, const char \*name, const char \*customArgs)](capi-trace-h.md#oh_hitrace_starttraceex) | - | 标记一个同步跟踪耗时任务的开始，分级控制跟踪输出。  同步跟踪打点接口[OH\_HiTrace\_StartTraceEx](capi-trace-h.md#oh_hitrace_starttraceex)和[OH\_HiTrace\_FinishTraceEx](capi-trace-h.md#oh_hitrace_finishtraceex)必须配对使用。  [OH\_HiTrace\_StartTraceEx](capi-trace-h.md#oh_hitrace_starttraceex)和[OH\_HiTrace\_FinishTraceEx](capi-trace-h.md#oh_hitrace_finishtraceex)函数对可以嵌套使用，跟踪解析时使用栈式数据结构进行匹配。 |
-| [void OH\_HiTrace\_FinishTraceEx(HiTrace\_Output\_Level level)](capi-trace-h.md#oh_hitrace_finishtraceex) | - | 标记一个同步跟踪耗时任务的结束，分级控制跟踪输出。  必须和[OH\_HiTrace\_StartTraceEx](capi-trace-h.md#oh_hitrace_starttraceex)配对使用，参数level必须与同步跟踪的开始打点接口[OH\_HiTrace\_StartTraceEx](capi-trace-h.md#oh_hitrace_starttraceex)的对应参数值一致。  跟踪数据解析时，和其前执行流程中最近的[OH\_HiTrace\_StartTraceEx](capi-trace-h.md#oh_hitrace_starttraceex)进行匹配。 |
-| [void OH\_HiTrace\_StartAsyncTraceEx(HiTrace\_Output\_Level level, const char \*name, int32\_t taskId, const char \*customCategory, const char \*customArgs)](capi-trace-h.md#oh_hitrace_startasynctraceex) | - | 标记一个异步跟踪耗时任务的开始，分级控制跟踪输出。  用于在异步操作执行前进行开始打点，异步跟踪开始和结束数据由于不是顺序发生的，所以解析时需要通过一个唯一的taskId进行识别。  和[OH\_HiTrace\_FinishAsyncTraceEx](capi-trace-h.md#oh_hitrace_finishasynctraceex)配对使用，参数name和taskId相同的开始与结束打点相匹配，构成一个异步跟踪耗时任务。  如果有多个相同name的任务需要跟踪或者对同一个任务跟踪多次，并且任务同时被执行，则每次调用的taskId需不相同。  如果具有相同name的任务是串行执行的，则taskId可以相同。  不同进程的taskId不会相互干扰。 |
-| [void OH\_HiTrace\_FinishAsyncTraceEx(HiTrace\_Output\_Level level, const char \*name, int32\_t taskId)](capi-trace-h.md#oh_hitrace_finishasynctraceex) | - | 标记一个异步跟踪耗时任务的结束，分级控制跟踪输出。  用于在异步操作完成后进行结束打点，例如在回调函数中调用。  和[OH\_HiTrace\_StartAsyncTraceEx](capi-trace-h.md#oh_hitrace_startasynctraceex)配对使用，参数level、name和taskId必须与异步跟踪开始打点接口的对应参数值保持一致。 |
+| [void OH\_HiTrace\_StartTrace(const char \*name)](capi-trace-h.md#oh_hitrace_starttrace) | - | 标记一个同步跟踪耗时任务的开始。  同步跟踪打点接口[OH\_HiTrace\_StartTrace()](capi-trace-h.md#oh_hitrace_starttrace)和[OH\_HiTrace\_FinishTrace()](capi-trace-h.md#oh_hitrace_finishtrace)必须配对使用。  [OH\_HiTrace\_StartTrace()](capi-trace-h.md#oh_hitrace_starttrace)和[OH\_HiTrace\_FinishTrace()](capi-trace-h.md#oh_hitrace_finishtrace)函数对可以嵌套使用，跟踪解析时使用栈式数据结构进行匹配。  从API version 19开始，建议使用[OH\_HiTrace\_StartTraceEx()](capi-trace-h.md#oh_hitrace_starttraceex)接口，以便分级控制跟踪输出。 |
+| [void OH\_HiTrace\_FinishTrace(void)](capi-trace-h.md#oh_hitrace_finishtrace) | - | 标记一个同步跟踪耗时任务的结束。  必须和[OH\_HiTrace\_StartTrace()](capi-trace-h.md#oh_hitrace_starttrace)配对使用。跟踪解析时，和其前执行流程中最近的[OH\_HiTrace\_StartTrace()](capi-trace-h.md#oh_hitrace_starttrace)进行匹配。  从API version 19开始，建议使用[OH\_HiTrace\_FinishTraceEx()](capi-trace-h.md#oh_hitrace_finishtraceex)接口，以便分级控制跟踪输出。 |
+| [void OH\_HiTrace\_StartAsyncTrace(const char \*name, int32\_t taskId)](capi-trace-h.md#oh_hitrace_startasynctrace) | - | 标记一个异步跟踪耗时任务的开始。  用于在异步操作前调用进行开始打点，异步跟踪开始和结束数据由于不是顺序发生的，所以解析时需要通过一个唯一的taskId进行识别。  必须和[OH\_HiTrace\_FinishAsyncTrace()](capi-trace-h.md#oh_hitrace_finishasynctrace)配对使用，参数name和taskId相同的开始与结束打点相匹配，构成一个异步跟踪耗时任务。  如果有多个相同name的任务需要跟踪或者对同一个任务跟踪多次，并且任务同时被执行，则每次调用的taskId需不相同。  如果具有相同name的任务是串行执行的，则taskId可以相同。  从API version 19开始，建议使用[OH\_HiTrace\_StartAsyncTraceEx()](capi-trace-h.md#oh_hitrace_startasynctraceex)接口，以便分级控制跟踪输出与跟踪聚类。 |
+| [void OH\_HiTrace\_FinishAsyncTrace(const char \*name, int32\_t taskId)](capi-trace-h.md#oh_hitrace_finishasynctrace) | - | 标记一个异步跟踪耗时任务的结束。  在异步操作完成后如回调函数中调用，进行结束打点。  和[OH\_HiTrace\_StartAsyncTrace()](capi-trace-h.md#oh_hitrace_startasynctrace)配对使用，参数name和taskId必须与异步跟踪的开始打点接口的对应参数值保持一致。  从API version 19开始，建议使用[OH\_HiTrace\_FinishAsyncTraceEx()](capi-trace-h.md#oh_hitrace_finishasynctraceex)接口，以便分级控制跟踪输出。 |
+| [void OH\_HiTrace\_CountTrace(const char \*name, int64\_t count)](capi-trace-h.md#oh_hitrace_counttrace) | - | 用于跟踪给定整数变量名和整数值。  多次执行该接口可以跟踪给定整数变量在不同时刻的数值变化。  从API version 19开始，建议使用[OH\_HiTrace\_CountTraceEx()](capi-trace-h.md#oh_hitrace_counttraceex)接口，以便分级控制跟踪输出。 |
+| [void OH\_HiTrace\_StartTraceEx(HiTrace\_Output\_Level level, const char \*name, const char \*customArgs)](capi-trace-h.md#oh_hitrace_starttraceex) | - | 标记一个同步跟踪耗时任务的开始，分级控制跟踪输出。  同步跟踪打点接口[OH\_HiTrace\_StartTraceEx()](capi-trace-h.md#oh_hitrace_starttraceex)和[OH\_HiTrace\_FinishTraceEx()](capi-trace-h.md#oh_hitrace_finishtraceex)必须配对使用。  [OH\_HiTrace\_StartTraceEx()](capi-trace-h.md#oh_hitrace_starttraceex)和[OH\_HiTrace\_FinishTraceEx()](capi-trace-h.md#oh_hitrace_finishtraceex)函数对可以嵌套使用，跟踪解析时使用栈式数据结构进行匹配。 |
+| [void OH\_HiTrace\_FinishTraceEx(HiTrace\_Output\_Level level)](capi-trace-h.md#oh_hitrace_finishtraceex) | - | 标记一个同步跟踪耗时任务的结束，分级控制跟踪输出。  必须和[OH\_HiTrace\_StartTraceEx()](capi-trace-h.md#oh_hitrace_starttraceex)配对使用，参数level必须与同步跟踪的开始打点接口[OH\_HiTrace\_StartTraceEx()](capi-trace-h.md#oh_hitrace_starttraceex)的对应参数值一致。  跟踪数据解析时，和其前执行流程中最近的[OH\_HiTrace\_StartTraceEx()](capi-trace-h.md#oh_hitrace_starttraceex)进行匹配。 |
+| [void OH\_HiTrace\_StartAsyncTraceEx(HiTrace\_Output\_Level level, const char \*name, int32\_t taskId, const char \*customCategory, const char \*customArgs)](capi-trace-h.md#oh_hitrace_startasynctraceex) | - | 标记一个异步跟踪耗时任务的开始，分级控制跟踪输出。  用于在异步操作执行前进行开始打点，异步跟踪开始和结束数据由于不是顺序发生的，所以解析时需要通过一个唯一的taskId进行识别。  和[OH\_HiTrace\_FinishAsyncTraceEx()](capi-trace-h.md#oh_hitrace_finishasynctraceex)配对使用，参数name和taskId相同的开始与结束打点相匹配，构成一个异步跟踪耗时任务。  如果有多个相同name的任务需要跟踪或者对同一个任务跟踪多次，并且任务同时被执行，则每次调用的taskId需不相同。  如果具有相同name的任务是串行执行的，则taskId可以相同。  不同进程的taskId不会相互干扰。 |
+| [void OH\_HiTrace\_FinishAsyncTraceEx(HiTrace\_Output\_Level level, const char \*name, int32\_t taskId)](capi-trace-h.md#oh_hitrace_finishasynctraceex) | - | 标记一个异步跟踪耗时任务的结束，分级控制跟踪输出。  用于在异步操作完成后进行结束打点，例如在回调函数中调用。  和[OH\_HiTrace\_StartAsyncTraceEx()](capi-trace-h.md#oh_hitrace_startasynctraceex)配对使用，参数level、name和taskId必须与异步跟踪开始打点接口的对应参数值保持一致。 |
 | [void OH\_HiTrace\_CountTraceEx(HiTrace\_Output\_Level level, const char \*name, int64\_t count)](capi-trace-h.md#oh_hitrace_counttraceex) | - | 标记一个跟踪的整数变量，分级控制跟踪输出。 |
 | [bool OH\_HiTrace\_IsTraceEnabled(void)](capi-trace-h.md#oh_hitrace_istraceenabled) | - | 判断当前是否开启应用trace捕获。 |
 | [int32\_t OH\_HiTrace\_RegisterTraceListener(OH\_HiTrace\_TraceEventListener callback)](capi-trace-h.md#oh_hitrace_registertracelistener) | - | 注册应用trace捕获开关通知回调，使用callback异步回调。  注册成功后，立即执行一次回调函数，后续回调函数由应用trace捕获开关状态变化触发执行。回调函数保存在应用进程内，一个进程最多可以注册10个回调函数。  若注册的回调包含耗时操作，当回调被执行时，注册或注销行为会被阻塞（等待回调执行完成）。因此，建议不要在应用主线程中注册或注销包含耗时操作的回调，避免发生应用冻屏。 |
-| [int32\_t OH\_HiTrace\_UnregisterTraceListener(int32\_t index)](capi-trace-h.md#oh_hitrace_unregistertracelistener) | - | 注销应用trace捕获开关通知回调。  使用[OH\_HiTrace\_RegisterTraceListener](capi-trace-h.md#oh_hitrace_registertracelistener)返回的回调索引，注销该索引关联的回调函数。 |
+| [int32\_t OH\_HiTrace\_UnregisterTraceListener(int32\_t index)](capi-trace-h.md#oh_hitrace_unregistertracelistener) | - | 注销应用trace捕获开关通知回调。  使用[OH\_HiTrace\_RegisterTraceListener()](capi-trace-h.md#oh_hitrace_registertracelistener)返回的回调索引，注销该索引关联的回调函数。 |
 
 ## 枚举类型说明
 
@@ -140,11 +140,11 @@ HiTrace跟踪标志。
 | HITRACE\_FLAG\_DEFAULT = 0 | 默认标志。  **起始版本：** 12 |
 | HITRACE\_FLAG\_INCLUDE\_ASYNC = 1 << 0 | 异步调用标志。  设置该标志，同时跟踪同步和异步调用；默认只跟踪同步调用。  **起始版本：** 12 |
 | HITRACE\_FLAG\_DONOT\_CREATE\_SPAN = 1 << 1 | 无分支标志。  设置该标志，不创建分支信息；默认创建分支信息。  **起始版本：** 12 |
-| HITRACE\_FLAG\_TP\_INFO = 1 << 2 | 埋点标志。  调试场景下设置该标志，调用信息埋点接口[OH\_HiTrace\_Tracepoint](capi-trace-h.md#oh_hitrace_tracepoint)时，会打印埋点信息hilog日志；默认不打印埋点信息hilog日志。  **起始版本：** 12 |
-| HITRACE\_FLAG\_NO\_BE\_INFO = 1 << 3 | 无开始结束信息标志。  调试场景下设置该标志，调用开始跟踪接口[OH\_HiTrace\_BeginChain](capi-trace-h.md#oh_hitrace_beginchain)和结束跟踪接口[OH\_HiTrace\_EndChain](capi-trace-h.md#oh_hitrace_endchain)时，分别会打印开始、结束跟踪信息hilog日志；默认不打印开始、结束跟踪信息hilog日志。  **起始版本：** 12 |
+| HITRACE\_FLAG\_TP\_INFO = 1 << 2 | 埋点标志。  调试场景下设置该标志，调用信息埋点接口[OH\_HiTrace\_Tracepoint()](capi-trace-h.md#oh_hitrace_tracepoint)时，会打印埋点信息hilog日志；默认不打印埋点信息hilog日志。  **起始版本：** 12 |
+| HITRACE\_FLAG\_NO\_BE\_INFO = 1 << 3 | 无开始结束信息标志。  调试场景下设置该标志，调用开始跟踪接口[OH\_HiTrace\_BeginChain()](capi-trace-h.md#oh_hitrace_beginchain)和结束跟踪接口[OH\_HiTrace\_EndChain()](capi-trace-h.md#oh_hitrace_endchain)时，分别会打印开始、结束跟踪信息hilog日志；默认不打印开始、结束跟踪信息hilog日志。  **起始版本：** 12 |
 | HITRACE\_FLAG\_DONOT\_ENABLE\_LOG = 1 << 4 | 日志关联标志。  设置该标志，不会在hilog日志中附加HiTraceId信息；默认会在hilog日志中附加HiTraceId信息。  **起始版本：** 12 |
 | HITRACE\_FLAG\_FAULT\_TRIGGER = 1 << 5 | 故障触发标志。预置标志，暂未启用。  **起始版本：** 12 |
-| HITRACE\_FLAG\_D2D\_TP\_INFO = 1 << 6 | 设备间埋点标志。[HITRACE\_FLAG\_TP\_INFO](capi-trace-h.md#hitrace_flag)的一个子集，调试场景下使用。  当已设置[HITRACE\_FLAG\_TP\_INFO](capi-trace-h.md#hitrace_flag)标志时，[HITRACE\_FLAG\_D2D\_TP\_INFO](capi-trace-h.md#hitrace_flag)标志不生效；当未设置[HITRACE\_FLAG\_TP\_INFO](capi-trace-h.md#hitrace_flag)标志时，设置[HITRACE\_FLAG\_D2D\_TP\_INFO](capi-trace-h.md#hitrace_flag)标志，此时调用信息埋点接口[OH\_HiTrace\_Tracepoint](capi-trace-h.md#oh_hitrace_tracepoint)，仅当mode参数为设备间通信[HITRACE\_CM\_DEVICE](capi-trace-h.md#hitrace_communication_mode)的情况下，会打印埋点信息hilog日志。  **起始版本：** 12 |
+| HITRACE\_FLAG\_D2D\_TP\_INFO = 1 << 6 | 设备间埋点标志。[HITRACE\_FLAG\_TP\_INFO](capi-trace-h.md#hitrace_flag)的一个子集，调试场景下使用。  当已设置[HITRACE\_FLAG\_TP\_INFO](capi-trace-h.md#hitrace_flag)标志时，[HITRACE\_FLAG\_D2D\_TP\_INFO](capi-trace-h.md#hitrace_flag)标志不生效；当未设置[HITRACE\_FLAG\_TP\_INFO](capi-trace-h.md#hitrace_flag)标志时，设置[HITRACE\_FLAG\_D2D\_TP\_INFO](capi-trace-h.md#hitrace_flag)标志，此时调用信息埋点接口[OH\_HiTrace\_Tracepoint()](capi-trace-h.md#oh_hitrace_tracepoint)，仅当mode参数为设备间通信[HITRACE\_CM\_DEVICE](capi-trace-h.md#hitrace_communication_mode)的情况下，会打印埋点信息hilog日志。  **起始版本：** 12 |
 
 ### HiTrace\_Tracepoint\_Type
 
@@ -394,7 +394,7 @@ void OH_HiTrace_IdFromBytes(HiTraceId *id, const uint8_t *pIdArray, int len)
 
 根据大端序字节数组创建[HiTraceId](capi-hitrace-hitraceid.md)。
 
-和[OH\_HiTrace\_IdToBytes](capi-trace-h.md#oh_hitrace_idtobytes)成对使用，解析序列化后的大端序字节数据，还原为HiTraceId。
+和[OH\_HiTrace\_IdToBytes()](capi-trace-h.md#oh_hitrace_idtobytes)成对使用，解析序列化后的大端序字节数据，还原为HiTraceId。
 
 **起始版本：** 12
 
@@ -686,11 +686,11 @@ void OH_HiTrace_StartTrace(const char *name)
 
 标记一个同步跟踪耗时任务的开始。
 
-同步跟踪打点接口[OH\_HiTrace\_StartTrace](capi-trace-h.md#oh_hitrace_starttrace)和[OH\_HiTrace\_FinishTrace](capi-trace-h.md#oh_hitrace_finishtrace)必须配对使用。
+同步跟踪打点接口[OH\_HiTrace\_StartTrace()](capi-trace-h.md#oh_hitrace_starttrace)和[OH\_HiTrace\_FinishTrace()](capi-trace-h.md#oh_hitrace_finishtrace)必须配对使用。
 
-[OH\_HiTrace\_StartTrace](capi-trace-h.md#oh_hitrace_starttrace)和[OH\_HiTrace\_FinishTrace](capi-trace-h.md#oh_hitrace_finishtrace)函数对可以嵌套使用，跟踪解析时使用栈式数据结构进行匹配。
+[OH\_HiTrace\_StartTrace()](capi-trace-h.md#oh_hitrace_starttrace)和[OH\_HiTrace\_FinishTrace()](capi-trace-h.md#oh_hitrace_finishtrace)函数对可以嵌套使用，跟踪解析时使用栈式数据结构进行匹配。
 
-从API version 19开始，建议使用[OH\_HiTrace\_StartTraceEx](capi-trace-h.md#oh_hitrace_starttraceex)接口，以便分级控制跟踪输出。
+从API version 19开始，建议使用[OH\_HiTrace\_StartTraceEx()](capi-trace-h.md#oh_hitrace_starttraceex)接口，以便分级控制跟踪输出。
 
 **起始版本：** 10
 
@@ -710,9 +710,9 @@ void OH_HiTrace_FinishTrace(void)
 
 标记一个同步跟踪耗时任务的结束。
 
-必须和[OH\_HiTrace\_StartTrace](capi-trace-h.md#oh_hitrace_starttrace)配对使用。跟踪解析时，和其前执行流程中最近的[OH\_HiTrace\_StartTrace](capi-trace-h.md#oh_hitrace_starttrace)进行匹配。
+必须和[OH\_HiTrace\_StartTrace()](capi-trace-h.md#oh_hitrace_starttrace)配对使用。跟踪解析时，和其前执行流程中最近的[OH\_HiTrace\_StartTrace()](capi-trace-h.md#oh_hitrace_starttrace)进行匹配。
 
-从API version 19开始，建议使用[OH\_HiTrace\_FinishTraceEx](capi-trace-h.md#oh_hitrace_finishtraceex)接口，以便分级控制跟踪输出。
+从API version 19开始，建议使用[OH\_HiTrace\_FinishTraceEx()](capi-trace-h.md#oh_hitrace_finishtraceex)接口，以便分级控制跟踪输出。
 
 **起始版本：** 10
 
@@ -728,13 +728,13 @@ void OH_HiTrace_StartAsyncTrace(const char *name, int32_t taskId)
 
 用于在异步操作前调用进行开始打点，异步跟踪开始和结束数据由于不是顺序发生的，所以解析时需要通过一个唯一的taskId进行识别。
 
-必须和[OH\_HiTrace\_FinishAsyncTrace](capi-trace-h.md#oh_hitrace_finishasynctrace)配对使用，参数name和taskId相同的开始与结束打点相匹配，构成一个异步跟踪耗时任务。
+必须和[OH\_HiTrace\_FinishAsyncTrace()](capi-trace-h.md#oh_hitrace_finishasynctrace)配对使用，参数name和taskId相同的开始与结束打点相匹配，构成一个异步跟踪耗时任务。
 
 如果有多个相同name的任务需要跟踪或者对同一个任务跟踪多次，并且任务同时被执行，则每次调用的taskId需不相同。
 
 如果具有相同name的任务是串行执行的，则taskId可以相同。
 
-从API version 19开始，建议使用[OH\_HiTrace\_StartAsyncTraceEx](capi-trace-h.md#oh_hitrace_startasynctraceex)接口，以便分级控制跟踪输出与跟踪聚类。
+从API version 19开始，建议使用[OH\_HiTrace\_StartAsyncTraceEx()](capi-trace-h.md#oh_hitrace_startasynctraceex)接口，以便分级控制跟踪输出与跟踪聚类。
 
 **起始版本：** 10
 
@@ -757,9 +757,9 @@ void OH_HiTrace_FinishAsyncTrace(const char *name, int32_t taskId)
 
 在异步操作完成后如回调函数中调用，进行结束打点。
 
-和[OH\_HiTrace\_StartAsyncTrace](capi-trace-h.md#oh_hitrace_startasynctrace)配对使用，参数name和taskId必须与异步跟踪的开始打点接口的对应参数值保持一致。
+和[OH\_HiTrace\_StartAsyncTrace()](capi-trace-h.md#oh_hitrace_startasynctrace)配对使用，参数name和taskId必须与异步跟踪的开始打点接口的对应参数值保持一致。
 
-从API version 19开始，建议使用[OH\_HiTrace\_FinishAsyncTraceEx](capi-trace-h.md#oh_hitrace_finishasynctraceex)接口，以便分级控制跟踪输出。
+从API version 19开始，建议使用[OH\_HiTrace\_FinishAsyncTraceEx()](capi-trace-h.md#oh_hitrace_finishasynctraceex)接口，以便分级控制跟踪输出。
 
 **起始版本：** 10
 
@@ -803,9 +803,9 @@ void OH_HiTrace_StartTraceEx(HiTrace_Output_Level level, const char *name, const
 
 标记一个同步跟踪耗时任务的开始，分级控制跟踪输出。
 
-同步跟踪打点接口[OH\_HiTrace\_StartTraceEx](capi-trace-h.md#oh_hitrace_starttraceex)和[OH\_HiTrace\_FinishTraceEx](capi-trace-h.md#oh_hitrace_finishtraceex)必须配对使用。
+同步跟踪打点接口[OH\_HiTrace\_StartTraceEx()](capi-trace-h.md#oh_hitrace_starttraceex)和[OH\_HiTrace\_FinishTraceEx()](capi-trace-h.md#oh_hitrace_finishtraceex)必须配对使用。
 
-[OH\_HiTrace\_StartTraceEx](capi-trace-h.md#oh_hitrace_starttraceex)和[OH\_HiTrace\_FinishTraceEx](capi-trace-h.md#oh_hitrace_finishtraceex)函数对可以嵌套使用，跟踪解析时使用栈式数据结构进行匹配。
+[OH\_HiTrace\_StartTraceEx()](capi-trace-h.md#oh_hitrace_starttraceex)和[OH\_HiTrace\_FinishTraceEx()](capi-trace-h.md#oh_hitrace_finishtraceex)函数对可以嵌套使用，跟踪解析时使用栈式数据结构进行匹配。
 
 **起始版本：** 19
 
@@ -827,9 +827,9 @@ void OH_HiTrace_FinishTraceEx(HiTrace_Output_Level level)
 
 标记一个同步跟踪耗时任务的结束，分级控制跟踪输出。
 
-必须和[OH\_HiTrace\_StartTraceEx](capi-trace-h.md#oh_hitrace_starttraceex)配对使用，参数level必须与同步跟踪的开始打点接口[OH\_HiTrace\_StartTraceEx](capi-trace-h.md#oh_hitrace_starttraceex)的对应参数值一致。
+必须和[OH\_HiTrace\_StartTraceEx()](capi-trace-h.md#oh_hitrace_starttraceex)配对使用，参数level必须与同步跟踪的开始打点接口[OH\_HiTrace\_StartTraceEx()](capi-trace-h.md#oh_hitrace_starttraceex)的对应参数值一致。
 
-跟踪数据解析时，和其前执行流程中最近的[OH\_HiTrace\_StartTraceEx](capi-trace-h.md#oh_hitrace_starttraceex)进行匹配。
+跟踪数据解析时，和其前执行流程中最近的[OH\_HiTrace\_StartTraceEx()](capi-trace-h.md#oh_hitrace_starttraceex)进行匹配。
 
 **起始版本：** 19
 
@@ -851,7 +851,7 @@ void OH_HiTrace_StartAsyncTraceEx(HiTrace_Output_Level level, const char *name, 
 
 用于在异步操作执行前进行开始打点，异步跟踪开始和结束数据由于不是顺序发生的，所以解析时需要通过一个唯一的taskId进行识别。
 
-和[OH\_HiTrace\_FinishAsyncTraceEx](capi-trace-h.md#oh_hitrace_finishasynctraceex)配对使用，参数name和taskId相同的开始与结束打点相匹配，构成一个异步跟踪耗时任务。
+和[OH\_HiTrace\_FinishAsyncTraceEx()](capi-trace-h.md#oh_hitrace_finishasynctraceex)配对使用，参数name和taskId相同的开始与结束打点相匹配，构成一个异步跟踪耗时任务。
 
 如果有多个相同name的任务需要跟踪或者对同一个任务跟踪多次，并且任务同时被执行，则每次调用的taskId需不相同。
 
@@ -883,7 +883,7 @@ void OH_HiTrace_FinishAsyncTraceEx(HiTrace_Output_Level level, const char *name,
 
 用于在异步操作完成后进行结束打点，例如在回调函数中调用。
 
-和[OH\_HiTrace\_StartAsyncTraceEx](capi-trace-h.md#oh_hitrace_startasynctraceex)配对使用，参数level、name和taskId必须与异步跟踪开始打点接口的对应参数值保持一致。
+和[OH\_HiTrace\_StartAsyncTraceEx()](capi-trace-h.md#oh_hitrace_startasynctraceex)配对使用，参数level、name和taskId必须与异步跟踪开始打点接口的对应参数值保持一致。
 
 **起始版本：** 19
 
@@ -971,7 +971,7 @@ int32_t OH_HiTrace_UnregisterTraceListener(int32_t index)
 
 注销应用trace捕获开关通知回调。
 
-使用[OH\_HiTrace\_RegisterTraceListener](capi-trace-h.md#oh_hitrace_registertracelistener)返回的回调索引，注销该索引关联的回调函数。
+使用[OH\_HiTrace\_RegisterTraceListener()](capi-trace-h.md#oh_hitrace_registertracelistener)返回的回调索引，注销该索引关联的回调函数。
 
 **起始版本：** 22
 

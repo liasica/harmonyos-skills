@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-animate
 title: transform样式动画
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 动效开发指导 > CSS动画 > transform样式动画
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:28+08:00
+scraped_at: 2026-12-27T07:27:53+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:afdc3d97786aa3a2a34d0bda0ac8136878dd0915db53e7c539608aae3b04639c
+content_hash: sha256:0d600a0f016c8b28f827245de6a6dec943d5d87209fa4235373900d53a64ce4f
 ---
 
 设置transform属性对组件进行旋转、缩放、移动和倾斜。
@@ -96,7 +96,7 @@ content_hash: sha256:afdc3d97786aa3a2a34d0bda0ac8136878dd0915db53e7c539608aae3b0
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/IRAu-WVlSEyV7GAWgB6bKw/zh-cn_image_0000002812745062.png?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B808007B1DE7AB3E92B214382B0430E5F7F262659132290E8BCE9683F034A68)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/Hv5JC6muT9OIBnX8HLeBIg/zh-cn_image_0000002815738014.png?HW-CC-KV=V1&HW-CC-Date=20261226T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=94DD39D05B0D39DEE3163BA40FD367F9ACAE3ADB420FDAD069A4F3730D79C01A)
 
 ## 设置平移动画
 
@@ -174,7 +174,7 @@ content_hash: sha256:afdc3d97786aa3a2a34d0bda0ac8136878dd0915db53e7c539608aae3b0
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/8P-jfDpQQoGbxRr1Lp6iXg/zh-cn_image_0000002840744907.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=955C92182FF331978416D445A02509F7E8AC09412FE3400EA226962B148F3696)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/blp_Ge5MSx66ChOq39s0PA/zh-cn_image_0000002815578044.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFE9683A5DA912B891909A8AA62207F299628A6C7B48EF3D24D8B1540BA27765)
 
 ## 设置旋转动画
 
@@ -306,7 +306,7 @@ content_hash: sha256:afdc3d97786aa3a2a34d0bda0ac8136878dd0915db53e7c539608aae3b0
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/HHusSsA0ScaSdCK9K_om_Q/zh-cn_image_0000002840624915.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8B2EA2658732E1D1466BB3E32636E51951A377DD2EE430B241BADC583EF331C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/j9LxPS8NQoqnSspnRLNK5A/zh-cn_image_0000002843857787.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=C80AAC0DAC406E33C485D7B0C7E7AB4F568EFC0F1F4E3734EFC091AB2C89A61A)
 
 **说明** 
 
@@ -418,7 +418,7 @@ text{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/2yV41RvRTTWYkEUxjZTrVg/zh-cn_image_0000002812585062.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=15A0AAF0E514833BE5E467DA088677743F04791FA059F6718E09C82B9E84A5A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/yPDZztlaSHWu6O2ZtTzXHw/zh-cn_image_0000002843777805.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4CCDB18EFEB64B84730DA3925449CA776A665728672227DE64A1D69709392BF)
 
 **说明** 
 
@@ -466,7 +466,7 @@ matrix是一个参数为六个值的矩阵，6个值分别代表：scaleX, skewY
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/eEXHw0AjTOOlJvIj4TIc6w/zh-cn_image_0000002812745064.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7B4CA7094D65E2E2839269D1D183D8927F6B2E4CA1675A00F4F16CA88619F24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/YWik7LScR3yLv974pkOHUg/zh-cn_image_0000002815738016.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDDD5D1D5380FCDABE9A73B90D3D3B355650943B7D17DCA6889C93AD91884F85)
 
 ## 整合transform属性
 
@@ -575,7 +575,7 @@ transform可以设置多个值并且多个值可同时设置，下面案例中�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/4-yVkaRhRjGVbexo_WfTLw/zh-cn_image_0000002840744909.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AAE026A4880B383BEC3ABC401AAD44C365B1EDFE58349D749472FDB3AB89916)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/h088VyBjTEWWQJk6gN2vHg/zh-cn_image_0000002815578046.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232753Z&HW-CC-Expire=31536000000&HW-CC-Sign=F43EEBD2B93C1974AB0450442292F63A59BD995CBECBF8E2254B5FC6025583FF)
 
 **说明** 
 

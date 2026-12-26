@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/neural-networ
 title: Neural Network Runtime Kit简介
 breadcrumb: 指南 > AI > Neural Network Runtime Kit（Neural Network运行时服务） > Neural Network Runtime Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:50+08:00
-doc_updated_at: 2026-03-12
-content_hash: sha256:0c44951ae88d77190eb32cf7aeeb82d405fe431478883bb80578ed378b16eadb
+scraped_at: 2026-12-27T07:29:17+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:5a3e87d403e8abb82be9c4157e01061120b5202f24f0f4b0e2d756b9096265d4
 ---
 
 ## 使用场景
@@ -32,7 +32,7 @@ AI推理框架和应用开发者也可以无需调用NNRt构图接口，直接�
 
 **图1** Neural Network Runtime架构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/d_MsFjCfSsSe5Xj4Wavtyg/zh-cn_image_0000002840626361.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000050Z&HW-CC-Expire=31536000000&HW-CC-Sign=37D770F307F9667AFD8FD11112D133E0B222930F3EE51A1E12213B3CD8F6932C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/w-1BovPeTJimgy0SXMWgTw/zh-cn_image_0000002815739458.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232917Z&HW-CC-Expire=31536000000&HW-CC-Sign=81E2C29AD8837933B03D2CBCA8D248E63F5BB4F054BDB612EB3C617914FF0523)
 
 ## 亮点特征
 
@@ -47,7 +47,7 @@ AI推理框架和应用开发者也可以无需调用NNRt构图接口，直接�
 
 * NNRt仅可提供已在底层接入的AI加速硬件的AI推理能力，不提供CPU等通用硬件上的AI推理能力。
 * NNRt仅能提供大多数AI硬件共有的基础AI推理能力和硬件属性配置，例如编译、执行、内存管理、优先级、性能模式等。如果希望配置某款AI硬件特有的硬件属性，可以通过NNRt提供的自定义扩展属性接口配置，具体属性名称和值需要查阅硬件厂商的文档。
-* NNRt目前支持常用算子56个，后续版本会逐步增加。注意NNRt的算子并没有具体实现，仅作为内部模型图的元素对接底层AI硬件，具体算子实现其实是在AI硬件驱动中。
+* 注意NNRt的算子并没有具体实现，仅作为内部模型图的元素对接底层AI硬件，具体算子实现其实是在AI硬件驱动中。
 * NNRt目前仅支持同步推理，计划在后续版本支持异步推理。
 * NNRt不支持多线程并发构图，是否支持并发编译和执行取决于底层硬件驱动是否支持。
 

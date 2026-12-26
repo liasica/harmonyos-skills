@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permi
 title: 声明权限
 breadcrumb: 指南 > 系统 > 安全 > 程序访问控制 > 应用权限管控 > 申请应用权限 > 声明权限
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:30+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:465984b51a56cf91f5388aa392ff05877943b6424510910fe73ae63760be694f
+scraped_at: 2026-12-27T07:28:03+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:11d12942dc54314c5cfca5d64bad75fec7ea2e5acda26e4f05dee5d10dcdedc2
 ---
 
 应用在申请权限时，需在项目的配置文件中逐个声明所需权限，否则无法获取授权，并可能导致应用上架申请被驳回。
@@ -88,8 +88,6 @@ content_hash: sha256:465984b51a56cf91f5388aa392ff05877943b6424510910fe73ae63760b
    反例（未明确告知用户实际使用场景/功能）：使用相机；获取相机权限；需要权限。
 
    反例（权限使用理由和实际调用权限功能不符）：录制音频用于语音聊天；获取蓝牙权限用于多设备之间传输文件。
-
-   如需了解更多权限使用理由的案例讲解，可参考[隐私合规问题小学堂——未同步告知权限的使用目的](https://developer.huawei.com/consumer/cn/forum/topic/0208158494714878699?fid=0102104600515103427)。
 2. 字串应为直白、具体、易理解的完整短句， 用于向用户说明应用使用敏感权限的理由。句子避免使用被动语态，并以句号结尾。
 
    * **建议句式**：用于做某事。

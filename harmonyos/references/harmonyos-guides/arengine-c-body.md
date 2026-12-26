@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-c-bo
 title: 人体跟踪与骨骼关键点识别（C/C++）
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 人体骨骼点识别与跟踪 > 人体跟踪与骨骼关键点识别（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:11+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ec816fdc949f38ea06bf1605fbbcba76e7f1fc5a2866fae417d50a1ab3c10907
+scraped_at: 2026-12-27T07:28:43+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:69382df556e9ff1adf5b6b2121c30d12d198fc5403e682003ad6426266585f6e
 ---
 
 ## 约束与限制
 
-从6.1.0(23)开始，人体跟踪与骨骼关键点识别能力支持部分Phone、部分Tablet设备、TV设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持人体骨骼点识别与跟踪特性（[ARENGINE\_FEATURE\_TYPE\_BODY](../harmonyos-references/arengine-capi-arengine.md#arengine_featuretype)）。
+从API版本6.1.0(23)开始，人体跟踪与骨骼关键点识别能力支持部分Phone、部分Tablet设备、TV设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持人体骨骼点识别与跟踪特性（[ARENGINE\_FEATURE\_TYPE\_BODY](../harmonyos-references/arengine-capi-arengine.md#arengine_featuretype)）。
 
 ## 接口说明
 

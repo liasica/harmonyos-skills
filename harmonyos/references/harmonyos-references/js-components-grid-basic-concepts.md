@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: 基本概念
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 栅格组件 > 基本概念
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:38+08:00
+scraped_at: 2026-12-27T07:30:49+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:749b7e12f926d945464e2d5d47d41b48a44da9dd1ddf6ea0c61f735aee2ada28
+content_hash: sha256:66edaa0f19d4caa4d2dbd4198aabda4724734954e66e02bee54dd58fcc7d48ca
 ---
 
 提供栅格布局效果，通过栅格系统进行元素布局，主要提供<grid-container>、<grid-row>、<grid-col>栅格容器组件。
@@ -30,7 +30,7 @@ content_hash: sha256:749b7e12f926d945464e2d5d47d41b48a44da9dd1ddf6ea0c61f735aee2
 
    是用来辅助布局的主要定位工具，不同的屏幕尺寸匹配不同的Columns数量来辅助布局定位。Columns的宽度在保证Margins和Gutters符合规范的情况下，根据实际设备的宽度和Columns数量自动计算每一个Columns的宽度。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/kTh-2ZwOSKqFrgh4OyZHbg/zh-cn_image_0000002812587542.png?HW-CC-KV=V1&HW-CC-Date=20261225T000238Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C832FCDDF52633F76F271FE602ACECF56B3BC8B8DC9D1E4E59C100D3A42C8F0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/EW4LxK2GRPiFV4zWRmubXw/zh-cn_image_0000002815580512.png?HW-CC-KV=V1&HW-CC-Date=20261226T233049Z&HW-CC-Expire=31536000000&HW-CC-Sign=6346FEE0CCA4DBF29715E398B1AA1E8878A8E74704F9C2033A72BD0BB8563BA1)
 
    **栅格断点系统**
 

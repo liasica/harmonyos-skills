@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/rawheap-trans
 title: rawheap-translator工具
 breadcrumb: 指南 > 系统 > 调测调优 > 调试命令 > 命令行工具 > rawheap-translator工具
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:51+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:7a27763943b360a9d2e9526745291e9881c409a7739159162b6a02998acb7694
+scraped_at: 2026-12-27T07:28:31+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:16a34063b1f1348560c510823ad1ddf491fc5a00185fa7d5a20d5ea5b817ef85
 ---
 
 ## 使用场景
@@ -233,3 +233,16 @@ rawheap文件的大小和生成耗时与当前ArkTS堆内存大小及存活对�
 **解决措施**
 
 使用[DevEco Studio 6.1.1 Release](https://developer.huawei.com/consumer/cn/download/deveco-studio)及以上版本的工具。
+
+### 解析时内存不足
+
+**问题现象**：工具解析过程中异常退出，未生成.heapsnapshot文件，且没有[ERROR]日志。终端输出如下：
+
+```text
+libc++abi: terminating due to uncaught exception of type std::bad_alloc: std::bad_alloc
+```
+
+**原因与处理**：工具解析时会将rawheap文件中的对象数据读入内存，并为每个对象及其引用关系构建节点和边。因此，解析时占用的内存通常是rawheap文件大小的数倍。当主机可用内存不足时，内存分配失败，工具异常退出。可采取以下处理措施：
+
+* 关闭其他占用内存的程序后重试。
+* 若主机内存仍不满足要求，更换到内存更大的主机上执行解析。

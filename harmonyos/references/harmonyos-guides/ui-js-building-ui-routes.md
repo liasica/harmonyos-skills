@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-buildin
 title: 页面路由
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 构建用户界面 > 页面路由
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:27+08:00
+scraped_at: 2026-12-27T07:27:52+08:00
 doc_updated_at: 2026-07-03
-content_hash: sha256:260b18753b33130e48a240a18ae140d4bc4ec922c2f6d5c74f2bd1e530011bfd
+content_hash: sha256:36b71ff52569defa46ce68ea921f79c1426acf7a938c72b97baab5c8425a8abc
 ---
 
 很多应用由多个页面组成，比如用户可以从音乐列表页面点击歌曲，跳转到该歌曲的播放界面。开发者需要通过页面路由将这些页面串联起来，按需实现跳转。
@@ -85,4 +85,4 @@ export default {
 
 运行效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/dJV5XF4FRz-oCUTSIkR-GQ/zh-cn_image_0000002840744849.png?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F4FD2F91A841B46E8ECABA11192C0EE60F596ADAEC34820A480B92BA4D1AE49)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/qfTs2nB6S7CSz90Nq0IcWQ/zh-cn_image_0000002815577986.png?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E0E81E676173BA6C32A0FEEC7098EB160CEA0A5E34A71B2E07ABA43047FF8AE)

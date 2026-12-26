@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/openmp-guidel
 title: OpenMP应用构建和运行指南
 breadcrumb: 指南 > NDK开发 > 代码开发 > OpenMP支持 > OpenMP应用构建和运行指南
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:55+08:00
+scraped_at: 2026-12-27T07:29:22+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:068cf2b128aa345accf50445990281ea47c7cc373d9f18b83ed6b6286d06ee70
+content_hash: sha256:835cf03f2dc396ae8f1b1fbcdf77f585e8b105240bb92a961958adab531ad17c
 ---
 
 HarmonyOS NDK中提供了OpenMP的动态库和静态库文件，支持开发者在Native应用中使用OpenMP。本文用于指导开发者在[DevEco Studio](https://developer.huawei.com/consumer/cn/deveco-studio/)中调用库文件使用OpenMP的并行化能力，更详细的使用示例和API标准请查看官方文档[clang-OpenMPSupport](https://clang.llvm.org/docs/OpenMPSupport.html)。
@@ -155,10 +155,10 @@ struct Index {
 
 运行前请检查设备连接并配置好[Signature](../doccenter-deveco-studio/ide-signing-auto.md)信息。直接点击右上角运行按钮，应用启动后设备进入“Hello OpenMP”界面，点击“Hello OpenMP”标签，打开DevEco Studio下方“Log”查看页面，即可看到并行打印的“Hello OpenMP！”消息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/q4aaVLIRQ7ebvqPxFtiyng/zh-cn_image_0000002812746552.png?HW-CC-KV=V1&HW-CC-Date=20261225T000055Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E9C3ED2E5678A754CA331DACC3F3AB19D7C9125BBD56B95641CF6D9AE446A73)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/SUtFxTiiTSeN0Gi931wmDA/zh-cn_image_0000002843859271.png?HW-CC-KV=V1&HW-CC-Date=20261226T232921Z&HW-CC-Expire=31536000000&HW-CC-Sign=C590E5AB3F1121F02FBFFF31F2460C1B9D35400E61FB7116A8D481DF1785EF0F)
 
 **注意** 
 
 OpenMP程序运行时，HiLog中会输出“dlopen\_impl load library header failed for libarcher.so”的报错信息（如下图）。该报错信息中提到的libarcher.so，在OpenMP程序开启Tsan检测时才需要使用。目前HarmonyOS未支持OpenMP程序的Tsan检测能力，因此该错误信息可忽略，不影响程序正常运行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Pdu6vbw7SZmhbnye3o7KiQ/zh-cn_image_0000002840746393.png?HW-CC-KV=V1&HW-CC-Date=20261225T000055Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCAF4399E6FAD693030958CBE032D078C34B13A730F1E36A364B7D3CBABFBF0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/U50BoamzTMyDTV-9LoMMhg/zh-cn_image_0000002843779291.png?HW-CC-KV=V1&HW-CC-Date=20261226T232921Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7E3243F1703CC7E845DC08A584BAED9B7E3278A88C8CB05E848080543948B6F)

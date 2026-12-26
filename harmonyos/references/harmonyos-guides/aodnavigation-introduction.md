@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/aodnavigation
 title: AOD Navigation Kit简介
 breadcrumb: 指南 > 系统 > 硬件 > AOD Navigation Kit（熄屏导航服务） > AOD Navigation Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:59+08:00
+scraped_at: 2026-12-27T07:28:25+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:e47dbe80cf2f78db7257ac843185fa90b9ad31ce8d61db404e79b8bcfb8fabba
+content_hash: sha256:5888153e5b5f0238414dfe4656f66426e3c56ee968649c6d586b1c0d97fced8d
 ---
 
 从API版本26.0.0开始，新增AOD Navigation Kit（熄屏导航服务）。
@@ -31,7 +31,7 @@ AOD（Always On Display，熄屏显示）界面实时显示当前导航状态和
 1. 此种接入方式下，熄屏导航场景功耗对比设备解锁亮屏场景下应用导航功耗预计收益50%。
 2. 能力约束：熄屏导航时不支持联网功能、无法连接wearable设备数据、仅提供固定范围数据项代理能力。当前代理数据能力支持：里程、步数、步频、全程耗时、运动耗时、累计爬升、累计下降、当前速度、全程平均速度、运动平均速度、当前配速、平均配速。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/cEiEeH4ERPyqm57v2IK4dQ/zh-cn_image_0000002840745367.png?HW-CC-KV=V1&HW-CC-Date=20261224T235959Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9F493D8E4C01EEBBBEDF7BCA0E9A93E9C697778917314F3DAC29DFE170A03A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/GKMXY7QBSuOcX7igvas71Q/zh-cn_image_0000002815578504.png?HW-CC-KV=V1&HW-CC-Date=20261226T232825Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8098854A5CABAD3858D0ED353271A866915FCE8FA5AC9185200AD9A8D53C6B8)
 
 说明：
 
@@ -45,7 +45,7 @@ AOD（Always On Display，熄屏显示）界面实时显示当前导航状态和
 1. 此种接入方式下，熄屏导航时应用不进入休眠状态，熄屏导航场景功耗对比设备解锁亮屏下导航功耗预计收益20%。
 2. 无能力约束，熄屏导航数据依旧来源于应用，熄屏导航时开发者仍可支持联网功能、可支持连接wearable设备数据（如步数、心率等）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Y_cpNc3lSmStVwhxigTpPQ/zh-cn_image_0000002840625379.png?HW-CC-KV=V1&HW-CC-Date=20261224T235959Z&HW-CC-Expire=31536000000&HW-CC-Sign=36ADA698BF8E512F370C7611299224BD0936C5B0889D6125AAE55E795BC5743F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/i2KHCmjmTiWmOA2yz9YLnw/zh-cn_image_0000002843858247.png?HW-CC-KV=V1&HW-CC-Date=20261226T232825Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD4BD5EE0C1E6668B4493D3D9DC6A556273A6E2C45DF522EDF05273E4F110181)
 
 说明：
 

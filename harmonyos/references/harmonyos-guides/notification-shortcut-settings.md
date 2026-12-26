@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-
 title: 应用内通知设置快捷入口开发指导
 breadcrumb: 指南 > 应用服务 > Notification Kit（用户通知服务） > 应用内通知设置快捷入口开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:37+08:00
+scraped_at: 2026-12-27T07:29:04+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:5fead74f900423b93cc69dc5196c24a8c627fe0fe8bde81f739b2590406d71fd
+content_hash: sha256:07096a4bf2704eb6253a70e2063700d63b8b05a6bde559477819f20363e02836
 ---
 
 ## 使用场景
@@ -16,11 +16,11 @@ content_hash: sha256:5fead74f900423b93cc69dc5196c24a8c627fe0fe8bde81f739b2590406
 
 “设置 > 通知和状态栏 > XX应用”页面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/HcoDTIwpR1OPiAKiRLrJyA/zh-cn_image_0000002812586202.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F11768AB25206C67481DB1466A7AE698EE1E8BC7DA24A59EFAFFCC6205C3DCE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/Fr1paeSVQdGmk0PhAFLRzA/zh-cn_image_0000002815579184.png?HW-CC-KV=V1&HW-CC-Date=20261226T232903Z&HW-CC-Expire=31536000000&HW-CC-Sign=B99066B6F4DD5D045B2569567194A574EAC1D3DFA68156431A4B29AAA6099093)
 
 通知中心页面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/P3YjAcyBRgOmo73q68SPpg/zh-cn_image_0000002812746206.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBC097A6BF41A891E63AD883FCB080B77487FDD5506A4FC8034641A5308F62C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/iXITTbdUT1abUVGNWfRHAg/zh-cn_image_0000002843858927.png?HW-CC-KV=V1&HW-CC-Date=20261226T232903Z&HW-CC-Expire=31536000000&HW-CC-Sign=1449AB975ED452AFDD5234E63F4EB72BE109766EE37929A54EA24B5AF067B868)
 
 ## 开发准备
 

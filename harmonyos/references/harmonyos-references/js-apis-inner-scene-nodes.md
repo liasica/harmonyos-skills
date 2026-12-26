@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: SceneNode
 breadcrumb: API参考 > 图形 > ArkGraphics 3D（方舟3D图形） > ArkTS API > graphics3d > SceneNode
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:37+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:286a402b401a5d761da0d9486d2a3584b7623344c89da82061a8aec252a511d6
+scraped_at: 2026-12-27T07:32:59+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:95797679ca5db1b96ea06c5fe53ce8b637202aa45b80f2264fdffa8dbcbce959
 ---
 
 本模块提供ArkGraphics 3D中场景资源节点的类型及操作方法。SceneNode是3D场景的基础构建单元，它允许开发者通过层级结构管理场景中的对象，实现高效的场景组织与交互控制。
@@ -263,8 +263,8 @@ function get(): void {
     if (result) {
       let node : Node | null = result.getNodeByPath("rootNode/Scene/");
       if (node) {
-        // 从children中get 0号节点
-        result.root?.children.get(0)?.children.insertAfter(node, null);
+        // 获取children中下标为0的节点，若无则返回null。
+        let childNode : Node | null = result.root ? result.root.children.get(0) : null;
       }
     }
   }).catch((err: Error) => {
@@ -356,7 +356,7 @@ function count(): void {
 | layerMask | [LayerMask](js-apis-inner-scene-nodes.md#layermask) | 是 | 否 | 节点的图层掩码。 |
 | path | string | 是 | 否 | 节点路径。 |
 | parent | [Node](js-apis-inner-scene-nodes.md#node) | null | 是 | 否 | 节点的父节点，不存在则为空值。 |
-| children | [Container](js-apis-inner-scene-nodes.md#containert)<[Node](js-apis-inner-scene-nodes.md#node)> | 是 | 否 | 节点的子节点，不存在则为空值。为只读属性，表示不能替换整个children容器，但可以通过容器方法操作子节点（如[append()](js-apis-inner-scene-nodes.md#append)、[insertAfter()](js-apis-inner-scene-nodes.md#insertafter)、[remove()](js-apis-inner-scene-nodes.md#remove)或[clear()](js-apis-inner-scene-nodes.md#clear)）。如果append或insertAfter的节点已存在于容器中，容器会先移除该节点再插入，因此数量不会增加，看似“无效”；添加新节点才会真正增加子节点数量。 |
+| children | [Container](js-apis-inner-scene-nodes.md#containert)<[Node](js-apis-inner-scene-nodes.md#node)> | 是 | 否 | 节点的子节点。当节点不存在子节点时，该容器为空容器。为只读属性，表示不能替换整个children容器，但可以通过容器方法操作子节点（如[append()](js-apis-inner-scene-nodes.md#append)、[insertAfter()](js-apis-inner-scene-nodes.md#insertafter)、[remove()](js-apis-inner-scene-nodes.md#remove)或[clear()](js-apis-inner-scene-nodes.md#clear)）。如果append或insertAfter的节点已存在于容器中，容器会先移除该节点再插入，因此数量不会增加，看似“无效”；添加新节点才会真正增加子节点数量。 |
 
 ### getNodeByPath
 
@@ -389,7 +389,7 @@ function getNode(): void {
   scene.then(async (result: Scene) => {
     if (result && result.root) {
       // 查找节点
-      let geo : Node | null = result.root.getNodeByPath("scene/node");
+      let node : Node | null = result.root.getNodeByPath("scene/node");
     }
   });
 }

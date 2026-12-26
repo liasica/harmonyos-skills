@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pastebutton
 title: 使用粘贴控件
 breadcrumb: 指南 > 系统 > 安全 > 程序访问控制 > 使用安全控件 > 使用粘贴控件
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:38+08:00
+scraped_at: 2026-12-27T07:28:04+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:6a22656999ffa118b35069b337eba723810134a494653e13caea529efa919d25
+content_hash: sha256:a1558032f3248ef7114333ddc5f1c0367ccd057375d3c81dfad5b52a1f8b3a5e
 ---
 
 粘贴控件是一种特殊的系统安全控件，它允许应用在用户的授权下静默读取剪贴板数据。
@@ -16,7 +16,7 @@ content_hash: sha256:6a22656999ffa118b35069b337eba723810134a494653e13caea529efa9
 
 粘贴控件效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/5yc5EnAGQ969uDDXHxV7fA/zh-cn_image_0000002840745189.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235938Z&HW-CC-Expire=31536000000&HW-CC-Sign=F51F2719700FD385BA357AA97989C80580A95BFAB0DE69B0A47CF95B583A9946)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/TVi86NREQPeSxJi1lCeZBw/zh-cn_image_0000002815578326.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232803Z&HW-CC-Expire=31536000000&HW-CC-Sign=F902CB84855E29F274E91974B95BCCDE7C38717398BD83742523FEF348902BF3)
 
 ## 约束与限制
 

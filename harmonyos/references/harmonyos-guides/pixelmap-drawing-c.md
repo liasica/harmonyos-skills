@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pixelmap-draw
 title: 图片绘制（C/C++）
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 图形绘制与显示 > 图元绘制 > 图片绘制（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:18+08:00
+scraped_at: 2026-12-27T07:28:44+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:01491b5ec936221a8e905b31d17f628fa6d7369ca2138b56cb2ec01562bfc97a
+content_hash: sha256:46e9eed1997c025ecde303b6395524452d9676588e229f33c9bbb06e7c7f9d96
 ---
 
 位图是一种用于在内存中存储和表示图像的数据结构，它是一个未经过压缩的像素集合，而JPEG或PNG等图片是压缩格式的，两者并不相同。如果需要将JPEG或PNG绘制到屏幕上，需要先解码成位图格式，具体可参考[图片处理服务（Image Kit）](image-overview.md)图片解码相关章节。
@@ -107,7 +107,7 @@ content_hash: sha256:01491b5ec936221a8e905b31d17f628fa6d7369ca2138b56cb2ec01562b
 
    绘制效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/lKdRe1thR0yxEFNf9SiRzA/zh-cn_image_0000002812585760.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000018Z&HW-CC-Expire=31536000000&HW-CC-Sign=062E4F6A64ECC4AC337634B85EC57E6C2BFFABD5FE3F271B0B3235CC6F3621A9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/z05rjSbYRNSBwHlQdqZmbw/zh-cn_image_0000002843778505.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232844Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9B033CA71A72624132E0ADC2473BFCD4EB9638AEA09AD22CFB96D7C53ED7DCB)
 
 ## 示例代码
 

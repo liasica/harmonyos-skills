@@ -3,22 +3,22 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-trig
 title: 使用JSVM-API感知JSVM引擎生命周期管理
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API感知JSVM引擎生命周期管理
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:05+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:fc03051b1e85d3c4261121559c023e207d4fe2e63cf21155d4752b12b524c806
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:73b35217471fda38d83174d16496dd5704813a9985a3cc96de02816b6b81221c
 ---
 
 ## 简介
 
 JSVM-API提供了注册回调函数的能力，用于监测JavaScript虚拟机的内存GC。开发者可以在垃圾回收前后添加自定义逻辑，从而在垃圾回收时执行优化、调试或性能监控操作。
 
-从API版本18开始，支持通过[OH\_JSVM\_AddHandlerForGC](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_addhandlerforgc)与[OH\_JSVM\_RemoveHandlerForGC](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_removehandlerforgc)注册和移除在垃圾回收前后触发的自定义回调。
+从API版本18开始，支持通过[OH\_JSVM\_AddHandlerForGC()](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_addhandlerforgc)与[OH\_JSVM\_RemoveHandlerForGC()](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_removehandlerforgc)注册和移除在垃圾回收前后触发的自定义回调。
 
 ## 基本概念
 
 在JavaScript中，内存的垃圾回收是自动进行的，用户并不直接感知JavaScript虚拟机的GC行为。每次GC执行之前，JS引擎会先进入一个"Prologue"阶段。每次GC执行之后，JS引擎会进入一个"Epilogue"阶段。"Prologue"阶段是GC的初始阶段，主要目标是做一些准备工作，以确保垃圾回收能够顺利进行。"Epilogue"阶段则是垃圾回收的最终清理和整理，确保内存恢复到一个正常的状态，并为下一次分配做好准备。在这两个阶段，JS引擎会分别调用用户提前注册的函数。用户可以在"Prologue"阶段所执行的注册函数中暂停某些任务、记录内存使用情况、执行性能调优等。在"Epilogue"阶段所执行的注册函数中，也可以去记录GC后的内存状态、启动后续的任务等等。
 
-JSVM-API提供了OH\_JSVM\_AddHandlerForGC接口，可以在VM中注册回调函数。通过传入JSVM\_CB\_TRIGGER\_BEFORE\_GC来控制回调函数在"Prologue"阶段执行；通过传入JSVM\_CB\_TRIGGER\_AFTER\_GC来控制回调函数在"Epilogue"阶段执行。通过OH\_JSVM\_RemoveHandlerForGC，可以从VM中移除注册过的回调函数。
+JSVM-API提供了OH\_JSVM\_AddHandlerForGC()接口，可以在VM中注册回调函数。通过传入JSVM\_CB\_TRIGGER\_BEFORE\_GC来控制回调函数在"Prologue"阶段执行；通过传入JSVM\_CB\_TRIGGER\_AFTER\_GC来控制回调函数在"Epilogue"阶段执行。通过OH\_JSVM\_RemoveHandlerForGC()，可以从VM中移除注册过的回调函数。
 
 ## 接口说明
 
@@ -31,11 +31,11 @@ JSVM-API提供了OH\_JSVM\_AddHandlerForGC接口，可以在VM中注册回调函
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)，本文仅对接口对应C++相关代码进行展示。
 
-### OH\_JSVM\_AddHandlerForGC & OH\_JSVM\_RemoveHandlerForGC
+### OH\_JSVM\_AddHandlerForGC() & OH\_JSVM\_RemoveHandlerForGC()
 
-可以多次调用OH\_JSVM\_AddHandlerForGC向VM注册回调函数，所有注册的回调函数都会生效。注册时，以回调函数指针和native-data作为键。如果多次注册存在相同的键，则视为无效注册，并返回JSVM\_INVALID\_ARG错误码。在相同触发条件下，回调函数的回调顺序与注册顺序不严格一致。
+可以多次调用OH\_JSVM\_AddHandlerForGC()向VM注册回调函数，所有注册的回调函数都会生效。注册时，以回调函数指针和native-data作为键。如果多次注册存在相同的键，则视为无效注册，并返回JSVM\_INVALID\_ARG错误码。在相同触发条件下，回调函数的回调顺序与注册顺序不严格一致。
 
-通过OH\_JSVM\_RemoveHandlerForGC可以从VM中移除注册过的回调函数。重复移除具有相同key的回调函数，则会判定为无效移除，并返回JSVM\_INVALID\_ARG错误码。
+通过OH\_JSVM\_RemoveHandlerForGC()可以从VM中移除注册过的回调函数。重复移除具有相同key的回调函数，则会判定为无效移除，并返回JSVM\_INVALID\_ARG错误码。
 
 **cpp部分代码**
 

@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-crashpad
 title: 使用Crashpad收集Web组件崩溃信息
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > Web调试维测 > 使用Crashpad收集Web组件崩溃信息
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:33e49a607f315a4357f7621f236569783ad7a8b649a65e184948c127368d87c8
+scraped_at: 2026-12-27T07:27:57+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:275df77da54e305b9d82ea3d0d0bcbb8a388e65237da8dc409d94e26b0d4f05b
 ---
 
 Web组件支持使用Crashpad记录进程崩溃信息。Crashpad是Chromium内核提供的进程崩溃信息处理工具，在应用使用Web组件导致的进程（Web渲染进程）崩溃出现后，Crashpad会在应用主进程沙箱目录写入dmp文件。该文件为二进制格式，后缀为dmp，其记录了进程崩溃的原因、线程信息、寄存器信息等，应用可以使用该文件分析Web组件相关进程崩溃问题。Web组件分别从API version 9和API version 12开始支持接口onRenderExited和onRenderProcessNotResponding，开发者可以分别通过Web接口[onRenderExited](../harmonyos-references/arkts-basic-components-web-events.md#onrenderexited9)和[onRenderProcessNotResponding](../harmonyos-references/arkts-basic-components-web-events.md#onrenderprocessnotresponding12)来检测渲染进程退出和渲染进程不响应，也可以在这些接口中增加应用处理的逻辑。
 
 使用步骤如下：
 
-1. 在应用使用Web组件导致的进程崩溃出现后，Crashpad收到信号，对应Hilog日志（节选部分）如下
+1. 在应用使用Web组件导致的进程崩溃出现后，Crashpad收到信号，对应Hilog日志（节选部分）如下：
 
    ```c
    pid-30069             I     [crashpad_ohos.cc:254] crashpad SandboxedHandler::HandleCrash, received signo = 6
@@ -26,7 +26,7 @@ Web组件支持使用Crashpad记录进程崩溃信息。Crashpad是Chromium内�
    ```c
    /data/storage/el2/log/crashpad
    ```
-2. 参考[Native访问应用沙箱](file-native-side.md)实现访问应用沙箱dmp文件；也可将存放dmp文件的沙箱路径的文件复制到可以查看的路径。示例如下
+2. 参考[Native访问应用沙箱](file-native-side.md)实现访问应用沙箱dmp文件；也可将存放dmp文件的沙箱路径的文件复制到可以查看的路径。示例如下：
 
    ```typescript
    import { fileIo } from '@kit.CoreFileKit'
@@ -68,7 +68,7 @@ Web组件支持使用Crashpad记录进程崩溃信息。Crashpad是Chromium内�
 
    这个路径可以利用DevEco Studio查看。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/YwtU_FYNSXC0dDryQULbyw/zh-cn_image_0000002840625045.png?HW-CC-KV=V1&HW-CC-Date=20261224T235932Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A207692456945A35E98319B72CEA4B1D24D172C5AC7205AF94B259F8D427306)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/w1g_t1xYSTqarDp5BK7Pgw/zh-cn_image_0000002843857917.png?HW-CC-KV=V1&HW-CC-Date=20261226T232757Z&HW-CC-Expire=31536000000&HW-CC-Sign=4060667BA938CA458A88E1D33B5D0B4908B80E99334D1F76C5205BBAA01B9ED0)
 3. 获取dmp文件后进行解析，具体步骤如下：
 
    * 通过minidump\_stackwalk工具解析dmp文件，可以得到上述dmp文件对应的进程崩溃信息（崩溃的原因、线程信息、寄存器信息等），示例如下（Linux环境）：

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-d
 title: oh_device_manager.h
 breadcrumb: API参考 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > C API > 头文件 > oh_device_manager.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:00+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:3f43caa4484605f6179494cde019f4a4e902adf8211100d8f649aa13dd059741
+scraped_at: 2026-12-27T07:31:42+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:963a0019d13aa547f68bd3c6e6a61c8aee299d36e430161e9952a070f545344c
 ---
 
 ## 概述
@@ -66,7 +66,7 @@ int32_t OH_DeviceManager_GetLocalDeviceName(char **localDeviceName, unsigned int
 
 | 类型 | 说明 |
 | --- | --- |
-| int32\_t | 返回执行的错误码。错误码定义详见[DeviceManager\_ErrorCode](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)。  返回[ERR\_OK](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示执行成功。  返回[DM\_ERR\_FAILED](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示函数执行失败。  返回[DM\_ERR\_OBTAIN\_SERVICE](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示获取设备管理服务失败。  返回[DM\_ERR\_OBTAIN\_BUNDLE\_NAME](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示获取bundleName失败。  返回[ERR\_INVALID\_PARAMETER](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示参数localDeviceName是空指针或者\*localDeviceName是非空指针。 |
+| int32\_t | 返回执行的错误码。错误码定义详见[DeviceManager\_ErrorCode](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)。  * [ERR\_OK](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示执行成功。 * [DM\_ERR\_FAILED](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示函数执行失败。 * [DM\_ERR\_OBTAIN\_SERVICE](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示获取设备管理服务失败。 * [DM\_ERR\_OBTAIN\_BUNDLE\_NAME](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示获取bundleName失败。 * [ERR\_INVALID\_PARAMETER](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示参数localDeviceName是空指针或者\*localDeviceName是非空指针。 |
 
 ### OH\_DeviceManager\_GetLocalDeviceNameC()
 
@@ -95,4 +95,4 @@ int32_t OH_DeviceManager_GetLocalDeviceNameC(char **localDeviceName, unsigned in
 
 | 类型 | 说明 |
 | --- | --- |
-| int32\_t | 返回执行的错误码。错误码定义详见[DeviceManager\_ErrorCode](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)。  返回[ERR\_OK](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示执行成功。  返回[DM\_ERR\_FAILED](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示函数执行失败。  返回[DM\_ERR\_OBTAIN\_SERVICE](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示获取设备管理服务失败。  返回[DM\_ERR\_OBTAIN\_BUNDLE\_NAME](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示获取bundleName失败。  返回[ERR\_INVALID\_PARAMETER](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示参数localDeviceName是空指针或者\*localDeviceName是非空指针或者len是空指针。 |
+| int32\_t | 返回执行的错误码。错误码定义详见[DeviceManager\_ErrorCode](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)。  * [ERR\_OK](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示执行成功。 * [DM\_ERR\_FAILED](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示函数执行失败。 * [DM\_ERR\_OBTAIN\_SERVICE](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示获取设备管理服务失败。 * [DM\_ERR\_OBTAIN\_BUNDLE\_NAME](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示获取bundleName失败。 * [ERR\_INVALID\_PARAMETER](capi-oh-device-manager-err-code-h.md#devicemanager_errorcode)，表示参数localDeviceName是空指针或者\*localDeviceName是非空指针或者len是空指针。 |

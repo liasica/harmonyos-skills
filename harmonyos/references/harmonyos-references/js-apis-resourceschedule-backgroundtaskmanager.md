@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-r
 title: "@ohos.resourceschedule.backgroundTaskManager (后台任务管理)"
 breadcrumb: API参考 > 应用框架 > Background Tasks Kit（后台任务开发服务） > ArkTS API > @ohos.resourceschedule.backgroundTaskManager (后台任务管理)
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:55+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:2955027fed96d0e8d16d8ab7c79b6145d2572835586d5f28d89fb4d5acd26219
+scraped_at: 2026-12-27T07:31:14+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:8a30cdc7f0cc465cd4b9af7a5292956916d70ebf945ea27eb466b0017e67c1e1
 ---
 
 本模块提供申请后台任务的接口。当应用退至后台时，开发者可以通过本模块接口为应用申请短时、长时任务，避免应用进程被终止或挂起。开发指导请参考[长时任务开发指南](../harmonyos-guides/continuous-task.md)、[短时任务开发指南](../harmonyos-guides/transient-task.md)。
@@ -43,7 +43,7 @@ requestSuspendDelay(reason: string, callback: Callback<void>): DelaySuspendInfo
 
 | 类型 | 说明 |
 | --- | --- |
-| [DelaySuspendInfo](js-apis-resourceschedule-backgroundtaskmanager.md#delaysuspendinfo) | 返回短时任务信息。 |
+| [DelaySuspendInfo](js-apis-resourceschedule-backgroundtaskmanager.md#delaysuspendinfo) | 返回短时任务信息。包含当前短时任务的任务ID和应用实际申请的短时任务时间。 |
 
 **错误码：**
 
@@ -2111,7 +2111,7 @@ export default class EntryAbility extends UIAbility {
 
 checkSpecialScenarioAuth(context: Context): Promise<UserAuthResult>
 
-查询用户是否授权能在后台长时间运行。使用Promise异步回调。
+查询用户是否授权能在后台长时间运行。使用Promise异步回调。仅适用于特殊场景类型[MODE\_SPECIAL\_SCENARIO\_PROCESSING](js-apis-resourceschedule-backgroundtaskmanager.md#backgroundtaskmode21)的长时任务。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -2318,7 +2318,7 @@ export default class EntryAbility extends UIAbility {
 | title | string | 否 | 否 | 通知标题。 |
 | fileName | string | 否 | 否 | 通知内容。 |
 | progressValue | number | 否 | 是 | 通知进度。取值范围：[0,100]。  **说明：** 如果该字段存在，则通知有进度环，通知类型为实况窗通知。如果该字段不存在或值为100，则通知无进度环，通知类型为普通通知。 |
-| isMute | boolean | 否 | 是 | 通知进度达到100时是否静音，true表示静音，false表示非静音（响铃+震动），默认为false。  **说明：** 该字段仅在progressValue字段值为100时生效。 |
+| isMute | boolean | 否 | 是 | 通知进度达到100时是否静音，true表示静音，false表示非静音（响铃+振动），默认为false。  **说明：** 该字段仅在progressValue字段值为100时生效。 |
 
 ## DataTransferProgress
 

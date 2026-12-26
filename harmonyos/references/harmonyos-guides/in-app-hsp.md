@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/in-app-hsp
 title: HSP
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 应用程序包基础知识 > 应用程序包开发与使用 > HSP
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:50:55+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:cff82fedcc1b84fda76aef00ae99f0f1267a4d70c2df3b25c752d948baffa683
+scraped_at: 2026-12-27T07:27:30+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:dc761f9b48e673f7030286377f5b3df6c283081541c0f697293adbd8ff41a1cf
 ---
 
 HSP（Harmony Shared Package）是动态共享包，包含代码、C++库、资源和配置文件，通过HSP可以实现代码和资源的共享。HSP不支持独立发布上架，而是跟随宿主应用的APP包一起发布，与宿主应用同进程，具有相同的包名和生命周期。
@@ -19,7 +19,7 @@ HSP（Harmony Shared Package）是动态共享包，包含代码、C++库、资�
 ## 使用场景
 
 * 多个HAP/HSP共用的代码和资源放在同一个HSP中，可以提高代码、资源的可重用性和可维护性，同时编译打包时也只保留一份HSP代码和资源，能够控制应用包的大小。
-* HSP在运行时[按需加载](../best-practices/bpta-modular-design.md#section28312051291)，有助于提升应用性能。
+* HSP在运行时[按需加载](../doccenter-architecture/bpta-modular-design.md#按需加载模块)，有助于提升应用性能。
 * 同一个组织内部的多个应用之间，可以使用集成态HSP实现代码和资源的共享。
 
 ## 约束限制

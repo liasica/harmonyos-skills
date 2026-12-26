@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/certmanager-u
 title: 用户证书凭据开发指导
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书管理服务 > 用户证书凭据开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:43+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:42857ab01bf4100031df66501d12ad3cd934f428156285c1b0b1b773ae7031d3
+scraped_at: 2026-12-27T07:28:09+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:1d55755806aa7834a481f7628910af48196f8fcbe4226962eb64cd4f795a2e3f
 ---
 
 如果您的应用在访问应用服务器时，应用服务器要求使用设备用户的证书凭据对用户进行身份认证，则您的应用可以使用本功能进行用户证书凭据的安装和使用，如您的应用通过双向HTTPS登录企业内部的应用服务器。
 
 用户证书凭据功能提供了用户级别的证书凭据（包含证书链和私钥）的安全存储、授权管理和签名能力。用户证书凭据的公私钥对存储在[Universal Keystore Kit](huks-overview.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/d4HbLlJ_RGeQ5hNZTXdpyA/zh-cn_image_0000002840745215.png?HW-CC-KV=V1&HW-CC-Date=20261224T235943Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0870ADD48BCD3CBDDB4C69D505DADE51B7BA32718EBD4E71E01063371997616)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ehnG68MsQ46jX2UO8heCfg/zh-cn_image_0000002815578352.png?HW-CC-KV=V1&HW-CC-Date=20261226T232808Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC78ABDF51E18136D34B8FD353A0363B1ADC41487493C2171C3E7EAC154793D9)
 
 用户证书凭据归属于设备的用户，可以由设备的用户通过系统设置应用进行安装和管理，应用也可以通过API拉起证书管理服务的对话框，引导用户完成安装。
 
@@ -73,7 +73,7 @@ content_hash: sha256:42857ab01bf4100031df66501d12ad3cd934f428156285c1b0b1b773ae7
   调用getPublicCertificate接口，传入openAuthorizeDialog接口返回的KeyUri，从响应中的CMResult.credential.credentialData字段获取证书链（为pem格式的证书文件）。
 * 使用用户证书凭据的私钥对数据进行签名。
 
-  1. 调用init接口初始化签名会话，传入安装接口返回的KeyUri和签名算法参数（如：填充方式和摘要算法），并返回签名会话的句柄handle。
+  1. 调用init接口初始化签名会话，传入openAuthorizeDialog接口返回的KeyUri和签名算法参数（如：填充方式和摘要算法），并返回签名会话的句柄handle。
   2. 调用update接口传入签名会话的句柄handle和待签名的数据。如果待签名的数据量比较大，可以调用多次update接口，每次传入部分数据。
   3. 调用finish接口结束签名会话并获取签名数据。
 
@@ -98,7 +98,7 @@ function userCredSample(): void {
   let keystoreBase64Str = 'MIIMJgIBAzCCC+AGCSqGSIb3DQEHAaCCC9EEggvNMIILyTCCBW4GCSqGSIb3DQEH' +
     // ...
     'G615kxCjeS6uixCHuij3pgQUhHiChcSeohRPrVkVPSPmYr9tjAYCAgQA';
-  /* 凭据数据转换为Uint8Array，凭据数据为der格式 */
+  /* 凭据数据转换为Uint8Array，凭据数据为P12格式 */
   let keystore: Uint8Array = new util.Base64Helper().decodeSync(keystoreBase64Str);
 
   try {

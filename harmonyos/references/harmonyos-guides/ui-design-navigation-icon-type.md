@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-nav
 title: 图标类型设置
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 组件导航 > 图标类型设置
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:37+08:00
+scraped_at: 2026-12-27T07:28:02+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:6ace19c28513e529e223aa1d3efa6d244364db6333b6569d54815b526772388b
+content_hash: sha256:bbba86b9ba9cd255f53e01e795172fd6488355e0bb164db08b40e4577dd6d89a
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:6ace19c28513e529e223aa1d3efa6d244364db6333b6569d54815b52677
 
 单字图标([TextStyleMode.SINGLE\_CHARACTER](../harmonyos-references/ui-design-hdsnavigation.md#textstylemode))：适用于需要节省空间的紧凑布局，常用于快速操作入口，建议仅在单个文字或字母的场景使用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/JF23j7cPQu-xTfJ7SBmuOg/zh-cn_image_0000002812745322.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235937Z&HW-CC-Expire=31536000000&HW-CC-Sign=54B93508F7D4B7D7838D887682DAC1D0A716A33FB7EDE3CA737A8D2C6765EBB0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/PRp7wXU6TRiZ8dCKKoUSZQ/zh-cn_image_0000002815738274.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232802Z&HW-CC-Expire=31536000000&HW-CC-Sign=3510BCBA8AE84CB4227EC775CF0165667928EF0AB68012ED8178674545FB736A)
 
 ## 开发步骤
 

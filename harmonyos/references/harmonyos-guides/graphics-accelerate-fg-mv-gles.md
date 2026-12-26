@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: OpenGL ES平台
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏渲染加速服务 > 超帧功能开发 > 顶点标记 > OpenGL ES平台
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:19+08:00
+scraped_at: 2026-12-27T07:28:46+08:00
 doc_updated_at: 2026-06-13
-content_hash: sha256:fe34dbbde8eadca6c044cf5730a218bc3a641cd9fdb7cb19232b8e60dc9b7e78
+content_hash: sha256:3b91394b03406ca5dfe50fe951c24f321de44c1b5481a3a95f23a0d0354f7f3d
 ---
 
 ## 业务流程
@@ -16,7 +16,7 @@ content_hash: sha256:fe34dbbde8eadca6c044cf5730a218bc3a641cd9fdb7cb19232b8e60dc9
 
   开发阶段，开发者需要使用系统的图形驱动库提供的OpenGL ES接口，在期望被标记的物体绘制前后添加上开始标记指令和结束标记指令。运行阶段，基于OpenGL ES的Transform Feedback（变换反馈）特性，被标记的所有Draw Call处理的顶点数据将被缓存，再通过顶点匹配、运动估计、屏幕空间投影等过程，得到高精度运动向量，最终绘制出预测帧。运行阶段流程如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/m6UO6kR4RSi3X9EE0EIysw/zh-cn_image_0000002812585818.png?HW-CC-KV=V1&HW-CC-Date=20261225T000019Z&HW-CC-Expire=31536000000&HW-CC-Sign=87FBE2B743CA1ECCBDD1127EF8965209D01CE4EA128622B40355FEB009DB6E22)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/-f2lLKvKQr2F68r7KHfOoA/zh-cn_image_0000002843778563.png?HW-CC-KV=V1&HW-CC-Date=20261226T232846Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC5DB6E903FAF67AD0352A95D735977855952C7937B31B9B6A25279191FF506C)
 * 顶点标记原则
 
   被标记的物体能在运动估计阶段得到更高精度的运动向量图（MV，Motion Vector），但需要付出额外的性能代价，开发者需要在这之间做出平衡。**建议只标记画面中相对场景运动的物体**，因为相对场景运动的物体的顶点数量较少，但运动预测却最为困难，这样的标记方式能以少量的性能代价换取较明显的超帧画质收益。

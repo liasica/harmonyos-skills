@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-popup-a
 title: 菜单控制（Menu）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用弹窗 > 菜单 > 菜单控制（Menu）
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:22+08:00
+scraped_at: 2026-12-27T07:27:47+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:ba3c14c70eb1026bd2e8c96f46993d39d79d8fc6fe41f33cba7934bf3f20fefa
+content_hash: sha256:b5106c8dab234187cb42ae8729a821116a2e653bf745e4604d56773144d97acf
 ---
 
 Menu是菜单接口，一般用于鼠标右键弹窗、点击弹窗等。具体用法请参考[菜单控制](../harmonyos-references/ts-universal-attributes-menu.md)。
@@ -30,7 +30,7 @@ Button('click for Menu')
   ])
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/0U52ANagTyCiyhW2LjrMQg/zh-cn_image_0000002812744780.png?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=24B7BED2E7FD7679E175A4F2C24FF485D19D9B548B9F5FC6379A27A248732476)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/JndHJGAmSoa3hpAnXn5iyg/zh-cn_image_0000002815737732.png?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0A5FFF9BEF1ED2B2966AF1E9F21573E23275D7B5AEAC2C00D415AA33CD6FC33)
 
 ## 创建自定义样式的菜单
 
@@ -129,7 +129,7 @@ Button('click for Menu')
   .bindMenu(this.MyMenu)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/4HwbhKvKRTuxSMgYQSH8Bw/zh-cn_image_0000002840744625.png?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEB9AF5A939959D51BAC18A113AC301641FDBB7C56DFBACF7CD81C454D8EDCD3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/jqpQadS2QwW5zrojsniUfA/zh-cn_image_0000002815577762.png?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C756AE62CA78A284278C218A524EBEFDC49640DD9C84FB28DF8A33B20AA3823)
 
 ## 创建支持右键或长按的菜单
 
@@ -245,7 +245,7 @@ export struct SupportAvoidCentralAxisMenuExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/ALS0K7uAS0io_5xc3NNdCw/zh-cn_image_0000002840624633.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=02B4B304DF4B7914B5970ABA7EAA083FDA2830F36E7BF0453CCB654E58C0DFB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/VcaqPEkSRsujkCm4SzaaPQ/zh-cn_image_0000002843857505.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B67A55DC47CAF754BBBCBB2746A77CFE281CD546584C62C7E979042C2CBF492)
 
 ## 控制子窗菜单的事件透传
 
@@ -285,7 +285,7 @@ export struct EventTransSubWindowMenuExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/rSG8eWrHS4aYRsV6_13eLQ/zh-cn_image_0000002812584780.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=5998A42882DCBC7CCCB9F56B5419617804262A507435E6B45E150FBDB97A5EB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/WWOZAXdESTOoemdzKLfrOg/zh-cn_image_0000002843777523.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=67C40D18E79DD6A8759A39678B8C70C32F75D386A7A8677F2F1A6D5481D07038)
 
 ## 基于绑定组件指定位置弹出菜单
 
@@ -342,4 +342,4 @@ export struct BindComponentMenuExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/EFCM45haTfKSZoGxyffmgg/zh-cn_image_0000002812744782.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A8AF30F29C32E9F38730C1A3CBF6EC99594850D85FFC2E913C0FE57EE6C8A49)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Rz1P-_H0Qw6ZogZNHJdc7Q/zh-cn_image_0000002815737734.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=353A494ACC3FFE67865C2A7D4FB77B980CE434B680224409262B1DE90571DCCE)

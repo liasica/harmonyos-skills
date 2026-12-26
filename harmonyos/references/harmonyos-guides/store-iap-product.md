@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/store-iap-pro
 title: 数字商品介绍
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > 数字商品服务 > 配置数字商品 > 数字商品介绍
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:24+08:00
+scraped_at: 2026-12-27T07:28:50+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:ae13c24b711f32b5f5762a2bef97a1c927e20f311dc49992da524929e78821df
+content_hash: sha256:c435a5e79c317e2d70ff03c15356c521ad3887ce52ab7c59c58fcda59abcc9ad
 ---
 
 数字商品服务为接入应用内购买的应用提供了[展示数字商品](store-iap-distribute-query.md)、[购买数字商品](store-iap-distribute-purchase.md)、[发放数字商品权益](store-iap-distribute-delivering.md)的功能。
@@ -25,7 +25,7 @@ content_hash: sha256:ae13c24b711f32b5f5762a2bef97a1c927e20f311dc49992da524929e78
 
 订阅是指用户在购买自动续期订阅商品后，可以在一段时间访问应用的增值功能或内容，并且会在订阅周期结束后自动续期购买下一期服务的能力。如果期间用户取消订阅，则订阅在当期结束后将不再自动续期。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/-rov7Aj7RQ69AI2IlR2o6A/zh-cn_image_0000002840745731.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=74B2C897D005FA7B857AC7D58048556AE096B7077BD357EB39ACC95339100B4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/KZ0mjEmKQ_mj0mieFeYFqQ/zh-cn_image_0000002815578868.png?HW-CC-KV=V1&HW-CC-Date=20261226T232850Z&HW-CC-Expire=31536000000&HW-CC-Sign=B789489C4362F428981934395462D7B2C7047DEE2EC388A9B06DCBC649FE0B4E)
 
 ## 配置自动续期订阅商品
 
@@ -44,7 +44,7 @@ content_hash: sha256:ae13c24b711f32b5f5762a2bef97a1c927e20f311dc49992da524929e78
 | 已到期 | 订阅处于失效状态，用户无法享受商品的服务。最近一次的续期扣费没有成功、用户取消订阅、用户不同意涨价或者是扣款账户发生了异常等均可导致订阅进入该状态。  失效的订阅最长有180天的保留期，在保留期内，用户无法享受自动续期订阅商品的服务，但可以在恢复订阅后再次享受应用提供的服务。 |
 | 待生效 | 订阅还未开始生效，用户暂时还无法享受该自动续期订阅商品的服务。  当用户在订阅组内进行切换订阅时，如果切换到一个下周期生效的订阅时，则新切换的商品处于待生效状态，需要等原订阅到期后才生效。在用户的切换操作完成后，原订阅会变为到期状态，而新切换的商品为待生效状态，并且会在原自动续期订阅商品的编辑订阅页内显示新切换商品的开始时间。 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/iz-c-imXQFivSd2MIfyc4g/zh-cn_image_0000002840625743.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD81DFA1DBBDB5A9974073E2D2AB413AAC17C336D31CB6BD5CFAEED27C86609C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/-d_xsR2aRpWNrhuY77VA-g/zh-cn_image_0000002843858611.png?HW-CC-KV=V1&HW-CC-Date=20261226T232850Z&HW-CC-Expire=31536000000&HW-CC-Sign=F77E713AE24783DEE87F530886FBC0C257BFEE901CA2158CB309DA7DB8632907)
 
 用户在成功购买自动续期订阅商品后，订阅会变为续期状态。当发生如下操作时，订阅的状态会随之改变：
 
@@ -63,7 +63,7 @@ content_hash: sha256:ae13c24b711f32b5f5762a2bef97a1c927e20f311dc49992da524929e78
 
 数字商品服务为接入订阅型商品购买能力的应用提供[跳转到订阅页或订阅详情页](../harmonyos-references/iap-iap.md#iapshowmanagedsubscriptions)的能力，让用户管理订阅，包括查看订阅、取消订阅、切换订阅、恢复订阅等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/eZDB50ZYTm2gEySNqyV4dw/zh-cn_image_0000002812585886.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=14FBBEF1F60EBA40034D2ECAA174A21AE369113305876EBC855F8EEBB48BA625)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/7PVpbkoHQeylhVQBFnNc8A/zh-cn_image_0000002843778631.png?HW-CC-KV=V1&HW-CC-Date=20261226T232850Z&HW-CC-Expire=31536000000&HW-CC-Sign=A80CB5D7063269CF1F076C84360932C4F3598E55FCC8558A25D74E660D92291B)
 
 ## 订阅续期处理
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-pasteboar
 title: 使用剪贴板进行复制粘贴
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 剪贴板服务 > 使用剪贴板进行复制粘贴
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:54+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:d64ebeb4cbd75726a5e49bd72bb941b9072482eb342f80e24042307cc79cd837
+scraped_at: 2026-12-27T07:28:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:fa79ad2520237261c1d724daf062c8a303b304671be72c72e9b7d81d2d49c3a7
 ---
 
 ## 场景介绍
@@ -23,7 +23,7 @@ content_hash: sha256:d64ebeb4cbd75726a5e49bd72bb941b9072482eb342f80e24042307cc79
 * 剪贴板为应用提供应用数据的复制粘贴能力，支持在应用内或应用间共享复制或剪切的应用数据。剪贴板默认支持文本、HTML富文本、文件URI、PixelMap通用数据格式类型数据，同时也支持应用自定义扩展类型数据处理。
 * 剪贴板数据定义对应PasteData，复制应用通过向剪贴板服务写入PasteData实现数据复制，粘贴应用通过读取剪贴板服务的PasteData实现数据粘贴，PasteData整体结构示意如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/dAIae3qjTFew60ErU3HNgA/zh-cn_image_0000002812745470.png?HW-CC-KV=V1&HW-CC-Date=20261224T235954Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BD2CF81E539756578330E7CD9300F3271A53EFB9B9110694BF63A1E2D1A90C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/eNCDyQx9RGi8H67HL_SGIg/zh-cn_image_0000002815738420.png?HW-CC-KV=V1&HW-CC-Date=20261226T232820Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D200CA62906F5A69DECE77FD118BD0580DAB454BC141E268827A2B1BE78C2F4)
 
 * Record对应复制数据的不同内容片段；
 * Entry对应同一份数据的不同格式；
@@ -63,7 +63,7 @@ ArkTS数据类型对应剪贴板类型，详见[ohos.pasteboard](../harmonyos-re
 
 ### 接口说明
 
-使用剪贴板getData接口获取到uri类型数据之后，请使用文件管理的[fileIo.copy](../harmonyos-references/js-apis-file-fs.md#fileiocopy11)接口获取文件。
+使用剪贴板getData接口获取到uri类型数据之后，请使用文件管理的[fileIo.copy()](../harmonyos-references/js-apis-file-fs.md#fileiocopy11)接口获取文件。
 
 | 名称 | 说明 |
 | --- | --- |

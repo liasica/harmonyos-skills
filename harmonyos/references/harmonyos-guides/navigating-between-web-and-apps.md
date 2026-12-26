@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/navigating-be
 title: Web和应用的跳转与拉起
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用间跳转 > 应用间跳转典型场景 > Web和应用的跳转与拉起
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:09+08:00
+scraped_at: 2026-12-27T07:27:34+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:f03aad722f3c61b010689c5dc82ea6bf9deb1643cbf52f27bd974382ae86e01b
+content_hash: sha256:8b9dd9805b5c4e3a010a833ca26482b240050faba6c590a96fc4992cc5c82f4b
 ---
 
 ## 概述
@@ -200,7 +200,7 @@ NavDestination() {
 
 **图 1** Web页面打开效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/ZYbNN53_T1SIk7N2ijkCsA/zh-cn_image_0000002840623993.png?HW-CC-KV=V1&HW-CC-Date=20261224T235909Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CA0FDF6F4C3AC803CD580E7363F9100B393C8275A481011A4550FBEB95FC0C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/DYzePAUeSdy4EcSBuQiwew/zh-cn_image_0000002815737096.png?HW-CC-KV=V1&HW-CC-Date=20261226T232734Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE48BA3C04F42FBAF3F28CE7D15B6521B8B07AF2370A93ECA81BF5ED7BDC50B4)
 
 因此，Deep Linking适用于需要在已安装的应用之间进行跳转，实现相对简单，但当无应用匹配时用户体验不佳。而App Linking适用于社交分享、广告引流等需要外部链接访问应用的场景，以及对安全性和用户体验要求较高的场景。AppLinking在Deep Linking的基础上增加了域名校验，提高了链接的安全性和可靠性，且无论应用是否安装，用户都能访问内容。
 

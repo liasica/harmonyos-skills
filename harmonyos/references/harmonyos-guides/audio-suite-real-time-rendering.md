@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-suite-r
 title: 实时预览(C/C++)
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频编创 > 实时预览(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:07+08:00
+scraped_at: 2026-12-27T07:28:32+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:65afb61c9d63a2fd025dafec89a570af27d0ad671afe632046371f3f77d605f8
+content_hash: sha256:2b4f84db3d067c6ac9f12dc8b84f4e037665584efd3ff79168443b7fc9dfda38
 ---
 
 从API version 22开始，[OHAudioSuite](../harmonyos-references/capi-ohaudiosuite.md)给开发者提供音频编创的实时预览能力（API version 22只支持均衡器效果，API version 23及以后支持其他效果）。例如，可以使用均衡器中预置的音效，改变音乐的风格。
@@ -42,7 +42,7 @@ target_link_libraries(entry PUBLIC libohaudiosuite.so)
 
 **图1**：实时预览示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/HbHqjJ5uR0WjV_aKnAux6Q/zh-cn_image_0000002812745582.png?HW-CC-KV=V1&HW-CC-Date=20261225T000007Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D5E6304678FD9C6DD8F2B1D5144D040893D9B4D7D77B2120A113064FE81AD0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/EVSMATCdRxSSbw9tODhSkA/zh-cn_image_0000002815738532.png?HW-CC-KV=V1&HW-CC-Date=20261226T232832Z&HW-CC-Expire=31536000000&HW-CC-Sign=A072BABD341B38C660C40BF1A25B899DAEDBDD1D4FA3EC754FE836188B7E45E2)
 
 开发者可以通过以下步骤来实现一个简单的均衡器效果节点实时预览功能。此处以均衡器效果为例演示实时预览流程，其他效果节点的详细说明请参考[音频效果(C/C++)](audio-suite-effects.md)。
 

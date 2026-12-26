@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-sandbox-d
 title: 应用沙箱目录
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 应用文件 > 应用沙箱目录
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:33+08:00
+scraped_at: 2026-12-27T07:27:58+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:c24bfeb72d9d42ae48c3dc26cf2a647d0b10f2535376c17020ee7f3cf18a2d9f
+content_hash: sha256:397d8b7dbf021331ec75fd801bd73fb0b85fcd74c7c9b6d699ede95eca03531b
 ---
 
 应用沙箱是一种以安全防护为目的的隔离机制，避免数据受到恶意路径穿越访问。在这种沙箱的保护机制下，应用可见的目录范围即为“应用沙箱目录”。
@@ -18,7 +18,7 @@ content_hash: sha256:c24bfeb72d9d42ae48c3dc26cf2a647d0b10f2535376c17020ee7f3cf18
 
 **图1** 应用沙箱文件访问关系图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/-sdOiy05TieWKAp1CGnvmA/zh-cn_image_0000002812745202.png?HW-CC-KV=V1&HW-CC-Date=20261224T235933Z&HW-CC-Expire=31536000000&HW-CC-Sign=B28B12DE9BD2B62AAB9AFD804CB2AF65FCFC9A42B76EBF894536908F3F82FBC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/esb7GCXoQrSh6hPdYREsaw/zh-cn_image_0000002815738154.png?HW-CC-KV=V1&HW-CC-Date=20261226T232758Z&HW-CC-Expire=31536000000&HW-CC-Sign=8040830DF48030538E5B5E7CF2A96845BC93688EEAE950847BCA1EAD9B0DA565)
 
 ## 应用沙箱目录与应用沙箱路径
 
@@ -30,7 +30,7 @@ content_hash: sha256:c24bfeb72d9d42ae48c3dc26cf2a647d0b10f2535376c17020ee7f3cf18
 
 **图2** 应用沙箱路径（不同权限与角色的进程下可见的文件路径不同）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/V6xzsaLyS7GaiA0OraGfiA/zh-cn_image_0000002840745047.png?HW-CC-KV=V1&HW-CC-Date=20261224T235933Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D995405C57BF39B312776999796F182654EA3751F050CC214A46E2676720D91)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/F8U73hA1TyCrHOdOdkbjjw/zh-cn_image_0000002815578184.png?HW-CC-KV=V1&HW-CC-Date=20261226T232758Z&HW-CC-Expire=31536000000&HW-CC-Sign=424BA88A1F87E58270B480A36F5A850A69C9805B8B7CA5FE0BA90430DE9E8E36)
 
 ## 应用文件目录与应用文件路径
 
@@ -42,7 +42,7 @@ content_hash: sha256:c24bfeb72d9d42ae48c3dc26cf2a647d0b10f2535376c17020ee7f3cf18
 
 **图3** 应用文件目录结构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/RC8m7sxrTnWIgEdB_6nW3g/zh-cn_image_0000002840625055.png?HW-CC-KV=V1&HW-CC-Date=20261224T235933Z&HW-CC-Expire=31536000000&HW-CC-Sign=0247FD5632857B2A8623257679DFABA7E4AA8BE6A33BB2CFD7AA4D8B746AC218)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/Hgy8l9M0Ql-mKEilP9YvpA/zh-cn_image_0000002843857927.png?HW-CC-KV=V1&HW-CC-Date=20261226T232758Z&HW-CC-Expire=31536000000&HW-CC-Sign=342D6CCAAD9FB33C5ACB59B7D17F3F3F07C120FD4AA00520D406CF919BC95EBE)
 
 **说明** 
 

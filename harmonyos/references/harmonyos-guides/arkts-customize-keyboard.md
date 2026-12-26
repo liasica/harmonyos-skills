@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-customi
 title: 自定义键盘
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用文本 > 自定义键盘
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:21+08:00
+scraped_at: 2026-12-27T07:27:46+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:f887b8906f8b5c6d9442781b04c664b84753ff91ca28fe62b9740177f596dcca
+content_hash: sha256:f71510d2c2f6347560cc28218c8f5f68f3ffba277a2d5b3338af8a02cbb9f3fe
 ---
 
 ## 概述
@@ -52,7 +52,7 @@ export struct CustomKeyboard {
 
 **图 1**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/t-FbmU_MT_6yPraj6fY_pA/zh-cn_image_0000002812584700.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2D1503342DA8BF201BC50FD08480B0EEC02B3866621C43619CAA30BB58377C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/bSuJB-vLS2Wf51UpTlKZ8Q/zh-cn_image_0000002843777443.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=81A6DDCAB1611A2F807B2B50B94BF7BE5E925CFDCAD9A7C51E9911A9695D59B1)
 
 ```ts
 @Component
@@ -101,7 +101,7 @@ export struct NumberKeyboard {
 
 **图 2**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/eOHaUAz4QUKMr_HDepsGCQ/zh-cn_image_0000002812744702.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BE5F0F4C64A99B855025CFC41008F6E127CB6547176B5AA3C0DEB2E08A1DC0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/felQe7p4TcGu4EBvlsZgew/zh-cn_image_0000002815737654.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=7392DED628129FA08CA83CCCDDBF3964AB3B63AAE0459BD69318D14216EC1F09)
 
 代码示例如下：
 
@@ -282,7 +282,7 @@ export struct CustomKeyboard {
 
 **图 3**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/jQmuJpEVTsWp7aSYjYHZiQ/zh-cn_image_0000002840744547.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=B034391DFA50BDCE1D133F1A059046CF17CC3CFD99D0C2A799317518209035E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/3L32kA_6QXyYHKVO0IQUeg/zh-cn_image_0000002815577684.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA0B55C2EDD2E48E05678EF1695B694F66363ECA0A11524B2206E3C8CCE34BF3)
 
 以英文键盘为例，监听EnglishButton的onClick事件，修改状态变量。
 
@@ -329,7 +329,7 @@ export struct TextInputComponent {
 
 **图 4**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/4WFkumnJSOuVv7rHlkOR-A/zh-cn_image_0000002840624553.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=88A3132B96856A852389F29FE647FB89A9D72D60671EA69F50321550507804C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/hAbrCypjR-ebhFbdICMGSA/zh-cn_image_0000002843857427.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E6DEAB411EDB4BAB8A0371D84BCF1B007CF7D924AA88A80945D5FAF8CE1E334)
 
 获取光标位置：
 
@@ -365,7 +365,7 @@ onChange(value: string) {
 
 **图 5**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/TSCzGlPYSrKmYgveDFpWew/zh-cn_image_0000002812584702.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=209134FCEB489FB68B7FCE65688CE95F9B98D3977CE805070BD6EEEE28C2FC98)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/34NaujsNRz26sKH5cgL-Eg/zh-cn_image_0000002843777445.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=31BA2E964C912625219A45342AED66F50BB20466898E4F0E5D30F89D26BD1C09)
 
 ```ts
 onInput(value: string | Resource): string {
@@ -390,7 +390,7 @@ Tab栏点击“123”、“ABC”按钮，this.isCustomKeyboardAttach为true，T
 
 **图 6**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/HUkTzDprSTav55g_kf2qEQ/zh-cn_image_0000002812744704.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBA1EC7032E76E7888E7631FB07BD3C9D8138781EE6690712F5729219E43EC14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/ohFigIH_Rjynr0xbO-h0JA/zh-cn_image_0000002815737656.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C3ABA56F36C6EA619501C060968E7B316DCF4EE1C2CB3C57FB5CBF9FBC64808)
 
 ```ts
 TextInput({
@@ -410,7 +410,7 @@ TextInput({
 
 **图 7**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/PTTmdXOpTHKgBGrw3EgPig/zh-cn_image_0000002840744549.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC244830F75315A618CF5FE484FF42A634C15D495CD4A1BBE2A68D818EDDB5CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/msvUegDrT3-Ir3KuSruy5g/zh-cn_image_0000002815577686.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=432182AA023B72AA72B5B805123EBC59E313A53436494A7CA7B71E3C6AEA4CD0)
 
 ```ts
 TextInput({
@@ -430,7 +430,7 @@ TextInput({
 
 **图 8**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/A1j6SbHOS9CCrmR-hjVQsg/zh-cn_image_0000002840624555.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235921Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEFDA6AACE3C0C73712F877E0DF6833CE4FF055DA0EED1EE5DD8079E31A9A727)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/M4FrWZpMSMmQLQLSysXP2Q/zh-cn_image_0000002843857429.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A91AE977DA8E404F18BA1E0901F19955AD97CE34AD48A976A5DBE4887498AEC)
 
 监听自定义键盘布局的[onAreaChange()](../harmonyos-references/ts-universal-component-area-change-event.md#onareachange)生命周期，通过newValue.height获取自定义键盘弹出时的高度，根据实际业务场景计算布局避让高度avoidHeight。
 

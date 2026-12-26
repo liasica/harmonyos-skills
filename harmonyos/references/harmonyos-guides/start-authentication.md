@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/start-authent
 title: 发起认证
 breadcrumb: 指南 > 系统 > 安全 > User Authentication Kit（用户认证服务） > 发起认证
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:49+08:00
+scraped_at: 2026-12-27T07:28:15+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:812b5e0d396786d2a09c5bdf6193d1aa9d1a42680337c439fc428917e689906f
+content_hash: sha256:71c7b27100b5332ceab5b29df5d7a79a7f2f6ac700a25992b006a88399332ebb
 ---
 
 应用发起身份认证请求，获取身份认证结果，以访问受保护的系统、服务或应用的功能和数据，包括用户个人数据。
@@ -30,7 +30,7 @@ content_hash: sha256:812b5e0d396786d2a09c5bdf6193d1aa9d1a42680337c439fc428917e68
 
 认证控件的样式如图所示，通过[WidgetParam](../harmonyos-references/js-apis-useriam-userauth.md#widgetparam10)配置对应参数。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/MBGSAvaWTzSvJ8LQe2nr_A/zh-cn_image_0000002812745418.png?HW-CC-KV=V1&HW-CC-Date=20261224T235948Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAAF1BBD66469C32971C167C5D63754C60F279F55F275DDCB0B3BFA7D7D8DCF5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/g2GgwWeNQouMXfmOTNsXDQ/zh-cn_image_0000002815738370.png?HW-CC-KV=V1&HW-CC-Date=20261226T232814Z&HW-CC-Expire=31536000000&HW-CC-Sign=7353CC72A004DC55F3DAD17D3551EBDFC5115D666F787F74034EB73DBEF52F06)
 
 * 标注1：用户认证界面的标题（WidgetParam.title），不支持传空字符串，最大长度为500字符。应用可在此配置符合场景的字符串，建议传入认证目的，例如用于支付、登录应用等。
 * 标注2：当生物认证失败后，将显示一个按钮。点击该按钮，可以从生物认证切换到其他口令认证类型（AuthParam.authType）。

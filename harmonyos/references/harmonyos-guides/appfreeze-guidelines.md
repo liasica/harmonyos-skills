@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appfreeze-gui
 title: AppFreeze（应用冻屏）检测
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 故障检测 > AppFreeze（应用冻屏）检测
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:00+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:37174c0087f352d62058c23c253d6e484b196b9709cf51cbdb6c2024245fda40
+scraped_at: 2026-12-27T07:28:26+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:88caac4235a950de504f8c034ad7826cab1dd9ffed463c4beb48c1f6660ec649
 ---
 
 ## 简介
@@ -46,7 +46,7 @@ content_hash: sha256:37174c0087f352d62058c23c253d6e484b196b9709cf51cbdb6c2024245
 
 **图1**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/dmj7ermwQJ2FudvYkGylNg/zh-cn_image_0000002812745530.png?HW-CC-KV=V1&HW-CC-Date=20261224T235959Z&HW-CC-Expire=31536000000&HW-CC-Sign=4846F1EC192648950D27675562E85AE0245F7AE4014BBD7A2B3C37BAA2180D54)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/-Ml9oPvkSZyelY7ccwakMg/zh-cn_image_0000002815738480.png?HW-CC-KV=V1&HW-CC-Date=20261226T232825Z&HW-CC-Expire=31536000000&HW-CC-Sign=D424546F3B02158CA1E2C0802023477C1DB0D86E4B3D456DE76749AD7736ECB5)
 
 ### APP\_INPUT\_BLOCK用户输入响应超时
 
@@ -62,7 +62,7 @@ content_hash: sha256:37174c0087f352d62058c23c253d6e484b196b9709cf51cbdb6c2024245
 
 **图2**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/_RhJuTycTnWlxHZMnUK9vQ/zh-cn_image_0000002840745373.png?HW-CC-KV=V1&HW-CC-Date=20261224T235959Z&HW-CC-Expire=31536000000&HW-CC-Sign=55BCD068854D5BE548B906E74369402EA935C4A51654464C58D23D478B8543BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/gwKVn514SDKJywf9aouhsQ/zh-cn_image_0000002815578510.png?HW-CC-KV=V1&HW-CC-Date=20261226T232825Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6FFA1BEA2316EE23CA11E81F981BF7CAFD85D69CC2B9FA633BCF19C2D6C45D1)
 
 ### LIFECYCLE\_TIMEOUT生命周期切换超时
 
@@ -98,7 +98,7 @@ content_hash: sha256:37174c0087f352d62058c23c253d6e484b196b9709cf51cbdb6c2024245
 
 **图3**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/q-6JnhTXRtK-kWcTZDJWxA/zh-cn_image_0000002840625385.png?HW-CC-KV=V1&HW-CC-Date=20261224T235959Z&HW-CC-Expire=31536000000&HW-CC-Sign=029801F2A01696E2C768C2300FAD6824671626BD2A20B88922D77DC8BB378E56)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/wtPfs-JSQJK5hfZLUsCLKw/zh-cn_image_0000002843858253.png?HW-CC-KV=V1&HW-CC-Date=20261226T232825Z&HW-CC-Expire=31536000000&HW-CC-Sign=3913108E78E2FCDEA8973FEEB18E0949A44DCA43DBF42BC6DC68DC9155E0EE04)
 
 ## 日志获取
 
@@ -286,7 +286,7 @@ dump信息包含以下字段：
 
 EventHandler信息中，开发者只需重点关注EventHandler dump begin curTime，trigger time和completeTime time时间即可。
 
-EventHandler信息详细指导可参考：[查看eventHandler信息](../best-practices/bpta-stability-app-freeze-way.md#section190014865618)
+EventHandler信息详细指导可参考：[查看eventHandler信息](../doccenter-app-quality/bpta-stability-app-freeze-way.md#查看eventhandler信息)
 
 ### 堆栈信息
 

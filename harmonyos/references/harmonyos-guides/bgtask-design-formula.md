@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bgtask-design
 title: Background Tasks Kit接入规范
 breadcrumb: 指南 > 应用框架 > Background Tasks Kit（后台任务开发服务） > Background Tasks Kit接入规范
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:13+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:811401eb18f99549ad373ed668a43a520b5212f6e3cfc833d22ebeb4cd52e4c2
+scraped_at: 2026-12-27T07:27:58+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:efb7d5784960260e87702989bf4d8f44cc25233d2a7861d0b79a58e99c755321
 ---
 
 ## 接入规范
@@ -75,6 +75,6 @@ content_hash: sha256:811401eb18f99549ad373ed668a43a520b5212f6e3cfc833d22ebeb4cd5
 
 整改完成时间：\_\_年\_\_月\_\_日
 
-本公司承诺将遵守使用的法律法规，在使用Background Tasks Kit期间，已仔细阅读并同意遵守《Background Tasks Kit接入规范》等相关的协议条款。若本公司再次出现任何违反适用法律法规或前述协议条款的情形，本公司同意接受华为对该应用和/或本公司的处理，并独立承担关于该应用的全部问题和责任；如给华为及其关联公司、合作伙伴或其他第三方造成损失的，本公司将承担全部责任并赔偿由此造成的一切损失。
+本公司/本人承诺将遵守适用的法律法规，在使用Background Tasks Kit期间，已仔细阅读并同意遵守《Background Tasks Kit接入规范》等相关的协议条款。若本公司再次出现任何违反适用法律法规或前述协议条款的情形，本公司同意接受华为对该应用和/或本公司的处理，并独立承担关于该应用的全部问题和责任；如给华为及其关联公司、合作伙伴或其他第三方造成损失的，本公司将承担全部责任并赔偿由此造成的一切损失。
 
 特此声明和保证。

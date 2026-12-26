@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avsession-ove
 title: AVSession Kit简介
 breadcrumb: 指南 > 媒体 > AVSession Kit（音视频播控服务） > AVSession Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:09+08:00
+scraped_at: 2026-12-27T07:28:34+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:9d16c5c71213da57a47376f059030ae18ed2ae0e4c40512622ab149689e82b4b
+content_hash: sha256:d050c2b456a53d0b3419934e8725d3e8c24e726ea71660b30b724e43ca288c79
 ---
 
 AVSession Kit（Audio & Video Session Kit，音视频播控服务）是系统提供的音视频播控服务，用于统一管理系统中所有音视频行为，帮助开发者快速构建音视频统一展示和控制能力。
@@ -52,7 +52,7 @@ AVSession Kit（Audio & Video Session Kit，音视频播控服务）是系统提
 
 媒体会话分为本地和分布式两种场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/_DstJ0p4SHW5WogtlRSuFg/zh-cn_image_0000002840625471.png?HW-CC-KV=V1&HW-CC-Date=20261225T000008Z&HW-CC-Expire=31536000000&HW-CC-Sign=0131F442FA6D6FE20D4E52E9195E564B4ADDE30D6F8F3997587743467F8850A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/OMSQlCIFTOawlKXozQt1TA/zh-cn_image_0000002843858339.png?HW-CC-KV=V1&HW-CC-Date=20261226T232834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6D65767F21E63AEDEB266A316337098246D78C38889D52C1E9D8732054136A4)
 
 * 本地媒体会话
 

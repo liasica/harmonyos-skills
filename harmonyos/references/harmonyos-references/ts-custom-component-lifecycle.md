@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom
 title: 自定义组件的生命周期
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 自定义组件 > 自定义组件的生命周期
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:29+08:00
+scraped_at: 2026-12-27T07:30:42+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:ab89a453c0d78e980853fea0dd9c3b9b709918abdc3af34636ffb8ec61a46a01
+content_hash: sha256:673a57989c70647b14f3c7b7d12b746edfbfe1f71559f88e903bbfab0a790afd
 ---
 
 自定义组件的生命周期回调函数用于通知用户该自定义组件的生命周期，这些回调函数是私有的，在运行时由开发框架在特定的时间进行调用，不能从应用中主动调用。通过这些回调，开发者可以在组件创建时初始化数据和状态变量，在组件销毁时释放资源，在页面显示和隐藏时更新页面状态、刷新数据或暂停恢复任务，在组件复用时传递参数与更新状态等，从而实现组件的精细化管理。不要在多个窗口复用同一个自定义组件节点，其生命周期可能会紊乱。
@@ -148,7 +148,7 @@ struct IndexComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/KH1202YLTW28oWIFdS482g/zh-cn_image_0000002812587364.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000229Z&HW-CC-Expire=31536000000&HW-CC-Sign=A72D52B3009E9637EFD8EDE829B1ADE9EEF89AA2502841C078FE421ADC9960F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/KM6JpILXSEKVsl5pOmcaMg/zh-cn_image_0000002815580332.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=386941E04EFCA476510FED7ECF0B0217AF82E2A4B925D368FF72E58CFC7DFD12)
 
 ## onNewParam19+
 
@@ -558,7 +558,7 @@ struct IndexComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/FYhSnMtnRAiFbozSUgz4iw/zh-cn_image_0000002812747368.png?HW-CC-KV=V1&HW-CC-Date=20261225T000229Z&HW-CC-Expire=31536000000&HW-CC-Sign=8015A9BC4E3DDCC08FB2A815C31FA5B8A70AD4EE4E526B7C3783FDE239CDDAB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/wRCmLCYBSoq3Q5R7eFqFzw/zh-cn_image_0000002843860075.png?HW-CC-KV=V1&HW-CC-Date=20261226T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=2746A49E730B674A2290B2041CF6F9E0ED3DE954FB48C199CDE9D8096CA7B02D)
 
 V2：
 
@@ -631,7 +631,7 @@ struct IndexComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/G_rvwSwyQwewm9hpzaNKuQ/zh-cn_image_0000002840747211.png?HW-CC-KV=V1&HW-CC-Date=20261225T000229Z&HW-CC-Expire=31536000000&HW-CC-Sign=D51F0E920C5EC06901EE5E1CEB8200AA54DFEB29A4D0F85141E34ECCA81CF00E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/nitpKMn1TCWgxctsrrKjXg/zh-cn_image_0000002843780095.png?HW-CC-KV=V1&HW-CC-Date=20261226T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E34FC3348BF6EA577F55A910D2C1E8092B20F5C4A03888CDE8CC45C33EB228D)
 
 ## pageTransition9+
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/i18n-language
 title: 本地化语言与地区名称
 breadcrumb: 指南 > 应用框架 > Localization Kit（本地化开发服务） > 应用国际化 > 本地化名称 > 本地化语言与地区名称
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:28+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0d253c0f7ad681cc4e974ac2c59e9bed005928e6a4abcfe7cd54b9db89d0bd85
+scraped_at: 2026-12-27T07:28:02+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:d8162f89b957d0cf32a25cf26e264ba826e8ca2f7c7ef12c33147993f9f3dd09
 ---
 
 ## 功能介绍
@@ -14,7 +14,7 @@ content_hash: sha256:0d253c0f7ad681cc4e974ac2c59e9bed005928e6a4abcfe7cd54b9db89d
 
 ## 开发步骤
 
-接口具体说明请参考[getDisplayCountry](../harmonyos-references/js-apis-i18n.md#getdisplaycountry9)和[getDisplayLanguage](../harmonyos-references/js-apis-i18n.md#getdisplaylanguage9)的API文档。
+接口具体说明请参考[getDisplayCountry()](../harmonyos-references/js-apis-i18n.md#getdisplaycountry9)和[getDisplayLanguage()](../harmonyos-references/js-apis-i18n.md#getdisplaylanguage9)的API文档。
 
 1. 导入模块。
 

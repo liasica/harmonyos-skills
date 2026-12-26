@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 安全区域
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 布局与边框 > 安全区域
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:11+08:00
+scraped_at: 2026-12-27T07:30:28+08:00
 doc_updated_at: 2026-12-24
-content_hash: sha256:06e5548eb198e2b27d51167504823b30b3e46b58100128116457ae2b8dc60f51
+content_hash: sha256:f30e1a10097562f1cfbeb1a55cb3e4a22e69dc4d9cf7e098ee88dd7e747b3264
 ---
 
 安全区域是指页面的显示区域，默认情况下开发者开发的界面都布局在安全区域内，不与系统设置的避让区（如状态栏、导航栏）重叠。提供属性方法允许开发者设置组件绘制内容突破安全区域限制：
@@ -234,7 +234,7 @@ struct SafeAreaExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/777OxNCNQ9-0_FzVdqiVAA/zh-cn_image_0000002812746724.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B7961A33358321B7330270B9336F63C069F5AFAAC5DD557973EBF7FAFE5A63A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/g4NOzrqSQBKIQ2NKDZGCQQ/zh-cn_image_0000002843859441.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=C11032701A0B862C7620E30D72B08EC4F2424B3E0E7EE39869DB4737C6B5A653)
 
 ### 示例2（同时设置固定宽高和expandSafeArea属性）
 
@@ -266,7 +266,7 @@ struct SafeAreaExample2 {
 
 如下图：Column组件扩展至了顶部状态栏[SafeAreaEdge.TOP]，未扩展至底部导航条[SafeAreaEdge.BOTTOM]，扩展后的组件高度维持设置值不变。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/aW2F0xAnSv6mmmksjyodiw/zh-cn_image_0000002840746565.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DD7C0DFCA03DFF682606C34082CDE1C6D35C87BD3CD842520FB37014BE6F72F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/FkRttMccSyKhXtET12EhhA/zh-cn_image_0000002843779461.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AA546AF7AF46EEB91472C4102938312A07FC12C11BFE57621D54B670EFC57AB)
 
 ### 示例3（键盘避让时固定背景图位置）
 
@@ -310,7 +310,7 @@ struct SafeAreaExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/aetoOl5bT1OlQ-qAgqY0jQ/zh-cn_image_0000002840626577.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E7A639C7676456EF63FC5354CC41C4122A33BB5E337058ABA37B0821F3E525E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/-OxIg36qSDKXbn_LXBB3mw/zh-cn_image_0000002815739670.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=49990FB255D3AAB5CFF3A22980739B6892252423F14A7AB97E16D0129C39B75D)
 
 ### 示例4（设置键盘避让模式为压缩）
 
@@ -360,7 +360,7 @@ struct KeyboardAvoidExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/BW8Fz-SBQs60qTVNRZtaQQ/zh-cn_image_0000002812586720.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEF5491CD710BE4799FB8721ABA760065FE31427EBFCB3F07AB8E86001B388A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/rkajd2-KRkyc90Dgxp1rbg/zh-cn_image_0000002815579700.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=70F9EEAC02DB1361A3F6B5F0EBA1549ACD83050FD286B816EEC6E8CEB3F38098)
 
 ### 示例5（设置键盘避让模式为上抬）
 
@@ -410,7 +410,7 @@ struct KeyboardAvoidExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/fIUdBZM0RCWDvny9K-wkiA/zh-cn_image_0000002812746726.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=31959100D0617B5E84E6DA47F49F99FF6B8E1338CDA6198EE4C5F20C077D2B33)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/e0bMH90oQUy9GgS86T1dVQ/zh-cn_image_0000002843859443.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=3987B77C24DFF1E9A7D2251F1D1D60D2EA62638B7BC327BA6E75C1859092C17A)
 
 ### 示例6（切换避让模式）
 
@@ -469,7 +469,7 @@ struct KeyboardAvoidExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/dF2rJeibRcSkDw_4W_h7mA/zh-cn_image_0000002840746567.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AA5EB436756FCBEFD3A24C66D36BF555837FBAAC5E7CB8E1CA6A7B0BFB7835F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/-sYDMuC8SBKZ_NMs3hknow/zh-cn_image_0000002843779463.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2422BDAAF9056E7866E4E6AE703FF53EBF15D15CDA4B72F8584F9E5997AC84B)
 
 ### 示例7（滚动类容器扩展安全区）
 
@@ -535,7 +535,7 @@ struct ExpandSafeAreaTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/RWNPpuMHS9i6soWlnVS6hA/zh-cn_image_0000002840626579.png?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0624FB2E1C04FC81D5BF1138B3D39C72D790BB1F84F819403DB20923C061259)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/O9Rn7ve6RAiVUfGDue1ZJA/zh-cn_image_0000002815739672.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BBEAA438F60DC603E18FAD1AA976EDAE13F3776AFA85383954A6FCBD95DA1D4)
 
 ### 示例8（ignoreLayoutSafeArea延伸组件布局范围）
 
@@ -576,7 +576,7 @@ struct IgnoreLayoutSafeAreaTest1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/c0idVFA1TfeeQQf1YQNwbA/zh-cn_image_0000002812586722.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EEFF68B017D2828DF47B8DEED9E0F21ACA2AB966E6E8ADE3FC91B937CECA370)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/SXbb-S3WTAaK-kcrBTqCug/zh-cn_image_0000002815579702.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=88EF96CCCD4C58E331A35EAD6018B30DF379E41A4BCBECAB17B29FC249641920)
 
 ### 示例9（ignoreLayoutSafeArea配合LayoutPolicy.matchParent延伸组件布局范围）
 
@@ -615,7 +615,7 @@ struct IgnoreLayoutSafeAreaTest2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/yw3CONI9TGu6dUO0y_kN9w/zh-cn_image_0000002812746728.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EAE80004300D1CC3C5AC02B24AE8FDB59D7B695817372CC229C02411A327639)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/ogzBYDf8TO2U0yJiyDxfOA/zh-cn_image_0000002843859445.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBE47E701CECA203A35E703255C5856E3EAA7960447DD3125211D352BD8642C3)
 
 ### 示例10（expandSafeArea与ignoreLayoutSafeArea的区别）
 
@@ -687,4 +687,4 @@ struct IgnoreLayoutSafeAreaTest3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/C4wg6jW_RjCz5WFjCYcHGQ/zh-cn_image_0000002840746569.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000210Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D3FAB1FBDF078B9F74F6F1519999E3CFAC185F0D6658249C3739AA1D0015CDF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/e4Hj2X0eTgiD8kespCYOgg/zh-cn_image_0000002843779465.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=B46A438369CE12A376E2D3559E1DBDBCA2BAA9E9E97CC4267B1385C62C9A731D)

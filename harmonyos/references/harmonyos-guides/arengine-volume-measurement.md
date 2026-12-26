@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-volu
 title: 高精几何重建（ArkTS）
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 高精几何重建 > 高精几何重建（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:11+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:97478d1e5ffea1491612fb37232348edeca3b626338d6ea35ab786618430e484
+scraped_at: 2026-12-27T07:28:43+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:b1fda5bed4c63920c356ba664003d98749ab2c1de70c829b2d36f23c9ddac9f5
 ---
 
 ## 约束与限制
 
-从6.0.0(20)开始，高精几何重建能力支持部分Phone、部分Tablet设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持高精几何重建特性（[ARENGINE\_FEATURE\_TYPE\_SEMANTIC\_DENSE](../harmonyos-references/arengine-api-arengine.md#arfeaturetype)）。
+从API版本6.0.0(20)开始，高精几何重建能力支持部分Phone、部分Tablet设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持高精几何重建特性（[ARENGINE\_FEATURE\_TYPE\_SEMANTIC\_DENSE](../harmonyos-references/arengine-api-arengine.md#arfeaturetype)）。
 
 ## 接口说明
 

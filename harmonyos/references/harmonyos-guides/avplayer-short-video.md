@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avplayer-shor
 title: 基于AVPlayer播放短视频实践
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(ArkTS) > 媒体开发实践 > 基于AVPlayer播放短视频实践
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:14+08:00
+scraped_at: 2026-12-27T07:28:40+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:b86163dd1752d0d2b1ced51e441278f6535b87c9babbd6c1fce1c64167f7bfd3
+content_hash: sha256:31b5e4aaf9daec6a9cd28c32dcdbadaaa623a06e66391c398532c34f4f49c858
 ---
 
 ## 概述
@@ -24,7 +24,7 @@ content_hash: sha256:b86163dd1752d0d2b1ced51e441278f6535b87c9babbd6c1fce1c64167f
 2. 起点时间：松手时的时间。
 3. 终点时间：视频内容开始播放，画面首次变化的时间。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/6r-praEgScOtPRnK9lDQ6Q/zh-cn_image_0000002840745523.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=36B9D3E50A67F5A76110F83A5E8B2B8BF4AC5D7B93B4C67F64CC54BCE0F6449D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/otMunApUTyCrLAk0d1U4IQ/zh-cn_image_0000002815578660.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232840Z&HW-CC-Expire=31536000000&HW-CC-Sign=986B613418DD8A871C04A682F3D52232543BCA323D714232807F87AE016E7512)
 
 ### 场景体验指标
 
@@ -48,7 +48,7 @@ content_hash: sha256:b86163dd1752d0d2b1ced51e441278f6535b87c9babbd6c1fce1c64167f
 
 **图 1** **流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/b5b6kCRoSQ-K61BoeIpAjA/zh-cn_image_0000002840625535.png?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDFFD44286AFE24668D7B6CD667FBC886461E98793EB600ACA4736D632645CF8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/bFhI4KfYTGWZCNG74zrSYA/zh-cn_image_0000002843858403.png?HW-CC-KV=V1&HW-CC-Date=20261226T232840Z&HW-CC-Expire=31536000000&HW-CC-Sign=E97717898FF2D35546C0AE48B1AB43C33DCE52BAA39579FA323B34329D4D7F90)
 
 1. 使用视频播放框架AVPlayer可以将Audio/Video媒体资源（比如mp4/mp3/mkv/mpeg-ts等）转码为可供渲染的图像和可听见的音频模拟信号，并通过输出设备进行播放。
 2. 使用LazyForEach进行数据懒加载，设置cachedCount属性指定缓存数量，搭配组件复用能力。冷启动时创建并初始化AVPlayer到prepared阶段。
@@ -60,7 +60,7 @@ content_hash: sha256:b86163dd1752d0d2b1ced51e441278f6535b87c9babbd6c1fce1c64167f
 
 **图 2** **异步加载示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/p4lHUpC1TqOJXoUExtoTEg/zh-cn_image_0000002812585678.png?HW-CC-KV=V1&HW-CC-Date=20261225T000013Z&HW-CC-Expire=31536000000&HW-CC-Sign=93D4D09B635C4B68C491084D94676AF435467F484AE0F4FB853F269E1D82617F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/JEaaQxfBSWWdIw4MPSNrPw/zh-cn_image_0000002843778423.png?HW-CC-KV=V1&HW-CC-Date=20261226T232840Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DCDF0C59F50136BC8F4906556F284D604EB2C61F33DEF17956DE87165E0EE62)
 
 在缓存池中有多个播放器实例，播放视频A时，提前预加载视频B并进入prepare状态；切换短视频时，可以立即播放已预加载的视频B，减少切换时间。手势上下滑动的时候，在动画开始时就更新当前索引值，最终实现短视频快速切换，综合起播时间≤230ms。
 

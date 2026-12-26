@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/toolchain-mak
 title: Make构建工程配置HarmonyOS编译工具链
 breadcrumb: 指南 > NDK开发 > 编译工具链 > Make构建工程配置HarmonyOS编译工具链
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:55+08:00
+scraped_at: 2026-12-27T07:29:22+08:00
 doc_updated_at: 2026-05-07
-content_hash: sha256:59f98ed9a65d0d0a21953563b5cb70c8a361e663be694dbda2d419fc93b31ee5
+content_hash: sha256:13bcd99030e0a84b5423e9e0e7f8fbd7b4f9d4fde2910c5fc22e79473b990c32
 ---
 
 ## 概述
@@ -47,7 +47,7 @@ Makefile是Make工具的配置文件，用于描述项目的构建规则和依�
 
    通过分析源库的Makefile文件可知，以下几个内容需要进行重新配置：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/V-z7MJlOTJSrdZULNUEdAg/zh-cn_image_0000002840626419.png?HW-CC-KV=V1&HW-CC-Date=20261225T000055Z&HW-CC-Expire=31536000000&HW-CC-Sign=8568F1A8A362D20DDF89447B8C0ED74D07FF1AA4F3394CDDE7B442E1FD7CEA86)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/4qA0uS4XS06VO9W-ukqQdg/zh-cn_image_0000002815739516.png?HW-CC-KV=V1&HW-CC-Date=20261226T232922Z&HW-CC-Expire=31536000000&HW-CC-Sign=36099E08438E28C11CF8DA6E5AA5A1E01DE4732EBFD5B8EBAE79DC526ECD5E0B)
 
    **a. 编译命令配置。**
 

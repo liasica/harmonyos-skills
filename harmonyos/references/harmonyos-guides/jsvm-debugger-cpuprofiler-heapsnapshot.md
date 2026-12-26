@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/jsvm-debugger
 title: JSVM-API调试&定位
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API典型使用场景指导 > JSVM-API调试&定位
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:54+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:1850267c61b3ad60bd0f89f20d8045f34c8ab3922fa34c91d37a3013f4567d05
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:8592079883fc1bca79db0a551c0d1616a9bb903bafae65a3ef1de8c43a90d698
 ---
 
 JSVM，即标准JS引擎，是严格遵守ECMAScript规范的JavaScript代码执行引擎。详情参考：[JSVM](../harmonyos-references/capi-jsvm.md)。
@@ -28,7 +28,7 @@ JSVM，即标准JS引擎，是严格遵守ECMAScript规范的JavaScript代码执
 
 ## 调试能力使用方法
 
-### 使用 OH\_JSVM\_OpenInspector
+### 使用 OH\_JSVM\_OpenInspector()
 
 1. 在应用工程配置文件module.json中配置网络权限：
 
@@ -55,13 +55,13 @@ JSVM，即标准JS引擎，是严格遵守ECMAScript规范的JavaScript代码执
        return  nullptr;
    }
    ```
-3. 在执行JS代码之前，调用OH\_JSVM\_OpenInspector在指定的主机和端口上激活inspector，创建socket。例如OH\_JSVM\_OpenInspector(env, "localhost", 9225)，在端侧本机端口9225创建socket。
-4. 调用OH\_JSVM\_WaitForDebugger，等待建立socket连接。
+3. 在执行JS代码之前，调用OH\_JSVM\_OpenInspector()在指定的主机和端口上激活inspector，创建socket。例如OH\_JSVM\_OpenInspector(env, "localhost", 9225)，在端侧本机端口9225创建socket。
+4. 调用OH\_JSVM\_WaitForDebugger()，等待建立socket连接。
 5. 检查端侧端口是否打开成功。hdc shell "netstat -anp | grep 9225"。结果为9225端口状态为"LISTEN"即可。
 6. 转发端口。hdc fport tcp:9229 tcp:9225。转发开发者个人计算机侧端口9229到端侧端口9225。结果为"Forwardport result:OK"即可。
-7. 推荐使用[Chrome inspect 页面](jsvm-debugger-cpuprofiler-heapsnapshot.md#使用-chrome-inspect-页面进行调试)进行调试。也可以获取"devtoolsFrontendUrl"字段进行调试，但该方式依赖Chrome DevTools Protocol及其WebSocket连接，不保证稳定连接，暂不支持Chrome 14x及以上版本。devtoolsFrontendUrl方式操作方法如下：在Chrome浏览器地址栏输入"localhost:9229/json"，回车获取端口连接信息；拷贝"devtoolsFrontendUrl"字段对应的url到地址栏，回车进入DevTools源码页。此时可以看到应用中通过OH\_JSVM\_RunScript执行的JS源码，并暂停在第一行JS源码处。(注："devtoolsFrontendUrl"字段对应的url只支持使用Chrome、Edge浏览器打开，不支持使用Firefox、Safari等浏览器打开。)
+7. 推荐使用[Chrome inspect 页面](jsvm-debugger-cpuprofiler-heapsnapshot.md#使用-chrome-inspect-页面进行调试)进行调试。也可以获取"devtoolsFrontendUrl"字段进行调试，但该方式依赖Chrome DevTools Protocol及其WebSocket连接，不保证稳定连接，暂不支持Chrome 14x及以上版本。devtoolsFrontendUrl方式操作方法如下：在Chrome浏览器地址栏输入"localhost:9229/json"，回车获取端口连接信息；拷贝"devtoolsFrontendUrl"字段对应的url到地址栏，回车进入DevTools源码页。此时可以看到应用中通过OH\_JSVM\_RunScript()执行的JS源码，并暂停在第一行JS源码处。(注："devtoolsFrontendUrl"字段对应的url只支持使用Chrome、Edge浏览器打开，不支持使用Firefox、Safari等浏览器打开。)
 8. 用户可在源码页打断点，通过按钮发出各种调试命令控制JS代码执行，并查看变量。
-9. 调用OH\_JSVM\_CloseInspector关闭inspector，结束socket连接。
+9. 调用OH\_JSVM\_CloseInspector()关闭inspector，结束socket连接。
 
 **示例代码**
 
@@ -139,7 +139,7 @@ void TestJSVM() {
 }
 ```
 
-### 使用 OH\_JSVM\_OpenInspectorWithName
+### 使用 OH\_JSVM\_OpenInspectorWithName()
 
 1. 在应用工程配置文件module.json中配置网络权限：
 
@@ -156,13 +156,13 @@ void TestJSVM() {
    }]
    ```
 2. 为避免debugger过程中的暂停被误报为无响应异常，可以[开启DevEco Studio的Debug模式](../doccenter-deveco-studio/ide-debug-arkts-debug.md)（无需设置断点），或者可以在非主线程的其他线程中运行JSVM。
-3. 打开 inspector 端口，连接 devtools 用于调试，其流程如下：在执行JS代码之前，调用OH\_JSVM\_OpenInspectorWithName在指定的主机和端口上激活inspector，创建socket。例如OH\_JSVM\_OpenInspectorWithName(env, 123, "test")，创建 tcp socket 及其对应的 unix domain 端口。
-4. 调用OH\_JSVM\_WaitForDebugger，等待建立socket连接。
+3. 打开 inspector 端口，连接 devtools 用于调试，其流程如下：在执行JS代码之前，调用OH\_JSVM\_OpenInspectorWithName()在指定的主机和端口上激活inspector，创建socket。例如OH\_JSVM\_OpenInspectorWithName(env, 123, "test")，创建 tcp socket 及其对应的 unix domain 端口。
+4. 调用OH\_JSVM\_WaitForDebugger()，等待建立socket连接。
 5. 检查端侧端口是否打开成功。hdc shell "cat /proc/net/unix | grep jsvm"。结果出现可用的 unix 端口即可，如：jsvm\_devtools\_remote\_9229\_123，其中 9229 为 tcp 端口号，123 为对应的 pid。
 6. 转发端口。hdc fport tcp:9229 tcp:9229。转发开发者个人计算机侧端口9229到端侧端口9229。结果为"Forwardport result:OK"即可。
-7. 推荐使用[Chrome inspect 页面](jsvm-debugger-cpuprofiler-heapsnapshot.md#使用-chrome-inspect-页面进行调试)进行调试。也可以获取“devtoolsFrontendUrl”字段进行调试，但该方式依赖Chrome DevTools Protocol及其WebSocket连接，不保证稳定连接，暂不支持Chrome 14x及以上版本。devtoolsFrontendUrl操作方法如下：在Chrome浏览器地址栏输入"localhost:9229/json"，回车获取端口连接信息；打开Chrome开发者工具，拷贝"devtoolsFrontendUrl"字段对应的url到地址栏，回车进入DevTools源码页。此时可以看到应用中通过OH\_JSVM\_RunScript执行的JS源码，并暂停在第一行JS源码处。(注："devtoolsFrontendUrl"字段对应的url只支持使用Chrome、Edge浏览器打开，不支持使用Firefox、Safari等浏览器打开。)
+7. 推荐使用[Chrome inspect 页面](jsvm-debugger-cpuprofiler-heapsnapshot.md#使用-chrome-inspect-页面进行调试)进行调试。也可以获取“devtoolsFrontendUrl”字段进行调试，但该方式依赖Chrome DevTools Protocol及其WebSocket连接，不保证稳定连接，暂不支持Chrome 14x及以上版本。devtoolsFrontendUrl操作方法如下：在Chrome浏览器地址栏输入"localhost:9229/json"，回车获取端口连接信息；打开Chrome开发者工具，拷贝"devtoolsFrontendUrl"字段对应的url到地址栏，回车进入DevTools源码页。此时可以看到应用中通过OH\_JSVM\_RunScript()执行的JS源码，并暂停在第一行JS源码处。(注："devtoolsFrontendUrl"字段对应的url只支持使用Chrome、Edge浏览器打开，不支持使用Firefox、Safari等浏览器打开。)
 8. 用户可在源码页打断点，通过按钮发出各种调试命令控制JS代码执行，并查看变量。
-9. 调用OH\_JSVM\_CloseInspector关闭inspector，结束socket连接。
+9. 调用OH\_JSVM\_CloseInspector()关闭inspector，结束socket连接。
 
 **代码示例**
 
@@ -184,19 +184,19 @@ static void EnableInspector(JSVM_Env env) {
 
 1. Chrome浏览器中打开 chrome://inspect/#devices，勾选以下内容：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/l_HKp2VMQeKNjZsbMlHlfw/zh-cn_image_0000002840626391.png?HW-CC-KV=V1&HW-CC-Date=20261225T000054Z&HW-CC-Expire=31536000000&HW-CC-Sign=05F5F6BD6A25338F71920DB59A7D0E64B98E53302662A939E99194B18469E707)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/vqllJj3JRh6I39V59mZ1Rg/zh-cn_image_0000002815739488.png?HW-CC-KV=V1&HW-CC-Date=20261226T232921Z&HW-CC-Expire=31536000000&HW-CC-Sign=1020B1AB31D8A1FD3406703A4F9F937AE18D54CAE7F5DE5B53665F4BA105F1E0)
 2. 执行端口转发命令：hdc fport [开发者个人计算机侧端口号] [端侧端口号]
 
    例如：hdc fport tcp:9227 tcp:9226
 3. 点击Port forwarding按钮，左侧输入开发者个人计算机侧端口，右侧输入端侧端口号，点击done。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/zBiZkvljRAG2nQtQEK7oJg/zh-cn_image_0000002812586536.png?HW-CC-KV=V1&HW-CC-Date=20261225T000054Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F073D91C7DA4A3C1B20E5C6E7C7C82FB57652A0E5B6A7947C3F9BF858615A88)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/NH_kL88gSSOUd_oSzek3yA/zh-cn_image_0000002815579518.png?HW-CC-KV=V1&HW-CC-Date=20261226T232921Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9C2D6D326313FA03D053E53327A0D6CBFA913D1E02A13317443140FDDE2F621)
 4. 点击Configure按钮，输入开发者个人计算机侧的端口号，如localhost:9227。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/OVzjp2LqTGmNXYlsAaeEdg/zh-cn_image_0000002812746542.png?HW-CC-KV=V1&HW-CC-Date=20261225T000054Z&HW-CC-Expire=31536000000&HW-CC-Sign=51A63993571240F1A25F464DC8754CA47D12E35E3329654232C705386FDA09B4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/WN7avbPnQw-mIJhHTmzZqQ/zh-cn_image_0000002843859261.png?HW-CC-KV=V1&HW-CC-Date=20261226T232921Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E00A6707433CC857E7AE726DA5D54A2CC7E7490735AD8B42F63199B7AE5E7E6)
 5. 稍等片刻，会在target下出现调试的内容，点击inspect即可调试。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/gcoF62agTR2XgCdMsaPy9g/zh-cn_image_0000002840746383.png?HW-CC-KV=V1&HW-CC-Date=20261225T000054Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5A3EDC66841BD46AF1DE5378DB4790313BAA37E9C93CBE08ACDBA5E618F2F06)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/la4mBwLwRxSvOpUC9wILAg/zh-cn_image_0000002843779281.png?HW-CC-KV=V1&HW-CC-Date=20261226T232921Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E10970A45296A18BA44E647E6465421193B79D1904E34D0A666F15CCC2653DC)
 
 ### 使用 websocket 端口进行调试
 
@@ -210,13 +210,13 @@ CDP 协议可以参考 chrome 的[官方文档](https://chromedevtools.github.io
 
 ### CPU Profiler接口使用方法
 
-1. 在执行JS代码之前，调用OH\_JSVM\_StartCpuProfiler开始采样并返回JSVM\_CpuProfiler。
-2. 在执行JS代码后，调用OH\_JSVM\_StopCpuProfiler，传入1中返回的JSVM\_CpuProfiler，传入输出流回调及输出流指针。数据将会写入指定的输出流中。
+1. 在执行JS代码之前，调用OH\_JSVM\_StartCpuProfiler()开始采样并返回JSVM\_CpuProfiler。
+2. 在执行JS代码后，调用OH\_JSVM\_StopCpuProfiler()，传入1中返回的JSVM\_CpuProfiler，传入输出流回调及输出流指针。数据将会写入指定的输出流中。
 3. 输出数据为JSON字符串。可存入.cpuprofile文件中。该文件类型可导入Chrome浏览器-DevTools-JavaScript Profiler工具中解析成性能分析视图。
 
 ### Heap Snapshot接口使用方法
 
-1. 为分析某段JS代码的堆对象创建情况，可在执行JS代码前后，分别调用一次OH\_JSVM\_TakeHeapSnapshot。传入输出流回调及输出流指针。数据将会写入指定的输出流中。
+1. 为分析某段JS代码的堆对象创建情况，可在执行JS代码前后，分别调用一次OH\_JSVM\_TakeHeapSnapshot()。传入输出流回调及输出流指针。数据将会写入指定的输出流中。
 2. 输出数据可存入.heapsnapshot文件中。该文件类型可导入Chrome浏览器-DevTools-Memory工具中解析成内存分析视图。
 
 ### 示例代码

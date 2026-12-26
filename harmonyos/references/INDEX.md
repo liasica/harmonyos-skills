@@ -2369,7 +2369,7 @@
 - [数据排布格式](harmonyos-guides/cannkit-data-layout-format.md)
 - [NPU维测调优](harmonyos-guides/cannkit-debugging-and-optimization.md)
 - [AscendC算子部署](harmonyos-guides/cannkit-deploying-operators.md)
-- [部署性能优化](harmonyos-guides/cannkit-deployment-erformance-optimization.md)
+- [部署性能优化](harmonyos-guides/cannkit-deployment-performance-optimization.md)
 - [开发流程](harmonyos-guides/cannkit-development-process.md)
 - [如何使用double buffer优化性能](harmonyos-guides/cannkit-double-buffer.md)
 - [环境准备](harmonyos-guides/cannkit-environment-preparation.md)

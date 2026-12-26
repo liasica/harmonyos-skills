@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-data-
 title: 数据排布格式
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > 附录 > Tensor基础知识参考 > 数据排布格式
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:48+08:00
+scraped_at: 2026-12-27T07:29:15+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:97cd43271aafb2553f70e504482939de0a7759077adf1802fca8de1ac1cd4def
+content_hash: sha256:5e183de993190e1b2d305dc9e065ca94c7d20d6a175c03f5e7eb15b4ac77d671
 ---
 
 Format为数据的物理排布格式，决定了如何解读数据的维度，比如1D，2D，3D，4D，5D等。
@@ -23,7 +23,7 @@ Format为数据的物理排布格式，决定了如何解读数据的维度，�
 
 如下图所示，以一张格式为RGB的图片为例，NCHW中，C排列在外层，实际存储的是“RRRRRRGGGGGGBBBBBB”，即同一通道的所有像素值顺序存储在一起；而NHWC中C排列在最内层，实际存储的则是“RGBRGBRGBRGBRGBRGB”，即多个通道的同一位置的像素值顺序存储在一起。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/E-JY2q5VT96mD2sANqy2Dw/zh-cn_image_0000002812746436.png?HW-CC-KV=V1&HW-CC-Date=20261225T000048Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4E10081DD7BFA827FA5F0D6068A74302452CD7457E51805C6511741DCA30707)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/1f18BmtPQoGOk71zNRFJCA/zh-cn_image_0000002843859155.png?HW-CC-KV=V1&HW-CC-Date=20261226T232914Z&HW-CC-Expire=31536000000&HW-CC-Sign=26B0C17E9C1A528AC5B4A7B635303E82096AF8879725A038D991CE6F6A1D547F)
 
 尽管存储的数据相同，但不同的存储顺序会导致数据的访问特性不一致，因此即便进行同样的运算，相应的计算性能也会不同。
 
@@ -35,7 +35,7 @@ C1=(C+C0-1)/C0。如果结果不整除，向上取整。
 
 NHWC/NCHW -> NC1HWC0的转换过程为：将数据在C维度进行分割，变成C1份NHWC0/NC0HW，再将C1份NHWC0/NC0HW在内存中连续排列成NC1HWC0，其格式转换示意图如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/i4ukAmnOQVSFYGb3-OIPPw/zh-cn_image_0000002840746277.png?HW-CC-KV=V1&HW-CC-Date=20261225T000048Z&HW-CC-Expire=31536000000&HW-CC-Sign=03547D5CFE4C0BAF22BBF8F2B4D2A8747569E57B0B09975D01C8C95DEA3AECA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/qMTX89n0RkqFKJWY2cJZ4g/zh-cn_image_0000002843779175.png?HW-CC-KV=V1&HW-CC-Date=20261226T232914Z&HW-CC-Expire=31536000000&HW-CC-Sign=8438A54744418A9893FD1F41A14EDAA34C78D7E7C98447F22BD2A8F50B40354A)
 
 * NHWC -> NC1HWC0的转换公式如下。
 
@@ -52,7 +52,7 @@ NHWC/NCHW -> NC1HWC0的转换过程为：将数据在C维度进行分割，变�
 
 FRACTAL\_NZ是分形格式，如Feature Map的数据存储，在cube单元计算时，输出矩阵的数据格式为NW1H1H0W0。整个矩阵被分为（H1\*W1）个分形，按照column major排布，形状如N字形；每个分形内部有（H0\*W0）个元素，按照row major排布，形状如z字形。考虑到数据排布格式，将NW1H1H0W0数据格式称为Nz（大N小z）格式。其中，H0，W0表示一个分形的大小，示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/o1WroZRCRYatdJd3umomsA/zh-cn_image_0000002840626287.png?HW-CC-KV=V1&HW-CC-Date=20261225T000048Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B469DDEB041CF067100A58C7F1BCB145C0016C3ED9A297C505FA4731B6868A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/7hnZ0_TzTTSnARpnR-zxzw/zh-cn_image_0000002815739384.png?HW-CC-KV=V1&HW-CC-Date=20261226T232914Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CB95DBEFB55ADDB58C906537AE05654150E88D7B5EC206341D4C30ADC8FEEB8)
 
 ND –> FRACTAL\_NZ的变换过程为：
 
@@ -66,7 +66,7 @@ FRACTAL\_Z是用于定义卷积权重的数据格式，由FT Matrix（FT：Filte
 
 数据有两层Tiling，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/HsQ6qFMoRt2UO4DJ_IfuSQ/zh-cn_image_0000002812586432.png?HW-CC-KV=V1&HW-CC-Date=20261225T000048Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF77AB4EB6693413E85445A595FBC0580799CFAAFB42DD4D2A5D1DC0D8184EE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/fYLR8V2_RdWdnkc5NJyx0Q/zh-cn_image_0000002815579414.png?HW-CC-KV=V1&HW-CC-Date=20261226T232914Z&HW-CC-Expire=31536000000&HW-CC-Sign=1410E613EF153448F3AD700A30806988DF71D0283B0789C96735535D726DFA30)
 
 第一层与Cube的Size相关，数据按照列的方向连续（小n）；第二层与矩阵的Size相关，数据按照行的方向连续（大Z）。
 

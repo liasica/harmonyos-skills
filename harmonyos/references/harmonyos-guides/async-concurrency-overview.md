@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/async-concurr
 title: 异步并发 (Promise和async/await)
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS并发 > 异步并发 (Promise和async/await)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:03+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:6c9619f1ac9e041771eb4671be61ba2623fc0ada2042d0de920d07e03a205ae0
+scraped_at: 2026-12-27T07:27:38+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:a502292e74689145b4a3bf3a11b42795bb93f9424a6b39aec0a660f1cfff7ebe
 ---
 
 Promise和async/await是标准的JS异步语法，提供异步并发能力。异步代码执行时会被挂起，在异步操作完成后恢复执行，确保同一时间只有一段代码在运行。以下是典型的异步并发使用场景：
@@ -22,7 +22,7 @@ Promise是一种用于处理异步操作的对象，可将异步操作转换为�
 
 Promise状态不可逆（pending转换成fulfilled/rejected后不可再变）
 
-Promise提供了then、catch、finally方法来注册回调函数，以处理异步操作的成功或失败结果。当Promise状态改变时，回调函数会被加入微任务队列等待执行，依赖事件循环机制在宏任务执行完成后优先执行微任务，从而保证回调函数的异步调度。
+Promise提供了then()、catch()、finally()方法来注册回调函数，以处理异步操作的成功或失败结果。当Promise状态改变时，回调函数会被加入微任务队列等待执行。事件循环每执行完一个宏任务，都会先清空微任务队列，再开始执行下一个宏任务。因此微任务总是紧跟其所属宏任务执行，从而保证回调函数被及时、有序地异步调度。
 
 最基本的用法是通过构造函数实例化一个Promise对象，传入一个带有两个参数的函数，称为executor函数。executor函数接收两个参数：resolve和reject，分别表示异步操作成功和失败时的回调函数。
 

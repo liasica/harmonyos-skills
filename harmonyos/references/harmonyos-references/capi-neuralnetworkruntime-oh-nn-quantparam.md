@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-neur
 title: OH_NN_QuantParam
 breadcrumb: API参考 > AI > Neural Network Runtime Kit（Neural Network运行时服务） > C API > 结构体 > OH_NN_QuantParam
 category: harmonyos-references
-scraped_at: 2026-12-25T08:05:57+08:00
+scraped_at: 2026-12-27T07:33:32+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:6676979fbfd92d19a5212ade742f7767b2ecf9e72e4ec78d8147b06277c14618
+content_hash: sha256:76cf1b29e16f78e5d4eddd59aa7c601bd23f31a300c8f399c7808bf69bbe0bc1
 ---
 
 ```c
@@ -18,17 +18,17 @@ typedef struct OH_NN_QuantParam {...} OH_NN_QuantParam
 
 在量化的场景中，32位浮点型数据根据以下公式量化为定点数据：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/h6Q3eVHTQn27ROOifxqXAw/zh-cn_image_0000002812588228.png?HW-CC-KV=V1&HW-CC-Date=20261225T000557Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFF7669FE1FCF14F86B86D3E056D0E0530BF5B44EF75086FCC6BB6E8867E12BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/31HDr50eQRWQOZYVZ352Cg/zh-cn_image_0000002815581198.png?HW-CC-KV=V1&HW-CC-Date=20261226T233332Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F0592E5972350F2924FAB4942C6A80D000EB064E10AE284A5E156B14C625D03)
 
 其中s和z是量化参数，在OH\_NN\_QuantParam中通过scale和zeroPoint保存，r是浮点数，q是量化后的结果，q\_min是量化后下界，q\_max是量化后的上界，计算方式如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/Iip18FWtQ-C0BgdqjmMQtg/zh-cn_image_0000002812748232.png?HW-CC-KV=V1&HW-CC-Date=20261225T000557Z&HW-CC-Expire=31536000000&HW-CC-Sign=3351DA29857B301218F2798D5C7BB988A70F923746C28930A58B17D0A0A48220)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/ErUrfK8STFO60-axweW_fg/zh-cn_image_0000002843860939.png?HW-CC-KV=V1&HW-CC-Date=20261226T233332Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D4C51114E29F2D596988A27F60FA22B6CE7E4CD498DE580E99082F29DABA9CE)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/ufUOtMtwS-iygxdNsmCUgQ/zh-cn_image_0000002840748075.png?HW-CC-KV=V1&HW-CC-Date=20261225T000557Z&HW-CC-Expire=31536000000&HW-CC-Sign=89AEBBEA7C465D4E4FBDFCB1C6B5AD7631229307FFEBC4A0B7085282E3DED855)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/usbPrXLTQWC9HKqdBSDqrw/zh-cn_image_0000002843780961.png?HW-CC-KV=V1&HW-CC-Date=20261226T233332Z&HW-CC-Expire=31536000000&HW-CC-Sign=E496F0C7E199E8EB7C9C6FEF6ADC18ADEC0253B1CD18ABA806E602F1CC517962)
 
 clamp函数定义如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/aZGB9h9PRFyappSEoTPhkA/zh-cn_image_0000002840628089.png?HW-CC-KV=V1&HW-CC-Date=20261225T000557Z&HW-CC-Expire=31536000000&HW-CC-Sign=C92E0791C85AAE0454C9FF5D6E4F3F9CB07CBE6A887E222789305084FB5DD2F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/Nwx_-s9rRsC50MlT3STTNw/zh-cn_image_0000002815741170.png?HW-CC-KV=V1&HW-CC-Date=20261226T233332Z&HW-CC-Expire=31536000000&HW-CC-Sign=020AA12E57DE4F66FF3560560612A6E4F7934355396ADA0D38CF30093AE562CD)
 
 **起始版本：** 9
 

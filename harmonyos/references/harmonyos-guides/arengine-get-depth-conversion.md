@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-get-
 title: 深度估计介绍
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 深度估计 > 深度估计介绍
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:17+08:00
+scraped_at: 2026-12-27T07:28:43+08:00
 doc_updated_at: 2026-04-24
-content_hash: sha256:45e46b4b77a1e7a47c591327d22a22aa19d36ab451157d4ee9d790132b894d03
+content_hash: sha256:0ba982adeebe25d5842e8ab5498bf8eb7279b3c73e189d42a0ca55fc1ffb8646
 ---
 
 AR Engine支持持续输出周围环境相对终端设备的深度信息，利用这些深度信息，可以实现更加自然、无缝的虚实体验。
@@ -16,4 +16,4 @@ AR Engine支持持续输出周围环境相对终端设备的深度信息，利�
 
 **图1** 深度渲染示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Pb3zOac9TJqC3i7fxVo1-Q/zh-cn_image_0000002840625571.png?HW-CC-KV=V1&HW-CC-Date=20261225T000017Z&HW-CC-Expire=31536000000&HW-CC-Sign=59AFF9B8EA27BD199E4DBA1EF05A67AF031CC10ADC66D3959BABA52F3DD9503E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Vo-Pnj7MTjaXid-X8C_yxg/zh-cn_image_0000002843858439.png?HW-CC-KV=V1&HW-CC-Date=20261226T232843Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A2BAE2DD8C13BF41A8DC2C9113B7A0D3F76DF8140032554AE449E4F25E74F19)

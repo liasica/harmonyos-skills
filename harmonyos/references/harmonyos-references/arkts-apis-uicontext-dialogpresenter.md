@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (DialogPresenter)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (DialogPresenter)
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:01+08:00
+scraped_at: 2026-12-27T07:30:20+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:1c35c5ef0f385a6a79147017049f4f3934854c12c286c6747447c1951f427c01
+content_hash: sha256:29fe9b31c5a6b0d9682def413a638eea4750efb8c137496535dba07d9c0d8c80
 ---
 
 提供统一的Dialog API，可创建并显示固定样式弹出框、自定义样式弹出框，并支持更新与关闭弹出框。适用于应用中需要弹出提示、确认、选择等弹出框交互的场景。
@@ -105,7 +105,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/Abw1ddPUSNeUCjMiUV_DUg/zh-cn_image_0000002812746606.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000200Z&HW-CC-Expire=31536000000&HW-CC-Sign=7649BE68503078F14667B679D830879F7B667B45E9261E8D8BCB23AF10CBA9EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/mNM5Qt0zQbm-Hm66vcm_4g/zh-cn_image_0000002843859325.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233020Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCD6284AD3C803785FD6E9C5CA27E120F7E3ACC03E60E834C2789E0BB16CFA4D)
 
 ## present
 
@@ -238,7 +238,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/11NdfT5wSsynIGiywtzC6A/zh-cn_image_0000002840746447.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000200Z&HW-CC-Expire=31536000000&HW-CC-Sign=B55E3CBD42DB23D7909BA2959AE286F20C82A3E52914B1AC2BA64613B9CB623B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/7GWg-ZSUSBeUFm9cQy7Y3Q/zh-cn_image_0000002843779345.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233020Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC1176964C07B88632234BBBD2030C1FE551A6A84D7788C21457C5AD24D4B075)
 
 ## update
 
@@ -379,4 +379,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/SS7y8U4AR0CR2YAz9XwkJg/zh-cn_image_0000002840626459.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000200Z&HW-CC-Expire=31536000000&HW-CC-Sign=A91B7E480F66F06526ADA45E90FBB650DAB1AC36EAA4F991BC6B3739F6943CE3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/n9w8pRSVRXyiyODKGW50iA/zh-cn_image_0000002815739554.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233020Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CAC1224D90256CBEB1EA7A25C781E4BE84137BB6D4B33985BFBC9925F1D5D7C)

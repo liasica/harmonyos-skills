@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-m
 title: 组件复用迁移
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理V1-V2迁移指导 > 状态管理V1向V2迁移场景 > 组件复用迁移
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:19+08:00
+scraped_at: 2026-12-27T07:27:44+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:9298820c201eca88b2eea4b6404473e5547ea59f20655fe933dc6b2c15e1187b
+content_hash: sha256:55f3d57e1568ae21224d7881909d5a0ae05235debcbb7b988576da4ad3d1b06a
 ---
 
 本文档主要介绍组件复用从V1向V2的迁移，涉及如下装饰器。
@@ -177,7 +177,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/2a-JS2sVQnqw-EYMLoSjrg/zh-cn_image_0000002840624247.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=F608C9E070BD1F933831E4548229A3807A6FAB2F78329A26DF86C3A0A614C9BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/EaxMVVVvRTGGtAyKZ7Skfg/zh-cn_image_0000002815737348.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FE7E747E4308B1D7599609EAB6067BD71DDD41A5080AD083FADF9DDF29EA747)
 
 ### 列表滚动-Repeat使用场景
 
@@ -258,7 +258,7 @@ export struct CardViewV2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/unP3xTBmTbalEQVk3UNSsQ/zh-cn_image_0000002812584396.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1C053F27028402E8EA26F157B873332D546B606847282CA7FAF090632950351)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/6nosQNw5Q6qMGgCs3ajctQ/zh-cn_image_0000002815577378.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=69A0E81C595A389CF076F303D71C82900F0013091BD7AE6D28664D9F671B634D)
 
 ### 列表滚动-if使用场景
 
@@ -365,7 +365,7 @@ export struct OneMoment {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/uc5u7_PlQ1KRsTVMXEKtuw/zh-cn_image_0000002812744398.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=39527B2CCF1507544CCDB5D72652D434F3C0FBA0407F5CA32C2D4975C088C2FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Xcz5FKZUSMiUZrVq0WTO5Q/zh-cn_image_0000002843857121.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6C43AF66F7927859D29C1174DFDC679664C6EEA8618F3B878EEA49751709150)
 
 ### 列表滚动-Repeat全量加载使用场景
 
@@ -486,7 +486,7 @@ class ListItemObject {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/egRlGozGQsS7wzDhoBMTWA/zh-cn_image_0000002840744243.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=B901D718B03FE1F994B24D114AAFB07DC32EFBBAB510CCE92707D13AF3B81482)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/G8b5lac-SfGgWZviTPg11Q/zh-cn_image_0000002843777139.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB96A0F40A5E5969C1B9626B0888182E183F79C92BBA072BE416E62C113697A8)
 
 ### Grid使用场景
 
@@ -556,7 +556,7 @@ struct ReusableV2ChildComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/bd25dmvyTDGIhw6B2YWo6Q/zh-cn_image_0000002840624249.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAC4913889318529AC0FB96BAB7E3857CF9A2CD846AF2B8B72CE6E28422974D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/A8QoExgXRRKLDofuZxhihw/zh-cn_image_0000002815737350.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AA492AF25A600C913904F3BE3BF267AED444AB5B045865A3941DC83DB7C8598)
 
 ### WaterFlow使用场景
 
@@ -661,7 +661,7 @@ struct ReusableWaterFlowScene {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/7-vPaKu2SpCYO0whCl_uXQ/zh-cn_image_0000002812584398.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E249F6D3A0C6F067D23F76F85EE856A4A0A4008799B3A0721BBB755EA6A1C78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/9u-x-UAdRCWzHIyJ9_dwDQ/zh-cn_image_0000002815577380.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=B400FC2BBEF03AC8D0B37FE0605EFA35FAC9B75747C5D990AA47BEDA65225F2F)
 
 ### Swiper使用场景
 
@@ -767,7 +767,7 @@ struct QuestionSwiperItem {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/_df8CM0HTEm5V-vxsa97Gg/zh-cn_image_0000002812744400.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CBA5E36E134A3AECFDC4023A55FFAE5B96D87FEA0E97C078F8DE6511A00CA9A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Kl2oXonERMKlCFeNibiQCA/zh-cn_image_0000002843857123.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=B83E78443FF1007B091AF5EF24E5EFDFD0EDB574CBCBEF8296AF0F68BD742398)
 
 ### 列表滚动-ListItemGroup使用场景
 
@@ -848,7 +848,7 @@ class DataSrc {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/15prZ5MDTAaoLyzoyq3Wtw/zh-cn_image_0000002840744245.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB2D3795990F2EEF9AE9318D60FD7864F6DD34FE1C3AD3135CA31D6B7ED71BEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Rd3pRoxoTxqyzr9G26WA5w/zh-cn_image_0000002843777141.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=92E94102018CAC73742057FC1116E0D7F0CCC2D566D82737501554E60258E8A4)
 
 ### 多种条目类型使用场景
 
@@ -934,7 +934,7 @@ struct ReusableV2Component {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/YCfuCGM1TMiC_1MwXuDJJA/zh-cn_image_0000002840624251.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=65ADAA769B1FE334080C09E2A0C905A3872D72D033DE427ECD2C38C701B20997)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/oDJ_OdmdSyaTY4pH8k7NGA/zh-cn_image_0000002815737352.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=34C8AF559E636C474E2D908BA3F86F19DE84EC7D33F92DB492D8163D025BD12C)
 
 **组合型**
 
@@ -1110,4 +1110,4 @@ struct ChildComponentD {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Fm2UBEFcSKa-8B9BeWUzNA/zh-cn_image_0000002812584400.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=FADAAEF5B17F5C6999A0C4C6B19D515E168018B6E5245FF7057FA0368DE922D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/P6Gh3gISR6Sg2m3B0PSMWQ/zh-cn_image_0000002815577382.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=47321B45DB91F9688604EB2D18F4A27E19170816F4F625E86D2E8C64C678EBDB)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/outgoing-call
 title: 去电场景
 breadcrumb: 指南 > 应用服务 > Call Service Kit（通话服务） > 去电场景
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:26+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:6671a13e62e77e4a6e881e6ec9e0fe582e13e62793a3cebbb8b668d559dd13f3
+scraped_at: 2026-12-27T07:28:52+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:88673ce89bfd6a610538fdb2f879950ff3edcf421644672d25017ae63a6b8f74
 ---
 
 ## 场景介绍
@@ -30,7 +30,7 @@ content_hash: sha256:6671a13e62e77e4a6e881e6ec9e0fe582e13e62793a3cebbb8b668d559d
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/QfSTcXj3TQmG9USc12GtKw/zh-cn_image_0000002812585954.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000026Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F5D7603FF7BDB8C3DF7281F95249DCFEACC68E23E42303F15AFBA6C2A49FC99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/2QCV5oOwTl-_bqpgAHUT5w/zh-cn_image_0000002843778697.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232852Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E639EA0EA73DDB2CAD405BBFD29296CCC02422B1E52B5C335BBBE86C06B208E)
 
 ## 接口说明
 
@@ -91,6 +91,8 @@ content_hash: sha256:6671a13e62e77e4a6e881e6ec9e0fe582e13e62793a3cebbb8b668d559d
      } else {
        hilog.error(0x0000, 'CallDemo', 'Failed to report the outgoing call: %{public}d', errorReason);
      }
+   }).catch((error: BusinessError) => {
+      hilog.error(0x0000, 'CallDemo', 'reportOutgoingCall error code: ' + error.code);
    });
    ```
 

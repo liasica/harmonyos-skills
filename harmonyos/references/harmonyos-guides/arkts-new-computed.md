@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-com
 title: "@Computed装饰器：计算属性"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V2） > 管理数据对象的状态 > @Computed装饰器：计算属性
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:18+08:00
+scraped_at: 2026-12-27T07:27:43+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:7c42de70296338a4c4ab93b474e2d0e3fa1a33dca0690bf4378b99100ca6044e
+content_hash: sha256:6effddc8516316351ec9a0c1f5dbb1a8c6adc1cee7b3a6c96700a9eb77c04e00
 ---
 
 当开发者使用相同的计算逻辑重复绑定在UI上时，为了防止重复计算，可以使用[@Computed](../harmonyos-references/ts-state-management-computed.md#computed)计算属性。计算属性中依赖的状态变量变化时，只会计算一次。这解决了UI多次重用该属性导致的重复计算和性能问题。如下面例子。
@@ -118,7 +118,7 @@ get varName(): T {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/PghH_4r3QUuKyQwj1x5FbQ/zh-cn_image_0000002840624217.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EDA20B73B9E03483B1680F83998D5F0F3E47FB09EBE297A5FB3A0D9495E1464)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/jc8V8M4vSCSu-KUmeV2EDg/zh-cn_image_0000002815737318.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232743Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D89381091C02A2B22A42D956777C6DCC3026FDDC237E2B36DC5A6CD46D230D5)
 * 在@Computed装饰的getter方法中，不能改变参与计算的属性，以防止重复执行计算属性导致的appfreeze。
 
   在下面例子中，计算fullName1时触发了this.lastName的改变，this.lastName的改变，触发fullName2的计算，在fullName2的计算中，改变了this.firstName，再次触发fullName1的重新计算，从而导致循环计算，最终引起appfreeze。
@@ -258,7 +258,7 @@ get varName(): T {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/JlUcOq6ET4mx_kLjZxtU3Q/zh-cn_image_0000002812584366.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5A6C9198385AA0A5B604B3FBAC12E4126390EDE8989B37C7A471802CFF71DF8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/RVVJIe6uTwWrq4oBdGiDfg/zh-cn_image_0000002815577348.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232743Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E09E688AB8EE61F3BD37A2455A0926617918F75B1FC6FC28FB655DFE3675DAE)
 
 ## 使用场景
 
@@ -325,7 +325,7 @@ get varName(): T {
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/sbCD7jr9TgqLC28Hzw51BA/zh-cn_image_0000002812744368.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8249C0CEE77BD8979B5E08CE821227863B7311C6D4A02F712C839BB8D834A2E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/Bknhkga0T_KW94sMP2m7EA/zh-cn_image_0000002843857091.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232743Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BEF41CF9A9A5D507543957476D71E5B0B5924F91EB97F2FD3F0D5F4B1B5ABA5)
 
    计算属性本身会带来性能开销，在实际应用开发中需要注意：
 
@@ -382,7 +382,7 @@ get varName(): T {
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Ks8SHVknQcqQK-HGioi-fw/zh-cn_image_0000002840744213.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D514C2C95C5247F8D99B30FA8E4216509E857DC02892F6E6FEA04EACA8BA093)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/3DGp9D2NQk6Je2zu_ij08g/zh-cn_image_0000002843777109.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232743Z&HW-CC-Expire=31536000000&HW-CC-Sign=14E8177B1D23848143CC208982BD559C03B8DA2BC3ED99C709D699F487300818)
 
 ### @Computed装饰的属性可以被@Monitor监听变化
 
@@ -446,7 +446,7 @@ get varName(): T {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/DzMhSfwHTveEYPCBV-qxBg/zh-cn_image_0000002840624219.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=3906EBDC0945AD9B840648C8919B04DB82B996501F57DDE7DEA544A9C825AAE2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/lgD9P1-fTdeBFGX06fHG1g/zh-cn_image_0000002815737320.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232743Z&HW-CC-Expire=31536000000&HW-CC-Sign=688030F72247921A3029897C1FF03705F53B00A5F2862CA79BB23388FFB6B891)
 
 ### @Computed装饰的属性可以初始化@Param
 
@@ -537,4 +537,4 @@ get varName(): T {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Da5VPyuqQ4-yjDvD6WhFpg/zh-cn_image_0000002812584368.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235918Z&HW-CC-Expire=31536000000&HW-CC-Sign=0175F0C46B122BE229DB509C56ADC39D842A5110D0D3A7B9C4FDB3BA615E98C6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/jFy6YPmCSxCY5obZwq8wNA/zh-cn_image_0000002815577350.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232743Z&HW-CC-Expire=31536000000&HW-CC-Sign=2084C35587E0188FBC415AFDF58046A13D29E97B64F6C2BF74A8FFA4A598A21B)

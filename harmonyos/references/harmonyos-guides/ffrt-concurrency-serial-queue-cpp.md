@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ffrt-concurre
 title: Function Flow Runtime串行队列(C++)
 breadcrumb: 指南 > 系统 > 基础功能 > Function Flow Runtime Kit（任务并发调度服务） > Function Flow Runtime开发样例(C++) > Function Flow Runtime串行队列(C++)
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:55+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:fc3e16269fe542cf1634d47fbafd50f8addc0591127a9e99c087261345c7c5cd
+scraped_at: 2026-12-27T07:28:22+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:96c4d3d3846273777c36c3973cc3394d121c7d8e390d21320e40bf2d374e8f97
 ---
 
 ## 概述
@@ -92,7 +92,6 @@ int SerialQueueCppExec()
 | 名称 | 描述 |
 | --- | --- |
 | class [queue](https://gitcode.com/openharmony/resourceschedule_ffrt/blob/master/docs/ffrt-api-guideline-cpp.md#queue) | 队列类。 |
-| [sleep\_for](https://gitcode.com/openharmony/resourceschedule_ffrt/blob/master/docs/ffrt-api-guideline-cpp.md#sleep_for) | 延迟一定时间。 |
 
 **说明** 
 

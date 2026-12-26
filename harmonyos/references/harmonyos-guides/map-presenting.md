@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-presentin
 title: 显示地图
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 创建地图 > 显示地图
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:35+08:00
+scraped_at: 2026-12-27T07:29:02+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:e950f3d66abeb9bc24c54ee2a7c790741ea4814ec9f1fdab66b8779071466671
+content_hash: sha256:1aea87ca050498ac601d406aeaf3693acf167d6c395b689ff27bc35deae2b6d3
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:e950f3d66abeb9bc24c54ee2a7c790741ea4814ec9f1fdab66b87790714
 
 本章节将向您介绍如何使用地图组件[MapComponent](../harmonyos-references/map-mapcomponent.md#mapcomponent)和[MapComponentController](../harmonyos-references/map-map-mapcomponentcontroller.md)呈现地图，效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/bmHY9Av3SPSK-XF1eopwLg/zh-cn_image_0000002812746134.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=76B5E2F0A4BEEDE58FCA034B6ACFB204E6E24CD35DABC20C37BFC25BB2085EA6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/PqauRN4rSTahoZ-vRzagvA/zh-cn_image_0000002843858855.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=87DA03ECD1B5DD116249FD8721A7724358638466C0588790FC248FEA6DCC1CD4 "单击放大")
 
 ## 接口说明
 
@@ -112,7 +112,7 @@ content_hash: sha256:e950f3d66abeb9bc24c54ee2a7c790741ea4814ec9f1fdab66b87790714
 
    如果没有成功加载地图，请参见[地图不显示](map-faq-1.md)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/vKJMr2zyT9asJ6ejTDMg_w/zh-cn_image_0000002840745977.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=49E0A648AF442C6DD798361B04EEE567AC23C0F4AFD85A08B1EF2A5428D0EDE4 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/zhK813bkTNaCCxymqFtTzQ/zh-cn_image_0000002843778875.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=A432BA1FA27A0BB741C57B3AA43E2DC5CF4A42353F8BA38FE76E66B93B87CE03 "单击放大")
 
 ### 设置地图属性
 
@@ -145,7 +145,7 @@ content_hash: sha256:e950f3d66abeb9bc24c54ee2a7c790741ea4814ec9f1fdab66b87790714
 1. 设置mapType，[切换地图类型](map-type.md)章节中有详细讲解。
 2. 设置myLocationControlsEnabled，展示我的位置按钮。
 
-   在mapOptions中设置myLocationControlsEnabled属性为true，可展示我的位置按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/9k34BfTITDatZbha9U5FLg/zh-cn_image_0000002840625987.png?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBC3411D697BC3571BA6F65CB84707C274B44F70947459DD44035ED9171628AC)，显示效果如下图所示。
+   在mapOptions中设置myLocationControlsEnabled属性为true，可展示我的位置按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/XSxTFIVpRkCKxgPVnMEUJg/zh-cn_image_0000002815739084.png?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=252598807E9574518FD17F0DABD77F75F2421A8BBEBE3F31D85470EFE9C16C61)，显示效果如下图所示。
 
    也可通过调用[MapComponentController](../harmonyos-references/map-map-mapcomponentcontroller.md)对象的方法展示我的位置按钮，详情见[显示我的位置](map-location.md)章节。
 
@@ -162,7 +162,7 @@ content_hash: sha256:e950f3d66abeb9bc24c54ee2a7c790741ea4814ec9f1fdab66b87790714
    };
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/0XmdqZP6Se-5-KqLlamDqg/zh-cn_image_0000002812586132.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=363803C8BEC60A8A97C687AC0702D9780711CAC6CB6E2484D69F986810BFB974 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/mFnYaXvESYWro4C01Z56zw/zh-cn_image_0000002815579114.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=71946E2781E01089D5034286A85E0EB5BB075362B95398AB4E0D54D7259223E6 "单击放大")
 3. 展示比例尺。
 
    在mapOptions中设置scaleControlsEnabled属性为true，可展示比例尺，显示效果如下图所示。
@@ -180,7 +180,7 @@ content_hash: sha256:e950f3d66abeb9bc24c54ee2a7c790741ea4814ec9f1fdab66b87790714
    };
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/uRG2kQJ8SEixZgGc12xL7A/zh-cn_image_0000002812746136.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=536BE309D3C0B517B4ABFEF4F8748B13B735B6DBE345F9B2C785492B6EFB50DF "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/2lHe1K_SSJmWjAvVRAWlKA/zh-cn_image_0000002843858857.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C4EC8E9656E752E96EA294E773B473B02B564EB2DCC50E221AC59FFE30F7AC7 "单击放大")
 
 ### 开启3D建筑图层
 
@@ -192,7 +192,7 @@ this.mapController.setBuildingEnabled(true);
 
 显示效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/rpY5jI7iQkKOiqnOM7Z2yw/zh-cn_image_0000002840745979.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CF6A6A19870CAB3A8332097810534C46998FF6B177DB19A25D7DA60B6976736 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/DwNcQ9OQS6mhSnpA1wshpw/zh-cn_image_0000002843778877.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0B26AFF60F182C81DE7A726D0547244DD8D6B598152F295EB3F9CA20CA67178 "单击放大")
 
 ### 地图前后台切换
 
@@ -245,7 +245,7 @@ this.mapOptions = {
 };
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/7qS0x_1NSOq1QVc16m507A/zh-cn_image_0000002840625989.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C6B813A77F2EF31986E4DC99D2EF4DDAB21C5E391EDCF2AAC1D5A0B0555250A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/gELnjVttRMu-GKE37W9tWQ/zh-cn_image_0000002815739086.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=715E97AEACE045F0C2110399F695402113C8F91BE9A881FF5160AA8A3C631018 "单击放大")
 
 方式二：创建地图后
 
@@ -280,7 +280,7 @@ this.mapOptions = {
 };
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Hh3_QpP9Q5OLBE-n1cKiWw/zh-cn_image_0000002812586134.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5240F6F8AEC8019305A9937BA31EE527C2C57C75424519BF636898524BB306B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/j9hZgig1SAuigLlvsBk2ag/zh-cn_image_0000002815579116.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=69FB75AF6CBDE616B60A9806C4FCF1A0A1BBEB17A5B1CD13824A2EC81A6F10E0 "单击放大")
 
 方式二：创建地图后
 
@@ -395,13 +395,13 @@ let result: boolean = this.mapController.isSphereEnabled();
 
 显示效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/qWp_adccQuSqpmUeXNp6dA/zh-cn_image_0000002812746138.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B8B50F25E088E4C4B06949B896DCA1E15EB4D490F7E16C81F10C8619136C3A8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/wc-s9qrDR62bQ9qbBOOQpw/zh-cn_image_0000002843858859.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=53E4011D1F0D2F49718DC929F3A7DF4EB842DD6EB4E58B23540EA064D7C4B9C9 "单击放大")
 
 ### 开启城市灯光效果
 
 调用[MapComponentController](../harmonyos-references/map-map-mapcomponentcontroller.md)对象的[setSphereEnabled](../harmonyos-references/map-map-mapcomponentcontroller.md#setsphereenabled-2)(enabled: boolean, animateDuration: number, cityLight: boolean)方法开启城市灯光效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/8Gob-x4SSwSGqL88Eo6fBQ/zh-cn_image_0000002840745981.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D9A94C2A5F7F10BA71D90D8E6DF7D1DFFE0FE0A8DBEA797D37EAAD6D0CC3E98 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/bNTJvbnmS16m4TgeBE6uNg/zh-cn_image_0000002843778879.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=702F4FC4D67027B42FBBAD1ED496D53843E2A74FE0011E8B78D3EB94F47FA3BB "单击放大")
 
 ### 3D地球背景替换
 
@@ -424,4 +424,4 @@ let mSphereOptions: mapCommon.SphereParams =
 await this.mapController.setSphereMapEnabled(true, mSphereOptions);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/mLeyoM8KSN2pim-znFYCnQ/zh-cn_image_0000002840625991.png?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=532FA4E1A1138E1DF09995919D149C0B77B218B8BEA95C3C3FD706914C24F9E3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/wvCI2Y-6SDK7dntwgk9ATQ/zh-cn_image_0000002815739088.png?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B4D91E699554FEF839E3E31AB2A2F89338DC18706BFB851AEC8CC6C3527E94F "单击放大")

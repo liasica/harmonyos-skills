@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_interface_arkweb.h
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > C API > 头文件 > native_interface_arkweb.h
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:53+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:0d80bc216ef0199ce7fb90bc316899fc9a97876e583176f6f2a12b030c8b6921
+scraped_at: 2026-12-27T07:31:13+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:463f4359605c7a1a5be0d1ecc2c3de3e7c601171d5a0fcdd2e18f71a32df9203
 ---
 
 ## 概述
@@ -661,7 +661,7 @@ void OH_ArkWebCookieManager_FetchCookieAsync(const char* url, bool incognito, bo
 | const char\* url | 指定cookies所属的URL。建议填写完整的URL。 |
 | bool incognito | true表示获取隐私模式下webview的内存cookies，false表示获取非隐私模式下的cookies。 |
 | bool includeHttpOnly | 标记为HTTP-Only属性的cookies是否包含在cookieValue。true表示包含，false表示不包含。 |
-| bool includePartitionedCookies | 标记为Partitioned属性的cookies是否包含在cookieValue。true表示包含，false表示不包含。 |
+| bool includePartitionedCookies | cookieValue中是否包含第一方partitioned cookies。true表示包含，false表示不包含。 |
 | [OH\_ArkWeb\_OnCookieFetchCallback](capi-native-interface-arkweb-h.md#oh_arkweb_oncookiefetchcallback) callback | 获取cookies完成后执行该回调。 |
 
 ### OH\_ArkWebCookieManager\_FetchCookieSync()
@@ -683,11 +683,11 @@ ArkWeb_ErrorCode OH_ArkWebCookieManager_FetchCookieSync(const char* url, bool in
 | const char\* url | 指定cookies所属的URL。建议填写完整的URL。 |
 | bool incognito | true表示获取隐私模式下webview的内存cookies，false表示获取非隐私模式下的cookies。 |
 | bool includeHttpOnly | 标记为HTTP-Only属性的cookies是否包含在cookieValue。true表示包含，false表示不包含。 |
-| bool includePartitionedCookies | 标记为Partitioned属性的cookies是否包含在cookieValue。true表示包含，false表示不包含。 |
+| bool includePartitionedCookies | cookieValue中是否包含第一方partitioned cookies。true表示包含，false表示不包含。 |
 | char\*\* cookieValue | 获取与URL对应的cookies。函数将为cookieValue分配内存，开发者必须通过[OH\_ArkWeb\_ReleaseString](capi-arkweb-scheme-handler-h.md#oh_arkweb_releasestring)释放该字符串。 |
 
 **返回：**
 
 | 类型 | 说明 |
 | --- | --- |
-| [ArkWeb\_ErrorCode](capi-arkweb-error-code-h.md#arkweb_errorcode) errorCode | 返回值错误码。  [ARKWEB\_SUCCESS](capi-arkweb-error-code-h.md#arkweb_errorcode) 获取cookies成功。  [ARKWEB\_INVALID\_URL](capi-arkweb-error-code-h.md#arkweb_errorcode) 无效的URL。  [ARKWEB\_INVALID\_PARAM](capi-arkweb-error-code-h.md#arkweb_errorcode) 参数无效。  [ARKWEB\_COOKIE\_MANAGER\_NOT\_INITIALIZED](capi-arkweb-error-code-h.md#arkweb_errorcode) 在非UI线程中，不允许在不初始化CookieManager接口的情况下调用该接口。请先使用[OH\_ArkWeb\_GetNativeAPI](capi-arkweb-interface-h.md#oh_arkweb_getnativeapi)初始化CookieManager接口。  [ARKWEB\_LIBRARY\_OPEN\_FAILURE](capi-arkweb-error-code-h.md#arkweb_errorcode) 打开动态链接库失败。  [ARKWEB\_LIBRARY\_SYMBOL\_NOT\_FOUND](capi-arkweb-error-code-h.md#arkweb_errorcode) 动态链接库中找不到所需的符号。 |
+| [ArkWeb\_ErrorCode](capi-arkweb-error-code-h.md#arkweb_errorcode) | 返回值错误码。  [ARKWEB\_SUCCESS](capi-arkweb-error-code-h.md#arkweb_errorcode) 获取cookies成功。  [ARKWEB\_INVALID\_URL](capi-arkweb-error-code-h.md#arkweb_errorcode) 无效的URL。  [ARKWEB\_INVALID\_PARAM](capi-arkweb-error-code-h.md#arkweb_errorcode) 参数无效。  [ARKWEB\_COOKIE\_MANAGER\_NOT\_INITIALIZED](capi-arkweb-error-code-h.md#arkweb_errorcode) 在非UI线程中，不允许在不初始化CookieManager接口的情况下调用该接口。请先使用[OH\_ArkWeb\_GetNativeAPI](capi-arkweb-interface-h.md#oh_arkweb_getnativeapi)初始化CookieManager接口。  [ARKWEB\_LIBRARY\_OPEN\_FAILURE](capi-arkweb-error-code-h.md#arkweb_errorcode) 打开动态链接库失败。  [ARKWEB\_LIBRARY\_SYMBOL\_NOT\_FOUND](capi-arkweb-error-code-h.md#arkweb_errorcode) 动态链接库中找不到所需的符号。 |

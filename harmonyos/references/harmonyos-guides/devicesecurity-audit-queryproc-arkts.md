@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 进程信息查询场景
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 安全审计 > 进程信息查询场景
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:44+08:00
+scraped_at: 2026-12-27T07:28:10+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:eefb9b4a1ddb6e5c93ec3f786ba7e87386f01f3ed5701b1bac5bfb62c2981c42
+content_hash: sha256:c1e075acee55bc164e9806eacbb9451dddd9d595c13f5f62c37304b3bcf1b76b
 ---
 
 ## 场景介绍
@@ -19,7 +19,7 @@ content_hash: sha256:eefb9b4a1ddb6e5c93ec3f786ba7e87386f01f3ed5701b1bac5bfb62c29
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/AywBd8yIQwG1gOkHqVlnDg/zh-cn_image_0000002840745239.png?HW-CC-KV=V1&HW-CC-Date=20261224T235944Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB85C0DFEAB1CC0637F86376EFBCC47ED5A78B5059BD1F32F7D8B1CFB93BFB73)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/IRtbndr0Tlq0N1PIyTUC8w/zh-cn_image_0000002815578376.png?HW-CC-KV=V1&HW-CC-Date=20261226T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA2D8357A0A9E01A55BC7FBBF7E51309FA85ADA7B4A90AB355CE7347583D53D6)
 
 **流程说明：**
 

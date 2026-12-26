@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/content-embed
 title: 客户端应用开发
 breadcrumb: 指南 > 应用框架 > Content Embed Kit（内容嵌入服务） > 客户端应用开发
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:33+08:00
-doc_updated_at: 2026-12-24
-content_hash: sha256:86f68fa27dc4d8f7cef792d35c8df3c3e37ed5a6cb1611ec883fd45194c77f2b
+scraped_at: 2026-12-27T07:27:58+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:1d1d8224226c48ee5505850a140784841a5c376b31db05c0534e8101320ac17f
 ---
 
 ## 场景介绍
@@ -32,15 +32,15 @@ OE客户端应用指嵌入其他文档的应用，通过调用OE框架层[conten
 
 | 接口名称 | 功能描述 |
 | --- | --- |
-| [OH\_ContentEmbed\_CreateDocumentByFile()](../harmonyos-references/capi-content-embed-document-h.md#oh_contentembed_createdocumentbyfile) | 通过被嵌入文档路径创建[OE文档](content-embed-kit-terminology.md#oe文档)。 |
-| [OH\_ContentEmbed\_CreateDocumentByOEid()](../harmonyos-references/capi-content-embed-document-h.md#oh_contentembed_createdocumentbyoeid) | 通过[OEID](content-embed-kit-terminology.md#oeid)创建OE文档。 |
-| [OH\_ContentEmbed\_LoadDocumentFromFile()](../harmonyos-references/capi-content-embed-document-h.md#oh_contentembed_loaddocumentfromfile) | 通过已存在的[OE格式文件](content-embed-kit-terminology.md#oe格式文件)加载OE文档。 |
-| [OH\_ContentEmbed\_CreateExtensionProxy()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_createextensionproxy) | 创建[客户端OE对象](content-embed-kit-terminology.md#客户端oe对象)。 |
+| [OH\_ContentEmbed\_CreateDocumentByFile()](../harmonyos-references/capi-content-embed-document-h.md#oh_contentembed_createdocumentbyfile) | 通过被嵌入文档路径创建[OE文档](content-embed-kit-terminology.md#oe-documentoe文档)。 |
+| [OH\_ContentEmbed\_CreateDocumentByOEid()](../harmonyos-references/capi-content-embed-document-h.md#oh_contentembed_createdocumentbyoeid) | 通过[OEID](content-embed-kit-terminology.md#oeidoe文档标识符)创建OE文档。 |
+| [OH\_ContentEmbed\_LoadDocumentFromFile()](../harmonyos-references/capi-content-embed-document-h.md#oh_contentembed_loaddocumentfromfile) | 通过已存在的[OE格式文件](content-embed-kit-terminology.md#oe-format-fileoe格式文件)加载OE文档。 |
+| [OH\_ContentEmbed\_CreateExtensionProxy()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_createextensionproxy) | 创建[客户端OE对象](content-embed-kit-terminology.md#client-oe-object客户端oe对象)。 |
 | [OH\_ContentEmbed\_DestroyExtensionProxy()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_destroyextensionproxy) | 销毁客户端OE对象，释放相关资源。 |
 | [OH\_ContentEmbed\_Proxy\_RegisterOnUpdateFunc()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronupdatefunc) | 向客户端OE对象注册OE文档更新时的回调函数。 |
 | [OH\_ContentEmbed\_Proxy\_RegisterOnErrorFunc()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronerrorfunc) | 向客户端OE对象注册OE文档触发错误时的回调函数。 |
 | [OH\_ContentEmbed\_Proxy\_RegisterOnEditingFinishedFunc()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeroneditingfinishedfunc) | 向客户端OE对象注册OE文档编辑完成时的回调函数。 |
-| [OH\_ContentEmbed\_Proxy\_RegisterOnExtensionStoppedFunc()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronextensionstoppedfunc) | 向客户端OE对象注册[OE Extension](content-embed-kit-terminology.md#oe-extension)停止时的回调函数。 |
+| [OH\_ContentEmbed\_Proxy\_RegisterOnExtensionStoppedFunc()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_registeronextensionstoppedfunc) | 向客户端OE对象注册[OE Extension](content-embed-kit-terminology.md#oe-extensionoe扩展)停止时的回调函数。 |
 | [OH\_ContentEmbed\_Proxy\_StartWork()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_startwork) | 客户端通过客户端OE对象与Object Editor服务跨进程通信，启动OE Extension组件，并创建服务端OE对象。 |
 | [OH\_ContentEmbed\_Proxy\_StopWork()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_stopwork) | 客户端通过客户端OE对象与Object Editor服务跨进程通信，销毁服务端OE对象，释放资源。 |
 | [OH\_ContentEmbed\_Proxy\_GetSnapshot()](../harmonyos-references/capi-content-embed-proxy-h.md#oh_contentembed_proxy_getsnapshot) | 从客户端OE对象获取当前OE文档的快照图像，用于预览或缩略图显示。 |
@@ -268,7 +268,7 @@ ContentEmbed_Format* QueryFormatByOEid(const std::string &oeid, const std::strin
        return ceDocument;
    }
    ```
-3. 基于[OE格式文件](content-embed-kit-terminology.md#oe格式文件)加载OE文档，当OE格式文件为数据流存储时需先落盘至本地再使用此接口。
+3. 基于[OE格式文件](content-embed-kit-terminology.md#oe-format-fileoe格式文件)加载OE文档，当OE格式文件为数据流存储时需先落盘至本地再使用此接口。
 
    ```
    static ContentEmbed_Document* LoadDocumentFromFile(const std::string &oeFormatFilePath, ContentEmbed_ErrorCode& errCode)

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-enviro
 title: 获取用户目录环境(C/C++)
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 用户文件 > 获取用户目录环境(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:14+08:00
-doc_updated_at: 2026-12-15
+scraped_at: 2026-12-27T07:27:58+08:00
+doc_updated_at: 2026-12-26
 content_hash: sha256:bfffd9c7b40e6ce2a1080162ba381e3bc32d2c81389dd45e391aa5269964363e
 ---
 

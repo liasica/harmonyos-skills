@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-park-s
 title: 删除园区卡
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 园区卡 > 开发场景 > 删除园区卡
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:44+08:00
+scraped_at: 2026-12-27T07:29:11+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:0ed3b034b5796fa2ae835b2e4dfaea36a170ee4c2b1bc7f98c9ce71abdb421c9
+content_hash: sha256:8f195cc117f2d98a23749e067d8519169f8f164545ba747001bce156923d80cf
 ---
 
 用户主动删除，将园区卡从钱包中移除。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/7i4dqA_kRlugXOYHRa6MSA/zh-cn_image_0000002840746207.png?HW-CC-KV=V1&HW-CC-Date=20261225T000044Z&HW-CC-Expire=31536000000&HW-CC-Sign=D33E53ADD0587A7FBD7210975A6CC17346FD483CC824818CFC089E108FA6D57A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/nAWuYRPORby5L8WNMZaMwg/zh-cn_image_0000002843779105.png?HW-CC-KV=V1&HW-CC-Date=20261226T232911Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBC68D99712A2077428222464717C651303E8E0614F89D3DB4EC6D10AD92C0F7)
 
 ## 服务端开发
 

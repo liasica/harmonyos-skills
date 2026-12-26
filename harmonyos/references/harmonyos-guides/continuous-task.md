@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/continuous-ta
 title: 长时任务(ArkTS)
 breadcrumb: 指南 > 应用框架 > Background Tasks Kit（后台任务开发服务） > 长时任务(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:20+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:c27ea9721b779dac3b3953d63e352f56c219bfcbf91646e1e1b7a55c3b87f393
+scraped_at: 2026-12-27T07:27:58+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:d50250c8cd5b95845796ae80b7650a48d6b8aea2e5eedced6b0c862857e6b013
 ---
 
 ## 概述
@@ -120,8 +120,6 @@ content_hash: sha256:c27ea9721b779dac3b3953d63e352f56c219bfcbf91646e1e1b7a55c3b8
 
 * 点击“申请长时任务”按钮，应用申请音视频播放类型长时任务成功，通知栏显示相关通知。
 * 点击“取消长时任务”按钮，取消长时任务，通知栏撤销相关通知。
-
-### Stage模型
 
 1. 需要申请ohos.permission.KEEP\_BACKGROUND\_RUNNING权限，配置方式请参见[声明权限](declare-permissions.md)。
 2. 声明后台模式类型。

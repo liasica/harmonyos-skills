@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/incoming-call
 title: 来电场景
 breadcrumb: 指南 > 应用服务 > Call Service Kit（通话服务） > 来电场景
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:26+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:1aaa50f7b1b64c9ab2e2670a1e56095fbf542e0c704496d634e72f00fb7f5d3a
+scraped_at: 2026-12-27T07:28:53+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:feac0b34f3179cd86c1e628ebc81f40872ffd05abc0c0983d7877e977a48d569
 ---
 
 ## 场景介绍
@@ -28,11 +28,11 @@ content_hash: sha256:1aaa50f7b1b64c9ab2e2670a1e56095fbf542e0c704496d634e72f00fb7
 
 ### 来电场景：接听流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/dXuIQbjFRDa8uwLW2tbu4A/zh-cn_image_0000002840745795.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000026Z&HW-CC-Expire=31536000000&HW-CC-Sign=E388C7B28AB69051C31C21A7718FD5622CE0C67FC4316C4AC1EC70E9AC277CFD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/ySx8XhqqQFipGCz-DRfxNg/zh-cn_image_0000002815578930.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232852Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AC28E65EFDA4E7BD206174FF3815FF87495FDBF06FE8FDC2CCA4746ECBE8F1F)
 
 ### 来电场景：拒接流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Kq5Efh7YTKq_l5-b-UKyJg/zh-cn_image_0000002840625805.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000026Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F83C802F3A53D41F51862702DD32CFB464DC2ADE3564426B0CEF21B2B83F9EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/VK3gke9sQLmDf0meArdtPw/zh-cn_image_0000002843858673.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232852Z&HW-CC-Expire=31536000000&HW-CC-Sign=34359C3FAA8C47CB45D1C4E601168BF3BB53CD2AAF85AE468AE0E67E4DDBC9FD)
 
 ## 接口说明
 
@@ -91,6 +91,8 @@ content_hash: sha256:1aaa50f7b1b64c9ab2e2670a1e56095fbf542e0c704496d634e72f00fb7
      } else {
        hilog.error(0x0000, 'CallDemo', 'Failed to report the incoming call: %{public}d', errorReason);
      }
+   }).catch((error: BusinessError) => {
+      hilog.error(0x0000, 'CallDemo', 'reportIncomingCall video error code: ' + error.code);
    });
    ```
 

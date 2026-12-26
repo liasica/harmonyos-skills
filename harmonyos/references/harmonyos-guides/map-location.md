@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-location
 title: 显示我的位置
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 创建地图 > 显示我的位置
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:35+08:00
+scraped_at: 2026-12-27T07:29:02+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:7456a1805664496c59f10070626cd801371aece5779abdbd0065c8acc4129e5f
+content_hash: sha256:80e8b3cc972f0b32baf02551651eadc83a46575e529bcff2bbe6f8c5a3aae13a
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:7456a1805664496c59f10070626cd801371aece5779abdbd0065c8acc41
 
 本章节将向您介绍如何开启和展示“我的位置”功能，“我的位置”指的是进入地图后点击“我的位置”显示当前位置点的功能。效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/MDEDqc_yS7-cGCCJVWR5iA/zh-cn_image_0000002840625995.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD2F80B16681ADFB731361AE5A6DE5A4A4892458A3321818D953CBCDF70D184C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/l91jCvqZRTOA_mSZGvLBkA/zh-cn_image_0000002815739092.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=61EF021AEE7A5F9D7C19CD371715CFFD7EFEF39C8A68FBB3C8F1EC3C311E7EFE "单击放大")
 
 ## 接口说明
 
@@ -181,9 +181,9 @@ content_hash: sha256:7456a1805664496c59f10070626cd801371aece5779abdbd0065c8acc41
    ```
 3. 检查“我的位置”功能是否成功启用。
 
-   “我的位置”按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/fozgwhoWRKCJNfufoDEp0A/zh-cn_image_0000002812586140.png?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8D626D08AD48E8D9575F9FA45479522D352D895DA7F3FFED49C82BA0DE310A6)默认显示在地图的右下角。点击“我的位置”按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/RIb2xlzHRoa-TSV35vWAEA/zh-cn_image_0000002812746144.png?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=91652CE6CA90E60AFD0A5F7BD8012689F3057D9457BB498582F4298EFC1D3B4C)，将会在屏幕中心显示当前定位，以蓝色圆点的形式呈现，效果如下图所示，效果根据获取到的用户位置会有变化。
+   “我的位置”按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/ZJfJGpjsQs6PE0jOypTn0g/zh-cn_image_0000002815579122.png?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=1812C74BCC6DEB978BB0823BE0061926E26EC904E27038CE991B4AD1B2D2F8B0)默认显示在地图的右下角。点击“我的位置”按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/KUvJerxvRgiznrY1FxeNzg/zh-cn_image_0000002843858865.png?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=718E054DE83B3DB4EFD51405BFD3D257088F6ED085E6950C32AF370A1EA4B558)，将会在屏幕中心显示当前定位，以蓝色圆点的形式呈现，效果如下图所示，效果根据获取到的用户位置会有变化。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/WDGmKH8fSjSvEBZHbyKy6A/zh-cn_image_0000002840745987.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=87AD0F4095B5F0F4589AF6038D74DA6C028FABF1C5A31039112CEAE47B1C5D98 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/2mE3YcC4SoWBpC_BdT8JGw/zh-cn_image_0000002843778885.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=48FF9834C37F83EA6E11BC0857EF20963F281591151371192DC022693EC3992F "单击放大")
 4. 获取用户位置坐标并设置用户的位置。
 
    Map Kit默认使用系统的连续定位能力，如果您希望定制显示频率或者精准度，可以调用[geoLocationManager](../harmonyos-references/js-apis-geolocationmanager.md)相关接口获取用户位置坐标（WGS84坐标系）。注意访问设备的位置信息必须申请权限，并且获得用户授权，详情见[geoLocationManager](../harmonyos-references/js-apis-geolocationmanager.md)。
@@ -237,7 +237,7 @@ let style: mapCommon.MyLocationStyle = {
 await this.mapController.setMyLocationStyle(style);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/RtbnO4WuSwq2iziWp09nfA/zh-cn_image_0000002840625997.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=D084FC630E48DEC7AE65CEA913FEE7E56B1AB85B877F49F4AB7CAEBEBEE8E807 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/xp8IZtLTSuGVE8eUiG9H2w/zh-cn_image_0000002815739094.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A3C04B59BDD8709EA57203B722874DB3AEE35358B5B5D39AF4F2A54B921F571 "单击放大")
 
 ### 更改我的位置图层相对于覆盖物的压盖顺序
 
@@ -248,4 +248,4 @@ await this.mapController.setMyLocationStyle(style);
 this.mapController?.changeMyLocationLayerOrder(true);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/j5xK5yv-Qo6fdmj0l74c_w/zh-cn_image_0000002812586142.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DE806D6F17BAB1F9B39DDC10ECF4C383E22FEA4D543C2E3DD6771B676A432B3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/savaajyuTAO8BANGj4F0Ig/zh-cn_image_0000002815579124.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=0095492AEF3F41534F934AAF762A6E338186C9E829667252304EFE575BFFA3C4 "单击放大")

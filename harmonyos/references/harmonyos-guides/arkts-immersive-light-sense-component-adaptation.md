@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-immersi
 title: 组件适配沉浸光感
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 沉浸光感 > 沉浸光感开发指导 > 组件适配沉浸光感
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:18+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:9b5bd98a46ee4b7b2e69af67e1111f93230e5260dcbacbd1ce6cea76b364d5a7
+scraped_at: 2026-12-27T07:27:48+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:8a3ee15c8623080943f452c6b55a25a4363c4234b5b220dbd9fc75cefc2378b3
 ---
 
-本文按导航类、弹窗类、按钮与选择类、其余组件四大场景分类，系统介绍各组件如何通过应用级开关与组件级配置开启沉浸光感，涵盖沉浸光感的视觉效果、设置方法及适配要点，帮助开发者快速完成沉浸光感的组件适配。
+从API版本26.0.0开始，ArkUI新增沉浸光感。本文按导航类、弹窗类、按钮与选择类、其余组件四大场景分类，系统介绍各组件如何通过应用级开关与组件级配置开启沉浸光感，涵盖沉浸光感的视觉效果、设置方法及适配要点，帮助开发者快速完成沉浸光感的组件适配。
 
 ## 导航类组件
 

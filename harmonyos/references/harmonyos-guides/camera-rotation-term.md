@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotati
 title: 相机旋转角度的术语
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 相机旋转 > 相机旋转角度的术语
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:11+08:00
+scraped_at: 2026-12-27T07:28:36+08:00
 doc_updated_at: 2026-06-16
-content_hash: sha256:c18c9b768a0b77e43df82ec201488030a6c99d759959eb863379d326260dfd95
+content_hash: sha256:6a2e0beab43b0e7c2aee89cc153d2da4d0bd859cbd0a4affbe3116bbfa358d57
 ---
 
 在适配相机旋转角度中涉及设备方向、镜头角度、屏幕显示角度等多个术语，开发者可以了解相关概念，帮助理解框架的运作机制。
@@ -14,13 +14,13 @@ content_hash: sha256:c18c9b768a0b77e43df82ec201488030a6c99d759959eb863379d326260
 
 **设备自然方向**指设备默认的使用方向，以手机为例，如图所示，手机的自然方向为竖屏且充电口向下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/HkASEu9MSu-okQx5mvTu0Q/zh-cn_image_0000002840745489.png?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4BE8CCA0396CA46A5DB01A19D00F27231091F5FF7E9DF7AF66E8755AFB5E2F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/Wf_0o85xTfKfY4vcxPzNjA/zh-cn_image_0000002815578626.png?HW-CC-KV=V1&HW-CC-Date=20261226T232836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A09CAF3B50C4477363B8D5224E18C08344C7523AE84F09FF4ACDA79F885EC6ED)
 
 ## 屏幕显示方向
 
 **屏幕显示方向**指当前用户视角下，设备正确的显示方向。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/EZEYvEOtSzGs_8znT3rdYw/zh-cn_image_0000002840625501.png?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A3753A7EED169929C75D8597B6564355CDFDA85CB2B242F24964E419B90301C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/bQ0BR0gjTlGHMP0AR4jTWw/zh-cn_image_0000002843858369.png?HW-CC-KV=V1&HW-CC-Date=20261226T232836Z&HW-CC-Expire=31536000000&HW-CC-Sign=59572B167432C1059C032D241BC5BA987BCEEEA6C80423A44FA6E4577A44EF4A)
 
 ## 屏幕旋转角度
 
@@ -28,7 +28,7 @@ content_hash: sha256:c18c9b768a0b77e43df82ec201488030a6c99d759959eb863379d326260
 
 如图所示，图示夹角即为屏幕旋转角度，可通过[Display.rotation](../harmonyos-references/js-apis-display.md#属性)获取。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/KM5Bt8SDShiRMfnRjgPrFw/zh-cn_image_0000002812585644.png?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=636A92AA460E1B80BBEACA9FD0BAAF50848CCCAF789552E80E10528315B72F04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/9XTQRM-zQla6TLQ2q7rvPw/zh-cn_image_0000002843778389.png?HW-CC-KV=V1&HW-CC-Date=20261226T232836Z&HW-CC-Expire=31536000000&HW-CC-Sign=35F23FDDA2122C149EB4D435536E651746B18B024E45C628A3F3C28625A0E826)
 
 ## 相机镜头安装角度
 
@@ -38,11 +38,11 @@ content_hash: sha256:c18c9b768a0b77e43df82ec201488030a6c99d759959eb863379d326260
 
 此时图像需要顺时针旋转90度，才能与设备自然方向保持一致，所以**后置相机的镜头角度为90度**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/BL5YQeZZQkmaUgJowrMt8g/zh-cn_image_0000002812745648.png?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=156EE3EA23DFE70254A9AA1B56F79FC58944C6845EBC2A4464AA8DFB9A2CFE3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/FzScNPttQa2-48ODKiv8gQ/zh-cn_image_0000002815738598.png?HW-CC-KV=V1&HW-CC-Date=20261226T232836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3786F761C1E77367E23830CD5E831BC8DB35A68138809DD8D3BABA67889EFB1)
 
 而手机前置镜头，是朝向使用者的，当手机在竖屏方向使用前置相机镜头拍摄时，出图方向与后置出图方向互为镜像，如下图所示，**前置相机的镜头角度为270度**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/RPwNfKX4SV6iNy79hm1d4w/zh-cn_image_0000002840745491.png?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=55892C0D17F6A8AEEBF1FA53CDD74225D6153C39E5EA7C72728274170E097785)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/i3nXPMOtQgSQsp4KXXVqqQ/zh-cn_image_0000002815578628.png?HW-CC-KV=V1&HW-CC-Date=20261226T232836Z&HW-CC-Expire=31536000000&HW-CC-Sign=29401CF2AB5D62B0F522D6D0CB26201546EE115FEED2035CB50D20B935533802)
 
 ## 预览旋转角度
 

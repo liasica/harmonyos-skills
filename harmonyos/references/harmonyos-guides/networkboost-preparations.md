@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 开发准备
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 开发准备
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:51+08:00
+scraped_at: 2026-12-27T07:28:17+08:00
 doc_updated_at: 2026-09-04
-content_hash: sha256:10bd7695a1cc5342457446b0ea0651110c7cd07c2161b65e673bf8e3ed96667a
+content_hash: sha256:cdab1f56aabe81128c929ac3776720eef9fd5b9f2a6e24cab64c4bedc3a4e789
 ---
 
 ## 申请权限
@@ -69,16 +69,16 @@ target_link_libraries(entry PUBLIC libnetwork_boost.so) #链接libnetwork_boost.
 
 1. [申请调试Profile文件和添加权限信息](ide-signing-manual.md#section201901445352)和[申请发布Profile](../app/agc-help-release-profile-0000002248341090.md)操作步骤中第4步“申请权限”是必须的，选中“受限ACL权限”后再点击“选择”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/ShzKCs1USlmlVosS4enMBQ/zh-cn_image_0000002840745291.png?HW-CC-KV=V1&HW-CC-Date=20261224T235951Z&HW-CC-Expire=31536000000&HW-CC-Sign=10F373364DF71DC212469F381348A40EB26DC80997F10D1124442C668472C75F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/6MT9CAYmSWy6j7bTcU03wQ/zh-cn_image_0000002815578428.png?HW-CC-KV=V1&HW-CC-Date=20261226T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=23A9F0ACBDF52D1A14F317AF375E736EF44855244CF3CA1D9CD091ECDDC25437)
 2. 在权限搜索框中输入"ohos.permission.LINKTURBO"找到LINKTURBO的权限并勾选，再提交申请。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/KAwmmNM4Toq_1nmDZbXGpg/zh-cn_image_0000002840625301.png?HW-CC-KV=V1&HW-CC-Date=20261224T235951Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BDBB01F5B1F97951E0C4D648A13E73EB4B77FE100600175627F9B58C6103128)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/6y9gl-wIS0umw6XCkU7UNg/zh-cn_image_0000002843858171.png?HW-CC-KV=V1&HW-CC-Date=20261226T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1018F7F97620EF351A20D007CF3399DA8504E65BD0072D74E3C08E995F9EA34)
 3. 根据实际业务需求填写申请原因并提交，提交后将在1个工作日回复，可以[互动中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/interactive)查看申请情况。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/3CSgzFdwSKOH6AsM1iVX4Q/zh-cn_image_0000002812585446.png?HW-CC-KV=V1&HW-CC-Date=20261224T235951Z&HW-CC-Expire=31536000000&HW-CC-Sign=31E4217D51EEABECC70C3F447511534D3FC1768305408BDF3A2A51B2E40470E0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/aL6pBbIuTRuVWSqmYnYODA/zh-cn_image_0000002843778191.png?HW-CC-KV=V1&HW-CC-Date=20261226T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EF8089630D88B6DE57E497C60A3154B14702AFEB05D633BC2BA8547178D0AE7)
 4. 权限申请通过后在“已获取权限”中可以看到已申请的权限，勾选后点击确定。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/cOo5jToUQGeLrFA7gAGbnw/zh-cn_image_0000002812745448.png?HW-CC-KV=V1&HW-CC-Date=20261224T235951Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE15606CC68FD60777D559F15FDF0649693A0A239CFDAAFE3338C821B571074D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/6Vop2JNXTHqQ6-gHCZU7Ng/zh-cn_image_0000002815738400.png?HW-CC-KV=V1&HW-CC-Date=20261226T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=6894C56B8F4256461904B36EFA75396E55A7FA7414B838CF8B884071578ACAE1)
 5. 选择权限后点击“添加”生成新的Profile文件，下载后按[手动签名](ide-signing-manual.md)替换profile文件。
 6. 在工程中entry模块的module.json5文件中，在"requestPermissions"节点添加"ohos.permission.LINKTURBO"权限，如下所示：
 

@@ -3,21 +3,21 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/jsvm-guidelin
 title: JSVM-API使用规范
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API开发规范 > JSVM-API使用规范
 category: harmonyos-guides
-scraped_at: 2026-10-29T07:58:17+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:50212e2a0d74a021f1a32a314da6a82e51ea4fedad6cda71fd1bf48d967118a5
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:36cd5f00af9f4534e725b33c54d02f8c0be1897995d5737b01c2a0d94b79edb6
 ---
 
 ## 生命周期管理
 
-**【规则】** 合理使用OH\_JSVM\_OpenHandleScope和OH\_JSVM\_CloseHandleScope管理JSVM\_Value的生命周期，做到生命周期最小化，避免发生内存泄漏问题。
+**【规则】** 合理使用OH\_JSVM\_OpenHandleScope()和OH\_JSVM\_CloseHandleScope()管理JSVM\_Value的生命周期，做到生命周期最小化，避免发生内存泄漏问题。
 
-每个JSVM\_Value属于特定的HandleScope，HandleScope通过OH\_JSVM\_OpenHandleScope和OH\_JSVM\_CloseHandleScope来建立和关闭，HandleScope关闭后，所属的JSVM\_Value就会自动释放。
+每个JSVM\_Value属于特定的HandleScope，HandleScope通过OH\_JSVM\_OpenHandleScope()和OH\_JSVM\_CloseHandleScope()来建立和关闭，HandleScope关闭后，所属的JSVM\_Value就会自动释放。
 
 **注意事项**：
 
 1. JSVM\_Value必须在HandleScope打开后才可创建(Node-API无该限制)，否则会造成应用崩溃；
-2. JSVM\_Value不能在其对应的HandleScope关闭后使用，如需持久化持有，需调用OH\_JSVM\_CreateReference转化为JSVM\_Ref；
+2. JSVM\_Value不能在其对应的HandleScope关闭后使用，如需持久化持有，需调用OH\_JSVM\_CreateReference()转化为JSVM\_Ref；
 3. Scope(包括JSVM\_VMScope、JSVM\_EnvScope、JSVM\_HandleScope)需逆序关闭，最先打开的Scope需最后关闭，否则可能造成应用崩溃；
 
 **Scope关闭错误示例**：
@@ -114,10 +114,10 @@ if (status != JSVM_OK)
 
 **注意事项**：
 
-1. OH\_JSVM\_IsLocked的结果为**当前线程**是否持有引擎实例的锁，无需设置循环等待其他线程释放锁；
-2. OH\_JSVM\_AcquireLock在同一线程中嵌套使用不会造成死锁；
-3. 使用OH\_JSVM\_ReleaseLock时需判断是否在最外层，避免同一线程中嵌套使用OH\_JSVM\_AcquireLock的场景下内层释放了整个线程的锁；
-4. OH\_JSVM\_AcquireLock后需调用OH\_JSVM\_OpenHandleScope让引擎实例进入线程；OH\_JSVM\_ReleaseLock前需调用OH\_JSVM\_CloseHandleScope让引擎实例退出线程；
+1. OH\_JSVM\_IsLocked()的结果为**当前线程**是否持有引擎实例的锁，无需设置循环等待其他线程释放锁；
+2. OH\_JSVM\_AcquireLock()在同一线程中嵌套使用不会造成死锁；
+3. 使用OH\_JSVM\_ReleaseLock()时需判断是否在最外层，避免同一线程中嵌套使用OH\_JSVM\_AcquireLock()的场景下内层释放了整个线程的锁；
+4. OH\_JSVM\_AcquireLock()后需调用OH\_JSVM\_OpenHandleScope()让引擎实例进入线程；OH\_JSVM\_ReleaseLock()前需调用OH\_JSVM\_CloseHandleScope()让引擎实例退出线程；
 5. 不同线程禁止嵌套使用引擎实例，如需临时切换线程使用引擎实例，请确保JSVM\_Value已保存为JSVM\_Ref，释放锁后对JSVM\_Value将不可访问；
 6. 需注意资源获取的顺序为：锁 -> VMScope -> EnvScope -> HandleScope，资源释放的顺序正好相反，错误的顺序可能导致程序崩溃。
 
@@ -222,9 +222,9 @@ static napi_value Add([[maybe_unused]] napi_env _env, [[maybe_unused]] napi_call
 
 ## 获取JS传入参数及其数量
 
-**【规则】** 当传入OH\_JSVM\_GetCbInfo的argv不为nullptr时，argv的长度必须大于等于传入argc声明的大小。
+**【规则】** 当传入OH\_JSVM\_GetCbInfo()的argv不为nullptr时，argv的长度必须大于等于传入argc声明的大小。
 
-当argv不为nullptr时，OH\_JSVM\_GetCbInfo会根据argc声明的数量将JS实际传入的参数写入argv。如果argc小于等于实际JS传入参数的数量，该接口仅会将声明的argc数量的参数写入argv；而当argc大于实际参数数量时，该接口会在argv的尾部填充undefined。
+当argv不为nullptr时，OH\_JSVM\_GetCbInfo()会根据argc声明的数量将JS实际传入的参数写入argv。如果argc小于等于实际JS传入参数的数量，该接口仅会将声明的argc数量的参数写入argv；而当argc大于实际参数数量时，该接口会在argv的尾部填充undefined。
 
 **错误示例**：
 
@@ -249,7 +249,7 @@ static JSVM_Value IncorrectDemo2(JSVM_Env env, JSVM_CallbackInfo info) {
 **正确示例**：
 
 ```cpp
-static JSVM_Value GetArgvDemo1(napi_env env, JSVM_CallbackInfo info) {
+static JSVM_Value GetArgvDemo1(JSVM_Env env, JSVM_CallbackInfo info) {
     size_t argc = 0;
     // argv 传入 nullptr 来获取传入参数真实数量
     OH_JSVM_GetCbInfo(env, info, &argc, nullptr, nullptr, nullptr);
@@ -267,7 +267,7 @@ static JSVM_Value GetArgvDemo1(napi_env env, JSVM_CallbackInfo info) {
     return nullptr;
 }
 
-static JSVM_Value GetArgvDemo2(napi_env env, JSVM_CallbackInfo info) {
+static JSVM_Value GetArgvDemo2(JSVM_Env env, JSVM_CallbackInfo info) {
     size_t argc = 2;
     JSVM_Value argv[2] = {nullptr};
     // OH_JSVM_GetCbInfo 会向 argv 中写入 argc 个 JS 传入参数或 undefined
@@ -399,7 +399,7 @@ static JSVM_Value GetArgvDemo2(napi_env env, JSVM_CallbackInfo info) {
 
 ## 上下文绑定对象
 
-**【规则】**：调用JSVM-API生成的JS函数、对象需绑定到上下文中才能从JS侧访问，OH\_JSVM\_CreateFunction接口中的const char \*参数为创建函数的属性name，不代表上下文中指向该函数的名称。调用JSVM-API生成的类、对象同理。
+**【规则】**：调用JSVM-API生成的JS函数、对象需绑定到上下文中才能从JS侧访问，OH\_JSVM\_CreateFunction()接口中的const char \*参数为创建函数的属性name，不代表上下文中指向该函数的名称。调用JSVM-API生成的类、对象同理。
 
 **示例**：
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 地址越界事件介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 地址越界事件 > 地址越界事件介绍
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:41+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:9f89fec31929ec6a903b29adce24905b854718eb7193ffb414b182f6b7b4041a
+scraped_at: 2026-12-27T07:28:27+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:a419a6f5bd35a3df1665f4e50d5ba35b3c7701dbcaeaeb76b0908c3fe613abdd
 ---
 
 ## 概述
@@ -89,7 +89,7 @@ hiAppEvent.configEventPolicy(policy).then(() => {
 | UBSAN | 由[UBSan](../best-practices/bpta-stability-ubsan-detection.md)触发的错误类型。 |
 | TSAN | 由[TSan](../best-practices/bpta-stability-tsan-detection.md)触发的错误类型。 |
 | FDSAN | 从API version 20开始，可以支持订阅由[fdsan](fdsan.md)触发的错误类型。 |
-| ARKTS\_ENVSAN | 从API版本26.0.0开始，支持订阅[方舟多线程检测](../best-practices/bpta-stability-ark-runtime-detection.md#section75786272088)。 |
+| ARKTS\_ENVSAN | 从API版本26.0.0开始，支持订阅[方舟多线程检测](../doccenter-app-quality/bpta-stability-ark-runtime-detection.md)。 |
 | stack tag-mismatch | [HWASan](../best-practices/bpta-stability-hwasan-detection.md)检测堆栈标记不匹配，可能是因为堆栈返回后使用、堆栈范围外使用或出界。 |
 | alloc-dealloc-mismatch | 内存分配和释放方式不匹配。 |
 | allocation-size-too-big | 分配过大的堆内存。 |

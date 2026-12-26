@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: Swiper
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > Swiper
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:16+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:89f53cdf7a439f6c5668e2436c70e3da62c1dd0a7f0087574a64da0c9672e61d
+scraped_at: 2026-12-27T07:30:33+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:fb0f19a16aa77632f4b8f5260843dc209eeba0c3148feeb120188fb285d61b13
 ---
 
 滑块视图容器，提供子组件滑动轮播显示的能力。
@@ -2331,7 +2331,7 @@ struct SwiperExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/vaxxXLaLQDqyGqF7UkT0ig/zh-cn_image_0000002812746886.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=2816416AC9A2D7D2265BB87EB5D21E889CF032B92206A9EF5C1214E064E9C1F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/UPNn_GJTT3OGPlP8bp4Iuw/zh-cn_image_0000002843859601.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233032Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FADDBB3A0AE1DB8D710B6EB9EFDEA62BF8B852F3A64BD07568AC2504BD9D801)
 
 ### 示例2（设置数字指示器）
 
@@ -2418,7 +2418,7 @@ struct SwiperExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/wg8-weGRQnS_EpRujGsXIw/zh-cn_image_0000002840746731.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3C3CDF2862822697722968B57FFD56436BE9F192EB9062BDC5DC88DDE1C8F18)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/kcgrqn54TUyk5yyWixc7MA/zh-cn_image_0000002843779621.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233032Z&HW-CC-Expire=31536000000&HW-CC-Sign=306655E03B8D78B2EC9BBBBB9AEEBA719B10530BAD8A9AC6C295CC0BFC6281DF)
 
 ### 示例3（设置按组翻页）
 
@@ -2508,7 +2508,7 @@ struct SwiperExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/bEqZ__I7SuOLpuBgq5SPIQ/zh-cn_image_0000002840626739.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=195A2EE758BFDE12792E9572E84578886DAC5148894C0639E33B615072984E0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/WHaaib_qS1WXMQwC91Aq4w/zh-cn_image_0000002815739830.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233032Z&HW-CC-Expire=31536000000&HW-CC-Sign=19DDFE5BE401AA2E853513B69CB33B79FEA7473643D2964622B3FF7E4DE7920D)
 
 ### 示例4（设置自定义页面切换动画）
 
@@ -2644,7 +2644,7 @@ struct SwiperCustomAnimationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Od49Em9XQ2SZLmlbUqovQA/zh-cn_image_0000002812586884.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=49097D485435C783FA528FBD7002DDCC912A14668FCB91924D19F513F93B9CEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/MlYe_T6KQRC9yYEZj_cQ8A/zh-cn_image_0000002815579860.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233032Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FFF7DD198B49D9FAA1CD2095FBFAED25EDC9AA591EAC06D542C258CE29D9E00)
 
 ### 示例5（设置圆点导航点超长显示）
 
@@ -2740,7 +2740,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/7Q4YEuzISu6b1x3fHvZSTw/zh-cn_image_0000002812746888.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF6DEB03A25866E617726D35490ECB60B89AB5066869A1D62AC3FBD0109F3165)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/xGahjc2sR36UsdtVCJLZEQ/zh-cn_image_0000002843859603.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233032Z&HW-CC-Expire=31536000000&HW-CC-Sign=80051971A702C2950FE2FEB93D1252C7BC665D133421FD971EDB4393BC124A37)
 
 ### 示例6（预加载子节点）
 
@@ -2920,7 +2920,7 @@ struct TabsSwiperExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/sd4PpPTfSCaBzM2opY1jlQ/zh-cn_image_0000002840746733.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=F649609C22E07446945258028BA9743215E31A459BDBE528F97E37C4AF0F7C62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/gHWsABnbSuCObihpOg3lEg/zh-cn_image_0000002843779623.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233032Z&HW-CC-Expire=31536000000&HW-CC-Sign=9075A5433D97DCB467C5EC6DCFBB29C54071D40FFE27A74C16F31DEA52C26E7C)
 
 ### 示例8（滑动行为拦截事件）
 
@@ -3009,7 +3009,7 @@ struct SwiperExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Vsg8DXWtQSuFH9ProrShNA/zh-cn_image_0000002840626741.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6E8A5D10DDD9AB53FE1986C3A26B46DB90B89099E96D2D4612D7A2B35E77427)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/yFRh3GT4T6GzbgxA-rnq3g/zh-cn_image_0000002815739832.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233032Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C8BF2571ED6461DF12F4FAA6FC2EA68E6F1DEA60CB94C932EFBC98069202DA7)
 
 ### 示例9（演示导航点space与bottom）
 
@@ -3018,7 +3018,6 @@ struct SwiperExample {
 ```ts
 import { LengthMetrics } from '@kit.ArkUI';
 
-// MyDataSource.ets
 class MyDataSource implements IDataSource {
   private list: number[] = [];
 
@@ -3041,7 +3040,6 @@ class MyDataSource implements IDataSource {
   }
 }
 
-// SwiperExample.ets
 @Entry
 @Component
 struct SwiperExample {
@@ -3113,7 +3111,7 @@ struct SwiperExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/CxSJQkN5RcuzXFw5MImrjA/zh-cn_image_0000002812586886.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3EEB3919695A0B48F9F1D7471262366960EE498537BAC07AC5E2F9F8568B44A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/l856ccV1SNmyrbq6Gi-p4Q/zh-cn_image_0000002815579862.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233032Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEAF6FD8ED20CC52EDE97AF0E0BFABE534FAF241204313ABFDB4C44AE14407C0)
 
 ### 示例10（Swiper组件基于断点配置显示个数）
 
@@ -3177,11 +3175,11 @@ struct SwiperExample {
 
 Swiper宽度属于[sm](../harmonyos-guides/arkts-layout-development-grid-layout.md#栅格容器断点)及更小的断点区间时显示1列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/IzQqYh2RTMyCM4pQeTuWnQ/zh-cn_image_0000002812746890.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D90FF51ACE04711FBEB6631FE11B24A45713EE3067EA85652D1FDFC64A110B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/zN6Q3lnYTpS9W2p0XIDCpA/zh-cn_image_0000002843859605.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T233032Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7BFF3CC24AD62C73BE01162A7FE12FE60B9937591A585EF183D2641D69C2AEC)
 
 Swiper宽度属于[md](../harmonyos-guides/arkts-layout-development-grid-layout.md#栅格容器断点)断点区间时显示2列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/v6IfYwM2Rua01jlCRkWvHw/zh-cn_image_0000002840746735.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=39E71F8443F2BC28BA6AAFDC6912B8194DD469D701FD6B91FF04428D9C905582)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/p3ZCsJNNQbu0WsovOCnE1Q/zh-cn_image_0000002843779625.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T233032Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB1B77E6638505F1CD5194361A61A498CEFC7D8DD940A12B95F7BFBF7BC271EC)
 
 ### 示例11（Swiper组件模拟拖拽）
 
@@ -3245,7 +3243,7 @@ struct SwiperFakeDragExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/wbyF3_WnTZyNxI1vkIFUvQ/zh-cn_image_0000002840626743.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=5470C0A11E5517084938E1EE5C1F5CA1EFD4753539699BC6E103780F2F836400)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/4myL5ULjQ7qI-uBipJXuqg/zh-cn_image_0000002815739834.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233032Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABFC971A9E3C8A109A4263C09FE2914E0F7DEF1C262C3FF5AB7BC7AB4870B243)
 
 ### 示例12（配置Swiper组件导航点图标）
 
@@ -3292,4 +3290,4 @@ struct SwiperIndicatorIconExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/2r4MKykwSNq5DNNDWO_T5g/zh-cn_image_0000002812586888.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BA67326E4C2DC07FDB70C104C07B8C55A64F181CB49F3D13242F2B89F848C99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/P8mIEy1wTISjkC7TSFyVKQ/zh-cn_image_0000002815579864.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T233032Z&HW-CC-Expire=31536000000&HW-CC-Sign=3322E22C19AFE8879CCE7D56355B4A1BC91E10B69085B08A72D5213E53885275)

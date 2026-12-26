@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-c-im
 title: 图像跟踪（C/C++）
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 图像跟踪 > 图像跟踪（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:11+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f8a3d51fc989fe81ad9df14497c6cf0932a256830a4c7e8997defce4ef62efae
+scraped_at: 2026-12-27T07:28:44+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:fe7464aea5468c02c98aa331cf665e56c246dd344ae13fa4b092575dc64cd1ce
 ---
 
 本章节给出了关键开发步骤，完整代码可以参考[示例代码](https://gitcode.com/harmonyos_samples/arengine_-sample-code_-clientdemo_cpp)。
 
 ## 约束与限制
 
-从5.1.0(18)开始，图像跟踪能力支持部分Phone、部分Tablet设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持图像跟踪特性（[ARENGINE\_FEATURE\_TYPE\_IMAGE](../harmonyos-references/arengine-capi-arengine.md#arengine_featuretype)）。
+从API版本5.1.0(18)开始，图像跟踪能力支持部分Phone、部分Tablet设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持图像跟踪特性（[ARENGINE\_FEATURE\_TYPE\_IMAGE](../harmonyos-references/arengine-capi-arengine.md#arengine_featuretype)）。
 
 ## 接口说明
 
@@ -527,21 +527,20 @@ CHECK(HMS_AREngine_ARSession_Configure(mArSession, arConfig));
 
 ### 创建跟踪图像数据库并添加图像
 
-1.调用[HMS\_AREngine\_ARAugmentedImageDatabase\_Create](../harmonyos-references/arengine-capi-arengine.md#hms_arengine_araugmentedimagedatabase_create)函数，创建跟踪图像数据库。
+1. 调用[HMS\_AREngine\_ARAugmentedImageDatabase\_Create](../harmonyos-references/arengine-capi-arengine.md#hms_arengine_araugmentedimagedatabase_create)函数，创建跟踪图像数据库。
 
-```
-CHECK(HMS_AREngine_ARAugmentedImageDatabase_Create(&mDataBase));
-```
+   ```
+   CHECK(HMS_AREngine_ARAugmentedImageDatabase_Create(&mDataBase));
+   ```
+2. 调用[HMS\_AREngine\_ARAugmentedImageDatabase\_AddImage](../harmonyos-references/arengine-capi-arengine.md#hms_arengine_araugmentedimagedatabase_addimage)函数，添加图像到数据库，将添加失败的结果保存在reason中。
 
-2.调用[HMS\_AREngine\_ARAugmentedImageDatabase\_AddImage](../harmonyos-references/arengine-capi-arengine.md#hms_arengine_araugmentedimagedatabase_addimage)函数，添加图像到数据库，将添加失败的结果保存在reason中。
-
-```
-AREngine_ARAugmentedImageSource image;
- // ...
-uint32_t outputIndex = 0;
-AREngine_ARAddAugmentedImageReason reason = ARENGINE_ADD_AUGMENTED_IMAGE_REASON_NONE;
-auto addRet = HMS_AREngine_ARAugmentedImageDatabase_AddImage(dataBase, &image, &outputIndex, &reason);
-```
+   ```
+   AREngine_ARAugmentedImageSource image;
+   // ...
+   uint32_t outputIndex = 0;
+   AREngine_ARAddAugmentedImageReason reason = ARENGINE_ADD_AUGMENTED_IMAGE_REASON_NONE;
+   auto addRet = HMS_AREngine_ARAugmentedImageDatabase_AddImage(dataBase, &image, &outputIndex, &reason);
+   ```
 
 ### 识别环境中的可跟踪图像
 

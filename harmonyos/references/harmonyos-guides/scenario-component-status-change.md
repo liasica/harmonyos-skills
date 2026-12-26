@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-comp
 title: 控件状态变化
 breadcrumb: 指南 > 应用框架 > Accessibility Kit（无障碍服务） > 提升应用的无障碍体验 > 提升屏幕朗读无障碍体验 > 控件状态变化
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:10+08:00
+scraped_at: 2026-12-27T07:27:35+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:fd8b9cdb168a6961fabc071c7d98a85213a2f8a7a945e7e2e70b5defcc0246cc
+content_hash: sha256:77cf8f3e290716eda089774b023257599c68af6456f95d54ddf6214c34d433de
 ---
 
 ## 开发流程
 
 例如下图，播放暂停按钮对应着两种状态，在状态切换时需要实时变化对应的标注信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/psmuUaHnTR2IMxIVBqAJCg/zh-cn_image_0000002840623999.png?HW-CC-KV=V1&HW-CC-Date=20261224T235910Z&HW-CC-Expire=31536000000&HW-CC-Sign=78A139504410C66167D084521B06F1074473FF160C35145CC799AB559F42B412)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/MW_hPJcQSpKLcSsyvigMCg/zh-cn_image_0000002815737102.png?HW-CC-KV=V1&HW-CC-Date=20261226T232735Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD3891B60C90CA8C547B61C9CEBD7C715DA1C89E9B2728ED5AB451DDC1325C58)
 
 ```typescript
 import { PromptAction } from "@kit.ArkUI"

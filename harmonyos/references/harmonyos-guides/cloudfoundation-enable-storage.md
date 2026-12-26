@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 开通云存储服务
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > 开发准备 > 开通云存储服务
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:26+08:00
+scraped_at: 2026-12-27T07:28:53+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:a4186f53604696b74a93a45fae9338cfaedf5af7e0957d8c2e4d22d05379c1a8
+content_hash: sha256:824f958bdd5e91d5423b9a8d5e97c66a3ee79db50ec3c8b373374af17bbd3c52
 ---
 
 首次使用云存储服务前，需要先开通此服务。如果已经开通，可跳过本步骤。
@@ -14,10 +14,10 @@ content_hash: sha256:a4186f53604696b74a93a45fae9338cfaedf5af7e0957d8c2e4d22d0537
 2. 在左上角的应用列表中点击“切换至项目”，选择需要开通云存储服务的项目。
 3. 在左侧导航栏选择“开放能力配置 > 云存储”，进入云存储页面，点击“立即开通”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/kI0YwHbeTeaO27pfNt4iwA/zh-cn_image_0000002812745964.png?HW-CC-KV=V1&HW-CC-Date=20261225T000026Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E61BEC2F54ABAB4565AC8A7FDA2A537F11EEA1B1F5D58E0A3450CEE7B7C0B47)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/a8jqTUXrQ-2pqPQvbbh2nA/zh-cn_image_0000002815738912.png?HW-CC-KV=V1&HW-CC-Date=20261226T232853Z&HW-CC-Expire=31536000000&HW-CC-Sign=A74EE9DAC9688DB31AE1D00652416D32E23C8FF1A5382A13F0F199BED89F5AF8)
 4. 在引导界面输入存储实例名称并设置默认数据处理位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/mcJHs4jMRESx76_r2pJLpw/zh-cn_image_0000002840745807.png?HW-CC-KV=V1&HW-CC-Date=20261225T000026Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9555C410F184355521F78D3A2FC21D432BA80389245B6462EBD4F97057AA1D1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/23aJplwuQXaK3GX9aPoH2w/zh-cn_image_0000002815578942.png?HW-CC-KV=V1&HW-CC-Date=20261226T232853Z&HW-CC-Expire=31536000000&HW-CC-Sign=0144B2AC685A557C9B193A43C1FBC4CFF14DE9CAD9EEA084424ACE621FF43B4D)
 
    | 参数 | 说明 |
    | --- | --- |
@@ -25,7 +25,7 @@ content_hash: sha256:a4186f53604696b74a93a45fae9338cfaedf5af7e0957d8c2e4d22d0537
    | 默认数据处理位置 | 云存储支持启用多个数据处理位置，具体请参见[设置数据处理位置](../app/agc-help-data-location-0000002277923065.md#section154810363471)。如当前项目已设置数据处理位置，则此处无需再设置。 |
 5. 点击“下一步”，进入默认安全策略展示界面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/0WOis3MbQWGxqEZxWaOqtA/zh-cn_image_0000002840625817.png?HW-CC-KV=V1&HW-CC-Date=20261225T000026Z&HW-CC-Expire=31536000000&HW-CC-Sign=45C1E3467B58478CCA56F6910588D0EBD607DED43A3968CC63B6B9A9A046C6AF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/q84JCkXrS0yVVJ0IjHgRtQ/zh-cn_image_0000002843858685.png?HW-CC-KV=V1&HW-CC-Date=20261226T232853Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDAD3331AD093B6E5176CBA39E33623AD24FE727862F20802B96F15E3547FE5A)
 
    **说明** 
 
@@ -35,4 +35,4 @@ content_hash: sha256:a4186f53604696b74a93a45fae9338cfaedf5af7e0957d8c2e4d22d0537
    服务开通成功后，HarmonyOS 开发者中心将为开发者创建一个默认存储实例，默认存储实例的名称即为步骤4中配置的存储实例名称+“-五位随机数字字母”的组合，如“bucket001-2wezr”。
 7. 如果开发者已启用多个数据处理位置，当需要在不同的数据处理位置管理云存储时，可在云存储页面选择“数据处理位置”下拉选项进行切换。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/5ETxoPXMRaWnf0ButSbbrw/zh-cn_image_0000002812585962.png?HW-CC-KV=V1&HW-CC-Date=20261225T000026Z&HW-CC-Expire=31536000000&HW-CC-Sign=A20DAB415363D7BB955FE265562318117C33441B14936BEE7AAB24E935DEDECB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/CjcgjXdUR8Wf9y2C-9AgNA/zh-cn_image_0000002843778705.png?HW-CC-KV=V1&HW-CC-Date=20261226T232853Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCC684B5AA572F07141E9B35260F4E96CD263EEECAAAC2322E77E72A588ACD18)

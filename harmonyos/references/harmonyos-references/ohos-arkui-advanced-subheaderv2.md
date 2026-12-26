@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: SubHeaderV2
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > SubHeaderV2
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:32+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:0a35ce095b78c4483d2a43a2259c3f135c3f7a39d20d61afb54e865c3aef57fd
+scraped_at: 2026-12-27T07:30:45+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:3f6bf2e75596bdf1384c480f4fa2dfde329e8243b8b46fbe3731731d1d1f2cf0
 ---
 
 子标题，用于列表项或内容项顶部，将该列表或内容划分为一个区块，子标题名称用来概括该区块内容。
@@ -249,7 +249,7 @@ type SubHeaderV2OperationItemType = ResourceStr | SymbolGlyphModifier
 | content | [SubHeaderV2OperationItemType](ohos-arkui-advanced-subheaderv2.md#subheaderv2operationitemtype) | 否 | 否 | 操作区元素内容。  装饰器类型：@Trace  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
 | action | [SubHeaderV2OperationItemAction](ohos-arkui-advanced-subheaderv2.md#subheaderv2operationitemaction) | 否 | 是 | 操作区事件回调。默认值：() => void。  装饰器类型：@Trace  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
 | accessibilityText | [ResourceStr](ts-types.md#resourcestr) | 否 | 是 | 子标题尾部操作项无障碍描述。  默认值：undefined  装饰器类型：@Trace  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
-| accessibilityLevel | string | 否 | 是 | 子标题尾部操作项无障碍重要性。  支持的值为：  "auto"：当前子标题尾部操作项由无障碍分组服务和ArkUI进行综合判断是否可被无障碍辅助服务所识别。  "yes"：当前子标题尾部操作项可被无障碍辅助服务所识别。  "no"：当前子标题尾部操作项不可被无障碍辅助服务所识别。  "no-hide-descendants"：当前子标题尾部操作项及其所有子组件不可被无障碍辅助服务所识别。  默认值：“yes”。  装饰器类型：@Trace  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
+| accessibilityLevel | string | 否 | 是 | 子标题尾部操作项无障碍重要性。  支持的值为：  "auto"：当前子标题尾部操作项由无障碍分组服务和ArkUI进行综合判断是否可被无障碍辅助服务所识别。  "yes"：当前子标题尾部操作项可被无障碍辅助服务所识别。  "no"：当前子标题尾部操作项不可被无障碍辅助服务所识别。  "no-hide-descendants"：当前子标题尾部操作项及其所有子组件不可被无障碍辅助服务所识别。  默认值：“auto”。  装饰器类型：@Trace  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
 | accessibilityDescription | [ResourceStr](ts-types.md#resourcestr) | 否 | 是 | 子标题尾部操作项无障碍说明，用于为用户进一步说明当前组件。  默认值：“单指双击即可执行”。  装饰器类型：@Trace  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
 | defaultFocus | boolean | 否 | 是 | 子标题尾部操作项是否为默认焦点。  true：子标题尾部操作项是默认焦点。  false：子标题尾部操作项不是默认焦点。  默认值：false  装饰器类型：@Trace  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
 | id24+ | string | 否 | 是 | 子标题尾部操作项id。需要为子标题尾部操作项设置id的时候设置此参数，缺省时不设置此参数。  默认值：undefined，表示不设置子标题尾部操作项id。  装饰器类型：@Trace  **元服务API：** 从API version 24开始，该接口支持在元服务中使用。 |
@@ -378,7 +378,7 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/lJKuJvx_TgK4nnJ56_OBGQ/zh-cn_image_0000002812587428.png?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5683F6B04980318E478C88BB435B7C0145ECDD6A364A3D77AA7269DF471691B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/n_29fQj1TgqOwX_Rtz-s8Q/zh-cn_image_0000002815580398.png?HW-CC-KV=V1&HW-CC-Date=20261226T233044Z&HW-CC-Expire=31536000000&HW-CC-Sign=3029FB03EE41524EFEC06C9A685DD004C0E42BAB2FA1D834A0F8BA88E5671603)
 
 ### 示例2（双行文本内容型子标题）
 
@@ -430,7 +430,7 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/p_R-_m46TBaetFLbfPeeTg/zh-cn_image_0000002812747432.png?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=D955886AD4D7FC2DE88ADFF204DC4F37968A4E8CA53F6DA2F82FD502CC72920F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/IE4QKNzKQCy3UGgmCFH_Bg/zh-cn_image_0000002843860139.png?HW-CC-KV=V1&HW-CC-Date=20261226T233044Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE4EB3B212EBB3DBE7059567BE0B1BABEC0E92B97852E770DE3F1BC0A55339C6)
 
 ### 示例3（spinner型内容型子标题）
 
@@ -508,7 +508,7 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/wNbcQ4-sQAa29U1YDg8Ynw/zh-cn_image_0000002840747275.png?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=289AF491A809AA16A7738BDC6CEABADCDF705D0EBD1A5584DEEC6203BFCA4FAC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/px5YCJG2QNiHtdf6hT0GUw/zh-cn_image_0000002843780159.png?HW-CC-KV=V1&HW-CC-Date=20261226T233044Z&HW-CC-Expire=31536000000&HW-CC-Sign=22F16DBDE172186207A02E22F3BFD49AF2A6A14B72E48A595F01DA5452CBF3FC)
 
 ### 示例4（设置左侧symbol图标）
 
@@ -552,7 +552,7 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/61DuDy0mRc6f2XXZ3zUFfw/zh-cn_image_0000002840627287.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=E949A49292C2DD7E967C32E87FB54A1C9C631A44BE60B0B118C2C8CC215D596B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/86eIOiLVSiK9HjceUA4cVA/zh-cn_image_0000002815740370.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233044Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE305F811DE7CBEEC40D5236BA81D86F3A8B6225C7F701EC09C06546CDA7F83E)
 
 ### 示例5（设置右侧symbol图标）
 
@@ -638,7 +638,7 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/lAqICXNbS1GBpUOoZn87wA/zh-cn_image_0000002812587430.png?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=090F91991B9B1E4673E6230A04731B24838A836FABEB0ACD54546B0972F43562)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/3uCnzib4SI6Ywil413Weig/zh-cn_image_0000002815580400.png?HW-CC-KV=V1&HW-CC-Date=20261226T233044Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5535A127B1D8991842D394BAE8D7031A534106102CB2B26C8E5EEFED0F56953)
 
 ### 示例6（自定义标题内容）
 
@@ -696,7 +696,7 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/nH_v-6bZTXWlojMHyDoztA/zh-cn_image_0000002812747434.png?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DB88036F9B3949391F33CC80181D77EDF323A75E2CE00329781FFBE9EBB7CB6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/H5oy7S_ATa2fiIvia3dvXg/zh-cn_image_0000002843860141.png?HW-CC-KV=V1&HW-CC-Date=20261226T233044Z&HW-CC-Expire=31536000000&HW-CC-Sign=E355FAE0CCCBE97C7F4BCB2244934F2549C9441175365642E268A69BDD163E79)
 
 ### 示例7（自定义标题样式）
 
@@ -747,7 +747,7 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/13RcyhGzT5m5LoqGueHqjA/zh-cn_image_0000002840747279.png?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=62DC31813757120FF5F7F03CFA08F8B55B615564772D55FB22238CAC52BC3515)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/zmbkpVCmSQ-_WPvJXo6GhA/zh-cn_image_0000002843780163.png?HW-CC-KV=V1&HW-CC-Date=20261226T233044Z&HW-CC-Expire=31536000000&HW-CC-Sign=05EC15283BB2E0C08B3E477657DDC7CF23165F22D6CCCA8E31C53364AE396EAB)
 
 ### 示例8（右侧按钮自定义播报）
 
@@ -847,7 +847,7 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/vipRX6H5SMujP6GucIxTYg/zh-cn_image_0000002840627289.png?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=022DDF59A9DA43070D366F8061CFCBB3ECCD90ED99DD57DCB5CB80A674699D00)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/pHVvxE7YR1KFPpceHsOpDg/zh-cn_image_0000002815740372.png?HW-CC-KV=V1&HW-CC-Date=20261226T233044Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCCBA31E06E1800E292C0ACC6F3C905979F28B84298819758842BE20832162EB)
 
 ### 示例9（右侧按钮设置默认获焦）
 
@@ -909,7 +909,7 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/vDjFbFBVSnSNHQh0OTwGUg/zh-cn_image_0000002812587432.png?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE896498095BCAA699F659DEF654A1CAA870AB15E74C743EC8E4ADECEF301030)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/mQWKvjvRRdGQQjdCNNEi8Q/zh-cn_image_0000002815580402.png?HW-CC-KV=V1&HW-CC-Date=20261226T233044Z&HW-CC-Expire=31536000000&HW-CC-Sign=F18CAF0535777890FF85FD84155A2E776CBE925C8848CBC0C1F3ABC192AA7BB8)
 
 ### 示例10（设置子标题尾部图标）
 
@@ -961,4 +961,4 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/vfeWibM0T9OHkCK3M-QyyA/zh-cn_image_0000002840627291.png?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=24763B960EA35D4B56AA659B7919D954E5A7C50467BCA8F6664E07E9949BF501)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/KcKnkHNOSZyi4OIIX3DdKQ/zh-cn_image_0000002815740374.png?HW-CC-KV=V1&HW-CC-Date=20261226T233044Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AB1727B97A4DDD11524CA8FA293767FA7CD2BBFB91C70494D5766A7C8202177)

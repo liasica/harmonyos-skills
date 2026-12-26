@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-animata
 title: "@AnimatableExtend装饰器：定义可动画属性"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 组件扩展 > @AnimatableExtend装饰器：定义可动画属性
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:17+08:00
+scraped_at: 2026-12-27T07:27:42+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:d506fa0152ef8880fff90ca571f0eac56864fa6c26d1b434ba0c1a3c75506aa8
+content_hash: sha256:2c46a046034eb7ecd9589a8d36cc4ceb59782cfa2e4ecfee106fe3476c3dd8ea
 ---
 
 @AnimatableExtend装饰器用于自定义可动画的属性方法，在这个属性方法中修改组件不可动画的属性。在动画执行过程中，通过逐帧回调函数修改不可动画属性值，让不可动画属性也能实现动画效果。也可通过逐帧回调函数修改可动画属性的值，实现逐帧布局的效果。
@@ -76,7 +76,7 @@ struct AnimatablePropertyText {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/_QjYoaqVSVqhHN8EhrzIYg/zh-cn_image_0000002840744109.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E4DE3123ED9075263ABD7B312ECC82FA320D7A10AA1761A4DC9F64DB8514F60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/MxZPnoLRQyWMwcnLGssWzg/zh-cn_image_0000002843777007.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=0137FF5D1E2D18BC6912C410B9B4E58F8FA3F8431A37E7961726E54CEF580A6D)
 
 以下示例实现折线的动画效果。
 
@@ -201,4 +201,4 @@ struct  AnimatablePropertyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ArFjkWPLSLWfaIwjz4lDcg/zh-cn_image_0000002840624117.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8B13C8C34776D17E3881A119C0B81F6DE18FB3C521C039867BCC39C12521F8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Eh0cwvjkSvmJ1Vfu5Yk1SQ/zh-cn_image_0000002815737218.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F7C9FD061DCAE8422355E0A3A8F24C42520031FF293E87F764C7C9BDAAD6E47)

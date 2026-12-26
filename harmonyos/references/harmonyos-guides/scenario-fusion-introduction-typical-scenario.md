@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusi
 title: 典型场景展示
 breadcrumb: 指南 > 应用服务 > Scenario Fusion Kit（融合场景服务） > 智能填充服务 > 典型场景展示
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:42+08:00
+scraped_at: 2026-12-27T07:29:08+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:d7256e3177a29a9b0929fa4047d947739d6dd95df64a5bdfd9bb8424600dbaaf
+content_hash: sha256:abd08e7954330bf5b7f029afe6e8566dea6e8acf8e33b3d53dacba764985e2a4
 ---
 
 如下展示两种智能填充的典型场景。
@@ -18,11 +18,11 @@ content_hash: sha256:d7256e3177a29a9b0929fa4047d947739d6dd95df64a5bdfd9bb8424600
 
 剪贴板数据源推荐场景目前仅支持中文姓名和中文地址。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/OqIyqpcyT6SAB7UtTbNXzQ/zh-cn_image_0000002840626155.png?HW-CC-KV=V1&HW-CC-Date=20261225T000041Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0F306AD825EAB320BC1F279978A672CD04A6B5325F178AFC26437FA27C17BC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/-tzzARDwQ2Wnowiz2Mdh2A/zh-cn_image_0000002815739252.png?HW-CC-KV=V1&HW-CC-Date=20261226T232908Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AC749101537A06F0487F0BD172EF2ADF1C1B26AB9CDC73B9520836769339447)
 
 示例二：根据用户输入，智能关联设备上历史表单输入、华为账号等信息提供输入建议，一键填充。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/1VuoJOJBTb2dUcgPJ7NmmQ/zh-cn_image_0000002812586300.png?HW-CC-KV=V1&HW-CC-Date=20261225T000041Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E7BF9838DD8933BFE67CF50494648C47212E7ACEEEC838E1F607E3B43FD6270)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/aX4XITMNRciTskS87SB7NA/zh-cn_image_0000002815579282.png?HW-CC-KV=V1&HW-CC-Date=20261226T232908Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0646E92C2D99548CBC5D1909CFFF80A45DB8C31ADD1B60599554777DCE428D0)
 
 ## 填写收货地址场景
 
@@ -32,11 +32,11 @@ content_hash: sha256:d7256e3177a29a9b0929fa4047d947739d6dd95df64a5bdfd9bb8424600
 
 剪贴板数据源推荐场景目前仅支持中文姓名和中文地址。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/t8VH83s7RsSe6-GocKiOTg/zh-cn_image_0000002812746304.png?HW-CC-KV=V1&HW-CC-Date=20261225T000041Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C7606FADFCE9AE83743C0B7263F592DA9982EE349719787382FDAFDB638DE71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/yahrPmJ6RRWnMXEnVYWhUA/zh-cn_image_0000002843859025.png?HW-CC-KV=V1&HW-CC-Date=20261226T232908Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F4A8B71E6B822F5F8608D756C28ED5382F6D4D3C5A7FD1E94066C4C289E70C0)
 
 示例二：根据用户输入，智能关联设备上历史表单输入、华为账号等信息提供输入建议，一键填充。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/mfxa_GMSTlqwL9DRPfPovg/zh-cn_image_0000002840746147.png?HW-CC-KV=V1&HW-CC-Date=20261225T000041Z&HW-CC-Expire=31536000000&HW-CC-Sign=98B3BBCE9757F2CF392B4C3A27B1A4D8D3A0D63E331A50C93CE683E13412F8AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/C6aLZYa5Swut_7oXc3I3mw/zh-cn_image_0000002843779045.png?HW-CC-KV=V1&HW-CC-Date=20261226T232908Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0B2E359718CFD3D8CC8D5FA70293A0C227027BD385132C586B5FE85FF785A90)
 
 ## 示例代码
 

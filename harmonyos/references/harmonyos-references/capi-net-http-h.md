@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-
 title: net_http.h
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > C API > 头文件 > net_http.h
 category: harmonyos-references
-scraped_at: 2026-12-19T07:32:36+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:4f740f34cba4184dd9abe75405ba7cb0ac0d2398f5a2ce97d118650f091aefc2
+scraped_at: 2026-12-27T07:31:46+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:069ed0af712d6da78555983e95560595e51dd70cc08acd91cdb666533850bb5a
 ---
 
 ## 概述
@@ -36,7 +36,7 @@ content_hash: sha256:4f740f34cba4184dd9abe75405ba7cb0ac0d2398f5a2ce97d118650f091
 | [void OH\_Http\_DestroyHeaderEntries(Http\_HeaderEntry \*\*headerEntry)](capi-net-http-h.md#oh_http_destroyheaderentries) | 销毁OH\_Http\_GetHeaderEntries中获取的所有键值对。 |
 | [Http\_Request \*OH\_Http\_CreateRequest(const char \*url)](capi-net-http-h.md#oh_http_createrequest) | 创建HTTP请求。 |
 | [int OH\_Http\_Request(Http\_Request \*request, Http\_ResponseCallback callback, Http\_EventsHandler handler)](capi-net-http-h.md#oh_http_request) | 发起HTTP请求。 |
-| [void OH\_Http\_Destroy(struct Http\_Request \*\*request)](capi-net-http-h.md#oh_http_destroy) | 销毁HTTP请求。 |
+| [void OH\_Http\_Destroy(struct Http\_Request \*\*request)](capi-net-http-h.md#oh_http_destroy) | 中断HTTP请求。 |
 
 ## 函数说明
 

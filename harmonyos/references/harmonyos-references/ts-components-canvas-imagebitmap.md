@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-compon
 title: ImageBitmap
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 画布绘制 > ImageBitmap
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:25+08:00
+scraped_at: 2026-12-27T07:30:39+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:73dd4b7e50d640e55fad41e78630857bc5ece8c4db17cd45d67c8fee9692febe
+content_hash: sha256:e2dbbfb0dd400c90327819109cdf230137a6859a2fbab79fe2ad3def0164cf44
 ---
 
 ImageBitmap对象可以存储canvas渲染的像素数据。从API version 11开始，当应用创建[Worker线程](../harmonyos-guides/worker-introduction.md)，支持使用postMessage将ImageBitmap实例传到Worker中进行绘制，并使用onmessage接收Worker线程发送的绘制结果进行显示。
@@ -197,7 +197,7 @@ struct ImageExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/VVD1IjebTJqNapprRpD3Fw/zh-cn_image_0000002840627077.png?HW-CC-KV=V1&HW-CC-Date=20261225T000225Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FEA08073F59D5BAEB69794C04FDF61E50C7C7ED47E7271A6524819071666B7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/H2prRXzvTMS4funul3ifMg/zh-cn_image_0000002815740162.png?HW-CC-KV=V1&HW-CC-Date=20261226T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D2850C3C76911077487DB3587EF5463ED48C69B5A57C5CC1991EDBC7B0E5E74)
 
 ### 示例2（创建ImageBitmap）
 
@@ -236,7 +236,7 @@ struct Demo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/6bztnsH_S363DPEJXtP8LA/zh-cn_image_0000002812587222.png?HW-CC-KV=V1&HW-CC-Date=20261225T000225Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB81252C884814F6F1D63EA0980B12D2988B176BDBCFE047EE254A4335429F9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/440jUOhPSqq0024SLQz_Fg/zh-cn_image_0000002815580192.png?HW-CC-KV=V1&HW-CC-Date=20261226T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C05FCDA585C20F603A9C49762C20688958B4B217EC610A4DAAB31B706A7DE20)
 
 ### 示例3（支持并发线程绘制）
 
@@ -298,7 +298,7 @@ workerPort.onmessage = (e: MessageEvents) => {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/G9wFM0RARnuD5eAlJs-6XQ/zh-cn_image_0000002840627077.png?HW-CC-KV=V1&HW-CC-Date=20261225T000225Z&HW-CC-Expire=31536000000&HW-CC-Sign=2573C67809DF713985EB364C2EB0D48810E4A6649938A2295D25B35876E9D23E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/xoKeSLFCSzab2gl8y9oCcw/zh-cn_image_0000002815740162.png?HW-CC-KV=V1&HW-CC-Date=20261226T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E0A17901295D9BD7FAB64268FA2171A68AFE96F89C3C07B7587658A64581107)
 
 ### 示例4（加载Resource图片）
 
@@ -333,4 +333,4 @@ struct ImageBitmapResourceExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/0KbdthKdTUKa2_LGRYbHdA/zh-cn_image_0000002812747228.png?HW-CC-KV=V1&HW-CC-Date=20261225T000225Z&HW-CC-Expire=31536000000&HW-CC-Sign=616D9127D019D29D29675A9EBBAA62B601CC82E3C78A09227D8803CE6358BD32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/NiBPsf83Tzu7wB5543rgYw/zh-cn_image_0000002843859935.png?HW-CC-KV=V1&HW-CC-Date=20261226T233039Z&HW-CC-Expire=31536000000&HW-CC-Sign=622496AEA1EFC7985911C23B2C449ADD8B110771E9194CBED3DDD9DED28B3B18)

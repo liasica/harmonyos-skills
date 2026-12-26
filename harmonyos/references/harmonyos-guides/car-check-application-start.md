@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/car-check-app
 title: 主动获取HiCar的连接状态
 breadcrumb: 指南 > 系统 > 硬件 > Car Kit（车服务） > 获取HiCar连接状态 > 主动获取HiCar的连接状态
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:56+08:00
+scraped_at: 2026-12-27T07:28:23+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:4c4e70db56d00d1a8adc37466b08c941c9602f2734b24ce3ffea4f7cbfb4ea44
+content_hash: sha256:cededec5f1eaaee1583ca6a71534ddad334526b048baf7f49a7fa95c9dd19bcf
 ---
 
 ## 场景介绍
 
 生态应用可以通过主动获取智慧出行连接状态接口来获取HiCar的连接状态（如：判断应用是否在HiCar上拉起）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/8uCsu7TeQN247qNrtaNvVw/zh-cn_image_0000002812585494.png?HW-CC-KV=V1&HW-CC-Date=20261224T235956Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EA643EEFD8F2CCFDC4CAF093D4C079CDE602BAA14758F00C6B13002143EF611)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/59sNKYISRUSsrthk4gagkQ/zh-cn_image_0000002843778239.png?HW-CC-KV=V1&HW-CC-Date=20261226T232823Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF1FB3CEC254A1EB7223566CFED1D6EB523263900FBC27B6EF6037751DE3D720)
 
 ## 接口说明
 

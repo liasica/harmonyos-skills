@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-d
 title: 应用开发导读
 breadcrumb: 指南 > 基础入门 > 应用开发导读
 category: harmonyos-guides
-scraped_at: 2026-09-05T06:13:43+08:00
-doc_updated_at: 2026-09-04
-content_hash: sha256:64a8d81eb3597737472e12e1936aa509720a06b54810f9402b94f8f5836346d8
+scraped_at: 2026-12-27T07:27:30+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:db11ab0f59d2b00b937ffe34697cc0c25dac50bc9e3c662f837bcd9a1dd9e7cf
 ---
 
 应用开发文档用于指导开发者通过HarmonyOS SDK提供的开放能力完成应用开发。在使用应用开发文档前，推荐您通过[知识地图](https://developer.huawei.com/consumer/cn/app/knowledge-map/)了解应用开发完整旅程。
@@ -20,7 +20,7 @@ content_hash: sha256:64a8d81eb3597737472e12e1936aa509720a06b54810f9402b94f8f5836
 
 ## 开发
 
-从HarmonyOS NEXT Developer Preview1（API 11）版本开始，HarmonyOS SDK以Kit维度提供丰富、完备的开放能力，涵盖应用框架、系统、媒体、图形、应用服务、AI六大领域，例如：
+HarmonyOS SDK以Kit维度提供丰富、完备的开放能力，涵盖应用框架、系统、媒体、图形、应用服务、AI六大领域，例如：
 
 * 应用框架相关Kit开放能力：Ability Kit（程序框架服务）、ArkUI（方舟UI框架）等。
 * 系统相关Kit开放能力：Universal Keystore Kit（密钥管理服务）、Network Kit（网络服务）等。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/usb-ddk-guide
 title: 开发适用USB协议的设备驱动
 breadcrumb: 指南 > 系统 > 硬件 > Driver Development Kit（驱动开发服务） > 扩展外设专项驱动开发 > 开发适用USB协议的设备驱动
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:57+08:00
+scraped_at: 2026-12-27T07:28:23+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:70455fe78a09c66606862798b1892b7b0bd0778abc459288a1034ba06e34951b
+content_hash: sha256:5e863196cede7b13825e5712711f96201ad88c51702b906df30631132e654f01
 ---
 
 ## 简介
@@ -31,7 +31,7 @@ UsbDdk（USB Driver Development Kit）是为开发者提供的USB驱动程序开
 
 **图1** UsbDdk调用原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/kUB_cUNTRoGWQ6eHAc2aAA/zh-cn_image_0000002840625359.png?HW-CC-KV=V1&HW-CC-Date=20261224T235957Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E4BCE57383E7578A95D3D7465D62AA456E704FA96FE9D4D3D7EDA8C0BF8C6E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/L_UrP-bJSy2Pl9i-FL5nxw/zh-cn_image_0000002843858227.png?HW-CC-KV=V1&HW-CC-Date=20261226T232823Z&HW-CC-Expire=31536000000&HW-CC-Sign=91C3431EC948F127C6A74DA09AA819D8981008DCC6682B8FAEE9E98987F3B931)
 
 ## 约束与限制
 

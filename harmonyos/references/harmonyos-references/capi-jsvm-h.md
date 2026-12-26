@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm
 title: jsvm.h
 breadcrumb: API参考 > 公共基础能力 > C API > 头文件 > jsvm.h
 category: harmonyos-references
-scraped_at: 2026-12-19T07:35:19+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:bb37561f192af8bb0204899b31fb425ce8eaafc13f44eca3aefad2bc918995ef
+scraped_at: 2026-12-27T07:33:36+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:b8edc23069751b3c85022be3ee3658cee6e053ec7a397ace1fd4e064b0868c6d
 ---
 
 ## 概述
@@ -65,7 +65,7 @@ content_hash: sha256:bb37561f192af8bb0204899b31fb425ce8eaafc13f44eca3aefad2bc918
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_RunScript(JSVM\_Env env,JSVM\_Script script,JSVM\_Value\* result)](capi-jsvm-h.md#oh_jsvm_runscript) | 执行一串JavaScript代码并返回其结果，其中包含以下注意事项：与eval不同的是，该函数不允许脚本访问当前词法作用域，因此也不允许访问模块作用域，这意味着require等伪全局变量将不可用。脚本可以访问全局作用域。脚本中的函数和var声明将被添加到全局对象。使用let和const的变量声明将全局可见，但不会被添加到全局对象。this的值在脚本内是global。如果没有 JIT 权限支持，执行含wasm的脚本会失败，在特定场景下存在性能差异，并打印一行日志提示开发者。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_SetInstanceData(JSVM\_Env env,void\* data,JSVM\_Finalize finalizeCb,void\* finalizeHint)](capi-jsvm-h.md#oh_jsvm_setinstancedata) | 将data与当前运行的JSVM环境相关联。后续可以使用OH\_JSVM\_GetInstanceData()检索data。通过先前调用OH\_JSVM\_SetInstanceData()设置的任何与当前运行的JSVM环境相关联的现有数据都将被覆盖。如果先前提供了finalizeCb，则不会调用它。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_GetInstanceData(JSVM\_Env env,void\*\* data)](capi-jsvm-h.md#oh_jsvm_getinstancedata) | 检索通过调用OH\_JSVM\_SetInstanceData()与当前运行JSVM环境产生关联的数据。如果未设置任何关联数据，该函数调用将成功，且data设置为NULL。 |
-| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_GetLastErrorInfo(JSVM\_Env env,const JSVM\_ExtendedErrorInfo\*\* result)](capi-jsvm-h.md#oh_jsvm_getlasterrorinfo) | 检索JSVM\_ExtendedErrorInfo结构，其中包含发生的最后一个错误的有关信息。返回的JSVM\_ExtendedErrorInfo的内容仅在对同一env调用JSVM-API函数之前有效。这包括对OH\_JSVM\_IsExceptionPending的调用，因此可能经常需要复制信息以便以后使用。error\_message中返回的指针指向一个静态定义的字符串，因此如果你在调用另一个JSVM-API函数之前将它从error\_message字段（将被覆盖）中复制出来，则可以安全地使用该指针。 |
+| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_GetLastErrorInfo(JSVM\_Env env,const JSVM\_ExtendedErrorInfo\*\* result)](capi-jsvm-h.md#oh_jsvm_getlasterrorinfo) | 检索JSVM\_ExtendedErrorInfo结构，其中包含发生的最后一个错误的有关信息。返回的JSVM\_ExtendedErrorInfo的内容仅在对同一env调用JSVM-API函数之前有效。这包括对OH\_JSVM\_IsExceptionPending()的调用，因此可能经常需要复制信息以便以后使用。errorMessage中返回的指针指向一个静态定义的字符串，因此开发者在调用另一个JSVM-API函数之前将它从errorMessage字段（将被覆盖）中复制出来，则可以安全地使用该指针。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_Throw(JSVM\_Env env,JSVM\_Value error)](capi-jsvm-h.md#oh_jsvm_throw) | 抛出提供的JavaScript值。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_ThrowError(JSVM\_Env env,const char\* code,const char\* msg)](capi-jsvm-h.md#oh_jsvm_throwerror) | 抛出带有所提供文本的JavaScript Error。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_ThrowTypeError(JSVM\_Env env,const char\* code,const char\* msg)](capi-jsvm-h.md#oh_jsvm_throwtypeerror) | 抛出带有所提供文本的JavaScript TypeError。 |
@@ -92,11 +92,11 @@ content_hash: sha256:bb37561f192af8bb0204899b31fb425ce8eaafc13f44eca3aefad2bc918
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CreateArrayWithLength(JSVM\_Env env,size\_t length,JSVM\_Value\* result)](capi-jsvm-h.md#oh_jsvm_createarraywithlength) | 返回对应于JavaScript Array类型的JSVM-API值。Array的长度属性设置为传入的长度参数。但是，不保证底层缓冲区在创建数组时由VM预先分配。该行为留给底层VM实现。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CreateArraybuffer(JSVM\_Env env,size\_t byteLength,void\*\* data,JSVM\_Value\* result)](capi-jsvm-h.md#oh_jsvm_createarraybuffer) | 返回JavaScript ArrayBuffer类型对应的JSVM-API值。ArrayBuffer用于表示固定长度的二进制数据缓冲区。通常用作TypedArray对象的后备缓冲区。分配的ArrayBuffer有一个底层字节缓冲区，其大小由传入的length参数决定。底层缓冲区可选择返回给调用方，调用方可直接操作该缓冲区。此缓冲区只能直接从native代码写入。如果想从JavaScript写入该缓冲区，需创建TypedArray或DataView对象。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_AllocateArrayBufferBackingStoreData(size\_t byteLength,JSVM\_InitializedFlag initialized,void \*\*data)](capi-jsvm-h.md#oh_jsvm_allocatearraybufferbackingstoredata) | 申请一段 BackingStore 内存给 array buffer 使用。 |
-| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_FreeArrayBufferBackingStoreData(void \*data)](capi-jsvm-h.md#oh_jsvm_freearraybufferbackingstoredata) | 释放由 OH\_JSVM\_AllocateArrayBufferBackingStoreData 申请的 BackingStore 内存。 |
+| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_FreeArrayBufferBackingStoreData(void \*data)](capi-jsvm-h.md#oh_jsvm_freearraybufferbackingstoredata) | 释放由 OH\_JSVM\_AllocateArrayBufferBackingStoreData() 申请的 BackingStore 内存。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CreateArrayBufferFromBackingStoreData(JSVM\_Env env,void \*data,size\_t backingStoreSize,size\_t offset,size\_t arrayBufferSize,JSVM\_Value \*result)](capi-jsvm-h.md#oh_jsvm_createarraybufferfrombackingstoredata) | 在申请得到的 BackingStore 内存上创建 array buffer。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CreateArrayBufferFromExternalMemory(JSVM\_Env env,void\* externalData,size\_t byteLength,JSVM\_FinalizeArrayBuffer finalizeCb,void\* finalizeHint,bool\* copied,JSVM\_Value\* result)](capi-jsvm-h.md#oh_jsvm_createarraybufferfromexternalmemory) | 从外部内存创建ArrayBuffer对象（必须先定义JSVM\_EXPERIMENTAL宏才能使用此接口）。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CreateDate(JSVM\_Env env,double time,JSVM\_Value\* result)](capi-jsvm-h.md#oh_jsvm_createdate) | 分配一个JavaScript Date对象。此API不处理闰秒。这是因为ECMAScript遵循POSIX时间规范，对闰秒进行忽略。 |
-| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CreateExternal(JSVM\_Env env,void\* data,JSVM\_Finalize finalizeCb,void\* finalizeHint,JSVM\_Value\* result)](capi-jsvm-h.md#oh_jsvm_createexternal) | 分配一个带有外部数据的JavaScript值。这用于通过JavaScript代码传递外部数据。后续可以使用OH\_JSVM\_GetValueExternal由native代码检索。该API添加了一个JSVM\_Finalize回调，当刚刚创建的JavaScript对象被垃圾回收时将调用该回调。创建的值不是一个对象，因此不支持附加属性。它被认为是一个独特的值类型：使用外部值调用OH\_JSVM\_Typeof()会生成JSVM\_EXTERNAL。 |
+| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CreateExternal(JSVM\_Env env,void\* data,JSVM\_Finalize finalizeCb,void\* finalizeHint,JSVM\_Value\* result)](capi-jsvm-h.md#oh_jsvm_createexternal) | 分配一个带有外部数据的JavaScript值。这用于通过JavaScript代码传递外部数据。后续可以使用OH\_JSVM\_GetValueExternal()由native代码检索。该API添加了一个JSVM\_Finalize()回调，当刚刚创建的JavaScript对象被垃圾回收时将调用该回调。创建的值不是一个对象，因此不支持附加属性。它被认为是一个独特的值类型：使用外部值调用OH\_JSVM\_Typeof()会生成JSVM\_EXTERNAL。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CreateObject(JSVM\_Env env,JSVM\_Value\* result)](capi-jsvm-h.md#oh_jsvm_createobject) | 分配一个默认的JavaScript对象。该函数功能等同于在JavaScript中执行new Object()。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CreateSymbol(JSVM\_Env env,JSVM\_Value description,JSVM\_Value\* result)](capi-jsvm-h.md#oh_jsvm_createsymbol) | 用UTF8编码的C字符串创建JavaScript symbol值。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_SymbolFor(JSVM\_Env env,const char\* utf8description,size\_t length,JSVM\_Value\* result)](capi-jsvm-h.md#oh_jsvm_symbolfor) | 在全局注册表中搜索具有给定描述的现有符号。如果该符号已经存在，它将被返回，否则将在注册表中创建一个新符号。 |
@@ -156,9 +156,9 @@ content_hash: sha256:bb37561f192af8bb0204899b31fb425ce8eaafc13f44eca3aefad2bc918
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_HasProperty(JSVM\_Env env,JSVM\_Value object,JSVM\_Value key,bool\* result)](capi-jsvm-h.md#oh_jsvm_hasproperty) | 检查传入的Object是否具有命名为key的属性。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_DeleteProperty(JSVM\_Env env,JSVM\_Value object,JSVM\_Value key,bool\* result)](capi-jsvm-h.md#oh_jsvm_deleteproperty) | 尝试从object中删除名为key的属性。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_HasOwnProperty(JSVM\_Env env,JSVM\_Value object,JSVM\_Value key,bool\* result)](capi-jsvm-h.md#oh_jsvm_hasownproperty) | 检查传入的Object是否具有名为key的属性。key必须是string或symbol，否则将抛出错误。JSVM-API不会执行任何数据类型之间的转换。 |
-| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_SetNamedProperty(JSVM\_Env env,JSVM\_Value object,const char\* utf8name,JSVM\_Value value)](capi-jsvm-h.md#oh_jsvm_setnamedproperty) | 此方法等效于object调用OH\_JSVM\_SetProperty设置名为utf8Name的属性。 |
-| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_GetNamedProperty(JSVM\_Env env,JSVM\_Value object,const char\* utf8name,JSVM\_Value\* result)](capi-jsvm-h.md#oh_jsvm_getnamedproperty) | 此方法等效于object调用OH\_JSVM\_GetProperty获取名为utf8Name的属性对象。 |
-| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_HasNamedProperty(JSVM\_Env env,JSVM\_Value object,const char\* utf8name,bool\* result)](capi-jsvm-h.md#oh_jsvm_hasnamedproperty) | 此方法等效于object对象调用OH\_JSVM\_HasProperty查询其内部是否存在名为utf8Name的属性。 |
+| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_SetNamedProperty(JSVM\_Env env,JSVM\_Value object,const char\* utf8name,JSVM\_Value value)](capi-jsvm-h.md#oh_jsvm_setnamedproperty) | 此方法等效于object调用OH\_JSVM\_SetProperty()设置名为utf8name的属性。 |
+| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_GetNamedProperty(JSVM\_Env env,JSVM\_Value object,const char\* utf8name,JSVM\_Value\* result)](capi-jsvm-h.md#oh_jsvm_getnamedproperty) | 此方法等效于object调用OH\_JSVM\_GetProperty()获取名为utf8name的属性对象。 |
+| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_HasNamedProperty(JSVM\_Env env,JSVM\_Value object,const char\* utf8name,bool\* result)](capi-jsvm-h.md#oh_jsvm_hasnamedproperty) | 此方法等效于object对象调用OH\_JSVM\_HasProperty()查询其内部是否存在名为utf8name的属性。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_SetElement(JSVM\_Env env,JSVM\_Value object,uint32\_t index,JSVM\_Value value)](capi-jsvm-h.md#oh_jsvm_setelement) | 在传入的Object上设置一个元素。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_GetElement(JSVM\_Env env,JSVM\_Value object,uint32\_t index,JSVM\_Value\* result)](capi-jsvm-h.md#oh_jsvm_getelement) | 获取请求索引处的元素。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_HasElement(JSVM\_Env env,JSVM\_Value object,uint32\_t index,bool\* result)](capi-jsvm-h.md#oh_jsvm_haselement) | 如果传入的Object在指定的索引处有一个元素，则此JSVM-API返回true。 |
@@ -177,7 +177,7 @@ content_hash: sha256:bb37561f192af8bb0204899b31fb425ce8eaafc13f44eca3aefad2bc918
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_RemoveWrap(JSVM\_Env env,JSVM\_Value jsObject,void\*\* result)](capi-jsvm-h.md#oh_jsvm_removewrap) | 使用OH\_JSVM\_Wrap()检索先前封装在JavaScript对象——js\_object中的native实例并移除封装。如果finalize回调与封装相关联，则当JavaScript对象被垃圾回收时将不再调用它。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_TypeTagObject(JSVM\_Env env,JSVM\_Value value,const JSVM\_TypeTag\* typeTag)](capi-jsvm-h.md#oh_jsvm_typetagobject) | 将typeTag指针的值与JavaScript对象或外部值相关联。可调用OH\_JSVM\_CheckObjectTypeTag()判断附加在对象上的标记类型，以确保对象的类型正确。如果对象已经有关联的类型标记，则返回JSVM\_INVALID\_ARG。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CheckObjectTypeTag(JSVM\_Env env,JSVM\_Value value,const JSVM\_TypeTag\* typeTag,bool\* result)](capi-jsvm-h.md#oh_jsvm_checkobjecttypetag) | 将类型标签typeTag与JavaScript对象或外部值上的标签作对比。如果找到相同标签，设置result为true，否则为false。 |
-| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_AddFinalizer(JSVM\_Env env,JSVM\_Value jsObject,void\* finalizeData,JSVM\_Finalize finalizeCb,void\* finalizeHint,JSVM\_Ref\* result)](capi-jsvm-h.md#oh_jsvm_addfinalizer) | 为JavaScript对象添加JSVM\_Finalize回调，当JavaScript对象被垃圾回收时调用该回调函数。可以在单个JavaScript对象上多次调用OH\_JSVM\_AddFinalizer。 |
+| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_AddFinalizer(JSVM\_Env env,JSVM\_Value jsObject,void\* finalizeData,JSVM\_Finalize finalizeCb,void\* finalizeHint,JSVM\_Ref\* result)](capi-jsvm-h.md#oh_jsvm_addfinalizer) | 为JavaScript对象添加JSVM\_Finalize()回调，当JavaScript对象被垃圾回收时调用该回调函数。可以在单个JavaScript对象上多次调用OH\_JSVM\_AddFinalizer()。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_GetVersion(JSVM\_Env env,uint32\_t\* result)](capi-jsvm-h.md#oh_jsvm_getversion) | 返回JSVM运行时支持的最高JSVM-API版本。后续将新增JSVM-API，以便支持更多的功能。引入该API的目的：在支持某功能的JSVM版本，可以使用新的功能；在不支持某功能的JSVM版本，可以提供回调行为。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_GetVMInfo(JSVM\_VMInfo\* result)](capi-jsvm-h.md#oh_jsvm_getvminfo) | 返回虚拟机的信息。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_AdjustExternalMemory(JSVM\_Env env,int64\_t changeInBytes,int64\_t\* result)](capi-jsvm-h.md#oh_jsvm_adjustexternalmemory) | 此函数将因JavaScript对象而保持活跃的外部分配的内存大小通知给底层虚拟机。注册外部分配的内存将比其他方式更频繁地触发全局垃圾回收。 |
@@ -195,7 +195,7 @@ content_hash: sha256:bb37561f192af8bb0204899b31fb425ce8eaafc13f44eca3aefad2bc918
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_StopCpuProfiler(JSVM\_VM vm,JSVM\_CpuProfiler profiler,JSVM\_OutputStream stream,void\* streamData)](capi-jsvm-h.md#oh_jsvm_stopcpuprofiler) | 停止CPU profiler并将结果输出到流。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_TakeHeapSnapshot(JSVM\_VM vm,JSVM\_OutputStream stream,void\* streamData)](capi-jsvm-h.md#oh_jsvm_takeheapsnapshot) | 获取当前堆快照并将其输出到流。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_TakeRawHeapSnapshot(JSVM\_VM vm, JSVM\_OutputStream stream, void \*streamData)](capi-jsvm-h.md#oh_jsvm_takerawheapsnapshot) | 获取当前堆快照并以原始堆格式（二进制格式）输出到流。原始堆格式是虚拟机特定的，其布局在不同版本之间可能不稳定。此操作可能会暂时暂停应用程序，频繁调用可能会生成大快照文件并增加磁盘使用，因此如果文件写入磁盘，调用者应适当管理生成的文件。流回调在虚拟机运行的线程上同步调用，回调应避免长时间阻塞操作。如果回调返回false，则输出流中止，快照生成停止。 |
-| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_SetHeapThresholdCallback(JSVM\_VM vm, uint64\_t threshold, JSVM\_HandlerForHeapThreshold callback, void \*data)](capi-jsvm-h.md#oh_jsvm_setheapthresholdcallback) | 为虚拟机设置堆内存阈值回调，每个虚拟机只能有一个堆内存阈值回调。当不再需要时，应通过OH\_JSVM\_ClearHeapThresholdCallback清除已注册的回调。此API不是线程安全的，必须在虚拟机运行的线程上调用。阈值在GC前后进行检查，当观察到的堆使用量大于或等于阈值时，将调用回调。回调将在同一线程上同步调用，并且在回调运行期间跳过阈值检查。回调返回后，如果堆使用量仍然大于或等于阈值，则将在下一次GC前后再次调用回调。回调返回后无需重新注册。注册的回调由(threshold, callback, data)标识。 |
+| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_SetHeapThresholdCallback(JSVM\_VM vm, uint64\_t threshold, JSVM\_HandlerForHeapThreshold callback, void \*data)](capi-jsvm-h.md#oh_jsvm_setheapthresholdcallback) | 为虚拟机设置堆内存阈值回调，每个虚拟机只能有一个堆内存阈值回调。当不再需要时，应通过OH\_JSVM\_ClearHeapThresholdCallback()清除已注册的回调。此API不是线程安全的，必须在虚拟机运行的线程上调用。阈值在GC前后进行检查，当观察到的堆使用量大于或等于阈值时，将调用回调。回调将在同一线程上同步调用，并且在回调运行期间跳过阈值检查。回调返回后，如果堆使用量仍然大于或等于阈值，则将在下一次GC前后再次调用回调。回调返回后无需重新注册。注册的回调由(threshold, callback, data)标识。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_ClearHeapThresholdCallback(JSVM\_VM vm, uint64\_t threshold, JSVM\_HandlerForHeapThreshold callback, void \*data)](capi-jsvm-h.md#oh_jsvm_clearheapthresholdcallback) | 清除先前为虚拟机注册的堆内存阈值回调。此API不是线程安全的，必须在虚拟机运行的线程上调用。注册的回调由(threshold, callback, data)标识。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_OpenInspector(JSVM\_Env env,const char\* host,uint16\_t port)](capi-jsvm-h.md#oh_jsvm_openinspector) | 在指定的主机和端口上激活inspector，将用来调试JS代码。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CloseInspector(JSVM\_Env env)](capi-jsvm-h.md#oh_jsvm_closeinspector) | 尝试关闭剩余的所有inspector连接。 |
@@ -229,7 +229,7 @@ content_hash: sha256:bb37561f192af8bb0204899b31fb425ce8eaafc13f44eca3aefad2bc918
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_PerformMicrotaskCheckpoint(JSVM\_VM vm)](capi-jsvm-h.md#oh_jsvm_performmicrotaskcheckpoint) | 检查队列中是否有微任务等待，如果存在则执行它们。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_IsCallable(JSVM\_Env env, JSVM\_Value value, bool\* isCallable)](capi-jsvm-h.md#oh_jsvm_iscallable) | 此API检查传入的值是否可调用。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_RetainScript(JSVM\_Env env, JSVM\_Script script)](capi-jsvm-h.md#oh_jsvm_retainscript) | 持久保存一个JSVM\_Script并将其生命周期延长到当前作用域之外。 |
-| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_ReleaseScript(JSVM\_Env env, JSVM\_Script script)](capi-jsvm-h.md#oh_jsvm_releasescript) | 释放由 OH\_JSVM\_RetainScript 保留的脚本，释放后应避免对传入 script 的再次使用。 |
+| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_ReleaseScript(JSVM\_Env env, JSVM\_Script script)](capi-jsvm-h.md#oh_jsvm_releasescript) | 释放由 OH\_JSVM\_RetainScript() 保留的脚本，释放后应避免对传入 script 的再次使用。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_OpenInspectorWithName(JSVM\_Env env,int pid,const char\* name)](capi-jsvm-h.md#oh_jsvm_openinspectorwithname) | 打开一个名为 name 的 inspector，为其打开对应 pid 的 unix domain 端口。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CompileWasmModule(JSVM\_Env env,const uint8\_t \*wasmBytecode,size\_t wasmBytecodeLength,const uint8\_t \*cacheData,size\_t cacheDataLength,bool \*cacheRejected,JSVM\_Value \*wasmModule)](capi-jsvm-h.md#oh_jsvm_compilewasmmodule) | 将WebAssembly字节码编译得到一个WebAssembly模块。如果提供了缓存，会先尝试对缓存反序列化。jitless场景的行为随API版本变化，详见接口说明。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CompileWasmFunction(JSVM\_Env env,JSVM\_Value wasmModule,uint32\_t functionIndex,JSVM\_WasmOptLevel optLevel)](capi-jsvm-h.md#oh_jsvm_compilewasmfunction) | 对当前WebAssembly模块中指定索引的函数进行指定优化等级的编译优化。jitless场景的行为随API版本变化，详见接口说明。 |
@@ -269,7 +269,7 @@ content_hash: sha256:bb37561f192af8bb0204899b31fb425ce8eaafc13f44eca3aefad2bc918
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_DeletePrivate(JSVM\_Env env,JSVM\_Value object,JSVM\_Data key)](capi-jsvm-h.md#oh_jsvm_deleteprivate) | 从传入的 object 上删除 private key 对应的 private 属性。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_CreateDataReference(JSVM\_Env env,JSVM\_Data data,uint32\_t initialRefcount,JSVM\_Ref\* result)](capi-jsvm-h.md#oh_jsvm_createdatareference) | 创建一个对于给定 JSVM\_Data 对象的引用，初始的引用计数为传入的 initialRefcount。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_GetReferenceData(JSVM\_Env env,JSVM\_Ref ref,JSVM\_Data\* result)](capi-jsvm-h.md#oh_jsvm_getreferencedata) | 如果引用仍然有效，通过 result 参数返回对应的 JSVM\_Data，表示与 JSVM\_Ref 关联的 JavaScript 值。否则结果将为空。 |
-| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_BackgroundDeserialize(JSVM\_VM vm, JSVM\_CodeCache cacheData, JSVM\_DeserializeResult\* result)](capi-jsvm-h.md#oh_jsvm_backgrounddeserialize) | 在线程池中反序列化 JSVM\_CodeCache，通过 OH\_JSVM\_ReleaseDeserializeResult 接口释放 JSVM\_DeserializeResult。 |
+| [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_BackgroundDeserialize(JSVM\_VM vm, JSVM\_CodeCache cacheData, JSVM\_DeserializeResult\* result)](capi-jsvm-h.md#oh_jsvm_backgrounddeserialize) | 在线程池中反序列化 JSVM\_CodeCache，通过 OH\_JSVM\_ReleaseDeserializeResult() 接口释放 JSVM\_DeserializeResult。 |
 | [JSVM\_EXTERN JSVM\_Status OH\_JSVM\_ReleaseDeserializeResult(JSVM\_DeserializeResult result)](capi-jsvm-h.md#oh_jsvm_releasedeserializeresult) | 当 JSVM\_DeserializeResult 不再被使用时进行释放。 |
 
 ## 函数说明
@@ -855,7 +855,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_GetLastErrorInfo(JSVM_Env env,const JSVM_Extende
 
 **描述**
 
-检索JSVM\_ExtendedErrorInfo结构，其中包含发生的最后一个错误的有关信息。返回的JSVM\_ExtendedErrorInfo的内容仅在对同一env调用JSVM-API函数之前有效。这包括对OH\_JSVM\_IsExceptionPending的调用，因此可能经常需要复制信息以便以后使用。error\_message中返回的指针指向一个静态定义的字符串，因此如果你在调用另一个JSVM-API函数之前将它从error\_message字段（将被覆盖）中复制出来，则可以安全地使用该指针。
+检索JSVM\_ExtendedErrorInfo结构，其中包含发生的最后一个错误的有关信息。返回的JSVM\_ExtendedErrorInfo的内容仅在对同一env调用JSVM-API函数之前有效。这包括对OH\_JSVM\_IsExceptionPending()的调用，因此可能经常需要复制信息以便以后使用。errorMessage中返回的指针指向一个静态定义的字符串，因此开发者在调用另一个JSVM-API函数之前将它从errorMessage字段（将被覆盖）中复制出来，则可以安全地使用该指针。
 
 **起始版本：** 11
 
@@ -1554,7 +1554,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_FreeArrayBufferBackingStoreData(void *data)
 
 **描述**
 
-释放由 OH\_JSVM\_AllocateArrayBufferBackingStoreData 申请的 BackingStore 内存。
+释放由 OH\_JSVM\_AllocateArrayBufferBackingStoreData() 申请的 BackingStore 内存。
 
 **起始版本：** 12
 
@@ -1669,7 +1669,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_CreateExternal(JSVM_Env env,void* data,JSVM_Fina
 
 **描述**
 
-分配一个带有外部数据的JavaScript值。这用于通过JavaScript代码传递外部数据。后续可以使用OH\_JSVM\_GetValueExternal由native代码检索。该API添加了一个JSVM\_Finalize回调，当刚刚创建的JavaScript对象被垃圾回收时将调用该回调。创建的值不是一个对象，因此不支持附加属性。它被认为是一个独特的值类型：使用外部值调用OH\_JSVM\_Typeof()会生成JSVM\_EXTERNAL。
+分配一个带有外部数据的JavaScript值。这用于通过JavaScript代码传递外部数据。后续可以使用OH\_JSVM\_GetValueExternal()由native代码检索。该API添加了一个JSVM\_Finalize()回调，当刚刚创建的JavaScript对象被垃圾回收时将调用该回调。创建的值不是一个对象，因此不支持附加属性。它被认为是一个独特的值类型：使用外部值调用OH\_JSVM\_Typeof()会生成JSVM\_EXTERNAL。
 
 **起始版本：** 11
 
@@ -1679,7 +1679,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_CreateExternal(JSVM_Env env,void* data,JSVM_Fina
 | --- | --- |
 | [JSVM\_Env](capi-jsvm-jsvm-env--8h.md) env | 调用JSVM-API的环境。 |
 | void\* data | 指向外部数据的原始指针。 |
-| [JSVM\_Finalize](capi-jsvm-types-h.md#jsvm_finalize) finalizeCb | 收集外部值时调用的可选回调。JSVM\_Finalize提供了更多详细信息。 |
+| [JSVM\_Finalize](capi-jsvm-types-h.md#jsvm_finalize) finalizeCb | 收集外部值时调用的可选回调。JSVM\_Finalize()提供了更多详细信息。 |
 | void\* finalizeHint | 在收集期间传递给最终回调的可选提示。 |
 | [JSVM\_Value](capi-jsvm-jsvm-value--8h.md)\* result | 表示外部值的JSVM\_Value。 |
 
@@ -2159,7 +2159,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_GetPrototype(JSVM_Env env,JSVM_Value object,JSVM
 | 参数项 | 描述 |
 | --- | --- |
 | [JSVM\_Env](capi-jsvm-jsvm-env--8h.md) env | 调用JSVM-API的环境。 |
-| [JSVM\_Value](capi-jsvm-jsvm-value--8h.md) object | 表示待返回其原型的JavaScript object。这将返回Object.getPrototypeOf的等价值（与函数的prototype属性不同）。 |
+| [JSVM\_Value](capi-jsvm-jsvm-value--8h.md) object | 表示待返回其原型的JavaScript object。这将返回Object.getPrototypeOf()的等价值（与函数的prototype属性不同）。 |
 | [JSVM\_Value](capi-jsvm-jsvm-value--8h.md)\* result | 表示给定对象的原型。 |
 
 **返回：**
@@ -3086,7 +3086,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_GetPropertyNames(JSVM_Env env,JSVM_Value object,
 | --- | --- |
 | [JSVM\_Env](capi-jsvm-jsvm-env--8h.md) env | 调用JSVM-API的环境。 |
 | [JSVM\_Value](capi-jsvm-jsvm-value--8h.md) object | 待进行属性检索的对象。 |
-| [JSVM\_Value](capi-jsvm-jsvm-value--8h.md)\* result | 表示一个JavaScript值的数组，这些值表示对象的属性名称。可以使用OH\_JSVM\_GetArrayLength以及OH\_JSVM\_GetElement对结果进行迭代。 |
+| [JSVM\_Value](capi-jsvm-jsvm-value--8h.md)\* result | 表示一个JavaScript值的数组，这些值表示对象的属性名称。可以使用OH\_JSVM\_GetArrayLength()以及OH\_JSVM\_GetElement()对结果进行迭代。 |
 
 **返回：**
 
@@ -3115,7 +3115,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_GetAllPropertyNames(JSVM_Env env,JSVM_Value obje
 | [JSVM\_KeyCollectionMode](capi-jsvm-types-h.md#jsvm_keycollectionmode) keyMode | 是否也检索原型属性。 |
 | [JSVM\_KeyFilter](capi-jsvm-types-h.md#jsvm_keyfilter) keyFilter | 要检索哪些属性（可枚举/可读/可写）。 |
 | [JSVM\_KeyConversion](capi-jsvm-types-h.md#jsvm_keyconversion) keyConversion | 表示是否将编号的属性键转换为字符串。 |
-| [JSVM\_Value](capi-jsvm-jsvm-value--8h.md)\* result | 表示JavaScript值的数组，这些值表示对象的属性名称。可以使用OH\_JSVM\_GetArrayLength和OH\_JSVM\_GetElement对结果进行迭代。 |
+| [JSVM\_Value](capi-jsvm-jsvm-value--8h.md)\* result | 表示JavaScript值的数组，这些值表示对象的属性名称。可以使用OH\_JSVM\_GetArrayLength()和OH\_JSVM\_GetElement()对结果进行迭代。 |
 
 **返回：**
 
@@ -3266,7 +3266,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_SetNamedProperty(JSVM_Env env,JSVM_Value object,
 
 **描述**
 
-此方法等效于object调用OH\_JSVM\_SetProperty设置名为utf8Name的属性。
+此方法等效于object调用OH\_JSVM\_SetProperty()设置名为utf8name的属性。
 
 **起始版本：** 11
 
@@ -3293,7 +3293,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_GetNamedProperty(JSVM_Env env,JSVM_Value object,
 
 **描述**
 
-此方法等效于object调用OH\_JSVM\_GetProperty获取名为utf8Name的属性对象。
+此方法等效于object调用OH\_JSVM\_GetProperty()获取名为utf8name的属性对象。
 
 **起始版本：** 11
 
@@ -3320,7 +3320,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_HasNamedProperty(JSVM_Env env,JSVM_Value object,
 
 **描述**
 
-此方法等效于object对象调用OH\_JSVM\_HasProperty查询其内部是否存在名为utf8Name的属性。
+此方法等效于object对象调用OH\_JSVM\_HasProperty()查询其内部是否存在名为utf8name的属性。
 
 **起始版本：** 11
 
@@ -3836,7 +3836,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_AddFinalizer(JSVM_Env env,JSVM_Value jsObject,vo
 
 **描述**
 
-为JavaScript对象添加JSVM\_Finalize回调，当JavaScript对象被垃圾回收时调用该回调函数。可以在单个JavaScript对象上多次调用OH\_JSVM\_AddFinalizer。
+为JavaScript对象添加JSVM\_Finalize()回调，当JavaScript对象被垃圾回收时调用该回调函数。可以在单个JavaScript对象上多次调用OH\_JSVM\_AddFinalizer()。
 
 **起始版本：** 11
 
@@ -3847,7 +3847,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_AddFinalizer(JSVM_Env env,JSVM_Value jsObject,vo
 | [JSVM\_Env](capi-jsvm-jsvm-env--8h.md) env | 调用JSVM-API的环境。 |
 | [JSVM\_Value](capi-jsvm-jsvm-value--8h.md) jsObject | 关联native数据的JavaScript对象。 |
 | void\* finalizeData | 要传递给finalizeCb的可选数据。 |
-| [JSVM\_Finalize](capi-jsvm-types-h.md#jsvm_finalize) finalizeCb | 当JavaScript对象被垃圾回收时，将用于释放native数据的原生回调。JSVM\_Finalize提供了更多详细信息。 |
+| [JSVM\_Finalize](capi-jsvm-types-h.md#jsvm_finalize) finalizeCb | 当JavaScript对象被垃圾回收时，将用于释放native数据的原生回调。JSVM\_Finalize()提供了更多详细信息。 |
 | void\* finalizeHint | 传递给finalize回调的可选上下文提示。 |
 | [JSVM\_Ref](capi-jsvm-jsvm-ref--8h.md)\* result | 可选的对JavaScript对象的引用。 |
 
@@ -4306,7 +4306,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_SetHeapThresholdCallback(JSVM_VM vm, uint64_t th
 
 **描述**
 
-为虚拟机设置堆内存阈值回调，每个虚拟机只能有一个堆内存阈值回调。当不再需要时，应通过OH\_JSVM\_ClearHeapThresholdCallback清除已注册的回调。此API不是线程安全的，必须在虚拟机运行的线程上调用。阈值在GC前后进行检查，当观察到的堆使用量大于或等于阈值时，将调用回调。回调将在同一线程上同步调用，并且在回调运行期间跳过阈值检查。回调返回后，如果堆使用量仍然大于或等于阈值，则将在下一次GC前后再次调用回调。回调返回后无需重新注册。注册的回调由(threshold, callback, data)标识。
+为虚拟机设置堆内存阈值回调，每个虚拟机只能有一个堆内存阈值回调。当不再需要时，应通过OH\_JSVM\_ClearHeapThresholdCallback()清除已注册的回调。此API不是线程安全的，必须在虚拟机运行的线程上调用。阈值在GC前后进行检查，当观察到的堆使用量大于或等于阈值时，将调用回调。回调将在同一线程上同步调用，并且在回调运行期间跳过阈值检查。回调返回后，如果堆使用量仍然大于或等于阈值，则将在下一次GC前后再次调用回调。回调返回后无需重新注册。注册的回调由(threshold, callback, data)标识。
 
 **起始版本：** 26.0.0
 
@@ -4343,7 +4343,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_ClearHeapThresholdCallback(JSVM_VM vm, uint64_t 
 | --- | --- |
 | [JSVM\_VM](capi-jsvm-jsvm-vm--8h.md) vm | 将被清除堆内存阈值回调的虚拟机。 |
 | uint64\_t threshold | 先前注册的堆内存使用量阈值（字节）。 |
-| [JSVM\_HandlerForHeapThreshold](capi-jsvm-types-h.md#jsvm_handlerforheapthreshold) callback | 先前由OH\_JSVM\_SetHeapThresholdCallback注册的回调函数。 |
+| [JSVM\_HandlerForHeapThreshold](capi-jsvm-types-h.md#jsvm_handlerforheapthreshold) callback | 先前由OH\_JSVM\_SetHeapThresholdCallback()注册的回调函数。 |
 | void \*data | 注册期间使用的用户数据。 |
 
 **返回：**
@@ -5189,7 +5189,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_ReleaseScript(JSVM_Env env, JSVM_Script script)
 
 **描述**
 
-释放由 OH\_JSVM\_RetainScript 保留的脚本，释放后应避免对传入 script 的再次使用。
+释放由 OH\_JSVM\_RetainScript() 保留的脚本，释放后应避免对传入 script 的再次使用。
 
 **起始版本：** 12
 
@@ -5323,7 +5323,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_CreateWasmCache(JSVM_Env env,JSVM_Value wasmModu
 
 **描述**
 
-为给定的WebAssembly模块生成缓存。无JIT权限（jitless）时按版本区分：API版本26.0.0起返回JSVM\_OK，但未生成缓存（data为空指针、length为0）。此时不应使用该数据，也无需调用OH\_JSVM\_ReleaseCache释放。API版本26.0.0之前返回JSVM\_JIT\_MODE\_EXPECTED。
+为给定的WebAssembly模块生成缓存。无JIT权限（jitless）时按版本区分：API版本26.0.0起返回JSVM\_OK，但未生成缓存（data为空指针、length为0）。此时不应使用该数据，也无需调用OH\_JSVM\_ReleaseCache()释放。API版本26.0.0之前返回JSVM\_JIT\_MODE\_EXPECTED。
 
 **起始版本：** 12
 
@@ -6033,7 +6033,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_CreateExternalStringLatin1(JSVM_Env env, char* s
 | [JSVM\_Env](capi-jsvm-jsvm-env--8h.md) env | 调用 JSVM-API 的环境。 |
 | char\* str | 指向 ISO-8859-1 编码字符串的指针。 |
 | size\_t length | 字符串的字节长度，如果是空终止字符串可以直接传入 JSVM\_AUTO\_LENGTH。 |
-| [JSVM\_Finalize](capi-jsvm-types-h.md#jsvm_finalize) finalizeCallback | 可选项，是当创建的字符串被 GC 回收时会触发的回调函数。更多细节详见 JSVM\_Finalize 类型说明。 |
+| [JSVM\_Finalize](capi-jsvm-types-h.md#jsvm_finalize) finalizeCallback | 可选项，是当创建的字符串被 GC 回收时会触发的回调函数。更多细节详见 JSVM\_Finalize() 类型说明。 |
 | void\* finalizeHint | 可选项，当字符串被回收时会传递给触发的 finalize callback。 |
 | [JSVM\_Value](capi-jsvm-jsvm-value--8h.md)\* result | 接收创建完成的 JavaScript 外部字符串，表示为 JSVM\_Value 类型。 |
 | bool\* copied | 指示外部字符串是否成功创建的标志，true表示创建外部字符串失败并返回一个原生 JS 字符串，false表示成功。 |
@@ -6063,7 +6063,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_CreateExternalStringUtf16(JSVM_Env env, char16_t
 | [JSVM\_Env](capi-jsvm-jsvm-env--8h.md) env | 调用 JSVM-API 的环境。 |
 | char16\_t\* str | 指向 UTF16-LE 编码字符串的指针。 |
 | size\_t length | 字符串的字节长度，如果是空终止字符串可以直接传入 JSVM\_AUTO\_LENGTH。 |
-| [JSVM\_Finalize](capi-jsvm-types-h.md#jsvm_finalize) finalizeCallback | 可选项，是当创建的字符串被 GC 回收时会触发的回调函数。更多细节详见 JSVM\_Finalize 类型说明。 |
+| [JSVM\_Finalize](capi-jsvm-types-h.md#jsvm_finalize) finalizeCallback | 可选项，是当创建的字符串被 GC 回收时会触发的回调函数。更多细节详见 JSVM\_Finalize() 类型说明。 |
 | void\* finalizeHint | 可选项，当字符串被回收时会传递给触发的 finalize callback。 |
 | [JSVM\_Value](capi-jsvm-jsvm-value--8h.md)\* result | 接收创建完成的 JavaScript 外部字符串，表示为 JSVM\_Value 类型。 |
 | bool\* copied | 指示外部字符串是否成功创建的标志，true表示创建外部字符串失败并返回一个原生 JS 字符串，false表示成功。 |
@@ -6241,7 +6241,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_BackgroundDeserialize(JSVM_VM vm, JSVM_CodeCache
 
 **描述**
 
-在线程池中反序列化 JSVM\_CodeCache，通过 OH\_JSVM\_ReleaseDeserializeResult 接口释放 JSVM\_DeserializeResult。
+在线程池中反序列化 JSVM\_CodeCache，通过 OH\_JSVM\_ReleaseDeserializeResult() 接口释放 JSVM\_DeserializeResult。
 
 **起始版本：** 24
 

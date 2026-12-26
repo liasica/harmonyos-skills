@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: Z序控制
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 基础属性 > Z序控制
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:10+08:00
+scraped_at: 2026-12-27T07:30:28+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:f1f28b7245c653b4dec1ff5df75f8fb30f59da78166e385829b01d81fe1e7ec5
+content_hash: sha256:3a05d38cdb3cb3b03dee777811f34584924a9ffc776b20669fd15ce393b93e4b
 ---
 
 组件的Z序，设置同一容器中兄弟组件的堆叠顺序。
@@ -73,11 +73,11 @@ struct ZIndexExample {
 
 Stack容器内子组件不设置zIndex时，默认按照声明顺序显示，后声明的组件会覆盖在先声明的组件上方。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/PhM_rcC-R3ynyK1uchEEUQ/zh-cn_image_0000002840746551.png?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=3053935573344A8191B00C3F10AC8D4196F5723E30730EF680C1DE5D43411E6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/0T-ktctBT-GDZXtObTNBRw/zh-cn_image_0000002843779447.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F905F6A671D8594938C5DC111079269BC9EF8B5300E318618E7E97D29FB30BD)
 
 Stack容器子组件设置zIndex后的效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/3a8lA9OZRfi7byn6Q5N6Tg/zh-cn_image_0000002840626561.png?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=50B417F6606E2A87C3386E9F1B107B501D02E01BAD7CFC34056F14D4022AA632)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/cpann43gSWqwfdIZBj30Xw/zh-cn_image_0000002815739656.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E0302CB311533A7A04F578D826B2E20ADFC8B073DA12E62E2C9BFEFD8AC1377)
 
 ### 示例2（动态修改zIndex属性）
 
@@ -114,15 +114,15 @@ struct ZIndexExample {
 
 不点击Button修改zIndex值的效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/FAr-rdTuR8ORzXa03-jkgA/zh-cn_image_0000002812586706.png?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=80580D840CF77D14F646C882E067A2E36EC68A0D9E22D3306B217CF145330635)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/7I1bpzOtR5y5os3h3io6cQ/zh-cn_image_0000002815579686.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=F98CE834389230CB14BF196D9C95A5D9A382414EE029D6EC08700C9B610E65F6)
 
 点击Button动态修改zIndex，使Text1和Text2的zIndex相等，因为在点击Button前的层级顺序上根据zIndex进行稳定排序，层级顺序不发生改变。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/li8p0dBGSJqOpuXQjkiBfQ/zh-cn_image_0000002812746712.png?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F59750056C1E197C430E4807B2E652AB9A7C6B54CEF30C48305BA5BC619B8A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/Z3tfXXedQae9MUNVx3i0KA/zh-cn_image_0000002843859429.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=66FC919DC48C7945BFD1497ED22E2590961AA2ADB3E999893EC427D134DDDD81)
 
 点击Button动态修改zIndex，使Text2的zIndex大于Text1，层级顺序发生改变。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/8_70ZgT2QB2vTrHDy386kA/zh-cn_image_0000002840746553.png?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=32DFDC9DD9AAD86487DB5E639DCCF6B0EA54064C325BFAAA335615921B5341AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/GRXTJRFTSmy7bbTi-5lE7w/zh-cn_image_0000002843779449.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3F360203D704414C4A4FDB72DE659162251384B91E0AEB5C9EF4B9FBE96D41E)
 
 ### 示例3（设置不同容器内组件的zIndex属性）
 
@@ -158,4 +158,4 @@ struct ZIndexExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/vWI_fvTnSaemnJ4k2pPBqw/zh-cn_image_0000002840626563.png?HW-CC-KV=V1&HW-CC-Date=20261225T000209Z&HW-CC-Expire=31536000000&HW-CC-Sign=A84CBBE3BA7901F00FF758B8814D320DE5A8D1322D5C8ED8F88F68529AD42166)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/kEpYKlAXSRi9-gTTex7w5g/zh-cn_image_0000002815739658.png?HW-CC-KV=V1&HW-CC-Date=20261226T233028Z&HW-CC-Expire=31536000000&HW-CC-Sign=5783417CE5E5D1715733BAF0ABCA0B61B76ED914E397EA92CE59C1B2113E1BA9)

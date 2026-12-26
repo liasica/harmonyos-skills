@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-member
 title: 查看会员卡
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 会员卡 > 开发场景 > 查看会员卡
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:44+08:00
+scraped_at: 2026-12-27T07:29:11+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:9b24989470345b1f63678f7f726a504f15e709b10fa974d4989aa7b55e71cd5b
+content_hash: sha256:80243509321ee7293ee0a67729063bb509c4ee6e5c4e589a004fe3347f8a6730
 ---
 
 查询已开通会员卡的状态并展示，用户可以点击跳转钱包会员卡详情页，查看和使用更多功能。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/VnZ71i1_S_W9KlV_ekOZAw/zh-cn_image_0000002840746213.png?HW-CC-KV=V1&HW-CC-Date=20261225T000044Z&HW-CC-Expire=31536000000&HW-CC-Sign=459E9744409124126EC9651C4F89A832CBA1756761C91F1D86EE2CA557F0949E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/vf1Vtz3USd-eRwXYT5R9yw/zh-cn_image_0000002843779111.png?HW-CC-KV=V1&HW-CC-Date=20261226T232911Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D9724E9BB0FC22D2EFCA081B2156C3573D9A47F79154C877D4218E292AFF6D9)
 
 ## 客户端开发
 

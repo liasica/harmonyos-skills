@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/knock-share-b
 title: 概述
 breadcrumb: 指南 > 应用服务 > Share Kit（分享服务） > 碰一碰分享 > 手机与手机碰一碰分享 > 概述
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:43+08:00
+scraped_at: 2026-12-27T07:29:10+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:73ea67fe28629f1a0242ca07f8b2fd9cb8f72d2f91823f58c5ff0e3b580e141f
+content_hash: sha256:f7e4cacf8db66847d522eefbebb36cd5d2967df33d52a9669592a2965132df49
 ---
 
 Share Kit推出碰一碰分享，支持用户通过碰一碰发起跨端分享，可实现传输图片、共享Wi-Fi等。
@@ -15,11 +15,11 @@ Share Kit推出碰一碰分享，支持用户通过碰一碰发起跨端分享�
 * 宿主应用进入一个可以分享的界面，比如打开或者选中的一个文件、一条备忘录、一个联系人详情，或个人热点/Wi-Fi等。
 * 宿主应用可以分享多个内容，如选中的多张图片等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/8Y9SXLJJTzCAODceQC9D4g/zh-cn_image_0000002812586320.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000043Z&HW-CC-Expire=31536000000&HW-CC-Sign=091554F8755F2C47E08EF8439B6CAE5AE93EA8FDB9DBF5F66BD045817A23EAEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/eRUSnO5_Q9WTmhIa-vexwA/zh-cn_image_0000002815579302.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232910Z&HW-CC-Expire=31536000000&HW-CC-Sign=29F53861D3530BC6D85919DE31C74DD1441389B8E366A99343A9208160F8E422)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/SmN_NlE8RoGtG4zxlG943A/zh-cn_image_0000002812586326.png?HW-CC-KV=V1&HW-CC-Date=20261225T000043Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5BCC23FAD1E371F32028E44679C36C7D98C099D008F1A8B377CABAC9CCD80EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/8FYnDaRfR329fIwGrpmBtQ/zh-cn_image_0000002815579308.png?HW-CC-KV=V1&HW-CC-Date=20261226T232910Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A6B1EB72EB3C7102281BA963C31AF55849724B4AD26ADBBAD9CDBB1FE0D7A6B)
 
 流程说明：
 
@@ -32,7 +32,7 @@ Share Kit推出碰一碰分享，支持用户通过碰一碰发起跨端分享�
 
 手机应用发起碰一碰分享时，双端设备需要在**亮屏、且解锁**的状态下并且都已开启华为分享服务（系统默认开启），设备顶部轻碰即可触发。如果用户已手动关闭华为分享服务开关，轻碰事件触发时，用户会接收到系统通知提示开启。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/Eb0evJbFRsmOK6gBrPNt0A/zh-cn_image_0000002812746330.png?HW-CC-KV=V1&HW-CC-Date=20261225T000043Z&HW-CC-Expire=31536000000&HW-CC-Sign=221C7DF107E6920EC256751656F7112D362586BB93FF2B0EB528E601E90D9C51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/ypPtHE5IR2ewPxt9bNgL2Q/zh-cn_image_0000002843859051.png?HW-CC-KV=V1&HW-CC-Date=20261226T232910Z&HW-CC-Expire=31536000000&HW-CC-Sign=164D3EB3558E9130A40F10F96C61B7B668DDB8AAFC79D015788360DB53D2AB40)
 
 Share Kit的处理机制：
 

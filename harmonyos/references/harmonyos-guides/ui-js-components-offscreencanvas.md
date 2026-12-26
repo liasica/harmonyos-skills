@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: OffscreenCanvasRenderingContext2D对象
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > Canvas开发指导 > OffscreenCanvasRenderingContext2D对象
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:28+08:00
+scraped_at: 2026-12-27T07:27:53+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:278fafb8855dfbb304f1519fc826df2d8624217ac620879ace8c24e058835659
+content_hash: sha256:ef85ac03070261df829f3388efc4d02b76f93df3666dfd069fe70c8507ddb258
 ---
 
 使用OffscreenCanvas在离屏Canvas画布组件上进行绘制，绘制对象可以是矩形、文本、图片等。 离屏，即GPU在当前缓冲区以外新开辟的一个缓冲区。具体请参考[OffscreenCanvasRenderingContext2D对象](../harmonyos-references/js-offscreencanvasrenderingcontext2d.md)。
@@ -96,7 +96,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/94McVvnAQ6m0TQOfFZPIpA/zh-cn_image_0000002812585054.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=49E95639850B111C60EC6BCFFCF0D074DD6A54942A54EA9A598F0A92A033664E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/0DJeA-PKQuW9uleFCDh1-A/zh-cn_image_0000002843777797.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=00135A2B86709CCCD6839D5647C61724E4A6CBD48CB711BD9FB8AE297014D53B)
 
 ## 判断位置
 
@@ -199,4 +199,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/LTI0UVosRTu1aU9qntWT4A/zh-cn_image_0000002812745056.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=457714BB12C4819F0A10E5E3D3B696AA7E4565B13C06CC6093764C1A88DE8079)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Hw8ntoy-T1ymWAmlhDDjyQ/zh-cn_image_0000002815738008.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=567514933CBEAE9C09CBCF2269EE06DDA46EEB88A7F92FD3D69D910D8D82C85F)

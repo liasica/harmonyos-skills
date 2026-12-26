@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-renderi
 title: ForEach：循环渲染
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式渲染控制 > ForEach：循环渲染
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:20+08:00
+scraped_at: 2026-12-27T07:27:44+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:f155dc2bd5acc5ea3872166b3f83beaf0bfb2e1cad8ab5d7bb2ebb518a7d67e2
+content_hash: sha256:81261a74a09def0166a75bdc909184b70ea3f8413a8b0ffec5c3862890bef8d8
 ---
 
 ForEach接口基于数组循环渲染，需要与容器组件配合使用，且接口返回的组件应当是允许包含在ForEach父容器组件中的子组件。例如，[ListItem](../harmonyos-references/ts-container-listitem.md)组件要求ForEach的父容器组件必须为[List组件](../harmonyos-references/ts-container-list.md)。
@@ -26,7 +26,7 @@ ArkUI框架对于ForEach的键值生成有一套特定的判断规则，这主�
 
 **图1** ForEach键值生成规则
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/74pYeZ8qSrqSLWoGHvsKKg/zh-cn_image_0000002812744424.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=964069E322C2BA6F70922574030B0E03B83733D41F6C9F018FB1910634DB47B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/ZgCH8GK2TVWFlx6bJyBt4w/zh-cn_image_0000002843857147.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=35CE003B6113DB8B062D99F862C3FC83CB5C30DA2FBDC6BFD3E159EDFF426744)
 
 **说明** 
 
@@ -126,7 +126,7 @@ struct ForEachChildItem {
 
 **图2** ForEach数据项不存在相同键值案例首次渲染运行效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/0g5t0uZeTjavMNLZp3C4yg/zh-cn_image_0000002840744269.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=B22469AFDEFC0EDE4F261D47DE181CAB6C2F98C5E6258B1E26CE8489DF98CE86)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/iDgLyfy2ScCtOnZsQcputg/zh-cn_image_0000002843777165.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=C766D168D1845F5C9E79E08A0165DA9DED558FB3CA64FA75848CFAEBDC6B4B3C)
 
 在上述代码中，keyGenerator函数的返回值是item。在ForEach渲染循环时，为数组项依次生成键值one、two和three，并创建对应的ForEachChildItem组件渲染到界面上。
 
@@ -168,7 +168,7 @@ struct SameKeyChildItem {
 
 **图3** ForEach数据源存在相同值案例首次渲染运行效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/YTC5q0afTeqapAyKGHJf1w/zh-cn_image_0000002840624275.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=32E616C37B14EA9909A1B485FE6ABD57E37AA587FCE3B4DD5249E848E5829551)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/7J3X-TR7S5O8keGeZrjMZw/zh-cn_image_0000002815737376.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=6661130C463EDAF2D43D5A5CFE58A2FD83AB8895E865F76B62CEC34ACDC0B9D0)
 
 在该示例中，最终键值生成规则为item。当ForEach遍历数据源simpleList，遍历到索引为1的two时，创建键值为two的组件并记录。当遍历到索引为2的two时，当前项的键值也为two，此时不再创建新的组件。
 
@@ -221,7 +221,7 @@ struct NotFirstRenderChildItem {
 
 **图4** ForEach非首次渲染案例运行效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/v73sYSM8QCCWF2Y4Hi9ILw/zh-cn_image_0000002812584424.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF23A56180CB927A6A55074A138769F362FF89E4EA8AEF7A231BF8EFE1F3A69B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/iWhlG_cKR_eg4siPykTJ8w/zh-cn_image_0000002815577406.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=417E5616142B9D6C58BBF17499FD569E056B1D3A94A9D5037EAE3973E9F5AB4B)
 
 从本例可以看出[@State](arkts-state.md)能够监听到简单数据类型数组simpleList数组项的变化。
 
@@ -295,7 +295,7 @@ struct ArticleSkeletonView {
 
 **图5** 骨架屏运行效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/qRFSRdVlSRqB3bbICQ3hrA/zh-cn_image_0000002812744426.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5D8492978838D7732E0CF9664F09841C3FE55BF5F8BD8211D0A131CC964DCFF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/gC30yh8TQPugJWJxz8LFog/zh-cn_image_0000002843857149.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=840441B942FE54CA9D6656E1348F0ADB949267198F97F0E1D606857CF150F659)
 
 在本示例中，采用数据项item作为键值生成规则，由于数据源simpleList的数组项各不相同，因此能够保证键值的唯一性。
 
@@ -403,7 +403,7 @@ struct ArticleCardChangeSource {
 
 **图6** 数据源数组项变化案例运行效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/EjzGOr8xSqi5m5cHud3yTQ/zh-cn_image_0000002840744271.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCCD4307909F079040E8F305C45CA83954F271869F3F8CAF382BB6727F265E6B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/mM3sXxB3SyqVyuCESGJPsA/zh-cn_image_0000002843777167.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=71F42CCF5FF0B36DB54AF315649D6841D57EE1BCC5808B232D61612B5BEEC657)
 
 在本示例中，ArticleCardChangeSource组件作为ArticleListViewChangeSource组件的子组件，通过[@Prop](arkts-prop.md)装饰器接收一个ArticleChangeSource对象，用于渲染文章卡片。
 
@@ -517,7 +517,7 @@ struct ArticleCardChangeChild {
 
 **图7** 数据源数组项子属性变化案例运行效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/3TdknOipRCGxBNMe5PzPrg/zh-cn_image_0000002840624277.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CD15302A15B87EA231D3E8DC5039BD578A60C6F59E69C47D05EF43F0BDFACAE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/rTrUAyNBSqOVPuFIGkMlKw/zh-cn_image_0000002815737378.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=41D26144C28B9D7F32739783261C3A35C9F88AE27CC3BF64DC75E1E968E90380)
 
 在本示例中，ArticleChangeChild类被@Observed装饰器修饰。父组件ArticleListChangeView传入ArticleChangeChild对象实例给子组件ArticleCardChangeChild，子组件使用@ObjectLink装饰器接收该实例。
 
@@ -578,13 +578,13 @@ struct ForEachSort {
 
 **图8** ForEach拖拽排序效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/qnFsPVzVTy28c0SG0-YU3A/zh-cn_image_0000002812584426.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FE7B2F726C8EB448AA006C158B29A25EC63E8915C21E2D27E3FBD5091DF4DDC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/sfPxHMXvRKyt6loBW0CjPg/zh-cn_image_0000002815577408.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C32AC5B4BFD40F6A9F21766E80E4C686A7D5FB3BC5FA2D512BD3B5106F9F443)
 
 注释掉onMove事件调用中的两行代码，点击Add one item触发渲染后的效果如下图所示。
 
 **图9** ForEach拖拽排序效果在重新渲染后没有保留
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/H58SIrn9ToG1IiKzx78wUw/zh-cn_image_0000002812744428.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=4591690EC87A747D7C769FBA8B5493AC83E037D827053516F67BE186FAE39F15)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/PoJavcYCQZq-ihllSlfMYA/zh-cn_image_0000002843857151.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=99318FF6079DBC1AD88FFCAB87BA885F12F1A8E49746609BE2D251B17E63D9B4)
 
 ## 使用建议
 
@@ -645,7 +645,7 @@ struct ForEachAbnormalChildItem {
 
 **图10** 渲染结果非预期运行效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/F68GU_W_Qz-_QHh2bjfNwg/zh-cn_image_0000002840744273.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=B781C7F49DD44B7115006DBD8FB45672FC63AFE45BBF63FAA6A9B05F75AA9EB5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/tBnCFc5KQNWweoxM-WxoZg/zh-cn_image_0000002843777169.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB3AACDF9C7E55F9ACC970EA491B8ABA606D3D86C1C9E06E0DFAC8BC249C9223)
 
 ForEach在首次渲染时，创建的键值依次为"0"、"1"、"2"。
 
@@ -709,13 +709,13 @@ struct ReducedChildItem {
 
 **图11** 渲染性能降低案例运行效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/vgUAQC-QTBah3LH3mkz7MA/zh-cn_image_0000002840624279.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF2468F1BB05C11067D8A722688FC5200622EA0247C712E6B0D8141E0574BBAE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/L5VnOvEjRmKJPo58vWKpVA/zh-cn_image_0000002815737380.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E95134883349098DA1EA83FB9216BA269EF928C42295C8C89E752C7B9CEE772)
 
 点击“Insert Item After First Item”文本组件后，DevEco Studio的日志打印结果如下所示。
 
 **图12** 渲染性能降低案例日志打印图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/tjldzpIIRlaEP_PevfkVtA/zh-cn_image_0000002812584428.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC8F50FFDBFECCD324518B7A9B13E7B711F6E5F90082074108FE32A38133ABBC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/vKmLwjp7T_ilm8NCGKYyPA/zh-cn_image_0000002815577410.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AEFDAF711363188C37C7C113CC76A86FF39C0ADD198445AC84D09332D766DD5)
 
 插入新项后，ForEach为new item、 two、 three三个数组项创建了对应的ReducedChildItem组件，并执行了组件的[aboutToAppear()](../harmonyos-references/ts-custom-component-lifecycle.md#abouttoappear)生命周期函数。这是因为：
 
@@ -858,7 +858,7 @@ struct ArticleCardChangeData {
 
 **图13** 数据变化不渲染
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/oAZe66lHT32IJemHFWdQfQ/zh-cn_image_0000002812744430.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=19498F3813AD02C6B798C138E36488D948A5D6CB257618DAF2093F38BEDACFE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/fnfTow3YRv6JaUcNhneWDQ/zh-cn_image_0000002843857153.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0FBCEAFABFB30E96110D78F474325F9CFDC95F27DC78BF425FE8C044492EEAA)
 
 ### 非必要内存消耗
 
@@ -913,11 +913,11 @@ struct NonNecessaryMemory {
 
 **图14** 使用默认键值生成函数下的内存占用
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/gEG2VbVyQOmTJwGLDBuV2Q/zh-cn_image_0000002840744275.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=3641B286FF120707527A3F8B913265A8A26BF60644364775779EFA147A693B2E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/TriX98_WQU6XtYkUAzHcBQ/zh-cn_image_0000002843777171.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD9AA8C7BCF9BD5D8CE3A9DAC8D587C016973ABAC45F2734109EF9AADBADFCC4)
 
 **图15** 自定义键值生成函数下的内存占用
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/MzkLQZNfSYK_wz3sdC_g4A/zh-cn_image_0000002840624281.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DAD03C0D88CD6B32EE405DE2B9F3FDF847DCCBE8BA388B64F463A96D9A29E4E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/iP96LZFcQaqTxD4eGd9FtQ/zh-cn_image_0000002815737382.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=47B9D16DDEA38833633EA7D98E916EE1D0F5833C7DA58C378E0DB1AD1FBA9DEA)
 
 ### 键值生成失败
 
@@ -971,7 +971,7 @@ struct GenerationKeyChildItem {
 
 **图16** 键值生成失败
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/9ATP0045S2aKW0niXBLtdA/zh-cn_image_0000002812584430.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=146ACE17604C2D37C52E7614492A4A67F5F2C6FA4F568C31F344E30316408377)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/L1vxQ65YTcaR4gwT8xYu1g/zh-cn_image_0000002815577412.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=B002093AEECCA8EB543BCB27859C1D9C21F3344082642A20027457F3E2B553AE)
 
 使用默认的键值生成函数，应用发生jscrash：
 

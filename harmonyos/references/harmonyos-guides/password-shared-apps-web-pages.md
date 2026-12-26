@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/password-shar
 title: 应用与网页共用账号密码
 breadcrumb: 指南 > 系统 > 安全 > 密码自动填充服务 > 应用与网页共用账号密码
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:39+08:00
+scraped_at: 2026-12-27T07:28:04+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:0135b2c1f5d9bee634c4d4cb024416d86a290943a4dee22ecdd638f7c0ebb5be
+content_hash: sha256:d6a897799055832d4ca3e2638190d3b04a6c3561aab9bc5514114c8b7883e36f
 ---
 
 ## 简介
@@ -16,7 +16,7 @@ content_hash: sha256:0135b2c1f5d9bee634c4d4cb024416d86a290943a4dee22ecdd638f7c0e
 
 同时，选择密码时也会将关联网站/应用的密码展示为推荐密码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/yeMEz3AXROum3i3ShCvyaw/zh-cn_image_0000002840745203.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4751CF518801E61BBCB8D0662BA314A0B33C1C436E28FDDA70AEEA457571662)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/peYAboD3QciKplaLicSmTg/zh-cn_image_0000002815578340.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FCC8E62CEA155CB8D999A440F7B1CC3300C4112A986153F05622DE416DBFDD6)
 
 ## 适用场景
 
@@ -24,7 +24,7 @@ content_hash: sha256:0135b2c1f5d9bee634c4d4cb024416d86a290943a4dee22ecdd638f7c0e
 
 ## 接入方式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Sf6XMi0NT_Ghz2aQICyFMw/zh-cn_image_0000002840625213.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9137BDEAC77E2E05FAE091E81BFB37065C1180BF1ADC8D8E99580FF1F087F63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/gFG_WtU-Tc2OlN9EZMPCQQ/zh-cn_image_0000002843858083.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D6F176F7CDFD9388C9F2B9BB6F8584645BE1981E3B4244C2B77A2814E102783)
 
 应用及网页接入App Linking后绑定关联关系，密码保险箱将基于这个关系完成识别。
 

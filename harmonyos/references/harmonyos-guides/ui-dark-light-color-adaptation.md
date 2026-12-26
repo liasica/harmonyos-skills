@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-dark-light
 title: 应用深浅色适配
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 主题设置 > 应用深浅色适配
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:25+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f08be57487948a3138bee0d7bbaf2f7fea95028ac6fa08a7a0755536c20fb214
+scraped_at: 2026-12-27T07:27:50+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:8d3f6796dbbae84a89face9798de6d522f3ac951f4989494adde36dcd9815304
 ---
 
 ## 概述
@@ -26,7 +26,7 @@ content_hash: sha256:f08be57487948a3138bee0d7bbaf2f7fea95028ac6fa08a7a0755536c20
 
      图1 resources目录结构示意
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/B4F3-JoGTLucCIkuLSWZBw/zh-cn_image_0000002840744793.png?HW-CC-KV=V1&HW-CC-Date=20261224T235925Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B5998755B99CAADB7FB28996CA96445E34B391F580C9150364344D49A76032F)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/e6ivYOOZR3KWfW4hmdLolw/zh-cn_image_0000002815577930.png?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=26C4A7279D872456520A97D82AD2D39EF5CDF65A8A486BC2E5EE2A7AD13ADA38)
 
      例如，开发者可在这两个color.json中定义同名配色定义并赋予不同的色值。
 
@@ -195,7 +195,7 @@ onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
    * 如果应用工程dark目录下有深色资源，则系统组件在深色模式下会自动切换成为深色。
    * 如果应用工程dark目录下没有任何深色资源，则系统组件在深色模式下仍会保持浅色体验。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/H_vOw5YYQIaZ15lrsR571g/zh-cn_image_0000002840624801.png?HW-CC-KV=V1&HW-CC-Date=20261224T235925Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADF0BC8FC527EE546F66E22BB10D710CC0F5A26DAD11E3D2ED6E4DDCDCB7B512)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/_cjkDHfFS3WLfLcl6iCOEg/zh-cn_image_0000002843857673.png?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=093FC544608DFC147FDEC1CADDADDC825F3BFDFCC08F2BBDC1950591E1C222BC)
 
 如果应用全部都是由系统组件/系统颜色开发，且想要跟随系统切换深浅色模式时，请参考以下示例修改代码来保证应用体验。
 
@@ -266,145 +266,149 @@ onCreate(): void {
 
    开启深浅色切换优化选项后，深浅色切换不会全量重新执行前端代码和属性设置，仅会更新、重绘必要的属性，如果开发者之前在属性设置中通过函数适配深浅色更新将不会生效，这种情况需要开启优化流程前进行正确适配，可参考[深浅色模式的使用建议与注意事项](ui-dark-light-color-adaptation.md#深浅色模式的使用建议与注意事项)进行适配。以下是三个典型的适配场景：
 
-* 根据实时读取的深浅色模式返回不同资源值。
+   * 根据实时读取的深浅色模式返回不同资源值。
 
-  开启深浅色切换优化选项后，可以采用AbilityStage的监听回调[onConfigurationUpdate](../harmonyos-references/js-apis-app-ability-abilitystage.md#onconfigurationupdate)或Ability的监听回调[onConfigurationUpdate](../harmonyos-references/js-apis-app-ability-ability.md#abilityonconfigurationupdate)方式，主动监听系统深浅色模式变化，更新对应文本的文字颜色，示例代码如下：
+     开启深浅色切换优化选项后，可以采用AbilityStage的监听回调[onConfigurationUpdate](../harmonyos-references/js-apis-app-ability-abilitystage.md#onconfigurationupdate)或Ability的监听回调[onConfigurationUpdate](../harmonyos-references/js-apis-app-ability-ability.md#abilityonconfigurationupdate)方式，主动监听系统深浅色模式变化，更新对应文本的文字颜色，示例代码如下：
 
-  ```ts
-  // EntryAbility.ets
-  import { Configuration, UIAbility } from '@kit.AbilityKit';
+     **说明** 
 
-  export default class EntryAbility extends UIAbility {
+     使用setColorMode()手动设置深浅色的情况下，将不会收到onConfigurationUpdate()回调。
 
-    onConfigurationUpdate(newConfig: Configuration): void {
-      AppStorage.setOrCreate('colorMode', newConfig.colorMode);
-    }
-  }
-  ```
+     ```typescript
+     onConfigurationUpdate(newConfig: Configuration): void {
+       AppStorage.setOrCreate('currentColorMode', newConfig.colorMode);
+       hilog.info(0x0000, 'testTag', 'the newConfig.colorMode is %{public}s', JSON.stringify(AppStorage.get('currentColorMode')) ?? '');
+     }
+     ```
 
-  ```ts
-  // Index.ets
-  import { ConfigurationConstant } from '@kit.AbilityKit';
+     ```typescript
+     import { ConfigurationConstant } from '@kit.AbilityKit';
 
-  @Entry
-  @Component
-  struct MainPage {
-    @StorageLink('colorMode') @Watch('colorModeChange') colorMode: ConfigurationConstant.ColorMode = ConfigurationConstant.ColorMode.COLOR_MODE_NOT_SET;
-    @State textColor: Resource = $r("app.color.color_light");
+     @Entry
+     @Component
+     struct MainPage {
+       @StorageLink('currentColorMode') @Watch('colorModeChange') currentColorMode: ConfigurationConstant.ColorMode = ConfigurationConstant.ColorMode.COLOR_MODE_NOT_SET;
+       @State textColor: Resource = $r('app.color.color_light');
 
-    colorModeChange() {
-      if (this.colorMode === ConfigurationConstant.ColorMode.COLOR_MODE_LIGHT) {
-        this.textColor = $r("app.color.color_light")
-      } else {
-        this.textColor = $r("app.color.color_night")
-      }
-    }
+       colorModeChange() {
+         if (this.currentColorMode === ConfigurationConstant.ColorMode.COLOR_MODE_LIGHT) {
+           this.textColor = $r('app.color.color_light')
+         } else {
+           this.textColor = $r('app.color.color_night')
+         }
+       }
 
-    build() {
-      Column() {
-        Text('fontColor')
-          .fontColor(this.textColor)
-      }
-    }
-  }
-  ```
-* 根据判断自定义主题模式返回不同资源值。
+       build() {
+         Column() {
+           Text('fontColor')
+             .fontColor(this.textColor)
+         }
+       }
+     }
+     ```
+   * 根据判断自定义主题模式返回不同资源值。
 
-  开启深浅色切换优化选项后，需要将Text中文本内容和文本颜色与状态变量进行绑定，在接收到深浅色切换事件后通过状态变量更新实现组件属性的更新，示例代码如下：
+     开启深浅色切换优化选项后，需要将Text中文本内容和文本颜色与状态变量进行绑定，在接收到深浅色切换事件后通过状态变量更新实现组件属性的更新，示例代码如下：
 
-  ```ts
-  // ResourceTheme.ets
-  export enum ThemeMode {
-    mode1 = 0,
-    mode2
-  }
+     **说明** 
 
-  export class ResourceTheme {
-    fontColor: ResourceColor = this.getColor();
-    themeMode: ThemeMode = ThemeMode.mode1;
+     使用setColorMode()手动设置深浅色的情况下，将不会收到onConfigurationUpdate()回调。
 
-    setThemeMode(mode: ThemeMode) {
-      this.themeMode = mode
-    }
-    getThemeMode(): ThemeMode {
-      return this.themeMode
-    }
-    getColor(): ResourceColor {
-      if (this.themeMode === ThemeMode.mode1) {
-        return $r("app.color.color_light")
-      } else {
-        return $r("app.color.color_night")
-      }
-    }
-  }
-  ```
+     ```typescript
+     export enum ThemeMode {
+       mode1 = 0,
+       mode2
+     }
 
-  ```ts
-  // Index.ets
-  import { ConfigurationConstant } from '@kit.AbilityKit';
-  import { ResourceTheme, ThemeMode } from './ResourceTheme';
+     export class ResourceTheme {
+       public themeMode: ThemeMode = ThemeMode.mode1;
+       public fontColor: ResourceColor = this.getColor();
 
-  @Entry
-  @Component
-  struct MainPage {
-    @StorageLink('colorMode') @Watch('colorModeChange') colorMode: ConfigurationConstant.ColorMode = ConfigurationConstant.ColorMode.COLOR_MODE_NOT_SET;
-    resourceTheme = new ResourceTheme();
-    @State textColor: ResourceColor = this.resourceTheme.getColor();
-    @State textContent: string = this.resourceTheme.getThemeMode().toString();
+       setThemeMode(mode: ThemeMode) {
+         this.themeMode = mode
+         this.fontColor = this.getColor()
+       }
+       getThemeMode(): ThemeMode {
+         return this.themeMode
+       }
+       getColor(): ResourceColor {
+         if (this.themeMode === ThemeMode.mode1) {
+           return $r('app.color.color_light')
+         } else {
+           return $r('app.color.color_night')
+         }
+       }
+     }
+     ```
 
-    colorModeChange() {
-      if (this.colorMode === ConfigurationConstant.ColorMode.COLOR_MODE_LIGHT) {
-        this.resourceTheme.setThemeMode(ThemeMode.mode1)
-      } else {
-        this.resourceTheme.setThemeMode(ThemeMode.mode2)
-      }
-      this.textContent = this.resourceTheme.getThemeMode().toString()
-      this.textColor = this.resourceTheme.getColor()
-    }
+     ```typescript
+     import { ConfigurationConstant } from '@kit.AbilityKit';
+     import { ResourceTheme, ThemeMode } from './ResourceTheme';
 
-    build() {
-      Column() {
-        Text('ThemeMode is ' + this.textContent)
-          .fontColor(this.textColor)
-      }
-    }
-  }
-  ```
-* 根据读取的成员变量值返回不同资源值。
+     @Entry
+     @Component
+     struct MainPage {
+       @StorageLink('currentColorMode') @Watch('colorModeChange') currentColorMode: ConfigurationConstant.ColorMode = ConfigurationConstant.ColorMode.COLOR_MODE_NOT_SET;
+       resourceTheme = new ResourceTheme();
+       @State textColor: ResourceColor = this.resourceTheme.getColor();
+       @State textContent: string = this.resourceTheme.getThemeMode().toString();
 
-  开启深浅色切换优化选项后，需要将文本文字颜色属性与状态变量绑定。在深浅色切换时通过回调函数更新状态变量，从而实现仅在下一次深浅色切换时发生属性更新的效果，示例代码如下：
+       colorModeChange() {
+         if (this.currentColorMode === ConfigurationConstant.ColorMode.COLOR_MODE_LIGHT) {
+           this.resourceTheme.setThemeMode(ThemeMode.mode1)
+         } else {
+           this.resourceTheme.setThemeMode(ThemeMode.mode2)
+         }
+         this.textContent = this.resourceTheme.getThemeMode().toString()
+         this.textColor = this.resourceTheme.getColor()
+       }
 
-  ```ts
-  // Index.ets
-  import { ConfigurationConstant } from '@kit.AbilityKit';
+       build() {
+         Column() {
+           Text('ThemeMode is ' + this.textContent)
+             .fontColor(this.textColor)
+         }
+       }
+     }
+     ```
+   * 根据读取的成员变量值返回不同资源值。
 
-  @Entry
-  @Component
-  struct MainPage {
-    mode: number = 0;
-    @StorageLink('colorMode') @Watch('colorModeChange') colorMode: ConfigurationConstant.ColorMode = ConfigurationConstant.ColorMode.COLOR_MODE_NOT_SET;
-    @State textColor: Resource = $r("app.color.color_light");
+     开启深浅色切换优化选项后，需要将文本文字颜色属性与状态变量绑定。在深浅色切换时通过回调函数更新状态变量，从而实现仅在下一次深浅色切换时发生属性更新的效果，示例代码如下：
 
-    colorModeChange() {
-      if (this.mode % 2 === 0) {
-        this.textColor = $r("app.color.color_light")
-      } else {
-        this.textColor = $r("app.color.color_night")
-      }
-    }
+     **说明** 
 
-    build() {
-      Column() {
-        Button('change mode')
-          .onClick((event: ClickEvent) => {
-            this.mode++
-          })
-        Text('fontColor')
-          .fontColor(this.textColor)
-      }
-    }
-  }
-  ```
+     使用setColorMode()手动设置深浅色的情况下，将不会收到onConfigurationUpdate()回调。
+
+     ```typescript
+     import { ConfigurationConstant } from '@kit.AbilityKit';
+
+     @Entry
+     @Component
+     struct MainPage {
+       mode: number = 0;
+       @StorageLink('currentColorMode') @Watch('colorModeChange') currentColorMode: ConfigurationConstant.ColorMode = ConfigurationConstant.ColorMode.COLOR_MODE_NOT_SET;
+       @State textColor: Resource = $r('app.color.color_light');
+
+       colorModeChange() {
+         if (this.mode % 2 === 0) {
+           this.textColor = $r('app.color.color_light')
+         } else {
+           this.textColor = $r('app.color.color_night')
+         }
+       }
+
+       build() {
+         Column() {
+           Button('change mode')
+             .onClick((event: ClickEvent) => {
+               this.mode++
+             })
+           Text('fontColor')
+             .fontColor(this.textColor)
+         }
+       }
+     }
+     ```
 
 ## 利用反色能力快速适配深色模式
 

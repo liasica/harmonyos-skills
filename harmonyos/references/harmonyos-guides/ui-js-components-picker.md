@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: picker开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 基础组件 > picker开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:28+08:00
+scraped_at: 2026-12-27T07:27:52+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:ef4014b2db68b66611be5bb48d95e6b429a54cfa1b760a50794e729e94b7f788
+content_hash: sha256:c1e5ac9b3e6926fce7df83d539211a7371ccd4b7206002a41d51829d0b1e8c2a
 ---
 
 picker是滑动选择器组件，类型支持普通选择器、日期选择器、时间选择器、时间日期选择器和多列文本选择器。具体用法请参考[picker](../harmonyos-references/js-components-basic-picker.md)。
@@ -33,7 +33,7 @@ picker是滑动选择器组件，类型支持普通选择器、日期选择器�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/lYhw40dTT1GUVVLFnTFxgg/zh-cn_image_0000002840624877.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=75EBA64E845EEDC364D1E5BC4AAE313A93E35F51E097B6D4A9673646872FB0D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/pkghPmIfR4KBVNMxYJvVJQ/zh-cn_image_0000002843857749.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=098537DCBC2B4B1F690FAFB7B25D09429709742F06F173EC9EB03B951DB7E77E)
 
 ## 设置picker类型
 
@@ -73,7 +73,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/7tO9p_gWT3eOIfUdoRnrqg/zh-cn_image_0000002812585024.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=3274141EFC13C6E6519094C8098A18F1439E72A36D263048CAB39C698C1EE081)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Y7tPdSsqShyB1fQPllozxw/zh-cn_image_0000002843777767.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA328D9E414412B864F6EDA868F9CD86F4204D14B905547A6849AC530AD0F118)
 
 **说明** 
 
@@ -108,7 +108,7 @@ picker组件的hours属性用于设置时间显示格式，支持12小时制和2
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/tkzKafaXSsiPUVsOS0U1vw/zh-cn_image_0000002812745026.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=B547B9D851600D8C1ADC16E79E9D7643327D7DEA09277A8FCC5C5D8F401C7997)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/UkvjhsHUQtWIJVgVppVBuA/zh-cn_image_0000002815737978.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=970A40270F093DFC39252983ED84EDD4D9D7C766450E82F4CD42CC3D76E446CD)
 
 **说明** 
 
@@ -165,7 +165,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/qLY29SzqSgqOs6TTmPME9Q/zh-cn_image_0000002840744871.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0C05A2A4CAE70C0C98EF0C647ACA3A01000E565D3102F113500CD82BD6650F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/K4scGJA8SRmKJKWS6Ghlsg/zh-cn_image_0000002815578008.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C99E0D635118A864ADAC2A64A0F2A449FAFE2AE44CD4781592E3ADA11454704)
 
 ## 场景示例
 
@@ -292,4 +292,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/lU3Ha8ROQ0qaK4S6jUIcgw/zh-cn_image_0000002840624879.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC37EC708010FF6C8AADF674C694C7D268E8270803FB7894D8AB632800B52C68)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/N3WYXZ6VTMe2u_VL-etcEA/zh-cn_image_0000002843857751.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=17608E580B8D354A2BCEBA693C087F78F77B0917D82BA6F50AC30EEA4E89C84E)

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-packer-
 title: 使用Image_NativeModule完成多图对象编码
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(C/C++) > 图片编码 > 使用Image_NativeModule完成多图对象编码
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:15+08:00
-doc_updated_at: 2026-12-18
+scraped_at: 2026-12-27T07:28:38+08:00
+doc_updated_at: 2026-12-26
 content_hash: sha256:f9c4f80abe58fc20bb745ac7c36c18147b685cc51f140d082d91f04d075da4d8
 ---
 

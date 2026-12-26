@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 涉诈剧本检测
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 业务风险检测 > 涉诈剧本检测
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:44+08:00
+scraped_at: 2026-12-27T07:28:10+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:48e0f78ef34ca91495ef9de917c825ec39468ea7d46c537430cc14742aa63dcb
+content_hash: sha256:0caed72a4b5fd87593c050543599ee70615da688bb82e8cf9c65b9f972c971c8
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:48e0f78ef34ca91495ef9de917c825ec39468ea7d46c537430cc14742aa
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/oQkTvr3iRGisf3Rav7VgFg/zh-cn_image_0000002840745241.png?HW-CC-KV=V1&HW-CC-Date=20261224T235944Z&HW-CC-Expire=31536000000&HW-CC-Sign=E859F2360E28D91767D3701B3933948FC7C8B99261803B896F940432AAAA451B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/aAk4RbTbTxC5hJ6Nq7yVSw/zh-cn_image_0000002815578378.png?HW-CC-KV=V1&HW-CC-Date=20261226T232810Z&HW-CC-Expire=31536000000&HW-CC-Sign=93BA130D63FB6A0B0FF8C733EBB27479F266A4003B668654944C155A9A11A0CE)
 
 **流程说明：**
 

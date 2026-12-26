@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-develop
 title: 开发应用沉浸式效果
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 组件布局 > 开发应用沉浸式效果
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:20+08:00
+scraped_at: 2026-12-27T07:27:45+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:08df215caf8e65c43983b53d7d814ee65aa36e99e5b4421c92d71dea5fc9d4a8
+content_hash: sha256:f72905a923d02205a1455d988a2b7619613ebd7ccc474d03b6d94e68b8241a00
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:08df215caf8e65c43983b53d7d814ee65aa36e99e5b4421c92d71dea5fc
 
 **图1** 界面元素示意图（此处以导航区域表现为导航条为例给出示意）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/wb-qU30qTQKLukm-wrV8zw/zh-cn_image_0000002840744409.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=54818BE7F6E14F1CF5C97EFD9D5CA35FC465B96BED6A2CFC4FFBCF0BF9F03F20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/PKn9bQYdQ6Kn6JJbrTsjbA/zh-cn_image_0000002815577546.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9DDB03FF13F3AEAB8729E08AADDB1CB3D75D512E7F949BE30C8F07A9B1991EF)
 
 开发应用沉浸式效果主要要考虑如下几个设计要素：
 
@@ -157,17 +157,17 @@ content_hash: sha256:08df215caf8e65c43983b53d7d814ee65aa36e99e5b4421c92d71dea5fc
 
    **图2** 布局避让状态栏和导航区域（此处以导航区域表现为导航条为例给出示意）
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/FsTb-uy1Q1KiALLYKqbkKA/zh-cn_image_0000002840624415.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DF2855D75EA0F16D8F48B20110A68BF0812AB4C049FC151DD7C6724878298FD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/rJMZzPooRcyMSSLliV6Otg/zh-cn_image_0000002843857289.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3E21B50E774F9C464DF9178A9E67F9137C51890B12FDAF9C086AE430AC0DA52)
 
    **图3** 布局未避让状态栏和导航区域，UI元素重叠（此处以导航区域表现为导航条为例给出示意）
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/SmXDGDpBRjuX-rwtOv5JOA/zh-cn_image_0000002812584564.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=49D60E84F751287DB4A6F325613484B824B77999EC40D6732FE7259F79ADAC9A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/_N5eoAepR0q2vU0ahpk7Vw/zh-cn_image_0000002843777307.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD482AD839BB1DCC9C31CB5BEAE3235A1DD847594589E9B170686D2E7DF5EFE1)
 
 ### 应用扩展布局，隐藏避让区
 
 此场景下状态栏和导航区域需要隐藏，适用于游戏、电影等应用场景。用户可以通过从底部上滑唤出导航条或三键导航。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/gAL6dcBVRqKPWSgoCxuXLA/zh-cn_image_0000002812744566.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAC01384BFA88E94987E64A03008C5841500C0AD1AFB28FFE812D580096A45CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/TMwFkjKERqSl6D2UGDYcfQ/zh-cn_image_0000002815737518.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=222E9986A8DD5593FE112D0DC561203EAFDED26052C0B8F448CDA8CDFA345185)
 
 1. 调用setWindowLayoutFullScreen()接口设置窗口全屏。
 
@@ -268,7 +268,7 @@ content_hash: sha256:08df215caf8e65c43983b53d7d814ee65aa36e99e5b4421c92d71dea5fc
 
 **图4** 界面元素自动避让状态栏和导航区域示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/QCEv41-ERFei9dOPUvg9vg/zh-cn_image_0000002840744411.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=35F89091E9B423F60A00354E44DB9B2A8BC404022B0C61D0F41CE0B9C86A1D27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/3PnLlo1FT3aSi9zER-Nt7A/zh-cn_image_0000002815577548.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=311B17C999680ACF2786C7FBBB266FA53A1C180FB79243920846EBA92CE914A0)
 
 针对状态栏和导航区域颜色与界面元素颜色不匹配问题，可以通过如下两种方式实现沉浸式效果：
 
@@ -335,7 +335,7 @@ content_hash: sha256:08df215caf8e65c43983b53d7d814ee65aa36e99e5b4421c92d71dea5fc
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/-pJWwDhsSLGpFsCuLxzSCg/zh-cn_image_0000002840624417.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFC634051AD4D033009D152363A25BA45F4C5ECA98A42C9BB4BF93C158BDD4AE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/OKUz5fUrSmW9XR-p9c58dg/zh-cn_image_0000002843857291.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B5D2BFEAB383FD1B3983477D729056DE88868A4E728C13AEE177D2291417F4D)
 * 状态栏和导航区域颜色不同时，可以使用[expandSafeArea](../harmonyos-references/ts-universal-attributes-expand-safe-area.md#expandsafearea)属性扩展安全区域属性进行调整。
 
   ```ts
@@ -381,7 +381,7 @@ content_hash: sha256:08df215caf8e65c43983b53d7d814ee65aa36e99e5b4421c92d71dea5fc
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/xMZFz7z3ThCSITrYSetV_w/zh-cn_image_0000002812584566.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FB114610B05C318C16E79A93109C0A71F0D64C2F86CB84589C98DB5D3C4829C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/UTBVVK5nSu--X6xgwCPK-Q/zh-cn_image_0000002843777309.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=524689EE591487D0AC719F959DA9CF3F5DDE32156BCDA1136AA38299DDE42264)
 
 ### 扩展安全区域属性原理
 
@@ -395,7 +395,7 @@ content_hash: sha256:08df215caf8e65c43983b53d7d814ee65aa36e99e5b4421c92d71dea5fc
 
   + safeAreaPadding位于原有的padding内侧。容器自外向内各层分别为border、padding、safeAreaPadding、内容区。当border和padding确定后，若容器可用空间不足以满足safeAreaPadding的设置，则优先分配给左侧和上侧safeAreaPadding、其次分配给右侧和下侧safeAreaPadding。safeAreaPadding实际尺寸确定后，余下空间为内容区。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/8hRLtoO-TTK3UhFdtcDPSQ/zh-cn_image_0000002812744568.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=875CB01DBCB82CA5B9593767DDD204370AC2F5A1E5BB854ED3C2DA7315118A65)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/OH1AXcB5Qq2a3MXJ15Esnw/zh-cn_image_0000002815737520.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=A44B7A346CF79CBBEDF028BEF572538BCCEA962F2F9D2498C0F04BE5CC2079A7)
   + 系统组件如Navigation、List、Scroll、Tabs等可以利用外层或容器自身safeAreaPadding实现扩大裁剪范围等能力。
 
 ### 背景图和视频场景
@@ -421,7 +421,7 @@ struct SafeAreaExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/sP1IKUYjQ4O7g_sr62HV0w/zh-cn_image_0000002840744413.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=97861EB96BCC5C565110E6752A04937B3C7E53EDB87F31B5586B3E0ACCAFBB8F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/-erVE5YPR8-YHzNfmG0uWA/zh-cn_image_0000002815577550.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2B5140CE3BF0AF11ABC346BD5DF3F922CC74FCBF2205477A1071399D7B84F6F)
 
 ### 滚动类场景
 
@@ -458,7 +458,7 @@ struct SafeAreaExample1 {
 
    **图5** 滚动类容器设置expandSafeArea属性实现沉浸式效果
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/cFOo6mgOSLCVvoYA9RVv1g/zh-cn_image_0000002840624419.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB7CDFD1BBBACD79A62338B714838439C87D04413302BCDE015E64D4FA6F8701)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/yc-ApRQBQpab9fn7Jbp6MA/zh-cn_image_0000002843857293.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=151A87A040FD61A0190AED8A53A95634A3B63B2E4AE2DB111E7AA0365A97285F)
 2. 设置父组件滚动容器和子组件相同的背景色，设置滚动容器的内容裁剪属性clipContent(ContentClipMode.SAFE\_AREA)，将内容层裁剪区域扩展至避让区。
 
    ```ts
@@ -489,13 +489,13 @@ struct SafeAreaExample1 {
 
 **图6** 滚动类容器设置clipContent属性实现沉浸式效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/2Presm23SXOj4YOct-GImw/zh-cn_image_0000002812584568.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=240A436972C8188DBAEE5EC89ECBEA0D8C1D428C26C6BC263085C42FAEA3EBFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/HE6FOkJHQrmLmKKTU5ic9A/zh-cn_image_0000002843777311.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=20C5CF448F8267FAA2D907D2E801FA94ACAF9515AE7085E6D96F04D5C7556FCB)
 
 ### 底部页签场景
 
 要求页签背景色能够延伸到导航区域（此处以导航区域表现为导航条为例给出示意），但页签内部可操作元素需要在导航区域之上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/GJq3nn-3RH-MByN7IzlzTQ/zh-cn_image_0000002812744570.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F5DAB1F7D83A26A1C1F16E087D37A73E41B062FBAA02991D5567BB872104ACB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/yhvktjezS3eU_fvA63QHEQ/zh-cn_image_0000002815737522.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=A25EA3B8AB627D7E91A72EAC4C6505E524E36290B543550DF1FF3032FF0D6E3A)
 
 针对底部的页签部分，Navigation组件和Tabs组件默认实现了页签的延伸处理，开发者只需要保证Navigation和Tabs组件的底部边界和底部导航区域重合即可。若开发者显式调用expandSafeArea接口，则安全区效果由expandSafeArea参数指定。
 
@@ -503,7 +503,7 @@ struct SafeAreaExample1 {
 
 **图7** 顶部和底部UI元素未设置和设置expandSafeArea属性效果对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/-QekqSl5R4m3pOMpSAO0tA/zh-cn_image_0000002840744415.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBB66C4971D07F621592A15F3D371EDFB1744AE96FA72170D15C7DC0855AD257)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/4i0mhnc5SBiP8gAoXAz2Ug/zh-cn_image_0000002815577552.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=893E30DC999970EBC2B7BB0D0352DDD1B8D599D142C2A05F016D6BD8CD427CD3)
 
 ```ts
 // xxx.ets
@@ -552,7 +552,7 @@ struct Example {
 
 当状态栏元素和底部导航区域元素不同时，无法单纯通过窗口背景色或者背景图组件延伸实现，此时需要对顶部元素和底部元素分别配置expandSafeArea属性，顶部元素配置expandSafeArea([SafeAreaType.SYSTEM],[SafeAreaEdge.TOP])，底部元素配置expandSafeArea([SafeAreaType.SYSTEM],[SafeAreaEdge.BOTTOM])。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/l-nvOPGFTV-K06hSVJmFLg/zh-cn_image_0000002840624421.png?HW-CC-KV=V1&HW-CC-Date=20261224T235920Z&HW-CC-Expire=31536000000&HW-CC-Sign=40C47A7D04C87A0F1F8775F18DC3E2545BCC762110101CF26BF23576393DA84A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/io5uYffXS-u5Dmk1oD8hiA/zh-cn_image_0000002843857295.png?HW-CC-KV=V1&HW-CC-Date=20261226T232745Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD3D1E001F479EFAA81DF4E525DAF50F0DD9BAA55142928F3CF916AD5FE4577B)
 
 ```ts
 @Entry

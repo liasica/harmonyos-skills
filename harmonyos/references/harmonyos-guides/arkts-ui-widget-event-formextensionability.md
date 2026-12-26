@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: 卡片传递消息给应用（message事件）
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片提供方开发指导 > ArkTS卡片页面交互 > 卡片传递消息给应用（message事件）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:27+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c698210971133b982c7068ed78a8ac42ac4870115ecb3a8cc5bbad932b4cc0cd
+scraped_at: 2026-12-27T07:28:00+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:5cff6c270603cdf76a83eeb0cc551abbaecc496e871bc73eeea2c27de9a8b8ce
 ---
 
 在卡片页面中可以通过[postCardAction](../harmonyos-references/js-apis-postcardaction.md#postcardaction-1)接口触发message事件拉起[FormExtensionAbility](../harmonyos-references/js-apis-app-form-formextensionability.md)，通过[onFormEvent](../harmonyos-references/js-apis-app-form-formextensionability.md#formextensionabilityonformevent)接口回调通知，以完成点击卡片控件后传递消息给应用的功能，然后由FormExtensionAbility刷新卡片内容，下面是这种刷新方式的简单示例。
@@ -74,7 +74,7 @@ content_hash: sha256:c698210971133b982c7068ed78a8ac42ac4870115ecb3a8cc5bbad932b4
     }
   }
   ```
-* 在EntryFormAbility.ets中，导入相关模块
+* 在EntryFormAbility.ts中，导入相关模块
 
   ```typescript
   // entry/src/main/ets/entryformability/EntryFormAbility.ts

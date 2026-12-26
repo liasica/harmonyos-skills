@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appgallery-pr
 title: 添加元服务卡片至桌面
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > 应用市场推荐 > 添加元服务卡片至桌面
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:24+08:00
+scraped_at: 2026-12-27T07:28:50+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:51c91430afb9b7ef29d0021f6287b3f1b54a44eaf412ca70475ac136c5af7bef
+content_hash: sha256:0ed318a77cbfcd205504214b4df952bb918f2b3e2a0c51c9052fd11d7336a6be
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:51c91430afb9b7ef29d0021f6287b3f1b54a44eaf412ca70475ac136c5a
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/eBWR_0MIRaGf7EBefCuVAg/zh-cn_image_0000002812745894.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E21347E4E4A1D81B954DB7BBA986C929B72A456B5B39D71CF98164F2F254666)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/F5aQCfM1Q0azcsLiLYSYpQ/zh-cn_image_0000002815738844.png?HW-CC-KV=V1&HW-CC-Date=20261226T232850Z&HW-CC-Expire=31536000000&HW-CC-Sign=715E01EB32E27EDB8D878AD3C2290ECAA7C1850783A29B723CE03A2966B9D774)
 
 1. 用户使用元服务卡片加桌功能。
 2. 应用调用AppGallery Kit的[loadService](../harmonyos-references/store-productviewmanager.md#productviewmanagerloadservice)接口。

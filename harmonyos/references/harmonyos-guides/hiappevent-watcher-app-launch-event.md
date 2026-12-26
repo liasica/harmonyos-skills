@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 启动耗时事件介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 启动耗时事件 > 启动耗时事件介绍
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:40+08:00
-doc_updated_at: 2026-06-16
-content_hash: sha256:5ad7e46c74d867ccf05cb92c4167b687dae3881abfc9b1c6062fcc6e839f8aaa
+scraped_at: 2026-12-27T07:28:28+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:216ebd04539645a481f901af6f6d4afaf2f12f79cf3fe7451fbd6cc55549fb9a
 ---
 
 ## 简介
@@ -42,13 +42,13 @@ content_hash: sha256:5ad7e46c74d867ccf05cb92c4167b687dae3881abfc9b1c6062fcc6e839
 | bundle\_version | string | 应用版本。 |
 | bundle\_name | string | 应用名称。 |
 | process\_name | string | 应用进程名称。 |
-| start\_type | number | 启动类型。0：[冷启动](../best-practices/bpta-application-cold-start-optimization.md#section1235404851116)，1：[热启动](../best-practices/bpta-application-cold-start-optimization.md#section1235404851116)，4：温启动（[预加载](preload-application.md)后启动应用）。 |
+| start\_type | number | 启动类型。0：[冷启动](../doccenter-app-quality/bpta-application-cold-start-optimization.md#概述)，1：[热启动](../doccenter-app-quality/bpta-application-cold-start-optimization.md#概述)，4：温启动（[预加载](preload-application.md)后启动应用）。 |
 | icon\_input\_time | number | 点击桌面应用图标离手时间戳，若无法获取（如语音唤醒）则表示系统开始启动应用的时间戳，单位为ms。 |
 | animation\_finish\_time | number | 动效完成耗时，单位为ms。  在无法获取点击离手时间戳或依赖的系统内部事件打点次数超限时，该值为 0。 |
 | extend\_time | number | 手指离开屏幕到开发者调用[reportDrawnCompleted](../harmonyos-references/js-apis-inner-application-uiextensioncontext.md#reportdrawncompleted12)接口时间，单位为ms。  若用户不调用或手指离开屏幕后5s未调用reportDrawnCompleted接口，该值为0。 |
 | response\_latency | number | 手指离开屏幕到动效开始的耗时，单位为ms。  在无法获取点击离手时间戳或依赖的系统内部事件打点次数超限时，该值为 0。从API version 22开始提供。 |
 | laun\_to\_start\_ability\_dur | number | 手指离开屏幕到系统开始启动Ability的耗时，单位为ms。  在无法获取点击离手时间戳或依赖的系统内部事件打点次数超限时，该值为 0。从API version 22开始提供。 |
-| startability\_processstart\_dur | number | [冷启动过程](../best-practices/bpta-application-cold-start-optimization.md#section196451814101216)中系统开始启动Ability到完成应用进程创建的耗时，单位为ms。  仅在冷启动中存在该值，若依赖的系统内部事件打点次数超限或在非冷启动类型中，该值为 0。从API version 22开始提供。 |
+| startability\_processstart\_dur | number | [冷启动过程](../doccenter-app-quality/bpta-application-cold-start-optimization.md#应用冷启动流程)中系统开始启动Ability到完成应用进程创建的耗时，单位为ms。  仅在冷启动中存在该值，若依赖的系统内部事件打点次数超限或在非冷启动类型中，该值为 0。从API version 22开始提供。 |
 | processstart\_to\_appattach\_dur | number | 冷启动过程中应用进程初始化的耗时，单位为ms。  仅在冷启动中存在该值，若依赖的系统内部事件打点次数超限或在非冷启动类型中，该值为 0。从API version 22开始提供。 |
 | appattach\_to\_appforeground\_dur | number | 冷启动过程中完成应用进程初始化到应用切换到前台的耗时，单位为ms。  该阶段包括资源加载、虚拟机创建、Application&Ability 对象的创建与初始化、依赖模块加载等。  仅在冷启动中存在该值，若依赖的系统内部事件打点次数超限或在非冷启动类型中，该值为 0。从API version 22开始提供。 |
 | startability\_appforeground\_dur | number | 启动过程中系统开始启动Ability到应用切换到前台状态的耗时，单位为ms。  在冷启动中，该值为startability\_processstart\_dur、processstart\_to\_appattach\_dur和appattach\_to\_appforeground\_dur三者之和；其余启动类型中，该过程包括系统启动Ability和应用切换到前台。从API version 22开始提供。 |

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/network-infor
 title: 网络信息查询与连接管理
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 连接网络 > 连接网络开发实践 > 网络信息查询与连接管理
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:51+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b59aef8044b4809f3004c6bdd8ecca5a01e5319a820d64350452220071b32591
+scraped_at: 2026-12-27T07:28:17+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:27571d81d72ec456cb19b4a3a7de0dac5984a3e89dc9e3524955bfa4ee372d83
 ---
 
 ## 概述
@@ -26,13 +26,13 @@ content_hash: sha256:b59aef8044b4809f3004c6bdd8ecca5a01e5319a820d64350452220071b
 
 **图 1** 连接到指定网络效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/P9jkif4mSd--JSJQcQxu3w/zh-cn_image_0000002840745287.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235951Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1F15FC37D8DA35E3E66DA490D37649B6821F25E94768A9B40EC4FCA26902F45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/eUOYOTFOQZCvJJtTjUbstg/zh-cn_image_0000002815578424.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AD62D90CFB70F75F4E98A94A335909B3609FA2CD238E295BA3D67B40A447DF1)
 
 ### 实现方案
 
 连接到指定Wi-Fi场景主要通过[@ohos.wifiManager (WLAN)](../harmonyos-references/js-apis-wifimanager.md)模块结合[@ohos.net.connection (网络连接管理)](../harmonyos-references/js-apis-net-connection.md)模块相关API来实现。通过@ohos.wifiManager模块检查Wi-Fi是否启用，获取系统扫描的Wi-Fi列表，选中指定Wi-Fi后发起连接请求；通过@ohos.net.connection模块检测网络连通性，判断是否需要进行登录认证（如 Portal 认证）才能正常访问网络。流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/SXIyXYtkQ6eRrDMZFwZYaw/zh-cn_image_0000002840625297.png?HW-CC-KV=V1&HW-CC-Date=20261224T235951Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FDF40D8EA25A5930A3393DD4F1439C32950BD6CB58819F48E2F754B803FF413)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/UtkYRwW3TiaiZ19VT1ddcg/zh-cn_image_0000002843858167.png?HW-CC-KV=V1&HW-CC-Date=20261226T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBA1BFDCC2E765C8DE91B70C31A014842383D474625B5726FC35960975A3AF63)
 
 ### 开发步骤
 
@@ -223,11 +223,12 @@ content_hash: sha256:b59aef8044b4809f3004c6bdd8ecca5a01e5319a820d64350452220071b
    });
    ```
 
-   ```ts
+   ```typescript
    public static isNetworkAvailable(): boolean {
      try {
        let netHandle = connection.getDefaultNetSync();
        if (netHandle.netId === 0) {
+         // If there is no network connected, the netid of the obtained netHandler is 0
          return false;
        }
        let netCapability = connection.getNetCapabilitiesSync(netHandle);
@@ -235,7 +236,7 @@ content_hash: sha256:b59aef8044b4809f3004c6bdd8ecca5a01e5319a820d64350452220071b
        return networkCaps.includes(connection.NetCap.NET_CAPABILITY_VALIDATED);
      } catch (err) {
        let error = err as BusinessError;
-       Logger.error(TAG, `getNetworkType err, errCode: ${error.code}, error mesage: ${error.message}`);
+       Logger.error(TAG, `getNetworkType err, errCode: ${error.code}, error message: ${error.message}`);
      }
      return false;
    }
@@ -274,7 +275,7 @@ content_hash: sha256:b59aef8044b4809f3004c6bdd8ecca5a01e5319a820d64350452220071b
 
    从Wi-Fi切换为蜂窝网络后视频播放场景效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/Dz02werTRvWY9JaTm2QISQ/zh-cn_image_0000002812585442.png?HW-CC-KV=V1&HW-CC-Date=20261224T235951Z&HW-CC-Expire=31536000000&HW-CC-Sign=427436DF7D47311BB02A3D3208CAF667C13F4A02EBDC82CAF53DD7438379E2A5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/KuIjnyRoSgeYZPY1nmBYfg/zh-cn_image_0000002843778187.png?HW-CC-KV=V1&HW-CC-Date=20261226T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFE061639B0324843ADC4702F0ADA9A426F5A54B37CB11E784938F595F0D1830)
 3. 订阅网络丢失事件。
 
    通过[on('netLost')](../harmonyos-references/js-apis-net-connection.md#onnetlost)方法可以订阅网络丢失的事件通知，使用Toast提示用户网络已断开。
@@ -290,7 +291,7 @@ content_hash: sha256:b59aef8044b4809f3004c6bdd8ecca5a01e5319a820d64350452220071b
 
    网络断开时效果图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/VZKYWhJLTfu714Z-uNAXLA/zh-cn_image_0000002812745444.png?HW-CC-KV=V1&HW-CC-Date=20261224T235951Z&HW-CC-Expire=31536000000&HW-CC-Sign=07E930A338B7174CB3EEBBA084DE3FFA9D0A516708387BC46652DE6E2832ECF9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/oU3B0w3lR86-kXSIkqNoOQ/zh-cn_image_0000002815738396.png?HW-CC-KV=V1&HW-CC-Date=20261226T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8F274F9DC692F324B24E89F7E132C12888DE917140A22193AD1489874A06DA9)
 
    当网络断开时，将继续播放视频缓存；缓存播放完毕后，将触发Video组件的onError方法。若此时网络仍未连接，需提示用户检查网络。
 
@@ -309,7 +310,7 @@ content_hash: sha256:b59aef8044b4809f3004c6bdd8ecca5a01e5319a820d64350452220071b
 
    播放错误时效果图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/gkECpnRmTGyZAjaqM35ZeQ/zh-cn_image_0000002840745289.png?HW-CC-KV=V1&HW-CC-Date=20261224T235951Z&HW-CC-Expire=31536000000&HW-CC-Sign=105F57E88EE24ADEEF38DF06B17D5590A76FE40FDA2595908728FF4EFD0D0864)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/3ctV2QHtQG2W5mFGcJWCjw/zh-cn_image_0000002815578426.png?HW-CC-KV=V1&HW-CC-Date=20261226T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDB07431D9E78196D431EC73A89E2C3DB5125AD35C25A6967FE145CA194E213D)
 4. 订阅网络状态变化通知。
 
    接下来需要调用[register()](../harmonyos-references/js-apis-net-connection.md#register)接口，用来订阅指定的网络状态变化通知，该接口需在on()方法调用之后使用。例如，若指定的网络可用，将触发on('netAvailable')、on('netCapabilitiesChange')回调；若超时时间内网络不可用，将触发on('netUnavailable')回调。若断网，将触发on('netLost')回调。
@@ -371,7 +372,7 @@ content_hash: sha256:b59aef8044b4809f3004c6bdd8ecca5a01e5319a820d64350452220071b
 
 **图 2** 获取Wi-Fi MAC地址效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/fOHiBiq9QT2S2Y87wtkyDQ/zh-cn_image_0000002840625299.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235951Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C0E00A22232E8B901F538829A6510D2DB87EDF3D6B903D787A2544B9D060978)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/B-Px1gBuSICFQJl-q5jjEQ/zh-cn_image_0000002843858169.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0A64F8BFB5EB6073394B15DA7F09663D01E5DA637FA9FB80CF983BE0F7989E9)
 
 ### 实现方案
 
@@ -387,8 +388,9 @@ content_hash: sha256:b59aef8044b4809f3004c6bdd8ecca5a01e5319a820d64350452220071b
 
    通过[wifiManager.isWifiActive()](../harmonyos-references/js-apis-wifimanager.md#wifimanageriswifiactive)和[wifiManager.isConnected()](../harmonyos-references/js-apis-wifimanager.md#wifimanagerisconnected)分别获取WLAN开关的状态和连接状态，确保已经连接了Wi-Fi网络。
 
-   ```ts
+   ```typescript
    import { wifiManager } from '@kit.ConnectivityKit';
+   // ...
      isWiFiConnected(): boolean {
        try {
          if (!wifiManager.isWifiActive()) {
@@ -404,7 +406,7 @@ content_hash: sha256:b59aef8044b4809f3004c6bdd8ecca5a01e5319a820d64350452220071b
          }
        } catch (err) {
          let error = err as BusinessError;
-         Logger.error(TAG, `checkWifiStatus err, errCode: ${error.code}, error mesage: ${error.message}`);
+         Logger.error(TAG, `checkWifiStatus err, errCode: ${error.code}, error message: ${error.message}`);
        }
        return false;
      }
@@ -434,8 +436,9 @@ content_hash: sha256:b59aef8044b4809f3004c6bdd8ecca5a01e5319a820d64350452220071b
 
    动态申请位置权限。
 
-   ```ts
+   ```typescript
    import { abilityAccessCtrl, bundleManager, Permissions } from '@kit.AbilityKit';
+   // ...
      async requestPermissions(): Promise<number> {
 
        return new Promise((resolve, reject) => {
@@ -460,13 +463,14 @@ content_hash: sha256:b59aef8044b4809f3004c6bdd8ecca5a01e5319a820d64350452220071b
                showToast(this.getUIContext(), $r('app.string.no_location_permission_tips'));
                resolve(-1);
              }
-           }).catch((error: BusinessError) => {
-             Logger.error(TAG, `request permissions exception, Catch error:${JSON.stringify(error)}`);
+           }).catch((err: BusinessError) => {
+             let error = err as BusinessError;
+             Logger.error(TAG, `request permissions exception, errCode: ${error.code}, error message: ${error.message}`);
              reject(error);
            })
          } catch (err) {
            let error = err as BusinessError;
-           Logger.error(TAG, `requestPermissions err, errCode: ${error.code}, error mesage: ${error.message}`);
+           Logger.error(TAG, `requestPermissions err, errCode: ${error.code}, error message: ${error.message}`);
          }
        });
      }
@@ -490,12 +494,12 @@ content_hash: sha256:b59aef8044b4809f3004c6bdd8ecca5a01e5319a820d64350452220071b
              } catch (err) {
                let error = err as BusinessError;
                Logger.error(TAG,
-                 `getCurrentWifiBssidForLocating error, error code: ${error.code}, error mesage: ${error.message}`);
+                 `getCurrentWifiBssidForLocating error, error code: ${error.code}, error message: ${error.message}`);
              }
            }
          }).catch((err: BusinessError) => {
            let error = err as BusinessError;
-           Logger.error(TAG, `requestPermissions failed, error code: ${error.code}, error mesage: ${error.message}`);
+           Logger.error(TAG, `requestPermissions failed, error code: ${error.code}, error message: ${error.message}`);
          });
        }
      }
@@ -523,7 +527,7 @@ content_hash: sha256:b59aef8044b4809f3004c6bdd8ecca5a01e5319a820d64350452220071b
 * 蜂窝网络信号强度
 * 网络时延
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/uGV2BSI8RwiN9TKMy_eryw/zh-cn_image_0000002812585444.png?HW-CC-KV=V1&HW-CC-Date=20261224T235951Z&HW-CC-Expire=31536000000&HW-CC-Sign=727C3B50F9CBF6C5B9476C8ED76E7321BFEB9238B2D8B94C4FB0E44CD576674D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/TrRwrW_GTYGf8MSpUQ3_yQ/zh-cn_image_0000002843778189.png?HW-CC-KV=V1&HW-CC-Date=20261226T232817Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFE8B085C8CC98C7A22D456D1D2FCB491795A5F743FFBE7BEE71E1F0C478DD42)
 
 ### 实现方案
 
@@ -573,7 +577,7 @@ content_hash: sha256:b59aef8044b4809f3004c6bdd8ecca5a01e5319a820d64350452220071b
        }
      } catch (err) {
        let error = err as BusinessError;
-       Logger.error(TAG, `getNetworkType err, errCode: ${error.code}, error mesage: ${error.message}`);
+       Logger.error(TAG, `getNetworkType err, errCode: ${error.code}, error message: ${error.message}`);
      }
    }
    ```
@@ -597,7 +601,7 @@ content_hash: sha256:b59aef8044b4809f3004c6bdd8ecca5a01e5319a820d64350452220071b
          Logger.info(TAG, `getDefaultHttpProxy success, data: ${JSON.stringify(data)}`);
          this.proxyInfo = JSON.stringify(data);
        }).catch((error: BusinessError) => {
-         Logger.error(TAG, `getDefaultHttpProxy err, code: ${error.code}, mesage: ${error.message}`);
+         Logger.error(TAG, `getDefaultHttpProxy err, code: ${error.code}, message: ${error.message}`);
        });
      } catch (err) {
        let error = err as BusinessError;
@@ -651,7 +655,7 @@ content_hash: sha256:b59aef8044b4809f3004c6bdd8ecca5a01e5319a820d64350452220071b
        }
      } catch (err) {
        let error = err as BusinessError;
-       Logger.error(TAG, `getCellularInfo err, errCode: ${error.code}, error mesage: ${error.message}`);
+       Logger.error(TAG, `getCellularInfo err, errCode: ${error.code}, error message: ${error.message}`);
      }
    }
    ```
@@ -682,7 +686,7 @@ content_hash: sha256:b59aef8044b4809f3004c6bdd8ecca5a01e5319a820d64350452220071b
        }
      } catch (err) {
        let error = err as BusinessError;
-       Logger.error(TAG, `getNetworkType err, errCode: ${error.code}, error mesage: ${error.message}`);
+       Logger.error(TAG, `getNetworkType err, errCode: ${error.code}, error message: ${error.message}`);
      }
    }
    ```

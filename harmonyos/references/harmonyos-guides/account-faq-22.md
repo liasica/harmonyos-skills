@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-faq-2
 title: 1001502003 输入参数值无效的可能原因和解决办法
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > Account Kit常见问题 > 1001502003 输入参数值无效的可能原因和解决办法
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:23+08:00
+scraped_at: 2026-12-27T07:28:49+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:dbca5840b4d6f4b6f5ea2dd11bcd3257ac8cae1d063addc79292a1f3e2c41e02
+content_hash: sha256:d9555d95b826f9fcb09574d86ef39250c560305b81e5d51b64a16c99c09dfa42
 ---
 
 **问题现象**
@@ -23,7 +23,7 @@ content_hash: sha256:dbca5840b4d6f4b6f5ea2dd11bcd3257ac8cae1d063addc79292a1f3e2c
 
 1. 在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择对应的应用，在“基础信息 > 基本信息”下，找到Client ID和APP ID。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/TDt6NI3VRWuDfFBUisgyQg/zh-cn_image_0000002812585858.png?HW-CC-KV=V1&HW-CC-Date=20261225T000023Z&HW-CC-Expire=31536000000&HW-CC-Sign=D851B34B5BCC6D1315363103C56B683999BCC4BDAFE5A768B3A1A9E45ADBBC3A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/vG3RKFiETu-Tt8LXVf-DQg/zh-cn_image_0000002843778603.png?HW-CC-KV=V1&HW-CC-Date=20261226T232849Z&HW-CC-Expire=31536000000&HW-CC-Sign=555EA874206DB2DE12B82C14CEBF4DFB9C6D9DB14D9A45FF9F73DE857A5C151A)
 
    * 若Client ID和APP ID不同：请检查module type为entry的模块下module.json5中的client\_id是否配置或配置的值是否正确，参考[配置Client ID](account-client-id.md)。
    * 若Client ID和APP ID相同：可无需配置Client ID。

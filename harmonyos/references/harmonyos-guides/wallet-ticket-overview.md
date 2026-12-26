@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-ticket
 title: 概述
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 活动/景点门票 > 概述
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:45+08:00
+scraped_at: 2026-12-27T07:29:11+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:5d84a9fca2452e79dbe1936e9288d7239b986ebd3620cd30ca9a035a59ccd2a1
+content_hash: sha256:d8af25bc413c1d13f3652ba4aded64087b78ee780bb9c5cc8e7eb7ba86e59be3
 ---
 
 活动/景点门票即为特定活动（如比赛，演唱会等）或景点所制作的电子入场凭证，用户通过活动/景点门票可以在手机上进行快速验票，以提升验票体验、活动运营效率及服务满意度。
 
 ## 系统架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/B4UnNTGNRiWX9qRnCHibkg/zh-cn_image_0000002812586362.png?HW-CC-KV=V1&HW-CC-Date=20261225T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D5270243D02BD9698DF79EAE97C9654AB066E565F3DC0B2ACF1E53C1F2B495E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/ER0xqs9RSPibqRvIbw8Vvg/zh-cn_image_0000002815579344.png?HW-CC-KV=V1&HW-CC-Date=20261226T232911Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C98B138719A14796E6819EF4E9FE25B410311AAC881F44C8E92B632C5B4B391)
 
 | 角色 | 说明 |
 | --- | --- |
@@ -27,11 +27,11 @@ content_hash: sha256:5d84a9fca2452e79dbe1936e9288d7239b986ebd3620cd30ca9a035a59c
 
 ### 活动/景点门票开通
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/Rvqs5QqiRMCAYTXIuyJRxw/zh-cn_image_0000002812586382.png?HW-CC-KV=V1&HW-CC-Date=20261225T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=6765145564F6DDDD21D7BED1280C9EA1344177DD8C7F2CF588A1720808FF7FB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/VGOZFs03Qh6vff04GOpnUA/zh-cn_image_0000002815579364.png?HW-CC-KV=V1&HW-CC-Date=20261226T232911Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1F2356E2AEA67692BCFD1CC0B9C09950FCB9F04113242663D8EF0BF66146B7B)
 
 ### 活动/景点门票展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/pEJl4lQtTE-j6Np-LoS40Q/zh-cn_image_0000002812746388.png?HW-CC-KV=V1&HW-CC-Date=20261225T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=44497A7D96E6E08B7C1B5B0A6801FFAA2C7EE0E85189E2ED6BD3A6DC6C791C42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/jRmO42leTXOJXL0kA0nSSQ/zh-cn_image_0000002843859107.png?HW-CC-KV=V1&HW-CC-Date=20261226T232911Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FD13C1432E6B66A7E27F6FDEAAF2ED39B1E1658B5B243DBE84F1B11B6352974)
 
 ## 接入流程
 

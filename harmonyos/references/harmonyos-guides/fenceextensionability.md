@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fenceextensio
 title: 云侧围栏开发指导
 breadcrumb: 指南 > 应用服务 > Location Kit（位置服务） > 地理围栏开发指导 > 云侧围栏开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:35+08:00
+scraped_at: 2026-12-27T07:29:01+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:1416514b0e3ba4e7db87783c0c4de8625bbd5075a6294509c14055ff874ada90
+content_hash: sha256:4bf2f8ffa09a64bda9c0d086e98b5a9dd6baa43da16d2bfb1276db1f5280a7fe
 ---
 
 ## 概述
@@ -24,26 +24,26 @@ content_hash: sha256:1416514b0e3ba4e7db87783c0c4de8625bbd5075a6294509c14055ff874
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择“开发与服务”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/TaQmRw_4RiqZ-GRdp5xLRQ/zh-cn_image_0000002812586124.png?HW-CC-KV=V1&HW-CC-Date=20261225T000034Z&HW-CC-Expire=31536000000&HW-CC-Sign=50942F52E746975BF0A0BC2DA28FD240AD17A34EA5E99455E88E5C70741D3C27)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Hkpwn-pwSs-E0S1xryl_nA/zh-cn_image_0000002815579106.png?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=515FDCEDD36BAB248F398C70BDC14A63A0D5407E92C2D1120DF8EC3938F1D8AB)
 2. 在项目列表中找到您的项目，在项目下的应用列表中选择需要配置定位服务参数的应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/b_WV9WciTo2kXyP6Xl2ySA/zh-cn_image_0000002812746128.png?HW-CC-KV=V1&HW-CC-Date=20261225T000034Z&HW-CC-Expire=31536000000&HW-CC-Sign=471F51759DF6D55EC398FB2D330A200D96C62A206355AF1B0C3718067E36DDBB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/XSn-znycQbGqZez0ujZqRg/zh-cn_image_0000002843858849.png?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C00CC25CB6317AF0E96668A827BED541204BB7E04DA10D200774436B315C948)
 3. 在左侧导航栏选择“定位服务”，并点击收藏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/CqCxFyxlTEGQLf64qIvkfA/zh-cn_image_0000002840745971.png?HW-CC-KV=V1&HW-CC-Date=20261225T000034Z&HW-CC-Expire=31536000000&HW-CC-Sign=31321A633E33CD180C48108815C9BC001FB15D60A86EB57A7BE7E57D101E6B34)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/G4okazE5TDmoHjFgtGHq-Q/zh-cn_image_0000002843778869.png?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CE4D2278C7DC73699E206E600ED566F353B9142960A418A20C5FA6A744905CA)
 4. 在左侧导航栏选择“构建 > 定位服务”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/w4Q-9Jl7R_KiZE2FSkrIug/zh-cn_image_0000002840625981.png?HW-CC-KV=V1&HW-CC-Date=20261225T000034Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C1E4C3ADB2F2C93493BBC07A2D3862231C463D1324CEE11292DCA5E36BB960C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/7dN_kR4YQ7-jimCRjcQ6nQ/zh-cn_image_0000002815739078.png?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7FF62748145CFE69266664581A3E5E919D5EA3C6904F7D4F02076578AF5B164)
 
 ## 使用场景
 
 1. 开发者可以通过该围栏扩展能力来使用云侧公共围栏。
 2. 开发者首先需要在AGC（AppGallery Connect）平台定位服务选择右侧“添加围栏组触发”开始创建地理围栏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Oum1BIHLRY6J2ZYCwfTsxw/zh-cn_image_0000002812586126.png?HW-CC-KV=V1&HW-CC-Date=20261225T000034Z&HW-CC-Expire=31536000000&HW-CC-Sign=F009A959C1A3AD5352E960F39D46B3EDE6A67DCBBE656B417782E9BF245BC615)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/py7Gajy7RHymDstZXRwpRg/zh-cn_image_0000002815579108.png?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=74EC42EDB3043A062ECABBC36F8394EE1F084EDA2EC28C1A9B4B44ABE1DBF141)
 3. 可以根据商圈、景点等类别，配置围栏组下发围栏策略。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/pZmc5N_SS-iHqxDUkDxdzQ/zh-cn_image_0000002812746130.png?HW-CC-KV=V1&HW-CC-Date=20261225T000034Z&HW-CC-Expire=31536000000&HW-CC-Sign=27EE86F39E61C44AC1616DFB4BBA1B56CDCFC4FDC756B0C2EFBB32B75DEB3B15)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/SXZbCAFaTACM_vetbyVmAw/zh-cn_image_0000002843858851.png?HW-CC-KV=V1&HW-CC-Date=20261226T232901Z&HW-CC-Expire=31536000000&HW-CC-Sign=73D64D6537460BE73BB07DB087EC37B8CB3361F3992B108778AE6A57CB1EBA79)
 4. 定位服务在满足围栏触发条件后，通过FenceExtensionAbility把围栏事件通知给APP，APP接收到围栏事件后完成相关的业务处理。
 
 ## 接口介绍

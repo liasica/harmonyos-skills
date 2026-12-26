@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/canvas-operat
 title: 画布操作及状态处理（C/C++）
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 图形绘制与显示 > 画布操作及状态 > 画布操作及状态处理（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:18+08:00
+scraped_at: 2026-12-27T07:28:44+08:00
 doc_updated_at: 2026-11-20
-content_hash: sha256:970881cdfb353ed3bbf202adedcdfb38edd7eeaa29040321389a39eb6a4a2ba8
+content_hash: sha256:bf1de9a877ec97629de517f0fd92dcf250706ca236343a373d856912374a5da8
 ---
 
 ## 场景介绍
@@ -235,7 +235,7 @@ OH_Drawing_PointDestroy(point);
 OH_Drawing_MatrixDestroy(matrix);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/sit3ZG83Sm2f2_rtvVo7cg/zh-cn_image_0000002812585730.png?HW-CC-KV=V1&HW-CC-Date=20261225T000018Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EC5BA9208DE6AFE96D5CDF726555DD39FEE814A3A45AEE1CA5C47D3039DFCCF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/lVkhvaPrRKi-A4jrR5cMOQ/zh-cn_image_0000002843778475.png?HW-CC-KV=V1&HW-CC-Date=20261226T232844Z&HW-CC-Expire=31536000000&HW-CC-Sign=2627CE914AE866620C7843D9FC4CB789198D122AC002751E73027356EC19FC3B)
 
 ## 示例代码
 

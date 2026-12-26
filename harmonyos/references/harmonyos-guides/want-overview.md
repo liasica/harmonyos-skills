@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/want-overview
 title: Want概述
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用模型 > 应用组件 > 信息传递载体Want > Want概述
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:08+08:00
+scraped_at: 2026-12-27T07:27:33+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:882f6213c6f9e1eb370c13abca10f0ae455daa0f8853bfcab9acfc369ccb6c5f
+content_hash: sha256:51a93b7a1bef3df798637a4493326ab4f34b4079569837333e0741347a64d237
 ---
 
 ## Want的定义与用途
@@ -16,7 +16,7 @@ content_hash: sha256:882f6213c6f9e1eb370c13abca10f0ae455daa0f8853bfcab9acfc369cc
 
 **图1** Want用法示意
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/SVHICNGcQjm7MiYJgCRyLA/zh-cn_image_0000002840623957.png?HW-CC-KV=V1&HW-CC-Date=20261224T235908Z&HW-CC-Expire=31536000000&HW-CC-Sign=3915608E96757C6E47FD4BEF4696C9D1C5C4618EA6D63FE28F75F366CA2845C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/xfEu68MbRCur1d6EaV8SmQ/zh-cn_image_0000002815737060.png?HW-CC-KV=V1&HW-CC-Date=20261226T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=543B26B3520830362A7893D086EA86E451971FCEBD5420BA1239FC1C36D30640)
 
 ## Want的类型
 

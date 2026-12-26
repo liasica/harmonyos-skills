@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/musl
 title: libc标准库
 breadcrumb: API参考 > 标准库 > libc标准库
 category: harmonyos-references
-scraped_at: 2026-10-15T07:12:59+08:00
-doc_updated_at: 2026-10-14
-content_hash: sha256:72c8e15311c441a01ec0797d1ace935036a309792dac5cb65d85713b69c33a5d
+scraped_at: 2026-12-27T07:33:36+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:10e63406952b808657b70eff30d7d63fbe9aa2eb56fb3dfa37e45bb0d99ac61d
 ---
 
 ## 简介
@@ -44,7 +44,7 @@ libdl：dlopen等动态链接器接口，当前在HarmonyOS中是一个链接，
 
 1. 动态加载器支持命名空间隔离能力，应用通过dlopen加载的动态库受系统命名空间限制（比如，无法打开系统侧动态库）。
 2. 支持dlclose真实卸载动态库能力，musl的开源版本不支持。
-3. 支持symbol-versioning功能。
+3. 支持符号版本控制（symbol-versioning）功能。
 4. dlopen支持直接加载zip包中未压缩的文件。
 5. 支持C API兼容性版本保护。
 

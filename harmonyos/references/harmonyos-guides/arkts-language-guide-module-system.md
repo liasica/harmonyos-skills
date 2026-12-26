@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-languag
 title: 模块系统
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > ArkTS语法 > 模块系统
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:26:57+08:00
-doc_updated_at: 2026-12-18
+scraped_at: 2026-12-27T07:27:32+08:00
+doc_updated_at: 2026-12-26
 content_hash: sha256:cf2c0d3922544be47a366208a5bde1d74f7461242627d39a88cf0b84e670c490
 ---
 

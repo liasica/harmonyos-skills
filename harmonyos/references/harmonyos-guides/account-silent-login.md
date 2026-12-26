@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-silen
 title: 静默登录
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 登录 > 静默登录
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:22+08:00
+scraped_at: 2026-12-27T07:28:48+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:e35bc6b4208f655e3dceeba22bb83e10c5a2799bd2cd7ff4708e8498c5a8a751
+content_hash: sha256:389d1b8efc697930020c919ce8cfa8217ba554080d720c1bbc0fe13d3797e032
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:e35bc6b4208f655e3dceeba22bb83e10c5a2799bd2cd7ff4708e8498c5a
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/UNdTxzU0RtOoMUz6qwB4QA/zh-cn_image_0000002840625723.png?HW-CC-KV=V1&HW-CC-Date=20261225T000022Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AE6710AA40B205D76B3DA425081428F7A433823097BB79B8ED98BC1E846370B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/V7qL2VlIReG7jZ3wefd5-Q/zh-cn_image_0000002843858591.png?HW-CC-KV=V1&HW-CC-Date=20261226T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=92173F38456B4E90DC50C413873598FB5A4F31C862FA612484896907BD51A52C)
 
 流程说明：
 

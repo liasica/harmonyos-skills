@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/media-kit-fre
 title: Media Kit常见问题
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > Media Kit常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:54+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:2fdaf1f101e897e03c30f421be2beee1f6b7d68f2cd46bc482d9af2d4dff7443
+scraped_at: 2026-12-27T07:28:41+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:fe37735705755ecf0a97477a7043658e24d64d4d0fad057f7a86b7146d22f586
 ---
 
 ## 常见问题
@@ -14,11 +14,11 @@ content_hash: sha256:2fdaf1f101e897e03c30f421be2beee1f6b7d68f2cd46bc482d9af2d4df
 
 **问题现象**
 
-当AVPlayer播放RTSP（Real Time Streaming Protocol，实时流传输协议）视频流，并处于INITIALIZED状态时，修改播放地址并重建Surface导致画面黑屏。
+当AVPlayer播放RTSP（Real Time Streaming Protocol，实时流传输协议）视频流，并处于initialized状态时，修改播放地址并重建Surface导致画面黑屏。
 
 **可能原因**
 
-当AVPlayer已处于PLAYING状态时，切换页面不会重新进入INITIALIZED状态，页面B的surfaceId无法生效，导致视频渲染到无效Surface，出现黑屏现象。
+当AVPlayer已处于playing状态时，切换页面不会重新进入initialized状态，页面B的surfaceId无法生效，导致视频渲染到无效Surface，出现黑屏现象。
 
 **解决措施**
 

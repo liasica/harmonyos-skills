@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.systemTime (系统时间、时区)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 已停止维护的接口 > @ohos.systemTime (系统时间、时区)
 category: harmonyos-references
-scraped_at: 2026-12-25T08:04:04+08:00
-doc_updated_at: 2026-12-24
-content_hash: sha256:5822a5ffd901e4edc1bb56915f5fdc3c6aab32cc36457b1ea210d3ee009a71f7
+scraped_at: 2026-12-27T07:31:59+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:1933f6a3f38c980c3f535d953f2669cccfba264d315b91f2ed2224d962a50e68
 ---
 
 本模块主要由系统时间和系统时区功能组成。开发者可以设置、获取系统时间及系统时区。
@@ -29,7 +29,7 @@ getCurrentTime(isNano: boolean, callback: AsyncCallback<number>): void
 
 **说明** 
 
-从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTime](js-apis-date-time.md#systemdatetimegettime10)替代。
+从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTime()](js-apis-date-time.md#systemdatetimegettime10)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -75,7 +75,7 @@ getCurrentTime(callback: AsyncCallback<number>): void
 
 **说明** 
 
-从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTime](js-apis-date-time.md#systemdatetimegettime10)替代。
+从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTime()](js-apis-date-time.md#systemdatetimegettime10)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -120,7 +120,7 @@ getCurrentTime(isNano?: boolean): Promise<number>
 
 **说明** 
 
-从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTime](js-apis-date-time.md#systemdatetimegettime10)替代。
+从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTime()](js-apis-date-time.md#systemdatetimegettime10)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -169,7 +169,7 @@ getRealActiveTime(isNano: boolean, callback: AsyncCallback<number>): void
 
 **说明** 
 
-从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime](js-apis-date-time.md#systemdatetimegetuptime10)替代。
+从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime()](js-apis-date-time.md#systemdatetimegetuptime10)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -215,7 +215,7 @@ getRealActiveTime(callback: AsyncCallback<number>): void
 
 **说明** 
 
-从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime](js-apis-date-time.md#systemdatetimegetuptime10)替代。
+从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime()](js-apis-date-time.md#systemdatetimegetuptime10)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -260,7 +260,7 @@ getRealActiveTime(isNano?: boolean): Promise<number>
 
 **说明** 
 
-从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime](js-apis-date-time.md#systemdatetimegetuptime10)替代。
+从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime()](js-apis-date-time.md#systemdatetimegetuptime10)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -309,7 +309,7 @@ getRealTime(isNano: boolean, callback: AsyncCallback<number>): void
 
 **说明** 
 
-从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime](js-apis-date-time.md#systemdatetimegetuptime10)替代。
+从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime()](js-apis-date-time.md#systemdatetimegetuptime10)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -355,7 +355,7 @@ getRealTime(callback: AsyncCallback<number>): void
 
 **说明** 
 
-从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime](js-apis-date-time.md#systemdatetimegetuptime10)替代。
+从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime()](js-apis-date-time.md#systemdatetimegetuptime10)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -400,7 +400,7 @@ getRealTime(isNano?: boolean): Promise<number>
 
 **说明** 
 
-从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime](js-apis-date-time.md#systemdatetimegetuptime10)替代。
+从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime()](js-apis-date-time.md#systemdatetimegetuptime10)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -537,7 +537,7 @@ getTimezone(callback: AsyncCallback<string>): void
 
 **说明** 
 
-从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTimezone](js-apis-date-time.md#systemdatetimegettimezone)替代。
+从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTimezone()](js-apis-date-time.md#systemdatetimegettimezone)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -582,7 +582,7 @@ getTimezone(): Promise<string>
 
 **说明** 
 
-从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTimezone](js-apis-date-time.md#systemdatetimegettimezone-1)替代。
+从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTimezone()](js-apis-date-time.md#systemdatetimegettimezone-1)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 

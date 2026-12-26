@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-co
 title: urpc（高性能rpc通信库）
 breadcrumb: API参考 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > ArkTS API > urpc（高性能rpc通信库）
 category: harmonyos-references
-scraped_at: 2026-12-19T07:32:41+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:2bd7f5b2c1e5f0df582c2c8784dcaf12da18b23439dad989c10eecf6ccac2b6c
+scraped_at: 2026-12-27T07:31:50+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:6d9b0d1d7593b09b4d08e9a51b42497920a8be4fe2f5eeca7ec6eaa7003610de
 ---
 
 本模块提供URPC功能。应用程序可通过URPC提供的生成代码接口发起RPC请求。常见的URPC方法包括[urpcStubCreate](remote-communication-urpcapi.md#urpcstubcreate)、[UrpcCall](remote-communication-urpcapi.md#urpccall)、[UrpcCancel](remote-communication-urpcapi.md#urpccancel)、[UrpcDestroy](remote-communication-urpcapi.md#urpcdestroy)。
@@ -157,8 +157,8 @@ urpcStubCreate(config: UrpcInitConfiguration, funcList: string | string[]): Prom
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 201 | Permission denied. |
-| 401 | Parameter error. |
+| [201](errorcode-universal.md#section201-权限校验失败) | Permission denied. |
+| [401](errorcode-universal.md#section401-参数检查失败) | Parameter error. |
 | 10079100998 | Function name error. |
 
 **示例：**

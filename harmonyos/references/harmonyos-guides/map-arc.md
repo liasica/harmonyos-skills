@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-arc
 title: 弧线
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 在地图上绘制 > 弧线
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:35+08:00
+scraped_at: 2026-12-27T07:29:02+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:b5f8f0cb88a1dba95055be94fd72df3d4e073899532c921e0fab3a75b4470ee9
+content_hash: sha256:93942055441f3e6c35367edbae8f7cc1411715d233c73ebcce8b2196cf2fe6ef
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:b5f8f0cb88a1dba95055be94fd72df3d4e073899532c921e0fab3a75b44
 
 弧线主要用于展示飞机、轮船等出行路线，直观呈现弧形轨迹，同时可在交叉路口等位置指示转向方向。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/YuS7Tq1uTsGdbYSg3g3bXw/zh-cn_image_0000002812586168.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=10999D6EC852451DE18E151A08268F23005F9DAA95990EC1095C01BEA1C5BD93 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/M4i4AFIwQjqYduKjP94jKw/zh-cn_image_0000002815579150.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232902Z&HW-CC-Expire=31536000000&HW-CC-Sign=E90B989F68E6980831F517B985076F8B4A175E26D670EF06264D6E21B0DFF812 "单击放大")
 
 ## 接口说明
 
@@ -115,4 +115,4 @@ content_hash: sha256:b5f8f0cb88a1dba95055be94fd72df3d4e073899532c921e0fab3a75b44
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/tsX5VgxyTXWFfpq5qFXPbQ/zh-cn_image_0000002812746172.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000035Z&HW-CC-Expire=31536000000&HW-CC-Sign=49688448891BFB9077726A2328706AD2BC2470F7935A374B63D17A941985F75F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/JcgZp2HDT3iplY6tLv29zQ/zh-cn_image_0000002843858893.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232902Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AC09E5393B6F52AF3C26725BE762586302A16EF510F8F56BE41178FC7FB0DD7 "单击放大")

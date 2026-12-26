@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/photoeditorex
 title: 拉起图片编辑类应用（startAbilityByType）
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用间跳转 > 拉起指定类型的应用 > 拉起图片编辑类应用（startAbilityByType）
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:09+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:0cef4ff0fee423e32004a419f6353f76d8751bc08662d69f962ad558faf7c9b5
+scraped_at: 2026-12-27T07:27:34+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:be1ac8b4d3b7d911e3031c6a224dd900098741f264747a188d261b91b0e9ad8d
 ---
 
 ## 使用场景
@@ -14,7 +14,7 @@ content_hash: sha256:0cef4ff0fee423e32004a419f6353f76d8751bc08662d69f962ad558faf
 
 流程示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/mc0vRfmKRV6q9NSK7FoHUQ/zh-cn_image_0000002812744132.png?HW-CC-KV=V1&HW-CC-Date=20261224T235909Z&HW-CC-Expire=31536000000&HW-CC-Sign=204C2A41C2C5DD240A5DEABB1CD9931ECAE80F9636489B74F0FB37BEE926DAB2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/oVJpNgteSIKbl8IDoLmYFg/zh-cn_image_0000002843856855.png?HW-CC-KV=V1&HW-CC-Date=20261226T232734Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB7E506B5677D647C840FC65B6BCC86FC378AAC6093285616C972F7A31FBE41A)
 
 例如：用户在图库App中选择编辑图片时，图库App可以通过startAbilityByType拉起图片编辑类应用扩展面板。用户可以从已实现PhotoEditorExtensionAbility应用中选择一款，并进行图片编辑。
 
@@ -100,6 +100,8 @@ content_hash: sha256:0cef4ff0fee423e32004a419f6353f76d8751bc08662d69f962ad558faf
 
        this.readImageByUri(originalImageUri).then(imagePixMap => {
          this.originalImage = imagePixMap;
+       }).catch((error: BusinessError) => {
+         hilog.error(0x0000, TAG, `readImageByUri failed, error code: ${error.code}, message: ${error.message}`);
        })
      }
 
@@ -156,12 +158,19 @@ content_hash: sha256:0cef4ff0fee423e32004a419f6353f76d8751bc08662d69f962ad558faf
                    // data.want.uri存有编辑过图片的uri
                    this.readImageByUri(this.newWant?.uri ?? "").then(imagePixMap => {
                      this.editedImage = imagePixMap;
+                   }).catch((error: BusinessError) => {
+                     hilog.error(0x0000, TAG, `readImageByUri failed, error code: ${error.code}, message: ${error.message}`);
                    })
+                 }).catch((error: BusinessError) => {
+                   hilog.error(0x0000, TAG,
+                     `saveEditedContentWithImage failed, error code: ${error.code}, message: ${error.message}`);
                  })
                } catch (e) {
                  hilog.error(0x0000, TAG, `saveContentEditingWithImage failed:${e}`);
                  return;
                }
+             }).catch((error: BusinessError) => {
+               hilog.error(0x0000, TAG, `rotate failed, error code: ${error.code}, message: ${error.message}`);
              })
            }).margin({ top: 10 })
 
@@ -267,7 +276,7 @@ content_hash: sha256:0cef4ff0fee423e32004a419f6353f76d8751bc08662d69f962ad558faf
      let abilityStartCallback: common.AbilityStartCallback = {
        onError: (code, name, message) => {
          const tip: string = `code:` + code + ` name:` + name + ` message:` + message;
-         hilog.error(0x0000, TAG, "startAbilityByType:", tip);
+         hilog.error(0x0000, TAG, `startAbilityByType: fail, err: ${tip}`);
        },
        onResult: (result) => {
          // 获取到回调结果中编辑后的图片uri并做对应的处理
@@ -275,6 +284,8 @@ content_hash: sha256:0cef4ff0fee423e32004a419f6353f76d8751bc08662d69f962ad558faf
          hilog.info(0x0000, TAG, "PhotoEditorCaller result: " + JSON.stringify(result));
          this.readImage(uri).then(imagePixMap => {
            this.editedImage = imagePixMap;
+         }).catch((error: BusinessError) => {
+           hilog.error(0x0000, TAG, `readImage failed, error code: ${error.code}, message: ${error.message}`);
          });
        }
      }
@@ -293,7 +304,7 @@ content_hash: sha256:0cef4ff0fee423e32004a419f6353f76d8751bc08662d69f962ad558faf
         hilog.error(0x0000, TAG, `startAbilityByType: fail, err: ${JSON.stringify(err)}`);
       } else {
         tip = `Start success`;
-        hilog.info(0x0000, TAG, "startAbilityByType: ", `success`);
+        hilog.info(0x0000, TAG, `startAbilityByType: ${tip}`);
       }
     });
    ```
@@ -405,6 +416,8 @@ struct Index {
                 fileIo.close(file);
               }
             }
+          }).catch((error: BusinessError) => {
+            hilog.error(0x0000, TAG, `photoPickerGetUri failed, error code: ${error.code}, message: ${error.message}`);
           })
 
         }).width('200').margin({ top: 20 })
@@ -414,7 +427,7 @@ struct Index {
           let abilityStartCallback: common.AbilityStartCallback = {
             onError: (code, name, message) => {
               const tip: string = `code:` + code + ` name:` + name + ` message:` + message;
-              hilog.error(0x0000, TAG, "startAbilityByType:", tip);
+              hilog.error(0x0000, TAG, `startAbilityByType: fail, err: ${tip}`);
             },
             onResult: (result) => {
               // 获取到回调结果中编辑后的图片uri并做对应的处理
@@ -422,6 +435,8 @@ struct Index {
               hilog.info(0x0000, TAG, "PhotoEditorCaller result: " + JSON.stringify(result));
               this.readImage(uri).then(imagePixMap => {
                 this.editedImage = imagePixMap;
+              }).catch((error: BusinessError) => {
+                hilog.error(0x0000, TAG, `readImage failed, error code: ${error.code}, message: ${error.message}`);
               });
             }
           }
@@ -437,7 +452,7 @@ struct Index {
               hilog.error(0x0000, TAG, `startAbilityByType: fail, err: ${JSON.stringify(err)}`);
             } else {
               tip = `Start success`;
-              hilog.info(0x0000, TAG, "startAbilityByType: ", `success`);
+              hilog.info(0x0000, TAG, `startAbilityByType: ${tip}`);
             }
           });
 

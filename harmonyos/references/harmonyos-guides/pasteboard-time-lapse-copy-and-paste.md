@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pasteboard-ti
 title: 使用剪贴板进行延迟复制粘贴
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 剪贴板服务 > 使用剪贴板进行延迟复制粘贴
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:54+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:0836a2aebcbf429e4e37fd547c54c927fa4c7fea4827b913b3207a11b70a81da
+scraped_at: 2026-12-27T07:28:20+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:4015374086cdf95ea19a10fe3199489d1575e38e45871d1bc2340a87d4ed8d7a
 ---
 
 ## 场景介绍
@@ -26,10 +26,10 @@ content_hash: sha256:0836a2aebcbf429e4e37fd547c54c927fa4c7fea4827b913b3207a11b70
 
 本方案可以在粘贴前查询数据type信息，应用可以据此决定是否向剪贴板请求数据，因此建议使用本方案实现延迟复制功能。
 
-从API version 21开始，应用退出不仅可以调用延迟复制接口[OH\_Pasteboard\_SetData](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_setdata)主动提交所有复制数据，还可以使用同步延迟数据接口[OH\_Pasteboard\_SyncDelayedDataAsync](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_syncdelayeddataasync)通知剪贴板获取全量数据。
+从API version 21开始，应用退出不仅可以调用延迟复制接口[OH\_Pasteboard\_SetData()](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_setdata)主动提交所有复制数据，还可以使用同步延迟数据接口[OH\_Pasteboard\_SyncDelayedDataAsync()](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_syncdelayeddataasync)通知剪贴板获取全量数据。
 
-1. 当应用使用延迟复制功能复制时，仅将应用支持的数据类型写入剪贴板。应用应在退出时，重新调用[OH\_Pasteboard\_SetData](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_setdata)接口主动提交所有复制数据或调用[OH\_Pasteboard\_SyncDelayedDataAsync](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_syncdelayeddataasync)接口通知剪贴板获取全量数据，等待数据同步完成再继续退出，否则可能导致其他应用粘贴获取不到数据。
-2. 调用[OH\_Pasteboard\_SyncDelayedDataAsync](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_syncdelayeddataasync)接口会延长退出过程，建议应用在复制数据时直接设置数据到剪贴板，而不是调用延迟复制接口[OH\_UdmfRecordProvider\_SetData](../harmonyos-references/capi-udmf-h.md#oh_udmfrecordprovider_setdata)和同步延迟数据接口[OH\_Pasteboard\_SyncDelayedDataAsync](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_syncdelayeddataasync)。
+1. 当应用使用延迟复制功能复制时，仅将应用支持的数据类型写入剪贴板。应用应在退出时，重新调用[OH\_Pasteboard\_SetData()](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_setdata)接口主动提交所有复制数据或调用[OH\_Pasteboard\_SyncDelayedDataAsync()](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_syncdelayeddataasync)接口通知剪贴板获取全量数据，等待数据同步完成再继续退出，否则可能导致其他应用粘贴获取不到数据。
+2. 调用[OH\_Pasteboard\_SyncDelayedDataAsync()](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_syncdelayeddataasync)接口会延长退出过程，建议应用在复制数据时直接设置数据到剪贴板，而不是调用延迟复制接口[OH\_UdmfRecordProvider\_SetData()](../harmonyos-references/capi-udmf-h.md#oh_udmfrecordprovider_setdata)和同步延迟数据接口[OH\_Pasteboard\_SyncDelayedDataAsync()](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_syncdelayeddataasync)。
 3. 延迟复制场景应用异常退出时，无法触发应用退出延迟数据同步流程，会导致其他应用粘贴时获取不到数据。
 
 ### 接口说明
@@ -44,7 +44,7 @@ content_hash: sha256:0836a2aebcbf429e4e37fd547c54c927fa4c7fea4827b913b3207a11b70
 | int OH\_Pasteboard\_SetData(OH\_Pasteboard\* pasteboard, OH\_UdmfData\* data) | 向剪贴板中写入数据。 |
 | OH\_UdmfData \* OH\_Pasteboard\_GetData(OH\_Pasteboard\* pasteboard, int\* status) | 获取剪贴板中的数据。 |
 | OH\_UdmfRecord\*\* OH\_UdmfData\_GetRecords(OH\_UdmfData\* pThis, unsigned int\* count) | 获取OH\_UdmfData中全部的数据记录。 |
-| void OH\_Pasteboard\_SyncDelayedDataAsync(OH\_Pasteboard\* pasteboard, void (\*callback)(int errorCode)) | 通知剪贴板从应用同步所有延迟数据。 当应用使用延迟复制功能复制时，仅将应用支持的数据类型写入剪贴板。应用应在退出时，重新调用[OH\_Pasteboard\_SetData](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_setdata)接口主动提交所有复制数据或调用[OH\_Pasteboard\_SyncDelayedDataAsync](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_syncdelayeddataasync)接口通知剪贴板获取全量数据，等待数据同步完成再继续退出，否则可能导致其他应用粘贴获取不到数据。 |
+| void OH\_Pasteboard\_SyncDelayedDataAsync(OH\_Pasteboard\* pasteboard, void (\*callback)(int errorCode)) | 通知剪贴板从应用同步所有延迟数据。 当应用使用延迟复制功能复制时，仅将应用支持的数据类型写入剪贴板。应用应在退出时，重新调用[OH\_Pasteboard\_SetData()](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_setdata)接口主动提交所有复制数据或调用[OH\_Pasteboard\_SyncDelayedDataAsync()](../harmonyos-references/capi-oh-pasteboard-h.md#oh_pasteboard_syncdelayeddataasync)接口通知剪贴板获取全量数据，等待数据同步完成再继续退出，否则可能导致其他应用粘贴获取不到数据。 |
 
 ### 开发步骤
 
@@ -101,7 +101,7 @@ content_hash: sha256:0836a2aebcbf429e4e37fd547c54c927fa4c7fea4827b913b3207a11b70
        OH_LOG_INFO(LOG_APP, "OH_UdmfRecordProvider finalize.");
    }
    ```
-4. 定义OH\_Pasteboard\_SyncDelayedDataAsync的回调函数。
+4. 定义OH\_Pasteboard\_SyncDelayedDataAsync()的回调函数。
 
    ```
    // 3. 定义应用退出时调用延迟同步接口触发的回调函数。

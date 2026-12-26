@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: PhotoEditorExtensionContext
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > application > PhotoEditorExtensionContext
 category: harmonyos-references
-scraped_at: 2026-12-09T12:39:49+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:da5220200af10c3fbf19130f15c98bbba1339b86b4b4f1e3ebf87b21f8f3f70e
+scraped_at: 2026-12-27T07:30:02+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:bd88e7cb1389a7b772ff443015f121ea1628ecc881c51f058f37fea784695ca8
 ---
 
 PhotoEditorExtensionContext是PhotoEditorExtensionAbility的上下文，继承自ExtensionContext，提供PhotoEditorExtensionAbility的相关配置信息以及保存图片接口。
@@ -52,7 +52,7 @@ saveEditedContentWithUri(uri: string): Promise<AbilityResult>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Params error. Possible causes: 1.Mandatory parameters are left unspecified. 2.Incorrect parameter types. |
+| 401 | [Async] Params error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed. |
 | 29600001 | Internal error. |
 | 29600002 | Image input error. |
 | 29600003 | Image too big. |
@@ -95,7 +95,7 @@ struct Index {
                   + writeLen);
                 let result = await context.saveEditedContentWithUri(filePath);
                 hilog.info(0x0000, TAG,
-                  `saveContentEditingWithUri result: ${JSON.stringify(result)}`);
+                  `saveEditedContentWithUri result: ${JSON.stringify(result)}`);
               } catch (err) {
                 hilog.error(0x0000, TAG, `writeImage failed:${err}`);
               } finally {
@@ -142,7 +142,7 @@ saveEditedContentWithImage(pixelMap: image.PixelMap, option: image.PackingOption
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Params error. Possible causes: 1.Mandatory parameters are left unspecified. 2.Incorrect parameter types. |
+| 401 | [Async] Params error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed. |
 | 29600001 | Internal error. |
 | 29600002 | Image input error. |
 | 29600003 | Image too big. |
@@ -175,7 +175,7 @@ struct Index {
               context.saveEditedContentWithImage(this.originalImage as image.PixelMap,
                 packOpts).then(data => {
                   hilog.info(0x0000, TAG,
-                    `saveContentEditingWithImage result: ${JSON.stringify(data)}`);
+                    `saveEditedContentWithImage result: ${JSON.stringify(data)}`);
                 }).catch((error: BusinessError) => {
                   hilog.error(0x0000, TAG, `saveEditedContentWithImage failed: ${error.message}`);
                 });

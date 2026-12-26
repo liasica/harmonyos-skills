@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesec
 title: TrustedAppService（可信应用服务）
 breadcrumb: API参考 > 系统 > 安全 > Device Security Kit（设备安全服务） > ArkTS API > TrustedAppService（可信应用服务）
 category: harmonyos-references
-scraped_at: 2026-12-25T08:03:28+08:00
-doc_updated_at: 2026-12-24
-content_hash: sha256:a68cd353e5b4718671c5a110fcc9b85dabde6298fee830c1b145e3d5e4f315e3
+scraped_at: 2026-12-27T07:31:30+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:36c5f3c476844026aa4f2bfe81d9fdd7c1cdf589c8aabbb3a43c8c9e8e407444
 ---
 
 本模块提供应用数据的安全证明服务，支持创建证明密钥、销毁证明密钥、初始化证明会话、结束证明会话和获取安全地理位置，能够为安全摄像头和安全地理位置功能提供安全证明能力，确保图像或位置数据未被篡改。
@@ -46,7 +46,7 @@ createAttestKey(options: AttestOptions): Promise<void>
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](errorcode-devicesecurity-taas.md) **。**
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-devicesecurity-taas.md) **。**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -214,7 +214,7 @@ destroyAttestKey(): Promise<void>
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](errorcode-devicesecurity-taas.md) **。**
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-devicesecurity-taas.md) **。**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -277,7 +277,7 @@ initializeAttestContext(userData: string, options: AttestOptions): Promise<Attes
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](errorcode-devicesecurity-taas.md) **。**
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-devicesecurity-taas.md) **。**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -456,7 +456,7 @@ finalizeAttestContext(options: AttestOptions): Promise<void>
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](errorcode-devicesecurity-taas.md) **。**
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-devicesecurity-taas.md) **。**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -525,7 +525,7 @@ getCurrentSecureLocation(timeout : number, priority: LocatingPriority): Promise<
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](errorcode-devicesecurity-taas.md) **。**
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-devicesecurity-taas.md) **。**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -656,7 +656,7 @@ procSecImageTransform(srcSecImage: ArrayBuffer, procParams: SecImageProcParamsAr
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](errorcode-devicesecurity-taas.md) **。**
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-devicesecurity-taas.md) **。**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -901,7 +901,7 @@ async function compressAndCropSecImage(): Promise<void> {
 | width | number | 否 | 否 | 裁剪区域的宽度，即横向的长度，取值范围在 0 到 640 之间的偶数，且需满足 x 与 width 的和不大于 640。单位：像素（pixel）。 |
 | height | number | 否 | 否 | 裁剪区域的高度，即纵向的长度，取值范围在 0 到 480 之间的偶数，且需满足 y 与 height 的和不大于 480。单位：像素（pixel）。 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/iOIP82ESTBWa50lpJdaZjw/zh-cn_image_0000002840627697.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T000327Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3811983B15E982EE382235949D7DE3418DE9AF19ADFCAD2C4C106E5E85EC445)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/EikCIBXlSMWWeaJVb7Em9Q/zh-cn_image_0000002815740778.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T233130Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6B5ECF70B3569609F523626609F84EF79D84842EDDABA7585595F44E8725329)
 
 ## SecImageBuffer
 

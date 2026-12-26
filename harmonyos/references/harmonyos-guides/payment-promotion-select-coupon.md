@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-promo
 title: 选券场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 运营工具 > 平台券 > 选券场景
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:38+08:00
+scraped_at: 2026-12-27T07:29:05+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:9ae8112d7a428901242e44285003ec28fcfb609b69931eeccb9234ca80688806
+content_hash: sha256:ae762676da8ae4be9f25ef1e5cfebee36d201386bc3505d3136fef4510d79c9b
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:9ae8112d7a428901242e44285003ec28fcfb609b69931eeccb9234ca806
 
 选券场景效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/bq8KgSDOTN2l-H6b9B1pKA/zh-cn_image_0000002812746240.png?HW-CC-KV=V1&HW-CC-Date=20261225T000038Z&HW-CC-Expire=31536000000&HW-CC-Sign=F763EEFA8DE5D5EBDDB3FCA51A23D24D12B4F6E090EC1E13CBAE10E2DE25AE69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/3wiPaAooQPaBIrxypS0DAQ/zh-cn_image_0000002843858961.png?HW-CC-KV=V1&HW-CC-Date=20261226T232904Z&HW-CC-Expire=31536000000&HW-CC-Sign=31D9EBAA4FD52F8C7F049958D3056212735302B668B011E48CAE78A31E53470A)
 
 ## 接入流程
 
@@ -33,7 +33,7 @@ content_hash: sha256:9ae8112d7a428901242e44285003ec28fcfb609b69931eeccb9234ca806
 
 关于选券场景的业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/CrR08134R0SGRD9W8nE1Xw/zh-cn_image_0000002840746083.png?HW-CC-KV=V1&HW-CC-Date=20261225T000038Z&HW-CC-Expire=31536000000&HW-CC-Sign=98F6A42CF4E60E979D0940B103D5A4E395B0466AC33412D4975C3CFB0E733F7B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/tJG2d8iIT-GrwnDxtTYqwQ/zh-cn_image_0000002843778981.png?HW-CC-KV=V1&HW-CC-Date=20261226T232904Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF133485D03ED641647E3B82A68521CF4CA0C228C77B5D97639377F9252D20E9)
 
 1. 用户选好商品后进入商家服务结算页。
 2. 商户客户端请求Payment Kit客户端查询用户可用券。

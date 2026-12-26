@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-overa
 title: ATC参数
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 模型转换 > 离线模型转换 > ATC参数
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:53+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:0ac522ff2aabb54387b43f675b62b82405766f015536ca4b451f3075da6f5cae
+scraped_at: 2026-12-27T07:29:13+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:872e995f4f851c81473d7b1ae1181c9262f30424e5f1a2080e66ba3c86424301
 ---
 
 **说明** 
@@ -43,6 +43,7 @@ content_hash: sha256:0ac522ff2aabb54387b43f675b62b82405766f015536ca4b451f3075da6
 | --dynamic\_dims | 支持同一个原始模型生成能支持不同shape输入档位的Davinci模型，该参数指定可以变化的dim值。和\*\*--input\_shape\*\*参数配合使用，在input\_shape参数中可以变化的dim使用-1代替。  该参数中每一种可以变化的dims值使用分号分隔（也称为一档），如果一档中有多个维度，每个维度之间使用逗号分隔。举例：  - 动态batch  --input\_shape = "input\_name1:-1,c,h,w" --dynamic\_dims = "n1;n2;n3"  - 动态分辨率  --input\_shape = "input\_name1:n,-1,-1,c" --dynamic\_dims = "h1,w1;h2,w2"  **说明：** 使用约束：支持可以变化的shape种类最多16种。 | 否 | 不涉及 |
 | --soc\_version | 芯片平台，当--target设置为omc时必须设置。 | 否 | 不涉及 |
 | --target | 目标模型类型。  - om  硬件无关Davinci模型。  - omc  硬件强相关Davinci模型，仅可在--soc\_version指定的平台部署 | 否 | om |
+| save\_weights\_as\_external\_data | 将模型权重保存为外部数据。 | 否 | false |
 
 **说明** 
 

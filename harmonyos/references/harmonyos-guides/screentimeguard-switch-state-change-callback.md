@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/screentimegua
 title: 健康使用设备授权列表页中应用授权开关打开/关闭时触发回调
 breadcrumb: 指南 > 应用服务 > Screen Time Guard Kit（屏幕时间守护服务） > 用户授权管理 > 健康使用设备授权列表页中应用授权开关打开/关闭时触发回调
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:42+08:00
+scraped_at: 2026-12-27T07:29:09+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:7ca57cc10fe40c27b23d737a99aea7808f83ff79b8bdd280c8ce808a0faa95ce
+content_hash: sha256:c9bef8206ff111bdb8823d7097cdd5b320274640b062670a0c19d68a7ade2ff9
 ---
 
 ## 场景介绍
@@ -14,15 +14,15 @@ content_hash: sha256:7ca57cc10fe40c27b23d737a99aea7808f83ff79b8bdd280c8ce808a0fa
 
 **说明** 
 
-1. 健康使用设备授权列表页（访问入口为：设置-健康使用设备-右上角四点设置![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/7bSRx3yiSvCWN9nOYMTbqQ/zh-cn_image_0000002840626165.png?HW-CC-KV=V1&HW-CC-Date=20261225T000042Z&HW-CC-Expire=31536000000&HW-CC-Sign=62FD2874C2B0A67C939E512C3CC59B12E439F79849B77DFADEFB623E407DD0A2)-可访问健康使用设备的应用），用于统一管理所有管控应用的用户授权。
+1. 健康使用设备授权列表页（访问入口为：设置-健康使用设备-右上角四点设置![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/wcuUkSfTTdi-NXDTxu9FWA/zh-cn_image_0000002815739262.png?HW-CC-KV=V1&HW-CC-Date=20261226T232909Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1F63C850DC2415D7A0024377BF3A2CAAF92917416C9AFD6D30634284524EB9D)-可访问健康使用设备的应用），用于统一管理所有管控应用的用户授权。
 2. 若用户已设置健康使用设备的密码，则在此页面取消应用授权时需要输入相应的密码。
 3. 管控应用调用Screen Time Guard Kit接口获取授权或者取消授权时，不会触发onUserAuthSwitchOn/onUserAuthSwitchOff回调方法。只有在健康使用设备授权列表页操作授权开关时才会触发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/RjsGwLEJRW62qR2XVlZ3aw/zh-cn_image_0000002812586310.png?HW-CC-KV=V1&HW-CC-Date=20261225T000042Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD8559F21C068D1870611086A6ECBC210E577E78086A2DD7894265CF2A9E10DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/9Nr70HDkRh2pxrJ--LOwNg/zh-cn_image_0000002815579292.png?HW-CC-KV=V1&HW-CC-Date=20261226T232909Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7C1CF36996F8EA9C93A527343E4CD8D5EDD8F4B08A5A356765CC0FCBA2EFA75)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/OkAz59ApTx6ygPRzaJFSXw/zh-cn_image_0000002812746314.png?HW-CC-KV=V1&HW-CC-Date=20261225T000042Z&HW-CC-Expire=31536000000&HW-CC-Sign=65479B123A169E04938F8A11BAFDE8ADA2B849CC452D317042D30CA0AD9C82D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/Dtxvv8MeTtW2VhwmhdVJwg/zh-cn_image_0000002843859035.png?HW-CC-KV=V1&HW-CC-Date=20261226T232909Z&HW-CC-Expire=31536000000&HW-CC-Sign=4812655562A95221F9C5BB87B56912EB3381562FF30C48F749D0D023F90B709B)
 
 流程说明（以关闭授权开关为例）：
 

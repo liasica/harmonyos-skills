@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Checkbox
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 按钮与选择 > Checkbox
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:17+08:00
+scraped_at: 2026-12-27T07:30:34+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:194eadce9f5b798db09ae83aa5f91e799e12683b99257f638f91b7470052c2a8
+content_hash: sha256:0a215226472b101e446db4365ecb9ab36b1d205e0c3a6d00a18655933e758884
 ---
 
 提供多选框组件，用于在多个选项中进行选择。
@@ -394,7 +394,7 @@ struct CheckboxExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/qvnr9QIjTyyoHfenWtuuiQ/zh-cn_image_0000002812746958.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAE3F1503CF80571AF3924F2E55B8EF1E4A5B49E2E090DE0C3059342F72D22E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/_RuXV8eXTSifWh4FhnRr0w/zh-cn_image_0000002843859671.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=E244532AA3B7E801DB9AFD636A768674263B8AB2BF5E33E1B05745DA82B07338)
 
 ### 示例2（设置多选框颜色）
 
@@ -445,7 +445,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/qlEyNar7QBWkfm6zfjONmg/zh-cn_image_0000002840746801.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CAE3FD094581835107B830CABCB093302CF016C643EAAE42FC7EAC24BEFC9B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/NifjUklPR9ytE32rYj5QTQ/zh-cn_image_0000002843779691.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D9A9F8260B2A40C34673D77B3FAFC4D0E87C0F942E1516E3EB4623B858EAF20)
 
 ### 示例3（自定义多选框样式）
 
@@ -536,7 +536,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/M8eHwSDZSu-sKJ-t693S-g/zh-cn_image_0000002840626811.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4F79BF852BA575039557071301E464CD3DB658D504659A1DCEBD6E94B135B6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/B4EPUNh8RXG1393ZCRUeYA/zh-cn_image_0000002815739900.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=D81D2A44BCFFB08430EC123850EB14CA4062E64506477BBFDDDE033E6333B28C)
 
 ### 示例4（设置文本多选框样式）
 
@@ -593,7 +593,7 @@ struct CheckboxExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/rqJwvMESSGOiuCWLqNTBFg/zh-cn_image_0000002812586954.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=3649139D99C59F3CC834F65EE2C83BED546EBEA5D7AD08142A119748978E653D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/l-edIsQVQOqj3k7-V7mzJA/zh-cn_image_0000002815579930.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=29D04CA14D54429E1AAC0CB22A9B22DED4BDA9924B8A1E49E3F704C4167ED1FD)
 
 ### 示例5（获取多选框选中信息）
 
@@ -753,7 +753,7 @@ struct CheckboxExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/21k8tYOpQ6uRWsZZzBOZMA/zh-cn_image_0000002812746960.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=5249A2A6D26D178583D7996DCB8120341183E651E0B4212711BA59AAAEF57B28)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/ZSIUoPu1SRa4yT2Zuop_kg/zh-cn_image_0000002843859673.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EB62FBB8ABA9E69F7E346334AACD2F0F4912B1039DD2DCFF83F0B5457D567C8)
 
 ### 示例6（设置滑动多选）
 
@@ -966,4 +966,4 @@ enum SelectedState {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/yIuYZHP8TAKDny4uMlgExg/zh-cn_image_0000002840746803.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000217Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F78CD6A58C2A52B2CA453BB9B62B516723ECCCD3760525B903EA351F6D3A6A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/-xuGZ3lzTyyTemegy3Lrwg/zh-cn_image_0000002843779693.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233033Z&HW-CC-Expire=31536000000&HW-CC-Sign=96332B01CB539E25E6BD1B7FA924C1F49B4411A0EE4AD6FB13CEF9B1ECCF12F2)

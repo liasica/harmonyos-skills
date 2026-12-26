@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-node-quer
 title: 查询和操作NDK节点
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (基于NDK构建UI) > 查询和操作NDK节点
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:27+08:00
+scraped_at: 2026-12-27T07:27:52+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:a13613f083d898e3e7c2c5f6dc2c51a8f85d1d5de6d5ed5201261dbf4eb8e61b
+content_hash: sha256:e949b147a5c8df1486a0c1d5e46d2814889cac37c09619c45b9df95dd101e57d
 ---
 
 NDK提供一系列节点查询、遍历、操作能力，通过使用以下接口，开发者可以高效地访问和操控节点。
@@ -479,7 +479,7 @@ const unsigned int VALUE_3 = 50;
    ```
 4. 运行程序，点击按钮，Stack节点会移动到目标位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/8GOIicOiTEqxkW3MDgyRdg/zh-cn_image_0000002840744837.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCAE9AF3EE38EEE857D61FB8C6541F37757ABB5102904CF7A77405AD27A241EC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/d1Qa3r1iQHS8mJH_vmR5gA/zh-cn_image_0000002815577974.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=29A8186033E5BE9BD299270F479547E6DAB790E3AAAC75EE51A2CA7E0A4E294F)
 
 ## 在当前即时帧触发节点属性更新
 
@@ -671,7 +671,7 @@ const unsigned int VALUE_3 = 50;
    ```
 4. 运行程序，点击按钮，切换图片正常展示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/8Yp3vFfxSDK7aqwHwHOVaQ/zh-cn_image_0000002840624845.png?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=C58C3E5EC33EA690D6DED53158B8E9F7DBCE273F7F0FF4A52FC8995AAF27456C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/6XCI4sl3QAi0O1d3yWn8SA/zh-cn_image_0000002843857717.png?HW-CC-KV=V1&HW-CC-Date=20261226T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4860008667C0C6AEA14A3ACFE8DB90ED3394003501C247DA4D30876AB4262CA)
 
 ## 用不同的展开模式获取对应下标的子节点
 
@@ -1140,4 +1140,4 @@ NDK支持通过不同的展开方式获取目标节点下的有效节点信息�
    ```
 4. 运行程序，点击change text visibility后打印text是否在渲染树上。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/5IZ-MsZSRNuJDeEQiOCMcA/zh-cn_image_0000002812584992.png?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=E979779A2188FBBDC18087F8756F81E28A83457400A7453CC08204A99215325E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/QZ79bew1Rdulc06V9zHejg/zh-cn_image_0000002843777735.png?HW-CC-KV=V1&HW-CC-Date=20261226T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=71AD59E1247DF485500CC2AE2409BF3D67A0FAA2C4FB183CC3394736B8E2B10B)

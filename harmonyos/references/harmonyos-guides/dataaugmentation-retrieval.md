@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/dataaugmentat
 title: 智慧化数据检索-ArkTS
 breadcrumb: 指南 > 应用框架 > Data Augmentation Kit（数据增强服务） > 智慧化数据检索-ArkTS
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:35+08:00
+scraped_at: 2026-12-27T07:27:59+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:28ff940ad300e4f95d5853faa734b01727b17dbdd6c07c9635ce5cb481949098
+content_hash: sha256:9031607b709cac84975cf003f010e4042c781559e328b02b2a5029f6e6df0821
 ---
 
 ## 场景介绍
@@ -70,7 +70,7 @@ content_hash: sha256:28ff940ad300e4f95d5853faa734b01727b17dbdd6c07c9635ce5cb4819
 
 以多路召回结果作为输入，基于RRF算法实现多路召回结果的重排，并支持多路召回的每路进行权重配置。RRF算法通常会根据元素在各个召回策略中的排名来计算RRF得分。例如，对于一个元素在不同召回策略中的排名分别为\_r\_1,\_r\_2,⋯,r\*\*n，其RRF得分可以通过以下公式来计算。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/rM77VXYoQVa3hsS54X9tgg/zh-cn_image_0000002840745075.png?HW-CC-KV=V1&HW-CC-Date=20261224T235934Z&HW-CC-Expire=31536000000&HW-CC-Sign=96EC5D310624FD4FF6F66DB14C012A9545E0213EDAD51166A536857E61DF3155)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/qqxuJu1hT3aK9JR2ue1rpg/zh-cn_image_0000002815578212.png?HW-CC-KV=V1&HW-CC-Date=20261226T232759Z&HW-CC-Expire=31536000000&HW-CC-Sign=04884346DD1D3ABAFF4B7E9D5FE62CAFE30486FF4B410F0EA82BF7E9028FD9D0)
 
 其中\_k\_是一个常数，用于调整排名的影响程度。通过计算每个元素的RRF得分，将元素根据得分进行排序，得到结果列表。
 

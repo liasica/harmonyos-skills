@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pseudo-i18n-t
 title: 翻译伪本地化测试
 breadcrumb: 指南 > 应用框架 > Localization Kit（本地化开发服务） > 本地化测试 > 伪本地化测试 > 翻译伪本地化测试
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:37+08:00
+scraped_at: 2026-12-27T07:28:02+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:0572380a3cd601a1d009097f905607a7db529230716f0d58e0c380c8eb6ae333
+content_hash: sha256:eaeab15513d5e95c057c2516704c703646ea42d629f0fd6d860ae72dd8ff0fcf
 ---
 
 ## 使用场景
@@ -27,7 +27,7 @@ content_hash: sha256:0572380a3cd601a1d009097f905607a7db529230716f0d58e0c380c8eb6
 
 ## 测试事项
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/6QJ97BrSSHeJAj6pC59gCQ/zh-cn_image_0000002812585306.png?HW-CC-KV=V1&HW-CC-Date=20261224T235937Z&HW-CC-Expire=31536000000&HW-CC-Sign=349E9FD979AE97BAA8B2210AC6CAC0E7928B7FACA6BF2CDA08D29ADE6D1E28AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/taPG3CsOQaS3UMLKe4CaWw/zh-cn_image_0000002843778051.png?HW-CC-KV=V1&HW-CC-Date=20261226T232802Z&HW-CC-Expire=31536000000&HW-CC-Sign=B592698E7E49AE4A544B351672F694C7C71F24B6621FF720C90AA0907A7ADDB7)
 
 1. 检查界面截断、变形或布局异常等问题。其中，界面截断可通过观察界面字符串是否以“]”正确结尾，看不到“]”说明界面字符串未完整显示。
 2. 检查硬编码问题。如果界面需要翻译的文字未处理为伪翻译格式，说明代码中存在对界面文字的硬编码。

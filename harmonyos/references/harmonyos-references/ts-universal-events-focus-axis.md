@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 焦点轴事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 基础输入事件 > 焦点轴事件
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:08+08:00
+scraped_at: 2026-12-27T07:30:26+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:a23606ad2360688ce17c6497d520117b8cbc2c02721daea5574e02b18f3df86e
+content_hash: sha256:c157af67ae8938584da0db2e1ae90c2116201e94a270bc92357554f19968b49a
 ---
 
 焦点轴事件是指在与游戏手柄交互时，通过十字按键或者操纵杆上报的轴事件，此轴事件通过获得焦点的组件分发并回调给应用。若组件默认可获焦，如Button，则不需要额外设置属性。若组件在默认情况下不可获焦，如Text和Image，可以通过将[focusable](ts-universal-attributes-focus.md#focusable)属性设置为true来启用焦点轴事件。
@@ -98,4 +98,4 @@ struct FocusAxisEventExample {
 
 游戏手柄操纵杆移动时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/IFiU6jf9R6i-XVx6cS646Q/zh-cn_image_0000002840746531.png?HW-CC-KV=V1&HW-CC-Date=20261225T000208Z&HW-CC-Expire=31536000000&HW-CC-Sign=33830F266623F4A057BE7B2327A2C524394F047154D9FF6898C6DA2D6FAA58E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/idV4rlziRWmRRvg3WSENmA/zh-cn_image_0000002843779427.png?HW-CC-KV=V1&HW-CC-Date=20261226T233025Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E39651D1FB92DF1A0A3E501334679E537EEC9A4E2EDC3F3622EB43414F94214)

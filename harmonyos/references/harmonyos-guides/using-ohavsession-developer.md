@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-ohavses
 title: 媒体会话提供方(C/C++)
 breadcrumb: 指南 > 媒体 > AVSession Kit（音视频播控服务） > 本地媒体会话 > 媒体会话提供方(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:02+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:e58702afbce92ed71519f0ccdab35592edf8019425032c11e892f94c9615f6eb
+scraped_at: 2026-12-27T07:28:35+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:7428b856f5b67694db60719f59dd9adb20e7607b7801b30fa86d4dff264c3a83
 ---
 
 使用OHAVSession系统提供的C API实现媒体会话提供方，从而在媒体会话控制方（例如播控中心）中展示媒体相关信息，及响应媒体会话控制方下发的播控命令。
@@ -40,12 +40,13 @@ target_link_libraries(entry PUBLIC libohavsession.so)
    OH_AVSession_Activate(avsession);
    ```
 
-   AVSession\_Type包含如下四种类型：
+   AVSession\_Type包含如下五种类型：
 
    * SESSION\_TYPE\_AUDIO
    * SESSION\_TYPE\_VIDEO
    * SESSION\_TYPE\_VOICE\_CALL
    * SESSION\_TYPE\_VIDEO\_CALL
+   * SESSION\_TYPE\_PHOTO
 2. 应用内播放对应的媒体资源时，同步设置媒体元数据信息。
 
    要设置元数据，需使用OH\_AVMetadataBuilder构造具体的数据，生成一个OH\_AVMetadata，最后将生成的OH\_AVMetadata设置给OH\_AVSession。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfusc
 title: ArkGuard混淆实践指导
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard源码混淆工具 > ArkGuard混淆实践指导
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:15+08:00
+scraped_at: 2026-12-27T07:27:41+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:af37e1e5bc42b6b59a993b3b2a82801688c72d52c40fdc7359fc5831846700c0
+content_hash: sha256:ef6e336b6efebb30cae46458862260ac7a7e100fc42f1d112fe36f88099f5376
 ---
 
 ## 概述
@@ -45,11 +45,11 @@ enable默认为false，默认不开启源码混淆功能（在DevEco Studio 5.0.
 
 **图 1** DevEco Studio选择Release编译模式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/9wRfQPogQ3WSs0SrDc2AEw/zh-cn_image_0000002812584190.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=B51A77B10BF758897D1743D5BB5EA43B4179CF514C05B3288B0FAFD73D26ABCA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/wS-cc2f_TGy6i-BXtNCeXw/zh-cn_image_0000002815577172.png?HW-CC-KV=V1&HW-CC-Date=20261226T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=C482FD4171153C8D11F521EBD1B00CF8A0996C9AEFC82E48404F86108E7C527B)
 
 **图 2** DevEco Studio指定模块编译
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Wp0EleptST-0gDzvouQfcw/zh-cn_image_0000002812744192.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D8D827FEA863BADEE60C1FE7CE53A6749BAF25FE63269A9A7BF26B7A621AEAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/ByX78PSESJSLuhQv4hSgJg/zh-cn_image_0000002843856915.png?HW-CC-KV=V1&HW-CC-Date=20261226T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=4642C0DC9B8F3055277A42FE16208C112C9732B0B3510EA338E142ABBBDB16F2)
 
 ## 混淆配置能力
 
@@ -65,13 +65,13 @@ enable默认为false，默认不开启源码混淆功能（在DevEco Studio 5.0.
 
 **图 3** 编译配置文件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/hnjd1DwfT_i2z-HJmoVckA/zh-cn_image_0000002840744035.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=59EB6B97028C5B2BE502D1E37B447C5458981629A97369B54AEE188288E02241)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/S7hs6HPWQ-qJUKwvFDSkgQ/zh-cn_image_0000002843776933.png?HW-CC-KV=V1&HW-CC-Date=20261226T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=4369B1F503EEE166F3724318627573D22D2CD7153E2D7C1E247C47534DE93B1B)
 
 新建工程时，每个模块下都有obfuscation-rules.txt文件，用于配置混淆。
 
 **图 4** 混淆配置文件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/o5U7dersRRGO-ksPiczNVA/zh-cn_image_0000002840624041.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=9653F76E544FE941800136AD4718C4D69957438B67B3A95E5C7BCFA5EBA75D32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/zzbGh92gTraGZcgB0y8s2w/zh-cn_image_0000002815737144.png?HW-CC-KV=V1&HW-CC-Date=20261226T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=D73BFC78596C9AE7849E0D1B71742D568BD96F4892BE6566D40841119AE2CCA0)
 
 在上图中，obfuscation-rules.txt文件中添加了-enable-property-obfuscation和-enable-toplevel-obfuscation开关，表示已启用属性混淆和顶层作用域名称混淆。
 
@@ -143,7 +143,7 @@ DevEco Studio混淆选项及功能描述如下：
 
     **图 5** DevEco Studio编译产物与缓存文件
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/gz2yfYGIS_mY1jiPwvV1Dg/zh-cn_image_0000002812584192.png?HW-CC-KV=V1&HW-CC-Date=20261224T235915Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFBEC18A12DDCE2E07E6531B9FAC48C107541D213C2CA8875D556014623ACBF0)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/To8xID23SUCQDXh4QyEsqw/zh-cn_image_0000002815577174.png?HW-CC-KV=V1&HW-CC-Date=20261226T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE975A203205E5E5B13448F87935DE1C3ED0420896D399C7A7D30C17987883E4)
 
 ## 调试
 

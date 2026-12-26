@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-ap
 title: exerciseSequenceHelper (锻炼记录类型常量)(Lite)
 breadcrumb: API参考 > 应用服务 > Health Service Kit（运动健康服务） > ArkTS API > 运动健康数据类型常量及模型定义 > exerciseSequenceHelper (锻炼记录类型常量)(Lite)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:19+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:890028527042457543e100c1e2abfa5ee06390630d2249391b6d2aa9e34701ac
+scraped_at: 2026-12-27T07:33:11+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:891f94fccfef2b0b6bec4a7ba3f6a59c92dd8a5a59fd66464dfb04193840733a
 ---
 
 本模块提供锻炼记录数据类型常量及数据模型。
@@ -358,7 +358,7 @@ type DetailFields = healthFields.StrengthTrainingDetail
 | --- | --- |
 | [healthFields.StrengthTrainingDetail](health-api-healthfields-lite.md#strengthtrainingdetail) | 力量训练详情数据字段列表。 |
 
-## OutdoorSnowboard
+## outdoorSnowboard
 
 户外单板滑雪数据类型常量及数据模型。
 
@@ -412,7 +412,7 @@ type DetailFields = healthFields.OutdoorSnowboardDetail
 | --- | --- |
 | [healthFields.OutdoorSnowboardDetail](health-api-healthfields-lite.md#outdoorsnowboarddetail) | 户外单板滑雪详情数据字段列表。 |
 
-## OutdoorSkiing
+## outdoorSkiing
 
 户外双板滑雪数据类型常量及数据模型。
 
@@ -466,7 +466,7 @@ type DetailFields = healthFields.OutdoorSkiingDetail
 | --- | --- |
 | [healthFields.OutdoorSkiingDetail](health-api-healthfields-lite.md#outdoorskiingdetail) | 户外双板滑雪详情数据字段列表。 |
 
-## IndoorSnowboard
+## indoorSnowboard
 
 室内单板滑雪数据类型常量及数据模型。
 
@@ -520,7 +520,7 @@ type DetailFields = healthFields.IndoorSnowboardDetail
 | --- | --- |
 | [healthFields.IndoorSnowboardDetail](health-api-healthfields-lite.md#indoorsnowboarddetail) | 室内单板滑雪详情数据字段列表。 |
 
-## IndoorSkiing
+## indoorSkiing
 
 室内双板滑雪数据类型常量及数据模型。
 
@@ -574,7 +574,7 @@ type DetailFields = healthFields.IndoorSkiingDetail
 | --- | --- |
 | [healthFields.IndoorSkiingDetail](health-api-healthfields-lite.md#indoorskiingdetail) | 室内双板滑雪详情数据字段列表。 |
 
-## CrossCountrySkiing
+## crossCountrySkiing
 
 越野滑雪数据类型常量及数据模型。
 
@@ -628,7 +628,7 @@ type DetailFields = healthFields.CrossCountrySkiingDetail
 | --- | --- |
 | [healthFields.CrossCountrySkiingDetail](health-api-healthfields-lite.md#crosscountryskiingdetail) | 越野滑雪详情数据字段列表。 |
 
-## SkiMountaineering
+## skiMountaineering
 
 滑雪登山数据类型常量及数据模型。
 
@@ -682,7 +682,7 @@ type DetailFields = healthFields.SkiMountaineeringDetail
 | --- | --- |
 | [healthFields.SkiMountaineeringDetail](health-api-healthfields-lite.md#skimountaineeringdetail) | 滑雪登山详情数据字段列表。 |
 
-## Padel
+## padel
 
 笼式网球数据类型常量及数据模型。
 
@@ -736,7 +736,7 @@ type DetailFields = healthFields.PadelDetail
 | --- | --- |
 | [healthFields.PadelDetail](health-api-healthfields-lite.md#padeldetail) | 笼式网球详情数据字段列表。 |
 
-## Running
+## running
 
 户外跑步数据类型常量及数据模型。
 
@@ -790,7 +790,7 @@ type DetailFields = healthFields.RunningDetail
 | --- | --- |
 | [healthFields.RunningDetail](health-api-healthfields-lite.md#runningdetail) | 户外跑步详情数据字段列表。 |
 
-## Pilates
+## pilates
 
 普拉提数据类型常量及数据模型。
 
@@ -844,7 +844,7 @@ type DetailFields = healthFields.PilatesDetail
 | --- | --- |
 | [healthFields.PilatesDetail](health-api-healthfields-lite.md#pilatesdetail) | 普拉提详情数据字段列表。 |
 
-## FreeTraining
+## freeTraining
 
 自由训练数据类型常量及数据模型。
 
@@ -898,7 +898,7 @@ type DetailFields = healthFields.FreeTrainingDetail
 | --- | --- |
 | [healthFields.FreeTrainingDetail](health-api-healthfields-lite.md#freetrainingdetail) | 自由训练详情数据字段列表。 |
 
-## Cycling
+## cycling
 
 户外骑行数据类型常量及数据模型。
 

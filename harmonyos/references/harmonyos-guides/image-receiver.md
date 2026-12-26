@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-receive
 title: 使用ImageReceiver完成图片接收
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(ArkTS) > 图片接收 > 使用ImageReceiver完成图片接收
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:15+08:00
-doc_updated_at: 2026-12-18
+scraped_at: 2026-12-27T07:28:38+08:00
+doc_updated_at: 2026-12-26
 content_hash: sha256:4c1a34100e9409250bc4dbfb65907c36c6e3e732fd2e8f242b698462988b58b9
 ---
 

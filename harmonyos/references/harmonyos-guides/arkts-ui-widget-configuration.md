@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: 配置ArkTS卡片的配置文件
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > 配置ArkTS卡片的配置文件
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:57:16+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:209970b1462e907fdf4a61f04a3a03d06a6c8f5e5cf0b6f74dde880010a6228b
+scraped_at: 2026-12-27T07:28:00+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:f988b0a0023e34da60c8928dbc22352049743fe485a59ba01f279e34171b51a1
 ---
 
 卡片相关的配置文件包括[FormExtensionAbility](../harmonyos-references/js-apis-app-form-formextensionability.md)配置和卡片配置。如果是[独立卡片包](arkts-ui-widget-creation.md#方式二独立包方式创建卡片)，还会包含[独立卡片包配置](arkts-ui-widget-configuration.md#独立卡片包配置)。
@@ -88,14 +88,14 @@ content_hash: sha256:209970b1462e907fdf4a61f04a3a03d06a6c8f5e5cf0b6f74dde880010a
 | window | 用于定义与显示窗口相关的配置。  **说明：**  该字段仅对JS卡片生效。 | 对象 | 可缺省，缺省值参考[window标签](arkts-ui-widget-configuration.md#window标签)表格。 |
 | isDefault | 表示该卡片是否为默认卡片(在卡片中心内希望优先展示的卡片)，每个应用有且只有一个默认卡片。  - true：默认卡片。  - false：非默认卡片。  **说明：**  应用上架时每个应用只允许配置一张默认卡片。 | 布尔值 | 否 |
 | colorMode(deprecated) | 表示卡片的主题样式，取值范围如下：  - auto：跟随系统的颜色模式值选取主题。  - dark：深色主题。  - light：浅色主题。  **说明：**  1. 从API version 12开始支持该配置项，从API version 20开始废弃该配置项，卡片主题样式统一跟随系统的颜色模式。  2. 该字段仅对JS卡片生效。 | 字符串 | 可缺省，缺省值为“auto”。 |
-| supportDimensions | 表示卡片支持的外观规格，取值范围：  - 1 \* 1：表示1行1列的一宫格。  - 1 \* 2：表示1行2列的二宫格。  - 2 \* 2：表示2行2列的四宫格。  - 2 \* 4：表示2行4列的八宫格。  - 2 \* 3：表示2行3列的六宫格。  - 3 \* 3：表示3行3列的九宫格。  - 4 \* 4：表示4行4列的十六宫格。  - 6 \* 4：表示6行4列的二十四宫格。  **说明**：具体设备支持情况参考[supportDimensions字段与设备支持关系表](arkts-ui-widget-configuration.md#supportdimensions字段与设备支持关系表)。 | 字符串数组 | 否 |
+| supportDimensions | 表示卡片支持的外观规格，取值范围：  - 1 \* 1：表示1行1列的一宫格。  - 1 \* 2：表示1行2列的二宫格。  - 2 \* 2：表示2行2列的四宫格。  - 2 \* 4：表示2行4列的八宫格。  - 2 \* 3：表示2行3列的六宫格。  - 3 \* 3：表示3行3列的九宫格。  - 4 \* 4：表示4行4列的十六宫格。  - 6 \* 4：表示6行4列的二十四宫格。  - 2 \* 1：表示2行1列的二宫格。  - 4 \* 2：表示4行2列的八宫格。  **说明**： 2 \* 1和 4 \* 2从API版本26.1.0开始支持。具体设备支持情况参考[supportDimensions字段与设备支持关系表](arkts-ui-widget-configuration.md#supportdimensions字段与设备支持关系表)。 | 字符串数组 | 否 |
 | defaultDimension | 表示卡片的默认尺寸，取值必须在该卡片supportDimensions配置的列表中。 | 字符串 | 否 |
 | updateEnabled | 表示卡片是否支持周期性刷新（包含定时刷新和定点刷新），取值范围：  - true：表示支持周期性刷新，可以在定时刷新（updateDuration）和定点刷新（scheduledUpdateTime）两种方式任选其一，当两者同时配置时，定时刷新优先生效。  - false：表示不支持周期性刷新。 | 布尔类型 | 否 |
 | scheduledUpdateTime | 表示卡片的[定点刷新](arkts-ui-widget-passive-refresh.md#卡片定点刷新)的时刻，采用24小时制，精确到分钟，例如："10:30"。  **说明：**  updateDuration参数优先级高于scheduledUpdateTime，两者同时配置时，以updateDuration配置的刷新时间为准。 | 字符串 | 可缺省，缺省值为“0:0”，缺省时不进行定点刷新。 |
 | updateDuration | 表示[卡片定时刷新](arkts-ui-widget-passive-refresh.md#卡片定时刷新)的更新周期，单位为30分钟，取值为自然数。  当取值为0时，表示该参数不生效。  当取值为正整数N时，表示刷新周期为30\*N分钟。  **说明：**  updateDuration参数优先级高于scheduledUpdateTime，两者同时配置时，以updateDuration配置的刷新时间为准。 | 数值 | 可缺省，缺省值为0。 |
 | formConfigAbility | 表示桌面点击编辑后，需要拉起的ability路径，采用URI格式。 | 字符串 | 可缺省，缺省值为空。 |
 | metadata | 表示卡片的自定义信息，参考[Metadata](../harmonyos-references/js-apis-bundlemanager-metadata.md)数组标签。 | 对象 | 可缺省，缺省值为空。 |
-| dataProxyEnabled | 表示卡片是否支持卡片代理刷新，取值范围：  - true：表示支持代理刷新。  - false：表示不支持代理刷新。  设置为true时，[定时刷新和下次刷新](arkts-ui-widget-passive-refresh.md#卡片定时刷新)不生效，但不影响[定点刷新](arkts-ui-widget-passive-refresh.md#卡片定点刷新)。  **说明：**  从API version 12开始，支持该字段。 | 布尔类型 | 可缺省，缺省值为false。 |
+| dataProxyEnabled | 表示卡片是否支持卡片代理刷新，取值范围：  - true：表示支持代理刷新。  - false：表示不支持代理刷新。  设置为true时，在API版本26.0.0之前，[定时刷新](arkts-ui-widget-passive-refresh.md#卡片定时刷新)和使用[formProvider.setFormNextRefreshTime](../harmonyos-references/js-apis-app-form-formprovider.md#formprovidersetformnextrefreshtime)指定下次刷新不生效。从API版本26.0.0开始，卡片代理刷新、定时刷新和下次刷新可以同时生效。  **说明：**  从API version 12开始，支持该字段。 | 布尔类型 | 可缺省，缺省值为false。 |
 | isDynamic | 表示此卡片是否为动态卡片（仅针对ArkTS卡片生效）。  - true：为[动态卡片](arkts-form-overview.md#动态卡片) 。  - false：为[静态卡片](arkts-form-overview.md#静态卡片)。 | 布尔类型 | 可缺省，缺省值为true。 |
 | fontScaleFollowSystem | 表示卡片使用方设置此卡片的字体是否支持跟随系统变化。  - true：支持跟随系统字体大小变化。  - false：不支持跟随系统字体大小变化。 | 布尔类型 | 可缺省，缺省值为true。 |
 | supportShapes | 表示卡片的显示形状，取值范围如下：  - rect：表示矩形卡片。  - circle：表示圆形卡片。 | 字符串数组 | 可缺省，缺省值：["rect"]。 |

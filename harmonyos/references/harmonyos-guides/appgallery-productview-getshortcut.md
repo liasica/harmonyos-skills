@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appgallery-pr
 title: 查询应用内快捷方式
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > 应用市场推荐 > 应用内快捷方式 > 查询应用内快捷方式
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:24+08:00
+scraped_at: 2026-12-27T07:28:50+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:bb061414450c6fc30b4c6c51c3f072a5fcf9152f7722327be3cc2840d5a427d7
+content_hash: sha256:233a0e946a07d2f31764a6323e7c2c45a6b9347bbe6202ed8e3a64d97c362308
 ---
 
 **说明** 
@@ -18,7 +18,7 @@ content_hash: sha256:bb061414450c6fc30b4c6c51c3f072a5fcf9152f7722327be3cc2840d5a
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/isMe5R_3SjOlsPp121mW-Q/zh-cn_image_0000002840625749.png?HW-CC-KV=V1&HW-CC-Date=20261225T000024Z&HW-CC-Expire=31536000000&HW-CC-Sign=184B908B112A4DF18C3A761D858CBE96CA02ED791EA2E2F7D81216A71A59039C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/X2TvRLu0QQWrx9CqkqzwFQ/zh-cn_image_0000002843858617.png?HW-CC-KV=V1&HW-CC-Date=20261226T232850Z&HW-CC-Expire=31536000000&HW-CC-Sign=B906417DDCF62FF75C6930B66700017520520F19C13DB4FE4561A238A293D8A5)
 
 1. 用户需要查询当前应用的快捷方式。
 2. 应用调用[getPinShortcutInfos](../harmonyos-references/store-productviewmanager.md#productviewmanagergetpinshortcutinfos)接口获取快捷方式信息。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: Column
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 行列与堆叠 > Column
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:14+08:00
+scraped_at: 2026-12-27T07:30:32+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:2ff0cfddf4a610b36d52b9860cfb28a59ada74899e0e6c480370c4164d3b6037
+content_hash: sha256:f8853fde3bff8db81330a04cfbb30cea03d684b481c911fdb614318fdaeba22b
 ---
 
 沿垂直方向布局的容器。适用于需要将多个子组件按垂直方向依次排列的场景，如列表项、表单项、卡片内容等。支持设置子组件间距、对齐方式等属性，能够快速实现垂直方向的线性布局。
@@ -275,7 +275,7 @@ struct ColumnExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/QC-SvxsPQHSvNj48_5Z8Xg/zh-cn_image_0000002812586830.png?HW-CC-KV=V1&HW-CC-Date=20261225T000213Z&HW-CC-Expire=31536000000&HW-CC-Sign=189E864C5429CB7EC75D34035FEAED498A23F063CA9E9C5B59CFE32CC1060D4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/wxfGcS66QhGvlRog-DkdLg/zh-cn_image_0000002815579808.png?HW-CC-KV=V1&HW-CC-Date=20261226T233031Z&HW-CC-Expire=31536000000&HW-CC-Sign=84ECDB5A6C6DE9D79ADAB0CA188779D950DA5B2A4F6F7ABA43922BB274C96AE6)
 
 ### 示例2（设置反转属性）
 
@@ -305,4 +305,4 @@ struct ColumnReverseSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/y6G_wwj_RVqBgfpW0LjxlQ/zh-cn_image_0000002812746836.png?HW-CC-KV=V1&HW-CC-Date=20261225T000213Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A85A526DD9DE12CF7B7B2B327B8AA673A0E6F3507DB38D52E4196B4EEEEE51B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/6QwV3EStSmSrwTnXDqjlmA/zh-cn_image_0000002843859551.png?HW-CC-KV=V1&HW-CC-Date=20261226T233031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A8A3415F9C5953DB7EEFB222CCFFBA207D994877035310F6F3651DF904DE760)

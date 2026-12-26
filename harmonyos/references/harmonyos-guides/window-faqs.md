@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-faqs
 title: 窗口开发常见问题
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口开发常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:25+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:9d34865224fa78c9c6cf7bff812f2694b088f110b30e2d3da8fd781c0221d560
+scraped_at: 2026-12-27T07:27:56+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:7ce458c2eac5244c5a246a52a5b1fe4d9214cd6e299ee3c3214d303c0863b0ac
 ---
 
 ## 如何在应用A启动过程中拉起另一个应用B
@@ -97,7 +97,7 @@ export default class EntryAbility extends UIAbility {
 
 固定态软键盘为一种特定的避让区域类型，[AvoidAreaType](../harmonyos-references/arkts-apis-window-e.md#avoidareatype7)中对应为固定态软键盘（TYPE\_KEYBOARD）类型，可以通过[getWindowAvoidArea()](../harmonyos-references/arkts-apis-window-window.md#getwindowavoidarea9)和[on('avoidAreaChange')](../harmonyos-references/arkts-apis-window-window.md#onavoidareachange9)动态监听软键盘避让区高度的变化。
 
-另外，开发者也可以通过[on('keyboardHeightChange')](../harmonyos-references/arkts-apis-window-window.md#onkeyboardheightchange7)接口监听软键盘的占用高度。与避让区域不同的是，此接口回调仅返回软键盘的高度数值（number），而[on('avoidAreaChange')](../harmonyos-references/arkts-apis-window-window.md#onavoidareachange9)回调会返回整个软键盘区域（[Rect](../harmonyos-references/arkts-apis-window-i.md#rect7)）。
+另外，开发者也可以通过[on('keyboardHeightChange')](../harmonyos-references/arkts-apis-window-window.md#onkeyboardheightchange7)接口监听软键盘的占用高度。与避让区域不同的是，此接口回调仅返回软键盘的高度数值（number），而[on('avoidAreaChange')](../harmonyos-references/arkts-apis-window-window.md#onavoidareachange9)的回调参数为[AvoidAreaOptions](../harmonyos-references/arkts-apis-window-i.md#avoidareaoptions12)，包含避让区域类型和对应的避让区域信息。
 
 ```ts
 import { UIAbility } from '@kit.AbilityKit';
@@ -347,7 +347,7 @@ struct OrientationTestView {
 
 先通过[display.getDefaultDisplaySync()](../harmonyos-references/js-apis-display.md#displaygetdefaultdisplaysync9)获取当前默认的Display实例对象。
 
-再通过该实例对象获取对应的[Orientation](../harmonyos-references/js-apis-display.md#orientation10)属性，以判断当前设备的横竖屏状态。
+再通过该实例对象获取对应的[orientation](../harmonyos-references/js-apis-display.md#属性)属性，以判断当前设备的横竖屏状态。
 
 Orientation是显示设备当前显示的方向枚举，具体包括以下四种类型：
 
@@ -360,7 +360,7 @@ Orientation是显示设备当前显示的方向枚举，具体包括以下四种
 
 **说明** 
 
-通过[setPreferredOrientation](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9-1)接口设置旋转策略为LANDSCAPE，此时通过以上步骤获取到的[Orientation](../harmonyos-references/js-apis-display.md#orientation10)属性为反向横屏（即LANDSCAPE\_INVERTED），这是因为窗口的方向与屏幕的方向定义不一致。开发者也可以通过[convertOrientationAndRotation()](../harmonyos-references/arkts-apis-window-window.md#convertorientationandrotation23)来获取转换结果。
+通过[setPreferredOrientation](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9-1)接口设置旋转策略为LANDSCAPE，此时通过以上步骤获取到的[orientation](../harmonyos-references/js-apis-display.md#属性)属性为反向横屏（即LANDSCAPE\_INVERTED），这是因为窗口的方向与屏幕的方向定义不一致。开发者也可以通过[convertOrientationAndRotation()](../harmonyos-references/arkts-apis-window-window.md#convertorientationandrotation23)来获取转换结果。
 
 示例代码如下所示：
 
@@ -370,7 +370,7 @@ import { display } from '@kit.ArkUI';
 let displayClass: display.Display | null = null;
 try {
   displayClass = display.getDefaultDisplaySync();
-  let orientation = displayClass.Orientation;
+  let orientation = displayClass.orientation;
 } catch (exception) {
   console.error(`Failed to get default display. Code: ${exception.code}, message: ${exception.message}`);
 }

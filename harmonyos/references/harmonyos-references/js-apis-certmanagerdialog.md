@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.security.certManagerDialog (证书管理对话框模块)"
 breadcrumb: API参考 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > ArkTS API > @ohos.security.certManagerDialog (证书管理对话框模块)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:26+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:9a40820ca520e334bbd54fb6aaffda5ef5e57026473c830af99e29db749e66e1
+scraped_at: 2026-12-27T07:31:34+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:b0731910ddec59cd57db04d19a2e5107ac73721addb367d730e181501962a2c5
 ---
 
 证书管理对话框主要提供打开证书管理界面的能力，用户在打开的证书管理对话框可对证书进行查看和管理（安装、卸载、授权）。
@@ -251,7 +251,7 @@ openInstallCertificateDialog(context: common.Context, certType: CertificateType,
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | context | [common.Context](js-apis-app-ability-common.md#context) | 是 | 表示应用的上下文信息。 |
-| certType | [CertificateType](js-apis-certmanagerdialog.md#certificatetype14) | 是 | 表示安装证书类型，目前仅支持CA\_CERT、CREDENTIAL\_USER、CREDENTIAL\_SYSTEM。 |
+| certType | [CertificateType](js-apis-certmanagerdialog.md#certificatetype14) | 是 | 表示安装证书类型，支持CA\_CERT，从API版本23开始支持CREDENTIAL\_USER和CREDENTIAL\_SYSTEM。 |
 | certScope | [CertificateScope](js-apis-certmanagerdialog.md#certificatescope14) | 是 | 表示安装证书的使用范围，目前仅支持CURRENT\_USER、NOT\_SPECIFIED。 |
 | cert | Uint8Array | 是 | 表示证书数据，大小不超过8KB。  当certType为CA\_CERT，应为PEM或DER编码格式的证书数据。  当certType为CREDENTIAL\_USER或CREDENTIAL\_SYSTEM，应为P12编码格式的证书凭据数据。 |
 

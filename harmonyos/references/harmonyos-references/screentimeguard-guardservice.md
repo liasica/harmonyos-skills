@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/screentim
 title: "@hms.utilityApplication.screenTimeGuard.guardService（屏幕时间守护服务）"
 breadcrumb: API参考 > 应用服务 > Screen Time Guard Kit（屏幕时间守护服务） > ArkTS API > @hms.utilityApplication.screenTimeGuard.guardService（屏幕时间守护服务）
 category: harmonyos-references
-scraped_at: 2026-12-19T07:35:06+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:c4a03636a5f43d7d8190655037533277e2d96c3a84eaffa60815ebd418fb09b3
+scraped_at: 2026-12-27T07:33:28+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:e74428ba70c10b7690b06bedfc70d5e647f3760d7662b6aeaa2f25dabbc86dda
 ---
 
 ## 模块概述
@@ -696,7 +696,7 @@ startGuardStrategy(strategyName: string): Promise<void>
 | 201 | Permission verification failed. The application does not have the permission required to call the API. |
 | 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. |
 | 801 | Capability not supported. function startGuardStrategy can not work correctly due to limited device capabilities. |
-| 1019000001 | Internal error. Possible causes: 1. Failed to start the process. 2. Failed to access the database. |
+| 1019000001 | Internal error. |
 | 1019000002 | The user has not authorized the application to access this interface. |
 | 1019000006 | Nonexistent strategy. |
 | 1019000007 | The strategy is already being executed. |
@@ -748,7 +748,7 @@ startGuardStrategy(strategyName: string, startDate: Date): Promise<void>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | 201 | Permission verification failed. The application does not have the permission required to call the API. |
-| 1019000001 | Internal error. |
+| 1019000001 | Internal error. Possible causes: 1. Failed to start the process. 2. Failed to access the database. |
 | 1019000002 | The user has not authorized the application to access this interface. |
 | 1019000006 | Nonexistent strategy. |
 | 1019000007 | The strategy is already being executed. |

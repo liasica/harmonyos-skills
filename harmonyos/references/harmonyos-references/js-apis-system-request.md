@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@system.request (上传下载)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 已停止维护的接口 > @system.request (上传下载)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:22+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:98cf94fbddbe5adc4def42358cdaf8e1f0dc37df6129950fb995c0d6a43d7aa0
+scraped_at: 2026-12-27T07:31:58+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:da5cba51c7a8f03c5916699773b88ac0d561edc827269fa531531775191cc01f
 ---
 
 system.request部件主要给应用提供上传下载文件的基础能力。
@@ -31,7 +31,7 @@ upload(options: UploadRequestOptions): void
 
 **说明** 
 
-从API version 3开始支持，从API version 9开始废弃。建议使用[request.uploadFile](js-apis-request.md#requestuploadfile9)替代。
+从API version 3开始支持，从API version 9开始废弃。建议使用[request.uploadFile()](js-apis-request.md#requestuploadfile9)替代。
 
 **参数：**
 

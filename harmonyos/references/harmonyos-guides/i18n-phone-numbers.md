@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/i18n-phone-nu
 title: 电话号码格式化
 breadcrumb: 指南 > 应用框架 > Localization Kit（本地化开发服务） > 应用国际化 > 电话号码格式化
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:28+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b62c92a3471bcad80b4f33cb3b656c80a94ae07338b3148ab72341b8bd5d52ba
+scraped_at: 2026-12-27T07:28:01+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:2f96f92292600f017a276cdad72326000b95dd72d0a8a7ca0dea05abe4b1f3bf
 ---
 
 ## 功能介绍
@@ -16,7 +16,7 @@ content_hash: sha256:b62c92a3471bcad80b4f33cb3b656c80a94ae07338b3148ab72341b8bd5
 
 ## 开发步骤
 
-电话号码格式化通过[PhoneNumberFormat](../harmonyos-references/js-apis-i18n.md#phonenumberformat8)的[format](../harmonyos-references/js-apis-i18n.md#format8)接口实现。
+电话号码格式化通过[PhoneNumberFormat](../harmonyos-references/js-apis-i18n.md#phonenumberformat8)的[format()](../harmonyos-references/js-apis-i18n.md#format8)接口实现。
 
 **电话号码格式化选项**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/component-gui
 title: 使用AlbumPicker组件访问相册列表
 breadcrumb: 指南 > 媒体 > Media Library Kit（媒体文件管理服务） > 使用AlbumPicker组件访问相册列表
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:15+08:00
+scraped_at: 2026-12-27T07:28:41+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:56c2e00d737a1ed01c4a827d407437220f49f82b6a6df35531a4395d830fa97e
+content_hash: sha256:efd4a67ee2e42b7063d12483ee97262387b02890c66a40bab29b28e4297465f0
 ---
 
 开发者可以在布局中嵌入AlbumPickerComponent组件，通过此组件，应用无需申请权限，即可访问公共目录中的相册列表。
@@ -14,7 +14,7 @@ content_hash: sha256:56c2e00d737a1ed01c4a827d407437220f49f82b6a6df35531a4395d830
 
 界面效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Ac6uu40QQrGoZNdTkG0qbQ/zh-cn_image_0000002840745541.png?HW-CC-KV=V1&HW-CC-Date=20261225T000015Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6488E430B865671D28B351276FE60D2F917D8888443D0484248D1EE21B90921)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/r9H3Bo69QAy9cpBfLpFk2g/zh-cn_image_0000002815578678.png?HW-CC-KV=V1&HW-CC-Date=20261226T232841Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA119BC976D5BE2CDA242956B8A78512D53A24EAEC3F225596E9E41D0C6C81B5)
 
 ## 开发步骤
 

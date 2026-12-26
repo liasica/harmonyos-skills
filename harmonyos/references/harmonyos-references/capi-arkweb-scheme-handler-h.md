@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkw
 title: arkweb_scheme_handler.h
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > C API > 头文件 > arkweb_scheme_handler.h
 category: harmonyos-references
-scraped_at: 2026-12-15T23:00:53+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:f8522df71a6f17e8c128aaf4cece2d0d2c1a13705998a894674a5b086975c065
+scraped_at: 2026-12-27T07:31:13+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:6ac2f5d48bbf5737f185ddfd42a8f37bd3f696cddbfd0c2acea95fdee11ab8a5
 ---
 
 ## 概述
@@ -149,7 +149,7 @@ custom scheme的配置信息。
 | 枚举项 | 描述 |
 | --- | --- |
 | OH\_ARKWEB\_SCHEME\_OPTION\_NONE = 0 | 表示注册自定义scheme时不赋予它任何特殊行为或能力。 |
-| ARKWEB\_SCHEME\_OPTION\_STANDARD = 1 << 0 | 如果设置了ARKWEB\_SCHEME\_OPTION\_STANDARD，那么该scheme将被视为标准scheme来处理。 |
+| ARKWEB\_SCHEME\_OPTION\_STANDARD = 1 << 0 | 如果设置了ARKWEB\_SCHEME\_OPTION\_STANDARD，那么该scheme将被视为标准scheme来处理。标准scheme需要遵守RFC 1738第3.1节中定义的URL规范化和解析规则，具体可参见[RFC1738](https://www.rfc-editor.org/rfc/rfc1738.txt)。 |
 | ARKWEB\_SCHEME\_OPTION\_LOCAL = 1 << 1 | 如果设置了ARKWEB\_SCHEME\_OPTION\_LOCAL，则将使用与“file” URL相同的安全规则来处理该scheme。 |
 | ARKWEB\_SCHEME\_OPTION\_DISPLAY\_ISOLATED = 1 << 2 | 如果设置了ARKWEB\_SCHEME\_OPTION\_DISPLAY\_ISOLATED，则该scheme的请求只能由使用相同scheme加载的页面中发起。 |
 | ARKWEB\_SCHEME\_OPTION\_SECURE = 1 << 3 | 如果设置了ARKWEB\_SCHEME\_OPTION\_SECURE，则将使用与“https” URL相同的安全规则来处理该scheme。 |
@@ -188,7 +188,7 @@ enum ArkWeb_ResourceType
 | PREFETCH = 11 | 明确的预取请求。 |
 | FAVICON = 12 | 网站图标。 |
 | XHR = 13 | XMLHttpRequest。 |
-| PING = 14 | /sendBeacon的Ping请求。 |
+| PING = 14 | <a ping>/sendBeacon的Ping请求。 |
 | SERVICE\_WORKER = 15 | service worker的主资源。 |
 | CSP\_REPORT = 16 | 内容安全策略违规报告。 |
 | PLUGIN\_RESOURCE = 17 | 插件请求的资源。 |

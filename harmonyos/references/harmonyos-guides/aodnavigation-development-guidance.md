@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/aodnavigation
 title: 接入熄屏导航
 breadcrumb: 指南 > 系统 > 硬件 > AOD Navigation Kit（熄屏导航服务） > 接入熄屏导航
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:59+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:84959b3f936494cd0fc01544ed739f6ac0f00c8637282d478779a7da01302c15
+scraped_at: 2026-12-27T07:28:26+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:4fa9e405c8dea3942dec280e12d589298a0d3749bac9bb36004bd7ef9befd8a1
 ---
 
 ## 概述
@@ -16,11 +16,11 @@ content_hash: sha256:84959b3f936494cd0fc01544ed739f6ac0f00c8637282d478779a7da013
 
 接入熄屏导航能力的应用可在设备熄屏后，在设备熄屏界面实时展示行进路线、运动轨迹、里程及耗时等核心信息。应用可自定义显示的数据项，当前支持12种数据选项供灵活配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/6WnzmCsyRXa09YEtb4K5Nw/zh-cn_image_0000002840745371.png?HW-CC-KV=V1&HW-CC-Date=20261224T235959Z&HW-CC-Expire=31536000000&HW-CC-Sign=459E631E21DB8A277F41AF14CFAF6E8D98EAF05A9BDD48174B40A03CDECAA4D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/CYP4tpKXSIiLUi3Ybdg6Mw/zh-cn_image_0000002815578508.png?HW-CC-KV=V1&HW-CC-Date=20261226T232825Z&HW-CC-Expire=31536000000&HW-CC-Sign=E53B4446DF0463430D031989E75B3530388FB8FC165D76FA5A7042FA8AA127F6)
 
 ### 开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/b9kkJK6iSR2hPWbeQjNxjg/zh-cn_image_0000002840625383.png?HW-CC-KV=V1&HW-CC-Date=20261224T235959Z&HW-CC-Expire=31536000000&HW-CC-Sign=C58EC9228405969974F51C5D893ABEE79C42C893A7C19D25EB7E284B5DBF14E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/C_lQem78R0mq8fDNC1uj7Q/zh-cn_image_0000002843858251.png?HW-CC-KV=V1&HW-CC-Date=20261226T232825Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAFBEA271CE07601FC66154EEF9AA8847EBB3C75DFCE8D66B09B9DCA324447CB)
 
 流程说明：
 
@@ -242,7 +242,7 @@ content_hash: sha256:84959b3f936494cd0fc01544ed739f6ac0f00c8637282d478779a7da013
    ```
 8. 调用[updateAodViewData](../harmonyos-references/aodnavigation-aodnavimanager.md#aodnavimanagerupdateaodviewdata)更新熄屏导航界面视图数据。
 
-   当应用休眠策略为保活时，在设备从亮屏切换至熄屏且应用收到AOD\_NAVI\_ENTER回调后，应用需定时调用此方法以更新熄屏导航视图数据。请注意，定时刷新的频率不得高于1秒/次。
+   当应用休眠策略为保活时，在设备从亮屏切换至熄屏且应用收到AOD\_NAVI\_ENTER回调后，应用需定时调用此方法以更新熄屏导航视图数据。请注意，定时刷新的频率不得高于1次/秒。
 
    ```typescript
    const aodViewData: aodNaviManager.AodViewData = {

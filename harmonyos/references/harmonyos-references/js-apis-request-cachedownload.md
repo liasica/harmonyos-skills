@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-r
 title: "@ohos.request.cacheDownload (缓存下载)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 数据文件处理 > @ohos.request.cacheDownload (缓存下载)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:18+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:0f27c2d5ee7851aa999ee85003f28878030d96d0777f7a44a0e54c7707249e98
+scraped_at: 2026-12-27T07:31:55+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:7a2e93213b141fab287da8ab2cef626107345da9b62fb5e2480b2d1ab53a91a1
 ---
 
 request部件主要给应用提供上传下载文件、后台传输代理的基础能力。
@@ -397,7 +397,7 @@ try {
 
 getDownloadInfo(url: string): DownloadInfo | undefined
 
-基于url获取预下载的下载信息。信息存储在内存中的下载信息列表，当应用程序退出时清除。需先调用[setDownloadInfoListSize](js-apis-request-cachedownload.md#cachedownloadsetdownloadinfolistsize20)设置列表大小（大于0）后，预下载信息才会被存储到列表中，否则列表默认大小为0，不存储任何下载信息，getDownloadInfo将返回undefined。
+基于url获取预下载的下载信息。信息存储在内存中的下载信息列表，当应用程序退出时清除。需先调用[setDownloadInfoListSize()](js-apis-request-cachedownload.md#cachedownloadsetdownloadinfolistsize20)设置列表大小（大于0）后，预下载信息才会被存储到列表中，否则列表默认大小为0，不存储任何下载信息，getDownloadInfo将返回undefined。
 
 * 如果下载信息列表中能够找到指定url，返回该url对应的最新[DownloadInfo](js-apis-request-cachedownload.md#downloadinfo20)。
 * 如果下载信息列表中找不到指定url，返回undefined。

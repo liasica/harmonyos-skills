@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: TabTitleBar
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > TabTitleBar
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:32+08:00
+scraped_at: 2026-12-27T07:30:45+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:b86668965a4fe806890a1579df4e6d2a0d1e992f2ee0fb8ccf3c0a02da00c4aa
+content_hash: sha256:8e82891171501dcd83caee78d3b7724cbde40fb44d5b1350aaba6b49dc1c7f46
 ---
 
 页签型标题栏，用于页面之间的切换。仅一级页面适用。
@@ -176,7 +176,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/tdTyKcqzRH26kAP9paX1Ug/zh-cn_image_0000002840747281.png?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AEFA7DA3952F62A21AEACAD71F6C635D76E5117465842F75B0A8CCC526E9AF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/0nPgjiryQOyGKa1fcVw2Tg/zh-cn_image_0000002843780165.png?HW-CC-KV=V1&HW-CC-Date=20261226T233044Z&HW-CC-Expire=31536000000&HW-CC-Sign=7747288F1D3B0255F588504128F3DFF071AB99E947CB9B7BD5B719D987267E42)
 
 ### 示例2（右侧自定义按钮播报）
 
@@ -284,7 +284,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/u_7_fBbEQOOjdvkRQMIowA/zh-cn_image_0000002840627293.png?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=D348D263A8D76FCF0F2C06BB353DDD5C4EEE2288A24967B5F6ED76AD0127CCB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/udHlsE5iSDaOr1F_cF5ONg/zh-cn_image_0000002815740376.png?HW-CC-KV=V1&HW-CC-Date=20261226T233044Z&HW-CC-Expire=31536000000&HW-CC-Sign=29B4031B3A3F06920229C0D71AA7EBD57043834D897AF38F65739AE334CB9F75)
 
 ### 示例3（设置Symbol类型图标）
 
@@ -399,4 +399,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/TvFeTyz7RiWE2vq_qMRhSA/zh-cn_image_0000002812587436.png?HW-CC-KV=V1&HW-CC-Date=20261225T000231Z&HW-CC-Expire=31536000000&HW-CC-Sign=E08CA718CBC2F57908A5675C9E739DD79E0C82B653CD8B957BB5D0BC60B0E0A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/wxAUxUc4ROGelggsU9PtHw/zh-cn_image_0000002815580406.png?HW-CC-KV=V1&HW-CC-Date=20261226T233044Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A34171B06F0464072195BF2D6B32E3CEA7CCF550B06032D53717045B5401FA4)

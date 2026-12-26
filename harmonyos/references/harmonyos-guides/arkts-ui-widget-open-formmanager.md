@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: 在应用内将ArkTS卡片添加到桌面
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片提供方开发指导 > 在应用内将ArkTS卡片添加到桌面
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:35+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c8b9cdf6e4d8b02a1b0cf784acf107c94e0b713853c0135006eab141f52a09a4
+scraped_at: 2026-12-27T07:28:00+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:55431d67c56c1acd998649e90624a86fe647d51ef929ced31524175569052b0a
 ---
 
 从API version 18开始，Form Kit提供在应用内将ArkTS卡片添加到桌面的能力，以方便用户后续便捷查看信息或快速进入应用。
@@ -50,8 +50,8 @@ content_hash: sha256:c8b9cdf6e4d8b02a1b0cf784acf107c94e0b713853c0135006eab141f52
                  formProvider.openFormManager(want);
                } catch (error) {
                  promptAction.openToast({ message: (error as BusinessError).message });
-                 hilog.info(DOMAIN, 'testTag', 'catch error ', 'code:', (error as BusinessError).code, 'message:',
-                   (error as BusinessError).message);
+                 hilog.error(DOMAIN, 'testTag',
+                   `catch error, code: ${(error as BusinessError).code}, message: ${(error as BusinessError).message}`);
                }
              })
              .margin({ top: 10, bottom: 10 })
@@ -78,4 +78,4 @@ content_hash: sha256:c8b9cdf6e4d8b02a1b0cf784acf107c94e0b713853c0135006eab141f52
    ```
 3. 用户可在卡片管理页面，点击“添加至桌面”或者“添加至负一屏”，此时在桌面或者负一屏即可看到新添加的卡片。结果示例如下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/5uoYIw1vQg-XMQDy48-bIw/zh-cn_image_0000002840745093.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E5DB039E48604961C1916CDC909B107B06E66A745529FC973975604252436EF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/KTfhAN3lRPGyUw_bjcJJBQ/zh-cn_image_0000002815578230.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232800Z&HW-CC-Expire=31536000000&HW-CC-Sign=9723FF445FFF240C5C161281E131B90DC68D0B4A51ECBBB83F48D7FEDE58B6D9)

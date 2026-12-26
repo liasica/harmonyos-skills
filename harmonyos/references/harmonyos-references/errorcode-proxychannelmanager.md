@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 代理通道管理错误码
 breadcrumb: API参考 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > 错误码 > 代理通道管理错误码
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:00+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:ef4fdf5026af5439377ef3e447f34ede67456f5680e36b889b957a9652eaecbe
+scraped_at: 2026-12-27T07:31:42+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:c944156af8c3f5bb7904d21fd3f27d8661860dbb47a73878f86a20d739d48170
 ---
 
 **说明** 
@@ -157,15 +157,15 @@ Data too long.
 
 **错误描述**
 
-通过代理通道发送的数据长度超过最大限制（4096字节），导致发送失败。
+通过代理通道发送的数据长度超过最大限制（4194304字节），导致发送失败。
 
 **可能原因**
 
-发送的数据长度超过了4096个字节。
+发送的数据长度超过了4194304个字节。
 
 **处理步骤**
 
-确保发送的数据长度不超过4096字节，如数据过长请分段发送。
+确保发送的数据长度不超过4194304字节，如数据过长请分段发送。
 
 ## 32390104 发送数据失败
 

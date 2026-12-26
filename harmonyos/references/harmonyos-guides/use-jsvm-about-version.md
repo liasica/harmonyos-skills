@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口获取JSVM API的版本号
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口获取JSVM API的版本号
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:49+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:928a25be2d79b79b3a5b2ec1eb79ca3633b4081063ba36f8d854ed63ec0a7693
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:1186cbdb4d73a8e4fb764eca257ee9cdec2a806e99ceebe0914b328064dded59
 ---
 
 ## 简介
@@ -23,7 +23,7 @@ content_hash: sha256:928a25be2d79b79b3a5b2ec1eb79ca3633b4081063ba36f8d854ed63ec0
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)，本文仅对接口对应C++相关代码进行展示。
 
-### OH\_JSVM\_GetVersion && OH\_JSVM\_GetVMInfo
+### OH\_JSVM\_GetVersion() && OH\_JSVM\_GetVMInfo()
 
 获取当前环境支持的JSVM API的最高版本号和当前虚拟机的信息。
 

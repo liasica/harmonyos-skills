@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-full-scre
 title: Web组件支持视频沉浸式全屏播放
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 使用网页多媒体 > Web组件支持视频沉浸式全屏播放
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:23+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a558487729611c7431e573f858dacd3cf9ae436746632257fba2b39a4b95feb1
+scraped_at: 2026-12-27T07:27:57+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:468c9530a13c66d4ec99a2ea6734a29d8fd6712cfcf0fa1dcd7fb5eb94cb5859
 ---
 
 Web组件提供了视频进入全屏和退出全屏的事件功能，应用可通过监听这些事件实现进入和退出沉浸式全屏模式。
@@ -16,9 +16,11 @@ Web组件引用第三方H5页面加载的视频，当单击视频全屏时，视
 | --- | --- | --- |
 |  |  |  |
 
-Web组件可通过[onFullScreenEnter](../harmonyos-references/arkts-basic-components-web-events.md#onfullscreenenter9)和[onFullScreenExit](../harmonyos-references/arkts-basic-components-web-events.md#onfullscreenexit9)回调监听全屏按键的单击事件。其中，onFullScreenEnter表示Web组件进入全屏模式，onFullScreenExit表示Web组件退出全屏模式。在这两个监听事件中，可根据具体业务场景调整某些全局变量，例如组件的显隐状态、组件的margin属性等，以实现退出和进入沉浸式全屏模式的界面效果，如图1和图3所示。
+Web组件可通过[onFullScreenEnter](../harmonyos-references/arkts-basic-components-web-events.md#onfullscreenenter9)和[onFullScreenExit](../harmonyos-references/arkts-basic-components-web-events.md#onfullscreenexit9)回调监听全屏按钮的单击事件。其中，onFullScreenEnter表示Web组件进入全屏模式，onFullScreenExit表示Web组件退出全屏模式。在这两个监听事件中，可根据具体业务场景调整某些全局变量，例如组件的显隐状态、组件的margin属性等，以实现退出和进入沉浸式全屏模式的界面效果，如图1和图3所示。
 
 可见性[visibility](../harmonyos-references/ts-universal-attributes-visibility.md#visibility)是ArkUI提供的组件通用属性。开发者可通过设置组件属性visibility的不同值，控制组件的显隐状态。
+
+**示例：**
 
 ```typescript
 import { webview } from '@kit.ArkWeb';
@@ -27,20 +29,19 @@ import { webview } from '@kit.ArkWeb';
 @Component
 struct ShortWebPage {
   controller: webview.WebviewController = new webview.WebviewController();
-  CONSTANT_HEIGHT = 100;
-  @State marginTop: number = this.CONSTANT_HEIGHT;
+  @State marginTop: number = 100;
   @State isVisible: boolean = true; // 自定义标志位isVisible，来控制是否需要显示组件
 
   build() {
     Column() {
       Text('TextTextTextText')
         .width('100%')
-        .height(this.CONSTANT_HEIGHT)
+        .height(this.marginTop)
         .backgroundColor('#e1dede')
         .visibility(this.isVisible ? Visibility.Visible :
           Visibility.None) // 当isVisible标志位为true的时候，组件状态为可见，否则组件状态为不可见，不参与布局、不进行占位
       Web({
-        src: $rawfile('FullScreen.html'), // 示例网址
+        src: $rawfile('FullScreen.html'), // 示例本地资源文件
         controller: this.controller
       })
         .onFullScreenEnter((event) => {
@@ -81,7 +82,7 @@ Web组件全屏模式仅改变内容布局，不触发应用窗口方向切换�
 使用Web组件进入全屏模式时，窗口的横竖屏状态不会主动发生变化，需要通过Web组件的[onFullScreenEnter](../harmonyos-references/arkts-basic-components-web-events.md#onfullscreenenter9)和[onFullScreenExit](../harmonyos-references/arkts-basic-components-web-events.md#onfullscreenexit9)方法，监听Web组件进入和退出全屏模式事件。
 
 ```typescript
-Web({ src:$rawfile("video.html"), controller: this.controller }) // 注意替换
+Web({ src:$rawfile('video.html'), controller: this.controller }) // 注意替换
   .domStorageAccess(true)
   .expandSafeArea([SafeAreaType.SYSTEM])
   .onFullScreenEnter(() => {

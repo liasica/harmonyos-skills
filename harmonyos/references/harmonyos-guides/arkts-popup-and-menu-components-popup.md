@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-popup-a
 title: 气泡提示（Popup）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用弹窗 > 气泡提示 > 气泡提示（Popup）
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:22+08:00
+scraped_at: 2026-12-27T07:27:47+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:350e3fdb274cbeb8b01577f45137652f7ca373cbfe9a092cc33fe8a2da887d58
+content_hash: sha256:3f2d066e5fee7278accf40c3fb39fb75a5a01202dcb7a95b36fd7d76a5b6a514
 ---
 
 Popup属性可绑定在组件上显示气泡弹窗提示，设置弹窗内容、交互逻辑和显示状态。主要用于屏幕录制、信息弹出提醒等显示状态。
@@ -47,7 +47,7 @@ export struct TextPopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/8eYcDDbGQcyt9ejegGXTag/zh-cn_image_0000002840624635.png?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDD4A07F78FB13330C079FEFE74299B9AC207B75B3BAEF1DDAE2E9DA84D8544C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/P3_crqLFTROI2PuRkKU9eA/zh-cn_image_0000002843857507.png?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=8772DBEBDBFCC3DD0CD916440A6DE74D4F1FEBEE1509405122C70E536DD7217E)
 
 ## 添加气泡状态变化的事件
 
@@ -83,7 +83,7 @@ export struct StatePopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/FMscfZV7QMWijzH7MH_F4A/zh-cn_image_0000002812584782.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0A37A281860820462974FBB27BA0E190DDB11C651B4EA097907E8141F3F01DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/sB5qKkRjT8O9abBKzwLY0Q/zh-cn_image_0000002843777525.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=60E0F5E77A9DE0E683EC2453B397E47182E8F0A4B307F310914C7508657A487F)
 
 ## 带按钮的提示气泡
 
@@ -133,7 +133,7 @@ export struct ButtonPopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Lp3u3qcvRQKgEHB1gKjT6Q/zh-cn_image_0000002812744784.jpeg?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=8436601E4F96594DEF220229863BC543B61492861CC7DC27E907D3941A9945D7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/XrztXPRQS5uox5fwx7YKaA/zh-cn_image_0000002815737736.jpeg?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C9ACC26A74C3D522649FFC7D32A07684C4EA91441B40A9DA22D49709BFF9826)
 
 ## 气泡的动画
 
@@ -207,7 +207,7 @@ export struct AnimationPopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/PzMyFp54Ta6616YdZpkTXQ/zh-cn_image_0000002840744629.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=F273DB765606C8939EA3079C8B9F7DC4FC0921F9ACAD5AC1ADFA5A92A87812DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/aprrvUZaT2yHt5UFo2KiaA/zh-cn_image_0000002815577766.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=60AC152C5C9F254CC41F3AF14D21F570DC44A62964A18698653330580393F817)
 
 ## 自定义气泡
 
@@ -259,7 +259,7 @@ export struct CustomPopupExample {
 
 使用者通过配置placement参数将弹出的气泡放到需要提示的位置。弹窗构造器会触发弹出提示信息，来引导使用者完成操作，也让使用者有更好的UI体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/upJObuoHRGeWSU_0vtGhXg/zh-cn_image_0000002840624637.jpeg?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=B188348D3A14DD29A2A46312A70F780FAF915A1E30B22552DBBBCF694E976120)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/NoNQyVp2TNeHU7Wbs_rR-Q/zh-cn_image_0000002843857509.jpeg?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=57E20DACB0AEFC74A47DB253BEA21B53B751FB10DB37E0D74CE781814598059B)
 
 ## 气泡样式
 
@@ -308,7 +308,7 @@ export struct StylePopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/z4KthvJfT7Cya8HJ8Z9QtQ/zh-cn_image_0000002812584784.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB26FEE24A87582A662BF2206CA36FC9E6D714ECE1CAF496EC39E919D55C4B3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/s9O4v6RSR-GJL-KLfZ01aQ/zh-cn_image_0000002843777527.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AB8BDB86946CCD77A9AECD3199355E1BB7B3940391CB3D067C82A844B6116D7)
 
 ## 气泡避让软键盘
 
@@ -356,7 +356,7 @@ export struct AvoidSoftKeyboardPopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ESFj9e1dSCeUtKrr21XzOg/zh-cn_image_0000002812744786.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF46B7528588D83DA482851B30C2470CAB9BA3227003C539C8AE9ECFC12F8069)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/RhnaUtbaSZCdCv4_0rJhzg/zh-cn_image_0000002815737738.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=51E6E15C31BF31915DE63E163DD2B1EE33729B312F675A359B0C81D160DC0C92)
 
 ## 设置气泡内的多态效果
 
@@ -461,7 +461,7 @@ struct PopupItemChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/_8yjcFfcSV2uJ4xw_aa1Vw/zh-cn_image_0000002840744631.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=F16ADD87ED5D39FF8052A87ED6D128C3BB729AFE932496009EE418C7A9DDE4CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/u0Odtv2tQJ6ZR2PHsZ-nXQ/zh-cn_image_0000002815577768.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=18122194D4A12EA2634539FBE1192411649A0C875F135E6CB161D8FAD2E3E123)
 
 ## 气泡支持避让中轴
 

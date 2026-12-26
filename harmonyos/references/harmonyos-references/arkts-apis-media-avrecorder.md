@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (AVRecorder)
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > ArkTS API > @ohos.multimedia.media (媒体服务) > Interface (AVRecorder)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:15+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:b1bb9e6c5c468dac68d00b77fe556f424c01c5a5b032b50fd5ba2ca773b120a4
+scraped_at: 2026-12-27T07:32:41+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:3135bbb5da787b43b195d8fd2e2d894b58e7e9a26d81f5e28c6dbcad3e7203c0
 ---
 
 AVRecorder是音视频录制管理类，用于音视频录制的全流程管理，支持音频录制、视频录制及音视频混合录制，可灵活配置编码参数、添加水印、设置元数据、监听录制状态和错误事件等。适用于录制音视频并保存到文件的场景，包括需要在音频流打断期间保持录制连续性、实时监控音频振幅等场景。在调用AVRecorder的方法前，需要先调用[createAVRecorder](arkts-apis-media-f.md#mediacreateavrecorder9)接口构建一个AVRecorder实例。典型录制流程：[createAVRecorder](arkts-apis-media-f.md#mediacreateavrecorder9) → [prepare](arkts-apis-media-avrecorder.md#prepare9) → [getInputSurface](arkts-apis-media-avrecorder.md#getinputsurface9)（纯视频/音视频录制时） → [start](arkts-apis-media-avrecorder.md#start9) → [pause](arkts-apis-media-avrecorder.md#pause9)/[resume](arkts-apis-media-avrecorder.md#resume9) → [stop](arkts-apis-media-avrecorder.md#stop9) → [release](arkts-apis-media-avrecorder.md#release9)。
@@ -1467,11 +1467,11 @@ on(type: 'audioCapturerChange', callback: Callback<audio.AudioCapturerChangeInfo
 ```ts
 import { audio } from '@kit.AudioKit';
 
-let capturerChangeInfo: audio.AudioCapturerChangeInfo;
+let audioCapturerChangeInfo: audio.AudioCapturerChangeInfo;
 
 avRecorder.on('audioCapturerChange', (audioCapturerChangeInfo: audio.AudioCapturerChangeInfo) => {
   console.info('audioCapturerChange called');
-  capturerChangeInfo = audioCapturerChangeInfo;
+  audioCapturerChangeInfo = audioCapturerChangeInfo;
 });
 ```
 

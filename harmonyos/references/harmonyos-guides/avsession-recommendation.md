@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avsession-rec
 title: 播控推荐服务
 breadcrumb: 指南 > 媒体 > AVSession Kit（音视频播控服务） > 播控推荐服务
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:09+08:00
+scraped_at: 2026-12-27T07:28:35+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:dda7030158376b6e8535f3f3725707249b4c32a5e72cac5467f45e611cdfcfe5
+content_hash: sha256:6a9f8758be829f4f244709a81d128a8227306ca75d24e5b2e05b9e86f04807a6
 ---
 
 ## 播控特性简介
@@ -16,7 +16,7 @@ content_hash: sha256:dda7030158376b6e8535f3f3725707249b4c32a5e72cac5467f45e611cd
 
 同时，将基于用户的听歌偏好进行内容精准推荐，推荐的内容源需要三方应用通过云侧接口捐赠给播控中心。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/R4hqPvtgSxKux3i3L3B7FA/zh-cn_image_0000002812745628.png?HW-CC-KV=V1&HW-CC-Date=20261225T000009Z&HW-CC-Expire=31536000000&HW-CC-Sign=57A52147E44797324622EF24B9FEA62AADF7377036A77FBBFDC5F0C5ABE1B0AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/t0wqRW1mRPOm_zNNR0sRCg/zh-cn_image_0000002815738578.png?HW-CC-KV=V1&HW-CC-Date=20261226T232835Z&HW-CC-Expire=31536000000&HW-CC-Sign=14AD5488E4EE7C6E33A7DA3B57043B752112447D7BC36EF4A56E2BCEB77192E6)
 
 ## 推荐资源位分配原则
 

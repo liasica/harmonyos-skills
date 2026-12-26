@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-c-ar
 title: 管理AR会话（C/C++）
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 管理AR会话 > 管理AR会话（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:19+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:5b3184950aa1dd39bb4618fa5f0bb0e6f76583d4d7c72f34b686cc7d92ec0b92
+scraped_at: 2026-12-27T07:28:42+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:476934ddf1c084f1d12c02f5f1316c02ccbfe14a29ad87aca36606950d4cbee9
 ---
 
 本章节给出了关键开发步骤，完整代码可以参考[示例代码](https://gitcode.com/harmonyos_samples/arengine_-sample-code_-clientdemo_cpp)。
 
 ## 约束与限制
 
-从5.0.0(12)开始，管理AR会话支持部分Phone、部分Tablet设备。并且从6.1.0(23)版本开始，新增支持TV设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持。
+从API版本5.0.0(12)开始，管理AR会话支持部分Phone、部分Tablet设备。并且从API版本6.1.0(23)版本开始，新增支持TV设备。请参考[硬件要求](arengine-preparations.md#硬件要求)判断设备是否支持。
 
 ## 引入AR Engine
 

@@ -3,20 +3,20 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-
 title: 为通知添加行为意图
 breadcrumb: 指南 > 应用服务 > Notification Kit（用户通知服务） > 发布通知 > 为通知添加行为意图
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:37+08:00
+scraped_at: 2026-12-27T07:29:03+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:58a9381db5393fdd20c52497606f3e2e888c254847b7ad5f8f5032286b61b03d
+content_hash: sha256:a1096dbb96a5d6ed283774554ca9fdae4c36925e4600c2a5f7b699cb05d0b501
 ---
 
 应用向Ability Kit申请[WantAgent](../harmonyos-references/js-apis-app-ability-wantagent.md)，并将WantAgent封装至通知中。当发布通知时，用户便可以通过点击通知栏中的消息或按钮，拉起目标应用组件或发布公共事件。
 
 携带了actionButtons的通知示意图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/ULB9W4WkQwq36TYtPowSoQ/zh-cn_image_0000002840746041.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=763E8391783174489FD46C3ACF7E3BE379B03A58FBB51AEA3BF02C4FA6F63542)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/rgNAXxscT3WdfiPMtzG-7w/zh-cn_image_0000002843778939.png?HW-CC-KV=V1&HW-CC-Date=20261226T232903Z&HW-CC-Expire=31536000000&HW-CC-Sign=A31A75E36C5BD29DF098483C98359429157A5EAE24BCD1A8B31AE2F7BC8381E6)
 
 ## 运行机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/9r6pus7YQn-3CkA1xgw5gQ/zh-cn_image_0000002840626051.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=177D2E9F74D8A90AD66E17B706D29E71CAB0B555D6CC768ABEE68F001F8171D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/jaN4iLRWScyB5AzeDAQAaA/zh-cn_image_0000002815739148.png?HW-CC-KV=V1&HW-CC-Date=20261226T232903Z&HW-CC-Expire=31536000000&HW-CC-Sign=632786E2211F8BDB41B8E51E1D11947B3880C99461ACA1678BC8B51997F9B5AD)
 
 ## 接口说明
 

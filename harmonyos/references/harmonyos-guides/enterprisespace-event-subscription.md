@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/enterprisespa
 title: 空间事件订阅
 breadcrumb: 指南 > 应用服务 > Enterprise Space Kit（企业数字空间服务） > 空间管理 > 空间事件订阅
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:34+08:00
-doc_updated_at: 2026-12-18
+scraped_at: 2026-12-27T07:28:54+08:00
+doc_updated_at: 2026-12-26
 content_hash: sha256:94cd55767039cab921ad52fbe53a7cf697491d7e3bb010069b17b466fed09415
 ---
 

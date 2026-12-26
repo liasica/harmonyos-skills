@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口进行array相关开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口进行array相关开发
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:05+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:d8bc214c581e2e4b241510b6728e3b84876a8ffcf3c9805028ff4e1a0fd464fa
+scraped_at: 2026-12-27T07:29:20+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:91792016ddec69d96c6cc84259ef930a9119473fcb15e66fe27e616938d66edb
 ---
 
 ## 简介
@@ -16,7 +16,7 @@ content_hash: sha256:d8bc214c581e2e4b241510b6728e3b84876a8ffcf3c9805028ff4e1a0fd
 
 使用 JSVM-API 接口进行数组（array）相关开发时，涉及的基本概念主要包括数组的创建、访问、修改、遍历以及与数组相关的操作。这些概念对于理解在 JSVM 模块中与 JavaScript 数组交互非常重要。以下是一些关键概念：
 
-* **数组的创建**：若在 JSVM 模块中需要创建新的 JavaScript 数组时，可以使用提供的 OH\_JSVM\_CreateArray 接口创建数组，并将该数组传递给 JavaScript 层。
+* **数组的创建**：若在 JSVM 模块中需要创建新的 JavaScript 数组时，可以使用提供的 OH\_JSVM\_CreateArray() 接口创建数组，并将该数组传递给 JavaScript 层。
 * **数组相关操作**：在 JSVM 模块中通过对应的接口获取 JavaScript 数组的长度、检索指定索引处的元素、设置指定索引的元素值，从而实现 JSVM 模块与 JavaScript 数组的交互。
 * **TypedArray**：JavaScript 中的 TypedArray 是一种类数组数据视图，用于描述二进制数据。它可以视为指定元素类型的类数组数据视图，TypedArray 没有直接构造器，但是可以通过其子类构造器构造创建。子类包括：Int8Array、Uint8Array、Uint8ClampedArray、Int16Array、Int32Array等。
 * **ArrayBuffer**：ArrayBuffer 是固定长度的二进制数据缓冲区。
@@ -45,7 +45,7 @@ content_hash: sha256:d8bc214c581e2e4b241510b6728e3b84876a8ffcf3c9805028ff4e1a0fd
 
 JSVM-API 接口开发流程参考[使用 JSVM-API 实现 JS 与 C/C++ 语言交互开发流程](use-jsvm-process.md)，本文仅对接口对应 C++ 相关代码进行展示。
 
-### OH\_JSVM\_CreateArray
+### OH\_JSVM\_CreateArray()
 
 创建一个新的 JavaScript 数组对象。
 
@@ -102,7 +102,7 @@ const char *SRC_CALL_NATIVE = R"JS(
 JSVM CreateArray success
 ```
 
-### OH\_JSVM\_CreateArrayWithLength
+### OH\_JSVM\_CreateArrayWithLength()
 
 创建一个指定长度的 JavaScript 数组对象。
 
@@ -165,7 +165,7 @@ testCreateArrayWithLength(num);
 JSVM CreateArrayWithLength success
 ```
 
-### OH\_JSVM\_CreateTypedarray
+### OH\_JSVM\_CreateTypedarray()
 
 在现有的 ArrayBuffer 上创建一个 JavaScript TypedArray 对象，TypedArray 对象在底层数据缓冲区上提供类似数组的视图，其中每个元素都具有相同的底层二进制标量数据类型。
 
@@ -272,7 +272,7 @@ JSVM CreateTypedArray success
 JSVM CreateTypedArray success
 ```
 
-### OH\_JSVM\_CreateDataview
+### OH\_JSVM\_CreateDataview()
 
 在现有的 ArrayBuffer 上创建一个 JavaScript DataView 对象，DataView 对象在底层数据缓冲区上提供类似数组的视图。
 
@@ -383,12 +383,12 @@ const char *SRC_CALL_NATIVE = R"JS(
 预计的输出结果：
 
 ```txt
-JSVM CreateDataView success, returnLength: 12
+JSVM CreateDataView success, returnLength: 4
 JSVM CreateDataView success, isArraybuffer: 1
-JSVM CreateDataView success, returnOffset: 4
+JSVM CreateDataView success, returnOffset: 12
 ```
 
-### OH\_JSVM\_GetArrayLength
+### OH\_JSVM\_GetArrayLength()
 
 返回 Array 对象的长度。
 
@@ -398,6 +398,7 @@ cpp 部分代码：
 #include "napi/native_api.h"
 #include "ark_runtime/jsvm.h"
 #include "hilog/log.h"
+
 // ...
 
 // OH_JSVM_GetArrayLength的样例方法
@@ -412,7 +413,7 @@ static JSVM_Value GetArrayLength(JSVM_Env env, JSVM_CallbackInfo info)
     bool isArray = false;
     OH_JSVM_IsArray(env, args[0], &isArray);
     if (!isArray) {
-        OH_LOG_INFO(LOG_APP, "JSVM Argument must be an array");
+        OH_LOG_ERROR(LOG_APP, "JSVM Argument must be an array");
         return nullptr;
     }
     JSVM_Status status = OH_JSVM_GetArrayLength(env, args[0], &length);
@@ -445,7 +446,7 @@ getArrayLength(data);
 JSVM length: 6
 ```
 
-### OH\_JSVM\_GetTypedarrayInfo
+### OH\_JSVM\_GetTypedarrayInfo()
 
 获取 TypedArray（类型化数组）对象的信息。
 
@@ -571,7 +572,7 @@ JSVM GetTypedArrayInfo success, isArrayBuffer: 1
 JSVM GetTypedArrayInfo success, byteOffset: 0
 ```
 
-### OH\_JSVM\_GetDataviewInfo
+### OH\_JSVM\_GetDataviewInfo()
 
 获取 DataView 对象的信息。
 
@@ -673,7 +674,7 @@ JSVM GetDataViewInfo success, isArrayBuffer: 1
 JSVM GetDataViewInfo success, byteOffset: 0
 ```
 
-### OH\_JSVM\_IsArray
+### OH\_JSVM\_IsArray()
 
 判断一个 JavaScript 对象是否为 Array 类型对象。
 
@@ -724,7 +725,7 @@ isArray(data);
 JSVM IsArray success, IsArray: 1
 ```
 
-### OH\_JSVM\_SetElement
+### OH\_JSVM\_SetElement()
 
 在给定对象的指定索引处设置元素。
 
@@ -774,7 +775,7 @@ setElement(3);
 JSVM SetElement success
 ```
 
-### OH\_JSVM\_GetElement
+### OH\_JSVM\_GetElement()
 
 获取给定对象指定索引处的元素。
 
@@ -828,9 +829,9 @@ getElement(arr, 3);
 JSVM GetElement success
 ```
 
-### OH\_JSVM\_HasElement
+### OH\_JSVM\_HasElement()
 
-若给定对象的指定索引处拥有属性，获取元素。
+判断传入的对象在指定索引位置是否存在元素。
 
 cpp 部分代码：
 
@@ -887,7 +888,7 @@ JSVM hasElement: 1
 JSVM hasElement: 0
 ```
 
-### OH\_JSVM\_DeleteElement
+### OH\_JSVM\_DeleteElement()
 
 尝试删除给定对象的指定索引处的元素。
 
@@ -944,7 +945,7 @@ deleteElement(arr, 0);
 JSVM DeleteElement: 1
 ```
 
-### OH\_JSVM\_IsDataview
+### OH\_JSVM\_IsDataview()
 
 判断一个 JavaScript 对象是否为 DataView 类型对象。
 
@@ -997,7 +998,7 @@ isDataView(dataView);
 JSVM IsDataView: 1
 ```
 
-### OH\_JSVM\_IsTypedarray
+### OH\_JSVM\_IsTypedarray()
 
 判断一个 JavaScript 对象是否为 TypedArray 类型对象。
 

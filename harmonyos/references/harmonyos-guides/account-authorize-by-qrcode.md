@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-autho
 title: 扫码授权登录
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 登录 > 扫码授权登录
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:22+08:00
+scraped_at: 2026-12-27T07:28:49+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:ca33e26c3c572f15009b562c485239277fb4b8389edc6153dd368c4f90ccca69
+content_hash: sha256:7b19ddc014a0d0ba85c0fcd44fff8f3348f439ec55a93f50583f8c60558ef304
 ---
 
 ## 场景介绍
@@ -16,7 +16,7 @@ content_hash: sha256:ca33e26c3c572f15009b562c485239277fb4b8389edc6153dd368c4f90c
 
 扫码授权登录的整体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/7ww785XET8GCZL0bsRYl7A/zh-cn_image_0000002812585866.png?HW-CC-KV=V1&HW-CC-Date=20261225T000022Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFF3CFDC652D6D024931B6FE07E1F68C39BAC51938C2C9BB9E7C1087B5D4F556)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/9Edw9z4ZTX6WSuSgRIDGXg/zh-cn_image_0000002843778611.png?HW-CC-KV=V1&HW-CC-Date=20261226T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CC3D72F6D962E349338F758A63E88EE4C6E910E03F1C92CAC2749C95B9F5003)
 
 ### 步骤说明
 

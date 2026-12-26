@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkgraphics3d
 title: 创建并使用材质资源
 breadcrumb: 指南 > 图形 > ArkGraphics 3D（方舟3D图形） > 资源创建与使用 > 创建并使用材质资源
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:28:24+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:46b40ff28c9587d9e1f9b1b63deb19b0b574c0bce103c8514be8e2e2e6e414aa
+scraped_at: 2026-12-27T07:28:46+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:18ce907e3c8c278ade6ce04c0d639aac3fc61c5ec8abaaeab114bfe8fdc5a625
 ---
 
 材质（Material）：材质是用于定义物体表面视觉效果的重要资源。材质决定了物体如何与光线交互，从而影响其最终的渲染效果，如颜色、金属感、粗糙度等外观属性。
@@ -295,7 +295,7 @@ ArkGraphics 3D中的材质类型通过[MaterialType](../harmonyos-references/js-
          // ...
        })
        .catch((err: BusinessError): void => {
-         console.error('Failed to load scene, code is %{public}d, message is %{public}s', err.code, err.message);
+         console.error(`Failed to load scene, code is ${err.code}, message is ${err.message}`);
        });
    }
    ```

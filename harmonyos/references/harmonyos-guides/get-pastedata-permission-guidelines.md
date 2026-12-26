@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/get-pastedata
 title: 申请访问剪贴板权限
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 剪贴板服务 > 申请访问剪贴板权限
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:48+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:dd3fe1fae55f795995e20c4e5692d0e00370c0d6d0b649118a9e6998481b5d9a
+scraped_at: 2026-12-27T07:28:20+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:8f6d7fef951282a464f7bf81678eef3fba9b332b570104e375d84d2bea286b3f
 ---
 
 ## 概述
@@ -53,10 +53,10 @@ API version 12及之后，系统为提升用户隐私安全保护能力，剪贴
 
 应用申请剪贴板权限需要提前判断剪贴板上的内容是否包含所需数据，避免出现无效弹框。
 
-* 使用[hasData](../harmonyos-references/js-apis-pasteboard.md#hasdata9)判断剪贴板是否有数据，无数据则不访问剪贴板。
-* 使用[hasDataType](../harmonyos-references/js-apis-pasteboard.md#hasdatatype11)/[getMimeTypes](../harmonyos-references/js-apis-pasteboard.md#getmimetypes14)判断是否包含应用当前场景支持处理的数据类型，如果没有对应的数据类型，则不访问剪贴板。
-* 使用[getChangeCount](../harmonyos-references/js-apis-pasteboard.md#getchangecount18)获取剪贴板的内容变化次数，与上次读取剪贴板时查询的变化次数比较是否一致，一致则剪贴板内容无变化，不访问剪贴板。
-* 使用[detectPatterns](../harmonyos-references/js-apis-pasteboard.md#detectpatterns13)判断是否包含应用自身口令的格式，如果格式不匹配，则不访问剪贴板。应用读取口令后如果确认是自身的口令，建议使用[clearData](../harmonyos-references/js-apis-pasteboard.md#cleardata9)清除剪贴板口令内容。
+* 使用[hasData()](../harmonyos-references/js-apis-pasteboard.md#hasdata9)判断剪贴板是否有数据，无数据则不访问剪贴板。
+* 使用[hasDataType()](../harmonyos-references/js-apis-pasteboard.md#hasdatatype11)/[getMimeTypes()](../harmonyos-references/js-apis-pasteboard.md#getmimetypes14)判断是否包含应用当前场景支持处理的数据类型，如果没有对应的数据类型，则不访问剪贴板。
+* 使用[getChangeCount()](../harmonyos-references/js-apis-pasteboard.md#getchangecount18)获取剪贴板的内容变化次数，与上次读取剪贴板时查询的变化次数比较是否一致，一致则剪贴板内容无变化，不访问剪贴板。
+* 使用[detectPatterns()](../harmonyos-references/js-apis-pasteboard.md#detectpatterns13)判断是否包含应用自身口令的格式，如果格式不匹配，则不访问剪贴板。应用读取口令后如果确认是自身的口令，建议使用[clearData()](../harmonyos-references/js-apis-pasteboard.md#cleardata9)清除剪贴板口令内容。
 
 ## 示例代码
 

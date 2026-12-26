@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-clien
 title: 配置Client ID
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 开发准备 > 配置Client ID
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:22+08:00
+scraped_at: 2026-12-27T07:28:48+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:72eec33832ed3bf009eb7d8cfae40240d2b5e2008cd3480d0b147401f2772acf
+content_hash: sha256:c83cbaf415899b575bf1cd55d4f9dc761c0bd76c318bbb1305ddf135c484198d
 ---
 
 ## 获取Client ID和APP ID
 
 在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择对应的应用，在“基础信息 > 基本信息”下，找到Client ID和APP ID。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/cCMLzZAYTfO-xmKj8_pyEw/zh-cn_image_0000002812585858.png?HW-CC-KV=V1&HW-CC-Date=20261225T000022Z&HW-CC-Expire=31536000000&HW-CC-Sign=76C13093973D7F85BF69BD4E8E33F835FED50511D99FD2091BF7C9CB0ED29618)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/FqXKgZOCR-GUFqaSwb96MQ/zh-cn_image_0000002843778603.png?HW-CC-KV=V1&HW-CC-Date=20261226T232848Z&HW-CC-Expire=31536000000&HW-CC-Sign=65C74787FED6AAC69B7DA70C27114F01C1E85DE8C658A88EE79BBF5082F633BA)
 
 ## 确认是否需要配置Client ID
 

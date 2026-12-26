@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-p
 title: 应用程序包结构
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 应用程序包基础知识 > 应用程序包结构
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:05+08:00
-doc_updated_at: 2026-06-12
-content_hash: sha256:24eeb5ebe84d0fb8dffe2684b4cf623769ff59808dda85cfdec2fcba0e432680
+scraped_at: 2026-12-27T07:27:30+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:862ffa4f34680b9a76ac8c464595dc21b4f50b7e565c126404be3f184769b347
 ---
 
 为了让开发者能对应用程序包在不同阶段的形态有更加清晰的认知，分别对开发态、编译态、发布态的应用程序结构展开介绍。
@@ -16,7 +16,7 @@ content_hash: sha256:24eeb5ebe84d0fb8dffe2684b4cf623769ff59808dda85cfdec2fcba0e4
 
 **图1** 项目工程结构示意图（以实际为准）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/R3MHxSWZQnO_ouNnKRw5iw/zh-cn_image_0000002840623929.png?HW-CC-KV=V1&HW-CC-Date=20261224T235904Z&HW-CC-Expire=31536000000&HW-CC-Sign=E487F7F1B093D03D2F9F9169CC04D4A74F48E5B277CD4092236A0B286D69A757)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/eBTnhvC7QY2POCKGQ3sVKQ/zh-cn_image_0000002815737032.png?HW-CC-KV=V1&HW-CC-Date=20261226T232730Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC8ECC9D5779864B3948544501978D7DDD0D214D0C0BFEB97BCBC8AA9535BC81)
 
 **说明** 
 
@@ -38,7 +38,7 @@ content_hash: sha256:24eeb5ebe84d0fb8dffe2684b4cf623769ff59808dda85cfdec2fcba0e4
 
 **图2** 开发态与编译态的工程结构视图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/KciqZCPgSp-hLFaNtpA_gg/zh-cn_image_0000002812584080.png?HW-CC-KV=V1&HW-CC-Date=20261224T235904Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F2F66A321CB616FA94DDF1F13926FEC6B2A6300318AD57B17853D663A1C9ED4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ja5ky1bvTaiQog4JaX3z0A/zh-cn_image_0000002815577062.png?HW-CC-KV=V1&HW-CC-Date=20261226T232730Z&HW-CC-Expire=31536000000&HW-CC-Sign=234F4FDEFC4B32F33957515B302329012C0D7AE12E7CEFFAA768EF53D362ADDA)
 
 从开发态到编译态，Module文件变更如下：
 
@@ -56,7 +56,8 @@ content_hash: sha256:24eeb5ebe84d0fb8dffe2684b4cf623769ff59808dda85cfdec2fcba0e4
 
 * App Pack是发布上架到应用市场的基本单元。
 * 在[应用签名](ide-signing.md)时，是以HAP/HSP/APP为单位进行签名的；在云端分发、端侧安装时，是以HAP/HSP为单位进行分发和安装的。
+* 本地安装：在PC/2in1设备上，点击应用包文件即可直接安装到设备，无需上架应用市场。详见[本地安装应用开发指导](local-app-install.md)。
 
 **图3** 编译发布与上架部署流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/a-zZ6KhcSlCRlH_6mWLUiA/zh-cn_image_0000002812744082.png?HW-CC-KV=V1&HW-CC-Date=20261224T235904Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A2F06A85300360D9045241BB9E1C0728DA875CBD14FFE1B861A9D153F753030)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/j67-w1gzRM6B3X5tDgHjNg/zh-cn_image_0000002843856803.png?HW-CC-KV=V1&HW-CC-Date=20261226T232730Z&HW-CC-Expire=31536000000&HW-CC-Sign=09E2285F74B278990FB3729B8ACD5F919DD3F78FB4A2DD31CEE5B9F738404256)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design
 title: symbolRegister (symbol注册)
 breadcrumb: API参考 > 应用框架 > UI Design Kit（UI设计套件） > ArkTS API > symbolRegister (symbol注册)
 category: harmonyos-references
-scraped_at: 2026-12-25T08:03:20+08:00
+scraped_at: 2026-12-27T07:31:25+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:4722ea1db48978a8bf4dbfe02f14caa6c615dd60b83ad93d35127b28cd455501
+content_hash: sha256:6602cb400c5e2c98d3068f71aec6ddd20f2c8f55c27f27109b7a78a57e20c76d
 ---
 
 本模块提供自定义Symbol图标资源与动效参数资源注册加载能力。
@@ -83,4 +83,4 @@ struct test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/B90-bK8uQMif4LMb_Zwkgw/zh-cn_image_0000002840747667.png?HW-CC-KV=V1&HW-CC-Date=20261225T000319Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C1702191B86CE106448ECCB3F8AF7BEEE646393A1BE678180648EFDA32B4525)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/8_InLNVXTQ6rrKoT3-q0QA/zh-cn_image_0000002843780551.png?HW-CC-KV=V1&HW-CC-Date=20261226T233125Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FEB600B75586F091294D148D49E4C46F075E7F2DB89B4011F87E3D64F042739)

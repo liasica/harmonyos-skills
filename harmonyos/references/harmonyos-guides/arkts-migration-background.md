@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-migrati
 title: ArkTS语法适配背景
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > 从TypeScript到ArkTS的适配指导 > ArkTS语法适配背景
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:47:24+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:247583a9b1954f282cd7203da04246d315b06fae9552927af383e71600439c44
+scraped_at: 2026-12-27T07:27:32+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:1e0a0b8d5c2e1c76554a2963c3be71a2cec523414cc1a985f06bda9df4faabf0
 ---
 
 ArkTS在保留TypeScript（简称TS）基本语法风格的基础上，进一步通过规范强化了静态检查和分析，使得开发者在程序开发阶段能够检测出更多错误，提升程序的稳定性和运行性能。本文将详细解释为什么建议将TS代码适配为ArkTS代码。
@@ -97,9 +97,9 @@ function notify(who: string, what: string) {
   notify('Jack', 'You look great today');
 ```
 
-在大多数情况下，函数notify会接受两个string类型的变量作为输入，产生一个新的字符串。但是，如果将一些特殊值作为输入，例如notify(null, undefined)，情况会怎么样呢？
+在大多数情况下，函数notify()会接受两个string类型的变量作为输入，产生一个新的字符串。但是，如果将一些特殊值作为输入，例如输入notify(null, undefined)，程序仍会正常运行，输出预期值：Dear null, a message for you: undefined。
 
-程序仍会正常运行，输出预期值：Dear null, a message for you: undefined。虽然系统表现一切正常，但值得注意的是，为了保障该场景下程序的正确性，引擎在运行时会持续进行类型检查，其实现机制类似于以下伪代码所示：
+为了保障该场景下程序的正确性，引擎在运行时会持续进行类型检查。其实现机制类似于以下伪代码所示：
 
 ```typescript
 function __internal_tostring(s: any): string {
@@ -113,9 +113,9 @@ function __internal_tostring(s: any): string {
 }
 ```
 
-试想一下，如果notify函数并非只是简单的日志打印，而是某些高负载场景下关键逻辑的一部分，那么在运行时频繁执行类似\_\_internal\_tostring的类型检查操作，势必会带来显著的性能开销。
+notify()函数可能不只是简单的日志打印，而是高负载场景下关键逻辑的一部分。此时在运行时频繁执行类似\_\_internal\_tostring()的类型检查操作，会带来显著的性能开销。
 
-如果可以保证在运行时，只有string类型的值（不会是其他类型的值，例如null或者undefined）可以被传入函数notify呢？在这种情况下，因为可以确保没有其他边界情况，像\_\_internal\_tostring的检查就是多余的了。在该场景下，这种机制被称为“null-safety”（空安全），其核心目的是确保null不能作为合法的字符串类型值。如果ArkTS支持这一特性，那么任何类型不匹配的代码都将在编译阶段被拦截，无法编译通过。
+如果运行时可以保证只有string类型的值（不会是null、undefined等其他类型的值）被传入函数notify()，就没有其他边界情况，像\_\_internal\_tostring()的检查就是多余的。在该场景下，这种机制被称为“null-safety”（空安全），其核心目的是确保null不能作为合法的字符串类型值。如果ArkTS支持这一特性，那么任何类型不匹配的代码都将在编译阶段被拦截，无法编译通过。
 
 ```typescript
 function notify(who: string, what: string) {

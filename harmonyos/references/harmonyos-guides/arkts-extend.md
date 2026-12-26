@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-extend
 title: "@Extend装饰器：定义扩展组件样式"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 组件扩展 > @Extend装饰器：定义扩展组件样式
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:17+08:00
+scraped_at: 2026-12-27T07:27:42+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:adc307773dca714f99bcd92a095fd62e6e91d3be8b9cf0077b15c1804b76b047
+content_hash: sha256:2fdb54d449b617e9e66ad03d4cd2209e57e34fb5985abacf3cae438ef8c2a13f
 ---
 
 在前文的示例中，可以使用[@Styles](arkts-style.md)复用样式，在@Styles的基础上，我们提供了[@Extend](../harmonyos-references/ts-custom-component-decorator-extend.md#extend)，用于扩展组件样式。
@@ -139,7 +139,7 @@ content_hash: sha256:adc307773dca714f99bcd92a095fd62e6e91d3be8b9cf0077b15c1804b7
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Z3gAnIp3RD2SUh7RbwsI9A/zh-cn_image_0000002812744264.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=24E6D4432189FE38C026C3DE1483BA9A656C18022A90A105A25589E927D31D43)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/IKR1SY1iTJ-JfrdVr2p9Yw/zh-cn_image_0000002843856987.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6C8FC4E02688FE4B2D38D96D86455F61104244C32119355A24FE016096B24CE)
 
 ## 限制条件
 
@@ -307,7 +307,7 @@ struct FancyUse {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/XmH-hoYFRXOCCmG78XX2jA/zh-cn_image_0000002840744107.png?HW-CC-KV=V1&HW-CC-Date=20261224T235917Z&HW-CC-Expire=31536000000&HW-CC-Sign=961BB40C83184622FF76DA3EB7FF68C9CA449F3B036DC4F977E5FBFD4A6DF2B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/lJALbPbOQR2Y70WqbdZ66w/zh-cn_image_0000002843777005.png?HW-CC-KV=V1&HW-CC-Date=20261226T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=4426116192C4100FA5AE7903EF6194333C8A3F50EC1FF890F458D798EF728A9A)
 
 使用@Extend将样式组合复用，示例如下。
 

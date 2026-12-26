@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: div
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 容器组件 > div
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:36+08:00
+scraped_at: 2026-12-27T07:30:47+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:e8e0662c6994c966097b77ee900c7155366330239edcb5ac91e7170cffe9561e
+content_hash: sha256:fd0877375a39d7fca3c91945ddf0ddf3edf0695f6bbf5bc59d406ffd2bad149e
 ---
 
 **说明** 
@@ -130,7 +130,7 @@ content_hash: sha256:e8e0662c6994c966097b77ee900c7155366330239edcb5ac91e7170cffe
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/eM2G6pMmQHq1PAfsTTdY6w/zh-cn_image_0000002840627339.png?HW-CC-KV=V1&HW-CC-Date=20261225T000235Z&HW-CC-Expire=31536000000&HW-CC-Sign=4941F7A467883C7003FCE403490719ED043E61600CA95559D041F551B8D6F776)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/HLl7LBN_SfqqBNinAjDeNw/zh-cn_image_0000002815740422.png?HW-CC-KV=V1&HW-CC-Date=20261226T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7554482B1E46018D0665D484AFA1381BE0F7D4EC5DAA16837934CBEB6C6614E)
 2. Flex Wrap样式
 
    ```html
@@ -177,7 +177,7 @@ content_hash: sha256:e8e0662c6994c966097b77ee900c7155366330239edcb5ac91e7170cffe
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/_87SlmzvTZ-VSUogrgH3gg/zh-cn_image_0000002812587482.png?HW-CC-KV=V1&HW-CC-Date=20261225T000235Z&HW-CC-Expire=31536000000&HW-CC-Sign=75C1EA10BDA1BB125B1C55E0E1DD9487E80827C271D41FB99A97BEC9EAA0F10A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/JTaGToA5R9uPK7-SuconUQ/zh-cn_image_0000002815580452.png?HW-CC-KV=V1&HW-CC-Date=20261226T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=34EC4283B398C5EE418D737203378DF600E2A0AB693042CD3B61BDFA532F88A9)
 3. Grid样式
 
    ```html
@@ -242,7 +242,7 @@ content_hash: sha256:e8e0662c6994c966097b77ee900c7155366330239edcb5ac91e7170cffe
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/D7PPQlqBRwqUTEsbqhLS-w/zh-cn_image_0000002812747486.png?HW-CC-KV=V1&HW-CC-Date=20261225T000235Z&HW-CC-Expire=31536000000&HW-CC-Sign=540DDA628BFB4C5B075BCEE2A7664511A93861371F4604A5B6C5F5A1815A42A7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/DqoiWclMRg6kNWzn7duOkQ/zh-cn_image_0000002843860193.png?HW-CC-KV=V1&HW-CC-Date=20261226T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C37A7E63BE0D94A2EA1EEDFE299769B5005A55029359C72730D0D2EC9972747)
 4. 拖拽7+
 
    ```html
@@ -292,7 +292,7 @@ content_hash: sha256:e8e0662c6994c966097b77ee900c7155366330239edcb5ac91e7170cffe
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/6z79Qee4TWSdBfaLi-HUAA/zh-cn_image_0000002840747329.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000235Z&HW-CC-Expire=31536000000&HW-CC-Sign=92BC10CB8D1FBC4BCD8A2DA21A510DBBE4EF948AB8648B5662F3C6E932195F3E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/-C4xqpk-RQKeBIknRnVzpQ/zh-cn_image_0000002843780213.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=922B6A858E193E915248BC772C1B98C0B32230A42FD4DC90A01DAE1DC0CC85F8)
 
    ```html
    <!-- xxx.hml -->
@@ -355,7 +355,7 @@ content_hash: sha256:e8e0662c6994c966097b77ee900c7155366330239edcb5ac91e7170cffe
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/NZUhH-fTTkm3Q2TcLOhicA/zh-cn_image_0000002840627341.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000235Z&HW-CC-Expire=31536000000&HW-CC-Sign=325C9C0249682BB401EC470BCC25E8C38292F46ED169B68400FA3449B9359A45)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/FRJSFDVyQB25QTjJyKQ9VA/zh-cn_image_0000002815740424.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=78646950F19EB848554881E74AF7A160578483118E3F8618A358C7DA6C398F9B)
 5. 手指捏合7+
 
    ```html
@@ -411,4 +411,4 @@ content_hash: sha256:e8e0662c6994c966097b77ee900c7155366330239edcb5ac91e7170cffe
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/lWdYuuEPQh-GyIRUlKPweg/zh-cn_image_0000002812587484.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000235Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9971A30118699377AE306C1C8A0CB65142CE9EF92A32ED8EEB336D69BC0F2DB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/jMBHxtkiS4q71WP448BEMQ/zh-cn_image_0000002815580454.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233047Z&HW-CC-Expire=31536000000&HW-CC-Sign=54DCEB01B9321690154D336A9345206A315A6BCCC59BB5D26CE2132F788DBD8D)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (MediaAssetsChangeRequest)
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS API > @ohos.file.photoAccessHelper (相册管理模块) > Class (MediaAssetsChangeRequest)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:20+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:4cf05eaf3fec3982c760aa32fe4c4755bbddb4113925cac8136977015a028b71
+scraped_at: 2026-12-27T07:32:45+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:b419f151f7fcc5eb85d1fa68084c21d6abed1c7e9e7ccac8406732ed834b5234
 ---
 
 MediaAssetsChangeRequest类实现了[MediaChangeRequest](arkts-apis-photoaccesshelper-i.md#mediachangerequest11)接口。
@@ -28,7 +28,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 
 constructor(assets: Array<PhotoAsset>)
 
-构造函数。用于初始化批量资产变更请求。
+构造函数。用于初始化媒体资产变更请求。
 
 **起始版本：** 26.0.0
 
@@ -65,6 +65,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
   };
   let fetchResult: photoAccessHelper.FetchResult<photoAccessHelper.PhotoAsset> = await phAccessHelper.getAssets(fetchOption);
   let photoAssetList: Array<photoAccessHelper.PhotoAsset> = await fetchResult.getAllObjects();
+  fetchResult.close();
   let assetsChangeRequest: photoAccessHelper.MediaAssetsChangeRequest = new photoAccessHelper.MediaAssetsChangeRequest(photoAssetList);
 }
 ```
@@ -111,6 +112,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
   };
   let fetchResult: photoAccessHelper.FetchResult<photoAccessHelper.PhotoAsset> = await phAccessHelper.getAssets(fetchOption);
   let photoAssetList: Array<photoAccessHelper.PhotoAsset> = await fetchResult.getAllObjects();
+  fetchResult.close();
   let assetsChangeRequest: photoAccessHelper.MediaAssetsChangeRequest = new photoAccessHelper.MediaAssetsChangeRequest(photoAssetList);
   assetsChangeRequest.setFavorite(true);
   phAccessHelper.applyChanges(assetsChangeRequest as Object as photoAccessHelper.MediaChangeRequest).then(() => {

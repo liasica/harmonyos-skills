@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-invoicing
 title: 开票
 breadcrumb: 指南 > 应用服务 > IAP Kit（应用内支付服务） > 售后 > 开票
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:33+08:00
+scraped_at: 2026-12-27T07:29:00+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:d33c820979e177c5d7f4e7012e036946cb2c471f4345fbc31942ab375b3e43e9
+content_hash: sha256:291ce7830498e5bba9e166515e9616cbedec2334e6419ac359b4cec5dbe7ff29
 ---
 
 ## 用户申请开发票
@@ -16,14 +16,14 @@ content_hash: sha256:d33c820979e177c5d7f4e7012e036946cb2c471f4345fbc31942ab375b3
 
 1. 选择“手机设置 > 华为账号 > 付款与账单 > 发票中心”，点击“开发票”，在需要开发票的订单后，点击“下一步”，进入“开发票”页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/20E8x7zcS-yjdOsVmP2ReA/zh-cn_image_0000002840745915.png?HW-CC-KV=V1&HW-CC-Date=20261225T000033Z&HW-CC-Expire=31536000000&HW-CC-Sign=B88AA1C10C0757E368C35AB7392234BDC0BC72AE800A86D2F9B81AF77E148722)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/F4e5BdsORfig-yjJ1JvZJQ/zh-cn_image_0000002840625925.png?HW-CC-KV=V1&HW-CC-Date=20261225T000033Z&HW-CC-Expire=31536000000&HW-CC-Sign=07D934E387339B7E9341F7442F6B954F6481FCA051CC4E864DDEA3B370AA6546)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/B77ezYvMQjOnYVtCETvAgw/zh-cn_image_0000002815579050.png?HW-CC-KV=V1&HW-CC-Date=20261226T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F15892315B2DE3AA04474B5767A6502C55C66055EF769CCD74B80D205B71AA9)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/N94SYq10RSmAEwM2mJLchA/zh-cn_image_0000002843858793.png?HW-CC-KV=V1&HW-CC-Date=20261226T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=D44521B7CB79C5E7B3B40BB1D5FC82BAF93076CF5960E3078C0C14E4A1A27115)
 2. 在“开发票”页面，选择发票类型、抬头类型，输入发票抬头、税号和电子邮箱，然后提交开发票申请，提交后等待即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/6_1ZGr4NR6O-kWxwSNi5rA/zh-cn_image_0000002812586070.png?HW-CC-KV=V1&HW-CC-Date=20261225T000033Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F2C886C570806736B7574D4AC3B40C14173D4A51FD5973E17B84A070B710A5A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/lLFq6JnaRzWuk2afVSpLYA/zh-cn_image_0000002843778813.png?HW-CC-KV=V1&HW-CC-Date=20261226T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5C235BC682675417DFB4871D9B1F9FD18EBE0DF80E330E2FCE2964040E00C78)
 
    用户提交开发票申请后，返回“发票中心”页面，在“我的发票”中查看所有订单的开发票状态。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/DBxIQJoKRgO_Cbq6j2cMoQ/zh-cn_image_0000002812746074.png?HW-CC-KV=V1&HW-CC-Date=20261225T000033Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFA6B2D85415CA7CEA36BE77B561156FE63566B3310F68C5303B9809D31FA182)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/OqxMPI5ZQBWTygC7cRukGA/zh-cn_image_0000002815739022.png?HW-CC-KV=V1&HW-CC-Date=20261226T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4796B1CBA8A5B41D1AE58E510E6CD890EEB1E3124D47C909EE5BE6966DA0233)
 
 ## 应用内接入开发票入口
 

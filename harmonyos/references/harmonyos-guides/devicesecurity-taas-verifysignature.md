@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 验证签名
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 可信应用服务 > 签名验证 > 验证签名
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:44+08:00
+scraped_at: 2026-12-27T07:28:09+08:00
 doc_updated_at: 2026-11-03
-content_hash: sha256:95461510709027e1fc2840fc2932a778ab8427ca9f435f20eb4dffebe5f925cc
+content_hash: sha256:ef615fb6fe413358b641b53b52b03791e4de351998dfb36b0c5cbad811638521
 ---
 
 如果需要在端侧校验安全图像数据或安全地理位置数据签名的有效性，可以使用[Crypto Architecture Kit](crypto-architecture-kit-intro.md)，使用方法请参考“[使用ECDSA密钥对签名验签](crypto-ecdsa-sign-sig-verify.md)”章节。
@@ -30,7 +30,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 安全图像数据的结构如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/doZwgD6bRHWR0Q3lH_7wFA/zh-cn_image_0000002840745227.png?HW-CC-KV=V1&HW-CC-Date=20261224T235943Z&HW-CC-Expire=31536000000&HW-CC-Sign=E23EE72A0E14CD11BEFAB7A1BA8674D5A45466D57A8298D197E91C4471369936)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/n15uBi4vRIOCeRwfSsssDw/zh-cn_image_0000002815578364.png?HW-CC-KV=V1&HW-CC-Date=20261226T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CB52DF9002B33FA97B3D6FA58FC4DF95A592F60D5C25BBD3DC1C10C5F40987F)
 
 其中，用户数据和图像数据为被签名的原始数据，图像数据长度固定为460800字节，签名数据是Base64编码的签名结果，开发者需要解析出这些数据用来验证安全图像数据签名。参考代码如下：
 
@@ -53,7 +53,7 @@ const signature = base64Helper.decodeSync(signatureString);
 
 压缩、裁剪处理后返回的安全图像数据的结构如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/axVSWqwnS_un8aqPZhNTIA/zh-cn_image_0000002840625237.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235943Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1DBA13E06C2B822871DB568DF1CE0845D5FED81CB50779DAA71AA6205F080A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/q5r21rRQSVO-YUspxYaWLw/zh-cn_image_0000002843858107.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232809Z&HW-CC-Expire=31536000000&HW-CC-Sign=72D0A674C1AD87AE68EE2DA44022CEFC91EA4F3D5D2F6DA9D1EC849B8467F128)
 
 返回的处理后安全图像数据具体包含：
 

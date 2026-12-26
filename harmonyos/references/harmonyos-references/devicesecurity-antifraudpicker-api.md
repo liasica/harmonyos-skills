@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesec
 title: AntifraudPicker（反诈选择器）
 breadcrumb: API参考 > 系统 > 安全 > Device Security Kit（设备安全服务） > ArkTS API > AntifraudPicker（反诈选择器）
 category: harmonyos-references
-scraped_at: 2026-10-17T06:46:22+08:00
-doc_updated_at: 2026-10-16
-content_hash: sha256:922a9099f592025f5fc6ecf415d27103ef3ae92d42b31ab9b214afc4c22c3d78
+scraped_at: 2026-12-27T07:31:31+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:65bb42b5268012e9192418c083411a29d2b4ba18968dfde00d5e7cd00d36e336
 ---
 
 本模块提供获取诈骗消息、诈骗通话记录的接口，应用可以获取选择的消息或通话记录数据，以支撑反诈业务。
@@ -157,7 +157,7 @@ selectFraudMessage(context: common.Context, options?: [AntifraudMessageOptions](
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](errorcode-devicesecurity-antifraudpicker.md)**。**
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-devicesecurity-antifraudpicker.md)**。**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -219,7 +219,7 @@ selectFraudCallLog(context: common.Context, options?: [AntifraudCallLogOptions](
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](errorcode-devicesecurity-antifraudpicker.md)**。**
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-devicesecurity-antifraudpicker.md)**。**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -330,7 +330,7 @@ selectFraudApp(context: common.Context, options?: [AntifraudAppOptions](devicese
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](errorcode-devicesecurity-antifraudpicker.md) **。**
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-devicesecurity-antifraudpicker.md)**。**
 
 | 错误码ID | 错误信息 |
 | --- | --- |

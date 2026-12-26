@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-genera
 title: 更新通用凭证
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 通用凭证 > 开发场景 > 更新通用凭证
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:45+08:00
+scraped_at: 2026-12-27T07:29:12+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:26094a35d1ad14369264ffd73ec6ae6815f360e53dc4db4f57dd6ea1c64a775c
+content_hash: sha256:ccabf4d7f37ecd86192d4f22c622f9e9044b19cc4f3a19c1f29753937dad486b
 ---
 
 当通用凭证信息发生变更时，如预约时间变更、状态更新等，更新钱包中的凭证数据。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/8MsyyefwTUSmYSy0rIHv7A/zh-cn_image_0000002840626223.png?HW-CC-KV=V1&HW-CC-Date=20261225T000045Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFC2C8F84DF77D441BFD05FAFF7B4FAC3B6CB71189CDE56C10AB56991D8D7895)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/899GMKB6TriRD3BWKgNnJw/zh-cn_image_0000002815739320.png?HW-CC-KV=V1&HW-CC-Date=20261226T232911Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B21A54FFFC74BFD06CA4BE7AF0D09F98610203A391B6E40A39B91E50C6C64B3)
 
 ## 服务端开发
 

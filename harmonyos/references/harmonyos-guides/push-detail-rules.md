@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-detail-r
 title: 通知内容管理细则
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 附录 > 通知内容管理细则
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:41+08:00
+scraped_at: 2026-12-27T07:29:07+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:aa45c05eca343b118ae1cf60b479f7d49cb6e80219fd0698c4f6e44a462d2bac
+content_hash: sha256:cca66893e4468f86a87750d62bfda0804a99ccadb3e54d7288873a581566c07b
 ---
 
 ## 目的
@@ -20,7 +20,7 @@ content_hash: sha256:aa45c05eca343b118ae1cf60b479f7d49cb6e80219fd0698c4f6e44a462
 
 推送各元素的定义：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/JEzBjo6OQMORDP77aWuKSQ/zh-cn_image_0000002812746288.png?HW-CC-KV=V1&HW-CC-Date=20261225T000041Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EC9E26D20BFE0A16A8BEFAA248624152A277E8B149FEFB21DD9AFAD7D03F7EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/ZYj7t5stSGqRiXPiL1DUiA/zh-cn_image_0000002843859009.png?HW-CC-KV=V1&HW-CC-Date=20261226T232907Z&HW-CC-Expire=31536000000&HW-CC-Sign=7303490FD370FA67810D88054F67A70A260CC9F407CA4A76A4329D3B73462FB8)
 
 * 消息框：消息推送的整体边框、背景、布局样式。
 * 推送文字：通知标题、文本内容部分出现的所有文字。

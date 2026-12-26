@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 运行应用时报“XXX Read timed out”异常
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > Cloud Foundation Kit常见问题 > 预加载 > 运行应用时报“XXX Read timed out”异常
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:27+08:00
+scraped_at: 2026-12-27T07:28:54+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:2eaed823b1ee2cefcad711f8c84d24270a34ccf43632c155e5a5cfc7af47f4c1
+content_hash: sha256:d71bce26510be354756d6e37870207b79af6fda3abf893f8b505c3b468aa8e7f
 ---
 
 **问题现象**
 
 运行应用时报“XXX Read timed out”异常。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/f53invGZRfy6SpriXBF09A/zh-cn_image_0000002840625857.png?HW-CC-KV=V1&HW-CC-Date=20261225T000027Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8C08167A7D96AEF601E7E3655D3AAF88752719EA7F7A3064C582CFB2BE447ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/6aAihrl4Q5WoMaz5UUPWyA/zh-cn_image_0000002843858725.png?HW-CC-KV=V1&HW-CC-Date=20261226T232854Z&HW-CC-Expire=31536000000&HW-CC-Sign=0381C36A7C84BB80295B768E1CC5374477FA3CCA3825AEB8810E98AE46404463)
 
 **解决措施**
 

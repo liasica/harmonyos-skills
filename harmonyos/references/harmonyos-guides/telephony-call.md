@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/telephony-cal
 title: 拨打电话
 breadcrumb: 指南 > 系统 > 网络 > Telephony Kit（蜂窝通信服务） > 拨打电话
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:53+08:00
-doc_updated_at: 2026-12-24
-content_hash: sha256:59fcf3127eabbfc71d0ce20a735cd55e033ee1ea1226c6e1732435c080b9ddd5
+scraped_at: 2026-12-27T07:28:19+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:16039e9452b092fd6c90828ff7c854d925bb77218083e3d821e1f8f6a45e15ef
 ---
 
 ## 场景介绍
@@ -41,13 +41,13 @@ content_hash: sha256:59fcf3127eabbfc71d0ce20a735cd55e033ee1ea1226c6e1732435c080b
 | 接口名 | 描述 |
 | --- | --- |
 | hasVoiceCapability(): boolean; | 判断是否具有语音功能。  -true：是  -false：否 |
-| makeCall(phoneNumber: string, callback: AsyncCallback<void>): void; | 转到拨号屏幕，显示被叫号码。 |
+| makeCall(phoneNumber: string, callback: AsyncCallback<void>): void; | 跳转到拨号界面，并显示待拨出的号码。 |
 
 observer模块为开发者提供订阅和取消订阅通话业务状态的功能。具体API说明详见[@ohos.telephony.observer (电话服务状态监听)](../harmonyos-references/js-apis-observer.md)。
 
 | 接口名 | 描述 |
 | --- | --- |
-| on(type: 'callStateChange', options: { slotId: number }, callback: Callback<{ state: CallState, number: string }>): void; | 监听通话状态变化。 |
+| on(type: 'callStateChange', options: [ObserverOptions](../harmonyos-references/js-apis-observer.md#observeroptions11), callback: Callback<[CallStateInfo](../harmonyos-references/js-apis-observer.md#callstateinfo11)>): void; | 监听通话状态变化。 |
 
 ## 开发步骤
 

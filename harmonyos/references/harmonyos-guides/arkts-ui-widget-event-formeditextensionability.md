@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: ArkTS卡片编辑
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片提供方开发指导 > ArkTS卡片编辑
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:36+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:bbca511139b3fb8a0c7af8e97979905946f703eb9600bca91662ebdcb0f23f91
+scraped_at: 2026-12-27T07:28:00+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:ed10e15db7781ec2ad1774792a06f88a3fef337a799be4185346b19b3c0f68fe
 ---
 
 ArkTS卡片提供卡片页面编辑能力，支持实现用户自定义卡片内容的功能，例如：编辑联系人卡片、修改卡片中展示的联系人、编辑天气卡片等。
@@ -18,7 +18,7 @@ ArkTS卡片提供卡片页面编辑能力，支持实现用户自定义卡片内
 
 ### 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/g7oZ22ZwSxW9PmfkIO6PGw/zh-cn_image_0000002840745091.png?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=618908682D6FFAA3C463D80AA644A038B5DC7F63C08A257A13D56AC3E3187CF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/aPi_bzNJSE-Qf3VH4EHDlQ/zh-cn_image_0000002815578228.png?HW-CC-KV=V1&HW-CC-Date=20261226T232800Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DE3A6EBCAA9F4BD59998EE3FE61B0ADC488002BF2EB4A9676E23DE35378C57A)
 
 1. 长按卡片弹出菜单，此时桌面通过[formConfigAbility](arkts-ui-widget-configuration.md#配置文件字段说明)字段判断卡片是否支持卡片编辑能力来决定是否显示编辑按钮。
 2. 点击“编辑”菜单项，桌面通过formConfigAbility中的字段拉起对应的页面，进入一级编辑页。一级编辑页的编辑区域有限，用于比较简单的编辑布局。
@@ -119,6 +119,7 @@ ArkTS卡片提供卡片页面编辑能力，支持实现用户自定义卡片内
    // entry/src/main/ets/entryformeditability/FormEditSecPageAbility.ets
    import { FormEditExtensionAbility } from '@kit.FormKit';
    import { UIExtensionContentSession, Want } from '@kit.AbilityKit';
+   import { BusinessError } from '@kit.BasicServicesKit';
    import { ExtensionEvent } from '../model/ExtensionEvent';
 
    const TAG: string = 'FormEditSecPageAbility';
@@ -150,8 +151,10 @@ ArkTS卡片提供卡片页面编辑能力，支持实现用户自定义卡片内
        try {
          session.loadContent('pages/FormEditSecPage', this.storage);
          console.info(TAG, 'loadContent second edit page success');
-       } catch (e) {
-         console.error(TAG, `FormEditSecPageAbility loadContent err, want: ${e?.message}`);
+       } catch (error) {
+         console.error(TAG,
+           `FormEditSecPageAbility loadContent error, code: ${(error as BusinessError).code}, message: ${(error as
+             BusinessError).message}`);
        }
      }
 
@@ -630,13 +633,13 @@ ArkTS卡片提供卡片页面编辑能力，支持实现用户自定义卡片内
    ```
 6. 运行效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/xTAe5vUAQMKFMbiuj31E1g/zh-cn_image_0000002840625101.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=832EE586E6ADA79ADECEA0EC110857059CE39A877FFD0332354B08AF92C53853)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/8Wm0AI5MRS-T0Btn74-v6Q/zh-cn_image_0000002843857971.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232800Z&HW-CC-Expire=31536000000&HW-CC-Sign=06CA0DADD448D06C8A49344C7EF94BDE2A2614B8651A92296B2346F0C6D845E8)
 
 ## 全屏卡片编辑
 
 ### 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/i91FriBAS0qvZ3HUfPyt2w/zh-cn_image_0000002812585246.png?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A9AD8B9317F688E3843C96AA9219E4DCF3CC82F8872B7FE7ED96F6BFB35305C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/nvBArVBDRvCyfrCznnmYww/zh-cn_image_0000002843777989.png?HW-CC-KV=V1&HW-CC-Date=20261226T232800Z&HW-CC-Expire=31536000000&HW-CC-Sign=963B8EAC9813A151DBF43C4255AC273B48683B44FCC5D7BD440983F51FA65936)
 
 1. 长按卡片弹出菜单。桌面通过[formConfigAbility](arkts-ui-widget-configuration.md#配置文件字段说明)字段判断卡片是否支持卡片编辑能力来决定是否显示编辑按钮。
 2. 点击“编辑”菜单项进入全屏编辑页。桌面通过formConfigAbility字段的信息拉起卡片编辑页。
@@ -997,4 +1000,4 @@ ArkTS卡片提供卡片页面编辑能力，支持实现用户自定义卡片内
    ```
 6. 运行效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/5jvgAEh4TK2tiKyiDbEhTg/zh-cn_image_0000002812745248.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF4F6AE732BA21C25A2779A46B704A9ED5354EBFF4416508B6A9B76990DD8EB5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/hIcdK_MfQu-1MH_JwTeU4Q/zh-cn_image_0000002815738200.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232800Z&HW-CC-Expire=31536000000&HW-CC-Sign=5314C31F4943E22EC03D1185ABD9136B47517B1AD3DDE1BADF9DA98C3271C586)

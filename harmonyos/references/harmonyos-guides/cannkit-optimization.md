@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-optim
 title: NPU异构部署
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 端侧部署 > 部署性能优化 > NPU异构部署
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:47+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:453d261e2ece5f18108f6a3531a9b1879796b11f14b125a54896141dcc6da8da
+scraped_at: 2026-12-27T07:29:13+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:44266f164ddd6b7d645de62b7fdd540cfcc74d9b2789b31b951ae91d7d7f8d9a
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:453d261e2ece5f18108f6a3531a9b1879796b11f14b125a54896141dcc6
 
 异构的原理如下图所示，指定OP1、OP2、OP5~OPn在CPU上进行推理，OP3、OP4在NPU上进行推理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/ITKsWmkkSTeEUpfYZNOBww/zh-cn_image_0000002840746247.png?HW-CC-KV=V1&HW-CC-Date=20261225T000046Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AB40AD3C1A1515EF6B39A7CB15B322826AADAC64BF9AAE75FE0A9CD9DBCF2DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/3GU2obNdRVy6tF5iU9hLaA/zh-cn_image_0000002843779145.png?HW-CC-KV=V1&HW-CC-Date=20261226T232913Z&HW-CC-Expire=31536000000&HW-CC-Sign=0125B4883E7D53B8D10B7F1979101C8B53F0891542BC87F7A1E2B1A146339D93)
 
 实现异构可以通过在线调优方式，以下为在线调优参数设置接口，接口使用见[在线调优开发步骤](cannkit-optimization.md#在线调优开发步骤)。如要使用更丰富的设置和查询接口，请参见[API参考](../harmonyos-references/cannkit.md)。
 

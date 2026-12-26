@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: EditableTitleBarV2
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > EditableTitleBarV2
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:31+08:00
+scraped_at: 2026-12-27T07:30:44+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:4d0e1b3aff99008435fa225c3501c11f42969a8c119626a8ce2f5fe88125df7b
+content_hash: sha256:8fe3e773198c62fe894d9575672481c1ab34bb237cc5d7b75cb61ad9b016f27f
 ---
 
 编辑型标题栏，适用于多选界面或内容编辑界面，一般采取左叉右勾的形式。
@@ -548,7 +548,7 @@ struct EditableTitleBarV2Demo01 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/p7AB0z2rQAyXMvaZlq56OQ/zh-cn_image_0000002840627251.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E666BACE8EF33CBA39F04031AF0FCDD6D4A4F1C13AA033229AF142CB2F4F734)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/3z0RkAyuTieUnV7VuRgD8w/zh-cn_image_0000002815740334.png?HW-CC-KV=V1&HW-CC-Date=20261226T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=4467AFE14ACB722E6CD8076EE67D586531BB7BF181B224FA4FC28BD128377000)
 
 ### 示例2（头像与背景模糊标题栏）
 
@@ -697,7 +697,7 @@ struct EditableTitleBarV2Demo02 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/xcED3d4ASrSxZDxbCgXZNg/zh-cn_image_0000002812587394.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=948274685B6147BBCB1BF9761151E17038200FB4A2B0D708B8B3C6CAEA532AE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/E9yNiJFHQvSt8HCDPmtFTA/zh-cn_image_0000002815580362.png?HW-CC-KV=V1&HW-CC-Date=20261226T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=E42A98686F2DC11BF3D46D71844C8A80C69C1C6FB6BBE28DF817CE4FEAD9CA70)
 
 ### 示例3（右侧自定义按钮播报）
 
@@ -778,7 +778,7 @@ struct EditableTitleBarV2Demo03 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Za__SaPfRyqJS1SU1hBvrg/zh-cn_image_0000002812747398.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BE4BDA1B89CD243AB4D2E305B5D47FF171A0B0AA097B844B402A12FCBA5D6BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/Hun8pgP-RZOVQQvbMq7-xg/zh-cn_image_0000002843860105.png?HW-CC-KV=V1&HW-CC-Date=20261226T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA9D1F9E94B2AA5FE8E9D5C63C7B3C17BA905176C6CFCFE9134031900580C47B)
 
 ### 示例4（左侧图标设置为默认焦点）
 
@@ -814,7 +814,7 @@ struct EditableTitleBarV2Demo04 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/tLQ-3P-ZS12lMQjcBqyk2A/zh-cn_image_0000002840747241.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1E23E32466E3ACD72CFE6EDC7ECB3BC78222C151F85CDA7027FA9E4823F9F50)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/fv-LjzmzQQ21JtjfNRDaxg/zh-cn_image_0000002843780125.png?HW-CC-KV=V1&HW-CC-Date=20261226T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=05F2C6FFD61631A7156518A62A428F67D677BDC002BD4C16A61830EE1194421C)
 
 ### 示例5（右侧自定义图标设置为默认焦点）
 
@@ -874,7 +874,7 @@ struct EditableTitleBarV2Demo05 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/HtnPg0-sTFySEzg9nUKUXw/zh-cn_image_0000002840627253.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D31AE111F003300A23F3F06F1D9E9DFECD31BEC3CADAF5F64F861AB177C28E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/IlTOs9JkRweMuCclGzzztA/zh-cn_image_0000002815740336.png?HW-CC-KV=V1&HW-CC-Date=20261226T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=2210613918DDCEDEAB4D713C5325525365710CED57BA86765CAEC1B07E5A1DAE)
 
 ### 示例6（设置Symbol类型图标）
 
@@ -964,4 +964,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/gXAfbWiAQO6-HeWfeesLFg/zh-cn_image_0000002812587396.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D80BE268E2083DD3A2131620E2DFCD2DEA3EBC1E3878A9C83448A854A59A44E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/1r6Lorr6SLafFYg6X0oPyw/zh-cn_image_0000002815580364.png?HW-CC-KV=V1&HW-CC-Date=20261226T233043Z&HW-CC-Expire=31536000000&HW-CC-Sign=28373F6E93DAA524EB23684B01283AADF14979912CB6162267BFC33DB68B32D7)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-u
 title: "@ohos.userIAM.userAuth (用户认证)"
 breadcrumb: API参考 > 系统 > 安全 > User Authentication Kit（用户认证服务） > ArkTS API > @ohos.userIAM.userAuth (用户认证)
 category: harmonyos-references
-scraped_at: 2026-12-25T08:03:38+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:82a09a2fc222420416c388ad1c48f33a21745bfc666cba91e00739e35953efc1
+scraped_at: 2026-12-27T07:31:38+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:4cfcde2b8a7e1bd8a6b35d200d08d1c56942156edf2cf479c85fb1f92f5832d1
 ---
 
 **userAuth**模块是HarmonyOS系统中用于用户身份认证的核心模块，提供了设备解锁、支付验证、应用登录等场景下的身份认证能力。
@@ -49,7 +49,7 @@ content_hash: sha256:82a09a2fc222420416c388ad1c48f33a21745bfc666cba91e00739e3595
 * **[UserAuthInstance](js-apis-useriam-userauth.md#userauthinstance10)**：用户认证实例类，提供认证执行、取消、事件订阅等能力。
 * **[UserRecognitionMgr](js-apis-useriam-userauth.md#userrecognitionmgr)**：用户识别管理类，提供查询和订阅识别结果的能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/bIv-KdMqT3iCZKVQ6_48CA/zh-cn_image_0000002812587838.png?HW-CC-KV=V1&HW-CC-Date=20261225T000336Z&HW-CC-Expire=31536000000&HW-CC-Sign=149F17F54586661A731F8E3BC033AE81D55981CA1C41DB8AF7CC6A17B2AB1183)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/qFdq_d6qRzaU5npE4tDpsQ/zh-cn_image_0000002815580808.png?HW-CC-KV=V1&HW-CC-Date=20261226T232801Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3F3B6C7AA717E71AB24DFCFF543EA7C1ADFF472CAD262E25A1C77562EC86CD1)
 
 ## API组合使用关系说明
 
@@ -61,19 +61,17 @@ content_hash: sha256:82a09a2fc222420416c388ad1c48f33a21745bfc666cba91e00739e3595
 userAuth.getAvailableStatus(userAuth.UserAuthType.FACE, userAuth.AuthTrustLevel.ATL3);
 
 // 2. 获取认证实例。
-let authInstance = userAuth.getUserAuthInstance({
-  challenge: new Uint8Array([]), // challenge用于防止重放攻击，必须使用安全随机数生成器获取。
-  authType: [userAuth.UserAuthType.FACE, userAuth.UserAuthType.PIN],
-  authTrustLevel: userAuth.AuthTrustLevel.ATL3
-});
+let authInstance = userAuth.getUserAuthInstance(authParam, widgetParam);
 
 // 3. 订阅认证结果事件。
-authInstance.on('result', (result: userAuth.UserAuthResult) => {
-  // 处理认证结果。
+authInstance.on('result', {
+  onResult: (result: userAuth.UserAuthResult) => {
+    // 处理认证结果。
+  }
 });
 
 // 4. 订阅认证提示事件（可选）。
-authInstance.on('authTip', (tipCode: userAuth.UserAuthTipCode) => {
+authInstance.on('authTip', (authTipInfo: userAuth.AuthTipInfo) => {
   // 处理认证提示信息
 });
 
@@ -582,7 +580,7 @@ try {
 
   const userAuthInstance = userAuth.getUserAuthInstance(authParam, widgetParam);
   console.info('get userAuth instance successfully.');
-  // 需要调用UserAuthInstance的start()接口，启动认证后，才能通过onAuthTip获取到认证中间状态。
+  // 需要调用UserAuthInstance的start()接口，启动认证后，才能通过on('authTip')获取到认证中间状态。
   userAuthInstance.on('authTip', (authTipInfo: userAuth.AuthTipInfo) => {
     console.info('userAuthInstance callback');
   });
@@ -922,6 +920,8 @@ cancel(): void
 
 **错误码：**
 
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[用户认证错误码](errorcode-useriam.md)。
+
 | 错误码ID | 错误信息 |
 | --- | --- |
 | 201 | Permission denied. |
@@ -1231,7 +1231,7 @@ try {
 | status | [UserRecognitionStatus](js-apis-useriam-userauth.md#userrecognitionstatus) | 否 | 否 | 识别状态。 |
 | userId | number | 否 | 否 | 识别的系统用户ID，为非负整数。 |
 | userInfo | string | 否 | 否 | 识别用户的信息。 |
-| authTrustLevel | [AuthTrustLevel](js-apis-useriam-userauth.md#authtrustlevel8) | 否 | 是 | 认证信任等级。仅在status为MATCH时有效。 |
+| authTrustLevel | [AuthTrustLevel](js-apis-useriam-userauth.md#authtrustlevel8) | 否 | 是 | 认证可信等级。仅在status为MATCH时有效。 |
 
 ## UserRecognitionResultCallback
 
@@ -1261,7 +1261,7 @@ type UserRecognitionResultCallback = (result: UserRecognitionResult) => void
 
 **说明** 
 
-每次调用getUserRecognitionMgr返回新的UserRecognitionMgr实例。on和off需使用同一实例。
+每次调用[getUserRecognitionMgr()](js-apis-useriam-userauth.md#userauthgetuserrecognitionmgr)返回新的UserRecognitionMgr实例。[onUserRecognitionChange()](js-apis-useriam-userauth.md#onuserrecognitionchange)和[offUserRecognitionChange()](js-apis-useriam-userauth.md#offuserrecognitionchange)需使用同一实例。
 
 **起始版本：** 26.0.1
 
@@ -1307,7 +1307,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 
 let mgr = userAuth.getUserRecognitionMgr();
 if (mgr == null) {
-  console.error('device does not support user recognition');
+  console.error(`device does not support user recognition`);
 } else {
   mgr.getUserRecognitionResult()
     .then((result: userAuth.UserRecognitionResult) => {
@@ -1356,7 +1356,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 
 let mgr = userAuth.getUserRecognitionMgr();
 if (mgr == null) {
-  console.error('device does not support user recognition');
+  console.error(`device does not support user recognition`);
 } else {
   let callback: userAuth.UserRecognitionResultCallback = (result: userAuth.UserRecognitionResult) => {
     console.info(`status: ${result.status}, userId: ${result.userId}`);
@@ -1402,7 +1402,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 
 let mgr = userAuth.getUserRecognitionMgr();
 if (mgr == null) {
-  console.error('device does not support user recognition');
+  console.error(`device does not support user recognition`);
 } else {
   let callback: userAuth.UserRecognitionResultCallback = (result: userAuth.UserRecognitionResult) => {
     console.info(`status: ${result.status}, userId: ${result.userId}`);
@@ -1454,7 +1454,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 
 let mgr = userAuth.getUserRecognitionMgr();
 if (mgr == null) {
-  console.error('device does not support user recognition');
+  console.error(`device does not support user recognition`);
 } else {
   console.info(`get user recognition mgr: ${mgr}`);
 }
@@ -1915,7 +1915,7 @@ getAvailableStatus(authType: UserAuthType, authTrustLevel: AuthTrustLevel): void
 
 **注意：**
 
-若用户注册的锁屏口令是4位PIN时，其认证可信等级为ATL3，调用该接口查询是否支持ATL4级别的密码认证时，需返回12500010。
+若用户注册的锁屏口令是4位PIN，其认证可信等级为ATL3，调用该接口查询是否支持ATL4级别的密码认证时，需返回12500010。
 
 **错误码：**
 

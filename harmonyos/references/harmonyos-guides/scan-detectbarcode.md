@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scan-detectba
 title: 识别本地图片
 breadcrumb: 指南 > 媒体 > Scan Kit（统一扫码服务） > 图像识码 > 识别本地图片
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:16+08:00
+scraped_at: 2026-12-27T07:28:42+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:70c65155de0a8ec62dad5af3edbd4fed39eb8baef0c489fedef0ff1b92ae2599
+content_hash: sha256:95a31dfe33a0a053670b7f5dd3b438a180df7bd9adea655adecb2ba64e43709d
 ---
 
 图片识码能力支持对图库中的码图进行扫描识别，并获取信息。
@@ -16,7 +16,7 @@ content_hash: sha256:70c65155de0a8ec62dad5af3edbd4fed39eb8baef0c489fedef0ff1b92a
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/fmrTrP0eRouxw20L0cgfYA/zh-cn_image_0000002840625561.png?HW-CC-KV=V1&HW-CC-Date=20261225T000015Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4C50E444AE4616C47906ADDFDE7375B62483A30ECCFF0909F18AD481523223D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/JllYOCqkQeCwpLd4kAKw8g/zh-cn_image_0000002843858429.png?HW-CC-KV=V1&HW-CC-Date=20261226T232841Z&HW-CC-Expire=31536000000&HW-CC-Sign=770717253E5048C3AB41BAD6A6893CF87A8C24AAA75F2DA06330ED78544F0AE8)
 
 1. 用户向开发者的应用发起图片识码请求。
 2. 应用通过调用Scan Kit的decode()接口启动图片识码。

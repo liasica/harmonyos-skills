@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-ren
 title: Repeat：可复用的循环渲染
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式渲染控制 > Repeat：可复用的循环渲染
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:20+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:dd76d8329ea7f528659c8566025dd621254fb288905b77d319441031c2339a08
+scraped_at: 2026-12-27T07:27:45+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:eddea4eccd55763b0dd4406bcfa84c5fce5651234c1c76ca3b1bb12440c87933
 ---
 
 **说明** 
@@ -97,7 +97,7 @@ struct RepeatExample {
 
 运行后界面如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/X9o0q9AbShWOjVo-X1Hv0Q/zh-cn_image_0000002840624293.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=7104337CFFC4D62AF15B5DDE83D63A6973362D3FA333227DABA2FBFC59C46E46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/O4WmWi5XQSi4ZMJpJquW0g/zh-cn_image_0000002815737394.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=24CE6BC91BFE43E270B4333D6EA0C43F94BA15FCC327E0BC0D2E710AA059F9A2)
 
 **多种类型子组件**
 
@@ -161,7 +161,7 @@ struct RepeatExampleWithTemplates {
 
 运行后界面如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/hD5pFOaKSlaMkriXhMnLhw/zh-cn_image_0000002812584442.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E5E05C4FBD9F9FA07BF597273798A4F52536F9FB6C48308CFCD7463774A8073)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/_oUU1kXtTiqBDb-5iqVgPQ/zh-cn_image_0000002815577424.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=34AF681AC053EEF2D8EC3EC846090A2956FD19552174D3EDA18B067DE9895809)
 
 ### 键值生成规则
 
@@ -232,7 +232,7 @@ Repeat加载子节点具有懒加载和全量加载两种模式。开发者可�
 
 使用Repeat的.virtualScroll()属性，即可使能懒加载能力。在懒加载模式下，Repeat根据当前的容器组件显示区域和预加载区域范围，按需加载子组件。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/LMHrec0DQCG-GOGV6jPbww/zh-cn_image_0000002812744444.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=00AE932B73408FAC2E826761DBE91A96BF984F9924A4762575D56C286537F712)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/bFktXR4eR7S_QswP3nFzfw/zh-cn_image_0000002843857167.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7D3F403B031D37F01B098E790267C37203AACD5724A801079D7B37640C85DAC)
 
 **说明** 
 
@@ -282,7 +282,7 @@ Repeat节点复用时，不会触发子组件的[aboutToRecycle](../harmonyos-re
 
    首次渲染时列表的节点状态如下图所示（template type在图中简写为ttype）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/2wi-re31RyWYhsR2bFaybQ/zh-cn_image_0000002840744289.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF639650F03ABC02F55B354D94DDBAC951A89ED88836FC4E26B3ADC5087B6B4A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/MM6YNNDaSYm-022UwCnvoQ/zh-cn_image_0000002843777185.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=79213D32F7A01950A7DA3EB23B0C4F2C4863BB1F4A3C74345977F61315814302)
 2. 滑动场景。
 
    将列表向下滑动一个节点的距离，Repeat会复用缓存池中的节点。
@@ -293,7 +293,7 @@ Repeat节点复用时，不会触发子组件的[aboutToRecycle](../harmonyos-re
 
    3）其余节点仍在容器显示区域和预加载区域范围，均只更新索引index。如果对应template type的缓存池已满，Repeat会在UI主线程空闲时销毁掉多余的节点。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/3nLq1DtjTyestEz0UkywnA/zh-cn_image_0000002840624295.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=95BC354E93DFDD2B8B3317776BE58D5CFBD89B54F430E877F9092210C20973E9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/xLRm2qezSR6xWhFJOk0uWQ/zh-cn_image_0000002815737396.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0E39F2FC6B7622A22C6B6B344388C5D957EBEE66AA5F950CCBF20003166BB25)
 3. 数据更新场景。
 
    在上一小节的基础上做如下的数组更新操作，删除index=4的节点，修改节点数据07为new。
@@ -304,7 +304,7 @@ Repeat节点复用时，不会触发子组件的[aboutToRecycle](../harmonyos-re
 
    3）对于节点数据从07变为new的情况，页面监听到数据源变化将会触发重新渲染。Repeat数据更新触发重新渲染的逻辑是比较当前索引处节点数据item是否变化，以此判断是否进行UI刷新，仅改变键值不改变item的情况不会触发刷新。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/FIERrPf1T22eHvxdBgwbHg/zh-cn_image_0000002812584444.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C36626F1B91EBC7428B5C82ED84A178A568FFC4A58ECB81D0325AB7EB03B432)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/a-RzULjqQv2I--lgb-yGsw/zh-cn_image_0000002815577426.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=95C0B5C968F1D96A6176297548B67365C43260B37F0E67DBC4414943B619D013)
 
 **全量加载模式下的节点更新/复用**
 
@@ -320,11 +320,11 @@ Repeat节点复用时，不会触发子组件的[aboutToRecycle](../harmonyos-re
 
 最后，如果新数组键值遍历结束后，deletedKeys非空，则销毁集合中的键值所对应的节点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/lx__9ct-SP2GRhD_ZpjafA/zh-cn_image_0000002812744446.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E85E8135AB424956919C5C10F6D7A668AF78D85CFBFB9E4D95DDBBEE14EAF20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Jn9e4LjQSR-AaP3y3AqwXg/zh-cn_image_0000002843857169.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=163017E35CBA42F8A469D14D3AFDB51CB6624B7CE92D15A43A65560D7E153C11)
 
 以下图中的数组变化为例，图中的item\_X表示数据项的键值key。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/TXpQ4IzBSg2bALQnMr5eTg/zh-cn_image_0000002840744291.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B9F809F44CA1FA517A49B4267923A6BCD7C57115DADF4CC883DF376CB5B208B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/nyHV3oMCQsiR0qdh1-E0rQ/zh-cn_image_0000002843777187.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6874C68C94518AF50053F1DDF004637FF62827D7CE8A1F87CFD88F328A68758)
 
 根据上述判断逻辑：item\_0没有变化，item\_1和item\_2只更新了索引，item\_n1和item\_n2分别由item\_4和item\_3进行节点更新获得，item\_n3为新创建的节点。
 
@@ -382,7 +382,7 @@ struct ChildItem {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/vyEpiBt3RyuCrJ7x1kFCTA/zh-cn_image_0000002812584424.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=F50934D5347A3F4A2F33C342B5C9C089986B0451627B0DD5D26428DF7468C134)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/SUPZrcrQStea6CdkI4wq_Q/zh-cn_image_0000002815577406.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8B58264893B6D68153B30D152F36DDEE2DBA9C400859B34B8908F7F4A32E832)
 
 点击红色字体，第三个数据项发生变化（直接使用旧的组件节点，仅刷新数据）。
 
@@ -390,7 +390,7 @@ struct ChildItem {
 
 查看节点是否为复用可以使用[DevEco Testing](deveco-testing.md)工具进行查看，进入DevEco Testing工具后，选择实用工具，界面如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/3-7mSQHDTJegT7yaExIicw/zh-cn_image_0000002840624297.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=B267AE01D78088892ABD68C72E7B94F645BCFA3DD5EC52584D3B24FF61444EEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/FCadtidFR8KNNrUripLazg/zh-cn_image_0000002815737398.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=073692A199DE3056A34C19A882DFD5F07248680449F9C39E9726AC5AB75FE390)
 
 在实用工具中选择UIViewer，该工具可以获取设备快照、控件树信息及控件节点属性，在右侧的控件树中选择Repeat子节点，右下方的节点属性会显示节点ID等信息，可以通过节点ID是否相同，判断组件复用或者新建的情况。
 
@@ -455,7 +455,7 @@ struct RepeatLazyLoadingLongData {
 
 运行效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/sGhDkXkfQMuzJPITtvokTg/zh-cn_image_0000002812584446.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=89F468FCF944BC891EEAB6269CF6721F07AE0173C80627C1CE68857D791D0C51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/rPDss9qYQ2K6RqQE5PWYag/zh-cn_image_0000002815577428.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=F066DF7AFEB23477DAE1F43B23CEAA11D366D0BB44BD2C217CFF815F4B170816)
 
 **示例2**
 
@@ -503,7 +503,7 @@ struct RepeatLazyLoadingSync {
 
 运行效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/RrPuCb1_QECnbXK218uLgg/zh-cn_image_0000002812744448.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=423B1475FFD85CD30AA3845C9D0CD333E8B26DC287BE6F39A6BB7D652736CA6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/I5t0xQ3cSuuIOY3YUgB77Q/zh-cn_image_0000002843857171.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=A34303D84FD64562E0F533B6656E991C5F529041B4E737CCF3DC5E4AFBC0193A)
 
 **示例3**
 
@@ -561,7 +561,7 @@ struct RepeatLazyLoadingInfinite {
 
 运行效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/V_-2qEXKTCSycpcbNSH0aA/zh-cn_image_0000002840744293.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=B492AAF38EA07AF82BA6902B761CA1FD4C77C8EE71E9A0D99D146331DCB2397D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Du9-IVDEQL-bUzgFWIlV-Q/zh-cn_image_0000002843777189.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=219DE4643BE4DE7B744568DBC8F7272B46ACA735C6CD7C18FF1B77ECB9AAD8D7)
 
 ### 拖拽排序
 
@@ -623,7 +623,7 @@ struct RepeatVirtualScrollOnMove {
 
 运行效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Ezx2gPtKSleka5qgrkrgpQ/zh-cn_image_0000002840624299.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B77E703F167FA670FC23946B469CC85D391272194B3101E1F1E715854610CDE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/ldf76joNRPScSEkv03N3vg/zh-cn_image_0000002815737400.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=59E6671607D87422BCF874A2044F0179669AC77B0789481756154F2947A03C93)
 
 ### 数据前插保持
 
@@ -695,7 +695,7 @@ struct PreInsertDemo {
 
 运行效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/I7mEq4oBQTyXDf2XsvZdJA/zh-cn_image_0000002812584448.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=08CBEC4A5A5A455C12F64367A57A3D1705E26493600B896C5180D4EE73817FBA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/6LhpsNOiQXKgaa5JoOSQgA/zh-cn_image_0000002815577430.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A33DC99FC8A4381785EBA4F21B29AFFA10E130BA125C8DA5C684DCF1A103F39)
 
 ### animateTo动效
 
@@ -802,7 +802,7 @@ class ItemInfo {
 
 运行效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/TKiXEOKoT66bn8fFr0dmXg/zh-cn_image_0000002812744450.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCEAB7AF4C343470632FEA36C5438495825BB91A11F022D21ABBE78C528DFE7D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/-R0CvLXNQcGPiC_vzMykYw/zh-cn_image_0000002843857173.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=02C9FB9AF4BBE2E02A6413664BB2F0DC701B805A9CD826E79744A9EC5E7CF377)
 
 ## 常见使用场景
 
@@ -954,7 +954,7 @@ struct RepeatVirtualScroll {
 
 该示例代码展示了100项自定义类Repeat006Clazz的message字符串属性，[List](../harmonyos-references/ts-container-list.md)组件的[cachedCount](../harmonyos-references/ts-container-list.md#cachedcount)属性设为2，模板'odd'和'even'的空闲节点缓存池大小分别设为3和1。运行后界面如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/q02uad5fQ_SEsRgaeJz6cg/zh-cn_image_0000002840744295.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=37BBC774F1C40459BB6894A8F70E089BD4A1B908EF3A514142F4D244D5B136FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/rn5o21sGS8CyD0zBlCcecw/zh-cn_image_0000002843777191.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC1AD9707038EAB4D9D0490E37C3C1B73F227A8F1D910E91890085B563C31A9D)
 
 ### Repeat嵌套
 
@@ -1022,7 +1022,7 @@ struct NestedRepeat {
 
 运行效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/zsiDOJzaRPONH2Cit4L3dA/zh-cn_image_0000002840624301.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=8780E64849C3721AA064B262BF2365B87F5FD6905DDEB06333CC9A2FAA20E241)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/3inUp1ooSuqGWf4x7O8SLQ/zh-cn_image_0000002815737402.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFFBA310E0BAF06138A4001B79D096D7C99328C3F1F5FFEA939C20BB3284CFE2)
 
 ### 父容器组件应用场景
 
@@ -1129,7 +1129,7 @@ struct DemoList {
 
 右滑并点击按钮，或点击底部按钮，可删除视频卡片：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/adx04wcUQL6Ba_XWM793Dg/zh-cn_image_0000002812584450.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=B27E76F7538DB4B365104DB629252E083ACC65D35A60CEA12F6B655A49175DD3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/1lvWWohKSQ-yRFBlx_weAA/zh-cn_image_0000002815577432.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=03CE703DA54C652F4613C44CA7F8F991D2084EACF7863F6CA1135BD5941A272A)
 
 **与Grid组合使用**
 
@@ -1193,7 +1193,7 @@ struct DemoGrid {
                   this.isRefreshing = true;
                 })
                 .onAppear(() => {
-                  hilog.info(DOMAIN, TAG, 'AceTag', obj.item.name);
+                  hilog.info(DOMAIN, TAG, 'onAppear %{public}s', obj.item.name);
                 })
               } else {
                 GridItem() {
@@ -1212,7 +1212,7 @@ struct DemoGrid {
                 .borderRadius(16)
                 .backgroundColor(Color.White)
                 .onAppear(() => {
-                  hilog.info(DOMAIN, TAG, 'AceTag', obj.item.name);
+                  hilog.info(DOMAIN, TAG, 'onAppear %{public}s', obj.item.name);
                 })
               }
             })
@@ -1261,7 +1261,7 @@ struct DemoGrid {
 
 下拉屏幕，或点击刷新按钮，或点击“先前浏览至此，点击刷新”，可加载新的视频内容：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/3lZXGz08QkO1ACKsKeUeXg/zh-cn_image_0000002812744452.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=32B70A89526B8C7E9D7C14A32FAE9F1C97DE49662AE773D53256B1AE8F7D3776)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/1w_AzdqoSpW63_vWRU3YFQ/zh-cn_image_0000002843857175.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF6EFAC56505AEE9D21F8092653CFCAC8425E454A9E170E690C1E159E185F012)
 
 **与Swiper组合使用**
 
@@ -1338,7 +1338,7 @@ struct DemoSwiper {
 
 定时1秒后加载图片，模拟网络延迟：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/-73bzZJpS3etlmX7v7EYMg/zh-cn_image_0000002840744297.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=B87696340FC77DEFAD6ECDD057CC214A9BD15B212C46260B1D2565CB686D4762)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/gzh0kCtxS-WUFqrrAuRG6A/zh-cn_image_0000002843777193.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=686AED979B19CDE56074F7F87BC31B3D0BD49849A013F1BDE937E680FCBA7FB8)
 
 ## 常见问题
 
@@ -1407,7 +1407,7 @@ struct RepeatTemplateSingle {
 
 运行效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/MxhDPo9XQkGZKt2zSCVvqw/zh-cn_image_0000002840624303.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EFB4698523F67F8478F7317342434EF1DC5E7E1ACD7B5233EA505AA14BCF868)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/J97Hq2WBSsCKcQh4SLqhsw/zh-cn_image_0000002815737404.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C7AC9EDA17465BA8575D0BF36132F1E72F51CF40DAC3EABCD0AA03C54FAE9F7)
 
 以下为修正后的示例：
 
@@ -1487,7 +1487,7 @@ struct RepeatSingle {
 
 运行效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/IpMD7R3HSE6PJl4vMow0Jw/zh-cn_image_0000002812584452.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DD19790A80417D42B46382E135666D506DE116DCB97482ADA64B4E2E189EF76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/wafGaiB2Soaz105_6fm0NQ/zh-cn_image_0000002815577434.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC616E187D762E67AB37EEEF917579580287DFFCFF38267E61AFE327CD119063)
 
 ### totalCount值大于数据源长度
 
@@ -1586,7 +1586,7 @@ struct EntryCompSucc {
 
 示例代码运行效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/JQZSC2_tS2OqS_7uWD6bew/zh-cn_image_0000002812744454.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E9FEA06C82291C362A4E8B06E50DFDC96809F35B9B09EEE788E5963E8C8D0A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/9HDH1_hYRVSpmBKDXb5BVQ/zh-cn_image_0000002843857177.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC6B12D3B854E64F9BBD005E3FE29E294A7058B26F95E9EA420ABCDEF7BFBA56)
 
 ### 与@Builder混用时状态变量未刷新
 
@@ -1661,7 +1661,7 @@ struct RepeatBuilderPage {
 
 @Builder传参方式依次为makeBinding()、引用传递和值传递，界面展示如下图，进入页面后点击按钮改变数据。在@Builder构造函数中使用值传递传参不会引起函数内的UI刷新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/f3H2nFN7RAy1OCYTVO7ddQ/zh-cn_image_0000002840744299.png?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=67852D3FCA0A0022C868D9DDF93A79D16BBC29D1C5D996C3E0CECA03AAD316E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/mCSAwXF8TO-Tu8GwOPUykA/zh-cn_image_0000002843777195.png?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C7C1458E16EF73B76A0B73E65D212000DB5FC21D963309EAEA5109FDE08FC8E)
 
 ### expandSafeArea属性失效
 

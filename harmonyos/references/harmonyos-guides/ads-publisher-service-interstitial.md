@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ads-publisher
 title: 插屏广告
 breadcrumb: 指南 > 应用服务 > Ads Kit（广告服务） > 流量变现服务开发 > 插屏广告
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:24+08:00
+scraped_at: 2026-12-27T07:28:50+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:687484d6b411f847135832f3369aa9b6b3c70b7ecce1c2034c85fc497baf54be
+content_hash: sha256:c162ba68f9a080f78ddb08acedfbc69f2963e1c682936e8b490ee4d1f1e32749
 ---
 
 ## 场景介绍
 
 插屏广告是一种在应用开启、暂停或退出时以全屏或半屏的形式弹出的广告形式，展示时机巧妙避开用户对应用的正常体验，尺寸大，曝光效果好。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/r6i8_ch3QMqVQqZ9ERJmQg/zh-cn_image_0000002840745729.png?HW-CC-KV=V1&HW-CC-Date=20261225T000023Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1BF441D14DD196760424FAB72E4ACEF3851CF39046590800BEBA2C38AC907D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/NGua3XIXS1eLPInpefGyBQ/zh-cn_image_0000002815578866.png?HW-CC-KV=V1&HW-CC-Date=20261226T232850Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ADB7EAF2F18F7CBA84AA40270565C913EBE40B8DA89B2A842BD5995A8969306)
 
 ## 约束与限制
 

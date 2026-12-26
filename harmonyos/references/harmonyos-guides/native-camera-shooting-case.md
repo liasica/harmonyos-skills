@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-camera
 title: 拍照实践(C/C++)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(C/C++) > 拍照实践(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:11+08:00
+scraped_at: 2026-12-27T07:28:37+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:c8a40b3f646903dbf72fded795c136bac7e2b1ff97fb3727f62a0a1263766c57
+content_hash: sha256:e5937d7bdc29d73507eb539fb30e35fd9039ed77d97ff457557f828129c625c1
 ---
 
 在开发相机应用时，需要先[申请相关权限](camera-preparation.md)。
@@ -16,7 +16,7 @@ content_hash: sha256:c8a40b3f646903dbf72fded795c136bac7e2b1ff97fb3727f62a0a12637
 
 在获取到相机支持的输出流能力后，开始创建拍照流，开发流程如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/BU9UlEHFTeGL22wydgBwlg/zh-cn_image_0000002812745658.png?HW-CC-KV=V1&HW-CC-Date=20261225T000011Z&HW-CC-Expire=31536000000&HW-CC-Sign=A95C2DBA243C4F6E4B1BE7F994A11BAB184F5F215D5D531E25B7E52DF5A7DF44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/rbMtVotlQ-O3yFfHTcOAzg/zh-cn_image_0000002815738608.png?HW-CC-KV=V1&HW-CC-Date=20261226T232837Z&HW-CC-Expire=31536000000&HW-CC-Sign=972803451AFB66830979E9E3C4A90C5ADA24CDCD4C7CB441DC0E831B4AB93C79)
 
 ## 完整示例
 

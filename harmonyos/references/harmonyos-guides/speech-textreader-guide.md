@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/speech-textre
 title: 朗读控件
 breadcrumb: 指南 > AI > Speech Kit（场景化语音服务） > 朗读控件
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:51+08:00
+scraped_at: 2026-12-27T07:29:18+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:665020048bedd2460f9424a30448ba6978d9e104c693737e7febc261ea70fddf
+content_hash: sha256:6366829755461c223ed913826d12afa4ec283215553ef09138a88bf8f613f864
 ---
 
 ## 适用场景
@@ -14,7 +14,7 @@ content_hash: sha256:665020048bedd2460f9424a30448ba6978d9e104c693737e7febc261ea7
 
 本章节将向您介绍如何使用朗读组件，效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/syrKuCacR5Kvh5jCfi_26A/zh-cn_image_0000002812746512.png?HW-CC-KV=V1&HW-CC-Date=20261225T000050Z&HW-CC-Expire=31536000000&HW-CC-Sign=E54A6AA2C9ACC7EDE461260AD71F8B65A8E7EF0394AC29881E0105AAB0294D8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/NqIKoWcBRyylN5enmEPiFg/zh-cn_image_0000002843859231.png?HW-CC-KV=V1&HW-CC-Date=20261226T232917Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFCEA786708DF04CF0C11A1E2BF25009F1DD1A8DFB4080E0D5C297BB57D7D926)
 
 ## 接口说明
 

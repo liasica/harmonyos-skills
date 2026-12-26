@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-integrate
 title: 接入购买
 breadcrumb: 指南 > 应用服务 > IAP Kit（应用内支付服务） > 商品购买 > 非续期订阅商品购买 > 接入购买
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:33+08:00
+scraped_at: 2026-12-27T07:28:59+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:06b5544116205a15c8333a4e7539801b1e5ec7841ca1b0d57666afb8fd65da22
+content_hash: sha256:d7b1b47cf93914c0963887fcdd92a024781cc33b7c0a7502c02f3cf7d50d778d
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:06b5544116205a15c8333a4e7539801b1e5ec7841ca1b0d57666afb8fd6
 
 在接入非续期订阅商品购买能力前，需要提前[配置商品信息](iap-config-product.md)。用户在应用内购买时，应用拉起IAP Kit的收银台，收银台处会展示商品名称、商品价格等信息，用户根据需求完成商品购买。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/Bj9esoXFRz2MW4pDY4L82w/zh-cn_image_0000002812746058.png?HW-CC-KV=V1&HW-CC-Date=20261225T000033Z&HW-CC-Expire=31536000000&HW-CC-Sign=70384BE150B160617285FEA6DE9199669899F7C389526D31759168855DD7612D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/fh-4dVQ4R0OqyzwZenMz6A/zh-cn_image_0000002815739006.png?HW-CC-KV=V1&HW-CC-Date=20261226T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=50194662CBB9EFE2B856AE1D3FE1448B3995588075EAB8CE1F734D0DAF8895B6)
 
 ## 提供优惠
 
@@ -37,7 +37,7 @@ content_hash: sha256:06b5544116205a15c8333a4e7539801b1e5ec7841ca1b0d57666afb8fd6
 
 如下业务流程对于单机应用同样适用。在单机应用中，应用服务器和应用客户端的交互放在应用客户端完成，应用服务器和IAP服务器交互的部分可不处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Nr4NsqLeR-y7BbLcvTF3Xg/zh-cn_image_0000002840745901.png?HW-CC-KV=V1&HW-CC-Date=20261225T000033Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC6C778C882EB3511314D9EF1B13352991CFD55F874B234D3C8A7C77133D68F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/HADOv-6FSviF72pzY44dAQ/zh-cn_image_0000002815579036.png?HW-CC-KV=V1&HW-CC-Date=20261226T232859Z&HW-CC-Expire=31536000000&HW-CC-Sign=5142840763B8C18E7272905C57897D5B99E8A36031E776A9BA7AE5D65DBBF78B)
 
 **展示商品**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/content-embed
 title: 服务端应用开发
 breadcrumb: 指南 > 应用框架 > Content Embed Kit（内容嵌入服务） > 服务端应用开发
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:33+08:00
-doc_updated_at: 2026-12-24
-content_hash: sha256:92f112133a5b33b8b1a0700c9f9e484ec3188d3801718fb45c36836953dde5bc
+scraped_at: 2026-12-27T07:27:58+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:5fce42abf193ab7d9c48a3653daeba81d8c94a494081bc63275e2ddd10de1e9c
 ---
 
 ## 场景介绍
@@ -26,14 +26,14 @@ OE服务端应用使用OE Extension框架[content\_embed\_extension.h](../harmon
 
 | 接口名称 | 功能描述 |
 | --- | --- |
-| [OH\_ContentEmbed\_Extension\_GetExtensionInstance()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_getextensioninstance) | 从ExtensionAbility基类实例中获取对应的[OE Extension](content-embed-kit-terminology.md#oe-extension)实例。 |
+| [OH\_ContentEmbed\_Extension\_GetExtensionInstance()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_getextensioninstance) | 从ExtensionAbility基类实例中获取对应的[OE Extension](content-embed-kit-terminology.md#oe-extensionoe扩展)实例。 |
 | [OH\_ContentEmbed\_Extension\_GetContentEmbedContext()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_getcontentembedcontext) | 从OE Extension实例中获取其对应的OE Extension上下文对象。 |
 | [OH\_ContentEmbed\_Extension\_GetContext()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_getcontext) | 从OE Extension上下文中获取AbilityRuntime上下文。 |
 | [OH\_ContentEmbed\_Extension\_RegisterOnCreateFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registeroncreatefunc) | 注册OE Extension实例创建时的生命周期函数。 |
 | [OH\_ContentEmbed\_Extension\_RegisterOnDestroyFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registerondestroyfunc) | 注册OE Extension实例销毁时的生命周期函数。 |
-| [OH\_ContentEmbed\_Extension\_RegisterOnObjectAttachFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registeronobjectattachfunc) | 注册[客户端OE对象](content-embed-kit-terminology.md#客户端oe对象)连接时的回调函数。 |
+| [OH\_ContentEmbed\_Extension\_RegisterOnObjectAttachFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registeronobjectattachfunc) | 注册[客户端OE对象](content-embed-kit-terminology.md#client-oe-object客户端oe对象)连接时的回调函数。 |
 | [OH\_ContentEmbed\_Extension\_RegisterOnObjectDetachFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registeronobjectdetachfunc) | 注册客户端OE对象断开连接时的回调函数。 |
-| [OH\_ContentEmbed\_Extension\_RegisterOnWriteToDataStreamFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registeronwritetodatastreamfunc) | 注册[服务端OE对象](content-embed-kit-terminology.md#服务端oe对象)写入[OE文档](content-embed-kit-terminology.md#oe文档)数据流时的回调函数。 |
+| [OH\_ContentEmbed\_Extension\_RegisterOnWriteToDataStreamFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registeronwritetodatastreamfunc) | 注册[服务端OE对象](content-embed-kit-terminology.md#server-oe-object服务端oe对象)写入[OE文档](content-embed-kit-terminology.md#oe-documentoe文档)数据流时的回调函数。 |
 | [OH\_ContentEmbed\_Extension\_RegisterOnGetSnapshotFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registerongetsnapshotfunc) | 注册客户端OE对象请求获取OE文档快照时的回调函数。 |
 | [OH\_ContentEmbed\_Extension\_RegisterOnDoEditFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registerondoeditfunc) | 注册客户端OE对象请求编辑OE文档时的回调函数。 |
 | [OH\_ContentEmbed\_Extension\_RegisterOnGetEditStatusFunc()](../harmonyos-references/capi-content-embed-extension-h.md#oh_contentembed_extension_registerongeteditstatusfunc) | 注册客户端OE对象请求OE文档编辑状态时的回调函数。 |

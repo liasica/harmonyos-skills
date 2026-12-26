@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/neural-networ
 title: Neural Network Runtime对接AI推理框架开发指导
 breadcrumb: 指南 > AI > Neural Network Runtime Kit（Neural Network运行时服务） > Neural Network Runtime对接AI推理框架开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:51+08:00
-doc_updated_at: 2026-09-07
-content_hash: sha256:6bcdbf5ce67dc64aa28463f99af371c652c5b9e0347d7e0a0ac0cc354bace64f
+scraped_at: 2026-12-27T07:29:18+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:6e7c4448d9d675046a1c26212896605c217506db3268d25c30c426d93678e3d9
 ---
 
 ## 场景介绍
@@ -16,7 +16,7 @@ Neural Network Runtime作为AI推理引擎和加速芯片的桥梁，为AI推理
 
 **图1** Add单算子网络示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Dx779EnYTpKAmd_g2Oc7Cg/zh-cn_image_0000002812586506.png?HW-CC-KV=V1&HW-CC-Date=20261225T000050Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA965137881260F7DDC58A8035C623B1DEC9F5D27966FCFA86B059D827E0F771)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/7TMPgGyXSiWt-8DzUxmnUQ/zh-cn_image_0000002815579488.png?HW-CC-KV=V1&HW-CC-Date=20261226T232917Z&HW-CC-Expire=31536000000&HW-CC-Sign=842950FA1E9A3624D42192E750AF2643301BD21C3AA26641506851C89F8A1516)
 
 ## 环境准备
 
@@ -111,6 +111,7 @@ Neural Network Runtime部件的环境要求如下：
 | OH\_NN\_ReturnCode OH\_NNTensor\_GetSize(const NN\_Tensor \*tensor, size\_t \*size) | 获取张量数据所在共享内存的大小。 |
 | OH\_NN\_ReturnCode OH\_NNTensor\_GetOffset(const NN\_Tensor \*tensor, size\_t \*offset) | 获取张量数据所在共享内存上的偏移量，张量数据可使用的大小为所在共享内存的大小减去偏移量。 |
 | OH\_NN\_ReturnCode OH\_NNTensor\_Destroy(NN\_Tensor \*\*tensor) | 销毁张量实例。 |
+| OH\_NN\_ReturnCode OH\_NNModel\_SetTensorType(OH\_NNModel \*model, uint32\_t index, OH\_NN\_TensorType tensorType) | 设置张量类型。 |
 
 ### 执行推理接口
 
@@ -321,7 +322,7 @@ Neural Network Runtime的开发流程主要包含**模型构造**、**模型编�
        CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Set TensorDesc format failed.");
 
        returnCode = OH_NNModel_AddTensorToModel(model, tensorDesc);
-       CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Add second TensorDesc to model failed.");
+       CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Add third TensorDesc to model failed.");
 
        returnCode = OH_NNModel_SetTensorType(model, 2, OH_NN_ADD_ACTIVATIONTYPE);
        CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Set model tensor type failed.");
@@ -345,7 +346,7 @@ Neural Network Runtime的开发流程主要包含**模型构造**、**模型编�
        CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Set TensorDesc format failed.");
 
        returnCode = OH_NNModel_AddTensorToModel(model, tensorDesc);
-       CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Add forth TensorDesc to model failed.");
+       CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Add fourth TensorDesc to model failed.");
 
        returnCode = OH_NNModel_SetTensorType(model, 3, OH_NN_TENSOR);
        CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Set model tensor type failed.");
@@ -408,7 +409,7 @@ Neural Network Runtime的开发流程主要包含**模型构造**、**模型编�
    {
        // 创建编译实例compilation，将构图的模型实例或MSLite传下来的模型实例传入
        OH_NNCompilation* compilation = OH_NNCompilation_Construct(model);
-       CHECKEQ(compilation, nullptr, OH_NN_FAILED, "OH_NNCore_ConstructCompilationWithNNModel failed.");
+       CHECKEQ(compilation, nullptr, OH_NN_FAILED, "OH_NNCompilation_Construct failed.");
 
        // 设置编译的硬件、缓存路径、性能模式、计算优先级、是否开启float16低精度计算等选项
        // 选择在第一个设备上编译模型

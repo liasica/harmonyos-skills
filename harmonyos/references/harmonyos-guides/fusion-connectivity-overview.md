@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fusion-connec
 title: 融合短距服务开发概述
 breadcrumb: 指南 > 系统 > 网络 > Connectivity Kit（短距通信服务） > 融合短距 > 融合短距服务开发概述
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:50+08:00
+scraped_at: 2026-12-27T07:28:16+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:0828a652884ddd163b7b3f18c7741daa30211b06160450ff648cd50df1e10e78
+content_hash: sha256:20e718f15dce90e39e54607748bd7fbcf66ab8c42cdd1d263b20de17d6380e8f
 ---
 
 ## 概述
@@ -22,7 +22,7 @@ content_hash: sha256:0828a652884ddd163b7b3f18c7741daa30211b06160450ff648cd50df1e
 
 ## 系统框架
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/U91rzgIFTRqzhFaDCUqSEg/zh-cn_image_0000002840745271.png?HW-CC-KV=V1&HW-CC-Date=20261224T235950Z&HW-CC-Expire=31536000000&HW-CC-Sign=F798149A9C164427EEFDED28075DF5FD2CD4F67DA9685A25EAC9CE6355ECC46B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/YfmdvVHMR02BfBSjSNVPTw/zh-cn_image_0000002815578408.png?HW-CC-KV=V1&HW-CC-Date=20261226T232815Z&HW-CC-Expire=31536000000&HW-CC-Sign=720471ADDC6C6793C0F59FFD48324AA7F7438314BFA4AEE37F13BD14B8D7C41F)
 
 ### 模块功能说明
 

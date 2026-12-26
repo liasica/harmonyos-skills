@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/device-certif
 title: Device Certificate Kit术语
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > Device Certificate Kit术语
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:27:40+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:b7c6ba1ffea244a16a2a3c2172116b5cd015e320f2f50744d69e3b28a6279c49
+scraped_at: 2026-12-27T07:28:09+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:15991d73ab079d836c1c7a65dace786e685ba9771d0d33a5244ca607b989fe6d
 ---
 
 ## C
@@ -56,8 +56,8 @@ content_hash: sha256:b7c6ba1ffea244a16a2a3c2172116b5cd015e320f2f50744d69e3b28a62
 
 ### Signature；签名
 
-使用私钥对需要传输的数据计算摘要并进行签名运算得到的签名值。
+使用私钥对需要传输的数据进行密码运算得到数字签名。
 
 ### Signature Verification；验签
 
-用公钥对签名值进行解密，得到文本的摘要，然后使用与发送方同样的方法对文本计算摘要值，再与解密得到的摘要做对比，二者一致则说明文本没有被篡改过。
+使用签名者对应的公钥与原始数据，校验数字签名是否合法，以此确认数据来源可靠且未被篡改的密码学验证过程。

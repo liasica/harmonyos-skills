@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: "@ohos.i18n (国际化-I18n)"
 breadcrumb: API参考 > 应用框架 > Localization Kit（本地化开发服务） > ArkTS API > @ohos.i18n (国际化-I18n)
 category: harmonyos-references
-scraped_at: 2026-12-25T08:03:21+08:00
-doc_updated_at: 2026-12-24
-content_hash: sha256:314e2e96f5ce5a63bed8f9b9eba42978bbcaa41144604dba6c11119e61a765e8
+scraped_at: 2026-12-27T07:31:24+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:a2c2e14f5cfe6a378ceef2e66e8a73a6a00144b1ed3f024b8c1ad1cc405900e4
 ---
 
 本模块提供系统相关的以及增强的[国际化](../harmonyos-guides/i18n-l10n.md)能力，包括区域管理、电话号码处理、日历等，相关接口为[ECMA 402](https://dev.ecma-international.org/publications-and-standards/standards/ecma-402/)标准中未定义的补充接口。[国际化-Intl](js-apis-intl.md)模块提供了ECMA 402标准定义的基础国际化接口，与本模块共同使用可提供完整的国际化能力。接口中使用的名词定义如下：
@@ -312,7 +312,7 @@ let systemRegion: string = i18n.System.getSystemRegion(); // 如果系统地区�
 
 static getSystemLocale(): string
 
-从API version 9开始支持，从API version 20开始废弃，建议使用[System.getSystemLocaleInstance](js-apis-i18n.md#getsystemlocaleinstance20)代替。
+从API version 9开始支持，从API version 20开始废弃，建议使用[System.getSystemLocaleInstance()](js-apis-i18n.md#getsystemlocaleinstance20)代替。
 
 获取系统当前设置的区域。
 
@@ -1220,7 +1220,7 @@ add(field: string, amount: number): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| field | string | 是 | 指定的日历属性，目前支持的属性值有 year, month, week\_of\_year, week\_of\_month, date, day\_of\_year, day\_of\_week, day\_of\_week\_in\_month, hour, hour\_of\_day, minute, second, millisecond。  各取值代表的含义请参考[get](js-apis-i18n.md#get8)。 |
+| field | string | 是 | 指定的日历属性，目前支持的属性值有 year, month, week\_of\_year, week\_of\_month, date, day\_of\_year, day\_of\_week, day\_of\_week\_in\_month, hour, hour\_of\_day, minute, second, millisecond。  各取值代表的含义请参考[get()](js-apis-i18n.md#get8)。 |
 | amount | number | 是 | 进行加减操作的具体数值。 |
 
 **错误码：**
@@ -2496,7 +2496,7 @@ try {
 
 static getAppDefaultTimeZone(): TimeZone
 
-获取应用使用的默认时区对象。若调用[setAppDefaultTimeZoneById](js-apis-i18n.md#setappdefaulttimezonebyid)设置了默认时区，则返回设置的默认时区对象；否则，返回系统时区对象。
+获取应用使用的默认时区对象。若调用[setAppDefaultTimeZoneById()](js-apis-i18n.md#setappdefaulttimezonebyid)设置了默认时区，则返回设置的默认时区对象；否则，返回系统时区对象。
 
 **起始版本：** 26.0.0
 
@@ -3504,7 +3504,7 @@ let result: string = i18n.I18NUtil.convertCanonicalLocaleIdentifier('zh-cn'); //
 
 static getUnicodeWrappedFilePath(path: string, delimiter?: string, locale?: intl.Locale): string
 
-从API version 18开始支持，从API version 20开始废弃，建议使用[getUnicodeWrappedFilePath](js-apis-i18n.md#getunicodewrappedfilepath20)替代。
+从API version 18开始支持，从API version 20开始废弃，建议使用[getUnicodeWrappedFilePath()](js-apis-i18n.md#getunicodewrappedfilepath20)替代。
 
 对文件路径进行本地化处理。
 
@@ -3841,7 +3841,7 @@ try {
 
 getSimpleDateTimeFormatByPattern(pattern: string, locale?: Intl.Locale): SimpleDateTimeFormat
 
-通过模式字符串获取SimpleDateTimeFormat对象。与[getSimpleDateTimeFormatBySkeleton](js-apis-i18n.md#i18ngetsimpledatetimeformatbyskeleton20)接口获取的对象在格式化后显示差异请参考[SimpleDateTimeFormat.format](js-apis-i18n.md#format18)的示例。
+通过模式字符串获取SimpleDateTimeFormat对象。与[getSimpleDateTimeFormatBySkeleton()](js-apis-i18n.md#i18ngetsimpledatetimeformatbyskeleton20)接口获取的对象在格式化后显示差异请参考[SimpleDateTimeFormat.format()](js-apis-i18n.md#format18)的示例。
 
 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
@@ -3887,9 +3887,9 @@ try {
 
 getSimpleDateTimeFormatByPattern(pattern: string, locale?: intl.Locale): SimpleDateTimeFormat
 
-从API version 18开始支持，从API version 20开始废弃，建议使用[getSimpleDateTimeFormatByPattern](js-apis-i18n.md#i18ngetsimpledatetimeformatbypattern20)替代。
+从API version 18开始支持，从API version 20开始废弃，建议使用[getSimpleDateTimeFormatByPattern()](js-apis-i18n.md#i18ngetsimpledatetimeformatbypattern20)替代。
 
-通过模式字符串获取SimpleDateTimeFormat对象。与[getSimpleDateTimeFormatBySkeleton](js-apis-i18n.md#i18ngetsimpledatetimeformatbyskeletondeprecated)接口获取的对象在格式化后显示差异请参考[SimpleDateTimeFormat.format](js-apis-i18n.md#format18)的示例。
+通过模式字符串获取SimpleDateTimeFormat对象。与[getSimpleDateTimeFormatBySkeleton()](js-apis-i18n.md#i18ngetsimpledatetimeformatbyskeletondeprecated)接口获取的对象在格式化后显示差异请参考[SimpleDateTimeFormat.format()](js-apis-i18n.md#format18)的示例。
 
 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
@@ -3935,7 +3935,7 @@ try {
 
 getSimpleDateTimeFormatBySkeleton(skeleton: string, locale?: Intl.Locale): SimpleDateTimeFormat
 
-通过框架字符串获取SimpleDateTimeFormat对象。与[getSimpleDateTimeFormatByPattern](js-apis-i18n.md#i18ngetsimpledatetimeformatbypattern20)接口获取的对象在格式化后显示差异请参考[SimpleDateTimeFormat.format](js-apis-i18n.md#format18)的示例。
+通过框架字符串获取SimpleDateTimeFormat对象。与[getSimpleDateTimeFormatByPattern()](js-apis-i18n.md#i18ngetsimpledatetimeformatbypattern20)接口获取的对象在格式化后显示差异请参考[SimpleDateTimeFormat.format()](js-apis-i18n.md#format18)的示例。
 
 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
@@ -3981,9 +3981,9 @@ try {
 
 getSimpleDateTimeFormatBySkeleton(skeleton: string, locale?: intl.Locale): SimpleDateTimeFormat
 
-从API version 18开始支持，从API version 20开始废弃，建议使用[getSimpleDateTimeFormatBySkeleton](js-apis-i18n.md#i18ngetsimpledatetimeformatbyskeleton20)替代。
+从API version 18开始支持，从API version 20开始废弃，建议使用[getSimpleDateTimeFormatBySkeleton()](js-apis-i18n.md#i18ngetsimpledatetimeformatbyskeleton20)替代。
 
-通过框架字符串获取SimpleDateTimeFormat对象。与[getSimpleDateTimeFormatByPattern](js-apis-i18n.md#i18ngetsimpledatetimeformatbypatterndeprecated)接口获取的对象在格式化后显示差异请参考[SimpleDateTimeFormat.format](js-apis-i18n.md#format18)的示例。
+通过框架字符串获取SimpleDateTimeFormat对象。与[getSimpleDateTimeFormatByPattern()](js-apis-i18n.md#i18ngetsimpledatetimeformatbypatterndeprecated)接口获取的对象在格式化后显示差异请参考[SimpleDateTimeFormat.format()](js-apis-i18n.md#format18)的示例。
 
 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
@@ -4672,7 +4672,7 @@ try {
 
 getSimpleNumberFormatBySkeleton(skeleton: string, locale?: intl.Locale): SimpleNumberFormat
 
-从API version 18开始支持，从API version 20开始废弃，建议使用[getSimpleNumberFormatBySkeleton](js-apis-i18n.md#i18ngetsimplenumberformatbyskeleton20)替代。
+从API version 18开始支持，从API version 20开始废弃，建议使用[getSimpleNumberFormatBySkeleton()](js-apis-i18n.md#i18ngetsimplenumberformatbyskeleton20)替代。
 
 通过框架字符串获取SimpleNumberFormat对象。
 
@@ -5095,7 +5095,7 @@ let result = formatter.resolvedOptions(); // result.style = 'unit', result.unit 
 
 constructor(numberFormat: intl.NumberFormat | SimpleNumberFormat, options?: StyledNumberFormatOptions)
 
-从API version 18开始支持，从API version 20开始废弃，建议使用[constructor](js-apis-i18n.md#constructor20)替代。
+从API version 18开始支持，从API version 20开始废弃，建议使用[constructor()](js-apis-i18n.md#constructor20)替代。
 
 创建需要富文本显示的数字格式化的对象。
 
@@ -5406,7 +5406,7 @@ let result = advancedMeasureFormat.format(100); // result = '37.778°C'
 
 getDisplayCountry(country: string, locale: string, sentenceCase?: boolean): string
 
-从API version 7开始支持，从API version 9开始废弃，建议使用[System.getDisplayCountry](js-apis-i18n.md#getdisplaycountry9)替代。
+从API version 7开始支持，从API version 9开始废弃，建议使用[System.getDisplayCountry()](js-apis-i18n.md#getdisplaycountry9)替代。
 
 获取指定国家的本地化名称。
 
@@ -5439,7 +5439,7 @@ countryName = i18n.getDisplayCountry('zh-CN', 'en-GB'); // countryName = 'China'
 
 getDisplayLanguage(language: string, locale: string, sentenceCase?: boolean): string
 
-从API version 7开始支持，从API version 9开始废弃，建议使用[System.getDisplayLanguage](js-apis-i18n.md#getdisplaylanguage9)替代。
+从API version 7开始支持，从API version 9开始废弃，建议使用[System.getDisplayLanguage()](js-apis-i18n.md#getdisplaylanguage9)替代。
 
 获取指定语言的本地化显示文本。
 
@@ -5472,7 +5472,7 @@ languageName = i18n.getDisplayLanguage('zh', 'en-GB'); // languageName = 'Chines
 
 getSystemLanguage(): string
 
-从API version 7开始支持，从API version 9开始废弃，建议使用[System.getSystemLanguage](js-apis-i18n.md#getsystemlanguage9)替代。
+从API version 7开始支持，从API version 9开始废弃，建议使用[System.getSystemLanguage()](js-apis-i18n.md#getsystemlanguage9)替代。
 
 获取系统语言。
 
@@ -5496,7 +5496,7 @@ let systemLanguage: string = i18n.getSystemLanguage();
 
 getSystemRegion(): string
 
-从API version 7开始支持，从API version 9开始废弃，建议使用[System.getSystemRegion](js-apis-i18n.md#getsystemregion9)替代。
+从API version 7开始支持，从API version 9开始废弃，建议使用[System.getSystemRegion()](js-apis-i18n.md#getsystemregion9)替代。
 
 获取系统地区。
 
@@ -5520,7 +5520,7 @@ let region: string = i18n.getSystemRegion();
 
 getSystemLocale(): string
 
-从API version 7开始支持，从API version 9开始废弃，建议使用[System.getSystemLocale](js-apis-i18n.md#getsystemlocaleinstance20)代替。
+从API version 7开始支持，从API version 9开始废弃，建议使用[System.getSystemLocale()](js-apis-i18n.md#getsystemlocaleinstance20)代替。
 
 获取系统区域ID。
 
@@ -5544,7 +5544,7 @@ let locale: string = i18n.getSystemLocale();
 
 is24HourClock(): boolean
 
-从API version 7开始支持，从API version 9开始废弃，建议使用[System.is24HourClock](js-apis-i18n.md#is24hourclock9)替代。
+从API version 7开始支持，从API version 9开始废弃，建议使用[System.is24HourClock()](js-apis-i18n.md#is24hourclock9)替代。
 
 判断系统时间是否为24小时制。
 
@@ -5671,7 +5671,7 @@ let success: boolean = i18n.removePreferredLanguage(index);
 
 getPreferredLanguageList(): Array<string>
 
-从API version 8开始支持，从API version 9开始废弃，建议使用[System.getPreferredLanguageList](js-apis-i18n.md#getpreferredlanguagelist9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[System.getPreferredLanguageList()](js-apis-i18n.md#getpreferredlanguagelist9)替代。
 
 获取系统偏好语言列表。
 
@@ -5695,7 +5695,7 @@ let preferredLanguageList: Array<string> = i18n.getPreferredLanguageList();
 
 getFirstPreferredLanguage(): string
 
-从API version 8开始支持，从API version 9开始废弃，建议使用[System.getFirstPreferredLanguage](js-apis-i18n.md#getfirstpreferredlanguage9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[System.getFirstPreferredLanguage()](js-apis-i18n.md#getfirstpreferredlanguage9)替代。
 
 获取偏好语言列表中的第一个语言。
 
@@ -5721,7 +5721,7 @@ let firstPreferredLanguage: string = i18n.getFirstPreferredLanguage();
 
 unitConvert(fromUnit: UnitInfo, toUnit: UnitInfo, value: number, locale: string, style?: string): string
 
-从API version 8开始支持，从API version 9开始废弃，建议使用[unitConvert](js-apis-i18n.md#unitconvert9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[unitConvert()](js-apis-i18n.md#unitconvert9)替代。
 
 将fromUnit的单位转换为toUnit的单位，并根据区域与风格进行格式化。
 
@@ -5749,7 +5749,7 @@ unitConvert(fromUnit: UnitInfo, toUnit: UnitInfo, value: number, locale: string,
 
 isDigit(ch: string): boolean
 
-从API version 8开始支持，从API version 9开始废弃，建议使用[isDigit](js-apis-i18n.md#isdigit9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[isDigit()](js-apis-i18n.md#isdigit9)替代。
 
 判断输入的字符是否是数字。
 
@@ -5771,7 +5771,7 @@ isDigit(ch: string): boolean
 
 isSpaceChar(ch: string): boolean
 
-从API version 8开始支持，从API version 9开始废弃，建议使用[isSpaceChar](js-apis-i18n.md#isspacechar9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[isSpaceChar()](js-apis-i18n.md#isspacechar9)替代。
 
 判断输入的字符是否是空格符。
 
@@ -5793,7 +5793,7 @@ isSpaceChar(ch: string): boolean
 
 isWhitespace(ch: string): boolean
 
-从API version 8开始支持，从API version 9开始废弃，建议使用[isWhitespace](js-apis-i18n.md#iswhitespace9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[isWhitespace()](js-apis-i18n.md#iswhitespace9)替代。
 
 判断输入的字符是否是空白符。
 
@@ -5815,7 +5815,7 @@ isWhitespace(ch: string): boolean
 
 isRTL(ch: string): boolean
 
-从API version 8开始支持，从API version 9开始废弃，建议使用[isRTL](js-apis-i18n.md#isrtl9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[isRTL()](js-apis-i18n.md#isrtl9)替代。
 
 判断输入的字符是否是从右到左语言的字符。
 
@@ -5837,7 +5837,7 @@ isRTL(ch: string): boolean
 
 isIdeograph(ch: string): boolean
 
-从API version 8开始支持，从API version 9开始废弃，建议使用[isIdeograph](js-apis-i18n.md#isideograph9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[isIdeograph()](js-apis-i18n.md#isideograph9)替代。
 
 判断输入的字符是否是表意文字。
 
@@ -5859,7 +5859,7 @@ isIdeograph(ch: string): boolean
 
 isLetter(ch: string): boolean
 
-从API version 8开始支持，从API version 9开始废弃，建议使用[isLetter](js-apis-i18n.md#isletter9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[isLetter()](js-apis-i18n.md#isletter9)替代。
 
 判断输入的字符是否是字母。
 
@@ -5881,7 +5881,7 @@ isLetter(ch: string): boolean
 
 isLowerCase(ch: string): boolean
 
-从API version 8开始支持，从API version 9开始废弃，建议使用[isLowerCase](js-apis-i18n.md#islowercase9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[isLowerCase()](js-apis-i18n.md#islowercase9)替代。
 
 判断输入的字符是否是小写字母。
 
@@ -5903,7 +5903,7 @@ isLowerCase(ch: string): boolean
 
 isUpperCase(ch: string): boolean
 
-从API version 8开始支持，从API version 9开始废弃，建议使用[isUpperCase](js-apis-i18n.md#isuppercase9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[isUpperCase()](js-apis-i18n.md#isuppercase9)替代。
 
 判断输入的字符是否是大写字母。
 
@@ -5925,7 +5925,7 @@ isUpperCase(ch: string): boolean
 
 getType(ch: string): string
 
-从API version 8开始支持，从API version 9开始废弃，建议使用[getType](js-apis-i18n.md#gettype9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[getType()](js-apis-i18n.md#gettype9)替代。
 
 获取输入的字符的一般类别值。
 

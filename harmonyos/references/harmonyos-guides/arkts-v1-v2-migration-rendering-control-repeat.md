@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-m
 title: 循环渲染迁移
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理V1-V2迁移指导 > 状态管理V1向V2迁移场景 > 循环渲染迁移
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:19+08:00
+scraped_at: 2026-12-27T07:27:44+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:d0e8ec39eecbe07bb566ba30bb6f446de8d20b79e2749414762725baba88591b
+content_hash: sha256:372e62fe627c205352ff3112f1093d682b216e43fbea63b6ae9bb8aa98a857f9
 ---
 
 本文档主要介绍组件循环渲染从V1向V2的迁移，涉及如下渲染控制组件。
@@ -339,7 +339,7 @@ export struct MyComponent {
 
 运行后界面如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/D4eRXCAnSgaBUGkD-tWY2g/zh-cn_image_0000002812744402.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDE5C50FB648FC5AB5090960E10F370D8EE36A425F4B37E02D7243C282E20955)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/GPipdoKPRF2snnpRIXkXXA/zh-cn_image_0000002843857125.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCFFCF2818FBC3E79AC06CAFA72D0B265ED87BDB95D516F6CD09565986BEF7E2)
 
 ### 数据更新操作
 
@@ -554,7 +554,7 @@ export struct MyComponent {
 
 运行后界面如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/6OUEZ_x1QvuzVl66hZ1Wig/zh-cn_image_0000002840744247.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB1FD99AA39546A57A7BAD099AE0C6487F197821894DCFE6EBE94373705A4143)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/3kw5qDZNQouAnXXAN-2AgA/zh-cn_image_0000002843777143.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=A29E27477E2C7BA41DA3C6504F158A0947A94E5BE867637A00A5AFBF896BA4CD)
 
 ### 修改数据子属性
 
@@ -695,7 +695,7 @@ export struct MyComponent {
 
 运行后界面如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/019rw35YRZWkyDS9FKEkUQ/zh-cn_image_0000002840624253.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=C669994F5665AD91920308C6D3E1F92E7F2158CC759339F50C68A5146B073432)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/SsIhyuuTQ3-n2agMdyY0vg/zh-cn_image_0000002815737354.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7F2943ABA2CF9751601FBE3B21C918AC1BE175FDF285264A15B033742820C72)
 
 ### 状态管理V2观测组件内部状态
 
@@ -850,7 +850,7 @@ export struct ChildComponent {
 
 运行后界面如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/RvuWsvixQKOcl1AQpPxbOg/zh-cn_image_0000002812584402.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=514868B54B62728613E526BB1BDE661DE867F00CF148CC0CFFAE81AFF44317BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/ZiPiiBG9Tp6RpMD5juqpDw/zh-cn_image_0000002815577384.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C703110F4416A1C841787A04A4E601571CCB27230CAE4DA9BCEDB7E37B74C6F)
 
 ### 状态管理V2观测组件外部输入
 
@@ -989,7 +989,7 @@ export struct ChildComponent {
 
 运行后界面如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/_1DBxfe1SaCYzFos4Wofvw/zh-cn_image_0000002812744404.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBE63E2AF1BBD6B3C65DB32A43E950D9CE411C87F53D2C84940E4268AA474EDD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/7mpp5dx5RKGQk44iCNUb_g/zh-cn_image_0000002843857127.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B9D3FB703662B8A2F6417B2D3FDB9F31DA974F1B4CFA2FF4800745EB6D96F2D)
 
 ### 拖拽排序
 
@@ -1122,7 +1122,7 @@ export struct Parent {
 
 运行后界面如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/f2dl2Xo4T0q6-WQ_nmWhzA/zh-cn_image_0000002840744249.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDF268C870773785F48B25A880D79B9E90FC7B1DB565F0DAD4287BFABAF69071)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/WeD8prImQoq1f6KyFG12AQ/zh-cn_image_0000002843777145.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=B406A3AB4431DC129F4BCEA06E4669A93CE0285CD5543E47E4A321B0FCCFBF3F)
 
 ### 组件复用
 
@@ -1349,7 +1349,7 @@ export struct ChildComponent {
 
 运行后界面如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/8Ednrq0cQTud4HI_EV6eCA/zh-cn_image_0000002840624255.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=60F568643396818EF897C0C6D6CF00F170BEA3DDFF8A11801C232EFAC659C81A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/JUuiydljTrChRGkbCtgaRQ/zh-cn_image_0000002815737356.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=B08554A29386F1A0DE2A2AB4A6FD33C41410C40CFA2347AF5D3DF7899EE20610)
 
 ### 模板渲染
 
@@ -1683,7 +1683,7 @@ export struct ChildComponentB {
 
 运行后界面如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Zekk1zYeQWGSirrzXtb8NQ/zh-cn_image_0000002812584404.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235919Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8C3EF6FB68F70133C2A1DC79CFAEE14693AF6604099BB4D778303BB63BD6783)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/0pV11lazTGuTjDPm7Bz6OQ/zh-cn_image_0000002815577386.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232744Z&HW-CC-Expire=31536000000&HW-CC-Sign=1062DB48825DD410A55DE5652A33948B1421774AF5FD7E5875D89AB8C48685EF)
 
 ## BasicDataSource示例代码
 

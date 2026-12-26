@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Stepper
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 已停止维护的组件与接口 > Stepper
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:35+08:00
+scraped_at: 2026-12-27T07:30:47+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:145e476b421c9b850a5120fa1b81fc1aa540776f33509195b70dc12aeed2229c
+content_hash: sha256:35bc9d638cf150c78af171c419c6fead34b2e49c99074c9dd54a3e08ffbc146e
 ---
 
 步骤导航器组件，适用于引导用户按照步骤完成任务的导航场景。
@@ -252,7 +252,7 @@ struct StepperExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/i_AC8ZmZTxir2p83hfF-yg/zh-cn_image_0000002840627329.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000234Z&HW-CC-Expire=31536000000&HW-CC-Sign=1409496FA904D87209447758559B97E0F34CC1FEC5E20F7B7CBC01456320A015)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/6KyvfZXgT_aVk0zwd9mNjA/zh-cn_image_0000002815740412.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233046Z&HW-CC-Expire=31536000000&HW-CC-Sign=54B1F4CF22C9AC148CD6493137979797DAC124B6F1CE580AC4A27BF47D92788F)
 
 ### 示例2（使用Swiper替代Stepper）
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-hotel-
 title: 概述
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 酒店房卡 > 概述
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:44+08:00
+scraped_at: 2026-12-27T07:29:11+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:841f739ba63983a075edbbb9accd357085a83f63a5fc3f5a023318b1031f9347
+content_hash: sha256:7118ebb5ba0432043a8416ea7ed71d3288d135fa8a0645c69a8236ad70ea5d6d
 ---
 
 华为钱包将酒店房卡与会员卡合二为一。用户在线上领取会员卡，办理入住后自动激活房卡，手机轻碰门锁即可通行电梯、房门、洗衣房及健身房等场景。
@@ -17,7 +17,7 @@ content_hash: sha256:841f739ba63983a075edbbb9accd357085a83f63a5fc3f5a023318b1031
 
 ## 系统架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/YMNFycsPRtGxbeYNMU4y0A/zh-cn_image_0000002812746374.png?HW-CC-KV=V1&HW-CC-Date=20261225T000044Z&HW-CC-Expire=31536000000&HW-CC-Sign=810BBD8385088336DADB221B7FE68A6129CBCDD5394ACE2DED66FC2C2F5BB857)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/E17bkdEcTe6TAGxdvg2A1g/zh-cn_image_0000002843859093.png?HW-CC-KV=V1&HW-CC-Date=20261226T232911Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F69E2127CC16A6AD2DCC90605794E24EC718194A322E4DDA1FA5F1799FCD794)
 
 | 角色 | 说明 |
 | --- | --- |
@@ -35,15 +35,15 @@ content_hash: sha256:841f739ba63983a075edbbb9accd357085a83f63a5fc3f5a023318b1031
 
 ### 酒店房卡开通
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/rmRURSgPQuSYAsGmfhBktg/zh-cn_image_0000002840746215.png?HW-CC-KV=V1&HW-CC-Date=20261225T000044Z&HW-CC-Expire=31536000000&HW-CC-Sign=52D36DC0C4693F6963E5A919F5FB979BA97BDE791897339CE7F1317B66FF8744)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/_amhIzjBRLOND8sbKDOILw/zh-cn_image_0000002843779113.png?HW-CC-KV=V1&HW-CC-Date=20261226T232911Z&HW-CC-Expire=31536000000&HW-CC-Sign=84AE55D72CEBEDA13385B3680DCD2500382BB10C27011A93AA944F9FD2BED7A9)
 
 ### 酒店房卡展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/ty49yXgETd2EQjNW7WeoLA/zh-cn_image_0000002840626225.png?HW-CC-KV=V1&HW-CC-Date=20261225T000044Z&HW-CC-Expire=31536000000&HW-CC-Sign=A29890D4C24F9D349F009FD998EA7628A36D4D68D50A82F67036C62E94E62C15)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/mnYo6yC8TfqdrqNeSvapJg/zh-cn_image_0000002815739322.png?HW-CC-KV=V1&HW-CC-Date=20261226T232911Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA876FFA50E52F2BDED1F27A4F04BE5D396EEA337BAEA4249F607E570D68D690)
 
 ### 酒店房卡更新
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/7Y6HUwiKTeuvZlyI0QX2Eg/zh-cn_image_0000002812586370.png?HW-CC-KV=V1&HW-CC-Date=20261225T000044Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5E46C3F42A98C33513036BB60FE70F0FDEDA47DCD41AAA5BD1A0CE6ED36829C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/OfYIU7VSSRGyaN9fAiKX8w/zh-cn_image_0000002815579352.png?HW-CC-KV=V1&HW-CC-Date=20261226T232911Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D53C208247865647EC982FEA8717090922E7251F3E9203E54C924D93C4A0DFF)
 
 ## 接入流程
 

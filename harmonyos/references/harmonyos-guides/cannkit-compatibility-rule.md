@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-compa
 title: 兼容性说明
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > AscendC昇腾到麒麟兼容性迁移指南 > 兼容性说明
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:48+08:00
+scraped_at: 2026-12-27T07:29:15+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:aa94f652d3292fd8a6af0447deccf51779e7d2140db7115526ee875f0a2fd609
+content_hash: sha256:ab88ed2a850c14ac32b28fac82102e2d89ec746e8cd121e400281d4205a91c7a
 ---
 
 总体兼容性策略见表1 Ascend C API兼容策略，兼容性范围不包含编译器BuiltIn API、Ascend C内部实现接口等。若开发者希望在新平台运行其他平台开发的Ascend C程序，需要在新平台重新编译并运行，并可能需要根据迁移指导进行代码调整。
 
 **图1** Ascend C API层次结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/gVxMidRxRLGiIusx7Qqu5A/zh-cn_image_0000002840626289.png?HW-CC-KV=V1&HW-CC-Date=20261225T000048Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA0AFC3EF7C3C75625835960E0D9981D10A174C97F244C0A438752D0B5B7A44B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Pl4f3noyQrS7jo75kK-FYA/zh-cn_image_0000002815739386.png?HW-CC-KV=V1&HW-CC-Date=20261226T232915Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A8F2764327175D93F12D7AE59B058E8B20581BF5E249F1AB8B607E5A49A2275)
 
 **表1** Ascend C API兼容策略
 

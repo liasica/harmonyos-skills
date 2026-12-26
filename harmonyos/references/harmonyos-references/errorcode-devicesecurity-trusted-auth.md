@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: TrustedAuthentication （数字盾服务）
 breadcrumb: API参考 > 系统 > 安全 > Device Security Kit（设备安全服务） > ArkTS API > ArkTS API错误码 > TrustedAuthentication （数字盾服务）
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:45+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:1aca778585fee73ed54f4eb954a35352344b14f2289a9b274bbbc2889fa0da59
+scraped_at: 2026-12-27T07:31:31+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:6e9ed8d1c667e1304d622c262c1dc6ff5984acea4cafa7f14054bc925b160e78
 ---
 
 **说明** 
@@ -276,7 +276,7 @@ Get biometric authToken failed.
 
 **可能原因**
 
-输入的tuiAuthToken和bioAuthToken未自同一次会话 或 bioAuthToken的ATL等级不为ATL4。
+输入的tuiAuthToken和bioAuthToken来自同一次会话或bioAuthToken的ATL等级不为ATL4。
 
 **处理步骤**
 

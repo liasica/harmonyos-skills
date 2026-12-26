@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-drawing
 title: 使用画布绘制自定义图形 (Canvas)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用自定义能力 > 自定义绘制 > 使用画布绘制自定义图形 (Canvas)
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:25+08:00
+scraped_at: 2026-12-27T07:27:50+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:565c20f02903b84f83c34213618d99b34ede89cd733a5b7b0f3d4d37ea08cd2f
+content_hash: sha256:f65376589853cd8c1275ace9c48bf3194b2940b484acb31e9c600804898df029
 ---
 
 [Canvas](../harmonyos-references/ts-components-canvas-canvas.md)提供画布组件，用于自定义绘制图形，开发者使用[CanvasRenderingContext2D](../harmonyos-references/ts-canvasrenderingcontext2d.md)对象和[OffscreenCanvasRenderingContext2D](../harmonyos-references/ts-offscreencanvasrenderingcontext2d.md)对象在Canvas组件上进行绘制，绘制对象可以是基础形状、文本、图片等。
@@ -43,7 +43,7 @@ struct CanvasExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/os-yQrWkQiSAjmUyMsnPwQ/zh-cn_image_0000002812744930.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=4202BBA2C4E540E926A3AE14035E9F57339348BEBC014C5CB800B1B690488848)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/EZLRt1iyQUmUld84nhKpfA/zh-cn_image_0000002815737882.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EA3F68FBC69B86E5913888387F7EA1BC8FE12A1BF1E156984CE9227B6FEE0A6)
 
 * 离屏绘制是指将需要绘制的内容先绘制在缓存区，再将其转换成图片，一次性绘制到Canvas上，加快了绘制速度。过程为：
 
@@ -83,7 +83,7 @@ struct CanvasExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/fsB7C9zHS96FjA6Of2Z8zA/zh-cn_image_0000002812744930.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCBB4CCE6E61DA98439B16896FF51BBC90BE4C77C3B642548DE045F4B09AF2D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/Xks5knTeS8qUsqGzwGUZMQ/zh-cn_image_0000002815737882.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2B1571CBC8B31731A3F517B504C7D7946E73943CEEA7C945830FD123C74AF53)
 
 **说明** 
 
@@ -110,7 +110,7 @@ Canvas(this.context)
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/vR5nN5zxSBGR-_fJ6YdQpA/zh-cn_image_0000002840744775.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=B41AA4DAC3C6A0966C6DC42FE02388C9C33094C31DF0FFE864991C35476A182D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/uuIFrei-RWqxZsQgbXJKHQ/zh-cn_image_0000002815577912.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A2F4E5B6590F4842FD7604E5761E4F952771C13AD7B561F1064A1408542D56C)
 
 ## 画布组件绘制方式
 
@@ -131,7 +131,7 @@ Canvas(this.context)
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/PnZnI2mdTjCIAyZ5ISUnTg/zh-cn_image_0000002840624783.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=901336808F3FE8F75C89DDFA712CE79FFED1E0C0C70D72A9F1B256C0C38EB7C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/LyD5u0QcRGiCts7XY7OkVQ/zh-cn_image_0000002843857655.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=2097D1DB568A190FA196783C602BE49FDC73A493375BC1F698488B8D7BFE3D1A)
 
 * 先单独定义path2D对象构造理想的路径，再通过调用CanvasRenderingContext2D对象和OffscreenCanvasRenderingContext2D对象的[stroke](../harmonyos-references/ts-components-canvas-common-method.md#stroke-1)接口或者[fill](../harmonyos-references/ts-components-canvas-common-method.md#fill-1)接口进行绘制，具体使用可以参考[Path2D](../harmonyos-references/ts-components-canvas-path2d.md)对象。
 
@@ -147,7 +147,7 @@ Canvas(this.context2)
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/o6m8akFaRm6Pc-USGFB6bQ/zh-cn_image_0000002812584930.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFE75E424E25991C3DA91CA69B182F66024C5875EB962DD3B7B183C60270D739)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/zAfmJlH-TLOGR-bN0j0Vxg/zh-cn_image_0000002843777673.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D85CAC594CB556E406CDC0D352648A56B42FF1540EFB39F598132CC9BC1AE69)
 
 ## 画布组件常用方法
 
@@ -178,7 +178,7 @@ Canvas(this.context)
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/EWBM0Sq2Ra-Owlxoeunr_Q/zh-cn_image_0000002812744932.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDC792A78A6DB278218A103D5FF6A9B63483B6CD95B5966624F30C3804F0362A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/AhgTBz1oTdiiKwBYDtBFiw/zh-cn_image_0000002815737884.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AB4B11ECF262A99BCCC40931E3004F1400CFFA38F18128B988DD1FFEC21EE42)
 
 * 绘制文本。
 
@@ -201,7 +201,7 @@ Canvas(this.context)
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/u6K4zK5wTLiKecmmRdlKwg/zh-cn_image_0000002840744777.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=03D2CB6A1DF0E0560F3E5FB4BAF6CBBFF02E5DCF3900F330E80F74BBE2002AA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/bTBL80LwTJSQHyxbUJ15gw/zh-cn_image_0000002815577914.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=0093F819A2EF4CC9F94825601DAC712096C38379FB11A0F83E94F7D035FA4F3B)
 
 * 绘制文本边框。
 
@@ -245,7 +245,7 @@ struct CanvasComponentTextBorder {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/Zn9N5NEsRjyxdeETeo75fQ/zh-cn_image_0000002840624785.png?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3641602EE40623D9AD172FE5872FF1C7956CA3E785FAA8B98A8C1515737FE9D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/gQ9BnHTnQrWc3MQkHm3yHw/zh-cn_image_0000002843857657.png?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F306DAA6D623459F2978FC0496ACB4B5A996BE50D53FE0318D6F2396193F7D8)
 
 * 使用自定义字体绘制文本。
 
@@ -281,7 +281,7 @@ struct CustomFont {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/420efs0hThC_s8lb2puucQ/zh-cn_image_0000002812584932.jpeg?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4995120C23EFE879D4AC95D4F67571CB9E2E0DF789F965E73E93399CB52CC3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/FahNleJzRC-Z29BAyt9zXA/zh-cn_image_0000002843777675.jpeg?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0D801365C68D62E1D7EA5DFF247C04EA319941F0420B78EE9C47C4360193561)
 
 * 绘制图片和图像像素信息处理。
 
@@ -322,7 +322,7 @@ struct CanvasComponentDrawingPictureAndImagePixel {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/9fRNofuISx6D4obJU2lG1A/zh-cn_image_0000002812744934.png?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD5BADF2825F9E80D5D0C0DAC4130B87DED7104F8CFE3E127B01E1D10A775FD8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/1aN7C3X3R6-T51kOdo6M_Q/zh-cn_image_0000002815737886.png?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFEBB4D9D0687522BBDBE0231F76433FD4D17607B6E28E47540C88D1F1A5A787)
 
 * 其他方法。
 
@@ -346,7 +346,7 @@ Canvas(this.context)
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/u9yADp5ATkqG74EOITrwxA/zh-cn_image_0000002840744779.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BD6D78636F87A95A44C52FE30E483334A7FDE7726295ECBAE9317C577073F20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/DB7ndHFFQAGx4b9FwehbbA/zh-cn_image_0000002815577916.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC2CB2A9ED07FEA09EFAA35F0A922D21DA8426D1E931DBA6D900BC30E2A1D13D)
 
 ## 使用状态变量驱动画布刷新
 
@@ -386,7 +386,7 @@ struct CanvasContentUpdate {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/wmQYdUsOQaSqQJsNgCc10A/zh-cn_image_0000002840624787.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BE68F241716AAA4D4E6EC7B1642F166FFA57121EEBDB75F88DA4B0DDE750FC2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/iBwYg32yTvWLYpYPhRcjrw/zh-cn_image_0000002843857659.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF12E6A685D6964FE6016DFB6E01D22ED2BABFFE699FFC0EEED0DEDA96A7F63B)
 
 ## 控制在画布组件不可见时不进行绘制
 
@@ -459,7 +459,7 @@ struct CanvasContentSetOnVisibleAreaApproximateChange {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/OoVvi6_GTc6MpHFVoKeu3g/zh-cn_image_0000002812584934.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C62D31A38AB93114FD611A2D6D411F0D13636EE41EF2EC2EB8AE38E1E205F65)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/lqtgJKLjQ62w4z8kzoPeeA/zh-cn_image_0000002843777677.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE01E230BC21E7B9C8B9906D550E2951BE4B5A4BD3B31B66A7C61A0F6AFF1533)
 
 * 从API version 17开始，使用[onVisibleAreaApproximateChange](../harmonyos-references/ts-universal-component-visible-area-change-event.md#onvisibleareaapproximatechange17)接口监听Canvas组件可见性。
 
@@ -525,7 +525,7 @@ struct CanvasContentOnVisibleAreaApproximateChange {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/kzzfbGWrTtaSmc2awWCd2A/zh-cn_image_0000002812744936.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=84D2486F9DDFA4B00243F5ADAA279C99CE373405F6E896018DEF05E7C44AD4C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/10JHGhQbRfW5Ud8pPHcMUA/zh-cn_image_0000002815737888.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=06F05C17762A07557BD7A1997EC44687C27B83280390404F1FEE6155B0D2542F)
 
 ## 场景示例
 
@@ -559,7 +559,7 @@ struct ClearRect {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/5YPnS6lqTmewExenkxexow/zh-cn_image_0000002840744781.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=389E1E69FEFE617B02E232DF33BE9482A2E5285DDCC37FD19D9D6EC58463FD08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/VzvRbigvTDqAv_BTxl8BYQ/zh-cn_image_0000002815577918.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5BB5A8E5F6FC3A0F9C0C8E02A7EC4A6046F2434016968C243A296DBEE03C226)
 
 * 绘制不规则图形。
 
@@ -599,7 +599,7 @@ struct Path2d {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/LtMVoBALR5ufn-WwlUJhnA/zh-cn_image_0000002840624789.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B330C3BF03C3AB3C2F3FA819E212662F70A8BCB09BAF073FD055834B4F6294A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/-CiwAESiSsWHXYlSJj11AA/zh-cn_image_0000002843857661.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=39CC171DBA2B891437D00C5F228836FA6D052AF02F57E5B8D20DB5FD90B7A46E)
 
 * 绘制可拖动的光标。
 
@@ -792,7 +792,7 @@ export interface Position {
 };
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/8qH-FvphSrSXsTM9mYlV3A/zh-cn_image_0000002812584936.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235924Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB3A06AB51D9019D2CDF79F67F69275A8D4EBF1EE3A5B072CA6D8D2F9CB751A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/QO4ERj3aRVK-Dv8Rpd8r5A/zh-cn_image_0000002843777679.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232749Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC57975CFF5ED0349EF24DA39A1DC3E904AB06730F1DF0E84DB0E466F519BFA2)
 
 ## 示例代码
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avsession-acc
 title: 应用接入AVSession场景介绍
 breadcrumb: 指南 > 媒体 > AVSession Kit（音视频播控服务） > 本地媒体会话 > 应用接入AVSession场景介绍
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:48:36+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:2c809c283016ef24b220b197c0a4f68d86feb0f92d2cd7a30f47eddb4a4d9f77
+scraped_at: 2026-12-27T07:28:35+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:cc1ce8d894434cc235a84a73c4a013b28675d8c1838cf3245069df62dc5574fe
 ---
 
 音视频应用在实现音视频功能的同时，需要接入媒体会话即AVSession Kit，本文结合典型案例，介绍接入AVSession的展示与控制场景，为开发者提供适配参考。
@@ -37,7 +37,9 @@ AVSession在构造方法中支持不同的类型参数，由 [AVSessionType](../
 
 * audio类型，播控中心的控制样式为：收藏、上一首、播放/暂停、下一首、循环模式。
 * video类型，播控中心的控制样式为：快退、上一首、播放/暂停、下一首、快进。
-* voice\_call类型，通话类型。
+* voice\_call类型，音频通话。
+* video\_call类型，视频通话。
+* photo类型，图片。
 
 使用代码示例：
 
@@ -149,7 +151,7 @@ struct Index {
 **说明** 
 
 * lyric字段仅支持LRC格式（时间标签+歌词信息，如[00:25.44]歌词信息）的歌词内容，若应用传入其他格式的歌词内容，系统播控中心存在解析失败从而导致歌词显示异常问题。
-* lyric字段和singleLyricText字段的大小均不允许超过40960字节，否则会由于系统传输限制导致歌词信息设置失效。
+* lyric字段和singleLyricText字段的大小均需小于40960字节，否则会由于系统传输限制导致歌词信息设置失效。
 
 ```typescript
 import { avSession as AVSessionManager } from '@kit.AVSessionKit';
@@ -575,6 +577,7 @@ struct Index {
 | [skipToQueueItem](../harmonyos-references/arkts-apis-avsession-avsession.md#onskiptoqueueitem10) | 设置播放列表其中某项被选中播放的命令。 |
 | [handleKeyEvent](../harmonyos-references/arkts-apis-avsession-avsession.md#onhandlekeyevent10) | 设置按键事件的命令。 |
 | [commonCommand](../harmonyos-references/arkts-apis-avsession-avsession.md#oncommoncommand10) | 设置自定义控制命令。 |
+| [setTargetLoopMode](../harmonyos-references/arkts-apis-avsession-avsession.md#onsettargetloopmode18) | 设置目标循环模式的命令。 |
 
 通话类应用支持的控制：
 

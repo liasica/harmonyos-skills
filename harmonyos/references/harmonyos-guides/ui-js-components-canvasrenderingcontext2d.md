@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: CanvasRenderingContext2D对象
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > Canvas开发指导 > CanvasRenderingContext2D对象
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:28+08:00
+scraped_at: 2026-12-27T07:27:53+08:00
 doc_updated_at: 2026-09-24
-content_hash: sha256:eecae1886e36098fca48e7a2a022fd38dd0f013b3e3d054717461b3ab0f421b2
+content_hash: sha256:475f9d4d853a121a26faf01541364cb2c80938eec36f56c4adac8ed92b2c086a
 ---
 
 使用CanvasRenderingContext2D在Canvas画布组件上进行绘制，绘制对象可以是图形、文本、线段、图片等。具体请参考[CanvasRenderingContext2D对象](../harmonyos-references/js-components-canvas-canvasrenderingcontext2d.md)。
@@ -206,7 +206,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/sIFzFJyeQZW4cNiE4IP0xA/zh-cn_image_0000002812585050.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=74C3A40C9D68453EA22B9C209B6522F15DF063321D00776C035767ED79E9485D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/FkBNsap5SKWHYvdUGuMMlA/zh-cn_image_0000002843777793.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD8D2DDB5EBA2FA2B395D5D5A0DA2081CF2DBD74681E4CE618147B751C31E346)
 
 ## 画边框
 
@@ -301,7 +301,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/tkKuxuQyQiKKSYLHtWN4qQ/zh-cn_image_0000002812745052.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=E39218C162A6447F082959BB26DBAB2F4A50964619DB116537FE7022B936B1F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/Wgc3LuoLSA6pzfVL3n8mIQ/zh-cn_image_0000002815738004.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=36CC587EE230D595BA4189BF0C6FE0015C0FFE8D4DB98919FF90D4E1433E524A)
 
 ## 填充渐变色
 
@@ -425,7 +425,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/aY4byQLzRmGQ4qyh1iwsrA/zh-cn_image_0000002840744897.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FC8FD95B9ECB73487D5FDE358C9A2A3E6F317FCC902737E9B87916FB72DA584)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/0VQidTeuR0GKPX33V9i9SA/zh-cn_image_0000002815578034.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=5785D357FAB81DA70E556F14F0C5515486235E89F56677FE4CEE09969D9C5F84)
 
 ## 填充文字
 
@@ -555,7 +555,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/0aQIGPhIQBWN0JVJc8CtQw/zh-cn_image_0000002840624905.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=57C2CEE9B535B8246CBCA0FB2B33D8004316500E049B37A2E89C09C418779534)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/hfLYY3DXQFyZ0RNmc5jr5w/zh-cn_image_0000002843857777.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ADA81645B887589626C48F5C4EB4BAC5116C0054B1B17413BDBF6C552EE3F53)
 
 **说明** 
 
@@ -731,7 +731,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/WOgbOQb3QvSAUm4kYn8pLw/zh-cn_image_0000002812585052.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=6814970CABA490472B06EEED703C39DA3F9B4397C784A6EBBA1C4EA900E3F1A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/-aNw9UFtQiaekZgnSRDg8w/zh-cn_image_0000002843777795.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=E955D40172348833B108E7D64A908CA69F1041847DB3494EDD8028F506B3B6EF)
 
 **说明** 
 
@@ -830,4 +830,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/znOHIR1DQpCKOiF2g73ZPg/zh-cn_image_0000002812745054.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235928Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AF17C415FD975DC5D3D9D45FE830684AAE940213337133297BDB74BA2D64AEC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/ZQ4Yrr5-TwSQ1XEJWwF8eQ/zh-cn_image_0000002815738006.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232752Z&HW-CC-Expire=31536000000&HW-CC-Sign=545E19871A3E5ACFA82FB9C042F9CCC784540EE01214908676225DBF244813C5)

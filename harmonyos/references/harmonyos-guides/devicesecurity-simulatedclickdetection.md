@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 模拟点击检测
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 业务风险检测 > 模拟点击检测
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:44+08:00
+scraped_at: 2026-12-27T07:28:10+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:c01ef0181e8b9a973b9468009bcba28b5213e5bdb6e6deade9f8b88d02a5dd6f
+content_hash: sha256:4568090b5081c5c132f72874f4d83c6bd1aa18c97d7cc5b8e7209ae174348c57
 ---
 
 ## 场景介绍
@@ -22,7 +22,7 @@ content_hash: sha256:c01ef0181e8b9a973b9468009bcba28b5213e5bdb6e6deade9f8b88d02a
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/fBY1iMvCTJuhXzISzo9ETw/zh-cn_image_0000002840625251.png?HW-CC-KV=V1&HW-CC-Date=20261224T235944Z&HW-CC-Expire=31536000000&HW-CC-Sign=24445C52780E800A8816AE1ED7C444E406CA37413DF910E41B97CFC3553CF4D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/xQGwB0RIRe-vv-qbMbD-dA/zh-cn_image_0000002843858121.png?HW-CC-KV=V1&HW-CC-Date=20261226T232810Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3F185DC592B8AF99DC972F634D94EB334E97907DDC67971BA4E55586CAB182F)
 
 **流程说明：**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkweb-access
 title: 网页接入密码保险箱
 breadcrumb: 指南 > 系统 > 安全 > 密码自动填充服务 > 网页接入密码保险箱
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:39+08:00
+scraped_at: 2026-12-27T07:28:04+08:00
 doc_updated_at: 2026-08-14
-content_hash: sha256:96f3d79a72a9fb7d848741a9d91a6c9069be79e3d5da3e23c27e276852847f44
+content_hash: sha256:03943b6358089ea2efc0fe1efb0d1b45b4bca3e16d54b67e6fb19a47c39ba3a3
 ---
 
 网页中的登录表单，登录成功后，用户可将用户名和密码保存到系统密码保险箱中。再次打开该网页时，密码保险箱可以提供用户名、密码的自动填充。
@@ -16,21 +16,21 @@ content_hash: sha256:96f3d79a72a9fb7d848741a9d91a6c9069be79e3d5da3e23c27e2768528
 
 1. 在网站中输入用户名、密码，登录成功后，ArkWeb会提示将用户名和密码保存到密码保险箱中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/cenK3ZEnTEyYR0Dp6EfsFA/zh-cn_image_0000002840745195.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEAAB1E3B7F8C5C21806CFA76B1EF69EE653E9928D409DFC409242B23E7529F7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/Zg5hg3QzR66wBFcULqpzFA/zh-cn_image_0000002815578332.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=71EAD42B898FE840E8DA3F7EA55416566A096151E65CDE01E430CABE84949C60)
 2. 再次打开相同的网站，点击用户名或者密码框中时，会弹出密码保险箱的填充提示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/8UgpQvLARoq5ZCAB3k94eQ/zh-cn_image_0000002840625205.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD8C72ED2FDE24E14D7403EAE5D57263C959E4CA97FF58009D5D17FA4ED03C8D)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/9MujUk3LRI6BJ31ZL1zAow/zh-cn_image_0000002812585350.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=80CF76728F90A6D540845436B82F0F505D01D33D1A1AD085E1B898B23BC9802E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/rehul15hTEahhyOFCAi3uQ/zh-cn_image_0000002843858075.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=2171D73BDE79B460F1A00D4175294DA7BFD83807D1CB55F8A825CB9C0F453C9C)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/PyG5bQkfQtS56I9R4--xlw/zh-cn_image_0000002843778095.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD94F0ACE728C16C54D54E26B30EBA9FFE9032D1C58992F55E8A91DFEA250247)
 3. 可以选择提示框中的用户名，通过认证，就能直接在网页中填入之前保存的用户名、密码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/b_dsZKL4RQScbKCfB6eCcQ/zh-cn_image_0000002812745352.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CAC0A9A656FA8AC3B8373F6D8070A03826436BBACFCE519AF262F26A39665C1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/b9CmRkyYStGP-cybMyfNyg/zh-cn_image_0000002815738304.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EDE804E4901A5D2304B422F1FD576DD2D6070C3660C500673D09ABC0E6ECACF)
 4. 点击“使用其他账号”，选择密码保险箱中保存的其他账号。认证后在网页中填入选择的用户名、密码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/s1gF6RlTTDuhKZIr5X4UJg/zh-cn_image_0000002840745197.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A242FCD2D019D62A0230A129F988AC0A376C108235FE05B1178F082085B5B5C)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/wg3qzP-NQG6serg2G01EGQ/zh-cn_image_0000002840625207.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3780A4E545B68C71B4DDC8FF6067864027D363ECB2EB098234F6679D17AD7B4)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/bgvhaiQxRxiML4NI-jyDiA/zh-cn_image_0000002812585352.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AC3226FEE247EBBB05E6A57E18215681A66777F1B1A60BC83693E92683757FF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/KDisOphAR6uGxWFycHtrZw/zh-cn_image_0000002815578334.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A9CCD57EA0A1D4F21D4D959D0CDBF9C84306C76DDF4C5272E77CDEC04145568)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/EASrtAaIQsuppPuWsDYG5A/zh-cn_image_0000002843858077.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F6F420223B349A245F885F177D4C2902B4C4E380089E692A45E6BE8778C0FA1)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/qewmp2vpRTGq82G8MQNcPQ/zh-cn_image_0000002843778097.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF39B8800995785FCF78572BA1DEEF3328E04103198CC7BCDAC347A856161263)
 5. 点击“手动输入”或者提示框之外的地方，会弹出小艺输入法，会提示可用于密码填充的用户名和钥匙图标。
 
    点击用户名可触发在网页中填入用户名、密码；点击钥匙图标，进入选择账号的界面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/EHXNxsQfQQmsYfPbsi8VgA/zh-cn_image_0000002812745354.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E71AC82B68F7ED607D5FD033B61EFE9DDB0C8E0B5AF6F1CC9617F9B81CADEC7)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/AvOWJZdJQSOmPBkzw0r4vQ/zh-cn_image_0000002840745199.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CCBECE04A34CBC13647945E38CB0DCDFEF6C41DEF8EDD7F1C441D156128D990)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/_emFSDEWRJygTotWc2hdSw/zh-cn_image_0000002840625209.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=D41A86A7488907B1386B37D0EA28B3B019C7F15BF85C2CEB2D0831FF1D97EF2C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/D4U0bvrNSLqWAvI1KFSoaA/zh-cn_image_0000002815738306.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=606CFF9048D4F5C3FCDD91CFF4D12E4A2E8C371493339E48A44E134EDFB9FBAF)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/QbO1x8huTC-g0z_VJySaPQ/zh-cn_image_0000002815578336.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=45A32F4652BF9395E36898C16C41A40A61E6506A57D10A3AFDAB586F1E8C2C37)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/eZhLMOM7S5OruscRoo-8OQ/zh-cn_image_0000002843858079.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B09E0EA5023567CA4730EA506D74D3C2D083E9873BA575D2E1DB382609C970F)
 
 ## 2in1使用场景
 
@@ -38,16 +38,16 @@ content_hash: sha256:96f3d79a72a9fb7d848741a9d91a6c9069be79e3d5da3e23c27e2768528
 
 1. 在网站中输入用户名、密码，登录成功后，ArkWeb会提示将用户名和密码保存到密码保险箱中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/3UDoFMzgRLGT5N7xCxkcjA/zh-cn_image_0000002812585354.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9B22C11C55D3EF60FC482CDB744E9C953C8EB0EF0CA9CF18F1D1E9E0DB4B522)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/hOcOKY4uSMu3xa5kuFORdA/zh-cn_image_0000002843778099.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=E788870D996C913552B55F6C217A92DE9BE56C57A87FE84180B2AB322065C3FF)
 2. 再次打开相同的网站，点击用户名或者密码框中时，会弹出密码保险箱的下拉框。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/3B0jxyqHQFi-pWB0rD0PFw/zh-cn_image_0000002812745356.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=524BFAA4F6EC94A6FF5E8207A77B4AF03742D7DD91C76CCD2FBD3FC078898FE8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/4-kwwGBRSKy3-q5aH9GUFA/zh-cn_image_0000002815738308.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=643BC1F4D762F1AED17E5058820536092D5DD856C9AD37F1CBCD9E4010185501)
 3. 选择下拉框中的用户名，通过认证，就能直接在网页中填入之前保存的用户名、密码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/NUTrSNFqSZW6dmo7_D-O1g/zh-cn_image_0000002840745201.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EE91969A552FF63F78362D7860B8BA7D6E6E1CC3F74ECDAE61148962C1C2357)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/cIBhTQspRf6-9D-CMEKicg/zh-cn_image_0000002815578338.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E9876D155BBEE71BECC1E02B31DCE0549200DFB6FC1F325976347A55EF5C5A0)
 4. 也可以点击下拉框中的“使用其他账号”，选择密码保险箱中保存的其他账号。认证后在网页中填入选择的用户名、密码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/Jc8M0qHbSwyv_iWk6PjL6A/zh-cn_image_0000002840625211.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=F96AAE2FE96AFA49A049F94BB7F9EFC849806560C93B39609401DB2382972407)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/6z5tV1xPTEWEHggNBAW9NA/zh-cn_image_0000002843858081.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF1BF3604A76B7B9D8033C9A8B4E1AB241C697E48B33F18E39C6328A621922AE)
 
 ## 网页密码保存规格
 
@@ -137,11 +137,11 @@ ArkWeb使用Chromium智能算法，自动识别网页中的用户名、密码元
 
 【案例1】：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/P13QrReHQQKWS8oxrj9FDQ/zh-cn_image_0000002812585356.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9F43D806E74661E1F981554F5A702884129D82CFDE2370FF0E77D5070E31F22)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/6W33p6uxQVK3WjIWadYhoQ/zh-cn_image_0000002843778101.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=7728B0B1C226C4F169A4FD829603BD20759871EECCBE0395FC9EA8A627ECA69D)
 
 【案例2】：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/oiCh0ghAS5KY9rwNx6IQXw/zh-cn_image_0000002812745358.png?HW-CC-KV=V1&HW-CC-Date=20261224T235939Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7FE855D98FCFDC01FF95BCB1E562178037ACE9E9CD4AFB323CA5E7A13A1EE16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/UvgQZptkR2OnoU5LffAAMQ/zh-cn_image_0000002815738310.png?HW-CC-KV=V1&HW-CC-Date=20261226T232804Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA01FF8F7890EA993E74F6478A84235B4401DB712CE4D00FF4E5A1E05E45D6D8)
 
 ### 不支持自动填充的密码登录表单类型
 

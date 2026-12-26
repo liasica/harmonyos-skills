@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-framer
 title: 动态调整预览帧率(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 动态调整预览帧率(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:11+08:00
+scraped_at: 2026-12-27T07:28:37+08:00
 doc_updated_at: 2026-09-24
-content_hash: sha256:7da551c40e9f0037ab860d52a847fed73634f47a7531993e3d433374b8c026de
+content_hash: sha256:97ec67d51d532b768547f10ce8b9fe1407fb36fd9bec0c8180a0205e1b4d1eec
 ---
 
 动态调整帧率是直播、视频等场景下控制预览效果的重要能力之一。应用可通过此能力，显式地控制流输出帧率，以适应不同帧率下的业务目标。
@@ -23,7 +23,7 @@ content_hash: sha256:7da551c40e9f0037ab860d52a847fed73634f47a7531993e3d433374b8c
 
 流程图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/_wb_fB3oSdqk-GgjjUafgQ/zh-cn_image_0000002840625509.png?HW-CC-KV=V1&HW-CC-Date=20261225T000010Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF3E5D9188B6C17F5D9252251ECC4AA9A1C0E92CC79EEB13DB2594008A6FDD1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/eKeyqLJAT9ikLuG80_C4Uw/zh-cn_image_0000002843858377.png?HW-CC-KV=V1&HW-CC-Date=20261226T232836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D4C2AF981648FB582DDF1C7092E661B531094845E74F7C5BDE08EAFAF369908)
 
 与普通的[预览](camera-preview.md)流程相比，动态调整预览帧率的注意点如图上标识：
 

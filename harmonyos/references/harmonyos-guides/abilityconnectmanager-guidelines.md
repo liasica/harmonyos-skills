@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/abilityconnec
 title: 跨设备连接UIAbility开发指南
 breadcrumb: 指南 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > 应用跨设备连接管理 > 跨设备连接UIAbility开发指南
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:50+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:790a03afba1566ad24009574caeb80c98fa034d9f474c8248477afa6350cfc2d
+scraped_at: 2026-12-27T07:28:16+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:c4726e4f5574e1480e2fe64dd51d871085bc21f2aa15082db86317558508367a
 ---
 
 ## 简介
@@ -37,7 +37,7 @@ content_hash: sha256:790a03afba1566ad24009574caeb80c98fa034d9f474c8248477afa6350
 
 **图1** 应用跨设备连接运行机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/n9E5efMPSjCmZUoAWoLuZA/zh-cn_image_0000002812745428.png?HW-CC-KV=V1&HW-CC-Date=20261224T235950Z&HW-CC-Expire=31536000000&HW-CC-Sign=731CB749FF29418731E9E2FC26D5FF40E03ABB31DA5BF304387CEB1880388537)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ti-1xbxrTk-ujmMRPP0dfw/zh-cn_image_0000002815738380.png?HW-CC-KV=V1&HW-CC-Date=20261226T232816Z&HW-CC-Expire=31536000000&HW-CC-Sign=820CE884E1FE3B09AC43376DB984E64FFBD92C964EEC3682A01AE975070E6AF4)
 
 ### 约束与限制
 
@@ -123,7 +123,6 @@ import {abilityConnectionManager, distributedDeviceManager } from '@kit.Distribu
 let dmClass: distributedDeviceManager.DeviceManager;
 
 function initDmClass(): void {
-  // 其中createDeviceManager接口为系统API
   try {
     dmClass = distributedDeviceManager.createDeviceManager('com.example.remotephotodemo');
   } catch (err) {
@@ -178,7 +177,7 @@ createSession(): void {
   let context = this.getUIContext().getHostContext();
   try {
     this.sessionId = abilityConnectionManager.createAbilityConnectionSession('collabTest', context, peerInfo, connectOption);
-    hilog.info(0x0000, 'testTag', 'createSession sessionId is', this.sessionId);
+    hilog.info(0x0000, 'testTag', 'createSession sessionId is %{public}s', `${this.sessionId}`);
     abilityConnectionManager.connect(this.sessionId).then((connectResult) => {
       if (!connectResult.isConnected) {
         hilog.error(0x0000, 'testTag', 'connect failed');
@@ -188,7 +187,7 @@ createSession(): void {
       hilog.error(0x0000, 'testTag', 'connect failed');
     })
   } catch (error) {
-    hilog.error(0x0000, 'testTag', error);
+    hilog.error(0x0000, 'testTag', 'createSession failed: %{public}s', JSON.stringify(error));
   }
 }
 ```
@@ -230,7 +229,7 @@ createSessionFromWant(collabParam: Record<string, Object>): number {
   try {
     sessionId = abilityConnectionManager.createAbilityConnectionSession('collabTest', this.context, peerInfo, options);
   } catch (error) {
-    console.error(error);
+    console.error(TAG + 'createSession failed: ' + JSON.stringify(error));
   }
   return sessionId;
 }

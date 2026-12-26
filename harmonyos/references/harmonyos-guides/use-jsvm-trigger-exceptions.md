@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-trig
 title: 使用JSVM-API进行异常的定制化处理
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API进行异常的定制化处理
 category: harmonyos-guides
-scraped_at: 2026-12-19T07:29:05+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:fceec01811686f7fd4cb5eb07d0ecf2454988021a35c69e7d4856232d73677e5
+scraped_at: 2026-12-27T07:29:21+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:a1652b435f7358abf020c107c4dd4a1e341cd629aa6f17a63b5c9bc2ecfbace9
 ---
 
 ## 简介
 
-从API版本18开始，支持通过[OH\_JSVM\_SetHandlerForOOMError](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_sethandlerforoomerror)、[OH\_JSVM\_SetHandlerForFatalError](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_sethandlerforfatalerror)、[OH\_JSVM\_SetHandlerForPromiseReject](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_sethandlerforpromisereject)为虚拟机设置内存溢出（Out of Memory，OOM）、致命错误与未捕获Promise拒绝的定制化处理函数，帮助开发者管理运行时错误和异常。
+从API版本18开始，支持通过[OH\_JSVM\_SetHandlerForOOMError()](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_sethandlerforoomerror)、[OH\_JSVM\_SetHandlerForFatalError()](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_sethandlerforfatalerror)、[OH\_JSVM\_SetHandlerForPromiseReject()](../harmonyos-references/capi-jsvm-h.md#oh_jsvm_sethandlerforpromisereject)为虚拟机设置内存溢出（Out of Memory，OOM）、致命错误与未捕获Promise拒绝的定制化处理函数，帮助开发者管理运行时错误和异常。
 
 ## 基本概念
 
@@ -32,9 +32,9 @@ content_hash: sha256:fceec01811686f7fd4cb5eb07d0ecf2454988021a35c69e7d4856232d73
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](use-jsvm-process.md)，本文仅对接口对应C++相关代码进行展示。
 
-### OH\_JSVM\_SetHandlerForOOMError
+### OH\_JSVM\_SetHandlerForOOMError()
 
-通过OH\_JSVM\_SetHandlerForOOMError，用户可以设置处理OOM Error的函数。当多次调用这个API进行函数设置时，仅最后一次设置会生效。当用户传入的设置函数为NULL时，则表示取消之前设置的处理函数。
+通过OH\_JSVM\_SetHandlerForOOMError()，用户可以设置处理OOM Error的函数。当多次调用这个API进行函数设置时，仅最后一次设置会生效。当用户传入的设置函数为NULL时，则表示取消之前设置的处理函数。
 
 **cpp部分代码：**
 
@@ -107,9 +107,9 @@ const char *srcCallNative = R"JS(triggerOOMError();)JS";
 JSVM Trigger OOM Error: success
 ```
 
-### OH\_JSVM\_SetHandlerForFatalError
+### OH\_JSVM\_SetHandlerForFatalError()
 
-通过OH\_JSVM\_SetHandlerForFatalError，用户可以设置处理Fatal Error的函数。当多次调用这个API进行函数设置时，仅最后一次设置会生效。当用户传入的设置函数为NULL时，则表示取消之前设置的处理函数。
+通过OH\_JSVM\_SetHandlerForFatalError()，用户可以设置处理Fatal Error的函数。当多次调用这个API进行函数设置时，仅最后一次设置会生效。当用户传入的设置函数为NULL时，则表示取消之前设置的处理函数。
 
 **cpp部分代码：**
 
@@ -181,9 +181,9 @@ const char* srcCallNative = R"JS(triggerFatalError())JS";
 JSVM Trigger Fatal Error: success
 ```
 
-### OH\_JSVM\_SetHandlerForPromiseReject
+### OH\_JSVM\_SetHandlerForPromiseReject()
 
-通过OH\_JSVM\_SetHandlerForPromiseReject，用户可以设置处理Promise Reject的函数。当多次调用这个API进行函数设置时，仅最后一次设置会生效。当用户传入的设置函数为NULL时，则表示取消之前设置的处理函数。
+通过OH\_JSVM\_SetHandlerForPromiseReject()，用户可以设置处理Promise Reject的函数。当多次调用这个API进行函数设置时，仅最后一次设置会生效。当用户传入的设置函数为NULL时，则表示取消之前设置的处理函数。
 
 **cpp部分代码：**
 

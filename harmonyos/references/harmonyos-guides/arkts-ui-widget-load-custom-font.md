@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: ArkTS卡片使用自定义字体
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片提供方开发指导 > ArkTS卡片UI界面开发 > ArkTS卡片使用自定义字体
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:35+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:724e6349ba8749763f1cabf2b8f1e2dc6bbca852dcf7f253cad2e1a8f980627d
+scraped_at: 2026-12-27T07:28:00+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:131d221dd332fd5bb47c641e1f4ab802adcb5651ea2a3f88c078e8e97377fab6
 ---
 
 API version 22开始新增了[ohos.graphics.text.FontCollection.getLocalInstance](../harmonyos-references/js-apis-graphics-text.md#getlocalinstance22)接口获取本地字体集实例，应用可以通过这个本地实例为卡片加载自定义字体。
@@ -53,9 +53,9 @@ struct loadFontSyncCard {
 
 **说明** 
 
-* 本地字体集可加载多个自定义字体，所有字体合计最大内存限制加载20MB。
+* 本地字体集可加载多个自定义字体，所有字体合计最大内存为20MB。
 * 同一应用的所有卡片共用一个本地字体集实例。加载或卸载自定义字体后，所有卡片的字体显示会同步更新。
 
 ### 运行结果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/K1YHSOCsTvi_xKBXvFCLgQ/zh-cn_image_0000002812585240.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235935Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4EF31AEFDE3C9021F1BF41D203172E250D1F8F4BDF62D97C8C1676D67A7B682)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/nIZBMT5oTX6_icDXAScwOQ/zh-cn_image_0000002843777983.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232800Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6009C7F1FF6C5FBE12FA26F27C553873BA17CD7A9FCE066B73209D7EB2AE8C0)

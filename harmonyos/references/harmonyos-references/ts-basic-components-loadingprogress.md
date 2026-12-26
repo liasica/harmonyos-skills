@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: LoadingProgress
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 信息展示 > LoadingProgress
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:24+08:00
+scraped_at: 2026-12-27T07:30:38+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:2c4b82e3d750da756a871580c1b7c749165f33f615face43654bf172eb6b8e97
+content_hash: sha256:08c488c480f50fcadeb037beed0487e6fc37a825b6e5c9659dcb312d5557bff9
 ---
 
 LoadingProgress是用于显示加载进度条的组件，在数据加载过程中为用户提供视觉反馈，提升用户体验。该组件支持设置前景色、控制动画显示状态等特性，适用于需要在应用内展示加载进度的场景。
@@ -151,7 +151,7 @@ struct LoadingProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/mN49lD-uTD6sTwhhNABDGg/zh-cn_image_0000002812587196.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000223Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F29A3928DAEFED6D2665F8757D00891D05F627B0890F3275009FF8BF9A00C6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/VUHkRelgQPaBpCaCLySUIA/zh-cn_image_0000002815580166.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233038Z&HW-CC-Expire=31536000000&HW-CC-Sign=105D0CB276B4425121B6F46BA69A5D3E78B906B0617868D4FDF07E965266FF81)
 
 ### 示例2（设置定制内容区）
 
@@ -297,4 +297,4 @@ struct LoadingProgressDemoExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/HPO6i3YVR2C-NooL5ksHnQ/zh-cn_image_0000002812747200.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000223Z&HW-CC-Expire=31536000000&HW-CC-Sign=9600010D1419800638EDC14998C22E50C4980C2796E04B80E8BBAC3071AAD02F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/oEWxyWGgT8qtvr4CcKNbbg/zh-cn_image_0000002843859909.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233038Z&HW-CC-Expire=31536000000&HW-CC-Sign=F79D1D3CAF0C224BB39F8C9B9B5DC1A503AC604BFF739C6FB72C5B7750ADADD3)

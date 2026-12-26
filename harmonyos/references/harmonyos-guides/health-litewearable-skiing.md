@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-litewe
 title: 滑雪
 breadcrumb: 指南 > 应用服务 > Health Service Kit（运动健康服务） > 应用开发 > LiteWearable应用开发 > 开放数据类型 > 锻炼记录数据 > 滑雪
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:37+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:1b668538210d60ac6e6ee1be3e03897f85ef2849cc5dcbe245df305c937a7fdf
+scraped_at: 2026-12-27T07:28:59+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:913ea4ce3a75b17f52d1e027d33c8798c1866eb47bccf42b4c5031c94454fad6
 ---
 
 从API版本26.0.1开始，支持该数据类型开放。
@@ -68,8 +68,6 @@ content_hash: sha256:1b668538210d60ac6e6ee1be3e03897f85ef2849cc5dcbe245df305c937
 
   | **字段**列表 | 描述 | 类型 | 可选/必选 |
   | --- | --- | --- | --- |
-  | 字段列表 | 描述 | 类型 | 可选/必选 |
-  | -------- | -------- | -------- | -------- |
   | exerciseHeartRate | 运动心率统计。 | [ExerciseHeartRateSummary](../harmonyos-references/health-api-healthfields-lite.md#exerciseheartratesummary) | O |
   | heartRateZone | 心率区间统计。 | [HeartRateZonesSummary](../harmonyos-references/health-api-healthfields-lite.md#heartratezonessummary) | M |
   | trainingLoad | 训练负荷统计。 | [TrainingLoadSummary](../harmonyos-references/health-api-healthfields-lite.md#trainingloadsummary) | M |

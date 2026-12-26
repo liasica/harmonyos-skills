@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: ContinuationExtraParams
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > continuation > ContinuationExtraParams
 category: harmonyos-references
-scraped_at: 2026-12-09T12:39:45+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:171520865006e019bb9f766db139ef3380cfada51a3f33459d0782e4f939b5c6
+scraped_at: 2026-12-27T07:29:58+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:8f5dafa8f299271fb9bb99f1bfb7de7cd9e21600f71183b198fe1d69a043cee6
 ---
 
-流转管理入口中设备选择模块所需的过滤参数，可以作为[startContinuationDeviceManager](js-apis-continuation-continuationmanager.md#continuationmanagerstartcontinuationdevicemanagerdeprecated)的入参。
+流转管理入口中设备选择模块所需的过滤参数，可以作为[startContinuationDeviceManager()](js-apis-continuation-continuationmanager.md#continuationmanagerstartcontinuationdevicemanagerdeprecated)的入参。
 
 **说明** 
 
-本模块首批接口从API version 8开始支持，从API version 22开始废弃，建议使用[分布式设备管理](js-apis-distributeddevicemanager.md)替代。
+本模块首批接口从API version 8开始支持，从API version 22开始废弃，建议使用[设备管理](js-apis-distributeddevicemanager.md)替代。
 
 本模块接口仅可在Stage模型下使用。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-payme
 title: 商户基础支付场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 商户基础支付场景
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:38+08:00
+scraped_at: 2026-12-27T07:29:04+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:940ad8b2adc45906bf7671ce1c497b7ada1b348a35f9544b2ec503f75f8acd8c
+content_hash: sha256:450573daed53d136d5cea89a43a52fd9fdf6df5e5d3e237f6186c2471ef6d1cd
 ---
 
 ## 场景介绍
@@ -18,13 +18,13 @@ content_hash: sha256:940ad8b2adc45906bf7671ce1c497b7ada1b348a35f9544b2ec503f75f8
 
 华为支付收银台展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/pB3bUfWrR_q8p6aGZYVRsg/zh-cn_image_0000002812746226.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=2972BC3B395F9E870312321240D145FAA5FA69EF566EC767B1B03FA0AFFDF622)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/RkAHroeOTNCxf4nySk16dw/zh-cn_image_0000002843858947.png?HW-CC-KV=V1&HW-CC-Date=20261226T232904Z&HW-CC-Expire=31536000000&HW-CC-Sign=533D39DB81D6FB0585B371D7D7A7EA4D8827A7F84BF55455ACAB82A7EEA9E329)
 
 ## 业务流程
 
 开发者通过接入Payment Kit基础支付，可以简便快捷的实现应用的支付能力。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/5N7y41-PSq6n1AgAiYlLQA/zh-cn_image_0000002840746069.png?HW-CC-KV=V1&HW-CC-Date=20261225T000037Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED24AB439A3EF2FBEC42364AC8F1E6CD34F4F2C87526CEEBE9FAC034E069325A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/FqFx-VQoQF-l3NckcZW9Jw/zh-cn_image_0000002843778967.png?HW-CC-KV=V1&HW-CC-Date=20261226T232904Z&HW-CC-Expire=31536000000&HW-CC-Sign=56EC9346E6B32A2376FC8C4898873F272D7C083B4CB166D50570D0F211373826)
 
 1. 商户客户端请求商户服务器创建商品订单。
 2. 商户服务器按照商户模型调用Payment Kit服务端[直连商户预下单](../harmonyos-references/payment-prepay.md)或[平台类商户/服务商预下单](../harmonyos-references/payment-agent-prepay.md)接口。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-devel
 title: 开发流程
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > AscendC算子部署 > AscendC算子入图（GE图）开发 > 开发流程
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:48+08:00
+scraped_at: 2026-12-27T07:29:15+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:ac60de88c72666925c603f032976ba0ce325f4c97dba7f302508c4748a813b71
+content_hash: sha256:d13b8f4ce998f17b0ccbb0161b2b5e1f195a43e96ba81d4db96ed0e581b2fb41
 ---
 
 该开发流程以[工程化算子开发](cannkit-overview-of-engineering-operator.md)为基础，除了需要提供[算子实现](cannkit-operator-prototype-definition.md)中的算子实现文件外，还需要额外交付算子入图的代码文件。本节仅提供算子入图代码文件的开发指导。
@@ -16,7 +16,7 @@ content_hash: sha256:ac60de88c72666925c603f032976ba0ce325f4c97dba7f302508c4748a8
 
 **图1** shape与datatype推导示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/cbNZlx72STaF8mKQ7RV3Jw/zh-cn_image_0000002840626285.png?HW-CC-KV=V1&HW-CC-Date=20261225T000048Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E2F7D7A8B1253B44387F1FBD622F0D64CCA86CC0C481FA6092B0E91D990257C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/DHY-ZNxYTiibqCa9X3uwvw/zh-cn_image_0000002815739382.png?HW-CC-KV=V1&HW-CC-Date=20261226T232914Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C7FE9102F47DBE6D822A7AE3F1E4C85D7D61266B0429A49B3F62F9ED3094CA1)
 
 除了tiling实现外，算子入图时需要额外提供的实现代码有以下几种：
 

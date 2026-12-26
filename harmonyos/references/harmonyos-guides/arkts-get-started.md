@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-get-sta
 title: 初识ArkTS语言
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > 初识ArkTS语言
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:06+08:00
+scraped_at: 2026-12-27T07:27:31+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:42457b8e472e7c8b0fe764d93cf68dff75326790b877ee375695c053e71c3abf
+content_hash: sha256:4747bc8bf982e4052171c52c28c45fcfdf1bac87a89e7a294e81ce38487ed4f0
 ---
 
 ArkTS是HarmonyOS应用的默认开发语言，在[TypeScript](https://www.typescriptlang.org/)（简称TS）生态基础上做了扩展，保持TS的基本风格。通过规范定义，从而强化了开发期的静态检查和分析，提升了程序执行的稳定性和性能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/rKdOo6myRQaHEJE9bHExmw/zh-cn_image_0000002812584100.png?HW-CC-KV=V1&HW-CC-Date=20261224T235906Z&HW-CC-Expire=31536000000&HW-CC-Sign=990DD60552D0D5C9E538DB0233B5CE74E698E96305148BD78B299437DB29CCEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/ikXWlzRfRemNCccohCdg3Q/zh-cn_image_0000002815577082.png?HW-CC-KV=V1&HW-CC-Date=20261226T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=7351D41DF20B99AECF52FCC4727D6DE378E3CB6D5E12BF2179BC97CA996C2281)
 
 深入学习请看[ArkTS学习路线](https://developer.huawei.com/consumer/cn/arkts/)和[ArkTS视频课程](https://developer.huawei.com/consumer/cn/training/course/slightMooc/C101717496870909384?pathId=101667550095504391)。
 

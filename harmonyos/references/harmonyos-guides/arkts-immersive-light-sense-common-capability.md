@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-immersi
 title: 沉浸式系统材质视效
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 沉浸光感 > 沉浸光感开发指导 > 沉浸式系统材质视效
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:23+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:49bab7f22f5da2cf1503d493dfcc910da81bb56c6769e78e9e4285908bc63da3
+scraped_at: 2026-12-27T07:27:47+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:94dba3041434504977aead68787e46af23225bb66c878de582c9ac1aa54582b5
 ---
 
-本文介绍如何按场景定制沉浸式系统材质的视效，包括设置沉浸式系统材质反色、为沉浸式系统材质赋色、设置沉浸式系统材质交互效果以及设置沉浸式系统材质阴影效果。
+从API版本26.0.0开始，支持按场景定制沉浸式系统材质的视效，包括设置沉浸式系统材质反色、为沉浸式系统材质赋色、设置沉浸式系统材质交互效果以及设置沉浸式系统材质阴影效果。
 
 ## 设置沉浸式系统材质反色
 
@@ -84,7 +84,7 @@ struct PageMaterialReverse {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/n0NicHjsS_6_F6Og5PNTHQ/zh-cn_image_0000002840744645.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F0F5453F77A34BECA5F436F9D8543CB1A2062E13D1694432D2E254041DD5577)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/w41LxsMBR1-VkKnMePQriQ/zh-cn_image_0000002815577782.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BB12DA3CB6103AF83D0A8AEAE62FEA60FE3F8D7982D036DA1B139F7CC09D836)
 
 ## 为沉浸式系统材质赋色
 
@@ -143,7 +143,7 @@ struct MaterialColorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/fnSfEbNsTvi2MiOnMKThhA/zh-cn_image_0000002840624653.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=A041DCB18AF2E50B4A8290E5B971CD01003C1A8184EFF25B6526660654C86CE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/tZQcsrVfQvmSu5ZaOIk3fw/zh-cn_image_0000002843857525.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=34306A63FD6FC05D237B78E822E8564CB5704E2CCCE43D3FEFE15A83A043CB7C)
 
 ## 设置沉浸式系统材质交互效果
 
@@ -201,7 +201,7 @@ struct MaterialInteractiveLightExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/lyf1UuAoSECWTJi8eiUJrg/zh-cn_image_0000002812584800.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=7270F2CF25FAAFFD263D3B773150891F8D402ABCEB88212468F409B1CFD22AD8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/69vsIr5mRae-rydgZDK9NQ/zh-cn_image_0000002843777543.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=67D3FC20DC67B1A7E62F6D2ACA8E7766D6040897DC202550B706D67EB15D209B)
 
 ## 设置沉浸式系统材质阴影效果
 
@@ -257,4 +257,4 @@ struct CustomShadowExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/8txhzv-pTBmhZjqhrZMtkg/zh-cn_image_0000002812744802.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T235922Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C8316A5758CDF4380EA5704FB8EC8C7CB9678D143473A8A88DF37EEB98BA98A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/8S0aWfoATEyoCQZiXfx6tw/zh-cn_image_0000002815737754.jpg?HW-CC-KV=V1&HW-CC-Date=20261226T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=C72FE310850B206E29E294FFB87CFF9C794EEB64FC4F5C6BEF1E1D561EF62601)

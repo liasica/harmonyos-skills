@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: RelativeContainer
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 行列与堆叠 > RelativeContainer
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:14+08:00
+scraped_at: 2026-12-27T07:30:31+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:51e98d35ca58a59306f9a5d47da00fea6076e2a69d3df354b1dadec937a46aaf
+content_hash: sha256:96e5c02d9e87464cf3fb659383e231cd02b964b77e2f98e860fe389962c8470a
 ---
 
 相对布局组件，用于复杂场景中元素对齐的布局。通过设置子组件的对齐规则，实现子组件相对于容器或其他子组件的对齐，适用于需要灵活布局、减少嵌套层级的复杂界面。
@@ -284,7 +284,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/Q9u-FYPZSGi-sqmgfFm9bw/zh-cn_image_0000002812746838.png?HW-CC-KV=V1&HW-CC-Date=20261225T000213Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E1F7493AB6A94810B11EADE78CD54B342C0CBF8999A66C0364621BDC3295D75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/4fniO7qmRz-9rafxL3tKEA/zh-cn_image_0000002843859553.png?HW-CC-KV=V1&HW-CC-Date=20261226T233031Z&HW-CC-Expire=31536000000&HW-CC-Sign=057991CAC1F6467B4AD6E2DF52B2246558139518BB78337A4C8833BFD620DAA7)
 
 ### 示例2（子组件设置外边距）
 
@@ -360,7 +360,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/fvBDPaljTi-uIFoo7uaK0w/zh-cn_image_0000002840746679.png?HW-CC-KV=V1&HW-CC-Date=20261225T000213Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D4EB56A5DD81CE97ED8270ED0BDDC89DEDE465C8E44394D9B3596D7969564CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/YYAeVheoS4K4s0MVLZBvlw/zh-cn_image_0000002843779573.png?HW-CC-KV=V1&HW-CC-Date=20261226T233031Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FA916868C85A98F4A989015DC86DA3A66DF2C471385249BE2F0B5BF6216124B)
 
 ### 示例3（设置容器大小自适应内容）
 
@@ -430,7 +430,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/jtBjDnNERgO7c6CsZJ1uiw/zh-cn_image_0000002840626691.png?HW-CC-KV=V1&HW-CC-Date=20261225T000213Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A1F5FDE467984C3A527CB5DC2F3ADDECD31361C50C05AD82845E296D7490934)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/UKStHB92TTylGSeP7IO5KA/zh-cn_image_0000002815739782.png?HW-CC-KV=V1&HW-CC-Date=20261226T233031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3744924B2C0004A6381290A9E9BD7E967C73E2D4AA726423D2818D344C16941)
 
 ### 示例4（设置偏移）
 
@@ -465,7 +465,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/PIZ1E2tiS8Kv8ltWSonpSQ/zh-cn_image_0000002812586834.png?HW-CC-KV=V1&HW-CC-Date=20261225T000213Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7E5084B6F9CBDB215551CEE77ECFAE91535DA03CCB7AA188D88C320BA5C92D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/RHUsuoAYSKaAJtezwKIqDA/zh-cn_image_0000002815579812.png?HW-CC-KV=V1&HW-CC-Date=20261226T233031Z&HW-CC-Expire=31536000000&HW-CC-Sign=71495E17C3F8BAE296B13DE971933CA6EE9D29C4F4DAC1D87DFA81285E3685AB)
 
 ### 示例5（设置辅助线）
 
@@ -500,7 +500,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Y_Q4NSsOQ6WCA2ohZtyEFg/zh-cn_image_0000002812746840.png?HW-CC-KV=V1&HW-CC-Date=20261225T000213Z&HW-CC-Expire=31536000000&HW-CC-Sign=275210BF1C3C7D2C70C11E3167C5201D65D3FB3CC4F9EDF196AFF159152E376A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/IEwWIL06RJiEpRpKJY-QxQ/zh-cn_image_0000002843859555.png?HW-CC-KV=V1&HW-CC-Date=20261226T233031Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEFC9083E72EF2299647248AA9B8204FF84C1AE9D2D481C9FDE3EE03DB313132)
 
 ### 示例6（设置屏障）
 
@@ -573,7 +573,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/3tplpxcdSFKLvNLub0Qwag/zh-cn_image_0000002840746681.png?HW-CC-KV=V1&HW-CC-Date=20261225T000213Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDEF8D04BCF049533FD6FD8207954B54473022D9752CA5FB514E3100A58718B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/YeXxk1fTS9K8B5nR6ZzYNg/zh-cn_image_0000002843779575.png?HW-CC-KV=V1&HW-CC-Date=20261226T233031Z&HW-CC-Expire=31536000000&HW-CC-Sign=18B81F3DB2CE56FE7B38EC6D554F0376DFFBEC8BD3362B70DE86D82CE3B491FE)
 
 ### 示例7（设置链）
 
@@ -724,7 +724,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/KgWZzsx5Rx2EcaxlyqdIlQ/zh-cn_image_0000002840626693.png?HW-CC-KV=V1&HW-CC-Date=20261225T000213Z&HW-CC-Expire=31536000000&HW-CC-Sign=79A4807BB135F2FF5AE3629570A7C2A336D4119670B153D149E4DB441ADB54ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/ufluD_tGR-GteppjLEfqew/zh-cn_image_0000002815739784.png?HW-CC-KV=V1&HW-CC-Date=20261226T233031Z&HW-CC-Expire=31536000000&HW-CC-Sign=C33F481CBE6FB2C2FD137C9C34DC2B712DEF7500961BA1535F71D300CCAAFE4C)
 
 ### 示例8（链中设置偏移）
 
@@ -790,7 +790,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/G26NUe9BTzCHZtvLgBqqGg/zh-cn_image_0000002812586836.png?HW-CC-KV=V1&HW-CC-Date=20261225T000213Z&HW-CC-Expire=31536000000&HW-CC-Sign=769FA5CFEA3D4C63372A9187AD59F84DE7E8B7A9C938416E98C914E82D5B09D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/GkxghywrTk-jz9SQ7-Kocw/zh-cn_image_0000002815579814.png?HW-CC-KV=V1&HW-CC-Date=20261226T233031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A574BBC36E2480A15E6B21B2C6E15684D05C1B4FA4DC023AC46A5EC23700EB29)
 
 ### 示例9（设置镜像模式）
 
@@ -864,7 +864,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/cqftT_q9TyqDaVru3jxpdA/zh-cn_image_0000002812746842.png?HW-CC-KV=V1&HW-CC-Date=20261225T000213Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8BF134D08FD566BA63EBDF0940C4C9F0C6B3A467429D4DD8C820CF5DA458AF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/18sPDoFkRXKS4zrJvjum0w/zh-cn_image_0000002843859557.png?HW-CC-KV=V1&HW-CC-Date=20261226T233031Z&HW-CC-Expire=31536000000&HW-CC-Sign=50B23F960399125B3837243523EB4896A4AE70328034F7A39E8F265E6EB9E7E4)
 
 ### 示例10（设置链中节点权重）
 
@@ -933,4 +933,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/A40zRLN3QimNBCTwq2cuZg/zh-cn_image_0000002840746683.png?HW-CC-KV=V1&HW-CC-Date=20261225T000213Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0C363F737FFE786F379AEA3A7CF7659CD65DE13D7D033F56818B0A8CF1CE1C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/oMytN5wrS0WCfmdi7WxzJA/zh-cn_image_0000002843779577.png?HW-CC-KV=V1&HW-CC-Date=20261226T233031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A04AC05FA3384D227A4DA8DC5D432872187C858EAC915623876C8D3CCD38826D)

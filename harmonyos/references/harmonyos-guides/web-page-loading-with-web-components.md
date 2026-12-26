@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-page-load
 title: 使用Web组件加载页面
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页加载与浏览记录 > 使用Web组件加载页面
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:32+08:00
+scraped_at: 2026-12-27T07:27:57+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:154799d6b8e92a4cd01757f20128e1d40b183a6653780173acf1dfafe4389df5
+content_hash: sha256:e0cf41e5e19ca0bef27fd73898bb8204f8c8d63fdea6201a424032d285ef963d
 ---
 
 页面加载是Web组件的基本功能。根据页面加载数据来源可以分为三种常用场景，包括加载网络页面、加载本地页面、加载HTML格式的富文本数据。
@@ -72,7 +72,7 @@ struct WebComponent {
 
   **图1** 资源文件路径
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/yX9TU_OMSQKV9lrI29wxdg/zh-cn_image_0000002812585154.png?HW-CC-KV=V1&HW-CC-Date=20261224T235931Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1242D936C0B1F8A92317D020FBBC577A0A156FAA6EB95C9D64847DB5A455124)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/2TXtS90bTx-D_KgdLzt1rQ/zh-cn_image_0000002843777897.png?HW-CC-KV=V1&HW-CC-Date=20261226T232756Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C084C2AA300A66CAC41F2B675E652FA0FDA63211A565A4C4C7BD3F034494E89)
 * 应用侧代码。
 
   ```typescript

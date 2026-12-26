@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-c
 title: image
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Lite） > 基础组件 > image
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:39+08:00
+scraped_at: 2026-12-27T07:30:51+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:54891812e430df416a4e63eba7259fe8c789aaf2ae00c73d1fab8d41c2c25c7b
+content_hash: sha256:22c9568afdc6700f3f277695229fab449f7e5d5e1a5cbfb2a9cb62ef434b9ce1
 ---
 
 图片组件，用来渲染展示图片。
@@ -75,4 +75,4 @@ content_hash: sha256:54891812e430df416a4e63eba7259fe8c789aaf2ae00c73d1fab8d41c2c
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/BLBA0J95SQeIUSfKZLkN2g/zh-cn_image_0000002812747714.png?HW-CC-KV=V1&HW-CC-Date=20261225T000239Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B893D860E49CEAC8EBFD70C51691F10462C3026414BF823F7E72C2206BC34E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/UaoZjjUbSNWX0hhMGVXGKw/zh-cn_image_0000002843860421.png?HW-CC-KV=V1&HW-CC-Date=20261226T233050Z&HW-CC-Expire=31536000000&HW-CC-Sign=95D55D35295236F6F875B0E21D968FBCBE839364B492626C998E732410881415)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.security.cryptoFramework (加解密算法库框架)"
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > ArkTS API > @ohos.security.cryptoFramework (加解密算法库框架)
 category: harmonyos-references
-scraped_at: 2026-12-19T07:32:09+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:3a94b5a65b73386fb2971ea47383cc9a08b117d936d1a356948ffd9b03dc460c
+scraped_at: 2026-12-27T07:31:29+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:3e10655051ff42b4ce692c7f33661192c4c65fd4336524d4f5df463cc8a4e201
 ---
 
 提供统一的密码算法库加解密接口，以屏蔽底层硬件和算法库。
@@ -105,7 +105,7 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
 
 ## GcmParamsSpec
 
-加解密参数[ParamsSpec](js-apis-cryptoframework.md#paramsspec)的子类，封装使用GCM AEAD模式进行加密或解密的参数，需要IV、AAD和认证标签。它是[ParamsSpec](js-apis-cryptoframework.md#paramsspec)的子类，用于在对称加解密时作为[init()](js-apis-cryptoframework.md#init-1)方法的参数。
+加解密参数[ParamsSpec](js-apis-cryptoframework.md#paramsspec)的子类，封装使用GCM AEAD模式进行加密或解密的参数，需要IV、AAD和认证标签，用于在对称加解密时作为[init()](js-apis-cryptoframework.md#init-1)方法的参数。
 
 适用于GCM模式。
 
@@ -129,7 +129,7 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
 
 ## CcmParamsSpec
 
-加解密参数[ParamsSpec](js-apis-cryptoframework.md#paramsspec)的子类，封装使用CCM AEAD模式进行加密或解密的参数，需要IV、AAD和认证标签。它是[ParamsSpec](js-apis-cryptoframework.md#paramsspec)的子类，用于在对称加解密时作为[init()](js-apis-cryptoframework.md#init-1)方法的参数。
+加解密参数[ParamsSpec](js-apis-cryptoframework.md#paramsspec)的子类，封装使用CCM AEAD模式进行加密或解密的参数，需要IV、AAD和认证标签，用于在对称加解密时作为[init()](js-apis-cryptoframework.md#init-1)方法的参数。
 
 适用于CCM模式。
 
@@ -152,9 +152,9 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
 
 ## Poly1305ParamsSpec22+
 
-加解密参数[ParamsSpec](js-apis-cryptoframework.md#paramsspec)的子类，封装使用ChaCha20-Poly1305 AEAD模式进行加密或解密的参数，需要nonce、AAD和认证标签。它是[ParamsSpec](js-apis-cryptoframework.md#paramsspec)的子类，用于在对称加解密时作为[init()](js-apis-cryptoframework.md#init-1)方法的参数。
+加解密参数[ParamsSpec](js-apis-cryptoframework.md#paramsspec)的子类，封装使用ChaCha20-Poly1305 AEAD模式进行加密或解密的参数，需要nonce、AAD和认证标签，用于在对称加解密时作为[init()](js-apis-cryptoframework.md#init-1)方法的参数。
 
-适用于[ChaCha20算法](../harmonyos-guides/crypto-encryption-decryption.md#chacha20)Poly1305模式。
+适用于[ChaCha20算法](../harmonyos-guides/crypto-encryption-decryption.md#chacha20)的Poly1305模式。
 
 **元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
@@ -816,7 +816,7 @@ password是原始密码。如果使用string类型，需直接传入用于密钥
 
 **说明** 
 
-key指的是用户输入的最初的密钥材料。根据模式的不同info与salt可以传空，但是不可不传。
+key指的是用户输入的最初的密钥材料。根据模式的不同，info与salt可以传空，但必须传入。
 
 例如：EXTRACT\_AND\_EXPAND模式需要输入全部的值，EXTRACT\_ONLY模式info可以为空，在构建HKDFSpec的时候，info传入null值。
 
@@ -1183,7 +1183,7 @@ function genEccCommonSpec(): cryptoFramework.ECCCommonParamsSpec {
     fieldType: 'Fp',
     p: BigInt('0xffffffffffffffffffffffffffffffff000000000000000000000001')
   }
-  let G: cryptoFramework.Point = {
+  let basePoint: cryptoFramework.Point = {
     x: BigInt('0xb70e0cbd6bb4bf7f321390b94a03c1d356c21122343280d6115c1d21'),
     y: BigInt('0xbd376388b5f723fb4c22dfe6cd4375a05a07476444d5819985007e34')
   }
@@ -1193,7 +1193,7 @@ function genEccCommonSpec(): cryptoFramework.ECCCommonParamsSpec {
     field: fieldFp,
     a: BigInt('0xfffffffffffffffffffffffffffffffefffffffffffffffffffffffe'),
     b: BigInt('0xb4050a850c04b3abf54132565044b0b7d7bfd8ba270b39432355ffb4'),
-    g: G,
+    g: basePoint,
     n: BigInt('0xffffffffffffffffffffffffffff16a2e0b8f03e13dd29455c5c2a3d'),
     h: 1
   }
@@ -1537,7 +1537,7 @@ function genEccCommonSpec(): cryptoFramework.ECCCommonParamsSpec {
     fieldType: 'Fp',
     p: BigInt('0xffffffffffffffffffffffffffffffff000000000000000000000001')
   }
-  let G: cryptoFramework.Point = {
+  let basePoint: cryptoFramework.Point = {
     x: BigInt('0xb70e0cbd6bb4bf7f321390b94a03c1d356c21122343280d6115c1d21'),
     y: BigInt('0xbd376388b5f723fb4c22dfe6cd4375a05a07476444d5819985007e34')
   }
@@ -1547,7 +1547,7 @@ function genEccCommonSpec(): cryptoFramework.ECCCommonParamsSpec {
     field: fieldFp,
     a: BigInt('0xfffffffffffffffffffffffffffffffefffffffffffffffffffffffe'),
     b: BigInt('0xb4050a850c04b3abf54132565044b0b7d7bfd8ba270b39432355ffb4'),
-    g: G,
+    g: basePoint,
     n: BigInt('0xffffffffffffffffffffffffffff16a2e0b8f03e13dd29455c5c2a3d'),
     h: 1
   }
@@ -1807,10 +1807,10 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { buffer } from '@kit.ArkTS';
 import { BusinessError } from '@kit.BasicServicesKit';
 
-function compareUint8Array(a: Uint8Array, b: Uint8Array): boolean {
-  let buf1 = buffer.from(a);
-  let buf2 = buffer.from(b);
-  if (buf1.compare(buf2, 0, b.length, 0, a.length) == 0) {
+function compareUint8Array(firstArray: Uint8Array, secondArray: Uint8Array): boolean {
+  let buf1 = buffer.from(firstArray);
+  let buf2 = buffer.from(secondArray);
+  if (buf1.compare(buf2, 0, secondArray.length, 0, firstArray.length) == 0) {
     return true;
   } else {
     return false;
@@ -1846,7 +1846,7 @@ async function generateAsyKey() {
       69, 232, 10, 56, 232, 63, 59, 148, 254, 101, 63, 146, 66, 96, 25, 31, 37, 154, 77, 145, 201, 213, 122, 245, 90,
       251, 219, 42, 131, 248, 148, 151
   ])
-  let expectPkdata =
+  let expectPkData =
     new Uint8Array([48, 129, 159, 48, 13, 6, 9, 42, 134, 72, 134, 247, 13, 1, 1, 1, 5, 0, 3, 129, 141, 0, 48, 129, 137,
       2, 129, 129, 0, 199, 32, 218, 8, 4, 63, 103, 229, 64, 128, 83, 31, 23, 156, 30, 168, 101, 22, 80, 100, 197, 243,
       217, 60, 127, 110, 127, 242, 8, 251, 87, 127, 235, 38, 226, 149, 149, 108, 54, 202, 53, 1, 21, 91, 118, 246, 97,
@@ -1860,10 +1860,10 @@ async function generateAsyKey() {
   try {
     let keyPair = rsaGenerator.convertKeySync(null, skDataBlob);
     let priKey = keyPair.priKey;
-    let pubkey = await priKey.getPubKey();
-    let pkBlob = pubkey.getEncoded();
+    let pubKey = await priKey.getPubKey();
+    let pkBlob = pubKey.getEncoded();
     console.info('pk1 bin data ' + pkBlob.data);
-    let ret: boolean = compareUint8Array(pkBlob.data, expectPkdata);
+    let ret: boolean = compareUint8Array(pkBlob.data, expectPkData);
     console.info('result = ' + ret);
   } catch (err) {
     let e: BusinessError = err as BusinessError;
@@ -1905,10 +1905,10 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { buffer } from '@kit.ArkTS';
 import { BusinessError } from '@kit.BasicServicesKit';
 
-function compareUint8Array(a: Uint8Array, b: Uint8Array): boolean {
-  let buf1 = buffer.from(a);
-  let buf2 = buffer.from(b);
-  if (buf1.compare(buf2, 0, b.length, 0, a.length) == 0) {
+function compareUint8Array(firstArray: Uint8Array, secondArray: Uint8Array): boolean {
+  let buf1 = buffer.from(firstArray);
+  let buf2 = buffer.from(secondArray);
+  if (buf1.compare(buf2, 0, secondArray.length, 0, firstArray.length) == 0) {
     return true;
   } else {
     return false;
@@ -1944,7 +1944,7 @@ function generateAsyKey() {
       69, 232, 10, 56, 232, 63, 59, 148, 254, 101, 63, 146, 66, 96, 25, 31, 37, 154, 77, 145, 201, 213, 122, 245, 90,
       251, 219, 42, 131, 248, 148, 151
     ])
-  let expectPkdata =
+  let expectPkData =
     new Uint8Array([48, 129, 159, 48, 13, 6, 9, 42, 134, 72, 134, 247, 13, 1, 1, 1, 5, 0, 3, 129, 141, 0, 48, 129, 137,
       2, 129, 129, 0, 199, 32, 218, 8, 4, 63, 103, 229, 64, 128, 83, 31, 23, 156, 30, 168, 101, 22, 80, 100, 197, 243,
       217, 60, 127, 110, 127, 242, 8, 251, 87, 127, 235, 38, 226, 149, 149, 108, 54, 202, 53, 1, 21, 91, 118, 246, 97,
@@ -1958,10 +1958,10 @@ function generateAsyKey() {
   try {
     let keyPair = rsaGenerator.convertKeySync(null, skDataBlob);
     let priKey = keyPair.priKey;
-    let pubkey = priKey.getPubKeySync();
-    let pkBlob = pubkey.getEncoded();
+    let pubKey = priKey.getPubKeySync();
+    let pkBlob = pubKey.getEncoded();
     console.info('pk1 bin data' + pkBlob.data);
-    let ret: boolean = compareUint8Array(pkBlob.data, expectPkdata);
+    let ret: boolean = compareUint8Array(pkBlob.data, expectPkData);
     console.info('result = ' + ret);
   } catch (err) {
     let e: BusinessError = err as BusinessError;
@@ -2231,6 +2231,10 @@ generateSymKey(): Promise<SymKey>
 获取该对称密钥生成器随机生成的密钥。使用Promise异步回调。
 
 目前使用OpenSSL的RAND\_priv\_bytes()作为底层能力生成随机密钥。
+
+**说明** 
+
+对于HMAC算法的对称密钥，如果在创建对称密钥生成器时指定了具体哈希算法（如"HMAC|SHA256"），则会随机生成与哈希长度一致的二进制密钥数据（如256位的密钥数据）。如果未指定具体哈希算法，如仅指定"HMAC"，则不支持随机生成对称密钥数据，可通过[convertKey()](js-apis-cryptoframework.md#convertkey-1)方式生成对称密钥数据。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -4091,7 +4095,7 @@ static genECCCommonParamsSpec(curveName: string): ECCCommonParamsSpec
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 try {
-  let ECCCommonParamsSpec = cryptoFramework.ECCKeyUtil.genECCCommonParamsSpec('NID_brainpoolP160r1');
+  let eccCommonParamsSpec = cryptoFramework.ECCKeyUtil.genECCCommonParamsSpec('NID_brainpoolP160r1');
   console.info('genECCCommonParamsSpec result: success.');
 } catch (err) {
   let e: BusinessError = err as BusinessError;
@@ -4667,7 +4671,7 @@ update(data: DataBlob, callback: AsyncCallback<DataBlob>): void
 
 **说明** 
 
-1. 在进行对称加解密操作时，如果开发者对各个分组模式不够熟悉，建议对每次update和doFinal的结果进行判断，确保其不为null，并在结果不为null时取出数据进行拼接，形成完整的密文或明文。这是因选择的分组模式等各项规格可能对update和doFinal的结果产生影响。
+1. 在进行对称加解密操作时，如果开发者对各个分组模式不够熟悉，建议对每次update和doFinal的结果进行判断，确保其不为null，并在结果不为null时取出数据进行拼接，形成完整的密文或明文。这是因为选择的分组模式等各项规格可能对update和doFinal的结果产生影响。
 
    例如，对于ECB和CBC模式，不论update传入的数据是否为分组长度的整数倍，都会以分组为单位进行加解密，并输出本次update新产生的加解密分组结果。
 
@@ -5213,7 +5217,7 @@ async function cipherBySync() {
     let symKeyGenerator = cryptoFramework.createSymKeyGenerator('AES128');
     let cipher = cryptoFramework.createCipher('AES128|GCM|PKCS7');
     let symKey = await symKeyGenerator.generateSymKey();
-    await cipher.init(cryptoFramework.CryptoMode.ENCRYPT_MODE, symKey, gcmParams);
+    cipher.initSync(cryptoFramework.CryptoMode.ENCRYPT_MODE, symKey, gcmParams);
     let message = 'This is a test';
     let plainText: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from(message, 'utf-8').buffer) };
     let encryptUpdate = cipher.updateSync(plainText);
@@ -5230,7 +5234,7 @@ async function cipherBySync() {
 
 setCipherSpec(itemType: CipherSpecItem, itemValue: Uint8Array): void
 
-设置加解密参数。常用的加解密参数直接通过[createCipher()](js-apis-cryptoframework.md#cryptoframeworkcreatecipher) 来指定，剩余参数通过本接口指定。当前只支持RSA算法。
+设置加解密参数。常用的加解密参数通过[createCipher()](js-apis-cryptoframework.md#cryptoframeworkcreatecipher)指定，剩余参数通过本接口指定。当前只支持RSA算法。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -5348,7 +5352,7 @@ createSign(algName: string): Sign
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| algName | string | 是 | 指定签名算法：RSA、ECC、DSA、SM210+、Ed2551911+和ML-DSA26.0.0+。使用RSA PKCS #1模式时需设置摘要；使用RSA PSS模式时需设置摘要和掩码摘要。签名时，通过设置OnlySign参数可传入数据摘要仅作签名。  支持的规格详见[签名验签规格](../harmonyos-guides/crypto-sign-sig-verify-overview.md)。 |
+| algName | string | 是 | 指定签名算法：RSA、ECC、DSA、SM210+、Ed2551911+和ML-DSA（起始版本：26.0.0）。使用RSA PKCS #1模式时需设置摘要；使用RSA PSS模式时需设置摘要和掩码摘要。签名时，通过设置OnlySign参数可传入数据摘要仅作签名。  支持的规格详见[签名验签规格](../harmonyos-guides/crypto-sign-sig-verify-overview.md)。 |
 
 **返回值**：
 
@@ -6263,7 +6267,7 @@ createVerify(algName: string): Verify
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| algName | string | 是 | 指定验签算法：RSA、ECC、DSA、SM210+、Ed2551911+和ML-DSA26.0.0+。使用RSA PKCS #1模式时需设置摘要；使用RSA PSS模式时需设置摘要和掩码摘要。使用RSA算法验签时，设置Recover参数可支持验签恢复。  支持的规格详见[签名验签规格](../harmonyos-guides/crypto-sign-sig-verify-overview.md)。 |
+| algName | string | 是 | 指定验签算法：RSA、ECC、DSA、SM210+、Ed2551911+和ML-DSA（起始版本：26.0.0）。使用RSA PKCS #1模式时需设置摘要；使用RSA PSS模式时需设置摘要和掩码摘要。使用RSA算法验签时，设置Recover参数可支持验签恢复。  支持的规格详见[签名验签规格](../harmonyos-guides/crypto-sign-sig-verify-overview.md)。 |
 
 **返回值**：
 
@@ -7149,7 +7153,7 @@ recoverSync(signatureData: DataBlob): DataBlob | null
 
 setVerifySpec(itemType: SignSpecItem, itemValue: number): void
 
-设置验签参数。常用的验签参数直接通过[createVerify()](js-apis-cryptoframework.md#cryptoframeworkcreateverify) 来指定，剩余参数通过本接口指定。
+设置验签参数。常用的验签参数通过[createVerify()](js-apis-cryptoframework.md#cryptoframeworkcreateverify)指定，剩余参数通过本接口指定。
 
 支持RSA算法和SM2算法，从API版本11开始，支持SM2算法设置验签参数。
 
@@ -7185,7 +7189,7 @@ setVerifySpec(itemType: SignSpecItem, itemValue: number): void
 
 setVerifySpec(itemType: SignSpecItem, itemValue: number | Uint8Array): void
 
-设置验签参数。常用的验签参数直接通过[createVerify()](js-apis-cryptoframework.md#cryptoframeworkcreateverify) 来指定，剩余参数通过本接口指定。
+设置验签参数。常用的验签参数通过[createVerify()](js-apis-cryptoframework.md#cryptoframeworkcreateverify)指定，剩余参数通过本接口指定。
 
 支持RSA算法和SM2算法，从API版本11开始，支持SM2算法设置验签参数。
 
@@ -7363,7 +7367,7 @@ createKeyAgreement(algName: string): KeyAgreement
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| algName | string | 是 | 指定密钥协商算法：目前仅支持ECDH，从API版本11开始，增加支持X25519和DH。  支持的规格详见[密钥协商规格](../harmonyos-guides/crypto-key-agreement-overview.md)。 |
+| algName | string | 是 | 指定密钥协商算法：支持ECDH密钥协商（字符串参数如"ECC256"等），自API版本11起还支持基于Curve25519的X25519密钥协商（字符串参数"X25519"）以及DH密钥协商（字符串参数如"DH\_modp1536"、"DH"等）。  支持的规格详见[密钥协商规格](../harmonyos-guides/crypto-key-agreement-overview.md)。 |
 
 **返回值**：
 
@@ -7927,7 +7931,7 @@ JS示例：
 ```js
 import cryptoFramework from '@ohos.security.cryptoFramework';
 
-function StringToUint8Array(str) {
+function stringToUint8Array(str) {
     let arr = [];
     for (let i = 0, j = str.length; i < j; ++i) {
         arr.push(str.charCodeAt(i));
@@ -7935,27 +7939,25 @@ function StringToUint8Array(str) {
     return new Uint8Array(arr);
 }
 
-let plainText = "123456";
+let plainText = '123456';
 
 function mdTest() {
-    let inData = StringToUint8Array(plainText);
+    let inData = stringToUint8Array(plainText);
     let md = cryptoFramework.createMd('SHA256');
     console.info('createMd ' + typeof md);
 
     md.update({data: inData}, function (finishErr) {
         if (finishErr) {
-            console.error('Digest update failed. Code: ' + finishErr.code + " : " + finishErr.message);
-        } else {
-            console.info('Digest update successfully.');
+            console.error(`Digest update failed. Code: ${finishErr.code}, message: ${finishErr.message}`);
+            return;
         }
-    })
-
-    md.digest(function (finishErr, digestOutput){
-        if (finishErr) {
-            console.error('Digest failed. Code: ' + finishErr.code + " : " + finishErr.message);
-        } else {
-            console.info('Digest successfully:' + digestOutput);
-        }
+        md.digest(function (finishErr, digestOutput) {
+            if (finishErr) {
+                console.error(`Digest failed. Code: ${finishErr.code}, message: ${finishErr.message}`);
+            } else {
+                console.info('Digest successfully:' + digestOutput);
+            }
+        })
     })
 }
 
@@ -8063,7 +8065,7 @@ JS示例：
 ```js
 import cryptoFramework from '@ohos.security.cryptoFramework';
 
-function StringToUint8Array(str) {
+function stringToUint8Array(str) {
     let arr = [];
     for (let i = 0, j = str.length; i < j; ++i) {
         arr.push(str.charCodeAt(i));
@@ -8076,7 +8078,7 @@ function mdTestSync() {
     let message = 'mdTestMessage';
     try {
         let md = cryptoFramework.createMd(mdAlgName);
-        md.updateSync({ data: StringToUint8Array(message) });
+        md.updateSync({ data: stringToUint8Array(message) });
         let mdResult = md.digestSync();
         console.info('Digest successfully. result:' + mdResult.data);
         let mdLen = md.getMdLength();
@@ -8471,7 +8473,7 @@ HMAC算法多次调用updateSync更新的代码示例详见[消息认证码计�
 
 doFinal(callback: AsyncCallback<DataBlob>): void
 
-完成MAC计算并获取MAC计算结果。使用callback异步回调。
+完成MAC计算并获取结果。使用callback异步回调。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -8540,7 +8542,7 @@ function hmacByCallback() {
 
 doFinal(): Promise<DataBlob>
 
-完成MAC计算并获取MAC计算结果。使用Promise异步回调。
+完成MAC计算并获取结果。使用Promise异步回调。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -8595,7 +8597,7 @@ async function hmacByPromise() {
 
 doFinalSync(): DataBlob
 
-通过同步方式完成MAC计算并获取MAC计算结果。
+通过同步方式完成MAC计算并获取结果。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -8929,7 +8931,7 @@ function randTest() {
 
     rand.generateRandom(12, function (finishErr, randData) {
         if (finishErr) {
-            console.error('GenerateRandom failed. Code:' + finishErr.code + ' : ' + finishErr.message);
+            console.error(`GenerateRandom failed. Code: ${finishErr.code}, message: ${finishErr.message}`);
         } else {
             console.info('GenerateRandom successfully: ' + randData);
         }

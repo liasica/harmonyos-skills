@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/js-framework-
 title: HML语法参考
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 框架说明 > 语法 > HML语法参考
 category: harmonyos-guides
-scraped_at: 2026-12-25T07:59:27+08:00
+scraped_at: 2026-12-27T07:27:52+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:4d966d3f7a5130e6da1817931fc49cc81dda7c3d18121b54f79a4057ffb3e5ad
+content_hash: sha256:01939668ed574909bcd39fd1c5a76868651def81ddb29cd672126c9e0de57ea8
 ---
 
 HML是一套类HTML的标记语言，通过组件，事件构建出页面的内容。页面具备数据绑定、事件绑定、列表渲染、条件渲染和逻辑控制等高级能力。
@@ -55,7 +55,7 @@ export default {
 * 针对数组内的数据修改，请使用splice方法生效数据绑定变更。
 * hml文件中的js表达式不支持ES6语法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/F9HEjCStTGKngAjAGjI96w/zh-cn_image_0000002812584994.png?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=69EE51F5EFAA92596BE824966DB599C89A6DD22BCDE0DC9274D678C9E6AAA7DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/lRJgOi80SYmbnYIdQWlb3Q/zh-cn_image_0000002843777737.png?HW-CC-KV=V1&HW-CC-Date=20261226T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C835A4198C4A1FC2176C8513C63A4AF1A81E00B629C79105BF55D584F197028)
 
 ## 普通事件绑定
 
@@ -133,7 +133,7 @@ export default {
   }
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Zmu0Vk3QTzuUDaEX9htf2g/zh-cn_image_0000002812744996.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E1A9F896C1FB879B447878D807D230E66B338DC8EF62FAD9E28F2520021E2C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/UigSEJPyTVaXc5pa_ssVcw/zh-cn_image_0000002815737948.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=4954658627EF9D8E72EDE1F11750901261FE55AB9628C0267E9BFC86DFA1D9B1)
 
 ## 冒泡事件绑定5+
 
@@ -264,7 +264,7 @@ tid属性主要用来加速for循环的重渲染，旨在列表中的数据有�
 * 数组中被tid指定的属性要保证唯一性，如果不是则会造成性能损耗。比如，示例中只有id和name可以作为tid字段，因为它们属于唯一字段。
 * tid不支持表达式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/QdeIXdQcSBmr4qHnJY9Cdw/zh-cn_image_0000002840744841.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DAA14E3608BDBE18E8BE37F0808DE3785ACAAA4698F05955A89425D6EFAC677)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/pycnyErbS66Yqqcp-qGRFA/zh-cn_image_0000002815577978.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDBC9C599E4AF75E1C346A0C5C6CD6483BAC35DBE82497BCA58B90ABBD63678D)
 
 ## 条件渲染
 
@@ -310,7 +310,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/lji5Ra7uRdy-JUUYzjh5Yw/zh-cn_image_0000002840624849.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=27A899DF5DA7D6B19EB9038F8D033EC5CBC688CFF9A489F45041ED9097C6A5AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/1D-gHkAvSwGrSc1Km4jtCA/zh-cn_image_0000002843857721.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=870610DE7CB4BF3A8D3B98CB223C711EAE43A57BC587F7B82C2581F1324F16C4)
 
 优化渲染：show方法。当show为true时，节点正常渲染；当为false时，仅仅设置display样式为none。
 
@@ -351,7 +351,7 @@ export default {
 
 禁止在同一个元素上同时设置for和if属性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/NRCKH27jQYuiWQomrkyzqw/zh-cn_image_0000002812584996.gif?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=06A5DE7F6D8F5011909FBB3362B68B8C36D33733EEFC5EA3249ACDE44A937DF0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/sUGZ2fjgRmyLSn5odl1dYw/zh-cn_image_0000002843777739.gif?HW-CC-KV=V1&HW-CC-Date=20261226T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6504D3C8364CA26C4533C94D37EF1164354B68F6F8EFDF2D60655D1130D079B)
 
 ## 逻辑控制块
 
@@ -385,7 +385,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/7c7DF5NnSW--bWZIj_-T2A/zh-cn_image_0000002812744998.png?HW-CC-KV=V1&HW-CC-Date=20261224T235927Z&HW-CC-Expire=31536000000&HW-CC-Sign=D72FEB316142417EC32E1C35F037A835827FCD28F631D0884D0D59AA527798D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/bDAoZdExRxie58-TqcwgNg/zh-cn_image_0000002815737950.png?HW-CC-KV=V1&HW-CC-Date=20261226T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=47FF21CF30DC9E4DA4871B85703B0ECBCDE2442FD53B41109BE25B7D0EF58DAF)
 
 ## 模板引用
 

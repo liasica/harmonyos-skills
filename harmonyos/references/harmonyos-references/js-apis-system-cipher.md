@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@system.cipher (加密算法)"
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > ArkTS API > 已停止维护的接口 > @system.cipher (加密算法)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:41+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:c069bed2bf06b800d3684c3801555c21b381e5f352062821914225ba1d6af501
+scraped_at: 2026-12-27T07:31:27+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:d1ca591b614cec77bde6bb5abbfc79ae968284df6c175bc6b4f4e7397ce2d448
 ---
 
 **说明** 
@@ -56,11 +56,11 @@ import cipher from '@system.cipher';
 | --- | --- | --- | --- | --- |
 | action | string | 否 | 否 | 加解密操作类型，可选项有：  1. encrypt 加密；  2. decrypt 解密。 |
 | text | string | 否 | 否 | 待加密或解密的文本内容。待加密的文本内容应该是一段普通文本。待解密的文本内容应该是经过Base64编码的一段二进制值。Base64编码使用默认风格。 |
-| key | string | 否 | 否 | 加密或解密使用到的密钥，经过Base64编码后生成的字符串。 |
+| key | string | 否 | 否 | 加密或解密使用的密钥，经过Base64编码后生成的字符串。 |
 | transformation | string | 否 | 是 | AES算法的加密模式和填充项，默认AES/CBC/PKCS5Padding。 |
 | iv | string | 否 | 是 | AES加解密的初始向量，经过Base64编码后的字符串，默认值为key值。 |
-| ivOffset | string | 否 | 是 | AES加解密的初始向量偏移，默认值0，仅支持0。 |
-| ivLen | string | 否 | 是 | AES加解密的初始向量字节长度，当前为预留字段，默认值16，仅支持16。 |
+| ivOffset | string | 否 | 是 | AES加解密的初始向量偏移，默认值为'0'，仅支持'0'。 |
+| ivLen | string | 否 | 是 | AES加解密的初始向量字节长度，当前为预留字段，默认值为'16'，仅支持'16'。 |
 | success | (data: [CipherResponse](js-apis-system-cipher.md#cipherresponse)) => void | 否 | 是 | 接口调用成功的回调函数。 |
 | fail | (data: string, code: number) => void | 否 | 是 | 接口调用失败的回调函数。 |
 | complete | () => void | 否 | 是 | 接口调用结束的回调函数。 |
@@ -69,7 +69,7 @@ import cipher from '@system.cipher';
 
 rsa(options: CipherRsaOptions): void
 
-RSA 算法加解密。
+使用RSA对数据进行加密或解密。
 
 **系统能力：** SystemCapability.Security.Cipher
 
@@ -146,7 +146,7 @@ export default {
 
 aes(options: CipherAesOptions): void
 
-AES 算法加解密。
+使用AES对数据进行加密或解密。
 
 **系统能力：** SystemCapability.Security.Cipher
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bisheng-compi
 title: 毕昇编译器
 breadcrumb: 指南 > NDK开发 > 构建NDK工程 > 毕昇编译器
 category: harmonyos-guides
-scraped_at: 2026-12-25T08:00:51+08:00
+scraped_at: 2026-12-27T07:29:18+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:3ef4b518dd920f2edca9d48c7090847516c15ba19b222f3c929a8118d22bf26c
+content_hash: sha256:b24fdbc2161ff7775799af9c37971a649b266a3f68f741f634a626f07627af68
 ---
 
 ## 毕昇编译器简介
@@ -32,13 +32,13 @@ content_hash: sha256:3ef4b518dd920f2edca9d48c7090847516c15ba19b222f3c929a8118d22
 
 针对循环相关的编译优化，毕昇编译器在场景识别、结构变换等方面做了改进和增强。例如在社区LLVM已有的Loop Distribution优化上，毕昇编译器相比开源LLVM编译器，能额外识别出循环内不同代码块间的数据依赖关系以及不同代码块运行的迭代次数差别，从而能对更多的循环进行Loop Distribution优化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/a6Ua8GTZRL2JbnTzWmB57w/zh-cn_image_0000002812746522.png?HW-CC-KV=V1&HW-CC-Date=20261225T000051Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC62760EACCDD653AE7B51777AFFECCFEABD3B1CA188989BBEAB0EF8ED3E412D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/UZ0Gl1m7QaS0uHG4U0SqHQ/zh-cn_image_0000002843859241.png?HW-CC-KV=V1&HW-CC-Date=20261226T232918Z&HW-CC-Expire=31536000000&HW-CC-Sign=011782D7945D35601045A4EC66D906BE9C01D03B630615DF2862DCAAF636BC15)
 
 * **毕昇编译器矢量化优化增强示例**
 
 毕昇编译器在矢量化优化方面，相比开源LLVM编译器，不仅能将更多的循环做矢量化转换，还在矢量化指令选择上更高效。例如下面示例中，开源LLVM编译器虽然做了矢量化，但使用了5条矢量指令；而毕昇编译器只需要使用2条矢量指令，最终产生的二进制效率更优。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/TK9Nm3JuQ9K639-vbRntsg/zh-cn_image_0000002840746363.png?HW-CC-KV=V1&HW-CC-Date=20261225T000051Z&HW-CC-Expire=31536000000&HW-CC-Sign=A413D01E9F1D6F3F2C0C644F4EF930E04EF524232DCB4E41589A535DCECEF160)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/EMZBX1WHQuOQJ3Z5joQ33w/zh-cn_image_0000002843779261.png?HW-CC-KV=V1&HW-CC-Date=20261226T232918Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B585E8F9FD4CBF14244C6AD8C6B2E663F0AD1212D0DEA3DF18E98EA372DA4E8)
 
 ## 毕昇编译器使用指导
 
@@ -46,11 +46,11 @@ content_hash: sha256:3ef4b518dd920f2edca9d48c7090847516c15ba19b222f3c929a8118d22
 
 * 开发者获取或在线升级到DevEco Studio 5.1.1 Release及之后的版本，新建C/C++工程默认使用毕昇编译器，打开C/C++老工程有弹窗提示，点击**Try Now**可以切换使用毕昇编译器，构建HarmonyOS工程的C/C++代码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/zdCeba2jTjColoN_BwxT3g/zh-cn_image_0000002840626373.png?HW-CC-KV=V1&HW-CC-Date=20261225T000051Z&HW-CC-Expire=31536000000&HW-CC-Sign=03E1B12D8D0B9154065FC8BFA70615AA91B73C4FEFAAA0B7C16D36493518F290)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/m6LFVwEgT3evWKQ3BGlIUw/zh-cn_image_0000002815739470.png?HW-CC-KV=V1&HW-CC-Date=20261226T232918Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3C34A5CD5B532A4FAD032440A0FFA8597328C7BAD14C3248A655C821F6C0910)
 
 * 开发者获取DevEco Studio 5.1.1 Beta及之前的版本，默认使用的还是开源LLVM编译器，需要在HarmonyOS应用的工程级build-profile.json5中简单配置即可使用毕昇编译器：在runtimeOS为HarmonyOS时，设置nativeCompiler为BiSheng，即可使用毕昇编译器构建HarmonyOS工程的C/C++代码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/3MQLJaS4SmuuXim_RGI-7w/zh-cn_image_0000002812586518.png?HW-CC-KV=V1&HW-CC-Date=20261225T000051Z&HW-CC-Expire=31536000000&HW-CC-Sign=02821E3A526C23768C2BAAA88F500C9A1EC8BB86984AE23ED4C31E87C9F94EC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/5EVk0GtgS5-UhNhq2YyJ8Q/zh-cn_image_0000002815579500.png?HW-CC-KV=V1&HW-CC-Date=20261226T232918Z&HW-CC-Expire=31536000000&HW-CC-Sign=B47443721B5D0F99E140621EB4AA8CDC26E71BCCBD8B3ABD0F0DB51899B2F9B3)
 
 此外，当开发者自己单独配置流水线切换毕昇编译器时，可能会遇到“找不到头文件”错误，此时添加sysroot路径选项即可解决（xxx为SDK的路径）：
 
@@ -66,7 +66,7 @@ content_hash: sha256:3ef4b518dd920f2edca9d48c7090847516c15ba19b222f3c929a8118d22
 
 在DevEco Studio安装目录下的sdk/default中，有hms和HarmonyOS两个文件夹：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/xS5XIo12QxScn94fg10r3Q/zh-cn_image_0000002812746524.png?HW-CC-KV=V1&HW-CC-Date=20261225T000051Z&HW-CC-Expire=31536000000&HW-CC-Sign=919627D5EDBA4EABC6FE3280192304C9397257C47B273E3437D6A84F846514C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/m2qJs8o2T4maoCJFAeYpIA/zh-cn_image_0000002843859243.png?HW-CC-KV=V1&HW-CC-Date=20261226T232918Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD5D8240CB58F6B17F8C746862E34FE52B063BBA09B3354B8310290820EF31CA)
 
 毕昇编译器所在的路径为：xxx/sdk/default/hms/native/BiSheng。
 
@@ -152,7 +152,7 @@ PGO是一种自适应优化手段。它通过收集代码在实际运行过程�
 
 毕昇编译器通过信号触发文件写入操作：DSO（Dynamic Shared Object，动态共享库）在接收到特定信号时将采样信息写入文件中，并清空相应计数器。其主要流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/cgfYm3EnRcadC-Ps8bN2YQ/zh-cn_image_0000002840746365.png?HW-CC-KV=V1&HW-CC-Date=20261225T000051Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA087B08489592045EF800B3F3038649A2B12AC15A51ADC3CE9A5FAC8899DB5D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/3BoW0g2_Qke1P2Bsb8P4iQ/zh-cn_image_0000002843779263.png?HW-CC-KV=V1&HW-CC-Date=20261226T232918Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CCED7FD43A63682227C48FCBD879D3BE2FF9D7A22F268ACC6314A2DCBDE7112)
 
 这种方案能够精准地控制采样范围，解决了传统PGO依赖业务中存在的统一入口和出口，无法对某一段范围进行精准采样的痛点。
 
@@ -175,17 +175,17 @@ llvm-objdump -d xx.so  # 看反汇编是否有ldr add store代码序列
 
 编译完成后，在DevEco Studio中用debug模式推送APP包：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/woycuQ7zSNunB17nNylogw/zh-cn_image_0000002840626375.png?HW-CC-KV=V1&HW-CC-Date=20261225T000051Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C71D8B3E50AB3ED78D7004541495E2B1E18DB1D4A57CD8989585A1335E69A05)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/oNnEusyqSoaW_s1VCyvEJA/zh-cn_image_0000002815739472.png?HW-CC-KV=V1&HW-CC-Date=20261226T232918Z&HW-CC-Expire=31536000000&HW-CC-Sign=316F393A82667C4E2CE9AD0631192102445CB4159973AFE7497B0A3B20933D04)
 
 启动后会出现debug窗口，确保是Native的debug模式，未出现则需要修改DevEco Studio的Debug Type配置为Native。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/wVnWfkxCQQKBob52ybsHOw/zh-cn_image_0000002812586520.png?HW-CC-KV=V1&HW-CC-Date=20261225T000051Z&HW-CC-Expire=31536000000&HW-CC-Sign=23C69AC0B79FFEC1E2314AAF9D42B6D90E558081DC9AA113B9E2F9CA6CBB70AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/R7z0XbSoR8qzF6igi04ojA/zh-cn_image_0000002815579502.png?HW-CC-KV=V1&HW-CC-Date=20261226T232918Z&HW-CC-Expire=31536000000&HW-CC-Sign=98C5538A69BA3A498BABAE1E171777E464A974D10037CBAAC9E3283874FDB94B)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/IkrtPpZGTDuL19xBx-zIwg/zh-cn_image_0000002812746526.png?HW-CC-KV=V1&HW-CC-Date=20261225T000051Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE40E46BC953FC9F2D4E44BE2C82A36BD5FB96A4C6C8C9A46A22B554C84965E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/jNERv10LRBydTTvz0stcPA/zh-cn_image_0000002843859245.png?HW-CC-KV=V1&HW-CC-Date=20261226T232918Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C41A4FB3BAC447EAB404BE3BFEBED5058495E2E765DB2A62FB30270CA9DDCE4)
 
 启动完成后，找到native debug的lldb位置，需要在lldb中设置参数，保证业务正常运行，不会在debug模式下被一些信号影响数据采集（信号一般是程序本身发送），设置方法为：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/UIBgtZ2bQqCd1yhcy51PyQ/zh-cn_image_0000002840746367.png?HW-CC-KV=V1&HW-CC-Date=20261225T000051Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FA50BECB3F763E5BD4DF54CEF967C4CEB95ABF69504F01340D0C9D98E9EBF8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/azaHIEWmQqWIjhACACV7Uw/zh-cn_image_0000002843779265.png?HW-CC-KV=V1&HW-CC-Date=20261226T232918Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9D3EB3A1409A521FA19A20240138F8A39ED42B47A4F0C97FDE92CEA15E78057)
 
 由于程序没有设置断点，程序暂停的原因是收到了信号，可以屏蔽信号触发的暂停机制：
 
@@ -211,7 +211,7 @@ SIG\*为信号名的通配写法，表示所有信号。若要一次性屏蔽所
 
 可以在对应的目录（/data/app/el2/100/base/应用包名/files）找到default\_\*.profraw文件，每发送一次信号会生成一个文件。第一次发送采集到的数据为：应用启动到发送信号时间点的数据；第二次发送为：第一次发送信号到第二次发送信号期间的数据；以此类推。可以控制发送信号的时间，来采集我们需要场景的数据。编译器不会删除原来已存在的文件，但一次应用启动采集到的数据文件是同名的，多次生成的文件会覆盖，也可以保证采集的数据是目标场景的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/5WLp0Vx9QtCd8Hc23IQEeg/zh-cn_image_0000002840626377.png?HW-CC-KV=V1&HW-CC-Date=20261225T000051Z&HW-CC-Expire=31536000000&HW-CC-Sign=620DFEAEF7ED0216B9126D60E3AC43659D6F0E552774ED421AF4FBF10B4C8178)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/OUPt93S1Q5mfjOOf8p9fOA/zh-cn_image_0000002815739474.png?HW-CC-KV=V1&HW-CC-Date=20261226T232918Z&HW-CC-Expire=31536000000&HW-CC-Sign=79C2A2B09E287FFBC80C39974B16470629DD3970FE6E6000B5A06039EB08F7BA)
 
 用hdc将该文件从手机拷贝到电脑上，使用与clang同级目录下的llvm-profdata工具（Windows环境下为llvm-profdata.exe），执行llvm-profdata merge --output=lib.profdata default\_\*.profraw，得到lib.profdata。
 

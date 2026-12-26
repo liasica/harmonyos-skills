@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ffrt-concurre
 title: Function Flow Runtime并发队列(C)
 breadcrumb: 指南 > 系统 > 基础功能 > Function Flow Runtime Kit（任务并发调度服务） > Function Flow Runtime开发样例(C) > Function Flow Runtime并发队列(C)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:49+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:37c053165beadde3555dbd273bb33256fd54ae2932ef584dc645baefca5b3b78
+scraped_at: 2026-12-27T07:28:22+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:f93c589f92676cfdc69f7cb6d024c4d23d1ca35a6cbd69c9394e0af9903ecbdf
 ---
 
 ## 概述
@@ -105,7 +105,6 @@ int ConcurrentQueueCExec()
 {
     ffrt_queue_t bank = CreateBankSystem("Bank", BANK_CONCURRENCY);
     if (!bank) {
-        printf("create bank system failed\n");
         OH_LOG_ERROR(LOG_APP, "create bank system failed");
         return -1;
     }
@@ -135,7 +134,7 @@ int ConcurrentQueueCExec()
 
 **说明** 
 
-ffrt\_queue\_submit\_h\_f接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt\_alloc\_auto\_managed\_function\_storage\_base](ffrt-api-guideline-c.md#ffrt_alloc_auto_managed_function_storage_base)函数查看如何构造任务结构体。
+ffrt\_queue\_submit\_h\_f()接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt\_alloc\_auto\_managed\_function\_storage\_base()](ffrt-api-guideline-c.md#ffrt_alloc_auto_managed_function_storage_base)查看如何构造任务结构体。
 
 ## 接口说明
 
@@ -156,6 +155,6 @@ ffrt\_queue\_submit\_h\_f接口可以接收裸函数指针任务作为参数，�
 
 ## 约束限制
 
-1. ffrt\_queue\_attr\_t必须先调用ffrt\_queue\_attr\_init初始化后再设置/获取属性，不再使用后需要显式调用ffrt\_queue\_attr\_destroy释放资源。
-2. ffrt\_queue\_t必须在进程退出前显式调用ffrt\_queue\_destroy释放资源。
+1. ffrt\_queue\_attr\_t必须先调用ffrt\_queue\_attr\_init()初始化后再设置/获取属性，不再使用后需要显式调用ffrt\_queue\_attr\_destroy()释放资源。
+2. ffrt\_queue\_t必须在进程退出前显式调用ffrt\_queue\_destroy()释放资源。
 3. 并发队列最大并发度建议控制在合理范围内，配置过大超过Worker线程数没有意义，配置过小可能导致系统资源利用率不足。

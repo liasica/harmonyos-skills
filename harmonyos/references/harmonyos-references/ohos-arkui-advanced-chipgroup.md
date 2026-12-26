@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: ChipGroup
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > ChipGroup
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:31+08:00
+scraped_at: 2026-12-27T07:30:44+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:7e78ff78b6db00c76a48cd8cae9a1805a56e64839b8f91f4dad6b0799b9f3512
+content_hash: sha256:9ee918039642b9222851e949fa0bfc6ef238719b675c3087eb5bab76944137b1
 ---
 
 ChipGroup组件提供操作块群组能力，支持单选或多选模式，可自定义样式、图标和间距，支持选中状态管理和事件回调。适用于文件分类、资源筛选、标签选择、内容分组等多种场景，帮助开发者快速实现选择功能，提供统一的视觉和交互体验。
@@ -339,7 +339,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/6i_yqBGEScmb2-TtcE5aDA/zh-cn_image_0000002812587376.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=44CFB7FEA9707D0E6BFB0B2707B8CF129EAAB6AC7C1AA42C7FC31DCB50482347)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/yg8sR15jTn27FLCVc2JGaQ/zh-cn_image_0000002815580344.png?HW-CC-KV=V1&HW-CC-Date=20261226T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=18CCABFECCE50AB1F088F2FC54B071BB56469C53486DC5D866DEA3A73204F29A)
 
 ### 示例2（有最右侧的builder）
 
@@ -435,7 +435,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/xtcdWFqETSykRpKrlOiiWQ/zh-cn_image_0000002812747380.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=72DC0DD9340805F69BE41991899E555E2385678341A34A3F8480B96CB260F610)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/zCpwvWguRVe18NNU-_Vlgw/zh-cn_image_0000002843860087.png?HW-CC-KV=V1&HW-CC-Date=20261226T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=905D37909E8B19D463ECAC5D79E75F4DD06478DA5C04732FC50A7532139CDCC6)
 
 ### 示例3（设置Symbol类型图标）
 
@@ -535,7 +535,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/h4f8KjWiTgubnKN_x_ciiQ/zh-cn_image_0000002840747223.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=97517E8E5EF44C53C3C78F3DB753CA08A80CC3580A95FD539A0519E2D2FD5C28)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/ZNJgDZoFToW8u16mV1fE6A/zh-cn_image_0000002843780107.png?HW-CC-KV=V1&HW-CC-Date=20261226T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=0393AE32259E2052D33E799958A589151ECCA0F41A271B608D2414DCB4BE3631)
 
 ### 示例4（单选时无障碍朗读）
 
@@ -720,7 +720,7 @@ export struct ChipGroupExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Y_OwIV0dQIm3XiU8bTxqkw/zh-cn_image_0000002840627233.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A90F03F13B58016A66953BD41F3629F7A0C094D6F4537D7E9A24DA647A400571)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/mjEawGdUQcW76zqzXgwl-A/zh-cn_image_0000002815740318.png?HW-CC-KV=V1&HW-CC-Date=20261226T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DE1452E4CD67E95FB646C54227910BDC7CCF7EA844464957B756E5BB256BB3D)
 
 ### 示例5（多选时无障碍朗读）
 
@@ -874,7 +874,7 @@ export struct ChipGroupExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/OAlGH_uhT66_hyzB_jhIOw/zh-cn_image_0000002812587378.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3DDF3A725141FA6F6F35348C6C4552932FC63FC43617F20981D0CC25CE32475)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/LZhS0nG9SL2aBbRHeNSvtQ/zh-cn_image_0000002815580346.png?HW-CC-KV=V1&HW-CC-Date=20261226T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECD3B88BEA485E543527512AD26C6A12AD8C7D3BFE63D6F7BA9AC676C2ED0602)
 
 ### 示例6（设置系统材质样式）
 
@@ -962,7 +962,7 @@ struct ChipGroupMaterialExample {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/PMtRc90WQ7m6XoUSNYe7ig/zh-cn_image_0000002812747382.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B95E8A068B35228809AB2A3F4D0FF541D1301541C4E925876973AD33B42D94D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/-P9SGRfxRBqiBV195VjK3Q/zh-cn_image_0000002843860089.png?HW-CC-KV=V1&HW-CC-Date=20261226T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC070B81AD720BAC723C624FC6406DA0F491B5E19544F8971763A96BABFFFD9C)
 
 ### 示例7（设置组件选中状态的系统材质样式）
 
@@ -1056,4 +1056,4 @@ struct ChipGroupMaterialExample {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/AivQCYTwSLW3jVPE8yQF8Q/zh-cn_image_0000002840747225.png?HW-CC-KV=V1&HW-CC-Date=20261225T000230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F9390BA818C37811DD7A990BEA570F0A5EAFA34177140695C825B12663418A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/rZLIKuqxT1uhtOywl8-tWw/zh-cn_image_0000002843780109.png?HW-CC-KV=V1&HW-CC-Date=20261226T233042Z&HW-CC-Expire=31536000000&HW-CC-Sign=86D8160EC6A5A8734A244C0B0256826F422CF9B020570C1066407D93F6C70C41)

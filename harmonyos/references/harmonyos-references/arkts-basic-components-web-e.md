@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-bas
 title: Enums
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS 组件 > Web > Enums
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:21+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:c75acae68f566aaf9e946aefb85f94f8ed919ae85374501e6fa22f8d9ccc5cfb
+scraped_at: 2026-12-27T07:31:12+08:00
+doc_updated_at: 2026-12-26
+content_hash: sha256:0954b481f17c956032d8c3755a2905ba95ed1dc0e0fb313092f1e12b9e420e51
 ---
 
 **说明** 
@@ -229,7 +229,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 | 名称 | 值 | 说明 | 可申请的权限 |
 | --- | --- | --- | --- |
-| MidiSysex | TYPE\_MIDI\_SYSEX | MIDI SYSEX资源。  目前仅支持权限事件上报，MIDI设备的使用还未支持。 | 暂不支持申请使用MIDI(Musical Instrument Digital Interface)设备相关权限。 |
+| MidiSysex | TYPE\_MIDI\_SYSEX | MIDI SYSEX资源。  目前仅支持权限事件上报，MIDI设备的使用还未支持。 | 暂不支持申请使用MIDI（Musical Instrument Digital Interface）设备相关权限。 |
 | VIDEO\_CAPTURE10+ | TYPE\_VIDEO\_CAPTURE | 视频捕获资源，例如相机。 | 相机权限：ohos.permission.CAMERA。 |
 | AUDIO\_CAPTURE10+ | TYPE\_AUDIO\_CAPTURE | 音频捕获资源，例如麦克风。 | 麦克风权限：ohos.permission.MICROPHONE。 |
 | SENSOR12+ | TYPE\_SENSOR | 传感器资源，例如加速度传感器。 | 加速度传感器权限：ohos.permission.ACCELEROMETER、  陀螺仪传感器权限：ohos.permission.GYROSCOPE。 |
@@ -410,8 +410,6 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 应用中Web音频类型，用于控制Web音频的音频流类型和行为，帮助开发者根据应用场景优化音频体验，如支持网页游戏声音与系统音乐同时播放。
 
 **系统能力：** SystemCapability.Web.Webview.Core
-
-**参数：**
 
 | 名称 | 值 | 说明 |
 | --- | --- | --- |

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: GridItem
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > GridItem
 category: harmonyos-references
-scraped_at: 2026-12-25T08:02:15+08:00
+scraped_at: 2026-12-27T07:30:32+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:87ce61bf573aa55fafcd07d3d45f135aab59c9f1334069b9dda22573a9af0ed1
+content_hash: sha256:cafa75352ca17effa82e0313c772683944fe8190a1744983e04e8e8cb6c5aacb
 ---
 
 网格容器中单项内容容器。
@@ -286,7 +286,7 @@ struct GridItemExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/lU9HcyWBRxuk0j9THe8s7Q/zh-cn_image_0000002840626731.gif?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=02E2D4DA7F35C8DB95D88B69E632D486456E7C0998853850CA65EB2CFF41A3AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/llZBZY4fThylEIdx0REJ6g/zh-cn_image_0000002815739822.gif?HW-CC-KV=V1&HW-CC-Date=20261226T233032Z&HW-CC-Expire=31536000000&HW-CC-Sign=59C2860BE19F709EFF78968C4E716741D5C4347C6E72749E8E1CD9D5E3A10DAE)
 
 ### 示例2（设置GridItem样式）
 
@@ -353,4 +353,4 @@ struct GridItemExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/cve4p1pkQEyRBmE0Ut6o4w/zh-cn_image_0000002812586876.png?HW-CC-KV=V1&HW-CC-Date=20261225T000214Z&HW-CC-Expire=31536000000&HW-CC-Sign=C021316BB28F96D8D775A3978A06F05969BB6B4F74E180534375F05504F75533)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/x0dnd0-ERluNol_xYe0q5g/zh-cn_image_0000002815579852.png?HW-CC-KV=V1&HW-CC-Date=20261226T233032Z&HW-CC-Expire=31536000000&HW-CC-Sign=05F1EADA16EA13958B58B46D8269123919453333FE8C38D76CDDE83BA6914545)
