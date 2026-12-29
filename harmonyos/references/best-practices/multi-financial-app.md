@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-financial
 title: 多设备银行理财界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备银行理财界面
 category: best-practices
-scraped_at: 2026-12-19T07:35:27+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:9cfd30a8cff2fdab618a5c61ec8a2de1ccce3c4ee1ef2902b1cf2069556e41b9
+scraped_at: 2026-12-29T10:56:51+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:9ccf59fd4861c131fa505f8c361c13583e1da7dd30ab38e0fcad1b184b11d5e2
 ---
 
 ## 概述
@@ -28,7 +28,7 @@ content_hash: sha256:9cfd30a8cff2fdab618a5c61ec8a2de1ccce3c4ee1ef2902b1cf2069556
 
 应用的UX设计可参考[金融理财类](../design-guides/responsive-design-examples6-0000001793536905.md)的多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/7e71xazASZK6ZjX7kW4ARQ/zh-cn_image_0000002810651712.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=65F07495A4E28D34D06364DE7C37BF261BF468D8746C5FC5FF88807B02D0D5C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/O2sSJ7cAR6S-ekI-MDQt_w/en-us_image_0000003600081741.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=917C00AB364FD785FC305B2959198D26DFE679924FF059752E008CF3C3442A07)
 
 ## 工程管理
 
@@ -42,7 +42,7 @@ content_hash: sha256:9cfd30a8cff2fdab618a5c61ec8a2de1ccce3c4ee1ef2902b1cf2069556
 
 银行理财应用采用推荐的分层架构，将代码工程按products、features、commons三个层级组织。各层级设计如下：
 
-* products层：银行理财应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为“pc”的HAP包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备上的界面布局整体相似，部分差异可以通过“一多”的[自适应布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)进行适配，为此创建名为“default”的HAP包作为这些设备的应用入口。
+* products层：银行理财应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为“pc”的HAP包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备上的界面布局整体相似，部分差异可以通过“一多”的[适应性布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)进行适配，为此创建名为“default”的HAP包作为这些设备的应用入口。
 * features层：包含四个核心业务模块——账户（account）、投资（investment）、理财产品（wealth）和推荐（recommend）。为各模块分别创建对应HAR包，供products层按需引用。各模块相对独立，互不依赖，便于后续维护与迭代。
 * commons层：为实现代码复用并减少冗余，集中存放公共常量、日志工具类及窗口管理工具等基础能力，供其他模块统一调用。
 
@@ -136,7 +136,7 @@ content_hash: sha256:9cfd30a8cff2fdab618a5c61ec8a2de1ccce3c4ee1ef2902b1cf2069556
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
 | 1 | 底部Tabs | 使用[HdsTabs（底部页签）](../harmonyos-references/ui-design-hdstabs.md)实现，通过[barfloatingstyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性为页签设置悬浮样式，确保移动端底部触达优先。 |
-| 2 | 顶部栏 | 展示城市、搜索和常用操作。结合组件的[layoutWeight](../harmonyos-references/ts-universal-attributes-size.md#layoutweight)属性，实现左侧城市在不同断点下的自适应拉伸效果。小屏下搜索功能收敛为搜索图标，中大屏展开为搜索框；左右内边距随断点变化。 |
+| 2 | 顶部栏 | 展示城市、搜索和常用操作。结合组件的[layoutWeight](../harmonyos-references/ts-universal-attributes-size.md#layoutweight)属性，实现左侧城市在不同断点下的适应性拉伸效果。小屏下搜索功能收敛为搜索图标，中大屏展开为搜索框；左右内边距随断点变化。 |
 | 3 | 主业务快捷区 | 使用[Row](../harmonyos-references/ts-container-row.md)横向布局，通过监听不同断点的变化，动态调整左右内边距。sm、md断点下，图标和文字纵向排布，lg、xl断点下切换为横向排布。 |
 | 4 | 业务宫格区 | 使用网格容器[Grid](../harmonyos-references/ts-container-grid.md)实现。通过[columnsTemplate](../harmonyos-references/ts-container-grid.md#columnstemplate)属性，动态调整不同断点下的显示列数。 |
 | 5 | 消息卡片、银行卡信息、个人养老金 | 使用响应式布局的栅格系统（[GridRow](../harmonyos-references/ts-container-gridrow.md)、[GridCol](../harmonyos-references/ts-container-gridcol.md)）实现。通过监听断点变化，实现响应式排列。横向sm断点下，三个卡片纵向堆叠；md断点下，消息卡片独占一行，银行卡信息和养老金卡片并排；lg断点以上，三个卡片同行均分排列。 |
@@ -212,7 +212,7 @@ content_hash: sha256:9cfd30a8cff2fdab618a5c61ec8a2de1ccce3c4ee1ef2902b1cf2069556
 
 银行理财应用首页主要承担业务入口、消息公告、卡片内容和财富推荐的聚合展示。根据功能设计，应用首页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/AGurOfl4SLukOOoBaKepoA/zh-cn_image_0000002810651714.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=866B85CCC227A2827A2030D06DE3F6CE0D39EB834EAF6611AC9C2FDC6954061D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/_6cTov4nSsCuZ18XMIDYNA/en-us_image_0000003600141692.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF93094E14E93F1914894FEC1B20513B84C15D70C23E5B0070F666270BCE2038)
 
 **界面开发**
 
@@ -221,7 +221,7 @@ content_hash: sha256:9cfd30a8cff2fdab618a5c61ec8a2de1ccce3c4ee1ef2902b1cf2069556
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
 | 1 | 侧边栏 | 使用侧边栏容器[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)实现。 |
-| 2 | 顶部栏 | 展示城市、搜索和常用操作。结合组件的[layoutWeight](../harmonyos-references/ts-universal-attributes-size.md#layoutweight)属性，实现左侧城市在不同断点下的自适应拉伸效果。 |
+| 2 | 顶部栏 | 展示城市、搜索和常用操作。结合组件的[layoutWeight](../harmonyos-references/ts-universal-attributes-size.md#layoutweight)属性，实现左侧城市在不同断点下的适应性拉伸效果。 |
 | 3 | 主业务快捷区 | 使用[Row](../harmonyos-references/ts-container-row.md)横向布局，通过监听不同断点的变化，动态调整左右内边距。sm、md断点下，图标和文字纵向排布，lg、xl断点下切换为横向排布。 |
 | 4 | 业务宫格区 | 使用网格容器[Grid](../harmonyos-references/ts-container-grid.md)实现。通过[columnsTemplate](../harmonyos-references/ts-container-grid.md#columnstemplate)属性，动态调整不同断点下的显示列数。 |
 | 5 | 消息卡片、银行卡信息、个人养老金 | 使用响应式布局的栅格系统（[GridRow](../harmonyos-references/ts-container-gridrow.md)、[GridCol](../harmonyos-references/ts-container-gridcol.md)）实现。消息卡片独占一行，银行卡信息和养老金卡片并排。 |
@@ -231,7 +231,7 @@ content_hash: sha256:9cfd30a8cff2fdab618a5c61ec8a2de1ccce3c4ee1ef2902b1cf2069556
 
 账户总览页用于展示用户总资产、昨日收益概览，及活期、投资、负债等资产模块的分区信息。根据功能设计，应用账户总览页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/WwbY4HoZSXSrN52elxy1EQ/zh-cn_image_0000002838651699.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F82513B609064650CBD26FAFAAC997B759B4E679AEDC3B28BD9242BAFD34DC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/iu7QipvFTqGduqfpj3O71Q/en-us_image_0000003600201234.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=F13275A9B71AEA56886F39EC23F1CC2CFBC14BF74CFD13322BBE797799022FB1)
 
 **界面开发**
 
@@ -250,7 +250,7 @@ content_hash: sha256:9cfd30a8cff2fdab618a5c61ec8a2de1ccce3c4ee1ef2902b1cf2069556
 
 理财详情页用于展示单个理财产品的关键信息、交易时间线及产品亮点，并提供“关注/买入”的底部操作入口。根据功能设计，将理财详情页相关内容划分为5个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/dWw6sRSFSnipbmn2FkyS1g/zh-cn_image_0000002838771721.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8FB6304E7E2165B6956E7255B8208500F049FF84441B38CAEB0D62024735A84)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/M2LstK5ITF65Tr4U27LEBw/en-us_image_0000003600081746.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A9D1CC84F7004D3E9FFEB5BEC543767D5E490C2CCAB43BEAAFA1D05BB248557)
 
 **界面开发**
 
@@ -268,7 +268,7 @@ content_hash: sha256:9cfd30a8cff2fdab618a5c61ec8a2de1ccce3c4ee1ef2902b1cf2069556
 
 购买页用于完成理财产品的申购确认，用户在此确认金额、选择付款方式并核对产品信息。根据功能设计，将购买页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/nlQkYRAAS0WaW5pokDvxLw/zh-cn_image_0000002810491790.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E33B97C9AD3A95B8B2B28881886D5DC72CFA0B7B2B5D56D9390FD4F9ABEAA48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/X1qBDjLlQE-wyCl1YRh9WQ/en-us_image_0000003600141693.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8E0320516C34C12C667BF4B5C9407116D065E38722D4FB59548410ED5FCC5C4)
 
 **界面开发**
 

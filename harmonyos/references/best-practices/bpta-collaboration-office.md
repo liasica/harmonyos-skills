@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-collaborat
 title: 办公编辑全场景协同
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 典型全场景协同开发案例 > 办公编辑全场景协同
 category: best-practices
-scraped_at: 2026-12-19T07:35:23+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:f9a79c990f48d587bf6af3add140918143fbcc5ed3c5ece89fc3dfd25c024474
+scraped_at: 2026-12-29T10:56:47+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:4580fb31b7b265716887106b1dce3a00ddd19b78b9d9d54d2d5d5091abfd1f12
 ---
 
 ## 概述
@@ -64,7 +64,7 @@ content_hash: sha256:f9a79c990f48d587bf6af3add140918143fbcc5ed3c5ece89fc3dfd25c0
 
 通过同层渲染在Web页面中嵌入按钮，点击后调用[createCollaborationServiceMenuItems()](../harmonyos-references/servicecollaboration-collaborationservice.md#createcollaborationservicemenuitems-1)创建设备选择菜单。使用对端设备执行操作（如拍照）后，通过[onState()](../harmonyos-references/servicecollaboration-collaborationservice.md#onstate)回调返回数据（Buffer或URI）。应用根据数据类型上传到服务器，再通过[runJavaScript()](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#runjavascript)将图片插入Web编辑器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/dd8bdlSlRbWOlh1-DRtusg/zh-cn_image_0000002838707035.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=349C4611F3B062874E4C085F380B39C50098A28DAC82DFC4AC36A86179316010)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/wkA-rb8KQ_m-4k6Zgd_lSw/en-us_image_0000003600081976.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3E03BD609188F07CACF45154F3DF10F03E78165027AC8CC37F19F04FEE903E9)
 
 **开发步骤**
 
@@ -413,7 +413,7 @@ content_hash: sha256:f9a79c990f48d587bf6af3add140918143fbcc5ed3c5ece89fc3dfd25c0
 
    拖拽落入时序图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/W8wrWqw0St-2B9kt8MBeZw/zh-cn_image_0000002810427108.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=7189D1FB9C7ED2F5FD1ADA8E5DAB82BC8B6DCEFE4335CAC5ACF0B0447C6412E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/6p63HFRES9G2UOkfJ6oRTg/en-us_image_0000003600141923.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0C4FE60C9CDDC49A681ADE91DDD0F97F4872B6A73D10223E06A348133422257)
 
 拖拽拖出：
 
@@ -587,7 +587,7 @@ content_hash: sha256:f9a79c990f48d587bf6af3add140918143fbcc5ed3c5ece89fc3dfd25c0
 
 首先获取剪贴板权限，通过[onContextMenuShow()](../harmonyos-references/arkts-basic-components-web-events.md#oncontextmenushow9)显示上下文菜单，使用[hasDataSync()](../harmonyos-references/js-apis-pasteboard.md#hasdatasync11)检查剪贴板是否有数据。用户点击粘贴后调用[paste()](../harmonyos-references/arkts-basic-components-web-webcontextmenuresult.md#paste9)，系统自动将剪贴板内容插入WebView。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/SwzcfvHNSiakn3E0zQVr8g/zh-cn_image_0000002838587021.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=A577D0872B3286F6142DA7E65412B7513D1E0F7488AAF2F126B3F7C4F9487AE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/9mQM1jCvRO-FhZ-m1AGOgA/en-us_image_0000003600201465.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E34F0D281138825C56E6ACF788D21726D1D8446475614C58FD7885727BD5637)
 
 **开发步骤**
 
@@ -719,7 +719,7 @@ content_hash: sha256:f9a79c990f48d587bf6af3add140918143fbcc5ed3c5ece89fc3dfd25c0
 
 编辑页加载时注册[on('dataReceive')](../harmonyos-references/share-harmony-share.md#ondatareceive)监听，支持指定MEDIA和FILE类型。电脑端通过碰一碰发送文件后触发回调，调用[receive()](../harmonyos-references/share-harmony-share.md#receive)接收数据。解析[getRecords()](../harmonyos-references/share-system-share.md#getrecords)获取文件URI，上传到服务器后通过[runJavaScript()](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#runjavascript)插入编辑器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/e9woUo8ASOaThDECg6QWog/zh-cn_image_0000002810587102.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBC928391E0009DE5D921F9AAA5E52EA920EE7BBC2DBB0270540CE695CF9F174)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/mxuEKh2pQSK_AfH60sUywg/en-us_image_0000003600081977.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6695DA2C1AAB2C39CAB422D69287DEAD4CD0B0526E91F7CE35D595F94696902)
 
 **开发步骤**
 
@@ -842,7 +842,7 @@ content_hash: sha256:f9a79c990f48d587bf6af3add140918143fbcc5ed3c5ece89fc3dfd25c0
 
 源端在[onContinue()](../harmonyos-references/js-apis-app-ability-uiability.md#oncontinue)中获取当前WebView的URL并保存到wantParam.webUrl，系统传输到目标设备。目标设备在[onCreate()](../harmonyos-references/js-apis-app-ability-uiability.md#oncreate)/[onNewWant()](../harmonyos-references/js-apis-app-ability-uiability.md#onnewwant)中检测launchReason.CONTINUATION，从want.parameters获取URL，设置给continuationUrl静态变量。页面加载时检查continuationUrl，若为编辑页则调用loadUrl加载接续URL。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/gPdJ6gQPTs2m3Yi9jB3opA/zh-cn_image_0000002838707037.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE8D2DE05CF8A215CB8D45FA6E514204A548D2494A42E503BAAE3E258A541702)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/mieoNpgQSiSGdjFjruDWvQ/en-us_image_0000003600141924.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F72A43AE1CD2CABFFF3E349A3D8CB66B884C4FDFCD0E2772FE651FB96CFE415)
 
 **开发步骤**
 
@@ -950,7 +950,7 @@ content_hash: sha256:f9a79c990f48d587bf6af3add140918143fbcc5ed3c5ece89fc3dfd25c0
 
 初始化时注册[on('knockShare')](../harmonyos-references/share-harmony-share.md#onknockshare-1)事件监听。用户触发分享时保存当前文档URL和docId。设备碰一碰或执行手势后触发事件，优先使用预保存缩略图，创建SharedData对象（类型为HYPERLINK）并调用[share()](../harmonyos-references/share-harmony-share.md#share)分享链接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/KCtvpz9cR7i9UZeDuMLM4Q/zh-cn_image_0000002810427110.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E03E64A31C06DCE6B5F702E8DF858C62B6748D049441033AD5742BCAEB7F437)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/pjmiM0zHToW4vPaQGL8lXw/en-us_image_0000003600201466.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=B049F00E85DDACA9F698AE2704938CCA0A9DFA0FA2DD54A4A27C4805E9708869)
 
 **开发步骤**
 
@@ -1133,9 +1133,9 @@ content_hash: sha256:f9a79c990f48d587bf6af3add140918143fbcc5ed3c5ece89fc3dfd25c0
 
 **实现原理**
 
-初始化时注册[on('gesturesShare')](../harmonyos-references/share-harmony-share.md#ongesturesshare-1)事件监听。用户触发分享时保存当前文档URL和docId。设 备检测到隔空手势后触发事件，构建[SharedRecord](../harmonyos-references/share-system-share.md#sharedrecord)对象，并调用SharableTarget.share()分享链接。
+初始化时注册[on('gesturesShare')](../harmonyos-references/share-harmony-share.md#ongesturesshare-1)事件监听。用户触发分享时保存当前文档URL和docId。设备检测到隔空手势后触发事件，构建[SharedRecord](../harmonyos-references/share-system-share.md#sharedrecord)对象，并调用SharableTarget.share()分享链接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/gAM8QhAwRgWOq9D2g9fxBg/zh-cn_image_0000002838587023.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=065EED20A468EDBF883E32B98808E05CA68124527DA729FB7C806D172CCEB6D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/m4_pxJRaQiysP8H1RVwaug/en-us_image_0000003600081978.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=76B3437BA3398C74C3B9597E14183BCF83EDED3484E9C65D9E41357282A392B4)
 
 **开发步骤**
 

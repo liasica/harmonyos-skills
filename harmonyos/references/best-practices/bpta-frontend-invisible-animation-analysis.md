@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-frontend-i
 title: 前台不可见动效问题分析
 breadcrumb: 最佳实践 > 功耗 > 应用功耗分析 > 前台不可见动效问题分析
 category: best-practices
-scraped_at: 2026-12-19T07:35:35+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:ed2562d24aa57a7a576dc794735d5164290d970f3e5dd46f78141886a6b634e6
+scraped_at: 2026-12-29T10:56:55+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:f38ffb7feb2e250c844f291584e8ca4fb779585b10747c0f32fb9b32af72a475
 ---
 
 当开发者进行应用[功耗基础质量测试](../doccenter-app-quality/bpta-power-basic-quality-test.md)或提交应用上架审核时，若遇到应用存在不可见动效的问题，可参考以下步骤进行分析。
@@ -51,9 +51,9 @@ hdc shell "hilog | grep 'Node skip'"
    点击Profiler工具，选择要分析的应用进程，创建一个Energy Session，按照复现路径操作应用进行测试。观察Energy Anomaly泳道，标注红色异常则为识别到的空跑异常。
 2. 分析Trace信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/PvkcBvs6Sm-30tugzEkVXA/zh-cn_image_0000002838671411.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1AF4DC9BBE66399B4601EAF4881B0BFB373510F61E8B9FC3B07F04CDECBBBC7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/zv9GnDGtTDi9rkEt5si-Yg/en-us_image_0000003600082172.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=D81B79229F46D13E7D0B09D0FE5D1D88A446F37405981CA858C80852FD38DD3C)
 
-   2.1 点击Energy Anomaly泳道红色区域，查看上报异常的详细信息，如上图所示，部分关键信息已用数字标号标记
+   2.1 点击Energy Anomaly泳道红色区域，查看上报异常的详细信息，如上图所示，部分关键信息已用数字标号标记。
 
    ①：上报的异常信息
 
@@ -65,17 +65,17 @@ hdc shell "hilog | grep 'Node skip'"
 
    ⑤：More: 展示此种异常的具体异常帧信息
 
-   2.2 点击Details的其中一个异常列会展示More信息
+   2.2 点击Details的其中一个异常列会展示More信息。
 
-   2.3 选择其中一帧，点击跳转箭头，跳转到当前空跑帧的详细信息
+   2.3 选择其中一帧，点击跳转箭头，跳转到当前空跑帧的详细信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ZY9EG9HvTASbRv_Y5DEzqw/zh-cn_image_0000002810551482.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B144C703276F3E32395B18600F3CC94439F035CBCF25977D5B8457A42CC221D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/4ea2g8KlQ4qjBxRvtg6Wig/en-us_image_0000003600142119.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F7D451C06DC95633A6289719D2F1B44923ABAEF4D607D6E3403D93317E8BBD7)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/UTrAb9trQ2yd2RVZv2sttw/zh-cn_image_0000002810551478.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FAF6E0450B1A7E3A921A741F4A902DD36A6D719D994AB29274BF7ECACFD3DB7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/TU70YfJkQd2mt1685pTTPA/en-us_image_0000003600201661.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=A193A402534051B882548612908E31813EDD6502531FE405735CBC54D04FBE5C)
 
-   2.4 在空跑帧界面，点击Details模块下的Open Layout打开布局信息展示
+   2.4 在空跑帧界面，点击Details模块下的Open Layout打开布局信息展示。
 
-   2.5 在Component Tree展开布局组件，左边有感叹号图标的则为当前空跑帧的组件
+   2.5 在Component Tree展开布局组件，左边有感叹号图标的则为当前空跑帧的组件。
 
 ### Trace分析
 
@@ -85,7 +85,7 @@ hdc shell "hilog | grep 'Node skip'"
 
 2、通过trace分析确认问题是否成功复现。Trace抓取后展开render\_service进程，重点关注子线程render\_service（负责UI绘制指令的统一、动画的执行等）、RSUniRenderThre（负责图层绘制、多图层效果合成）以及CompThread（负责屏幕显示）。如下图所示，若发现RSUniRenderThre中含“H:DisplayNode skip”(对应图层是ScreenNode)，意味着当前帧已生成好的统一绘制图层ScreenNode，此时无需进行屏幕显示（通常是由于屏幕内容实际无变化），此时开发者需排查UI组件是否存在空刷问题。若ScreenNode图层成功显示，可在CompThread中找到“H:ReleaseBuffer name: ScreenNode”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/0gruGS0sTcyVJmoSMeDckw/zh-cn_image_0000002838551401.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=E13908F939C11EB91AB407907E61EBBBC7AAC6CA5F87C113C6E0FD31A6B3F0C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/l8HJHC2NSUKVFoaiKs776w/en-us_image_0000003600082173.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=2336F32A58998841DD02D617EC54F9BD0A89A156D17D6F0DB4E4BF939BB39BE7)
 
 3、ScreenNode作为HarmonyOS提供的统一绘制图层，若由UI下发的绘制指令在实际绘制完成后，并不会带来页面的实际刷新时，系统会触发ScreenNode skip，避免重复的页面在屏幕上刷新造成硬件功耗。故而ScreenNode skip问题的解决，依赖开发者通过Trace分析结合实际在代码中的组件刷新相关业务，分析其合理性和必要性找到问题组件。
 
@@ -97,7 +97,7 @@ hdc shell "hilog | grep 'Node skip'"
 
 通过DevEco的Profiler工具Energy模板分析，可直接看到异常的组件和异常类别信息，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/zkulneJjRaWZvkgLb-ISJw/zh-cn_image_0000002810391474.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CC291B67FDCBB56AD19EAF7F34BFCD051BF0DAAD9C7CCF8BD31A92C56ED524A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/6G4gfTK4TTC0lFfgu-UsLg/en-us_image_0000003600142120.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BE6BBA28DFCFB6343A60B0A7431DDD053B0CB1C78373B026E917DCFBEA1772D)
 
 在Energy Anomaly泳道，点击红色异常时间点，在Details栏，出现RS empty run且Anomaly Reason为“应用下发绘制指令”，表示此处出现应用进程下发的冗余绘制指令导致的Render Service进程空跑问题，Anomaly Information展示的组件信息（图中组件为Canvas，组件的ArkUI Id为152），More栏显示具体的动画空跑帧。
 
@@ -105,7 +105,7 @@ hdc shell "hilog | grep 'Node skip'"
 
 通过DisplayNode skip找到空跑的故障帧，在render\_service线程的trace中找到接收处理应用下发绘制指令请求的trace点，查找关键字RSMainThread::ProcessCommandUni，如下图所示表示处理来自进程40912进程的绘制指令，正在执行序列号为1532的指令内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/BLbLnrvuQiSP8sXleDuDzw/zh-cn_image_0000002838671405.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6AC7F6D9E48F8C5973BCA2923BC5E39377B740F8EF63233ACC6D6E75CD8DBAD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/-Cd9-rkGTfGxagNBZMb_sg/en-us_image_0000003600201662.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DE2360B0151285D109BBAC86EE7FCB9BD86AD33245658C5B6F6CA8EB44D4A21)
 
 开发者可以根据这一信息搜索[40912,1532]，找到Trace点信息H:MarshRSTransactionData cmdCount: 2, transactionFlag:[40912,1532]，该Trace点在此帧中有2个（cmdCount）绘制指令由应用下发给RS。可以继续通过关键字“H:FlushRenderTask”或“H:CustomNodeUpdate”查看具体的ArkUI节点信息。
 
@@ -117,7 +117,7 @@ hdc shell "hilog | grep 'Node skip'"
 
 通过DevEco的Profiler工具Energy模板分析，可直接展示异常的组件和异常类别信息，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/PxsOmmuhTi6MyH1KNDFZzA/zh-cn_image_0000002810551484.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0426FE2A82BBE8BDD705EBF05D5A45D0ED5452A02D8A1E0BB553FD04CE9C5F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Q1U2i9saQ9WhYwVGBoV3zg/en-us_image_0000003600082174.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C0CAEB9E5B1FC20FE114A1743E82AC4D7AF554E703584D014BE6A09FC4E1EE8)
 
 在Energy Anomaly泳道，点击红色异常时间点，在Details栏，出现了RS empty run且Anomaly Reason为“冗余动画”，表示此处出现不可见动画导致的Render Service进程空跑问题，More栏显示具体的动画空跑帧，其中Anomaly Information展示的组件信息（图中组件为Text，组件的ArkUI Id为131），More栏显示具体的动画空跑帧。
 
@@ -125,11 +125,11 @@ hdc shell "hilog | grep 'Node skip'"
 
 在应用指令绘制下发的模式中，ProcessCommandUni主要满足组件即时刷新需求，除此之外，应用还可以通过Animate方式刷新DisplayNode。应用设置好动画的持续时间（dur）、执行次数（repeat）、动画接口（animateType）等参数后，其第一帧通过应用UI线程下发动画的绘制指令（ProcessCommandUni），如下图所示，动画的详细执行过程，可以在Frame泳道查看，后续的动画帧均可在render\_service线程内请求Vsync。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/H8iZOVXiSfaWa5_OWKDK9g/zh-cn_image_0000002838551397.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=814DA851A009648DDC0445CCC9E0C7093711B9503A7B18C82436B030491C7D78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/muH3Q5BYRFacCJ5Q9Yi1jw/en-us_image_0000003600142121.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=2616F281F5E966E3F57834020BFED2C5204738252451300B856FC885E22CAE98)
 
 如下图，开发者可以在H:Animate中查找找到动画下发的线程（标志1所示，来自进程40980），以及动画的执行信息（标志2所示），其中标志2会打印出animation node，该node id可在ArkUI树上找到。对于Animate类问题，由于duration和repeat属性存在，动画往往会在render\_service中自请求Vsync持续一段时间，若这段时间里动画节点被隐藏或销毁时，可能会导致H:Animate空跑问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/wn-y0d5SQBCtnF58YFqbsg/zh-cn_image_0000002838671401.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F27138C21BD525E9625E862255068E08D696B2EADEB0DE2DEF56BDDDD8A7EBD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/owpZ9GOjT-6AIWYNyBNdFQ/en-us_image_0000003600201663.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=177E84F5702D21C3F731D3A8A42EAC8740CA23B59244EE75C85DB6E8CD387660)
 
 开发者可根据此渲染节点的ID，从ArkUI的树状结构（ArkUI Tree）信息（txt格式）中查找对应组件在ArkUI中的ArkUI ID，通过以下示例代码导出ArkUI树。
 
@@ -141,7 +141,7 @@ hdc shell "hidumper -s WindowManagerService -a '-w %windowId% -default -c'" > ar
 
 将上面的代码保存为bat文件，点击执行即可，在输入栏输入“Focus window:”的ID（表示此窗口的ID），就能生成ArkUI树的txt格式文件（注意：这个命令因为安全的限制，需要debug签名的应用才能正常展示）。开发者可在ArkUI树文件中通过搜索动画node，找到该node对应的ArkUI组件ID。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Lb6RZB4WQAyu-DuL34_DhQ/zh-cn_image_0000002838671403.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=A291DE5E19BDD3C90FFD9DAD7A47A0C40EF4810AC4D3B598002FDAD3D9908B85)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/41-zwedLQgyjIE2cMuHPvA/zh-cn_image_0000002810551474.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=11D586E7F68C8F6424473CA58A92D80A5D0BA94540316CF9D0D6199F626BCAAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/fQ94RHzvQnmWcAWVkXuMyg/en-us_image_0000003600082175.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=8009289B8256E7B2629DFDD5F6607188C2D492F79934387B8B41DA7054469588)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/5ERQe7SARSa2tY5x5IHP8Q/en-us_image_0000003600142122.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=00B98E412E9B5275B2F6C975FB4070F3EAB81C4334864E94755E4EFE6792974B)
 
 3、优化建议：
 
@@ -156,25 +156,25 @@ hdc shell "hidumper -s WindowManagerService -a '-w %windowId% -default -c'" > ar
 
 通过DevEco的Profiler工具Energy模板分析，可直接看到异常的组件和异常类别信息，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/fRL2uZnBTgqooTz46jMEtQ/zh-cn_image_0000002810551476.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3F385840C7ECF70D602BD723D2632D1648A58FBB836A8E12FB2EB4E5F731D25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/2rti3kOLRACPL79Je38P3A/en-us_image_0000003600201664.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=58D1FE5A8A4077F8FA069F6B3329E41DD526EC7DC905C47A5EDB1319806496BB)
 
 在Energy Anomaly泳道，点击红色异常时间点，在Details栏，出现RS empty run且Anomaly Reason为“冗余自绘制buffer”，表示此处出现冗余自绘制buffer导致的Render Service进程空跑问题，其中Anomaly Information展示的组件信息（图中组件为Web，组件的ArkUI Id为193），More栏显示具体的动画空跑帧。
 
 2、Trace分析
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/iElmr2ywSIaq9hjFeyO4Tg/zh-cn_image_0000002838671415.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCC19C6796D8A3305E14B5B46296D4EA3B09CF02B9AAB40180A706A543F714C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/disj0iNpRAuyEif_vnE21A/en-us_image_0000003600082176.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F9DD6EF0E923858AA85CFD9EA224323E51FD2D654A770AA5DFD0B0FFA74EED6)
 
 在上图Trace中，分别在RSHardware和RSUni中搜索“H:ReleaseBuffer name:”，如果Buffer内容成功在屏幕上显示，Release将出现在RSHardware进程的末尾位置，表明Buffer在使用完成后释放，重新回到BufferQueue。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/6jidejrJQH6CDS2p8L9K6Q/zh-cn_image_0000002810551470.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=5057D4B12655D139FEA08EEED19C99DE586A46482459F851E7539E8D789CE1E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/EowAf_k2Ql-RbVbBrvTjgg/en-us_image_0000003600142123.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E3DCEA850DD437E42A50BFC676CBAF63E6937E66B4956EABA96038E4AE2322C)
 
 如果Buffer未实际显示，ReleaseBuffer将在RSUni中进行，表明此帧Buffer触发系统兜底，无需在RSHardware中显示，该Buffer从生产到传输过程中的负载均无法体现在显示效果上，属于冗余负载。在打印信息H:ReleaseBuffer name: xxx queueId: 6631429506443 seq: 97784892中，开发者可确认该空跑Buffer的序列id为97784892。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/UQy_8hh0RKKY1KEjMSmULw/zh-cn_image_0000002810551472.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDF81B348D1F25CDDA7D67E03967175A6419FA456917AB37DFBD73828B834567)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/2JvXyfQ_Rhy8zolccltfNQ/en-us_image_0000003600201665.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=7403F0BB9A6746ABBCB1C92B5F462C8E86A0AC562B6578406C01628E05B1857A)
 
 进一步定位，在render\_service中搜索“seq = 【空跑Buffer id】”：当开发者在RSUniRenderThre中发现一个空跑的BufferQueue，可从中找到一个Buffer id，如100151309在render\_service中搜索。搜索结果Trace会显示出该Buffer在申请完成后，其位置所在RS树的node id与其父组件的node id。随后开发者可以参考场景2中的方法，通过ArkUI树，搜索找到该Buffer对应的ArkUI组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Zy__u5vNRGettT-5J-4Z8Q/zh-cn_image_0000002838671407.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B909BD644B11C897943AE232F9B1B092547592FFFB5E2B54AB9446F2ADCEFF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/s2naOF1MTUay9sIFrBWYCg/en-us_image_0000003600082177.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=F03ADD37F3826E92B66043C567F02143221BF66A481CB75CF3BC89E4B843ABCE)
 
 3、优化建议
 
@@ -188,4 +188,4 @@ hdc shell "hidumper -s WindowManagerService -a '-w %windowId% -default -c'" > ar
 2. 组件结构：排查该组件是否有被遮挡的可能性，与当前显示节点是否有父子兄弟关系，是否属于下拉、弹窗类动效，在未被拉起时提前创建，导致空跑。
 3. 父子组件的Attribute变量：右侧搜索框会显示组件封装时的各个变量状态，开发者可排查与播放控制相关的自定义变量是否符合预期。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/mDyUj2C4QJegWxN-DHEpSw/zh-cn_image_0000002810391478.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE6781EADF84D3309C30589CA797608FBDABC3AAC10B9B1AF958867D7BE1897C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/fo_cdhcjQ-ylNAvEHt23cw/en-us_image_0000003600142124.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=076F0F9430DFB57F76CB220A527606AE16E583E7ED7717DA68547BFAD796AA57)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-half-modal
 title: 弹窗的响应式变化
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 弹窗的响应式变化
 category: best-practices
-scraped_at: 2026-12-16T17:15:18+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:c88fbd4db25cbfbb869f4e4fe2330f217f5d04be5588f3ad10f752c5003b614c
+scraped_at: 2026-12-29T10:56:50+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:94f2dab2ffde32d392e072ec79d7c2d746a85780a023164487a50c399fe0005d
 ---
 
 ## 概述
@@ -63,10 +63,11 @@ content_hash: sha256:c88fbd4db25cbfbb869f4e4fe2330f217f5d04be5588f3ad10f752c5003
 
 购物场景中，用户浏览商品详情后，单击底部的【加入购物车】按钮拉起加购半模态弹窗。在横向断点为sm的窗口上，加购弹窗以**底部弹窗**样式呈现，自下而上滑出。在横向断点为md及以上的窗口上，同样的加购弹窗以**居中弹窗**样式呈现，如下表所示：
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| 横向断点 | sm | md | lg | xl |
-| 弹窗样式 |  |  |  |  |
+<table>
+
+<tr>横向断点smmdlgxl
+
+<tr>弹窗样式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/LXyx8RPQTkGaXTszHRbOYA/en-us_image_0000003600081628.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=B371E41E178820B61385DBB9C85B07141B79834ACAABBB68D296DF417DF937FA "Click to enlarge")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Dt6qTf5FTGKQFLdeOHp0Ig/en-us_image_0000003600141575.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF24B0C246F7F4F590A5E8235E721C631154D42F051B82E7CBF82EFBB9A66A64 "Click to enlarge")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/SYn6cahjTsGqp-SeVb34cw/en-us_image_0000003600201117.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BD607FD4DCBCE38B691611A73055EA7DD21167596A27D8F45D134109A6EFC47 "Click to enlarge")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/WdEB0ajpRPixxN3nEFHD5Q/en-us_image_0000003600081629.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=818A31CAC7DBE331E65D3705E416AE60D889617BD08D17D5DE46228B31A0F3AE "Click to enlarge")
 
 ### 开发步骤
 
@@ -92,10 +93,11 @@ content_hash: sha256:c88fbd4db25cbfbb869f4e4fe2330f217f5d04be5588f3ad10f752c5003
 
 日历场景中，用户单击右上角的【+】按钮，打开新建日程半模态弹窗。在横向断点为sm的窗口上，新建日程弹窗以**底部弹窗**样式呈现。在横向断点为md及以上的窗口上，弹窗以**跟手弹窗**样式呈现，锚定在【+】按钮下方。如下表所示：
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| 横向断点 | sm | md | lg | xl |
-| 弹窗样式 |  |  |  |  |
+<table>
+
+<tr>横向断点smmdlgxl
+
+<tr>弹窗样式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/KMqESH68Q1yj2LuDjQhwMw/en-us_image_0000003600141576.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=25BB5E9413F41BD6F562306F3492957D3ABD9EBF3D7BB57A9F77623A8C4A58B5 "Click to enlarge")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/RHwILoBMSRa4sbrQzs5ExA/en-us_image_0000003600201118.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7D05241721B8FA8759B7758D6D9BFE30D7B28588EAAA7B8B3265CAB159F07E5 "Click to enlarge")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/CVWVcTlQTTSXIKOAZCf3Rg/en-us_image_0000003600081630.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB1B030544945FB2D4E9A501644FF5FE32084FAE859BB04709FC15814BC4A1C5 "Click to enlarge")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/kcXUzwK9QWma2xhF9CPhOw/en-us_image_0000003600141577.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=B700D4B6ABF513132F978613152B8EF7AC866E9FD46EEAF95B0DBE8B15725A1E "Click to enlarge")
 
 ### 开发步骤
 

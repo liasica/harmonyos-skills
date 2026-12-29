@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-address-illegal-way
 title: 地址越界类问题分析方法
-breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 应用崩溃类问题分析 > 地址越界类问题分析方法
+breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 应用崩溃问题分析 > 地址越界类问题分析方法
 category: best-practices
-scraped_at: 2026-12-19T07:35:40+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:37539de298c9e92a67acaf06b97778e0fa468d70fafad4f16858163a4298d5a8
+scraped_at: 2026-12-29T10:56:59+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:9f2b20ecfa0271e62c0fa241072bb760dbdaa99145ea1f9b431c794f4a43e46f
 ---
 
 ## 概述
@@ -24,11 +24,11 @@ content_hash: sha256:37539de298c9e92a67acaf06b97778e0fa468d70fafad4f16858163a429
 
 如下，由于地址越界问题在应用的故障现象通常为崩溃闪退（Crash），且Crash的栈可能不是第一现场，而是受害者的栈，因此这类问题分析难度较高，且经常依赖于天网版本复现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/R9jW2NSET0SH8kKYp-hbOg/zh-cn_image_0000002838551515.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEE0930EC8F127686283FDA6AC62980BBB70F35EB66ADF63D0D3436850CBF1F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/1dk_UunARy-qXJhEjVo_Sg/en-us_image_0000003600142273.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADED7CC473FAE206BEFD0FE074E2AC96AD040A5640BAB99B103D87FF0F4FA8B7)
 
 以下为踩内存问题的通用分析流程，力求提升踩内存问题检测和定位效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/GYJ-OxdsSbehFDnKaP0Icw/zh-cn_image_0000002810551596.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=01B451D7D09DD1AE8563429609CF7D8522367E68736466999E29AAF8A4B77712)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/X_sxQAsES3OLoiQT-X5GeA/en-us_image_0000003600201815.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB39B3CFFC4B650EA171038C447250BD035D7952460859A3B9FB8F17B71E8CFF)
 
 **第一步：问题类型分析**
 
@@ -36,8 +36,8 @@ content_hash: sha256:37539de298c9e92a67acaf06b97778e0fa468d70fafad4f16858163a429
 
 **第二步：场景分析**
 
-1. **用户场景：** 配合流水日志、崩溃栈（报错原因）、应用处理逻辑，分析用户或者测试在什么场景激发此问题（哪些页面、哪些控件，哪些功能，例如用户点击从App的页面1切换到页面2，再例如上面案例中某个进程崩在启动阶段），代码在什么场景下会走到这段流程。最好结合多份日志提炼共性，搞清楚场景有助于明确这个过程中用到了哪些部分的代码，针对性的测试，并且对这部分代码补充维测和天网插桩。
-2. **异常线程分析：** 由于大部分内存分配器（比如jemalloc、scudo等）都是线程亲和，本线程前一个释放的内存会优先给到下一个分配者，因此如果崩溃线程非常聚焦，那说明凶手也和这个线程上跑的业务相关。同样有助于找到场景。
+1. **用户场景**：配合流水日志、崩溃栈（报错原因）、应用处理逻辑，分析用户或者测试在什么场景激发此问题（哪些页面、哪些控件，哪些功能，例如用户点击从App的页面1切换到页面2，再例如上面案例中某个进程崩在启动阶段），代码在什么场景下会走到这段流程。最好结合多份日志提炼共性，搞清楚场景有助于明确这个过程中用到了哪些部分的代码，针对性的测试，并且对这部分代码补充维测和天网插桩。
+2. **异常线程分析**：由于大部分内存分配器（比如jemalloc、scudo等）都是线程亲和，本线程前一个释放的内存会优先给到下一个分配者，因此如果崩溃线程非常聚焦，那说明凶手也和这个线程上跑的业务相关。同样有助于找到场景。
 
 **第三步：内存特征分析**
 
@@ -50,8 +50,8 @@ content_hash: sha256:37539de298c9e92a67acaf06b97778e0fa468d70fafad4f16858163a429
 1. 地址直接从某个内存取出来的，取错了，例如从this解引用出来一个值放x0，再做一次解引用，如果第二行挂了，那说明this上面的值是坏的。
 
    ```screen
-   LDR       X0, [this] // ARM64架构示例，X0寄存器存储this指针值
-   LDR       X8, [X0]   // ARM64架构示例，X8寄存器存储X0寄存器指向的值
+   LDR       X0, [this] // ARM64 architecture example, the X0 register stores the value of the this pointer
+   LDR       X8, [X0]   // ARM64 architecture example, the X8 register stores the value pointed to by the X0 register
    ```
 
    可能的原因：
@@ -64,7 +64,7 @@ content_hash: sha256:37539de298c9e92a67acaf06b97778e0fa468d70fafad4f16858163a429
 
    如下图所示，IDA（反汇编工具）展示了一个典型的函数指针数组操作，w8是数组下标，从1开始，x9是reference解引用出来的，如果blr x8这条挂了，说明x9[x8]上面的值是坏的，而如果是ldr x8, [x9,x8,LSL#3]这条挂了，说明x9[x8]这个地址是无效的。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/q8Ngdva9QjuTBPt1Ik1Lug/zh-cn_image_0000002810551598.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=644FFB48D19143773F081FF33CA4F1EC35D1A3E90C54FD0EDFB6DE127CF28C60)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/v7C9aRloQriMacaaTPzLPw/en-us_image_0000003600082327.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=90DA2CBA8C8F2FA7C5E953F2A6E2DB3D55210B5E67101839DF6BBE53E1126163)
 
 **找出现问题的内存大小**
 
@@ -72,7 +72,7 @@ content_hash: sha256:37539de298c9e92a67acaf06b97778e0fa468d70fafad4f16858163a429
 
 以native内存分配器jemalloc为例，内存统计布局如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/k63NNyDlTU6e2NBRkHaIKA/zh-cn_image_0000002838671529.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=8420F281C6953962F7F1BF1C026FED14889326328A54D0F74964C730F94F8595)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/XmjzCPAvR7KLEtXOYYFhKQ/en-us_image_0000003600142274.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CAC93FB3DEBE2EBC392B3EEC3D41BE70B89CCA2CEE9EB4BB6A831BE3B71B5D7)
 
 假设踩内存大小为32，查看上图右边红框标记出来的地方表示128个32字节的内存会挤在1个page上，刚好是32\*128=4096字节。同样，下面80字节的内存块，每256个都挤在5个page上，80\*256=20480=4096\*5。17-32字节的内存分配，都会从这个32档位sizeclass的内存页上去分配，也就是说，如果发生overflow，凶手前后多半也是32字节的，因此受害者是32字节的，如果发生uaf（use-after-free），那么free的内存会被另一个17-32字节的申请者拿走，这个申请者就成为了受害者。
 
@@ -80,7 +80,7 @@ content_hash: sha256:37539de298c9e92a67acaf06b97778e0fa468d70fafad4f16858163a429
 
 针对场景分析给出测试场景建议，以及测试部署规模的预测。
 
-1. **目标：** 复杂问题的测试往往需要分类分段。有这么几种：
+1. **目标**：复杂问题的测试往往需要分类分段。有这么几种：
 
    a. 复现为了找到场景，明确用例是否有效。
 
@@ -90,7 +90,7 @@ content_hash: sha256:37539de298c9e92a67acaf06b97778e0fa468d70fafad4f16858163a429
 2. **用例**：由于越界问题和特定代码相关，因此需要对应用例让故障代码执行到。
 
    最常规的用例就是UI随机测试，但是随机测试效率较低，需要根据场景和内存特征定制用例。同时应用的问题往往和内存的析构相关，因此要重点关注页面退出、资源关闭等场景。
-3. **规模：** 开发应当了解Crash的发生频率，以此预估所需要的测试资源。
+3. **规模**：开发应当了解Crash的发生频率，以此预估所需要的测试资源。
 
    例如某个Crash问题的APR为10（发生10次/千小时），也就是说此问题100小时复现1次，那么也就是在实验室和Beta测试这类综合场景中，大约4台手机测24小时能复现一次。如果在针对性的复现测试中，4台手机测试了24-48小时还不能出现一次同类的Crash，那么说明测试的场景不对。需要根据现场的hilog等日志，再分析出高效的场景。
 
@@ -189,4 +189,4 @@ SUMMARY: HWAddressSanitizer: tag-mismatch (/data/local/tmp/test.out+0x1ad0)
 
 对应的日志结构如下，以#0栈为例，可使用CppCrash类问题分析方法章节[步骤四：基于崩溃栈定位行号](../doccenter-app-quality/bpta-stability-app-crash-cpp-way.md#section14952241528)中介绍的反编译工具llvm-addr2line，输入地址的偏移0x1ad0，即可解析出对应的源代码行号。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/peSDp9WcTLqaR3OdIFfttw/zh-cn_image_0000002838671531.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D5C657A41C66B8EF386821BA395A974CC8EAEAD716E4F62F78711FBA3EB0AD3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/ilOI9Nm6TBaAclgN6pVgbw/en-us_image_0000003600201816.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA471566261E49E0B9FD7D3C4F83DCEB5B438434A77D621FF16E9ED8EFC87541)

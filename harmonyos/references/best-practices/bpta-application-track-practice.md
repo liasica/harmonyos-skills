@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-applicatio
 title: 应用埋点
 breadcrumb: 最佳实践 > 应用架构 > 应用埋点
 category: best-practices
-scraped_at: 2026-12-19T07:35:23+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:59070640c7e58244d6a52aff2acccb8f4be98c0155ccee72f9c8fecfd5f28e92
+scraped_at: 2026-12-29T10:56:47+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:4c06189b6a822446e4d4414abfe275c44c3ecf8cf412ffef102529945de979d8
 ---
 
 ## 概述
@@ -27,19 +27,19 @@ content_hash: sha256:59070640c7e58244d6a52aff2acccb8f4be98c0155ccee72f9c8fecfd5f
 
   **说明** 
 
-  应用事件打点方法hiAppEvent.write()，可将AppEventInfo类型事件进行存储，并通过callback方式实现异步回调。若上报失败，建议采用缓存机制进行后续处理；或重新调用hiappEvent.write埋点，待下次回调时再处理。
+  应用事件打点方法hiAppEvent.write()，可存储AppEventInfo类型事件，并通过callback()方式实现异步回调。若回调中返回错误码（即上报失败），建议采用缓存机制暂存事件数据。后续重新调用hiAppEvent.write()埋点。在该次调用的回调中检查上报结果。
 
 ## 方案介绍
 
-接下来会从（1）组件动态绑定埋点数据；（2）点击埋点方案；（3）曝光埋点方案；（4）页面埋点方案四部分介绍。整体方案使用全局无感监听能力[Class (UIObserver)](../doccenter-references/api/arkts-apis-uicontext-uiobserver.md)和[setOnVisibleAreaApproximateChange](../harmonyos-references/ts-uicommonevent.md#setonvisibleareaapproximatechange)属性实现埋点功能。
+接下来会从（1）组件动态绑定埋点数据；（2）点击埋点方案；（3）曝光埋点方案；（4）页面埋点方案四部分介绍。整体方案使用全局无感监听能力[Class (UIObserver)](../doccenter-references/api/arkts-apis-uicontext-uiobserver.md)和[setOnVisibleAreaApproximateChange()](../harmonyos-references/ts-uicommonevent.md#setonvisibleareaapproximatechange)属性实现埋点功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/LOCjKE-sT_u7Ru60oc1pbA/zh-cn_image_0000002838551113.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=49A4BA21EF525706B21E1E5EE2A904728CABFCD3D3E0965A2D78AD9521216A7B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/0wA2EPMrSECLUgMSvoa7EA/en-us_image_0000003600199921.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=B993C39F8C7E7C6AF62BD1FBFAED6AD418758DEDCC829D5532DEDBACE74D9193)
 
 ### 绑定埋点数据
 
 首先，为需要埋点的组件指定对应的ID值和埋点数据。例如，Button组件的ID可以设为“button-1”，并通过customProperty属性设置key和value，其中key为组件ID，value为埋点数据。为了方便获取，可以将埋点数据统一定义在DataResource中。
 
-```screen
+```typescript
 // entry\src\main\ets\pages\ClickPage.ets
 Button($r('app.string.click_tracing_point_single_component'))
   .width('100%')
@@ -75,16 +75,15 @@ export interface DataResourceType {
 配置完埋点数据并绑定组件后，在EntryAbility中注册点击事件监听，在事件回调中获取触发节点。[Class (UIObserver)](../doccenter-references/api/arkts-apis-uicontext-uiobserver.md)一共提供了两种监听事件：
 
 * [on('willClick')](../harmonyos-references/arkts-apis-uicontext-uiobserver.md#onwillclick12)：用于监听点击事件指令下发情况，所注册回调将于点击事件触发前触发。
-
 * [on('didClick')](../harmonyos-references/arkts-apis-uicontext-uiobserver.md#ondidclick12)：用于监听点击事件指令下发情况，所注册回调将于点击事件触发后触发。
 
-这两种方法都能在用户点击组件时触发回调。本示例使用 `willClick` 监听方式，下面介绍具体实现方案。
+这两种方法都能在用户点击组件时触发回调。本示例使用willClick监听方式，下面介绍具体实现方案。
 
 **实现步骤**
 
 1. 首先实现一个简单页面，在组件上绑定ID和埋点数据。ID可以根据组件名-索引命名，例如代码示例中的两个组件，ID值分别为“button-1”和“button-2”。
 
-   ```screen
+   ```typescript
    // entry\src\main\ets\pages\ClickPage.ets
    Row() {
      Text($r('app.string.click_tracing_point_composite_component'))
@@ -121,7 +120,7 @@ export interface DataResourceType {
      clickCallback(node, uiContext);
    })
    ```
-3. 接着可以根据FrameNode获取当前组件所在的Page和ID值，并且通过[getCustomProperty](../harmonyos-references/js-apis-arkui-framenode.md#getcustomproperty12)获取当前组件绑定的埋点数据。此外FrameNode还提供一些方法获取组件的基础属性，比如组件大小、组件位置以及是否可见等一些信息。具体可以参考[FrameNode](../harmonyos-references/js-apis-arkui-framenode.md#framenode-1)官方文档。
+3. 接着可以根据FrameNode获取当前组件所在的Page和ID值，并且通过[getCustomProperty()](../harmonyos-references/js-apis-arkui-framenode.md#getcustomproperty12)获取当前组件绑定的埋点数据。此外FrameNode还提供一些方法获取组件的基础属性，比如组件大小、组件位置以及是否可见等一些信息。具体可以参考[FrameNode](../harmonyos-references/js-apis-arkui-framenode.md#framenode-1)官方文档。
 
    ```typescript
    // entry\src\main\ets\viewModel\CallBackManager.ets
@@ -187,7 +186,7 @@ export interface DataResourceType {
    }
    ```
 
-除了点击事件外，UIObserver还可以通过[on('scrollEvent')](../harmonyos-references/arkts-apis-uicontext-uiobserver.md#onscrollevent12)监听组件滑动。在滑动开始与结束触发回调并得到滑动偏移量。以[瀑布流](../harmonyos-references/ts-container-waterflow.md#子组件)为例，对WaterFlow和FlowItem设置组件ID。
+除了点击事件外，UIObserver还可以通过[on('scrollEvent')](../harmonyos-references/arkts-apis-uicontext-uiobserver.md#onscrollevent12)监听组件滑动。在滑动开始与结束触发回调并得到滑动偏移量。以[WaterFlow](../harmonyos-references/ts-container-waterflow.md)为例，对WaterFlow和FlowItem设置组件ID。
 
 ```typescript
 // entry\src\main\ets\pages\WaterFlowPage.ets
@@ -232,7 +231,7 @@ uiContext.getUIObserver()
 
 **说明** 
 
-在scrollEvent监听事件中，回调参数的id值仅能精确到外层组件WaterFlow，无法精确到内层FlowItem。 若要在滑动过程中获取各Item组件的曝光比例，请参考第三小节的曝光埋点。
+在scrollEvent监听事件中，回调参数的id值仅能精确到外层组件WaterFlow，无法精确到内层FlowItem。若要在滑动过程中获取各Item组件的曝光比例，请参考第三小节的曝光埋点。
 
 ### 曝光埋点
 
@@ -444,7 +443,7 @@ uiContext.getUIObserver()
 
 **Navigation路由**：
 
-针对Navigation方案，UIObserver提供`navDestinationSwitch`事件，用于监听页面切换，并支持在回调中获取当前页面的切换信息。在`EntryAbility`中统一注册`UIObserver`的`navDestinationSwitch`事件监听。
+针对Navigation方案，UIObserver提供navDestinationSwitch事件，用于监听页面切换，并支持在回调中获取当前页面的切换信息。在EntryAbility中统一注册UIObserver的navDestinationSwitch事件监听。
 
 ```typescript
 // entry\src\main\ets\entryability\EntryAbility.ets
@@ -461,7 +460,7 @@ uiContext.getUIObserver().on('navDestinationSwitch', (info) => {
 | context | UIContext | 页面上下文信息 |
 | from | NavDestinationInfo | NavBar | 来源页 |
 | to | NavDestinationInfo | NavBar | 去向页 |
-| operation | [NavigationOperation](../harmonyos-references/ts-basic-components-navigation.md#navigationoperation11枚举说明) | 页面操作 |
+| operation | NavigationOperation（参考[NavigationOperation枚举说明](../harmonyos-references/ts-basic-components-navigation.md#navigationoperation11枚举说明)） | 页面操作 |
 
 此外还可以通过UIObserver的[on("navDestinationUpdate")](../harmonyos-references/arkts-apis-uicontext-uiobserver.md#onnavdestinationupdate11)事件监听页面的显示与隐藏，回调传参中包含页面名称、状态信息以及页面的唯一标识ID。
 
@@ -477,7 +476,7 @@ uiContext.getUIObserver().on('routerPageUpdate', (info) => {
 })
 ```
 
-比如调用pushPath()从A页面跳转到B页面时，该回调会被触发三次：第一次触发的页面名称为PageB，页面状态为[ABOUT\_TO\_APPEAR](../harmonyos-references/js-apis-arkui-observer.md#routerpagestate)即将显示；第二次触发的页面名称为PageA，页面状态为ON\_PAGE\_HIDE页面隐藏；第三次触发的页面名称为PageB，页面状态为ON\_PAGE\_SHOW页面显示。回调传参同样包含页面上下文、触发事件的页面名称等。
+比如调用pushPath()从A页面跳转到B页面时，该回调会被触发三次：第一次触发的页面名称为PageB，页面状态为ABOUT\_TO\_APPEAR（参考[RouterPageState](../harmonyos-references/js-apis-arkui-observer.md#routerpagestate)）即将显示；第二次触发的页面名称为PageA，页面状态为ON\_PAGE\_HIDE页面隐藏；第三次触发的页面名称为PageB，页面状态为ON\_PAGE\_SHOW页面显示。回调传参同样包含页面上下文、触发事件的页面名称等。
 
 | 字段名 | 类型 | 含义 |
 | --- | --- | --- |

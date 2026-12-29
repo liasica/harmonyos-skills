@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 窗口模式
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备窗口形态 > 窗口模式
 category: best-practices
-scraped_at: 2026-12-19T07:35:26+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:90b0144d4965fa48a816697fc03df471e74b5b1841a3678b5be5bca684080325
+scraped_at: 2026-12-29T10:56:50+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:96f0afe613bf1aa090fbc5e590c3c9f265a5367221274244492f40bc075de258
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ content_hash: sha256:90b0144d4965fa48a816697fc03df471e74b5b1841a3678b5be5bca6840
 * **自由多窗**：自由窗口的大小和位置可自由调整。同一个屏幕上可同时显示多个自由窗口，这些自由窗口按照打开或者获取焦点的顺序在Z轴排布。当自由窗口被点击或触摸时，其Z轴高度提升，并获取焦点。
 * **悬浮窗**：悬浮窗是一种在设备屏幕上悬浮的非全屏应用窗口。一般用于在已有全屏任务运行的基础上，临时处理另一个任务，或短时间多任务并行使用。如浏览网页的同时回复消息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/gCOz1NrbSKCguKw0IkUj4w/zh-cn_image_0000002838771873.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FDE072DF3BAA5B62C9468E87082E14B930D497B6E4E8AB82F9654C4B812F75E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/FvTBF_TdTDWBWNUetF4SBA/en-us_image_0000003600200016.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE2E1D0D9252E0689B2A2D2ABCCA23083507CBA53AA0734F3FCB6126DFC50DB2)
 
 ### 实现窗口模式
 
@@ -207,7 +207,7 @@ updateWindowInfo(): void {
 
 屏幕管理的生命周期如下图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Uzf5o3R2R6ODki6ofRHBjw/zh-cn_image_0000002810491940.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4DB7885EEB8AFC8319F1E8A4E5F538C612F4D16AF1E6A2DBF1B6587485189BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/VYMaesJwT4ud3Kc043njWg/en-us_image_0000003600081528.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0B55A63E5B840EDB70092F927522084AF5A2C8324883FC96D545CC77F3A1ABE "Click to enlarge")
 
 **说明** 
 
@@ -222,7 +222,7 @@ updateWindowInfo(): void {
 
 目前支持两种分屏样式：“上下分屏”和“左右分屏”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/1eVu95yiTyuxsDpBMAbeFA/zh-cn_image_0000002810651932.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCAD53B53F7262F02663F7D31E9C33B1911C5ED09B08BB35D3F89405F38044AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/xsf8-nvqRxK7SxsIeCF_bA/en-us_image_0000003600141475.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1436CB62F3F8B23CF0CAD7A85FC88530D5971380FF73DB87F57DFFE6B3237ED "Click to enlarge")
 
 分屏比例指的是分屏下两应用间尺寸的比例，调整分屏比例会调整应用窗口的大小。
 
@@ -287,14 +287,14 @@ updateWindowInfo(): void {
 
 自由多窗是一种多窗口显示模式，它允许用户在同一屏幕上同时运行多个应用窗口。自由窗口是默认居中启动并向右下方层叠排布，支持无极缩放的窗口。启动后，窗口的大小和位置可自由调整。同一个屏幕上可同时显示多个自由窗口，这些自由窗口按照打开或者获取焦点的顺序在Z轴排布。当自由窗口被点击或触摸时，将导致其Z轴高度提升，并获取焦点。自由窗口下默认显示标题栏，标题栏左侧显示应用图标，右侧显示三键：放大、缩小和关闭，长按或鼠标hover可显示切换至分屏菜单。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/GYpUODSnS5ad438VhViOsw/zh-cn_image_0000002838651851.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B0F5146DB114BA86EB804A82C1A8FABB804B5BA8BF0D3F9136C436E00C603E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/WApjaCuLTLuTfzvG0aTOow/en-us_image_0000003600200017.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B4EF91CF9348CAB010532948D0C199EB0441BBD44C4925534D284BCB1A27CE3)
 
 * 在电脑设备上，应用启动时默认应为自由窗口模式，而非全屏模式。在适配电脑设备时，存在拖动自由窗口导致尺寸过小而引起页面布局异常的问题，开发者可参考[如何限制自由窗窗口尺寸](bpta-multi-device-window-mode.md#如何限制自由窗窗口尺寸)，确保页面正常显示。
 * 在平板设备上，用户需要下拉控制中心，点击自由多窗按钮，切换至自由多窗模式，窗口默认以自由窗口层叠显示。进入自由多窗模式后设备强制横屏，不支持切换竖屏。为优化窗口显示内容，DPI默认调整为最小档，并记忆调整前的DPI，用户可在设置-显示和亮度-字体大小和界面缩放中按需调整。退出自由多窗时恢复到记忆的DPI，如果用户在自由多窗模式下主动调整过DPI，则保持当前值不恢复记忆。
 
 ### 如何限制自由窗窗口尺寸
 
-自适应布局可以保证窗口尺寸在一定范围内变化时，页面的显示是正常的。当窗口尺寸变化较大时，就需要额外借助响应式布局能力（如断点等）调整页面结构以保证显示正常。通常每个断点都需要开发者精心适配，以获得最佳的显示效果，考虑到设计及开发成本等实际因素的限制，应用不可能适配从零到正无穷的所有窗口宽度。
+适应性布局可以保证窗口尺寸在一定范围内变化时，页面的显示是正常的。当窗口尺寸变化较大时，就需要额外借助响应式布局能力（如断点等）调整页面结构以保证显示正常。通常每个断点都需要开发者精心适配，以获得最佳的显示效果，考虑到设计及开发成本等实际因素的限制，应用不可能适配从零到正无穷的所有窗口宽度。
 
 不同设备或不同设备状态，系统默认的自由窗口尺寸的调节范围可能不同。开发者可以在module.json5配置文件的[abilities标签](../harmonyos-guides/module-configuration-file.md#abilities标签)中限制应用中各个Ability的自由窗口尺寸调节范围。配置文件中影响自由窗口尺寸调节范围的字段如下表所示。
 
@@ -361,7 +361,7 @@ updateWindowInfo(): void {
 
    应用窗口拖拽缩放是在电脑和平板设备上使用自由多窗模式时常见的操作，指鼠标点击或手指触控应用窗口边缘，使得应用窗口跟随鼠标或手指位置移动而变化大小的现象，如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/byZqU5QaSJmX273VMi_cmA/zh-cn_image_0000002838771875.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6E6DC183D0A1253EBE59B4E2ECAFA5CBC849A4145A0019F75C4EE1C0BF26F84)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/v44sJZ6iSHSnZuWe9FrsMQ/en-us_image_0000003600081529.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=452BD7F133C585384EE37D9B29DF6A58EC08EA854144337F64415A85BD7F8684)
 
    对于窗口拖拽缩放有两种限制方式：
 
@@ -395,7 +395,7 @@ updateWindowInfo(): void {
 
 应用窗口拖动是在电脑和平板设备上使用自由多窗时常见的操作，指鼠标点击或手指触控应用窗口在屏幕区域内拖动，应用窗口跟随鼠标或手指位置移动的现象，如下图所示。对于使用默认标题栏的窗口，系统提供了高性能的应用窗口拖动能力。而对于没有标题栏或需要自定义标题栏的窗口，需要开发者调用系统提供的拖动能力来实现。本章节将重点探讨这一类窗口拖动场景的高性能开发方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/WHWkY8aSRA-9bzW9-rBvaw/zh-cn_image_0000002810491942.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=E967019CEBD0AE97D15F6F079CD1A997E5161EA12A64F3115D90B977658F9A57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/tSQx8wYPT4eaIAFTPD5lzw/en-us_image_0000003600141476.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3389D6A9269F6A4E30F13951731775AE19DBD013A3E686D7C1E4E08C7468A05)
 
 **实现方案**
 
@@ -643,7 +643,7 @@ struct Index {
 
 ## 悬浮窗口模式适配
 
-针对应用进入悬浮窗出现的页面内容截断、挤压、堆叠等问题，开发者可以参考多设备界面开发中的[界面布局响应式变化](../doccenter-multi-device/bpta-multi-device-responsive.md)和[界面元素自适应变化](../doccenter-multi-device/bpta-multi-device-adaptive.md)内容，使应用可以自适应窗口的大小变化。
+针对应用进入悬浮窗出现的页面内容截断、挤压、堆叠等问题，开发者可以参考多设备界面开发中的[界面布局响应式变化](../doccenter-multi-device/bpta-multi-device-responsive.md)和[界面元素适应性变化](../doccenter-multi-device/bpta-multi-device-adaptive.md)内容，使应用可以适应窗口的大小变化。
 
 常见悬浮布局适配问题分为以下三类
 
@@ -655,7 +655,7 @@ struct Index {
 
 ### 界面被截断，无法上下滑动，应用分屏后内容显示不全，无法通过上下滑动展示未显示的内容
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/0bPZTFdVS0Ob22pBTHApQA/zh-cn_image_0000002810651934.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=28CA42ABCF184CB427224F424FA5531F8527CDE4DE12E5AD9210894B8D139C64)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/dfqw-q0kQCmJM_emMoxDFg/en-us_image_0000003600200018.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=F538D7476D563C2E6138E523F855495A399D91496F2AC53F9FB941BC63209E22)
 
 **原因**
 
@@ -723,11 +723,11 @@ export struct Question1Correct {
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/UVkCNw8AQmiG2nzaA5Lz5w/zh-cn_image_0000002838651853.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=83F33C9BC036A875B3FAB5D49C6B48CAF877210D99321AA3D9A721050541B00E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/dAA_bcxgQm2a040SpXzg3w/en-us_image_0000003600081530.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=887F9D0B71A061DD9C36912293094E320A981A8B3C0D064FC8E35BAB61623EEA)
 
 ### XComponent视频画面在分屏页面显示不全，视频播放界面分屏后，视频被截断显示不全
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/p58cf657T-aV0jne3UKZcw/zh-cn_image_0000002838771877.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=E54C1D15A858DBA278CDC40176F5872F3843DE9669F18607891B2DC37AE83BC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/a99tV7rdTsaVE8Uw-Uj5MA/en-us_image_0000003600141477.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABAD2656B8983E03A03C6973FAC246FCE33BDC81BE820FA753A13CC44AE275DF)
 
 **原因**
 
@@ -786,11 +786,11 @@ export struct Question2Correct {
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/By3_NnLKTbyi6NLhtUF_dA/zh-cn_image_0000002810491944.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AEBFAD0B485573DB527ED81F73C301921CB6EEC79F974AA801C183EC0259FF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/EqZxzmUcQSa-72VnCpg8kg/en-us_image_0000003600200019.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=25220DA857AA72C58C0757B4EC8BCE0C26EE2302F9FF769780E3085672116A03)
 
 ### Video组件在分屏状态下截断，Video组件在分屏状态下，视频播放界面被截断显示不全
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/17KsAIM6RBuCrB7JQzbekA/zh-cn_image_0000002810651936.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=9241DD3CD4666E0DAC6C02528C23C982B96CD97F0C1B673350FD246A31A0162E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/6mwNDrWcTpW7kgmEmlvesA/en-us_image_0000003600081531.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE2805C7A21B57E4B9305E3B8D090B9B25D770BB5AF5AC98B3FC882C1D6CFCA8)
 
 **原因**
 
@@ -840,11 +840,11 @@ export struct Question3Correct {
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/kLN6T6OLSmu98GiCVeSiMA/zh-cn_image_0000002838651855.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=856513A554AD5BBCE934B925D26F30150D96DEFA4A0954CF7D884939119AC98D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Qv5M-wDWQoq-ERJiAaigOA/en-us_image_0000003600141478.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EE5DE4424C1224EFBFAFB9DE4017A73972EFEC697B9DA209A4D2CB9ED53F0A3)
 
 ### 子组件超出父组件的范围，子组件显示超出了父组件范围，无法通过上下滑动显示完全
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/x1e_emQ4SxuY96fNTbSZ1g/zh-cn_image_0000002838771879.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E74162738574539798003F0288C3FBAD8215DBA84602F90BA126F35FC696DD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/IrGyOa6iRMqnxhZs7DxzZg/en-us_image_0000003600200020.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BA2064E9385289686337F228324685C2FC3BF9124DB4E7AAD97AA75E3196507)
 
 **原因**
 
@@ -909,11 +909,11 @@ customDialogComp() {
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/RmCFPp0_QEu5q9Z1RBeMpQ/zh-cn_image_0000002810491946.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=B235BED27F239A1569AD26BF4C140476408F36E7AB658A1676979A3683C42F45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/FfZI-U9JQ7yFOz-S_FMbjA/en-us_image_0000003600081532.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE47DBC5CF2AFE53E96569D8C91AEBA8C549AF85D28401181E95BB9410D529E8)
 
 ### Image组件在分屏状态下显示异常，应用进入分屏后，随着窗口变小，Image组件显示不全，页面布局显示异常
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/-IsbOOMJR36dWCxLMHCBPg/zh-cn_image_0000002810651938.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=42F74E9CC2E7FAA2EE3E97500642D16BE8AED9162A9940D86C0F5DF0EC466D69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/JVVCCNaOTA6hgafGsXHyTA/en-us_image_0000003600141479.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=3015C1B78EFDCD4EABC99178491177CCECB2204D9D4DA2CF836185CA37F23459)
 
 **原因**
 
@@ -997,11 +997,11 @@ export struct Question5Correct {
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/QM0B2PscRR2kZlyQnRKuDA/zh-cn_image_0000002838651857.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE6CBB5809FD3AC7A81EA0907FBC83D1B979F3B3B9C73860A7D1C9A4CE674E12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Flg12bcxSMiC9RqKqnEtqQ/en-us_image_0000003600200021.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B0AE533B00FEBDAD21F95D2BB6A1347D00E65C5ACD1AF9C4FA396B64CCBC4C1)
 
 ### 弹窗布局错乱，进入分屏后弹窗页面内容显示错乱，底部按钮挡住弹窗内容
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/IfVvU934Rcip2WZTPxrWOA/zh-cn_image_0000002838771881.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=54CB409D20A43A77CB015C63C16730F782E3CF1C6416B77C82E6C9A00E8DB118)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/5MOqUfn4SQaXs_efc8ngig/en-us_image_0000003600081533.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E626A7D2624AD1B3CB962B96A4006E1238DFBFE6559FEE6E7B0BEF60264DDC1)
 
 **原因**
 
@@ -1087,13 +1087,13 @@ struct CustomDialogComp {
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/PTg6LCsYR7e1AouoI8uSZg/zh-cn_image_0000002810491948.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=A984980F13A9E6AC4459ABF9483243CDB52ED8DE2C76316D356E434C22210538)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/MDpenVEIRFmQRYtoP5Sihw/en-us_image_0000003600141480.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AA8C6E6D7AF40E9963C995A06B2630BBE234D897A6B87224CB3B59CA9A4EACF)
 
 ### 沉浸模式下顶部窗口控制条避让问题
 
 沉浸式应用在悬浮窗场景下，顶部操作栏无法操作，应用分屏后，视图和悬浮窗顶部重合的区域无法响应操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/VEI1qbrkQoWIzDngZXlEZA/zh-cn_image_0000002810651940.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB18C2AE9FAC7AFDB0699FF2779197C9D5EDD316A950B3F2FD75A1637841B1F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/n_O1TZUWSOGvyc2reUWjsw/en-us_image_0000003600200022.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BE2014E6B91301E0C87E155B561CBA6FCDD4621E9B682348A67FF0C4454849D)
 
 **原因**
 
@@ -1205,11 +1205,11 @@ export struct Question7Correct {
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/S5Ud2ZazQOeZyVXbAZS1jA/zh-cn_image_0000002838651859.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E0EEB2CE8D2D2162FACEF7207F96B995295964C4DDA9A368A6F92935778C7F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/LYyrvSubSR-Uhn1IwKsyhg/en-us_image_0000003600081534.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=16F83E6D31645FA07F3D64336B4C8FE773928CDB356093A71074D226201A8950)
 
 ### 视频或游戏类应用在横屏模式下开启悬浮窗，若应用未适配横屏悬浮窗，可能会导致内容显示不全，影响用户体验
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/ywPDVAXbSDOI2kOofh7j4Q/zh-cn_image_0000002838771883.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=96558E2ECC6A405501DDEBA1E85B06D71A755177082D3B0D8F18F8CDDAA387FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/DjWxWGnRTUCxDKCij8oZSA/en-us_image_0000003600141481.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACA82EF7E192F53840146757E660E30D197AE06214B1338BA5A86C9ADFDF4C08)
 
 **原因**
 
@@ -1291,4 +1291,4 @@ export struct Question8Correct {
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/txXTSCI9QiG1OFfrugFsXg/zh-cn_image_0000002810491950.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=48447EB9C2A6BDA1364D01F6D55313FBDFB2462818505B18D239D3E03C05C3FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/g83H36ClQCSzEkwymJPAVA/en-us_image_0000003600200023.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=4068D48CB6FFFA43642A40A84A77D5F6136F11CD02800C1DA3D246B865439FF6)

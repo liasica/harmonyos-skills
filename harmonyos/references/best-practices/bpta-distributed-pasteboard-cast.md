@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-distribute
 title: 跨设备剪贴板
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 跨设备剪贴板
 category: best-practices
-scraped_at: 2026-12-19T07:35:22+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:4825583a6bbf9a6c8efb1370127dd94130a32611d9f7323f711bf4c81ac26ef7
+scraped_at: 2026-12-29T10:56:46+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:83735460786b0fa374efc1fecc4dd3ffbec04963b29494b59ce53e984f51a693
 ---
 
 剪贴板分为本地剪贴板和跨设备剪贴板，本地剪贴板提供设备内的内容复制粘贴，跨设备剪贴板提供跨设备的内容复制粘贴。
@@ -14,11 +14,11 @@ content_hash: sha256:4825583a6bbf9a6c8efb1370127dd94130a32611d9f7323f711bf4c81ac
 
 当开发者正在开发一款浏览器类应用，或是备忘录、笔记、邮件等富文本编辑类应用时，均可接入跨设备剪贴板，提升用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/71pK4K0CQcKJ_pwgz2r5ZA/zh-cn_image_0000002838707067.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233521Z&HW-CC-Expire=31536000000&HW-CC-Sign=39BCD0695EE899093A17D8B2A1DA53EC2E66DDD75D1B63070C9F23293405CFE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/7JgKljyETWq9bG4Uu7LqHQ/en-us_image_0000003600081965.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025646Z&HW-CC-Expire=31536000000&HW-CC-Sign=70012597A45FA936E840BE9990FA5FF9493145DA03D1DC2BAF6EBC0C6CD7A3CC)
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/GCU9mefLSxqz93a5yAJj8g/zh-cn_image_0000002810427140.png?HW-CC-KV=V1&HW-CC-Date=20261218T233521Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF91EE8AAE450C23CF0CBEAB784479F9BFA72874D818B79A9E1B8866C1105B5C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/AajsEWY8TCuj3iwT-djwFA/en-us_image_0000003600141912.png?HW-CC-KV=V1&HW-CC-Date=20261229T025646Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF4A59344CD92717657E01E58AD2AF27825C5F31D46935787744527C2B86E91C)
 
 1. 用户在设备A复制数据。
 2. 系统剪贴板服务将处理相关数据，并完成数据同步。此过程开发者不感知。

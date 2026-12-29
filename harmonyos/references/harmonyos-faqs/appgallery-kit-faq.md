@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/appgallery-kit-
 title: 常见问题
 breadcrumb: FAQ > 应用服务开发 > 应用市场服务（AppGallery Kit） > 常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:10:05+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:ca1e0517f0f46186c21eeeae506e698f75d8020a731b44d142a392d3552eb351
+scraped_at: 2026-12-29T10:58:36+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:c75561ac8590dcc2a34831cbab17e34490523dd02dde4288706f70e2680c14d4
 ---
 
 * **[AppGallery邀请测试创建与使用常见问题](appgallery-kit-faq-0001.md)**
@@ -27,7 +27,7 @@ content_hash: sha256:ca1e0517f0f46186c21eeeae506e698f75d8020a731b44d142a392d3552
 * **[隐私声明和用户协议，若用户没同意该如何处理](appgallery-kit-faq-0017.md)**
 * **[动态图标及名称配置切换常见问题](appgallery-kit-faq-0018.md)**
 * **[应用发布签名证书与配置文件常见问题](appgallery-kit-faq-0019.md)**
-* **[鸿蒙上架证书公钥指纹appId常见问题](appgallery-kit-faq-0020.md)**
+* **[上架证书公钥指纹appId常见问题](appgallery-kit-faq-0020.md)**
 * **[开发者账号证书申请共用与生命周期常见问题](appgallery-kit-faq-0022.md)**
 * **[应用上架审核驳回常见问题排查](appgallery-kit-faq-0023.md)**
 * **[应用测试及上架发布全流程常见问题](appgallery-kit-faq-0024.md)**

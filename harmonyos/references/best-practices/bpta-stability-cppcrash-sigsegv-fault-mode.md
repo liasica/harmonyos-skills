@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: SIGSEGV无效内存访问故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > CppCrash故障模式说明 > SIGSEGV无效内存访问故障模式说明
 category: best-practices
-scraped_at: 2026-12-16T17:15:27+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:3b4e3087b3aad9dcb0b84cf37248461e2743d08ee8f52716e805536de514ee1c
+scraped_at: 2026-12-29T10:56:57+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:034fbe78be485a9b0358dd09fc8a45ee2c057dafbce0beb1583fa31c2dc08224
 ---
 
 ## SEGV\_MAPERR不存在的内存地址
@@ -707,7 +707,7 @@ Maps:
    .text:000000000000C514                 MOV             W1, WZR
    ```
 
-   故障指令为STR W0, [SP, #0x420+var\_41C]，其操作是将W8寄存器的值进行压栈，而故障地址为0x0000007e6f57afb4，其地址不在栈空间7e6f57b000-7e6fd79000的范围内，属于栈溢出问题。
+   故障指令为STR W0, [SP,#0x420+var\_41C]（实际偏移为 SP+0x4），其操作是将函数参数寄存器W0的值写入当前栈帧的局部变量位置；由于此前SUB SP, SP, #0x410指令已使栈指针越过栈底边界，该写入指令访问的故障地址0x0000007e6f57afb4不在栈空间7e6f57b000-7e6fd79000范围内，从而触发栈溢出。
 3. 代码分析。
 
    查看栈顶代码发现，RecursiveFunction函数出现了递归调用，而且函数中有一个局部变量，大小为1024，当出现递归调用时，进行压栈会快速消耗栈空间，导致栈溢出。
@@ -1170,7 +1170,7 @@ pstate:0000000020001000 esr:0000000092000047
 
    参考[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)使用llvm-addr2line工具对0000000000019fd0偏移地址进行解析（本例中也可以使用DevEco Studio故障日志的直接跳转功能），代码指向函数return所在行，这也符合步骤2中分析的在进行后向cfi检查。
 
-   继续分析函数实现，char buff[16]申请栈16字节栈内存，但是memset修改了64KB的内存。由于栈内存布局是向下生长，所以缓冲区的内存地址是小于进入函数时压栈的寄存器地址，在进行越界写操作时，修改了栈上内存导致的故障。
+   继续分析函数实现，char buff[16]仅在栈上分配了16字节缓冲区，而随后的循环向其写入了64字节（0x41），发生了48字节的栈缓冲区越界写。由于栈内存布局是向下生长，所以缓冲区的内存地址是小于进入函数时压栈的寄存器地址，在进行越界写操作时，修改了栈上内存导致的故障。
 
 分析结论：不当的缓存操作，踩栈踩到了lr寄存器导致故障。结合上面步骤2中的汇编代码绘制故障时的内存布局如下：
 

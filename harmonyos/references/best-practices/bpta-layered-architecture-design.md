@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-layered-ar
 title: 分层架构设计
 breadcrumb: 最佳实践 > 应用架构 > 分层架构设计
 category: best-practices
-scraped_at: 2026-12-19T07:35:23+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:5788c11b9454fd07b32f9ab0ce3729a0ebbb072ac32765eeaaad53201d97f4ab
+scraped_at: 2026-12-29T10:56:47+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:92ca17e75813d5da676062fbd241220f533c1779b6342b2684698d7ef923eee4
 ---
 
-HarmonyOS 应用的分层架构设计基于一套代码工程，支持华为手机、电脑等1+8全场景设备，实现了“一次开发，多端部署”的开发理念。
+HarmonyOS应用的分层架构设计基于一套代码工程，支持华为手机、电脑等1+8全场景设备，实现了“一次开发，多端部署”的开发理念。
 
 HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能力层，构建了清晰、高效、可扩展的设计架构。
 
@@ -18,7 +18,7 @@ HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能�
 
 **图1** 分层架构逻辑模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Qqjxgf06Qe-unzj4-9n6Xw/zh-cn_image_0000002810391818.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=36B38E2EF008239FFA83EAEC742D3F9BD16A34B535A39BD48C2F25D999DD0B10)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/5JhK3y9KQHmn17SeVndfdA/en-us_image_0000003600081425.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4944197D7B22B01C5F7A8C7D4914A4EE42A657689FB3DE53025C3ABB5B21218)
 
 * **产品定制层**
 
@@ -51,7 +51,7 @@ HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能�
 
 **图2** 分层架构开发模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/WKz5uQ5kSpmj-J3dx5rUxA/zh-cn_image_0000002810551830.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=73C99EAA129FAA0976AE3D0334F6E6FDE3AEDCD852E35A97B798A75083579D57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ZxTcp1ZCTv2MmpvBruvzKA/en-us_image_0000003600141372.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=26461066043F834C766D90D2A0F22DC51EFAA008021836E7C5D0F3A8E4C3E5D6)
 
 * **产品定制层**
 
@@ -72,7 +72,7 @@ HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能�
 
 **图3** 分层架构部署模型（不同设备的定制）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/BYboWrVFQhOAOp8hZG5UrA/zh-cn_image_0000002838551745.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=68B3231C135E0A98593D470095E77A58F45D686DF939005AE53E51B28F840C31)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/V1MKUs2tSR2qaITu2N6hVQ/en-us_image_0000003600199914.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=D75BD18E31CED365C7340184170040A803BA1076F5AC168DF7FDF7CEC9DF6C53)
 
 应用程序（.app文件）在流水线或应用市场上被解包为N个Entry类型的HAP和N个Feature类型的HAP，根据设备类型和使用场景部署到不同设备，实现多端统一用户体验。
 

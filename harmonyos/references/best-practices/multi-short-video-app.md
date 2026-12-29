@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-short-vid
 title: 多设备短视频界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备短视频界面
 category: best-practices
-scraped_at: 2026-12-19T07:35:28+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:322e091ba81b31811ff04a3c3a326a5badae7247fcfc3dd130cfcebec8cb756f
+scraped_at: 2026-12-29T10:56:51+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:a660e2dc3e8c5d05d6f47a6719e7c74e342d94b58f0bcbaee715dd17a2551ad5
 ---
 
 ## 概述
@@ -30,7 +30,7 @@ content_hash: sha256:322e091ba81b31811ff04a3c3a326a5badae7247fcfc3dd130cfcebec8c
 
 短视频应用的UX设计可参考影音娱乐类多设备响应式设计指南的[短视频](../design-guides/responsive-design-examples1-0000001957369849.md#section286164710457)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/uBBXmZoORy2QOmi-xESgeg/zh-cn_image_0000002810491814.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=60D46642C04EE07F9C4246F500B829CC9967F58F0FC7EE6340DF244254E41EE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/VQMnk_m6Qeq8myDyydm3WA/en-us_image_0000003600081770.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=21399E26AAB064E72F156A3D3163146140DFFA6DC896CD7C85EAC365EB9004F8)
 
 ## 工程管理
 
@@ -44,7 +44,7 @@ content_hash: sha256:322e091ba81b31811ff04a3c3a326a5badae7247fcfc3dd130cfcebec8c
 
 短视频应用采用分层推荐架构，将代码工程按products、features、common三个层级组织。各层级设计如下：
 
-* products层：短视频应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑、智慧屏和手表。由于手表、电脑及智慧屏设备的界面布局与其他设备差异较大，因此在products层单独创建名称为“wearable”、“pc”及“tv”的HAP包，分别作为手表、电脑及智慧屏设备的应用入口；而直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备上的界面布局整体相似，部分差异可通过“一多”[自适应布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)进行适配，因此在products层创建一个名称为“default”的HAP包作为这些设备的应用入口。
+* products层：短视频应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑、智慧屏和手表。由于手表、电脑及智慧屏设备的界面布局与其他设备差异较大，因此在products层单独创建名称为“wearable”、“pc”及“tv”的HAP包，分别作为手表、电脑及智慧屏设备的应用入口；而直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备上的界面布局整体相似，部分差异可通过“一多”[适应性布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)进行适配，因此在products层创建一个名称为“default”的HAP包作为这些设备的应用入口。
 * features层：短视频应用包含三个核心业务模块，分别为视频播放页（adaptive\_video）、评论区（comment）和个人主页（individual）。在features层中，为各业务模块分别创建对应的HAR包，供products层按需引用。各业务模块相互独立，无依赖关系，便于后续维护与迭代。
 * common层：为实现代码复用、减少冗余，在common层创建了一个基础（multishortvideobase）能力HAR包。该包集中存放了公共常量、断点工具、空白页组件、全局封装的导航组件、图文组件及窗口管理工具等需被多个模块共用的基础能力，供其他模块统一调用。
 
@@ -195,7 +195,7 @@ content_hash: sha256:322e091ba81b31811ff04a3c3a326a5badae7247fcfc3dd130cfcebec8c
   在HAP包的module.json5文件中[abilities标签](../harmonyos-guides/module-configuration-file.md#abilities标签)下配置orientation属性为follow\_desktop，详细信息参考窗口旋转中[其他方向类型](../harmonyos-guides/window-rotation.md#其他方向类型)的跟随桌面旋转模式。
 * 窗口沉浸式
 
-  根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）的沉浸式效果，可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)方案。全屏、分屏和悬浮窗模式的沉浸式通过窗口的[setWindowLayoutFullscreen()](../harmonyos-references/arkts-apis-window-window.md#setwindowlayoutfullscreen9)方法实现。同时需进行动态安全区避以保证显示效果。自由窗口模式下使用窗口的[setWindowDecorVisible()](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)方法传入参数false隐藏标题栏，仅保留右上角三键，使应用页面延展至标题栏区域实现沉浸式效果。
+  根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）的沉浸式效果，可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)方案。全屏、分屏和悬浮窗模式的沉浸式通过窗口的[setWindowLayoutFullscreen()](../harmonyos-references/arkts-apis-window-window.md#setwindowlayoutfullscreen9)方法实现。同时需进行动态安全区避让以保证显示效果。自由窗口模式下使用窗口的[setWindowDecorVisible()](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)方法传入参数false隐藏标题栏，仅保留右上角三键，使应用页面延展至标题栏区域实现沉浸式效果。
 
 ### 首页
 
@@ -207,7 +207,7 @@ content_hash: sha256:322e091ba81b31811ff04a3c3a326a5badae7247fcfc3dd130cfcebec8c
 
 **界面开发**
 
-首页借助“一多”自适应布局的延伸能力、缩放能力和响应式布局的栅格系统，实现不同断点下的布局效果，具体介绍及实现方案如下表所示：
+首页借助“一多”适应性布局的延伸能力、缩放能力和响应式布局的栅格系统，实现不同断点下的布局效果，具体介绍及实现方案如下表所示：
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
@@ -233,7 +233,7 @@ content_hash: sha256:322e091ba81b31811ff04a3c3a326a5badae7247fcfc3dd130cfcebec8c
 | --- | --- | --- |
 | 1 | 标题区 | 类直板机使用[半模态转场](../harmonyos-references/ts-universal-attributes-sheet-transition.md)自带的标题区，其他类型设备使用[Text](../harmonyos-references/ts-basic-components-text.md)组件及[Image](../harmonyos-references/ts-basic-components-image.md#image-1)组件组合实现。 |
 | 2 | 评论区 | 使用响应式组件[List](../harmonyos-references/ts-container-list.md)及[Repeat](../harmonyos-references/ts-rendering-control-repeat.md)循环渲染实现评论展示。 |
-| 3 | 输入区 | 使用[TextInput](../harmonyos-references/ts-basic-components-textinput.md)组件实现。通过[layoutWeight](../harmonyos-references/ts-universal-attributes-size.md#layoutweight)属性实现自适应拉伸，确保在不同断点下均横向铺满屏幕。 |
+| 3 | 输入区 | 使用[TextInput](../harmonyos-references/ts-basic-components-textinput.md)组件实现。通过[layoutWeight](../harmonyos-references/ts-universal-attributes-size.md#layoutweight)属性实现适应性拉伸，确保在不同断点下均横向铺满屏幕。 |
 
 ### 个人作品页
 
@@ -252,7 +252,7 @@ content_hash: sha256:322e091ba81b31811ff04a3c3a326a5badae7247fcfc3dd130cfcebec8c
 | --- | --- | --- |
 | 1 | 账号信息及交互 | 不同断点交互按钮及账号信息的展示位置不同，通过点击头像进入个人作品页显示关闭按钮，通过页签点击我的进入个人作品页显示搜索及更多按钮。 |
 | 2 | 作者简介 | 使用[Text](../harmonyos-references/ts-basic-components-text.md)组件实现作者信息的展示。 |
-| 3 | 作品区 | 使用网格容器[Grid](../harmonyos-references/ts-container-grid.md)实现。通过[columnsTemplate](../harmonyos-references/ts-container-grid.md#columnstemplate)属性，动态调整不同断点下的显示列数。结合[aspectRatio](../harmonyos-references/ts-universal-attributes-layout-constraints.md#aspectratio)属性，实现视频预览图在不同断点下的自适应缩放。 |
+| 3 | 作品区 | 使用网格容器[Grid](../harmonyos-references/ts-container-grid.md)实现。通过[columnsTemplate](../harmonyos-references/ts-container-grid.md#columnstemplate)属性，动态调整不同断点下的显示列数。结合[aspectRatio](../harmonyos-references/ts-universal-attributes-layout-constraints.md#aspectratio)属性，实现视频预览图在不同断点下的适应性缩放。 |
 
 **说明** 
 
@@ -266,7 +266,7 @@ content_hash: sha256:322e091ba81b31811ff04a3c3a326a5badae7247fcfc3dd130cfcebec8c
 
 短视频应用首页主要为推荐精品短视频。根据功能设计，将应用首页相关内容划分为5个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/SU7vjmdORm-K1VJHC818uA/zh-cn_image_0000002838771755.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=7647E0D1BEEA73C67373D27C6A7369ACA466D7CDCA823EB1F2CD384A62B9D1F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/ho4PiApxTNmwddhGKv1krg/en-us_image_0000003600081775.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDD6DC5015B901FE414759CF43EAA00F2E08D90362725DF98C084C4F2EC0E439)
 
 **界面开发**
 
@@ -294,7 +294,7 @@ content_hash: sha256:322e091ba81b31811ff04a3c3a326a5badae7247fcfc3dd130cfcebec8c
 
 短视频应用首页主要推荐精选视频，满足用户观看需求。根据功能设计，将应用首页相关内容划分为4个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/M-U4aQaVS7SjDpCAxeK_lQ/zh-cn_image_0000002810491822.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=800C41CA2BAF20492389AE427A70139FA70E8C1E55AC7C24BBAA89D12B8DBA77)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/QwRYsVX6R_-1ThHffJ2vjQ/en-us_image_0000003600141722.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=47B54C5548AA15F604247EB766B8E3DF3DD5B0F42E21717256A6036600849B82)
 
 **界面开发**
 
@@ -319,7 +319,7 @@ content_hash: sha256:322e091ba81b31811ff04a3c3a326a5badae7247fcfc3dd130cfcebec8c
 
 短视频应用首页主要推荐精选视频，满足用户观看需求。根据功能设计，将应用首页相关内容划分为4个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/VDIudaHgTYqJm7DcgFlNPw/zh-cn_image_0000002810651814.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBCCD63E7DE163595D9F3582AF5C8D969435C75D558EF6273FA70AC614DB6AD2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/6srXlbPqTkqQcKRGqIrRfA/en-us_image_0000003600201264.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=675F0A1C6D1F564C168909200371F2B0B5A285646712BB5FF36806D657A0D1F1)
 
 **界面开发**
 

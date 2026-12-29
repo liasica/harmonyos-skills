@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 组件布局场景
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 界面布局响应式变化 > 组件布局场景
 category: best-practices
-scraped_at: 2026-12-19T07:35:27+08:00
-doc_updated_at: 2026-12-18
+scraped_at: 2026-12-29T10:56:50+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:91064beca0d97eff9b02f77565554ec20b71d4e05c67b1fa0e3c6bdd8743f205
 ---
 

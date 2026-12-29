@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-live-strea
 title: 弱网直播优化
 breadcrumb: 最佳实践 > 技术创新 > 通讯 > 弱网直播优化
 category: best-practices
-scraped_at: 2026-12-19T07:35:22+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:b15456fb8aecd486d70fa210d6d4199f99ff396b53a0cb9932a867a6e3feb184
+scraped_at: 2026-12-29T10:56:47+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:6a0f1c593cab98b64a76235ed9693b596590ffe639fb5646ddbe8a48bbe4d49b
 ---
 
 ## 概述
@@ -28,11 +28,11 @@ QUIC（Quick UDP Internet Connections）协议是一种基于UDP的传输协议�
 
 QUIC协议通过多路复用和拥塞控制等核心特性，在高并发、移动网络及弱网场景下实现更高效、更可靠的数据传输。多路复用允许在同一连接上并行传输多个数据流，有效避免TCP的队头阻塞问题；拥塞控制机制能更好地适应弱网环境，在高丢包、高时延的网络下仍能保持稳定传输。
 
-下面通过ijkplayer阐述RCP\_QUIC的适配过程。ijkplayer是OpenHarmony环境下的一款基于FFmpeg的视频播放器。集成[Remote Communication Kit（远场通信服务）](../harmonyos-references/remote-communication-api.md)提供的QUIC传输能力需要完成两项核心工作：[FFmpeg支持QUIC传输](bpta-live-streaming-optimization.md#FFmpeg支持QUIC传输)协议支持，[ijkplayer层](bpta-live-streaming-optimization.md#ijkplayer层)支持QUIC URL解析与播放。
+下面通过ijkplayer阐述RCP\_QUIC的适配过程。ijkplayer是OpenHarmony环境下的一款基于FFmpeg的视频播放器。集成[Remote Communication Kit（远场通信服务）](../harmonyos-references/remote-communication-api.md)提供的QUIC传输能力需要完成两项核心工作：[FFmpeg支持QUIC传输](bpta-live-streaming-optimization.md#ffmpeg支持quic传输)协议支持，[ijkplayer层](bpta-live-streaming-optimization.md#ijkplayer层)支持QUIC URL解析与播放。
 
 FFmpeg层QUIC传输的适配主要包含创建连接、终止连接、创建数据流、数据读写、关闭数据流等核心操作。整体流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/kfU847fSQV2xOmYYGogo_g/zh-cn_image_0000002810587084.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=066084426F0E9D15F7F18C99810FF94FE4D7523FDD1DDEDC67EFE764396201D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/j49LubDSSWmfXXL7RS1Z_Q/en-us_image_0000003600081989.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=993987149BFDA253CD622CD4B626E50598695BC7C68B5D34D1965F5952027DDC)
 
 ## 实现流程
 
@@ -52,7 +52,7 @@ FFmpeg层QUIC传输的适配主要包含创建连接、终止连接、创建数�
 6. 使用[HMS\_Rcp\_QuicConnStreamSend()](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicconnstreamsend)通过数据流发送数据。
 7. 传输完成之后使用[HMS\_Rcp\_QuicConnDestroy()](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicconndestroy)销毁连接对象，关闭所有流并释放连接资源；使用[HMS\_Rcp\_QuicDestroySession()](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicdestroysession)销毁会话对象，释放全局资源。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/zuqI7onRTS6WjGwbeX_snw/zh-cn_image_0000002838707019.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=143D36E04D5D0C614F9511DA28DCA167E3FA20B07249260A7E303C9CA3E293F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/OAH527Y1SVGJSfOJ8uqIsA/en-us_image_0000003600141936.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=39A219C91F9EDAF8455069E1C2BF4DB10F7E6E6E33FF82ACCC6356A559C082B8)
 
 ## FFmpeg支持QUIC传输
 

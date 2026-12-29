@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 应用句柄泄漏故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 句柄泄漏故障模式说明 > 应用句柄泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-12-19T07:35:40+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:f58fd4ab44e3faf548ada252826f9c7de8e7de02bd6ac122c2a09a93631fe082
+scraped_at: 2026-12-29T10:56:59+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:5241491aec97e9e9d8a5770ada8fb7bf79ac88c1d3d49a4ac796768ffbd65194
 ---
 
 ## 概述
@@ -31,7 +31,7 @@ content_hash: sha256:f58fd4ab44e3faf548ada252826f9c7de8e7de02bd6ac122c2a09a93631
 
 ### 问题分析思路
 
-开发者可以参考[运维态分析方法](bpta-stability-fdleak-fault-mode-overreview.md#运维态分析方法)和[开发态分析方法](bpta-stability-fdleak-fault-mode-overreview.md#开发态分析方法)对句柄泄漏问题进行分析。
+开发者可以参考[运维态分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#运维态分析方法)和[开发态分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#开发态分析方法)对句柄泄漏问题进行分析。
 
 ### 案例：文件句柄泄漏
 
@@ -59,21 +59,21 @@ content_hash: sha256:f58fd4ab44e3faf548ada252826f9c7de8e7de02bd6ac122c2a09a93631
    5	/data/storage/el2/base/files/hiappevent/databases/ap*ev*nt.db-wal
    3	/dev/null
    ```
-3. 如果获取到了句柄栈，可以按照[句柄栈分析方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄栈分析方法)提供的步骤依次分析，通过单击下图1处导入句柄栈文件，再依次单击下图2-4处，可筛选出泄漏的调用栈如下图5、6处所示：
+3. 如果获取到了句柄栈，可以按照[句柄栈分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#句柄栈分析方法)提供的步骤依次分析，通过单击下图1处导入句柄栈文件，再依次单击下图2-4处，可筛选出泄漏的调用栈如下图5、6处所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ctF7_1t3RqWHW8VQ4fGuTQ/zh-cn_image_0000002810391304.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=87BFC2B5894D1EE22344CDEA58F925D6FBA932B2FB03AD36BDECE37995C6FB28)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/AN3yKhi8QK2xHY3opCLEEA/en-us_image_0000003600201805.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=14A9AFFC9CC696CCBA7B079446A08ED7B9C78BBBE36DE484D49F2E03B0AA0D4A)
 4. 分析调用栈指向的代码段，发现FileHandleLeakUvWork()函数正在循环申请文件句柄，且未释放，最终导致了句柄泄漏，调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/kH0Jf8IPSH-DBJ2eaRBNyA/zh-cn_image_0000002838551241.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=19A5E7D7A50704A2194015EFF2D955C77587488D0A9A1FC93DDE550B2F331D6C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/q0xHOHJlTaW8kGpN_HTL5A/en-us_image_0000003600082317.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=746FAC34D45A5B79E21774C60CCA009FE293ECAF6DE8CCFC892DE7F3B79C3AD9)
 
 **开发态问题案例分析思路**
 
-1. 按照[开发态分析方法](bpta-stability-fdleak-fault-mode-overreview.md#开发态分析方法)提供的步骤完成录制后，依次单击下图1、2处，可找到泄漏句柄的申请调用栈如下图3处框中所示：
+1. 按照[开发态分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#开发态分析方法)提供的步骤完成录制后，依次单击下图1、2处，可找到泄漏句柄的申请调用栈如下图3处框中所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/gJlijD6dRDipLnf7TVbxKw/zh-cn_image_0000002838671243.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E04EBD804D93C0B5A0D56F9BEEC3243AC7BBDFAD0BA304960318ABDD13A0F1F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/mwItrwp5Rrus9Tn1mhyDAw/en-us_image_0000003600142264.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EF4234BB5137AF6B034B94199BDED172138CA71F0767D2A3FB2A96595707EEA)
 2. 分析调用栈指向的代码段，发现FileHandleLeakUvWork()函数正在循环申请文件句柄，且未释放，最终导致了句柄泄漏。调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/mm3ghRi0S5SH3fRR0ZevWA/zh-cn_image_0000002838551227.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DDD80D3E8E41F59F02E81E66C37F3ADE1AE7B946D19DECB38654D4D34939663)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/YVX42X7pTMmBgtt_eN2NTQ/en-us_image_0000003600201806.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA9145E63562335C8FD5EDA6E7CC495343A20B6AF7F9FB6FD7C13308B4E2EFDC)
 
 **修复建议**
 
@@ -130,11 +130,11 @@ xample.dfx_test 6611 54 17411 1657
 2. 查看inode和对端进程，两方进程通信持有的inode相同，PeerTid一般就是对端进程的pid。如果出现大量相同PeerTid，可以通过命令行或者流水日志搜索获取该pid对应的进程，再结合业务逻辑，追踪到相应代码。
 3. 关注应用代码中是否使用socket()等接口创建socket句柄，排查其生命周期是否存在泄漏。
 
-参考[句柄栈日志获取方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄栈日志获取方法)获取到句柄栈日志后，开发者可以参考[句柄栈分析方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄栈分析方法)进行下一步定位。
+参考[句柄栈日志获取方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#句柄栈日志获取方法)获取到句柄栈日志后，开发者可以参考[句柄栈分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#句柄栈分析方法)进行下一步定位。
 
 **开发态问题分析思路**
 
-如果应用发生了socket句柄泄漏，可以参考[开发态分析方法](bpta-stability-fdleak-fault-mode-overreview.md#开发态分析方法)，尝试按场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位句柄泄漏问题。
+如果应用发生了socket句柄泄漏，可以参考[开发态分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#开发态分析方法)，尝试按场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位句柄泄漏问题。
 
 ### 案例：socket句柄泄漏
 
@@ -143,7 +143,7 @@ xample.dfx_test 6611 54 17411 1657
 **运维态问题案例分析思路**
 
 1. 通过订阅[资源泄漏事件](../harmonyos-guides/resource-leak-events.md)，当应用发生句柄泄漏故障时，开发者可以在沙箱中获取到句柄泄漏相关的故障日志/data/storage/el2/log/resourcelimit/RESOURCE\_OVERLIMIT\_XXXX\_XXXX.log。
-2. 参考[句柄基础日志分析方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄基础日志分析方法)，根据以下基础维测日志确认泄漏的句柄类型为socket。
+2. 参考[句柄基础日志分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#句柄基础日志分析方法)，根据以下基础维测日志确认泄漏的句柄类型为socket。
 
    ```screen
    Leaked fd Top 10:
@@ -159,25 +159,25 @@ xample.dfx_test 6611 54 17411 1657
    2	/dev/kmsg
    ```
 3. 参考[问题分析思路](bpta-stability-app-fdleak-fault-mode.md#问题分析思路-1)，分析详细日志中inode、PeerTid等数据，可进一步缩小排查范围。
-4. 如果获取到了句柄栈，可以按照[运维态分析方法](bpta-stability-fdleak-fault-mode-overreview.md#运维态分析方法)提供的步骤依次分析，通过单击下图1处导入句柄栈文件，再依次单击下图2-4处，可筛选出泄漏的调用栈如下图5、6处所示：
+4. 如果获取到了句柄栈，可以按照[运维态分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#运维态分析方法)提供的步骤依次分析，通过单击下图1处导入句柄栈文件，再依次单击下图2-4处，可筛选出泄漏的调用栈如下图5、6处所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/TihDm1VZSEmOuuwbFKvC_g/zh-cn_image_0000002810551310.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=699858671A81843CF8031A38D33EB123F9E6EE16AF7587B2DCADCF0C561F7680)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/jV4qjZrUTVq9bNV8gK7vBw/en-us_image_0000003600082318.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB13B3CF9F90AE3CDC48F90F5995EB436F4FEADD9CE532D44A792947036D6D65)
 5. 分析调用栈指向的代码段，发现SocketFDLeak()函数正在循环调用CreateSocketAndLeak()函数，后者会申请socket句柄，且未释放，最终导致了句柄泄漏，调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/PlBlcF4yT1-Cd9-rbeCcqA/zh-cn_image_0000002810551316.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8DE315708E6A5E498E6C9A4AF476CBB2287F5077B120F87B6110C26349E6A64)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/rAtez98sSnidzxtpC9PPTA/en-us_image_0000003600142265.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6443BCC97A4BBBBD5F3D149A84A080E0E4A10C1930CA9B9504BFE8A50DA4E11)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/_hwc-w_1SHW2l45b2YqfJQ/zh-cn_image_0000002838551229.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=F427FF48A48274F8F89A3114A30A24361BA5A9C9DAA7A332D8FC9EF11A8C7E27)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/x9oVn9dDTJ2EfXxRg2e_bw/en-us_image_0000003600201807.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9F64CCC3198E19B1366B55B21AF6FD40182AB6C4605A16F7F77002212A47112)
 
 **开发态问题案例分析思路**
 
-1. 按照[开发态分析方法](bpta-stability-fdleak-fault-mode-overreview.md#开发态分析方法)提供的步骤完成录制后，依次单击下图1、2处，在下图3处可找到泄漏句柄的申请调用栈。
+1. 按照[开发态分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#开发态分析方法)提供的步骤完成录制后，依次单击下图1、2处，在下图3处可找到泄漏句柄的申请调用栈。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/GWLBeyKRS7e9MKJZfPTKsg/zh-cn_image_0000002838671259.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6CE480474EDA3DE70FA3096EE6B1954930A09C2AAA5E7DA56E3BEC0E39EC140)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/IlHPnuH-QK-09OasMwGcpQ/en-us_image_0000003600082319.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C4DEAAB6F24FB3DFA0648501ADA95F16E11A860C73DB5C8F01F473A9C09AC2B)
 2. 分析调用栈指向的代码段，发现SocketFDLeak()函数正在循环调用CreateSocketAndLeak()函数，后者会申请socket句柄，且未释放，最终导致了句柄泄漏，调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/fRUm7Eo_Sdau8KW5LzeqlQ/zh-cn_image_0000002838671261.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=89E750CD4977A5E95EC28CFC90D8BD15C5F518979DEF291E997783346DB30C21)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/jtdUS0YCSDGp4WgbWGjBCw/en-us_image_0000003600142266.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E5DFF1EB7E2FB4EE7E384120BCCF6B98459ACD7EF300C0981941A07D34146DC)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/_kFy29G0R0CUCdCxnTAqbw/zh-cn_image_0000002838671247.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=7849F733B63D5DA2EF5BBD027FF1BAD540A2C029D0A0D60BD25F5203AD87416B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/SUxZlquxREOy4VPYWfUkWg/en-us_image_0000003600201808.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=9363414695B95ED00025EA39792AFA875A7F6CB6202726920CB07B73D742B77D)
 
 **修复建议**
 
@@ -200,7 +200,7 @@ pipe句柄是一种单向通信管道，依托于内核中的环形缓冲区，�
 
 **运维态问题分析思路**
 
-开发者可以根据[句柄基础日志分析方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄基础日志分析方法)对日志中的top10进行分析，如果类型为pipe的句柄数量最多，那么可以将当前句柄泄漏问题定位为pipe句柄泄漏问题。
+开发者可以根据[句柄基础日志分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#句柄基础日志分析方法)对日志中的top10进行分析，如果类型为pipe的句柄数量最多，那么可以将当前句柄泄漏问题定位为pipe句柄泄漏问题。
 
 ```screen
 Leaked fd Top 10:
@@ -231,11 +231,11 @@ xample.dfx_test 20767 12 / 8564 16 16 16
 2. 对于命名pipe句柄，可以进行排查，如果大量句柄PipeName相同，则可以根据名称定位到主要泄漏点。
 3. 关注应用代码中是否使用pipe()和pipe2()等接口创建pipe句柄，排查其生命周期是否存在泄漏。
 
-参考[句柄栈日志获取方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄栈日志获取方法)获取到句柄栈日志后，开发者可以参考[句柄栈分析方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄栈分析方法)进行下一步定位。
+参考[句柄栈日志获取方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#句柄栈日志获取方法)获取到句柄栈日志后，开发者可以参考[句柄栈分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#句柄栈分析方法)进行下一步定位。
 
 **开发态问题分析思路**
 
-如果应用发生了pipe句柄泄漏，可以参考[开发态分析方法](bpta-stability-fdleak-fault-mode-overreview.md#开发态分析方法)，尝试按场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位句柄泄漏问题。
+如果应用发生了pipe句柄泄漏，可以参考[开发态分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#开发态分析方法)，尝试按场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位句柄泄漏问题。
 
 ### 案例：pipe句柄泄漏
 
@@ -244,7 +244,7 @@ xample.dfx_test 20767 12 / 8564 16 16 16
 **运维态问题案例分析思路**
 
 1. 通过订阅[资源泄漏事件](../harmonyos-guides/resource-leak-events.md)，当应用发生句柄泄漏故障时，开发者可以在沙箱中获取到句柄泄漏相关的故障日志/data/storage/el2/log/resourcelimit/RESOURCE\_OVERLIMIT\_XXXX\_XXXX.log。
-2. 参考[句柄基础日志分析方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄基础日志分析方法)分析以下基础维测日志，可以确认泄漏的句柄类型为pipe。
+2. 参考[句柄基础日志分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#句柄基础日志分析方法)分析以下基础维测日志，可以确认泄漏的句柄类型为pipe。
 
    ```screen
    Leaked fd Top 10:
@@ -259,21 +259,21 @@ xample.dfx_test 20767 12 / 8564 16 16 16
    3	/sys/kernel/debug/tracing/trace_marker
    2	/dev/urandom
    ```
-3. 如果获取到了句柄栈，可以按照[运维态分析方法](bpta-stability-fdleak-fault-mode-overreview.md#运维态分析方法)提供的步骤依次分析，通过下图1处导入句柄栈文件，再依次单击下图2-4处，可筛选出泄漏的调用栈如下图5、6处所示：
+3. 如果获取到了句柄栈，可以按照[运维态分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#运维态分析方法)提供的步骤依次分析，通过下图1处导入句柄栈文件，再依次单击下图2-4处，可筛选出泄漏的调用栈如下图5、6处所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/jsmuey7tR5WOSQY8_5h67g/zh-cn_image_0000002838551243.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=469EDF4416DDA9B6D414FC30C29E48D0E3B3FC8428896F33B496E3C6670A2721)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/v_5vywgpTaKOZSGcjElvDg/en-us_image_0000003600082320.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CBCEEC90D94CC2EDEB184429B9FA77D5ACBEB5713EE21F6E9A7ACEC91B39DBA)
 4. 分析调用栈指向的代码段，发现PipeFDLeak()函数正在循环申请pipe句柄，且未释放，最终导致了句柄泄漏，调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/IAo9fiOzQlKOwowU8uY0Jg/zh-cn_image_0000002838671257.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE01B171568C2843E98EEFEBBACED338FC3527A774D8EE45AEB6B4E0E1237F06)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/Dmui3dqyQbu1zM7wXPNv7g/en-us_image_0000003600142267.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=EADF7A4C69D591B942A3DD0703447495F24E1CDB91AB4D1C2A77DC2E88FD90A0)
 
 **开发态问题案例分析思路**
 
-1. 按照[开发态分析方法](bpta-stability-fdleak-fault-mode-overreview.md#开发态分析方法)提供的步骤完成录制后，并依次单击下图1、2处，在下图3处可找到泄漏句柄的申请调用栈。
+1. 按照[开发态分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#开发态分析方法)提供的步骤完成录制后，并依次单击下图1、2处，在下图3处可找到泄漏句柄的申请调用栈。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/QtXRe1V1Q7qnuQSoqkdJTw/zh-cn_image_0000002810391314.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=A04B9FAC780551F0319B10BA0D0C804E768F5FF5FDB89E3A6BD6CEB22D5B5E4C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/B6eG_C9UT_iXw_hamRI3KQ/en-us_image_0000003600201809.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3865EA9DB5BCC6A8A16EDC4048AC5F86C8086D636DD07D5ACFBEE3EB3BB1759)
 2. 分析调用栈指向的代码段，发现PipeFDLeak()函数正在循环申请pipe句柄，且未释放，最终导致了句柄泄漏，调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/l_wffHIWQeyLfOacUPdX0A/zh-cn_image_0000002838551233.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=43C334BCB231AC3AA101DCC6AA914F315DB2652A9E0DE4D7CBFCE4B1EDBEB1BA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/TX4i9uISR62F7qpWZKsFJg/en-us_image_0000003600082321.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=B202B2B7FC73DA4EF19AEFABFF40048CF73A148DA5F9B356C0AE36F1E3499ED9)
 
 **修复建议**
 
@@ -289,13 +289,13 @@ ASHMEM句柄：匿名共享内存句柄，用于大量数据的跨进程通信�
 
 * 未正确关闭文件描述符：创建ASHMEM区域后未及时调用close()释放句柄，导致系统资源泄漏。
 * 异常处理不完善：代码执行中发生异常或进入错误分支时，未能清理已分配的资源，致使句柄残存。
-* ArkTS开发中的典型遗漏：使用Ashmem.[create()](../harmonyos-references/js-apis-rpc.md#create9-2)后未调用[closeAshmem()](../harmonyos-references/js-apis-rpc.md#closeashmem8)，或使用[createPixelMap()](https://developer.huawei.ditamap)后未执行对应的释放操作（如[release()](https://developer.huawei.ditamap)），从而造成内存与句柄双重泄漏。
+* ArkTS开发中的典型遗漏：使用Ashmem.[create()](../harmonyos-references/js-apis-rpc.md#create9-2)后未调用[closeAshmem()](../harmonyos-references/js-apis-rpc.md#closeashmem8)，或使用[createPixelMap()](../harmonyos-references/arkts-apis-image-imagesource.md#createpixelmap7)后未执行对应的释放操作（如[release()](../harmonyos-references/arkts-apis-image-pixelmap.md#release7)），从而造成内存与句柄双重泄漏。
 
 ### 问题分析思路
 
 **运维态问题分析思路**
 
-开发者可以根据[句柄基础日志分析方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄基础日志分析方法)对日志中的top10进行分析，如果类型为ASHMEM的句柄数量最多，那么可以将当前句柄泄漏问题定位为ASHMEM句柄泄漏问题。
+开发者可以根据[句柄基础日志分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#句柄基础日志分析方法)对日志中的top10进行分析，如果类型为ASHMEM的句柄数量最多，那么可以将当前句柄泄漏问题定位为ASHMEM句柄泄漏问题。
 
 ```screen
 Leaked fd Top 10:
@@ -311,7 +311,7 @@ Leaked fd Top 10:
 3	/sys/kernel/debug/tracing/trace_marker
 ```
 
-除了使用运维态问题分析方法中展示的通用方法外，ASHMEM作为特殊类型句柄，会有进程详细的维测信息输出如下所示，分析方法可参考[ASHMEM内存基础维测日志分析方法](bpta-stability-ashmemleak-fault-mode-overreview.md#ashmem内存基础维测日志分析方法)。
+除了使用运维态问题分析方法中展示的通用方法外，ASHMEM作为特殊类型句柄，会有进程详细的维测信息输出如下所示，分析方法可参考[ASHMEM内存基础维测日志分析方法](../doccenter-app-quality/bpta-stability-ashmemleak-fault-mode-overreview.md#ashmem内存基础维测日志分析方法)。
 
 ```screen
 Process ashmem detail info:
@@ -328,11 +328,11 @@ composer_host	1467	53	328281	1465	dev/ashmem/gralloc_shared_attr	4096	4096	22
 composer_host	1467	60	328281	1465	dev/ashmem/gralloc_shared_attr	4096	4096	4392
 ```
 
-此外，针对ASHMEM句柄泄漏问题，可参考[句柄栈日志获取方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄栈日志获取方法)提取句柄申请调用栈日志，进而结合[句柄栈分析方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄栈分析方法)定位到申请句柄的具体代码位置。
+此外，针对ASHMEM句柄泄漏问题，可参考[句柄栈日志获取方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#句柄栈日志获取方法)提取句柄申请调用栈日志，进而结合[句柄栈分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#句柄栈分析方法)定位到申请句柄的具体代码位置。
 
 **开发态问题分析思路**
 
-如果应用发生了ASHMEM句柄泄漏，可以参考[开发态分析方法](bpta-stability-fdleak-fault-mode-overreview.md#开发态分析方法)，尝试按场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位句柄泄漏问题。
+如果应用发生了ASHMEM句柄泄漏，可以参考[开发态分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#开发态分析方法)，尝试按场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位句柄泄漏问题。
 
 ### 案例：ASHMEM句柄泄漏
 
@@ -341,7 +341,7 @@ composer_host	1467	60	328281	1465	dev/ashmem/gralloc_shared_attr	4096	4096	4392
 **运维态问题案例分析思路**
 
 1. 通过订阅[资源泄漏事件](../harmonyos-guides/resource-leak-events.md)，当应用发生句柄泄漏故障时，开发者可以在沙箱中获取到句柄泄漏相关的故障日志/data/storage/el2/log/resourcelimit/RESOURCE\_OVERLIMIT\_XXXX\_XXXX.log。
-2. 参考[句柄基础日志分析方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄基础日志分析方法)，根据以下基础维测日志，可以确认泄漏的句柄类型为ASHMEM。
+2. 参考[句柄基础日志分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#句柄基础日志分析方法)，根据以下基础维测日志，可以确认泄漏的句柄类型为ASHMEM。
 
    ```screen
    Leaked fd Top 10:
@@ -357,25 +357,25 @@ composer_host	1467	60	328281	1465	dev/ashmem/gralloc_shared_attr	4096	4096	4392
    3	/sys/kernel/debug/tracing/trace_marker
    ```
 3. ASHMEM基础维测日志提供了申请的各个节点信息，可参考[问题分析思路](bpta-stability-app-fdleak-fault-mode.md#根因描述-3)分析ASHMEM句柄的具体使用业务，缩小排查范围。
-4. 如果获取到了句柄栈，可以按照[运维态分析方法](bpta-stability-fdleak-fault-mode-overreview.md#运维态分析方法)提供的步骤依次分析，通过单击下图1处导入句柄栈文件，再依次单击下图2-4处，筛选出泄漏的调用栈如下图5、6处所示：
+4. 如果获取到了句柄栈，可以按照[运维态分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#运维态分析方法)提供的步骤依次分析，通过单击下图1处导入句柄栈文件，再依次单击下图2-4处，筛选出泄漏的调用栈如下图5、6处所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/eyvthiJdS0iq6UJ29Xdb6g/zh-cn_image_0000002810391312.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=11BA3D97509185D374BB1AA09B783270B79793D5752C7940B0E2B2688537BEA2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/-q3sBGyJRFCMvzlmXtpIHg/en-us_image_0000003600142268.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1080DC853F909A9DBAFF9351D8DA4248CFE5511B3E07D83BA4934D6AE372FAB)
 5. 分析调用栈指向的代码段，发现AshmemFDLeak()函数正在循环调用AshmemCreate()函数，之后又进入AshmemOpenLocked()函数申请ASHMEM句柄，且未释放，最终导致了句柄泄漏，调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/f5yXk7yBRb6BIpn39PP39g/zh-cn_image_0000002838671255.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE52A6832FCB9ADA99FF71E48377929F8FDD80A65360ADD03ED27FED95C2B26B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/nPdq1G3YTYaYweb1K7yWEA/en-us_image_0000003600201810.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=8173681B394CE0A28C13516BA55E4A22A5879E3E3267938E63568D1B1FA24A67)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/P2wBc9TTQte6JDICxfyqEg/zh-cn_image_0000002810551324.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB39C63B4C64921A6296C9B556918558F591355678FB1A0EAF7A409FC2BAB4AA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/xgNnoeYYTCqx7R5gOj5Clw/en-us_image_0000003600082322.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C250F67343E1DA0053D25249EB06D50992C59A93D2782A7231A20A48C969E82)
 
 **开发态问题案例分析思路**
 
-1. 按照[开发态分析方法](bpta-stability-fdleak-fault-mode-overreview.md#开发态分析方法)提供的步骤完成录制后，依次单击下图1、2处，可找到泄漏句柄的申请调用栈如下图3处所示：
+1. 按照[开发态分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#开发态分析方法)提供的步骤完成录制后，依次单击下图1、2处，可找到泄漏句柄的申请调用栈如下图3处所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/hj8LFdn3S4i1FLl9E0GECQ/zh-cn_image_0000002810391306.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA03EC8EA608255B57D80D23D4A342DCC9364750593FED86FEF67084AF9CB05C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/0boTVRt_RZScYZUrQq96gA/en-us_image_0000003600142269.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F39005C0C2805E464E62F5C2360B0AFF06A641F8127B9A84D113B73D0850F91)
 2. 分析调用栈指向的代码段，发现AshmemFDLeak()函数正在循环调用AshmemCreate()函数，之后又进入AshmemOpenLocked()函数申请ASHMEM句柄，且未释放，最终导致了句柄泄漏，调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/WgYWAbM2TgiGMZm3-IYbgw/zh-cn_image_0000002810391320.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=2802B6E4036F29CBE2C89BC7C4D49F710CF0B8890E6E430C17ED6F0DFE6263AF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/zry0fwGxSZ6fCop9JA3JNQ/en-us_image_0000003600201811.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=28C83EC5AE1B47C2E8763F432F0E38EC176C520F3F37212C50EC8455771CE981)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/RkxYrpTpRba5xSMbfYmQ5A/zh-cn_image_0000002810551320.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=B04316622B7B92C1D1BA8230CBF4CBE5A443A0446226FF72595B250AD599B180)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/cOga4IDwSFGApY6qOm9iCw/en-us_image_0000003600082323.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=45216DEEB88E83CC4379688FEF27D877CBC58F92788AFA66EC600DEBE1803F59)
 
 **修复建议**
 
@@ -392,13 +392,13 @@ dmabuf句柄：硬件直接访问内存的句柄。dmabuf句柄泄漏根因包�
 
 * 未正确关闭文件描述符：创建dmabuf区域后未及时调用close()释放句柄，导致系统资源泄漏。
 * 异常处理不完善：代码执行中发生异常或进入错误分支时，未能清理已分配的资源，致使句柄残留。
-* ArkTS开发中的典型遗漏：使用[OH\_NativeBuffer\_Alloc()](../harmonyos-references/capi-native-buffer-h.md#oh_nativebuffer_alloc)后未调用[OH\_NativeBuffer\_Unreference()](../harmonyos-references/capi-native-buffer-h.md#oh_nativebuffer_unreference)，或使用[createPixelMap()](https://developer.huawei.ditamap)后未及时释放，导致dmabuf句柄大量堆积，造成资源泄漏。
+* ArkTS开发中的典型遗漏：使用[OH\_NativeBuffer\_Alloc()](../harmonyos-references/capi-native-buffer-h.md#oh_nativebuffer_alloc)后未调用[OH\_NativeBuffer\_Unreference()](../harmonyos-references/capi-native-buffer-h.md#oh_nativebuffer_unreference)，或使用[createPixelMap()](../harmonyos-references/arkts-apis-image-imagesource.md#createpixelmap7)后未及时释放，导致dmabuf句柄大量堆积，造成资源泄漏。
 
 ### 问题分析思路
 
 **运维态问题分析思路**
 
-开发者可以根据[句柄基础日志分析方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄基础日志分析方法)对日志中的top10进行分析，如果类型为dmabuf的句柄数量最多，那么可以将当前句柄泄漏问题定位为dmabuf句柄泄漏问题。
+开发者可以根据[句柄基础日志分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#句柄基础日志分析方法)对日志中的top10进行分析，如果类型为dmabuf的句柄数量最多，那么可以将当前句柄泄漏问题定位为dmabuf句柄泄漏问题。
 
 ```screen
 Leaked fd Top 10:
@@ -427,9 +427,9 @@ xample.dfx_test	28812   	77      	131563520	5398    	1428    	allocator_host	src
 xample.dfx_test	28812   	80      	130965504	8829    	37152   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-32188836-mimetype-png	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0
 ```
 
-开发者可以先参考[DMA内存基础日志分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#dma内存基础日志分析方法)找到可疑的dmabuf句柄，并分析对应的组件以及关联的业务场景，以缩小排查范围。
+开发者可以先参考[DMA内存基础日志分析方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#dma内存基础日志分析方法)找到可疑的dmabuf句柄，并分析对应的组件以及关联的业务场景，以缩小排查范围。
 
-通过[句柄栈日志获取方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄栈日志获取方法)获取到栈日志后，开发者还可以按照以下步骤进行分析，定位至泄漏点：
+通过[句柄栈日志获取方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#句柄栈日志获取方法)获取到栈日志后，开发者还可以按照以下步骤进行分析，定位至泄漏点：
 
 1. 单击下图1处Open File按钮导入句柄栈日志。
 2. 选择VM:others泳道，如下图2处，其对应的是dmabuf句柄信息。
@@ -437,7 +437,7 @@ xample.dfx_test	28812   	80      	130965504	8829    	37152   	xample.dfx_test	sr
 4. 单击下图4处选择Created & Existing，筛选申请并且未释放的句柄及其调用栈。
 5. 找到申请异常的dmabuf句柄及其调用栈，如下图5、6处框选的内容。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/1WjwHL17Qo-DHB00XT0okw/zh-cn_image_0000002838551239.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=469BBD2ADDADF69DD2AC3A54D2D76B38D0B5698D8C7CEA384FBA1331E4681781)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/vykg9IK2R_OAIwrDEbiF1Q/en-us_image_0000003600142270.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=E368F233BF99181F66C422CA6DF84F52CA4776F21C2896861387C4944A84C1C5)
 
 **开发态问题分析思路**
 
@@ -456,7 +456,7 @@ xample.dfx_test	28812   	80      	130965504	8829    	37152   	xample.dfx_test	sr
 如果开发者在运维态遇到此问题，可以按照如下步骤进行分析：
 
 1. 通过订阅[资源泄漏事件](../harmonyos-guides/resource-leak-events.md)，当应用发生句柄泄漏故障时，开发者可以在沙箱中获取到句柄泄漏相关的故障日志/data/storage/el2/log/resourcelimit/RESOURCE\_OVERLIMIT\_XXXX\_XXXX.log。
-2. 参考[句柄基础日志分析方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄基础日志分析方法)分析以下基础维测日志，可以确认泄漏的句柄类型为dmabuf。
+2. 参考[句柄基础日志分析方法](../doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview.md#句柄基础日志分析方法)分析以下基础维测日志，可以确认泄漏的句柄类型为dmabuf。
 
    ```screen
    Leaked fd Top 10:
@@ -473,12 +473,12 @@ xample.dfx_test	28812   	80      	130965504	8829    	37152   	xample.dfx_test	sr
    ```
 3. 如果获取到了句柄栈，可以按照[问题分析思路](bpta-stability-app-fdleak-fault-mode.md#问题分析思路-4)中的运维态分析思路提供的步骤依次分析，通过下图1处导入句柄栈文件，再依次单击下图2-4处，可筛选出泄漏的调用栈如下图5、6处所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/9V6qL-vBQ6urlXam24tcGA/zh-cn_image_0000002838551231.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0D04F1E5B252249C992EB2E3D026285FDC7B160B47CFD8321817D4A7D560553)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/273TuN2ZS063nZ1osjiG-w/en-us_image_0000003600201812.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=E208AAD11CA041C529DE4202484B9851FCF069D0236CC1A59B792CA45BDE8E5C)
 4. 分析调用栈指向的代码段，发现应用InitLeak()函数正在循环调用ResourceFactory::CreateResource()函数，之后又进入DmaBufResource::Acquire()函数，申请dmabuf句柄，且未释放，最终导致了句柄泄漏。调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/XOVvyYBJSXanKztP_jpK4g/zh-cn_image_0000002810391318.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=722401B60C5A2064A6C09DD3031AAF4ABBBA0FE50D097EFB5F72CEF046EF9C4F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/tllaVXSFQ5-J3AYkJhhIxw/en-us_image_0000003600082324.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=E427487BCC563A1E6CEF3E83D4966407FB6AB0034A4F693654155285F0FEF5CF)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/WYuo0ppeQFKga0n_slyWxA/zh-cn_image_0000002838671249.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=631B2F13C80CCD8F51759DC6033D70C14CAC45BA3D1FB78495081D2B1F2A44E0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/r68MZRMDQ2q3YQ7z18QllA/en-us_image_0000003600142271.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=970AF2AEB03A31939F8397B2BA93C7B77A5AE9140D8D0F115609306D2E953390)
 
 **开发态问题案例分析思路**
 
@@ -486,12 +486,12 @@ xample.dfx_test	28812   	80      	130965504	8829    	37152   	xample.dfx_test	sr
 
 1. 按照[问题分析思路](bpta-stability-app-fdleak-fault-mode.md#问题分析思路-4)中开发态问题分析思路提供的步骤完成录制，并依次单击下图1、2处，在下图3处可找到泄漏句柄的申请调用栈。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/9CXgvq-iSMS3VTT0JIrGYQ/zh-cn_image_0000002838671251.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=61718EFBADB6E0D932368533EE6A212090C9374811700B91F020495344464DBC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/onRh9ChrQvWj1QiXgQ9Slg/en-us_image_0000003600201813.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=71168E8FDD442851D5A3B7C3C3E53BF0A997F057F52C831B7DDD14D5F2CF1A2E)
 2. 分析调用栈指向的代码段，发现应用InitLeak()函数正在循环调用ResourceFactory::CreateResource()函数，之后又进入DmaBufResource::Acquire()函数，申请dmabuf句柄，且未释放，最终导致了句柄泄漏。调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/WZvnK9sMT76hXsfTtmP4Qg/zh-cn_image_0000002838671239.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=43F2EF8CB7609507FD320C63B8C915ED3F8E629CE3740A5A146FB53472DAEAF3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/VkmKiIKPSJCqksFjAMM_5w/en-us_image_0000003600082325.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=97207DF0C37E848E38A2EEEDB9F9F40C2B4375ABBD03F876AE2C90C61F107C28)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/iLx3mW8TRbyFS5UzjLE7hQ/zh-cn_image_0000002810551318.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6F366E21DD9455E54B144BD0B4E4DCF4675596ECB79E87FF3BE766CF0C31BAD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/WVEWOKUgSOKfyDcZyIjRzg/en-us_image_0000003600142272.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2BBAE79E68A5C7F501EA6BDC0062926732C44D6D1C5ED4B40E82405F5E02426)
 
 **修复建议**
 

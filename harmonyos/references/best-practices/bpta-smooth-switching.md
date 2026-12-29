@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smooth-swi
 title: 在线短视频流畅切换
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 在线短视频流畅切换
 category: best-practices
-scraped_at: 2026-12-19T07:35:30+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:08bd6e8a98f7c585330bcb0d861d7aba090c2bebd5daa7db2f10ffc42743e2ce
+scraped_at: 2026-12-29T10:56:52+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:4baf8584bce67bbf3c56ac705304f8c9281f09eefaf12669cbba601b5ead16cc
 ---
 
 ## 概述
@@ -28,7 +28,7 @@ content_hash: sha256:08bd6e8a98f7c585330bcb0d861d7aba090c2bebd5daa7db2f10ffc4274
 
 **图1** **在线短视频滑动切换效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/nQtTQFChR7ipaGZG1c1vvg/zh-cn_image_0000002839206789.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=21D774BF892A09DBE31A5619A43B6792860BAD1FDC5EE16AEB6D05C400F39D3F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/jrYTb90pRZSipG5NeqjAGg/en-us_image_0000003600201365.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CFAEBFCDE3D6A4D69F074EFBBAB1C682FC34DD1BB00CFD079CD2FD8926CAC5B)
 
 ## 场景说明
 
@@ -98,13 +98,13 @@ AVPlayer：
 
 **图2** **功能时序图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/hLCxBrcCR2SQG-JPXIKejg/zh-cn_image_0000002811006884.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9A1F9DD54E27EDE1C49C053C8643EF37744E7FA51904B7E7CF363A37E66D91A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/SRQIM3alQEucm8pj19mmkQ/en-us_image_0000003600081877.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B880F924159AC1689223DCEB1FABBFEFC38BEBD0C17E43F26031FBCFCED71D4)
 
 ### 在线短视频快速切换
 
 **图3** **实现流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/vHsRdfSeTxuKCGE3fK0CaA/zh-cn_image_0000002839126779.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1C2581B3F83D9F4C75292B82E89A5E4DF2695FA084C16409FCAA5764EA8AAFF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/iygQDRwpTAKrssu2hRh5nA/en-us_image_0000003600141824.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=5158DC33824216E2B0109DDB91A3AC34095ACDA27978A5043DCE8B39D594E321)
 
 **关键点**
 
@@ -122,7 +122,7 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 
 **图4** **视频懒加载示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/3wXn0Sj9T4mXIr12EN0OXw/zh-cn_image_0000002811166870.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A63E9DAA41CB1C045F9E0D41728D4BDAC5667E847B39D84EEED578FB5A050B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/TDLjbRUtQo-JgxO4weR3Ew/en-us_image_0000003600201366.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=05BF754AFFB1B35028953CF4E3A0FF04AC86C4B7778DC2EE1A7AF28B9D32D419)
 
 **异步视频预加载**
 
@@ -132,13 +132,13 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 
 **图5** **单视频加载示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/p3N5naddSI-DWkEQmdUjfg/zh-cn_image_0000002839206791.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C89C2FC71C39EFBCF86950CB2869F9EF22AB696936AF265AB92575A7B16D725)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/ndrXy_AWRbi2IkdJJ4V0Nw/en-us_image_0000003600081878.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=37D06AE96843F4B186A3BE1AEA1EEB83DFA9F324701B2C6EA2772412E495A9B1)
 
 （2）播放视频A时，提前预加载视频B。切换短视频时，可以立即播放已预加载的视频B，从而减少切换时间，提升切换性能。
 
 **图6** **异步视频预加载示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ZOznpQQzQPayxu0Yf32irw/zh-cn_image_0000002811006886.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A76ACB8C49FC0E1D19FD1E903E6A7CCBEE769EF37B73F1EF599BCED59FB113F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/GlZFNbbSSJi4nYFLE00PPQ/en-us_image_0000003600141825.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8B85FA86678253D20937CCD9524EAD00046EA63431FB4FF9A047A9D4BEB69D5)
 
 **视频播放预启动接力**
 
@@ -152,7 +152,7 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 
 **图7** **视频播放预启动接力示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/9xtYTQ6pQLOlZneFBY7Mkw/zh-cn_image_0000002839126781.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=827A2843C78E5A8D1A718F6B1A090B46E200CBD36B1277E76E68832819274A97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/LAjTU8RmRQCMlEpvGuCt7Q/en-us_image_0000003600201367.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=135AF41052C372BBFBC17E256E6F0148124883655EE25D24B9F68EE5F838A370)
 
 **开发步骤**
 
@@ -250,44 +250,43 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
        pauseVideo(this.avPlayer, this.curIndex, this.index);
        this.isPlaying = false;
        this.trackThicknessSize = Const.TRACK_SIZE_MIN;
-     } else {
-       hilog.info(DOMAIN, TAG,
-         `enter indexChange play. curIndex: ${this.curIndex}, index: ${this.index}, isPageShow: ${this.isPageShow}.`);
-       // Key point: When the index(curIndex) of the current window is the same as the index of the this, the playback starts.
-       if (this.flag === true) {
+     }
+     hilog.info(DOMAIN, TAG,
+       `enter indexChange play. curIndex: ${this.curIndex}, index: ${this.index}, isPageShow: ${this.isPageShow}.`);
+     // Key point: When the index(curIndex) of the current window is the same as the index of the this, the playback starts.
+     if (this.flag === true) {
+       playVideo(this.avPlayer, this.curIndex, this.index);
+       this.isPlaying = true;
+       this.trackThicknessSize = Const.TRACK_SIZE_MIN;
+       return;
+     }
+     let countNum = 0;
+     let intervalFlag = setInterval(() => {
+       countNum++;
+       if (this.curIndex !== this.index) {
+         hilog.info(DOMAIN, TAG, `enter indexChange play error, clearInterval. flag: ${this.flag},
+           curIndex: ${this.curIndex}, index: ${this.index}.`);
+         clearInterval(intervalFlag);
+       }
+       // Start playing when the video is prepared and the page is visible.
+       if (this.flag === true && this.isPageShow) {
+         countNum = 0;
          playVideo(this.avPlayer, this.curIndex, this.index);
          this.isPlaying = true;
          this.trackThicknessSize = Const.TRACK_SIZE_MIN;
+         clearInterval(intervalFlag);
        } else {
-         let countNum = 0;
-         let intervalFlag = setInterval(() => {
-           countNum++;
-           if (this.curIndex !== this.index) {
-             hilog.info(DOMAIN, TAG, `enter indexChange play error, clearInterval. flag: ${this.flag},
-           curIndex: ${this.curIndex}, index: ${this.index}.`);
-             clearInterval(intervalFlag);
-           }
-           // Start playing when the video is prepared and the page is visible.
-           if (this.flag === true && this.isPageShow) {
-             countNum = 0;
-             playVideo(this.avPlayer, this.curIndex, this.index);
-             this.isPlaying = true;
-             this.trackThicknessSize = Const.TRACK_SIZE_MIN;
-             clearInterval(intervalFlag);
-           } else {
-             hilog.info(DOMAIN, TAG, `enter indexChange play error, clearInterval. countNum: ${countNum},
+         hilog.info(DOMAIN, TAG, `enter indexChange play error, clearInterval. countNum: ${countNum},
             flag: ${this.flag}, curIndex: ${this.curIndex}, index: ${this.index}.`);
-             if (countNum > COUNT_MAX) {
-               hilog.info(0x0000, TAG,
-                 `enter indexChange play error, reinit initAVPlayer. countNum: ${countNum}, flag: ${this.flag},
+         if (countNum > COUNT_MAX) {
+           hilog.info(DOMAIN, TAG,
+             `enter indexChange play error, reinit initAVPlayer. countNum: ${countNum}, flag: ${this.flag},
                curIndex: ${this.curIndex}, index: ${this.index}.`);
-               countNum = 0;
-               this.initAVPlayer();
-             }
-           }
-         }, INTERVAL_TIME);
+           countNum = 0;
+           this.initAVPlayer();
+         }
        }
-     }
+     }, INTERVAL_TIME);
    }
    ```
 

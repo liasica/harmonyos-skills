@@ -3,14 +3,18 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 句柄泄漏故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 句柄泄漏故障模式说明 > 句柄泄漏故障模式概述
 category: best-practices
-scraped_at: 2026-12-19T07:35:40+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:052d9cf203b5a04e7f134bbcc8c5776a9a223d4e6d290e35ebc69c58e2c7b0bd
+scraped_at: 2026-12-29T10:56:59+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:b63d1f391404323ab5dbcf38048a1cdb3abcef109f98df5d49386a42e4980b4d
 ---
+
+**说明** 
+
+本文章依赖的Performance Analysis Kit中应用灰度采集相关能力仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
 
 系统会监控进程句柄数量，当进程持有的句柄数量超过阈值，系统会抓取维测并对异常应用进行管控。本文旨在介绍句柄泄漏检测机制，并提供开发态与运维态的问题分析思路。此外，本文还提供句柄泄漏问题分析与定位实践系列文章，旨在系统梳理句柄泄漏常见根因与问题分析方法，引导开发者在编码中建立良好的句柄资源使用习惯。文章如下：
 
-* [句柄泄漏故障模式说明](bpta-stability-app-fdleak-fault-mode.md)：此文围绕应用进程的文件句柄泄漏、socket句柄泄漏、pipe句柄泄漏、ASHMEM句柄泄漏、dmabuf句柄泄漏5种常见类型，结合案例为开发者展示了每种句柄泄漏类型的根因分布和问题分析思路。
+* [应用句柄泄漏故障模式说明](../doccenter-app-quality/bpta-stability-app-fdleak-fault-mode.md)：此文围绕应用进程的文件句柄泄漏、socket句柄泄漏、pipe句柄泄漏、ASHMEM句柄泄漏、dmabuf句柄泄漏5种常见类型，结合案例为开发者展示了每种句柄泄漏类型的根因分布和问题分析思路。
 
 ## 句柄泄漏基本概念与故障检测机制
 
@@ -134,7 +138,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
 6. 单击想要排查的句柄，展开其调用栈，如下图6处。
 7. 结合调用栈对代码进行分析，找到泄漏根因。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/F0uXeUvmSnGs44aNWQDalQ/zh-cn_image_0000002838551505.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=599402D512242F4A8E0BC9259FD039C4BC8B41C59EFF3D87D6AD147D43243EC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/F2kKG5XzR4KqbXuYhysp2A/en-us_image_0000003600142263.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=0653556033F25A1E0CDB9570A7AB504B2F019CE0A0F3947A9E9D77F96C914814)
 
 ## 开发态分析方法
 

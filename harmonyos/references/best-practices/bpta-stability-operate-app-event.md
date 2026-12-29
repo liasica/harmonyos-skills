@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 应用事件
 breadcrumb: 最佳实践 > 稳定性 > 稳定性运维 > 稳定性事件接入 > 应用事件
 category: best-practices
-scraped_at: 2026-12-16T17:15:30+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:0f585a8fcad2611e2659d798d8efc9819257ff78cf318ed4418c73c218b02a8e
+scraped_at: 2026-12-29T10:57:00+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:e50534ecc132cc7ac2853ceb1f4170c21be8726057c4b39fd0ff15894d85f240
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ HiAppEvent提供了事件订阅接口，用于本地获取应用事件。
 
 ### 接口说明
 
-API接口的具体使用说明（参数使用限制、具体取值范围等）请参考[应用事件打点](../harmonyos-references/js-apis-hiviewdfx-hiappevent.md)。
+API接口的具体使用说明（参数使用限制、具体取值范围等）请参考[@ohos.hiviewdfx.hiAppEvent (应用事件打点)](../harmonyos-references/js-apis-hiviewdfx-hiappevent.md)。
 
 **订阅接口功能介绍：**
 
@@ -156,9 +156,9 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
 2. 编辑“CMakeLists.txt”文件，添加源文件及动态库：
 
    ```screen
-   # 新增jsoncpp.cpp(解析订阅事件中的json字符串)源文件
+   # Added the jsoncpp.cpp source file (for parsing JSON strings in subscription events)
    add_library(entry SHARED napi_init.cpp jsoncpp.cpp)
-   # 新增动态库依赖libhiappevent_ndk.z.so和libhilog_ndk.z.so(日志输出)
+   # Added dynamic library dependencies on libhiappevent_ndk.z.so and libhilog_ndk.z.so (for log output)
    target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so libhiappevent_ndk.z.so)
    ```
 3. 编辑“napi\_init.cpp”文件，导入依赖的文件，并定义LOG\_TAG：

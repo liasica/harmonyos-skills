@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-antipeep-p
 title: 防窥保护
 breadcrumb: 最佳实践 > 技术创新 > 安全 > 防窥保护
 category: best-practices
-scraped_at: 2026-12-19T07:35:20+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:ef1cb5a63e141caad34d0e83d2733d29c0132a85ae5755030e6be24f61f63774
+scraped_at: 2026-12-29T10:56:45+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:922049534c3a16528ff38f5f3c487aafba958434691b91aa8c9463de558e6016
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ HarmonyOS自发布以来持续深化安全与隐私能力体系建设：从早�
 
 ### 防窥保护简介
 
-防窥保护能力采用“感知 + 响应”的分层设计，由应用根据自身业务特点灵活决策——检测到窥视时，可以选择遮盖敏感字段、模糊画面、暂停播放，也可以直接拉起系统级防窥蒙层覆盖整个窗口。这种灵活的响应机制意味着防窥保护并非对所有场景一刀切地拦截，而是让不同类型的应用都能以最贴合自身场景的方式接入防窥保护
+防窥保护能力采用“感知 + 响应”的分层设计，由应用根据自身业务特点灵活决策——检测到窥视时，可以选择遮盖敏感字段、模糊画面、暂停播放，也可以直接拉起系统级防窥蒙层覆盖整个窗口。这种灵活的响应机制意味着防窥保护并非对所有场景一刀切地拦截，而是让不同类型的应用都能以最贴合自身场景的方式接入防窥保护。
 
 ### 防窥保护应用场景
 
@@ -28,29 +28,29 @@ HarmonyOS自发布以来持续深化安全与隐私能力体系建设：从早�
 
 1. 金融类应用汇集了大量的财务敏感信息——账户余额、收益曲线、持仓明细，每一项都是不希望被他人知晓的隐私数据。在地铁、咖啡厅等人流密集的公共场所，用户往往无暇顾及身旁是否有人窥视屏幕。接入dlpAntiPeep能力后，应用可在检测到窥视的瞬间自动将敏感数字替换为 \*\*\*\*，并可选触发系统级防窥蒙层，让用户在任何环境下都能放心查看财务信息，效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/-a84w1Q3SOiLpcA78GG0UA/zh-cn_image_0000002838707091.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C924C61EC996FE264D3F5E40D19FA73BFA6E3B9862ACAE2445E25A2257B5036)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/7KB2K0b0TgqJ2kiYjPadqw/en-us_image_0000003600141881.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=413E8A5712D33BA559C5D2D120C75E1CD44A67E49EB7B11B38CE2422796D737D "Click to enlarge")
 2. 短视频内容往往折射出用户的个人偏好、生活习惯乃至私密时刻，这些信息在公共场所被他人看到，会带来不同程度的隐私不适感。接入dlpAntiPeep能力后，应用可在检测到窥视时暂停定制化推送内容的展示，或对关注列表进行模糊隐藏，待窥视解除后自动恢复，在不打断用户使用节奏的前提下，为内容浏览筑起一道隐形屏障，效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/AWdcx_9GQze-lr66jNELAw/zh-cn_image_0000002810427164.png?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=088468B6883A64AE49B9EDC7AEFBA03631D2CF63344C6FD6F4755D57C161CFE4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/vD0v-H_wQFOJ0ciIAtaShQ/en-us_image_0000003600201423.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=5083F411CBD67069B4B168B4631DC1946C10A6D4249DB9744B658215E5680F6C "Click to enlarge")
 3. 即时通讯是隐私敏感度最高的应用场景之一——消息列表中的联系人姓名、消息预览，聊天详情中的情感交流、商业沟通，任何一条信息被旁观者读取都可能造成难以挽回的隐私损失。接入dlpAntiPeep能力后，应用可在检测到窥视时将消息内容隐藏或替换为自定义不敏感内容，确保私密对话只属于对话双方，效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Nb85yB2ERByYAFEby8zyCg/zh-cn_image_0000002838587077.png?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=5191C131A061837A0922656E48A6766242A8D19C655AC22ABCCE7CC90F4F1A17)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/DDxuoDTaS8evHs1losvHwg/en-us_image_0000003600081935.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD16D1910E3356E0721431B7E3C27793AE73E64925E55525775AFFA38CEEC822 "Click to enlarge")
 
 ## 案例实现
 
-本节以用户隐私安全的财务场景为例，介绍[dlpAntiPeep](../harmonyos-references/devicesecurity-dlpantipeep-api.md)[DlpAntiPeep（防窥保护](../harmonyos-references/devicesecurity-dlpantipeep-api.md)）能力的完整接入方案。
+本节以用户隐私安全的财务场景为例，介绍[DlpAntiPeep（防窥保护](../harmonyos-references/devicesecurity-dlpantipeep-api.md)）能力的完整接入方案。
 
 ### 实现原理
 
-dlpAntiPeep能力属于[Device Security Kit](../harmonyos-references/device-security-api.md)[Device Security Kit（设备安全服务）](../harmonyos-references/device-security-api.md)，通过前置摄像头实时分析屏幕前的人员情况，将结果以[DlpAntiPeepStatus](../harmonyos-references/devicesecurity-dlpantipeep-api.md#dlpantipeepstatus)枚举值的形式通知应用。核心优势在于系统级的实时感知与应用层的灵活响应，开发者无需自行实现人脸检测算法，只需调用少量API即可为应用添加防窥保护功能。
+dlpAntiPeep能力属于[Device Security Kit（设备安全服务）](../harmonyos-references/device-security-api.md)，通过前置摄像头实时分析屏幕前的人员情况，将结果以[DlpAntiPeepStatus](../harmonyos-references/devicesecurity-dlpantipeep-api.md#dlpantipeepstatus)枚举值的形式通知应用。核心优势在于系统级的实时感知与应用层的灵活响应，开发者无需自行实现人脸检测算法，只需调用少量API即可为应用添加防窥保护功能。
 
 整体实现流程如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/MZ7cKuIPSjCNwly-O6rXgQ/zh-cn_image_0000002810587158.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC80C1A07F5D495FA3FCC3B31AE353E1016C11F12DE6F0C64E04AEBE9F6C78CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/NdtHH20eTbKMxwl44xxT7w/en-us_image_0000003600141882.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C875A82863964A445EA4336749FB6BF6E07A046861ADB3C60AA7F9340108989)
 
 ### 开发前置条件
 
-在正式接入防窥保护能力前，开发者需要引导用户授权打开防窥保护开关。防窥保护功能需要用户在系统设置中主动开启，应用才能获取相关权限并启用防窥能力。API23版本开始，可调用[requestAntiPeepOptions()](../harmonyos-references/devicesecurity-dlpantipeep-api.md#requestantipeepoptions)拉起弹窗，弹窗中开启系统设置中的防窥保护按钮，此接口避免了用户主动转到设置中开启按钮。
+在正式接入防窥保护能力前，开发者需要引导用户授权打开防窥保护开关。防窥保护功能需要用户在系统设置中主动开启，应用才能获取相关权限并启用防窥能力。API 23版本开始，可调用[requestAntiPeepOptions()](../harmonyos-references/devicesecurity-dlpantipeep-api.md#requestantipeepoptions)拉起弹窗，弹窗中开启系统设置中的防窥保护按钮，此接口避免了用户主动转到设置中开启按钮。
 
 ```typescript
 // Request the system to obtain the configuration options for anti-peeping protection
@@ -277,7 +277,7 @@ setAntiPeepMaskLayer()触发的系统防窥蒙层每次进入页面只触发一�
 
 ## 约束与限制
 
-1. API版本：dlpAntiPeep相关api接口需保证API版本20及以上。
+1. API版本：dlpAntiPeep相关API接口需保证API版本20及以上。
 2. 防窥保护能力当前仅支持Phone设备。
 3. 本功能通过低功耗传感器智能判断您的周边环境，仅当机主本人浏览指定应用、并存在有他人注视屏幕的风险时，系统才会自动提示。识别过程均在设备端完成，不会泄露用户的隐私。
 4. 当人脸处于暗光、强光、逆光等环境，或手机与人脸位置角度过大时，识别成功率可能会受到影响。
@@ -285,9 +285,9 @@ setAntiPeepMaskLayer()触发的系统防窥蒙层每次进入页面只触发一�
 
 ## 总结
 
-本文介绍了基于HarmonyOS dlpAntiPeep能力实现应用防窥保护的完整方案，覆盖用户隐私安全、短视频浏览、即时通讯三类典型场景。核心接入步骤为：通过isDlpAntiPeepSwitchOn()确认用户授权、getDlpAntiPeepInfo()获取初始状态on('dlpAntiPeep', callback)实时监听，并在回调中根据DlpAntiPeepStatus枚举值灵活控制敏感信息的显示与隐藏。
+本文介绍了基于HarmonyOS dlpAntiPeep能力实现应用防窥保护的完整方案，覆盖用户隐私安全、短视频浏览、即时通讯三类典型场景。核心接入步骤为：通过isDlpAntiPeepSwitchOn()确认用户授权、getDlpAntiPeepInfo()获取初始状态、on('dlpAntiPeep', callback)实时监听，并在回调中根据DlpAntiPeepStatus枚举值灵活控制敏感信息的显示与隐藏。
 
-接下来，可进一步探索[DeviceSecurityKit](../harmonyos-references/device-security-api.md)[Device Security Kit（设备安全服务）](../harmonyos-references/device-security-api.md)中的其他安全能力，结合应用的具体业务场景设计更完善的隐私保护方案。
+接下来，可进一步探索[Device Security Kit（设备安全服务）](../harmonyos-references/device-security-api.md)中的其他安全能力，结合应用的具体业务场景设计更完善的隐私保护方案。
 
 ## 示例代码
 

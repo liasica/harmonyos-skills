@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-recommende
 title: 设备标识使用推荐
 breadcrumb: 最佳实践 > 应用安全 > 设备标识使用推荐
 category: best-practices
-scraped_at: 2026-12-08T14:48:46+08:00
-doc_updated_at: 2026-12-08
+scraped_at: 2026-12-29T10:56:53+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:94ab2e507ab502e40f8c4e84e9fdc27247261f14a3d6424c9f9fccd045d6809c
 ---
 

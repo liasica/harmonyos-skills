@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/push-kit-faq-0002
-title: 鸿蒙推送版本兼容与令牌鉴权问题排查
-breadcrumb: FAQ > 应用服务开发 > 消息推送服务（Push Kit） > 常见问题 > 鸿蒙推送版本兼容与令牌鉴权问题排查
+title: 推送版本兼容与令牌鉴权问题排查
+breadcrumb: FAQ > 应用服务开发 > 消息推送服务（Push Kit） > 常见问题 > 推送版本兼容与令牌鉴权问题排查
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:10:03+08:00
-doc_updated_at: 2026-12-21
+scraped_at: 2026-12-29T10:58:35+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:4a1e53a83406169adbdca93ebdcbcab39bf43e08f8e08461c3b4b2546a18b7c4
 ---
 

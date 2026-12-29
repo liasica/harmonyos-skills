@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 线程泄漏类问题检测方法
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 资源泄漏类问题检测 > 线程泄漏类问题检测方法
 category: best-practices
-scraped_at: 2026-12-16T17:15:25+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:f51fec0e60961aa7c89de1792476e155966fd4199df3291da945abffe95ee7e1
+scraped_at: 2026-12-29T10:56:56+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:3ef4473c9a78397d1bd57101058e15c4a6062238042a000ea172c8eab657715b
 ---
 
 ## 概述
@@ -32,4 +32,4 @@ content_hash: sha256:f51fec0e60961aa7c89de1792476e155966fd4199df3291da945abffe95
 
    **说明** 
 
-   需导入ohos.hidebug模块，该API从API version 12开始支持
+   需导入ohos.hidebug模块，该API从API version 12开始支持。

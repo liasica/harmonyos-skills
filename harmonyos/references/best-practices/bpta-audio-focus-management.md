@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-focu
 title: 音频焦点管理解决方案
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频焦点管理解决方案
 category: best-practices
-scraped_at: 2026-12-19T07:35:26+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:902385c36f401518575023e54d2b9841f4ef23fda81883fbcf1c4e39eff89eb9
+scraped_at: 2026-12-29T10:56:50+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:c7f239cfb52f10824ab0d35e8e56c515e97bd3f70800587e9618b58cd254e6cb
 ---
 
 ## 概述
@@ -31,9 +31,9 @@ content_hash: sha256:902385c36f401518575023e54d2b9841f4ef23fda81883fbcf1c4e39eff
 
 移动端与电脑端的音频焦点在系统默认策略上存在差异。在移动端，默认策略为新应用播放时会中断或降低先前应用的音量，以避免同时大声播放。例如，用户在听音乐时打开短视频App，音乐将自动暂停或音量显著降低，确保短视频声音清晰。而在电脑端，默认策略允许多个应用的音频同时输出，音量叠加。例如，用户可以一边听音乐，一边观看游戏直播，通过调整不同窗口的音量来实现平衡。
 
-不同应用可通过设置不同的音频焦点策略，以适配各种体验场景，满足用户良好的应用体验。同一应用内，则可通过调整焦点模式，适配不同体验场景，确保多音频播放的优质体验。同时本篇文章配套的sample覆盖了上述所有场景，效果如下图。
+不同应用可通过设置不同的音频焦点策略，以适配各种体验场景，满足用户良好的应用体验。同一应用内，则可通过调整焦点模式，适配不同体验场景，确保多音频播放的优质体验。同时本篇文章配套的sample覆盖了上述所有场景，效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/H7-P7_nHRyukMgeN58ipUg/zh-cn_image_0000002810445416.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=00C107A70EBF9EC61AA95F8289A73E59311A93C7E0C176CCA0FD2C0A3639B77A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/cWe9lglWS1KDmtkTgE4utA/en-us_image_0000003600141458.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=65B2AE59FCC3F3CBA47FBB9BFBDD79CFEAFA13D393B299ACA404A1615AE8BE42 "Click to enlarge")
 
 ## 实现原理
 
@@ -50,7 +50,7 @@ content_hash: sha256:902385c36f401518575023e54d2b9841f4ef23fda81883fbcf1c4e39eff
 
 在详细了解音频焦点管理机制之前，开发者应先了解多音频流抢占焦点的时序流程。流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/KupgBrtARzG-5uo_KrkbIQ/zh-cn_image_0000002838605313.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2A2131643330098039A33DA8BBA88A26F0721E9A9AA434F0FBB41DFD7B8C083)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/TPGAOCcvRkCrbRo97zWv2g/en-us_image_0000003600200000.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9F2DACD1658B4844DA4A3B4A22CE0BDE027767501A70C4D2E90AB0B6483D4BE)
 
 从上图可以看出系统音频焦点管理机制，开发者在开发音频相关功能时需要关注以下3点：
 
@@ -81,7 +81,7 @@ content_hash: sha256:902385c36f401518575023e54d2b9841f4ef23fda81883fbcf1c4e39eff
 
 系统根据先播和后播音频流类型，查询默认焦点策略。不同策略对应着不同的焦点处理方式，具体如下流程图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/K2s7F5mfRjGjRjWauEtibw/zh-cn_image_0000002838725319.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=89789226887E47A1F3F7BC670B36372D05663754560C816FF3FC9EDFBAAB6AC2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/FQsNDLYoSL2aFoNRtEgnKA/en-us_image_0000003600081512.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F41E752D2A60761B9592748EC1D257D073DBBFB11012D03A060F0A69796D507)
 
 **音频流类型设置方法**
 
@@ -113,7 +113,7 @@ content_hash: sha256:902385c36f401518575023e54d2b9841f4ef23fda81883fbcf1c4e39eff
 
 以新闻或者公众号文章中的内嵌短视频播放中断后台音乐场景为例，短视频音频流类型正确配置为STREAM\_USAGE\_MOVIE，根据系统默认策略，后台音乐会在短视频播放时停止播放，且短视频播放结束后，后台音乐不会自动恢复播放。然而，该场景下，更佳的音频播放体验应为短视频播放结束后，后台音乐自动恢复播放。此例说明开发者有需要精细化管理音频焦点策略的场景。
 
-针对上述场景中系统默认策略与用户预期策略不一致的情况，系统提供了音频会话（AudioSession）机制，以便开发者自定义焦点策略。AudioSession将在系统默认策略的基础上，进行适当的策略调整。例如，将“音频A stop 音频B”调整为“音频A pause 音频B”。
+针对上述场景中系统默认策略与用户预期策略不一致的情况，系统提供了音频会话（AudioSession）机制，以便开发者自定义焦点策略。AudioSession将在系统默认策略的基础上，进行适当的策略调整。例如，将“音频A stop音频B”调整为“音频A pause 音频B”。
 
 AudioSession提供的四种会话策略（即自定义焦点策略），具体如下：
 
@@ -124,9 +124,9 @@ AudioSession提供的四种会话策略（即自定义焦点策略），具体�
 
 **自定义策略原理**
 
-AudioSession的自定义焦点策略原理主要通过降低音频流优先级在系统默认策略上进行调整的。例如音频A stop 音频B，说明音频A优先级大于音频B优先级，此时开发者可以降低音频A优先级，自定义焦点策略为并发模式，使其能够与音频B进行并发播放。其原理流程图如下：
+AudioSession自定义焦点策略的核心，是在系统默认焦点策略之上调整音频流在焦点决策中的优先级及抢占关系。例如音频A stop音频B，说明音频A优先级大于音频B优先级，此时开发者可以降低音频A优先级，自定义焦点策略为并发模式，使其能够与音频B进行并发播放。其原理流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/mafgCzncRcm7ZzYvyelO6Q/zh-cn_image_0000002810605396.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=81E3E09EE5C5CEB5AA7C5464A85BC80226105AE24403356D4FE8735AC7BE6B04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/e88PRhTzTp29VyTsqx4g-w/en-us_image_0000003600141459.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=9861D784FBBD2792A868B6A08B6FDF608EFC59D1802B600A9215AF2991777422)
 
 以上文的内嵌短视频播放中断后台音乐场景为例，短视频音频流类型为STREAM\_USAGE\_MOVIE，后台音乐音频流类型为STREAM\_USAGE\_MUSIC，系统默认策略为Stop模式，用户预期策略为Pause模式。
 
@@ -208,14 +208,14 @@ AudioSession自定义焦点策略的原则主要为以下2点：
 
 应用可根据需求选择合适的焦点模式。在创建音频流时，系统默认采用共享焦点模式（SHARE\_MODE），多音频流间可以并发播放，若设置为独立模式，则音频流之前的打断策略使用系统默认焦点策略。应用可根据不同场景需求主动设置所需的焦点模式。下面以同应用内有两条音频流A和B为例，展示下在不同焦点模式下A和B的播放差异。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/QaIKgLRZRfe2pJvvLMh5Uw/zh-cn_image_0000002810445418.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=280F435870B61F861078F78555F463106AEF328085D9564BD3174B445B9C095E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/96tqcVWYSo2hZoG2ERGvyg/en-us_image_0000003600200001.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE420513DCF6638310FB6D5D4811CCD66F84F39045A6D67CECDA2BF3DEDA6F94)
 
 设置焦点模式的方法：
 
-* 若[使用AVPlayer开发音频播放功能(ArkTS)](../harmonyos-guides/using-avplayer-for-playback.md)，则可以通过修改AVPlayer的[InterruptMode](../harmonyos-references/arkts-apis-audio-e.md#interruptmode9)属性进行设置。
-* 若[使用AVPlayer开发音频播放功能(C/C++)](../harmonyos-guides/using-ndk-avplayer-for-playback.md)，则可以调用[OH\_AVPlayer\_SetAudioInterruptMode](../harmonyos-references/capi-avplayer-h.md#oh_avplayer_setaudiointerruptmode)函数进行设置。
-* 若[使用AudioRenderer开发音频播放功能(ArkTS)](../harmonyos-guides/using-audiorenderer-for-playback.md)，则可以调用[setInterruptMode](../harmonyos-references/arkts-apis-audio-audiorenderer.md#setinterruptmode9)函数进行设置。
-* 若[使用OHAudio开发音频播放功能(C/C++)](../harmonyos-guides/using-ohaudio-for-playback.md)，则可以调用[OH\_AudioStreamBuilder\_SetRendererInterruptMode](../harmonyos-references/capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_setrendererinterruptmode)函数进行设置。
+* [使用AVPlayer开发音频播放功能(ArkTS)](../harmonyos-guides/using-avplayer-for-playback.md)，可以通过修改AVPlayer的[InterruptMode](../harmonyos-references/arkts-apis-audio-e.md#interruptmode9)属性进行设置。
+* [使用AVPlayer开发音频播放功能(C/C++)](../harmonyos-guides/using-ndk-avplayer-for-playback.md)，可以调用[OH\_AVPlayer\_SetAudioInterruptMode](../harmonyos-references/capi-avplayer-h.md#oh_avplayer_setaudiointerruptmode)函数进行设置。
+* [使用AudioRenderer开发音频播放功能(ArkTS)](../harmonyos-guides/using-audiorenderer-for-playback.md)，可以调用[setInterruptMode](../harmonyos-references/arkts-apis-audio-audiorenderer.md#setinterruptmode9)函数进行设置。
+* [推荐使用OHAudio开发音频播放功能(C/C++)](../harmonyos-guides/using-ohaudio-for-playback.md)，可以调用[OH\_AudioStreamBuilder\_SetRendererInterruptMode()](../harmonyos-references/capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_setrendererinterruptmode)函数进行设置。
 
 ## 不同应用间音频焦点冲突处理
 
@@ -745,7 +745,7 @@ VoIP全屏专注通话场景具体实现：
 
 该问题主要是因为上下两个短视频保持焦点不连贯，导致在滑动间隙后台音频重新获取焦点恢复播放。上文提到的音频会话（AudioSession）机制除了能够自定义焦点策略以外，还具有延迟焦点释放的功能。原理流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ZOsF6JoOTmq6MthjBU0m4w/zh-cn_image_0000002838605315.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=09BB2B2274FD25CF7CFCC58224C91AFC5AEB10F7D3C65BBF12BC6C68D61FCE01)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/KuCKStmsQkOp29_2oxRnow/en-us_image_0000003600081513.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=7670F299D65D7E4BE1234112DD8B102254DFE01F612EC2C1B6A56D8DB69BEDDA)
 
 1. 若AudioSession处于激活状态，应用的音频流全部停止时，不会立刻释放音频焦点，系统会保持音频焦点进入静默等待状态，直到音频会话停用或者该应用有新的音频流申请焦点。
 2. 若应用存在音频流处于运行状态，AudioSession停用后，不会立刻释放音频焦点，系统会保持音频焦点，直到应用所有音频流均停止。
@@ -753,7 +753,7 @@ VoIP全屏专注通话场景具体实现：
 因此，导致该问题的可能原因有以下两个：
 
 1. 未使用AudioSession机制来管控焦点，导致焦点不能延时释放，从而让后台音频有机会重获焦点恢复播放。
-2. AudioSession使用时机不对。若保证焦点在短视频页面继续持有，可以应当基于页面级创建AudioSession会话，而非视频级AudioSession。若基于视频级创建AudioSession，则上下两个视频各自拥有独立的AudioSession实例。在上个视频滑过之后，该视频对应的AudioSession实例被停用，从而短视频应用失去焦点。
+2. AudioSession使用时机不对。若保证焦点在短视频页面继续持有，应当基于页面级创建AudioSession会话，而非视频级AudioSession。若基于视频级创建AudioSession，则上下两个视频各自拥有独立的AudioSession实例。在上个视频滑过之后，该视频对应的AudioSession实例被停用，从而短视频应用失去焦点。
 
 **解决方案**
 
@@ -809,8 +809,8 @@ VoIP全屏专注通话场景具体实现：
 
 **2. 参考[音频会话管理(ArkTS)](../harmonyos-guides/audio-session-management.md)进行页面级AudioSession业务实现。**
 
-* 在进入页面时，在对应的生命周期（比如自定组件的生命周期onDidBuild或NavDestination的生命周期onWillAppear）中激活音频会话（参见[开发步骤](../harmonyos-guides/audio-session-management.md#开发步骤-1)中步骤1），针对该场景应当选择暂停模式（CONCURRENCY\_PAUSE\_OTHERS）。
-* 在离开页面时，在对应的生命周期（比如自定组件的生命周期aboutToDisappear或NavDestination的生命周期onWillDisappear）中停用音频会话（参见[开发步骤](../harmonyos-guides/audio-session-management.md#开发步骤-1)中步骤4）。
+* 在进入页面时，在对应的生命周期（比如自定义组件的生命周期onDidBuild或NavDestination的生命周期onWillAppear）中激活音频会话（参见[开发步骤](../harmonyos-guides/audio-session-management.md#开发步骤-1)中步骤1），针对该场景应当选择暂停模式（CONCURRENCY\_PAUSE\_OTHERS）。
+* 在离开页面时，在对应的生命周期（比如自定义组件的生命周期aboutToDisappear或NavDestination的生命周期onWillDisappear）中停用音频会话（参见[开发步骤](../harmonyos-guides/audio-session-management.md#开发步骤-1)中步骤4）。
 
 ### 短音中断先播音频不恢复问题
 
@@ -981,7 +981,7 @@ VoIP全屏专注通话场景具体实现：
 
 **解决方案**
 
-1. 使用AudioSession的[activateAudioSession](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md#activateaudiosession12)接口激活音频会话，并设置音频会话策略为暂停模式（CONCURRENCY\_PAUSE\_OTHERS）。
+1. 使用AudioSession的[activateAudioSession()](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md#activateaudiosession12)接口激活音频会话，并设置音频会话策略为暂停模式（CONCURRENCY\_PAUSE\_OTHERS）。
 2. 如果后播应用从前台切换到后台，开发者需要在生命周期方法onPageShow()或者[NavDestination](../harmonyos-references/ts-basic-components-navdestination.md)页面的生命周期方法[onHidden()](../harmonyos-references/ts-basic-components-navdestination.md#onhidden10)中调用AudioSession的[deactivateAudioSession](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md#deactivateaudiosession12)停用音频会话，及时释放焦点。
 
 ## 示例代码

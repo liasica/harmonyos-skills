@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/appgallery-kit-faq-0020
-title: 鸿蒙上架证书公钥指纹appId常见问题
-breadcrumb: FAQ > 应用服务开发 > 应用市场服务（AppGallery Kit） > 常见问题 > 鸿蒙上架证书公钥指纹appId常见问题
+title: 上架证书公钥指纹appId常见问题
+breadcrumb: FAQ > 应用服务开发 > 应用市场服务（AppGallery Kit） > 常见问题 > 上架证书公钥指纹appId常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:10:06+08:00
-doc_updated_at: 2026-12-21
+scraped_at: 2026-12-29T10:58:36+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:4837bbe997ea2ccab312c6a5e3d9f82ed087c7acbe432a2a5703d487ba3061a7
 ---
 

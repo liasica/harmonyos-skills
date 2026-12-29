@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 页面布局场景
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 界面布局响应式变化 > 页面布局场景
 category: best-practices
-scraped_at: 2026-12-19T07:35:26+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:9e7ad89f2684f378327dee685805313d5f27464e96a13310f2fc99ef4a319b24
+scraped_at: 2026-12-29T10:56:50+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:5cffccc1d6deb6cc75dc089ee4f23e99266175fcbbfeaa5fa65fc8160f532653
 ---
 
 HarmonyOS基于“一次开发，多端部署”的理念设计了响应式布局，旨在帮助开发者高效构建适应不同设备的应用界面。系统通过统一的UI框架、响应式布局能力——[断点](bpta-multi-device-responsive-layout.md#断点)和[栅格](bpta-multi-device-responsive-layout.md#栅格)，让应用页面能够根据代码的差异化实现自动适应从手机、折叠屏、平板到电脑等各种终端形态。
@@ -301,7 +301,7 @@ SideBarContainer(this.mainWindowInfo.widthBp === WidthBreakpoint.WIDTH_SM ? Side
 
 对于聊天页面的双栏路由模式切换，开发者可以抽象为：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/jO4mlMBmTm2gidzTC4_sVg/zh-cn_image_0000002838771917.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=76455BA93BD87EE7261D0ECAE38CF685EA54E8B7E8ED8EA2540215413863D892)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/_9mQuNsHTqqNJ_V6H_A8Cg/en-us_image_0000003600141531.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E4D1A318E6120FBCE52B3F555ECD4D184372F15E23C5BBA401F4BE91344B34B)
 
 **示例代码**
 
@@ -353,7 +353,7 @@ build() {
 
 对于边看边评的多分栏模式变化，开发者可参考下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/bukZccxfRtu7EttsZF2huA/zh-cn_image_0000002810491986.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DDFB02040CC73F59D0083E5E7B5155000C3DB4DC13EEA307E9F767EC6A51FA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ihlnpFCJTI601dFIFKXpJQ/en-us_image_0000003600081586.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=D96E2CA99C94168860AACA0A8C42AC61D613E610620CA5763BEF17C7CFAD27B3)
 
 **示例代码**
 
@@ -442,7 +442,7 @@ SideBarContainer(new WidthBreakpointType(SideBarContainerType.Overlay, SideBarCo
 
 对于邮箱页面的一多分栏变化，开发者可以抽象为：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/uy08bXwwTwGjfczKzAWp2g/zh-cn_image_0000002810651984.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AF5B7F4636A81541F4C069036957126E98DEC31C0FD0A4BE68EC87C1B165FEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/EtxH9l73R_upGAyKX61fdA/en-us_image_0000003600141537.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=44F2D2D451B66A1BDBECD2DAA9D47FE434A7D53C84C0A3B71C7E03CBDC2D7177)
 
 **示例代码**
 
@@ -503,7 +503,7 @@ SideBarContainer(new WidthBreakpointType(SideBarContainerType.Overlay, SideBarCo
 
 在三分栏的单栏布局中，通常展示的重点是Navigation的内容区。但在某些场景下，内容区的优先级低于导航区，例如日历日程功能。在这种情况下，单栏布局会优先展示日历（即Navigation的导航区）。效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/yVkI8y__T4mGsBKrJESYpw/zh-cn_image_0000002838651903.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=9208BA4E9FB623022175C40BF3CA365518662FF3BC65ECC61AC7592C02579182)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/CgVpt_xcQ3SHDpTXWSvkgQ/en-us_image_0000003600201079.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F43C71D1D3C51FBEAA55CB438D279F4CDC15C816C25F74E3FEB48290C2F13AF)
 
 日历日程分为三个层级，账户信息->日历->日程，开发者通常在单栏显示日历，双栏显示日历、日程，三栏显示账户信息、日历、日程。日历日程页面与邮箱页面的主要区别在于，日历日程页面的单栏页面重点显示Navigation导航栏，邮箱页面的单栏重点显示Navigation内容区。
 

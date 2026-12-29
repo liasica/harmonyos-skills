@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-bluetooth-
 title: 低功耗蓝牙基础使用
 breadcrumb: 最佳实践 > 网络 > 低功耗蓝牙基础使用
 category: best-practices
-scraped_at: 2026-12-19T07:35:25+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a068976e
+scraped_at: 2026-12-29T10:56:49+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:2607a0f8913ac8b78a9d1ac3d27b33ef22bef17e17ab2845406db09fce1611fa
 ---
 
 ## 概述
@@ -23,7 +23,7 @@ content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a06
 3. 数据传输阶段：服务端订阅描述符写请求事件，准备数据（如心率值），通过特征通知机制向已连接客户端发送数据；客户端监听特征值变化事件，接收并解析数据内容，根据业务需求更新用户界面或执行相应逻辑。
 4. 断开连接阶段：服务端在连接状态回调中处理断开事件，可以停止广播并清理资源；客户端主动断开连接，关闭GATT客户端，注销监听器，重置连接状态，可选择将设备ID持久化以便后续自动重连。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/wBZTwM1lRpeTSkFQUY9L6g/zh-cn_image_0000002838605335.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A3467F89F64E84FE2AD639E5499F7A9654158FCA79517D554AEF734B686FF9C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/FSdqVhxXT6eqScQxMmJo2Q/en-us_image_0000003600199978.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A3B649AD5E12EB6F06B8A0DA57997C24BCE04A4702A231B389D3C001975E537)
 
 ### 关键技术
 
@@ -83,7 +83,7 @@ content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a06
 
 这种协同工作机制大幅提升了BLE连接效率。服务端的精准广播与客户端的智能过滤形成互补，避免了传统全量扫描带来的资源浪费。当用户在应用中看到设备列表时，背后已完成多层筛选：硬件层过滤掉非BLE设备，协议层过滤掉不匹配服务的设备，应用层进一步通过制造商数据确认目标设备身份。这种分层过滤策略不仅加速了设备发现过程，也显著降低了系统功耗，为后续的连接与数据传输奠定了高效基础。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/_aoOLgflTCCIa6H3rirVBw/zh-cn_image_0000002838725341.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=326A01AF330479647A65D7283F86F838FEE6937682098565A307FF22C8DDEFCE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/nlCPKs6NRg2pzgIz9EggbQ/en-us_image_0000003600081490.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=B42D4FBFAB447353C1ED12FD11DCDC06EF7E433163BA471176B7860814599651)
 
 **关键技术**
 
@@ -116,7 +116,7 @@ content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a06
      try {
        state = access.getState();
      } catch (error) {
-       Logger.error(`BluetoothServerModel, isBluetoothEnabled failed, error info: ${JSON.stringify(error)}`);
+       Logger.error(`BluetoothServerModel, isBluetoothEnabled failed, error info: ${error.message}`);
      }
      Logger.info(`isBluetoothEnabled: state = ${state}`);
      if (state === access.BluetoothState.STATE_ON || state === access.BluetoothState.STATE_TURNING_ON) {
@@ -166,7 +166,7 @@ content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a06
      try {
        this.mGattServer.addService(service);
      } catch (err) {
-       Logger.error(`addService: err = ${JSON.stringify(err)}`);
+       Logger.error(`addService: err = ${err.message}`);
        this.releaseGattServer();
        return StartAdvertiserResult.FAILURE;
      }
@@ -177,7 +177,7 @@ content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a06
        ble.startAdvertising(setting, advData, advResponse);
        return StartAdvertiserResult.SUCCESS;
      } catch (err) {
-       Logger.error(`startAdvertiser: err = ${JSON.stringify(err)}`);
+       Logger.error(`startAdvertiser: err = ${err.message}`);
        this.releaseGattServer();
      }
      return StartAdvertiserResult.FAILURE;
@@ -208,7 +208,7 @@ content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a06
      try {
        ble.stopAdvertising();
      } catch (err) {
-       Logger.error(`stopAdvertiser: err = ${JSON.stringify(err)}`);
+        Logger.error(`stopAdvertiser: err = ${err.message}`);
      }
      this.releaseGattServer();
      this.cachedDeviceId = '';
@@ -261,7 +261,7 @@ content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a06
        ble.startBLEScan([scanFilter], scanOptions);
        return true;
      } catch (err) {
-       Logger.error(`startBLEScanInner: err = ${JSON.stringify(err)}`);
+       Logger.error(`startBLEScanInner: err = ${err.message}`);
      }
      return false;
    }
@@ -318,7 +318,7 @@ content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a06
        ble.startBLEScan([scanFilter], scanOptions);
        return true;
      } catch (err) {
-       Logger.error(`startBLEScanInner: err = ${JSON.stringify(err)}`);
+       Logger.error(`startBLEScanInner: err = ${err.message}`);
      }
      return false;
    }
@@ -360,7 +360,7 @@ content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a06
        gattClientDevice.connect();
        return true;
      } catch (err) {
-       Logger.error(`connectInner: err = ${JSON.stringify(err)}`);
+       Logger.error(`connectInner: err = ${err.message}`);
        return false;
      }
    }
@@ -457,7 +457,7 @@ content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a06
        this.isStateChangeListening = true;
      } catch (err) {
        this.isStateChangeListening = false;
-       Logger.error(`onBTStateChange: err = ${JSON.stringify(err)}`);
+       Logger.error(`onBTStateChange: err = ${err.message}`);
      }
    }
    ```
@@ -498,7 +498,7 @@ content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a06
        this.mGattServer.on('connectionStateChange', this.connectionStateChangeFunc);
        this.isConnectStateChangeListening = true;
      } catch (err) {
-       Logger.error(`connectInner: err = ${JSON.stringify(err)}`);
+       Logger.error(`connectInner: err = ${err.message}`);
        this.isConnectStateChangeListening = false;
      }
    }
@@ -538,7 +538,7 @@ content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a06
         this.isBTStateChangeSubscribed = true;
       } catch (err) {
         this.isBTStateChangeSubscribed = false;
-        Logger.error(`onBTSTateChange: err = ${JSON.stringify(err)}`);
+        Logger.error(`onBTStateChange: err = ${err.message}`);
       }
     }
    ```
@@ -577,7 +577,7 @@ content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a06
      try {
        this.mGattClientDevice.on('BLEConnectionStateChange', this.BLEConnectionStateChangeFunc);
      } catch (err) {
-       Logger.error(`onBLEConnectionStateChange: err = ${JSON.stringify(err)}`);
+       Logger.error(`onBLEConnectionStateChange: err = ${err.message}`);
      }
    }
 
@@ -643,10 +643,10 @@ content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a06
            this.resetConnectionState();
          }
        } catch (error) {
-         Logger.error(`BluetoothClientModel, createGattClientDevice failed, error info: ${JSON.stringify(error)}`);
+         Logger.error(`BluetoothClientModel, createGattClientDevice failed, error info: ${error.message}`);
        }
      } catch (error) {
-       Logger.error(`[BluetoothClientModel.tryAutoReconnect] ${JSON.stringify(error)}`);
+       Logger.error(`[BluetoothClientModel.tryAutoReconnect] ${error.message}`);
      } finally {
        this.mIsAutoReconnecting = false;
      }
@@ -718,7 +718,7 @@ content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a06
      }
      this.mGattServer.notifyCharacteristicChanged(deviceId, notifyCharacteristic, (err: BusinessError) => {
        if (err) {
-         Logger.error(`notifyCharacteristicChanged callback failed: err = ${JSON.stringify(err)}`);
+         Logger.error(`notifyCharacteristicChanged callback failed: err = ${err.message}`);
        } else {
          Logger.info(`[BluetoothServerModel] Heart rate notify success, device=${deviceId}, value=${sanitizedHeartRate}`);
        }
@@ -761,7 +761,7 @@ content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a06
      try {
        this.mGattClientDevice.on('BLEConnectionStateChange', this.BLEConnectionStateChangeFunc);
      } catch (err) {
-       Logger.error(`onBLEConnectionStateChange: err = ${JSON.stringify(err)}`);
+       Logger.error(`onBLEConnectionStateChange: err = ${err.message}`);
      }
    }
 
@@ -810,7 +810,7 @@ content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a06
        await device.writeDescriptorValue(descriptorObj);
        Logger.info('[BluetoothClientModel.enableHeartRateNotification] Notification enabled successfully.');
      } catch (error) {
-       Logger.error(`BluetoothClientModel, enableHeartRateNotification failed, error info:${JSON.stringify(error)}`);
+       Logger.error(`BluetoothClientModel, enableHeartRateNotification failed, error info:${error.message}`);
      }
    }
    ```
@@ -843,7 +843,7 @@ content_hash: sha256:f3c53268e3f7e09ef1fe44e0924de47038435d5810cdc5b269c15d65a06
      try {
        this.mGattClientDevice.on('BLECharacteristicChange', this.BLECharacteristicChangeFunc);
      } catch (error) {
-       Logger.error(`BluetoothClientModel, onBLECharacteristicChange failed, error info:${JSON.stringify(error)}`);
+       Logger.error(`BluetoothClientModel, onBLECharacteristicChange failed, error info:${error.message}`)-;
      }
    }
    ```

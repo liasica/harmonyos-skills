@@ -3,10 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-intent-rec
 title: 意图框架习惯推荐场景
 breadcrumb: 最佳实践 > AI使能 > 意图框架习惯推荐场景
 category: best-practices
-scraped_at: 2026-12-19T07:35:31+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:f7832e06b82e8b44ef8dea344d4b299c46180bf272ce9914fedc3947b8a0a043
+scraped_at: 2026-12-29T10:56:53+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:316eabf22cc43989e30e3e38758068f372cbf2fe215b501a78cf6232d9c0dd7e
 ---
+
+**说明** 
+
+本文章依赖的Intents Kit相关能力仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
 
 ## 概述
 
@@ -24,11 +28,11 @@ content_hash: sha256:f7832e06b82e8b44ef8dea344d4b299c46180bf272ce9914fedc3947b8a
 
 以“音乐播放”为例，从意图注册、意图共享以及意图调用三大块介绍意图运行的开发过程。如果应用支持播放功能并且需要实现推荐播放接续，例如音乐、长视频以及课程的播放接续，可以参考本文。首先需要在设置中开启意图框架调试，如下图所示。确保意图框架调试开启且在界面成功展示设备支持测试应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/hTk-uAtoTDqMf5AR-r2B1Q/zh-cn_image_0000002810419494.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D65769FFF91674EE1421D87DEBAEDD4BB7110380F83B524C1A4684F8BB3153A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/p_D16tKOSqmzbKUnCgG1iA/en-us_image_0000003600141945.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=490FCA16E9EF7A3066ED7AD08D1B2A34205AFD93D0283838C91E7B2882BC3931)
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/fNK7158NQ-KtaSDKbdJcSw/zh-cn_image_0000002838579401.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=C89A6A7481E0041E50A7BE3811E38860283832657CB6694425D1619E840B8538)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/bQ-_Y75bRsuNdQS24uDKkg/en-us_image_0000003600201487.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=7625C833A519AD26265D5F58DC248CA6C6580F7766B9C02CD319729E972462AD)
 
 1. 在应用工程中新增PROJECT\_HOME/entry/src/main/resources/base/profile/insight\_intent.json文件注册意图，指定意图名称和所属垂域，并且指定一个意图调用逻辑入口。比如在本示例中将调用逻辑放在了EntryAbility下的InsightIntentExecutorImpl文件中。
 
@@ -181,7 +185,7 @@ content_hash: sha256:f7832e06b82e8b44ef8dea344d4b299c46180bf272ce9914fedc3947b8a
    ```
 3. 调用[shareIntent()](../harmonyos-references/intents-arkts-api-insightintent.md#shareintent)接口将意图对象输入到HarmonyOS，用于学习用户的行为规律。成功共享后“小艺建议”会展示对应应用的音乐模板卡片。展示效果如图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/HRhnVwmCQTCdqUgwY3vWKA/zh-cn_image_0000002810579492.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C41AE05C589D1B2E0AF841948210900FD44224D587E530D418BE1E649646C11)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/GfmXslBlR1CCQQc41f8BOQ/en-us_image_0000003600081999.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=F01A0744C3D93D45E77D8185EC6B4DB32B49D378A1E2B7FDE24120E2B3C08425)
 
    ```typescript
    static async shareIntent(context: Context, input: string): Promise<string> {
@@ -210,9 +214,9 @@ content_hash: sha256:f7832e06b82e8b44ef8dea344d4b299c46180bf272ce9914fedc3947b8a
    | 前后台模式 | 启动模式 | 触发生命周期 |
    | --- | --- | --- |
    | foreground | 冷启动 | onCreate->onWindowStageCreate->onExecuteInUIAbilityForegroundMode |
-   |  | 热启动 | onNewWant->onExecuteInUIAbilityForegroundMode |
+   | foreground | 热启动 | onNewWant->onExecuteInUIAbilityForegroundMode |
    | background | 冷启动 | onCreate->onExecuteInUIAbilityBackgroundMode |
-   |  | 热启动 | onExecuteInUIAbilityBackgroundMode |
+   | background | 热启动 | onExecuteInUIAbilityBackgroundMode |
 
    本示例中采取foreground模式，可以在onCreate()或者onNewWant()解析want和launchParam。并将参数result存储在AppStorage中。如果是在真实开发中意图调用传参字段可以在开发前和接口方协商。
 
@@ -302,7 +306,7 @@ content_hash: sha256:f7832e06b82e8b44ef8dea344d4b299c46180bf272ce9914fedc3947b8a
 
    如果想删除掉意图，可以调用[deleteIntent()](../harmonyos-references/intents-arkts-api-insightintent.md#deleteintent)，在注册文件只有一个意图的情况下卡片入口会消失。运行效果如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/e6PhxJzITKCqiEBahinQhA/zh-cn_image_0000002838699427.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FD4B4F6CFAA11962F1220A898A6D3209BF475A88B44FF8073D6F6A33EF8FC6F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/bmtj43OwTp2WYoePIlw2aA/en-us_image_0000003600141946.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=56BB6CFF4AFC309911A142062AB608B0ABEADC14C3E015FBBEAD1C6E508504D1)
 
 **说明** 
 

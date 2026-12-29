@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-spatiality
 title: 沉浸光感
 breadcrumb: 最佳实践 > 技术创新 > 空间化 > 沉浸光感
 category: best-practices
-scraped_at: 2026-12-19T07:35:20+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:dadd2fd62a32b4e7c3d874ef679fcfb9d9abd146b11cc2b065da24ece200fb1f
+scraped_at: 2026-12-29T10:56:46+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:eab79d5de9ca238a24f59a1503ee4dd3c0d95833132906efd65bfd55e4862793
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:dadd2fd62a32b4e7c3d874ef679fcfb9d9abd146b11cc2b065da24ece20
 
 [沉浸光感](../harmonyos-guides/arkts-immersive-light-sense.md)是空间化视觉的基石，为组件（标题栏、导航栏、工具栏等）提供三种视觉效果：内容相关的毛玻璃模糊、按压状态的弹性光效反馈、以及滑动过程的透明度渐变。悬浮组件则是空间化的交互载体，底部导航栏从传统的贴底色块变为悬浮圆角胶囊，配合MiniBar折叠展开、智感握姿左右跟随等能力，让交互更加自然流畅。空间化的效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/6P1mkBnSSge77e75hmSfMA/zh-cn_image_0000002838707099.png?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=F10EDE679DB790A7208508F8F2B7DCD5CFB69728C4EF823FEF675BA5FE96A033)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/4dNtxw-7RVeOKf-8CfFSgQ/en-us_image_0000003600201425.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC6C222E47C96F38B11A462390166E583BF77D684127FAAFBE2DB713A5DA41EB)
 
 本文将从沉浸光感的基础概念切入，重点围绕首眼沉浸光感、自适应悬浮导航与智感握姿智能交互三大应用场景，系统介绍如何在HarmonyOS应用中快速接入沉浸光感能力。
 
@@ -35,7 +35,7 @@ content_hash: sha256:dadd2fd62a32b4e7c3d874ef679fcfb9d9abd146b11cc2b065da24ece20
 
 沉浸光感视觉示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/C1AfCUwlR-quNHXPW9_JHQ/zh-cn_image_0000002810427172.png?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9382E674A5DDCA6EA1A20911E7DC35CC4B5BFCDFBE6A0B94E8F1AD197EC639F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/tyzY89biSACANk5a6qunPg/en-us_image_0000003600081937.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=B318539964BB466731C51BA65C1D19BE1FA26BE6FA94EC43D0B04972039776E5 "Click to enlarge")
 
 ### 沉浸光感的档位
 
@@ -50,19 +50,19 @@ content_hash: sha256:dadd2fd62a32b4e7c3d874ef679fcfb9d9abd146b11cc2b065da24ece20
 
 **说明** 
 
-* 推荐使用默认值ADAPTIVE档位。该模式下，系统会根据当前设备的算力动态调整组件的材质效果，兼顾性能与显示效果。
+* 推荐使用ADAPTIVE档位。该模式下，系统会根据当前设备的算力动态调整组件的材质效果，兼顾性能与显示效果。
 * 若未采用系统自适应能力，请先调用[getSystemMaterialTypes()](../doccenter-references/api/ui-design-hdsmaterial.md#getsystemmaterialtypes)接口查询当前设备支持的材质能力，再根据查询结果选用相应的材质效果枚举：
   + 如果查询结果显示当前设备支持IMMERSIVE材质类型，可选用EXQUISITE或GENTLE效果。
   + 如果查询结果显示当前设备不支持IMMERSIVE材质类型，则建议使用SMOOTH效果，以降低卡顿和发热风险，保障用户体验。
 
-沉浸光感效果由材质滤镜、折射、高光、阴影等多层效果叠加而成，渲染时需要消耗GPU资源，不合理使用会显著增加功耗。在实际应用中，总体原则是将沉浸光感效果作为一种"稀缺"视觉资源使用，具体参考[沉浸光感功耗优化](../doccenter-capabilities/arkts-immersive-light-sense-constraints.md)。
+沉浸光感效果由材质滤镜、折射、高光、阴影等多层效果叠加而成，渲染时需要消耗GPU资源，不合理使用会显著增加功耗。在实际应用中，总体原则是将沉浸光感效果作为一种“稀缺”视觉资源使用，具体参考[沉浸光感功耗优化](../doccenter-capabilities/arkts-immersive-light-sense-constraints.md)。
 
 ## 沉浸光感适配方案
 
 沉浸光感的适配要从框架层面整体规划，核心策略是：
 
 * 采用HDS系列组件替代传统组件以直接获得沉浸效果，具体请参考[UI Design Kit（UI设计套件）](../harmonyos-guides/ui-design-kit-guide.md)下的[沉浸光感](../harmonyos-guides/ui-design-hds-component-material.md)。
-* 普通ArkUI组件通过[应用级开启](../harmonyos-guides/arkts-immersive-light-sense.md#应用级开启)应用级开启或者[组件级开启](../harmonyos-guides/arkts-immersive-light-sense.md#组件级开启)组件级开启方式开启沉浸光感[开启沉浸光感](../harmonyos-guides/arkts-immersive-light-sense-enable.md)，具体请参考[UI开发（ArkTS声明式开发范式）](../harmonyos-guides/arkts-ui-development.md)下的[沉浸光感](../harmonyos-guides/arkts-immersive-light-sense.md)。
+* 普通ArkUI组件通过应用级或者组件级方式开启沉浸光感[开启沉浸光感](../harmonyos-guides/arkts-immersive-light-sense-enable.md)，具体请参考[UI开发（ArkTS声明式开发范式）](../harmonyos-guides/arkts-ui-development.md)下的[沉浸光感](../harmonyos-guides/arkts-immersive-light-sense.md)。
 
 为有效实现沉浸光感效果，应遵循“从整体到局部”的适配原则：首先通过整体框架适配确立应用的基础视觉规范，为后续工作奠定基础；在此基础上，针对标题栏、底部导航及内容区域组件进行针对性调整，以确保视觉风格统一与交互体验连贯。
 
@@ -72,15 +72,15 @@ content_hash: sha256:dadd2fd62a32b4e7c3d874ef679fcfb9d9abd146b11cc2b065da24ece20
 
    应用需要将传统的Navigation、Tabs等组件替换为HDS系列组件：
 
-   * **HDS导航（[HdsNavigation](../harmonyos-references/ui-design-hdsnavigation.md)/[HdsNavDestination](../harmonyos-references/ui-design-hdsnavdestination.md)）** ：通过设置[TitleBarStyleOptions](../harmonyos-references/ui-design-hdsnavigation.md#titlebarstyleoptions)的systemMaterialEffect参数，可为标题栏按钮设置沉浸光感视效。
-   * **HDS底部页签（[HdsTabs](../harmonyos-references/ui-design-hdstabs.md)）** ：通过设置[HdsTabsFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#hdstabsfloatingstyle)的systemMaterialEffect参数，可为底部页签设置沉浸光感视效。
+   * **HDS导航（[HdsNavigation（导航根视图容器）](../harmonyos-references/ui-design-hdsnavigation.md)/[HdsNavDestination（导航子页面容器）](../harmonyos-references/ui-design-hdsnavdestination.md)）**：通过设置[TitleBarStyleOptions](../harmonyos-references/ui-design-hdsnavigation.md#titlebarstyleoptions)的systemMaterialEffect参数，可为标题栏按钮设置沉浸光感视效。
+   * **HDS底部页签（[HdsTabs（底部页签）](../harmonyos-references/ui-design-hdstabs.md)）**：通过设置[HdsTabsFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#hdstabsfloatingstyle)的systemMaterialEffect参数，可为底部页签设置沉浸光感视效。
 
    已采用HDS系列组件的应用，即可通过systemMaterialEffect属性配置沉浸光感效果，且始终跟随最新规范，大大减少了适配工作量。
 2. 普通组件开启沉浸光感
 
    组件开启沉浸光感可以查看[组件适配沉浸光感](../harmonyos-guides/arkts-immersive-light-sense-component-adaptation.md)，系统介绍各组件如何通过应用级开关与组件级配置开启沉浸光感，涵盖沉浸光感的视觉效果、设置方法及适配要点，帮助开发者快速完成沉浸光感的组件适配。
 
-   本文通过组件级开启组件级开启方式设置沉浸式系统材质，设置方式分三种方式开启：
+   本文通过组件级开启方式设置沉浸式系统材质，设置方式分三种方式开启：
 
    * 通过通用属性设置
 
@@ -95,7 +95,7 @@ content_hash: sha256:dadd2fd62a32b4e7c3d874ef679fcfb9d9abd146b11cc2b065da24ece20
 
    **说明** 
 
-   * 开启沉浸光感，要确保应用的[targetAPIVersion](../harmonyos-guides/app-configuration-file.md)不低于26.0.0。如果低版本适配，适配指导请参考[ArkTS API兼容性保护](../harmonyos-releases/arkts-api-compatibility-warning-elim.md)。
+   * 开启沉浸光感，要确保应用的targetAPIVersion（参考[app.json5配置文件](../harmonyos-guides/app-configuration-file.md)）不低于26.0.0。如果低版本适配，适配指导请参考[ArkTS API兼容性保护](../harmonyos-releases/arkts-api-compatibility-warning-elim.md)。
    * 沉浸光感开启后，除了弹窗类组件或方法、Slider、Toggle，其他组件仅在以下区域中生效：Navigation/NavDestination标题栏，或横向Tabs中barPosition为BarPosition.End的底部TabBar中。
 
      弹窗类组件或方法包括：Popup、Tips、Menu、BindSheet、showActionMenu、AlertDialog、CustomDialog、ActionSheet、CalendarPickerDialog、DatePickerDialog、TextPickerDialog、TimePickerDialog、Toast、Select、AlphabetIndexer气泡弹窗、Text设置copyOption后长按或双击触发的文本菜单、SelectionMenu（结合bindSelectionMenu一起使用）。
@@ -105,7 +105,7 @@ content_hash: sha256:dadd2fd62a32b4e7c3d874ef679fcfb9d9abd146b11cc2b065da24ece20
 
 标题栏是沉浸光感最直观的体现。沉浸光感标题栏示意图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Xg4xNB8YRNelpV-Zi7kn2Q/zh-cn_image_0000002838587085.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CE307666AE498C8EF299D188BECCD58BA9775A93D0E904812077C48DC65CD9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/6S5SE78WRpO6Rr2e3HN48g/en-us_image_0000003600141884.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=F373C293AB9C09AA2CC650DACD7FDF314F0C198631B685679A947FF5655C56A9)
 
 * 标题栏使用材质
 
@@ -126,7 +126,7 @@ content_hash: sha256:dadd2fd62a32b4e7c3d874ef679fcfb9d9abd146b11cc2b065da24ece20
   + IMMERSIVE\_GRADIENT\_BLUR（沉浸光感渐变模糊）：标题栏从完全透明渐变到模糊，模糊区域更大，过渡更自然，沉浸感更强。配合材质效果，呈现通透的视觉体验。
   + GRADIENT\_BLUR（渐变模糊）：标题栏从半透明渐变到模糊，过渡相对克制。配合材质效果，在通透与信息密度之间取得平衡。
 
-  两种效果都需要配合systemMaterialEffect材质属性使用，才能呈现完整的沉浸光感效果.
+  两种效果都需要配合systemMaterialEffect材质属性使用，才能呈现完整的沉浸光感效果。
 * 标题栏和状态栏适配滑动显隐
 
   在沉浸光感页面中，标题栏和状态栏支持滑动隐藏，具体可参考[标题栏动态显隐](../harmonyos-guides/ui-design-navigation-dynamic-display-and-hiding.md)。具体实现方案如下：
@@ -143,14 +143,14 @@ content_hash: sha256:dadd2fd62a32b4e7c3d874ef679fcfb9d9abd146b11cc2b065da24ece20
 
   悬浮导航示意图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/JXX5AF2HSNO-DkQYGCNLmA/zh-cn_image_0000002810587166.png?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EAA533A9F72E082A5AC919499C2BEF1445A7954EF5B6EE988A4D03923961072)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/XLsbWw3kQhC2zKvSkCMfMw/en-us_image_0000003600201426.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=C231E8274196BFF001A879B9FFEED4BCFA46353E462119FAE7B4CBF3545668D9)
 * 设置沉浸光感效果
 
   悬浮导航栏的沉浸光感效果可通过barFloatingStyle中的systemMaterialEffect属性进行配置，其中materialType用于定义材质风格，materialLevel则控制材质强度。
 
   沉浸光感示意图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/qsNk8ahYROmV9A-SHTyJhw/zh-cn_image_0000002838707101.png?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E3D8BDFBD65E152C108A22A0BA3BC303EC0C330B09D92A723545ABF223089A0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/dzBCxIx-SSmCysKGdilXVA/en-us_image_0000003600081938.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA59246FE104F1BE88C3464EAF92612DE53E6E6D1E8A1DD7FCFDCB76D79FE40A)
 * 沉浸式MiniBar
 
   针对悬浮导航的多功能场景，例如音乐播放等需同时展示底部导航和播放控制的场景，HdsTabs提供了MiniBar能力，即在底部导航栏中嵌入一个可折叠展开的[迷你栏](../harmonyos-guides/ui-design-hds-tabs-bar-floating.md#迷你栏)。
@@ -160,7 +160,7 @@ content_hash: sha256:dadd2fd62a32b4e7c3d874ef679fcfb9d9abd146b11cc2b065da24ece20
 
   MiniBar示意图如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/EFLNH5S9SCK8GEJv3oGAMw/zh-cn_image_0000002810427174.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBD10F4D96CB549BBA7D48FDBE8BF49BF84213D5535EC26FA198737BF842C20F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/0Fq025k3QoCmVQoTAxKILg/en-us_image_0000003600141885.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD1DE357D5EAF8887E3EA9D9E4353CA729283E72BB130999340DA0ABAC861676)
 
 ### 内容区域组件适配
 
@@ -176,7 +176,7 @@ content_hash: sha256:dadd2fd62a32b4e7c3d874ef679fcfb9d9abd146b11cc2b065da24ece20
 
 效果示意图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/ZUK0WoZYRhageNdK__rxqA/zh-cn_image_0000002838587087.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=687F91215974904B2E1D6CEB0DE9240B2A073F39DC7E392341255AD056074D14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/_m-c4XfkTga0AFm5iHcpCw/en-us_image_0000003600201427.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6DF5138638EA8D0AC2030C5C673E61CBC9B4DF76996421BAAAD798F1CA9AA0B)
 
 ## 场景一：应用首眼沉浸光感
 
@@ -310,7 +310,7 @@ content_hash: sha256:dadd2fd62a32b4e7c3d874ef679fcfb9d9abd146b11cc2b065da24ece20
 
 菜单栏沉浸光感适配的核心是通过封装版本兼容的材质工具类，实现API级别的平滑过渡。菜单栏沉浸光感效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/mB4cQ9E5RS-F7AF0RICM9Q/zh-cn_image_0000002838587089.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=096DF077165E668F405A4930B78A7844694544D5D890D250A5953731AB48A2BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/-X2WZJfCRbqY0Qq5XRdwIw/en-us_image_0000003600081940.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBC11E84AFA6E87AE0659962CBA0D20D36299BBD05EDE4DCF1BAF17A81CAF69E "Click to enlarge")
 
 * 材质工具类封装
 

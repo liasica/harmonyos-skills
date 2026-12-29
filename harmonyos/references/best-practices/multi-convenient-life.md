@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-convenien
 title: 多设备便捷生活界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备便捷生活界面
 category: best-practices
-scraped_at: 2026-12-19T07:35:28+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:9b1599b2d99c10f23033fa28afe94c45a73ccc582e187e7f0959ad90371cf418
+scraped_at: 2026-12-29T10:56:51+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:9b057193ff869a223e73bba6045985484d59fa5a94223995a4eabbc2898cb1c6
 ---
 
 ## 概述
@@ -23,7 +23,7 @@ content_hash: sha256:9b1599b2d99c10f23033fa28afe94c45a73ccc582e187e7f0959ad90371
 
 * [UX设计](multi-convenient-life.md#ux设计)章节介绍便捷生活应用的交互逻辑和设计要点，开发者可直接应用。
 * [架构设计](multi-convenient-life.md#架构设计)章节建议“一多”应用采用结构清晰的三层目录。
-* [页面开发](multi-convenient-life.md#页面开发)章节将页面划分为不同区域，按开发顺序介绍如何使用自适应布局和响应式布局实现不同的UI效果。
+* [页面开发](multi-convenient-life.md#页面开发)章节将页面划分为不同区域，按开发顺序介绍如何使用适应性布局和响应式布局实现不同的UI效果。
 
 **说明** 
 

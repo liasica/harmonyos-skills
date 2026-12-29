@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: NDK开发ArkTS侧编码规范
 breadcrumb: 最佳实践 > 稳定性 > 稳定性优化 > 稳定性编码规范 > NDK开发ArkTS侧编码规范
 category: best-practices
-scraped_at: 2026-12-16T17:15:29+08:00
-doc_updated_at: 2026-12-16
+scraped_at: 2026-12-29T10:56:59+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:0aaa86db26dea491f82c3c239ab8b1f4cffb3c7c33b68ccec20c75a4f0df0acf
 ---
 

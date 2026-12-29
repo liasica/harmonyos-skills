@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-grid-based
 title: 基于ScrollComponents实现网格
 breadcrumb: 最佳实践 > 布局与弹窗 > 基于ScrollComponents实现网格
 category: best-practices
-scraped_at: 2026-12-19T07:35:24+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:3805539422e92e3cdb283b83b6b6e3113f581653317272138f0dec50903c3da1
+scraped_at: 2026-12-29T10:56:48+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:aed6c9a258d0ba113c92035ae7d4cd9f983d6fdb2ce756243c31f09658cac07c
 ---
 
 ## 概述
@@ -14,12 +14,12 @@ content_hash: sha256:3805539422e92e3cdb283b83b6b6e3113f581653317272138f0dec50903
 
 ScrollComponents作为高性能滑动解决方案，主要解决组件复用的问题，支持通过少量的代码实现高性能滑动，同时开发者无需关注复用池管理和其他性能优化方案的交互细节。可以参考[ScrollComponents](https://gitcode.com/openharmony-sig/scroll_components)快速开始章节进行安装配置与快速上手。ScrollComponents框架提供了下列功能特性：
 
-* 支持List，WaterFlow，Grid三种常见复杂页面的流畅滑动
-* 默认支持懒加载，开发者不用使用[LazyForEach](../harmonyos-references/ts-rendering-control-lazyforeach.md)和定义IDataSource数据源，减少一定的代码量
-* 支持组件复用，解决滑动丢帧，提升滑动性能
-* 支持复用池共享，满足跨页面跨父组件复用能力
-* 支持预创建，减少冷启动首次滑动丢帧，提升滑动性能
-* 支持预加载，滑动过程提前加载数据，提升浏览体验
+* 支持List，WaterFlow，Grid三种常见复杂页面的流畅滑动。
+* 默认支持懒加载，开发者不用使用[LazyForEach](../harmonyos-references/ts-rendering-control-lazyforeach.md)和定义IDataSource数据源，减少一定的代码量。
+* 支持组件复用，解决滑动丢帧，提升滑动性能。
+* 支持复用池共享，满足跨页面跨父组件复用能力。
+* 支持预创建，减少冷启动首次滑动丢帧，提升滑动性能。
+* 支持预加载，滑动过程提前加载数据，提升浏览体验。
 
 ## 约束与限制
 
@@ -36,11 +36,11 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
 **图1** RecyclerView整体流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/YBoKoYRfRyuPvbqM3K6oNQ/zh-cn_image_0000002838705753.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC34DA21DAE6434135D2A279AF1A9EB8C540FA36191CD33D43646E84CC2AADD5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/crCRq6cJQg6nwNa6zpwzTg/en-us_image_0000003600141394.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=373C0D5203928584DB557E22B3F0AAF87A03D444D9819C1A1281E3790C0B5862)
 
 ### 开发流程
 
-1. 自定义网格的视图管理器
+1. 自定义网格的视图管理器。
 
    GridManager仅具备基础的视图能力，开发者需要使用组件复用能力，需定义一个继承自GridManager的类，并实现onWillCreateItem()接口，具体可参考步骤4注册子节点模板。核心代码如下：
 
@@ -67,7 +67,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
    **说明** 
 
    如果开发者想通过ScrollComponents快速创建网格，方便使用懒加载、预创建等提升滑动效率的能力，而不考虑组件复用，则直接使用ScrollComponents库提供的GridManager创建网格视图管理器即可。具体可参考[通过GridManager实现网格视图](https://gitcode.com/openharmony-sig/scroll_components#通过gridmanager实现网格视图)。
-2. 网格组件初始化
+2. 网格组件初始化。
 
    页面初始化时，开发者通过视图管理器的setViewStyle()接口，给视图设置对应的视图属性。
 
@@ -82,7 +82,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
      // ...
    }
    ```
-3. 设置数据源并渲染组件
+3. 设置数据源并渲染组件。
 
    1. 开发者通过自定义的视图管理器调用setDataSource()方法设置数据。ScrollComponents库默认支持懒加载，提供了基于懒加载的数据增删改查能力，开发者无需关心LazyForEach的使用限制，无需定义DataSource，引入即用。懒加载接口可参考：基于[LazyNodeAdapter 类](https://gitcode.com/openharmony-sig/scroll_components/blob/master/docs/Reference_zh.md#lazynodeadapter-类)为视图管理器提供懒加载能力。
    2. 开发者通过自定义的视图管理器调用registerNodeItem()接口，注册item子节点模板，传入模板名称和节点构建函数。
@@ -140,7 +140,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
       1. 注册子节点模板方法registerNodeItem()中使用@builder函数目前仅支持全局。
       2. 开发者如果使用this.gridViewManager.preCreate()实现组件预创建，则需要在注册节点模板后预创建组件。
-4. 注册子节点模板
+4. 注册子节点模板。
 
    开发者自定义模板后，在定义视图管理器时需要实现onWillCreateItem()接口，并在此接口中通过dequeueReusableNodeByType()获取可复用node，实现组件复用，同时也需要在复用组件的aboutToReuse生命周期中，对数据进行更新。
 
@@ -182,19 +182,19 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
         };
       };
       ```
-   2. 单元格内子组件可拆分组合
+   2. 单元格内子组件可拆分组合。
 
       如果复用的单元格组件结构基本相同，存在部分差异，差异的部分会复用失效。ScrollComponents提供了PartReuse来保证命中组件复用。
 
       **图2** 可拆分组件复用创建流程图
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/DozT9Tt4Q0a7KVhinJPkEA/zh-cn_image_0000002810425834.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=74981D04FF2BBE62865F6518C7D29BB679ABF7D7275BA7B9A2CA2E30205E3618)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/zrGGxcs3SnG06EMoXF7xdg/en-us_image_0000003600199936.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=B11971468FC8D93133E23215865C578D7E94A32B4098C9F077F58DBB07E378FC)
 
       开发者可参考图3日志打印"generateItem reuse "表示复用，检验是否复用成功。
 
       **图3** 日志效果图
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/vykDgA3MRUSOJh5oHkHfqA/zh-cn_image_0000002810585820.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F25DF40A5CCC91E12F10F3D721FE1BCCB8B490A97A190CB51B47BD14AEE6E6E)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/dMSRI_2aSoi1HF2EpB9Dkw/en-us_image_0000003600081448.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=102C68468157492D9B13FD5B59CFB8D77C6022DAC9C01B65197D8096BDAA541C)
 
       子组件1：
 
@@ -331,7 +331,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
         }
       }
       ```
-   3. 单元格结构类型不同
+   3. 单元格结构类型不同。
 
       如果GridItem结构差异较大，包括布局差异大、差异的组件数量较多、组件类型不同等因素，导致直接复用GridItem困难，则可定义多个复用模板。
 
@@ -372,7 +372,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
 ### 开发步骤
 
-1. 定义复用池单例
+1. 定义复用池单例。
 
    RecyclerView默认会生成一个RecycledPool，通过定义复用池单例存储该pool，提供跨页面使用。以下单例仅做参考，开发者可自行封装。
 
@@ -386,7 +386,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
      // ...
    }
    ```
-2. 复用池单例保存RecycledPool
+2. 复用池单例保存RecycledPool。
 
    GridManager提供getRecyclePool()方法可获取RecycledPool，然后存储在全局单例中。
 
@@ -408,7 +408,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
      // ...
    };
    ```
-3. 跨页面共享单例中的RecycledPool
+3. 跨页面共享单例中的RecycledPool。
 
    跨页面使用registerRecyclePool，将全局单例中的RecyclePool注册到该页面定义的Grid视图类对象上，实现跨页面不同RecyclerView视图的复用池共享。
 
@@ -463,19 +463,19 @@ public aboutToAppear(): void {
 
 ### 性能测试
 
-加载相同数据冷启动场景完成时延情况，通过延迟1s模拟冷启动后网络请求场景
+加载相同数据冷启动场景完成时延情况，通过延迟1s模拟冷启动后网络请求场景。
 
-@Reusable：网络请求期间主线程大段空闲，请求结束后首屏组件绘帧耗时较长
+@Reusable：网络请求期间主线程大段空闲，请求结束后首屏组件绘帧耗时较长。
 
 **图4** @Reusable测试结果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/IndQfNNmQb-UozbCqVWItA/zh-cn_image_0000002838585741.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=44309E44F99522687080D3CE7C0A24DB843AD4688E95815637F1FD517B45CCF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/22_5R4BgQfqFUjQcmZnSCA/en-us_image_0000003600141395.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=17D779E1D7D7F9828A688839ACACD2008E7E1514096F83232A3199B05062AF5A)
 
-ScrollComponents：网络请求期间主线程空闲较少，请求结束后首屏组件绘帧耗时较短
+ScrollComponents：网络请求期间主线程空闲较少，请求结束后首屏组件绘帧耗时较短。
 
 **图5** ScrollComponents测试结果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/E45AFeafQOqv9XkrGy6fow/zh-cn_image_0000002838705755.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=D40C06887783E8BFF691BBF9D355D824EB9B944A60CDD0E020C322237747B439)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/7oj9nKp5T7u_RErvoBo7Ew/en-us_image_0000003600199937.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=A867C8FDBD2799B8F57EE9AFF1578D58601051FCF52E6F202BC6E8AE83EE299A)
 
 **表1**
 
@@ -520,7 +520,7 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
      };
    };
    ```
-2. 接收回调后触发数据刷新
+2. 接收回调后触发数据刷新。
 
    ```typescript
    @Observed
@@ -562,7 +562,7 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
 
 ### 开发步骤
 
-1. 增加监听事件onScrollIndex()
+1. 增加监听事件onScrollIndex()。
 
    ```typescript
    @Component
@@ -584,7 +584,7 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
      // ...
    };
    ```
-2. 触发回调，请求数据并追加到数据源
+2. 触发回调，请求数据并追加到数据源。
 
    ```typescript
    @Observed
@@ -632,8 +632,8 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
 
 ### 场景描述
 
-* 通过设置行列数量与尺寸占比可以确定网格布局的整体排列方式
-* 通过layoutDirection设置网格布局的主轴方向
+* 通过设置行列数量与尺寸占比可以确定网格布局的整体排列方式。
+* 通过layoutDirection设置网格布局的主轴方向。
 
 ### 开发步骤
 
@@ -919,15 +919,15 @@ public aboutToAppear(): void {
    }
    ```
 
-## 网格自适应场景
+## 网格适应性场景
 
 ### 场景描述
 
-通过layoutDirection、maxCount、minCount、cellLength实现自适应效果。rowsTemplate、columnsTemplate都不设置layoutDirection、maxCount、minCount、cellLength才生效。效果参考：[示例6（自适应Grid）](../harmonyos-references/ts-container-grid.md#示例6自适应grid)。
+通过layoutDirection、maxCount、minCount、cellLength实现适应性效果。rowsTemplate、columnsTemplate都不设置layoutDirection、maxCount、minCount、cellLength才生效。效果参考：[示例6（自适应Grid）](../harmonyos-references/ts-container-grid.md#示例6自适应grid)。
 
 ### 开发步骤
 
-通过设置maxCount、minCount、cellLength实现自适应。
+通过设置maxCount、minCount、cellLength实现适应性。
 
 ```typescript
 public aboutToAppear(): void {
@@ -944,15 +944,15 @@ public aboutToAppear(): void {
 }
 ```
 
-## 网格自适应列数场景
+## 网格适应性列数场景
 
 ### 场景描述
 
-通过属性columnsTemplate中auto-fill、auto-fit和auto-stretch实现列数自适应效果。效果参考：[示例8（设置自适应列数）](../harmonyos-references/ts-container-grid.md#示例8设置自适应列数)。
+通过属性columnsTemplate中auto-fill、auto-fit和auto-stretch实现列数适应性效果。效果参考：[示例8（设置自适应列数）](../doccenter-references/api/ts-container-grid.md#示例8设置自适应列数)。
 
 ### 开发步骤
 
-通过设置columnsTemplate为repeat(auto-fill, 70)实现自适应列数。
+通过设置columnsTemplate为repeat(auto-fill, 70)实现适应性列数。
 
 ```typescript
 aboutToAppear(): void {
@@ -1033,7 +1033,7 @@ public aboutToAppear(): void {
 
 ### 开发步骤
 
-1. 绑定长按手势
+1. 绑定长按手势。
 
    ```typescript
    // item component
@@ -1065,7 +1065,7 @@ public aboutToAppear(): void {
      };
    };
    ```
-2. 响应删除事件
+2. 响应删除事件。
 
    ```typescript
    public aboutToAppear(): void {
@@ -1085,7 +1085,7 @@ public aboutToAppear(): void {
      this.viewModel.destroy();
    }
    ```
-3. 通过this.gridViewManager?.nodeAdapter.deleteData()删除数据及组件
+3. 通过this.gridViewManager?.nodeAdapter.deleteData()删除数据及组件。
 
    ```typescript
    /**

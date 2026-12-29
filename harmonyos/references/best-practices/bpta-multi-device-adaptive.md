@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive
-title: 界面元素自适应变化
-breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 界面元素自适应变化
+title: 界面元素适应性变化
+breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 界面元素适应性变化
 category: best-practices
-scraped_at: 2026-10-16T07:06:38+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:22442ad78b7155eab6ee33edafb5921b58a566af634b4ad6aa9671ee621ae976
+scraped_at: 2026-12-29T10:56:50+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:2093c314513870662d9bd281484d22d12322b49b68db8e9c929e2492f7f59515
 ---
 
-* **[自适应布局](bpta-multi-device-adaptive-layout.md)**
+* **[适应性布局](bpta-multi-device-adaptive-layout.md)**

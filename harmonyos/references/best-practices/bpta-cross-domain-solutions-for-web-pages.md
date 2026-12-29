@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-cross-doma
 title: Web页面跨域解决方案
 breadcrumb: 最佳实践 > 应用框架 > ArkWeb > Web页面跨域解决方案
 category: best-practices
-scraped_at: 2026-12-19T07:35:25+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:4029e791a9a6e83caf67978552032b3396809dc9807842efb953ccfae3a70202
+scraped_at: 2026-12-29T10:56:48+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:25905fd911f86821cd1bc1c155712d9b3e4d50639caf8b43033a8e0320dd9b7f
 ---
 
 ## 概述
@@ -16,7 +16,7 @@ content_hash: sha256:4029e791a9a6e83caf67978552032b3396809dc9807842efb953ccfae3a
 
 * [本地资源跨域](bpta-cross-domain-solutions-for-web-pages.md#本地资源跨域)：当Web页面访问本地文件系统资源时，由于本地文件协议与网页协议不同而引发的跨域问题。
 * [远程请求跨域](bpta-cross-domain-solutions-for-web-pages.md#远程请求跨域)：Web页面向不同域名、端口或协议的远程服务器发送请求（如API接口调用）时，因源的不同而受到的跨域限制。
-* [跨域请求的Cookie设置](bpta-cross-domain-solutions-for-web-pages.md#跨域请求的cookies设置)：在跨域请求过程中，需要传递Cookie等身份凭证时，因浏览器安全策略的限制，导致Cookie无法正常携带或读取的问题。
+* [跨域请求的Cookies设置](bpta-cross-domain-solutions-for-web-pages.md#跨域请求的cookies设置)：在跨域请求过程中，需要传递Cookie等身份凭证时，因浏览器安全策略的限制，导致Cookie无法正常携带或读取的问题。
 * [自定义协议跨域](bpta-cross-domain-solutions-for-web-pages.md#自定义协议跨域)：应用通过自定义协议（如app://）与本地服务或其他应用进行通信时，由于协议存在差异而导致的跨域交互问题。
 
 ## 本地资源跨域
@@ -52,7 +52,7 @@ content_hash: sha256:4029e791a9a6e83caf67978552032b3396809dc9807842efb953ccfae3a
 
 当路径列表中的任一路径不满足上述条件时，系统将抛出异常码401，并判定路径列表设置失败。如果路径列表设置为空，file协议的可访问范围将遵循[fileAccess](../harmonyos-references/arkts-basic-components-web-attributes.md#fileaccess)规则。
 
-在当前示例中，本地H5页面存放在工程的resfile目录下，通过setPathAllowingUniversalAccess()设置resfile目录，将本地H5及其引用资源文件都放在允许跨域访问的路径列表中，解决页面发起http请求跨域问题。
+在当前示例中，本地H5页面存放在工程的resfile目录下，通过setPathAllowingUniversalAccess()设置resfile目录，将本地H5及其引用资源文件都放在允许跨域访问的路径列表中，解决页面发起HTTP请求跨域问题。
 
 ```typescript
 Web({ src: 'resource://resfile/LocalResource/dist/index.html', controller: this.controller })
@@ -87,7 +87,7 @@ Web({ src: 'resource://resfile/LocalResource/dist/index.html', controller: this.
 
   **图1** 代理请求方案流程图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Y8kUguSATaKQUxOfjm4ocA/zh-cn_image_0000002810605354.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=A95CF400AE940B8188A6A25BAD55A43EE9762311FBA1895C4CC3A926BDC925AA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ojmK6nzkTu2ETfiB-BBDcQ/en-us_image_0000003600141436.png?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC565C4B0A61435ADE3ECF05F91F896AE714CD796F7CEF87AB820A586BE7BA4D)
 
 ### 开发步骤
 
@@ -201,7 +201,7 @@ appB.use(cors({
 
 ### 实现原理
 
-跨域请求的Cookie设置需要同时满足前端请求配置与服务器响应头要求，核心是通过显式声明允许Cookie跨域传输，消除浏览器的安全限制。
+跨域请求的Cookies设置需要同时满足前端请求配置与服务器响应头要求，核心是通过显式声明允许Cookie跨域传输，消除浏览器的安全限制。
 
 * 前端配置：在发送跨域请求时，需设置credentials: 'include'（Fetch API）或withCredentials: true（XMLHttpRequest），告知浏览器允许携带Cookie。
 * WebView配置：调用[putAcceptCookieEnabled()](../harmonyos-references/arkts-apis-webview-webcookiemanager.md#putacceptcookieenabled)接口以允许携带Cookie。

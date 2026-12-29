@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-scenario-s
 title: JS Crash类问题案例
 breadcrumb: 最佳实践 > 稳定性 > 稳定性案例 > 应用异常退出类问题案例 > JS Crash类问题案例
 category: best-practices
-scraped_at: 2026-12-19T07:35:42+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:70e64c079adf548aab0c3654c96e9c3263d176c6b8b637024e75ff538c6000a3
+scraped_at: 2026-12-29T10:57:00+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:cffb30ac16f196a9b3a1304b33f2431a972578e2fdb98015275bb9be96cc051e
 ---
 
 本文将基于当前开发者所遇到的高频JS Crash故障进行案例介绍。开发者可阅读[应用崩溃问题检测方法](../doccenter-app-quality/bpta-stability-runtime-crash-detection.md)了解系统检测JS Crash问题的原理和机制，阅读[JS Crash类问题分析方法](bpta-stability-app-crash-js-way.md)了解分析JS Crash问题的一般步骤。
@@ -103,12 +103,12 @@ public updateGestureValue(screenWidth: number, recentScale: number,
 
 表示应用代码试图像调用函数一样去调用某个对象，但该对象不可被调用（不是一个函数或方法），xxx表示不可被调用对象的值。
 
-* 误将变量名用作函数名
-* 对象方法不存在或未正确引用
+* 误将变量名用作函数名。
+* 对象方法不存在或未正确引用。
 
 该问题主要场景：
 
-* 类被混淆了，开发者调用对应的方法报出的问题。（混淆导致的方法不存在）
+* 类被混淆了，开发者调用对应的方法报出的问题（混淆导致的方法不存在）。
 * 开发者调用的对象出现了非预期的值或者该对象无相关方法，例如number没有trim方法。
 * 开发者自定义的napi，so未加载，调用对应方法不存在而报错。
 
@@ -157,11 +157,11 @@ export function c() {
 }
 ```
 
-原因分析：入参是number类型，number类型无trim函数。
+原因分析：入参是number类型，number类型无trim()函数。
 
 ### 修复方法
 
-这个问题在于b(a)调用时传递的是数字123，但b函数中却试图调用字符串方法trim()，数字没有trim方法，所以传参前将其转换成字符串即可。
+这个问题在于b(a)调用时传递的是数字123，但b()函数中却试图调用字符串trim()方法，数字没有trim()方法，所以传参前将其转换成字符串即可。
 
 ```typescript
 function b(a) {
@@ -176,7 +176,7 @@ export function c1() {
 
 ### 建议与总结
 
-* 检查错误位置：查看错误堆栈确定哪一行代码触发了错误。(如果开启混淆功能下的代码压缩功能，需先还原报错代码栈，具体操作可参考：[报错栈还原](../harmonyos-guides-V14/source-obfuscation-V14.md#报错栈还原))。
+* 检查错误位置：查看错误堆栈确定哪一行代码触发了错误。(如果开启混淆功能下的代码压缩功能，需先还原报错代码栈，具体操作可参考：[报错栈还原](../doccenter-capabilities/source-obfuscation-guide.md#报错栈还原))。
 * 检查对象类型：使用typeof操作符来检测数据类型。
 * 设置参数默认值：例如为参数设置空字符串默认值，确保始终有字符串可供操作。
 
@@ -319,11 +319,11 @@ struct Index {
 }
 ```
 
-如代码所示，让新的task构造在then中执行，createTask函数里返回的结果设置为能够正常序列化的类型。
+如代码所示，让新的task构造在then中执行，createTask()函数里返回的结果设置为能够正常序列化的类型。
 
 ### 建议与总结
 
-由于TaskPool在进行数据传送过程中，会对传递的参数和返回的结果进行序列化与反序列化的操作，因此对于这些数据类型的设置需严格，以避免异常问题的发生。
+由于taskpool在进行数据传送过程中，会对传递的参数和返回的结果进行序列化与反序列化的操作，因此对于这些数据类型的设置需严格，以避免异常问题的发生。
 
 ## XXX is not initialized类问题案例
 
@@ -401,7 +401,7 @@ export class Animal {
 }
 ```
 
-正例:
+正例：
 
 ```screen
 import { Animal } from './XXXIsNotInitializedFix1'
@@ -454,7 +454,7 @@ throw new Error("TEST JS ERROR")
 
 通过DevEco Studio的FaultLog工具可收集到此类异常日志，其中JS异常栈信息可直接定位到抛异常的代码位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/MqSmOrYQT32Ivkl2MQw9zg/zh-cn_image_0000002838671891.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=44B3D444A6AA0245976E0574F2160D0BCEA0FBB0EF6A5017AB45C4B9A0B52C18)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/zBUo3ub0QeqyH8oz9Rs-HQ/en-us_image_0000003600082481.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=F01EE02BB4F005490EDCB020D7F7A3E357CC95FFB1C8B266283C70E9E4AF31AA)
 
 这类问题可通过故障日志定位到具体的代码行，检视上下文来分析问题即可。
 
@@ -478,10 +478,10 @@ Cannot get SourceMap info, dump raw stack:
 
 1. 提取日志关键信息
 
-   通过日志信息可以确定为Error类问题，为代码主动抛出的异常。可以通过异常代码调用栈，获取错误产生位置。Cannot get SourceMap info, dump raw stack信息表示该应用为release包安装，JS栈转换eTS行列号失败，可考虑使用[堆栈轨迹分析](../harmonyos-guides/ide-release-app-stack-analysis.md)来解析行号。
+   通过日志信息可以确定为Error类问题，为代码主动抛出的异常。可以通过异常代码调用栈，获取错误产生位置。Cannot get SourceMap info, dump raw stack信息表示该应用为release包安装，JS栈转换ETS行列号失败，可考虑使用[堆栈轨迹分析](../harmonyos-guides/ide-release-app-stack-analysis.md)来解析行号。
 2. 定位到具体代码
 
-   通过以上JS堆栈，能够定位到NetSpeedController.ts文件中具体代码片段如下，异常抛出位置为wifiManager.on函数调用。
+   通过以上JS堆栈，能够定位到NetSpeedController.ts文件中具体代码片段如下，异常抛出位置为wifiManager.on()函数调用。
 
    ```screen
    wifiManager.on('wifiConnectionChange', (data) => {
@@ -492,7 +492,7 @@ Cannot get SourceMap info, dump raw stack:
 
 ### 修复方法
 
-通过分析wifiManager.on源码，得知该函数内存在部分场景会抛出内容为BusinessError 2501000: Operation failed.的JS异常，识别此类异常不会导致程序无法运行下去，考虑使用try-catch机制对异常进行捕获处理。具体的修改方法可参考如下:
+通过分析wifiManager.on()接口源码，得知该函数内存在部分场景会抛出内容为BusinessError 2501000: Operation failed.的JS异常，识别此类异常不会导致程序无法运行下去，考虑使用try-catch机制对异常进行捕获处理。具体的修改方法可参考如下:
 
 ```screen
 try {
@@ -544,9 +544,9 @@ Cannot get SourceMap info, dump raw stack:
 
 ### 分析步骤
 
-常规的JsCrash日志通过其清晰的调用堆栈，能够精准地定位到引发异常的根源代码。相比之下，OutOfMemory异常则不同，其相关的JsCrash日志往往是内存问题长期积累后的最终表现，而非一个直接的触发点。因此，OutOfMemoryError类异常JsCrash日志通常无法提供立竿见影的诊断价值，需要借助Snapshot内存占用分析工具来分析根本原因。
+常规的JS Crash日志通过其清晰的调用堆栈，能够精准地定位到引发异常的根源代码。相比之下，OutOfMemory异常则不同，其相关的JS Crash日志往往是内存问题长期积累后的最终表现，而非一个直接的触发点。因此，OutOfMemoryError类异常JS Crash日志通常无法提供立竿见影的诊断价值，需要借助Snapshot内存占用分析工具来分析根本原因。
 
-从上文JsCrash日志中可以看到：应用名、pid、报错信息、调用栈等，其中有参考意义的主要是报错信息，这个报错信息告诉我们，这个Crash是因为OldSpace+HugeSpace的和到达了上限，这时候尝试再往Space中分内存就发生了OOM。调用栈的参考意义不大，调用栈只说明当前分配了内存，如果到达上限，分1个字节的内存也会OOM，所以一般情况下调用栈可以忽略。
+从上文JS Crash日志中可以看到：应用名、pid、报错信息、调用栈等，其中有参考意义的主要是报错信息，这个报错信息告诉我们，这个Crash是因为OldSpace+HugeSpace的和到达了上限，这时候尝试再往Space中分内存就发生了OOM。调用栈的参考意义不大，调用栈只说明当前分配了内存，如果到达上限，分1个字节的内存也会OOM，所以一般情况下调用栈可以忽略。
 
 特殊情况：有些应用高频的发生OOM，而且每次的Crash文件的调用栈都一样，那说明这个调用栈可能是个高频调用，而且有泄露，最终导致了OOM，这种情况才有查看调用链的价值，其它情况只需要分析Heapsnapshot文件即可。
 
@@ -565,19 +565,19 @@ Cannot get SourceMap info, dump raw stack:
 
    本地：
 
-   * ArkTs内存管理方式和GC的时机
+   * ArkTS内存管理方式和GC的时机
 
-   首先要明确方舟虚拟机是如何管理ArkTs内存，并且在什么时候进行GC的。
+   首先要明确方舟虚拟机是如何管理ArkTS内存，并且在什么时候进行GC的。
 
-   在方舟虚拟机采用的是标记清除法回收内存，内存是通过维护一棵树来管理的，这颗树的根节点被称为GC Root，ArkTs对象只要被挂载到这颗树上则说明该对象存活。很多刚接触内存的同学可能会对GC Root产生误解，认为挂在GC Root上的对象是需要被回收的，而根节点之所以叫GC Root是因为标记清楚法在标记阶段，垃圾收集器从GC Root开始遍历。所有从GC Root可达的对象都会被标记为“存活”。在清除阶段，垃圾收集器会扫描内存中的所有对象。如果某个对象没有在标记阶段被标记为存活，那么该对象就是“垃圾”，可以被回收。垃圾收集器会释放这些未标记对象所占用的内存空间。每次GC都是从根节点开始，所以根节点被称为GC Root。该树的快照如图所示：
+   在方舟虚拟机采用的是标记清除法回收内存，内存是通过维护一棵树来管理的，这棵树的根节点被称为GC Root，ArkTS对象只要被挂载到这棵树上则说明该对象存活。很多刚接触内存的同学可能会对GC Root产生误解，认为挂在GC Root上的对象是需要被回收的，而根节点之所以叫GC Root是因为标记清除法在标记阶段，垃圾收集器从GC Root开始遍历。所有从GC Root可达的对象都会被标记为“存活”。在清除阶段，垃圾收集器会扫描内存中的所有对象。如果某个对象没有在标记阶段被标记为存活，那么该对象就是“垃圾”，可以被回收。垃圾收集器会释放这些未标记对象所占用的内存空间。每次GC都是从根节点开始，所以根节点被称为GC Root。该树的快照如图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/TWozGmigRT2gEA4pRp82wQ/zh-cn_image_0000002810551952.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF8A335BC71AF772800F66E8865E23718F6C58481985C26D4B84FAF8C4ADBB0D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/dKdpNzryTuCTQiGjOmvl9w/en-us_image_0000003600142428.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACACD471F120B7576E4815C48A10902188B160F0C5448BC3650CDA49EDDCA183)
 
-   ArkTs的对象是存在引用和被引用关系的，图中箭头指向的都是被引用对象，所有存活的对象都直接或间接被GC Root所引用，从GC Root到被引用对象的路径为该对象的引用链。因此，解决内存泄漏的关键就是在于将对象的引用链在合适的地方（结合业务判断）断开。
+   ArkTS的对象是存在引用和被引用关系的，图中箭头指向的都是被引用对象，所有存活的对象都直接或间接被GC Root所引用，从GC Root到被引用对象的路径为该对象的引用链。因此，解决内存泄漏的关键就是在于将对象的引用链在合适的地方（结合业务判断）断开。
 
    * 如下图，distance为1的时候为js\_proxy，没有被具体的应用的jsobject对象持有，下面就介绍下这些对象如何分析。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/Exev863BSd6ETOKs9PRZHQ/zh-cn_image_0000002810391942.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CD8D727F721E8A8A654343D29EBAF4E4BE011F084A607E91A88D546AED7D9BA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/tPGn0siTQraVGOq-smFHEg/en-us_image_0000003600201970.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=A67F55F95B546C5BC60CA6B3A1A2BCCF2CCF80409805542948B7349ECF279427)
 
 **场景构造：**
 
@@ -639,15 +639,15 @@ static napi_value TestLeak(napi_env env, napi_callback_info info) {
 
 demo构造完成后，下面进行堆快照测试，在不点击前拍摄一个堆快照，点击7次后再拍摄一个堆快照，然后对比Snapshot1和Snapshot2看一下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/R3id0ngaSXGBwwO14NBKJg/zh-cn_image_0000002838551873.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4EE391BEBCAB9A0F28DD060E371566AE472C4D06FB629506C3F049763C3A44D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/urP2RZFoTwGkCVpy4qwQZg/en-us_image_0000003600082482.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7478ECBD6BF07CC2117C7FEF3561FC6752708F3A6BA6748C28EC41A095C9040)
 
 在两个快照对比的结果中，我们可以看到Proxy的Delta（New/Delete）显示为7/0，这表示有7个对象被创建，但均未被释放。再进一步查看Proxy相关的属性，展开它的fields，可以看到它的target是一个叫testYY的function，它的handler是一个JSObject。通过这两个属性，就可以结合应用代码分析这个Proxy在哪创建的，在哪传入native的，再分析native的函数哪里存在内存泄漏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/QuL85D7sQDqzYmy3TrfaSQ/zh-cn_image_0000002810551950.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=498785A8F9B1B270A3AAD1097EE0CA1C316AC29E3C8165B8458DF483342844D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/NurnrbzGTUCEBsOcvdlnIw/en-us_image_0000003600142429.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=C70F6F383B76D7AA93B5DAAB9CBB856EA678E24B764D760C40A9CF34D0192431)
 
 下面查看testYY的引用链，testYY被Proxy持有，这与背景中的引用链相符，只是该引用链较长，未在testYY中调用其他方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/H5zbgPzkQYOd3NN9-5lkOg/zh-cn_image_0000002838671887.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=E20BFF16BEA2D9B2A03E2D59A007B2FC9A9068FC3CB87772DA282D1DC74D2DD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/aFd_COEIRBur5UG17PqD7A/en-us_image_0000003600201971.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AD5F4CCE23B9CE7A0D61F4724F525478E002CE1D7835A48B627AADCA8EFD18F)
 
 ### 建议与总结
 
@@ -669,10 +669,10 @@ ArkTS应用中出现OOM异常通常是由于内存泄漏、大对象分配、频
 
 该问题主要场景：
 
-* 全局变量存储裸napi\_value
-* 跨异步回调传递裸napi\_value
-* 将napi\_value作为回调参数持久化
-* 在多线程环境中共享napi\_value
+* 全局变量存储裸napi\_value。
+* 跨异步回调传递裸napi\_value。
+* 将napi\_value作为回调参数持久化。
+* 在多线程环境中共享napi\_value。
 
 ### 问题现象
 
@@ -794,7 +794,7 @@ static napi_value GetValue(napi_env env, napi_callback_info info) { return objVa
 
 ### 修复方法
 
-避免在NAPI中使用全局变量来存储napi\_value，改为napi\_ref来管理跨作用域的对象引用
+避免在NAPI中使用全局变量来存储napi\_value，改为napi\_ref来管理跨作用域的对象引用。
 
 ```screen
 static napi_ref objvalues = nullptr; // Using napi_ref to manage object references across scopes
@@ -817,7 +817,7 @@ Error name:SyntaxError
 Error message:Unexpected XXX Text in JSON at position XXX, XXX
 ```
 
-从API version 24开始，新增JSON字符串片段和报错位置打印功能，例如，"Unexpected Number in JSON at position 10, {"v\*l\*e":0\*2\*}"，其中，{"v\*l\*e":0\*2\*}为匿名化后的JSON字符串片段，10为错误位置在该片段中的零基索引（从0开始计数）。
+从API version 24开始，新增JSON字符串片段和报错位置打印功能，例如，“Unexpected Number in JSON at position 10, {"v\*l\*e":0\*2\*}”，其中，{"v\*l\*e":0\*2\*}为匿名化后的JSON字符串片段，10为错误位置在该片段中的零基索引（从0开始计数）。
 
 **说明** 
 
@@ -864,28 +864,28 @@ Stacktrace:
 
 ### 分析步骤
 
-1. 提取日志关键信息
+1. 提取日志关键信息。
 
-   * 错误类型（如Unexpected xxx in JSON）
+   * 错误类型（如Unexpected xxx in JSON）。
 
      Unexpected end Text in JSON：JSON字符串提前结束，通常是由于缺少}、]、"或键值对不完整导致的。
 
      Unexpected number in JSON：Number格式不符合JSON规范，例如前导0（如0123）等非法写法。
-   * 错误位置（如at position 15）
-   * 匿名JSON字符串片段（如e":"v\*l\*e","a\*e"）
-   * 调用栈信息
+   * 错误位置（如at position 15）。
+   * 匿名JSON字符串片段（如e":"v\*l\*e","a\*e"）。
+   * 调用栈信息。
 
      ```screen
      Stacktrace:
          at anonymous entry (entry/src/main/ets/pages/UnexpectedXXXInJSONCase.ets:37:18)
      ```
-2. 定位到具体代码
+2. 定位到具体代码。
 
    ```typescript
    let str1 = "{\"name\":\"value\",\"age\""; // Unexpected end Text in JSON at position 15, e":"v*l*e","a*e"
    JSON.parse(str1)
    ```
-3. 根据JSON字符串片段和报错位置，还原原始报错点
+3. 根据JSON字符串片段和报错位置，还原原始报错点。
 
    ```screen
    JSON string snippet 1:

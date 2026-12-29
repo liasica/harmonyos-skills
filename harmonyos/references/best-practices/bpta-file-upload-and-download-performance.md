@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-file-uploa
 title: 文件上传下载优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 资源与存储优化 > 文件上传下载优化
 category: best-practices
-scraped_at: 2026-12-19T07:35:34+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:415edd8c19b7f5fdb05559eba7a54029f701d12d6192cdc44ae448f75adf8f18
+scraped_at: 2026-12-29T10:56:54+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:48dd01a8eae4fbf27282616622f1be3fc29403484f907e725c6a077b2ea7e65e
 ---
 
 ## 概述
@@ -35,7 +35,7 @@ content_hash: sha256:415edd8c19b7f5fdb05559eba7a54029f701d12d6192cdc44ae448f75ad
 
 **图1** 模块流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/7btZrBg_QamS-LoSNYb4GA/zh-cn_image_0000002810391258.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=939F20884441A722D0D01C2B2C7FD2ABFF6591CE9EB89E96000E7FDB8A1D09B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/41-sDKEZSAmuMBM4lItfeQ/en-us_image_0000003600201638.png?HW-CC-KV=V1&HW-CC-Date=20261229T025654Z&HW-CC-Expire=31536000000&HW-CC-Sign=384A51AF24F4B1DEA106B2F095B7A420200ED72127DE19DBDB7311D68C87EE2B)
 
 ## 常见场景和解决方案
 
@@ -72,7 +72,7 @@ content_hash: sha256:415edd8c19b7f5fdb05559eba7a54029f701d12d6192cdc44ae448f75ad
 
 **图2** 上传数量和耗时对比图表
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/Im7VFDUQSsWoZUMsQ5P3SA/zh-cn_image_0000002810551262.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=98D2E0B01E4F817F561DC9A2C1537D1F707708268CE0859ACBC963A5B0F35EDD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/SZmLFpHiT5eg1rVxSym5uw/en-us_image_0000003600082150.png?HW-CC-KV=V1&HW-CC-Date=20261229T025654Z&HW-CC-Expire=31536000000&HW-CC-Sign=77AA921E736F44887BE6BEB8A551E84F5103DE4FCA0CF9A0D872B71FE8264B76)
 
 由于上传耗时受网络状态影响较大，结果取多次测量的最小值。尽管如此，数据仍显示优化前的耗时呈线性增长，而压缩优化后的耗时在上传文件数量较少时变化不明显，甚至因额外的压缩处理而增加耗时。然而，随着上传照片数量的增加，优化后的耗时与优化前的差距逐渐增大，优化效果更加显著。
 
@@ -158,7 +158,7 @@ async zipUploadFiles(fileUris: Array<string>): Promise<void> {
 
 **图3** 断点续传上传流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/LC0jz-FKQtGFZBAApuFLfw/zh-cn_image_0000002838671195.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8AE69438CAAB114110267C75238C1E4675399F8C8145E66628A43EF29D798B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/4pGwvLbSRGa7ce_sQ36lPA/en-us_image_0000003600142097.png?HW-CC-KV=V1&HW-CC-Date=20261229T025654Z&HW-CC-Expire=31536000000&HW-CC-Sign=879626899398A32C80390DB09C63B6A375E1AC2FA67C37E86757F6FC534B9E58)
 
 1. 导入相关模块:
 
@@ -359,7 +359,7 @@ await downTask.start();
 
 以具体场景为例，下图是常见的多文件下载列表：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/i1S0FqelQZ2ngXLT3elKNQ/zh-cn_image_0000002838551181.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=89348AF10ADC968EBEEB80CA35A6A2B73EE1A4A55CFE0175A8743D8C7449C8A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/YPqdM3IQS5Ksnw81HPq3jQ/en-us_image_0000003600201639.png?HW-CC-KV=V1&HW-CC-Date=20261229T025654Z&HW-CC-Expire=31536000000&HW-CC-Sign=98A4B21795E306AE309C4B7FF5240F67668547C2DB668922E84916AE144660C7)
 
 进入页面后，点击“全部开始”按钮，启动所有文件的下载任务。点击“全部暂停”按钮，暂停所有文件的下载任务。再次点击“全部开始”按钮，可重新启动未完成的下载任务。下载完成的文件将保存在应用的缓存路径下。如果下载失败，通常是因为网络不稳定，点击“全部开始”按钮可重新下载。
 

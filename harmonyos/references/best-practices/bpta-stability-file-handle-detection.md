@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 文件句柄泄漏类问题检测方法
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 资源泄漏类问题检测 > 文件句柄泄漏类问题检测方法
 category: best-practices
-scraped_at: 2026-12-16T17:15:25+08:00
-doc_updated_at: 2026-12-16
+scraped_at: 2026-12-29T10:56:56+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:196a5cb02eeb1a06651a982b4f4d9e602e4ed4df53c906905bc85b67d2fef6a7
 ---
 

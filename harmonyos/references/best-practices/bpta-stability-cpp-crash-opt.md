@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: CppCrash类问题优化建议
 breadcrumb: 最佳实践 > 稳定性 > 稳定性优化 > 应用异常退出类问题优化建议 > CppCrash类问题优化建议
 category: best-practices
-scraped_at: 2026-12-16T17:15:29+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:fe75728d23af195afd3c8331a63436184260f775d359be7e7e49867dc7f825ff
+scraped_at: 2026-12-29T10:57:00+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:e85a52cf0d19648311e249e4aabc5245e079ee7a260ce8a46bc5aa6a0cdb198a
 ---
 
 ## 优化建议1：使用map\vector\list\set等STL库时，要避免数据竞争
@@ -226,11 +226,11 @@ static void SignalHandlerEx(int signo, siginfo_t* si, void* context) // Signal p
 
 信号处理函数直接或间接调用的对象或函数需确保异步安全。
 
-**malloc是非异步安全函数，因此在信号处理函数中，**
+**malloc是非异步安全函数，因此在信号处理函数中：**
 
-1. 禁止在堆上申请内存
-2. 禁止使用STL类对象，比如在堆动态分配内存的string、vector、list、set、map...
-3. 调用的外部函数，需确保该函数异步安全，典型非异步安全的getproctid、fgets、fopen...
+1. 禁止在堆上申请内存。
+2. 禁止使用STL类对象，比如在堆动态分配内存的string、vector、list、set、map...。
+3. 调用的外部函数，需确保该函数异步安全，典型非异步安全的getproctid、fgets、fopen...。
 
 **异步安全函数列表**
 

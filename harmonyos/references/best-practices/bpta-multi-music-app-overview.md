@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-musi
 title: 多设备音乐界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备音乐界面
 category: best-practices
-scraped_at: 2026-12-19T07:35:27+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:6309eb836d5a7f40f3a3a049adce64ed4669fb80e3caa2c310be130288d9aa75
+scraped_at: 2026-12-29T10:56:50+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:4b3b268b94f5a0fe9f63fe0304e4f0e3a9460d5b589acf577cb47e812344f9ef
 ---
 
 ## 概述
@@ -26,7 +26,7 @@ content_hash: sha256:6309eb836d5a7f40f3a3a049adce64ed4669fb80e3caa2c310be130288d
 
 应用的UX设计可参考[音乐听书](../design-guides/responsive-design-examples1-0000001957369849.md#section12973333171715)的多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Dvw_8Q54TECJepvE5pKWqA/zh-cn_image_0000002838771641.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3236A3C11B3A6ADDFAFC86AEE3C31E6FEE273F157B2B9AB883EF795D1997945)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/gAHK0mjKTtSuD9sFzLABhw/en-us_image_0000003600081675.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A3B85662D3E465DD96B340780D66C9463E6DE6192F4D79197D138650D68E162)
 
 ## 工程管理
 
@@ -92,7 +92,7 @@ content_hash: sha256:6309eb836d5a7f40f3a3a049adce64ed4669fb80e3caa2c310be130288d
     │       │   ├── pages                                   // 页面路由（主导航与壳层）
     │       │   └── phonebackupextability                   // 手机侧备份扩展Ability
     │       └── resources                                   // 权限声明、页面profile、图标与多语言
-    ├── pc                                                  // PC/2in1应用入口
+    ├── pc                                                  // 电脑应用入口
     │   └── src/main                                        // 模块标准源码与资源根目录
     │       ├── ets                                         // ArkTS入口与页面根目录
     │       │   ├── pages                                   // PC主页与路由页面
@@ -129,7 +129,7 @@ content_hash: sha256:6309eb836d5a7f40f3a3a049adce64ed4669fb80e3caa2c310be130288d
   在类直板机上推荐仅竖屏显示，在双折叠展开态、三折叠展开态、平板等大屏幕场景下推荐四方向旋转并受控制中心的旋转开关控制。在移动端应用推荐在[module.json5](https://gitcode.com/HarmonyOS_Samples/MusicHome/blob/master/products/default/src/main/module.json5)配置文件中将orientation字段设置为follow\_desktop（跟随桌面的旋转模式），具体说明可参考[为应用配置旋转策略](bpta-multi-device-window-direction.md#为应用配置旋转策略)。
 * 窗口沉浸式
 
-  根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）下的沉浸式效果，可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)。推荐开发者使用[实现沉浸式效果](bpta-multi-device-window-immersive.md#实现沉浸式效果)中的组件级沉浸方案（组件设置页面沉浸），同时进行动态安全区避让，确保沉浸式显示效果。自由窗口模式下，使用window.[setWindowDecorVisible](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)(false)隐藏标题栏，仅保留右上角三键，使应用页面延伸至标题栏区域，实现沉浸式显示效果。
+  根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）下的沉浸式效果，可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)。推荐开发者使用[实现沉浸式效果](bpta-multi-device-window-immersive.md#实现沉浸式效果)中的组件级沉浸方案（组件设置页面沉浸），同时进行动态安全区避让，确保沉浸式显示效果。自由窗口模式下，使用window.[setWindowDecorVisible](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)(false)方法隐藏标题栏，仅保留右上角三键，使应用页面延伸至标题栏区域，实现沉浸式显示效果。
 
 ### 首页
 
@@ -217,7 +217,7 @@ content_hash: sha256:6309eb836d5a7f40f3a3a049adce64ed4669fb80e3caa2c310be130288d
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/K7P64OsyRbOdK1ONhfIeag/zh-cn_image_0000002838651627.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=555459A6B38029CD487C2C5AA802E87AE5789C51B98D9CDCADD1DC582467A971)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/y5Rj-Je5REajkk1OM8-SDQ/en-us_image_0000003600081680.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=00977142EE1475735156FB1480E206096F1CE7B0B3BD1404F9D38764519A2C2E)
 
 **界面开发**
 
@@ -239,7 +239,7 @@ content_hash: sha256:6309eb836d5a7f40f3a3a049adce64ed4669fb80e3caa2c310be130288d
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Odn5YqHTS_ObjPj30HRSDQ/zh-cn_image_0000002838771649.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=0285AA65E0D27A37E3837C3ACCD014C56C95A5AAB758CEE6438C7FCEAD34A25A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/O_wfEvQlQTOZhaUcTpVL3g/en-us_image_0000003600141627.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=716F2C5E3C36EB2EA3DB78D6D1A81F6963A219ECDAC86DC85B36A70A5775347D)
 
 **界面开发**
 
@@ -267,7 +267,7 @@ content_hash: sha256:6309eb836d5a7f40f3a3a049adce64ed4669fb80e3caa2c310be130288d
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/aeXFwJ56SK-o3tt9IF3j4g/zh-cn_image_0000002810491718.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=292F4C56C9C86E6CD5A151828600F8657A91EE1B812744E9BA5AFBA5F26AC2BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/T4N2ztjcQfuFE4OnBZNo2Q/en-us_image_0000003600201169.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5F3FD976C127436CC28CE066885AE2984C34A78390DC44B57B67709C660C00F)
 
 **界面开发**
 
@@ -286,7 +286,7 @@ content_hash: sha256:6309eb836d5a7f40f3a3a049adce64ed4669fb80e3caa2c310be130288d
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/qkDALeHtTWGJFXFGBu8-Cw/zh-cn_image_0000002810651710.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=22503804DF8744D4B312F55DA521311BB61054BA209C54028787A841A10DDD79)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/8dHO21wHQEKH6L5L0dudtg/en-us_image_0000003600081681.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=07B430B6FA9DC3210C72C92778B695A4C33684061DF74A37549A13249E87C710)
 
 **界面开发**
 
@@ -309,7 +309,7 @@ content_hash: sha256:6309eb836d5a7f40f3a3a049adce64ed4669fb80e3caa2c310be130288d
 
 穿戴首页通过[ArcSwiper](../harmonyos-references/ts-container-arcswiper.md)实现首页与歌单列表的横向切换，并在首页显示当前播放的音乐以方便用户操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/g4rI5zH5RNOHkTh__-iJQw/zh-cn_image_0000002838651629.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=442301684440808323696103180D1DBE9D9A91E8BD38BEA50F97FFED6B271EBC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/PAsxZRNUTp-fiSlo681l1Q/en-us_image_0000003600141628.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=6683BC0F5C741B9F525B5E0CB6E926C480434C80B8566C4985EF8A07E66A9D88)
 
 实现方案如下表：
 
@@ -323,7 +323,7 @@ content_hash: sha256:6309eb836d5a7f40f3a3a049adce64ed4669fb80e3caa2c310be130288d
 
 穿戴列表页主要展示歌曲列表内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/1Q3M-p-mTuGD0Z9w3ZN61w/zh-cn_image_0000002838771651.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA1B42AEA1A355AA073E72CE71B9E3D153485755AE494A4647BFA0C3E9611450)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/a8DsCKTiQN2E-EoMdMwQZg/en-us_image_0000003600201170.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4A10AE6673C40C791E97614FF58090ACBFB20FB9C4EDE1B755E8A29A7675620)
 
 实现方案如下表：
 
@@ -335,7 +335,7 @@ content_hash: sha256:6309eb836d5a7f40f3a3a049adce64ed4669fb80e3caa2c310be130288d
 
 穿戴播放页划分为三个区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/nMiKo2UdTkK5UEzz0wYyeA/zh-cn_image_0000002810491720.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=436649F33B52528DE806B42F70F18B8F3C54EFD2B072BD5E0F471AFCF7BDAC71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/ql27EAndQVWwIsg-ApeE8A/en-us_image_0000003600081682.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=A95C7855A9DC7705FED1CA814ABD4783C6DB0360748FDD6314CA10B5E7EC2125)
 
 实现方案如下表：
 

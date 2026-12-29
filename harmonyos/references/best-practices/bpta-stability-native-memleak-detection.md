@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: Native内存泄漏问题检测方法
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 资源泄漏类问题检测 > 内存泄漏类问题检测方法 > Native内存泄漏问题检测方法
 category: best-practices
-scraped_at: 2026-12-19T07:35:37+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:9dbd83e8bc2c1a4355308b36bf813d0e85b59d83a2d1359946ba9c2e5cecfe44
+scraped_at: 2026-12-29T10:56:56+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:431b96eba864418fd9a4a255cdf5a1a2ed0266e079ecc3954e8560e9ff5e44c2
 ---
 
 ## 使用Allocation检测Native内存泄漏
@@ -16,12 +16,28 @@ DevEco Profiler提供了基础的内存场景分析Allocation，您可以使用A
 
 在设备连接完成后，可按照如下方法查看内存分析结果：
 
-1. 请参考模块级[模块级build-profile.json5文件](../harmonyos-guides/ide-hvigor-build-profile.md)，增加strip字段并赋值为false（false值表示附带调试和符号信息，待发布上线版本建议恢复为true）。采集函数栈解析符号需要附带符号表信息，无符号表信息可能采集不到函数名称，因此请录制模板前按照下图进行配置。
+1. 请参考[模块级build-profile.json5文件](../harmonyos-guides/ide-hvigor-build-profile.md)，增加strip字段并赋值为false（false值表示附带调试和符号信息，待发布上线版本建议恢复为true）。采集函数栈解析符号需要附带符号表信息，无符号表信息可能采集不到函数名称，因此请录制模板前按照如下代码进行配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/9raBw5neRoiAhIxmVO2lGg/zh-cn_image_0000002810551308.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=820CEA20917E7F345BB520A3BC9933DE29CD8996661DD4F14A62C520AC34A296)
+   ```screen
+   {
+     "apiType": "stageMode",
+     "buildOption": {
+       "externalNativeOptions": {
+         "path": "./src/main/cpp/CMakeLists.txt",
+         "arguments": "",
+         "cppFlags": "",
+       },
+       "nativeLib": {
+         "debugSymbol": {
+           "strip": false
+         }
+       }
+     }
+   }
+   ```
 2. 创建Allocation分析任务并录制相关数据，操作方法可参考[性能问题定位：深度录制](../harmonyos-guides/deep-recording.md)，或在会话区选择Open File，导入历史数据。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/xlfwk3LHRgiExmHwgC4dpg/zh-cn_image_0000002810551286.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C546F803B6FA5C8E438CD778819DA39F11E259D449D89677291539F19895B5D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/c5NrjTOpQN-LMFdpBiIukg/en-us_image_0000003600082239.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFF98A29EF36D1F40D8AC2332CF84721E8386634A66198CE438C5494C1CBEC38)
 
    **说明** 
 
@@ -32,21 +48,21 @@ DevEco Profiler提供了基础的内存场景分析Allocation，您可以使用A
    * 在任务分析窗口，可以通过“Ctrl+[”向前选中时间段时间标签，通过“Ctrl+]”向后选中时间段时间标签。
    * Allocation分析支持离线符号解析能力，请参见[离线符号解析](../harmonyos-guides/ide-insight-session-time.md#section186881175012)。
 
-   Allocation分析任务支持在录制前单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/l5iAIzntQaqyUrUh4NkS-g/zh-cn_image_0000002838551225.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CF7683762C1E3090A0FE9F3514A1867D405BD4CEC1EED496CB47DF734004325)指定要录制的泳道：
+   Allocation分析任务支持在录制前单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/a5hCrhs_QWaVf41fOraT-A/en-us_image_0000003600142186.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5554E7D6317B7A094B2E86E43E34A888AA04B6CED815FC929B41475067AAA1F)指定要录制的泳道：
 
    * Memory泳道：显示当前进程的物理内存使用情况，其度量方式包含：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/14ZHBsgwTHOBf0JtEr6DVg/zh-cn_image_0000002810551290.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A5246AC14C1F666EE6D06376D49C2506BC047AA414364BD98F220AB9FEDF1B2)PSS：进程独占内存和按比例分配共享库占用内存之和。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/xj7367UdRmCBalbnOV5VNg/en-us_image_0000003600201728.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=79F221A7DDF2BA144A93C121700D34A45B39818247E7C9B0F513A2E8B8D68A7C)PSS：进程独占内存和按比例分配共享库占用内存之和。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/TFiqGH5vRPGoOb2gq1_ZwQ/zh-cn_image_0000002838671235.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=00EDF4831E87201AD4E90A4145EB0798BAE7C367B6B2D311E2271885A5578A42)RSS：进程独占内存和相关共享库占用内存之和。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/-MCsbAjhTMCzcV2pmHBO5Q/en-us_image_0000003600082240.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=21D2808AF980E3B96B3AE847307AE405AD0C8FE3775753C3FA3B530DB3431D27)RSS：进程独占内存和相关共享库占用内存之和。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/x3gzkhxrTnmsjrfjXCLqog/zh-cn_image_0000002838551203.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=04E1A47F8D1BC1030D0C5EC052570A93DAE777284E54C6F756EB6DA16AC1E81E)USS：进程独占内存。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/q15u54TzQpaGRoDt-utTvg/en-us_image_0000003600142187.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=90B53CF193FDB7A93436DA0D014C0FF7077883039421959F9CA98E738747F529)USS：进程独占内存。
 
    默认只显示PSS的统计图，如需要查看USS或RSS，需要在Memory泳道的右上角点选相关数据类型。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/OuNGrz-lRYeRyMvvsLB-gA/zh-cn_image_0000002810551302.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=25A8680C8EC79319CFCEF6992683E49FC9C64B1427E742D8B1E0EFA1BD144572)展开Memory泳道，子泳道展示的是按照内存类型将进程PSS值拆分开的各个维度的内存信息，类型包含ArkTS Heap/Native Heap/GL/Graph/Guard/AnonPage Other/FilePage Other/Dev/Stack/.hap/.so/.ttf。默认展示其中的五个子泳道，如要显示其他子泳道，可以点击主泳道的options标签并勾选其他泳道来查看。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/e8abt33MSVOek2EjNfbF_A/en-us_image_0000003600201729.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BC368460780194F653E115AAD1AA68B8F16DFECB60F7B3C872E2FF09704B7FC)展开Memory泳道，子泳道展示的是按照内存类型将进程PSS值拆分开的各个维度的内存信息，类型包含ArkTS Heap/Native Heap/GL/Graph/Guard/AnonPage Other/FilePage Other/Dev/Stack/.hap/.so/.ttf。默认展示其中的五个子泳道，如要显示其他子泳道，可以点击主泳道的options标签并勾选其他泳道来查看。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/ct2HYmb5ROuR_Gsz28NGrg/zh-cn_image_0000002838551207.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=520A13FD9CA8BE68B26C1035406823EB4C445BA09FCAFFD56898D4BF8209CA3A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/SrdLAk49Rl-mPIsuIs4ziA/en-us_image_0000003600082241.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=785243A5D09EC4D2A06BB2EF08AF6B08206417D95DA9955A0E395C016F5E4171)
 
    **说明** 
 
@@ -63,7 +79,7 @@ DevEco Profiler提供了基础的内存场景分析Allocation，您可以使用A
    * .so：进程加载的.so动态库所占内存。
    * .ttf：进程加载的.ttf字体文件所占内存。
 
-   * ArkTS Allocation泳道：显示方舟虚拟机上的内存分配信息。该泳道默认不展示，如需录制该泳道数据，在录制前单击左上角菜单栏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/grERiwJbQHKHkgiWlT8ApA/zh-cn_image_0000002838671227.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=C385126FA71AA2DB65254A8FBD02D9477A4DDF68586806EE610250617C2BE9CB)图标，勾选ArkTS Allocation泳道。由于隐私安全政策，已上架应用市场的应用不支持录制此泳道。
+   * ArkTS Allocation泳道：显示方舟虚拟机上的内存分配信息。该泳道默认不展示，如需录制该泳道数据，在录制前单击左上角菜单栏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/reGJokMwTAKQwms5zl8Ceg/en-us_image_0000003600142188.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=472018A814FEAA596E684B2850CF2772737C17EB7AACA531EF6C9DD2812190EB)图标，勾选ArkTS Allocation泳道。由于隐私安全政策，已上架应用市场的应用不支持录制此泳道。
 
    **说明** 
 
@@ -71,18 +87,18 @@ DevEco Profiler提供了基础的内存场景分析Allocation，您可以使用A
 
    * Native Allocation泳道：显示具体的Native内存分配情况，包括静态统计数据、分配栈、每层函数栈消耗的Native内存等信息。由于隐私安全政策，已上架应用市场的应用不支持录制此泳道。
 
-   单击工具控制栏中的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/eVLEgXn9QwutXL0jwK1_pA/zh-cn_image_0000002838671215.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EE532F96F4CC6CE3FE2E191C24808D95601F8ABBB0CB2EB526FF4505F5C6355)按钮，可以设置是否为统计模式、统计间隔、最小跟踪内存、回栈模式、JS回栈、JS回栈深度和Native回栈深度。默认采用统计模式，统计间隔只在统计模式下才需要设置，可设置范围为1s~3600s，默认为10s，默认最小跟踪内存为1024Bytes。FP回栈模式下需要设置JS回栈深度和Native回栈深度，DWARF回栈模式下仅需要设置回栈深度。默认Native回栈深度为10层，JS回栈深度可配置范围为0-128，默认10层。设置完成后，在录制期间小于此大小的内存分配将被忽略，最大回栈深度将达到设置的值。
+   单击工具控制栏中的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/8jt6F0loSiyuwICofP_j0Q/en-us_image_0000003600201730.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2E4C780F355E07E5A35CFCDCFFE8EDE64C8F27D6EDCBAEFE53A3267E3E243C6)按钮，可以设置是否为统计模式、统计间隔、最小跟踪内存、回栈模式、JS回栈、JS回栈深度和Native回栈深度。默认采用统计模式，统计间隔只在统计模式下才需要设置，可设置范围为1s~3600s，默认为10s，默认最小跟踪内存为1024Bytes。FP回栈模式下需要设置JS回栈深度和Native回栈深度，DWARF回栈模式下仅需要设置回栈深度。默认Native回栈深度为10层，JS回栈深度可配置范围为0-128，默认10层。设置完成后，在录制期间小于此大小的内存分配将被忽略，最大回栈深度将达到设置的值。
 
    **说明** 
 
    * 设置的最小跟踪内存数值越小、回栈深度越大，对应用造成的影响就越大，可能会导致DevEco Profiler卡顿。请根据应用实际的调测情况进行合理设置。
    * 统计模式用于不关注单次分配、关注应用较长时间的内存变化情况的场景，将指定的采样间隔内的数据做合并统计，以达到降低处理数据量，提高录制效率和时长的目的。设置的Sampling Interval为近似值，即尽可能地在接近这个时间内做统计汇总，存在一定的偏差，偏差不超过1s，这个偏差不会对内存分配的正确性产生影响。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/8r1SeFJ_QWqx7roCVZtLJA/zh-cn_image_0000002810551304.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=495DAEEDC4BA36C360D9C4A7AFB3A8FDFFD7134793D67B2473442EAD7830F12E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/cKfGuSaqRwmMY9KsI-yopQ/en-us_image_0000003600082242.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=027644B1B901E64DB9871B22C8F4527FB6DF9D0BD5B858D9AFD92BFD75087C2E)
 
    **说明** 
 
-   * 在任务录制过程中，单击分析窗口左上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/xNtlQE76RfSVMRCZGvCVfw/zh-cn_image_0000002838671219.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=546FA2842E95E101208C4A3CB7E22320479E6448F2FBDD470F807980E588B1C8)可启动内存回收机制。
+   * 在任务录制过程中，单击分析窗口左上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/eNbrL_fxQJWBN_a5m2UNxg/en-us_image_0000003600142189.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=07F41EA882F5DCC7C0DC7E22F85F3FF609347DD2DAAA110CF0DAA17A6FC05435)可启动内存回收机制。
    * 当方舟虚拟机的调优对象的某个程序/进程占用的部分内存空间在后续的操作中不再被该对象访问时，内存回收机制会自动将这部分空间归还给系统，降低程序错误概率，减少不必要的内存损耗。
 3. 在目标泳道上长按鼠标左键并拖拽，框选要展示分析的时间段。
 
@@ -92,7 +108,7 @@ DevEco Profiler提供了基础的内存场景分析Allocation，您可以使用A
 
    * 主泳道的详情区域显示当前框选时间段内各采样点的应用内存PSS总和以及各种内存页面状态的内存占用总和。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/TsTX2o0MQV-yBhhKg1P5tw/zh-cn_image_0000002810551298.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D3B1FA4B7CD9D6A9D793773D9713BFC3BAAC713D1F62D9CC09EA68BAA10F321)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/dtgnT8zwSFC4wymedMHOUw/en-us_image_0000003600201731.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDCD57C79A2684795EB294F693D4BE3299B1CF1499E311650275503A65A7F31B)
 
    * 子泳道的详情区域显示该泳道所代表的内存类型的框选时间段内各采样点的PSS总和以及各种内存页面状态的实际占用情况。
 
@@ -100,13 +116,13 @@ DevEco Profiler提供了基础的内存场景分析Allocation，您可以使用A
 
    Graph字段统计方式为：计算/proc/process\_dmabuf\_info节点下该进程使用的内存大小。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/ufl06Tw9TNiREDZBW_mp-w/zh-cn_image_0000002810551280.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=76253356215FBF95F671A5046313BD890C30FACC0CC6F6A94D9CABA1BB5FC021)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/UBZTCeIWR5Sn36Ghls1BRQ/en-us_image_0000003600082243.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=03A7FAD07F961A3064A1A06562D7EE72DCD7E4AB3F1EC88029B9BEE4F26467B8)
 
    ArkTS Allocation泳道：显示被选择进程所使用的所有ArkTS内存总和，框选后展示此时段内录制到的所有方舟实例的对象分配信息。框选子泳道后显示当前框选时段内运行对象的内存使用情况，包括层级、对象自身内存大小、对象关联内存大小等。
 
-   * “Details”区域中带![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/sVMFnFPvROugoEeWxbtvbA/zh-cn_image_0000002810551296.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF3D0FB1579B1A3A72764EC2A763335D4B5373ABA1F0DDD381D896D46E984E53)标识的对象，表示其可以通过窗口访问。每个时段内已释放的内存大小在柱子上置灰，未释放的内存保持绿色。
+   * “Details”区域中带![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/fVSY7s59QxGQcJhSpB2GOA/en-us_image_0000003600142190.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=F823B404F902720246AB35F3F51480F62C1A736CE7B8A1F3BC94C5440AC7DB57)标识的对象，表示其可以通过窗口访问。每个时段内已释放的内存大小在柱子上置灰，未释放的内存保持绿色。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/gw405z0-TPSFSAF1rHv4Lw/zh-cn_image_0000002838551219.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A0BFBF6F86C112E1F40633B48600D39DFD559B4A447871F071B44200A052B5D)Native Allocation泳道：框选子泳道后显示具体的内存分配，包括静态统计数据、分配栈等。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/W0RhK_jvT-yTZXRhRksCwg/en-us_image_0000003600201732.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD8A9157D956DBD4A2BF0BC37E05980F2D78D5654C7CEC62C54D36005CB060C4)Native Allocation泳道：框选子泳道后显示具体的内存分配，包括静态统计数据、分配栈等。
 
    * Statistics页签中显示该段时间内的静态分配情况，包括分配方式（Malloc或Mmap）、总分配内存大小、总分配次数、尚未释放的内存大小、尚未释放次数、已释放的内存大小、已释放次数。
 
@@ -120,7 +136,7 @@ DevEco Profiler提供了基础的内存场景分析Allocation，您可以使用A
 
    选择任一对象，右侧会展示与该对象相关的所有库和调用者。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/EgFsvGmYQJq3jjuqLmWVUw/zh-cn_image_0000002810391284.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=43BE6BDF89E474597BCDDAB82943469C2BEC14CE7450BD94FCB91D00BC348F53)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/EUmq7zrMQwOR0olvWC9JHQ/en-us_image_0000003600082244.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=62F0C82267591EEAB93C18AE6453F7E10515FF842C87F0C028EF637B178746D7)
 4. （可选）根据分析结果，双击可能存在问题的调用栈，跳转至相关代码。开发者可根据实际需要进行优化。
 
    **说明** 
@@ -141,7 +157,7 @@ Allocation分析过程中提供多种数据筛选方式，方便开发者缩小�
 * Created & Existing：详情区域展示当前框选时间段内分配未释放的内存。
 * Created & Released：详情区域展示当前框选时间段内分配已释放的内存。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/z05LzDBbTw-40L2M2k15Tw/zh-cn_image_0000002810391302.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABB2929C84808ED62C617502B0E43627033755142E277910AE5239751D484CBC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/vIhGrlOuQnuB7KfRJN3wPA/en-us_image_0000003600142191.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=E65C3B585A8E725EBA5CE1824872C1003B6400F2B3DBD0C9D11F98D73CBF0123)
 
 ### 通过统计方式筛选
 
@@ -150,19 +166,19 @@ Allocation分析过程中提供多种数据筛选方式，方便开发者缩小�
 * Native Size：详情区域按照对象的Native内存进行展示。
 * Native Library：详情区域按照对象的so库进行展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/2jPplE_STmySc44U12coyQ/zh-cn_image_0000002838671231.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=846AC11E563C338383C0AC81BEC918E59583BDA7FECCD3C60304A278EE039B8C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/IFr3HBqFRNOz4Y3wFwZhKQ/en-us_image_0000003600201733.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3CBD81983CF0277FC53D737C73C4829D1A9F9FC8E6CFDE1AA1ADAB2A90D9181)
 
 ### 通过so库名筛选
 
 在“Native Allocation”泳道的“Allocations List”页签中，可以单击“Click to choose”选择要筛选的so库以过滤出与目标so库相关的数据：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/lynWwL-MRb2Ifnww7vnf5w/zh-cn_image_0000002838671229.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4E087D42153C994EAB1116432738820BE79009C42B025C63A812824DAC64495)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/PSoBVSIvTIOT31EFR4iITg/en-us_image_0000003600082245.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=BACAB75D763B32C841305C2057A69255D94C975A7C1CE286312CFF9AD5EF4826)
 
 ### 通过搜索筛选
 
-在**Native Allocation**泳道的页签中， 根据界面提示信息输入需要搜索的项目，可定位到相关内容位置，使用搜索框的<、>按键可依次显示搜索结果的详细内容。
+在“Native Allocation”泳道的页签中， 根据界面提示信息输入需要搜索的项目，可定位到相关内容位置，使用搜索框的“<”、“>”按键可依次显示搜索结果的详细内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/0kAHYNG1Q86DxFuA6m94lw/zh-cn_image_0000002810551294.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=E901157E7D491EF9A5BBF3ADC9D51492E30EFAD019DCCEB12B8ED125FADAF03B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/3myoYP1DQfWJz2a1TKT08w/en-us_image_0000003600142192.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8115AC518280A7D06D9A79127BAE764EEA4FF77A275971C5470D45CAEDD60C5)
 
 ### 筛选内存分配堆栈
 
@@ -173,22 +189,22 @@ Call Trees选择框包含两种过滤条件：
 * Separate by Allocated Size：在内存分配栈完全相同的情况下，会按照每次分配栈申请的内存大小将栈分开。
 * Hide System Libraries：隐藏内存分配栈中的系统堆栈。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/hiAYuAqhQlWTj_7JoJ3x-w/zh-cn_image_0000002838671237.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=A27B73E0B298D10DEA9D20F3D3826508A1843DFC5C815194D7C2CB7124D73626)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/wohB2yQLTBGI9AxidvkLHw/en-us_image_0000003600201734.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8C7B8C6A4EFAE115EEC238909012F612690FFB89E94030C23D80E01CC2933C0)
 
 Constraints选择框也包含了两种过滤条件：
 
 * Count：根据指定的内存申请次数过滤内存分配栈信息。
 * Bytes：根据指定的内存申请大小过滤内存分配栈信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/FGAtyTSKQh-GwP5YWPYUGA/zh-cn_image_0000002838671225.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=312390549EAE25F58BEBD7E35DBF383E905FEA593087598AEFAC41AC6684211E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/gZKWeqNGQiWmBPxnUe-POA/en-us_image_0000003600082246.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CBBF0DAC729E53BB39E0DF05E60D6CA16DDE40F89A8FD9EC69DC084DA4E273C)
 
 在Call Trees页签的More区域，单击“Heaviest Stack”旁的隐藏按钮可以单独控制是否显示More区域最大内存分配栈中的系统堆栈。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/MPczFU2zTiiwnCbjP5X4tA/zh-cn_image_0000002810391298.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC1157FCC73DDB83BCBAD3DCC64DAEECB49129A9BC2C1AC94F7CF87167AFF8DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/uuFjgOAYQMubGhg2qSTwcw/en-us_image_0000003600142193.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=639E3958E5F96942B50C30E5D4E086ACE75E5638BCC437EF6A200F2728F1C7B6)
 
 在Call Trees页签，可以通过底部的“Flame Chart”切换到火焰图视图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/oFAoqQc7SgSZoEUi4DHXhA/zh-cn_image_0000002810391274.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=F89B14517600950A236F7AD4FFDC4BC00EE59215819E6B2363202F0547D2B35A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/vHfYU-xNSVWD4dS-O2j5jg/en-us_image_0000003600201735.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=12C09D0527BF31DF8E80BB1A4A7D1AA1EBA440386680EA54E59BA6B8F9A3FC28)
 
 ### 分析启动内存
 
@@ -199,6 +215,6 @@ Constraints选择框也包含了两种过滤条件：
 * 如选择的是已安装但未启动的应用，在启动该分析任务时，会自动拉起应用，进行数据录制，结束录制后可正常进入解析阶段。
 * 如选择的是正在运行的应用，在启动该分析任务时，会先将应用关停，再自动拉起应用，进行数据录制，结束录制后可正常进入解析阶段。
 
-具体操作方法为：在任务列表中单击Allocation任务后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/xjwT54xxQVOQP9Pv20r59w/zh-cn_image_0000002838551223.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DD130355912FAE71B3CED8D913C81126ACDB028C5AFDF35C075296DB12A4333)按钮
+具体操作方法为：在任务列表中单击Allocation任务后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/aJhfhtwNSGaZt555WXbzhA/en-us_image_0000003600082247.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9FF1486F9AB0A2F0985A948749F2D5911CBCDF886A5D4EB1F599DF6E6421C9E)按钮。
 
 在分析结束后，呈现出的数据类型以及相应的处理方法，与非启动过程的分析相同。

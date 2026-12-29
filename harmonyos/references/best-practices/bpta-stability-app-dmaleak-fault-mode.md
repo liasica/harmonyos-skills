@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 应用DMA内存泄漏故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > DMA内存泄漏故障模式说明 > 应用DMA内存泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-12-19T07:35:39+08:00
+scraped_at: 2026-12-29T10:56:58+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:2137331b3158bd49a82624a6172dc4fd8cbe670ec684f1d9defcd749a0cfd9ac
+content_hash: sha256:ebef26e762f0e9b692332a8b6c33a1f9e1a851348fd94b66a53f9bfd71babe95
 ---
 
 ## 概述
@@ -72,20 +72,20 @@ DMA内存资源通常与图像显示等业务有关，一些常见的DMA内存�
 4. 根据这些DMA内存的“buf\_name”和“leak\_type”可以确定为PixelMap出现了泄漏，根据规则对“buf\_name”进行匹配，可以确定是[使用ImageSource完成图片解码](../harmonyos-guides/image-decoding.md)功能时发生了泄漏。
 5. 仅通过DMA内存标签无法直接定位到具体泄漏点，因此推荐开发者通过[内存栈日志获取方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#section2689241446)获取DMA内存栈日志后，将内存栈日志导入DevEco Studio参考[内存栈日志分析方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#section94641340515)定位到DMA内存调用栈如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/CDsqa3hhT--8ZEeDz6Kfmg/zh-cn_image_0000002838671133.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBC5864CF296F3E7B3586DE79F5CAB968A2C2CF1EDAE68BC24D45B12A3AF0F1C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/MexwS56ETOOYYH010XuBww/en-us_image_0000003600142242.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=93919286557D2020420FFF356CF2D981D70DA11CB359793121AEE4B17C288FB7)
 6. 结合代码分析，发现当前应用通过createImageSource()函数申请了超大DMA内存但是未释放，最终导致DMA内存泄漏问题。内存调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/2Rv0nZOtRa21UyBJ8WNeBQ/zh-cn_image_0000002838671135.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=87A843ED026D475789C441F853633043C5200C041AEE02F11E60641E74F32C17)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/ECicAS6mQ66hUvpOkX6W-w/en-us_image_0000003600201784.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3D386DD9A94FA6E692CBE3B31F616A0573504EA1D21C564A5F1CAEFA9594913)
 
 **开发态问题分析：**
 
 对于开发态存在的问题，开发者大致能够推断出当前出现DMA内存泄漏的场景，那么可以参考[开发态问题分析方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#section796854014215)抓取DMA内存调用栈如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/sk4tkjb0QOqCKDTprlZC2g/zh-cn_image_0000002810551202.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3538D5D68CB08E714C1A4A55D600B84A2BD186B0B309EBA7A2A44F83615CC95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/sJVYIsdtQ5mN0nEbhWyZfw/en-us_image_0000003600082296.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=C38FE6FBE01FE52B2D1546C375C1F10F399985838D437E7B3DC004C31701FF16)
 
 结合代码分析，发现当前应用通过createImageSource()函数申请了超大DMA内存但是未释放，最终导致DMA内存泄漏问题。内存调用栈指向的代码段如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/K-GChknqRxiLz8zZPr2qDA/zh-cn_image_0000002838671135.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=375B732D41AD2C6E75247279EB0AB450CDFE4464CCEE7101EB7DB55E7985001D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/D_h9QRSUTQad9v_g9SppPA/en-us_image_0000003600201784.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=145A4820198BA7109D344A6C4E64B63134C2368BCCED07E6A8C275D75758D9F0)
 
 ### 案例二：ArkWeb组件使用不当导致内存泄漏
 
@@ -128,20 +128,20 @@ DMA内存资源通常与图像显示等业务有关，一些常见的DMA内存�
 4. 根据这些DMA内存的“buf\_name”和“leak\_type”与DMA命名规则进行匹配，确定是ArkWeb组件发生了泄漏。开发者后续可以通过排查使用ArkWeb组件的业务，找到DMA内存泄漏点。
 5. 通过[内存栈日志获取方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#section2689241446)获取内存调用栈后，按照[内存栈日志分析方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#section94641340515)找到可疑内存块及其调用栈如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/gRM1XeRMQC2M6-IJp0Xe9A/zh-cn_image_0000002810551204.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D876BFDC141B0C2572C8C146D80550F7A00B90847993D149AB1E0E8DC4CD01A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/ipn6bYOIRLu6yk9wHVPWWw/en-us_image_0000003600142243.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD51CAFE91AE81425428D6CC911E49798EA85BF0A2B04CF9A3E137E992BFCF2F)
 6. 结合代码分析，发现应用通过RequestBufferBySurfaceId()函数拿到JS层下发的ArkWeb组件相关的SurfaceId，并申请了5个尺寸为5000×5000的超大buffer并循环导入到Surface组件中进行渲染，最终导致应用整体DMA内存冲高无法回落。内存调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/pDUNBz5DSYekv2E5ewHfiw/zh-cn_image_0000002810551200.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2746560917E3B501D398BAFE18809AE996D66344DB9C512F30A748C5989F1D7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/ddOft4AET0alCIsyr2-w_w/en-us_image_0000003600201785.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD640EA7500E9F53F4B2468AC7651427DD015E7B9039A10FCFD5D3CD9C481DE5)
 
 **开发态问题分析：**
 
 对于开发态存在的问题，如果开发者大致能够推断出泄漏问题发生的场景，并且在问题复现过程中，发现当前allocation中DMA内存增长趋势最快，那么可以参考[开发态问题分析方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#section796854014215)抓取DMA内存调用栈如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/-l5LDwckRb6qmvn5wjNOAg/zh-cn_image_0000002810551204.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=778F0AB895F3B30E669C3B9932FD5417F5F250035CBFC482BF2C38A1300A7C33)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/S7lpnPqJQduxRACCTlXT_w/en-us_image_0000003600142243.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1BE74C323BF14B579E33130E2BE6FB3BF80CFB553194DB2302CE1713B05028C)
 
 结合代码分析，发现应用通过RequestBufferBySurfaceId()函数拿到JS层下发的ArkWeb组件相关的SurfaceId，申请了5个尺寸为5000×5000的超大buffer并循环导入到Surface组件中进行渲染，最终导致应用整体DMA内存冲高无法回落。内存调用栈指向的代码段如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/YvqO9WP0QtiVpfp1OTVdaQ/zh-cn_image_0000002810551200.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=555E75F0A0FDA0001A004A255E7A0BF033649A68AFDC3D77E9FE6E84FF7398D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/y4u2Tz6sTcCheXZuIm7-jw/en-us_image_0000003600201785.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=812820D27A798D1710D09FA6E33054879861116116BF8E1B8E6AF4D489355F49)
 
 ## 修复建议
 

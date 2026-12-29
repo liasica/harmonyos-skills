@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smooth-app
 title: 性能体验设计
 breadcrumb: 最佳实践 > 性能 > 性能体验设计
 category: best-practices
-scraped_at: 2026-12-19T07:35:32+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:5e00544960bfabc627738a7ee4f4eedd337f42e1670f76abb534d15c40fff52a
+scraped_at: 2026-12-29T10:56:53+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:0eb7c809c319c323793454aa7d721a7101ac4f2257dc5e82baff68921964d0ec
 ---
 
 ## 概述
 
-在应用开发中，确保用户使用应用程序时体验无缝、自然、舒适。流畅体验能提高用户满意度，增强用户好感，影响应用成功。
+在应用开发中，开发者应确保用户使用应用程序时体验无缝、自然、舒适。流畅体验能提高用户满意度，增强用户好感，影响应用成功。
 
 感知流畅性不等同于系统性能。优秀的系统性能是保证用户感知流畅的必要条件，但良好的系统性能不一定带来优秀的感知流畅性。系统性能、资源调度能力、图形渲染技术、硬件启动速度等指标必须通过界面反馈才能影响用户感知。因此，应用程序的界面设计、交互体验及性能优化应当经过精心考量。例如，应用程序启动加载的流畅性，需要通过用户从点击动作到完全看到界面首页内容的体验来衡量，包括首页是否及时出现、画面绘制过程是否自然连贯等因素，这些都会综合影响用户的感知流畅性。
 
@@ -32,7 +32,7 @@ content_hash: sha256:5e00544960bfabc627738a7ee4f4eedd337f42e1670f76abb534d15c40f
 
 **图1** 感知流畅性示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/lpAWx_xcSdidBFtYwgnkRQ/zh-cn_image_0000002810551960.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCB907C72CA3284F3F4BFD16CB5658E77D36C524CFC77AE0F6ABBA30A51E2F28)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/7T9HK3ZQS_iICjdROX3QXQ/en-us_image_0000003600141954.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2A9886630459951854514D5ABD0BA9386419603D7D899D686011997D81D13AB)
 
 ## 用户体验设计
 
@@ -85,7 +85,7 @@ content_hash: sha256:5e00544960bfabc627738a7ee4f4eedd337f42e1670f76abb534d15c40f
 
 **图2** 应用启动优化前后对比图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/A8YAn3yBRAqceElnPs6R9g/zh-cn_image_0000002838671897.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=818C64E6E15B10EFBB0F47B5A9C9A0219245DEF43355C78A6F45769284D7E99E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/_WU7Qk0oQlO3sGVlySZWkA/en-us_image_0000003600201496.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=890170B078DEC285C42548DDEC114D9873ECBF17F6D6233DF1BD2CE7B2F24B20)
 
 ## 交互流畅体验设计
 
@@ -209,7 +209,7 @@ content_hash: sha256:5e00544960bfabc627738a7ee4f4eedd337f42e1670f76abb534d15c40f
 
 **图3** 最大连续丢帧数优化前后对比图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/xPPUF1vDTyqmsPSo0eP_7g/zh-cn_image_0000002838671895.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=34F411958B833115240FA585E859046AA44F6FCFF30792397442BC1EFD6D0644)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/KR9_pEUcSyyVzf00oLfkZQ/en-us_image_0000003600082008.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=D436D58AF24DA257866AC1FF4D7D566EB811739906FB238B620D976F0DA7245D)
 
 ## 总结
 

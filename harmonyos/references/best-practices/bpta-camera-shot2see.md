@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-camera-sho
 title: 相机分段式拍照性能优化
 breadcrumb: 最佳实践 > 媒体 > 相机 > 相机分段式拍照性能优化
 category: best-practices
-scraped_at: 2026-12-19T07:35:25+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:a38db667d83aade065bae4669e89f6a9315bd75fe1732538b1d9780522875e27
+scraped_at: 2026-12-29T10:56:48+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:0bc857c96c0886a75ad4747cc8c6752e0fc4b5cd89b495bbc2ff0a066c7f97cc
 ---
 
 ## 概述
@@ -19,17 +19,17 @@ content_hash: sha256:a38db667d83aade065bae4669e89f6a9315bd75fe1732538b1d97805228
 
 **图1** **分段式拍照流程示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Gg_8HBLfSoW3ke0t84KJnA/zh-cn_image_0000002810445436.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=D644808D0DA3B9EDC6E39FA230D65566EEE82AA8EB4577A7136438ABB8CD1157)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/uSiIykzpT4uuBWkHhv1deA/en-us_image_0000003600141440.png?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=B81A4373D5651B57DD1CE1AE3E91E649F18C3CD4306C88C2D2926B80A576FC6F)
 
 ## 效果展示
 
 **图2** **单段式拍照效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/KLge2m5cRsWsHHq7dThlXQ/zh-cn_image_0000002838605333.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=3531BF9251A0F51DF94081B70AAD3D1B44E5EFA141E2C233DE7BFA85814E686E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/1q4v6cpQRAOE0qS67-xDEw/en-us_image_0000003600199982.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=384E84B5454F0F23E141AEBF1E87C327E98FF8B6C446DAE0FB066DF33134D90B)
 
 **图3** **分段式拍照效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/uYy1bZXvQCiqoSmzlXgHCg/zh-cn_image_0000002838725339.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=575825522EDD44E6B787856C4E6C08075585336D8E8D065B47483BCFCC115FE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/mQGt4ZzKR2uoQfHCle0F9w/en-us_image_0000003600081494.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E34062C8212A00783A9485FFE9F7608CCD64A103EDB0F3C3EA5CF4D6AEE6618)
 
 从上述效果图中可以看出，分段式拍照从用户点击拍照控件到在缩略图显示区域显示缩略图的耗时比单段式拍照要短。
 
@@ -41,11 +41,11 @@ content_hash: sha256:a38db667d83aade065bae4669e89f6a9315bd75fe1732538b1d97805228
 
 **图4** **单段式拍照性能数据图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/cj0EkO6LT669Fo3qyXD1hA/zh-cn_image_0000002810605416.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C4438D3CA66F5901A0856473D32951C78290CD090A24EEC1E94A23F6C2C22C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/WgWkCqm1Szu1BE7AK9bo9w/en-us_image_0000003600141441.png?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=11C996762883BA7CEE1F3719AB48111ACAD91E0021E66C1A0D0B0975611FE6AB)
 
 **图5** **分段式拍照耗时数据图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/KlbEpGiBT2GwlbJwYwq2yA/zh-cn_image_0000002810445438.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAE3AF8FAD007420CEF14132B6931F72932ACBFBA3CF28E356B489FCF778D2AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/sA3KJYPKSwedUs5DOKeunw/en-us_image_0000003600199983.png?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BDD99D676304847377DF78635539156A24CA8EA210A11A287D3B4868A0FCE52)
 
 **性能对比分析表**
 

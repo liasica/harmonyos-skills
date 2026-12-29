@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-travel-ac
 title: 多设备旅行订票界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备旅行订票界面
 category: best-practices
-scraped_at: 2026-12-19T07:35:27+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:6ffcfbc5a1752649183ed78d7f645e77d5087d9c749f954f0bd924ffbe2f4b06
+scraped_at: 2026-12-29T10:56:51+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:29c3460abc9879fd75e7899267bf906e68885d1b599e07c67f75b153a667357e
 ---
 
 ## 概述
@@ -24,7 +24,7 @@ content_hash: sha256:6ffcfbc5a1752649183ed78d7f645e77d5087d9c749f954f0bd924ffbe2
 
 * [UX设计](multi-travel-accommodation.md#ux设计)章节介绍旅行订票应用的交互逻辑和通用的设计要点，对于类似的设计要点，开发者可以直接拿来使用。
 * [架构设计](multi-travel-accommodation.md#架构设计)章节推荐“一多”应用使用目录结构更清晰的三层架构，具体包括：数据层、逻辑层和展示层。
-* [页面开发](multi-travel-accommodation.md#页面开发)章节会将页面划分为不同区域，按照区域的开发顺序，介绍如何使用自适应布局和响应式布局实现不同的UI效果，具体区域包括：头部、内容区和底部。
+* [页面开发](multi-travel-accommodation.md#页面开发)章节会将页面划分为不同区域，按照区域的开发顺序，介绍如何使用适应性布局和响应式布局实现不同的UI效果，具体区域包括：头部、内容区和底部。
 
 **说明** 
 
@@ -58,7 +58,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
   | 1 | 底部/侧边栏 | 借助[栅格](bpta-multi-device-responsive-layout.md#栅格)监听断点变化改变位置。 |
   | 2 | 顶部控件 | [Select](../harmonyos-references/ts-basic-components-select.md)和[TextInput](../harmonyos-references/ts-basic-components-textinput.md)中间增加[Blank](../harmonyos-references/ts-basic-components-blank.md)，实现拉伸能力。 |
   | 3 | 火车票选择 | 使用Tabs组件实现拉伸能力。 |
-  | 4 | 功能入口 | 使用[Swiper](../harmonyos-references/ts-container-swiper.md)，设置在不同断点下的displayCount属性来实现自适应布局的延伸能力。 |
+  | 4 | 功能入口 | 使用[Swiper](../harmonyos-references/ts-container-swiper.md)，设置在不同断点下的displayCount属性来实现适应性布局的延伸能力。 |
   | 5 | 热门资讯 | 利用响应式布局的[栅格](bpta-multi-device-responsive-layout.md#栅格)，结合[Stack](../harmonyos-references/ts-container-stack.md)和[Grid](../harmonyos-references/ts-container-grid.md)，设置aspectRatio属性实现缩放能力。 |
   | 6 | 酒店预订 | 利用响应式布局的栅格布局，结合Stack组件和Grid组件，设置aspectRatio属性实现缩放能力。 |
 
@@ -126,9 +126,9 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
   | 区域编号 | 简介 | 实现方案 |
   | --- | --- | --- |
   | 1 | 顶部控件 | 使用栅格断点能力，设置在不同断点下顶部控件实现拉伸能力。 |
-  | 2 | 日期栏 | 使用[拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力)实现日期与按钮的拉伸自适应。 |
+  | 2 | 日期栏 | 使用[拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力)实现日期与按钮的适应性拉伸。 |
   | 3 | 火车票信息 | 使用栅格断点能力，设置在不同断点下实现拉伸能力。 |
-  | 4 | 选择乘车人 | 使用[拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力)实现选择乘车人卡片拉伸自适应。 |
+  | 4 | 选择乘车人 | 使用[拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力)实现选择乘车人卡片适应性拉伸。 |
   | 5 | 协议条款 | 使用栅格断点能力，设置在不同断点下顶部控件实现挪移布局。 |
   | 6 | 提交按钮 | 使用栅格断点能力，设置在不同断点下顶部控件实现挪移布局。 |
 
@@ -146,8 +146,8 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
   | 区域编号 | 简介 | 实现方案 |
   | --- | --- | --- |
   | 1 | 顶部控件 | 使用栅格断点能力，设置在不同断点下顶部控件实现拉伸能力。 |
-  | 2 | 日期栏 | 使用拉伸能力实现日期与按钮的拉伸自适应。 |
-  | 3 | 车票信息及乘车人信息 | 使用拉伸能力实现模块内部的拉伸自适应。 |
+  | 2 | 日期栏 | 使用拉伸能力实现日期与按钮的适应性拉伸。 |
+  | 3 | 车票信息及乘车人信息 | 使用拉伸能力实现模块内部的适应性拉伸。 |
   | 4 | 协议条款 | 使用栅格断点能力，设置在不同断点下实现挪移布局。 |
   | 5 | 提交按钮 | 使用栅格断点能力，设置在不同断点下实现挪移布局。 |
 
@@ -237,7 +237,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
   | --- | --- | --- |
   | 1 | 顶部控件 | 使用栅格断点能力，设置在不同断点下顶部控件实现拉伸能力。 |
   | 2 | 酒店卡片 | 使用[GridRow](../harmonyos-references/ts-container-gridrow.md)实现挪移布局。 |
-  | 3 | 订房优惠 | 使用拉伸能力实现文字与按钮的拉伸自适应。 |
+  | 3 | 订房优惠 | 使用拉伸能力实现文字与按钮的适应性拉伸。 |
   | 4 | 房间详情 | [List](../harmonyos-references/ts-container-list.md)实现延伸能力，layoutWeight实现拉伸能力。 |
 * 顶部banner的具体实现
 

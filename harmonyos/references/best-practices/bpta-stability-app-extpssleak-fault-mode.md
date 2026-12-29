@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 应用泛PSS内存泄漏故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > 泛PSS内存泄漏故障模式说明 > 应用泛PSS内存泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-12-19T07:35:39+08:00
+scraped_at: 2026-12-29T10:56:58+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:c4144201f49255cb5fc4b0fd5be762fd43a6ca472d21bd21772608f9f4ece908
+content_hash: sha256:f8e30df62436b5021250169066e7276f448eeac6fb8c8b75363a2d3574f40310
 ---
 
 ## 概述
@@ -132,10 +132,10 @@ content_hash: sha256:c4144201f49255cb5fc4b0fd5be762fd43a6ca472d21bd21772608f9f4e
       ```
    2. 将内存栈日志导入DevEco Studio中Profiler工具，并按照[运维态问题分析思路](bpta-stability-nativeheap-fault-mode.md#section151162273105)找到异常申请的内存及其调用栈如下图所示。从筛选出的内存调用栈可以看出这份内存共申请了12次，总共申请了4.5GB内存，单次申请内存约402653184字节，恰好与分析NMD维测日志得到的结果一致，进一步证实此调用栈为泄漏的内存栈。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/gFV5f_CsS4-n6V2XXiqGcg/zh-cn_image_0000002810551746.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=578D50A3559E194E56067E7218F0099D70E349DDFAF32F50768B0BA6B28EB07F)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Xv2px3lmQd2EHFwE6BUdPg/en-us_image_0000003600201781.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=D92A338323075BD8D3E2A4F2FBC3975A27D92D3CF78BD01848C6E99CF37C48A7)
 4. 分析内存调用栈指向的代码段，发现应用循环申请超大内存未释放，最终导致了泛PSS内存泄漏：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/PbqLgVJ3S4KIUyHkfO0EWQ/zh-cn_image_0000002838551667.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1F58E282ABA2406F33869AEEEFD6875A723412C9B511A3F6FB13D76417CA637)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/IuKRDirESIS7x5kpxgUvCg/en-us_image_0000003600082293.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A5BCBAD0EAAB565B54956F207829E8C6BD8199CD1E020237289CA8A4EE0D2A2)
 
 **开发态分析思路**
 
@@ -144,13 +144,13 @@ content_hash: sha256:c4144201f49255cb5fc4b0fd5be762fd43a6ca472d21bd21772608f9f4e
 1. 启动抓取后，遍历可疑的泄漏场景复现泛PSS内存泄漏问题。
 2. 录制完成后，单击All Heap中的Native Heap泳道，发现NativeHeap内存异常增长：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/ZusMLIVRRU23uLjzpZfGJg/zh-cn_image_0000002810391742.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0FF0832023D3A6F7D4630A2A3E3E321FB232148D6B9EDBB15BED396F8DB3E89)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Kq3dokHjSaeGYCbBzBaejA/en-us_image_0000003600142240.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F70F69D7FC2BB307BC1025CECB2A0556D68F979A11A814BB65A5C37E82A8A86)
 3. 参考[内存栈日志分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section94641340515)点击Native Heap泳道，找到可疑的内存调用栈如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/usx9gvz3S-mtp5vImc5ywg/zh-cn_image_0000002810551750.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC760724C4945CF38FFE55117FEB69F15D3A6D4B3DC468955AF80A198DA96BFC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Pzgd5wNgRH6NIlpL9uJWig/en-us_image_0000003600201782.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=5307C506FE519332110426E0C8B1E78F84884A2A5B24DBF2A59641EA3398C755)
 4. 分析内存调用栈指向的代码段，发现应用正在循环申请超大内存未释放，最终导致了泛PSS内存泄漏：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ANBW8UGyTXOReDJo37oj_A/zh-cn_image_0000002838671681.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B7B3CF7C7DBF8E56E7488BB843CFAF46C56A3B1DE823C0278B944B4741CBCD1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/qhAXuhkhTx2gI6X7jyccnQ/en-us_image_0000003600082294.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=571ABFC5B3CAB4079363C7F0531A26C33DE01F69948EE844B0744479EB5EEE72)
 
 **修复建议**
 

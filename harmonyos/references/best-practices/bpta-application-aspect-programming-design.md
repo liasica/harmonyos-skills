@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-applicatio
 title: 应用切面编程设计
 breadcrumb: 最佳实践 > 应用架构 > 应用切面编程设计
 category: best-practices
-scraped_at: 2026-12-19T07:35:23+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:4c93091acf1a20742460b5995f8af5ec9c244fbe6acf486d0141d4822a93ae43
+scraped_at: 2026-12-29T10:56:48+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:cd8fcf57256aa57672e2f8b5b9266550a65cbd78483caccefd69c7886ae7d184
 ---
 
 ## 概述
@@ -14,16 +14,16 @@ content_hash: sha256:4c93091acf1a20742460b5995f8af5ec9c244fbe6acf486d0141d4822a9
 
 在AOP中，定义切面（aspect）封装横切关注点，无需直接修改业务逻辑代码。这种方式在不修改源代码的前提下添加功能，常用于剥离业务代码和非业务代码，如参数校验、日志记录、性能统计等，以实现更好的代码解耦。
 
-HarmonyOS主要通过插桩机制来实现切面编程，并提供了[Aspect](../harmonyos-references/js-apis-util.md#aspect11)，该类包含addBefore()、addAfter()和replace()接口。这些接口允许在运行时对类方法进行前置插桩、后置插桩和替换实现，为开发者提供了更加灵活的操作方式。在具体业务场景中，不同的需求可能需要不同的埋点功能和日志记录。通过调用addBefore()、addAfter()和replace()接口，可以实现对类方法的各种功能增强和定制化需求：
+HarmonyOS主要通过插桩机制来实现切面编程，并提供了[Aspect](../harmonyos-references/js-apis-util.md#aspect11)类，该类包含addBefore()、addAfter()和replace()接口。这些接口允许在运行时对类方法进行前置插桩、后置插桩和替换实现，为开发者提供了更加灵活的操作方式。在具体业务场景中，不同的需求可能需要不同的埋点功能和日志记录。通过调用addBefore()、addAfter()和replace()接口，可以实现对类方法的各种功能增强和定制化需求：
 
-* [方法参数校验](bpta-application-aspect-programming-design.md#section087691214917)，可以在方法执行前或执行后进行参数校验，确保参数和返回值的合法性。
-* [统计方法执行次数、时间](bpta-application-aspect-programming-design.md#section2641205324412)，可以在方法执行前后插入统计逻辑，记录执行时间和次数。通过组合使用addBefore()和addAfter()接口，可以方便地实现方法执行情况的监控和统计，为性能优化提供数据支持。
-* [校验方法返回值](bpta-application-aspect-programming-design.md#section1160718122503)，可以对方法的返回值进行校验。在addAfter()的回调参数中，第二个参数为原方法的返回值，可校验该返回值。
-* [在方法中校验成员变量](bpta-application-aspect-programming-design.md#section9742181635910)，在方法执行时，检查成员变量以确保数据完整和准确，从而及时发现并处理潜在问题。
-* [替换方法实现](bpta-application-aspect-programming-design.md#section188512613119)，使用AOP的replace()接口，动态替换原有方法的实现逻辑。这种机制可在不改变原有方法调用的情况下，实现方法功能的替换或增强，便于项目功能扩展。
-* [替换子类继承的方法实现](bpta-application-aspect-programming-design.md#section7971133114214)，可以利用replace()接口以子类为targetClass参数，替换子类方法的实现。
-* [拉起应用时获取目标包名信息](bpta-application-aspect-programming-design.md#section636212218413)，可以在应用启动时获取并记录目标包名信息。通过调用addBefore()接口，实现应用启动过程的监控和记录，为性能优化和故障排查提供帮助。
-* [对系统SDK的接口插桩](bpta-application-aspect-programming-design.md#section8383163112217)，通过使用addBefore()接口，可以对系统SDK的接口进行插桩或者替换。
+* [场景1：方法参数校验](bpta-application-aspect-programming-design.md#场景1方法参数校验)，可以在方法执行前或执行后进行参数校验，确保参数和返回值的合法性。
+* [场景2：统计方法执行次数、时间](bpta-application-aspect-programming-design.md#场景2统计方法执行次数时间)，可以在方法执行前后插入统计逻辑，记录执行时间和次数。通过组合使用addBefore()和addAfter()接口，可以方便地实现方法执行情况的监控和统计，为性能优化提供数据支持。
+* [场景3：校验方法返回值](bpta-application-aspect-programming-design.md#场景3校验方法返回值)，可以对方法的返回值进行校验。在addAfter()的回调参数中，第二个参数为原方法的返回值，可校验该返回值。
+* [场景4：在方法中校验成员变量](bpta-application-aspect-programming-design.md#场景4在方法中校验成员变量)，在方法执行时，检查成员变量以确保数据完整和准确，从而及时发现并处理潜在问题。
+* [场景5：替换方法实现](bpta-application-aspect-programming-design.md#场景5替换方法实现)，使用AOP的replace()接口，动态替换原有方法的实现逻辑。这种机制可在不改变原有方法调用的情况下，实现方法功能的替换或增强，便于项目功能扩展。
+* [场景6：替换子类继承的方法实现](bpta-application-aspect-programming-design.md#场景6替换子类继承的方法实现)，可以利用replace()接口以子类为targetClass参数，替换子类方法的实现。
+* [场景7：拉起应用时获取目标包名信息](bpta-application-aspect-programming-design.md#场景7拉起应用时获取目标包名信息)，可以在应用启动时获取并记录目标包名信息。通过调用addBefore()接口，实现应用启动过程的监控和记录，为性能优化和故障排查提供帮助。
+* [场景8：对系统SDK的接口插桩](bpta-application-aspect-programming-design.md#场景8-对系统sdk的接口插桩)，通过使用addBefore()接口，可以对系统SDK的接口进行插桩或者替换。
 
 本文将介绍对应接口的基本原理，并具体说明如何在上述业务场景中使用运行时插桩接口对类方法进行埋点和添加日志。
 
@@ -31,25 +31,29 @@ HarmonyOS主要通过插桩机制来实现切面编程，并提供了[Aspect](..
 
 addBefore()、addAfter()、replace()接口的原理基于class的ECMAScript语义，即类的静态方法是类的属性，类的实例方法是类的原型对象(prototype)的属性。
 
-**图1** class的ECMAScript语义示意  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/I957j_VwSf-SRiPoO3gElg/zh-cn_image_0000002838552847.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=419E0A6ACC11E74A490CF90033FED7A3E08AD32FFCC271A77485E2AA14E977D9 "单击放大")
+**图1** class的ECMAScript语义示意
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ZmeQHKzeRE6uj1wqSKVEAw/en-us_image_0000003600141378.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=A689245ABB18DC4969F4990A01A73F873369B290B3F93802F2722ED4E2B5A92F)
 
 ### 原理解析
 
 类的实例有一个属性\_\_proto\_\_（称为原型），它是指向类的prototype的引用，如图2所示。实例调用方法时，会通过\_\_proto\_\_找到类的prototype，再在prototype中找到方法并执行。类的原型对象prototype被所有实例共享，因此修改原型对象中的方法会影响所有实例。
 
-**图2** 类的实例化示意  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/xqRsAN_kRSCXscvd2TEdwQ/zh-cn_image_0000002838672861.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE4E6D5252536343D128524889C155C0F2B78A93607D07B50ED996E9ED875BC1 "单击放大")
+**图2** 类的实例化示意
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/dbex8fLUR-eEG7V5fXQFoA/en-us_image_0000003600199920.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B851CC4128A31D6604A1216C9982A26DAFEA47C246C8088712AB44BC798EBE8)
 
 原型对象也有原型\_proto\_。类的继承通过原型实现。实例方法调用时，会在原型链上查找方法，找到后执行调用。具体如图3所示。
 
-**图3** 类的原型与继承  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/ii7L2iBXR4e19I5CD-lUUw/zh-cn_image_0000002810392914.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE950518A5C7FCCF62F8C129A55FAAA4749211F90B83587566A57BDC3850A074 "单击放大")
+**图3** 类的原型与继承
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/3Qb0O1YrTQiMmnqeKFh47g/en-us_image_0000003600081432.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=7869C96BE7C05E63B7DC6C761A9930899D6717C6366C0B591AEA6CDF50233A35)
 
 插桩和替换的操作是将回调参数与原方法组合成新函数，再用新函数替换原方法。具体如图4所示。
 
-**图4** 插桩和替换原理示意图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/EamHUB_aTO2NBKVQlLT7yw/zh-cn_image_0000002810552928.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BCFBCFFDB008A3E45D07CD13E76F74DDDA328EE2B1BF1A71988901392ED53F4 "单击放大")
+**图4** 插桩和替换原理示意图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/aQiidN5xSgqJfArYC3rL0w/en-us_image_0000003600141379.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=05C6916B930A8CE2A421CD4A5DC475386BCC8F6C266F07B4251A3CCD44676CAE)
 
 ### 接口原理的伪代码示例
 
@@ -563,33 +567,33 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
   import { util } from '@kit.ArkTS';
 
   export class WindowWrap {
-    private static instance: WindowWrap = new WindowWrap();
+   private static instance: WindowWrap = new WindowWrap();
 
-    private constructor() {
-    }
+   private constructor() {
+   }
 
-    public static getInstance() {
-      return WindowWrap.instance;
-    }
+   public static getInstance() {
+     return WindowWrap.instance;
+   }
 
-    public createWindow() {
-      let config: window.Configuration = {
-        name: 'test',
-        windowType: window.WindowType.TYPE_DIALOG
-      }
-      window.createWindow(config, () => {
-        // do something
-      })
-    }
+   public createWindow() {
+     let config: window.Configuration = {
+       name: 'test',
+       windowType: window.WindowType.TYPE_DIALOG
+     }
+     window.createWindow(config, () => {
+       // do something
+     })
+   }
   }
 
   util.Aspect.addBefore(WindowWrap, 'createWindow', false, (instance: WindowWrap): void => {
-    console.info('addBefore createWindow');
+   console.info('addBefore createWindow');
   })
   ```
 * 对于场景2，以window.createWindow()插桩为例，也可以自行封装入参为namespace的Aspect接口供插桩使用。
 
-  ```screen
+  ```typescript
   // NameSpaceAspect.ts
 
   type AnyType = Object | null | undefined;
@@ -651,7 +655,7 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
   }
   ```
 
-  ```screen
+  ```typescript
   // WindowAop.ts
 
   import { window } from '@kit.ArkUI';
@@ -705,7 +709,6 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
      // If this is used in the original method, bind should be used to bind the instance, but there will be a compilation warning originalFoo.bind (instance);
    });
    ```
-
 5. 不推荐对ArkUI的struct进行方法插桩、替换。因为ArkUI的struct从设计上是一种介于函数和类之间的特殊存在，在编译时会进行中间码的转换，该转换可能会导致开发态的对象、方法在运行时并不存在，导致插桩、替换失败。虽然目前struct底层实现是类，使用接口可能也不会导致编译报错，但是仍然不推荐对struct的方法插桩/替换实现，因为可能随着ArkUI的演进，底层实现会改变，从而导致一些难以预料的问题。以下代码是错误示例。
 
    ```typescript
@@ -723,7 +726,6 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
      // ...
    });
    ```
-
 6. 由于addAfter()的回调参数的返回值会劫持原方法的返回值，因此需要在回调参数中返回与原方法匹配的返回值。如果不修改返回值，请直接返回原方法的返回值（即回调参数的第二个参数）。
 
    ```typescript
@@ -750,7 +752,6 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
      return ret; // Return the return value of the original method
    })
    ```
-
 7. 接口不限制对系统提供的类方法进行插桩。只要类和方法在运行时是实际存在的对象，并且方法的属性描述符的writable字段为true，就可以使用对应接口进行插桩和替换。
 
    **说明** 

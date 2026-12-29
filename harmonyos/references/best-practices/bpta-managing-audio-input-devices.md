@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-managing-a
 title: 管理音频输入设备开发实践
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 管理音频输入设备开发实践
 category: best-practices
-scraped_at: 2026-12-19T07:35:26+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:4a168d01560e8359685c03853fe7a9c89cdd3685aa7d0e1cdafb39332908d1bf
+scraped_at: 2026-12-29T10:56:49+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:02ab47dea9cfbdc00b6df7b0a66c880e02d8229157e8a51659b6a92e8bb39a34
 ---
 
 ## 概述
@@ -14,9 +14,9 @@ content_hash: sha256:4a168d01560e8359685c03853fe7a9c89cdd3685aa7d0e1cdafb3933290
 
 | **模块** | **应用场景** |
 | --- | --- |
-| [Interface（AudioRoutingManager）](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md) | 管理全局音频输入设备，提供系统输入设备查询及状态变化的监听接口。 |
-| [Interface（AudioSessionManager）](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md) | 管理应用音频输入设备，提供切换输入设备的API接口。 |
-| [Interface（AudioCapturer）](../harmonyos-references/arkts-apis-audio-audiocapturer.md) | 管理音频流输入设备，提供音频流输入设备变化的监听接口。 |
+| [Interface (AudioRoutingManager)](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md) | 管理全局音频输入设备，提供系统输入设备查询及状态变化的监听接口。 |
+| [Interface (AudioSessionManager)](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md) | 管理应用音频输入设备，提供切换输入设备的API接口。 |
+| [Interface (AudioCapturer)](../harmonyos-references/arkts-apis-audio-audiocapturer.md) | 管理音频流输入设备，提供音频流输入设备变化的监听接口。 |
 | [AVInputCastPicker](../harmonyos-references/ohos-multimedia-avinputcastpicker.md#avinputcastpicker) | 切换音频输入设备的系统组件，目前仅支持电脑设备。 |
 
 本文基于上述模块提供的能力，指导开发者实现获取输入设备信息、切换输入设备、响应设备变更等场景，并提供开发过程中常见问题的解决方案。
@@ -27,11 +27,11 @@ content_hash: sha256:4a168d01560e8359685c03853fe7a9c89cdd3685aa7d0e1cdafb3933290
 
 在开始录制音频之前，获取系统的输入设备信息并展示；当设备发生变化时，同步更新设备列表。例如，当蓝牙耳机上线时，将蓝牙耳机添加到设备列表中；当蓝牙耳机下线时，将蓝牙耳机从设备列表中移除。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/WtHFEnErSm6nbCgUHWfNHA/zh-cn_image_0000002810605400.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=98D4FBA388423E6E1E975C2C44F5467A85C1169A2383664B80537B17E2C88C93)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/_nuot8DfQRSsuHO34KvZhg/en-us_image_0000003600081515.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FD77CBE70E2415E32E20694DD3EED07AB34F846A40FD07B10DF3A6BC5D04413)
 
 ### 实现原理
 
-[Interface（AudioRoutingManager）](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md)提供管理全局音频输入设备的能力，包括查询设备信息、监听设备连接状态变化等。
+[Interface (AudioRoutingManager)](../harmonyos-references/arkts-apis-audio-audioroutingmanager.md)提供管理全局音频输入设备的能力，包括查询设备信息、监听设备连接状态变化等。
 
 ### 开发步骤
 
@@ -178,15 +178,15 @@ content_hash: sha256:4a168d01560e8359685c03853fe7a9c89cdd3685aa7d0e1cdafb3933290
 
 音频流类型对输入设备的选择具有决定性影响，对于不同类型的音频流，系统会自动选择相应的输入设备。例如音频流类型是SOURCE\_TYPE\_MIC时，系统使用内置麦克风作为音频输入设备。如果默认的输入设备不符合使用需求，应用可以调用相关接口进行修改。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/IOBpziKVRfuonr3UoWgKzA/zh-cn_image_0000002810445422.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C2CCA07FCDE93CB3DF83458D7793BF2CAD2CA0CB34772BA566F01BBF07953D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Gme-Y_icQw61Wqb49ucKug/en-us_image_0000003600141462.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=D60257ADC3BDFDAFE0125E81A3F043B5B1E62798B1DF92961B275535C5537B19)
 
 ### 实现原理
 
-使用[Interface（AudioSessionManager）](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md)管理音频输入设备。通过该组件，可默认将蓝牙设备设为音频输入源，同时支持动态切换不同的媒体输入设备。
+使用[Interface (AudioSessionManager)](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md)管理音频输入设备。通过该接口，可默认将蓝牙设备设为音频输入源，同时支持动态切换不同的媒体输入设备。
 
 整体流程如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/wDPfThw4TTKjft5r40hh6w/zh-cn_image_0000002838605319.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E54EE62370AE55ABC3C648A2EB90CF65A24C3469FE97C13332C0A59443B744E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/wCpZQ6cQSzqqtFcerptv8g/en-us_image_0000003600200004.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=40462A533977C161D5AA3ED78A6F0A35C10DC3D9018B41C632D79AF19ED89152 "Click to enlarge")
 
 **说明** 
 
@@ -275,7 +275,7 @@ content_hash: sha256:4a168d01560e8359685c03853fe7a9c89cdd3685aa7d0e1cdafb3933290
 
 在电脑设备上，通过系统提供的录音设备选择组件[AVInputCastPicker](../harmonyos-references/ohos-multimedia-avinputcastpicker.md#avinputcastpicker)切换音频输入设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/rUN7GBBjRvK1hfprmNFJJw/zh-cn_image_0000002838725325.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE5CAA4005F6E1C740FE4EF38151B625659FB37E4282454C0701FCBDDFC3EF7C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/ntur_gASQbOT_tRNmOmu7g/en-us_image_0000003600081516.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E18C5F9BE1D4BA76F18FE0F0C28F96302E21AF3C74A3D855FD00F3A1B8DD2E8)
 
 ### 实现原理
 
@@ -308,7 +308,7 @@ content_hash: sha256:4a168d01560e8359685c03853fe7a9c89cdd3685aa7d0e1cdafb3933290
 
 当系统因音频输入设备上下线、用户主动切换设备、设备抢占或设备选择策略变更等导致音频流输入设备变更时，应用可以根据需要做出对应的处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/L5KsLqlQQLCYzzrX9f0JUA/zh-cn_image_0000002810605402.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE4FAED8FE2D37281B113B0F9109A078ABD8380E4F0212F7E2477BA2CAF8C96A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/GxPY9b9ySwOw0YwhGGQFKA/en-us_image_0000003600141463.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=639C3E8D27790EA93D698FAF100C5F97F0CC32E2CCA92E1FF32177B7301776F4)
 
 ### 实现原理
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-carousel-g
 title: 使用Swiper组件实现轮播图
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 使用Swiper组件实现轮播图
 category: best-practices
-scraped_at: 2026-12-19T07:35:31+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:2425d8c158cff9a70e13c4cbb6186ac2130da2d0df5a697610cb87b6cd258b35
+scraped_at: 2026-12-29T10:56:52+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:2154f4b867b63fdb0aba0b1faf19d3ebddf316470b9ed382258545172e4ae474
 ---
 
 ## 概述
@@ -29,7 +29,7 @@ content_hash: sha256:2425d8c158cff9a70e13c4cbb6186ac2130da2d0df5a697610cb87b6cd2
 
 效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/NvnTU14TSeCwZhKNQMHZyA/zh-cn_image_0000002811006852.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=C48B63AC3DD526B868D00826406448484759558C19A27C82DF7160F015CFB212)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/uOfSnANfQLaGzd6VVRq3gw/en-us_image_0000003600141848.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1E3D730AE64D39DD9F0EB6196ECB60FF68084C4887B7AB60DBF16EB64FDE88D)
 
 ### 实现原理
 
@@ -52,7 +52,7 @@ content_hash: sha256:2425d8c158cff9a70e13c4cbb6186ac2130da2d0df5a697610cb87b6cd2
 
 1. 为Swiper组件设置[loop](../harmonyos-references/ts-container-swiper.md#loop)、[autoPlay](../harmonyos-references/ts-container-swiper.md#autoplay)、[interval](../harmonyos-references/ts-container-swiper.md#interval)和[indicator](../harmonyos-references/ts-container-swiper.md#indicator)属性。在手指未滑动的情况下，图片每3秒会进行一次切换，并且自动进行轮播。
 
-   ```screen
+   ```typescript
    Swiper(this.swiperController) {
      LazyForEach(this.data, (item: PhotoData, index: number) => {
        Image($r(`app.media.` + item.id))
@@ -68,10 +68,10 @@ content_hash: sha256:2425d8c158cff9a70e13c4cbb6186ac2130da2d0df5a697610cb87b6cd2
 
    示意效果如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/7I6yvyB-QgyZBjh_4Vvflw/zh-cn_image_0000002839126747.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A62D1A1ECED307054601BC74180E377F7518DD7113CF7E6B33008CC80489EF6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/F9zuvj3bQ2OKqn5LwHWzzQ/en-us_image_0000003600201390.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=16F2426FC8892BAAABF981861D3CA117FF30E7850CDE9D521DDB7DF88FC8F964)
 2. 创建进度条自定义组件progressComponent。代码中，this.progressData为图片集合的数组，this.currentIndex为当前播放的图片在图片集合数组中的索引，index为进度条对应的图片在图片集合数组中的索引。当this.currentIndex > index时，表示图片集合数组中索引0-index的进度条都是已完成状态。
 
-   ```screen
+   ```typescript
    @Builder
    progressComponent() {
      Row({ space: 5 }) {
@@ -104,10 +104,10 @@ content_hash: sha256:2425d8c158cff9a70e13c4cbb6186ac2130da2d0df5a697610cb87b6cd2
 
    示意效果如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/-jHYD_25SRSIUEFlIOqaOw/zh-cn_image_0000002811166838.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2EC06B0E1EF5C6B8D9672AF93DCB5495E9AC1E58DA7A2041FD91A89E5122AA3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/xcm-4BMqQCGpG46fjqszDQ/en-us_image_0000003600081902.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=7297DF33502B6BEA366CA8B1C3C3901A2DDEA7891556AE0A95572183F06EDAA2)
 3. 设置autoPlay属性为.autoPlay(this.slide ? false : true)，滑动切换图片后，关闭自动轮播与循环轮播。此时，开发者需要给Swiper组件添加[onGestureSwipe](../harmonyos-references/ts-container-swiper.md#ongestureswipe10)事件，来判断页面是否跟手滑动。其中slide为布尔值，用来判断页面是否跟手滑动。默认值为false，当页面跟手滑动时，slide的值为true。当进行滑动切换时，autoPlay、loop属性的取值为false，即关闭自动轮播与循环播放功能。若想实现滑动图片后仍自动循环轮播，直接去掉slide相关代码片段即可。
 
-   ```screen
+   ```typescript
    Swiper(this.swiperController) {
      // ...
    }
@@ -121,10 +121,10 @@ content_hash: sha256:2425d8c158cff9a70e13c4cbb6186ac2130da2d0df5a697610cb87b6cd2
 
    示意效果如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/oa7iG_LmRQKOXok7dZludw/zh-cn_image_0000002811006852.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=816BC5D406E353E0B0A887C55EC2D7B263DCD4CE526138AAC011E1F99FF3A37F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/p4tuhThKR8-KrAkKCSpt6Q/en-us_image_0000003600141848.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=2896017C6CE75856608CB0C3FDE7424541E46AE3D46B487DD99A96696FA4BD73 "Click to enlarge")
 4. 适配折叠屏，在aboutToAppear生命周期函数中获取设备是否可折叠，并且同时获取折叠状态，通过设备类型以及折叠状态设置Swiper的宽高值。同时绑定change回调事件，当页面变化时，触发回调实时刷新折叠状态值。
 
-   ```screen
+   ```typescript
    aboutToAppear(): void {
      try {
        this.isFoldable = display.isFoldable();
@@ -166,7 +166,7 @@ content_hash: sha256:2425d8c158cff9a70e13c4cbb6186ac2130da2d0df5a697610cb87b6cd2
 
 效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/SLclIV7vRESHVlWLbV0cgg/zh-cn_image_0000002839206759.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B73EADB843E412704C2C80944582E6574B24578DF0CE2D771B988478B8B9785)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/80yiH4rTTTWlv_FdBj36Mw/en-us_image_0000003600141849.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=21758F585DD29F294AAC168205AFB35E236C680B952FF1A17FE33D0A9BB4CD66 "Click to enlarge")
 
 ### 实现原理
 
@@ -220,7 +220,7 @@ content_hash: sha256:2425d8c158cff9a70e13c4cbb6186ac2130da2d0df5a697610cb87b6cd2
          let index0 = this.currentIndexArray[PageIndex.FIRSTPAGE];
          // The animation effect of the top card
          this.offsetXArray[index0] = event.offsetX;
-         if (this.offsetXArray[index0] < 0) { // 左
+         if (this.offsetXArray[index0] < 0) { // left
            distanceScl = this.offsetXArray[index0] > -OFFSET_DISTANCE_4_FADE_THREHOLD ?
              1.0 + this.offsetXArray[index0] / OFFSET_DISTANCE_4_FADE_THREHOLD : 0;
          } else { // right
@@ -280,7 +280,7 @@ content_hash: sha256:2425d8c158cff9a70e13c4cbb6186ac2130da2d0df5a697610cb87b6cd2
 
 例如，在onGestureSwipe()回调中，判断下标以及偏移量，当偏移量超过一定距离时填充数据。
 
-```screen
+```typescript
 @Entry
 @Component
 struct MySwiper {
@@ -338,7 +338,7 @@ struct MySwiper {
 
 父组件有机制可以干预子组件的手势响应，可以通过手势拦截增强能力解决手势冲突，在回调onGestureRecognizerJudgeBegin()中进行滑动手势判断，处理对应业务逻辑。
 
-```screen
+```typescript
 @Component
 struct MySwiper {
   @State swiperIndex: number = 0;

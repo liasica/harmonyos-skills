@@ -3,22 +3,22 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-video-comp
 title: 基于Video组件播放短视频
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 基于Video播放视频系列开发实践 > 基于Video组件播放短视频
 category: best-practices
-scraped_at: 2026-12-19T07:35:26+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:50ecedcee19d2b78a2648fe9f0bf2884f1d321c468deb18b634a0eef3095f4e9
+scraped_at: 2026-12-29T10:56:50+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:d2f4502fbf28c9321ef164960ea450818cf23fd726c8ed7545fef1d736194993
 ---
 
 ## 概述
 
 短视频通常以移动智能终端为播放载体，通过社交或视频平台快速传播。本文围绕主流短视频应用的常见场景，包括基础播控、横竖屏切换与旋转感知、短视频列表流畅切换、长按视频倍速播放、前后台感知、音量设置、自动连播等，指导开发者基于[Video](../harmonyos-references/ts-media-components-video.md)组件实现短视频播放功能。
 
-* [基础播控](bpta-video-component-short-video.md#section8262152281415)
-* [横竖屏切换与旋转感知](bpta-video-component-short-video.md#section10921503198)
-* [短视频列表流畅切换](bpta-video-component-short-video.md#section68130286511)
-* [长按视频倍速播放](bpta-video-component-short-video.md#section107981344143717)
-* [前后台感知](bpta-video-component-short-video.md#section7933653553)
-* [音量设置](bpta-video-component-short-video.md#section1611719321814)
-* [自动连播](bpta-video-component-short-video.md#section25891771761)
+* [基础播控](bpta-video-component-short-video.md#基础播控)
+* [横竖屏切换与旋转感知](bpta-video-component-short-video.md#横竖屏切换与旋转感知)
+* [短视频列表流畅切换](bpta-video-component-short-video.md#短视频列表流畅切换)
+* [长按视频倍速播放](bpta-video-component-short-video.md#长按视频倍速播放)
+* [前后台感知](bpta-video-component-short-video.md#前后台感知)
+* [音量设置](bpta-video-component-short-video.md#音量设置)
+* [自动连播](bpta-video-component-short-video.md#自动连播)
 
 ## 基础播控
 
@@ -26,15 +26,15 @@ content_hash: sha256:50ecedcee19d2b78a2648fe9f0bf2884f1d321c468deb18b634a0eef309
 
 通过Video组件实现视频基础播放控制能力，包括播放视频、暂停播放等操作。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Pi9RqNX1R3qylj_W1m9ibg/zh-cn_image_0000002810551892.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=A68FD8E281870A289D24DE7ED7A8267214E16123F2A0D816973855CDEFECB2C2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/TCqFfLnNRyyJAu7BO3coVw/en-us_image_0000003600081509.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=9838B096C9ED021C7246077100E5A30600E396D3A4BCB65E2F80FA605209899C)
 
 ### 实现原理
 
-具体实现原理可参考《基于Video组件播放长视频》的基础播控[实现原理](bpta-video-component-long-video.md#section1669421012353)。
+具体实现原理可参考《基于Video组件播放长视频》的基础播控[实现原理](../doccenter-feature-dev/bpta-video-component-long-video.md#section1669421012353)。
 
 ### 开发步骤
 
-具体开发步骤可参考《基于Video组件播放长视频》的基础播控[开发步骤](bpta-video-component-long-video.md#section18477202813352)。
+具体开发步骤可参考《基于Video组件播放长视频》的基础播控[开发步骤](../doccenter-feature-dev/bpta-video-component-long-video.md#section18477202813352)。
 
 ## 横竖屏切换与旋转感知
 
@@ -42,7 +42,7 @@ content_hash: sha256:50ecedcee19d2b78a2648fe9f0bf2884f1d321c468deb18b634a0eef309
 
 当用户需要全屏播放视频时，可以通过点击按钮全屏播放，或通过旋转设备进行横竖屏切换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/9Xh9tpjgQ22V_3q5eGXTsQ/zh-cn_image_0000002838671821.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA6D2D12C5C28D31803F10A0BC77A5E00321F32E494BB82E848968533FBD8E85 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/TtlX6J3xQzO9rhNiqhK8LA/en-us_image_0000003600141456.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=91ED905D39FB168EB130DBAB29670C3EE269F1AF0A98AE0A94236BED347E46BE)
 
 ### 实现原理
 
@@ -52,12 +52,13 @@ content_hash: sha256:50ecedcee19d2b78a2648fe9f0bf2884f1d321c468deb18b634a0eef309
 
   须提前打开设备的控制中心，取消旋转锁定，否则自动旋转不生效。
 * 手动切换：通过[setPreferredOrientation()](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9)设置应用的主窗口显示方向[Orientation](../harmonyos-references/arkts-apis-window-e.md#orientation9)：
+
   + USER\_ROTATION\_LANDSCAPE：旋转到横屏。
   + USER\_ROTATION\_PORTRAIT：旋转到竖屏。
 
 ### 开发步骤
 
-开发步骤详情可参考《基于Video组件播放长视频》的横竖屏切换和旋转感知[开发步骤](bpta-video-component-long-video.md#section3703101910168)。
+开发步骤详情可参考《基于Video组件播放长视频》的横竖屏切换和旋转感知[开发步骤](bpta-video-component-long-video.md#开发步骤-2)。
 
 ## 短视频列表流畅切换
 
@@ -65,7 +66,7 @@ content_hash: sha256:50ecedcee19d2b78a2648fe9f0bf2884f1d321c468deb18b634a0eef309
 
 在用户上下滑动时，视频能快速切换到下一个或上一个，且加载和播放流畅、无卡顿。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/BXcdJee2RNaCO5siCBfagA/zh-cn_image_0000002810551888.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=039EC27C74EC2B800AF1D1C51E59CAC718AA4E4E171F5787094B1ABF1D505400 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/37Qgyj9KRQG7BKPD2DOvTQ/en-us_image_0000003600199998.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C5EB8650A34E9500C946666F65DABB66F6B3E98D844C222B219C03143104596)
 
 ### 实现原理
 
@@ -88,7 +89,7 @@ content_hash: sha256:50ecedcee19d2b78a2648fe9f0bf2884f1d321c468deb18b634a0eef309
    }
    .cachedCount(CommonConstants.CACHED_COUNT)
    ```
-2. 滑动切换视频时，同步更新当前视频的索引值currentIndex，具体步骤请参考自动连播[开发步骤](bpta-video-component-short-video.md#section6406358972)的2、3、4。
+2. 滑动切换视频时，同步更新当前视频的索引值currentIndex，具体步骤请参考自动连播[开发步骤](bpta-video-component-short-video.md#开发步骤-6)的2、3、4。
 
 ## 长按视频倍速播放
 
@@ -96,7 +97,7 @@ content_hash: sha256:50ecedcee19d2b78a2648fe9f0bf2884f1d321c468deb18b634a0eef309
 
 通过长按屏幕实现视频2倍速播放。如下图所示，长按触屏时，显示"2.0X快进中"，同时视频以2倍速进行播放；抬起后，视频以默认的1倍速进行播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/e12frU7AQp6rRostJvT5eQ/zh-cn_image_0000002838551809.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=0569201C5EFE45F7030C178E94458F30F476E77272E1F1A2468FC58F6B40D87E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/s4eSs-wURqyMd0emqYY46g/en-us_image_0000003600081510.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C07C158758B2AAA92317E51CCEAE7552B19DC398920EC6751F40CF35D880800)
 
 ### 实现原理
 
@@ -150,7 +151,7 @@ content_hash: sha256:50ecedcee19d2b78a2648fe9f0bf2884f1d321c468deb18b634a0eef309
 
 应用从前台切到后台，再从后台切回前台时，能够保持原有进度继续播放原视频。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/4KcWHtlaTJGCwhhu--nx-Q/zh-cn_image_0000002810551884.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=7594C6E0BF88A06E7ACA9387103C21284167275A1B0C34E34F0A1DB3F3E296F0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/3OnzuZaqSdS4_TL7lnxMFA/en-us_image_0000003600141457.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CC8E682F3A62CD114939AD10A46D20DBBC2D6D43A53B5C4731DCC6272BB4CE2)
 
 ### 实现原理
 
@@ -162,6 +163,7 @@ content_hash: sha256:50ecedcee19d2b78a2648fe9f0bf2884f1d321c468deb18b634a0eef309
 ### 开发步骤
 
 1. 在EntryAbility.ets文件中，使用[setOrCreate()](../harmonyos-references/ts-state-management.md#setorcreate10)设置并缓存应用前后台状态isForeGround：
+
    * 当应用处于前台时，isForeGround为true。
    * 当应用处于后台时，isForeGround为false。
 
@@ -204,7 +206,7 @@ content_hash: sha256:50ecedcee19d2b78a2648fe9f0bf2884f1d321c468deb18b634a0eef309
 
 音量设置在视频应用中是一种常见功能，允许用户在不离开视频播放界面的情况下，通过长按结合滑动手势调节音量，以获得更佳的观看体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/ALIYX8pzTKmAn-ygWO4DUA/zh-cn_image_0000002838671825.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=411C9E4CDAC8B65C841E3509E34B0826A644F4BAD48E6D564CF1E36C6859E8FC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/PIjEpBDRTYeCiEKTTNTkuw/en-us_image_0000003600199999.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBCA196924DB47101331F4D98CC636B5C942AA4DDC004E2B6279BA7417C45E88)
 
 ### 实现原理
 
@@ -239,6 +241,7 @@ content_hash: sha256:50ecedcee19d2b78a2648fe9f0bf2884f1d321c468deb18b634a0eef309
    }
    ```
 2. 绑定[LongPressGesture](../harmonyos-references/ts-basic-gestures-longpressgesture.md)和[PanGesture](../harmonyos-references/ts-basic-gestures-pangesture.md)组合而成的Sequence组合手势。
+
    * 长按触发LongPressGesture时，显示AVVolumePanel音量调节组件。
 
      ```typescript
@@ -277,7 +280,7 @@ content_hash: sha256:50ecedcee19d2b78a2648fe9f0bf2884f1d321c468deb18b634a0eef309
 
 当前视频播放结束后，播放器将自动加载并播放下一个视频，无需用户手动操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/LtYFXeu6Qd2ecaEHJKvH8w/zh-cn_image_0000002838551805.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D3BDAA9DE525F06F28539EC8E3C2E7971561968FD1A1702787991FDAECCA2C4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/RUYHalULTyCctgh46evQIg/en-us_image_0000003600081511.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=64DCCC90BFC95C3935EFAFA4469012D9CA40CEEA39DA3B7BBABD366A1D18AE2A)
 
 ### 实现原理
 

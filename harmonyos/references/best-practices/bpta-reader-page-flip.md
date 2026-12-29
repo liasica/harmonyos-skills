@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-reader-pag
 title: 阅读器翻页
 breadcrumb: 最佳实践 > 行业场景解决方案 > 新闻阅读 > 阅读器翻页
 category: best-practices
-scraped_at: 2026-12-19T07:35:30+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:200efe4678cd8f90abebab7cc4cb6a42ec40c111b3b2e563cc7a00210e262453
+scraped_at: 2026-12-29T10:56:52+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:baf9de1049acc64bf38ad503ab2394fca4950cfcb6f89270d85e19885f526158
 ---
 
 ## 概述
@@ -24,7 +24,7 @@ content_hash: sha256:200efe4678cd8f90abebab7cc4cb6a42ec40c111b3b2e563cc7a00210e2
 
 上下翻页时，页面内容沿着垂直方向移动。当用户向上滑动时，当前页面内容向上滑出屏幕顶部，同时下一页内容从屏幕底部滑入；向下滑动则相反（当前页向下滑出，上一页从顶部滑入）。实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/resEfQnxR1uPU0UAuiaZGw/zh-cn_image_0000002839206717.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=41E1CF1078EFDD215BFBB7C1E7FBDB6C8C338A7B5EFCE546C29CE5CE93A3C9BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/oDXBS3wSQN27zICZSanqSw/en-us_image_0000003600295830.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=06EDEA548B4277F40D41A7025D3D956C400F8279873405FDD5402725FA479BF5 "Click to enlarge")
 
 ### 实现原理
 
@@ -70,13 +70,13 @@ content_hash: sha256:200efe4678cd8f90abebab7cc4cb6a42ec40c111b3b2e563cc7a00210e2
 
 覆盖翻页效果模拟卡片切换，新页面（上一页）从屏幕的左侧水平滑入，完全覆盖当前页面。当前页支持从屏幕另一侧滑出，滑出时显示下层新页面。在整个过程中页面没有弯曲或折叠效果，页面作为一个整体平面进行移动。效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/F9zPGiP8Q929mhK2nW_Pfg/zh-cn_image_0000002811006812.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E62DAFB92913F011BE8CBDBA2DAB242F6A668D1EDDCC3FDF6C91B3F78BDC280)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/pz-GoymzTcOrRmO0evHVkQ/en-us_image_0000003600081851.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A4C7F8B366F2DFB40196D4C8E734A0E86492629AB62F8816E79CC97A9799A8C)
 
 ### 实现原理
 
 使用[Stack](../harmonyos-references/ts-container-stack.md)堆叠容器，存放1、2、3三个页面，借助图形变换的[translate](../harmonyos-references/ts-universal-attributes-transformation.md#translate)平移属性，将上层页面向左平移屏幕宽度移至窗口左侧。使用[PanGesture](../harmonyos-references/ts-basic-gestures-pangesture.md)滑动手势事件判断手势滑动方向及平移距离，依据滑动方向及平移距离，执行1页面向右平移滑入屏幕，或2页面向左平移滑出屏幕。滑动手势结束后通过[显式动画 (animateTo)](../harmonyos-references/ts-explicit-animation.md)完成页面平移至窗口边缘，并重新渲染1、2、3页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/hc4tBE28S9CusBKxIU9OCQ/zh-cn_image_0000002839126707.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=C24CE189FFB248616630F86417DE3015FECBF81B51AD343BF1E1FC3BA56F7E5A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/M1MLivEGR_OQcjXFO8FM4Q/en-us_image_0000003600141798.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC3D0E30D5C56171FEA0537A13CC7DD408AEC8E2BEF2A2A299064B6E6F6BA882)
 
 ### 开发步骤
 
@@ -159,7 +159,7 @@ content_hash: sha256:200efe4678cd8f90abebab7cc4cb6a42ec40c111b3b2e563cc7a00210e2
 
 仿真翻页效果模拟真实纸质书的翻页体验。用户拖动页面的角落（右上角或右下角），被拖动的页面会随着手指的移动而卷曲、折叠。在翻动过程中，可以看到当前页的背面（为当前页的翻转显示效果）以及被翻页覆盖的下一页内容逐渐显露出来。翻页轨迹遵循贝塞尔曲线，并伴有阴影效果增强立体感。翻页效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/djWDZoNeQ16HESfrRkPu_Q/zh-cn_image_0000002839206717.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=33598B09E1BD678C79C7D189C9E40BC86AC352F3F1478E1E1EBF9DDF8CC9438A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/LQOTG_GbQZ6K0KoPIZsP_A/en-us_image_0000003600521686.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=225C4B00746CA0D00B6509F899FD07FCEFD1B900488F3EEED43E43EC206BE75A "Click to enlarge")
 
 ### 实现原理
 
@@ -169,9 +169,9 @@ content_hash: sha256:200efe4678cd8f90abebab7cc4cb6a42ec40c111b3b2e563cc7a00210e2
 
 1. 仿真翻页控制点。仿真翻页可以看作下图三个区域组合而成。要绘制出其中曲线及直线，需要计算出一组特定的坐标点（参考下图），计算公式详见开发步骤。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/O68YaBVZQ4Ky4Do8jC8PGg/zh-cn_image_0000002811166798.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=B299B990D93CC6131F7FC379C9155A9C1844C859166A33F39C3477562CD89B63)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/L--8eYSkQKKvvAxqFF6Jmw/en-us_image_0000003600201340.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F7D3C7D1D31D67C4B6D2D6A4C2A7FACDB378E30CD0065170DC948E17BED6114)
 2. 曲线绘制。为使用上述坐标点绘制出曲线，需要使用[@ohos.graphics.drawing (绘制模块)](../harmonyos-references/js-apis-graphics-drawing.md)的相关接口实现，如Path.[lineTo()](../harmonyos-references/arkts-apis-graphics-drawing-path.md#lineto)连接线段；Path.[quadTo()](../harmonyos-references/arkts-apis-graphics-drawing-path.md#quadto)实现二阶贝塞尔曲线；Canvas.[clipPath()](../harmonyos-references/arkts-apis-graphics-drawing-canvas.md#clippath12)实现对画布裁剪等。
-3. 内容绘制。仿真翻页绘制的内容来源于使用[@ohos.arkui.componentSnapshot (组件截图)](../harmonyos-references/js-apis-arkui-componentsnapshot.md)的[componentSnapshot.getSync()](../harmonyos-references/js-apis-arkui-componentsnapshot.md#componentsnapshotgetsync12)接口获取的组件截图pixelMap，然后使用[@ohos.graphics.drawing (绘制模块)](../harmonyos-references/js-apis-graphics-drawing.md)的Canvas.[drawPixelMapMesh()](https://developer.huawei.ditamap)实现绘制。
+3. 内容绘制。仿真翻页绘制的内容来源于使用[@ohos.arkui.componentSnapshot (组件截图)](../harmonyos-references/js-apis-arkui-componentsnapshot.md)的[componentSnapshot.getSync()](../harmonyos-references/js-apis-arkui-componentsnapshot.md#componentsnapshotgetsync12)接口获取的组件截图pixelMap，然后使用[@ohos.graphics.drawing (绘制模块)](../harmonyos-references/js-apis-graphics-drawing.md)的Canvas.[drawPixelMapMesh()](../harmonyos-references/arkts-apis-graphics-drawing-canvas.md#drawpixelmapmesh12)实现绘制。
 4. 阴影效果渲染。主要使用了[@ohos.graphics.drawing (绘制模块)](../harmonyos-references/js-apis-graphics-drawing.md)的[Class (ShaderEffect)](../harmonyos-references/arkts-apis-graphics-drawing-shadereffect.md)着色器实现。通过为画刷设置着色器效果，并设置相关参数，完成了渐变阴影的绘制。
 
 ### 开发步骤

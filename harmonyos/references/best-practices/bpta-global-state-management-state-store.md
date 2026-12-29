@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-global-sta
 title: 基于StateStore的全局状态管理
 breadcrumb: 最佳实践 > 声明式语法 > 基于StateStore的全局状态管理
 category: best-practices
-scraped_at: 2026-12-19T07:35:24+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:031048fd04e4dbb53a4ae2ed8ad12369e478a9b6e4e962e5e7a7a7199397486c
+scraped_at: 2026-12-29T10:56:48+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:78b63a50c35bf84673e5abe7a59eabc6c49c5285b42e32541f22c78671fa64a7
 ---
 
 ## 概述
@@ -28,15 +28,15 @@ StateStore提供了下列功能特性：
 
 **图1** 待办列表效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/si9A4y-SRuOFeOeQAX7mVA/zh-cn_image_0000002838585717.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=9028D6824A5CBDCD4B1A0CE2CA0C6C6C1EA3A79E58710C13D6375CF5FBA3010D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Y-f9AZefQdiY_LjtbrLxEQ/en-us_image_0000003600081458.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7162C8768162E817A15C04A0694755BACD89D40806052A5BB6F811FC16571F2)
 
 新增和删除功能按钮分别位于两个兄弟组件中。在开发时，父组件需要维护一个listDatas列表，并通过@Link装饰器实现数据的双向同步，从而实现兄弟组件之间的状态同步。删除功能和新增功能逻辑分别由两个子组件处理，但是这两个组件都需要引入与UI渲染无关的listDatas数据，造成了状态与UI的高耦合。使得状态管理变得复杂，难以维护和扩展。组件结构图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/WlDQd5KIRrSJcoRZNkWniw/zh-cn_image_0000002838705731.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ADBD19A66361181309F9A3FB18E6058CB6BB2039531736B9FB24716DC52B1B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/eU_TTXmwQIeEjZDFVv4oEA/en-us_image_0000003600141405.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=058DAAB635F0F8B59801F97FDD490D3FE77E01ED1B920313D85EC25D8F1B3BB9)
 
 引入StateStore库后，开发者可以将listDatas数据存储在全局仓库（Store）中，组件从Store中获取数据进行UI渲染，并通过向Store发送事件来更新数据。这样，状态更新逻辑被集中管理，组件无需额外引入状态进行逻辑处理，从而实现了状态与UI的低耦合。组件结构图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/rhOBihNxRTOT7j-XvqwgkQ/zh-cn_image_0000002810425812.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EF5DB31F0DBAE7E88238418C02DD7C2295F202C7746FB861AEDF478A7ACA3CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/19evGHZaSGGAQbUsbjTX5g/en-us_image_0000003600199947.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=6478B851FA05B06FA871803514DFFF68EB811B304818F0AA6DD48DE793CAC999)
 
 ## 实现原理
 
@@ -50,13 +50,13 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
 **图2** **运行原理图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Hy3_tsiXSv2xdXNju74tCQ/zh-cn_image_0000002810585798.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=82CF2DC3298751E407F2C3642B9E48602A8A35B42C4AAADE8D6F2B89DEDEADC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/7vKANs5hRfy3acgPml673w/en-us_image_0000003600081459.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A6C098B434F103EDD5FC87593D5841B4BA998A635A47E9AB04B8FDB5D1B19D3)
 
 **核心概念解释**
 
 * View：视图层
 
-  View构成了用户界面，它包含了丰富的页面UI组件，并响应用户操作。当用户和UI进行交互时，View会通过dispatch()方法分发Action事件，从而触发状态更新的流程。
+  View构成了用户界面，它包含了丰富的页面UI组件，并响应用户操作。当用户和UI进行交互时，View会通过Dispatch()方法分发Action事件，从而触发状态更新的流程。
 * Store：状态管理仓库
 
   Store作为状态管理的核心，主要向外部提供两个关键方法：getState()和dispatch(action)。getState()方法允许外部获取当前的状态信息，而dispatch(action)方法则用于接收并处理来自UI的Action事件。
@@ -114,7 +114,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
 **图3** **效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/vgyh1CZhTd6j9pDRaJ0gZw/zh-cn_image_0000002838585719.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=02F4D42C9C8D099C41F3F87183E97084FF3DFFF1608AD675E487B8CF56270C5D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/RpCuQmawQX2pt6g4fXKFMw/en-us_image_0000003600141406.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=62CED6110F2C81E7028D02C1EEA0CA5EFD853275AB153B249E468A13D3CC3AD7)
 
 ### 开发步骤
 
@@ -297,7 +297,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
 **图4** **效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/FlSDDeusRsOjAjQEDPloxg/zh-cn_image_0000002838705733.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=A63B9F62BD97B21488068401898112E7768886A4BC57C425C4D526FE56095B6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/xxJYDBKoTtaWX4dDdGAsKQ/en-us_image_0000003600199948.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA611A3804162FC784CCD264AD3C47FD595526AB9827213E1160806B497FE33C)
 
 上图效果图中，用户点击同步数据库按钮，子线程去读写数据库，同时更新进度条。
 
@@ -431,11 +431,11 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
 **图5** **日志效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/R8eVPlqySmmiHfX4W88dEA/zh-cn_image_0000002810425814.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=65EAC9A4584DDD2A938A5C090F5D24266C0507EFC425B3762E18AD36669C2404)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/6f9IvNyDQOSvs7GGBUSyCQ/en-us_image_0000003600081460.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=49F609A3B3DC0007E4D00D9DB69D2EDC16526459A7A54A11F48CD168D89B6E25)
 
 **图6** **中间件执行流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/pLDwM_jvRGK1T39Fz_cNag/zh-cn_image_0000002810585800.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE50CF8CF1C83B08FC98833B74F4C53A85B009B4731370DB3B09729C6ABD2508)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/IXU683nNTdy-HMTHc87iVQ/en-us_image_0000003600141407.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A818534DFA6599CA1A4BD0D39076DEF57233E56CC7C3B868B21E345821871C8)
 
 ### 开发步骤
 
@@ -473,7 +473,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
      StateStore.createStore(TODO_LIST_STORE_ID, new TodoStoreModel(), todoReducer, [logMiddleware]);
    ```
 
-在Store中注册LogMiddleware后，所有状态更新逻辑执行前都会触发LogMiddleware的beforeAction 逻辑打印日志，状态更新逻辑执行后也会触发afterAction 逻辑打印日志。
+在Store中注册LogMiddleware后，所有状态更新逻辑执行前都会触发LogMiddleware的beforeAction逻辑打印日志，状态更新逻辑执行后也会触发afterAction逻辑打印日志。
 
 ## 示例代码
 

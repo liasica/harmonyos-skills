@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-cross-end-
 title: 跨端迁移
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 跨端迁移
 category: best-practices
-scraped_at: 2026-11-14T08:54:02+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-29T10:56:45+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:6e35a8bc30ee3f24a2d38c79d4a193b050761601d17280010d5895428dabffb7
 ---
 

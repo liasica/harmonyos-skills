@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-matext-gui
 title: 三折叠应用开发
 breadcrumb: 最佳实践 > 多设备体验进阶 > 手机 > 三折叠应用开发
 category: best-practices
-scraped_at: 2026-12-19T07:35:30+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:4b941db4e745e61da7c57a51f4f22c4712ae858195db72e3a3a9c776087885fa
+scraped_at: 2026-12-29T10:56:51+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:0d378efda1b521a2dfecae6ce0492f26415b306d9b69040902efc2364e6b667f
 ---
 
 ## 概述
@@ -70,39 +70,39 @@ content_hash: sha256:4b941db4e745e61da7c57a51f4f22c4712ae858195db72e3a3a9c776087
 | 产品名称 | 设备形态 | 相机硬件信息 | 相机硬件信息 | 示意图 |
 | --- | --- | --- | --- | --- |
 | Mate XTs | 单屏态（F）(竖向) | 后置相机安装镜头角度 | 90度 |  |
-| Mate XTs | 单屏态（F）(竖向) | 后置相机安装镜头角度 | 90度 |  |
+| Mate XTs | 单屏态（F）(竖向) | 后置相机预览流旋转角度 | 90度 |  |
 | Mate XTs | 单屏态（F）(竖向) | 前置相机安装镜头角度 | 270度 |  |
-| Mate XTs | 单屏态（F）(竖向) | 前置相机安装镜头角度 | 270度 |  |
+| Mate XTs | 单屏态（F）(竖向) | 前置相机预览流旋转角度 | 270度 |  |
 | Mate XTs | 双屏态（M）(竖向) | 后置相机安装镜头角度 | 90度 |  |
-| Mate XTs | 双屏态（M）(竖向) | 后置相机安装镜头角度 | 90度 |  |
+| Mate XTs | 双屏态（M）(竖向) | 后置相机预览流旋转角度 | 90度 |  |
 | Mate XTs | 双屏态（M）(竖向) | 前置相机安装镜头角度 | 270度 |  |
-| Mate XTs | 双屏态（M）(竖向) | 前置相机安装镜头角度 | 270度 |  |
+| Mate XTs | 双屏态（M）(竖向) | 前置相机预览流旋转角度 | 270度 |  |
 | Mate XTs | 三屏态（G）(横向) | 后置相机安装镜头角度 | 90度 |  |
-| Mate XTs | 三屏态（G）(横向) | 后置相机安装镜头角度 | 90度 |  |
+| Mate XTs | 三屏态（G）(横向) | 后置相机预览流旋转角度 | 90度 |  |
 | Mate XTs | 三屏态（G）(横向) | 前置相机安装镜头角度 | 270度 |  |
-| Mate XTs | 三屏态（G）(横向) | 前置相机安装镜头角度 | 270度 |  |
+| Mate XTs | 三屏态（G）(横向) | 前置相机预览流旋转角度 | 270度 |  |
 | Mate XT 2 | 单屏态（F）(竖向) | 后置相机安装镜头角度 | 90度 |  |
-| Mate XT 2 | 单屏态（F）(竖向) | 后置相机安装镜头角度 | 90度 |  |
+| Mate XT 2 | 单屏态（F）(竖向) | 后置相机预览流旋转角度 | 90度 |  |
 | Mate XT 2 | 单屏态（F）(竖向) | 前置相机安装镜头角度 | 270度 |  |
-| Mate XT 2 | 单屏态（F）(竖向) | 前置相机安装镜头角度 | 270度 |  |
+| Mate XT 2 | 单屏态（F）(竖向) | 前置相机预览流旋转角度 | 270度 |  |
 | Mate XT 2 | 单屏态（N）(竖向) | 后置相机安装镜头角度 | 90度 |  |
-| Mate XT 2 | 单屏态（N）(竖向) | 后置相机安装镜头角度 | 90度 |  |
+| Mate XT 2 | 单屏态（N）(竖向) | 后置相机预览流旋转角度 | 90度 |  |
 | Mate XT 2 | 单屏态（N）(竖向) | 前置相机安装镜头角度 | 270度 |  |
-| Mate XT 2 | 单屏态（N）(竖向) | 前置相机安装镜头角度 | 270度 |  |
+| Mate XT 2 | 单屏态（N）(竖向) | 前置相机预览流旋转角度 | 270度 |  |
 | Mate XT 2 | 双屏态（LM）(竖向) | 后置相机安装镜头角度 | 90度 |  |
-| Mate XT 2 | 双屏态（LM）(竖向) | 后置相机安装镜头角度 | 90度 |  |
+| Mate XT 2 | 双屏态（LM）(竖向) | 后置相机预览流旋转角度 | 90度 |  |
 | Mate XT 2 | 双屏态（LM）(竖向) | 前置相机安装镜头角度 | 270度 |  |
-| Mate XT 2 | 双屏态（LM）(竖向) | 前置相机安装镜头角度 | 270度 |  |
+| Mate XT 2 | 双屏态（LM）(竖向) | 前置相机预览流旋转角度 | 270度 |  |
 | Mate XT 2 | 双屏态（RM）(竖向) | 后置相机安装镜头角度 | 90度 |  |
-| Mate XT 2 | 双屏态（RM）(竖向) | 后置相机安装镜头角度 | 90度 |  |
+| Mate XT 2 | 双屏态（RM）(竖向) | 后置相机预览流旋转角度 | 90度 |  |
 | Mate XT 2 | 双屏态（RM）(竖向) | 前置相机安装镜头角度 | 270度 |  |
-| Mate XT 2 | 双屏态（RM）(竖向) | 前置相机安装镜头角度 | 270度 |  |
+| Mate XT 2 | 双屏态（RM）(竖向) | 前置相机预览流旋转角度 | 270度 |  |
 | Mate XT 2 | 三屏态（G）(横向） | 后置相机安装镜头角度 | 90度 |  |
-| Mate XT 2 | 三屏态（G）(横向） | 后置相机安装镜头角度 | 90度 |  |
+| Mate XT 2 | 三屏态（G）(横向） | 后置相机预览流旋转角度 | 90度 |  |
 | Mate XT 2 | 三屏态（G）(横向） | 前置相机安装镜头角度 | 270度 |  |
-| Mate XT 2 | 三屏态（G）(横向） | 前置相机安装镜头角度 | 270度 |  |
+| Mate XT 2 | 三屏态（G）(横向） | 前置相机预览流旋转角度 | 270度 |  |
 
-相机预览流旋转角度=(镜头安装角度+屏幕旋转角度)%360，在设备状态改变后（如横竖屏旋转）需要重置相机预览流，更多相机硬件差异和开发详情可参考[相机硬件差异](bpta-multi-device-camera.md)。
+相机预览流旋转角度=（镜头安装角度+屏幕旋转角度）%360，在设备状态改变后（如横竖屏旋转）需要重置相机预览流，更多相机硬件差异和开发详情可参考[相机硬件差异](bpta-multi-device-camera.md)。
 
 **说明** 
 
@@ -137,27 +137,27 @@ Mate XTs的双屏态（M态）及Mate XT 2的RM态下，前置相机功能可用
 
 三折叠的双屏态和三屏态拥有更宽广的显示视野，信息承载量更大，用户可操作范围也更广。为进一步提升双屏态和三屏态下的使用体验，建议适配系统全新交互能力，通过接入智感握姿、跟手弹窗和跟手半模态等新特性，让用户操作更快捷、高效。
 
-1. **智感握姿**：系统提供感知用户当前握持手信息的能力，应用可依据获取的手部信息，自适应调整核心交互组件的显示位置，有效提升用户单手操作便捷性。
+1. **智感握姿**：系统提供感知用户当前握持手信息的能力，应用可依据获取的手部信息，适应性调整核心交互组件的显示位置，有效提升用户单手操作便捷性。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/WpzjxWcwRim6AxYnXrR3YA/zh-cn_image_0000002810491140.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0D9FCAE6E81AA35D1023029483F2B368D0C735A9912391FC1C63CFF5771A9C8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/j8d18M8IQg-ab7YbOGzYSQ/en-us_image_0000003600141765.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E1E9C6738C8926A4D385FBE6063A8CA9F31B32C4879E02B2DC399AE0704D957)
 
    通过订阅握持手状态变化感知事件[motion.on('holdingHandChanged')](../harmonyos-references/js-apis-awareness-motion.md#motiononholdinghandchanged-20)，获取到握持手信息后，更改组件的显示位置。
 2. **跟手弹框**：为了减少用户操作路径过长的情况，在双屏态和三屏态可通过跟手弹窗进行展示，弹出框的弹出位置离手更近，以便用户能够快速操作。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/QPTntaMpTUagmsm_RA1hFA/zh-cn_image_0000002838651063.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=306CC2A7DF7E5C45851AB124E19D9749F141C10EBF7563B5B5F1AEFC9A57DA1F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/8uegllNbTuGCk9CnaPbDJg/en-us_image_0000003600201307.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FEE5B5D541AA3F4A34604A670BC18953293637AC96BA26632A4F2286A74C68C)
 
    构建UI布局时，可通过条件表达式判断：当横向断点为sm时，使用普通居中弹框；否则，使用跟手弹框[PopoverDialog](../harmonyos-references/ohos-arkui-advanced-dialog.md#popoverdialog14)，提升大屏设备的操作效率。
 3. **跟手半模态**：在单屏态，半模态窗口通常从屏幕底部弹出；在双屏态，建议窗口居中显示；而在三屏态，可以考虑跟手半模态窗口或者居中半模态窗口显示，具体根据业务需要选择。
 
-   使用[bindSheet](../harmonyos-references/ts-universal-attributes-sheet-transition.md#bindsheet)绑定半模态转场时，设置半模态属性preferType为[SheetType](../harmonyos-references/ts-universal-attributes-sheet-transition.md#sheettype11枚举说明).POPUP。设置该属性后，窗口宽度小于600vp的设备将默认显示底部弹窗，其他设备则自动适配为跟手弹窗。
+   使用[bindSheet](../harmonyos-references/ts-universal-attributes-sheet-transition.md#bindsheet)绑定半模态转场时，设置半模态属性preferType为[SheetType枚举说明](../harmonyos-references/ts-universal-attributes-sheet-transition.md#sheettype11枚举说明).POPUP。设置该属性后，窗口宽度小于600vp的设备将默认显示底部弹窗，其他设备则自动适配为跟手弹窗。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/x2q0KZtPQMK7gvD2kO0r4g/zh-cn_image_0000002838771075.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FE4096D2FB6265115F5571A20F7992900E3EFDDD5EBDED12980033954ECCAB9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/kw2nWfRzSyGiQAFt6jiCZQ/en-us_image_0000003600081819.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DCFF2D7BFFE3206A49A91D82AFE18A8B4D6ABE25850880F7DE4E2DFB01BE00C)
 
 ### 悬停态适配
 
 Mate XT系列在双屏态下可切换至悬停态。悬停态支持设备平稳放置于桌面，实现免手持体验，常用于视频通话、视频播放、拍照、听歌等不需要频繁交互的场景。这种状态下，应用需要对中间折痕区域进行避让，并对上下两个界面进行悬停态布局适配。悬停态的实现方案可参考[折叠屏悬停态](bpta-folded-hover.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/ogvmri8oTRieQhzr3gc2Hw/zh-cn_image_0000002810651144.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F86AE5C133AE0217785786E6D85FDC13F5FAEA96E91CEBBE513FCF8B09424BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/PA47V_E0QMms1qPxIla30w/en-us_image_0000003600141766.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6BFB7D398C6825EAFF03F41490373E81ACE64F697721A90B4DFDD719B28F9CA)
 
 **说明** 
 
@@ -171,21 +171,21 @@ Mate XT系列在双屏态下可切换至悬停态。悬停态支持设备平稳�
 
 三折叠设备具备单屏、双屏、三屏三种形态，借助[HdsTabs (底部页签)](../harmonyos-references/ui-design-hdstabs.md)组件的[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性实现悬浮导航栏，可适配各类形态切换场景，充分释放屏幕可视区域；通过悬浮材质参数[SystemMaterialParams](../harmonyos-references/ui-design-hdstabs.md#systemmaterialparams)配置透明磨砂材质效果，提升界面通透感，适配沉浸式浏览体验。搭配[HdsTabsMiniBar](../harmonyos-references/ui-design-hdstabs.md#hdstabsminibar)可扩展迷你标签栏，拓展多维度快捷入口，适配双屏态和三屏态的分区操作，同时保障单屏、双屏、三屏形态下交互逻辑统一，降低用户切换成本，有效提升操作效率与使用体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/bBUYIS3jRO-pr6KeH5OZZg/zh-cn_image_0000002810491142.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BA8294115DB296939B1149A28A1C0293549C2313D9F09ACF6F570221B618F75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/3g2oP18lTBGsRAGJiexYCQ/en-us_image_0000003600201308.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE6A5E9EA18F8A858D69F89CF9F8ED5EE99E09343014DB594DC7DB70B81F9928)
 
-### 视频自适应沉浸
+### 视频适应性沉浸
 
-三折叠设备具备单屏、双屏、三屏三种形态，为避免视频播放画面在形态切换时出现拉伸、裁剪、显示比例错乱等问题，可采用自适应沉浸全屏播放方案，精简界面元素、减少视觉干扰，让用户聚焦视频画面，充分利用大屏开阔视野，有效提升观看体验。具体实现方案，可参考[视频适配不同尺寸屏幕](bpta-multi-device-screen-diff.md#视频适配不同尺寸屏幕)章节。
+三折叠设备具备单屏、双屏、三屏三种形态，为避免视频播放画面在形态切换时出现拉伸、裁剪、显示比例错乱等问题，可采用适应性沉浸全屏播放方案，精简界面元素、减少视觉干扰，让用户聚焦视频画面，充分利用大屏开阔视野，有效提升观看体验。具体实现方案，可参考[视频适配不同尺寸屏幕](bpta-multi-device-screen-diff.md#视频适配不同尺寸屏幕)章节。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/qe7YvxZ6QwyQ7p1BmGUhdQ/zh-cn_image_0000002838651065.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA8EEE43350225637A04BECDB9B719B76A59CFBCA2D67B03373642E27849D362)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/s4Z0QMkrR9a4gcaUjWzLhw/en-us_image_0000003600081820.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAEADCFD85EC43FC7E234BE26D65851317077B5FF2B18CF89E954FECC91E2013)
 
 ### 手写笔适配
 
 三折叠的交互方式主要为触控屏，常见的操作有点击、双击、长按、拖拽等，应用可根据这些操作进行功能适配，详情可参考[多设备交互](bpta-multi-interaction.md)。
 
-Mate XTs及Mate XT 2产品搭载手写笔，支持无感连接与低延迟传输，开盒即用，适用于全局批注、提笔速记及按键遥控等功能场景，实现流畅自然的书写与交互体验。系统提供的[Pen Kit](../harmonyos-guides/pen-introduction.md)能力，可助力开发者灵活接入手写套件、全局取色、一笔成形等接口，提升书写交互的扩展性与创作效率。
+Mate XTs及Mate XT 2产品搭载手写笔，支持无感连接与低延迟传输，开盒即用，适用于全局批注、提笔速记及按键遥控等功能场景，实现流畅自然的书写与交互体验。系统提供的[Pen Kit简介](../harmonyos-guides/pen-introduction.md)能力，可助力开发者灵活接入手写套件、全局取色、一笔成形等接口，提升书写交互的扩展性与创作效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/gxWBfRA1QU2yLh7msqfU7A/zh-cn_image_0000002838771077.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ADC7AA114B7A14BC146D72F0AC99F20C3BACD1BF57A873324797F127BE1388B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/OOmscky5Sumxgq4SXrk97Q/en-us_image_0000003600141767.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF55B1AF697D3B0E323331E6ABDC78C1CB790696FE302239C892D47F4B02ABF5)
 
 ### 键鼠适配
 
@@ -210,7 +210,7 @@ Mate XTs及Mate XT 2产品搭载手写笔，支持无感连接与低延迟传输
 
 [全景多窗](../harmonyos-guides/multi-window-intro.md#全景多窗)旨在帮助用户高效处理多个任务。通过全景多窗，用户可以突破物理屏幕局限，在同一屏幕内并行运行多款应用，实现应用间快捷切换，提升操作效率。以Mate XTs产品为例，该产品三屏态横屏状态下拥有更大的显示视野，具备更强的信息展示与内容承载能力。可依托全景多窗能力，充分利用大屏空间优势，最高支持三个窗口同屏并行运行，助力用户一边浏览资讯、一边编辑内容、一边沟通办公，多任务同步处理、互不冲突，实现办公、娱乐、日常操作一站式协同。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/XC2R7U9aSMaTqY3wi4_Bhw/zh-cn_image_0000002810651146.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=3175802C6BECB16C24B4C35FD34EA0B6929595533FE838610B4D39C5EBE5E0C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/dUZurHdTSrG0JLaxDfLDyw/en-us_image_0000003600201309.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E1860801057D352FAE8B0E7D40C22847CAF89303BAD591DD6A6F835E424DE20)
 
 ## 设备常见适配问题
 
@@ -229,7 +229,7 @@ Mate XTs及Mate XT 2产品搭载手写笔，支持无感连接与低延迟传输
 三折叠不同折叠状态下展示的页面布局，统一使用一多横向断点进行判断。下列方式不推荐作为判断UX布局的条件：
 
 1. deviceInfo.deviceType：通过设备类型区分UX布局，会导致同一种UX布局无法实现一次开发、多设备适配。
-2. display.isFoldable、display.getFoldStatus、display.getFoldDisplayMode等折叠状态接口：该类接口无法区分双折叠、小折叠、阔折叠与三折叠设备，扩展性较差。多数折叠屏开合过程中出现的布局异常，均是直接以折叠状态、折叠显示模式作为布局判断条件所致；不同折叠屏即便处于同一折叠状态，屏幕实际属性差异较大，若共用一套布局易引发显示问题。
+2. display.isFoldable()、display.getFoldStatus()、display.getFoldDisplayMode()等折叠状态接口：该类接口无法区分双折叠、小折叠、阔折叠与三折叠设备，扩展性较差。多数折叠屏开合过程中出现的布局异常，均是直接以折叠状态、折叠显示模式作为布局判断条件所致；不同折叠屏即便处于同一折叠状态，屏幕实际属性差异较大，若共用一套布局易引发显示问题。
 
 **展开态应用启动页面未铺满屏幕，出现异常布局**
 
@@ -237,7 +237,7 @@ Mate XTs及Mate XT 2产品搭载手写笔，支持无感连接与低延迟传输
 
 可能原因：应用未配置增强启动页。
 
-解决方案：应用需要[配置增强启动页](../harmonyos-guides/launch-page-config.md#配置增强启动页)，配置后启动页面中的背景、图片和图标等资源能根据窗口大小自适应填充，保证启动页面在不同设备形态上正常显示，配置中各标签的说明可参考[startWindow标签](../harmonyos-guides/module-configuration-file.md#startwindow标签)。
+解决方案：应用需要[配置增强启动页](../harmonyos-guides/launch-page-config.md#配置增强启动页)，配置后启动页面中的背景、图片和图标等资源能根据窗口大小适应性填充，保证启动页面在不同设备形态上正常显示，配置中各标签的说明可参考[startWindow标签](../harmonyos-guides/module-configuration-file.md#startwindow标签)。
 
 ### 异常旋转
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-lazyforeac
 title: 懒加载优化性能
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 界面渲染性能优化 > 懒加载优化性能
 category: best-practices
-scraped_at: 2026-12-19T07:35:34+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:9dd5728f8077d0453f6c22402db0962b78ff8b8942dde4a41986b784f0566114
+scraped_at: 2026-12-29T10:56:54+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:c98cd444807f34174642ae5f8abfab9af82a71a713503b5aef9f85ee515a1f16
 ---
 
 ## 概述
@@ -30,7 +30,7 @@ content_hash: sha256:9dd5728f8077d0453f6c22402db0962b78ff8b8942dde4a41986b784f05
 
   **图1** ForEach渲染过程示意图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/zegoPFDHTmuQ1-pSMOURzw/zh-cn_image_0000002810551462.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BF629A17A84B8875AF6109F2B64CED6F013B011F1780A222B8166F7C83E1D4A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/YXsYS2vXS8e2vH5eXPuHqg/en-us_image_0000003600082088.png?HW-CC-KV=V1&HW-CC-Date=20261229T025654Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5F0844EE0767541D69C4A69FCAF0A6CA2AC70DE61221B28BE9F61B969DE5F43)
 
   如果列表数据较少，数据一次性全量加载不是性能瓶颈时，可以直接使用ForEach；但是当数据量大、组件结构复杂的情况下ForEach会出现性能瓶颈。这是因为要一次性加载所有的列表数据，创建所有组件节点并完成组件树的构建，在数据量大时会非常耗时，从而导致页面启动时间过长。另外，屏幕可视区外的组件虽然不会显示在屏幕上，但是仍然会占用内存。在系统处于高负载的情况下，更容易出现性能问题，极限情况下甚至会导致应用异常退出。
 * 数据懒加载
@@ -39,13 +39,13 @@ content_hash: sha256:9dd5728f8077d0453f6c22402db0962b78ff8b8942dde4a41986b784f05
 
   1. LazyForEach会根据屏幕可视区能够容纳显示的组件数量，按需加载数据。
   2. 根据加载的数据量创建组件，挂载在组件树上，构建出一棵短小的组件树。即，屏幕可以展示多少列表项组件，就按需创建多少个ListItem组件节点挂载在List组件树根节点上。
-  3. 屏幕可视区只展示部分组件。当可视区外的组件需要在屏幕内显示时，需要从头完成数据加载、组件创建、挂载组件树这一过程，直至渲染到屏幕上。
+  3. 屏幕可视区只展示部分组件。当可视区外的组件需要在屏幕内显示时，需要重新完成数据加载、组件创建、挂载组件树这一过程，直至渲染到屏幕上。
 
   其数据加载、组件树挂载、页面渲染的示意图如下所示：
 
   **图2** LazyForEach渲染过程示意图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/Dk12q4apSwSaC6TrObSV0g/zh-cn_image_0000002838551385.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=83AF5862A34117274413DFB4465CF294FC0ED2B547E91C0A04AE61A24395C083)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/iIWrvqyVTeWtasQHemalPQ/en-us_image_0000003600142035.png?HW-CC-KV=V1&HW-CC-Date=20261229T025654Z&HW-CC-Expire=31536000000&HW-CC-Sign=68C27A4B6A3C2853394A30307093CC9F14E7C76E8077B32BDAF132F81E99ED44)
 
 LazyForEach实现了按需加载，针对列表数据量大、列表组件复杂的场景，减少了页面首次启动时一次性加载数据的时间消耗，减少了内存峰值。不过在长列表滑动的过程中，因为需要根据用户的滑动行为不断地加载新的内容，这需要进行额外的数据请求和处理，会增加滑动时的计算量，从而对性能产生一定的影响。然而，合理使用LazyForEach的按需加载能力，通过在滑动停止或达到某个阈值时才进行加载，可以减少不必要的计算和请求，从而提高性能，给用户带来更好的体验。总之，在实现按需加载的场景中，需要综合考虑性能和用户体验的平衡，合理地优化加载逻辑和渲染方式，以提升整体的性能表现。
 
@@ -165,7 +165,7 @@ List() {
    ```
 2. 通过Profiler调优工具抓取Trace，可以判断子组件创建的次数。如下图所示，在该帧中出现大量的BuildLazyItem切片，每一次BuildLazyItem对应一次子组件的创建，对比数量可知LazyForEach按需加载失效。关于调优的内容可参考[性能分析](bpta-optimization-tool-practice.md)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/7osbXcrYRQ6bE6N7wdN1ag/zh-cn_image_0000002810391456.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=E396D935C5BFBC77CABEB879822A561EE57646129F8B8CEC570CF59C4EDF48E8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/HzomE8eDTW-4ELY32Aqnzw/en-us_image_0000003600201577.png?HW-CC-KV=V1&HW-CC-Date=20261229T025654Z&HW-CC-Expire=31536000000&HW-CC-Sign=48EC2FA93DA73AF86BC8643B3102DB31086316536452807B2A05382019A8566C)
 3. 通过HiDumper查看组件信息，判断组件的渲染情况。关于HiDumper的内容可参考[hidumper](../harmonyos-guides/hidumper.md)。
 
 ### 混合布局中懒加载失效场景

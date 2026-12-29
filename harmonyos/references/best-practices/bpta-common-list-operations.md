@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-common-lis
 title: 常见列表操作
 breadcrumb: 最佳实践 > 布局与弹窗 > 常见列表操作
 category: best-practices
-scraped_at: 2026-12-19T07:35:24+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:bd7573fb96c90267ea99d28911cae241b52bfabd60a34ef5aa3921b2a84ca72f
+scraped_at: 2026-12-29T10:56:48+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:da8a3c0db56c5e7ededd19b5f82b799f454701ed64889e5ee14799614b289a26
 ---
 
 ## 概述
@@ -105,11 +105,11 @@ scroller.currentOffset()偏移量是相对于组件最顶端的偏移量，并�
 
 嵌套滚动是指多个滚动容器相互嵌套，并能协同工作的滚动机制。例如：在移动端应用中，一个页面整体可以垂直滚动，而其中某个子组件（如Tab内容、评论区、图片列表）也支持独立滚动。根据滚动对象的不同，嵌套滚动主要分为Scroll组件嵌套List组件、Web组件嵌套List组件、List组件嵌套List组件等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/_alCZvvmQN21IfSRVTQWow/zh-cn_image_0000002810585812.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=82C14EDB76F9D9465D89152A428633F154FC5D46969DAF379C10F4A902871251)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/58aOPhiMQQqwRoaEkqCiow/en-us_image_0000003600141400.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=730A20722FBC5E83325FA2A3724D97AF8BD0EF97B0FF6FC857163C62C4F2FDCE)
 
-* List组件与Scroll组件的嵌套滚动：[示例2（嵌套滚动实现方式一）](../harmonyos-references/ts-container-scroll.md#示例2嵌套滚动实现方式一)
-* Web组件与List组件嵌套：[Web组件嵌套滚动](../doccenter-capabilities/web-nested-scrolling.md)
-* List组件与List组件嵌套滚动：[双层嵌套List中LazyForEach如何正常生效](bpta-common-list-operations.md#双层嵌套List中LazyForEach如何正常生效)
+* List组件与Scroll组件的嵌套滚动：[示例2（嵌套滚动实现方式一）](../harmonyos-references/ts-container-scroll.md#示例2嵌套滚动实现方式一)。
+* Web组件与List组件嵌套：[Web组件嵌套滚动](../doccenter-capabilities/web-nested-scrolling.md)。
+* List组件与List组件嵌套滚动：[双层嵌套List中LazyForEach如何正常生效](bpta-common-list-operations.md#双层嵌套list中lazyforeach如何正常生效)。
 
 **说明** 
 
@@ -149,11 +149,11 @@ scroller.currentOffset()偏移量是相对于组件最顶端的偏移量，并�
 
 当List组件内容大小小于组件自身时，默认不开启滚动效果，可以设置[edgeEffect](../harmonyos-references/ts-container-scrollable-common.md#edgeeffect11)(EdgeEffect.Spring, { alwaysEnabled: true })开启滚动效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/E5earF-qQTCAfGf0rhWYzg/zh-cn_image_0000002838585733.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0F8263D10D75BCFC8CD6AD5F4CE71AB72623837E293EA79D88B36E1C154C2FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/TCFYWqLUQTyaXWF7uj4OhQ/en-us_image_0000003600199942.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=9657E998E8BD6B83A69A0587362DEF00577BEF44194A164ABCC5AFAE4798C470)
 
 **滚动过程中禁用滚动：** 可以通过enabled(false)关闭滚动使能，但是如果是惯性滚动触发的，List仍然能依靠惯性滚动一段距离。如果想要实现禁用滚动及惯性滚动，可使用以下2种方式：
 
-* 设置[enableScrollInteraction(false)](../harmonyos-references/ts-container-list.md#enablescrollinteraction10)来禁用List滚动。
+* 设置[enableScrollInteraction](../harmonyos-references/ts-container-list.md#enablescrollinteraction10)属性为false来禁用List滚动。
 * 在列表开始滚动时触发[onScrollFrameBegin](../harmonyos-references/ts-container-list.md#onscrollframebegin9)事件，事件参数传入即将发生的滚动量，在事件处理函数中根据应用场景计算实际需要的滚动量，并将其作为事件处理函数的返回值返回，列表将按照返回值的实际滚动量进行滚动，例如，可以将返回值设置为0，则表示不滚动。
 
   ```typescript
@@ -180,7 +180,7 @@ scroller.currentOffset()偏移量是相对于组件最顶端的偏移量，并�
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/1VBdbhFrTDKsnXC_QNliVQ/zh-cn_image_0000002838705747.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B52D59453FBA026E949568B755E57264A199790F35062FA79A341E3BA9952E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/3CAx_GTuQxW1L0k7Jai5Ag/en-us_image_0000003600081454.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=2593CE6E085D368CE45AC12E65A7371DE0244BA9B0455DFD28BF50A3C5EAFB3C)
 
 ## 列表排版
 
@@ -194,7 +194,7 @@ scroller.currentOffset()偏移量是相对于组件最顶端的偏移量，并�
 
 **列表底部留白：** 可以通过[contentEndOffset](../harmonyos-references/ts-container-list.md#contentendoffset11)设置内容区末尾偏移量。列表滚动到末尾位置时，列表内容与列表显示区域边界保留指定距离。
 
-**列表吸顶：** List组件的sticky属性配合ListItemGroup组件使用，用于设置ListItemGroup中的头部组件是否呈现吸顶效果或者尾部组件是否呈现吸底效果。通过给List组件设置sticky属性为StickyStyle.Header，即可实现列表的粘性标题效果。如果需要支持吸底效果，可以通过footer参数初始化ListItemGroup的底部组件，并将sticky属性设置为StickyStyle.Footer。具体请参见：[添加粘性标题](../harmonyos-guides/arkts-layout-development-create-list.md#添加粘性标题)
+**列表吸顶：** List组件的sticky属性配合ListItemGroup组件使用，用于设置ListItemGroup中的头部组件是否呈现吸顶效果或者尾部组件是否呈现吸底效果。通过给List组件设置sticky属性为StickyStyle.Header，即可实现列表的粘性标题效果。如果需要支持吸底效果，可以通过footer参数初始化ListItemGroup的底部组件，并将sticky属性设置为StickyStyle.Footer。具体请参见：[添加粘性标题](../harmonyos-guides/arkts-layout-development-create-list.md#添加粘性标题)。
 
 **边缘模糊效果：** 例如实现List上下渐隐效果，可以在List组件上添加overlay浮层，通过linearGradient属性给overlay叠加模糊渐变效果实现。
 
@@ -229,9 +229,9 @@ build() {
     .overlay(this.overlayBuilder())
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/dhbuEHN7Svq_byPqC32McQ/zh-cn_image_0000002810425828.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E53B9EE83533DCE3E5027919082254A4CEDE82A7580B684B2A99E541FAE0DCE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/uUIoIT4ISKKcJ6fCKGnilw/en-us_image_0000003600141401.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=682A74D357295B795F77E9CA2ACB4EA6442FBB9ACBDB630093A87807A9B4B47E "Click to enlarge")
 
-**折叠展开：** 列表项的折叠与展开用途广泛，常用于信息清单的展示、填写等应用场景。通过改变ListItem的状态，来控制每个列表项是否展开，并通过animation和animateTo来实现展开与折叠过程中的动效效果。具体请参见： **[折叠与展开](../harmonyos-guides/arkts-layout-development-create-list.md#折叠与展开)**
+**折叠展开：** 列表项的折叠与展开用途广泛，常用于信息清单的展示、填写等应用场景。通过改变ListItem的状态，来控制每个列表项是否展开，并通过animation和animateTo来实现展开与折叠过程中的动效效果。具体请参见： **[折叠与展开](../harmonyos-guides/arkts-layout-development-create-list.md#折叠与展开)**。
 
 ## 列表数据更新
 
@@ -335,7 +335,7 @@ Column() {
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/AW_2DwbNScmeWle-jE6TVQ/zh-cn_image_0000002810585814.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=035C41FFDA14EACED158DDF38DFFC5B69319F5C3DE7BFF76BED038F2FE959A11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/ErB2LjXEQuyrDCeQGlN9OA/en-us_image_0000003600199943.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F7527EF23BA50E1C0BDAB908F0834D1FE7F4A4C8D50F05E8E164FE38A304090)
 
 **局部数据刷新：** 通过直接修改单一ListItem的数据源即可实现。
 
@@ -388,7 +388,7 @@ List({ space: 3 }) {
 .maintainVisibleContentPosition(true)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/wIMFhclrSxW5X-J8wMnqiQ/zh-cn_image_0000002838585735.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9E460C58A4044B366686F3F290C06AE58CDCDBA609ED25A7B93D7D535BA7321)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/r-sWnaNDTm-DcEMwnmb3hA/en-us_image_0000003600081455.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=B56E53E793DF1A99A4A66B5C0A703EA5D85694CE7FE2F56E8B56C06BFE3DA024)
 
 **方案二：** 可以给List添加scroller控制器，将列表跳回至原先所在位置this.scroller.scrollToIndex，示例代码如下：
 
@@ -458,13 +458,13 @@ build() {
 * 支持下拉加载历史聊天记录
 * 实时新增并展示最新聊天内容
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/KvmlMKRCT8ioeJ7o1kwlwA/zh-cn_image_0000002838705749.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=4060EBE4CBE27C80413337D9116E236C58BCFEBD28A688BB0B7554E3BFCD13D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/vTqhvrmiRcK2L3NylMm4aw/en-us_image_0000003600141402.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5C9A8B0EEACD0358E32C5219FC6D128343C9280572ABBE03771428A3D4D0E96)
 
 **消息气泡**
 
 在ListItem中使用[Badge](../harmonyos-references/ts-container-badge.md)组件可实现给列表项添加标记功能。Badge是可以附加在单个组件上用于信息标记的容器组件。例如，在消息列表中，若希望在联系人头像右上角添加标记，可在实现消息列表项ListItem的联系人头像时，将头像Image组件作为Badge的子组件。在Badge组件中，count和position参数用于设置需要展示的消息数量和提示点显示位置，还可以通过style参数灵活设置标记的样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/39k96ajcQPe_VRBBhdpHfA/zh-cn_image_0000002810425830.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=506B75601C6F1B95AF07FAA5E88B32F83B8BF26A599C0B15C9AEBF81C7E3D664)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/jyxYs-oWQpWmEEJqJAlHmA/en-us_image_0000003600199944.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=4205A016355D8378D3E1961735B934C5408EF132CFBE85DFD19360EE48C4C0EA "Click to enlarge")
 
 **实现方案**
 
@@ -493,7 +493,7 @@ if (item.isNewMessage) {
 
 **左滑删除/置顶**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/--9u7euUSTWw1t3dxKS6lQ/zh-cn_image_0000002810585816.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2542397C9EBB8406FF903914C410FA8FDC87E17401D612DE97F3FD9478C0368)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/8wjuz81EQby5ueM5WpRYUw/en-us_image_0000003600081456.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=C40F986F1C9804E255BFB89C597FCFACD777607E710B4180AA4C6F7E970384ED)
 
 **实现方案**
 
@@ -548,7 +548,7 @@ itemEnd(item: Item, index: number) {
 
 **滚动后跳转到指定位置**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/8axL1DVNRYyAKYJvB3nqZg/zh-cn_image_0000002838585737.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAAC9ECC9DA2581172C0E3B46D4A6221B365E7C810B4AC1346694424F734F042)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/fkSeT5RuR8i2VP0lfXnh7g/en-us_image_0000003600141403.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=70FD12FE3DC97AC77F157D0067D5D2B24290948C450F28B4E8FAC9284B46743B)
 
 **实现方案**
 
@@ -581,7 +581,7 @@ if (this.isFlag) {
 
 **消息列表拖拽排序**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/lr2uskYqRSeUemzuzQe8gQ/zh-cn_image_0000002838705751.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=C38B138B884800E79671C1947F0A1B17BF93268A63F0134351B360D0DD75B395)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/PgSha5YDQbqxbauK4qc56w/en-us_image_0000003600199945.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB55C5214D289E55B362159152D38CEA7088381B9F6B0BE4ACBCFEAF9C49C43A)
 
 **实现方案**
 
@@ -669,7 +669,7 @@ if (this.isFlag) {
 
 **初始化显示到底部**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/kbvtEUROTEWf5K9DmyKYTw/zh-cn_image_0000002810425832.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC1C83430BCFB9DF207DFD557FEB4C523AC732788CBE189F6BA851CB638A82BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/V9lsKXejSkSbCwhR2uS1nQ/en-us_image_0000003600081457.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F3E3C9BC93C5A040D7D12BF60D8AB6EF70DBCF0523FB602533E474727D09629)
 
 **实现方案**
 
@@ -735,7 +735,7 @@ List({ space: 10, scroller: this.scroller, initialIndex: this.itemInfo.message.l
 
 **下拉加载更多聊天记录**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/FI4JFcFlSbKH3y_i9-8h0w/zh-cn_image_0000002810585818.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEF9B053A21DE6C5CCC3F55F489B4C6300A8A3D5BE61CEABDE0373FF6ABBBE66)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/k9Q-zavvTg6dlWLTSlmwWQ/en-us_image_0000003600141404.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD63A86D3862EFC73FB02B7C7591AE264B4372827FDA824F0062652CDEC59590)
 
 **实现方案**
 
@@ -817,7 +817,7 @@ Refresh({ refreshing: $$this.isRefreshing }) {
 
 **新增聊天记录**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/VINn46iiSCqRJytwW7SeNg/zh-cn_image_0000002838585739.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=959165B828D6F761C9E3389E820C0831DAFDA147158F0AFB0A7F8E3A2C9C1AD6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/qdheVKJJSbeNt0LaW_YtqQ/en-us_image_0000003600199946.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3972F5D62B3AF15F6C528DBC95E1E957F50C2D7AE24580B326AE34694B7E8F6)
 
 **实现方案**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-fo
 title: 基于AVPlayer播放格式化音频（C++）
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频播放系列开发实践 > 基于AVPlayer播放格式化音频（C++）
 category: best-practices
-scraped_at: 2026-12-19T07:35:25+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:e88baf82b9708ebc2bcf00c5dcdca6b1b5af853a568e314c2ec900b74b31fc5d
+scraped_at: 2026-12-29T10:56:49+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:f3462d871d06aacb4abc5e296df098140380d6cbaa4f64e7f362a24f7e9d827a
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ AVPlayer可以用于播放格式化音频，支持WAV、MP3和FLAC等格式的�
 
 本文是音频播放系列文章的第4篇，实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/kbts70nJR7GI8grskS9y5w/zh-cn_image_0000002838605297.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6FD1029B34FC8A75954B3A3B90A3FA81F7FE61C0FDF358FB40DD3934DFF6392) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/TtGBVpbvQ2aYDgBpDwydLg/zh-cn_image_0000002838725303.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8C14A995ED6A3EBD8BE9E1ACDFEF5D365CCEFC70BAC39303403D30857B07AB0) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/DVNNYqvUTNqf6ThhVUUSWg/zh-cn_image_0000002810605380.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=E973680EDA41BD2FF1335915DB04B6CBA93550D6DF599FB8B849FDECDF54F422)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/f5zv6uxPSE2YuDpbrjb31A/en-us_image_0000003600141444.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=37F12D421825ACCDE12B42D530AB21AF59B3E00A111F8AE925FF30DCE75BCEC6) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/cKssY9qWTSePQR41jlPQ5w/en-us_image_0000003600199986.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=332C2FF672140CDC8E38C365D4956E538F8EF66BBD1C6760885A6EB623FBB781) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/yB_Lk9J4So6v2GxKtM_3QA/en-us_image_0000003600199990.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=18C5CFD617C9296DDCAAE7CA71254B34ACDE82F15A75517960A0B2ED86E147D5)
 
 ## 场景分析
 
@@ -36,7 +36,7 @@ AVPlayer可以用于播放格式化音频，支持WAV、MP3和FLAC等格式的�
 
 通过[avplayer.h](../harmonyos-references/capi-avplayer-h.md)中的接口实现核心音频播放控制能力，包括音频资源加载、播放、暂停、停止及退出等操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/qoc19la5RaGcHOXcUjHUsA/zh-cn_image_0000002810445402.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=7777F946FE4EBD586E558EC61B1429650394F8DABBAB78B5B39858DFF377815F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/mRztxiUzR8GinAx7UC21ew/en-us_image_0000003600141445.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=0150213120871D2EF27AE38E2C18A72A2895BF7D622FE77C019A55C7414B429D "Click to enlarge")
 
 ### 实现原理
 
@@ -277,7 +277,7 @@ AVPlayer可以用于播放格式化音频，支持WAV、MP3和FLAC等格式的�
 
 通过点击或拖动进度条精准跳转到指定时间进行播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/PBuY-67CR-m_wh6xZZpxqQ/zh-cn_image_0000002838725303.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=86BA3EF0330C192E1BAB239C7C6DBEE8C2807D5DC55E4B5D3B73918ADCC12303)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/_sl_lzirQcyndGv1FrPjCg/en-us_image_0000003600199986.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=70FF0032897E4A28DD36B50D14B04EA087F3011F55E219257F6846828AC91DE6)
 
 ### 实现原理
 
@@ -308,7 +308,7 @@ void AVPlayer::SeekPlaySong(uint32_t timeStamp) {
 
 通过界面按钮快捷切换音频播放静音状态，实现一键开启或关闭静音。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/fMvtdLwsQ_aA-UgNXjlp_g/zh-cn_image_0000002838605299.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=10365D6DFBB008C27BF45363E5B247965B8D87E1937E2FAEFEE140543AB2E54E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/rFn14r26SHi-6eU-dglBaQ/en-us_image_0000003600199987.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4D9797D7B6C5F6BD5FA5CA8FDC8D2B7DF7781AA2871097D5702ABB02587A79C)
 
 ### 实现原理
 
@@ -341,7 +341,7 @@ void AVPlayer::SetSilentMode(bool isSilentMode) {
 
 点击上一首或下一首或歌单列表中的歌曲进行不同歌曲播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/1PjgEV7FTgSwRlSuu7GKqA/zh-cn_image_0000002838725305.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=73CAB3DE300B77E4989F70389EA7F00B60BF29E23A5A470185C0835B4A27B7F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/AuX4HLztRN2wZPws3h-GFw/en-us_image_0000003600081499.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=9297D6123CC43891CA3A3C3D7DE6095F4D337CFBE2D59B609644C82C0C027036)
 
 ### 实现原理
 
@@ -376,46 +376,46 @@ void AVPlayer::SetSilentMode(bool isSilentMode) {
    ```
 3. 使用[OH\_AVPlayer\_SetFDSource()](../harmonyos-references/capi-avplayer-h.md#oh_avplayer_setfdsource)接口设置播放资源。
 
-```cpp
-void AVPlayer::LoadSongInfo(uint32_t songFd, uint32_t songFileSize, uint32_t songFileOffset) {
-    if (ohAVPlayer == nullptr) {
-        OH_LOG_ERROR(LOG_APP, "The ohAVPlayer is null.");
-        return;
-    }
+   ```cpp
+   void AVPlayer::LoadSongInfo(uint32_t songFd, uint32_t songFileSize, uint32_t songFileOffset) {
+       if (ohAVPlayer == nullptr) {
+           OH_LOG_ERROR(LOG_APP, "The ohAVPlayer is null.");
+           return;
+       }
 
-    AVPlayerState playerState = AV_IDLE;
+       AVPlayerState playerState = AV_IDLE;
 
-    auto ret = OH_AVPlayer_GetState(ohAVPlayer, &playerState);
-    if (ret != AV_ERR_OK) {
-        OH_LOG_ERROR(LOG_APP, "Get player state failed, ret: %{public}d", ret);
-        return;
-    }
+       auto ret = OH_AVPlayer_GetState(ohAVPlayer, &playerState);
+       if (ret != AV_ERR_OK) {
+           OH_LOG_ERROR(LOG_APP, "Get player state failed, ret: %{public}d", ret);
+           return;
+       }
 
-    // When the application loads or plays the first song for the first time, the player does not need to be reset
-    // In addition, the player cannot be reset in idle state, otherwise an error will be reported
-    // When playing for the first time, the player is in idle state after creation.
-    if (playerState != AV_IDLE) {
-        ret = OH_AVPlayer_Reset(ohAVPlayer);
-        if (ret != AV_ERR_OK) {
-            OH_LOG_ERROR(LOG_APP, "Reset player failed, ret: %{public}d", ret);
-            return;
-        }
-    }
+       // When the application loads or plays the first song for the first time, the player does not need to be reset
+       // In addition, the player cannot be reset in idle state, otherwise an error will be reported
+       // When playing for the first time, the player is in idle state after creation.
+       if (playerState != AV_IDLE) {
+           ret = OH_AVPlayer_Reset(ohAVPlayer);
+           if (ret != AV_ERR_OK) {
+               OH_LOG_ERROR(LOG_APP, "Reset player failed, ret: %{public}d", ret);
+               return;
+           }
+       }
 
-    ret = OH_AVPlayer_SetFDSource(ohAVPlayer, songFd, songFileOffset, songFileSize);
-    if (ret != AV_ERR_OK) {
-        OH_LOG_ERROR(LOG_APP, "Load song information failed, ret: %{public}d", ret);
-        return;
-    }
+       ret = OH_AVPlayer_SetFDSource(ohAVPlayer, songFd, songFileOffset, songFileSize);
+       if (ret != AV_ERR_OK) {
+           OH_LOG_ERROR(LOG_APP, "Load song information failed, ret: %{public}d", ret);
+           return;
+       }
 
-    OH_LOG_INFO(LOG_APP,
-                "Load song information successfully. "
-                "Song fd: %{public}d, "
-                "file size: %{public}d, "
-                "file offset: %{public}d.",
-                songFd, songFileSize, songFileOffset);
-}
-```
+       OH_LOG_INFO(LOG_APP,
+                   "Load song information successfully. "
+                   "Song fd: %{public}d, "
+                   "file size: %{public}d, "
+                   "file offset: %{public}d.",
+                   songFd, songFileSize, songFileOffset);
+   }
+   ```
 
 ## 倍速设置
 
@@ -423,7 +423,7 @@ void AVPlayer::LoadSongInfo(uint32_t songFd, uint32_t songFileSize, uint32_t son
 
 滑动倍速调节面板调节播放速度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/ZUgykgBJTpS53dwzy3Agew/zh-cn_image_0000002810605380.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E92318DBEBFD3B1DCA92F609807A3018528638482EC61B503BEE0AEC246B9B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/C72gOm1zSFy5FpmxSmBo_A/en-us_image_0000003600199990.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDFF4F63CC554F68B7347CA88E581EA2B2280054D53D585445F4BC0116B7042D)
 
 ### 实现原理
 
@@ -483,7 +483,7 @@ void AVPlayer::LoadSongInfo(uint32_t songFd, uint32_t songFileSize, uint32_t son
 
 滑动音量调节面板调节播放音量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/KI_JX9gkSmm4IqSnvCBJaw/zh-cn_image_0000002810605382.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEC8FCA047B73BF33E1DBCD8640B8E5941F2036949F824BF38B42124F63C41CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/4WTUZjOATtmwZVcl0Z5SSA/en-us_image_0000003600141446.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFF81223C67CC40714E52697264159BCC57384EAB92E45FBF58CEF54F33ECC93)
 
 ### 实现原理
 

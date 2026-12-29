@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 使用DevEco Studio静态检测编码规范
 breadcrumb: 最佳实践 > 稳定性 > 稳定性优化 > 稳定性编码规范 > 使用DevEco Studio静态检测编码规范
 category: best-practices
-scraped_at: 2026-12-19T07:35:41+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:e4bfe2aeb7659d2d3cf73cffd19d056f744f68b6c619139f07a5af6b4eaeb42d
+scraped_at: 2026-12-29T10:57:00+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:110a3d3e77c151c8f4ab3806f9bbe527a5fcf3971d3eeb1ad9ca3c6fb2053fd4
 ---
 
 ## 使用Clang-Tidy检测
@@ -16,11 +16,11 @@ DevEco Studio集成了开源的Clang-Tidy。
 
 1. 开发者可以在Setting -> Editor -> Inspections页面，选择CPP -> clang-tidy的配置页进行Clang-Tidy checks配置，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/E838XIjWT1WY95ux-Hy5Sw/zh-cn_image_0000002810552634.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=56C5A0004CDED548F9204BB64E92B6F32FD7285A637BD074D562B01B06A0B444)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/WXYo42RHQV6TfuqcMHnDJQ/en-us_image_0000003600082461.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=078F0FC5D635B204A351E56C2A70CFBBC45475929F5FC95D2E5480FB968113BA)
 
 1. 开发者可以在Setting -> Languages & Frameworks -> C/C++中进行Clang-Tidy Checks配置，勾选“Use clang-tidy via clangd to enable the following checks”，然后配置规则，如下图所示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/GADMvE_eTnW14KitKHAq_w/zh-cn_image_0000002810392610.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D091C0BD3D79775CF1F6DD4F21E38C4F9BC92371270B55C53697903250DE086)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/EQdAVxrYQqyp-22IRHEi5g/en-us_image_0000003600142408.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFA8802E7CD28666DA3DB53E96D60DBCE468229486A7D476B632C2FEE0A18184)
 
 配置参考文档：
 
@@ -30,25 +30,25 @@ DevEco Studio集成了开源的Clang-Tidy。
 
 1. 需触发按钮Code -> Inspect Code -> Analyze
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/YWGai6rjSumUJQW3nFQkTg/zh-cn_image_0000002838552535.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=63696A81D4DD7ABA8CFADDDA07BD932B20BE2D67F8634117457F75906F501808)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/xIyA3kkCSQWO98txHnwIMA/en-us_image_0000003600201950.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=D527CBEB0C3898010DD64631AB2AD69376F13E18B510C4574B36F01100CF2388)
 
 默认检查规则如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/cHDEe9NYSO-Ssp5ZzDk8ZA/zh-cn_image_0000002838552541.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CC6E5AF47E687E97FADC772FB4D76B1D51C016AC17EE30C016F2DA8FE776834)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/yJMuJUg7RhiFMHiKvO70JA/en-us_image_0000003600082462.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=B55044D475EFBD8FABC414AE7EAE7016745FBDA591CA5078D9DF82A963B84FDD)
 
 1. 实时触发的规则如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/qPRSXVcBSyqnJGYqOmD-VA/zh-cn_image_0000002810552630.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6AA1EE8B2A740A26FE857C21CA7DA564845A4978F6E698AA354A952C677D4AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Wya1-469SKO4lqgaiQWWOg/en-us_image_0000003600142409.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4B2BEBD70E948EBC6EFCFA129BBA10A04EF9A511012FA087199F78AAE959986)
 
 **DevEco Studio默认检查规则检查示例**
 
 1. 手动检查代码，示例中不符合检查规则“clang-analyzer-huawei-InfiniteLoopChecker”
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/eB9gTWFNS9izSdxbmEBDzA/zh-cn_image_0000002810552616.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=691F36D5642057BE2717165EAB5E7193577BDDF5334545454D9006A87A8EFD9F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/awT6HIU4TUS7n35JZNQOEA/en-us_image_0000003600201951.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=89B07688491C1E4894049EA83CDD60EA85514D5293CA5584F327E8BDFB711E48)
 
 1. 实时检查，示例中不符合检查规则“misc-unused-local-variable”
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/SCfWPCYDSLmbS8Q0IJH8yg/zh-cn_image_0000002810552622.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=3017AEF6E245F9CA8B1554AD85D2004853902917937C5C6C94C517DC3949CBEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/3f3TffFFSeSIddcUq-17Kg/en-us_image_0000003600082463.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9483252E90FCD751BFB26D635756FAEEA2869A43BE4100E1898CAA3B6FE418E)
 
 **默认配置检查内容**
 
@@ -80,11 +80,11 @@ DevEco Studio集成了Code Linter，用于针对ArkTS/TS代码进行最佳实践
 
 在已打开的代码编辑器窗口中，单击右键选择Code Linter，或在工程管理窗口中选中单个或多个文件/目录，右键选择Code Linter > Full Linter执行全量代码检查。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Ula5zlm8Ru6D37r_1gDFAw/zh-cn_image_0000002810392602.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA8D2119EBAEFC84A3B75AA2D3559CC3CC809B3B1C5A0627774DD93BCF41F3BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/3WsQyh7tRn6nbI2Pcfq9IQ/en-us_image_0000003600142410.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9125E449DF1C4DBFD0CCD272CACCDE892CC4D7342CE71C4949825CC4BDC325D)
 
 如需对Git工程中的增量文件（新增、修改、重命名）进行检查，可在commit界面右下角点击齿轮图标，选择Code Linter - Incremental Check执行增量检查。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/76hAQwTFQtuZBotZTGgkFA/zh-cn_image_0000002838672547.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5DA68929D76B6002CBAE19D71169B0A0E51142FC4941B7193D12E4F642B0237)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/_qaBinDhRTqdzWgMrkmOzQ/en-us_image_0000003600201952.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=07EF90F50B06F9132338AEEEC210ADDFEB0431C7B373D8DE7A2FB0636CFAB02A)
 
 **说明** 
 
@@ -185,21 +185,21 @@ overrides：针对工程根目录下的部分特定目录或文件，可以配�
 
 扫描完成后，在底部工具面板查看检查结果。勾选Defects中的告警等级，查看对应告警信息。双击告警结果，跳转到代码缺陷位置。选中告警结果时，右侧Defect Description窗口显示规则详细说明。搜索规则时，可设定全词匹配和大小写敏感。
 
-单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/r1vAHaaqQ3-FA9Jd6oOfMw/zh-cn_image_0000002838552533.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=376D82F0EB6726913267DA230082F7FE27E4BEED68CEF1D54A9527956A51959D)图标，查看可修复的代码规则，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/rXu8mafdRlWafJTA28kNpQ/zh-cn_image_0000002838552549.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=111250734DD19F35B486012C9BA5530498452A4BD9212302FE8284EFDA398CA4)代码修复图标，可以一键式批量修复告警，并刷新检查结果。
+单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/uC1B3kYNQISHZsRfXJmUWg/en-us_image_0000003600082464.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE2A31DB2A2E58A350197A7604BA9862A47BCE0A78B49D57FD140C85D93BB558)图标，查看可修复的代码规则，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ye0ysFYjRXqFvsoA_ewU6w/en-us_image_0000003600142411.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=E722029A9FCF1C22999AAA4ECDD83E987D4EBE76C2AA4E8CF0E162D65FED8C47)代码修复图标，可以一键式批量修复告警，并刷新检查结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/ya_SR7PnTYCxoh2CUne-mA/zh-cn_image_0000002838672543.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2C1BE4652E96C757D1C735F5EC64F38F0C975C826B94EC27FC7D3C13DDFD6C8)屏蔽告警信息：
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/-832aLGURJyyYyDNovwxkQ/en-us_image_0000003600201953.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C7473D94D08B1310687B817CD62AAE54491700E40952FE8E93E5A60C960F2F2)屏蔽告警信息：
 
-* 在某些特殊场景下，若扫描结果中出现误报，点击单条告警结果后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/YKt6bXpIQOmLms8h9iJkBw/zh-cn_image_0000002838672561.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=991B08902009F5A34A71C19263EBCA620C18D31DAA49ED10D3850DC138A3528A)Ignore图标，可以忽略对告警所在行的code linter检查；或勾选文件名称或多条待屏蔽的告警，点击左侧工具面板Ignore图标批量执行操作；
+* 在某些特殊场景下，若扫描结果中出现误报，点击单条告警结果后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/7mWFW1GOT0-yoUGfUwrXwA/en-us_image_0000003600082465.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=D166F5904FDC30745A9F65DA7193F65B73EB43E2C32466187F3A546194CB79CF)Ignore图标，可以忽略对告警所在行的code linter检查；或勾选文件名称或多条待屏蔽的告警，点击左侧工具面板Ignore图标批量执行操作；
 * 在文件顶部添加注释/\* eslint-disable \*/可以屏蔽整个文件执行code linter检查，在eslint-disable后加入一个或多个以逗号分隔的规则Id，可以屏蔽具体检查规则；
 * 在需要忽略检查的代码块前后分别添加/\* eslint-disable \*/和/\* eslint-enable \*/添加注释信息，再执行Code Linter，将不再显示该代码块扫描结果；在待屏蔽的代码行前一行添加/\* eslint-disable-next-line \*/，也可屏蔽对该代码行的codelinter检查。
 
 如需恢复忽略的报错信息，删除该行上方的注释，然后重新执行Code Linter检查。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/tfr0GUUyTUSqpW14SdMVlQ/zh-cn_image_0000002838672567.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DB41FCF5A399A0DEA47AB9AFF867EC0DBF4E1B7C73EA91754CB03BA29F27DED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/lMrw-skyQtaXLVBmVWVR9Q/en-us_image_0000003600142412.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDD39EF96513261768C1BF01068CD95455C6A880220ED78D07B588B3F9E585A6)
 
-导出检查结果：点击工具面板左侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/2Gkn2n2kQuaN8HbLg8HhuA/zh-cn_image_0000002810392612.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=786FA86715BA9A318B30F6C00D5134DC484D6E9811B8BFDB1CF9230E8A8DD50E)导出按钮，即可导出检查结果到excel文件，包含告警所在行，告警明细，告警级别等信息。
+导出检查结果：点击工具面板左侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/HEcvLOWrQG-s8E1b6krKQQ/en-us_image_0000003600201954.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2D60B47B6F9F0031E7213C20072E161EFB8BA9E236D328B75B8E37EEAD37C67)导出按钮，即可导出检查结果到excel文件，包含告警所在行，告警明细，告警级别等信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/th_iBMH_TomjT6m3ehBCAA/zh-cn_image_0000002810552638.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3D0E6CC7319CA70C08D9E899A4772A1A4B3E700BE47CAEF7E0E5B66CE88E291)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/BJsRPMyuSqCitQ-VzG0EKA/en-us_image_0000003600082466.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=94299C9494F4B710184DB1859FF8D1778797E745D151B2F7846950749E71738A)
 
 **实践说明**
 
@@ -249,7 +249,7 @@ Foo.bar();
 
 对pages/Index.ets文件进行代码检查，结果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/MYKsjpF4RIaGuZd8DIfk9Q/zh-cn_image_0000002838552543.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FF538A9EE4E7285190F8A7F39A1770BDF2DB968DF42B643632823BBA7AA7ADD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/MDtAxqj-Twu8oGwhHXOhuQ/en-us_image_0000003600142413.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=177AAD93FD10403779C978D172CF3FDFBA323B17892A9C69558D9FF90F1E3B3E)
 
 **示例2：对类名Foo的命名风格校验**
 
@@ -309,7 +309,7 @@ class foo {    //Here is an example of a naming style error, where foo is the in
 
 对pages/Index.ets文件执行代码检查，显示检查结果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/VBXrFmAuQaymRZ9u9nEpdw/zh-cn_image_0000002838672563.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=56E965D5C17F46457E2112E5D6C69F83EA20058B6883F02F030971E185C72D2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/71FD1Ms4RO61LK6_FaCC7w/en-us_image_0000003600201955.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F54AD60A0A50CA15CF3AC154A2D7C1A9AB732821BD23EEDDB31D667268DBFBB)
 
 **示例3：检查代码文件的命名风格**
 
@@ -344,4 +344,4 @@ class foo {    //Here is an example of a naming style error, where foo is the in
 
 对pages/test.ets文件执行代码检查，显示检查结果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/GkKLZhdfQDSpVAXiSPUNsQ/zh-cn_image_0000002810552628.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=C33054A320CDF1178A4F91F6B7A9739D29F69E6F8CBDB470CCE97B9FF01FB803)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/lNzvs3u2QtOMGIlkW2Dd0A/en-us_image_0000003600082467.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=6112337E9197AE9A7D20CF59B3E8F4035000D9CF8000C63183214EF0C008CB47)

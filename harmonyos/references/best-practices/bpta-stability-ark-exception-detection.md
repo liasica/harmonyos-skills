@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 使用方舟异常信息增强检测
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 方舟类问题检测 > 使用方舟异常信息增强检测
 category: best-practices
-scraped_at: 2026-12-19T07:35:37+08:00
+scraped_at: 2026-12-29T10:56:56+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:0d2dd76ace866781f0854bad865e14d125d3e4dde165d0b4630aa6db90dea0f8
+content_hash: sha256:27d67aea275966e830376fe269549c7b4741a8f03beb95e4a2b23d186da57014
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ content_hash: sha256:0d2dd76ace866781f0854bad865e14d125d3e4dde165d0b4630aa6db90d
 
   点击**Run > Edit Configurations >** **Diagnostics**，勾选**Enhanced Error Info**。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/D6jIJiz_QBeWbq2UmMLT3A/zh-cn_image_0000002838671559.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=04B7C68FB82F5665DB4D0335C9F9AF83A9A4E887DAC14CC4DEB48F9D2C5DEC4A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/TLVjkSGmRwKeZnLfppv0Bg/en-us_image_0000003600082251.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=428F954ACD7747B3FB3BB6FD499BEF7FBCD89AE88B7DA86AEC78F8239EC7EAC4)
 * 方式二
 
   通过命令行开启。
@@ -34,4 +34,4 @@ content_hash: sha256:0d2dd76ace866781f0854bad865e14d125d3e4dde165d0b4630aa6db90d
 1. 运行或调试当前应用。
 2. 当程序出现因native模块加载导致的报错信息时，会显示更详细准确的错误信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/LpC3b4LNQqWKFeR27ONOXw/zh-cn_image_0000002810551628.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DD2AE40B6D14C3032C232C5672A410B173C074335CA13CE163B6DC0FFFEAEB6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/rPrh4IrnQ0awx41ViuLi4g/en-us_image_0000003600142198.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B5A1FCB3015A57C2F346D5D9F9071310B4AC498F30D1F19C13A434656FA5A06)

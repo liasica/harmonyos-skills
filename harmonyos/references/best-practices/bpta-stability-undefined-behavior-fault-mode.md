@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 未定义异常访问故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 地址越界故障模式说明 > 未定义异常访问故障模式说明
 category: best-practices
-scraped_at: 2026-12-19T07:35:38+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:b9e86213586db06db32ee2bcab5c590b831f99e8487a89c0952fc5130c3ef772
+scraped_at: 2026-12-29T10:56:58+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:2ea4684a53cc67922a78426338ad32c8e77e5f9fd100fce82546a405abcfef34
 ---
 
 在程序运行过程中，部分操作虽然能够通过编译，但由于违反程序语言标准规定的行为约束，可能导致未定义行为。此类问题通常来源于程序对内存访问、数据运算以及类型转换规则的不正确使用。未定义行为发生后，程序执行结果不可预测，可能导致数据异常、程序崩溃或安全风险。[开启UBSan](../harmonyos-guides/ide-ubsan.md#section19738384313)（Undefined Behavior Sanitizer）检测能力后，系统可以在运行阶段对应用潜在的未定义行为进行检查，输出异常位置及具体原因，以辅助开发人员定位和修复问题。本文结合典型案例，介绍此类问题的日志特征与定位方法，具体包括：
@@ -71,7 +71,7 @@ content_hash: sha256:b9e86213586db06db32ee2bcab5c590b831f99e8487a89c0952fc5130c3
    ```
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈获取详细代码位置。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/F3rucKcLQKSJyFOJmIwO0A/zh-cn_image_0000002838551433.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F0B2B46A8F8D749DD328DEBD4A966CB4328121F0362E733D9F14B7A44C29347)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/elzeCpJVTeyo5l9TmpR9Ig/en-us_image_0000003600142214.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=314D03CA4A30DD30C5864C87F28BE33FBF5C0114308D2CD0EBC2F117C3940223)
 
    ubsanTest.cpp第75行代码触发异常，结合代码确认为执行\*pointer=42时触发的异常。对异常代码逐行解析如下：
 
@@ -87,7 +87,7 @@ content_hash: sha256:b9e86213586db06db32ee2bcab5c590b831f99e8487a89c0952fc5130c3
 
 **修复建议**
 
-在进行对象访问或指针类型转换时，应确保内存地址满足目标类型的对齐要求，避免将未对齐的内存地址直接转换为对象指针并访问成员。对于原始内存数据解析场景，应采用安全的数据拷贝方式（如 memcpy()）将数据复制到满足对齐要求的对象中，再进行访问。
+在进行对象访问或指针类型转换时，应确保内存地址满足目标类型的对齐要求，避免将未对齐的内存地址直接转换为对象指针并访问成员。对于原始内存数据解析场景，应采用安全的数据拷贝方式（如memcpy()）将数据复制到满足对齐要求的对象中，再进行访问。
 
 ## 成员指针未对齐访问
 
@@ -106,7 +106,7 @@ content_hash: sha256:b9e86213586db06db32ee2bcab5c590b831f99e8487a89c0952fc5130c3
 
 问题分析步骤如下：
 
-1. 查看UBSan日志中的关键报错字段，确认故障类型。通过member access within misaligned address关键字，并结合for type 'struct x' 字段获取访问对象类型，其中 x 表示发生未对齐访问的结构体名称，初步确认为成员指针未对齐访问。
+1. 查看UBSan日志中的关键报错字段，确认故障类型。通过member access within misaligned address关键字，并结合for type 'struct x'字段获取访问对象类型，其中x表示发生未对齐访问的结构体名称，初步确认为成员指针未对齐访问。
 2. 根据UBSan输出的调用栈信息，分析报错栈，确认触发异常位置，并通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，即可定位到触发异常的代码位置，分析对象指针来源。
 
 ### 关键字
@@ -143,7 +143,7 @@ content_hash: sha256:b9e86213586db06db32ee2bcab5c590b831f99e8487a89c0952fc5130c3
    ```
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/ZRsCOBwSTpOoJOUZxEp5Kg/zh-cn_image_0000002810391504.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=A14F6E3976CE62DC9F6D7A3AEDC03108721154FD4AD7D8148E0A782969D74BD5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/11V7iP67Q5O0c7Y2iM9JNg/en-us_image_0000003600201756.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEAD25B9FE0C453E0311A5402635FE3C3762AE7BFA00432AB5AF7E1C852B65D6)
 
    ubsanTest.cpp第109行代码触发异常，结合代码确认为执行pointer->i32=7时触发的异常。对异常代码逐行解析如下：
 
@@ -161,7 +161,7 @@ content_hash: sha256:b9e86213586db06db32ee2bcab5c590b831f99e8487a89c0952fc5130c3
 
 **修复建议**
 
-在进行对象访问或指针类型转换时，应确保内存地址满足目标类型的对齐要求，避免将未满足对齐规则的内存地址直接转换为对象指针并访问结构体成员。对于原始内存数据解析场景，应避免直接通过强制类型转换访问未对齐数据，可采用安全的数据拷贝方式（如 memcpy()）将数据复制到满足对齐要求的目标对象中，再进行后续访问。
+在进行对象访问或指针类型转换时，应确保内存地址满足目标类型的对齐要求，避免将未满足对齐规则的内存地址直接转换为对象指针并访问结构体成员。对于原始内存数据解析场景，应避免直接通过强制类型转换访问未对齐数据，可采用安全的数据拷贝方式（如memcpy()）将数据复制到满足对齐要求的目标对象中，再进行后续访问。
 
 ## 数据类型转换异常
 
@@ -218,7 +218,7 @@ content_hash: sha256:b9e86213586db06db32ee2bcab5c590b831f99e8487a89c0952fc5130c3
    ```
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/qutd9YIJQHeAzUXen4L6DA/zh-cn_image_0000002810391502.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE06BCE6AB7113954679D64A3EB504BF3CC0F19009969D0A8B91A97AE35B7F71)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Rhd-w3XJQzq5bji7SNhKYw/en-us_image_0000003600082268.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=C63F3710EC16CF54F28A605B6694CDC689D628F7D170802EFB07BFACABE0BFD5)
 
    ubsanTest.cpp第58行代码触发异常，结合代码确认为执行res+=2时触发的异常。对异常代码逐行解析如下：
 
@@ -293,7 +293,7 @@ content_hash: sha256:b9e86213586db06db32ee2bcab5c590b831f99e8487a89c0952fc5130c3
    ```
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/1yGmeCmLQA-fMtiUShL1cQ/zh-cn_image_0000002838551431.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC53715B99B089351AD78EBE38A94D8BAA78028FEB6545825B121AE8E29057CC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/SU3bJwNQR9iZomqLWaPQYA/en-us_image_0000003600142215.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC3236C81576B6C6F4301D929144EEC24C58472C4BF22AEA23B8BD744EE71275)
 
    ubsanTest.cpp第48行代码触发异常，结合代码确认为执行int32\_t result=a+b时触发的异常。对异常代码逐行解析如下：
 
@@ -303,7 +303,7 @@ content_hash: sha256:b9e86213586db06db32ee2bcab5c590b831f99e8487a89c0952fc5130c3
 
 **问题结论与总结**
 
-程序在进行有符号整数运算时，未充分考虑变量的数据范围，导致计算结果超过设置变量类型可表示范围，引发 signed integer overflow 未定义行为。该问题可能导致计算结果异常，进而影响程序逻辑正确性。
+程序在进行有符号整数运算时，未充分考虑变量的数据范围，导致计算结果超过设置变量类型可表示范围，引发signed integer overflow未定义行为。该问题可能导致计算结果异常，进而影响程序逻辑正确性。
 
 **修复建议**
 
@@ -344,26 +344,27 @@ content_hash: sha256:b9e86213586db06db32ee2bcab5c590b831f99e8487a89c0952fc5130c3
 
 1. 查看日志内容，确认故障类型。
 
-   证据1：日志中明确给出异常为：outside the range （数值超出了表示的范围）。
+证据1：日志中明确给出异常为outside the range（数值超出了表示的范围）。
 
-   ```screen
-   Module name:com.example.dfx_test
-   Version:1.0.1
-   Pid:43896
-   Uid:20020227
-   Reason:UBSAN
-   D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:39:30: runtime error: 1e+51 is outside the range of representable values of type 'int'
-       #0 0x5bb04d20fc  (/data/storage/el1/bundle/libs/arm64/libentry.so+0xa120fc) (BuildId: 34c5b8971bd527fc753fc7de411e5e022390de79)
-       #1 0x5a9164fad0  (/system/lib64/platformsdk/libace_napi.z.so+0x4fad0) (BuildId: 69af531e347ee63c838c4f14d23380da)
-       #2 0x7e483ee8b8  (/system/lib64/module/arkcompiler/stub.an+0xe948b8)
-       #3 0x7e479dfdc0  (/system/lib64/module/arkcompiler/stub.an+0x485dc0)
+```screen
+Module name:com.example.dfx_test
+Version:1.0.1
+Pid:43896
+Uid:20020227
+Reason:UBSAN
+D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:39:30: runtime error: 1e+51 is outside the range of representable values of type 'int'
+    #0 0x5bb04d20fc  (/data/storage/el1/bundle/libs/arm64/libentry.so+0xa120fc) (BuildId: 34c5b8971bd527fc753fc7de411e5e022390de79)
+    #1 0x5a9164fad0  (/system/lib64/platformsdk/libace_napi.z.so+0x4fad0) (BuildId: 69af531e347ee63c838c4f14d23380da)
+    #2 0x7e483ee8b8  (/system/lib64/module/arkcompiler/stub.an+0xe948b8)
+    #3 0x7e479dfdc0  (/system/lib64/module/arkcompiler/stub.an+0x485dc0)
 
-   SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:39:30 in
-   ==com.example.dfx_test==43896==Process memory map follows:
-   ```
-2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:39:30 in
+==com.example.dfx_test==43896==Process memory map follows:
+```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/eilWhQjtTza9MR7cbeDDjA/zh-cn_image_0000002810391500.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C45BE795F0205C6492B17643210D07F46E384E3C9B31DC60BE2307C59116118)
+1. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/e5bQqdI9QzG8_CDZc1IxVA/en-us_image_0000003600201757.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=634506CD7F9B664B1D71FE510F466AE5FFFA2CE26DA67CBBB182F5DC92D8744E)
 
    ubsanTest.cpp第39行代码触发异常，结合代码确认为执行int m=static\_cast<int>(n)时触发的异常。对异常代码逐行解析如下：
 
@@ -435,7 +436,7 @@ content_hash: sha256:b9e86213586db06db32ee2bcab5c590b831f99e8487a89c0952fc5130c3
    ```
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/9HIm4YnMTG61M1z7MKPAxA/zh-cn_image_0000002838551429.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DD0E94517179848C9450149642C67A7C047F2CC2936A1091EB6423E3ADD3CE5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/MNzyNV4CTnCvtOhSC32M3w/en-us_image_0000003600082269.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB9045D337D18FC891F3A424395BAADCA2B4FFB3B8DCD04002EE902B2F1BB8FC)
 
    ubsanTest.cpp第17行代码触发异常，结合代码确认为执行sum/=i时触发的异常。对异常代码逐行解析如下：
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 窗口沉浸式
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备窗口形态 > 窗口沉浸式
 category: best-practices
-scraped_at: 2026-12-19T07:35:26+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:3cb260d5f9ee739dbc1b69187c0b5e8861bed08f97cacccedf0b7c51d6fa6258
+scraped_at: 2026-12-29T10:56:50+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:a4fc513237882915765f496adfdbcc412b2fba04dbf143a9530de1d900c77a11
 ---
 
 ## 概述
@@ -16,7 +16,7 @@ content_hash: sha256:3cb260d5f9ee739dbc1b69187c0b5e8861bed08f97cacccedf0b7c51d6f
 * 布局扩展：充分利用屏幕可视区域，使页面内容延伸到状态栏和导航条区域（即“安全区”之外的避让区），获得更大的布局空间。
 * 沉浸体验：在游戏、视频等场景中隐藏系统元素，提供无干扰的全屏体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/LRxLmxZRQweVzk7fELboVQ/zh-cn_image_0000002810651920.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=3333B215C4DEDD0369C129BB5D075D00F3478D514706EFBE9C680483292E459F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/wt2yQg6pRs-CaDzN75fHoA/en-us_image_0000003600081553.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=5917A3749B1B74D58A9E8BDF04219424124E3F754C0BF2C90EE211797994E616)
 
 本文将介绍沉浸式原理、实现方案，并提供常见沉浸式页面开发场景下适配问题的解决方案。
 
@@ -126,7 +126,7 @@ content_hash: sha256:3cb260d5f9ee739dbc1b69187c0b5e8861bed08f97cacccedf0b7c51d6f
 * 使用[getTitleButtonRect()](../harmonyos-references/arkts-apis-window-window.md#gettitlebuttonrect11)获取窗口标题栏上的三键区位置和大小，用于不同场景下的页面布局避让。
 * 使用[on('windowTitleButtonRectChange')](../harmonyos-references/arkts-apis-window-window.md#onwindowtitlebuttonrectchange11)注册右上角三键大小变化监听。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/NUdeOi0dSEiJDoEj25Kjmw/zh-cn_image_0000002838651845.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=B59A6417167350AD72E10D3C602339B80B7AF873BF286D2FD9C02AF399D18659)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Lf7oArQFQEyvZdrZGMX0yQ/en-us_image_0000003600141504.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=58F23CC03BBF808BFF5A2A605F33062C7386BD258D5FB30D4C04E2E633559622)
 
 ## 顶部或底部背景延伸案例
 
@@ -323,7 +323,7 @@ content_hash: sha256:3cb260d5f9ee739dbc1b69187c0b5e8861bed08f97cacccedf0b7c51d6f
 
 自由窗口模式下，需隐藏默认标题栏，保留关闭、最小化、最大化三键区，使页面延伸至原标题栏区域，实现窗口沉浸式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/cfINFSyvT0uJBEQn2bVAQw/zh-cn_image_0000002838651849.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DEADF7CE9906AD2845B6638A4D9694E19438EA6CF261328F5DB9E0B45FF5BAA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/JNsQLFEKT1SnXeNu3vjqow/en-us_image_0000003600081560.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F2C005078F5E01D48A484DD372EADDDF6FF05FCBE1448FF84F2E415827D7F6A)
 
 ### 开发步骤
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-general-co
 title: 概述
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频播放系列开发实践 > 概述
 category: best-practices
-scraped_at: 2026-12-19T07:35:25+08:00
-doc_updated_at: 2026-12-18
+scraped_at: 2026-12-29T10:56:48+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:10510e7e4fd0781ce472a5d8b2886c18759518ff449ff315857bb593dd68281e
 ---
 

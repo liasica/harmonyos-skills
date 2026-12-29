@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-t
 title: 应用主线程阻塞故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 应用冻屏故障模式说明 > 应用主线程阻塞故障模式说明
 category: best-practices
-scraped_at: 2026-12-19T07:35:38+08:00
+scraped_at: 2026-12-29T10:56:58+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:c736603b1dc13fc9df5cb344d64a216dd4d6850f3e7b3d6145429f8703c852f1
+content_hash: sha256:396090c7a61bd33c6e4ade792e350bf0717390b8dffcfa79f5704bd5d8cf85cc
 ---
 
 ## 概述
@@ -104,14 +104,14 @@ ld-musl-aarch64.so.1
 
    证据2：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/urDwIZ88S--WIHhwBzDTxA/zh-cn_image_0000002838551379.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF9641C62AA36E3132103DE2A503173C3C15B6305F8DC8CC1F55FB34C0E21C21)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/o8ohr-7IQR2UEglzHqZKYw/en-us_image_0000003600082272.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BA41C7A7F6F6E2693FFDB1A0E4E29F658F356A48523A10659D6F545B0BA4C79)
 
    代码行指向pthread\_mutex\_lock(&g\_deadlockMutexSecond)，即等待锁g\_deadlockMutexSecond。继续分析g\_deadlockMutexSecond的持锁情况。
 3. 在代码中查找g\_deadlockMutexSecond，确认除TriggerDeadlockSync外，仅在DeadlockOtherThread中有使用。
 
    证据3：DeadlockOtherThread的实现代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/_5NliEgVTueCeTbGZUVnaQ/zh-cn_image_0000002838551383.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=C33AA8C5E3A5CCBE51FDF3FB3279374F7BE30959EE75BABE6F1C2E453A96F4FF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/VQvOwalfTcukrk7FOCx07A/en-us_image_0000003600142219.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A104711CC324B97FE983D2F003C022DD9F0191BDE78613F62B8F5CDBFB3A3B9)
 
    DeadlockOtherThread是在主线程创建的子线程中调用的。子线程进入后先获取锁g\_deadlockMutexSecond，然后等待1s再获取锁g\_deadlockMutexFirst。创建子线程前主线程就已经获取g\_deadlockMutexFirst，创建子线程后主线程又去获取g\_deadlockMutexSecond。主线程和子线程发生死锁，主线程一直等锁阻塞。
 
@@ -142,14 +142,14 @@ ld-musl-aarch64.so.1
 
    证据2：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/DVEVtswhS0yHnpWTnxEebA/zh-cn_image_0000002810391452.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D7BAA200A7A132F9D2E412992A9FD748B119C8B0110F3F62EE31553EA954E7D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/073gkaiaS26s4_NAWb48wg/en-us_image_0000003600201761.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B9024B92BFF668B846DA7E86B905FD42D2DFC7DBB426365BF129721B2578B30)
 
    代码行指向pthread\_join(t1, nullptr)，即等待子线程结束。继续分析子线程的实现。
 3. 查看t1和t2两个子线程的实现代码。
 
    证据3：两个子线程的实现代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/s-s1ujH8QZaU9t1E1xVs1Q/zh-cn_image_0000002810551464.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=49B815B73400991757480747A7D244E3A0E790305392E769C721C713F9E413A7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/2qPR8NIFSg2YURpeiK66Rw/en-us_image_0000003600082273.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=A98645AAE5F71A7128C3B4762F77256B558FBA8197FFEB4CDC3AE6DFC4B81634)
 
    线程A进入后先获取锁g\_deadlockMutexFirst，然后等待1ms再获取锁g\_deadlockMutexSecond。线程B则反过来，先获取锁g\_deadlockMutexSecond再等待1ms获取锁g\_deadlockMutexFirst。这样两个子线程进入后都获取到了对方想要获取的锁，从而造成死锁。两个子线程都无法结束，导致主线程等待阻塞。
 
@@ -579,7 +579,7 @@ DumpHeapSnapshot
 
    证据2：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/u058wIlzQ9eoOFi5dPESOw/zh-cn_image_0000002838671393.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA9FE535894585EBDFF81A03AC6F8899B38F94FA333680CAB164F712B29B7077)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/J4-vPKGbQK-uOQxYbqDToQ/en-us_image_0000003600142220.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A0C439306BC46028165000B3BE446DEE39B2D14FACD701F694A93AAE30AA064)
 
    TriggerLongTimeOp方法中的while循环耗时导致主线程阻塞。
 

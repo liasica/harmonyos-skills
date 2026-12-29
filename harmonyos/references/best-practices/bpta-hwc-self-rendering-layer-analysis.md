@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-hwc-self-r
 title: 自渲染图层未使用硬件合成问题分析
 breadcrumb: 最佳实践 > 功耗 > 应用功耗分析 > 自渲染图层未使用硬件合成问题分析
 category: best-practices
-scraped_at: 2026-12-19T07:35:35+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:ceeb6b3c02927be6757e3755dc073293df162477c3335b928c0ed440848fc040
+scraped_at: 2026-12-29T10:56:55+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:a4c9439a5a3e87104482d47ab0ff8a8e27173963e987979056d86a52870ee957
 ---
 
 ## 自渲染图层使用硬件合成介绍
@@ -28,7 +28,7 @@ content_hash: sha256:ceeb6b3c02927be6757e3755dc073293df162477c3335b928c0ed440848
 6. 等待解析完成，点击展开⑤Energy Anomaly。
 7. 在Details栏的Anomaly Reason中可以看到影响功耗的原因，如自渲染图层设置透明度属性有120帧，这些帧都会使用GPU合成。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/RA1oE4c_T-OyvkFeDVd0KA/zh-cn_image_0000002838672569.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=A61ED36BB8E5913A0D046ECF5CB437F0C382342B6C8A164D2B0BB2FBF5B4A5F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/2yIO8AAkRlSVgxKPXWtVMw/en-us_image_0000003600082180.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D7B6E62C2712C9D7795631920B8774230B46EFED0434B2956CE93BCA4A38CEE)
 
 ### 基于Trace分析
 
@@ -38,12 +38,12 @@ content_hash: sha256:ceeb6b3c02927be6757e3755dc073293df162477c3335b928c0ed440848
 4. 创建Session：点击③创建Session。
 5. 开始录制&结束录制：点击④开始录制/结束录制。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/v_GOibwXSFKdDa2XDNYJ9A/zh-cn_image_0000002838552551.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=90582E1FA9E73B8C4D852DFF47C5037029D8A8B774526BC8771C8051BA273617)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/r3QmdFveSuqRVADm-ciDOg/en-us_image_0000003600142127.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A438FA856270D8ED9A2CF28B9352ABC4E230317EB7EEEC165148B1C71271071)
 
 1. 等待解析完成，点击展开render\_service进程。
 2. 在搜索框搜索DrawImage(GPU)，按下回车，如果搜索数量为0，且在展开的render\_service进程中的RSUniRenderThre线程中没有DrawImage(GPU)打点，则表明该场景使用HWC硬件合成；否则，如果搜索数量不为0，并且在展开的render\_service进程中的RSUniRenderThre线程中有DrawImage(GPU)打点，则表明该场景使用GPU合成。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/9AFAShtQQdaKGEesgv-UBg/zh-cn_image_0000002810552640.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=820ECB3B50E821E4EB31B8A31CC46A824C5E394DEBF3305A73A7BB1AD4AE6A09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/xxo8q8d3RimfQ-ePXiTojQ/en-us_image_0000003600201669.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=19C7A586DE0BC59BBF79CA87624832B6980336274E07CC16021F790F5BE23FD8)
 
 ## 常见问题根因
 
@@ -51,9 +51,9 @@ content_hash: sha256:ceeb6b3c02927be6757e3755dc073293df162477c3335b928c0ed440848
 
 ### 自渲染图层设置透明度
 
-当存在透明自渲染图层时，由于RS节点遍历中，自绘制节点不知道其透明区域是否可以被下方不透明的UI节点填充，因此必须使用GPU叠加，避免显示问题。 示例图如下所示，红色区域表示自渲染图层，蓝色表示UI图层。
+当存在透明自渲染图层时，由于RS节点遍历中，自绘制节点不知道其透明区域是否可以被下方不透明的UI节点填充，因此必须使用GPU叠加，避免显示问题。示例图如下所示，红色区域表示自渲染图层，蓝色表示UI图层。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/BfV3o8COTkKp3NZN7DF1LA/zh-cn_image_0000002810392622.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=05ECED3BDFD6D42F369D2F9DD258FA98176740407EAD315949FF9802A48BA0E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/foYDY1AnTFWglbtX1FhERA/en-us_image_0000003600082181.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FE2395709199A726B541E7B0EAE06650CBBA19E74D943C6A478CF6E0934DFFA)
 
 如果自渲染图层设置了透明度，使用GPU合成，为了达到更优的性能功耗，在非必要的情况下，建议开发者去除自渲染图层的透明度。示例见：[场景三：避免UI控件上方自渲染图层设置透明度](bpta-utilize-hwc-efficiently.md#场景三避免ui控件上方自渲染图层设置透明度)。
 
@@ -61,6 +61,6 @@ content_hash: sha256:ceeb6b3c02927be6757e3755dc073293df162477c3335b928c0ed440848
 
 如下图，ArkUI控件使用模糊等高阶视效并与自渲染图层区域交叠，RS在绘制该控件时，需读取自渲染图层内容以正确绘制。相比无高阶视效的情况，此时需要额外读取内容，并直接使用GPU载入自渲染图层进行渲染。此过程会带来额外的CPU、GPU、DDR开销，导致功耗增加和性能下降。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/7SKbBFPtRnuM2Lw1RE1_nQ/zh-cn_image_0000002838552555.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B2CC916E50CC06DCE4CF1318B150906F890869E42A2CCCD976256F56F66B0F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/fXGUUon0RYOaMod7YTungw/en-us_image_0000003600142128.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=19896B64D421D281B0D1F5AC939E0D1B56C179CC9ECB04824528343B822AEAAB)
 
 因此，建议开发者合理评估UI界面的视效需求，通过移除模糊等高阶视效或调整控件位置等方式，避免非必要高阶视效控件与自渲染图层交叠。去除UI控件的模糊效果后使能HWC合成，从而优化场景功耗。示例见：[场景一：在视频区域上方合理使用模糊控件](bpta-utilize-hwc-efficiently.md#场景一在视频区域上方合理使用模糊控件)。

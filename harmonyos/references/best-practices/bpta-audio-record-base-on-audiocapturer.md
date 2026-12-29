@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-reco
 title: 基于AudioCapturer录制PCM音频（ArkTS）
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频录制系列开发实践 > 基于AudioCapturer录制PCM音频（ArkTS）
 category: best-practices
-scraped_at: 2026-12-19T07:35:25+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:33c99dcedfd753ac54660aaa89e04b287114c4c7bd677815b8339a22b68ec448
+scraped_at: 2026-12-29T10:56:49+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:2a5f6e038ebda89a383502440113f31000f5b1169343ea0a491c43e46b599015
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ AudioCapturer（[Interface (AudioCapturer)](../doccenter-references/api/arkts-ap
 
 基于AudioCapturer录制PCM音频（ArkTS）实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/3Mstoa84QS-W6HEB-k5e4g/zh-cn_image_0000002810445408.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=6428593262010F19FE00BEF77DE01E477A16657328DD43C97C7114BD702A14AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/ozPtLeGwSfWidAlq7kcRCA/en-us_image_0000003600141449.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=281D984800806545AEFC5D74924CC0AE322C3701B02C47CE9C4EF14D2D486F6E)
 
 本文的主要内容如下：
 
@@ -28,7 +28,7 @@ AudioCapturer可以录制PCM（Pulse Code Modulation）音频数据，能够快�
 
 **图1** AudioCapturer状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/wKBG37K3Q4KOqigzfN3MRw/zh-cn_image_0000002838605305.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=7639B15860F6F9E970CDF3C93EE49D6355129663CFA10BA7C3FE55138A5BBE41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/iH4axR3EQb2FpsAClQDIYg/en-us_image_0000003600199991.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=833533AB381E31900F2FE929B4C7AC77737327494AFD2C206AC93B4323FC80AB "Click to enlarge")
 
 ### 开发步骤
 

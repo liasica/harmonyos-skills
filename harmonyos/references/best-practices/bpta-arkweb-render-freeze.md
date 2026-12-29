@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkweb-ren
 title: ArkWeb Render进程卡死故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 应用冻屏故障模式说明 > ArkWeb Render进程卡死故障模式说明
 category: best-practices
-scraped_at: 2026-12-19T07:35:38+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:d23e3c65173e1a7f61d0d43961d87a905e1dea825b4eeba74e1955df595dbbfc
+scraped_at: 2026-12-29T10:56:57+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:7a04dad3d65d856843291cce1ea15acc13fd64f3f0e7b4caf0a3fad2eed02133
 ---
 
 ## 概述
@@ -54,7 +54,7 @@ Main handler dump end time: 2026-02-04 11:29:31.124
 
 trace分析如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/Dn4N8qtxToCMsmEH68Cihg/zh-cn_image_0000002838671245.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=647BBE6C54AC7D2094DBDA257C0F2D44BAE26F4CB05BA6D59F0F14F66247E779)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/j0cNXJ6BSnCCLHTc__Ln2w/en-us_image_0000003600201764.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=47A9F11AF5C36D85CA9A237C433E9F315E63167E93AC701700A097AA9038DAD1)
 
 在业务代码中搜索任务名称，可确定抛出任务过多的位置，从而减少抛出此类任务的数量。
 
@@ -76,7 +76,7 @@ trace分析如下图所示：
 
 本案例通过构造一个可以触发耗时JS操作的应用来进行问题说明。案例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/ylHRSuTETZavCTPr8NNfqQ/zh-cn_image_0000002810551314.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FCDAB764C9A1AD1BA905CF90B56265A296381233AF883E51A4FCD84C8FFFF90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/Q2gAY-QzRFiYMvzwecZFTw/en-us_image_0000003600082276.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=C114EB398DA5BDCFF59D097698FDF01E6D0BBD996CED0214BD7563B16622A1D4)
 
 **问题现象**
 
@@ -84,17 +84,17 @@ trace分析如下图所示：
 
 **问题分析**
 
-根据onRenderProcessNotResponding的回调函数，可以看到具体的JS堆栈。
+根据onRenderProcessNotResponding()的回调函数，可以看到具体的JS堆栈。
 
 ```log
 05-27 16:17:58.866   24005-24005   A03D00/com.tes..._freeze/JSAPP  com.test.js_freeze    I     onRenderProcessNotResponding: [jsStack]= startInfiniteLoop (resource://rawfile/test.html:28:9)
                                                                                                executeHeavyJS (resource://rawfile/test.html:25:9)
-                                                                                               <anonymous>:1:1, [process]=24151, [reason]=0、
+                                                                                               <anonymous>:1:1, [process]=24151, [reason]=0
 ```
 
 查看对应的JS代码可知耗时代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/LAN9V422QlO4LFdXseTFBw/zh-cn_image_0000002810551312.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=CED6A7F541A3CEA3FC9FF06B1DAED4BCA836374206CCC10E93FE7F35854D9EAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/hJIJwh8ARHKEEvfIp7gtLg/en-us_image_0000003600142223.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=50DBF8CC72496586030C12F7093FC378F06FF2D849EE4D6BF9BE61B8ABC587BB)
 
 **排查建议**
 

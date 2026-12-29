@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-network-pe
 title: 网络性能问题定位指导
 breadcrumb: 最佳实践 > 性能 > 性能分析 > 网络性能问题定位指导
 category: best-practices
-scraped_at: 2026-12-19T07:35:32+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:f6c9e824aa472878ff783f3e991c34766d87a52963b6b1a20e29be757d4e26c9
+scraped_at: 2026-12-29T10:56:54+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:ead2050442ad65d2568322fdee2ca877242a72616410de806a4d1042abfdce81
 ---
 
 ## 概述
@@ -16,7 +16,7 @@ content_hash: sha256:f6c9e824aa472878ff783f3e991c34766d87a52963b6b1a20e29be757d4
 
 ## 问题定位流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/r8-5Q6bVQRuQ2TrxSgURZw/zh-cn_image_0000002810391052.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=4939A441E74FCF645A55FE66C3D8F8A765CDFDF102D66E4E5CD62C3886F16D16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/PBE_2EFrR6iG216-FP3FpQ/en-us_image_0000003600201568.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE6F1EE744F8490B2FDC52B16F2FD4D453608FE5BB75C30CF5906743098DE71C)
 
 1. 录制并操作应用：使用DevEco Profiler的Network模板录制网络请求，执行操作复现网络请求问题。
 2. 查看Network Traffic：查看网络流量消耗信息，定位异常流量的时段与数据包。
@@ -35,7 +35,7 @@ content_hash: sha256:f6c9e824aa472878ff783f3e991c34766d87a52963b6b1a20e29be757d4
 
 DevEco Profiler → 选择设备与应用进程 → 选择Network模板 → 创建Session → 启动录制。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/C4163VK4TJeme2boyCSv1A/zh-cn_image_0000002810551058.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4A687C16D4AEF146E31D6F8F5E8C734A524352C1C243370ED7ECDB62BE8F27A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/ebso5z4FTJy4IpwcALLQdQ/en-us_image_0000003600082080.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F92FEE90F8F7683ACB6399E9A7C000362F8404B0E0DC1832E63FDC2F980D918)
 
 第2步：查看Network Traffic泳道
 
@@ -49,23 +49,23 @@ DevEco Profiler → 选择设备与应用进程 → 选择Network模板 → 创�
 | Average In / Bytes In / Packets In | 平均下行流量 / 下行总流量 / 下行数据包数 |
 | Average Out / Bytes Out / Packets Out | 平均上行流量 / 上行总流量 / 上行数据包数 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/1atwtkx5R6GsfXb6R4cOWA/zh-cn_image_0000002838670985.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F64023B0FFFE28DC21C040DF703FDD2DBD47D67977AB71023F2FFED874EF533)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/rTNl4xj7SmGInsKwlKFeKw/en-us_image_0000003600142027.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D4A8B9F96ADCFFD1585E79596CEFCD7CBB6AC0EB5E8A5806AD45E53CE0F09B7)
 
 切换到Details标签页，查看按时间戳排序的周期上报网络数据。
 
 字段包括：上报时间戳（Timestamp）、持续时间（Duration）、下行流量（Bytes In）、下行流量包数（Packets In）、网络接口、上行流量（Bytes Out）、上行流量包数（Packets Out）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/KFqzoZQkTf61xsRt224MeA/zh-cn_image_0000002838670991.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1B8DDE64D48CFD9CECE02C90B876DFE11BD40F4F3B3EA1EF2D0A5350D494619)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/m7vIocSNTDS3JJQGZ0Ghmw/en-us_image_0000003600201569.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD424B6F5953A337A4C0893020F21ECB2DA4625E534585CC72F8EB5172F1B68C)
 
 选中Network Traffic泳道最高的柱子 → 选中ArkTS Callstack泳道 → 查看调用栈 → 双击调用栈跳转到具体代码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/KOMmPrmSS7qyTvYQiQG0IA/zh-cn_image_0000002810551052.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E7A82F13627F5074B8D321A666447FA0F4EE30AD5B3358BCFA71AE92909C4E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/qmhz1wOWSDyzb1O73X27mg/en-us_image_0000003600082081.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=4074AE9540F913CCD615E15FE9A6CB6226D5FE4BDA54204FE0BBF3832B2C24D5)
 
 第3步：查看Network Request信息
 
 该泳道用于查看录制过程中发生的网络请求数量与耗时分布：选中Network Request泳道 → 查看Summary区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/SI0WYVpxSUSLFxTThx8XJw/zh-cn_image_0000002810551046.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C7448D819E847D139B2D01F771AB550149C4B4DCFD5FC50C8BE595BDB3A8755)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/0AUZ6AuKSM-8RpDZfJSx2w/en-us_image_0000003600142028.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=515D07E5CBED42AD990CB0D600FEF723D73601A9CA416B160D9FFC551D2B9636)
 
 Summary标签页可用于查看按域名（Domain）维度统计的请求耗时，字段包括：
 
@@ -80,13 +80,13 @@ Summary标签页可用于查看按域名（Domain）维度统计的请求耗时�
 
 在Summary区域按“平均耗时”或“最大耗时”列降序排序，找出耗时最高的域名并记录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/V_77KOmaR8qmLaYmd8xOsg/zh-cn_image_0000002810391046.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=523D64157577C476FA17BA8008FC59D8E3FD07E6F253CB5F03E06FE071E15F58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/WO-JJx8LQFWeCTe7IDaUCg/en-us_image_0000003600201570.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAEB91210C85ED726E5ABC19A77B9B19364CA175E10C58B5B885ED03983FE4E1)
 
 第5步：定位高耗时请求
 
 选中高耗时域名泳道 → 查看Details区域 → 按“总耗时”列降序排序，找出耗时最高的请求并记录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/3XpE7FT_QfyUFMUSUgDpyw/zh-cn_image_0000002838550961.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA9E14BA9ABC52414D038E654A5BDA218D76DC3AC8FBD3B25AAC365EAAB4B62D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/9MmlreOjRJyF4TebPMDc8w/en-us_image_0000003600082082.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D67154B5836FEED14EDA444C0C76A1038170AAB0DE0F72DF1DCAE66C0BC900A)
 
 每条请求的信息含义如下：
 
@@ -109,7 +109,7 @@ Summary标签页可用于查看按域名（Domain）维度统计的请求耗时�
 
   如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/-c-49owKQb60oCqdCJ0PCg/zh-cn_image_0000002810391040.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=050353CF847583154C15B6C76C54F9E58ABD892F556B805F1DB1BB524860D8BA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/NeQkoeygRZG8DtGlrYck0Q/en-us_image_0000003600142029.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C23C672AE40B40560C4B27D94191AE073C8BE0108F1FF782D6FC9A9A10FEFFC)
 
   结论：总耗时约1s 374ms，请求等待和接收响应阶段耗时过长，即从请求发出到全部接收完成时间过长。
 
@@ -117,11 +117,11 @@ Summary标签页可用于查看按域名（Domain）维度统计的请求耗时�
 
 选择Details中某条数据后，泳道区域将以虚线框展示其耗时方块，右侧More区域展示该请求的Request Headers、Response Headers、Response Body。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/ugBSY7LsTsiE3gpGTXKgPQ/zh-cn_image_0000002838550967.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFAAD7D64507500F304171C11EF4C6D16D5EA979C8BC9AA793CA51E9C1FFAA3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/aok0nePuQnijntNkFcaZCA/en-us_image_0000003600201571.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EDF7FC43418DDC874757EA1D6FCF2BFA161AB01C9901CC87A8783907D3F449D)
 
 通过Callstack定位到具体的请求代码：在具体的请求泳道中选中耗时长的部分 → 选中左侧ArkTS Callstack → 查看调用栈 → 双击跳转代码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/FfK7HdBkSz6XD-aS7hNdOQ/zh-cn_image_0000002838670979.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC6675C03802F637AD2EC1AABDF91C984912C872D5830758CBBE8C30B2514563)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/qzZj4-mdTae4Sae3Wymgvw/en-us_image_0000003600082083.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=F04268B22497FC2F7690EF7C15B1BF6BD2BA853319D4B3966D0C84182BC27879)
 
 第8步：实施对应优化
 
@@ -146,7 +146,7 @@ Summary标签页可用于查看按域名（Domain）维度统计的请求耗时�
 
    如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/RX1EscKxReu6MEito3DFFQ/zh-cn_image_0000002838550973.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=809E44D509B6EA7BC4D9E6A7CF39248D32F3043C72BCB18296EE96422D0D53F1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/WIZZTXLmTd-dC1xHTHtSpw/en-us_image_0000003600142030.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D04D2DFFF6BA8BF1E8D7694817AE1821FBE183A2B35B4CE2DC2EC0DC1EAA87B)
 
 ## 总结
 

@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-pixelmap-c
 title: 基于PixelMap与Canvas实现图片编辑
 breadcrumb: 最佳实践 > 行业场景解决方案 > 拍摄美化 > 基于PixelMap与Canvas实现图片编辑
 category: best-practices
-scraped_at: 2026-12-19T07:35:31+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6291e3
+scraped_at: 2026-12-29T10:56:53+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:483946f312bbebf5a0ae6c2bc591291dd00f54ad068f7deb783f3d224f9a9871
 ---
 
 ## 概述
 
 [Canvas](../harmonyos-references/ts-components-canvas-canvas.md)是ArkUI框架中用于自定义绘制图形的核心组件，提供了灵活的绘制能力，支持绘制基础形状、文本、图片以及复杂的图形变换。
 
-本文主要基于PixelMap（参考[Interface (PixelMap)](https://developer.huawei.ditamap)）和Canvas实现图片编辑处理，如获取图片信息、裁剪、缩放、偏移、旋转、翻转、设置透明度、读写像素数据、图片水印添加等。
+本文主要基于PixelMap（参考[Interface (PixelMap)](../harmonyos-references/arkts-apis-image-pixelmap.md)）和Canvas实现图片编辑处理，如获取图片信息、裁剪、缩放、偏移、旋转、翻转、设置透明度、读写像素数据、图片水印添加等。
 
 相关场景描述及关键技术点如下表所示：
 
@@ -21,7 +21,7 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
 | 图片平移 | 沿水平/垂直方向调整图片位置，用于构图微调。 | 通过Canvas.[drawImage()](../harmonyos-references/ts-components-canvas-common-method.md#drawimage-1)结合图片偏移量，在画布上重绘图片实现平移。 |
 | 图片水印添加 | 为图片添加水印文字，支持自定义水印文本、字号、透明度、角度、是否重复等，用于用户版权保护或品牌标识。 | 通过[OffscreenCanvas](../harmonyos-references/ts-components-offscreencanvas.md)离屏画布对象绘制原图叠加水印，并结合水印文本宽度、水印坐标、水印透明度、水印旋转、循环绘制水印，导出合成像素图更新预览。 |
 
-其他场景参考基于PixelMap实现图片编辑[概述](https://developer.huawei.ditamap)小节。
+其他场景参考基于PixelMap实现图片编辑[概述](../doccenter-scenario/bpta-pixelmap-image-editing.md#概述)小节。
 
 本文主要介绍以下图片编辑功能的实现：
 
@@ -46,15 +46,15 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
 
 获取图片信息展示在页面中。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/mc7ha2f4Sh68v-VV0vwgjA/zh-cn_image_0000002839206719.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7D06D43CD1785B80EEAA10E576CF2B79A7F39429576453340A29B5C2664E26C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/UZKSIGpDQAmBaqXRuZUkEg/en-us_image_0000003600141873.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=909650B3052489A9BE20BB2B970EF026565A930559AE19674ECF1C0AEADCE71F)
 
 ### 实现原理
 
-具体实现原理可参考基于PixelMap实现图片编辑的图片信息展示[实现原理](https://developer.huawei.ditamap)。
+具体实现原理可参考基于PixelMap实现图片编辑的图片信息展示[实现原理](../doccenter-scenario/bpta-pixelmap-image-editing.md#section1261510595272)。
 
 ### 开发步骤
 
-具体开发步骤可参考基于PixelMap实现图片编辑的图片信息展示[开发步骤](https://developer.huawei.ditamap)。
+具体开发步骤可参考基于PixelMap实现图片编辑的图片信息展示[开发步骤](../doccenter-scenario/bpta-pixelmap-image-editing.md#section19815184162818)。
 
 ## 图片按比例裁剪
 
@@ -62,15 +62,15 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
 
 将图片按照1:1、4:3或16:9进行裁剪。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/KFat6tyOSIupfYbV6pBvjg/zh-cn_image_0000002811006814.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=27E6D168F8FA60578326057FC0BAA631740430D24A5B1521C665D5F2CD87C727)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/5y4MEkS7Q3aBYFFynchNAg/en-us_image_0000003600141869.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEA8A9EB987E3E0EB152BE67C86B87ABAD59DB0DB14B84DB3106F7AD4661E007)
 
 ### 实现原理
 
-具体实现原理可参考基于PixelMap实现图片编辑的图片按比例裁剪[实现原理](https://developer.huawei.ditamap)。
+具体实现原理可参考基于PixelMap实现图片编辑的图片按比例裁剪[实现原理](../doccenter-scenario/bpta-pixelmap-image-editing.md#section65881029132712)。
 
 ### 开发步骤
 
-具体开发步骤可参考基于PixelMap实现图片编辑的图片按比例裁剪[开发步骤](https://developer.huawei.ditamap)。
+具体开发步骤可参考基于PixelMap实现图片编辑的图片按比例裁剪[开发步骤](../doccenter-scenario/bpta-pixelmap-image-editing.md#section185153402718)。
 
 ## 图片平移
 
@@ -78,7 +78,7 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
 
 通过滑动[Slider](../doccenter-references/api/ts-basic-components-slider.md)，在横向/纵向调节图片位置。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/IBxZVcFRTLac1gsztR3BKw/zh-cn_image_0000002839126709.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D4696D38359B00152913742E1968A987E8F30FC19E61BFBF8FEF143CE056361)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/CK6ZYrZeRIOvW2BeDja-9Q/en-us_image_0000003600201415.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC7FE74D8864EC5CDA5003AAE535D390634D9E0A5718BC11B45C476C42CB9DA1)
 
 ### 实现原理
 
@@ -88,7 +88,7 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
 
 1. 在Slider组件的onChange()事件中，调用sliderChange()方法将滑块值换算为像素偏移量。
 
-   ```screen
+   ```typescript
    sliderChange(value: number, mode: SliderChangeMode) {
      // Only start when the slider drag is completed to avoid frequent calculations.
      if ((mode === SliderChangeMode.End) && (value !== this.currentTranslateData[this.currentTranslateIndex])) {
@@ -113,7 +113,7 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
    }
    ```
 
-   ```screen
+   ```typescript
    flushPixelMapChange() {
      setTimeout(() => {
        this.drawImageOnCanvas();
@@ -122,7 +122,7 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
    ```
 2. 在drawImageOnCanvas()方法中绘制图片时，将平移偏移量叠加到最终坐标。
 
-   ```screen
+   ```typescript
    // Canvas drawing
    drawImageOnCanvas() {
      // ...
@@ -152,8 +152,8 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
            this.savePixelMap = this.canvasRenderingContext.getPixelMap(0, 0, this.containerWidth, this.containerHeight);
          }
        }).catch((err: BusinessError) => {
-         hilog.error(DOMAIN, TAG, `Failed to getImageInfo. Code: ${err.code}, message: ${err.message}`)
-       })
+        hilog.error(DOMAIN, TAG, `Failed to getImageInfo. Code: ${err.code}, message: ${err.message}`)
+      })
      } catch (error) {
        hilog.error(DOMAIN, TAG, '%{public}s, %{public}s', 'Canvas drawing failed:', JSON.stringify(error));
      }
@@ -166,20 +166,20 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
 
 点击图片旋转按钮，改变图片显示方向。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/P8XQ8gXIQ46ObmbS50L_Sw/zh-cn_image_0000002811166800.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E4144D36691391C03C4F173620F7721FC61858B934384C5FA48318FB90D47A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/No7079cIQUSIEyturStEuw/en-us_image_0000003600081923.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CA568F1F807DC7615A4CCB58272F7543F635C06D13B2F830FFD66557CFD19E7)
 
 ### 实现原理
 
-1. 通过[rotateSync()](https://developer.huawei.ditamap)方法，对像素图执行-90°逆时针旋转，旋转后像素图宽高互换，重新排列像素数据。
+1. 通过[rotateSync()](../harmonyos-references/arkts-apis-image-pixelmap.md#rotatesync12)方法，对像素图执行-90°逆时针旋转，旋转后像素图宽高互换，重新排列像素数据。
 2. 旋转导致图片宽高比反转，重新计算图片在画布中的居中显示尺寸与位置，通过calculateImageDisplaySize()方法交换基准宽高，确保旋转后图片仍正确适配画布。
 
 ### 开发步骤
 
 1. 定义clonePixelMap()方法克隆像素图，避免直接修改原始数据。
 
-   通过[getImageInfoSync()](https://developer.huawei.ditamap)获取图像像素信息，使用[readPixelsToBufferSync()](https://developer.huawei.ditamap)按照PixelMap的像素格式，读取PixelMap的图像像素数据写入缓冲区，并调用[createPixelMapSync()](https://developer.huawei.ditamap)通过图片解码参数创建PixelMap对象。
+   通过[getImageInfoSync()](../harmonyos-references/arkts-apis-image-pixelmap.md#getimageinfosync12)获取图像像素信息，使用[readPixelsToBufferSync()](../harmonyos-references/arkts-apis-image-pixelmap.md#readpixelstobuffersync12)按照PixelMap的像素格式，读取PixelMap的图像像素数据写入缓冲区，并调用[createPixelMapSync()](../harmonyos-references/arkts-apis-image-imagesource.md#createpixelmapsync12)通过图片解码参数创建PixelMap对象。
 
-   ```screen
+   ```typescript
    clonePixelMap(pixelMap: PixelMap, desiredPixelFormat?: image.PixelMapFormat): PixelMap {
      try {
        // Obtain image pixel information.
@@ -201,7 +201,7 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
    ```
 2. 在getStartEditPixelMap()中，根据编辑模式通过clonePixelMap()拷贝PixelMap对象并返回。
 
-   ```screen
+   ```typescript
    getStartEditPixelMap(mode: EditType): PixelMap {
      if (this.editMode !== mode) {
        this.editMode = mode;
@@ -241,9 +241,9 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
      return this.clonePixelMap(target!);
    }
    ```
-3. 在PixelMapManager类中定义rotateImage()方法，调用getStartEditPixelMap()获取当前编辑用的PixelMap对象，并执行[rotateSync()](https://developer.huawei.ditamap)传入-90，使图片在每次点击时逆时针旋转90°，并更新预览。
+3. 在PixelMapManager类中定义rotateImage()方法，调用getStartEditPixelMap()获取当前编辑用的PixelMap对象，并执行[rotateSync()](../harmonyos-references/arkts-apis-image-pixelmap.md#rotatesync12)传入-90，使图片在每次点击时逆时针旋转90°，并更新预览。
 
-   ```screen
+   ```typescript
    rotateImage() {
      // Obtain the cloned baseline pixel image.
      const px = this.getStartEditPixelMap(EditType.ROTATION);
@@ -261,7 +261,7 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
    * 当isRotate为true：不重新按宽高比计算，直接将上一次的displaySize宽高互换。
    * 当isRotate为false：正常按图片宽高比与容器宽高比计算适配尺寸。
 
-   ```screen
+   ```typescript
    calculateImageDisplaySize(): ImageDisplaySize {
      // ...
 
@@ -304,7 +304,7 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
    ```
 5. 在页面点击事件中，调用PixelMapManager的rotateImage()执行图片旋转。并通过flushPixelMapChange()方法，执行drawImageOnCanvas()重绘显示图片旋转效果。
 
-   ```screen
+   ```typescript
    rotateImage() {
      this.isRotate = true;
      this.pixelMapManager?.rotateImage();
@@ -312,7 +312,7 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
    }
    ```
 
-   ```screen
+   ```typescript
    // Clear the canvas.
    this.canvasRenderingContext.clearRect(0, 0, this.containerWidth, this.containerHeight);
 
@@ -347,20 +347,20 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
 
 点击镜像翻转按钮，使图片进行水平翻转。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/IekOeXNhTfOXT7jspGKafw/zh-cn_image_0000002839206721.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EB52CF052B25BB9970FCE31377A9B3876EC57DAF67015DD19D7C0CC4564BB48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/McCHOABzTZS3_7s8PHZHWg/en-us_image_0000003600141870.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEC137DBBF023D3C044C2B968DD47D744F56547FB777F3613A14B37194F4875D)
 
 ### 实现原理
 
-通过[flip()](https://developer.huawei.ditamap)方法，根据输入的条件对图片进行翻转。
+通过[flip()](../harmonyos-references/arkts-apis-image-pixelmap.md#flip9-1)方法，根据输入的条件对图片进行翻转。
 
 * horizontal：true表示进行水平翻转；false表示不进行水平翻转。
 * vertical：true表示进行垂直翻转；false表示不进行垂直翻转。
 
 ### 开发步骤
 
-1. 在PixelMapManager类中定义mirrorImage()，调用[flip()](https://developer.huawei.ditamap)方法对图片进行翻转，并更新预览。
+1. 在PixelMapManager类中定义mirrorImage()，调用[flip()](../harmonyos-references/arkts-apis-image-pixelmap.md#flip9-1)方法对图片进行翻转，并更新预览。
 
-   ```screen
+   ```typescript
    mirrorImage(mirrorType: MirrorType) {
      // Obtain the cloned baseline pixel image.
      const px = this.getStartEditPixelMap(EditType.MIRROR);
@@ -377,7 +377,7 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
    ```
 2. 在页面点击事件中，调用PixelMapManager的mirrorImage()方法执行图片翻转。并通过flushPixelMapChange()方法，执行drawImageOnCanvas()触发Canvas重绘，实现图片镜像翻转效果。
 
-   ```screen
+   ```typescript
    mirrorImage() {
      this.pixelMapManager?.mirrorImage(MirrorType.CLOCKWISE);
      this.flushPixelMapChange(); // Canvas redraw.
@@ -390,18 +390,18 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
 
 滑动Slider，图片按照比例进行缩小或放大。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/BiepKZf-TvmFPHMw7DNapg/zh-cn_image_0000002811006816.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C2203BAD6C7BDE039782392A757C247A30AC361238104305517EBD8BE1EB142)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/-_ALp_s3R9qabHd4JTIz6A/en-us_image_0000003600201412.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=13D90E720872FDA8A8DFA97C2129F310512585BFBDF4590564E371A4CF9700A6)
 
 ### 实现原理
 
-1. 通过[scale()](https://developer.huawei.ditamap)方法，根据输入宽高的缩放倍数对图片进行缩放。
+1. 通过[scale()](../harmonyos-references/arkts-apis-image-pixelmap.md#scale9-1)方法，根据输入宽高的缩放倍数对图片进行缩放。
 2. 缩放后像素图尺寸变化，在calculateImageDisplaySize()方法中，根据缩放因子重新计算图片在画布中的显示尺寸。
 
 ### 开发步骤
 
-1. 在PixelMapManager类中定义editImageScale()，调用[scale()](https://developer.huawei.ditamap)方法根据传入的缩放系数对图片进行缩放。
+1. 在PixelMapManager类中定义editImageScale()，调用[scale()](../harmonyos-references/arkts-apis-image-pixelmap.md#scale9-1)方法根据传入的缩放系数对图片进行缩放。
 
-   ```screen
+   ```typescript
    async editImageScale(scale: number) {
      // Obtain the cloned baseline pixel image.
      const px = this.getStartEditPixelMap(EditType.SCALE);
@@ -458,7 +458,7 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
    ```
 3. 滑动Slider时，调用sliderZoomChange()方法，在滑动结束时且值发生变化后，将value除以100作为缩放系数传入editImageScale()中执行像素级缩放，并通过flushPixelMapChange()执行drawImageOnCanvas()方法重绘显示缩放效果。
 
-   ```screen
+   ```typescript
    async sliderZoomChange(value: number, mode: SliderChangeMode) {
      if ((mode === SliderChangeMode.End) && (value !== this.currentZoom)) {
        let zoom = value / 100;
@@ -475,7 +475,7 @@ content_hash: sha256:abf4d4c628d91a21c87b206ff3aeceb82ab361261ed84da8299e9b8dca6
 
 滑动Slider，调节图片显示亮度。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/13guokk2Q0SNI3isNb87tQ/zh-cn_image_0000002839126711.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=81C96CBFBC7C16013A75A7278867700E234ED3629B9629831580843147CBA7D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Vxk8xfFMQ-eog1cZrCgvjw/en-us_image_0000003600081927.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9CE9FB5BEDAFEB5143E4D594F94CBEBE01ADA49E4DD5606A5A2C9A19C98B870)
 
 ### 实现原理
 
@@ -499,7 +499,7 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
 
 1. 定义execColorInfo()接收像素缓冲区、上次值、当前值、调节类型，计算调整后的RGB值，并确保值转回0~255范围内，返回处理后的缓冲区。
 
-   ```screen
+   ```typescript
    export function execColorInfo(bufferArray: ArrayBuffer, last: number, cur: number, hsvIndex: number) {
      // ...
 
@@ -537,7 +537,7 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
    ```
 2. 在Worker线程中接收主线程消息，调用execColorInfo()处理后返回结果。
 
-   ```screen
+   ```typescript
    let workerPort: ThreadWorkerGlobalScope = worker.workerPort;
 
    /**
@@ -559,10 +559,7 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
 
    3.1 定义processAdjustWorker()方法，获取像素buffer发送至Worker子线程。
 
-   ```screen
-   <!-- @[adjust_worker](https://gitcode.com/HarmonyOS_Samples/image-canvas-edit/blob/master/entry/src/main/ets/utils/PixelMapManager.ets) -->   
-
-   ``` TypeScript
+   ```typescript
    private processAdjustWorker(value: number, buffer: ArrayBuffer, adjustType: AdjustType): Promise<ArrayBuffer> {
      return new Promise((resolve) => {
        const message = new MessageItem(buffer, CommonConstants.SLIDER_MAX, value, adjustType);
@@ -577,11 +574,10 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
      });
    }
    ```
-   ```
 
    3.2 定义adjustImage()方法，调用processAdjustWorker()并传入当前亮度滑块值、像素buffer、调节类型（亮度），将处理后的buffer写回PixelMap。
 
-   ```screen
+   ```typescript
    async adjustImage(currentAdjustData: number[]) {
      // Obtain the cloned baseline pixel image.
      const px = this.getStartEditPixelMap(EditType.ADJUST);
@@ -613,9 +609,9 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
        const roundedValue = Math.round(value);
        this.currentAdjustData[this.currentAdjustType] = roundedValue;
        this.paramValues[this.currentAdjustType] = roundedValue;
-       this.deviceListDialogController.open(); // Display loading pop-up window.
+       this.loadingDialogController.open(); // Display loading pop-up window.
        await this.pixelMapManager?.adjustImage(this.paramValues);
-       this.deviceListDialogController.close(); // Close pop-up window.
+       this.loadingDialogController.close(); // Close pop-up window.
        this.flushPixelMapChange();
      }
    }
@@ -627,15 +623,15 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
 
 滑动Slider，调节图片透明度。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/YqIWT-QXT4GG-u99Q9O1MA/zh-cn_image_0000002811166802.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=51609989719D120D22896A52AC9E1F003CC7AE91668B48DE37274B0AF99BBA93)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/XUCG_d4XQQGEyV0KFKqwew/en-us_image_0000003600141874.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=F10A70F412B0C1D5C398A038BCFE8C7BD3661EDCFA852647EA93A25E8ADA4EFA)
 
 ### 实现原理
 
-具体实现原理可参考基于PixelMap实现图片编辑的图片透明度调节[实现原理](https://developer.huawei.ditamap)。
+具体实现原理可参考基于PixelMap实现图片编辑的图片透明度调节[实现原理](../doccenter-scenario/bpta-pixelmap-image-editing.md#section995644621711)。
 
 ### 开发步骤
 
-具体开发步骤可参考基于PixelMap实现图片编辑的图片透明度调节[开发步骤](https://developer.huawei.ditamap)。
+具体开发步骤可参考基于PixelMap实现图片编辑的图片透明度调节[开发步骤](../doccenter-scenario/bpta-pixelmap-image-editing.md#section1682132314184)。
 
 ## 图片饱和度调节
 
@@ -643,7 +639,7 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
 
 滑动Slider，调节图片饱和度。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/aD7hacuASciYo6vcuZymTA/zh-cn_image_0000002839206723.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A9314D579A86F202D4C68F874B257932DB3D94CDC95EDD2ECCB4984831E4383)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/LE8PLEl3Soa8fOx0fvBAxA/en-us_image_0000003600201416.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC1482E00A04B73E92C03C45F439F39766BBD474ED68F58E247149E224300C60)
 
 ### 实现原理
 
@@ -674,7 +670,7 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
 
 1. 在execColorInfo()内，提取图片RGB值并进行归一化处理，并调整饱和度向灰度值靠近或远离，将调整后的值转回0~255范围内写入缓冲区。
 
-   ```screen
+   ```typescript
    export function execColorInfo(bufferArray: ArrayBuffer, last: number, cur: number, hsvIndex: number) {
      // ...
 
@@ -719,9 +715,9 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
    }
    ```
 2. 创建Worker线程接收主线程消息，调用execColorInfo()处理后返回结果。Worker实例初始化及与主线程通信，参考：图片亮度调节[开发步骤](bpta-pixelmap-canvas-image-editing.md#开发步骤-6)。
-3. 在adjustImage()中，调用processAdjustWorker()将处理后的缓冲区传入[writeBufferToPixelsSync()](https://developer.huawei.ditamap)，写入PixelMap。
+3. 在adjustImage()中，调用processAdjustWorker()将处理后的缓冲区传入[writeBufferToPixelsSync()](../harmonyos-references/arkts-apis-image-pixelmap.md#writebuffertopixelssync12)，写入PixelMap。
 
-   ```screen
+   ```typescript
    async adjustImage(currentAdjustData: number[]) {
      // Obtain the cloned baseline pixel image.
      const px = this.getStartEditPixelMap(EditType.ADJUST);
@@ -753,7 +749,7 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
 
 选中黑白滤镜，图片显示黑白效果。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/HmQmIETQQFSomBYyQmZRAA/zh-cn_image_0000002811006818.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=F10432FB6C9A2B3C5A6645B4C3EB6AC6F8E69CC083432357EFBC40D2A2B569D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/IrRw_rcYTD2aw8U1rlikog/en-us_image_0000003600081925.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=1228A2D1ADA1C41F7D1E948AF3C6CD33473DE3A2B8AC6BD22B1E7B2AF37298E6)
 
 ### 实现原理
 
@@ -765,7 +761,7 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
 
    type为FilterType.GRAYSCALE：调用[grayscale()](../harmonyos-references/js-apis-effectkit.md#grayscale)给图片添加灰度效果。
 
-   ```screen
+   ```typescript
    /**
     * Filter type
     */
@@ -778,7 +774,7 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
    }
    ```
 
-   ```screen
+   ```typescript
    async handleFilter(type: FilterType) {
      // Obtain the cloned baseline pixel image.
      let px: PixelMap = this.getStartEditPixelMap(EditType.FILTER);
@@ -822,15 +818,15 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
 
 选中高亮滤镜，图片显示高亮效果。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/BFHZLFjQSN-iEUdkc2raUQ/zh-cn_image_0000002839126713.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA9A22703FFC771BAE7967CAC26151ACE8D4B75532DE7EC94F9F06FC0E26FC2E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/AT-6oYAUSY2TBDpU8Ej1gw/en-us_image_0000003600141872.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDB334F2AF5D2CC81DB843A7BD8519AA060737956929746F098B83D90E2DE895)
 
 ### 实现原理
 
-具体实现原理可参考基于PixelMap实现图片编辑的图片高亮滤镜[实现原理](https://developer.huawei.ditamap)。
+具体实现原理可参考基于PixelMap实现图片编辑的图片高亮滤镜[实现原理](../doccenter-scenario/bpta-pixelmap-image-editing.md#section93811654111718)。
 
 ### 开发步骤
 
-具体开发步骤可参考基于PixelMap实现图片编辑的图片高亮滤镜[开发步骤](https://developer.huawei.ditamap)。
+具体开发步骤可参考基于PixelMap实现图片编辑的图片高亮滤镜[开发步骤](../doccenter-scenario/bpta-pixelmap-image-editing.md#section44851932151820)。
 
 ## 图片反转滤镜
 
@@ -838,15 +834,15 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
 
 选中反转滤镜，图片显示反转效果。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/PB768AYsRVGRgB7k743KuA/zh-cn_image_0000002811166804.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=01491C489B9CC24A4FE28A8D183D8990B13B398C25B8599DEBAEA51142E94DAB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/zipmgfmBRlyXIbNs-Lobnw/en-us_image_0000003600201414.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A194210199404DB42F910342477EFC765A30602860A989673B105CFEC0D04FF)
 
 ### 实现原理
 
-具体实现原理可参考基于PixelMap实现图片编辑的图片反转滤镜[实现原理](https://developer.huawei.ditamap)。
+具体实现原理可参考基于PixelMap实现图片编辑的图片反转滤镜[实现原理](../doccenter-scenario/bpta-pixelmap-image-editing.md#section13668105616177)。
 
 ### 开发步骤
 
-具体开发步骤可参考基于PixelMap实现图片编辑的图片反转滤镜[开发步骤](https://developer.huawei.ditamap)。
+具体开发步骤可参考基于PixelMap实现图片编辑的图片反转滤镜[开发步骤](../doccenter-scenario/bpta-pixelmap-image-editing.md#section762153411810)。
 
 ## 图片模糊滤镜
 
@@ -854,15 +850,15 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
 
 选中模糊滤镜，图片显示模糊效果。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/uvt93a2VTN6nTEh9pmEJjA/zh-cn_image_0000002839206725.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB77F6F515BE88A4203E2FD332D479380477A629570D87CFDB21DE7382EFE10F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/IgnmMNPHRtSNywkf9LK-eA/en-us_image_0000003600081926.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=9956762FA77582602FF628089D5304DFC8F9928A58B948DB529D85251D2CD2AB)
 
 ### 实现原理
 
-具体实现原理可参考基于PixelMap实现图片编辑的图片模糊滤镜[实现原理](https://developer.huawei.ditamap)。
+具体实现原理可参考基于PixelMap实现图片编辑的图片模糊滤镜[实现原理](../doccenter-scenario/bpta-pixelmap-image-editing.md#section111617598176)。
 
 ### 开发步骤
 
-具体开发步骤可参考基于PixelMap实现图片编辑的图片模糊滤镜[开发步骤](https://developer.huawei.ditamap)。
+具体开发步骤可参考基于PixelMap实现图片编辑的图片模糊滤镜[开发步骤](../doccenter-scenario/bpta-pixelmap-image-editing.md#section24363011810)。
 
 ## 图片水印编辑
 
@@ -870,7 +866,7 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
 
 点击水印编辑，在弹窗中输入水印内容为图片添加水印，同时可以调整水印的位置、大小、透明度、旋转角度、选择是否重复等。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/r2kP6pwLSxS0dtUFb2fgVg/zh-cn_image_0000002811006820.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=45A9A5BDD833A022256A7558D87A9F11E4DD97C306C32BD6C4701BB486559503)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/a0MszhPSSBOH-1VxIABtVg/en-us_image_0000003600081928.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A5CF6702772DCF254185AF5A5A55AD48D9DED5EDDB207E7C83583B0DB1C3DE3)
 
 ### 实现原理
 
@@ -882,17 +878,17 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
 
    1. 通过getImageInfo()获取图片原始尺寸，调用[px2vp()](../harmonyos-references/arkts-apis-uicontext-uicontext.md#px2vp12)将px转为vp。
 
-      ```screen
-      // Obtain the cloned baseline pixel image.
-      const px = this.getStartEditPixelMap(EditType.WATER);
-      const imageInfo = await px.getImageInfo();
-      const size = imageInfo.size;
-      const imageWidth = uiContext.px2vp(size?.width);
-      const imageHeight = uiContext.px2vp(size?.height);
+      ```typescript
+       // Obtain the cloned baseline pixel image.
+       const px = this.getStartEditPixelMap(EditType.WATER);
+       const imageInfo = await px.getImageInfo();
+       const size = imageInfo.size;
+       const imageWidth = uiContext.px2vp(size?.width);
+       const imageHeight = uiContext.px2vp(size?.height);
       ```
    2. 通过[OffscreenCanvas](../harmonyos-references/ts-components-offscreencanvas.md)创建离屏画，调用[getContext()](../harmonyos-references/ts-components-offscreencanvas.md#getcontext10)创建二维渲染上下文的OffscreenCanvasRenderingContext2D对象，以及通过[drawImage()](../harmonyos-references/ts-components-canvas-common-method.md#drawimage-1)将原图绘制到Canvas上，并设置水印字体、填充色、透明度。
 
-      ```screen
+      ```typescript
       // Create offscreenCanvas.
       const offscreenCanvas = new OffscreenCanvas(imageWidth, imageHeight);
       // Get the drawing context of the offscreenCanvas component.
@@ -911,7 +907,7 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
       * 有旋转时：保存当前的绘图上下文，移动坐标至水印文字中心，顺时针旋转坐标轴，以水印内容为原点进行绘制，并将保存的绘图上下文进行恢复。
       * 无旋转时：直接通过[fillText()](../harmonyos-references/ts-components-canvas-common-method.md#filltext)进行绘制。
 
-      ```screen
+      ```typescript
       // Measure text width and calculate watermark position.
       const textMetrics = offscreenCanvasContext.measureText(config.text);
       const textWidth = textMetrics.width;
@@ -932,9 +928,9 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
         offscreenCanvasContext.fillText(config.text, position.x, position.y + textHeight);
       }
       ```
-   4. 通过[getPixelMap()](https://developer.huawei.ditamap)方法从Canvas中获取绘制后的PixelMap后，更新预览，并保存PixelMap。
+   4. 通过[getPixelMap()](../harmonyos-references/ts-components-canvas-common-method.md#getpixelmap)方法从Canvas中获取绘制后的PixelMap后，更新预览，并保存PixelMap。
 
-      ```screen
+      ```typescript
       const watermarkedPixelMap = offscreenCanvasContext.getPixelMap(0, 0, imageWidth, imageHeight);
       Logger.info(TAG, 'Watermark added successfully');
       this.notifyPreviewUpdate(watermarkedPixelMap);
@@ -942,7 +938,7 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
       ```
 2. 绘制重复水印时，在addRepeatedWatermark()内通过actualSpacing控制水印内容间距，并通过双层for循环平铺绘制水印。
 
-   ```screen
+   ```typescript
    const defaultSpacing: SpacingConfig = { x: 200, y: 150 };
    const actualSpacing = spacing || defaultSpacing;
    // ...
@@ -962,7 +958,7 @@ B\_new = B\_original \* factorfactor = 当前调节值 / 100
    ```
 3. 在点击事件中调用addWatermark()方法，定义config水印配置对象，通过判断变量isRepeated调用对应方法，传入config对象及PixelMap。并通过flushPixelMapChange()方法，执行drawImageOnCanvas()将更新后的PixelMap绘制到Canvas，实现图片水印内容的添加。
 
-   ```screen
+   ```typescript
    // Add watermark
    private async addWatermark() {
      if (!this.previewPixelMap || this.watermarkText.trim() === '') {

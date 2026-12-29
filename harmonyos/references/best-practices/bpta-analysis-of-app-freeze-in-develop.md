@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-analysis-of-app-freeze-in-develop
-title: 应用冻屏类问题分析
-breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 应用冻屏类问题分析
+title: 应用冻屏问题分析
+breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 应用冻屏问题分析
 category: best-practices
-scraped_at: 2026-10-16T07:06:52+08:00
-doc_updated_at: 2026-10-15
+scraped_at: 2026-12-29T10:56:59+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:da316845635848a8e865cc7897cfa5b70b9d2fe7f52760a63de18aba6b76259c
 ---
 

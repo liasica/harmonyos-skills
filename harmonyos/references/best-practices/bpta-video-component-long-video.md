@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-video-comp
 title: 基于Video组件播放长视频
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 基于Video播放视频系列开发实践 > 基于Video组件播放长视频
 category: best-practices
-scraped_at: 2026-12-19T07:35:26+08:00
-doc_updated_at: 2026-08-26
-content_hash: sha256:cf8b9829d2faee5da9615cb4306421f55d342f43862354016b7823b7e6095609
+scraped_at: 2026-12-29T10:56:49+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:79fccf1bdcff26630f4c67ff1c30a6e24edf6066c6be98abee0247cbf18f4183
 ---
 
 ## 概述
@@ -16,16 +16,16 @@ Video组件可用于播放视频文件并控制其播放状态。本文针对市
 
 本文主要介绍以下场景的实现：
 
-* [基础播控](bpta-video-component-long-video.md#section42611837143314)
-* [视频首帧显示](bpta-video-component-long-video.md#section144531238153517)
-* [横竖屏切换和旋转感知](bpta-video-component-long-video.md#section1047075173619)
-* [跳转播放](bpta-video-component-long-video.md#section15644530123614)
-* [前台小窗播放](bpta-video-component-long-video.md#section1141713610409)
-* [点击按钮选择倍速](bpta-video-component-long-video.md#section738062610377)
-* [长按视频倍速](bpta-video-component-long-video.md#section107981344143717)
-* [循环播放](bpta-video-component-long-video.md#section1024864191117)
-* [音量设置](bpta-video-component-long-video.md#section131242023153813)
-* [接入播控中心](bpta-video-component-long-video.md#section156851949193813)
+* [基础播控](bpta-video-component-long-video.md#基础播控)
+* [视频首帧显示](bpta-video-component-long-video.md#视频首帧显示)
+* [横竖屏切换和旋转感知](bpta-video-component-long-video.md#横竖屏切换和旋转感知)
+* [跳转播放](bpta-video-component-long-video.md#跳转播放)
+* [前台小窗播放](bpta-video-component-long-video.md#前台小窗播放)
+* [点击按钮选择倍速](bpta-video-component-long-video.md#点击按钮选择倍速)
+* [长按视频倍速](bpta-video-component-long-video.md#长按视频倍速)
+* [循环播放](bpta-video-component-long-video.md#循环播放)
+* [音量设置](bpta-video-component-long-video.md#音量设置)
+* [接入播控中心](bpta-video-component-long-video.md#接入播控中心)
 
 ## 基础播控
 
@@ -33,7 +33,7 @@ Video组件可用于播放视频文件并控制其播放状态。本文针对市
 
 通过Video组件实现视频基础播放控制能力，包括播放视频、暂停播放等操作。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/A0VGrTIeT-eoaIheIX0Stw/zh-cn_image_0000002810551772.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF48F0CF454E9218D9D30EDE673713014DD56E3FAF277A08ED7FEAE202E49B56 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ztHqXrwbQTihyUOx5QM-9g/en-us_image_0000003600141452.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF136F5E19FB0ED00B65BB426AB55B266B3CF840A28893FA90EFDEAFC53893F5 "Click to enlarge")
 
 ### 实现原理
 
@@ -41,7 +41,7 @@ Video组件可用于播放视频文件并控制其播放状态。本文针对市
 
 Video组件的接口和状态变化关系如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/F1pztLTSQOOl6t6QRkr6xg/zh-cn_image_0000002810551778.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8B91B287AAC10E5663501A69C42793931A5A2790C04C995C534D951CE5C0F58 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ARRXTzAjSAO8xbiRM0Zw0w/en-us_image_0000003600199994.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=D35760AE2EE506397E192E41CCBA1886FA894FC310F6B3CE257EC31779655686)
 
 ### 开发步骤
 
@@ -60,7 +60,7 @@ Video组件和Video控制器的基础使用请参考：[视频播放 (Video)](..
 
 长视频未播放时，显示视频资源的首帧画面或特定画面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/gi9hOUCeSwa6lwbTsP16oA/zh-cn_image_0000002838551701.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A89AF14A2859C8FBCC1134E9A679FD39E08143255D872EB64B78A9A573B9865 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/ZHJD_4gBT7GVD3qXOSoznQ/en-us_image_0000003600081506.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=88EFDDC88EE19340FBC26878F1E007A7A45C430D4094DBE3AFEFD993D3D9D485)
 
 ### 实现原理
 
@@ -75,8 +75,8 @@ Video组件要实现视频未播放时显示预览画面，设置方式有如下
 
 | 实现方案 | 优点 | 缺点 | 适用场景 |
 | --- | --- | --- | --- |
-| previewUri | 1. 灵活性高，可自定义图片内容，不依赖视频首帧。 2. 通过静态图片替代视频首帧解码，减少初始化资源消耗。 3. 支持复用已有图片资源。 | 1. 需要手动处理预览画面，代码复杂度相对较高。 2. 开发和维护的复杂性相对较高。 3. 预览图需要单独存储和加载，消耗额外存储空间。 | 适用于自定义视频封面、网络视频预加载优化或需缓存首帧图片的场景。 |
-| showFirstFrame | 1. 简单易用，通过布尔值即可控制是否显示视频首帧。 2. 无需手动处理代码逻辑。 3. 只加载显示视频第一帧，资源占用相对较低。 | 1. 定制性弱，无法自定义首帧画面。 2. 当视频第一帧为空白或黑屏时，影响用户体验。 3. 网络视频需等待下载完成后才能解码显示首帧。 | 适合本地视频，对首帧实时性要求高，且希望简化代码逻辑的场景。 |
+| previewUri | 1. 灵活性高，可自定义图片内容，不依赖视频首帧。  2. 通过静态图片替代视频首帧解码，减少初始化资源消耗。  3. 支持复用已有图片资源。 | 1. 需要手动处理预览画面，代码复杂度相对较高。  2. 开发和维护的复杂性相对较高。  3. 预览图需要单独存储和加载，消耗额外存储空间。 | 适用于自定义视频封面、网络视频预加载优化或需缓存首帧图片的场景。 |
+| showFirstFrame | 1. 简单易用，通过布尔值即可控制是否显示视频首帧。  2. 无需手动处理代码逻辑。  3. 只加载显示视频第一帧，资源占用相对较低。 | 1. 定制性弱，无法自定义首帧画面。  2. 当视频第一帧为空白或黑屏时，影响用户体验。  3. 网络视频需等待下载完成后才能解码显示首帧。 | 适合本地视频，对首帧实时性要求高，且希望简化代码逻辑的场景。 |
 
 ### 开发步骤
 
@@ -101,7 +101,7 @@ previewUri使用示例请参考：[示例1（视频播放基础用法）](../har
 
 播放视频时，可通过点击全屏图标按钮实现全屏播放，或通过旋转设备进行横竖屏切换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/2O9eg6LURVSzjGpQk3dqXw/zh-cn_image_0000002810551780.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=595E40BC8E00C35DDC46EE734DDF1F21F343AC8DE4F2F072F7C6D4EC21251BF1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/jUbkYWF4TLqMIXBHcKf2Bg/en-us_image_0000003600141453.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=F699C4CC0B5581A1EFD3862EA240E6FB1DBDF19E4E9FDD6A1393DC5A2FD87D0D)
 
 ### 实现原理
 
@@ -111,6 +111,7 @@ previewUri使用示例请参考：[示例1（视频播放基础用法）](../har
 
   须提前打开设备的控制中心，取消旋转锁定，否则自动旋转不生效。
 * 手动切换：通过[setPreferredOrientation()](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9)设置应用的主窗口显示方向：
+
   + USER\_ROTATION\_LANDSCAPE：旋转到横屏。
   + USER\_ROTATION\_PORTRAIT：旋转到竖屏。
 
@@ -120,7 +121,7 @@ previewUri使用示例请参考：[示例1（视频播放基础用法）](../har
 
 1. 在模块级配置文件module.json5中，设置窗口显示方向[Orientation](../harmonyos-references/arkts-apis-window-e.md#orientation9)的字段值为AUTO\_ROTATION\_RESTRICTED。
 
-   ```json
+   ```json5
    "orientation": "auto_rotation_restricted",
    ```
 
@@ -188,7 +189,7 @@ previewUri使用示例请参考：[示例1（视频播放基础用法）](../har
 
 通过点击或拖动自定义进度条，实现视频跳转至指定时间进行播放功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/hgTyLR5HSgiuAgqmipItlQ/zh-cn_image_0000002810551776.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8CEA35082BBA6DCC2A754611DF5895C7DBBAE7E0738722AC79FFD805C51DF76 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/lc2pc5w4Rt2rgp9gm6tRFQ/en-us_image_0000003600199995.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF6189003FC201CE5965B5A92F98F9986CB525FB4A319EE7F8211F7A6EE2F7E4)
 
 ### 实现原理
 
@@ -230,7 +231,7 @@ Video组件自带的控制栏由[controls](../harmonyos-references/ts-media-comp
 
 播放视频时，向下滑动视频列表，Video组件从页面消失后，视频以小窗口模式进行播放，同时用户可以进行其它操作，提升使用体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/gULkcZaGS6WZy28BAJMNTQ/zh-cn_image_0000002810391772.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=98E5283CA594421C869F98BA077562C3BD07B7957BA9F2D9C799E32BDA5F24E5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/8FAT9pojSEa1gfEmppIYFA/en-us_image_0000003600081507.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A8AE9C52B91B1079222A86C74CE12E8A92F32618E839A24F491CA49CDD54009)
 
 ### 实现原理
 
@@ -308,9 +309,9 @@ Video组件不支持视频以画中画模式播放，如需使用画中画模式
 
 ### 场景描述
 
-视频横屏时，通过点击按钮选择预设播放速度，实现视频倍速（1.0、1.25、1.75或2.0速度）播放。
+视频横屏时，通过点击按钮选择预设播放速度，实现视频倍速（1.0、1.25、1.75或2.0倍速）播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/zMST8Uv_Ta2pSnkgFGGqfQ/zh-cn_image_0000002838671715.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=12533583E440318D37D0EE4EDCF35A860BB600F7F2847E428CA6AF48089107E3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/EoP_9ucqR3ektI_12xTPrA/en-us_image_0000003600141454.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6644CEB9ED43736DF898EC4D682F77B535338ED0C6BFAD998F5EBDD17ED3185)
 
 ### 实现原理
 
@@ -376,7 +377,7 @@ Video组件支持通过currentProgressRate参数（参考[VideoOptions对象说�
 
 视频横屏时，长按屏幕可实现2倍速播放，离手后视频恢复至默认1倍速播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/xiqAxVNeRsSGYqnDcUhxOQ/zh-cn_image_0000002838671713.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=D13C53D650F2C19DC003F086B0503C82C24F0F2F9B30EBE3E795BCEA3423872F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/QtlhAzO7T3-fEK_N00ubZA/en-us_image_0000003600199996.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB800575FEF145E7FB4CA555AE02A36E7CBEC0987BF2DB741AED23212EE83D98)
 
 ### 实现原理
 
@@ -416,7 +417,7 @@ Video组件支持通过currentProgressRate参数（参考[VideoOptions对象说�
 
 视频播放结束后，立即重新开始播放，以实现无缝循环播放的效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/i2oeMRULTqW0IK_5b39Rcg/zh-cn_image_0000002838671711.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C69859D54191473B614893C5E78D884F1F2B5F0898F3099E26C6512B73FC03A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/GJx8_rIqQFG9ijLi15RB1Q/en-us_image_0000003600081508.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=09B49FB5409D5DF8CFB989C7404F8B4A7C4B6EECF79123F80E05A5CF5597E7B8)
 
 ### 实现原理
 
@@ -445,7 +446,7 @@ Video({
 
 滑动调节音量是视频应用中的常见交互：在播放界面左侧上下滑动，即可快速调节音量，无需中断观看，从而提升用户的观看体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/IuHHoMzES92l4E9TT77-jg/zh-cn_image_0000002810391774.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=A461D773C9FE27ACC0F552B2D2447B317A27F5024CAA7735056CAA14145BC782 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/zb38U-Z3SP6NjTB1NdynyA/en-us_image_0000003600141455.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=B544317553684ABDC49EADE429E16782962348898B9559D5EA0D49832FA7C850)
 
 ### 实现原理
 
@@ -499,7 +500,7 @@ Video({
 
 Video组件播放视频时，可以通过控制中心，实现视频的播放、暂停、切换视频、跳转播放、点击拉起应用等功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/-HOv7gH3SXaYj1rN1qj3zA/zh-cn_image_0000002810391764.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=2726520B124F66D1985CAD3B654F7CAB4EE59804AD964AD5C9948898A4D90F13 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/wCq6r2O7Q3-JdbU_OhRabw/en-us_image_0000003600199997.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=B94FAAFD9566D57A90D330B86767BABD3E6C7D6D603C3D782794D2E7FE27DCD5)
 
 ### 实现原理
 
@@ -523,7 +524,7 @@ Video组件播放视频时，可以通过控制中心，实现视频的播放、
          // Activate session.
          this.avSession.activate()
            .then(() => {
-             Logger.info(TAG, `AVSession activate successed`);
+             Logger.info(TAG, `AVSession activate succeeded`);
            })
            .catch((err: BusinessError) => {
              BackgroundTaskManager.stopContinuousTask(this.context);

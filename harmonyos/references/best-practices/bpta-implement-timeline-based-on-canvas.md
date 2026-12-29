@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-implement-
 title: 基于Canvas实现录像回放时间轴
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 基于Canvas实现录像回放时间轴
 category: best-practices
-scraped_at: 2026-12-19T07:35:31+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:5a41c1a906bbc6a3bbf430182a0152ab33bb7352e2e3ad707aa83b46fc36a3a1
+scraped_at: 2026-12-29T10:56:53+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:ededa7e70afd8f920e4b03b226399fbdc9b2b5ccf5e7570cf59362e0d204451f
 ---
 
 ## **概述**
@@ -31,7 +31,7 @@ TimeBarView组件采用分层绘制，依次为刻度线、中间线、视频区
 
 **图1** 时间-像素映射示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/GULYz8o-SlycNYiUs1Ot1A/zh-cn_image_0000002839126755.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FEB5FB62BBC03B92A79C5CDDDE671E2F464D7003FF61EB109864627912D8D24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/FVl4V_nCSMeL216_TmpvAw/en-us_image_0000003600201398.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F7F87683AA4BB54C5F9D7C2506A3B5017190FF39D472CA7137DF0CEFF6D8576)
 
 ### 开发流程
 
@@ -100,10 +100,7 @@ TimeBarView组件采用分层绘制，依次为刻度线、中间线、视频区
 
    中间线是时间轴上的当前时间标记，固定在画布中央，用于标识当前选中或播放的时间点。
 
-   ```screen
-   <!-- @[draw_middleLine](https://gitcode.com/HarmonyOS_Samples/timebar/blob/master/time_bar/src/main/ets/components/TimeBarView.ets) -->
-
-   ``` TypeScript
+   ```typescript
    /** Draw middle indicator line at canvas center. */
    private drawMiddleLine() {
      this.context.beginPath();
@@ -113,7 +110,6 @@ TimeBarView组件采用分层绘制，依次为刻度线、中间线、视频区
      this.context.lineWidth = 2;
      this.context.stroke();
    }
-   ```
    ```
 
    1.3 视频区域绘制
@@ -224,7 +220,7 @@ TimeBarView组件采用分层绘制，依次为刻度线、中间线、视频区
 
    **图2** 缩放时间轴示意图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/CRBfeElRTdaR_K94PlOhqQ/zh-cn_image_0000002811166846.png?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D038740C8D93342C1B44CB3EEA694B8E80F4464AE124F1027AA1405266719AC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/TSHMbG7sQByhjaJm6Rhr2w/en-us_image_0000003600081910.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=9074571C2DF5A8BB882477D818BF39434D595FC2DDD8A13CEEB058BF23FA8628)
 
    ```typescript
    // Update per-division width
@@ -315,7 +311,7 @@ TimeBarView时间轴与视频播放联动，滑动时间轴可快速定位至目
 
 **图3** 效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Ms2-QmhURVaYwfHRU1MbKw/zh-cn_image_0000002839206767.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDF1F765972664D9C4840B73A165B6B8847EEB2FBCA9EC0DE00782B3C26E946D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/xzW8IfyaTJKyoqOAcM73cA/en-us_image_0000003600141857.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7136C8E3D737ED7FA59166AB1D8E742655B4B91CB3CB41590A2C11685984AB7)
 
 ### 开发步骤
 
@@ -434,63 +430,55 @@ TimeBarView时间轴与视频播放联动，滑动时间轴可快速定位至目
 
    从时间轴拖动的currentTime（选中时间）出发，通过“时间偏移计算→片段定位→进度校正”，确定视频需跳转的目标进度。核心代码如下：
 
-   ```screen
-      <!-- @[postion](https://gitcode.com/HarmonyOS_Samples/timebar/blob/master/entry/src/main/ets/components/VideoView.ets) -->
+   ```typescript
+   const totalTimelineMs = this.totalTimelineMs || 0;
+   const rawOffset = (this.curTime ?? this.initialTime) - this.initialTime; // relative offset (ms)
+   const clampedOffset = clamp(rawOffset, 0, totalTimelineMs);
 
-      ``` TypeScript
-      const totalTimelineMs = this.totalTimelineMs || 0;
-      const rawOffset = (this.curTime ?? this.initialTime) - this.initialTime; // relative offset (ms)
-      const clampedOffset = clamp(rawOffset, 0, totalTimelineMs);
-      
-      // Resolve segment index (including gaps) and derive target segment window
-      const info = findSegmentIndexByTimeline(this.timelineOffsets ?? [], this.videosInfo, clampedOffset);
-      const prevIndex = this.curIndex;
-      const nextIndex = info.index !== -1 ? info.index : prevIndex;
-      
-      // Start time and duration of the target segment
-      const segStartMs = this.timelineOffsets?.[nextIndex] ?? 0;
-      const segDurMs = Number(this.videosInfo[nextIndex]?.duration) || 0;
-      
-      // Whether dragged to the "absolute end"
-      const playEnd = (nextIndex === this.videosInfo.length - 1) && (clampedOffset === totalTimelineMs);
-      
-      // Compute the preview/target progress inside the segment (seconds)
-      const videoProgressSec = this.computeProgressSeconds(clampedOffset, segStartMs, segDurMs, info, playEnd);
-      
-      const prevSrc = this.videoSrcArray[prevIndex] ?? '';
-      const nextSrc = this.videoSrcArray[nextIndex] ?? '';
-      const indexChanged = nextIndex !== prevIndex;
-      const willReload = indexChanged && nextSrc !== prevSrc;
-      
-      // Decide whether player source must reload (URL change) and apply index switch side-effects
-      this.decideAndApplyIndexChange(indexChanged, willReload, nextIndex, segStartMs);
-      ```
+   // Resolve segment index (including gaps) and derive target segment window
+   const info = findSegmentIndexByTimeline(this.timelineOffsets ?? [], this.videosInfo, clampedOffset);
+   const prevIndex = this.curIndex;
+   const nextIndex = info.index !== -1 ? info.index : prevIndex;
+
+   // Start time and duration of the target segment
+   const segStartMs = this.timelineOffsets?.[nextIndex] ?? 0;
+   const segDurMs = Number(this.videosInfo[nextIndex]?.duration) || 0;
+
+   // Whether dragged to the "absolute end"
+   const playEnd = (nextIndex === this.videosInfo.length - 1) && (clampedOffset === totalTimelineMs);
+
+   // Compute the preview/target progress inside the segment (seconds)
+   const videoProgressSec = this.computeProgressSeconds(clampedOffset, segStartMs, segDurMs, info, playEnd);
+
+   const prevSrc = this.videoSrcArray[prevIndex] ?? '';
+   const nextSrc = this.videoSrcArray[nextIndex] ?? '';
+   const indexChanged = nextIndex !== prevIndex;
+   const willReload = indexChanged && nextSrc !== prevSrc;
+
+   // Decide whether player source must reload (URL change) and apply index switch side-effects
+   this.decideAndApplyIndexChange(indexChanged, willReload, nextIndex, segStartMs);
    ```
 
    4.2 执行视频跳转与播放控制
 
-   ```screen
-    根据视频进度属性（目标进度）videoProgressSec，结合视频加载状态执行跳转，并控制播放行为。核心代码如下：
+   根据视频进度属性（目标进度）videoProgressSec，结合视频加载状态执行跳转，并控制播放行为。核心代码如下：
 
-      <!-- @[performSeek](https://gitcode.com/HarmonyOS_Samples/timebar/blob/master/entry/src/main/ets/components/VideoView.ets) -->
+   ```typescript
+   private performSeek(videoProgressSec: number, willReload: boolean) {
+     if (willReload) {
+       // Source will reload: cache and let onPrepared execute precise seek
+       this.pendingSeekSec = videoProgressSec;
+       return;
+     }
 
-      ``` TypeScript
-      private performSeek(videoProgressSec: number, willReload: boolean) {
-        if (willReload) {
-          // Source will reload: cache and let onPrepared execute precise seek
-          this.pendingSeekSec = videoProgressSec;
-          return;
-        }
-      
-        // No reload (or no segment change): attempt immediate precise seek
-        if (this.durationTime === 0) {
-          // Duration is not available yet: still cache the seek
-          this.pendingSeekSec = videoProgressSec;
-        } else {
-          this.controller.setCurrentTime(videoProgressSec, SeekMode.Accurate);
-        }
-      }
-      ```
+     // No reload (or no segment change): attempt immediate precise seek
+     if (this.durationTime === 0) {
+       // Duration is not available yet: still cache the seek
+       this.pendingSeekSec = videoProgressSec;
+     } else {
+       this.controller.setCurrentTime(videoProgressSec, SeekMode.Accurate);
+     }
+   }
    ```
 
 ## 常见问题

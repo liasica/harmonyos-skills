@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-distribute
 title: 跨设备剪贴板常见场景
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 跨设备剪贴板常见场景
 category: best-practices
-scraped_at: 2026-12-19T07:35:22+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:9ac213f4580e2c162fea0d865d0d59a453ed873ff76ead9302537dbd3d773159
+scraped_at: 2026-12-29T10:56:46+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:334673135dbe8f802487cec80c2ae31eef6fdb2b94bcf62c38c590cbb301287f
 ---
 
 ## 概述
@@ -41,7 +41,7 @@ content_hash: sha256:9ac213f4580e2c162fea0d865d0d59a453ed873ff76ead9302537dbd3d7
 
 用户在任意应用（如短信、浏览器等）中复制包含特定标识的文本（如活动口令、订单号或链接等），随后打开目标应用（如商城应用、服务应用），应用能自动识别复制文本中预设的关键字或编码。应用在校验关键字格式、时效性或用户权限通过后，弹窗或直接跳转至关联的活动页面、订单详情页或其他特定功能模块。例如用户复制短信中的活动链接，打开商城应用后自动跳转至促销活动页，无需手动搜索或点击多级菜单。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/RCbG4psjSIqQFzuHNTreKw/zh-cn_image_0000002838587053.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=C29045BD0EC6130EFE67963FCCDF0360E53E2AA7A56E3DC2C770B47B326AC030)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/qtK-nUqkSx2csosyp-39GA/en-us_image_0000003600201454.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025646Z&HW-CC-Expire=31536000000&HW-CC-Sign=40B4919D6C0BDB1E65985EE4D5150449C6354E50B8378441C93B53FD60115A27)
 
 **构建数据存入剪贴板**
 
@@ -123,7 +123,7 @@ checkPermissionGrant(): void {
 
 随着富文本数据接入不同设备，为了使复制的数据能够被更多的设备B识别，设备A需要将同一份数据的多种样式存入剪贴板中。如设备A图文混排的富文本数据可以按[纯文本类型（'text/plain'）](../harmonyos-references/js-apis-pasteboard.md#常量)、包含文字样式及图片的[HTML类型（'text/html'）](../harmonyos-references/js-apis-pasteboard.md#常量)、[纯图片类型（'pixelMap'）](../harmonyos-references/js-apis-pasteboard.md#常量)等多种类型存入剪贴板。设备B选择需要的类型读取对应类型的数据，然后实现粘贴操作。剪贴板支持的数据类型请参考[@ohos.pasteboard (剪贴板)](../harmonyos-references/js-apis-pasteboard.md#常量)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/q74AFQ8aSliU9g6Eb4BrWA/zh-cn_image_0000002810587134.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0CAF8CC9999915AEB4B7898619949A0A647B870D6ABFDAB6156D6E809C80D7D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/XSiqCj4ZRM2dFq8ATbzhOw/en-us_image_0000003600081966.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025646Z&HW-CC-Expire=31536000000&HW-CC-Sign=A034EFA8F7D36109F7801041CCF72411032688FE19C34EF0C54A15D5E8EBABC5)
 
 **构建数据存入剪贴板**
 
@@ -257,7 +257,7 @@ try {
 
 允许文件粘贴时，通常需要使用进度条将抽象进程转化为可视化的动态变化，帮助用户快速了解当前进展。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/_tobHM6ETYC94VdbUQi6Fw/zh-cn_image_0000002838707069.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAACCA268B372C730B121E1DBC05C3D3D64F1E99AA34365BED7C219679B713DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/2GNGN9uGRMGqLIy-Eh5AXA/en-us_image_0000003600141913.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025646Z&HW-CC-Expire=31536000000&HW-CC-Sign=88E1728C6DAE68F3A68F56849D6A2F935DE6D437AE516EB089B3E1E6AF35D902)
 
 **构建数据存入剪贴板**
 

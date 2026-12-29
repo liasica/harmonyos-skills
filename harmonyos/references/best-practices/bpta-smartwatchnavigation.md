@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smartwatch
 title: 智能穿戴导航协同
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 典型全场景协同开发案例 > 智能穿戴导航协同
 category: best-practices
-scraped_at: 2026-12-19T07:35:22+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:1c7a98088f772012d12d9fb35356230dd72369ff40cbe8c9ab854ee0d438da04
+scraped_at: 2026-12-29T10:56:47+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:1b8a606639ab517cf7e50303d80ba92b5caf47cb3bc6319baa688b577005e637
 ---
 
 ## 概述
@@ -47,7 +47,7 @@ content_hash: sha256:1c7a98088f772012d12d9fb35356230dd72369ff40cbe8c9ab854ee0d43
 
 ### 实现方案
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/66Nnv9sFRpC8rahI2Av59g/zh-cn_image_0000002810587112.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=33BDD18822BF60B9E6865AC26B0912DE59A16CA30CE99796D23BD1636D9893F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/X8quu62yR5-5BpIzjaomfw/en-us_image_0000003600141926.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=E27519C754A62E0C252E201D8AE77A159DC2510EB27BD355F6C330F57DA6C731)
 
 ## 界面开发
 
@@ -83,15 +83,15 @@ content_hash: sha256:1c7a98088f772012d12d9fb35356230dd72369ff40cbe8c9ab854ee0d43
 
 ### 地图操作
 
-地图操作主要涉及地图展示以及地图绘制两个功能，地图展示能力开发者可以参考[显示地图](https://developer.huawei.ditamap)。
+地图操作主要涉及地图展示以及地图绘制两个功能，地图展示能力开发者可以参考[显示地图](../harmonyos-guides/map-presenting.md)。
 
-智能穿戴设备协同导航的地图绘制功能通过[Class (MapComponentController)](https://developer.huawei.ditamap)实现，具体包含以下核心操作：
+智能穿戴设备协同导航的地图绘制功能通过[Class(MapComponentController)](../harmonyos-references/map-map-mapcomponentcontroller.md)实现，具体包含以下核心操作：
 
 **地图点击（目的地标记）：**
 
 **图1** 地图点击操作时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/wos80kYYQoeKGQWGcG5mZQ/zh-cn_image_0000002838707047.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE6CE400C8229E3876B2D069C3652E55BF71D4D242377BB6DE1DF8954AEA6AFA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/G9X4on5zQK-jqfeQSKBowg/en-us_image_0000003600201468.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ED17D96E899CF68490D439AC28673AE895883F8FF5E803D51AAA2ADEEDCABE3)
 
 开发步骤如下：
 
@@ -138,7 +138,7 @@ content_hash: sha256:1c7a98088f772012d12d9fb35356230dd72369ff40cbe8c9ab854ee0d43
      }
    }
    ```
-2. 监听destination\_Position变化，调用[addMarker()](https://developer.huawei.ditamap)动态更新目的地地图标记。
+2. 监听destination\_Position变化，调用[addMarker()](../harmonyos-references/map-map-mapcomponentcontroller.md#addmarker)接口动态更新目的地地图标记。
 
    ```typescript
    // Destination location information obtained based on the map click event.
@@ -202,7 +202,7 @@ content_hash: sha256:1c7a98088f772012d12d9fb35356230dd72369ff40cbe8c9ab854ee0d43
        drawRouteUtil.drawRoute(this.mapController, result.routes[0].steps[0].roads)
      })
    ```
-2. 通过调用[addPolyline()](https://developer.huawei.ditamap)接口，结合导航路线信息，绘制可视化路径。
+2. 通过调用[addPolyline()](../harmonyos-references/map-map-mapcomponentcontroller.md#addpolyline)接口，结合导航路线信息，绘制可视化路径。
 
 ```typescript
   /*
@@ -252,7 +252,7 @@ content_hash: sha256:1c7a98088f772012d12d9fb35356230dd72369ff40cbe8c9ab854ee0d43
 
 **说明** 
 
-地图实现依赖Map Kit能力，使用前首先需要申请Map服务，详情请参考Map Kit[开发准备](https://developer.huawei.ditamap)。
+地图实现依赖Map Kit能力，使用前首先需要申请Map服务，详情请参考Map Kit[开发准备](../harmonyos-guides/map-config-agc.md)。
 
 ### 互联通信
 

@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: Node-API开发规范
 breadcrumb: 最佳实践 > 稳定性 > 稳定性优化 > 稳定性编码规范 > Node-API开发规范
 category: best-practices
-scraped_at: 2026-12-16T17:15:29+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:e6423c610488e2c2746cf0dfcb45f3c1a49195e9fe211f89f351e79299eb4d8b
+scraped_at: 2026-12-29T10:57:00+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:2e573a80e4905d9dca471c7a77d39c8552e0e80fa2b0cbe8247f3d45d1cb97a5
 ---
 
 ## 获取JS传入参数及其数量
 
-**【规则】** 当传入napi\_get\_cb\_info的argv不为nullptr时，argv的长度必须大于等于传入argc声明的大小。
+**【规则】** 当传入napi\_get\_cb\_info()的argv不为nullptr时，argv的长度必须大于等于传入argc声明的大小。
 
-当argv不为nullptr时，napi\_get\_cb\_info会根据argc声明的数量将JS实际传入的参数写入argv。如果argc小于或等于实际JS传入参数的数量，该接口仅会将声明的argc数量的参数写入argv；而当argc大于实际参数数量时，该接口会在argv的尾部填充undefined。
+当argv不为nullptr时，napi\_get\_cb\_info()会根据argc声明的数量将JS实际传入的参数写入argv。如果argc小于或等于实际JS传入参数的数量，该接口仅会将声明的argc数量的参数写入argv；而当argc大于实际参数数量时，该接口会在argv的尾部填充undefined。
 
 **错误示例**
 
@@ -68,9 +68,9 @@ static napi_value GetArgvDemo2(napi_env env, napi_callback_info info) {
 
 ## 生命周期管理
 
-**【规则】** 合理使用napi\_open\_handle\_scope（打开句柄作用域）和napi\_close\_handle\_scope（关闭句柄作用域）管理napi\_value的生命周期，做到生命周期最小化，避免发生内存泄漏问题。
+**【规则】** 合理使用napi\_open\_handle\_scope()（打开句柄作用域）和napi\_close\_handle\_scope()（关闭句柄作用域）管理napi\_value的生命周期，做到生命周期最小化，避免发生内存泄漏问题。
 
-每个napi\_value属于特定的HandleScope（句柄作用域）。HandleScope通过napi\_open\_handle\_scope和napi\_close\_handle\_scope来建立和关闭。HandleScope关闭后，所属的napi\_value会自动释放。
+每个napi\_value属于特定的HandleScope（句柄作用域）。HandleScope通过napi\_open\_handle\_scope()和napi\_close\_handle\_scope()来建立和关闭。HandleScope关闭后，所属的napi\_value会自动释放。
 
 **正确示例**：
 
@@ -158,9 +158,9 @@ static void ErrorHandle(napi_env env, napi_callback_info info)
 
 ## 异步任务
 
-**【规则】** 当使用uv\_queue\_work（libuv提供的线程池任务接口）方法将任务抛到JS线程上面执行的时候，对JS线程的回调方法，一般情况下需要加上napi\_handle\_scope来管理回调方法创建的napi\_value的生命周期。
+**【规则】** 当使用uv\_queue\_work()（libuv提供的线程池任务接口）方法将任务抛到JS线程上面执行的时候，对JS线程的回调方法，一般情况下需要加上napi\_handle\_scope来管理回调方法创建的napi\_value的生命周期。
 
-使用uv\_queue\_work方法，不会走Node-API框架，此时需要开发者自己合理使用napi\_handle\_scope来管理napi\_value的生命周期。
+使用uv\_queue\_work()方法，不会走Node-API框架，此时需要开发者自己合理使用napi\_handle\_scope来管理napi\_value的生命周期。
 
 **正确示例**：
 
@@ -210,15 +210,15 @@ void callbackTest(CallbackContext* context)
 
 ## 对象绑定
 
-**【规则】** 使用napi\_wrap（用于将ArkTS对象与Native侧对象进行绑定）接口，如果最后一个参数result传递不为nullptr，需要开发者在合适的时机调用napi\_remove\_wrap函数主动删除创建的napi\_ref。
+**【规则】** 使用napi\_wrap()（用于将ArkTS对象与Native侧对象进行绑定）接口，如果最后一个参数result传递不为nullptr，需要开发者在合适的时机调用napi\_remove\_wrap()函数主动删除创建的napi\_ref。
 
-napi\_wrap接口定义如下：
+napi\_wrap()接口定义如下：
 
 ```screen
 napi_wrap(napi_env env, napi_value js_object, void* native_object, napi_finalize finalize_cb, void* finalize_hint, napi_ref* result)
 ```
 
-当最后一个参数result不为nullptr时，框架会创建一个napi\_ref对象，指向js\_object。开发者需要管理js\_object的生命周期，在合适时机调用napi\_remove\_wrap删除napi\_ref，以便GC正常释放js\_object，触发绑定的C++对象native\_object的析构函数finalize\_cb。
+当最后一个参数result不为nullptr时，框架会创建一个napi\_ref对象，指向js\_object。开发者需要管理js\_object的生命周期，在合适时机调用napi\_remove\_wrap()删除napi\_ref，以便GC正常释放js\_object，触发绑定的C++对象native\_object的析构函数finalize\_cb。
 
 根据业务情况，最后一个参数result可以直接传递为nullptr。
 
@@ -228,7 +228,7 @@ napi_wrap(napi_env env, napi_value js_object, void* native_object, napi_finalize
 void NapiWrapTest(napi_env env, napi_callback_info info) {
     napi_value jsobject, nativeObject;
     napi_finalize cb;
-    // Usage 1: Napi_wrap does not need to receive the created napi_ref, and the last parameter is passed as nulliptr.
+    // Usage 1: napi_wrap does not need to receive the created napi_ref, and the last parameter is passed as nullptr.
     // The created napi_ref is a weak reference, managed by the system, and does not require manual release by the user
     napi_wrap(env, jsobject, nativeObject, cb, nullptr, nullptr);
     
@@ -237,7 +237,7 @@ void NapiWrapTest(napi_env env, napi_callback_info info) {
     // leakage
     napi_ref result;
     napi_wrap(env, jsobject, nativeObject, cb, nullptr, &result);
-    // When js_order and result are no longer used in the future, promptly call napi_remove_wrap to release result
+    // When jsobject and result are no longer used in the future, promptly call napi_remove_wrap to release result
     void *nativeObjectResult = nullptr;
     napi_remove_wrap(env, jsobject, &nativeObjectResult);
 }
@@ -249,11 +249,11 @@ void NapiWrapTest(napi_env env, napi_callback_info info) {
 
 使用JSArray作为容器储存数据，支持几乎所有的JS数据类型。
 
-使用napi\_set\_element方法对JSArray存储值类型数据（如int32）时，同样会涉及到与运行时的交互，造成不必要的开销。
+使用napi\_set\_element()方法对JSArray存储值类型数据（如int32）时，同样会涉及到与运行时的交互，造成不必要的开销。
 
-ArrayBuffer进行增改是直接对缓冲区进行更改，性能显著优于使用napi\_set\_element操作JSArray。
+ArrayBuffer进行增改是直接对缓冲区进行更改，性能显著优于使用napi\_set\_element()操作JSArray。
 
-在这种场景下，推荐使用napi\_create\_arraybuffer（在Native侧创建一个具有指定字节长度的ArkTS ArrayBuffer对象）接口创建 ArrayBuffer 对象。
+在这种场景下，推荐使用napi\_create\_arraybuffer()（在Native侧创建一个具有指定字节长度的ArkTS ArrayBuffer对象）接口创建 ArrayBuffer对象。
 
 **示例：**
 
@@ -299,7 +299,7 @@ static napi_value ArrayBufferDemo(napi_env env, napi_callback_info info)
 }
 ```
 
-napi\_create\_arraybuffer等同于JS代码中的newArrayBuffer(size)，生成的对象不可直接在TS/JS中读取，需要将其包装为TypedArray或DataView后才能进行读写。
+napi\_create\_arraybuffer()等同于JS代码中的newArrayBuffer(size)，生成的对象不可直接在TS/JS中读取，需要将其包装为TypedArray或DataView后才能进行读写。
 
 **基准性能测试结果如下：**
 
@@ -366,10 +366,9 @@ extern "C" __attribute__((constructor)) void RegisterModule()
 
 模块名为nativerender的正确示例：
 
-```screen
+```
 EXTERN_C_START
-static napi_value Init(napi_env env, napi_value exports)
-{
+static napi_value Init(napi_env env, napi_value exports) {
     // ...
     return exports;
 }
@@ -380,20 +379,17 @@ static napi_module demoModule = {
     .nm_flags = 0,
     .nm_filename = nullptr,
     .nm_register_func = Init,
-    .nm_modname = "nativerender",
-    .nm_priv = ((void*)0),
-    .reserved = { 0 },
+    .nm_modname = "entry",
+    .nm_priv = ((void *)0),
+    .reserved = {0},
 };
 
-extern "C" __attribute__((constructor)) void RegisterNativerenderModule(void)
-{
-    napi_module_register(&demoModule);
-}
+extern "C" __attribute__((constructor)) void RegisterEntryModule(void) { napi_module_register(&demoModule); }
 ```
 
 ## 正确的使用napi\_create\_external系列接口创建的JS Object
 
-**【规则】** napi\_create\_external（用于创建一个ArkTS外部对象）系列接口创建的JS对象仅限当前线程使用。跨线程传递（如使用worker的post\_message）会导致应用崩溃。若需跨线程传递绑定有Native对象的JS对象，请使用napi\_coerce\_to\_native\_binding\_object接口。
+**【规则】** napi\_create\_external()（用于创建一个ArkTS外部对象）系列接口创建的JS对象仅限当前线程使用。跨线程传递（如使用worker的post\_message）会导致应用崩溃。若需跨线程传递绑定有Native对象的JS对象，请使用napi\_coerce\_to\_native\_binding\_object()接口。
 
 **错误示例**
 
@@ -434,9 +430,9 @@ mWorker.terminate();
 
 ## 防止重复释放获取的buffer
 
-**【规则】** 使用napi\_get\_arraybuffer\_info等接口，参数data资源开发者不允许释放，data的生命周期受引擎管理。
+**【规则】** 使用napi\_get\_arraybuffer\_info()等接口，参数data资源开发者不允许释放，data的生命周期受引擎管理。
 
-这里以napi\_get\_arraybuffer\_info为例，该接口定义如下：
+这里以napi\_get\_arraybuffer\_info()为例，该接口定义如下：
 
 ```screen
 napi_get_arraybuffer_info(napi_env env, napi_value arraybuffer, void** data, size_t* byte_length)
@@ -458,19 +454,19 @@ delete arrayBufferPtr; // This step is prohibited. The lifecycle of the created 
 
 | Node-API中受当前规则约束的接口有： |
 | --- |
-| napi\_create\_arraybuffer |
-| napi\_create\_sendable\_arraybuffer |
-| napi\_get\_arraybuffer\_info |
-| napi\_create\_buffer |
-| napi\_get\_buffer\_info |
-| napi\_get\_typedarray\_info |
-| napi\_get\_dataview\_info |
+| napi\_create\_arraybuffer() |
+| napi\_create\_sendable\_arraybuffer() |
+| napi\_get\_arraybuffer\_info() |
+| napi\_create\_buffer() |
+| napi\_get\_buffer\_info() |
+| napi\_get\_typedarray\_info() |
+| napi\_get\_dataview\_info() |
 
 ## 其他
 
-**【建议】** 合理使用napi\_object\_freeze和napi\_object\_seal来控制对象以及对象属性的可变性。
+**【建议】** 合理使用napi\_object\_freeze()和napi\_object\_seal()来控制对象以及对象属性的可变性。
 
-napi\_object\_freeze等同于Object.freeze，冻结后对象的所有属性均无法修改；napi\_object\_seal等同于Object.seal，密封后对象不可增删属性，但属性值仍可修改。两者的主要区别在于，freeze后属性值不可修改，而seal后属性值仍可修改。
+napi\_object\_freeze()等同于Object.freeze()，冻结后对象的所有属性均无法修改；napi\_object\_seal()等同于Object.seal()，密封后对象不可增删属性，但属性值仍可修改。两者的主要区别在于，freeze后属性值不可修改，而seal后属性值仍可修改。
 
 使用以上语义时，确保约束条件符合需求。违背语义在严格模式下会抛出Error，默认严格模式。
 

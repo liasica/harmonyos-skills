@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-high-perfo
 title: 高性能Protobuf解析
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 对象序列化性能优化 > 高性能Protobuf解析
 category: best-practices
-scraped_at: 2026-12-16T17:15:24+08:00
-doc_updated_at: 2026-12-16
+scraped_at: 2026-12-29T10:56:55+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:d47d2463dc2cd03e09be447336de7ed274e3503d0ff3f25fab037a525d4bb5e8
 ---
 

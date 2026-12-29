@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-ltpo-descr
 title: 基于LTPO的低功耗设计
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 前台任务低功耗 > 基于LTPO的低功耗设计
 category: best-practices
-scraped_at: 2026-12-19T07:35:35+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:2801174f2f49689ec34c087c5cc949f0be09ccf2a2ab6beb04a3d7357a702318
+scraped_at: 2026-12-29T10:56:55+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:3717a246e3ae3b516249e3bca1e0fe6d15ee27157809e7902c63a6c673edeabf
 ---
 
 ## 概述
@@ -51,21 +51,21 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 打开开发者模式中的"显示刷新频率"开关。具体操作：设置中搜索"开发者" -> "显示刷新频率"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/vtfoar9rQQe5WP24pORPtA/zh-cn_image_0000002810391514.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B79C1416031464E48418D4DA9393C73C4B7370317B3DEDA3F63265B7B26E13A) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/m8rF7oRRSpelTaI9Me2ZLg/zh-cn_image_0000002838551437.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=54A2B78E75E7FBC06F7575B5C06C948E265FE8E5DDE4ECC3DB782188EA1C467C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/DvrI1hFVTtWURgGg4mQy6Q/en-us_image_0000003600201676.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F2B116B341B4013413FF76ED0274F3B33348C452B42204D7C7C8AA604E9CD32) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/ysjaltyiQQyF5PMFS5iddw/en-us_image_0000003600082188.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=E96E68998742D4A404DB27ED01B3AE590E4FC43F07252AB773B3EDE39B387392)
 
 ### Profiler工具测试手机功耗
 
 1. 启动程序，并将其部署安装到真实手机上。
 2. 打开工具Profiler，并按图示选择需要监控的设备、app、进程。未启动app会出现设备、app等选项为空的情况，此时不能进行Profiler性能分析。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/yku5at5ESEyJYbqwFDV7WA/zh-cn_image_0000002838551443.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE7FCB60ED6E238DF4A9992C414656E97134C8AC940EDD41ADF4521A14E050C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/esiCBwnPTwCfj-d-B-l4LA/en-us_image_0000003600142135.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=080803FD2008946164CC9705A6E480F0D602555E0B6131455D135F249D38E155)
 
 图中的黄色折线展示整机的电量消耗，斜率为正表示设备耗电，斜率为负表示设备充电。
 
 1. 点击会话区“Realtime Monitor”页签上的启动按钮，控制实时监控界面的录制状态。
 2. 将鼠标悬浮在关注的泳道数据上时，界面上会显示当前时间点的时间标线和详细数据的Tooltips。当鼠标悬浮在时间轴上时，实时监控页面内的所有泳道均会以Tooltips显示该时刻的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/TN6mUA4cRPeHbqmcJSd7kg/zh-cn_image_0000002838671447.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3155220AC3B19CEB135C5C854B669D2C1D8A149BD0AC2AF81EF3CBC6303FE2E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/LKfuz2AuT-eDE1ghm5MY0w/en-us_image_0000003600201677.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=69B554EF92951C79413722D2BAD65097B24BE35B63648588C35124065BB6F55E)
 
 本文采用的测试方式是让应用运行30秒，每3秒记录一次功耗数据，取设备从第6秒到第21秒的5个节点的平均功耗。此时设备已平稳运行，功耗也趋于稳定。
 
@@ -93,7 +93,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 **效果展示**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/01n0OCNuTpGopJWJOMO6eQ/zh-cn_image_0000002838671451.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=27584E601C6743D1221C9DC5257A8EC77CBE829371669FEEB573FA1A226CB1D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/SJUvelPbSmq5-w3cSlNvXg/en-us_image_0000003600082189.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DF0F96264A281888A665811C1F8F3BD2256AA22A6F9C78B93C5333340FAC196)
 
 **功耗对比**
 
@@ -105,7 +105,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 打开手机屏幕刷新率设置，可以查看刷新率变化。使用Profiler工具，可以查看功耗变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/uXqjHvnOQnaTOst-7pjPeA/zh-cn_image_0000002810551518.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=17A0AED75A5A0D05D054E6B0B691C03B977EB3DC8FAA1359B3CD3BE9E16010C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/mB2_7V4nQ2Gcd-q-V4YlWw/en-us_image_0000003600142136.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4326DF3ECD97DC4972F159F85128E41434FD54EDF84D97D28270639E9374735)
 
 从图中可以发现，当屏幕刷新率降低时，功耗也会降低。
 
@@ -123,8 +123,8 @@ import { NUM_1, NUM_25, NUM_40 } from '../constant/Constant';
 定义并构建DisplaySync对象。
 
 ```typescript
-private backDisplaySyncSlow: displaySync.DisplaySync | undefined = undefined;
-private backDisplaySyncFast: displaySync.DisplaySync | undefined = undefined;
+private backDisplaySyncSlow?: displaySync.DisplaySync = undefined;
+private backDisplaySyncFast?: displaySync.DisplaySync = undefined;
 ```
 
 定义图片组件，添加旋转方法。
@@ -132,8 +132,8 @@ private backDisplaySyncFast: displaySync.DisplaySync | undefined = undefined;
 ```typescript
 Row() {
   Image($r('app.media.avatar'))
-    .height(40)
-    .width(40)
+    .height(NUM_40)
+    .width(NUM_40);
 }
 .rotate({
   x: 0,
@@ -142,7 +142,7 @@ Row() {
   centerX: '50%',
   centerY: '50%',
   angle: this.rotateAngle
-})
+});
 ```
 
 使用DisplaySync实例设置帧率并注册订阅函数。
@@ -165,11 +165,11 @@ import { NUM_1, NUM_25, NUM_40 } from '../constant/Constant';
 @Entry
 @Component
 struct Index {
-  @State drawFirstSize: number = 25;
-  @State rotateAngle: number = 1;
-  @State drawSecondSize: number = 25;
-  private backDisplaySyncSlow: displaySync.DisplaySync | undefined = undefined;
-  private backDisplaySyncFast: displaySync.DisplaySync | undefined = undefined;
+  @State drawFirstSize: number = NUM_25;
+  @State rotateAngle: number = NUM_1;
+  @State drawSecondSize: number = NUM_25;
+  private backDisplaySyncSlow?: displaySync.DisplaySync = undefined;
+  private backDisplaySyncFast?: displaySync.DisplaySync = undefined;
   private isBigger30: boolean = true;
 
   aboutToDisappear() {
@@ -183,7 +183,7 @@ struct Index {
     }
   }
 
-  CreateDisplaySyncSlow() {
+  CreateDisplaySyncSlow(): void {
     // Defining the Desired Drawing Frame Rate
     this.backDisplaySyncSlow = displaySync.create(); // Creating a DisplaySync Instance
     let range: ExpectedFrameRateRange = {
@@ -193,26 +193,26 @@ struct Index {
     };
     this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame rate
 
-    let draw30 = (intervalInfo: displaySync.IntervalInfo) => {
+    let draw30 = (intervalInfo: displaySync.IntervalInfo): void => {
       if (this.isBigger30) {
         this.rotateAngle += 1;
       } else {
         this.rotateAngle -= 1;
-        if (this.rotateAngle < 25) {
+        if (this.rotateAngle < NUM_25) {
           this.isBigger30 = true;
         }
       }
     };
 
-    this.backDisplaySyncSlow.on("frame", draw30); // Subscribing to frame events and registering subscription functions
+    this.backDisplaySyncSlow.on('frame', draw30); // Subscribing to frame events and registering subscription functions
   }
 
   build() {
     Column() {
       Row() {
         Image($r('app.media.avatar'))
-          .height(40)
-          .width(40)
+          .height(NUM_40)
+          .width(NUM_40);
       }
       .rotate({
         x: 0,
@@ -221,7 +221,7 @@ struct Index {
         centerX: '50%',
         centerY: '50%',
         angle: this.rotateAngle
-      })
+      });
 
       Row() {
         Button('Start')
@@ -232,9 +232,9 @@ struct Index {
             if (this.backDisplaySyncSlow) {
               this.backDisplaySyncSlow.start(); // DisplaySync enable off
             }
-          })
-      }
-    }
+          });
+      };
+    };
   }
 }
 ```
@@ -260,7 +260,7 @@ this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame 
 
 **效果展示**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/LmlsQlMGSLCQ3zZos14Swg/zh-cn_image_0000002838551441.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CF2CE825A7BB56997B2D545744BA33E2A2CB1A19405235AAA01C93B542F7C74)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/dhjjrA_tQXiqIeFZ-YtrjQ/en-us_image_0000003600201678.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5670C9D3DF87FF69D0E66036368E770D78979E2F0A486F19B5A92A7E57EAE0D)
 
 **功耗对比**
 
@@ -272,7 +272,7 @@ this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame 
 
 开启手机帧率设置，查看帧率变化；使用Profiler工具，查看功耗变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/oWdR3P44So2LnDcGNhYG_A/zh-cn_image_0000002810391516.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=75297BD3EAA819741343B91A4859FE92F8EE61DF433FE1245F299F1CDB7FF1B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/uSyOo0ObS-qlj2tNa4bqLg/en-us_image_0000003600082190.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA1F10F5BA9071BAD03C62F652C98094EF82915B971E8C30437BB89D78F3D7AC)
 
 屏幕刷新率降低时，功耗也会降低。
 

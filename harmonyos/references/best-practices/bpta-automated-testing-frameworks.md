@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-automated-
 title: 自动化测试框架开发实践
 breadcrumb: 最佳实践 > 测试框架 > 自动化测试框架开发实践
 category: best-practices
-scraped_at: 2026-12-19T07:35:42+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:545fe8c16c319cb0356971aabf116bb4230d4618cb0fe6c225f86bfba98dbe5a
+scraped_at: 2026-12-29T10:57:01+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:df25d78f16e888f7237909eaecee575982921f97cbd0b80187600158b20a750a
 ---
 
 ## 概述
 
-自动化测试框架（[自动化测试框架使用指导](../harmonyos-guides/arkxtest-guidelines.md)）是一套面向多设备、全场景的端侧测试体系。基于DevEco Studio开发环境和Hvigor（请参考Hvigor[概述](../harmonyos-guides/ide-hvigor.md)）构建系统，整合了UI测试（[@ohos.UiTest](../harmonyos-references/js-apis-uitest.md)）、单元测试（[@ohos/hypium](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fhypium)）等能力。通过标准化的工程结构、编码规范与执行流程，支撑开发者实现高效高质量验证。
+自动化测试框架（[自动化测试框架使用指导](../harmonyos-guides/arkxtest-guidelines.md)）是一套面向多设备、全场景的端侧测试体系。基于DevEco Studio开发环境和Hvigor（请参考Hvigor[概述](../harmonyos-guides/ide-hvigor.md)）构建系统，整合了UI测试（[@ohos.UiTest](../harmonyos-references/js-apis-uitest.md)）、单元测试（[@ohos/hypium(V1.0.30)](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fhypium)）等能力。通过标准化的工程结构、编码规范与执行流程，支撑开发者实现高效高质量验证。
 
 该框架涵盖单元测试框架（[单元测试框架使用指导](../harmonyos-guides/unittest-guidelines.md)）、UI测试框架（[UI测试框架使用指导](../harmonyos-guides/uitest-guidelines.md)）和白盒性能测试框架（[白盒性能测试框架使用指导](../harmonyos-guides/perftest-guideline.md)）。
 
@@ -20,7 +20,7 @@ content_hash: sha256:545fe8c16c319cb0356971aabf116bb4230d4618cb0fe6c225f86bfba98
 
 本文介绍了单元测试框架和UI测试框架的实现。旨在帮助开发者了解和掌握自动化测试框架的开发流程与实现细节。关键步骤如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/CCLQ_ODJSbagvUGWyDxFqw/zh-cn_image_0000002838672041.png?HW-CC-KV=V1&HW-CC-Date=20261218T233542Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E1D792AF0A26FAC8E5E2032F97F4C8B54CED16D937AA1B3D976E3DEB6113AF5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/g6DHM7mOQl-J-kNUlT564A/en-us_image_0000003600082484.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CE093EDB3F1D057DE27E197B0827B52DCF01B28A2588D5CCBA7B1EC940B6CFB)
 
 ## 场景案例
 
@@ -36,8 +36,8 @@ content_hash: sha256:545fe8c16c319cb0356971aabf116bb4230d4618cb0fe6c225f86bfba98
 
   | 特性 | 使用说明 | 使用场景 |
   | --- | --- | --- |
-  | [基础流程能力](../harmonyos-guides/unittest-guidelines.md#基础流程能力) | 通过describe、it等基础流程接口定义测试套和测试用例，并为测试套和测试用例设置预置条件和清理条件。 | 定义测试套和测试用例，以及测试用例执行前需要预置条件和执行后需要清理条件的场景，如：设置定时器和清理定时器。 |
-  | [断言能力](../harmonyos-guides/unittest-guidelines.md#断言能力) | 使用如assertEqual等断言接口判断检验实际值是否等于预期值。 | 检验函数功能是否正常。 |
+  | [基础流程能力](../harmonyos-guides/unittest-guidelines.md#基础流程能力) | 通过describe()、it()等基础流程接口定义测试套和测试用例，并为测试套和测试用例设置预置条件和清理条件。 | 定义测试套和测试用例，以及测试用例执行前需要预置条件和执行后需要清理条件的场景，如：设置定时器和清理定时器。 |
+  | [断言能力](../harmonyos-guides/unittest-guidelines.md#断言能力) | 使用如assertEqual()等断言接口判断检验实际值是否等于预期值。 | 检验函数功能是否正常。 |
   | [Mock能力](../harmonyos-guides/unittest-guidelines.md#mock能力) | 使用Mock能力，Mock自定义对象的函数。 | 函数依赖外部资源或复杂逻辑，如：依赖网络请求返回值。 |
   | [数据驱动](../harmonyos-guides/unittest-guidelines.md#数据驱动) | 使用数据驱动能力，对测试套或者测试用例执行若干次。 | 多个测试用例或测试套有相同类型参数，如：进行压力测试。 |
 * **UI测试**
@@ -48,13 +48,13 @@ content_hash: sha256:545fe8c16c319cb0356971aabf116bb4230d4618cb0fe6c225f86bfba98
   | --- | --- |
   | 查找组件 | 创建[On](../harmonyos-references/js-apis-uitest.md#on9)对象，通过[id](../harmonyos-references/js-apis-uitest.md#id9)或[type](../harmonyos-references/js-apis-uitest.md#type9)描述目标控件，然后使用[findComponent()](../harmonyos-references/js-apis-uitest.md#findcomponent9)根据目标控件的属性要求查找该控件。 |
   | 模拟输入 | 通过[inputText()](../harmonyos-references/js-apis-uitest.md#inputtext9)模拟文本输入。 |
-  | 模拟点击 | 通过[Component](../harmonyos-references/js-apis-uitest.md#component9)或[Driver](../harmonyos-references/js-apis-uitest.md#driver9)中的click属性模拟点击。 |
+  | 模拟点击 | 通过[Component](../harmonyos-references/js-apis-uitest.md#component9)或[Driver](../harmonyos-references/js-apis-uitest.md#driver9)中的click()属性模拟点击。 |
   | 模拟触摸屏手指滑动 | 通过[swipe()](../harmonyos-references/js-apis-uitest.md#swipe9)方法模拟对轮播图的滑动。 |
   | 等待页面加载 | 使用[waitForIdle()](../harmonyos-references/js-apis-uitest.md#waitforidle9)等待当前界面的所有控件空闲后，再进行下一步操作。 |
 
   UI测试流程图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/rkmz2jw5SviVnNUtqx3g_A/zh-cn_image_0000002838552027.png?HW-CC-KV=V1&HW-CC-Date=20261218T233542Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BA56539CDDD841F61821F3B0778CCD0EEF69961F1FF6E6D6B7BEA0AB73B53EE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/YmpgkCVET-aorBcsGd9bAg/en-us_image_0000003600142431.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=39664105EECB1870181C5FEBB0C5500253E517AFE00954244FD714868B676FAE)
 
 ### 开发步骤
 
@@ -67,7 +67,7 @@ content_hash: sha256:545fe8c16c319cb0356971aabf116bb4230d4618cb0fe6c225f86bfba98
 
    **说明** 
 
-   本示例使用的Hypium版本为@ohos/hypium(V1.0.24)，若开发者需使用最新版本，请查看[@ohos/hypium](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fhypium)。
+   本示例使用的Hypium版本为@ohos/hypium(V1.0.24)，若开发者需使用最新版本，请查看[@ohos/hypium(V1.0.30)](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fhypium)。
 
    * 方案一：通过ohpm命令下载@ohos/hypium。
 
@@ -76,14 +76,14 @@ content_hash: sha256:545fe8c16c319cb0356971aabf116bb4230d4618cb0fe6c225f86bfba98
      ```
    * 方案二：在应用工程的[oh-package.json5](../harmonyos-guides/ide-oh-package-json5.md)文件的devDependencies中配置版本号，然后点击编辑器窗口上方的“Sync Now”同步工程，即可使用对应版本的框架功能。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/omWLCKBsSJuzAbAMZl92RQ/zh-cn_image_0000002810392102.png?HW-CC-KV=V1&HW-CC-Date=20261218T233542Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C2CBD9036756F99F1D1E2D8281836E45ABBA51620F561B3479B2DC756FB34B9)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/7rLYjhpYQfK8Rlh2pMIznA/en-us_image_0000003600201973.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=127CA3BC6A79BECFF9C5E977EE4D800ADB7F1BC7490896E61A360B6CF2D719B1)
 3. 新建测试脚本
 
    参考[创建ArkTS测试用例](../harmonyos-guides/ide-instrument-test.md#section36049271219)，导入所需的单元测试框架能力（[单元测试框架能力使用说明](../harmonyos-guides/unittest-guidelines.md#单元测试框架能力使用说明)）及其他测试脚本中依赖的接口，[编写单元测试脚本](../harmonyos-guides/unittest-guidelines.md#编写单元测试脚本)。
 
    启动被测试页面，检查设备显示的页面是否为预期页面。流程图如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/Av0Nc10RRsuYXECezGTcYA/zh-cn_image_0000002810552108.png?HW-CC-KV=V1&HW-CC-Date=20261218T233542Z&HW-CC-Expire=31536000000&HW-CC-Sign=D804562DBA593BC341861A89D9CD3B81805F8B96391601289CB971C208BD24B6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/zxgk9hFjTHKCipnHZ3ytWg/en-us_image_0000003600082485.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5124221E2C7B7DB9E8320202CF7C62DD904EF8D22CBED3C1A2E0EFFA3D2ED9A)
 
    在自动化测试中，常用[基础流程能力](../harmonyos-guides/unittest-guidelines.md#基础流程能力)的it定义测试用例，其参数如下：
 
@@ -93,7 +93,7 @@ content_hash: sha256:545fe8c16c319cb0356971aabf116bb4230d4618cb0fe6c225f86bfba98
    | attribute | TestType | Size | Level | 是 | 测试类型，用于标记测试用例的类型。 |
    | func | Function | 是 | 异步函数（async），包含测试用例的具体逻辑。 |
 
-   使用it创建测试用例后，通过[@ohos.app.ability.abilityDelegatorRegistry(AbilityDelegatorRegistry)](../harmonyos-references/js-apis-app-ability-abilitydelegatorregistry.md)获取应用包名，构造want启动对象、调用[startAbility()](../harmonyos-references/js-apis-inner-application-abilitydelegator.md#startability-1)启动应用。在应用加载完成后，调用[getCurrentTopAbility()](../harmonyos-references/js-apis-inner-application-abilitydelegator.md#getcurrenttopability-1)获取设备上前台显示页面，并使用expect()（[基础流程能力](../harmonyos-guides/unittest-guidelines.md#基础流程能力)）和assertEqual()（[断言能力](../harmonyos-guides/unittest-guidelines.md#断言能力)）断言当前页面是否为预期启动页面。
+   使用it创建测试用例后，通过[@ohos.app.ability.abilityDelegatorRegistry (AbilityDelegatorRegistry)](../harmonyos-references/js-apis-app-ability-abilitydelegatorregistry.md)获取应用包名，构造want启动对象、调用[startAbility()](../harmonyos-references/js-apis-inner-application-abilitydelegator.md#startability-1)启动应用。在应用加载完成后，调用[getCurrentTopAbility()](../harmonyos-references/js-apis-inner-application-abilitydelegator.md#getcurrenttopability-1)获取设备上前台显示页面，并使用expect()（[基础流程能力](../harmonyos-guides/unittest-guidelines.md#基础流程能力)）和assertEqual()（[断言能力](../harmonyos-guides/unittest-guidelines.md#断言能力)）断言当前页面是否为预期启动页面。
 
    ```typescript
    const delegator: abilityDelegatorRegistry.AbilityDelegator = abilityDelegatorRegistry.getAbilityDelegator();
@@ -213,7 +213,7 @@ content_hash: sha256:545fe8c16c319cb0356971aabf116bb4230d4618cb0fe6c225f86bfba98
 
      数据驱动需要使用Ability能力，可参考[自定义Ability和Resources](../harmonyos-guides/ide-instrument-test.md#section760061533)。文件内容示例可在[运行测试用例](../harmonyos-guides/ide-instrument-test.md#section14415226122419)后，在对应模块的build/{productName}/intermediates/src/ohosTest下查看。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/hI6ujTPWTyqqlhaRDP0xNA/zh-cn_image_0000002838672049.png?HW-CC-KV=V1&HW-CC-Date=20261218T233542Z&HW-CC-Expire=31536000000&HW-CC-Sign=10E015BA64421069FB08DEC48A5A7BBB036F84FA88B6494E9427E3051090CDD7)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/XVcSoyh8Qh2_AoevQ3iNCg/en-us_image_0000003600142432.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=72339B63B5D88FF183235E1F09B6214ACEC9365DF7F71264383CD611E094B0C0)
 
      定义Ability后需要在module.json5文件中补充配置字段mainElement、pages和abilities。关于字段的具体说明，请参考[module.json5配置文件](../harmonyos-guides/module-configuration-file.md)。
 
@@ -414,7 +414,7 @@ content_hash: sha256:545fe8c16c319cb0356971aabf116bb4230d4618cb0fe6c225f86bfba98
 
 自动化测试实现效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/1BL9sAqPQdajyXeyzJEspg/zh-cn_image_0000002810552112.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233542Z&HW-CC-Expire=31536000000&HW-CC-Sign=950AAA46B2A8A7C7293D791AC42492881194F7C9BF6A5A7E71D424E4E0F9C2CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/0GVuows8R_yU0PqsIhtplA/en-us_image_0000003600201974.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5346277E9D15C94C482EE3FB58BD4658E7D4374F1B503A9EBDF525FDE4E10A4)
 
 ## 常见问题
 
@@ -424,7 +424,7 @@ content_hash: sha256:545fe8c16c319cb0356971aabf116bb4230d4618cb0fe6c225f86bfba98
 
 使用[assertInstanceOf()](../harmonyos-guides/unittest-guidelines.md#断言能力)检验自定义数据类型，脚本运行时报错“Error in getFirstGridData, [object Object] is [object Object]not ItemData”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/vYZef_jMToyBLe6JX8ZBwA/zh-cn_image_0000002838552021.png?HW-CC-KV=V1&HW-CC-Date=20261218T233542Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B69B4ADFA1E4037DBD326198D46124388E5E71D7D2FAA387890E443730EF649)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/q9unJdxWSY26A8XmbPYQOA/en-us_image_0000003600082486.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C707441CF6C77A3A8E7CE1BA8E6455100FAF84FCE27CB1F1E6F827FB1A6432C)
 
 **可能原因**
 

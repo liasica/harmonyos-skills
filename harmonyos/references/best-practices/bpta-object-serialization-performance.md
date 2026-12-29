@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-object-ser
 title: 对象序列化性能优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 对象序列化性能优化
 category: best-practices
-scraped_at: 2026-10-16T07:06:47+08:00
-doc_updated_at: 2026-10-15
+scraped_at: 2026-12-29T10:56:55+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:a0d44a57a9fd026599facc9644fd196193cf2fad6df6c21daae9b266c1da434c
 ---
 

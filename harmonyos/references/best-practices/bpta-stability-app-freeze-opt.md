@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 应用冻屏类问题优化建议
 breadcrumb: 最佳实践 > 稳定性 > 稳定性优化 > 应用冻屏类问题优化建议
 category: best-practices
-scraped_at: 2026-12-16T17:15:29+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:583b12b7c5b73f73d3d626c1716ec2ebfeeb651d089123b775d3b1b2e48a0d22
+scraped_at: 2026-12-29T10:57:00+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:26bdf03fbabc0d5816d7f90033dfbb33fe12417d954f40ee78ba5ba3bfad7d91
 ---
 
 ## 优化建议1：多线程操作锁时，需要合理使用lock\_guard这类自动控制持锁和释放锁的管理方式
@@ -48,7 +48,7 @@ int AppFreezeAdvisePositive() {
 function getForeachKey(item : ItemType) : string {
     // ...
     return `${item.xxx2}${item.xxx2}...${item.themeStyle}`;
-} // If this logic is time-consuming and executed frequently, the total duration becomes the time-consuming operation that causes app freeze
+} // Frequent timeFrequent time-consuming logic accumulates into app-freezing durations
 ```
 
 ```typescript

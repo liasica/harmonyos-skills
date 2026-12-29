@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: SIGILL非法指令故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > CppCrash故障模式说明 > SIGILL非法指令故障模式说明
 category: best-practices
-scraped_at: 2026-12-16T17:15:26+08:00
-doc_updated_at: 2026-12-16
+scraped_at: 2026-12-29T10:56:57+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:147497282cf31588859749a0f9219d991ce51b37cfeffbcdd161290e0c2860d4
 ---
 

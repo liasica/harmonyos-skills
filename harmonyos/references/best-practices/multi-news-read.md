@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-news-read
 title: 多设备新闻阅读界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备新闻阅读界面
 category: best-practices
-scraped_at: 2026-12-19T07:35:28+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:a3b0ab44329f3844e0f8a383893997202f44fa54e09fdd4a3871c46a8d89d2c5
+scraped_at: 2026-12-29T10:56:51+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:2d580c28ce3528e37e524cfdbcb260803f3ada75477cd538e00a2740f3395f3a
 ---
 
 ## 概述
 
-本文以新闻阅读应用为例，介绍如何基于三层架构、断点监听和自适应布局，实现一套代码在直板机、折叠屏、平板和电脑上的多端部署。目前该应用已适配设备包括：直板机、阔折叠、双折叠、三折叠、平板和电脑。
+本文以新闻阅读应用为例，介绍如何基于三层架构、断点监听和适应性布局，实现一套代码在直板机、折叠屏、平板和电脑上的多端部署。目前该应用已适配设备包括：直板机、阔折叠、双折叠、三折叠、平板和电脑。
 
 **说明** 
 
@@ -26,7 +26,7 @@ content_hash: sha256:a3b0ab44329f3844e0f8a383893997202f44fa54e09fdd4a3871c46a8d8
 
 新闻阅读应用的UX设计可参考[新闻阅读类](../design-guides/responsive-design-examples4-0000001746657290.md)设计指南。应用在直板机上采用单列纵向布局，在折叠屏和平板上以双列栅格展示，在电脑上采用侧边栏加内容区的分栏布局。多设备新闻阅读界面在不同设备形态下的效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/YzBqZKblTmqGDqoGmvG1pQ/zh-cn_image_0000002810651782.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A395C8C763673B2F6DFE3301D35DE92ED57F387FB8A5D445ED55E9E49D1A3FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/77lkP_fCT_mB0JyOE_-LHw/en-us_image_0000003600141699.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=96467E22DDD0210131EF049963A70CCF03051E6658AF70BB087FE414BF4964C7)
 
 ## 工程管理
 
@@ -44,7 +44,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 新闻阅读应用根据一多推荐的features、products、common的“三层工程架构”划分目录。各层级设计如下：
 
-* products层：新闻阅读应用需要适配的设备包括直板机、阔折叠、双折叠、三折叠、平板、电脑。由于电脑的界面布局与其他设备差异较大，因此在products层创建名称为"pc"的HAP（Harmony Ability Package）包，作为电脑的应用入口。直板机、折叠屏和平板的界面整体布局相似，部分差异可以通过“一多”的[自适应布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)进行适配，因此在products层创建名称为"default"的HAP包作为这类设备统一的应用入口。
+* products层：新闻阅读应用需要适配的设备包括直板机、阔折叠、双折叠、三折叠、平板、电脑。由于电脑的界面布局与其他设备差异较大，因此在products层创建名称为"pc"的HAP（Harmony Ability Package）包，作为电脑的应用入口。直板机、折叠屏和平板的界面整体布局相似，部分差异可以通过“一多”的[适应性布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)进行适配，因此在products层创建名称为"default"的HAP包作为这类设备统一的应用入口。
 * features层：新闻阅读应用主要包含首页推荐页（recommendation）和新闻详情（newsdetail）两个核心业务模块。在features层为两个业务模块分别创建对应的HAR包，供products层按需引用。各业务模块相对独立，互不依赖，便于后续工程的维护与迭代。
 * common层：为实现代码复用、减少冗余，在common层创建一个基础能力HAR包，统一封装公共常量、窗口管理工具、断点取值器等多模块共用的基础能力，便于上层模块直接调用。
 
@@ -159,7 +159,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 电脑端首页推荐页的页签栏展示在左侧，右侧承载内容区。效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/ZjGYnm0HTVG0DdAl92S6-w/zh-cn_image_0000002838651705.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B3D0440FF5B3D1E38947ED3187C09654944953D1B36F52649CE29D265A64E2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/m_as-VDVQICiF0WeTwUUDQ/en-us_image_0000003600141702.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=660DC866237B8F73A12F12EAA0F08D21712531330B3E90A533186FD187E298B7)
 
 **界面开发**
 
@@ -175,7 +175,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 电脑端新闻详情页左侧为新闻内容、右侧展示评论区，底部嵌入工具栏。运行效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/wfsC7IqBQjmXYdABAd03Ww/zh-cn_image_0000002838771729.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=21C87A938BB3E87CCB33B10B688C2A47E95B2E35A8F4C75D6346842107A0C75F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/NvtVm8ibSnK1q33MDfmkWA/en-us_image_0000003600201244.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6FB85068504D1ADC448912EF53030203E491BEED7842FFC608589BC2251CC2B)
 
 **界面开发**
 

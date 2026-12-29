@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-runtime-appkilled-detection
 title: 应用被终止问题检测方法
-breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 运行态稳定性检测 > 应用异常退出类问题检测方法 > 应用被终止问题检测方法
+breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 运行态稳定性检测 > 应用异常退出问题检测方法 > 应用被终止问题检测方法
 category: best-practices
-scraped_at: 2026-12-16T17:15:26+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:db802f5b8d659f409ed4e37b2c8aa3d813c689ae5a06dc81ff63f5a9da9fc0b6
+scraped_at: 2026-12-29T10:56:57+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:072e97f4498b0c113e7ccf7128fa46bf2b58b4dd6943f2f1617dd7dbfee6eaf4
 ---
 
 ## 概述
@@ -47,4 +47,4 @@ content_hash: sha256:db802f5b8d659f409ed4e37b2c8aa3d813c689ae5a06dc81ff63f5a9da9
 
 1. 应用的内存、CPU和IO类负载超过一定限额，文件句柄超标、线程数量超标。
 2. 整机低内存，会按照一定规则对应用终止。
-3. 功耗类的终止，比如应用binder调用导致频繁唤醒、audio放音录音导致无法冻结、GPS或者蓝牙等外设使用异常等等。
+3. 功耗类的终止，比如应用binder调用导致频繁唤醒、audio放音录音导致无法冻结、GPS或者蓝牙等外设使用异常等。

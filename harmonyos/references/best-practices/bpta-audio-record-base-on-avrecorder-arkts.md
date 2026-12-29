@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-reco
 title: 基于AVRecorder录制格式化音频（ArkTS）
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频录制系列开发实践 > 基于AVRecorder录制格式化音频（ArkTS）
 category: best-practices
-scraped_at: 2026-12-19T07:35:25+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:19b5e37db0fb2c8e87b8c4d8164a9335607867ef7c70a7244ad7b26d23cd2776
+scraped_at: 2026-12-29T10:56:49+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:fb415372821e858164147c4eb07d2a6283d4f24d5b93486a08acf4556fd5504c
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:19b5e37db0fb2c8e87b8c4d8164a9335607867ef7c70a7244ad7b26d23c
 
 基于[Interface (AVRecorder)](../harmonyos-references/arkts-apis-media-avrecorder.md)录制格式化音频（ArkTS）实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/u8S9b5oiTPeNfLBg-nVjKw/zh-cn_image_0000002838725311.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=A81E85EE31754F115BD6AD7A5C95CE07395EA1D9410EC43846D45E5AED2EBFC2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/7MRewjs4Qcm3OWxeHliBDw/en-us_image_0000003600199992.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=1264BB24C4ED0D55055C7870360608B9B179F6687D59A7D56F5589E4ECD1ACED "Click to enlarge")
 
 本文的主要内容如下：
 
@@ -30,7 +30,7 @@ content_hash: sha256:19b5e37db0fb2c8e87b8c4d8164a9335607867ef7c70a7244ad7b26d23c
 
 **图1** 录制状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/BxBKJqEQS1aZGwkxhvWsrw/zh-cn_image_0000002810605388.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=447766221F52DF74825BB1CD22362EC9FA80D7C143A60C0DE932399004F85A08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/oWuQtGzfT_GEwOCSK_uiaw/en-us_image_0000003600081504.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=8356B611F00ABEF6992B6E6777F9513054A1688ADA759FA5FB34140969E98287)
 
 ### 开发步骤
 

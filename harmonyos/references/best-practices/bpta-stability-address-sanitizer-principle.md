@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 地址越界检测工具原理
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 地址越界类问题检测 > 地址越界检测工具原理
 category: best-practices
-scraped_at: 2026-12-19T07:35:36+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:d90d07ce6cd186d72013b239fa0e15a1ef42de5a9f849388dbe138464ba2a75a
+scraped_at: 2026-12-29T10:56:56+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:39e533979e66f7c196bb22b07a4816a7a078737b583d6166665213bbfc818c59
 ---
 
 ## ASan检测原理
@@ -32,7 +32,7 @@ ASan工具主要由插桩模块和动态运行库模块构成。
 
 ASan利用在运行时通过影子内存（shadow memory）来标记内存的状态，从而检测出非法的内存操作。默认8个字节内存对应1字节的shadow，也就是当malloc(13)时，ASan会将其按8字节对齐分配16字节有效内存，并在前后插入8字节的红区，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/yje0nHgOQIufhI8aTkac0A/zh-cn_image_0000002838672571.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=68961ACF06EC33F54F530DB662D2B184A59C60332C023F2CCB3DAE36FEF411E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/u1OT9vTURlyqkoxTzXsYZA/en-us_image_0000003600082213.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6E88B064609B30AB8C64423801247EB5158A4DAD69BCAAA561C2996D60E9F62)
 
 日志中会给出Shadow byte legend，这部分解释了每个shadow byte的含义，每个shadow byte代表8个字节。这些字节被用来表示内存状态，以帮助诊断内存错误。
 
@@ -130,7 +130,7 @@ HWASan的tag机制是其核心部分，利用处理器TopBitIgnore特性，它�
 * 指针的tag同步：指向该内存对象的指针也会被赋予相同的tag值。这样，当程序访问该内存对象时，指针的tag值与内存对象的tag值需要一致，否则会触发错误，上报hwasan日志。
 * shadow memory的tag存储：除了在指针中存储tag值，HWASan还会在shadow memory中为每个内存对象存储一个对应的tag值。shadow memory是HWASan用来记录内存对象tag值的辅助存储区域，通常每16字节的内存对应1字节的shadow memory。若分配的内存小于16字节（短颗粒内存（short granules）），shadow会做特殊处理。Shadow Memory存储实际有效长度，而Tag保存内存在该16字节区域的末字节。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/jaku7N_yRZKyyxgje3DDxw/zh-cn_image_0000002810552642.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBF74D2D80BD9267E1446B8578DAB2C9195D19C4BCE88F350A8CFDC00D814CE1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/mXG5tVe_QBumXoXQJX_m8g/en-us_image_0000003600142160.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=665AD5F77FA2B415F985551FDEE124CA54FE31F944657D800CDA5B929E855F52)
 
 更详细的内容可参考LLVM [Hardware-assisted AddressSanitizer官方文档](https://clang.llvm.org/docs/HardwareAssistedAddressSanitizerDesign.html)。
 
@@ -168,11 +168,11 @@ GWP-ASan通过在内存分配路径（如 malloc、calloc、realloc）上设置�
 
 在初始化过程中，GWP-ASan会根据slots数量参数提前分配一个下图所示保护区；每个Guard Page页都被设置为不可读写权限，用于检测堆内存上下溢出。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/8jjQqhw7TvmABC2xZH1HNg/zh-cn_image_0000002838552559.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=599BC4750FAF81794884805F93D17C83F1E08EF5580ED79A423FA137C92EB276)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/nznTQayLSn2VBXjv3nkL6A/en-us_image_0000003600201702.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FE4FD01ABE67DBE3038E49A8224B3CCB42FC3D60A279A4D55373B0FD78B6BC6)
 
 之后，hook应用堆内存分配行为，每次分配堆内存时，随机决定目标内存是走GWP-ASan分配，还是走系统原生分配。如果走GWP-ASan分配，那么目标内存会被随机左对齐/右对齐分配在一个空闲的Slot上，同时记录分配内存的堆栈信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/P2IkSA4hRw2Fu0PXQ13Meg/zh-cn_image_0000002810392628.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF8283674975AB0EE41061076CF63A8B1FE7B4D18EC72E286005BD3B0A9D76BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/T3nlavvYQPaCcqVGr1Ejag/en-us_image_0000003600082214.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=46F022E35F0F4BE7C1DE82E32DC7EBE34D74A54A9F4CC5C747F17C80E358F2CD)
 
 当释放内存时，会先判断目标内存是否在GWP-ASan受保护内存池上，如果是，那么释放这块内存和其所在的Slot，该Slot页设置为不可读写权限，同时记录释放内存的堆栈。Slot空闲后，可以重新被用于分配。堆栈信息记录在metadata中。
 

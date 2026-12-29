@@ -3,16 +3,20 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-performanc
 title: 性能概览
 breadcrumb: 最佳实践 > 性能 > 性能概览
 category: best-practices
-scraped_at: 2026-12-19T07:35:31+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:5a47e0bb21ff9536690c772387cb14523a04df6ac391a30e0dd63efe06b004c9
+scraped_at: 2026-12-29T10:56:53+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:5983259c66935497166e4a2723c581e5caa8422ef3aedf44c0df7806a5469fd0
 ---
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/6M2Z45_BStWDcJ-yvHbjhw/zh-cn_image_0000002838671671.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=A98A22C28ACA64C682E1AED4D7694079A5C16B896B1105750C548A845E8BE04E)
+**说明** 
+
+本文章依赖的AppAnalyzer工具仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/CXSZQshsRWaYzEAqiZF3hg/en-us_image_0000003600082006.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C3BFDD8E97D031A744BCEE0EE4B36052A1AAEC7A226936EB5CD68A4B135C8D6)
 
 性能调优贯穿于HarmonyOS应用开发的整个生命周期中。开发前有性能最佳实践和指南等赋能套件让开发者快速上手学习。开发过程中有性能工具开发套件覆盖应用开发各阶段。应用开发完成上架后有专业的性能测试工具检测应用性能指标。本文重点介绍应用开发过程中使用性能工具与性能优化文章定位分析性能问题流程，目前DevEco Studio主要集成了四种性能工具，在不同的开发阶段各有侧重，主要分为性能问题检测类工具和性能问题分析类工具。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/xNWcelIBRgWaqdoPJ3eH9g/zh-cn_image_0000002838671667.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=73C380262599B52AC7E905EBF127A24072604DBA5E99E3AA2FC343098C82CA12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/BTLZzE5cSdurmBN8399Giw/en-us_image_0000003600141953.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=159C265420BC9AE449E3C5370680CF84C6635C5E2792BEBA1ECD95BE10B1561D)
 
 ## 性能工具集定位分析性能问题流程
 
@@ -20,7 +24,7 @@ content_hash: sha256:5a47e0bb21ff9536690c772387cb14523a04df6ac391a30e0dd63efe06b
 
 体检工具和调试&调优工具联动：部分不能通过具体规则拦截的性能问题，跳转到调试&调优工具进行分析，分析并行化、组件耗时、页面层次等具体问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/h9tjN8GKTpG8J73zcbyrlQ/zh-cn_image_0000002810551732.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=071E8815B9EFD13E8A1DE223C374C68F6DFA0DBF45DA5D74941E8D17A1534BA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Y0_iumtvSyiBKkH4wozSJw/en-us_image_0000003600201495.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6EFD48A1D8624F1EB6DF2F0B1D89CE7F48E99631AAAD24087996BDA96DF2C91)
 
 1. 检测发现性能问题，在代码编辑阶段可以使用Code Linter代码检查工具对代码进行单个文件或者文件夹进行静态代码扫描；同时在应用功能开发完成后，在运行态可以使用应用体检工具检测应用运行过程中的性能问题。
 2. 以应用体检工具为主，对于动态运行检测发现的性能问题，提供三种修复问题的路径：
@@ -35,7 +39,7 @@ content_hash: sha256:5a47e0bb21ff9536690c772387cb14523a04df6ac391a30e0dd63efe06b
 
 ### 滑动卡顿丢帧和时延类问题
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/puEbOP4UTnaHcYvFjp0a9A/zh-cn_image_0000002810391726.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=7187C2F9F580A7EBAD11FE84D7E2DF30D30F3B025F46FCFAB508D10AA1577D5C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/UXQDGF_3RwGNKGNLnnuk3g/en-us_image_0000003600082007.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=82D3594B820F2FD510E10100957E8EDAD7A9583CA15DBE10B1598C918DF81409)
 
 应用体检工具AppAnalyzer目前集成了场景化体检、规则体检和上架前体检，对于滑动卡顿丢帧和时延类性能问题，这类问题的定位思路如下：
 

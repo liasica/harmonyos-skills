@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-immersive-
 title: 新闻小说应用沉浸阅读开发实践
 breadcrumb: 最佳实践 > 行业场景解决方案 > 新闻阅读 > 新闻小说应用沉浸阅读开发实践
 category: best-practices
-scraped_at: 2026-12-19T07:35:30+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:a56288976f917020e0a5819025f925841308131e676ad6a7f5af790aff94e3f8
+scraped_at: 2026-12-29T10:56:52+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:5b8e5eb7f49e4f651e13b0049ef542f98c9ca8a25c380181c4c2ce23e02a33bb
 ---
 
 ## 概述
@@ -1066,7 +1066,7 @@ Column() {
 
 覆盖翻页：使用[Stack](../doccenter-references/api/ts-container-stack.md)堆叠容器构建由上一页、当前页和下一页组成的三页栈，借助[translate](../doccenter-references/api/ts-universal-attributes-transformation.md#translate)控制页面位置，通过[PanGesture](../doccenter-references/api/ts-basic-gestures-pangesture.md)记录滑动方向与距离；手势结束后通过[显式动画 (animateTo)](../doccenter-references/api/ts-explicit-animation.md)完成翻页或回弹，并重建三页窗口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/L2OLoiPERhaNLWt6qLwjjw/zh-cn_image_0000002811006806.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F0E526EEF34D0C9BB6A15FF1539827DA1FDDFCB7CC9F50D4464FF85647D8B30)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/1pLU8ljoR3-o98SXHIo_eg/en-us_image_0000003600081876.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=4682F34181F66D69EF3E05580A4B6EF9178AFE481141C226E4181A1133AF8B11)
 
 仿真翻页：仿真翻页基于覆盖翻页的页面布局，使用系统接口将当前页或上一页截图保存为PixelMap，传递至ArkGraphics 2D的[@ohos.graphics.drawing (绘制模块)](../doccenter-references/api/js-apis-graphics-drawing.md)的相关绘制接口实现当前页、背页、阴影等区域的绘制。页面绘制通过滑动手势事件PanGesture触发，获取手指在屏幕上的位置，通过该位置信息计算仿真翻页曲线所依赖的相关点位。手势结束时使用定时器模拟滑动触摸的点位并触发页面绘制，判断结束条件终止绘制。
 
@@ -1074,10 +1074,10 @@ Column() {
 
 1. 仿真翻页控制点。仿真翻页可以看作下图三个区域的组合。要绘制出其中曲线及直线，需要计算出一组特定的坐标点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/pqe2YOtUSueqRKzdcJ4kRw/zh-cn_image_0000002839126701.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1FCD8D8162C02AA70554CCC18B8459B8A0853C3B91CA05F944D8B0C40F7ABB4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/qM0bica9SG-5QRBR2EQJeQ/en-us_image_0000003600141823.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F223BFA76BA9F52F91DE26448751A3FE426D37052823CB9FA9C0D07F8C01D32)
 
 1. 曲线绘制。为使用上述坐标点绘制出曲线，需要使用@ohos.graphics.drawing (绘制模块)的相关接口实现，如Path.[lineTo()](../doccenter-references/api/arkts-apis-graphics-drawing-path.md#lineto)连接线段；Path.[quadTo()](../doccenter-references/api/arkts-apis-graphics-drawing-path.md#quadto)实现二阶贝塞尔曲线；Canvas.[clipPath()](../doccenter-references/api/arkts-apis-graphics-drawing-canvas.md#clippath12)实现对画布裁剪等。
-2. 内容绘制。仿真翻页绘制的内容来源于使用[Class (ComponentSnapshot)](../doccenter-references/api/arkts-apis-uicontext-componentsnapshot.md)的[get()](../doccenter-references/api/arkts-apis-uicontext-componentsnapshot.md#get12-1)接口获取的组件截图PixelMap，然后使用@ohos.graphics.drawing (绘制模块)的Canvas.[drawPixelMapMesh()](https://developer.huawei.ditamap)实现绘制。
+2. 内容绘制。仿真翻页绘制的内容来源于使用[Class (ComponentSnapshot)](../doccenter-references/api/arkts-apis-uicontext-componentsnapshot.md)的[get()](../doccenter-references/api/arkts-apis-uicontext-componentsnapshot.md#get12-1)接口获取的组件截图PixelMap，然后使用@ohos.graphics.drawing (绘制模块)的Canvas.[drawPixelMapMesh()](../doccenter-references/api/arkts-apis-graphics-drawing-canvas.md#drawpixelmapmesh12)实现绘制。
 3. 阴影效果渲染。主要使用了@ohos.graphics.drawing (绘制模块)的[Class (ShaderEffect)](../doccenter-references/api/arkts-apis-graphics-drawing-shadereffect.md)着色器实现。通过为画刷设置着色器效果，并设置相关参数，完成了渐变阴影的绘制。
 
 **功能5：小说阅读系统分享**

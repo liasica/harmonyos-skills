@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-data-s
 title: 应用数据安全
 breadcrumb: 最佳实践 > 安全设计 > 应用数据安全
 category: best-practices
-scraped_at: 2026-12-19T07:35:42+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:b56c3122898c12ab6aafd75d81a4450da11b168034b262fabc72a497d7391bc6
+scraped_at: 2026-12-29T10:57:00+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:8e2dd12898e257ad4993b687810f8f1f7a6a9f2e5146a147d60b0bc05a18ca9c
 ---
 
 ## 概述
@@ -35,7 +35,7 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
 
 根据设备安全能力，如是否有TEE和安全存储芯片等，将设备安全等级分为SL1、SL2、SL3、SL4和SL5五个等级。例如，智能穿戴设备通常为低安全的SL1设备，手机和平板通常为高安全的设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/bCgBfOD4RhGslSU726H5nQ/zh-cn_image_0000002838552885.png?HW-CC-KV=V1&HW-CC-Date=20261218T233542Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3AC8142A4EEE5323F44C4D225C66E9FABE1EBAACFF93DE8A39A655E373BCA53)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/OOZboLptQbC-hf030qoK0w/en-us_image_0000003600199922.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEF5AF13C71086DE33EA69839DBCD570DF6A9D2995DC2FB1D716489C05AD94BD)
 
 设备从SL1到SL5分级，在完整性保护、加密及数据保护、权限及访问控制、可信执行环境和漏洞防利用这几个维度对应的安全能力要求逐渐提高。
 
@@ -54,7 +54,7 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
 | 个人/敏感数据 | 健康数据 | 高 | 健康数据（身高、体重、体脂、血压、血糖、心率等）、医疗记录 |
 | 个人/敏感数据 | 家居控制数据 | 高 | 家居控制、汽车反向控制、手机投屏后反向控制等 |
 | 个人/敏感数据 | 年龄生辰数据 | 中 | 年龄，出生日期 |
-| 个人/敏感数据 | 虚拟网络身份标识 | 中 | 华为帐号、宽带帐号、其他网络帐号（电话号码、邮箱） |
+| 个人/敏感数据 | 虚拟网络身份标识 | 中 | 华为账号、宽带账号、其他网络账号（电话号码、邮箱） |
 | 个人/敏感数据 | 一般社会识别标识 | 中 | 姓名 |
 | 个人/敏感数据 | 个人多媒体数据 | 中 | 照片、视频、录音、文字、日历日程、备忘录文本等 |
 | 个人/敏感数据 | 一般注册信息 | 低 | 昵称、头像、性别、国籍、出生地、教育背景、专业背景等 |
@@ -64,7 +64,7 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
 
 除了对数据进行内容分类，开发者还需遵守相关法律法规，例如通用数据保护条例（GDPR）和个人信息保护法，以保护用户隐私和数据安全。具体的数据分类图如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/BnSNhyP_QheVjye-AC8Zlw/zh-cn_image_0000002838672897.png?HW-CC-KV=V1&HW-CC-Date=20261218T233542Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFC8EF4345AA8CDC1E90F080166244C4304C0E703A448DA9CC3AE4DE940F7A6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/rPEDwclRRs6dT3gAIWf65g/en-us_image_0000003600081434.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE5E47D0335B5280E64506B1F08BE252257DDD99708C418C9A679ADA676A65B5)
 
 按照个人数据分类分级规范要求，可将数据分为S1、S2、S3、S4四个安全等级。
 
@@ -136,7 +136,7 @@ getEl1Path(): void {
 
 | 分级加密 | 策略 |
 | --- | --- |
-| el4 | 用户锁定设备后 10 秒钟，解密的数据保护类密钥会被从内存丢弃，此类的所有数据都无法访问，除非用户再次输入密码或使用指纹或面容解锁设备。 |
+| el4 | 用户锁定设备后10秒钟，解密的数据保护类密钥会被从内存丢弃，此类的所有数据都无法访问，除非用户再次输入密码或使用指纹或面容解锁设备。 |
 | el3 | 用户锁定设备后，如果文件已经被打开，则文件始终可以被继续访问，一旦文件关闭（锁屏），文件将不能被再次访问，除非用户再次输入密码或使用指纹或面容解锁设备。 |
 | el2 | 用户开机后首次解锁设备后，即可对文件进行访问。这是未分配给数据保护类的所有第三方应用数据的默认数据保护类。 |
 | el1 | 设备在直接启动模式下和用户解锁设备后均可对文件进行访问。 |
@@ -159,7 +159,7 @@ getEl1Path(): void {
 
 **图1** 场景设计图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/WKfcXNy6TtS5AaPkyWD_-w/zh-cn_image_0000002810392952.png?HW-CC-KV=V1&HW-CC-Date=20261218T233542Z&HW-CC-Expire=31536000000&HW-CC-Sign=0076018EFAFCB75C5F9314A3E43B03EA2B00D143A051C79A5D3EA453B23146B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/aDBIPCYhQui7owqKpQPK7Q/en-us_image_0000003600141381.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=13B948D2FAA9E7E257F7CA5FCA7298A81A810293DC018E223B6261FF1BFC82DD)
 
 ### 场景开发
 
@@ -210,7 +210,7 @@ function readFile(filePath: string): string {
     option.length = arrayBuffer.byteLength;
     let readLen = fileIo.readSync(file.fd, arrayBuffer, option);
     let buf = buffer.from(arrayBuffer, 0, readLen);
-    hilog.info(0x0000, 'AppDataSecurity', `The length of of file: ${readLen}`);
+    hilog.info(0x0000, 'AppDataSecurity', `The length of file: ${readLen}`);
     fileIo.closeSync(file);
     return buf.toString();
   } catch (error) {
@@ -385,7 +385,7 @@ async function DecryptData(): Promise<void> {
 数据安全在应用开发中至关重要，必须在分析评估和设计开发两个阶段综合考虑。
 
 * 对应用中涉及的各类数据进行全面的风险评估和分类分析，根据数据的敏感程度和重要性确定相应的安全保护策略。
-* 采用分级数据保护和合适的加密算法规格 ，避免敏感数据泄露。
+* 采用分级数据保护和合适的加密算法规格，避免敏感数据泄露。
 
 本文中，针对体检报表中的数据进行了安全等级划分，并根据定义的等级采取了相应的加密措施。
 

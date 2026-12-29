@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-navigation
 title: 导航定位场景低功耗规则
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 前台任务低功耗 > 前台资源合理使用 > 导航定位场景低功耗规则
 category: best-practices
-scraped_at: 2026-12-19T07:35:35+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:699aad93f2a985cb6b2f740a4fece12bab82386390fccedff698f54b03d0eebf
+scraped_at: 2026-12-29T10:56:55+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:3147b3b75bc44cdb56922b632e63bff8c57f7274c6fab55d4a0048bd26248678
 ---
 
 ## 规则
@@ -56,14 +56,13 @@ audio.createAudioRenderer(audioRendererOptions, (err, data) => {
   ```
 * 执行效果如下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ht_I7OGmTdOrkzsaYpYJ4w/zh-cn_image_0000002810551306.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=570AA177B993BCFBCD3309EFD16690B5E45E26FD52C57688F622337C7AF8EDDC "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/9VUI4DpqR6KiyR083prHgw/en-us_image_0000003600082194.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=75E8BF06ED643C6D6B59F710EE627BCD76D9C5183566FBF6BEDC802E8BF63CEB)
 
 ## 结果对比
 
 * 优化前：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/ixYU6mGtT7yJYBIJLI5FBw/zh-cn_image_0000002838671241.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2D29CAC51D55C62B2CF7A7C3DBDFB14022B2046E1CD4E85BACCB80BDC524847 "单击放大")
-
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/GvUP9__XQ3SMrJvIGS0DeA/en-us_image_0000003600142141.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=874BDCF3BA366F57CBBAE6703F35BFF4545BA6F25F40888AFE417A65A42DFB94)
 * 优化后，图中字段证明系统低功耗方案使能成功（根据实验室测试功耗，功耗负载降低约43.89%。）：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/IYCkcTsnQU-Lt_0X6OBSPg/zh-cn_image_0000002810391300.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E2720F4D74F760C584C196F6B86D19D5F9383AAE8367FD2EB7B3B5AA3C47EC7 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/TvHVFFLrQw6rObnrUE7cSg/en-us_image_0000003600201683.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=0632008F2D88F36C1321D7050E3411E53E9D1A7E81B095F1B64BD88EA5D8CB5B)

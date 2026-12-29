@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-travel-na
 title: 多设备地图导航界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备地图导航界面
 category: best-practices
-scraped_at: 2026-12-19T07:35:28+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:6fd3d26c4c7b612c9de71beed530235e9eabeb94e9facf9469e1de313d8723cb
+scraped_at: 2026-12-29T10:56:51+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:75ab2213952a2ec99192e95fac2a37e78fc65bc89f76a39b220f9237e7877803
 ---
 
 ## 概述
@@ -21,7 +21,7 @@ content_hash: sha256:6fd3d26c4c7b612c9de71beed530235e9eabeb94e9facf9469e1de313d8
 开发者在开发地图导航应用前，需要进行前置开发准备：
 
 * 申请位置权限，可参考[申请位置权限开发指导](../harmonyos-guides/location-permission-guidelines.md)；
-* 开通地图服务，可参考Map Kit指南中的[开发准备](https://developer.huawei.ditamap)；
+* 开通地图服务，可参考Map Kit指南中的[开发准备](../harmonyos-guides/map-config-agc.md)；
 * 若需体验实况窗功能，可参考Live View Kit（实况窗服务）中的[开发准备](../harmonyos-guides/liveview-preparations.md)。
 
 在阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](../harmonyos-guides/arkui.md)和[一次开发，多端部署概览](bpta-multi-device-overview.md)相关知识。
@@ -44,7 +44,7 @@ content_hash: sha256:6fd3d26c4c7b612c9de71beed530235e9eabeb94e9facf9469e1de313d8
 
 地图导航应用的UX设计可参考[出行导航类](../design-guides/travel-and-navigation-0000001957391017.md)多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/HtKUK5GSQDukjbtsvDNWcw/zh-cn_image_0000002838771781.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA9BC687B2863481106C9470EF790565F8F88E6D52E45D63FF3F97D736C616E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/t-mwUK4zQ3enYFjtuFpkUQ/en-us_image_0000003600141649.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=A136DC75DF7975C5922047CAA96ED37AC8A15DE1511D915657048C7B040EB947)
 
 ## 工程管理
 
@@ -64,7 +64,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 * commons层：集中存放窗口管理、断点工具、定位状态、地图状态和公共常量等需要被不同页面依赖引用的内容，实现代码复用并减少冗余。
 * features层：地图容器、地点探索和实况窗能力相互独立，根据业务职责划分为三个业务模块：地图容器（mapcontainer）、地点探索（poiexplore）和实况窗（maplive）。
-* products层：多设备地图导航应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备有一定差异。因此单独创建“pc”的HAP包作为电脑设备应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板界面布局整体相似，部分差异可以通过“一多”的[自适应布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)进行适配，为此创建名为“default”的HAP包作为这些设备的应用入口。
+* products层：多设备地图导航应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备有一定差异。因此单独创建“pc”的HAP包作为电脑设备应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板界面布局整体相似，部分差异可以通过“一多”的[适应性布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)进行适配，为此创建名为“default”的HAP包作为这些设备的应用入口。
 
 工程结构如下：
 
@@ -151,7 +151,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 | **区域编号** | **简介** | **实现方案** |
 | --- | --- | --- |
-| 1 | 地图画布 | 使用[Map Kit（地图服务）](https://developer.huawei.ditamap)的[MapComponent](https://developer.huawei.ditamap)创建地图，并通过[MapComponentController](https://developer.huawei.ditamap)更新定位、标记和路线。 |
+| 1 | 地图画布 | 使用[Map Kit（地图服务）](../harmonyos-guides/map-kit-guide.md)的[MapComponent](../harmonyos-references/map-mapcomponent.md#mapcomponent)创建地图，并通过[MapComponentController](../harmonyos-references/map-map-mapcomponentcontroller.md#mapcomponentcontroller)更新定位、标记和路线。 |
 | 2 | 信息面板 | 自定义信息面板承载业务内容，使用[Stack](../harmonyos-references/ts-container-stack.md)组件覆盖在地图上展示。 |
 
 在不同设备形态下，可以将设备的窗口断点映射为地图面板不同布局，屏蔽业务对设备类型的直接感知。覆盖式布局再根据断点细分为底部面板、底部Mini面板和悬浮面板。
@@ -168,7 +168,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 * 面板档位/位置切换：底部面板支持上下拖动切换高度档位，悬浮面板除了支持高度档位切换外，还支持左右拖动切换吸附位置。面板交互完成后，地图容器根据面板高度、侧边位置和可见状态重新计算地图可视区域，使地图Logo、定位控件和路线内容避开面板区域。
 
-底部面板通过[PanGesture](../harmonyos-references/ts-basic-gestures-pangesture.md)监听上下拖动，悬浮面板通过PanGesture监听上下和左右拖动；面板高度或位置变化后，地图容器重新计算地图Padding，并调用MapComponentController的[setPadding()](https://developer.huawei.ditamap)更新地图可视区域。
+底部面板通过[PanGesture](../harmonyos-references/ts-basic-gestures-pangesture.md)监听上下拖动，悬浮面板通过PanGesture监听上下和左右拖动；面板高度或位置变化后，地图容器重新计算地图Padding，并调用MapComponentController的[setPadding()](../harmonyos-references/map-map-mapcomponentcontroller.md#setpadding)更新地图可视区域。
 
 面板档位/位置切换示意图如下所示（以首页为例）：
 
@@ -185,12 +185,12 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 地图容器页功能开发流程如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/kZaTngrHSSW8xsBctXpNgA/zh-cn_image_0000002810651850.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF27CF75C1F446996DFD90E5523231920CE4C8B913BF54270A62FD3C17195C81)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Uq_S9uCDQGKDKXnmPQnvvw/en-us_image_0000003600141655.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B2A305DF4DE2ED396DBD06D44C9D05C56FE69ACECE420472F79D27894AF1147)
 
 地图容器页主要包含以下功能：
 
-* 创建地图组件：使用[Map Kit（地图服务）](https://developer.huawei.ditamap)的[MapComponent](https://developer.huawei.ditamap)创建地图实例，并通过回调获取[MapComponentController](https://developer.huawei.ditamap)，为后续定位、标记、路线绘制和地图避让提供控制入口。获取MapComponentController后，开启我的位置、复位按钮、实时路况和建筑物显示等地图基础能力；其中，复位按钮用于快速回到当前位置，底部面板场景下可隐藏缩放控件，避免控件与面板重叠。
-* 设置当前位置：定位成功后，地图容器通过MapComponentController.[setMyLocation()](https://developer.huawei.ditamap)设置当前位置，并在坐标转换后通过[animateCamera()](https://developer.huawei.ditamap)移动地图镜头，保证用户进入页面后能快速看到当前位置附近的地图内容。
+* 创建地图组件：使用[Map Kit（地图服务）](../harmonyos-guides/map-kit-guide.md)的[MapComponent](../harmonyos-references/map-mapcomponent.md#mapcomponent)创建地图实例，并通过回调获取[MapComponentController](../harmonyos-references/map-map-mapcomponentcontroller.md#mapcomponentcontroller)，为后续定位、标记、路线绘制和地图避让提供控制入口。获取MapComponentController后，开启我的位置、复位按钮、实时路况和建筑物显示等地图基础能力；其中，复位按钮用于快速回到当前位置，底部面板场景下可隐藏缩放控件，避免控件与面板重叠。
+* 设置当前位置：定位成功后，地图容器通过MapComponentController.[setMyLocation()](../harmonyos-references/map-map-mapcomponentcontroller.md#setmylocation)设置当前位置，并在坐标转换后通过[animateCamera()](../harmonyos-references/map-map-mapcomponentcontroller.md#animatecamera)移动地图镜头，保证用户进入页面后能快速看到当前位置附近的地图内容。
 * 更新业务状态：业务页面更新当前地图状态、选中地点、搜索结果和路线数据，地图容器监听状态变化，并统一触发地图内容刷新。
 * 刷新地图内容：地图容器根据当前业务场景区分首页、搜索结果、地点详情和路线规划等场景。
 
@@ -223,7 +223,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 * 搜索入口交互：用户点击搜索框时，通过点击事件触发回调自动将面板提升到高档位；以直板机为例，点击搜索框面板自动升高示意图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/o8I_zEGFSX-OqHU0cRnuBg/zh-cn_image_0000002838651769.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE9635BCCE4FC9898297607570BDB8C76B44B75A19C98B82B63983A3D8F2F0B2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/LcrNwAZjSUSuyd6h72ABew/en-us_image_0000003600081710.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E02DC21FFB39FDFC74AC677A066B3D0CF0F3279E19D4158BC94FE20FE5AB681)
 
 ### 地点搜索页
 
@@ -242,7 +242,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 | --- | --- | --- |
 | 1 | 搜索输入区 | 复用搜索栏中的[TextInput](../harmonyos-references/ts-basic-components-textinput.md)展示搜索词，并通过提交事件重新发起地点搜索。 |
 | 2 | 结果列表 | 使用List组件展示搜索结果，高档位中支持纵向滚动浏览。 |
-| 3 | 地图标记 | 使用MapComponentController.[addMarker()](https://developer.huawei.ditamap)添加搜索结果标记，并通过[MarkerOptions](https://developer.huawei.ditamap)配置标记的图标、位置和标题。 |
+| 3 | 地图标记 | 使用MapComponentController.[addMarker()](../harmonyos-references/map-map-mapcomponentcontroller.md#addmarker)添加搜索结果标记，并通过[MarkerOptions](../harmonyos-references/map-common.md#markeroptions)配置标记的图标、位置和标题。 |
 
 ### 地点详情页
 
@@ -282,7 +282,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 | **区域编号** | **简介** | **实现方案** |
 | --- | --- | --- |
-| 1 | 地图路线区 | 调用MapComponentController.[addPolyline()](https://developer.huawei.ditamap)绘制路线折线，并通过animateCamera()将地图镜头聚焦于路线图。 |
+| 1 | 地图路线区 | 调用MapComponentController.[addPolyline()](../harmonyos-references/map-map-mapcomponentcontroller.md#addpolyline)绘制路线折线，并通过animateCamera()将地图镜头聚焦于路线图。 |
 | 2 | 起终点信息 | 使用[TextInput](../harmonyos-references/ts-basic-components-textinput.md)组件展示起点和终点，其中终点回显当前选中的地点名称。 |
 | 3 | 出行方式区 | 使用[Scroll](../harmonyos-references/ts-container-scroll.md)容器横向展示出行方式入口，并通过选中态区分当前出行方式。 |
 | 4 | 路线方案列表 | 面板处于高档位时使用List组件纵向展示路线方案，面板处于中档位或Mini面板时使用横向卡片展示前3条路线。 |
@@ -297,15 +297,15 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
   以直板机为例，返回清除路线并恢复地点标记的示意图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/gcc9e0qzSBqvYxuzasB6Pw/zh-cn_image_0000002838771799.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFA890ED9226457AD226B189CDE3407340804D7EAD63703C3A5E45DF3B44D171)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ERJ4UMRXRKaO_yC_IjkWfQ/en-us_image_0000003600141661.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=D230B97E4B108CC5A0C4AF0D6A8678EFB517935C3A4428551B8C558FF0E6C8C7)
 
 **功能开发**
 
 路线规划页主要负责路线请求、路线结果处理和地图路线同步：
 
-* 路线请求：页面进入时将地图状态切换为路线规划状态，并清理旧路线；随后优先使用当前定位作为起点，如果当前定位尚未就绪，则等待定位结果。起点坐标会通过map.[convertCoordinateSync()](https://developer.huawei.ditamap)完成坐标系转换，再使用Map Kit的[getDrivingRoutes()](https://developer.huawei.ditamap)发起驾车路线规划，通过[DrivingRouteParams](https://developer.huawei.ditamap)传入起点origins、终点destination等参数。
-* 路线结果处理：路线规划成功后，页面保存路径[RouteResult.routes](https://developer.huawei.ditamap)，并从首条路线的信息steps中提取[RouteRoad](https://developer.huawei.ditamap)数据，用于地图侧绘制路线；同时通过路线步骤中的duration和distance汇总总耗时与总距离，并在路线列表中展示不同路线方案。
-* 路线地图同步：路线道路数据准备完成后，页面通过路线就绪回调将[RouteRoad](https://developer.huawei.ditamap).polyline传递给地图容器。地图容器将RouteRoad.polyline转换为路线点位集合，调用MapComponentController.[addPolyline()](https://developer.huawei.ditamap)接口绘制路线折线，并通过[MapPolylineOptions](https://developer.huawei.ditamap)配置折线样式和箭头纹理；随后根据路线点位计算东北角和西南角边界，传入map.[newLatLngBounds()](https://developer.huawei.ditamap)生成镜头更新对象，并调用MapComponentController.[animateCamera()](https://developer.huawei.ditamap)将路线完整展示在当前地图可视区域内。
+* 路线请求：页面进入时将地图状态切换为路线规划状态，并清理旧路线；随后优先使用当前定位作为起点，如果当前定位尚未就绪，则等待定位结果。起点坐标会通过map.[convertCoordinateSync()](../harmonyos-references/map-map-functions.md#convertcoordinatesync)完成坐标系转换，再使用Map Kit的[getDrivingRoutes()](../harmonyos-references/map-navi-api.md#getdrivingroutes)发起驾车路线规划，通过[DrivingRouteParams](../harmonyos-references/map-navi-api.md#drivingrouteparams)传入起点origins、终点destination等参数。
+* 路线结果处理：路线规划成功后，页面保存路径[RouteResult.routes](../harmonyos-references/map-navi-api.md#routeresult)，并从首条路线的信息steps中提取[RouteRoad](../harmonyos-references/map-navi-api.md#routeroad)数据，用于地图侧绘制路线；同时通过路线步骤中的duration和distance汇总总耗时与总距离，并在路线列表中展示不同路线方案。
+* 路线地图同步：路线道路数据准备完成后，页面通过路线就绪回调将[RouteRoad](../harmonyos-references/map-navi-api.md#routeroad).polyline传递给地图容器。地图容器将RouteRoad.polyline转换为路线点位集合，调用MapComponentController.[addPolyline()](../harmonyos-references/map-map-mapcomponentcontroller.md#addpolyline)接口绘制路线折线，并通过[MapPolylineOptions](../harmonyos-references/map-common.md#mappolylineoptions)配置折线样式和箭头纹理；随后根据路线点位计算东北角和西南角边界，传入map.[newLatLngBounds()](../harmonyos-references/map-map-functions.md#newlatlngbounds)生成镜头更新对象，并调用MapComponentController.[animateCamera()](../harmonyos-references/map-map-mapcomponentcontroller.md#animatecamera)将路线完整展示在当前地图可视区域内。
 
 ### 实况窗
 
@@ -347,7 +347,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 电脑端地图容器页与移动端功能一致，信息面板固定在侧边栏，面板右侧承载地图画布和电脑端装饰工具栏。效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/FumRYQfJQsW0ene_dGoWQw/zh-cn_image_0000002838651779.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=C662CD0F44F7686C3EF42AB22E88F843AAF0B6C38EE1005ED128E3BBE7885873)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/7tHMJMixQV2IiEIUMNIO_Q/en-us_image_0000003600141662.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=801DCB560C1DAA5175734BD58E3FA876922FDAB7A7BDC28881AFDA9685D00F76)
 
 **界面开发**
 
@@ -359,7 +359,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 | 2 | 地图画布 | 同[地图容器页](multi-travel-navigation.md#地图容器页-1)地图画布区域的布局实现方案一致。 |
 | 3 | 地图操作区 | 使用[Stack](../harmonyos-references/ts-container-stack.md)组件，在地图主区域叠加工具栏区域。 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/t3PswLyhRMe2RyHVCIIjHA/zh-cn_image_0000002838771801.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EB892144AF5F826AD1C8F9DFDF86040BF1081C48635EB34891DC10506C4CE1A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/xouOhaGIRSK5muov4AR2tQ/en-us_image_0000003600201204.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=D80E62AC2B9FA3869E04E3675ED5D1AF119A5B9F4F8AF66A8339225B20BB6ABB)
 
 ### 首页
 
@@ -379,7 +379,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 电脑端地点搜索页在侧栏中展示搜索结果列表，在地图主区域同步展示搜索结果标记。运行效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/g10sRDmSQz6g5FFdjVbaeg/zh-cn_image_0000002810491868.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=18259854946DD3DBA571ECB7065A9E5DC6A634A48FDBE071E61FB06015EA114F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/brveQh1dTmasLtoubB4Deg/en-us_image_0000003600081716.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=F435395DE03230042ECCC563A26CDF5A686E2227F29F4D6EDF8113D00EBE431D)
 
 **界面开发**
 
@@ -393,7 +393,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 电脑端地点详情页固定在侧栏中，用户可以在确认地点信息的同时查看地图中的目的地位置。运行效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/dQktF1L-TZG33fuq695K6g/zh-cn_image_0000002810651862.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=561D31B1687790FDE723501DB99F8EFF9AF8A01F94BEA397A2DFEFA465F985E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/jr-uzPXNRGqI9YTy7ktj_A/en-us_image_0000003600141663.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=7235C32486E88469871B82259F0E49334B8CF458B2CB234B873C895B2AABFFCB)
 
 **界面开发**
 
@@ -409,7 +409,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 电脑端路线规划页在侧栏中展示起终点和路线方案，在地图主区域展示完整路线走向。运行效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/EpPxmzvrQiiR1O7_QRt3Fg/zh-cn_image_0000002838651781.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=4442C8EFEF98A002F5AF6969D823FF433FDCC364112E006DAED98AB13324F790)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/pXxSQSWMQmaUXcqgo5biUg/en-us_image_0000003600201205.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8B870BB2FA1DD40BD923F9A6F715B03050861A9E05E95E0576D318343429A56)
 
 **界面开发**
 

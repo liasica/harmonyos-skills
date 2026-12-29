@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-inte
 title: 多设备交互
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备交互 > 多设备交互
 category: best-practices
-scraped_at: 2026-12-19T07:35:26+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:6c01c2e2c0ebb183b95dcb835fe74436cb6327d3891477be0e3ce8a87393457f
+scraped_at: 2026-12-29T10:56:50+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:eaa74f6bc6fbb307ae10da9e97d28ebbed1d89bde2326ebe014e3a183cd50959
 ---
 
 ## 概述
 
-在开发“一多”应用时（参考[一次开发，多端部署概览](bpta-multi-device-overview.md)），除了需要针对手机、平板、电脑、智能穿戴、智慧屏等设备的硬件差异进行适配外，还应关注其在交互方式上的差异性。不同设备的用户交互依赖于各异的输入设备，从而形成不同的交互方式，例如：手机/平板通过手指触控屏幕、电脑通过鼠标控制光标、智慧屏通过灵犀指向遥控控制光标。为确保应用在各类设备上均具备自然流畅的可用性，开发时需系统性关注并差异化适配相应的交互事件。
+在开发“一多”应用时（参考[一次开发，多端部署概览](bpta-multi-device-overview.md)），除适配手机、平板、电脑等硬件差异外，还需关注交互方式差异。不同设备输入方式各异：手机/平板靠手指触屏，电脑用鼠标，智慧屏用灵犀指向遥控。为确保应用在各类设备上均具备自然流畅的可用性，开发时需系统性关注并差异化适配相应的交互事件。
 
-## 多设备交互
+## 交互场景示例
 
 多设备交互是指应用在不同设备上为实现同一功能，适配相应的输入设备进行交互操作。例如，在视频类应用中控制视频播放/暂停时，不同设备的交互形式各异：
 
@@ -32,17 +32,17 @@ content_hash: sha256:6c01c2e2c0ebb183b95dcb835fe74436cb6327d3891477be0e3ce8a8739
 
   通过触屏事件触发播放/暂停逻辑，主要依赖手指触碰触控屏输入。
 
-多设备交互开发需针对触屏、鼠标、键盘、遥控器等不同输入设备进行交互适配，在保证功能一致性的基础上，遵循各设备的交互规范，实现自然流畅的应用体验。
+多设备交互需适配触屏、鼠标、键盘、遥控器等输入方式，在功能一致基础上遵循各设备规范，保证体验流畅。
 
 ## 交互归一
 
-交互归一是一种面向多设备输入的响应框架，通过将不同输入设备的交互行为抽象为同一事件，来简化开发逻辑，例如：触屏点击、触控板点击、鼠标左键单击、遥控器OK键确认等统一抽象为点击事件；遥控器功能键、键盘快捷键抽象为按键事件。交互归一实现对多样化输入源的统一处理，确保组件在不同交互场景下具备一致的行为逻辑与用户体验。
+交互归一是一种面向多设备输入的响应框架，通过将不同输入设备的交互行为抽象为同一事件，来简化开发逻辑。例如：触屏点击、触控板点击、鼠标左键单击、遥控器OK键确认等统一抽象为点击事件；遥控器功能键、键盘快捷键抽象为按键事件。交互归一实现对多样化输入源的统一处理，确保组件在不同交互场景下具备一致的行为逻辑与用户体验。
 
 **图1** 输入设备
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/XCGiA1aqTYu3hTFqI26Utw/zh-cn_image_0000002810491696.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C6363EA8B0A3E7BD599BBBFE27246F0A9B4F70E6794870114CEE59133A46028)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/0cgwFTLYTbyjfsX0N4e8IQ/en-us_image_0000003600081640.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=30852E04A8FEAFF3EC60C3D90DCCDC1E780E70EAF155C38CED79CEA396252D0B)
 
-交互归一并非将所有输入方式简单合并为单一事件或通过一个API处理，而是通过对不同设备的几十种底层交互事件进行语义抽象与归类，在保证交互差异可控的前提下，大幅减少事件类型数量。最终形成的是一组标准化的交互API集合，开发者仍需根据具体场景选择并适配相应的抽象事件，以实现跨设备的一致性与灵活性兼顾的交互体验。
+交互归一不是简单合并输入或单API处理，而是对底层事件语义抽象归类，在可控差异下减少事件类型。最终形成标准化交互API集合，开发者需按场景选择适配抽象事件，兼顾跨设备一致性与灵活性。
 
 ArkUI框架提供了丰富的交互功能，支持直接处理[基础输入事件](bpta-multi-interaction.md#基础输入事件)，以及由这些事件驱动的[手势事件](bpta-multi-interaction.md#手势事件)，同时支持[拖拽事件](bpta-multi-interaction.md#拖拽事件)、[焦点事件](bpta-multi-interaction.md#焦点事件)等复杂交互。
 
@@ -54,11 +54,11 @@ ArkUI框架提供了丰富的交互功能，支持直接处理[基础输入事�
 
 * 指向性事件：交互动作第一次开始时（比如手指按下、鼠标点击），用户的手指或鼠标指针碰到了屏幕上的哪个组件。这个被“命中”的组件就成为了整个交互过程（包括后续的移动、抬起）的接收目标。包括：[触摸事件](../harmonyos-references/ts-universal-events-touch.md)，[鼠标事件](../harmonyos-references/ts-universal-mouse-key.md)，[轴事件](../harmonyos-references/ts-universal-events-axis.md)，手写笔事件（参考[Pen Kit（手写笔服务）](../harmonyos-references/pen-api.md)）。
 
-  场景案例：使用手写笔在屏幕上书写，当手写笔在屏幕的某个位置第一次点击的位置（例如画板），当前画板组件就是交互的目标。
+  场景案例：使用手写笔首次点击屏幕某位置（如画板）时，该画板组件即为交互目标。
 
   **图2** 手写笔套件效果图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/fLroPcNBS2KrDNDh1g_dZQ/zh-cn_image_0000002810651688.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=638C677CD68816597BD15F7A98B610C69C59FAB70A28364527835552E3A6C00F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Qq6yA5eJSJOz28MeIxjEEQ/en-us_image_0000003600141587.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5C237959F4404C42F5B8E9A996078126C55991886AE9891A2A900399E8A5D94)
 
   手写笔套件的示例代码如下所示：
 
@@ -112,11 +112,11 @@ ArkUI框架提供了丰富的交互功能，支持直接处理[基础输入事�
 
   **图3** 输入设备基础输入事件触发方式一览表
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/k2K_4RSfQpmqiY2YPsgwlA/zh-cn_image_0000002838651607.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=21F49D6FD9AFE898F51AD681926816D1ED06CAE8BFB1F519BE6013DFC19674B7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/A341nfsAQtWiciMn0hn20A/en-us_image_0000003600201129.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=54911C958771D71DF4750017D048A43453F918243364CBD7F02C24475FAB3736)
 
   **说明** 
 
-  onKeyEvent事件默认是冒泡的，在onKeyEvent事件的回调函数中，若事件已被处理，建议开发者返回true，表示已消费该事件。这可以阻止事件继续冒泡，避免上层节点重复响应，从而防止按键事件被触发多次。
+  onKeyEvent()事件默认是冒泡的，在onKeyEvent()事件的回调函数中，若事件已被处理，建议开发者返回true，表示已消费该事件。这可以阻止事件继续冒泡，避免上层节点重复响应，从而防止按键事件被触发多次。
 
   灵犀手写笔不响应[onHover()](../harmonyos-references/ts-universal-events-hover.md#onhover)事件，上表数据仅适用于其他型号的手写笔设备。
 
@@ -134,7 +134,7 @@ ArkUI框架提供了丰富的交互功能，支持直接处理[基础输入事�
 
 **图4** 输入设备手势事件触发方式一览表
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/7v4lw--xSl6Z0ExiUKJAeQ/zh-cn_image_0000002838771629.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=45CD3EC323782A3223FD9779907554ABDFFAD85D5CF380CD5363E78358401CD8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Zai9CD5XQjCv3iYJBmnNKw/en-us_image_0000003600081641.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=16EC83B87831C9D1119A41386AD6E3F54C4B57751C8ED33DACA878623BAFCD30)
 
 如下是旋转手势的示例代码：
 
@@ -156,7 +156,7 @@ ArkUI框架提供了丰富的交互功能，支持直接处理[基础输入事�
 )
 ```
 
-典型场景举例：宫格排列的界面元素，可以通过双指触发[PinchGesture](../harmonyos-references/ts-basic-gestures-pinchgesture.md)捏合手势，动态修改网格布局的columnsTemplate属性实现。如视频应用中双指捏合实现视频元素的显示个数。
+典型场景举例：宫格排列的界面元素，可以通过双指触发[PinchGesture()](../doccenter-references/api/ts-basic-gestures-pinchgesture.md#pinchgesture-1)捏合手势，动态修改网格布局的columnsTemplate属性实现。如视频应用中双指捏合实现视频元素的显示个数。
 
 效果图如下：
 
@@ -169,9 +169,11 @@ Grid() {
   // ...
 }
 // ...
+// Zooming and pinching functions of the grid.
 .gesture(PinchGesture({ fingers: 2 }).onActionUpdate((event: GestureEvent) => {
-  if (event.scale > 1 && this.currentWidthBreakpoint !== 'sm') {
-    if (this.currentWidthBreakpoint === 'md') {
+  if (event.scale > 1 && this.mainWindowInfo.widthBp > WidthBreakpoint.WIDTH_SM) {
+    if (this.mainWindowInfo.widthBp === WidthBreakpoint.WIDTH_MD ||
+      this.mainWindowInfo.widthBp === WidthBreakpoint.WIDTH_XL) {
       this.getUIContext().animateTo({
         duration: 500
       }, () => {
@@ -184,8 +186,9 @@ Grid() {
         this.videoGridColumn = '1fr 1fr 1fr 1fr';
       })
     }
-  } else if (event.scale < 1 && this.currentWidthBreakpoint !== 'sm') {
-    if (this.currentWidthBreakpoint === 'md') {
+  } else if (event.scale < 1 && this.mainWindowInfo.widthBp > WidthBreakpoint.WIDTH_SM) {
+    if (this.mainWindowInfo.widthBp === WidthBreakpoint.WIDTH_MD ||
+      this.mainWindowInfo.widthBp === WidthBreakpoint.WIDTH_XL) {
       this.getUIContext().animateTo({
         duration: 500
       }, () => {
@@ -199,14 +202,14 @@ Grid() {
       })
     }
   } else {
-    Logger.info(`Two-finger operation is not supported`);
+    Logger.warn(TAG, `Two-finger operation is not supported.`);
   }
 }))
 ```
 
 ### 焦点事件
 
-使用键盘、电视遥控器、车机摇杆或旋钮等非指向性输入设备与应用程序进行间接交互时，建议将页面中可操作元素设置为可获焦状态，并配置获焦视觉效果，以保证交互体验。
+使用键盘、电视遥控器、车机摇杆或旋钮等非指向性设备间接交互时，可操作元素应可获焦并配置获焦视觉效果。
 
 * 获焦/失焦：通过[onFocus()](../harmonyos-references/ts-universal-focus-event.md#onfocus)和[onBlur()](../harmonyos-references/ts-universal-focus-event.md#onblur)事件来监听组件的焦点变化。组件获焦时，遵循子组件优先原则。若子组件需获焦，其所有祖先组件均需可获焦。容器组件需获焦时，其子组件应不可获焦，并配置点击事件。
 
@@ -215,11 +218,11 @@ Grid() {
 
   **图5** 使用键盘走焦
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/m9jBhA-_QyKMYk85PSKfuQ/zh-cn_image_0000002838651609.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D6644064DAD1641F728D3ABBBF52ED66E967CCA367E99BD9F0EF1E90C770075)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/0QliebrKQEehMyLRO5tl_Q/en-us_image_0000003600081642.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=38F36255A19C2314596CEA97A68278D47F2D2B11E14A33D6027AF9BD9D42A052)
 
 **图6** 走焦样式指引案例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/xW-SIeRGSu6QVwAEBpbcBQ/zh-cn_image_0000002838771631.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=248E14A04487B335D17ACCA56AB3CDFAF3E8733B0B8793D9A70ED66CC9864D09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/PdPdKIT3Tu2hgBplNc1u9A/en-us_image_0000003600141589.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=8951C9B1593FB95788CA87D90427C9C20BD801A423EE68E0A2FFB6E136F27C02)
 
 更多焦点事件的能力和规范请参考[支持焦点处理](../harmonyos-guides/arkts-common-events-focus-event.md)。
 
@@ -237,7 +240,7 @@ Grid() {
 
 **图7** 输入设备焦点事件触发方式一览表
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/c9L9DfrEQRyOzQverUaRLA/zh-cn_image_0000002810491700.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B492DC1F3287E227D838FC4A583556BA44C0CF088F4B9E7827C77E483A16047)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/205hc55BSbCYFbeh1aVptA/en-us_image_0000003600201131.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D66A0BB8AB1CCFB1472E3F406CD9507B7AD49696E0568637230B49921ABCEE8)
 
 ### 拖拽事件
 
@@ -264,7 +267,7 @@ Grid() {
 
 **图8** 输入设备拖拽事件触发方式一览表
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/CMREjtrHShmrIhpeB8oVKg/zh-cn_image_0000002810651692.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C11EFD1D96C7999F1534C93077813181F25102E45B3943BFB378FD58BDC6A81)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/lQ6TPa6FRYKAB_QWsbCn9g/en-us_image_0000003600081643.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7BCC46B6E03878FC0A9BFC9229C965F50A28AD1BB86C0D194CF5889C5ADA526)
 
 如下是图片拖拽的示例代码：
 
@@ -302,9 +305,9 @@ Grid() {
 })
 ```
 
-## 应用开发步骤
+## 适配多设备交互开发
 
-在应用开发中，应根据业务场景明确需适配的目标设备。例如，视频类应用通常需覆盖手机、平板、电脑及智慧屏，而运动健康类应用则侧重手机与智能穿戴设备。开发者应结合业务特点和用户高频使用场景，确定适配范围。在明确目标设备后，需进一步依据各设备支持的输入方式（如触控屏、鼠标、键盘、表冠等），针对性地设计和适配相应的交互事件，以保障良好的用户体验。
+在应用开发中，应根据业务场景明确需适配的目标设备。例如，视频类应用通常需覆盖手机、平板、电脑及智慧屏，而运动健康类应用则侧重手机与智能穿戴设备。开发者应结合业务特点和用户高频使用场景，确定适配范围。明确目标设备后，需依据其支持的输入方式（触屏、鼠标、键盘、表冠等）设计适配交互事件。
 
 下表为不同设备支持的输入设备一览表。
 
@@ -324,8 +327,8 @@ Grid() {
 接下来，以实现视频播放页的暂停/播放功能为例，阐述在多设备交互适配中的开发思路与实施步骤：
 
 1. 首先，明确长视频类应用的目标适配设备为手机、平板、电脑及智慧屏。
-2. 根据设备支持的输入设备一览表可知手机、平板、电脑和智慧屏支持的输入设备包括：触控屏、触控板（部分设备）、鼠标、键盘、手柄、灵犀指向遥控、灵犀悬浮触控（智慧屏）。
-3. 在实现播放/暂停功能时，需根据不同输入设备的交互方式，适配相应的事件处理机制。根据输入设备手势事件触发方式一览表（参考[手势事件](bpta-multi-interaction.md#手势事件)）可知：对于触控屏、鼠标和灵犀指向遥控，均可通过响应[onClick()](../harmonyos-references/ts-universal-events-click.md)点击事件来触发操作；根据输入设备基础输入事件触发方式一览表（参考[基础输入事件](bpta-multi-interaction.md#基础输入事件)）可知，使用键盘时，则需监听特定按键[KeyCode](../harmonyos-references/js-apis-keycode.md#keycode)（如空格键、回车键）的[onKeyEvent()](../harmonyos-references/ts-universal-events-key.md)按键事件，识别后执行对应逻辑。
+2. 根据设备支持的输入设备一览表可知，手机、平板、电脑和智慧屏支持的输入设备，包括：触控屏、触控板（部分设备）、鼠标、键盘、手柄、灵犀指向遥控、灵犀悬浮触控（智慧屏）。
+3. 在实现播放/暂停功能时，需根据不同输入设备的交互方式，适配相应的事件处理机制。根据输入设备手势事件触发方式一览表（参考[手势事件](bpta-multi-interaction.md#手势事件)）可知：对于触控屏、鼠标和灵犀指向遥控，均可通过响应[onClick()](../harmonyos-references/ts-universal-events-click.md)点击事件来触发操作；根据输入设备基础输入事件触发方式一览表（参考[基础输入事件](bpta-multi-interaction.md#基础输入事件)）可知，使用键盘时，则需监听特定按键[KeyCode](../harmonyos-references/js-apis-keycode.md#keycode)（如空格键、回车键）的[onKeyEvent()](../doccenter-references/api/ts-universal-events-key.md#onkeyevent)按键事件，识别后执行对应逻辑。
 
    * 触控屏：单击屏幕。鼠标：点击左键。灵犀指向遥控：单击OK键。
 
@@ -343,11 +346,11 @@ Grid() {
        // ...
      })
      ```
-   * 键盘：键盘按下空格键。空格键的键码为KEYCODE\_SPACE，其他按键的键码可通过[KeyCode](../harmonyos-references/js-apis-keycode.md#keycode)枚举查询，例如回车键对应KEYCODE\_ENTER。应用可根据实际交互需求，灵活适配不同按键。
+   * 键盘：按下空格键。空格键的键码为KEYCODE\_SPACE，其他按键的键码可通过[KeyCode](../harmonyos-references/js-apis-keycode.md#keycode)枚举查询，例如回车键对应KEYCODE\_ENTER。应用可根据实际交互需求，灵活适配不同按键。
 
      ```typescript
      .onKeyEvent((event?: KeyEvent) => {
-       // If the key type is pressed, the subsequent code will not be executed,
+       // If the key type is not pressed, the subsequent code will not be executed,
        // and the specific key logic will be executed when released.
        if (!event || event.type !== KeyType.Down) {
          return;
@@ -361,10 +364,10 @@ Grid() {
            this.exitFullScreen();
          }
        } else if (event.keyCode === KeyCode.KEYCODE_DPAD_RIGHT) {
-         // Right-click fast forward
+         // Right arrow key fast forward
          this.avPlayerUtil?.fastForward();
        } else if (event.keyCode === KeyCode.KEYCODE_DPAD_LEFT) {
-         // Left click to go back quickly
+         // Left arrow key to go back quickly
          this.avPlayerUtil?.rewind();
        } else {
          return;
@@ -372,7 +375,7 @@ Grid() {
      })
      ```
 
-开发者可根据业务场景明确适配的设备范围，并针对不同功能所支持的输入方式，灵活选择与之匹配的交互事件进行适配。
+开发者可按业务场景明确适配设备范围，并针对各功能支持的输入方式灵活选择匹配的交互事件。
 
 ## 示例代码
 

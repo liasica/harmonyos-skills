@@ -3,10 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-agent
 title: 智能体场景开发案例
 breadcrumb: 最佳实践 > AI使能 > 智能体场景开发案例
 category: best-practices
-scraped_at: 2026-12-19T07:35:31+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:f86669e926766732ff2433b1f6b4c25b6c2ec9a6c52dd0dab6ce75bc04908276
+scraped_at: 2026-12-29T10:56:53+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:4f617c204450742836a17e840970fa651d15fa195cd0f955ce3493f6d1c3a9bc
 ---
+
+**说明** 
+
+本文章依赖的Agent Framework Kit相关能力仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
 
 ## 简介
 
@@ -32,7 +36,7 @@ content_hash: sha256:f86669e926766732ff2433b1f6b4c25b6c2ec9a6c52dd0dab6ce75bc049
 
 准备条件：真机调试及端插件开发需在HarmonyOS 5.1.0 Release及以上版本的设备上进行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/YgeFwFFQRPe22OyzPDNMwA/zh-cn_image_0000002838579391.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=099058D455BD209374D4F40F34CC7D5C6A096B5FC490B389A547623A2713A7C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/rnVWuIq_Ss6QVDuACbnUCg/en-us_image_0000003600201488.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=715D092803D5A458911B89CCCAF8C69FE77365D6A868B977CF0CD5ACD049E2F6)
 
 ### 模式选择
 
@@ -52,7 +56,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
 不同编排模式的智能体，能力拓展部分的功能点也会有所区别。各编排模式的区别可参考开发者指导文档[快速开始](../doccenter-celia/quickstart-0000002762985731.md)，开发者可根据不同模式的区别，考虑使用场景应该适配何种编排模式的智能体，选择对应的编排模式，并设定智能体相关信息，便可创建对应模式的智能体。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/BhFhONLXSP6x1z-OfmqtrQ/zh-cn_image_0000002810579480.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C1326940566615726EB862DB3075662028BF1975D3D6145B0F5694B3F342E4E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/XnCn4RV2RVeB3pXyXnU6Og/en-us_image_0000003600082000.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=394DCF2DF74EEB2B7133D65E6EEECDBC284CCAE283101BE22FCC871C89240760)
 
 ### 智能体编排
 
@@ -60,9 +64,9 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
 以下为LLM模式和工作流模式的编排页面：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/krrssE1xTxGrIRFpa4mVZw/zh-cn_image_0000002838699413.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EAD966584BB4160F63BC260CE29D21828464EAC22004692C78C73751513E321)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/6sD57-XDTp-FE4Z0faFLxg/en-us_image_0000003600141947.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=1557D7FB03213721833183C7BA6209F99DFECD41A894A752942311D81EA367C4)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/lNlTFcLvToONJM2nYh6z2g/zh-cn_image_0000002810419482.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=F823D21B151247F5532B11DE4A928E02E26AB37B5A93BF14AAE1F305602D0CE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/HEPMVV9tRJ6wixjuBxJWJw/en-us_image_0000003600201489.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=5835EF5F9D7E9DBCEEC6312968F8426F7D7EED0247E74160F7A3B78102117B05)
 
 ### 功能验证
 
@@ -109,8 +113,8 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
 1. 调试测试：调试与预览界面可以进行交互测试，预览实际交互场景，也可点击右上角调试按钮，进入调试详情页，查看详细的调测信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/lnopkkXuRceKW_hxbOjJ9A/zh-cn_image_0000002838579393.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=F73992B7875C5D0C59FF9372FD3EF4A5CD59239A324CD59A353471F9ADA17618)
-2. 真机测试：点击调试与预览页面右上角的真机测试，可发布真机测试。真机测试前需配置白名单，开发者（团队账户需管理员权限）可通过新增组来管理真机调试用户，每个团队最多可创建100个用户组，每个用户组最多可添加100个用户。 开发者在服务发布至真机调试后，处于真机调试用户白名单中的用户可以访问到该开发测试服务，详见开发者指导文档[真机测试](../doccenter-celia/debug-and-preview-0000002762838261.md#section2389456174816)。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Tys3nE49T4GVYzWdMENgnw/en-us_image_0000003600082001.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0AE0F50C5BC10041C7FEE3BA5350246FADD87BDD47E3533B3558865ED2AE780)
+2. 真机测试：点击调试与预览页面右上角的真机测试，可发布真机测试。真机测试前需配置白名单，开发者（团队账户需管理员权限）可通过新增组来管理真机调试用户，每个团队最多可创建100个用户组，每个用户组最多可添加100个用户。开发者在服务发布至真机调试后，处于真机调试用户白名单中的用户可以访问到该开发测试服务，详见开发者指导文档[真机测试](../doccenter-celia/debug-and-preview-0000002762838261.md#section2389456174816)。
 
 **上架升级**
 
@@ -210,6 +214,8 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
    import PageNavigateHandler from './intentHandlers/PageNavigateHandler';
    import { hilog } from '@kit.PerformanceAnalysisKit';
 
+   const DOMAIN = 0x0000;
+
    export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
      // Instruction implementation class.
      private audioHandler = new AudioPlayHandler();
@@ -272,7 +278,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
          default:
            pageLoader.loadContent('pages/MainPage')
              .catch((error: BusinessError) => {
-               hilog.error(0x000, 'testTag', `loadContent failed. code=${error.code}, message=${error.message}`);
+               hilog.error(DOMAIN, 'testTag', 'loadContent failed. code: %{public}s, message: %{public}s', error.code, error.message);
              })
            break;
        }
@@ -345,7 +351,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
      ```typescript
      onNewWant(want: Want, launchParam: AbilityConstant.LaunchParam): void {
-       hilog.info(DOMAIN, 'testTag', 'Received URI:', want.uri);
+       hilog.info(DOMAIN, 'testTag', 'Received URI: %{public}s', want.uri);
        const uri = want.uri;
        let pathname = '';
        if (uri) {
@@ -354,11 +360,11 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
            pathname = urlObj.pathname;
          } catch (error) {
            let err = error as BusinessError;
-           hilog.error(0x000, 'testTag', `getUIContext failed. code=${err.code}, message=${err.message}`);
+           hilog.error(DOMAIN, 'testTag', 'getUIContext failed. code: %{public}s, message: %{public}s', err.code, err.message);
          }
          uiContext?.getRouter().pushUrl({ url: 'pages' + pathname })
            .catch((error: BusinessError) => {
-             hilog.error(0x000, 'testTag', `pushUrl failed. code=${error.code}, message=${error.message}`);
+             hilog.error(DOMAIN, 'testTag', 'pushUrl failed. code: %{public}s, message: %{public}s', error.code, error.message);
            })
        }
      }
@@ -371,6 +377,8 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
      import { BusinessError } from '@kit.BasicServicesKit';
      import { hilog } from '@kit.PerformanceAnalysisKit';
 
+     const DOMAIN = 0x0000;
+
      export default class PageNavigateHandler {
        async execute(): Promise<insightIntent.ExecuteResult> {
          try {
@@ -379,7 +387,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
            uiContext = AppStorage.get('uiContext');
            uiContext?.getRouter().pushUrl({ url: 'pages/SecondPage' })
              .catch((err: BusinessError) => {
-             hilog.error(0x0000, 'testTag',`pushUrl failed, Code:${err.code}, message:${err.message}`);
+             hilog.error(DOMAIN, 'testTag', 'pushUrl failed, Code: %{public}s, message: %{public}s', err.code, err.message);
            })
 
            return {
@@ -442,10 +450,10 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
       |  |  |
    3. 按照任务执行顺序连接对应节点
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/slqvzoYCSFaZrFWF-G5kIw/zh-cn_image_0000002838699419.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BECFF1F0035D00344783887872FAAFC446D061F855728B62D64FE274A1EAA65)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/_JEqqFolSbeYeGXd6n1Ctg/en-us_image_0000003600082003.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C151A8E33F2C5DC17AA12CC3BB45F1B98C67314CF1C74C762E43A18A6ED0E19)
 3. 测试上架：点击【试运行】后，进入调试页面，可自行测试整体流程（无法在小艺开放平台调试端插件适配情况，只能测试工作流整体流程）。测试无误后，点击【上架】，进入上架审核阶段，待审核通过，即可在智能体中添加插件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/OMH2VaIZS-iREe3UplqZDQ/zh-cn_image_0000002810419488.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=87BE0A06C2ECB551775291D7447D27C6C137548303983FCB8C990B7FD411C02C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/tnqPE2NVQMm5IAX-ghqaqA/en-us_image_0000003600141950.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=45F35395BCABDE351A9DE990EAC68A1CE70C6579F5A0A014CDFBE98E77D29B4D)
 
 **工作流模式智能体编排**
 
@@ -467,7 +475,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
 功能测试完成后，点击【保存】【上架】即可将智能体提交到上架审核阶段，具体流程可参考开发者指导文档[入门指南](../service/process-introduction-0000002509696971.md)。上架完成后，可在端侧小艺的智能体页面搜索查询到创建的智能体并使用。效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/blsqAWZ1QqqSoF08XvoPvg/zh-cn_image_0000002838699423.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3FFD2149F1796CAB8611320F493E662170F0B374068E1AC9208640F6ADE2C44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/mjiKucqpRZ-3YiDPgchZSg/en-us_image_0000003600141951.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE83F12C454F7814A3DAC5040F138B85217A33D26FDB1F803C2D53AE2C1DB848 "Click to enlarge")
 
 ## 总结
 

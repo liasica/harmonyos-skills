@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 线程泄漏故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 线程泄漏故障模式说明 > 线程泄漏故障模式概述
 category: best-practices
-scraped_at: 2026-12-19T07:35:39+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:a556867163d6f961661dce9ec4752a05d903b64e9e0c1718416a88d3a946f2bc
+scraped_at: 2026-12-29T10:56:58+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:11ad8b1d09ac962818490d1723961a5ad0f32d1d8d000c18307d9958f8c6137f
 ---
 
 系统监控应用申请的线程数量，当应用线程数量超过系统阈值时，会抓取维测信息，并对应用进行管控。本文旨在为开发者介绍系统的线程泄漏检测机制，并提供开发态与运维态的问题分析思路。此外，本文还提供线程泄漏问题分析与定位实践系列文章，旨在系统梳理线程泄漏常见根因与问题分析方法，引导开发者在编码中建立良好的线程使用习惯。文章如下：
 
-* [线程泄漏故障模式说明](bpta-stability-app-threadleak-fault-mode.md)：线程是应用并发执行的核心资源，可通过pthread\_create()、std::thread()等方式创建。若管理不当（如线程未正常退出、线程任务阻塞），会导致线程持续堆积，最终触发系统管控，用户感知应用闪退。同时，此文为开发者提供了开发态和运维态两种场景的分析思路，构造典型线程泄漏案例并展示分析过程。
+* [应用线程泄漏故障模式说明](bpta-stability-app-threadleak-fault-mode.md)：线程是应用并发执行的核心资源，可通过pthread\_create()、std::thread()等方式创建。若管理不当（如线程未正常退出、线程任务阻塞），会导致线程持续堆积，最终触发系统管控，用户感知应用闪退。同时，此文为开发者提供了开发态和运维态两种场景的分析思路，构造典型线程泄漏案例并展示分析过程。
 
 ## 线程泄漏基本概念与故障检测机制
 
@@ -58,7 +58,7 @@ Threads:        39
 开发者按需订阅相关故障事件：
 
 * 订阅[资源泄漏事件](../harmonyos-guides/resource-leak-events.md)，资源泄漏事件中包含应用申请的线程数量，同时也包含维测日志。开发者可以结合故障事件提供的信息与维测日志进一步分析后续改进方向。
-* 订阅[应用终止事件](../harmonyos-guides/app-killed-events.md)，若应用因线程泄漏发生终止，事件的reason字段会上报ResourceLeak(ThreadLeak)或者ThreadKiller。 开发者可以通过监听此事件，快速识别本次应用终止的故障类型，也可以汇总其他应用终止事件，分析线程泄漏故障在所有故障中的占比。
+* 订阅[应用终止事件](../harmonyos-guides/app-killed-events.md)，若应用因线程泄漏发生终止，事件的reason字段会上报ResourceLeak(ThreadLeak)或者ThreadKiller。开发者可以通过监听此事件，快速识别本次应用终止的故障类型，也可以汇总其他应用终止事件，分析线程泄漏故障在所有故障中的占比。
 
 ### 订阅资源泄漏事件
 
@@ -177,7 +177,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2, "params":
 5. 将抓取的线程栈按照Count列排序，筛选出申请次数异常的线程及其调用栈，如下图5、6处框选内容。
 6. 结合调用栈对代码进行分析，找到泄漏原因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Zq0qtyqiSQOD85F08GtNuQ/zh-cn_image_0000002810391472.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=00C70EE8E5D49D6CD9695C2AC260E00F91E0487F0BD8383284C146F5CB1EEDEF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/nKrFjjCzRZeDXuFERAFTJw/en-us_image_0000003600142256.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=3004F2B666EA7A1AE09F54386C66560357970D54D216739BA29B8C98818F6E70)
 
 ## 开发态问题分析方法
 
@@ -228,8 +228,8 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2, "params":
    * 单击图6处开始执行录制。
    * 应用执行可能发生线程泄漏的业务，等待业务执行完成，停止录制，获得录制结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/PTqejRsXR9GptLuthohG0Q/zh-cn_image_0000002838671413.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=A988197D7D1006CFF6285CBEFF7516F30A1DBE03EAB59ECD3F0A5955E808CC4A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/DxyOfqlERR6mnnZKMz1EcA/en-us_image_0000003600201798.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=051F616895324EA18E9CF15854499B69D03A3AA6EA78C325A09D9C39476A01F4)
 2. 获得录制结果如下图所示：单击下图1处展开Threads泳道，再单击下图2处的Call Trees，即可在图3中查看线程数量。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/UB4-p5_1RA6YRYjEDwx9Uw/zh-cn_image_0000002838551399.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC8E2F115DCD27CE60BCB2E7911D615B740F455A192EDD66FE7834D4065218F7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/FIynFea5Q1SXUjwluMQd1w/en-us_image_0000003600082310.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A56E8C4C39A7451FB096335CF7DF2D1B1CB9FAB1D526E115AF7E55EF7866138)
 3. 最后，发现线程数量异常，通过结合[线程泄漏调用栈日志分析方法](bpta-stability-threadleak-fault-mode-overreview.md#线程泄漏基础日志分析方法)定位线程泄漏点。

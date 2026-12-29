@@ -3,10 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-runtime-st
 title: 运维态稳定性分析概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 运维态稳定性分析 > 运维态稳定性分析概述
 category: best-practices
-scraped_at: 2026-12-16T17:15:28+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:4b9efba930a6f543c16ef64dcc8c059d8d8f833312341876baf4fef8b77884e8
+scraped_at: 2026-12-29T10:56:59+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:52044a0a927e62f0c3de42e29b63fa5b2c7e3d4211bf6a327c3f1e1183aea771
 ---
+
+**说明** 
+
+本文章依赖的应用质量管理服务（APMS）仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
 
 应用性能监测服务（Application Performance Management Service，简称APMS，可查看[业务介绍](../app/agc-help-apms-introduction-0000002236333914.md)）是华为面向鸿蒙应用开发者打造的智能化运维平台，构建了涵盖“故障指标—故障告警—故障分析—质量报告”的全链路质量保障体系，帮助开发者在应用上线后持续监测稳定性与性能表现，实现问题的快速发现、精准定位与高效修复。
 

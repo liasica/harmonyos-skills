@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-tablet-pc
 title: 平板
 breadcrumb: 最佳实践 > 多设备体验进阶 > 平板
 category: best-practices
-scraped_at: 2026-10-29T08:03:19+08:00
-doc_updated_at: 2026-10-15
+scraped_at: 2026-12-29T10:56:51+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:f4c16dec33ffee81ca9db2f948ce1bf9e948666d14e963c11d0a8fa9bbb30964
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-applicatio
 title: 碰一碰文件分享
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 碰一碰文件分享
 category: best-practices
-scraped_at: 2026-12-24T08:06:41+08:00
-doc_updated_at: 2026-12-23
-content_hash: sha256:0e0fe5443cc784c71a864789bba1ab2a8b86b052fb2b6ae2b1dbca91fefcb4e0
+scraped_at: 2026-12-29T10:56:46+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:2b1339c0f133d9fe70916af9a7de55f22cdcedff905706b6893f9fb55ca8c81d
 ---
 
 ## 概述
@@ -28,13 +28,13 @@ content_hash: sha256:0e0fe5443cc784c71a864789bba1ab2a8b86b052fb2b6ae2b1dbca91fef
 
 ## 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/LRHMGSbxRzilZbVbLia2Ug/zh-cn_image_0000002838587037.png?HW-CC-KV=V1&HW-CC-Date=20261224T000640Z&HW-CC-Expire=31536000000&HW-CC-Sign=648B18D924FF232D93210D207759E5FA27EECA40E780362C389722D1629DE0A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/1cd5uTv0RFGe5qu5RduZMw/en-us_image_0000003600201460.png?HW-CC-KV=V1&HW-CC-Date=20261229T025646Z&HW-CC-Expire=31536000000&HW-CC-Sign=43229571CE575FD675424271419DE4D24DF983085793509CC007CD950BDB4E49)
 
-碰一碰文件分享基于华为分享服务，通过手机与手机碰一碰或手机与PC/2in1屏幕碰一碰实现文件的跨端传输。应用需实现监听方法[on('knockShare')](../harmonyos-references/share-harmony-share.md#onknockshare)，用户触发碰一碰后即可分享文件至对方设备。文件接收则由分享服务按照[目标设备接收分享数据一步直达体验](../harmonyos-guides/share-access-one-step.md)处理，存储于图库或文件管理中。
+碰一碰文件分享基于华为分享服务，通过手机与手机碰一碰或手机与PC屏幕碰一碰实现文件的跨端传输。应用需实现监听方法[on('knockShare')](../harmonyos-references/share-harmony-share.md#onknockshare)，用户触发碰一碰后即可分享文件至对方设备。文件接收则由分享服务按照[目标设备接收分享数据一步直达体验](../harmonyos-guides/share-access-one-step.md)处理，存储于图库或文件管理中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/szX-1fn2SouiIUPsuletzA/zh-cn_image_0000002810587118.png?HW-CC-KV=V1&HW-CC-Date=20261224T000640Z&HW-CC-Expire=31536000000&HW-CC-Sign=0474A4C3B843E7474DA7E55FBF906F9439D508C04A4ED31A15288053A03A12F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/5BiWBSLeQYaG1TAP_gtwlg/en-us_image_0000003600081972.png?HW-CC-KV=V1&HW-CC-Date=20261229T025646Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9CAC66652A324D2E2C5C4E59C6404214CCB88E27E526B865A523A64560FA36F)
 
-PC/2in1设备除了可以默认碰一碰将文件保存到文件管理中，应用还可以注册监听文件接收接口[on('dataReceive')](../harmonyos-references/share-harmony-share.md#ondatareceive)方法，手机分享的文件将存储于应用沙箱目录下。详情可参考[手机与手机碰一碰分享](../harmonyos-guides/knock-share-between-phones.md)、[手机与PC/2in1碰一碰分享](../harmonyos-guides/knock-share-pc-phones.md)。
+PC设备除了可以默认碰一碰将文件保存到文件管理中，应用还可以注册监听文件接收接口[on('dataReceive')](../harmonyos-references/share-harmony-share.md#ondatareceive)方法，手机分享的文件将存储于应用沙箱目录下。详情可参考[手机与手机碰一碰分享](../harmonyos-guides/knock-share-between-phones.md)、[手机与PC碰一碰分享](../harmonyos-guides/knock-share-pc-phones.md)。
 
 ## 开发步骤
 
@@ -46,7 +46,7 @@ PC/2in1设备除了可以默认碰一碰将文件保存到文件管理中，应�
 
    **说明** 
 
-   * uri是指要分享的文件URI，而非文件路径，例如沙箱路径content.fileDir，应通过[fileUri.getUriFromPath()](../harmonyos-references/js-apis-file-fileuri.md#fileurigeturifrompath)获取其URI。
+   * uri是指要分享的文件URI，而非文件路径，例如沙箱路径content.fileDir，应通过[fileUri.getUriFromPath()](../harmonyos-references/js-apis-file-fileuri.md#fileurigeturifrompath)接口获取其URI。
    * utd则是当前文件的[UTD预置列表](../harmonyos-guides/uniform-data-type-list.md)，需要传入准确的值，以便系统匹配精确的目标应用，推荐使用[uniformTypeDescriptor.getUniformDataTypeByFilenameExtension()](../harmonyos-references/js-apis-data-uniformtypedescriptor.md#uniformtypedescriptorgetuniformdatatypebyfilenameextension11)方法，通过给定的文件后缀名查询标准化数据类型的ID，详情可见[不同类型分享数据构建](bpta-application-knock-file-share.md#不同类型分享数据构建)。
 
    ```typescript
@@ -209,9 +209,9 @@ PC/2in1设备除了可以默认碰一碰将文件保存到文件管理中，应�
 
 [harmonyShare（华为分享）](../harmonyos-references/share-harmony-share.md)模块提供了harmonyShare.on('dataReceive')方法，用于实现应用沙箱接收文件的事件监听。请注意当前接口仅在2in1设备类型可以正常调用，其他设备类型会返回801错误码。
 
-PC/2in1应用可以通过监听harmonyShare.on('dataReceive')方法来实现应用沙箱接收文件。该方法需要传入当前应用的窗口ID，并且需要传入capabilities属性，以表示当前应用支持接收的文件标准化数据类型及其最大接收数量，该属性不能传入空数组。
+PC应用可以通过监听harmonyShare.on('dataReceive')方法来实现应用沙箱接收文件。该方法需要传入当前应用的窗口ID，并且需要传入capabilities属性，以表示当前应用支持接收的文件标准化数据类型及其最大接收数量，该属性不能传入空数组。
 
-在dataReceive()回调方法中，通过receiveTarget.receive()传入应用接收文件的沙箱路径。当应用接收到碰一碰分享的文件后，会触发onDataReceived()回调，开发者可以通过回调参数shareData.getRecords()获取分享的数据，当碰一碰接收事件结束后，将响应onResult()回调，通过参数resultCode判断分享接收事件是否成功。
+在dataReceive()回调方法中，通过receiveTarget.receive()方法传入应用接收文件的沙箱路径。当应用接收到碰一碰分享的文件后，会触发onDataReceived()回调，开发者可以通过回调参数shareData.getRecords()方法获取分享的数据，当碰一碰接收事件结束后，将响应onResult()回调，通过参数resultCode判断分享接收事件是否成功。
 
 ```typescript
 public

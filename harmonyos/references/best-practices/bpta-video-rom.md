@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-video-rom
 title: 视频场景ROM低功耗建议
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 前台任务低功耗 > 前台资源合理使用 > 视频场景ROM低功耗建议
 category: best-practices
-scraped_at: 2026-12-19T07:35:35+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:1ffdb1e5a741039b78cf77ec1ebde030063f27c027f75ceb36a4a3e9e05ff88a
+scraped_at: 2026-12-29T10:56:55+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:b24fe14601ee46854b66b10d62e0f028c5c7c2d700d55ba9f805cc47632814b3
 ---
 
 ## 建议
@@ -16,7 +16,7 @@ content_hash: sha256:1ffdb1e5a741039b78cf77ec1ebde030063f27c027f75ceb36a4a3e9e05
 
 推荐使用异步接口fileIo.write()将数据写入ROM。该函数返回number，其中number为实际写入的数据长度（单位：字节）。通过统计该返回值的累计值，可获得应用在一段时间内写入ROM的文件总大小。建议结合定时器或速率控制逻辑，确保视频和小视频在线播放场景下，文件下载速率不超过20MB/min，以降低ROM写入带来的额外功耗。
 
-```screen
+```typescript
 let filePath: string = pathDir + "/test.txt";
 let file: fileIo.File = fileIo.openSync(filePath, fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE);
 let str: string = "hello, world";
@@ -34,4 +34,4 @@ fileIo.write(file.fd, str).then((writeLen: number) => {
 
 通过查看storage\_info节点的信息，如下所示：Total Host Write Data表示整机下载文件的总大小（单位为100MB）。建议文件下载的总速率不超过20MB/min。以视频播放10分钟为例，测试前后的Total Host Write Data节点差值应小于或等于2，符合要求。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/fkPOGGJ2QXO2CKHVbwD5Iw/zh-cn_image_0000002810551224.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A544F02E34D5EB93745926B20A87DCE293DFEC2D0BA73981E92145D851E13CB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/DOUqe9dURFmMGrzxZ99Kug/en-us_image_0000003600142144.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BBF0A298F2A9BB01318A69A44088DDD355648C25A4E7ECFBFA7FBF42FAAA7EB)

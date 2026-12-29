@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-video-back
 title: 基于长时任务与实况窗的视频后台导出方案
 breadcrumb: 最佳实践 > 场景创新 > 生产力 > 编创 > 基于长时任务与实况窗的视频后台导出方案
 category: best-practices
-scraped_at: 2026-12-19T07:35:23+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:c38be71a77aa0caa590488eb5649f75bd9bd74325dbf48cd6d4790b15824a42c
+scraped_at: 2026-12-29T10:56:47+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:f24ccdf3d79c26b4d3df41d47a9cb8b41444a60981da13af3c304742f6554806
 ---
 
 ## 概述
 
-视频编辑类的应用在完成视频编辑导出视频时，如果应用切换到后台，或者锁屏、熄屏后，系统将冻结应用进程，导致视频导出暂停，影响用户体验和导出效率。为解决这一问题，系统提供了[长时任务(ArkTS)](../harmonyos-guides/continuous-task.md)和[Live View Kit（实况窗服务）](../harmonyos-guides/live-view-kit-guide.md)，使应用能够在后台持续执行视频导出，并通过实况窗向用户实时展示进度。本文旨在介绍如何基于系统能力实现完整的后台视频导出方案，通过使用长时任务和实况窗功能来实现视频的后台导出，当视频导出开始后，应用在切屏、锁屏、灭屏情况下依然可以在后台持续导出视频。
+视频编辑类的应用在完成视频编辑导出视频时，如果应用切换到后台，或者锁屏、熄屏后，系统将冻结应用进程，导致视频导出暂停，影响用户体验和导出效率。为解决这一问题，系统提供了[长时任务（ArkTS）](../harmonyos-guides/continuous-task.md)和[Live View Kit（实况窗服务）](../harmonyos-guides/live-view-kit-guide.md)，使应用能够在后台持续执行视频导出，并通过实况窗向用户实时展示进度。本文旨在介绍如何基于系统能力实现完整的后台视频导出方案，通过使用长时任务和实况窗功能来实现视频的后台导出，当视频导出开始后，应用在切屏、锁屏、灭屏情况下依然可以在后台持续导出视频。
 
 **说明** 
 
@@ -26,7 +26,7 @@ content_hash: sha256:c38be71a77aa0caa590488eb5649f75bd9bd74325dbf48cd6d4790b1582
 
 下图展示了正常导出流程中各模块的完整交互：用户点击导出后，应用依次完成草稿持久化、实况窗创建、长时任务启动、C++ Native管线逐帧解码-合成-编码与进度回调，最终将视频写入系统相册并结束实况窗和后台任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/grZGSSGNRke4K-ToBQfTMQ/zh-cn_image_0000002810587072.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=31077C7FDA067670CED8DA2279D1A2F73F9F86F1E3DC9E95269D0F48270584F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Y41naasATSC9tMBSTZMqqw/en-us_image_0000003600201479.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=612E9335F2C94E5A68AF457636B45D0CE88F01AA8642270378089EEE5EB7453D)
 
 ## 视频导出与进度回调
 
@@ -38,7 +38,7 @@ content_hash: sha256:c38be71a77aa0caa590488eb5649f75bd9bd74325dbf48cd6d4790b1582
 
 视频导出通过NativeExportUtil调用C++ Native模块，Native层内部使用[音视频编解码](../harmonyos-guides/audio-video-codec.md)完成视频解封装、硬件解码、OpenGL ES水印合成、硬件编码和封装的全流程。ArkTS层只需打开输入输出文件获取文件描述符，将水印参数和旋转角度传入，通过回调函数接收进度和完成通知。支持通过nativeexport.cancelExport()随时取消正在执行的导出任务。视频导出流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/hRjYFg4hT4mmrhchok6HDw/zh-cn_image_0000002838707007.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0152D6662E8B08F071F041C73C50FF978D62EA4A4EFD993B43EB34661ADDDC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/VC5efuvNQ8Ginl0RC54J8w/en-us_image_0000003600081991.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=C97E2CBF6A48175EB3500B712D8E21C88C1E253EE1B0930D6DE0CC2035541007)
 
 关键接口：
 
@@ -103,7 +103,7 @@ content_hash: sha256:c38be71a77aa0caa590488eb5649f75bd9bd74325dbf48cd6d4790b1582
 
 [Background Tasks Kit（后台任务开发服务）](../harmonyos-guides/background-task-overview.md)提供了ContinuousTaskRequest机制，应用通过声明MODE\_SPECIAL\_SCENARIO\_PROCESSING模式和SUBMODE\_MEDIA\_PROCESS\_NORMAL\_NOTIFICATION子模式，向系统申请特殊场景的后台长时任务。该任务允许应用在后台持续运行，同时系统会在通知栏展示任务状态。后台任务管理流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/-1PskEkmQgKLskJcxO5kzw/zh-cn_image_0000002810427080.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0E2B1BFBFBE3C4CDFADC6C1838212AC183646744A5F84D63D172CEAFBDC787A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/UOllTrhYSvynYSk4wWXVcg/en-us_image_0000003600141938.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F39BE9B30954FEEE903B14E7B8296A18AD3F475568A7B6C572C73F270266176)
 
 关键接口：
 
@@ -277,7 +277,7 @@ content_hash: sha256:c38be71a77aa0caa590488eb5649f75bd9bd74325dbf48cd6d4790b1582
 
 实况窗的生命周期分为三个阶段：创建（startLiveView）、更新（updateLiveView）和结束（stopLiveView）。导出开始时创建实况窗并显示初始进度，Native管线每回调一次进度就更新实况窗内容，导出完成或失败时更新为最终状态并结束实况窗。实况窗管理流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/aXMA9oBgTeSlCzUmf8dfVA/zh-cn_image_0000002838586993.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9EC237CA8D7970DBBD6A90B52D94E1270BF462C8CBB7B7ACDE2ADE3B745AFF2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/C95sv7jdQBCH9HDS5CZv1Q/en-us_image_0000003600201480.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA1176B134730419088D75C059DBE9B6A5062418041EBD7CE2409E2FAFCF5733)
 
 关键接口：
 

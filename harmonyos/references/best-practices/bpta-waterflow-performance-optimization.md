@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-waterflow-
 title: 瀑布流加载丢帧优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 界面渲染性能优化 > 瀑布流加载丢帧优化
 category: best-practices
-scraped_at: 2026-12-19T07:35:33+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:8cfd12ea1e43a9cb67308ff0642e39965b0ce9f1f81fdd8252c0db962d2f9b0e
+scraped_at: 2026-12-29T10:56:54+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:ef78717e208b85f46ff2f181922f58cb069f3a6d5572b0f4f5a8a73bf9025f94
 ---
 
 ## 概述
@@ -85,7 +85,7 @@ build() {
 
 **瀑布流组件加载流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/1noEaxY0QSejCbU6M9p-eA/zh-cn_image_0000002810552702.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=91C2D927DD4EADCB5E73C76F48C6D0FB140C19FF1D40FBCCA82487C83008A9FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/6kzuh9NRS1CK5NSeoCz-aA/en-us_image_0000003600142057.png?HW-CC-KV=V1&HW-CC-Date=20261229T025654Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CB4DE9B02122E861C8CF527DE01E4A6724C0B272317314AACB481A154BB5065)
 
 示例如下：
 
@@ -135,7 +135,7 @@ Image组件异步加载，提前设定FlowItem高度，避免图片加载后高�
 
 **图1** 瀑布流页面卡片宽高计算逻辑示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/TjRlWlIBQs-bxGbUZPQGjQ/zh-cn_image_0000002838672629.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE4980972094F4CC8F4A6C6A67CF14F938700E2A7AFBA50F5116E9F841DF5886)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/2Jy5Zv5EQLuv-kqQS6oibg/en-us_image_0000003600201599.png?HW-CC-KV=V1&HW-CC-Date=20261229T025654Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFE7F4B0181DCC6EC2B5E76168692CA888A14E1106B6863EAE98A918EBE927EE)
 
 如上图所示，两列瀑布流卡片的宽度 = （屏幕宽度 - 2 \* 组件外边距（margin） - 瀑布流组件内边距（gap））/ 2。
 
@@ -162,7 +162,7 @@ getTitleHeight(title: string): number {
 
 **整体效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/9fFYyMBKQY2V4SYAJ_tSgg/zh-cn_image_0000002838552615.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=D201F92C38B4655C8D1EF6844F89E39C92DC88D2F933F178D9B0DBB884CBE347)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/y9n75pFERMGOtRorxPOetg/en-us_image_0000003600082111.png?HW-CC-KV=V1&HW-CC-Date=20261229T025654Z&HW-CC-Expire=31536000000&HW-CC-Sign=637F7C23A01FED04B63D7A2A5317AA3D50DD5884DC0DB480EB0A796B9BCDD382)
 
 下表为通过网络请求500条数据加载渲染，测试获得的数据（数据测试方式采用技术从左向右累加测试的）：
 

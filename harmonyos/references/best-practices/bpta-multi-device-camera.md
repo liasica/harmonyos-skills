@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 相机硬件差异
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备功能开发 > 相机硬件差异
 category: best-practices
-scraped_at: 2026-12-19T07:35:28+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:a060518009cdb5278c71e771f69051368685f47c1050198df353c05321ca4a16
+scraped_at: 2026-12-29T10:56:51+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:90a55b5e0c3e6f15f543952cf7aaac8c953813daf04eb3a6408d9a2de32e045b
 ---
 
 ## 概述
@@ -189,10 +189,10 @@ content_hash: sha256:a060518009cdb5278c71e771f69051368685f47c1050198df353c05321c
 
    * 在折叠态时CameraPosition为CAMERA\_POSITION\_FRONT，效果图如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/k_UErjMaQQeqBXd_jCrFUQ/zh-cn_image_0000002810491672.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BA1E363761F5E1809A8E795FDBEC65B860058DE13565FAF04F18431C5422A18)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/7kzVLXv3SQ60xQBWDs5ebw/en-us_image_0000003600141724.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB1E1D3A992F272E03C76988A76DCD9E9CCFBA20B782CDE5E91318FC4B3DBBFF)
    * 在展开态时CameraPosition为CAMERA\_POSITION\_BACK，效果图如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/0RdDOo2CSMSyoGmic80bvw/zh-cn_image_0000002810651664.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9CC509FE695220C91E8DDFF072A59F513F4EFFD2F9F5720A441EA1BD46A3C10)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/EEi15cp-QOyx2WDNjUXgRQ/en-us_image_0000003600201266.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=5328E3E76C8A16075B750AB83F0D682E35CE722633CB1D738813859914ABAD70)
 2. 其他需要重置预览流的场景需要开发者单独处理。折叠状态切换（例如双折叠的折叠态切换至半折叠态），会导致显示屏幕变化，需要重新选择相机设备。所以在[display.on('foldStatusChange')](../harmonyos-references/js-apis-display.md#displayonfoldstatuschange10)中判断变化前后的折叠状态，并根据变化前使用的相机位置，选择变化后使用前置相机或后置相机。
 
    ```typescript
@@ -277,7 +277,7 @@ content_hash: sha256:a060518009cdb5278c71e771f69051368685f47c1050198df353c05321c
 
 ## 设置多设备上相机预览画面比例
 
-选择相机之后，需要通过[createPreviewOutput()](../harmonyos-references/arkts-apis-camera-cameramanager.md#createpreviewoutput12)创建预览输出对象，绑定至XComponent组件展示预览画面，实现流程可参考[拍照实践](../harmonyos-guides/camera-shooting-case.md)。在开发多设备上相机预览画面时，需要通过参考[开发步骤](bpta-multi-device-camera.md#section14071032123213)避免压缩、拉伸、异常旋转的问题。
+选择相机之后，需要通过[createPreviewOutput()](../harmonyos-references/arkts-apis-camera-cameramanager.md#createpreviewoutput12)创建预览输出对象，绑定至XComponent组件展示预览画面，实现流程可参考[拍照实践(ArkTS)](../harmonyos-guides/camera-shooting-case.md)。在开发多设备上相机预览画面时，需要通过参考[开发步骤](bpta-multi-device-camera.md#section14071032123213)避免压缩、拉伸、异常旋转的问题。
 
 XComponent组件对应Surface区域的宽高比，取决于用户预览时设备的屏幕顺时针旋转角度。如果display.rotation为0°或180°，则Surface与相机预览流宽高比互为倒数；如果display.rotation为90°或270°，则Surface与相机预览流宽高比一致。
 
@@ -370,7 +370,7 @@ XComponent组件对应Surface区域的宽高比，取决于用户预览时设备
            data.on('windowSizeChange', this.onWindowSizeChange);
            // ...
          }).catch((err: BusinessError) => {
-           hilog.error(0x0000, 'testTag', `Error occured, error code: ${err.code}, error message: ${err.message}`);
+           hilog.error(0x0000, 'testTag', `Error occurred, error code: ${err.code}, error message: ${err.message}`);
          })
        });
      }
@@ -453,7 +453,7 @@ capture(): void {
 
 悬停态对应折叠状态为FOLD\_STATUS\_HALF\_FOLDED。在进入悬停态时，可以设计特殊的用户体验，UX效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/5jXsNpQTQa-Av8cZDYDseQ/zh-cn_image_0000002838651587.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=785B64AD571501598AEBBFE271048C1F37314D184C97577A003777737B8B3F54)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/xgyOgttfQzC-6QAAp-bEHw/en-us_image_0000003600201269.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=249D2C219CD055FA7091B36E997B7682CF855550F9BE1ACD3F3489E2DA50C0B8)
 
 ### 开发步骤
 

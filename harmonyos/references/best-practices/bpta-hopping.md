@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-hopping
 title: 概述
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 概述
 category: best-practices
-scraped_at: 2026-12-19T07:35:20+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:5903f89eccedfe6908ffd2dee404814d697bad086d95af7c00954686b305788e
+scraped_at: 2026-12-29T10:56:45+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:52f632ab8569d0bdd7aba4b915ddd584bc9b1604d4b775d25539f5e95b5f76fc
 ---
 
 随着全场景多设备的生活方式不断深入，用户拥有的设备数量日益增加。不同设备可以在适宜的场景下提供更优质的体验，如手表便于即时信息查看，电视则提供沉浸式观影体验。然而，每种设备的使用场景存在局限，例如，在电视上输入文本相较于移动设备而言，体验较差。当多个设备通过分布式操作系统能够相互感知、进而整合成一个超级终端时，设备间就可以取长补短、相互帮助，为用户提供更加自然流畅的分布式体验。
@@ -42,7 +42,7 @@ content_hash: sha256:5903f89eccedfe6908ffd2dee404814d697bad086d95af7c00954686b30
 
 自由流转依赖于HarmonyOS提供的分布式运行环境，底层依托分布式软总线，解决设备发现、连接、组网等痛点，打通1+8+N互联互通能力，对外提供硬件、数据、应用三个维度的跨设备访问能力，应用开发只需遵循框架并适配应用层提供的API，就能实现设备之间的跨端迁移和多端协同。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/2Vai020IT7KfFCa7xen_xA/zh-cn_image_0000002810427094.png?HW-CC-KV=V1&HW-CC-Date=20261218T233519Z&HW-CC-Expire=31536000000&HW-CC-Sign=89095647DCB0EBC0C3C41014BA44229B9879F14F5DD28CA57082C20AB4ED9C8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/d64cG4bhTc6QtI0nPZFqJA/en-us_image_0000003600141888.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=AABE07A2FA17F52651906C0F59895A0BBCCF0101A4FF3137297CFDA9D8CA3CAB)
 
 ### 特性
 

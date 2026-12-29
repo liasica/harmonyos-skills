@@ -3,10 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: GPU内存泄漏故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > GPU内存泄漏故障模式说明 > GPU内存泄漏故障模式概述
 category: best-practices
-scraped_at: 2026-12-19T07:35:40+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:07d5190cbc9d0a010ff23163b147c6d04abcdcab0db787543dd68cf73849c792
+scraped_at: 2026-12-29T10:56:58+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:6c35b948b35ca691c624b545022e28ef50f26024aa6b55e7fe288de1504778eb
 ---
+
+**说明** 
+
+本文章依赖的Performance Analysis Kit中应用灰度采集相关能力仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
 
 系统会对应用GPU内存进行监控。当应用GPU内存使用超过阈值且整机处于低内存状态时，系统会抓取维测数据并对应用进行管控。本文旨在为开发者介绍系统的GPU内存泄漏检测机制，并提供开发态与运维态的问题分析思路。针对GPU内存泄漏的二级根因，下文以单应用自渲染场景为例提供了相关故障模式说明：
 
@@ -202,7 +206,7 @@ GPU内存泄漏的运维态维测日志仅包含GPU内存基础维测日志，�
 * 单击④处选择Created & Existing，筛选申请并且未释放的内存及其调用栈。
 * 找到内存申请异常的内存及其调用栈，如下图⑤、⑥处框选的内容。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/TQKxzFeHTrGY9wkuUa4Jcw/zh-cn_image_0000002838551155.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=D081A918A1281626E11B93EED7FBC882A252AA7B0189E053D1990269827CF276)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/0dyGxGjESxGCSGbagkEjZQ/en-us_image_0000003600201787.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=A72391ACF45789AF3CF1964A12E3758F37E7565B30A056D3DD86F19EBBBFD4BE)
 * 结合调用栈对代码进行分析，找到泄漏根因。
 
 ## 开发态问题分析方法
@@ -305,15 +309,15 @@ GPU内存泄漏的运维态维测日志仅包含GPU内存基础维测日志，�
 
 * 开发者在调试过程中，如果遇到应用闪退或者冷起问题，可以在DevEco Studio中找到日志组件如下图①处，再选择应用终止如下图②处，单击③选择应用进程名，筛选出调试应用的历史退出原因，如果原因为“GpuKiller”或者“ResourceLeak:Gpu Leak”如下图④所示，说明应用在调试过程中发生了GPU内存泄漏故障。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/nnPovo52Q9esQDGaAz7a8g/zh-cn_image_0000002810551242.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC00A68AD203A6F1D260E7CF91CE70D8068594F6AE16B37E604CD7A3F8E7E802)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/cT2zqQMuQKS-8ni2A5U58A/en-us_image_0000003600082299.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=1539B66BC2AF078C73F036BE08553CFAA35F5E2B585EF1C1AE0C456B3BC2CB01)
 
 * 确认问题为GPU内存泄漏后，开发者可以使用DevEco Studio的Profiler工具中的Allocation功能进行分析，使用方法可参考[基础内存：Allocation分析](../harmonyos-guides/ide-insight-session-allocations.md)。
 * 启动录制前可以先在Allocation的配置页中执行如下准备工作：
   + 单击①处过滤泳道按钮，单击②处增加勾选Graphic Memory泳道。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/7NUIy7N8TcqUUh59CWjEjg/zh-cn_image_0000002810551240.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD69BD3BCCF28A4A19B12892E6146FFA0D6637905997A696A29A49E80528CFDB)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/O99IPlJ5RSWu_5_rT71IEQ/en-us_image_0000003600142246.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3885AD584A53189B36BC1420E970CF09A20C3CA2E83D0556EAE45C1EA75B5F2)
   + 单击①处录制设置按钮，单击②处打开JS栈记录开关，单击③处打开异步回栈开关。由于NativeHeap的Malloc频率非常高，因此可以单击取消勾选④处Malloc复选框，不抓取应用Malloc内存分配栈，减少对GPU内存分析的影响。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/bXLkoR2iQGy6I8KnCLpVUg/zh-cn_image_0000002838671173.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=F54620184A12EC550C59B1B4676046FA1062337C6C3B29E607E408020B2E31B7)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/gU4zDXO-QwehhZOhnDTbHA/en-us_image_0000003600201788.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=34E3A388894A299788CB2E3C8EB8946A06FC29D15F2FBA759396AAC94CCFDDE2)
 * 启动抓取后，可做正常的用户操作，遍历可疑的泄漏场景。
 * 抓取完成后，结合[内存栈日志分析方法](bpta-stability-gpuleak-fault-mode-overreview.md#内存栈日志分析方法)定位内存泄漏点。

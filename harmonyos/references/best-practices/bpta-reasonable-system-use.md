@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-reasonable
 title: 后台系统资源合理使用
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 后台任务低功耗 > 后台软件资源合理使用 > 后台系统资源合理使用
 category: best-practices
-scraped_at: 2026-12-16T17:15:25+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:79e31f98868c638523ced14739961bc813b91ba4f757fdd7733ec29f80115325
+scraped_at: 2026-12-29T10:56:56+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:e4a4d2e9e231280c4972fde1a01740dc7b31e1ebee57c18c8ebd648bd5052e56
 ---
 
 无长时任务的应用退至后台后，应释放对应资源，避免阻止系统休眠。
 
 ## 约束
 
-接口runningLock.create的type参数BACKGROUND类型已废弃，不建议使用。如果确实需要使用，后台运行时必须主动释放锁。
+接口runningLock.create()的type参数BACKGROUND类型已废弃，不建议使用。如果确实需要使用，后台运行时必须主动释放锁。
 
 ## 示例
 
@@ -30,7 +30,7 @@ runningLock.create('running_lock_test', runningLock.RunningLockType.BACKGROUND_U
       lock.unhold();
     } catch (error) {
       let err = error as BusinessError;
-      hilog.warn(0x0000, 'testTag', `setColorMode failed, code=${err.code}, message=${err.message}`);
+      hilog.warn(0x0000, 'testTag', `create runningLock failed, code=${err.code}, message=${err.message}`);
     }
   })
   .catch((err: Error) => {

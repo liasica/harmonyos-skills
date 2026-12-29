@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-dark-mode-
 title: 深色模式适配
 breadcrumb: 最佳实践 > 主题与样式 > 深色模式适配
 category: best-practices
-scraped_at: 2026-12-19T07:35:24+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:e5b8fffa98eb92c72f401f6500163cd21e764566e01b7faf4d4a4c26cbe46b14
+scraped_at: 2026-12-29T10:56:48+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:e75297d153bfc18c72ba1d11bfe73d1e9be739225887cc2c91e0a600c8c1ebd7
 ---
 
 ## 概述
@@ -32,7 +32,7 @@ content_hash: sha256:e5b8fffa98eb92c72f401f6500163cd21e764566e01b7faf4d4a4c26cbe
 
 **图1** 深色模式适配UX示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/2AGCDFGHSR-kgq43pseV8A/zh-cn_image_0000002838705777.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C573F3FC606B859DE51F221D6C4AA2DE33C00BFD492E836175437764AA76D5E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/MFc3jIcBSyeXvL88NH42BQ/en-us_image_0000003600141415.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0AEE4B181BD211ECFD6317B57C90D3B5BD4AFDDFB1882703A0417D2F934BAC8)
 
 从图1中可以看到，在应用进行深色模式适配过程中主要的适配项有[颜色资源适配](bpta-dark-mode-adaptation.md#颜色资源适配)、[媒体资源适配](bpta-dark-mode-adaptation.md#媒体资源适配)、[状态栏适配](bpta-dark-mode-adaptation.md#状态栏适配)，除此之外若应用内使用了Web组件加载Web页面，那么还需实现[Web页面适配深色模式](bpta-dark-mode-adaptation.md#web页面适配深色模式)。
 
@@ -196,7 +196,7 @@ content_hash: sha256:e5b8fffa98eb92c72f401f6500163cd21e764566e01b7faf4d4a4c26cbe
 
 **图2** 状态栏适配错误效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/hZhCn4y_T4CTXYiTjcEBVg/zh-cn_image_0000002810425862.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C7CF347386275C07683D922EF47475C9ABBE548344ACC9B97F7BEB8393D785D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/j6r_Ip4STXGafuLgssAWkw/en-us_image_0000003600141418.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DD99C9021BCA808309A59B482CF25FAF74EE0AC8F9F3CF1D4BEBCBFC7C07C90)
 
 上述错误效果的主要问题在于页面的背景色固定为黑色，当系统切换到浅色模式后，状态栏文字默认切换到黑色，此时状态栏背景色与文字颜色一致，对比度过低，于是状态栏中的文字就不可见了，此类问题对应解决方案有以下两种。
 
@@ -290,7 +290,7 @@ content_hash: sha256:e5b8fffa98eb92c72f401f6500163cd21e764566e01b7faf4d4a4c26cbe
 
 **图3** 状态栏适配深色模式后效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/BL6SCE-7SZel4Xgr94b1wQ/zh-cn_image_0000002810585850.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C9DFD20EBE2E11784F48DB4E6133DEC67792258E6F457B1A08F0725DA7AF30D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/ZXJ918n9SEWl_ui5FdE1mQ/en-us_image_0000003600199960.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=016038CE7115106C855D8CA6FC7E60D8119CD44D7E3892D78567813BFCC5F9B6)
 
 ### Web页面适配深色模式
 

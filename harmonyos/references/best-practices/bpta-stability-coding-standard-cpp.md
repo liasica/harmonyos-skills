@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: C++编码规范
 breadcrumb: 最佳实践 > 稳定性 > 稳定性优化 > 稳定性编码规范 > C++编码规范
 category: best-practices
-scraped_at: 2026-12-16T17:15:29+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:c60710407364ea7a10c8bd4a02282e9adb2545fbf55f7a0d6241338e25c2d3e7
+scraped_at: 2026-12-29T10:57:00+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:7337ca9c24dd4e4df42cd7485d586d66f9d79824020297363f8e56244de2ec57
 ---
 
 ## 基础要求
@@ -68,7 +68,7 @@ content_hash: sha256:c60710407364ea7a10c8bd4a02282e9adb2545fbf55f7a0d6241338e25c
 
 ## 整数
 
-【规则】整数之间运算时必须严格检查，确保不会出现溢出、符号反转或除以0。
+【规则】整数之间运算时必须严格检查，确保不会出现溢出、符号反转或除以0
 
 【规则】整型表达式比较或赋值为一种更大类型，必须先用这种更大类型对它进行求值
 

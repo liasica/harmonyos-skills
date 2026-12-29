@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-memory-bas
 title: 内存基础知识
 breadcrumb: 最佳实践 > 性能 > 性能分析 > 分析内存占用问题 > 内存基础知识
 category: best-practices
-scraped_at: 2026-12-19T07:35:32+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:babb963db1366b81e8c7636245e6beb76df99ae9234692a9674faf2d80b5b4ed
+scraped_at: 2026-12-29T10:56:53+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:46c464dc37cf598dd204c8388c42a09a6980adf2002038a5a3c4edf991e4b42e
 ---
 
 ## 基本概念
 
 **内存组成关系图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/vfj3cXCkTNOZudn1Fbin7w/zh-cn_image_0000002838671253.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=4466EDAB6111669A03B0F099BD47DBF1A03B952FCF771E77CA145D32F3823235)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/B5WGyjztSVe5vLGnHxMiwA/en-us_image_0000003600142012.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=83D7E9062D88A98E41DDFB11A22B0B6E0BA7D8AD8F878A4AD4152BA5E3E6CC26)
 
 上图展示了内存基础的组成部分（RSS，PSS，VSS，物理内存，Swap）之间的关系,下表对内存各组成部分进行详细介绍。
 
@@ -22,7 +22,7 @@ content_hash: sha256:babb963db1366b81e8c7636245e6beb76df99ae9234692a9674faf2d80b
 | RSS（Resident Set Size） | 当前加载到物理内存中的那部分进程内存，包含私有内存和共享内存。 | 显示实际占用的物理内存。 | RSS = USS + 共享内存。 |
 | PSS（Proportional Set Size） | 按比例分摊后的内存大小，其中共享内存按参与共享的进程数平均计算。 | 更准确地反映了多进程环境下的内存使用。 | PSS = USS + ∑(共享页大小 / 共享该页的进程数)。 |
 | USS（Unique Set Size） | 仅属于该进程的私有内存，不包含任何共享部分。 | 杀死进程后可释放的实际物理内存。 | - |
-| Graph | Graph代表图形内存，即DMA内存 | - | - |
+| Graph | Graph代表图形内存，即DMA内存。 | - | - |
 | VMA（Virtual Memory Area） | 用来描述进程虚拟地址空间中一段连续、属性相同的虚拟内存区域的核心数据结构。 | 内核管理虚拟内存的基本单元，决定内存权限、共享、文件映射属性。 | VSS是所有VMA长度的简单加和，不考虑物理内存是否分配。操作系统一般都会对VMA的个数做限制，超过限制会导致无法创建新的虚拟地址映射。 |
 | Ashmem（Anonymous Shared Memory） | 具备压力感知回收机制的匿名共享内存缓冲区。 | 通过Pin/Unpin机制解决共享问题，处理多进程环境下内存溢出风险。 | - |
 | ION内存 | 内存管理器，用于硬件间分配共享物理缓冲区。 | 基于文件描述符的缓冲区所有权流转机制，解决内存共享问题。 | - |
@@ -47,7 +47,7 @@ content_hash: sha256:babb963db1366b81e8c7636245e6beb76df99ae9234692a9674faf2d80b
 
 **应用内存组成图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/wuA3czhwQk2-MrYSyWGweA/zh-cn_image_0000002810551322.png?HW-CC-KV=V1&HW-CC-Date=20261218T233532Z&HW-CC-Expire=31536000000&HW-CC-Sign=E551EF3610D17BB2AF43B6BA39CF030CF49AB33C4EB263D7EE01DC9262D2C07B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/0twlI1QrTeiAXimgVEiEBg/en-us_image_0000003600201554.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=504A177B3ED092CCF83A620D09ABB61B4087BB409B7B8F5A0F09BB7DC6494E14)
 
 上图展示了应用进程映射的虚拟内存空间基本的组成部分，下表对内存各组成部分进行详细介绍。
 

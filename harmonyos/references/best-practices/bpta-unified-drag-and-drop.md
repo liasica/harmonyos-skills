@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-unified-dr
 title: 统一拖拽
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 统一拖拽
 category: best-practices
-scraped_at: 2026-12-19T07:35:22+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:cedb4264dce88b46c9d1bcb2ff06fb2d826d4dd99f82fdd6a69609f3bf8770ad
+scraped_at: 2026-12-29T10:56:46+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:bc7963c0d1df1866762fda6ee61e9d8e559378dd18e1e103d2129a816fc29171
 ---
 
 ## 概述
@@ -36,7 +36,7 @@ content_hash: sha256:cedb4264dce88b46c9d1bcb2ff06fb2d826d4dd99f82fdd6a69609f3bf8
 将拖拽框架与系统的分屏能力、键鼠穿越能力、小艺及中转站结合，可以实现如下场景：
 
 * [分屏拖拽](bpta-unified-drag-and-drop.md#分屏拖拽)：演示了分屏拖拽的功能，可以在分屏中打开两个不同的应用，实现跨应用拖拽。
-* [跨设备拖拽](bpta-unified-drag-and-drop.md#跨设备拖拽)：演示了基于键鼠穿越能力的跨设备拖拽，可以在平板和2in1设备中使用此功能以直观便捷地交换数据。
+* [跨设备拖拽](bpta-unified-drag-and-drop.md#跨设备拖拽)：演示了基于键鼠穿越能力的跨设备拖拽，可以在平板和电脑设备中使用此功能以直观便捷地交换数据。
 * [拖入小艺和中转站](bpta-unified-drag-and-drop.md#拖入小艺和中转站)：演示了小艺和中转站与拖拽框架结合的能力，可以利用中转站暂存拖拽内容或进行跨设备拖拽，也可以利用小艺的AI对话式分析能力处理拖拽内容。
 
 ## 开发流程
@@ -158,7 +158,7 @@ Column() {
 
 **图1** 拖拽图片增加水印
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/2K9Vrzt4RAmP9cc8ejkJzQ/zh-cn_image_0000002838707071.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E9B82649D37EC5CB082FAAF94177DA2E99AD0FC165D96648ACA657254603793)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/GAfhHkhGQU-eKzz3Y8cc5A/en-us_image_0000003600081961.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B37D6C08F24D2115E9C85478C962BFF219D8DF8881DD04873807D2692C77C43 "Click to enlarge")
 
 **实现原理**
 
@@ -173,7 +173,7 @@ Column() {
      // ...
      .draggable(true)
    ```
-2. 在拖出对象的[onDragStart()](../harmonyos-references/ts-universal-events-drag-drop.md#ondragstart)接口中，获取图像信息并将其转换成[Interface (PixelMap)](https://developer.huawei.ditamap)。
+2. 在拖出对象的[onDragStart()](../harmonyos-references/ts-universal-events-drag-drop.md#ondragstart)接口中，获取图像信息并将其转换成[Interface (PixelMap)](../harmonyos-references/arkts-apis-image-pixelmap.md)。
 
    ```typescript
    Image($rawfile('river.png'))
@@ -278,11 +278,11 @@ Column() {
 
 **图2** 自定义拖拽背板
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ES8dZl1TSvuT-8MxhznNtg/zh-cn_image_0000002810427144.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=3756DDBF231F39AAE1085BFFCCC5603869D0FBDBFC4ACF5542ED2B66912208D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/RvmYR0tjQ7-xm2e-MqLtwQ/en-us_image_0000003600141908.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC35448C9952F3103A2EAD31A83CACFCCDA81587C4827950D50FAF8DD2B98C11)
 
 **实现原理**
 
-在拖出对象的[onDragStart()](../harmonyos-references/ts-universal-events-drag-drop.md#ondragstart)接口中，自定义[Interface (PixelMap)](https://developer.huawei.ditamap)作为拖拽过程中的背板图。
+在拖出对象的[onDragStart()](../harmonyos-references/ts-universal-events-drag-drop.md#ondragstart)接口中，自定义[Interface (PixelMap)](../harmonyos-references/arkts-apis-image-pixelmap.md)作为拖拽过程中的背板图。
 
 **开发步骤**
 
@@ -367,7 +367,7 @@ Column() {
 
 **图3** AI识别拖拽内容
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/sRkJkFeZQ1GSJDbGbvdSjg/zh-cn_image_0000002838587057.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=262F4556D7A1451E5D500719038B481F64978EE9E4A921F92F936270D1ADB6E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/rz78ePzuSGqAnNJ88Noh6Q/en-us_image_0000003600201450.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=82583CB673FC38D9BF2EAA773BDE8D4FD873202A6A6BBA8C9101FE870AE06568)
 
 **实现原理**
 
@@ -409,7 +409,7 @@ Column() {
      }
    })
    ```
-3. 将拖拽数据转换成颜色数据格式为BGRA\_8888的[Interface (PixelMap)](https://developer.huawei.ditamap)类型的视觉信息。
+3. 将拖拽数据转换成颜色数据格式为BGRA\_8888的[Interface (PixelMap)](../harmonyos-references/arkts-apis-image-pixelmap.md)类型的视觉信息。
 
    ```typescript
    Column() {
@@ -514,7 +514,7 @@ Column() {
 
 **图4** 在线图片拖拽
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/cS0KUZIjS6GdQV3eHvziog/zh-cn_image_0000002810587138.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D0DEC8B6082E16DD8DDA5A9188792EAA760A21A8B7874C12C208004AF43295B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/hgqJOrHNR_OaQ03oAhNrdQ/en-us_image_0000003600081962.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB4D5661FCD8EEAAD69F6E282BB3EC64DCF76CC96834D349C6B09EC56851A864)
 
 **使用说明**
 
@@ -609,7 +609,7 @@ Column() {
                  buffer.from(arrayBuffer, 0, readLen);
                  fileIo.closeSync(file);
                }).catch((error: BusinessError) => {
-                 hilog.error(0x0000, TAG, `%{public}s`, error.code, error.message);
+                 hilog.error(0x0000, TAG, `code:%{public}d, message:%{public}s`, error.code, error.message);
                })
              }
            }
@@ -628,7 +628,7 @@ Column() {
 
 **图5** 本地视频拖拽
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/INw-aHQGSSOKJQGETTRT1Q/zh-cn_image_0000002838707073.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A208C9437741D7E69214DA1CCE9BDF22091A667B562DDCE1B02CDE36E448298)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/y7z7GObdQLaQkvL23aVu6Q/en-us_image_0000003600141909.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=750B2053C5850410D3F7BE89A50ACFD67A119C16C0A39F42AFCA556EF8D522FD)
 
 **实现原理**
 
@@ -742,7 +742,7 @@ Column() {
 
 **图6** Text组件图文混排拖拽
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/wWJd54PiSpq3aLnVsIpT1g/zh-cn_image_0000002810427146.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=8618FB15D733C4E15FE48AA8291C2AFD33CD023C66E0B4DA478A0F976C836C8E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/lazg_mtLRKa6NFeMMlz-pQ/en-us_image_0000003600201451.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BE7965EA7FBE815DCCFC462FE8B633497423F838FA032088EA9E80021607B64)
 
 **实现原理**
 
@@ -802,7 +802,7 @@ Column() {
 
 **图7** RichEditor组件图文混排拖拽
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/f9MgztkwS2qKLE_W7vHpkw/zh-cn_image_0000002838587059.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=E12092A5F01ACED91CBAF4FF7FA2EBFAC1C25363F6F247A40F4C707065BE859D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/bw4kOBoPSRyB0xCzXiqyVg/en-us_image_0000003600081963.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7D519BBAEBD18379FBF17488D4C44BE99E1F33CA9D4A49CBD23B9D59CAB0D06)
 
 **实现原理**
 
@@ -887,7 +887,7 @@ async receiveDragData(event: DragEvent) {
 
 **图8** 多Entry图文混排拖拽
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/Ypx1v10vTc2KZItV-FkVsw/zh-cn_image_0000002810587140.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=B404824F6F39B7028D9F39BF04AEDDA201C791E993AFE29481FD41EB3C5052FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/xTgPa4ixSl-8UWATVP-cQg/en-us_image_0000003600141910.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=2841417ACE4CC3D508EBD1013C0983F097DF36BC2C86BEAB8C0BAE14AA76932B)
 
 **实现原理**
 
@@ -1132,7 +1132,7 @@ async receiveDragData(event: DragEvent) {
 
 **图9** 分屏拖拽
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/sma1cGhWTcS_wHSkTTf0SQ/zh-cn_image_0000002838707075.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B4E7D1D5A53F313B56EDE878BED7C688666E160CC4D53BB0ED8165B994CFDF9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/zNkeGGGIRY-DCS1J33F_Ug/en-us_image_0000003600201452.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=42398C4E8AF2B7BABE14D5B222288DB8C83637B0335EEA8C962CD29B6ABAC40A)
 
 ## 跨设备拖拽
 
@@ -1146,7 +1146,7 @@ async receiveDragData(event: DragEvent) {
 
 **图10** 跨设备拖拽效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Ti3L-oq8TzanIp5b109_RQ/zh-cn_image_0000002810427148.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=6535CF539FCEA3479432BE56A9F4E71DD56DF37E1EAF7E3A3B988351528E2ED1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/SNTGk6mISRSRtXFSr5zKSA/en-us_image_0000003600081964.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF6EE9593FC886DE801FE3FC6F153B2813385D56E3FEF3A7EE611D42AF3EC249)
 
 ## 拖入小艺和中转站
 
@@ -1160,11 +1160,11 @@ async receiveDragData(event: DragEvent) {
 
 **图11** 将数据拖入小艺
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/ClBsPVPJTg2rD28dgmr9HQ/zh-cn_image_0000002838587061.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=75FDD3D953A5FB8F510609AC6D3E217AB032F3F00A9A6B073D5EFFAC040A1895)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/7SH2DpWTThyvy94LsE-2CQ/en-us_image_0000003600141911.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FE50F783816D2FA214F06629045113032FCE5894B40D41E9DFB45A5488FE63A)
 
 **图12** 将数据拖入中转站
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/PYgvGTIXRVOf52YFd5Pf0w/zh-cn_image_0000002810587142.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=B826D6C07F522C2B15310F6A6CE924624C117601D1D94147044BCEFD1825E026)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/eX1h60kfShuqccAGvAg4Ig/en-us_image_0000003600201453.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=8192A3386FD14CB8E7EBE1394DC5FF8F0CDCF01B7378B40EBBA6BF396B912A3E)
 
 ## 常见问题
 

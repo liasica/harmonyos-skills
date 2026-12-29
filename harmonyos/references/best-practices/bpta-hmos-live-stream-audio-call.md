@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-hmos-live-
 title: 基于媒体能力实现直播连麦功能
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 基于媒体能力实现直播连麦功能
 category: best-practices
-scraped_at: 2026-12-19T07:35:30+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:fd2e074a6ecf0cccab48ef77f2a0cc97069aa3f1a01b929eadc5e0495f833d39
+scraped_at: 2026-12-29T10:56:52+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:146e282acfcf4c061f88deb08609644850b9740d62425bac92c765140b0aa97e
 ---
 
 ## 概述
@@ -16,13 +16,13 @@ content_hash: sha256:fd2e074a6ecf0cccab48ef77f2a0cc97069aa3f1a01b929eadc5e0495f8
 
 因此，本文将聚焦于客户端开播侧的音视频流解码播放，详细介绍对应的技术实现方案。关于直播推拉流协议、云上服务器转码与分发等内容，本文暂不涉及。直播连麦系统的处理链路可参考下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/yIDdubmUSImQpk1KiDgB4A/zh-cn_image_0000002811006854.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E2B6A7D02F0CC05D5175BF1F182F850D068CB601C4F88F2AA4C34D6B911EEE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Z66iB5j6R2y5jhQgQ1c51A/en-us_image_0000003600081888.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFE8580104CBDA9A101734A995FBCF00344BB6AF854E50D101CD1BD88A4BFFBC)
 
 ## 直播连麦架构
 
 以两路主播连麦场景为例，云端、应用客户端及系统的分层技术架构图如下图所示。实际直播场景支持多路连麦，每一路客户端的技术方案和基本原理均相似。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/cWo4rEUbQO65y4E_JQezYQ/zh-cn_image_0000002839126749.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=73A7AC4EA8AC2A85A9523451ECAD04C022DA72CD41B5F5D3ACD5DFFD7CB15EA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/XCD569YOSZiTn2JOVoV5xQ/en-us_image_0000003600141835.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=086CEF7B0E82ECCC1A4FFF7D2F117D64735255A211E2D78E7333BB89A99B902A)
 
 由上图可见，直播连麦的整个流程可以分为**发起连麦**、**连麦建立**和**观众观看**三个主要阶段。
 
@@ -42,7 +42,7 @@ content_hash: sha256:fd2e074a6ecf0cccab48ef77f2a0cc97069aa3f1a01b929eadc5e0495f8
 
 主播1客户端从云端拉取主播2的视频码流（通常为H.264或H.265格式）并解码，与连麦UI布局XComponent创建的Surface ID关联后，即可直接渲染上屏显示。其原理示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/HQC5NhAeSceEdDxC0Qk8pQ/zh-cn_image_0000002811166840.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4129BF60CF02B4CE09F85790CFC52B3F9EF9B3C732E7ACACCE2590C21CD190B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/4GCLjSa2RzqkVAO_MVfWHQ/en-us_image_0000003600201377.png?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA88A03E8FDD0313DFEE609E4D8857FCAF5CC96F995F20EA6EDDDD3C080A0DC6)
 
 ### 开发步骤
 
@@ -54,7 +54,7 @@ content_hash: sha256:fd2e074a6ecf0cccab48ef77f2a0cc97069aa3f1a01b929eadc5e0495f8
 
 1. 创建视频解码器实例。
 
-```screen
+```cpp
 int32_t VideoDecoder::Create(const std::string &videoCodecMime) {
     // Create a video decoder instance
     decoder = OH_VideoDecoder_CreateByMime(videoCodecMime.c_str());
@@ -65,7 +65,7 @@ int32_t VideoDecoder::Create(const std::string &videoCodecMime) {
 
 1. 配置视频解码器。
 
-```screen
+```cpp
 int32_t VideoDecoder::Configure(const SampleInfo &sampleInfo) {
     // Configure the video decoder
     OH_AVFormat *format = OH_AVFormat_Create();

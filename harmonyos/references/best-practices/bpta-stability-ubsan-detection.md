@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 使用UBSan检测未定义行为
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 使用UBSan检测未定义行为
 category: best-practices
-scraped_at: 2026-12-19T07:35:37+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:3d44ce7138f0dc7e1837f4aed887e5f9e336a27d38760c4bb9a1f0804e39082f
+scraped_at: 2026-12-29T10:56:56+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:7da97976bf3fd4a741fc51e17867652525c6c0fc0c5db52d5c95d7dc0169ef5d
 ---
 
 ## 原理概述
@@ -28,7 +28,7 @@ ASan、TSan、UBSan和HWASan不能同时开启，只能启用其中一个。
 
 点击**Run > Edit Configurations > Diagnostics**，勾选**UndefinedBehaviorSanitizer**开启检测。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/lzcKnSmIQIGIMysW4wCPPA/zh-cn_image_0000002838551819.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=095920A9D1F7AE398CE15E7511407F0FC203EC269C31CFC19E4D9088A833B058)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/XKK-PfaKR_SGGAqZGUHyEw/en-us_image_0000003600201740.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F06B067DC54AD2B46FCD0B81972574A711626236AF1ACD786FCDD53330FE1B4)
 
 **流水线场景**
 
@@ -48,7 +48,7 @@ hvigorw [taskNames...] ohos-enable-ubsan=true  <options>
 "arguments": "-DOHOS_ENABLE_UBSAN=ON"
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/EnOCZHyITXGD_cr5rVvTYg/zh-cn_image_0000002810551900.png?HW-CC-KV=V1&HW-CC-Date=20261218T233537Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F5D02F67F83EE5C85A3A5535B8BCB37588BEF6BD8B3A433B719DAC5C27CB34B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/lj6ELcz2SW6VzoWc-WZ39A/en-us_image_0000003600082252.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=5937D23F99A3299281DC0B332CCC5C807EE957B0552CB793B823754D130BA5D5)
 
 **流水线场景**
 
@@ -280,7 +280,7 @@ int m = (int)n;
 
 **定位思路**
 
-开启UBSan检测后，触发demo中的函数，faultlog报UBSAN，错误信息为：runtime error: 1e+51 超出 'int' 类型的表示范围。
+如果工程包含代码，直接启用UBSAN检测，以debug模式运行并复现错误。触发UBSAN后，点击堆栈中的超链接可直接定位到错误代码行，查看错误代码的具体位置。通过日志分析得到1e+51超出'int'类型的表示范围。
 
 ```screen
 Reason:UBSAN
@@ -322,11 +322,11 @@ for (int i = 0; i < 64; ++i) {
 
 程序存在安全漏洞，并有崩溃的风险。
 
-开启UBSan检测后，触发demo中的函数，faultlog报UBSAN，字段：runtime error: division by zero。
+开启UBSan检测后，触发demo中的函数，faultlog报UBSAN，错误信息：runtime error: division by zero。
 
 **定位思路**
 
-如果工程包含代码，直接启用UBSAN检测，以Debug模式运行并复现错误。触发UBSAN后，点击堆栈中的超链接可直接定位到错误代码行，查看错误代码的具体位置。
+如果工程包含代码，直接启用UBSAN检测，以debug模式运行并复现错误。触发UBSAN后，点击堆栈中的超链接可直接定位到错误代码行，查看错误代码的具体位置。
 
 ```screen
 Reason:UBSAN

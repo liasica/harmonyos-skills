@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-picture-a
 title: 多设备图片美化界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备图片美化界面
 category: best-practices
-scraped_at: 2026-12-19T07:35:28+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:03c5f4725e4629c6faa801c98e9a5493180ed95464c5dac905a06eefe27919aa
+scraped_at: 2026-12-29T10:56:51+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:8bb6de458b4f4a54c39d83b14f9c0d1ede915ab3a5142785c6930a0bfdff6f72
 ---
 
 ## 概述
@@ -30,7 +30,7 @@ content_hash: sha256:03c5f4725e4629c6faa801c98e9a5493180ed95464c5dac905a06eefe27
 
 图片美化应用的UX设计可参考社交通讯类多设备响应式设计指南的[拍摄美化类](../design-guides/responsive-design-examples3-0000001746498074.md)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/1dKdRotXQGO0ERSbhrZLBw/zh-cn_image_0000002810491796.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=01EC3296A57F9773954482E48BEA3348C898CFB4644996A23FC8A86DCD9E33DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/nLnct_h_QCajbVfyRH_muQ/en-us_image_0000003600201253.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E6183872BE7BBA5176A1BDFED5BD48A576539DBC6837B809A6F255F382E2C37)
 
 ## 工程管理
 
@@ -44,7 +44,7 @@ content_hash: sha256:03c5f4725e4629c6faa801c98e9a5493180ed95464c5dac905a06eefe27
 
 图片美化应用基于推荐的分层架构，按products、features、common三个层级组织代码工程。每个层级的设计如下：
 
-* products层：图片美化应用需适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑设备的界面布局与其他设备差异较大，因此在products层单独创建名称为“pc”的HAP包作为电脑端的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备的界面布局整体相似，部分差异可通过“一多”[自适应布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)适配，因此在products层创建名称为“default”的HAP包作为这些设备的应用入口。
+* products层：图片美化应用需适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑设备的界面布局与其他设备差异较大，因此在products层单独创建名称为“pc”的HAP包作为电脑端的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备的界面布局整体相似，部分差异可通过“一多”[适应性布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)适配，因此在products层创建名称为“default”的HAP包作为这些设备的应用入口。
 * features层：图片美化应用包含两个核心业务模块，分别为照片浏览（multipicturebrowsing）和照片编辑（multipictureediting）。在features层为两个业务模块分别创建对应的HAR包，供products层按需引用。两个业务模块相对独立，互不依赖，便于后续维护与迭代。
 * common层：为提升代码复用性、减少冗余，在common层集中存放公共常量、路由跳转工具及窗口管理工具等需被多个模块共用的基础能力，供其他模块统一调用。
 
@@ -131,7 +131,7 @@ content_hash: sha256:03c5f4725e4629c6faa801c98e9a5493180ed95464c5dac905a06eefe27
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
 | 1 | 侧边导航栏 | 使用[HdsNavigation（导航根视图容器）](../harmonyos-references/ui-design-hdsnavigation.md)组件实现，通过监听窗口宽度变化，动态修改mode单双栏显示。 |
-| 2 | 顶部标题栏 | 使用[HdsNavDestination（导航子页面容器）](../harmonyos-references/ui-design-hdsnavdestination.md)组件设置[titleBar](../harmonyos-references/ui-design-hdsnavigation.md#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。 |
+| 2 | 顶部标题栏 | 使用[HdsNavDestination（导航子页面容器）](../harmonyos-references/ui-design-hdsnavdestination.md)组件设置[titleBar](../harmonyos-references/ui-design-hdsnavigation.md#titlebar)属性实现。在不同的设备宽度下组件适应性占满一屏。 |
 | 3 | 底部导航栏 | 使用[HdsTabs（底部页签）](../harmonyos-references/ui-design-hdstabs.md)组件实现，通过[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性设置页签悬浮样式。 |
 | 4 | 图片内容区 | 使用[Grid](../harmonyos-references/ts-container-grid.md)组件实现，通过[@Env：环境变量](../harmonyos-references/ts-env-system-property.md)修改不同断点下columnsTemplate，显示不同的列数，并设置图片的[aspectRatio](../harmonyos-references/ts-universal-attributes-layout-constraints.md#aspectratio)属性固定宽高比。 |
 
@@ -149,7 +149,7 @@ content_hash: sha256:03c5f4725e4629c6faa801c98e9a5493180ed95464c5dac905a06eefe27
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 顶部标题栏 | 使用[Row](../harmonyos-references/ts-container-row.md)组件自定义TitleView实现。在不同的设备宽度下组件自适应占满一屏。 |
+| 1 | 顶部标题栏 | 使用[Row](../harmonyos-references/ts-container-row.md)组件自定义TitleView实现。在不同的设备宽度下组件适应性占满一屏。 |
 | 2 | 底部/侧边工具栏 | 使用[Flex](../harmonyos-references/ts-container-flex.md)组件实现，通过窗口宽度与高宽比，控制窗口变化时，子组件排列方向为Row或Column。 |
 | 3 | 图片内容区 | 使用堆叠容器[Stack](../harmonyos-references/ts-container-stack.md)组件嵌套[Image](../harmonyos-references/ts-basic-components-image.md)组件实现，设置图片的[aspectRatio](../harmonyos-references/ts-universal-attributes-layout-constraints.md#aspectratio)属性固定宽高比。并通过监听断点变化，动态调整两侧边距。 |
 | 4 | 警告弹窗 | 使用[警告弹窗（AlertDialog）](../harmonyos-references/ts-methods-alert-dialog-box.md)实现，仅在PuraX外屏等小屏场景弹出。 |
@@ -158,7 +158,7 @@ content_hash: sha256:03c5f4725e4629c6faa801c98e9a5493180ed95464c5dac905a06eefe27
 
 在照片浏览页面，用户可通过双指缩放手势动态调整图片宫格布局的显示大小。双指向外张开时，宫格放大，每行图片数量减少；双指向内捏合时，宫格缩小，每行图片数量增多。效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/rKH6KaYBSxe__6IWYUWUFQ/zh-cn_image_0000002810651792.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=5804711B6C0842B7954595932F2628EDBCA0A288BB14D0D8DDD1E89DD1398CA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/mKMxwy8fTKuQSKhTPRz1yQ/en-us_image_0000003600201256.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C526C92C70C620D967D0B27A274DAF3FA4BD73053C12C85E3A27773C174AAED)
 
 使用[PinchGesture](../harmonyos-references/ts-basic-gestures-pinchgesture.md)实现双指捏合手势触发时，动态修改Grid组件的显示列数。开发详情请参考[手势事件](bpta-multi-interaction.md#手势事件)或[示例代码](multi-picture-app.md#示例代码)。
 
@@ -182,7 +182,7 @@ content_hash: sha256:03c5f4725e4629c6faa801c98e9a5493180ed95464c5dac905a06eefe27
 
 图片美化应用的照片浏览页主要用于展示照片及分类导航，以满足用户查看不同相册照片的需求。根据功能设计，将照片浏览页相关内容划分为3个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/Ygaxi1ouQe-6KXsZQSiaKw/zh-cn_image_0000002838651711.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=919B3AC7381D386A2599B3DB2DF4472BF4E08D101C420CE7FAA514CC57D6A511)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/nXTLqA9_TRGBYUoJ7Owm_A/en-us_image_0000003600081768.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=579BABA6D29D8F3D7544606DD060FAA158C02757787FFAA175B21DB7ECD51741)
 
 **界面开发**
 
@@ -198,7 +198,7 @@ content_hash: sha256:03c5f4725e4629c6faa801c98e9a5493180ed95464c5dac905a06eefe27
 
 图片美化应用的照片编辑页主要用于一键套用预设滤镜，以满足用户的个性化表达需求。根据功能设计，将照片编辑页的相关内容划分为3个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/XwgvtJM0SwCCRgwwTcr2nw/zh-cn_image_0000002838771735.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=7747AEF764EC6EF242A18F8FD039B97A4B650F1866F6A3F034A9A5ABED84789A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/DFP-eMHDSam_UMXddIlsqA/en-us_image_0000003600141715.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=836E3B2FF229BBCCB9265B81B1A708FCC9E5914DAE440A200A6344FDF212C86E)
 
 **界面开发**
 

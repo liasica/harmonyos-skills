@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-quality-ov
 title: 应用质量概览
 breadcrumb: 最佳实践 > 应用质量概览 > 应用质量概览
 category: best-practices
-scraped_at: 2026-12-16T17:15:21+08:00
-doc_updated_at: 2026-12-16
+scraped_at: 2026-12-29T10:56:53+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:9eaca8e7aab6a9b7fac860ea706e8b57d9ebb324dba7fbb1affba6dde5ca73c9
 ---
 

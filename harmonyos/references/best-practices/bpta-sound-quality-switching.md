@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-sound-qual
 title: 音质切换开发实践
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 音质切换开发实践
 category: best-practices
-scraped_at: 2026-12-19T07:35:31+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:05279789e428bc693c96c3d226727779917f1b4599d7addca3e266937f6eee95
+scraped_at: 2026-12-29T10:56:52+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:b2ef55f08957050720ab82d04c8ccc6e9a8c3d2fb1a6f828cdcfac45e9f5c6a6
 ---
 
 ## 概述
@@ -31,7 +31,7 @@ content_hash: sha256:05279789e428bc693c96c3d226727779917f1b4599d7addca3e266937f6
 
 本场景以同一音频文件的PCM格式与MP3格式之间进行切换播放为例，切换后保持音频播放进度一致，即无缝衔接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/A3PLVd-kS_2nsuRJHH5nhA/zh-cn_image_0000002811166872.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5454AC518930F7BBD901392D80B3929A11AFDCCE250C0CFCB9D330A49AFB461)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/La2Z5pV9ShmEfqmKz6s-qw/en-us_image_0000003600141852.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB58A0EDB04858E838687CEF7DA92DA26C5DA212B609B7B8F9901DE4E6619420)
 
 ### 实现原理
 
@@ -331,7 +331,7 @@ content_hash: sha256:05279789e428bc693c96c3d226727779917f1b4599d7addca3e266937f6
 
 本场景以同一音频文件的FLAC格式与MP3格式之间进行切换播放为例，切换后保持音频播放进度一致，即无缝衔接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/VBD8tihUQK-6f2-3k2Q2yA/zh-cn_image_0000002839206793.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233530Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E0CCC75E2F9112FF9E1868CE74BF638637D2BC18C3B9F253177A66DD2B0EB1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/keoOu-CTSLq_pR-EnyHCFw/en-us_image_0000003600201394.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025652Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1F990FF317EFE269C81093762B5782761EFB23745A0AE34559757A43A37EC87)
 
 ### 实现原理
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 地址越界经典问题类型
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 地址越界类问题检测 > 地址越界经典问题类型
 category: best-practices
-scraped_at: 2026-09-02T14:53:46+08:00
-doc_updated_at: 2026-03-12
-content_hash: sha256:fb4202acc0aebd2bb0fe95fe5a5b528fb6f0827d65887dfb17f1e4d4ecb52aae
+scraped_at: 2026-12-29T10:56:56+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:6aa219c3c036d86fabb1f4346718c4c694061be702adec9aba9c50a0fab2ffba
 ---
 
 ## heap-use-after-free
@@ -122,7 +122,7 @@ Address 0x007a50590c2c is located in stack of thread T0 (e.myapplication) at off
     [32, 432) 'local' (line 345) <== Memory access at offset 44 is inside this variable
 HINT: this may be a false positive if your program uses some custom stack unwind mechanism, swapcontext or vfork
       (longjmp and C++ exceptions *are* supported)
-SUMMARY: AddressSanitizer: stack-use-after-return (/data/storage/el1/bundle/libs/arm64/libentry.so+0x5a5d4) (BuildId: 7bd557d1f1104b6d2201c007074c00b2d049f2fa) 
+SUMMARY: AddressSanitizer: stack-use-after-return (/data/storage/el1/bundle/libs/arm64/libentry.so+0x5a5d4) (BuildId: 7bd557d1f1104b6d2201c007074c00b2d049f2fa)
 Shadow bytes around the buggy address:
   0x001f4a0b2130: f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5
   0x001f4a0b2140: f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5
@@ -154,9 +154,9 @@ overflow：数据超出其分配的内存空间或数据类型所能表示的范
 
 溢出问题的影响主要体现在以下几个方面：
 
-1. **数据错误：**当变量无法容纳超出其范围的数值时，存储在变量中的内容将被截断或改变，导致数据的错误计算。
-2. **程序崩溃：**当程序试图分配超出可用内存范围的空间时，操作系统可能会强制关闭程序，导致程序崩溃或异常终止。
-3. **性能问题：**在处理大量数据时，溢出问题可能导致程序运行缓慢或资源占用过高。
+1. **数据错误：** 当变量无法容纳超出其范围的数值时，存储在变量中的内容将被截断或改变，导致数据的错误计算。
+2. **程序崩溃：** 当程序试图分配超出可用内存范围的空间时，操作系统可能会强制关闭程序，导致程序崩溃或异常终止。
+3. **性能问题：** 在处理大量数据时，溢出问题可能导致程序运行缓慢或资源占用过高。
 
 **代码示例**
 
@@ -196,7 +196,7 @@ allocated by thread T0 (e.myapplication) here:
     #3 0x7badbd710c  (/system/lib64/module/arkcompiler/stub.an+0xdd710c)
     #4 0x7bace19d20  (/system/lib64/module/arkcompiler/stub.an+0x19d20)
 
-SUMMARY: AddressSanitizer: heap-buffer-overflow (/data/storage/el1/bundle/libs/arm64/libentry.so+0x57c14) (BuildId: 9e7ce7cc7ace9cc03f6720335ea2147c140eff23) 
+SUMMARY: AddressSanitizer: heap-buffer-overflow (/data/storage/el1/bundle/libs/arm64/libentry.so+0x57c14) (BuildId: 9e7ce7cc7ace9cc03f6720335ea2147c140eff23)
 Shadow bytes around the buggy address:
   0x001c13dc6020: fa fa fa fa fa fa fa fa 00 00 00 00 00 00 00 00
   0x001c13dc6030: 00 00 00 00 00 00 00 00 fa fa fa fa fa fa fa fa

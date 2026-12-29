@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-reasonable
 title: 音频资源合理使用
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 后台任务低功耗 > 后台硬件资源合理使用 > 音频资源合理使用
 category: best-practices
-scraped_at: 2026-12-16T17:15:24+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:5ff6d0cb2735518d50b5036e129b6c8a1e4d3a8ded0d7c41d53775a639baa4f5
+scraped_at: 2026-12-29T10:56:56+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:4d23d8019850e186214beeed94b43a8c3ee16bccc66d5e4af959efce516e68d6
 ---
 
 无长时任务的应用退到后台时，禁止使用麦克风和扬声器。
 
 ## 约束
 
-NA
+不涉及
 
 ## 示例
 
@@ -108,7 +108,7 @@ const SoundPool = async () => {
     uri = 'fd://' + (file.fd).toString()
   }) // '/test_01.mp3' is used as an example. The path of the file needs to be transferred
     .catch((err: BusinessError) => {
-      hilog.error(0x000, 'testTag', `avPlayer stop failed, code=${err.code}, message=${err.message}`);
+      hilog.error(0x000, 'testTag', `fileIo open failed, code=${err.code}, message=${err.message}`);
     })
   await soundPool.load(uri)
     .then((soundId: number) => {
@@ -116,7 +116,7 @@ const SoundPool = async () => {
       soundPool.play(soundId)
         .then((data: number) => {
           streamId = data;
-          hilog.info(0x000, 'testTag', 'setPreferredOrientation success');
+          hilog.info(0x000, 'testTag', 'soundPool play success');
         })
         .catch((err: BusinessError) => {
           hilog.error(0x000, 'testTag', `soundPool play failed, code=${err.code}, message=${err.message}`);

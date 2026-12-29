@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: CppCrash故障检测机制及规格说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > CppCrash故障模式说明 > CppCrash故障检测机制及规格说明
 category: best-practices
-scraped_at: 2026-12-16T17:15:26+08:00
-doc_updated_at: 2026-12-16
+scraped_at: 2026-12-29T10:56:57+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:b75e47c338dd166b08bcf959c683fcdf47172c7ea6a08b098c6c978607e41488
 ---
 

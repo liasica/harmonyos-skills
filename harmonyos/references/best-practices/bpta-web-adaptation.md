@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-adapta
 title: Web响应式布局
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 特殊界面布局场景 > Web响应式布局
 category: best-practices
-scraped_at: 2026-12-19T07:35:26+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:36da4d3bbdba0e7dcc9f85be5fc9af3f3a67237fd95f11626a574ad4e555541a
+scraped_at: 2026-12-29T10:56:50+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:9bcbacea5f718f72194c3a1e23cd689852924a37a3d09fad0f5a93f0c038690b
 ---
 
 ## 概述
@@ -177,7 +177,7 @@ CSS中提供了grid布局，与[栅格布局](../harmonyos-guides/arkts-layout-d
 
 **图1** 宫格布局示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/ICTg8x-ISLOHvOCW9DLNHQ/zh-cn_image_0000002838651961.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=6293EC07ECB1470587701E10C47E9FB41D441E6246EA5D3F78CE9EDB3047AB2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/T2d0DpAwSSu6riaV6CdJiA/en-us_image_0000003600201121.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=87839411CD5B3E3D821E45D6B7C760AEE784990BFAE731258EC2F6C257D524D9)
 
 关于宫格布局，有几个关键概念需要了解。更多详细信息，开发者可以查阅CSS Grid的相关资料。
 
@@ -231,7 +231,7 @@ CSS中提供了grid布局，与[栅格布局](../harmonyos-guides/arkts-layout-d
 
 **图2** 示例代码效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/DoU29a8LSnu-Z495N5vguA/zh-cn_image_0000002838771985.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE1A75A05BD9BA82AD05821CBF23F509278133FF32292EB34EEC806D0CBDC13D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/CGj7LtMORZik-jPukFtn0g/en-us_image_0000003600081633.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A37B7C82AB158841EFAAA50AD6E72E31900C019CAD7092C281ABC84D511D951)
 
 当元素个数较少时，可以通过逐个书写（如grid-template-columns: 100px 100px 100px）的方式进行排列指定。然而，当元素数量较多，例如一行有十列时，这种写法的可读性会变差。此时，可以使用repeat()函数来简化书写。该函数接收两个参数：第一个参数为重复的次数，第二个参数为要重复的值。例如，上述写法可以改写为grid-template-columns: repeat(3, 100px)，效果相同。在多列情况下，repeat()函数能显著提高代码的可读性和简洁性。
 
@@ -295,7 +295,7 @@ CSS中提供了grid布局，与[栅格布局](../harmonyos-guides/arkts-layout-d
 * 在md断点下，设置弹窗尺寸为360px\*378px。
 
   ```css
-  @media (600px<=width<800px) {
+  @media (600px<=width<840px) {
     .custom-dialog {
       width: 360px;
       height: 378px;
@@ -305,7 +305,7 @@ CSS中提供了grid布局，与[栅格布局](../harmonyos-guides/arkts-layout-d
 * 在lg断点下，设置弹窗尺寸为393px\*412px。
 
   ```css
-  @media (800px<=width) {
+  @media (840px<=width) {
     .custom-dialog {
       width: 393px;
       height: 412px;

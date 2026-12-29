@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-local-file-and-data-multithreaded-io
 title: 多线程操作密集型关系型数据库和文件读写
-breadcrumb: 最佳实践 > 应用框架 > 数据和文件 > 多线程操作密集型关系型数据库和文件读写
+breadcrumb: 最佳实践 > 应用框架 > 数据与文件 > 多线程操作密集型关系型数据库和文件读写
 category: best-practices
-scraped_at: 2026-12-19T07:35:24+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:346a64a71a9d1814e2013078fda48310c8f1a3cdb7eb741be43ef236c8ebbec5
+scraped_at: 2026-12-29T10:56:48+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:59f8a99beb44b7ed107e7dda9ecee25c8b49ce0c7979c75b8e351e78ee4de17e
 ---
 
 ## 概述
@@ -26,7 +26,7 @@ content_hash: sha256:346a64a71a9d1814e2013078fda48310c8f1a3cdb7eb741be43ef236c8e
 
 任务池（TaskPool）作用是为应用程序提供一个多线程的运行环境，降低整体资源的消耗、提高系统的整体性能，且开发者无需关心线程实例的生命周期。更多原理请详见[TaskPool简介](../harmonyos-guides/taskpool-introduction.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/sqQ-FtVQQtqQnJdhcsbRsA/zh-cn_image_0000002838725281.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=879E08C21628EDF9D84CEC5506EBF5FDCFAC2170701B1C22ABA02A5C5F1713D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/7v3AGYmUQgC2P3_lt8b4-Q/en-us_image_0000003600199975.png?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A65E16F80EB712462115432FBDB9C9E0C263909E1AB3E14160530A92939F26E)
 
 TaskPool在执行密集型I/O读写方面具有以下优势：
 
@@ -181,7 +181,7 @@ TaskPool在执行密集型I/O读写方面具有以下优势：
 
 共享堆（SharedHeap）是进程级别的堆空间，与虚拟机本地堆（LocalHeap）不同的是，LocalHeap只能被单个并发实例访问，而SharedHeap可以被所有线程访问。一个Sendable共享对象的跨线程行为是引用传递。因此，Sendable可能被多个并发实例引用，判断Sendable共享对象是否存活，取决于所有并发实例的对象是否存在对此Sendable共享对象的引用，更多原理请见[Sendable的实现原理](../harmonyos-guides/arkts-sendable.md#sendable的实现原理)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/1KIgsNIVR9-jjgWeuu5CsA/zh-cn_image_0000002810605358.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=68F5B56E7B3542205573F30CB0564645647A9786EA7A1170F8CF71FEFBE16A8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/_tiZ6gQsQL6patjP_cDfPA/en-us_image_0000003600081487.png?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=08E1563B61A6276C7A21D4B0B3F2F1950B94D1958E04BACC985D322719A42677)
 
 在密集型I/O处理场景中，文件读写会涉及大量数据的传输，而数据库读写则通常被封装成class进行传递，Sendable用引用代替拷贝，可以有效地降低序列化时间，从而提升性能，Sendable主要可以解决两个场景的问题：
 

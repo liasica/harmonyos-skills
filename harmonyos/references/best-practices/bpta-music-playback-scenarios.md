@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-music-play
 title: 音乐播放场景低功耗规则
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 前台任务低功耗 > 前台资源合理使用 > 音乐播放场景低功耗规则
 category: best-practices
-scraped_at: 2026-12-19T07:35:35+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:c922aa8d9ee85f11481e5fc27093814137de3545358a1c9fc936f822f2142076
+scraped_at: 2026-12-29T10:56:55+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:e1b37b364e051f301cd92ddd4afdceb3a4a4232e5429eb56d0c4bca6dd8f20f0
 ---
 
 ## 规则
@@ -117,4 +117,4 @@ hilog | grep usage
 
 执行效果示意如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/mOusrcDgRmyGBuBswk_1gA/zh-cn_image_0000002810551498.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A0951594AD1E87EA66CF7B707BE9E6912FDDA7782B6B7DD839998F5BC8F3072 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/b_4fYaFuRtuRF2jcH021Lg/en-us_image_0000003600201682.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE2F7FA1514A55762EF9F1AA6226ADEB9A417687F0CC7B0AA725B81FC131E1E7)

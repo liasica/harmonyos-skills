@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-mobi
 title: 多设备移动支付界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备移动支付界面
 category: best-practices
-scraped_at: 2026-12-19T07:35:28+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:1e8a8ee5328a087c0585733b86dbdd8d94b6d0dd42404e3768a01f9d9c6fcfd2
+scraped_at: 2026-12-29T10:56:51+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:e722d55fe97b56ea9e7669df5e371ba86929ed21fca84243000c68aaa7451b9d
 ---
 
 ## 概述
@@ -30,7 +30,7 @@ content_hash: sha256:1e8a8ee5328a087c0585733b86dbdd8d94b6d0dd42404e3768a01f9d9c6
 
 移动支付应用的UX设计可参考[移动支付类](../design-guides/mobile-payment-0000001957421613.md)多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/Rzv03ldaStSypGfUPcz4xg/zh-cn_image_0000002838651613.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6C099707818CEB3CAF50AE7FE22466ECD65FE43861AA24250FAB27200954D47)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/AicFVKLNR3Wwrnq_LJOBBQ/en-us_image_0000003600081756.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C122DD8D7E79F978D3FEBD13797523564F09214B3A5C8BE419CEBC57FD5CC1D)
 
 ## 工程管理
 
@@ -44,7 +44,7 @@ content_hash: sha256:1e8a8ee5328a087c0585733b86dbdd8d94b6d0dd42404e3768a01f9d9c6
 
 移动支付应用基于推荐的分层架构，按products、features、common三个层级组织代码工程。各层级设计如下：
 
-* products层：移动支付应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑和智能穿戴。由于电脑和智能穿戴的界面布局与其他设备差异较大，因此在products层分别创建名称为“pc”和“watch”的HAP包，作为电脑和智能穿戴的应用入口。直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板上的界面整体布局相似，部分差异可以通过“一多”的[自适应布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)进行适配，因此在products层创建名称为“default”的HAP包作为这类设备统一的应用入口。
+* products层：移动支付应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑和智能穿戴。由于电脑和智能穿戴的界面布局与其他设备差异较大，因此在products层分别创建名称为“pc”和“watch”的HAP包，作为电脑和智能穿戴的应用入口。直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板上的界面整体布局相似，部分差异可以通过“一多”的[适应性布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)进行适配，因此在products层创建名称为“default”的HAP包作为这类设备统一的应用入口。
 * features层：移动支付应用主要包含推荐页（multimobilepaymentrecommend）、扫一扫（multimobilepaymentscan）和收付款（multimobilepaymentpay）三个核心业务模块。在features层为三个业务模块分别创建对应的HAR包，供products层按需引用。各业务模块相对独立，互不依赖，便于后续工程的维护与迭代。
 * common层：为实现代码复用、减少冗余，在common层创建一个基础（multimobilepaymentbase）能力HAR包。统一封装公共常量、断点工具以及窗口管理工具等多模块共用的基础能力，便于上层模块直接调用。
 
@@ -140,7 +140,7 @@ content_hash: sha256:1e8a8ee5328a087c0585733b86dbdd8d94b6d0dd42404e3768a01f9d9c6
 
 **界面开发**
 
-推荐页借助“一多”自适应布局的拉伸能力、占比能力和响应式组件，实现不同断点下的布局效果。
+推荐页借助“一多”适应性布局的拉伸能力、占比能力和响应式组件，实现不同断点下的布局效果。
 
 具体介绍及实现方案如下表所示：
 
@@ -167,7 +167,7 @@ content_hash: sha256:1e8a8ee5328a087c0585733b86dbdd8d94b6d0dd42404e3768a01f9d9c6
 
 **界面开发**
 
-扫一扫页借助“一多”自适应布局的均分能力，实现不同断点下的布局效果。
+扫一扫页借助“一多”适应性布局的均分能力，实现不同断点下的布局效果。
 
 具体介绍及实现方案如下表所示：
 
@@ -196,7 +196,7 @@ content_hash: sha256:1e8a8ee5328a087c0585733b86dbdd8d94b6d0dd42404e3768a01f9d9c6
 
 **界面开发**
 
-收付款页借助“一多”自适应布局的拉伸能力，实现不同断点下的布局效果。
+收付款页借助“一多”适应性布局的拉伸能力，实现不同断点下的布局效果。
 
 具体介绍及实现方案如下表所示：
 
@@ -230,7 +230,7 @@ content_hash: sha256:1e8a8ee5328a087c0585733b86dbdd8d94b6d0dd42404e3768a01f9d9c6
 
 电脑端推荐页与移动端推荐页内容基本一致，差异点在于，移动端使用底部页签进行内容视图切换，电脑端使用侧边栏进行切换。按照模块，将推荐页相关内容划分为2个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/38PjjxI9QfqJcbUplEM5Kw/zh-cn_image_0000002810491708.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DE748EF6C639E2F19E1E60149916479EACF447ED3A3F461DFA227523612F260)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/jY2b8reRRdm3uuLfAdlrxQ/en-us_image_0000003600141706.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=96FF5D2F3C5DF07AF60069B5B76B7CBE95D12B6E41D8B4D058E63BB90C4EF6B3)
 
 **界面开发**
 

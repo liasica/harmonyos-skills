@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-matetv-gui
 title: 智慧屏应用开发
 breadcrumb: 最佳实践 > 多设备体验进阶 > 智慧屏 > 智慧屏应用开发
 category: best-practices
-scraped_at: 2026-12-19T07:35:29+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:6a8113cf980cdf7f61dd0d216004a31070370ca4b30875be9adfd2a8e244c158
+scraped_at: 2026-12-29T10:56:52+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:5d311378546314f72f0de15c6885ac817c2e22cae42048419cf97f9862d0f703
 ---
 
 华为智慧屏作为家居场景下的核心设备，致力于为家庭用户带来更加智慧、沉浸、无缝的娱乐体验，是HarmonyOS 1+8设备全场景一体化体验中不可或缺的部分。具有以下突出特点：
@@ -63,7 +63,7 @@ Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横�
 
 采用光标指向交互时，使用的是灵犀指向遥控器，相比传统的焦点导航遥控器，点选方式更加轻松自如。操控方式如同激光笔，可精准指向并选中目标，无需逐级切换图标，所指即所得，高效便捷、操控流畅。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ZXnesSCSRLyiyhstOzG6-Q/zh-cn_image_0000002838651093.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=6956CE99A7BD3B93141A1ED00C92415B7D1B6862BD8FEA8DB1759256BA086B6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/vxYiXZGETkK1OZDbWvfm5g/en-us_image_0000003600141794.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E2BD23D375245127D688C2AC5B36F0651CEFAE9F3A8CF36A2079C98B30D3050)
 
 以下是对灵犀指向遥控按键的说明：
 
@@ -156,7 +156,7 @@ Mate TV交互默认使用遥控器进行控制，应用可通过[按键事件](.
 
 解决方案：智慧屏上HAP包的管理策略，建议根据场景差异灵活选择，在统一性与个性化之间取得平衡，兼顾开发效率与用户体验：
 
-1. 统一HAP多端部署：对于页面结构与交互逻辑与平板高度相似的应用（如布局可通过响应式设计适配，核心功能一致），推荐使用同一HAP包，依托HarmonyOS的多设备自适应与响应式布局能力，实现跨端（如手机、平板、智慧屏）协同部署，有助于降低维护成本，提升发布与迭代效率。
+1. 统一HAP多端部署：对于页面结构与交互逻辑与平板高度相似的应用（如布局可通过响应式设计适配，核心功能一致），推荐使用同一HAP包，依托HarmonyOS的多设备适应性与响应式布局能力，实现跨端（如手机、平板、智慧屏）协同部署，有助于降低维护成本，提升发布与迭代效率。
 2. 独立HAP精准适配：若智慧屏与其他设备在页面设计、功能形态上存在显著差异（如移动端为多元素交互界面，智慧屏则以图文展示为主，且功能范围不同），应创建独立HAP包，分别构建面向phone/tablet与tv等设备的模块化组件，实现设备专属的UX设计、资源优化与体验定制。
 
 更多详情可参见[分层架构设计](bpta-layered-architecture-design.md)的产品定制层相关内容。

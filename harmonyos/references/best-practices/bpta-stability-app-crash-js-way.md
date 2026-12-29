@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-app-crash-js-way
 title: JS Crash类问题分析方法
-breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 应用崩溃类问题分析 > JS Crash类问题分析方法
+breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 应用崩溃问题分析 > JS Crash类问题分析方法
 category: best-practices
-scraped_at: 2026-12-16T17:15:28+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:e7551f25d2e7e6d4f9e32011973dd68a1c9c62f4c26a2d56235f2d5333a497dc
+scraped_at: 2026-12-29T10:56:59+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:44503ec42083233c0584524b67a102ed9434d0ca2e60dbb54a987e18616054c5
 ---
 
 当未处理的JS异常导致应用意外退出时，应用会在抛出未处理的异常时崩溃并且会生成对应的JS Crash崩溃日志文件。开发者可通过错误日志查看引起崩溃的代码位置及分析应用崩溃的原因，可参看[日志规格](../harmonyos-guides/jscrash-guidelines.md#日志规格)。
@@ -20,7 +20,7 @@ content_hash: sha256:e7551f25d2e7e6d4f9e32011973dd68a1c9c62f4c26a2d56235f2d5333a
 
 分析JS Crash问题通过异常场景，结合错误信息和调用栈定位源码，从而得出基本的分析结论。调用栈的分析有以下几种情况：
 
-**StackTrace 场景分类**
+**StackTrace场景分类**
 
 JS Crash故障日志中的StackTrace字段存放了JS Crash异常的调用栈信息，StackTrace的显示分为以下几种场景。
 
@@ -46,7 +46,7 @@ JS Crash故障日志中的StackTrace字段存放了JS Crash异常的调用栈信
    Error name:Error
    Error message:JSERROR
    Stacktrace:
-       at anonymous entry (entry/src/main/ets/pages/Index.ets:18:11) //在DevEco Studio可直接点跳转到对应源码
+       at anonymous entry (entry/src/main/ets/pages/Index.ets:18:11) // Click to jump to the corresponding source code in DevEco Studio
    ```
 2. 异常代码调用栈包含Cannot get SourceMap info, dump raw stack，表示SourceMap转换失败，仅展示ets栈对应编译产物的代码行号，需要通过SourceMap还原对应错误代码行。如下样例所示。
 

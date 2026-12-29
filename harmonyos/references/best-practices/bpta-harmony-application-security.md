@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-harmony-ap
 title: 应用安全编码实践
 breadcrumb: 最佳实践 > 应用安全 > 应用安全编码实践
 category: best-practices
-scraped_at: 2026-12-16T17:15:21+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:46d7826806bfd75a5cfb065acb3364a75c3914cd5b9c812d36518622cb7f1501
+scraped_at: 2026-12-29T10:56:53+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:5165e3f60b12a0d0884470770dfe577730296980bbe5a88ee58bc1de3f55c20b
 ---
 
 ## 概述
@@ -448,7 +448,7 @@ struct WebComponent {
               hilog.error(0x0000, 'privacy', `ErrorCode: ${error.code},  Message: ${error.message}`);
             })
           if (e) {
-            hilog.info(0x0000, 'privacy', 'url: ', e.url);
+            hilog.info(0x0000, 'privacy', 'url: %{public}s', e.url);
           }
         })
     }
@@ -510,7 +510,7 @@ struct WebComponent {
               hilog.error(0x0000, 'privacy', `ErrorCode: ${error.code},  Message: ${error.message}`);
             })
           if (e) {
-            hilog.info(0x0000, 'privacy', 'url: ', e.url);
+            hilog.info(0x0000, 'privacy', 'url: %{public}s', e.url);
           }
         })
     }
@@ -544,7 +544,7 @@ struct WebComponent {
               hilog.error(0x0000, 'privacy', `ErrorCode: ${error.code},  Message: ${error.message}`);
             })
           if (e) {
-            hilog.info(0x0000, 'privacy', 'url: ', e.url);
+            hilog.info(0x0000, 'privacy', 'url: %{public}s', e.url);
           }
         })
     }

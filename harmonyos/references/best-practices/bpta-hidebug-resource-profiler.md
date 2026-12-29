@@ -3,10 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-hidebug-re
 title: HiDebug资源采集API使用指导
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 运行态稳定性检测 > 资源泄漏类问题检测方法 > HiDebug资源采集API使用指导
 category: best-practices
-scraped_at: 2026-12-16T17:15:26+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:be05a6830f056ee2490379b7f9be1bcf6e35e259c80d87b93b34cbe8db3feb62
+scraped_at: 2026-12-29T10:56:57+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:aaf0aeafd3947eb096915800e5acddc4b97fb33101ef9119d22c06f711ebff23
 ---
+
+**说明** 
+
+本文章依赖的Performance Analysis Kit中应用灰度采集相关能力仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
 
 ## 概述
 
@@ -16,11 +20,11 @@ content_hash: sha256:be05a6830f056ee2490379b7f9be1bcf6e35e259c80d87b93b34cbe8db3
 
 本文将介绍以下内容：
 
-* [HiDebug资源采集简介](bpta-hidebug-resource-profiler.md#section43374231367)
-* [采集规格约束](bpta-hidebug-resource-profiler.md#section32475212189)
-* [资源泄漏检测流程](bpta-hidebug-resource-profiler.md#section18537165412420)
-* [场景案例](bpta-hidebug-resource-profiler.md#section6823191110112)
-* [阈值参考](bpta-hidebug-resource-profiler.md#section15277740135518)
+* [HiDebug资源采集简介](bpta-hidebug-resource-profiler.md#hidebug资源采集简介)
+* [采集规格约束](bpta-hidebug-resource-profiler.md#采集规格约束)
+* [资源泄漏检测流程](bpta-hidebug-resource-profiler.md#资源泄漏检测流程)
+* [场景案例](bpta-hidebug-resource-profiler.md#场景案例)
+* [阈值参考](bpta-hidebug-resource-profiler.md#阈值参考)
 
 ## HiDebug资源采集简介
 
@@ -28,7 +32,7 @@ content_hash: sha256:be05a6830f056ee2490379b7f9be1bcf6e35e259c80d87b93b34cbe8db3
 
 注意
 
-受[采集规格约束](bpta-hidebug-resource-profiler.md#section32475212189)限制，本API不保证采集请求一定成功。调用本API会对当前应用进程及整机性能功耗产生影响，包括但不限于CPU、内存占用升高，丢帧卡顿、发热。集成时必须谨慎评估性能功耗开销，建立严格的条件触发策略（如仅在特定灰度范围内、应用资源超基线阈值时触发，并配置合理的采集参数以兼顾性能功耗平衡）后再决策是否开启。严禁在生产环境下盲目或高频次触发。
+受[采集规格约束](bpta-hidebug-resource-profiler.md#采集规格约束)限制，本API不保证采集请求一定成功。调用本API会对当前应用进程及整机性能功耗产生影响，包括但不限于CPU、内存占用升高，丢帧卡顿、发热。集成时必须谨慎评估性能功耗开销，建立严格的条件触发策略（如仅在特定灰度范围内、应用资源超基线阈值时触发，并配置合理的采集参数以兼顾性能功耗平衡）后再决策是否开启。严禁在生产环境下盲目或高频次触发。
 
 开发者可将生成的.htrace文件导入DevEco Studio中Profiler工具进行关联分析，按调用栈分组统计，频率最高的调用栈即为泄漏嫌疑点，从而加速定位泄漏代码位置，降低定界定位成本。
 
@@ -110,7 +114,7 @@ OH\_HiDebug\_StartProfiler()支持以下资源类型：
 4. 采集结束（调用OH\_HiDebug\_StopProfiler()或maxDuration到期自动停止）后，系统生成.htrace文件并通过回调返回其沙箱路径。
 5. 将.htrace文件修改后缀为.txt后可导入DevEco Studio中Profiler工具，按调用栈分组分析，定位泄漏点。 说明
    * 系统提供三种触发采集的机制，开发者可任选其一。同一时刻仅支持单路采集，各路径间互斥。
-   * 推荐阈值可参考：[阈值参考](bpta-hidebug-resource-profiler.md#section15277740135518)。
+   * 推荐阈值可参考：[阈值参考](bpta-hidebug-resource-profiler.md#阈值参考)。
    * DevEco Studio中Profiler工具按调用栈分组分析方法参考：[内存分析介绍](../harmonyos-guides/ide-insight-session-allocations-memory.md)。
 
 ## 场景案例

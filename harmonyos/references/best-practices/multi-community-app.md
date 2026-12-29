@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-community
 title: 多设备社区评论界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备社区评论界面
 category: best-practices
-scraped_at: 2026-12-19T07:35:28+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:f5f59abbadc66a7ff5af3371f0cf4340e062fae427848235c5a97107432faad1
+scraped_at: 2026-12-29T10:56:51+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:fbbb5d301662e037af5f50cb27b4c76c59aa5e549ed00e2812ac258ce53acc88
 ---
 
 ## 概述
@@ -26,7 +26,7 @@ content_hash: sha256:f5f59abbadc66a7ff5af3371f0cf4340e062fae427848235c5a97107432
 
 应用的UX设计可参考[社交通讯类](../design-guides/responsive-design-examples2-0000001793536901.md)的多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/-xkxOSKzTeqOoZ63ZR3RwQ/zh-cn_image_0000002810491740.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=6739DA9B8F10B8C594CA9E87B5E4F78AFEDC13767AF3DFD853BCD67D76ED47DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/nCF4uVCpQ62zpcevbuVxmA/en-us_image_0000003600201235.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=052834A0A50AA3E5EB9EB6F3DD79886B78936E3EEEFCA223163B614F95D89683)
 
 ## 工程管理
 
@@ -40,7 +40,7 @@ content_hash: sha256:f5f59abbadc66a7ff5af3371f0cf4340e062fae427848235c5a97107432
 
 多设备社区评论应用采用推荐的分层架构，将代码工程按products、features、common三个层级组织。各层级设计如下：
 
-* products层：多设备社区应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为“pc”的HAP包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备上的界面布局整体相似，部分差异可以通过“一多”的[自适应布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)进行适配，为此创建名为“default”的HAP包作为这些设备的应用入口。
+* products层：多设备社区应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为“pc”的HAP包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备上的界面布局整体相似，部分差异可以通过“一多”的[适应性布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)进行适配，为此创建名为“default”的HAP包作为这些设备的应用入口。
 * features层：包含两个核心业务模块——社交模块（socialcommunity）和内容模块（contentcommunity）以及公共业务组件模块（commoncommunityui）。为各模块分别创建对应HAR包，供products层按需引用。各模块相对独立，互不依赖，便于后续维护与迭代。
 * common层：为实现代码复用并减少冗余，集中存放公共常量、日志工具类及窗口管理工具等基础能力，供其他模块统一调用。
 
@@ -162,7 +162,7 @@ content_hash: sha256:f5f59abbadc66a7ff5af3371f0cf4340e062fae427848235c5a97107432
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 顶部标题栏 | 使用响应式组件[NavDestination](../harmonyos-references/ts-basic-components-navdestination.md)设置[title](../harmonyos-references/ts-basic-components-navdestination.md#title)属性实现。在不同的设备宽度下组件自适应占满一屏。 |
+| 1 | 顶部标题栏 | 使用响应式组件[NavDestination](../harmonyos-references/ts-basic-components-navdestination.md)设置[title](../harmonyos-references/ts-basic-components-navdestination.md#title)属性实现。在不同的设备宽度下组件适应占满一屏。 |
 | 2 | 社交内容区+图片展示区 | 常用基础组件+使用嵌套网格容器[Grid](../harmonyos-references/ts-container-grid.md)实现。通过设置[columnsTemplate](../harmonyos-references/ts-container-waterflow.md#columnstemplate22)布局列数，以实现在不同设备上展示不同列数。 |
 | 3 | 社交评论区 | 使用可滚动的容器组件[Scroll](../harmonyos-references/ts-container-scroll.md)实现。 |
 | 4 | 底部互动栏 | 使用响应式组件[HdsTabs (底部页签)](../harmonyos-references/ui-design-hdstabs.md)实现。通过[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性设置页签悬浮样式。 |
@@ -181,7 +181,7 @@ content_hash: sha256:f5f59abbadc66a7ff5af3371f0cf4340e062fae427848235c5a97107432
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 图片展示页 | 图片自适应并占据整个页面展示。 |
+| 1 | 图片展示页 | 图片适应并占据整个页面展示。 |
 
 ## 电脑端页面
 
@@ -191,7 +191,7 @@ content_hash: sha256:f5f59abbadc66a7ff5af3371f0cf4340e062fae427848235c5a97107432
 
 社区评论应用首页作为业务入口，关注页相关内容划分为4个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/THmxvvpCSC6PqCXPxNJcFw/zh-cn_image_0000002810651738.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D36F2E96B7EA100278AC6E5F030A7208C165E0174B9C94845862FF76512D803)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/TTxsu8XfSp6OW4YzQEHUaw/en-us_image_0000003600081751.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=D71A70EF08026EB738FC4B19C0860E673317A72EDE38341516969A47A3288AF8)
 
 **界面开发**
 
@@ -208,7 +208,7 @@ content_hash: sha256:f5f59abbadc66a7ff5af3371f0cf4340e062fae427848235c5a97107432
 
 热点页用于展示当前实时热点内容。根据功能设计，热点页相关内容划分为3个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/JozsZ0NwSKy5lZ8yH0u8Yg/zh-cn_image_0000002838651657.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=82F5F7456989CAB2214647D89362F8C7115C6A6F13A6C5DB9387BD252A3E6859)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/WNtB-AFUSfyoUF4MDa9nQw/en-us_image_0000003600141698.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6E44A6A238EB6E3CF5F671092A8740ACC30CD985BBBF41AEEFE89FA64028B9D)
 
 **界面开发**
 
@@ -224,7 +224,7 @@ content_hash: sha256:f5f59abbadc66a7ff5af3371f0cf4340e062fae427848235c5a97107432
 
 根据功能设计，社交详情页相关内容划分为5个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/PSuekOc8T7OaA_ywmWthcw/zh-cn_image_0000002838771679.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A3F3AF27F030036BDEFA6833D5359D8D1EBDAFE93386130DFD4D486099D0A9D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/v3eA0ZtjR9OVX8L4wzAD6g/en-us_image_0000003600201240.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=28DB7A108A09CA5FE9AC315EE59047B3E7224DC34EC9439E2E0804298019E30F)
 
 **界面开发**
 
@@ -242,7 +242,7 @@ content_hash: sha256:f5f59abbadc66a7ff5af3371f0cf4340e062fae427848235c5a97107432
 
 图片详情页相关内容划分为1个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/aSSLDZmuTQyaN8x1Elp6gg/zh-cn_image_0000002810491748.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=471B1017E8558191DF4EB30B5EF6741B7A2735BA5238983E5DB2A6372DF418D7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/9WIABFzfSVO7XPe4V7NA2w/en-us_image_0000003600081752.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D9309B25C70C2DF599ABF5B7761DB7308AF05794A704CD89D369DECE0ED1CC5)
 
 **界面开发**
 

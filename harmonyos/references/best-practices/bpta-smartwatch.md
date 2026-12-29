@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smartwatch
 title: 智能穿戴应用开发
 breadcrumb: 最佳实践 > 多设备体验进阶 > 穿戴 > 智能穿戴应用开发
 category: best-practices
-scraped_at: 2026-12-19T07:35:29+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:ee41393c31bd715766c8456a724d97240dd3177d1ab5bab6ee6e499d680b8d5a
+scraped_at: 2026-12-29T10:56:52+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:11c3a6bc56f4756adced7242007672c68e417c3f2154e9fab68aae491f70135d
 ---
 
 智能穿戴是一种腕部可穿戴设备，提供沟通功能和与移动设备的数据交互功能，包括成人智能表和儿童智能表。智能穿戴设备具有以下显著特点：
@@ -128,7 +128,7 @@ content_hash: sha256:ee41393c31bd715766c8456a724d97240dd3177d1ab5bab6ee6e499d680
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/fGwQ05QMTp2-FaXFwhbR3A/zh-cn_image_0000002838651099.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=78F6AC5C8B186F04C5D9F1193947C242040101FF1F29ABF132AA735D1912E31E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/NM4w9h_BTN2oHfBBlhSI7A/en-us_image_0000003600201332.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B9437D0D627C55F8AAC0F39BE622C62E644ED680A47E51D940C1590E50B1404)
 
 * 滑动切焦：切换当前焦点，以确认下一步操作，通过将拇指沿食指第二关节向指尖快速滑动两下切换焦点，后续再进行确认操作，可以用于切换到取消按钮，或切换到播放下一首按钮上，用于取消消息、切换歌曲等操作场景。
 
@@ -148,7 +148,7 @@ content_hash: sha256:ee41393c31bd715766c8456a724d97240dd3177d1ab5bab6ee6e499d680
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/-qgS9f-EQJK_PX6mHZpi4A/zh-cn_image_0000002838771109.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFF9ED08752BD2E82264B6ED1FA583E65E8AB36CF0F65F4B32AC198CE4774A40)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/wlOiKCVYRL-vqtSuPvI18g/en-us_image_0000003600081844.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=A809553600ABDBA35F92879945682430E16506BE6944ADFE30DC970E0ADD50B7)
 
 智慧手势交互的前提是组件获焦。首先使用[activate()](../harmonyos-references/arkts-apis-uicontext-focuscontroller.md#activate14)激活当前界面的焦点激活态。
 
@@ -179,7 +179,7 @@ aboutToDisappear(): void {
 
   1. 默认启用深色主题模式降低显示能耗。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/XarYLFesTj62rE78squgVg/zh-cn_image_0000002810651180.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B93FC5A00774715428AE99E1C34E90020AB94BE130EFF46CD8A7F2ACA8BFF64)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/GUFvdQXUTCu4basb8SMc6g/en-us_image_0000003600141791.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5C6DB27F8503C3471CF1CEB3CC037F5789DB18304BE2562D4404D3CED32091F)
   2. 仅允许视频、游戏、导航等必要场景保持屏幕常亮。
 * 后台应用管理
 
@@ -514,7 +514,7 @@ aboutToDisappear(): void {
 
 问题描述：不知道智能穿戴设备需要完成哪些工程配置，成人智能表和儿童智能表的工程配置有哪些不同。
 
-解决方案：开发在智能穿戴设备上的应用，需要在module.json5配置文件的module字段中，为deviceTypes字段设置wearable类型。更多详情可参考[deviceTypes标签](../lite-wearable-guides/module-structure.md#devicetype标签)。若当前已有适配轻量级智能表的工程，需要迁移适配成人智能表设备，可以参考[FA工程迁移](bpta-smartwatch.md#fa工程迁移)。
+解决方案：开发在智能穿戴设备上的应用，需要在module.json5配置文件的module字段中，为deviceTypes字段设置wearable类型。更多详情可参考[deviceTypes标签](../lite-wearable-guides/module-structure.md#devicetype标签)。若当前已有适配轻量级智能表的工程，需要迁移适配成人智能表设备，可以参考[智能穿戴应用兼容轻量级智能穿戴应用](bpta-smartwatch.md#智能穿戴应用兼容轻量级智能穿戴应用)。
 
 成人智能表应用完成以上配置即可，儿童智能表应用需要额外添加儿童智能表分发策略配置，DevEco Studio需更新至6.1.0 Release及以上，具体步骤如下：
 
@@ -591,14 +591,14 @@ aboutToDisappear(): void {
 
 1. 手表应用在发布时，仅可选择“手表”设备，无法对智能穿戴与轻量级智能穿戴做区分。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/hXLCMhKpQMSUILa1gfC1Gw/zh-cn_image_0000002810491178.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EAFE23160B1F2CD7B7E87419D7B2827FA9C48E680A5C3DB48FC16872C3FA28B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/f7NwBqe4SDKXhPLkGkE1lA/en-us_image_0000003600201333.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=528B883DF91FC52C4251C3B11F4F71D088C35F8EBD04F037A57395FE17E6064D)
 2. 应用涉及两种穿戴设备时，应用发布是否需要上传两个对应的发布包。
 
 解决方案：
 
 1. 点击确认后跳转至发布页，可在发布页具体选择设备类型。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ADEW7PNYSk2G0-Ym9Tr00g/zh-cn_image_0000002838651101.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A8EC04A6A595F8945C3E5DDEE138555F3FBDDA9A728A428B738086EAAEC3D3C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/P4uTbAjMQVe2ArIN5M3mpg/en-us_image_0000003600081845.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0AE6089DD3FC16D48B44A3F7789A2791E144A91E32B6FEA19FB29B87D4CB639)
 2. 智能穿戴支持ArkTS与JS，轻量级智能穿戴仅支持JS，若应用发布包支持在智能穿戴与轻量级智能穿戴上运行，则无需对应用发布包做区分，若应用发布包仅支持某一种穿戴设备，则需要分别为智能穿戴设备与轻量级智能穿戴设备创建AppID，并上传其对应的发布包。
 3. APP创建流程可参考[创建HarmonyOS应用](../app/agc-help-create-app-0000002247955506.md)。
 
@@ -639,7 +639,7 @@ try {
 }
 ```
 
-**迁移FA工程后，无法与手机侧通信**
+**完成智能穿戴应用兼容轻量级智能穿戴应用后，无法与手机侧通信**
 
 问题描述：完成项目迁移后，原项目有与手机侧通信交互的功能，但是新项目该功能无法使用。
 
@@ -682,73 +682,17 @@ try {
 
    儿童智能表应用开发完成后，提交应用时选择智能手表选项，儿童智能表应用在智能手表选项下。发布应用的通用配置和流程可参考[发布HarmonyOS应用](../app/agc-help-release-app-0000002271695230.md)。在提交时，忽略以下弹窗，点击确认或关闭按钮以继续下一步操作：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/XDYRLHltSQuSSSf3-YTXkA/zh-cn_image_0000002838771111.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8752E8465B6AFE8B2261DD6703B2D31B45BC5BEB41B294382C34BB31061A4D7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/OLjDCCz_RMmwd0bv3t7_qQ/en-us_image_0000003600141792.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=10B68A56CB6EAFB58F49F30863DF72723C58C356855A0A092ADBAFD795858D51)
 4. 选择应用分类标签。
 
    **应用分类**：根据应用特性选择相关分类（如音乐、休闲娱乐、儿童等），“应用/儿童”为非必选项。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ypK7TpprQSqabLkB_i8CPg/zh-cn_image_0000002810651182.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=56734F5D3C7845135A9DDA6C9DE6AB66DF392C9EC6594A45EB32DB33078610F6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/fYoscecqTYio2vXe2eIigQ/en-us_image_0000003600201334.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=5382B47DAB27673AE624432F94490F3D0DA330F83E11793EADC7C836A7257B2E)
 
    **应用标签**：至少选择一个标签作为应用主标签，同时可以再选择一个或多个其它标签作为补充（非必须）。根据应用特性选择标签，“儿童”为非必选项。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/8UQe93i7TSqWeU8r16Ln0Q/zh-cn_image_0000002810491180.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=257F66A0E6EBE2943360C28A825653C72120426256941464B587AD99980F6821)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/QpPcfFt-TtWQ4rxXpH0FxQ/en-us_image_0000003600081846.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC7EA659021C40AC32EAEB723B344D82314FF230DEAD97856643D215656DFB5C)
 
-## FA工程迁移
+## 智能穿戴应用兼容轻量级智能穿戴应用
 
-智能穿戴设备兼容FA（Feature Ability）模型，本章节介绍了如何将使用JS构建的[轻量级智能穿戴应用开发](bpta-lite-wearable-guide.md)项目迁移到智能穿戴设备上继续使用，实现功能的延续与适配。
-
-以[轻量级智能穿戴应用开发](https://gitcode.com/harmonyos_samples/BestPracticeSnippets/tree/master/LiteWearable)为例，按照如下步骤，可以将使用JS构建的项目迁移到智能穿戴设备上：
-
-1. 使用DevEco Studio创建项目。
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Gzy-tiFhSWyHuUbtbRyE9Q/zh-cn_image_0000002838651103.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=E88BC5B97A271E9A94E9B5B248E8E5CEE1796BA38E999DF8D081EECAAB3F6975)
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/2dJijpv4Q72ts8Ioo4oj3Q/zh-cn_image_0000002838771113.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=498C9261EC131530A5FA853A340AE5D29D7BD7C80933EA62F0E65676C74D1953)
-
-   工程名目录右键选择“New”->“Module”创建模块。
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/8qHyvUBQQVCgz3HAIGdbGA/zh-cn_image_0000002810651184.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=583719C766C6A6641F986F291C2796004E4563F37037960F79B354AC960B1F9E)
-
-   选择“Empty Ability”，点击“Next”进入下一步。
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ViWZy5GhRUmJMKtsSrd6tQ/zh-cn_image_0000002810491182.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=579623C390AF824A88D4AC1D18BF02E34583EB29A3ABB526A94C10695D74A2C5)
-
-   默认配置无需修改，点击“Next”进入下一步。
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/PjOkoOAzSYObk9NqYNGm6w/zh-cn_image_0000002838651105.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC24B472F9461B49EB56C9D5A903305F60D33FE1601A2DE76370C1E9B678B65B)
-
-   为了兼容智能穿戴，需要修改Ability name为“HiWearMainAbility”。点击“Finish”完成智能穿戴兼容模块创建。
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/JaLdDH53StGxZII8NpYDWA/zh-cn_image_0000002838771115.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=2039602C9A1167D0C92BD4E23B092FC8EF11AD6CE20843B6806CF22657BEA907)
-
-   删除工程默认创建的entry模块，此时实现轻量级智能穿戴项目迁移的基础框架创建完成。
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/4bd6u734SGKcgofksnuMwQ/zh-cn_image_0000002810651186.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=56F98225FFDC48090CA8D109DCDA8DB26084048A7FF932C0770173E24079EAD0)
-2. 将原轻量级智能穿戴项目/entry/src/main/js目录下的代码文件及资源文件按对应位置迁移至新工程。
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/7RpPQvFnTs6LxWnuFCroDw/zh-cn_image_0000002810491184.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=56F33FDF8CC93F09728B0CB6C81D4D76878522E6487D1461111517640B6B5609)
-3. 修改适配智能穿戴所需的配置文件。
-
-   文件迁移后需要修改config.json。修改资源文件的引用；pages目录下如果有新页面文件需添加至config.json；修改页面设计基线宽度为466。
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/-5usdN_lSzSDUsoHlGs0nA/zh-cn_image_0000002838651107.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=95032DE1863EEAC8BA054941C5C9501BAAAE3BDAA7E849799774AC697DC10DA1)
-
-   config.json文件中补充所需的权限。如果原项目中使用了震动功能，需添加震动权限。
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/qzVIkkSfTwSwkyiFmmfAGg/zh-cn_image_0000002838771117.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1755CD38CE5AF1E7F7643A87D11E09611CD59C362AEDE87D6648B615D075C73)
-4. 代码适配。由于轻量级智能穿戴和智能穿戴的同步/异步机制不同，因此在迁移时，需要对相关接口进行修改。以Huks接口为例，说明如何进行这些修改。
-
-   ```typescript
-   huks.generateKeyItem(alias, options, callback);
-   ```
-
-   在轻量级智能穿戴设备上，回调将同步执行。但在智能穿戴设备上是异步的，因此需要更改书写样式增加await，保证代码同轻量级智能穿戴设备一样同步执行。
-
-   ```typescript
-   try {
-     const data = await huks.generateKeyItem(alias, options);
-     // Result of successful processing.
-   } catch (error) {
-     // Capture and handle exceptions.
-   }
-   ```
+智能穿戴设备兼容FA（Feature Ability）模型，支持将基于JS开发的轻量级智能穿戴应用迁移到智能穿戴设备上继续运行，实现功能延续与适配。具体迁移方案请参考[轻量级智能穿戴应用分发至智能穿戴](../lite-wearable-guides/lite-wearable-bpta-guide.md#section241685211437)。

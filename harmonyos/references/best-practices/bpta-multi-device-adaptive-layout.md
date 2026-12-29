@@ -1,26 +1,26 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout
-title: 自适应布局
-breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 界面元素自适应变化 > 自适应布局
+title: 适应性布局
+breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 界面元素适应性变化 > 适应性布局
 category: best-practices
-scraped_at: 2026-12-19T07:35:26+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:43a5758389d53e22814b66da1c03d47b8a1aa08562a7c3d5fe9f409d4b528ffa
+scraped_at: 2026-12-29T10:56:50+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:a28517d37b2652bd50143a9f2a6195314a255beb559e96b81f5eaa5c616311b0
 ---
 
-针对常见的开发场景，方舟开发框架提炼了七种自适应布局能力，这些布局可以独立使用，也可多种布局叠加使用。
+针对常见的开发场景，方舟开发框架提炼了七种适应性布局能力，这些布局可以独立使用，也可多种布局叠加使用。
 
-| 自适应布局类别 | 自适应布局能力 | 使用场景 | 实现方式 |
+| 适应性布局类别 | 适应性布局能力 | 使用场景 | 实现方式 |
 | --- | --- | --- | --- |
-| 自适应拉伸 | [拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力) | 容器组件尺寸发生变化时，增加或减小的空间**全部分配**给容器组件内**指定区域**。 | [Flex布局](../harmonyos-references/ts-universal-attributes-flex-layout.md)的flexGrow和flexShrink属性 |
+| 适应性拉伸 | [拉伸能力](bpta-multi-device-adaptive-layout.md#拉伸能力) | 容器组件尺寸发生变化时，增加或减小的空间**全部分配**给容器组件内**指定区域**。 | [Flex布局](../harmonyos-references/ts-universal-attributes-flex-layout.md)的flexGrow和flexShrink属性 |
 |  | [均分能力](bpta-multi-device-adaptive-layout.md#均分能力) | 容器组件尺寸发生变化时，增加或减小的空间**均匀分配**给容器组件内**所有空白区域**。 | [Row](../harmonyos-references/ts-container-row.md)、[Column](../harmonyos-references/ts-container-column.md)或[Flex](../harmonyos-references/ts-container-flex.md)的justifyContent属性设置为FlexAlign.SpaceEvenly |
-| 自适应缩放 | [占比能力](bpta-multi-device-adaptive-layout.md#占比能力) | 子组件的宽或高**按照预设的比例**，随容器组件发生变化。 | 基于通用属性的两种实现方式：  - 将子组件的宽高设置为父组件宽高的百分比  - layoutWeight属性 |
+| 适应性缩放 | [占比能力](bpta-multi-device-adaptive-layout.md#占比能力) | 子组件的宽或高**按照预设的比例**，随容器组件发生变化。 | 基于通用属性的两种实现方式：  - 将子组件的宽高设置为父组件宽高的百分比  - layoutWeight属性 |
 |  | [缩放能力](bpta-multi-device-adaptive-layout.md#缩放能力) | 子组件的宽高**按照预设的比例**，随容器组件发生变化，且变化过程中子组件的**宽高比不变**。 | [布局约束](../harmonyos-references/ts-universal-attributes-layout-constraints.md)的aspectRatio属性 |
-| 自适应延伸 | [延伸能力](bpta-multi-device-adaptive-layout.md#延伸能力) | 容器组件内的子组件，按照其**在列表中的先后顺序**，随容器组件尺寸变化显示或隐藏。 | 基于容器组件的两种实现方式：  - 通过[List](../harmonyos-references/ts-container-list.md)实现  - 通过[Scroll](../harmonyos-references/ts-container-scroll.md)配合[Row](../harmonyos-references/ts-container-row.md)或[Column](../harmonyos-references/ts-container-column.md)实现 |
+| 适应性延伸 | [延伸能力](bpta-multi-device-adaptive-layout.md#延伸能力) | 容器组件内的子组件，按照其**在列表中的先后顺序**，随容器组件尺寸变化显示或隐藏。 | 基于容器组件的两种实现方式：  - 通过[List](../harmonyos-references/ts-container-list.md)实现  - 通过[Scroll](../harmonyos-references/ts-container-scroll.md)配合[Row](../harmonyos-references/ts-container-row.md)或[Column](../harmonyos-references/ts-container-column.md)实现 |
 |  | [隐藏能力](bpta-multi-device-adaptive-layout.md#隐藏能力) | 容器组件内的子组件，按照其**预设的显示优先级**，随容器组件尺寸变化显示或隐藏。**相同显示优先级的子组件同时显示或隐藏**。 | [布局约束](../harmonyos-references/ts-universal-attributes-layout-constraints.md)的displayPriority属性 |
-| 自适应折行 | [折行能力](bpta-multi-device-adaptive-layout.md#折行能力) | 容器组件尺寸发生变化时，如果布局方向尺寸不足以显示完整内容，**自动换行**。 | [Flex](../harmonyos-references/ts-container-flex.md)组件的wrap属性设置为FlexWrap.Wrap |
+| 适应性折行 | [折行能力](bpta-multi-device-adaptive-layout.md#折行能力) | 容器组件尺寸发生变化时，如果布局方向尺寸不足以显示完整内容，**自动换行**。 | [Flex](../harmonyos-references/ts-container-flex.md)组件的wrap属性设置为FlexWrap.Wrap |
 
-下面我们依次介绍这几种自适应布局能力。
+下面我们依次介绍这几种适应性布局能力。
 
 ## 拉伸能力
 
@@ -54,7 +54,7 @@ content_hash: sha256:43a5758389d53e22814b66da1c03d47b8a1aa08562a7c3d5fe9f409d4b5
 * 当父容器的尺寸大于600vp时，父容器中多余的空间全部分配给中间内容区。
 * 当父容器的尺寸小于600vp时，左右两侧的留白区按照“1:1”的比例收缩（即平均分配父容器的不足空间）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/EHkhIX-fTL--sU7j7pYSYg/zh-cn_image_0000002838651591.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB5E0D3951DF43A241C75A6305B9E96973F79EDC4B7CD8E3D5365B54AF525E0D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/B1ta_tBKQGGHG_JzPLO9Rw/en-us_image_0000003600141572.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AED47F73F438C041837DFB6E351ECED735BC9C9A1AD2988D1CBC2AC92E8312D)
 
 ```typescript
 @Entry
@@ -115,7 +115,7 @@ struct FlexibleCapability1 {
 
 文字和开关的尺寸固定，仅有中间空白区域（Blank组件）随父容器尺寸变化而伸缩。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/WdROfP1SSGK99yMV1y8JsA/zh-cn_image_0000002838771613.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=A575BC96B444DE72D2FBCE0DE23CD4419303E65E73CE5B9C622995EE56B5CEF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Hf8fVsUOT0eBDjcG9w9MpQ/en-us_image_0000003600201114.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=6639ACE56510476563B0A33448F91DED80091F586AA77F2AFA2A42353210DCB9)
 
 ```typescript
 @Entry
@@ -182,7 +182,7 @@ struct FlexibleCapability2 {
 
 父容器尺寸变化过程中，图标及文字的尺寸不变，图标间的间距及图标离左右边缘的距离同时均等改变。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/9Dk_44FDS1G4hzjLLBG6NQ/zh-cn_image_0000002810491682.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=38960532FB098B6998703E0E183956BFB16C3B5F83D0BB5CCDD19944905D142E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/eO_uppxMS6-QPJADelnBLQ/en-us_image_0000003600081626.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=B55EEB052666C76DE439F3D8FBEA1C01B718B7629731E2A8A4E0655B47C1B962)
 
 ```typescript
 @Entry
@@ -285,7 +285,7 @@ layoutWeight存在使用限制，所以实际使用过程中大多通过将子�
 
 将三个按钮的.layoutWeight(1)分别替换为.width('33%')、.width('34%')、.width('33%')，也可以实现与当前同样的显示效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/PQuOVZ9hQsi2oNGISES7Uw/zh-cn_image_0000002810651674.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=52E74F523A68614D38951ABF883EF7FEF4ECF3F4C86A5A64CA811DD296EFD14D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/nN7NzsKqQxeOeDlDzQ0AmQ/en-us_image_0000003600141573.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BDC98B39738B132295C58000F636FDAF941F954363789F3D212FC4D5A9B8A21)
 
 ```typescript
 @Entry
@@ -296,7 +296,7 @@ struct ProportionCapability {
   // Bottom slider - adjust container size through slider drag interaction.
   @Builder
   slider() {
-    Slider({ value: 100, min: 25, max: 50 })
+    Slider({ value: 50, min: 25, max: 50 })
       .blockColor(Color.White)
       .width('60%')
       .height(50)
@@ -358,7 +358,7 @@ struct ProportionCapability {
 
 缩放能力是指子组件的宽高按照预设的比例，随容器组件发生变化，且变化过程中子组件的宽高比不变。
 
-缩放能力通过使用百分比布局配合**固定宽高比**（aspectRatio属性）实现当容器尺寸发生变化时，内容自适应调整。
+缩放能力通过使用百分比布局配合**固定宽高比**（aspectRatio属性）实现当容器尺寸发生变化时，内容适应性调整。
 
 可以访问[布局约束](../harmonyos-references/ts-universal-attributes-layout-constraints.md)，了解aspectRatio属性的详细信息。
 
@@ -370,7 +370,7 @@ struct ProportionCapability {
 
 为方便查看效果，示例中特意给Column组件加了边框。可以看到Column组件随着其Flex父组件尺寸变化而缩放的过程中，始终保持预设的宽高比，其中的图片也始终正常显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/2MpqwE2dTAm7eeqxguL3Dw/zh-cn_image_0000002838651593.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=55EFAC2A2D1325D1435CFE9752BBFCC122FFB39757ECD5245C1DFAD61FAB0ECF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/ijr5ySKmR1WaVJHet7slmw/en-us_image_0000003600201115.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=315F8CDBFAF47A05689B69AD95D6073894248EEA3E12AB865D4EAA19E517A015)
 
 ```typescript
 @Entry
@@ -461,7 +461,7 @@ struct ScaleCapability {
 
 分别通过List组件实现及通过Scroll组件配合Row组件实现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/1ZSpqysCSImwXigo8kHz1A/zh-cn_image_0000002838771615.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=54FB2A24F6E6A2E98DBB1BB1323C53BC468AE76CB21A5AE7118AA5BBC235D343)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/sYnAMX-tQbyMMkKYsUEAsw/en-us_image_0000003600081627.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C49701A11BCF9DD2CDC669D559DBFF12CAE92FBCC5DFB918519EA7B774B3C6B)
 
 （1）通过List组件实现。
 
@@ -610,7 +610,7 @@ struct ExtensionCapability1 {
 
 父容器尺寸发生变化时，其子元素按照预设的优先级显示或隐藏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/QFM74jhMSo6vcQNXVI_ogA/zh-cn_image_0000002810491684.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CBDB0B5F24F08F0A491D53E78DB8A7F9AA855286BCECE51019607CEF57D5B3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/C_RvFIG5QnyMI4K88KMXbw/en-us_image_0000003600141574.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=18DA04D031591C88BBB447B7D7987929DBFA56EA851119B18C6608039E2608FA)
 
 ```typescript
 @Entry
@@ -704,7 +704,7 @@ struct HiddenCapability {
 
 折行能力是指容器组件尺寸发生变化，当布局方向尺寸不足以显示完整内容时自动换行。它常用于横竖屏适配或默认设备向平板切换的场景。
 
-折行能力通过使用 **Flex折行布局** （将wrap属性设置为FlexWrap.Wrap）实现，当横向布局尺寸不足以完整显示内容元素时，通过折行的方式，将元素显示在下方。
+折行能力通过使用**Flex折行布局**（将wrap属性设置为FlexWrap.Wrap）实现，当横向布局尺寸不足以完整显示内容元素时，通过折行的方式，将元素显示在下方。
 
 可以访问[Flex](../harmonyos-references/ts-container-flex.md)组件，了解Flex组件的详细用法。
 
@@ -714,9 +714,9 @@ struct HiddenCapability {
 
 **示例：**
 
-父容器中的图片尺寸固定，当父容器尺寸发生变化，其中的内容做自适应换行。
+父容器中的图片尺寸固定，当父容器尺寸发生变化，其中的内容做适应性换行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/05MSqDlKTw2h7cEK8CnFlg/zh-cn_image_0000002810651676.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7A652795004E4DA2835942687A3F0D5921A9304E0ED005E0C4777E7021003CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/e5Ce7p0KSbqkB1b3iZlK5g/en-us_image_0000003600201116.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=B14AD708971874B8E303B47DBDDDC020E74ACB1E00824A66CD7968A611B6810B)
 
 ```typescript
 @Entry

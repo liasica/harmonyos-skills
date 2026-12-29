@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 响应式布局
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 界面布局响应式变化 > 响应式布局
 category: best-practices
-scraped_at: 2026-12-19T07:35:26+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:bc2b9831067f3938ffff77b668830e94c630089e5e3a8384637e22f5adb98e81
+scraped_at: 2026-12-29T10:56:50+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:4db816381ac2b6c0923c710f4b2c199d40402ebc0c1bfc90d64c66aeb12c5b9e
 ---
 
 ## 概述
@@ -18,11 +18,11 @@ content_hash: sha256:bc2b9831067f3938ffff77b668830e94c630089e5e3a8384637e22f5adb
 
 **图1** 响应式布局示意图1
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/9gGkbO8PT3yYVMWXVkF53A/zh-cn_image_0000002838771935.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBB0512E67D0D99DCFBFBE3B670C29030D9536570B518DC7CB4CA396E6513A36)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/4dDzdRTeQNGfy1_8-zZKFg/en-us_image_0000003600141507.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=64BB3578EE79C8D6AFD4B93F91F70A9651E8EB03E17FCC1395E62757AC92AD9D)
 
 **图2** 响应式布局示意图2
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/GN8hWa7uRza7bX5zCfln_g/zh-cn_image_0000002810492002.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=946A3AFA721DD9443CC9BF74DBDBD533C3C3E5B18B73550CD953FDDD405E069B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/5Sr9hJyDS4S36hmS2MC0IA/en-us_image_0000003600200049.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=C568D631A742E601AECEFED7041F03050752E18BAA63F5EDC19FCF0A2505B2BB)
 
 本文将详细介绍实现响应式布局的四种响应式布局能力，帮助开发者实现响应式布局效果。
 
@@ -31,7 +31,7 @@ content_hash: sha256:bc2b9831067f3938ffff77b668830e94c630089e5e3a8384637e22f5adb
 | [断点](bpta-multi-device-responsive-layout.md#断点) | 将窗口宽度划分为不同的范围（即断点），监听窗口尺寸变化，当断点改变时同步调整页面布局。 |
 | [媒体查询](bpta-multi-device-responsive-layout.md#媒体查询) | 媒体查询支持监听窗口宽度、横竖屏、深浅色、设备类型等多种媒体特征，当媒体特征发生改变时同步调整页面布局。 |
 | [栅格](bpta-multi-device-responsive-layout.md#栅格) | 栅格组件将其所在的区域划分为有规律的多列，通过调整不同断点下的栅格组件的参数以及其子组件占据的列数等，实现不同的布局效果。 |
-| [响应式组件](bpta-multi-device-responsive-layout.md#响应式组件) | HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、Grid、List、GridRow，通过断点设置可以实现不同的展示效果。 |
+| [响应式组件](bpta-multi-device-responsive-layout.md#响应式组件) | HarmonyOS提供的一些组件支持响应式布局，例如：Tabs、Swiper、Grid、List、GridRow，通过断点设置可以实现不同的展示效果。 |
 
 ## 断点
 
@@ -75,13 +75,13 @@ content_hash: sha256:bc2b9831067f3938ffff77b668830e94c630089e5e3a8384637e22f5adb
 
 **图3** HarmonyOS常用设备断点区间表
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/1xVmURPgRTaDJsKUtRFdAQ/zh-cn_image_0000002810651994.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=CABCBC5856E8BDA7EE822AA143D78911C2EF8311FDFA177336587BF9BF0BF06D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/827wpmcaQU6QvGw4DMRDHQ/en-us_image_0000003600081561.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=D61595299B96CDC7EEE5478A6281D9A563AC540CB3327470BB1702506BF0E1C1)
 
 **说明** 
 
 1. 由于官网无法涵盖所有产品的断点区间，说明中提供补充方法：开发者可在应用全屏时通过window模块的[getWindowProperties()](../harmonyos-references/arkts-apis-window-window.md#getwindowproperties9)接口获取窗口的宽高属性，根据建议的断点区间自行判断当前设备所属的横纵断点区间。针对个别设备，系统已通过产品化配置方案对断点阈值进行适配调整。
 2. 断点面向窗口而非设备类型，相同断点区间的窗口展示相同的页面布局。同一设备上的不同窗口形态（例如全屏显示、分屏显示、自由窗口等）可能落入不同的断点区间，展示不同布局。
-3. 部分手机、小折叠屏机型横屏/反向横屏时横向断点会落入lg，如Pura70 Pro/Ultra、Pocket 2 系列、nova Flip/Filp S和Mate 70 Air等机型。横向断点根据设备实际窗口宽度（vp）进行取值，开发者可参考说明1及横向断点定义进行验证。
+3. 部分手机、小折叠屏机型横屏/反向横屏时横向断点会落入lg，如Pura70 Pro/Ultra、Pocket 2系列、nova Flip/Filp S和Mate 70 Air等机型。横向断点根据设备实际窗口宽度（vp）进行取值，开发者可参考说明1及横向断点定义进行验证。
 4. 开发者可以根据实际使用场景决定适配哪些断点。如xs断点对应的一般是智能穿戴类设备，如果确定某页面不会在智能穿戴设备上显示，则可以不适配xs断点。
 5. 可以根据实际业务场景需要在lg断点后面新增xl、xxl等断点。
 
@@ -205,9 +205,9 @@ content_hash: sha256:bc2b9831067f3938ffff77b668830e94c630089e5e3a8384637e22f5adb
 
      windowStage.loadContent('pages/Index', (err) => {
        // ...
-       this.windowUtil!.setUIContext();
-       this.windowUtil!.setImmersiveType(ImmersiveType.IMMERSIVE);
-       this.windowUtil!.updateWindowInfo();
+       this.windowUtil?.setUIContext();
+       this.windowUtil?.setImmersiveType(ImmersiveType.IMMERSIVE);
+       this.windowUtil?.updateWindowInfo();
      });
    }
    ```
@@ -267,7 +267,7 @@ content_hash: sha256:bc2b9831067f3938ffff77b668830e94c630089e5e3a8384637e22f5adb
 | --- | --- | --- |
 |  |  |  |
 
-在实际应用开发中，可能不会涉及到全部的横向断点。开发者可以根据应用的实际需求，灵活选用并整理工具类，为响应式布局的属性赋值。例如，如果应用仅需适配手机、双折叠和平板设备，可以设计工具类 “WidthBreakpointType”，覆盖三个横向断点下的成员变量，从而实现具体的响应式布局。
+在实际应用开发中，可能不会涉及到全部的横向断点。开发者可以根据应用的实际需求，灵活选用并整理工具类，为响应式布局的属性赋值。例如，如果应用仅需适配手机、双折叠和平板设备，可以设计工具类“WidthBreakpointType”，覆盖三个横向断点下的成员变量，从而实现具体的响应式布局。
 
 ```typescript
 export class WidthBreakpointType<T> {
@@ -341,7 +341,7 @@ if (this.currentHeightBreakpoint === HeightBreakpoint.HEIGHT_MD &&
 
 为了提供独特的用户体验，类方形小窗口设计为独特布局。常见场景为手机上下1:1分屏或小方形屏（如Pura X的外屏），可使用横向断点为sm，纵向断点为md进行区分，示意图如下。更多详情和示例代码请参考[阔折叠/阔直板应用开发](bpta-purax-guide.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/yV-xoypASMS4grsJA31HxQ/zh-cn_image_0000002838651915.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C60A45C0DF516428BD364078A3D4F22A2E85BC4269C656A7EF86FBC22D8AC2F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/oUDeGPyFSamrhTBgl_j1Kg/en-us_image_0000003600200051.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2D8AD3E92F92D59483D29E90EEE2FCE1DC17E076C9A79091E268A3854F2299C)
 
 **其他特殊场景**
 
@@ -349,18 +349,18 @@ if (this.currentHeightBreakpoint === HeightBreakpoint.HEIGHT_MD &&
 
 本章节以视频类应用的全屏播放页为例。在手机横屏时，不支持旋转；在双折叠展开态和平板竖屏时，支持旋转。由于这三种场景的横向断点都在md范围内，无法区分，因此需要结合横向断点和纵向断点进行区分，以兼容多种设备的全屏播放窗口旋转方案。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/KhB3k1XuSDWhyLJm2Hh34g/zh-cn_image_0000002838771939.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=60CF4C61FE4C2E8C2C9BAC0DD31751F8BB5A920BD2F7CF481B4D6318BF54DA97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/6ajlkwF5RP-kLwfy8DJmeg/en-us_image_0000003600081563.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=323404796CA5D84DB89186D8BD4C06E8052C89AA108AC45A2A8D1C408DDDFD71)
 
 1. 确保已完成[通过断点刷新UI](bpta-multi-device-responsive-layout.md#通过断点刷新ui)中的初始化操作。
 2. 使用@Watch装饰器监听状态变量isFullScreen的变化，以判断视频是否全屏播放，并在显示或隐藏时同步修改窗口方向。全屏播放时，未使用断点的窗口设置逻辑如下：需要将窗口设置为AUTO\_ROTATION\_LANDSCAPE属性的情况包括手机、双折叠屏（X 系列）的折叠态与半折态。
 
    **图4** **手机效果图**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/AjCaOa0gSGqaoM1K_Qridg/zh-cn_image_0000002810492006.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=804F08DA4C6436A4CB22CA0D1EB22A952D1EAFA76E33886E7C7F0019DD9BACFD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/BL91jbslRsy3NUAOrF4Q7A/en-us_image_0000003600141510.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C8E7EB26A8AB0C3D32801594B6F3212F9AE94BF82D70A6E4F82F8CF59B797A5)
 
    **图5** **双折叠屏（X系列）半折态**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/-2WA3clkQdGwAsS5HGKaeA/zh-cn_image_0000002810651998.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=24F1B851D22CBCED27A04E179875F9A111035CCEBDD05FA041CB3AEA80CFF95F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/e-K3Or6VTE6cuRODS1cb6w/en-us_image_0000003600200052.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=B33400140D9DECAB9F2B73B324E65F4DEC227882EABDE9FBB566530F0170F573)
 
    **反例：**
 
@@ -433,7 +433,6 @@ if (this.currentHeightBreakpoint === HeightBreakpoint.HEIGHT_MD &&
          }
        }
      }
-      }
      ```
 
 通过纵向和横向断点替换之前的逻辑，开发者只需维护一套方案。这实现了“全屏播放”页在多设备上的兼容。在实际开发中，多设备兼容均可采用此方案进行适配。
@@ -626,11 +625,11 @@ HarmonyOS的栅格系统采用了12列设计，因为12可以被2、3、4、6整
 1. 提供可循的规律：栅格布局可以为布局提供规律性的结构，解决多尺寸多设备的动态布局问题。通过将页面划分为等宽的列数和行数，可以方便地对页面元素进行定位和排版。
 2. 统一的定位标注：栅格布局可以为系统提供一种统一的定位标注，保证不同设备上各个模块的布局一致性。这可以减少设计和开发的复杂度，提高工作效率。
 3. 灵活的间距调整方法：栅格布局可以提供一种灵活的间距调整方法，满足特殊场景布局调整的需求。通过调整列与列之间和行与行之间的间距，可以控制整个页面的排版效果。
-4. 自动换行和自适应：栅格布局可以完成一对多布局的自动换行和自适应。当页面元素的数量超出了一行或一列的容量时，它们会自动换到下一行或下一列，并且在不同的设备上自适应排版，使得页面布局更加灵活和适应性强。
+4. 自动换行和适应性：栅格布局可以完成一对多布局的自动换行和适应性。当页面元素的数量超出了一行或一列的容量时，它们会自动换到下一行或下一列，并且在不同的设备上适应性排版，使得页面布局更加灵活和适应性强。
 
 **图6** 栅格示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ifDzQzyQTh-LCCC0Qs9cHA/zh-cn_image_0000002810652000.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C7DE98B5F4C4B02B5C7C0022392B915B2EDC4A63B7C84EA56F588F9A056888D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/DwT9gdmWTMCkujVdUADAFw/en-us_image_0000003600081565.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=2046FE273D0812BCB7212B77572723F3EC27B01F55B6FBD670E3C058D0EB1702)
 
 栅格的样式由Margin、Gutter、Columns三个属性决定。
 
@@ -703,7 +702,7 @@ Gutter： 24vp
 
 图片左下角显示了当前设备屏幕的尺寸（即应用窗口尺寸），可以看到随着窗口尺寸发生变化，栅格的断点也相应发生了改变（为了便于理解，下图中将设备的DPI设置为160，此时1vp=1px）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/GCPNe0qLSMCmOxRqcgCcHA/zh-cn_image_0000002810492010.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=B284AC044575F45AD528199C2D6F1311A2468D72AC4D93500617EF4A02809B07)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/8l4J2L2aTEO_zrtsThACQQ/en-us_image_0000003600081566.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3FB2C4B2A9804096A4BBFF5105894857A57404C7EF9320A9544249E218AEF90)
 
 ```typescript
 @Entry
@@ -871,7 +870,7 @@ struct GridRowSample3 {
 
 通过通用属性margin或者padding，均可以控制栅格组件与其父容器左右两侧的距离，但padding区域计算在栅格组件内而margin区域计算在栅格组件外。此外，借助onBreakpointChange事件，还可以改变不同断点下margin或padding值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/jYvDmu29T96kdpiK39Isvg/zh-cn_image_0000002810492012.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F65B15815D3B232AA4796796F8EDB382141EFFCB6EE1C65C5E1457BA491F397)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/NRHLjfVITI6lvS3dNsdxEw/en-us_image_0000003600141514.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=E35B871D7ABD8BDE98117C1691F053DB7B20FB783EB816E37D6F58D19DE5A0CB)
 
 ```typescript
 @Entry
@@ -1181,7 +1180,7 @@ struct GridRowSample9 {
 
 ## 响应式组件
 
-HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、Grid、List、GridRow，通过断点设置可以实现不同的展示效果。
+HarmonyOS提供的一些组件支持响应式布局，例如：Tabs、Swiper、Grid、List、GridRow，通过断点设置可以实现不同的展示效果。
 
 **说明** 
 
@@ -1189,7 +1188,7 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
 
 ## 响应式布局样式
 
-当基本的自适应布局无法满足多终端上屏幕的体验要求时，我们需要针对不同终端的屏幕特点进行响应式的布局。常见的响应式布局样式有：分栏布局、重复布局、挪移布局和缩进布局。
+当基本的适应性布局无法满足多终端上屏幕的体验要求时，我们需要针对不同终端的屏幕特点进行响应式的布局。常见的响应式布局样式有：分栏布局、重复布局、挪移布局和缩进布局。
 
 ### 分栏布局
 
@@ -1197,7 +1196,7 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
 
 当横向vp大于等于600vp时，显示分栏布局。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/F_ByODdiQN6mAmBYKGetPA/zh-cn_image_0000002810492020.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=9628CC0CAAF1E03E4D4266A2CD488552C8A14C4571729C6C81E12F4CB20A2F6B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/ZZSJw1wnR26XpzJYBMmUTQ/en-us_image_0000003600200061.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A3A537E234B825C2EEB55FBFCBBD5A3DDB7A745B0C10DC78B9AE12293E40610)
 
 ### 重复布局
 
@@ -1205,17 +1204,17 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
 
 重复布局适用于对宽高比敏感的图片和组合内容，当内容放大以后导致原图放大超过150%的场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/hMQ457MnQDaULdYFOmzYwA/zh-cn_image_0000002810652012.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=295C8215BFC0557EF364135BFB9440FC2B574F8F3296643F9818C3D91F9ABBE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/PGHO0eBGQRGqfvoPeQ5F1Q/en-us_image_0000003600081573.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=5906E9D699E9F3247A5C10C970BAAE288F257E4495075C5DF969C6AB21C3EE77)
 
 ### 挪移布局
 
 利用屏幕的宽度优势，将原先的上下布局切换成左右布局。
 
-挪移布局适用于横竖屏切换，以及类似的宽高比明显变化 (大于 200%) ，同时希望保证内容完整的场景。
+挪移布局适用于横竖屏切换，以及类似的宽高比明显变化（大于200%），同时希望保证内容完整的场景。
 
 例如上下布局的插画和文字，横屏后左右布局。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/kmL9x5EvSzadD4XZGoKI4g/zh-cn_image_0000002838651931.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=74492DBC50DDD4034062DAFF8E41D1948CC4E8F46689D10A9E0D98EDF8072D88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/bL2n37jXRl-Xtk0_sFzlRA/en-us_image_0000003600141520.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=437F1D661C587FDFA3119F98398B6A24140D33CFADD8FD557A0BA91033A5AE88)
 
 ### 缩进布局
 
@@ -1223,7 +1222,7 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
 
 缩进布局适用于纯段落文本/上图下段落文本/卡片的布局结构的场景，在其对应的栅格规格下，缩进的规则占用栅格数量进行布局。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/hHegiQTbSuumlHLiyvk2Ew/zh-cn_image_0000002838771955.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD583F5EB1CA96DA938892103BB1F8F2552EA878244C1592D5204852E9CA9562)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/WvvbLDPTQGOSWpT_3eYJyw/en-us_image_0000003600200062.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=B24CF415170F84DB49A8F97941F650355D07D6D27B395A1F7A2F756C71236D3F)
 
 当栅格为8 columns或12 columns时可以使用6 columns和8 columns的缩进布局。
 
@@ -1292,7 +1291,7 @@ vp具体计算公式为：vp = px/(DPI/160)
 
 [VP](../harmonyos-references/ts-types.md#vp10)（虚拟像素单位）：vp，屏幕密度相关像素，根据屏幕像素密度转换为屏幕物理像素，当数值不带单位时，默认单位vp。vp与px的比例与屏幕像素密度有关。
 
-[FP](../harmonyos-references/ts-types.md#fp10)（字体像素单位）：fp，字体像素大小默认情况下与vp相同，即默认情况下1fp = 1vp。如果用户在设置中选择了更大的字体，字体的实际显示大小就会在vp的基础上乘以scale系数，即 1fp = 1vp \* scale。
+[FP](../harmonyos-references/ts-types.md#fp10)（字体像素单位）：fp，字体像素大小默认情况下与vp相同，即默认情况下1fp = 1vp。如果用户在设置中选择了更大的字体，字体的实际显示大小就会在vp的基础上乘以scale系数，即1fp = 1vp \* scale。
 
 常见像素单位之间的转换请参考[vp2px()](../harmonyos-references/arkts-apis-uicontext-uicontext.md#vp2px12)/[px2vp()](../harmonyos-references/arkts-apis-uicontext-uicontext.md#px2vp12)/[fp2px()](../harmonyos-references/arkts-apis-uicontext-uicontext.md#fp2px12)/[px2fp()](../harmonyos-references/arkts-apis-uicontext-uicontext.md#px2fp12)/[lpx2px()](../harmonyos-references/arkts-apis-uicontext-uicontext.md#lpx2px12)/[px2lpx()](../harmonyos-references/arkts-apis-uicontext-uicontext.md#px2lpx12)等接口。
 

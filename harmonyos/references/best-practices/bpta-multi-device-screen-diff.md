@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 多设备适配屏幕差异
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备功能开发 > 多设备适配屏幕差异
 category: best-practices
-scraped_at: 2026-12-19T07:35:28+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:f03bb7a916cc42bfb9fda31ee7fa6bbb5beb1ee2faef9c4cf02a04f05ccd85cb
+scraped_at: 2026-12-29T10:56:51+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:689b04480224e0066ebf874193878882a4211449e1f0d83b3dec7104674053ea
 ---
 
 ## 概述
@@ -25,7 +25,7 @@ content_hash: sha256:f03bb7a916cc42bfb9fda31ee7fa6bbb5beb1ee2faef9c4cf02a04f05cc
 
 页面适配不同尺寸屏幕的本质，是适配不同尺寸的窗口——无论是手机、折叠屏、平板还是电脑，其屏幕差异最终都体现为应用显示窗口宽高、比例的差异。因此，适配的核心应基于窗口属性抽象出响应式能力，通过“[断点](bpta-multi-device-responsive-layout.md#断点)适配”实现界面随窗口尺寸动态调整，实现页面的同步刷新，详情可参考[通过断点刷新UI](bpta-multi-device-responsive-layout.md#通过断点刷新ui)。通过一次性基于断点的布局适配，即可支持分屏、悬浮窗、自由窗口等多种窗口模式，确保界面在不同形态间平滑、连续地响应变化。效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/6xUUmAmHR7KT2v_H-3QUBg/zh-cn_image_0000002838771609.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=953D0A05D15DAE54B3AE111FC4F3455813F9B4BC87936E9A8182C3D874DF2605)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/ItyARKu7TCOclVPXn7sP6A/en-us_image_0000003600081781.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E8DD01FCE3FA0383D0AD3301570B9E9A1ACF7F580298A1F23100736AB7A846F)
 
 开发多设备界面时，不同屏幕类型常用的响应式布局可参考[屏幕类型布局场景](bpta-multi-device-screen-layout.md)，包含[直板机竖屏](bpta-multi-device-screen-layout.md#直板机竖屏)、[大屏横屏](bpta-multi-device-screen-layout.md#大屏横屏)等常见窗口形态和[小方形屏](bpta-multi-device-screen-layout.md#小方形屏)等特殊窗口形态的适配。
 
@@ -33,7 +33,7 @@ content_hash: sha256:f03bb7a916cc42bfb9fda31ee7fa6bbb5beb1ee2faef9c4cf02a04f05cc
 
 视频适配不同尺寸屏幕，旨在确保各类宽高比的视频在多种设备屏幕上均能呈现良好效果，避免拉伸变形或关键内容被过度裁切。为提升视频观看体验，可通过全屏展示、弱化界面干扰，使用户更加专注于视频内容。效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/AEkApoVdT5yE1-15jPjhJw/zh-cn_image_0000002810491678.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=648A694496CD69A2CE107A50204836211828AE77CD14C606CEF965B97321A11F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/euSkScK-SgKZhnY6R32kjQ/en-us_image_0000003600141728.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF35B2B4F1CBC9338D2821206FAEB55F4B54B8F2C97DE7691AABEA8CE1D79302)
 
 为了实现这一效果，需考虑不同尺寸视频在不同尺寸窗口上的适配规则。从视频的宽高比出发，可分为9:16和非9:16两种类型。
 
@@ -45,17 +45,17 @@ content_hash: sha256:f03bb7a916cc42bfb9fda31ee7fa6bbb5beb1ee2faef9c4cf02a04f05cc
 
 宽高比非9:16的视频包括竖向视频（高>宽）或横向视频（宽>高），红色区域为推荐的视频显示区域，适配建议如下图所示，其中横向坐标为窗口宽高比。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/4Qbn_OtQTeC3gxdtS43U_g/zh-cn_image_0000002810651670.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E4E08E5FD9C18F48369B1AA27E6DF4B469424115F43F1948C3EA39254004C43)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/MCMIJKDOThuYyU8iu9mgyQ/en-us_image_0000003600201270.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D877E2EC795BF88BE66AA43A73AB4BAF57DB011747C38DDF855D6C2F2102A71)
 
 **适配宽高比为9:16的视频**
 
 当视频宽高比为9:16时，其在断点区间的适配效果图如下图所示，红色区域为推荐的视频显示区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/27y---aISW2sODOKL_Y27g/zh-cn_image_0000002838651589.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FB459E7522001532199BC07B2A204774FDA8258E824118BD010A0EE68B45448)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/b6BqgjhiSO2OkTs_ORf7jA/en-us_image_0000003600081782.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=012FE7A531A1B4AAADA89B7535724C078EB401716D3AB356D5C49C304DA576FB)
 
 当横向断点为sm、纵向断点为lg时，由于设备尺寸的差异，存在不同的适配建议。具体如下图所示，其中横坐标为窗口宽高比。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/HDYp_0iFTt6EVr7c4aPvMw/zh-cn_image_0000002838771611.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=74F3514676BE49B03F2F807AB4023BD269D4D7EA7D6C2DD4FFEABA577D9A08B3)对于不满足横向断点为sm、纵向断点为lg的其他窗口尺寸，建议顶部状态栏和底部Tab栏均采用沉浸式设计，内容区高度=窗口高度，内容区宽度=内容区高度×视频宽高比。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/LGECO2sYTYGb8-15b0BClQ/en-us_image_0000003600141729.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6384D764C3AD67A1E3416A0E34C70377EBD4887FF31E7E1A475510F09A1B497)对于不满足横向断点为sm、纵向断点为lg的其他窗口尺寸，建议顶部状态栏和底部Tab栏均采用沉浸式设计，内容区高度=窗口高度，内容区宽度=内容区高度×视频宽高比。
 
 **获取窗口信息**
 
@@ -66,7 +66,7 @@ content_hash: sha256:f03bb7a916cc42bfb9fda31ee7fa6bbb5beb1ee2faef9c4cf02a04f05cc
 * 屏幕窗口尺寸可能会发生变化，比如在自由窗口模式下可任意调整窗口大小，需使用[on('windowSizeChange')](../harmonyos-references/arkts-apis-window-window.md#onwindowsizechange7)监听窗口尺寸的变化。当窗口尺寸变化时，应依据适配规则重新计算内容区域的尺寸，确保视频展示效果良好；
 * 系统避让区可能会发生变化，例如窗口从全屏模式切换至悬浮窗模式，需要使用[on('avoidAreaChange')](../harmonyos-references/arkts-apis-window-window.md#onavoidareachange9)监听系统避让区的尺寸变化，避让区尺寸变化时，应依据适配规则重新计算内容区域的尺寸；
 
-以上适配建议的实现示例代码可参考[全屏短视频自适应缩放和沉浸](bpta-short-video-base-adaptivevideo.md)。
+以上适配建议的实现示例代码可参考[全屏短视频缩放和沉浸](bpta-short-video-base-adaptivevideo.md)。
 
 ## 适配折叠设备屏幕
 
@@ -120,7 +120,7 @@ private onWindowSizeChange: (windowSize: window.Size) => void = (windowSize: win
 
 对于双折叠开合连续使用场景，应用在完成折叠状态切换操作后，需确保[List](../harmonyos-references/ts-container-list.md)组件、[WaterFlow](../harmonyos-references/ts-container-waterflow.md)组件以及[Scroll](../harmonyos-references/ts-container-scroll.md)组件等可滑动组件的阅读焦点不发生偏移。目前，这些组件依据折叠状态改变前的滑动偏移量来维持阅读焦点位置，然而，由于折叠状态切换前后，组件内部高度可能发生变化，即便滑动相同的偏移量，也难以达成阅读焦点不偏移的目标。因此，有必要针对上述可滑动组件采取特殊处理措施。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/E0UqaI9BTDqfZw-VCwgBhA/zh-cn_image_0000002810491680.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=F98CE0F4CF1C822075A88DF8877F1BC394B6FBF4822A168633C09612B47F2058)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/TIbPrRFUTG-_X-8ZLBUFtg/en-us_image_0000003600201271.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=C99C573A5F9E31267519D682669512ACD34D0C56C4DE692FB96AC1EA7551163A)
 
 * List组件
 
@@ -195,4 +195,4 @@ private onWindowSizeChange: (windowSize: window.Size) => void = (windowSize: win
 
 折叠屏在悬停态下可平稳放置于桌面，实现免手持体验，适用于视频通话、播放视频、拍照及听歌等无需频繁交互的场景。设计规范可参照[悬停态](../design-guides/foldable-0000002352875141.md#section183378919119)。设备在悬停态时，应用需避开中间折痕区域，并对上下两个界面进行悬停适配，重新布局。悬停状态的实现方案可参考[折叠屏悬停态](bpta-folded-hover.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/rJP3kNwDRtCy5w4Z01flyQ/zh-cn_image_0000002810651672.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E322DCDEE75D564DE330A5D302A9CB60C38FD55A8A9EE9D380C464752AA9612)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/kHcLXckcS02xvQLlmJxgfg/en-us_image_0000003600081783.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=F31E7B0DE6C1C123B12AE6869BD7CCC867C47D33F89D2EDED6DEB0A4A40CE907)

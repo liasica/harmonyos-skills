@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-o
 title: ArkWeb V8 OOM故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > ArkWeb OOM故障模式说明 > ArkWeb V8 OOM故障模式概述
 category: best-practices
-scraped_at: 2026-12-16T17:15:27+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:b654e9a1de8906999d3de519cdb833717fa14f0838b5a6900a26358737495a27
+scraped_at: 2026-12-29T10:56:58+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:718480901fddb45d2c088a485477edf4c0ed0c0b7334d5f38553c38c1efd182b
 ---
 
 [ArkWeb（方舟Web）](../harmonyos-guides/arkweb.md)是HarmonyOS新一代Web组件内核，为开发者提供原生Web服务能力，旨在让Web内容成为鸿蒙应用的一部分，如同使用原生控件般自然、高效。ArkWeb是基于Chromium内核深度定制的鸿蒙原生Web容器，V8是其内部用于执行JavaScript代码的核心引擎之一。
@@ -68,8 +68,8 @@ V8提供了调整GC的参数与配置，可结合业务对内存/性能进行激
 
 ArkWeb堆内存快照导出方法：
 
-参考[查询虚拟机堆内存](../doccenter-capabilities/hidumper.md#查询虚拟机堆内存)，使用命令[hidumper](../doccenter-capabilities/hidumper.md) --arkweb-js pid [--raw]导出内存快照。其中--arkweb-js表示执行arkweb js堆dump，pid为应用进程ID，--raw为非必选参数，表示导出rawheap格式文件，如果使用了该选项，可使用[js-rawheap-translator工具](../doccenter-capabilities/js-rawheap-translator.md)将rawheap格式文件转换为heapsnapshot格式文件。不使用该选项，默认导出heapsnapshot格式文件。
+参考[查询虚拟机堆内存](../doccenter-capabilities/hidumper.md#查询虚拟机堆内存)，使用命令[hidumper](../doccenter-capabilities/hidumper.md) --mem-heap <render\_pid> --arkweb-js [--raw]导出内存快照。其中 --mem-heap <render\_pid> 指定要导出的 render 进程（进程名以 :render 结尾，可通过 hidumper --mem 或 ps 查询到）；--arkweb-js 表示执行 ArkWeb JS 堆 dump（主进程 pid 由 render 进程自动推导）；--raw为非必选参数，表示导出rawheap格式文件，如果使用了该选项，可使用[js-rawheap-translator工具](../doccenter-capabilities/js-rawheap-translator.md)将rawheap格式文件转换为heapsnapshot格式文件。不使用该选项，默认导出heapsnapshot格式文件。
 
 堆内存快照分析方法：
 
-得到heapsnapshot格式文件后，参考[devtools通用分析手段](../doccenter-capabilities/use-jsvm-about-analyze-memory-usage.md)，导入Chrome浏览器DevTools进行可视化分析。
+得到heapsnapshot格式文件后，参考[使用DevTools进行网页内存分析](../doccenter-capabilities/use-jsvm-about-analyze-memory-usage.md)，导入Chrome浏览器DevTools进行可视化分析。

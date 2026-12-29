@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/package-structu
 title: 应用安装到设备方式常见问题
 breadcrumb: FAQ > 应用框架开发 > 程序包结构 > 常见问题 > 应用安装到设备方式常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-12T09:58:18+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:6c1dac8a57c9433d0ea4960074ba97f94625b2c0934c224e76f90dc1a62f5127
+scraped_at: 2026-12-29T10:57:07+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:7985c0c70a7297358b967cea72b231e950295e88e24f11921a62ef5669b4b413
 ---
 
 **Q：应用安装到设备的方式有哪些？**
@@ -37,7 +37,3 @@ hdc shell rm -rf "data/local/tmp/entry-default-signed.hap"
 方式三：使用[DevEco Testing](https://developer.huawei.com/consumer/cn/deveco-testing/)进行安装。
 
 方式四：将.app文件上架到应用市场后，通过应用市场将HAP分发部署到设备中。参考[发布应用（APP）](../app/agc-help-releaseharmony-0000001933963166.md)。
-
-**Q：如何实现应用侧载？**
-
-**A**：目前不支持侧载（直接安装包体）的方式，需通过应用市场上架流程进行安装。具体流程参考[发布应用](../guidebook/develop-once-deploy-everwhere-7-1-0000002625192371.md)。

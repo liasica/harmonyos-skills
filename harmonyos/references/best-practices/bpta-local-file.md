@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-local-file
-title: 数据和文件
-breadcrumb: 最佳实践 > 应用框架 > 数据和文件
+title: 数据与文件
+breadcrumb: 最佳实践 > 应用框架 > 数据与文件
 category: best-practices
-scraped_at: 2026-10-16T07:06:36+08:00
-doc_updated_at: 2026-10-15
+scraped_at: 2026-12-29T10:56:48+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:7f7253ae4aec76aff50ac95fb0b353dd9583e58bc530dd6e3b1b7af4e689bfa7
 ---
 

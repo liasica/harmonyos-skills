@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 方舟多线程检测
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 方舟类问题检测 > 方舟多线程检测
 category: best-practices
-scraped_at: 2026-12-19T07:35:37+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:08376bdc498e24fd107e37316fead15f2dc82fab472ab0d80672c2d9f446f125
+scraped_at: 2026-12-29T10:56:56+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:19a4f2a4608ac20cc68ccc066c89429a2f6c01577848d9238984ee06db1ba149
 ---
 
 ## 概述
@@ -111,7 +111,7 @@ Fatal: ecma_vm cannot run in multi-thread! thread:3096 currentThread:3550
 
   点击**Run > Edit Configurations >** **Diagnostics**，勾选**Multi Thread Check**。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/f39GajdnS_afg2VHPZCRew/zh-cn_image_0000002838671427.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=89FAA6B55D666C9D83B0FE6B8248E89BD7D4E057587F0533AB8490322B172FB2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/nKsxUELZT26PhqNps5BCQw/en-us_image_0000003600201738.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=0906A3D1CA59CA52E2EDAAAF41CDB71D5A95D32B6148BD3A6A48D5B5FF260A50)
 * **方式二**
 
   通过命令行开启。
@@ -119,14 +119,26 @@ Fatal: ecma_vm cannot run in multi-thread! thread:3096 currentThread:3550
   ```screen
   hdc shell aa start -a {abilityName} -b {bundleName} -R
   ```
+* **方式三**
+
+  通过调用[setMultithreadingDetectionEnabled()](../doccenter-references/api/js-apis-util.md#setmultithreadingdetectionenabled23)接口开启。
 
 ## 使用方舟多线程检测
 
 1. 运行或调试当前应用。
-2. 当程序出现多线程安全问题时，会弹出Crash log信息，点击信息中的链接即可跳转至引起多线程安全问题的代码处。
+2. 当程序出现多线程安全问题时，会弹出Crash log信息，点击信息中的链接即可跳转至引起多线程安全问题的代码处。关于多线程安全问题的分析方法请参考[使用Node-API接口产生的异常日志/崩溃分析](../doccenter-capabilities/use-napi-about-crash.md)。
+
+   如果是通过方式三调用setMultithreadingDetectionEnabled()接口开启，发生多线程安全问题时，该接口支持应用崩溃和不崩溃两种场景。
+
+* **若设置为崩溃，则应用退出并生成cppcrash日志。**
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/rrs6RIJtQRSkgtJLq5tYBg/en-us_image_0000003600082250.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=541D45755846098159F4A729A2F70B0A26EDAEAEFA438945B8E8192849203593)
+* **若设置为不崩溃，应用不会退出，同时生成arktsenvsan日志，此时应用可通过[hiAppEvent订阅地址越界事件](../doccenter-capabilities/hiappevent-watcher-address-sanitizer-events-arkts.md)来感知多线程安全问题，并生成hilog日志。**
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/KkC57p2uQw2PaWM5Dj92Zw/en-us_image_0000003600142197.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=F395B71CFEC34DA9321417ECAF45A299E15A8B6ECE8F71FFB8882CCD2A675E5B)
 
 ## 方舟异常检测码
 
 若fatal信息为Fatal: ecma\_vm cannot run in multi-thread! thread:20296 currentThread:19953，则发生了多线程安全问题，意为：当前线程号为19953，而使用的JavaScript线程是20296创建出来的，跨线程使用VM。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/SoAKVO1hRvKvT2Uh4NsVdA/zh-cn_image_0000002810551494.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=88724E0BB0301E526466EA7F4D9474A1C2A776806F00744CECC0ECBC1507CA06)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/h3i9Z60BQ2WoP6tOxxi_VA/en-us_image_0000003600201739.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=D951A5FD05E15CF88FCB7C0F15E5006FF0CD78034367491D7D1E2880AE65A0A7)

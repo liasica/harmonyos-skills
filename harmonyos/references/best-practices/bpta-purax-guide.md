@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-purax-guid
 title: 阔折叠/阔直板应用开发
 breadcrumb: 最佳实践 > 多设备体验进阶 > 手机 > 阔折叠/阔直板应用开发
 category: best-practices
-scraped_at: 2026-12-19T07:35:30+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:ff34458ec27af6ab2f7aceab042a931b015e6ab83008403ab13e58719a2903f9
+scraped_at: 2026-12-29T10:56:51+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:f6515be719b6c7831d8868c3e331c586ff82dba8eb75e339eb033cd12bcb813d
 ---
 
 ## 概述
@@ -109,7 +109,7 @@ content_hash: sha256:ff34458ec27af6ab2f7aceab042a931b015e6ab83008403ab13e58719a2
 
 以Pura X Max产品为例，该产品外屏高度小于直板机，在用户滑动浏览内容时，自动隐藏底部导航栏与顶部标题栏，可最大化可视区域，提升有效信息的呈现面积。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/5uepETGXSSiXosSXeBLl_w/zh-cn_image_0000002838771087.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=F30AD8F88EE061DED37C6CC17466F299510B1B13187FD04D75928C7358BFC54D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/xQ0lFrtfTFSP6jYvMnB38g/en-us_image_0000003600201295.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEAD3EE45F5248049BBE583FB86F663630BA88A386A5C46E99ECDA056BA15A08)
 
 将导航栏与标题栏的高度、透明度设为变量，通过监听滑动动作并根据交互实时改变变量值，即可达到预期效果。详细实现可参考小方形屏[布局设计与实现](bpta-multi-device-screen-layout.md#布局设计与实现)的沉浸式浏览章节。
 
@@ -124,15 +124,15 @@ content_hash: sha256:ff34458ec27af6ab2f7aceab042a931b015e6ab83008403ab13e58719a2
 
 为了提升横屏使用交互体验，建议适配系统全新交互能力，通过接入智感握姿、跟手弹框和跟手半模态等新特性，让用户操作更快捷、高效。
 
-**1.智感握姿**：系统提供感知用户当前握持手信息的能力，应用可依据获取的手部信息，自适应调整核心交互组件的显示位置，有效提升用户单手操作便捷性。
+**1.智感握姿**：系统提供感知用户当前握持手信息的能力，应用可依据获取的手部信息，适应性调整核心交互组件的显示位置，有效提升用户单手操作便捷性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/xDQ6uVOyRRyyzJO-p9hzLg/zh-cn_image_0000002810651156.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A7FD5CE5287D6685ED97F68B913C9A48F866F0EA32340ABD95F57E87204EB6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/SUHwA9rGRQmIYIbtOfUnpg/en-us_image_0000003600081807.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=9067CAA0BCC7EE3067A1D46494BC3D1950F88AE3F493276C68A322D8D24E821C)
 
 通过订阅握持手状态变化感知事件[motion.on('holdingHandChanged')](../harmonyos-references/js-apis-awareness-motion.md#motiononholdinghandchanged-20)，获取到握持手信息后，更改组件的显示位置。
 
 **2.跟手弹框**：设备展开状态下，屏幕中间的弹窗组件手指不易触达。采用跟手式弹出设计，让弹窗在点击位置就近唤起，可降低操作难度，提升交互效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/P0cB9BeCTxC3-ojg3xXH2g/zh-cn_image_0000002810491156.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=164E9E92B2AB8C96B28E817A56664CFF4066B464AD15980B1BC06BE971CC2056)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/7fpw1o7sQES5qznPKpNozg/en-us_image_0000003600141754.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D6B46531F11EB618D319B0387DB75CF5430C2D1E6596C940A5D8FBA9F13ACDA)
 
 构建UI布局时，可通过条件表达式判断：当横向断点为sm时，使用普通居中弹框；否则，使用跟手弹框[PopoverDialog](../harmonyos-references/ohos-arkui-advanced-dialog.md#popoverdialog14)，提升大屏设备的操作效率。
 
@@ -144,7 +144,7 @@ content_hash: sha256:ff34458ec27af6ab2f7aceab042a931b015e6ab83008403ab13e58719a2
 
 以Pura X Max产品为例，该产品悬停态支持设备平稳放置于桌面，实现免手持体验，常用于视频通话、视频播放、拍照、听歌等不需要频繁交互的场景。这种状态下，应用需要对中间折痕区域进行避让，并对上下两个界面进行悬停态布局适配。开发详情请参考[自定义实现悬停态](../doccenter-multi-device/bpta-folded-hover.md#自定义实现悬停态)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/KwJLDj_ySl2Y9DtKwfaOTg/zh-cn_image_0000002838651077.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=499C3815B21A1A2FFB6A11E01F77BF5C152D657B60895DB6B1657F772B5E74BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/NVC8j4aDQm2Nzk3IYvVREw/en-us_image_0000003600201296.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACFE27463C35D8B5A32B60F88F63C0511C014AA049CA2D334F9C7F6E801B2D58)
 
 ### 开合适配
 
@@ -156,19 +156,19 @@ content_hash: sha256:ff34458ec27af6ab2f7aceab042a931b015e6ab83008403ab13e58719a2
 
 借助[HdsTabs(底部页签)](../harmonyos-references/ui-design-hdstabs.md)组件的[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性实现悬浮导航栏，并通过悬浮材质参数[SystemMaterialParams](../harmonyos-references/ui-design-hdstabs.md#systemmaterialparams)配置透明磨砂材质效果，能有效提升可视区域面积。此外，为增强界面的可玩性与功能延展性，可接入[HdsTabsMiniBar](../harmonyos-references/ui-design-hdstabs.md#hdstabsminibar)组件，在导航区增设一个可扩展迷你标签栏。该组件可在不占用过多空间的前提下，提供额外的导航维度或快捷功能入口，丰富用户交互路径，进一步提升界面操作的灵活性和趣味性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/srrAH8sTTkO97XscMaTHlQ/zh-cn_image_0000002838771089.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=15CB746C81537C73E840B2E0B925F2FFCBF1B62EEBF7EB2DE6318EC2F3156703)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/gnja17aPRq-xaAgV8cuLiw/en-us_image_0000003600081808.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D37826B8079C0D126C5347222B9FDC1A320A649AA4CA5884B418179482FDBB9)
 
-### 视频自适应沉浸
+### 视频适应性沉浸
 
-以Pura X Max产品为例，该产品外屏高度小于直板机，为避免视频播放画面出现异常拉伸、过度裁剪等问题，可通过自适应沉浸全屏播放方案，精简界面元素、减少视觉干扰，让用户聚焦视频画面，有效提升观看体验。具体实现方案，可参考[视频适配不同尺寸屏幕](bpta-multi-device-screen-diff.md#视频适配不同尺寸屏幕)章节。
+以Pura X Max产品为例，该产品外屏高度小于直板机，为避免视频播放画面出现异常拉伸、过度裁剪等问题，可通过适应性沉浸全屏播放方案，精简界面元素、减少视觉干扰，让用户聚焦视频画面，有效提升观看体验。具体实现方案，可参考[视频适配不同尺寸屏幕](bpta-multi-device-screen-diff.md#视频适配不同尺寸屏幕)章节。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/59E7A9aaT0yfydp8GI99Nw/zh-cn_image_0000002810651158.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=3152E731CEE7409FDD763C9AA586C2369DE1CC37CF404916217ACC4A8B669AEC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/wxidUrygTtymkZgtc7d8Fg/en-us_image_0000003600141755.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=64A04C8671BD625FCD7BD5430B95D813DC85BF44D55B7B5D1ABB5EC50B3FD3A5)
 
 ### 全景多窗
 
 [全景多窗](../harmonyos-guides/multi-window-intro.md#全景多窗)旨在帮助用户高效处理多个任务。通过全景多窗，用户可以突破物理屏幕局限，在同一屏幕内并行运行多款应用，实现应用间快捷切换，提升操作效率。以Pura X Max产品为例，该产品展开态横屏状态下拥有更大的显示视野，具备更强的信息展示与内容承载能力。该产品可依托全景多窗能力，充分利用大屏空间优势，最高支持三个窗口同屏并行运行，助力用户一边浏览资讯、一边编辑内容、一边沟通办公，多任务同步处理、互不冲突，实现办公、娱乐、日常操作一站式协同。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/btoQLnsYR-efgUifULERKw/zh-cn_image_0000002810491158.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=42EC49850BA6B3C79C19D9F75FE4CA05595C0D78F69F0AD0884E621205C144FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/mHF0K9Y4SFOsD-wMM_cd6Q/en-us_image_0000003600201297.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6230DFFA9A46BDFA74F2297468267DC191B431D02A4E20BEF6C33EA32284DF4)
 
 ### 手写笔适配
 
@@ -180,7 +180,7 @@ content_hash: sha256:ff34458ec27af6ab2f7aceab042a931b015e6ab83008403ab13e58719a2
 
 以Pura X View产品为例，游戏类应用横屏布局时，需要关注四边圆角变大导致的视野或按钮遮挡问题，如下图所示。推荐使用display.[getRoundedCorner()](../harmonyos-references/js-apis-display.md#getroundedcorner23)方法获取屏幕的圆角信息。应用需要结合UI布局局部遮挡的情况，调整视野/按钮控件与屏幕边缘的边距，避免因圆角变大导致的布局截断。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/uL3lAInmT9SBmt-Va3_fDg/zh-cn_image_0000002838651079.png?HW-CC-KV=V1&HW-CC-Date=20261218T233529Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BA8842E85E54720B22B83EFA016D34221D57051D12BDEDF35C487C2455D3A36)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/tdnv7SkZSbqdrl1Twwrqhw/en-us_image_0000003600081809.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD60E09C82E971DD0DFC124863AD0F242071401F2E09B87FE8069BEECBACD5C1)
 
 ## 设备常见适配问题
 
@@ -190,7 +190,7 @@ content_hash: sha256:ff34458ec27af6ab2f7aceab042a931b015e6ab83008403ab13e58719a2
 
 问题描述：在阔折叠展开态或阔直板启动应用时，应用的启动页面未铺满整个屏幕，出现白屏区域或者启动页面被截断。
 
-解决方案：应用需要[配置增强启动页](../harmonyos-guides/launch-page-config.md#配置增强启动页)，配置后启动页面中的背景、图片和图标等资源能根据窗口大小自适应填充，保证启动页面在不同设备形态上正常显示，配置中各标签的说明可参考[startWindow标签](../harmonyos-guides/module-configuration-file.md#startwindow标签)。
+解决方案：应用需要[配置增强启动页](../harmonyos-guides/launch-page-config.md#配置增强启动页)，配置后启动页面中的背景、图片和图标等资源能根据窗口大小适应性填充，保证启动页面在不同设备形态上正常显示，配置中各标签的说明可参考[startWindow标签](../harmonyos-guides/module-configuration-file.md#startwindow标签)。
 
 **应用弹框有截断/留白**
 
@@ -198,7 +198,7 @@ content_hash: sha256:ff34458ec27af6ab2f7aceab042a931b015e6ab83008403ab13e58719a2
 
 解决方案：阔折叠外屏/阔直板的竖向高度小于直板机，实现弹框时建议使用如下几种实现方式：
 
-1. 使用[自适应布局](bpta-multi-device-adaptive-layout.md)实现弹框布局，当容器组件尺寸发生变化时，可自动适应调整宽高。
+1. 使用[适应性布局](bpta-multi-device-adaptive-layout.md)实现弹框布局，当容器组件尺寸发生变化时，可自动适应调整宽高。
 2. 使用[constraintSize](../harmonyos-references/ts-universal-attributes-size.md#constraintsize)约束弹框高度最大不超过父组件的90%，避免弹框内容截断。
 
 **应用页面有截断/留白**

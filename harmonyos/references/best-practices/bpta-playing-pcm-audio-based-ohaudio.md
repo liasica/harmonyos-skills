@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pc
 title: 基于OHAudio播放PCM音频
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频播放系列开发实践 > 基于OHAudio播放PCM音频
 category: best-practices
-scraped_at: 2026-12-19T07:35:25+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:6bf1257e59d78b0d14df64e884be73ba5bf3b3337466d01249a8c538a2e0de0c
+scraped_at: 2026-12-29T10:56:49+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:8c9de55bb177d90b7940d4688107a399edd7bf6b390a3f584e993ed4f1f914f4
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ OHAudio是用于音频播放的Native API，仅支持PCM格式的音频。指导
 
 本文是音频播放系列文章的第2篇，实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/qGyz5NiuTBShTwDOtj_KRg/zh-cn_image_0000002838605297.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=F177568D15317F91B2CE77EBF2FF5F78E9918A9B50270CCF94C6C5B4F761769F) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/YrhuqfGbQEClZ7kpSEVMkg/zh-cn_image_0000002838725303.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=A40E1CFF866C40795755074AE2DBB50C20D969593462A64162CC09A8F6C782DD) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/t9X-u2P3TzaB4j2i0qsqHw/zh-cn_image_0000002810605380.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=74431805BEB31D8B20B80CC4ECD3DB9C8DC614317CF0CA2CAC361E829BD8E074)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/FIln5EEXSHm1Wmc6zMCjxQ/en-us_image_0000003600141444.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F13419C79DDD5B5872472BD190811B86A1B9D026DAA726F6F7347F92F3CCC12) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/rbfxWlosSEi0dBDBJ3Cipw/en-us_image_0000003600199986.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA2DFB94D72F0B3D80B818B6B58797923784F2F2E0031E61F9443CB463C6C7E3) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/OTm_i9puR1ylfui-wayCOw/en-us_image_0000003600199990.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CD0A183F28F55D145B7379689880FF195DDB4FB79A2B53FCA32B8328BD475E8)
 
 ## 场景分析
 
@@ -26,7 +26,7 @@ OHAudio是用于音频播放的Native API，仅支持PCM格式的音频。指导
 | [切换歌曲播放](bpta-playing-pcm-audio-based-ohaudio.md#切换歌曲播放) | 点击上一首、下一首或歌单列表中的其他歌曲来进行切换歌曲播放。 | 调用[OH\_AudioStreamBuilder\_SetRendererWriteDataCallback()](../harmonyos-references/capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_setrendererwritedatacallback)接口，设置写入音频数据的回调。在回调函数中，  将获取到的不同的歌曲资源写入数据缓冲区，实现播放不同歌曲的功能。 |
 | [倍速设置](bpta-playing-pcm-audio-based-ohaudio.md#倍速设置) | 滑动倍速调节面板调节播放速度。 | 使用[OH\_AudioRenderer\_SetSpeed()](../harmonyos-references/capi-native-audiorenderer-h.md#oh_audiorenderer_setspeed)设置播放倍速。 |
 | [音量设置](bpta-playing-pcm-audio-based-ohaudio.md#音量设置) | 滑动音量调节面板调节播放音量。 | 使用[OH\_AudioRenderer\_SetVolume()](../harmonyos-references/capi-native-audiorenderer-h.md#oh_audiorenderer_setvolume)设置播放音量。 |
-| [接入播控中心](bpta-playing-pcm-audio-based-audiorenderer.md#接入播控中心) | 通过播控中心，控制播放、暂停、切换音频、调整播放进度、切换循环模式 | 具体原理、方案和开发步骤参考[接入播控中心](bpta-playing-pcm-audio-based-audiorenderer.md#接入播控中心)。本篇文章不再赘述。 |
+| [接入播控中心](bpta-playing-pcm-audio-based-audiorenderer.md#接入播控中心) | 通过播控中心，控制播放、暂停、切换音频、调整播放进度、切换循环模式。 | 具体原理、方案和开发步骤参考[接入播控中心](bpta-playing-pcm-audio-based-audiorenderer.md#接入播控中心)。本篇文章不再赘述。 |
 | [后台播放](bpta-playing-pcm-audio-based-audiorenderer.md#后台播放) | 音频切换到后台播放。 | 具体原理、方案和开发步骤参考[后台播放](bpta-playing-pcm-audio-based-audiorenderer.md#后台播放)。本篇文章不再赘述。 |
 | [接入播控中心冷启动和历史歌单](bpta-playing-pcm-audio-based-audiorenderer.md#接入播控中心冷启动和历史歌单) | 应用退出后，播控中心显示历史歌单，点击播控中心播放按钮拉起应用播放，或者点击歌单拉起应用播放。 | 具体原理、方案和开发步骤参考[接入播控中心冷启动和历史歌单](bpta-playing-pcm-audio-based-audiorenderer.md#接入播控中心冷启动和历史歌单)。本篇文章不再赘述。 |
 | [低功耗音频播放](../harmonyos-guides/power-saving-for-playback.md) | 低功耗音频播放是一种通过软硬芯协同设计实现的音频渲染方案。其核心机制是增大音频渲染器的内部缓存，使系统能够一次性填充大量音频数据，从而允许主处理器长时间休眠，减少频繁处理音频数据的功耗，显著降低系统级功耗负载。 | 具体介绍和实现方案参考：[低功耗音频播放](../harmonyos-guides/power-saving-for-playback.md)。 |
@@ -37,7 +37,7 @@ OHAudio是用于音频播放的Native API，仅支持PCM格式的音频。指导
 
 通过[OHAudio](../harmonyos-references/capi-ohaudio.md)接口实现核心音频播放控制能力，包括音频资源加载、播放、暂停、停止及退出等操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/7MR-Y188ReaPFDklvWKdfw/zh-cn_image_0000002810445402.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=33D78226D9495074C609F252F8627D140D046241EA1B7B04925A0C23891D9E0D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/dOHgLciRQ76de_-UGvQleg/en-us_image_0000003600141445.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EA5DD47A7E94B8A0B46B2EA8D9E5BE3B146971B44B08006C9AE072178E55354 "Click to enlarge")
 
 ### 实现原理
 
@@ -47,203 +47,197 @@ OHAudio是用于音频播放的Native API，仅支持PCM格式的音频。指导
 
 1. 创建音频流构造器实例。
 
-```cpp
-void OHAudioPlayer::InitPlayer() {
-    // Check the residual status of the previous player
-    if ((audioRenderer != nullptr) || (rendererBuilder != nullptr) || (audioFileOprInfo != nullptr)) {
-        OH_LOG_INFO(LOG_APP, "Previous audio player or builder or fileInfo remained and release it.");
-        ReleasePlayer();
-    }
+   ```cpp
+   void OHAudioPlayer::InitPlayer() {
+       // Check the residual status of the previous player
+       if ((audioRenderer != nullptr) || (rendererBuilder != nullptr) || (audioFileOprInfo != nullptr)) {
+           OH_LOG_INFO(LOG_APP, "Previous audio player or builder or fileInfo remained and release it.");
+           ReleasePlayer();
+       }
 
-    // Create stream builder
-    OH_AudioStream_Type streamType = AUDIOSTREAM_TYPE_RENDERER;
-    auto ret = OH_AudioStreamBuilder_Create(&rendererBuilder, streamType);
-    if (ret != AUDIOSTREAM_SUCCESS) {
-        OH_LOG_ERROR(LOG_APP, "Create stream builder failed, ret: %{public}d", ret);
-        return;
-    }
+       // Create stream builder
+       OH_AudioStream_Type streamType = AUDIOSTREAM_TYPE_RENDERER;
+       auto ret = OH_AudioStreamBuilder_Create(&rendererBuilder, streamType);
+       if (ret != AUDIOSTREAM_SUCCESS) {
+           OH_LOG_ERROR(LOG_APP, "Create stream builder failed, ret: %{public}d", ret);
+           return;
+       }
 
-//    ret = OH_AudioStreamBuilder_SetLatencyMode(rendererBuilder, AUDIOSTREAM_LATENCY_MODE_FAST);
-    if (ret != AUDIOSTREAM_SUCCESS) {
-        OH_LOG_ERROR(LOG_APP, "Set latencyMode failed, ret: %{public}d", ret);
-        return;
-    }
-    OH_LOG_INFO(LOG_APP, "Set latencyMode success, ret: %{public}d", ret);
+   //    ret = OH_AudioStreamBuilder_SetLatencyMode(rendererBuilder, AUDIOSTREAM_LATENCY_MODE_FAST);
+       if (ret != AUDIOSTREAM_SUCCESS) {
+           OH_LOG_ERROR(LOG_APP, "Set latencyMode failed, ret: %{public}d", ret);
+           return;
+       }
+       OH_LOG_INFO(LOG_APP, "Set latencyMode success, ret: %{public}d", ret);
 
-    // New audioFileOprInfo instance
-    audioFileOprInfo = new AudioFileOprInfo();
+       // New audioFileOprInfo instance
+       audioFileOprInfo = new AudioFileOprInfo();
 
-    // Configure audio parameters
-    // Set audio sample rate
-    (void)OH_AudioStreamBuilder_SetSamplingRate(rendererBuilder, 48000);
-    // Set audio channel count
-    (void)OH_AudioStreamBuilder_SetChannelCount(rendererBuilder, 2);
-    // Set audio sample format
-    (void)OH_AudioStreamBuilder_SetSampleFormat(rendererBuilder, AUDIOSTREAM_SAMPLE_S16LE);
-    // Set audio encode type
-    (void)OH_AudioStreamBuilder_SetEncodingType(rendererBuilder, AUDIOSTREAM_ENCODING_TYPE_RAW);
-    // Set audio render info
-    (void)OH_AudioStreamBuilder_SetRendererInfo(rendererBuilder, AUDIOSTREAM_USAGE_MUSIC);
-    SecondBufferWalk = (48000 * 2 * 16) / 8;
-    // Configure audio callback
-    // Set audio interrupt callback
-    (void)OH_AudioStreamBuilder_SetRendererInterruptCallback(rendererBuilder, OnAudioInterruptEvent, nullptr);
-    // Set audio render error callback
-    (void)OH_AudioStreamBuilder_SetRendererErrorCallback(rendererBuilder, OnAudioErrorEvent, nullptr);
-    // Set audio render write data callback
-    (void)OH_AudioStreamBuilder_SetRendererWriteDataCallback(rendererBuilder, OnAudioRendererWriteDataEvent,
-                                                             reinterpret_cast<void *>(audioFileOprInfo));
+       // Configure audio parameters
+       // Set audio sample rate
+       (void)OH_AudioStreamBuilder_SetSamplingRate(rendererBuilder, 48000);
+       // Set audio channel count
+       (void)OH_AudioStreamBuilder_SetChannelCount(rendererBuilder, 2);
+       // Set audio sample format
+       (void)OH_AudioStreamBuilder_SetSampleFormat(rendererBuilder, AUDIOSTREAM_SAMPLE_S16LE);
+       // Set audio encode type
+       (void)OH_AudioStreamBuilder_SetEncodingType(rendererBuilder, AUDIOSTREAM_ENCODING_TYPE_RAW);
+       // Set audio render info
+       (void)OH_AudioStreamBuilder_SetRendererInfo(rendererBuilder, AUDIOSTREAM_USAGE_MUSIC);
+       SecondBufferWalk = (48000 * 2 * 16) / 8;
+       // Configure audio callback
+       // Set audio interrupt callback
+       (void)OH_AudioStreamBuilder_SetRendererInterruptCallback(rendererBuilder, OnAudioInterruptEvent, nullptr);
+       // Set audio render error callback
+       (void)OH_AudioStreamBuilder_SetRendererErrorCallback(rendererBuilder, OnAudioErrorEvent, nullptr);
+       // Set audio render write data callback
+       (void)OH_AudioStreamBuilder_SetRendererWriteDataCallback(rendererBuilder, OnAudioRendererWriteDataEvent,
+                                                                reinterpret_cast<void *>(audioFileOprInfo));
 
-    ret = OH_AudioStreamBuilder_GenerateRenderer(rendererBuilder, &audioRenderer);
-    if (ret != AUDIOSTREAM_SUCCESS) {
-        OH_LOG_ERROR(LOG_APP, "Create audio renderer failed, ret: %{public}d", ret);
-        ReleasePlayer();
-    }
-    OH_LOG_INFO(LOG_APP, "Init player successfully.");
-}
-```
+       ret = OH_AudioStreamBuilder_GenerateRenderer(rendererBuilder, &audioRenderer);
+       if (ret != AUDIOSTREAM_SUCCESS) {
+           OH_LOG_ERROR(LOG_APP, "Create audio renderer failed, ret: %{public}d", ret);
+           ReleasePlayer();
+       }
+       OH_LOG_INFO(LOG_APP, "Init player successfully.");
+   }
+   ```
+2. 加载歌曲资源。
 
-1. 加载歌曲资源。
+   ```cpp
+   void OHAudioPlayer::LoadSongInfo(uint32_t songFd, uint32_t songFileSize, uint32_t songDuration,
+                                    uint32_t songFileOffset) {
+       if (audioFileOprInfo == nullptr) {
+           OH_LOG_ERROR(LOG_APP, "The audioFileOprInfo is null.");
+           return;
+       }
 
-```cpp
-void OHAudioPlayer::LoadSongInfo(uint32_t songFd, uint32_t songFileSize, uint32_t songDuration,
-                                 uint32_t songFileOffset) {
-    if (audioFileOprInfo == nullptr) {
-        OH_LOG_ERROR(LOG_APP, "The audioFileOprInfo is null.");
-        return;
-    }
+       audioFileOprInfo->songFd = songFd;
+       audioFileOprInfo->songFileSize = songFileSize;
+       audioFileOprInfo->songDuration = songDuration;
+       audioFileOprInfo->songFileOffset = songFileOffset;
+       audioFileOprInfo->songCurrentOffset = 0;
+       (void)lseek(audioFileOprInfo->songFd, songFileOffset, SEEK_SET);
 
-    audioFileOprInfo->songFd = songFd;
-    audioFileOprInfo->songFileSize = songFileSize;
-    audioFileOprInfo->songDuration = songDuration;
-    audioFileOprInfo->songFileOffset = songFileOffset;
-    audioFileOprInfo->songCurrentOffset = 0;
-    (void)lseek(audioFileOprInfo->songFd, songFileOffset, SEEK_SET);
+       OH_LOG_INFO(LOG_APP,
+                   "Load song information successfully. "
+                   "Song fd: %{public}d, "
+                   "file size: %{public}d, "
+                   "Song duration: %{public}d."
+                   "file offset: %{public}d.",
+                   songFd, songFileSize, songDuration, songFileOffset);
+   }
+   ```
+3. 调用[OH\_AudioStreamBuilder\_SetRendererWriteDataCallback()](../harmonyos-references/capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_setrendererwritedatacallback)接口设置写入音频数据的回调函数，将获取的歌曲资源写入回调函数中，实现资源加载。
 
-    OH_LOG_INFO(LOG_APP,
-                "Load song information successfully. "
-                "Song fd: %{public}d, "
-                "file size: %{public}d, "
-                "Song duration: %{public}d."
-                "file offset: %{public}d.",
-                songFd, songFileSize, songDuration, songFileOffset);
-}
-```
+   ```cpp
+   // Custom data write function
+   static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused]] OH_AudioRenderer *audioRenderer,
+                                                                     void *userData, void *audioData,
+                                                                     int32_t audioDataSize) {
+       auto audioFileOprInfo = reinterpret_cast<AudioFileOprInfo *>(userData);
+       auto readSize = read(audioFileOprInfo->songFd, audioData, audioDataSize);
+       audioFileOprInfo->songCurrentOffset += audioDataSize;
+       if (audioFileOprInfo->songCurrentOffset >= audioFileOprInfo->songFileSize) {
+           audioFileOprInfo->songCurrentOffset = audioFileOprInfo->songFileSize;
+       }
+       if ((readSize < 0) || (readSize > audioDataSize)) {
+           OH_LOG_ERROR(LOG_APP, "Read audio data error.");
+           return AUDIO_DATA_CALLBACK_RESULT_INVALID;
+       }
+       if (readSize == 0) {
+           OH_LOG_INFO(LOG_APP, "Read audio file end.");
+           audioFileOprInfo->isReadEnd = true;
+           if (audioFileOprInfo->isNeedLoop) {
+               OH_LOG_INFO(LOG_APP, "Need to loop play and reset fd to file head.");
+               (void)lseek(audioFileOprInfo->songFd, 0, SEEK_SET);
+               audioFileOprInfo->isReadEnd = false;
+           }
+       }
 
-1. 调用[OH\_AudioStreamBuilder\_SetRendererWriteDataCallback()](../harmonyos-references/capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_setrendererwritedatacallback)接口设置写入音频数据的回调函数，将获取的歌曲资源写入回调函数中，实现资源加载。
+       return AUDIO_DATA_CALLBACK_RESULT_VALID;
+   }
+   ```
+4. 播放音频。
 
-```cpp
-// Custom data write function
-static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused]] OH_AudioRenderer *audioRenderer,
-                                                                  void *userData, void *audioData,
-                                                                  int32_t audioDataSize) {
-    auto audioFileOprInfo = reinterpret_cast<AudioFileOprInfo *>(userData);
-    auto readSize = read(audioFileOprInfo->songFd, audioData, audioDataSize);
-    audioFileOprInfo->songCurrentOffset += audioDataSize;
-    if (audioFileOprInfo->songCurrentOffset >= audioFileOprInfo->songFileSize) {
-        audioFileOprInfo->songCurrentOffset = audioFileOprInfo->songFileSize;
-    }
-    if ((readSize < 0) || (readSize > audioDataSize)) {
-        OH_LOG_ERROR(LOG_APP, "Read audio data error.");
-        return AUDIO_DATA_CALLBACK_RESULT_INVALID;
-    }
-    if (readSize == 0) {
-        OH_LOG_INFO(LOG_APP, "Read audio file end.");
-        audioFileOprInfo->isReadEnd = true;
-        if (audioFileOprInfo->isNeedLoop) {
-            OH_LOG_INFO(LOG_APP, "Need to loop play and reset fd to file head.");
-            (void)lseek(audioFileOprInfo->songFd, 0, SEEK_SET);
-            audioFileOprInfo->isReadEnd = false;
-        }
-    }
+   ```cpp
+   void OHAudioPlayer::PlaySong() {
+       if (audioRenderer == nullptr) {
+           OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
+           return;
+       }
 
-    return AUDIO_DATA_CALLBACK_RESULT_VALID;
-}
-```
+       auto ret = OH_AudioRenderer_Start(audioRenderer);
+       if (ret != AUDIOSTREAM_SUCCESS) {
+           OH_LOG_ERROR(LOG_APP, "Play song failed, ret: %{public}d", ret);
+           return;
+       }
 
-1. 播放音频。
+       OH_LOG_INFO(LOG_APP, "Play song successfully.");
+   }
+   ```
+5. 暂停播放。
 
-```cpp
-void OHAudioPlayer::PlaySong() {
-    if (audioRenderer == nullptr) {
-        OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
-        return;
-    }
+   ```cpp
+   void OHAudioPlayer::PauseSong() {
+       if (audioRenderer == nullptr) {
+           OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
+           return;
+       }
 
-    auto ret = OH_AudioRenderer_Start(audioRenderer);
-    if (ret != AUDIOSTREAM_SUCCESS) {
-        OH_LOG_ERROR(LOG_APP, "Play song failed, ret: %{public}d", ret);
-        return;
-    }
+       auto ret = OH_AudioRenderer_Pause(audioRenderer);
+       if (ret != AUDIOSTREAM_SUCCESS) {
+           OH_LOG_ERROR(LOG_APP, "Pause song failed, ret: %{public}d", ret);
+           return;
+       }
 
-    OH_LOG_INFO(LOG_APP, "Play song successfully.");
-}
-```
+       OH_LOG_INFO(LOG_APP, "Pause song successfully.");
+   }
+   ```
+6. 停止播放。
 
-1. 暂停播放。
+   ```cpp
+   void OHAudioPlayer::StopSong() {
+       if (audioRenderer == nullptr) {
+           OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
+           return;
+       }
 
-```cpp
-void OHAudioPlayer::PauseSong() {
-    if (audioRenderer == nullptr) {
-        OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
-        return;
-    }
+       auto ret = OH_AudioRenderer_Stop(audioRenderer);
+       if (ret != AUDIOSTREAM_SUCCESS) {
+           OH_LOG_ERROR(LOG_APP, "Stop song failed, ret: %{public}d", ret);
+           return;
+       }
+       ret = OH_AudioRenderer_Flush(audioRenderer);
+       if (ret != AUDIOSTREAM_SUCCESS) {
+           OH_LOG_ERROR(LOG_APP, "Flush song failed, ret: %{public}d", ret);
+           return;
+       }
+       OH_LOG_INFO(LOG_APP, "Stop song successfully.");
+   }
+   ```
+7. 释放实例，退出播放。
 
-    auto ret = OH_AudioRenderer_Pause(audioRenderer);
-    if (ret != AUDIOSTREAM_SUCCESS) {
-        OH_LOG_ERROR(LOG_APP, "Pause song failed, ret: %{public}d", ret);
-        return;
-    }
+   ```cpp
+   void OHAudioPlayer::ReleasePlayer() {
+       if (rendererBuilder != nullptr) {
+           OH_AudioStreamBuilder_Destroy(rendererBuilder);
+           rendererBuilder = nullptr;
+       }
 
-    OH_LOG_INFO(LOG_APP, "Pause song successfully.");
-}
-```
+       if (audioRenderer != nullptr) {
+           OH_AudioRenderer_Release(audioRenderer);
+           audioRenderer = nullptr;
+       }
 
-1. 停止播放。
+       if (audioFileOprInfo != nullptr) {
+           delete audioFileOprInfo;
+           audioFileOprInfo = nullptr;
+       }
 
-```cpp
-void OHAudioPlayer::StopSong() {
-    if (audioRenderer == nullptr) {
-        OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
-        return;
-    }
-
-    auto ret = OH_AudioRenderer_Stop(audioRenderer);
-    if (ret != AUDIOSTREAM_SUCCESS) {
-        OH_LOG_ERROR(LOG_APP, "Stop song failed, ret: %{public}d", ret);
-        return;
-    }
-    ret = OH_AudioRenderer_Flush(audioRenderer);
-    if (ret != AUDIOSTREAM_SUCCESS) {
-        OH_LOG_ERROR(LOG_APP, "Flush song failed, ret: %{public}d", ret);
-        return;
-    }
-    OH_LOG_INFO(LOG_APP, "Stop song successfully.");
-}
-```
-
-1. 释放实例，退出播放。
-
-```cpp
-void OHAudioPlayer::ReleasePlayer() {
-    if (rendererBuilder != nullptr) {
-        OH_AudioStreamBuilder_Destroy(rendererBuilder);
-        rendererBuilder = nullptr;
-    }
-
-    if (audioRenderer != nullptr) {
-        OH_AudioRenderer_Release(audioRenderer);
-        audioRenderer = nullptr;
-    }
-
-    if (audioFileOprInfo != nullptr) {
-        delete audioFileOprInfo;
-        audioFileOprInfo = nullptr;
-    }
-
-    OH_LOG_INFO(LOG_APP, "Release player successfully.");
-}
-```
+       OH_LOG_INFO(LOG_APP, "Release player successfully.");
+   }
+   ```
 
 ## 跳转播放
 
@@ -251,7 +245,7 @@ void OHAudioPlayer::ReleasePlayer() {
 
 通过点击或拖动进度条精准跳转到指定时间进行播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/WgzYTl9bTAK_lSmslG3h4Q/zh-cn_image_0000002838725303.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5CA104B27C0DEF80649DAFFF6BCCE5DCEBAC99A67986397DF6E7CEAEB20FFEC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/WeuzF2NUR1qYYe5qQzYamQ/en-us_image_0000003600199986.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F811D555A11D69A3DFFC1BBE7EA8457D2EA56F72B9D635D24A12C2A10F028CD)
 
 ### 实现原理
 
@@ -271,95 +265,92 @@ void OHAudioPlayer::ReleasePlayer() {
 
 1. 根据配置信息，计算每1秒PCM对应的字节数。
 
-```cpp
-// Configure audio parameters
-// Set audio sample rate
-(void)OH_AudioStreamBuilder_SetSamplingRate(rendererBuilder, 48000);
-// Set audio channel count
-(void)OH_AudioStreamBuilder_SetChannelCount(rendererBuilder, 2);
-// Set audio sample format
-(void)OH_AudioStreamBuilder_SetSampleFormat(rendererBuilder, AUDIOSTREAM_SAMPLE_S16LE);
-// ...
-SecondBufferWalk = (48000 * 2 * 16) / 8;
-```
+   ```cpp
+   // Configure audio parameters
+   // Set audio sample rate
+   (void)OH_AudioStreamBuilder_SetSamplingRate(rendererBuilder, 48000);
+   // Set audio channel count
+   (void)OH_AudioStreamBuilder_SetChannelCount(rendererBuilder, 2);
+   // Set audio sample format
+   (void)OH_AudioStreamBuilder_SetSampleFormat(rendererBuilder, AUDIOSTREAM_SAMPLE_S16LE);
+   // ...
+   SecondBufferWalk = (48000 * 2 * 16) / 8;
+   ```
+2. 计算目标时间对应的音频帧起始位置。
 
-1. 计算目标时间对应的音频帧起始位置。
+   ```cpp
+   // Get audio file offset value by seek timeStamp
+   static uint32_t GetAudioFileOffset(uint32_t songDuration, float targetTimeStamp, uint32_t fileSize) {
+       uint32_t fileOffset = floor((targetTimeStamp / songDuration) * fileSize);
+       uint32_t frameOffset = fileOffset - fileOffset % OHAudioPlayer::GetInstance().SecondBufferWalk;
+       OH_LOG_INFO(LOG_APP,
+                   "file offset: %{public}d,"
+                   "frame offset: %{public}d",
+                   fileOffset, frameOffset);
+       return frameOffset;
+   }
+   ```
+3. 执行跳转方法，计算出对应的起始位置。
 
-```cpp
-// Get audio file offset value by seek timeStamp
-static uint32_t GetAudioFileOffset(uint32_t songDuration, float targetTimeStamp, uint32_t fileSize) {
-    uint32_t fileOffset = floor((targetTimeStamp / songDuration) * fileSize);
-    uint32_t frameOffset = fileOffset - fileOffset % OHAudioPlayer::GetInstance().SecondBufferWalk;
-    OH_LOG_INFO(LOG_APP,
-                "file offset: %{public}d,"
-                "frame offset: %{public}d",
-                fileOffset, frameOffset);
-    return frameOffset;
-}
-```
+   ```cpp
+   void OHAudioPlayer::SeekPlaySong(uint32_t timeStamp) {
+       if (audioRenderer == nullptr) {
+           OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
+           return;
+       }
+       OH_LOG_INFO(LOG_APP, "ms is %{public}d in SeekPlaySong", timeStamp);
+       auto fileOffset = GetAudioFileOffset(audioFileOprInfo->songDuration, timeStamp, audioFileOprInfo->songFileSize);
+       audioFileOprInfo->songCurrentOffset = fileOffset;
+       // Add whole file offset value
+       fileOffset += audioFileOprInfo->songFileOffset;
+       OH_LOG_INFO(LOG_APP, "current offset is  %{public}d , songCurrentOffset is %{public}d ,fileOffset is %{public}d ",
+                   audioFileOprInfo->songCurrentOffset, audioFileOprInfo->songFileOffset, fileOffset);
 
-1. 执行跳转方法，计算出对应的起始位置。
+       auto pos = lseek(audioFileOprInfo->songFd, fileOffset, SEEK_SET);
+       if (pos == -1) {
+           OH_LOG_ERROR(LOG_APP, "Seek position failed.");
+           return;
+       }
 
-```cpp
-void OHAudioPlayer::SeekPlaySong(uint32_t timeStamp) {
-    if (audioRenderer == nullptr) {
-        OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
-        return;
-    }
-    OH_LOG_INFO(LOG_APP, "ms is %{public}d in SeekPlaySong", timeStamp);
-    auto fileOffset = GetAudioFileOffset(audioFileOprInfo->songDuration, timeStamp, audioFileOprInfo->songFileSize);
-    audioFileOprInfo->songCurrentOffset = fileOffset;
-    // Add whole file offset value
-    fileOffset += audioFileOprInfo->songFileOffset;
-    OH_LOG_INFO(LOG_APP, "current offset is  %{public}d , songCurrentOffset is %{public}d ,fileOffset is %{public}d ",
-                audioFileOprInfo->songCurrentOffset, audioFileOprInfo->songFileOffset, fileOffset);
+       if (pos == audioFileOprInfo->songFileSize) {
+           audioFileOprInfo->isReadEnd = true;
+           OH_LOG_INFO(LOG_APP, "Seek audio file end.");
+           return;
+       }
 
-    auto pos = lseek(audioFileOprInfo->songFd, fileOffset, SEEK_SET);
-    if (pos == -1) {
-        OH_LOG_ERROR(LOG_APP, "Seek position failed.");
-        return;
-    }
+       OH_LOG_INFO(LOG_APP, "Seek position successfully.");
+   }
+   ```
+4. 在[OH\_AudioStreamBuilder\_SetRendererWriteDataCallback()](../harmonyos-references/capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_setrendererwritedatacallback)设置的回调函数中，从对应的起始位置开始获取歌曲资源并写入回调中，从而实现跳转播放。
 
-    if (pos == audioFileOprInfo->songFileSize) {
-        audioFileOprInfo->isReadEnd = true;
-        OH_LOG_INFO(LOG_APP, "Seek audio file end.");
-        return;
-    }
+   ```cpp
+   // Custom data write function
+   static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused]] OH_AudioRenderer *audioRenderer,
+                                                                     void *userData, void *audioData,
+                                                                     int32_t audioDataSize) {
+       auto audioFileOprInfo = reinterpret_cast<AudioFileOprInfo *>(userData);
+       auto readSize = read(audioFileOprInfo->songFd, audioData, audioDataSize);
+       audioFileOprInfo->songCurrentOffset += audioDataSize;
+       if (audioFileOprInfo->songCurrentOffset >= audioFileOprInfo->songFileSize) {
+           audioFileOprInfo->songCurrentOffset = audioFileOprInfo->songFileSize;
+       }
+       if ((readSize < 0) || (readSize > audioDataSize)) {
+           OH_LOG_ERROR(LOG_APP, "Read audio data error.");
+           return AUDIO_DATA_CALLBACK_RESULT_INVALID;
+       }
+       if (readSize == 0) {
+           OH_LOG_INFO(LOG_APP, "Read audio file end.");
+           audioFileOprInfo->isReadEnd = true;
+           if (audioFileOprInfo->isNeedLoop) {
+               OH_LOG_INFO(LOG_APP, "Need to loop play and reset fd to file head.");
+               (void)lseek(audioFileOprInfo->songFd, 0, SEEK_SET);
+               audioFileOprInfo->isReadEnd = false;
+           }
+       }
 
-    OH_LOG_INFO(LOG_APP, "Seek position successfully.");
-}
-```
-
-1. 在[OH\_AudioStreamBuilder\_SetRendererWriteDataCallback()](../harmonyos-references/capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_setrendererwritedatacallback)设置的回调函数中，从对应的起始位置开始获取歌曲资源并写入回调中，从而实现跳转播放。
-
-```cpp
-// Custom data write function
-static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused]] OH_AudioRenderer *audioRenderer,
-                                                                  void *userData, void *audioData,
-                                                                  int32_t audioDataSize) {
-    auto audioFileOprInfo = reinterpret_cast<AudioFileOprInfo *>(userData);
-    auto readSize = read(audioFileOprInfo->songFd, audioData, audioDataSize);
-    audioFileOprInfo->songCurrentOffset += audioDataSize;
-    if (audioFileOprInfo->songCurrentOffset >= audioFileOprInfo->songFileSize) {
-        audioFileOprInfo->songCurrentOffset = audioFileOprInfo->songFileSize;
-    }
-    if ((readSize < 0) || (readSize > audioDataSize)) {
-        OH_LOG_ERROR(LOG_APP, "Read audio data error.");
-        return AUDIO_DATA_CALLBACK_RESULT_INVALID;
-    }
-    if (readSize == 0) {
-        OH_LOG_INFO(LOG_APP, "Read audio file end.");
-        audioFileOprInfo->isReadEnd = true;
-        if (audioFileOprInfo->isNeedLoop) {
-            OH_LOG_INFO(LOG_APP, "Need to loop play and reset fd to file head.");
-            (void)lseek(audioFileOprInfo->songFd, 0, SEEK_SET);
-            audioFileOprInfo->isReadEnd = false;
-        }
-    }
-
-    return AUDIO_DATA_CALLBACK_RESULT_VALID;
-}
-```
+       return AUDIO_DATA_CALLBACK_RESULT_VALID;
+   }
+   ```
 
 ## 静音播放
 
@@ -367,7 +358,7 @@ static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused
 
 通过界面按钮切换音频播放静音状态，实现一键开启或关闭静音。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/pYDJkYHeS6eYyZm-hwXZrg/zh-cn_image_0000002838605299.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE8C45289D18627E375090146351A9C6A696C126E2C1E0FD7C866166555CED7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/CuOSHsd6QmG4UGmMrpebZA/en-us_image_0000003600199987.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DE6384417997AF9F4402B2B2284C48A88C567427E052567E54E55C525AED808)
 
 ### 实现原理
 
@@ -400,7 +391,7 @@ void OHAudioPlayer::SetSilentMode(bool isSilentMode) {
 
 点击上一首、下一首或歌单列表中的其他歌曲来进行切换歌曲播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/9h6re8MxTgu8yJN2K926cg/zh-cn_image_0000002838725305.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B95E44B3EBB434C7A6C5C53268403D7C3FB38A1A6482601016C1482124B0D84)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/K5y3xs7cQx-avLzcgQ9HSA/en-us_image_0000003600081499.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF0D8B5EB157DBBD4443DE29CD3DFECE8910AC94A6FD0656A8BDAB3395142FB5)
 
 ### 实现原理
 
@@ -410,86 +401,84 @@ void OHAudioPlayer::SetSilentMode(bool isSilentMode) {
 
 1. 停止当前播放的歌曲，并且清空缓存，防止杂音。
 
-```cpp
-void OHAudioPlayer::StopSong() {
-    if (audioRenderer == nullptr) {
-        OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
-        return;
-    }
+   ```cpp
+   void OHAudioPlayer::StopSong() {
+       if (audioRenderer == nullptr) {
+           OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
+           return;
+       }
 
-    auto ret = OH_AudioRenderer_Stop(audioRenderer);
-    if (ret != AUDIOSTREAM_SUCCESS) {
-        OH_LOG_ERROR(LOG_APP, "Stop song failed, ret: %{public}d", ret);
-        return;
-    }
-    ret = OH_AudioRenderer_Flush(audioRenderer);
-    if (ret != AUDIOSTREAM_SUCCESS) {
-        OH_LOG_ERROR(LOG_APP, "Flush song failed, ret: %{public}d", ret);
-        return;
-    }
-    OH_LOG_INFO(LOG_APP, "Stop song successfully.");
-}
-```
+       auto ret = OH_AudioRenderer_Stop(audioRenderer);
+       if (ret != AUDIOSTREAM_SUCCESS) {
+           OH_LOG_ERROR(LOG_APP, "Stop song failed, ret: %{public}d", ret);
+           return;
+       }
+       ret = OH_AudioRenderer_Flush(audioRenderer);
+       if (ret != AUDIOSTREAM_SUCCESS) {
+           OH_LOG_ERROR(LOG_APP, "Flush song failed, ret: %{public}d", ret);
+           return;
+       }
+       OH_LOG_INFO(LOG_APP, "Stop song successfully.");
+   }
+   ```
+2. 根据切换模式，获取下一首歌曲的资源后，执行播放。
 
-1. 根据切换模式，获取下一首歌曲的资源后，执行播放。
+   ```typescript
+   async playNext() {
+     await this.stop();
+     let nextIndex = this.musicIndex;
+     switch (this.playMode) {
+       case MusicPlayMode.SINGLE_CYCLE:
+         break;
+       case MusicPlayMode.ORDER:
+         if (this.musicIndex === this.songList.length - 1) {
+           nextIndex = 0;
+         } else {
+           nextIndex += 1;
+         }
+         break;
+       case MusicPlayMode.RANDOM:
+         nextIndex = this.setRandom();
+         break;
+       default:
+         break;
+     }
+     this.updateMusicIndex(nextIndex);
+     await this.loadSongAsset();
+     Logger.info(TAG, `nextIndex is ${nextIndex}`);
+     await this.play();
+   }
+   ```
+3. 调用[OH\_AudioStreamBuilder\_SetRendererWriteDataCallback()](../harmonyos-references/capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_setrendererwritedatacallback)接口，设置写入音频数据的回调。在回调函数中，将获取到的不同的歌曲资源写入数据缓冲区，实现播放不同歌曲的功能。
 
-```typescript
-async playNext() {
-  await this.stop();
-  let nextIndex = this.musicIndex;
-  switch (this.playMode) {
-    case MusicPlayMode.SINGLE_CYCLE:
-      break;
-    case MusicPlayMode.ORDER:
-      if (this.musicIndex === this.songList.length - 1) {
-        nextIndex = 0;
-      } else {
-        nextIndex += 1;
-      }
-      break;
-    case MusicPlayMode.RANDOM:
-      nextIndex = this.setRandom();
-      break;
-    default:
-      break;
-  }
-  this.updateMusicIndex(nextIndex);
-  await this.loadSongAssent();
-  Logger.info(TAG, `nextIndex is ${nextIndex}`);
-  await this.play();
-}
-```
+   ```cpp
+   // Custom data write function
+   static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused]] OH_AudioRenderer *audioRenderer,
+                                                                     void *userData, void *audioData,
+                                                                     int32_t audioDataSize) {
+       auto audioFileOprInfo = reinterpret_cast<AudioFileOprInfo *>(userData);
+       auto readSize = read(audioFileOprInfo->songFd, audioData, audioDataSize);
+       audioFileOprInfo->songCurrentOffset += audioDataSize;
+       if (audioFileOprInfo->songCurrentOffset >= audioFileOprInfo->songFileSize) {
+           audioFileOprInfo->songCurrentOffset = audioFileOprInfo->songFileSize;
+       }
+       if ((readSize < 0) || (readSize > audioDataSize)) {
+           OH_LOG_ERROR(LOG_APP, "Read audio data error.");
+           return AUDIO_DATA_CALLBACK_RESULT_INVALID;
+       }
+       if (readSize == 0) {
+           OH_LOG_INFO(LOG_APP, "Read audio file end.");
+           audioFileOprInfo->isReadEnd = true;
+           if (audioFileOprInfo->isNeedLoop) {
+               OH_LOG_INFO(LOG_APP, "Need to loop play and reset fd to file head.");
+               (void)lseek(audioFileOprInfo->songFd, 0, SEEK_SET);
+               audioFileOprInfo->isReadEnd = false;
+           }
+       }
 
-1. 调用[OH\_AudioStreamBuilder\_SetRendererWriteDataCallback()](../harmonyos-references/capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_setrendererwritedatacallback)接口，设置写入音频数据的回调。在回调函数中，将获取到的不同的歌曲资源写入数据缓冲区，实现播放不同歌曲的功能。
-
-```cpp
-// Custom data write function
-static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused]] OH_AudioRenderer *audioRenderer,
-                                                                  void *userData, void *audioData,
-                                                                  int32_t audioDataSize) {
-    auto audioFileOprInfo = reinterpret_cast<AudioFileOprInfo *>(userData);
-    auto readSize = read(audioFileOprInfo->songFd, audioData, audioDataSize);
-    audioFileOprInfo->songCurrentOffset += audioDataSize;
-    if (audioFileOprInfo->songCurrentOffset >= audioFileOprInfo->songFileSize) {
-        audioFileOprInfo->songCurrentOffset = audioFileOprInfo->songFileSize;
-    }
-    if ((readSize < 0) || (readSize > audioDataSize)) {
-        OH_LOG_ERROR(LOG_APP, "Read audio data error.");
-        return AUDIO_DATA_CALLBACK_RESULT_INVALID;
-    }
-    if (readSize == 0) {
-        OH_LOG_INFO(LOG_APP, "Read audio file end.");
-        audioFileOprInfo->isReadEnd = true;
-        if (audioFileOprInfo->isNeedLoop) {
-            OH_LOG_INFO(LOG_APP, "Need to loop play and reset fd to file head.");
-            (void)lseek(audioFileOprInfo->songFd, 0, SEEK_SET);
-            audioFileOprInfo->isReadEnd = false;
-        }
-    }
-
-    return AUDIO_DATA_CALLBACK_RESULT_VALID;
-}
-```
+       return AUDIO_DATA_CALLBACK_RESULT_VALID;
+   }
+   ```
 
 ## 倍速设置
 
@@ -497,7 +486,7 @@ static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused
 
 滑动倍速调节面板调节播放速度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/sfT1qwsZQ-61YyyQnh3log/zh-cn_image_0000002810605380.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=050E1756B091E67CDF1357FAB85F09FF3189A60AD032B5C70792C3C19883E9CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/sRyNuusTTvClcC5UvdWvhQ/en-us_image_0000003600199990.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=D37E85790DE710BDE31DAF51B0FE89A581B0183510E46C8227EE75FFCC9987C5)
 
 ### 实现原理
 
@@ -507,41 +496,40 @@ static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused
 
 1. 通过调节面板获取速度值，传入[OH\_AudioRenderer\_SetSpeed()](../harmonyos-references/capi-native-audiorenderer-h.md#oh_audiorenderer_setspeed)接口中。
 
-```typescript
-Slider({
-  value: this.speed,
-  min: 0.25,
-  max: 4,
-  step: 0.25,
-  style: SliderStyle.OutSet
-})
-  .layoutWeight(1)
-  .showTips(true, this.speed.toString())
-  .showSteps(true)
-  .onChange((value: number, mode: SliderChangeMode) => {
-    this.speed = value;
-    MediaControlCenter.getInstance().setSpeed(this.speed);
-    Logger.info(TAG, 'value:' + value + 'mode:' + mode.toString());
-  })
-```
+   ```typescript
+   Slider({
+     value: this.speed,
+     min: 0.25,
+     max: 4,
+     step: 0.25,
+     style: SliderStyle.OutSet
+   })
+     .layoutWeight(1)
+     .showTips(true, this.speed.toString())
+     .showSteps(true)
+     .onChange((value: number, mode: SliderChangeMode) => {
+       this.speed = value;
+       MediaControlCenter.getInstance().setSpeed(this.speed);
+       Logger.info(TAG, 'value:' + value + 'mode:' + mode.toString());
+     })
+   ```
+2. 根据支持的倍数范围，通过[OH\_AudioRenderer\_SetSpeed()](../harmonyos-references/capi-native-audiorenderer-h.md#oh_audiorenderer_setspeed)接口设置播放的倍数值。
 
-1. 根据支持的倍数范围，通过[OH\_AudioRenderer\_SetSpeed()](../harmonyos-references/capi-native-audiorenderer-h.md#oh_audiorenderer_setspeed)接口设置播放的倍数值。
+   ```cpp
+   void OHAudioPlayer::SetPlayingSpeed(float speed) {
+       if (audioRenderer == nullptr) {
+           OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
+           return;
+       }
+       auto ret = OH_AudioRenderer_SetSpeed(audioRenderer, speed);
+       if (ret != AUDIOSTREAM_SUCCESS) {
+           OH_LOG_ERROR(LOG_APP, "Set playing speed failed, ret: %{public}d", ret);
+           return;
+       }
 
-```cpp
-void OHAudioPlayer::SetPlayingSpeed(float speed) {
-    if (audioRenderer == nullptr) {
-        OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
-        return;
-    }
-    auto ret = OH_AudioRenderer_SetSpeed(audioRenderer, speed);
-    if (ret != AUDIOSTREAM_SUCCESS) {
-        OH_LOG_ERROR(LOG_APP, "Set playing speed failed, ret: %{public}d", ret);
-        return;
-    }
-
-    OH_LOG_INFO(LOG_APP, "Set playing speed successfully.");
-}
-```
+       OH_LOG_INFO(LOG_APP, "Set playing speed successfully.");
+   }
+   ```
 
 ## 音量设置
 
@@ -549,7 +537,7 @@ void OHAudioPlayer::SetPlayingSpeed(float speed) {
 
 滑动音量调节面板调节播放音量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/k4TjeGKBQCO-uvyhS0FTDQ/zh-cn_image_0000002810605382.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8977C7F355101255B5AF82BC1CAE29E58B4FFADA554C797A8BFC2969A1453CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/oY9MSEF7QsS3J5G50VaBUQ/en-us_image_0000003600141446.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F3689D4CB4BF02070AB71D38B6B59F5F1D2B67E640C8392D981FF6823F536C7)
 
 ### 实现原理
 
@@ -559,40 +547,39 @@ void OHAudioPlayer::SetPlayingSpeed(float speed) {
 
 1. 通过调节面板获取音量值，传入[setVolume()](../harmonyos-references/arkts-apis-audio-audiorenderer.md#setvolume9)接口中。
 
-```typescript
-Slider({
-  value: this.volume,
-  min: 0,
-  max: 1,
-  step: 0.1,
-  style: SliderStyle.OutSet
-})
-  .showTips(false)
-  .layoutWeight(1)
-  .onChange((value: number, mode: SliderChangeMode) => {
-    this.volume = value;
-    // ...
-  })
-```
+   ```typescript
+   Slider({
+     value: this.volume,
+     min: 0,
+     max: 1,
+     step: 0.1,
+     style: SliderStyle.OutSet
+   })
+     .showTips(false)
+     .layoutWeight(1)
+     .onChange((value: number, mode: SliderChangeMode) => {
+       this.volume = value;
+       // ...
+     })
+   ```
+2. 调用[OH\_AudioRenderer\_SetVolume()](../harmonyos-references/capi-native-audiorenderer-h.md#oh_audiorenderer_setvolume)接口，第二个参数中传入设置的音量值，设置当前音频流音量。
 
-1. 调用[OH\_AudioRenderer\_SetVolume()](../harmonyos-references/capi-native-audiorenderer-h.md#oh_audiorenderer_setvolume)接口，第二个参数中传入设置的音量值，设置当前音频流音量。
+   ```cpp
+   void OHAudioPlayer::SetPlayingVolume(float volume) {
+       if (audioRenderer == nullptr) {
+           OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
+           return;
+       }
 
-```cpp
-void OHAudioPlayer::SetPlayingVolume(float volume) {
-    if (audioRenderer == nullptr) {
-        OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
-        return;
-    }
+       auto ret = OH_AudioRenderer_SetVolume(audioRenderer, volume);
+       if (ret != AUDIOSTREAM_SUCCESS) {
+           OH_LOG_ERROR(LOG_APP, "Set stream volume failed, ret: %{public}d", ret);
+           return;
+       }
 
-    auto ret = OH_AudioRenderer_SetVolume(audioRenderer, volume);
-    if (ret != AUDIOSTREAM_SUCCESS) {
-        OH_LOG_ERROR(LOG_APP, "Set stream volume failed, ret: %{public}d", ret);
-        return;
-    }
-
-    OH_LOG_INFO(LOG_APP, "Set stream volume successfully.");
-}
-```
+       OH_LOG_INFO(LOG_APP, "Set stream volume successfully.");
+   }
+   ```
 
 ## 示例代码
 

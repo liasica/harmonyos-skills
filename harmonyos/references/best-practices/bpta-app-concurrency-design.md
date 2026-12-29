@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-concur
 title: 应用并发设计
 breadcrumb: 最佳实践 > 应用架构 > 应用并发设计
 category: best-practices
-scraped_at: 2026-12-19T07:35:23+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:6b3b92d0aa21ed1e1d1607e795b0bc257c2a960c12d16fc90ce9f65254ddcbcc
+scraped_at: 2026-12-29T10:56:47+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:5e564687e563ae3dd19576203caa301a5339141ffca84ea6b02fbabf7ff8e0cc
 ---
 
 ## 概述
@@ -18,23 +18,22 @@ ArkTS是HarmonyOS APP的开发语言，它在保持TypeScript（简称TS）基�
 
 根据当前HarmonyOS APP开发过程中遇到的实际并发业务场景，总结提炼出如下典型场景，可供更多APP参考，设计其并发业务方案。
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | 场景编号 | 场景分类 | 场景名称 | 简述 |
-| 1 | 并发能力选择 | [耗时任务并发执行场景](bpta-app-concurrency-design.md#section15392153922413) | 相对独立的耗时任务放到单独的子线程中执行，推荐TaskPool |
-| 2 | [常驻任务并发执行场景](bpta-app-concurrency-design.md#section76941238135110) | 常驻的耗时任务放到单独的子线程中执行，推荐Worker |
-| 3 | [传统共享内存并发业务](bpta-app-concurrency-design.md#section196265243512) | 开发共享内存并发业务，推荐TaskPool和Worker的API |
-| 4 | [长时任务并发执行场景](bpta-app-concurrency-design.md#section484614505514) | 长时间运行的任务不独占线程执行，推荐TaskPool长时任务 |
-| 5 | 并发任务管理 | [多任务关联执行（串行顺序依赖）](bpta-app-concurrency-design.md#section843404931116) | 有顺序的任务不希望并发执行 |
-| 6 | [多任务关联执行（树状依赖）](bpta-app-concurrency-design.md#section154701412191218) | 任务存在依赖关系，等待依赖执行完再调度 |
-| 7 | [多任务同步等待结果（任务组）](bpta-app-concurrency-design.md#section13759133112128) | 多个任务等待全部结果返回后再进行后续操作 |
-| 8 | [多任务优先级调度](bpta-app-concurrency-design.md#section873704510120) | 设置不同任务的优先级 |
-| 9 | [任务延时调度](bpta-app-concurrency-design.md#section18304175813129) | 任务延时调度 |
-| 10 | 线程间通信 | [同语言线程间通信（ArkTS内）](bpta-app-concurrency-design.md#section35851753051) | 介绍ArkTS线程间通信机制 |
-| 11 | [跨语言多线程通信（C++与ArkTS）](bpta-app-concurrency-design.md#section101785720619) | 介绍C++与ArkTS线程间通信机制 |
-| 12 | [线程间模块共享（单例模式）](bpta-app-concurrency-design.md#section19259192873) | 介绍进程内单例场景 |
-| 13 | [线程间不可变数据共享](bpta-app-concurrency-design.md#section154816558122) | 介绍不可变数据共享场景 |
-| 14 | [生产者与消费者模式](bpta-app-concurrency-design.md#section9833163071612) | 介绍生产者与消费者模式 |
+| --- | --- | --- | --- |
+| 1 | 并发能力选择 | [耗时任务并发执行场景](bpta-app-concurrency-design.md#耗时任务并发执行场景) | 相对独立的耗时任务放到单独的子线程中执行，推荐TaskPool |
+| 2 | 并发能力选择 | [常驻任务并发执行场景](bpta-app-concurrency-design.md#常驻任务并发执行场景) | 常驻的耗时任务放到单独的子线程中执行，推荐Worker |
+| 3 | 并发能力选择 | [传统共享内存并发业务](bpta-app-concurrency-design.md#传统共享内存并发业务) | 开发共享内存并发业务，推荐TaskPool和Worker的API |
+| 4 | 并发能力选择 | [长时任务并发执行场景](bpta-app-concurrency-design.md#长时任务并发执行场景) | 长时间运行的任务不独占线程执行，推荐TaskPool长时任务 |
+| 5 | 并发任务管理 | [多任务关联执行（串行顺序依赖）](bpta-app-concurrency-design.md#多任务关联执行串行顺序依赖) | 有顺序的任务不希望并发执行 |
+| 6 | 并发任务管理 | [多任务关联执行（树状依赖）](bpta-app-concurrency-design.md#多任务关联执行树状依赖) | 任务存在依赖关系，等待依赖执行完再调度 |
+| 7 | 并发任务管理 | [多任务同步等待结果（任务组）](bpta-app-concurrency-design.md#多任务同步等待结果任务组) | 多个任务等待全部结果返回后再进行后续操作 |
+| 8 | 并发任务管理 | [多任务优先级调度](bpta-app-concurrency-design.md#多任务优先级调度) | 设置不同任务的优先级 |
+| 9 | 并发任务管理 | [任务延时调度](bpta-app-concurrency-design.md#任务延时调度) | 任务延时调度 |
+| 10 | 线程间通信 | [同语言线程间通信（ArkTS内）](bpta-app-concurrency-design.md#同语言线程间通信arkts内) | 介绍ArkTS线程间通信机制 |
+| 11 | 线程间通信 | [跨语言多线程通信（C++与ArkTS）](bpta-app-concurrency-design.md#跨语言多线程通信c与arkts) | 介绍C++与ArkTS线程间通信机制 |
+| 12 | 线程间通信 | [线程间模块共享（单例模式）](bpta-app-concurrency-design.md#线程间模块共享单例模式) | 介绍进程内单例场景 |
+| 13 | 线程间通信 | [线程间不可变数据共享](bpta-app-concurrency-design.md#线程间不可变数据共享) | 介绍不可变数据共享场景 |
+| 14 | 线程间通信 | [生产者与消费者模式](bpta-app-concurrency-design.md#生产者与消费者模式) | 介绍生产者与消费者模式 |
 
 ## 并发能力整体架构
 
@@ -42,35 +41,36 @@ ArkTS是HarmonyOS APP的开发语言，它在保持TypeScript（简称TS）基�
 
 并发能力框架如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/6OVS-oYVShO41qZEE1nazw/zh-cn_image_0000002838552275.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C40A2A4093BE855A3F91168160CF0AEDD72C654645116A99A8E7EC5EE9F40BA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/MkjTSenISSSeyLNNk-M81Q/en-us_image_0000003600141376.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCDDFF3F73A6E470C0F5C180BB62A84846C0FB0D13FFDE2C3B19DB366A1CD73E)
 
-* **主线程：**执行UI业务、不耗时操作、单次I/O任务，与其他ArkTS线程共享系统I/O线程池，不阻塞ArkTS线程。
-* **TaskPool****高并发任务池：**执行耗时任务，封装任务入口，统计模块负载，开发者无需管理线程生命周期。
-* **Worker****线程：**执行常驻任务，CPU密集型、耗时任务，限制线程个数为64。
-* **FFRT****任务池：**
+* **主线程**：执行UI业务、不耗时操作、单次I/O任务，与其他ArkTS线程共享系统I/O线程池，不阻塞ArkTS线程。
+* **TaskPool高并发任务池**：执行耗时任务，封装任务入口，统计模块负载，开发者无需管理线程生命周期。
+* **Worker线程**：执行常驻任务，CPU密集型、耗时任务，限制线程个数为64。
+* **FFRT任务池**：
+
   1. 系统任务，如异步I/O任务，由系统分发到FFRT线程，开发者无需关注。
   2. 用户任务：开发者创建的C/C++耗时任务，支持负载均衡及线程生命周期管理。
-* **Pthread****线程：**采用C/C++开发的模块，后台运行或耗时的ArkTS无关业务，不限制线程个数。
+* **Pthread线程**：采用C/C++开发的模块，后台运行或耗时的ArkTS无关业务，不限制线程个数。
 
 ## 并发模型与业界模型的差异
 
 ### 共享内存并发模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/-mLgaZSSS8WQ-58YW1EW8g/zh-cn_image_0000002810552360.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=8724DB633248B67910E2597FF9C8F6D27AB523C240C4507EDF9420369DE0D4B0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/tm_AXlOOTxqiOlpscNuTVA/en-us_image_0000003600199918.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=76EADBAD160894305681B842FA6EAAFE3626505D810D4FB97B1FD12206E899DB)
 
 共享内存模型采用线程和锁的并发机制，不同线程共享内存并通过锁保护临界区。对于包含I/O操作或锁的业务，为防止阻塞，需开启多个线程执行不同业务。线程情况如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/lWDvXjYeQguNgCEe_PmBIA/zh-cn_image_0000002810552346.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AD829846B17F5B0C473EAFC2B3F6899B0C0C4BE76BFF32CD3DA7E132C40457A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/th5pY7TESVSLVVElgqqcEw/en-us_image_0000003600081430.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=E09FC4C75E655D733C49DA7F3A9885DC12D9E2F1BB49778395D893F242A90274)
 
 因此，应用经常存在几百个线程，增加调度开销和内存占用。
 
 ### ArkTS并发模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/N6viPXRyTNeoLil1Pc0xWg/zh-cn_image_0000002838552271.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=352992ED961613B4591976E6D6BA327B7B783F65E1CDBB572D45A24A172568D6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/jpG5Wo_zT6mOrVxQzVlihA/en-us_image_0000003600141377.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FC99C389D0900EA0C9CCCBF50D2CA7724DC7150F675A7120BEEFCBCA257AF44)
 
 ArkTS采用内存隔离的线程模型，不同线程间通过消息通信，线程内无锁化运行。业务内部的I/O操作由系统分发到后台的I/O任务池，不阻塞ArkTS上层逻辑，线程情况如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/3dY7YYxYTjyWYpPuFE8vNA/zh-cn_image_0000002838672285.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=51E0A75793E13C4C09F5A400DB208FD6C7A118E818146B6D27EA49E38DCC0D7E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/8dX0i_fbRzm5jNp5NyhCWw/en-us_image_0000003600199919.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=31DD6900C6105331881308F6A9BCB6228E4FA4D5A18BC9C80C05973B395F7C6C)
 
 异步I/O不阻塞ArkTS线程，TaskPool及I/O线程池由系统管理，提升能效。
 
@@ -78,7 +78,7 @@ ArkTS语言支持了TaskPool和Worker的并发能力，接下来简单介绍Task
 
 TaskPool的运作机制可参考[TaskPool简介](../harmonyos-guides/taskpool-introduction.md)，TaskPool提供任务分发入口，支持分发任务到不同优先级队列。TaskPool底层管理一定数量的工作线程，从队列获取任务执行。工作线程根据任务数量及线程数量自动扩缩容，保证执行效率。工作线程容量无法无限制扩充，上限数量为核心数减1。
 
-Worker的运作机制可参考[Worker简介](../harmonyos-guides/worker-introduction.md)，空任务的Worker线程的内存占用大约2MB左右，因此需要控制线程的数量，避免内存过大。
+Worker的运作机制可参考[Worker简介](../harmonyos-guides/worker-introduction.md)，空任务的Worker线程的内存占用约为2MB，因此需要控制线程的数量，避免内存占用过大。
 
 ### ArkTS与传统共享内存并行化的差异
 
@@ -100,10 +100,9 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   常见的业务场景如下所示：
 
-  |  |  |  |  |  |
+  | 常见业务场景 | 具体业务描述 | 场景类型 | 场景类型 | 场景类型 |
   | --- | --- | --- | --- | --- |
-  | 常见业务场景 | 具体业务描述 | 场景类型 | | |
-  | CPU密集型 | I/O密集型 | 同步任务 |
+  | / | / | CPU密集型 | I/O密集型 | 同步任务 |
   | 图片/视频编解码 | 将图片或视频进行编解码再展示 | **√** | **√** | **×** |
   | 压缩/解压缩 | 对本地压缩包进行解压操作，或者本地文件的压缩操作 | **√** | **√** | **×** |
   | JSON解析 | 对JSON字符串的序列化和反序列化操作 | **√** | **×** | **×** |
@@ -122,6 +121,7 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   步骤三：异步执行结束后在宿主线程接收结果，进行后续处理。
 * **业务实现中的关键点**
+
   1. TaskPool中执行的任务需要考虑通信开销。
 
      由于TaskPool采用内存隔离的并发模型，对象跨线程传输存在性能开销，需控制线程间传递对象的大小及交互频率（200KB的典型耗时约1ms）。
@@ -143,15 +143,15 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
   // ...
   @Concurrent
   async function foo(a: number, b: number) {
-    return a + b;
+   return a + b;
   }
 
   function executeTaskPool() {
-    taskpool.execute(foo, 1, 2).then((ret: Object) => { // Result processing
-      hilog.info(DOMAIN, TAG, FORMAT, 'Return:' + ret);
-    }).catch((err: BusinessError) => {
-      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code},message: ${err.message}`);
-    });
+   taskpool.execute(foo, 1, 2).then((ret: Object) => { // Result processing
+      hilog.info(DOMAIN, TAG, FORMAT, 'Return: ' + ret);
+   }).catch((err: BusinessError) => {
+      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code}, message: ${err.message}`);
+   });
   }
   ```
 * **与业界方案特殊差异说明**
@@ -171,9 +171,8 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   常见的业务场景如下所示：
 
-  |  |  |  |
-  | --- | --- | --- |
   | 常见业务场景 | 具体业务描述 | 场景类型 |
+  | --- | --- | --- |
   | 游戏中台场景 | 启动子线程作为游戏业务的主逻辑线程，UI线程只负责渲染 | 常驻任务 |
   | 产线硬件压测 | 需要阻塞调用硬件能力，做老化测试，阻塞式 | 阻塞任务 |
 * **实现方案介绍**
@@ -186,6 +185,7 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   步骤三：宿主线程可以与子线程双向通信，处理数据。
 * **业务实现中的关键点**
+
   1. Worker的生命周期需要开发者自行维护
 
      由于Worker一旦创建不会主动销毁，若不处于任务状态会持续运行，这会导致资源浪费。因此，需要及时关闭空闲的Worker。
@@ -243,9 +243,8 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   典型的长时任务场景如下所示：
 
-  |  |  |
-  | --- | --- |
   | 常见业务场景 | 具体业务描述 |
+  | --- | --- |
   | 定期传感器数据采集 | 周期性采集一些传感器信息（例如位置信息、速度传感器等），应用运行阶段常驻运行。 |
   | Socket端口信息监听 | 长时间监听Socket数据，不定时需要响应处理。 |
 
@@ -273,26 +272,26 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
   const FORMAT = '%{public}s';
   @Concurrent
   async function foo() {
-    try {
-      // Long listening and other tasks
-      taskpool.Task.sendData();
-    } catch (err) {
-      hilog.error(0x0000, 'TAG', '%{public}s', `sendData failed. Cause code: ${err.code},message: ${err.message}`);
-    }
+   try {
+     // Long listening and other tasks
+     taskpool.Task.sendData();
+   } catch (err) {
+      hilog.error(0x0000, 'TAG', '%{public}s', `sendData failed. Cause code: ${err.code}, message: ${err.message}`);
+   }
   }
 
   function executeTaskPool() {
-    let longTask: taskpool.LongTask = new taskpool.LongTask(foo);
-    longTask.onReceiveData((msg: Object) => {
-      // Listening callback
-      hilog.info(DOMAIN, TAG, FORMAT, `onReceiveData, ${msg}`);
-    });
+   let longTask: taskpool.LongTask = new taskpool.LongTask(foo);
+   longTask.onReceiveData((msg: Object) => {
+     // Listening callback
+     hilog.info(DOMAIN, TAG, FORMAT, `onReceiveData, ${msg}`);
+   });
 
-    taskpool.execute(longTask).then(() => {
-      hilog.info(DOMAIN, TAG, FORMAT, 'execute success');
-    }).catch((err: BusinessError) => {
-      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code},message: ${err.message}`);
-    });
+   taskpool.execute(longTask).then(() => {
+     hilog.info(DOMAIN, TAG, FORMAT, 'execute success');
+   }).catch((err: BusinessError) => {
+      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code}, message: ${err.message}`);
+   });
   }
   ```
 * **与业界方案特殊差异说明**
@@ -320,15 +319,14 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   常见的业务场景如下所示：
 
-  |  |  |
-  | --- | --- |
   | 常见业务场景 | 具体业务描述 |
+  | --- | --- |
   | API执行队列 | 调用模块接口，存在执行顺序要求 |
   | 渲染指令队列 | 操作DOM树、渲染等，需要按顺序执行 |
   | 启动时遍历程序包 | 启动遍历小程序包、清理包、资源加载等串行操作 |
 * **实现方案介绍**
 
-  ArkTS 提供串行队列（SequenceRunner）功能，可以将多个任务加入到串行队列中，使任务按顺序执行。此外，还可以创建多组串行队列进行分组管理，以满足上述场景的串行执行需求。以下步骤介绍了如何创建和执行串行任务队列。
+  ArkTS提供串行队列（SequenceRunner）功能，可以将多个任务加入到串行队列中，使任务按顺序执行。此外，还可以创建多组串行队列进行分组管理，以满足上述场景的串行执行需求。以下步骤介绍了如何创建和执行串行任务队列。
 
   步骤一：创建需要串行执行的任务task\_1 ~ task\_n；
 
@@ -336,6 +334,7 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   步骤三：按照需要执行的顺序，依次将任务添加至runner内。
 * **业务实现中的关键点**
+
   1. 添加到串行队列的任务，不支持添加依赖addDependency；
 
      额外添加的任务依赖可能导致串行队列冲突，即使添加的依赖本身遵循串行队列顺序也会被拦截。
@@ -351,47 +350,47 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
   // ...
   @Concurrent
   function additionDelay(delay: number): void {
-    let start: number = new Date().getTime();
-    while (new Date().getTime() - start < delay) {
-      continue;
-    }
+   let start: number = new Date().getTime();
+   while (new Date().getTime() - start < delay) {
+     continue;
+   }
   }
 
   @Concurrent
   function waitForRunner(resString: string): string {
-    return resString;
+   return resString;
   }
 
   async function seqRunner() {
-    let result: string = '';
-    let task1: taskpool.Task = new taskpool.Task(additionDelay, 300);
-    let task2: taskpool.Task = new taskpool.Task(additionDelay, 200);
-    let task3: taskpool.Task = new taskpool.Task(additionDelay, 100);
-    let task4: taskpool.Task = new taskpool.Task(waitForRunner, 50);
+   let result: string = '';
+   let task1: taskpool.Task = new taskpool.Task(additionDelay, 300);
+   let task2: taskpool.Task = new taskpool.Task(additionDelay, 200);
+   let task3: taskpool.Task = new taskpool.Task(additionDelay, 100);
+   let task4: taskpool.Task = new taskpool.Task(waitForRunner, 50);
 
-    let runner: taskpool.SequenceRunner = new taskpool.SequenceRunner();
-    runner.execute(task1).then(() => {
-      result += 'a';
-    }).catch((err: BusinessError) => {
-      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code},message: ${err.message}`);
-    });
+   let runner: taskpool.SequenceRunner = new taskpool.SequenceRunner();
+   runner.execute(task1).then(() => {
+     result += 'a';
+   }).catch((err: BusinessError) => {
+      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code}, message: ${err.message}`);
+   });
 
-    runner.execute(task2).then(() => {
-      result += 'b';
-    }).catch((err: BusinessError) => {
-      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code},message: ${err.message}`);
-    });
+   runner.execute(task2).then(() => {
+     result += 'b';
+   }).catch((err: BusinessError) => {
+      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code}, message: ${err.message}`);
+   });
 
-    runner.execute(task3).then(() => {
-      result += 'c';
-    }).catch((err: BusinessError) => {
-      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code},message: ${err.message}`);
-    });
+   runner.execute(task3).then(() => {
+     result += 'c';
+   }).catch((err: BusinessError) => {
+      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code}, message: ${err.message}`);
+   });
 
-    await runner.execute(task4).catch((err: BusinessError) => {
-      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code},message: ${err.message}`);
-    });
-    hilog.info(DOMAIN, TAG, FORMAT, 'SequenceRunner: result is :' + result);
+   await runner.execute(task4).catch((err: BusinessError) => {
+      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code}, message: ${err.message}`);
+   });
+   hilog.info(DOMAIN, TAG, FORMAT, 'SequenceRunner: result is :' + result);
   }
   ```
 * **与业界方案特殊差异说明**
@@ -408,10 +407,9 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   常见的业务场景如下所示：
 
-  |  |  |  |  |  |
+  | 常见业务场景 | 具体业务描述 | 场景类型 | 场景类型 | 场景类型 |
   | --- | --- | --- | --- | --- |
-  | 常见业务场景 | 具体业务描述 | 场景类型 | | |
-  | CPU密集型 | I/O密集型 | 同步任务 |
+  | / | / | CPU密集型 | I/O密集型 | 同步任务 |
   | 图片解码 | 解析一张大图，将大图数据拆成n份并放到n个任务中执行，执行完后通过这n个任务都依赖的一个任务对结果进行处理并返回 | **√** | **√** | **×** |
   | 数据库操作 | A任务执行需要B任务执行结果。B任务执行完将结果更新到数据库，再执行依赖B的A任务，A任务从数据库中获取B任务结果 | **×** | **√** | **×** |
   | 网络下载 | A任务下载数据，B任务对数据进行处理。B任务执行依赖A任务结果 | **×** | **√** | **×** |
@@ -421,21 +419,16 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   TaskPool维护任务依赖关系列表，调用[addDependency()](../harmonyos-references/js-apis-taskpool.md#adddependency11)/[removeDependency()](../harmonyos-references/js-apis-taskpool.md#removedependency11)更新列表。任务执行前查询列表，若任务依赖其他任务，则等待依赖任务完成；若任务被其他任务依赖，任务执行结束将依赖任务加入队列。
 * **业务实现中的关键点**
+
   1. 合理设置任务依赖关系。如果两个任务的执行不依赖对方的结果，则无需设置依赖关系。
   2. 设置依赖关系时，应确保高优先级任务不依赖于低优先级任务，以防止高优先级任务的优先级设置失效。
   3. 任务依赖与任务组、串行队列的交互表现如下：
-
-     - 已经执行过的任务不能设置依赖关系。
-
-     - 任务组中的任务不能设置依赖关系。
-
-     - 串行队列中的任务不能设置依赖关系。
-
-     - 具有依赖关系的任务执行结束后不能再次执行。
-
-     - 具有依赖关系的任务不能放入任务组。
-
-     - 具有依赖关系的任务不能放入串行队列。
+     + 已经执行过的任务不能设置依赖关系。
+     + 任务组中的任务不能设置依赖关系。
+     + 串行队列中的任务不能设置依赖关系。
+     + 具有依赖关系的任务执行结束后不能再次执行。
+     + 具有依赖关系的任务不能放入任务组。
+     + 具有依赖关系的任务不能放入串行队列。
 * **案例参考**
 
   ```typescript
@@ -446,49 +439,49 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
   // ...
   @Concurrent
   function updateSAB(args: Uint32Array) {
-    if (args[0] == 0) {
-      args[0] = 100;
-      return 100;
-    } else if (args[0] == 100) {
-      args[0] = 200;
-      return 200;
-    } else if (args[0] == 200) {
-      args[0] = 300;
-      return 300;
-    }
-    return 0;
+   if (args[0] == 0) {
+     args[0] = 100;
+     return 100;
+   } else if (args[0] == 100) {
+     args[0] = 200;
+     return 200;
+   } else if (args[0] == 200) {
+     args[0] = 300;
+     return 300;
+   }
+   return 0;
   }
 
   function executeTaskPool() {
-    let sab = new SharedArrayBuffer(20);
-    let typedArray = new Uint32Array(sab);
-    let task1 = new taskpool.Task(updateSAB, typedArray);
-    let task2 = new taskpool.Task(updateSAB, typedArray);
-    let task3 = new taskpool.Task(updateSAB, typedArray);
-    try {
-      task1.addDependency(task2);
-      task2.addDependency(task3);
-    } catch (err) {
-      hilog.error(DOMAIN, TAG, FORMAT, `sendData failed. Cause code: ${err.code},message: ${err.message}`);
-    }
+   let sab = new SharedArrayBuffer(20);
+   let typedArray = new Uint32Array(sab);
+   let task1 = new taskpool.Task(updateSAB, typedArray);
+   let task2 = new taskpool.Task(updateSAB, typedArray);
+   let task3 = new taskpool.Task(updateSAB, typedArray);
+   try {
+     task1.addDependency(task2);
+     task2.addDependency(task3);
+   } catch (err) {
+      hilog.error(DOMAIN, TAG, FORMAT, `sendData failed. Cause code: ${err.code}, message: ${err.message}`);
+   }
 
-    taskpool.execute(task1).then((res: object) => {
-      hilog.info(DOMAIN, TAG, FORMAT, 'taskpool:: execute task1 res: ' + res);
-    }).catch((err: BusinessError) => {
-      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code},message: ${err.message}`);
-    });
+   taskpool.execute(task1).then((res: object) => {
+     hilog.info(DOMAIN, TAG, FORMAT, 'taskpool:: execute task1 res: ' + res);
+   }).catch((err: BusinessError) => {
+      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code}, message: ${err.message}`);
+   });
 
-    taskpool.execute(task2).then((res: object) => {
-      hilog.info(DOMAIN, TAG, FORMAT, 'taskpool:: execute task2 res: ' + res);
-    }).catch((err: BusinessError) => {
-      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code},message: ${err.message}`);
-    });
+   taskpool.execute(task2).then((res: object) => {
+     hilog.info(DOMAIN, TAG, FORMAT, 'taskpool:: execute task2 res: ' + res);
+   }).catch((err: BusinessError) => {
+      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code}, message: ${err.message}`);
+   });
 
-    taskpool.execute(task3).then((res: object) => {
-      hilog.info(DOMAIN, TAG, FORMAT, 'taskpool:: execute task3 res: ' + res);
-    }).catch((err: BusinessError) => {
-      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code},message: ${err.message}`);
-    });
+   taskpool.execute(task3).then((res: object) => {
+     hilog.info(DOMAIN, TAG, FORMAT, 'taskpool:: execute task3 res: ' + res);
+   }).catch((err: BusinessError) => {
+      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code}, message: ${err.message}`);
+   });
   }
   ```
 * **与业界方案特殊差异说明**
@@ -501,9 +494,8 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   多个任务并发执行，所有任务完成后统一返回完整结果。若任意任务失败或取消，整个任务结果将失败。
 
-  |  |  |  |
-  | --- | --- | --- |
   | 常见业务场景 | 具体业务描述 | 场景类型 |
+  | --- | --- | --- |
   | 图片解析生成直方图 | 一张图片，为了并发加速，拆分成多个ArrayBuffer进行解析，在所有任务解析完成后统一返回结果将解析结果拼成一个完整的直方图进行渲染 | CPU密集型 |
 * **实现方案介绍**
 
@@ -515,11 +507,12 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   步骤三：通过TaskPool执行任务组，并在回调函数中执行直方图的拼接逻辑或异常处理逻辑。
 * **业务实现中的关键点**
+
   1. 任务组任务应达成统一目的，输出统一结果。
   2. 任务组的结果在所有任务执行结束后统一返回，因此需要先执行完的任务优先处理的场景不要使用任务组。
 * **案例参考**
 
-  ```screen
+  ```typescript
   import { BusinessError } from '@kit.BasicServicesKit';
   import { hilog } from '@kit.PerformanceAnalysisKit';
   import { taskpool } from '@kit.ArkTS';
@@ -528,37 +521,37 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
   // Define asynchronous tasks
   @Concurrent
   function imageProcessing(arrayBuffer: ArrayBuffer): ArrayBuffer {
-    // Here add business logic, the input is ArrayBuffer, and the output is an ArrayBuffer storing the parsed results.
-    let message: ArrayBuffer = arrayBuffer;
-    return message;
+   // Here add business logic, the input is ArrayBuffer, and the output is an ArrayBuffer storing the parsed results.
+   let message: ArrayBuffer = arrayBuffer;
+   return message;
   }
 
   let taskGroup: taskpool.TaskGroup = new taskpool.TaskGroup();
   let TASK_POOL_CAPACITY: number = 10;
 
   function histogramStatistic(pixelBuffer: ArrayBuffer): void {
-    // Add tasks to the task group
-    let byteLengthOfTask: number = pixelBuffer.byteLength / TASK_POOL_CAPACITY;
-    for (let i = 0; i < TASK_POOL_CAPACITY; i++) {
-      let dataSlice: ArrayBuffer = (i === TASK_POOL_CAPACITY - 1) ? pixelBuffer.slice(i * byteLengthOfTask) :
-      pixelBuffer.slice(i * byteLengthOfTask, (i + 1) * byteLengthOfTask);
-      let task: taskpool.Task = new taskpool.Task(imageProcessing, dataSlice);
-      try {
-        taskGroup.addTask(task);
-      } catch (err) {
-        hilog.error(DOMAIN, TAG, FORMAT, `addTask failed. Cause code: ${err.code},message: ${err.message}`);
-      }
-    }
-    try {
-      taskpool.execute(taskGroup, taskpool.Priority.HIGH).then((res: Object[]): void | Promise<void> => {
-        // Result data processing
-        hilog.info(DOMAIN, TAG, FORMAT, `res:${res}`);
-      }).catch((error: BusinessError) => {
-        hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error: ${error}`);
-      });
-    } catch (error) {
-      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error: ${error}`);
-    }
+   // Add tasks to the task group
+   let byteLengthOfTask: number = pixelBuffer.byteLength / TASK_POOL_CAPACITY;
+   for (let i = 0; i < TASK_POOL_CAPACITY; i++) {
+     let dataSlice: ArrayBuffer = (i === TASK_POOL_CAPACITY - 1) ? pixelBuffer.slice(i * byteLengthOfTask) :
+     pixelBuffer.slice(i * byteLengthOfTask, (i + 1) * byteLengthOfTask);
+     let task: taskpool.Task = new taskpool.Task(imageProcessing, dataSlice);
+     try {
+       taskGroup.addTask(task);
+     } catch (err) {
+        hilog.error(DOMAIN, TAG, FORMAT, `addTask failed. Cause code: ${err.code}, message: ${err.message}`);
+     }
+   }
+   try {
+     taskpool.execute(taskGroup, taskpool.Priority.HIGH).then((res: Object[]): void | Promise<void> => {
+       // Result data processing
+        hilog.info(DOMAIN, TAG, FORMAT, `res: ${res}`);
+     }).catch((error: BusinessError) => {
+       hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error: ${error}`);
+     });
+   } catch (error) {
+     hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error: ${error}`);
+   }
   }
   ```
 
@@ -566,57 +559,57 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
 * **场景描述**
 
-  优先级反映了任务在当前业务场景下的重要性。在并发场景中，系统和线程池的资源是有限的。在资源固定的情况下，系统会优先分配更多资源处理高优先级任务，确保这些任务的即时性，而低优先级任务的调度会相应延迟。TaskPool 提供了多任务优先级调度机制，帮助开发者根据业务需求合理设置优先级。
+  优先级反映了任务在当前业务场景下的重要性。在并发场景中，系统和线程池的资源是有限的。在资源固定的情况下，系统会优先分配更多资源处理高优先级任务，确保这些任务的即时性，而低优先级任务的调度会相应延迟。TaskPool提供了多任务优先级调度机制，帮助开发者根据业务需求合理设置优先级。
 
   常见的业务场景如下所示：
 
-  |  |  |  |  |  |
+  | 常见业务场景 | 具体业务描述 | 场景类型 | 场景类型 | 场景类型 |
   | --- | --- | --- | --- | --- |
-  | 常见业务场景 | 具体业务描述 | 场景类型 | | |
-  | CPU密集型 | I/O密集型 | 即时性 |
+  | / | / | CPU密集型 | I/O密集型 | 即时性 |
   | 处理高分辨率图片数据，处理时间约为500毫秒 | 拍摄输入或美化图片时，会将图片数据放在TaskPool中处理，并需要在一定毫秒内将数据返回主线程渲染。为保证任务的即时性，避免影响用户体验，可以设置高优先级使任务被优先调度。 | **√** | **×** | **√** |
   | 日志落盘 | 将业务日志信息写到文件或数据库中，优先级较低。 | **×** | **√** | **×** |
 * **实现方案介绍**
 
-  TaskPool提供四种优先级属性：HIGH、MEDIUM、LOW 和 IDLE。
+  TaskPool提供四种优先级属性：HIGH、MEDIUM、LOW和IDLE。
 
   目前，仅taskpool.Task支持优先级属性设置，function类型不支持。默认优先级为MEDIUM。开发者可通过taskpool.execute()接口显式指定优先级。
 
-  TaskPool 对高、中、低优先级任务的调度比例为 5:5:1。具体来说，每调用 5 个高优先级任务后会调用 1 个中优先级任务，每调用 5 个中优先级任务后会调用 1 个低优先级任务。通过配置这一比例关系，确保高优先级任务优先执行，同时中优先级任务得到合理调度，低优先级任务不会被忽略。
+  TaskPool对高、中、低优先级任务的调度比例为5:5:1。具体而言，每调度5个高优先级任务后插入1个中优先级任务，每调度5个中优先级任务后插入1个低优先级任务。通过配置这一比例关系，确保高优先级任务优先执行，同时中优先级任务得到合理调度，低优先级任务不会被忽略。
 
   优先级机制与QoS（quality-of-service）底层对接，3种属性对应不同的线程优先级。高优先级任务在TaskPool队列中优先调度，并在CPU调度中获得更多系统资源。
 
   [Priority](../harmonyos-references/js-apis-taskpool.md#priority)的IDLE优先级是用来标记需要在后台运行的耗时任务（例如数据同步、备份），它的优先级别是最低的。这种优先级标记的任务只会在所有线程都空闲的情况下触发执行，并且只会占用一个线程来执行。
 * **业务实现中的关键点**
+
   1. 合理设置高优先级任务的数量。如果在特定场景下高优先级任务过多，任务池将无法有效区分优先级差异，导致优先级调度可能退化为按入队顺序执行。此外，高优先级任务会抢占系统资源，影响其他线程和应用的执行。
   2. 依赖多个任务的执行时需要考虑优先级的分配。避免高优先级任务依赖低优先级任务的执行，以防止优先级倒置。
 * **案例参考**
 
-  ```screen
+  ```typescript
   import { BusinessError } from '@kit.BasicServicesKit';
   import { hilog } from '@kit.PerformanceAnalysisKit';
   import { taskpool } from '@kit.ArkTS';
 
   // ...
   function executeTaskPool(bufferArray: ArrayBuffer): void {
-    taskpool.execute(execColorInfo, bufferArray, taskpool.Priority.HIGH).catch((error: BusinessError) => {
-      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error: ${error}`);
-    });
+   taskpool.execute(execColorInfo, bufferArray, taskpool.Priority.HIGH).catch((error: BusinessError) => {
+     hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error: ${error}`);
+   });
   }
 
   @Concurrent
   async function execColorInfo(bufferArray: ArrayBuffer): Promise<ArrayBuffer> {
-    if (!bufferArray) {
-      return new ArrayBuffer(0);
-    }
-    const newBufferArr = bufferArray;
-    let colorInfo = new Uint8Array(newBufferArr);
-    let PIXEL_STEP = 2;
-    for (let i = 0; i < colorInfo?.length; i += PIXEL_STEP) {
-      // data processing
-    }
-    hilog.info(0x0000, 'ConcurrentTaskManagement4', '%{public}s', `execColorInfo success`);
-    return newBufferArr;
+   if (!bufferArray) {
+     return new ArrayBuffer(0);
+   }
+   const newBufferArr = bufferArray;
+   let colorInfo = new Uint8Array(newBufferArr);
+   let PIXEL_STEP = 2;
+   for (let i = 0; i < colorInfo?.length; i += PIXEL_STEP) {
+     // data processing
+   }
+   hilog.info(0x0000, 'ConcurrentTaskManagement4', '%{public}s', `execColorInfo success`);
+   return newBufferArr;
   }
   ```
 * **与业界方案特殊差异说明**
@@ -634,9 +627,8 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   常见的业务场景如下所示：
 
-  |  |  |
-  | --- | --- |
   | 常见业务场景 | 具体业务描述 |
+  | --- | --- |
   | 缓存业务延时执行，不影响冷启动耗时 | 应用启动时，存在大量低优先级任务，例如二级界面的资源下载等，需设置3秒后执行，防止影响冷启动耗时。 |
 * **实现方案介绍**
 
@@ -648,6 +640,7 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   步骤三：接收延时任务返回的数据并作处理。
 * **业务实现中的关键点**
+
   1. 非必需情况下不建议使用任务延时调度。在业务复杂的场景中使用任务延时调度可能会导致结果处理时序问题，进而影响应用业务的正常运行。
   2. 不建议将多个任务延时到同一时间执行。这可能导致任务排队，从而影响部分任务在指定延时时间后立即执行。
 * **案例参考**
@@ -660,20 +653,20 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
   // ...
   @Concurrent
   function concurrentTask(num: number): number {
-    hilog.info(0x0000, 'TAG', '%{public}s', 'Add the task that needs to be executed with delay');
-    return num;
+   hilog.info(0x0000, 'TAG', '%{public}s', 'Add the task that needs to be executed with delay');
+   return num;
   }
 
   function executeTaskPool() {
-    // create a task
-    let task: taskpool.Task = new taskpool.Task(concurrentTask, 100);
-    // Delayed execution of task
-    taskpool.executeDelayed(3000, task, taskpool.Priority.HIGH).then((value: Object) => {
-      // Processing delayed task results
-      hilog.info(DOMAIN, TAG, FORMAT, 'taskpool result: ' + value);
-    }).catch((err: BusinessError) => {
-      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code},message: ${err.message}`);
-    });
+   // create a task
+   let task: taskpool.Task = new taskpool.Task(concurrentTask, 100);
+   // Delayed execution of task
+   taskpool.executeDelayed(3000, task, taskpool.Priority.HIGH).then((value: Object) => {
+     // Processing delayed task results
+     hilog.info(DOMAIN, TAG, FORMAT, 'taskpool result: ' + value);
+   }).catch((err: BusinessError) => {
+      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code}, message: ${err.message}`);
+   });
   }
   ```
 * **与业界方案特殊差异说明**
@@ -697,20 +690,18 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   常见业务场景如下所示：
 
-  |  |  |
-  | --- | --- |
   | **常见业务场景** | **具体业务描述** |
+  | --- | --- |
   | 宿主JS线程与TaskPool线程 | 使用TaskPool分发任务到子线程。TaskPool子任务与其宿主线程之间需要通信的场景 |
   | 宿主JS线程与Worker线程 | 使用Worker启动子线程，执行任务。Worker子线程与其宿主线程之间需要通信的场景 |
   | 任意JS线程与任意JS线程 | 描述其他任意两个JS线程需要通信的场景 |
 * **实现方案介绍**
 
-  |  |  |  |
-  | --- | --- | --- |
   | **跨线程交互场景** | **通信方式** | **通信优先级** |
+  | --- | --- | --- |
   | 宿主JS线程到TaskPool线程 | 参数传递后分发任务，过程中不支持正向通信。 | 支持 |
   | TaskPool线程到宿主JS线程 | 结果返回时，sendData触发宿主线程的异步回调，底层实现为uv\_async\_send。 | 不支持 |
-  | 宿主JS线程到Worker线程 | 采用postMessage和onmessage进行异步通信 | 不支持 |
+  | 宿主JS线程到Worker线程 | 采用postMessage和onmessage进行异步通信。 | 不支持 |
   | Worker线程到宿主JS线程 | 异步方式：使用postMessage和onmessage进行异步通信  同步方式：Worker线程可以同步调用宿主线程注册的方法并返回结果。 | 不支持 |
   | 任意JS线程与任意JS线程 | 使用@ohos.emitter实现双向异步通信功能。 | 支持 |
 * **业务实现中的关键点**
@@ -735,79 +726,77 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   常见业务场景如下所示：
 
-  |  |  |
-  | --- | --- |
   | 常见业务场景 | 具体业务描述 |
+  | --- | --- |
   | ArkTS线程（ArkTS）与pthread线程 | ArkTS线程的ArkTS部分与pthread线程的通信场景 |
-  | ArkTS线程（C++部分） 与 pthread线程 | ArkTS线程的C++部分与pthread线程的通信场景 |
+  | ArkTS线程（C++部分）与pthread线程 | ArkTS线程的C++部分与pthread线程的通信场景 |
   | pthread线程与pthread线程 | C++线程间的通信场景 |
 * **实现方案介绍**
 
-  |  |  |  |
-  | --- | --- | --- |
   | **跨线程交互场景** | **通信方式** | **通信优先级** |
-  | ArkTS线程（ArkTS）到pthread线程 | 不支持，需要转到C++ | 不涉及 |
+  | --- | --- | --- |
+  | ArkTS线程（ArkTS）到pthread线程 | 不支持，需要转到C++。 | 不涉及 |
   | pthread线程到ArkTS线程（ArkTS） | 使用napi\_threadsafe\_function通信。 | 支持 |
-  | pthread线程到 ArkTS线程（C++部分） |
+  | pthread线程到ArkTS线程（C++部分） | 使用napi\_threadsafe\_function通信。 | 支持 |
   | ArkTS线程（C++部分）到pthread线程 | 开发者自定义 | 开发者自定义行为 |
-  | pthread线程与pthread线程 |
+  | pthread线程与pthread线程 | 开发者自定义 | 开发者自定义行为 |
 * **案例参考**
 
   ```typescript
   // napi_init.cpp
   struct CallbackData {
-      napi_env env;
-      napi_async_work asyncWork = nullptr;
-      napi_threadsafe_function tsfn = nullptr;
-      int32_t data = -1;
+     napi_env env;
+     napi_async_work asyncWork = nullptr;
+     napi_threadsafe_function tsfn = nullptr;
+     int32_t data = -1;
   };
 
   static void CallJs(napi_env env, napi_value jsCb, void *context, void *data) {
-      CallbackData *callbackData = reinterpret_cast<CallbackData *>(data);
-      napi_value global;
-      assert(napi_get_global(env, &global) == napi_ok);
-      napi_value number;
-      assert(napi_create_int32(env, callbackData->data, &number) == napi_ok);
-      assert(napi_call_function(env, global, jsCb, 1, &number, nullptr) == napi_ok);
+     CallbackData *callbackData = reinterpret_cast<CallbackData *>(data);
+     napi_value global;
+     assert(napi_get_global(env, &global) == napi_ok);
+     napi_value number;
+     assert(napi_create_int32(env, callbackData->data, &number) == napi_ok);
+     assert(napi_call_function(env, global, jsCb, 1, &number, nullptr) == napi_ok);
   }
   static void NativeThread(void *data) {
-      CallbackData *callbackData = reinterpret_cast<CallbackData *>(data);
-      /* Cross-thread call */
-      {
-          assert(napi_acquire_threadsafe_function(callbackData->tsfn) == napi_ok);
+     CallbackData *callbackData = reinterpret_cast<CallbackData *>(data);
+     /* Cross-thread call */
+     {
+         assert(napi_acquire_threadsafe_function(callbackData->tsfn) == napi_ok);
 
-          callbackData->data = 123456;
-          napi_status status = napi_call_threadsafe_function(callbackData->tsfn, callbackData, napi_tsfn_blocking);
-          assert(status == napi_ok);
-      }
+         callbackData->data = 123456;
+         napi_status status = napi_call_threadsafe_function(callbackData->tsfn, callbackData, napi_tsfn_blocking);
+         assert(status == napi_ok);
+     }
   }
   static void ThreadFinished(napi_env env, void *data, [[maybe_unused]] void *context) {
-      CallbackData *callbackData = reinterpret_cast<CallbackData *>(data);
+     CallbackData *callbackData = reinterpret_cast<CallbackData *>(data);
 
-      assert(napi_release_threadsafe_function(callbackData->tsfn, napi_tsfn_release) == napi_ok);
-      ;
-      callbackData->asyncWork = nullptr;
-      callbackData->tsfn = nullptr;
-      delete callbackData;
+     assert(napi_release_threadsafe_function(callbackData->tsfn, napi_tsfn_release) == napi_ok);
+     ;
+     callbackData->asyncWork = nullptr;
+     callbackData->tsfn = nullptr;
+     delete callbackData;
   }
   static napi_value NativeCall(napi_env env, napi_callback_info info) {
-      napi_value resourceName = nullptr;
-      CallbackData *callbackData = new CallbackData;
-      callbackData->env = env;
+     napi_value resourceName = nullptr;
+     CallbackData *callbackData = new CallbackData;
+     callbackData->env = env;
 
-      napi_value jsCb = nullptr;
-      size_t argc = 1;
+     napi_value jsCb = nullptr;
+     size_t argc = 1;
 
-      assert(napi_get_cb_info(env, info, &argc, &jsCb, nullptr, nullptr) == napi_ok);
-      assert(argc == 1);
+     assert(napi_get_cb_info(env, info, &argc, &jsCb, nullptr, nullptr) == napi_ok);
+     assert(argc == 1);
 
-      assert(napi_create_string_utf8(env, "Call thread-safe function from c++ thread", NAPI_AUTO_LENGTH, &resourceName) ==
-             napi_ok);
-      napi_status status;
-      status = napi_create_threadsafe_function(env, jsCb, nullptr, resourceName, 0, 1, callbackData, ThreadFinished,
-                                               callbackData, CallJs, &(callbackData->tsfn));
-      assert(status == napi_ok);
-      return nullptr;
+     assert(napi_create_string_utf8(env, "Call thread-safe function from c++ thread", NAPI_AUTO_LENGTH, &resourceName) ==
+            napi_ok);
+     napi_status status;
+     status = napi_create_threadsafe_function(env, jsCb, nullptr, resourceName, 0, 1, callbackData, ThreadFinished,
+                                              callbackData, CallJs, &(callbackData->tsfn));
+     assert(status == napi_ok);
+     return nullptr;
   }
   ```
 
@@ -817,25 +806,26 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
   // ...
   @Component
   export struct InterThreadCommunication1 {
-    build() {
-      NavDestination() {
-        Column() {
-          Button($r('app.string.multithreaded_communication_title'))
-            .width('100%')
-            .onClick(() => {
-              nativeModule.nativeCall((a: number) => {
-                hilog.info(DOMAIN, TAG, FORMAT, 'Received data from thread-function: %{public}d', a);
-              })
-              hilog.info(DOMAIN, TAG, FORMAT, `click nativeCall success`);
-            })
-        }
-        // ...
-      }
-      .title($r('app.string.multithreaded_communication_title'))
-    }
+   build() {
+     NavDestination() {
+       Column() {
+         Button($r('app.string.multithreaded_communication_title'))
+           .width('100%')
+           .onClick(() => {
+             nativeModule.nativeCall((a: number) => {
+               hilog.info(DOMAIN, TAG, FORMAT, 'Received data from thread-function: %{public}d', a);
+             })
+             hilog.info(DOMAIN, TAG, FORMAT, `click nativeCall success`);
+           })
+       }
+       // ...
+     }
+     .title($r('app.string.multithreaded_communication_title'))
+   }
   }
   ```
 * **与业界方案特殊差异说明**
+
   1. Java与C++通信时，业界使用JNI调用，与Node-API机制类似。
   2. Java与C++通信时，业界支持C++线程通过attach方式反射调用Java方法。HarmonyOS APP开发时需通过napi\_threadsafe\_function异步通信。
 * **不推荐应用实现方式**
@@ -850,9 +840,8 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   常见的业务场景如下所示：
 
-  |  |  |
-  | --- | --- |
   | 常见业务场景 | 具体业务描述 |
+  | --- | --- |
   | SDK初始化 | 在ArkTS子线程中调用API的Init初始化得到一个单例对象，完成后传给其他ArkTS线程使用 |
 * **实现方案介绍（方案一）**
 
@@ -860,8 +849,9 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   步骤二：初始化完成后通知主线程，主线程导入并使用该单例对象。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/4QR8l1IXTmWa1epkcfR7yQ/zh-cn_image_0000002810552354.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F0D1D2B7265A9F2FBB83E92F6F8AF084CFC76A26DAF0EB01A53F07EB9709CF6 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/SlTlDV6YRHSThZJ13pccNQ/en-us_image_0000003600081431.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9DAAA866AFDEA7736CB17862C967CCC1EC86D108A2E678AEA9B098AEE982F2C)
 * **业务实现中的关键点**
+
   1. JS模块对象
 
      模块定义的导出对象即为使用者导入时获得的对象。
@@ -874,7 +864,7 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
      该模块对象即使包含其他JS成员，也类似于“局部变量”，即线程间不共享。
   3. Native静态方法
 
-     Native静态方法提供对应模块的Native功能实现。通过napi\_get\_cb\_info获取JS绑定函数的`this`对象，从而通过this获取绑定在JS模块对象上的Native实例，再调用Native实例对应的Native成员方法，即可完成对应功能的实现。
+     Native静态方法提供对应模块的Native功能实现。通过napi\_get\_cb\_info获取JS绑定函数的this对象，从而通过this获取绑定在JS模块对象上的Native实例，再调用Native实例对应的Native成员方法，即可完成对应功能的实现。
 
      **说明** 
 
@@ -890,52 +880,52 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
   // napi_init.cpp
   class Singleton {
   public:
-      static Singleton &GetInstance() {
-          static Singleton instance;
-          return instance;
-      }
-      static napi_value GetAddress(napi_env env, napi_callback_info info) {
-          uint64_t addressVal = reinterpret_cast<uint64_t>(&GetInstance());
-          napi_value napiAddress = nullptr;
-          napi_create_bigint_uint64(env, addressVal, &napiAddress);
-          return napiAddress;
-      }
-      static napi_value GetSetSize(napi_env env, napi_callback_info info) {
-          std::lock_guard<std::mutex> lock(Singleton::GetInstance().numberSetMutex_);
-          uint32_t setSize = Singleton::GetInstance().numberSet_.size();
-          napi_value napiSize = nullptr;
-          napi_create_uint32(env, setSize, &napiSize);
-          return napiSize;
-      }
-      static napi_value Store(napi_env env, napi_callback_info info) {
-          size_t argc = 1;
-          napi_value args[1] = {nullptr};
-          napi_get_cb_info(env, info, &argc, args, nullptr, nullptr);
-          if (argc != 1) {
-              napi_throw_error(env, "ERROR: ", "store args number must be one");
-              return nullptr;
-          }
-          napi_valuetype type = napi_undefined;
-          napi_typeof(env, args[0], &type);
-          if (type != napi_number) {
-              napi_throw_error(env, "ERROR: ", "store args is not number");
-              return nullptr;
-          }
-          std::lock_guard<std::mutex> lock(Singleton::GetInstance().numberSetMutex_);
-          uint32_t value = 0;
-          napi_get_value_uint32(env, args[0], &value);
-          Singleton::GetInstance().numberSet_.insert(value);
-          return nullptr;
-      }
+     static Singleton &GetInstance() {
+         static Singleton instance;
+         return instance;
+     }
+     static napi_value GetAddress(napi_env env, napi_callback_info info) {
+         uint64_t addressVal = reinterpret_cast<uint64_t>(&GetInstance());
+         napi_value napiAddress = nullptr;
+         napi_create_bigint_uint64(env, addressVal, &napiAddress);
+         return napiAddress;
+     }
+     static napi_value GetSetSize(napi_env env, napi_callback_info info) {
+         std::lock_guard<std::mutex> lock(Singleton::GetInstance().numberSetMutex_);
+         uint32_t setSize = Singleton::GetInstance().numberSet_.size();
+         napi_value napiSize = nullptr;
+         napi_create_uint32(env, setSize, &napiSize);
+         return napiSize;
+     }
+     static napi_value Store(napi_env env, napi_callback_info info) {
+         size_t argc = 1;
+         napi_value args[1] = {nullptr};
+         napi_get_cb_info(env, info, &argc, args, nullptr, nullptr);
+         if (argc != 1) {
+             napi_throw_error(env, "ERROR: ", "store args number must be one");
+             return nullptr;
+         }
+         napi_valuetype type = napi_undefined;
+         napi_typeof(env, args[0], &type);
+         if (type != napi_number) {
+             napi_throw_error(env, "ERROR: ", "store args is not number");
+             return nullptr;
+         }
+         std::lock_guard<std::mutex> lock(Singleton::GetInstance().numberSetMutex_);
+         uint32_t value = 0;
+         napi_get_value_uint32(env, args[0], &value);
+         Singleton::GetInstance().numberSet_.insert(value);
+         return nullptr;
+     }
 
   private:
-      Singleton() {}                                    // Private constructor to prevent external instantiation of objects
-      Singleton(const Singleton &) = delete;            // Do not copy the constructor
-      Singleton &operator=(const Singleton &) = delete; // The assignment operator is prohibited
+     Singleton() {}                                    // Private constructor to prevent external instantiation of objects
+     Singleton(const Singleton &) = delete;            // Do not copy the constructor
+     Singleton &operator=(const Singleton &) = delete; // The assignment operator is prohibited
 
   public:
-      std::unordered_set<uint32_t> numberSet_{};
-      std::mutex numberSetMutex_{};
+     std::unordered_set<uint32_t> numberSet_{};
+     std::mutex numberSetMutex_{};
   };
   ```
 
@@ -948,54 +938,54 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
   // ...
   @Concurrent
   function getAddress() {
-    let address = singleton.getAddress();
-    hilog.info(0x0000, 'TAG', '%{public}s', 'taskpool:: address is ' + address);
+   let address = singleton.getAddress();
+   hilog.info(0x0000, 'TAG', '%{public}s', 'taskpool:: address is ' + address);
   }
 
   @Concurrent
   function store(a: number, b: number, c: number) {
-    let size = singleton.getSetSize();
-    hilog.info(0x0000, 'TAG', '%{public}s', 'set size is ' + size + ' before store');
-    singleton.store(a);
-    singleton.store(b);
-    singleton.store(c);
-    size = singleton.getSetSize();
-    hilog.info(0x0000, 'TAG', '%{public}s', 'set size is ' + size + ' after store');
+   let size = singleton.getSetSize();
+   hilog.info(0x0000, 'TAG', '%{public}s', 'set size is ' + size + ' before store');
+   singleton.store(a);
+   singleton.store(b);
+   singleton.store(c);
+   size = singleton.getSetSize();
+   hilog.info(0x0000, 'TAG', '%{public}s', 'set size is ' + size + ' after store');
   }
 
   @Component
   export struct InterThreadCommunication2 {
-    build() {
-      NavDestination() {
-        Column() {
-          Button($r('app.string.singleton_pattern_title'))
-            .width('100%')
-            .onClick(() => {
-              let address = singleton.getAddress();
-              hilog.info(DOMAIN, TAG, FORMAT, `host thread address is ${address}`);
-              let task1 = new taskpool.Task(getAddress);
-              taskpool.execute(task1).catch((err: BusinessError) => {
-                hilog.error(DOMAIN, TAG, FORMAT,
-                  `taskpool execute error. Cause code: ${err.code},message: ${err.message}`);
-              });
+   build() {
+     NavDestination() {
+       Column() {
+         Button($r('app.string.singleton_pattern_title'))
+           .width('100%')
+           .onClick(() => {
+             let address = singleton.getAddress();
+             hilog.info(DOMAIN, TAG, FORMAT, `host thread address is ${address}`);
+             let task1 = new taskpool.Task(getAddress);
+             taskpool.execute(task1).catch((err: BusinessError) => {
+               hilog.error(DOMAIN, TAG, FORMAT,
+                  `taskpool execute error. Cause code: ${err.code}, message: ${err.message}`);
+             });
 
-              let task2 = new taskpool.Task(store, 1, 2, 3);
-              taskpool.execute(task2).catch((err: BusinessError) => {
-                hilog.error(DOMAIN, TAG, FORMAT,
-                  `taskpool execute error. Cause code: ${err.code},message: ${err.message}`);
-              });
+             let task2 = new taskpool.Task(store, 1, 2, 3);
+             taskpool.execute(task2).catch((err: BusinessError) => {
+               hilog.error(DOMAIN, TAG, FORMAT,
+                  `taskpool execute error. Cause code: ${err.code}, message: ${err.message}`);
+             });
 
-              let task3 = new taskpool.Task(store, 4, 5, 6);
-              taskpool.execute(task3).catch((err: BusinessError) => {
-                hilog.error(DOMAIN, TAG, FORMAT,
-                  `taskpool execute error. Cause code: ${err.code},message: ${err.message}`);
-              });
-            })
-        }
-        // ...
-      }
-      .title($r('app.string.singleton_pattern_title'))
-    }
+             let task3 = new taskpool.Task(store, 4, 5, 6);
+             taskpool.execute(task3).catch((err: BusinessError) => {
+               hilog.error(DOMAIN, TAG, FORMAT,
+                  `taskpool execute error. Cause code: ${err.code}, message: ${err.message}`);
+             });
+           })
+       }
+       // ...
+     }
+     .title($r('app.string.singleton_pattern_title'))
+   }
   }
   ```
 * **实现方案介绍（方案二）**
@@ -1053,7 +1043,7 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
     await taskpool.execute(task).then(() => {
       hilog.info(0x0000, 'InterThreadCommunication3', '%{public}s', `executeTaskPool success`);
     }).catch((err: BusinessError) => {
-      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code},message: ${err.message}`);
+      hilog.error(DOMAIN, TAG, FORMAT, `taskpool execute error. Cause code: ${err.code}, message: ${err.message}`);
     });
   }
   ```
@@ -1069,9 +1059,8 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   以下是一些常见的业务场景：
 
-  |  |  |
-  | --- | --- |
   | 常见业务场景 | 具体业务描述 |
+  | --- | --- |
   | 全局环境变量共享 | 应用启动时生成的资源加载入口、配置参数和全局变量等不需要更新的变量，可通过冻结能力冻结后共享到多个ArkTS子线程 |
   | 一次性产物不可变共享 | 业务阶段性生成的页面布局数据，在工作线程生成后传输并缓存在UI线程，缓存后不会修改，可能会多次作为UI渲染的输入使用 |
 * **实现方案介绍**
@@ -1082,7 +1071,7 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   步骤二：发送到其他ArkTS线程前，使用Object.Freeze API冻结该对象。
 
-  步骤三：通过taskpool或worker的消息通信机制将对象共享到其他ArkTS线程。
+  步骤三：通过TaskPool或Worker的消息通信机制将对象共享到其他ArkTS线程。
 * **业务实现中的关键**
 
   冻结后的对象不可修改，尝试修改将导致抛出ArkTS异常。
@@ -1093,6 +1082,7 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
   ```typescript
   import { hilog } from '@kit.PerformanceAnalysisKit';
   import { worker } from '@kit.ArkTS';
+  import { BusinessError } from '@kit.BasicServicesKit';
   import { freezeObj } from './freezeObj';
   // ...
   @Sendable
@@ -1108,7 +1098,7 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
     try {
       let globalConfig = new GlobalConfig();
       globalConfig.init();
-      const workerInstance = new worker.ThreadWorker('entry/ets/workers/Worker.ets`', { name: 'Worker1' });
+      const workerInstance = new worker.ThreadWorker('entry/ets/workers/Worker.ets', { name: 'Worker1' });
       workerInstance.postMessage(globalConfig);
       hilog.info(DOMAIN, TAG, FORMAT, `executeTaskPool success`);
     } catch (err) {
@@ -1132,7 +1122,7 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
   }
   ```
 
-  ```screen
+  ```typescript
   // freezeObj.ts
   export function freezeObj(obj: any) {
     Object.freeze(obj);
@@ -1149,16 +1139,13 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
   生产者与消费者模式表现为以下几个特征：
 
   1. 生产者可以是单个或多个，同时并发地生产数据。
-
   2. 消费者可以单个或多个并发地消费数据。
-
   3. 存在一个数据缓存区。生产者将数据存储在缓存区，消费者从缓存区取数据。缓存区满时通知生产者停止生产，缓存区空时通知消费者休眠。
 
   常见的业务场景如下所示：
 
-  |  |  |  |
-  | --- | --- | --- |
   | 常见业务场景 | 具体业务描述 | 场景类型 |
+  | --- | --- | --- |
   | 阅读应用页面预加载 | 用户每次翻页或跳转后，需要预加载多张前后页。将前后页的加载请求缓存到一个加载队列中，并并发执行队列中的页面布局解析任务。 | CPU密集型+IO密集型 |
   | 本地文件上传 | 用户在主线程中一次上传一个或多个文件。上传文件的请求被存储在上传队列中，并发处理队列中的文件上传到云端。 | CPU密集型+IO密集型 |
 * **实现方案介绍**
@@ -1169,19 +1156,19 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   步骤二：通过网络接口从云端下载多个页面的原始数据。
 
-  步骤三：通过taskpool并发解析页面原始数据生成page对象。page对象描述页面布局和组成部分。
+  步骤三：通过TaskPool并发解析页面原始数据生成page对象。page对象描述页面布局和组成部分。
 
-  步骤四：taskpool执行结果返回到UI线程的缓存队列。
+  步骤四：TaskPool执行结果返回到UI线程的缓存队列。
 
   步骤五：渲染缓存队列中临近当前页的page对象。
 * **业务实现中的关键**
+
   1. 如果Page对象回到主线程仅需使用其中的数据，可以考虑通过序列化在线程间传递。如果Page对象引用了多个自定义类型的对象，为了将其完整地返回UI线程，需要将其定义为Sendable类型的对象。
-  2. 如果页面原始数据是TS线程间共享的，可以在UI线程执行下载任务（异步并发，不阻塞UI线程）。如果不是，则需在taskpool工作线程中执行下载，
+  2. 如果页面原始数据是TS线程间共享的，可以在UI线程执行下载任务（异步并发，不阻塞UI线程）。如果不是，则需在TaskPool工作线程中执行下载。
   3. 对时延敏感的场景不建议使用并发模块处理相关逻辑。并发功能可将负载从UI线程转移到工作线程，但会增加时延（并发不排队时约为500μs）。
 * **与业界方案特殊差异说明**
 
   1. 内存共享模型如Java/C++对象在不同线程间可见。ArkTS的线程间内存隔离模型中，对象在不同线程间使用需要序列化（拷贝），Sendable对象需要将对象引用发送到其他线程才可使用。
-
   2. Sendable对象存在较多约束，尽量只将必须共享的对象定义为Sendable对象，普通ArkTS对象持有Sendable对象并串联整个流程。
 
 ## 示例代码

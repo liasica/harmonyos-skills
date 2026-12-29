@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 多设备功能开发
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备功能开发 > 多设备功能开发
 category: best-practices
-scraped_at: 2026-12-19T07:35:28+08:00
-doc_updated_at: 2026-12-18
+scraped_at: 2026-12-29T10:56:51+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:04685809310ede9ca0dd54bec86335e2e6707612f97cd62c15fa18f7c69d7d16
 ---
 

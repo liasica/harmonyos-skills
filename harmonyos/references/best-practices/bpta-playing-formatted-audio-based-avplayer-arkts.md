@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-fo
 title: 基于AVPlayer播放格式化音频（ArkTS）
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频播放系列开发实践 > 基于AVPlayer播放格式化音频（ArkTS）
 category: best-practices
-scraped_at: 2026-12-19T07:35:25+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:ba4fa3391e0b68d8a6631a45893d75d4291babd5c7c793269e53df9a51fb20c7
+scraped_at: 2026-12-29T10:56:49+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:8e6b7ea97e35ab8503a75dba9dd68dd3c9045b00f92ead5c081476b4bccd0089
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ AVPlayer可以用于播放格式化音频，支持WAV、MP3和FLAC等格式的�
 
 本文是音频播放系列文章的第3篇，实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/4AnkVY6GT4efOg1ydS1Yeg/zh-cn_image_0000002838605297.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=E147B44D93A6F3B35AF2D5E860578A4F72A15C3BFDCBE097DF18D10B1879EB01) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/QSf2D2shSfWKSW6CIsVoIA/zh-cn_image_0000002838725303.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=E322FB51699F8C189AB54D233AB4F037529D7E5D5F087343E6112CE8C2FA30B3) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/-9LfPOdVT5mRwqF10T-Mlw/zh-cn_image_0000002810605380.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CB31870984EA30CC222092EC4807882B655EAA94344CC384D857D98171EB59E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/eOMADviwSQ-ufUuMZNP3Yw/en-us_image_0000003600141444.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AC2125877CD63585479A099D76CC193FAD1A49614A32AA8C9D3D514F23CD77D) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/JDuvAdJ6RTqQw7VQK8o1AQ/en-us_image_0000003600199986.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=E428A26ED64266A1B524078C03AACAE49DAEA78256AA39EBB6F71D55223824CE) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/kL0fUTieQcaS8A1DM11lJw/en-us_image_0000003600199990.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=33AF19F8F12950F264E731A854BF5A4BA9E91E9C8C00521B2BC671128FE22F16)
 
 ## 场景分析
 
@@ -36,7 +36,7 @@ AVPlayer可以用于播放格式化音频，支持WAV、MP3和FLAC等格式的�
 
 通过[Interface (AVPlayer)](../harmonyos-references/arkts-apis-media-avplayer.md)实现核心音频播放控制能力，包括音频资源加载、播放、暂停、停止及退出等操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/bIbbGIRURiqa2bw0ygMzUA/zh-cn_image_0000002810445402.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=982F49600FEB89383E62B5D1D36D40D41052039CCEC92A992AA24E1A0469D1B9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/yzxmLNNIRKe5-AAIEp-rMg/en-us_image_0000003600141445.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FDD3599D7C44D3BCF8A9D64489B5097B7E7FACAAF1E2B0CE6772E5B58C996B7 "Click to enlarge")
 
 ### 实现原理
 
@@ -221,7 +221,7 @@ AVPlayer可以用于播放格式化音频，支持WAV、MP3和FLAC等格式的�
 
 通过点击或拖动进度条精准跳转到指定时间进行播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/GGt7OVTJQeC0_Znm6DpCZQ/zh-cn_image_0000002838725303.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=868A572711E4D72774A8D1C1E0FF413B50456CFB1651EA40F2E753801E718C1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/oryO9SPrQXOXM-Tu2Ex1xQ/en-us_image_0000003600199986.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=20ED9A93708A724E79CC896EE2E8B82A17391FE685C3B34458A3C6241FFFA27B)
 
 ### 实现原理
 
@@ -247,7 +247,7 @@ public seek(ms: number) {
 
 通过界面按钮快捷切换音频播放静音状态，实现一键开启或关闭静音。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/LwgmrOiSSoagp2hG-ajc6Q/zh-cn_image_0000002838605299.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=6207EC1ED89D299EBFBE1FBE2E9E670E2B68108207BE612823F33967317A46F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/VXe9lDT7TbahaxrOixlnPQ/en-us_image_0000003600199987.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=965AFC607585BF6ED9BCCA3BF7C067695B386A2487E941A3EC8F085C7F46C0DB)
 
 ### 实现原理
 
@@ -274,7 +274,7 @@ public setSilentMode(isSilentMode: boolean) {
 
 点击上一首或下一首或歌单列表中的歌曲进行不同歌曲播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Gmhf6tL1RZupbL8ZYeBWxA/zh-cn_image_0000002838725305.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC17D7C4E06EE6AD8050CF7E3F50F6B7C1C29A5C0F82A3801ADC23CD861BAD2E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/fLywQFTzSyKNCh_rEu1Tzw/en-us_image_0000003600081499.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=8251971B3CBB7B9EA0DCA00B6C59C4108045F74346EE0620E470CE0FC2BCEC5C)
 
 ### 实现原理
 
@@ -318,7 +318,7 @@ public async stop() {
 
 滑动倍速调节面板调节播放速度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/25kWLSeJQvyfHndih-WGBw/zh-cn_image_0000002810605380.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=4737282D3CA4CC149F4FD04758959656E1536DB901D6427F41472E07E936A64B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/4ZFPktxGRF6HGgZSAcQy2Q/en-us_image_0000003600199990.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E2F06B6802E24CF02FE75F17110DFE81FC7422CA3947DDE76B20817C3C9B6A0)
 
 ### 实现原理
 
@@ -365,7 +365,7 @@ public async stop() {
 
 滑动音量调节面板调节播放音量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/vaIsl55FSJi-LaxL5sgCXA/zh-cn_image_0000002810605382.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=654B5D4C504BD694B40C24F71B876D2B5032E71DD7040A3A04F46712C00E98B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/3G_Q9vVGThaI3LMKc2V-RQ/en-us_image_0000003600141446.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CF1D21EACC88494608A06D316A6E927CAD845F66B8B18E213C916568951C3B3)
 
 ### 实现原理
 

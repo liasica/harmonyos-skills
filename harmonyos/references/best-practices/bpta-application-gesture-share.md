@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-applicatio
 title: 隔空传送快速分享
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 隔空传送快速分享
 category: best-practices
-scraped_at: 2026-12-19T07:35:22+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:0ea87b0ddc88a8cc7a0c1d9985d1d95e646802f701bc5569cc118447c0a1fb41
+scraped_at: 2026-12-29T10:56:47+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:9d495dfd9d916413b9a94d11336bfbc979801478015efb6b1030b2a9936a5bc0
 ---
 
 ## 概述
@@ -21,7 +21,7 @@ content_hash: sha256:0ea87b0ddc88a8cc7a0c1d9985d1d95e646802f701bc5569cc118447c0a
 
 ### 关键技术
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/JFc1jnM3RweGP6RMnkRZXg/zh-cn_image_0000002810587114.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6A7C4E25437D8AE2F1C0A568EE02855A8692890209973F6D616D0F81771340E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/CkBIPpGLThWFDQSIYLTe4A/en-us_image_0000003600081973.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025646Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0CCFFC80DF8075719161A3B0F45847A5AA21FDFA89ED1831B03CCA90868BE77)
 
 隔空传送基于分享服务，允许用户通过简单的“一抓一放”手势实现跨设备分享，当前支持手机、平板、电脑，使用体验一致，应用接入只需监听harmonyShare.on('gesturesShare')方法。
 
@@ -35,11 +35,11 @@ content_hash: sha256:0ea87b0ddc88a8cc7a0c1d9985d1d95e646802f701bc5569cc118447c0a
 
 ### 开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/o95bWhpyRwme32lKyoWcqA/zh-cn_image_0000002838707049.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=C819B99CBD121E8BA716431C57183D63D025A961EFEEE81A4B279D27FAFC0CED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/DFU6NVinR3qbDrbnaIbNsw/en-us_image_0000003600141920.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025646Z&HW-CC-Expire=31536000000&HW-CC-Sign=60C9361831460341D3A76EB66FAA4EF29195903CC0F85E2589FBCAB3A761ABD0)
 
 1. **分享注册监听与取消监听**：在分享页面的生命周期函数（如aboutToAppear或onPageShow）中，注册harmonyShare.on('gesturesShare')事件监听，以监听隔空传送事件。当页面即将隐藏或应用退至后台时，通过harmonyShare.off('gesturesShare')取消该监听。
 2. **构建分享数据**：定义需要分享的数据[SharedData](../harmonyos-references/share-system-share.md#shareddata)。
-3. **分享数据**：在监听回调中调用[share](../harmonyos-references/share-harmony-share.md#share)()方法来分享数据。
+3. **分享数据**：在监听回调中调用[share()](../harmonyos-references/share-harmony-share.md#share)方法来分享数据。
 4. **文件接收策略及对端跳转处理**：
 
    1. **文件分享**：隔空传送文件分享的接收由对端系统处理，见[文件接收策略](bpta-application-gesture-share.md#文件接收策略)。
@@ -122,7 +122,7 @@ public immersiveDisableListening() {
 }
 ```
 
-开发者应在用户进入隔空传送分享页面时调用隔空传送分享接口。当应用不再需要隔空传送分享文件或离开页面（包括退至后台等情况）时，应及时调用取消监听的方法。ShareModel模块自定义封装了分享相关方法，可以通过调用this.shareModel.immersiveListening()方法并传入ShareType.FILE\_SHARE来注册文件分享事件监听，调用this.shareModel.immersiveDisableListening()来取消监听。
+开发者应在用户进入隔空传送分享页面时调用隔空传送分享接口。当应用不再需要隔空传送分享文件或离开页面（包括退至后台等情况）时，应及时调用取消监听的方法。ShareModel模块自定义封装了分享相关方法，可以通过调用this.shareModel.immersiveListening()方法并传入ShareType.FILE\_SHARE来注册文件分享事件监听，调用this.shareModel.immersiveDisableListening()方法来取消监听。
 
 当用户在文件分享页面勾选或取消勾选文件时，会触发onChange()方法，在该方法中，调用setFileShare()方法将要分享的文件索引数据存储到shareModel实例中，以便在生成分享数据时使用。
 
@@ -263,7 +263,7 @@ public immersiveCallback(target: harmonyShare.SharableTarget, shareType: ShareTy
 
 ### 分享注册监听及取消监听
 
-分享链接的注册监听及取消监听与分享文件章节下的[分享注册监听与取消监听](bpta-application-gesture-share.md#分享注册监听与取消监听)处理过程一致，开发者可参考分享文件这一章节的内容，在调用immersiveListening()方法需传入ShareType.LINK\_SHARE来注册链接分享事件监听，调用this.shareModel.immersiveDisableListening()来取消监听。
+分享链接的注册监听及取消监听与分享文件章节下的[分享注册监听与取消监听](bpta-application-gesture-share.md#分享注册监听与取消监听)处理过程一致，开发者可参考分享文件这一章节的内容，在调用immersiveListening()方法需传入ShareType.LINK\_SHARE来注册链接分享事件监听，调用this.shareModel.immersiveDisableListening()方法来取消监听。
 
 在分享链接页面，当用户点击不同的视频集数时，会触发onClick()方法。在该方法中，调用setVideoIndex()方法将当前集数存储到shareModel实例中，以便在生成分享链接时使用。
 

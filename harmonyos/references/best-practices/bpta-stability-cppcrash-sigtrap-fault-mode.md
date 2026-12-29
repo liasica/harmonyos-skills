@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: SIGTRAP断点或陷阱异常故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > CppCrash故障模式说明 > SIGTRAP断点或陷阱异常故障模式说明
 category: best-practices
-scraped_at: 2026-12-16T17:15:26+08:00
-doc_updated_at: 2026-12-16
+scraped_at: 2026-12-29T10:56:57+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:d9b4f189b3763a1147e29bc18ec392fa14c1536d0b2a3e81717626c5fd2975e1
 ---
 

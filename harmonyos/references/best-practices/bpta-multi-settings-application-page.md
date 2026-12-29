@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-sett
 title: 多设备设置界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备设置界面
 category: best-practices
-scraped_at: 2026-12-19T07:35:28+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:b9be8393f447890f99c38212e688c10152d17e7866de5db9d618117810394830
+scraped_at: 2026-12-29T10:56:51+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:98d493649e9f8039a78777e168c69057d1032a813a4ab3219b471966a603b622
 ---
 
 ## 概述
@@ -28,7 +28,7 @@ content_hash: sha256:b9be8393f447890f99c38212e688c10152d17e7866de5db9d6181178103
 
 设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/QarJ3NfMTBWEpJqEpULzJQ/zh-cn_image_0000002810651712.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=44749C082506879AF9A01B52EFEF5F08C7A63A2AFDEB72279D97E0CCFEDA8698)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/U1DKfovPSuyCYAxBn7mByQ/en-us_image_0000003600081741.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE7198A06694F0A2881993DCC1BABCE07FE9D349733777CCBD8966CCBD31E9A8)
 
 ## 工程管理
 
@@ -42,7 +42,7 @@ content_hash: sha256:b9be8393f447890f99c38212e688c10152d17e7866de5db9d6181178103
 
 应用采用推荐的分层架构，代码工程按 products、features、common 三个层级组织。各层级设计如下：
 
-* products层：应用需适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板及电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为“pc”的包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备的界面布局整体相似，部分差异可通过“一多”[自适应布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)适配，为此创建名为“default”的包作为这些设备的应用入口。
+* products层：应用需适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板及电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为“pc”的包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备的界面布局整体相似，部分差异可通过“一多”[适应性布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)适配，为此创建名为“default”的包作为这些设备的应用入口。
 * features层：包含一个核心业务模块——网络连接（multisettinglink）。模块对应创建HAR包，供products层按需引用。
 * common层：为实现代码复用并减少冗余，集中存放公共常量、日志工具类及窗口管理工具等基础能力，供其他模块统一调用。
 
@@ -139,7 +139,7 @@ content_hash: sha256:b9be8393f447890f99c38212e688c10152d17e7866de5db9d6181178103
 
 设置应用导航与详情页主要展示列表按钮及对应详情页，点击导航按钮实现详情页跳转。根据功能设计，应用首页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/TH6cRtf2Q5S2PCaw7M1qJQ/zh-cn_image_0000002810651714.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=44CB27CF17A18FB62EB7FE82746189FD0E64EFEB6D9C1D684FBC90518EAA8211)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/CEzUzOyYRSGeeHMD6x8lCA/en-us_image_0000003600141692.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD405C8477BD85FF3AFB3134DDCBF70B69C6EE652B498778876A8BC0C9D64889)
 
 **界面开发**
 

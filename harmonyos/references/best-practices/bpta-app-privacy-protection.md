@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-privac
 title: 应用隐私保护
 breadcrumb: 最佳实践 > 安全设计 > 应用隐私保护
 category: best-practices
-scraped_at: 2026-12-19T07:35:42+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:a2d7599dd3aa8721668b61a477a66cec76b7c32114426dfc84153740773f3bee
+scraped_at: 2026-12-29T10:57:00+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:e35d567addcad372d972f509f962500cbe7ba1cccc6d4f8ae5cc66ba8c10c5f8
 ---
 
 ## 概述
@@ -18,7 +18,7 @@ content_hash: sha256:a2d7599dd3aa8721668b61a477a66cec76b7c32114426dfc84153740773
 
 1. 什么是隐私数据：根据个人数据的敏感程度，个人数据分为敏感个人数据和一般个人数据。健康、性生活、个人基因、宗教信仰、生物体征等属于敏感数据。
 2. [隐私保护的原则](bpta-app-privacy-protection.md#隐私保护的原则)。
-3. 隐私保护的措施：隐私保护的一些建议和方法，以及隐私保护的一些[最佳实践](bpta-app-privacy-protection.md#隐私保护最佳实践)。
+3. 隐私保护的措施：隐私保护的一些建议和方法，以及[隐私保护最佳实践](bpta-app-privacy-protection.md#隐私保护最佳实践)。
 
 ## 隐私保护的原则
 
@@ -29,7 +29,7 @@ content_hash: sha256:a2d7599dd3aa8721668b61a477a66cec76b7c32114426dfc84153740773
    应用采集个人数据时，应告知用户个人信息的使用方式。
 2. 数据收集和使用最小化
 
-   应用收集个人数据应与目的相关，适当、必要。开发者应匿名化或化名个人数据，降低风险。仅收集和处理必需的个人数据，不进行无关处理。
+   应用收集个人数据应与目的相关，适当且必要。开发者应匿名化或化名个人数据，降低风险。仅收集和处理必需的个人数据，不进行无关处理。
 3. 数据处理选择和控制
 
    处理个人数据需征得用户同意，用户有充分的控制权。
@@ -55,7 +55,7 @@ content_hash: sha256:a2d7599dd3aa8721668b61a477a66cec76b7c32114426dfc84153740773
    应用不是强位置关联应用（如导航、运动健康等），推荐使用模糊定位。
 3. 减少使用存储权限。
 
-   过多的存储访问权限可能会导致用户隐私数据的泄露，应该减少使用存储权限，仅请求访问应用程序所需的数据，可以用[@ohos.file.picker (选择器)](../harmonyos-references/js-apis-file-picker.md)来减少对用户存储数据的访问权限。
+   过多的存储访问权限可能会导致用户隐私数据的泄露，应该减少使用存储权限，仅请求访问应用程序所需的数据，可以用[@ohos.file.picker（选择器）](../harmonyos-references/js-apis-file-picker.md)来减少对用户存储数据的访问权限。
 4. 动态申请敏感权限。
 
    申请敏感权限需满足最小化要求，只申请必需的信息或资源权限，减少权限滥用和敏感数据泄露。
@@ -91,7 +91,7 @@ content_hash: sha256:a2d7599dd3aa8721668b61a477a66cec76b7c32114426dfc84153740773
 
 **使用模糊定位获取位置信息**
 
-对于大多数与位置相关的场景，请求粗略位置信息的访问权限即可满足要求。例如，天气应用可以基于用户所在城市或地区提供准确的天气预报，而无需获取具体经纬度。HarmonyOS在API9以后，提供模糊位置信息的能力，可为应用提供精确到5公里内的用户位置估算值，这种精度对应用的许多功能而言已足够。
+对于大多数与位置相关的场景，请求粗略位置信息的访问权限即可满足要求。例如，天气应用可以基于用户所在城市或地区提供准确的天气预报，而无需获取具体经纬度。HarmonyOS在API 9以后，提供模糊位置信息的能力，可为应用提供精确到5公里内的用户位置估算值，这种精度对应用的许多功能而言已足够。
 
 表1 位置权限申请方式介绍
 
@@ -102,11 +102,11 @@ content_hash: sha256:a2d7599dd3aa8721668b61a477a66cec76b7c32114426dfc84153740773
 | 大于等于9 | ohos.permission.APPROXIMATELY\_LOCATION | 成功 | 获取到模糊位置，精确度为5公里。 |
 | 大于等于9 | 同时申请ohos.permission.APPROXIMATELY\_LOCATION和ohos.permission.LOCATION | 成功 | 获取到精准位置，精准度在米级别。 |
 
-在API9以后，当应用同时申请ohos.permission.APPROXIMATELY\_LOCATION和ohos.permission.LOCATION权限时，可以获取用户精准位置，精准度达到米级。如果应用仅申请ohos.permission.APPROXIMATELY\_LOCATION权限，权限弹框仅显示模糊位置权限。用户授权后，应用将获得模糊位置权限，只能获取模糊位置。这两种情况下的权限申请弹框如下：
+在API 9以后，当应用同时申请ohos.permission.APPROXIMATELY\_LOCATION和ohos.permission.LOCATION权限时，可以获取用户精准位置，精准度达到米级。如果应用仅申请ohos.permission.APPROXIMATELY\_LOCATION权限，权限弹框仅显示模糊位置权限。用户授权后，应用将获得模糊位置权限，只能获取模糊位置。这两种情况下的权限申请弹框如下：
 
 **图1** 权限申请弹窗
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ZtgnESYPSa-tEsuCcTBkdQ/zh-cn_image_0000002810392216.png?HW-CC-KV=V1&HW-CC-Date=20261218T233542Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8FB9B6867776DA4BC2332B24AF511B5330DC854A49493C11C1CD0E603363DDC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/7YvjtJhlQfKJ8yN7RWpk-w/en-us_image_0000003600081433.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C585C7B540C6D8E610C600E09B41E9D1E16D19A6E8330E40B0198559CE1C859)
 
 接下来介绍模糊位置申请的实现方法：
 
@@ -186,9 +186,9 @@ content_hash: sha256:a2d7599dd3aa8721668b61a477a66cec76b7c32114426dfc84153740773
 
 应用获取“存储”权限后，能够读取手机内部存储上的所有文件，包括所有照片，这会带来隐私风险：它可能在用户不知情的情况下，分析文件和图片，泄露用户隐私。
 
-用户往往不愿意授予应用对其所有照片和视频的访问权限。因此，HarmonyOS在API9版本之后引入了@ohos.file.picker，以满足用户正常的数据访问需求，同时最小化应用的数据泄露风险。通过减少授权范围，降低授权的颗粒度，例如用户在发送图片时，仅允许应用访问用户选择的图片。
+用户往往不愿意授予应用对其所有照片和视频的访问权限。因此，HarmonyOS在API 9版本之后引入了@ohos.file.picker，以满足用户正常的数据访问需求，同时最小化应用的数据泄露风险。通过减少授权范围，降低授权的颗粒度，例如用户在发送图片时，仅允许应用访问用户选择的图片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/OUiASB7ERc-BTW0v-XS-Og/zh-cn_image_0000002838552147.png?HW-CC-KV=V1&HW-CC-Date=20261218T233542Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1B39D2703F5FA0FF160BB02D170F7FA5020BAF2ACFF01B5167485D559D64D9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/G9CQZVZxSOWGwY3x2WnQcQ/en-us_image_0000003600141380.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=5202F06FB170CD6BE209D47CF2ABC0A6F7E5702DECFF2FA72555696275CCDBF7)
 
 示例代码如下：
 
@@ -296,7 +296,7 @@ accessManager.requestPermissionsFromUser(this.getUIContext().getHostContext(), [
 * 减少使用存储权限
 * 动态申请敏感权限
 
-请注意，这些HarmonyOS隐私最佳实践适用于常见场景，具体实施策略应根据应用的特定需求和法律法规要求调整。你应该根据应用类型和用户定位，结合适用的隐私法规采取全面且具体的隐私保护措施。
+请注意，这些HarmonyOS隐私最佳实践适用于常见场景，具体实施策略应根据应用的特定需求和法律法规要求调整。开发者应该根据应用类型和用户定位，结合适用的隐私法规采取全面且具体的隐私保护措施。
 
 ## 示例代码
 

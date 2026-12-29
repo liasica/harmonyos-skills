@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkweb-gpu
 title: ArkWeb GPU进程卡死故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 应用冻屏故障模式说明 > ArkWeb GPU进程卡死故障模式说明
 category: best-practices
-scraped_at: 2026-12-16T17:15:26+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:94541f33b98c63dff9016deb58d1959206c130e6edabdd18da4d9024c638dd88
+scraped_at: 2026-12-29T10:56:58+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:db0d0dc6a997bcba5a872260b9beab75594ea9d4c8dc973dc249661f65c8600d
 ---
 
 ## 概述
 
-本文旨在指导HarmonyOS应用开发者如何定位主线程阻塞在ArkWeb堆栈类型的应用冻屏（AppFreeze）问题。在这类问题中，在GPU相关业务的堆栈较为普遍，造成这类问题的原因一般为I/O阻塞和等锁，本文将就这两个原因提供一些分析指导。
+本文旨在指导HarmonyOS应用开发者如何定位主线程阻塞在ArkWeb堆栈类型的应用冻屏（AppFreeze）问题。这类问题中，GPU相关业务的堆栈较为普遍，造成这类问题的原因一般为I/O阻塞和等锁，本文将就这两个原因提供一些分析指导。
 
 关于应用冻屏（AppFreeze）问题的检测原理和日志说明可先阅读[AppFreeze（应用冻屏）检测](../harmonyos-guides/appfreeze-guidelines.md)。
 
@@ -22,7 +22,7 @@ content_hash: sha256:94541f33b98c63dff9016deb58d1959206c130e6edabdd18da4d9024c63
 
 ### 问题分析思路
 
-UI进程阻塞在WaitFforGetOffsetInrange函数，该函数用于从UI进程向GPU进程发送mojo通信，I/O阻塞或GPU任务执行过慢，响应不及时，导致系统卡死。此类问题发生时，说明mojo通信对端有异常，可能存在耗时操作，需要查看I/O线程等堆栈进一步确认问题根因。
+UI进程阻塞在WaitForGetOffsetInrange()函数，该函数用于从UI进程向GPU进程发送mojo通信，I/O阻塞或GPU任务执行过慢，响应不及时，导致系统卡死。此类问题发生时，说明mojo通信对端有异常，可能存在耗时操作，需要查看I/O线程等堆栈进一步确认问题根因。
 
 1. 参考[栈顶在方舟运行时的应用冻屏问题定位实践](bpta-stability-app-freeze-ark-runtime.md)，分析AppFreeze日志，3S和6S的堆栈一致，且栈帧如下：
 
@@ -74,7 +74,7 @@ gpu::mojom::GpuChannelProxy::WaitForGetOffsetInRange(int, unsigned int, int, int
 gpu::CommandBufferProxyImpl::WaitForGetOffsetInRange(unsigned int, int, int) at /devcloud/ws/sSt7w/workspace/j_YFEIN8EW/HwHarmonyEngine/src/out/musl_64\../../gpu/ipc/client\command_buffer_proxy_impl.cc:317 (discriminator 4)
 ```
 
-分析上述堆栈，发现卡在WaitForGetOffsetInRange函数，表明此时可能有I/O阻塞的情况，需要全局查找线程Chrome\_IOThread。此时发现#19帧为Web提供的网络拦截接口，且最上层的#02栈是业务libxxx.so。分析可知，业务侧对Web进行网络拦截时，执行了超过6秒的逻辑，导致阻塞I/O线程超过6秒，此时UI线程转发mojo消息无法成功导致的卡死。
+分析上述堆栈，发现卡在WaitForGetOffsetInRange()函数，表明此时可能有I/O阻塞的情况，需要全局查找线程Chrome\_IOThread。此时发现#19帧为Web提供的网络拦截接口，且最上层的#02栈是业务libxxx.so。分析可知，业务侧对Web进行网络拦截时，执行了超过6秒的逻辑，导致阻塞I/O线程超过6秒，此时UI线程转发mojo消息无法成功导致的卡死。
 
 ```log
 Tid:59729, Name:Chrome_IOThread
@@ -157,7 +157,7 @@ base::ConditionVariable::Wait() at /devcloud/ws/s0XHz/workspace/j_BPK0KULN/HwHar
 viz::mojom::FrameSinkManagerProxy::DestroyCompositorFrameSink(viz::FrameSinkId const&) at /devcloud/ws/s1qK3/workspace/j_SNQMFI5M/HwHarmonyEngine/src/out/musl_64\gen/services/viz/privileged/mojom/compositing\frame_sink_manager.mojom.cc:1387 (discriminator 2)
 ```
 
-根据栈顶分析，阻塞发生在mojo的接口中，分析调用栈发现是viz业务DestroyCompositorFrameSink触发的等待，因此优先检查Chrome\_InProcGp线程堆栈是否存在阻塞。此时发现阻塞在EglWrapper调用中，#02帧显示正在等待recursive\_mutex。
+根据栈顶分析，阻塞发生在mojo的接口中，分析调用栈发现是viz业务DestroyCompositorFrameSink()触发的等待，因此优先检查Chrome\_InProcGp线程堆栈是否存在阻塞。此时发现阻塞在EglWrapper调用中，#02帧显示正在等待recursive\_mutex。
 
 ```log
 Tid:8599, Name:Chrome_InProcGp
@@ -249,7 +249,7 @@ Tid:50276, Name:Chrome_IOThread
 
 **排查建议**
 
-业务优先根据so解堆栈，根据堆栈代码排查业务持锁的问题，是否未释放锁。
+业务优先根据so解堆栈，根据堆栈代码排查业务是否存在持锁未释放的问题。
 
 **案例三**
 

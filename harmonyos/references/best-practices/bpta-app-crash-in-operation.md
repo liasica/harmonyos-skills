@@ -3,10 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-crash-
 title: 运维态高效处理应用崩溃
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 运维态稳定性分析 > 应用崩溃类问题分析 > 运维态高效处理应用崩溃
 category: best-practices
-scraped_at: 2026-12-19T07:35:40+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:09d90e1f61471514a10a62dfb26624fe7f36ed0a641628c47792af4e8ff9ddd7
+scraped_at: 2026-12-29T10:56:59+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:1e55548d9195f628d7c7b712482dc1dd59387a966fe2a93ee014ab4003714cde
 ---
+
+**说明** 
+
+本文章依赖的应用质量管理服务（APMS）仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
 
 ## 概述
 
@@ -18,7 +22,7 @@ content_hash: sha256:09d90e1f61471514a10a62dfb26624fe7f36ed0a641628c47792af4e8ff
 
 排查流程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/pFiSHlzaRVKtSDTDqbFPtw/zh-cn_image_0000002838671857.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=32D72681B0658923835A12C517DFEB032BF02269D83591C044628A9896B0506F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/58QGNb5CQvWYnb-NxzwcUA/en-us_image_0000003600201860.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9A17F97483176CC59D9227E1475A38C272A6E569EFDFEF31DFFF79D0FE2D298)
 
 **排查步骤**
 
@@ -33,7 +37,7 @@ content_hash: sha256:09d90e1f61471514a10a62dfb26624fe7f36ed0a641628c47792af4e8ff
 
 进入故障分析页面，设置不同的筛选条件对崩溃问题进行个性化分析。筛选条件设置完成后单击“查询”，即可查看指定时间范围和条件下三类指标数据的变化趋势，包括崩溃率、崩溃次数、崩溃设备数。（可按照提示步骤1、2、3操作）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/NDIfqBRtSWi4xcCPNk3HkQ/zh-cn_image_0000002810551904.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=52FB5F7D6B40E9FDAB2F4D7AD170AE945065BE881C116683DA20D26901C8A74D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/XzW5BBC3TcaNn6YClLD6eQ/en-us_image_0000003600082372.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5855702A39EB3F2BD855A9A4F0C32D3020F28B41CB3C73A35C846140EE522BD)
 
 **关键指标说明**
 
@@ -41,7 +45,7 @@ content_hash: sha256:09d90e1f61471514a10a62dfb26624fe7f36ed0a641628c47792af4e8ff
 * 发生次数（占比）：崩溃问题发生的频率，帮助判断问题严重程度。
 * 影响设备数（占比）：受影响的设备数量，评估问题影响面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ha7IU8sjSP2RUtuutBeHnw/zh-cn_image_0000002838671851.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=80D986CDF3CE7ACC221AE64630BCE655F3A24963AD7CA9C3F4C647AA529067C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Ng6lu4b9TSmKrpNwvQROlA/en-us_image_0000003600142319.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CAA31B0D31CE5478442305996ACD2D8F2203074C48A4DA7C1B294CF971CE553)
 
 ## APMS平台应用崩溃问题分析案例
 
@@ -51,13 +55,13 @@ content_hash: sha256:09d90e1f61471514a10a62dfb26624fe7f36ed0a641628c47792af4e8ff
 
 单击告警总览列表可展示指定时间段内的所有告警概览，单击“查看”可查看该告警的详细信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/BQjQPdTmRlq032NUm6me4g/zh-cn_image_0000002810551926.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB695DBA93A86E4DFD99D66C51070A57186815F3FE7A4BC893A4D1B6DF84ECB1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/00wC_pl1Sz65aKlYQPWAFQ/en-us_image_0000003600201861.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AED42D4ACC17FAA41400BDC4EC75172B19438E8D4DEE3DCB5390FF9EA57C43C)
 
 **告警规则配置**
 
 单击“告警规则配置”，开发者可以根据需要进行配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/aSSnjGHWTgWaKoF4IZPmZw/zh-cn_image_0000002838671847.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B626BAA0713DF95032A7ADF59FEC07E8AFCCF313DAD27C06E480577743971AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/gLfua72URaegHB_3KF5ggQ/en-us_image_0000003600082373.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0A5C2E509999FFC181CC8D65100564ACBB9500725C7788F630B08516A25C649)
 
 ### 问题查看与聚类
 
@@ -72,7 +76,7 @@ content_hash: sha256:09d90e1f61471514a10a62dfb26624fe7f36ed0a641628c47792af4e8ff
 
 进入故障分析页面，筛选崩溃问题状态，设置不同的筛选条件（如问题定界、崩溃类型、故障模块、发生次数、影响设备数等）对崩溃问题进行个性化分析。筛选条件设置完成后即可查看指定时间范围和条件下的三类指标数据的变化趋势，包括崩溃率、崩溃次数、崩溃设备数。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/C8DQfTI-SiO9z5-vgQ7zog/zh-cn_image_0000002838671879.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=07F19CE6A6FBA8D7976CEF6FA25217C3FE37E9B0334A9AB0A420A444DEEF7813)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/bISspXF9T5qwH4eQ3Qi_gw/en-us_image_0000003600142320.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=A69F38315DE00765A3CF269A779C76193C44B41C3C1D4ACA645B73928E89C7E6)
 
 ### 根因定位与分析
 
@@ -82,24 +86,24 @@ content_hash: sha256:09d90e1f61471514a10a62dfb26624fe7f36ed0a641628c47792af4e8ff
 
   单击问题列表中的某个问题进入详情页后，APMS将提供以下核心分析信息：错误类型、故障模块、故障详情、堆栈信息、现场数据、符号表等，帮助开发者快速判断崩溃的基本属性和高效定位根因。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/snGTbAD4RGeE4hoqrLZnjw/zh-cn_image_0000002810551912.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BDE45FC01BDB9E3D97DD21C410CDA487F2CE80E04716AEE4B329E4961AD78E5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/6jZQ3Bf9RQ6whAirRgtbXg/en-us_image_0000003600201862.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=23637B00A58CA7F9402A476BFE95AE5EB155B8001ABCAE4A7A051C121A1F3D41)
 * 聚类数据
 
   基于堆栈关键行和过滤筛选跳转聚类同类故障，帮助开发者评估问题的影响范围与严重程度。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/3VSe92soQSSo6Vjbq_tmvA/zh-cn_image_0000002810551918.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A980F95DC104B8F00ECF25825C50B9BCDF6D1CB205AEEBD7AD8B51B8B220AFA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/FlkdgDbdQCKeGe-td_AuuA/en-us_image_0000003600082374.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CDCDACDF422686633122B2FC40A6F5665F7786AFD727B71F3F050E8E06BA4C0)
 
 **AI分析**
 
 平台提供了AI分析日志的功能，会解析问题堆栈，并给出问题根因以及修复建议，协助开发者处理问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/OC8D6wSQQbW8MDCY3wCcxA/zh-cn_image_0000002810551914.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=06967257A599B18303D517865553CD65957B422CD43A40AD08E1C1EE7C831C6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/mOD7n_hJTkKVgBPQIePngw/en-us_image_0000003600142321.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF2390FF3A53877450BB28E951AB1295C3F1D0F5A0C33E325A633ADCE97960D1)
 
 **下钻分析**
 
 下钻分析（Drill-down）是一种从汇总的宏观数据出发，沿着特定维度层次逐步深入到更详细、更细颗粒度的数据层面，以探究数据变化原因、定位业务问题的分析方法。核心逻辑是将一个汇总的指标或表象问题，拆分成多个组成部分，然后挑出最关键的线索继续向下拆分，不断重复这个过程，直到定位到具体的根因。平台会根据聚类ID或pathname（函数/so路径名称）进行聚类并筛选TOP应用版本、系统版本以及设备型号。开发者可据此重点关注问题高发的版本及设备，更精确地定位问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/JYG85MnGQ5OWvKDF8vDpCg/zh-cn_image_0000002838551857.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=90B54D4A8306AA63FC2012050E481508542D8EF2769E14F37B0B409F44F77267)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/2EjwsnJvQxOkHC7sIvSvoA/en-us_image_0000003600201863.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3D3F649FC4B16F08232E936CAE9945C104CEB555614B96E91046153CFCB2697)
 
 ### 修复建议验证与闭环
 
@@ -107,11 +111,11 @@ content_hash: sha256:09d90e1f61471514a10a62dfb26624fe7f36ed0a641628c47792af4e8ff
 
 提供问题发生时的完整上下文，包括环境信息（设备型号、系统版本、应用版本、前后台状态等）、堆栈信息、日志文件，并基于分析结果给出修复建议，辅助开发者高效完成问题排查与闭环。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/GsBIKww5SNuUNSwoY3VCnA/zh-cn_image_0000002810391916.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA980A392A3B65CA023E7C622CE2A87D083A5DFDEDF167A07D84BD163FF17735)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/XoXr6pNvR2uXLDE4PdmLbg/en-us_image_0000003600082375.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDA04D10D4B62B48C849F3DDE2A3BC072D08C261E232D3D11DACD86170D5BA13)
 
 **修复建议**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/dDaHSu_wQc-kaDGwTmyB0Q/zh-cn_image_0000002810551916.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3C3D19318E6B173F0B7FFE3A814CB1EEC7FB254B7AA67E54827D6FD61607A0E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/00Uc7pFIS7qgtktIcrEHsw/en-us_image_0000003600142322.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=55700E8365AAFE231E11593ACBC9E25FD6AB49FF6A2CB7B6C0A4823AA5B6EC75)
 
 **故障模式库**
 
@@ -125,11 +129,11 @@ Operation Analyzer平台是指DevEco Studio的Operation Analyzer插件。在DevE
 
 打开DevEco Studio后，在左侧可看到Operation Analyzer图标，单击后选择应用，再单击应用崩溃即可查看该类故障数据，具体操作如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/bFB369YRSLufl6KVZVTo0Q/zh-cn_image_0000002838551827.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=87B74EFC87A4BA72AF9E30DFF343B2EFEECCAC80015F1BED8D84E8253BAE3777)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/oYNlKbNEQ0ezanGA4icSpQ/en-us_image_0000003600201864.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC9B8B2D2A544B0CCD002B346D6211FE7E0AB8F26C2499A11D5BAA8255DC5A0E)
 
 如果左侧没有出现Operation Analyzer平台图标，也可通过上方导航栏的视图窗口进入。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/-mHTtKwRQpa50KEbH6kL8w/zh-cn_image_0000002838551855.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F1F19483CA3E2F16C8045B2A3B1E42D8B9EC654D43034361C4EE20A060E5183)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/U8asrdmlS5KngOO22xk6iA/en-us_image_0000003600082376.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=44CB4A1A232A72A559CF64E4E5E9D5ADD76B465D699A65124864AEBF3DB6340A)
 
 ### 问题分析
 
@@ -137,43 +141,43 @@ Operation Analyzer平台是指DevEco Studio的Operation Analyzer插件。在DevE
 
 开发者可自定义筛选条件筛选需要查看的问题，可单击列表下具体的问题进一步查看问题详情。基本的操作步骤如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/gs8lGmUdTjWvDYJaOFvBug/zh-cn_image_0000002810391910.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E31D50F45798340111EC98AC919D9AADACF45B9221D4B8FCD9F5926698988F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/d6CSmtSxR5S_86ITndhkSg/en-us_image_0000003600142323.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=86C1B79800519965FF59D0319A8A748997976C66D4CAEFAC4A2A2B4054F19516)
 
 **Operation Analyzer平台问题详情**
 
 平台的问题详情页同APMS平台功能相同，开发者可查看故障分析与修复建议排查问题。如果修复建议不能支撑解决问题，可进一步查看堆栈信息、现场数据、符号表进行具体分析。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/biS58h7TQyuwfgleCbjzdQ/zh-cn_image_0000002838671849.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=46BF052363756B9361A0038A2CA5542AE1C5AF868A5A92618BF561D275C29D34)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/t3SeoM97Q-iA5r70xZRlqg/en-us_image_0000003600201865.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=662B637730ACCF8435DC701D073C6EAB6FE08639BEEB5C8D1E92C6273ED8ADA5)
 
 开发者也可以查看问题分布图表，定位问题高发的应用版本、设备型号与系统版本，辅助进一步分析。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/JdGTGLUETXmPC-9chyXG6g/zh-cn_image_0000002810551910.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB1A635C8455D64BE1F16A299D8ADE47ECFBD725A7A0A2C4D34A47498334E9A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/xTRsth30SLKpJs3n0j50dg/en-us_image_0000003600082377.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=17F75A4F27CA40B8EFC1DD5AE99B5131B3BF77C41A9DBBD22DCD0480EBC0E953)
 
 **Operation Analyzer关联离线符号表**
 
 Operation Analyzer平台提供了堆栈还原的能力，上传符号表（.so/.map/.json文件）完成堆栈还原（已有符号表则不需要上传），辅助分析问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/4DhZtybCT_CClc6Hg-TjwQ/zh-cn_image_0000002838671865.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FE9B847BAAE28CA80078EBB9D2AE1F6D44DA47534B934592ED43D11755BB3A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ZIX9FBFqRPCcYKgObGLA3Q/en-us_image_0000003600142324.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=14487DECE631229E5821EC3F557203E7BE99B419B27E8B411CC1312D8403D559)
 
 上传符号表步骤如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/ZDWglxqPSTWDXG0KecZxjw/zh-cn_image_0000002838551825.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7C63FAE20148823B6B7B6288EC6E3689476E4F4BAE5863B07C2EA05B8B715DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/S506AFi_RjuxU2WnLuZiuQ/en-us_image_0000003600201866.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=79E9CB930831B46498C67CFCFDBE368C47E36FFBA3692255FFE3AD4968D89E60)
 
 **Operation Analyzer关联代码**
 
 堆栈还原后，Operation Analyzer平台可将故障处与项目代码相关联，单击故障处可跳转到对应源码中，可辅助开发者更高效地定位问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/bWb5RA1STF2f7m_5qeI4nw/zh-cn_image_0000002838551851.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFB0E4FBDE095F7A863B457A73E66786B57D04A4126AB21A0E3ED09DD8DCBAD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/0cmDYyq2Ri2pym_B8EqTdA/en-us_image_0000003600082378.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=0937B308ABEF09A09DDEFCF21F2D1E42FE0F0201AD7D210354563E3D4854A3F4)
 
 查看故障处源码步骤如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/cvQmXKuDTJeh58bhB70Ueg/zh-cn_image_0000002810391928.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=6526B2679591766B66EF744F8D23F6DEE8AB5D18BE17284DCBCA652F558B9DA1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/EYkkMiiTTCmG0LcQZszlBw/en-us_image_0000003600142325.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9311A04F8DC21ADED8192EA5933A9DFB6B8928B224F6F275F2A9EE471742AF0)
 
 ### 问题修复
 
 Operation Analyzer平台会给出故障分析与修复建议，开发者可根据修复建议修复问题代码（Best Practices为问题定位指导链接）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/KcZV7HoFSkiFwc3i5Dp1FQ/zh-cn_image_0000002810391918.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F64A28C44D765B3604A9BDED41F0B99031412B5E376F7C63E975FBD5E404B33)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Sf6N8APpQie3KDl_ibSQrw/en-us_image_0000003600201867.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EAE67ED393CAE096EF1FCD2EBED257DC83DF0F1DA5C3E37234D312E904F5400)
 
 ## 基于DevEco Code平台分析
 
@@ -187,49 +191,49 @@ DevEco Code支持通过npm包管理器进行分发，开发者可以在系统命
 
 **开发者定位流程**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/RJLhhWgfThej-K1k9VHPyA/zh-cn_image_0000002810391896.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7A30E3A3F3299DADB193E0019628DF4B9EC29598653A09141175B30D60B1E0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/81Vv9xeOSCWR1ONxNiiS_Q/en-us_image_0000003600082379.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7F83A3AF3B89D512D97A059B86A90B8A6145434208A5EEB113181E0176F421F)
 
 **启动与登录**
 
 在源码工程目录下打开DevEco Code并且登录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/p8KoUq6GQ5q-hzWwz3zRSg/zh-cn_image_0000002838551859.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F414A2664F110FB426935E10A7149AE4CBAB7FC0B763CFF71AE9B40590F0BE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/8vJ-bYXlSkucHT0uWEi64A/en-us_image_0000003600142326.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD0E151946B209C0A29544F2E947898917AA55E3A00031962AAA80BD266CF473)
 
 **关联DevEco Studio**
 
 在输入框中输入DevEco Studio的安装路径进行绑定。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/nqjxgKekRcq9zn0DAkXgWw/zh-cn_image_0000002810391932.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=63C7902757D028D420CF2CFC15CE56168FCA82018A7EFE56FC8AE69BD2F4153F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/dgVnKIcYTy2sTvMOXHhPMA/en-us_image_0000003600201868.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=A097540802C9BE8380EB3595F8912D43E4882A95207B6354DE70BFAF22098C93)
 
 **获取崩溃日志文件**
 
 从APMS平台的故障详情页面下载崩溃日志文件，这里以CppCrash日志为例，或者通过[示例代码](bpta-app-crash-in-operation.md#示例代码)工程触发一个CppCrash日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/MR7k6nDVSM67UeCTVl6fwQ/zh-cn_image_0000002838551841.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=7742FE74BEB58991274CFD079BC992BFA6B4899B19AA92C5D28A038D8102EE7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/8V3qZJ46Rn6B_9BsEzFyLw/en-us_image_0000003600082380.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=2325BFF228F9C25FC5CBC8DA9F2DFE61D557532383562EAE743D02B16556505D)
 
 **下发提示词**
 
 在输入框中输入提示词：/analyze 帮我分析一个CppCrash问题，日志文件路径为（CppCrash日志文件的路径）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/nZv7IYv2QjWQiHEdl4rR0w/zh-cn_image_0000002810391924.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EE70974ABB2A409616E69F6668D7255B8539E074726906962B53D92F479A12A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/yWFHnFVLTiKT2wkzlabD9Q/en-us_image_0000003600142327.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=1928A0A6D022F6E908342CAA0C89F9F7DE1C64684D339817AA1397C3634F3B31)
 
 **分析结果**
 
 DevEco Code可对日志内容进行分析，输出判别结果、问题根因、分析依据、问题代码行、修复建议，并生成HTML报告文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/YLMLkOBDRmm474fmanns0g/zh-cn_image_0000002810391926.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC910840E2A51D89E0A5422A62CE905F505BE8C89D49E719F929A6E771F201EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/1UWd4Sk9RjuPpivaAESA9Q/en-us_image_0000003600201869.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F64EC9AA6C891F64CA06775750D3CDEA17E4A2688268EF2671396FFF7A17607)
 
 **HTML报告文件**
 
 这份HTML报告是DevEco Code生成的CppCrash分析报告，主要包含故障基本信息、根因分析、三级根因定位、证据链、根本原因、根因模块、修复建议。正文包含故障信息、分析证据、根因判定及代码级修复建议，支持锚点跳转与打印。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/iLd5sy3QS7KzwbUxJhJwJA/zh-cn_image_0000002810551934.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5D388D983ECFDCB1E4027F773F508F1B440FDC92CA0576CE4DB5319CF95566E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/WiWHrqTkSt6FTRna9lnmOA/en-us_image_0000003600082381.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=6696E90DBBA6412EC70BC50E8FF554D831B64A1191F29DE6332E69DFE87325DD)
 
 **执行修复**
 
 开发者可查看故障分析信息，确认后在输入框中输入提示词：请修复。DevEco Code将自动完成问题修复和验证，并输出结果说明。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/C3WQHVmbTp2MS6B4y_HIog/zh-cn_image_0000002838551835.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=68C16E6C3A3EBD65D41DAA3EE05519D2660ACE3A87DD377562E2AA4449DFAE61)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/oSo-kGo0R7eq76b4i7ruow/en-us_image_0000003600142328.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BB47F5773D725E0EA68FE1FDACDA26EEC9A5271BE88112FF72EEC9D356F8F7B)
 
 ### 示例代码
 

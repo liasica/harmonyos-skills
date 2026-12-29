@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 应用冻屏故障检测机制及规格说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 应用冻屏故障模式说明 > 应用冻屏故障检测机制及规格说明
 category: best-practices
-scraped_at: 2026-12-16T17:15:26+08:00
-doc_updated_at: 2026-12-16
+scraped_at: 2026-12-29T10:56:58+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:10236a59f13746e1980b9900c8f3cd0243aaf92c4bf653e2a3efe67df488168d
 ---
 

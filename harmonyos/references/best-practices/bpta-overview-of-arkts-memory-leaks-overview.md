@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-o
 title: ArkTS内存泄漏故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > ArkTS内存泄漏故障模式说明 > ArkTS内存泄漏故障模式概述
 category: best-practices
-scraped_at: 2026-12-19T07:35:38+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:ffee8110b028b56d48829b69427590733bf60d35a61d3a9637b916e5715a37cd
+scraped_at: 2026-12-29T10:56:58+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:902873b972ed8fdc3ab5ffb2175490d65793e1d4d9e6872a42b8b91ab93165f4
 ---
 
 ## 概述
@@ -13,7 +13,7 @@ content_hash: sha256:ffee8110b028b56d48829b69427590733bf60d35a61d3a9637b916e5715
 本文系统介绍了ArkTS应用开发中的OOM（Out of Memory，内存溢出）问题场景及内存泄漏分析方法，涵盖核心概念、内存快照工具原理及使用技巧。本文提供ArkTS OOM问题的分析与定位实践系列文章，旨在系统梳理典型故障场景与问题分析方法，引导开发者在编码中建立良好的内存使用习惯。文章如下：
 
 * [GlobalHandle类型内存泄漏故障模式说明](bpta-stability-memleak-arkts-globalhandle-mode.md)：ArkTS在Native侧通过napi\_create\_reference()等方式创建强引用来管理ArkTS对象，对应全局句柄GlobalHandle。开发者需合理使用GlobalHandle，避免因生命周期管理异常导致ArkTS对象内存泄漏。文章列举了五种被GlobalHandle根节点持有导致的内存泄漏场景，介绍分析步骤并提供对应案例。
-* [LocalHandle类型内存泄漏故障模式说明](bpta-stability-memleak-arkts-localhandle-mode.md)：ArkTS在Native侧通过napi\_open\_handle\_scope()/napi\_close\_handle\_scope()来管理napi\_value的生命周期，对应局部句柄LocalHandle。开发者需合理使用napi\_open\_handle\_scope()和napi\_close\_handle\_scope()来管理napi\_value的生命周期，避免因生命周期管理异常导致ArkTS对象内存泄漏。文章列举了四种创建LocalHandle的常用方法，介绍分析步骤并提供对应案例。
+* [LocalHandle类型内存泄漏故障模式说明](bpta-stability-memleak-arkts-localhandle-mode.md)：ArkTS在Native侧通过napi\_open\_handle\_scope()/napi\_close\_handle\_scope()来管理napi\_value的生命周期，对应局部句柄LocalHandle。开发者需合理使用napi\_handle\_scope来管理napi\_value的生命周期，避免因生命周期管理异常导致ArkTS对象内存泄漏。文章列举了四种创建LocalHandle的常用方法，介绍分析步骤并提供对应案例。
 * [VMRoot类型内存泄漏故障模式说明](bpta-stability-memleak-arkts-vmroot-mode.md)：ArkTS虚拟机会在ArkTS堆内存中创建SourceTextModule和GlobalEnv，这部分对象在通常情况下会作为ROOT集常驻在虚拟机中，在内存快照中呈现为VMRoot。文章列举了SourceTextModule持有的模块级对象泄漏和GlobalEnv持有的全局对象泄漏场景，介绍分析步骤并提供对应案例。
 * [申请超大对象导致OOM故障模式说明](bpta-stability-memleak-arkts-huge-mode.md)：若开发者一次性申请超大内存对象，即使对象生命周期管理合理，仍可能因短时间内申请内存超过堆上限导致内存溢出。文章介绍开发者一次性申请超大内存导致ArkTS OOM故障的场景，介绍分析步骤并提供对应案例。
 
@@ -40,7 +40,7 @@ ArkTS支持多种GC Root类型，通过分析Root类型可定位虚拟机无法�
    **说明** 
 
    作用域及生命周期管理方法参考[使用Node-API接口进行生命周期相关开发](../harmonyos-guides/use-napi-life-cycle.md)。
-3. FrameRoot类型：栈帧根节点，表示对象在栈上创建，或由栈上相关对象持有。当调用某函数且未退出其作用域时，局部变量和函数入参对象均被视为FrameRoot类型根节点。此类节点通常无需开发者特别关注，因为栈展开时对象被标记为不可达，会由 GC 回收，内存即可释放。
+3. FrameRoot类型：栈帧根节点，表示对象在栈上创建，或由栈上相关对象持有。当调用某函数且未退出其作用域时，局部变量和函数入参对象均被视为FrameRoot类型根节点。此类节点通常无需开发者特别关注，因为栈展开时对象被标记为不可达，会由GC回收，内存即可释放。
 
 关于ArkTS虚拟机内存堆模型及GC回收流程的详细介绍，请参阅[分析ArkTS/JS内存](bpta-arkts-js-memory-analysis.md)。
 
@@ -52,7 +52,7 @@ ArkTS支持多种GC Root类型，通过分析Root类型可定位虚拟机无法�
 
 | 内存堆 | 内存上限 |
 | --- | --- |
-| LocalHeap | 主线程448MB，子线程（worker/taskpool）768MB |
+| LocalHeap | 主线程448MB，子线程（Worker/TaskPool）768MB |
 | SharedHeap | 778MB |
 | TotalHeap | 1.5GB |
 
@@ -83,7 +83,7 @@ ArkTS支持多种GC Root类型，通过分析Root类型可定位虚拟机无法�
 
 **说明** 
 
-Snapshot内存快照中，存放在SharedHeap中的对象类型包括：string、method、JSSharedObject、SharedArray、SharedMap、SharedSet、SharedArrayBuffer，以及代码中使用sendable创建的业务对象。若对象的proto原型为上述基本类型之一，则该对象存放在SharedHeap中。
+Snapshot内存快照中，存放在SharedHeap中的对象类型包括：string、method、JSSharedObject、SharedArray、SharedMap、SharedSet、SharedArrayBuffer，以及代码中使用Sendable创建的业务对象。若对象的proto原型为上述基本类型之一，则该对象存放在SharedHeap中。
 
 ## Snapshot内存快照检测原理
 
@@ -109,7 +109,7 @@ Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对�
 
 **1.应用OOM时获取**
 
-应用发生ArkTS内存OOM时，系统自动生成rawheap快照文件。开发态可通过hdc命令从设备获取，运维态参考[OOM故障事件订阅方式说明](bpta-overview-of-arkts-memory-leaks-overview.md#oom故障事件订阅方式)。
+应用发生ArkTS内存OOM时，系统自动生成rawheap快照文件。开发态可通过hdc命令从设备获取，运维态参考[OOM故障事件订阅方式](bpta-overview-of-arkts-memory-leaks-overview.md#oom故障事件订阅方式)。
 
 **2.通过DevEco Studio获取**
 
@@ -159,9 +159,9 @@ Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对�
 
 **内存快照如何查看GC Root类型**：
 
-在Snapshot内存快照中，虚拟节点handle包含四种RootType的虚拟节点信息，对应四种[ArkTS根节点类型](bpta-overview-of-arkts-memory-leaks-overview.md#arkts根节点类型)。RootType虚拟节点仅代表Root节点类型，Root节点被何种RootType虚拟节点持有，即代表该Root类型。四种RootType虚拟节点中，LocalHandleRoot类型和GlobalHandleRoot类型在API24及之后版本的内存快照中可以查看，VMRoot和FrameRoot在API26及之后版本的内存快照中可以查看。四种RootType虚拟节点如下图所示：
+在Snapshot内存快照中，虚拟节点handle包含四种RootType的虚拟节点信息，对应四种[ArkTS根节点类型](bpta-overview-of-arkts-memory-leaks-overview.md#arkts根节点类型)。RootType虚拟节点仅代表Root节点类型，Root节点被何种RootType虚拟节点持有，即代表该Root类型。四种RootType虚拟节点中，LocalHandleRoot类型和GlobalHandleRoot类型在API 24及之后版本的内存快照中可以查看，VMRoot和FrameRoot在API 26及之后版本的内存快照中可以查看。四种RootType虚拟节点如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/uMNz70S6T2KrNMlCbz4v4A/zh-cn_image_0000002838551459.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=E26748AD6BC69F91335A26304E07D0D762B0739D248613FBEE3B6397227A1B9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/nsBMPanLQweBh29e_1cBoA/en-us_image_0000003600201765.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=73B514D32F2EC056729AFBBDECECF7C39E485C5951E6B737D00F5760676392F9)
 
 3. **进一步确认泄漏根因或堆栈**：
 
@@ -178,7 +178,7 @@ Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对�
 3. 单击3处设置录制配置项。
 4. 在设置中关闭统计模式，打开录制异步栈，选择如下图4所示LocalHandle/GlobalHandle。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/CYyi0n2ARQ2g4kDb8jnOSg/zh-cn_image_0000002810551536.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=C38C779EC627DD3422B650AE44CE05E7249B089CB29689F1A44F51FF5002C2CD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/a0o5mp46Sm-6ZRZ80SNCpA/en-us_image_0000003600082277.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=62C8B5010F90037FD697CEBFF6E2C4799E1B16579EA983D159E77BB58F4CB0D6)
 
 2. 开始录制Allocation会话，操作应用的泄漏场景。
 
@@ -190,14 +190,14 @@ Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对�
 4. 下图4处显示的Category代表调用栈类别，GlobalHandle会标注Native(G)，LocalHandle会标注Native(L)。
 5. 选中下图5处ArkTS Object List，可以看到该调用栈申请的ArkTS对象，单击对应的跳转按钮可以跳转回2处内存快照中对应的ArkTS对象。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/GQRwalZCTjenyrBEl8YQuQ/zh-cn_image_0000002838671469.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=9897D73260ED45D2DC888ACAD1392DD3C55933A1F8E6990C024FF13507FA361B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/B-jtysBqSEun27H23xs2NA/en-us_image_0000003600142224.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BB8AB530ADBF749B1495711FDB9DE4D5CA6A326B24EC098E8A2F606A93F5C0E)
 
 ## 运维态内存泄漏分析
 
 ### OOM故障事件订阅方式
 
-1. [订阅崩溃事件](../harmonyos-guides/hiappevent-watcher-crash-events-arkts.md)：应用可订阅hiAppEvent.event.APP\_CRASH事件回调。该回调无法直接判断是否为OOM，需解析external\_log获取jscrash崩溃日志以确认进程崩溃原因。
-2. [订阅资源泄漏事件](../harmonyos-guides/hiappevent-watcher-resourceleak-events-arkts.md)：应用可订阅hiAppEvent.event.RESOURCE\_OVERLIMIT事件回调。当resource\_type字段为js\_heap时，表示发生OOM。通过external\_log可获取OOM快照（rawheap文件）。
+1. [订阅崩溃事件（ArkTS）](../harmonyos-guides/hiappevent-watcher-crash-events-arkts.md)：应用可订阅hiAppEvent.event.APP\_CRASH事件回调。该回调无法直接判断是否为OOM，需解析external\_log获取jscrash崩溃日志以确认进程崩溃原因。
+2. [订阅资源泄漏事件（ArkTS）](../harmonyos-guides/hiappevent-watcher-resourceleak-events-arkts.md)：应用可订阅hiAppEvent.event.RESOURCE\_OVERLIMIT事件回调。当resource\_type字段为js\_heap时，表示发生OOM。通过external\_log可获取OOM快照（rawheap文件）。
 
 ### OOM故障日志规格说明
 
@@ -205,7 +205,7 @@ Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对�
 
 应用OOM时会产生崩溃日志，重点关注[日志规格](../harmonyos-guides/jscrash-guidelines.md#日志规格)中的几个关键字段。日志中Error name显示故障类型，OOM时显示OutOfMemoryError；Error message显示错误信息，里面会有导致崩溃的申请内存的大小，崩溃的堆类型等信息；Stacktrace表示导致崩溃的故障堆栈信息。崩溃日志示例如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/vsZyiabgRBqeTILooAT0sA/zh-cn_image_0000002810551540.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDBA1D8373E35326481DE5517FCE1E6C4E59B228A84571379330D43AC8618BD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Vnc7SkRoT7WoN-m-nzJicA/en-us_image_0000003600201766.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB2E044601F85D9BB7AF756958A5717E41682FDAAB2B3A188C317ECED696627E)
 
 **rawheap文件**
 

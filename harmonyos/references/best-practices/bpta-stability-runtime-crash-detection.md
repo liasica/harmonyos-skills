@@ -1,9 +1,9 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-runtime-crash-detection
 title: 应用崩溃问题检测方法
-breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 运行态稳定性检测 > 应用异常退出类问题检测方法 > 应用崩溃问题检测方法
+breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 运行态稳定性检测 > 应用异常退出问题检测方法 > 应用崩溃问题检测方法
 category: best-practices
-scraped_at: 2026-12-16T17:15:25+08:00
+scraped_at: 2026-12-29T10:56:57+08:00
 doc_updated_at: 2026-12-16
 content_hash: sha256:29c64b6d774dc07b0e784125b37325a6fa7f442b65f506ede5cceaa8f31e5a52
 ---

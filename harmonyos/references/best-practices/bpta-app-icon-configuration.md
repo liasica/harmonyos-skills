@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-icon-c
 title: 应用图标配置与开发
 breadcrumb: 最佳实践 > 应用框架 > 程序包结构 > 应用图标配置与开发
 category: best-practices
-scraped_at: 2026-12-19T07:35:24+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:cc925c3ef0aae02da555a4938b45b7a8b32522b7df4890f2315f492c00bb20f5
+scraped_at: 2026-12-29T10:56:48+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:99391d4c6d3b4ab988fa012ca1b681a014cbb4af217d32ded311db06a23b224e
 ---
 
 ## 概述
@@ -25,13 +25,13 @@ content_hash: sha256:cc925c3ef0aae02da555a4938b45b7a8b32522b7df4890f2315f492c00b
 * [使用DevEco Studio生成图标](bpta-app-icon-configuration.md#使用deveco-studio生成图标)：使用DevEco Studio将分层图标生成为单层图标，或者将单层图标生成为元服务图标。
 * [配置不同场景下的图标](bpta-app-icon-configuration.md#配置不同场景下的图标)：介绍应用图标与启动页图标的使用场景及配置方法。
 * [开发场景](bpta-app-icon-configuration.md#开发场景)：应用图标主要开发场景有[动态切换应用图标](bpta-app-icon-configuration.md#动态切换应用图标)与[应用内展示应用图标](bpta-app-icon-configuration.md#应用内展示应用图标)。
-* [上架HarmonyOS开发者中心时的图标规范](bpta-app-icon-configuration.md#上架HarmonyOS开发者中心时的图标规范)：介绍应用上架时软件包中应用图标应满足的标准，以及上传至HarmonyOS开发者中心平台的应用图标需遵循的规范，旨在帮助开发者了解相关要求，缩短应用审核与上架时间。
+* [上架HarmonyOS开发者中心时的图标规范](bpta-app-icon-configuration.md#上架harmonyos开发者中心时的图标规范)：介绍应用上架时软件包中应用图标应满足的标准，以及上传至HarmonyOS开发者中心平台的应用图标需遵循的规范，旨在帮助开发者了解相关要求，缩短应用审核与上架时间。
 
 在开始阅读之前，建议开发者先了解[应用图标](../design-guides/application-icon-0000001953444009.md)和[应用开发准备](../harmonyos-guides/application-dev-overview.md)。
 
 **须知** 
 
-在应用图标设计阶段，建议开发者依据[通用应用UX体验标准](../design-guides/ux-guidelines-general-0000001760708152.md)与[上架HarmonyOS开发者中心时的图标规范](bpta-app-icon-configuration.md#上架HarmonyOS开发者中心时的图标规范)，准备相应格式的图标资源。
+在应用图标设计阶段，建议开发者依据[通用应用UX体验标准](../design-guides/ux-guidelines-general-0000001760708152.md)与[上架HarmonyOS开发者中心时的图标规范](bpta-app-icon-configuration.md#上架harmonyos开发者中心时的图标规范)，准备相应格式的图标资源。
 
 ## 使用DevEco Studio生成图标
 
@@ -67,7 +67,7 @@ content_hash: sha256:cc925c3ef0aae02da555a4938b45b7a8b32522b7df4890f2315f492c00b
 
 **须知** 
 
-轻量级智能穿戴应用在entry/src/main/config.json文件的abilities标签下配置icon和label字段。相关要求请查看[上架HarmonyOS开发者中心时的图标规范](bpta-app-icon-configuration.md#上架HarmonyOS开发者中心时的图标规范)。
+轻量级智能穿戴应用在entry/src/main/config.json文件的abilities标签下配置icon和label字段。相关要求请查看[上架HarmonyOS开发者中心时的图标规范](bpta-app-icon-configuration.md#上架harmonyos开发者中心时的图标规范)。
 
 ### 配置启动页图标
 
@@ -226,8 +226,8 @@ UI Design Kit提供了应用图标处理能力，支持单层图标和分层图�
 
    app.json5文件：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/2-oOF6vtT3WXFz0SHb6MgA/zh-cn_image_0000002810605372.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF06597CC451ECD79BDB511B16ACD231D991684D4C65C1D752B01AD5911F020D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/iuIjJANVTwSr-GebBjExfw/en-us_image_0000003600199966.png?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=48EE3ACA4285213DFF6ABBDE153C0FC7DC48FE16BFE05A855F2095AC896FB3D0)
 
    module.json5文件的abilities标签：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/KPVXGN4qRYirdxyj7gasKA/zh-cn_image_0000002810445394.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=999B3AC34493C7B2DE36A5BC91A765AB992C048A1C2D2427196A4E8C8EF168D3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/ZVgnBmd4RWG-pc7tRlZhMQ/en-us_image_0000003600081478.png?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCF09473CF8B61E3B915456F194B3EFCD2896299ED6A30FDB64FDFF02CEC31D1)

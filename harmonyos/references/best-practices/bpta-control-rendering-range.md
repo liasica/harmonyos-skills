@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-control-re
 title: 渲染范围控制
 breadcrumb: 最佳实践 > 性能 > 性能优化 > 渲染范围控制
 category: best-practices
-scraped_at: 2026-12-08T14:48:47+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:6c1fb114143f516a6749f1f779a74ae569d61c143dfd349e15ac56940db32a1a
+scraped_at: 2026-12-29T10:56:54+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:6013710ab4dbfe67115c86849907b50f79cb6f384c67d701086a90ea25bce9ef
 ---
 
 在应用开发中，控制UI渲染范围，防止界面卡顿或掉帧。
@@ -22,7 +22,7 @@ content_hash: sha256:6c1fb114143f516a6749f1f779a74ae569d61c143dfd349e15ac56940db
 
 ## 组件复用
 
-组件复用通过重用已有组件节点减少创建开销，显著提升UI线程响应速度。组件复用针对的是自定义组件，只要发生了相同自定义组件销毁和再创建的场景，都可以使用组件复用，例如[长列表加载丢帧优化](../doccenter-app-quality/bpta-best-practices-long-list.md)、[瀑布流加载丢帧优化](../doccenter-app-quality/bpta-waterflow-performance-optimization.md)、[Swiper组件加载丢帧优化](../doccenter-app-quality/bpta-swiper_high_performance_development_guide.md)等场景，会出现大量重复布局的创建，使用组件复用可大幅降低频繁创建与销毁组件带来的性能损耗。组件复用的基本原理请参阅[自定义组件复用开发实践](../doccenter-capabilities/arkts-component_reuse.md)。
+组件复用通过重用已有组件节点减少创建开销，显著提升UI线程响应速度。组件复用针对的是自定义组件，只要发生了相同自定义组件销毁和再创建的场景，都可以使用组件复用，例如[长列表加载丢帧优化](../doccenter-app-quality/bpta-best-practices-long-list.md)、[瀑布流加载丢帧优化](../doccenter-app-quality/bpta-waterflow-performance-optimization.md)、[Swiper组件加载丢帧优化](../doccenter-app-quality/bpta-swiper-high-performance-development-guide.md)等场景，会出现大量重复布局的创建，使用组件复用可大幅降低频繁创建与销毁组件带来的性能损耗。组件复用的基本原理请参阅[自定义组件复用开发实践](../doccenter-capabilities/arkts-component_reuse.md)。
 
 ## 分帧渲染
 

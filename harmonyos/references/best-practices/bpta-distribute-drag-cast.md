@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-distribute
 title: 跨设备拖拽
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 跨设备拖拽
 category: best-practices
-scraped_at: 2026-12-19T07:35:21+08:00
+scraped_at: 2026-12-29T10:56:46+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:c0ea0e9a78a7f5bf3cbf6e76a3d00e0c048e675ec13aeaed9be485470b595766
+content_hash: sha256:557846db7da4f2b6a7606ac8831b9a6cf65a68a98b87a9151372465d0a4d026a
 ---
 
 跨端拖拽提供跨设备的键鼠共享能力，支持在平板或电脑类型的任意两台设备之间拖拽文本、图片、视频、PDF文档等文件。
@@ -19,11 +19,11 @@ content_hash: sha256:c0ea0e9a78a7f5bf3cbf6e76a3d00e0c048e675ec13aeaed9be485470b5
 
 开发者可以根据实际需求，实现组件的拖入或拖出，即可接入跨设备拖拽。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/FPE-CoU8SGKVNhrzHJap0g/zh-cn_image_0000002838587051.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2CD86A0984A57E8D5139411C7A77FF8811A3AE0058C90F53582966233CB3020)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/DzloIACETMuwnQdl8-t9Ew/en-us_image_0000003600141906.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=F774E3AE456B71C8143EE356CA1AE7C747116A135F3EED7EDA93704956A17112)
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/lxQcCw-SThmnHQnX87vIuQ/zh-cn_image_0000002810587132.png?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=E05A04D0200F8E05EB3EC6A87D433A5E77BDD8608383503E130776C1C87D7168)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/l9ez_wGKSfSUJhR6vPpGJw/en-us_image_0000003600201448.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F4071B46985199F6B2D960C0A792DFC39C1EE8D0E95091B6A23C9DFE383F350)
 
 1. 用户使用鼠标点击组件，触发拖拽事件。
 2. 应用设置拖拽数据。

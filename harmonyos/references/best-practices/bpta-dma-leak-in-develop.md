@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-dma-leak-in-develop
 title: 开发态快速定位DMA泄漏
-breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 资源泄漏类问题分析 > 开发态快速定位DMA泄漏
+breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 资源泄漏问题分析 > 开发态快速定位DMA泄漏
 category: best-practices
-scraped_at: 2026-12-19T07:35:40+08:00
+scraped_at: 2026-12-29T10:56:59+08:00
 doc_updated_at: 2026-12-16
-content_hash: sha256:8a7e9f3bf08c073249c3b62fdba9d9bcbd553bb7e72f7af85d11d777e2118fdf
+content_hash: sha256:7b7049b690c619bbab77eeaddf1843d5035c0b3421f1bd087df0bf447ecc671a
 ---
 
 ## 概述
@@ -48,7 +48,7 @@ content_hash: sha256:8a7e9f3bf08c073249c3b62fdba9d9bcbd553bb7e72f7af85d11d777e21
 
 标准化排查流程整体流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Tq1NAz56RJOOPlkx4r1edQ/zh-cn_image_0000002810552514.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD9E2AB1D72C0AFF886A854E26096F0F5A424E1D5D55D50B35BF9C41CA970135)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/0L1gfjSRR4eCbJr7JfE9ZQ/en-us_image_0000003600201830.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB18FD078FBCD2EF0E92B829E7A11914FFA42F23C592797247AC8EEF1E773C06)
 
 ## DMA内存泄漏分析案例
 
@@ -60,9 +60,9 @@ content_hash: sha256:8a7e9f3bf08c073249c3b62fdba9d9bcbd553bb7e72f7af85d11d777e21
 
 * **Graph子泳道**：应用使用的DMA内存。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/-ev1YDQYTUKP3P_niDRzwA/zh-cn_image_0000002838672457.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=561386B0B74E3D94A6FB1372CDDC3F4B71A3B19BD1D56D2C63F30374D8E6D7C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/wqxNiP__REyukHjHso6IxQ/en-us_image_0000003600082342.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5FE1EEED6F5ADC62506F4249A70E0F733C0D9D1E390CF01D3879E6D3799A9F9)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/A5aB0jzPT0-bo9LlU7lB-g/zh-cn_image_0000002838672443.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=048A6229569FF8D64B65360D8B66D1620B4FA50BBAA5683CE1F3EE15B386104B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/B0R9Xz2kTPaxhLB50Y5EjA/en-us_image_0000003600142289.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9375FACF7D301AB3AB776691FBF68C8E7ADFD803AE3B0F9009C849F05C0A900)
 
 ### 分析流程
 
@@ -70,15 +70,15 @@ content_hash: sha256:8a7e9f3bf08c073249c3b62fdba9d9bcbd553bb7e72f7af85d11d777e21
 
    1. 基于DevEco Studio Profiler插件的Allocation模板分析堆内存分配、释放的信息以及调用栈信息。这些信息中包括已释放内存和未释放内存。操作步骤如下：启动应用进程，选择Profiler工具 → 选择设备与应用进程 → 选择Allocation模板 → 创建Session → 配置录制选项。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/92J-W5iRRLu_BpLjGi4W_g/zh-cn_image_0000002810552524.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A99E9DDE7499DB428361850FB9A103BCAE0F45EE35C03788634D5A4066B8ADF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/7YQw7kHLTP6Ic07Ci-ro7A/en-us_image_0000003600201831.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=30856458F6D658B092C27C24524FC310CCD9E22BD8B85E1213A63BE64B41231B)
 
    1. 开启统计模式，可以打开JS栈记录和异步栈记录开关。由于DMA内存的分配频率相比于NativeHeap的Malloc更低，因此可关闭Malloc采集，减少对DMA内存分析的影响。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/1rVdBqxjREaONDl7vYLjTw/zh-cn_image_0000002810552518.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AF20C794742E9DA339253074F3B487F6AEA5463E4E8DE1A73DEA76241C92FA2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/XgjR0p5PSNq2BJiCrNMjnA/en-us_image_0000003600082343.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=63FC9D4921F2DA4787754233AC9EC3EA5FA4DE4EE12504DA12A24F4ED5DE8847)
 
    1. 点击按钮启动录制并复现问题场景。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/623rIIUVThSD4jHKypbmnw/zh-cn_image_0000002810392510.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DF37D600E44B85D880ED57C25264D436509600BB913F7DF7BA5812EFFEBA270)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/7yLPmEIyTfqLAr0BYwmrZA/en-us_image_0000003600142290.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=E074CB2E722481032C53F2EFFFB943183E51975BABC4545999878B309B4E559E)
 2. **查看DMA内存调用栈**
 
    1. 框选All Anonymous VM中的VM:ION子泳道。
@@ -88,16 +88,16 @@ content_hash: sha256:8a7e9f3bf08c073249c3b62fdba9d9bcbd553bb7e72f7af85d11d777e21
    * Created & Existing：默认选中，在框选范围的起点之后分配的，且在框选范围的终点之前没有释放的内存数据。
    * Created & Released：在框选范围的起点之后分配的，且在框选范围的终点之前已经释放的内存数据。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/v_8e4hDjTf2gMs2QRhGkfg/zh-cn_image_0000002810552516.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B0192154A23DAA1A3B33E14D791EA29761D0047DDB2AEB5704C6EE85703F600)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/lSVsII6xSFWcEOoOgQf_tw/en-us_image_0000003600201832.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA88791558F29B9149E5AAE94ED0F330335C4E86E5B385B083897EB8A741EAFB)
 
    1. 切换到“Call Trees”页签，该部分数据展示了详细的内存分配栈信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/HkpiL6qJRaeXgRHDdixmLQ/zh-cn_image_0000002838672447.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=732241DF3F08BF6D5EF7272B66A5C47EE99E586C30B6865D642F15315F3832DD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/KGIcECzFQ4-FkyarlegJaA/en-us_image_0000003600082344.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=8398D2013FB0042F06904EAA5C8F67BE3C163B6023E6A0C903194C14DBAC023F)
 3. **分析DMA内存调用栈**
 
    优先在内存分配栈信息中寻找占比较高且与业务代码强相关的Symbol Name，即Category中为亮色。根据调用栈分析相关代码（双击跳转源码），排查内存未释放原因。可以看到业务代码中缓存了PixelMap，但未调用release()方法释放内存。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/CYRw1BSISqaZyfaRMUpsxw/zh-cn_image_0000002838672451.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=61FE6629912B1C821BFC81C003D673883B991D3259E9C86076E7FBF038D11AA3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/kHjylwt_QbSNHY-qTr9uag/en-us_image_0000003600142291.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0229ADE0B0866832A0A41AD4A30761AB91ED499A15427D3B02BF8A824F7C59B)
 
 ### 优化修复
 
@@ -109,16 +109,16 @@ content_hash: sha256:8a7e9f3bf08c073249c3b62fdba9d9bcbd553bb7e72f7af85d11d777e21
    * 每次页面退出后，内存曲线回落至基线。
    * 泄漏问题已修复。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/cTGJlNIFRdaB1-VxAfK1bw/zh-cn_image_0000002810552520.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0811A8E38AACE5DFC2EF44F6DD8DAC50ED9846381B5EA9E4017D5483E505141)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/x4fmybASSZiK8J6ztJ1jeA/en-us_image_0000003600201833.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=C96D9F8053C17393C20ECED9CC26E6A42C88E4CFDE3649FA2FA718C98ED5F8B6)
 
 ## 附录：查看进程中DMA内存信息
 
 1. 查找进程pid。启动应用进程，选择Profiler工具 → 选择设备与应用进程，即可看到进程pid。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/mxjOOo7pRtW2XDR7p0EuuQ/zh-cn_image_0000002838552443.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C291DB6B4FD9C1A1AA6AA55CD245BDA4D6873DA62597F03CF702AE79D4760D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Rzv8b8tbTCec6Yn0vZ0qQA/en-us_image_0000003600082345.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE77A2C6666177A041E30A1B14630BAA224012B9A77415D31157AD8EEC24BF4C)
 
 1. 获取到pid后，在终端中执行hdc shell，然后执行命令hidumper --mem pid --show-dmabuf（[查询进程内存](../harmonyos-guides/hidumper.md#查询进程内存)）对比出现DMA泄漏前和DMA泄漏后的DMA内存数据。根据buf\_name和leak\_type排查相关组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/zdaq95q0SC285sCN487Png/zh-cn_image_0000002838672445.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CF64FD1769FB55F670BDE134D0C3D259065A2B3B634EDBE50A2D8A237A9C363)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/ywOLnrRtQi26-rj5CTD-sA/en-us_image_0000003600142292.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=79E1FE8B170C9B153251DA2B17C339F93B9B5B9CA300F8FBD408AE8772A405F0)
 
 获取指定pid的DMA内存详细信息，开发者可以根据DMA内存信息中的buf\_name、leak\_type等列定位可疑泄漏组件。

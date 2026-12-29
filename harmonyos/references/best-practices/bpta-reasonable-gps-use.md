@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-reasonable
 title: GPS资源合理使用
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 后台任务低功耗 > 后台硬件资源合理使用 > GPS资源合理使用
 category: best-practices
-scraped_at: 2026-12-16T17:15:24+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:9d267a6d8a0b8f9a4d3900f2729a52e660d511db71ae3fc78018d3dec8f867ac
+scraped_at: 2026-12-29T10:56:56+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:402b1010aaf193368004ab14ba54115d1dd6085873a7f1f4453ed2654eef426a
 ---
 
 未申请长时任务的应用退到后台时，禁止使用定位服务。
@@ -35,7 +35,7 @@ export default class EntryAbility extends UIAbility {
       'maxAccuracy': 0
     };
     let locationChange = (location: geoLocationManager.Location): void => {
-      console.log('locationChanger:data:' + JSON.stringify(location));
+      console.log('locationChange:data:' + JSON.stringify(location));
     };
     try {
       //The change of the listening position

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 地址越界类问题优化建议
 breadcrumb: 最佳实践 > 稳定性 > 稳定性优化 > 地址越界类问题优化建议
 category: best-practices
-scraped_at: 2026-12-16T17:15:29+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:97238205577576667c73e99aef0bbda50f3b98beb49626ce2795670b8e4526c3
+scraped_at: 2026-12-29T10:57:00+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:4c4c39fb4a5120aaa9f5a2ba4ddcf37b5da511952cfde5687f1b97614df0d981
 ---
 
 ## 优化建议1：增加返回值校验
@@ -129,7 +129,7 @@ int* g_ptr1 = nullptr;
 void WorkerThread1()
 {
     std::this_thread::sleep_for(std::chrono::milliseconds(100));
-    *g_ptr1 = 24; // A child thread accessed a released object, a UAF issue
+    *g_ptr1 = 24; // 24：A child thread accessed a released object, a UAF issue
 }
 
 int Demo3()

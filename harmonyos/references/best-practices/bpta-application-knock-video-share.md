@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-applicatio
 title: 碰一碰链接分享
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 碰一碰链接分享
 category: best-practices
-scraped_at: 2026-12-19T07:35:22+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:7ad0289c85a942c4659c85eb1a4ced0ac9fe823718a1ac348cd972d1bc540dc5
+scraped_at: 2026-12-29T10:56:46+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:3b235e06a343221e7ec71525fb6e1d71d372e462fc927fa7ea7e014eaf8dad9a
 ---
 
 ## 概述
@@ -13,8 +13,6 @@ content_hash: sha256:7ad0289c85a942c4659c85eb1a4ced0ac9fe823718a1ac348cd972d1bc5
 随着全场景智慧生活的不断演进，跨设备内容分享已成为用户的核心需求之一。传统分享方式普遍存在操作繁琐（需手动选择设备或应用）、依赖特定网络环境、传输效率低等问题，影响用户体验。HarmonyOS提供了[Share Kit（分享服务）](../harmonyos-guides/share-kit-guide.md)，并结合[App Linking Kit（应用链接服务）](../harmonyos-guides/app-linking-kit-guide.md)技术，可实现内容的快速跨设备分享，直达目标应用，无需依赖第三方应用中转，提供高效、便捷、无缝的分享体验。
 
 本文以视频分享场景为例，详细介绍碰一碰快速分享视频的原理与开发步骤。
-
-[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/48/v3/qyZ6S77VTHGJuQQ2j2wRmw/zh-cn_media_0000002306538056.mp4?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4661F64F86CE5A64C46C15B22AF7A97BD51EB9059DBD4667FE37C43A60EFC73)
 
 ## 典型场景
 
@@ -24,19 +22,19 @@ content_hash: sha256:7ad0289c85a942c4659c85eb1a4ced0ac9fe823718a1ac348cd972d1bc5
 
 系统直接拉起目标应用视频播放页面播放视频，无需经过浏览器中转，实现一键直达，极大提高便捷度和转化率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/yxxGxPulR7KATvXYaG3JxQ/zh-cn_image_0000002811259640.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A2A0EE76EB65AF5B34EEA60B06AA3972B8110D3933DF27D0C7D85A92DC7C477 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/G9oUMcXvT5KrIXYI3KWLpQ/en-us_image_0000003600225121.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025646Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4FF0A331556094F590F25B40EC287AEA775D2F55BEC1C1B5DF504D0D7CB09FD "Click to enlarge")
 
 ### 场景二：目标应用未安装，已配置直达应用市场
 
 当对端未安装目标应用且开发者配置了直达应用市场功能时，将直接跳转到应用市场的应用详情页。安装完成后，首次打开应用将[通过延迟链接跳转至应用详情页](../harmonyos-guides/applinking-deferredlink.md)功能自动跳转到视频播放页面，无需用户重新搜索或操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/N0KsFs24QFSPLgRG_VDHJA/zh-cn_image_0000002811099724.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=85E795A5CF41C4501D3996FBB9B057156BDB0D18A769E0CF6E41DC19B0085F5D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/gAit4xI3S5-QkzIECxTCcw/en-us_image_0000003600141914.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025646Z&HW-CC-Expire=31536000000&HW-CC-Sign=45682064A823AA007727CE9BA7A51D7872D1752334CF5E8D19B6DB54D26BADC2 "Click to enlarge")
 
 ### 场景三：目标应用未安装，未配置直达应用市场（有Web页面）
 
-对端收到分享的视频链接之后，系统通过浏览器打开Web页面，用户可直接查看内容。在Web页面可提供“下载”按钮，引导用户安装应用获取更佳体验，安装后仍可通过[延迟链接](../harmonyos-guides/applinking-deferredlink.md)直达原内容。
+对端收到分享的视频链接之后，系统通过浏览器打开Web页面，用户可直接查看内容。在Web页面可提供“下载”按钮，引导用户安装应用获取更佳体验，安装后仍可通过[通过延迟链接跳转至应用详情页](../harmonyos-guides/applinking-deferredlink.md)直达原内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/unlQwx7IRe2rDdHL4PlHiw/zh-cn_image_0000002811259722.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB1D12A94DE516970D5FA7331E372CAC0C2F8C1A17AE595E8913A6AF9E662F0B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/oI0Accn_Sj2WstR29AP7Pg/en-us_image_0000003600201456.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025646Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C25073124C1BD7E046E2A077860BA99D2C37AA00C91EC8062EBE440E9DFA70E "Click to enlarge")
 
 **说明** 
 
@@ -48,11 +46,11 @@ content_hash: sha256:7ad0289c85a942c4659c85eb1a4ced0ac9fe823718a1ac348cd972d1bc5
 
 碰一碰视频分享后对端跳转目标应用的流程图如下，对端无论是否安装视频应用，用户都能获得连贯流畅的体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/1t-_PlZfQyK_JhOA_2_rUg/zh-cn_image_0000002838707055.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5B6D7EDCADFFAEE3D37F5A3D95587516F41DCF8AB6A6C74422BEB1A8DA09C1B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/qhM6wm0dS32DZpmrE08IrQ/en-us_image_0000003600081968.png?HW-CC-KV=V1&HW-CC-Date=20261229T025646Z&HW-CC-Expire=31536000000&HW-CC-Sign=17146E49DA19C6B8E2E5D2E7E90CF3FA6B265EBD7E5FF9E9D030DB53B3FFB7C3)
 
 碰一碰视频分享时序图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/jf4LaLqqQ7CyHF0Mo6BBSw/zh-cn_image_0000002810427128.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=941F21D6D2BC0758BB2C439964D58908026FBB9C9433E233C5DDEA0DC6D5DD3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/R2Pu9JwOT3i2Crw8TJHP7A/en-us_image_0000003600141915.png?HW-CC-KV=V1&HW-CC-Date=20261229T025646Z&HW-CC-Expire=31536000000&HW-CC-Sign=45C39D423667FAFCC3874B5DE5FA5C0F54EA5D67C469EDAB58D73E6CEF650EF1)
 
 **说明** 
 
@@ -192,7 +190,7 @@ export class KnockController {
       }
     } catch (err) {
       let error = err as BusinessError;
-      Logger.error(TAG, `getWindowProperties err, errCode: ${error.code}, error mesage: ${error.message}`);
+      Logger.error(TAG, `getWindowProperties err, errCode: ${error.code}, error message: ${error.message}`);
     }
   }
 
@@ -211,7 +209,7 @@ export class KnockController {
       }
     } catch (err) {
       let error = err as BusinessError;
-      Logger.error(TAG, `getWindowProperties err, errCode: ${error.code}, error mesage: ${error.message}`);
+      Logger.error(TAG, `getWindowProperties err, errCode: ${error.code}, error message: ${error.message}`);
     }
   }
 }
@@ -269,11 +267,11 @@ struct VideoPlay {
 
 **说明** 
 
-收到碰一碰分享事件回调后，需尽快调用sharableTarget.*share*(https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#share)方法发起分享，超过3秒可能会失败。
+收到碰一碰分享事件回调后，需尽快调用sharableTarget.[share()](../harmonyos-references/share-harmony-share.md#share)方法发起分享，超过3秒可能会失败。
 
 ### 加载预览图和发起分享
 
-收到碰一碰事件分享回调后，调用sharableTarget.[share](../harmonyos-references/share-harmony-share.md#share)()方法发起分享，并设置分享卡片的信息，包括标题（title）、描述（description）和缩略图URI（thumbnailUri）。这些参数将用于生成特定的卡片模板，详情可参考[通过分享面板发起分享](../harmonyos-guides/share-mobilephone-app-share.md)。
+收到碰一碰事件分享回调后，调用sharableTarget.[share()](../harmonyos-references/share-harmony-share.md#share)方法发起分享，并设置分享卡片的信息，包括标题（title）、描述（description）和缩略图URI（thumbnailUri）。这些参数将用于生成特定的卡片模板，详情可参考[通过分享面板发起分享](../harmonyos-guides/share-mobilephone-app-share.md)。
 
 utd需要设置为utd.UniformDataType.HYPERLINK，表示分享的内容为链接；content设置为[配置App Linking服务](bpta-application-knock-video-share.md#配置app-linking服务)章节中配置的链接，链接中拼接视频的唯一标识符videoIndex。
 
@@ -353,7 +351,7 @@ export class ImageUtil {
       })
     } catch (err) {
       let error = err as BusinessError;
-      Logger.error(TAG, `saveImage err, errCode: ${error.code}, error mesage: ${error.message}`);
+      Logger.error(TAG, `saveImage err, errCode: ${error.code}, error message: ${error.message}`);
     }
   }
 }
@@ -361,7 +359,7 @@ export class ImageUtil {
 
 卡片效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/ev5J9KwoRimeNE1d6IbzVg/zh-cn_image_0000002838587041.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD195E7F5D6978CE771A8780657D7BDD8BE7972B88FA029685B1B8AC176E2F76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/oxsin9ryQeO2BDUNs-E1gQ/en-us_image_0000003600201457.png?HW-CC-KV=V1&HW-CC-Date=20261229T025646Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E529B992BCF5E55816C269929445102EC1D94AA7FABF14AE71163D78F2176EF)
 
 ### 对端跳转处理
 
@@ -393,7 +391,7 @@ export class ImageUtil {
               videoIndex = urlObject.params.get('videoIndex') as string;
             } catch (err) {
               let error = err as BusinessError;
-              Logger.error(TAG, `parseURL err, errCode: ${error.code}, error mesage: ${error.message}`);
+              Logger.error(TAG, `parseURL err, errCode: ${error.code}, error message: ${error.message}`);
             }
             Logger.info(TAG, `getAid aid:${videoIndex}`);
           }
@@ -425,7 +423,7 @@ export class ImageUtil {
             this.uiContext = windowObj.getUIContext();
           } catch (err) {
             let error = err as BusinessError;
-            Logger.error(TAG, `getMainWindowSync err, errCode: ${error.code}, error mesage: ${error.message}`);
+            Logger.error(TAG, `getMainWindowSync err, errCode: ${error.code}, error message: ${error.message}`);
           }
         });
       }
@@ -454,7 +452,7 @@ export class ImageUtil {
                   videoIndex: videoIndex
                 }
               }).catch((error: BusinessError) => {
-                Logger.error(TAG, `pushUrl err, errCode: ${error.code}, error mesage: ${error.message}`);
+                Logger.error(TAG, `pushUrl err, errCode: ${error.code}, error message: ${error.message}`);
               });
             }
           }
@@ -495,11 +493,11 @@ export class ImageUtil {
 
    为提升用户未安装应用时的体验，可配置直达应用市场功能，引导用户下载安装应用，具体可参考：[通过直达应用市场能力跳转至应用市场下载详情页](../harmonyos-guides/applinking-direct-to-ag.md)。配置完成后，当对端收到源端分享的App Linking链接时，若设备未安装目标应用，系统将直接跳转至应用市场的应用详情页，支持一键下载安装。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/hOxiLko4ToicW0hsrmAw-w/zh-cn_image_0000002811259800.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B0623F37D119D023B3E034B5DF720CCD96B9CD2E5F55ED273B232339080B4D5 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/7u2DKU0GRw2yPGy0dNdccg/en-us_image_0000003600081969.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025646Z&HW-CC-Expire=31536000000&HW-CC-Sign=13B11FCB43DCBA660C822BEDB05F0E1A9FEF94BB6041AF13F464665885A57124 "Click to enlarge")
 
-   同时，需要实现[延迟链接](../harmonyos-guides/applinking-deferredlink.md)功能，确保安装后首次启动可直达内容。安装完应用之后，开发者可以在用户首次打开应用时，使用延迟链接，直接跳转到视频播放页面，这一流程不仅优化了用户体验，还有助于提升链接的转化率。
+   同时，需要实现[通过延迟链接跳转至应用详情页](../harmonyos-guides/applinking-deferredlink.md)功能，确保安装后首次启动可直达内容。安装完应用之后，开发者可以在用户首次打开应用时，使用延迟链接，直接跳转到视频播放页面，这一流程不仅优化了用户体验，还有助于提升链接的转化率。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/3P72ncxyTTmWnbl83Nu0cQ/zh-cn_image_0000002839339707.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=64BDEFDE8A69EA278D71B56C9A05470398477A99EC6C1DDC0088B9440BD0C3DC "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/yxd485N_QmWQH4m_TXOS5w/en-us_image_0000003600141916.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025646Z&HW-CC-Expire=31536000000&HW-CC-Sign=58D8C39491D48DD2DA962B9ADC99C3EA8361A3562ABC92A8E7C413BC13F6848B "Click to enlarge")
 
    通过deferredLink.[popDeferredLink](../harmonyos-references/applinking-deferredlink-api.md#popdeferredlink)()接口获取原始App Linking链接，并根据解析该链接直接跳转至视频播放页面。
 
@@ -532,7 +530,7 @@ export class ImageUtil {
 
    当应用未安装且未配置直达应用市场时，系统会打开浏览器加载视频播放Web页面来播放视频，保证应用在未安装的情况下也能体验播放视频功能，特别是与[通过延迟链接跳转至应用详情页](../harmonyos-guides/applinking-deferredlink.md)结合使用，详细请参见[Web页面开发与部署（可选）](../harmonyos-guides/social-sharing-redirection.md#web页面开发与部署可选)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/LG_qVlAISaq1KUHU25nRDQ/zh-cn_image_0000002811099822.png?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1E45AACC0DAC835FA66DBCDD191485A0DD97703242D9A65449E897016A46F00 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/W1ckSgkeQJiGRxK6kEd_8w/en-us_image_0000003600201458.png?HW-CC-KV=V1&HW-CC-Date=20261229T025646Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D178F8776AF65414E84E0B3FDE44D215CF5BCBDF8CCC5EF9A6DCCBBD832712B)
 
 ## 常见问题
 

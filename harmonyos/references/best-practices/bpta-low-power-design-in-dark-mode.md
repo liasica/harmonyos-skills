@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-low-power-
 title: 省电和深色模式下低功耗设计
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 前台任务低功耗 > 省电和深色模式下低功耗设计
 category: best-practices
-scraped_at: 2026-12-19T07:35:35+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:b8593331d5783f0a9b204bf727a66b020f4a53fbadcece1c8798a23d72751981
+scraped_at: 2026-12-29T10:56:55+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:9c786db4115a274ee5eda5a070953ffe226081ffba8990632b63ae16a2bc3a46
 ---
 
 ## 概述
@@ -15,7 +15,7 @@ content_hash: sha256:b8593331d5783f0a9b204bf727a66b020f4a53fbadcece1c8798a23d727
 * 省电模式：一种通过调整设备的设置来降低系统功耗的功能，例如适当降低屏幕亮度和CPU性能。
 * 深色模式：是应用程序的一种背景颜色设置，用于将应用程序显示背景颜色改为深色调，例如黑色或深灰色。
 
-为了有效去测量手机运行时的功耗，DevEco Profiler提供实时监控（Realtime Monitor）能力，可帮助开发者实时监控设备资源（如CPU、内存、FPS、GPU、Energy等）使用情况，其中Energy以3秒为周期进行刷新，体现统计周期内总功耗以及各耗能部件（包括CPU、Display、GPU、Location、Other）的功耗占用情况。综合考虑业界共识指标和实际用户使用体验，实验将主要对比显示耗电量、CPU耗电量、GPU耗电量以及最终总耗电量，关键指标如下所示：
+为了有效测量手机运行时的功耗，DevEco Profiler提供实时监控（Realtime Monitor）能力，可帮助开发者实时监控设备资源（如CPU、内存、FPS、GPU、Energy等）使用情况，其中Energy以3秒为周期进行刷新，体现统计周期内总功耗以及各耗能部件（包括CPU、Display、GPU、Location、Other）的功耗占用情况。综合考虑业界共识指标和实际用户使用体验，实验将主要对比显示耗电量、CPU耗电量、GPU耗电量以及最终总耗电量，关键指标如下所示：
 
 * 显示耗电量：是手机耗电的主要来源之一，它通常占总能耗的很大比例，影响显示耗电量的关键因素包括屏幕亮度、显示内容、刷新率等。
 * CPU耗电量：高性能的任务通常需要更多的CPU计算能力，导致较高的CPU耗电量，影响CPU耗电量的关键因素包括CPU的工作频率、功耗管理策略以及对任务的调度和分配等。
@@ -33,13 +33,13 @@ content_hash: sha256:b8593331d5783f0a9b204bf727a66b020f4a53fbadcece1c8798a23d727
 
 **图1** 总耗电量对比（相对于正常模式）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/PdIJT1RVR2uX5qb_A_J5aA/zh-cn_image_0000002810551582.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5313D6B5B633F9D86082AD736FCA6CCBEA11E2902A828AB57D6F3965136750D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/tvfKTbPrT8GzUAbBZEUA8w/en-us_image_0000003600201673.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=8731985F3679F7BAF9CC691AC346CC69CAA441C6A8BBA20D4ED70D2F9294C52D)
 
 ## 功耗测量工具
 
 ### DevEco Profiler
 
-DevEco Profiler 应用调优工具（以下简称 Profiler）已内置在 DevEco Studio 中，提供场景化的调优体验。Profiler 不仅帮助开发者及时了解应用或服务的 CPU、内存和图形资源使用情况，还提供高效的问题定位功能，帮助开发者快速找到问题代码。使用 Profiler 测试应用程序功耗的方法如下：
+DevEco Profiler应用调优工具（以下简称Profiler）已内置在DevEco Studio中，提供场景化的调优体验。Profiler不仅帮助开发者及时了解应用或服务的CPU、内存和图形资源使用情况，还提供高效的问题定位功能，帮助开发者快速找到问题代码。使用Profiler测试应用程序功耗的方法如下：
 
 1. 打开Profiler：在DevEco Studio内可以通过以下三种方式打开Profiler
 
@@ -55,7 +55,7 @@ Profiler耗电量示意图如下所示，详细信息及使用可参考[性能�
 
 **图2** ProfilerEnergy模块示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/6EDN4w2PTJG5NsCu6es6YA/zh-cn_image_0000002810391572.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=569511E66FEC1F11951EDD21C7EB379DC70A05CBEED65E944C9299417028DFF5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/-cVy7jAXTyicj1F8NogXLw/en-us_image_0000003600082185.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=252FA723601CAD91F8F156411863F5031032992EFB83C9D9F920BE2F38D26BCA)
 
 **说明** 
 
@@ -171,7 +171,7 @@ export struct ArticleCardView {
 
 **图3** 使用省电模式前后耗电量对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/muapWJqKRva_ATeuBjE5iw/zh-cn_image_0000002838671515.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=84DE9729E57FADF687C631B5721C758A7E5DE9429FADABE9249591A899802B44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/g0fN9YGgRKuPd7mESIKzcw/en-us_image_0000003600142132.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F22461A1DCE81195AD4FC52CCAF8347CB0F42535710C9AC7B7FE6A5FAA56529)
 
 从测试数据可以看出：
 
@@ -198,7 +198,7 @@ export struct ArticleCardView {
 
    **图4** 创建深色模式资源文件夹
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/fIbWfytLR0STnNY3dl2hZg/zh-cn_image_0000002838671513.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=0697F8FD8B2678BEAF6B47663F7D15DFA8AF6B1BD08988DF711A0ECF8B3F0467)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/B-oV00xGR4iYVPymH3Y4wA/en-us_image_0000003600201674.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=8953C9F17F1E43618CD5F844DEA40055E2A1D5CE0516E15BA849899ED45F9317)
 2. 资源文件适配：为深色模式下的界面设计相应的颜色和图标资源文件。
 3. 在主题中设置深色模式样式：在应用的主题中定义深色模式的样式，包括背景色、文本颜色、图标颜色等。
 4. 动态切换模式：在应用中实现动态切换深色模式和浅色模式的功能，使用户可以根据自己的喜好随时切换应用的界面模式。
@@ -206,7 +206,7 @@ export struct ArticleCardView {
 
 **图5** 深色模式示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/iGvZBJdFTG26gdMX2xFHqA/zh-cn_image_0000002810551578.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA6F82BD88DC3C87658F60C8BA6E63C1946C48B70881F927E591E334A2F4A54B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/zydGficERf6pnb-idBXivQ/en-us_image_0000003600082186.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=1340D83D2661365D6D62300445295C3A2A4F07E992445F9E608212F4BACC1EF5)
 
 ### 功耗分析
 
@@ -214,7 +214,7 @@ export struct ArticleCardView {
 
 **图6** 使用深色模式前后耗电量对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/wZ1n7KPxQmG1W5UguMSZgg/zh-cn_image_0000002838671507.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=099233B0C45076E2B465D29CE09AE3129DFE5B73C7C06AF5CEA21A40CC18DA43)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/cl9nnUQySk6fLlIYSyyN4w/en-us_image_0000003600142133.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=C65EA44F39590C95B31975C520BBF1BD4B6DDAEE2D04F4D34EAED3A52D6E52C2)
 
 根据测试数据分析，得出以下结论：
 
@@ -288,7 +288,7 @@ export default class EntryAbility extends UIAbility {
 
 **图7** 省电和深色模式下停止冗余动效
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/7_aws3JcRXS0RBM5heZwiw/zh-cn_image_0000002810551584.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EA6ADE6160BED4982F342237CF58DC7A075B3440BC0A6F12DCAF6DD15CEC652)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/g5ojI-RyQ62nqdkWtMwR-g/en-us_image_0000003600201675.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=F83B5B015EF49573360B4671C69391B02125974C21714D8661167EDCBF78874F)
 
 在省电模式下，停止点赞和收藏动画，具体代码实现如下：
 
@@ -381,11 +381,11 @@ export struct ArticleCardView {
 
 **图8** 主动降低应用亮度前后耗电量对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/IwwCCn7iQkCPH9GIUoPd2g/zh-cn_image_0000002838551497.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F781BB5C8605D2D75FC2B5F75E83404C69E0AFDD5E722744540401ED0548EF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/EqIaIHdNTi2btAAISSxObg/en-us_image_0000003600082187.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F0778BAAB36D746F46B6E7BF3166623FDD697BF44BF62DA9EDA2BA356849EAA)
 
 **图9** 去掉冗余动画前后耗电量对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/T9TOKfLjQyGYN8ntGaySvg/zh-cn_image_0000002810391566.png?HW-CC-KV=V1&HW-CC-Date=20261218T233535Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BFB66DF8CD66E86BF2956F3B4C85E0FAC56CCD1BD72B302E6D739B53BB191CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/KGDkpewXT8yKbbn17_y3aw/en-us_image_0000003600142134.png?HW-CC-KV=V1&HW-CC-Date=20261229T025655Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C4A0D92B8489903EAF2DDDA79F1C28BE63163BEA7AEF5083C1B3757610F7900)
 
 测试数据显示：
 

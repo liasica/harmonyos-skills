@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-tv
 title: 智慧屏
 breadcrumb: 最佳实践 > 多设备体验进阶 > 智慧屏
 category: best-practices
-scraped_at: 2026-10-29T08:03:19+08:00
-doc_updated_at: 2026-10-15
+scraped_at: 2026-12-29T10:56:52+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:1f0769dbb6299dba403565f505f0ed503b9a76695b1904e45cdc208c908d8393
 ---
 

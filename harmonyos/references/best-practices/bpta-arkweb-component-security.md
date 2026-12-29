@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkweb-com
 title: ArkWeb组件安全开发
 breadcrumb: 最佳实践 > 应用安全 > ArkWeb组件安全开发
 category: best-practices
-scraped_at: 2026-12-16T17:15:21+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:2069c7804e3f1abe6a1e5b3b814f78edc2d5179659a4797fb8e8950e9955fc9a
+scraped_at: 2026-12-29T10:56:53+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:19e1760cfe69a9e057269f6fc8598869b70e00234b108ab0d8c8a52c8cce1a27
 ---
 
 ## 概述
@@ -160,7 +160,7 @@ Web({ src: $rawfile('index.html'), controller: this.controller })
           hilog.error(0x0000, 'ArkWebSecurity', 'error: ' + error);
         })
       if (error) {
-        hilog.error(0x0000, 'ArkWebSecurity', 'url: ', error.url);
+        hilog.error(0x0000, 'ArkWebSecurity', 'url: %{public}s', error.url);
       }
     } catch (error) {
       hilog.error(0x0000, 'ArkWebSecurity', `ErrorCode: ${error.code}, Message: ${error.message}`);
@@ -206,7 +206,7 @@ Web({ src: $rawfile('index.html'), controller: this.controller })
           hilog.error(0x0000, 'ArkWebSecurity', 'error: ' + error);
         })
       if (event) {
-        hilog.info(0x0000, 'ArkWebSecurity', 'url: ', event.url);
+        hilog.info(0x0000, 'ArkWebSecurity', 'url: %{public}s', event.url);
       }
     } catch (error) {
       let e: BusinessError = error;
@@ -281,6 +281,8 @@ struct WebComponent {
               promise.then(() => {
                 hilog.info(0x0000, 'ArkWebSecurity', 'prepare response ready');
                 this.responseWeb.setResponseIsReady(true);
+              }).catch((error: BusinessError) => {
+                hilog.error(0x0000, 'ArkWebSecurity', `ErrorCode: ${error.code}, Message: ${error.message}`);
               })
               this.responseWeb.setResponseIsReady(false);
             } catch (error) {
@@ -971,7 +973,7 @@ struct WebComponent {
                 }
               });
             if (event) {
-              hilog.info(0x0000, 'ArkWebSecurity', 'url: ', event.url);
+              hilog.info(0x0000, 'ArkWebSecurity', 'url: %{public}s', event.url);
             }
           } catch (error) {
             hilog.error(0x0000, 'ArkWebSecurity',

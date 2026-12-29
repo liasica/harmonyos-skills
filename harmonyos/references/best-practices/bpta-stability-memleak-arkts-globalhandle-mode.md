@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: GlobalHandle类型内存泄漏故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > ArkTS内存泄漏故障模式说明 > GlobalHandle类型内存泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-12-19T07:35:38+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:2567fcb6eebef925c545bd371f19542828753ddc5e09a8ca9a545f3d77745309
+scraped_at: 2026-12-29T10:56:58+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:71178aa71b6b4d1f3593ac750a953b160c8014064927e7adedbf21f196ababa8
 ---
 
 ## 概述
@@ -43,7 +43,7 @@ GlobalHandle内存泄漏通常发生在创建了GlobalHandle但未能适时释�
 
 ### 常见场景
 
-常见接口错误使用GlobalHandle的场景：
+常见错误使用GlobalHandle的接口场景：
 
 1. [napi\_create\_reference()](../harmonyos-references/napi.md#napi_create_reference)创建了对ArkTS对象的强引用，但未调用[napi\_delete\_reference()](../harmonyos-references/napi.md#napi_delete_reference)删除相关引用。
 2. [napi\_wrap()](../harmonyos-guides/use-napi-about-class.md#napi_wrap)绑定了对ArkTS对象的强引用（最后一个参数非空），但未调用[napi\_remove\_wrap()](../harmonyos-guides/use-napi-about-class.md#napi_remove_wrap)解绑。
@@ -61,15 +61,15 @@ GlobalHandleRoot：C++代码为了长期保留ArkTS对象引用创建了持久�
 
 **问题现象**
 
-开发者单击应用“GlobalHandle memory leak”按钮四次，第四次单击按钮时剩余内存不足申请内存失败，触发应用进程OOM闪退，系统生成jscrash日志和rawheap二进制快照文件。
+开发者单击应用“GlobalHandle memory leak”按钮四次，第四次单击按钮时因剩余内存不足导致申请内存失败，触发应用进程OOM闪退，系统生成jscrash日志和rawheap二进制快照文件。
 
 **代码示例**
 
 代码中GlobalHandle()函数申请100MB的数组对象，箭头函数使用该数组对象，并传入自定义Native接口create\_but\_no\_delreference()。箭头函数传入Native接口后，napi\_create\_reference()创建的GlobalHandle持有传入的函数对象未释放，该函数对象即为GlobalHandleRoot。示例如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/rV8bCiQhTB2w_3lZHuC6XQ/zh-cn_image_0000002838551747.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B849256E993EB7A4FB1A918041021CB9726FBFC09E82670ACA1097A70E8B3C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/N2cORlHQRrKyxckgmgjdaw/en-us_image_0000003600082278.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F94AD46A12CAE551011047DF4265582CE9E7316C45A94DC1F834793EDBCFC95)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/SbFuE-JTSK2ffSPQpmAS5Q/zh-cn_image_0000002810551832.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AC44BB00CD62CA12A88819146A6B2E4669B62794F79F8E8629C55762BC63AE4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/njqOMD5LSPG7EMQiANJxdw/en-us_image_0000003600142225.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FA40699D68335842157EC1DE5D10D2202C8C7FCB82CBEA6AA5F244010DA1799)
 
 **问题分析思路**
 
@@ -79,11 +79,11 @@ GlobalHandleRoot：C++代码为了长期保留ArkTS对象引用创建了持久�
 
 3. 参考[运维态内存泄漏分析方法](bpta-overview-of-arkts-memory-leaks-overview.md#section1289738624)，发现内存快照中有三个内存占用100MB的array对象，在内存快照中占用了最多的内存。查看array对象的根节点为匿名函数，根节点类型为GlobalHandleRoot，说明是GlobalHandle持有导致泄漏。内存快照如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/hrNB4TgHS_WN5nTnJhcs_Q/zh-cn_image_0000002810391820.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C3DECC3014212C04D44CB593257B468F10CB78D0DDFC3238C92FE5984FB00DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/O8814npBTNWTt6BB6fpATg/en-us_image_0000003600201767.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=78271869130C4060C8F2CB2A669C03761187D09256926055D3E066BD89131320)
 
 4. 使用[Handle泄漏检测工具使用方法](bpta-overview-of-arkts-memory-leaks-overview.md#section1943877608)进行进一步分析，找到对应创建GlobalHandle引用的调用栈。检测工具获取的调用栈如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/PmRwOh2nRG6CuWq-sk1t-w/zh-cn_image_0000002838671767.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=429938C7D18F3423A3D603729A25166F2132D780EDB474C4E36B7E71F82739FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/RImp1cyHRkKynBMthxMuHg/en-us_image_0000003600082279.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7226533968728A16D4529DA9271A335B3259D3F90E4CB493F5A681FA68C679C)
 
 5. 分析调用栈可知泄漏对象创建路径，结合业务代码分析是否存在内存泄漏场景。查看该调用栈，发现开发者没有调用napi\_delete\_reference()合理管控napi\_ref的生命周期导致内存泄漏。
 

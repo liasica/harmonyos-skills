@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-vsync-powe
 title: Vsync低功耗优化
 breadcrumb: 最佳实践 > 功耗 > 功耗场景优化案例 > Vsync低功耗优化
 category: best-practices
-scraped_at: 2026-12-19T07:35:36+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:9229ecbba6b96743c2acc77cb427c746635aa66268d8ab6acc6278020b4da541
+scraped_at: 2026-12-29T10:56:56+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:60376c8286fa69a82a2fc137ce27808fa8a73e5e33d16dbc0156f5a1d076b491
 ---
 
 ## 概述
@@ -14,36 +14,36 @@ content_hash: sha256:9229ecbba6b96743c2acc77cb427c746635aa66268d8ab6acc6278020b4
 
 ## 分析思路
 
-开发者可以在Profiler中抓取trace后，搜索以下关键的Trace点来分析一段时间内的Vsync申请和使用情况：
+开发者可以在Profiler中抓取trace后，搜索以下关键的trace点来分析一段时间内的Vsync申请和使用情况：
 
 * 关键字“H:SendVsyncTo conn: xxx”：通常可以在VsyncGenerator进程中找到，显示该次发车的乘客数量。开发者可以在Profiler中搜索该trace点，以获取一定时间段内所有绘制请求者的信息。如下图所示，表明该次Vsync信号将发送给TaroAnimation、UITicker和Nweb\_5754三个接收者。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/X0XSanRKR7SBBdm8GUM4Qg/zh-cn_image_0000002838551295.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=533DE92ED58E06F9DCC7702E84BFB4A9B0273B9608B0EC28D17C93205804CF14)
-* 关键字“H:xxx\_RequestNextVsync”：表明申请者xxx请求了下一帧的Vsync车票，这一信息通常由其他绘制业务进程生成，并传递至RS的OS\_IPC线程中。在实际应用中，除了ArkUI组件和第三方框架会申请Vsync外，一些帧回调函数也可能发起Vsync请求。例如，在一个应用静置场景中，请求者UITicker以60Hz的频率持续请求Vsync，而WM\_31284（负责启动应用主进程）和RS（负责启动RS）的实际请求次数较少。实际上，这一请求行为源于React Native框架代码中默认存在的onUITick帧回调函数，该问题在[react-native-harmony 0.72.70](https://gitcode.com/openharmony-sig/ohos_react_native/blob/5.1.0.404SP1-0.72.70/docs/zh-cn/release-notes/react-native-harmony-v5.1.0.404SP1.md)后续版本中得到了修复。此外，一些开发者还会使用[DisplaySync](../doccenter-references/api/js-apis-graphics-displaysync.md#displaysync)、[postFrameCallback](../harmonyos-references/arkts-apis-uicontext-uicontext.md#postframecallback12)等方法实现帧回调效果。建议开发者尽可能避免在所有场景下使用此类帧回调函数，而应选择性地动态开启或关闭，在页面内容长时间无变化时停止回调，当有滑动或动画效果时再重新开启。
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/lXCPD-ewQOuxN7LM8jHSZA/en-us_image_0000003600201694.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=532B9CFD828B6C9605F6701CBB1D5DD2A02921F6FE3F092C352864C368E4D9FF)
+* 关键字“H:xxx\_RequestNextVsync”：表明申请者xxx请求了下一帧的Vsync车票，这一信息通常由其他绘制业务进程生成，并传递至RS的OS\_IPC线程中。在实际应用中，除了ArkUI组件和第三方框架会申请Vsync外，一些帧回调函数也可能发起Vsync请求。例如，在一个应用静置场景中，请求者UITicker以60Hz的频率持续请求Vsync，而WM\_31284（负责启动应用主进程）和RS（负责启动RS）的实际请求次数较少。实际上，这一请求行为源于React Native框架代码中默认存在的onUITick帧回调函数，该问题在[react-native-harmony 0.72.70](https://gitcode.com/openharmony-sig/ohos_react_native/blob/5.1.0.404SP1-0.72.70/docs/zh-cn/release-notes/react-native-harmony-v5.1.0.404SP1.md)后续版本中得到了修复。此外，一些开发者还会使用[DisplaySync()](../doccenter-references/api/js-apis-graphics-displaysync.md#displaysync)、[postFrameCallback()](../harmonyos-references/arkts-apis-uicontext-uicontext.md#postframecallback12)等方法实现帧回调效果。建议开发者尽可能避免在所有场景下使用此类帧回调函数，而应选择性地动态开启或关闭，在页面内容长时间无变化时停止回调，当有滑动或动画效果时再重新开启。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/U9XvYKSETF-qRkLJ-dPAaQ/zh-cn_image_0000002810391374.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=361438D26B145E6C751F95B3DF101B85959157EDA25B577825EF408396DF8EBF)
-* 关键字“H:ReceiveVsync name:xxx”：表明一个名为xxx的申请者消费了一帧Vsync的检票证明，这一进程通常会在之后拉起更多绘制逻辑，如下图中Vsync\_webview、OS\_VsyncThread、前台应用主线程以及Render Service均有被拉起的行为。其中前台应用进程的ArkUI组件刷新往往对应着ReceiveVsync name：WM\_[进程号]，而对于一些非ArkUI的绘制组件，例如React Native、Flutter等组件往往依赖进程下的OS\_VsyncThread来接受Vsync。开发者在进行Vsync分析时，可以按照下图所示的结构将VsyncGenerator与所有被拉起的进程置顶排列在一起，根据ReceiveVsync name来匹配到绘制对象，不同来源的绘制对象可能接收到的Vsync周期不同，表现为各自按需取用互不干涉。
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/cgLFY4qlQY6e_uUu9AxffQ/en-us_image_0000003600082206.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BE794BE885D7688FB2481ACF21284BCF55DF939CE12C6C084ABDB6F8566F2B9)
+* 关键字“H:ReceiveVsync name:xxx”：表明一个名为xxx的申请者消费了一帧Vsync的检票证明，这一进程通常会在之后拉起更多绘制逻辑，如下图中Vsync\_webview、OS\_VsyncThread、前台应用主线程以及Render Service均有被拉起的行为。其中前台应用进程的ArkUI组件刷新往往对应着ReceiveVsync name:WM\_[进程号]，而对于一些非ArkUI的绘制组件，例如React Native、Flutter等组件往往依赖进程下的OS\_VsyncThread来接受Vsync。开发者在进行Vsync分析时，可以按照下图所示的结构将VsyncGenerator与所有被拉起的进程置顶排列在一起，根据ReceiveVsync name来匹配到绘制对象，不同来源的绘制对象可能接收到的Vsync周期不同，表现为各自按需取用互不干涉。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/UXKRXZ8gTCuwCnoWzDxzhQ/zh-cn_image_0000002838551305.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=98E593E227D78BC90B7B8781709B388EF06EEDAAE4D809A8F8F37D2871422FE0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/NAswaJHeSDyKctRlm8plPw/en-us_image_0000003600142153.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FE6FEC37D0F70E6A6854E50AAB26717D4C9CF02CB0CECD928CEC032DA67C207)
 
-在理解了Vsync的基础作用后，开发者需认识到Vsync的主要用途是保证绘制信号的垂直统一，对于开发者而言，需尽量避免在静置或单一组件刷新的页面中使用冗余的Vsync信号。从实际开发的角度上来看，[DisplaySync](../doccenter-references/api/js-apis-graphics-displaysync.md#displaysync)和[NativeVsync](../harmonyos-references/capi-nativevsync.md)两种接口可能会对场景下的Vsync对象产生实质性的影响。对于使用了React Native、Webview、Flutter的应用，开发者可以通过Vsync的分析方法挖掘潜在功耗问题，不仅可以避免发生Vsync“发空车”导致带来冗余功耗，还可以规避实际没有显示的冗余绘制内容。下面给出了一些Vsync合理使用的低功耗建议。
+在理解了Vsync的基础作用后，开发者需认识到Vsync的主要用途是保证绘制信号的垂直统一，对于开发者而言，需尽量避免在静置或单一组件刷新的页面中使用冗余的Vsync信号。从实际开发的角度上来看，[DisplaySync()](../doccenter-references/api/js-apis-graphics-displaysync.md#displaysync)和[NativeVsync()](../harmonyos-references/capi-nativevsync.md)两种接口可能会对场景下的Vsync对象产生实质性的影响。对于使用了React Native、Webview、Flutter的应用，开发者可以通过Vsync的分析方法挖掘潜在功耗问题，不仅可以避免发生Vsync“发空车”导致带来冗余功耗，还可以规避实际没有显示的冗余绘制内容。下面给出了一些Vsync合理使用的低功耗建议。
 
-* 应用使用displaySync方法实现绘制对象时，需做好生命周期管理。当对应的绘制对象被遮挡、划出屏幕或跳转至其他页面时，需要及时停止或销毁该对象，否则可能会产生冗余绘制。
-* 应用在调用NativeVsync方法，或使用了对NativeVsync有一定封装的三方框架如React Native、Taro时，应当具备NativeVsync对象的管理意识，及时销毁无需显示的Vsync动效。
+* 应用使用DisplaySync()方法实现绘制对象时，需做好生命周期管理。当对应的绘制对象被遮挡、划出屏幕或跳转至其他页面时，需要及时停止或销毁该对象，否则可能会产生冗余绘制。
+* 应用在调用NativeVsync()方法，或使用了对NativeVsync有一定封装的三方框架如React Native、Taro时，应当具备NativeVsync对象的管理意识，及时销毁无需显示的Vsync动效。
 
-## displaySync优化案例
+## DisplaySync优化案例
 
 ### 问题现象
 
-displaySync方法支持让开发者以特定的帧率[请求UI绘制帧率](../harmonyos-guides/displaysync-ui.md)，一般用于开发者自绘制UI，并且对于帧率有特定诉求的场景。通过这种方式创建的对象需由开发者对其做好生命周期管理，确保绘制内容处于屏幕外或不再需要时，应注销displaySync对象，避免应用进程空刷帧。下图中展示了一个错误使用displaySync实现Canvas弹幕功能的场景，当弹幕组件正常显示时以60Hz的频次刷新，但当用户关闭弹幕功能时，依然可以发现有displaySync对象持续执行业务。该有问题的UI帧表现的现象有：
+DisplaySync方法支持让开发者以特定的帧率[请求UI绘制帧率](../harmonyos-guides/displaysync-ui.md)，一般用于开发者自绘制UI，并且对于帧率有特定诉求的场景。通过这种方式创建的对象需由开发者对其做好生命周期管理，确保绘制内容处于屏幕外或不再需要时，应注销DisplaySync对象，避免应用进程空刷帧。下图中展示了一个错误使用DisplaySync实现Canvas弹幕功能的场景，当弹幕组件正常显示时以60Hz的频次刷新，但当用户关闭弹幕功能时，依然可以发现有DisplaySync对象持续执行业务。该有问题的UI帧表现的现象有：
 
-* Trace点H:DispatchDisplaySync下方，含有DisplaySyncId[327]对象，持续时间为4ms，同时右侧打印信息还包含了帧率信息“DrawFPS[60] VsyncRate[60]”。
-* 该UI帧整体表现为左大右小，其中与ArkUI脏区组件刷新相关的FlushRenderTask下并无Trace点，表明并无任何一处ArkUI脏区在该帧中进行了脏区任务。
+* trace点H:DispatchDisplaySync下方，含有DisplaySyncId[327]对象，持续时间为4ms，同时右侧打印信息还包含了帧率信息“DrawFPS[60] VsyncRate[60]”。
+* 该UI帧整体表现为左大右小，其中与ArkUI脏区组件刷新相关的FlushRenderTask下并无trace点，表明并无任何一处ArkUI脏区在该帧中进行了脏区任务。
 * FlushMessage下并没有H:MarshRSTransactionData送出，表明该段绘制内容在UI侧被拦截并没有成功SendCommand，不会将该指令下发给RS，仅造成UI空跑。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/2i3B1oDUQ66byKNUxF1SGQ/zh-cn_image_0000002838671315.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D55D8201042FA9792BA3AC717391201676C78A18D84BAC5A6A140ED93F40C5D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/PzJ-RmK4RO-ddduLdQmt_g/en-us_image_0000003600201695.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=7435AFE79902E13DF2A10341FD32B8F8087F222DD3BCEDD7A55FAD6928AFBB0B)
 
-进一步展开DisplaySync下方的Trace信息可以发现，其中包含了大量的CanvasRenderingContext2D业务，其中，H:ViewPU.viewPropertyHasChanged位置，会打印出对应的ArkUI组件名称，帮助开发者定位到正在执行业务的组件。锁定可能造成问题的组件后，开发者可找到displayVsync对象的create、start以及stop三个关键状态控制的对应代码。
+进一步展开DisplaySync下方的trace信息可以发现，其中包含了大量的CanvasRenderingContext2D业务，其中，H:ViewPU.viewPropertyHasChanged位置，会打印出对应的ArkUI组件名称，帮助开发者定位到正在执行业务的组件。锁定可能造成问题的组件后，开发者可找到displayVsync对象的create、start以及stop三个关键状态控制的对应代码。
 
 **说明** 
 
@@ -51,14 +51,14 @@ displaySync方法支持让开发者以特定的帧率[请求UI绘制帧率](../h
 
 如下图所示，DisplaySync对象在回调函数中有动画相关的业务执行，但实际上并未对组件变量产生变化，也没有形成需要脏区绘制指令，仅带来冗余负载。开发者可以通过调用栈锁定冗余的函数以及对应的执行代码段。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/6fwQzGrBTs6XufHMpCwXqw/zh-cn_image_0000002810391370.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=97C28B7E041168F636FEE01B7EEE52B863B6CA7AE96B8E3A86CAA5E74FC56BD4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/ByrUBL6FSdOXfmkFBfLEYw/en-us_image_0000003600082207.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A5F0EBB492FAD66463C46807B3A4AB8AAE74180055BFE041094F44B8DB11815)
 
 ### 优化思路
 
-* displaySync对象与组件的生命周期相互绑定，组件销毁时displaySync对象停止并置空，且尽量避免在离线组件中或懒加载预加载场景下提前创建displaySync。
-* displaySync对象的运行状态与组件的可见性绑定，可使用onVisibleAreaChange回调监听组件的可见性，当组件不可见时，调用displaySync.stop，重新可见后，调用displaySync.start。
+* DisplaySync对象与组件的生命周期相互绑定，组件销毁时DisplaySync对象停止并置空，且尽量避免在离线组件中或懒加载预加载场景下提前创建DisplaySync。
+* DisplaySync对象的运行状态与组件的可见性绑定，可使用onVisibleAreaChange回调监听组件的可见性，当组件不可见时，调用DisplaySync.stop()方法，重新可见后，调用DisplaySync.start()方法。
 
-如下两段代码，分别在组件的aboutToDisappear()和onVisibleAreaChange()函数中对displaySync对象进行了优化处理。其中aboutToDisappear()函数是基于[自定义组件的生命周期](../harmonyos-references/ts-custom-component-lifecycle.md)的兜底，确保该组件在被销毁时，displaySync对象不出现泄漏。而onVisibleAreaChange()函数则是针对组件可见性的判断来控制displaySync的播放状态，防止组件进入不可见区域时，displaySync对象依然活跃。
+如下两段代码，分别在组件的aboutToDisappear()和onVisibleAreaChange()函数中对DisplaySync对象进行了优化处理。其中aboutToDisappear()函数是基于[自定义组件的生命周期](../harmonyos-references/ts-custom-component-lifecycle.md)的兜底，确保该组件在被销毁时，DisplaySync对象不出现泄漏。而onVisibleAreaChange()函数则是针对组件可见性的判断来控制DisplaySync的播放状态，防止组件进入不可见区域时，DisplaySync对象依然活跃。
 
 ```typescript
 // Stop DisplaySync and set to null when the component is unmounted to prevent idle running and memory leaks
@@ -91,24 +91,24 @@ aboutToDisappear() {
 
 ### 修改效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/I7xGFKhcQP20wgKQru2QLg/zh-cn_image_0000002838551299.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=F58691B288D650794050ED19E57BDFA807625608498AD32C8A76525D80E0C543)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/rLQX29nDTR2ONsvyidmk7A/en-us_image_0000003600142154.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=295C11F68D1BFBB2909C855B5537E515D74FE9E2C4397857471E66579CDC2C73)
 
-如上图所示的Trace中，原始页面中，存在一个对Index组件添加的displaySync对象。用户在“1”处所示的位置点击tab进行了页面的切换，并在“2”处所示的位置，解注册了页面中存在的displaySync对象，UI帧率降至0Hz，达成了功耗优化的效果。
+如上图所示的trace中，原始页面中，存在一个对Index组件添加的DisplaySync对象。用户在“1”处所示的位置点击tab进行了页面的切换，并在“2”处所示的位置，解注册了页面中存在的DisplaySync对象，UI帧率降至0Hz，达成了功耗优化的效果。
 
 ## NativeVsync优化案例
 
 ### 问题现象
 
-[NativeVsync](../harmonyos-references/capi-nativevsync.md)可供开发者获取系统vsync回调，可用于实现应用的绘制帧率与系统帧率同步。NativeVsync被广泛用于React Native以及C-API开发的应用中，这些开发框架中有多种回调函数接口，会通过持续请求Vsync来拉起应用自定义的业务内容。如下图是一个静置页面下的Trace，“1”、“2”均是来自应用进程下的OS\_VsyncThread线程，H:ReceiveVsync name分别是TaroAnimation和dirty。从“3”中的trace信息可以发现，FlushRenderTask并未打印需要刷新的ArkUI组件，但FlushMessage下有H:MarshRSTransactionData送出，这表明该帧依然有绘制效果通过UI帧将绘制指令递交给RS。
+[NativeVsync](../harmonyos-references/capi-nativevsync.md)可供开发者获取系统Vsync回调，可用于实现应用的绘制帧率与系统帧率同步。NativeVsync被广泛用于React Native以及C-API开发的应用中，这些开发框架中有多种回调函数接口，会通过持续请求Vsync来拉起应用自定义的业务内容。如下图是一个静置页面下的trace，“1”、“2”均是来自应用进程下的OS\_VsyncThread线程，H:ReceiveVsync name分别是TaroAnimation和dirty。从“3”中的trace信息可以发现，FlushRenderTask并未打印需要刷新的ArkUI组件，但FlushMessage下有H:MarshRSTransactionData送出，这表明该帧依然有绘制效果通过UI帧将绘制指令递交给RS。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/OFHfJDVxQYGUurOyEmCGTw/zh-cn_image_0000002838551297.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E95E8F82E2B940A6D8429EAA0FBC0D8196FA1AAE3D84BBBEE9892FC7AEEF90E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/xeJD0IT7SO-Ptouu7_u5VA/en-us_image_0000003600201696.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CD6A5FDD30D66DACD31BCF5DC1D23D0D59F847E54FA2850EF99B0D5A09D394D)
 
 随后Render Service和RSUniRender会继续处理持续性的绘制指令，但由于DisplayNode并无实际需要显示的内容，最终在RSUniRender上打印DisplayNode skip跳过。该场景下，应用存在UI、Render Service冗余负载类型的空跑现象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/YFiF_aNpQ12gnPSTIL-NbA/zh-cn_image_0000002810551380.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C2D4B0E0754D3AF2D1E2AA7027E6D0C046989113B60F4577027729C4CD903DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/OLsEv07BTsSoiF_u4BojGQ/en-us_image_0000003600082208.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=8232ACBE051BF7647D5C5409BEE170BE7A4898094AEC8B19246626C0DAD6D756)
 
 ### 分析思路
 
 在定位这类问题时，由开发者自定义的NativeVsync对象通常都会由VsyncGenerator下发给应用进程下的OS\_VsyncThread子线程，开发者可以根据Vsync申请者的名称，找到对应的Vsync申请对象。开发者可利用Profiler工具抓取的Callstack来查看对应的Vsync回调内执行的业务内容，如下图所示，开发者在VsyncListener的监听回调中有一小块rnoh的Animate的调用栈，可能正在执行一块动画业务。对于NativeVsync对象而言，系统仅提供回调，并不会约束开发者在回调函数内的业务实现，故而如果开发者在NativeVsync中有较多绘制相关的业务时，需额外留意该绘制业务的启停时机，并且减少不必要Vsync监听器的使用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/UJ58Xq4eRcWDWeS976MydQ/zh-cn_image_0000002810391368.png?HW-CC-KV=V1&HW-CC-Date=20261218T233536Z&HW-CC-Expire=31536000000&HW-CC-Sign=75DFDCA9C79C549D325C14E48E882EBDBA1927D25552A1E5E9F0BB29548C1F6B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/QMA2sZIORJSRNciha6JuPg/en-us_image_0000003600142155.png?HW-CC-KV=V1&HW-CC-Date=20261229T025656Z&HW-CC-Expire=31536000000&HW-CC-Sign=A038C0F16129C4EA5A976DF4BC696FAABC3FEFFF10C541EBEA935F06C103ACAF)

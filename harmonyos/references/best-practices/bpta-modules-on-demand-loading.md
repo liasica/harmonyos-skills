@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-modules-on
 title: 应用按需加载方案
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 资源与存储优化 > 应用按需加载方案
 category: best-practices
-scraped_at: 2026-12-19T07:35:34+08:00
+scraped_at: 2026-12-29T10:56:54+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:34335737c00e02193b4247dc01a124a93a3e476deb85c0a65a1985150387431e
+content_hash: sha256:d2ed7274abae5a64c0f093cf6a93833a1d0f01a156128c409bc302ed463ad387
 ---
 
 ## 概述
@@ -145,7 +145,7 @@ project/                         # Main project
 
 3、创建应用沙箱下/data/storage/el2/base/cache/moduleinstall/<ModuleName>目录，创建方法可参考[命令行方式访问应用沙箱](../doccenter-deveco-studio/ide-device-file-explorer.md#section48216711204)，将按需加载HSP上传至对应模块目录下，创建的目录和文件必须要有读写权限，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/E6uCmEUtQ5G9lj45N08GNg/zh-cn_image_0000002811184896.png?HW-CC-KV=V1&HW-CC-Date=20261218T233533Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D80DE1967C8C8631F0C9D7DCCF44B0972B9B21DE7411762F1FB635D47D23D41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/ADswzig7S1KEsR8rWqZxDw/en-us_image_0000003600082143.png?HW-CC-KV=V1&HW-CC-Date=20261229T025654Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A5CB537992263A0AB807C92B706A5A49FF30D7C9984512885141D71B74A6177)
 
 4、触发应用中按需加载HSP相关功能，安装成功后系统会删除/data/storage/el2/base/cache/moduleinstall/<ModuleName>目录下上传的HSP，随后验证按需加载功能是否正常执行。
 

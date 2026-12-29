@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-app-freeze-ark-runtime
 title: 栈顶在方舟运行时的应用冻屏问题定位实践
-breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 应用冻屏类问题分析 > 栈顶在方舟运行时的应用冻屏问题定位实践
+breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 应用冻屏问题分析 > 栈顶在方舟运行时的应用冻屏问题定位实践
 category: best-practices
-scraped_at: 2026-12-19T07:35:41+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:ca16d72a856812056a2e86fcb82ee572966c2bdcf4fbd6e1643b34f75ba30cad
+scraped_at: 2026-12-29T10:56:59+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:55b2cd2ff79e7e6871a599aedd94161bbf9f311f428332e212d38b0eb546cefd
 ---
 
 ## 概述
@@ -61,7 +61,7 @@ content_hash: sha256:ca16d72a856812056a2e86fcb82ee572966c2bdcf4fbd6e1643b34f75ba
 
 ## 问题分类
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/qNnA-sK3RCOzFuPHJ7hdJQ/zh-cn_image_0000002838550989.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F00B647E731EAA998F0CDC75C01F735CE64625709F074CC8630F42FE19DD12F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/7WkgavwXRvKVZcPiarwleA/en-us_image_0000003600082357.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CE56DC205733303EC7CA8AAEA62A73E145A624C13FAB22F6D5D7E36E7FA3F45)
 
 总结栈顶在方舟的应用冻屏（AppFreeze）问题根因以及每种问题的典型特征，归纳如下：
 
@@ -123,9 +123,9 @@ content_hash: sha256:ca16d72a856812056a2e86fcb82ee572966c2bdcf4fbd6e1643b34f75ba
 
 3S栈：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/da7KCsAJQfyanAthEDxHkA/zh-cn_image_0000002838550999.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C66A3767F752F1A0CC0AC0C584D7ADB05F4D013F44388CE92020CF945A6B654)6S栈：
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/EcmnzvtBT_i-MP3JjlGB5Q/en-us_image_0000003600142304.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BD2EC0B45B00140EC5A67FEFD648A3796245479F467DF842B694BB32FB2FC50)6S栈：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/7AuV7p2UQ7idaIzQoXwnLw/zh-cn_image_0000002810391062.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A977537903584C917482A575DDB4DCECB32D14303FDBD951435ABE824379D0F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/UAaxLPFzSl6W4f_iN_crfA/en-us_image_0000003600201846.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C721EC0116F5EE027B8CD7DDB841AF1E17B36D42F3047FEAA855DC880A3A04E)
 
 解决方案：下面是应用findXXXList接口的伪代码示例，该接口的功能是返回[start,end]区间中缺失消息组成的列表，当indexList很大时，循环遍历查找将非常耗时，可能造成应用appfreeze。伙伴侧的规避方案是设置一个定时器做超时检测，当for循环代码执行超时后则直接跳出循环，避免发生应用冻屏（AppFreeze）。
 
@@ -146,13 +146,13 @@ public async findXXXList(indexList, start, end) {
 
 **案例二：应用主线程频繁调用某个应用接口**
 
-该案例主线程的trace如下，从trace可以看出，应用在频繁调用某个接口。打开其中一小段发现是在频繁调用反序列化接口，每段反序列化的时间1us以上。反序列化接口在应用跨线程传输数据时调用，如调用Work的PostMessage接口或TaskPool的execute接口。由此可确认，该freeze问题发生的根因是应用频繁跨线程传输数据导致。
+该案例主线程的trace如下，从trace可以看出，应用在频繁调用某个接口。打开其中一小段发现是在频繁调用反序列化接口，每段反序列化的时间1us以上。反序列化接口在应用跨线程传输数据时调用，如调用Work的PostMessage()接口或TaskPool的execute()接口。由此可确认，该freeze问题发生的根因是应用频繁跨线程传输数据导致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/-Jz_X8ePRIe_-vUUF6hVhw/zh-cn_image_0000002810391072.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=086381F6EDD6A8F1FC1A8BB6F5800EAA7E8F4B2FEE1C74E0F07AC1A42232B46E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/XZ6YVhgpR6mWycZeTQyRDA/en-us_image_0000003600082358.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=39661BC9CC51818D0BEE59459828ADAAEF202E1002FBB15EF1628BAFF8B138BB)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/yAJXdLs4QKSopvKp5bAwAg/zh-cn_image_0000002838671017.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=82CAC1B58D8E77273F636DC7646B7AA751C3BA1248B34E6CA28FEA7284F686D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Rii8I02VRt2cqx8_d91-oA/en-us_image_0000003600142305.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=205CE055FEBB8A513ECDB5B070DF489E14E0CB5F99702C15653C8B95E5C81C41)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Yw9AclhvQFyWcXopTvpkwg/zh-cn_image_0000002810391066.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=656EFA48F555D9A50229633F22C797F9F9A1479C5EE11D68AD4B743869EAEB1B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/cBBHnB0JT2CYm2L41ctjuw/en-us_image_0000003600201847.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=4339B63873331E3573E5552531C12BA80F1DD963CE2D3BA4178FE2A7E713CA10)
 
 解决方案：减少同一时间段频繁跨线程传输数据的操作。
 
@@ -160,9 +160,9 @@ public async findXXXList(indexList, start, end) {
 
 该案例应用freeze堆栈栈顶在执行正则操作，从trace中可以看出，主线程一直在执行正则匹配导致超时freeze。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/vYOsnlVoRuOohbKDZMpL3A/zh-cn_image_0000002838551029.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=681DC0B1CD19BE19BB7E015E7BE7C46854CB966755701AC8A5D2630A3E34859B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ql0WeifNRdiF8_t1Slv6rg/en-us_image_0000003600082359.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=3006964B2F03CACAE0AED2B82E1CD0E468BB6F23384D46DF26085E59D46AFADD)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/0gELyJI4SYG-O9UQvykKbQ/zh-cn_image_0000002838671007.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB3270D0E77727EB243EF586CB6E805DF0157290F84EF9078CCCF316CA27B42A)解决方案：
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/dyjiSZDRRuewxFHGAdbp2w/en-us_image_0000003600142306.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB4EB0B9150BFBF22947C13BF005835298AFF951833F9B3AF15E652A2CC840F8)解决方案：
 
 1. 优化正则匹配的逻辑，避免超长字符串的正则匹配；
 2. 将耗时操作放到taskpool线程执行，不阻塞主线程。
@@ -173,59 +173,59 @@ public async findXXXList(indexList, start, end) {
 
 结合trace分析：trace中显示的是GC的循环调用，但每次GC在running中的占比并不高，也符合GC调用的规律，因此确认不是GC的问题。可能是未插桩的running状态导致未响应，无法进一步定位问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/obSMmaO7Q-mhZ5Nz-g1h_g/zh-cn_image_0000002810391074.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CAD4C234D3D504E01CE629829D095220D0C23E36FBD4F015C0360F62C93D870)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/ztGZqsG8TymqmcBWAnKVvg/en-us_image_0000003600201848.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEAF27FA903D06319C1D427F2820E637E7038ADE3ACCA9A2ACDAFD3F802F540F)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/dJaehYJISMmBNNBz_sUupQ/zh-cn_image_0000002838550993.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B5084754DC6D969FD17D80520E41F745223E26CF916855BD8722E86067322F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/t10i7k9uSj2m8Lc9akWCaA/en-us_image_0000003600082360.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=99C43D234AD3B8190835378733D548D3F312DFD461B0CD41506388909D0601B6)
 
 此时结合HiLog日志分析，HiLog搜索崩溃线程28040，崩溃时间点在06:44:16，卡了6s。推测大概是在06:44:10附近出现问题。
 
-进一步观察HiLog日志发现，应用一直在调用融合搜索FusionSearch，和应用对齐后，确认问题是应用循环调用FusionSearch接口导致。
+进一步观察HiLog日志发现，应用一直在调用融合搜索FusionSearch，和应用对齐后，确认问题是应用循环调用FusionSearch()接口导致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/EGnLxWr_SqOPPvSXbDFvdg/zh-cn_image_0000002810391084.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAFC478D3AEF913B81B63B9769902C771FBF44134CF77413CA80C71C6D158519)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/F9eba1hdQWqu4wLjJFGxcQ/en-us_image_0000003600142307.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEC01123CEDDDD575779794CC011747DF92939BD43DD5AC9D7EAE90177B44D81)
 
 **案例五：应用内存泄漏导致频繁GC**
 
 该案例的trace如下，可以看到主线程一直在触发GC，几乎占满了整个线程。在应用内存正常时（远小于应用js内存上限），每次GC后都会根据存活对象大小适当提升GC的阈值，从而防止频繁的GC触发。而当应用发生内存泄漏时，应用占用的js内存可能一直处于OOM的边缘，GC阈值调整的空间则非常有限（GC阈值不能超过js内存上限），可能就会出现频繁GC的现象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/5lTDtNoOQmComPw3DFxonQ/zh-cn_image_0000002810551086.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=706CEE469675832745575832127016F7E8BE685251D4728DDB2ED6CDEFFF367E)为了进一步验证上述猜想，结合GC日志做进一步分析。从日志可以看出，应用分配的ArrayBuffer内存已经达到1.4G，且GC仍无法释放，再加上NativeBindingSize，总的内存大小已经接近3G。根据虚拟机的GC内存触发策略，当Native内存超过2G后，每次分配都会尝试去触发GC。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/WVSut94PQw6kgRdSxMM3CA/en-us_image_0000003600201849.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C49837F21F904F42824C59E901E435F04C7F1C732385286ADAAA599ED6D2CBC)为了进一步验证上述猜想，结合GC日志做进一步分析。从日志可以看出，应用分配的ArrayBuffer内存已经达到1.4G，且GC仍无法释放，再加上NativeBindingSize，总的内存大小已经接近3G。根据虚拟机的GC内存触发策略，当Native内存超过2G后，每次分配都会尝试去触发GC。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/e0LgJHDMTLyagPhMvZVZ1A/zh-cn_image_0000002838671031.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=964D1C3E2AE47EFDCBD6EE778F8D379F2F29FD6939C51BC3B6E29A3AA572541C)解决方案：通过上面分析，该问题实际就由freeze问题转换成了内存泄漏问题。应用内存泄漏一般可以分为两种：一种是js内存泄漏，另一种是Native内存泄漏。对于js内存泄漏，可以同HeapSnapshot工具生成内存快照，辅助问题定位，参考文档[内存泄漏：Snapshot分析](../harmonyos-guides/ide-insight-session-snapshot.md)。对于Native内存泄漏，DevEco Profiler提供了基础的内存场景分析Allocation，参考文档[基础内存：Allocation分析](../harmonyos-guides/ide-insight-session-allocations.md)。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/xlO4L-1tS16RXOAnYsc9Ig/en-us_image_0000003600082361.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=E724D219D8750D422C07762893A20D3D45CCBE1DE70C6E0A742C9237C4D72175)解决方案：通过上面分析，该问题实际就由freeze问题转换成了内存泄漏问题。应用内存泄漏一般可以分为两种：一种是js内存泄漏，另一种是Native内存泄漏。对于js内存泄漏，可以同HeapSnapshot工具生成内存快照，辅助问题定位，参考文档[内存泄漏：Snapshot分析](../harmonyos-guides/ide-insight-session-snapshot.md)。对于Native内存泄漏，DevEco Profiler提供了基础的内存场景分析Allocation，参考文档[基础内存：Allocation分析](../harmonyos-guides/ide-insight-session-allocations.md)。
 
 **案例六：应用内存泄漏触发OOM Dump**
 
-该问题的典型freeze栈如下，其中有一个js线程（主线程或taskpool、worker线程）触发了OOM的dump，堆栈显示调用DumpHeapSnapshotBeforeOOM接口。该问题发生的原因是某个js线程的虚拟机内存超过了设定的上限（主线程448MB，worker、taskpool线程768MB），这种一般是应用内存泄漏导致，解决方案同案例五。
+该问题的典型freeze栈如下，其中有一个js线程（主线程或taskpool、worker线程）触发了OOM的dump，堆栈显示调用DumpHeapSnapshotBeforeOOM()接口。该问题发生的原因是某个js线程的虚拟机内存超过了设定的上限（主线程448MB，worker、taskpool线程768MB），这种一般是应用内存泄漏导致，解决方案同案例五。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/ZVYyvUpqTxmyf1myHWheEw/zh-cn_image_0000002838550987.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=051E62918C211B2D7B6BEDA1F71F7DCC02489A181245472D46BEC68291FE5898)**案例七：高优先级任务过多**
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/1nNwJq-VSS6h4JR51gbPBQ/en-us_image_0000003600142308.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=00364B2D61BB8E41BEB92EA43A9EEFF682363746BAE7FDBBE914FEAAFC567A8B)**案例七：高优先级任务过多**
 
 原理：
 
-在每个freeze文件中都会有任务队列的dump信息；高级别优先级别的任务会抢占低级别优先级任务的队列资源，以保证高优先级任务能够尽早被执行；
+在每个freeze文件中都会有任务队列的dump信息；高级别优先级别的任务会抢占低级别优先级任务的队列资源，以保证高优先级任务能够尽早被执行。
 
-THREAD\_BLOCK\_6S的检测机制为watchdog向主线程队列中每隔3s抛一个watchdog的任务（Timer），这些任务必须要在被抛出的3s内被主线程执行到；
+THREAD\_BLOCK\_6S的检测机制为watchdog向主线程队列中每隔3s抛一个watchdog的任务（Timer），这些任务必须要在被抛出的3s内被主线程执行到。
 
-因为watchdog的任务是高优先级任务（High Priority Event），所以如果任务队列中VIP Priority Event + Immediate Priority Event + High Priority Event的任务总量过多，就会容易发生watchdog定时任务无法及时被执行，从而导致出现appfreeze；
+因为watchdog的任务是高优先级任务（High Priority Event），所以如果任务队列中VIP Priority Event + Immediate Priority Event + High Priority Event的任务总量过多，就会容易发生watchdog定时任务无法及时被执行，从而导致出现appfreeze。
 
 特征：
 
-一般来说，这三者的任务数总量相加超过400，应用就有发生freeze的风险，需要应用侧进行整改，减少高优先级任务数量
+一般来说，这三者的任务数总量相加超过400，应用就有发生freeze的风险，需要应用侧进行整改，减少高优先级任务数量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Y0vaUNVDS3-SDbZA-HSkIA/zh-cn_image_0000002810551090.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=16DBFAB8A2C9FB9777E15626CAA3FD2F1F5611AB9FD58D9208AF5BD37770E116)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/FLDBfLMlSe6Gx9QJdiys9w/en-us_image_0000003600201850.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=71C847F6255D0182371F1579FAEE45CB893752DEB7EFC9CE85AC2788038E70D5)
 
-High Priority Event的数量过多
+High Priority Event的数量过多。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/QuOBv1bNTIKEr1819VHpog/zh-cn_image_0000002810551108.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=22139779F2EF3A5E1F681F5A95AF9AE1C91F66D39F41B5D1E9B119D1AE1A57BF)Immediate Priority Event的数量过多。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/dl1LKy4XS5aUnuDkO-ngkA/en-us_image_0000003600082362.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=C883C843C7F44C1F8D4E1AED3903EEEDAC9DF0B0E43E4D23407CD0251BB2AAA1)Immediate Priority Event的数量过多。
 
 **案例八：加密应用**
 
-原理：主线程等解密的秘钥一直等不到，导致长时间sleep后卡死。
+原理：主线程等解密的密钥一直等不到，导致长时间sleep后卡死。
 
 特征：这类问题只通过栈就可以确定，00 帧到 20 帧基本完全一致，01、02 帧反编译后是IsValidScriptBuffer和RunScriptBuffer。
 
 解决方案：一般由加密应用hdc install安装方式引起，从应用市场重新安装即可解决。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/PZRmyIs4RqiUztQE-0nWiQ/zh-cn_image_0000002810551096.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A1BE530D58D5BF05F02EE63C41AFC590BA7D2846B1F7A8CCB20FE4838833E80)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/mSaL0wb8QzCrTLBujSZjQQ/en-us_image_0000003600142309.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A22EE2F5DC7DF35B87764C5609A9A7D94B8D227B39F5629AA8DEF9E90369626)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/jfYaZc2ATlCbVHVgi1JMjA/zh-cn_image_0000002810391064.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C7F021180A5C9A92A2144705CC96A5B092626EC60177FEC8DABA736FCD4F153)后续观察kernel stack，发现代码逻辑进入内核的代码，且等锁。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/J7l6zBYAR3KID7ODagZRdA/en-us_image_0000003600201851.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6737D047B6E98DC40F45172F27F24A881EDB4E92F69131DFAA6553FE3ACF056)后续观察kernel stack，发现代码逻辑进入内核的代码，且等锁。
 
 ### 调度问题案例分析
 
@@ -233,13 +233,13 @@ High Priority Event的数量过多
 
 调度问题的典型特征是trace中freeze前有大段的runnable状态。下图是hiviewx应用appfreeze问题的trace，从trace中可以看出，问题发生前应用的所有线程都处于调度不到的状态，而此时主线程正好在触发方舟虚拟机的GC，因此freeze栈顶会挂在方舟的GC里。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Xlvs7Lw3QTi44ykdp4rZMg/zh-cn_image_0000002838551005.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=326E3E622E50F8DC9B2CE3064C4D66DAA95519E70938E2F538A5E54E80D79C4C)进一步分析日志，发现此时整机CPU负载达到60%以上，而hiviewx为后台应用，且GC线程本身优先级较低，在高负载场景下，无法调度到CPU资源，导致执行超时。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/CTnCilHNSlmELKVtOMVafQ/en-us_image_0000003600082363.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=102EB95855A7120922B2ECC19B5B7B4E20B218D8CF28911051338820ADA3A9FC)进一步分析日志，发现此时整机CPU负载达到60%以上，而hiviewx为后台应用，且GC线程本身优先级较低，在高负载场景下，无法调度到CPU资源，导致执行超时。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/FO8FL7_bSFWRc2dAE7LOIQ/zh-cn_image_0000002810391090.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC7239044A941D63B74ABCA15BB2B8D6AB72E04F447E1B4AB06C015B7B7F133B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/EA-2ly8gSRqDE0P-Fw_WPg/en-us_image_0000003600142310.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7801339299548FA9F61DDE4F31D73F1744E1E1FF6CFC84E422D7ED4EB71FBB0)
 
 解决方案：该问题GC触发的原因是虚拟机判断进程处于空闲场景触发的IdleGC，对于CPU高负载场景，可以选择不触发IdleGC。判定空闲场景通知做GC任务前，先获取当前的cpu使用率，高于50%的cpu使用率就放弃当次任务通知。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ij7cFpp-QVeT16zdbYRiWA/zh-cn_image_0000002838671025.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=870ADBF87CFE064FF99DF930638BF31387B9C0CB70892E6B7FC7DAFDCD7FF8A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/ktZ68HMvSb6LiR1SlL1FGg/en-us_image_0000003600201852.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEE12E8AA9BB5B561CD52943DD5AA5013F737AF623751904DE0E2A23EDE6B245)
 
 ### 系统库问题案例分析
 
@@ -255,17 +255,17 @@ Beta用户使用网页在线表格编辑突然卡死，表格点击没反应。
 
 3S栈：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/iyBhxySIQ-SAfimft0rmBw/zh-cn_image_0000002810391102.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=637E39CCB3BA1A06729FC9D3B2546885BBE83D65FFC9D62014FE8D40B4D782F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/iXLYA9-aRH2OeeE1iuqreg/en-us_image_0000003600082364.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=F305FD48D9692E51653C5FB438731A983E67B39208DF85AB47A7C11617F28A2E)
 
 6S栈：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/udCJkWx6TRmRyeXqshYtQQ/zh-cn_image_0000002838671019.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF4297299C67A2841AB5C9A11F236E8019FB4D6E1B7CF9736D839A5D8E8CBD81)从3s和6s栈可以看出，栈顶都是在libark\_jsruntime.so但栈顶不同。由于无法提供trace，只能根据堆栈和日志分析。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/_YkQdcesQSmyNGT8Ru4dJA/en-us_image_0000003600142311.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=876EFBF0EE004F4437A0B4969E53121A349900E79DB4911BBE17FB6D8BE49A1C)从3s和6s栈可以看出，栈顶都是在libark\_jsruntime.so但栈顶不同。由于无法提供trace，只能根据堆栈和日志分析。
 
-通过继续查看堆栈可以发现libark\_jsruntime.so下面的调用栈3S和6S是相同的，然后跳过libark\_jsruntime.so，发现下面在调arkui的深拷贝(getDeepCopyOfObjectRecursive);
+通过继续查看堆栈可以发现libark\_jsruntime.so下面的调用栈3S和6S是相同的，然后跳过libark\_jsruntime.so，发现下面在调arkui的深拷贝(getDeepCopyOfObjectRecursive)。
 
 然后再看对应时间点得日志，可以看到在appfreeze之前的一段时间一直在做GC操作，这说明是应用一直在执行JS逻辑，再结合崩溃栈看，应用是在做一个很大的对象的深拷贝，导致耗时产生了appfreeze。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/FSis0iOkTZiA-NiUFNRDlg/zh-cn_image_0000002838551011.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=03222FA1ED8B0982E667D0380E20B0FAA830B8344066B18BA32DCFBF2A784828)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/GNYfxsCkTJm9SpiucDy7jg/en-us_image_0000003600201853.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECA82E3BA693570B455DD22261A047A02C7DA36E6395F6C9D3DAC313FF52E15F)
 
 解决方案：用@prop修饰子组件时，当父组件刷新时子组件对象会进行深拷贝，当子组件很复杂时可能导致拷贝超时，应用排查后改用@ObjectLink修饰，避免深拷贝的开销。
 
@@ -277,9 +277,9 @@ Beta用户使用网页在线表格编辑突然卡死，表格点击没反应。
 
 3S栈
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/WotSICwrTLmZVPTaCn2CNg/zh-cn_image_0000002838671043.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=2834372CB2D17D1F23F15A370D9B1250BC28D692E599146C6C9FDA4D5AE42831)6S栈
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/6-k6Vr24QT6hMvDfNM8t_g/en-us_image_0000003600082365.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=71B4EDD578C5D59E60AAFAC0B002410FCE0B51515D72CF6F50CE5CEC39A9BD25)6S栈
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/MnBCkvohTr2uC4ff9-P75w/zh-cn_image_0000002810551114.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=412A5C94A63650A8FD7DD490BEA3A7389DAC2982410F541925745FA1F8CCF486)定位过程：
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/7sYiNrTuR-ikk81gblaRNA/en-us_image_0000003600142312.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=99518DC5EAB12AC96EE836DC48BFFD12423B30373FA90F3CBF5E94315B0D07E4)定位过程：
 
 主线程3S和6S栈相同且一直显示在wait，这种问题一般发生在主线程需要等待其他线程唤醒，而其他线程发生死锁，导致主线程一直wait不到，最终产生冻屏。因此，首先需要确认主线程在等什么线程唤醒，然后再去看对应线程是否存在死锁问题。对于该问题场景，主线程是在UpdateState，说明有其他线程发起了SuspendAll任务去触发SharedGC，而SharedGC又需要等所有线程都走到Suspend状态，初步怀疑是有其他work/taskpool线程发生死锁，导致无法走到Suspend状态。查看堆栈中其他线程的状态，发现18544线程持锁发起了SuspendAll(AllocateWithExpand接口中持有了allocateLock\_)，而18545线程调用TryAllocate接口又会等allocateLock\_锁，从而导致死锁。
 
@@ -299,13 +299,13 @@ Beta用户使用网页在线表格编辑突然卡死，表格点击没反应。
 
 线程18544持有着锁allocateLock\_，同时它要等待所有线程（包括18545）挂起，SuspendAll任务才能完成。但线程18545需要先获得锁allocateLock\_才能继续执行并进入可挂起状态。这就导致了循环等待：18544等18545挂起，18545等18544释放锁。典型的死锁场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/YtukpApvSeGo0AKNFYJ76g/zh-cn_image_0000002810551084.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=684F2B3E3523F825002A8AB8359E197F1E118D5861D6C1273B5C816118BAFCD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/rdSd3ck5Sx61pB94y_XbYA/en-us_image_0000003600201854.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAB55B9CB4DFD445E75F56F0BDEB0418F90B3E7540AA8271A8E4BB373FD3954E)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/rSHhLwS4ReWliiCeKITPpw/zh-cn_image_0000002810551102.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=56138AD53BFD719847C1325C88A58BADBE3D74B78E95ADD65784AAAFD19A3C0D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/M-y81585TtCfODVLXd_a8A/en-us_image_0000003600082366.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A4A7EF76D5B93F4C4D9F2D9E505F15DECE69191227231470459C2A7A03BF0C4)
 
 解决方案：开发者在写多线程代码时，一定要管理好锁的状态，防止不同线程间发生死锁。对于上述案例，修改方案是不要在持锁状态下发起SuspendAll，修改如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/A0EriUooRK-0IXJgYVd1_w/zh-cn_image_0000002838671037.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=4108BE3CB4946B3C84AE45CA2F886438A2581B70DEB88F68FADD9A365BC9F900)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/GljIwnw7Q6iENlMGw09z9A/en-us_image_0000003600142313.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8B5EA2FCD630EBEBE780A0C32EB2A55F51D3314B84EA6E4B9A2371804F946F6)
 
 ### IO问题案例分析
 
@@ -313,15 +313,15 @@ Beta用户使用网页在线表格编辑突然卡死，表格点击没反应。
 
 问题背景：应用启动时发生freeze卡死，瞬时栈:
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/4ly5z7EPTvyW-wz5-Sgqig/zh-cn_image_0000002810391096.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8B2CC164693D2ADFD19CAC92B62FB9188450EF6CE42801E957BC0EED0C484AC)定位过程：
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/vZh-LhaSR06UkCSsJgortA/en-us_image_0000003600201855.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=837171F59888C5EF8CBC27C65894F459E11550A86C438E576EF5922C507F54EA)定位过程：
 
 瞬时栈相关调用为vm加载abc接口。
 
 通过trace信息看到主线程主要耗时在IO操作：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/vnGiMVNKTaOPr9uQv-qiqQ/zh-cn_image_0000002838551023.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A7448B3F6B57F498574A459EA441151201A2935CEE79E5F11B0BF5E9DA55C8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/-xgxifaOTZm6a-AXaqIN3w/en-us_image_0000003600082367.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=79FCEA200D963BEFEE6B0E48289034CF7C43A46948737EE0992A0325D8528F3E)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/cPC9qzlUTXOQjKSUBJx1Zw/zh-cn_image_0000002838551017.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3979DBD349F566481EC1000C268D94787C2AC88823FA8A0BBBB7948DE477DE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/wEzwDwXETpSRIRPpaZmD2w/en-us_image_0000003600142314.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=83C20710BA3AEE95E29F0116A265BDE3DC66205401B49D2CC41050FF765E4E9A)
 
 分析方法
 
@@ -339,13 +339,13 @@ IO行为判断不要完全通过trace上的显示io/non-io，要通过唤醒关�
 
 解决方案：在原本的应用安装流程中，会经历三次hap包的拷贝，导致IO写入量很大，包管理子系统最终的优化方案是优化最后一次hap包拷贝的耗时，将copy改为rename。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/98d1xfG0Qfy9l5V886eINQ/zh-cn_image_0000002810551078.png?HW-CC-KV=V1&HW-CC-Date=20261218T233540Z&HW-CC-Expire=31536000000&HW-CC-Sign=38E3448D0B160908C268478A81230F57CA5279DE52EA0BD9BA6EDA5F79C4E05D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/p7Q7qho_SX28FRB1ToLEVA/en-us_image_0000003600201856.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D61E41A7BD6541F5E152BA792403F59F550AC593A5B43C0EAD6123BA50062EF)
 
 安装流程
 
 1. 应用市场线程从网络下载应用hap包，先保存在tmp文件中，共2.6G。
 2. 下载完毕后将tmp文件rename为entry.hap，此步无IO。
-3. 应用市场线程调用BMS的StreamInstall接口，将hap包写入el1的stream\_install文件夹中（正常从应用市场目录拷贝到bms的目录），共2.6G。
+3. 应用市场线程调用BMS的StreamInstall接口()，将hap包写入el1的stream\_install文件夹中（正常从应用市场目录拷贝到bms的目录），共2.6G。
 4. foundation的BMS线程将hap从stream\_install复制到security\_stream\_install中（因为安全问题，步骤3的fd返回给应用市场客户端会有被篡改的风险，额外拷贝一次安全目录），共2.6G。
 5. installs线程从hap包中解压名种so文件，共300M。
 6. installs线程从security\_stream\_install文件夹将entry.hap复制到应用沙箱中，共2.6G。

@@ -3,20 +3,20 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-ticket-cl
 title: 多设备股票类界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备股票类界面
 category: best-practices
-scraped_at: 2026-12-19T07:35:27+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:383ef152563b11d26628e6d78574d7e45a038eedc923b43373f58ae2f62e70ea
+scraped_at: 2026-12-29T10:56:50+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:24b6bb52aea8c8ae6f9e1a7853d62b229c84e75ff126013ab7893aec82b8ceac
 ---
 
 ## 概述
 
-本文以当前流行的垂类市场中的股票类应用为典型案例，详细介绍“一多”在实际开发中的应用，主要涵盖自选股和个股详情两个典型页面，展示其在直板机、双折叠、三折叠、阔折叠、平板和电脑六种产品形态上的“一次开发，多端部署”。下文将从UX设计、工程管理、页面开发（移动端页面、电脑端页面）三个角度，介绍“一多”股票类应用在开发过程中的最佳实践。
+本文以当前流行的垂类市场中的股票类应用为典型案例，详细介绍“一多”在实际开发中的应用，主要涵盖自选股和个股详情两个典型页面，展示其在直板机、双折叠、三折叠、阔折叠、平板和电脑六种产品形态上的“一次开发，多端部署”。
 
 **说明** 
 
 阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](../harmonyos-guides/arkui.md)和[一次开发，多端部署概览](bpta-multi-device-overview.md)相关知识。
 
-下文将从UX设计、工程管理、页面开发三个角度，介绍股票类应用在多设备开发中的最佳实践。
+下文将从UX设计、工程管理、页面开发（移动端页面、电脑端页面）三个角度，介绍股票类应用在多设备开发中的最佳实践。
 
 * [UX设计](multi-ticket-class.md#ux设计)：介绍股票类应用的交互逻辑和通用设计要点，对于类似的设计要点，开发者可以直接参考。
 * [工程管理](multi-ticket-class.md#工程管理)：推荐“一多”项目采用分层架构，明确各层逻辑。同时，介绍股票类应用适用的三层架构配置。
@@ -36,7 +36,7 @@ content_hash: sha256:383ef152563b11d26628e6d78574d7e45a038eedc923b43373f58ae2f62
 
 股票类应用的UX设计可参考金融理财类多设备响应式设计指南的[自选股](../design-guides/responsive-design-examples6-0000001793536905.md#section0732192812391)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/kv6naNyfTm-YrmAWd3datA/zh-cn_image_0000002838651733.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=56083B4D6214D60532B5BAE0C4020388FDB85764D1FF28A186E7BD84CBCFEDD4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/QitFZ8DkQW6RvYP81TWQZA/en-us_image_0000003600201152.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=795769745CDE6521C3556A32C0B1EEFD4465781F3AD67DE6A1A7ADD3F645A5C7)
 
 ## 工程管理
 
@@ -108,11 +108,11 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 **窗口方向**
 
-通过设置[setPreferredOrientation()](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9)使应用跟随传感器自动旋转。在类直板机上推荐仅竖屏显示，在双折叠展开态、三折叠G态、平板等大屏幕场景下推荐四方向旋转并受控制中心的旋转开关控制。在股票应用中，通过module.json5配置文件，建议设置为FOLLOW\_DESKTOP，具体说明可参考[窗口方向](bpta-multi-device-window-direction.md)。
+通过[setPreferredOrientation()](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9)方法使应用跟随传感器自动旋转。在类直板机上推荐仅竖屏显示，在双折叠展开态、三折叠G态、平板等大屏幕场景下推荐四方向旋转并受控制中心的旋转开关控制。在股票应用中，通过module.json5配置文件，建议设置为FOLLOW\_DESKTOP，具体说明可参考[窗口方向](bpta-multi-device-window-direction.md)。
 
 **窗口沉浸式**
 
-根据UX设计，实现不同窗口模式（全屏、分屏、悬浮窗）下窗口的沉浸式，可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)。全屏、分屏和悬浮窗的沉浸式均可通过[setWindowLayoutFullscreen()](../harmonyos-references/arkts-apis-window-window.md#setwindowlayoutfullscreen9)实现，并进行动态安全区避让。
+根据UX设计，实现不同窗口模式（全屏、分屏、悬浮窗）下窗口的沉浸式，可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)。全屏、分屏和悬浮窗的沉浸式均可通过[setWindowLayoutFullscreen()](../harmonyos-references/arkts-apis-window-window.md#setwindowlayoutfullscreen9)方法实现，并进行动态安全区避让。
 
 ### 自选股页面
 
@@ -128,7 +128,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 底部/侧边页签 | 借助[响应式组件](bpta-multi-device-responsive-layout.md#响应式组件)HdsTabs实现。同时在api版本低的设备上降级使用Tabs组件。 |
+| 1 | 底部/侧边页签 | 借助[响应式组件](bpta-multi-device-responsive-layout.md#响应式组件)HdsTabs实现。同时在API版本低的设备上降级使用Tabs组件。 |
 | 2 | 指数 | 最后一个组件固定，其他组件使用[List](../harmonyos-references/ts-container-list.md)实现延伸能力，随着设备宽度变大，页签间距变大，页面能够展示更多页签内容。 |
 | 3 | 股票列表-工具栏 | 文字和功能按钮中间增加[Blank](../harmonyos-references/ts-basic-components-blank.md)，实现拉伸能力。 |
 | 4 | 股票列表 | 通过使用[List](../harmonyos-references/ts-container-list.md)设置固定宽度和[Scroll](../harmonyos-references/ts-container-scroll.md)，可实现股票列表数据的上下或左右滑动。同时，支持对不同列设置不同的[justifyContent](../harmonyos-references/ts-container-column.md#justifycontent8)，以便实现各列的不同对齐方式。 |
@@ -149,9 +149,9 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 交易操作行 | 通过为“去交易”按钮设置[layoutWeight](../harmonyos-references/ts-universal-attributes-size.md#layoutweight)布局权重，并使用Blank组件结合断点，实现该按钮的自适应拉伸。 |
-| 2 | 标题 | 居中显示，其他操作两端对齐，空白空间使用[Blank](../harmonyos-references/ts-basic-components-blank.md)实现自适应布局拉伸能力。 |
-| 3 | 行情列表数据 | 通过[栅格](bpta-multi-device-responsive-layout.md#栅格)并结合断点，控制在不同断点下显示不同的列数，列表自适应两列变多列。 |
+| 1 | 交易操作行 | 通过为“去交易”按钮设置[layoutWeight](../harmonyos-references/ts-universal-attributes-size.md#layoutweight)布局权重，并使用Blank组件结合断点，实现该按钮的适应性拉伸。 |
+| 2 | 标题 | 居中显示，其他操作两端对齐，空白空间使用[Blank](../harmonyos-references/ts-basic-components-blank.md)实现适应性布局拉伸能力。 |
+| 3 | 行情列表数据 | 通过[栅格](bpta-multi-device-responsive-layout.md#栅格)并结合断点，控制在不同断点下显示不同的列数，列表适应性两列变多列。 |
 | 4 | 中间Tab | 通过[List](../harmonyos-references/ts-container-list.md)的space属性并结合断点，控制在不同断点下ListItem之间的间距。 |
 | 5 | 曲线图和柱状图 | 使用layoutWeight属性实现拉伸能力。 |
 | 6 | 讨论Tab | 通过[List](../harmonyos-references/ts-container-list.md)的space属性并结合断点，控制在不同断点下ListItem之间的间距。 |
@@ -160,7 +160,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 应用通过系统提供的[MultiWindowEntryInAPP](../harmonyos-references/ui-design-multiwindowentryinapp-api.md)组件，配置需拉起的bundleName与UIAbility（仅限本应用，无法拉起其他应用），单击组件页面进入分屏（双股对比），在分屏状态下，再点击组件进入全景多窗（三股对比）。
 
-下表以Mate X5设备为例，展示应用在分屏及全景多窗模式下的效果。
+下表以双折叠（Mate X系列）设备为例，展示应用在分屏及全景多窗模式下的效果。
 
 |  | 折叠屏分屏-双股**比价** | 折叠屏全景多窗-三股**比价** |
 | --- | --- | --- |
@@ -168,13 +168,13 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 **约束条件**
 
-[MultiWindowEntryInAPP](../harmonyos-references/ui-design-multiwindowentryinapp-api.md)组件依赖全景多窗特性，只有当前设备及屏幕状态支持全景多窗，才支持设置此功能。目前支持全景多窗的设备型态有：
+[MultiWindowEntryInAPP](../harmonyos-references/ui-design-multiwindowentryinapp-api.md)组件依赖全景多窗特性，只有当前设备及屏幕状态支持全景多窗，才支持设置此功能。目前支持全景多窗的设备形态有：
 
 * 双折叠：展开态。
 * 三折叠：双屏态，三屏态的横屏态。
 * 平板：横屏态。
 
-对于不支持的设备型态，该组件不可交互，不响应点击事件。
+对于不支持的设备形态，该组件不可交互，不响应点击事件。
 
 **说明** 
 
@@ -330,7 +330,6 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
      }
 
      // ...
-     }
    }
    ```
 
@@ -424,7 +423,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 * 将电脑端自选股页划分为四个部分，效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/CrIoq3j1TyGG4HEoqpvm9w/zh-cn_image_0000002810651820.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=72C0CA139F7EDA45BB019EDC268CBB0A44FF47472631AE425BBE82472FB40870)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/G-SldXA4Tj6qF57rVz35nw/en-us_image_0000003600141614.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=35DC190256F0C6B30B6F12916F8A0136FC121F62F72DC6DA99B99261CFD73C8F)
 * 对各个区域使用的多种能力进行分析，实现方案如下表：
 
   | 区域编号 | 简介 | 实现方案 |
@@ -440,7 +439,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 * 将电脑端股票详情页划分为五个部分，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/VB44_3tfTImnVIdW50ZQ2A/zh-cn_image_0000002838651739.png?HW-CC-KV=V1&HW-CC-Date=20261218T233526Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F91D16F5EC5DA62F5BB25AAEF4754C743F02C9F045BDDF3CEB81F35EDD15068)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/WV4MZp4oRAyfOQVNNm1DvA/en-us_image_0000003600201156.png?HW-CC-KV=V1&HW-CC-Date=20261229T025650Z&HW-CC-Expire=31536000000&HW-CC-Sign=E865ECE31AA7EF6906D3FE55263C8760097CCC6D4CCCC296C0319B41172AFA28)
 
 * 对各区域使用的能力进行分析，实现方案如表所示：
 

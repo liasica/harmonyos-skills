@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-scenario-s
 title: 应用冻屏类问题案例
 breadcrumb: 最佳实践 > 稳定性 > 稳定性案例 > 应用冻屏类问题案例
 category: best-practices
-scraped_at: 2026-12-19T07:35:42+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:ed8b9b6a7aad44be0dcc64c8940302f5a0cdda846f494d16bfd4ae02eaf9281c
+scraped_at: 2026-12-29T10:57:00+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:8d9d9c4a704f6bd2a6c53bcb2dbd06fac4d4d0897e0460a8a2a682c86e2b364f
 ---
 
 ## ThreadBlock类问题案例-未正确使用锁
@@ -93,7 +93,7 @@ PACKAGE_NAME = com.xxx.xxx.xxx
 PROCESS_NAME = com.xxx.xxx.xxx
 ```
 
-3s上报时会抓取此时的EventHandler信息，时间为08:24:29.413，符合预期上报的原因为：App main thread is not response! 主线程无响应，当前正在运行的任务开始时间为08:24:01.514。
+3s上报时会抓取此时的EventHandler信息，时间为08:24:29.413，符合预期上报的原因为：App main thread is not response!主线程无响应，当前正在运行的任务开始时间为08:24:01.514。
 
 ```screen
 MSG =
@@ -105,7 +105,7 @@ mainHandler dump is:
  Current Running: start at 2024-04-08 08:24:01.514, Event { send thread = 43675, send time = 2024-04-08 08:24:01.514, handle time = 2024-04-08 08:24:01.514, task name = uvLoopTask }
 ```
 
-watchdog 任务位于高优先级队列（VIP priority event queue），如下图可发现：每隔3s就会抛一个任务到主线程去，符合预期。
+watchdog任务位于高优先级队列（VIP priority event queue），根据下方日志可发现：每隔3s就会抛一个任务到主线程去，符合预期。
 
 THREAD\_BLOCK\_3S、THREAD\_BLOCK\_6S的队列一致，6s队列较3s队列多了一个event。
 
@@ -362,17 +362,17 @@ Tid:2918, Name:example.sceneboard
 
 首先找到上报APP\_INPUT\_BLOCK的时间点，大约在13:40:59.448。事件上报完后，dfx将卡死的scb杀掉。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/VjRcKNH2SKOFrxxFrsUZdw/zh-cn_image_0000002810551516.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B6EEA3AF9A55E37851EDEE3F6C97BFF1BFF7800CF28C3A9A4FED640BD41D7FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/qaapehNkRAmAXrPWUYXzcw/en-us_image_0000003600082477.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD4B2C2AA7E95EAAF07340B2CA745370D195A9C2AEBA2D4F2814CA90FBE313B8)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/7JItUYj7Sc2h1MATzJs-Yg/zh-cn_image_0000002810551516.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=545183E131792A582440DA0CA16D827948F70F6984D71E81E6E4DE985996E1C1)往前推6s左右，可以看到在14:40:53.498左右，有一个点击事件发给了scb。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/aHQEHFWeSdmpcHaDEV6buw/en-us_image_0000003600082477.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F9AE01FB4385E48D78E4188F0BBE452FFE58BA2045445677E208007311263C1)往前推6s左右，可以看到在14:40:53.498左右，有一个点击事件发给了scb。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/hwwRT6OhRxa8ktOa6oH9JA/zh-cn_image_0000002810391506.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C62E7A1282F89D9C0CAFC01E90A8DADC1DBC989BE3F559228BEA8E44631E5E2)这之间的6s存在大量的scb日志，判断是在进行更新渲染。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/8kZcXHhiSiW-BKGLd7u5xw/en-us_image_0000003600142424.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=99E0BFAD8767E2A78C1ED8CD9C1568576CB669DC348DA5BC8CF008ED8E6D5AC5)这之间的6s存在大量的scb日志，判断是在进行更新渲染。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/pXSAJyI7QDaS-tKjN95ntQ/zh-cn_image_0000002810391510.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=A14240BC651561A16F42550E786CFADEDA524F613F394086262EBD04D3C3BA41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/netR01-ZRv-dplJed_oOgQ/en-us_image_0000003600201966.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE82B6CB5663699404CD164DF04348FC041ADA07AAC38DD7B7773349EF3BDECB)
 
 查看对应时间点的trace：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/nLPRGoywT_-BJsj9DVVM9w/zh-cn_image_0000002810391512.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=809ADDBAAB9BB075584BF348E71471FC32912E89EBC08C2710F112170A55047C)发现scb主线程被占满，非常繁忙。耗时较长的任务是**CustomNodeUpdate SwiperPage**，后续需排查该组件里为何一直在刷新。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/m3NVAjIJSwGpp0AzqWWJhg/en-us_image_0000003600082478.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D24043884A41AC047E07862FE9D1B58DD137ECCC27AED879D0681B710C3B4EE)发现scb主线程被占满，非常繁忙。耗时较长的任务是**CustomNodeUpdate SwiperPage**，后续需排查该组件里为何一直在刷新。
 
 对应领域排查后发现：swiperPage上将themeStyle加入到了key里面，key变化就会触发控件新建流程。
 
@@ -400,7 +400,7 @@ Tid:2918, Name:example.sceneboard
 
 在循环中同步获取云图。
 
-```screen
+```typescript
 function xxxFunction1(fileUris : string[]): void {
     // ...
     for (const fileuri of fileUris) {
@@ -545,7 +545,7 @@ Tid:5235, Name:edialibrarydata
 
 查看对应时间点的流水信息：进程调用datashare加载云图后卡死，与堆栈信息吻合。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Nuec72DATDOvaSYbNP9SPQ/zh-cn_image_0000002838551435.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6295C4508DD34EF7DDF14B4C75994291E9F92B66096035A2277184FE245945E)查看具体代码：
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/_V0HVNV6QZy62Fq9kbmZ-A/en-us_image_0000003600142425.png?HW-CC-KV=V1&HW-CC-Date=20261229T025700Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0D7B0A68E74BBEDFF15F47C91FB6CCC7D09D4ED2736C4665B7EFFEA25151FB9)查看具体代码：
 
 在循环中同步加载fileUri是不合理的，当弱网环境或者同时加载大量数据时，极易出现卡死情况，应用侧需进行整改。
 
@@ -553,7 +553,7 @@ Tid:5235, Name:edialibrarydata
 
 同步加载改为异步加载，并使用标志位标识是否加载完毕，用户界面展示加载中效果。
 
-```screen
+```typescript
 function xxxFunction1(fileUris : string[]): void {
     // ...
     for (const fileuri of fileUris) {

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 泛PSS内存泄漏故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > 泛PSS内存泄漏故障模式说明 > 泛PSS内存泄漏故障模式概述
 category: best-practices
-scraped_at: 2026-12-16T17:15:28+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:102268339b58a4a1d473e5d4bcc924f1cff4af3c690184a4aea07b9dca9d0067
+scraped_at: 2026-12-29T10:56:58+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:f98fac993d11d17464165f0180b86e8e6dd7d96ec6ee6ae8cd0fd74a746ad7a2
 ---
 
 系统周期监控应用泛PSS内存，如果应用的泛PSS内存使用量超过阈值，系统会抓取维测日志并通过资源泄漏事件通知给应用。如果应用切换到后台后未及时释放内存，那么系统会管控此应用。本文提供了泛PSS内存泄漏问题分析与定位实践系列文章，旨在系统梳理泄漏常见根因与问题分析方法，引导开发者在编码中建立良好的内存使用习惯。文章如下：
@@ -41,7 +41,7 @@ content_hash: sha256:102268339b58a4a1d473e5d4bcc924f1cff4af3c690184a4aea07b9dca9
 开发者可以按需订阅相关故障事件：
 
 * 订阅[资源泄漏事件](../harmonyos-guides/resource-leak-events.md)，故障事件中包含应用申请的泛PSS内存以及各子类型内存信息，同时会根据应用发生故障时的内存分布附带Smaps、DMA、GPU等基础维测日志。开发者可以结合故障事件提供的信息与维测日志进一步分析后续改进方向。
-* 订阅[应用终止事件](../harmonyos-guides/app-killed-events.md)，系统会对发生了泛PSS内存泄漏故障的应用进行管控，此时事件的终止原因为ResourceLeak(PSSSoftLeak)或者ResourceLeak(PSSLeak)。 开发者可以通过订阅此事件，快速判断本次发生的故障类型，也可以与其他应用终止事件汇总分析此类故障在所有故障中的占比。
+* 订阅[应用终止事件](../harmonyos-guides/app-killed-events.md)，系统会对发生了泛PSS内存泄漏故障的应用进行管控，此时事件的终止原因为ResourceLeak(PSSSoftLeak)或者ResourceLeak(PSSLeak)。开发者可以通过订阅此事件，快速判断本次发生的故障类型，也可以与其他应用终止事件汇总分析此类故障在所有故障中的占比。
 
 ### 订阅资源泄漏事件
 

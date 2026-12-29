@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 地址越界故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 地址越界故障模式说明 > 地址越界故障模式概述
 category: best-practices
-scraped_at: 2026-12-16T17:15:26+08:00
-doc_updated_at: 2026-12-16
+scraped_at: 2026-12-29T10:56:57+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:2308cdf412f6de41fa2abb9bfc90a98514ef5aab71e04c441a57fbbe535283f8
 ---
 

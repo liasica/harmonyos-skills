@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0019
-title: 鸿蒙媒体库受限权限申请全场景常见问题
-breadcrumb: FAQ > 应用框架开发 > 程序框架 > 程序框架（Ability） > 常见问题 > 鸿蒙媒体库受限权限申请全场景常见问题
+title: 媒体库受限权限申请全场景常见问题
+breadcrumb: FAQ > 应用框架开发 > 程序框架 > 程序框架（Ability） > 常见问题 > 媒体库受限权限申请全场景常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:08:14+08:00
-doc_updated_at: 2026-12-21
+scraped_at: 2026-12-29T10:57:08+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:922fa3fd785c59ddc7717c53638068fea8ed2ebeff11d6c9e091e35712fc059f
 ---
 

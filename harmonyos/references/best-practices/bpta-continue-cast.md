@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-c
 title: 应用接续概述
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 跨端迁移 > 应用接续概述
 category: best-practices
-scraped_at: 2026-12-19T07:35:22+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:e626332720766a20315ffce91f87feff6200c9d8b9113343cc142c3678d6ff59
+scraped_at: 2026-12-29T10:56:46+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:d06e7c47c3ee9b11163804f23a689b289115d263cbfe35fa9e6a0b5506714fe7
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:e626332720766a20315ffce91f87feff6200c9d8b9113343cc142c3678d
 
 如图所示，在手机上编辑备忘录，到办公室后切换到电脑上继续编辑，完成任务的无缝衔接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/kjHMfQFWSjiOBKA1sL8zLw/zh-cn_image_0000002810427098.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=B22C6ACA3FDD1C3E49DC229514DC30096395087019C878C20599A696DA87F716)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/vtfWzwilRuaYTDGFqenGbw/en-us_image_0000003600201430.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A5AD2F0442EBAA7370D7A4ACB9D9D93DAF4B2CD9398DC9F50A93D0D27421268)
 
 HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等过程繁琐的开发难点，应用在接入时仅需关注数据的传输和恢复，参考如下章节完成开发：
 
@@ -79,7 +79,7 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/uH-rR-0YS6eP6rgveZyAxQ/zh-cn_image_0000002838587011.png?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC8448F05B4E9BA1E3819580699C5B0AB10ACBE50A0261C25DF63F13840F253B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/qXJKFLPWSmuMdfkiVtxUXQ/en-us_image_0000003600081942.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=88FAAE45B16339465E125A772041B3540689692BD867947AAFF3F3B97CBF74DC)
 
 1. 在源端，通过[UIAbility](../harmonyos-references/js-apis-app-ability-uiability.md#uiability)的onContinue()回调，开发者可以保存待接续的业务数据。
 
@@ -185,7 +185,7 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 
 在Stage模型中，应用在不同启动模式下将调用不同的接口，以恢复数据、加载界面。不同情况下的函数调用如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/JOdKrqs5QpeQDimuJzHjPA/zh-cn_image_0000002810587092.png?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DEC97935AC9C70A9B3EA76C0FD6561880EEA9302DD02D316C49AE4A25A865B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/zmQi9uvIRNK0gakw0UcIaQ/en-us_image_0000003600141889.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=F709981D1F52AF6E7729DD36F5C14DF4A5366AF07A8049C04B33819A92E4F467)
 
 **说明** 
 
@@ -349,7 +349,7 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 
    a. 进入A应用详情页找到接续服务，点击“申请”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/7Co1cxijRve1OpHueuAfDQ/zh-cn_image_0000002838707027.png?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=457454CF92C16C1394B823169AE800AA3C8935523CCB83EFD295A5DE64081E34)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/nPnEf10nRHeS0MTehfpZbQ/en-us_image_0000003600201431.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=74FAF49B40B58405D86EB1C6A30BFE140092F8F8484333A561607BA53F9DFD32)
 
    b. 在“新建业务申请”页面填写如下字段，填写完成后点击“提交”。
 
@@ -368,19 +368,19 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
    | TV端 | 电脑端/移动端 | ① 电脑版A应用AppID  ② TV版A应用AppID  ③ 移动版A应用AppID |
    | 电脑端 | TV端/移动端 | ① TV版A应用AppID  ② 电脑版A应用AppID  ③ 移动版A应用AppID |
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Pu_UymyCQlSAcSyn0Mkw0g/zh-cn_image_0000002810427100.png?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0CC028998F0C4F4BE2E551A86E442373CF3934CC56B443685F75063DF5074C9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/P3YEGxI_Q9OU2D6JQ_550A/en-us_image_0000003600081943.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5659EF35918AE9F8FC357C7726AF926C1518EE66BC29F78A9157FFD71E4ECA7)
 
    c. 进入互动中心页面，可看到申请已提交的消息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/QPcbKT-7TnSn1Il71y94BA/zh-cn_image_0000002838587013.png?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CB8227F55E8C88A907B6357FB530DA94E4AA9EF7516FDB23490ADEB2C956697)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/B3xwYIP6QdublmlOFcR-dw/en-us_image_0000003600141890.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ADE6D875208C24AF11F2128BF2637C4B83CDDC551F4CF30729311782020A4A7)
 
    d. 返回“开放能力接入”页面，原“申请”按钮变为“申请中”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/4akNjnEcQly5yOwBf5h8RQ/zh-cn_image_0000002810587094.png?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7F0CE393AB669B8215574F162E476F5D15F9F70C42EC0EC7CFA9C13BD534BF0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/O0bD_3gpQSygM6sd1Rp6-w/en-us_image_0000003600201432.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1D7E68685FB9F428FC0624ABED3C89E9D1CC21F784834FF7F6E03651432CA2E)
 
    e. 申请审批通过后，互动中心会发送通知消息给您。“申请中”按钮会变为“申请”，同时对应的能力开关会为您自动开启。至此，您的应用已成功接入接续服务能力。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/ABnj1uLOTMqMJT-PQp1yGg/zh-cn_image_0000002838707029.png?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A796EABDE5AAF73C7010F39E289981F661F4F87FEECE06628516DE174E4A56A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/jQ4jV263Twqq9Fbb0gRuBQ/en-us_image_0000003600081944.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C595037A7D4CD4D6E6809C34B741E612849C130D38B5CDF08B355338EBF7B7E)
 3. 为应用B进行接续服务申请，详细步骤同第2步。
 4. 重新分别申请并下载对应的Profile文件以供后续打包使用。
 5. 在A应用和B应用的module.json5配置文件中，分别进行如下配置。
@@ -448,7 +448,7 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 | 第一次启动请求 | onCreate(冷启动)  或onNewWant(热启动) | AbilityConstant.LaunchReason.PREPARE\_CONTINUATION |
 | 第二次启动请求 | onNewWant | AbilityConstant.LaunchReason.CONTINUATION |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/ugaKYcIuRHu1X1ezPxdJlA/zh-cn_image_0000002810427102.png?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=477F6F3BE9FFE65731AF86C33D623524A9049D68BC70EEC26E042B80986CCAD4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/aV6CHJiJR1OIfc4XE6Y3pg/en-us_image_0000003600141891.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3C18B5375413AD1DD4CC29397559DC330951D81657F04C51BCD33D80E8B4A08)
 
 如果没有配置快速启动，则触发迁移时只会收到一次启动请求：
 
@@ -696,7 +696,7 @@ onContinue(wantParam: Record<string, Object>) {
 
    执行完成后，RemoteDeviceInfo中列出的设备即为已成功与当前设备组网的设备。如下图所示，该设备已与两台其他设备成功组网。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/_ateRdYmTBeRINCSdDLAbw/zh-cn_image_0000002838587015.png?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=B027DC0D6CE0D8BD4BF20CE352C18D41D5F6D6A0478037AB53D80286C5DB6DFD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/cPYTVU-cTiipHxX9kooj4w/en-us_image_0000003600201433.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=90DA2FC42764D4403588AE7767D2D413E533432E4B24D3545D17822439538F16)
 
 ### 1分钟以上无任何操作，图标将自动消失；再次操作应用时，图标将重新出现
 

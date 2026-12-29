@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkts-high
 title: ArkTS高性能编程
 breadcrumb: 最佳实践 > 应用框架 > ArkTS语言 > ArkTS高性能编程
 category: best-practices
-scraped_at: 2026-12-19T07:35:24+08:00
-doc_updated_at: 2026-12-18
+scraped_at: 2026-12-29T10:56:48+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:0b0d703d585fe6612ea8c19f63cf0c527356ce1d46e71cd1a2310d343c7ba627
 ---
 

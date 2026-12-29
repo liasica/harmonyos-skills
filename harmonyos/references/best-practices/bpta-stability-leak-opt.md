@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 资源泄漏类问题优化建议
 breadcrumb: 最佳实践 > 稳定性 > 稳定性优化 > 资源泄漏类问题优化建议
 category: best-practices
-scraped_at: 2026-12-19T07:35:41+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:efc2ee901eb5dc7326dad6ff036e4df20c317ee69319ffae2dba51af47a76741
+scraped_at: 2026-12-29T10:57:00+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:ca94e455d5eaba2a0cf289b2cbfd4c657470031a16274b28566d80aeeb0a9e8b
 ---
 
 ## 内存泄漏问题优化建议
@@ -147,23 +147,23 @@ void processWithLeak2(int fd, size_t size) {
 
 提供的API接口使用方法可参考：
 
-JS层API： **[setMemoryNameSync()](https://developer.huawei.ditamap)**
+JS层API： **[setMemoryNameSync()](../harmonyos-references/arkts-apis-image-pixelmap.md#setmemorynamesync13)**
 
-NATIVE层API： **[OH\_PixelmapNative\_SetMemoryName()](https://developer.huawei.ditamap)**
+NATIVE层API： **[OH\_PixelmapNative\_SetMemoryName()](../harmonyos-references/capi-pixelmap-native-h.md#oh_pixelmapnative_setmemoryname)**
 
 建议name按照窗口+组件+图片序号自定义，如果出现批量组件图片内存未释放，可快速定位。
 
 修改方法示例 **：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/8pcSIQ9PTdCfnyQiDdusUQ/zh-cn_image_0000002810551724.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E8A78AB8D51551FD3C9EF1EBE3087F47E562DFB30032E122A58FF89DC4F9A1E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/yt80AwLhQo-_9ySwobhUtw/en-us_image_0000003600142414.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A0A48DA09731D489E66F1246BA6432FF3FA9A03CFBAD9C720B0E9BB7CB3BB6E)
 
 ashmem日志结果示例展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/IeimRdAmTUeh1kikUV_rdg/zh-cn_image_0000002810391716.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=939A2A9AB8ADA5C128722E08DBF302A673781BF6251D38A91C134C1028AB86E3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/iVaj1TwDSzawiHPoju653g/en-us_image_0000003600201956.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4346C91C07088C8FEDB2EE30B4341A35C77BBACAAA892BA92CDA9EFD308046A)
 
 ION日志结果示例展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/LYsqpoV4S9Cmv54FZjRJPw/zh-cn_image_0000002838551643.png?HW-CC-KV=V1&HW-CC-Date=20261218T233541Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0308C2C3FF76284EFE9E9CE860259108297A0023B7645C9339534F01F60726E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ZnnmHAl5QhSB16kg3Vqa-w/en-us_image_0000003600082468.png?HW-CC-KV=V1&HW-CC-Date=20261229T025659Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDA09DFBD9B215FDDA03993049072F2861D3C57E2BB49394A4269228E7D974FA)
 
 ## 句柄泄漏问题优化建议
 

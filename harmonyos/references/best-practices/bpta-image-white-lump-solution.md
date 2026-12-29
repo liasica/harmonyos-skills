@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-image-whit
 title: Image白块解决方案
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 专项问题解决方案 > Image白块解决方案
 category: best-practices
-scraped_at: 2026-12-19T07:35:34+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:3fbf53eca9d79cf29bc3860dc30055e63980fdec64d05ee5bd7a3f0d93a9c47a
+scraped_at: 2026-12-29T10:56:55+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:72dc906b5fee536277a60a3b125e575534181c4e52ff88fcdfac550a08d070a1
 ---
 
 ## 概述
@@ -19,7 +19,7 @@ content_hash: sha256:3fbf53eca9d79cf29bc3860dc30055e63980fdec64d05ee5bd7a3f0d93a
 
 **图1** Image加载网络图片两种方式对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/TGlphgWGRJa-HfogJHoCiQ/zh-cn_image_0000002838551617.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ACC2151A601691445DC9F2F40F8023BCF29A4EF16D1B675B92ECB2777578542)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/TU_ChLS_TlOpbtpJ3JPYjg/en-us_image_0000003600142107.png?HW-CC-KV=V1&HW-CC-Date=20261229T025654Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5AB5225C1A377E857166D177971C96F10228F235E8C87840C37BA76891551C9)
 
 **说明** 
 
@@ -80,7 +80,7 @@ export struct PageOne {
 
 **图2** 使用预下载的方式，由开发者灵活地处理网络图片，减少白块出现时长
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/wX8ex6FTQpyFeBfgggUBjg/zh-cn_image_0000002810551692.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=19EB647DFB99B997B99EF3303E487821543821597710A75EA2F00C2C4D68FBE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/i-MI3xYiTOe6myMaDK-G5Q/en-us_image_0000003600201649.png?HW-CC-KV=V1&HW-CC-Date=20261229T025654Z&HW-CC-Expire=31536000000&HW-CC-Sign=342F52EF77C80C67A7EA17DD0276FB82E157F8A82A1292FEB9C10A8DEE63CBED)
 
 1. 在父组件里aboutToAppear()中提前发起网络请求，当父页面点击按钮跳转子页面PageOne，此时触发读取应用沙箱中已缓存解码的网络图片请求并存储。非首次点击时，不再重复调用getPixMap()，避免每次点击都从沙箱里读取文件。
 
@@ -266,7 +266,7 @@ export struct PageOne {
 
 **图3** 直接使用Image加载网络数据
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/xU6gnuUgRE2rlVs_iOhX4Q/zh-cn_image_0000002810551698.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=65B8F408C8DE310DE7B864B75A084701E8D5377A9B1E575034BA9100CE610373)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/hZiYWQcDT8KYM_jg4QvBzA/en-us_image_0000003600082161.png?HW-CC-KV=V1&HW-CC-Date=20261229T025654Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B82F4DE0C24BDB23A4A75C011FDAF2810A1597CE861761B9206FBB3F1240550)
 
 【优化后】
 
@@ -274,7 +274,7 @@ export struct PageOne {
 
 **图4** 使用预下载的方式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/q44sjd-oSHeXxxiZGQNN8w/zh-cn_image_0000002810391692.png?HW-CC-KV=V1&HW-CC-Date=20261218T233534Z&HW-CC-Expire=31536000000&HW-CC-Sign=004D762D74AB74FD6AF66C7FC80DCFAB35FF3B133DCCC43008960CE186169001)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/u-Pc81B0SXSIWvwQ4ZCjJQ/en-us_image_0000003600142108.png?HW-CC-KV=V1&HW-CC-Date=20261229T025654Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9F7ED64FCDD59A40E89A05A939F78E68A35FDEFE24571797CBB5B5E76CB9460)
 
 **说明** 
 

@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: ASHMEM内存泄漏故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > ASHMEM内存泄漏故障模式说明 > ASHMEM内存泄漏故障模式概述
 category: best-practices
-scraped_at: 2026-12-19T07:35:39+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:d92457e471b14249531523ded525f84e25f4cc985d7f20edeaf09972809af57d
+scraped_at: 2026-12-29T10:56:58+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:fd01e32a2def52305d2ab95e21f249058722d5ec27416fda15514f77dbb4d912
 ---
 
 ## 概述
 
 系统会监控应用ASHMEM（Anonymous Shared Memory）内存占用。当应用ASHMEM内存使用超过系统管控阈值且整机处于低内存状态时，系统会抓取维测数据并管控此应用。本文旨在为开发者介绍系统的ASHMEM内存泄漏检测机制，并提供开发态与运维态的问题分析思路。此外，本文还提供了ASHMEM内存泄漏问题分析与定位实践系列文章，旨在系统梳理泄漏常见根因与问题分析方法，引导开发者在编码中建立良好的内存使用习惯。文章如下：
 
-* [ASHMEM内存泄漏故障模式说明](bpta-stability-app-ashmemleak-fault-mode.md)：应用在使用ASHMEM进行IPC数据传输、图像共享或媒体缓冲等场景中，因未正确释放ASHMEM机制创建的共享内存区域导致内存持续占用超过系统管控阈值，系统会主动管控问题应用，造成应用前台闪退等故障。此文通过典型的ASHMEM内存泄漏案例，为开发者提供开发态和运维态的问题分析思路。
+* [应用ASHMEM内存泄漏故障模式说明](bpta-stability-app-ashmemleak-fault-mode.md)：应用在使用ASHMEM进行IPC数据传输、图像共享或媒体缓冲等场景中，因未正确释放ASHMEM机制创建的共享内存区域导致内存持续占用超过系统管控阈值，系统会主动管控问题应用，造成应用前台闪退等故障。此文通过典型的ASHMEM内存泄漏案例，为开发者提供开发态和运维态的问题分析思路。
 
 **说明** 
 
@@ -135,7 +135,7 @@ ASHMEM内存维测日志中，一行代表申请的一个ASHMEM内存的句柄�
 
 开发者可以先排查Physical\_size较大或者存在大量重复Physical\_size的ASHMEM内存，筛选出可疑的内存块。开发者可以根据ASHMEM内存块的Ashmem\_name初步排查可疑的业务。
 
-对于与PixelMap相关的ASHMEM内存，推荐开发者使用[setMemoryNameSync()](https://developer.huawei.ditamap)和[OH\_PixelmapNative\_SetMemoryName()](https://developer.huawei.ditamap)方法自定义ASHMEM内存标签。发生ASHMEM内存泄漏问题时，开发者可以根据ASHMEM块的名字快速锁定哪张图片存在问题，反推至对应的问题组件与业务场景。
+对于与PixelMap相关的ASHMEM内存，推荐开发者使用[setMemoryNameSync()](../harmonyos-references/arkts-apis-image-pixelmap.md#setmemorynamesync13)和[OH\_PixelmapNative\_SetMemoryName()](../harmonyos-references/capi-pixelmap-native-h.md#oh_pixelmapnative_setmemoryname)方法自定义ASHMEM内存标签。发生ASHMEM内存泄漏问题时，开发者可以根据ASHMEM块的名字快速锁定哪张图片存在问题，反推至对应的问题组件与业务场景。
 
 ### 内存栈日志分析方法
 
@@ -148,7 +148,7 @@ ASHMEM内存维测日志中，一行代表申请的一个ASHMEM内存的句柄�
 5. 找到异常申请的内存及其调用栈，如下图5、6处框选的内容。这里建议将Bytes从大到小排序，按照申请大小顺序排查内存调用栈，分析可疑的内存泄漏点。
 6. 结合调用栈对代码进行分析，找到泄漏根因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/Kt87z9wbSa25GiUwtPf8Ww/zh-cn_image_0000002838672269.png?HW-CC-KV=V1&HW-CC-Date=20261218T233539Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F99F332F3D6D55285DED6BC2BF972BDF7EA491ECD539834ACDA9517B2AACD15)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/ThyH2DZJRu-hxBBtqIs8lA/en-us_image_0000003600082297.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=801E81F0C3A7E0C0E35CB977F271AB946FEDA74341FB85C10A75763DE5E4896A)
 
 ## 开发态问题分析方法
 

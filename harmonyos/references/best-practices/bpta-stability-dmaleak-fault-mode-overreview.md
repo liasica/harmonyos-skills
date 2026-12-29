@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-dmaleak-fault-mode-overreview
-title: DMA内存泄漏故障模式概述
-breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > DMA内存泄漏故障模式说明 > DMA内存泄漏故障模式概述
+title: 应用DMA内存泄漏故障模式说明
+breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > DMA内存泄漏故障模式说明 > 应用DMA内存泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-12-19T07:35:39+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:94c73495d23da0bc02c2577a1b8cd0409c8729b7f3ce7f1a89e3153018c5b4b6
+scraped_at: 2026-12-29T10:56:58+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:556c2bac73d3f91f3f75beb9b76134f6d6fd939a23e07acbdb60150cfaf34b2f
 ---
 
 ## 概述
@@ -150,7 +150,7 @@ DMA内存维测中，一行代表申请的一个DMA内存的句柄，ino是dma\_
 | [XComponent](../harmonyos-references/ts-basic-components-xcomponent.md) | / | xcomponent-type-id  注：type取s(surface)、t(texture)，id取xcomponent id  示例：  xcomponent-s-nodeId\_237 xcomponent-t-nodeId\_238 | [XComponent](../harmonyos-references/ts-basic-components-xcomponent.md#xcomponent10)自定义参数：  示例：在文件file1中，有页面page1，其中组件component1使用了XComponent  screen XComponent(value: {id: 'file1\_page1\_component1', type: XComponentType.SURFACE, libraryname?: 'libxx.so', controller?: ctrl})  则leak\_type显示为xcomponent-s-file1\_page1\_component1。 |
 | [Image](../harmonyos-references/ts-basic-components-image.md#image-1) | 宽x高-url  覆盖如下三种图片路径：  本地 file://data/xxx/xxxxxx/xxx.png  网络 <https://xxxx/xxxxx.png>  资源 resource://xxxxxxx.png  示例：  72x72-resource://xxx.webp  72x72-<https://xxx.png> | pixelmap | 使用Image组件的id自定义：  示例：在文件file1中，有页面page1，其中组件component1使用了Image  screen Image(pixelmapDesc).id('file1\_page1\_component1')  则buf\_name显示为id:file1\_page1\_component1。 |
 | Web（详见[ArkWeb简介](../harmonyos-guides/web-component-overview.md)） | / | web-type-组件id  注：type为surface和texture、组件id默认为内部的nodeid  示例：  web-surface-1  web-texture-2 | 使用Web组件的id自定义：  示例：在文件file1中，有页面page1，其中组件component1使用了Web  screen Web({ src: 'https://xxx/', controller: ctrl }).id('file1\_page1\_component1')  则buf\_name显示为web-surface-file1\_page1\_component1。 |
-| ImageSource（详见[图片解码](../harmonyos-guides/image-decoding-arts.md)） | 原图-宽x高-解码后-宽x高-原图文件大小[B]-原图图片类型  注：B代表单位-字节  示例：  srcImageSize-2160x2880-pixelMapSize-2160x2880-streamsize-761322-mimetype-webp  各字段含义解释：  srcImageSize-宽x高：原图分辨率 宽x高  pixelMapSize-宽x高：原图解码后的分辨率 宽x高  streamSize-文件大小：原图文件大小（单位：B）  mimetype-图片类型：原图图片类型（png/webp/jpg/...） | pixelmap | 使用ImageSource解码后的Pixelmap的Arkts接口（[setMemoryNameSync()](https://developer.huawei.ditamap)）和Native接口（[OH\_PixelmapNative\_SetMemoryName()](https://developer.huawei.ditamap)）。  示例：  Arkts 在文件file1中，有页面page1，其中组件component1使用了ImageSource：  screen pixelmap.setMemoryNameSync('file1\_page1\_component1')  native 在文件file1中，有页面page1，其中组件component1使用了ImageSource：  screen char\* name = "file1\_page1\_component1"; OH\_PixelmapNative\_SetMemoryName(pixelmap, name, strlen(name));  则buf\_name显示为file1\_page1\_component1。 |
+| ImageSource（详见[图片解码](../harmonyos-guides/image-decoding-arts.md)） | 原图-宽x高-解码后-宽x高-原图文件大小[B]-原图图片类型  注：B代表单位-字节  示例：  srcImageSize-2160x2880-pixelMapSize-2160x2880-streamsize-761322-mimetype-webp  各字段含义解释：  srcImageSize-宽x高：原图分辨率 宽x高  pixelMapSize-宽x高：原图解码后的分辨率 宽x高  streamSize-文件大小：原图文件大小（单位：B）  mimetype-图片类型：原图图片类型（png/webp/jpg/...） | pixelmap | 使用ImageSource解码后的Pixelmap的Arkts接口（[setMemoryNameSync()](../harmonyos-references/arkts-apis-image-pixelmap.md#setmemorynamesync13)）和Native接口（[OH\_PixelmapNative\_SetMemoryName()](../harmonyos-references/capi-pixelmap-native-h.md#oh_pixelmapnative_setmemoryname)）。  示例：  Arkts在文件file1中，有页面page1，其中组件component1使用了ImageSource：  screen pixelmap.setMemoryNameSync('file1\_page1\_component1')  native在文件file1中，有页面page1，其中组件component1使用了ImageSource：  screen char\* name = "file1\_page1\_component1"; OH\_PixelmapNative\_SetMemoryName(pixelmap, name, strlen(name));  则buf\_name显示为file1\_page1\_component1。 |
 | 视频编解码 | 宽x高-协议类型-实例id  注：宽x高是指视频的分辨率，协议类型取值hevc、avc、vvc，实例id为内部生成 | hw-video-编解码类型  注：硬件编解码，编解码类型取值encoder、decoder  sw-video-编解码类型  注：软件编解码，编解码类型取值encoder（手机不支持）、decoder | 暂不支持应用通过API自定义标签。 |
 | NativeImage（详见[NativeImage开发指导 (C/C++)](../harmonyos-guides/native-image-guidelines.md)） | / | external | 暂不支持应用通过API自定义标签。 |
 | NativeBuffer（详见[NativeBuffer开发指导 (C/C++)](../harmonyos-guides/native-buffer-guidelines.md)） | / | external | 暂不支持应用通过API自定义标签。 |
@@ -182,7 +182,7 @@ com.example.dfx_test  28812   	67      	130965504	7899    	28812   	xample.dfx_t
 5. 找到异常申请的内存及其调用栈，如下图5、6处框选的内容。这里建议将Bytes从大到小排序，按照申请大小顺序排查内存调用栈，分析可疑的内存泄漏点。
 6. 结合调用栈对代码进行分析，找到泄漏根因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/3gAsydzNT6eQgvn3Jira0w/zh-cn_image_0000002810391756.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C255AD718952810E5ABEADD8B7580BF7F8FECB00EB99A9563EAC69BEE3DF413)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/J8OzF0AfQ9WTvWxbf7R8HQ/en-us_image_0000003600142241.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=889BC0467AE56C11C5B5CB1BA7710CA0C4276CB54DEC564078E246D2626A09A9)
 
 ## 开发态问题分析方法
 
@@ -258,12 +258,12 @@ hidumper命令行工具更多用于实时观察应用的内存占用和DMA内存
 
 开发者在调试过程中，如果遇到应用闪退或者后台冷启问题，可以在DevEco Studio中找到日志组件如下图1处，再选择应用终止如下图2处，单击3选择应用进程名，筛选出调试应用的历史退出原因，如果原因为“ResourceLeak(IonLeak)”如下图4所示，说明应用在调试过程中发生了DMA内存泄漏故障。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/F83Bc_XwQwKpTkz0Ajue6g/zh-cn_image_0000002838551685.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=C139974B6F82AB8E3659BEDDE6A5C9B9637E5B884CE1B4DDBEED2769E0175681)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/USjF92deSbq764jIpASy9w/en-us_image_0000003600201783.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9B4E24DFB227A51396A1337EB275595009CB5337CB0009887593F78D49AA48D)
 
 确认问题为DMA内存泄漏后，推荐开发者使用DevEco Studio的Profiler工具中的Allocation功能进行分析，使用方法可参考[基础内存：Allocation分析](../harmonyos-guides/ide-insight-session-allocations.md)。具体分析步骤如下：
 
 1. 启动录制前先在Allocation的配置页中执行如下图所示的准备工作：单击下图1处录制设置按钮，单击下图2处打开JS栈记录开关，单击下图3处打开异步回栈开关。由于NativeHeap的Malloc频率非常高，可以单击取消勾选4处的Malloc复选框，不抓取应用Malloc内存分配栈，减少对DMA内存分析的影响。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/fFJ_222KQJqjjqOX0LDMIw/zh-cn_image_0000002810391758.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB5ECEC6DD8F5F49E32BF2B0DBE92852AFCCB0BB66FDD3CB2BD4EF7D34F2334A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/GX-ZDC4UQtS_RP4IOjdSJg/en-us_image_0000003600082295.png?HW-CC-KV=V1&HW-CC-Date=20261229T025658Z&HW-CC-Expire=31536000000&HW-CC-Sign=4551341850255B9127AF63EA5724A4E972636CB61E3C393649934FBC3AEC18C2)
 2. 启动抓取后，可做正常的用户操作，遍历可疑的泄漏场景。
 3. 抓取完成后，结合[内存栈日志分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#内存栈日志分析方法)定位内存泄漏点。

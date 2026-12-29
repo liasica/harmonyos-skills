@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-permission
 title: 应用权限申请
 breadcrumb: 最佳实践 > 应用安全 > 应用权限申请
 category: best-practices
-scraped_at: 2026-12-19T07:35:31+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:91f654336a60d0c75a0b10c9e242919c4d3f14da78ecbdd565e8244bae39a85c
+scraped_at: 2026-12-29T10:56:53+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:d2692bef5488d4747eadc5ff2440cf7d9a5f3054b224971f1934c39968b6f95f
 ---
 
 ## 概述
@@ -61,7 +61,7 @@ content_hash: sha256:91f654336a60d0c75a0b10c9e242919c4d3f14da78ecbdd565e8244bae3
 * 核心原则：尊重用户选择权，不应强制授予权限。
 * 实施策略：如果用户拒绝了某项权限申请，应用不应再次弹窗请求该权限。应在页面的适当位置添加明确的提示，指导用户开启权限或退出当前需要该权限的场景，直到用户重新触发时再引导其完成授权。例如，权限申请被拒绝后，按钮上方显示提示文字，具体效果见下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/owjOkZG8Teu3zJldGMi0AA/zh-cn_image_0000002810391786.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1529FBEE8ACBF9D66C0662F2B55EC42D058860FFEAD04999CEDBCF9CF1FB09A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/xQ6PGrIVSzu-V-MHvjjwgQ/en-us_image_0000003600201493.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2979C1A6158B58EA119755E06CF24D97FE642CACD852526877EE9816D9ACAE8)
 
 ## 明确声明原因
 
@@ -88,7 +88,7 @@ content_hash: sha256:91f654336a60d0c75a0b10c9e242919c4d3f14da78ecbdd565e8244bae3
 
   解释：此示例清晰地说明了应用为何需要位置信息（展示您的当前位置信息），并承诺了信息的使用范围及用途（仅用于本应用的展示），确保了信息的保密性，符合规范且易于用户理解。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/eTR-YDK6RKCBesCDF0A52A/zh-cn_image_0000002838551717.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=F00DBF80C609235C92FCC99B68E94196787EC22AAE4B3E9E998285079CCEDC6C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/I6GV7QqQQ-G5MaYAaFwPqA/en-us_image_0000003600082005.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=C110D55D678928294A8B6E91F34D81CCD028F5E2E47050D624FFCC4C5CF05951)
 * 正例2
 
   权限：相机
@@ -132,11 +132,11 @@ content_hash: sha256:91f654336a60d0c75a0b10c9e242919c4d3f14da78ecbdd565e8244bae3
 2. 本次使用允许：点击后将会对应用授予临时的权限，详情请参考[向用户申请单次授权](../harmonyos-guides/one-time-authorization.md)，若临时权限被取消，再次调用requestPermissionsFromUser()方法将会拉起该权限设置弹框；
 3. 不允许：点击后应用无法获取该权限，且再次调用requestPermissionsFromUser()方法无法拉起该权限设置弹框。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/IJuY1Ff8QV66lTofIGi4_Q/zh-cn_image_0000002838551717.png?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE079A8A194A06BD9710E801FFA0E2F94B127778BFB70F9AA1E6EDE1F10F0C9C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/MIW4mtcJSmOwtwak8MG-MQ/en-us_image_0000003600082005.png?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=8922DEA7F83565EBF25837AB527A5C237D0E86AB3DF5D7B4CE0E609980B01AEA)
 
 具体流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/VRECUspmT8eSRZYrD07QnA/zh-cn_image_0000002838671733.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=D20DE09EF20010F24CF9D441E9CBC6245770006C018167FCBFC43B0A8032FBE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/BCyUVaQbRLmFuxWLRkV-FA/en-us_image_0000003600141952.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=27D03D5B6AEF461A66AFBA40308AACC1E235CCBE6ABA9EDE0A5AFF23E691ACA2)
 
 **示例代码**
 
@@ -242,7 +242,7 @@ private openPermissionsSetting(): void {
 
 用户可以在系统设置中，打开超级隐私模式或者关闭相机、麦克风、位置的全局开关，此时，即使应用已经被授权相关权限，也不能完成访问目标的操作。应用需要检测到这种状态，并通过适当的方式（如拉起全局开关的弹窗或一段描述性文字引导用户开启全局开关等）来提醒用户并辅助开启对应的全局开关。所以需要在调用接口前判断全局开关是否被关闭，如果全局开关被关闭，则需要调用[requestGlobalSwitch()](../harmonyos-references/js-apis-abilityaccessctrl.md#requestglobalswitch12)方法来打开它，之后才能继续调用所需的接口，具体流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/NuhbaC5ORMOWllxUIOpJDg/zh-cn_image_0000002810551794.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233531Z&HW-CC-Expire=31536000000&HW-CC-Sign=267587AB7F64D04BEC1CE6C71F98F5AEFEC958FC1FFBC634E691509BDF87B768)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/KXuMjoe7T2yQPeJ2ULp6ew/en-us_image_0000003600201494.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025653Z&HW-CC-Expire=31536000000&HW-CC-Sign=628551C7B305347FA50650A09397BFED06A9E7FDBA6A22A7CAC20814607F6932)
 
 以下为判断各全局开关是否打开的方法：
 

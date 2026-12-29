@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue
 title: 社交通讯全场景协同
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 典型全场景协同开发案例 > 社交通讯全场景协同
 category: best-practices
-scraped_at: 2026-12-19T07:35:22+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:c281fdb6a4fd8278db68ea0d47bc369b28fbbedc653e97f2fddb5d35986efcf9
+scraped_at: 2026-12-29T10:56:47+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:ed571bd4df7fbb3c613749c7998aeea23cb2f71370cd02e37e968db27df6e90d
 ---
 
 ## 概述
@@ -66,7 +66,7 @@ content_hash: sha256:c281fdb6a4fd8278db68ea0d47bc369b28fbbedc653e97f2fddb5d35986
 2. 系统将自动唤醒远端设备上的相机、图库或扫描，进入相应的界面。
 3. 使用远端设备完成拍照或选择图片/视频并确认，远端拍摄状态信息实时回传到本端，并将数据插入到本端设备的应用中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/yRkSuq7CSgyBDzMRYIr0vA/zh-cn_image_0000002810427114.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=486C3EB4355B086F93E2A190E3284D5BD1C6ACAB1F468053E6B5018F7B4AB97B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/WRLRBoOBQrCBfIUxPh738Q/en-us_image_0000003600081982.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BDE3A79528D63ADD15761464F16471CD48309BD21F7D68631DE6D61DDC7AEF4)
 
 **关键技术**
 
@@ -180,7 +180,7 @@ content_hash: sha256:c281fdb6a4fd8278db68ea0d47bc369b28fbbedc653e97f2fddb5d35986
 2. 在此过程中，系统自动处理跨设备的数据传输，开发者无需介入。
 3. 当用户释放鼠标时，触发拖拽松手事件，远端应用处理接收到的拖拽数据，并将其写入远端编辑页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/dmNbh0O0QO6td6lQPKHq_w/zh-cn_image_0000002838587027.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E3E193BFE4BF82081D21A114EED462303A533145685656C632CF0C5E47A8623)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/kKWZqrz_QxOVcT10ioxhmw/en-us_image_0000003600141929.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E76AF5C9C3ED9D2009325ACDA4FB73A27B088ADBD53E85A782C6F8E88B57A89)
 
 **关键技术**
 
@@ -304,7 +304,7 @@ content_hash: sha256:c281fdb6a4fd8278db68ea0d47bc369b28fbbedc653e97f2fddb5d35986
 2. 系统剪贴板服务处理数据并完成同步，此过程开发者不感知。
 3. 用户在远端读取系统剪贴板内容，粘贴来自本端的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/1mnDYn6JSOiyJs4fZ3gKuQ/zh-cn_image_0000002810587108.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=F29D00F6326A53115AB36A1DDE42ED2ED70985FE31C344A385AAE03AAA9E311D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/08MGsH50Rk-ndlXVilWh1g/en-us_image_0000003600201471.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4A29D607F6B7DA5E8090269F0BBCD10AC4536727D775C2429DBCC3662E30A58)
 
 **关键技术**
 
@@ -395,7 +395,7 @@ content_hash: sha256:c281fdb6a4fd8278db68ea0d47bc369b28fbbedc653e97f2fddb5d35986
 2. 用户点击远端设备Dock栏图标后，本端设备发起接续，数据进行传输。
 3. 远端设备接收接续数据并显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/SdyMbscuRP6YyJef18dx8w/zh-cn_image_0000002838707043.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEF091D87C67BE908A79B27B128EC552339656C580FA32EC61D4FE222D6192C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Y_TksdP0TS-yuojNfLcPmw/en-us_image_0000003600081983.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F1C80EC23F1895D3D6C590E0EC46928B961D1259F6FF3425A2AA4BFBCE0CDF2)
 
 场景核心在于应用接续的过程中如何传递数据。对于文字信息可使用分布式数据对象保存，对于图片/视频可以拷贝到分布式文件目录下，使用分布式数据资产作为分布式数据对象的根属性保存。
 
@@ -684,7 +684,7 @@ content_hash: sha256:c281fdb6a4fd8278db68ea0d47bc369b28fbbedc653e97f2fddb5d35986
 2. 基于图库的碰一碰分享功能，手机顶端轻触电脑屏幕拉起碰一碰分享界面后分享图片。
 3. 电脑端接收到分享的图片后，插入到应用页面中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/JrK6oi4jTSS_vhfj6-MXvg/zh-cn_image_0000002810427116.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDEE77991D0D63493F35A3A1A134F5903C0EC659AAA261EC9FCFECBB35C33846)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/QMXrS9vnQyKejrHwyLSFXg/en-us_image_0000003600141930.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=31C0FF9018F0B5932AE018FFB7C7E1AD16FCF454DA0B6DD47ACF5C7F793DFFF3)
 
 具体流程可参考：手机与电脑碰一碰分享概述中[业务流程](../harmonyos-guides/knock-share-pc-phones-overview.md#业务流程)章节的“电脑设备作为数据接收端”部分。
 
@@ -868,7 +868,7 @@ content_hash: sha256:c281fdb6a4fd8278db68ea0d47bc369b28fbbedc653e97f2fddb5d35986
 2. 将本端设备与远端设备进行碰一碰操作。本端设备触发碰一碰分享面板，上滑分享。
 3. 远端设备弹出接收面板，点击接收可以直达应用分享页面。若点击拒绝，则本端设备上会显示分享被拒绝的提示弹框。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/kpy0fqEdSwWYNdni_ObJvw/zh-cn_image_0000002838587029.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ECBF87EE463FB75F3DBC49B989D0F95C900AFC77D5632065415BCD51556FC29)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/_OZNX7E6TjGU0ExOkuwaWA/en-us_image_0000003600201472.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA0201EA9559189928A283993846678C99B01F4DAAAB4D674AC81E4630AFBF6B)
 
 **关键技术**
 
@@ -876,7 +876,7 @@ content_hash: sha256:c281fdb6a4fd8278db68ea0d47bc369b28fbbedc653e97f2fddb5d35986
 
 ### 实现方案
 
-1. 配置App Linking服务。为了通过碰一碰分享实现直达应用的功能，应用需集成App Linking，以确保端到端体验的完整性。具体配置方式可参考[配置App Linking服务](../doccenter-advanced-features/bpta-application-knock-video-share.md#section97421941152319)章节。
+1. 配置App Linking服务。为了通过碰一碰分享实现直达应用的功能，应用需集成App Linking，以确保端到端体验的完整性。具体配置方式可参考[配置App Linking服务](../doccenter-advanced-features/bpta-application-knock-video-share.md#配置app-linking服务)章节。
 
 ```json5
 {
@@ -1113,11 +1113,11 @@ export function getValueFromWant(want: Want, key: string): string {
 2. 在本端设备执行隔空传送“抓”手势后，在远端设备执行隔空传送“放”手势。
 3. 远端设备识别成功后，可以直达应用分享页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/SBLDrHn3Q5qtDuCoqDQsCQ/zh-cn_image_0000002810587110.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233522Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D09E33CF7BF37A2C2FA9C1D01FEC6BE7007A00CB90C57164A7F3B7B8DEE05DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/IxGfzkCrRKuOEnkzFN7j4w/en-us_image_0000003600081984.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=710BE1F9D5F0A37CD0B8AFF5AC12397B460C30EC4466FA1EA866FD4146711ED1)
 
 **关键技术**
 
-隔空传送基于分享服务，应用通过监听harmonyShare.on('gesturesShare')事件，支持用户通过简单的“一抓一放”手势实现跨端分享。详情可参考[关键技术](../doccenter-advanced-features/bpta-application-gesture-share.md#section1065412435817)。
+隔空传送基于分享服务，应用通过监听harmonyShare.on('gesturesShare')事件，支持用户通过简单的“一抓一放”手势实现跨端分享。详情可参考[隔空传送快速分享](../doccenter-advanced-features/bpta-application-gesture-share.md#section1065412435817)。
 
 ### 实现方案
 

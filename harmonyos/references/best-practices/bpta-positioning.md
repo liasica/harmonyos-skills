@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-positionin
 title: 位置定位
 breadcrumb: 最佳实践 > 应用服务 > 位置定位
 category: best-practices
-scraped_at: 2026-12-19T07:35:26+08:00
-doc_updated_at: 2026-11-24
-content_hash: sha256:286dcb581192d0ece925be3d8acf031ab997f7b94007d1b2dc38b95990627366
+scraped_at: 2026-12-29T10:56:49+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:bbd924dd21e55698075a4150340ca307a945d1e0944ef3c4b11b28ff11e4be1d
 ---
 
 ## 概述
@@ -21,23 +21,24 @@ content_hash: sha256:286dcb581192d0ece925be3d8acf031ab997f7b94007d1b2dc38b959906
 
 利用系统的位置定位能力，可以在多种开发场景中获得实时准确的位置信息。本文将介绍如下四种常见的定位场景，并给出其具体实现方案，帮助开发者更好地掌握位置定位的基本原理和开发流程。
 
-* [当前位置定位](bpta-positioning.md#section15711161035812)：获取设备的当前位置信息。开发者可以根据实际需求将其应用于多种业务场景，如外卖定位、打车定位等。
-* [实时位置定位](bpta-positioning.md#section189692202585)：持续获取设备的实时位置信息。开发者可以将此能力应用于需要实时定位的场景，如步行导航、驾车出行等。
-* [应用后台定位](bpta-positioning.md#section32954110416)：将应用切换到后台仍然可以持续获取位置信息。该能力可以用于实现后台应用实时记录运动轨迹等业务场景。
-* [历史定位获取](bpta-positioning.md#section1920418138118)：获取系统缓存的最新位置，即最近一次的历史定位信息。该能力可以用于在设备网络信号较弱或对系统功耗比较敏感的场景下获取位置信息。
+* [当前位置定位](bpta-positioning.md#当前位置定位)：获取设备的当前位置信息。开发者可以根据实际需求将其应用于多种业务场景，如外卖定位、打车定位等。
+* [实时位置定位](bpta-positioning.md#实时位置定位)：持续获取设备的实时位置信息。开发者可以将此能力应用于需要实时定位的场景，如步行导航、驾车出行等。
+* [应用后台定位](bpta-positioning.md#应用后台定位)：将应用切换到后台仍然可以持续获取位置信息。该能力可以用于实现后台应用实时记录运动轨迹等业务场景。
+* [历史定位获取](bpta-positioning.md#历史定位获取)：获取系统缓存的最新位置，即最近一次的历史定位信息。该能力可以用于在设备网络信号较弱或对系统功耗比较敏感的场景下获取位置信息。
 
 ## 当前位置定位
 
-开发者可以根据实际业务诉求，设置相应的定位策略获取设备的当前位置信息，不同定位策略对应[表1 定位方式介绍](bpta-positioning.md#table1916823418349)中不同的定位方式。
+开发者可以根据实际业务诉求，设置相应的定位策略获取设备的当前位置信息，不同定位策略对应表1 定位方式介绍中不同的定位方式。
 
 **实现原理**
 
-位置服务提供[geoLocationManager.getCurrentLocation](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagergetcurrentlocation-2)接口来获取当前位置信息，该接口需要用户设置关键参数——定位请求信息。定位请求信息包含定位方式优先级、单次定位超时时间等，分为[CurrentLocationRequest](../harmonyos-references/js-apis-geolocationmanager.md#currentlocationrequest)和[SingleLocationRequest](../harmonyos-references/js-apis-geolocationmanager.md#singlelocationrequest12)两种类型。两种类型对应的定位优先级分别为[LocationRequestPriority](../harmonyos-references/js-apis-geolocationmanager.md#locationrequestpriority)和[LocatingPriority](../harmonyos-references/js-apis-geolocationmanager.md#locatingpriority12)。
+位置服务提供[geoLocationManager.getCurrentLocation()](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagergetcurrentlocation-2)接口来获取当前位置信息，该接口需要用户设置关键参数——定位请求信息。定位请求信息包含定位方式优先级、单次定位超时时间等，分为[CurrentLocationRequest()](../harmonyos-references/js-apis-geolocationmanager.md#currentlocationrequest)和[SingleLocationRequest()](../harmonyos-references/js-apis-geolocationmanager.md#singlelocationrequest12)两种类型。两种类型对应的定位优先级分别为[LocationRequestPriority()](../harmonyos-references/js-apis-geolocationmanager.md#locationrequestpriority)和[LocatingPriority()](../harmonyos-references/js-apis-geolocationmanager.md#locatingpriority12)。
 
 **开发步骤**
 
 1. 申请定位权限，具体内容可参考[申请位置权限开发指导](../harmonyos-guides/location-permission-guidelines.md)或[应用权限申请](bpta-permission-application.md)。
-2. 实例化位置信息请求对象，确认当前定位策略。以实例化SingleLocationRequest对象为例，将其定位方式优先级设置为快速获取位置优先，定位超时时间设置为10秒，具体代码如下：
+
+   实例化位置信息请求对象，确认当前定位策略。以实例化SingleLocationRequest对象为例，将其定位方式优先级设置为快速获取位置优先，定位超时时间设置为10秒，具体代码如下：
 
    ```typescript
    let request: geoLocationManager.SingleLocationRequest = {
@@ -45,7 +46,7 @@ content_hash: sha256:286dcb581192d0ece925be3d8acf031ab997f7b94007d1b2dc38b959906
      locatingTimeoutMs: 10000
    };
    ```
-3. 根据定位策略，调用getCurrentLocation()接口获取当前位置信息。
+2. 根据定位策略，调用getCurrentLocation()接口获取当前位置信息。
 
    ```typescript
    geoLocationManager.getCurrentLocation(request).then((location: geoLocationManager.Location) => {
@@ -55,7 +56,7 @@ content_hash: sha256:286dcb581192d0ece925be3d8acf031ab997f7b94007d1b2dc38b959906
      // ...
    });
    ```
-4. 调用[geoLocationManager.getAddressesFromLocation](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagergetaddressesfromlocation)接口进行逆地理编码转化，将位置坐标信息转换为对应的地理位置描述。
+3. 调用[geoLocationManager.getAddressesFromLocation()](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagergetaddressesfromlocation)接口进行逆地理编码转化，将位置坐标信息转换为对应的地理位置描述。
 
    ```typescript
    geoLocationManager.getAddressesFromLocation(reverseGeocodeRequest, async (err, data) => {
@@ -68,23 +69,25 @@ content_hash: sha256:286dcb581192d0ece925be3d8acf031ab997f7b94007d1b2dc38b959906
      }
    });
    ```
-5. 运行效果如下图所示
+4. 运行效果如下图所示：
 
-   **图1** 获取当前位置信息效果展示  
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/ipUNlCVJRB6gy0bUdMU8XQ/zh-cn_image_0000002838551933.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=17831B352B35191D39D67D3AA4CDA77FB361E384DC1A498765305C518672F64E "单击放大")
+   **图1** 获取当前位置信息效果展示
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/6JPquHCXSuezPjkZGdUx_A/en-us_image_0000003600200007.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=F26CB29273F9BCD8BFBFCFE6431F2C6B8921D0C1F1A5FAD9672416A6ECBE7A0D)
 
 ## 实时位置定位
 
-开发者可以根据实际用户活动场景（[UserActivityScenario](../doccenter-references/api/js-apis-geolocationmanager.md#useractivityscenario12)）或功耗场景（[PowerConsumptionScenario](../doccenter-references/api/js-apis-geolocationmanager.md#powerconsumptionscenario12)），设置相应的定位策略持续获取设备的位置信息，不同定位策略对应[表1 定位方式介绍](bpta-positioning.md#table1916823418349)中不同的定位方式。
+开发者可以根据实际用户活动场景（[UserActivityScenario()](../harmonyos-references/js-apis-geolocationmanager.md#useractivityscenario12)）或功耗场景（[PowerConsumptionScenario()](../harmonyos-references/js-apis-geolocationmanager.md#powerconsumptionscenario12)），设置相应的定位策略持续获取设备的位置信息，不同定位策略对应表1 定位方式介绍中不同的定位方式。
 
 **实现原理**
 
-位置服务通过[geoLocationManager.on('locationChange')](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanageronlocationchange)接口订阅位置变化情况，实现持续获取设备位置信息的场景诉求。该订阅服务需要申请定位请求信息[LocationRequest](../harmonyos-references/js-apis-geolocationmanager.md#locationrequest)或者[ContinuousLocationRequest](../harmonyos-references/js-apis-geolocationmanager.md#continuouslocationrequest12)，并在请求信息中设置定位场景类型和位置信息上报时间间隔。
+位置服务通过[geoLocationManager.on('locationChange')](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanageronlocationchange)接口订阅位置变化情况，实现持续获取设备位置信息的场景诉求。该订阅服务需要申请定位请求信息[LocationRequest()](../harmonyos-references/js-apis-geolocationmanager.md#locationrequest)或者[ContinuousLocationRequest()](../harmonyos-references/js-apis-geolocationmanager.md#continuouslocationrequest12)，并在请求信息中设置定位场景类型和位置信息上报时间间隔。
 
 **开发步骤**
 
 1. 申请定位权限，具体内容可参考[申请位置权限开发指导](../harmonyos-guides/location-permission-guidelines.md)或[应用权限申请](bpta-permission-application.md)。
-2. 实例化位置信息请求对象，确认持续定位策略。以实例化ContinuousLocationRequest为例，将定位场景类型设置为导航场景，位置信息上报时间间隔设置为1秒，具体代码如下：
+
+   实例化位置信息请求对象，确认持续定位策略。以实例化ContinuousLocationRequest为例，将定位场景类型设置为导航场景，位置信息上报时间间隔设置为1秒，具体代码如下：
 
    ```typescript
    let request: geoLocationManager.ContinuousLocationRequest = {
@@ -92,12 +95,12 @@ content_hash: sha256:286dcb581192d0ece925be3d8acf031ab997f7b94007d1b2dc38b959906
      locationScenario: 0x401
    };
    ```
-3. 根据定位策略，调用on('locationChange')开启位置变化订阅，并发起定位请求，持续获取当前位置信息。
+2. 根据定位策略，调用on('locationChange')开启位置变化订阅，并发起定位请求，持续获取当前位置信息。
 
    ```typescript
    geoLocationManager.on('locationChange', request, this.locationChange);
    ```
-4. 在on('locationChange')的回调函数中，调用[geoLocationManager.getAddressesFromLocation](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagergetaddressesfromlocation)接口进行逆地理编码转化，将坐标信息转换为对应的地理位置描述。
+3. 在on('locationChange')的回调函数中，调用[geoLocationManager.getAddressesFromLocation()](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagergetaddressesfromlocation)接口进行逆地理编码转化，将坐标信息转换为对应的地理位置描述。
 
    ```typescript
    geoLocationManager.getAddressesFromLocation(reverseGeocodeRequest, async (err, data) => {
@@ -110,7 +113,7 @@ content_hash: sha256:286dcb581192d0ece925be3d8acf031ab997f7b94007d1b2dc38b959906
      }
    });
    ```
-5. 在不需要获取位置信息时，及时关闭位置变化订阅，并删除对应的定位请求，减少设备功耗。
+4. 在不需要获取位置信息时，及时关闭位置变化订阅，并删除对应的定位请求，减少设备功耗。
 
    ```typescript
    try {
@@ -119,12 +122,13 @@ content_hash: sha256:286dcb581192d0ece925be3d8acf031ab997f7b94007d1b2dc38b959906
      hilog.error(0x0000, TAG, `offLocationChange failed, code: ${err.code}, message: ${err.message}`);
    }
    ```
-6. 运行效果如下图所示
+5. 运行效果如下图所示：
 
-   **图2** 持续获取实时位置信息效果展示  
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/i1Bv14N3Sqqd5-6A1fqKyA/zh-cn_image_0000002838671957.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=63AB1447C304646E23809F00C2C0F1CF9046CAD2E4602E62A5C812C55C928F3F "单击放大")
+   **图2** 持续获取实时位置信息效果展示
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/0nbvfBWURhWxqMIXmbdd3w/zh-cn_image_0000002810552016.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AB55EC6FFF8F6E8D17616E73847773BA1C1EDD0408BA154087154BC21278193)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/yJ2iKsUaQOWKPCQGAJ69VQ/en-us_image_0000003600081519.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=42291723154B75185707212589416FA92488337738C57BAD3CD28E64A41DCE00)
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/DtcwfpSTTSSXTZZeKN_sbw/en-us_image_0000003600141466.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=176EE5A79897F9C36E03B5540183F971BCE5F1B3D726B72C9375FE85BF851AF4)
 
 ## 应用后台定位
 
@@ -137,11 +141,12 @@ content_hash: sha256:286dcb581192d0ece925be3d8acf031ab997f7b94007d1b2dc38b959906
 **开发步骤**
 
 1. 申请后台定位权限，具体内容可参考[申请位置权限开发指导](../harmonyos-guides/location-permission-guidelines.md)或[应用权限申请](bpta-permission-application.md)。
-2. 在模块的[module.json5配置文件](../harmonyos-guides/module-configuration-file.md)中，申请长时任务权限，并将长时任务模式设置为定位导航类型。
+
+   在模块的[module.json5配置文件](../doccenter-getting-started/module-configuration-file.md)中，申请长时任务权限，并将长时任务模式设置为定位导航类型。
 
    申请长时任务权限
 
-   ```json
+   ```json5
    {
      "name": "ohos.permission.KEEP_BACKGROUND_RUNNING",
      "reason": "$string:running_background",
@@ -156,7 +161,7 @@ content_hash: sha256:286dcb581192d0ece925be3d8acf031ab997f7b94007d1b2dc38b959906
 
    设置长时任务模式为定位导航类型
 
-   ```json
+   ```json5
    "abilities": [
      {
        // ...
@@ -167,11 +172,11 @@ content_hash: sha256:286dcb581192d0ece925be3d8acf031ab997f7b94007d1b2dc38b959906
      }
    ],
    ```
-3. 开启任务模式为定位导航类型的长时任务，在其回调接口中开启位置变化订阅，并发起定位请求，在应用后台持续获取当前位置信息。
+2. 开启任务模式为定位导航类型的长时任务，在其回调接口中开启位置变化订阅，并发起定位请求，在应用后台持续获取当前位置信息。
 
    开启长时任务
 
-   ```screen
+   ```typescript
    startContinuousTask(): void {
      let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
      if (!context) {
@@ -220,7 +225,7 @@ content_hash: sha256:286dcb581192d0ece925be3d8acf031ab997f7b94007d1b2dc38b959906
      }
    }
    ```
-4. 在位置变化的回调中，调用[getAddressesFromLocation()](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagergetaddressesfromlocation)接口进行逆地理编码转化，将坐标信息转换为对应的地理位置描述。
+3. 在位置变化的回调中，调用[geoLocationManager.getAddressesFromLocation()](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagergetaddressesfromlocation)接口进行逆地理编码转化，将坐标信息转换为对应的地理位置描述。
 
    ```typescript
    geoLocationManager.getAddressesFromLocation(reverseGeocodeRequest, async (err, data) => {
@@ -233,7 +238,7 @@ content_hash: sha256:286dcb581192d0ece925be3d8acf031ab997f7b94007d1b2dc38b959906
      }
    });
    ```
-5. 当不需要在应用后台获取位置信息时，及时关闭长时任务和位置变化订阅，并删除对应的定位请求，减少设备功耗。
+4. 当不需要在应用后台获取位置信息时，及时关闭长时任务和位置变化订阅，并删除对应的定位请求，减少设备功耗。
 
    关闭长时任务
 
@@ -265,12 +270,13 @@ content_hash: sha256:286dcb581192d0ece925be3d8acf031ab997f7b94007d1b2dc38b959906
      }
    }
    ```
-6. 运行效果如下图所示
+5. 运行效果如下图所示：
 
-**图3** 在应用后台持续获取位置信息效果展示  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/uNXbQmP8SgOm7Ya5IBgKIA/zh-cn_image_0000002810392010.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=14A86F83AA5781231291CBA8773606756447D7F2868CADD0F81886B2F00FFD2B "单击放大")
+   **图3** 在应用后台持续获取位置信息效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/tKaW_eXQQi-rY8aTo2L1LQ/zh-cn_image_0000002838551943.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=A387EC9325F06BCB26FFADC38DF3F7C39F47907C9EE7AB8F1E9E9656042FEFC6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/9_WO40j-Qk6zCcelLVbIBw/en-us_image_0000003600200008.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C2AA1C3262392155BE527B1003E966659CA63FEE1A0B7301ABCBBADB8C6A682)
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/eHB3YKdfQbihvrAZ3u_mDA/en-us_image_0000003600081520.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=E865CEEF3DF11D247DACAA0C2ADC516A72C18B259B34D77C3126960415C64009)
 
 ## 历史定位获取
 
@@ -278,14 +284,15 @@ content_hash: sha256:286dcb581192d0ece925be3d8acf031ab997f7b94007d1b2dc38b959906
 
 **实现原理**
 
-位置服务通过[geoLocationManager.getLastLocation](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagergetlastlocation)接口来获取系统缓存的最新位置信息。该接口参数列表为空，返回值为[Location](../harmonyos-references/js-apis-geolocationmanager.md#location)位置信息。
+位置服务通过[geoLocationManager.getLastLocation()](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagergetlastlocation)接口来获取系统缓存的最新位置信息。该接口参数列表为空，返回值为[Location](../harmonyos-references/js-apis-geolocationmanager.md#location)位置信息。
 
 **开发步骤**
 
 1. 申请定位权限，具体内容可参考[申请位置权限开发指导](../harmonyos-guides/location-permission-guidelines.md)或[应用权限申请](bpta-permission-application.md)。
-2. 调用getLastLocation()接口获取系统缓存的最新位置信息。
 
-   ```screen
+   调用getLastLocation()接口获取系统缓存的最新位置信息。
+
+   ```typescript
    try {
      let location = geoLocationManager.getLastLocation();
      // ...
@@ -294,7 +301,7 @@ content_hash: sha256:286dcb581192d0ece925be3d8acf031ab997f7b94007d1b2dc38b959906
      this.locationFailedAlert(err.code);
    }
    ```
-3. 调用[geoLocationManager.getAddressesFromLocation](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagergetaddressesfromlocation)接口进行逆地理编码转化，将坐标信息转换为对应的地理位置描述。
+2. 调用[geoLocationManager.getAddressesFromLocation()](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagergetaddressesfromlocation)接口进行逆地理编码转化，将坐标信息转换为对应的地理位置描述。
 
    ```typescript
    geoLocationManager.getAddressesFromLocation(reverseGeocodeRequest, async (err, data) => {
@@ -307,10 +314,11 @@ content_hash: sha256:286dcb581192d0ece925be3d8acf031ab997f7b94007d1b2dc38b959906
      }
    });
    ```
-4. 运行效果如下图所示
+3. 运行效果如下图所示：
 
-   **图4** 获取缓存位置信息效果展示  
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/9_L4VluYQQyoGLvEB_K4kw/zh-cn_image_0000002810552018.png?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF97DE97310E5491399417A56CAF89F31641D8854C048F785DD25EE1797FBB37 "单击放大")
+   **图4** 获取缓存位置信息效果展示
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/w1kGMz8mSWeIXCevkl0JaQ/en-us_image_0000003600141467.png?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=82C6AC9B0923EB4F2255CD28A5111F62E36E1D35C6914B843829053E7FE78153)
 
 ## 常见问题
 
@@ -347,19 +355,19 @@ content_hash: sha256:286dcb581192d0ece925be3d8acf031ab997f7b94007d1b2dc38b959906
 **解决措施**
 
 * 打开系统位置开关。
-* 检查设备是否联网、是否插入SIM卡、WiFi开关是否开启等。
+* 检查设备是否联网、是否插入SIM卡、WLAN开关是否开启等。
 * 移动至开阔地带再发起定位。
-* 在系统无缓存位置的情况下，使用[geoLocationManager.getCurrentLocation](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagergetcurrentlocation-2)接口获取当前位置信息。
+* 在系统无缓存位置的情况下，使用[geoLocationManager.getCurrentLocation()](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagergetcurrentlocation-2)接口获取当前位置信息。
 
 ### 系统缓存位置信息不准确
 
 **问题现象**
 
-使用[geoLocationManager.getCurrentLocation](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagergetcurrentlocation-2)接口获取当前定位信息后，再使用[geoLocationManager.getLastLocation](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagergetlastlocation)接口获取缓存定位信息，两次获取的定位信息不一致。
+使用[geoLocationManager.getCurrentLocation()](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagergetcurrentlocation-2)接口获取当前定位信息后，再使用[geoLocationManager.getLastLocation()](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagergetlastlocation)接口获取缓存定位信息，两次获取的定位信息不一致。
 
 **可能原因**
 
-所有应用公用系统中的同一份缓存定位信息，有可能在两次接口调用之间有其他应用发起定位，刷新了系统中的缓存定位信息。
+所有应用共用系统中的同一份缓存定位信息，有可能在两次接口调用之间有其他应用发起定位，刷新了系统中的缓存定位信息。
 
 **解决措施**
 

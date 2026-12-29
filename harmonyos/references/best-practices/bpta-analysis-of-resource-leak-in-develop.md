@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-analysis-of-resource-leak-in-develop
-title: 资源泄漏类问题分析
-breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 资源泄漏类问题分析
+title: 资源泄漏问题分析
+breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 资源泄漏问题分析
 category: best-practices
-scraped_at: 2026-10-16T07:06:52+08:00
-doc_updated_at: 2026-10-15
+scraped_at: 2026-12-29T10:56:59+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:3d70de98c1f7444c85cf88d83dda2944259bafb7ca39d5ce6d13fa6f83763150
 ---
 

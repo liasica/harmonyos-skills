@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 文件句柄非法关闭故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 地址越界故障模式说明 > 文件句柄非法关闭故障模式说明
 category: best-practices
-scraped_at: 2026-12-19T07:35:38+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:fc0b8c663c10f4d40f2daf95395f1e8fbf3b2781cf416a0c296e19f207ec47a5
+scraped_at: 2026-12-29T10:56:57+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:90b086608aa54fb6de9ede9485d9954698371b94303f94ff0e0583ac7ee44b39
 ---
 
 ## 根因描述
@@ -35,7 +35,7 @@ content_hash: sha256:fc0b8c663c10f4d40f2daf95395f1e8fbf3b2781cf416a0c296e19f207e
    在多线程场景下，fdsan日志中的owner信息不一定对应fd最初的属主。例如线程A关闭fd后，系统可能立即将相同的fd编号分配给线程B，并绑定新的owner tag。此时线程A再次错误关闭该fd时，fdsan日志中显示的actual owner可能已经是线程B的owner tag。
 
    因此，不能仅根据日志中的owner信息直接判断责任方，还需要结合fd生命周期、调用栈以及其他模块对该fd的使用情况综合分析。
-2. **代码分析** ：通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用），结合调用栈文件和地址偏移，定位到具体业务代码行。根据代码上下文，分析其中存在的逻辑问题，找到异常使用或者释放fd的原因，必要时沿栈帧多分析几层。
+2. **代码分析**：通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用），结合调用栈文件和地址偏移，定位到具体业务代码行。根据代码上下文，分析其中存在的逻辑问题，找到异常使用或者释放fd的原因，必要时沿栈帧多分析几层。
 3. **更多日志**：结合崩溃日志文件中的其他信息还原故障现场。同时参考hilog（HarmonyOS 日志系统，用于采集系统及应用运行日志）和kmsg（kernel message，内核消息日志，用于记录内核侧运行信息）等日志，进行综合定位。
 
 ## 关键字
@@ -48,7 +48,7 @@ content_hash: sha256:fc0b8c663c10f4d40f2daf95395f1e8fbf3b2781cf416a0c296e19f207e
 
 ## 案例分析
 
-以下案例均未额外设置 fdsan\_error\_level，使用默认的FDSAN\_ERROR\_LEVEL\_WARN\_ALWAYS模式。该模式仅生成fdsan告警日志，不会触发应用崩溃。
+以下案例均未额外设置fdsan\_error\_level，使用默认的FDSAN\_ERROR\_LEVEL\_WARN\_ALWAYS模式。该模式仅生成fdsan告警日志，不会触发应用崩溃。
 
 如需在检测到异常时触发崩溃，可参考[fdsan使用指导](../harmonyos-guides/fdsan.md)，通过fdsan\_set\_error\_level()接口将fdsan\_error\_level设置为FDSAN\_ERROR\_LEVEL\_FATAL。
 
@@ -96,7 +96,7 @@ content_hash: sha256:fc0b8c663c10f4d40f2daf95395f1e8fbf3b2781cf416a0c296e19f207e
 
    说明3：由于fd被double-close触发fdsan检测，代码如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/KU8zlpqET7uMxczkITaJyA/zh-cn_image_0000002838671151.png?HW-CC-KV=V1&HW-CC-Date=20261218T233538Z&HW-CC-Expire=31536000000&HW-CC-Sign=429600406487495521A6300DABD189235CF318F1CCA362D3AB1B9DA4F202C87C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/Gen58E6AQtmTKg-IBUFo3g/en-us_image_0000003600082267.png?HW-CC-KV=V1&HW-CC-Date=20261229T025657Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA851CC9D5B91788EB8DACF9178FE6C5EC5B1F993A4657C355087F2360914D76)
 
 **问题结论与总结**
 

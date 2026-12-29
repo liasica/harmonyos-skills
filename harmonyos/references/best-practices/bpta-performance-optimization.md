@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-performanc
 title: 性能优化
 breadcrumb: 最佳实践 > 性能 > 性能优化
 category: best-practices
-scraped_at: 2026-10-29T08:03:21+08:00
-doc_updated_at: 2026-10-28
+scraped_at: 2026-12-29T10:56:54+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:d74721300de48a1d11920f508649f7f9d12ab4dff355f151433ae6cab65e664f
 ---
 

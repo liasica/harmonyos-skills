@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-communica
 title: 多设备即时通讯界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备即时通讯界面
 category: best-practices
-scraped_at: 2026-12-19T07:35:28+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:a6af23c3fd79a7db95ce6c9f3749dc8cb9ba1024f138232fffa9cd12a584a2fb
+scraped_at: 2026-12-29T10:56:51+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:39d27360d580f7bed7c16433af310f8feb511d861e072c997ef295a041217fbf
 ---
 
 ## 概述
@@ -30,7 +30,7 @@ content_hash: sha256:a6af23c3fd79a7db95ce6c9f3749dc8cb9ba1024f138232fffa9cd12a58
 
 即时通讯应用的UX设计可参考社交通讯类多设备响应式设计指南的[社交通讯类](../design-guides/responsive-design-examples2-0000001793536901.md)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/FYJ-YLYCRM6wmwyBxNucqQ/zh-cn_image_0000002838771665.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=328AF2B79555B11FEEF4D643754EB0F91D29E40BF0D8DF04D7D3B3CA6D2AD491)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/KOWx8lE-RFCTudarbUcYvQ/en-us_image_0000003600141707.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=45F8C46CFCEB357024D0CFFDFD5624BC5EBD82C86167A4A2F7163E90AADBD759 "Click to enlarge")
 
 ## 工程管理
 
@@ -44,7 +44,7 @@ content_hash: sha256:a6af23c3fd79a7db95ce6c9f3749dc8cb9ba1024f138232fffa9cd12a58
 
 即时通讯应用根据推荐的分层架构按照products、features、common三个层级组织代码工程。每个层级的设计如下：
 
-* products层：即时通讯应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑设备的界面布局与其他设备差异较大，因此在products层单独创建名称为“pc”的HAP包作为电脑端的应用入口；而直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备上的界面布局整体相似，部分差异可以通过“一多”的[自适应布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)进行适配，因此在products层创建一个名称为“default”的HAP包作为这些设备的应用入口。
+* products层：即时通讯应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑设备的界面布局与其他设备差异较大，因此在products层单独创建名称为“pc”的HAP包作为电脑端的应用入口；而直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备上的界面布局整体相似，部分差异可以通过“一多”的[适应性布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)进行适配，因此在products层创建一个名称为“default”的HAP包作为这些设备的应用入口。
 * features层：即时通讯应用主要包含三个核心业务模块，分别是消息（message）、社交（social）和用户详情（user）。在features层为三个业务模块分别创建对应的HAR包，供products层按需引用。三个业务模块相对独立，互不依赖，便于后续维护与迭代。
 * common层：为实现代码复用、减少冗余，在common层集中存放公共常量、路由跳转工具以及窗口管理工具等需要被多个模块共用的基础能力，供其他模块统一调用。
 
@@ -134,11 +134,11 @@ content_hash: sha256:a6af23c3fd79a7db95ce6c9f3749dc8cb9ba1024f138232fffa9cd12a58
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 顶部标题栏 | 使用响应式组件[HdsNavDestination（导航子页面容器）](../harmonyos-references/ui-design-hdsnavdestination.md)设置[titleBar](../harmonyos-references/ui-design-hdsnavigation.md#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。 |
+| 1 | 顶部标题栏 | 使用响应式组件[HdsNavDestination（导航子页面容器）](../harmonyos-references/ui-design-hdsnavdestination.md)设置[titleBar](../harmonyos-references/ui-design-hdsnavigation.md#titlebar)属性实现。在不同的设备宽度下组件适应占满一屏。 |
 | 2 | 消息列表 | 使用响应式组件[List](../harmonyos-references/ts-container-list.md)实现。通过[响应式环境变量](../harmonyos-references/responsive-env-system-property.md)监听窗口尺寸布局断点（[WindowSizeLayoutBreakpointInfo](../harmonyos-references/js-apis-arkui-observer.md#windowsizelayoutbreakpointinfo22)）变化，动态调整列表边距。 |
 | 3 | 底部导航栏 | 使用响应式组件[HdsTabs（底部页签）](../harmonyos-references/ui-design-hdstabs.md)实现。通过[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性设置页签悬浮样式。 |
 | 4 | 消息详情 | 使用响应式组件[Scroll](../harmonyos-references/ts-container-scroll.md)实现。通过设置[layoutWeight](../harmonyos-references/ts-universal-attributes-size.md#layoutweight)属性，当设备高度小于内容高度时，可滑动查看消息信息。 |
-| 5 | 消息输入区域 | 使用沿水平方向布局容器组件[Row](../harmonyos-references/ts-container-row.md)嵌套媒体组件[image](../doccenter-atomic-service/components-image.md)实现。通过设置[layoutWeight](../harmonyos-references/ts-universal-attributes-size.md#layoutweight)属性，消息输入框在不同断点下自适应拉伸。 |
+| 5 | 消息输入区域 | 使用沿水平方向布局容器组件[Row](../harmonyos-references/ts-container-row.md)嵌套媒体组件[image](../doccenter-atomic-service/components-image.md)实现。通过设置[layoutWeight](../harmonyos-references/ts-universal-attributes-size.md#layoutweight)属性，消息输入框在不同断点下适应拉伸。 |
 
 ### 通讯录页
 
@@ -154,11 +154,11 @@ content_hash: sha256:a6af23c3fd79a7db95ce6c9f3749dc8cb9ba1024f138232fffa9cd12a58
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 顶部标题栏 | 使用响应式组件[HdsNavDestination（导航子页面容器）](../harmonyos-references/ui-design-hdsnavdestination.md)设置[titleBar](../harmonyos-references/ui-design-hdsnavigation.md#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。 |
-| 2 | 搜索栏 | 使用沿水平方向布局容器组件[Row](../harmonyos-references/ts-container-row.md)实现。通过设置[layoutWeight](../harmonyos-references/ts-universal-attributes-size.md#layoutweight)属性，搜索框在不同断点下自适应拉伸。通过监听断点变化，实现响应式排列。 |
+| 1 | 顶部标题栏 | 使用响应式组件[HdsNavDestination（导航子页面容器）](../harmonyos-references/ui-design-hdsnavdestination.md)设置[titleBar](../harmonyos-references/ui-design-hdsnavigation.md#titlebar)属性实现。在不同的设备宽度下组件适应占满一屏。 |
+| 2 | 搜索栏 | 使用沿水平方向布局容器组件[Row](../harmonyos-references/ts-container-row.md)实现。通过设置[layoutWeight](../harmonyos-references/ts-universal-attributes-size.md#layoutweight)属性，搜索框在不同断点下适应性拉伸。通过监听断点变化，实现响应式排列。 |
 | 3 | 通讯录列表 | 使用堆叠容器[Stack](../harmonyos-references/ts-container-stack.md)嵌套响应式组件[List](../harmonyos-references/ts-container-list.md)和[AlphabetIndexer](../harmonyos-references/ts-container-alphabet-indexer.md)实现。通过监听断点变化，动态调整列表边距。 |
 | 4 | 底部导航栏 | 使用响应式组件[HdsTabs（底部页签）](../harmonyos-references/ui-design-hdstabs.md)实现。通过[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性设置页签悬浮样式。 |
-| 5 | 联系人主页 | 使用响应式组件[Scroll](../harmonyos-references/ts-container-scroll.md)嵌套网格容器[Grid](../harmonyos-references/ts-container-grid.md)实现。通过Grid的[aspectRatio](../harmonyos-references/ts-universal-attributes-layout-constraints.md#aspectratio)约束和设置image组件[objectFit](../harmonyos-references/ts-basic-components-image.md#objectfit)，使得Grid保持3列并横向自适应一屏。 |
+| 5 | 联系人主页 | 使用响应式组件[Scroll](../harmonyos-references/ts-container-scroll.md)嵌套网格容器[Grid](../harmonyos-references/ts-container-grid.md)实现。通过Grid的[aspectRatio](../harmonyos-references/ts-universal-attributes-layout-constraints.md#aspectratio)约束和设置image组件[objectFit](../harmonyos-references/ts-basic-components-image.md#objectfit)，使得Grid保持3列并横向适应一屏。 |
 
 ### 朋友圈页
 
@@ -174,8 +174,8 @@ content_hash: sha256:a6af23c3fd79a7db95ce6c9f3749dc8cb9ba1024f138232fffa9cd12a58
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 顶部标题栏 | 使用响应式组件[HdsNavDestination](../harmonyos-references/ui-design-hdsnavdestination.md)设置[titleBar](../harmonyos-references/ui-design-hdsnavigation.md#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。 |
-| 2 | 朋友圈列表 | 使用响应式组件[List](../harmonyos-references/ts-container-list.md)嵌套网格容器[Grid](../harmonyos-references/ts-container-grid.md)实现。通过Grid的[aspectRatio](../harmonyos-references/ts-universal-attributes-layout-constraints.md#aspectratio)约束和设置image组件[objectFit](../harmonyos-references/ts-basic-components-image.md#objectfit)，使得Grid保持3列并横向自适应一屏。 |
+| 1 | 顶部标题栏 | 使用响应式组件[HdsNavDestination](../harmonyos-references/ui-design-hdsnavdestination.md)设置[titleBar](../harmonyos-references/ui-design-hdsnavigation.md#titlebar)属性实现。在不同的设备宽度下组件适应性占满一屏。 |
+| 2 | 朋友圈列表 | 使用响应式组件[List](../harmonyos-references/ts-container-list.md)嵌套网格容器[Grid](../harmonyos-references/ts-container-grid.md)实现。通过Grid的[aspectRatio](../harmonyos-references/ts-universal-attributes-layout-constraints.md#aspectratio)约束和设置image组件[objectFit](../harmonyos-references/ts-basic-components-image.md#objectfit)，使得Grid保持3列并横向适应一屏。 |
 | 3 | 底部导航栏 | 使用响应式组件[HdsTabs（底部页签）](../harmonyos-references/ui-design-hdstabs.md)实现。通过[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性设置页签悬浮样式。 |
 
 ## 电脑端页面
@@ -186,7 +186,7 @@ content_hash: sha256:a6af23c3fd79a7db95ce6c9f3749dc8cb9ba1024f138232fffa9cd12a58
 
 即时通讯应用消息页主要用于展示消息列表、消息详情，满足用户聊天需求。根据功能设计，将消息页相关内容划分为5个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/rwzqNSKqTsmUtnPmLAmLGg/zh-cn_image_0000002810651730.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FC2CF4AB7E76DE77CE42463A26A271EC472A2A9FA1565AC96AF95BD0DF2B90B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/U3UswoirQ3qZONc5qmYe2Q/en-us_image_0000003600201252.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5623F5F7A02FCB18C34DCEB22C0235E81639B2EADBD30545BB7B7E6B4FE841E)
 
 **界面开发**
 
@@ -204,7 +204,7 @@ content_hash: sha256:a6af23c3fd79a7db95ce6c9f3749dc8cb9ba1024f138232fffa9cd12a58
 
 即时通讯应用通讯录页主要用于展示通讯录列表、联系人主页，满足查看联系人需求。根据功能设计，将通讯录页相关内容划分为5个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/v9O-nvi4QleeuDWweYqUzA/zh-cn_image_0000002838651649.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=350B2369F04CB074E063CF4519545764E578DFE70D089AF7BFC18D8F144048E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/k6ur8-3QTuy8JrrSKfEQxg/en-us_image_0000003600081764.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=10286C697B48C9D67BF6A0E2C4BB83EAB4C88E72820261DEEB288F2788DEEFFC)
 
 **界面开发**
 
@@ -222,7 +222,7 @@ content_hash: sha256:a6af23c3fd79a7db95ce6c9f3749dc8cb9ba1024f138232fffa9cd12a58
 
 即时通讯应用朋友圈页主要用于展示朋友圈列表，满足查看朋友动态分享的需求。根据功能设计，将朋友圈页相关内容划分为3个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/3vEz_fgfRGqeJ48Mr2iTSg/zh-cn_image_0000002838771671.png?HW-CC-KV=V1&HW-CC-Date=20261218T233527Z&HW-CC-Expire=31536000000&HW-CC-Sign=A06E89BDFB0E4C1F129DAB906224019712A0F04E351132C29574FC67FD377396)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/__cY5uQTRFOfluqyVUJsew/en-us_image_0000003600141711.png?HW-CC-KV=V1&HW-CC-Date=20261229T025651Z&HW-CC-Expire=31536000000&HW-CC-Sign=B02DCA7CCC9349E4B879FC0275885CA08A6E6F636305ED3D46E91D7CBA8EDFA5)
 
 **界面开发**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: HiLog打印规范
 breadcrumb: 最佳实践 > 稳定性 > 稳定性优化 > 日志打印规范 > HiLog打印规范
 category: best-practices
-scraped_at: 2026-12-16T17:15:29+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:d9850dfa09a4ffe8c7fcd9dc741b9b90c0ada8758bd1035bea30974586cf067b
+scraped_at: 2026-12-29T10:57:00+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:56dfc9fdf4a652e25e62dce99070c5a9a77f8e9e361e4c043ac54eeaec54fc1f
 ---
 
 ## 简介
@@ -30,7 +30,7 @@ content_hash: sha256:d9850dfa09a4ffe8c7fcd9dc741b9b90c0ada8758bd1035bea30974586c
 
 说明：日志内容应该简明扼要地描述发生的事情，阅读日志的人可以通过日志直接知道表述的含义，尽量不要通过产生日志的代码才能知道；符合语法语义的日志打印也有利于后续日志分析工具对日志进行自动化解析。
 
-如：“1234”除了开发自己没人知道代表什么意义;“Error happened”哪里发生了什么错误，错误的原因值等都没有打印出来，这样不利于问题的定位分析。
+如：“1234”除了开发自己没人知道代表什么意义；“Error happened”哪里发生了什么错误，错误的原因值等都没有打印出来，这样不利于问题的定位分析。
 
 **【规则】** 日志中禁止打印隐私信息。
 

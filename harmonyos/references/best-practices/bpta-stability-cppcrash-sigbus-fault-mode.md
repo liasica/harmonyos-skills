@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: SIGBUS非法内存访问故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > CppCrash故障模式说明 > SIGBUS非法内存访问故障模式说明
 category: best-practices
-scraped_at: 2026-12-16T17:15:26+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:44501880db9b0c560f5646bab3e6d28b04f4195d1bedcbf9533c5486de0c7050
+scraped_at: 2026-12-29T10:56:57+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:c68d8cd502413cda611a70761638dd882a4ba7166c7613729d15a49feb53a0ec
 ---
 
 ## BUS\_ADRALN内存地址对齐错误
@@ -476,7 +476,7 @@ SIGBUS BUS\_OBJERR类型的Native崩溃，根本原因在于程序访问的内�
            munmap(addr, mapSize);
        });
 
-       // Thread B: simulate the log clearing thread and continuously truncates the file to tuncated size.
+       // Thread B: simulate the log clearing thread and continuously truncates the file to truncated size.
        std::thread cleaner([=] () {
            while (true) {
                int fd = open(fileName, O_RDWR);
@@ -601,7 +601,7 @@ int CorrectMmapUsage()
     }
     fileSize = st.st_size;
 
-    // The mapped area dose not exceed the file size.
+    // The mapped area does not exceed the file size.
     size_t mapSize = fileSize;
     void* mapped = mmap(nullptr, mapSize, PROT_READ | PROT_WRITE, MAP_SHARED, fd, 0);
     close(fd);

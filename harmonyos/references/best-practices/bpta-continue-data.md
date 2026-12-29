@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-d
 title: 应用接续数据迁移
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 跨端迁移 > 应用接续数据迁移
 category: best-practices
-scraped_at: 2026-12-19T07:35:21+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:cb55c42177edaf690086f35ea68ad4df9772d1224227d0d7dd689a034888b664
+scraped_at: 2026-12-29T10:56:46+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:de7c9b2f531cec9d02c0795694a1748e0cdd992031195f2d7ed91cbcd4e0aeec
 ---
 
 ## 概述
@@ -19,7 +19,7 @@ content_hash: sha256:cb55c42177edaf690086f35ea68ad4df9772d1224227d0d7dd689a03488
 
 ## 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/cbes6u4YQTSRGJqF6wDKrg/zh-cn_image_0000002810587096.png?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBB845CC719552FD5AD55B0D5C06AAF14FE6C03C8B05635D0E2D157A2F50072B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/qDprszbYQ6yCa6mg8C1Q8A/en-us_image_0000003600081945.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=35D02B298E8EF9FBB4F9EDB2451A86564185BECD4ACEA1E74F833BF89C6E8D3E)
 
 实现原理见[运作机制](bpta-continue-cast.md#运作机制)。
 
@@ -27,7 +27,7 @@ content_hash: sha256:cb55c42177edaf690086f35ea68ad4df9772d1224227d0d7dd689a03488
 
 接入应用接续需要[启用应用接续能力](bpta-continue-cast.md#启用应用接续能力)、[配置应用启动模式类型](bpta-continue-cast.md#配置应用启动模式类型)、[源端保存迁移数据](bpta-continue-cast.md#源端保存迁移数据)和[对端恢复数据](bpta-continue-cast.md#对端恢复数据)，具体开发流程见[应用接续概述](bpta-continue-cast.md)，本文只关注在不同场景下迁移数据方案的选择。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/jn_JoRhpRcqdcAw3c-0VDw/zh-cn_image_0000002838707031.png?HW-CC-KV=V1&HW-CC-Date=20261218T233520Z&HW-CC-Expire=31536000000&HW-CC-Sign=F71DCD0A7D07CE05CDDC8595E8034E0627A167636F58A370285C31B38CB0E067)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/RWxeSNkpQuiRUo882sFPWA/en-us_image_0000003600141892.png?HW-CC-KV=V1&HW-CC-Date=20261229T025645Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA4FAA5225409326D9D54AC5DC26AF909D2382C52AF848E6D38654F7D8A58BF5)
 
 ## 使用want.param数据迁移
 
@@ -246,7 +246,7 @@ content_hash: sha256:cb55c42177edaf690086f35ea68ad4df9772d1224227d0d7dd689a03488
   对于图片、文档等文件类数据，需要先将其转换为资产commonType.Asset类型，再封装到分布式数据对象中进行迁移。迁移实现方式与普通的分布式数据对象类似，下面仅针对差异部分进行说明。
 
   + 在源端，将需要迁移的文件资产保存到分布式数据对象DataObject中，执行流程如下：
-  1. 将文件资产拷贝到分布式文件目录下，相关接口与用法详见基础文件接口。
+  1. 将文件资产拷贝到分布式文件目录下。
 
      ```typescript
      async writeDistributedFile(buf: ArrayBuffer, displayName: string): Promise<void> {

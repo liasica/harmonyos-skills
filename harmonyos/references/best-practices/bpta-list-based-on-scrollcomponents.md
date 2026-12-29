@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-list-based
 title: 基于ScrollComponents实现长列表
 breadcrumb: 最佳实践 > 布局与弹窗 > 基于ScrollComponents实现长列表
 category: best-practices
-scraped_at: 2026-12-19T07:35:23+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:758e5b36ef04f25f337bda8d6f2972ed01e19fed93d85486aa4490c59cbe1f2a
+scraped_at: 2026-12-29T10:56:48+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:ad47372a319368a546cac93410f6b7cca669d29d964639b257957a2a6ce7d0d7
 ---
 
 ## 概述
@@ -20,10 +20,10 @@ ScrollComponents作为高性能滑动解决方案，主要解决组件复用问�
 * 默认支持懒加载
 * 支持组件复用，解决滑动丢帧，提升滑动性能
 * 支持复用池共享，满足跨页面跨父组件复用能力
-* 支持预创建，减少冷启首次滑动丢帧，提升滑动性能
+* 支持预创建，减少冷启动首次滑动丢帧，提升滑动性能
 * 支持预加载，滑动过程提前加载数据，提升浏览体验
 
-ScrollComponents三方库基于系统[NodeAdapter](../harmonyos-references/js-apis-arkui-framenode.md#nodeadapter12)、[BuilderNode](../harmonyos-references/js-apis-arkui-buildernode.md)、[FrameNode](../harmonyos-references/js-apis-arkui-framenode.md)、[@ohos.arkui.Prefetcher (内容预取)](../harmonyos-references/js-apis-arkui-prefetcher.md)、[Class (FrameCallback)](../harmonyos-references/arkts-apis-uicontext-framecallback.md)的能力，通过高效的组件复用、分帧预创建组件、动态内容预创建和懒加载等技术，实现了高性能的滑动效果。此外，它还基于FrameNode封装了系统List、WaterFlow、Grid组件，提供了一系列ViewManager，为开发者提供了多种系统滑动组件的能力，如列表项样式设置、首尾偏移量调整、滚动监听、边缘渐隐等，旨在简化开发流程的同时满足开发者的常规需求。
+ScrollComponents三方库基于系统[NodeAdapter](../harmonyos-references/js-apis-arkui-framenode.md#nodeadapter12)、[BuilderNode](../harmonyos-references/js-apis-arkui-buildernode.md)、[FrameNode](../harmonyos-references/js-apis-arkui-framenode.md)、[@ohos.arkui.Prefetcher（内容预取）](../harmonyos-references/js-apis-arkui-prefetcher.md)、[Class（FrameCallback）](../harmonyos-references/arkts-apis-uicontext-framecallback.md)的能力，通过高效的组件复用、分帧预创建组件、动态内容预创建和懒加载等技术，实现了高性能的滑动效果。此外，它还基于FrameNode封装了系统List、WaterFlow、Grid组件，提供了一系列ViewManager，为开发者提供了多种系统滑动组件的能力，如列表项样式设置、首尾偏移量调整、滚动监听、边缘渐隐等，旨在简化开发流程的同时满足开发者的常规需求。
 
 下文将通过长列表的跨页面复用、加速首屏渲染、无限滑动、下拉刷新、上拉加载等场景，详细介绍ScrollComponents库在长列表组件中的应用。
 
@@ -37,7 +37,7 @@ ScrollComponents三方库底层封装了NodeContainer+FrameNode，结合NodeAdap
 
 **图1** RecyclerView整体流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/BwYdN4LmRJGY2QkQnlQ1lw/zh-cn_image_0000002838705765.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6C7F3AF7C7E1B7E349141D3B973E7764194AC5063DC5484FCB7E187E3EAED0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/AdqqFScYTvWl41el_UdFkA/en-us_image_0000003600081449.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D89A852E91F0E2E57E7AEF15C7C13B943844B5DD7562882ED98E08FC24CD9AE)
 
 ### 开发流程
 
@@ -49,23 +49,6 @@ ScrollComponents三方库底层封装了NodeContainer+FrameNode，结合NodeAdap
 
    ```typescript
    import { ListManager, type NodeItem, RecyclerView } from '@hadss/scroll_components';
-
-   @Component
-   struct SameItemListPage {
-     myListManager: MyListManager = new MyListManager({
-       defaultNodeItem: 'EasyBlogItemContainer',
-       context: this.getUIContext()
-     });
-     // ...
-   }
-
-   class MyListManager extends ListManager {
-     public onWillCreateItem(_index: number, data: BlogData): NodeItem<Params> | null {
-       let node: NodeItem<Params> | null = this.dequeueReusableNodeByType('EasyBlogItemContainer');
-       node?.setData({ blogData: data });
-       return node;
-     }
-   }
    ```
 
    **说明** 
@@ -104,7 +87,7 @@ ScrollComponents三方库底层封装了NodeContainer+FrameNode，结合NodeAdap
    ```
 3. 设置数据源渲染组件
 
-   a. 通过视图管理器的setDataSource()方法设置数据。ScrollComponents库默认支持懒加载，提供基于懒加载的数据增删改查功能，开发者无需担心LazyForEach的使用限制，无需定义DataSource，引入即可使用。懒加载接口可参考：基于[NodeAdapter为视图管理器提供懒加载能力](https://gitcode.com/openharmony-sig/scroll_components/blob/master/docs/Reference_zh.md#lazynodeadapter-类)。
+   a. 通过视图管理器的setDataSource()方法设置数据。ScrollComponents库默认支持懒加载，提供基于懒加载的数据增删改查功能，开发者无需担心LazyForEach的使用限制，无需定义DataSource，引入即可使用。懒加载接口可参考：[LazyNodeAdapter类](https://gitcode.com/openharmony-sig/scroll_components/blob/master/docs/Reference_zh.md#lazynodeadapter-类)，基于NodeAdapter为视图管理器提供懒加载能力。
 
    b. 通过视图管理器的registerNodeItem()方法注册item子节点模板时，需要传入模板名称和子节点的@Builder构造函数。
 
@@ -112,45 +95,6 @@ ScrollComponents三方库底层封装了NodeContainer+FrameNode，结合NodeAdap
 
    ```typescript
    import { ListManager, type NodeItem, RecyclerView } from '@hadss/scroll_components';
-
-   @Component
-   struct SameItemListPage {
-     myListManager: MyListManager = new MyListManager({
-       defaultNodeItem: 'EasyBlogItemContainer',
-       context: this.getUIContext()
-     });
-     @State myViewModel: SameItemViewModel = new SameItemViewModel(this.myListManager);
-     // ...
-     aboutToAppear(): void {
-       // ...
-       // Register a reuse template
-       this.myListManager.registerNodeItem('EasyBlogItemContainer', wrapBuilder(easyBlogItemContainerBuilder));
-       // ...
-       // Simulate request data
-       this.myViewModel.loadData();
-     }
-     // ...
-     build() {
-       // ...
-           Column() {
-             RecyclerView({
-               viewManager: this.myListManager
-             });
-           };
-         }
-         .height(CommonConstants.FULL_HEIGHT)
-         .expandSafeArea([SafeAreaType.SYSTEM], [SafeAreaEdge.BOTTOM])
-         .backgroundColor($r('app.color.home_background_color'));
-       }
-       .hideTitleBar(true);
-     }
-   }
-
-   // Define an item template
-   @Builder
-   function easyBlogItemContainerBuilder($$: Params): void {
-     EasyBlogItem({ blogData: $$.blogData });
-   }
    ```
 
    ```typescript
@@ -177,7 +121,7 @@ ScrollComponents三方库底层封装了NodeContainer+FrameNode，结合NodeAdap
    2. 如果开发者使用this.ListView.myListManager.preCreate()来实现组件的预创建，则必须在注册节点模板之前完成此操作。
 4. 复用子节点模板
 
-   开发者自定义模板后，在定义长列表视图管理器时，需要实现onWillCreateItem()接口。在此接口中，通过dequeueReusableNodeByType()获取可复用的node，以实现组件复用。同时，还需要在复用组件的aboutToReuse生命周期中更新数据。
+   开发者自定义模板后，在定义长列表视图管理器时，需要实现onWillCreateItem()接口。在此接口中，通过dequeueReusableNodeByType()获取可复用的node，以实现组件复用。同时，还需要在复用组件的aboutToReuse()生命周期中更新数据。
 
    1. 列表项结构类型相同
 
@@ -222,93 +166,17 @@ ScrollComponents三方库底层封装了NodeContainer+FrameNode，结合NodeAdap
 
       **图2** 可拆分组件复用创建流程图
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/k61hPIyCRNKA05X0V80HRQ/zh-cn_image_0000002810425846.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4FCB75F5D668F274BE15B054C2226B8F6FAA0AFBC403F1393C746FC48DFF09D)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/v_ME7ZKoQi6UG2vwvyAZkw/en-us_image_0000003600141396.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=9909609993A0CA0E648F875F604868D3ADA0EBC426B79FC1CBC57AB1BB60FE4A)
 
       ```typescript
       import { ListManager, type NodeItem, PartReuse, RecyclerView, } from '@hadss/scroll_components';
-
-      @Component
-      struct CombineItemListPage {
-        myListManager: MyListManager = new MyListManager({
-          defaultNodeItem: 'BlogItemContainer',
-          context: this.getUIContext()
-        });
-        // ...
-        aboutToAppear(): void {
-          // ...
-          // Register a reuse template
-          this.myListManager.registerNodeItem('BlogItemContainer', wrapBuilder(blogItemContainerBuilder));
-          this.myListManager.registerNodeItem('AdaptiveTextComponentContainer',
-            wrapBuilder(adaptiveTextComponentContainerBuilder));
-          this.myListManager.registerNodeItem('GridImageViewContainer', wrapBuilder(gridImageViewContainerBuilder));
-          // ...
-        }
-
-        // ...
-      }
-
-      class MyListManager extends ListManager {
-        public onWillCreateItem(_index: number, data: BlogData): NodeItem<Params> | null {
-          let node: NodeItem<Params> | null = this.dequeueReusableNodeByType('BlogItemContainer');
-          node?.setData({ blogData: data });
-          return node;
-        }
-      }
-
-      @Builder
-      function blogItemContainerBuilder($$: Params): void {
-        BlogItem({ blogData: $$.blogData });
-      }
-
-      @Component
-      struct BlogItem {
-        @State blogData: BlogData = new BlogData();
-
-        aboutToReuse(params: Record<string, ESObject>): void {
-          this.blogData = params.blogData;
-        }
-
-        build() {
-          Column({ space: 12 }) {
-            BlogItemHeaderView({ blogData: this.blogData });
-            if (this.blogData?.content.length > 0) {
-              PartReuse({
-                type: 'AdaptiveTextComponent',
-                builder: wrapBuilder(adaptiveTextComponentContainerBuilder),
-                data: { blogData: this.blogData }
-              });
-            }
-            if (this.blogData?.images && this.blogData.images.length > 0) {
-              PartReuse({
-                type: 'GridImageViewContainer',
-                builder: wrapBuilder(gridImageViewContainerBuilder),
-                data: { blogData: this.blogData }
-              });
-            }
-            BottomActionView({ blogData: this.blogData });
-          }
-          .justifyContent(FlexAlign.Start)
-          .padding(12)
-          .backgroundColor(Color.White);
-        }
-      }
-
-      @Builder
-      function adaptiveTextComponentContainerBuilder($$: Params): void {
-        AdaptiveTextComponent({ blogData: $$.blogData });
-      }
-
-      @Builder
-      function gridImageViewContainerBuilder($$: Params): void {
-        GridImageView({ blogData: $$.blogData });
-      }
       ```
 
       开发者可以参考下图所示的日志打印内容，以检验是否成功复用，“generateItem reuse”表示复用。
 
       **图3** 日志效果图
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/W6TBaf8MTJeIe0qHn7NbIw/zh-cn_image_0000002810585832.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAB9BF11BF201F8D4B158382CB0487E2DB0912EDA7C31DFC2A76A4577C40FE09)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/W8Ii_P0yRTC5kblT3kQcLA/en-us_image_0000003600199932.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=E688F27C422C3D740B3CDB5100788E0B70ED90F4B6BBA05C4A89B0EC5346D420)
 
       **说明** 
 
@@ -398,7 +266,7 @@ ScrollComponents三方库底层封装了NodeContainer+FrameNode，结合NodeAdap
 
 **图4** 商品分类列表展示效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/k2Mr9jysSi-Qb-EIKm_ZEw/zh-cn_image_0000002838585753.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FDBE742724BAF8EC1F416327CF9CAD81205040A83219FB20F5452F114FA3FE4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/LswGqAcbQ_O3CIVG0XT1LQ/en-us_image_0000003600199938.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=20D4859A48F09D98FBDE76A3A595A2CEC8F35D44AFD2F81B96B5BB762C67D119 "Click to enlarge")
 
 ### 开发步骤
 
@@ -595,7 +463,7 @@ ScrollComponents三方库底层封装了NodeContainer+FrameNode，结合NodeAdap
 
 **图5** Tabs组件子页面跨页面复用效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/nCs_CIPpQSiX2l5YJed_Fg/zh-cn_image_0000002838705767.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=69A47727028EA0B5122D493F8612428077FFAD13D9F4D73FBA7C281DC6EA705D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/YrzTfJUWRHOQeUpPwEUZFA/en-us_image_0000003600081450.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B29CF39A67947C359E17B970D4E74B0A4332E3F69A1C757572A6BB5EFEEB038 "Click to enlarge")
 
 ### 开发步骤
 
@@ -695,7 +563,7 @@ ScrollComponents三方库底层封装了NodeContainer+FrameNode，结合NodeAdap
 
 **图6** 加速首屏渲染效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/QSGkm3VjR3e8VmTG_GRrDQ/zh-cn_image_0000002810425848.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=56FB3C1C2BCB65AAF629E4DA534FBD01FBEC4ACF4FCD9E1A919B16591B8DC0DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/xWppAkVlT9SagJtKpdWcuQ/en-us_image_0000003600141397.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D22961C578A3E33A4168D5DF584CB88AEBE5DE417CD9BBAA61E2475497AA2F5 "Click to enlarge")
 
 ### 开发步骤
 
@@ -731,13 +599,13 @@ aboutToAppear(): void {
 
 **图7** @Reusable测试结果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/KcWg8q-4RyayWNW_6i870A/zh-cn_image_0000002810585834.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB09EF4FE41C0D93C04E595CB73B668CE7C9FE040F4F7EEFFE7E1A39E2B58D82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/Cglda821Q5yTBjqWDVjUtw/en-us_image_0000003600199933.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0B988D8572119C59D7E973EC4B7FB1D229B6F704F0F4B664A76BFF2C354EC14)
 
 在ScrollComponents中，网络请求期间主线程空闲时间较少，请求结束后首屏组件的绘帧耗时较短。
 
 **图8** ScrollComponents测试结果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/WXq1fpUFQe6B3erABY63YQ/zh-cn_image_0000002838585755.png?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=F787DDD2FD2F150F24DD2910C93E74704B5AD9F72F48EEFF61BA54B9F03B3ADF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/G5EH9rmsSy-BuRJM0Gp1kw/en-us_image_0000003600081445.png?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F2EF3DBF69E2DA23E1F146574047986DDDD38A6F3AAAECE4A4BD2A4CB8754F1)
 
 **表1** ScrollComponents与@Reusable性能时延数据对比
 
@@ -756,11 +624,11 @@ aboutToAppear(): void {
 
 **图9** 下拉刷新效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/xnbzbhcuTTmEEsEZ3TgjCg/zh-cn_image_0000002838705769.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDA1BFEFE8269A704FECE577EBB9D50133779FF7CB9F4ADFACD59FA74691BDA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/WWCkx789STaTVCp1jVpWwg/en-us_image_0000003600199939.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=F90615CF927E37C6F1DACC9EEA2EBE1840737D71184E144DCE1060D2E4047FB8 "Click to enlarge")
 
 ### 开发步骤
 
-可以通过Refresh组件实现页面下拉操作，并绑定显示刷新Loading动效的容器组件，以达到下拉加载的效果。之后，使用onRefreshing回调重新设置数据，模拟刷新数据的操作。
+可以通过Refresh组件实现页面下拉操作，并绑定显示刷新Loading动效的容器组件，以达到下拉加载的效果。之后，使用onRefreshing()回调重新设置数据，模拟刷新数据的操作。
 
 ```typescript
 @Component
@@ -832,11 +700,11 @@ export class DifferentItemViewModel {
 
 **图10** 上拉加载效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/SjvLBiWZQM2C6eGxSgMk0w/zh-cn_image_0000002810425850.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=A38516C52227D1943512783219BB991E03FB6F47D7D8505138EB1F7277754253)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/pisLLKcyQQuW3s9YQGnCKw/en-us_image_0000003600081446.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=C06C88D0C9A6D5DBF67291F6D6C022C053B5911BC535A3C1736A1DB42318F2C8 "Click to enlarge")
 
 ### 开发步骤
 
-可以通过Refresh组件实现页面上拉操作，并绑定显示刷新Loading动效的容器组件，以达到上拉加载的效果。之后，使用onReachEnd回调来新增数据，模拟加载数据的操作。
+可以通过Refresh组件实现页面上拉操作，并绑定显示刷新Loading动效的容器组件，以达到上拉加载的效果。之后，使用onReachEnd()回调来新增数据，模拟加载数据的操作。
 
 ```typescript
 @Component
@@ -935,14 +803,14 @@ export class DifferentItemViewModel {
 为了解决手动上拉加载操作的繁琐问题，在即将下滑到最底端时，提前触发新数据的加载，并将其显示在长列表的最底部，从而实现无限滑动的效果。
 
 * 痛点问题：当长列表页面包含大量图片或视频时，下滑至列表底部后快速继续下滑可能会导致“滑动白块”现象。特别是在用户使用大量在线数据的情况下，弱网环境和快速滑动会使滑动过程中的白块现象更加明显。
-* 解决方案：为了减少滑动过程中的白块和页面数据加载的等待时间，ScrollComponents内置了内容预取功能Prefetcher，支持根据网络状态动态自适应。通过提前下载图片或资源，确保在需要时能够立即显示，从而减少白块的出现。
+* 解决方案：为了减少滑动过程中的白块和页面数据加载的等待时间，ScrollComponents内置了内容预取功能Prefetcher，支持根据网络状态动态适应。通过提前下载图片或资源，确保在需要时能够立即显示，从而减少白块的出现。
 * 适用场景：动态预加载特别适用于数据请求耗时较长的场景，例如滑动列表中包含大量图片资源。
 
 以下介绍具体的使用：
 
 **图11** 无限滑动效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/5EnCH35jSneW4fOY_N44QQ/zh-cn_image_0000002810585836.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=03F0C615613D2FA6DFEF22BBC04590CABD3D9F1CDBA9963DA61D7B8674BAA6AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/U8Ds_mjNQdCJa_al5lc5UQ/en-us_image_0000003600141392.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BC2122A963D00A0CFBCA823C95A34AB592E013749D754D8172EDC8D9E89426A "Click to enlarge")
 
 ### 开发步骤
 
@@ -971,7 +839,7 @@ export class DifferentItemViewModel {
    ```typescript
    public fetchCallback: (item: ESObject, fetchId: number) => Promise<void> = (item: ESObject, fetchId: number) => {
      /*
-      * Simulate a simple pre-loading scenario ,This is where you can migrate the preloaded scenarios for your project
+      * Simulate a simple pre-loading scenario, This is where you can migrate the preloaded scenarios for your project
       * 1、When the component is not displayed or created, the image is obtained. PixelMap,
       * when the component is displayed, load the image directly. PixelMap and show no need to wait for the network
       * 2、If the image is displayed but the pixelMap is not obtained, the data is bound to the Image component first,
@@ -1066,21 +934,9 @@ export class DifferentItemViewModel {
    @Component
    struct CombineItemListPage {
      // ...
-     initView() {
+     public initView(): void {
        this.myListManager.setViewStyle({ space: 10, scroller: this.scroller })
        // ...
-         .onScrollIndex((start: number, end: number) => {
-           // Infinite swipe, when the 10th data is counted, new data is requested in advance
-           if (end > this.myViewModel.dataArray.length - 10) {
-             this.myViewModel.loadDataMore();
-           }
-           // Trigger a preload callback, request an image in advance, and resolve the white block of the image
-           if (end > 0) {
-             this.myListManager.visibleAreaChanged(start, end);
-           }
-         })
-     }
-     // ...
    }
    ```
 5. 自定义Image组件，双向绑定数据
@@ -1133,7 +989,7 @@ export class DifferentItemViewModel {
 
 **图12** 侧滑删除效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/oc4AH0bBQPa1d1jX2ChjfA/zh-cn_image_0000002838585757.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E794D862E911A9A5E792181B42FEEDE814F0BC0A131814ED966419CB01361B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/i8UHgxhkT72elxfhRbgQBg/en-us_image_0000003600081451.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F51F7C40CA5CC7E82E5F047ADD0DEC7F9FAA3BCF54DBFDA423DF7E9E76151FD "Click to enlarge")
 
 ### 开发步骤
 
@@ -1226,7 +1082,7 @@ export class DifferentItemViewModel {
    ```
 2. 分组列表侧滑删除
 
-   目前ListItemGroupManage是写在ListManager内部的，侧滑组件groupManager.setItemViewStyle()需要在ListManager.onWillCreateItem()内部设置。
+   目前ListItemGroupManager是写在ListManager内部的，侧滑组件groupManager.setItemViewStyle()需要在ListManager.onWillCreateItem()内部设置。
 
    ```typescript
    class MyListManager extends ListManager {
@@ -1288,7 +1144,7 @@ List组件作为整个首页长列表的容器，通过ListItem对不同模块�
 
 **图13** ListHeaderView滑动效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/8qEsNu3MRSySG0ORid7k6g/zh-cn_image_0000002838705771.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=17BCC40D10B7A01C683D9A250146E1049DD966DC37CA7CD83C590D41239C9CB5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/v_ZQh5F-QUC1LubVk7bR1A/en-us_image_0000003600141398.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D980471DED475C25646ED1BD905257A10DAC808736E2C8D09C9B06AC470078E "Click to enlarge")
 
 ### 开发步骤
 
@@ -1365,7 +1221,7 @@ Tabs嵌套List的吸顶效果，常用于新闻和资讯类应用的首页。长
 
 **图14** Tabs的TabBar吸顶效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/oLRm7XOZTs6dK9Bf4amPmw/zh-cn_image_0000002810425852.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=749EACADE212B673BDD8786001729BDB4A5CD73DDD9D58EEEF2820332A7D1B9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/BATDge1YQnuo20H0nir0eA/en-us_image_0000003600199940.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=C327BADE26A30C67F803E55CCACF9448D7E59F00AEB456350523F33061CAC26A "Click to enlarge")
 
 ### 开发步骤
 
@@ -1387,7 +1243,7 @@ Tabs嵌套List的吸顶效果，常用于新闻和资讯类应用的首页。长
                      .align(Alignment.Center);
                    }, (item: string) => item);
                  }
-                 // Set the height of the tab to 'calc(100% - 63vp)' to ensure that the
+                 // Set the height of the tab to 'calc(100% - 58vp)' to ensure that the
                  // Tabs component leaks out just when the nest slides
                  .height('calc(100% - 58vp)')
                  .barHeight(56)
@@ -1460,7 +1316,7 @@ Tabs嵌套List的吸顶效果，常用于新闻和资讯类应用的首页。长
                  Tabs({ barPosition: BarPosition.Start, controller: this.contentTabController }) {
                    // ...
                  }
-                 // Set the height of the tab to 'calc(100% - 63vp)' to ensure that the
+                 // Set the height of the tab to 'calc(100% - 58vp)' to ensure that the
                  // Tabs component leaks out just when the nest slides
                  .height('calc(100% - 58vp)')
                  .barHeight(56)
@@ -1485,7 +1341,7 @@ Tabs嵌套List的吸顶效果，常用于新闻和资讯类应用的首页。长
 
 **图15** 分组布局组头吸顶效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/xzLWHmT1Siyks5ynNHGooQ/zh-cn_image_0000002810585838.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=B457C87530BE3D52B52C00919BFE08A4E5E0E150FA7FBCCAAC91E85C24593CC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/NrYS7UEFRjG1daqfr7RMIg/en-us_image_0000003600081452.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2CAEC91A656BD68F2DA16882DB0FFC97BDFCBC3B7ACE7B29CD910FD6BAF80A1 "Click to enlarge")
 
 ### 开发步骤
 
@@ -1562,7 +1418,7 @@ Tabs嵌套List的吸顶效果，常用于新闻和资讯类应用的首页。长
 
 **图16** 长列表二级联动效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/pUG9doRZRsa91nGf-sqdZw/zh-cn_image_0000002838585759.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6D18B9440F307F633B091DDCA8C7E3CAA691EF685C996B787392FF26E1569AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/pebe3mnQT1-i7DoxmismkQ/en-us_image_0000003600141399.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB339AFE8F130450FFD98DE3C918E44481255A645486A51BA2BF7EC4D21466ED "Click to enlarge")
 
 ### 开发步骤
 
@@ -1612,7 +1468,7 @@ Tabs嵌套List的吸顶效果，常用于新闻和资讯类应用的首页。长
      }
    }
    ```
-3. 为左侧导航列表添加点击事件，为右侧分类详情列表添加[onScrollIndex()](../harmonyos-references/ts-container-list.md#onscrollindex)事件，并调用自定义的listChange方法。在listChange方法内部，根据isGoods变量的值，调用相应列表控制器的[scrollToIndex()](../harmonyos-references/ts-container-scroll.md#scrolltoindex)方法，以实现导航列表和分类详情数据的联动效果。
+3. 为左侧导航列表添加点击事件，为右侧分类详情列表添加[onScrollIndex()](../harmonyos-references/ts-container-list.md#onscrollindex)事件，并调用自定义的listChange()方法。在listChange()方法内部，根据isGoods变量的值，调用相应列表控制器的[scrollToIndex()](../harmonyos-references/ts-container-scroll.md#scrolltoindex)方法，以实现导航列表和分类详情数据的联动效果。
 
    ```typescript
    List({ scroller: this.categoryScroller }) {
@@ -1657,7 +1513,7 @@ Tabs嵌套List的吸顶效果，常用于新闻和资讯类应用的首页。长
 
 **图17** 动态切换列数效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/3-Y7VYjWSeaJewiWtwPnyw/zh-cn_image_0000002838705773.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB3C57316EACD5574F2B9157850C990E6D337388FCA9F59BD4339A73BFF51AFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/eZDHXN6oSO6DnH6e0frL-g/en-us_image_0000003600199941.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=C316CB8029159C7818FA70625432EADF45B65ECB4B1182319F89E419A045C5AA "Click to enlarge")
 
 ### 开发步骤
 
@@ -1723,7 +1579,7 @@ struct SameItemListPage {
 
 **图18** 边缘渐隐效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/-VtPtxhmT9mt6bJIhGsSQQ/zh-cn_image_0000002810425854.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233523Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F3587139E629EB7F7261451A9A5F27FFD243AA8310CAC3EA5657FD239222EF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/a9n9RzfgSSuc93eQIxZ-nQ/en-us_image_0000003600081453.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025647Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2B51B0DE7C77133DDA395C9EB76AC168D141B659B97C62633903CC470BC2796 "Click to enlarge")
 
 ### 开发步骤
 

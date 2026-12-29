@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 地址越界检测能力概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 地址越界类问题检测 > 地址越界检测能力概述
 category: best-practices
-scraped_at: 2026-12-16T17:15:25+08:00
-doc_updated_at: 2026-12-16
+scraped_at: 2026-12-29T10:56:56+08:00
+doc_updated_at: 2026-12-28
 content_hash: sha256:1b3011cf887650ca1bff4ccdedaca7b085edc8b0233c3b38c300a96d06fcb6cd
 ---
 

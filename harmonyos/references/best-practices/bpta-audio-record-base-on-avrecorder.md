@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-reco
 title: 基于AVRecorder录制格式化音频（C++）
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频录制系列开发实践 > 基于AVRecorder录制格式化音频（C++）
 category: best-practices
-scraped_at: 2026-12-19T07:35:25+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:b899e8b750496578f5fa3872633c75f78037c786cbb8df3c8162915be561f9cd
+scraped_at: 2026-12-29T10:56:49+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:240022981a67c70533a244b32059184c07d67fb6b8204c6492aef490b0a70bb1
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:b899e8b750496578f5fa3872633c75f78037c786cbb8df3c8162915be56
 
 基于[AVRecorder](../harmonyos-references/capi-avrecorder.md)录制格式化音频（C++）实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/OE6aQNBcTmqGNjWakizAmg/zh-cn_image_0000002810445410.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=559AD848E8090B6E70ABD77B7E61A4AF9900DFA2DF27E71E02A8B8246C3E242E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/zzd_0NZ8S0uawo0uyzlXxw/en-us_image_0000003600141451.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=466BB3259B1728ECCC5CF93C8C9678B68A521D7B2B19448E90CD7C3EA65D5CE0)
 
 本文的主要内容如下：
 
@@ -28,7 +28,7 @@ content_hash: sha256:b899e8b750496578f5fa3872633c75f78037c786cbb8df3c8162915be56
 
 **图1** 录制状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/LLCIwPU0T-2V0GzIFmknTA/zh-cn_image_0000002838605307.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T233525Z&HW-CC-Expire=31536000000&HW-CC-Sign=96EE46C1EDA12471F56D9DD5C48860A232D695FF06301B811C009F2F167EB6E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/k9_rPdH6Sjy-5ciV90hVTA/en-us_image_0000003600199993.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T025649Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9FEFC015BCA637DD8191DA1F9ABC05EB572A0E0D2BFB8AA4817DC78C054392E)
 
 ### 开发步骤
 

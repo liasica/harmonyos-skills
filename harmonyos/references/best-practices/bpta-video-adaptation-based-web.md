@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-video-adap
 title: Web页面视频适配
 breadcrumb: 最佳实践 > 应用框架 > ArkWeb > Web页面视频适配
 category: best-practices
-scraped_at: 2026-12-19T07:35:25+08:00
-doc_updated_at: 2026-12-18
-content_hash: sha256:32fb65861729c863c23d8559967287133a29fec8fd8b4f1fdf66553a7b6f44fc
+scraped_at: 2026-12-29T10:56:48+08:00
+doc_updated_at: 2026-12-28
+content_hash: sha256:f4036c7f0ccfca0a77b6145fe2735a951da9bdd9262cff248b133dffc5edd04e
 ---
 
 ## 概述
@@ -24,13 +24,13 @@ content_hash: sha256:32fb65861729c863c23d8559967287133a29fec8fd8b4f1fdf66553a7b6
 
 **图1** 默认情况下进入视频全屏播放效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/jzOdP9zBQeys47Nv-UF_9w/zh-cn_image_0000002810445376.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=081AB3D6A099E30178833D0B2FA43367B8555980903A329F06DEDB3476D4A2DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/zornz0gXRxuyGONht1gD1A/en-us_image_0000003600141434.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4BC8A72C7CC976EE254940B5DB7D49A59DEA643141D5D959C4B9D89A78B261D)
 
 ### 实现原理
 
 **图2** Web页面适配全屏播放视频流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/418xpXEFQYanpUqHT9DN9g/zh-cn_image_0000002838605273.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=030B36BB1B73FC9FC1F137747F0BFC070F5CC4D64506CE3FD0718D0B9AB63884)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/cAG5MsxOR52gKyNIRsxTuQ/en-us_image_0000003600199976.png?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CDF345628E72F9F39A04DF4A473A74D78A0F47830AD3AF741DFD1DC3E70CF41)
 
 全屏播放视频首先需要Web页面做沉浸式展示，才能保证在进入全屏显示后，视频能够在非安全区展示。具体实现可以参考[开发应用沉浸式效果](../harmonyos-guides/arkts-develop-apply-immersive-effects.md)。
 
@@ -45,7 +45,7 @@ content_hash: sha256:32fb65861729c863c23d8559967287133a29fec8fd8b4f1fdf66553a7b6
 
 **图3** Web页面适配全屏播放效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/1UEDDkZ1R8eSXYmSgACZdg/zh-cn_image_0000002838725279.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=90D94212945C15BAC282E98C8F583D53CD2F7F2086E5E1F3A9785978E7E57BA0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/K_p56ggXQqGjqfl6Z8QPiA/en-us_image_0000003600081488.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=99AAFE7A1C5F915AFA211822A12749484C46B8EA58BB76B124358B13AAB97023)
 
 ### 实现步骤
 
@@ -166,7 +166,7 @@ content_hash: sha256:32fb65861729c863c23d8559967287133a29fec8fd8b4f1fdf66553a7b6
 
 **图4** 长按复制视频链接地址效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/D6qW1oYSTfiLB4Z1961vKg/zh-cn_image_0000002810605356.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A1AFBD787327F5B7A52D5F18351610DBE1C2ABF3608AFE161E35BD4A83DD910)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/IafsJMC2R2arNeGEpbFyOA/en-us_image_0000003600141435.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CA1F1DA7C8391493066AA72F12F2C94A4D521BA7BC413E0DA554B2440F6DD4A)
 
 ### 实现原理
 
@@ -332,7 +332,7 @@ content_hash: sha256:32fb65861729c863c23d8559967287133a29fec8fd8b4f1fdf66553a7b6
 
 **图5** 长按下载视频整体适配流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/Yn8jOtR5QHqtkGP2VFgIrg/zh-cn_image_0000002810445378.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=54F0CB57B7B4929B36490112B5823BE24DFA9EFCB14D34144257389686FD5D3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ZsKKrq9hTqabKmxSzVPsCQ/en-us_image_0000003600199977.png?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=511532BC4EC4DB84A49D40C8EF175710D08063173AFE05B4DB5F928B3066DA29)
 
 长按视频区域后，可通过在[onContextMenuShow()](../harmonyos-references/arkts-basic-components-web-events.md#oncontextmenushow9)接口中事件参数的[getSourceUrl()](../harmonyos-references/arkts-basic-components-web-webcontextmenuparam.md#getsourceurl9)方法获取到视频链接地址。
 
@@ -347,7 +347,7 @@ content_hash: sha256:32fb65861729c863c23d8559967287133a29fec8fd8b4f1fdf66553a7b6
 
 **图6** 长按下载视频效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/UDTlnENqR1K-l4h7dhc3LA/zh-cn_image_0000002838605275.gif?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FD28E09B2A1FCBB01D691EC559E7AC49CA0DE89AAD4FF82984ABD62E8D5A582)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/1dbFZ9WHQpG0AEJMJrxCWw/en-us_image_0000003600081489.gif?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC30FE71075ECD19B47BCC6ADA7C556DD13F04079B5FF2031651794BB9B95B38)
 
 ### 开发步骤
 

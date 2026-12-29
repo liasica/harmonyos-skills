@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-link-betwe
 title: 应用间跳转实践概览
 breadcrumb: 最佳实践 > 应用框架 > 程序框架 > 应用间跳转实践概览
 category: best-practices
-scraped_at: 2026-12-19T07:35:24+08:00
+scraped_at: 2026-12-29T10:56:48+08:00
 doc_updated_at: 2026-12-18
-content_hash: sha256:4fde9803519c1a55d675d4e33a1a49370811cdb901dd6c3f1632144e873d7542
+content_hash: sha256:9b641eebb2acc55a516c56312e13ca0c7794642a8b80442b20a1c8180c68d8ef
 ---
 
 ## 概述
@@ -37,7 +37,7 @@ content_hash: sha256:4fde9803519c1a55d675d4e33a1a49370811cdb901dd6c3f1632144e873
 
 **图1** 用户B点击链接跳转到详情页的效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/mpvGXBqoQD2ZbuxvdL-4xw/zh-cn_image_0000002838605285.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B7BBA949E88E1C4155EEC56CAC4AC0F65C485E625EB90DE762F735B36A1CA6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/J4ZESjdjRBueEyQozz60lQ/en-us_image_0000003600141425.png?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA46B0A39E004D8644D92F03E22575354BE2645ABD1CE63D2B841EDD68022BE1)
 
 通过系统分享面板，将包含App Linking（请参考[App Linking Kit简介](../doccenter-capabilities/applinking-introduction.md)）的链接分享给好友，实现一键直达原内容。详细请参见[社交分享跳转](../harmonyos-guides/social-sharing-redirection.md)。
 
@@ -50,7 +50,7 @@ content_hash: sha256:4fde9803519c1a55d675d4e33a1a49370811cdb901dd6c3f1632144e873
 
 **图2** 点击视频应用广告跳转汽车商城应用详情
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/1g1iTI5qRMycXk0-17KSCg/zh-cn_image_0000002838725291.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDC33C7B74B990FFCB9C81BAF3836B766571FC54C062661511382414CF745703)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/IKorh418QvCdZK46I3BYrw/en-us_image_0000003600199967.png?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=068CCD688792B87A2B8218F69EFE93B1D4741053CA9E65C483A626DC8100E625)
 
 通过App Linking实现从广告链接到应用特定页面的精准跳转，提高营销转化率。详细请参见[广告跳转](../harmonyos-guides/ad-redirection.md)。
 
@@ -64,7 +64,7 @@ content_hash: sha256:4fde9803519c1a55d675d4e33a1a49370811cdb901dd6c3f1632144e873
 
 **图3** 点击聊天界面电话号码拉起系统拨号界面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/8VQk0puoSwGESQbItMR--w/zh-cn_image_0000002810605368.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FBA9F6D55673DE1143E61EF9DBA6642921E2D949F78571D18B1D1F57D415574)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/zH7A37SeSECXIublrWiIcA/en-us_image_0000003600081479.png?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=F21066441C3F419F9C31B5409208BAA76F065E743A5C0CB24C3B189B870C667F)
 
 通过系统的文本识别能力，识别其中的特殊文本，从而实现从文本到功能的直接跳转。详细请参见[特殊文本识别跳转](../harmonyos-guides/special-text-recognition-redirection.md)。
 
@@ -86,7 +86,7 @@ content_hash: sha256:4fde9803519c1a55d675d4e33a1a49370811cdb901dd6c3f1632144e873
 * 直达应用市场：[通过直达应用市场能力跳转至应用市场下载详情页](../harmonyos-guides/applinking-direct-to-ag.md)，未安装应用时可跳转至应用市场应用详情页。
 * 延迟链接：[通过延迟链接跳转至应用详情页](../harmonyos-guides/applinking-deferredlink.md)，支持应用安装后恢复之前的跳转意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/44uAoLyeSOOTu5cMfGujbA/zh-cn_image_0000002810445390.png?HW-CC-KV=V1&HW-CC-Date=20261218T233524Z&HW-CC-Expire=31536000000&HW-CC-Sign=355F7AA4E9EFCA2AB0B43D9C0A91F9E306BAE2B7F59E8B3BC1A8B034C9C4EF8B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/2Ur3B_SFTUW1lKPahLDY0Q/en-us_image_0000003600141426.png?HW-CC-KV=V1&HW-CC-Date=20261229T025648Z&HW-CC-Expire=31536000000&HW-CC-Sign=43609A79F5184F4332B207C77452BC686C3825BE417D695C21F95D2480B23705)
 
 基于安全性和用户体验的全面考量，建议优先采用App Linking技术。与Deep Linking相比，App Linking提供了更高的安全性，避免了仿冒风险，并提升了用户在应用间跳转时的整体使用体验。
 
