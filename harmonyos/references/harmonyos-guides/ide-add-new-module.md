@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-add-new-m
 title: 添加和删除模块
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 添加和删除模块
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:34+08:00
+scraped_at: 2026-12-30T09:16:25+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:af1f915bbb9b33e36bb510ab38ab3caeeb5b4fe03e7f772caeaae61845781885
+content_hash: sha256:78d19e2880b8cb362e23ea3eec1d4f415da8ad749861ab4b9d2d554a5c394792
 ---
 
 模块（Module）是应用/元服务的基本功能单元，包含了源代码、资源文件、第三方库及应用/元服务配置文件。一个应用/元服务通常会包含一个或多个模块，因此，可以在工程中创建多个模块。模块支持entry、feature（仅应用工程支持创建）、har、shared四种类型，具体请参考[module.json5配置文件](module-configuration-file.md#配置文件标签)。
@@ -24,7 +24,7 @@ content_hash: sha256:af1f915bbb9b33e36bb510ab38ab3caeeb5b4fe03e7f772caeaae618457
      当前暂不支持在AppScope、hvigor、oh\_modules、build、以点开头的目录（如：.hvigor、.idea）下通过单击鼠标右键创建模块。
 2. 在**New Project Module**界面中，选择需要创建的模板，单击**Next**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/_2mnydL0Q82iisGuvQ-KaQ/zh-cn_image_0000002810431628.png?HW-CC-KV=V1&HW-CC-Date=20261223T001534Z&HW-CC-Expire=31536000000&HW-CC-Sign=72D7ADD71E5E58CAE9D24F934E8EEF9606809C2B1C199886F1B961B094C5B319)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/VA3469mxR3GlwjJ6lPtoog/zh-cn_image_0000002821822983.png?HW-CC-KV=V1&HW-CC-Date=20261230T011625Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE9B4DCA5E44EE6DBC920DE2674E42AADAA5170AFD75D3DEF3638767A8884762)
 3. 在模块配置页面，设置新增模块的基本信息，然后单击**Next**。
    * **Module name**：新增模块的名称，**Module name**不可与工程名称/工程中其他模块名称相同。
    * **Module type**：仅在Ability模板存在该字段，可以选择Feature和Entry类型。
@@ -37,7 +37,7 @@ content_hash: sha256:af1f915bbb9b33e36bb510ab38ab3caeeb5b4fe03e7f772caeaae618457
    * **Enable native**：仅Library模板存在，将创建一个可以调用C/C++的共享包。
    * **C++ Standard：**C++标准库，取值包括：Toolchain Default、C++11、C++14。从DevEco Studio 6.0.1 Beta1开始支持。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/MFOxupTFQTOltVIK1csdQQ/zh-cn_image_0000002838711551.png?HW-CC-KV=V1&HW-CC-Date=20261223T001534Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD8F28684533045ED3DD7441672281179119FA3F6F81291CE070EF6B7131AA41)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/XMNjMRlfR4OQllN66HtPnA/zh-cn_image_0000002792863068.png?HW-CC-KV=V1&HW-CC-Date=20261230T011625Z&HW-CC-Expire=31536000000&HW-CC-Sign=A35A8BB1529840B782FF45037BE8E62EA1EDF7398B6FA8F7A76DBF1778400271)
 4. 若该模块的模板类型为Ability，还需要设置新增Ability的**Ability name**和****E****xported****参数，**E****xported**参数表示该Ability是否可以被其它应用/元服务所调用（FA模型下为Visible参数)。
    * 勾选（true）：可以被其它应用/元服务调用。
    * 不勾选（false）：不能被其它应用/元服务调用。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-nativewin
 title: NativeWindowBuffer API Not Paired
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > NativeWindowBuffer API Not Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:7b807629f7a1d3fcafb207e03f78b5a8ca57a665ca0b5073e6ff4865402225f7
+scraped_at: 2026-12-30T09:16:35+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:83771abfb4349d22130476602775337fdc5b8cabea2c7dcd032d4a7abb9c45dc
 ---
 
 使用OH\_NativeWindow\_CreateNativeBufferFromNativeBuffer()或OH\_NativeWindow\_CreateNativeBufferFromSurfaceBuffer()创建的原生窗口缓冲区，使用完毕后，需及时调用OH\_NativeWindow\_DestroyNativeWindowBuffer()进行释放，避免缓冲区资源无法回收，造成内存泄漏。
@@ -85,4 +85,4 @@ void ProcessBufferWithoutDestroy(void *surfaceBuffer)
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-nativeobj
 title: NativeObjectReference API Not Paired
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > NativeObjectReference API Not Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c16584e40ab83bc28f1a1544a20050f388a41617bc24d79eb851ac939e8a3461
+scraped_at: 2026-12-30T09:16:35+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:b3b434803c41cdd2737bc46ce6650b58bb169f17797d5cabfeee663c593b59b3
 ---
 
 使用OH\_NativeWindow\_NativeObjectReference()或OH\_NativeWindow\_GetLastFlushedBufferV2()增加原生对象引用计数后，需及时调用OH\_NativeWindow\_NativeObjectUnreference()相应地减少引用计数，避免对象无法回收，造成内存泄漏。
@@ -83,4 +83,4 @@ void IncreaseRefWithoutDecrease()
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

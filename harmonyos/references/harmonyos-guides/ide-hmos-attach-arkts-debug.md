@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-atta
 title: attach启动调试
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 应用调试 > 代码调试 > ArkTS代码调试 > attach启动调试
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:57+08:00
+scraped_at: 2026-12-30T09:16:51+08:00
 doc_updated_at: 2026-12-17
-content_hash: sha256:51a1f28136ec47d8adc3ca2997b3052a90ade80bb0db73aac01666e8537b7eba
+content_hash: sha256:2dfd02e718eacc8e56f91f6c1c3a54c0c691c60d1168b7537a209d0dc75164b9
 ---
 
 开发者也可以通过将调试程序附加到已运行的应用进行调试。
@@ -23,22 +23,22 @@ content_hash: sha256:51a1f28136ec47d8adc3ca2997b3052a90ade80bb0db73aac01666e8537
 * 本地无源码。
 * 应用包名不匹配，将出现提示“**所选进程与当前项目的包名不匹配！**”，但不阻塞调试过程。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/4TawAGa3Sna4ZjAWYBe5hA/zh-cn_image_0000002810326960.png?HW-CC-KV=V1&HW-CC-Date=20261223T001556Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5DB45C10F708FD409085F58614684F3BED64EFDB8CA6E6845EEBDAA55BFCF1E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/CbQkScDwSxKzgwJnjNh7lQ/zh-cn_image_0000002810326960.png?HW-CC-KV=V1&HW-CC-Date=20261230T011651Z&HW-CC-Expire=31536000000&HW-CC-Sign=43B6386E6197F29CA9F1904E40AA9D826C431C3731D2DB1AE3B96DF56ED88B4A)
 
 ## 操作步骤
 
 1. 在工具栏中，选择调试的设备，并单击附加调试。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/EGaJ-2fHR6SehiKTyL79dw/zh-cn_image_0000002838366895.png?HW-CC-KV=V1&HW-CC-Date=20261223T001556Z&HW-CC-Expire=31536000000&HW-CC-Sign=845FDA55F55AA8D3A571BB0CE4C119B78F575683F1198584CF9B36D9921F95C9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/-QD1vQvQRbKJJk8x1_cEKA/zh-cn_image_0000002838366895.png?HW-CC-KV=V1&HW-CC-Date=20261230T011651Z&HW-CC-Expire=31536000000&HW-CC-Sign=44EBAB84E3B5DC0ABE007485BECF4305D0EA6A63ECF403CD9D99A97E414C25BF)
 2. 选择要调试的应用进程，若应用包名与当前工程不一致，则需勾选**显示所有进程**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/wxchbbJ6R72ZHrOI8kH7MA/zh-cn_image_0000002810326966.png?HW-CC-KV=V1&HW-CC-Date=20261223T001556Z&HW-CC-Expire=31536000000&HW-CC-Sign=4114CCAD31D5DD5947BA4C6B7A878A3B9B86AB63206EC3B0792DDAE0D7E46DAB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/QJgif3a-RfmZ2ZfVYh78mQ/zh-cn_image_0000002810326966.png?HW-CC-KV=V1&HW-CC-Date=20261230T011651Z&HW-CC-Expire=31536000000&HW-CC-Sign=143EC41FFBBCDC47351C06238EE08C6506F882AB6C43879F05F27CD9D356A2B3)
 3. 选择需要使用的调试配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/LItJlGOySNqO6TP542RaEw/zh-cn_image_0000002838446909.png?HW-CC-KV=V1&HW-CC-Date=20261223T001556Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F4A978A3B17CEBFFBC4C6EC785DE44E74FE5C2349B7FF906F4566285D70848C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/LitoPrfUSVqWFW_m1TSGWA/zh-cn_image_0000002838446909.png?HW-CC-KV=V1&HW-CC-Date=20261230T011651Z&HW-CC-Expire=31536000000&HW-CC-Sign=1283E164FDE8BDA122520FC12767F1F1DA29936CEBDE1F24D3B99CD1762F063F)
 4. 选择好调试配置进行附加调试后，**调试类型**不可改变，只可在**运行/调试配置**界面修改。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/NJFLi7brQxajxwwpE9gW0w/zh-cn_image_0000002810166976.png?HW-CC-KV=V1&HW-CC-Date=20261223T001556Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5E8B1257B7E80219C766EC705330D7C4D4D7A28630962C7557C2A2267396EDD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/hEY0xuYPSDSk2r6A1c_xDQ/zh-cn_image_0000002810166976.png?HW-CC-KV=V1&HW-CC-Date=20261230T011651Z&HW-CC-Expire=31536000000&HW-CC-Sign=62D725024C1A77A3ED96EA352A91799BA3D71175EB25FDE5CC76922F06095B83)
 5. 点击**确定**开始附加调试。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/gTmbNnJbQN2S5HQqT2j6jA/zh-cn_image_0000002838366901.png?HW-CC-KV=V1&HW-CC-Date=20261223T001556Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E752D6C1A0A340F7BC531D5C71D406358C619235B7DDBC2CE0E11B1ADF3EA64)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/_eJdXBmiSLGqiO210JKYcQ/zh-cn_image_0000002838366901.png?HW-CC-KV=V1&HW-CC-Date=20261230T011651Z&HW-CC-Expire=31536000000&HW-CC-Sign=B425B8C049EA3562086FDC9BA6AECAF2E5342684177907729D428D293BF78CFB)

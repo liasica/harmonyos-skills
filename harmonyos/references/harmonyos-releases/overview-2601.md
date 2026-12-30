@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/overview-26
 title: 版本概览
 breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > 版本概览
 category: harmonyos-releases
-scraped_at: 2026-12-18T07:24:58+08:00
-doc_updated_at: 2026-12-17
-content_hash: sha256:b9c53ab3b86521aedb72464f1b4a0884064c037d2d28b070645dc4c54f78658b
+scraped_at: 2026-12-30T09:13:43+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:32c92da715a5ceef9156b056d9e304c831b25c7d726c9618ef112c08f42a07b6
 ---
 
 HarmonyOS开发套件26.0.1是26.0.0的增量版本，仅供对新增特性有需求的开发者尝鲜使用。26.0.1在26.0.0的基础上，开发能力进一步增强：Ability Kit新增子进程信息查询能力；ArkTS容器集Map类新增多个更新Map映射关系的接口；ArkUI新增预加载NavDestination页面、扩展动画组件的C API等能力；Basic Services Kit新增USB管理、板级硬件查询；Core File Kit新增卷管理能力；MDM Kit新增打印机白名单、精确定时器等能力，等等。更多详情可参见[OS平台新增和增强特性](os-new-feature-2601.md)。
@@ -28,7 +28,8 @@ Windows/macOS版DevEco Studio能力进一步增强：支持开发API 26.0.1工�
 | **软件包** | **发布类型** | **版本号** | **发布时间** |
 | --- | --- | --- | --- |
 | API版本 | Release | 26.0.1  *\***注意**：设备系统支持的API能力范围请以**API版本****为准。* | 2026/11/30 |
-| DevEco Studio（Windows/macOS版） | Release | DevEco Studio 26.0.1 Release (26.0.1.450) | 2026/11/30 |
+| DevEco Studio（Windows/macOS版） | Release | DevEco Studio 26.0.1 Release (26.0.1.470)  （Patch版本） | 2026/12/29 |
+| DevEco Studio 26.0.1 Release (26.0.1.450) | 2026/11/30 |
 | DevEco Studio（鸿蒙电脑版） | Beta | DevEco Studio 26.0.1 Beta2 (26.0.1.223) | 2026/12/17 |
 | DevEco Studio 26.0.1 Beta1 (26.0.1.222) | 2026/12/01 |
 | SDK | Release | HarmonyOS SDK 26.0.1 Release  基于OpenHarmony SDK Ohos\_sdk\_public 26.0.1.130 (API Version 26.0.1 Release) | 2026/11/30 |

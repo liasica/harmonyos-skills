@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-depo
 title: 仓库管理
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 页面功能介绍 > 仓库管理
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:35+08:00
+scraped_at: 2026-12-30T09:16:26+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:12ea5f91fd1c46b247d94c2c76942bf645a1a92eec73583c96b00dc8144a7a6e
+content_hash: sha256:c375749f0433f4b7e53a3960074eb853217c3f9e2e6339dbe27ca5789aeb39bb
 ---
 
 仓库管理主要负责管理仓库信息，包括仓库中所有包权限管理，包的上传与下架和uplinks管理。
@@ -28,7 +28,7 @@ ohpm-repo从5.3.0开始支持多仓配置，并且支持对每个仓库进行权
 3. 删除仓库。
 4. 新增仓库。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/krfXbrfnRkyHGjKzG9ejdw/zh-cn_image_0000002810590076.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A72AF3F27BD33F6B13AD62866D6FA05FC7170B1F2346832FFB9C682D49C78BA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/Id5Y0b9XTYO5Q-EYvz8l2w/zh-cn_image_0000002821743605.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=E26B7DDA71EDF3BB6107596EFBE9FFD013B808E6AD7F571DFBD0BEFA97AE5EBC "单击放大")
 
 ### 管理三方包
 
@@ -38,19 +38,19 @@ ohpm-repo从5.3.0开始支持多仓配置，并且支持对每个仓库进行权
 
 ohpm-repo从5.3.0版本开始支持配置包级别的访问权限。系统管理员能够对仓库中所有的包进行权限管理，支持配置包的可见性、白名单和管理所有者。支持通过包名模糊检索到需要管理权限的包。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/CBYBMSKkQuWr94KoyMXSKg/zh-cn_image_0000002810430090.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=3511C264CACF17EFA83E91EF8C63B9835181C1BE046DDAA56C6D6B1FAAD0F7C7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Zba0EnaHRMmwxVsTJtmVQw/zh-cn_image_0000002821823621.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=D71E9DCDDAAF172EE82AAC63263D835CBA868639DB37B0BCFA587B0DFA129D8D "单击放大")
 
 * 区域1：可见性配置，能够配置一个包的可见性，默认为公开可读。当配置为授权可读时，支持在区域2中添加可读白名单。当包设置为公开可读时，所有用户对包具有下载和查看权限；当包设置为授权可读时，仅添加在可读白名单中的用户具有包的下载权限。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/pmYWBmHaQtqy8xHiBygIww/zh-cn_image_0000002838589981.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=28BF983095D933488D1F7D221CAA2F6CC25A16F5F575FF46D02D77D14E1F78A9 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/WZa97et3TuaaU6LO5YKlSQ/zh-cn_image_0000002821823593.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3988E6D83BB5CC7BEC8F736F19354267FAE8032507BC5DE2DD483619BFF623F "单击放大")
 
 * 区域2：白名单配置，在白名单中的用户将具有包的下载和查看权限，包的所有者和维护者会自动添加到包的白名单中。点击“新增用户”或“删除”按钮，可以在白名单配置中添加或者删除查看者用户，所有者和维护者用户禁止被删除。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/wgPJCnNbRQW_gw4tDn7VKw/zh-cn_image_0000002838589975.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A474AA7F364A8875A425240AC46D8C2B50BACEBBF5DA02DF78A16E48814F895 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/_zSn3DFHR26d61nuYexoRQ/zh-cn_image_0000002793023644.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D92899FBE1104B922EF9E155B17AF26A9A2519E2FCB1921FC7D251E8E2F2D1C "单击放大")
 
 * 区域3：管理所有者，包的所有者具有包的下载，上传，下架和编辑包tag权限。支持对包所有者进行新增和删除，当包仅剩唯一一个所有者用户时，禁止被删除。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/4HpXqYRiR-2sN-6x7LWF-g/zh-cn_image_0000002838710021.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C5B5B92F6C117DBBE632801BC52E65BA6243E1AD7FE573D8EFC9B1A0B2C8464 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/Nnz8k9meQhWHEOFPHSO9pA/zh-cn_image_0000002821823603.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D6FF06E1D2D051B210B19445FC45AF6CB85FEAFFE538446F54A23C9A097A6CA "单击放大")
 
 ### 上下架
 
@@ -58,20 +58,20 @@ ohpm-repo从5.3.0版本开始支持配置包级别的访问权限。系统管理
 
 ohpm-repo从6.0.1版本开始，支持批量上传三方包。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/AVoA4fj_RJ2xPVPrjly-YQ/zh-cn_image_0000002838710023.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=7955EFD31DB22D0764E72C3AA44841743092E4EF87535FE818EADEFD453E6020 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/n2EeuOKpTZiYlm6ry8HKgQ/zh-cn_image_0000002792863690.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E336D02843D47E1E0DBDC1D23D5942FEC39EA8B98CCE22B9430414D32AF4123 "单击放大")
 
 * 区域1：上传三方包，点击“上传三方包”按钮，选择本地的三方包文件，将其上传至仓库中，页面效果如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/UZAqyryzTmWYJ8XqOl4sUg/zh-cn_image_0000002838589987.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FB4A1CEE807A41B870196733E1B5FEC1126DF1CEBF5B97C6B27C02087869914 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/7TBQpzCpRJStYbOWi3RaGA/zh-cn_image_0000002792863704.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D76EA0A0E8F602B7F182E5CF2CD9ED400697E9FEA071EA7947498D912D095CA "单击放大")
 * 区域2：批量上传三方包，点击“批量上传三方包”按钮，选择本地的.zip文件，将其上传至仓库中，页面效果如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/5oy8EygoQ6q8ysjWLeq3iQ/zh-cn_image_0000002838710007.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BF42EF7DBE615E1D27008CCF0E1FCCDC6B1390B62098A49E24B207B93986E83 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/5f-2LrlQTMa7KH10iXMLCw/zh-cn_image_0000002793023656.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4910C2BA1527E3DE29B75A0300485B60701E51C3CE2444737B1E3D513696F66 "单击放大")
 * 区域3：下架，点击指定包右边的“下架”按钮，进行单个包下架操作，输入下架原因即可完成包的下架，页面效果如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/i80xtppIT66uYwiwlZgUZA/zh-cn_image_0000002810430078.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=99950A057B489640704937815EB0ED8BA662FC0A866EDA21FA45566222792E34 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ZiD7qDY_TiSBpyBcFu6Qjg/zh-cn_image_0000002821743627.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=766CC12AAA24CE8F0BEAA591E6F8A0D8768439041E9B960F3BA7E3B1B6542EEE "单击放大")
 * 区域4：批量下架，勾选包左边的待选框，点击“批量下架”按钮，能够批量下架已勾选的包，可以通过改变页面底部每页包含的数据值，批量下架更多的包。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/qbQqVEgOS2qbrf39UfwUrw/zh-cn_image_0000002838590007.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=21EB794E5430AD8776512A40F7FF0793E79B56334ED865858E70B28656F01439 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/mqbB5sJyQkCWfXtHXosLkw/zh-cn_image_0000002793023690.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3CD2BEDE00A5C4EB26E72AD3129B3C024C1BF1D86145C293EE1ED86BE034A2B "单击放大")
 * 区域5：筛选，点击列表标题旁的漏斗图标，可以进行包数据的筛选。支持通过Name、Version、Publisher、Author和PublishTime字段筛选包数据。例如筛选出Name带有数字3，版本号大于等于2.0.0，发布人为accessToken1的包，数据筛选效果如下图所示：
 
   - Name：支持对包名进行模糊搜索。
@@ -84,7 +84,7 @@ ohpm-repo从6.0.1版本开始，支持批量上传三方包。
 
   - PublishTime：支持对包发布时间进行区间搜索。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/-OT-5gpNQbGZP4-LuTUd3w/zh-cn_image_0000002810590098.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=802A133D5CD9921A5CB356A7376656AA7C6D510E73A9775244EE1A341E5FB4D9 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/ztDeWq7YQ5CYkr7pFo8KSg/zh-cn_image_0000002793023648.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B20B2876AC9A34C972CE6528741E927E6146E6278DD1A398D0A0EB707E5F8F1 "单击放大")
 
 ### 编辑仓库
 
@@ -94,7 +94,7 @@ ohpm-repo从6.0.1版本开始，支持批量上传三方包。
 
 点击指定仓库的“编辑”图标按钮，进入仓库信息编辑界面，可以修改仓库的Name 、Uplink、可读策略、授权可读白名单、可写策略，授权可写白名单、标准版本发布策略、先行版本发布策略和描述信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/6QB6cTqSTyeieUIFb8tv-g/zh-cn_image_0000002810430096.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5792CCB9D944DDD44F4250BB314A4B5815E8DD176BB876A5CC7D909369BF186 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/gvfArba-QnS6IqEBwxyn1w/zh-cn_image_0000002821823617.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=70AE339C510BC8095145981940E53E3452072D4AA62F250EAE58E74A38312A3B "单击放大")
 
 * Name：仓库的名称。当仓库发过包或者已添加授权可读白名单或可写白名单时，禁止修改仓库名。
 * Uplink：配置代理仓库地址。其中Uplink为下拉框选择，选项为仓库管理页面的[uplinks](ide-ohpm-depot-management.md#zh-cn_topic_0000001792256181_uplinks)面板配置的Uplink仓库。
@@ -109,7 +109,7 @@ ohpm-repo从6.0.1版本开始，支持批量上传三方包。
 
 点击指定仓库的“编辑”图标按钮，进入仓库信息编辑界面，可以修改仓库的Name 、Uplink、可读策略、授权可读白名单、可写策略，授权可写白名单、发布策略和描述信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/yVafjRv0RF2WF7rno3_Rfw/zh-cn_image_0000002810430070.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9F1D6B1F0F587BC2B14F37A5E2DFD854B54FE9F0AD48A49EE0C0688EC210E6C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/intFo8qxS5G6Wsj3shdZAg/zh-cn_image_0000002793023682.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=B364CDD5480E4AC12182F3D7179291FFDD7A923D6DB1C03B65F542B5832F8590 "单击放大")
 
 * Name：仓库的名称。当仓库发过包或者已添加授权可读白名单或可写白名单时，禁止修改仓库名。
 * Uplink：配置代理仓库地址。其中Uplink为下拉框选择，选项为仓库管理页面的[uplinks](ide-ohpm-depot-management.md#zh-cn_topic_0000001792256181_uplinks)面板配置的Uplink仓库。
@@ -123,7 +123,7 @@ ohpm-repo从6.0.1版本开始，支持批量上传三方包。
 
 点击“删除”图标按钮将删除当前选中的仓库。当仓库下存在上架包时禁止删除仓库，当仅剩最后一个仓库时禁止删除。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/LA6dJIU-QSaYJCUowUbMXQ/zh-cn_image_0000002810590070.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=99C3E968BC82392EC5DA088CF173558597BAA4FECEE74C04AB4483D313534E48 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/o6K3lc20RNK0CgoBjsKQ7Q/zh-cn_image_0000002821743591.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=58577713ADF1C83C607AEEB6CB728F4A98ADC8759D7482BBA46D5841E0762214 "单击放大")
 
 ### 新增仓库
 
@@ -131,19 +131,19 @@ ohpm-repo从6.0.1版本开始，支持批量上传三方包。
 
 点击“+”图标按钮将新增一个仓库，可以对仓库的Name、Uplink、可读策略、可写策略、发布策略和描述信息进行编辑。可读策略默认为公开可读，可写策略默认为公开可写，标准版本（如1.0.0）发布策略默认为禁止同版本覆盖，先行版本（如1.0.0-snapshot快照）发布策略默认为禁止同版本覆盖。最多支持创建20个仓库。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/v239tAEXS2SoEwgbyi-05A/zh-cn_image_0000002838590011.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DADD7B7B40CDDABA3B245EDA171922527C71D41E774C209D7511AA44CF9C5AE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/J9_-g5TsQ92VJsuZUmNyVQ/zh-cn_image_0000002792863708.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=F55DF3E581983FBDA4B36678675754854B862C7C38568433A61BB19375692652 "单击放大")
 
 **ohpm-repo 6.0.0以下版本**
 
 点击“+”图标按钮将新增一个仓库，可以对仓库的Name、Uplink、可读策略、可写策略、发布策略和描述信息进行编辑。可读策略默认为公开可读，可写策略默认为公开可写，发布策略默认为禁止同版本覆盖。最多支持创建20个仓库。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/aV8SzLF_SbmNfNy6kIDr6g/zh-cn_image_0000002810430082.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DD4201E611E4EED3908BE1A0F349157891C112E8E0ECC830A1B85896F1993C7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/h2IPkYwcROWgclzRYIr5WA/zh-cn_image_0000002821823585.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A6765462F9721F881FA4C86A30B6CBA505B49C5AC3DC6642AA3E5526060A651 "单击放大")
 
 ## uplinks
 
 uplinks功能可以让当前仓库获取配置的uplink仓库的所有包，若从某个已配置uplink的仓库下载当前仓库中不存在的三方包时，则会通过uplink仓库下载该包，如果访问uplink仓库需要代理，请配置好所需代理信息，uplink页面如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/JzwNMb1LQ12B1EYS5bBQCQ/zh-cn_image_0000002838710001.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C2A761A8D082E0D3E9FA5BFF7DB0D5185ADC7195C4B91FA8B1C0121604F022D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Ne2WB5oXQbOTfvP5Zw_75g/zh-cn_image_0000002792863724.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=D080310409E478A308A2F9AA512F1CC550B33A9D2CD6DBBB437ABEF2FB6011ED "单击放大")
 
 1. 点击新增按钮，可以创建新的uplink仓库。一旦完成新增uplink仓库的设置，必须前往仓库管理 > 管理仓库 > 编辑页面进行应用，这样该功能才会生效，且ohpm-repo只允许同时配置一个uplink仓库。uplink仓库地址不建议配置为其他ohpm-repo的地址，避免出现仓库A配置uplink为仓库B，仓库B配置uplink为仓库A，导致循环查找问题。
 
@@ -151,17 +151,17 @@ uplinks功能可以让当前仓库获取配置的uplink仓库的所有包，若�
 
    页面效果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/Fa8RsWmkSjaTEUiL86r16A/zh-cn_image_0000002810590064.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDB24F93A62FF00BC15677A0284166C322D3E5F3EE51EFE48B6D3786EC1F168F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/7WA7AQ7qT4iPAV2Y6yS5uw/zh-cn_image_0000002821743611.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC33963B49FBA8A5808BA0B410FCB2E628A137E63B45C4D2C96219B4C07E624B "单击放大")
 2. 点击编辑，可以修改已配置的uplink仓库信息，页面效果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/NEUXP5ZOTqupDLo92RbG7A/zh-cn_image_0000002838710003.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB7DAA99022DD32EBC52C51B58C159BD0607D9A1A0CBF090886C0C60E8E84DD2 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/idsMbFL7QmK-g4VYX-q3Uw/zh-cn_image_0000002821823607.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFC9B1A19354618E6150308D9CA0668B0E7346DF14C64EE8A83C7FAC7EBEB52E "单击放大")
 3. 点击删除，可以删除配置的uplink仓库，页面效果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/UwgEZj3gTSyL8Td20FabEg/zh-cn_image_0000002810590090.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=55DD1A9368CACFDC828211B0BF1A909F32DE20E7E46C03044E32D94DBE38110A "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/sBX6nUx5QYC6lNdg0pf7XA/zh-cn_image_0000002792863678.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FA79E75E1423ABC1E8E07734310036B3B6425CA63F1835C92746D5898B96AFF "单击放大")
 4. 由于搭建的ohpm-repo私仓可能需要通过代理来访问已配置的uplink仓库，因此ohpm-repo提供了代理功能。点击配置代理，可以添加代理信息，页面效果如下图所示：
 
    **说明** 
 
    HttpProxy、HttpsProxy和uplinks仓库地址有关，与搭建的代理服务器协议无关。若uplinks仓库地址是http协议，则选择HttpProxy配置代理；若uplinks仓库地址是https协议，则选择HttpsProxy配置代理。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/8CXeKjeHTz-sL5F5yWalyw/zh-cn_image_0000002810590088.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E0EA1FF5CF03C964CC3EF80C91F93178C4C466BF93EA09BC1AF4EC4500BC8E8 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/dOXwUZOFQFSocpoU6HDbzA/zh-cn_image_0000002821823589.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=7039CB408E64E7CCD6EDC0BE750664122A1564FB36E1070C1A04925486C6C0E8 "单击放大")

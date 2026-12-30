@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ddk_ashme
 title: DDK_Ashmem API Not Paired
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > DDK_Ashmem API Not Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0999820e617213fad73fd36210f79a2be64a9260c13f5e95853ad73fe4711134
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:08fd75a810417c4e8fc11fba6ff27efbe62fdf66450caac5929b8e9dbfbd4bbd
 ---
 
 使用OH\_DDK\_CreateAshmem()创建的共享内存，使用完毕后，需及时调用OH\_DDK\_DestroyAshmem()进行销毁，避免共享内存资源无法回收，造成内存泄漏。
 
 **说明** 
 
-此规则要求使用2in1使用设备。
+此规则要求使用2in1设备。
 
 ## 规则配置
 
@@ -84,27 +84,4 @@ void CreateAshmemWithoutDestroy()
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
-
-## 反例
-
-```screen
-// 反例代码
-#include "web/arkweb_scheme_handler.h"
-void CreateResponseWithoutDestroy()
-{
-    ArkWeb_Response *response;
-    // 创建 ArkWeb 响应
-    OH_ArkWeb_CreateResponse(&response);
-    
-    if (response == nullptr) {
-        return;
-    }
-    
-    // 使用 response...
-    
-    // 未销毁 - 内存泄漏！
-}
-```
-
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

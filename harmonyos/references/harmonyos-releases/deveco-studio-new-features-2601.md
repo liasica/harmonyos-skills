@@ -3,14 +3,59 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/deveco-stud
 title: 新增和增强特性
 breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > DevEco Studio（Windows/macOS版） > 新增和增强特性
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:17:42+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:5c266d104fecc2c964a822061713a113b665349dd2e80b9bfd71b1c92d258524
+scraped_at: 2026-12-30T09:13:46+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:99d1babe4a72251e3aef667be46d383261c671c9bfce6cea3f4b3fe6ab76231c
 ---
 
 当前为DevEco Studio最新版本说明文档，如需查看DevEco Studio其它历史版本的功能新增、变更情况，请在左侧文档目录中选择相应版本。
 
 使用Beta版本的DevEco Studio开发的应用无法上架应用市场，仅可用于本地开发调测。如有应用上架的诉求，请使用Release版本进行开发。
+
+## DevEco Studio 26.0.1 Release（26.0.1.470）
+
+### 兼容性配套关系
+
+DevEco Studio 26.0.1.470携带的工具列表、支持的API范围及开发态版本号信息如下：
+
+**表1** DevEco Studio
+
+| 组件 | 版本 | 说明 |
+| --- | --- | --- |
+| HarmonyOS SDK | HarmonyOS SDK 26.0.1 Release | - |
+| HarmonyOS Emulator | 26.0.1.201 | 模拟器。 |
+| Hvigor | 6.26.24 | 编译构建工具DevEco Hvigor（以下简称Hvigor），适用于API 10及以上的工程。 |
+| ohpm | 26.0.1.220 | OpenHarmony三方库的包管理工具。 |
+| Node.js | 24.14.1 | Hvigor、ohpm等工具的运行时环境。 |
+| modelVersion | 26.0.1 | 开发态版本号。 |
+| [compatibleSdkVersion](../harmonyos-guides/ide-hvigor-build-profile-app.md#section45865492619) | 最低兼容版本：4.0.0(10) | 标识应用/元服务运行所需兼容的最低SDK版本。 |
+| [compileSdkVersion](../harmonyos-guides/ide-hvigor-build-profile-app.md#section45865492619) | 26.0.1 | 标识编译应用/元服务所使用的SDK版本。 |
+| [targetSdkVersion](../harmonyos-guides/ide-hvigor-build-profile-app.md#section45865492619) | 4.0.0(10)~26.0.1 | 标识应用/元服务运行所需目标SDK版本，介于compatibleSdkVersion和compileSdkVersion之间。 |
+
+DevEco Studio 26.0.1.470配套使用的命令行工具列表、支持的API范围及开发态版本号信息如下：
+
+**表2** 命令行工具
+
+| 组件 | 版本 | 说明 |
+| --- | --- | --- |
+| Command Line | 26.0.1.470 | 命令行工具集版本。 |
+| codelinter | 6.0.240 | 执行代码检查与修复的工具。 |
+| hstack | 6.1.0 | 将release应用混淆后的crash堆栈还原为源码对应堆栈的工具。 |
+| hvigorw | 6.26.24 | 编译构建工具DevEco Hvigor（以下简称Hvigor），适用于API 10及以上的工程。 |
+| ohpm | 26.0.1.220 | OpenHarmony三方库的包管理工具。 |
+| HarmonyOS Emulator | 26.0.1.201 | 模拟器。 |
+| Node.js | 24.14.1 | codelinter、hvigorw、hstack、ohpm等工具的运行时环境。 |
+| sdk | HarmonyOS SDK 26.0.1 Release | - |
+| modelVersion | 26.0.1 | 开发态版本号。 |
+| [compatibleSdkVersion](../harmonyos-guides/ide-hvigor-build-profile-app.md#section45865492619) | 最低兼容版本：4.0.0(10) | 标识应用/元服务运行所需兼容的最低SDK版本。 |
+| [compileSdkVersion](../harmonyos-guides/ide-hvigor-build-profile-app.md#section45865492619) | 26.0.1 | 标识编译应用/元服务所使用的SDK版本。 |
+| [targetSdkVersion](../harmonyos-guides/ide-hvigor-build-profile-app.md#section45865492619) | 4.0.0(10)~26.0.1 | 标识应用/元服务运行所需目标SDK版本，介于compatibleSdkVersion和compileSdkVersion之间。 |
+
+### 新增和增强特性
+
+**构建应用**
+
+* 工程级build-profile.json5文件的packOptions下新增installerMode字段，用于指定构建APP时，是否产出本地安装应用包，本地安装应用包不支持上架应用市场。具体请参考[工程级build-profile.json5文件](../doccenter-deveco-studio/ide-hvigor-build-profile-app.md)。
 
 ## DevEco Studio 26.0.1 Release（26.0.1.450）
 
@@ -18,7 +63,7 @@ content_hash: sha256:5c266d104fecc2c964a822061713a113b665349dd2e80b9bfd71b1c92d2
 
 DevEco Studio 26.0.1.450携带的工具列表、支持的API范围及开发态版本号信息如下：
 
-**表1** DevEco Studio
+**表3** DevEco Studio
 
 | 组件 | 版本 | 说明 |
 | --- | --- | --- |
@@ -34,7 +79,7 @@ DevEco Studio 26.0.1.450携带的工具列表、支持的API范围及开发态�
 
 DevEco Studio 26.0.1.450配套使用的命令行工具列表、支持的API范围及开发态版本号信息如下：
 
-**表2** 命令行工具
+**表4** 命令行工具
 
 | 组件 | 版本 | 说明 |
 | --- | --- | --- |
@@ -78,7 +123,7 @@ DevEco Studio 26.0.1.450配套使用的命令行工具列表、支持的API范�
 
 DevEco Studio 26.0.1.290携带的工具列表、支持的API范围及开发态版本号信息如下：
 
-**表3** DevEco Studio
+**表5** DevEco Studio
 
 | 组件 | 版本 | 说明 |
 | --- | --- | --- |
@@ -94,7 +139,7 @@ DevEco Studio 26.0.1.290携带的工具列表、支持的API范围及开发态�
 
 DevEco Studio 26.0.1.290配套使用的命令行工具列表、支持的API范围及开发态版本号信息如下：
 
-**表4** 命令行工具
+**表6** 命令行工具
 
 | 组件 | 版本 | 说明 |
 | --- | --- | --- |

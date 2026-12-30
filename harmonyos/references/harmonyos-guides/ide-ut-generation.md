@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ut-genera
 title: 单元测试用例生成
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 使用AI智能辅助编程（不推荐） > 单元测试用例生成
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:51+08:00
+scraped_at: 2026-12-30T09:16:45+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:7c75f4777facf75088b0353089682cd708e98f4749ac468dcd5e73bad2080b58
+content_hash: sha256:727e1ba47532702935a3e223d0a7b85b092b74115841794b78847423d88b8803
 ---
 
 根据选中的ArkTS方法名称，CodeGenie支持自动生成对应单元测试用例，提升测试覆盖率。
@@ -20,11 +20,11 @@ content_hash: sha256:7c75f4777facf75088b0353089682cd708e98f4749ac468dcd5e73bad20
 
 1. 点击页面右侧菜单栏CodeGenie图标，完成登录后，在ArkTS文档中，光标放置于方法名称上或框选完整的待测试方法代码块，右键选择**CodeGenie > Generate UT**，开始生成单元测试用例。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/TpJt_qz6S72co06GMMNAuQ/zh-cn_image_0000002810592094.png?HW-CC-KV=V1&HW-CC-Date=20261223T001550Z&HW-CC-Expire=31536000000&HW-CC-Sign=A45AA8B19CACCC1502AC5EF752D65D4E5E5F89A090F828D7AD1DCE111245307E)
-2. 在问答对话区生成单元测试用例后，点击Code Genie问答区中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/YH3HnnlrTSu_nN53EeSrgg/zh-cn_image_0000002810592092.png?HW-CC-KV=V1&HW-CC-Date=20261223T001550Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C051569049E302D84905781B74484059C80EACBDC1314345F9F8E614B0CE0EB)可复制生成的代码，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/vJ7zCIeVRcKxV4srTpfSew/zh-cn_image_0000002838712025.png?HW-CC-KV=V1&HW-CC-Date=20261223T001550Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D84C913CD49413B9B01F332D3CA611B653687ABFF49A17742EA5368A7779390)将生成的代码插入到代码文件，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/I6eZ9TMJSFOOz8Y1pOojmA/zh-cn_image_0000002838712029.png?HW-CC-KV=V1&HW-CC-Date=20261223T001550Z&HW-CC-Expire=31536000000&HW-CC-Sign=E78207F9D7826E1C480732D13E9C2B5D51B84D41B36567F64A9C1D99E69AC0DF)弹出文件另存为框，填写文件名称后点击**OK**按钮保存。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/Lv4liHH4SsuuPLXCA9e3pw/zh-cn_image_0000002821822553.png?HW-CC-KV=V1&HW-CC-Date=20261230T011644Z&HW-CC-Expire=31536000000&HW-CC-Sign=988768CA57D2193185A9CD858A1E3D42C0A1B5530B55C128A14A8CD2DA2BE85B)
+2. 在问答对话区生成单元测试用例后，点击Code Genie问答区中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/A8UuKpY5TLm_0s9yEka3nw/zh-cn_image_0000002793022622.png?HW-CC-KV=V1&HW-CC-Date=20261230T011644Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4AF53B71FA0C68D9EE01D3001FABB56DA7D6FA51CF11BDC5AF50ECEADEEA53C)可复制生成的代码，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/BMv5QuaeScGcCwGlTOC2KA/zh-cn_image_0000002792862650.png?HW-CC-KV=V1&HW-CC-Date=20261230T011644Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5F0F2FF17D8EC2C4FD354E950B77AB13F81ECE2508D0983FF1B39606ED9A966)将生成的代码插入到代码文件，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/zF8q0dw-Q8aCFtx_uuYQfg/zh-cn_image_0000002792862654.png?HW-CC-KV=V1&HW-CC-Date=20261230T011644Z&HW-CC-Expire=31536000000&HW-CC-Sign=64BD8A545797C00487320672EFB0C518A933811E8D74DFBF2C11FDCBE0193654)弹出文件另存为框，填写文件名称后点击**OK**按钮保存。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/kztug7ZKR0S4ylHK-FwZxw/zh-cn_image_0000002810432100.png?HW-CC-KV=V1&HW-CC-Date=20261223T001550Z&HW-CC-Expire=31536000000&HW-CC-Sign=E469A833240C22D0EB08EA7424D3D96B46B239B9388ACD2BE45288160C086F1B "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/pu1KzrkyQe6Ku0xLg8lsuA/zh-cn_image_0000002792862646.png?HW-CC-KV=V1&HW-CC-Date=20261230T011644Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8FFBC145F58A2C46B28CE9B93DEA0374C0F245D7E723193E63AA6BBA523BC5B "单击放大")
 3. 生成的单元测试用例文件被保存在待测函数所在模块下的**ohosTest/ets/test**目录，目录结构和待测函数保持一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/m0y1vOAqSu-MrRPAptEkhg/zh-cn_image_0000002838712027.png?HW-CC-KV=V1&HW-CC-Date=20261223T001550Z&HW-CC-Expire=31536000000&HW-CC-Sign=71A0FCF8B5633BCD51C094BCD23482D3D63AE0E4ABCCBFAA2407FAE28A69FC95)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/CueWKAXzS7K2cpgjA7cdRQ/zh-cn_image_0000002821742561.png?HW-CC-KV=V1&HW-CC-Date=20261230T011644Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9DB26917EE42E2E5A253496BA7BD1F5AAB38D0CB942D953C98C12BED2BB0A94)
 4. 运行单元测试用例，具体请参考[运行测试用例](ide-instrument-test.md#section14415226122419)。

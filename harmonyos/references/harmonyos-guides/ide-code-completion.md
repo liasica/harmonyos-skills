@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-code-comp
 title: 代码生成/补全
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码生成/补全
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:37+08:00
+scraped_at: 2026-12-30T09:16:28+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:5dcc5aa502f6e0c51059bb15136dd75a7fe93f56e56402b5fb621d257acf2fe0
+content_hash: sha256:2080b28e6518d660595c79dbd73b7e518fc16b5e4b664182322947b7e9c29674
 ---
 
 ## 代码自动补全
@@ -18,15 +18,15 @@ content_hash: sha256:5dcc5aa502f6e0c51059bb15136dd75a7fe93f56e56402b5fb621d257ac
 
 若已勾选代码补全按最近使用排序但未生效，请检查**Code Completion**页面，确保“Sort suggestions alphabetically”已取消勾选。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/XmKioCxNR0KFvOXMK6RTRg/zh-cn_image_0000002838590927.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DED50A58173EF7FA8C3FDD616734CB634D9F48F64B2EE8AB0EBC7A6B89E3303)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/V9bIH_tRQ3KnYUkgtUDdvg/zh-cn_image_0000002793023770.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=273CB23F49287A48D111AD94F625DD7E5D5BD22FF9375EE0280F8F7533EA10AE)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/GDot4po7QEK7GLmsmBCdrg/zh-cn_image_0000002810431016.gif?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=29720D349A3F441A39D57A3F10E0019EB621205833931B8F27CB9DF08562FD20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/pGD9r_hXRT6nL2rOoNqknw/zh-cn_image_0000002821823721.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=C923590017DA105606EB71D923B2DAE32D45BF9CEE9E798B691F5104E8CAB223)
 
 ## 快速覆写父类
 
 DevEco Studio提供Override Methods，辅助开发者根据父类模板快速生成子类中的方法，提升开发效率。将光标放于子类定义位置，使用**快捷键Ctrl+O**（macOS为**Control+O**），或右键单击**Generate**...，选择**Override Methods**，指定需要覆写的对象（方法、变量等），点击**OK**将自动生成该对象的覆写代码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/zWuy0XP-TgOlT0l2JXS78w/zh-cn_image_0000002810431014.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=E730815F8EA03F2A6BE675697FEFFB48757F470A04F01FA1568BD3CE96D85353)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/GklCK-6YTyaNiT9945o2ow/zh-cn_image_0000002793023766.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=06A49661A5DE8CCDCEB2271C85B7136F1FFFBF00CBB505F194A03B37FB24C660)
 
 ## 快速生成构造器
 
@@ -34,7 +34,7 @@ DevEco Studio提供Override Methods，辅助开发者根据父类模板快速生
 
 在类中使用**快捷键Alt+Insert**（macOS为**Command+N**），或单击鼠标右键选择**Generate**...，在弹窗中选择**Constructor**，选择一个或多个需要生成构造函数的参数，点击**OK**。若选择**Select None**，则生成不带参数的构造器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/mWrSuNjNQD6_iuaTed2_dg/zh-cn_image_0000002810591008.gif?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=A098ADF72E1F0C7BBA3373554AE77D271B1BF30DF4D8987CC564BCA8B24FA94D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/GgeAFPosRdmS251ifqdw2g/zh-cn_image_0000002821823717.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F2A2A0A138BD66AFCFCD4B02521B88670D4AD6E2BC502EF028387CE512DB23B)
 
 ## 快速生成get和set方法
 
@@ -42,7 +42,7 @@ DevEco Studio提供Override Methods，辅助开发者根据父类模板快速生
 
 将光标放置在当前类中，单击右键选择**Generate...>Getter and Setter**，或者使用快捷键**Alt+Insert**（macOS为**Command+N**），在菜单中选择**Getter and Setter**，快速生成get()和set()方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/ZUtq0Q1oRhOeGM6kiR65rQ/zh-cn_image_0000002810431018.gif?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=DACC274569F551B816621113D527D7A56E173E82F826B5EBA4B774DAC2244E57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/1M76iHK0QAWhNFYeWtmKIw/zh-cn_image_0000002793023768.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=852D124880C60E70069A91ADD5B5834692FCF823F0F4198347EBEA4CE3F4EAE5)
 
 ## 快速生成声明信息到Index文件
 
@@ -50,4 +50,4 @@ DevEco Studio提供Override Methods，辅助开发者根据父类模板快速生
 
 在HSP或HAR模块内的文件编辑界面，单击右键选择**Generate...>****Declarations**，或者使用快捷键**Alt+Insert**（macOS为****Command+N****），在菜单中选择**Declarations**，按住快捷键Ctrl并选择需要声明的变量名、方法名、接口名、类名等，即可在模块的Index.ets文件中批量生成相应的声明信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/Mv2H-I3LStmu5Jysm7lC3g/zh-cn_image_0000002838590925.gif?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AB0C25C732C7BA6078EB11A46042FD708EB509BEC847FEE792C582DD07D9843)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Y198Z7KURNW1NEnvPFkDBg/zh-cn_image_0000002821823719.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4072094F876A8879D739D54DDF7AC4C83ACDEF49B5D890B0E42C66558359EFC)

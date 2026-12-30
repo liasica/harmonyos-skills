@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-har-
 title: 发布共享包
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 开发环境搭建 > 工程创建 > 模块管理 > 开发发布与管理共享包 > 发布共享包
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:52+08:00
+scraped_at: 2026-12-30T09:16:46+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:68643852383afbf4d1d1088e912def6e39a8d5e0f7f4ced42a9e50bd286737d6
+content_hash: sha256:2b1832851843ea62259f191240d6def3e17849e150b20db4aea23f3ae382586b
 ---
 
 ## 发布HAR共享包
@@ -34,7 +34,7 @@ OpenHarmony三方库中心仓仅支持HAR共享包发布，不支持HSP共享包
    3. OHPM包管理器只支持加密密钥认证，请在生成公私钥时输入密码。
 4. 登录[OpenHarmony三方库中心仓](https://ohpm.openharmony.cn/#/cn/home)官网，单击主页右上角的**个人中心，** 新增OHPM公钥，将公钥文件（mykey.pub）的内容粘贴到公钥输入框中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/_wF3N8DIQ4OHZ5j9BxTYIQ/zh-cn_image_0000002810167030.png?HW-CC-KV=V1&HW-CC-Date=20261223T001552Z&HW-CC-Expire=31536000000&HW-CC-Sign=6119BC8B85144515033CF1019D0AA52A76AEEED3508FC7DF26C738B62F23408D "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/MCGN-wd1ThiDGFkNemR-Bw/zh-cn_image_0000002810167030.png?HW-CC-KV=V1&HW-CC-Date=20261230T011646Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C2CCA6F801F5DD5B9357221CB56DC88B0751509B2CF993D81630F3FD2268545 "单击放大")
 5. 打开命令行工具，将对应私钥文件路径配置到 .ohpmrc 文件中 key\_path 字段上，可执行以下命令进行配置：
 
    ```screen
@@ -55,14 +55,14 @@ OpenHarmony三方库中心仓仅支持HAR共享包发布，不支持HSP共享包
 
 如需在应用内共享HSP，需编译生成\*.tgz包后，将HSP共享包上传至私仓。
 
-1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/eZDyBqMpR0K8WnAe7J2XKw/zh-cn_image_0000002810167028.png?HW-CC-KV=V1&HW-CC-Date=20261223T001552Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A4E832CCE757DE217F87EC471BD13401DB07E71C33E3D2322704F24B5667AF0)图标，在下拉菜单中选择**Product配置**，将**构建****模式**切换成**release**模式。更多请参考[指定构建模式](ide-hmos-hvigor-compilation-options-customizing-guide.md#section192461528194916)。
+1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/d6M_CSf6TZ-NyuRnte9OPw/zh-cn_image_0000002810167028.png?HW-CC-KV=V1&HW-CC-Date=20261230T011646Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FEE3F144010DC567992B7EF15FD95F09FAA5AAB517187625F98906734FDB23B)图标，在下拉菜单中选择**Product配置**，将**构建****模式**切换成**release**模式。更多请参考[指定构建模式](ide-hmos-hvigor-compilation-options-customizing-guide.md#section192461528194916)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/t99IQP6vQb6PXBthP_h5iA/zh-cn_image_0000002810327018.png?HW-CC-KV=V1&HW-CC-Date=20261223T001552Z&HW-CC-Expire=31536000000&HW-CC-Sign=A27EE23D97910855A3EB94F885DB6DE048C5BCE3114665A93F6B667EEA062872 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/ZCKlcm4cR3qET62khawPeQ/zh-cn_image_0000002810327018.png?HW-CC-KV=V1&HW-CC-Date=20261230T011646Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EBD6F4B1B09F63FCF3BFE2FBF8FF2DD39970BE3E1AD68FE70FCFFA86DDE820F "单击放大")
 2. 选中HSP模块的根目录，鼠标右键点击**构建模块**，启动构建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/wP7bVp2_QpOXllHIwOywPg/zh-cn_image_0000002810327016.png?HW-CC-KV=V1&HW-CC-Date=20261223T001552Z&HW-CC-Expire=31536000000&HW-CC-Sign=CABB4716DA0A5A9F9CA888F8C84061192E05ED46AA49F6F04139A090AF7F2EFC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/NOFk37ypSTOd475x2uzNlQ/zh-cn_image_0000002810327016.png?HW-CC-KV=V1&HW-CC-Date=20261230T011646Z&HW-CC-Expire=31536000000&HW-CC-Sign=4664334A6EB4965BF05F696F15D93EB6799AC7F2365C75666B24987B7B37B89A)
 
    构建完成后，build目录下生成HSP包产物，其中.tgz用来上传至私仓。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/hfcJ3TpSSK22Si4pvb5UHA/zh-cn_image_0000002838446963.png?HW-CC-KV=V1&HW-CC-Date=20261223T001552Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FF3467701A269FC7BA771FEE0A96B6E7CF2333F037FC158EF0ECA990F7CE16F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ljiDMd4ESD6Hid8icskNOw/zh-cn_image_0000002838446963.png?HW-CC-KV=V1&HW-CC-Date=20261230T011646Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EA4224208F5876A456D36F71EC549AFB432BDBAD6373F1C804D15385B4267BC "单击放大")
 3. 将HSP共享包上传至私仓，具体参考[将三方库发布到 ohpm-repo](../doccenter-deveco-studio/ide-ohpm-repo-quickstart.md#section1710514092415)。

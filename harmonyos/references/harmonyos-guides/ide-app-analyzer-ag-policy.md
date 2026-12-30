@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-app-analy
 title: 上架合规体检
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 开发自测试 > 应用与元服务体检 > 上架合规体检
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:45+08:00
+scraped_at: 2026-12-30T09:16:38+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:1cba9957b1be73d22e0c665b683675dd893633bef0790c305298259a403ce07e
+content_hash: sha256:883ee5f9f3b512f323c50a0f11241934adf8e768e1b2beb1c533eaee23fe2c18
 ---
 
 从DevEco Studio 6.1.0 Beta1版本开始，AppAnalyzer新增上架合规体检，针对AppGallery应用的上架合规要求进行检测，提前发现需要重点关注的合规事项，了解应做和不应做的事项，避免常见误区。
@@ -15,19 +15,19 @@ content_hash: sha256:1cba9957b1be73d22e0c665b683675dd893633bef0790c305298259a403
 1. 确保[DevEco Studio与真机设备已连接](ide-run-device.md)，并对应用进行[签名](ide-signing.md)。
 2. 通过以下任意一种方式，打开AppAnalyzer。
    * 点击菜单栏**Tools >** **AppAnalyzer**，打开AppAnalyzer页面。
-   * 在编辑窗口右侧的工具栏，点击**AppAnalyzer**或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/wqFvny9QRAWDGOP0TQMwIQ/zh-cn_image_0000002838712165.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DE3D9622C568034B22F4DF94AC1D88D16EE3DC82C237D236CED6B68041C8689)，打开AppAnalyzer页面。
-3. 点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/RhjPFU_iSn-9lDnGiZ-B1g/zh-cn_image_0000002838712167.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D2A6AC7509F049CDE50254470DE2FD9CD213C7A1AB25CB7EB42A1C8A9716AB6)图标选择Product、Target和构建模式，点击**Apply**后，在AppAnalyzer的首页中可查看对应的编译产物和构建模式。关于Product、Target、构建模式的介绍请参考[配置多目标产物](ide-customized-multi-targets-and-products-guides.md)和[指定构建模式](ide-hvigor-compilation-options-customizing-guide.md#section192461528194916)。
+   * 在编辑窗口右侧的工具栏，点击**AppAnalyzer**或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/waCdwM6HQR6JppL5DrDgiA/zh-cn_image_0000002821823033.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=485B9C2EA0D2D004384444CD7D67BA5CD7ABBFC6E2B098EFB8BB1D7400CE70B4)，打开AppAnalyzer页面。
+3. 点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/8w-JGbSmSSKGrPD-0WgVrw/zh-cn_image_0000002793023086.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=85FA8D07D1616149A792F5FDBB32B6ABE3CC5F453CDDDC1B2193544F711D3555)图标选择Product、Target和构建模式，点击**Apply**后，在AppAnalyzer的首页中可查看对应的编译产物和构建模式。关于Product、Target、构建模式的介绍请参考[配置多目标产物](ide-customized-multi-targets-and-products-guides.md)和[指定构建模式](ide-hvigor-compilation-options-customizing-guide.md#section192461528194916)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/05SNKad1RLKuVLAfW0ZXqQ/zh-cn_image_0000002810592232.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=01300CAC7A88BD57287EA74ABFB8E0B5B0907BFF2F3F8D08601E18DAFD78CF8D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/4l92-jnBSuqyp0mJQo-S5g/zh-cn_image_0000002792863120.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=80FBC61D1041C2E6B3953FDE6AEC0912C56D40E4BBCC7EF3101AAF8D59319D8B)
 4. 在**AppAnalyzer**页面，选择**上架合规体检**，选择预置的体检卡片，或根据需要自定义卡片。
-   * 点击预置的体检卡片开始体检，如需查看卡片包含的体检规则，请点击卡片右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/HCHUxopXRdGlaY5dsN8LdA/zh-cn_image_0000002838712163.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F6CA4844C2F70D27E192C1FE06731624074CC62356C0BDE7BE8A0273ACECE8F)按钮，规则详情请参考[体检规则](ide-app-analyzer-ag-policy.md#section63875091019)。
+   * 点击预置的体检卡片开始体检，如需查看卡片包含的体检规则，请点击卡片右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/1bN2ir0YT3eiuci5H2NQ_g/zh-cn_image_0000002821823035.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=246777A66E693DF2CBA85F3EC51E419B93441AE4DB32C8FD3C0BBEA60C277EA5)按钮，规则详情请参考[体检规则](ide-app-analyzer-ag-policy.md#section63875091019)。
    * 如果需要自定义体检规则，点击**+**，选择体检规则。
-5. 开始体检后，请等待AppAnalyzer完成构建、签名、安装等操作，并根据界面提示，登录应用账号后点击继续按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/vMmlFAtrRxafIX5nP19Eug/zh-cn_image_0000002810592230.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=984E6A54E7B7F76F86DBC19B109A88DAE44923C0C7E51B28EB2A01DA01870F7C)，继续测试；或者无需登录账号，直接点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/fhXxfq1TSTGDfkLA5PcLTw/zh-cn_image_0000002810592228.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFE01F9A857F6DA8FB0960E29A9ED8081B1A543AC6CD7DB24E484B4F6D4E364A)按钮继续测试。在测试过程中，请保持连接的设备为解锁亮屏状态。
+5. 开始体检后，请等待AppAnalyzer完成构建、签名、安装等操作，并根据界面提示，登录应用账号后点击继续按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/H6CRndnVSc67qXgy_8EPWw/zh-cn_image_0000002821743029.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F1703777815D2C9CAAD3911FF7AECE6C4343D6A4DB98BC2BDCBB95AEE00FB49)，继续测试；或者无需登录账号，直接点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/OfJt818KSfua7ZdLgQu5lQ/zh-cn_image_0000002792863126.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B7FA2B70D8CB99EA955158666CACB922709EF2031EF96BD36EC8A004844F3E9)按钮继续测试。在测试过程中，请保持连接的设备为解锁亮屏状态。
 6. 测试完成后，查看测试报告，针对测试不通过的规则，AppAnalyzer会给出应该做和不应该做的事项，以及对应的优化建议。
 
    如果在体检中遇到问题，可点击报告右上角的**User Feedback**向我们反馈。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/kH-uQ826T3q2Q8kr52b2fQ/zh-cn_image_0000002810592234.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABA5C719E9FAC197B2CC8B60539D41C0C074CE15D50B5A0CB5E63C7979F50BDA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/64fbcZ50QRqfjpHPDavaqg/zh-cn_image_0000002792863118.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=02620BF8CD78E1D54C3AECC3CE3B90D61669641D1A40A48C36753242FEBB0FC7)
 
 ## 体检规则
 

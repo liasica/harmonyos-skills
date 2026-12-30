@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-prof
 title: 界面布局
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 优化应用性能 > DevEco Profiler调优工具简介 > 界面布局
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:59+08:00
+scraped_at: 2026-12-30T09:16:54+08:00
 doc_updated_at: 2026-12-17
-content_hash: sha256:bade1ce6acddfaa7ac4ff4b9b55bc9a4669fc7d956a686d01a046c47e30f24b6
+content_hash: sha256:a8a8f36547b8bf5208db02e827c42d1970fb0304cbe7d62f71afd82201bcb55b
 ---
 
 可以通过如下两种方式打开Profiler：
@@ -13,7 +13,7 @@ content_hash: sha256:bade1ce6acddfaa7ac4ff4b9b55bc9a4669fc7d956a686d01a046c47e30
 * 在鸿蒙电脑DevEco Studio图标上右键，选择**调优**，打开DevEco Profiler。
 * 打开DevEco Studio后，在菜单栏点击**运行** > **调优**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/TfGEY3ltRduohwdeHxfPbw/zh-cn_image_0000002838366979.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8CBBF6426E7309E99194344B1178F02753D2E20F0369061A7121296E3393615 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/fpqdpkSFT2qA_WJDyTK2uA/zh-cn_image_0000002838366979.png?HW-CC-KV=V1&HW-CC-Date=20261230T011654Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AED81A694B86B3852973D69A2ADA32A1A259D7F4D92D15DF92AA2AC6664CE90 "单击放大")
 
 DevEco Profiler工具的首页分为两大区域：
 
@@ -23,4 +23,4 @@ DevEco Profiler工具的首页分为两大区域：
 
 ②[数据区](ide-hmos-profiler-data.md)：负责性能数据的可视化呈现。包含工具控制栏、时间轴、泳道区域、详情区域，通过不同泳道展示，直观展示调优详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/nBp2hzgMRUiILgDpQtip6w/zh-cn_image_0000002838446991.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=F379436C3C3A600F875D8AAAFDC1517CF3E9AE457A0DD3F222B9BAD90746209C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/hSlpfYJRSUGx1ejPwLi72g/zh-cn_image_0000002838446991.png?HW-CC-KV=V1&HW-CC-Date=20261230T011654Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BA36A271898F00A75ABA80532D74AAFE9E053D8F6B22744FE1DF1FDE845E107 "单击放大")

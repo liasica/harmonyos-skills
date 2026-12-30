@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-debug-nat
 title: 设置执行点
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 代码调试 > Native代码调试 > 设置执行点
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:44+08:00
+scraped_at: 2026-12-30T09:16:37+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:deaca6bb905f61e7054e7ed32d66db455e4342d386d7408dd9716f0ae93b106c
+content_hash: sha256:1f3e6391fd1a22a0265ae8bd3298e12596e66ce1d04848404883b3eca798fce2
 ---
 
 开发者可以通过“设置执行点”在调试会话期间跳转到编辑器中的任意代码行，并在对应位置设置执行点，跳过当前位置到目标位置之间的所有代码。
@@ -16,10 +16,10 @@ content_hash: sha256:deaca6bb905f61e7054e7ed32d66db455e4342d386d7408dd9716f0ae93
 
 1. 将当前执行指针（代表当前运行位置的橙色箭头）拖动到所需的代码行。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/S0aXbGiWSGCws4Ua8xxSxQ/zh-cn_image_0000002838711331.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=B684E76C1B14CBEAC9F29E0E4E9B3837F5EDEBFBCC17FD21AF2F60A80557CEBB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/kqPlv9NUQ7-TpfRN_4pRMQ/zh-cn_image_0000002792862680.png?HW-CC-KV=V1&HW-CC-Date=20261230T011637Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B8F1CDBC1BF3ED9C53444E1EDADA1C0BCCB67CC2B650AB26CB0CB7067617D10)
 2. 在需要设置执行点的行，点击鼠标右键，在弹出菜单中选择“Set Execution Point to Cursor”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/hLRq_mU3RVaLMvnQNheIyg/zh-cn_image_0000002810591406.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=66576D708D632090D7CF18B6138263BD86E058CEAD73CA43FF89453B6D8821EC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/JogDTYZfTLKYGRQvSyDx5g/zh-cn_image_0000002821742589.png?HW-CC-KV=V1&HW-CC-Date=20261230T011637Z&HW-CC-Expire=31536000000&HW-CC-Sign=77F6F5D7906C62A3C65792F6442B70D1714A655C99602ACC4FCF71764C608FAB)
 
 **说明** 
 

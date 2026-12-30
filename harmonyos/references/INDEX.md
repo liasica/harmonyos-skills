@@ -1,6 +1,6 @@
 # HarmonyOS 文档全量索引
 
-共 17115 篇文档。先在本文件 grep 关键词获取相对路径，再 Read 对应 `.md`。
+共 17116 篇文档。先在本文件 grep 关键词获取相对路径，再 Read 对应 `.md`。
 
 ## 版本说明（`harmonyos-releases`）— 1319 篇
 
@@ -1324,7 +1324,7 @@
 - [应用升级适配指导——向26.0.0升级](harmonyos-releases/upgrade-adaptation.md)
 - [版本号格式调整说明](harmonyos-releases/version-number-26.md)
 
-## 指南（`harmonyos-guides`）— 5621 篇
+## 指南（`harmonyos-guides`）— 5622 篇
 
 - [24h功耗器件分解统计事件](harmonyos-guides/24-hour-battery-usage-event.md)
 - [aa工具](harmonyos-guides/aa-tool.md)
@@ -3698,6 +3698,7 @@
 - [规则总览](harmonyos-guides/ide-app-analyzer-all-rules.md)
 - [附录](harmonyos-guides/ide-app-analyzer-appendix.md)
 - [上架前体检](harmonyos-guides/ide-app-analyzer-before-appgallery.md)
+- [应用与元服务体检常见问题](harmonyos-guides/ide-app-analyzer-faqs.md)
 - [管理体检报告](harmonyos-guides/ide-app-analyzer-history-reports.md)
 - [体检概述](harmonyos-guides/ide-app-analyzer-overview.md)
 - [体检规则](harmonyos-guides/ide-app-analyzer-rules-overview.md)
@@ -4454,7 +4455,7 @@
 - [JSVM_Env API Not Paired](harmonyos-guides/ide-jsvm_env-api-not-paired.md)
 - [JSVM_EnvScope API Not Paired](harmonyos-guides/ide-jsvm_envscope-api-not-paired.md)
 - [JSVM_Reference API Not Paired](harmonyos-guides/ide-jsvm_reference-api-not-paired.md)
-- [JSVM_Reference_Conut API Not Paired](harmonyos-guides/ide-jsvm_reference_conut-api-not-paired.md)
+- [JSVM_Reference_Count API Not Paired](harmonyos-guides/ide-jsvm_reference_conut-api-not-paired.md)
 - [@hw-stylistic/keyword-spacing](harmonyos-guides/ide-keyword-spacing-stylistic.md)
 - [快速插入场景化代码片段](harmonyos-guides/ide-kit-assistant.md)
 - [卡顿丢帧分析](harmonyos-guides/ide-lag-and-frame-loss.md)
@@ -4645,7 +4646,7 @@
 - [工程目录结构介绍](harmonyos-guides/ide-project-structure.md)
 - [工程创建](harmonyos-guides/ide-project.md)
 - [自定义提示词库（Prompts）配置](harmonyos-guides/ide-prompts.md)
-- [发布应用](harmonyos-guides/ide-publish-app.md)
+- [发布应用到AGC](harmonyos-guides/ide-publish-app.md)
 - [启动加载完成快](harmonyos-guides/ide-quick-completion-for-boot.md)
 - [点击操作完成快](harmonyos-guides/ide-quick-completion-for-click-0404.md)
 - [点击操作响应快](harmonyos-guides/ide-quick-response-for-click-0403.md)

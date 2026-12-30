@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-emulator-
 title: 使用工具栏
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 使用模拟器运行应用 > 使用模拟器 > 使用工具栏
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:16+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:cc9f6ff9cea77659225aa20cf4842e44132e437740f41c47122590e62c63d0d2
+scraped_at: 2026-12-30T09:16:36+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:23057280da328f65f8efec1987b7b98aa7c1a749a5f1c352de0473c8ac0638d2
 ---
 
 工具栏上集成了模拟器的各种调试工具和控制选项，其中的扩展菜单栏包含了更加丰富的功能。注意，部分工具栏按键需要在模拟器开机亮屏后才能使用。以下对工具栏的各个按键功能作简要说明：
@@ -38,7 +38,7 @@ content_hash: sha256:cc9f6ff9cea77659225aa20cf4842e44132e437740f41c47122590e62c6
 | 展开 | 仅支持可折叠设备。切换设备形态至展开态。 |
 | 悬停 | 仅支持可折叠设备。切换设备形态至悬停态，并显示折痕避让区。 |
 | 折叠 | 仅支持可折叠设备。切换设备形态至折叠态。 |
-| 三屏 | 仅支持三折叠设备。切换设备形态至左展开，右展开状态。对应[FOLD\_STATUS\_EXPANDED\_WITH\_SECOND\_EXPANDED](../best-practices/bpta-matext-guide.md#section15762231134610)状态。 |
+| 三屏 | 仅支持三折叠设备。切换设备形态至左展开，右展开状态。对应[FOLD\_STATUS\_EXPANDED\_WITH\_SECOND\_EXPANDED](../doccenter-multi-device/bpta-matext-guide.md#设备折叠能力)状态。 |
 | 双屏 | 仅支持三折叠Mate XT设备。切换设备形态至左折叠，右展开状态。对应FOLD\_STATUS\_EXPANDED状态。 |
 | 单屏 | 仅支持三折叠设备。切换设备形态至左折叠，右折叠状态。对应FOLD\_STATUS\_FOLDED状态。 |
 | 左半折，右展开 | 仅支持三折叠Mate XT设备。切换设备形态至左半折，右展开状态，并显示折痕避让区。对应FOLD\_STATUS\_EXPANDED\_WITH\_SECOND\_HALF\_FOLDED状态。  从DevEco Studio 6.1.0 Beta2版本开始支持。 |

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-newarray-
 title: NewArray API Not Paired
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > NewArray API Not Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:8c15c33ede9679ba370423a344158e947496af6e61694c2485673670cfbab1de
+scraped_at: 2026-12-30T09:16:35+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:126a0f2d22e46cf13a972035a12e0364b3a90ffca38bf6919aef0946d7de9cea
 ---
 
 使用operator new[]分配的数组内存，使用完毕后，需及时调用operator delete[]进行释放，避免申请的资源无法回收，造成内存泄漏。
@@ -73,4 +73,4 @@ void NewArrayWithoutDelete()
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

@@ -3,18 +3,18 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-tools-ove
 title: 工具概述
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工具概述
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:34+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:11fc3f30bfb6e21550cec48b3ad326cc0ee12a8a4c17b7a4653141800a33f1ab
+scraped_at: 2026-12-30T09:16:25+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:9d9cd003a60dcba6b9287516aa7e2d016226de6aa5a61e2857cd9cde09ab0432
 ---
 
 ## HarmonyOS应用/元服务开发
 
 ### DevEco Studio集成开发环境
 
-HUAWEI DevEco Studio（获取工具请单击[链接下载](https://developer.huawei.com/consumer/cn/download/deveco-studio)，以下简称DevEco Studio）是基于IntelliJ IDEA Community开源版本打造，面向HarmonyOS应用/元服务开发场景的一站式集成开发环境。提供AI辅助编程、编译构建、UI实时预览、代码调试、性能调优、模拟器等功能，帮助你高效开发HarmonyOS应用/元服务。
+HUAWEI DevEco Studio（获取工具请单击[链接下载](https://developer.huawei.com/consumer/cn/download/deveco-studio)，以下简称DevEco Studio）是基于IntelliJ IDEA Community开源版本打造，面向HarmonyOS应用/元服务开发场景的一站式集成开发环境。提供编译构建、UI实时预览、代码调试、性能调优、模拟器等功能，帮助你高效开发HarmonyOS应用/元服务。
 
-* [CodeGenie AI辅助编程](ide-codegenie.md)：提供HarmonyOS应用开发智能知识问答、代码生成&补全、万能卡片生成、UI界面生成等能力。
+* [DevEco Code](ide-deveco-code-overview.md)：一站式HarmonyOS应用AI开发工具。覆盖代码生成、问题修复、编译构建、功能验证、故障定位等开发旅程，快速开发HarmonyOS应用。
 * 智能代码编辑：[代码编辑](ide-code-edit.md)功能为ArkTS、JS和C/C++编程语言提供代码智能补全、代码重构等能力，帮助你高效编码。
 * 多端双向实时预览：[界面预览](ide-previewer-01.md)功能帮助你在UI编码时快速预览界面在多种设备上的显示效果，查看组件布局，提升UI开发效率。
 * [Hvigor](ide-hvigor.md)轻量级构建工具：支持源码、资源、构建流程的自定义，可以灵活构建差异化的多目标产物。提供Build Analyzer帮助分析构建性能，提升构建效率。
@@ -28,7 +28,7 @@ HUAWEI DevEco Studio（获取工具请单击[链接下载](https://developer.hua
 
 开发一个应用/元服务流程如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/akYpwiSdTDaqtZYRBzMXXg/zh-cn_image_0000002838591009.png?HW-CC-KV=V1&HW-CC-Date=20261223T001534Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C4107939CE1B99DA96750407A4B428CC17A59E8F90DB6EF7A1E9915896329E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/oFbCwSLjT8SJs-wbqz29pg/zh-cn_image_0000002792864002.png?HW-CC-KV=V1&HW-CC-Date=20261230T011625Z&HW-CC-Expire=31536000000&HW-CC-Sign=26E41B4620653A11F3244EFF0B3748C563D76F04C68D8961283FE90B2BF90B91)
 
 **一、开发准备**
 
@@ -74,9 +74,8 @@ HarmonyOS应用/元服务开发、测试完成后，需要[将应用/元服务�
 5. Collect Logs and Diagnostic Data日志回传功能
 6. Operation Analyzer运维服务
 7. AppAnalyzer应用与元服务体检
-8. AI辅助编程工具DevEco CodeGenie
-9. OHPM Index OpenHarmony开源中心仓
-10. API变更查询
+8. OHPM Index OpenHarmony开源中心仓
+9. API变更查询
 
 ## 文档声明
 

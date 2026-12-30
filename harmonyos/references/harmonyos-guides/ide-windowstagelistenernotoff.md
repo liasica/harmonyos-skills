@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-windowsta
 title: WindowStageListenerNotOff
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > ArkTS代码检查规则 > WindowStageListenerNotOff
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:aac2008d241bf6def3bf158e6411bd31cc0fbb77961f759f72b7ec028844be8c
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:c71f4c9b0535f0021c261f86fa3450caa87dff1e16bd7257b0c5621956dadad9
 ---
 
 [WindowStage](../doccenter-references/api/arkts-apis-window-windowstage.md)为窗口管理器，用于管理各个Window实例，在.on()方法使用完毕后，需及时调用对应的.off()方法注销监听，避免导致内存泄漏。
@@ -99,4 +99,4 @@ export class TestNotRelease extends UIAbility {
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

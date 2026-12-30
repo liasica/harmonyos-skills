@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-depl
 title: 单点部署
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 部署指导 > 单点部署
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:35+08:00
+scraped_at: 2026-12-30T09:16:26+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a812a26d30f55c2cec6231862d69f73f08e4de4ebcf1095a86ef284c6c3fed4e
+content_hash: sha256:9469ca168bb518ce625fc755ff3d45444ba228e08d29527ec0a6dcb4df7ec5bd
 ---
 
 **说明** 
@@ -25,7 +25,7 @@ ohpm-repo私仓不允许在Linux或macOS系统中使用root用户启动，请使
 2. 下载ohpm-repo工具包，[点击链接获取](https://developer.huawei.com/consumer/cn/download/ohpm-repo)**。**
 3. 解压ohpm-repo私仓工具包。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/5EhzYOjdQL-zvxG6xbByKA/zh-cn_image_0000002810589904.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E4D15345D6C96E51D7D7C64C0D307A142E9C88510ACF294213D2EDCEA725D95)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/b8dAAECoRXusUsnQ_YEvxQ/zh-cn_image_0000002792863616.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDB915D78F8FE13592D77BD54F1BFF01C8CA75C2C9285BE9E6DE0C001BB7143B)
 
 4. 请将ohpm-repo工具包解压目录中bin目录的路径配置到[系统环境变量](ide-ohpm-repo-faq.md#section1270373714319)path中，执行如下查询命令:
 

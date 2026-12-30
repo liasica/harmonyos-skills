@@ -1,6 +1,6 @@
 # 指南（harmonyos-guides）
 
-共 5621 篇文档。
+共 5622 篇文档。
 
 - [24h功耗器件分解统计事件](24-hour-battery-usage-event.md)
 - [aa工具](aa-tool.md)
@@ -2374,6 +2374,7 @@
 - [规则总览](ide-app-analyzer-all-rules.md)
 - [附录](ide-app-analyzer-appendix.md)
 - [上架前体检](ide-app-analyzer-before-appgallery.md)
+- [应用与元服务体检常见问题](ide-app-analyzer-faqs.md)
 - [管理体检报告](ide-app-analyzer-history-reports.md)
 - [体检概述](ide-app-analyzer-overview.md)
 - [体检规则](ide-app-analyzer-rules-overview.md)
@@ -3130,7 +3131,7 @@
 - [JSVM_Env API Not Paired](ide-jsvm_env-api-not-paired.md)
 - [JSVM_EnvScope API Not Paired](ide-jsvm_envscope-api-not-paired.md)
 - [JSVM_Reference API Not Paired](ide-jsvm_reference-api-not-paired.md)
-- [JSVM_Reference_Conut API Not Paired](ide-jsvm_reference_conut-api-not-paired.md)
+- [JSVM_Reference_Count API Not Paired](ide-jsvm_reference_conut-api-not-paired.md)
 - [@hw-stylistic/keyword-spacing](ide-keyword-spacing-stylistic.md)
 - [快速插入场景化代码片段](ide-kit-assistant.md)
 - [卡顿丢帧分析](ide-lag-and-frame-loss.md)
@@ -3321,7 +3322,7 @@
 - [工程目录结构介绍](ide-project-structure.md)
 - [工程创建](ide-project.md)
 - [自定义提示词库（Prompts）配置](ide-prompts.md)
-- [发布应用](ide-publish-app.md)
+- [发布应用到AGC](ide-publish-app.md)
 - [启动加载完成快](ide-quick-completion-for-boot.md)
 - [点击操作完成快](ide-quick-completion-for-click-0404.md)
 - [点击操作响应快](ide-quick-response-for-click-0403.md)

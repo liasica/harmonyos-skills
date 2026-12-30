@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-websocket
 title: WebSocketListenerNotOff
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > ArkTS代码检查规则 > WebSocketListenerNotOff
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:676be2fa50d5d9b1e19597533a072a43ab506e3030f5e7cbfdd8123a63dde57f
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:8d0b73c92542ac7eaca6677b245cf460495d464c8aaec5e8da0983487b264ae1
 ---
 
 [@ohos.net.webSocket (WebSocket连接)](../doccenter-references/api/js-apis-websocket.md)提供WebSocket客户端与服务端的双向连接能力，在.on()方法使用完毕后，需及时调用对应的.off()方法注销监听，避免导致内存泄漏。
@@ -111,4 +111,4 @@ export class TestNotRelease extends Ability {
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

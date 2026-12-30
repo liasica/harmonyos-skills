@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-filedescr
 title: FileDescriptor API Not Paired
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > FileDescriptor API Not Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f0dce924e1b621a11b6768b1f94245f4c39e88ce454341b18bb98c1d2aab22e7
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:c88a6d7561a8bb77397bf0f5ba63a05fe62c6c6cddcf81ebda5e824615bd14bf
 ---
 
 使用open()打开的文件描述符，使用完毕后，需及时调用close()关闭，避免文件描述符无法回收，造成内存泄漏。
@@ -73,4 +73,4 @@ void OpenFileWithoutClose()
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

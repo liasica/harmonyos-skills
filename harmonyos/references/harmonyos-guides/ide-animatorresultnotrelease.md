@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-animatorr
 title: AnimatorResultNotRelease
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > ArkTS代码检查规则 > AnimatorResultNotRelease
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:569e26b80c9d8339daacd787b6b8ce911388bce11cca6a8f374d5ed7a9cd63bb
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:4e23eb86262b6dc6b2389355a2290d61911b436032bd162f54b6637972abaa28
 ---
 
 通过Animator.create()、Animator.createAnimator()方法创建的AnimatorResult对象，使用完毕后，需及时调用finish()或cancel()方法释放对象，避免导致内存泄漏。
@@ -102,4 +102,4 @@ export struct TestNotRelease {
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

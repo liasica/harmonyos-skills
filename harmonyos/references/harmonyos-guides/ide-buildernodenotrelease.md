@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-builderno
 title: BuilderNodeNotRelease
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > ArkTS代码检查规则 > BuilderNodeNotRelease
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:d1762280748c265e0adcd24bf5e2c76ef2c7327702e77674d9438b4e83462614
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:b321fa60dbbf45aa0a556cb0a8c9268a9e443b230a2a07aa09417d24a7a3fd86
 ---
 
 通过构造函数创建的BuilderNode对象，使用完毕后，需及时调用dispose()方法释放对实体节点的引用，避免导致内存泄漏。
@@ -105,4 +105,4 @@ export struct TestNotRelease {
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

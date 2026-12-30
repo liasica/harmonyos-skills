@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-eventhubl
 title: EventHubListenerNotOff
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > ArkTS代码检查规则 > EventHubListenerNotOff
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:496db03c5b3f3dbbbadbcad841a1a774657d1e87a72496631d99bf9bcfd18c68
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:308db7ce4c18999af7e16ed1a0e4c3398bf91564d7a286c6a6e09c0f2a1a48b6
 ---
 
 [EventHub](../doccenter-references/api/js-apis-inner-application-eventhub.md)是基于发布-订阅模式的事件通信机制，主要用于UIAbility组件与UI的数据通信，在.on()方法使用完毕后，需及时调用对应的.off()方法注销监听，避免导致内存泄漏。
@@ -100,4 +100,4 @@ struct TestNotRelease {
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

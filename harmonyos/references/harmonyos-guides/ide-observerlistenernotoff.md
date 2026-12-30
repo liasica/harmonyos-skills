@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-observerl
 title: ObserverListenerNotOff
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > ArkTS代码检查规则 > ObserverListenerNotOff
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:866043a5d6406a2ca82ce780c7a613c5ec1862cbf4129125e4eec7c792fe29d4
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:522b9e48c8e49a9dcd904b3dc4763b6e9ec3cbfd558ba298038904c8c8a0eac8
 ---
 
 [@ohos.telephony.observer](../doccenter-references/api/js-apis-observer.md)电话服务状态监听提供订阅管理功能，可订阅网络状态、信号状态、通话状态等变化事件，在.on()方法使用完毕后，需及时调用对应的.off()方法注销监听，避免导致内存泄漏。
@@ -86,4 +86,4 @@ export class TestNotRelease extends Ability {
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

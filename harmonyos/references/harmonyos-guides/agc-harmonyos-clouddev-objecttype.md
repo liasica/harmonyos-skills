@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos
 title: 创建对象类型
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 端云一体化开发 > 开发端云工程 > 开发云侧工程 > 开发云数据库 > 创建对象类型
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:36+08:00
+scraped_at: 2026-12-30T09:16:28+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:7dc691e1397b1432361095048c6f2a2a9eea7c985239240bec44e142796f31dd
+content_hash: sha256:5f311419011166d1069550be8bd67ff2a42fc09ac66a83f7666b7bcdc005cb74
 ---
 
 对象类型（ObjectType）用于定义存储对象的集合，不同的对象类型对应的不同数据结构。每创建一个对象类型，云数据库会在每个存储区实例化一个与之结构相对应的对象类型，用于存储对应的数据。
@@ -14,7 +14,7 @@ content_hash: sha256:7dc691e1397b1432361095048c6f2a2a9eea7c985239240bec44e142796
 
 1. 右击“clouddb/objecttype”目录，选择“New > Cloud DB Object Type”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/95vxlULpQOKR_I0WZN5oJQ/zh-cn_image_0000002416494957.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=9819DB51793157DD9781DEAEDB8BB2474B187B7A63C4031C77303CCA0F7B6284)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/XM4w2jv7QOiGnEzZAUWsZw/zh-cn_image_0000002416494957.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EFE5039C6578E9B8593B5B39745B6A1684E676E042785D08C2E1D11846B5A72)
 
 2. 输入对象类型名称（下文以“objecttype1”为例）后，点击“OK”。
 
@@ -26,11 +26,11 @@ content_hash: sha256:7dc691e1397b1432361095048c6f2a2a9eea7c985239240bec44e142796
    * 必须以字母开头，以字母或者数字结尾，不允许以“sqlite\_”开头，不允许以下划线（\_）结尾。
    * 不允许使用如下系统保留名称： naturalbase\_metadata、objecttypeinfohelper、t\_data\_upgrade\_info、t\_index\_schema、t\_nstore\_config、t\_schema\_negotiate\_info、t\_metadata\_schema、t\_nstore\_permission、t\_system\_config。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/ebuoOVLSRwS4UR6VbbK2xQ/zh-cn_image_0000002179498152.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=E09F0A4C3E77A2130033A7CC5F7F274502F1F861DC2225CA48FBD8F9D6FD74DE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/4-VtMaLsS9iq5E9fYgZDSQ/zh-cn_image_0000002179498152.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BA65F726EF030A2B1A62017FD04104C9540836AC425459C2504774A21364B5D)
 
    “clouddb/objecttype”目录下生成并打开新建的对象类型JSON文件“objecttype1.json”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/x6iud8KvSZqN-AgBvH1iaQ/zh-cn_image_0000002179338468.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=36C63949F3E64A2864356217086A6D2B826BE00AD8CB212E34933D21A84075DD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/i-xO57U1ROmHAkUBIJFo8w/zh-cn_image_0000002179338468.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB3F3C7869A152C20FF7B964A89C0252754D3FF04D95339C0F0D45F6771CB0DD)
 3. 在“fields”中为该对象类型配置字段信息。
 
    | 参数 | 必选(M)/可选(O) | 说明 |
@@ -54,7 +54,7 @@ content_hash: sha256:7dc691e1397b1432361095048c6f2a2a9eea7c985239240bec44e142796
    | price | Double | - | - | - | - |
    | publishTime | Date | - | - | - | - |
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/JULem7AvQjeR-umD51v9BA/zh-cn_image_0000002214858781.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE19C76B2264D1AD1D00023456E57D35FE3E977B62124E6805F5BB9C4B707C9F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/UnETVHwoSTCQ-ijQQqbPHg/zh-cn_image_0000002214858781.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF613B823D4DB853EC155FA726817F1D44554BF5059AFA805DBF23AE09BD4817)
 4. 在“indexes”中为该对象类型配置索引、索引包含的字段、以及索引包含的字段的排序方式。
 
    | 参数 | 必选(M)/可选(O) | 说明 |
@@ -70,7 +70,7 @@ content_hash: sha256:7dc691e1397b1432361095048c6f2a2a9eea7c985239240bec44e142796
    | id\_Index | id | ASC |
    | price\_Index | price | DESC |
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/8Z3kN5FbTHmGeNyZMlS1Xw/zh-cn_image_0000002179338460.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AF8B55865D8FE86D622A9C4B477F2E4F3A9CBD6943A0E755B4A5133A25D668C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/4v9eiYzASU2YaJn0J6h-Fw/zh-cn_image_0000002179338460.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=594432F5F82BF7881589A81F6220E75A81B694239500600392D572C8575C1230)
 5. 在“permissions”中设置各角色是否具有该对象类型的Read、Upsert（包含新增和修改）和Delete权限。
 
    | 参数 | 必选(M)/可选(O) | 说明 |
@@ -91,4 +91,4 @@ content_hash: sha256:7dc691e1397b1432361095048c6f2a2a9eea7c985239240bec44e142796
    | Creator | √ | √ | √ |
    | Administrator | √ | √ | √ |
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/zsP72ylcSRiNWXYWE0DPVQ/zh-cn_image_0000002214858785.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F88B88B0B9A777CA5C46E90BADE0753E60B66A24DE3E17C7CCDB8FC13D89AD2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/cHmpFtmHQWK4QWyOpVMDSw/zh-cn_image_0000002214858785.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=C34DED835A98B34ED0D378EA5F229AD0B449E1CE1E84FAA609FF773ADE6BC531)

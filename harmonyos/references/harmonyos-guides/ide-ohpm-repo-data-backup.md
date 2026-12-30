@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo
 title: 数据备份
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 附录 > 数据备份
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:35+08:00
+scraped_at: 2026-12-30T09:16:26+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:615f422f8b2cbb2e7a7977d9b284efdba4888d036013db45506e01684622fdf3
+content_hash: sha256:4c460016ae90d4c7a586f85e47b5fa25fdd7f3c63db519d8f7db48694fd09fc0
 ---
 
 数据迁移或者版本升级之前请务必进行数据备份，以免重要数据丢失，无法回滚。备份的内容包括**ohpm-repo**中**<deploy\_root**>部署根目录内的数据、db元数据以及store三方包数据。
@@ -23,7 +23,7 @@ ohpm-repo在版本1.1.0之前不支持配置<deploy\_root>，都采用默认值�
 
 如果配置文件中db，storage，logs和uplink的存储路径可配置，且存储位置不在ohpm-repo部署根目录<deploy\_root>中，请找到对应目录进行数据备份。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Ff8Gn-52QiW1WXoQC2ORfw/zh-cn_image_0000002838589957.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7FB083CA08A942B73C2AF88B68B4752ADB542565AC71236F99F7051FFAE4EA9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/8q8cCFGrS4uFTOnLBae2GQ/zh-cn_image_0000002821823517.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=63924E4957933000EAF12A59B94B96F8C82A089E4D82AD8B11E458EE451D99EB "单击放大")
 
 ## 备份<包存储目录>和<mysql>
 
@@ -33,8 +33,8 @@ ohpm-repo在版本1.1.0之前不支持配置<deploy\_root>，都采用默认值�
 
 * 如果您的配置项db使用了mysql存储，请根据配置的数据库名，备份结构和数据。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/NyCcmqxiTYeSNyYiXnCXZA/zh-cn_image_0000002838589959.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=D719A87A62625746B6E17BA8CC7A8EF5B751E84CF18A9875A497714E1430B1B8 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/3weCGR79R-yCcXbhjjWMww/zh-cn_image_0000002821823513.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=46F04CD156832011B9ACB45105F607D9B3375775A77D75339B61843A77586D66 "单击放大")
 
 * 如果您的配置项store使用了Sftp存储或自定义存储插件存储，请根据配置的存储目录，进行备份（图片以sftp存储举例）
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/MPrDQ3l6QZKN4ozOfY3Q2w/zh-cn_image_0000002810430040.png?HW-CC-KV=V1&HW-CC-Date=20261223T001535Z&HW-CC-Expire=31536000000&HW-CC-Sign=16FF4956D417C23306D685B34ADDE988B81AE031199DD2A988B091E73DC24886 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/2WheTcGHTh2rxzdROPQ9yw/zh-cn_image_0000002792863596.png?HW-CC-KV=V1&HW-CC-Date=20261230T011626Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0EB45A45B522E2555F74FD01150159DAA8DE720A31F0E59B1A04145C4B7568C "单击放大")

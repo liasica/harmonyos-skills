@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-emulator-
 title: 自定义屏幕配置
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 使用模拟器运行应用 > 修改模拟器 > 自定义屏幕配置
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:43+08:00
+scraped_at: 2026-12-30T09:16:36+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:c93fca3f33c83ce1e8438885c27ad3f86d1b6ee314cb1fb2c8868cb396e28c41
+content_hash: sha256:603ee226b089590b1475b7a373099912f871a228ed8460d38ea1d0e219f8ad83
 ---
 
 从DevEco Studio 6.0.0 Beta1版本开始，模拟器支持自定义屏幕配置，支持在创建新的模拟器时自定义，具体请参考[创建模拟器](ide-emulator-create.md)，或者对已创建的模拟器进行修改，具体参考以下步骤。
@@ -18,9 +18,9 @@ content_hash: sha256:c93fca3f33c83ce1e8438885c27ad3f86d1b6ee314cb1fb2c8868cb396e
 
 ## 操作步骤
 
-1. 在模拟器关闭状态下，点击模拟器的修改按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/2chOu63iTbSi3jjYbdCdgA/zh-cn_image_0000002838589867.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED0D69AA1B2FA8266A8628CE0CDD16F1C885C726F4DF1F858750C75E2B467DCE)，进入Virtual Device Configure界面。
+1. 在模拟器关闭状态下，点击模拟器的修改按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/Dr7krF_bTsCKbSndIxbNxA/zh-cn_image_0000002821821977.png?HW-CC-KV=V1&HW-CC-Date=20261230T011636Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7C7B375D259AA500A0D1D7454EACF01B5F0F22346A5BF73842841DB98692A3C)，进入Virtual Device Configure界面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Tn1w1dwhSUeKBpaUFX_ynQ/zh-cn_image_0000002838709877.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE2624F9AC9983DB8A1DFC1CF0E20CA058C8B6A41E9E134ABBBFDFD29D69FF4F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/u97VuMgET5CPm-IalKVqPw/zh-cn_image_0000002793022026.png?HW-CC-KV=V1&HW-CC-Date=20261230T011636Z&HW-CC-Expire=31536000000&HW-CC-Sign=554705EC6846F1E1BA54364480C2BC37785AFB1A32A1D34AC490D72B31C979B1 "单击放大")
 2. 点击**Customize**按钮，可以自定义设备的屏幕尺寸、分辨率和DPI配置，取值范围参考界面提示。
    * **Screen size：**屏幕的对角线长度，单位为inch。
    * **Resolution**：分辨率，宽度和高度，单位为px。
@@ -28,4 +28,4 @@ content_hash: sha256:c93fca3f33c83ce1e8438885c27ad3f86d1b6ee314cb1fb2c8868cb396e
 
    确认所有参数后，点击**Finish**完成修改，并保存为新的预置配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/am6rGAigTVK2p3K8W-HqFg/zh-cn_image_0000002838709883.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE6EDB18F27013FF66AB44C45AAD01290925BDC2F99259316CF6B8F398080C9E "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/8w46LRNMSzOVLSckCCM2XQ/zh-cn_image_0000002821741983.png?HW-CC-KV=V1&HW-CC-Date=20261230T011636Z&HW-CC-Expire=31536000000&HW-CC-Sign=9887EFABF1628A3373869983FC45BC3564B9AF31190083C845B9EAE4A4526A7D "单击放大")

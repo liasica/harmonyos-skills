@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-log-postb
 title: 日志收集和诊断数据
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 附录 > 日志收集和诊断数据
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:46+08:00
+scraped_at: 2026-12-30T09:16:39+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:0bedc137ce268d988ee6eadae3051491b36e42600f05a3e95dc5226538c6d4ec
+content_hash: sha256:a0c93e7f852a3ca70f83131df9f50770b0d7ce06d8d36b20f4dc275f36042f33
 ---
 
 若开发过程中遇到DevEco Studio卡顿、卡死或其他故障时，可通过如下两种方式回传日志信息，帮助DevEco Studio提升稳定性体验。
@@ -18,22 +18,22 @@ content_hash: sha256:0bedc137ce268d988ee6eadae3051491b36e42600f05a3e95dc5226538c
 
 可点击**DevEco Studio** **Error**问题弹窗中的**Send Report**，点击**OK**后向DevEco Studio回传日志信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/ejKekTrwR6mEKNg_23Uq1A/zh-cn_image_0000002838711903.png?HW-CC-KV=V1&HW-CC-Date=20261223T001546Z&HW-CC-Expire=31536000000&HW-CC-Sign=07B09181EAEC5C0B155841B6A2F1A91912709890DCB38AFA7CA43E20C8551CD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/tHZF8-V-QueTt7vEVAwYcA/zh-cn_image_0000002793023576.png?HW-CC-KV=V1&HW-CC-Date=20261230T011639Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB61CD5B71AF1B5990025127CCEC56199C486215ABE68FC48AA7E28DE55B8740)
 
 **方式二**
 
 1. 开发者需要开启数据采集功能，请在**File > Settings**（macOS为**DevEco Studio > Preferences/Settings**）**> Appearance & Behavior > System Settings > Data Sharing**设置界面，勾选**Send usage statistics**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/ZVK1ZEQvQeS3xqlIqlsgAw/zh-cn_image_0000002838591889.png?HW-CC-KV=V1&HW-CC-Date=20261223T001546Z&HW-CC-Expire=31536000000&HW-CC-Sign=C49059832348579638351559D06F04E73998EFA084B776E14767CF43DE2AB672)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/lQRViN39SFWdcvBMHs0jRQ/zh-cn_image_0000002821823521.png?HW-CC-KV=V1&HW-CC-Date=20261230T011639Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5C673A8465EF0498688934B519319F30996D4C66C30A40C8FEBE6360ED7C65E)
 2. 回传DevEco Studio日志信息。
 
    * 26.0.0及以上版本
-     1. 点击菜单栏**Help > Collect Logs and Diagnostic Data**或点击工具窗口右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Ac2GtcQwTl-jaTnLv2HnLw/zh-cn_image_0000002810591968.png?HW-CC-KV=V1&HW-CC-Date=20261223T001546Z&HW-CC-Expire=31536000000&HW-CC-Sign=045CEE55A61DC1B7F4909B1ED34A2B68F5D3EACDC0566D7345F55BF311C9EE70)Feedback按钮。
+     1. 点击菜单栏**Help > Collect Logs and Diagnostic Data**或点击工具窗口右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/P0l01uMIRkmuXa5M92NO0Q/zh-cn_image_0000002792863598.png?HW-CC-KV=V1&HW-CC-Date=20261230T011639Z&HW-CC-Expire=31536000000&HW-CC-Sign=90F13B032E8B1A388284273F9B0BC0C1371954EDA86137B478AA38AD51FA41A3)Feedback按钮。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/F9Z4cJnVTrGzpnViJaHnZQ/zh-cn_image_0000002810431972.png?HW-CC-KV=V1&HW-CC-Date=20261223T001546Z&HW-CC-Expire=31536000000&HW-CC-Sign=C337796961E79945D01BD2C4E549E507B1CED290D2AE466E69D890E032D1681E "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/tYIQSSSCR_ujPoTUC6Pftw/zh-cn_image_0000002793023568.png?HW-CC-KV=V1&HW-CC-Date=20261230T011639Z&HW-CC-Expire=31536000000&HW-CC-Sign=17B52F9B52D2A9B94724970EA21368B6D7214789B8D080F42C9FCF072FCB18FA "单击放大")
      2. 在**Problem Description**中填写问题描述，点击**Add**可上传图片或视频文件，点击**View Details**查看和选择要上传的.log文件。若需上传日志文件，请勾选**Upload DevEco Studio Logs。**点击**Submit**，向DevEco Studio回传日志信息。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/pLfr2B_2SuGmI6fNFRHBqQ/zh-cn_image_0000002838711909.png?HW-CC-KV=V1&HW-CC-Date=20261223T001546Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9DE70BDD92C5A27769A2CB134B3A6050016327BC9FAA5EC48108CDFB780723A)
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ITs-tltvRoKx15Sg7jEgNg/zh-cn_image_0000002792863612.png?HW-CC-KV=V1&HW-CC-Date=20261230T011639Z&HW-CC-Expire=31536000000&HW-CC-Sign=3151FDFBDF39B102B011CA688B88FF34100B029EC06FC27530F8FB3DD2A09C77)
 
         **说明** 
 
@@ -41,7 +41,7 @@ content_hash: sha256:0bedc137ce268d988ee6eadae3051491b36e42600f05a3e95dc5226538c
    * 26.0.0以下版本
      1. 点击菜单栏**Help > Collect Logs and Diagnostic Data。**
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/aW933kR7R3aYy7Ifs5JqRg/zh-cn_image_0000002810591974.png?HW-CC-KV=V1&HW-CC-Date=20261223T001546Z&HW-CC-Expire=31536000000&HW-CC-Sign=490026EBBC52F10C9FA096DFE474F025486F815DD8D5B31E5DB9874F43541AAE "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/WjQzEAS3Q_SQlATS01jBOA/zh-cn_image_0000002793023572.png?HW-CC-KV=V1&HW-CC-Date=20261230T011639Z&HW-CC-Expire=31536000000&HW-CC-Sign=91B43F01C0594696D2631585E3FD27821451E31BD4FA810326A37912E9AC52BE "单击放大")
      2. 选择.log文件后，点击**OK**向DevEco Studio回传日志信息。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/sSsoh6cqQL6V69tCohWJag/zh-cn_image_0000002810431978.png?HW-CC-KV=V1&HW-CC-Date=20261223T001546Z&HW-CC-Expire=31536000000&HW-CC-Sign=385F9CCB8DAB1597D40AF8B71462EF2F657C82A046173CC9C3015C2E565B6BE2 "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/X3MHPmU0RuCelTfwWRzYcg/zh-cn_image_0000002792863602.png?HW-CC-KV=V1&HW-CC-Date=20261230T011639Z&HW-CC-Expire=31536000000&HW-CC-Sign=46B6A409C8CC210BD185D20C4ECFC1B6F6CEAFB6E18759D138908CA7FB1A8106 "单击放大")

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-inst
 title: ohpm install
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm install
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:50+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:9303f04b4fab35dc0eb1a6894a5770b12762533071df27cde32f78d5b5297871
+scraped_at: 2026-12-30T09:16:44+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:63cc4129dde3c35b1a9b0509fe04e00853b11a3217dfbcfbc7f459334b32f045
 ---
 
 安装三方库。
@@ -91,7 +91,7 @@ alias: i
 
 ### no-save
 
-* 默认值：true
+* 默认值：false
 * 类型：boolean
 
 可以在install命令后面配置--no-save参数，安装的三方库信息将不会写入 oh-package.json5 文件中。不配置参数时，安装的三方库信息将写入oh-package.json5文件中。
@@ -262,7 +262,7 @@ ohpm install @ohos/lottie
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/zqzH6vlCR1u_gohV4dToWQ/zh-cn_image_0000002810432260.png?HW-CC-KV=V1&HW-CC-Date=20261223T001549Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BFDA5818F42394EBB1251106445162DA79E17EF85806FDD3A88F34102CAD077 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/fIsM_WNaTn-a6fEzkLtjcA/zh-cn_image_0000002821743865.png?HW-CC-KV=V1&HW-CC-Date=20261230T011643Z&HW-CC-Expire=31536000000&HW-CC-Sign=4360A1A3D370F40EDBE4B3690FE23757592728AC535DE12CBF6C9FF16952F948 "单击放大")
 
 ## oh\_modules
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-arkwebres
 title: ArkWebResponse API Not Paired
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > ArkWebResponse API Not Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:1383afa1b10658f91a745e1b9620b758daf705e2379c78bde6bbb06b031ee461
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:e50714d1a7f983011f578dda02f0be7d66330d333f1d8ec405ce4e8e0f339640
 ---
 
 使用OH\_ArkWeb\_CreateResponse()创建的ArkWeb响应对象，使用完毕后，需及时调用OH\_ArkWeb\_DestroyResponse()进行销毁，避免响应对象无法回收，造成内存泄漏。
@@ -75,4 +75,4 @@ void CreateResponseWithoutDestroy()
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

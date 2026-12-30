@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-imagesour
 title: ImageSourceNotRelease
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > ArkTS代码检查规则 > ImageSourceNotRelease
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0ba65bd6e6712c21339fa62354235e0399e440ea6ae616496fceda7d3d75d8dc
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:552e59db1fe9ef906ce53e3891f13e408402fd99c606affe660e73bffd0ef5a5
 ---
 
 通过image.createImageSource()方法创建的ImageSource对象，使用完毕后，需及时调用release()方法释放对象，避免图片占用过大内存。
@@ -76,4 +76,4 @@ export class TestNotRelease extends UIAbility {
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

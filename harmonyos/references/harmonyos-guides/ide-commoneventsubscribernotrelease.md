@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-commoneve
 title: CommonEventSubscriberNotRelease
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > ArkTS代码检查规则 > CommonEventSubscriberNotRelease
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:59cfd8052efbcb86b71a9297394192fb713e3f2a8ecf71b243a168e8029805a4
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:dd3a0edc64c0f20421307dc18dabffd8963e128826cabfb99e4538c4f0b4f572
 ---
 
 通过commonEventManager.subscribe()方法注册的CommonEventSubscriber对象，使用完毕后，需及时调用commonEventManager.unsubscribe()方法取消订阅并释放资源，避免导致内存泄漏。
@@ -137,4 +137,4 @@ export class TestNotRelease extends UIAbility {
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

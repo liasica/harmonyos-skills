@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-napiscope
 title: NapiScope API Not Enabled Or Paired
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > NapiScope API Not Enabled Or Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:d2dacd6809a388e1ed52ff6b9383384f12ff39c07f297c27b70c75fbadbe5497
+scraped_at: 2026-12-30T09:16:35+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:f86a269f7615e09ba2b1204ddde2023631c604b7cd81a980b571a5dfc479998f
 ---
 
 在异步执行函数中，napi\_value需要使用napi\_handle\_scope进行管理，即在napi\_value使用前添加napi\_open\_handle\_scope，在 napi\_value使用后添加napi\_close\_handle\_scope，避免napi\_value对象无法回收，造成内存泄漏。
@@ -106,4 +106,4 @@ void CallbackUvWork(CallbackContext *context) {
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

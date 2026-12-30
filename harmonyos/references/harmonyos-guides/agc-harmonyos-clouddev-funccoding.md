@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos
 title: 开发函数
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 端云一体化开发 > 开发端云工程 > 开发云侧工程 > 开发云函数 > 开发函数
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:36+08:00
+scraped_at: 2026-12-30T09:16:27+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:358829f366ca86b1f3a296348804d2933338d9f6e5b048c24b8c0afd972884b7
+content_hash: sha256:45d5e6e3e276b0e8355f2714d98a030aef39a5323c43cc70b313081886da74c5
 ---
 
 函数创建并配置完成后，您便可以开始编写函数业务代码了。
@@ -80,8 +80,8 @@ content_hash: sha256:358829f366ca86b1f3a296348804d2933338d9f6e5b048c24b8c0afd972
 
    右击“package.json”文件，选择“Run 'npm install'”菜单，也可以实现依赖包安装。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Cn8IckS4QFK3CMyt8Jfbqg/zh-cn_image_0000002425891501.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=616E82F17CABD361E0E126F033C77ED1A3C010EB75A82EC638C33812E076138A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/rKamf-i3TqSxbQ6DPfPWdQ/zh-cn_image_0000002425891501.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2AF346238B105D6F5A9B7DEFA1CA846E377C998CCE7E392995061F88B0161AB)
 
    所有安装的依赖包都会存储在当前函数的“node\_modules”目录下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/qDZCAFLySuCnUtD5VY2g3Q/zh-cn_image_0000002392213118.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=63E19F67AC1E13B6D41CBCAF8D3DF0F56D761F604F94EEBC3BA1116154EDFAC4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/kyNgM-r9Spemrq8LzCJjAQ/zh-cn_image_0000002392213118.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8612A65454CB34621F630D258275080D13F3588DAFBEE629CF5BE09FA2D2F7C)

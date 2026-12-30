@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos
 title: 调试函数
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 端云一体化开发 > 开发端云工程 > 开发云侧工程 > 开发云函数 > 调试函数
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:36+08:00
+scraped_at: 2026-12-30T09:16:27+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:fef0944a80ef0a3d064181d87f0ed70b449b4990800e3318a0443a6da298c717
+content_hash: sha256:5d4b9c8b850b872f2fd4c708b0dd99cac079438d627ea943ab2aa57938b9c438
 ---
 
 函数开发完成后，您可以对函数进行调试，以验证函数代码运行是否正常。
@@ -36,38 +36,38 @@ content_hash: sha256:fef0944a80ef0a3d064181d87f0ed70b449b4990800e3318a0443a6da29
    * 直接从当前路径下Debug，使用的是默认的Debug配置，您也可[自定义Debug配置](agc-harmonyos-clouddev-debugfunc.md#section65830284215)。自定义Debug配置后再从此路径下Debug，将优先采用自定义Debug配置。
    * 如需批量调试多个函数，右击“cloudfunctions”目录，选择“Debug Cloud Functions”，即可启动该目录下所有函数。如“cloudfunctions”目录下同时存在云函数和云对象，将会启动所有的云函数和云对象。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/9ApJVHkyTcqjybleN7nMIw/zh-cn_image_0000002214858717.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B4B4038F75B8A97D6BBBA94FDD5BFD29053AE2311F27C9105956B64AEC07E7A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Zp4k39ArQDeGuprwiLF83g/zh-cn_image_0000002214858717.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=B691C045969A31E4AAE0B9E85A07AF7F0DF214CA2EF2C8A951C230652001D865)
 2. 在下方通知栏“cloudfunctions”窗口，查看调试日志。如果出现“Cloud Functions loaded successfully”，表示函数成功加载到本地运行的HTTP Server中，并生成对应的Function URI。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/bpl5B-RGSna576KQTgcq1g/zh-cn_image_0000002214704369.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF437EFCE1426D254132110B585B60E4F2B7D379772354AAD3F9543974E5EBC7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Yc1TwQmxQ7u3ybq-EgtFPw/zh-cn_image_0000002214704369.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3D7ACDB2F562BBFA3AD3F126F30B801F8DA281E53899704EBB8AF450B49090E)
 3. 如需设置断点调试，在函数代码中选定要设置断点的有效代码行，在行号（如下图行15）后单击鼠标左键设置断点（如下图的红点）。
 
    设置断点后，调试能够在断点处中断，并高亮显示该行。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/oltMx_6nT5axaV5jcnskSg/zh-cn_image_0000002533684069.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CBFD297EC49625306F67DE588BF4AC48F9413983C56A2294199AA500DBD2DF7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/ix5HyJ8jTnqRd244dqW2Fw/zh-cn_image_0000002533684069.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BA6706983EB6269DC9F1150FFE5699776F1811A8A2DEC769A50724078B0A699)
 4. 在菜单栏选择“View > Tool Windows > Cloud Functions Requestor”，使用事件模拟器（Cloud Functions Requestor）触发函数调用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/iE5eAKj1Szy74tgyTidNRA/zh-cn_image_0000002179338456.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC7907B1DC7CDBE7E7776782B70325BC87CE4C6C02D1F5BAB4FA517AF7790437)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/rQLurddqT-iWzHjtKY9HFA/zh-cn_image_0000002179338456.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=A328ED0ED9B31C0DBE723518840D0E2FE8D994EC3A47C22D106D50BC56E0847E)
 5. 在弹出的“Cloud Functions Requestor”面板，配置触发事件参数。
    * Cloud Function：选择需要触发的云函数，此处以函数“my-cloud-function”为例。
    * Environment：选择函数调用环境。此处选择“Local”，表示本地调用。
    * Event：输入事件参数，内容为JSON格式请求体数据。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/CdCIYGPlQAGK_vsAdy7i0g/zh-cn_image_0000002179338412.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE3A84EA6E8B89DD3C65E4F4909B12B1E5BC00EE32DDA7D2C9A9B092657592F7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/TeaIP919TmyFJcangdeDUw/zh-cn_image_0000002179338412.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2E9857248FF02262ECA82D2EFBB0F71ECF6688C28E325B311C3BA3B126F9EED)
 6. （可选）点击“Save”，可保存当前触发事件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/_XaQjszkTSmS21DZE6gN6A/zh-cn_image_0000002179498072.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=16BE89C1C367B25CE1F7D9CDC6ED8FA5076ED65FCA7A1314746B03D4F18E8B6A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/KYJox90pS-SzvF9Z1rlBMQ/zh-cn_image_0000002179498072.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=07A6E6B0FE2958DB017D56EED92BA72FFF1B4AC58A84BD6E10072EE0AC528FBF)
 
-   点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/nOY39T4HQmSurQ9xkIbxiw/zh-cn_image_0000002179498132.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=873D6651D3F3D27B3A21F0C2C148D9D7BA54DFCBA77651BA3172F99B8CAB5A77)可展开保存的触发事件，后续可直接点击“Load”加载事件。对于不需要保存的触发事件，也可以点击“Delete”删除。
+   点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/ukxcW1utTeyctU6IEzN4Fw/zh-cn_image_0000002179498132.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=20A62AF236C1E1036A11A574403B581908C122CD2E7E6ADA7093C93F687BB476)可展开保存的触发事件，后续可直接点击“Load”加载事件。对于不需要保存的触发事件，也可以点击“Delete”删除。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/dJd6gtxmRMqZhohSL0PE4A/zh-cn_image_0000002278063192.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=D121D71E277146C5E00A0ABA5AD1BC91DDBC87EC36C9BDD6C113FC054D16E37C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/cnkp13PbQwuf55G0saRgCA/zh-cn_image_0000002278063192.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C78C826A98544CE3E870786DBD3308F26B4D6567ACFB7D46F7368D125670F0D)
 7. 点击“Trigger”， 将会触发执行用户函数代码。执行结果将展示在“Result”框内，“cloudfunctions”窗口同时打印调试日志。
 
    **说明** 
 
    “Result”框右侧的“Logs”面板仅用于在[通过远程调用方式调试函数](agc-harmonyos-clouddev-debugfunc.md#section123191549587)时查看日志。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/V3xYJ-_ZR1SW5jyfKu4G3A/zh-cn_image_0000002503613920.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=28FB2FE1E52DE8B911AD330EAE622DFB9FB9542CB8E10DAA01823519EA3CD955)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/pDrtdApeSAC8o-8PyygyyQ/zh-cn_image_0000002503613920.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=37123C6CA45903D69963E09B0DCD069A56643D5677D2C45AB84A7514C1DEAC8C)
 8. （可选）如[配置了环境变量](agc-harmonyos-clouddev-debugfunc.md#li15793566149)，可将变量信息传入到函数执行环境中，用于函数运行时读取。
 
    ```screen
@@ -76,9 +76,9 @@ content_hash: sha256:fef0944a80ef0a3d064181d87f0ed70b449b4990800e3318a0443a6da29
 
    如下图，函数“my-cloud-function”配置了环境变量“env1”，可成功访问环境变量“env1”的值“value1”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/DYkl_xUjRPCKH70AQeCQqg/zh-cn_image_0000002503615754.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=22CEF4CAC5BF37ACCED3B4534A99638DCEB24CADB74B94F72B7AE29C8304B662)
-9. 点击菜单栏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/VpbV3yVLSs-MupJQrJtpHA/zh-cn_image_0000002179338396.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F6FF582209F673829E2D05EBC236606A93C69C26F27F9E402DE50C2D69F8D9D)，可停止调试。
-10. 根据调试结果修改函数代码后，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/5H5NrBLZSE2T5oKvjbYSSw/zh-cn_image_0000002179338420.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=69ABF928AE327796E18A1D5EC937325D3EAF8E9DF0BBAD04E3780F0DC33A383D)重新以Debug模式启动调试，直至没有问题。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/DXjOMijwSbG-q5PE6EJKcg/zh-cn_image_0000002503615754.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=96AD6A5ADAF30546AB7EBA6D4CB689CF8CC0ACFD963736BF623C231F9B556426)
+9. 点击菜单栏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/KO97fdaqRySijo_SGgXUcQ/zh-cn_image_0000002179338396.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4CC498B160411B17AAFC21C35A2859FB4537416AB451098A2DDD539EEC90187)，可停止调试。
+10. 根据调试结果修改函数代码后，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Ug9HH4MlQi6EWrF9lcdO2Q/zh-cn_image_0000002179338420.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB515068AFD3A16FFA322C4DE8B4675407D2B3DBB4DCEB1512DF08B430CDD6EB)重新以Debug模式启动调试，直至没有问题。
 11. 参考步骤5~10，完成其他函数的调试。
 
 ## 通过远程调用方式调试函数
@@ -88,22 +88,22 @@ content_hash: sha256:fef0944a80ef0a3d064181d87f0ed70b449b4990800e3318a0443a6da29
 1. 参考[部署函数](agc-harmonyos-clouddev-deployfunc.md)将需要调试的函数部署至HarmonyOS 开发者中心。
 2. （可选）如函数代码涉及访问环境变量，需在HarmonyOS 开发者中心函数列表中点击函数名称，为函数配置环境变量的值，供函数在运行时读取和使用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/OwmZvlxeQ0aLwh88RN6cYA/zh-cn_image_0000002214858729.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=576100448D5F2B9B9C62EB016A5AABD47385C60C566DDF076E6C7E18427407A1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/l56ExslPTViC4PoGr83wgA/zh-cn_image_0000002214858729.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CF906A840752893C630C95C0140A680A112771D9E004EC97B1A052320EE5CDC)
 3. 在菜单栏选择“View > Tool Windows > Cloud Functions Requestor”，使用事件模拟器（Cloud Functions Requestor）触发函数调用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/7PjKCMCIRZKnPpg9v3PEhg/zh-cn_image_0000002179498140.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0CA861FE4C8134C1990A859F2739539A05DAB966281A87D65A58ECE832C5EEC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/C2IhiDaISFS3z-fSQuxosg/zh-cn_image_0000002179498140.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E700A393E24C2A351049EC88356BE1A7D15404EC677FE1EE6166547AD8A0EA0)
 4. 在弹出的“Cloud Functions Requestor”面板，配置触发事件参数。
    * Cloud Function：选择需要触发的云函数，此处依然以函数“my-cloud-function”为例。
    * Environment：选择函数调用环境。此处选择“Remote”，表示远程调用。
    * Event：输入事件参数，内容为JSON格式请求体数据。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/9gC-8Q_eTwGwOGwj0_5HSQ/zh-cn_image_0000002179338388.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=C80B32FEAD13C7C137F6FC9973D2EF89A82608DC2D230EE1D271EAB50F38DB26)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/9TZVx9FmTA6I4Zw-vS4cag/zh-cn_image_0000002179338388.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=29F22029636E20ED34F48FA9C9374701D127AE2D1C1DA86759AA05BE779690E8)
 5. 点击“Trigger”， 将会触发执行用户函数代码，执行结果将展示在“Result”框内。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ypI7g3yJSYmFmTW5FI7h1A/zh-cn_image_0000002214704345.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BC59F1CFE649EEF8410604DB6A9C0EDE2E8F780B18DBB8745206555BFB73D7F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/EN6NCqJ8RGKyhTGpqEO05Q/zh-cn_image_0000002214704345.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4BCAA12C803547470FAF097E1D46EBF58E6B5D3C4D4B62C1E9D0654D9FA0126)
 6. 点击“Logs”页签，可查看打印的日志定位问题。修改函数代码、重新部署函数后再次执行远程调用，直至没有问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/aeptR3UCRBiL2Jc7hGR9mw/zh-cn_image_0000002535303613.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=78EA74EF0C1764E18909C42D22674DC6B9A70ADBD91247B89C7BF8DA4828C6B0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/yT9S9iIrSLiaONrLfhSNOA/zh-cn_image_0000002535303613.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=5734C1F96C5DE0B83D91223B0CB3F2F72199DADC8F5EF5B700092095F979E16E)
 7. 参考步骤1~5，完成其他函数的调试。
 
 ## （可选）自定义Run/Debug配置
@@ -112,15 +112,15 @@ content_hash: sha256:fef0944a80ef0a3d064181d87f0ed70b449b4990800e3318a0443a6da29
 
 1. 在菜单栏选择“Run > Edit Configurations”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/M8q9HsKsROeAE-gUIYQDAQ/zh-cn_image_0000002179498096.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD212DA3F1A04D950291D1D5690EFA7E461D335CDE4D93E3CDFAA93B54859DA8)
-2. 在“Run/Debug Configurations”窗口，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/P9lnqaU3S8GxSnkqgZb5EA/zh-cn_image_0000002214858773.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=D450667657192BC512B864E5818B0E55252BF08B043AE14256338D8E5496E0C6)，选择“Cloud Functions”，新增一个Run/Debug配置。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ZhhYvt_yQoi4Y2MfaaewtQ/zh-cn_image_0000002179498096.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=86392980E50B91F447DF7501E2615F31DF32F5D245191A1F935DDC5E83995A23)
+2. 在“Run/Debug Configurations”窗口，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Jz5jxxhqRX6heOy4gaThvw/zh-cn_image_0000002214858773.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=F544F7EEE7E47DE3848BB9E22CF93E37C022DE9863647FCA3852BE8D9D670645)，选择“Cloud Functions”，新增一个Run/Debug配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/DcFaT3JTQZCC3M71rIPP-g/zh-cn_image_0000002214704341.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BF70418706CBA16F16043F9B74CA41E8A62D9613703C14791709302DB9D8EE9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/clu-0L4NS_WWauycq4UJbg/zh-cn_image_0000002214704341.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BED884240F80E1C58C0B7EA305DA70BD6F9DE3F82A575511D978E7AB1AFAC52)
 3. 自定义Run/Debug配置，完成后点击“Run”或“Debug”即可立即按当前自定义配置启动本地调试。
 
-   如当前暂不使用自定义配置，可点击“OK”保存配置。后续有需要时再选择自定义配置，分别点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ktGgvhzOTqSPLHsQ-urGMw/zh-cn_image_0000002179338416.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DCAC17F0452AE27CB2ABDEB96A11412F01CDBBEB1DC7007CDEAF444170A455B)或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/1sS7yx6HTTeBlXXRqaf9Yw/zh-cn_image_0000002214704373.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=12F05EC4EC504DCD3E77F327DC37A5C477AA5470400F5DA572ED2675184DF2E1)进行Run或Debug。
+   如当前暂不使用自定义配置，可点击“OK”保存配置。后续有需要时再选择自定义配置，分别点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/xrQKMvI_SOuC3JPQ9aRsuw/zh-cn_image_0000002179338416.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=775B53E4AC0AE2DFF0419BCB09D6104CCA80CF16F3B92C0BE7DBFC10229B0775)或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/alNGnDB9S7OlpbmK4maRfw/zh-cn_image_0000002214704373.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EF9FF89157396F6EA56572FC3BCE81CABE446B4962463ADCD0E2FA305A07F0A)进行Run或Debug。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/OWeNHbaWTPKuXGvB1Y-pGw/zh-cn_image_0000002214704377.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=09778FC79942503A3D96DAF1B3929AABEE5CC8C62DC8DE7C2FEF9C0867F06E5F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/3m3d8ratTkyUYdb1H9GU1w/zh-cn_image_0000002214704377.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=52B60C344B968DF2FC4CA23285548916DC37EF42E1E030556F945DEBFDD44B43)
    * Name：Run/Debug配置的名称，如“functions-custom1”。
    * Server IP Address：HTTP服务端监听IP地址，默认为localhost，支持切换为您的局域网IP地址。
    * Server Port：HTTP服务端监听端口。默认为“18090”，自定义端口号建议大于1024。勾选“Auto increment”表示如当前端口被占用则端口号自动加“1”。
@@ -128,4 +128,4 @@ content_hash: sha256:fef0944a80ef0a3d064181d87f0ed70b449b4990800e3318a0443a6da29
 
      点击“Edit environment variables”按钮，在“Environment Variables”弹窗中点击“+”添加一个环境变量，然后点击“OK”。添加成功后，您便可以将变量配置信息传入到函数执行环境中，用于函数运行时读取。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/Hwsc4v1XTJyY79tKkIyiUA/zh-cn_image_0000002179338424.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=186757962D3EAB0CED49D4760D8F0FF1A5B6C1E9C2F0C6DF320FFF191F0B64AA)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/8Go_PFZAQ7m8c0pnFxWUhA/zh-cn_image_0000002179338424.png?HW-CC-KV=V1&HW-CC-Date=20261230T011627Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC9E589DD8F7793474B1AFE1E4BC4347E272EFC6155B5C535B7730B049959980)

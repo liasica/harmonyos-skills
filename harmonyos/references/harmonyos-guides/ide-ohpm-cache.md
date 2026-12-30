@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-cach
 title: ohpm cache clean
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm cache clean
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:50+08:00
+scraped_at: 2026-12-30T09:16:43+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:67f80bdf5c92676f0986d570448c7d45a39867192290bb7f05f27d962c830350
+content_hash: sha256:dc47ae4a6925fd3d9f181c3bfb8978b86f1ad319a2d8f2bcaa1b7efc535c197f
 ---
 
 清理 ohpm 缓存文件夹。
@@ -60,7 +60,7 @@ ohpm cache clean
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/FA01Iym6SS6gjtX8Pxhzlw/zh-cn_image_0000002838712015.png?HW-CC-KV=V1&HW-CC-Date=20261223T001550Z&HW-CC-Expire=31536000000&HW-CC-Sign=940EBD0C2138201D294035D8D5834CBF51CA2BBB5F3D6E5393BAF993B09AF510)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/b6xqftrjTH-eODSyy4QjTg/zh-cn_image_0000002821743325.png?HW-CC-KV=V1&HW-CC-Date=20261230T011643Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2C1A4E048BAD890746AC43D514AFBE8DA454F651419152C48A20271449FADCD)
 
 **示例2**
 

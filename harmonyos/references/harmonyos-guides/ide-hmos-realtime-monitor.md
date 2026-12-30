@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-real
 title: 性能问题定界：实时监控
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 优化应用性能 > 使用Profiler进行性能调优 > 性能问题定界：实时监控
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:59+08:00
+scraped_at: 2026-12-30T09:16:54+08:00
 doc_updated_at: 2026-12-17
-content_hash: sha256:63503c276ae6308f6d4287f5fbbbb202b541a4e4ea4398e076a844507d411040
+content_hash: sha256:2628d28bbd5aa61606702f7318db1c6abf92c6c9f442110ed16d18f276acb030
 ---
 
 ## 功能介绍
@@ -22,7 +22,7 @@ DevEco Profiler提供实时监控（Realtime Monitor）能力，可以实时监�
 
 界面左侧为实时数据展示区域，该区域的数据显示了每一项监测内容的瞬时值，并通过饼图或者仪表盘的形式让您更加直观地观察到各项数据的使用占比以及具体数值。界面右侧则是各项数据随着时间推移的变化趋势，通过不同的图像形式（直方图、柱状图、折线图等）来更加清晰的展示某一项资源在一段时间范围内的变化趋势，以帮助您快速判断性能热点区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/Z_jRWc0WQWiAoh6jSzSTiQ/zh-cn_image_0000002838367025.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE100C61E697889F4F8638BFBA87A9846D86FBC115D4744AF0605CD1830F0CCF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/tFXf2IVgQPG6jRtvuTjh6Q/zh-cn_image_0000002838367025.png?HW-CC-KV=V1&HW-CC-Date=20261230T011654Z&HW-CC-Expire=31536000000&HW-CC-Sign=3846B2A486E54485C90064F0CABC00B907996A6D0BCDEFEFC384642C7A138945 "单击放大")
 
 ### 泳道介绍
 
@@ -37,12 +37,12 @@ DevEco Profiler提供实时监控（Realtime Monitor）能力，可以实时监�
 
 * 启停控制
 
-  点击会话区实时监控页面上的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/7Nz0zphdRum3x3z6ZuF58g/zh-cn_image_0000002810327090.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1A18F6F8A8FC7C70E5DD88FAA7C7BE7BD937C36E5B9DD8CAE09DE08B492B648 "单击放大")、![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/LXTVv3dkR0etJPiUiQ_gZQ/zh-cn_image_0000002838447033.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=69D0FEDC9B3AFC768AF9FE175BCAA95004C09340BA304C8D7A2752A2EDA626FD)按钮来即时控制实时监控界面的录制状态。
+  点击会话区实时监控页面上的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/nvNa9AsFTiqhd6tpJuMQeA/zh-cn_image_0000002810327090.png?HW-CC-KV=V1&HW-CC-Date=20261230T011654Z&HW-CC-Expire=31536000000&HW-CC-Sign=B313352DF0FCB4BF60C8538B50D1B497FD431768C8CCEC0AC87D6591FEC1BA12 "单击放大")、![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/ao3sJ1V1QJq2ES-2ZTRe5g/zh-cn_image_0000002838447033.png?HW-CC-KV=V1&HW-CC-Date=20261230T011654Z&HW-CC-Expire=31536000000&HW-CC-Sign=73E2FB8FE6DF9ECF9C67653825FB405FDDE382F1AC452E562383296864DF5F8A)按钮来即时控制实时监控界面的录制状态。
 * 详细数据展示
 
   将鼠标悬浮于所关心的泳道数据上时，界面上会出现当前时间点的时间标线以及含有当前时间点上泳道详细数据的Tooltips。更进一步，当您将鼠标悬浮于时间轴之上时，实时监控页面内的所有泳道均会以Tooltips展示出该时刻的数据。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/6dXPbCHhSmG1v7va3k4_WA/zh-cn_image_0000002838367019.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE4A85412A0E05A13ACCA49293AC57242F1DB9E532200CF7E32CA6800C80F6E3 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/OljU_HrzSsin7NM68RXppw/zh-cn_image_0000002838367019.png?HW-CC-KV=V1&HW-CC-Date=20261230T011654Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D014FF8D280C3DDD0511C6C08A38A92914E9DCACCC05D44E067967F93EC433B "单击放大")
 
 * 图例选择
 
@@ -58,5 +58,5 @@ DevEco Profiler提供实时监控（Realtime Monitor）能力，可以实时监�
 
    录制时若设备不止有一个主进程，还存在Extension或者Render进程，那么您需要再手动选择一个您想要监控的进程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/Ensnzq-KQhGuUYWTjHZ6-Q/zh-cn_image_0000002838447039.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCE777226BF8CDDEDF5227998314A825DC369C0AA53834BB6308437AF7072C1C "单击放大")
-4. 在[数据区](ide-hmos-profiler-data.md#section8296319104115)点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/_SDyEnPgQI6cJjfLyhva2w/zh-cn_image_0000002810167110.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=35B5C2F64009582A3F104DC37BDC2A9C29B87A5DC048C6A8A7A254EDFFF668EC "单击放大")、![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/6bdC7w4EQI-2gyunv5s-xA/zh-cn_image_0000002838447027.png?HW-CC-KV=V1&HW-CC-Date=20261223T001559Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD15764E7F9C33E23A69C34298A0E88CC31517DFC7F78786B0BDD8A2C0796566)，开启/停止会话录制。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/x6lLQ4J5RCWawhPhB1mPTw/zh-cn_image_0000002838447039.png?HW-CC-KV=V1&HW-CC-Date=20261230T011654Z&HW-CC-Expire=31536000000&HW-CC-Sign=A92CB9397AF9731A3DD46A027F3AB5484183392DB340F344B90A5E7FF3C11404 "单击放大")
+4. 在[数据区](ide-hmos-profiler-data.md#section8296319104115)点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/4TPolryWRIuTSd3tV4v7Hg/zh-cn_image_0000002810167110.png?HW-CC-KV=V1&HW-CC-Date=20261230T011654Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ADD2C9E9F52A6E857F336F3DEA3EB52EEB841AC66D544C2B597399F79D7183C "单击放大")、![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/KF1SSocTRUigP0IjVSFYhA/zh-cn_image_0000002838447027.png?HW-CC-KV=V1&HW-CC-Date=20261230T011654Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7CAAC8520CE3A63B8901D56BBA013FE36FA76B2BBF6AD7CDFC9A1F3E4FA7C01)，开启/停止会话录制。

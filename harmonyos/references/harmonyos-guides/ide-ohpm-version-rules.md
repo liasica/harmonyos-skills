@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-vers
 title: OHPM版本号规则
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 附录 > OHPM版本号规则
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:06fb57cb8adbe22bc8a5aee168d31e8572e13675788c3d13edb65689e6e255a3
+scraped_at: 2026-12-30T09:16:39+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:d684748aaf615eee518c5a4c190c6713194ad8a106a212497969aaacdcc37d0d
 ---
 
 OHPM管理的三方包的版本号遵循[语义化版本控制](https://semver.org/lang/zh-CN/)（SemVer 2.0.0）规则。
@@ -225,7 +225,7 @@ oh-package.json5配置：{
 
 ### 大小关系比较（>、<、>=、<=、=）
 
-按字面意义匹配版本范围，正例：">1.2.0" 表示版本需高于1.2.0及以下版本。
+按字面意义匹配版本范围，正例：">1.2.0" 表示版本高于1.2.0。
 
 ## 通配符与逻辑符
 

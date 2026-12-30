@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-peak-back
 title: 后台CPU占用峰值
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 开发自测试 > 应用与元服务体检 > 附录 > 体检规则 > 后台CPU占用峰值
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:46+08:00
+scraped_at: 2026-12-30T09:16:39+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:302bf7bd531a19a5300c43a39e956c01bf6da7a94e4aee5e1226dcbb750b6a70
+content_hash: sha256:6c5fed2266721299c71b63386462b3e2fd99bdfabe9cbf4e98517ff8214eeadc
 ---
 
 ## 规则详情
@@ -17,7 +17,7 @@ content_hash: sha256:302bf7bd531a19a5300c43a39e956c01bf6da7a94e4aee5e1226dcbb750
 1. 执行hdc shell。
 2. 执行hidumper --cpuusage <进程pid>命令，获取总的CPU使用率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/MLo4k7wjRume-G4t8lJIaA/zh-cn_image_0000002810431152.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6FD177A1AC0000DFEF82A5346DB402683F1750C0FA3CDA3EF9CE2EDFCD7480E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/40PpQf4qQEq8i2-2nA9p7w/zh-cn_image_0000002793023214.png?HW-CC-KV=V1&HW-CC-Date=20261230T011639Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CA86A463895F0F4DFBA41602684124BDA46DFE93AF2437C623A13AED006329E)
 
 ## 计算逻辑
 

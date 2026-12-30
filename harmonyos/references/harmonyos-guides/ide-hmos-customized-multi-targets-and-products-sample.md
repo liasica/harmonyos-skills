@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-cust
 title: 实践说明
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 配置构建流程 > 配置多目标产物 > 实践说明
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:58+08:00
+scraped_at: 2026-12-30T09:16:53+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:f6a98fd6ee48af2e0d4916b07764672f9a3adc3070e0fcfd60535f6accd89712
+content_hash: sha256:b3effd110160d306e581ea671b9bf7f5e2639a1aa0c903c4f76db9fd398213d5
 ---
 
 某对外发布应用共有两个版本：
@@ -16,7 +16,7 @@ content_hash: sha256:f6a98fd6ee48af2e0d4916b07764672f9a3adc3070e0fcfd60535f6accd
 
 可以看出在Community版本与Ultimate版本之间，部分功能存在重合，同时也存在某些特定功能，因此期望通过一次开发实现差异化，根据不同配置完成多种特定运行环境的开发、预览、打包、调试等功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/nN_iIdxXRoyLVnXfUFtRYQ/zh-cn_image_0000002810326942.png?HW-CC-KV=V1&HW-CC-Date=20261223T001557Z&HW-CC-Expire=31536000000&HW-CC-Sign=36B4A806D6B82AEDFB8D4A478D25D771D49123EF844226904F33B63A664BA986)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-sNrzXpsRsKR2C_wpX54OA/zh-cn_image_0000002810326942.png?HW-CC-KV=V1&HW-CC-Date=20261230T011652Z&HW-CC-Expire=31536000000&HW-CC-Sign=2384ED40C40D7012FBB01B0DC7210F2E23C133F45A42EE8925AD782EB7F02726)
 
 1. 两个不同版本的软件，可能存在差异：如不同的应用标题、应用图标、版本声明。我们可以在工程级build-profile.json5->app{}->products[]中，可以对两种不同的外发版本进行差异化定制，新增两个product：Community和Ultimate。根据已支持的字段进行定制修改。
 
@@ -169,4 +169,4 @@ content_hash: sha256:f6a98fd6ee48af2e0d4916b07764672f9a3adc3070e0fcfd60535f6accd
 
    例：用户需要构建Ultimate版本的且具有vip特性的应用，可以选择product：Ultimate，target：vip，构建后查看产物。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/lRX6YweCQuaz2MAHNK32NQ/zh-cn_image_0000002810166956.png?HW-CC-KV=V1&HW-CC-Date=20261223T001557Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F4EC7ED5E8C90F3C8C558CFC70B21A37E13BB282C1279C8BFFF121627DAD184)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/mWCNVn2vTOyL9n42biYUjQ/zh-cn_image_0000002810166956.png?HW-CC-KV=V1&HW-CC-Date=20261230T011652Z&HW-CC-Expire=31536000000&HW-CC-Sign=35D99D8A9477AB36C4D8CBB3D39B357747C4A969A28A3EAAF20A3A9EFB552650)

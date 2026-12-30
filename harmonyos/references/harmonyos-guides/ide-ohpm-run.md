@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-run
 title: ohpm run
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm run
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:50+08:00
+scraped_at: 2026-12-30T09:16:43+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:a158c5a00e409def3eaeb0b9fd41f869ded94946895006330196682781431312
+content_hash: sha256:778c9359ed54fb562f0484023ecec742b829de0959547c5f4c4c11af65c3ad0b
 ---
 
 执行用户自定义脚本。
@@ -122,7 +122,7 @@ ohpm run testSuc
 
 执行结果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/TY2DDB_4QqiXqUFCrvthFg/zh-cn_image_0000002810591022.png?HW-CC-KV=V1&HW-CC-Date=20261223T001550Z&HW-CC-Expire=31536000000&HW-CC-Sign=287B18335908706B093EEE5B2A24F4185CBA125E6AB6714CB3E23315B23E413C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/SRM27ltnTYq8F5PtFtOD7Q/zh-cn_image_0000002821823663.png?HW-CC-KV=V1&HW-CC-Date=20261230T011643Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBB8D5C7FC28EC377AF5E0FC77FBD5C75648CAEA9AF486B243B5C467CEC8C6EA "单击放大")
 
 ### 失败示例
 
@@ -134,7 +134,7 @@ ohpm run testFail
 
 执行结果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/IRFVLmkQROi8byyP3uMKMQ/zh-cn_image_0000002838590935.png?HW-CC-KV=V1&HW-CC-Date=20261223T001550Z&HW-CC-Expire=31536000000&HW-CC-Sign=7702AD1A26B2DB02CB4F68AF8DEAC30D7EDD98D3C4C5A6CB01ED9E1B0119E42E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/krZC2QJmTN6VzTeXfTa3jA/zh-cn_image_0000002793023714.png?HW-CC-KV=V1&HW-CC-Date=20261230T011643Z&HW-CC-Expire=31536000000&HW-CC-Sign=E266CDF877162815C785C33E1A7A80A9013EFDA39243679360CC0A12C9730C5C "单击放大")
 
 ### 逻辑符(&&、||)使用示例
 
@@ -146,4 +146,4 @@ ohpm run testLogic
 
 执行结果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/fLqLcdncT463Z9UhlT3NBg/zh-cn_image_0000002810431024.png?HW-CC-KV=V1&HW-CC-Date=20261223T001550Z&HW-CC-Expire=31536000000&HW-CC-Sign=71A65B5B134259987F0246ED6AC6815F737C0025E455325E384293909FD05AC6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/pyqkeK30TZy_TRTsNsvyQA/zh-cn_image_0000002821823665.png?HW-CC-KV=V1&HW-CC-Date=20261230T011643Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A4C61BA0669027BD152C13ABAA5216E846E23240D8D76983751DB50BC47CB15 "单击放大")

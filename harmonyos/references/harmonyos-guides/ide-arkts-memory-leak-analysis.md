@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-arkts-mem
 title: 案例：ArkTS内存泄漏分析
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 优化应用性能 > 内存泄漏：Snapshot分析 > 案例：ArkTS内存泄漏分析
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:49+08:00
+scraped_at: 2026-12-30T09:16:42+08:00
 doc_updated_at: 2026-12-17
-content_hash: sha256:5c7bd101f7bcc2e5eab13603514d802ebcef7e6e7240a5dd51e5fc016e138478
+content_hash: sha256:304789ee4d58c317b377f4dd901ebd44d5df97349d679db2a0d9df861e0f71a8
 ---
 
 本案例介绍如何判断应用存在ArkTS内存泄漏，以及如何通过快照对比找出ArkTS内存泄漏的原因。
@@ -16,7 +16,7 @@ content_hash: sha256:5c7bd101f7bcc2e5eab13603514d802ebcef7e6e7240a5dd51e5fc016e1
 
    当在一段时间内应用内存没有明显增加或者在内存上涨后又逐渐回落至正常水平，则基本可以排除应用存在内存问题；反之，在一段时间内不断上涨且无回落或者内存占用明显增长超出预期，则可初步判断应用可能存在内存问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/vsJvmpzsS9isfwwg_2U_ZQ/zh-cn_image_0000002838592033.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=03E225990FF42CE66793B67EC1512301E7E52AA82EF190ADCB95DE33305C2166 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/I0xhC_FkQ2evbx87ksO0zA/zh-cn_image_0000002793023734.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2A0B360191CD216E3A448449AD4A2C1EDD78895B5F9301258D4145DF63AFC21 "单击放大")
 2. 当从实时监控页面初步判断应用可能存在内存问题后，通过[深度录制](deep-recording.md)抓取应用内存在问题场景下的详细数据，初步定界问题出现的位置。Memory泳道存在Allocation或Snapshot模板中，使用Allocation或Snapshot模板录制均可。
 3. 以Allocation模板为例，创建模板后，将模板中的其余泳道去除勾选，仅录制Memory泳道的数据。
 
@@ -24,15 +24,15 @@ content_hash: sha256:5c7bd101f7bcc2e5eab13603514d802ebcef7e6e7240a5dd51e5fc016e1
 
    其余泳道会抓取内存分配、内存对象等数据，为避免额外开销和影响分析，建议先排除录制。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/9ND95ntxRFmHdt2JBcrOWw/zh-cn_image_0000002810432132.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C7EA592D9FDFFCEDCD383757832D082ADA41CA0D1B94DFDFF16DA309A607480)
-4. 点击三角按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/S6Kcv4GNR-Kik6r4S7QYVg/zh-cn_image_0000002838592043.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9161B3CA6F333F121C085989290FAEE4BDC2A99BA6E6ADB1E2DFD45A5241D22 "单击放大")即开始录制。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Y0b7lFDSSjGHb9OFN9k5-A/zh-cn_image_0000002821743681.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=B04128E763EB7DF0F5904FF6B887718FBD87595AA57C30B32C5EA3D8D96FE89B)
+4. 点击三角按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/4YriR_cDS8iVgu1rHCmUYQ/zh-cn_image_0000002821823685.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AE57E9A71A27A1C064BDF79D8933F1892FFE020202896AD5620138DCD0773FE "单击放大")即开始录制。
 5. 录制过程中，不断操作应用在问题场景的功能，将问题放大，便于快速定界问题点。
 6. 点击下图中方块按钮或者左侧停止按钮结束录制。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/SZNK7IleTTOzQc5wAreU2w/zh-cn_image_0000002838592045.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CA2CC18CB01D4972B30AAA729337C88B4539ED01E6102C0D338E5E60607C3C2 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/FbPPN7S9T8SZ9GSPv7LDfw/zh-cn_image_0000002821823679.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=D70E090E39A1FAD6BB34CC7FCE95CA7A74A9FADED30D043F60B141700255783E "单击放大")
 7. 录制完成后，展开Memory泳道，其中ArkTS Heap表示方舟虚拟机内存，这部分内存受到方舟虚拟机的管控。当ArkTS Heap有明显的上涨，说明在方舟虚拟机内的堆内存上可能存在内存泄漏，可以使用Snapshot模板进行下一步分析。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/ZSA_Lfu_R22MWVskZnZpog/zh-cn_image_0000002810592122.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD35EBCB318143816C95B60C6EE61C01AEB914E3A72446AEFC2AA5DD29B8DE87 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/UCvZSSG3S8WDEngQpz7nRQ/zh-cn_image_0000002821823681.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=34A191114B07798B7AF4862698E341D1BCBD79916DBD66120894EDC511363B0D "单击放大")
 
 ## 使用Snapshot模板分析ArkTS内存问题
 
@@ -49,28 +49,28 @@ content_hash: sha256:5c7bd101f7bcc2e5eab13603514d802ebcef7e6e7240a5dd51e5fc016e1
 1. 连接设备后启动应用，点击应用选择框选择需要录制的应用，选择**Snapshot**模板，点击Create Session或双击Snapshot图标即可创建一个Snapshot的录制模板。
 2. 创建模板后，点击三角按钮即开始录制。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/pqa-dtqqSSWNr1yJTsfuEg/zh-cn_image_0000002838712063.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=73C9AC930CB7C2638D0E25417336219C8BE093F924B6D03CE8BAAE9832B43C54)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/EIGG7MXOTymsUxLR5VVosA/zh-cn_image_0000002821823689.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0DCE1F12EF2BE5C4EEC870E60F786402991DBD7CE1616FD416C7667CFC133E3)
 3. 待右侧泳道全部显示recording后则表明正在录制中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/V-JNNGN-QTmgOFt7zjjN_w/zh-cn_image_0000002838712065.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=88CB7943F0BEA3C225152FF718F4A0B15B2036F1848B54B5C0777CA83FAD62DA "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/zSf4rejQSrCjuQ_847OaJA/zh-cn_image_0000002793023736.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF26C89B2211092B1DC8CA95CB7E6A8D0394037EDAACFFA53DF42C80DBE7DE5C "单击放大")
 4. 拍摄第一次堆快照作为基准（点击图中①处拍摄按钮，待②处显示出紫色条块表示快照拍摄完成）。
 
    **说明** 
 
    方舟虚拟机提供了在获取快照前自动GC（Garbage Collection，对堆内存进行垃圾回收）的能力，因此拍摄快照之前不用主动触发GC。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/40Y04jxYRtqKvs4RJ2BIUw/zh-cn_image_0000002838592037.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A7E66F6BAA059BFF006B86F498B006ECC95371F21CE7D0A511F37EC05C52134 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/3dGm1lgKT2axBe4FWJKFQg/zh-cn_image_0000002821823683.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8919D9F2E56D8E01A336473EB3BD4E86454F7A209523AA7A5EF8953D2FECE9A "单击放大")
 5. 多次触发内存泄漏操作。可以操作5，7，11等这种特殊的次数。比如操作了5次对比两个快照发现有很多创建了5次没释放的场景，则可能存在内存泄漏，再操作7次，如果创建了7次那就可以确认发生了泄漏。
 6. 拍摄第二次堆快照。
 7. 点击下图中方块按钮或者左侧停止按钮结束录制。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/NPiuZL8oQFiDQYROP8I9sQ/zh-cn_image_0000002810432126.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F4288B656845FD1F1AE348C5A14D1543F7A55423AF3DD4A07A4B16A5BCEBCFD "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/-py1OCzOTTGZZDM4-8HGNQ/zh-cn_image_0000002821823693.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=A370640DA483186382856C43E9945689084343C9210B9039AD6ACE707DCD3B04 "单击放大")
 
 ### 分析ArkTS Heap
 
 1. 在每次拍摄堆快照之前，虚拟机都会触发GC，所以理论上堆快照内存在的对象都是当前虚拟机已经无法GC掉的对象。我们可以将两个堆快照进行比较，来查看哪些对象是在触发问题场景时新增了且不能释放的。切换到窗口下方详情区域的**Comparison**区域，将两次快照进行对比。图中数据的含义是以Snapshot2作为基准，Snapshot2对比Snapshot1的数据变化量。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ogEz83knTxOvbGwV5KM2ZA/zh-cn_image_0000002838592031.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACDF80A125E8606C3355319D38495A48EB549744BA185D81D8480052479517C5 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/eaPxEDinTvSlIAoyqIBTCg/zh-cn_image_0000002792863764.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FA66B33229E01BC51599448C3B218D65C2382DA6C43798AF3490C4BA7800EC7 "单击放大")
 2. 优先寻找与触发内存泄漏操作次数强相关、与业务代码强相关的Constructor，首先来分析这些对象是否正常。主要是按照Distance逐渐减小的方式找引用链，可以从references里面一层层去寻找，排查引用链上的可疑对象（一般指与业务代码关联的对象）。
 
    **说明** 
@@ -85,7 +85,7 @@ content_hash: sha256:5c7bd101f7bcc2e5eab13603514d802ebcef7e6e7240a5dd51e5fc016e1
 
 目前所有JSArray展开后为数组里的各个元素：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/vmPXiAq1QYC_jGENiAWJSg/zh-cn_image_0000002838712053.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=4092E414B1AD0ADFFBD4334063992D961FFA168652114ED8C89E50228493E21A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/P-p2keiJQR2orFgXcqeoLg/zh-cn_image_0000002821823673.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B350ACA580A2A03CF934876BE979F2D2910E449A8099B650E4E343C29C5BEBE)
 
 其中\_\_proto\_\_：原型对象，所有数组的\_\_proto\_\_应该是一致的；length：内置属性访问器，可以访问数组长度。
 
@@ -105,7 +105,7 @@ content_hash: sha256:5c7bd101f7bcc2e5eab13603514d802ebcef7e6e7240a5dd51e5fc016e1
 
 JSObject展开后为内部的各个属性如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Fsb-ygwTTPGttSqORPHFoA/zh-cn_image_0000002810432124.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE82E6C2D9C66BCB46B9E5439F854473B4D7E058C8D06F5BEE1D62020579E2BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/MapW2gmBTVObPEqPci__Cw/zh-cn_image_0000002821743667.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=19CD11C2FB12CCE18A4D540806835BC2283A1EB5D59B7BB4E62AC38D09357674)
 
 以下通过具体代码来介绍下实例化对象、声明对象、构造函数间的关系：
 
@@ -148,7 +148,7 @@ struct HelloWorldPage {
 
 采集到的snapshot数据如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/_xppIuLzTNyMwV5DrPZr6g/zh-cn_image_0000002810432120.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A8567846AB63FB395618D7F8C9000B144C99D4F634432D53C2FDC1C01641C44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/t1NPRkDhTqam_45uG-wFBg/zh-cn_image_0000002821743673.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FA2623AAF01A80A1A064150DF3D596D6F53ED596FB91DC09F6298A1F8F9C1DB)
 
 202169对象对应的是People，其主要声明了对象的属性和方法。
 
@@ -158,29 +158,29 @@ struct HelloWorldPage {
 
 目前所有JSFunction都在（closure）标签中，展开即可看到所有JSFunction：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/ogPam81MTDyC_m_Ya_xveg/zh-cn_image_0000002810432128.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBA38676463CE0C45A77DECFDB010BE6E166203FC3BD2035C32130D061956A7B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/UKxQJJZQSbS6gv8-HK3uFg/zh-cn_image_0000002821743675.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1332B6198EE4F769858AC17ED9EB584C0B03D9613BC8F3E14C265FEF4998811 "单击放大")
 
 每个函数展开后为函数内的各个属性：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/o_GBUYoGR9iu_o2_i2WrKg/zh-cn_image_0000002838592041.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=18A6233AAB0763890F10A6DD795628FB6B7458D358CED5DE50BC04E3918DE6AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/YdgjFwr1RAGIu9Wh8KkUrQ/zh-cn_image_0000002793023740.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC664E959205DCD32FC29A12FD5E42C40BEA7009931F622348651077B58CA35D)
 
 其中HomeObject表示父类对象，即该方法属于哪个对象；\_proto\_表示原型对象；LexicalEnv表示该函数的闭包上下文；name是内置属性访问器，可获取函数名；FunctionExtraInfo表示额外信息，比如一些napi接口会在这里记录函数地址；ProtoOrHClass表示原型或者隐藏类。
 
 如果函数显示为anonymous()，则表示为匿名函数；如果函数显示为JSFunction()，则表示该函数可能为框架层函数，创建函数的时候未设置函数名。对于这两种函数名不可见的情况，可以通过查看其引用来间接确认其名称：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/g0oQU68UR1Sxpy3dC9apvg/zh-cn_image_0000002810592128.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=F23937F431D4EBA9F9A1E62DDC67AEAE614E5DB5D20CA180CD52ECE230B5339B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/6ERvBvOwS0e7tQBCR6mepA/zh-cn_image_0000002792863768.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=308ECD47D7F57F60876C48B642B3B12906015186A182DB90D7B29D9BAEB6AA99)
 
 **ArkInternalConstantPool**
 
 虚拟机创建的常量池，ArkTS代码层面不可见，涉及到的字符串常量会在（array）标签中展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/YnxwJFhaSCmxfpkpyFpfGA/zh-cn_image_0000002810592120.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=B410551B6CFD5C143B43DF53AC236B5476CC466EF969FBA601C94C4E5F31E18E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/waQ_OZIIQ_q_uMgAaUgjPg/zh-cn_image_0000002792863770.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=21CAC7A3BCEEFE1FBE612CFE5D174091194126A31F72B4A0130AC3B968BA928A "单击放大")
 
 **LexicalEnv**
 
 闭包变量上下文；闭包是一个链状结构，如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/Ljtwpk4HQi6KZP2coAW0WQ/zh-cn_image_0000002810592132.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=33A71B5119725F8876997FC799476E194BD03FF6548C1BF18430BF70B497C7EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/FhmD4uBmQ_Sb_b1Ktt4FQw/zh-cn_image_0000002793023726.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCAD6315AF50479ED9909FCC7BEFB2DE5FF83393A5321ACF0369DC6023B09486)
 
 733这个节点本身是一个闭包数组，其中0号元素是调用者（或者再往上的调用者，以此类推）的闭包；1号元素存储的是调试信息；2号及以后的元素存储的就是闭包传递的变量，上例传递了一个变量。
 
@@ -192,7 +192,7 @@ struct HelloWorldPage {
 
 DevEco Studio 6.1.0 Release版本新增，位于（handle）标签中，用于管理JS对象生命周期的引用句柄（napi\_value）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/LP9XdBW1QM27-53XnDnS3Q/zh-cn_image_0000002810432134.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B22D99710292A6E815D927E8ACA456C8F49CAECEE2357F99541790474DAECC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/1pXEUylJTTun46756_KBiw/zh-cn_image_0000002821743679.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=85EA28D8C0B1A9D5A34F71E53BDE655F463B125C10D56701D5926059BF152BA6)
 
 **GlobalHandleRoot**
 
@@ -204,7 +204,7 @@ DevEco Studio 6.1.0 Release版本新增，位于（handle）标签中，允许�
 
 如下图，ReferenceAddress:0x5b0b560160是napi\_ref地址，子节点是napi\_ref关联的ArkTS对象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/gaX-OYScShKNnMf2s8RqOA/zh-cn_image_0000002810432122.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=F42C1C03AC7DCF5830C2C16A9CE9F65E689A27BD7876205B690F3AB6DE8EBD08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/jlJdk30CQreQAOOhANE-9g/zh-cn_image_0000002821743671.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5F648E46924F57C60BD012FA76DBF8D60865C57030F7910D61FA9BD350C6389)
 
 **说明** 
 
@@ -261,17 +261,17 @@ SourceTextModule为虚拟机创建的对象，当应用使用export暴露对象�
 
 对于声明对象，可以通过constructor属性来确定对象名称。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/G0xF2SPfTViDKq5NfceteA/zh-cn_image_0000002810432130.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=68E3B6D39C08C061C6AD83B27E920CE0503703912D91C1A00DD631F1B29D9E88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/ZXZNKHcrR7Wa-ppsc7Hexw/zh-cn_image_0000002792863780.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7C528940A78F6997C5E55A3EE662C9DDD954BB7587CD0C1C51D2180C33513EF)
 
 对于实例化对象，一般没有constructor，则需要展开\_\_proto\_\_属性后查找constructor；
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/O2CJIvScR0CPjnrcG9BjDg/zh-cn_image_0000002838592035.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE1F0EE64645DC0C3564CFC208D68DF86F4153AAE901C9DFF4C55375BB73B676)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/d_RdPdheRnGO-6JRe6OFVw/zh-cn_image_0000002792863784.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6F62A052D9B3CC693AC8468A3A6285C345647614ACAF67C061DF219E26AE60E)
 
 若对象里有一些标志性属性，可以通过在代码里搜索属性名称来找到具体是哪个对象。
 
 如果对象间有继承关系，则可以继续展开\_\_proto\_\_：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/-_668RAnRXm76_SXcPgshQ/zh-cn_image_0000002810432118.png?HW-CC-KV=V1&HW-CC-Date=20261223T001548Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAEE7534B9EDE935129F849983723EA3576C377044F0EB68637213331D2311B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ehhwxUUdQGe385YDiRvnBg/zh-cn_image_0000002821743685.png?HW-CC-KV=V1&HW-CC-Date=20261230T011642Z&HW-CC-Expire=31536000000&HW-CC-Sign=B19A7C68CBDA85D7AA11FD1C5FF1E94E75DAFC9CFB9C3ECCA6B69CC9E49E319E)
 
 如上图则表明Man对象继承自People对象。
 

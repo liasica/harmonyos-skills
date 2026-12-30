@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-conf
 title: ohpm config
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm config
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:25+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:91cf086dd5d334c86004db657981325fbb717c48d59b34098640ba185dd76571
+scraped_at: 2026-12-30T09:16:44+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:bc216028a5d17eea6d8267aa18e91fcbdb75fdefbc6b70c72a05df2ea8a223bd
 ---
 
 设置ohpm用户级配置项。
@@ -185,7 +185,7 @@ ohpm config encrypt [options]
 
 **首次使用**：
 
-* 必须在 config encrypt 命令后面配置 [--crypto\_path <string>](ide-ohpm-config.md#section313318216424) 生成新的加密组件，并用于数据加密。
+* 必须在 config encrypt 命令后面配置 [--crypto\_path <string>](ide-ohpm-config.md#section427372543) 生成新的加密组件，并用于数据加密。
 
   **示例**
 
@@ -211,7 +211,7 @@ ohpm config encrypt [options]
 
 **非首次使用：**
 
-* 若不指定 [--crypto\_path](ide-ohpm-config.md#section313318216424)，则自动从 .ohpmrc 文件中读取配置（优先级：项目级 > 用户级 .ohpmrc），必须保证路径存在且包含有效加密组件。
+* 若不指定 [--crypto\_path](ide-ohpm-config.md#section427372543)，则自动从 .ohpmrc 文件中读取配置（优先级：项目级 > 用户级 .ohpmrc），必须保证路径存在且包含有效加密组件。
 * 若报错提示加密组件错误，可重新执行ohpm config encrypt --crypto\_path <string> 命令。
 * **示例**
 

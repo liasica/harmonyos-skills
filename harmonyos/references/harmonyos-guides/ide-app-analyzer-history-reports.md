@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-app-analy
 title: 管理体检报告
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 开发自测试 > 应用与元服务体检 > 管理体检报告
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:45+08:00
-doc_updated_at: 2026-10-08
-content_hash: sha256:9799218e2753e890ec2bc526af602dcaa167b0c1382f011823121027c7fe650a
+scraped_at: 2026-12-30T09:16:38+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:462edcd79b8cd48d65878e953c92614264b49de16a85c03606b2b85f945e7c6f
 ---
 
 AppAnalyzer支持查看、导出、导入体检报告，具体如下。
@@ -17,14 +17,14 @@ AppAnalyzer支持查看、导出、导入体检报告，具体如下。
 1. 在DevEco Studio中，点击菜单栏**Tools >** **AppAnalyzer**，弹出AppAnalyzer页面。
 2. 点击底部**History**按钮，可查看体检报告卡片，点击卡片可跳转至详细的体检报告。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/5PeJGmlnS9iTx2ou29wE-g/zh-cn_image_0000002838592187.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FA270BBFED1BFE7881B62D60DAD1AA9B8AA25DD048FF3337C575EF9C95F74E5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Uy6sFo8SRZSKr7lvG1G_AA/zh-cn_image_0000002793023294.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8455A0B33F7E9B6ECD81F7290646111A68D159DA6CAB36E81B3F64E786BA0B6)
 
 ### DevEco Studio 6.0.1 Beta1以下版本
 
 1. 在DevEco Studio中，点击菜单栏**Tools >** **AppAnalyzer**，弹出AppAnalyzer页面。
 2. 点击底部**历史记录**按钮，可查看最近15次的体检报告记录，点击时间戳可跳转至详细的体检报告。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/1pY5scf9Q3SQ2uTOrcuTVA/zh-cn_image_0000002838712201.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=B85D55BB97AC544494A96400A717C10D2D8186C48C721DFD2AFDA8AAE2EB42FF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/SKLDf4NKRCu9Oybjft2Rgg/zh-cn_image_0000002792863324.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0C0D1D7BBB6125B0A383F798FB123CF1A8544488978870A4BD8AE610AD10741)
 
 ## 导出报告
 
@@ -37,10 +37,10 @@ AppAnalyzer支持查看、导出、导入体检报告，具体如下。
 
 1. 点击AppAnalyzer底部的**History**按钮，选择符合条件的报告卡片进入报告页面，点击右上角的**Export**按钮，选择需要保存的路径，点击**OK**后，等待报告导出。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/dA4pR1z-RLWNZvZjitYYiw/zh-cn_image_0000002838712203.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EF0B5CBAE2C1C6EEFB47184297851368B99E3A36CD9E9D4A08A2773CF4E911C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/lfkavlZcT0OIeYplj8GNKQ/zh-cn_image_0000002821743235.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E2258EE7BE0F3FE887C4CE1DD48F54F19DA7A7F4B9667E0D50879B90744D941)
 2. 报告导出成功后，在DevEco Studio右下角会弹框提示，点击**View the report**可打开报告保存的路径。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/2HblkHKOQVWWf40ukoBmZA/zh-cn_image_0000002810592272.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=41DF3C04848906CE3B7710B40D2AD020A836991CC38FDCE1A51BDFB6B23CB77A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/VNJkllqqQGGWEQcQoXyloA/zh-cn_image_0000002792863328.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=318D976F22EBD72A6771EEDDDA801684F87396257EAA122969D7D30AB8DD6C41)
 
 ## 导入报告
 
@@ -51,9 +51,13 @@ AppAnalyzer支持查看、导出、导入体检报告，具体如下。
 
 操作步骤如下：
 
-1. 点击AppAnalyzer底部的**History**按钮，点击右上角的**Import** **> Analyzer Report**，根据界面提示，确保即将导入的报告满足相关要求。
+1. 有两种方式导入报告：
+   * 方式一：从26.0.1版本开始，点击菜单栏**Tools >** **AppAnalyzer**，打开AppAnalyzer页面，点击**Import Report**，选择**Analyzer Report**，根据界面提示，确保即将导入的报告满足相关要求。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/3NNXBD_DRb2A3MDhvNkJEA/zh-cn_image_0000002810592268.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=833355B7F327233642666917B1BC430089FDE674E87BD52609EF8253B003BBEB)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/K047gWgXTVqJzsbuTAhXvA/zh-cn_image_0000002818797416.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAFA89F3FC3D95FA743F55B6F288AA0667D4127F4C13F163D7D3B4A18690CE70)
+   * 方式二：点击AppAnalyzer底部的**History**按钮，点击右上角的**Import** **> Analyzer Report**，根据界面提示，确保即将导入的报告满足相关要求。
+
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/9CCENw9iSQaYMxN6-NIHMA/zh-cn_image_0000002846997101.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=38F1CDB95CF9771A3C8F0F75052ABA1C3A62531269F7F44085C520CC4E7BB8D7)
 2. 选择本地的体检报告zip文件，点击**OK**后，等待报告导入。导入成功后，AppAnalyzer会自动打开报告。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/y2zJ3mxsRoCXaRvDlC4J9w/zh-cn_image_0000002838712207.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFEEC212ABEE50AE1B471078949C359D89E83F2BD07AB5E0ADB3D3746EAD97BC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/pI0PWs5YR0C5BIhm-G6V3g/zh-cn_image_0000002792863326.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=1157656163F7D494FA55009758D0F0F873C61131988CA9392A90F002C4897627)

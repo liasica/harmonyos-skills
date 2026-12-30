@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-drawingfo
 title: DrawingFontCollection API Not Paired
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > DrawingFontCollection API Not Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:5bc06ac3396afe125a18e7295081faa7401c94fc53a644e8efcbf25a062b45d1
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:5c437f067c1d184c26f15f3f7caef0e83a0846df9341cdc8a96965e6ec425a11
 ---
 
 使用OH\_Drawing\_CreateFontCollection()或OH\_Drawing\_CreateSharedFontCollection()创建的字体集合，使用完毕后，需及时调用OH\_Drawing\_DestroyFontCollection()进行释放，避免字体资源无法回收，造成内存泄漏。
@@ -85,4 +85,4 @@ void ProcessFontWithoutDestroy()
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

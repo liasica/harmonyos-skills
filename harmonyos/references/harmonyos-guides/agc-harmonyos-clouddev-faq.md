@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos
 title: FAQ
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 端云一体化开发 > FAQ
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:36+08:00
+scraped_at: 2026-12-30T09:16:28+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:0a9d13977f1a661d80b031fa61316a6878b609499379b35e815d6d059166dd10
+content_hash: sha256:d697a225da662defc97a53b7809cfaa6292de28efc990262c4dce53e200f804f
 ---
 
 ## 使用DevEco Studio打开端云一体化项目文件夹，左侧的项目列表不显示云侧工程
@@ -18,7 +18,7 @@ content_hash: sha256:0a9d13977f1a661d80b031fa61316a6878b609499379b35e815d6d05916
 
 端云一体化工程根目录下只允许有“Application”与“CloudProgram”文件夹，不能有其他文件。否则，DevEco Studio会把该工程当成纯端侧工程，不显示云侧工程“CloudProgram”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/cnQroQ9nQEqPC7O88TjmTA/zh-cn_image_0000002313987669.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=833EE465EBA65C9C317C6821F9CE235066F131D77B10D86FAB1A2B90798C9B0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/6ZHobk_TTq6q-_CUIzsDhw/zh-cn_image_0000002313987669.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=E63EB821500EC228C66A931C9C53411689D47D5545597CB81964F19CCCF2E5B7)
 
 ## 部署云数据库时，提示“clouddb deploy failed. Reason is the number of CloudDBZone exceeds the limit.”
 
@@ -40,7 +40,7 @@ content_hash: sha256:0a9d13977f1a661d80b031fa61316a6878b609499379b35e815d6d05916
 
 部署云数据库失败，提示“clouddb deploy failed. Reason is existing fields cannot be modified.”
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/qAiKChT6RQeBcqZ5aa2nQQ/zh-cn_image_0000002179338656.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=44EC6C9A8A91D94EC75C289ADC1B9E1E7E8B369895002A952A09BB717C00F1DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/jkyrX6cHSv-CKgDI9Z2pJA/zh-cn_image_0000002179338656.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBF23449EB71FD76B876D0C93A5726CF2A648535D39A23F545B2A082A0C64D75)
 
 **解决措施**
 
@@ -73,7 +73,7 @@ content_hash: sha256:0a9d13977f1a661d80b031fa61316a6878b609499379b35e815d6d05916
 
 请检查resources/rawfile目录下是否存在schema文件。schema文件是云数据库功能依赖的必要文件，部署云数据库成功时会自动产生。如schema文件不存在，请重新部署云数据库，或[从HarmonyOS 开发者中心导出](../AppGallery-connect-Guides/agc-clouddb-agcconsole-objecttypes-0000001127675459.md#section1558018208151)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/jUnesjXWRIWpBIlOcJnFiQ/zh-cn_image_0000002179338664.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AF28BB4B94BFF80960B2F6A8CE25F2F4B520E5366F8CBA6302121B013CE5274)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/LKB-bDrQSIGWqwhIs0zTDw/zh-cn_image_0000002179338664.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B6DBF83C40CF10DF512516D484ADFA8C31E7B3AB2B80E5FF4D502573854C440)
 
 ## 云数据库无法新建数据条目，Hilog中打印“2001015:permission denied”
 
@@ -111,7 +111,7 @@ content_hash: sha256:0a9d13977f1a661d80b031fa61316a6878b609499379b35e815d6d05916
 
 云函数部署失败，错误信息中提示“The function type cannot be changed”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/55UpIMaeTUe4k4C37E2hnQ/zh-cn_image_0000002214858977.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=C16E5DDF2E54986EDF303AA04C6CC6568E3FBE94B130E224C069657C32FA8974)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/XXNkwEC_TqaYpUBk_TdlOg/zh-cn_image_0000002214858977.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE0288DAC09773E3850C3EA52F354CAE004D140AD4BB5A8482B0E3984DF691DC)
 
 **解决措施**
 
@@ -123,7 +123,7 @@ content_hash: sha256:0a9d13977f1a661d80b031fa61316a6878b609499379b35e815d6d05916
 
 部署云工程失败，错误信息中提示“Remote host terminated the handshake”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/ZOi8heIoR426XpfA_kJlCQ/zh-cn_image_0000002279650126.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A67214684BFDCADB0F5C74CF42020F0370DE9C945E1B3E606EDE84A12B4A010)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/MRzGvAZTQbe04K1mP6cX9g/zh-cn_image_0000002279650126.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=9778DBEAB97EF3E119947BE94DC4CC79132DD2E57E0B712826F4D11D8ACAFB17)
 
 **解决措施**
 
@@ -145,7 +145,7 @@ content_hash: sha256:0a9d13977f1a661d80b031fa61316a6878b609499379b35e815d6d05916
 
 端云一体化开发工程同步失败，失败步骤是npm install failed。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/nbFuqwzqSESnDzjoXz4LqQ/zh-cn_image_0000002279546734.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=C100383996951AD728EAE4D36D3993E314B329352B035EBA7DAD5F64322E3A06)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/6ubaC21JSvK6kHCTqQsAGQ/zh-cn_image_0000002279546734.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B956457BBF173C7456EF9791A922C1F227DE60EC1363423E407346B6498B801)
 
 **解决措施**
 
@@ -157,7 +157,7 @@ content_hash: sha256:0a9d13977f1a661d80b031fa61316a6878b609499379b35e815d6d05916
 
 使用云存储上传文件失败，HiLog提示“404:Product does not exist”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/VNY--b8xQBmzGEmSAMOTzw/zh-cn_image_0000002214704601.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=15F48C97DD8FF25454F68F7041CEBE050655649E3B1DA3BEA331FC1255B86E57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/mszUhaoASe2GPUywbuYdXg/zh-cn_image_0000002214704601.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDC1EEE4833285BC5AD240FB5A2E25A894AC3D1367FBA8DC43038BE437754D52)
 
 **解决措施**
 
@@ -171,10 +171,10 @@ content_hash: sha256:0a9d13977f1a661d80b031fa61316a6878b609499379b35e815d6d05916
 
 * app日志提示“"state":65”
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/eEQR-D2mSmmMAbs8_qcLYA/zh-cn_image_0000002179498352.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=A99D0AB53239FE6CB67253402D33ECBD2D160655594DF8EC18CD01246DAC83CF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/e46MamLaQ-GXmq5k5VNr7Q/zh-cn_image_0000002179498352.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBA15084FF41D2E019D1760409662734B44908BD1772BD83E4524398CAA35677)
 * upload进程的日志提示“403 Forbidden”（通过设置“No filters”模式、过滤“C01C50”关键字查找）
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/68C5KpWwThGFAj9EsOk1dA/zh-cn_image_0000002214858989.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9227D0052EC486829283714F060690C4FB0FC8C3E80A219C7AF9BDBF024F7AB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/MzySg5PnQsu21TiV8fIu6A/zh-cn_image_0000002214858989.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=C83A68759C06D7C3EBE067BDEA8B873287AC4F23E691389B3BB2B52ED196A8C2)
 
 **解决措施**
 

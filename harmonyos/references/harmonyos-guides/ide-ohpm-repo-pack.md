@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo
 title: ohpm-repo pack
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 相关命令 > ohpm-repo pack
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:34+08:00
+scraped_at: 2026-12-30T09:16:25+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:8fdaa7c447bfe9925ebf5509cefb9dd40d165c9ff59abb7701112ab2798f196f
+content_hash: sha256:2eed8250514846968a23a1767e8cc8fecb6bdc460fb10a16bd4b07b821f9044c
 ---
 
 打包ohpm-repo部署目录文件。
@@ -49,4 +49,4 @@ ohpm-repo pack D:\ohpm-repo
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/LjnxrRlLSNy5zwoxB7PafA/zh-cn_image_0000002838589865.png?HW-CC-KV=V1&HW-CC-Date=20261223T001534Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B4D5142FD951903F1702F06784CA443F83BC89077FB40BF655CA2917E81F157 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/E5WguhNgQQixAs_ZXC2Vbg/zh-cn_image_0000002792863492.png?HW-CC-KV=V1&HW-CC-Date=20261230T011625Z&HW-CC-Expire=31536000000&HW-CC-Sign=D214662DF834E49B86341E30EA9C43DB85825C98E401DAC63775117CEEE8084C "单击放大")

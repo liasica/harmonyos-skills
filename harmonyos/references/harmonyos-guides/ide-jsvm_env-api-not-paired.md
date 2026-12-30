@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-jsvm_env-
 title: JSVM_Env API Not Paired
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > JSVM_Env API Not Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:6959e1abccf2ef5f2aa0ba160df4756cd821602d280b89661839062cf2002cfd
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:84ca7bc454e9067bd7146ef275f6d1479077cd03db526b24960b68d261e453a6
 ---
 
 使用OH\_JSVM\_CreateEnv()创建的 JSVM 环境，使用完毕后，需及时调用OH\_JSVM\_DestroyEnv()进行销毁，避免环境对象及其资源无法回收，造成内存泄漏。
@@ -75,4 +75,4 @@ void CreateEnvWithoutDestroy(JSVM_VM vm)
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-oh-p
 title: oh-package.json5
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 命令行工具 > 三方依赖管理工具（ohpm） > oh-package.json5
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:16:00+08:00
-doc_updated_at: 2026-12-22
-content_hash: sha256:dea3ddbad0dde2afecab187045254dea771016e370f7b2a1ddde8a7cf3a92cfa
+scraped_at: 2026-12-30T09:16:55+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:d1b8a0c1713ceae622ddd1702196274179126af77b7cd37cfee4ac9976b685e4
 ---
 
 支持区分工程级与模块级oh-package.json5配置。其中：
@@ -505,7 +505,7 @@ AppTest
 
 * 配置约束
   + overrideDependencyMap必须配置在工程级oh-package.json5中，配置在模块级oh-package.json5中将不会生效。
-  + key中@version部分可选，未指定@version时，替换所有名称为@group/libname的依赖的直接子依赖；指定@version时，替换所有名称为@group/libname且版本为version的依赖的直接子依赖，同时，version需符合semver规范，不支持tags标签、范围版本号。
+  + key中@version部分可选，未指定@version时，替换所有名称为@group/libname的依赖的直接子依赖；指定@version时，替换所有名称为@group/libname且版本为version的依赖的直接子依赖，同时，version需符合semver规范，不支持tag标签、范围版本号。
   + value是一个json5文件路径，文件内只支持配置：dependencies、devDependencies、dynamicDependencies。
   + value对应的文件路径只支持绝对路径，配置为相对路径时，需要手动设置.ohpmrc文件中odm\_r2\_project\_root=true, 此时，相对路径会从项目根目录为起点开始解析。
 

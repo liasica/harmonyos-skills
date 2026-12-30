@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-vibratorl
 title: VibratorListenerNotOff
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > ArkTS代码检查规则 > VibratorListenerNotOff
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:5f3576401eeb3cf045ea430a3cb5ba2e864586dd7df3e14b1bc29d651b04735d
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:f4be29483d34c4fefc948836efb2ae2616125fab41336ef696cce4e1f878d306
 ---
 
 [@ohos.vibrator (振动)](../doccenter-references/api/js-apis-vibrator.md)提供控制设备马达振动的能力，在.on()方法使用完毕后，需及时调用对应的.off()方法注销监听，避免导致内存泄漏。
@@ -89,4 +89,4 @@ export class TestNotRelease extends Ability {
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

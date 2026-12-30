@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-deveco-co
 title: CodeGenie数据迁移至DevEco Code常见问题
 breadcrumb: 指南 > DevEco Code > DevEco Code Plugin > DevEco Code Plugin常见问题 > CodeGenie数据迁移至DevEco Code常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:16:01+08:00
+scraped_at: 2026-12-30T09:16:57+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:7de279b6c2109fade4cb55d2ddb3cc1bf3973a45a7c41de347c0a6bde9b26f18
+content_hash: sha256:bab52ba33155d5f805beb4e16483a4b95e77e54fa70437183af26ffacf48e711
 ---
 
 ## CodeGenie数据迁移使用到的数据路径
@@ -28,7 +28,7 @@ content_hash: sha256:7de279b6c2109fade4cb55d2ddb3cc1bf3973a45a7c41de347c0a6bde9b
 
 未配置CodeGenie数据，安装和打开DevEco Code插件后，出现迁移窗口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/HgEFAQb5QIO3359twmiOIw/zh-cn_image_0000002838711555.png?HW-CC-KV=V1&HW-CC-Date=20261223T001601Z&HW-CC-Expire=31536000000&HW-CC-Sign=24D4DF56D5E5D29B4F29BA39AD16D036ED24F7BD5CA2B12554A06EEAD8E5B9FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/t6BlVR75Tjet9GWI03gxbQ/zh-cn_image_0000002793022502.png?HW-CC-KV=V1&HW-CC-Date=20261230T011656Z&HW-CC-Expire=31536000000&HW-CC-Sign=0969F20841A84BC9EE5FE46D1B51D979D135AF7A6402615A5425F4C2E68CE717)
 
 **解决措施**
 
@@ -40,7 +40,7 @@ content_hash: sha256:7de279b6c2109fade4cb55d2ddb3cc1bf3973a45a7c41de347c0a6bde9b
 
 迁移窗口提示中的DevEco Studio版本与本地打开的DevEco Studio版本号不一致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/oMZFGjQKTgyU02Z9vm6DNw/zh-cn_image_0000002838591549.png?HW-CC-KV=V1&HW-CC-Date=20261223T001601Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BDD000A7C1EB74D901857EBCD809D30409508CC728F0D0E0CB69957DBCF5D6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/-3eVP3tGTWuyEywUCAXM9g/zh-cn_image_0000002821822445.png?HW-CC-KV=V1&HW-CC-Date=20261230T011656Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0EBF84247CCE9CDAB290EADDE55BDB3590A9BB3A9440067F7E55EBBA2229C2E)
 
 **解决措施**
 
@@ -58,7 +58,7 @@ content_hash: sha256:7de279b6c2109fade4cb55d2ddb3cc1bf3973a45a7c41de347c0a6bde9b
 * 情况二：显示一个版本号（如Global configuration from DevEco Studio 26.0）
 * 情况三：显示两个版本号（如Global Skill from DevEco Studio 26.0，MCP from DevEco Studio 6.1）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/v56rq1aITNyyWFs-soCYSw/zh-cn_image_0000002838591555.png?HW-CC-KV=V1&HW-CC-Date=20261223T001601Z&HW-CC-Expire=31536000000&HW-CC-Sign=71116F9FBBBFB487858D013CD71782C96074079A4506619716C63C8F01079500)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/3Ch7VfFzQ9GQm_PUC1r8BA/zh-cn_image_0000002792862544.png?HW-CC-KV=V1&HW-CC-Date=20261230T011656Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE18F9ECDC531D63726FE40B1473C00CE43D98582FF0FB81C64A2FAB601081C9)
 
 **可能原因**
 
@@ -104,7 +104,7 @@ Skill和MCP是两类独立的数据，迁移时独立判断数据来源，可能
 * macOS：~/Library/Caches/Huawei/DevEcoStudio<版本>/deveco-code/v1/config/codegenie-migration.json
 * Windows：C:\Users\<用户名>\AppData\Local\Huawei\DevEcoStudio<版本>\deveco-code\v1\config\codegenie-migration.json
 
-删除迁移标记文件，以及在工具左侧边栏点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/RU1Z9K5ETdGfsYxAhb12wA/zh-cn_image_0000002810431640.png?HW-CC-KV=V1&HW-CC-Date=20261223T001601Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2236CA0661EC125B64D7AF4DB10C06FD281B6CC2D1C324A574A578F0FEF2251)按钮，折叠再展开DevEco Code，迁移窗口会再次出现。
+删除迁移标记文件，以及在工具左侧边栏点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/unC33_OrQyK4J_FNNr0MhQ/zh-cn_image_0000002792862534.png?HW-CC-KV=V1&HW-CC-Date=20261230T011656Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F8F3FDD0094A061955ABF44E76FBE4B292B0AB8C2F6A8AED757D0571B48FF82)按钮，折叠再展开DevEco Code，迁移窗口会再次出现。
 
 删除该文件不会影响已经迁移的数据。
 
@@ -114,7 +114,7 @@ Skill和MCP是两类独立的数据，迁移时独立判断数据来源，可能
 
 未配置MCP，迁移报告中有MCP解密失败、数据库不可读等相关报错，迁移失败，迁移窗口会再次出现，提示再次迁移。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/v1o3p69TSoyiXGtZji7ZpA/zh-cn_image_0000002810431644.png?HW-CC-KV=V1&HW-CC-Date=20261223T001601Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F279C2E8D64D3C3C026826BE8F810EB1C0F1150A9D07EBEB5F3C0A8FE1BDD1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/P_gWdPXoTfOAs4-OHvHdHw/zh-cn_image_0000002821822447.png?HW-CC-KV=V1&HW-CC-Date=20261230T011656Z&HW-CC-Expire=31536000000&HW-CC-Sign=611B93FD6F03429218BEC7A4EC1FFD6CCDF83D88B97D13301715D453B0426FEE)
 
 **可能原因**
 
@@ -128,7 +128,7 @@ CodeGenie把MCP配置加密存储在数据库中，解密需要本机的密钥�
 
 方式二：在失败项详情页确认不需要迁移失败条目，则点击**Ignore Failed Items**，以及点击**Retry Migration****/Don't remind me**关闭迁移提示窗口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/1qY8Wo06TmeajUaTKeAjSg/zh-cn_image_0000002838591547.png?HW-CC-KV=V1&HW-CC-Date=20261223T001601Z&HW-CC-Expire=31536000000&HW-CC-Sign=608357E30C994571F3C5EA3396E431C3BA4EDB9DF613A1CDDB6DB9C957A60EC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/FlJcpUrYS0aUESYGYovrog/zh-cn_image_0000002821822451.png?HW-CC-KV=V1&HW-CC-Date=20261230T011656Z&HW-CC-Expire=31536000000&HW-CC-Sign=842735FB63688997D1871842C9A6502ECE05156C5779BCBCF5C50200B840B83A)
 
 ## 迁移结束后，迁移窗口再次出现
 
@@ -136,11 +136,11 @@ CodeGenie把MCP配置加密存储在数据库中，解密需要本机的密钥�
 
 现象一：已经完成迁移，打开另一个工程项目时，迁移窗口再次出现，提示Start Migration。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/6xB6gbm7R4-O5dbEysmdCw/zh-cn_image_0000002838591559.png?HW-CC-KV=V1&HW-CC-Date=20261223T001601Z&HW-CC-Expire=31536000000&HW-CC-Sign=06E0360B8BA93CCE92DEC1E1A24691AB1E6BAD2CF08282DF017BF81FA622AF11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/vd1lE0ATQo6EsIOxq0zK1Q/zh-cn_image_0000002821822435.png?HW-CC-KV=V1&HW-CC-Date=20261230T011656Z&HW-CC-Expire=31536000000&HW-CC-Sign=CADFF1960150FC7409ADC3DFCEBD1A5AADD76EF520B968558D6254A737B32687)
 
 现象二：迁移出现失败项，迁移窗口再次出现，提示Retry Migration。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/ZKPKGAIaQAGz48DldSeYaQ/zh-cn_image_0000002838591551.png?HW-CC-KV=V1&HW-CC-Date=20261223T001601Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEE2CB1E329E3A037872B6BD098CA115E2B5E43EE6A50BECD9BB443584D3CB7C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/j_gxWsHsRGGxmDVkXp2YYQ/zh-cn_image_0000002821742447.png?HW-CC-KV=V1&HW-CC-Date=20261230T011656Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B7B32A4479C515F44DE3370F3260D8A81877A48DA03EA567481051004F4F665)
 
 **可能原因**
 
@@ -154,7 +154,7 @@ CodeGenie把MCP配置加密存储在数据库中，解密需要本机的密钥�
 
 现象二：对于失败项，可以在迁移详情窗口中选择忽略失败项。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/brz8b_uARR-c66mXy-YxRA/zh-cn_image_0000002810431636.png?HW-CC-KV=V1&HW-CC-Date=20261223T001601Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AB6C30958BD1BF41FD0AB709688FB383EDDB78BEF617DA0402F62C1DAC28D67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/YANxQAizQDCwuXZiulM60w/zh-cn_image_0000002793022508.png?HW-CC-KV=V1&HW-CC-Date=20261230T011656Z&HW-CC-Expire=31536000000&HW-CC-Sign=20905A99B2458AF936B43F447ED6649E1B50D0A49FA4899E5CFCFC70E2D13B18)
 
 ## 迁移后，Skill和MCP在哪里查看和管理
 
@@ -170,13 +170,13 @@ Skill与MCP都存储在[DevEco Code 存储根](ide-deveco-code-plugin-faq1.md#se
 
    全局Skill在<[存储根](ide-deveco-code-plugin-faq1.md#section1772610318144)>/config/skills/<技能名>
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/ZgG2U9w5SxGkIsJUz8AVHw/zh-cn_image_0000002810591626.png?HW-CC-KV=V1&HW-CC-Date=20261223T001601Z&HW-CC-Expire=31536000000&HW-CC-Sign=02EC150040911DB88E03EF46F62D28B81112C9473DA1703B3B88BD4403947F1D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ROSphNVOQTGNiTjZzmMPaQ/zh-cn_image_0000002793022512.png?HW-CC-KV=V1&HW-CC-Date=20261230T011656Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ABE05591A3462F7CD636E4F7D9908347534642478820C4FC9BD599A9F2FEA73)
 
    工程Skill在<[存储根](ide-deveco-code-plugin-faq1.md#section1772610318144)>/config/projects/<工程Hash>/.deveco/skills/<技能名>
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/RwSy8d3GSK6rNBwvfh1bqg/zh-cn_image_0000002810431634.png?HW-CC-KV=V1&HW-CC-Date=20261223T001601Z&HW-CC-Expire=31536000000&HW-CC-Sign=8517226ED3DCB4C70571985D419ABCA58CC6A362EF8B953365FCDEEEF8A8E01F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/JmyYRAKjSgyyoVxP1SR5DQ/zh-cn_image_0000002821742457.png?HW-CC-KV=V1&HW-CC-Date=20261230T011656Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF6ADAFE8DD773C1D0EE3CA15952608DD9A8922AD01FD769936C7E1A6FEFEA9C)
 2. MCP 配置
 
    MCP配置信息存储在<[存储根](ide-deveco-code-plugin-faq1.md#section1772610318144)>/config/deveco.jsonc的mcp字段中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/um_eEK0KT-ubPzALQHUKtg/zh-cn_image_0000002810591628.png?HW-CC-KV=V1&HW-CC-Date=20261223T001601Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D79A5B79959BB514B7A181C7264E97983A912A2E479C27C852EDC6820AEB5EA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/b6mCBc_DQSWni2-t0_vjyg/zh-cn_image_0000002821822439.png?HW-CC-KV=V1&HW-CC-Date=20261230T011656Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AD3BFB8002F0F305DBBC0C06C7BEF0624ABC594093BDB2BD8C136BF27E50B85)

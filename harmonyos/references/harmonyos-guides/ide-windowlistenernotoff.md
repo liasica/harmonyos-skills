@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-windowlis
 title: WindowListenerNotOff
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > ArkTS代码检查规则 > WindowListenerNotOff
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:aa35a712b2718d463ae0811133074a177e6403ccd7113be8ef8542b4e36ba4ab
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:8d21dcfc668efc203c148674e1b7224b809f7ad7e5737a190cf229ac9bcc0ba0
 ---
 
 [Window](../doccenter-references/api/arkts-apis-window-window.md)为当前窗口实例，是窗口管理器管理的基本单元，其中存在一些.on()和.off()接口，用于监听窗口状态、尺寸、键盘及规避区等变化，在.on()方法使用完毕后，需及时调用对应的.off()方法注销监听，避免导致内存泄漏。
@@ -98,4 +98,4 @@ export class TestNotRelease extends UIAbility {
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

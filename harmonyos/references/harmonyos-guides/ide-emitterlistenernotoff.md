@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-emitterli
 title: EmitterListenerNotOff
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > ArkTS代码检查规则 > EmitterListenerNotOff
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:4132deb92ca171e19357ef661cc3b5e7cd7d23da2fd3bc77a92f3b0dd3086fc1
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:a8d5f555b29f41edc0b71656dd22ab6d2e811c864ac19d10c879c0229977cb28
 ---
 
 [@ohos.events.emitter (Emitter)](../doccenter-references/api/js-apis-emitter.md)提供同一进程不同线程间或同一线程内发送和处理事件的能力，在.on()方法使用完毕后，需及时调用对应的.off()方法注销监听，避免导致内存泄漏。
@@ -120,4 +120,4 @@ export class TestNotRelease extends UIAbility {
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

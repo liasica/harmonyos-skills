@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-component
 title: ComponentObserverListenerNotOff
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > ArkTS代码检查规则 > ComponentObserverListenerNotOff
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:1065510f32b2c1c8603d0eee5886d22cf0d6810f586c1183fc45f0cacedc9587
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:9600cc4765d43deada16fe9632722b72a61ab427785de83b226538452e56d997
 ---
 
 [inspector.ComponentObserver](../doccenter-references/api/js-apis-arkui-inspector.md#componentobserver)为组件布局和组件绘制送显完成回调的句柄，通过句柄向对应的查询条件注册回调，当组件布局完成时会触发该回调。
@@ -104,4 +104,4 @@ struct TestNotRelease {
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

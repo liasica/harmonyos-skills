@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-jsvm_reference_conut-api-not-paired
-title: JSVM_Reference_Conut API Not Paired
-breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > JSVM_Reference_Conut API Not Paired
+title: JSVM_Reference_Count API Not Paired
+breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > JSVM_Reference_Count API Not Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3add460f130e98a60e9cfcf47ecb70a3296c995330621de0cda203904a983f3f
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:d53dfdf465c1d1e8c22eeed0e72759b85fb5fd051a5f0ca224ed40fa16e1f08b
 ---
 
 使用OH\_JSVM\_CreateReference()创建的JSVM引用，使用完毕后，需及时调用OH\_JSVM\_DeleteReference()进行删除，避免JavaScript值无法回收，造成内存泄漏。
@@ -20,7 +20,7 @@ content_hash: sha256:3add460f130e98a60e9cfcf47ecb70a3296c995330621de0cda203904a9
      "cpp": {
        "ResourceLeak": [
          {
-           "ruleId": "JSVM_Reference_Conut API Not Paired",
+           "ruleId": "JSVM_Reference_Count API Not Paired",
            "severity": "error",
            "skip": false
          }
@@ -85,4 +85,4 @@ void CreateRefWithoutDelete(JSVM_Env env, JSVM_Value value)
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

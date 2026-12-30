@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-editor-ov
 title: 代码阅读
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码阅读
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:37+08:00
-doc_updated_at: 2026-12-22
-content_hash: sha256:7466e02c7f140fc19ee0ab7350ed81132568e25029c92cf9b71c093d50cd103b
+scraped_at: 2026-12-30T09:16:29+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:7e1814a5eadef5bba3eba5959ae830ddf457c7459f3469620aba0fdae99e921c
 ---
 
 DevEco Studio支持使用多种语言进行应用/元服务的开发，包括ArkTS、JS和C/C++。在编写应用/元服务阶段，可以通过掌握代码编写的各种常用技巧，来提升编码效率。
@@ -14,25 +14,25 @@ DevEco Studio支持使用多种语言进行应用/元服务的开发，包括Ark
 
 支持对代码关键字、运算符、字符串、类、标识符、注释等进行高亮显示，您可以打开**File >** **Settings**（macOS为**DevEco Studio > Preferences/Settings**）面板，在**Editor > Color Scheme**自定义各字段的高亮显示颜色**。**默认情况下，您可以在**Language Defaults**中设置源代码中的各种高亮显示方案，该设置将对所有语言生效；如果您需要针对具体语言的源码高亮显示方案进行定制，可以在左侧边栏选择对应的语言，然后取消“Inherit values from”选项后设置对应的颜色即可。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/IcdxNauwSQ-elaFEtc5hUw/zh-cn_image_0000002838592067.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=2971DC1321ED5ED1727A983AC7175A018212905EAD8E6214340B279CE62313FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/BOkfKl9PQJ-m84sP5kXmpQ/zh-cn_image_0000002821823777.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0BC73988F6D47742307C3941567CC8E7BBDBBC9B5EC8C0612EFC53711554B51)
 
 ## 代码跳转
 
 在编辑器中，可以按住**Ctrl**键（macOS为**Command**键），鼠标单击代码中引用的类、方法、参数、变量等名称，自动跳转到定义处。若单击定义处的类、变量等名称，当仅有一处引用时，可直接跳转到引用位置；若有多处引用，在弹窗中可以选择想要查看的引用位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/MxGSN7z1TEyWnQe-X203Pw/zh-cn_image_0000002838592103.gif?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=289B396BEEEA494C83C6A67F0B21BFC1AF14523BFF9CBCB78F6AE407DAA6133C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/gP10uwEHT2-Kikiqahcj-g/zh-cn_image_0000002792863874.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=69B0FE097125B2E85A3B4ECE4BA663FA5FB2834D1C8BD3D53E829FBF72F910CF)
 
 ## 跨语言跳转
 
 DevEco Studio支持在声明或引用了Native接口的文件中（如d.ts）跨语言跳转其对应的C/C++函数，从而提升混合语言开发时的开发效率。您可以选中接口名称单击右键，在弹出的菜单中选择**Go To > Implementation(s)**（或使用快捷键**Ctrl+Alt+B**，macOS为****Command**+Option+B**）实现跨语言跳转。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/_Q0fNZmzRDmkaTiP90v7Uw/zh-cn_image_0000002810432148.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECE54095E295891EEBC2CD09A957C86D03714D4A38E7EAEC8B67CF954BC85ADA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/e78w_ygxTtaHvhxHbM5RAg/zh-cn_image_0000002821743771.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=07754E91C1B7AA3645CFBC95527A513F688F0C33E433D6CFF0D557721D02BCA9)
 
 ## 代码格式化
 
 代码格式化功能可以帮助您快速地调整和规范代码格式，提升代码的美观度和可读性。默认情况下，DevEco Studio已预置了代码格式化的规范，您也可以个性化的设置各个文件的格式化规范，设置方式如下：在**File > Settings > Editor > Code Style**（macOS为**DevEco Studio > Preferences/Settings > Editor > Code Style**）下，选择需要定制的文件类型，如ArkTS，然后自定义格式化规范即可。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/691GpzgcQiO9Qh0VCfyRNA/zh-cn_image_0000002838712109.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B2CF3E4FBDBFE1F0ACFF14C74DC223EC4C875AD46F11CF074C082669219D5CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/6-lWP9k0TC26OrkURtfSsQ/zh-cn_image_0000002792863880.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=D97D37137F6E67AEDB3CC6F78FEC7D3759647CDF49EC488A2E5AD3586642288D)
 
 在使用代码格式化功能时，您可以使用快捷键**Ctrl + Alt + L**（macOS为**Option+Command +L**） 快速对选定范围的代码进行格式化。
 
@@ -40,40 +40,40 @@ DevEco Studio支持在声明或引用了Native接口的文件中（如d.ts）跨
 
 1. 在**File > Settings >Editor > Code Style**（macOS为**DevEco Studio > Preferences/Settings > Editor > Code Style**），单击“Formatter”，勾选“Turn formatter on/off with markers in code comments”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/k7vZ7ONCQh2u45zOQJ8OEQ/zh-cn_image_0000002810432200.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=940FEF3315E91874AD4EB6169DA374ABC0D08EC6B0B4B15B41DB77A4E4986C5B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/14bmPmwKTcK8kf952TzIqw/zh-cn_image_0000002793023804.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=39C714485F0038250DDE5C2A97927B8337576AC5788E970C615207B14C7B2A50)
 2. 在不需要进行格式化操作的代码块前增加“//@formatter:off”，并在该代码块的最后增加“//@formatter:on”，即表示对该范围的代码块不需要进行格式化操作。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/mPSrXKLOT2q7csrCITrmzw/zh-cn_image_0000002810592170.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF075021C0EFEFC0A85626E91276A82CDD7414EEE6C9DEF3D0B7DD5024FC89F2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/8jdbQ0ykTBOyNj7-51aOdQ/zh-cn_image_0000002821743751.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4D9A6B4CB4BF17AEDA753F80C7A47D15BAE6A96333ED84A6E01EA3B36E03AA1)
 
 若工程已配置code-linter.json5文件，选中code-linter.json5文件右键选择**Apply CodeLinter Style Rules**，代码格式化规则将与已配置的code-linter.json5文件中相关规则保持一致。code-linter.json5文件配置请参考[配置代码检查规则](ide-code-linter.md#section19310459444)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/yOLEMWrSSP67kyXdQTG_1Q/zh-cn_image_0000002838592107.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ACDE0E8B651A73E17190C6CAA908318A78C8FF7A9A0F9CF42BFE9C024DE6184)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/CGWXqdcgS9m-gNxNpNJ2xA/zh-cn_image_0000002821823741.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=EED66022A2E3BDE83671920A59BB73ED8550DD1061AA6FE431B8D25716C64047)
 
 ## 代码折叠
 
 支持对代码块的快速折叠和展开，既可以单击编辑器左侧边栏的折叠和展开按钮对代码块进行折叠和展开操作，还可以对选中的代码块单击鼠标右键选择折叠方式，包括折叠、递归折叠、全部折叠等操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/zagmNVmrSSCfSTDcm_FJ3g/zh-cn_image_0000002838712113.gif?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDA818A6175F070818C03C2E6ECCDEF096A0A1927610CEBCCB2605538CA0D8AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/hjwEvBQnTleh7bfJ2c3k4w/zh-cn_image_0000002793023784.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=88C63FE35B41F6F1ADC6327E9A7B402212A3977BBA83DAF8210D2F6EF3AE5DA6)
 
 ## 代码快速注释
 
 支持对选择的代码块进行快速注释，使用快捷键**Ctrl+/**（macOS为**Command+/**）进行快速注释。对于已注释的代码块，再次使用快捷键**Ctrl+/**（macOS为**Command+/**）取消注释。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/DsOrU-DITYGV0fovRMvaGw/zh-cn_image_0000002838712087.gif?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E294FD08188199C191BD8301E49ED86931F171647AC546936F5EDA4B41CC720)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/97nGoMnvSWm4vHleUR1oUA/zh-cn_image_0000002821743783.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=B780B719E28D0A85A36A86367B85BEA684685FBCEA17A57479321BEC877877C1)
 
 ## 代码结构树
 
 使用快捷键**Alt + 7 / Ctrl + F12**（macOS为**Command+7**）打开代码结构树，快速查看文件代码的结构树，包括全局变量和函数，类成员变量和方法等，并可以跳转到对应代码行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/a2KSk9vTQUmG9KwlGwLuPA/zh-cn_image_0000002838592061.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=88C3661F33C37DAF48112C1A2D75750D0547BA7C9FAE34C39613671DB3E4BFE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/xJ1atep9ThekzBm5utXQJQ/zh-cn_image_0000002821743777.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=54EF32E67CA6229A25BE8234C136714D407DDAEA37F3432E4440116F0C74113B)
 
 ## 代码引用查找
 
 提供Find Usages代码引用查找功能，帮助开发者快速查看某个对象（变量、函数或者类等）被引用的地方，用于后续的代码重构，可以极大地提升开发者的开发效率。
 
-使用方法：在要查找的对象上，单击鼠标**右键 > Find Usages**或使用快捷键**Alt +F7**（macOS为**Option +** **F7**）。可点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Kki7upaFQ9a26XXQ4UhDqw/zh-cn_image_0000002838712089.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=835C89BE97D3F63E547BF7A7A413D3046F3FE783C653FEC2255D0AF4B6528C20)图标查看变量赋值位置，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/um-7oFMgRpyAd8cSaaLB2g/zh-cn_image_0000002838712081.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECAC3E998595DBF0FA67AD498EE9643CD43B9C65D83ACD4CBAD1661F395C2688)图标查看变量引用情况。
+使用方法：在要查找的对象上，单击鼠标**右键 > Find Usages**或使用快捷键**Alt +F7**（macOS为**Option +** **F7**）。可点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/N41l8ecBSBmH0pkRMmkccg/zh-cn_image_0000002792863850.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D57B12514CF16532A051FE17D3973FBB8BDF39E65D835F92DF693D3874C6B0C)图标查看变量赋值位置，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ynUtrdRYTp-ah6PmThmnHA/zh-cn_image_0000002821823731.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D521715BA72E6D585E12D1469B2875FF366B8A30AC2CE513E3771F05D43B854)图标查看变量引用情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/9LuYGlN5Sn6rqqO42wLjxQ/zh-cn_image_0000002810432182.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=75877E0DC6CF41A40B8A465E97C7E6AD4FFFEAB1F03603F81140CD8345EC0552)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/6UsVc9aUTxWscbTFOOeUhQ/zh-cn_image_0000002793023782.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=00B5E505A50B6AC6ECFC5E01897876618DF02F3B337CD23662D866038FC2C532)
 
 ## 函数注释生成
 
@@ -83,13 +83,13 @@ DevEco Studio支持在函数定义处，快速生成对应的注释。在函数�
 
 C++文件同时支持使用**“//!”+回车****键**快速生成注释。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/WD_uyZajTrC3PM-i_idP4Q/zh-cn_image_0000002810432172.gif?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=3899D827F89184141E77F3C0B36E60AE1C3AF44F63F3E174D15EF64A22558347)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/Fk8mhK8gTXO6YY3tlqFFsA/zh-cn_image_0000002821743739.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=165887F9FA1E467B76A818C687F1DC0C5E23226CDAA9F3A997DE0C849815712E)
 
 ## 代码查找
 
 通过对符号、类或文件的即时导航来查找代码。检查调用或类型层次结构，轻松地搜索工程里的所有内容。通过连续点击**两次****Shift**快捷键，打开代码查找界面，在搜索框中输入需要查找内容，下方窗口实时展示搜索结果。单击查找的结果可以快速打开所在文件的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/1Do9MaCUTFW_TKKOY87qhA/zh-cn_image_0000002810432164.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E3C68FFEC93609EA9431D550835E9744C1E79BC8E67013CA05CBC00D363CF50)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/zoR8ID6KS4K8cjSWN6DQAw/zh-cn_image_0000002821823769.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A1009A73B5DB05DB1CEB0D616B8269F17969137CFB532B943AB2879FDBA4217)
 
 ## 快速查阅API接口及组件参考文档
 
@@ -103,24 +103,24 @@ C++文件同时支持使用**“//!”+回车****键**快速生成注释。
 
 DevEco Studio集成了离线版API参考类文档，最新版本请参考官网[HarmonyOS API参考](../harmonyos-references/development-intro-api.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/z9rj0AkwR6eTK5aFFK4jbw/zh-cn_image_0000002838592109.gif?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=C36790F98BB8ED5999CA52C18475953027A3C9EE2FAC7D0E3A508F912B49DC6A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/54HHiaIEQjmhyvb-jUN_JA/zh-cn_image_0000002821823745.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=C12AA2B61D5F8D9076454A51743D9A51D6BF094EAD9DFA1B48DB2B6A9FA677A7 "单击放大")
 
 在弹窗中可以查看：
 
 1. 使用的API是否涉及权限申请或仅支持在测试框架下使用。
 2. 使用的接口状态。**deprecated**标签表示即将废弃的API接口，可使用**useinstead**标记的API进行替代，请开发时关注。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/WQlmqUnyTN6ST5bZYWs6yQ/zh-cn_image_0000002810592172.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=815611C13E7E7BEE91B9EB9735B91796E2C3CA703D44FE2ABB9979AF4E27D34E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/GKf-aa27QWeREv_CX0tUlw/zh-cn_image_0000002792863882.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D3826CB0A6AA3055316AAF280E66A3BDA2A8F739661D5A4D8EA671BD522CA8F)
 
 ## Optimize Imports功能
 
 使用编辑器提供的Optimize Imports，可以快速清除未使用的import，并根据设置的规则对import进行合并或排序。选择文件或目录，使用快捷键**Ctrl+Alt+O**（macOS为**Control+Option+O**），或单击菜单栏**Code > Optimize Imports**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/hcd6U7pJS8CWZ0yM0milrQ/zh-cn_image_0000002810432156.gif?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2F764942E43FED3B220B353C997D933247EFC9A4DA5EA6A4EC245F6E768D9FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/x5NyyXFFTQCyT5Z7-F_uCQ/zh-cn_image_0000002821823733.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C277EB04FF59A2B30DE4F502B09DE3F12A736FFFAF23ACFF003777BF089E5D2)
 
 如需修改优化配置，进入**File > Settings**（macOS为****DevEco Studio > Preferences/Settings****） **> Editor > Code Style**，选择开发语言（当前以ArkTS为例），在**Imports**标签页中，可选择在优化时是否需合并来自同一模块的import，是否需要对同一条import语句导入的元素进行排序，或对多条import语句按模块排序。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/90kjDGzAQVyXalcURGIuKA/zh-cn_image_0000002810592162.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A4C26D3BFDAFD5590E5EE19BA227B41E1F51C6D4F0E3C8E2A26B71403E17AD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/Bj3EzrlMRSGmbd5GKaBbrg/zh-cn_image_0000002793023828.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B5594B936E924800751840359F31AE4C8DA809AC3E96A2BFB7286CD0AB9BF63)
 
 ## API变更查询
 
@@ -129,8 +129,6 @@ DevEco Studio集成了离线版API参考类文档，最新版本请参考官网[
 从DevEco Studio 5.1.1 Release版本开始，支持对C API的变更情况进行查询，提供跨版本查询能力。
 
 从DevEco Studio 6.0.2 Beta1版本开始，新增扫描进度提示功能，以及变更接口在代码文件中具体位置需在Code Location中查看。
-
-从DevEco Studio 6.1.0 Beta2版本开始，API变更查询接入CodeGenie快速问答功能，CodeGenie提供根据代码文件和变更文档输出非兼容API的修改建议，以及新增筛选API变更类型功能。
 
 从26.0.1版本开始，支持扫描工程依赖的三方库的源码使用到的ArkTS API是否存在行为变更。
 
@@ -184,8 +182,8 @@ DevEco Studio集成了离线版API参考类文档，最新版本请参考官网[
 
    API变更查询以选择的起始版本为基线，查询当前工程中所使用的API是否存在行为变更。如选择的SDK版本为5.0.0(12) Release 到 6.0.0(20) Release，查询的是5.0.1(13) Beta3到6.0.0(20) Release版本相比5.0.0(12) Release的API变更。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/wkXRRd6NTRyjY19u9GyNPw/zh-cn_image_0000002838631831.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=69028CF19BE16AF2EC66A09DD2CD5B85AD3A282BAAC34518970E54D98D7FFF19 "单击放大")
-2. 点击扫描结果中的代码地址，跳转到相应的代码编写位置；点击蓝色高亮的变更描述，跳转至版本说明文档中查看详情；修改完后可点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/cpcVraovRX6UL-quopCQjQ/zh-cn_image_0000002810432150.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=88E05ECD67C51E05A6643BEA0304050A8614B57AA652ECA661CE17539E28A008)图标，标注已修改。同时，可通过如下入口搜索或筛选API变更扫描结果、导出扫描结果数据等。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/IabuDMqLQyeteGq61k5HUA/zh-cn_image_0000002810421232.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=F73DFDC0FAECB3478D00CD133E5EE4544E9E3F4CDAC95662B1AC4229B7F0DE47 "单击放大")
+2. 点击扫描结果中的代码地址，跳转到相应的代码编写位置；点击蓝色高亮的变更描述，跳转至版本说明文档中查看详情；修改完后可点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Z52uL1RCRuKZbm6vA63Hqg/zh-cn_image_0000002821823771.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E29312D82F4186AA143C50417D4294B0E2CDFDCA1EDBB187CD15071C0F41D16)图标，标注已修改。同时，可通过如下入口搜索或筛选API变更扫描结果、导出扫描结果数据等。
    * **Search**：支持在Search框中输入API名称或文件路径，对扫描结果搜索。
    * **API Version**：通过选择API版本，对扫描结果筛选。
    * **Language**：通过ArkTS或C语言，对扫描结果筛选。
@@ -195,13 +193,9 @@ DevEco Studio集成了离线版API参考类文档，最新版本请参考官网[
    * **Scan Again**：重新扫描。
    * **Export**：将API变更扫描结果数据导出到本地。
    * **Settings**：设置在扫描API时，可使用的最大堆内存的大小，默认值为3072MB。当工程代码量较大导致扫描缓慢时，可以调整该参数。
-   * **Code Location**：变更接口在代码文件中的具体位置，点击可跳转至接口所在的代码行。点击位置右侧的**Quick Ask**可打开CodeGenie，在CodeGenie对话框点击发送，会根据代码文件和变更文档输出不兼容API修改建议；若文件中存在多处变更，CodeGenie根据文件中所有变更点输出不兼容API修改建议。
+   * **Code Location**：变更接口在代码文件中的具体位置，点击可跳转至接口所在的代码行。
 
-   **说明** 
-
-   通过Quick Ask打开CodeGenie后，仅支持使用HarmonyOS Ask智能体进行快速问答。
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/0_a7nTMcRRq0czHxyD_tsw/zh-cn_image_0000002810592156.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=965B11500675FA0336A992BFF2E572AF591AC3887D097632434FDC43EF7A0CAE "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/eeMfIvzETfeWFtgs_nsA9g/zh-cn_image_0000002810656056.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=34DE4D3E616F4B6DBD8D2ECF3EDAE4DFD72224FF9F9DDF5116609CE2BADA541C "单击放大")
 
 **使用DevEco Studio 6.0.0 Release以下版本，按以下步骤操作：**
 
@@ -211,34 +205,50 @@ DevEco Studio集成了离线版API参考类文档，最新版本请参考官网[
 
    API变更查询以选择的起始版本为基线，查询当前工程中所使用的API是否存在行为变更。如选择的SDK版本为5.0.0(12) Release 到 6.0.0(20) Release，查询的是5.0.1(13) Beta3到6.0.0(20) Release版本相比5.0.0(12) Release的API变更。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/jISKbiLXTFq9iz2_U4gPDQ/zh-cn_image_0000002838712117.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=78F056AFE260E8680E1B276AF47E882F98817B78DFB61AB53A025B4416257B16)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/TqnQWZlZQZiZXgpQkz5VOg/zh-cn_image_0000002793023818.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D0D1E515A77ADE5123B437F92D606969B701E6B9C98CA4C8245ED90F3712945)
 2. 点击Code Location中的代码地址，跳转到相应的代码编写位置；如需更多指导，可点击Guidance link中的链接，跳转至版本说明文档中查看详情。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ag2hnWeGTKiPXThUdC_LYg/zh-cn_image_0000002838712091.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1164707FCBC6667D914C33B10357CF4337C6258EB86F9EAE38E07F65112D80C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/pMGYq3rvRiycNDwvfkzADA/zh-cn_image_0000002821743743.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=628FB4E17D6B46EFB099664FBE47CF90EECB16F4E816FD37746B9212DB90BD9D)
 3. 点击**Export**，选择API变更的存放位置后导出变更数据；点击**Scan Again**可重新进行扫描。通过右侧**Settings**按钮，可以设置在扫描API时，可使用的最大堆内存的大小，默认值为3072MB，当工程代码量较大导致扫描缓慢时，可以调整该参数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/B1iOLR9zS_uqY1gHNNj6PA/zh-cn_image_0000002810592166.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=0037A58F39953F668DA88598DBD9518A6A68431D2B18F81BF3DFF30C70DC7946)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/RQdGgyb4R6mgMORfonDgeg/zh-cn_image_0000002793023824.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B8D7076EB5B1D34CC487DCC8257CADB756AB9AEE9539BE4BE5D12BEA33C593F)
+
+### 常见问题
+
+**DevEco Studio 26.0.1及以上版本中API变更助手不展示AI分析入口**
+
+**问题现象**
+
+在DevEco Studio 26.0.1及以上版本中执行API变更扫描后，扫描结果中不再展示Quick Ask入口。
+
+**可能原因**
+
+因CodeGenie能力下线，新版本已屏蔽API变更扫描快捷调用CodeGenie的分析入口。该入口无法恢复，重新安装、清理缓存或重启DevEco Studio均无效。
+
+**解决措施**
+
+如需继续使用AI辅助适配，可导出CSV报告后，将相关API变更信息复制到DevEco Code对话窗口，请其协助生成适配代码或解释变更。
 
 ## 父/子类快速跳转
 
 编辑器支持快速跳转至当前接口、类、方法、属性的子类/父类。点击代码编辑区域左侧的Gutter Icons（装订线图标）可以跳转到对应的父/子接口或类。如有多个继承关系，在弹窗的文件列表中选择需要查看的接口/类即可。
 
-* ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/ywZsvZ_OQfaY3r-xf-DfzA/zh-cn_image_0000002838592101.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=6514758AD98562CB8564C87B5BDFF7D1321FC98451EF934CC3BDF29127CC7512)Implemented：支持跳转到对应的实现类或子接口及其对应的属性/方法。
-* ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/vNFdhHk7S0WAZziO5ayJwg/zh-cn_image_0000002838712105.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=C79AD93ED6727304D6F3F42B3D760D879EAAADE63B3CD2667E91449DF37EE6E3)Implementing：支持跳转到对应的父接口或父接口的属性/方法。
-* ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/s6RzNPUIRdKDIVNmWcTjJw/zh-cn_image_0000002810592158.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F9F36EDA44A41C997A531FF235861CD8E517A9F2A76AD0FD30D6CEE5263AC47)Overridden：支持跳转到对应的子类或子类的属性/方法。
-* ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/nKqolPEXRkC6zR1oHZctVw/zh-cn_image_0000002810592194.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=D12A52892250020BBE6F469658FF1701933F5D360F998A32A142AA8418D17100)Overriding：支持跳转到对应的父类或父类的属性/方法。
+* ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/8qGv-jzIQS2pZklD4A1GYQ/zh-cn_image_0000002821743745.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F09A1BD0B7013EEE13E474F33F1F93E3D0CA1ED615CAFADF027F54BB2951CB0)Implemented：支持跳转到对应的实现类或子接口及其对应的属性/方法。
+* ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/GoFEco3PRKq-Bbnd7E5tkw/zh-cn_image_0000002793023820.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=5255514A1D78CA482956C13FC1EA34A4564F890120E5D8D6782E38FBBAA1935F)Implementing：支持跳转到对应的父接口或父接口的属性/方法。
+* ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Lyy7bqrqTdORwPUr9yoFLg/zh-cn_image_0000002821823765.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE31E7FA6212850A2DF8C78A585EF886FC54D91B93D28EA6DB8950824FBE2E66)Overridden：支持跳转到对应的子类或子类的属性/方法。
+* ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/rUFqNfZfSu-32y_FWHpDJQ/zh-cn_image_0000002792863828.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AC891A9006F941FFBCD37EAEB7BB66F77E3549D5A116684A2D53BAD9467C54C)Overriding：支持跳转到对应的父类或父类的属性/方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/mN0BYRPwRVyjWYdWkhGAFA/zh-cn_image_0000002810432194.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6AFBFFA5B03B420F2469A49CB915E4AE985F9FC2EC7B38C1FCFF7D7BA803474 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/5N9W9z2nTmSTvN9wGpY1Uw/zh-cn_image_0000002792863838.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3B9EC581AD5AE03A753F5C5AEEC3D4770C234EDBDB22DE177884D9348D8413B "单击放大")
 
 本功能默认开启，可以通过菜单栏进入**File > Settings**（macOS为****DevEco Studio > Preferences/Settings****） **> Editor > General > Gutter Icons**，通过勾选或取消勾选Implemented、Implementing、Overridden、Overriding四项可以开启或关闭该功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/8_W5H1dcSsu7_uy-xCypig/zh-cn_image_0000002810432152.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BDCBE1E3D8B7AFC93AF83B1D719B40741B9CF5997CA7DFA905B8AD5B13526BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/dtBuUDIWSBiTAehdIJrrBw/zh-cn_image_0000002821823775.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EA87D482D5A40B0D10D21CB7713FFA944081CBB75F2B3D1C434EB880B0DABEE)
 
 ## 查看接口/类的层次结构
 
 编辑器支持查看当前接口/类父类或子类的层次结构。选中或将光标放置于类/接口名称处，使用**快捷键Ctrl+H**（macOS为**Control+H**），或在菜单栏**Navigate**页签下选择**Type Hierarchy**，在弹出的Hierarchy窗口中查看接口/类的继承关系结构。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/Tr-n-czOQD2wqpIjrqok2w/zh-cn_image_0000002810432196.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A62E91D0068A7133248753CD503485D0ECD592A1E1F7023A54462473F238327)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/m61DvSCNR8amB-eWmA1eLw/zh-cn_image_0000002792863878.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9E77820A1E10A4372AAAFFAF1A0EE43DCE2BCB6D50F18B9691B8F41B2FBE421)
 
 Hierarchy窗口按钮功能：
 
@@ -272,7 +282,7 @@ Hierarchy窗口按钮功能：
 * V1的状态变量传递给V2的自定义组件状态变量时的绑定关系。
 * V2的状态变量传递给V1的自定义组件状态变量时的绑定关系。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/NFJyGKeJTiWl5h5fgLNegA/zh-cn_image_0000002810592174.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=517532EED4364BFD67A6077CDD2A58A240BC11D661486890C905FFD5D79B5728)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/FuJnRHBGTwW2sAjrlq-VXQ/zh-cn_image_0000002793023788.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=35FA041D5C823042EE4A18FE3EC1B8137B31FAC1D7C807FACC32FC058B2B49FC)
 
 State Variables窗口按钮功能：
 
@@ -287,14 +297,14 @@ State Variables窗口按钮功能：
 
 从DevEco Studio 6.0.0 Beta2 版本开始，在编辑时启用Inlay Hints嵌入提示功能，可以提供有关参数名称、类型等代码说明信息，提升代码可读性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/t29tOd3pSLuTAUZKuJOBnw/zh-cn_image_0000002810592182.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8D7E9B9F1E1D0D35AEF62C663DDD8A5CB5D233B94C4E9CE38B4CEA35AA1FD6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/_TRnbfewSS6JVP3CIfEDSw/zh-cn_image_0000002821823757.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DF90E2ED3EEFE66790ACE5639B5E5B63CDE098F397D3F1F6C0FD8918E7BBE03)
 
 进入**File > Settings**（macOS为**DevEco Studio > Preferences****/Settings**） **> Editor >** **Inlay Hints**，配置勾选希望展示的变量名称、属性、参数、返回值类型，点击**OK**后生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/b_Y2MMMMT3-W0o4Om623QA/zh-cn_image_0000002838712115.png?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5C21E68DDDD2646B748499B23291EB3AB8768F36D322177C86FB02044457179)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/6Qw8JJ6YTpSAMm6CA2B3qw/zh-cn_image_0000002792863844.png?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3DF2D53EE7D25EB26C7FA4542F24B6CF40A058CC506246CCB81E65AB1D9EDE9)
 
 ## Copy Reference
 
 从DevEco Studio 6.0.0 Beta2 版本开始，在编辑页面选中代码行或类、方法、参数、变量等名称，右键选择**Copy / Paste Special > Copy Reference**，将自动复制定义处的地址。复制成功的地址可以在双击**Shift**弹出的搜索框中进行搜索，帮助开发者快速找到该接口的定义位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/7-MwullcQl-mbH3Fam5l8Q/zh-cn_image_0000002810592164.gif?HW-CC-KV=V1&HW-CC-Date=20261223T001536Z&HW-CC-Expire=31536000000&HW-CC-Sign=493F4169F37DAE6C79726F04AC13E8399C1B35464696B87218AC4C98F83FB7C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/pPWxgm17QVKn2SAIseOHnw/zh-cn_image_0000002821743779.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011628Z&HW-CC-Expire=31536000000&HW-CC-Sign=60278F2783D288C56FAE8447BBD753E28A8874D5862B38BCDAF29A101834C86D)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-nativewin
 title: NativeWindowRequestBuffer API Not Paired
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > NativeWindowRequestBuffer API Not Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:cb16cc115d315fb73916adc573e54ec05be0a58ade2f39e4a0325da96266a9f6
+scraped_at: 2026-12-30T09:16:35+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:fe5ba161f728c3bbaa54bf39e5d9cf6964453bfa3c9fc3bd7d0011ae8bbb7969
 ---
 
 使用OH\_NativeWindow\_NativeWindowRequestBuffer()请求缓冲区后，需使用OH\_NativeWindow\_NativeWindowFlushBuffer()提交缓冲区，以完成缓冲区的生命周期管理，避免缓冲区无法回收，造成内存泄漏。
@@ -78,4 +78,4 @@ void RequestBufferWithoutFlush(OHNativeWindow *window)
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

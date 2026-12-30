@@ -3,15 +3,15 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-oh-packag
 title: oh-package.json5
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > oh-package.json5
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:27+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:6431f2a12e8a660abeecb565f48a15999a7fd07ba66c9dd302640de8295023c6
+scraped_at: 2026-12-30T09:16:44+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:8d6d60b3c2c51b428f6ec9c48fcbb5c43b754a316c87155d5d2663968f3a6ce4
 ---
 
 从OHPM 5.0.0版本开始，支持区分工程级与模块级oh-package.json5配置。其中：
 
 * 工程级oh-package.json5文件：位于工程根目录下，主要用来描述全局配置，如：依赖覆盖（overrides）、依赖关系重写（overrideDependencyMap）和参数化配置（parameterFile）等，详情请见：[工程级oh-package.json5 字段说明](ide-oh-package-json5.md#section02162312018)；
-* 模块级oh-package.json5文件：位于工程各个模块的根目录下，用来描述包名、版本、入口文件（类型声明文件）和依赖项等信息，详情请见：[模块级oh-package.json5 字段说明](ide-oh-package-json5.md#zh-cn_topic_0000001792256137_oh-packagejson5-字段说明)。
+* 模块级oh-package.json5文件：位于工程各个模块的根目录下，用来描述包名、版本、入口文件（类型声明文件）和依赖项等信息，详情请见：[模块级oh-package.json5字段说明](ide-oh-package-json5.md#section13378134951212)。
 
 开发者可将标准的DevEco Studio工程下的各个模块打成HAR包后，发布到OpenHarmony三方库中心仓；所有发布到仓库的包必须包含模块级oh-package.json5文件，以描述当前包基本信息。
 
@@ -24,7 +24,7 @@ content_hash: sha256:6431f2a12e8a660abeecb565f48a15999a7fd07ba66c9dd302640de8295
 | **依赖配置** | dependencies | 生产依赖 | 可选 | 对象 | {} | 用于配置参与编译/运行阶段使用的依赖，声明需要在代码中import的三方库（不建议在工程级oh-package.json5中配置生产依赖）。 |
 | devDependencies | 开发依赖 | 可选 | 对象 | {} | 配置开发态依赖，配置只能参与项目的开发或测试阶段的依赖。如果被依赖的组件最终要与依赖的组件一起发布到目标机器（如手机）上使用，则不能在其中配置。 |
 | dynamicDependencies | 动态依赖 | 可选 | 对象 | {} | 配置项目动态依赖的HSP模块。在开发者需要动态加载HSP的时候配置使用（不建议在工程级oh-package.json5中配置动态依赖）。 |
-| overrides | 依赖覆盖配置 | 可选 | 对象 | {} | 支持将依赖树中的包替换为另一个指定版本，详情见[overrides](ide-oh-package-json5.md#zh-cn_topic_0000001792256137_overrides)。 |
+| overrides | 依赖覆盖配置 | 可选 | 对象 | {} | 支持将依赖树中的包替换为另一个指定版本，详情见[overrides](ide-oh-package-json5.md#section13977152601510)。 |
 | overrideDependencyMap | 重写依赖关系 | 可选 | 对象 | {} | 支持将依赖树中包的子依赖替换为配置文件中配置的依赖，详情见[overrideDependencyMap](ide-oh-package-json5.md#section106151513236)。 |
 | exclusions | 第三方依赖的子依赖排除配置 | 可选 | 对象 | {} | 支持移除第三方依赖（远程依赖、本地文件依赖）中的一个或多个子依赖，详情见[exclusions](ide-oh-package-json5.md#section18586313199)。 |
 | **其他** | scripts | 自定义脚本 | 可选 | 对象 | {} | 维护一个脚本别名到脚本内容的映射表，开发者可以通过ohpm run <脚本别名>来触发对应脚本内容的执行。 |
@@ -373,7 +373,7 @@ OHPM客户端在1.6.0版本开始支持参数化配置。可以在项目级别�
 
 * parameterFile文件路径支持配置相对路径，并以项目根目录为起点，如："parameterFile": "./parameterFile.json5"。
 * 配置文件内容采用json5格式，支持多层json对象嵌套；
-* 参数化key支持的字符与包名一致，请见[模块级oh-package.json5字段说明](ide-oh-package-json5.md#zh-cn_topic_0000001792256137_oh-packagejson5-字段说明)中name字段要求，大小写敏感；
+* 参数化key支持的字符与包名一致，请见[模块级oh-package.json5字段说明](ide-oh-package-json5.md#section13378134951212)中name字段要求，大小写敏感；
 * 参数化value类型为是"string"或"object"。 value类型为string时，可以是符合[semver规范](https://semver.org/)的版本号，也可以使用本地相对路径（相对于parameterFile文件所在目录）或本地绝对路径。
 
 **说明** 
@@ -567,7 +567,7 @@ OHPM客户端在1.7.0版本开始支持使用overrideDependencyMap机制重写�
 
 * 配置约束
   + overrideDependencyMap必须配置在工程级oh-package.json5中，配置在模块级oh-package.json5中将不会生效。
-  + key中@version部分可选，未指定@version时，替换所有名称为@group/libname的依赖的直接子依赖；指定@version时，替换所有名称为@group/libname且版本为version的依赖的直接子依赖，同时，version需符合semver规范，不支持tags标签、范围版本号。
+  + key中@version部分可选，未指定@version时，替换所有名称为@group/libname的依赖的直接子依赖；指定@version时，替换所有名称为@group/libname且版本为version的依赖的直接子依赖，同时，version需符合semver规范，不支持tag标签、范围版本号。
   + value是一个json5文件路径，文件内只支持配置：dependencies、devDependencies、dynamicDependencies。
   + value对应的文件路径只支持绝对路径，配置为相对路径时，需要手动设置.ohpmrc文件中odm\_r2\_project\_root=true, 此时，相对路径会从项目根目录为起点开始解析。
 

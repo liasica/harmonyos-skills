@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-peak-fore
 title: 前台场景内存峰值占用
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 开发自测试 > 应用与元服务体检 > 附录 > 体检规则 > 前台场景内存峰值占用
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:46+08:00
+scraped_at: 2026-12-30T09:16:39+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:3b369c2978e353a50f9595fd4515e40eb72de62cb8b903b5978186c0c1d704da
+content_hash: sha256:9647dfb873fe6cafc942bf67c728c03510c7e4e313ca02b76a7b696e45027a3a
 ---
 
 ## 规则详情
@@ -17,7 +17,7 @@ content_hash: sha256:3b369c2978e353a50f9595fd4515e40eb72de62cb8b903b5978186c0c1d
 1. 执行hdc shell。
 2. 执行hidumper --mem <进程pid>命令，获取如图Pss字段。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/swhhcMJpTJGcIDr-x6hDpQ/zh-cn_image_0000002810591034.png?HW-CC-KV=V1&HW-CC-Date=20261223T001546Z&HW-CC-Expire=31536000000&HW-CC-Sign=94E23B72A38085DBF438FE0BADAAA18BE6A2C9D27B33119DFB9DD372D0BE1AE3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/PIG0hn53QVKpgih60F4-mw/zh-cn_image_0000002793022480.png?HW-CC-KV=V1&HW-CC-Date=20261230T011639Z&HW-CC-Expire=31536000000&HW-CC-Sign=93B0FED653F0DB72A9F514DC49C95E26D6AD20CACE8B3B4261FDDEA48DAC9B80)
 
 ## 计算逻辑
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-instrumen
 title: 仪器测试错误码
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 开发自测试 > 测试框架 > 测试框架错误码 > 仪器测试错误码
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:45+08:00
+scraped_at: 2026-12-30T09:16:38+08:00
 doc_updated_at: 2026-12-15
-content_hash: sha256:221cc750b91383ef68e2847f907166ab7e11e445c936a355ff3e4f252b378610
+content_hash: sha256:4f18d2472a9b58e456b370195cc26ec78c355b82b7c2dc08101f4df41fa56963
 ---
 
 ## 00501001 测试套件名称含有变量
@@ -156,7 +156,7 @@ Current test case XXX not found in the test file.
 * 选择要运行的测试用例，重新运行。
 * 在运行配置窗口修改Method name。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/w7YL3nQMRKGfC-MfqisCAw/zh-cn_image_0000002810591756.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=15211C41A3F72EC751C5B5BD4A776F00245C8DF9EE96D06DAC46AB8CB6F26811)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/-LnfPCmPSpeBqGb-PToUdQ/zh-cn_image_0000002792862574.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A811A7A8AC81DEA03D5D1D86DE9EB44E3A485D87F917A5F51414425D01E1213)
 
 ## 00502002 找不到测试用例
 
@@ -212,7 +212,7 @@ The current file does not have any function registered in the list file.
 
 在List.test.ets文件中注册函数，示例如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/H8vm3P0dT36ctW-0P-lwnw/zh-cn_image_0000002810591760.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=5662C14AD70422D1D792AA2769FD45009690A43DF7431992A5BF99E3367EEFF9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/dnmDjhWiRnWydayx8jqnNA/zh-cn_image_0000002821742481.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CF4695E90554BF49E170971B915E0F70050BCFD02F7EE20ACB4EFB6EAAD2A96)
 
 ## 00502005 测试包中的所有函数都没有在List.test.ets文件中注册
 
@@ -232,7 +232,7 @@ The current package does not have any function registered in the list file.
 
 在List.test.ets文件中注册函数，示例如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/ohWHWjQcT1yIW2GIMRZJ-g/zh-cn_image_0000002838711689.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD65455A63F71D8F37C9378669D4DFBFA2D2B544C4C2C53165FBEB9ABCC5627A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/8bTjv4plSxmFmOeg44ukWQ/zh-cn_image_0000002821742477.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=845719B298199ACF68B05A6DF965B2F78305B3D6FBA2BBB2B2AF5F583E3942E7)
 
 ## 00502006 函数没有在List.test.ets文件中注册
 
@@ -252,7 +252,7 @@ The function where the suite XXX is located is not registered in the ''List.test
 
 在List.test.ets文件中注册函数，示例如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/rw8GPkGJQhaTQCeDvdHjog/zh-cn_image_0000002838591675.png?HW-CC-KV=V1&HW-CC-Date=20261223T001545Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CC5CB1CC9478FF164BCBE5F4B56083E2D6EACC6AA4F9B47414C51DEE1D6889C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/H3kPGyIwR0qSi_cQnudQCg/zh-cn_image_0000002821742483.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE455FF97B2208792787FEA8BB9ADC6B5A43CC026ECA3E3364D5189EA868FFF0)
 
 ## 00502007 测试文件中找不到测试套件
 

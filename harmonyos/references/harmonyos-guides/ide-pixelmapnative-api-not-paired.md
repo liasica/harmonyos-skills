@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-pixelmapn
 title: PixelmapNative API Not Paired
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > PixelmapNative API Not Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a426dc7a3290d5dc62c0f9a0ee66e7bd90ae4b3a815daec6d97c6addf8240596
+scraped_at: 2026-12-30T09:16:35+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:a4f4cc546150ed3cfe0962cacd0b194e6d07ed1a9be6fc6b512e92ad8cc80e1a
 ---
 
 使用OH\_PixelmapNative\_CreatePixelmap()创建的原生像素图，使用完毕后，需及时调用OH\_PixelmapNative\_Release()进行释放，避免像素图资源无法回收，造成内存泄漏。
@@ -77,4 +77,4 @@ void CreatePixelmapWithoutRelease(uint8_t *data, size_t dataLength, OH_Pixelmap_
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

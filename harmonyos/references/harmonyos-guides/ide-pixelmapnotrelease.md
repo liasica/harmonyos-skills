@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-pixelmapn
 title: PixelMapNotRelease
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > ArkTS代码检查规则 > PixelMapNotRelease
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:6280a6adcc2fee10875479bc7375c2fd0cdbf921f4d82d15676928cc4cdeac8e
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:1d7254133a7ae0ace3edb5848c7c029e0a768470a7124e884729e6602e283148
 ---
 
 通过createPixelMap()、createPixelMapSync()、getEffectPixelMap()等接口创建的PixelMap对象，使用完毕后，需及时调用release()方法释放对象，避免图片占用过大内存。
@@ -118,4 +118,4 @@ export class TestNotRelease extends UIAbility {
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

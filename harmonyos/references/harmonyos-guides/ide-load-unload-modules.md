@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-load-unlo
 title: 卸载和加载模块
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 卸载和加载模块
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:34+08:00
+scraped_at: 2026-12-30T09:16:25+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:1f636c8781f40f08719585012991281305263967d731c58a61176d184db50c4a
+content_hash: sha256:c8e5e3bb06cead4b48384e0f271a24a4a1337f381fad8754d5bc72eaeb668fc2
 ---
 
 ## 功能介绍
@@ -42,7 +42,7 @@ content_hash: sha256:1f636c8781f40f08719585012991281305263967d731c58a61176d184db
 
    点击**Unload All**可将加载的模块全部添加到卸载模块中，点击**Load All**可将卸载的模块全部添加到加载模块中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/fON2XhP_Q2eSei4-ncYzbg/zh-cn_image_0000002838591479.png?HW-CC-KV=V1&HW-CC-Date=20261223T001534Z&HW-CC-Expire=31536000000&HW-CC-Sign=A07A997BE2BA85DF8005B26E764CF0DDE270FD8B1C22A24BB13576D33868FDAD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/FaeMlJucR5eYz8KHEb1NQQ/zh-cn_image_0000002792862880.png?HW-CC-KV=V1&HW-CC-Date=20261230T011625Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DDFAA842A5852E3D10D7780F09264E0B26ED8F69C1214B4B9121EAFD71CC7BF)
 3. 点击**OK**，工程会根据配置的加载/卸载模块初始化。
 
    **说明** 

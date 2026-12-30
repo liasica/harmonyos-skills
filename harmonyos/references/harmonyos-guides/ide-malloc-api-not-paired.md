@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-malloc-ap
 title: Malloc API Not Paired
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > Malloc API Not Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:670cc26fb8a884820ff65ebd5165bcaf85538b8969aaa14bb6f839107b175b31
+scraped_at: 2026-12-30T09:16:35+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:e9b7f1f107c88b0d490c7b73acbe24798965ffa66fcf22d5d71c4dad38123b75
 ---
 
 使用malloc()、calloc()或realloc()分配的内存，使用完毕后，需及时调用free()进行释放，避免申请的资源无法回收，造成内存泄漏。
@@ -100,4 +100,4 @@ void AllocateWithCallocWithoutFree()
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

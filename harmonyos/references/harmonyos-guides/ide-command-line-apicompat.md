@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-command-l
 title: API变更查询工具（api-compat）
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > API变更查询工具（api-compat）
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:49+08:00
-doc_updated_at: 2026-12-22
-content_hash: sha256:da6e209ecc494f0b91560b9fbb9bdf11654586c8affef1a741ac63920bfbcc2c
+scraped_at: 2026-12-30T09:16:43+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:e27c4d5eb9b8beee78cc163d8191b2c5eafb88f854f486f059fcfece24ac696b
 ---
 
 ## 简介
@@ -76,17 +76,17 @@ api-compat工具在Command Line Tools的bin目录下，执行命令前，需要[
   ```bash
   api-compat --startVersion "HarmonyOS_6.1.1(24)_Release" --endVersion "HarmonyOS_26.0.0_Beta2" --arkTsFiles "D：//待检测ArkTS文件路径" --cppFiles "D：//待检测C++文件路径" --outputPath " D://扫描结果输出路径
   ```
+
 * 执行三方库的API变更扫描，扫描oh\_modules目录下全部三方库源码，完成后打开outputPath所在目录查看扫描结果。
 
-  ```bash
+  ```screen
   api-compat --startVersion "HarmonyOS_5.0.0(12)_Release" --endVersion "HarmonyOS_6.1.0(23)_Beta1" --ohModulesPath "D://待检测工程根路径/oh_modules" --outputPath "D://扫描结果输出路径"
   ```
 * 指定一个或多个三方库进行API变更扫描，完成后打开outputPath所在目录查看扫描结果。
 
-  ```bash
+  ```screen
   api-compat --startVersion "HarmonyOS_5.0.0(12)_Release" --endVersion "HarmonyOS_6.1.0(23)_Beta1" --ohModulesPathList "D://待检测工程根路径/oh_modules/.ohpm/三方库1,D://待检测工程根路径/oh_modules/.ohpm/三方库2" --outputPath "D://扫描结果输出路径"
   ```
-
 * 指定输出为json格式。
 
   ```bash

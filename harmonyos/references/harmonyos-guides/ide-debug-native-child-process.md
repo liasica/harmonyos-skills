@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-debug-nat
 title: 调试Native子进程
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 代码调试 > Native代码调试 > 调试Native子进程
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:44+08:00
+scraped_at: 2026-12-30T09:16:37+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:f6ee99d79fd2f3eec46496f13e397e1b0aeda7c6853245171ab501742446b3ad
+content_hash: sha256:6980f7a1391c47b760e0d87663b5d1af08cc08860380a44e3dbb2bbc9a87e607
 ---
 
 从26.0.0版本开始，DevEco Studio支持调试Native子进程，包括[扩展进程（C/C++）](capi-nativechildprocess-development-guideline.md)和[应用程序包集成bin文件开发的子进程](../doccenter-getting-started/hap-bin.md)。
@@ -38,7 +38,7 @@ content_hash: sha256:f6ee99d79fd2f3eec46496f13e397e1b0aeda7c6853245171ab50174244
 settings append target.exec-search-paths "<符号文件所在文件夹路径>"
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/b7W88YKfTCKrWYldbkqcuA/zh-cn_image_0000002838711317.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A4154764B31FE7FD61B32F28C590EF0511CB770B80B0A73A4C9ADB79833A561 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/c8jK3CsNRuGJZEhkQTNsjQ/zh-cn_image_0000002821822571.png?HW-CC-KV=V1&HW-CC-Date=20261230T011637Z&HW-CC-Expire=31536000000&HW-CC-Sign=92F89C9EB8ACEE1B1E0CF19611660F7798203CAECFA5FA23B0A0032A08133455 "单击放大")
 
 ### 添加源码映射
 
@@ -53,7 +53,7 @@ settings set target.source-map "<编译时路径>" "<本地源码路径>"
 * 编译时路径：符号文件中记录的源码路径，可通过dwarfdump或LLDB image dump symfile查看。
 * 本地源码路径：本地对应源码文件的实际路径。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/sFzHe4u3TDW7qRI4lSoSDA/zh-cn_image_0000002810591390.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C00E7645E69B5B756A3B1F3C7A727E697087316E57ED500961AA24651288EC8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/pVdOGqk5RluYIyA3cx1blQ/zh-cn_image_0000002792862658.png?HW-CC-KV=V1&HW-CC-Date=20261230T011637Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE8082A6C673E7DDBC555ED4A76AE6439AB3FB8C9D48E107441438A41DCC4A31 "单击放大")
 
 调试过程中如果找不到源码文件，DevEco Studio也会在反汇编窗口顶部弹出通知，点击后可直接选择本地文件完成映射。
 
@@ -61,11 +61,11 @@ settings set target.source-map "<编译时路径>" "<本地源码路径>"
 
 通过attach方式对Native子进程进行调试，在attach窗口中直接选择子进程进行调试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/zML0YfydRQ6cb2Ij7ZNIVg/zh-cn_image_0000002838711313.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A36F2C5222CA48D29E70F0071964F200585436B582A4E8E3697AB696C905809)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/0jllq-P1TrqK-kdYTHZuGg/zh-cn_image_0000002821742571.png?HW-CC-KV=V1&HW-CC-Date=20261230T011637Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6EC70A238B4540C6104450DC274874EB67D87C60E4C654D3F552AAC88E74D34)
 
-或者先attach调试主进程，再点击调试面板的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/oGlQ0zUbRGWVprMVQv9Hiw/zh-cn_image_0000002810591388.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=1837BC018AC60BC90BA7D6FF9D4CB25210F9A5055DA494414FB2D9C67477E624)，打开attach窗口选择子进程进行调试。
+或者先attach调试主进程，再点击调试面板的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/gdRYrNkpQQitGfqZt2zUHw/zh-cn_image_0000002821742567.png?HW-CC-KV=V1&HW-CC-Date=20261230T011637Z&HW-CC-Expire=31536000000&HW-CC-Sign=92CAFE77925031673BD55F70DB809AAA71349A6AE23489240806A19EACFFF7FE)，打开attach窗口选择子进程进行调试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/ykIafHI8Qjikc9Jh3Mc9MQ/zh-cn_image_0000002838711319.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=16601A23457400255C4E953C38186ED4D23AD8737AD621777D54CDDEC81C969B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/WEC7YIP1Rjeafla1EhdYMQ/zh-cn_image_0000002821742569.png?HW-CC-KV=V1&HW-CC-Date=20261230T011637Z&HW-CC-Expire=31536000000&HW-CC-Sign=21FB0E1EDA7681E178C6964594C34609DC3005AB0334ACA8E588B8067C12536F)
 
 ## 常见问题
 

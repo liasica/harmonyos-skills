@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-napipromi
 title: NapiPromise API Not Paired
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > NapiPromise API Not Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:cc81e1502f05bcad8e433610a24f1954d10f83b3dcc8578ad0d0c9e2cb48207d
+scraped_at: 2026-12-30T09:16:35+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:26ec0184a04010fc9e790f7499465fcc42c53a2c63e98d6d996fb382a4c645dd
 ---
 
 使用napi\_create\_promise()创建的Promise后，需使用napi\_resolve\_deferred()或napi\_reject\_deferred()调用deferred进行释放，避免Promise对象和相关资源无法回收，造成内存泄漏。
@@ -81,4 +81,4 @@ static void CreatePromiseWithoutResolve(napi_env env, napi_callback_info info)
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

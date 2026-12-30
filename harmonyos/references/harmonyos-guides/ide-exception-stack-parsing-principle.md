@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception
 title: 异常堆栈解析原理
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 日志与故障分析 > 故障分析 > 异常堆栈解析原理
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:45+08:00
+scraped_at: 2026-12-30T09:16:38+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:a6092726d5bc91b4fadcb218b827771855cea343a2fb1774e32fec368260ad06
+content_hash: sha256:06ca4a7e190e2422e0699239ebaed6612aec72551c4389772729380e78ae2c3b
 ---
 
 ## 构建产物介绍
@@ -14,7 +14,7 @@ content_hash: sha256:a6092726d5bc91b4fadcb218b827771855cea343a2fb1774e32fec36826
 
 release模式编译产物，产物位置：{ProjectPath}/{ModuleName}/build/{product}/cache/default/default@CompileArkTS/esmodule/release/sourceMaps.map
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/5RULVo1zTZadQdID3OJPPQ/zh-cn_image_0000002838591741.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=59D71889A91EB1D46C2F328AC2666E1A8D1019BBF4FDE02AA2CCF8D9C346B972)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/WxVx8isxQ5K1c-8go9sleg/zh-cn_image_0000002793022726.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=05CC6AD15D1C7A1669391601D6C6F3B16FCF7BDE64730B202EB368F21ED2CFB4)
 
 ### C++调试产物debug so
 
@@ -22,13 +22,13 @@ release模式编译产物，产物位置：{ProjectPath}/{ModuleName}/build/{pro
 
 配置方式请参考[release编译带调试信息的so](ide-exception-stack-parsing-principle.md#section5147812132)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/JF2GqHL8RuSmsXzvjdqbWg/zh-cn_image_0000002838711745.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7785B87E41E81AF7914EA87BEC82D9B1A782DC2EA14921122DE206C99A8E00C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/glz7wL9mSYCqfwwDzXh6ig/zh-cn_image_0000002821822661.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8A037F004AC1BC103228538AAEDEBCCCCACC4CD167556F69751803F502E6634)
 
 ### 代码混淆产物nameCache
 
 反混淆映射表，release模式编译产物，产物位置：{ProjectPath}/{ModuleName}/build/{product}/cache/default/default@CompileArkTS/esmodule/release/obfuscation
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/eMQkKKr6SO2A4IUvucCWVw/zh-cn_image_0000002838711743.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=64A9BF5EC42D42F2F610A673AD358FA15C9838E69800D98B425C821AB7B0FEE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/MxqOAWmwRDOCNSi_JTTefQ/zh-cn_image_0000002793022720.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=959AA8493EE0770B9E7BCB223A49AD6D9DB43595E945D8D6541BA8CF4318505F)
 
 ## C++堆栈解析原理
 
@@ -46,7 +46,7 @@ release模式编译产物，产物位置：{ProjectPath}/{ModuleName}/build/{pro
 
 通常release的so中的符号表、调试信息会被移除。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/rUwrLF8HTOq1k6wISOxoXQ/zh-cn_image_0000002810431824.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BF6FAA5C9EE46BB609EC69C350FCB84F29C44881B8C638F6DF80C01A3327D69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/1eygqf34S5WTWQA1pUiPvw/zh-cn_image_0000002821822651.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=79514A1EB7B1C1C9D208B256CEFC6805F4D6BDFC910B7DF875357C57455889B9)
 
 若需要保留so文件中的符号表、调试信息，需要在build-profile.json5的buildOption/externalNativeOptions中配置参数："arguments": "-DCMAKE\_BUILD\_TYPE=RelWithDebInfo"。
 
@@ -68,7 +68,7 @@ release模式编译产物，产物位置：{ProjectPath}/{ModuleName}/build/{pro
 * libs：带调试信息的so。
 * stripped\_native\_libs：移除调试信息等冗余数据后的so。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/388k5XDJQgOVnVy_kBXyjQ/zh-cn_image_0000002838591735.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE8080A002E02894693A6D3049B83C33DC9C01FF4A1835CCF33DB4C0D57B3857)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/HPqEclgZS1ia09p-XmQ8mQ/zh-cn_image_0000002821742667.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=D44C4716AF79ED15FE0000BF4A0E13B17467A4D9BE2A4D4DB08C00155EC77A0A)
 
 ### C++堆栈解析流程
 
@@ -108,23 +108,23 @@ llvm-addr2line 0x00000000004005e7 -e test -f -C -s
 llvm-addr2line -e libapplication.so 00003714 -f -C
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/A4UQYjFgQrWGlA1ejuxFFw/zh-cn_image_0000002810431826.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BFF3A72339D26EED4EC79435ED65FD2F49F99B0A210F4571854558CC62921D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/avKsLD9DQKqnMTJxwo4lOA/zh-cn_image_0000002821822669.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=775FFDF011DB3A471A961B87C07222131BB62FA2397F3151CF579E810B3A8781)
 
 ASan堆栈解析：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/RIllUaXRRci0jC9wn1muzw/zh-cn_image_0000002810591818.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=B62530AF13EE7ECADE1495C3E0499965F4B5E96F9F04D54A0CFCC9918A507D8C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/IVLSSRvSQC2XGuI8SPualA/zh-cn_image_0000002821822663.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BEF33283E4F643CB794544F825C2BF85ED740CAD3274E8E4FB8A1E3484C7397)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/OQBFgUtyRdiGTxebB13waA/zh-cn_image_0000002838711747.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=904C18BFBDE776339566F206A24526F9EA7D116235C858AC5EE16FEB33C7D089)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/1PrQ7rsvST-hTFG5ext0qA/zh-cn_image_0000002821742659.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=E44E49ED0E8CB55F5762C5DE6B34066BF878FD5977BD1334A75AC914F7D9540A)
 
 ## ArkTS堆栈解析原理
 
 ### sourceMap格式
 
 **图1** 源码  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/9KEco_w5SGmfCvajZBLN0Q/zh-cn_image_0000002810591810.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=31A343B794FDF8126D8C07B6F106A22138EB79FB349B3403D71F2F2FFCB5567B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/aWZztEXWQjubYCYy_dPW4g/zh-cn_image_0000002792862750.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA7DD2A0E22F154BAA664488CA0FDE177848BBE73BB08D08E17CA9A2997730ED)
 
 **图2** 编译后产物  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/aC8gW0eaR3auVoukmPKB5A/zh-cn_image_0000002810591812.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=34FD3DB48826BF82CF81FA5145042402F27B9D144EF541A2B3261E96AE17AE44 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/h3WKtiRyTiGdDPzaVhnCLw/zh-cn_image_0000002793022722.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4BF30D8592A2B777B9004B95F79E8371B9B4E9E782B7FA54493E656F2CC7AF5 "单击放大")
 
 **实际代码行映射关系：**
 
@@ -138,7 +138,7 @@ ASan堆栈解析：
 
 **sourceMap结构：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/0pcDauOqR6WoC3492YBgJQ/zh-cn_image_0000002810591814.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=04F0EE5AA6A04DCD4DE57D54B1748C8BD08379DB120CFBE6658996240B29D5CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/NsmbNDPRRE-wUyAu9KFwRA/zh-cn_image_0000002821742653.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E30E61F6B7BAF716645A51CA84D980DA36D47278937F7A0B1DD0691A4EC00E2)
 
 单个module构建产物sourceMaps.map为merge文件，实际包含该模块的所有文件的映射关系；每个json中key以编译构建产物的唯一路径作为主键，运行程序的abc中保留了对应的key信息，当运行时异常代码归属到该文件时输出信息为该key，sources为实际源码文件信息，用于异常堆栈还原源码；mappings为编码后的行列号映射表，每个文件有独立的映射关系。
 
@@ -159,7 +159,7 @@ ASan堆栈解析：
 以“|”为分隔符，entry是本模块oh-package.json5中的name，har1|1.0.0是依赖的har1包的oh-package.json5中的name和version（如果没有依赖包，则是本模块oh-package.json5中的name和version），src/main/ets/pages/w.ts是引用的源码文件路径。
 
 **图3** sourceMap中的key结构化处理  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/WiNgoBzBSlC8vX1rdfcaAQ/zh-cn_image_0000002838591739.png?HW-CC-KV=V1&HW-CC-Date=20261223T001544Z&HW-CC-Expire=31536000000&HW-CC-Sign=613B10C2B430B12BA98CAC2F90DADE6FAC9B659F306784F771052969353B574C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/aEkzokgGSH2sL_3SEnRFgQ/zh-cn_image_0000002792862748.png?HW-CC-KV=V1&HW-CC-Date=20261230T011638Z&HW-CC-Expire=31536000000&HW-CC-Sign=1326ED98A0229A8C0A8C3F1FAEC15E80A4BE680E6A36A0E4454C062749AAA484 "单击放大")
 
 ## 反混淆解析原理
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-skills
 title: 技能（Skills）配置
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 使用AI智能辅助编程（不推荐） > 自定义智能体配置 > 技能（Skills）配置
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:51+08:00
+scraped_at: 2026-12-30T09:16:45+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:65ccbd812149254c29ff6df85a36e7ebea10c59530ea615f7a1d8f427188c5c4
+content_hash: sha256:7e1e9a0cd0703b5438c40e99a632012c7003e8ead43d7ba9a1bb76894eebc010
 ---
 
 ## 功能介绍
@@ -26,20 +26,20 @@ Skills实际是一个包含SKILL.md文件（区分大小写）的文件夹，在
 
 ## 操作步骤
 
-1. 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/kVJ3V9dpQ4Gar7JU_tu4ZQ/zh-cn_image_0000002838591067.png?HW-CC-KV=V1&HW-CC-Date=20261223T001551Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0A3CC6E0633B19138E08BAA66117D1F94A6B118420D12D629B038F6E6FAAF48 "单击放大")按钮，或者点击界面右上方**Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/JeHI97Z-SXanVRatvG_iXg/zh-cn_image_0000002810431158.png?HW-CC-KV=V1&HW-CC-Date=20261223T001551Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8A2AB76FA8C5C48368EBDD015D305376813B07820814D16100FC61B267BD400)按钮，选择**Skills**，进入配置页面。
+1. 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/7uCaYpWcQ6GKgr0F8jnp7A/zh-cn_image_0000002792863570.png?HW-CC-KV=V1&HW-CC-Date=20261230T011645Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFCA4015EBF253923529F6BDDA91F985B4276C577953883350A2DF6108AF851D "单击放大")按钮，或者点击界面右上方**Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/P4NUQZMGQ4qPwQAHI_aS9A/zh-cn_image_0000002821743467.png?HW-CC-KV=V1&HW-CC-Date=20261230T011645Z&HW-CC-Expire=31536000000&HW-CC-Sign=F68B26388E431438A86486692AE8678A12C407052151FFB3157723B0E6EC5434)按钮，选择**Skills**，进入配置页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/OWkBl0RuTkCgdwHfr74lpg/zh-cn_image_0000002838591069.png?HW-CC-KV=V1&HW-CC-Date=20261223T001551Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FDEC71F308B9B9B9993793CA534D85233975B22E9F07234BE613BDF50629DA2 "单击放大")
-2. 在**Global Skills**或**Project Skills**下，首次导入时，点击**Import**导入技能文件；若已存在技能文件，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/C1lI2CAbQcmeMV22na-ybg/zh-cn_image_0000002838591065.png?HW-CC-KV=V1&HW-CC-Date=20261223T001551Z&HW-CC-Expire=31536000000&HW-CC-Sign=74CBF9EF303F4F663E49C20549D9448536680574E9AF9CDD8F5DABE3B5E8AAAE "单击放大")按钮进行导入。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/0vuMPDzfRJSVhKZGIEdYBA/zh-cn_image_0000002821823483.png?HW-CC-KV=V1&HW-CC-Date=20261230T011645Z&HW-CC-Expire=31536000000&HW-CC-Sign=95F7AD361B7FAF9F3D8BAA4660CCCC673D9CF82DC6A8D17B81BBE777E0A26031 "单击放大")
+2. 在**Global Skills**或**Project Skills**下，首次导入时，点击**Import**导入技能文件；若已存在技能文件，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/9p2Jd9FKQLuRSWZWuFRkyw/zh-cn_image_0000002792863562.png?HW-CC-KV=V1&HW-CC-Date=20261230T011645Z&HW-CC-Expire=31536000000&HW-CC-Sign=72D93024DE682B8366FB6268AA635B64DBA5D22CDFA064E0608905BE321BC03C "单击放大")按钮进行导入。
 
    **说明** 
 
    * 若选择的文件夹中存在SKILL.md，则作为单个skill导入。
    * 若选择的文件夹中不存在SKILL.md，则遍历下一级文件夹，检查下一级文件夹中是否包含SKILL.md，遍历到的SKILL.md将作为skill导入。若下一级文件夹遍历出多个SKILL.md，将批量导入。仅支持遍历所选择文件夹的下一级，不支持更深层级的遍历。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/SDye671ZRT-5ynBZhGTDlg/zh-cn_image_0000002810431156.png?HW-CC-KV=V1&HW-CC-Date=20261223T001551Z&HW-CC-Expire=31536000000&HW-CC-Sign=24B0264350AD0FA9FED9AFDE9AFD760357A4F3409837B23FACABCE6D352CEEC1 "单击放大")
-3. 在**Global Skills**和**Project Skills**列表中，显示已导入的技能信息，包括技能名称（如openharmony-build）、描述信息、启用状态。同时，将鼠标悬浮在技能信息上会显示编辑和删除的操作按钮，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/3AnewyRdQQW6TA6Ka78OKg/zh-cn_image_0000002810431162.png?HW-CC-KV=V1&HW-CC-Date=20261223T001551Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DBAB49B51309A93AFFF1D19C96F0BE51F8300B6DEAAE8D9D11C4DF164F4EAAB)可在代码编辑区打开SKILL.md文件。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/VCgZ-pc_R3ObfYqLfwx-Zg/zh-cn_image_0000002821743479.png?HW-CC-KV=V1&HW-CC-Date=20261230T011645Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AC829A96BAF83C58BB72E5B95F028272353B3E3CA4B46936716068167910984 "单击放大")
+3. 在**Global Skills**和**Project Skills**列表中，显示已导入的技能信息，包括技能名称（如openharmony-build）、描述信息、启用状态。同时，将鼠标悬浮在技能信息上会显示编辑和删除的操作按钮，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/UsB9KzEJSzKAZDBMYoYCyg/zh-cn_image_0000002821823477.png?HW-CC-KV=V1&HW-CC-Date=20261230T011645Z&HW-CC-Expire=31536000000&HW-CC-Sign=57DFDA7224C8FAF17EE7821EF2AA603069CCB7970F85453FF82773543014A734)可在代码编辑区打开SKILL.md文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/Csv6ASsHQ1K9bmrKxQydZQ/zh-cn_image_0000002810591162.png?HW-CC-KV=V1&HW-CC-Date=20261223T001551Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB504B354FE5D4014904DB44A98C2B95B02B04EDD846238034F617467E33C76D "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/XbxmL2ZIR6mSxU1eiLryXQ/zh-cn_image_0000002793023528.png?HW-CC-KV=V1&HW-CC-Date=20261230T011645Z&HW-CC-Expire=31536000000&HW-CC-Sign=320CDC9499098C4A0C8BB9728DBB2B8B7749C5F222C6FA632E5A04650BF3DECB "单击放大")
 4. 返回CodeGenie对话框调用Skills，在对话框输入时需要带有技能的name（如openharmony-build）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Cb2H3tmrRT2_xeNbYvywGg/zh-cn_image_0000002838591073.png?HW-CC-KV=V1&HW-CC-Date=20261223T001551Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AEDF4245269EFD8EA1C42B8058818113970FFAE74A38A5C02742614975EA809)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/38wHFcFPRxCO1yYbSM1kfQ/zh-cn_image_0000002821743471.png?HW-CC-KV=V1&HW-CC-Date=20261230T011645Z&HW-CC-Expire=31536000000&HW-CC-Sign=476F7ED1DD0B3FC27101550B56DC3D13E6F8FE35CACCC36281B5EECAC4890D19)

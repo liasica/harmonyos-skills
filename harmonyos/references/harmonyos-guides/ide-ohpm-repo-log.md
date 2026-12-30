@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo
 title: 日志
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 日志
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:34+08:00
+scraped_at: 2026-12-30T09:16:25+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:e50b7687a3dbe8b51b470e0fbca082d16853a2171321c4f3db9cb323f1db78dd
+content_hash: sha256:6a267b05774347dbcd492cbd5f49aad43238f2117632888986e1cbd1f6ef3efa
 ---
 
 与任何Web应用程序相同，ohpm-repo有一个内置的日志记录器，其定义了四种日志类型。
@@ -18,7 +18,7 @@ content_hash: sha256:e50b7687a3dbe8b51b470e0fbca082d16853a2171321c4f3db9cb323f1d
 
 操作日志中主要包含操作时间、日志级别、操作人id（userId）、终端IP（ip）、操作资源（resource）、操作方法名（event）以及操作结果（result），其文件保存个数最多为180个。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/GMxqkyH6Sp-adq4YFso62Q/zh-cn_image_0000002810430042.png?HW-CC-KV=V1&HW-CC-Date=20261223T001534Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3EDB9C8C1D399EABE942E20CF9859EE6D6746D445E9F363A412D08706809756 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/g2OVnyQ1SqWvp86LyyN2LA/zh-cn_image_0000002793023524.png?HW-CC-KV=V1&HW-CC-Date=20261230T011625Z&HW-CC-Expire=31536000000&HW-CC-Sign=019D750BB26BA7588B89AE67507306D60D9C0E390F5514EA011A3726DCE8D9A4 "单击放大")
 
 **说明** 
 
@@ -58,7 +58,7 @@ content_hash: sha256:e50b7687a3dbe8b51b470e0fbca082d16853a2171321c4f3db9cb323f1d
 
 运行日志中主要包含操作时间、日志级别以及日志信息，其文件保存个数最多为30个。运行日志定义了日志级别：all，trace，debug，info，warn，error，fatal，mark和off。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/uG1fEvhHTFOoo6Fa8nOSzw/zh-cn_image_0000002838709971.png?HW-CC-KV=V1&HW-CC-Date=20261223T001534Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D2BA4DFB1336D2D6D33129BC99C3C7A3950CE68F03C75902B25DF04B73CCE0D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/_pPmvYEASh-08Y9G76U7MQ/zh-cn_image_0000002792863552.png?HW-CC-KV=V1&HW-CC-Date=20261230T011625Z&HW-CC-Expire=31536000000&HW-CC-Sign=79EF41F8006E102D0B034327AD3B9FD3219C72366CECE56AF51BF6E299F55144 "单击放大")
 
 ## 运行错误日志 - repoError.log
 

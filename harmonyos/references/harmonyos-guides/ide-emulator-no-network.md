@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-emulator-
 title: 离线部署模拟器
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 使用模拟器运行应用 > 离线部署模拟器
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:43+08:00
+scraped_at: 2026-12-30T09:16:36+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:373a3c4de513ebe44141e13051648d4d2a732d2f05c96c369ca589113e565112
+content_hash: sha256:17ae33552d0f61a19f6bfaf4a3123b5e9b9300e03a3782653b0bde47232183c9
 ---
 
 如果开发者所使用的电脑处于完全无网络的离线环境中，需要先在一台可访问网络的电脑上准备好DevEco Studio并下载模拟器镜像，将DevEco Studio和模拟器镜像文件拷贝到无网络电脑中。
@@ -27,4 +27,4 @@ content_hash: sha256:373a3c4de513ebe44141e13051648d4d2a732d2f05c96c369ca589113e5
    拷贝镜像时，在无网络电脑新建存放镜像的目录，如D:\No-network\Sdk，在此目录下新建镜像子文件夹路径system-image\HarmonyOS-xxx\phone\_all\_x86，将有网络电脑phone\_all\_x86下的所有文件拷贝到该路径下。
 2. 在无网络电脑上创建模拟器，注意创建时将镜像路径更改为上一步骤的路径，如D:\No-network\Sdk，具体可参考[创建模拟器](ide-emulator-create.md)，创建成功后即可使用模拟器。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/oYiUzAOUSGOQFvO5rLOhmQ/zh-cn_image_0000002810589748.png?HW-CC-KV=V1&HW-CC-Date=20261223T001543Z&HW-CC-Expire=31536000000&HW-CC-Sign=C14CFA603E5742A93DDEEC2393D82CD33E9A002081FA026BC8E0F003359C3487)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/ic4zZZNTTxmtxtyi2Q7tkQ/zh-cn_image_0000002821741951.png?HW-CC-KV=V1&HW-CC-Date=20261230T011636Z&HW-CC-Expire=31536000000&HW-CC-Sign=C48EEB422737BFE14D7B09A43BF870880CCC1BDD0D05BE918A9753369E95A79E)

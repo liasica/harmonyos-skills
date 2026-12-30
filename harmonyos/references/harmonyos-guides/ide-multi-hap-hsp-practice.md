@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-multi-hap
 title: 性能/内存优化：多HAP/HSP工程编译优化实践
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 提升构建效率 > 实践说明 > 性能/内存优化：多HAP/HSP工程编译优化实践
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:47+08:00
+scraped_at: 2026-12-30T09:16:40+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:111f16fc7a1d5ecab121cb711e2e4797876e8d7acd81aaf3d122a0c72eaaa49b
+content_hash: sha256:a03dace1a13beaaf2525283f99baddaf78531aca583851740b29a85f542a0b64
 ---
 
 ## 概述
@@ -29,18 +29,18 @@ content_hash: sha256:111f16fc7a1d5ecab121cb711e2e4797876e8d7acd81aaf3d122a0c72ea
 
   因此，修改单模块后，建议通过Make Module进行构建，这样可以在多HAP/HSP场景下减少单次修改所编译的安装包数量，从而降低耗时和内存占用。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/8G9PxjazRSmcmGE6WvbYRA/zh-cn_image_0000002838712245.png?HW-CC-KV=V1&HW-CC-Date=20261223T001547Z&HW-CC-Expire=31536000000&HW-CC-Sign=614B8A4B38D352419CBFF0BB7FD1B5CA3682485429D4F8D1670B7B0772AC889E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Ei-Qk1AWSJu5yt8xGVto1Q/zh-cn_image_0000002821823703.png?HW-CC-KV=V1&HW-CC-Date=20261230T011640Z&HW-CC-Expire=31536000000&HW-CC-Sign=3762960FB12C92321E7C5A75F62E0BE1CE63C4FDF5F6D40CA90D62904691574B)
 * 运行（Run）启动优化
 
   通过推包运行的方式启动编译构建，可以降低某些场景下的耗时和内存占用。例如频繁增量修改某个HSP模块，如果不涉及修改其导出接口，可以优先选择运行该HSP模块，从而避免重新编译和打包其他未修改的HAP/HSP模块。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/OepRrMhxQoCFUvjr6tQ65g/zh-cn_image_0000002838592227.png?HW-CC-KV=V1&HW-CC-Date=20261223T001547Z&HW-CC-Expire=31536000000&HW-CC-Sign=31D666BA00C48CECE081891703246A49012DF854D0386BB98D6080BD83FB180B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/OTcPExCITx--2vt1b_Iv4g/zh-cn_image_0000002821743701.png?HW-CC-KV=V1&HW-CC-Date=20261230T011640Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C0D86B39C86D46A3F96AF96D5D26A5EB10403970BAAE6536772883D02953757)
 
 ## 优化方案二：HSP改造为HAR
 
 HAP和HSP、HSP之间可能依赖相同的HAR，导致编译、包体积都会有重复的部分。如果模块不需要按需加载特性，将HSP改造为HAR，可以降低编译耗时及内存占用，减小包体积。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/n3ZQ7a82Txqwa9XtF9rqxw/zh-cn_image_0000002838712243.png?HW-CC-KV=V1&HW-CC-Date=20261223T001547Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED4C205A3328755D6FBEA5076B5D9A368200B52AB9CF93535FCB2A134A17FE69 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/dwBJexZySe-_XzrfOFYMeA/zh-cn_image_0000002821823707.png?HW-CC-KV=V1&HW-CC-Date=20261230T011640Z&HW-CC-Expire=31536000000&HW-CC-Sign=A20CC3CA57D4A8F64054B1D2B5F8300F03B02AD81B148CCF95B2C7435A18C5D7 "单击放大")
 
 ### 改造原则
 
@@ -49,7 +49,7 @@ HAP和HSP、HSP之间可能依赖相同的HAR，导致编译、包体积都会�
    * 按照自顶向下的顺序，从依赖链路的顶端HSP开始改造。
    * 原因：如果从底层HSP开始改造为HAR，上层的HSP可能引入重复的HAR依赖，导致构建时间不减反增。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/Ma1QDFsITo-blBfjqi9yqw/zh-cn_image_0000002810432314.png?HW-CC-KV=V1&HW-CC-Date=20261223T001547Z&HW-CC-Expire=31536000000&HW-CC-Sign=65EF9BA86103690681D8B2B84FA1A698A83B2C5802967CF3C09FF8787B0069D1 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/LuO2bEi5RReeATeR7bVZjg/zh-cn_image_0000002793023754.png?HW-CC-KV=V1&HW-CC-Date=20261230T011640Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6DE5640DAFE7FE8D61331E36D7AE3F7332EE465A5D1142060471B93DF72118C "单击放大")
 2. 适用对象
    * 工程中不需要使用按需加载特性的HSP模块。
 
@@ -69,7 +69,7 @@ HAP和HSP、HSP之间可能依赖相同的HAR，导致编译、包体积都会�
 
    资源命名规范化，为各模块的资源文件增加唯一标识。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/csUYRHt1TYmQI6v7LOqe-w/zh-cn_image_0000002810592308.png?HW-CC-KV=V1&HW-CC-Date=20261223T001547Z&HW-CC-Expire=31536000000&HW-CC-Sign=E950A7725C86782EE756FD1B64492FE0554BB6B847078829CE7BCFE8051348CA "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/dD9xR4hKRmCj2i4uSvJiBg/zh-cn_image_0000002792863794.png?HW-CC-KV=V1&HW-CC-Date=20261230T011640Z&HW-CC-Expire=31536000000&HW-CC-Sign=063C50EF09A1B06C70318C072C42F94BBD610EC65FC5C6C18B18D2AD7C5B5422 "单击放大")
 2. Worker线程加载路径变更
 
    **问题现象**

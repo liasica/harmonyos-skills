@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-info
 title: ohpm info
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm info
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:26+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:da945f2d77388951c387916224bdb157a5d3a8f90faa25438c8b4f72dc034d0f
+scraped_at: 2026-12-30T09:16:43+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:0b2e443fd9132a113bcd0a423aa263f87577d18066d51b338251c5aae2e2a96b
 ---
 
 查询指定三方库的具体信息。
@@ -92,7 +92,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 * keywords：查看三方库的关键词。
 * dependencies：查看三方库的子依赖配置。
 * tags：查看三方库的tag列表。
-* versions：查看三方库版本列表，查询结果按照发布时间升序排列，以列表形式进行分页展示。可通过Options中[pageNum](ide-ohpm-info.md#section12987141924519)和[pageSize](ide-ohpm-info.md#section7425335114510)设置页码和每页数量，命令配置为versions --pageNum <number> --pageSize <number>。
+* versions：查看三方库版本列表，查询结果按照发布时间升序排列，以列表形式进行分页展示。可通过Options中[pageNum](ide-ohpm-info.md#section131520145911)和[pageSize](ide-ohpm-info.md#section330944371018)设置页码和每页数量，命令配置为versions --pageNum <number> --pageSize <number>。
 * license：查看三方库的许可证。
 * author：查看三方库的作者， 包括name 字段、 email 、url字段。
 * repository：查看三方库的源码地址。

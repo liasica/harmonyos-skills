@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-eglimage-
 title: EGLImage API Not Paired
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > EGLImage API Not Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f3def8e494ee4facda125fca704a4f253d1d76f99e34550f0bfdaa70f3ef074a
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:b89ec7f424fa03888113e9cc760c1b03f3ccabac71f3677d25aea70ac901c9e3
 ---
 
 使用eglCreateImageKHR()创建的EGL图像，使用完毕后，需及时调用eglDestroyImageKHR()进行销毁，避免EGL图像资源无法回收，造成内存泄漏。
@@ -96,4 +96,4 @@ void LeakEGLImage(EGLDisplay dpy, OH_NativeBuffer* nativeBuffer)
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

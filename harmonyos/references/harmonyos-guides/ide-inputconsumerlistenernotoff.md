@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-inputcons
 title: InputConsumerListenerNotOff
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > ArkTS代码检查规则 > InputConsumerListenerNotOff
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a060089683f29faf1f8b4e9e1527bb2767a4ba16b135d23b51853ecb37500f67
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:7cf5b3390c194d0851c443631381cc1cb235264e40b3cfa3798946bac459fd48
 ---
 
 [@ohos.multimodalInput.inputConsumer](../doccenter-references/api/js-apis-inputconsumer.md)全局快捷键订阅模块，用于处理组合按键的订阅，也支持音量键拦截监听能力，在.on()方法使用完毕后，需及时调用对应的.off()方法注销监听，避免导致内存泄漏。
@@ -115,4 +115,4 @@ struct TestNotRelease {
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

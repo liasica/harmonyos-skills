@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-code-scan
 title: CPP代码检查规则
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3a430c937c5d12c43ea9906922360c89c2edb00110d7b2774273355896557047
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:1d6521f59009bcda1261da7712caa1c2a798253d616c0bc7714c724c22781e58
 ---
 
 * **[ArkWebResponse API Not Paired](ide-arkwebresponse-api-not-paired.md)**
@@ -19,7 +19,7 @@ content_hash: sha256:3a430c937c5d12c43ea9906922360c89c2edb00110d7b27742733558965
 * **[JSVM\_Env API Not Paired](ide-jsvm_env-api-not-paired.md)**
 * **[JSVM\_EnvScope API Not Paired](ide-jsvm_envscope-api-not-paired.md)**
 * **[JSVM\_Reference API Not Paired](ide-jsvm_reference-api-not-paired.md)**
-* **[JSVM\_Reference\_Conut API Not Paired](ide-jsvm_reference_conut-api-not-paired.md)**
+* **[JSVM\_Reference\_Count API Not Paired](ide-jsvm_reference_conut-api-not-paired.md)**
 * **[Malloc API Not Paired](ide-malloc-api-not-paired.md)**
 * **[MemoryMap API Not Paired](ide-memorymap-api-not-paired.md)**
 * **[NapiPromise API Not Paired](ide-napipromise-api-not-paired.md)**

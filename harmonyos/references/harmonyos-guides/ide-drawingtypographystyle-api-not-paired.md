@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-drawingty
 title: DrawingTypographyStyle API Not Paired
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > DrawingTypographyStyle API Not Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ea77bfcfbd0b995f3eb54b136b5c14be3d141a3c517640259a60909973760ea0
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:61a3512b68ea7b93f2ffca6c787082fe2663ee86a168ed28a49718182c9e0e81
 ---
 
 使用OH\_Drawing\_CreateTypographyStyle()创建排版样式对象，使用完毕后，需及时调用OH\_Drawing\_DestroyTypographyStyle()进行释放，避免排版样式对象无法回收，造成内存泄漏。
@@ -73,4 +73,4 @@ void CreateTypographyStyleWithoutDestroy()
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

@@ -3,10 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-re
 title: 版本说明
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 版本说明
 category: harmonyos-guides
-scraped_at: 2026-12-23T08:15:46+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:f0699d16660be23bb97da57b604c9b2c685f001ac4d62e4a931c839045a8ce6a
+scraped_at: 2026-12-30T09:16:40+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:936daed494d902848bdb52c0c5cc4e04f4b5e007795d19817f6e853264e0d334
 ---
+
+## DevEco Studio 26.0.1 Release（26.0.1.460）
+
+* 工程级build-profile.json5文件的packOptions下新增installerMode字段，用于指定构建APP时，是否产出本地安装应用包，本地安装应用包不支持上架应用市场。具体请参考[工程级build-profile.json5文件](ide-hvigor-build-profile-app.md)。
 
 ## DevEco Studio 26.0.1 Release
 
@@ -203,7 +207,7 @@ content_hash: sha256:f0699d16660be23bb97da57b604c9b2c685f001ac4d62e4a931c839045a
 
 如果历史工程的工程级build-profile.json5文件中signingConfigs下的name字段为空字符串，编译时会报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/k0dNS49fS7qL_Q-NhrBA3Q/zh-cn_image_0000002838591807.png?HW-CC-KV=V1&HW-CC-Date=20261223T001546Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4CC7AEA2CB017085306077A63889C542A3AF7C61C2B621D7FB19C339F4C04AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/YugOX-M_QnSFghddzqEjwg/zh-cn_image_0000002792863806.png?HW-CC-KV=V1&HW-CC-Date=20261230T011639Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFA64E22F196105408CDEFB79B128BEAC2A285B812E62E14011F2555722BFF58)
 
 **适配指导**
 
@@ -230,7 +234,7 @@ content_hash: sha256:f0699d16660be23bb97da57b604c9b2c685f001ac4d62e4a931c839045a
 
 如果历史工程使用了Form卡片并且在卡片页面文件（form\_config.json文件src字段对应的值）中直接或间接引用了HSP模块，则编译会报错，并提示相关文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/3uOFOiWISYKSPLuDU2awhQ/zh-cn_image_0000002810591892.png?HW-CC-KV=V1&HW-CC-Date=20261223T001546Z&HW-CC-Expire=31536000000&HW-CC-Sign=D15C68FB506336D3A613F08884EDCE3DA9FCBEA3B67635D3FD35924620F3D705 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/ToSLtLGJSu2aJTdQTbHbWQ/zh-cn_image_0000002821823713.png?HW-CC-KV=V1&HW-CC-Date=20261230T011639Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9D04D18B852AAA9CE0BFB5A5ED8CE01E6F00B98CF345E24A8B82A4B528BFE9F "单击放大")
 
 **适配指导**
 

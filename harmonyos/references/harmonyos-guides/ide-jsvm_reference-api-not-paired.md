@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-jsvm_refe
 title: JSVM_Reference API Not Paired
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > JSVM_Reference API Not Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b31925aa7eb8f310cebba6e24826f40bfadc68d550aba6e4c13ba73be019983d
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:256ec56122301adae4da1fc2b1c90f129e92a60ad029cad3ecb3925afe83accc
 ---
 
 使用OH\_JSVM\_ReferenceRef()增加的JSVM 引用计数，使用完毕后，需及时调用OH\_JSVM\_ReferenceUnref()对应地减少引用计数，避免JavaScript对象无法回收，造成内存泄漏。
@@ -97,4 +97,4 @@ void IncreaseRefWithoutDecrease(JSVM_Env env)
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

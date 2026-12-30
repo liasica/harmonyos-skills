@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-napirefer
 title: NapiReference API Not Paired
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > NapiReference API Not Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f2d5da2352d778b1386a864068dc9e022fd51cffcf5967f57ae446900b1edcb4
+scraped_at: 2026-12-30T09:16:35+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:9d80f764fadd3ddd24f909303dc6bd8276b9995559637a9d00faa7495539c326
 ---
 
 使用napi\_create\_reference()创建的引用，使用完毕后，需及时调用napi\_delete\_reference()进行释放，避免JavaScript对象无法回收，造成内存泄漏。
@@ -75,4 +75,4 @@ static void SaveJSObject(napi_env env, napi_callback_info info)
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

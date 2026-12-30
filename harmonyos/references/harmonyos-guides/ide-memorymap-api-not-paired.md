@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-memorymap
 title: MemoryMap API Not Paired
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > CPP代码检查规则 > MemoryMap API Not Paired
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:1b5d9496e7714706e07a021fb9053ab5424b61f2466d034ac8af2b31902433ae
+scraped_at: 2026-12-30T09:16:35+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:5fc815bc0c6e9585a171a033907b787787dc9a4e288c38d354abb602f46f9ffe
 ---
 
 使用mmap()映射内存后，需及时调用munmap()解除映射，避免虚拟地址空间无法回收，造成内存泄漏。
@@ -86,4 +86,4 @@ void MapMemoryWithoutUnmap()
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。

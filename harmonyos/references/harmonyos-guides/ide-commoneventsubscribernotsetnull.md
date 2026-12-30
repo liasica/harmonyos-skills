@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-commoneve
 title: CommonEventSubscriberNotSetNull
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查规则 > ArkTS代码检查规则 > CommonEventSubscriberNotSetNull
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3a5243708e0591c31ca200945f6272962c0aed84575ac1876f3789163221ea89
+scraped_at: 2026-12-30T09:16:34+08:00
+doc_updated_at: 2026-12-29
+content_hash: sha256:44a0b9997db8724d84676a3474b1f2b99a2ca791d981db23e161e2fa67deb608
 ---
 
 通过commonEventManager.subscribe()方法注册的CommonEventSubscriber对象，需要在取消订阅后将其置为null或undefined进行释放，避免导致内存泄漏。
@@ -153,4 +153,4 @@ export class TestNotSetNull extends UIAbility {
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](ide-command-line-codescanner.md)。
