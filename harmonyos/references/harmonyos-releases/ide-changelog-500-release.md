@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/ide-changel
 title: 变更说明
 breadcrumb: 版本说明 > 更多版本 > 历史版本 > 5.0.0(12) > DevEco Studio > 变更说明
 category: harmonyos-releases
-scraped_at: 2026-12-09T12:37:14+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:4ee5378bbcf1c2c9809975fa3fdc26e23135d295b4c67a642a747e205eab53d2
+scraped_at: 2026-12-31T08:56:15+08:00
+doc_updated_at: 2026-12-30
+content_hash: sha256:4212de1f767765c1f2fae4e689d1c3a2e8aa2f1c6a9b89c6fa5261bd98812cd7
 ---
 
 ## 5.0.3.814至5.0.3.900
@@ -83,7 +83,7 @@ async function attachAbility(bundleName: string) {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/GDlBOttRQQa93mDEjg6QQQ/zh-cn_image_0000002336528273.png?HW-CC-KV=V1&HW-CC-Date=20261209T043713Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E51F0C73A6A89FFE198440C2B550F75E95BF6F71EA59F3C729E53963E7D1E60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Ek09nhOAQhmlvKH0JHpcZQ/zh-cn_image_0000002336528273.png?HW-CC-KV=V1&HW-CC-Date=20261231T005614Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4C0A5154C9FD6F23F5B7642C67976BB1A46B0C23DB3935BC05073B2D8394AAC)
 
 ## 5.0.3.706至5.0.3.800
 
@@ -107,7 +107,7 @@ Code Linter检查安全规则@security/specified-interface-call-chain-check中�
 
 **适配指导**
 
-若应用代码工程根目录code-linter.json5文件中存在该规则时，需要将namespace字段配置类型修改为数组。具体请参考[@security/specified-interface-call-chain-check](../harmonyos-guides-V5/ide-specified-interface-call-chain-check-V5.md)。
+若应用代码工程根目录code-linter.json5文件中存在该规则时，需要将namespace字段配置类型修改为数组。具体请参考[@security/specified-interface-call-chain-check](../harmonyos-guides/ide-specified-interface-call-chain-check.md)。
 
 ### 编译构建校验增强
 
@@ -123,27 +123,27 @@ Code Linter检查安全规则@security/specified-interface-call-chain-check中�
 
 **适配指导**
 
-* 在module.json5中type为form的ExtensionAbility中增加metadata字段，补充一个name为‘ohos.extension.form’的对象值，并配置对应的resource值，具体配置方式参考[metadata标签](../harmonyos-guides-V5/module-configuration-file-V5.md#metadata标签)。
+* 在module.json5中type为form的ExtensionAbility中增加metadata字段，补充一个name为‘ohos.extension.form’的对象值，并配置对应的resource值，具体配置方式参考[metadata标签](../harmonyos-guides/module-configuration-file.md#metadata标签)。
 * 将module.json5中的requestPermissions字段使用的权限修改为系统已定义好的权限或者definePermissions字段中定义的权限。
 
 ### 默认构建字节码HAR
 
-升级到DevEco Studio NEXT Beta1（5.0.3.800）及以上版本，新建工程的工程级build-profile.json5的[useNormalizedOHMUrl](../harmonyos-guides-V5/ide-hvigor-build-profile-V5.md)字段默认为true。
+升级到DevEco Studio NEXT Beta1（5.0.3.800）及以上版本，新建工程的工程级build-profile.json5的[useNormalizedOHMUrl](../doccenter-deveco-studio/ide-hvigor-build-profile-app.md)字段默认为true。
 
 **变更影响**
 
 升级到DevEco Studio NEXT Beta1（5.0.3.800）及以上版本，
 
 * 对于历史工程：
-  + 如果工程级build-profile.json5文件的useNormalizedOHMUrl字段为true，则默认将[noExternalImportByPath](../harmonyos-guides-V5/ide-hvigor-build-profile-V5.md)设置为true，即通过相对路径跨模块或绝对路径导入文件，编译会报错。
+  + 如果工程级build-profile.json5文件的useNormalizedOHMUrl字段为true，则默认将[noExternalImportByPath](../doccenter-deveco-studio/ide-hvigor-build-profile-app.md)设置为true，即通过相对路径跨模块或绝对路径导入文件，编译会报错。
 
     ```screen
     import {MainPage} from '../../../../../library/src/main/ets/MainPage'  // 相对路径跨模块导入，编译报错
     ```
   + 如果工程级build-profile.json5文件的useNormalizedOHMUrl字段为true，则oh-package.json5中依赖的包使用的别名需要和依赖包的oh-package.json5的name保持一致，否则编译会报错。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/vjcZEX0QQIOB6KTc309zfw/zh-cn_image_0000002336448501.png?HW-CC-KV=V1&HW-CC-Date=20261209T043713Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2CEFE2D326EC9F6850D14BAA4973FDAB47BF8CB5A66E7FEDC7F28C2BA32864B "点击放大")
-* 新建工程时，默认构建[字节码格式的HAR](../harmonyos-guides-V5/ide-hvigor-build-har-V5.md#section179161312181613)。
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/d5hKx3mMTuCB199u8qwH8w/zh-cn_image_0000002336448501.png?HW-CC-KV=V1&HW-CC-Date=20261231T005614Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB9222A12154D6BB024478ECD79F906802E04446D5C64132F2066D0F1C7ED60D "单击放大")
+* 新建工程时，默认构建[字节码格式的HAR](../doccenter-deveco-studio/ide-hvigor-build-har.md#section16598338112415)。
 
 **适配指导**
 
@@ -167,7 +167,7 @@ Code Linter检查安全规则@security/specified-interface-call-chain-check中�
 
 **适配指导**
 
-如果开发者希望修改此默认规格，在harA模块打包的产物中包含harB的so，请在工程级或模块级build-profile.json5文件中buildOption下添加nativeLib/excludeFromHar字段，并设置为false。具体请参考[build-profile.json5](../harmonyos-guides-V5/ide-hvigor-build-profile-V5.md)。
+如果开发者希望修改此默认规格，在harA模块打包的产物中包含harB的so，请在工程级或模块级build-profile.json5文件中buildOption下添加nativeLib/excludeFromHar字段，并设置为false。具体请参考[配置CPP](../doccenter-deveco-studio/ide-hvigor-cpp.md)。
 
 ```screen
 "buildOption": {
@@ -188,13 +188,13 @@ Code Linter检查安全规则@security/specified-interface-call-chain-check中�
 升级到DevEco Studio NEXT Developer Beta3（5.0.3.600）及以上版本：
 
 * 如果历史工程开启了代码混淆功能，并且obfuscation-rules.txt文件中未配置规则，打开DevEco Studio后会弹窗提示用户增加推荐的混淆规则，包含-enable-property-obfuscation、-enable-toplevel-obfuscation、-enable-filename-obfuscation、-enable-export-obfuscation四项混淆规则，以保护代码资产。
-* 新建工程及模块默认关闭代码混淆功能，如需开启，请打开混淆开关并配置混淆项，具体请参考[代码混淆](../harmonyos-guides-V5/ide-build-obfuscation-V5.md)。
+* 新建工程及模块默认关闭代码混淆功能，如需开启，请打开混淆开关并配置混淆项，具体请参考[代码混淆](../harmonyos-guides/ide-build-obfuscation.md)。
 
 **适配指导**
 
 打开历史工程，请根据DevEco Studio提示进行操作，点击Enable按钮，配置完成后会在obfuscation-rules.txt文件中增加四项推荐的混淆规则。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/0VyCTzVqSnyiz2IpbzM6sg/zh-cn_image_0000002302688922.png?HW-CC-KV=V1&HW-CC-Date=20261209T043713Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DF022EA1194EF314FB35FB3CEF769FDB1E794E25E192333206924C6C754EA4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/HoVBL1ddSr6snyurAgZjCQ/zh-cn_image_0000002302688922.png?HW-CC-KV=V1&HW-CC-Date=20261231T005614Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED818DE2B16EB1FAEE9CC4CEEFB66AD8450D2CCAFB6E8B2A1202E1BA6E10F54C)
 
 ## 5.0.3.500至5.0.3.502
 
@@ -211,7 +211,7 @@ Code Linter检查安全规则@security/specified-interface-call-chain-check中�
 
 **适配指导**
 
-如需对har包内的.so文件进行CPP代码调试或采集完整的符号名称，请在模块打包之前，在工程级或模块级build-profile.json5文件中buildOption下添加nativeLib/debugSymbol/strip字段并设置为false。具体请参考[build-profile.json5](../harmonyos-guides-V5/ide-hvigor-build-profile-V5.md)。
+如需对har包内的.so文件进行CPP代码调试或采集完整的符号名称，请在模块打包之前，在工程级或模块级build-profile.json5文件中buildOption下添加nativeLib/debugSymbol/strip字段并设置为false。具体请参考[配置CPP](../doccenter-deveco-studio/ide-hvigor-cpp.md)。
 
 ```screen
 "buildOption": {
