@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-cloudfound
 title: 认证服务登录状态是否有时效
 breadcrumb: FAQ > 应用服务开发 > 云开发服务（Cloud Foundation Kit） > 认证服务登录状态是否有时效
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:47+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:cf8d91c07f0ac0546abc37391cd3cf8061a3d41b5fdf8516d3588983581e9a14
+scraped_at: 2027-01-01T09:24:53+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:f21d4ffeafdcb3aa1814a2f4f41503a581fb7dc508a4491e8eb9ffbbe3580e9c
 ---
 
 ## 问题现象
@@ -22,6 +22,6 @@ content_hash: sha256:cf8d91c07f0ac0546abc37391cd3cf8061a3d41b5fdf8516d3588983581
 2. 一旦HarmonyOS 开发者中心认证信息失效，端侧用户将暂时失去“认证用户”身份，此时对云数据库的更新（upsert）权限会立即被收回，无法再执行任何需要“认证用户”身份的数据更新操作。详细请参考[权限管理](../AppGallery-connect-Guides/agc-clouddb-aboutclouddb-0000001080975612.md#section13972247121)。
 3. 判断失效的核心方法推荐“主动+被动”双保险做法。
 
-   主动检测：（App启动或写库前）先取currentUser，再调silentSignIn()拉起华为帐号授权页。
+   主动检测：（App启动或写库前）先取currentUser，再调silentSignIn()拉起华为账号授权页。
 
    被动兜底：（调用云端接口时）捕获executeUpsert()等接口返回的401/403或PERMISSION\_DENIED。

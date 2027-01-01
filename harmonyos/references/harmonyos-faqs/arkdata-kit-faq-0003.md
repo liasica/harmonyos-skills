@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkdata-kit-faq
 title: 数据持久化存储方案的区别及适用场景
 breadcrumb: FAQ > 应用框架开发 > 本地数据和文件 > 本地数据库管理 > 常见问题 > 数据持久化存储方案的区别及适用场景
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:09:18+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:c37c90d34f7e6501189fa36b05b377795b0a644098ecb72f07cd068ab08d5c7b
+scraped_at: 2027-01-01T09:24:05+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:7ed6007daae7b9f06275d37e856ba8b7faefbfcb54e77e8b0c82f5633596fbba
 ---
 
 **Q：PersistentStorage、用户首选项（Preferences）、键值型数据库（KV-Store）、关系型数据库、分布式数据对象都是用于数据存储和同步的机制，但适用场景和特点有所不同，用户在使用时该如何选择？例如：**
@@ -88,7 +88,7 @@ async function queryWrongQuestions(subject: string, startTime: number): Promise<
 
 补充说明：PersistentStorage和Preferences属于两套完全独立的数据持久化机制，底层读写不同的存储文件，且作用域不同，因此不存在Key冲突的问题，也不存在谁先读谁后读的依赖关系。
 
-问题二：分布式数据对象的同步粒度是“属性”而非整个对象，单对象跨端迁移时数据量需≤150KB，多端协同时需≤500KB。它不是数据库，进程退出后数据即丢失，若需持久化可调用[save()](../harmonyos-references/js-apis-data-distributedobject.md)接口。分布式数据对象不支持自定义冲突解决策略：组网时，后加入session的对象数据被视为最新，会覆盖先加入的数据；如果新对象某属性值为undefined，则保留旧对象对应属性值，因此可在加入session前把不需要覆盖的属性设为undefined，以控制“哪些字段同步、哪些保留”。若需要持久化的跨设备同步，通常使用分布式键值数据库（[distributedKVStore](../harmonyos-references/js-apis-data-distributedkvstore.md)）而非分布式数据对象：单版本数据库按“最新时间戳覆盖”解决冲突，不支持自定义冲突策略；多设备协同数据库按DeviceID隔离数据，各设备只能写自己的数据，不存在冲突。若业务上需要更精细的冲突策略（如手动选择保留哪一端的数据），需在应用层自行实现：先订阅on('dataChange')监听远端变更，提示用户选择后再写回本地。
+问题二：分布式数据对象的同步粒度是“属性”而非整个对象，单对象跨端迁移时数据量需≤150KB，多端协同时需≤500KB。它不是数据库，进程退出后数据即丢失，若需持久化可调用[save()](../harmonyos-references/js-apis-data-distributedobject.md)接口。分布式数据对象不支持自定义冲突解决策略：组网时，后加入session的对象数据被视为最新，会覆盖先加入的数据；如果新对象某属性值为undefined，则保留旧对象对应属性值，因此可在加入session前把不需要覆盖的属性设为undefined，以控制“哪些字段同步、哪些保留”。若需要持久化的跨设备同步，通常使用分布式键值数据库（[distributedKVStore](../doccenter-references/api/js-apis-distributedkvstore.md)）而非分布式数据对象：单版本数据库按“最新时间戳覆盖”解决冲突，不支持自定义冲突策略；多设备协同数据库按DeviceID隔离数据，各设备只能写自己的数据，不存在冲突。若业务上需要更精细的冲突策略（如手动选择保留哪一端的数据），需在应用层自行实现：先订阅on('dataChange')监听远端变更，提示用户选择后再写回本地。
 
 问题三：PersistentStorage写入磁盘是同步的（在UI线程执行），AppStorage属性变化时自动触发写盘，写完才继续渲染下一帧，不存在“异步还未落盘应用就被系统回收”的问题。使用时须注意：必须在UI实例初始化后调用（loadContent回调内），早于该时机调用会静默失败；嵌套对象的深层属性变化不会被AppStorage检测到，也就不会触发写盘。若对持久化时机有强诉求（如必须在某个时刻保证落盘），建议改用Preferences并手动调用[flush()](../harmonyos-references/js-apis-data-preferences.md)，由开发者自行控制落盘时机。新项目推荐使用[PersistenceV2](../harmonyos-guides/arkts-new-persistencev2.md)，它是V2状态管理下的UI状态持久化方案，同样不宜持久化大量数据，支持配合[@Trace](../harmonyos-guides/arkts-new-observedv2-and-trace.md)装饰器在类属性变化时自动触发写入，且推荐使用[globalConnect](../harmonyos-guides/arkts-new-persistencev2.md#使用globalconnect存储数据)接口替代旧的persistProp方式。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/audio-kit-faq-0
 title: 音频播放与通话场景投播及路由常见问题
 breadcrumb: FAQ > 媒体开发 > 音频和视频 > 音频（Audio） > 常见问题 > 音频播放与通话场景投播及路由常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-14T17:04:55+08:00
-doc_updated_at: 2026-12-14
-content_hash: sha256:829275f765554801d1c1307d8f20b9bc78ade54a960ebc65525ed09e7e41f309
+scraped_at: 2027-01-01T09:24:34+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:b1eacf05c93d66dc6066f9a1604c8668ef8407c2a85a7e9bc9d25a07ff55545d
 ---
 
 **Q：音频播放场景，有没有API可以切换扬声器或听筒播放声音？**
@@ -882,7 +882,7 @@ export struct PickerComponent {
 
 若使用Class (AVCastPickerHelper)的[select](../harmonyos-references/arkts-apis-avsession-avcastpickerhelper.md#select14)接口拉起AVCastPicker设备选择界面进行手动选择，也需创建对应类型的AVSession，且在[options](../harmonyos-references/arkts-apis-avsession-i.md#avcastpickeroptions14)参数内的sessionType与创建AVSession对应的AVSessionType相同。
 
-若**不接入AVSession**，直接使用AVCastPicker进行设备切换，也可切换音频输出设备，但仅能切换本机音频（不区分扬声器和听筒）和非投播外设，参考[不接入AVSession使用AVCastPicker组件切换音频输出设备](../harmonyos-guides/audio-output-device-switcher.md#实现媒体流输出设备路由切换)。注意，此时AVCastPicker组件需使用customPicker，否则不显示默认组件。
+若**不接入AVSession**，直接使用AVCastPicker进行设备切换，也可切换音频输出设备，但仅能切换本机音频（不区分扬声器和听筒）和非投播外设。注意，此时AVCastPicker组件需使用customPicker，否则不显示默认组件。
 
 **Q：创建'audio'或'video'类型的AVSession并接入AVCastPicker组件能不能选择听筒扬声器设备切换？**
 

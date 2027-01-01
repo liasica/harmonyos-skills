@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-app-debugg
 title: Hypium中，如何判断当前屏幕为横屏或竖屏
 breadcrumb: FAQ > DevEco Studio > 应用调试 > Hypium中，如何判断当前屏幕为横屏或竖屏
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:ab292c41eb09ebd0ef054bb25855472b240db7d9c9444ba1d210e799e6e8c0df
+scraped_at: 2027-01-01T09:25:04+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:1f4a0a0d1bf7d351bb17d64d442d24f58a009f4b8b14dd5f5d9ed9bf53d3e985
 ---
 
 ## 问题现象
@@ -20,9 +20,9 @@ Hypium中，执行视频类应用的全屏或者游戏类应用横屏时，应�
 2. Hypium包含配套用例编写辅助插件,支持控件查看/投屏操作等多种用例开发辅助功能，提升用例开发体验和效率。
 3. Hypium能够为执行的用例生成详细的用例执行报告，并且自动记录设备日志以及执行步骤截图，为开发者和测试人员提供高效和专业的测试用例执行和结果分析体验。
 
-参考[窗口旋转说明](../best-practices/bpta-landscape-and-portrait-development.md#section388473115175)，窗口旋转形态有以下四种，分别为顺时针方向旋转0度（竖屏），旋转90度（反向横屏），旋转270度（横屏），旋转180度（反向竖屏）。
+参考[窗口旋转说明](../doccenter-scenario/bpta-landscape-and-portrait-development.md#窗口旋转说明)，窗口旋转形态有以下四种，分别为顺时针方向旋转0度（竖屏），旋转90度（反向横屏），旋转270度（横屏），旋转180度（反向竖屏）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/N3om0E7HSq-VQYfpA6xikA/zh-cn_image_0000002628569338.png?HW-CC-KV=V1&HW-CC-Date=20261112T233144Z&HW-CC-Expire=31536000000&HW-CC-Sign=868D1B8DAE954FC10C00506E4CE8BAE616ADC0013F46BF0D52FFC91C2A89FB44 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/ecqf7nccTCyory9Bu5hYMw/zh-cn_image_0000002628569338.png?HW-CC-KV=V1&HW-CC-Date=20270101T012503Z&HW-CC-Expire=31536000000&HW-CC-Sign=592A56DA601905C5A633380EB93C8CAF15A4D5EF3F5376137D0E6CED37871DEB "单击放大")
 
 ## 解决方案
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/iap-kit-faqs-00
 title: 应用内支付自动续期订阅全流程常见问题
 breadcrumb: FAQ > 应用服务开发 > 应用内支付服务（IAP Kit） > 常见问题 > 应用内支付自动续期订阅全流程常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-25T08:08:13+08:00
-doc_updated_at: 2026-12-24
-content_hash: sha256:4d9af0086cfd4b3069b7336237623b10f5407fce0248a56f8c61e03bf6ca12b2
+scraped_at: 2027-01-01T09:24:49+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:7c4a5c8aa2f2fc03e5df41d1994b6ba2ac88f9c3dfa7b91e136818c8c9222aff
 ---
 
 **Q：自动续期订阅商品购买场景，用户在最初购买原订阅，在原订阅未到期时购买了新订阅，iap接口有哪些字段可以帮助开发者判断新订阅是否购买成功。**
@@ -29,7 +29,7 @@ content_hash: sha256:4d9af0086cfd4b3069b7336237623b10f5407fce0248a56f8c61e03bf6c
 
 **Q：如何在自动续期订阅的所有支付回调通知中，找到对应用户的自动续费回调通知？**
 
-**A**：可以在创建订单或订阅订单时通过传入的[PurchaseParameter](../harmonyos-references/gameservice-gameplayer.md#purchaseparameter)使用developerPayload字段设置用户标识。developerPayload一般用于识别已支付的购买订单是由哪个应用帐号发起的购买，并将此购买订单的相关权益正确发放给对应的应用帐号。续费通知中的orderId、lastOrderId、payOrderId均为当前续订周期的订单号，每次续订都会重新生成，与首次购买时的值不同。developerPayload在续费通知中被脱敏处理，无法直接读取。[subscriptionId](../harmonyos-guides/iap-faq-20.md)在订阅生命周期内不变，建议以subscriptionId为核心键建立用户关联表，首次购买通知（[NotificationType](../harmonyos-references/iap-key-event-notifications.md#notificationtype)为DID\_NEW\_TRANSACTION）到达时将subscriptionId与用户ID绑定，后续续订通知均通过subscriptionId匹配用户。
+**A**：可以在创建订单或订阅订单时通过传入的[PurchaseParameter](../harmonyos-references/gameservice-gameplayer.md#purchaseparameter)使用developerPayload字段设置用户标识。developerPayload一般用于识别已支付的购买订单是由哪个应用账号发起的购买，并将此购买订单的相关权益正确发放给对应的应用账号。续费通知中的orderId、lastOrderId、payOrderId均为当前续订周期的订单号，每次续订都会重新生成，与首次购买时的值不同。developerPayload在续费通知中被脱敏处理，无法直接读取。[subscriptionId](../harmonyos-guides/iap-faq-20.md)在订阅生命周期内不变，建议以subscriptionId为核心键建立用户关联表，首次购买通知（[NotificationType](../harmonyos-references/iap-key-event-notifications.md#notificationtype)为DID\_NEW\_TRANSACTION）到达时将subscriptionId与用户ID绑定，后续续订通知均通过subscriptionId匹配用户。
 
 **Q：应用内支付可以通过主动调用接口的方式给用户取消连续订阅或退订吗？**
 

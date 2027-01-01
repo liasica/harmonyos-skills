@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq
 title: 包信息、已安装应用与MDM权限常见问题
 breadcrumb: FAQ > 应用框架开发 > 程序框架 > 程序框架（Ability） > 常见问题 > 包信息、已安装应用与MDM权限常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:08:14+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:81a3db7eb7b97dc6066ac41c14255610fe794002239b9e812b0721718b38f522
+scraped_at: 2027-01-01T09:23:04+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:a27f8f48d3a5def07e0ac681abe442c6f0647bbd29c3db35a67886d5e121ef03
 ---
 
 **Q：开发过程中，有很多场景需要获取本应用（模块）的相关信息，如versionCode版本号，versionName版本号描述，bundleName应用包名，module.json5里面的应用配置项值，当前包的编译模式（debug还是release）等等，应该如何获取这些信息？**
@@ -166,7 +166,7 @@ content_hash: sha256:81a3db7eb7b97dc6066ac41c14255610fe794002239b9e812b0721718b3
   + 已有的系统构建参数查询：针对hap、hsp包，BuildProfile文件中自动生成系统默认参数有：应用包名即Bundle名称、Bundle类型，应用版本号，Product名称，Target名称，编译模式（debug还是release），是否可调试等；针对har包，BuildProfile文件中自动生成系统默认参数有：har版本号、编译模式、应用是否可调试、目标名称等；
   + 自定义构建参数查询：如果开发者需要的包信息或者构建信息，在上述方式中都取不到，可以自定义在模块级、工程级的build-profile.json5文件中，构建完成后这些自定义参数会生成到对应的BuildProfile文件中，导出后代码里面即可直接获取；其中Hvigor编译构建生成的BuildProfile类文件如图：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/CtfhqgEjSIGE0kF3qLsWgA/zh-cn_image_0000002828282893.png?HW-CC-KV=V1&HW-CC-Date=20261222T020814Z&HW-CC-Expire=31536000000&HW-CC-Sign=85689B475F2B15D4C39C884C9854FB93828CABC364221E19D599BB1B1A006186 "单击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/aZ_D3oHPTG2EZDxS61tCUQ/zh-cn_image_0000002828282893.png?HW-CC-KV=V1&HW-CC-Date=20270101T012304Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDEBE5141A505D9ACE61AC530634C51BD745896E76FBBA60A1C8C9BF8C27C570 "单击放大")
 
   对于自定义构建参数，详细调用示例：[动态获取自定义构建参数](../harmonyos-guides/ide-hvigor-get-build-profile-para-sample.md)。
 
@@ -189,3 +189,11 @@ content_hash: sha256:81a3db7eb7b97dc6066ac41c14255610fe794002239b9e812b0721718b3
 **Q：MDM应用通过bundleManager.getInstalledBundleList接口获取已安装应用列表时，如何获取应用名称和Icon图标数据？**
 
 **A**：从API Version 23开始，通过[bundleManager.getInstalledBundleList](../harmonyos-references/js-apis-enterprise-bundlemanager.md#bundlemanagergetinstalledbundlelist23)接口返回的[BundleInfo](../harmonyos-references/js-apis-bundlemanager-bundleinfo.md)中，应用名称通过BundleInfo.appInfo.label获取，Icon图标的base64格式数据通过BundleInfo.appInfo.iconData获取。
+
+**Q：普通应用能否获取其他应用的UID、包名、名称和图标？**
+
+**A**：不能。即使已知其他应用的包名，通过[bundleManager.getBundleInfo](../harmonyos-references/js-apis-bundlemanager.md#bundlemanagergetbundleinfo14-2)接口解析其UID时，仍需要申请[ohos.permission.GET\_BUNDLE\_INFO\_PRIVILEGED](../harmonyos-guides/permissions-for-enterprise-apps.md)权限，该权限属于企业类应用可用权限，仅限系统应用或企业普通应用申请，普通三方应用不能申请。
+
+**Q：流量管理场景下，普通应用能否查询其他应用的流量统计数据？**
+
+**A**：不能。ohos.permission.GET\_NETWORK\_STATS权限当前仅允许MDM应用申请，普通应用无法查询其他应用的流量统计数据，仅能查询自身UID的流量数据，无需额外权限。系统未提供公开Picker/API供用户主动选择应用并返回所选应用的标识（如UID/包名），API 26的Phone设备也未新增应用列表查询方案。

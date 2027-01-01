@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/signature-servi
 title: 自动签名报错问题定位
 breadcrumb: FAQ > DevEco Studio > 签名服务 > 故障排查 > 自动签名报错问题定位
 category: harmonyos-faqs
-scraped_at: 2026-12-17T09:27:51+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:25147c7ae23f131b9837f3462e0f8fbd66cd8dbbf7af942a363a13499b3faf37
+scraped_at: 2027-01-01T09:25:02+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:fcb1d7e454ba59ff1eb4583b444c8b14a28ca1707e14c8ca18b95a98dde926ed
 ---
 
 ## 签名配置名称超长或含特殊字符
@@ -72,13 +72,13 @@ content_hash: sha256:25147c7ae23f131b9837f3462e0f8fbd66cd8dbbf7af942a363a13499b3
 
 ### 分析结论
 
-HarmonyOS开发者中心平台对自动化签名使用次数有限制，同一个开发者帐号，在最近30天使用自动化签名功能使用次数不能超过3000次。
+HarmonyOS开发者中心平台对自动化签名使用次数有限制，同一个开发者账号，在最近30天使用自动化签名功能使用次数不能超过3000次。
 
 ### 修改建议
 
 * 方案一：建议相同BundleName的应用，如果设备无变化，请使用同一套签名文件信息，不要反复进行重签名操作。
-* 方案二：更换其它开发者帐号进行登录，然后进行签名。
-* 方案三：HarmonyOS开发者中心平台限制同一个帐号，在近30天使用自动化签名的次数不能超过3000次。因此，可以等待一段时间后，重新使用该帐号进行签名。
+* 方案二：更换其它开发者账号进行登录，然后进行签名。
+* 方案三：HarmonyOS开发者中心平台限制同一个账号，在近30天使用自动化签名的次数不能超过3000次。因此，可以等待一段时间后，重新使用该账号进行签名。
 
 ## material文件损坏导致签名失败
 
@@ -86,7 +86,7 @@ HarmonyOS开发者中心平台对自动化签名使用次数有限制，同一�
 
 签名时在DevEco Studio的build-profile.json5文件中无法生成签名信息或出现如下报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/VBt3zRiBSaGARcrHbwbCqQ/zh-cn_image_0000002837980761.png?HW-CC-KV=V1&HW-CC-Date=20261217T012751Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8CDBAB9DB52C497880F3E53EBF516BBD8BB927EAEBF2A6420DA14DE14EE10B0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/f5ZeNTk0SLC0Kcc-CjoWoQ/zh-cn_image_0000002837980761.png?HW-CC-KV=V1&HW-CC-Date=20270101T012501Z&HW-CC-Expire=31536000000&HW-CC-Sign=A369E325A7F9FD2E0E4963015BA802CF540CDD5CC896EE085F93FAA27D8FE68B "单击放大")
 
 ### 定位过程
 
@@ -155,13 +155,13 @@ material文件损坏，删除签名文件所在地的material文件后重新签�
 1. 关闭自动签名弹窗；
 2. 右键点击电脑右下角时间，选择（调整日期、时间）；
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/o4c5cq8VTZauqpNC7lRXmw/zh-cn_image_0000002837980815.png?HW-CC-KV=V1&HW-CC-Date=20261217T012751Z&HW-CC-Expire=31536000000&HW-CC-Sign=A164FEFCE5E1632E3B3584F6011C9C71FE97B1F3EBD1C4D5EAB6D741E8B2CA56 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/tSODb79cRgazHrx_0I5lMw/zh-cn_image_0000002837980815.png?HW-CC-KV=V1&HW-CC-Date=20270101T012501Z&HW-CC-Expire=31536000000&HW-CC-Sign=2953F40F7BC6768D7D02B1522E3A6FC760A937BCD6BD37C1BE10756F3394C59E "单击放大")
 3. 点击立即同步；
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/97b_oV8iR06WKMN3JbGtog/zh-cn_image_0000002837900827.png?HW-CC-KV=V1&HW-CC-Date=20261217T012751Z&HW-CC-Expire=31536000000&HW-CC-Sign=280B4E8DA2586D591763D939352994BD01C99E1177601029DEE618220CF3A2B2 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/pz-OdX0HTzWlqjHdG40JfA/zh-cn_image_0000002837900827.png?HW-CC-KV=V1&HW-CC-Date=20270101T012501Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEC22D123AD98F2B287CA4FC46A6D2EAE007029710D0E41EB8CE8173DF0F4CDE "单击放大")
 4. 同步完成后会有√。此操作需要电脑联网。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/YbotqnvaTXaPrhoqR7IBpw/zh-cn_image_0000002837980825.png?HW-CC-KV=V1&HW-CC-Date=20261217T012751Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6D230EB2B385E0523ED41967EABCDC3A5D85B2BCC0EE523ECC30CCD2FC81777)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/xRkgq8-_TeaupV4H2pT2og/zh-cn_image_0000002837980825.png?HW-CC-KV=V1&HW-CC-Date=20270101T012501Z&HW-CC-Expire=31536000000&HW-CC-Sign=956FE0479150EFB8D2F486A2FFE61227F4999A92E744DDFC2EB444AE04D1AF0A)
 5. 重新自动签名即可。
 6. 使用Mac电脑开发时，如果以上方法仍未解决问题，需关闭自动同步时间，手动修改系统时间与北京时间一致，精确到秒。
 7. 如果重置时间后仍不能正确签名，有可能是因为VPN把系统时间覆盖了。请检查是否打开或打开过VPN。若有，请重置一下VPN或把VPN的节点设置到国内IP。
@@ -194,7 +194,7 @@ material文件损坏，删除签名文件所在地的material文件后重新签�
 
 自动签名失败，无法生成密钥：Error occurred while generating the key. Unable to generate the key.
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/msYEIr2IQy-kmLkKz5Q28w/zh-cn_image_0000002809740960.png?HW-CC-KV=V1&HW-CC-Date=20261217T012751Z&HW-CC-Expire=31536000000&HW-CC-Sign=584152BFBA9B3B4EEE61B10D7394E3E6AB9E42A0811B69FD33395B890299A009 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/McUOF5j-QUef1u5PYqfYgA/zh-cn_image_0000002809740960.png?HW-CC-KV=V1&HW-CC-Date=20270101T012501Z&HW-CC-Expire=31536000000&HW-CC-Sign=E67F2F06D8C892D672C18A4DF31852D70DF20D3875550715F7CF9487FE345A2E "单击放大")
 
 ### 定位过程
 

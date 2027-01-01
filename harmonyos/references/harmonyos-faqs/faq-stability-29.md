@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-stability-29
-title: 使用手机验证码登录帐号后，应用闪退
-breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 使用手机验证码登录帐号后，应用闪退
+title: 使用手机验证码登录账号后，应用闪退
+breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 使用手机验证码登录账号后，应用闪退
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:8badeef6f14fa991935a9aaaa65e11126ed0b723e06c0f5514efb84af2669def
+scraped_at: 2027-01-01T09:22:58+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:b34db03f16ee6e0ab86066489d57b6e93437a7861be431377a05ed83a15a5333
 ---
 
 ## 问题现象
@@ -62,7 +62,7 @@ content_hash: sha256:8badeef6f14fa991935a9aaaa65e11126ed0b723e06c0f5514efb84af26
    ```
 4. 在平板横屏时，最后一个验证码输入框失去焦点后，触发了组件区域变化，导致应用重新将焦点设置到第一个输入框上，发生闪退。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/K2oEPYZlTeOO1L6h7D7yXQ/zh-cn_image_0000002658914201.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=05F1F682B187430591F5272E9F242C28091459A5E746A5B935B0F70828E456E4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/yP2PqXwkQvK8fgX085gvWg/zh-cn_image_0000002658914201.png?HW-CC-KV=V1&HW-CC-Date=20270101T012257Z&HW-CC-Expire=31536000000&HW-CC-Sign=972EDBCB0FD5E2B2B48C84E722550B801EBBC5D9A0CEB6FE00E2878D11ED4EB6 "单击放大")
 
    ```screen
    07-14 18:07:48.228   25150-25150   com.hx.example  I  [(100000:100000:scope)] TextField 653 OnBlur

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkweb-kit-faq-
 title: Web组件如何实现页面截图
 breadcrumb: FAQ > 应用框架开发 > Web框架 > Web开发（ArkWeb） > 常见问题 > Web组件如何实现页面截图
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:09:24+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:e8d6d0e13d0028fc871e7ca34dd1ad425b4d1bc08423790cdc074e2c799a09a4
+scraped_at: 2027-01-01T09:24:10+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:7c2e8972fc4a5f14378277e330e6ccbbf66fc7ad8c960e833e2ae4c66e4bd965
 ---
 
 **Q：在Web开发过程中，如何实现将网页内容以图片形式保存并记录屏幕可见区域之外的内容？**
@@ -102,4 +102,4 @@ struct Index {
 }
 ```
 
-webPageSnapshot要求Web页面完全加载和初始化完成才能确保截图内容完整且准确，适合结构简单、静态元素的页面截图。如果网页中有动态资源或者结构相对复杂，推荐使用[滚动截图](../best-practices/bpta-long-snapshot-practice.md#section1620635153411)方案。
+webPageSnapshot要求Web页面完全加载和初始化完成才能确保截图内容完整且准确，适合结构简单、静态元素的页面截图。如果网页中有动态资源或者结构相对复杂，推荐使用[滚动截图](../doccenter-capabilities/arkts-long-screenshot.md#滚动截图)方案。

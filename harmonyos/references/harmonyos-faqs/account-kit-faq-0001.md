@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/account-kit-faq
 title: 华为账号登录与授权常见问题
 breadcrumb: FAQ > 应用服务开发 > 华为账号服务（Account Kit） > 常见问题 > 华为账号登录与授权常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-27T10:51:41+08:00
-doc_updated_at: 2026-11-26
-content_hash: sha256:f8e011b8cd970aeb8e0ee4d32cd47fa90c1fdcd97006929c576085130aeb1cd1
+scraped_at: 2027-01-01T09:24:44+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:37f8b85429384c14c174271328208c95870a55eb87ab64d0b9562da485f9a9e4
 ---
 
 **Q：华为账号登录报错，常见错误码是1001500001，主要报错信息如下：**
@@ -14,7 +14,7 @@ content_hash: sha256:f8e011b8cd970aeb8e0ee4d32cd47fa90c1fdcd97006929c576085130ae
 Failed to auth, errorCode=1001500001, errorMsg=Failed to check the fingerprint of the app bundle.Fingerprint verification error.
 ```
 
-**A：**问题一：错误码1001500001的含义为应用指纹证书验证失败。
+**A：**错误码1001500001的含义为应用指纹证书验证失败。
 
 可能原因：应用的指纹证书未配置或配置错误（HarmonyOS 6.0后不再要求配置公钥指纹）。
 
@@ -22,10 +22,10 @@ Failed to auth, errorCode=1001500001, errorMsg=Failed to check the fingerprint o
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)查看[配置公钥指纹](../app/agc-help-cert-fingerprint-0000002278002933.md)：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/5gS8P2DKRU-9Mb_q0RSUTA/zh-cn_image_0000002796158892.png?HW-CC-KV=V1&HW-CC-Date=20261127T025140Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AE6EE36ECAF05F66B880E5EEDE0ABE8987E8E6DA29125D465153AFCF7F75015 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/MXnkv9TDTuKs7G6ByRqW3g/zh-cn_image_0000002796158892.png?HW-CC-KV=V1&HW-CC-Date=20270101T012443Z&HW-CC-Expire=31536000000&HW-CC-Sign=5614D359FE608147CABD1D93649125C8A5AFCB78A396F83A682B1291EF1CA873 "单击放大")
 2. 使用DevEco Studio打开项目工程，打开File->Project Structure->Project->Signing Configs界面，不能勾选"Automatically generate signature"进行自动签名，需要手动配置签名。可以按照开发准备里面的说明配置：[配置签名信息](../harmonyos-guides/application-dev-overview.md#配置签名信息)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/C23xtWwXTqqTbezB2qCEyg/zh-cn_image_0000002795998944.png?HW-CC-KV=V1&HW-CC-Date=20261127T025140Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B73436B230F38F9888EFD91F928FBA5ACD1D7818014295D00753BD7ED795BCA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/SM9huq25TF-wjOff0_eQRA/zh-cn_image_0000002795998944.png?HW-CC-KV=V1&HW-CC-Date=20270101T012443Z&HW-CC-Expire=31536000000&HW-CC-Sign=1969B7DCC0B0B553F9D5F6342B0D0DC6A6009549F87D7815D15E2F2C8BD9CF48)
 3. 查看应用签名证书指纹，安装应用后执行：
    * Windows系统
 
@@ -67,7 +67,7 @@ Failed to auth, errorCode=1001500001, errorMsg=Failed to check the fingerprint o
 Failed to login, errorCode=1001500003, errorMessage is The scopes or permissions are not supported.
 ```
 
-**A：**问题二：错误码1001500003的原因是当前登录华为账号或者设备不支持应用请求的数据。
+**A：**错误码1001500003的原因是当前登录华为账号或者设备不支持应用请求的数据。
 
 可能原因：
 
@@ -91,7 +91,7 @@ Failed to login, errorCode=1001500003, errorMessage is The scopes or permissions
  Failed to auth. Code: 1001502014, message: The app does not have the required scopes or permissions.no scope permission.
 ```
 
-**A：**问题三：错误码1001502014的含义为应用未申请scopes或permissions权限。
+**A：**错误码1001502014的含义为应用未申请scopes或permissions权限。
 
 可能原因和解决方法：[AuthorizationWithHuaweiIDRequest](../harmonyos-references/account-api-authentication.md#authorizationwithhuaweiidrequest)中scopes配置与已申请的账号权限不匹配，具体参照[开发前提](../harmonyos-guides/account-get-phonenumber.md#开发前提)。详细排查步骤参考[1001502014 应用未申请scopes或permissions权限的可能原因和解决方法](../harmonyos-guides/account-faq-2.md)。
 
@@ -101,7 +101,7 @@ Failed to login, errorCode=1001500003, errorMessage is The scopes or permissions
 scope not contain quickLoginMobilePhone.
 ```
 
-**A：**问题四：错误码60180007的含义是通过Authorization Code无法获取到华为账号一键登录手机号。
+**A：**错误码60180007的含义是通过Authorization Code无法获取到华为账号一键登录手机号。
 
 可能原因：
 
@@ -125,7 +125,7 @@ sub_error=20001, error_description=missing required parameter: client_id, error=
 sub_error=20154，error_description=client_id not match，error=1101.
 ```
 
-**A：**问题五：错误码1101、1102、1103的含义是使用oauth2/v3/token接口时入参错误。
+**A：**错误码1101、1102、1103的含义是使用oauth2/v3/token接口时入参错误。
 
 可能原因：
 
@@ -147,7 +147,7 @@ sub_error=20154，error_description=client_id not match，error=1101.
 1001502003 Invalid input parameter value. Invalid clientId or profile.
 ```
 
-**A：**问题六：错误码1001502003的含义为输入参数值无效。
+**A：**错误码1001502003的含义为输入参数值无效。
 
 可能原因及解决方案：
 
@@ -165,7 +165,7 @@ sub_error=20154，error_description=client_id not match，error=1101.
 GOpen.User.getInfo service is not found
 ```
 
-**A：**问题七：后端调用接口通过token换取手机号时报"GOpen.User.getInfo service is not found"。
+**A：**后端调用接口通过token换取手机号时报"GOpen.User.getInfo service is not found"。
 
 可能原因：调用接口的URL中存在大小写错误，且URL中包含多余的回车符。
 
@@ -196,7 +196,7 @@ GOpen.User.getInfo service is not found
 
 **Q：华为账号一键登录获取公钥指纹报错：Failed to login with LoginWithHuaweiIDButton. errorCode=1001500001, errorMsg is Failed to check the fingerprint of the app bundle.Incomplete response information from gateway.？**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/-zFGX5VJRKC_WhWJU0_rCg/zh-cn_image_0000002824637095.png?HW-CC-KV=V1&HW-CC-Date=20261127T025140Z&HW-CC-Expire=31536000000&HW-CC-Sign=44B6E53DE1F96CDCA9BB242C9E7E31546D45695CDEBA8CB2E00E34E55AF2A4ED "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/y3vuXBQXQ9uqmP1pcDWC9A/zh-cn_image_0000002824637095.png?HW-CC-KV=V1&HW-CC-Date=20270101T012443Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B5B1FF182CE0C07A53D324E97E0ED3FDB4B3B816490FACA99D808C11E55D5D7 "单击放大")
 
 **A：**首先排查是否企业开发者，个人开发者暂不支持一键登录，再根据当前知识解决方案思路依次排查。
 
@@ -232,11 +232,11 @@ GOpen.User.getInfo service is not found
 
 **Q：登录授权模拟器时，若提示华为账号需要实名制认证，请在账号中心检查账号状态。若状态显示"已实名"，请核对相关信息。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/b9v7U5XvSNa_Kyqi1T_YBg/zh-cn_image_0000002824518945.png?HW-CC-KV=V1&HW-CC-Date=20261127T025140Z&HW-CC-Expire=31536000000&HW-CC-Sign=B145039578B1277FCC8DE0C68F4541EA91FC5240CBD7480949735D342AF8EAB6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/r-HVTrwkR4Gnh5syTIARsA/zh-cn_image_0000002824518945.png?HW-CC-KV=V1&HW-CC-Date=20270101T012443Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C15BEBABA5AECE70CD401E8DBC96660A57997A67D3189A22C08746AAE1F2517 "单击放大")
 
 **A：**华为账号实名分两种，一个是账号实名认证，即上图展示的状态，还有一个是开发者实名认证。这两种实名认证方式是不一样的，模拟器的登录授权是需要开发者实名认证，请根据[实名认证指导](../app/hdc-verification-introduction-0000002752607793.md)进行处理。开发者实名认证后的结果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/tIF1E1b0QIa3rPH_L2pg8A/zh-cn_image_0000002824638945.png?HW-CC-KV=V1&HW-CC-Date=20261127T025140Z&HW-CC-Expire=31536000000&HW-CC-Sign=01D4BCA6FE0744AAB3817A4C93BFC3D842FAC5F75ED2FD3EDC678849ED577818 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/XLKEQakURcyEkiKFVCI-_g/zh-cn_image_0000002824638945.png?HW-CC-KV=V1&HW-CC-Date=20270101T012443Z&HW-CC-Expire=31536000000&HW-CC-Sign=F50CD1D7EA6A1BD645D9425AB23362CAAA7A9F887029904A8FDD9B1080DD13D3 "单击放大")
 
 **Q：使用浏览器登录华为账号后，如果账号已实名认证但未出现授权的"允许"按钮，界面也未跳转或提示，该如何处理？**
 
@@ -246,16 +246,16 @@ GOpen.User.getInfo service is not found
    * Windows平台：以Windows 10为例，打开"控制面板 > 程序 > 默认程序 > 设置默认程序"，更改或设置默认浏览器。
    * macOS平台：以macOS 15为例，打开系统设置，选择"桌面与程序坞"，再选择"默认网页浏览器"，更改或设置默认浏览器。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/8xTNOvjsTDu6pIBPnr6DGw/zh-cn_image_0000002796158916.png?HW-CC-KV=V1&HW-CC-Date=20261127T025140Z&HW-CC-Expire=31536000000&HW-CC-Sign=3229882EB8CDE33FE56948BE50D4A67F35318492F2AAEA7CAEA85EBEDD8B6586 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/AJosa02ZRhyj6yqFvI85uQ/zh-cn_image_0000002796158916.png?HW-CC-KV=V1&HW-CC-Date=20270101T012443Z&HW-CC-Expire=31536000000&HW-CC-Sign=68C7330E1E1231DE4055638DDB0C87C4FF0472BBB0DDDB1BFBB5C83F9C60587C "单击放大")
 
      使用Safari浏览器时，点击Safari 浏览器 > 偏好设置>隐私/高级，取消"防止跨站跟踪"和"阻止所有Cookie"设置。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/jj4vVS6bRn-lbRV5-jD9wQ/zh-cn_image_0000002795998972.png?HW-CC-KV=V1&HW-CC-Date=20261127T025140Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F103BC159C95236170001C9AD97478A8930389C3BA43E46AC1C8F5D26066A3B "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/VIhZCDRHRNaLYAN9oXz64w/zh-cn_image_0000002795998972.png?HW-CC-KV=V1&HW-CC-Date=20270101T012443Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1C7762AEFA79533A1756D36ED722EDB2D4F7FE2E132AA081F6CA06440D62D75 "单击放大")
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/vmzF6oWHQ56wVxspjiMYLw/zh-cn_image_0000002824518947.png?HW-CC-KV=V1&HW-CC-Date=20261127T025140Z&HW-CC-Expire=31536000000&HW-CC-Sign=169CF350CCB9DBF011B24DC81EB8FC58E2817D3B2A14FF85A760653A829B5484 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/RKtpReMeT36kBA7tfIkzrA/zh-cn_image_0000002824518947.png?HW-CC-KV=V1&HW-CC-Date=20270101T012443Z&HW-CC-Expire=31536000000&HW-CC-Sign=0852D04A28EA4FF99D68B08A3DFF670E94C42F8066A4B411014C8A90A9349A19 "单击放大")
 2. 在DevEco Studio界面，点击Cancel按钮，然后重新登录授权。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/B14c4rw7RD6mhXDOqe8ODw/zh-cn_image_0000002824638947.png?HW-CC-KV=V1&HW-CC-Date=20261127T025140Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE21944D09D1F41DC1232D403C7DB5A7C79DB9B363D49D0685B6412CF0437678)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/jbYDMO2ZQPyiT3uMDtCipA/zh-cn_image_0000002824638947.png?HW-CC-KV=V1&HW-CC-Date=20270101T012443Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DECE6F671308D59749BBF9B9735238925D5723641E21BAF14849484C07411B9)
 
 **Q：获取匿名手机号只能与openid同时使用。在获取匿名手机号时如何同时获取头像和昵称？**
 
@@ -413,7 +413,7 @@ A：用户更换绑定华为账号的手机号码，华为账号一键登录返�
 
 **A：**接入方案和身份识别方式如下：
 
-1. 其他平台端应用接入华为帐号服务，参考[其他平台帐号服务开发指南](../HMSCore-Guides/android-introduction-0000001098842325.md)。HarmonyOS 5及以上版本应用接入华为账号服务，参考[Account Kit开发指南](../harmonyos-guides/account-introduction.md)。
+1. 其他平台端应用接入华为账号服务，参考[其他平台账号服务开发指南](../HMSCore-Guides/android-introduction-0000001098842325.md)。HarmonyOS 5及以上版本应用接入华为账号服务，参考[Account Kit开发指南](../harmonyos-guides/account-introduction.md)。
 2. 使用UnionID作为跨平台同一身份的标识。UnionID由用户账号和应用开发者账号签名生成，同一开发者账号下的应用无论在哪个平台，同一个华为账号返回的UnionID相同。参考[OpenID和UnionID的格式说明](../harmonyos-guides/account-faq-9.md)。
 
 **Q：应用接入第三方账号登录时是否必须接入华为账号登录？国家网络身份认证App授权获取凭证登录是否属于第三方账号登录，以及接入该方式是否必须提供华为账号登录选项？**

@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/push-kit-faq-00
 title: 推送版本兼容与令牌鉴权问题排查
 breadcrumb: FAQ > 应用服务开发 > 消息推送服务（Push Kit） > 常见问题 > 推送版本兼容与令牌鉴权问题排查
 category: harmonyos-faqs
-scraped_at: 2026-12-29T10:58:35+08:00
-doc_updated_at: 2026-12-28
-content_hash: sha256:4a1e53a83406169adbdca93ebdcbcab39bf43e08f8e08461c3b4b2546a18b7c4
+scraped_at: 2027-01-01T09:24:48+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:612899f044e19af86c32988e046c413d05cfb3ce23e9216c36323a4fc2455b92
 ---
 
-**Q：HarmonyOS 3.x/4.x已接入过[推送服务（Push Kit）](../HMSCore-Guides/service-introduction-0000001050040060.md)，现在需要给HarmonyOS Next/5.x及之后的系统版本推送通知，应用需要如何升级适配？**
+**Q：****HarmonyOS 3.x/4.x已接入过[推送服务（Push Kit）](../HMSCore-Guides/service-introduction-0000001050040060.md)，现在需要给HarmonyOS Next/5.x及之后的系统版本推送通知，应用需要如何升级适配？**
 
 **A：**HarmonyOS Next/5.x应用升级适配Push Kit流程按客户端和服务端差异点主要在以下几个方面。
 

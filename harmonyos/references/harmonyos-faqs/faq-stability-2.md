@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-stability-2
 title: 启动应用时发生闪退
 breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 启动应用时发生闪退
 category: harmonyos-faqs
-scraped_at: 2026-12-26T07:53:16+08:00
-doc_updated_at: 2026-12-25
-content_hash: sha256:570b77218c510b1f0c4bd22c9ad0f4dd004c6cc9f15de9faaa33c36076ea04e5
+scraped_at: 2027-01-01T09:22:57+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:d89dcfdd4cc4fb25d8a7c934e48fde0f0a5337936834ed66ee26c6f3282eb683
 ---
 
 ## 问题现象
@@ -56,7 +56,7 @@ content_hash: sha256:570b77218c510b1f0c4bd22c9ad0f4dd004c6cc9f15de9faaa33c36076e
   | 删除/更改重复提供对应@Provide属性 | ReferenceError | Error message：XXXX：duplicate @Provide property with name XXX |
   | 非法参数抛出异常 | Error | Invalid parameter |
   | 依赖注入容器里找不到 xxx 对应的实现绑定 | Error | Error message:No matching bindings found for serviceIdentifier: xxx |
-* [CppCrash](../best-practices/bpta-quality-overview.md#section19523112309)应用崩溃指的是C/C++运行时崩溃，CppCrash进程崩溃检测基于操作系统信号机制。
+* [CppCrash](../doccenter-app-quality/bpta-stability-app-crash-cpp-way.md)应用崩溃指的是C/C++运行时崩溃，CppCrash进程崩溃检测基于操作系统信号机制。
 
   CppCrash常见场景及关键字检索表：
 

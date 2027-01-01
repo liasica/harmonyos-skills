@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-tr
 title: Pura X系列内屏布局问题排查与解决
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 故障排查 > Pura X系列内屏布局问题排查与解决
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:08:57+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:4c941b23f9d5f0006ad627658f29e579f64582c8519408452c0a42f9a16e12c3
+scraped_at: 2027-01-01T09:23:45+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:74a9472c78ebb08b0a7635e93acd9b24d5c619b668aa85267b521d08b0ab9ca0
 ---
 
 ## Pura X内屏布局重叠
@@ -26,7 +26,7 @@ content_hash: sha256:4c941b23f9d5f0006ad627658f29e579f64582c8519408452c0a42f9a16
 ### 修改建议
 
 * 阔折叠与其他折叠屏屏幕尺寸差异较大，页面布局是不同的，如果使用display.isFoldable()等折叠机设备硬件相关接口做UX布局判断条件，将无法区分Pura X内屏与大折叠（或其他折叠设备）展开态。若以此为依据，使用相同的布局，可能导致页面留白、重叠等显示异常。
-* 因此推荐采用响应式断点布局方案，确保在不同尺寸下都能提供完整的UI展示，具体可参考[官方示例](../best-practices/bpta-multi-device-responsive-layout.md#section1532120147301)。
+* 因此推荐采用响应式断点布局方案，确保在不同尺寸下都能提供完整的UI展示，具体可参考[官方示例](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#断点)。
 
 ## Pura X Max内屏布局缩窄
 
@@ -44,4 +44,4 @@ content_hash: sha256:4c941b23f9d5f0006ad627658f29e579f64582c8519408452c0a42f9a16
 
 ### 修改建议
 
-参考[折叠屏应用适配指南](../best-practices/bpta-foldable-guide.md#section241814335915)进行页面布局适配，确保应用在Pura X Max内屏上能够正确铺满屏幕区域。
+参考[折叠屏应用适配指南](../doccenter-multi-device/bpta-purax-guide.md)进行页面布局适配，确保应用在Pura X Max内屏上能够正确铺满屏幕区域。

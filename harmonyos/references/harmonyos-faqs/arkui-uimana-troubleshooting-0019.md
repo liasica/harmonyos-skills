@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-tr
 title: 三折叠布局与折叠屏弹幕显示问题排查与解决
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 故障排查 > 三折叠布局与折叠屏弹幕显示问题排查与解决
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:08:57+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:83800e0b8f303c8d3f3e57a8ed7944179f993476885f308d3c7654b7e3dd0a42
+scraped_at: 2027-01-01T09:23:45+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:8edcb1b65d1ac542063bd074e1bbe59a42ed4a2a048e60a3fc217cc6919ef15f
 ---
 
 ## 三折叠设备页面布局适配异常
@@ -28,7 +28,7 @@ content_hash: sha256:83800e0b8f303c8d3f3e57a8ed7944179f993476885f308d3c7654b7e3d
 
 ### 修改建议
 
-建议参照官方示例实现[断点触发的UI刷新](../best-practices/bpta-multi-device-responsive-layout.md#section175001836203617)，具体步骤如下：
+建议参照官方示例实现[断点触发的UI刷新](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#通过断点刷新ui)，具体步骤如下：
 
 1. 通过窗口属性获取当前窗口宽度，并根据宽度值计算当前所处的断点区间（如sm、md、lg）。
 2. 将断点信息及对应的布局模式保存在状态变量中，当断点变化时触发UI布局的同步刷新。

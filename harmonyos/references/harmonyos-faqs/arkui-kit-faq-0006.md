@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-kit-faq-0
 title: ArkUI-Swiper组件滑动与切换常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 常见问题 > ArkUI-Swiper组件滑动与切换常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-26T07:53:33+08:00
+scraped_at: 2027-01-01T09:23:16+08:00
 doc_updated_at: 2026-12-25
-content_hash: sha256:e773d9deaf3a32454fd77cb6511cd18357f620415e2c9b07c733183d87458c05
+content_hash: sha256:4b2b6ac6bc0975c0cc7fbc433ea72b76f1f0b3366a882fbbbbc6bfe44280fbf7
 ---
 
 **Q：如何在Swiper最后一项的尾部设置一个添加按钮，并自定义按钮的大小？**
@@ -239,7 +239,7 @@ struct demoExample {
 
 **Q：使用Swiper组件的DotIndicator构建导航指示器，并将导航点底部相对于Swiper的位置属性bottom设置为0，该指示器无法完全贴底，具体演示如下：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/C-Br-Az1RL-c8LO1-wNeIw/zh-cn_image_0000002764029006.png?HW-CC-KV=V1&HW-CC-Date=20261225T235333Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DEDE29CE7946F6F79AFCB2AF3BF02103ED83560F811CC7E91DF34C55761D2A8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Mx6DoA91QlWpibuNfsuUeg/zh-cn_image_0000002764029006.png?HW-CC-KV=V1&HW-CC-Date=20270101T012315Z&HW-CC-Expire=31536000000&HW-CC-Sign=9584FF04476ECE5C79176643116CB785252D0EF526CE9C24EE48A8131D9867A0 "单击放大")
 
 **上下左右存在留白，如何实现可以去除内边距的导航指示器效果？**
 
@@ -305,7 +305,7 @@ struct demoExample {
 
   方案二运行效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/p6x5Lf2ZQeWgrDxXkrBI1g/zh-cn_image_0000002793588067.png?HW-CC-KV=V1&HW-CC-Date=20261225T235333Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FE659C0639E312AEB034F6AB795E13C615AE8F8FBC7A3FCB0ACC616872E069B "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/WRSeH-PVT-WzjAGj9PF89Q/zh-cn_image_0000002793588067.png?HW-CC-KV=V1&HW-CC-Date=20270101T012315Z&HW-CC-Expire=31536000000&HW-CC-Sign=E90707A5D92F508BCB3834D52ABFB6B9756ABBD6F5D98C73BDD761E966D3D67F "单击放大")
 
 * 方案三：采用API15中Indicator组件。Indicator组件采用的依旧是Swiper中的默认指示器样式，一样有32vp的交互高度限制，不过该组件将Swiper与指示器单独分割，可以通过Column组件单独封装指示器，再通过clip属性裁剪，控制Indicator组件高度，其它的与方案二类似采用Stack组件封装。
 
@@ -357,7 +357,7 @@ struct demoExample {
 
   方案三运行效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/PFvLn0eNTT6jiWuF9O0s0w/zh-cn_image_0000002764190976.png?HW-CC-KV=V1&HW-CC-Date=20261225T235333Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CFC088B5878A5701030CC79EBD1FA8E11241F38E7AEE69832D0F371BEDD45CE "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/0daB3ZI5TNKQOc2qwCIK6g/zh-cn_image_0000002764190976.png?HW-CC-KV=V1&HW-CC-Date=20270101T012315Z&HW-CC-Expire=31536000000&HW-CC-Sign=917B7E12A79A4904D20D1CD1EF4EF30A4FB323A1B0BAC5E79C122AFB27685F5D "单击放大")
 
   **须知** 
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-developmen
 title: 在内网环境中使用DevEco Studio开发会有哪些常见问题
 breadcrumb: FAQ > DevEco Studio > 环境准备 > 在内网环境中使用DevEco Studio开发会有哪些常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-08-05
-content_hash: sha256:e1c7cc57dddc524525512390c6df8b1f8ecc086815467133e1a0406d4b2bd102
+scraped_at: 2027-01-01T09:24:55+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:df51c56206796cea09746aaeaad5974b1fa04ce8a01143218536c154536fe63f
 ---
 
 ## 问题现象
@@ -24,13 +24,13 @@ content_hash: sha256:e1c7cc57dddc524525512390c6df8b1f8ecc086815467133e1a0406d4b2
 
 * **场景一：内网环境，项目构建失败：**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/4gxz1Q3BRwCl3QRbr912rQ/zh-cn_image_0000002692927757.png?HW-CC-KV=V1&HW-CC-Date=20261112T233212Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB7A00B2A737540E8BE52D2C1953886141195AD3D0C693616CC72DD19F5808DB "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/JVeez-DZQ-izYUxDdhiktw/zh-cn_image_0000002692927757.png?HW-CC-KV=V1&HW-CC-Date=20270101T012455Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AB4EE693A3E3F2F95DA36CD14CF4A35A541AB6FB01FBF413F4D95AD96B57881 "单击放大")
 * **场景二：内网开发中模拟器不能下载：**
 
   在内网开发发现模拟器不能下载，需要提供模拟器下载使用相关的域名。
 * **场景三：内网开发无法使用signing configs自动签名：**
 
-  signing configs自动签名中，点击sign in登录的时候会跳转到授权登录页面，HUAWEI DevEco Studio想要访问您的华为帐号，点击允许会跳转到一个回调页面，跳到这个页面无法访问此网站，因为是内网开发需要针对访问的IP地址申请防火墙通过才允许访问。
+  signing configs自动签名中，点击sign in登录的时候会跳转到授权登录页面，HUAWEI DevEco Studio想要访问您的华为账号，点击允许会跳转到一个回调页面，跳到这个页面无法访问此网站，因为是内网开发需要针对访问的IP地址申请防火墙通过才允许访问。
 
 ## 分析结论
 

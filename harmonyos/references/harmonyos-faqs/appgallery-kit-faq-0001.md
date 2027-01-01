@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/appgallery-kit-
 title: AppGallery邀请测试创建与使用常见问题
 breadcrumb: FAQ > 应用服务开发 > 应用市场服务（AppGallery Kit） > 常见问题 > AppGallery邀请测试创建与使用常见问题
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:44+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:35e0c059f200c267e7cd937430efc481cf57fc3875e6ec8e2e3b79ed29b65c40
+scraped_at: 2027-01-01T09:24:49+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:e8d83c8cf34ee1b1a6f5e665709ece3f3c71e47292e7c0666805e9271f85b17b
 ---
 
 **Q：在使用邀请测试时，选择邀请码添加方式，如何使用邀请码？**
@@ -17,9 +17,10 @@ content_hash: sha256:35e0c059f200c267e7cd937430efc481cf57fc3875e6ec8e2e3b79ed29b
 3. 点击生成邀请码，邀请码生成后，会在邀请码管理页签展示邀请码信息。
 4. 邀请码生成后，您需要[通过"分享链接+邀请码"邀请用户](../app/agc-help-appgallery-invite-testuser-0000002292624413.md#section8765163593316)，此方式无需提前收集用户的华为账号，使用更方便，但仅限于分享给您非常信任的、不会将邀请码链接外泄的用户群体，否则可能导致邀请范围之外的用户加入您的测试群组。即可通过分享链接的方式，邀请测试用户。
 5. 拼接方式：
-   * 测试版本提交审核后，复制生成的分享链接，如："http://xx.xx.xx?taskId=123456"。
-   * 在上述链接的末尾，拼接上"&invitationCode=邀请码"。
-   * 获取拼接后的完整链接："http://xx.xx.xx?taskId=123456&invitationCode=邀请码"。
+
+* 测试版本提交审核后，复制生成的分享链接，如："http://xx.xx.xx?taskId=123456"。
+* 在上述链接的末尾，拼接上"&invitationCode=邀请码"。
+* 获取拼接后的完整链接："http://xx.xx.xx?taskId=123456&invitationCode=邀请码"。
 
 AppTest邀请测试：
 
@@ -29,15 +30,16 @@ AppTest邀请测试：
 4. 点击生成邀请码，邀请码生成后，会在邀请码管理页签展示邀请码信息。
 5. 邀请码生成后，您需要[通过"分享链接+群组邀请码"邀请用户](../app/agc-help-apptest-invite-testuser-0000002258071224.md#section11447163533618)，此方式无需提前收集用户的华为账号，但仅限于分享给您非常信任的、不会将邀请码链接外泄的用户群体，否则可能导致邀请范围之外的用户加入您的测试群组。
 6. 拼接方式如下：
-   * 测试版本提交审核后，复制生成的分享链接，如："https://appgallery.huawei.com/apptest/join/123456"。
-   * 在上述链接的末尾，拼接上"?invitationCode=邀请码"。
-   * 获取拼接后的完整链接："https://appgallery.huawei.com/apptest/join/123456?invitationCode=邀请码"。
 
-     **须知** 
+* 测试版本提交审核后，复制生成的分享链接，如："https://appgallery.huawei.com/apptest/join/123456"。
+* 在上述链接的末尾，拼接上"?invitationCode=邀请码"。
+* 获取拼接后的完整链接："https://appgallery.huawei.com/apptest/join/123456?invitationCode=邀请码"。
 
-     AppGallery邀请测试拼接邀请码是以&作为连接符，AppTest邀请测试拼接邀请码是以?作为连接符。
+  **须知** 
 
-     AppTest邀请测试的邀请码链接中的是群组级邀请码，用户通过邮件收到的是个人邀请码，个人邀请码无法直接拼接分享链接使用。
+  AppGallery邀请测试拼接邀请码是以&作为连接符，AppTest邀请测试拼接邀请码是以?作为连接符。
+
+  AppTest邀请测试的邀请码链接中的是群组级邀请码，用户通过邮件收到的是个人邀请码，个人邀请码无法直接拼接分享链接使用。
 
 **Q：AppGallery中生成的测试版本，状态为正在测试，测试阶段是邀请测试，跳转到邀请测试介绍页显示测试任务已结束。**
 
@@ -51,7 +53,18 @@ AppTest邀请测试：
 
 **A**：邀请码不需要在提交邀请测试版本前生成，邀请码可以在需要的时候直接添加。
 
-**Q：AppTest邀请测试中的添加软件包，邀请用户等操作，是否可以使用[Testing API](../app/agc-help-test-api-reference-0000002271000709.md)进行自动化部署？**
+**Q：邀请测试的应用有效时间是多久，是否可以自定义？**
+
+**A：**邀请测试的有效时间可以由开发者自行设置，但不能超过平台规定的上限：单个测试版本的测试时间最长90天，达到90天后无法再延长。
+
+邀请测试有两个"90天"限制：
+
+1. 测试版本有效期：由测试开始时间到测试结束时间，最长90天，可通过修改测试时间调整，但合计不能超过90天。
+2. 安装后可用时长：测试结束或停止后，已安装用户从安装起最多可使用90天，超过后应用无法启动。
+
+更多说明可参考[邀请测试](../app/agc-help-invite-test-0000002270829393.md)。
+
+**Q：****AppTest邀请测试中的添加软件包，邀请用户等操作，是否可以使用[Testing API](../app/agc-help-test-api-reference-0000002271000709.md)进行自动化部署？**
 
 **A**：已开放的Testing API都是可用的，直接使用即可，但AppTest邀请测试创建内部测试群组、公开链接能力暂不支持API对接。
 
@@ -62,3 +75,15 @@ AppTest邀请测试：
 **Q：邀请测试选择测试版本时，没有生成二维码的选项，如何邀请测试用户？**
 
 **A**：邀请码测试能力已下架，替代方式是通过公开链接方式邀请测试用户，参考[创建外部测试用户群组](../app/agc-help-apptest-create-externalgroup-0000002486414168.md#section17165421151914)。
+
+**Q：邀请测试审核通过后，状态仍显示“准备提交”是什么原因？**
+
+**A**：属于正常设计。邀请测试若仅绑定了内部群组，审核通过后开发者可见状态为“准备提交”。若需显示“测试中”，测试版本需绑定外部群组。仅绑定内部群组不影响当前内部邀测。
+
+**Q：如何在HarmonyOS开发者中心设置内测组，邀请外部用户参与应用内测？**
+
+**A：**推荐使用[AppTest邀请测试](../doccenter-submission/agc-help-apptest-invite-test-guide-0000002258174270.md)，在正式上架前发布一个仅对指定测试用户可见的测试版本，收集反馈改进应用，整个流程在HarmonyOS开发者中心完成。
+
+1. 创建测试用户群组：在开发者中心左侧导航栏选择“分发>应用测试>测试用户”，创建群组并添加用户。群组分为[内部测试用户群组](../app/agc-help-apptest-create-internalgroup-0000002486254204.md)和[外部测试用户群组](../app/agc-help-apptest-create-externalgroup-0000002486414168.md)两类，邀请外部用户参与测试应选择外部测试用户群组。
+2. 上传测试软件包：在“软件包管理”菜单上传配置好签名的测试包（HAP/APP包，打包时选择Release编译模式），一个测试版本只允许选取一个软件包。
+3. 创建并发布邀请测试版本：进入“分发>应用测试>测试版本列表”，点击“创建测试版本”，选择邀请测试。

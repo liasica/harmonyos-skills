@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq
 title: 媒体库受限权限申请全场景常见问题
 breadcrumb: FAQ > 应用框架开发 > 程序框架 > 程序框架（Ability） > 常见问题 > 媒体库受限权限申请全场景常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-29T10:57:08+08:00
-doc_updated_at: 2026-12-28
-content_hash: sha256:922fa3fd785c59ddc7717c53638068fea8ed2ebeff11d6c9e091e35712fc059f
+scraped_at: 2027-01-01T09:23:03+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:0e92ed839962091e2dfa3d3ee140def68eb6b2b3d9766bfa3cb2eedec41d32f5
 ---
 
 **Q：媒体开发过程中，媒体库受限开放权限应该如何申请？**
@@ -39,7 +39,7 @@ content_hash: sha256:922fa3fd785c59ddc7717c53638068fea8ed2ebeff11d6c9e091e35712f
 | reason | 申请权限的原因 | string |
 | usedScene | 权限使用的场景，该字段用于应用上架校验。包括abilities和when两个子项。abilities是使用权限的UIAbility或者ExtensionAbility组件的名称；when是权限调用时机 | 对象 |
 
-4. 在UIAbility中向用户申请授权，调用[requestPermissionsFromUser](../harmonyos-references/js-apis-abilityaccessctrl.md#requestpermissionsfromuser9)拉起弹框请求用户授权。如果用户拒绝授权，将无法再次拉起弹框，需要用户在系统应用“设置”的界面中，手动授予权限。或是调用[requestPermissionOnSetting](../harmonyos-references/js-apis-abilityaccessctrl.md#requestpermissiononsetting12)，拉起权限设置弹框，引导用户授权。需要注意的是，在进行权限申请之前，需要先检查当前应用程序是否已经被授予权限。参考[向用户申请授权](../best-practices/bpta-permission-application.md#section1816918297167)。
+4. 在UIAbility中向用户申请授权，调用[requestPermissionsFromUser](../harmonyos-references/js-apis-abilityaccessctrl.md#requestpermissionsfromuser9)拉起弹框请求用户授权。如果用户拒绝授权，将无法再次拉起弹框，需要用户在系统应用“设置”的界面中，手动授予权限。或是调用[requestPermissionOnSetting](../harmonyos-references/js-apis-abilityaccessctrl.md#requestpermissiononsetting12)，拉起权限设置弹框，引导用户授权。需要注意的是，在进行权限申请之前，需要先检查当前应用程序是否已经被授予权限。参考[向用户申请授权](../doccenter-app-security/bpta-permission-application.md#向用户申请授权)。
 
 受限权限需要在应用市场申请权限，权限申请流程繁琐。在开发测试阶段建议使用不需要权限的替代方案，常见情况如保存图片到相册可以使用[安全控件](../harmonyos-guides/photoaccesshelper-savebutton.md#使用安全控件保存媒体库资源)或[弹窗授权](../harmonyos-guides/photoaccesshelper-savebutton.md#使用弹窗授权保存媒体库资源)进行保存，相册管理可以使用[photoAccessHelper](../harmonyos-references/js-apis-sendablephotoaccesshelper.md#photoaccesshelper)进行相册图片选择等。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/remote-communic
 title: rcp如何实现文件上传
 breadcrumb: FAQ > 系统开发 > 网络 > 远场通信（Remote Communication） > 常见问题 > rcp如何实现文件上传
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:d903f64c2b7b88fd3b5418e1774e546441b3f2c278ea09933aaf695cd4305361
+scraped_at: 2027-01-01T09:24:23+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:f82ec30b505d1f64bcae6a30865ff1cc1db2e2ec6a374f7e8076382d76e47914
 ---
 
 **Q：如何使用rcp模块不同接口在不同应用场景上传文件，并详细说明上传接口中重要参数的使用场景和含义？**
@@ -49,7 +49,7 @@ content_hash: sha256:d903f64c2b7b88fd3b5418e1774e546441b3f2c278ea09933aaf695cd43
 
    场景1运行效果：使用uploadFromFile方法上传文件content-type系统默认为'application/octet-stream'，运行日志如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/pZu5g54cRIOnjUgPUSvu5A/zh-cn_image_0000002768139480.png?HW-CC-KV=V1&HW-CC-Date=20261112T233220Z&HW-CC-Expire=31536000000&HW-CC-Sign=F811AAC39C45F2F6FE64CCEAB17FEBEBADCA21A3EBC16C00CF2D630340358D34 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/kmYxJgaRQVOAmC7ly2Jh4A/zh-cn_image_0000002818251196.png?HW-CC-KV=V1&HW-CC-Date=20270101T012423Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D424421EBC1C539383A01AF28E43F82AF7CD7E5EC023B099E24807224DD66DA "单击放大")
 
 场景2：使用读取文件数据回调函数作为入参上传文件，具体参考官方指南[上传功能实现](../doccenter-capabilities/remote-communication-filetransferfast.md#上传功能实现)。
 
@@ -96,7 +96,7 @@ content_hash: sha256:d903f64c2b7b88fd3b5418e1774e546441b3f2c278ea09933aaf695cd43
 
 使用沙箱路径上传表单文件，系统默认会根据文件名类型匹配content-type，此为图片类型文件上传，即为image/jpeg，运行日志如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/3U2S-T5NTS2LwBSSR7EY9g/zh-cn_image_0000002797580145.png?HW-CC-KV=V1&HW-CC-Date=20261112T233220Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC905D626297BF6D4B50075B93E477CA6FAD48083298EB34F7591CB06D8AFFA3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/3FwSdB5MSHyosYz6bE8EfA/zh-cn_image_0000002846291023.png?HW-CC-KV=V1&HW-CC-Date=20270101T012423Z&HW-CC-Expire=31536000000&HW-CC-Sign=E72E088490AD3964EF31179CA6EC9C2DF5190D0651DB98214A3A347189FF314A "单击放大")
 
 场景2：使用文件数据上传表单文件。
 
@@ -104,12 +104,12 @@ content_hash: sha256:d903f64c2b7b88fd3b5418e1774e546441b3f2c278ea09933aaf695cd43
 
    ```ts
    const srcFile = fileIo.openSync(uri, fileIo.OpenMode.READ_ONLY);
-       let stat = fileIo.statSync(srcFile.fd);
-       console.log('文件长度:' + stat.size);
-       let buf = new ArrayBuffer(stat.size);
-       fileIo.readSync(srcFile.fd, buf);
-       console.log('文件转换二进制数组:' + buf);
-       let content: rcp.FileContent = { content: buf };
+   let stat = fileIo.statSync(srcFile.fd);
+   console.info(`文件长度:${stat.size}`);
+   let buf = new ArrayBuffer(stat.size);
+   fileIo.readSync(srcFile.fd, buf);
+   console.info(`文件转换二进制数组:${buf}`);
+   let content: rcp.FileContent = { content: buf };
    ```
 2. 构建单部分表单参数MultipartFormFieldValue，由于contentOrPath已经丢失文件类型信息，通过设置remoteFileName的后缀，系统自动识别对应的文件类型。
 
@@ -124,10 +124,10 @@ content_hash: sha256:d903f64c2b7b88fd3b5418e1774e546441b3f2c278ea09933aaf695cd43
 
 * 如果配置参数remoteFileName，系统默认会根据文件名类型匹配content-type，此为图片类型文件上传，即为'image/jpeg'，运行日志如下图所示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/_U6UZuHpSrm8GQpM7sRffw/zh-cn_image_0000002797461851.png?HW-CC-KV=V1&HW-CC-Date=20261112T233220Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9D18A10C34347C454BC17D1CEACF95FC3E65EBF3DC55FCDC32A488F5472D6C3 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/nERC02UjQXWN0piPw255OA/zh-cn_image_0000002846211047.png?HW-CC-KV=V1&HW-CC-Date=20270101T012423Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABCC87CCC2424AB28D995004E5196C428D92F2AAB400BEFBE0B16AE6FBE41DB1 "单击放大")
 * 如果不配置参数remoteFileName，或者设置为undefined，系统无法识别为图片类型文件，即使设置contentType参数为'image/jpeg'，上传数据依然无法识别，运行日志如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/W-dYYS6iRNuoK-UAld8pGQ/zh-cn_image_0000002797581829.png?HW-CC-KV=V1&HW-CC-Date=20261112T233220Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C15DC003CBC29363C5551C7F098A8A97FD289134FC2399B051E3ACD504B34AC "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/DKwaSO5JRQ6WG_qxajLJPw/zh-cn_image_0000002797581829.png?HW-CC-KV=V1&HW-CC-Date=20270101T012423Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AAB7974F17BE6469FD82F23836D9C1C22C1E3600C74AD2FB395C40BCC8F5FDF "单击放大")
 
 完整示例代码：
 

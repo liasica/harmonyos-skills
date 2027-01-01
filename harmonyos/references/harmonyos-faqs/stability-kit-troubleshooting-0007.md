@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/stability-kit-t
 title: 应用稳定性问题定位与故障排查
 breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 故障排查 > 应用稳定性问题定位与故障排查
 category: harmonyos-faqs
-scraped_at: 2026-12-26T07:53:16+08:00
-doc_updated_at: 2026-12-25
-content_hash: sha256:2ffb3bb259929e926edb9bd61d9d79e2e727108b9d4c72b604e6f589a761ac96
+scraped_at: 2027-01-01T09:22:57+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:6bf1e887065d2c2e4d6d44f07c4dfcf2a8bf13a029b5ade4c36f5ccc7157cce3
 ---
 
 ## 用户打开视频播放时，应用发生闪退
@@ -276,7 +276,7 @@ content_hash: sha256:2ffb3bb259929e926edb9bd61d9d79e2e727108b9d4c72b604e6f589a76
        return sum;
    }
    ```
-4. 也可使用[GWP-ASan](../best-practices/bpta-stability-gwpasan-detection.md#section1343933313819)检测内存错误。GWP-ASan是一种内存分配器功能，支持在性能影响较小的情况下检测内存释放后使用和堆缓冲区溢出问题，适合在正式环境中部署。开启GWP-ASan后，可抓取到use after free错误日志，日志中包含内存块的分配、释放及违规访问的调用栈信息，从而定位到释放后使用的具体调用链。
+4. 也可使用[GWP-ASan](../doccenter-app-quality/bpta-stability-gwpasan-detection.md)检测内存错误。GWP-ASan是一种内存分配器功能，支持在性能影响较小的情况下检测内存释放后使用和堆缓冲区溢出问题，适合在正式环境中部署。开启GWP-ASan后，可抓取到use after free错误日志，日志中包含内存块的分配、释放及违规访问的调用栈信息，从而定位到释放后使用的具体调用链。
 5. 定位到具体so库后，使用llvm-addr2line工具反解so库偏移地址，定位到具体函数与源码行。使用llvm-addr2line需要确保so文件携带符号表。
 
 ### 分析结论

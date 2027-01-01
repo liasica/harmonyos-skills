@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-tr
 title: 软键盘遮挡页面、焦点丢失与滚动位置跳动如何解决
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 故障排查 > 软键盘遮挡页面、焦点丢失与滚动位置跳动如何解决
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:08:58+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:f0b5686876fe04ded1de615132516cc8d8f94be266d9557f47699c9eb25f4c63
+scraped_at: 2027-01-01T09:23:45+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:e620e5b863fcac1627d11eb17ba9c8fe7e40f9eab408b6e44723278d640dc110
 ---
 
 ## 问题现象
@@ -72,8 +72,8 @@ content_hash: sha256:f0b5686876fe04ded1de615132516cc8d8f94be266d9557f47699c9eb25
 
 ## 修改建议
 
-1. 若页面使用的是[自定义键盘避让](../best-practices/bpta-custom-keyboard.md#section3179730192019)，需要手动设置TextInput组件的customKeyboard属性[supportAvoidance](../harmonyos-references/ts-basic-components-richeditor.md#keyboardoptions12)为true，开启系统提供的自定义键盘避让功能。
-2. 若页面使用的是系统默认键盘，建议在拉起软键盘的地方设置[避让模式](../best-practices/bpta-keyboard-layout-adapt.md#section19987195213425)为压缩模式，避免遮挡其他组件。
+1. 若页面使用的是[自定义键盘避让](../doccenter-capabilities/arkts-customize-keyboard.md#使用系统提供的自定义键盘避让功能)，需要手动设置TextInput组件的customKeyboard属性[supportAvoidance](../harmonyos-references/ts-basic-components-richeditor.md#keyboardoptions12)为true，开启系统提供的自定义键盘避让功能。
+2. 若页面使用的是系统默认键盘，建议在拉起软键盘的地方设置[避让模式](../doccenter-feature-dev/bpta-keyboard-layout-adapt.md#软键盘避让模式)为压缩模式，避免遮挡其他组件。
 3. 不要在根容器上设置expandSafeArea([SafeAreaType.KEYBOARD], [SafeAreaEdge.BOTTOM])。该属性的正确用法是给不需要被顶走的组件单独设置，例如上抬模式下要保持不动的顶部标题栏。当[setKeyboardAvoidMode](../harmonyos-references/arkts-apis-uicontext-uicontext.md)设置为KeyboardAvoidMode.RESIZE时，expandSafeArea([SafeAreaType.KEYBOARD], [SafeAreaEdge.BOTTOM])不生效，两者叠加不会产生配合效果。
 4. 使用压缩模式时，中部Scroll必须用layoutWeight(1)或百分比高度，确保压缩发生在Scroll上。若中部为List，List自身不能再设固定height，否则layoutWeight与固定高度冲突，压缩不会落到列表上；列表内部不要有固定高度的容器把内容撑出可视区，并去掉底部多余padding，避免其参与压缩后的滚动范围计算。列表被压矮后滚动位置重算属于压缩模式的预期行为，若体验不可接受，可在键盘弹出前用[Scroller](../harmonyos-references/ts-container-scroll.md)的currentOffset()记录滚动位置，压缩完成后调用scrollTo恢复。
 5. 多行TextArea建议使用KeyboardAvoidMode.RESIZE\_WITH\_CARET，确保光标始终处于可视区域内。在EntryAbility的loadContent回调中设置页面避让模式：

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkweb-194
 title: 如何实现Web组件在折叠屏上分栏展示
 breadcrumb: FAQ > 应用框架开发 > Web框架 > Web开发（ArkWeb） > 如何实现Web组件在折叠屏上分栏展示
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:08+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:0d85b1848fbda22d9714168a406be1a3152081b2866ca34cd327db7a62516799
+scraped_at: 2027-01-01T09:24:15+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:d3fe027a78b7788ca88257ad66f481c98c98980f92dadf3a61edd37c0b36f083
 ---
 
 ## 问题现象
@@ -22,11 +22,11 @@ content_hash: sha256:0d85b1848fbda22d9714168a406be1a3152081b2866ca34cd327db7a625
 * 浏览器网页浏览场景：浏览器类应用可以使用Web组件，打开三方网页，使用无痕模式浏览Web页面，设置广告拦截等。
 * 小程序：小程序类宿主应用可以使用Web组件，渲染小程序的页面，实现同层渲染，视频托管等小程序的功能。
 
-[分栏布局](../best-practices/bpta-multi-device-page-layout.md#section11897247142110)：分栏布局是指在空间充足时，将窗口划分为两栏或三栏，用于展示多类内容。常见的分栏布局包括侧边栏、单/双栏和三分栏。
+[分栏布局](../doccenter-multi-device/bpta-multi-device-page-layout.md#分栏布局)：分栏布局是指在空间充足时，将窗口划分为两栏或三栏，用于展示多类内容。常见的分栏布局包括侧边栏、单/双栏和三分栏。
 
 [Navigation](../harmonyos-references/ts-basic-components-navigation.md)：Navigation组件是路由导航的根视图容器，一般作为Page页面的根容器使用，其内部默认包含了标题栏、内容区和工具栏，其中内容区默认首页显示导航内容（Navigation的子组件）或非首页显示（NavDestination的子组件），首页和非首页通过路由进行切换。
 
-[断点](../best-practices/bpta-multi-device-responsive-layout.md#section1532120147301)：响应式布局中最常使用的特征是窗口宽度及窗口高宽比，可以将窗口宽度及窗口高宽比划分为不同的范围，称之为“断点”。当窗口宽度及窗口高宽比从一个断点变化到另一个断点时，改变页面布局（如将页面内容从单列排布调整为双列排布甚至三列排布等）以获得更好的显示效果。
+[断点](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#断点)：响应式布局中最常使用的特征是窗口宽度及窗口高宽比，可以将窗口宽度及窗口高宽比划分为不同的范围，称之为“断点”。当窗口宽度及窗口高宽比从一个断点变化到另一个断点时，改变页面布局（如将页面内容从单列排布调整为双列排布甚至三列排布等）以获得更好的显示效果。
 
 ## 解决方案
 

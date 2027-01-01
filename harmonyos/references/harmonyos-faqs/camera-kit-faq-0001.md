@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/camera-kit-faq-
 title: 相机设备查询与获取常见问题
 breadcrumb: FAQ > 媒体开发 > 拍照和图片 > 相机开发（Camera） > 常见问题 > 相机设备查询与获取常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-17T09:27:26+08:00
-doc_updated_at: 2026-12-16
-content_hash: sha256:b0efe7f5ef374ad5cc3b1bd39f49e3412f52f6f12a8985dd3de579c3221378c0
+scraped_at: 2027-01-01T09:24:29+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:65a305e06e111504449ca27aff1c9077d497a0fc8d1ad6f27e2fde68bc741dd3
 ---
 
 **Q：****使用[getSupportedCameras](../harmonyos-references/arkts-apis-camera-cameramanager.md#getsupportedcameras)接口获取相机设备时，获得的后置相机有且仅有一个广角的，无法指定其他类型的后置相机。**
@@ -33,9 +33,27 @@ content_hash: sha256:b0efe7f5ef374ad5cc3b1bd39f49e3412f52f6f12a8985dd3de579c3221
   对于无法获取物理相机的设备，只能通过[getSupportedCameras](../harmonyos-references/arkts-apis-camera-cameramanager.md#getsupportedcameras)接口获取逻辑相机。一台设备上可能存在多个内置物理相机，但是通过接口最多只能查询到两个逻辑相机，即前置和后置相机，无法显式指定具体使用哪颗后置相机。
 * 如何使用USB相机/分布式相机起流拍摄？
 
-  以选择USB相机为例，在getSupportedCameras接口返回的设备列表中选择ConnectionType为CAMERA\_CONNECTION\_USB\_PLUGIN的设备初始化相机资源，然后起流拍摄即可。后续的初始化资源、起流拍摄的过程与使用内置相机的流程完全一致，可参考：[拍照实践(ArkTS)](../harmonyos-guides/camera-shooting-case.md)。
+  ```ts
+  private selectDevice(manager: camera.CameraManager) {
+    const cameras = manager.getCameraDevices(
+      camera.CameraPosition.CAMERA_POSITION_UNSPECIFIED,
+      [],
+      camera.ConnectionType.CAMERA_CONNECTION_REMOTE);
+    let device = cameras.find((value) => {
+      return value.hostDeviceType === camera.HostDeviceType.GLASSES;
+    });
+    if (!device) {
+      throw new Error('未找到可用相机');
+    }
+    return device;
+  }
+  ```
 
-  API23之后，如想使用分布式相机，需要通过getCameraDevices接口去查找相机设备，将接口入参connectType指定为ConnectionType.CAMERA\_CONNECTION\_REMOTE即可。后续初始化、起流拍摄的流程也与内置相机流程一致。
+  以选择分布式相机（华为眼镜的相机）为例，设备选择的核心代码如上，使用getCameraDevices接口查询所有分布式相机，再从设备列表中选择hostDeviceType为GLASSES的设备初始化相机资源，然后起流拍摄即可。后续的初始化资源、起流拍摄的过程与使用内置相机的流程完全一致，可参考：[拍照实践(ArkTS)](../harmonyos-guides/camera-shooting-case.md)。
+
+  分布式相机是指在同一个无线组网环境中的相机设备，可能是另一台手机或者平板设备。API23之后，如想使用分布式相机，需要通过getCameraDevices接口去查找相机设备，将接口入参connectType指定为ConnectionType.CAMERA\_CONNECTION\_REMOTE即可。后续初始化、起流拍摄的流程也与内置相机流程一致。
+
+  需要注意的是，并非所有搭载相机的华为设备都能作为远端设备被识别到，目前已知支持调用的远端设备类型包括PHONE、TABLET和GLASSES，详见[HostDeviceType](../doccenter-references/api/arkts-apis-camera-e.md#hostdevicetype15)，其他类型的远端设备即便能被识别到，也无法显式指定调用其相机。如果对更多类型的远端相机调用感兴趣，可关注官网版本更新说明以及CameraKit相关接口文档。
 
   如果接口返回的设备列表中不存在CAMERA\_CONNECTION\_USB\_PLUGIN/CAMERA\_CONNECTION\_REMOTE的设备，则说明当前设备不支持对应的外接USB相机或分布式相机设备。
 * 如何理解getCameraDevices接口的入参type？
@@ -45,9 +63,7 @@ content_hash: sha256:b0efe7f5ef374ad5cc3b1bd39f49e3412f52f6f12a8985dd3de579c3221
   注：当前getCameraDevice接口的type入参仅支持传入CameraType.CAMERA\_TYPE\_DEFAULT，因此无法通过该接口定向查找某一类型的内置相机，即便该设备支持调用物理相机。
 * PC上探测到外接设备之后，能否通过外接设备的商品传播名去选择设备？
 
-  外接设备分为两种，即USB连接的相机（CAMERA\_CONNECTION\_USB\_PLUGIN）和分布式相机（CAMERA\_CONNECTION\_REMOTE）。USB连接的相机可以通过cameraId字段拿到相机的商品传播名，分布式相机则可以通过hostDeviceName字段获取对应相机设备的传播名。
-
-  需要注意的是，分布式相机是指在同一个无线组网环境中的相机设备，可能是另一台手机或者平板设备。目前分布式相机的远端设备类型仅支持PHONE和TABLET，其他类型的远端设备（如AI眼镜等）即便能识别到其摄像头，也无法显式指定调用。另外，非分布式相机的hostDeviceName字段为空。
+  外接设备分为两种，即USB连接的相机（CAMERA\_CONNECTION\_USB\_PLUGIN）和分布式相机（CAMERA\_CONNECTION\_REMOTE）。USB连接的相机可以通过cameraId字段拿到相机的商品传播名，分布式相机则可以通过hostDeviceName字段获取对应相机设备的传播名，但需注意，非分布式相机的hostDeviceName字段为空。
 
 上述三个接口优缺点对比情况如下表：
 

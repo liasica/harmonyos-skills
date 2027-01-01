@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq
 title: 应用签名与标识信息获取及排查常见问题
 breadcrumb: FAQ > 应用框架开发 > 程序框架 > 程序框架（Ability） > 常见问题 > 应用签名与标识信息获取及排查常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:08:14+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:45e5e9ea779aad65a73cffdfe1a7238a896b6608f907e5231480f757d3e89cad
+scraped_at: 2027-01-01T09:23:04+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:1355e85f37e06cb0345e113058bb4cbd3994ce7e3befc521369e21930182cf0c
 ---
 
 **Q：如何在应用程序当中获取应用签名信息？包括应用的appId、应用包的指纹信息、应用的唯一标识appIdentifier、应用的证书公钥。**
@@ -79,3 +79,11 @@ appIdentifier是Profile文件中的一个字段，为应用的唯一标识，为
 **Q：多次使用DevEco Studio自动签名功能，appId是否会保持一致？**
 
 **A：**在同一台开发设备、同一个项目、未手动清除证书缓存的前提下，多次使用自动签名功能，appId会保持一致。DevEco Studio的自动签名功能会为每个项目生成唯一的调试证书并缓存到本地，后续自动签名操作复用同一证书，公钥不变，因此appId不变。但如果更换开发设备、手动删除证书缓存或使用不同的签名配置，appId会发生变化。
+
+**Q：appIdentifier与应用包名是否是一对一的关系？通过应用包名能否得到应用的appIdentifier？**
+
+**A：**appIdentifier是Profile文件中的一个字段，为应用的唯一标识，在应用签名时生成。appIdentifier与应用包名并非固定的一对一关系，无法仅通过包名得到，其取值与签名方式有关：
+
+* 通过DevEco Studio工具自动签名生成时，appIdentifier字段是随机生成的，在不同的设备上签名或者重新签名均会导致appIdentifier字段不一致。
+* 采用手动签名并通过AppGallery Connect平台申请证书时，申请调试Profile或发布Profile中的appIdentifier字段是固定的，该字段来源于AppGallery Connect创建应用时生成的APP ID，由云端统一分配。此时appIdentifier在应用全生命周期中不会发生变化，包括版本升级、证书变更、开发者公私钥变更、应用转移等。
+* 若需在应用内获取appIdentifier，可调用[bundleManager.getBundleInfoForSelf](../harmonyos-references/js-apis-bundlemanager.md#bundlemanagergetbundleinfoforself)接口，指定GET\_BUNDLE\_INFO\_WITH\_SIGNATURE\_INFO标志，从返回的signatureInfo中读取。

@@ -1,6 +1,6 @@
 # HarmonyOS 文档全量索引
 
-共 17116 篇文档。先在本文件 grep 关键词获取相对路径，再 Read 对应 `.md`。
+共 17115 篇文档。先在本文件 grep 关键词获取相对路径，再 Read 对应 `.md`。
 
 ## 版本说明（`harmonyos-releases`）— 1319 篇
 
@@ -12308,7 +12308,7 @@
 - [多设备地图导航界面](best-practices/multi-travel-navigation.md)
 - [多设备长视频界面](best-practices/multi-video-app.md)
 
-## FAQ（`harmonyos-faqs`）— 4809 篇
+## FAQ（`harmonyos-faqs`）— 4808 篇
 
 - [Context功能使用常见问题](harmonyos-faqs/ability-kit-faq-0001.md)
 - [Context类型与关系常见问题](harmonyos-faqs/ability-kit-faq-0002.md)
@@ -12955,7 +12955,7 @@
 - [截屏操作耗时较长，多次截屏操作后出现无响应的现象](harmonyos-faqs/faq-stability-25.md)
 - [应用在6.0版本系统上启动时发生闪退，5.0版本启动正常](harmonyos-faqs/faq-stability-26.md)
 - [应用启动时一直闪退，无法打开](harmonyos-faqs/faq-stability-28.md)
-- [使用手机验证码登录帐号后，应用闪退](harmonyos-faqs/faq-stability-29.md)
+- [使用手机验证码登录账号后，应用闪退](harmonyos-faqs/faq-stability-29.md)
 - [应用在弹窗消失后页面暗屏，点击侧滑无响应](harmonyos-faqs/faq-stability-30.md)
 - [点击拍照按钮后，页面上所有按钮点击无效](harmonyos-faqs/faq-stability-31.md)
 - [应用使用过程中自动退出](harmonyos-faqs/faq-stability-32.md)
@@ -13175,7 +13175,6 @@
 - [如何查看智能体AgentID](harmonyos-faqs/faqs-agent-framework-5.md)
 - [小艺开放平台云插件调用云函数报错“域名只支持HTTPS和WSS协议，且须为公网地址”如何解决](harmonyos-faqs/faqs-agent-framework-6.md)
 - [智能体如何在真机上显示markdown格式文档](harmonyos-faqs/faqs-agent-framework-7.md)
-- [智能体如何在真机上显示markdown格式文档](harmonyos-faqs/faqs-agent-framework-8.md)
 - [智能体框架（Agent Framework）](harmonyos-faqs/faqs-agent-framework-kit.md)
 - [调试过程中无法添加断点](harmonyos-faqs/faqs-app-debugging-1.md)
 - [entry引用本地library时，没有ASan日志输出](harmonyos-faqs/faqs-app-debugging-18.md)
@@ -15841,7 +15840,7 @@
 - [关于数据库存储的位置，以及存储的区别](harmonyos-faqs/faqs-local-database-management-5.md)
 - [preferences实现数据跨进程读取](harmonyos-faqs/faqs-local-database-management-50.md)
 - [非持久化存储导致数据丢失问题](harmonyos-faqs/faqs-local-database-management-52.md)
-- [PersistentStorage、Preferences、键值型数据库、关系型数据库的区别及适用场景](harmonyos-faqs/faqs-local-database-management-53.md)
+- [数据持久化存储方案的区别及适用场景](harmonyos-faqs/faqs-local-database-management-53.md)
 - [如何解决传入错误的上下文对象而导致获取首选项实例失败的问题](harmonyos-faqs/faqs-local-database-management-54.md)
 - [如何解决Preferences存储时报错的问题](harmonyos-faqs/faqs-local-database-management-55.md)
 - [如何导出并查看数据库文件](harmonyos-faqs/faqs-local-database-management-56.md)

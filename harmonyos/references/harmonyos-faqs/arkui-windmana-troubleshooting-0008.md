@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-windmana-
 title: 分屏、悬浮窗及自由多窗适配问题定位
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 窗口管理 > 故障排查 > 分屏、悬浮窗及自由多窗适配问题定位
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:08:53+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:92088efbbcdf10f3c5a103e2ca7f4cd7106f7c1211574054307408f3afc19d1c
+scraped_at: 2027-01-01T09:23:41+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:e1dea88d5991cf4acfd6f97c9886c508788703e65b0d0720a74cb08dc8e0b5bd
 ---
 
 ## 应用未支持分屏模式
@@ -38,11 +38,11 @@ content_hash: sha256:92088efbbcdf10f3c5a103e2ca7f4cd7106f7c1211574054307408f3afc
 
 ### 分析结论
 
-未适配分屏模式：未监听windowStatusChange事件且未监听windowSizeChange事件，并且动态调整布局和设置[小窗口布局](../best-practices/bpta-purax-guide.md#section79201599366)。
+未适配分屏模式：未监听windowStatusChange事件且未监听windowSizeChange事件，并且动态调整布局和设置[小窗口布局](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#纵向断点的使用案例)。
 
 ### 修改建议
 
-参考[应用布局适配智慧多窗的方案](../harmonyos-guides/multi-window-layout-adapt.md#section185481329133318)、[小窗口布局](../best-practices/bpta-purax-guide.md#section79201599366)实现页面分屏适配。
+参考[应用布局适配智慧多窗的方案](../doccenter-capabilities/multi-window-layout-adapt.md#应用布局适配智慧多窗的方案)、[小窗口布局](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#纵向断点的使用案例)实现页面分屏适配。
 
 ## 分屏内容显示不全
 
@@ -60,7 +60,7 @@ content_hash: sha256:92088efbbcdf10f3c5a103e2ca7f4cd7106f7c1211574054307408f3afc
 
 ### 修改建议
 
-参考[应用分屏后内容显示不全，无法通过上下滑动展示未显示的内容](../best-practices/bpta-multi-device-window-mode.md#section1611382919595)增加Scroll组件。
+参考[应用分屏后内容显示不全，无法通过上下滑动展示未显示的内容](../doccenter-multi-device/bpta-multi-device-window-mode.md#界面被截断无法上下滑动应用分屏后内容显示不全无法通过上下滑动展示未显示的内容)增加Scroll组件。
 
 ## 应用未支持悬浮窗模式
 
@@ -156,7 +156,7 @@ content_hash: sha256:92088efbbcdf10f3c5a103e2ca7f4cd7106f7c1211574054307408f3afc
 
 ### 修改建议
 
-在module.json5文件中abilities标签里preferMultiWindowOrientation配置项配置支持横向悬浮窗的设置。（默认为竖向悬浮窗）可参考[官方示例](../doccenter-multi-device/bpta-multi-device-window-mode.md#section16977171113215)。
+在module.json5文件中abilities标签里preferMultiWindowOrientation配置项配置支持横向悬浮窗的设置。（默认为竖向悬浮窗）可参考[官方示例](../doccenter-multi-device/bpta-multi-device-window-mode.md#视频或游戏类应用在横屏模式下开启悬浮窗若应用未适配横屏悬浮窗可能会导致内容显示不全影响用户体验)。
 
 ## 应用未适配自由多窗
 

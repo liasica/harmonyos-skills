@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-1246
 title: 切换横屏操作后侧滑退出，页面仍为横屏
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 窗口管理 > 切换横屏操作后侧滑退出，页面仍为横屏
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:47:28+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:4ba8a59be88cb378158e9b64f60a9bf5cf92aedbeefc6dd1fdb1c6c357018c6e
+scraped_at: 2027-01-01T09:23:41+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:55cb4ba7168d750e46631278278670f5f0ba09bfdcb8bd8166647130f613df21
 ---
 
 ## 问题现象
@@ -14,7 +14,7 @@ content_hash: sha256:4ba8a59be88cb378158e9b64f60a9bf5cf92aedbeefc6dd1fdb1c6c3570
 
 ## 背景知识
 
-[屏幕侧的rotation](../best-practices/bpta-multi-device-window-direction.md#section737072712182)：显示设备的屏幕顺时针旋转角度。
+[屏幕侧的rotation](../doccenter-multi-device/bpta-multi-device-window-direction.md#displayrotation的定义)：显示设备的屏幕顺时针旋转角度。
 
 ## 问题定位
 

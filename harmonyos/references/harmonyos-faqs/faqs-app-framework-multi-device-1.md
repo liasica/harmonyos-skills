@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-app-framew
 title: 三折叠设备未适配，页面出现错乱、重叠、拉伸、截断等异常情况
 breadcrumb: FAQ > 应用框架开发 > 一次开发多端部署 > 三折叠设备未适配，页面出现错乱、重叠、拉伸、截断等异常情况
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:34+08:00
-doc_updated_at: 2026-08-27
-content_hash: sha256:44230f6f8ae29aaaffb66bbd949bb5fb139a5cf00f7c28bdce3fb8de48241e6a
+scraped_at: 2027-01-01T09:24:15+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:2781bbfd66094da8b32379ae208e6f2184c6426fa91238f483c6497f9b9570f3
 ---
 
 ## 问题现象
@@ -14,8 +14,8 @@ content_hash: sha256:44230f6f8ae29aaaffb66bbd949bb5fb139a5cf00f7c28bdce3fb8de482
 
 ## 背景知识
 
-* [三折叠屏幕规格信息](../best-practices/bpta-matext-guide.md#section6795030182116)：三折叠在单屏态、双屏态和三屏态下的硬件参数。
-* [一多断点开发](../best-practices/bpta-multi-device-responsive-layout.md#section1532120147301)：响应式布局中最常使用的特征是窗口宽度及窗口高宽比，可以将窗口宽度及窗口高宽比划分为不同的范围，称之为“断点”。当窗口宽度及窗口高宽比从一个断点变化到另一个断点时，改变页面布局（如将页面内容从单列排布调整为双列排布甚至三列排布等）以获得更好的显示效果。
+* [三折叠屏幕规格信息](../doccenter-multi-device/bpta-matext-guide.md#屏幕规格信息)：三折叠在单屏态、双屏态和三屏态下的硬件参数。
+* [一多断点开发](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#断点)：响应式布局中最常使用的特征是窗口宽度及窗口高宽比，可以将窗口宽度及窗口高宽比划分为不同的范围，称之为“断点”。当窗口宽度及窗口高宽比从一个断点变化到另一个断点时，改变页面布局（如将页面内容从单列排布调整为双列排布甚至三列排布等）以获得更好的显示效果。
 
 ## 问题定位
 
@@ -31,7 +31,7 @@ content_hash: sha256:44230f6f8ae29aaaffb66bbd949bb5fb139a5cf00f7c28bdce3fb8de482
 
 ## 修改建议
 
-建议参照官方示例实现[断点触发的UI刷新](../best-practices/bpta-multi-device-responsive-layout.md#section175001836203617)，具体步骤如下：
+建议参照官方示例实现[断点触发的UI刷新](../doccenter-multi-device/bpta-multi-device-responsive-layout.md#通过断点刷新ui)，具体步骤如下：
 
 1. 通过窗口属性获取当前窗口宽度，并根据宽度值计算当前所处的断点区间（如sm、md、lg）。
 2. 将断点信息及对应的布局模式保存在状态变量中，当断点变化时触发UI布局的同步刷新。

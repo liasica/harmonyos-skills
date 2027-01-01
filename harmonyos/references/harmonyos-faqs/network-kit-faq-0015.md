@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/network-kit-faq
 title: 应用切换到后台后VPN功能保活的解决方案
 breadcrumb: FAQ > 系统开发 > 网络 > 网络（Network） > 常见问题 > 应用切换到后台后VPN功能保活的解决方案
 category: harmonyos-faqs
-scraped_at: 2026-12-22T10:09:33+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:5556928b72499b762fb1942c200162c132fc8c303f67844ce8a62718ed185801
+scraped_at: 2027-01-01T09:24:20+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:7c664035aa233bfbe1513779e1fe7cf67527569501a841c5ccc46c6ba94733f3
 ---
 
 **Q：接入VPN功能的应用在切换至后台后，VPN扩展进程如何长时间在后台保活，这是VPN重要的使用场景之一。**
@@ -27,7 +27,7 @@ content_hash: sha256:5556928b72499b762fb1942c200162c132fc8c303f67844ce8a62718ed1
      }
    ],
    ```
-2. 声明后台任务类型，[backgroundModes字段设置为dataTransfer](../harmonyos-guides/continuous-task.md#stage模型)。配置如下：
+2. 声明后台任务类型，[backgroundModes字段设置为dataTransfer](../doccenter-capabilities/continuous-task.md#开发步骤)。配置如下：
 
    ```json
    "backgroundModes": ["dataTransfer"],

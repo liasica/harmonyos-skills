@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-tr
 title: 跨端全屏显示适配问题排查与解决
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 故障排查 > 跨端全屏显示适配问题排查与解决
 category: harmonyos-faqs
-scraped_at: 2026-12-26T07:54:02+08:00
-doc_updated_at: 2026-12-21
-content_hash: sha256:5d74f8e2fd91f3ced805e5c5093d8b1b84d0532f75179061ca3d2df22b0272ef
+scraped_at: 2027-01-01T09:23:45+08:00
+doc_updated_at: 2026-12-31
+content_hash: sha256:84c7329b786661ebdcdbb1860243697e9d2ae28c88861878b37a05af8f211449
 ---
 
 ## 平板全屏播放视频时四周有留白
@@ -441,10 +441,6 @@ struct Index {
 
 手机端应用在PC上仍显示为手机样式UI，无法打开全屏。
 
-效果图如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/8ZO1FEbmS7OEF2-YfoVY7g/zh-cn_image_0000002796377070.png?HW-CC-KV=V1&HW-CC-Date=20261225T235402Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5E483AA15B2FCC1D6246497A499F7C0ECDA981F995B31F0DB9685F7868C7D6B "单击放大")
-
 ### 定位过程
 
 1. 排查项目代码中所有module.json5配置文件中的deviceTypes配置项，是否包含了'2in1'选项。
@@ -526,11 +522,3 @@ struct Index {
    ```
 
 4. 对页面其他元素或组件，采用相应的自适应布局或响应式布局进行相应的改造。
-
-   效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/68mevmsfQtiQeB_EAqDMzA/zh-cn_image_0000002796378374.png?HW-CC-KV=V1&HW-CC-Date=20261225T235402Z&HW-CC-Expire=31536000000&HW-CC-Sign=E10478AED2C5A636024443A3FB59B58779D82337D421374B6729817F0BFBBC8E "单击放大")
-
-PC上进行全屏展示：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/bMjKEuadSQe_12V02CL6IA/zh-cn_image_0000002825018323.png?HW-CC-KV=V1&HW-CC-Date=20261225T235402Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB84A97EC7CF2D7F37A5346DBF96357AABEC0D35C9A0391B65901BEB742C3DEA "单击放大")
